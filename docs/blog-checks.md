@@ -264,3 +264,10 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - folk.app/pricing shows a "Pay yearly −20%" toggle but the page text doesn't say whether $24 and $48 are the yearly or monthly view. Post gives the prices with no billing term and says folk offers a yearly discount.
 - "5,000+ companies" is folk's own homepage claim, worded as "folk says".
 - Homepage says "30+ integrations" while pricing says "5,000+ integrations" on Premium. Post names Zapier and the API only.
+
+## ai-native-crm (2026-11-29)
+- Attio's page text merges the monthly and yearly figures ($50/$40, $125/$100, $44/$35, $99/$79). Post uses the yearly figures from the price sheet, matching "Save 20% with annual billing".
+- Day AI card prices have a Monthly/Annual toggle; the volume table says prices reflect annual billing, so the post labels them billed annually. Trial length not stated.
+- Lightfield and Day AI don't say they were built from scratch. Lightfield calls itself an AI-native CRM; the post describes the others by what they do.
+- No G2 ratings read today, so every tool shows "Not rated".
+- Clarify's Starter annual price isn't stated; the post gives $50/month, billed monthly or annually.

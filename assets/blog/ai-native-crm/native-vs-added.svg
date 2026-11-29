@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 530" width="720" height="530" role="img" aria-labelledby="t d" font-family="Inter, system-ui, sans-serif">
+<title id="t">AI-added CRM vs AI-native CRM</title>
+<desc id="d">An AI-added CRM starts from records reps type in, keeps them in a classic database, and adds AI features on top, often as an add-on. An AI-native CRM starts from every email, call and meeting, keeps them in one memory, has agents do the work, and lets you accept each change.</desc>
+<rect width="720" height="530" fill="#ffffff"/>
+<text x="32" y="48" font-size="19" fill="#737373">Where the AI sits</text>
+<text x="32" y="88" font-size="30" font-weight="500" fill="#171717">Added on top vs built in</text>
+<text x="32" y="138" font-size="18" font-weight="500" fill="#404040">AI-added CRM</text><text x="372" y="138" font-size="18" font-weight="500" fill="#0C8C5E">AI-native CRM</text>
+<rect x="32.5" y="156.5" width="316" height="72" rx="12" fill="#ffffff" stroke="#ebebeb"/>
+<text x="52" y="187" font-size="19" font-weight="500" fill="#171717">Reps type it in</text>
+<text x="52" y="211" font-size="16" fill="#737373">Fields filled by hand</text>
+<rect x="372.5" y="156.5" width="316" height="72" rx="12" fill="#ffffff" stroke="#ebebeb"/>
+<text x="392" y="187" font-size="19" font-weight="500" fill="#171717">Every conversation</text>
+<text x="392" y="211" font-size="16" fill="#737373">Email, calls and meetings</text>
+<path d="M190.0 232 v18 m-7 -8 l7 8 l7 -8" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M530.0 232 v18 m-7 -8 l7 8 l7 -8" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32.5" y="252.5" width="316" height="72" rx="12" fill="#ffffff" stroke="#ebebeb"/>
+<text x="52" y="283" font-size="19" font-weight="500" fill="#171717">Classic database</text>
+<text x="52" y="307" font-size="16" fill="#737373">Records and fields</text>
+<rect x="372.5" y="252.5" width="316" height="72" rx="12" fill="#ffffff" stroke="#ebebeb"/>
+<text x="392" y="283" font-size="19" font-weight="500" fill="#171717">One shared memory</text>
+<text x="392" y="307" font-size="16" fill="#737373">Each fact on the right deal</text>
+<path d="M190.0 328 v18 m-7 -8 l7 8 l7 -8" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M530.0 328 v18 m-7 -8 l7 8 l7 -8" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32.5" y="348.5" width="316" height="72" rx="12" fill="#ffffff" stroke="#ebebeb"/>
+<text x="52" y="379" font-size="19" font-weight="500" fill="#171717">AI features on top</text>
+<text x="52" y="403" font-size="16" fill="#737373">Often an add-on or credits</text>
+<rect x="372.5" y="348.5" width="316" height="72" rx="12" fill="#ffffff" stroke="#ebebeb"/>
+<text x="392" y="379" font-size="19" font-weight="500" fill="#171717">Agents do the work</text>
+<text x="392" y="403" font-size="16" fill="#737373">Lists, notes, deal updates</text>
+<path d="M190.0 424 v18 m-7 -8 l7 8 l7 -8" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M530.0 424 v18 m-7 -8 l7 8 l7 -8" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32.5" y="444.5" width="316" height="72" rx="12" fill="#ffffff" stroke="#ebebeb"/>
+<text x="52" y="475" font-size="19" font-weight="500" fill="#171717">Reps update fields</text>
+<text x="52" y="499" font-size="16" fill="#737373">Busy work stays with people</text>
+<rect x="372.5" y="444.5" width="316" height="72" rx="12" fill="#0C8C5E" stroke="#0C8C5E"/>
+<text x="392" y="475" font-size="19" font-weight="500" fill="#ffffff">You accept changes</text>
+<text x="392" y="499" font-size="16" fill="#e6f4ee">Proof behind each one</text>
+</svg>

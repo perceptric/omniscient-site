@@ -8,7 +8,7 @@ day,publish_on,status,slug,type,title,target_keyword,links_to,notes,published_ur
 7,2026-11-26,published,copper-crm-review,review,Copper CRM Review (2027): Is It a Good CRM?,copper crm,/pricing/,,https://tryomniscient.com/blog/copper-crm-review/
 8,2026-11-27,published,hubspot-crm-pricing,pricing,HubSpot CRM Pricing: Plans and Costs Explained (2027),hubspot crm pricing,/pricing/,,https://tryomniscient.com/blog/hubspot-crm-pricing/
 9,2026-11-28,published,folk-crm-review,review,folk CRM Review (2027): Is It a Good CRM?,folk crm review,/pricing/,https://tryomniscient.com/blog/folk-crm-review/,
-10,2026-11-29,queued,ai-native-crm,how-to,AI-Native CRM: Definition and Best Tools (2027),ai-native crm,/product/omniscience/,,
+10,2026-11-29,published,ai-native-crm,how-to,AI-Native CRM: Definition and Best Tools (2027),ai-native crm,/product/omniscience/,https://tryomniscient.com/blog/ai-native-crm/,
 11,2026-11-30,queued,pipedrive-review,review,Pipedrive Review (2027): Is It a Good CRM?,pipedrive review,/pricing/,,
 12,2026-12-01,queued,folk-crm-pricing,pricing,folk CRM Pricing: Plans and Costs Explained (2027),folk crm pricing,/pricing/,,
 13,2026-12-02,queued,attio-alternatives,refresh,13 Best Attio Alternatives in 2027,attio alternatives,/pricing/,"REFRESH live post: retitle to this folk-style title, re-check every price and rating today, update `updated`, keep the slug",

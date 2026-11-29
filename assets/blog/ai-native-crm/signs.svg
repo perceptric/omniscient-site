@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" role="img" aria-labelledby="t d" font-family="Inter, system-ui, sans-serif">
+<title id="t">5 signs a CRM is AI-native</title>
+<desc id="d">Five signs a CRM is AI-native: it was built around AI from day one; it reads every conversation from email, calendar and calls on its own; its agents run whole jobs beyond answers and summaries; it shows a source behind every change; and its AI pricing is clear, whether in the seat, per agent or on credits.</desc>
+<rect width="720" height="560" fill="#ffffff"/>
+<text x="32" y="48" font-size="19" fill="#737373">Checklist</text>
+<text x="32" y="88" font-size="30" font-weight="500" fill="#171717">5 signs a CRM is AI-native</text>
+<circle cx="56" cy="160" r="16" fill="#0C8C5E"/><path d="M48 160 l6 6 l11 -12" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="88" y="154" font-size="20" font-weight="500" fill="#171717">Built around AI from day one</text>
+<text x="88" y="180" font-size="17" fill="#737373">The AI is part of the core product</text>
+<line x1="32" x2="688" y1="200" y2="200" stroke="#ebebeb"/>
+<circle cx="56" cy="244" r="16" fill="#0C8C5E"/><path d="M48 244 l6 6 l11 -12" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="88" y="238" font-size="20" font-weight="500" fill="#171717">Reads every conversation</text>
+<text x="88" y="264" font-size="17" fill="#737373">Email, calendar and calls sync on their own</text>
+<line x1="32" x2="688" y1="284" y2="284" stroke="#ebebeb"/>
+<circle cx="56" cy="328" r="16" fill="#0C8C5E"/><path d="M48 328 l6 6 l11 -12" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="88" y="322" font-size="20" font-weight="500" fill="#171717">Agents run whole jobs</text>
+<text x="88" y="348" font-size="17" fill="#737373">Beyond answers and summaries</text>
+<line x1="32" x2="688" y1="368" y2="368" stroke="#ebebeb"/>
+<circle cx="56" cy="412" r="16" fill="#0C8C5E"/><path d="M48 412 l6 6 l11 -12" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="88" y="406" font-size="20" font-weight="500" fill="#171717">Shows its work</text>
+<text x="88" y="432" font-size="17" fill="#737373">A source behind every change</text>
+<line x1="32" x2="688" y1="452" y2="452" stroke="#ebebeb"/>
+<circle cx="56" cy="496" r="16" fill="#0C8C5E"/><path d="M48 496 l6 6 l11 -12" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="88" y="490" font-size="20" font-weight="500" fill="#171717">Clear AI pricing</text>
+<text x="88" y="516" font-size="17" fill="#737373">In the seat, per agent or on credits</text>
+</svg>
