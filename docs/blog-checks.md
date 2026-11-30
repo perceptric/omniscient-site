@@ -271,3 +271,9 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - Lightfield and Day AI don't say they were built from scratch. Lightfield calls itself an AI-native CRM; the post describes the others by what they do.
 - No G2 ratings read today, so every tool shows "Not rated".
 - Clarify's Starter annual price isn't stated; the post gives $50/month, billed monthly or annually.
+
+## pipedrive-review (2026-11-30)
+- pipedrive.com/en/pricing returns 403 to our reader, so the post gives no prices and links to the pricing page. Plan names, features and limits come from Pipedrive's help center (plan features and "What's new in Pipedrive plans" articles). No team-of-5 cost chart for the same reason.
+- Ultimate's per-user lead and deal limit isn't listed in the help article, so the plans chart shows its custom field limit instead.
+- No G2 rating read today, so the post shows none. Pipedrive's features page shows Capterra 4.5 and G2 4.2.
+- "100,000 companies in 179 countries", Nova "included in all plans" and the AI Sales Assistant's deal predictions are from pipedrive.com/en.

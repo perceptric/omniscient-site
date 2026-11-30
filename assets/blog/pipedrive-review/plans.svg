@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 566" width="720" height="566" role="img" aria-labelledby="t d" font-family="Inter, system-ui, sans-serif">
+<title id="t">Pipedrive plans and limits</title>
+<desc id="d">Pipedrive plans and their limits: Lite has pipelines, Insights and AI reports with 2,500 active leads and deals per user; Growth adds email sync, automations and sequences with 5,000 per user; Premium adds LeadBooster, custom scoring and the team inbox with 15,000 leads and deals per company; Ultimate adds contact data enrichment and security rules, with up to 500 custom fields and 500 reports per user. From Pipedrive's help center, November 2026.</desc>
+<rect width="720" height="566" fill="#ffffff"/>
+<text x="32" y="48" font-size="19" fill="#737373">Pipedrive plans</text>
+<text x="32" y="88" font-size="30" font-weight="500" fill="#171717">Four plans, by limits</text>
+<rect x="32" y="116" width="656" height="390" fill="#ffffff" stroke="#ebebeb"/>
+<rect x="32" y="116" width="656" height="46" fill="#f5f5f5" stroke="#ebebeb"/>
+<text x="52" y="146" font-size="18" fill="#404040">Plan</text>
+<text x="668" y="146" text-anchor="end" font-size="18" fill="#404040">Key limit</text>
+<text x="52" y="198" font-size="20" font-weight="500" fill="#171717">Lite</text>
+<text x="52" y="226" font-size="17" fill="#737373">Pipelines, Insights, AI reports</text>
+<text x="668" y="212" text-anchor="end" font-size="17" fill="#171717">2,500 leads and deals per user</text>
+<line x1="33" x2="687" y1="248" y2="248" stroke="#ebebeb"/>
+<text x="52" y="284" font-size="20" font-weight="500" fill="#171717">Growth</text>
+<text x="52" y="312" font-size="17" fill="#737373">Email sync, automations, sequences</text>
+<text x="668" y="298" text-anchor="end" font-size="17" fill="#171717">5,000 leads and deals per user</text>
+<line x1="33" x2="687" y1="334" y2="334" stroke="#ebebeb"/>
+<text x="52" y="370" font-size="20" font-weight="500" fill="#171717">Premium</text>
+<text x="52" y="398" font-size="17" fill="#737373">LeadBooster, scoring, team inbox</text>
+<text x="668" y="384" text-anchor="end" font-size="17" fill="#171717">15,000 leads and deals per company</text>
+<line x1="33" x2="687" y1="420" y2="420" stroke="#ebebeb"/>
+<text x="52" y="456" font-size="20" font-weight="500" fill="#171717">Ultimate</text>
+<text x="52" y="484" font-size="17" fill="#737373">Contact enrichment, security rules</text>
+<text x="668" y="470" text-anchor="end" font-size="17" fill="#171717">Up to 500 custom fields</text>
+<text x="32" y="540" font-size="17" fill="#737373">Every plan starts with a 14-day free trial. See prices on pipedrive.com.</text>
+</svg>
