@@ -277,3 +277,8 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - Ultimate's per-user lead and deal limit isn't listed in the help article, so the plans chart shows its custom field limit instead.
 - No G2 rating read today, so the post shows none. Pipedrive's features page shows Capterra 4.5 and G2 4.2.
 - "100,000 companies in 179 countries", Nova "included in all plans" and the AI Sales Assistant's deal predictions are from pipedrive.com/en.
+
+## folk-crm-pricing (2026-12-01)
+- Billing labels resolved: folk.app/pricing price data shows Standard $24 yearly / $30 monthly ($288 a year) and Premium $48 yearly / $60 monthly ($576 a year). The price sheet is updated. The folk review and folk alternatives posts still give $24 and $48 with no billing term, which is still correct.
+- Attio's monthly vs yearly pairing is read from the page order and its "Save 20%" note; the post uses the yearly figures ($40 and $100 with the first user, then $35 and $79).
+- No tax note: folk's page doesn't say whether prices include tax.

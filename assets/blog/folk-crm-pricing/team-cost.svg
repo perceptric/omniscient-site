@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 514" width="720" height="514" role="img" aria-labelledby="t d" font-family="Inter, system-ui, sans-serif">
+<title id="t">What a team of 5 pays for folk a month</title>
+<desc id="d">A team of 5 users pays folk a month: Standard $120 on yearly billing or $150 billed monthly; Premium $240 on yearly billing or $300 billed monthly; Enterprise from $400 on annual billing. From folk.app/pricing, December 2026.</desc>
+<rect width="720" height="514" fill="#ffffff"/>
+<text x="32" y="48" font-size="19" fill="#737373">Team of 5</text>
+<text x="32" y="88" font-size="30" font-weight="500" fill="#171717">Monthly bill for 5 users</text>
+<text x="32" y="154" font-size="19" fill="#171717">Standard, yearly</text>
+<rect x="260" y="134" width="97" height="28" rx="6" fill="#333333"/>
+<text x="369" y="155" font-size="19" font-weight="500" fill="#171717">$120</text>
+<text x="32" y="218" font-size="19" fill="#171717">Standard, monthly</text>
+<rect x="260" y="198" width="121" height="28" rx="6" fill="#333333"/>
+<text x="393" y="219" font-size="19" font-weight="500" fill="#171717">$150</text>
+<text x="32" y="282" font-size="19" fill="#171717">Premium, yearly</text>
+<rect x="260" y="262" width="194" height="28" rx="6" fill="#333333"/>
+<text x="466" y="283" font-size="19" font-weight="500" fill="#171717">$240</text>
+<text x="32" y="346" font-size="19" fill="#171717">Premium, monthly</text>
+<rect x="260" y="326" width="243" height="28" rx="6" fill="#333333"/>
+<text x="515" y="347" font-size="19" font-weight="500" fill="#171717">$300</text>
+<text x="32" y="410" font-size="19" fill="#171717">Enterprise, from</text>
+<rect x="260" y="390" width="324" height="28" rx="6" fill="#333333"/>
+<text x="596" y="411" font-size="19" font-weight="500" fill="#171717">$400</text>
+<text x="32" y="486" font-size="18" fill="#737373">Yearly billing saves 20% on Standard and Premium.</text>
+</svg>

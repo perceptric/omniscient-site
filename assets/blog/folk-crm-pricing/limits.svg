@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 570" width="720" height="570" role="img" aria-labelledby="t d" font-family="Inter, system-ui, sans-serif">
+<title id="t">folk monthly limits on Standard and Premium</title>
+<desc id="d">folk monthly limits: Standard includes 500 email finds, 2,000 AI fields, 1,500 Workflow Assistant runs and 2,000 messages per member a month, 1 synced account per member and 1 custom domain; Premium includes 1,000 email finds, 5,000 AI fields, 10,000 Workflow Assistant runs and 5,000 messages per member a month, 5 synced accounts per member and 3 custom domains. Enterprise limits are custom.</desc>
+<rect width="720" height="570" fill="#ffffff"/>
+<text x="32" y="48" font-size="19" fill="#737373">Credits and limits</text>
+<text x="32" y="88" font-size="30" font-weight="500" fill="#171717">A month, by plan</text>
+<rect x="32" y="116" width="656" height="394" fill="#ffffff" stroke="#ebebeb"/>
+<rect x="32" y="116" width="656" height="46" fill="#f5f5f5" stroke="#ebebeb"/>
+<text x="52" y="146" font-size="18" fill="#404040">Limit</text>
+<text x="530" y="146" text-anchor="end" font-size="18" fill="#404040">Standard</text>
+<text x="668" y="146" text-anchor="end" font-size="18" fill="#404040">Premium</text>
+<text x="52" y="198" font-size="19" fill="#171717">Find emails</text>
+<text x="530" y="198" text-anchor="end" font-size="19" font-weight="500" fill="#171717">500</text>
+<text x="668" y="198" text-anchor="end" font-size="19" font-weight="500" fill="#0C8C5E">1,000</text>
+<line x1="33" x2="687" y1="220" y2="220" stroke="#ebebeb"/>
+<text x="52" y="256" font-size="19" fill="#171717">AI fields</text>
+<text x="530" y="256" text-anchor="end" font-size="19" font-weight="500" fill="#171717">2,000</text>
+<text x="668" y="256" text-anchor="end" font-size="19" font-weight="500" fill="#0C8C5E">5,000</text>
+<line x1="33" x2="687" y1="278" y2="278" stroke="#ebebeb"/>
+<text x="52" y="314" font-size="19" fill="#171717">Workflow Assistant runs</text>
+<text x="530" y="314" text-anchor="end" font-size="19" font-weight="500" fill="#171717">1,500</text>
+<text x="668" y="314" text-anchor="end" font-size="19" font-weight="500" fill="#0C8C5E">10,000</text>
+<line x1="33" x2="687" y1="336" y2="336" stroke="#ebebeb"/>
+<text x="52" y="372" font-size="19" fill="#171717">Messages per member</text>
+<text x="530" y="372" text-anchor="end" font-size="19" font-weight="500" fill="#171717">2,000</text>
+<text x="668" y="372" text-anchor="end" font-size="19" font-weight="500" fill="#0C8C5E">5,000</text>
+<line x1="33" x2="687" y1="394" y2="394" stroke="#ebebeb"/>
+<text x="52" y="430" font-size="19" fill="#171717">Synced accounts per member</text>
+<text x="530" y="430" text-anchor="end" font-size="19" font-weight="500" fill="#171717">1</text>
+<text x="668" y="430" text-anchor="end" font-size="19" font-weight="500" fill="#0C8C5E">5</text>
+<line x1="33" x2="687" y1="452" y2="452" stroke="#ebebeb"/>
+<text x="52" y="488" font-size="19" fill="#171717">Custom domains</text>
+<text x="530" y="488" text-anchor="end" font-size="19" font-weight="500" fill="#171717">1</text>
+<text x="668" y="488" text-anchor="end" font-size="19" font-weight="500" fill="#0C8C5E">3</text>
+<text x="32" y="544" font-size="18" fill="#737373">Enterprise limits are custom.</text>
+</svg>

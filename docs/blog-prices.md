@@ -50,7 +50,7 @@ Ratings: only the Capterra scores already in our posts (listed under each tool).
 
 ## folk (folk.app/pricing)
 - No free plan. 14-day free trial, no credit card.
-- Standard: $24/user/month; Premium: $48/user/month (the page doesn't label these as yearly or monthly, so write no billing term)
+- Standard: $24/user/month billed yearly ($288/year) or $30 billed monthly; Premium: $48/user/month billed yearly ($576/year) or $60 billed monthly (from the price data on folk.app/pricing, Dec 1 2026)
 - Enterprise: from $80/user/month, billed annually
 - Rating: 4.5/5 on Capterra (https://www.capterra.com/p/251534/folk/reviews/)
 

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 714" width="720" height="714" role="img" aria-labelledby="t d" font-family="Inter, system-ui, sans-serif">
+<title id="t">What a team of 5 pays a month on each CRM, billed yearly</title>
+<desc id="d">What a team of 5 users pays a month on yearly billing: folk Standard $120 and Premium $240; Omniscient Starter $95 and Pro $245; Attio Plus $180 and Pro $416; Copper Basic $115 and Professional $295; Close Essentials $175 and Growth $495, plus calling and SMS usage. From each vendor's site, December 2026.</desc>
+<rect width="720" height="714" fill="#ffffff"/>
+<text x="32" y="48" font-size="19" fill="#737373">Team of 5</text>
+<text x="32" y="88" font-size="30" font-weight="500" fill="#171717">Monthly bill, billed yearly</text>
+<text x="32" y="151" font-size="18" fill="#171717">folk Standard</text>
+<rect x="270" y="132" width="79" height="26" rx="6" fill="#333333"/>
+<text x="361" y="152" font-size="18" font-weight="500" fill="#171717">$120</text>
+<text x="32" y="203" font-size="18" fill="#171717">folk Premium</text>
+<rect x="270" y="184" width="158" height="26" rx="6" fill="#333333"/>
+<text x="440" y="204" font-size="18" font-weight="500" fill="#171717">$240</text>
+<line x1="32" x2="688" y1="224" y2="224" stroke="#ebebeb"/>
+<text x="32" y="255" font-size="18" fill="#171717">Omniscient Starter</text>
+<rect x="270" y="236" width="63" height="26" rx="6" fill="#0C8C5E"/>
+<text x="345" y="256" font-size="18" font-weight="500" fill="#171717">$95</text>
+<text x="32" y="307" font-size="18" fill="#171717">Omniscient Pro</text>
+<rect x="270" y="288" width="162" height="26" rx="6" fill="#0C8C5E"/>
+<text x="444" y="308" font-size="18" font-weight="500" fill="#171717">$245</text>
+<line x1="32" x2="688" y1="328" y2="328" stroke="#ebebeb"/>
+<text x="32" y="359" font-size="18" fill="#171717">Attio Plus</text>
+<rect x="270" y="340" width="119" height="26" rx="6" fill="#333333"/>
+<text x="401" y="360" font-size="18" font-weight="500" fill="#171717">$180</text>
+<text x="32" y="411" font-size="18" fill="#171717">Attio Pro</text>
+<rect x="270" y="392" width="275" height="26" rx="6" fill="#333333"/>
+<text x="557" y="412" font-size="18" font-weight="500" fill="#171717">$416</text>
+<line x1="32" x2="688" y1="432" y2="432" stroke="#ebebeb"/>
+<text x="32" y="463" font-size="18" fill="#171717">Copper Basic</text>
+<rect x="270" y="444" width="76" height="26" rx="6" fill="#333333"/>
+<text x="358" y="464" font-size="18" font-weight="500" fill="#171717">$115</text>
+<text x="32" y="515" font-size="18" fill="#171717">Copper Professional</text>
+<rect x="270" y="496" width="195" height="26" rx="6" fill="#333333"/>
+<text x="477" y="516" font-size="18" font-weight="500" fill="#171717">$295</text>
+<line x1="32" x2="688" y1="536" y2="536" stroke="#ebebeb"/>
+<text x="32" y="567" font-size="18" fill="#171717">Close Essentials</text>
+<rect x="270" y="548" width="116" height="26" rx="6" fill="#333333"/>
+<text x="398" y="568" font-size="18" font-weight="500" fill="#171717">$175</text>
+<text x="32" y="619" font-size="18" fill="#171717">Close Growth</text>
+<rect x="270" y="600" width="327" height="26" rx="6" fill="#333333"/>
+<text x="609" y="620" font-size="18" font-weight="500" fill="#171717">$495</text>
+<text x="32" y="686" font-size="17" fill="#737373">Close calling and SMS usage is billed on top.</text>
+</svg>
