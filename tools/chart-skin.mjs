@@ -1,5 +1,5 @@
 // Chart skin: puts an in-post chart (assets/blog/<slug>/*.svg) in the brand's cover style.
-// - A #FAFAFA canvas with the Checker field around the edges (square cells on a checkerboard, a few black ones).
+// - The chart becomes a white card on a starry black stage, with slight padding on top and the sides and none below.
 // - White boxes become raised cards: a soft ring shadow and no gray border.
 // - A tool's name at the start of a label gets that tool's logo on a small tile, where there is room.
 // It runs in Chromium, so it can measure text. It marks the file with data-skin and skips skinned files.
@@ -41,14 +41,68 @@ const page = await browser.newPage();
 let done = 0;
 for (const file of files) {
   const src = readFileSync(file, "utf8");
-  if (src.includes('data-skin="1"')) continue;
+  if (src.includes('data-skin="2"')) continue;
   await page.setContent(`<html><body style="margin:0">${src}</body></html>`, { waitUntil: "load" });
+  if (src.includes('data-skin="1"')) {
+    // An older skin: drop its Checker field, unwrap the chart and re-stage it.
+    const out = await page.evaluate(() => {
+      const NS = "http://www.w3.org/2000/svg";
+      const svg = document.querySelector("svg");
+      const defs = svg.querySelector("defs");
+      const kids = [...svg.children].filter((n) => n !== defs && n.tagName !== "title" && n.tagName !== "desc");
+      const field = kids[0], body = kids[1];
+      const [, , VW, VH] = svg.getAttribute("viewBox").split(/\s+/).map(Number);
+      const W = VW - 72, H = VH - 72, PAD = 14;
+      field.remove();
+      body.setAttribute("transform", `translate(${PAD} ${PAD})`);
+      const el = (tag, at = {}) => { const e = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(at)) e.setAttribute(k, v); return e; };
+      let a = 7; const rnd = () => { a = (a * 1103515245 + 12345) >>> 0; return (a >>> 8) / 16777216; };
+      const g = el("g");
+      const gr = el("radialGradient", { id: "sk-sky", cx: "50%", cy: "-10%", r: "120%" });
+      gr.innerHTML = '<stop offset="0" stop-color="#0b0c14"/><stop offset=".45" stop-color="#05050a"/><stop offset="1" stop-color="#020203"/>';
+      defs.appendChild(gr);
+      g.appendChild(el("rect", { width: W + 2 * PAD, height: H + PAD, rx: 18, fill: "url(#sk-sky)" }));
+      for (let i = 0; i < 40; i++) {
+        const x = rnd() * (W + 2 * PAD), y = rnd() * (H + PAD);
+        if (x > PAD - 2 && x < W + PAD + 2 && y > PAD - 2) continue;
+        g.appendChild(el("circle", { cx: x.toFixed(1), cy: y.toFixed(1), r: (0.5 + rnd() * 0.7).toFixed(2), fill: "#fff", opacity: (0.4 + rnd() * 0.5).toFixed(2) }));
+      }
+      const r = 12;
+      g.appendChild(el("path", { d: `M${PAD} ${PAD + r}a${r} ${r} 0 0 1 ${r} -${r}h${W - 2 * r}a${r} ${r} 0 0 1 ${r} ${r}v${H - r}h-${W}z`, fill: "#fff" }));
+      svg.insertBefore(g, body);
+      svg.setAttribute("viewBox", `0 0 ${W + 2 * PAD} ${H + PAD}`);
+      svg.setAttribute("width", W + 2 * PAD); svg.setAttribute("height", H + PAD);
+      svg.setAttribute("data-skin", "2");
+      return svg.outerHTML;
+    });
+    writeFileSync(file, out + "\n");
+    done++;
+    console.log(`re-staged ${file.replace(root, "")}`);
+    continue;
+  }
   const out = await page.evaluate(({ NAMES, logoFor, seed }) => {
     const NS = "http://www.w3.org/2000/svg";
     const svg = document.querySelector("svg");
     const vb = (svg.getAttribute("viewBox") || `0 0 ${svg.getAttribute("width")} ${svg.getAttribute("height")}`).split(/\s+/).map(Number);
     const [, , W, H] = vb;
-    const P = 36;
+    const P = 36, PAD = 14;
+    // The night sky, its stars and the white card the chart sits on.
+    const stage = (w, h) => {
+      const g = el("g");
+      const gid = "sk-sky";
+      const gr = el("radialGradient", { id: gid, cx: "50%", cy: "-10%", r: "120%" });
+      gr.innerHTML = '<stop offset="0" stop-color="#0b0c14"/><stop offset=".45" stop-color="#05050a"/><stop offset="1" stop-color="#020203"/>';
+      defs.appendChild(gr);
+      g.appendChild(el("rect", { width: w + 2 * PAD, height: h + PAD, rx: 18, fill: `url(#${gid})` }));
+      for (let i = 0; i < 14; i++) {
+        const x = rnd() * (w + 2 * PAD), y = rnd() * (h + PAD);
+        if (x > PAD - 2 && x < w + PAD + 2 && y > PAD - 2) continue;
+        g.appendChild(el("circle", { cx: x.toFixed(1), cy: y.toFixed(1), r: (0.5 + rnd() * 0.7).toFixed(2), fill: "#fff", opacity: (0.4 + rnd() * 0.5).toFixed(2) }));
+      }
+      const r = 12;
+      g.appendChild(el("path", { d: `M${PAD} ${PAD + r}a${r} ${r} 0 0 1 ${r} -${r}h${w - 2 * r}a${r} ${r} 0 0 1 ${r} ${r}v${h - r}h-${w}z`, fill: "#fff" }));
+      return g;
+    };
     let a = 0; for (const ch of seed) a = (a * 31 + ch.charCodeAt(0)) >>> 0;
     const rnd = () => { a = (a + 0x6d2b79f5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
     const el = (tag, at = {}) => { const e = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(at)) e.setAttribute(k, v); return e; };
@@ -117,25 +171,15 @@ for (const file of files) {
       logos++;
     }
 
-    // The canvas and the Checker field, then move everything in by P.
-    const body = el("g", { transform: `translate(${P} ${P})` });
+    // The stage: the chart becomes a white card on a starry black stage, as the product shots and screenshots are,
+    // with slight padding on top and the sides and none at the bottom.
+    const body = el("g", { transform: `translate(${PAD} ${PAD})` });
     for (const n of [...svg.childNodes]) if (n !== defs && !(n.tagName === "title" || n.tagName === "desc")) body.appendChild(n);
-    const field = el("g");
-    field.appendChild(el("rect", { width: W + 2 * P, height: H + 2 * P, fill: "#fafafa" }));
-    const step = 18, cell = 12;
-    for (let x = 6; x < W + 2 * P - 6; x += step) for (let y = 6; y < H + 2 * P - 6; y += step) {
-      if (((x / step | 0) + (y / step | 0)) % 2) continue;
-      const d = Math.min(x, y, W + 2 * P - x - cell, H + 2 * P - y - cell);
-      if (d > P - 8) continue;
-      const e = 1 - d / (P - 8);
-      if (rnd() > 0.15 + e * 0.6) continue;
-      const hero = rnd() < 0.04 * e;
-      field.appendChild(el("rect", { x, y, width: cell, height: cell, rx: 2.5, fill: "#0a0a0a", "fill-opacity": hero ? 0.8 : (0.04 + rnd() * 0.1 * e).toFixed(2) }));
-    }
-    svg.appendChild(field); svg.appendChild(body);
-    svg.setAttribute("viewBox", `0 0 ${W + 2 * P} ${H + 2 * P}`);
-    svg.setAttribute("width", W + 2 * P); svg.setAttribute("height", H + 2 * P);
-    svg.setAttribute("data-skin", "1");
+    svg.appendChild(stage(W, H));
+    svg.appendChild(body);
+    svg.setAttribute("viewBox", `0 0 ${W + 2 * PAD} ${H + PAD}`);
+    svg.setAttribute("width", W + 2 * PAD); svg.setAttribute("height", H + PAD);
+    svg.setAttribute("data-skin", "2");
     return { svg: svg.outerHTML, logos };
   }, { NAMES, logoFor, seed: file });
   writeFileSync(file, out.svg.replace(/^<svg /, '<svg ') + "\n");
