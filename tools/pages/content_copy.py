@@ -412,6 +412,7 @@ WORKS = {
   'product/workflows': ['Slack', 'Gmail', 'Outlook', 'HubSpot'],
   'product/mcp': ['Claude', 'ChatGPT', 'Cursor'],
   'product/chrome-extension': ['LinkedIn', 'Gmail', 'Outlook'],
+  'product/whatsapp': ['WhatsApp', 'Gmail', 'Outlook', 'Slack'],
   'for/founders': ALL, 'for/sales': ALL, 'for/marketing': ['HubSpot', 'Salesforce', 'Slack', 'Gmail', 'LinkedIn'],
   'for/customer-success': ALL, 'for/agencies': ALL,
 }
@@ -429,6 +430,7 @@ FIN = {
   'product/knowledge': (["The right answer,", "in your", "company's voice."], "Add your pricing and playbook today, and every answer follows them."),
   'product/workflows': (["Your best process,", "running", "around the clock."], "Turn follow-ups, routing and handoffs into workflows in minutes."),
   'integrations': (["Your whole stack,", "live by", "this afternoon."], "Connect your inbox, calendar and existing CRM in a few clicks."),
+  'product/whatsapp': (["Every chat", "on the right", "account."], "Connect your WhatsApp Business number and see every conversation in context."),
   'product/chrome-extension': (["From profile", "to pipeline in", "one click."], "Add the extension and capture the next prospect you view."),
   'product/mcp': (["Your CRM,", "inside every", "AI tool you use."], "Add one address to Claude, ChatGPT or Cursor and sign in."),
   'developers': (["Build on the", "memory behind", "every deal."], "Create a key in Settings and send your first request in minutes."),

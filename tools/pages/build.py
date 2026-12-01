@@ -25,6 +25,7 @@ PAGES = [
   ('product/knowledge', 'Knowledge', 'Your pricing, playbook and tone', 'Book', 'Otto'),
   ('product/workflows', 'Workflows', 'Run any sales motion on its own', 'Workflow', 'Otto'),
   ('integrations', 'Apps', 'One-click connections', 'Globe', 'Ecosystem'),
+  ('product/whatsapp', 'WhatsApp', 'Every chat on the right record', 'Chat', 'Ecosystem'),
   ('product/chrome-extension', 'Chrome extension', 'Save a profile in one click', 'Download', 'Ecosystem'),
   ('product/mcp', 'MCP', 'Use Omniscient in Claude and ChatGPT', 'Code', 'Ecosystem'),
   ('developers', 'Developers', 'API keys and webhooks', 'Sliders', 'Ecosystem'),
@@ -404,7 +405,7 @@ def page(s, P):
     problem = problem_html(P['swap']) if P.get('swap') else ''
     HOW = {'Data model': 'How the data model works', 'Clean data': 'How clean data works', 'Meetings': 'How meetings work', 'Email sync': 'How email sync works',
            'Find leads': 'How finding leads works', 'Skills': 'How skills work', 'Knowledge': 'How knowledge works', 'Workflows': 'How workflows work', 'Apps': 'How apps connect',
-           'Chrome extension': 'How the Chrome extension works', 'Developers': 'How the API works', 'Customer success': 'How customer success teams use Omniscient', 'Agencies': 'How agencies use Omniscient', 'Founders': 'How founders use Omniscient'}
+           'Chrome extension': 'How the Chrome extension works', 'WhatsApp': 'How WhatsApp works', 'Developers': 'How the API works', 'Customer success': 'How customer success teams use Omniscient', 'Agencies': 'How agencies use Omniscient', 'Founders': 'How founders use Omniscient'}
     title = P.get('rows_title') or HOW.get(name) or {'Teams': f'How {name.lower()} teams use Omniscient', 'Trust': 'How we protect your data'}.get(group, f'How {name} works')
     body = f'''<main id="top">
 <section class="phero">
