@@ -67,7 +67,7 @@ Posts are Markdown files in `blog/_src/`. `tools/blog.mjs` (Node 22, no npm pack
    ground with no outer frame (the page rounds it and adds the shadow), a small gray Inter label over a one-tone
    title, light #EBEBEB lines, rounded boxes, dark gray (#333333) for marks and bars, and black (#0A0A0A) only for
    Omniscient or the one thing that matters. No green. Shots use `var(--frame)` for lines and `var(--solid)` for dark fills.
-3. Run `node tools/blog.mjs <slug>` and fix what it prints. Preview at http://localhost:8000/blog/<slug>/.
+3. Run `node tools/chart-skin.mjs <slug>` to put new charts on the Checker field with raised cards and tool logos. Then run `node tools/blog.mjs <slug>` and fix what it prints. Preview at http://localhost:8000/blog/<slug>/.
 4. Run `node tools/blog.mjs --all`, so the index, the related posts on other pages and `sitemap.xml` pick it up.
 5. Commit the `.md` file, `blog/<slug>/`, `blog/index.html`, `sitemap.xml` and `assets/blog/<slug>/` (with the
    `cover.svg` and `og.png` the build writes).

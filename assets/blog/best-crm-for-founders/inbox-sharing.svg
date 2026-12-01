@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" width="720" height="620" role="img" aria-labelledby="t d" font-family="Inter, system-ui, sans-serif">
-<title id="t">What a teammate sees from your inbox in Omniscient</title>
-<desc id="d">Each connected inbox has one of three sharing rules. Full access shows teammates who and when, the subject and preview, Otto's facts and the quotes behind them. Who and when only shows who you emailed or met and when, plus Otto's facts without their quotes. Only me shows teammates nothing from that inbox. Separately, people whose emails or domains are on your do not track list are never synced from your inbox.</desc>
-<rect width="720" height="620" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 792 692" width="792" height="692" role="img" aria-labelledby="t d" font-family="Inter, system-ui, sans-serif" data-skin="1"><defs><filter id="sk-s" x="-10%" y="-20%" width="120%" height="150%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="1" stdDeviation="0.8" flood-color="#000" flood-opacity=".08"></feDropShadow><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000" flood-opacity=".06"></feDropShadow></filter></defs><title id="t">What a teammate sees from your inbox in Omniscient</title><desc id="d">Each connected inbox has one of three sharing rules. Full access shows teammates who and when, the subject and preview, Otto's facts and the quotes behind them. Who and when only shows who you emailed or met and when, plus Otto's facts without their quotes. Only me shows teammates nothing from that inbox. Separately, people whose emails or domains are on your do not track list are never synced from your inbox.</desc><g><rect width="792" height="692" fill="#fafafa"></rect><rect x="6" y="42" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.09"></rect><rect x="6" y="78" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.11"></rect><rect x="6" y="150" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.11"></rect><rect x="6" y="186" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.05"></rect><rect x="6" y="222" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.09"></rect><rect x="6" y="258" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.04"></rect><rect x="6" y="330" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.07"></rect><rect x="6" y="366" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.12"></rect><rect x="6" y="474" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.07"></rect><rect x="6" y="510" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.07"></rect><rect x="6" y="546" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.05"></rect><rect x="6" y="582" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.08"></rect><rect x="6" y="618" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.10"></rect><rect x="6" y="654" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.07"></rect><rect x="24" y="240" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.04"></rect><rect x="24" y="420" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.05"></rect><rect x="24" y="456" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.05"></rect><rect x="24" y="492" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.05"></rect><rect x="60" y="24" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.05"></rect><rect x="60" y="672" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.09"></rect><rect x="96" y="672" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.06"></rect><rect x="132" y="24" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.05"></rect><rect x="132" y="672" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.10"></rect><rect x="168" y="672" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.06"></rect><rect x="186" y="6" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.07"></rect><rect x="204" y="24" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.05"></rect><rect x="222" y="6" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.07"></rect><rect x="222" y="654" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.04"></rect><rect x="240" y="672" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.10"></rect><rect x="276" y="672" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.09"></rect><rect x="294" y="6" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.09"></rect><rect x="330" y="6" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.05"></rect><rect x="348" y="24" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.05"></rect><rect x="348" y="672" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.08"></rect><rect x="384" y="672" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.08"></rect><rect x="402" y="6" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.10"></rect><rect x="420" y="672" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.10"></rect><rect x="438" y="6" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.05"></rect><rect x="438" y="654" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.05"></rect><rect x="456" y="672" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.06"></rect><rect x="492" y="672" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.07"></rect><rect x="510" y="6" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.07"></rect><rect x="528" y="672" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.8"></rect><rect x="546" y="6" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.11"></rect><rect x="564" y="24" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.04"></rect><rect x="564" y="672" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.07"></rect><rect x="582" y="654" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.04"></rect><rect x="636" y="672" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.05"></rect><rect x="654" y="6" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.05"></rect><rect x="672" y="672" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.04"></rect><rect x="690" y="6" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.07"></rect><rect x="708" y="24" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.05"></rect><rect x="708" y="672" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.07"></rect><rect x="726" y="654" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.04"></rect><rect x="744" y="672" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.07"></rect><rect x="762" y="6" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.07"></rect><rect x="762" y="114" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.07"></rect><rect x="762" y="258" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.06"></rect><rect x="762" y="330" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.06"></rect><rect x="762" y="474" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.05"></rect><rect x="762" y="654" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.05"></rect><rect x="780" y="24" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.08"></rect><rect x="780" y="96" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.14"></rect><rect x="780" y="168" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.07"></rect><rect x="780" y="204" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.8"></rect><rect x="780" y="240" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.12"></rect><rect x="780" y="276" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.10"></rect><rect x="780" y="312" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.06"></rect><rect x="780" y="384" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.07"></rect><rect x="780" y="456" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.11"></rect><rect x="780" y="528" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.08"></rect><rect x="780" y="564" width="12" height="12" rx="2.5" fill="#0a0a0a" fill-opacity="0.07"></rect></g><g transform="translate(36 36)">
+
+
+
 <text x="32" y="48" font-family="Inter, system-ui, sans-serif" font-size="19" fill="#737373">Inbox sharing</text>
 <text x="32" y="88" font-size="30" font-weight="500" fill="#171717">What a teammate sees <tspan fill="#171717">from your inbox</tspan></text>
 
-<rect x="32.5" y="120.5" width="655" height="71" fill="#f5f5f5" rx="4"/>
-<rect x="32.5" y="120.5" width="655" height="327" fill="none" stroke="#ebebeb" rx="10"/>
-<line x1="32" y1="192.5" x2="688" y2="192.5" stroke="#8a8a85"/>
-<line x1="260.5" y1="121" x2="260.5" y2="448" stroke="#ebebeb"/>
-<line x1="403.5" y1="121" x2="403.5" y2="448" stroke="#ebebeb"/>
-<line x1="546.5" y1="121" x2="546.5" y2="448" stroke="#ebebeb"/>
-<line x1="33" y1="256.5" x2="687" y2="256.5" stroke="#ebebeb"/>
-<line x1="33" y1="320.5" x2="687" y2="320.5" stroke="#ebebeb"/>
-<line x1="33" y1="384.5" x2="687" y2="384.5" stroke="#ebebeb"/>
+<rect x="32.5" y="120.5" width="655" height="71" fill="#f5f5f5" rx="4"></rect>
+<rect x="32.5" y="120.5" width="655" height="327" fill="none" stroke="#ebebeb" rx="10"></rect>
+<line x1="32" y1="192.5" x2="688" y2="192.5" stroke="#8a8a85"></line>
+<line x1="260.5" y1="121" x2="260.5" y2="448" stroke="#ebebeb"></line>
+<line x1="403.5" y1="121" x2="403.5" y2="448" stroke="#ebebeb"></line>
+<line x1="546.5" y1="121" x2="546.5" y2="448" stroke="#ebebeb"></line>
+<line x1="33" y1="256.5" x2="687" y2="256.5" stroke="#ebebeb"></line>
+<line x1="33" y1="320.5" x2="687" y2="320.5" stroke="#ebebeb"></line>
+<line x1="33" y1="384.5" x2="687" y2="384.5" stroke="#ebebeb"></line>
 
 <text x="48" y="163" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#737373">Sharing rule</text>
 <text x="332" y="163" text-anchor="middle" font-size="18" font-weight="600" fill="#171717">Full access</text>
@@ -27,33 +27,33 @@
 <text x="48" y="422" font-size="19" fill="#171717">Quotes behind facts</text>
 
 <g stroke="#8a8a85">
-  <rect x="322.5" y="214.5" width="19" height="19" fill="#0a0a0a" rx="5"/>
-  <rect x="465.5" y="214.5" width="19" height="19" fill="#0a0a0a" rx="5"/>
-  <rect x="322.5" y="278.5" width="19" height="19" fill="#0a0a0a" rx="5"/>
-  <rect x="322.5" y="342.5" width="19" height="19" fill="#0a0a0a" rx="5"/>
-  <rect x="465.5" y="342.5" width="19" height="19" fill="#0a0a0a" rx="5"/>
-  <rect x="322.5" y="406.5" width="19" height="19" fill="#0a0a0a" rx="5"/>
+  <rect x="322.5" y="214.5" width="19" height="19" fill="#0a0a0a" rx="5"></rect>
+  <rect x="465.5" y="214.5" width="19" height="19" fill="#0a0a0a" rx="5"></rect>
+  <rect x="322.5" y="278.5" width="19" height="19" fill="#0a0a0a" rx="5"></rect>
+  <rect x="322.5" y="342.5" width="19" height="19" fill="#0a0a0a" rx="5"></rect>
+  <rect x="465.5" y="342.5" width="19" height="19" fill="#0a0a0a" rx="5"></rect>
+  <rect x="322.5" y="406.5" width="19" height="19" fill="#0a0a0a" rx="5"></rect>
 </g>
 <g fill="none" stroke="#8a8a85" stroke-width="2">
-  <path d="M327 224.5l4 4 7-8"/>
-  <path d="M470 224.5l4 4 7-8"/>
-  <path d="M327 288.5l4 4 7-8"/>
-  <path d="M327 352.5l4 4 7-8"/>
-  <path d="M470 352.5l4 4 7-8"/>
-  <path d="M327 416.5l4 4 7-8"/>
+  <path d="M327 224.5l4 4 7-8"></path>
+  <path d="M470 224.5l4 4 7-8"></path>
+  <path d="M327 288.5l4 4 7-8"></path>
+  <path d="M327 352.5l4 4 7-8"></path>
+  <path d="M470 352.5l4 4 7-8"></path>
+  <path d="M327 416.5l4 4 7-8"></path>
 </g>
 <g stroke="#a3a3a3" stroke-width="2">
-  <line x1="609" y1="224" x2="625" y2="224"/>
-  <line x1="467" y1="288" x2="483" y2="288"/>
-  <line x1="609" y1="288" x2="625" y2="288"/>
-  <line x1="609" y1="352" x2="625" y2="352"/>
-  <line x1="467" y1="416" x2="483" y2="416"/>
-  <line x1="609" y1="416" x2="625" y2="416"/>
+  <line x1="609" y1="224" x2="625" y2="224"></line>
+  <line x1="467" y1="288" x2="483" y2="288"></line>
+  <line x1="609" y1="288" x2="625" y2="288"></line>
+  <line x1="609" y1="352" x2="625" y2="352"></line>
+  <line x1="467" y1="416" x2="483" y2="416"></line>
+  <line x1="609" y1="416" x2="625" y2="416"></line>
 </g>
 
-<rect x="32.5" y="472.5" width="655" height="83" fill="#ffffff" stroke="#ebebeb" rx="10"/>
+<rect x="32.5" y="472.5" width="655" height="83" fill="#ffffff" stroke="#000" rx="10" filter="url(#sk-s)" stroke-opacity="0.06"></rect>
 <text x="48" y="506" font-size="19" font-weight="600" fill="#171717">Do not track list</text>
 <text x="48" y="536" font-size="17" fill="#737373">People at the emails and domains you add never sync from your inbox</text>
 
 <text x="32" y="596" font-size="16" fill="#737373">From Omniscient's inbox settings. Only an inbox's owner can change its rule.</text>
-</svg>
+</g></svg>
