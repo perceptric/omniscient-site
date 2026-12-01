@@ -212,6 +212,33 @@
 .bl-site .bl-browser { border-radius: var(--r-lg); }
 .bl-body .bl-shot .band { padding: 28px; }
 .bl-body .bl-shot .app { min-height: 0; }
+/* Product shots on a starry black stage, as on the product pages (docs/brand.md: dark product shots on starry black
+   stages): a night sky, a soft horizon glowing under the window, and the app window lifted above it. */
+.bl-body .bl-shot .band.b-gray {
+  padding: 48px 44px 56px; border: 0; border-radius: 22px; isolation: isolate;
+  background: radial-gradient(120% 80% at 50% -10%, #0b0c14 0, #05050a 45%, #020203 100%);
+}
+.bl-body .bl-shot .band.b-gray::before {
+  mix-blend-mode: normal; opacity: .75; z-index: 0;
+  background-image:
+    radial-gradient(1px 1px at 12% 18%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 78% 12%, #fff 50%, transparent 51%),
+    radial-gradient(1.4px 1.4px at 34% 8%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 91% 38%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 6% 62%, #fff 50%, transparent 51%), radial-gradient(1.2px 1.2px at 58% 4%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 22% 44%, rgba(255,255,255,.6) 50%, transparent 51%), radial-gradient(1px 1px at 66% 28%, rgba(255,255,255,.6) 50%, transparent 51%),
+    radial-gradient(1px 1px at 96% 72%, rgba(255,255,255,.7) 50%, transparent 51%), radial-gradient(1px 1px at 3% 88%, rgba(255,255,255,.7) 50%, transparent 51%),
+    radial-gradient(1px 1px at 45% 22%, rgba(255,255,255,.5) 50%, transparent 51%), radial-gradient(1.3px 1.3px at 85% 90%, #fff 50%, transparent 51%);
+}
+.bl-body .bl-shot .band.b-gray::after {
+  content: ""; position: absolute; left: -25%; right: -25%; top: 62%; height: 120%; border-radius: 50%; z-index: 0; pointer-events: none;
+  background: radial-gradient(60% 40% at 50% 0, #1b1d2b 0, #0a0a10 60%, #050507 100%);
+  box-shadow: 0 -1px 0 rgba(170,178,255,.35), 0 -24px 70px rgba(120,130,230,.28);
+}
+.bl-body .bl-shot .band.b-gray > * { z-index: 1; }
+.bl-body .bl-shot .band.b-gray .app {
+  border: 0; border-radius: 14px; overflow: hidden;
+  box-shadow: 0 0 0 1px rgba(255,255,255,.1), 0 2px 4px rgba(0,0,0,.4), 0 40px 90px -30px rgba(0,0,0,.9), 0 0 80px rgba(130,140,255,.14);
+}
+@media (max-width: 640px) { .bl-body .bl-shot .band.b-gray { padding: 20px 14px 28px; border-radius: 16px; } }
 
 /* ═══ Decision trees (```tree): a question on top, labeled branches, tool cards at the ends ═══
    Stacked by default: each question's branches hang under it on a rail. From 784px a question whose branches fit side
