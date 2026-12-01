@@ -215,7 +215,7 @@
 /* Product shots on a starry black stage, as on the product pages (docs/brand.md: dark product shots on starry black
    stages): a night sky, a soft horizon glowing under the window, and the app window lifted above it. */
 .bl-body .bl-shot .band.b-gray {
-  padding: 48px 44px 56px; border: 0; border-radius: 22px; isolation: isolate;
+  padding: 14px 14px 0; border: 0; border-radius: 18px; isolation: isolate;
   background: radial-gradient(120% 80% at 50% -10%, #0b0c14 0, #05050a 45%, #020203 100%);
 }
 .bl-body .bl-shot .band.b-gray::before {
@@ -235,10 +235,10 @@
 }
 .bl-body .bl-shot .band.b-gray > * { z-index: 1; }
 .bl-body .bl-shot .band.b-gray .app {
-  border: 0; border-radius: 14px; overflow: hidden;
+  border: 0; border-radius: 12px 12px 0 0; overflow: hidden;
   box-shadow: 0 0 0 1px rgba(255,255,255,.1), 0 2px 4px rgba(0,0,0,.4), 0 40px 90px -30px rgba(0,0,0,.9), 0 0 80px rgba(130,140,255,.14);
 }
-@media (max-width: 640px) { .bl-body .bl-shot .band.b-gray { padding: 20px 14px 28px; border-radius: 16px; } }
+@media (max-width: 640px) { .bl-body .bl-shot .band.b-gray { padding: 8px 8px 0; border-radius: 14px; } }
 
 /* ═══ Decision trees (```tree): a question on top, labeled branches, tool cards at the ends ═══
    Stacked by default: each question's branches hang under it on a rail. From 784px a question whose branches fit side
