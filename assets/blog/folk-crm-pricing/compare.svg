@@ -12,10 +12,10 @@
 <text x="440" y="204" font-size="18" font-weight="500" fill="#171717">$240</text>
 <line x1="32" x2="688" y1="224" y2="224" stroke="#ebebeb"/>
 <text x="32" y="255" font-size="18" fill="#171717">Omniscient Starter</text>
-<rect x="270" y="236" width="63" height="26" rx="6" fill="#0C8C5E"/>
+<rect x="270" y="236" width="63" height="26" rx="6" fill="#0a0a0a"/>
 <text x="345" y="256" font-size="18" font-weight="500" fill="#171717">$95</text>
 <text x="32" y="307" font-size="18" fill="#171717">Omniscient Pro</text>
-<rect x="270" y="288" width="162" height="26" rx="6" fill="#0C8C5E"/>
+<rect x="270" y="288" width="162" height="26" rx="6" fill="#0a0a0a"/>
 <text x="444" y="308" font-size="18" font-weight="500" fill="#171717">$245</text>
 <line x1="32" x2="688" y1="328" y2="328" stroke="#ebebeb"/>
 <text x="32" y="359" font-size="18" fill="#171717">Attio Plus</text>

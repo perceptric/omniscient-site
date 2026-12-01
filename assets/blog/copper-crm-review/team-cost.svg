@@ -15,13 +15,13 @@
 <text x="596" y="283" font-size="19" font-weight="500" fill="#171717">$495</text>
 <line x1="32" x2="688" y1="310" y2="310" stroke="#ebebeb"/>
 <text x="32" y="346" font-size="19" fill="#171717">Omniscient Starter</text>
-<rect x="260" y="326" width="62" height="28" rx="6" fill="#0C8C5E"/>
+<rect x="260" y="326" width="62" height="28" rx="6" fill="#0a0a0a"/>
 <text x="334" y="347" font-size="19" font-weight="500" fill="#171717">$95</text>
 <text x="32" y="410" font-size="19" fill="#171717">Omniscient Pro</text>
-<rect x="260" y="390" width="160" height="28" rx="6" fill="#0C8C5E"/>
+<rect x="260" y="390" width="160" height="28" rx="6" fill="#0a0a0a"/>
 <text x="432" y="411" font-size="19" font-weight="500" fill="#171717">$245</text>
 <text x="32" y="474" font-size="19" fill="#171717">Omniscient Business</text>
-<rect x="260" y="454" width="324" height="28" rx="6" fill="#0C8C5E"/>
+<rect x="260" y="454" width="324" height="28" rx="6" fill="#0a0a0a"/>
 <text x="596" y="475" font-size="19" font-weight="500" fill="#171717">$495</text>
 <text x="32" y="550" font-size="18" fill="#737373">From copper.com/pricing and tryomniscient.com, November 2026.</text>
 </svg>

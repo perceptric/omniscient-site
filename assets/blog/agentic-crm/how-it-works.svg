@@ -16,7 +16,7 @@
 <text x="56" y="366" font-size="21" font-weight="500" fill="#171717">Agent</text>
 <text x="56" y="392" font-size="18" fill="#737373">Runs the skill on the memory and does the work</text>
 <path d="M360 412 v20 m-7 -8 l7 8 l7 -8" fill="none" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="32.5" y="436.5" width="655" height="76" rx="12" fill="#0C8C5E" stroke="#0C8C5E"/>
+<rect x="32.5" y="436.5" width="655" height="76" rx="12" fill="#0a0a0a" stroke="#0a0a0a"/>
 <text x="56" y="470" font-size="21" font-weight="500" fill="#ffffff">You</text>
-<text x="56" y="496" font-size="18" fill="#e6f4ee">Accept or skip each change before it lands</text>
+<text x="56" y="496" font-size="18" fill="#d4d4d4">Accept or skip each change before it lands</text>
 </svg>

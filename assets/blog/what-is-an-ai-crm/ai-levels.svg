@@ -13,7 +13,7 @@
 <rect x="32.5" y="316.5" width="580" height="76" rx="12" fill="#f5f5f5" stroke="#ebebeb"/>
 <text x="56" y="350" font-size="21" font-weight="500" fill="#171717">Automation</text>
 <text x="56" y="376" font-size="17" fill="#737373">Fills fields and logs activity from email and calls</text>
-<rect x="32.5" y="412.5" width="655" height="76" rx="12" fill="#0C8C5E" stroke="#0C8C5E"/>
+<rect x="32.5" y="412.5" width="655" height="76" rx="12" fill="#0a0a0a" stroke="#0a0a0a"/>
 <text x="56" y="446" font-size="21" font-weight="500" fill="#ffffff">Agents</text>
-<text x="56" y="472" font-size="17" fill="#e6f4ee">Runs whole jobs, like lead lists and call recaps</text>
+<text x="56" y="472" font-size="17" fill="#d4d4d4">Runs whole jobs, like lead lists and call recaps</text>
 </svg>

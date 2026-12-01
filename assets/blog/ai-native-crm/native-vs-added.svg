@@ -4,7 +4,7 @@
 <rect width="720" height="530" fill="#ffffff"/>
 <text x="32" y="48" font-size="19" fill="#737373">Where the AI sits</text>
 <text x="32" y="88" font-size="30" font-weight="500" fill="#171717">Added on top vs built in</text>
-<text x="32" y="138" font-size="18" font-weight="500" fill="#404040">AI-added CRM</text><text x="372" y="138" font-size="18" font-weight="500" fill="#0C8C5E">AI-native CRM</text>
+<text x="32" y="138" font-size="18" font-weight="500" fill="#404040">AI-added CRM</text><text x="372" y="138" font-size="18" font-weight="500" fill="#0a0a0a">AI-native CRM</text>
 <rect x="32.5" y="156.5" width="316" height="72" rx="12" fill="#ffffff" stroke="#ebebeb"/>
 <text x="52" y="187" font-size="19" font-weight="500" fill="#171717">Reps type it in</text>
 <text x="52" y="211" font-size="16" fill="#737373">Fields filled by hand</text>
@@ -32,7 +32,7 @@
 <rect x="32.5" y="444.5" width="316" height="72" rx="12" fill="#ffffff" stroke="#ebebeb"/>
 <text x="52" y="475" font-size="19" font-weight="500" fill="#171717">Reps update fields</text>
 <text x="52" y="499" font-size="16" fill="#737373">Busy work stays with people</text>
-<rect x="372.5" y="444.5" width="316" height="72" rx="12" fill="#0C8C5E" stroke="#0C8C5E"/>
+<rect x="372.5" y="444.5" width="316" height="72" rx="12" fill="#0a0a0a" stroke="#0a0a0a"/>
 <text x="392" y="475" font-size="19" font-weight="500" fill="#ffffff">You accept changes</text>
-<text x="392" y="499" font-size="16" fill="#e6f4ee">Proof behind each one</text>
+<text x="392" y="499" font-size="16" fill="#d4d4d4">Proof behind each one</text>
 </svg>

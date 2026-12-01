@@ -1,4 +1,5 @@
-// Blog covers in the calm style (docs/brand.md in the app repo): no words, an off-white dot grid, one ring around a
+// Blog covers in the black and white brand (docs/brand.md in the app repo): no words, the Checker field behind a product
+// scene for each post type (see Brand scenes below). Older scenes kept below for reference: an off-white dot grid, one ring around a
 // center tile, and the post's tools, features or steps on the ring (see Orbit scenes below). Each post gets a scene from its type and slug: an orbit of alternatives around the tool they replace,
 // two tools face to face, a ranked list in a product window, or a scene drawn for the topic (limits, pricing,
 // safety, data entry, sync). Logos come from tools/cover-logos.json (built from assets/blog/logos and the vector marks
@@ -780,27 +781,202 @@ function guideScene(k) {
   return out;
 }
 
+// ─── Brand scenes (December 2026) ────────────────────────────────────────────────────────────────────────────────
+// The new brand (docs/brand.md in the app repo): black and white, black as the one accent, the Checker logo.
+// Every cover sits on the Checker field: square cells on a checkerboard that fill in toward the edges and leave
+// the middle clear, with a few black cells. On it sits a product scene for the post type, built from the app's
+// parts: windows, rows, quarter marks, real logos on raised tiles, Otto. Exactly one black hero per cover.
+
+function checkerField(k, rnd, tone = "paper") {
+  const night = tone === "night";
+  const step = 30, cell = 22;
+  const cols = Math.ceil(W / step) + 1, rows = Math.ceil(H / step) + 1;
+  const ox = (W - (cols - 1) * step - cell) / 2, oy = (H - (rows - 1) * step - cell) / 2;
+  let out = `<rect width="${W}" height="${H}" fill="${night ? "#0a0a0a" : "#fafafa"}"/>`;
+  if (night) out += `<circle cx="${W / 2}" cy="${H / 2}" r="420" fill="#262626" opacity=".55" filter="url(#${k.id}-b)"/>`;
+  for (let i = 0; i < cols; i++) for (let j = 0; j < rows; j++) {
+    if ((i + j) % 2) continue;
+    const x = ox + i * step, y = oy + j * step;
+    const dx = (x + cell / 2 - W / 2) / (W * 0.5), dy = (y + cell / 2 - H / 2) / (H * 0.56);
+    const e = Math.min(1, Math.max(0, (Math.sqrt(dx * dx + dy * dy) - 0.72) / 0.42));
+    if (rnd() > 0.03 + e * 0.78) continue;
+    const hero = rnd() < 0.06 * e;
+    const a = hero ? (night ? 0.85 : 0.8) : (night ? 0.12 + rnd() * 0.24 * e : 0.04 + rnd() * 0.1 * Math.max(0.3, e));
+    const fill = night ? (hero ? "#ffffff" : "#ffffff") : "#0a0a0a";
+    out += `<rect x="${f1(x)}" y="${f1(y)}" width="${cell}" height="${cell}" rx="3" fill="${fill}" fill-opacity="${f1(a * 100) / 100}"/>`;
+  }
+  if (night) for (let i = 0; i < 40; i++) out += `<circle cx="${f1(rnd() * W)}" cy="${f1(rnd() * H)}" r="${f1(0.6 + rnd() * 1.2)}" fill="#fff" opacity="${f1((0.2 + rnd() * 0.5) * 100) / 100}"/>`;
+  return out;
+}
+
+// A small black badge with a white check.
+const blackCheck = (cx, cy, r = 12) => `<circle cx="${f1(cx)}" cy="${f1(cy)}" r="${f1(r + 3)}" fill="#fff"/><circle cx="${f1(cx)}" cy="${f1(cy)}" r="${f1(r)}" fill="#0a0a0a"/><path d="M${f1(cx - r * 0.42)} ${f1(cy + r * 0.02)} l${f1(r * 0.3)} ${f1(r * 0.3)} l${f1(r * 0.56)} ${f1(-r * 0.6)}" fill="none" stroke="#fff" stroke-width="${f1(r * 0.2)}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const win = (k, x, y, w, h) => windowFrame(k, x, y, w, h);
+const pill = (x, y, w, h, fill) => `<rect x="${f1(x)}" y="${f1(y)}" width="${f1(w)}" height="${f1(h)}" rx="${f1(h / 2)}" fill="${fill}"/>`;
+const stars = (k, x, y, n, s = 18) => Array.from({ length: 5 }, (_, i) => `<path transform="translate(${f1(x + i * (s + 5))} ${f1(y)}) scale(${f1(s / 24)})" d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.9L12 17.6 5.9 20.9l1.2-6.9-5-4.8 6.9-.9z" fill="${i < n ? "#0a0a0a" : "#e4e4e2"}"/>`).join("");
+
+// Best-of lists: a ranked list window with Omniscient picked, a score card and a chart card.
+function brandList(k, rnd, { tools }) {
+  const list = firstOmni(tools).slice(0, 5);
+  const x = 150, y = 92, w = 560, h = 446;
+  let out = win(k, x, y, w, h);
+  const rowH = 76;
+  list.forEach((d, i) => {
+    const ry = y + 60 + i * rowH, mid = ry + rowH / 2 - 4;
+    if (i === 0) out += `<rect x="${x + 12}" y="${ry}" width="${w - 24}" height="${rowH - 8}" rx="14" fill="#f2f2f2"/>`;
+    else out += `<line x1="${x + 28}" y1="${ry - 4}" x2="${x + w - 28}" y2="${ry - 4}" stroke="${C.line}"/>`;
+    out += `<rect x="${x + 30}" y="${mid - 12}" width="24" height="24" rx="7" fill="${i === 0 ? "#0a0a0a" : C.s2}"/>` + `<text x="${x + 42}" y="${mid + 5}" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="${i === 0 ? "#fff" : C.meta}">${i + 1}</text>`;
+    out += k.tile(x + 98, mid, 46, d);
+    out += k.bar(x + 140, mid - 11, 150 + rnd() * 70, 10, i === 0 ? "#0a0a0a" : "#d8d8d5") + k.bar(x + 140, mid + 6, 90 + rnd() * 110, 8, i === 0 ? "#cfcfcc" : C.bar2);
+    out += k.quarters(x + w - 52, mid, 26, Math.max(1, 4 - Math.floor(i / 1.5)));
+    if (i === 0) out += blackCheck(x + w - 18, ry + 2, 11);
+  });
+  // Score card.
+  out += k.card(770, 120, 300, 176, 18, { big: true });
+  out += k.quarters(822, 178, 54, 4) + k.bar(866, 160, 120, 12, "#0a0a0a") + k.bar(866, 184, 84, 9, C.bar);
+  out += stars(k, 798, 236, 5, 22);
+  // Chart card: one black bar.
+  out += k.card(770, 326, 300, 196, 18, { big: true });
+  const hs = [54, 78, 66, 96, 120, 88];
+  hs.forEach((hh, i) => { out += `<rect x="${800 + i * 42}" y="${f1(494 - hh)}" width="26" height="${hh}" rx="6" fill="${i === 4 ? "#0a0a0a" : "#e4e4e2"}"/>`; });
+  out += k.bar(800, 350, 100, 10, "#d8d8d5");
+  return out;
+}
+
+// Alternatives: the tool they replace, a swap button and Omniscient picked, two columns of bars, the others on a tray.
+function brandAlternatives(k, rnd, { subject, tools }) {
+  const others = tools.filter((d) => d !== subject && d !== "tryomniscient.com" && known(d)).slice(0, 6);
+  let out = halo(k, 430, 220, subject, 120);
+  out += k.tile(430, 220, 150, subject, { big: true });
+  out += k.omni(770, 220, 150, { glow: true, big: true }) + blackCheck(838, 152, 15);
+  out += `<circle cx="600" cy="220" r="32" fill="#fff" filter="url(#${k.id}-s)"/><circle cx="600" cy="220" r="31.5" fill="none" stroke="#000" stroke-opacity=".06"/>` + k.icon("arrows", 587, 207, 26, C.ink, 2);
+  for (let i = 0; i < 4; i++) {
+    const yy = 336 + i * 30;
+    out += k.bar(500 - (90 + ((i * 37) % 60)), yy, 90 + ((i * 37) % 60), 14, "#d8d8d5");
+    out += `<circle cx="600" cy="${yy + 7}" r="5" fill="#d8d8d5"/>`;
+    out += k.bar(700, yy, 130 + ((i * 29) % 70), 14, "#0a0a0a");
+  }
+  const tw = others.length * 70 + 28;
+  if (others.length) { out += k.card(600 - tw / 2, 476, tw, 86, 43, { big: true }); others.forEach((d, i) => (out += k.tile(600 - tw / 2 + 49 + i * 70, 519, 50, d))); }
+  return out;
+}
+
+// Versus: two tools face to face, a swap chip, and a comparison card with checks.
+function brandVersus(k, rnd, { a, b }) {
+  let out = halo(k, 400, 200, a, 120) + halo(k, 800, 200, b, 120);
+  out += k.tile(400, 196, 150, a, { big: true }) + k.tile(800, 196, 150, b, { big: true });
+  out += `<circle cx="600" cy="196" r="32" fill="#fff" filter="url(#${k.id}-s)"/>` + k.icon("arrows", 587, 183, 26, C.ink, 2);
+  out += k.card(250, 316, 700, 236, 20, { big: true });
+  for (let i = 0; i < 4; i++) {
+    const yy = 350 + i * 50;
+    if (i) out += `<line x1="274" y1="${yy - 12}" x2="926" y2="${yy - 12}" stroke="${C.line}"/>`;
+    out += k.bar(280, yy + 6, 120 + ((i * 31) % 50), 10, "#d8d8d5");
+    const leftOn = i % 2 === 0, rightOn = true;
+    out += leftOn ? `<circle cx="590" cy="${yy + 11}" r="11" fill="#e4e4e2"/><path d="M585 ${yy + 11} l4 4 l7 -8" fill="none" stroke="#737373" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>` : `<rect x="580" y="${yy + 9}" width="20" height="4" rx="2" fill="#e4e4e2"/>`;
+    out += rightOn ? blackCheck(820, yy + 11, 11) : "";
+  }
+  return out;
+}
+
+// Review: the tool's product window (a pipeline board), its logo on top, a rating card and feature chips.
+function brandReview(k, rnd, { subject }) {
+  const x = 150, y = 112, w = 620, h = 418;
+  let out = win(k, x, y, w, h);
+  const cw = (w - 48 - 2 * 16) / 3;
+  for (let c = 0; c < 3; c++) {
+    const cx = x + 24 + c * (cw + 16);
+    out += k.bar(cx, y + 66, 80, 10, "#d8d8d5") + `<circle cx="${cx + cw - 10}" cy="${y + 71}" r="8" fill="${C.s2}"/>`;
+    for (let r = 0; r < [3, 2, 2][c]; r++) {
+      const yy = y + 94 + r * 104;
+      const hot = c === 1 && r === 0;
+      out += k.card(cx, yy, cw, 88, 14, { ring: hot ? "#0a0a0a" : "#000", ringOpacity: hot ? 0.9 : 0.06 });
+      out += k.face(cx + 28, yy + 30, 15, ["#e2effd", "#ededeb", "#ffe9cc", "#e9e3fd"][(r + c) % 4], ["#1e4f9a", "#404040", "#9a3412", "#5429d6"][(r + c) % 4]);
+      out += k.bar(cx + 52, yy + 22, 80 + ((r * 23 + c * 11) % 40), 9, hot ? "#0a0a0a" : "#d8d8d5") + k.bar(cx + 52, yy + 38, 56, 7, C.bar2);
+      out += pill(cx + 16, yy + 60, 58, 16, ["#e3f4ec", "#e2effd", "#ffe9cc"][(r + c) % 3]);
+    }
+  }
+  out += halo(k, x + 44, y + 40, subject, 90) + k.tile(x + 44, y + 40, 92, subject, { big: true });
+  // Rating card.
+  out += k.card(820, 132, 260, 150, 18, { big: true });
+  out += stars(k, 848, 166, 4, 26) + k.bar(848, 214, 150, 10, "#0a0a0a") + k.bar(848, 236, 110, 8, C.bar);
+  // Feature chips.
+  ["mail", "calendar", "trend"].forEach((ic, i) => {
+    const yy = 312 + i * 76;
+    out += k.card(820, yy, 260, 60, 14);
+    out += `<rect x="836" y="${yy + 12}" width="36" height="36" rx="10" fill="${C.s2}"/>` + k.icon(ic, 844, yy + 20, 20, C.ink, 2);
+    out += k.bar(886, yy + 20, 110 + i * 20, 9, "#d8d8d5") + k.bar(886, yy + 36, 70, 7, C.bar2);
+  });
+  return out;
+}
+
+// Pricing: the tool's logo, three plan cards with the middle one picked in black, and a team bill card.
+function brandPricing(k, rnd, { subject }) {
+  let out = halo(k, 220, 160, subject, 90) + k.tile(220, 160, 110, subject, { big: true });
+  const plans = [[330, 150, 300], [560, 120, 360], [790, 150, 300]];
+  plans.forEach(([px, py, ph], i) => {
+    const pick = i === 1, pw = 200;
+    out += k.card(px, py, pw, ph, 20, { big: true, ring: pick ? "#0a0a0a" : "#000", ringOpacity: pick ? 1 : 0.06 });
+    out += k.bar(px + 24, py + 30, 70, 10, pick ? "#0a0a0a" : "#d8d8d5");
+    out += k.bar(px + 24, py + 62, 96 + i * 8, 26, pick ? "#0a0a0a" : "#cfcfcc", 8) + k.bar(px + 128 + i * 8, py + 76, 36, 9, C.bar);
+    for (let r = 0; r < (pick ? 5 : 4); r++) {
+      const yy = py + 120 + r * 34;
+      out += `<circle cx="${px + 32}" cy="${yy + 4}" r="7" fill="${pick ? "#0a0a0a" : "#e4e4e2"}"/>` + k.bar(px + 48, yy, 100 + ((r * 19 + i * 7) % 40), 8, C.bar);
+    }
+    out += pill(px + 24, py + ph - 52, pw - 48, 32, pick ? "#0a0a0a" : C.s2);
+    if (pick) out += blackCheck(px + pw - 8, py + 8, 13);
+  });
+  return out;
+}
+
+// Guides: a dark stage with Otto at work on a record: suggested fields with proof, and the accept button.
+function brandGuide(k, rnd, { tools }) {
+  let out = "";
+  // Chat card with Otto.
+  out += k.card(150, 120, 380, 390, 22, { big: true });
+  out += k.otto(196, 168, 44) + k.bar(232, 158, 110, 11, "#0a0a0a") + k.bar(232, 178, 70, 8, C.bar);
+  out += `<rect x="236" y="220" width="266" height="54" rx="16" fill="#0a0a0a"/>` + k.bar(256, 238, 170, 9, "#525252") + k.bar(256, 254, 110, 7, "#3a3a3a");
+  out += `<rect x="176" y="292" width="300" height="118" rx="16" fill="${C.s2}"/>`;
+  for (let i = 0; i < 4; i++) out += k.bar(196, 314 + i * 22, [230, 190, 210, 150][i], 8, "#d4d4d1");
+  out += `<rect x="176" y="440" width="328" height="44" rx="22" fill="#fff" stroke="#000" stroke-opacity=".1"/>` + k.bar(198, 458, 140, 8, C.bar2) + `<circle cx="482" cy="462" r="15" fill="#0a0a0a"/>` + `<path d="M476 462h12M483 457l5 5-5 5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`;
+  // Record card with suggestions.
+  out += k.card(570, 96, 480, 438, 22, { big: true });
+  out += k.tile(620, 146, 52, "tryomniscient.com") + k.bar(660, 134, 160, 12, "#0a0a0a") + k.bar(660, 156, 100, 9, C.bar);
+  out += `<line x1="570" y1="196" x2="1050" y2="196" stroke="${C.line}"/>`;
+  for (let i = 0; i < 5; i++) {
+    const yy = 222 + i * 54;
+    out += k.bar(598, yy + 10, 80, 9, "#d8d8d5");
+    const sug = i === 1 || i === 2 || i === 3;
+    out += `<rect x="700" y="${yy - 4}" width="320" height="38" rx="10" fill="${sug ? "#f2f2f2" : C.s2}"/>`;
+    out += k.bar(716, yy + 10, sug ? 150 : 110, 9, sug ? "#0a0a0a" : "#d8d8d5");
+    if (sug) out += k.icon("sparkle", 990, yy + 6, 18, C.ink, 2);
+  }
+  out += pill(870, 490, 150, 34, "#0a0a0a") + k.bar(906, 503, 78, 8, "#5a5a5a");
+  return out;
+}
+
 export function coverArt({ slug, type = "", topic = "", title = "", body = "", tools: given }) {
   const id = `cv-${slug.replace(/[^a-z0-9]/gi, "").slice(0, 24)}`;
   const k = kit(id);
   const tools = given || toolsOf(body);
   const subjectOf = () => domainsIn(`${slug.replace(/-/g, " ")} ${title}`).find((d) => d !== "tryomniscient.com");
-  let art;
+  const rnd = rngFor(slug);
+  let art, tone = "paper";
   if (type === "versus" || / vs\.? /i.test(title)) {
     const [a, b] = domainsIn(title);
-    art = versusScene(k, { a: a || tools[0], b: b || tools[1] || "hubspot.com" });
+    art = brandVersus(k, rnd, { a: a || tools[0], b: b || tools[1] || "hubspot.com" });
   } else if (type === "review") {
-    art = reviewScene(k, { subject: subjectOf() || tools[0] });
+    art = brandReview(k, rnd, { subject: subjectOf() || tools[0] });
   } else if (type === "pricing") {
-    art = pricingScene(k, { subject: subjectOf() || tools[0] });
+    art = brandPricing(k, rnd, { subject: subjectOf() || tools[0] });
   } else if (type === "alternatives" || /alternatives/i.test(title)) {
-    art = alternativesScene(k, { subject: subjectOf() || tools[1], tools });
+    art = brandAlternatives(k, rnd, { subject: subjectOf() || tools[1], tools });
   } else if (type === "how-to") {
-    art = guideScene(k);
+    art = brandGuide(k, rnd, { tools });
+    tone = "night";
   } else {
-    art = listScene(k, { tools });
+    art = brandList(k, rnd, { tools });
   }
-  const bg = ground(k);
+  const bg = checkerField(k, rngFor(slug + "-field"), tone);
   return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
 <defs>${k.filters()}${k.defs.join("")}</defs>
 ${bg}

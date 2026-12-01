@@ -12,10 +12,10 @@
 <text x="578" y="215" font-size="19" font-weight="500" fill="#171717">$450</text>
 <line x1="32" x2="688" y1="238" y2="238" stroke="#ebebeb"/>
 <text x="32" y="274" font-size="19" fill="#171717">Omniscient Starter</text>
-<rect x="260" y="254" width="65" height="28" rx="6" fill="#0C8C5E"/>
+<rect x="260" y="254" width="65" height="28" rx="6" fill="#0a0a0a"/>
 <text x="337" y="275" font-size="19" font-weight="500" fill="#171717">$95</text>
 <text x="32" y="334" font-size="19" fill="#171717">Omniscient Pro</text>
-<rect x="260" y="314" width="167" height="28" rx="6" fill="#0C8C5E"/>
+<rect x="260" y="314" width="167" height="28" rx="6" fill="#0a0a0a"/>
 <text x="439" y="335" font-size="19" font-weight="500" fill="#171717">$245</text>
 <line x1="32" x2="688" y1="358" y2="358" stroke="#ebebeb"/>
 <text x="32" y="394" font-size="19" fill="#171717">Close Essentials</text>

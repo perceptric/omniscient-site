@@ -15,13 +15,13 @@
 <text x="610" y="283" font-size="19" font-weight="500" fill="#171717">$695</text>
 <line x1="32" x2="688" y1="310" y2="310" stroke="#ebebeb"/>
 <text x="32" y="346" font-size="19" fill="#171717">Omniscient Starter</text>
-<rect x="260" y="326" width="46" height="28" rx="6" fill="#0C8C5E"/>
+<rect x="260" y="326" width="46" height="28" rx="6" fill="#0a0a0a"/>
 <text x="318" y="347" font-size="19" font-weight="500" fill="#171717">$95</text>
 <text x="32" y="410" font-size="19" fill="#171717">Omniscient Pro</text>
-<rect x="260" y="390" width="119" height="28" rx="6" fill="#0C8C5E"/>
+<rect x="260" y="390" width="119" height="28" rx="6" fill="#0a0a0a"/>
 <text x="391" y="411" font-size="19" font-weight="500" fill="#171717">$245</text>
 <text x="32" y="474" font-size="19" fill="#171717">Omniscient Business</text>
-<rect x="260" y="454" width="240" height="28" rx="6" fill="#0C8C5E"/>
+<rect x="260" y="454" width="240" height="28" rx="6" fill="#0a0a0a"/>
 <text x="512" y="475" font-size="19" font-weight="500" fill="#171717">$495</text>
 <text x="32" y="550" font-size="18" fill="#737373">Close calling and SMS usage is billed on top.</text>
 </svg>

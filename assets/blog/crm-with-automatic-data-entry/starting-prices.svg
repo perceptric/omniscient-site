@@ -9,7 +9,7 @@
 <line x1="424.4" y1="120" x2="424.4" y2="520" stroke="#ebebeb"/>
 <line x1="546.7" y1="120" x2="546.7" y2="520" stroke="#ebebeb"/>
 <text x="32" y="154" font-size="18" font-weight="500" fill="#171717">Omniscient</text>
-<rect x="180" y="136" width="92.9" height="24" rx="4" fill="#0C8C5E"/>
+<rect x="180" y="136" width="92.9" height="24" rx="4" fill="#0a0a0a"/>
 <text x="282.9" y="154" font-size="17" fill="#525252">$19</text>
 <text x="32" y="198" font-size="18" font-weight="500" fill="#171717">HubSpot</text>
 <rect x="180" y="180" width="97.8" height="24" rx="4" fill="#333333"/>
