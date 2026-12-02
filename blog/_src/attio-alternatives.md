@@ -5,7 +5,7 @@ target_keyword: "attio alternatives"
 meta_description: "Compare the 13 best Attio alternatives in 2027, from Omniscient to HubSpot and Pipedrive, with ratings, pros, cons and the current prices of each CRM."
 type: alternatives
 topic: crm
-updated: 2026-11-23
+updated: 2026-12-02
 summary: "13 Attio alternatives for 2027, ranked with ratings, pros, cons and current prices, led by one agentic CRM for the whole sales motion."
 ---
 
@@ -39,11 +39,11 @@ Attio works well for teams that like to build their own CRM. As the team grows, 
 - **Ready-made setup:** Pipelines, fields and reports work on day one, with less design work.
 - **One shared memory:** The strongest tools put every email, call and note on the right deal, so anyone can ask what happened and see the quote behind the answer.
 
-![Price per seat a month for each plan, from each vendor in November 2026: Omniscient Starter $19, Pro $49 and Business $99; Twenty Pro $9 and Organization $39; monday CRM Basic $12, Standard $17 and Pro $28, from 3 seats; Copper Basic $23, Professional $59 and Business $99; folk Standard $24, Premium $48 and Enterprise from $80; Salesflare Growth $29, Pro $49 and Enterprise $99; Attio Plus $35 and Pro $79 for each user after the first, whose seat comes with a $40 or $100 workspace fee. Yearly billing, except folk's Standard and Premium, which carry no billing term. HubSpot, Close, Pipedrive, Clarify, Affinity, Day AI and Lightfield are priced differently and not shown](pricing.svg "Seat prices on yearly billing, for the tools that price per seat")
+![Price per seat a month for each plan, from each vendor in December 2026: Omniscient Starter $19, Pro $49 and Business $99; Twenty Pro $9 and Organization $39; monday CRM Basic $12, Standard $17 and Pro $28, from 3 seats; Copper Basic $23, Professional $59 and Business $99; folk Standard $24, Premium $48 and Enterprise from $80; Salesflare Growth $29, Pro $49 and Enterprise $99; Attio Plus $35 and Pro $79 for each user after the first, whose seat comes with a $40 or $100 workspace fee. All on yearly billing. HubSpot, Close, Pipedrive, Clarify, Affinity, Day AI and Lightfield are priced differently and not shown](pricing.svg "Seat prices on yearly billing, for the tools that price per seat")
 
 ## 13 Best Attio Alternatives in 2027!
 
-Prices are from each vendor's site in November 2026, and ratings are from Capterra.
+Prices are from each vendor's site in December 2026, and ratings are from Capterra.
 
 ### Attio Alternatives: Quick Match
 
@@ -181,8 +181,8 @@ folk is a strong Attio alternative for founders, agencies and small sales teams 
 
 **Pricing**
 
-- Standard: [$24/user/month](https://www.folk.app/pricing)
-- Premium: $48/user/month
+- Standard: [$24/user/month billed annually](https://www.folk.app/pricing) or $30/user/month billed monthly
+- Premium: $48/user/month billed annually or $60/user/month billed monthly
 - Enterprise: from $80/user/month billed annually
 
 ### 5. monday CRM
@@ -214,7 +214,7 @@ monday CRM is a widely used Attio alternative that helps sales teams run their p
 - Basic: [$12/seat/month billed annually](https://mondaycrm.ai/pricing) or $18/seat/month billed monthly
 - Standard: $17/seat/month billed annually or $25/seat/month billed monthly
 - Pro: $28/seat/month billed annually or $41/seat/month billed monthly
-- Enterprise: Custom pricing, contact sales
+- Ultimate: Custom pricing, contact sales
 
 ### 6. Close
 
@@ -449,7 +449,7 @@ Tool | Domain | Rating | Best feature | Starting price
 Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$19/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Free CRM with marketing tools | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Pipedrive | pipedrive.com | 4.5/5 | Visual pipeline with Nova | [See pricing](https://www.pipedrive.com/en/pricing)
-folk | folk.app | 4.5/5 | LinkedIn capture with folkX | [$24/user/month](https://www.folk.app/pricing)
+folk | folk.app | 4.5/5 | LinkedIn capture with folkX | [$24/user/month billed annually](https://www.folk.app/pricing)
 monday CRM | monday.com | 4.7/5 | Flexible boards with AI agents | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)
 Close | close.com | 4.7/5 | Built-in calling and dialers | [$9/month billed annually](https://www.close.com/pricing)
 Salesflare | salesflare.com | 4.7/5 | CRM that fills itself in | [$29/user/month billed annually](https://salesflare.com/pricing)

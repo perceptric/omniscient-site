@@ -282,3 +282,9 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - Billing labels resolved: folk.app/pricing price data shows Standard $24 yearly / $30 monthly ($288 a year) and Premium $48 yearly / $60 monthly ($576 a year). The price sheet is updated. The folk review and folk alternatives posts still give $24 and $48 with no billing term, which is still correct.
 - Attio's monthly vs yearly pairing is read from the page order and its "Save 20%" note; the post uses the yearly figures ($40 and $100 with the first user, then $35 and $79).
 - No tax note: folk's page doesn't say whether prices include tax.
+
+## attio-alternatives refresh (2026-12-02)
+- Every price re-checked on the vendor's site today. Changes: folk now shows billing labels ($24 and $48 billed yearly, $30 and $60 monthly), and monday CRM renamed Enterprise to Ultimate. All other prices unchanged.
+- Ratings couldn't be re-read today: Capterra and G2 both return 403 to our reader. The existing Capterra scores stay, as the owner chose on Nov 23.
+- Pipedrive pricing still returns 403, so the post keeps "See Pipedrive's pricing".
+- Attio's and monday's monthly vs yearly pairs are read from page order and their "save 20%" and "save 33%" notes.
