@@ -288,3 +288,9 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - Ratings couldn't be re-read today: Capterra and G2 both return 403 to our reader. The existing Capterra scores stay, as the owner chose on Nov 23.
 - Pipedrive pricing still returns 403, so the post keeps "See Pipedrive's pricing".
 - Attio's and monday's monthly vs yearly pairs are read from page order and their "save 20%" and "save 33%" notes.
+
+## lightfield-crm-review (2026-12-03)
+- Workspace credit amounts for Pro, Growth and Enterprise and the overage rate aren't stated on lightfield.com/pricing, so the post gives none.
+- Lightfield's help docs are mostly text; the workflow image is from docs.lightfield.app, and the target accounts and Ask Lightfield images are from the product views on lightfield.com. The page doesn't say whether the accounts shown are real customers.
+- "5,000+ companies" and the $47M Series A led by a16z are Lightfield's own claims on its site.
+- No G2 rating read today (G2 blocks our reader), so the post shows none.

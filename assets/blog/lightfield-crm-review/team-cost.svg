@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 748 624" width="748" height="624" role="img" aria-labelledby="t d" font-family="Inter, system-ui, sans-serif" data-skin="2"><defs><filter id="sk-s" x="-10%" y="-20%" width="120%" height="150%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="1" stdDeviation="0.8" flood-color="#000" flood-opacity=".08"></feDropShadow><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000" flood-opacity=".06"></feDropShadow></filter><radialGradient id="sk-sky" cx="50%" cy="-10%" r="120%"><stop offset="0" stop-color="#0b0c14"></stop><stop offset=".45" stop-color="#05050a"></stop><stop offset="1" stop-color="#020203"></stop></radialGradient></defs><title id="t">What a team pays a month, by team size</title><desc id="d">What a team pays a month, by team size: 1 person pays $89 on Lightfield Starter or $49 on Omniscient Pro; 3 people pay $267 on Lightfield Starter or $147 on Omniscient Pro; 5 people pay $999 on Lightfield Pro or $245 on Omniscient Pro; 10 people pay $2,999 on Lightfield Growth or $490 on Omniscient Pro. Lightfield Starter is billed monthly and its Pro and Growth annually; Omniscient Pro is billed yearly. From lightfield.com/pricing and tryomniscient.com, December 2026.</desc><g><rect width="748" height="624" rx="18" fill="url(#sk-sky)"></rect><circle cx="8.2" cy="236.0" r="1.11" fill="#fff" opacity="0.52"></circle><circle cx="739.4" cy="455.1" r="0.58" fill="#fff" opacity="0.60"></circle><circle cx="741.6" cy="33.0" r="0.65" fill="#fff" opacity="0.43"></circle><path d="M14 26a12 12 0 0 1 12 -12h696a12 12 0 0 1 12 12v598h-720z" fill="#fff"></path></g><g transform="translate(14 14)">
+
+
+
+<text x="32" y="48" font-size="19" fill="#737373">By team size</text>
+<text x="32" y="88" font-size="30" font-weight="500" fill="#171717">Monthly bill for the team</text>
+<text x="32" y="164" font-size="19" font-weight="500" fill="#171717">1 person</text>
+<rect x="210" y="138" width="11" height="26" rx="6" fill="#333333"></rect>
+<text x="233" y="158" font-size="17" fill="#171717"><tspan font-weight="500">$89</tspan> <tspan fill="#737373">Lightfield Starter</tspan></text>
+<rect x="210" y="174" width="6" height="26" rx="6" fill="#0a0a0a"></rect>
+<text x="228" y="194" font-size="17" fill="#171717"><tspan font-weight="500">$49</tspan> <tspan fill="#737373">Omniscient Pro</tspan></text>
+<line x1="32" x2="688" y1="220" y2="220" stroke="#ebebeb"></line>
+<text x="32" y="268" font-size="19" font-weight="500" fill="#171717">3 people</text>
+<rect x="210" y="242" width="32" height="26" rx="6" fill="#333333"></rect>
+<text x="254" y="262" font-size="17" fill="#171717"><tspan font-weight="500">$267</tspan> <tspan fill="#737373">Lightfield Starter</tspan></text>
+<rect x="210" y="278" width="18" height="26" rx="6" fill="#0a0a0a"></rect>
+<text x="240" y="298" font-size="17" fill="#171717"><tspan font-weight="500">$147</tspan> <tspan fill="#737373">Omniscient Pro</tspan></text>
+<line x1="32" x2="688" y1="324" y2="324" stroke="#ebebeb"></line>
+<text x="32" y="372" font-size="19" font-weight="500" fill="#171717">5 people</text>
+<rect x="210" y="346" width="120" height="26" rx="6" fill="#333333"></rect>
+<text x="342" y="366" font-size="17" fill="#171717"><tspan font-weight="500">$999</tspan> <tspan fill="#737373">Lightfield Pro</tspan></text>
+<rect x="210" y="382" width="29" height="26" rx="6" fill="#0a0a0a"></rect>
+<text x="251" y="402" font-size="17" fill="#171717"><tspan font-weight="500">$245</tspan> <tspan fill="#737373">Omniscient Pro</tspan></text>
+<line x1="32" x2="688" y1="428" y2="428" stroke="#ebebeb"></line>
+<text x="32" y="476" font-size="19" font-weight="500" fill="#171717">10 people</text>
+<rect x="210" y="450" width="360" height="26" rx="6" fill="#333333"></rect>
+<text x="582" y="470" font-size="17" fill="#171717"><tspan font-weight="500">$2,999</tspan> <tspan fill="#737373">Lightfield Growth</tspan></text>
+<rect x="210" y="486" width="59" height="26" rx="6" fill="#0a0a0a"></rect>
+<text x="281" y="506" font-size="17" fill="#171717"><tspan font-weight="500">$490</tspan> <tspan fill="#737373">Omniscient Pro</tspan></text>
+<text x="32" y="582" font-size="17" fill="#737373">Starter fits up to 3 seats, so a team of 5 moves to Pro.</text>
+</g></svg>
