@@ -280,6 +280,22 @@ function toolFigure(domain, name, alt, ctx) {
   return `<figure class="bl-fig bl-site"><div class="bl-band"><div class="bl-browser">${bar}<img src="${esc(src)}" alt="${esc(alt || `${name} homepage`)}" width="${s.w}" height="${s.h}" loading="lazy" decoding="async"></div></div></figure>`;
 }
 
+// A caption that only repeats what a chart already says in its own title adds nothing, so it's left off.
+function repeatsChart(src, title) {
+  if (!/\.svg$/i.test(src)) return false;
+  let svg = "";
+  try {
+    svg = readFileSync(join(root, src.split("?")[0]), "utf8");
+  } catch {
+    return false;
+  }
+  const norm = (x) => x.toLowerCase().replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/[^a-z0-9$]+/g, " ").trim();
+  const cap = norm(title);
+  if (!cap) return true;
+  const titles = [...svg.matchAll(/<title[^>]*>([^<]*)<\/title>/g), ...svg.matchAll(/<text[^>]*font-size="(?:2[4-9]|3\d)"[^>]*>([^<]*)<\/text>/g)].map((m) => norm(m[1]));
+  return titles.some((t) => t && (t === cap || t.includes(cap) || cap.includes(t)));
+}
+
 function figure({ text: alt, url, title }, ctx) {
   if (/\.shot\.html$/i.test(url.trim())) return shot(url.trim(), alt, title, ctx);
   const tool = url.trim().match(/^tool:(.*)$/i);
@@ -294,7 +310,7 @@ function figure({ text: alt, url, title }, ctx) {
   const src = assetUrl(url, ctx);
   if (!src) return "";
   if (!alt.trim()) ctx.warn(`image ${src} has no alt text`);
-  const caption = title ? `<figcaption>${inline(title, ctx)}</figcaption>` : "";
+  const caption = title && !repeatsChart(src, title) ? `<figcaption>${inline(title, ctx)}</figcaption>` : "";
   // A wide chart would shrink its text below reading size on a phone, so its band scrolls sideways there instead.
   const s = imageSize(src);
   const wide = /\.svg$/i.test(src) && s && s.w >= 640 ? " bl-band--wide" : "";

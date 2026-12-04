@@ -1,5 +1,6 @@
 // Chart skin: puts an in-post chart (assets/blog/<slug>/*.svg) in the brand's cover style.
-// - The chart becomes a white card on a starry black stage, with slight padding on top and the sides and none below.
+// - The chart becomes a white card on a light gray canvas with a faint dot grid, with slight padding on top and the
+//   sides and none below.
 // - White boxes become raised cards: a soft ring shadow and no gray border.
 // - A tool's name at the start of a label gets that tool's logo on a small tile, where there is room.
 // It runs in Chromium, so it can measure text. It marks the file with data-skin and skips skinned files.
@@ -41,7 +42,7 @@ const page = await browser.newPage();
 let done = 0;
 for (const file of files) {
   const src = readFileSync(file, "utf8");
-  if (src.includes('data-skin="2"')) continue;
+  if (/data-skin="[23]"/.test(src)) continue;
   await page.setContent(`<html><body style="margin:0">${src}</body></html>`, { waitUntil: "load" });
   if (src.includes('data-skin="1"')) {
     // An older skin: drop its Checker field, unwrap the chart and re-stage it.
@@ -86,21 +87,19 @@ for (const file of files) {
     const vb = (svg.getAttribute("viewBox") || `0 0 ${svg.getAttribute("width")} ${svg.getAttribute("height")}`).split(/\s+/).map(Number);
     const [, , W, H] = vb;
     const P = 36, PAD = 14;
-    // The night sky, its stars and the white card the chart sits on.
+    // A light gray canvas with a faint dot grid, and the white card the chart sits on (brand: never a dark frame).
     const stage = (w, h) => {
       const g = el("g");
-      const gid = "sk-sky";
-      const gr = el("radialGradient", { id: gid, cx: "50%", cy: "-10%", r: "120%" });
-      gr.innerHTML = '<stop offset="0" stop-color="#0b0c14"/><stop offset=".45" stop-color="#05050a"/><stop offset="1" stop-color="#020203"/>';
-      defs.appendChild(gr);
-      g.appendChild(el("rect", { width: w + 2 * PAD, height: h + PAD, rx: 18, fill: `url(#${gid})` }));
-      for (let i = 0; i < 14; i++) {
-        const x = rnd() * (w + 2 * PAD), y = rnd() * (h + PAD);
-        if (x > PAD - 2 && x < w + PAD + 2 && y > PAD - 2) continue;
-        g.appendChild(el("circle", { cx: x.toFixed(1), cy: y.toFixed(1), r: (0.5 + rnd() * 0.7).toFixed(2), fill: "#fff", opacity: (0.4 + rnd() * 0.5).toFixed(2) }));
-      }
+      const pat = el("pattern", { id: "sk-dots", width: 16, height: 16, patternUnits: "userSpaceOnUse" });
+      pat.innerHTML = '<circle cx="2" cy="2" r="1" fill="#000" fill-opacity=".09"/>';
+      defs.appendChild(pat);
+      const card = el("filter", { id: "sk-card", x: "-5%", y: "-10%", width: "110%", height: "130%", "color-interpolation-filters": "sRGB" });
+      card.innerHTML = '<feDropShadow dx="0" dy="1" stdDeviation="1" flood-opacity=".06"/><feDropShadow dx="0" dy="10" stdDeviation="14" flood-opacity=".07"/>';
+      defs.appendChild(card);
+      g.appendChild(el("rect", { width: w + 2 * PAD, height: h + PAD, rx: 18, fill: "#f5f5f4" }));
+      g.appendChild(el("rect", { width: w + 2 * PAD, height: h + PAD, rx: 18, fill: "url(#sk-dots)" }));
       const r = 12;
-      g.appendChild(el("path", { d: `M${PAD} ${PAD + r}a${r} ${r} 0 0 1 ${r} -${r}h${w - 2 * r}a${r} ${r} 0 0 1 ${r} ${r}v${h - r}h-${w}z`, fill: "#fff" }));
+      g.appendChild(el("path", { d: `M${PAD} ${PAD + r}a${r} ${r} 0 0 1 ${r} -${r}h${w - 2 * r}a${r} ${r} 0 0 1 ${r} ${r}v${h - r}h-${w}z`, fill: "#fff", filter: "url(#sk-card)" }));
       return g;
     };
     let a = 0; for (const ch of seed) a = (a * 31 + ch.charCodeAt(0)) >>> 0;
@@ -179,7 +178,7 @@ for (const file of files) {
     svg.appendChild(body);
     svg.setAttribute("viewBox", `0 0 ${W + 2 * PAD} ${H + PAD}`);
     svg.setAttribute("width", W + 2 * PAD); svg.setAttribute("height", H + PAD);
-    svg.setAttribute("data-skin", "2");
+    svg.setAttribute("data-skin", "3");
     return { svg: svg.outerHTML, logos };
   }, { NAMES, logoFor, seed: file });
   writeFileSync(file, out.svg.replace(/^<svg /, '<svg ') + "\n");
