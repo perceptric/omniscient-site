@@ -99,7 +99,7 @@
   "type": "matrix",
   "label": "Per seat a month, billed yearly",
   "title": "Lowest paid plan and first plan with email sequences",
-  "labelWidth": 200,
+  "labelWidth": 220,
   "head": [
    {
     "name": "Lowest paid plan"
@@ -114,70 +114,81 @@
     "cells": [
      "$24 Standard",
      "$48 Premium"
-    ]
+    ],
+    "logo": "folk.app"
    },
    {
     "name": "Omniscient",
     "cells": [
      "$19 Starter",
      "$19 Starter, as Automation workflows"
-    ]
+    ],
+    "logo": "tryomniscient.com",
+    "hero": true
    },
    {
     "name": "Attio",
     "cells": [
      "$35 Plus",
      "$79 Pro"
-    ]
+    ],
+    "logo": "attio.com"
    },
    {
     "name": "Salesflare",
     "cells": [
      "$29 Growth",
      "$49 Pro, email workflows"
-    ]
+    ],
+    "logo": "salesflare.com"
    },
    {
     "name": "Copper",
     "cells": [
      "$23 Basic",
      "$99 Business, email series"
-    ]
+    ],
+    "logo": "copper.com"
    },
    {
     "name": "Streak",
     "cells": [
      "$49 Pro",
      "Mail merge with follow ups"
-    ]
+    ],
+    "logo": "streak.com"
    },
    {
     "name": "Twenty",
     "cells": [
      "$9 Pro",
      "Workflows on every plan"
-    ]
+    ],
+    "logo": "twenty.com"
    },
    {
     "name": "Nimble",
     "cells": [
      "$24.90 one plan",
      "$24.90 same plan"
-    ]
+    ],
+    "logo": "nimble.com"
    },
    {
     "name": "Dex",
     "cells": [
      "$12 Premium",
      "Mail merge on $20 Professional"
-    ]
+    ],
+    "logo": "getdex.com"
    },
    {
     "name": "Close",
     "cells": [
      "$9 Solo, one user",
      "$99 Growth, workflows"
-    ]
+    ],
+    "logo": "close.com"
    }
   ],
   "foot": "Not shown: HubSpot, Pipedrive, Breakcold and Clarify."

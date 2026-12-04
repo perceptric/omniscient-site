@@ -96,8 +96,7 @@
     "label": "Ultra",
     "logo": "attio.com",
     "value": 20000,
-    "display": "20,000",
-    "hero": true
+    "display": "20,000"
    }
   ],
   "foot": "Plus 100 to 2,500 Ask Attio credits per user, by plan."

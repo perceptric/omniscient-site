@@ -8,7 +8,7 @@
   "title": "Which CRM fits the way you sell",
   "cols": 2,
   "prefix": "Channel",
-  "hero": 99,
+  "hero": false,
   "items": [
    {
     "icon": "mail",

@@ -6,7 +6,7 @@
   "type": "steps",
   "label": "Which emails reach a record",
   "title": "Five checks before an email is filed",
-  "cols": 2,
+  "cols": 1,
   "items": [
    {
     "icon": "mail",
@@ -15,27 +15,27 @@
    {
     "icon": "inbox",
     "name": "Bulk mail, like a newsletter?",
-    "text": "Yes: skipped. No: next check."
+    "out": "Skipped"
    },
    {
     "icon": "x",
     "name": "From a no reply or billing address?",
-    "text": "Yes: skipped. No: next check."
+    "out": "Skipped"
    },
    {
     "icon": "lock",
     "name": "On your do not track list?",
-    "text": "Yes: skipped. No: next check."
+    "out": "Skipped"
    },
    {
     "icon": "user",
     "name": "A personal address, like gmail.com?",
-    "text": "Yes: left out. No: next check."
+    "out": "Left out"
    },
    {
     "icon": "users",
     "name": "Someone new who wrote to you first?",
-    "text": "Yes: not added. No: filed."
+    "out": "Not added"
    },
    {
     "icon": "check",
@@ -43,7 +43,7 @@
     "text": "Otto reads the thread for facts, each with its quote"
    }
   ],
-  "foot": "Personal addresses and first emails from new people follow your sync settings, shown here the way we suggest them. Emails with only your own team on them are skipped too."
+  "foot": "Each check passes to the next when the answer is no. Personal addresses and first emails from new people follow your sync settings, shown here the way we suggest them. Emails with only your own team on them are skipped too."
  },
  {
   "file": "starting-prices.svg",

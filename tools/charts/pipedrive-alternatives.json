@@ -52,58 +52,55 @@
   "file": "import.svg",
   "svgTitle": "What comes over when you import Pipedrive into Omniscient",
   "desc": "How Omniscient's importer maps Pipedrive records. Organizations become companies, each taking its website from its people's work email. Persons become people, matched by email so nobody is added twice. Pipelines become pipelines, keeping each stage's win probability and adding Won and Lost stages when missing. Deals become opportunities, and won and lost deals keep their status. Notes stay linked to the same company, person or deal. People without an email are skipped, and activities, leads, products and custom fields stay behind, so export them first.",
-  "type": "matrix",
+  "type": "map",
   "label": "Pipedrive to Omniscient",
   "title": "Where each Pipedrive record lands",
-  "labelWidth": 160,
-  "hero": 1,
-  "head": [
-   {
-    "name": "Pipedrive",
-    "logo": "pipedrive.com"
-   },
-   {
-    "name": "Omniscient",
-    "logo": "tryomniscient.com"
-   }
-  ],
+  "from": {
+   "name": "Pipedrive",
+   "logo": "pipedrive.com"
+  },
+  "to": {
+   "name": "Omniscient",
+   "logo": "tryomniscient.com"
+  },
   "rows": [
    {
-    "name": "Organizations",
-    "cells": [
-     "Organizations",
-     "Companies, website from people's work email"
-    ]
+    "from": "Organizations",
+    "fromText": "",
+    "to": "Companies",
+    "toText": "Website from people's work email"
    },
    {
-    "name": "Persons",
-    "cells": [
-     "Persons",
-     "People, matched by email, no duplicates"
-    ]
+    "from": "Persons",
+    "fromText": "",
+    "to": "People",
+    "toText": "Matched by email, no duplicates"
    },
    {
-    "name": "Pipelines",
-    "cells": [
-     "Pipelines",
-     "Pipelines and stages, win odds kept, plus Won and Lost"
-    ]
+    "from": "Pipelines",
+    "fromText": "",
+    "to": "Pipelines and stages",
+    "toText": "Win odds kept, plus Won and Lost"
    },
    {
-    "name": "Deals",
-    "cells": [
-     "Deals",
-     "Opportunities, won and lost keep their status"
-    ]
+    "from": "Deals",
+    "fromText": "",
+    "to": "Opportunities",
+    "toText": "Won and lost keep their status"
    },
    {
-    "name": "Notes",
-    "cells": [
-     "Notes",
-     "Notes, linked to the same records"
-    ]
+    "from": "Notes",
+    "fromText": "",
+    "to": "Notes",
+    "toText": "Linked to the same records"
    }
   ],
-  "foot": "People without an email are skipped. Activities, leads, products and custom fields stay behind, so export them first."
+  "left": {
+   "title": "Stays in Pipedrive",
+   "items": [
+    "Activities, leads, products and custom fields, so export them first",
+    "Skipped: people without an email"
+   ]
+  }
  }
 ]

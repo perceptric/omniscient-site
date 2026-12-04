@@ -43,26 +43,37 @@
     "icon": "user",
     "name": "AI in the seat",
     "text": "From $19 per seat a month, billed yearly",
-    "tag": "Omniscient",
-    "hero": true
+    "hero": true,
+    "logos": [
+     "tryomniscient.com"
+    ]
    },
    {
     "icon": "gauge",
     "name": "Credits",
     "text": "AI features draw from a pool of credits",
-    "tag": "Attio, Clarify, Salesforce"
+    "logos": [
+     "attio.com",
+     "clarify.ai",
+     "salesforce.com"
+    ]
    },
    {
     "icon": "bot",
     "name": "Per agent",
     "text": "Free plan, then agents from $24 a month",
-    "tag": "Day AI"
+    "logos": [
+     "day.ai"
+    ]
    },
    {
     "icon": "layers",
     "name": "Higher editions",
     "text": "The richest AI sits on upper plans",
-    "tag": "Zoho CRM, Salesforce"
+    "logos": [
+     "zoho.com",
+     "salesforce.com"
+    ]
    }
   ],
   "foot": "From each vendor's site, November 2026."

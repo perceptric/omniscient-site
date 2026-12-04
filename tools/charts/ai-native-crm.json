@@ -65,32 +65,43 @@
     "icon": "user",
     "name": "AI in the seat",
     "text": "From $19 per seat a month, billed yearly",
-    "tag": "Omniscient",
-    "hero": true
+    "hero": true,
+    "logos": [
+     "tryomniscient.com"
+    ]
    },
    {
     "icon": "bot",
     "name": "Per agent",
     "text": "Free plan, then agents from $24 a month",
-    "tag": "Day AI"
+    "logos": [
+     "day.ai"
+    ]
    },
    {
     "icon": "building",
     "name": "Per user or workspace",
     "text": "Starter $89 per user a month, billed monthly",
-    "tag": "Lightfield"
+    "logos": [
+     "lightfield.com"
+    ]
    },
    {
     "icon": "zap",
     "name": "Pay for AI work",
     "text": "Free plan, Starter $50 a month with credits",
-    "tag": "Clarify"
+    "logos": [
+     "clarify.ai"
+    ]
    },
    {
     "icon": "gauge",
     "name": "Seats plus credits",
     "text": "Plans include monthly AI credits",
-    "tag": "Attio and Twenty"
+    "logos": [
+     "attio.com",
+     "twenty.com"
+    ]
    }
   ],
   "foot": "Prices are from each vendor's site in November 2026."
@@ -104,7 +115,7 @@
   "title": "5 signs a CRM is AI-native",
   "cols": 2,
   "prefix": "Sign",
-  "hero": 99,
+  "hero": false,
   "items": [
    {
     "icon": "sparkles",

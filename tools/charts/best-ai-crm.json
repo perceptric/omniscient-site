@@ -43,7 +43,7 @@
   "type": "steps",
   "label": "How a field gets filled",
   "title": "From a conversation to a CRM field",
-  "cols": 2,
+  "cols": 1,
   "items": [
    {
     "icon": "inbox",
@@ -56,17 +56,17 @@
    {
     "icon": "filter",
     "name": "Under 60% sure, or no quote?",
-    "text": "Yes: dropped. No: next check."
+    "out": "Dropped"
    },
    {
     "icon": "hand",
     "name": "Did a person type this field?",
-    "text": "Yes: left as it is. No: next check."
+    "out": "Left as it is"
    },
    {
     "icon": "zap",
     "name": "Auto rule, empty, at least 85% sure?",
-    "text": "Yes: filled, quote saved. No: next step."
+    "out": "Filled, quote saved"
    },
    {
     "icon": "check",
@@ -74,6 +74,6 @@
     "text": "Accept or skip"
    }
   ],
-  "foot": "A conversation from a private inbox never fills a field on its own."
+  "foot": "Each check passes to the next when the answer is no. A conversation from a private inbox never fills a field on its own."
  }
 ]

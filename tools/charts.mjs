@@ -8,14 +8,15 @@
 //
 // A spec is a list of charts. Every chart has: file, type, label, title, desc (the screen reader text), and the
 // fields of its type:
-//   steps    items [{icon, name, text}], cols (1 to 3, default 2), hero (index, default last), prefix ("Step")
+//   steps    items [{icon, name, text, out ("Dropped": a check that can end the path)}], cols (1 to 3, default 2), hero (index, default last), prefix ("Step")
 //   flow     items [{icon, name, text}], hero: a row of 3 to 5 steps joined left to right
 //   plans    rows [{name, logo, price, unit, note, tag}], head [3 column names], hero (index), foot
 //   adds     rows [{name, logo, sub, items: [..]}], hero (index, default last), foot
 //   bars     rows [{label, logo, value, display, hero, group}], foot, max
-//   compare  cols [{name, logo, sub, items: [string | {name, text}], hero, mark ("dash" for a column of things left out)}], foot
-//   cards    items [{icon, name, text, tag, hero}], cols (2 or 3), foot
-//   matrix   head [{name, logo}], rows [{name, cells: [true | false | string]}], hero (column index), foot
+//   compare  cols [{name, logo, sub, items: [string | {name, text}], hero, numbered, mark ("dash" for a column of things left out)}], foot
+//   cards    items [{icon, name, text, tag or logos [domains], hero}], cols (2 or 3), foot
+//   map      from {name, logo}, to {name, logo}, rows [{from, fromText, to, toText}], left {title, items}
+//   matrix   head [{name, logo}], rows [{name, logo, hero, cells: [true | false | string]}], hero (column index), foot
 // A logo is a domain (hubspot.com); tryomniscient.com draws the Checker on black.
 // The file is marked data-skin="3" so tools/chart-skin.mjs leaves it alone.
 
@@ -91,6 +92,7 @@ const ICON = {
 };
 const CHECKER = '<rect x="8" y="22" width="6" height="6"/><rect x="8" y="36" width="6" height="6"/><rect x="15" y="15" width="6" height="6"/><rect x="15" y="29" width="6" height="6"/><rect x="15" y="43" width="6" height="6"/><rect x="22" y="8" width="6" height="6"/><rect x="22" y="22" width="6" height="6"/><rect x="22" y="36" width="6" height="6"/><rect x="22" y="50" width="6" height="6"/><rect x="29" y="15" width="6" height="6"/><rect x="29" y="43" width="6" height="6"/><rect x="36" y="8" width="6" height="6"/><rect x="36" y="22" width="6" height="6"/><rect x="36" y="36" width="6" height="6"/><rect x="36" y="50" width="6" height="6"/><rect x="43" y="15" width="6" height="6"/><rect x="43" y="29" width="6" height="6"/><rect x="43" y="43" width="6" height="6"/><rect x="50" y="22" width="6" height="6"/><rect x="50" y="36" width="6" height="6"/><rect x="29" y="29" width="6" height="6"/>';
 
+const NAMES = { "tryomniscient.com": "Omniscient", "hubspot.com": "HubSpot", "attio.com": "Attio", "salesforce.com": "Salesforce", "day.ai": "Day AI", "lightfield.com": "Lightfield", "folk.app": "folk", "pipedrive.com": "Pipedrive", "close.com": "Close", "clarify.ai": "Clarify", "monaco.com": "Monaco", "zoho.com": "Zoho", "twenty.com": "Twenty" };
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const mime = (p) => ({ svg: "image/svg+xml", png: "image/png", webp: "image/webp", jpg: "image/jpeg" })[p.split(".").pop()];
 function logoUri(dom) {
@@ -164,6 +166,13 @@ const tick = (x, y, on, hero) =>
   on
     ? `<circle cx="${r(x)}" cy="${r(y)}" r="9" fill="${hero ? BLACK : TINT}"/><path d="M${r(x - 4)} ${r(y)}l2.8 2.8 5.2-5.4" fill="none" stroke="${hero ? "#fff" : INK}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>`
     : `<path d="M${r(x - 4)} ${r(y)}h8" stroke="#d4d4d2" stroke-width="1.8" stroke-linecap="round"/>`;
+// A check that can end the path: "Yes" and where it goes, on a gray pill with an arrow.
+const outW = (s) => tw("Yes", 12, 500) + tw(s, 12) + 44;
+const outPill = (x, y, s) =>
+  `<rect x="${r(x)}" y="${r(y)}" width="${r(outW(s))}" height="22" rx="11" fill="${TINT}"/>` +
+  text(x + 10, y + 15, "Yes", 12, { weight: 500 }) +
+  `<path d="M${r(x + 16 + tw("Yes", 12, 500))} ${r(y + 11)}h9m-3 -3 3 3 -3 3" fill="none" stroke="${MUTED}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>` +
+  text(x + 34 + tw("Yes", 12, 500), y + 15, s, 12, { fill: MUTED });
 const hair = (x1, y, x2) => `<path d="M${r(x1)} ${r(y)}H${r(x2)}" stroke="${LINE}"/>`;
 const pill = (x, y, s, dark) => {
   const w = tw(s, 12, 500) + 16;
@@ -189,7 +198,8 @@ const TYPES = {
       for (let col = 0; col < cols; col++) {
         const it = c.items[col * rows + row];
         if (!it) continue;
-        const nl = wrap(it.name, 17, tmax, 500).length, dl = it.text ? wrap(it.text, 14, tmax).length : 0;
+        const tm = it.out ? tmax - outW(it.out) - 12 : tmax;
+        const nl = wrap(it.name, 17, tm, 500).length, dl = it.text ? wrap(it.text, 14, tm).length : 0;
         h = Math.max(h, 26 + nl * 22 + dl * 20 + 6);
       }
       rowH.push(h + 18);
@@ -202,9 +212,11 @@ const TYPES = {
         s += `<path d="M${r(x + 22)} ${r(yy + 52)}V${r(yy + rowH[row] - 2)}" stroke="#d9d9d6" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>`;
       s += chip(it.icon, x, yy + 2, 44, i === hero);
       s += text(x + tx, yy + 15, `${c.prefix ?? "Step"} ${i + 1}`, 12, { fill: FAINT });
-      const [nm, nh] = para(x + tx, yy + 36, it.name, 17, tmax, { weight: 500, lh: 22 });
+      const tm = it.out ? tmax - outW(it.out) - 12 : tmax;
+      if (it.out) s += outPill(x + colw - outW(it.out), yy + 22, it.out);
+      const [nm, nh] = para(x + tx, yy + 36, it.name, 17, tm, { weight: 500, lh: 22 });
       s += nm;
-      if (it.text) s += para(x + tx, yy + 36 + nh, it.text, 14, tmax, { fill: MUTED, lh: 20 })[0];
+      if (it.text) s += para(x + tx, yy + 36 + nh, it.text, 14, tm, { fill: MUTED, lh: 20 })[0];
     }
     return [s, y + rowH.reduce((a, b) => a + b, 0) + 6];
   },
@@ -312,7 +324,8 @@ const TYPES = {
       for (const it of col.items) {
         const nm = typeof it === "string" ? it : it.name, tx = typeof it === "string" ? "" : it.text;
         y += 14;
-        inner += tick(x + 29, y + 7, col.mark !== "dash", hero);
+        if (col.numbered) inner += `<circle cx="${r(x + 29)}" cy="${r(y + 7)}" r="9" fill="${hero ? BLACK : TINT}"/>` + text(x + 29, y + 11, col.items.indexOf(it) + 1, 11, { weight: 600, anchor: "middle", fill: hero ? "#fff" : INK });
+        else inner += tick(x + 29, y + 7, col.mark !== "dash", hero);
         const [a, ah] = para(x + 48, y + 12, nm, 15, colw - 68, { weight: tx ? 500 : 400, lh: 21 });
         inner += a;
         y += ah;
@@ -332,7 +345,7 @@ const TYPES = {
     let s = "", y = y0;
     for (let row = 0; row < rows; row++) {
       const its = c.items.slice(row * cols, row * cols + cols);
-      const hs = its.map((it) => 20 + 44 + 18 + wrap(it.name, 17, colw - 40, 500).length * 22 + (it.text ? wrap(it.text, 14, colw - 40).length * 20 : 0) + (it.tag ? 34 : 0) + 18);
+      const hs = its.map((it) => 20 + 44 + 18 + wrap(it.name, 17, colw - 40, 500).length * 22 + (it.text ? wrap(it.text, 14, colw - 40).length * 20 : 0) + (it.tag || it.logos ? 38 : 0) + 18);
       const h = Math.max(...hs);
       its.forEach((it, k) => {
         const x = X + k * (colw + gap);
@@ -342,11 +355,50 @@ const TYPES = {
         s += nm;
         let yy = y + 20 + 44 + 24 + nh;
         if (it.text) { const [d, dh] = para(x + 20, yy, it.text, 14, colw - 40, { fill: MUTED, lh: 20 }); s += d; yy += dh; }
-        if (it.tag) s += pill(x + 20, y + h - 38, it.tag, it.hero)[0];
+        if (it.logos) {
+          let lx = x + 20;
+          for (const d of it.logos) {
+            const [g, gw] = named(lx, y + h - 22, NAMES[d] ?? d, d, 14, 500);
+            s += g;
+            lx += gw + 16;
+          }
+        } else if (it.tag) s += pill(x + 20, y + h - 38, it.tag, it.hero)[0];
       });
       y += h + gap;
     }
     return [s, y - gap + 8];
+  },
+  map(c, y0) {
+    const aw = 56, colw = (CW - aw) / 2, rx = X + colw + aw;
+    let s = named(X, y0 + 16, c.from.name, c.from.logo, 15, 600)[0] + named(rx + 16, y0 + 16, c.to.name, c.to.logo, 15, 600)[0];
+    let y = y0 + 40;
+    for (const row of c.rows) {
+      const ah = 22 + (row.fromText ? wrap(row.fromText, 14, colw - 32).length * 20 : 0);
+      const bh = 22 + (row.toText ? wrap(row.toText, 14, colw - 32).length * 20 : 0);
+      const h = Math.max(ah, bh) + 24;
+      s += `<rect x="${X}" y="${r(y)}" width="${r(colw)}" height="${r(h)}" rx="10" fill="#fff" stroke="#000" stroke-opacity=".08" filter="url(#chip)"/>`;
+      s += `<rect x="${r(rx)}" y="${r(y)}" width="${r(colw)}" height="${r(h)}" rx="10" fill="${TINT}"/>`;
+      s += text(X + 16, y + 28, row.from, 15, { weight: 500 });
+      if (row.fromText) s += para(X + 16, y + 48, row.fromText, 14, colw - 32, { fill: MUTED, lh: 20 })[0];
+      s += text(rx + 16, y + 28, row.to, 15, { weight: 500, fill: HEAD });
+      if (row.toText) s += para(rx + 16, y + 48, row.toText, 14, colw - 32, { fill: MUTED, lh: 20 })[0];
+      const my = y + h / 2, ax = X + colw + 12;
+      s += `<path d="M${r(ax)} ${r(my)}h${aw - 24}m-5 -5 5 5 -5 5" fill="none" stroke="${INK}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>`;
+      y += h + 10;
+    }
+    if (c.left) {
+      y += 14;
+      s += text(X, y + 4, c.left.title, 12, { fill: FAINT });
+      y += 14;
+      for (const it of c.left.items) {
+        y += 12;
+        s += tick(X + 9, y + 7, false);
+        const [p, ph] = para(X + 28, y + 12, it, 14, CW - 28, { fill: MUTED, lh: 20 });
+        s += p;
+        y += ph;
+      }
+    }
+    return [s, y + 10];
   },
   matrix(c, y0) {
     const n = c.head.length, lw = c.labelWidth ?? 300, cw = (CW - lw) / n;
@@ -364,14 +416,17 @@ const TYPES = {
     if (c.hero != null) s = `<rect x="${r(X + lw + cw * c.hero + 4)}" y="${y0 - 8}" width="${r(cw - 8)}" height="__H__" rx="10" fill="${TINT}"/>` + s;
     s += hair(X, y, X + CW);
     c.rows.forEach((row, ri) => {
-      const lines = wrap(row.name, 15, lw - 20);
+      const lines = wrap(row.name, 15, lw - 20 - (row.logo ? 34 : 0), row.hero ? 500 : 400);
       const cellLines = row.cells.map((v) => (typeof v === "string" ? wrap(v, 14, cw - 16) : []));
       const h = Math.max(46, lines.length * 20 + 26, ...cellLines.map((l) => l.length * 19 + 26));
       const mid = y + h / 2;
-      lines.forEach((l, k) => (s += text(X, mid + 5 - ((lines.length - 1) * 20) / 2 + k * 20, l, 15)));
+      if (row.hero) s += `<rect x="${X - 12}" y="${r(y + 4)}" width="${CW + 24}" height="${r(h - 8)}" rx="10" fill="${TINT}"/>`;
+      if (row.logo) s += logo(row.logo, X, mid - 12, 24);
+      lines.forEach((l, k) => (s += text(X + (row.logo ? 34 : 0), mid + 5 - ((lines.length - 1) * 20) / 2 + k * 20, l, 15, { weight: row.hero ? 500 : 400 })));
       row.cells.forEach((v, i) => {
         const cx = X + lw + cw * i + cw / 2;
-        if (typeof v === "string") cellLines[i].forEach((l, k) => (s += text(cx, mid + 5 - ((cellLines[i].length - 1) * 19) / 2 + k * 19, l, 14, { anchor: "middle", fill: i === c.hero ? HEAD : MUTED, weight: i === c.hero ? 500 : 400 })));
+        const strong = i === c.hero || row.hero;
+        if (typeof v === "string") cellLines[i].forEach((l, k) => (s += text(cx, mid + 5 - ((cellLines[i].length - 1) * 19) / 2 + k * 19, l, 14, { anchor: "middle", fill: strong ? HEAD : MUTED, weight: strong ? 500 : 400 })));
         else s += tick(cx, mid, v, i === c.hero);
       });
       y += h;

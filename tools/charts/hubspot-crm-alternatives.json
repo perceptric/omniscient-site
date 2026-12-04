@@ -42,59 +42,56 @@
   "file": "import-map.svg",
   "svgTitle": "What a HubSpot import brings over to Omniscient",
   "desc": "What Omniscient's HubSpot importer brings over and where each record lands. Companies with their name and website become accounts, matched by domain. Contacts at any lifecycle stage become people, matched by email. Deal pipelines with their stages and probabilities become pipelines, with won and lost stages kept. Deals with amount, close date and owner become opportunities, with the owner matched to a teammate by email. Notes come over as plain text and land on the deal they belong to, or else on the account, or else on the person. Contacts with no email address are skipped, and the importer only reads from HubSpot, so HubSpot stays as it is.",
-  "type": "matrix",
+  "type": "map",
   "label": "HubSpot import",
   "title": "Where each HubSpot record lands",
-  "labelWidth": 160,
-  "hero": 1,
-  "head": [
-   {
-    "name": "HubSpot",
-    "logo": "hubspot.com"
-   },
-   {
-    "name": "Omniscient",
-    "logo": "tryomniscient.com"
-   }
-  ],
+  "foot": "Read only access, so HubSpot stays as it is.",
+  "from": {
+   "name": "HubSpot",
+   "logo": "hubspot.com"
+  },
+  "to": {
+   "name": "Omniscient",
+   "logo": "tryomniscient.com"
+  },
   "rows": [
    {
-    "name": "Companies",
-    "cells": [
-     "Companies, name and website",
-     "Accounts, matched by domain"
-    ]
+    "from": "Companies",
+    "fromText": "Name and website",
+    "to": "Accounts",
+    "toText": "Matched by domain"
    },
    {
-    "name": "Contacts",
-    "cells": [
-     "Contacts, any lifecycle stage",
-     "People, matched by email"
-    ]
+    "from": "Contacts",
+    "fromText": "Any lifecycle stage",
+    "to": "People",
+    "toText": "Matched by email"
    },
    {
-    "name": "Pipelines",
-    "cells": [
-     "Pipelines, stages and probability",
-     "Pipelines, won and lost stages kept"
-    ]
+    "from": "Pipelines",
+    "fromText": "Stages and probability",
+    "to": "Pipelines",
+    "toText": "Won and lost stages kept"
    },
    {
-    "name": "Deals",
-    "cells": [
-     "Deals, amount, close date, owner",
-     "Opportunities, owner matched by email"
-    ]
+    "from": "Deals",
+    "fromText": "Amount, close date, owner",
+    "to": "Opportunities",
+    "toText": "Owner matched by email"
    },
    {
-    "name": "Notes",
-    "cells": [
-     "Notes on any record",
-     "Notes, deal first, then account"
-    ]
+    "from": "Notes",
+    "fromText": "On any record",
+    "to": "Notes",
+    "toText": "Deal first, then account"
    }
   ],
-  "foot": "Skipped: contacts with no email address. Read only access, so HubSpot stays as it is."
+  "left": {
+   "title": "Left out",
+   "items": [
+    "Skipped: contacts with no email address"
+   ]
+  }
  },
  {
   "file": "seat-prices.svg",

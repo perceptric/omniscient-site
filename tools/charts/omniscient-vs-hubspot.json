@@ -71,11 +71,9 @@
      "$90 to $100 a seat a month, by how you pay",
      "Required onboarding, $1,500 paid once",
      "Your pipelines, set up or imported",
-     {
-      "name": "Then sequences and the forecast are on",
-      "text": ""
-     }
-    ]
+     "Then sequences and the forecast are on"
+    ],
+    "numbered": true
    },
    {
     "name": "Omniscient Pro",
@@ -87,7 +85,8 @@
      "Your HubSpot data, imported read-only",
      "Pipelines that keep their HubSpot stages",
      "Then the forecast reads from your deals"
-    ]
+    ],
+    "numbered": true
    }
   ],
   "foot": "Setup steps as of November 2026."

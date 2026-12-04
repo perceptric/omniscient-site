@@ -43,26 +43,36 @@
     "icon": "user",
     "name": "AI in the seat",
     "text": "From $19 per seat a month, billed yearly",
-    "tag": "Omniscient",
-    "hero": true
+    "hero": true,
+    "logos": [
+     "tryomniscient.com"
+    ]
    },
    {
     "icon": "bot",
     "name": "Per agent",
     "text": "Free plan, then agents from $24 a month",
-    "tag": "Day AI"
+    "logos": [
+     "day.ai"
+    ]
    },
    {
     "icon": "building",
     "name": "Seat or workspace",
     "text": "Starter $89 per user a month, billed monthly",
-    "tag": "Lightfield"
+    "logos": [
+     "lightfield.com"
+    ]
    },
    {
     "icon": "gauge",
     "name": "Credits",
     "text": "Agents and AI features use credits",
-    "tag": "HubSpot, Attio, Salesforce"
+    "logos": [
+     "hubspot.com",
+     "attio.com",
+     "salesforce.com"
+    ]
    }
   ],
   "foot": "From each vendor's site, November 2026."
@@ -75,7 +85,7 @@
   "label": "Across the sale",
   "title": "Busy work the agent takes on",
   "cols": 2,
-  "hero": 99,
+  "hero": false,
   "items": [
    {
     "icon": "search",

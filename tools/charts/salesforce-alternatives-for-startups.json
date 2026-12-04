@@ -3,66 +3,64 @@
   "file": "import-map.svg",
   "svgTitle": "What a Salesforce import brings over to Omniscient",
   "desc": "What Omniscient's Salesforce importer brings over and where each record lands. Accounts with their name and website become companies, matched by domain. Contacts with an email become people, linked to their company. Leads not yet converted become people, linked to a company from their website or work email. Active opportunity stages become one pipeline, with won and lost stages kept. Opportunities with amount, close date and owner become opportunities, with the owner matched to a teammate by email. Classic notes on accounts, contacts and opportunities land on the same record. Tasks, events, cases, files, enhanced notes, custom objects and custom fields stay in Salesforce, and contacts and leads with no email are skipped. The importer only reads, and its saved Salesforce login is deleted when the import finishes.",
-  "type": "matrix",
+  "type": "map",
   "label": "Salesforce import",
   "title": "Where each Salesforce record lands",
-  "labelWidth": 170,
-  "hero": 1,
-  "head": [
-   {
-    "name": "Salesforce",
-    "logo": "salesforce.com"
-   },
-   {
-    "name": "Omniscient",
-    "logo": "tryomniscient.com"
-   }
-  ],
+  "foot": "Reads only. Its login is deleted at the end.",
+  "from": {
+   "name": "Salesforce",
+   "logo": "salesforce.com"
+  },
+  "to": {
+   "name": "Omniscient",
+   "logo": "tryomniscient.com"
+  },
   "rows": [
    {
-    "name": "Accounts",
-    "cells": [
-     "Accounts, name and website",
-     "Companies, matched by domain"
-    ]
+    "from": "Accounts",
+    "fromText": "Name and website",
+    "to": "Companies",
+    "toText": "Matched by domain"
    },
    {
-    "name": "Contacts",
-    "cells": [
-     "Contacts with an email",
-     "People, linked to their company"
-    ]
+    "from": "Contacts",
+    "fromText": "With an email",
+    "to": "People",
+    "toText": "Linked to their company"
    },
    {
-    "name": "Leads",
-    "cells": [
-     "Leads not yet converted",
-     "People, company from domain"
-    ]
+    "from": "Leads",
+    "fromText": "Not yet converted",
+    "to": "People",
+    "toText": "Company from domain"
    },
    {
-    "name": "Stages",
-    "cells": [
-     "Active opportunity stages",
-     "One pipeline, won and lost kept"
-    ]
+    "from": "Opportunity stages",
+    "fromText": "Active stages",
+    "to": "One pipeline",
+    "toText": "Won and lost kept"
    },
    {
-    "name": "Opportunities",
-    "cells": [
-     "Opportunities, amount, close date, owner",
-     "Opportunities, owner matched by email"
-    ]
+    "from": "Opportunities",
+    "fromText": "Amount, close date, owner",
+    "to": "Opportunities",
+    "toText": "Owner matched by email"
    },
    {
-    "name": "Notes",
-    "cells": [
-     "Classic notes on accounts, contacts and opportunities",
-     "Notes on the same record"
-    ]
+    "from": "Classic notes",
+    "fromText": "On accounts, contacts and opportunities",
+    "to": "Notes",
+    "toText": "On the same record"
    }
   ],
-  "foot": "Stays in Salesforce: tasks, events, cases and files; enhanced notes, custom objects and fields. Skipped: contacts and leads with no email. Reads only. Its login is deleted at the end."
+  "left": {
+   "title": "Stays in Salesforce",
+   "items": [
+    "Tasks, events, cases and files",
+    "Enhanced notes, custom objects and fields",
+    "Skipped: contacts and leads with no email"
+   ]
+  }
  },
  {
   "file": "salesforce-editions.svg",
@@ -88,8 +86,7 @@
     "label": "Pro Suite, billed yearly",
     "logo": "salesforce.com",
     "value": 100,
-    "display": "$100",
-    "hero": true
+    "display": "$100"
    },
    {
     "label": "Core, billed yearly",
