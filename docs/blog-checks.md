@@ -294,3 +294,10 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - Lightfield's help docs are mostly text; the workflow image is from docs.lightfield.app, and the target accounts and Ask Lightfield images are from the product views on lightfield.com. The page doesn't say whether the accounts shown are real customers.
 - "5,000+ companies" and the $47M Series A led by a16z are Lightfield's own claims on its site.
 - No G2 rating read today (G2 blocks our reader), so the post shows none.
+
+## monaco-crm-review (2026-12-04)
+- Monaco lists no plan tiers or per-month prices: only the $10,000 upfront commit (1,000,000 credits at one cent) and usage billing after. Credit costs per agent action aren't stated, so the post gives none.
+- No free trial is mentioned on monaco.com; the post says Monaco starts with a demo.
+- No help or docs site is linked, so both product images are from monaco.com (product and home pages). The page doesn't say whether the accounts shown are real customers. A video still with a person's face was left out.
+- No customer count or funding amount is stated; the post names investors from the company page only. "$40M Series A" appears only in customer quotes and is left out.
+- No G2 rating read today (G2 blocks our reader).
