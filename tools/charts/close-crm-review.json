@@ -1,0 +1,145 @@
+[
+ {
+  "file": "plans.svg",
+  "svgTitle": "Close plans a month, billed yearly",
+  "desc": "Close plans a month on yearly billing: Solo $9 for 1 user, or $19 billed monthly; Essentials $35 per user, or $49 billed monthly; Growth $99 per user, or $109 billed monthly; Scale $139 per user, or $149 billed monthly. Calling and SMS usage is billed on top. From close.com/pricing, November 2026.",
+  "type": "plans",
+  "label": "Close pricing",
+  "title": "A month, billed yearly",
+  "head": [
+   "Plan",
+   "Billed yearly",
+   "Details"
+  ],
+  "rows": [
+   {
+    "name": "Solo",
+    "logo": "close.com",
+    "price": "$9",
+    "unit": "/ month",
+    "note": "1 user, $19 billed monthly"
+   },
+   {
+    "name": "Essentials",
+    "logo": "close.com",
+    "price": "$35",
+    "unit": "/ user",
+    "note": "$49 billed monthly"
+   },
+   {
+    "name": "Growth",
+    "logo": "close.com",
+    "price": "$99",
+    "unit": "/ user",
+    "note": "$109 billed monthly"
+   },
+   {
+    "name": "Scale",
+    "logo": "close.com",
+    "price": "$139",
+    "unit": "/ user",
+    "note": "$149 billed monthly"
+   }
+  ],
+  "foot": "Calling and SMS usage is billed on top."
+ },
+ {
+  "file": "plan-adds.svg",
+  "svgTitle": "What each Close plan adds",
+  "desc": "What each Close plan adds: Solo has built-in calling, email and SMS, the AI Notetaker and Chloe, the AI assistant; Essentials adds unlimited users, Local Presence calling and team performance reports; Growth adds the Power Dialer, Workflows and AI Playbooks; Scale adds the Predictive Dialer, live call coaching and custom objects.",
+  "type": "adds",
+  "label": "By plan",
+  "title": "What each plan adds",
+  "rows": [
+   {
+    "name": "Solo",
+    "logo": "close.com",
+    "items": [
+     "Calling, email and SMS",
+     "AI Notetaker",
+     "Chloe"
+    ]
+   },
+   {
+    "name": "Essentials",
+    "logo": "close.com",
+    "items": [
+     "Unlimited users",
+     "Local Presence",
+     "Team reports"
+    ]
+   },
+   {
+    "name": "Growth",
+    "logo": "close.com",
+    "items": [
+     "Power Dialer",
+     "Workflows",
+     "AI Playbooks"
+    ]
+   },
+   {
+    "name": "Scale",
+    "logo": "close.com",
+    "items": [
+     "Predictive Dialer",
+     "Live coaching",
+     "Custom objects"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "team-cost.svg",
+  "svgTitle": "What a team of 5 pays a month, billed yearly",
+  "desc": "A team of 5 users a month on yearly billing: Close Essentials $175, Close Growth $495 and Close Scale $695, plus calling and SMS usage; Omniscient Starter $95, Pro $245 and Business $495. From close.com/pricing and tryomniscient.com, November 2026.",
+  "type": "bars",
+  "label": "Team of 5",
+  "title": "Monthly bill, billed yearly",
+  "rows": [
+   {
+    "label": "Close Essentials",
+    "logo": "close.com",
+    "value": 175,
+    "display": "$175",
+    "group": 1
+   },
+   {
+    "label": "Close Growth",
+    "logo": "close.com",
+    "value": 495,
+    "display": "$495",
+    "group": 1
+   },
+   {
+    "label": "Close Scale",
+    "logo": "close.com",
+    "value": 695,
+    "display": "$695",
+    "group": 1
+   },
+   {
+    "label": "Omniscient Starter",
+    "logo": "tryomniscient.com",
+    "value": 95,
+    "display": "$95",
+    "group": 2
+   },
+   {
+    "label": "Omniscient Pro",
+    "logo": "tryomniscient.com",
+    "value": 245,
+    "display": "$245",
+    "group": 2
+   },
+   {
+    "label": "Omniscient Business",
+    "logo": "tryomniscient.com",
+    "value": 495,
+    "display": "$495",
+    "group": 2
+   }
+  ],
+  "foot": "Close calling and SMS usage is billed on top."
+ }
+]

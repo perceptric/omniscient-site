@@ -1,0 +1,102 @@
+[
+ {
+  "file": "how-it-works.svg",
+  "svgTitle": "How Monaco works",
+  "desc": "How Monaco works, in six steps: build your target market, scored for you; overlay signals such as hiring, website visits and demo requests; run sequences, where Autopilot picks who to email and when; capture calls and meetings, summarized on the record; track the pipeline with stages, risk flags and fields that fill in; and ask Monaco, a chat for priorities and insights.",
+  "type": "steps",
+  "label": "How it works",
+  "title": "Six steps, one platform",
+  "cols": 2,
+  "items": [
+   {
+    "icon": "target",
+    "name": "Build TAM",
+    "text": "Your target market, built and scored for you"
+   },
+   {
+    "icon": "signal",
+    "name": "Overlay signals",
+    "text": "Hiring, website visits and demo requests"
+   },
+   {
+    "icon": "send",
+    "name": "Execute sequences",
+    "text": "Autopilot picks who to email and when"
+   },
+   {
+    "icon": "mic",
+    "name": "Capture activity",
+    "text": "Calls and meetings summarized on the record"
+   },
+   {
+    "icon": "kanban",
+    "name": "Track pipeline",
+    "text": "Stages, risk flags and fields that fill in"
+   },
+   {
+    "icon": "chat",
+    "name": "Ask Monaco",
+    "text": "A chat for priorities and insights"
+   }
+  ]
+ },
+ {
+  "file": "pricing.svg",
+  "svgTitle": "How Monaco pricing works",
+  "desc": "How Monaco pricing works: a $10,000 upfront commit, paid once when you sign, buys 1,000,000 credits at one cent per credit, which Monaco says covers about the first three months for most customers. After the credits, you pay monthly for what you use. There are no seats and no platform fee, with unlimited users and agents. From monaco.com/pricing, December 2026.",
+  "type": "flow",
+  "label": "Monaco pricing",
+  "title": "Credits, then pay as you go",
+  "prefix": "Stage",
+  "items": [
+   {
+    "icon": "card",
+    "name": "$10,000 upfront commit",
+    "text": "One payment when you sign"
+   },
+   {
+    "icon": "layers",
+    "name": "1,000,000 credits",
+    "text": "At one cent per credit. Covers about the first three months for most teams."
+   },
+   {
+    "icon": "refresh",
+    "name": "Pay as you go",
+    "text": "Monthly, for what you use, once the credits run out"
+   }
+  ],
+  "foot": "No seats and no platform fee. Unlimited users and agents."
+ },
+ {
+  "file": "start-cost.svg",
+  "svgTitle": "What it takes to start",
+  "desc": "What it takes to start: Monaco begins with a $10,000 upfront commit in credits, which it says covers about the first three months for most customers; a team of 5 on Omniscient Pro pays $2,940 for a full year and on Omniscient Starter $1,140 for a full year, billed yearly. From monaco.com/pricing and tryomniscient.com, December 2026.",
+  "type": "bars",
+  "label": "Getting started",
+  "title": "What you pay to begin",
+  "rows": [
+   {
+    "label": "Monaco",
+    "logo": "monaco.com",
+    "value": 10000,
+    "display": "$10,000",
+    "group": 1
+   },
+   {
+    "label": "Omniscient Pro, team of 5",
+    "logo": "tryomniscient.com",
+    "value": 2940,
+    "display": "$2,940",
+    "group": 1
+   },
+   {
+    "label": "Omniscient Starter, team of 5",
+    "logo": "tryomniscient.com",
+    "value": 1140,
+    "display": "$1,140",
+    "group": 1
+   }
+  ],
+  "foot": "Monaco: upfront commit in credits, then usage billed monthly once they run out. Omniscient: a full year, billed yearly."
+ }
+]

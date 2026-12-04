@@ -8,7 +8,7 @@ description: How to build, check and publish an Omniscient blog post or site pag
 ## Blog posts
 
 1. Write in `blog/_src/<slug>.md`. Blocks (```tools, ```rating, ```try, ```callout, ```cta, ```faq, ```steps, ```tree) are documented in README.md under "Blocks".
-2. Skin new charts: `node tools/chart-skin.mjs <slug>` (a white card on the starry stage with slight top and side padding and none below, raised boxes, logos by tool names; it skips charts already skinned). Then build one post: `node tools/blog.mjs <slug>`. Build all, the index and covers: `node tools/blog.mjs --all`.
+2. Draw charts: write `tools/charts/<slug>.json` (types: steps, flow, plans, adds, bars, compare, cards, matrix; fields at the top of `tools/charts.mjs`; copy a spec like `tools/charts/close-crm-review.json`) and run `node tools/charts.mjs <slug>`. Never hand-draw a chart SVG. Then build one post: `node tools/blog.mjs <slug>`. Build all, the index and covers: `node tools/blog.mjs --all`.
 3. Read the build warnings. Word count, missing screenshots and unclosed blocks show there. Fix what you changed.
 4. Apply the layout and stamp assets: `node tools/layout.mjs`.
 5. Run the voice check from the blog-voice skill on every file you changed, and this one for removed features:
