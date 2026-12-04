@@ -1,0 +1,67 @@
+[
+ {
+  "file": "pricing.svg",
+  "svgTitle": "Attio and Omniscient prices a month, billed yearly",
+  "desc": "Prices a month, billed yearly. Attio: Free $0 for up to 3 users; Plus $40 for the workspace and first user, then $35 per user, up to 10 users; Pro $100 with the first user, then $79 per user; Ultra $1,000 with 5 users, then $189 per user. Omniscient, per seat: Free $0 for teammates who only view or log data; Starter $19; Pro $49; Business $99. Omniscient's monthly billing costs 20% more. From attio.com/pricing and tryomniscient.com, November 2026.",
+  "type": "plans",
+  "label": "Pricing",
+  "title": "A month, billed yearly",
+  "head": [
+   "Plan",
+   "Price",
+   "Details"
+  ],
+  "rows": [
+   {
+    "name": "Free",
+    "logo": "attio.com",
+    "price": "$0",
+    "note": "Up to 3 users"
+   },
+   {
+    "name": "Plus",
+    "logo": "attio.com",
+    "price": "$40",
+    "note": "With the first user, then $35 per user, up to 10 users"
+   },
+   {
+    "name": "Pro",
+    "logo": "attio.com",
+    "price": "$100",
+    "note": "With the first user, then $79 per user"
+   },
+   {
+    "name": "Ultra",
+    "logo": "attio.com",
+    "price": "$1,000",
+    "note": "With 5 users, then $189 per user"
+   },
+   {
+    "name": "Free",
+    "logo": "tryomniscient.com",
+    "price": "$0",
+    "note": "For teammates who only view or log data"
+   },
+   {
+    "name": "Starter",
+    "logo": "tryomniscient.com",
+    "price": "$19",
+    "unit": "/ seat",
+    "note": "Monthly billing costs 20% more"
+   },
+   {
+    "name": "Pro",
+    "logo": "tryomniscient.com",
+    "price": "$49",
+    "unit": "/ seat"
+   },
+   {
+    "name": "Business",
+    "logo": "tryomniscient.com",
+    "price": "$99",
+    "unit": "/ seat"
+   }
+  ],
+  "foot": "From attio.com/pricing and tryomniscient.com, November 2026."
+ }
+]

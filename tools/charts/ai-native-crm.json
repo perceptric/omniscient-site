@@ -1,0 +1,136 @@
+[
+ {
+  "file": "native-vs-added.svg",
+  "svgTitle": "AI-added CRM vs AI-native CRM",
+  "desc": "An AI-added CRM starts from records reps type in, keeps them in a classic database, and adds AI features on top, often as an add-on. An AI-native CRM starts from every email, call and meeting, keeps them in one memory, has agents do the work, and lets you accept each change.",
+  "type": "compare",
+  "label": "Where the AI sits",
+  "title": "Added on top vs built in",
+  "cols": [
+   {
+    "name": "AI-added CRM",
+    "items": [
+     {
+      "name": "Reps type it in",
+      "text": "Fields filled by hand"
+     },
+     {
+      "name": "Classic database",
+      "text": "Records and fields"
+     },
+     {
+      "name": "AI features on top",
+      "text": "Often an add-on or credits"
+     },
+     {
+      "name": "Reps update fields",
+      "text": "Busy work stays with people"
+     }
+    ]
+   },
+   {
+    "name": "AI-native CRM",
+    "hero": true,
+    "items": [
+     {
+      "name": "Every conversation",
+      "text": "Email, calls and meetings"
+     },
+     {
+      "name": "One shared memory",
+      "text": "Each fact on the right deal"
+     },
+     {
+      "name": "Agents do the work",
+      "text": "Lists, notes, deal updates"
+     },
+     {
+      "name": "You accept changes",
+      "text": "Proof behind each one"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "pricing.svg",
+  "svgTitle": "How AI-native CRMs charge for AI",
+  "desc": "Five ways AI-native CRMs charge: Omniscient puts AI in the seat, from $19 per seat a month billed yearly; Day AI charges per agent, with a free plan and agents from $24 a month; Lightfield charges per user or per workspace, with Starter at $89 per user a month billed monthly; Clarify has a free plan and charges for the work its AI does, with Starter at $50 a month; Attio and Twenty sell seats that include monthly AI credits. From each vendor's site, November 2026.",
+  "type": "cards",
+  "label": "Pricing",
+  "title": "Five ways to pay for AI",
+  "cols": 3,
+  "items": [
+   {
+    "icon": "user",
+    "name": "AI in the seat",
+    "text": "From $19 per seat a month, billed yearly",
+    "tag": "Omniscient",
+    "hero": true
+   },
+   {
+    "icon": "bot",
+    "name": "Per agent",
+    "text": "Free plan, then agents from $24 a month",
+    "tag": "Day AI"
+   },
+   {
+    "icon": "building",
+    "name": "Per user or workspace",
+    "text": "Starter $89 per user a month, billed monthly",
+    "tag": "Lightfield"
+   },
+   {
+    "icon": "zap",
+    "name": "Pay for AI work",
+    "text": "Free plan, Starter $50 a month with credits",
+    "tag": "Clarify"
+   },
+   {
+    "icon": "gauge",
+    "name": "Seats plus credits",
+    "text": "Plans include monthly AI credits",
+    "tag": "Attio and Twenty"
+   }
+  ],
+  "foot": "Prices are from each vendor's site in November 2026."
+ },
+ {
+  "file": "signs.svg",
+  "svgTitle": "5 signs a CRM is AI-native",
+  "desc": "Five signs a CRM is AI-native: it was built around AI from day one; it reads every conversation from email, calendar and calls on its own; its agents run whole jobs beyond answers and summaries; it shows a source behind every change; and its AI pricing is clear, whether in the seat, per agent or on credits.",
+  "type": "steps",
+  "label": "Checklist",
+  "title": "5 signs a CRM is AI-native",
+  "cols": 2,
+  "prefix": "Sign",
+  "hero": 99,
+  "items": [
+   {
+    "icon": "sparkles",
+    "name": "Built around AI from day one",
+    "text": "The AI is part of the core product"
+   },
+   {
+    "icon": "inbox",
+    "name": "Reads every conversation",
+    "text": "Email, calendar and calls sync on their own"
+   },
+   {
+    "icon": "bot",
+    "name": "Agents run whole jobs",
+    "text": "Beyond answers and summaries"
+   },
+   {
+    "icon": "eye",
+    "name": "Shows its work",
+    "text": "A source behind every change"
+   },
+   {
+    "icon": "dollar",
+    "name": "Clear AI pricing",
+    "text": "In the seat, per agent or on credits"
+   }
+  ]
+ }
+]

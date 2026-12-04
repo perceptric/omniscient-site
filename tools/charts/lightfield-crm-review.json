@@ -1,0 +1,159 @@
+[
+ {
+  "file": "plans.svg",
+  "svgTitle": "Lightfield plans a month",
+  "desc": "Lightfield plans a month: Starter $89 per user billed monthly, up to 3 seats; Pro $999 for the workspace billed annually, with 5 capture seats; Growth $2,999 for the workspace billed annually, with 10 capture seats; Enterprise custom, billed annually. Starter has a 14-day free trial. From lightfield.com/pricing, December 2026.",
+  "type": "plans",
+  "label": "Lightfield pricing",
+  "title": "Plans a month",
+  "head": [
+   "Plan",
+   "A month",
+   "Details"
+  ],
+  "rows": [
+   {
+    "name": "Starter",
+    "logo": "lightfield.com",
+    "price": "$89",
+    "unit": "/ user",
+    "note": "Billed monthly, up to 3 seats"
+   },
+   {
+    "name": "Pro",
+    "logo": "lightfield.com",
+    "price": "$999",
+    "note": "For the workspace, billed annually, 5 capture seats"
+   },
+   {
+    "name": "Growth",
+    "logo": "lightfield.com",
+    "price": "$2,999",
+    "note": "For the workspace, billed annually, 10 capture seats"
+   },
+   {
+    "name": "Enterprise",
+    "logo": "lightfield.com",
+    "price": "Custom",
+    "note": "Billed annually"
+   }
+  ],
+  "foot": "Starter has a 14-day free trial. Extra capture seats are $200 a month, billed annually."
+ },
+ {
+  "file": "plan-adds.svg",
+  "svgTitle": "What each Lightfield plan adds",
+  "desc": "What each Lightfield plan adds: Starter has automatic record updates, meeting recording and transcription, and email, calendar and Slack sync; Pro adds workflows and automations, multi-channel sequences, dashboards and workspace credits for agent work; Growth adds inbox warming, advanced enrichment, the Lightfield assistant and a dialer integration; Enterprise adds permissions by object and record, SSO, SCIM and two-way CRM sync.",
+  "type": "adds",
+  "label": "By plan",
+  "title": "What each plan adds",
+  "rows": [
+   {
+    "name": "Starter",
+    "logo": "lightfield.com",
+    "items": [
+     "Automatic record updates",
+     "Meeting recording",
+     "Email, calendar and Slack sync"
+    ]
+   },
+   {
+    "name": "Pro",
+    "logo": "lightfield.com",
+    "items": [
+     "Workflows",
+     "Multi-channel sequences",
+     "Dashboards",
+     "Workspace credits"
+    ]
+   },
+   {
+    "name": "Growth",
+    "logo": "lightfield.com",
+    "items": [
+     "Inbox warming",
+     "Advanced enrichment",
+     "Lightfield assistant",
+     "Dialer integration"
+    ]
+   },
+   {
+    "name": "Enterprise",
+    "logo": "lightfield.com",
+    "items": [
+     "Record permissions",
+     "SSO",
+     "SCIM",
+     "Two-way CRM sync"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "team-cost.svg",
+  "svgTitle": "What a team pays a month, by team size",
+  "desc": "What a team pays a month, by team size: 1 person pays $89 on Lightfield Starter or $49 on Omniscient Pro; 3 people pay $267 on Lightfield Starter or $147 on Omniscient Pro; 5 people pay $999 on Lightfield Pro or $245 on Omniscient Pro; 10 people pay $2,999 on Lightfield Growth or $490 on Omniscient Pro. Lightfield Starter is billed monthly and its Pro and Growth annually; Omniscient Pro is billed yearly. From lightfield.com/pricing and tryomniscient.com, December 2026.",
+  "type": "bars",
+  "label": "By team size",
+  "title": "Monthly bill for the team",
+  "rows": [
+   {
+    "label": "1 person, Lightfield Starter",
+    "logo": "lightfield.com",
+    "value": 89,
+    "display": "$89",
+    "group": 1
+   },
+   {
+    "label": "1 person, Omniscient Pro",
+    "logo": "tryomniscient.com",
+    "value": 49,
+    "display": "$49",
+    "group": 1
+   },
+   {
+    "label": "3 people, Lightfield Starter",
+    "logo": "lightfield.com",
+    "value": 267,
+    "display": "$267",
+    "group": 2
+   },
+   {
+    "label": "3 people, Omniscient Pro",
+    "logo": "tryomniscient.com",
+    "value": 147,
+    "display": "$147",
+    "group": 2
+   },
+   {
+    "label": "5 people, Lightfield Pro",
+    "logo": "lightfield.com",
+    "value": 999,
+    "display": "$999",
+    "group": 3
+   },
+   {
+    "label": "5 people, Omniscient Pro",
+    "logo": "tryomniscient.com",
+    "value": 245,
+    "display": "$245",
+    "group": 3
+   },
+   {
+    "label": "10 people, Lightfield Growth",
+    "logo": "lightfield.com",
+    "value": 2999,
+    "display": "$2,999",
+    "group": 4
+   },
+   {
+    "label": "10 people, Omniscient Pro",
+    "logo": "tryomniscient.com",
+    "value": 490,
+    "display": "$490",
+    "group": 4
+   }
+  ],
+  "foot": "Starter fits up to 3 seats, so a team of 5 moves to Pro. Lightfield Starter is billed monthly, Pro and Growth annually; Omniscient Pro is billed yearly."
+ }
+]

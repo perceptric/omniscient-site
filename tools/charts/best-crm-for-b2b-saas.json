@@ -1,0 +1,119 @@
+[
+ {
+  "file": "entry-prices.svg",
+  "svgTitle": "First paid plan per seat a month for 10 B2B SaaS CRMs",
+  "desc": "The first paid plan for a team, per seat a month, as of November 2026. Freshsales Growth $9, billed yearly. Twenty Pro $9, billed yearly. monday CRM Basic $12, billed yearly, for 3 seats or more. Omniscient Starter $19, billed yearly. HubSpot Sales Hub Starter from $20. Day AI Turbo $24, per agent, billed yearly. Salesforce Starter Suite $25, monthly or yearly. Salesflare Growth $29, billed yearly. Attio Plus $35 for each user after the first, billed yearly. Close Essentials $35, billed yearly. Close Solo costs $9 for one user, and Clarify is priced by AI work with unlimited seats, free and then $50 a month. Pipedrive's and Zoho CRM's paid plans are on their sites.",
+  "type": "bars",
+  "label": "Pricing",
+  "title": "First paid plan, per seat a month",
+  "rows": [
+   {
+    "label": "Freshsales Growth",
+    "logo": "freshsales.io",
+    "value": 9,
+    "display": "$9",
+    "group": 1
+   },
+   {
+    "label": "Twenty Pro",
+    "logo": "twenty.com",
+    "value": 9,
+    "display": "$9",
+    "group": 1
+   },
+   {
+    "label": "monday CRM Basic, 3+ seats",
+    "logo": "monday.com",
+    "value": 12,
+    "display": "$12",
+    "group": 1
+   },
+   {
+    "label": "Omniscient Starter",
+    "logo": "tryomniscient.com",
+    "value": 19,
+    "display": "$19",
+    "group": 1
+   },
+   {
+    "label": "HubSpot Sales Hub Starter",
+    "logo": "hubspot.com",
+    "value": 20,
+    "display": "From $20",
+    "group": 1
+   },
+   {
+    "label": "Day AI Turbo, per agent",
+    "logo": "day.ai",
+    "value": 24,
+    "display": "$24",
+    "group": 1
+   },
+   {
+    "label": "Salesforce Starter Suite",
+    "logo": "salesforce.com",
+    "value": 25,
+    "display": "$25",
+    "group": 1
+   },
+   {
+    "label": "Salesflare Growth",
+    "logo": "salesflare.com",
+    "value": 29,
+    "display": "$29",
+    "group": 1
+   },
+   {
+    "label": "Attio Plus, each added user",
+    "logo": "attio.com",
+    "value": 35,
+    "display": "$35",
+    "group": 1
+   },
+   {
+    "label": "Close Essentials",
+    "logo": "close.com",
+    "value": 35,
+    "display": "$35",
+    "group": 1
+   }
+  ],
+  "foot": "Billed yearly, except Salesforce (monthly or yearly) and HubSpot. Plans as of November 2026. Close Solo is $9 for one user, and Clarify charges for AI work, free and then $50 a month, with unlimited seats. See Pipedrive's and Zoho CRM's plans on their sites."
+ },
+ {
+  "file": "product-usage.svg",
+  "svgTitle": "How product usage reaches the account record in your CRM",
+  "desc": "How product usage gets from your app to the account record in a CRM, in five steps. 01 Your product sends logins, seats used and features as events. 02 Your warehouse, such as BigQuery or Snowflake, adds them up per account. 03 A sync tool such as Polytomic or Hightouch, or your own calls to the CRM's API, moves the numbers across. 04 The account record gets fields like plan, seats, active users and health. 05 Your team sees views and alerts, such as a renewal coming up, usage falling or room to grow.",
+  "type": "flow",
+  "label": "Product data",
+  "title": "From your app to the account record",
+  "items": [
+   {
+    "icon": "activity",
+    "name": "Your product",
+    "text": "Logins, seats used and features, sent as events"
+   },
+   {
+    "icon": "database",
+    "name": "Your warehouse",
+    "text": "BigQuery or Snowflake adds them up per account"
+   },
+   {
+    "icon": "refresh",
+    "name": "A sync",
+    "text": "Polytomic, Hightouch or your own calls to the CRM's API"
+   },
+   {
+    "icon": "building",
+    "name": "The account record",
+    "text": "Fields like plan, seats, active users and health"
+   },
+   {
+    "icon": "users",
+    "name": "Your team",
+    "text": "Views and alerts: renewal soon, usage falling, room to grow"
+   }
+  ],
+  "foot": "The same path Attio describes on its own blog, October 2026."
+ }
+]

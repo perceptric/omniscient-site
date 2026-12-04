@@ -1,0 +1,106 @@
+[
+ {
+  "file": "crm-by-channel.svg",
+  "svgTitle": "Which CRM fits the way a founder sells",
+  "desc": "Seven ways founders sell, each with what the CRM needs to do and the CRMs to look at. Email and meetings need capture without typing: Omniscient, Lightfield, Day AI or Clarify. Selling from Gmail all day needs a CRM inside the inbox: Streak. LinkedIn and introductions need people saved from LinkedIn: folk or Salesflare. Phone calls need a dialer next to each lead: Close. Tracking investors and partners too needs your own objects and pipelines: Attio or Twenty. A first sales hire needs a board of stages to share: Pipedrive or HubSpot. Keeping up with your network needs reminders to keep in touch: Dex.",
+  "type": "steps",
+  "label": "By channel",
+  "title": "Which CRM fits the way you sell",
+  "cols": 2,
+  "prefix": "Channel",
+  "hero": 99,
+  "items": [
+   {
+    "icon": "mail",
+    "name": "Email and meetings",
+    "text": "Capture without typing. Omniscient, Lightfield, Day AI, Clarify"
+   },
+   {
+    "icon": "inbox",
+    "name": "Gmail all day",
+    "text": "A CRM inside the inbox. Streak"
+   },
+   {
+    "icon": "link",
+    "name": "LinkedIn and introductions",
+    "text": "People saved from LinkedIn. folk, Salesflare"
+   },
+   {
+    "icon": "phone",
+    "name": "Phone calls",
+    "text": "A dialer next to each lead. Close"
+   },
+   {
+    "icon": "briefcase",
+    "name": "Investors and partners too",
+    "text": "Your own objects and pipelines. Attio, Twenty"
+   },
+   {
+    "icon": "users",
+    "name": "A first sales hire",
+    "text": "A board of stages to share. Pipedrive, HubSpot"
+   },
+   {
+    "icon": "calendar",
+    "name": "Keeping up your network",
+    "text": "Reminders to keep in touch. Dex"
+   }
+  ],
+  "foot": "Our suggestions, November 2026."
+ },
+ {
+  "file": "inbox-sharing.svg",
+  "svgTitle": "What a teammate sees from your inbox in Omniscient",
+  "desc": "Each connected inbox has one of three sharing rules. Full access shows teammates who and when, the subject and preview, Otto's facts and the quotes behind them. Who and when only shows who you emailed or met and when, plus Otto's facts without their quotes. Only me shows teammates nothing from that inbox. Separately, people whose emails or domains are on your do not track list are never synced from your inbox.",
+  "type": "matrix",
+  "label": "Inbox sharing",
+  "title": "What a teammate sees from your inbox",
+  "labelWidth": 300,
+  "head": [
+   {
+    "name": "Full access"
+   },
+   {
+    "name": "Who and when only"
+   },
+   {
+    "name": "Only me"
+   }
+  ],
+  "rows": [
+   {
+    "name": "Who and when",
+    "cells": [
+     true,
+     true,
+     false
+    ]
+   },
+   {
+    "name": "Subject and preview",
+    "cells": [
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "name": "Otto's facts",
+    "cells": [
+     true,
+     true,
+     false
+    ]
+   },
+   {
+    "name": "Quotes behind facts",
+    "cells": [
+     true,
+     false,
+     false
+    ]
+   }
+  ],
+  "foot": "Do not track list: people at the emails and domains you add never sync from your inbox. From Omniscient's inbox settings. Only an inbox's owner can change its rule."
+ }
+]

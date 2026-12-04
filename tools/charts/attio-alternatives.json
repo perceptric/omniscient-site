@@ -1,0 +1,147 @@
+[
+ {
+  "file": "pricing.svg",
+  "svgTitle": "What a seat costs on each plan, billed yearly",
+  "desc": "Price per seat a month, mostly on yearly billing, for each plan, from each vendor in December 2026. Omniscient: Starter $19, Pro $49, Business $99. Twenty: Pro $9, Organization $39. monday CRM: Basic $12, Standard $17, Pro $28, from 3 seats. Copper: Basic $23, Professional $59, Business $99. folk: Standard $24, Premium $48, Enterprise from $80. Salesflare: Growth $29, Pro $49, Enterprise $99. Attio: Plus $35 and Pro $79 for each user after the first, whose seat comes with the workspace fee of $40 on Plus and $100 on Pro; Ultra costs $1,000 a month with 5 users. folk's Standard and Premium are also $30 and $60 billed monthly. Not shown: HubSpot, Close and Pipedrive, which are priced differently; Clarify, which costs $50 a month for the whole team on Starter; Affinity, which costs $2,000 per user a year on Essential; Day AI, which prices each agent from $24 a month; and Lightfield, which costs $89 per user a month billed monthly on Starter.",
+  "type": "bars",
+  "label": "Pricing",
+  "title": "Per seat a month, billed yearly",
+  "rows": [
+   {
+    "label": "Omniscient Starter",
+    "logo": "tryomniscient.com",
+    "value": 19,
+    "display": "$19",
+    "group": 1
+   },
+   {
+    "label": "Omniscient Pro",
+    "logo": "tryomniscient.com",
+    "value": 49,
+    "display": "$49",
+    "group": 1
+   },
+   {
+    "label": "Omniscient Business",
+    "logo": "tryomniscient.com",
+    "value": 99,
+    "display": "$99",
+    "group": 1
+   },
+   {
+    "label": "Twenty Pro",
+    "logo": "twenty.com",
+    "value": 9,
+    "display": "$9",
+    "group": 2
+   },
+   {
+    "label": "Twenty Organization",
+    "logo": "twenty.com",
+    "value": 39,
+    "display": "$39",
+    "group": 2
+   },
+   {
+    "label": "monday CRM Basic",
+    "logo": "monday.com",
+    "value": 12,
+    "display": "$12",
+    "group": 3
+   },
+   {
+    "label": "monday CRM Standard",
+    "logo": "monday.com",
+    "value": 17,
+    "display": "$17",
+    "group": 3
+   },
+   {
+    "label": "monday CRM Pro",
+    "logo": "monday.com",
+    "value": 28,
+    "display": "$28",
+    "group": 3
+   },
+   {
+    "label": "Copper Basic",
+    "logo": "copper.com",
+    "value": 23,
+    "display": "$23",
+    "group": 4
+   },
+   {
+    "label": "Copper Professional",
+    "logo": "copper.com",
+    "value": 59,
+    "display": "$59",
+    "group": 4
+   },
+   {
+    "label": "Copper Business",
+    "logo": "copper.com",
+    "value": 99,
+    "display": "$99",
+    "group": 4
+   },
+   {
+    "label": "folk Standard",
+    "logo": "folk.app",
+    "value": 24,
+    "display": "$24",
+    "group": 5
+   },
+   {
+    "label": "folk Premium",
+    "logo": "folk.app",
+    "value": 48,
+    "display": "$48",
+    "group": 5
+   },
+   {
+    "label": "folk Enterprise",
+    "logo": "folk.app",
+    "value": 80,
+    "display": "From $80",
+    "group": 5
+   },
+   {
+    "label": "Salesflare Growth",
+    "logo": "salesflare.com",
+    "value": 29,
+    "display": "$29",
+    "group": 6
+   },
+   {
+    "label": "Salesflare Pro",
+    "logo": "salesflare.com",
+    "value": 49,
+    "display": "$49",
+    "group": 6
+   },
+   {
+    "label": "Salesflare Enterprise",
+    "logo": "salesflare.com",
+    "value": 99,
+    "display": "$99",
+    "group": 6
+   },
+   {
+    "label": "Attio Plus",
+    "logo": "attio.com",
+    "value": 35,
+    "display": "$35",
+    "group": 7
+   },
+   {
+    "label": "Attio Pro",
+    "logo": "attio.com",
+    "value": 79,
+    "display": "$79",
+    "group": 7
+   }
+  ],
+  "max": 100,
+  "foot": "monday CRM plans start at 3 seats. Attio's first seat comes with a $40 (Plus) or $100 (Pro) workspace fee. folk's prices are also $30 and $60 billed monthly. Not shown: HubSpot, Close and Pipedrive (priced differently), Clarify ($50 a month for the whole team), Affinity ($2,000 per user a year), Day AI (from $24 per agent) and Lightfield ($89, billed monthly)."
+ }
+]

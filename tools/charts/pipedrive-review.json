@@ -1,0 +1,98 @@
+[
+ {
+  "file": "plans.svg",
+  "svgTitle": "Pipedrive plans and limits",
+  "desc": "Pipedrive plans and their limits: Lite has pipelines, Insights and AI reports with 2,500 active leads and deals per user; Growth adds email sync, automations and sequences with 5,000 per user; Premium adds LeadBooster, custom scoring and the team inbox with 15,000 leads and deals per company; Ultimate adds contact data enrichment and security rules, with up to 500 custom fields and 500 reports per user. From Pipedrive's help center, November 2026.",
+  "type": "matrix",
+  "label": "Pipedrive plans",
+  "title": "Four plans, by limits",
+  "foot": "Every plan starts with a 14-day free trial. See prices on pipedrive.com.",
+  "labelWidth": 180,
+  "head": [
+   {
+    "name": "Includes"
+   },
+   {
+    "name": "Key limit"
+   }
+  ],
+  "rows": [
+   {
+    "name": "Lite",
+    "cells": [
+     "Pipelines, Insights, AI reports",
+     "2,500 leads and deals per user"
+    ]
+   },
+   {
+    "name": "Growth",
+    "cells": [
+     "Email sync, automations, sequences",
+     "5,000 leads and deals per user"
+    ]
+   },
+   {
+    "name": "Premium",
+    "cells": [
+     "LeadBooster, scoring, team inbox",
+     "15,000 leads and deals per company"
+    ]
+   },
+   {
+    "name": "Ultimate",
+    "cells": [
+     "Contact enrichment, security rules",
+     "Up to 500 custom fields"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "plan-adds.svg",
+  "svgTitle": "What each Pipedrive plan adds",
+  "desc": "What each Pipedrive plan adds: Lite has customizable pipelines, the Leads Inbox, Insights reports and AI report creation; Growth adds email sync, automations, sequences and the forecast view; Premium adds LeadBooster, custom scoring, the team inbox and AI email writing and summaries; Ultimate adds contact data enrichment, security alerts and security rules.",
+  "type": "adds",
+  "label": "By plan",
+  "title": "What each plan adds",
+  "rows": [
+   {
+    "name": "Lite",
+    "logo": "pipedrive.com",
+    "items": [
+     "Pipelines",
+     "Leads Inbox",
+     "Insights",
+     "AI reports"
+    ]
+   },
+   {
+    "name": "Growth",
+    "logo": "pipedrive.com",
+    "items": [
+     "Email sync",
+     "Automations",
+     "Sequences",
+     "Forecast"
+    ]
+   },
+   {
+    "name": "Premium",
+    "logo": "pipedrive.com",
+    "items": [
+     "LeadBooster",
+     "Scoring",
+     "Team inbox",
+     "AI email"
+    ]
+   },
+   {
+    "name": "Ultimate",
+    "logo": "pipedrive.com",
+    "items": [
+     "Contact enrichment",
+     "Security alerts and rules"
+    ]
+   }
+  ]
+ }
+]

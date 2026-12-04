@@ -1,0 +1,79 @@
+[
+ {
+  "file": "ai-pricing.svg",
+  "svgTitle": "How AI CRMs charge for AI",
+  "desc": "Omniscient includes AI in each paid seat, from $19 a month billed yearly. HubSpot, Attio, Close, folk and monday CRM add AI credits to the seat. Day AI prices each paid seat as an agent, and Lightfield charges for capture seats with free viewer seats on Pro. Clarify has a free plan, then charges $50 a month for the workspace, with credits and any number of seats. Salesforce adds AI on Core and above, Microsoft Dynamics 365 Sales from Enterprise, Zoho CRM puts its agents on Professional and above, and Pipedrive and Freshsales keep their richer AI for higher plans.",
+  "type": "cards",
+  "label": "AI pricing",
+  "title": "How AI CRMs charge for AI",
+  "cols": 3,
+  "items": [
+   {
+    "icon": "user",
+    "name": "Included in the seat",
+    "text": "Omniscient. Paid seats from $19 a month, billed yearly",
+    "hero": true
+   },
+   {
+    "icon": "gauge",
+    "name": "Seat plus AI credits",
+    "text": "HubSpot, Attio, Close, folk, monday CRM"
+   },
+   {
+    "icon": "bot",
+    "name": "Per agent or capture seat",
+    "text": "Day AI, Lightfield. Free viewer seats, paid seats for AI work"
+   },
+   {
+    "icon": "building",
+    "name": "Credits, any seats",
+    "text": "Clarify. Free plan, then $50 a month for the workspace"
+   },
+   {
+    "icon": "layers",
+    "name": "On higher editions",
+    "text": "Salesforce, Dynamics 365, Zoho CRM, Pipedrive, Freshsales"
+   }
+  ]
+ },
+ {
+  "file": "fill-a-field.svg",
+  "svgTitle": "How Omniscient decides whether an AI value fills a CRM field",
+  "desc": "An email, meeting or call comes in. Otto proposes a value with a quote. If Otto is under 60% sure or has no quote, the value is dropped. If a person typed the field, it is left as it is. If the field rule is on auto, the field is empty and Otto is at least 85% sure, the field is filled and the quote is saved. Otherwise the value waits in Suggestions for you to accept or skip. A conversation from a private inbox never fills a field on its own.",
+  "type": "steps",
+  "label": "How a field gets filled",
+  "title": "From a conversation to a CRM field",
+  "cols": 2,
+  "items": [
+   {
+    "icon": "inbox",
+    "name": "An email, meeting or call comes in"
+   },
+   {
+    "icon": "sparkles",
+    "name": "Otto proposes a value with a quote"
+   },
+   {
+    "icon": "filter",
+    "name": "Under 60% sure, or no quote?",
+    "text": "Yes: dropped. No: next check."
+   },
+   {
+    "icon": "hand",
+    "name": "Did a person type this field?",
+    "text": "Yes: left as it is. No: next check."
+   },
+   {
+    "icon": "zap",
+    "name": "Auto rule, empty, at least 85% sure?",
+    "text": "Yes: filled, quote saved. No: next step."
+   },
+   {
+    "icon": "check",
+    "name": "Waits in Suggestions for you",
+    "text": "Accept or skip"
+   }
+  ],
+  "foot": "A conversation from a private inbox never fills a field on its own."
+ }
+]

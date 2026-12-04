@@ -1,0 +1,92 @@
+[
+ {
+  "file": "plans.svg",
+  "svgTitle": "HubSpot Sales Hub plans per seat a month",
+  "desc": "HubSpot Sales Hub plans per seat a month: Free $0 for up to 2 users; Starter from $20, with 500 HubSpot Credits and a lower price for new customers; Professional $90 to $100 depending on how you pay, with 3,000 credits and a $1,500 onboarding fee; Enterprise from $150, with 5,000 credits and a $3,500 onboarding fee. From hubspot.com/pricing/sales, November 2026.",
+  "type": "plans",
+  "label": "HubSpot pricing",
+  "title": "Sales Hub, per seat a month",
+  "head": [
+   "Plan",
+   "Per seat a month",
+   "Details"
+  ],
+  "rows": [
+   {
+    "name": "Free",
+    "logo": "hubspot.com",
+    "price": "$0",
+    "note": "Up to 2 users"
+   },
+   {
+    "name": "Starter",
+    "logo": "hubspot.com",
+    "price": "From $20",
+    "note": "500 HubSpot Credits, lower price for new customers"
+   },
+   {
+    "name": "Professional",
+    "logo": "hubspot.com",
+    "price": "$90 to $100",
+    "note": "3,000 credits, plus $1,500 onboarding"
+   },
+   {
+    "name": "Enterprise",
+    "logo": "hubspot.com",
+    "price": "From $150",
+    "note": "5,000 credits, plus $3,500 onboarding"
+   }
+  ],
+  "foot": "From hubspot.com/pricing/sales, November 2026."
+ },
+ {
+  "file": "plan-adds.svg",
+  "svgTitle": "What each HubSpot Sales Hub plan adds",
+  "desc": "What each HubSpot Sales Hub plan adds: Free has contacts, deal pipelines, email tracking, meetings and Breeze Assistant; Starter adds up to 15 pipelines, 50 workflows and 500 calling minutes; Professional adds sequences, forecasting, playbooks, custom reports and lead scoring; Enterprise adds conversation intelligence, deal journey analytics and up to 1,000 workflows.",
+  "type": "adds",
+  "label": "By plan",
+  "title": "What each plan adds",
+  "rows": [
+   {
+    "name": "Free",
+    "logo": "hubspot.com",
+    "items": [
+     "Contacts",
+     "Deal pipelines",
+     "Email tracking",
+     "Meetings",
+     "Breeze Assistant"
+    ]
+   },
+   {
+    "name": "Starter",
+    "logo": "hubspot.com",
+    "items": [
+     "Up to 15 pipelines",
+     "50 workflows",
+     "500 calling minutes"
+    ]
+   },
+   {
+    "name": "Professional",
+    "logo": "hubspot.com",
+    "items": [
+     "Sequences",
+     "Forecasting",
+     "Playbooks",
+     "Custom reports",
+     "Lead scoring"
+    ]
+   },
+   {
+    "name": "Enterprise",
+    "logo": "hubspot.com",
+    "items": [
+     "Conversation intelligence",
+     "Deal journey analytics",
+     "1,000 workflows"
+    ]
+   }
+  ]
+ }
+]

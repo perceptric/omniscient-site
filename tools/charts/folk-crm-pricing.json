@@ -1,0 +1,230 @@
+[
+ {
+  "file": "plans.svg",
+  "svgTitle": "folk plans per user a month, billed yearly",
+  "desc": "folk plans per user a month on yearly billing: Standard $24, or $30 billed monthly, which is $288 a year; Premium $48, or $60 billed monthly, which is $576 a year; Enterprise from $80, on annual billing only. Every plan starts with a 14-day free trial. From folk.app/pricing, December 2026.",
+  "type": "plans",
+  "label": "folk pricing",
+  "title": "Per user a month, billed yearly",
+  "head": [
+   "Plan",
+   "Billed yearly",
+   "Details"
+  ],
+  "rows": [
+   {
+    "name": "Standard",
+    "logo": "folk.app",
+    "price": "$24",
+    "unit": "/ user",
+    "note": "$30 billed monthly, $288 a year"
+   },
+   {
+    "name": "Premium",
+    "logo": "folk.app",
+    "price": "$48",
+    "unit": "/ user",
+    "note": "$60 billed monthly, $576 a year"
+   },
+   {
+    "name": "Enterprise",
+    "logo": "folk.app",
+    "price": "From $80",
+    "unit": "/ user",
+    "note": "Annual billing only"
+   }
+  ],
+  "foot": "Every plan starts with a 14-day free trial, no credit card."
+ },
+ {
+  "file": "limits.svg",
+  "svgTitle": "folk monthly limits on Standard and Premium",
+  "desc": "folk monthly limits: Standard includes 500 email finds, 2,000 AI fields, 1,500 Workflow Assistant runs and 2,000 messages per member a month, 1 synced account per member and 1 custom domain; Premium includes 1,000 email finds, 5,000 AI fields, 10,000 Workflow Assistant runs and 5,000 messages per member a month, 5 synced accounts per member and 3 custom domains. Enterprise limits are custom.",
+  "type": "matrix",
+  "label": "Credits and limits",
+  "title": "A month, by plan",
+  "labelWidth": 360,
+  "head": [
+   {
+    "name": "Standard",
+    "logo": "folk.app"
+   },
+   {
+    "name": "Premium",
+    "logo": "folk.app"
+   }
+  ],
+  "rows": [
+   {
+    "name": "Find emails",
+    "cells": [
+     "500",
+     "1,000"
+    ]
+   },
+   {
+    "name": "AI fields",
+    "cells": [
+     "2,000",
+     "5,000"
+    ]
+   },
+   {
+    "name": "Workflow Assistant runs",
+    "cells": [
+     "1,500",
+     "10,000"
+    ]
+   },
+   {
+    "name": "Messages per member",
+    "cells": [
+     "2,000",
+     "5,000"
+    ]
+   },
+   {
+    "name": "Synced accounts per member",
+    "cells": [
+     "1",
+     "5"
+    ]
+   },
+   {
+    "name": "Custom domains",
+    "cells": [
+     "1",
+     "3"
+    ]
+   }
+  ],
+  "foot": "Enterprise limits are custom."
+ },
+ {
+  "file": "team-cost.svg",
+  "svgTitle": "What a team of 5 pays for folk a month",
+  "desc": "A team of 5 users pays folk a month: Standard $120 on yearly billing or $150 billed monthly; Premium $240 on yearly billing or $300 billed monthly; Enterprise from $400 on annual billing. From folk.app/pricing, December 2026.",
+  "type": "bars",
+  "label": "Team of 5",
+  "title": "Monthly bill for 5 users",
+  "rows": [
+   {
+    "label": "Standard, yearly",
+    "logo": "folk.app",
+    "value": 120,
+    "display": "$120",
+    "group": 1
+   },
+   {
+    "label": "Standard, monthly",
+    "logo": "folk.app",
+    "value": 150,
+    "display": "$150",
+    "group": 1
+   },
+   {
+    "label": "Premium, yearly",
+    "logo": "folk.app",
+    "value": 240,
+    "display": "$240",
+    "group": 2
+   },
+   {
+    "label": "Premium, monthly",
+    "logo": "folk.app",
+    "value": 300,
+    "display": "$300",
+    "group": 2
+   },
+   {
+    "label": "Enterprise, from",
+    "logo": "folk.app",
+    "value": 400,
+    "display": "$400",
+    "group": 3
+   }
+  ],
+  "foot": "Yearly billing saves 20% on Standard and Premium."
+ },
+ {
+  "file": "compare.svg",
+  "svgTitle": "What a team of 5 pays a month on each CRM, billed yearly",
+  "desc": "What a team of 5 users pays a month on yearly billing: folk Standard $120 and Premium $240; Omniscient Starter $95 and Pro $245; Attio Plus $180 and Pro $416; Copper Basic $115 and Professional $295; Close Essentials $175 and Growth $495, plus calling and SMS usage. From each vendor's site, December 2026.",
+  "type": "bars",
+  "label": "Team of 5",
+  "title": "Monthly bill, billed yearly",
+  "rows": [
+   {
+    "label": "folk Standard",
+    "logo": "folk.app",
+    "value": 120,
+    "display": "$120",
+    "group": 1
+   },
+   {
+    "label": "folk Premium",
+    "logo": "folk.app",
+    "value": 240,
+    "display": "$240",
+    "group": 1
+   },
+   {
+    "label": "Omniscient Starter",
+    "logo": "tryomniscient.com",
+    "value": 95,
+    "display": "$95",
+    "group": 2
+   },
+   {
+    "label": "Omniscient Pro",
+    "logo": "tryomniscient.com",
+    "value": 245,
+    "display": "$245",
+    "group": 2
+   },
+   {
+    "label": "Attio Plus",
+    "logo": "attio.com",
+    "value": 180,
+    "display": "$180",
+    "group": 3
+   },
+   {
+    "label": "Attio Pro",
+    "logo": "attio.com",
+    "value": 416,
+    "display": "$416",
+    "group": 3
+   },
+   {
+    "label": "Copper Basic",
+    "logo": "copper.com",
+    "value": 115,
+    "display": "$115",
+    "group": 4
+   },
+   {
+    "label": "Copper Professional",
+    "logo": "copper.com",
+    "value": 295,
+    "display": "$295",
+    "group": 4
+   },
+   {
+    "label": "Close Essentials",
+    "logo": "close.com",
+    "value": 175,
+    "display": "$175",
+    "group": 5
+   },
+   {
+    "label": "Close Growth",
+    "logo": "close.com",
+    "value": 495,
+    "display": "$495",
+    "group": 5
+   }
+  ],
+  "foot": "Close calling and SMS usage is billed on top."
+ }
+]

@@ -13,7 +13,7 @@
 //   plans    rows [{name, logo, price, unit, note, tag}], head [3 column names], hero (index), foot
 //   adds     rows [{name, logo, sub, items: [..]}], hero (index, default last), foot
 //   bars     rows [{label, logo, value, display, hero, group}], foot, max
-//   compare  cols [{name, logo, sub, items: [string | {name, text}], hero}], foot
+//   compare  cols [{name, logo, sub, items: [string | {name, text}], hero, mark ("dash" for a column of things left out)}], foot
 //   cards    items [{icon, name, text, tag, hero}], cols (2 or 3), foot
 //   matrix   head [{name, logo}], rows [{name, cells: [true | false | string]}], hero (column index), foot
 // A logo is a domain (hubspot.com); tryomniscient.com draws the Checker on black.
@@ -312,7 +312,7 @@ const TYPES = {
       for (const it of col.items) {
         const nm = typeof it === "string" ? it : it.name, tx = typeof it === "string" ? "" : it.text;
         y += 14;
-        inner += tick(x + 29, y + 7, true, hero);
+        inner += tick(x + 29, y + 7, col.mark !== "dash", hero);
         const [a, ah] = para(x + 48, y + 12, nm, 15, colw - 68, { weight: tx ? 500 : 400, lh: 21 });
         inner += a;
         y += ah;

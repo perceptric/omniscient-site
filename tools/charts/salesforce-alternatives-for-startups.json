@@ -1,0 +1,189 @@
+[
+ {
+  "file": "import-map.svg",
+  "svgTitle": "What a Salesforce import brings over to Omniscient",
+  "desc": "What Omniscient's Salesforce importer brings over and where each record lands. Accounts with their name and website become companies, matched by domain. Contacts with an email become people, linked to their company. Leads not yet converted become people, linked to a company from their website or work email. Active opportunity stages become one pipeline, with won and lost stages kept. Opportunities with amount, close date and owner become opportunities, with the owner matched to a teammate by email. Classic notes on accounts, contacts and opportunities land on the same record. Tasks, events, cases, files, enhanced notes, custom objects and custom fields stay in Salesforce, and contacts and leads with no email are skipped. The importer only reads, and its saved Salesforce login is deleted when the import finishes.",
+  "type": "matrix",
+  "label": "Salesforce import",
+  "title": "Where each Salesforce record lands",
+  "labelWidth": 170,
+  "hero": 1,
+  "head": [
+   {
+    "name": "Salesforce",
+    "logo": "salesforce.com"
+   },
+   {
+    "name": "Omniscient",
+    "logo": "tryomniscient.com"
+   }
+  ],
+  "rows": [
+   {
+    "name": "Accounts",
+    "cells": [
+     "Accounts, name and website",
+     "Companies, matched by domain"
+    ]
+   },
+   {
+    "name": "Contacts",
+    "cells": [
+     "Contacts with an email",
+     "People, linked to their company"
+    ]
+   },
+   {
+    "name": "Leads",
+    "cells": [
+     "Leads not yet converted",
+     "People, company from domain"
+    ]
+   },
+   {
+    "name": "Stages",
+    "cells": [
+     "Active opportunity stages",
+     "One pipeline, won and lost kept"
+    ]
+   },
+   {
+    "name": "Opportunities",
+    "cells": [
+     "Opportunities, amount, close date, owner",
+     "Opportunities, owner matched by email"
+    ]
+   },
+   {
+    "name": "Notes",
+    "cells": [
+     "Classic notes on accounts, contacts and opportunities",
+     "Notes on the same record"
+    ]
+   }
+  ],
+  "foot": "Stays in Salesforce: tasks, events, cases and files; enhanced notes, custom objects and fields. Skipped: contacts and leads with no email. Reads only. Its login is deleted at the end."
+ },
+ {
+  "file": "salesforce-editions.svg",
+  "svgTitle": "Salesforce Sales Cloud editions, price per user a month",
+  "desc": "Price per user a month for each Salesforce Sales Cloud edition, as of November 2026. Free Suite: $0, for up to 2 users. Starter Suite: $25, billed monthly or yearly. Pro Suite: $100, billed yearly, and the first edition with sales quoting and forecasting. Core: $195, Advanced: $395 and Max: $550, each billed yearly. Agentforce starts free with Foundations, and more AI actions use Flex Credits, at $500 per 100,000 credits.",
+  "type": "bars",
+  "label": "Salesforce Sales Cloud",
+  "title": "Price per user a month, editions as of November 2026",
+  "rows": [
+   {
+    "label": "Free Suite, up to 2 users",
+    "logo": "salesforce.com",
+    "value": 0,
+    "display": "$0"
+   },
+   {
+    "label": "Starter Suite, monthly or yearly",
+    "logo": "salesforce.com",
+    "value": 25,
+    "display": "$25"
+   },
+   {
+    "label": "Pro Suite, billed yearly",
+    "logo": "salesforce.com",
+    "value": 100,
+    "display": "$100",
+    "hero": true
+   },
+   {
+    "label": "Core, billed yearly",
+    "logo": "salesforce.com",
+    "value": 195,
+    "display": "$195"
+   },
+   {
+    "label": "Advanced, billed yearly",
+    "logo": "salesforce.com",
+    "value": 395,
+    "display": "$395"
+   },
+   {
+    "label": "Max, billed yearly",
+    "logo": "salesforce.com",
+    "value": 550,
+    "display": "$550"
+   }
+  ],
+  "foot": "Quoting and forecasting start on Pro Suite. Agentforce starts free with Foundations. More AI actions use Flex Credits, $500 per 100,000."
+ },
+ {
+  "file": "seat-prices.svg",
+  "svgTitle": "First paid seat on each Salesforce alternative, billed yearly",
+  "desc": "Price per seat a month on yearly billing, on each alternative's first paid plan, as of November 2026: Freshsales Growth $9, Twenty Pro $9, monday CRM Basic $12 from 3 seats, Omniscient Starter $19, Copper Basic $23, Salesflare Growth $29 and Attio Plus $35 for each user after the first. Outlined for comparison: Salesforce Starter Suite at $25 and Salesforce Pro Suite at $100. Plans include different features. Not shown: HubSpot, Close, folk and Nutshell, which price their first plan in other ways, and Pipedrive and Zoho CRM, whose paid plans are on their sites.",
+  "type": "bars",
+  "label": "Per seat a month, billed yearly",
+  "title": "First paid seat on each Salesforce alternative",
+  "rows": [
+   {
+    "label": "Freshsales Growth",
+    "logo": "freshsales.io",
+    "value": 9,
+    "display": "$9",
+    "group": 1
+   },
+   {
+    "label": "Twenty Pro",
+    "logo": "twenty.com",
+    "value": 9,
+    "display": "$9",
+    "group": 1
+   },
+   {
+    "label": "monday Basic, from 3 seats",
+    "logo": "monday.com",
+    "value": 12,
+    "display": "$12",
+    "group": 1
+   },
+   {
+    "label": "Omniscient Starter",
+    "logo": "tryomniscient.com",
+    "value": 19,
+    "display": "$19",
+    "group": 1
+   },
+   {
+    "label": "Copper Basic",
+    "logo": "copper.com",
+    "value": 23,
+    "display": "$23",
+    "group": 1
+   },
+   {
+    "label": "Salesflare Growth",
+    "logo": "salesflare.com",
+    "value": 29,
+    "display": "$29",
+    "group": 1
+   },
+   {
+    "label": "Attio Plus, per extra user",
+    "logo": "attio.com",
+    "value": 35,
+    "display": "$35",
+    "group": 1
+   },
+   {
+    "label": "Salesforce Starter Suite",
+    "logo": "salesforce.com",
+    "value": 25,
+    "display": "$25",
+    "group": 2
+   },
+   {
+    "label": "Salesforce Pro Suite",
+    "logo": "salesforce.com",
+    "value": 100,
+    "display": "$100",
+    "group": 2
+   }
+  ],
+  "foot": "Salesforce shown for comparison. Plans include different features. Not shown: HubSpot, Close, folk and Nutshell, which price their first plan in other ways, and Pipedrive and Zoho CRM (see their sites)."
+ }
+]

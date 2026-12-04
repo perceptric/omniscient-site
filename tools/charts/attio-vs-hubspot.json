@@ -1,0 +1,136 @@
+[
+ {
+  "file": "plan-gates.svg",
+  "svgTitle": "Where each feature starts in Attio and HubSpot Sales Hub",
+  "desc": "Which plan each feature starts on. Workflows: Attio Free, HubSpot Sales Hub Starter; AI credits included: Attio Free, HubSpot Sales Hub Starter; Email without vendor branding: Attio Plus, HubSpot Sales Hub Starter; Email sequences: Attio Pro, HubSpot Sales Hub Professional; Meeting recording: Attio Pro (Call Intelligence), HubSpot Sales Hub Starter (Notetaker); LinkedIn steps: Attio through apps, HubSpot Sales Hub Professional; Custom objects: Attio Pro, HubSpot Sales Hub Enterprise. HubSpot's LinkedIn steps are task reminders and need a Sales Navigator subscription. Plans as of November 2026.",
+  "type": "matrix",
+  "label": "Plans",
+  "title": "Where each feature starts",
+  "head": [
+   {
+    "name": "Attio",
+    "logo": "attio.com"
+   },
+   {
+    "name": "HubSpot",
+    "logo": "hubspot.com"
+   }
+  ],
+  "rows": [
+   {
+    "name": "Workflows",
+    "cells": [
+     "Free",
+     "Starter"
+    ]
+   },
+   {
+    "name": "AI credits included",
+    "cells": [
+     "Free",
+     "Starter"
+    ]
+   },
+   {
+    "name": "Email without vendor branding",
+    "cells": [
+     "Plus",
+     "Starter"
+    ]
+   },
+   {
+    "name": "Email sequences",
+    "cells": [
+     "Pro",
+     "Professional"
+    ]
+   },
+   {
+    "name": "Meeting recording",
+    "cells": [
+     "Pro",
+     "Starter"
+    ]
+   },
+   {
+    "name": "LinkedIn steps",
+    "cells": [
+     "Through apps",
+     "Professional*"
+    ]
+   },
+   {
+    "name": "Custom objects",
+    "cells": [
+     "Pro",
+     "Enterprise"
+    ]
+   }
+  ],
+  "foot": "* Task reminders that open Sales Navigator, which needs its own subscription. Plans as of November 2026."
+ },
+ {
+  "file": "pricing.svg",
+  "svgTitle": "Attio and HubSpot Sales Hub prices a month",
+  "desc": "Prices a month. Attio, billed yearly: Free $0 for up to 3 users; Plus $40 for the workspace and first user, then $35 per user, up to 10 users; Pro $100 with the first user, then $79 per user, with sequences and Call Intelligence; Ultra $1,000 with 5 users, then $189 per user. HubSpot Sales Hub: Free $0 for up to 2 users and 1,000 contacts; Starter from $20 per seat a month, with lower prices for new customers; Professional $90 to $100 per seat a month by how you pay, plus a $1,500 onboarding fee paid once; Enterprise from $150 per seat a month, plus a $3,500 onboarding fee paid once. Plans as of November 2026.",
+  "type": "plans",
+  "label": "Pricing",
+  "title": "Attio and HubSpot Sales Hub, a month",
+  "head": [
+   "Plan",
+   "Price",
+   "Details"
+  ],
+  "rows": [
+   {
+    "name": "Free",
+    "logo": "attio.com",
+    "price": "$0",
+    "note": "Up to 3 users"
+   },
+   {
+    "name": "Plus",
+    "logo": "attio.com",
+    "price": "$40",
+    "note": "With the first user, then $35 per user. Billed yearly"
+   },
+   {
+    "name": "Pro",
+    "logo": "attio.com",
+    "price": "$100",
+    "note": "With the first user, then $79 per user, adds sequences and Call Intelligence. Billed yearly"
+   },
+   {
+    "name": "Ultra",
+    "logo": "attio.com",
+    "price": "$1,000",
+    "note": "With 5 users, then $189 per user. Billed yearly"
+   },
+   {
+    "name": "Free",
+    "logo": "hubspot.com",
+    "price": "$0",
+    "note": "Up to 2 users and 1,000 contacts"
+   },
+   {
+    "name": "Starter",
+    "logo": "hubspot.com",
+    "price": "From $20",
+    "note": "Per seat a month, with lower prices for new customers"
+   },
+   {
+    "name": "Professional",
+    "logo": "hubspot.com",
+    "price": "$90 to $100",
+    "note": "Per seat a month by how you pay, plus $1,500 onboarding once"
+   },
+   {
+    "name": "Enterprise",
+    "logo": "hubspot.com",
+    "price": "From $150",
+    "note": "Per seat a month, plus $3,500 onboarding once"
+   }
+  ],
+  "foot": "Plans as of November 2026."
+ }
+]

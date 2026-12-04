@@ -1,0 +1,111 @@
+[
+ {
+  "file": "crm-by-stage.svg",
+  "svgTitle": "Which CRM fits each stage of a startup",
+  "desc": "Four stages. A founder selling alone needs contacts and meetings captured without typing: look at Omniscient, folk, Streak or HubSpot's free CRM. A first sales hire needs a pipeline they can learn in a day: look at Pipedrive, Close, Salesflare or Omniscient. A small sales team needs a forecast and rules on who sees what: look at HubSpot, Attio, Zoho CRM or monday CRM. A custom sales process needs custom objects and an admin: look at Salesforce, Attio or Twenty.",
+  "type": "flow",
+  "label": "By stage",
+  "title": "Which CRM fits each stage",
+  "prefix": "Stage",
+  "hero": 99,
+  "items": [
+   {
+    "icon": "user",
+    "name": "Founder selling alone",
+    "text": "Capture without typing. Omniscient, folk, Streak, HubSpot free CRM"
+   },
+   {
+    "icon": "users",
+    "name": "First sales hire",
+    "text": "A pipeline learned in a day. Pipedrive, Close, Salesflare, Omniscient"
+   },
+   {
+    "icon": "chart",
+    "name": "A small sales team",
+    "text": "A forecast and access rules. HubSpot, Attio, Zoho CRM, monday CRM"
+   },
+   {
+    "icon": "settings",
+    "name": "A custom sales process",
+    "text": "Custom objects and an admin. Salesforce, Attio, Twenty"
+   }
+  ],
+  "foot": "Our picks for each stage, November 2026."
+ },
+ {
+  "file": "import-order.svg",
+  "svgTitle": "The order a CRM import runs in",
+  "desc": "Six steps in order. 1, companies, matched by web domain. 2, people, linked to their company. 3, companies with no website get one from their people's work email addresses, with free addresses like Gmail left out. 4, pipelines, with stages copied and won and lost kept. 5, deals, placed on the matching stage. 6, notes, kept on the record they belong to. Simplified from the order Omniscient's importer runs for HubSpot, Salesforce, Pipedrive and Attio.",
+  "type": "steps",
+  "label": "Migration",
+  "title": "The order a CRM import runs in",
+  "cols": 2,
+  "hero": 99,
+  "items": [
+   {
+    "icon": "building",
+    "name": "Companies",
+    "text": "Matched by web domain"
+   },
+   {
+    "icon": "users",
+    "name": "People",
+    "text": "Linked to their company"
+   },
+   {
+    "icon": "globe",
+    "name": "Missing websites",
+    "text": "From their people's work emails"
+   },
+   {
+    "icon": "kanban",
+    "name": "Pipelines",
+    "text": "Stages copied, won and lost kept"
+   },
+   {
+    "icon": "briefcase",
+    "name": "Deals",
+    "text": "Placed on the matching stage"
+   },
+   {
+    "icon": "file",
+    "name": "Notes",
+    "text": "Kept on the record they belong to"
+   }
+  ],
+  "foot": "Simplified from the order Omniscient's importer runs for HubSpot, Salesforce, Pipedrive and Attio. Free addresses like Gmail don't count."
+ },
+ {
+  "file": "startup-discounts.svg",
+  "svgTitle": "Startup discounts from HubSpot and Attio",
+  "desc": "HubSpot for Startups gives Seed and Series A founders 90% off the first year, plus discounts on AI credits as they grow. Attio for Startups gives venture-backed startups with up to 10 users 80% off the yearly Pro plan and credits in the first year, and 30% off the second year. From hubspot.com/startups and attio.com/startups, November 2026.",
+  "type": "bars",
+  "label": "Startup programs",
+  "title": "Discount by year",
+  "max": 100,
+  "rows": [
+   {
+    "label": "HubSpot for Startups, year 1",
+    "logo": "hubspot.com",
+    "value": 90,
+    "display": "90% off",
+    "group": 1
+   },
+   {
+    "label": "Attio for Startups, year 1",
+    "logo": "attio.com",
+    "value": 80,
+    "display": "80% off",
+    "group": 2
+   },
+   {
+    "label": "Attio for Startups, year 2",
+    "logo": "attio.com",
+    "value": 30,
+    "display": "30% off",
+    "group": 2
+   }
+  ],
+  "foot": "HubSpot: Seed and Series A founders. Attio: up to 10 users, yearly Pro. Bar length shows the share taken off the list price. From hubspot.com/startups and attio.com/startups, November 2026."
+ }
+]

@@ -1,0 +1,95 @@
+[
+ {
+  "file": "pricing.svg",
+  "svgTitle": "HubSpot Sales Hub and Omniscient starting prices per seat a month",
+  "desc": "HubSpot Sales Hub: Free $0 for up to 2 users and 1,000 contacts; Starter from $20 per seat a month, with lower prices for new customers; Professional $90 to $100 per seat a month by how you pay, plus a $1,500 onboarding fee paid once; Enterprise from $150 per seat a month, plus a $3,500 onboarding fee paid once. Omniscient, per seat a month billed yearly: Free $0 for teammates who only view or log data; Starter $19, and monthly billing costs 20% more; Pro $49 with the pipeline board and forecast; Business $99 with the manager view and call coaching. Plans as of November 2026.",
+  "type": "compare",
+  "label": "Pricing",
+  "title": "Starting prices per seat a month",
+  "cols": [
+   {
+    "name": "HubSpot Sales Hub",
+    "logo": "hubspot.com",
+    "items": [
+     {
+      "name": "Free: $0",
+      "text": "Up to 2 users and 1,000 contacts"
+     },
+     {
+      "name": "Starter: from $20",
+      "text": "Lower prices for new customers"
+     },
+     {
+      "name": "Professional: $90 to $100",
+      "text": "By how you pay, plus $1,500 onboarding once"
+     },
+     {
+      "name": "Enterprise: from $150",
+      "text": "Plus $3,500 onboarding once"
+     }
+    ]
+   },
+   {
+    "name": "Omniscient, billed yearly",
+    "logo": "tryomniscient.com",
+    "hero": true,
+    "items": [
+     {
+      "name": "Free: $0",
+      "text": "For teammates who only view or log data"
+     },
+     {
+      "name": "Starter: $19",
+      "text": "Monthly billing costs 20% more"
+     },
+     {
+      "name": "Pro: $49",
+      "text": "Adds the pipeline board and forecast"
+     },
+     {
+      "name": "Business: $99",
+      "text": "Adds the manager view and call coaching"
+     }
+    ]
+   }
+  ],
+  "foot": "Plans as of November 2026."
+ },
+ {
+  "file": "setup.svg",
+  "svgTitle": "What HubSpot and Omniscient need before the forecast works",
+  "desc": "What each tool needs before the forecast works. HubSpot Professional: a Sales Hub Professional or Enterprise seat, $90 to $100 a seat a month by how you pay, the required onboarding at $1,500 paid once, and your pipelines set up or imported; then sequences and the forecast are on. Omniscient Pro: a Pro seat with no onboarding fee, Gmail or Outlook and your calendar connected, your HubSpot data imported read-only, and pipelines that keep their stages from HubSpot; then the forecast reads from your deals. Setup steps as of November 2026.",
+  "type": "compare",
+  "label": "Setup",
+  "title": "Before the forecast works",
+  "cols": [
+   {
+    "name": "HubSpot Professional",
+    "logo": "hubspot.com",
+    "items": [
+     "A Sales Hub Professional or Enterprise seat",
+     "$90 to $100 a seat a month, by how you pay",
+     "Required onboarding, $1,500 paid once",
+     "Your pipelines, set up or imported",
+     {
+      "name": "Then sequences and the forecast are on",
+      "text": ""
+     }
+    ]
+   },
+   {
+    "name": "Omniscient Pro",
+    "logo": "tryomniscient.com",
+    "hero": true,
+    "items": [
+     "A Pro seat, with no onboarding fee",
+     "Gmail or Outlook and your calendar",
+     "Your HubSpot data, imported read-only",
+     "Pipelines that keep their HubSpot stages",
+     "Then the forecast reads from your deals"
+    ]
+   }
+  ],
+  "foot": "Setup steps as of November 2026."
+ }
+]

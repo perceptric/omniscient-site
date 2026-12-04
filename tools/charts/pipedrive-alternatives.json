@@ -1,0 +1,109 @@
+[
+ {
+  "file": "plans.svg",
+  "svgTitle": "What each Pipedrive plan adds",
+  "desc": "Pipedrive's four plans and what each one adds, from Pipedrive's help center, updated September 2026. Lite: 2,500 leads and deals per user, with LeadBooster at extra cost. Growth: sequences and the forecast view, 5,000 leads and deals per user, up to 50 reports. Premium: LeadBooster and the team inbox included, up to 25 sequences, 15,000 leads and deals for the whole company. Ultimate: up to 500 custom fields and 500 reports per user. LinkedIn isn't part of any plan; Marketplace apps such as LinkMatch add it. Prices are on Pipedrive's site.",
+  "type": "adds",
+  "label": "Pipedrive help center, Sept 2026",
+  "title": "What each Pipedrive plan adds",
+  "rows": [
+   {
+    "name": "Lite",
+    "logo": "pipedrive.com",
+    "sub": "Plan 1",
+    "items": [
+     "2,500 leads and deals per user",
+     "LeadBooster at extra cost"
+    ]
+   },
+   {
+    "name": "Growth",
+    "logo": "pipedrive.com",
+    "sub": "Plan 2",
+    "items": [
+     "Sequences and forecast view",
+     "5,000 leads and deals per user",
+     "Up to 50 reports"
+    ]
+   },
+   {
+    "name": "Premium",
+    "logo": "pipedrive.com",
+    "sub": "Plan 3",
+    "items": [
+     "LeadBooster and team inbox",
+     "Up to 25 sequences",
+     "15,000 leads and deals in total"
+    ]
+   },
+   {
+    "name": "Ultimate",
+    "logo": "pipedrive.com",
+    "sub": "Plan 4",
+    "items": [
+     "Up to 500 custom fields",
+     "500 reports per user"
+    ]
+   }
+  ],
+  "foot": "LinkedIn isn't part of any plan. Marketplace apps such as LinkMatch add it. Prices: see pipedrive.com"
+ },
+ {
+  "file": "import.svg",
+  "svgTitle": "What comes over when you import Pipedrive into Omniscient",
+  "desc": "How Omniscient's importer maps Pipedrive records. Organizations become companies, each taking its website from its people's work email. Persons become people, matched by email so nobody is added twice. Pipelines become pipelines, keeping each stage's win probability and adding Won and Lost stages when missing. Deals become opportunities, and won and lost deals keep their status. Notes stay linked to the same company, person or deal. People without an email are skipped, and activities, leads, products and custom fields stay behind, so export them first.",
+  "type": "matrix",
+  "label": "Pipedrive to Omniscient",
+  "title": "Where each Pipedrive record lands",
+  "labelWidth": 160,
+  "hero": 1,
+  "head": [
+   {
+    "name": "Pipedrive",
+    "logo": "pipedrive.com"
+   },
+   {
+    "name": "Omniscient",
+    "logo": "tryomniscient.com"
+   }
+  ],
+  "rows": [
+   {
+    "name": "Organizations",
+    "cells": [
+     "Organizations",
+     "Companies, website from people's work email"
+    ]
+   },
+   {
+    "name": "Persons",
+    "cells": [
+     "Persons",
+     "People, matched by email, no duplicates"
+    ]
+   },
+   {
+    "name": "Pipelines",
+    "cells": [
+     "Pipelines",
+     "Pipelines and stages, win odds kept, plus Won and Lost"
+    ]
+   },
+   {
+    "name": "Deals",
+    "cells": [
+     "Deals",
+     "Opportunities, won and lost keep their status"
+    ]
+   },
+   {
+    "name": "Notes",
+    "cells": [
+     "Notes",
+     "Notes, linked to the same records"
+    ]
+   }
+  ],
+  "foot": "People without an email are skipped. Activities, leads, products and custom fields stay behind, so export them first."
+ }
+]

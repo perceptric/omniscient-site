@@ -1,0 +1,185 @@
+[
+ {
+  "file": "folk-plans.svg",
+  "svgTitle": "What folk Premium adds over Standard",
+  "desc": "folk's Standard plan costs $24 and Premium $48 per user a month. Email sequences, custom objects and deals, dashboards and API access are on Premium only. Monthly limits on Standard and Premium: find emails 500 and 1,000; magic fields 2,000 and 5,000; Workflow Assistant 1,500 and 10,000; messages per member 2,000 and 5,000; synced accounts per member 1 and 5; interactions shared with teammates, the last 30 on Standard and the full history on Premium. Plans as of November 2026.",
+  "type": "matrix",
+  "label": "folk plans, per user a month",
+  "title": "What Premium adds over Standard",
+  "hero": 1,
+  "labelWidth": 360,
+  "head": [
+   {
+    "name": "Standard $24",
+    "logo": "folk.app"
+   },
+   {
+    "name": "Premium $48",
+    "logo": "folk.app"
+   }
+  ],
+  "rows": [
+   {
+    "name": "Email sequences",
+    "cells": [
+     false,
+     true
+    ]
+   },
+   {
+    "name": "Custom objects and deals",
+    "cells": [
+     false,
+     true
+    ]
+   },
+   {
+    "name": "Dashboards",
+    "cells": [
+     false,
+     true
+    ]
+   },
+   {
+    "name": "API access",
+    "cells": [
+     false,
+     true
+    ]
+   },
+   {
+    "name": "Find emails a month",
+    "cells": [
+     "500",
+     "1,000"
+    ]
+   },
+   {
+    "name": "Magic fields a month",
+    "cells": [
+     "2,000",
+     "5,000"
+    ]
+   },
+   {
+    "name": "Workflow Assistant a month",
+    "cells": [
+     "1,500",
+     "10,000"
+    ]
+   },
+   {
+    "name": "Messages per member a month",
+    "cells": [
+     "2,000",
+     "5,000"
+    ]
+   },
+   {
+    "name": "Synced accounts per member",
+    "cells": [
+     "1",
+     "5"
+    ]
+   },
+   {
+    "name": "Interactions shared",
+    "cells": [
+     "Last 30",
+     "Full history"
+    ]
+   }
+  ],
+  "foot": "Every plan has unlimited members. Enterprise is from $80, billed annually."
+ },
+ {
+  "file": "seat-prices.svg",
+  "svgTitle": "Price per seat a month, billed yearly: the lowest paid plan and the first plan with email sequences",
+  "desc": "Price per seat a month on yearly billing. folk: Standard $24, email sequences on Premium at $48. Omniscient: Starter $19, with email sequences as Automation workflows. Attio: Plus $35, sequences on Pro at $79. Salesflare: Growth $29, email workflows on Pro at $49. Copper: Basic $23, email series on Business at $99. Streak: Pro $49, with mail merge and automatic follow ups. Twenty: Pro $9, with workflows on every plan. Nimble: one plan at $24.90, with email sequences included. Dex: Premium $12, mail merge on Professional at $20. Close: Solo $9 for one user, workflows on Growth at $99. Not shown: HubSpot, Pipedrive, Breakcold and Clarify.",
+  "type": "matrix",
+  "label": "Per seat a month, billed yearly",
+  "title": "Lowest paid plan and first plan with email sequences",
+  "labelWidth": 200,
+  "head": [
+   {
+    "name": "Lowest paid plan"
+   },
+   {
+    "name": "First plan with email sequences"
+   }
+  ],
+  "rows": [
+   {
+    "name": "folk",
+    "cells": [
+     "$24 Standard",
+     "$48 Premium"
+    ]
+   },
+   {
+    "name": "Omniscient",
+    "cells": [
+     "$19 Starter",
+     "$19 Starter, as Automation workflows"
+    ]
+   },
+   {
+    "name": "Attio",
+    "cells": [
+     "$35 Plus",
+     "$79 Pro"
+    ]
+   },
+   {
+    "name": "Salesflare",
+    "cells": [
+     "$29 Growth",
+     "$49 Pro, email workflows"
+    ]
+   },
+   {
+    "name": "Copper",
+    "cells": [
+     "$23 Basic",
+     "$99 Business, email series"
+    ]
+   },
+   {
+    "name": "Streak",
+    "cells": [
+     "$49 Pro",
+     "Mail merge with follow ups"
+    ]
+   },
+   {
+    "name": "Twenty",
+    "cells": [
+     "$9 Pro",
+     "Workflows on every plan"
+    ]
+   },
+   {
+    "name": "Nimble",
+    "cells": [
+     "$24.90 one plan",
+     "$24.90 same plan"
+    ]
+   },
+   {
+    "name": "Dex",
+    "cells": [
+     "$12 Premium",
+     "Mail merge on $20 Professional"
+    ]
+   },
+   {
+    "name": "Close",
+    "cells": [
+     "$9 Solo, one user",
+     "$99 Growth, workflows"
+    ]
+   }
+  ],
+  "foot": "Not shown: HubSpot, Pipedrive, Breakcold and Clarify."
+ }
+]

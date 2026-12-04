@@ -1,0 +1,132 @@
+[
+ {
+  "file": "plans.svg",
+  "svgTitle": "Copper plans per seat a month, billed yearly",
+  "desc": "Copper plans per seat a month on yearly billing: Basic $23, or $29 billed monthly, with up to 2,500 contacts; Professional $59, or $69 billed monthly, with up to 15,000 contacts; Business $99, or $134 billed monthly, with any number of contacts. From copper.com/pricing, November 2026.",
+  "type": "plans",
+  "label": "Copper pricing",
+  "title": "Per seat a month, billed yearly",
+  "head": [
+   "Plan",
+   "Billed yearly",
+   "Details"
+  ],
+  "rows": [
+   {
+    "name": "Basic",
+    "logo": "copper.com",
+    "price": "$23",
+    "unit": "/ seat",
+    "note": "$29 billed monthly, up to 2,500 contacts"
+   },
+   {
+    "name": "Professional",
+    "logo": "copper.com",
+    "price": "$59",
+    "unit": "/ seat",
+    "note": "$69 billed monthly, up to 15,000 contacts"
+   },
+   {
+    "name": "Business",
+    "logo": "copper.com",
+    "price": "$99",
+    "unit": "/ seat",
+    "note": "$134 billed monthly, any number of contacts"
+   }
+  ],
+  "foot": "From copper.com/pricing, November 2026."
+ },
+ {
+  "file": "plan-adds.svg",
+  "svgTitle": "What each Copper plan adds",
+  "desc": "What each Copper plan adds: Basic has pipelines, project management, task automation and contact enrichment; Professional adds workflow automation, bulk email, reporting and integrations; Business adds email series, custom reports, multi-currency and premium support.",
+  "type": "adds",
+  "label": "By plan",
+  "title": "What each plan adds",
+  "rows": [
+   {
+    "name": "Basic",
+    "logo": "copper.com",
+    "items": [
+     "Pipelines",
+     "Project management",
+     "Task automation",
+     "Contact enrichment"
+    ]
+   },
+   {
+    "name": "Professional",
+    "logo": "copper.com",
+    "items": [
+     "Workflow automation",
+     "Bulk email",
+     "Reporting",
+     "Integrations"
+    ]
+   },
+   {
+    "name": "Business",
+    "logo": "copper.com",
+    "items": [
+     "Email series",
+     "Custom reports",
+     "Multi-currency",
+     "Premium support"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "team-cost.svg",
+  "svgTitle": "What a team of 5 pays a month, billed yearly",
+  "desc": "A team of 5 users a month on yearly billing: Copper Basic $115, Professional $295 and Business $495; Omniscient Starter $95, Pro $245 and Business $495. From copper.com/pricing and tryomniscient.com, November 2026.",
+  "type": "bars",
+  "label": "Team of 5",
+  "title": "Monthly bill, billed yearly",
+  "rows": [
+   {
+    "label": "Copper Basic",
+    "logo": "copper.com",
+    "value": 115,
+    "display": "$115",
+    "group": 1
+   },
+   {
+    "label": "Copper Professional",
+    "logo": "copper.com",
+    "value": 295,
+    "display": "$295",
+    "group": 1
+   },
+   {
+    "label": "Copper Business",
+    "logo": "copper.com",
+    "value": 495,
+    "display": "$495",
+    "group": 1
+   },
+   {
+    "label": "Omniscient Starter",
+    "logo": "tryomniscient.com",
+    "value": 95,
+    "display": "$95",
+    "group": 2
+   },
+   {
+    "label": "Omniscient Pro",
+    "logo": "tryomniscient.com",
+    "value": 245,
+    "display": "$245",
+    "group": 2
+   },
+   {
+    "label": "Omniscient Business",
+    "logo": "tryomniscient.com",
+    "value": 495,
+    "display": "$495",
+    "group": 2
+   }
+  ],
+  "foot": "From copper.com/pricing and tryomniscient.com, November 2026."
+ }
+]

@@ -1,0 +1,133 @@
+[
+ {
+  "file": "plans.svg",
+  "svgTitle": "folk plans per user a month",
+  "desc": "folk plans per user a month: Standard $24, Premium $48 and Enterprise from $80 on annual billing only. Every plan starts with a 14-day free trial. From folk.app/pricing, November 2026.",
+  "type": "plans",
+  "label": "folk pricing",
+  "title": "Per user a month",
+  "head": [
+   "Plan",
+   "Price",
+   "Details"
+  ],
+  "rows": [
+   {
+    "name": "Standard",
+    "logo": "folk.app",
+    "price": "$24",
+    "unit": "/ user",
+    "note": "1 synced account each"
+   },
+   {
+    "name": "Premium",
+    "logo": "folk.app",
+    "price": "$48",
+    "unit": "/ user",
+    "note": "Deals, sequences and API"
+   },
+   {
+    "name": "Enterprise",
+    "logo": "folk.app",
+    "price": "From $80",
+    "unit": "/ user",
+    "note": "Annual billing only"
+   }
+  ],
+  "foot": "Every plan starts with a 14-day free trial."
+ },
+ {
+  "file": "plan-adds.svg",
+  "svgTitle": "What each folk plan adds",
+  "desc": "What each folk plan adds: Standard has pipelines, email campaigns, contact enrichment and AI assistants; Premium adds deals and custom objects, email sequences, dashboards, workspace roles and API access; Enterprise adds custom limits, group-level permissions, security controls and a dedicated account manager.",
+  "type": "adds",
+  "label": "By plan",
+  "title": "What each plan adds",
+  "rows": [
+   {
+    "name": "Standard",
+    "logo": "folk.app",
+    "items": [
+     "Pipelines",
+     "Email campaigns",
+     "Contact enrichment",
+     "AI assistants"
+    ]
+   },
+   {
+    "name": "Premium",
+    "logo": "folk.app",
+    "items": [
+     "Deals and custom objects",
+     "Email sequences",
+     "Dashboards",
+     "Workspace roles",
+     "API access"
+    ]
+   },
+   {
+    "name": "Enterprise",
+    "logo": "folk.app",
+    "items": [
+     "Custom limits",
+     "Group permissions",
+     "Security controls",
+     "Account manager"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "team-cost.svg",
+  "svgTitle": "What a team of 5 pays a month",
+  "desc": "A team of 5 users a month: folk Standard $120, folk Premium $240 and folk Enterprise from $400; Omniscient Starter $95, Pro $245 and Business $495, billed yearly. From folk.app/pricing and tryomniscient.com, November 2026.",
+  "type": "bars",
+  "label": "Team of 5",
+  "title": "Monthly bill",
+  "rows": [
+   {
+    "label": "folk Standard",
+    "logo": "folk.app",
+    "value": 120,
+    "display": "$120",
+    "group": 1
+   },
+   {
+    "label": "folk Premium",
+    "logo": "folk.app",
+    "value": 240,
+    "display": "$240",
+    "group": 1
+   },
+   {
+    "label": "folk Enterprise",
+    "logo": "folk.app",
+    "value": 400,
+    "display": "From $400",
+    "group": 1
+   },
+   {
+    "label": "Omniscient Starter",
+    "logo": "tryomniscient.com",
+    "value": 95,
+    "display": "$95",
+    "group": 2
+   },
+   {
+    "label": "Omniscient Pro",
+    "logo": "tryomniscient.com",
+    "value": 245,
+    "display": "$245",
+    "group": 2
+   },
+   {
+    "label": "Omniscient Business",
+    "logo": "tryomniscient.com",
+    "value": 495,
+    "display": "$495",
+    "group": 2
+   }
+  ],
+  "foot": "folk Enterprise is a starting price. Omniscient is billed yearly."
+ }
+]

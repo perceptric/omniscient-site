@@ -1,0 +1,112 @@
+[
+ {
+  "file": "how-it-works.svg",
+  "svgTitle": "How an agentic CRM works",
+  "desc": "An agentic CRM works in four layers: a memory of every email, call, meeting and note on the right record; skills, fixed playbooks for each job; an agent that runs the skill on the memory and does the work; and you, who accept or skip each change before it lands.",
+  "type": "flow",
+  "label": "How it works",
+  "title": "Four layers, one loop",
+  "prefix": "Layer",
+  "items": [
+   {
+    "icon": "database",
+    "name": "Memory",
+    "text": "Every email, call, meeting and note on the right record"
+   },
+   {
+    "icon": "list",
+    "name": "Skills",
+    "text": "Fixed playbooks for each job, like prepping a meeting"
+   },
+   {
+    "icon": "bot",
+    "name": "Agent",
+    "text": "Runs the skill on the memory and does the work"
+   },
+   {
+    "icon": "user",
+    "name": "You",
+    "text": "Accept or skip each change before it lands"
+   }
+  ]
+ },
+ {
+  "file": "pricing-models.svg",
+  "svgTitle": "How agentic CRMs charge for agents",
+  "desc": "Four ways agentic CRMs charge: Omniscient puts AI in the seat, from $19 per seat a month billed yearly; Day AI charges per agent, with a free plan and agents from $24 a month; Lightfield charges per user or per workspace, with Starter at $89 per user a month billed monthly; HubSpot, Attio and Salesforce run agents and AI features on credits. From each vendor's site, November 2026.",
+  "type": "cards",
+  "label": "Pricing",
+  "title": "Four ways to pay for agents",
+  "cols": 2,
+  "items": [
+   {
+    "icon": "user",
+    "name": "AI in the seat",
+    "text": "From $19 per seat a month, billed yearly",
+    "tag": "Omniscient",
+    "hero": true
+   },
+   {
+    "icon": "bot",
+    "name": "Per agent",
+    "text": "Free plan, then agents from $24 a month",
+    "tag": "Day AI"
+   },
+   {
+    "icon": "building",
+    "name": "Seat or workspace",
+    "text": "Starter $89 per user a month, billed monthly",
+    "tag": "Lightfield"
+   },
+   {
+    "icon": "gauge",
+    "name": "Credits",
+    "text": "Agents and AI features use credits",
+    "tag": "HubSpot, Attio, Salesforce"
+   }
+  ],
+  "foot": "From each vendor's site, November 2026."
+ },
+ {
+  "file": "sales-steps.svg",
+  "svgTitle": "What an agentic CRM does at each step of the sale",
+  "desc": "At each step of the sale, an agentic CRM does the busy work: it builds lead lists from a plain description of your buyer, logs every email, meeting and call on the right deal, drafts follow-ups in your voice for you to send, preps a brief before each call and a recap after, suggests stage, amount and next step changes with proof, and flags deals that need attention and why.",
+  "type": "steps",
+  "label": "Across the sale",
+  "title": "Busy work the agent takes on",
+  "cols": 2,
+  "hero": 99,
+  "items": [
+   {
+    "icon": "search",
+    "name": "Find",
+    "text": "Builds lead lists from a plain description of your buyer"
+   },
+   {
+    "icon": "inbox",
+    "name": "Capture",
+    "text": "Logs every email, meeting and call on the right deal"
+   },
+   {
+    "icon": "send",
+    "name": "Engage",
+    "text": "Drafts follow-ups in your voice for you to send"
+   },
+   {
+    "icon": "calendar",
+    "name": "Meet",
+    "text": "Preps a brief before the call and a recap after"
+   },
+   {
+    "icon": "kanban",
+    "name": "Manage",
+    "text": "Suggests stage, amount and next step with proof"
+   },
+   {
+    "icon": "flag",
+    "name": "Review",
+    "text": "Flags deals that need attention and why"
+   }
+  ]
+ }
+]
