@@ -1,0 +1,220 @@
+[
+ {
+  "file": "limits.svg",
+  "type": "matrix",
+  "label": "Pipedrive plans",
+  "title": "Limits on each plan",
+  "svgTitle": "Pipedrive limits on each plan",
+  "desc": "Pipedrive limits by plan: leads and deals per company are 2,500 times seats on Lite, 5,000 on Growth, 15,000 on Premium and 20,000 on Ultimate, up to 300,000; custom fields are 30, 100, 300 and 500; reports per user are 15, 50, 250 and 500; active automations are none on Lite, then 50, 150 and 250; sequences are none on Lite, then 5, 25 and 50; synced email accounts per user are none on Lite, then 1, 3 and 5; shared team inboxes are 1 on Premium and 5 on Ultimate. From Pipedrive's help center, December 2026.",
+  "labelWidth": 220,
+  "head": [
+   {
+    "name": "Lite"
+   },
+   {
+    "name": "Growth"
+   },
+   {
+    "name": "Premium"
+   },
+   {
+    "name": "Ultimate"
+   }
+  ],
+  "rows": [
+   {
+    "name": "Leads and deals, per seat",
+    "cells": [
+     "2,500",
+     "5,000",
+     "15,000",
+     "20,000"
+    ]
+   },
+   {
+    "name": "Custom fields",
+    "cells": [
+     "30",
+     "100",
+     "300",
+     "500"
+    ]
+   },
+   {
+    "name": "Reports per user",
+    "cells": [
+     "15",
+     "50",
+     "250",
+     "500"
+    ]
+   },
+   {
+    "name": "Active automations",
+    "cells": [
+     false,
+     "50",
+     "150",
+     "250"
+    ]
+   },
+   {
+    "name": "Sequences",
+    "cells": [
+     false,
+     "5",
+     "25",
+     "50"
+    ]
+   },
+   {
+    "name": "Email accounts per user",
+    "cells": [
+     false,
+     "1",
+     "3",
+     "5"
+    ]
+   },
+   {
+    "name": "Shared team inboxes",
+    "cells": [
+     false,
+     false,
+     "1",
+     "5"
+    ]
+   }
+  ],
+  "foot": "Leads and deals are counted per company, up to 300,000. Limits are from Pipedrive's help center, December 2026."
+ },
+ {
+  "file": "plan-adds.svg",
+  "type": "adds",
+  "label": "By plan",
+  "title": "What each plan adds",
+  "svgTitle": "What each Pipedrive plan adds",
+  "desc": "What each Pipedrive plan adds: Lite has pipelines, the Leads Inbox, Insights reports and AI report creation; Growth adds email sync, automations, sequences and the forecast view; Premium adds LeadBooster, Projects, Smart Docs, custom scoring, the team inbox and AI email; Ultimate adds contact data enrichment, security alerts and security rules, with higher limits.",
+  "rows": [
+   {
+    "name": "Lite",
+    "logo": "pipedrive.com",
+    "items": [
+     "Pipelines",
+     "Leads Inbox",
+     "Insights",
+     "AI reports"
+    ]
+   },
+   {
+    "name": "Growth",
+    "logo": "pipedrive.com",
+    "items": [
+     "Email sync",
+     "Automations",
+     "Sequences",
+     "Forecast"
+    ]
+   },
+   {
+    "name": "Premium",
+    "logo": "pipedrive.com",
+    "items": [
+     "LeadBooster",
+     "Projects",
+     "Smart Docs",
+     "Scoring",
+     "Team inbox",
+     "AI email"
+    ]
+   },
+   {
+    "name": "Ultimate",
+    "logo": "pipedrive.com",
+    "items": [
+     "Contact enrichment",
+     "Security alerts",
+     "Security rules",
+     "Higher limits"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "top-ups.svg",
+  "type": "cards",
+  "label": "Paying for more",
+  "title": "Top-ups raise one limit without a new plan",
+  "cols": 3,
+  "svgTitle": "Pipedrive top-ups",
+  "desc": "Pipedrive top-ups raise one limit at a time: 50 more reports, 50 more automations, 50 more custom fields, 25,000 more leads and deals or 250,000 more API tokens from Growth up; 10 more teams, visibility groups or permission sets from Premium up. Each can be bought several times up to a set maximum.",
+  "items": [
+   {
+    "icon": "chart",
+    "name": "+50 reports",
+    "text": "Up to 10 at a time, from Growth"
+   },
+   {
+    "icon": "zap",
+    "name": "+50 automations",
+    "text": "Up to 10 at a time, from Growth"
+   },
+   {
+    "icon": "list",
+    "name": "+50 custom fields",
+    "text": "Up to 5 at a time, from Growth"
+   },
+   {
+    "icon": "kanban",
+    "name": "+25,000 leads and deals",
+    "text": "Up to 10 at a time, from Growth"
+   },
+   {
+    "icon": "plug",
+    "name": "+250,000 API tokens",
+    "text": "Up to 10 at a time, from Growth"
+   },
+   {
+    "icon": "users",
+    "name": "+10 teams or groups",
+    "text": "Teams, visibility groups or permission sets, from Premium"
+   }
+  ],
+  "foot": "Top-up prices depend on monthly or yearly billing and show in Pipedrive's billing settings."
+ },
+ {
+  "file": "compare.svg",
+  "type": "bars",
+  "label": "First team plan",
+  "title": "Per seat a month, billed yearly",
+  "svgTitle": "First team plan per seat a month on other CRMs, billed yearly",
+  "desc": "The first team plan per seat a month on yearly billing: Omniscient Starter $19, folk Standard $24, Attio Plus $35 per added seat, Close Essentials $35. Pipedrive prices are on its pricing page. From each vendor's site, December 2026.",
+  "rows": [
+   {
+    "label": "Omniscient Starter",
+    "logo": "tryomniscient.com",
+    "value": 19,
+    "display": "$19"
+   },
+   {
+    "label": "folk Standard",
+    "logo": "folk.app",
+    "value": 24,
+    "display": "$24"
+   },
+   {
+    "label": "Attio Plus",
+    "logo": "attio.com",
+    "value": 35,
+    "display": "$35"
+   },
+   {
+    "label": "Close Essentials",
+    "logo": "close.com",
+    "value": 35,
+    "display": "$35"
+   }
+  ],
+  "foot": "Attio Plus is $40 a month for the workspace with one seat, then $35 for each added seat. Pipedrive's prices are on its pricing page, by currency. From each vendor's site, December 2026."
+ }
+]

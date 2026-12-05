@@ -301,3 +301,10 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - No help or docs site is linked, so both product images are from monaco.com (product and home pages). The page doesn't say whether the accounts shown are real customers. A video still with a person's face was left out.
 - No customer count or funding amount is stated; the post names investors from the company page only. "$40M Series A" appears only in customer quotes and is left out.
 - No G2 rating read today (G2 blocks our reader).
+
+## pipedrive-pricing (2026-12-05)
+- pipedrive.com/en/pricing and /en-gb/pricing return 403 to our reader, so the post gives no Pipedrive prices and links to the pricing page. Search snippets show $14, $39, $59 and $79 per seat billed annually and "save up to 42%" on yearly billing, but captures disagree and we couldn't confirm them on Pipedrive's page.
+- Plans, limits, top-ups, AI by plan, Smart Docs and Campaigns come from Pipedrive's help center (new-pipedrive-plans, usage-limits-in-pipedrive, automation-limits, top-ups, pipedrive-ai, sales-documents-esignatures-beta, campaigns-by-pipedrive), updated Sept to Oct 2026. The 14-day trial with no card is from pipedrive.com/en.
+- Not confirmed, so left out: whether Pipedrive has a free plan, top-up prices, Campaigns and Smart Docs add-on prices, whether LeadBooster and Web Visitors are still sold as add-ons on Lite and Growth, and whether enrichment credits reset monthly.
+- No G2 rating: G2 blocks our reader.
+- Other CRM prices read today on attio.com/pricing, close.com/pricing and folk.app/pricing.
