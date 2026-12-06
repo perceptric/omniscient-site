@@ -1,0 +1,199 @@
+[
+ {
+  "file": "plans.svg",
+  "type": "plans",
+  "label": "Day AI pricing",
+  "title": "Plans per agent a month, billed annually",
+  "svgTitle": "Day AI plans per agent a month, billed annually",
+  "desc": "Day AI plans per agent a month, billed annually: Free $0 for teammates who capture meetings and email; Turbo $24; Professional $60, the plan every workspace needs at least one of; Executive $200; Super $800, on annual plans only. From day.ai/pricing, December 2026.",
+  "head": [
+   "Plan",
+   "Per agent",
+   "What it is for"
+  ],
+  "hero": 2,
+  "rows": [
+   {
+    "name": "Free",
+    "logo": "day.ai",
+    "price": "$0",
+    "note": "Teammates who capture meetings and email, then search and share"
+   },
+   {
+    "name": "Turbo",
+    "logo": "day.ai",
+    "price": "$24",
+    "unit": "/ month",
+    "note": "Action items, follow-up drafts and web search"
+   },
+   {
+    "name": "Professional",
+    "logo": "day.ai",
+    "price": "$60",
+    "unit": "/ month",
+    "note": "Pipeline, reports and campaign sequences",
+    "tag": "Most popular"
+   },
+   {
+    "name": "Executive",
+    "logo": "day.ai",
+    "price": "$200",
+    "unit": "/ month",
+    "note": "Campaigns from lists or customer memory, contact finding"
+   },
+   {
+    "name": "Super",
+    "logo": "day.ai",
+    "price": "$800",
+    "unit": "/ month",
+    "note": "Prospecting for net-new accounts, annual plans only"
+   }
+  ],
+  "foot": "Every workspace needs at least one Professional or Executive agent. Teammates are free after that."
+ },
+ {
+  "file": "plan-adds.svg",
+  "type": "adds",
+  "label": "By plan",
+  "title": "What each agent plan adds",
+  "svgTitle": "What each Day AI plan adds",
+  "desc": "What each Day AI plan adds: Free has Gmail and calendar capture, meeting recording and notes, and search of customer memory; Turbo adds task management, email drafts, web search and 2 automated skill slots; Professional adds pipeline and opportunity management, campaign sequences, analytics and code, custom properties and views, and 5 skill slots; Executive adds campaigns from lists or customer memory, contact identification and 10 skill slots that can run every 4 hours; Super adds net-new and lookalike prospecting and 20 Custom Smart Properties.",
+  "rows": [
+   {
+    "name": "Free",
+    "logo": "day.ai",
+    "items": [
+     "Gmail and calendar capture",
+     "Meeting recording and notes",
+     "Search customer memory"
+    ]
+   },
+   {
+    "name": "Turbo",
+    "logo": "day.ai",
+    "sub": "$24",
+    "items": [
+     "Task management",
+     "Email drafts",
+     "Web search",
+     "2 skill slots"
+    ]
+   },
+   {
+    "name": "Professional",
+    "logo": "day.ai",
+    "sub": "$60",
+    "items": [
+     "Pipeline and opportunities",
+     "Campaign sequences",
+     "Analytics and code",
+     "Custom properties and views",
+     "5 skill slots"
+    ]
+   },
+   {
+    "name": "Executive",
+    "logo": "day.ai",
+    "sub": "$200",
+    "items": [
+     "Campaigns from lists or memory",
+     "Contact identification",
+     "10 skill slots, every 4 hours"
+    ]
+   },
+   {
+    "name": "Super",
+    "logo": "day.ai",
+    "sub": "$800",
+    "items": [
+     "Net-new and lookalike prospecting",
+     "20 Custom Smart Properties"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "how-agents.svg",
+  "type": "flow",
+  "label": "How it works",
+  "title": "Setting up a Day AI agent",
+  "prefix": "Step",
+  "svgTitle": "How a Day AI agent is set up",
+  "desc": "How a Day AI agent is set up, in four steps: create an agent from a template, such as an account executive or pipeline analyst; connect the email, calendar, meeting recordings and Slack channels it may read, which match what the person it reports to can see; pick skills that run on a schedule, when something happens or when you ask; and set each tool to always allow, needs approval or off, then correct its work in the thread.",
+  "items": [
+   {
+    "icon": "user",
+    "name": "Pick a template",
+    "text": "Account executive, pipeline analyst, sales coach and more"
+   },
+   {
+    "icon": "inbox",
+    "name": "Connect sources",
+    "text": "Email, calendar, recordings and Slack, as its person sees them"
+   },
+   {
+    "icon": "zap",
+    "name": "Add skills",
+    "text": "On a schedule, on an event or when you ask"
+   },
+   {
+    "icon": "shield",
+    "name": "Set approvals",
+    "text": "Each tool on always allow, needs approval or off"
+   }
+  ]
+ },
+ {
+  "file": "team-cost.svg",
+  "type": "bars",
+  "label": "Team of 5",
+  "title": "Monthly bill for five people",
+  "svgTitle": "What a team of 5 pays a month",
+  "desc": "What a team of 5 pays a month: on Day AI, billed annually, one Professional agent and four Turbo agents cost $156, five Professional agents $300 and five Executive agents $1,000; on Omniscient, billed yearly, Starter costs $95, Pro $245 and Business $495. From day.ai/pricing and tryomniscient.com, December 2026.",
+  "rows": [
+   {
+    "label": "Day AI, 1 Professional and 4 Turbo agents",
+    "logo": "day.ai",
+    "value": 156,
+    "display": "$156",
+    "group": 1
+   },
+   {
+    "label": "Day AI, 5 Professional agents",
+    "logo": "day.ai",
+    "value": 300,
+    "display": "$300",
+    "group": 1
+   },
+   {
+    "label": "Day AI, 5 Executive agents",
+    "logo": "day.ai",
+    "value": 1000,
+    "display": "$1,000",
+    "group": 1
+   },
+   {
+    "label": "Omniscient Starter",
+    "logo": "tryomniscient.com",
+    "value": 95,
+    "display": "$95",
+    "group": 2
+   },
+   {
+    "label": "Omniscient Pro",
+    "logo": "tryomniscient.com",
+    "value": 245,
+    "display": "$245",
+    "group": 2
+   },
+   {
+    "label": "Omniscient Business",
+    "logo": "tryomniscient.com",
+    "value": 495,
+    "display": "$495",
+    "group": 2
+   }
+  ],
+  "foot": "Day AI prices are per agent, billed annually. Omniscient prices are per seat, billed yearly."
+ }
+]

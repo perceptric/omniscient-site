@@ -308,3 +308,10 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - Not confirmed, so left out: whether Pipedrive has a free plan, top-up prices, Campaigns and Smart Docs add-on prices, whether LeadBooster and Web Visitors are still sold as add-ons on Lite and Growth, and whether enrichment credits reset monthly.
 - No G2 rating: G2 blocks our reader.
 - Other CRM prices read today on attio.com/pricing, close.com/pricing and folk.app/pricing.
+
+## day-ai-review (2026-12-06)
+- Prices, plans, the feature table, volume discounts and the FAQ read today on day.ai/pricing. Features from day.ai, day.ai/ai-agents, day.ai/integrations and day.ai/mcp, read today.
+- Billing term: the volume table says "Prices reflect annual billing, paid upfront" and the plan cards have a Monthly/Annual toggle, but the FAQ says annual billing comes with a 20% discount set up through Day AI. The post labels $24, $60, $200 and $800 as billed annually, as earlier posts do. Monthly prices are left out.
+- Left out: the homepage "Want a free month?" offer (terms not explained) and any free trial length (not stated).
+- No G2 rating: G2 returned 403 to our reader.
+- Team of 5 bills are worked out from the per-agent prices: 1 Professional + 4 Turbo = $156, 5 Professional = $300, 5 Executive = $1,000.
