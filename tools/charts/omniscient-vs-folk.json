@@ -1,0 +1,36 @@
+[
+ {
+  "file": "pricing.svg",
+  "svgTitle": "folk and Omniscient prices a month, billed yearly",
+  "desc": "Prices a month, billed yearly. folk, per user: Standard $24; Premium $48; Enterprise from $80, on yearly billing only; every workspace starts with a 14-day free trial. Omniscient, per seat: Free $0 for teammates who only view or log data; Starter $19; Pro $49; Business $99; monthly billing costs 20% more. From folk.app/pricing and tryomniscient.com, December 2026.",
+  "type": "plans",
+  "label": "Pricing",
+  "title": "A month, billed yearly",
+  "head": ["Plan", "Price", "Details"],
+  "rows": [
+   {"name": "Standard", "logo": "folk.app", "price": "$24", "unit": "/ user", "note": "Campaigns, enrichment, AI assistants, WhatsApp and call recording"},
+   {"name": "Premium", "logo": "folk.app", "price": "$48", "unit": "/ user", "note": "Adds deals and custom objects, sequences, dashboards and the API"},
+   {"name": "Enterprise", "logo": "folk.app", "price": "From $80", "unit": "/ user", "note": "Yearly billing only"},
+   {"name": "Free", "logo": "tryomniscient.com", "price": "$0", "note": "For teammates who only view or log data"},
+   {"name": "Starter", "logo": "tryomniscient.com", "price": "$19", "unit": "/ seat", "note": "Monthly billing costs 20% more"},
+   {"name": "Pro", "logo": "tryomniscient.com", "price": "$49", "unit": "/ seat", "note": "Free viewer seats included"},
+   {"name": "Business", "logo": "tryomniscient.com", "price": "$99", "unit": "/ seat", "note": "Free viewer seats included"}
+  ],
+  "foot": "Both start with a 14-day free trial and no credit card."
+ },
+ {
+  "file": "team-cost.svg",
+  "svgTitle": "What a team of 5 pays a month, billed yearly",
+  "desc": "A team of 5 a month on yearly billing: folk Standard $120 and folk Premium $240; Omniscient Starter $95, Pro $245 and Business $495. From folk.app/pricing and tryomniscient.com, December 2026.",
+  "type": "bars",
+  "label": "Team of 5",
+  "title": "Monthly bill, billed yearly",
+  "rows": [
+   {"label": "folk Standard", "logo": "folk.app", "value": 120, "display": "$120", "group": 1},
+   {"label": "folk Premium", "logo": "folk.app", "value": 240, "display": "$240", "group": 1},
+   {"label": "Omniscient Starter", "logo": "tryomniscient.com", "value": 95, "display": "$95", "group": 2},
+   {"label": "Omniscient Pro", "logo": "tryomniscient.com", "value": 245, "display": "$245", "group": 2},
+   {"label": "Omniscient Business", "logo": "tryomniscient.com", "value": 495, "display": "$495", "group": 2}
+  ]
+ }
+]

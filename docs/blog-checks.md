@@ -315,3 +315,10 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - Left out: the homepage "Want a free month?" offer (terms not explained) and any free trial length (not stated).
 - No G2 rating: G2 returned 403 to our reader.
 - Team of 5 bills are worked out from the per-agent prices: 1 Professional + 4 Turbo = $156, 5 Professional = $300, 5 Executive = $1,000.
+
+## omniscient-vs-folk (2026-12-07)
+- folk prices re-read on folk.app/pricing today: Standard $24 and Premium $48 per user a month billed yearly, Enterprise from $80 (yearly only), "Pay yearly −20%". The monthly figures ($30 and $60) sit behind the page's billing toggle and weren't in today's page text, so the post gives yearly prices and the 20% saving only.
+- No G2 rating: g2.com returned 403 to our reader today. folk's own page shows "4.5 on G2", which the post doesn't use.
+- folk's call recording runs from its mobile app ("Call from the mobile app"); the post says so. Which phone numbers and countries it supports isn't stated.
+- Omniscient's move-from-folk steps use the CSV import shown in folk-crm-alternatives (import.shot.html). folk isn't one of the one-click importers (HubSpot, Salesforce, Attio, Pipedrive).
+- Omniscient's mobile app and WhatsApp sync are left out of the comparison because they aren't in the positioning skill.
