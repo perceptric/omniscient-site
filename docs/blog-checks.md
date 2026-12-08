@@ -322,3 +322,11 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - folk's call recording runs from its mobile app ("Call from the mobile app"); the post says so. Which phone numbers and countries it supports isn't stated.
 - Omniscient's move-from-folk steps use the CSV import shown in folk-crm-alternatives (import.shot.html). folk isn't one of the one-click importers (HubSpot, Salesforce, Attio, Pipedrive).
 - Omniscient's mobile app and WhatsApp sync are left out of the comparison because they aren't in the positioning skill.
+
+## omniscient-vs-pipedrive (2026-12-08)
+- pipedrive.com/en/pricing still returns 403 to our reader, so the post gives no Pipedrive prices, links to the pricing page and has no team-of-5 cost chart.
+- Plans, limits, AI by plan and Campaigns (paid add-on) read today on Pipedrive's help center: new-pipedrive-plans and pipedrive-ai (updated Sept 3, 2026), usage-limits-in-pipedrive (updated Oct 12, 2026), campaigns-by-pipedrive (Sept 3, 2026). Leads and deals limits are "per company, N x seats", shown in the post as per seat.
+- From pipedrive.com/en today: 100,000+ companies in 179 countries, 500+ integrations, 14-day trial with no credit card, two-way email sync with up to five accounts, Nova meeting intelligence "included in all plans, at no additional cost", the AI Sales Assistant's win and loss predictions. "Pipedrive MCP" appears in the site's features menu; its feature page returned 404, so the post only names it.
+- The Pipedrive screenshots are the help-center images saved for pipedrive-review.
+- Whether Pipedrive has a free plan isn't confirmed, so the post says only that every plan starts with a 14-day trial.
+- No G2 rating: g2.com returned 403 to our reader today.
