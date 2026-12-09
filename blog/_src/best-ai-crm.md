@@ -2,11 +2,11 @@
 title: "14 Best AI CRMs in 2027"
 slug: best-ai-crm
 target_keyword: "best ai crm"
-meta_description: "The 14 best AI CRMs in 2027, from Omniscient to HubSpot, Salesforce and Attio, compared with ratings, pros, cons and prices so you can pick the right one."
+meta_description: "The 14 best AI CRMs in 2027, from Omniscient to HubSpot, Salesforce and Attio, compared with pros, cons and prices so you can pick the right one for your team."
 type: best-of
 topic: crm
-updated: 2026-11-23
-summary: "14 AI CRMs compared on what their AI and agents do, with the rating, pros, cons and price of each, led by Omniscient."
+updated: 2026-12-09
+summary: "14 AI CRMs compared on what their AI and agents do, with the pros, cons and price of each, led by Omniscient."
 ---
 
 # 14 Best AI CRMs in 2027
@@ -43,7 +43,7 @@ An AI CRM solves this.
 - **Better follow-up:** AI drafts the next email from the thread for you to send.
 - **Answers you can check:** Every answer and suggested update comes from one shared memory, with the quote behind it.
 
-## 14 Best AI CRMs in 2027!
+## 14 Best AI CRMs in 2027
 
 Here are the 14 AI CRMs we'd look at first, and how each one charges for its AI. Prices are from each vendor's site in November 2026.
 
@@ -110,10 +110,6 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 2. HubSpot
 
-```rating
-4.5 | Capterra | https://www.capterra.com/p/152373/HubSpot-CRM/reviews/
-```
-
 **Overview**
 
 HubSpot is one of the most widely used AI CRMs, built for marketers, sales reps and service teams that want their tools on one CRM. Its free CRM includes Breeze Assistant for company research and record summaries, and paid Sales Hub plans add agents that run on HubSpot Credits. This makes it a common choice for teams that want to run marketing and sales together on one platform.
@@ -141,10 +137,6 @@ HubSpot is one of the most widely used AI CRMs, built for marketers, sales reps 
 
 ### 3. Salesforce
 
-```rating
-4.4 | Capterra | https://www.capterra.com/p/61368/Salesforce/reviews/
-```
-
 **Overview**
 
 Salesforce is one of the most established AI CRMs, used by sales reps, admins and enterprise sales leaders. Its Agentforce agents research prospects and flag risks before a deal stalls, and even Starter Suite uses AI to sync emails, events and contacts. A key strength is room to grow, with editions from a Free Suite up to Max, making it suitable for larger teams that have an admin to shape it.
@@ -166,9 +158,9 @@ Salesforce is one of the most established AI CRMs, used by sales reps, admins an
 **Pricing**
 
 - Free Suite: [$0/user/month](https://www.salesforce.com/sales/pricing/)
-- Starter Suite: $25/user/month billed monthly or annually
-- Pro Suite: $100/user/month billed annually
-- Enterprise: $195/user/month billed annually, with Advanced at $395 and Max at $550
+- Starter Suite: $25/user/month
+- Pro Suite: $100/user/month
+- Core: $195/user/month, with Advanced at $395 and Max at $550
 
 ### 4. Microsoft Dynamics 365 Sales
 
@@ -262,7 +254,7 @@ Lightfield is an AI CRM built to replace your CRM, call recorder, sequencer and 
 - Meeting recording and transcription
 - Agents built from a plain-language prompt
 - Spending alerts and a hard credit cap
-- 14-day free trial on Starter
+- Unlimited viewer seats on every plan
 
 **Cons**
 
@@ -272,8 +264,7 @@ Lightfield is an AI CRM built to replace your CRM, call recorder, sequencer and 
 
 **Pricing**
 
-- Starter: [$89/user/month billed monthly](https://lightfield.com/pricing), up to 3 seats
-- Pro: $999/month for the workspace billed annually, with 5 capture seats
+- Pro: [$999/month for the workspace billed annually](https://lightfield.com/pricing), with 5 capture seats
 - Growth: $2,999/month for the workspace billed annually
 - Enterprise: Custom pricing, contact sales
 
@@ -300,15 +291,11 @@ Clarify is a dedicated AI CRM designed to get a whole small team into the CRM wi
 **Pricing**
 
 - Free: [$0/month](https://www.clarify.ai/pricing) with unlimited seats and 1,000 credits a month
-- Starter: $50/month for the workspace billed monthly or annually
+- Starter: $40/month for the workspace billed annually
 - Growth: from $1,000/month billed annually
 - Enterprise: Custom pricing, contact sales
 
 ### 9. Zoho CRM
-
-```rating
-4.3 | Capterra | https://www.capterra.com/p/155928/Zoho-CRM/reviews/
-```
 
 **Overview**
 
@@ -334,10 +321,6 @@ Zoho CRM is a strong AI CRM for small businesses, sales managers and IT teams th
 - Standard, Professional and Enterprise: [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
 
 ### 10. monday CRM
-
-```rating
-4.7 | Capterra | https://www.capterra.com/p/245800/Monday-CRM/reviews/
-```
 
 **Overview**
 
@@ -366,10 +349,6 @@ monday CRM is a widely used AI CRM that helps sales, marketing and delivery team
 
 ### 11. Pipedrive
 
-```rating
-4.5 | Capterra | https://www.capterra.com/p/132666/Pipedrive/reviews/
-```
-
 **Overview**
 
 Pipedrive is a sales pipeline CRM built for small businesses that plan their week around deal stages. Its AI surfaces the deals that need you and suggests the next step, and Nova, its meeting intelligence, briefs you before calls and drafts CRM updates after them. It is a relevant option for founders, sales managers and small teams who mainly need a clear pipeline with AI guidance.
@@ -394,10 +373,6 @@ Pipedrive is a sales pipeline CRM built for small businesses that plan their wee
 - Plans: [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
 
 ### 12. Freshsales
-
-```rating
-4.5 | Capterra | https://www.capterra.com/p/155563/Freshsales/reviews/
-```
 
 **Overview**
 
@@ -424,10 +399,6 @@ Freshsales is a practical AI CRM from Freshworks for startups, small businesses 
 - Enterprise: $59/user/month billed annually
 
 ### 13. Close
-
-```rating
-4.7 | Capterra | https://www.capterra.com/p/132667/Close-io/reviews/
-```
 
 **Overview**
 
@@ -456,10 +427,6 @@ Close is a strong AI CRM for SDRs, account executives and founders who spend the
 
 ### 14. folk
 
-```rating
-4.5 | Capterra | https://www.capterra.com/p/251534/folk/reviews/
-```
-
 **Overview**
 
 folk is a dedicated AI CRM designed for founders, agencies and partnership teams whose deals start in their network. Its Chrome extension saves people and lists from LinkedIn and Sales Navigator, and AI assistants handle follow-ups and fill in magic fields for you. Each contact shows a short summary of where things stand. Many teams use it as a specialized tool to manage relationships before a deal takes shape.
@@ -487,21 +454,21 @@ folk is a dedicated AI CRM designed for founders, agencies and partnership teams
 ## 14 Best AI CRMs in 2027: Recap Table
 
 ```tools
-Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$19/seat/month billed annually](/pricing/)
-HubSpot | hubspot.com | 4.5/5 | Breeze Assistant on the free CRM | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
-Salesforce | salesforce.com | 4.4/5 | Agentforce agents | [$25/user/month](https://www.salesforce.com/sales/pricing/)
-Microsoft Dynamics 365 Sales | dynamics.microsoft.com | Not rated | Copilot in Outlook and Teams | [$65/user/month billed annually](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
-Attio | attio.com | Not rated | Agents that score new leads | [$40/month with the first user, billed annually](https://attio.com/pricing)
-Day AI | day.ai | Not rated | Customer Memory for agents | [$24/agent/month billed annually](https://day.ai/pricing)
-Lightfield | lightfield.com | Not rated | Agents from a plain prompt | [$89/user/month billed monthly](https://lightfield.com/pricing)
-Clarify | clarify.ai | Not rated | Unlimited seats on every plan | [$50/month for the workspace](https://www.clarify.ai/pricing)
-Zoho CRM | zoho.com | 4.3/5 | Zia Agents | [See pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
-monday CRM | monday.com | 4.7/5 | Lead Sourcing Agent | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)
-Pipedrive | pipedrive.com | 4.5/5 | Nova meeting briefs | [See pricing](https://www.pipedrive.com/en/pricing)
-Freshsales | freshsales.io | 4.5/5 | Freddy AI intent scores | [$9/user/month billed annually](https://www.freshworks.com/crm/pricing/)
-Close | close.com | 4.7/5 | Built-in calling with AI | [$9/month billed annually](https://www.close.com/pricing)
-folk | folk.app | 4.5/5 | LinkedIn capture with AI fields | [$24/user/month](https://www.folk.app/pricing)
+Tool | Domain | Best feature | Starting price
+Omniscient | tryomniscient.com | One agentic CRM for the whole sales motion | [$19/seat/month billed annually](/pricing/)
+HubSpot | hubspot.com | Breeze Assistant on the free CRM | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
+Salesforce | salesforce.com | Agentforce agents | [$25/user/month](https://www.salesforce.com/sales/pricing/)
+Microsoft Dynamics 365 Sales | dynamics.microsoft.com | Copilot in Outlook and Teams | [$65/user/month billed annually](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
+Attio | attio.com | Agents that score new leads | [$40/month with the first user, billed annually](https://attio.com/pricing)
+Day AI | day.ai | Customer Memory for agents | [$24/agent/month billed annually](https://day.ai/pricing)
+Lightfield | lightfield.com | Agents from a plain prompt | [$999/month for the workspace, billed annually](https://lightfield.com/pricing)
+Clarify | clarify.ai | Unlimited seats on every plan | [$40/month for the workspace, billed annually](https://www.clarify.ai/pricing)
+Zoho CRM | zoho.com | Zia Agents | [See pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+monday CRM | monday.com | Lead Sourcing Agent | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)
+Pipedrive | pipedrive.com | Nova meeting briefs | [See pricing](https://www.pipedrive.com/en/pricing)
+Freshsales | freshsales.io | Freddy AI intent scores | [$9/user/month billed annually](https://www.freshworks.com/crm/pricing/)
+Close | close.com | Built-in calling with AI | [$9/month billed annually](https://www.close.com/pricing)
+folk | folk.app | LinkedIn capture with AI fields | [$24/user/month](https://www.folk.app/pricing)
 ```
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-crm&start=crm)**
@@ -525,7 +492,7 @@ The seat price is only part of the bill, because the AI often comes with an allo
 1. **AI in the seat:** Omniscient includes the CRM's AI in each paid seat, so a busy month adds no usage bill.
 2. **Credits on top of the seat:** HubSpot, Attio, Close, folk and monday CRM give each paid plan a monthly AI allowance, and heavy use can mean buying more.
 3. **Per agent or capture seat:** Day AI prices each paid seat as an agent, and Lightfield charges for capture seats, with free viewer seats on Pro.
-4. **Credits with any number of seats:** Clarify has a free plan, then charges $50 a month for the workspace, so the credit pool is most of the bill.
+4. **Credits with any number of seats:** Clarify has a free plan, then charges $40 a month for the workspace on yearly billing, so the credit pool is most of the bill.
 5. **More AI on higher plans:** Salesforce, Microsoft Dynamics 365 Sales, Zoho CRM, Pipedrive and Freshsales keep their richer AI for higher editions.
 
 Ask every vendor one question in the trial: what does a busy month cost when the AI reads every email and meeting? Get the answer in numbers, using the plan's own credit rates.

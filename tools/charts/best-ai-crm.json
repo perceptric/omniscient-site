@@ -2,7 +2,7 @@
  {
   "file": "ai-pricing.svg",
   "svgTitle": "How AI CRMs charge for AI",
-  "desc": "Omniscient includes AI in each paid seat, from $19 a month billed yearly. HubSpot, Attio, Close, folk and monday CRM add AI credits to the seat. Day AI prices each paid seat as an agent, and Lightfield charges for capture seats with free viewer seats on Pro. Clarify has a free plan, then charges $50 a month for the workspace, with credits and any number of seats. Salesforce adds AI on Core and above, Microsoft Dynamics 365 Sales from Enterprise, Zoho CRM puts its agents on Professional and above, and Pipedrive and Freshsales keep their richer AI for higher plans.",
+  "desc": "Omniscient includes AI in each paid seat, from $19 a month billed yearly. HubSpot, Attio, Close, folk and monday CRM add AI credits to the seat. Day AI prices each paid seat as an agent, and Lightfield charges for capture seats with free viewer seats on Pro. Clarify has a free plan, then charges $40 a month for the workspace on yearly billing, with credits and any number of seats. Salesforce adds AI on Core and above, Microsoft Dynamics 365 Sales from Enterprise, Zoho CRM puts its agents on Professional and above, and Pipedrive and Freshsales keep their richer AI for higher plans.",
   "type": "cards",
   "label": "AI pricing",
   "title": "How AI CRMs charge for AI",
@@ -27,7 +27,7 @@
    {
     "icon": "building",
     "name": "Credits, any seats",
-    "text": "Clarify. Free plan, then $50 a month for the workspace"
+    "text": "Clarify. Free plan, then $40 a month for the workspace, billed yearly"
    },
    {
     "icon": "layers",

@@ -330,3 +330,11 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - The Pipedrive screenshots are the help-center images saved for pipedrive-review.
 - Whether Pipedrive has a free plan isn't confirmed, so the post says only that every plan starts with a 14-day trial.
 - No G2 rating: g2.com returned 403 to our reader today.
+
+## best-ai-crm refresh (2026-12-09)
+- No ratings: g2.com returned 403 to our reader today, so every rating block and the table's Rating column came out (the old scores were Capterra's).
+- Salesforce: the editions and prices come from the page data on salesforce.com/sales/pricing (Free Suite $0, Starter Suite $25, Pro Suite $100, Core $195, Advanced $395, Max $550). Enterprise is now called Core. The billing period for each edition wasn't in the page text, so the post gives prices without "billed annually". Its screenshot couldn't be taken (bot wall, 403), so its entry keeps the logo only.
+- Lightfield: the pricing page now shows Pro ($999 a month for the workspace, billed annually) and Growth ($2,999); Pro says "Includes everything in Starter", but no Starter price was on the page today, so the $89 Starter line and the "14-day free trial on Starter" pro came out.
+- Clarify: Starter is now $40 a month for the workspace, billed annually ("Save 20%"); the monthly price behind the toggle wasn't in the page text.
+- Pipedrive: pipedrive.com/en/pricing returned 403, so the post keeps "See Pipedrive's pricing".
+- Re-read and unchanged: HubSpot, Microsoft Dynamics 365 Sales, Attio, Day AI, Zoho CRM, monday CRM, Freshsales, Close, folk.
