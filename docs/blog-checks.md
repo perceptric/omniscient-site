@@ -338,3 +338,11 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - Clarify: Starter is now $40 a month for the workspace, billed annually ("Save 20%"); the monthly price behind the toggle wasn't in the page text.
 - Pipedrive: pipedrive.com/en/pricing returned 403, so the post keeps "See Pipedrive's pricing".
 - Re-read and unchanged: HubSpot, Microsoft Dynamics 365 Sales, Attio, Day AI, Zoho CRM, monday CRM, Freshsales, Close, folk.
+
+## Salesforce Review (2027): Is It a Good CRM? (2026-12-10)
+
+- No G2 rating: G2 returned 403.
+- Free Suite user limit: salesforce.com/sales/pricing doesn't state how many users the Free Suite covers today, so the post gives no limit.
+- Which editions include Activity Capture, opportunity scoring, pipeline inspection and deal insights: the comparison table didn't map cleanly to editions in the page text, so the post states them without edition names.
+- Flex Credits per edition (500K Core, 1M Advanced, 2.75M Max): read from the table order; only Max says "per org per year", so the post says "per org".
+- No Salesforce screenshot: salesforce.com showed a bot wall to the screenshot tool earlier; the post uses charts and an Omniscient product shot instead.

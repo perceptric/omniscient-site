@@ -1,0 +1,208 @@
+[
+ {
+  "file": "plans.svg",
+  "type": "plans",
+  "label": "Salesforce Sales Cloud",
+  "title": "Price per user a month",
+  "desc": "Salesforce Sales Cloud editions per user a month: Free Suite $0; Starter Suite $25, billed monthly or yearly; Pro Suite $100, billed yearly; Core $195, billed yearly; Advanced $395, billed yearly; Max $550, billed yearly. From salesforce.com, December 2026.",
+  "head": [
+   "Edition",
+   "Per user a month",
+   "Billing"
+  ],
+  "rows": [
+   {
+    "name": "Free Suite",
+    "logo": "salesforce.com",
+    "price": "$0",
+    "note": "Free"
+   },
+   {
+    "name": "Starter Suite",
+    "logo": "salesforce.com",
+    "price": "$25",
+    "note": "Billed monthly or yearly"
+   },
+   {
+    "name": "Pro Suite",
+    "logo": "salesforce.com",
+    "price": "$100",
+    "note": "Billed yearly"
+   },
+   {
+    "name": "Core",
+    "logo": "salesforce.com",
+    "price": "$195",
+    "note": "Billed yearly"
+   },
+   {
+    "name": "Advanced",
+    "logo": "salesforce.com",
+    "price": "$395",
+    "note": "Billed yearly"
+   },
+   {
+    "name": "Max",
+    "logo": "salesforce.com",
+    "price": "$550",
+    "note": "Billed yearly"
+   }
+  ],
+  "foot": "Every Sales Cloud edition starts with a free 30-day trial."
+ },
+ {
+  "file": "plan-adds.svg",
+  "type": "adds",
+  "label": "By edition",
+  "title": "What each edition adds",
+  "desc": "What each Salesforce Sales Cloud edition adds: Free Suite has lead, account, contact and opportunity tracking; Starter Suite adds sales, service, marketing and commerce in one suite with Slack and email marketing; Pro Suite adds more customization and automation, quoting and forecasting; Core adds built-in AI, Agentforce skills, Tableau and 500,000 Flex Credits; Advanced adds enhanced security, more AI, more data capacity and 1 million Flex Credits; Max adds Agentforce for Sales, Sales Planning, Spiff, Maps and 2.75 million Flex Credits.",
+  "rows": [
+   {
+    "name": "Free Suite",
+    "logo": "salesforce.com",
+    "items": [
+     "Leads",
+     "Accounts and contacts",
+     "Opportunities"
+    ]
+   },
+   {
+    "name": "Starter Suite",
+    "logo": "salesforce.com",
+    "items": [
+     "Sales, service, marketing, commerce",
+     "Slack",
+     "Email marketing"
+    ]
+   },
+   {
+    "name": "Pro Suite",
+    "logo": "salesforce.com",
+    "items": [
+     "More customization",
+     "Automation",
+     "Quoting and forecasting"
+    ]
+   },
+   {
+    "name": "Core",
+    "logo": "salesforce.com",
+    "items": [
+     "Built-in AI",
+     "Agentforce skills",
+     "Tableau",
+     "500K Flex Credits"
+    ]
+   },
+   {
+    "name": "Advanced",
+    "logo": "salesforce.com",
+    "items": [
+     "Enhanced security",
+     "More AI",
+     "More data capacity",
+     "1M Flex Credits"
+    ]
+   },
+   {
+    "name": "Max",
+    "logo": "salesforce.com",
+    "items": [
+     "Agentforce for Sales",
+     "Sales Planning",
+     "Spiff and Maps",
+     "2.75M Flex Credits"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "team-cost.svg",
+  "type": "bars",
+  "label": "Team of 5",
+  "title": "Monthly bill for 5 users",
+  "desc": "What a team of 5 users pays a month: Salesforce Starter Suite $125, Pro Suite $500, Core $975 and Advanced $1,975; Omniscient Starter $95, Pro $245 and Business $495, billed yearly. From salesforce.com and tryomniscient.com, December 2026.",
+  "rows": [
+   {
+    "label": "Salesforce Starter Suite",
+    "logo": "salesforce.com",
+    "value": 125,
+    "display": "$125",
+    "group": 1
+   },
+   {
+    "label": "Salesforce Pro Suite",
+    "logo": "salesforce.com",
+    "value": 500,
+    "display": "$500",
+    "group": 1
+   },
+   {
+    "label": "Salesforce Core",
+    "logo": "salesforce.com",
+    "value": 975,
+    "display": "$975",
+    "group": 1
+   },
+   {
+    "label": "Salesforce Advanced",
+    "logo": "salesforce.com",
+    "value": 1975,
+    "display": "$1,975",
+    "group": 1
+   },
+   {
+    "label": "Omniscient Starter",
+    "logo": "tryomniscient.com",
+    "value": 95,
+    "display": "$95",
+    "group": 2
+   },
+   {
+    "label": "Omniscient Pro",
+    "logo": "tryomniscient.com",
+    "value": 245,
+    "display": "$245",
+    "group": 2
+   },
+   {
+    "label": "Omniscient Business",
+    "logo": "tryomniscient.com",
+    "value": 495,
+    "display": "$495",
+    "group": 2
+   }
+  ],
+  "foot": "Starter Suite can be billed monthly or yearly; the other prices are billed yearly. Extra Agentforce use is billed on top."
+ },
+ {
+  "file": "agentforce.svg",
+  "type": "cards",
+  "cols": 2,
+  "label": "Agentforce",
+  "title": "How Salesforce charges for agents",
+  "desc": "How Salesforce charges for Agentforce: Salesforce Foundations is free to start; Flex Credits cost $500 per 100,000 credits, paid per action; Conversations cost $2 each for customer-facing agents; Core, Advanced and Max include 500,000, 1 million and 2.75 million Flex Credits per org. From salesforce.com, December 2026.",
+  "items": [
+   {
+    "icon": "gift",
+    "name": "Foundations",
+    "text": "Free way to start building agents"
+   },
+   {
+    "icon": "zap",
+    "name": "Flex Credits",
+    "text": "$500 per 100,000 credits, paid per action"
+   },
+   {
+    "icon": "chat",
+    "name": "Conversations",
+    "text": "$2 per conversation for customer-facing agents"
+   },
+   {
+    "icon": "layers",
+    "name": "Included credits",
+    "text": "500K on Core, 1M on Advanced, 2.75M on Max, per org"
+   }
+  ]
+ }
+]
