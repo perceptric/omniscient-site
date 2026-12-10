@@ -262,8 +262,8 @@ The site runs on the OVH server (149.56.19.140), next to the app: Caddy serving 
 
 Every push to `main` runs `.github/workflows/build-images.yml`. It builds the image, publishes it as
 `ghcr.io/perceptric/omniscient-site` (`latest` and the commit), and the server's autodeploy container pulls `latest`
-within 5 minutes and restarts the site. Once the repo variable `SITE_URL` is set, the run waits until
-`$SITE_URL/version.json` shows the new commit and fails if it doesn't, so a deploy that didn't happen shows up as a red run.
+within 5 minutes and restarts the site. The run then waits until
+`https://tryomniscient.com/version.json` shows the new commit and fails if it doesn't, so a deploy that didn't happen shows up as a red run.
 
 Once, on the server:
 1. Copy `deploy/docker-compose.yml` to `/docker/omniscient-site/` and run
@@ -272,7 +272,7 @@ Once, on the server:
    `ghcr.io/perceptric/` image.
 2. Check it before DNS moves: `curl -sk --resolve tryomniscient.com:443:149.56.19.140 https://tryomniscient.com/version.json`.
 
-Then point DNS at the server (below) and set the repo variable `SITE_URL=https://tryomniscient.com`.
+Then point DNS at the server (below).
 
 Check it after a deploy:
 - `curl -I https://tryomniscient.com/` shows `200`.

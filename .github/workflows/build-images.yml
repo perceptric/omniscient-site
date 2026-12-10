@@ -3,9 +3,8 @@
 # commit. Same setup as the app (perceptric/omniscient, .github/workflows/build-images.yml).
 # The server's autodeploy container pulls :latest every 5 minutes and restarts the site container
 # (deploy/docker-compose.yml, started once by hand: README, Hosting).
-# Settings, Secrets and variables, Actions:
-#   variables: SITE_URL (optional): the address to check, e.g. https://tryomniscient.com. Leave it unset until the domain
-#              points at the OVH server; until then the image is built and published but the live check is skipped.
+# The live check reads https://tryomniscient.com/version.json. To check another address, set the repo variable SITE_URL
+# (Settings, Secrets and variables, Actions).
 # To deploy by hand: Actions, Build images, Run workflow (or: gh workflow run build-images.yml).
 name: Build images
 
@@ -53,9 +52,8 @@ jobs:
       cancel-in-progress: false
     steps:
       - name: Wait for the new version to answer
-        if: ${{ vars.SITE_URL != '' }}
         env:
-          SITE_URL: ${{ vars.SITE_URL }}
+          SITE_URL: ${{ vars.SITE_URL || 'https://tryomniscient.com' }}
           WANT: ${{ github.sha }}
           # 12 minutes: the autodeploy container's 5-minute check plus the pull.
           TRIES: '144'
@@ -68,6 +66,3 @@ jobs:
           done
           echo "$SITE_URL didn't switch to $WANT in time. On the server: docker logs of the autodeploy container." >&2
           exit 1
-      - name: Note the skipped check
-        if: ${{ vars.SITE_URL == '' }}
-        run: echo "::notice::Image published. Live check skipped until the repo variable SITE_URL is set (README, Hosting)."
