@@ -1,5 +1,6 @@
-# The marketing site on Fly.io (Nov 2026), in place of Hostinger's .htaccess: the same rules, served by Caddy behind
-# Fly's proxy (which handles HTTPS). Built by Dockerfile, deployed by .github/workflows/fly-deploy.yml.
+# The marketing site on the OVH server (Dec 2026), in place of Hostinger's .htaccess: the same rules, served by Caddy
+# behind the server's front door (which handles HTTPS). Built by Dockerfile, published by
+# .github/workflows/build-images.yml.
 {
 	auto_https off
 	admin off
@@ -16,7 +17,7 @@
 	# Never served: dot files (but .well-known), sources and drafts (blog/_src, anything starting with "_"), shot
 	# snippets, docs, tools and the README.
 	@hidden {
-		path_regexp hidden (^|/)\.|(^|/)_|\.shot\.html$|^/(README\.md|docs/|tools/|partials/|Caddyfile|Dockerfile|fly\.toml)
+		path_regexp hidden (^|/)\.|(^|/)_|\.shot\.html$|^/(README\.md|docs/|tools/|partials/|deploy/|Caddyfile|Dockerfile|fly\.toml)
 		not path /.well-known/*
 	}
 	respond @hidden 403
@@ -50,12 +51,15 @@
 	}
 	redir @toapp https://app.tryomniscient.com{uri} 301
 
+	# The deployed commit, checked by the deploy workflow: never cached.
+	header /version.json Cache-Control "no-store"
+
 	# How long browsers keep things: pictures a year, styles and scripts a week, pages ten minutes.
 	@img path *.png *.jpg *.jpeg *.webp *.svg *.ico *.gif *.avif *.woff2
 	header @img Cache-Control "public, max-age=31536000"
 	@code path *.css *.js
 	header @code Cache-Control "public, max-age=604800"
-	@page not path *.png *.jpg *.jpeg *.webp *.svg *.ico *.gif *.avif *.woff2 *.css *.js
+	@page not path /version.json *.png *.jpg *.jpeg *.webp *.svg *.ico *.gif *.avif *.woff2 *.css *.js
 	header @page Cache-Control "public, max-age=600"
 
 	file_server

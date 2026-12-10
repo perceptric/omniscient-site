@@ -1,0 +1,15 @@
+# The marketing site (tryomniscient.com) on the OVH server. Start it once by hand (README, Hosting):
+#   docker compose -p omniscient-site -f docker-compose.yml up -d
+# After that every push to main publishes a new :latest image and the server's autodeploy container restarts this one
+# within 5 minutes. Caddy inside listens on 8080 without HTTPS; the server's front door handles HTTPS for
+# tryomniscient.com and www.tryomniscient.com and sends them to 127.0.0.1:8082.
+services:
+  site:
+    image: ghcr.io/perceptric/omniscient-site:latest
+    container_name: omniscient-site
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8082:8080"
+    labels:
+      # For autodeploy setups that only watch labeled containers.
+      com.centurylinklabs.watchtower.enable: "true"

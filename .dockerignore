@@ -11,3 +11,4 @@ blog/_src
 README.md
 Dockerfile
 fly.toml
+deploy

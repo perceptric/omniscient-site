@@ -50,9 +50,9 @@ The app itself lives at app.tryomniscient.com. This repo is only the marketing s
 - **Site plan:** `docs/site-architecture.md` (menus, sitemap, page template, build order). Hidden from visitors.
 
 Preview locally: `python3 -m http.server 8000`, then open http://localhost:8000.
-The server rules (`Caddyfile`) only run on Fly; to try them, `docker build -t site . && docker run -p 8080:8080 site`.
+The server rules (`Caddyfile`) only run in the Docker image; to try them, `docker build -t site . && docker run -p 8080:8080 site`.
 
-Push to `main` and GitHub Actions deploys it to Fly (`.github/workflows/fly-deploy.yml`).
+Push to `main` and GitHub Actions deploys it to the OVH server (`.github/workflows/build-images.yml`, Hosting below).
 
 ## Blog
 
@@ -255,11 +255,24 @@ Like the app's `src/proxy.ts`, any path with no page here goes to the same path 
 `https://app.tryomniscient.com/today`, and the query string comes along. Real files and folders are served here.
 A missing file (a path that ends in `.png`, `.js` and so on) gets `404.html`.
 
-## Hosting on Fly
+## Hosting
 
-The site runs on Fly.io as the app `omniscient-site`: Caddy serving this repo with the rules in `Caddyfile` (the same
-as the old Hostinger `.htaccess`, kept for reference). The first time and the move from Hostinger are in the app repo's
-`docs/hosting.md`. Every push to `main` deploys it, once the repo has the Actions secret `FLY_API_TOKEN`.
+The site runs on the OVH server (149.56.19.140), next to the app: Caddy serving this repo with the rules in `Caddyfile`
+(the same as the old Hostinger `.htaccess`, kept for reference).
+
+Every push to `main` runs `.github/workflows/build-images.yml`. It builds the image, publishes it as
+`ghcr.io/perceptric/omniscient-site` (`latest` and the commit), and the server's autodeploy container pulls `latest`
+within 5 minutes and restarts the site. Once the repo variable `SITE_URL` is set, the run waits until
+`$SITE_URL/version.json` shows the new commit and fails if it doesn't, so a deploy that didn't happen shows up as a red run.
+
+Once, on the server:
+1. Copy `deploy/docker-compose.yml` to a folder of its own (for example `/docker/omniscient-site/`) and run
+   `docker compose -p omniscient-site -f docker-compose.yml up -d`. The server's `docker login ghcr.io` must be able to pull
+   the image.
+2. In the server's front door, send `tryomniscient.com` and `www.tryomniscient.com` to `127.0.0.1:8082`, with HTTPS.
+3. Check it before DNS moves: `curl -sk --resolve tryomniscient.com:443:149.56.19.140 https://tryomniscient.com/version.json`.
+
+Then point DNS at the server (below) and set the repo variable `SITE_URL=https://tryomniscient.com`.
 
 Check it after a deploy:
 - `curl -I https://tryomniscient.com/` shows `200`.
@@ -270,15 +283,14 @@ Check it after a deploy:
 
 ## DNS
 
-- DNS is in Cloudflare. `tryomniscient.com` and `www` are CNAMEs to `omniscient-site.fly.dev`; `app.tryomniscient.com`
-  is a CNAME to `omniscient-app.fly.dev` (the app). Both proxied, SSL/TLS on Full (strict), with the `_acme-challenge`
-  records `fly certs add` asks for. Caddy sends `www` to the bare domain.
+- DNS is at Namecheap (`dns1/dns2.registrar-servers.com`). `tryomniscient.com` and `www` point at the OVH server
+  (A record `149.56.19.140`); until the move they point at Hostinger. `app.tryomniscient.com` already points at the server.
 - Keep every email record as it is: MX, SPF (TXT), DMARC, and the Resend records (the `resend._domainkey` DKIM record
   and the `send` subdomain's MX and TXT records). The app sends digests from `digest@tryomniscient.com` through Resend.
 - Google's OAuth consent screen links to `https://tryomniscient.com`, `/privacy` and `/terms`. Those keep working.
 
 ## Running cost
 
-About $1.94 a month at every stage (Beta 50 reps, Growth 500 reps): one 256 MB Fly machine (check), in place of the
-Hostinger plan (about $3 to $12, check). It has no server code, no database and no paid service. The blog adds nothing: it builds on your machine (Node
+$0 more a month at every stage (Beta 50 reps, Growth 500 reps): it runs on the OVH server the app already uses, in
+place of the Hostinger plan. It has no server code, no database and no paid service. The blog adds nothing: it builds on your machine (Node
 and Playwright are free) and ships as static files.
