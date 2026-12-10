@@ -1,15 +1,19 @@
-# The marketing site (tryomniscient.com) on the OVH server. Start it once by hand (README, Hosting):
-#   docker compose -p omniscient-site -f docker-compose.yml up -d
+# The marketing site (tryomniscient.com) on the OVH server, in /docker/omniscient-site/. Start it once by hand
+# (README, Hosting):
+#   docker compose -f /docker/omniscient-site/docker-compose.yml up -d
 # After that every push to main publishes a new :latest image and the server's autodeploy container restarts this one
-# within 5 minutes. Caddy inside listens on 8080 without HTTPS; the server's front door handles HTTPS for
-# tryomniscient.com and www.tryomniscient.com and sends them to 127.0.0.1:8082.
+# within 5 minutes. Caddy inside listens on 8080 without HTTPS; Traefik on the server handles HTTPS (Let's Encrypt) for
+# tryomniscient.com and www.tryomniscient.com, reading the labels below.
 services:
   site:
     image: ghcr.io/perceptric/omniscient-site:latest
     container_name: omniscient-site
     restart: unless-stopped
-    ports:
-      - "127.0.0.1:8082:8080"
+    mem_limit: 128m
     labels:
-      # For autodeploy setups that only watch labeled containers.
-      com.centurylinklabs.watchtower.enable: "true"
+      - traefik.enable=true
+      - traefik.http.routers.omniscient-site.rule=Host(`tryomniscient.com`) || Host(`www.tryomniscient.com`)
+      - traefik.http.routers.omniscient-site.entrypoints=websecure
+      - traefik.http.routers.omniscient-site.tls=true
+      - traefik.http.routers.omniscient-site.tls.certresolver=letsencrypt
+      - traefik.http.services.omniscient-site.loadbalancer.server.port=8080

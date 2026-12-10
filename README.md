@@ -266,11 +266,11 @@ within 5 minutes and restarts the site. Once the repo variable `SITE_URL` is set
 `$SITE_URL/version.json` shows the new commit and fails if it doesn't, so a deploy that didn't happen shows up as a red run.
 
 Once, on the server:
-1. Copy `deploy/docker-compose.yml` to a folder of its own (for example `/docker/omniscient-site/`) and run
-   `docker compose -p omniscient-site -f docker-compose.yml up -d`. The server's `docker login ghcr.io` must be able to pull
-   the image.
-2. In the server's front door, send `tryomniscient.com` and `www.tryomniscient.com` to `127.0.0.1:8082`, with HTTPS.
-3. Check it before DNS moves: `curl -sk --resolve tryomniscient.com:443:149.56.19.140 https://tryomniscient.com/version.json`.
+1. Copy `deploy/docker-compose.yml` to `/docker/omniscient-site/` and run
+   `docker compose -f /docker/omniscient-site/docker-compose.yml up -d`. Traefik reads its labels and serves
+   `tryomniscient.com` and `www.tryomniscient.com` with HTTPS. Autodeploy finds it because the file names a
+   `ghcr.io/perceptric/` image.
+2. Check it before DNS moves: `curl -sk --resolve tryomniscient.com:443:149.56.19.140 https://tryomniscient.com/version.json`.
 
 Then point DNS at the server (below) and set the repo variable `SITE_URL=https://tryomniscient.com`.
 
