@@ -1,0 +1,52 @@
+[
+ {
+  "file": "plans.svg",
+  "type": "plans",
+  "label": "Salesforce Sales Cloud",
+  "title": "Price per user a month",
+  "desc": "Salesforce Sales Cloud editions per user a month: Free Suite $0; Starter Suite $25, billed monthly or yearly; Pro Suite $100, billed yearly; Core $195 with 500,000 Flex Credits per org; Advanced $395 with 1 million Flex Credits; Max $550 with 2.75 million Flex Credits a year, all billed yearly. From salesforce.com, December 2026.",
+  "head": ["Edition", "Per user a month", "Billing and AI credits"],
+  "rows": [
+   {"name": "Free Suite", "logo": "salesforce.com", "price": "$0", "note": "Free"},
+   {"name": "Starter Suite", "logo": "salesforce.com", "price": "$25", "note": "Billed monthly or yearly"},
+   {"name": "Pro Suite", "logo": "salesforce.com", "price": "$100", "note": "Billed yearly"},
+   {"name": "Core", "logo": "salesforce.com", "price": "$195", "note": "Billed yearly, 500,000 Flex Credits per org"},
+   {"name": "Advanced", "logo": "salesforce.com", "price": "$395", "note": "Billed yearly, 1 million Flex Credits per org"},
+   {"name": "Max", "logo": "salesforce.com", "price": "$550", "note": "Billed yearly, 2.75 million Flex Credits per org a year"}
+  ],
+  "foot": "Every Sales Cloud edition starts with a free 30-day trial."
+ },
+ {
+  "file": "add-ons.svg",
+  "type": "bars",
+  "label": "Add-ons",
+  "title": "Common add-ons per user a month",
+  "desc": "Common Salesforce add-ons per user a month: Agentforce User License $5, plus Flex Credits; Agentforce Coworker $50; Sales Programs from $100; Agentforce for Sales from $150; Revenue Cloud from $200; Revenue Intelligence from $220. From salesforce.com, December 2026.",
+  "rows": [
+   {"label": "Agentforce User License", "logo": "salesforce.com", "value": 5, "display": "$5", "hero": false},
+   {"label": "Agentforce Coworker", "logo": "salesforce.com", "value": 50, "display": "$50", "hero": false},
+   {"label": "Sales Programs", "logo": "salesforce.com", "value": 100, "display": "From $100", "hero": false},
+   {"label": "Agentforce for Sales", "logo": "salesforce.com", "value": 150, "display": "From $150", "hero": false},
+   {"label": "Revenue Cloud", "logo": "salesforce.com", "value": 200, "display": "From $200", "hero": false},
+   {"label": "Revenue Intelligence", "logo": "salesforce.com", "value": 220, "display": "From $220", "hero": false}
+  ],
+  "foot": "Flex Credits for agent work cost $500 per 100,000. The Agentforce User License needs Flex Credits."
+ },
+ {
+  "file": "compare.svg",
+  "type": "bars",
+  "label": "Team of 5",
+  "title": "Monthly bill, billed yearly",
+  "desc": "What a team of 5 pays a month on yearly billing: Salesforce Starter Suite $125, Pro Suite $500 and Core $975; HubSpot Sales Hub Professional $450 plus a $1,500 onboarding fee; Attio Pro $416; Omniscient Starter $95 and Pro $245. From each vendor's site, December 2026.",
+  "rows": [
+   {"label": "Salesforce Starter Suite", "logo": "salesforce.com", "value": 125, "display": "$125", "group": 1},
+   {"label": "Salesforce Pro Suite", "logo": "salesforce.com", "value": 500, "display": "$500", "group": 1},
+   {"label": "Salesforce Core", "logo": "salesforce.com", "value": 975, "display": "$975", "group": 1},
+   {"label": "HubSpot Professional", "logo": "hubspot.com", "value": 450, "display": "$450", "group": 2},
+   {"label": "Attio Pro", "logo": "attio.com", "value": 416, "display": "$416", "group": 2},
+   {"label": "Omniscient Starter", "logo": "tryomniscient.com", "value": 95, "display": "$95", "group": 3},
+   {"label": "Omniscient Pro", "logo": "tryomniscient.com", "value": 245, "display": "$245", "group": 3}
+  ],
+  "foot": "HubSpot Professional adds a one-time $1,500 onboarding fee. Attio Pro is $100 for the workspace and first seat, then $79 a seat."
+ }
+]

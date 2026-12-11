@@ -346,3 +346,15 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - Which editions include Activity Capture, opportunity scoring, pipeline inspection and deal insights: the comparison table didn't map cleanly to editions in the page text, so the post states them without edition names.
 - Flex Credits per edition (500K Core, 1M Advanced, 2.75M Max): read from the table order; only Max says "per org per year", so the post says "per org".
 - No Salesforce screenshot: salesforce.com showed a bot wall to the screenshot tool earlier; the post uses charts and an Omniscient product shot instead.
+
+## Salesforce Pricing: Plans and Costs Explained (2027) (2026-12-11)
+
+- No G2 rating: G2 returned 403.
+- Free Suite user limit isn't stated on salesforce.com/sales/pricing, so the post gives none.
+- "Web Services API: Additional $25 USD/user/month" shows in the comparison table, but the page text doesn't say which edition it applies to, so it's left out.
+- Edition mapping for opportunity scoring, pipeline inspection, deal insights and activity capture is still unclear in the page text, so the post doesn't tie them to editions.
+- Flex Credits: only Max says "per org per year"; Core and Advanced say "per org", and the post keeps that wording.
+- HubSpot Starter shows "$7/mo/seat" on yearly billing today, likely a new-customer price; the post says "starts at $20, with lower prices for new customers" as in docs/blog-prices.md.
+- Zoho CRM prices (Standard $14, Professional $23) rendered, but the page didn't make clear which billing period was selected, so Zoho is left out of the comparison.
+- Pipedrive's pricing page is still blocked (403), so Pipedrive is left out of the comparison.
+- Attio switched to workspace pricing (Pro $100 a month with 1 seat, then $79 a seat, billed yearly); the team-of-5 figure ($416) uses that.
