@@ -358,3 +358,14 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - Zoho CRM prices (Standard $14, Professional $23) rendered, but the page didn't make clear which billing period was selected, so Zoho is left out of the comparison.
 - Pipedrive's pricing page is still blocked (403), so Pipedrive is left out of the comparison.
 - Attio switched to workspace pricing (Pro $100 a month with 1 seat, then $79 a seat, billed yearly); the team-of-5 figure ($416) uses that.
+
+## 11 Best Close CRM Alternatives in 2027 (close-crm-alternatives, December 12, 2026)
+
+- Ratings: G2 returned 403, so no ratings in the post; the recap table says "Not rated" for every tool.
+- HubSpot: the Sales Hub pricing page renders its prices in the browser, so no paid figures could be read today. The post gives Free ($0) and "See HubSpot's pricing" for Starter, Professional and Enterprise. The free user limit wasn't confirmed today, so it's left out.
+- Pipedrive: pricing page still returns 403. "See Pipedrive's pricing" only; entry facts carried from the November 23 check.
+- Zoho CRM: paid edition figures don't show for our reader; free edition up to 3 users confirmed on zoho.com/crm/free-crm.html.
+- Nutshell: $13/$25/$42/$59 per user a month shown with a Monthly/Annual toggle and "save $6 to $8 a month with annual billing"; the billing term of the headline figures isn't clear, so the post gives them with no billing term.
+- folk: monthly prices weren't shown today; yearly prices only.
+- Freshsales: trial length not stated today; the post says "free trial".
+- Attio: workspace pricing as of today (Plus $40 with the first user then $35, Pro $100 then $79, billed annually), matching the December 11 change.

@@ -1,0 +1,119 @@
+[
+ {
+  "file": "plan-adds.svg",
+  "svgTitle": "What each Close plan adds",
+  "desc": "What each Close plan adds, with prices a month billed yearly: Solo, $9 a month for 1 user, includes built-in calling, email and SMS, plus Chloe and AI agents. Essentials, $35 per user, adds unlimited users and leads, Local Presence calling and team performance reporting. Growth, $99 per user, adds the Power Dialer, automated follow-up, and AI Playbooks with auto updates. Scale, $139 per user, adds the Predictive Dialer, live call coaching and unlimited call recording retention. Calls and texts are billed by use on top. From close.com/pricing, December 2026.",
+  "type": "adds",
+  "label": "Close plans",
+  "title": "What each plan adds",
+  "rows": [
+   {
+    "name": "Solo",
+    "logo": "close.com",
+    "sub": "$9 a month, 1 user",
+    "items": [
+     "Calling, email and SMS",
+     "Chloe and AI agents"
+    ]
+   },
+   {
+    "name": "Essentials",
+    "logo": "close.com",
+    "sub": "$35 per user",
+    "items": [
+     "Unlimited users and leads",
+     "Local Presence calling",
+     "Team reporting"
+    ]
+   },
+   {
+    "name": "Growth",
+    "logo": "close.com",
+    "sub": "$99 per user",
+    "items": [
+     "Power Dialer",
+     "Automated follow-up",
+     "AI Playbooks"
+    ]
+   },
+   {
+    "name": "Scale",
+    "logo": "close.com",
+    "sub": "$139 per user",
+    "items": [
+     "Predictive Dialer",
+     "Live call coaching",
+     "Unlimited call recording"
+    ]
+   }
+  ],
+  "foot": "Prices a month, billed yearly. Calls and texts are billed by use on top. From close.com/pricing, December 2026."
+ },
+ {
+  "file": "seat-prices.svg",
+  "svgTitle": "First paid seat a month on Close and its alternatives, billed yearly",
+  "desc": "Price of the first paid seat for a team, a month on yearly billing: Close Essentials $35; Omniscient Starter $19; Freshsales Growth $9; monday CRM Basic $12; Copper Basic $23; folk Standard $24; Salesflare Growth $29; Attio Plus $35 for each added user, after $40 for the workspace and first user. Not shown: HubSpot, Pipedrive and Zoho CRM, whose paid prices are on their own sites, and Nutshell, which lists $13 per user a month. From each vendor's site, December 2026.",
+  "type": "bars",
+  "label": "Team seat prices",
+  "title": "First paid seat a month, billed yearly",
+  "rows": [
+   {
+    "label": "Close Essentials",
+    "logo": "close.com",
+    "value": 35,
+    "display": "$35",
+    "group": 1
+   },
+   {
+    "label": "Omniscient Starter",
+    "logo": "tryomniscient.com",
+    "value": 19,
+    "display": "$19",
+    "group": 2
+   },
+   {
+    "label": "Freshsales Growth",
+    "logo": "freshsales.io",
+    "value": 9,
+    "display": "$9",
+    "group": 2
+   },
+   {
+    "label": "monday CRM Basic",
+    "logo": "monday.com",
+    "value": 12,
+    "display": "$12",
+    "group": 2
+   },
+   {
+    "label": "Copper Basic",
+    "logo": "copper.com",
+    "value": 23,
+    "display": "$23",
+    "group": 2
+   },
+   {
+    "label": "folk Standard",
+    "logo": "folk.app",
+    "value": 24,
+    "display": "$24",
+    "group": 2
+   },
+   {
+    "label": "Salesflare Growth",
+    "logo": "salesflare.com",
+    "value": 29,
+    "display": "$29",
+    "group": 2
+   },
+   {
+    "label": "Attio Plus, each added user",
+    "logo": "attio.com",
+    "value": 35,
+    "display": "$35",
+    "group": 2
+   }
+  ],
+  "foot": "Attio Plus is $40 a month for the workspace and first user. Not shown: HubSpot, Pipedrive and Zoho CRM (see their sites) and Nutshell ($13 per user a month). From each vendor's site, December 2026."
+ }
+]
