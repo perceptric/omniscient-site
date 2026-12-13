@@ -369,3 +369,13 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - folk: monthly prices weren't shown today; yearly prices only.
 - Freshsales: trial length not stated today; the post says "free trial".
 - Attio: workspace pricing as of today (Plus $40 with the first user then $35, Pro $100 then $79, billed annually), matching the December 11 change.
+
+## 11 Best Copper CRM Alternatives in 2027 (copper-crm-alternatives, 2026-12-13)
+
+- No ratings: G2 returned 403 to our reader, so every tool is "Not rated".
+- Copper, Streak, Attio, Salesflare, Nutshell, monday CRM, folk and Close prices confirmed on each vendor's page today. Attio's per-workspace prices match the post.
+- HubSpot's paid prices didn't come through in the page text, so the post shows Free ($0) and a "See HubSpot's pricing" link.
+- Pipedrive's pricing page returned 403, so Pipedrive is link-only.
+- Zoho shows no paid figures to our reader; the post gives the free edition and a link.
+- Nutshell's headline prices carry no billing label, so they have no billing term in the post.
+- Copper doesn't state a trial length, so the post says only that it starts free with no card.
