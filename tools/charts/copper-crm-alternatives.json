@@ -7,9 +7,42 @@
   "label": "Copper plans",
   "title": "What each plan adds",
   "rows": [
-   {"name": "Basic", "logo": "copper.com", "sub": "$23 per seat", "items": ["Pipelines", "Project management", "Task automation", "Contact enrichment"]},
-   {"name": "Professional", "logo": "copper.com", "sub": "$59 per seat", "items": ["Workflow automation", "Bulk email", "Reporting", "Integrations"]},
-   {"name": "Business", "logo": "copper.com", "sub": "$99 per seat", "items": ["Email series", "Custom reports", "Multi-currency", "Premium support"]}
+   {
+    "name": "Basic",
+    "logo": "copper.com",
+    "sub": "$23 per seat",
+    "items": [
+     "2,500 contacts",
+     "Pipelines",
+     "Project management",
+     "Task automation",
+     "Contact enrichment"
+    ]
+   },
+   {
+    "name": "Professional",
+    "logo": "copper.com",
+    "sub": "$59 per seat",
+    "items": [
+     "15,000 contacts",
+     "Workflow automation",
+     "Bulk email",
+     "Reporting",
+     "Integrations"
+    ]
+   },
+   {
+    "name": "Business",
+    "logo": "copper.com",
+    "sub": "$99 per seat",
+    "items": [
+     "Unlimited contacts",
+     "Email series",
+     "Custom reports",
+     "Multi-currency",
+     "Premium support"
+    ]
+   }
   ],
   "foot": "Prices a month, billed yearly. Contact limits: 2,500 on Basic, 15,000 on Professional, unlimited on Business. From copper.com/pricing, December 2026."
  },
@@ -21,14 +54,62 @@
   "label": "Team seat prices",
   "title": "First paid seat a month, billed yearly",
   "rows": [
-   {"label": "Copper Basic", "logo": "copper.com", "value": 23, "display": "$23", "group": 1},
-   {"label": "Omniscient Starter", "logo": "tryomniscient.com", "value": 19, "display": "$19", "group": 2},
-   {"label": "monday CRM Basic", "logo": "monday.com", "value": 12, "display": "$12", "group": 2},
-   {"label": "folk Standard", "logo": "folk.app", "value": 24, "display": "$24", "group": 2},
-   {"label": "Salesflare Growth", "logo": "salesflare.com", "value": 29, "display": "$29", "group": 2},
-   {"label": "Attio Plus, each added user", "logo": "attio.com", "value": 35, "display": "$35", "group": 2},
-   {"label": "Close Essentials", "logo": "close.com", "value": 35, "display": "$35", "group": 2},
-   {"label": "Streak Pro", "logo": "streak.com", "value": 49, "display": "$49", "group": 2}
+   {
+    "label": "Copper Basic",
+    "logo": "copper.com",
+    "value": 23,
+    "display": "$23",
+    "group": 1
+   },
+   {
+    "label": "Omniscient Starter",
+    "logo": "tryomniscient.com",
+    "value": 19,
+    "display": "$19",
+    "group": 2
+   },
+   {
+    "label": "monday CRM Basic",
+    "logo": "monday.com",
+    "value": 12,
+    "display": "$12",
+    "group": 2
+   },
+   {
+    "label": "folk Standard",
+    "logo": "folk.app",
+    "value": 24,
+    "display": "$24",
+    "group": 2
+   },
+   {
+    "label": "Salesflare Growth",
+    "logo": "salesflare.com",
+    "value": 29,
+    "display": "$29",
+    "group": 2
+   },
+   {
+    "label": "Attio Plus, each added user",
+    "logo": "attio.com",
+    "value": 35,
+    "display": "$35",
+    "group": 2
+   },
+   {
+    "label": "Close Essentials",
+    "logo": "close.com",
+    "value": 35,
+    "display": "$35",
+    "group": 2
+   },
+   {
+    "label": "Streak Pro",
+    "logo": "streak.com",
+    "value": 49,
+    "display": "$49",
+    "group": 2
+   }
   ],
   "foot": "Attio adds $40 a month for the workspace and first user. HubSpot, Pipedrive and Zoho CRM list paid prices on their own sites; Nutshell lists $13 per user a month. From each vendor's site, December 2026."
  }

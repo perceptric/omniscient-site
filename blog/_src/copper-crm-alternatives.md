@@ -34,9 +34,9 @@ Some add a built-in agent that writes meeting notes and suggests deal updates fo
 
 ## Why Do You Need a Copper CRM Alternative?
 
-[Copper](https://www.copper.com/) is a great fit for relationship-focused teams that live in Google Workspace, and every plan works inside Gmail and Google Calendar. Its three plans add room as a team grows: Professional adds workflow automation and bulk email, and Business adds email series and custom reports.
+[Copper](https://www.copper.com/) is a great fit for relationship-focused teams that live in Google Workspace, and every plan works inside Gmail and Google Calendar. Its three plans add room as a team grows: Basic holds up to 2,500 contacts, Professional raises that to 15,000 and adds workflow automation and bulk email, and Business removes the limit and adds email series and custom reports.
 
-![What each Copper plan adds, with prices a month billed yearly: Basic, $23 per seat, includes pipelines, project management, task automation and contact enrichment. Professional, $59 per seat, adds workflow automation, bulk email, reporting and integrations. Business, $99 per seat, adds email series, custom reports, multi-currency and premium support.](plan-adds.svg)
+![What each Copper plan adds, with prices a month billed yearly: Basic, $23 per seat, includes up to 2,500 contacts, pipelines, project management, task automation and contact enrichment. Professional, $59 per seat, adds up to 15,000 contacts, workflow automation, bulk email, reporting and integrations. Business, $99 per seat, adds unlimited contacts, email series, custom reports, multi-currency and premium support.](plan-adds.svg)
 
 A Copper CRM alternative solves this.
 
