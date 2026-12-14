@@ -379,3 +379,12 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - Zoho shows no paid figures to our reader; the post gives the free edition and a link.
 - Nutshell's headline prices carry no billing label, so they have no billing term in the post.
 - Copper doesn't state a trial length, so the post says only that it starts free with no card.
+
+## Omniscient vs Salesforce: Which CRM Is Best for You? (2027) (2026-12-14)
+
+- Salesforce editions and prices were read on salesforce.com/sales/pricing today: Free Suite $0, Starter Suite $25 (billed monthly or annually), Pro Suite $100 (billed annually), Core $195, Advanced $395, Max $550, with 500K, 1M and 2.75M Flex Credits per org on Core, Advanced and Max. Every edition has a free 30-day trial.
+- No G2 rating: G2 has blocked the reader on every recent run, so none is shown.
+- No Salesforce screenshot: salesforce.com shows a bot wall to tools/shot-tools.mjs. The Salesforce section uses the Agentforce chart from the Salesforce review instead.
+- The AI-by-edition table lists only what the pricing page states per edition. Which editions can buy Agentforce for Sales below Max is shown as "To buy" on Core and Advanced, following the page's "Available for purchase" marks.
+- Flex Credits at $500 per 100,000 and Headless Sales (Slack, Teams, ChatGPT, Claude) are reused from the Salesforce review (Dec 10), not re-read today.
+- What the Salesforce importer brings over (accounts, contacts, unconverted leads, opportunities with stages and owners, classic notes; files, tasks, events, cases, enhanced notes and custom objects stay) is reused from salesforce-alternatives-for-startups.

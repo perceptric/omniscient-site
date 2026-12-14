@@ -1,0 +1,67 @@
+[
+ {
+  "file": "plan-adds.svg",
+  "svgTitle": "What each Salesforce edition adds",
+  "desc": "What each Salesforce Sales Cloud edition adds, per user a month. Free Suite $0: lead, account, contact and opportunity management. Starter Suite $25, billed monthly or yearly: sales, service, marketing and commerce in one suite, with email marketing. Pro Suite $100, billed yearly: more customization and automation, quoting and forecasting, and AgentExchange. Core $195: built-in AI and Agentforce skills, 500,000 Flex Credits per org, Slack Business+ and Tableau Next. Advanced $395: the full security suite and 1 million Flex Credits per org. Max $550: Agentforce for Sales and Agentforce Coworker, sales planning and commissions, and 2.75 million Flex Credits per org a year. From salesforce.com, December 2026.",
+  "type": "adds",
+  "label": "Salesforce Sales Cloud",
+  "title": "What each edition adds",
+  "rows": [
+   {"name": "Free Suite", "logo": "salesforce.com", "sub": "$0", "items": ["Leads and accounts", "Contacts", "Opportunities"]},
+   {"name": "Starter Suite", "logo": "salesforce.com", "sub": "$25 per user", "items": ["Sales and service", "Email marketing", "Monthly billing"]},
+   {"name": "Pro Suite", "logo": "salesforce.com", "sub": "$100 per user", "items": ["More automation", "Quoting", "Forecasting"]},
+   {"name": "Core", "logo": "salesforce.com", "sub": "$195 per user", "items": ["Built-in AI", "500K Flex Credits", "Slack Business+"]},
+   {"name": "Advanced", "logo": "salesforce.com", "sub": "$395 per user", "items": ["Security suite", "1M Flex Credits"]},
+   {"name": "Max", "logo": "salesforce.com", "sub": "$550 per user", "items": ["Agentforce for Sales", "Sales planning", "2.75M Flex Credits"]}
+  ],
+  "foot": "Per user a month. Pro Suite and above are billed yearly. Flex Credits are per org."
+ },
+ {
+  "file": "plans.svg",
+  "svgTitle": "Omniscient plans a month, billed yearly",
+  "desc": "Omniscient plans a month, billed yearly: Free $0 for teammates who only view or log data; Starter $19 per seat; Pro $49 per seat; Business $99 per seat. Monthly billing costs 20% more. Call recording with a bot is $25 per seat, and teams of 21 seats or more get 10% off. From tryomniscient.com, December 2026.",
+  "type": "plans",
+  "label": "Omniscient pricing",
+  "title": "A month, billed yearly",
+  "head": ["Plan", "Price", "Details"],
+  "hero": 2,
+  "rows": [
+   {"name": "Free", "logo": "tryomniscient.com", "price": "$0", "note": "For teammates who only view or log data"},
+   {"name": "Starter", "logo": "tryomniscient.com", "price": "$19", "unit": "/ seat", "note": "The CRM's AI in every paid seat"},
+   {"name": "Pro", "logo": "tryomniscient.com", "price": "$49", "unit": "/ seat", "note": "The best parts start here, with free viewer seats", "tag": "14-day free trial"},
+   {"name": "Business", "logo": "tryomniscient.com", "price": "$99", "unit": "/ seat", "note": "Free viewer seats included"}
+  ],
+  "foot": "Monthly billing costs 20% more. Call recording is $25 a seat, and 21 seats or more get 10% off."
+ },
+ {
+  "file": "team-cost.svg",
+  "svgTitle": "What a team of 5 pays a month, billed yearly",
+  "desc": "What a team of 5 users pays a month on yearly billing: Salesforce Starter Suite $125, Pro Suite $500 and Core $975; Omniscient Starter $95, Pro $245 and Business $495. From salesforce.com and tryomniscient.com, December 2026.",
+  "type": "bars",
+  "label": "Team of 5",
+  "title": "Monthly bill, billed yearly",
+  "rows": [
+   {"label": "Salesforce Starter Suite", "logo": "salesforce.com", "value": 125, "display": "$125", "group": 1},
+   {"label": "Salesforce Pro Suite", "logo": "salesforce.com", "value": 500, "display": "$500", "group": 1},
+   {"label": "Salesforce Core", "logo": "salesforce.com", "value": 975, "display": "$975", "group": 1},
+   {"label": "Omniscient Starter", "logo": "tryomniscient.com", "value": 95, "display": "$95", "group": 2},
+   {"label": "Omniscient Pro", "logo": "tryomniscient.com", "value": 245, "display": "$245", "group": 2},
+   {"label": "Omniscient Business", "logo": "tryomniscient.com", "value": 495, "display": "$495", "group": 2}
+  ],
+  "foot": "Salesforce Flex Credits beyond those included, add-ons and setup help are billed on top."
+ },
+ {
+  "file": "switch.svg",
+  "svgTitle": "Moving from Salesforce to Omniscient",
+  "desc": "Moving from Salesforce to Omniscient in four steps: connect Gmail or Outlook and your calendar while Salesforce keeps running; export files, tasks, events and custom objects, which stay in Salesforce; import from Salesforce, bringing over accounts, contacts, leads, opportunities with their stages and classic notes; then add your Knowledge so Otto uses it in answers and drafts.",
+  "type": "flow",
+  "label": "Switching",
+  "title": "From Salesforce to Omniscient in four steps",
+  "items": [
+   {"icon": "mail", "name": "Connect your inbox", "text": "Gmail or Outlook and your calendar, while Salesforce keeps running"},
+   {"icon": "download", "name": "Save what stays", "text": "Files, tasks, events and custom objects"},
+   {"icon": "upload", "name": "Import from Salesforce", "text": "Accounts, contacts, leads, opportunities and notes"},
+   {"icon": "file", "name": "Add your Knowledge", "text": "Pricing, playbook and product facts for Otto"}
+  ]
+ }
+]
