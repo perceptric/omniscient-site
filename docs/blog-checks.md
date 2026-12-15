@@ -388,3 +388,11 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - The AI-by-edition table lists only what the pricing page states per edition. Which editions can buy Agentforce for Sales below Max is shown as "To buy" on Core and Advanced, following the page's "Available for purchase" marks.
 - Flex Credits at $500 per 100,000 and Headless Sales (Slack, Teams, ChatGPT, Claude) are reused from the Salesforce review (Dec 10), not re-read today.
 - What the Salesforce importer brings over (accounts, contacts, unconverted leads, opportunities with stages and owners, classic notes; files, tasks, events, cases, enhanced notes and custom objects stay) is reused from salesforce-alternatives-for-startups.
+
+## Omniscient vs Close: Which CRM Is Best for You? (2027) (omniscient-vs-close, 2026-12-15)
+
+- Ratings: G2 returned 403, so the post has no rating.
+- Close prices and plan features are from close.com/pricing today: Solo $9 ($19 monthly), Essentials $35 ($49), Growth $99 ($109), Scale $139 ($149); 14-day trial, no card, 30-day money-back guarantee. AI credits 500 / 1,000 / 1,500 / 2,000 per user, pooled up to 10,000 / 15,000 / 20,000. New since November: AI Enrichment and website forms on Solo, AI Agents described as calling, qualifying and following up, and the Call Assistant listed as a paid add-on on every plan.
+- Not stated by Close, so left out: per-message SMS prices, per-country call rates beyond "around $0.02 a minute", the price of extra AI credits, and which video tools the AI Notetaker joins.
+- Close export: help.close.com/account-management/exporting-data (leads, contacts or opportunities as CSV or JSON; JSON is the only format for all activities).
+- Omniscient importing from Close: the post describes CSV import of contacts (as in omniscient-vs-folk), since the positioning skill lists direct imports from HubSpot, Salesforce, Attio and Pipedrive only.

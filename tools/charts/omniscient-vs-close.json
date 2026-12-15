@@ -1,0 +1,181 @@
+[
+ {
+  "file": "plan-adds.svg",
+  "svgTitle": "What each Close plan adds",
+  "desc": "What each Close plan adds, a month on yearly billing. Solo, $9 for 1 user: built-in calling, email and SMS, Chloe and AI Agents, AI Enrichment and website forms. Essentials, $35 per user: unlimited users and leads, Local Presence calling and team reports. Growth, $99 per user: the Power Dialer, automated follow-up, AI Playbooks and Auto Updates. Scale, $139 per user: the Predictive Dialer, live call coaching, custom objects and advanced permissions. Calling and SMS are billed by use on top. From close.com/pricing, December 2026.",
+  "type": "adds",
+  "label": "Close",
+  "title": "What each plan adds",
+  "rows": [
+   {
+    "name": "Solo",
+    "logo": "close.com",
+    "sub": "$9 for 1 user",
+    "items": [
+     "Calling, email and SMS",
+     "Chloe and AI Agents",
+     "Website forms"
+    ]
+   },
+   {
+    "name": "Essentials",
+    "logo": "close.com",
+    "sub": "$35 per user",
+    "items": [
+     "Unlimited users",
+     "Local Presence",
+     "Team reports"
+    ]
+   },
+   {
+    "name": "Growth",
+    "logo": "close.com",
+    "sub": "$99 per user",
+    "items": [
+     "Power Dialer",
+     "Automated follow-up",
+     "Auto Updates"
+    ]
+   },
+   {
+    "name": "Scale",
+    "logo": "close.com",
+    "sub": "$139 per user",
+    "items": [
+     "Predictive Dialer",
+     "Live coaching",
+     "Custom objects"
+    ]
+   }
+  ],
+  "foot": "A month, billed yearly. Calling and SMS are billed by use on top."
+ },
+ {
+  "file": "plans.svg",
+  "svgTitle": "Omniscient plans a month, billed yearly",
+  "desc": "Omniscient plans a month, billed yearly: Free $0 for teammates who only view or log data; Starter $19 per seat; Pro $49 per seat; Business $99 per seat. Monthly billing costs 20% more. Call recording with a bot is $25 per seat, and teams of 21 seats or more get 10% off. From tryomniscient.com, December 2026.",
+  "type": "plans",
+  "label": "Omniscient pricing",
+  "title": "A month, billed yearly",
+  "head": [
+   "Plan",
+   "Price",
+   "Details"
+  ],
+  "hero": 2,
+  "rows": [
+   {
+    "name": "Free",
+    "logo": "tryomniscient.com",
+    "price": "$0",
+    "note": "For teammates who only view or log data"
+   },
+   {
+    "name": "Starter",
+    "logo": "tryomniscient.com",
+    "price": "$19",
+    "unit": "/ seat",
+    "note": "The CRM's AI in every paid seat"
+   },
+   {
+    "name": "Pro",
+    "logo": "tryomniscient.com",
+    "price": "$49",
+    "unit": "/ seat",
+    "note": "The best parts start here, with free viewer seats",
+    "tag": "14-day free trial"
+   },
+   {
+    "name": "Business",
+    "logo": "tryomniscient.com",
+    "price": "$99",
+    "unit": "/ seat",
+    "note": "Free viewer seats included"
+   }
+  ],
+  "foot": "Monthly billing costs 20% more. Call recording is $25 a seat, and 21 seats or more get 10% off."
+ },
+ {
+  "file": "team-cost.svg",
+  "svgTitle": "What a team of 5 pays a month, billed yearly",
+  "desc": "What a team of 5 users pays a month on yearly billing: Close Essentials $175, Growth $495 and Scale $695, plus calling and SMS usage; Omniscient Starter $95, Pro $245 and Business $495. From close.com and tryomniscient.com, December 2026.",
+  "type": "bars",
+  "label": "Team of 5",
+  "title": "Monthly bill, billed yearly",
+  "rows": [
+   {
+    "label": "Close Essentials",
+    "logo": "close.com",
+    "value": 175,
+    "display": "$175",
+    "group": 1
+   },
+   {
+    "label": "Close Growth",
+    "logo": "close.com",
+    "value": 495,
+    "display": "$495",
+    "group": 1
+   },
+   {
+    "label": "Close Scale",
+    "logo": "close.com",
+    "value": 695,
+    "display": "$695",
+    "group": 1
+   },
+   {
+    "label": "Omniscient Starter",
+    "logo": "tryomniscient.com",
+    "value": 95,
+    "display": "$95",
+    "group": 2
+   },
+   {
+    "label": "Omniscient Pro",
+    "logo": "tryomniscient.com",
+    "value": 245,
+    "display": "$245",
+    "group": 2
+   },
+   {
+    "label": "Omniscient Business",
+    "logo": "tryomniscient.com",
+    "value": 495,
+    "display": "$495",
+    "group": 2
+   }
+  ],
+  "foot": "Close calling, SMS and extra AI credits are billed by use on top."
+ },
+ {
+  "file": "switch.svg",
+  "svgTitle": "Moving from Close to Omniscient",
+  "desc": "Moving from Close to Omniscient in four steps: connect Gmail or Outlook and your calendar while Close keeps running; export leads, contacts and opportunities from Close as CSV files; import the contacts CSV into Omniscient, where each column matches a field and people match on email; then add your Knowledge so Otto uses it in answers and drafts.",
+  "type": "flow",
+  "label": "Switching",
+  "title": "From Close to Omniscient in four steps",
+  "items": [
+   {
+    "icon": "mail",
+    "name": "Connect your inbox",
+    "text": "Gmail or Outlook and your calendar, while Close keeps running"
+   },
+   {
+    "icon": "download",
+    "name": "Export from Close",
+    "text": "Leads, contacts and opportunities as CSV files"
+   },
+   {
+    "icon": "upload",
+    "name": "Import your contacts",
+    "text": "Each column matches a field, and people match on email"
+   },
+   {
+    "icon": "file",
+    "name": "Add your Knowledge",
+    "text": "Pricing, playbook and product facts for Otto"
+   }
+  ]
+ }
+]
