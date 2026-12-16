@@ -396,3 +396,16 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - Not stated by Close, so left out: per-message SMS prices, per-country call rates beyond "around $0.02 a minute", the price of extra AI credits, and which video tools the AI Notetaker joins.
 - Close export: help.close.com/account-management/exporting-data (leads, contacts or opportunities as CSV or JSON; JSON is the only format for all activities).
 - Omniscient importing from Close: the post describes CSV import of contacts (as in omniscient-vs-folk), since the positioning skill lists direct imports from HubSpot, Salesforce, Attio and Pipedrive only.
+
+## 11 Best AI-Powered CRM Platforms in 2027 (ai-powered-crm-platforms, 2026-12-16)
+
+- Ratings: G2 returned 403, so no ratings in the post; the recap table says "Not rated" for every tool.
+- Lightfield changed its pricing since November: the page now shows Growth (up to 20 seats) and Enterprise (21 seats and up), both "Talk to sales" and billed annually. The $89 Starter and $999 Pro figures in docs/blog-prices.md are gone, so the post says "Contact sales" and leaves Lightfield out of the price chart.
+- Clarify Starter now shows $40 a month billed annually (docs/blog-prices.md had $50); the post uses $40.
+- HubSpot Starter shows "Starts at $7/mo/seat" next to "$20/mo/seat" today, likely a new-customer price; the post keeps "from $20, with lower prices for new customers". Professional "starts at $90" next to $100; the post says "from $90".
+- Zoho CRM shows Standard US$14, Professional US$23 and Enterprise US$40 per user a month, but the same figures appear under both the Monthly and Annually toggle in the page text, so the billing period isn't clear. The post gives the free edition and a "See Zoho's pricing" link, and leaves Zoho out of the price chart.
+- Salesforce: the pricing page returned 403 to the browser but was read with a plain request (Free Suite $0, Starter $25 billed monthly or annually, Pro $100, Core $195, Advanced $395, Max $550 billed annually; 30-day trial on every edition). No Salesforce screenshot: tools/shot-tools.mjs hit a bot wall (HTTP 403), so the build warns "no screenshot for Salesforce".
+- Day AI: prices are the annual figures ("Prices reflect annual billing, paid upfront"); monthly prices weren't read.
+- Freshsales: only yearly prices were shown today ($9, $39, $59); monthly prices aren't in the post.
+- Microsoft Dynamics 365 Sales: prices and agents (Sales Close Agent on Enterprise; 1,000 Copilot Credits per user a month and the Qualification, Opportunity, Research and Close agents on Premium) read on microsoft.com today.
+

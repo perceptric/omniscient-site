@@ -1,0 +1,56 @@
+[
+ {
+  "file": "how-it-works.svg",
+  "svgTitle": "How an AI-powered CRM platform works",
+  "desc": "An AI-powered CRM platform captures email, calendar and calls, keeps one memory of every company, person and deal, runs agents that find leads, prep meetings and update deals, asks you before it changes a record, and answers questions with the source behind each fact.",
+  "type": "flow",
+  "label": "How it works",
+  "title": "From a conversation to a current pipeline",
+  "items": [
+   {"icon": "inbox", "name": "Capture", "text": "Email, calendar and calls"},
+   {"icon": "database", "name": "One memory", "text": "Every company, person and deal"},
+   {"icon": "bot", "name": "Agents", "text": "Find leads, prep, update deals"},
+   {"icon": "check", "name": "You approve", "text": "Changes wait for a yes"},
+   {"icon": "chat", "name": "Answers", "text": "With the source behind each fact"}
+  ],
+  "hero": 1
+ },
+ {
+  "file": "ai-pricing.svg",
+  "svgTitle": "How AI-powered CRM platforms charge for AI",
+  "desc": "Omniscient includes AI in every paid seat, from $19 a month billed yearly. HubSpot, Attio and monday CRM give each plan an AI allowance. Day AI prices each agent, with free teammates. Clarify charges credits with unlimited seats, from $40 a month for the workspace billed yearly. Salesforce, Microsoft Dynamics 365 Sales, Zoho CRM, Freshsales and Lightfield tie more AI to higher plans, add-ons or a sales quote.",
+  "type": "cards",
+  "label": "AI pricing",
+  "title": "How the 11 platforms charge for AI",
+  "cols": 3,
+  "items": [
+   {"icon": "user", "name": "Included in the seat", "text": "Omniscient. Paid seats from $19 a month, billed yearly", "hero": true},
+   {"icon": "gauge", "name": "An allowance per plan", "text": "HubSpot, Attio, monday CRM"},
+   {"icon": "bot", "name": "Per agent", "text": "Day AI. Teammates join free"},
+   {"icon": "building", "name": "Credits, unlimited seats", "text": "Clarify. From $40 a month for the workspace, billed yearly"},
+   {"icon": "layers", "name": "Higher plans, add-ons or a quote", "text": "Salesforce, Dynamics 365, Zoho CRM, Freshsales, Lightfield"}
+  ]
+ },
+ {
+  "file": "lowest-plans.svg",
+  "svgTitle": "Lowest paid plan on each AI-powered CRM platform",
+  "desc": "Lowest paid plan on each platform, billed yearly: Freshsales $9 a user, monday CRM $12 a seat, Omniscient $19 a seat, HubSpot from $20 a seat, Day AI $24 an agent, Salesforce $25 a user, Attio $40 a month with 1 seat, Clarify $40 a month for the workspace, and Microsoft Dynamics 365 Sales $65 a user. Zoho CRM and Lightfield are left out: Zoho's paid prices and Lightfield's plans are on their own sites.",
+  "type": "plans",
+  "label": "Starting prices",
+  "title": "Lowest paid plan, billed yearly",
+  "head": ["Platform", "Price", "Per"],
+  "rows": [
+   {"name": "Freshsales", "logo": "freshsales.io", "price": "$9", "unit": "user a month"},
+   {"name": "monday CRM", "logo": "monday.com", "price": "$12", "unit": "seat a month"},
+   {"name": "Omniscient", "logo": "tryomniscient.com", "price": "$19", "unit": "seat a month, AI included"},
+   {"name": "HubSpot", "logo": "hubspot.com", "price": "From $20", "unit": "seat a month"},
+   {"name": "Day AI", "logo": "day.ai", "price": "$24", "unit": "agent a month"},
+   {"name": "Salesforce", "logo": "salesforce.com", "price": "$25", "unit": "user a month"},
+   {"name": "Attio", "logo": "attio.com", "price": "$40", "unit": "month with 1 seat"},
+   {"name": "Clarify", "logo": "clarify.ai", "price": "$40", "unit": "month for the workspace"},
+   {"name": "Dynamics 365 Sales", "logo": "dynamics.microsoft.com", "price": "$65", "unit": "user a month"}
+  ],
+  "hero": 2,
+  "foot": "Zoho CRM and Lightfield aren't shown: see their sites for paid prices. Prices from each vendor's site in December 2026."
+ }
+]
