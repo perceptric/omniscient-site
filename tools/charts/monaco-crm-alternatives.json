@@ -1,0 +1,140 @@
+[
+ {
+  "file": "how-they-charge.svg",
+  "svgTitle": "How Monaco and its alternatives charge",
+  "desc": "Six ways these tools charge, from each vendor's site in December 2026. Monaco: a $10,000 upfront commit in usage credits, then pay as you go, with no seats and no platform fee. Omniscient, HubSpot, Apollo.io, Close and folk: a price per seat. Attio: a monthly workspace fee that includes one seat, then a price for each added seat. Day AI: a price per agent, with teammates free once a Professional agent is on the workspace. Clarify: unlimited seats, with plans priced by monthly credits. Lightfield: yearly plans through sales.",
+  "type": "cards",
+  "label": "Pricing",
+  "title": "Six ways to pay",
+  "cols": 3,
+  "items": [
+   {
+    "icon": "dollar",
+    "name": "Credits upfront",
+    "text": "$10,000 commit in credits, then pay as you go",
+    "logos": [
+     "monaco.com"
+    ]
+   },
+   {
+    "icon": "user",
+    "name": "Per seat",
+    "text": "A set price for each person, also on Apollo.io, Close and folk",
+    "hero": true,
+    "logos": [
+     "tryomniscient.com",
+     "hubspot.com"
+    ]
+   },
+   {
+    "icon": "building",
+    "name": "Workspace plus seats",
+    "text": "A workspace fee with 1 seat, then each added seat",
+    "logos": [
+     "attio.com"
+    ]
+   },
+   {
+    "icon": "bot",
+    "name": "Per agent",
+    "text": "Agents from $24 a month, teammates free with a Professional agent",
+    "logos": [
+     "day.ai"
+    ]
+   },
+   {
+    "icon": "zap",
+    "name": "Unlimited seats, credits",
+    "text": "Free plan, then Starter from $40 a month",
+    "logos": [
+     "clarify.ai"
+    ]
+   },
+   {
+    "icon": "briefcase",
+    "name": "Through sales",
+    "text": "Yearly plans for up to 20 seats or more",
+    "logos": [
+     "lightfield.com"
+    ]
+   }
+  ],
+  "foot": "From each vendor's site, December 2026."
+ },
+ {
+  "file": "team-cost.svg",
+  "svgTitle": "What a team of 5 pays a month on each Monaco alternative, billed yearly",
+  "desc": "What a team of 5 pays a month to start, billed yearly, from each vendor's site in December 2026: Omniscient Starter $95 and Omniscient Pro $245; Clarify Starter $40 for unlimited seats with 5,000 credits a month; Day AI $60 for one Professional agent, with teammates free; HubSpot Starter from $100; folk Standard $120; Close Essentials $175; Attio Plus $180, which is $40 for the workspace and first seat plus $35 for each of 4 more seats; Apollo.io Basic $245. Not shown: Monaco, which starts with a $10,000 upfront commit in credits, and Lightfield, which sells yearly plans through sales.",
+  "type": "bars",
+  "label": "Team of 5",
+  "title": "A team of 5, a month, billed yearly",
+  "rows": [
+   {
+    "label": "Omniscient Starter",
+    "logo": "tryomniscient.com",
+    "value": 95,
+    "display": "$95",
+    "hero": true,
+    "group": 1
+   },
+   {
+    "label": "Omniscient Pro",
+    "logo": "tryomniscient.com",
+    "value": 245,
+    "display": "$245",
+    "hero": true,
+    "group": 1
+   },
+   {
+    "label": "Clarify Starter, unlimited seats",
+    "logo": "clarify.ai",
+    "value": 40,
+    "display": "$40",
+    "group": 2
+   },
+   {
+    "label": "Day AI, 1 Professional agent",
+    "logo": "day.ai",
+    "value": 60,
+    "display": "$60",
+    "group": 2
+   },
+   {
+    "label": "HubSpot Starter",
+    "logo": "hubspot.com",
+    "value": 100,
+    "display": "from $100",
+    "group": 2
+   },
+   {
+    "label": "folk Standard",
+    "logo": "folk.app",
+    "value": 120,
+    "display": "$120",
+    "group": 2
+   },
+   {
+    "label": "Close Essentials",
+    "logo": "close.com",
+    "value": 175,
+    "display": "$175",
+    "group": 2
+   },
+   {
+    "label": "Attio Plus",
+    "logo": "attio.com",
+    "value": 180,
+    "display": "$180",
+    "group": 2
+   },
+   {
+    "label": "Apollo.io Basic",
+    "logo": "apollo.io",
+    "value": 245,
+    "display": "$245",
+    "group": 2
+   }
+  ],
+  "foot": "Monaco starts with a $10,000 upfront commit in credits, and Lightfield sells yearly plans through sales. From each vendor's site, December 2026."
+ }
+]

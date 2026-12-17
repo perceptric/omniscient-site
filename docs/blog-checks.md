@@ -409,3 +409,15 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - Freshsales: only yearly prices were shown today ($9, $39, $59); monthly prices aren't in the post.
 - Microsoft Dynamics 365 Sales: prices and agents (Sales Close Agent on Enterprise; 1,000 Copilot Credits per user a month and the Qualification, Opportunity, Research and Close agents on Premium) read on microsoft.com today.
 
+
+## 9 Best Monaco CRM Alternatives in 2027 (monaco-crm-alternatives, 2026-12-17)
+
+- Ratings: G2 returned 403, so the post has no ratings; the recap table says "Not rated" for every tool.
+- Monaco: monaco.com and monaco.com/pricing read today ($10,000 upfront commit, 1,000,000 credits at one cent, then monthly usage; no seats, no platform fee; forward-deployed AE). The pricing FAQ answers (how long the $10,000 lasts) are collapsed on the page, so the post gives no length of time.
+- How to export data out of Monaco isn't stated on monaco.com, so the move steps say to ask the Monaco account executive.
+- HubSpot Starter shows "Starts at $7/mo/seat" next to "$20/mo/seat" today, likely a new-customer price; the post keeps "from $20, with lower prices for new customers". Professional "from $90" next to $100.
+- Apollo.io: only the yearly prices ($49 Basic, $79 Professional) were read today; monthly prices aren't in the post. New to the blog: screenshot and logo captured with tools/shot-tools.mjs.
+- folk: the page text showed yearly prices only today ($24, $48, Enterprise from $80); the $30 and $60 monthly figures in docs/blog-prices.md weren't re-read, so the post gives yearly prices.
+- Clarify Starter is "from $40" a month billed annually with 5,000 credits; larger credit tiers have higher prices that weren't read.
+- Day AI: prices are the annual figures ("Prices reflect annual billing, paid upfront"); monthly prices weren't read. The team-of-5 chart counts one Professional agent with teammates free, per the page.
+- Lightfield: Growth (up to 20 seats) and Enterprise (21+) are "Talk to sales", billed annually; extra capture seat $200 a month billed annually.
