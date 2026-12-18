@@ -85,6 +85,50 @@
     mode();
   });
 
+  /* ---------------------------------------------------------------- the teams section: tabs on click and arrow keys */
+  all("[data-axi]").forEach(function (sec) {
+    var tabs = all('[role="tab"]', sec), panes = all('[role="tabpanel"]', sec), cur = 0, live = false;
+    function play(p) {
+      var sc = p.querySelector(".fd-sc");
+      if (!sc) return;
+      sc.classList.remove("is-on"); void sc.offsetWidth; sc.classList.add("is-on");
+    }
+    function pick(i, focus) {
+      if (i === cur) { if (focus) tabs[i].focus(); return; }
+      cur = i;
+      tabs.forEach(function (t, k) {
+        var on = k === i;
+        t.setAttribute("aria-selected", on ? "true" : "false");
+        t.tabIndex = on ? 0 : -1;
+        panes[k].classList.toggle("is-on", on);
+        panes[k].classList.remove("is-in");
+        /* a playing scene sets visibility: visible, so stop it in every pane that is not picked */
+        var sc = panes[k].querySelector(".fd-sc");
+        if (sc && !on) sc.classList.remove("is-on");
+      });
+      var p = panes[i];
+      void p.offsetWidth;
+      if (!reduce.matches) p.classList.add("is-in");
+      play(p);
+      if (focus) tabs[i].focus();
+    }
+    tabs.forEach(function (t, k) {
+      t.addEventListener("click", function () { pick(k, false); });
+      t.addEventListener("keydown", function (e) {
+        var n = tabs.length, to = null;
+        if (e.key === "ArrowRight" || e.key === "ArrowDown") to = (k + 1) % n;
+        else if (e.key === "ArrowLeft" || e.key === "ArrowUp") to = (k - 1 + n) % n;
+        else if (e.key === "Home") to = 0;
+        else if (e.key === "End") to = n - 1;
+        if (to === null) return;
+        e.preventDefault();
+        pick(to, true);
+      });
+    });
+    /* the first team's scene plays once the section scrolls in */
+    seen(sec.querySelector(".axi-box"), function () { if (!live) { live = true; play(panes[cur]); } }, "0px 0px -20% 0px");
+  });
+
   /* ---------------------------------------------------------------- reveal: bento cards, meters */
   all(".axb-card").forEach(function (c) { seen(c, function (el) { el.classList.add("in"); }); });
 

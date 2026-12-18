@@ -672,3 +672,31 @@ def cards_for(slug):
         a, b, line, ui = CARDS[key]
         out.append((size, a, b, line, ui))
     return out
+
+
+# ---------------------------------------------------------------- "Powering the world's best GTM teams"
+# One tab per team page under /for/, shown on every landing page except the team pages themselves (arrow.teams_html).
+# Each tab: icon, team name, a short paragraph, three check lines, a link to the team page and a scene of its own.
+GTM = [
+    dict(icon='Briefcase', name='Founders', href='/for/founders/',
+         p='Run sales before you hire a sales team. Otto finds leads, preps every call and drafts each follow-up. '
+           'You spend your week on the deals that are close, not on typing notes into a CRM.',
+         pts=['Lead lists, just by asking', 'A brief before every call', 'Follow-ups drafted in your voice'], scene=n_focus()),
+    dict(icon='Handshake', name='Sales', href='/for/sales/',
+         p='Calls turn into notes, deal updates and follow-up drafts on their own. Reps spend the day selling, '
+           'and managers get a pipeline backed by what customers actually said.',
+         pts=['A prep brief before each meeting', 'Deal updates with the quote behind them', 'LinkedIn steps ready in the To do'],
+         scene=sc('product/calls-email-intelligence', 0)),
+    dict(icon='Radar', name='Marketing', href='/for/marketing/',
+         p='Build target lists by asking and see which sources and segments turn into pipeline. '
+           'Warm leads reach sales with the full story attached.',
+         pts=['Lookalikes of your best customers', 'Pipeline by source and segment', 'Handoffs with a brief for the owner'], scene=n_learn()),
+    dict(icon='Users', name='Customer success', href='/for/customer-success/',
+         p='Every email, call and note on the account sits in one place. Renewal dates stay in view, '
+           'and Otto flags the accounts that went quiet while there is still time to act.',
+         pts=['The whole account history', 'Renewal briefs weeks ahead', 'Early warning on quiet accounts'], scene=n_renewals()),
+    dict(icon='Building', name='Agencies', href='/for/agencies/',
+         p='Track clients, pitches and contacts together. Otto preps each pitch and recaps every client call, '
+           'so anyone on the team can step in when the account lead is out.',
+         pts=['Pitches in your own stages', 'Recaps sent the same afternoon', 'Private email stays private'], scene=n_pitches()),
+]
