@@ -1185,6 +1185,75 @@ body.cosmic .tm-grid{gap:80px;margin-top:96px}
 }
 @media (max-width:640px){body.cosmic .hero{padding-block:96px 0}body.cosmic .horizon{margin-top:64px}body.cosmic .hero .hero-form{margin-top:40px}}
 
+/* product menu: Otto banner over the four platform families (tools/pages/build.py) */
+.mm-prod{left:50%;right:auto;width:min(1040px,calc(100vw - 48px));transform:translate(-50%,-6px)}
+.mm-prod.on{transform:translate(-50%,0)}
+.mm-prod .mm-in{display:flex;flex-direction:column;gap:8px}
+.mm-otto{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;min-height:112px;padding:20px 22px;border-radius:12px;overflow:hidden;background:#0a0a0a radial-gradient(120% 140% at 85% 0%,rgba(150,165,255,.28),rgba(10,10,10,0) 60%);color:#f4f4f1;transition:transform .25s cubic-bezier(.22,1,.36,1)}
+.mm-otto:hover{transform:translateY(-1px)}
+.mm-ol{display:flex;align-items:center;gap:10px;font-weight:500;font-size:20px;letter-spacing:-.02em}
+.mm-ol svg{width:22px;height:22px}
+.mm-ol .mm-ar{width:16px;height:16px;transition:transform .25s cubic-bezier(.22,1,.36,1)}
+.mm-otto:hover .mm-ar{transform:translateX(3px)}
+.mm-os{font-size:13px;line-height:1.4;color:#a8a8a6;max-width:52ch}
+.mm-fams{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.mm-fam{display:flex;flex-direction:column;gap:2px;min-width:0;padding:6px;border-radius:12px;background:#f7f7f5}
+.mm-ft{display:flex;flex-direction:column;gap:4px;padding:12px;border-radius:10px;transition:background .15s}
+.mm-ft:hover{background:#fff}
+.mm-ft i{width:30px;height:30px;margin-bottom:8px;border-radius:50%;background:#0a0a0a;color:#fff;display:grid;place-items:center}
+.mm-ft i svg{width:14px;height:14px}
+.mm-ft b{font-weight:500;font-size:15px;color:var(--ink);letter-spacing:-.01em;text-wrap:balance}
+.mm-ft span{font-size:13px;line-height:1.4;color:var(--dim);text-wrap:pretty}
+.mm-fl{display:flex;flex-direction:column;padding:0 0 4px}
+.mm-fl a{padding:6px 12px;border-radius:8px;font-size:13.5px;color:var(--dim);transition:background .15s,color .15s}
+.mm-fl a:hover{color:var(--ink);background:#fff}
+.mm-eco{display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding:4px 8px}
+.mm-eco span{margin-right:8px;font-size:13px;color:var(--muted)}
+.mm-eco a{padding:6px 10px;border-radius:999px;font-size:13.5px;color:var(--ink);transition:background .15s}
+.mm-eco a:hover{background:#f4f4f2}
+body.cosmic .mm-fam{background:rgba(255,255,255,.035)}
+body.cosmic .mm-ft:hover,body.cosmic .mm-fl a:hover,body.cosmic .mm-eco a:hover{background:rgba(255,255,255,.06)}
+body.cosmic .mm-ft i{background:#f4f4f1;color:#0a0a0a}
+body.cosmic .mm-ft b,body.cosmic .mm-eco a,body.cosmic .mm-fl a:hover{color:#f4f4f1}
+body.cosmic .mm-ft span,body.cosmic .mm-fl a{color:#9a9a9e}
+body.cosmic .mm-otto{box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+@media (max-width:900px){.mm-fams{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* product menu: Otto banner over the four platform families (tools/pages/build.py) */
+.mm-prod{left:50%;right:auto;width:min(1040px,calc(100vw - 48px));transform:translate(-50%,-6px)}
+.mm-prod.on{transform:translate(-50%,0)}
+.mm-prod .mm-in{display:flex;flex-direction:column;gap:8px}
+.mm-otto{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;min-height:112px;padding:20px 22px;border-radius:12px;overflow:hidden;background:#0a0a0a radial-gradient(120% 140% at 85% 0%,rgba(150,165,255,.28),rgba(10,10,10,0) 60%);color:#f4f4f1;transition:transform .25s cubic-bezier(.22,1,.36,1)}
+.mm-otto:hover{transform:translateY(-1px)}
+.mm-ol{display:flex;align-items:center;gap:10px;font-weight:500;font-size:20px;letter-spacing:-.02em}
+.mm-ol svg{width:22px;height:22px}
+.mm-ol .mm-ar{width:16px;height:16px;transition:transform .25s cubic-bezier(.22,1,.36,1)}
+.mm-otto:hover .mm-ar{transform:translateX(3px)}
+.mm-os{font-size:13px;line-height:1.4;color:#a8a8a6;max-width:52ch}
+.mm-fams{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.mm-fam{display:flex;flex-direction:column;gap:2px;min-width:0;padding:6px;border-radius:12px;background:#f7f7f5}
+.mm-ft{display:flex;flex-direction:column;gap:4px;padding:12px;border-radius:10px;transition:background .15s}
+.mm-ft:hover{background:#fff}
+.mm-ft i{width:30px;height:30px;margin-bottom:8px;border-radius:50%;background:#0a0a0a;color:#fff;display:grid;place-items:center}
+.mm-ft i svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.mm-otto.mm-otto.mm-otto,.mm-otto.mm-otto.mm-otto .mm-ol{color:#f4f4f1}
+.mm-ft b{font-weight:500;font-size:15px;color:var(--ink);letter-spacing:-.01em;text-wrap:balance}
+.mm-ft span{font-size:13px;line-height:1.4;color:var(--dim);text-wrap:pretty}
+.mm-fl{display:flex;flex-direction:column;padding:0 0 4px}
+.mm-fl a{padding:6px 12px;border-radius:8px;font-size:13.5px;color:var(--dim);transition:background .15s,color .15s}
+.mm-fl a:hover{color:var(--ink);background:#fff}
+.mm-eco{display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding:4px 8px}
+.mm-eco span{margin-right:8px;font-size:13px;color:var(--muted)}
+.mm-eco a{padding:6px 10px;border-radius:999px;font-size:13.5px;color:var(--ink);transition:background .15s}
+.mm-eco a:hover{background:#f4f4f2}
+body.cosmic .mm-fam{background:rgba(255,255,255,.035)}
+body.cosmic .mm-ft:hover,body.cosmic .mm-fl a:hover,body.cosmic .mm-eco a:hover{background:rgba(255,255,255,.06)}
+body.cosmic .mm-ft i{background:#f4f4f1;color:#0a0a0a}
+body.cosmic .mm-ft b,body.cosmic .mm-eco a,body.cosmic .mm-fl a:hover{color:#f4f4f1}
+body.cosmic .mm-ft span,body.cosmic .mm-fl a{color:#9a9a9e}
+body.cosmic .mm-otto{box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+@media (max-width:900px){.mm-fams{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
 /* footer: six columns */
 .fgrid{grid-template-columns:1.2fr repeat(5,minmax(0,1fr))!important}
 @media (max-width:900px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}

@@ -14,6 +14,10 @@ SITE = 'https://tryomniscient.com'
 # ---------- the page map: menu, footer and related cards all come from here ----------
 PAGES = [
   # slug, name, menu line, icon, group
+  ('product/prospecting', 'Prospecting', 'Lead lists and buying signals, just by asking', 'Radar', 'Platform'),
+  ('product/outreach', 'Outreach', 'Cold email in your team\'s own words', 'Workflow', 'Platform'),
+  ('product/agentic-crm', 'Agentic CRM', 'A CRM that keeps itself current', 'Sparkles', 'Platform'),
+  ('product/calls-email-intelligence', 'Calls & Email Intelligence', 'Every conversation, turned into deal updates', 'Video', 'Platform'),
   ('product/omniscience', 'Omniscience', 'The context layer for every deal', 'Orbit', 'Context'),
   ('product/data-model', 'Data model', 'Shape records your way', 'TableIcon', 'Context'),
   ('product/clean-data', 'Clean data', 'Duplicates merged, blanks filled', 'Check', 'Context'),
@@ -34,36 +38,56 @@ PAGES = [
   ('for/marketing', 'Marketing', 'Know which leads turn into revenue', 'Radar', 'Teams'),
   ('for/customer-success', 'Customer success', 'Every account, every renewal, in view', 'Users', 'Teams'),
   ('for/agencies', 'Agencies', 'Every client and every pitch in one place', 'Building', 'Teams'),
+  ('solutions/outbound', 'Outbound', 'From lead list to booked meeting', 'Radar', 'Use cases'),
+  ('solutions/inbound', 'Inbound', 'Every inbound lead, answered fast', 'Download', 'Use cases'),
+  ('solutions/expansion', 'Expansion', 'Grow the accounts you already have', 'Orbit', 'Use cases'),
   ('security', 'Security', 'How we keep your data safe', 'Ban', 'Trust'),
 ]
+# the features shown under each platform family in the Product menu
+FAMILY = {
+  'product/prospecting': ['product/find-leads', 'product/chrome-extension'],
+  'product/outreach': ['product/workflows'],
+  'product/agentic-crm': ['product/omniscience', 'product/ask-otto', 'product/skills', 'product/knowledge', 'product/data-model', 'product/clean-data'],
+  'product/calls-email-intelligence': ['product/meetings', 'product/email-sync', 'product/whatsapp'],
+}
 BY = {p[0]: p for p in PAGES}
 url = lambda slug: f'/{slug}/'
 
 def nav_html():
-    def col(title, group):
+    chev = '<svg class="mm-c" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+    arrow = '<svg class="mm-ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+    fams = ''
+    for fam, feats in FAMILY.items():
+        _, n, d, i, g = BY[fam]
+        links = ''.join(f'<a href="{url(f)}">{BY[f][1]}</a>' for f in feats)
+        fams += f'<div class="mm-fam"><a class="mm-ft" href="{url(fam)}"><i>{ic(i)}</i><b>{n}</b><span>{d}</span></a><div class="mm-fl">{links}</div></div>'
+    eco = ''.join(f'<a href="{url(x)}">{BY[x][1]}</a>' for x in ['integrations', 'product/mcp', 'developers'])
+    product = ('<div class="mm mm-prod" id="mm-product" role="menu"><div class="mm-in">'
+      + f'<a class="mm-otto" href="/product/ask-otto/"><span class="mm-ol"><svg><use href="#mark"/></svg>Meet Otto{arrow}</span><span class="mm-os">The agent that finds leads, preps meetings and keeps every record current</span></a>'
+      + f'<div class="mm-fams">{fams}</div>'
+      + f'<div class="mm-eco"><span>Ecosystem</span>{eco}</div></div></div>')
+    def scol(title, group):
         items = ''.join(f'<a class="mm-i" href="{url(s)}"><b>{n}</b><span>{d}</span></a>' for s, n, d, i, g in PAGES if g == group)
         return f'<div class="mm-col"><p class="mm-h">{title}</p>{items}</div>'
-    teams = ''.join(f'<a href="{url(s)}">{n}</a>' for s, n, d, i, g in PAGES if g == 'Teams')
-    product = ('<div class="mm" id="mm-product" role="menu"><div class="mm-in">' + col('Context', 'Context') + col('Otto', 'Otto') + col('Ecosystem', 'Ecosystem')
-      + f'<div class="mm-side"><p class="mm-h">Omniscient for</p>{teams}<p class="mm-h">Get started</p><a href="{SIGNUP}">Start free</a><a href="{DEMO}">Book a demo</a><a href="/#pricing">Pricing</a></div></div></div>')
+    sol = '<div class="mm mm-sm" id="mm-sol" role="menu"><div class="mm-in">' + scol('Personas', 'Teams') + scol('Use cases', 'Use cases') + '</div></div>'
     def rcol(title, items):
         return f'<div class="mm-col"><p class="mm-h">{title}</p>' + ''.join(f'<a class="mm-i" href="{h}"><b>{t}</b><span>{d}</span></a>' for t, d, h in items) + '</div>'
     res = ('<div class="mm mm-sm" id="mm-res" role="menu"><div class="mm-in">'
       + rcol('Learn', [('Blog', 'Guides for modern GTM teams', '/blog/'), ('Compare', 'Omniscient vs Attio, HubSpot and more', '/blog/omniscient-vs-attio/'), ('FAQ', 'Quick answers', '/#faq')])
       + rcol('Company', [('Security', 'How we keep your data safe', '/security/'), ('Pricing', 'Per seat, with Otto included', '/pricing/'), ('Contact', 'hello@tryomniscient.com', 'mailto:hello@tryomniscient.com')])
       + '</div></div>')
-    chev = '<svg class="mm-c" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>'
     return f'''<header class="nav">
   <div class="wrap">
     <a class="brand" href="/" aria-label="Omniscient home"><svg><use href="#mark"/></svg>omniscient</a>
     <nav class="links" aria-label="Main">
       <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-product">Product{chev}</button>
-      <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-res">Resources{chev}</button>
-      <a href="/integrations/">Integrations</a>
+      <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-sol">Solutions{chev}</button>
       <a href="/#teams">Customers</a>
-      <a href="/#pricing">Pricing</a>
+      <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-res">Resources{chev}</button>
+      <a href="/pricing/">Pricing</a>
     </nav>
     {product}
+    {sol}
     {res}
     <div class="nav-cta">
       <a class="btn btn-text" href="{SIGNIN}">Log in</a>
@@ -79,10 +103,10 @@ def footer_html():
   <div class="wrap">
     <div class="fgrid">
       <div><a class="brand" href="/"><svg><use href="#mark"/></svg>omniscient</a></div>
-      {col('Context', g('Context'))}
-      {col('Otto', g('Otto'))}
+      {col('Platform', g('Platform'))}
+      {col('Features', g('Context') + g('Otto'))}
       {col('Ecosystem', g('Ecosystem'))}
-      {col('Teams', g('Teams'))}
+      {col('Solutions', g('Teams') + g('Use cases'))}
       {col('Company', [('Pricing', '/pricing/'), ('Blog', '/blog/'), ('Security', '/security/'), ('Contact', 'mailto:hello@tryomniscient.com')])}
     </div>
     <div class="fbot"><span class="fleg">© 2026 Omniscient<a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="#cookies">Cookie settings</a><a href="https://unsplash.com/" rel="noopener">Photos: Unsplash</a></span><span>The all-seeing CRM</span></div>
@@ -388,7 +412,7 @@ def panels_html(band):
 def page(s, P):
     P = merge(P)
     slug = P['slug']; _, name, line, icon, group = BY[slug]
-    crumbs = {'Context': ('Product', '/#product'), 'Otto': ('Product', '/#product'), 'Ecosystem': ('Product', '/#product'), 'Teams': ('Teams', '/#teams'), 'Trust': ('Security', '/security/')}[group]
+    crumbs = {'Context': ('Product', '/#product'), 'Otto': ('Product', '/#product'), 'Ecosystem': ('Product', '/#product'), 'Platform': ('Product', '/#product'), 'Use cases': ('Solutions', '/#teams'), 'Teams': ('Teams', '/#teams'), 'Trust': ('Security', '/security/')}[group]
     # the numbered parts, as in the home page's story
     rows = ''
     for k, r in enumerate(P['rows']):
@@ -411,7 +435,7 @@ def page(s, P):
 <section class="phero">
   <canvas id="hsky" aria-hidden="true"></canvas>
   <div class="wrap">
-    <a class="hpill" href="{crumbs[1]}"><span class="hp-new">{ {"Teams": "For teams", "Trust": "Trust"}.get(group, group) }</span><span class="hp-ic">{ic(icon)}</span>{name}</a>
+    <a class="hpill" href="{crumbs[1]}"><span class="hp-new">{ {"Teams": "For teams", "Trust": "Trust", "Platform": "Platform", "Use cases": "Use case"}.get(group, group) }</span><span class="hp-ic">{ic(icon)}</span>{name}</a>
     <h1>{P["h1"]}</h1>
     <p class="plede">{P["lede"]}</p>
     <form class="hero-form" action="{SIGNUP}" novalidate>
@@ -433,7 +457,7 @@ def page(s, P):
 {finale_html(s, P.get("fin"), P.get("fin_p"))}</main>
 '''
     out = shell_html(s, P['title'], P['desc'], url(slug), body)
-    if slug.startswith(('product/', 'for/')) or slug in ('integrations', 'developers'):
+    if slug.startswith(('product/', 'for/', 'solutions/')) or slug in ('integrations', 'developers'):
         # product, team, apps and developer screens play step by step in view (assets/product-motion.*)
         out = out.replace('<link rel="stylesheet" href="/assets/omni.css">', '<link rel="stylesheet" href="/assets/omni.css">\n<link rel="stylesheet" href="/assets/product-motion.css">', 1)
         out = out.replace('<script src="/assets/omni.js" defer></script>', '<script src="/assets/omni.js" defer></script>\n<script src="/assets/product-motion.js" defer></script>', 1)
@@ -441,14 +465,15 @@ def page(s, P):
     open(os.path.join(d, 'index.html'), 'w').write(out)
     return slug
 
+NAV_CSS = '\n/* product menu: Otto banner over the four platform families (tools/pages/build.py) */\n.mm-prod{left:50%;right:auto;width:min(1040px,calc(100vw - 48px));transform:translate(-50%,-6px)}\n.mm-prod.on{transform:translate(-50%,0)}\n.mm-prod .mm-in{display:flex;flex-direction:column;gap:8px}\n.mm-otto{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;min-height:112px;padding:20px 22px;border-radius:12px;overflow:hidden;background:#0a0a0a radial-gradient(120% 140% at 85% 0%,rgba(150,165,255,.28),rgba(10,10,10,0) 60%);color:#f4f4f1;transition:transform .25s cubic-bezier(.22,1,.36,1)}\n.mm-otto:hover{transform:translateY(-1px)}\n.mm-ol{display:flex;align-items:center;gap:10px;font-weight:500;font-size:20px;letter-spacing:-.02em}\n.mm-ol svg{width:22px;height:22px}\n.mm-ol .mm-ar{width:16px;height:16px;transition:transform .25s cubic-bezier(.22,1,.36,1)}\n.mm-otto:hover .mm-ar{transform:translateX(3px)}\n.mm-os{font-size:13px;line-height:1.4;color:#a8a8a6;max-width:52ch}\n.mm-fams{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}\n.mm-fam{display:flex;flex-direction:column;gap:2px;min-width:0;padding:6px;border-radius:12px;background:#f7f7f5}\n.mm-ft{display:flex;flex-direction:column;gap:4px;padding:12px;border-radius:10px;transition:background .15s}\n.mm-ft:hover{background:#fff}\n.mm-ft i{width:30px;height:30px;margin-bottom:8px;border-radius:50%;background:#0a0a0a;color:#fff;display:grid;place-items:center}\n.mm-ft i svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}\n.mm-otto.mm-otto.mm-otto,.mm-otto.mm-otto.mm-otto .mm-ol{color:#f4f4f1}\n.mm-ft b{font-weight:500;font-size:15px;color:var(--ink);letter-spacing:-.01em;text-wrap:balance}\n.mm-ft span{font-size:13px;line-height:1.4;color:var(--dim);text-wrap:pretty}\n.mm-fl{display:flex;flex-direction:column;padding:0 0 4px}\n.mm-fl a{padding:6px 12px;border-radius:8px;font-size:13.5px;color:var(--dim);transition:background .15s,color .15s}\n.mm-fl a:hover{color:var(--ink);background:#fff}\n.mm-eco{display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding:4px 8px}\n.mm-eco span{margin-right:8px;font-size:13px;color:var(--muted)}\n.mm-eco a{padding:6px 10px;border-radius:999px;font-size:13.5px;color:var(--ink);transition:background .15s}\n.mm-eco a:hover{background:#f4f4f2}\nbody.cosmic .mm-fam{background:rgba(255,255,255,.035)}\nbody.cosmic .mm-ft:hover,body.cosmic .mm-fl a:hover,body.cosmic .mm-eco a:hover{background:rgba(255,255,255,.06)}\nbody.cosmic .mm-ft i{background:#f4f4f1;color:#0a0a0a}\nbody.cosmic .mm-ft b,body.cosmic .mm-eco a,body.cosmic .mm-fl a:hover{color:#f4f4f1}\nbody.cosmic .mm-ft span,body.cosmic .mm-fl a{color:#9a9a9e}\nbody.cosmic .mm-otto{box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}\n@media (max-width:900px){.mm-fams{grid-template-columns:repeat(2,minmax(0,1fr))}}\n'
 FOOT_CSS = '\n/* footer: six columns */\n.fgrid{grid-template-columns:1.2fr repeat(5,minmax(0,1fr))!important}\n@media (max-width:900px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}\n'
 
 def patch_home(s):
     if '/assets/consent.js' not in s and '</body>' in s:
         k = s.rindex('</body>'); s = s[:k] + '<script src="/assets/consent.js" defer></script>\n' + s[k:]
-    s = s.replace(FOOT_CSS, '')
+    s = s.replace(FOOT_CSS, '').replace(NAV_CSS, '')
     i = s.index('<style>\n'); j = s.index('</style>', i)
-    s = s[:j] + FOOT_CSS + s[j:]
+    s = s[:j] + NAV_CSS + FOOT_CSS + s[j:]
     s = re.sub(r'<header class="nav">.*?</header>', lambda m: nav_html(), s, count=1, flags=re.S)
     s = re.sub(r'<footer id="contact">.*?</footer>', lambda m: footer_html(), s, count=1, flags=re.S)
     s = s.replace('<form class="hero-form" action="#start" novalidate>', f'<form class="hero-form" action="{SIGNUP}" novalidate>')
@@ -505,6 +530,7 @@ def build_chrome(s):
     js = s[s.index('<script>\n(() => {'):]
     open(os.path.join(ROOT, 'assets', 'chrome.js'), 'w').write('/* Home page menus for the older pages. Written by tools/pages/build.py. */\n' + cut(js, '/* nav: mega menus', '/* hero email field'))
     mark = re.search(r'<symbol id="mark".*?</symbol>', s, flags=re.S).group(0)
+    mark += ''.join(re.search(rf'<symbol id="i-{n}".*?</symbol>', s, flags=re.S).group(0) for n in sorted({BY[f][3] for f in FAMILY}))
     defs = f'<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>{mark}</defs></svg>'
     open(os.path.join(ROOT, 'partials', 'header.html'), 'w').write(f'<div class="oc">\n{defs}\n{nav_html()}\n</div>\n')
     open(os.path.join(ROOT, 'partials', 'footer.html'), 'w').write(f'<div class="oc">\n{footer_html()}\n</div>\n')
@@ -599,7 +625,7 @@ if __name__ == '__main__':
     build_assets(s)
     build_chrome(s)
     pricing_page(s)
-    batches = sys.argv[1:] or ['context', 'otto', 'ecosystem', 'teams', 'company']
+    batches = sys.argv[1:] or ['context', 'otto', 'ecosystem', 'teams', 'company', 'platform']
     for b in batches:
         mod = importlib.import_module('content_' + b)
         for P in mod.PAGES: print('built', page(s, P))

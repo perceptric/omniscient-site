@@ -1214,6 +1214,75 @@ body.cosmic .tm-grid{gap:80px;margin-top:96px}
 }
 @media (max-width:640px){body.cosmic .hero{padding-block:96px 0}body.cosmic .horizon{margin-top:64px}body.cosmic .hero .hero-form{margin-top:40px}}
 
+/* product menu: Otto banner over the four platform families (tools/pages/build.py) */
+.mm-prod{left:50%;right:auto;width:min(1040px,calc(100vw - 48px));transform:translate(-50%,-6px)}
+.mm-prod.on{transform:translate(-50%,0)}
+.mm-prod .mm-in{display:flex;flex-direction:column;gap:8px}
+.mm-otto{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;min-height:112px;padding:20px 22px;border-radius:12px;overflow:hidden;background:#0a0a0a radial-gradient(120% 140% at 85% 0%,rgba(150,165,255,.28),rgba(10,10,10,0) 60%);color:#f4f4f1;transition:transform .25s cubic-bezier(.22,1,.36,1)}
+.mm-otto:hover{transform:translateY(-1px)}
+.mm-ol{display:flex;align-items:center;gap:10px;font-weight:500;font-size:20px;letter-spacing:-.02em}
+.mm-ol svg{width:22px;height:22px}
+.mm-ol .mm-ar{width:16px;height:16px;transition:transform .25s cubic-bezier(.22,1,.36,1)}
+.mm-otto:hover .mm-ar{transform:translateX(3px)}
+.mm-os{font-size:13px;line-height:1.4;color:#a8a8a6;max-width:52ch}
+.mm-fams{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.mm-fam{display:flex;flex-direction:column;gap:2px;min-width:0;padding:6px;border-radius:12px;background:#f7f7f5}
+.mm-ft{display:flex;flex-direction:column;gap:4px;padding:12px;border-radius:10px;transition:background .15s}
+.mm-ft:hover{background:#fff}
+.mm-ft i{width:30px;height:30px;margin-bottom:8px;border-radius:50%;background:#0a0a0a;color:#fff;display:grid;place-items:center}
+.mm-ft i svg{width:14px;height:14px}
+.mm-ft b{font-weight:500;font-size:15px;color:var(--ink);letter-spacing:-.01em;text-wrap:balance}
+.mm-ft span{font-size:13px;line-height:1.4;color:var(--dim);text-wrap:pretty}
+.mm-fl{display:flex;flex-direction:column;padding:0 0 4px}
+.mm-fl a{padding:6px 12px;border-radius:8px;font-size:13.5px;color:var(--dim);transition:background .15s,color .15s}
+.mm-fl a:hover{color:var(--ink);background:#fff}
+.mm-eco{display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding:4px 8px}
+.mm-eco span{margin-right:8px;font-size:13px;color:var(--muted)}
+.mm-eco a{padding:6px 10px;border-radius:999px;font-size:13.5px;color:var(--ink);transition:background .15s}
+.mm-eco a:hover{background:#f4f4f2}
+body.cosmic .mm-fam{background:rgba(255,255,255,.035)}
+body.cosmic .mm-ft:hover,body.cosmic .mm-fl a:hover,body.cosmic .mm-eco a:hover{background:rgba(255,255,255,.06)}
+body.cosmic .mm-ft i{background:#f4f4f1;color:#0a0a0a}
+body.cosmic .mm-ft b,body.cosmic .mm-eco a,body.cosmic .mm-fl a:hover{color:#f4f4f1}
+body.cosmic .mm-ft span,body.cosmic .mm-fl a{color:#9a9a9e}
+body.cosmic .mm-otto{box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+@media (max-width:900px){.mm-fams{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* product menu: Otto banner over the four platform families (tools/pages/build.py) */
+.mm-prod{left:50%;right:auto;width:min(1040px,calc(100vw - 48px));transform:translate(-50%,-6px)}
+.mm-prod.on{transform:translate(-50%,0)}
+.mm-prod .mm-in{display:flex;flex-direction:column;gap:8px}
+.mm-otto{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;min-height:112px;padding:20px 22px;border-radius:12px;overflow:hidden;background:#0a0a0a radial-gradient(120% 140% at 85% 0%,rgba(150,165,255,.28),rgba(10,10,10,0) 60%);color:#f4f4f1;transition:transform .25s cubic-bezier(.22,1,.36,1)}
+.mm-otto:hover{transform:translateY(-1px)}
+.mm-ol{display:flex;align-items:center;gap:10px;font-weight:500;font-size:20px;letter-spacing:-.02em}
+.mm-ol svg{width:22px;height:22px}
+.mm-ol .mm-ar{width:16px;height:16px;transition:transform .25s cubic-bezier(.22,1,.36,1)}
+.mm-otto:hover .mm-ar{transform:translateX(3px)}
+.mm-os{font-size:13px;line-height:1.4;color:#a8a8a6;max-width:52ch}
+.mm-fams{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.mm-fam{display:flex;flex-direction:column;gap:2px;min-width:0;padding:6px;border-radius:12px;background:#f7f7f5}
+.mm-ft{display:flex;flex-direction:column;gap:4px;padding:12px;border-radius:10px;transition:background .15s}
+.mm-ft:hover{background:#fff}
+.mm-ft i{width:30px;height:30px;margin-bottom:8px;border-radius:50%;background:#0a0a0a;color:#fff;display:grid;place-items:center}
+.mm-ft i svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.mm-otto.mm-otto.mm-otto,.mm-otto.mm-otto.mm-otto .mm-ol{color:#f4f4f1}
+.mm-ft b{font-weight:500;font-size:15px;color:var(--ink);letter-spacing:-.01em;text-wrap:balance}
+.mm-ft span{font-size:13px;line-height:1.4;color:var(--dim);text-wrap:pretty}
+.mm-fl{display:flex;flex-direction:column;padding:0 0 4px}
+.mm-fl a{padding:6px 12px;border-radius:8px;font-size:13.5px;color:var(--dim);transition:background .15s,color .15s}
+.mm-fl a:hover{color:var(--ink);background:#fff}
+.mm-eco{display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding:4px 8px}
+.mm-eco span{margin-right:8px;font-size:13px;color:var(--muted)}
+.mm-eco a{padding:6px 10px;border-radius:999px;font-size:13.5px;color:var(--ink);transition:background .15s}
+.mm-eco a:hover{background:#f4f4f2}
+body.cosmic .mm-fam{background:rgba(255,255,255,.035)}
+body.cosmic .mm-ft:hover,body.cosmic .mm-fl a:hover,body.cosmic .mm-eco a:hover{background:rgba(255,255,255,.06)}
+body.cosmic .mm-ft i{background:#f4f4f1;color:#0a0a0a}
+body.cosmic .mm-ft b,body.cosmic .mm-eco a,body.cosmic .mm-fl a:hover{color:#f4f4f1}
+body.cosmic .mm-ft span,body.cosmic .mm-fl a{color:#9a9a9e}
+body.cosmic .mm-otto{box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+@media (max-width:900px){.mm-fams{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
 /* footer: six columns */
 .fgrid{grid-template-columns:1.2fr repeat(5,minmax(0,1fr))!important}
 @media (max-width:900px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
@@ -1293,12 +1362,13 @@ body.cosmic .tm-grid{gap:80px;margin-top:96px}
     <a class="brand" href="/" aria-label="Omniscient home"><svg><use href="#mark"/></svg>omniscient</a>
     <nav class="links" aria-label="Main">
       <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-product">Product<svg class="mm-c" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-res">Resources<svg class="mm-c" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      <a href="/integrations/">Integrations</a>
+      <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-sol">Solutions<svg class="mm-c" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       <a href="/#teams">Customers</a>
-      <a href="/#pricing">Pricing</a>
+      <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-res">Resources<svg class="mm-c" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <a href="/pricing/">Pricing</a>
     </nav>
-    <div class="mm" id="mm-product" role="menu"><div class="mm-in"><div class="mm-col"><p class="mm-h">Context</p><a class="mm-i" href="/product/omniscience/"><b>Omniscience</b><span>The context layer for every deal</span></a><a class="mm-i" href="/product/data-model/"><b>Data model</b><span>Shape records your way</span></a><a class="mm-i" href="/product/clean-data/"><b>Clean data</b><span>Duplicates merged, blanks filled</span></a><a class="mm-i" href="/product/meetings/"><b>Meetings</b><span>Notes and next steps from every call</span></a><a class="mm-i" href="/product/email-sync/"><b>Email sync</b><span>Every thread on the right record</span></a></div><div class="mm-col"><p class="mm-h">Otto</p><a class="mm-i" href="/product/ask-otto/"><b>Ask Otto</b><span>Ask your CRM anything</span></a><a class="mm-i" href="/product/find-leads/"><b>Find leads</b><span>Lead lists, just by asking</span></a><a class="mm-i" href="/product/skills/"><b>Skills</b><span>Teach Otto how your team works</span></a><a class="mm-i" href="/product/knowledge/"><b>Knowledge</b><span>Your pricing, playbook and tone</span></a><a class="mm-i" href="/product/workflows/"><b>Workflows</b><span>Run any sales motion on its own</span></a></div><div class="mm-col"><p class="mm-h">Ecosystem</p><a class="mm-i" href="/integrations/"><b>Apps</b><span>One-click connections</span></a><a class="mm-i" href="/product/whatsapp/"><b>WhatsApp</b><span>Every chat on the right record</span></a><a class="mm-i" href="/product/chrome-extension/"><b>Chrome extension</b><span>Save a profile in one click</span></a><a class="mm-i" href="/product/mcp/"><b>MCP</b><span>Use Omniscient in Claude and ChatGPT</span></a><a class="mm-i" href="/developers/"><b>Developers</b><span>API keys and webhooks</span></a></div><div class="mm-side"><p class="mm-h">Omniscient for</p><a href="/for/founders/">Founders</a><a href="/for/sales/">Sales</a><a href="/for/marketing/">Marketing</a><a href="/for/customer-success/">Customer success</a><a href="/for/agencies/">Agencies</a><p class="mm-h">Get started</p><a href="https://app.tryomniscient.com/signup">Start free</a><a href="mailto:hello@tryomniscient.com?subject=Omniscient%20demo">Book a demo</a><a href="/#pricing">Pricing</a></div></div></div>
+    <div class="mm mm-prod" id="mm-product" role="menu"><div class="mm-in"><a class="mm-otto" href="/product/ask-otto/"><span class="mm-ol"><svg><use href="#mark"/></svg>Meet Otto<svg class="mm-ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="mm-os">The agent that finds leads, preps meetings and keeps every record current</span></a><div class="mm-fams"><div class="mm-fam"><a class="mm-ft" href="/product/prospecting/"><i><svg class="i"><use href="#i-Radar"/></svg></i><b>Prospecting</b><span>Lead lists and buying signals, just by asking</span></a><div class="mm-fl"><a href="/product/find-leads/">Find leads</a><a href="/product/chrome-extension/">Chrome extension</a></div></div><div class="mm-fam"><a class="mm-ft" href="/product/outreach/"><i><svg class="i"><use href="#i-Workflow"/></svg></i><b>Outreach</b><span>Cold email in your team's own words</span></a><div class="mm-fl"><a href="/product/workflows/">Workflows</a></div></div><div class="mm-fam"><a class="mm-ft" href="/product/agentic-crm/"><i><svg class="i"><use href="#i-Sparkles"/></svg></i><b>Agentic CRM</b><span>A CRM that keeps itself current</span></a><div class="mm-fl"><a href="/product/omniscience/">Omniscience</a><a href="/product/ask-otto/">Ask Otto</a><a href="/product/skills/">Skills</a><a href="/product/knowledge/">Knowledge</a><a href="/product/data-model/">Data model</a><a href="/product/clean-data/">Clean data</a></div></div><div class="mm-fam"><a class="mm-ft" href="/product/calls-email-intelligence/"><i><svg class="i"><use href="#i-Video"/></svg></i><b>Calls & Email Intelligence</b><span>Every conversation, turned into deal updates</span></a><div class="mm-fl"><a href="/product/meetings/">Meetings</a><a href="/product/email-sync/">Email sync</a><a href="/product/whatsapp/">WhatsApp</a></div></div></div><div class="mm-eco"><span>Ecosystem</span><a href="/integrations/">Apps</a><a href="/product/mcp/">MCP</a><a href="/developers/">Developers</a></div></div></div>
+    <div class="mm mm-sm" id="mm-sol" role="menu"><div class="mm-in"><div class="mm-col"><p class="mm-h">Personas</p><a class="mm-i" href="/for/founders/"><b>Founders</b><span>Run sales without a sales team</span></a><a class="mm-i" href="/for/sales/"><b>Sales</b><span>More selling, less typing</span></a><a class="mm-i" href="/for/marketing/"><b>Marketing</b><span>Know which leads turn into revenue</span></a><a class="mm-i" href="/for/customer-success/"><b>Customer success</b><span>Every account, every renewal, in view</span></a><a class="mm-i" href="/for/agencies/"><b>Agencies</b><span>Every client and every pitch in one place</span></a></div><div class="mm-col"><p class="mm-h">Use cases</p><a class="mm-i" href="/solutions/outbound/"><b>Outbound</b><span>From lead list to booked meeting</span></a><a class="mm-i" href="/solutions/inbound/"><b>Inbound</b><span>Every inbound lead, answered fast</span></a><a class="mm-i" href="/solutions/expansion/"><b>Expansion</b><span>Grow the accounts you already have</span></a></div></div></div>
     <div class="mm mm-sm" id="mm-res" role="menu"><div class="mm-in"><div class="mm-col"><p class="mm-h">Learn</p><a class="mm-i" href="/blog/"><b>Blog</b><span>Guides for modern GTM teams</span></a><a class="mm-i" href="/blog/omniscient-vs-attio/"><b>Compare</b><span>Omniscient vs Attio, HubSpot and more</span></a><a class="mm-i" href="/#faq"><b>FAQ</b><span>Quick answers</span></a></div><div class="mm-col"><p class="mm-h">Company</p><a class="mm-i" href="/security/"><b>Security</b><span>How we keep your data safe</span></a><a class="mm-i" href="/pricing/"><b>Pricing</b><span>Per seat, with Otto included</span></a><a class="mm-i" href="mailto:hello@tryomniscient.com"><b>Contact</b><span>hello@tryomniscient.com</span></a></div></div></div>
     <div class="nav-cta">
       <a class="btn btn-text" href="https://app.tryomniscient.com/signin">Log in</a>
@@ -1708,10 +1778,10 @@ body.cosmic .tm-grid{gap:80px;margin-top:96px}
   <div class="wrap">
     <div class="fgrid">
       <div><a class="brand" href="/"><svg><use href="#mark"/></svg>omniscient</a></div>
-      <div><h5>Context</h5><a href="/product/omniscience/">Omniscience</a><a href="/product/data-model/">Data model</a><a href="/product/clean-data/">Clean data</a><a href="/product/meetings/">Meetings</a><a href="/product/email-sync/">Email sync</a></div>
-      <div><h5>Otto</h5><a href="/product/ask-otto/">Ask Otto</a><a href="/product/find-leads/">Find leads</a><a href="/product/skills/">Skills</a><a href="/product/knowledge/">Knowledge</a><a href="/product/workflows/">Workflows</a></div>
+      <div><h5>Platform</h5><a href="/product/prospecting/">Prospecting</a><a href="/product/outreach/">Outreach</a><a href="/product/agentic-crm/">Agentic CRM</a><a href="/product/calls-email-intelligence/">Calls & Email Intelligence</a></div>
+      <div><h5>Features</h5><a href="/product/omniscience/">Omniscience</a><a href="/product/data-model/">Data model</a><a href="/product/clean-data/">Clean data</a><a href="/product/meetings/">Meetings</a><a href="/product/email-sync/">Email sync</a><a href="/product/ask-otto/">Ask Otto</a><a href="/product/find-leads/">Find leads</a><a href="/product/skills/">Skills</a><a href="/product/knowledge/">Knowledge</a><a href="/product/workflows/">Workflows</a></div>
       <div><h5>Ecosystem</h5><a href="/integrations/">Apps</a><a href="/product/whatsapp/">WhatsApp</a><a href="/product/chrome-extension/">Chrome extension</a><a href="/product/mcp/">MCP</a><a href="/developers/">Developers</a></div>
-      <div><h5>Teams</h5><a href="/for/founders/">Founders</a><a href="/for/sales/">Sales</a><a href="/for/marketing/">Marketing</a><a href="/for/customer-success/">Customer success</a><a href="/for/agencies/">Agencies</a></div>
+      <div><h5>Solutions</h5><a href="/for/founders/">Founders</a><a href="/for/sales/">Sales</a><a href="/for/marketing/">Marketing</a><a href="/for/customer-success/">Customer success</a><a href="/for/agencies/">Agencies</a><a href="/solutions/outbound/">Outbound</a><a href="/solutions/inbound/">Inbound</a><a href="/solutions/expansion/">Expansion</a></div>
       <div><h5>Company</h5><a href="/pricing/">Pricing</a><a href="/blog/">Blog</a><a href="/security/">Security</a><a href="mailto:hello@tryomniscient.com">Contact</a></div>
     </div>
     <div class="fbot"><span class="fleg">© 2026 Omniscient<a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="#cookies">Cookie settings</a><a href="https://unsplash.com/" rel="noopener">Photos: Unsplash</a></span><span>The all-seeing CRM</span></div>
