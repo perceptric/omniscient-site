@@ -242,7 +242,7 @@
   size();
   let rz;
   addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => { size(); draw(performance.now()); }, 120); });
-  if ("IntersectionObserver" in window) new IntersectionObserver((es) => es.forEach((e) => (vis = e.isIntersecting))).observe(wrap);
+  if ("IntersectionObserver" in window) new IntersectionObserver((es) => es.forEach((e) => (vis = e.isIntersecting))).observe(box); // the box, since the panel clips the canvas that starts above it
 
   const go = () => {
     const base = "/assets/img/globe/";

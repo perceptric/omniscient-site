@@ -190,13 +190,6 @@ body.cosmic .vis-in.row{gap:76px}
 .fchip img{width:13px;height:13px}
 @keyframes fl{to{transform:translate(var(--fx,8px),var(--fy,-10px))}}
 
-/* a wide glow behind each stage that takes the active scene's color */
-@media (min-width:901px){
-  html.js .screens::before{content:"";position:absolute;left:-14%;right:-10%;top:-12%;bottom:-12%;z-index:-1;border-radius:50%;background:radial-gradient(closest-side,rgba(var(--g),.13),transparent 72%);pointer-events:none;transition:background .9s;--g:130,140,255}
-  html.js .screens:has(.s-uni.on)::before{--g:60,210,150}
-  html.js .screens:has(.s-ai.on)::before{--g:255,170,110}
-  html.js .screens:has(.s-flow.on)::before{--g:90,190,255}
-}
 body.cosmic .tm-stage{position:relative;isolation:isolate}
 body.cosmic .tm-stage>.tm-win{position:relative;z-index:1}
 body.cosmic .tm-stage::before{content:"";position:absolute;inset:-14% 0;z-index:-1;border-radius:50%;background:radial-gradient(closest-side,rgba(150,140,255,.12),transparent 72%);pointer-events:none}

@@ -46,7 +46,9 @@ The app itself lives at app.tryomniscient.com. This repo is only the marketing s
 - **Footer year:** it is plain text in `partials/footer.html`. Change it each January.
 - **Brand:** follow `docs/brand.md` in the app repo (black and white, December 2026). White pages, black ink, gray
   hairlines, cards lifted by soft ring shadows, pill buttons, Inter for every word and black (#0A0A0A) as the one accent.
-  Color only means status or object type. Headings are one tone. The logo is the Checker: a 7 by 7 checkerboard cut to
+  Color only means status or object type. Headings are one tone. On the home page and the built pages every picture (the
+  hero globe and app window, product shots, drawings, the solar system) sits in a rounded black panel with faint stars and
+  soft starlight from above, and the app windows inside it use the app's light theme (`body.cosmic` in `index.html`'s CSS). The logo is the Checker: a 7 by 7 checkerboard cut to
   a circle. Blog covers sit on the Checker field (square cells that fill in toward the edges) with one black hero.
 - **Site plan:** `docs/site-architecture.md` (menus, sitemap, page template, build order). Hidden from visitors.
 

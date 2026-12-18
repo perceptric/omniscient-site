@@ -804,49 +804,25 @@ p,li,dd,blockquote,figcaption,.lede,.mm-i span,.rel span,.pts span,.acc span,.ub
 .nav-cta .btn-black{font-weight:500}
 @media (max-width:900px){.nav .wrap{display:flex!important}.nav .nav-cta{margin-left:auto}}
 
-/* ===== round 30: the home page at night. One sky behind every section; product shots in the app's own dark theme
-   (the tokens of data-theme="dark" in the app's globals.css). Scoped to body.cosmic so the product pages that share
-   this file stay light. ===== */
-body.cosmic{--bg:#030304;--ink:#f4f4f1;--dim:#a3a3a0;--muted:#76767a;--rule:rgba(255,255,255,.08);--field:rgba(255,255,255,.035);--night:transparent;
-  --sh-card:0 0 0 1px rgba(255,255,255,.08),0 24px 48px -24px rgba(0,0,0,.9);--sh-chip:0 0 0 1px rgba(255,255,255,.12);
-  --sh-outline:0 0 0 1px rgba(255,255,255,.18);--sh-primary:0 0 0 1px rgba(255,255,255,.9),0 10px 30px -10px rgba(255,255,255,.35);
-  --glass:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.018));--glass-sh:inset 0 1px 0 rgba(255,255,255,.07),0 0 0 1px rgba(255,255,255,.08);
-  --otto:#4a4a45;--otto-beak:#8a8a84;color-scheme:dark;background:var(--bg);color:var(--ink)}
-body.cosmic::before{background:var(--bg)}
-body.cosmic :focus-visible{outline-color:#fff}
-.space{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;background:radial-gradient(120% 80% at 50% -10%,#0b0c14 0,#05050a 45%,#020203 100%)}
-.space canvas{position:absolute;inset:0;width:100%;height:100%}
-.nebula{position:absolute;left:-10%;right:-10%;top:-10%;height:140%;will-change:transform;
-  background:radial-gradient(38% 28% at 82% 18%,rgba(88,104,200,.16),transparent 70%),radial-gradient(30% 24% at 12% 46%,rgba(130,86,190,.11),transparent 70%),
-  radial-gradient(42% 30% at 70% 78%,rgba(40,110,160,.10),transparent 70%),radial-gradient(26% 20% at 30% 8%,rgba(255,255,255,.05),transparent 70%);filter:blur(10px)}
+/* ===== round 30, now round 37: a white page with black cosmic panels. White ground, black ink, gray hairlines, as the
+   tokens at the top of this file. Every picture sits in a rounded black panel: a near-black field with faint stars and
+   a soft starlight from above (as Arrowsterr puts its app windows in a colored panel). The product windows inside
+   are the app's light theme (round 35). Scoped to body.cosmic, which every built page carries. ===== */
+body.cosmic{--panel:#050506;--panel-sh:0 0 0 1px rgba(0,0,0,.06),0 2px 4px rgba(0,0,0,.04),0 30px 70px -36px rgba(0,0,0,.45);
+  --glass:#fff;--glass-sh:var(--sh-card);--otto:#4a4a45;--otto-beak:#8a8a84;background:var(--bg);color:var(--ink)}
 body.cosmic main,body.cosmic footer{position:relative;z-index:1}
 body.cosmic .cosmos canvas.sky,body.cosmic .finale canvas.sky,body.cosmic .cosmos::before{display:none}
-body.cosmic .cosmos,body.cosmic .finale{background:transparent}
+body.cosmic .cosmos,body.cosmic .finale{background:transparent;color:var(--ink)}
 
-/* nav */
-body.cosmic .nav{background:rgba(3,3,4,.55);border-bottom-color:rgba(255,255,255,.07)}
-body.cosmic .links>a,body.cosmic .mm-t{color:#d6d6d1!important}
-body.cosmic .links>a:hover,body.cosmic .mm-t:hover,body.cosmic .mm-t[aria-expanded="true"]{color:#fff!important;background:rgba(255,255,255,.07)}
-body.cosmic .nav-cta .btn-text{color:#d6d6d1}
-body.cosmic .btn-black{background:#f4f4f1;color:#0a0a0a;box-shadow:0 0 0 1px rgba(255,255,255,.9),0 8px 24px -10px rgba(255,255,255,.4)}
-body.cosmic .btn-black:hover{background:#fff}
-body.cosmic .btn-line{background:rgba(255,255,255,.03);color:var(--ink);box-shadow:var(--sh-outline)}
-body.cosmic .btn-line:hover{box-shadow:0 0 0 1px rgba(255,255,255,.34)}
-body.cosmic .mm-in{background:#0e0e10;box-shadow:0 0 0 1px rgba(255,255,255,.09),0 30px 70px -20px rgba(0,0,0,.9)}
-body.cosmic .mm-i:hover{background:rgba(255,255,255,.05)}
-body.cosmic .mm-side{background:rgba(255,255,255,.035)}
-body.cosmic .mm-side a:hover{background:rgba(255,255,255,.06)}
+/* the panel: one look for every picture on the page */
+body.cosmic .horizon,body.cosmic .vis,body.cosmic .tm-stage,body.cosmic #omniscience,body.cosmic .figs figure.panel canvas,body.cosmic .bt .shot{
+  position:relative;isolation:isolate;border-radius:20px;background-color:var(--panel);
+  background-image:radial-gradient(ellipse 70% 55% at 50% 0%,rgba(170,180,255,.13),transparent 70%),var(--stars-tile,none),radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px);
+  background-size:auto,520px 520px,18px 18px;box-shadow:var(--panel-sh);color-scheme:dark}
 
-/* hero */
-body.cosmic .hpill{background:rgba(255,255,255,.04);box-shadow:var(--glass-sh);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
-body.cosmic .hpill:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 0 0 1px rgba(255,255,255,.18)}
-body.cosmic .hpill .hp-new{background:#f4f4f1;color:#0a0a0a}
-body.cosmic .hero h1{color:#f6f6f3;text-shadow:0 0 60px rgba(160,175,255,.18)}
-body.cosmic .hchecks svg{color:#f4f4f1}
-body.cosmic .hero-form{background:rgba(255,255,255,.04);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 0 0 1px rgba(255,255,255,.12),0 20px 50px -20px rgba(0,0,0,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
-body.cosmic .hero-form:focus-within{box-shadow:0 0 0 1px rgba(255,255,255,.6),0 0 0 4px rgba(255,255,255,.08)}
-body.cosmic .hero-form input::placeholder{color:#7d7d80}
-body.cosmic .hero::before{display:none}
+/* hero: the globe and the app window in one panel */
+body.cosmic #hsky,body.cosmic .hero-fade,body.cosmic .hero::before{display:none}
+body.cosmic .horizon{overflow:hidden;padding-left:clamp(12px,3vw,40px);padding-right:clamp(12px,3vw,40px);padding-bottom:clamp(12px,3vw,40px)}
 body.cosmic .planet{background:radial-gradient(circle at 50% 0%,#14151c 0,#08080c 22%,#030304 46%);box-shadow:0 0 0 1px rgba(200,210,255,.22),0 -1px 0 rgba(255,255,255,.35),0 -30px 90px -30px rgba(150,170,255,.55),0 -90px 220px -60px rgba(120,140,255,.28),inset 0 30px 80px -40px rgba(170,185,255,.22)}
 body.cosmic .planet::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(60% 6% at 50% 0%,rgba(220,228,255,.55),transparent 70%);mix-blend-mode:screen}
 body.cosmic .hlive{background:rgba(22,22,20,.88);color:#f2f2ee;box-shadow:0 0 0 1px rgba(255,255,255,.1),0 24px 50px -18px rgba(0,0,0,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
@@ -854,52 +830,40 @@ body.cosmic .hlive span{color:#a3a39e}
 body.cosmic .hlive .ic{background:#f4f4f1;color:#0a0a0a}
 body.cosmic .hlive .ic.o{background:#272725;box-shadow:0 0 0 1px rgba(255,255,255,.1)}
 body.cosmic .hlive .live{background:#5fc79a;box-shadow:0 0 8px #5fc79a}
-body.cosmic .hero-fade{background:linear-gradient(rgba(3,3,4,0),var(--bg))}
 
-/* type on the night sky */
-body.cosmic .mono-row{border-top-color:rgba(255,255,255,.1);color:#7f7f84}
-body.cosmic .big{color:#86868a}
-body.cosmic .tagline{color:#7f7f84}
-body.cosmic .tagline span,body.cosmic .big span{color:#f4f4f1}
-body.cosmic .lede,body.cosmic .sec-head p{color:#a8a8a6}
-body.cosmic .rail button b{color:#4a4a4e}
-body.cosmic .eyebrow b,body.cosmic .rail button.on b{color:#f4f4f1}
-body.cosmic .story,body.cosmic .teams,body.cosmic .sec{background:transparent}
-
-/* stages: a dark field with faint dots and starlight from above */
-body.cosmic .vis,body.cosmic .tm-stage{background:rgba(255,255,255,.018);background-image:radial-gradient(rgba(255,255,255,.075) 1px,transparent 1px);background-size:18px 18px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.07),inset 0 1px 0 rgba(255,255,255,.05)}
-body.cosmic .vis::before{background:radial-gradient(ellipse 60% 45% at 50% 0%,rgba(160,175,255,.09),transparent 70%),radial-gradient(ellipse 70% 40% at 50% 100%,rgba(0,0,0,.5),transparent 70%)}
-body.cosmic .bt{background:var(--glass);background-color:rgba(255,255,255,.012);box-shadow:var(--glass-sh)}
-body.cosmic .bt p{color:#9a9a98}
+/* stages: the story, teams and product windows */
+body.cosmic .vis::before{background:radial-gradient(ellipse 60% 45% at 50% 0%,rgba(160,175,255,.1),transparent 70%),radial-gradient(ellipse 70% 40% at 50% 100%,rgba(0,0,0,.5),transparent 70%)}
 body.cosmic .acc{background:rgba(31,31,29,.92);color:#f2f2ee;box-shadow:0 0 0 1px rgba(255,255,255,.1),0 24px 50px -16px rgba(0,0,0,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 body.cosmic .acc span{color:#a3a39e}
 body.cosmic .acc-ic{background:#f4f4f1;color:#0a0a0a}
 body.cosmic .acc-u{background:#2e2e2b;color:#f2f2ee!important}
+body.cosmic .acc-bl{left:16px}body.cosmic .acc-tr,body.cosmic .acc-br{right:16px}
+body.cosmic .tm-stage{overflow:hidden}
 body.cosmic .spark path{stroke:#f4f4f1}body.cosmic .spark circle{fill:#f4f4f1}
 
-/* teams */
-body.cosmic .tm-tab{color:#6f6f73}
-body.cosmic .tm-tab.on,body.cosmic .tm-tab:hover{color:#f4f4f1}
-body.cosmic .tm-tl small{color:#6a6a6e}
-body.cosmic .tm-tab.on .tm-tl small{color:#a3a3a0}
-body.cosmic .tm-av{opacity:.45}
+/* bento: a white card, its small shot in a panel */
+body.cosmic .bt{background:#fff;box-shadow:var(--sh-card);padding-bottom:12px}
+body.cosmic .bt .shot{margin:24px -12px 0;padding:20px 20px 0;border-radius:14px;overflow:hidden}
+body.cosmic .bt .shot>.win,body.cosmic .bt .shot>.app{border-radius:12px 12px 0 0}
 
-/* pricing, faq, integrations, footer */
-body.cosmic .seg{background:rgba(255,255,255,.04);box-shadow:var(--glass-sh)}
-body.cosmic .seg button[aria-pressed="true"]{background:#f4f4f1;color:#0a0a0a}
-body.cosmic .plan{background:var(--glass);box-shadow:var(--glass-sh)}
-body.cosmic .plan.pop{background:linear-gradient(180deg,rgba(170,185,255,.13),rgba(255,255,255,.03));box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 0 0 1px rgba(200,210,255,.3),0 30px 80px -30px rgba(130,150,255,.45)}
-body.cosmic .plan .pn em{background:#f4f4f1;color:#0a0a0a}
-body.cosmic .plan li svg{color:#f4f4f1}
-body.cosmic .btn-white{background:#f4f4f1;color:#0a0a0a}
-body.cosmic .addon{background:var(--glass);box-shadow:var(--glass-sh)}
-body.cosmic .addon .chip{background:#1f1f1d!important;color:#f2f2ee!important;box-shadow:0 0 0 1px rgba(255,255,255,.1)!important}
-body.cosmic .intg{background:var(--glass);box-shadow:var(--glass-sh)}
-body.cosmic .intg:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 0 0 1px rgba(255,255,255,.18),0 20px 40px -20px rgba(0,0,0,.9)}
-body.cosmic .faq summary .pm{box-shadow:0 0 0 1px rgba(255,255,255,.16)}
-body.cosmic footer{border-top-color:rgba(255,255,255,.08)}
-body.cosmic .ck{background:#161614;color:#f2f2ee;box-shadow:0 0 0 1px rgba(255,255,255,.1),0 30px 70px -20px rgba(0,0,0,.9)}
-body.cosmic .ck p{color:#a3a39e}body.cosmic .ck p a{color:#f2f2ee}
+/* the context section: the solar system in one big panel */
+body.cosmic #omniscience{width:min(1200px,calc(100% - 48px));margin-inline:auto;border-radius:24px;overflow:hidden;color:#f4f4f2}
+body.cosmic #omniscience canvas.sky{display:block}
+@media (max-width:640px){body.cosmic #omniscience{width:calc(100% - 32px);border-radius:20px}}
+
+/* the closing section on the home page: white, the mark in black */
+body.cosmic .fin-glow{background:radial-gradient(circle,rgba(0,0,0,.05),transparent 60%)}
+body.cosmic .fin-mark svg{filter:none}
+body.cosmic .fin-mark svg g{fill:#0a0a0a}
+body.cosmic .fin-mark .ring{border-color:rgba(0,0,0,.14)}
+body.cosmic .fin-mark .r2{border-color:rgba(0,0,0,.08)}
+body.cosmic .fin-mark .r3{border-color:rgba(0,0,0,.05)}
+body.cosmic .fin-mark .r1::after,body.cosmic .fin-mark .r2::after{background:#0a0a0a;box-shadow:0 0 8px rgba(0,0,0,.25)}
+body.cosmic .fin-p{color:var(--dim)}
+body.cosmic .finale .btn-white{background:var(--ink);color:#fff;box-shadow:var(--sh-primary)}
+body.cosmic .finale .btn-white:hover{background:#262626}
+body.cosmic .fin-ghost{color:var(--ink);background:#fff;box-shadow:var(--sh-outline)}
+body.cosmic .fin-ghost:hover{box-shadow:0 0 0 1px rgba(0,0,0,.2),0 2px 4px rgba(0,0,0,.14)}
 
 /* ===== product shots: the app in its dark theme ===== */
 body.cosmic .app{--p0:#1f1f1d;--p1:#1f1f1d;--p2:#1a1a18;--p3:#272725;--p4:#2e2e2b;--sh:#161614;--l1:#333330;--l2:#3a3a37;--l3:#484843;--t1:#f2f2ee;--t2:#d6d6d1;--t3:#b3b3ae;--t4:#87877f;--t5:#6b6b67;
@@ -1053,8 +1017,8 @@ body.cosmic .tabs span.on::after{content:"";position:absolute;left:8px;right:8px
 }
 @media (max-width:900px){
   .story-in{grid-template-columns:minmax(0,1fr)!important}
-  body.cosmic .tm-tab{box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
-  body.cosmic .tm-tab.on{background:#f4f4f1;color:#0a0a0a}
+  body.cosmic .tm-tab{box-shadow:inset 0 0 0 1px rgba(0,0,0,.1)}
+  body.cosmic .tm-tab.on{background:#0a0a0a;color:#fff}
 }
 
 
@@ -1076,41 +1040,40 @@ body.cosmic .horizon{margin-top:72px;padding-top:clamp(220px,21vw,310px)!importa
 @media (max-width:640px){body.cosmic .hero{padding-block:72px 0}body.cosmic .horizon{margin-top:48px;padding-top:200px!important}}
 
 /* round 32: no eyebrows, section titles, the problem with its monolith, three panels, tighter product frames */
-body.cosmic .sec-title{margin:0 0 56px;font-weight:500;font-size:clamp(30px,3.5vw,50px);line-height:1.08;letter-spacing:-.04em;max-width:24ch;text-wrap:balance;color:#f4f4f1}
+body.cosmic .sec-title{margin:0 0 56px;font-weight:500;font-size:clamp(30px,3.5vw,50px);line-height:1.08;letter-spacing:-.04em;max-width:24ch;text-wrap:balance;color:var(--ink)}
 body.cosmic .story{padding-top:96px}
 body.cosmic .story-head{margin-bottom:8px}
 body.cosmic .teams .sec-title{margin-bottom:0}
 body.cosmic .species{padding-block:72px 110px}
 body.cosmic .species .figs{margin-top:0;border-top:0;gap:16px}
-body.cosmic .figs figure.panel{display:flex;flex-direction:column;padding:0!important;border:0!important;border-radius:16px;background:rgba(255,255,255,.018);box-shadow:inset 0 0 0 1px rgba(255,255,255,.09);overflow:hidden}
+body.cosmic .figs figure.panel{display:flex;flex-direction:column;padding:0!important;border:0!important;border-radius:20px;background:#fff;box-shadow:var(--sh-card);overflow:hidden}
 body.cosmic .figs figure.panel figcaption{display:contents}
-body.cosmic .figs figure.panel figcaption b{order:0;margin:0;padding:20px 24px 18px;font-size:18px;letter-spacing:-.015em;border-bottom:1px dashed rgba(255,255,255,.12)}
-body.cosmic .figs figure.panel canvas{order:1;margin:10px 0}
-body.cosmic .figs figure.panel figcaption span{order:2;max-width:none;padding:18px 24px 22px;border-top:1px dashed rgba(255,255,255,.12);color:#a3a3a0}
+body.cosmic .figs figure.panel figcaption b{order:0;margin:0;padding:20px 24px 18px;font-size:18px;letter-spacing:-.015em;color:var(--ink)}
+body.cosmic .figs figure.panel canvas{order:1;margin:0 12px;width:calc(100% - 24px);border-radius:14px}
+body.cosmic .figs figure.panel figcaption span{order:2;max-width:none;padding:18px 24px 22px;color:var(--dim)}
 body.cosmic .sec-head.tw h2{max-width:20ch}
-body.cosmic .sec-head.tw p{margin:20px 0 0;max-width:54ch;font-size:clamp(17px,1.5vw,20px);color:#a3a3a0}
+body.cosmic .sec-head.tw p{margin:20px 0 0;max-width:54ch;font-size:clamp(17px,1.5vw,20px);color:var(--dim)}
 body.cosmic .vis{padding:6px}
 body.cosmic .vis .vis-in{padding:6px}
 body.cosmic .tm-stage{padding:12px}
 .problem{position:relative;z-index:1;padding-block:110px 40px}
 .pr-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
-.pr-art{position:relative;aspect-ratio:1;border-radius:4px;overflow:hidden;background:#020203;
-  clip-path:polygon(0 0,100% 0,100% 36%,calc(100% - 26px) calc(36% + 26px),calc(100% - 26px) calc(64% - 26px),100% 64%,100% 100%,0 100%)}
+.pr-art{position:relative;aspect-ratio:1;border-radius:20px;overflow:hidden;background:#020203;box-shadow:var(--panel-sh,0 30px 70px -36px rgba(0,0,0,.45))}
 .pr-art canvas,.pr-art img{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover}
-.pr-h{margin:0;font-weight:500;font-size:clamp(30px,3.3vw,50px);line-height:1.1;letter-spacing:-.035em;color:#f4f4f1;text-wrap:balance}
-.pr-h .lt{font-weight:300;color:#8f8f94}
+.pr-h{margin:0;font-weight:500;font-size:clamp(30px,3.3vw,50px);line-height:1.1;letter-spacing:-.035em;color:var(--ink);text-wrap:balance}
+.pr-h .lt{font-weight:300;color:#8a8a8a}
 .pr-items{margin-top:56px;max-width:560px}
-.pr-it{padding:24px 0 22px;border-top:1px dashed rgba(255,255,255,.16)}
-.pr-it b{display:block;font-weight:500;font-size:18px;letter-spacing:-.015em;color:#f4f4f1}
-.pr-it p{margin:10px 0 0;color:#9a9a9e;font-size:16px;line-height:1.55;max-width:46ch}
+.pr-it{padding:24px 0 22px;border-top:1px dashed rgba(0,0,0,.14)}
+.pr-it b{display:block;font-weight:500;font-size:18px;letter-spacing:-.015em;color:var(--ink)}
+.pr-it p{margin:10px 0 0;color:var(--dim);font-size:16px;line-height:1.55;max-width:46ch}
 @media (max-width:900px){.pr-grid{grid-template-columns:1fr;gap:40px}.problem{padding-block:72px 24px}}
 body.cosmic .chip.c-wa{color:#5fd38a}
 
 /* round 33: faces without letters, real logos, numbered story parts */
 body.cosmic .av.ph{color:transparent}
-body.cosmic .chip.lg{background:#fff;box-shadow:0 0 0 1px rgba(255,255,255,.12)}
+body.cosmic .chip.lg{background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
 body.cosmic .chip.lg img{display:block;width:15px;height:15px}
-body.cosmic .feat h2 .num,body.cosmic .pin h2 .num{color:#6f6f74;font-variant-numeric:tabular-nums;margin-right:.1em}
+body.cosmic .feat h2 .num,body.cosmic .pin h2 .num{color:#a3a3a3;font-variant-numeric:tabular-nums;margin-right:.1em}
 
 /* round 33: the context section as a solar system: a sun in the middle, shaded planets carry the sources */
 body.cosmic .core{background:radial-gradient(circle at 50% 50%,#fffaf0 0,#fff1d2 28%,#ffd58a 58%,#f5a54a 82%,#e07a2a 100%);box-shadow:0 0 0 1px rgba(255,220,160,.5),0 0 40px rgba(255,214,140,.65),0 0 110px rgba(255,180,90,.4),0 0 260px rgba(255,150,60,.22);animation:sun-breathe 6s ease-in-out infinite}
@@ -1240,12 +1203,6 @@ body.cosmic .tm-grid{gap:80px;margin-top:96px}
 .mm-eco span{margin-right:8px;font-size:13px;color:var(--muted)}
 .mm-eco a{padding:6px 10px;border-radius:999px;font-size:13.5px;color:var(--ink);transition:background .15s}
 .mm-eco a:hover{background:#f4f4f2}
-body.cosmic .mm-fam{background:rgba(255,255,255,.035)}
-body.cosmic .mm-ft:hover,body.cosmic .mm-fl a:hover,body.cosmic .mm-eco a:hover{background:rgba(255,255,255,.06)}
-body.cosmic .mm-ft i{background:#f4f4f1;color:#0a0a0a}
-body.cosmic .mm-ft b,body.cosmic .mm-eco a,body.cosmic .mm-fl a:hover{color:#f4f4f1}
-body.cosmic .mm-ft span,body.cosmic .mm-fl a{color:#9a9a9e}
-body.cosmic .mm-otto{box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
 @media (max-width:900px){.mm-fams{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* product menu: Otto banner over the four platform families (tools/pages/build.py) */
@@ -1275,12 +1232,6 @@ body.cosmic .mm-otto{box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
 .mm-eco span{margin-right:8px;font-size:13px;color:var(--muted)}
 .mm-eco a{padding:6px 10px;border-radius:999px;font-size:13.5px;color:var(--ink);transition:background .15s}
 .mm-eco a:hover{background:#f4f4f2}
-body.cosmic .mm-fam{background:rgba(255,255,255,.035)}
-body.cosmic .mm-ft:hover,body.cosmic .mm-fl a:hover,body.cosmic .mm-eco a:hover{background:rgba(255,255,255,.06)}
-body.cosmic .mm-ft i{background:#f4f4f1;color:#0a0a0a}
-body.cosmic .mm-ft b,body.cosmic .mm-eco a,body.cosmic .mm-fl a:hover{color:#f4f4f1}
-body.cosmic .mm-ft span,body.cosmic .mm-fl a{color:#9a9a9e}
-body.cosmic .mm-otto{box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
 @media (max-width:900px){.mm-fams{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* footer: six columns */
@@ -1288,11 +1239,10 @@ body.cosmic .mm-otto{box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
 @media (max-width:900px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 </style>
 <link rel="stylesheet" href="/assets/demo.css?v=67d8a57c">
-<link rel="stylesheet" href="/assets/story-motion.css?v=f9388c11">
+<link rel="stylesheet" href="/assets/story-motion.css?v=02e51ea9">
 
 </head>
 <body class="cosmic">
-<div class="space" aria-hidden="true"><div class="nebula"></div><canvas id="space"></canvas></div>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
@@ -2294,7 +2244,7 @@ if (!reduce){ const loop = t => { if (skyVis) frame(t); requestAnimationFrame(lo
 </script>
 
 
-<script src="/assets/globe.js?v=77cab68a" defer></script>
+<script src="/assets/globe.js?v=116aeba8" defer></script>
 <script src="/assets/species.js?v=60f89ddc" defer></script>
 <script src="/assets/consent.js?v=6803e013" defer></script>
 <script src="/assets/demo.js?v=3cccf09d" defer></script>
