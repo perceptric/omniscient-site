@@ -5,13 +5,15 @@ import os, re, sys, html
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 sys.path.insert(0, os.path.dirname(__file__))
 from ui import ic, blogo, LOGOS
+from demo import demo_html, cta_html
+from content_demos import D as DEMOS
 
 SIGNUP = 'https://app.tryomniscient.com/signup'
 SIGNIN = 'https://app.tryomniscient.com/signin'
 DEMO = 'mailto:hello@tryomniscient.com?subject=Omniscient%20demo'
 SITE = 'https://tryomniscient.com'
 
-# ---------- the page map: menu, footer and related cards all come from here ----------
+# ---------- the page map: menu, footer and the demos' links all come from here ----------
 PAGES = [
   # slug, name, menu line, icon, group
   ('product/prospecting', 'Prospecting', 'Lead lists and buying signals, just by asking', 'Radar', 'Platform'),
@@ -366,12 +368,17 @@ def finale_html(s, h=None, sub=None):
     if sub: f = re.sub(r'<p class="fin-p">.*?</p>', f'<p class="fin-p">{sub}</p>', f)
     return f
 
-def related(slugs, n=5):
-    cards = ''
-    for sl in slugs:
-        s, n, d, i, g = BY[sl]
-        cards += f'<a href="{url(s)}" class="rv"><i>{ic(i)}</i><b>{n}</b><span>{d}</span><em>Learn more{ic("ChevronRight")}</em></a>'
-    return f'<section class="sec"><div class="wrap"><h2 class="sec-title">Keep exploring</h2><div class="rel">{cards}</div></div></section>'
+def cta_mark(s):
+    # the Checker from the home page's finale, its cells in the ink color so the banner can animate them
+    f = cut(s, '<div class="fin-mark" aria-hidden="true">', '</div>')
+    svg = f[f.index('<svg'):f.index('</svg>') + 6]
+    return svg.replace('<g fill="#fff">', '<g fill="currentColor">')
+
+def demo_for(slug, rel):
+    # the page's feature demo, if it has one; its link goes to the first related page
+    if slug not in DEMOS: return ''
+    _, n, _, _, _ = BY[rel[0]]
+    return demo_html(DEMOS[slug], (f'See {n}', url(rel[0])))
 
 def faq_html(items, n='4.0'):
     det = ''.join(f'<details{" open" if k==0 else ""}><summary>{q}<span class="pm">{ic("Plus","i14")}</span></summary><p>{a}</p></details>' for k, (q, a) in enumerate(items))
@@ -470,20 +477,24 @@ def page(s, P):
   {works}
 </section>
 {stats_html(P.get('stats'))}
+{demo_for(slug, P["rel"])}
 {problem}
 {panels_html(P['band'])}
 <section class="sec prows"><div class="wrap"><h2 class="sec-title">{title}</h2>{rows}</div></section>
 {extra}
 {omni_html(s) if P.get('omni') else ''}
 {faq_html(P["faq"])}
-{related(P["rel"])}
-{finale_html(s, P.get("fin"), P.get("fin_p"))}</main>
+{cta_html(cta_mark(s), P.get("fin") or 'See your whole market from one place.', P.get("fin_p"), SIGNUP, DEMO)}</main>
 '''
     out = shell_html(s, P['title'], P['desc'], url(slug), body)
     if slug.startswith(('product/', 'for/', 'solutions/')) or slug in ('integrations', 'developers'):
         # product, team, apps and developer screens play step by step in view (assets/product-motion.*)
         out = out.replace('<link rel="stylesheet" href="/assets/omni.css">', '<link rel="stylesheet" href="/assets/omni.css">\n<link rel="stylesheet" href="/assets/product-motion.css">', 1)
         out = out.replace('<script src="/assets/omni.js" defer></script>', '<script src="/assets/omni.js" defer></script>\n<script src="/assets/product-motion.js" defer></script>', 1)
+    # the closing banner on every page, and the feature demo where the page has one (assets/feature-demo.*)
+    out = out.replace('<link rel="stylesheet" href="/assets/omni.css">', '<link rel="stylesheet" href="/assets/omni.css">\n<link rel="stylesheet" href="/assets/feature-demo.css">', 1)
+    if slug in DEMOS:
+        out = out.replace('<script src="/assets/omni.js" defer></script>', '<script src="/assets/omni.js" defer></script>\n<script src="/assets/feature-demo.js" defer></script>', 1)
     d = os.path.join(ROOT, slug); os.makedirs(d, exist_ok=True)
     open(os.path.join(d, 'index.html'), 'w').write(out)
     return slug
