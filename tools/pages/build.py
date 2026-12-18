@@ -255,49 +255,31 @@ PAGE_CSS = r'''
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;filter:none;transition:none}}
 /* night pages: the home page's structure and look on every product, team and pricing page */
 body.cosmic .phero{padding-block:120px 0}
-body.cosmic .phero h1{color:#f6f6f3;text-shadow:0 0 60px rgba(160,175,255,.18)}
-body.cosmic .plede{color:#a8a8a6}
+body.cosmic .phero h1{color:var(--ink)}
+body.cosmic .plede{color:var(--dim)}
 body.cosmic .phero .horizon.phz{margin-top:64px;padding-top:clamp(200px,19vw,290px)!important}
-body.cosmic .pshot::after{height:56px;background:linear-gradient(rgba(3,3,4,0),var(--bg))}
-body.cosmic .plogo{background:rgba(255,255,255,.04);color:#f2f2ee;box-shadow:var(--glass-sh)}
+body.cosmic .pshot::after{display:none}
+body.cosmic .pshot{padding-bottom:0}
 body.cosmic .plogo img{background:#fff;border-radius:6px;padding:2px!important}
-body.cosmic .plogos p{color:#8a8a8e}
-body.cosmic .pr-sub{margin:20px 0 0;max-width:46ch;font-size:17px;line-height:1.55;color:#9a9a9e}
+body.cosmic .pr-sub{margin:20px 0 0;max-width:46ch;font-size:17px;line-height:1.55;color:var(--dim)}
 body.cosmic .pr-items{margin-top:40px}
-body.cosmic .pr-it b{font-weight:400;color:#8f8f94;text-decoration:line-through;text-decoration-color:rgba(255,255,255,.25)}
-body.cosmic .pr-it p{display:flex;align-items:flex-start;gap:10px;margin-top:8px;color:#f2f2ee;font-size:16.5px}
-body.cosmic .pr-it p svg{flex:none;margin-top:4px;color:#5fc79a}
-body.cosmic .sec-title.duo{color:#7f7f84}
-body.cosmic .sec-title.duo span{color:#f4f4f1}
+body.cosmic .pr-it b{font-weight:400;color:#8a8a8a;text-decoration:line-through;text-decoration-color:rgba(0,0,0,.3)}
+body.cosmic .pr-it p{display:flex;align-items:flex-start;gap:10px;margin-top:8px;color:var(--ink);font-size:16.5px}
+body.cosmic .pr-it p svg{flex:none;margin-top:4px;color:#086444}
+body.cosmic .sec-title.duo{color:#8a8a8a}
+body.cosmic .sec-title.duo span{color:var(--ink)}
 body.cosmic .prows{padding-top:110px}
 .pstats{padding-block:110px 20px}
 .pstat-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
 .pstat{display:flex;flex-direction:column;gap:14px;min-width:0;min-height:240px;padding:32px 30px;border-radius:16px;background:var(--glass,rgba(255,255,255,.03));box-shadow:var(--glass-sh,inset 0 0 0 1px rgba(255,255,255,.08))}
-.pstat b{font-weight:500;font-size:clamp(52px,6vw,84px);line-height:.95;letter-spacing:-.055em;color:#f6f6f3}
-.pstat span{font-size:17px;line-height:1.4;color:#9a9a9e}
-.peye{margin:0;font-size:14px;color:#8f8f94;letter-spacing:-.005em}
+.pstat b{font-weight:500;font-size:clamp(52px,6vw,84px);line-height:.95;letter-spacing:-.055em;color:var(--ink)}
+.pstat span{font-size:17px;line-height:1.4;color:var(--dim)}
+.peye{margin:0;font-size:14px;color:var(--muted);letter-spacing:-.005em}
 .peye+h2{margin-top:12px!important}
 @media (max-width:900px){.pstat-g{grid-template-columns:1fr}.pstat{min-height:0}}
-body.cosmic .prow+.prow{border-top-color:rgba(255,255,255,.08)}
-body.cosmic .pcopy h2{color:#f4f4f1;max-width:20ch}
-body.cosmic .pcopy h2 .num{color:#6f6f74;font-variant-numeric:tabular-nums}
-body.cosmic .pcopy li{color:#c4c4c0}
-body.cosmic .pcopy li svg{color:#f4f4f1}
-body.cosmic .rel a{background:var(--glass);box-shadow:var(--glass-sh)}
-body.cosmic .rel a:hover{background:rgba(255,255,255,.06);box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 0 0 1px rgba(255,255,255,.18),0 20px 40px -20px rgba(0,0,0,.9)}
-body.cosmic .rel i{background:#f4f4f1;color:#0a0a0a}
-body.cosmic .rel span{color:#9a9a9e}
-body.cosmic .rel em{color:#f4f4f1}
-body.cosmic .cmpt{background:rgba(255,255,255,.02);box-shadow:var(--glass-sh)}
-body.cosmic .cmpt th,body.cosmic .cmpt td{border-top-color:rgba(255,255,255,.07)}
-body.cosmic .cmpt thead th{background:#0b0b0d;color:#f2f2ee}
-body.cosmic .cmpt thead th.pop{background:#f4f4f1;color:#0a0a0a}
-body.cosmic .cmpt thead th.pop small{color:#555}
-body.cosmic .cmpt tbody th{color:#c4c4c0}
-body.cosmic .cmpt tr.grp th{background:rgba(255,255,255,.03);color:#f2f2ee}
-body.cosmic .cmpt td:nth-child(4){background:rgba(255,255,255,.03)}
-body.cosmic .cmpt .tick{background:#f4f4f1;color:#0a0a0a}
-body.cosmic .cmpt .no{color:#55555a}
+body.cosmic .pcopy h2{max-width:20ch}
+body.cosmic .pcopy h2 .num{color:#a3a3a3;font-variant-numeric:tabular-nums}
+body.cosmic .rel a{background:#fff;box-shadow:var(--sh-card)}
 body.cosmic .code{background:#0b0b0d;box-shadow:0 0 0 1px rgba(255,255,255,.09),0 30px 70px -24px rgba(0,0,0,.9)}
 @media (max-width:900px){body.cosmic .phero{padding-block:72px 0}body.cosmic .phero .horizon.phz{padding-top:200px!important}}
 '''
@@ -407,11 +389,10 @@ def swap_html(sw, n):
             f'<div class="cmp-new rv"><p class="cmp-h"><svg><use href="#mark"/></svg>With Omniscient</p><ul>{new}</ul></div></div></div></section>')
 
 # The page body for night pages: the starfield layer and the scripts that draw the globe, monolith and panels
-SPACE = '<div class="space" aria-hidden="true"><div class="nebula"></div><canvas id="space"></canvas></div>'
 NIGHT_JS = '<script src="/assets/globe.js" defer></script>\n<script src="/assets/species.js" defer></script>\n'
 
 def shell_html(s, title, desc, path, body):
-    return ('<!doctype html>\n<html lang="en-US">\n' + head_html(s, title, desc, path) + '<body class="sub cosmic">\n' + SPACE + '\n' + defs_html(s) + '\n' + nav_html() + '\n'
+    return ('<!doctype html>\n<html lang="en-US">\n' + head_html(s, title, desc, path) + '<body class="sub cosmic">\n' + defs_html(s) + '\n' + nav_html() + '\n'
             + body + footer_html() + '\n' + NIGHT_JS + '<script src="/assets/consent.js" defer></script>\n<script src="/assets/omni.js" defer></script>\n</body>\n</html>\n')
 
 def problem_html(sw):
@@ -499,7 +480,7 @@ def page(s, P):
     open(os.path.join(d, 'index.html'), 'w').write(out)
     return slug
 
-NAV_CSS = '\n/* product menu: Otto banner over the four platform families (tools/pages/build.py) */\n.mm-prod{left:50%;right:auto;width:min(1040px,calc(100vw - 48px));transform:translate(-50%,-6px)}\n.mm-prod.on{transform:translate(-50%,0)}\n.mm-prod .mm-in{display:flex;flex-direction:column;gap:8px}\n.mm-otto{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;min-height:112px;padding:20px 22px;border-radius:12px;overflow:hidden;background:#0a0a0a radial-gradient(120% 140% at 85% 0%,rgba(150,165,255,.28),rgba(10,10,10,0) 60%);color:#f4f4f1;transition:transform .25s cubic-bezier(.22,1,.36,1)}\n.mm-otto:hover{transform:translateY(-1px)}\n.mm-ol{display:flex;align-items:center;gap:10px;font-weight:500;font-size:20px;letter-spacing:-.02em}\n.mm-ol svg{width:22px;height:22px}\n.mm-ol .mm-ar{width:16px;height:16px;transition:transform .25s cubic-bezier(.22,1,.36,1)}\n.mm-otto:hover .mm-ar{transform:translateX(3px)}\n.mm-os{font-size:13px;line-height:1.4;color:#a8a8a6;max-width:52ch}\n.mm-fams{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}\n.mm-fam{display:flex;flex-direction:column;gap:2px;min-width:0;padding:6px;border-radius:12px;background:#f7f7f5}\n.mm-ft{display:flex;flex-direction:column;gap:4px;padding:12px;border-radius:10px;transition:background .15s}\n.mm-ft:hover{background:#fff}\n.mm-ft i{width:30px;height:30px;margin-bottom:8px;border-radius:50%;background:#0a0a0a;color:#fff;display:grid;place-items:center}\n.mm-ft i svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}\n.mm-otto.mm-otto.mm-otto,.mm-otto.mm-otto.mm-otto .mm-ol{color:#f4f4f1}\n.mm-ft b{font-weight:500;font-size:15px;color:var(--ink);letter-spacing:-.01em;text-wrap:balance}\n.mm-ft span{font-size:13px;line-height:1.4;color:var(--dim);text-wrap:pretty}\n.mm-fl{display:flex;flex-direction:column;padding:0 0 4px}\n.mm-fl a{padding:6px 12px;border-radius:8px;font-size:13.5px;color:var(--dim);transition:background .15s,color .15s}\n.mm-fl a:hover{color:var(--ink);background:#fff}\n.mm-eco{display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding:4px 8px}\n.mm-eco span{margin-right:8px;font-size:13px;color:var(--muted)}\n.mm-eco a{padding:6px 10px;border-radius:999px;font-size:13.5px;color:var(--ink);transition:background .15s}\n.mm-eco a:hover{background:#f4f4f2}\nbody.cosmic .mm-fam{background:rgba(255,255,255,.035)}\nbody.cosmic .mm-ft:hover,body.cosmic .mm-fl a:hover,body.cosmic .mm-eco a:hover{background:rgba(255,255,255,.06)}\nbody.cosmic .mm-ft i{background:#f4f4f1;color:#0a0a0a}\nbody.cosmic .mm-ft b,body.cosmic .mm-eco a,body.cosmic .mm-fl a:hover{color:#f4f4f1}\nbody.cosmic .mm-ft span,body.cosmic .mm-fl a{color:#9a9a9e}\nbody.cosmic .mm-otto{box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}\n@media (max-width:900px){.mm-fams{grid-template-columns:repeat(2,minmax(0,1fr))}}\n'
+NAV_CSS = '\n/* product menu: Otto banner over the four platform families (tools/pages/build.py) */\n.mm-prod{left:50%;right:auto;width:min(1040px,calc(100vw - 48px));transform:translate(-50%,-6px)}\n.mm-prod.on{transform:translate(-50%,0)}\n.mm-prod .mm-in{display:flex;flex-direction:column;gap:8px}\n.mm-otto{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;min-height:112px;padding:20px 22px;border-radius:12px;overflow:hidden;background:#0a0a0a radial-gradient(120% 140% at 85% 0%,rgba(150,165,255,.28),rgba(10,10,10,0) 60%);color:#f4f4f1;transition:transform .25s cubic-bezier(.22,1,.36,1)}\n.mm-otto:hover{transform:translateY(-1px)}\n.mm-ol{display:flex;align-items:center;gap:10px;font-weight:500;font-size:20px;letter-spacing:-.02em}\n.mm-ol svg{width:22px;height:22px}\n.mm-ol .mm-ar{width:16px;height:16px;transition:transform .25s cubic-bezier(.22,1,.36,1)}\n.mm-otto:hover .mm-ar{transform:translateX(3px)}\n.mm-os{font-size:13px;line-height:1.4;color:#a8a8a6;max-width:52ch}\n.mm-fams{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}\n.mm-fam{display:flex;flex-direction:column;gap:2px;min-width:0;padding:6px;border-radius:12px;background:#f7f7f5}\n.mm-ft{display:flex;flex-direction:column;gap:4px;padding:12px;border-radius:10px;transition:background .15s}\n.mm-ft:hover{background:#fff}\n.mm-ft i{width:30px;height:30px;margin-bottom:8px;border-radius:50%;background:#0a0a0a;color:#fff;display:grid;place-items:center}\n.mm-ft i svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}\n.mm-otto.mm-otto.mm-otto,.mm-otto.mm-otto.mm-otto .mm-ol{color:#f4f4f1}\n.mm-ft b{font-weight:500;font-size:15px;color:var(--ink);letter-spacing:-.01em;text-wrap:balance}\n.mm-ft span{font-size:13px;line-height:1.4;color:var(--dim);text-wrap:pretty}\n.mm-fl{display:flex;flex-direction:column;padding:0 0 4px}\n.mm-fl a{padding:6px 12px;border-radius:8px;font-size:13.5px;color:var(--dim);transition:background .15s,color .15s}\n.mm-fl a:hover{color:var(--ink);background:#fff}\n.mm-eco{display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding:4px 8px}\n.mm-eco span{margin-right:8px;font-size:13px;color:var(--muted)}\n.mm-eco a{padding:6px 10px;border-radius:999px;font-size:13.5px;color:var(--ink);transition:background .15s}\n.mm-eco a:hover{background:#f4f4f2}\n@media (max-width:900px){.mm-fams{grid-template-columns:repeat(2,minmax(0,1fr))}}\n'
 FOOT_CSS = '\n/* footer: six columns */\n.fgrid{grid-template-columns:1.2fr repeat(5,minmax(0,1fr))!important}\n@media (max-width:900px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}\n'
 
 def patch_home(s):

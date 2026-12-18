@@ -119,9 +119,6 @@ html.pm .acc.mx.pm-fl{animation:pm-float 6s ease-in-out .6s infinite!important}
   html.pm .prow .pcopy h2{font-size:clamp(28px,2.5vw,40px)}
   html.pm .prow .pm-stage .vis-in{padding:24px 26px 28px}
   html.pm .prow .pm-stage{padding:8px}
-  /* on wide windows the stage reaches out into the side margin */
-  html.pm .prow:not(.flip)>.rv:not(.pcopy){margin-right:calc(-1 * clamp(0px, (100vw - 1240px) / 2, 120px))}
-  html.pm .prow.flip>.rv:not(.pcopy){margin-left:calc(-1 * clamp(0px, (100vw - 1240px) / 2, 120px))}
 }
 
 /* the screen tilts toward the pointer, with a soft glare across the glass */
@@ -133,13 +130,7 @@ html.pm .acc.mx.pm-fl{animation:pm-float 6s ease-in-out .6s infinite!important}
 /* the screen rises in as it scrolls into view */
 html.pm .prow .rv:not(.in) .pm-stage>.fit{transform:translateY(24px) scale(.96)}
 
-/* a wide glow behind each row's stage */
+/* each row's stage is a black panel on the white page (omni.css), with no glow around it */
 html.pm .prow>.rv{position:relative}
-html.pm .prow>.rv::before{content:"";position:absolute;left:-12%;right:-12%;top:-14%;bottom:-14%;z-index:-1;border-radius:50%;background:radial-gradient(closest-side,rgba(var(--g,130,140,255),.12),transparent 72%);pointer-events:none}
-html.pm .prow>.rv:has(.pm-k-sync)::before{--g:60,210,150}
-html.pm .prow>.rv:has(.pm-k-call)::before{--g:255,170,110}
-html.pm .prow>.rv:has(.pm-k-flow)::before{--g:90,190,255}
-html.pm .prow>.rv:has(.pm-k-data)::before{--g:170,140,255}
-@media (max-width:900px){html.pm .prow>.rv::before{left:0;right:0}}
 
 @media (prefers-reduced-motion:reduce){.pm-vbg *,.pm-caret,.pm-spn,.pm-shim{animation:none!important}}
