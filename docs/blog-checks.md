@@ -421,3 +421,13 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - Clarify Starter is "from $40" a month billed annually with 5,000 credits; larger credit tiers have higher prices that weren't read.
 - Day AI: prices are the annual figures ("Prices reflect annual billing, paid upfront"); monthly prices weren't read. The team-of-5 chart counts one Professional agent with teammates free, per the page.
 - Lightfield: Growth (up to 20 seats) and Enterprise (21+) are "Talk to sales", billed annually; extra capture seat $200 a month billed annually.
+
+## lightfield-alternatives (2026-12-18)
+- No G2 ratings: g2.com returned 403 to our reader, so every tool shows "Not rated".
+- Lightfield: lightfield.com/pricing shows Growth (up to 20 seats, up to 750,000 records) and Enterprise (21+ seats), both "Talk to sales" and billed annually; extra capture seat $200 a month billed annually; workspace credits are annual and don't roll over. No plan prices, credit amounts or overage rate are stated, so the post gives none.
+- How to export data out of Lightfield isn't stated on its site; the move steps say to ask your Lightfield contact for an export.
+- HubSpot Starter still shows "Starts at $7/mo/seat" next to "$20/mo/seat" with "*Discounts available for new customers only"; the post keeps "from $20, with lower prices for new customers".
+- Day AI's plan cards have a Monthly/Annual toggle and the rendered text didn't say which one was shown; the post labels $24, $60 and $200 as billed annually, as earlier posts do. Monthly prices left out.
+- Apollo.io (annual billing shown, "SAVE 24%") and folk ("Pay yearly −20%") monthly prices sit behind their toggles, so the post gives yearly prices only.
+- Clarify Starter monthly price ($50) now read in its pricing FAQ; the post adds it.
+- Re-read today and unchanged: Attio, Close, Monaco ($10,000 upfront commit).
