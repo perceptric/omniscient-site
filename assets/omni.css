@@ -1393,7 +1393,7 @@ body.cosmic .phero{padding-block:120px 0}
 body.cosmic .phero h1{color:#f6f6f3;text-shadow:0 0 60px rgba(160,175,255,.18)}
 body.cosmic .plede{color:#a8a8a6}
 body.cosmic .phero .horizon.phz{margin-top:64px;padding-top:clamp(200px,19vw,290px)!important}
-body.cosmic .pshot::after{background:linear-gradient(rgba(3,3,4,0),var(--bg) 92%)}
+body.cosmic .pshot::after{height:56px;background:linear-gradient(rgba(3,3,4,0),var(--bg))}
 body.cosmic .plogo{background:rgba(255,255,255,.04);color:#f2f2ee;box-shadow:var(--glass-sh)}
 body.cosmic .plogo img{background:#fff;border-radius:6px;padding:2px!important}
 body.cosmic .plogos p{color:#8a8a8e}
