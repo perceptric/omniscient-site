@@ -120,7 +120,7 @@ def vis(inner, w=760, a='', cls='vis-in', style=''):
 # Tool logos, cut from the home page's integration grid.
 import os as _os, re as _re
 def logos():
-    s = open(_os.path.join(_os.path.dirname(__file__), '..', '..', 'index.html')).read()
+    s = open(_os.path.join(_os.path.dirname(__file__), 'home_src.html')).read()
     return {n: (src, kind) for src, n, kind in _re.findall(r'<div class="intg"><img src="([^"]+)"[^>]*><div><b>([^<]+)</b><span>([^<]+)</span>', s)}
 LOGOS = logos()
 # AI assistants that connect over MCP, from assets/blog/logos.

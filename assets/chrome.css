@@ -141,5 +141,22 @@
 .oc .mm-eco a{padding:6px 10px;border-radius:999px;font-size:13.5px;color:var(--ink);transition:background .15s}
 .oc .mm-eco a:hover{background:#f4f4f2}
 @media (max-width:900px){.oc .mm-fams{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.oc .mm-otto{transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s}
+.oc .mm-otto:hover{transform:translateY(-2px);box-shadow:0 18px 36px -18px rgba(0,0,0,.55)}
+.oc .mm-ol>svg:first-child{transition:transform .5s cubic-bezier(.34,1.56,.64,1)}
+.oc .mm-otto:hover .mm-ol>svg:first-child{transform:rotate(-12deg) scale(1.08)}
+.oc .mm-ft{transition:background .2s,transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s}
+.oc .mm-ft:hover{transform:translateY(-2px);box-shadow:0 0 0 1px rgba(0,0,0,.06),0 12px 24px -14px rgba(0,0,0,.3)}
+.oc .mm-ft i{transition:transform .45s cubic-bezier(.34,1.56,.64,1)}
+.oc .mm-ft:hover i{transform:rotate(-8deg) scale(1.1)}
+.oc .mm-fl a,.oc .mm-i b{display:flex;align-items:center;gap:6px}
+.oc .mm-fl a::after,.oc .mm-i b::after{content:"";flex:none;width:11px;height:11px;background:currentColor;opacity:0;transform:translateX(-5px);transition:opacity .2s,transform .3s cubic-bezier(.22,1,.36,1);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Cpath d=%27M3 8h10M9 4l4 4-4 4%27 fill=%27none%27 stroke=%27black%27 stroke-width=%272%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Cpath d=%27M3 8h10M9 4l4 4-4 4%27 fill=%27none%27 stroke=%27black%27 stroke-width=%272%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E") center/contain no-repeat}
+.oc .mm-fl a:hover::after,.oc .mm-i:hover b::after{opacity:1;transform:none}
+.oc .mm-i{transition:background .2s,transform .3s cubic-bezier(.22,1,.36,1)}
+.oc .mm-i:hover{transform:translateX(2px)}
+.oc .mm-eco a{transition:background .2s,transform .3s cubic-bezier(.22,1,.36,1)}
+.oc .mm-eco a:hover{transform:translateY(-1px)}
+@media (prefers-reduced-motion:reduce){.oc .mm-otto,.oc .mm-ft,.oc .mm-ft i,.oc .mm-i,.oc .mm-eco a,.oc .mm-ol>svg:first-child,.oc .mm-fl a::after,.oc .mm-i b::after{transition:none!important}
+.oc .mm-otto:hover,.oc .mm-ft:hover,.oc .mm-ft:hover i,.oc .mm-i:hover,.oc .mm-eco a:hover,.oc .mm-otto:hover .mm-ol>svg:first-child{transform:none}}
 .oc .fgrid{grid-template-columns:1.2fr repeat(5,minmax(0,1fr))!important}
 @media (max-width:900px){.oc .fgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}

@@ -7,6 +7,8 @@ sys.path.insert(0, os.path.dirname(__file__))
 from ui import ic, blogo, LOGOS
 from demo import demo_html, cta_html
 from content_demos import D as DEMOS
+import arrow as AX
+from content_arrow import TABS, cards_for
 
 SIGNUP = 'https://app.tryomniscient.com/signup'
 SIGNIN = 'https://app.tryomniscient.com/signin'
@@ -116,8 +118,11 @@ def footer_html():
 </footer>'''
 
 # ---------- pieces cut from the home page ----------
+HOME_SRC = os.path.join(os.path.dirname(__file__), 'home_src.html')
+
 def home():
-    return open(os.path.join(ROOT, 'index.html')).read()
+    # the home page's source: its CSS, scripts, icons and hero. index.html is built from it (home_page below).
+    return open(HOME_SRC).read()
 
 def cut(s, a, b):
     i = s.index(a); j = s.index(b, i); return s[i:j]
@@ -420,29 +425,36 @@ def omni_html(s):
     i = s.index('<section class="cosmos" id="omniscience"')
     return s[i:s.index('</section>', i) + 10]
 
+# ---------- the shared parts after Arrowsterr's home page (tools/pages/arrow.py, assets/arrow.*) ----------
+def with_arrow(out):
+    out = out.replace('<link rel="stylesheet" href="/assets/omni.css">', '<link rel="stylesheet" href="/assets/omni.css">\n<link rel="stylesheet" href="/assets/arrow.css">', 1)
+    return out.replace('<script src="/assets/omni.js" defer></script>', '<script src="/assets/omni.js" defer></script>\n<script src="/assets/arrow.js" defer></script>', 1)
+
+def end_for(P, name):
+    fin = P.get('fin') or ['See your whole market', 'from one place.']
+    return AX.end_html(' '.join(fin[:-1]), fin[-1], url(P['slug']).rstrip('/') if P['slug'] else '')
+
+def arrow_parts(P, name):
+    # the pinned tabs, the bento, any extra (the apps grid), questions and the closing panel
+    slug = P['slug']
+    m = re.match(r'<span>(.*?)</span>\s*(.*)', P['band']['h'])
+    hl, rest = (m.group(1), m.group(2)) if m else (P['band']['h'], '')
+    first = re.split(r'(?<=[.!?])\s', P['lede'], maxsplit=1)[0]
+    extra = re.sub(r'<div class="mono-row[^"]*"[^>]*>.*?</div>', '', P.get('extra', ''))
+    return (AX.tabs_html(TABS[slug], f'{name} in Omniscient') + '\n'
+            + AX.bento_html(name, '', hl, rest, first, cards_for(slug)) + '\n' + extra + '\n'
+            + AX.faq_html(P['faq']) + '\n' + end_for(P, name))
+
 def page(s, P):
     P = merge(P)
     slug = P['slug']; _, name, line, icon, group = BY[slug]
     crumbs = {'Context': ('Product', '/#product'), 'Otto': ('Product', '/#product'), 'Ecosystem': ('Product', '/#product'), 'Platform': ('Product', '/#product'), 'Use cases': ('Solutions', '/#teams'), 'Teams': ('Teams', '/#teams'), 'Trust': ('Security', '/security/')}[group]
-    # the numbered parts, as in the home page's story
-    rows = ''
-    for k, r in enumerate(P['rows']):
-        pts = ''.join(f'<li>{ic("Check")}<span>{x}</span></li>' for x in r.get('pts', []))
-        rows += (f'<div class="prow{" flip" if k % 2 else ""}"><div class="pcopy rv">{f'<p class="peye">{r["k"]}</p>' if P.get('eyebrows') and r.get('k') else ''}<h2>{'' if P.get('eyebrows') else f'<span class="num">{k+1}.</span> '}{r["h"]}</h2><p class="lede">{r["p"]}</p>'
-                 + (f'<ul>{pts}</ul>' if pts else '') + (f'<a class="btn lg fd-more pmore" href="{r["more"][1]}">{r["more"][0]} {ic("ChevronRight", "i14")}</a>' if r.get('more') else '')
-                 + f'</div><div class="rv">{r["v"]}</div></div>')
-    extra = re.sub(r'<div class="mono-row[^"]*"[^>]*>.*?</div>', '', P.get('extra', ''))
     hero = P['hero']
     if hero.startswith('<div class="vis">'):
         hero = '<div class="horizon phz"><div class="planet" aria-hidden="true"></div>' + hero[len('<div class="vis">'):]
     works = ''
     if P.get('works'):
         works = '<div class="wrap plogos rv"><p>Works with</p><div>' + ''.join(f'<span class="plogo">{blogo(n, 22, 6)}{n}</span>' for n in P['works'] if n in LOGOS) + '</div></div>'
-    problem = problem_html(P['swap']) if P.get('swap') else ''
-    HOW = {'Data model': 'How the data model works', 'Clean data': 'How clean data works', 'Meetings': 'How meetings work', 'Email sync': 'How email sync works',
-           'Find leads': 'How finding leads works', 'Skills': 'How skills work', 'Knowledge': 'How knowledge works', 'Workflows': 'How workflows work', 'Apps': 'How apps connect',
-           'Chrome extension': 'How the Chrome extension works', 'WhatsApp': 'How WhatsApp works', 'Developers': 'How the API works', 'Customer success': 'How customer success teams use Omniscient', 'Agencies': 'How agencies use Omniscient', 'Founders': 'How founders use Omniscient'}
-    title = P.get('rows_title') or HOW.get(name) or {'Teams': f'How {name.lower()} teams use Omniscient', 'Trust': 'How we protect your data'}.get(group, f'How {name} works')
     body = f'''<main id="top">
 <section class="phero">
   <canvas id="hsky" aria-hidden="true"></canvas>
@@ -461,14 +473,7 @@ def page(s, P):
   {works}
 </section>
 {stats_html(P.get('stats'))}
-{demo_for(slug, P["rel"])}
-{problem}
-{panels_html(P['band'])}
-<section class="sec prows"><div class="wrap"><h2 class="sec-title">{title}</h2>{rows}</div></section>
-{extra}
-{omni_html(s) if P.get('omni') else ''}
-{faq_html(P["faq"])}
-{cta_html(cta_mark(s), P.get("fin") or 'See your whole market from one place.', P.get("fin_p"), SIGNUP, DEMO)}</main>
+{arrow_parts(P, name)}</main>
 '''
     out = shell_html(s, P['title'], P['desc'], url(slug), body)
     if slug.startswith(('product/', 'for/', 'solutions/')) or slug in ('integrations', 'developers'):
@@ -481,19 +486,38 @@ def page(s, P):
         # a page with its own pictures (assets/prospect-art.*)
         out = out.replace('<link rel="stylesheet" href="/assets/feature-demo.css">', '<link rel="stylesheet" href="/assets/feature-demo.css">\n<link rel="stylesheet" href="/assets/prospect-art.css">', 1)
         out = out.replace('<script src="/assets/omni.js" defer></script>', '<script src="/assets/omni.js" defer></script>\n<script src="/assets/prospect-art.js" defer></script>', 1)
-    if slug in DEMOS:
-        out = out.replace('<script src="/assets/omni.js" defer></script>', '<script src="/assets/omni.js" defer></script>\n<script src="/assets/feature-demo.js" defer></script>', 1)
+    out = with_arrow(out)
     d = os.path.join(ROOT, slug); os.makedirs(d, exist_ok=True)
     open(os.path.join(d, 'index.html'), 'w').write(out)
     return slug
 
 NAV_CSS = '\n/* product menu: Otto banner over the four platform families (tools/pages/build.py) */\n.mm-prod{left:50%;right:auto;width:min(1040px,calc(100vw - 48px));transform:translate(-50%,-6px)}\n.mm-prod.on{transform:translate(-50%,0)}\n.mm-prod .mm-in{display:flex;flex-direction:column;gap:8px}\n.mm-otto{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;min-height:112px;padding:20px 22px;border-radius:12px;overflow:hidden;background:#0a0a0a radial-gradient(120% 140% at 85% 0%,rgba(150,165,255,.28),rgba(10,10,10,0) 60%);color:#f4f4f1;transition:transform .25s cubic-bezier(.22,1,.36,1)}\n.mm-otto:hover{transform:translateY(-1px)}\n.mm-ol{display:flex;align-items:center;gap:10px;font-weight:500;font-size:20px;letter-spacing:-.02em}\n.mm-ol svg{width:22px;height:22px}\n.mm-ol .mm-ar{width:16px;height:16px;transition:transform .25s cubic-bezier(.22,1,.36,1)}\n.mm-otto:hover .mm-ar{transform:translateX(3px)}\n.mm-os{font-size:13px;line-height:1.4;color:#a8a8a6;max-width:52ch}\n.mm-fams{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}\n.mm-fam{display:flex;flex-direction:column;gap:2px;min-width:0;padding:6px;border-radius:12px;background:#f7f7f5}\n.mm-ft{display:flex;flex-direction:column;gap:4px;padding:12px;border-radius:10px;transition:background .15s}\n.mm-ft:hover{background:#fff}\n.mm-ft i{width:30px;height:30px;margin-bottom:8px;border-radius:50%;background:#0a0a0a;color:#fff;display:grid;place-items:center}\n.mm-ft i svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}\n.mm-otto.mm-otto.mm-otto,.mm-otto.mm-otto.mm-otto .mm-ol{color:#f4f4f1}\n.mm-ft b{font-weight:500;font-size:15px;color:var(--ink);letter-spacing:-.01em;text-wrap:balance}\n.mm-ft span{font-size:13px;line-height:1.4;color:var(--dim);text-wrap:pretty}\n.mm-fl{display:flex;flex-direction:column;padding:0 0 4px}\n.mm-fl a{padding:6px 12px;border-radius:8px;font-size:13.5px;color:var(--dim);transition:background .15s,color .15s}\n.mm-fl a:hover{color:var(--ink);background:#fff}\n.mm-eco{display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding:4px 8px}\n.mm-eco span{margin-right:8px;font-size:13px;color:var(--muted)}\n.mm-eco a{padding:6px 10px;border-radius:999px;font-size:13.5px;color:var(--ink);transition:background .15s}\n.mm-eco a:hover{background:#f4f4f2}\n@media (max-width:900px){.mm-fams{grid-template-columns:repeat(2,minmax(0,1fr))}}\n'
+NAV_BASE = NAV_CSS
+NAV_CSS += ('/* menu hover: each item lifts a little, its icon moves and an arrow slides in (transform, opacity and shadow only) */\n'
+  '.mm-otto{transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s}\n'
+  '.mm-otto:hover{transform:translateY(-2px);box-shadow:0 18px 36px -18px rgba(0,0,0,.55)}\n'
+  '.mm-ol>svg:first-child{transition:transform .5s cubic-bezier(.34,1.56,.64,1)}\n'
+  '.mm-otto:hover .mm-ol>svg:first-child{transform:rotate(-12deg) scale(1.08)}\n'
+  '.mm-ft{transition:background .2s,transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s}\n'
+  '.mm-ft:hover{transform:translateY(-2px);box-shadow:0 0 0 1px rgba(0,0,0,.06),0 12px 24px -14px rgba(0,0,0,.3)}\n'
+  '.mm-ft i{transition:transform .45s cubic-bezier(.34,1.56,.64,1)}\n'
+  '.mm-ft:hover i{transform:rotate(-8deg) scale(1.1)}\n'
+  '.mm-fl a,.mm-i b{display:flex;align-items:center;gap:6px}\n'
+  '.mm-fl a::after,.mm-i b::after{content:"";flex:none;width:11px;height:11px;background:currentColor;opacity:0;transform:translateX(-5px);transition:opacity .2s,transform .3s cubic-bezier(.22,1,.36,1);'
+  '-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Cpath d=%27M3 8h10M9 4l4 4-4 4%27 fill=%27none%27 stroke=%27black%27 stroke-width=%272%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E") center/contain no-repeat;'
+  'mask:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Cpath d=%27M3 8h10M9 4l4 4-4 4%27 fill=%27none%27 stroke=%27black%27 stroke-width=%272%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E") center/contain no-repeat}\n'
+  '.mm-fl a:hover::after,.mm-i:hover b::after{opacity:1;transform:none}\n'
+  '.mm-i{transition:background .2s,transform .3s cubic-bezier(.22,1,.36,1)}\n'
+  '.mm-i:hover{transform:translateX(2px)}\n'
+  '.mm-eco a{transition:background .2s,transform .3s cubic-bezier(.22,1,.36,1)}\n'
+  '.mm-eco a:hover{transform:translateY(-1px)}\n'
+  '@media (prefers-reduced-motion:reduce){.mm-otto,.mm-ft,.mm-ft i,.mm-i,.mm-eco a,.mm-ol>svg:first-child,.mm-fl a::after,.mm-i b::after{transition:none!important}.mm-otto:hover,.mm-ft:hover,.mm-ft:hover i,.mm-i:hover,.mm-eco a:hover,.mm-otto:hover .mm-ol>svg:first-child{transform:none}}\n')
 FOOT_CSS = '\n/* footer: six columns */\n.fgrid{grid-template-columns:1.2fr repeat(5,minmax(0,1fr))!important}\n@media (max-width:900px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}\n'
 
 def patch_home(s):
     if '/assets/consent.js' not in s and '</body>' in s:
         k = s.rindex('</body>'); s = s[:k] + '<script src="/assets/consent.js" defer></script>\n' + s[k:]
-    s = s.replace(FOOT_CSS, '').replace(NAV_CSS, '')
+    s = s.replace(FOOT_CSS, '').replace(NAV_CSS, '').replace(NAV_BASE, '')
     i = s.index('<style>\n'); j = s.index('</style>', i)
     s = s[:j] + NAV_CSS + FOOT_CSS + s[j:]
     s = re.sub(r'<header class="nav">.*?</header>', lambda m: nav_html(), s, count=1, flags=re.S)
@@ -612,10 +636,6 @@ def pricing_page(s):
     for g, items in CMP:
         rows += f'<tr class="grp"><th colspan="5">{g}</th></tr>' + ''.join(f'<tr><th>{n}</th>{cell(a)}{cell(b)}{cell(c)}{cell(d)}</tr>' for n, a, b, c, d in items)
     table = (f'<div class="cmpt rv"><table><thead><tr><th></th><th>Free<small>$0</small></th><th>Starter<small>$19</small></th><th class="pop">Pro<small>$49</small></th><th>Business<small>$99</small></th></tr></thead><tbody>{rows}</tbody></table></div>')
-    plans = cut(s, '<section class="sec" id="pricing">', '<section class="sec" id="faq">')
-    plans = plans.replace('<div class="mono-row"><span>Pricing</span><span>6.0</span></div>', '<div class="mono-row"><span>Plans</span><span>1.0</span></div>')
-    plans = re.sub(r'<div class="sec-head">.*?</div>\s*</div>', '<div class="sec-head"><div><h2>Pick the plan that fits your team</h2></div><div><p>Teammates who only view or log data are free on Pro and Business.</p></div></div>', plans, count=1, flags=re.S)
-    plans = plans.replace('<div class="plans">', '<div class="plans rv">', 1)
     body = f'''<main id="top">
 <section class="phero">
   <canvas id="hsky" aria-hidden="true"></canvas>
@@ -631,21 +651,50 @@ def pricing_page(s):
     <ul class="hchecks"><li>{ic("Check","i14")}Try Pro free for 14 days</li><li>{ic("Check","i14")}No card needed</li></ul>
   </div>
 </section>
-{plans}
-<section class="sec"><div class="wrap"><div class="sec-head"><div><h2>Everything in each plan</h2></div><div><p>Prices are per seat a month, billed yearly. Monthly billing costs 20% more.</p></div></div>{table}</div></section>
-{faq_html(PRICING_FAQ)}
-{finale_html(s, ['Start free.', 'Pick a plan', 'when it clicks.'], 'Try Pro free for 14 days. No card needed.')}</main>
+{AX.pricing_html('Pick the plan that fits your team', more=False)}
+<section class="sec" id="compare"><div class="wrap"><div class="sec-head"><div><h2>Everything in each plan</h2></div><div><p>Prices are per seat a month, billed yearly. Monthly billing costs 20% more.</p></div></div>{table}</div></section>
+{AX.faq_html(PRICING_FAQ)}
+{AX.end_html('Start free.', 'Pick a plan when it clicks.', '/pricing')}</main>
 '''
     out = shell_html(s, 'Pricing: Omniscient', 'Omniscient pricing per seat, with Otto and the AI included. Free seats for viewers, Starter $19, Pro $49, Business $99, billed yearly. Try Pro free for 14 days.', '/pricing/', body)
-    open(os.path.join(ROOT, 'pricing', 'index.html'), 'w').write(out)
+    out = out.replace('<link rel="stylesheet" href="/assets/omni.css">', '<link rel="stylesheet" href="/assets/omni.css">\n<link rel="stylesheet" href="/assets/feature-demo.css">', 1)
+    open(os.path.join(ROOT, 'pricing', 'index.html'), 'w').write(with_arrow(out))
+
+HOME_BENTO = ('Platform', 'Everything you need to', 'find, win and keep customers', '',
+              'Prospecting, outreach, calls, email and a CRM that keeps itself current, with Otto working in every part of it.')
+
+def home_page(s):
+    # index.html: the hero from home_src.html, then the shared parts: pinned tabs, bento, pricing, questions, closing panel
+    faq = [(re.sub(r'<span class="pm">.*', '', q), a) for q, a in re.findall(r'<details[^>]*><summary>(.*?)</summary><p>(.*?)</p></details>', cut(s, '<section class="sec" id="faq">', '</section>'))]
+    k, a, hl, rest, line = HOME_BENTO
+    parts = ('\n' + AX.tabs_html(TABS['home'], 'What Omniscient does').replace('<section class="axt"', '<section class="axt" id="product"', 1) + '\n'
+             + AX.bento_html(k, a, hl, rest, line, cards_for('home')) + '\n'
+             + AX.pricing_html() + '\n' + AX.faq_html(faq) + '\n'
+             + AX.end_html('See your whole market', 'from one place.', '') + '\n')
+    i = s.index('<section class="problem" id="problem">'); j = s.index('</main>', i)
+    out = s[:i] + parts + s[j:]
+    out = out.replace('</head>', '<link rel="stylesheet" href="/assets/feature-demo.css">\n<link rel="stylesheet" href="/assets/arrow.css">\n</head>', 1)
+    out = re.sub(r'<script src="/assets/story-motion\.js[^"]*" defer></script>\n', '', out)
+    out = out.replace('</body>', '<script src="/assets/arrow.js" defer></script>\n</body>', 1)
+    # the inline script still carries the old sections' code: skip what has no section now
+    js_i = out.index('<script>\n(() => {'); js = out[js_i:]
+    js = js.replace("by.addEventListener('click', () => setBill(true)); bm.addEventListener('click', () => setBill(false));",
+                    "if (by && bm) { by.addEventListener('click', () => setBill(true)); bm.addEventListener('click', () => setBill(false)); }", 1)
+    orb = cut(js, '/* orbit: three tilted rings', '/* starfield in every black band */')
+    js = js.replace(orb, "let drawOrbitFn = null;\nif (document.getElementById('orbit')) (function(){\n" + orb + "\ndrawOrbitFn = drawOrbit;\n})();\n", 1)
+    js = js.replace("wrap=document.querySelector('.stages');\n  let cur=-1;", "wrap=document.querySelector('.stages'); if(!wrap) return;\n  let cur=-1;", 1)
+    js = js.replace('function frame(t){ drawStars(t); drawOrbit(t);', 'function frame(t){ drawStars(t); if (drawOrbitFn) drawOrbitFn(t);', 1)
+    out = out[:js_i] + js
+    open(os.path.join(ROOT, 'index.html'), 'w').write(out)
 
 if __name__ == '__main__':
     import importlib
     s = home()
     s2 = patch_home(s)
-    if s2 != s: open(os.path.join(ROOT, 'index.html'), 'w').write(s2); s = s2
+    if s2 != s: open(HOME_SRC, 'w').write(s2); s = s2
     build_assets(s)
     build_chrome(s)
+    home_page(s)
     pricing_page(s)
     batches = sys.argv[1:] or ['context', 'otto', 'ecosystem', 'teams', 'company', 'platform']
     for b in batches:
