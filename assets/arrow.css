@@ -127,6 +127,93 @@
   .axt-copy>*,.axt-pts li,.axt-panel,.axt-win{transition:none!important}
 }
 
+/* ================================================================ the teams section ("Powering the world's best GTM teams")
+   A row of tabs on top of a framed box: the picked tab is filled, the last tab is the dark Start free link. The box holds
+   the team's words on the left and its scene in the black cosmic panel on the right (.axt-panel and .axt-win above). */
+.axi{position:relative;padding-block:140px 24px;--ax-ink:#0a0a0a;--ax-body:#171717;--ax-dim:#6b6b6b;--ax-g:#8a8a8a;--ax-faint:#a3a3a3;--ax-line:#e8e8e6;--ax-line-l:#f1f1ef;
+  --ax-ease:cubic-bezier(.22,1,.36,1);--ax-ring:0 0 0 1px rgba(0,0,0,.08),0 1px 2px rgba(0,0,0,.05);
+  --fd-ink:#0a0a0a;--fd-body:#171717;--fd-mute:#6c6c6d;--fd-faint:#a3a3a3;--fd-line:#ebebeb;--fd-line-l:#f2f2f2;--fd-canvas:#fafafa;--fd-hover:#f5f5f5;
+  --fd-ease:cubic-bezier(.22,1,.36,1);--fd-step:.26s;
+  --fd-ring:0 0 0 1px rgba(0,0,0,.06),0 1px 1px -.5px rgba(0,0,0,.04),0 3px 3px -1.5px rgba(0,0,0,.02),0 12px 12px -6px rgba(0,0,0,.02)}
+.axi-head{max-width:780px;margin-bottom:48px}
+.axi-row{display:flex;align-items:stretch}
+.axi-tabs{flex:1;min-width:0;display:flex}
+.axi-tab{all:unset;box-sizing:border-box;position:relative;flex:1 1 auto;min-width:0;display:flex;align-items:center;gap:10px;height:58px;padding:0 18px;margin-right:-1px;
+  border:1px solid var(--ax-line);border-bottom:0;background:#fff;color:var(--ax-dim);font:500 15px/1.2 var(--sans,Inter,system-ui,sans-serif);letter-spacing:-.01em;white-space:nowrap;cursor:pointer;
+  transition:background-color .2s,color .2s}
+.axi-tab:first-child{border-top-left-radius:18px}
+.axi-tab>i{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#fff;box-shadow:var(--ax-ring);color:var(--ax-ink);
+  transition:transform .45s cubic-bezier(.34,1.56,.64,1),background-color .2s,color .2s}
+.axi-tab::after{content:"";position:absolute;left:18px;right:18px;bottom:0;height:2px;border-radius:2px;background:var(--ax-ink);transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ax-ease)}
+.axi-tab:hover{background:#fafaf9;color:var(--ax-ink)}
+.axi-tab:hover>i{transform:rotate(-8deg) scale(1.1)}
+.axi-tab:hover::after{transform:scaleX(.3)}
+.axi-tab[aria-selected="true"]{background:#f4f4f2;color:var(--ax-ink)}
+.axi-tab[aria-selected="true"]>i{background:#0a0a0a;color:#fff;box-shadow:none}
+.axi-tab[aria-selected="true"]::after{transform:scaleX(1)}
+.axi-tab:focus-visible{outline:2px solid var(--ax-ink);outline-offset:-4px;border-radius:12px 12px 0 0}
+.axi-try{flex:none;display:flex;align-items:center;gap:6px;height:58px;padding:0 26px;border-top-right-radius:18px;background:#0a0a0a;color:#fff;
+  font:500 15px/1 var(--sans,Inter,system-ui,sans-serif);letter-spacing:-.01em;white-space:nowrap;text-decoration:none;transition:background-color .2s}
+.axi-try svg{width:15px;height:15px;transition:transform .3s var(--ax-ease)}
+.axi-try:hover{background:#262626}
+.axi-try:hover svg{transform:translateX(3px)}
+.axi-try:focus-visible{outline:2px solid var(--ax-ink);outline-offset:3px}
+.axi-box{display:grid;border:1px solid var(--ax-line);border-radius:0 0 22px 22px;background:#fff;overflow:hidden}
+/* every pane sits in the same cell, so the box keeps the tallest pane's height and nothing jumps on a switch */
+.axi-pane{grid-area:1/1;min-width:0;display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr)}
+.axi-pane:not(.is-on){visibility:hidden;pointer-events:none}
+.axi-pane:focus-visible{outline:2px solid var(--ax-ink);outline-offset:-4px;border-radius:0 0 20px 20px}
+.axi-copy{align-self:center;min-width:0;padding:56px clamp(28px,4vw,60px)}
+.axi-k{display:inline-flex;align-items:center;gap:8px;margin:0 0 16px;font-size:13.5px;font-weight:500;color:var(--ax-dim)}
+.axi-k i{width:7px;height:7px;border-radius:50%;background:var(--ax-ink)}
+.axi-h{margin:0;font-weight:500;font-size:clamp(32px,3.4vw,48px);line-height:1.04;letter-spacing:-.045em;color:var(--ax-ink);text-wrap:balance}
+.axi-p{margin:20px 0 0;max-width:44ch;font-size:16.5px;line-height:1.58;color:var(--ax-dim);text-wrap:pretty}
+.axi-pts{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:11px}
+.axi-pts li{display:flex;align-items:center;gap:11px;font-size:15px;font-weight:500;line-height:1.35;color:var(--ax-body)}
+.axi-pts i{flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:#0a0a0a;color:#fff}
+.axi-pts i svg{width:11px;height:11px}
+.axi-more{margin-top:30px}
+.axi-art{display:flex;min-width:0;min-height:540px;padding:8px;border-left:1px solid var(--ax-line)}
+/* nothing in the window ends in an ellipsis: long cells wrap instead */
+.axi .fd-tb th,.axi .fd-tb td,.axi .fd-row .t b,.axi .fd-row .t small,.axi .fd-field b,.axi .fd-used em{white-space:normal;text-overflow:clip;overflow-wrap:break-word}
+/* switching: the words rise in one after another, the panel settles and the window slides into its corner */
+@keyframes axi-up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes axi-panel{from{opacity:0;transform:translateY(24px) scale(.985)}to{opacity:1;transform:none}}
+@keyframes axi-win{from{transform:translate(24px,24px)}to{transform:none}}
+.axi-pane.is-in .axi-copy>*,.axi-pane.is-in .axi-pts li{animation:axi-up .5s var(--ax-ease) both}
+.axi-pane.is-in .axi-copy>:nth-child(2){animation-delay:.05s}
+.axi-pane.is-in .axi-copy>:nth-child(3){animation-delay:.1s}
+.axi-pane.is-in .axi-copy>ul{animation:none}
+.axi-pane.is-in .axi-pts li:nth-child(1){animation-delay:.15s}
+.axi-pane.is-in .axi-pts li:nth-child(2){animation-delay:.2s}
+.axi-pane.is-in .axi-pts li:nth-child(3){animation-delay:.25s}
+.axi-pane.is-in .axi-copy>:nth-child(5){animation-delay:.3s}
+.axi-pane.is-in .axt-panel{animation:axi-panel .6s var(--ax-ease) both}
+@media (min-width:901px){.axi-pane.is-in .axt-win{animation:axi-win .85s var(--ax-ease) .06s both}}
+@media (max-width:900px){
+  .axi{padding-block:104px 16px}
+  .axi-head{margin-bottom:32px}
+  .axi-row{flex-direction:column;gap:8px;margin-bottom:10px}
+  .axi-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .axi-tab{height:auto;min-height:52px;padding:10px 12px;margin:0;gap:9px;border:0;border-radius:14px;box-shadow:0 0 0 1px var(--ax-line);white-space:normal;font-size:14.5px}
+  .axi-tab:first-child{border-top-left-radius:14px}
+  .axi-tab:last-child:nth-child(odd){grid-column:1/-1}
+  .axi-tab::after{left:14px;right:14px;bottom:5px}
+  .axi-tab{padding-bottom:12px}
+  .axi-tab:focus-visible{border-radius:14px}
+  .axi-try{justify-content:center;height:52px;border-radius:999px}
+  .axi-box{border-radius:18px}
+  .axi-pane{grid-template-columns:minmax(0,1fr)}
+  .axi-pane:focus-visible{border-radius:16px}
+  .axi-copy{padding:36px 22px 30px}
+  .axi-art{min-height:420px;border-left:0;border-top:1px solid var(--ax-line);padding:6px}
+}
+@media (prefers-reduced-motion:reduce){
+  .axi-tab,.axi-tab>i,.axi-tab::after,.axi-try,.axi-try svg{transition:none!important}
+  .axi-tab:hover>i{transform:none}
+  .axi-pane.is-in *,.axi-pane.is-in .axt-panel{animation:none!important}
+}
+
 /* ================================================================ the bento */
 .axb{padding-block:140px 40px}
 .axb-head{max-width:780px;margin-bottom:52px}

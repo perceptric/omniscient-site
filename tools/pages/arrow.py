@@ -60,6 +60,31 @@ def tabs_html(tabs, label='What Omniscient does'):
             f'<div class="axt-prog" aria-label="Tabs">{bars}</div></div></div></div></section>')
 
 
+# ---------------------------------------------------------------- the teams section
+def teams_html(teams, title="Powering the world's best GTM teams"):
+    """One tab per team (icon and name) on top of a framed box; the box holds the team's words on the left and its scene
+    in a black panel on the right. The last tab is the dark Start free link. Tabs switch on click and arrow keys
+    (assets/arrow.js). Shown on every landing page except the /for/ team pages."""
+    tabs, panes = '', ''
+    for i, t in enumerate(teams):
+        n = i + 1
+        sel = 'true' if i == 0 else 'false'
+        tabs += (f'<button type="button" role="tab" class="axi-tab" id="axi-t{n}" aria-controls="axi-p{n}" aria-selected="{sel}"'
+                 f'{"" if i == 0 else " tabindex=\"-1\""}><i>{ic(t["icon"], "i14")}</i><span>{t["name"]}</span></button>')
+        pts = ''.join(f'<li><i>{ic("Check", "i12")}</i>{x}</li>' for x in t['pts'])
+        panes += (f'<div class="axi-pane{" is-on" if i == 0 else ""}" role="tabpanel" id="axi-p{n}" aria-labelledby="axi-t{n}" tabindex="0">'
+                  f'<div class="axi-copy"><p class="axi-k"><i></i>Use cases</p><h3 class="axi-h">{t["name"]}</h3>'
+                  f'<p class="axi-p">{t["p"]}</p><ul class="axi-pts">{pts}</ul>'
+                  f'{btn("See " + t["name"].lower(), t["href"], "dark", cls="axi-more")}</div>'
+                  f'<div class="axi-art"><div class="axt-panel" aria-hidden="true">{_window(t["scene"])}</div></div></div>')
+    go = f'<a class="axi-try" href="{SIGNUP}">Start free<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3.5 4.5 4.5L6 12.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>'
+    return (f'<section class="axi" data-axi aria-labelledby="axi-h"><div class="wrap">'
+            f'<div class="axi-head"><h2 class="ax-h2" id="axi-h">{html.escape(title, False)}</h2>'
+            f'<p class="ax-lede">Founders, sales, marketing, customer success and agencies all run their work in Omniscient. Pick a team to see how.</p></div>'
+            f'<div class="axi-ui"><div class="axi-row"><div class="axi-tabs" role="tablist" aria-label="Teams">{tabs}</div>{go}</div>'
+            f'<div class="axi-box">{panes}</div></div></div></section>')
+
+
 # ---------------------------------------------------------------- small UIs for the bento cards
 def img(name, s=18):
     src = LOGOS[name][0]
