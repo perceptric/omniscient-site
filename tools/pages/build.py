@@ -86,7 +86,6 @@ def nav_html():
     <nav class="links" aria-label="Main">
       <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-product">Product{chev}</button>
       <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-sol">Solutions{chev}</button>
-      <a href="/#teams">Customers</a>
       <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-res">Resources{chev}</button>
       <a href="/pricing/">Pricing</a>
     </nav>
@@ -448,7 +447,7 @@ def arrow_parts(P, name):
 def page(s, P):
     P = merge(P)
     slug = P['slug']; _, name, line, icon, group = BY[slug]
-    crumbs = {'Context': ('Product', '/#product'), 'Otto': ('Product', '/#product'), 'Ecosystem': ('Product', '/#product'), 'Platform': ('Product', '/#product'), 'Use cases': ('Solutions', '/#teams'), 'Teams': ('Teams', '/#teams'), 'Trust': ('Security', '/security/')}[group]
+    crumbs = {'Context': ('Product', '/#product'), 'Otto': ('Product', '/#product'), 'Ecosystem': ('Product', '/#product'), 'Platform': ('Product', '/#product'), 'Use cases': ('Solutions', '/#product'), 'Teams': ('Teams', '/#product'), 'Trust': ('Security', '/security/')}[group]
     hero = P['hero']
     if hero.startswith('<div class="vis">'):
         hero = '<div class="horizon phz"><div class="planet" aria-hidden="true"></div>' + hero[len('<div class="vis">'):]
