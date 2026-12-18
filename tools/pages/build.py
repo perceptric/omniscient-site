@@ -147,6 +147,7 @@ PAGE_CSS = r'''
 .pcopy ul{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:12px}
 .pcopy li{display:flex;align-items:flex-start;gap:10px;font-size:15px;line-height:1.45;color:#3b3b3b}
 .pcopy li svg{flex:none;width:16px;height:16px;margin-top:2px;color:var(--ink)}
+.pcopy .pmore{margin-top:28px}
 .pband{padding-block:120px}
 .pband .big{margin-top:0}
 .pts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:88px;border-top:1px solid rgba(255,255,255,.1)}
@@ -403,7 +404,8 @@ def problem_html(sw):
 
 def panels_html(band):
     # three panels in dots, as in "Introducing a new species" on the home page
-    figs = ''.join(f'<figure class="panel rv"><canvas data-dfig="{k+1}" aria-hidden="true"></canvas><figcaption><b>{b}</b><span>{t}</span></figcaption></figure>' for k, (i, b, t) in enumerate(band['pts'][:3]))
+    # a point may bring its own picture as a fourth item (the Prospecting page does); otherwise the dot drawing
+    figs = ''.join(f'<figure class="panel rv">{a[0] if a else f"<canvas data-dfig=\"{k+1}\" aria-hidden=\"true\"></canvas>"}<figcaption><b>{b}</b><span>{t}</span></figcaption></figure>' for k, (i, b, t, *a) in enumerate(band['pts'][:3]))
     return f'<section class="cosmos species"><canvas class="sky" aria-hidden="true"></canvas><div class="wrap"><h2 class="sec-title duo">{band["h"]}</h2><div class="figs">{figs}</div></div></section>'
 
 def stats_html(st):
@@ -427,7 +429,8 @@ def page(s, P):
     for k, r in enumerate(P['rows']):
         pts = ''.join(f'<li>{ic("Check")}<span>{x}</span></li>' for x in r.get('pts', []))
         rows += (f'<div class="prow{" flip" if k % 2 else ""}"><div class="pcopy rv">{f'<p class="peye">{r["k"]}</p>' if P.get('eyebrows') and r.get('k') else ''}<h2>{'' if P.get('eyebrows') else f'<span class="num">{k+1}.</span> '}{r["h"]}</h2><p class="lede">{r["p"]}</p>'
-                 + (f'<ul>{pts}</ul>' if pts else '') + f'</div><div class="rv">{r["v"]}</div></div>')
+                 + (f'<ul>{pts}</ul>' if pts else '') + (f'<a class="btn lg fd-more pmore" href="{r["more"][1]}">{r["more"][0]} {ic("ChevronRight", "i14")}</a>' if r.get('more') else '')
+                 + f'</div><div class="rv">{r["v"]}</div></div>')
     extra = re.sub(r'<div class="mono-row[^"]*"[^>]*>.*?</div>', '', P.get('extra', ''))
     hero = P['hero']
     if hero.startswith('<div class="vis">'):
@@ -474,6 +477,10 @@ def page(s, P):
         out = out.replace('<script src="/assets/omni.js" defer></script>', '<script src="/assets/omni.js" defer></script>\n<script src="/assets/product-motion.js" defer></script>', 1)
     # the closing banner on every page, and the feature demo where the page has one (assets/feature-demo.*)
     out = out.replace('<link rel="stylesheet" href="/assets/omni.css">', '<link rel="stylesheet" href="/assets/omni.css">\n<link rel="stylesheet" href="/assets/feature-demo.css">', 1)
+    if 'data-pa' in body:
+        # a page with its own pictures (assets/prospect-art.*)
+        out = out.replace('<link rel="stylesheet" href="/assets/feature-demo.css">', '<link rel="stylesheet" href="/assets/feature-demo.css">\n<link rel="stylesheet" href="/assets/prospect-art.css">', 1)
+        out = out.replace('<script src="/assets/omni.js" defer></script>', '<script src="/assets/omni.js" defer></script>\n<script src="/assets/prospect-art.js" defer></script>', 1)
     if slug in DEMOS:
         out = out.replace('<script src="/assets/omni.js" defer></script>', '<script src="/assets/omni.js" defer></script>\n<script src="/assets/feature-demo.js" defer></script>', 1)
     d = os.path.join(ROOT, slug); os.makedirs(d, exist_ok=True)

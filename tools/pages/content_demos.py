@@ -130,16 +130,82 @@ def s_update(label='Update'):
 
 
 # ---------------------------------------------------------------- Platform
+# Prospecting has its own three scenes: Describe, Save (on a click), Signals.
+def lead(n, name, mail, co, g, k):
+    return (f'<div class="fd-lead fd-x fd-l" style="--k:{k}">{face(n, True)}<span class="t"><b>{name}</b>'
+            f'<small class="fd-x fd-mail" style="--k:{k + .7}">{mail}</small></span><span class="co">{co}</span>'
+            f'<span class="fd-x fd-pop g" style="--k:{k + 1.1}">{grade(g)}</span></div>')
+
+
+def p_describe():
+    s = Scene('Describe', cr('Otto', 'Find leads'))
+    ask(s, 'Heads of sales at US fintech companies with 50 to 200 people, new in the role this year.')
+    used(s, 3, 'search plan, people search, CRM check')
+    say(s, 'My plan: heads and VPs of sales, fintech, United States, 50 to 200 people, started in the last 12 months.')
+    k = s.take(1)
+    s.add(f'<div class="fd-count fd-x" style="--k:{k}"><span><b>1,240 people</b> match</span><span class="r">1,096 with a work email</span>'
+          f'<div class="fd-meter" style="--k:{k}"><i style="--to:.88"></i></div></div>')
+    k = s.take(1)
+    rws = [('amara', 'Amara Okafor', 'amara@palletcloud.com', 'Pallet Cloud', 'A'),
+           ('diego', 'Diego Ruiz', 'diego.ruiz@verda.io', 'Verda Robotics', 'A'),
+           ('jordan', 'Jordan Blake', 'jblake@atlascargo.com', 'Atlas Cargo', 'B'),
+           ('theo', 'Theo Kim', 'theo@northwind.health', 'Northwind Health', 'A')]
+    body = ''.join(lead(n, a, m, c, g, s.take(1)) for n, a, m, c, g in rws)
+    s.add(f'<div class="fd-card fd-x" style="--k:{k}"><div class="fd-card-h">{ic("Radar", "i14")}Leads<span class="r">Send safety grade, A to F</span></div>{body}</div>')
+    acts(s, ['Pick leads to save', 'Change the plan'])
+    return s
+
+
+def p_save():
+    s = Scene('Save', cr('Otto', 'Find leads', 'Save'))
+    say(s, 'Pick the leads you want. I save them only when you click.')
+    k = s.take(1)
+    rws = [('amara', 'Amara Okafor', 'VP Sales, Pallet Cloud', True), ('diego', 'Diego Ruiz', 'Head of Sales, Verda Robotics', True),
+           ('sam', 'Sam Patel', 'VP Revenue, Northwind Health', None), ('jordan', 'Jordan Blake', 'Sales Director, Atlas Cargo', True)]
+    body = ''
+    for n, a, sub, pick in rws:
+        if pick:
+            kk = s.take(1)
+            cb = f'<span class="fd-cb"><i class="fd-x fd-pop" style="--k:{kk}">{ic("Check", "i12")}</i></span>'
+            r = grade('A' if n != 'jordan' else 'B')
+        else:
+            cb = '<span class="fd-cb off"></span>'
+            r = tag('Already in your CRM')
+        body += f'<div class="fd-row">{cb}{face(n, True)}<span class="t"><b>{a}</b><small>{sub}</small></span><span class="r">{r}</span></div>'
+    s.add(f'<div class="fd-card fd-x" style="--k:{k}"><div class="fd-card-h">{ic("Users", "i14")}Pick who to save<span class="r">3 picked</span></div>{body}</div>')
+    k = s.take(3)
+    cur = '<svg viewBox="0 0 24 24"><path d="M5 3l14 8-6 1.6L10 19z"/></svg>'
+    s.add(f'<div class="fd-acts fd-x" style="--k:{k}"><span class="pri fd-press fd-click" style="--p:{k + 2.4}">{ic("Check", "i14")}Save 3 people'
+          f'<i class="fd-cur" style="--k:{k}">{cur}</i></span><span>Cancel</span></div>')
+    k = s.take(1); s.take(1)
+    s.add(f'<div class="fd-card fd-x fd-pop" style="--k:{k}">'
+          f'<div class="fd-row fd-x fd-l" style="--k:{k + .5}">{ic_box("Users")}<span class="t"><b>3 people added to People</b><small>Work emails filled in, each graded A to F</small></span><span class="r">{tag("New", "g")}</span></div>'
+          f'<div class="fd-row fd-x fd-l" style="--k:{k + 1}">{ic_box("Building")}<span class="t"><b>3 companies added to Companies</b><small>Industry, size and location filled in</small></span><span class="r">{tag("New", "g")}</span></div></div>')
+    toast(s, 'Saved 3 people and 3 companies')
+    return s
+
+
+def p_signals():
+    s = Scene('Signals', cr('People', 'Signals'))
+    k = s.take(1)
+    items = [(face('rina', True), 'Rina Sato moved to Pallet Cloud', 'Was Head of Ops at Harbor &amp; Pine, a customer', tag('Job change', 'p'), '2h'),
+             (face('diego', True), 'Diego Ruiz is now VP Sales', 'Promoted at Verda Robotics', tag('New role', 'b'), '5h'),
+             (ic_box('Building'), 'Atlas Cargo is hiring 4 sellers', 'Account executives in Austin and Denver', tag('Hiring', 'o'), '1d'),
+             (face('leo', True), 'Leo Brandt joined Northwind Health', 'Head of Marketing, was at Corva', tag('Job change', 'p'), '2d')]
+    body = ''
+    for lead_, t, sub, tg, when in items:
+        kk = s.take(1)
+        body += f'<div class="fd-feed fd-x fd-drop" style="--k:{kk}">{lead_}<span class="t"><b>{t}</b><small>{sub}</small></span><span class="r">{tg}<small>{when}</small></span></div>'
+    s.add(f'<div class="fd-card fd-x" style="--k:{k}"><div class="fd-card-h"><span class="fd-live"></span>Signals on saved leads<span class="r">Checked every two weeks</span></div><div class="fd-feedb">{body}</div></div>')
+    say(s, 'Rina bought from you at Harbor &amp; Pine. <b>Pallet Cloud</b> is now a warm lead, and she is the right first person to reach.')
+    acts(s, ['Add Rina to a workflow', 'Open Pallet Cloud'])
+    return s
+
+
 page('product/prospecting', 'Prospecting', 'Describe your buyer.', 'Get the list with work emails.',
-     'Tell Otto who you want to reach. He shows his plan and a few sample leads, then builds the full list and saves it to your CRM.',
+     'Tell Otto who you want to reach. He shows his plan and a sample, builds the full list with work emails, and saves the leads you pick to your CRM.',
      [('Radar', 'Plain words, no filters to learn'), ('Mail', 'Work emails with a send safety grade'), ('Bell', 'Job changes and hiring on every lead')],
-     [s_find('Find heads of sales at fintech companies in the US with 50 to 200 people.',
-             'My plan: heads and VPs of sales, fintech, United States, 50 to 200 people. Here are <b>8 sample leads</b> to check the fit.',
-             [[who('amara', 'Amara Okafor'), 'Pallet Cloud', 'VP Sales, 120 people'],
-              [who('diego', 'Diego Ruiz'), 'Verda Robotics', 'Head of Sales, new in role'],
-              [who('jordan', 'Jordan Blake'), 'Atlas Cargo', 'Sales Director, hiring sellers']]),
-      s_save(24),
-      s_signals()])
+     [p_describe(), p_save(), p_signals()])
 
 page('product/find-leads', 'Find leads', 'Ask for your buyers.', 'Otto brings back the list.',
      'Say the role, industry, size or place in your own words. Otto finds the people who fit and marks the ones already in your CRM.',

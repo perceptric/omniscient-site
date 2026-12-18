@@ -1241,6 +1241,7 @@ body.cosmic .tm-stage .tm-win{border-radius:14px 0 0 0!important}
 .pcopy ul{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:12px}
 .pcopy li{display:flex;align-items:flex-start;gap:10px;font-size:15px;line-height:1.45;color:#3b3b3b}
 .pcopy li svg{flex:none;width:16px;height:16px;margin-top:2px;color:var(--ink)}
+.pcopy .pmore{margin-top:28px}
 .pband{padding-block:120px}
 .pband .big{margin-top:0}
 .pts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:88px;border-top:1px solid rgba(255,255,255,.1)}
