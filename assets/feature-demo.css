@@ -226,3 +226,7 @@ html:not(.js) .fd-x.fd-go{display:none}
 .fd-card-h .r{white-space:nowrap}
 .fd-used{min-width:0;white-space:nowrap}
 .fd-used em{min-width:0;overflow:hidden;text-overflow:ellipsis}
+
+/* round 38: the window sits in from the top and left and runs off the right and bottom, fading out */
+.fd-art{padding:clamp(20px,3.6vw,52px) 0 0 clamp(20px,3.6vw,52px);overflow:hidden}
+.fd-win{border-radius:14px 0 0 0}

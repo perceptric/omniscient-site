@@ -1204,6 +1204,14 @@ body.cosmic .tm-grid{gap:80px;margin-top:96px}
 .mm-eco a{padding:6px 10px;border-radius:999px;font-size:13.5px;color:var(--ink);transition:background .15s}
 .mm-eco a:hover{background:#f4f4f2}
 @media (max-width:900px){.mm-fams{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* round 38: the window sits in from the top and left of its panel and runs off the right and bottom, fading out (as Arrowsterr) */
+body.cosmic .vis,html.pm body.cosmic .prow .pm-stage{padding:clamp(20px,3.6vw,52px) 0 0 clamp(20px,3.6vw,52px)!important;overflow:hidden}
+body.cosmic .vis .vis-in,html.pm body.cosmic .prow .pm-stage .vis-in{padding:0!important}
+body.cosmic .vis .fit{border-radius:0;overflow:visible}
+body.cosmic .vis .win,body.cosmic .bt .shot>.win,body.cosmic .bt .shot>.app{border-radius:14px 0 0 0!important}
+body.cosmic .bt .shot{padding:24px 0 0 24px;margin-right:-12px}
+body.cosmic .tm-stage{padding:clamp(20px,3.6vw,52px) 0 0 clamp(20px,3.6vw,52px)!important}
+body.cosmic .tm-stage .tm-win{border-radius:14px 0 0 0!important}
 
 /* product menu: Otto banner over the four platform families (tools/pages/build.py) */
 .mm-prod{left:50%;right:auto;width:min(1040px,calc(100vw - 48px));transform:translate(-50%,-6px)}
