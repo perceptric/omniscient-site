@@ -130,7 +130,7 @@ COPY = {
 
 'product/find-leads': dict(
   h1="Pipeline on demand",
-  lede="Describe your ideal customer in a sentence. Otto searches millions of people and companies, explains why each one fits, and saves only the ones you choose.",
+  lede="Describe your ideal customer in a sentence. Otto searches 808M+ professionals in 249 countries, explains why each one fits, and saves only the ones you choose.",
   swap=dict(h="Prospecting is a strategy decision. It deserves better than an afternoon of filters.", p="Your team knows exactly who it wants to sell to. Otto turns that intent into a qualified list in about a minute.",
     old=["Hours spent tuning search filters", "Export, clean, re-import, repeat", "Leads that arrive without an email", "Outreach to accounts you already own"],
     new=["One sentence becomes a qualified list", "Saved straight into the CRM", "Work emails found for you", "Existing relationships flagged"]),
@@ -144,7 +144,7 @@ COPY = {
     ('Radar', 'Qualified lists', 'Describe the buyer and get a list with work emails.'),
     ('Building', 'Account expansion', 'Find decision makers and lookalikes of your best customers.'),
     ('Check', 'Saved on your call', 'Nothing enters the CRM without your click.')]),
-  faq=[("Where do the leads come from?", "From a data provider with millions of people and companies. Each result shows why it matches what you asked for."),
+  faq=[("Where do the leads come from?", "From MoltSets data: 808M+ professionals and 130M validated business emails in 249 countries. Each result shows why it matches what you asked for."),
        ("Does Otto add leads by himself?", "No. Otto shows you the list, and you pick who to save. Nothing goes into your CRM without your click."),
        ("Does it use LinkedIn?", "No. Otto never reads LinkedIn in the background. To save someone from LinkedIn, use the Chrome extension while you're on their profile."),
        ("How many leads can I find?", "Lead searches use credits from your plan. Pro and Business plans include more each month.")]),

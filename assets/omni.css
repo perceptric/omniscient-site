@@ -1405,6 +1405,14 @@ body.cosmic .pr-it p svg{flex:none;margin-top:4px;color:#5fc79a}
 body.cosmic .sec-title.duo{color:#7f7f84}
 body.cosmic .sec-title.duo span{color:#f4f4f1}
 body.cosmic .prows{padding-top:110px}
+.pstats{padding-block:110px 20px}
+.pstat-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.pstat{display:flex;flex-direction:column;gap:14px;min-width:0;min-height:240px;padding:32px 30px;border-radius:16px;background:var(--glass,rgba(255,255,255,.03));box-shadow:var(--glass-sh,inset 0 0 0 1px rgba(255,255,255,.08))}
+.pstat b{font-weight:500;font-size:clamp(52px,6vw,84px);line-height:.95;letter-spacing:-.055em;color:#f6f6f3}
+.pstat span{font-size:17px;line-height:1.4;color:#9a9a9e}
+.peye{margin:0;font-size:14px;color:#8f8f94;letter-spacing:-.005em}
+.peye+h2{margin-top:12px!important}
+@media (max-width:900px){.pstat-g{grid-template-columns:1fr}.pstat{min-height:0}}
 body.cosmic .prow+.prow{border-top-color:rgba(255,255,255,.08)}
 body.cosmic .pcopy h2{color:#f4f4f1;max-width:20ch}
 body.cosmic .pcopy h2 .num{color:#6f6f74;font-variant-numeric:tabular-nums}

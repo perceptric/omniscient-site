@@ -41,7 +41,7 @@ dict(slug='product/find-leads',
   title='Find leads: lead lists, just by asking | Omniscient',
   desc='Describe the buyer you want in plain words. Otto builds a lead list with emails, finds people at a company, or finds lookalikes of your best customers.',
   h1='Lead lists, just by asking',
-  lede='Describe the buyer you want in plain words. Otto searches millions of people and companies, shows why each one fits, and saves the ones you pick.',
+  lede='Describe the buyer you want in plain words. Otto searches 808M+ professionals in 249 countries, shows why each one fits, and saves the ones you pick.',
   hero=vis(shell('ask', head('Sparkles', 'Ask Otto', acts=False) + '<div class="dbody" style="padding:26px 40px 110px"><div style="max-width:680px;margin:0 auto;display:flex;flex-direction:column;gap:20px">'
       + um('Founders of fast-growing software companies in San Francisco', skill='Find leads')
       + om(p('Founders and CEOs at San Francisco software companies hiring for sales.'), p('<b style="font-weight:500">5 leads</b>, 4 with a work email', 'color:var(--t3);font-size:13px;margin-top:-4px'), leads_card([lrow('KS', 'Karri Saarinen', 'Founder, Linear', 'In CRM'), lrow('IZ', 'Ivan Zhao', 'Co-founder, Notion', ''), lrow('DA', 'Dario Amodei', 'Founder, Anthropic', ''), lrow('GR', 'Guillermo Rauch', 'CEO, Vercel', ''), lrow('SA', 'Sam Altman', 'Co-founder, Airbnb', '')], '5 found', 'Save 4'))
@@ -60,7 +60,7 @@ dict(slug='product/find-leads',
     ('Radar', 'Lead lists', 'Describe the buyer and get a list with emails.'),
     ('Building', 'Lookalike companies', 'Find more companies like your best customers.'),
     ('Briefcase', 'Job changes', 'Know when a champion moves to a new company.')]),
-  faq=[('Where do the leads come from?', 'From a data provider with millions of people and companies. Results are checked and shown with why each one fits.'),
+  faq=[('Where do the leads come from?', 'From MoltSets data: 808M+ professionals and 130M validated business emails in 249 countries. Results are checked and shown with why each one fits.'),
        ('Does Otto save leads on his own?', 'No. Otto shows the list, and you pick who to save. Nothing lands in your CRM without your click.'),
        ('Does it use LinkedIn?', 'No. Otto never reads LinkedIn in the background. To save someone from LinkedIn, use the Chrome extension on their profile.'),
        ('How many leads can I find?', 'Lead searches use credits from your plan. Pro and Business plans include more each month.')],

@@ -166,6 +166,111 @@ if('IntersectionObserver' in window) SKIES.forEach(k=>new IntersectionObserver(e
 })();
 
 
+let drawOrbitFn = null;
+if (document.getElementById('orbit')) (function(){
+/* orbit: three tilted rings, sources evenly spaced, depth behind the core */
+const orbit = document.getElementById('orbit');
+const OW = 1160, OH = 600, CX = 580, CY = 300;
+const RINGS = [{rx:270,ry:92},{rx:405,ry:138},{rx:540,ry:184}];
+const ocv = {back:orbit.querySelector('.ocv.back'), front:orbit.querySelector('.ocv.front')};
+const og = {}; let od = 1;
+function sizeOrbit(){ od = Math.min(2, devicePixelRatio || 1); for (const k in ocv){ ocv[k].width = OW*od; ocv[k].height = OH*od; og[k] = ocv[k].getContext('2d'); } }
+sizeOrbit();
+const chips = [...orbit.querySelectorAll('.ochip')].map(el => ({el, r:+el.dataset.r, k:+el.dataset.k, a:+el.dataset.a*Math.PI/180, w:0, h:0}));
+const onRing = (r, a) => [CX + r.rx*Math.cos(a), CY + r.ry*Math.sin(a)];
+// planets: each source rides one, shaded from the sun's side as it turns
+const PLANETS = [
+  {r:9, c:['#9a9893','#6d6b67']},                        // a rocky world
+  {r:11, c:['#e8d9b5','#b8a37a']},                       // pale and cloudy
+  {r:12, c:['#4f7fb8','#244a73'], land:'#6f8f5c'},       // blue with land
+  {r:10, c:['#c2653f','#7d3520']},                       // red and dusty
+  {r:19, c:['#d9b98c','#a07a52'], bands:['#e8d2ad','#b48a5f','#f0e2c6','#9c7350']}, // banded giant
+  {r:16, c:['#e6d4a3','#b39c6a'], bands:['#efe2bd','#c8b07c'], ring:1},             // ringed giant
+  {r:13, c:['#a9dfe6','#5f9eaa']},                       // pale cyan ice giant
+  {r:13, c:['#4a6fe0','#233c8f']}                        // deep blue ice giant
+];
+let bs = 3; const brnd = () => ((bs = (bs*16807) % 2147483647) / 2147483647);
+const BELT = Array.from({length:170}, () => ({a: brnd()*Math.PI*2, o:(brnd()-.5)*46, r:.5 + brnd()*1.1, al:.25 + brnd()*.55}));
+function drawPlanet(g, x, y, r, P, lx, ly, t){
+  if (P.ring){ g.save(); g.translate(x,y); g.rotate(-0.32); g.strokeStyle = 'rgba(230,214,170,.55)'; g.lineWidth = r*0.22; g.beginPath(); g.ellipse(0,0,r*2.05,r*0.62,0,Math.PI,Math.PI*2); g.stroke(); g.restore(); }
+  g.save(); g.beginPath(); g.arc(x,y,r,0,7); g.clip();
+  const base = g.createLinearGradient(x, y-r, x, y+r); base.addColorStop(0, P.c[0]); base.addColorStop(1, P.c[1]); g.fillStyle = base; g.fillRect(x-r, y-r, r*2, r*2);
+  if (P.bands){ P.bands.forEach((b, i) => { g.fillStyle = b; g.globalAlpha = .55; g.fillRect(x-r, y - r + (i*2+1)*r/(P.bands.length+.5) - r*0.12 + Math.sin(t*0.0004 + i)*0.6, r*2, r*0.26); }); g.globalAlpha = 1; }
+  if (P.land){ g.fillStyle = P.land; g.globalAlpha = .8; [[-.3,-.2,.42],[.35,.25,.3],[.05,.5,.22]].forEach(([u,v,s]) => { g.beginPath(); g.ellipse(x+u*r + ((t*0.002) % (r*2)) - r*.2, y+v*r, s*r, s*r*.7, .4, 0, 7); g.fill(); }); g.globalAlpha = 1; }
+  // light from the sun, then night on the far side
+  const hl = g.createRadialGradient(x+lx*r*.5, y+ly*r*.5, 0, x+lx*r*.5, y+ly*r*.5, r*1.1); hl.addColorStop(0,'rgba(255,248,230,.45)'); hl.addColorStop(1,'rgba(255,248,230,0)'); g.fillStyle = hl; g.fillRect(x-r, y-r, r*2, r*2);
+  const sh = g.createLinearGradient(x+lx*r*.15, y+ly*r*.15, x-lx*r, y-ly*r); sh.addColorStop(0,'rgba(0,0,0,0)'); sh.addColorStop(.55,'rgba(0,0,0,.82)'); sh.addColorStop(1,'rgba(0,0,0,.95)'); g.fillStyle = sh; g.fillRect(x-r, y-r, r*2, r*2);
+  g.restore();
+  g.strokeStyle = 'rgba(255,240,215,.35)'; g.lineWidth = 1; g.beginPath(); g.arc(x, y, r-.5, Math.atan2(ly,lx)-1.2, Math.atan2(ly,lx)+1.2); g.stroke();
+  if (P.ring){ g.save(); g.translate(x,y); g.rotate(-0.32); g.strokeStyle = 'rgba(230,214,170,.7)'; g.lineWidth = r*0.22; g.beginPath(); g.ellipse(0,0,r*2.05,r*0.62,0,0,Math.PI); g.stroke(); g.restore(); }
+}
+function drawRing(g, r, front, t){
+  const N = 180;
+  for (let i = 0; i < N; i++){
+    const a0 = i/N*Math.PI*2, a1 = (i+1)/N*Math.PI*2, s = Math.sin((a0+a1)/2);
+    if ((s > 0) !== front) continue;
+    const [x0,y0] = onRing(r,a0), [x1,y1] = onRing(r,a1);
+    g.strokeStyle = `rgba(255,255,255,${(0.05 + 0.3*(s+1)/2).toFixed(3)})`;
+    g.beginPath(); g.moveTo(x0,y0); g.lineTo(x1,y1); g.stroke();
+  }
+}
+function drawComet(g, r, a, front, len){
+  for (let j = 0; j < 40; j++){
+    const b = a - j*len/40, s = Math.sin(b); if ((s > 0) !== front) continue;
+    const [x,y] = onRing(r,b), f = 1 - j/40, dep = 0.55 + 0.45*(s+1)/2;
+    g.fillStyle = `rgba(255,255,255,${(f*f*0.9*dep).toFixed(3)})`;
+    g.beginPath(); g.arc(x, y, (j ? 1.6*f : 2.4)*dep + .3, 0, 7); g.fill();
+  }
+  if (Math.sin(a) > 0 === front){ const [x,y] = onRing(r,a); const gl = g.createRadialGradient(x,y,0,x,y,14); gl.addColorStop(0,'rgba(255,255,255,.55)'); gl.addColorStop(1,'rgba(255,255,255,0)'); g.fillStyle = gl; g.fillRect(x-14,y-14,28,28); }
+}
+function drawOrbit(t){
+  const ob = orbit.getBoundingClientRect(); if (t > 1000 && (ob.bottom < -200 || ob.top > innerHeight + 200)) return;
+  const T = reduce ? 0 : t, spin = T*0.00005;
+  const B = og.back, F = og.front;
+  [B,F].forEach(g => { g.setTransform(od,0,0,od,0,0); g.clearRect(0,0,OW,OH); g.lineWidth = 1; });
+  // light behind the core: soft glow, horizon flare, slow rays
+  const glow = B.createRadialGradient(CX,CY,0,CX,CY,360); glow.addColorStop(0,'rgba(255,226,170,.22)'); glow.addColorStop(.35,'rgba(255,190,120,.06)'); glow.addColorStop(1,'rgba(0,0,0,0)');
+  B.fillStyle = glow; B.fillRect(0,0,OW,OH);
+  const fl = B.createLinearGradient(0,0,OW,0); fl.addColorStop(0,'rgba(255,255,255,0)'); fl.addColorStop(.5,'rgba(255,255,255,.55)'); fl.addColorStop(1,'rgba(255,255,255,0)');
+  B.fillStyle = fl; B.fillRect(0, CY-.5, OW, 1);
+  const fl2 = B.createLinearGradient(0,CY-260,0,CY+260); fl2.addColorStop(0,'rgba(255,255,255,0)'); fl2.addColorStop(.5,'rgba(255,255,255,.28)'); fl2.addColorStop(1,'rgba(255,255,255,0)');
+  B.fillStyle = fl2; B.fillRect(CX-.5, CY-260, 1, 520);
+  B.save(); B.translate(CX,CY);
+  for (let i = 0; i < 12; i++){
+    B.rotate(Math.PI/6);
+    const rg = B.createLinearGradient(0,0,330,0); rg.addColorStop(0,'rgba(255,255,255,.05)'); rg.addColorStop(1,'rgba(255,255,255,0)');
+    B.fillStyle = rg; B.beginPath(); B.moveTo(0,0); B.lineTo(330,-14); B.lineTo(330,14); B.closePath(); B.fill();
+  }
+  B.restore();
+  // rings: back halves behind the core, front halves over it
+  RINGS.forEach(r => { drawRing(B, r, false, T); drawRing(F, r, true, T); });
+  // comets: two per ring, opposite each other
+  // an asteroid belt on the middle ring, turning slowly
+  BELT.forEach(b => {
+    const a = b.a + T*0.000035, r = RINGS[1], x = CX + (r.rx + b.o)*Math.cos(a), y = CY + (r.ry + b.o*0.34)*Math.sin(a), s = Math.sin(a), g = s > 0 ? F : B;
+    g.fillStyle = `rgba(255,255,255,${(b.al*(0.35 + 0.65*(s+1)/2)).toFixed(3)})`; g.beginPath(); g.arc(x, y, b.r, 0, 7); g.fill();
+  });
+  // sources: 4 on the inner ring, 4 on the outer ring offset by 45 degrees, all turning together
+  chips.forEach(c => {
+    if (!c.w){ const sc = orbit.getBoundingClientRect().width/OW; orbit.classList.toggle('small', sc < .55); c.boost = sc < .55 ? Math.min(2.4, .62/sc) : 1; c.w = c.el.offsetWidth; c.h = c.el.offsetHeight; }
+    const a = c.a + T*(c.r ? 0.000045 : 0.00008);
+    const [x,y] = onRing(RINGS[c.r], a), s = Math.sin(a), d = (s+1)/2;
+    const P = PLANETS[c.r ? 4 + c.k : c.k], pr = P.r*1.45*(0.82 + 0.3*d), dx = CX - x, dy = CY - y, dl = Math.hypot(dx, dy) || 1;
+    drawPlanet(s > 0 ? F : B, x, y, pr, P, dx/dl, dy/dl, T);
+    c.el.style.transformOrigin = 'center top'; c.el.style.transform = `translate(${(x - c.w/2).toFixed(1)}px,${(y + pr + 7).toFixed(1)}px) scale(${((0.9 + 0.1*d)*c.boost).toFixed(3)})`;
+    c.el.style.opacity = (0.72 + 0.28*d).toFixed(3);
+    c.el.style.zIndex = s > 0 ? 9 : 3;
+    // a spark flows from each source into the core
+    const f = reduce ? .5 : ((T*0.00028 + c.k*0.25 + c.r*0.125) % 1), px = x + (CX-x)*f, py = y + (CY-y)*f;
+    const g = s > 0 && f < .55 ? F : B, al = Math.sin(f*Math.PI)*0.85;
+    g.fillStyle = `rgba(255,255,255,${al.toFixed(3)})`; g.beginPath(); g.arc(px, py, 1.8, 0, 7); g.fill();
+  });
+}
+addEventListener('resize', () => { chips.forEach(c => c.w = 0); });
+
+
+drawOrbitFn = drawOrbit;
+})();
 /* the night sky behind the whole page: three depths of stars that drift with the scroll, slow twinkle,
    a shooting star now and then. One fixed canvas, drawn only while the tab is visible. */
 (function(){
@@ -208,9 +313,9 @@ document.querySelectorAll('.rv').forEach(r=>{ let k=0; r.querySelectorAll(STAGGE
     document.querySelectorAll('.note[data-y]').forEach(n=>n.textContent=y?n.dataset.y:n.dataset.m); };
   by.addEventListener('click',()=>set(true)); bm.addEventListener('click',()=>set(false)); })();
 faces();
-function resizeAll(){ layoutFits(); initStars(); drawStars(performance.now()); }
+function resizeAll(){ layoutFits(); initStars(); drawStars(performance.now()); if (drawOrbitFn) drawOrbitFn(performance.now()); }
 resizeAll();
 let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(resizeAll, 120); });
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(resizeAll);
-if (!reduce){ const loop = t => { drawStars(t); requestAnimationFrame(loop); }; requestAnimationFrame(loop); }
+if (!reduce){ const loop = t => { drawStars(t); if (drawOrbitFn) drawOrbitFn(t); requestAnimationFrame(loop); }; requestAnimationFrame(loop); }
 })();

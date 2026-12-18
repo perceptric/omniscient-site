@@ -268,6 +268,14 @@ body.cosmic .pr-it p svg{flex:none;margin-top:4px;color:#5fc79a}
 body.cosmic .sec-title.duo{color:#7f7f84}
 body.cosmic .sec-title.duo span{color:#f4f4f1}
 body.cosmic .prows{padding-top:110px}
+.pstats{padding-block:110px 20px}
+.pstat-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.pstat{display:flex;flex-direction:column;gap:14px;min-width:0;min-height:240px;padding:32px 30px;border-radius:16px;background:var(--glass,rgba(255,255,255,.03));box-shadow:var(--glass-sh,inset 0 0 0 1px rgba(255,255,255,.08))}
+.pstat b{font-weight:500;font-size:clamp(52px,6vw,84px);line-height:.95;letter-spacing:-.055em;color:#f6f6f3}
+.pstat span{font-size:17px;line-height:1.4;color:#9a9a9e}
+.peye{margin:0;font-size:14px;color:#8f8f94;letter-spacing:-.005em}
+.peye+h2{margin-top:12px!important}
+@media (max-width:900px){.pstat-g{grid-template-columns:1fr}.pstat{min-height:0}}
 body.cosmic .prow+.prow{border-top-color:rgba(255,255,255,.08)}
 body.cosmic .pcopy h2{color:#f4f4f1;max-width:20ch}
 body.cosmic .pcopy h2 .num{color:#6f6f74;font-variant-numeric:tabular-nums}
@@ -303,6 +311,7 @@ def build_assets(s):
       cut(js, '/* hero starlight', '/* nav: mega menus').replace("querySelectorAll('.wrap h1,.hero-form,.hlive,.hlede,.hpill,.hchecks')", "querySelectorAll('.wrap h1,.hero-form,.hlive,.hlede,.hpill,.hchecks,.plede,.pchip,.pcrumb')"),
       cut(js, '/* nav: mega menus', '/* hero email field'),
       cut(js, '/* finale: reveal and its own starfield */', '/* loop */'),
+      "let drawOrbitFn = null;\nif (document.getElementById('orbit')) (function(){\n" + cut(js, '/* orbit: three tilted rings', '/* starfield in every black band */') + "\ndrawOrbitFn = drawOrbit;\n})();",
       cut(js, '/* the night sky behind the whole page', '/* sticky feature story */'),
     ]
     out = ("/* Shared runtime for the product and team pages, cut from index.html by tools/pages/build.py. */\n(() => {\n"
@@ -326,11 +335,11 @@ document.querySelectorAll('.rv').forEach(r=>{ let k=0; r.querySelectorAll(STAGGE
     document.querySelectorAll('.note[data-y]').forEach(n=>n.textContent=y?n.dataset.y:n.dataset.m); };
   by.addEventListener('click',()=>set(true)); bm.addEventListener('click',()=>set(false)); })();
 faces();
-function resizeAll(){ layoutFits(); initStars(); drawStars(performance.now()); }
+function resizeAll(){ layoutFits(); initStars(); drawStars(performance.now()); if (drawOrbitFn) drawOrbitFn(performance.now()); }
 resizeAll();
 let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(resizeAll, 120); });
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(resizeAll);
-if (!reduce){ const loop = t => { drawStars(t); requestAnimationFrame(loop); }; requestAnimationFrame(loop); }
+if (!reduce){ const loop = t => { drawStars(t); if (drawOrbitFn) drawOrbitFn(t); requestAnimationFrame(loop); }; requestAnimationFrame(loop); }
 })();
 ''')
     open(os.path.join(ROOT, 'assets', 'omni.js'), 'w').write(out)
@@ -366,7 +375,7 @@ def related(slugs, n=5):
 
 def faq_html(items, n='4.0'):
     det = ''.join(f'<details{" open" if k==0 else ""}><summary>{q}<span class="pm">{ic("Plus","i14")}</span></summary><p>{a}</p></details>' for k, (q, a) in enumerate(items))
-    return f'<section class="sec" id="faq"><div class="wrap faq"><div class="side"><h2>Questions, answered</h2><p>Still curious? <a href="{DEMO}" style="text-decoration:underline">Book a demo</a> and we\'ll walk you through it.</p></div><div>{det}</div></div></section>'
+    return f'<section class="sec" id="faq"><div class="wrap faq"><div class="side"><h2>Frequently Asked Questions</h2><p>Still curious? <a href="{DEMO}" style="text-decoration:underline">Book a demo</a> and we\'ll walk you through it.</p></div><div>{det}</div></div></section>'
 
 def merge(P):
     try:
@@ -409,6 +418,18 @@ def panels_html(band):
     figs = ''.join(f'<figure class="panel rv"><canvas data-dfig="{k+1}" aria-hidden="true"></canvas><figcaption><b>{b}</b><span>{t}</span></figcaption></figure>' for k, (i, b, t) in enumerate(band['pts'][:3]))
     return f'<section class="cosmos species"><canvas class="sky" aria-hidden="true"></canvas><div class="wrap"><h2 class="sec-title duo">{band["h"]}</h2><div class="figs">{figs}</div></div></section>'
 
+def stats_html(st):
+    # big numbers in cards, as on Unify's data page
+    if not st: return ''
+    title, items = st
+    cards = ''.join(f'<div class="pstat rv"><b>{n}</b><span>{a}<br>{b}</span></div>' for n, a, b in items)
+    return f'<section class="sec pstats"><div class="wrap"><h2 class="sec-title">{title}</h2><div class="pstat-g">{cards}</div></div></section>'
+
+def omni_html(s):
+    # the home page's Omniscience section, orbit and all
+    i = s.index('<section class="cosmos" id="omniscience"')
+    return s[i:s.index('</section>', i) + 10]
+
 def page(s, P):
     P = merge(P)
     slug = P['slug']; _, name, line, icon, group = BY[slug]
@@ -417,7 +438,7 @@ def page(s, P):
     rows = ''
     for k, r in enumerate(P['rows']):
         pts = ''.join(f'<li>{ic("Check")}<span>{x}</span></li>' for x in r.get('pts', []))
-        rows += (f'<div class="prow{" flip" if k % 2 else ""}"><div class="pcopy rv"><h2><span class="num">{k+1}.</span> {r["h"]}</h2><p class="lede">{r["p"]}</p>'
+        rows += (f'<div class="prow{" flip" if k % 2 else ""}"><div class="pcopy rv">{f'<p class="peye">{r["k"]}</p>' if P.get('eyebrows') and r.get('k') else ''}<h2>{'' if P.get('eyebrows') else f'<span class="num">{k+1}.</span> '}{r["h"]}</h2><p class="lede">{r["p"]}</p>'
                  + (f'<ul>{pts}</ul>' if pts else '') + f'</div><div class="rv">{r["v"]}</div></div>')
     extra = re.sub(r'<div class="mono-row[^"]*"[^>]*>.*?</div>', '', P.get('extra', ''))
     hero = P['hero']
@@ -448,10 +469,12 @@ def page(s, P):
   <div class="widebox pshot rv">{hero}</div>
   {works}
 </section>
+{stats_html(P.get('stats'))}
 {problem}
 {panels_html(P['band'])}
 <section class="sec prows"><div class="wrap"><h2 class="sec-title">{title}</h2>{rows}</div></section>
 {extra}
+{omni_html(s) if P.get('omni') else ''}
 {faq_html(P["faq"])}
 {related(P["rel"])}
 {finale_html(s, P.get("fin"), P.get("fin_p"))}</main>
