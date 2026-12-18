@@ -2,6 +2,7 @@
 # and the three use case pages (Outbound, Inbound, Expansion).
 # The product shots are reused from the feature pages, so they always match them.
 import content_otto, content_context, content_ecosystem, content_teams
+import art_prospecting as art
 
 _ALL = {P['slug']: P for m in (content_otto, content_context, content_ecosystem, content_teams) for P in m.PAGES}
 hero = lambda slug: _ALL[slug]['hero']
@@ -22,25 +23,28 @@ dict(slug='product/prospecting', eyebrows=True, omni=True,
   rows_title='Prospecting, from first search to first touch',
   rows=[
     dict(k='Agentic prospecting', h='Prospect in a single chat', p='Describe who you are looking for: role, industry, company size, location and recent moves. Otto turns it into a search plan, shows you 8 sample leads to check the fit, then runs the full list. Each lead comes with the reason it matches, and people already in your CRM are marked, so you never reach out twice.',
-      pts=['Plain words, no filters to learn', 'The reasoning behind every match', 'Existing contacts flagged before you save'], v=shot('product/find-leads', 0)),
+      pts=['Plain words, no filters to learn', 'The reasoning behind every match', 'Existing contacts flagged before you save'], v=art.row_plan()),
     dict(k='Accounts and lookalikes', h='Go deep on the accounts that matter', p='Name a company and get the decision makers you should talk to. Point Otto at your best customers and he finds companies that look like them, by industry, size and location. Build your whole market or a short target list in the same chat.',
-      v=shot('product/find-leads', 1)),
+      v=art.row_accounts()),
     dict(k='Buying signals', h='Reach out when the timing is right', p='Omniscient watches every saved contact for job changes, new roles and hiring, and spots the company behind a website form fill. When a past champion moves to a new company, you hear about it first, and their new company becomes your next warm lead.',
-      pts=['Job changes, checked every two weeks', 'New roles and hiring', 'The company behind each form fill'], v=shot('product/clean-data', 2)),
+      pts=['Job changes, checked every two weeks', 'New roles and hiring', 'The company behind each form fill'], v=art.row_job()),
     dict(k='Contact data', h='Work emails, filled in for you', p='Pick the leads you want and they land in People and Companies with work emails and company details filled in. Each address gets a send safety grade from A to F, so you know which ones are safe to email. Addresses that belong to someone else are dropped, and nothing saves until you click.',
       pts=['Work emails from 130M validated addresses', 'A to F send safety grade on each email', 'Company details filled in'],
-      v=shot('product/find-leads', 2)),
+      v=art.row_mail()),
     dict(k='Chrome extension', h='Save anyone you find on the web', p='Browsing a profile, a company page or a search? The Chrome extension saves what you are looking at in one click, up to 10 people at a time, and shows their record beside the page.',
-      v=shot('product/chrome-extension', 0)),
+      v=art.row_ext()),
+    dict(k='Outreach workflows', h='Turn saved leads into a first touch', p='Add the leads you saved to a workflow. Emails go out from each rep\'s own mailbox and texts from your texting number, both from your team\'s own templates. LinkedIn steps land in the rep\'s To do, and the rep sends them on LinkedIn by hand. Every reply comes back to one Replies list, and the workflow stops for that person.',
+      pts=['Email from each rep\'s own mailbox', 'LinkedIn steps in the rep\'s To do, sent by hand', 'Texts from your team\'s templates', 'Every reply in one Replies list'],
+      more=('See Outreach', '/product/outreach/'), v=art.row_workflow()),
   ],
   band=dict(k='Prospecting', h='<span>Your next customers already exist.</span> Ask for them.', pts=[
-    ('Radar', 'Lead lists', 'Describe the buyer and get a list with work emails.'),
-    ('Building', 'Lookalike companies', 'Find more companies like your best customers.'),
-    ('Briefcase', 'Buying signals', 'Job changes, new roles and hiring, on every lead.')]),
+    ('Radar', 'Lead lists', 'Describe the buyer and get a list with work emails.', art.card_lists()),
+    ('Building', 'Lookalike companies', 'Find more companies like your best customers.', art.card_lookalikes()),
+    ('Briefcase', 'Buying signals', 'Job changes, new roles and hiring, on every lead.', art.card_signals())]),
   faq=[('Where does the lead data come from?', 'Otto searches a global database of 808M+ professional profiles and 130M validated business emails across 249 countries, then fills in work emails for the leads you save. Lead data stays inside Omniscient.'),
        ('Which buying signals does Omniscient track?', 'Job changes, new roles, hiring, and the company a website form came from. Job changes are checked every two weeks on every saved contact.'),
        ('Does anything save on its own?', 'No. Otto shows the plan and a sample first, and leads save only when you click.'),
-       ('Can I start outreach right after saving?', 'Yes. Add saved leads to a workflow and the first email goes out from the owner\'s mailbox, in your team\'s words.')],
+       ('Can I start outreach right after saving?', 'Yes. Add saved leads to a workflow with email, text and LinkedIn steps. Emails go out from the owner\'s mailbox in your team\'s words, LinkedIn steps go to the rep\'s To do for them to send by hand, and every reply lands in Replies.')],
   fin=['From prompt', 'to pipeline,', 'in one chat.'], fin_p='Find your buyers, save them with work emails and start outreach without leaving Omniscient. Try Pro free for 14 days.',
   rel=['product/outreach', 'product/find-leads', 'product/chrome-extension']),
 
