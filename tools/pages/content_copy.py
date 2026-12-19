@@ -314,7 +314,7 @@ COPY = {
   faq=[("Is Omniscient a fit before we hire salespeople?", "Yes. Founders run sales in Omniscient themselves, then add their first reps to the same workspace when they're ready."),
        ("How long does setup take?", "Most founders are up and running the same afternoon. Connect Gmail and your calendar, import your list, and Otto takes it from there."),
        ("Will it send emails for me?", "No. Otto writes drafts. You send them from your own inbox, so every email sounds like you."),
-       ("What does it cost?", "Paid plans start at $19 per seat a month, billed yearly, and you can try Pro free for 14 days with no card. Teammates who only view or log data can use free seats.")]),
+       ("What does it cost?", "Free is $0 for 2 people and 500 records. Paid plans start at $12 per seat a month, billed yearly, and you can try Pro free for 14 days with no card.")]),
 
 'for/sales': dict(
   h1="More selling time. A forecast you can stand behind.",

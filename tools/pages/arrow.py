@@ -202,12 +202,12 @@ def bento_html(kicker, a, hl, rest, line, cards, ctas=None):
 # ---------------------------------------------------------------- pricing
 PLANS = [
     # name, yearly, monthly, line, button, href, features, popular
-    ('Starter', 19, 23, 'For reps who want notes and drafts done for them.', 'Choose Starter', SIGNUP,
-     ['Everything in Free', 'Meeting notes from Meet and Zoom', 'Follow-up email drafts', 'Ask Otto, fast answers', '2 automated skills'], False),
-    ('Pro', 49, 59, 'For teams that run their whole pipeline in Omniscient.', 'Start free trial', SIGNUP,
-     ['Everything in Starter', 'Pipeline board and forecast', 'Otto fills fields with proof', 'Meeting prep briefs', '5 automated skills', 'Add Free teammates'], True),
-    ('Business', 99, 119, 'For sales leaders who coach and forecast.', 'Talk to sales', DEMO,
-     ['Everything in Pro', 'Deal review and call coaching', 'MEDDICC and BANT from calls', 'Admin controls', '15 automated skills'], False),
+    ('Starter', 12, 15, 'For reps who want notes and drafts done for them.', 'Choose Starter', SIGNUP,
+     ['Everything in Free', 'Unlimited records and teammates', 'Ask Otto, fast answers', 'Meeting notes from Meet and Zoom', 'Follow-up email drafts', '2 agents'], False),
+    ('Pro', 39, 47, 'For teams that find leads and run their pipeline in Omniscient.', 'Start free trial', SIGNUP,
+     ['Everything in Starter', 'Find 1,000 leads a month per seat', 'Smart answers', 'Pipeline board and forecast', 'Otto fills fields with proof', 'Meeting prep briefs', '5 agents'], True),
+    ('Business', 79, 95, 'For sales leaders who coach and forecast.', 'Talk to sales', DEMO,
+     ['Everything in Pro', 'Find 2,500 leads a month per seat', 'Think harder answers', 'Deal review and call coaching', 'MEDDICC from calls', 'Admin controls', '15 agents'], False),
 ]
 
 
@@ -232,7 +232,7 @@ def pricing_html(title='Plans that grow with your team', more=True):
             f'<div class="axp-cycle" role="group" aria-label="Billing period"><button type="button" data-cycle="m" aria-pressed="false">Monthly</button>'
             f'<button type="button" data-cycle="y" aria-pressed="true">Yearly <span>Save 20%</span></button></div></div>'
             f'<div class="axp-grid">{cards}</div>'
-            f'<div class="axp-free"><span class="ax-ico">{ic("Users", "i14")}</span><div><b>Free seats, $0</b><span>For teammates who only need email and meetings captured. Comes with any workspace that has a Pro or Business seat.</span></div>{btn("Start free", SIGNUP, "line")}</div>'
+            f'<div class="axp-free"><span class="ax-ico">{ic("Users", "i14")}</span><div><b>Free, $0 for as long as you like</b><span>2 people, 500 records, email and calendar sync, workflows from your own mailbox and the Chrome extension. Otto is not included.</span></div>{btn("Start free", SIGNUP, "line")}</div>'
             f'<p class="axp-fine">21 to 50 seats get 10% off. 51 to 100 seats get 20% off. {link}</p>'
             f'</div></section>')
 
@@ -243,7 +243,7 @@ GENERAL_FAQ = [
     ('How long does setup take?', 'Most teams are running the same afternoon. Connecting Gmail, Outlook, your calendar, Slack or HubSpot is one click each. No API keys.'),
     ('Can I bring my data from HubSpot or Salesforce?', 'Yes. Import from your old CRM or a CSV file. Omniscient finds duplicates and merges them, and you can undo any merge.'),
     ('Does Omniscient send messages on LinkedIn?', 'Never. LinkedIn steps go to the rep\'s To do and the rep sends them by hand. The Chrome extension only saves the page you are on when you click.'),
-    ('How does billing work?', 'You pay per seat, and every paid seat includes Otto. Yearly billing costs about 20% less than monthly. Teammates who only need email and meetings captured can use Free seats.'),
+    ('How does billing work?', 'You pay per seat, and every paid seat includes Otto. Yearly billing costs about 20% less than monthly. Free stays free for 2 people and 500 records, without Otto.'),
     ('Can I delete or export my data?', 'Yes. Everything you create can be deleted, and any list exports to CSV.'),
 ]
 

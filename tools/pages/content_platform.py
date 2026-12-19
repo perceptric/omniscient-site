@@ -178,7 +178,7 @@ dict(slug='solutions/outbound', eyebrows=True, omni=True,
   faq=[('Who is this for?', 'Founders, SDRs and sales teams who run their own outbound and want leads, sending and the CRM in one place.'),
        ('Can Omniscient replace my outbound stack?', 'Omniscient covers finding leads, sending email, reading replies and tracking deals. Many teams use it in place of a separate lead tool, sender and CRM.'),
        ('Does Otto write the emails?', 'No. Your team writes the templates. Otto finds the leads and builds the workflow.'),
-       ('How much does it cost?', 'Plans start at $19 per seat a month, billed yearly. Sending mailboxes are billed per mailbox.')],
+       ('How much does it cost?', 'Plans start at $12 per seat a month, billed yearly. Sending mailboxes are billed per mailbox.')],
   fin=['From prompt', 'to pipeline,', 'in one place.'], fin_p='Find leads, send your first campaign and book meetings from one platform. Try Pro free for 14 days.',
   rel=['product/prospecting', 'product/outreach', 'for/founders']),
 

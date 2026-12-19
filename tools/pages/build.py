@@ -591,39 +591,40 @@ def build_chrome(s):
 # ---------- the Pricing page, in the same style ----------
 CMP = [
   ('Capture and records', [
+    ('People in the workspace', '2', 'No limit', 'No limit', 'No limit'),
+    ('Records (people and companies)', '500', 'No limit', 'No limit', 'No limit'),
     ('Gmail, Outlook and calendar capture', 1, 1, 1, 1),
-    ('Search, view and share records', 1, 1, 1, 1),
-    ('People, companies and the activity timeline', 1, 1, 1, 1),
-    ('Record pages, tables and notes', 0, 1, 1, 1),
+    ('Record pages, tables, notes and tasks', 1, 1, 1, 1),
+    ('Chrome extension', 1, 1, 1, 1),
     ('Custom fields and saved views', 0, 0, 1, 1)]),
+  ('Outreach', [
+    ('Workflows and outbound email from your own mailbox', 1, 1, 1, 1),
+    ('Otto writes workflow emails', 0, 1, 1, 1),
+    ('Leads Otto finds per seat a month', 0, 0, '1,000', '2,500')]),
   ('Otto and AI', [
-    ('Ask Otto, fast answers', 0, 'No limit', 'No limit', 'No limit'),
-    ('Smart answers per seat a month', 0, 0, '150', '300'),
-    ('"Think harder" answers per seat a month', 0, 0, '20', '50'),
+    ('Ask Otto, fast answers', 0, 1, 1, 1),
+    ('Smart answers', 0, 0, 1, 1),
+    ('"Think harder" answers', 0, 0, 0, 1),
     ('Follow-up email drafts', 0, 1, 1, 1),
-    ('Otto fills fields with proof, plus a Suggestions inbox', 0, 0, 1, 1),
-    ('AI columns', 0, 0, 1, 1),
-    ('Automated skills', 0, '2', '5', '15'),
-    ('Workspace-wide AI instructions', 0, 0, 0, 1)]),
+    ('Otto fills fields with proof', 0, 0, 1, 1),
+    ('Agents', 0, '2', '5', '15')]),
   ('Meetings', [
     ('Meeting notes from Meet and Zoom transcripts', 0, 1, 1, 1),
     ('Meeting prep briefs', 0, 0, 1, 1),
-    ('MEDDICC and BANT filled in from calls', 0, 0, 0, 1)]),
+    ('MEDDICC filled in from calls', 0, 0, 0, 1)]),
   ('Pipeline and reporting', [
-    ('Daily digest', 0, 1, 1, 1),
     ('Pipeline board and forecast', 0, 0, 1, 1),
-    ('Slack alerts and digest', 0, 0, 1, 1),
-    ('Deal review, rep scorecards and call coaching', 0, 0, 0, 1),
-    ('Dashboards from a sentence', 0, 0, 0, 1)]),
+    ('Deal review and call coaching', 0, 0, 0, 1)]),
   ('Team and admin', [
-    ('Add Free teammates who view or log data', 0, 0, 1, 1),
+    ('Add Free teammates to a paid workspace', 0, 0, 1, 1),
     ('Admin controls', 0, 0, 0, 1)]),
 ]
 
 PRICING_FAQ = [
   ('Do I have to leave my current CRM?', 'No. Connect your inbox and calendar and run Omniscient next to it. When you are ready, we move your companies, people, deals and notes over from HubSpot, Salesforce, Pipedrive or Attio for you.'),
-  ('Who gets a Free seat?', 'Teammates who only view records or log their own email and meetings. Free seats come with a workspace that has at least one Pro or Business seat.'),
-  ('Is the AI really included?', 'Yes. Every paid seat includes Otto. Fast answers have no limit, and Pro and Business add a monthly pool of smart and "Think harder" answers shared across the workspace. When a pool runs out, fast answers keep working until the next month.'),
+  ('What do I get on Free?', 'Free is $0 for as long as you like, for up to 2 people and 500 records. It includes email and calendar sync, workflows from your own mailbox and the Chrome extension. Otto is not included after the 14-day trial.'),
+  ('How many leads can Otto find?', 'The 14-day trial includes 100 leads. Pro includes 1,000 leads a month per seat and Business includes 2,500, shared across the workspace.'),
+  ('Is the AI really included?', 'Yes. Every paid seat includes Otto. Starter has fast answers, Pro adds smart answers, and Business adds "Think harder" answers.'),
   ('Does a bot join my calls?', 'Only if you want one. Omniscient reads the transcripts Google Meet, Zoom and Teams already create. The call recording add-on sends a notetaker when you would rather Omniscient record the call.'),
   ('Can Omniscient send follow-up emails for me?', 'Otto writes drafts that you send from your own inbox. Workflows can also send follow-ups from your team\'s own templates, from each owner\'s mailbox, and a reply stops the run.'),
   ('What if Otto gets something wrong?', 'Every value Otto suggests shows the quote it came from, and it waits for you to accept or skip it. Values a person typed are never changed, and you can undo any change.'),
@@ -635,7 +636,7 @@ def pricing_page(s):
     rows = ''
     for g, items in CMP:
         rows += f'<tr class="grp"><th colspan="5">{g}</th></tr>' + ''.join(f'<tr><th>{n}</th>{cell(a)}{cell(b)}{cell(c)}{cell(d)}</tr>' for n, a, b, c, d in items)
-    table = (f'<div class="cmpt rv"><table><thead><tr><th></th><th>Free<small>$0</small></th><th>Starter<small>$19</small></th><th class="pop">Pro<small>$49</small></th><th>Business<small>$99</small></th></tr></thead><tbody>{rows}</tbody></table></div>')
+    table = (f'<div class="cmpt rv"><table><thead><tr><th></th><th>Free<small>$0</small></th><th>Starter<small>$12</small></th><th class="pop">Pro<small>$39</small></th><th>Business<small>$79</small></th></tr></thead><tbody>{rows}</tbody></table></div>')
     body = f'''<main id="top">
 <section class="phero">
   <canvas id="hsky" aria-hidden="true"></canvas>
@@ -656,7 +657,7 @@ def pricing_page(s):
 {industries_part('pricing')}{AX.faq_html(PRICING_FAQ)}
 {AX.end_html('Start free.', 'Pick a plan when it clicks.', '/pricing')}</main>
 '''
-    out = shell_html(s, 'Pricing: Omniscient', 'Omniscient pricing per seat, with Otto and the AI included. Free seats for viewers, Starter $19, Pro $49, Business $99, billed yearly. Try Pro free for 14 days.', '/pricing/', body)
+    out = shell_html(s, 'Pricing: Omniscient', 'Omniscient pricing per seat, with Otto and the AI included. Free for 2 people, Starter $12, Pro $39, Business $79, billed yearly. Try Pro free for 14 days.', '/pricing/', body)
     out = out.replace('<link rel="stylesheet" href="/assets/omni.css">', '<link rel="stylesheet" href="/assets/omni.css">\n<link rel="stylesheet" href="/assets/feature-demo.css">', 1)
     open(os.path.join(ROOT, 'pricing', 'index.html'), 'w').write(with_arrow(out))
 

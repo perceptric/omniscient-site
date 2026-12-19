@@ -388,7 +388,7 @@ page('product/knowledge', 'Knowledge', 'Teach Otto your business.', 'Every answe
           (ic_box('Globe'), 'tryomniscient.com/security', 'Link', '')], head='Knowledge', right='3 sources'),
           rows(s, [(ic_box('Upload', True), 'Brand voice.pdf', 'Added just now', tag('Ready', 'g'))], each=False), s)[-1])(Scene('Teach', cr('Knowledge'))),
       (lambda s: (ask(s, 'Hey Otto, what would 400 seats cost on Pro, paid yearly?'), used(s, 1, 'read knowledge'),
-          say(s, '400 seats on Pro come to <b>$19,600 a month</b>, billed yearly.', 'From <b>Pricing 2026</b>, section "Pro"'),
+          say(s, '400 seats on Pro come to <b>$15,600 a month</b>, billed yearly.', 'From <b>Pricing 2026</b>, section "Pro"'),
           acts(s, ['Open Pricing 2026', 'Draft a reply']), s)[-1])(Scene('Answer', cr('Otto', 'Ask'))),
       (lambda s: (bubble(s, '<b>Diego Ruiz</b><br>What would 400 seats cost us?'),
           say(s, 'Draft in your team\'s voice, with prices from <b>Pricing 2026</b>. Review it and send it from your inbox.'),
