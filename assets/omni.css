@@ -1284,6 +1284,58 @@ body.cosmic .tm-stage .tm-win{border-radius:14px 0 0 0!important}
 .mm-eco a:hover{transform:translateY(-1px)}
 @media (prefers-reduced-motion:reduce){.mm-otto,.mm-ft,.mm-ft i,.mm-i,.mm-eco a,.mm-ol>svg:first-child,.mm-fl a::after,.mm-i b::after{transition:none!important}.mm-otto:hover,.mm-ft:hover,.mm-ft:hover i,.mm-i:hover,.mm-eco a:hover,.mm-otto:hover .mm-ol>svg:first-child{transform:none}}
 
+/* product menu: Otto banner over the four platform families (tools/pages/build.py) */
+.mm-prod{left:50%;right:auto;width:min(1040px,calc(100vw - 48px));transform:translate(-50%,-6px)}
+.mm-prod.on{transform:translate(-50%,0)}
+.mm-prod .mm-in{display:flex;flex-direction:column;gap:8px}
+.mm-otto{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;min-height:112px;padding:20px 22px;border-radius:12px;overflow:hidden;background:#0a0a0a radial-gradient(120% 140% at 85% 0%,rgba(150,165,255,.28),rgba(10,10,10,0) 60%);color:#f4f4f1;transition:transform .25s cubic-bezier(.22,1,.36,1)}
+.mm-otto:hover{transform:translateY(-1px)}
+.mm-ol{display:flex;align-items:center;gap:10px;font-weight:500;font-size:20px;letter-spacing:-.02em}
+.mm-ol svg{width:22px;height:22px}
+.mm-ol .mm-ar{width:16px;height:16px;transition:transform .25s cubic-bezier(.22,1,.36,1)}
+.mm-otto:hover .mm-ar{transform:translateX(3px)}
+.mm-os{font-size:13px;line-height:1.4;color:#a8a8a6;max-width:52ch}
+.mm-fams{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.mm-fam{display:flex;flex-direction:column;gap:2px;min-width:0;padding:6px;border-radius:12px;background:#f7f7f5}
+.mm-ft{display:flex;flex-direction:column;gap:4px;padding:12px;border-radius:10px;transition:background .15s}
+.mm-ft:hover{background:#fff}
+.mm-ft i{width:30px;height:30px;margin-bottom:8px;border-radius:50%;background:#0a0a0a;color:#fff;display:grid;place-items:center}
+.mm-ft i svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.mm-otto.mm-otto.mm-otto,.mm-otto.mm-otto.mm-otto .mm-ol{color:#f4f4f1}
+.mm-ft b{font-weight:500;font-size:15px;color:var(--ink);letter-spacing:-.01em;text-wrap:balance}
+.mm-ft span{font-size:13px;line-height:1.4;color:var(--dim);text-wrap:pretty}
+.mm-fl{display:flex;flex-direction:column;padding:0 0 4px}
+.mm-fl a{padding:6px 12px;border-radius:8px;font-size:13.5px;color:var(--dim);transition:background .15s,color .15s}
+.mm-fl a:hover{color:var(--ink);background:#fff}
+.mm-eco{display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding:4px 8px}
+.mm-eco span{margin-right:8px;font-size:13px;color:var(--muted)}
+.mm-eco a{padding:6px 10px;border-radius:999px;font-size:13.5px;color:var(--ink);transition:background .15s}
+.mm-eco a:hover{background:#f4f4f2}
+@media (max-width:900px){.mm-fams{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.mm-p3{width:860px}
+.mm-p3 .mm-in{grid-template-columns:repeat(3,minmax(0,1fr))}
+.mm-p4{width:880px}
+.mm-p4 .mm-in{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mm-hl{display:block;transition:color .15s}
+.mm-hl:hover{color:var(--ink)}
+/* menu hover: each item lifts a little, its icon moves and an arrow slides in (transform, opacity and shadow only) */
+.mm-otto{transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s}
+.mm-otto:hover{transform:translateY(-2px);box-shadow:0 18px 36px -18px rgba(0,0,0,.55)}
+.mm-ol>svg:first-child{transition:transform .5s cubic-bezier(.34,1.56,.64,1)}
+.mm-otto:hover .mm-ol>svg:first-child{transform:rotate(-12deg) scale(1.08)}
+.mm-ft{transition:background .2s,transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s}
+.mm-ft:hover{transform:translateY(-2px);box-shadow:0 0 0 1px rgba(0,0,0,.06),0 12px 24px -14px rgba(0,0,0,.3)}
+.mm-ft i{transition:transform .45s cubic-bezier(.34,1.56,.64,1)}
+.mm-ft:hover i{transform:rotate(-8deg) scale(1.1)}
+.mm-fl a,.mm-i b{display:flex;align-items:center;gap:6px}
+.mm-fl a::after,.mm-i b::after{content:"";flex:none;width:11px;height:11px;background:currentColor;opacity:0;transform:translateX(-5px);transition:opacity .2s,transform .3s cubic-bezier(.22,1,.36,1);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Cpath d=%27M3 8h10M9 4l4 4-4 4%27 fill=%27none%27 stroke=%27black%27 stroke-width=%272%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Cpath d=%27M3 8h10M9 4l4 4-4 4%27 fill=%27none%27 stroke=%27black%27 stroke-width=%272%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E") center/contain no-repeat}
+.mm-fl a:hover::after,.mm-i:hover b::after{opacity:1;transform:none}
+.mm-i{transition:background .2s,transform .3s cubic-bezier(.22,1,.36,1)}
+.mm-i:hover{transform:translateX(2px)}
+.mm-eco a{transition:background .2s,transform .3s cubic-bezier(.22,1,.36,1)}
+.mm-eco a:hover{transform:translateY(-1px)}
+@media (prefers-reduced-motion:reduce){.mm-otto,.mm-ft,.mm-ft i,.mm-i,.mm-eco a,.mm-ol>svg:first-child,.mm-fl a::after,.mm-i b::after{transition:none!important}.mm-otto:hover,.mm-ft:hover,.mm-ft:hover i,.mm-i:hover,.mm-eco a:hover,.mm-otto:hover .mm-ol>svg:first-child{transform:none}}
+
 /* footer: six columns */
 .fgrid{grid-template-columns:1.2fr repeat(5,minmax(0,1fr))!important}
 @media (max-width:900px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
