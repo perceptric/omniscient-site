@@ -47,8 +47,8 @@ Never shrink Omniscient to one feature ("answers with quotes", "a CRM that fills
 14-day free trial of Sales, no credit card. Per seat a month, billed yearly (monthly billing costs 20% more). No seat discounts.
 
 - **Free:** $0, for up to 2 people and 10,000 records. A CRM that fills itself from email and calendar, the Chrome extension and the phone app.
-- **Sales:** $40 a seat a month billed yearly ($48 monthly). Most popular. 2 AI agents prospecting 24/7, 10,000 emails a month, 2,000 new contacts a month from 808M people in 249 countries, verified work emails and mobile numbers (50 mobile numbers a month), warm leads from buying signals and lookalikes, website visitors identified, Otto writes every email and drafts every reply, 4 sending mailboxes included and warmed.
-- **Pro:** $99 a seat a month billed yearly ($119 monthly). Everything in Sales plus 5 AI agents, 50,000 emails a month, 10,000 new contacts a month, 150 mobile numbers a month, 10 sending mailboxes, deal reviews and call coaching, forecast from every call and email, MEDDICC filled in from calls, "Think harder" answers and admin controls.
+- **Sales:** $40 a seat a month billed yearly ($48 monthly). Most popular. 2 AI agents prospecting 24/7, 10,000 emails a month, 2,000 new contacts a month from 808M people in 249 countries, verified work emails, warm leads from buying signals and lookalikes, website visitors identified, Otto writes every email and drafts every reply, 4 sending mailboxes included and warmed.
+- **Pro:** $99 a seat a month billed yearly ($119 monthly). Everything in Sales plus 5 AI agents, 50,000 emails a month, 10,000 new contacts a month, 10 sending mailboxes, deal reviews and call coaching, forecast from every call and email, MEDDICC filled in from calls, "Think harder" answers and admin controls.
 - **Enterprise:** custom price (talk to sales). Everything in Pro plus custom agents and volume, SSO, SCIM and audit logs, and onboarding with our team.
 - **Add-ons:** call recording with a notetaker in Meet, Zoom and Teams, $25 a seat a month; more mailboxes, $5 each a month; more emails and contacts, priced by volume.
 
