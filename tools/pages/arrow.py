@@ -37,8 +37,9 @@ def _window(scene):
     first = scene.crumb.split('</')[0].split('>')[-1]
     on = RAIL_FOR.get(first)
     rail = ''.join(f'<span class="{"on" if n == on else ""}">{ic(n, "i14")}</span>' for n in RAIL)
+    ws = getattr(scene, 'ws', 'Northwind')  # the workspace name in the window's top bar
     return (f'<div class="axt-win"><div class="axt-rail"><span class="axt-logo"><svg><use href="#mark"/></svg></span>{rail}</div>'
-            f'<div class="axt-main"><div class="axt-bar"><span class="axt-ws"><b>N</b>Northwind</span><span class="axt-sl">/</span><span class="axt-cr">{scene.crumb}</span>'
+            f'<div class="axt-main"><div class="axt-bar"><span class="axt-ws"><b>{ws[0]}</b>{ws}</span><span class="axt-sl">/</span><span class="axt-cr">{scene.crumb}</span>'
             f'<span class="axt-otto"><svg><use href="#otto"/></svg>Otto</span></div>'
             f'<div class="axt-stage"><div class="fd-sc">{"".join(scene.parts)}</div></div></div></div>')
 
@@ -60,13 +61,13 @@ def tabs_html(tabs, label='What Omniscient does'):
             f'<div class="axt-prog" aria-label="Tabs">{bars}</div></div></div></div></section>')
 
 
-# ---------------------------------------------------------------- the teams section
-def teams_html(teams, title="Powering the world's best GTM teams"):
-    """One tab per team (icon and name) on top of a framed box; the box holds the team's words on the left and its scene
-    in a black panel on the right. The last tab is the dark Start free link. Tabs switch on click and arrow keys
-    (assets/arrow.js). Shown on every landing page except the /for/ team pages."""
+# ---------------------------------------------------------------- the industries section
+def industries_html(items, title="Powering the world's best GTM teams"):
+    """One tab per industry (icon and name) on top of a framed box; the box holds how that kind of business uses
+    Omniscient on the left and its scene in a black panel on the right. The last tab is the dark Start free link. Tabs
+    switch on click and arrow keys (assets/arrow.js). Shown on every landing page except the /for/ team pages."""
     tabs, panes = '', ''
-    for i, t in enumerate(teams):
+    for i, t in enumerate(items):
         n = i + 1
         sel = 'true' if i == 0 else 'false'
         tabs += (f'<button type="button" role="tab" class="axi-tab" id="axi-t{n}" aria-controls="axi-p{n}" aria-selected="{sel}"'
@@ -75,13 +76,13 @@ def teams_html(teams, title="Powering the world's best GTM teams"):
         panes += (f'<div class="axi-pane{" is-on" if i == 0 else ""}" role="tabpanel" id="axi-p{n}" aria-labelledby="axi-t{n}" tabindex="0">'
                   f'<div class="axi-copy"><p class="axi-k"><i></i>Use cases</p><h3 class="axi-h">{t["name"]}</h3>'
                   f'<p class="axi-p">{t["p"]}</p><ul class="axi-pts">{pts}</ul>'
-                  f'{btn("See " + t["name"].lower(), t["href"], "dark", cls="axi-more")}</div>'
+                  f'{btn(t["more"], t["href"], "dark", cls="axi-more")}</div>'
                   f'<div class="axi-art"><div class="axt-panel" aria-hidden="true">{_window(t["scene"])}</div></div></div>')
     go = f'<a class="axi-try" href="{SIGNUP}">Start free<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3.5 4.5 4.5L6 12.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>'
     return (f'<section class="axi" data-axi aria-labelledby="axi-h"><div class="wrap">'
             f'<div class="axi-head"><h2 class="ax-h2" id="axi-h">{html.escape(title, False)}</h2>'
-            f'<p class="ax-lede">Founders, sales, marketing, customer success and agencies all run their work in Omniscient. Pick a team to see how.</p></div>'
-            f'<div class="axi-ui"><div class="axi-row"><div class="axi-tabs" role="tablist" aria-label="Teams">{tabs}</div>{go}</div>'
+            f'<p class="ax-lede">Software companies, agencies, law firms, local service businesses, advisors and recruiters each sell in their own way. Pick an industry to see how Omniscient fits yours.</p></div>'
+            f'<div class="axi-ui"><div class="axi-row"><div class="axi-tabs" role="tablist" aria-label="Industries">{tabs}</div>{go}</div>'
             f'<div class="axi-box">{panes}</div></div></div></section>')
 
 
