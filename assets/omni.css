@@ -573,7 +573,11 @@ p,li,figcaption span{text-wrap:pretty}
 
 /* teams */
 .teams{padding-block:120px 60px}
-.tm-wrap{max-width:1392px}
+.tm-wrap{max-width:1248px}
+.tm-head{max-width:780px}
+.tm-new{white-space:nowrap;flex:none}
+.tm-titles{min-width:0}
+@media (max-width:640px){.tm-dots{display:none}.tm-body{padding:10px 18px 18px}}
 .tm-wrap .tagline{max-width:32ch}
 .tm-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:56px;margin-top:72px;align-items:start}
 .tm-grid>*{min-width:0}

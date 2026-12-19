@@ -674,29 +674,116 @@ def cards_for(slug):
     return out
 
 
-# ---------------------------------------------------------------- "Powering the world's best GTM teams"
-# One tab per team page under /for/, shown on every landing page except the team pages themselves (arrow.teams_html).
-# Each tab: icon, team name, a short paragraph, three check lines, a link to the team page and a scene of its own.
-GTM = [
-    dict(icon='Briefcase', name='Founders', href='/for/founders/',
-         p='Run sales before you hire a sales team. Otto finds leads, preps every call and drafts each follow-up. '
-           'You spend your week on the deals that are close, not on typing notes into a CRM.',
-         pts=['Lead lists, just by asking', 'A brief before every call', 'Follow-ups drafted in your voice'], scene=n_focus()),
-    dict(icon='Handshake', name='Sales', href='/for/sales/',
-         p='Calls turn into notes, deal updates and follow-up drafts on their own. Reps spend the day selling, '
-           'and managers get a pipeline backed by what customers actually said.',
-         pts=['A prep brief before each meeting', 'Deal updates with the quote behind them', 'LinkedIn steps ready in the To do'],
-         scene=sc('product/calls-email-intelligence', 0)),
-    dict(icon='Radar', name='Marketing', href='/for/marketing/',
-         p='Build target lists by asking and see which sources and segments turn into pipeline. '
-           'Warm leads reach sales with the full story attached.',
-         pts=['Lookalikes of your best customers', 'Pipeline by source and segment', 'Handoffs with a brief for the owner'], scene=n_learn()),
-    dict(icon='Users', name='Customer success', href='/for/customer-success/',
-         p='Every email, call and note on the account sits in one place. Renewal dates stay in view, '
-           'and Otto flags the accounts that went quiet while there is still time to act.',
-         pts=['The whole account history', 'Renewal briefs weeks ahead', 'Early warning on quiet accounts'], scene=n_renewals()),
-    dict(icon='Building', name='Agencies', href='/for/agencies/',
-         p='Track clients, pitches and contacts together. Otto preps each pitch and recaps every client call, '
-           'so anyone on the team can step in when the account lead is out.',
-         pts=['Pitches in your own stages', 'Recaps sent the same afternoon', 'Private email stays private'], scene=n_pitches()),
+# ---------------------------------------------------------------- "Powering the world's best GTM teams": industries
+# One tab per industry, shown on every landing page except the /for/ team pages (arrow.industries_html). Each tab: icon,
+# industry, a short paragraph, three check lines, a pill link to the page that fits best and a scene with sample data
+# for that kind of business. The workspaces and people are made up.
+def ws(s, name):
+    s.ws = name
+    return s
+
+
+def i_saas():
+    s = ws(Scene('SaaS', cr('Opportunities', 'Trials and expansion')), 'Northwind')
+    rows(s, [
+        (face('theo', True), 'Theo Kim, Atlas Cargo', 'Trial day 2, invited 6 teammates', tag('Owner set', 'g')),
+        (face('amara', True), 'Amara Okafor, Pallet Cloud', 'Trial day 9, asked about SSO', tag('Call booked', 'b'))], head='Trial signups this week', right='Routed by territory')
+    say(s, 'On Tuesday\'s call <b>Verda Robotics</b> asked for 20 more seats. Here is an expansion deal for you to check.')
+    fields(s, f'{ic("Handshake", "i14")}Verda Robotics, expansion', [
+        ('Seats', '40 → 60', by_otto()),
+        ('Amount', '$24,000 a year', '')], right='Waiting for you')
+    acts(s, ['Create the deal', 'Edit'], press=True)
+    return s
+
+
+def i_agencies():
+    s = ws(Scene('Agencies', cr('Pitches', 'Board')), 'Brightline Studio')
+    raw(s, '<div class="fd-lanes">'
+        '<div class="fd-lane" style="--c:#3b82f6"><span><i></i>First call</span><div class="fd-mini"><b>Bluebird Travel</b><small>Rebrand, $40,000</small></div></div>'
+        '<div class="fd-lane" style="--c:#a855f7"><span><i></i>Pitch</span><div class="fd-mini"><b>Harbor Dental</b><small>Retainer, $9,000 a month</small></div></div>'
+        '<div class="fd-lane" style="--c:#16a34a"><span><i></i>Signed</span><div class="fd-mini"><b>Pallet Cloud</b><small>Launch, $64,000</small></div></div>'
+        '</div>', 'fd-pop')
+    rows(s, [
+        (ic_box('Building'), 'Harbor &amp; Pine', 'Retainer $12,000 a month, renews Feb 1', tag('Brief ready', 'g')),
+        (ic_box('Building'), 'Verda Robotics', 'Retainer $7,500 a month, quiet for 3 weeks', tag('Check in', 'o'))], head='Retainers', right='Owner: Leo Brandt')
+    say(s, '<b>Harbor Dental</b> pitches Thursday. Their last email asked about monthly reporting, so lead with it.')
+    acts(s, ['Prep the pitch', 'Open Harbor Dental'])
+    return s
+
+
+def i_legal():
+    s = ws(Scene('Legal', cr('Matters', 'Intake')), 'Carver &amp; Hale')
+    rows(s, [
+        (face('leo', True), 'Leo Brandt, lease dispute', 'Intake call, 18 minutes, summary ready', tag('New matter', 'b')),
+        (face('rina', True), 'Rina Sato, company formation', 'Intake call, 26 minutes, summary ready', tag('Client', 'g'))], head='Intake calls today', right='Logged by Otto')
+    say(s, 'Leo named the other party, <b>Atlas Cargo</b>. They are already in your CRM, linked to another client, so run your conflict check first.')
+    fields(s, f'{ic("Briefcase", "i14")}New matter: Brandt lease dispute', [
+        ('Other party', 'Atlas Cargo', tag('In CRM', 'o')),
+        ('Next step', 'Conflict check, then engagement call', '')], right='Waiting for you')
+    acts(s, ['Create the matter', 'Edit'], press=True)
+    return s
+
+
+def i_local():
+    s = ws(Scene('Local services', cr('Workflows', 'Quote follow up')), 'Fernway Plumbing')
+    flow(s, [
+        ('Dollar', 'A quote is sent', 'Water heater, $2,400', True),
+        ('Clock', 'Wait 2 days', 'Only if there is no reply', False),
+        ('Chat', 'Send a text', 'Template: Quote check in, from the office number', False),
+        ('Check', 'Add a call to the To do', 'For the office, if it stays quiet', False)])
+    rows(s, [(ic_box('MapPin'), '7 Bay Road, leak repair', 'Quote sent Dec 15, text sent from your template', tag('Waiting', 'o'))], each=False)
+    return s
+
+
+def i_finance():
+    s = ws(Scene('Financial services', cr('People', 'Client reviews')), 'Oakmont Wealth')
+    rows(s, [
+        (face('sam', True), 'Sam Patel, annual review', 'Jan 8, brief ready from 14 emails and 3 calls', tag('Ready', 'g')),
+        (face('diego', True), 'Diego Ruiz, annual review', 'Jan 14, address may have changed', tag('Check', 'o'))], head='Reviews in January', right='Advisor: Leo Brandt')
+    say(s, 'Notes from Diego\'s call keep to what he said, each line with its time in the recording. I add no advice.')
+    fields(s, f'{ic("StickyNote", "i14")}Call notes: Diego Ruiz', [
+        ('He said', 'Moved to Lisbon in October', '<span class="fd-by">12:04</span>'),
+        ('Address', 'Update to Lisbon', by_otto())], right='Waiting for you')
+    acts(s, ['Approve', 'Edit'], press=True)
+    return s
+
+
+def i_recruit():
+    s = ws(Scene('Recruiting', cr('Otto', 'Find leads')), 'Tallis Talent')
+    ask(s, 'Find senior backend engineers in Berlin for the Pallet Cloud role', 'sam')
+    used(s, 3, 'search plan, people search, CRM check')
+    table(s, ['Candidate', 'Now at', 'Fit'], [
+        [who('MK', 'Mara Klein'), 'Verda Robotics', tag('Strong', 'g')],
+        [who('JO', 'Jonas Ortmann'), 'Atlas Cargo', tag('Strong', 'g')],
+        [who('LV', 'Lea Vogel'), 'Northwind Health', tag('Good', 'b')]], head='Pallet Cloud: senior backend engineer', right='Client role', hide=(1,))
+    acts(s, ['Save 3 candidates', 'Change the search'], press=True)
+    toast(s, 'Saved 3 candidates to People')
+    return s
+
+
+INDUSTRIES = [
+    dict(icon='Cloud', name='SaaS', href='/product/prospecting/', more='See Prospecting',
+         p='Describe your best customers and Otto brings back lookalike accounts with work emails. '
+           'Every trial signup gets an owner and a first email from your templates, and Otto spots expansion on calls.',
+         pts=['Lookalike accounts with work emails', 'Every trial signup routed to an owner', 'Expansion deals suggested from calls'], scene=i_saas()),
+    dict(icon='Megaphone', name='Agencies', href='/for/agencies/', more='See Omniscient for agencies',
+         p='Keep clients, pitches and retainers in one place. Otto preps each pitch from past emails and calls '
+           'and drafts the recap after every client call, so anyone can step in when the account lead is out.',
+         pts=['Pitches and retainers in your own stages', 'A recap draft after every client call', 'Private email stays private'], scene=i_agencies()),
+    dict(icon='Scale', name='Legal', href='/product/calls-email-intelligence/', more='See Calls &amp; Email Intelligence',
+         p='Intake calls and client emails land on the right matter by themselves. Otto summarizes each call, '
+           'flags names already in your CRM before you take a matter on, and keeps every timeline current. He gives no legal advice.',
+         pts=['Intake calls summarized on the matter', 'Names already in your CRM flagged at intake', 'A full timeline for every client'], scene=i_legal()),
+    dict(icon='Wrench', name='Local services', href='/product/workflows/', more='See Workflows',
+         p='Every call, quote and job sits on the customer\'s record. When a quote goes quiet, a workflow sends a follow-up text '
+           'from your own templates and number, and the office gets a To do for the calls that matter.',
+         pts=['Quotes and jobs on each customer', 'Follow-up texts from your own templates', 'Callbacks in the office To do'], scene=i_local()),
+    dict(icon='Landmark', name='Financial services', href='/product/agentic-crm/', more='See Agentic CRM',
+         p='Every client email, call and review sits in one record. Otto preps each review from the history and keeps '
+           'call notes to what the client said, with the source. Nothing saves until an advisor clicks.',
+         pts=['Review briefs from the full client history', 'Call notes with the source for each line', 'Changes saved only after a click'], scene=i_finance()),
+    dict(icon='UserSearch', name='Recruiting', href='/product/outreach/', more='See Outreach',
+         p='Track candidates next to the client roles you are filling. Otto finds people who match a role, emails go out '
+           'from your own mailbox and templates, and LinkedIn steps land in your To do to send by hand.',
+         pts=['Candidates matched to each client role', 'Email sequences from your own templates', 'LinkedIn steps in your To do'], scene=i_recruit()),
 ]

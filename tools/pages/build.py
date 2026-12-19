@@ -8,7 +8,7 @@ from ui import ic, blogo, LOGOS
 from demo import demo_html, cta_html
 from content_demos import D as DEMOS
 import arrow as AX
-from content_arrow import TABS, cards_for, GTM
+from content_arrow import TABS, cards_for, INDUSTRIES
 
 SIGNUP = 'https://app.tryomniscient.com/signup'
 SIGNIN = 'https://app.tryomniscient.com/signin'
@@ -86,6 +86,7 @@ def nav_html():
     <nav class="links" aria-label="Main">
       <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-product">Product{chev}</button>
       <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-sol">Solutions{chev}</button>
+      <a href="/#teams">Customers</a>
       <button class="mm-t" type="button" aria-expanded="false" aria-controls="mm-res">Resources{chev}</button>
       <a href="/pricing/">Pricing</a>
     </nav>
@@ -433,9 +434,9 @@ def end_for(P, name):
     fin = P.get('fin') or ['See your whole market', 'from one place.']
     return AX.end_html(' '.join(fin[:-1]), fin[-1], url(P['slug']).rstrip('/') if P['slug'] else '')
 
-def teams_part(slug):
-    # "Powering the world's best GTM teams": on every landing page except the team pages themselves
-    return '' if slug.startswith('for/') else AX.teams_html(GTM) + '\n'
+def industries_part(slug):
+    # "Powering the world's best GTM teams", one tab per industry: on every landing page except the /for/ team pages
+    return '' if slug.startswith('for/') else AX.industries_html(INDUSTRIES) + '\n'
 
 def arrow_parts(P, name):
     # the pinned tabs, the bento, any extra (the apps grid), questions and the closing panel
@@ -446,7 +447,7 @@ def arrow_parts(P, name):
     extra = re.sub(r'<div class="mono-row[^"]*"[^>]*>.*?</div>', '', P.get('extra', ''))
     return (AX.tabs_html(TABS[slug], f'{name} in Omniscient') + '\n'
             + AX.bento_html(name, '', hl, rest, first, cards_for(slug)) + '\n' + extra + '\n'
-            + teams_part(slug) + AX.faq_html(P['faq']) + '\n' + end_for(P, name))
+            + industries_part(slug) + AX.faq_html(P['faq']) + '\n' + end_for(P, name))
 
 def page(s, P):
     P = merge(P)
@@ -656,7 +657,7 @@ def pricing_page(s):
 </section>
 {AX.pricing_html('Pick the plan that fits your team', more=False)}
 <section class="sec" id="compare"><div class="wrap"><div class="sec-head"><div><h2>Everything in each plan</h2></div><div><p>Prices are per seat a month, billed yearly. Monthly billing costs 20% more.</p></div></div>{table}</div></section>
-{teams_part('pricing')}{AX.faq_html(PRICING_FAQ)}
+{industries_part('pricing')}{AX.faq_html(PRICING_FAQ)}
 {AX.end_html('Start free.', 'Pick a plan when it clicks.', '/pricing')}</main>
 '''
     out = shell_html(s, 'Pricing: Omniscient', 'Omniscient pricing per seat, with Otto and the AI included. Free seats for viewers, Starter $19, Pro $49, Business $99, billed yearly. Try Pro free for 14 days.', '/pricing/', body)
@@ -670,9 +671,12 @@ def home_page(s):
     # index.html: the hero from home_src.html, then the shared parts: pinned tabs, bento, pricing, questions, closing panel
     faq = [(re.sub(r'<span class="pm">.*', '', q), a) for q, a in re.findall(r'<details[^>]*><summary>(.*?)</summary><p>(.*?)</p></details>', cut(s, '<section class="sec" id="faq">', '</section>'))]
     k, a, hl, rest, line = HOME_BENTO
+    # the persona section (one person per team asking Otto), kept from the old home page, sits between the tabs and the bento
+    personas = cut(s, '<section class="teams" id="teams">', '<section class="sec" id="more">').rstrip() + '\n'
     parts = ('\n' + AX.tabs_html(TABS['home'], 'What Omniscient does').replace('<section class="axt"', '<section class="axt" id="product"', 1) + '\n'
+             + personas
              + AX.bento_html(k, a, hl, rest, line, cards_for('home')) + '\n'
-             + teams_part('') + AX.pricing_html() + '\n' + AX.faq_html(faq) + '\n'
+             + industries_part('') + AX.pricing_html() + '\n' + AX.faq_html(faq) + '\n'
              + AX.end_html('See your whole market', 'from one place.', '') + '\n')
     i = s.index('<section class="problem" id="problem">'); j = s.index('</main>', i)
     out = s[:i] + parts + s[j:]
