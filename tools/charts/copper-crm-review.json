@@ -79,7 +79,7 @@
  {
   "file": "team-cost.svg",
   "svgTitle": "What a team of 5 pays a month, billed yearly",
-  "desc": "A team of 5 users a month on yearly billing: Copper Basic $115, Professional $295 and Business $495; Omniscient Starter $60, Pro $195 and Business $395. From copper.com/pricing and tryomniscient.com, November 2026.",
+  "desc": "A team of 5 users a month on yearly billing: Copper Basic $115, Professional $295 and Business $495; Omniscient Sales $200 and Pro $495. From copper.com/pricing and tryomniscient.com, November 2026.",
   "type": "bars",
   "label": "Team of 5",
   "title": "Monthly bill, billed yearly",
@@ -106,24 +106,17 @@
     "group": 1
    },
    {
-    "label": "Omniscient Starter",
+    "label": "Omniscient Sales",
     "logo": "tryomniscient.com",
-    "value": 60,
-    "display": "$60",
+    "value": 200,
+    "display": "$200",
     "group": 2
    },
    {
     "label": "Omniscient Pro",
     "logo": "tryomniscient.com",
-    "value": 195,
-    "display": "$195",
-    "group": 2
-   },
-   {
-    "label": "Omniscient Business",
-    "logo": "tryomniscient.com",
-    "value": 395,
-    "display": "$395",
+    "value": 495,
+    "display": "$495",
     "group": 2
    }
   ],

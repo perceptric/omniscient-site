@@ -93,10 +93,10 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing**
 
-- Free: $0 for up to 2 people and 500 records
-- Starter: [$12/seat/month billed annually](/pricing/)
-- Pro: $39/seat/month billed annually
-- Business: $79/seat/month billed annually
+- Free: $0 for up to 2 people and 10,000 records
+- Sales: [$40/seat/month billed annually](/pricing/)
+- Pro: $99/seat/month billed annually
+- Enterprise: custom pricing
 
 ### 2. HubSpot
 
@@ -361,7 +361,7 @@ folk is a dedicated Close CRM alternative designed for founders, agencies and sm
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$12/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$40/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | Not rated | Free CRM with marketing tools | [Free, then see pricing](https://www.hubspot.com/pricing/sales)
 Pipedrive | pipedrive.com | Not rated | Clear pipeline board | [See pricing](https://www.pipedrive.com/en/pricing)
 Zoho CRM | zoho.com | Not rated | Blueprint process management | [Free, then see pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
@@ -391,9 +391,9 @@ If your team spends most of the day on calls and texts, Close is a fast, focused
 
 Close's team plans start with Essentials at $35 a user a month, billed yearly, and calls and texts are billed by use on top. Here is how the first paid seat for a team compares across the alternatives that list a yearly price:
 
-![The first paid seat for a team, a month on yearly billing: Close Essentials $35; Omniscient Starter $12; Freshsales Growth $9; monday CRM Basic $12; Copper Basic $23; folk Standard $24; Salesflare Growth $29; Attio Plus $35 for each added user, after $40 for the workspace and first user. HubSpot, Pipedrive and Zoho CRM list their paid prices on their own sites, and Nutshell lists $13 per user a month.](seat-prices.svg)
+![The first paid seat for a team, a month on yearly billing: Close Essentials $35; Omniscient Sales $40; Freshsales Growth $9; monday CRM Basic $12; Copper Basic $23; folk Standard $24; Salesflare Growth $29; Attio Plus $35 for each added user, after $40 for the workspace and first user. HubSpot, Pipedrive and Zoho CRM list their paid prices on their own sites, and Nutshell lists $13 per user a month.](seat-prices.svg)
 
-Entry prices tell only part of the story. Check which plan holds the feature you want, like sequences, a dialer or call notes, and price that plan for your whole team. Omniscient's [pricing](/pricing/) includes the CRM's AI in every paid seat, with a Free plan for up to 2 people and 500 records.
+Entry prices tell only part of the story. Check which plan holds the feature you want, like sequences, a dialer or call notes, and price that plan for your whole team. Omniscient's [pricing](/pricing/) includes the CRM's AI in every paid seat, with a Free plan for up to 2 people and 10,000 records.
 
 ## How to Choose a Close CRM Alternative
 

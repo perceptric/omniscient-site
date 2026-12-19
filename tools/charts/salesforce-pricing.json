@@ -107,7 +107,7 @@
   "type": "bars",
   "label": "Team of 5",
   "title": "Monthly bill, billed yearly",
-  "desc": "What a team of 5 pays a month on yearly billing: Salesforce Starter Suite $125, Pro Suite $500 and Core $975; HubSpot Sales Hub Professional $450 plus a $1,500 onboarding fee; Attio Pro $416; Omniscient Starter $60 and Pro $195. From each vendor's site, December 2026.",
+  "desc": "What a team of 5 pays a month on yearly billing: Salesforce Starter Suite $125, Pro Suite $500 and Core $975; HubSpot Sales Hub Professional $450 plus a $1,500 onboarding fee; Attio Pro $416; Omniscient Sales $200 and Pro $495. From each vendor's site, December 2026.",
   "rows": [
    {
     "label": "Salesforce Starter Suite",
@@ -145,17 +145,17 @@
     "group": 2
    },
    {
-    "label": "Omniscient Starter",
+    "label": "Omniscient Sales",
     "logo": "tryomniscient.com",
-    "value": 60,
-    "display": "$60",
+    "value": 200,
+    "display": "$200",
     "group": 3
    },
    {
     "label": "Omniscient Pro",
     "logo": "tryomniscient.com",
-    "value": 195,
-    "display": "$195",
+    "value": 495,
+    "display": "$495",
     "group": 3
    }
   ],

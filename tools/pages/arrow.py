@@ -3,7 +3,7 @@
 #   tabs_html     the pinned tab section: one framed box, the words on the left and an app window in a black panel on
 #                 the right. The section stays pinned while you scroll and each step swaps to the next tab.
 #   bento_html    "Everything you need": a head with one highlighted phrase, then white cards with a small real UI each.
-#   pricing_html  the plans: Monthly or Yearly, seats steppers, the call recording add-on, a dark Pro card.
+#   pricing_html  the plans: Monthly or Yearly, Free, Sales (the dark card), Pro and Enterprise, then the add-ons.
 #   faq_html      "Still have questions?" on the left, the answers on the right between hairlines.
 #   end_html      the closing panel: grid lines, corner marks, a status bar, the headline, stats, a terminal and a ticker.
 # The copy for each page is in content_arrow.py. Scenes come from demo.py (the same parts the old feature demo used).
@@ -180,7 +180,7 @@ def ui_meters(items, head=None):
 def bento_html(kicker, a, hl, rest, line, cards, ctas=None):
     """cards: (size, a, b, line, ui html); size 'w' spans two thirds. The workspace card is added second."""
     ctas = ctas or [('Book a demo', DEMO, 'line'), ('Start free', SIGNUP, 'dark')]
-    work = ('', 'Explore a real', 'Omniscient workspace', 'Connect your inbox and calendar and see your own customers in it the same afternoon. Pro is free for 14 days.',
+    work = ('', 'Explore a real', 'Omniscient workspace', 'Connect your inbox and calendar and see your own customers in it the same afternoon. Sales is free for 14 days.',
             ui_list([(img('Gmail'), 'Connect Gmail or Outlook', 'One click, no API keys', tag('1 min', 'g')),
                      (img('Google Calendar'), 'Connect your calendar', 'Briefs before every meeting', tag('1 min', 'g')),
                      (img('HubSpot'), 'Bring your old CRM', 'Duplicates merged for you', tag('Same day'))], 'Your first afternoon')
@@ -201,39 +201,50 @@ def bento_html(kicker, a, hl, rest, line, cards, ctas=None):
 
 # ---------------------------------------------------------------- pricing
 PLANS = [
-    # name, yearly, monthly, line, button, href, features, popular
-    ('Starter', 12, 15, 'For reps who want notes and drafts done for them.', 'Choose Starter', SIGNUP,
-     ['Everything in Free', 'Unlimited records and teammates', 'Ask Otto, fast answers', 'Meeting notes from Meet and Zoom', 'Follow-up email drafts', '2 agents'], False),
-    ('Pro', 39, 47, 'For teams that find leads and run their pipeline in Omniscient.', 'Start free trial', SIGNUP,
-     ['Everything in Starter', 'Find 1,000 leads a month per seat', 'Smart answers', 'Pipeline board and forecast', 'Otto fills fields with proof', 'Meeting prep briefs', '5 agents'], True),
-    ('Business', 79, 95, 'For sales leaders who coach and forecast.', 'Talk to sales', DEMO,
-     ['Everything in Pro', 'Find 2,500 leads a month per seat', 'Think harder answers', 'Deal review and call coaching', 'MEDDICC from calls', 'Admin controls', '15 agents'], False),
+    # name, yearly, monthly (None: Free or Enterprise), line, price note, button, href, "Everything in" line, features, popular
+    ('Free', 0, None, 'For trying Omniscient with one teammate.', 'Up to 2 people', 'Start for free', SIGNUP, 'Get started with:',
+     ['A CRM that fills itself from email and calendar', '10,000 records', 'Chrome extension and phone app'], False),
+    ('Sales', 40, 48, 'Your AI sales team. It finds warm leads and emails them for you.', None, 'Start free trial', SIGNUP, 'Everything in Free, and:',
+     ['<b>2 AI agents prospecting 24/7</b>', '<b>10,000 emails a month</b>', '<b>2,000 new contacts a month</b>, from 808M people in 249 countries',
+      'Verified work emails and mobile numbers (50 mobile numbers a month)', 'Warm leads from buying signals and lookalikes', 'Website visitors identified',
+      'Otto writes every email and drafts every reply', '4 sending mailboxes included, warmed for you'], True),
+    ('Pro', 99, 119, 'For teams scaling outbound and coaching reps.', None, 'Start free trial', SIGNUP, 'Everything in Sales, and:',
+     ['<b>5 AI agents prospecting 24/7</b>', '<b>50,000 emails a month</b>', '<b>10,000 new contacts a month</b>', '150 mobile numbers a month',
+      '10 sending mailboxes', 'Deal reviews and call coaching', 'Forecast from every call and email', 'MEDDICC filled in from calls',
+      '"Think harder" answers', 'Admin controls'], False),
+    ('Enterprise', None, None, 'For large teams with custom volume and security.', 'Billed yearly', 'Talk to sales', DEMO, 'Everything in Pro, and:',
+     ['Custom agents and volume', 'SSO, SCIM and audit logs', 'Onboarding with our team'], False),
+]
+
+ADDONS = [
+    ('Video', 'Call recording', 'A notetaker joins Meet, Zoom and Teams', '+$25 a seat a month'),
+    ('Mail', 'More mailboxes', 'Beyond the ones in your plan, warmed for you', '$5 each a month'),
+    ('UserSearch', 'More emails and contacts', 'Go past your plan\'s monthly limits', 'Priced by volume'),
 ]
 
 
 def pricing_html(title='Plans that grow with your team', more=True):
     cards = ''
-    for name, y, m, line, b, href, feats, pop in PLANS:
-        li = ''.join(f'<li>{ic("Check", "i14")}{f}</li>' for f in feats)
-        seats = 5 if pop else 3 if name == 'Starter' else 10
-        cards += (f'<article class="axp-card{" is-pop" if pop else ""}" data-y="{y}" data-m="{m}" data-seats="{seats}">'
+    for name, y, m, line, note, b, href, inc, feats, pop in PLANS:
+        li = ''.join(f'<li>{ic("Check", "i14")}<span>{f}</span></li>' for f in feats)
+        if m:
+            price = f'<div class="axp-price"><b data-y="{y}" data-m="{m}">${y}</b><span>per seat a month</span></div><p class="axp-bill" data-y="Billed yearly" data-m="Billed monthly">Billed yearly</p>'
+        else:
+            price = f'<div class="axp-price"><b>{"$0" if y == 0 else "Custom"}</b></div><p class="axp-bill">{note}</p>'
+        cards += (f'<article class="axp-card{" is-pop" if pop else ""}">'
                   f'<div class="axp-top"><h3>{name}</h3>{"<em>Most popular</em>" if pop else ""}</div><p class="axp-d">{line}</p>'
-                  f'<div class="axp-price"><b>${y}</b><span>per seat a month</span></div><p class="axp-bill">Billed yearly</p>'
-                  f'<div class="axp-opts">'
-                  f'<div class="axp-seats"><span>Seats</span><div class="axp-step"><button type="button" data-d="-1" aria-label="One seat less">&minus;</button><output>{seats}</output><button type="button" data-d="1" aria-label="One seat more">+</button></div></div>'
-                  f'<label class="axp-add"><input type="checkbox"><span class="axp-box">{ic("Check", "i12")}</span><span class="axp-at"><b>Call recording</b><small>A notetaker joins Meet, Zoom and Teams</small></span><span class="axp-ap">+$25 a seat</span></label>'
-                  f'</div>'
-                  f'<div class="axp-total"><span>Total a month</span><b>${y * seats:,}</b></div><p class="axp-off"></p>'
+                  f'{price}'
                   f'<a class="ax-btn ax-btn--{"light" if pop else "line"} axp-cta" href="{href}">{b}{AR}</a>'
-                  f'<ul class="axp-f">{li}</ul></article>')
+                  f'<p class="axp-inc">{inc}</p><ul class="axp-f">{li}</ul></article>')
+    adds = ''.join(f'<div class="axp-addon"><span class="ax-ico">{ic(i, "i14")}</span><div><b>{n}</b><span>{d}</span></div><em>{p}</em></div>' for i, n, d, p in ADDONS)
     link = '<a href="/pricing/#compare">Compare every feature, plan by plan' + AR + '</a>' if more else ''
     return (f'<section class="axp" id="pricing"><div class="wrap">'
-            f'<div class="axp-head"><h2 class="ax-h2">{title}</h2><p class="ax-lede">Every paid seat includes Otto. Start with a 14-day free trial of Pro, no card needed.</p>'
+            f'<div class="axp-head"><h2 class="ax-h2">{title}</h2><p class="ax-lede">Your AI sales team, from $40 a seat. Try Sales free for 14 days, no card needed.</p>'
             f'<div class="axp-cycle" role="group" aria-label="Billing period"><button type="button" data-cycle="m" aria-pressed="false">Monthly</button>'
             f'<button type="button" data-cycle="y" aria-pressed="true">Yearly <span>Save 20%</span></button></div></div>'
             f'<div class="axp-grid">{cards}</div>'
-            f'<div class="axp-free"><span class="ax-ico">{ic("Users", "i14")}</span><div><b>Free, $0 for as long as you like</b><span>2 people, 500 records, email and calendar sync, workflows from your own mailbox and the Chrome extension. Otto is not included.</span></div>{btn("Start free", SIGNUP, "line")}</div>'
-            f'<p class="axp-fine">21 to 50 seats get 10% off. 51 to 100 seats get 20% off. {link}</p>'
+            f'<div class="axp-adds">{adds}</div>'
+            f'<p class="axp-fine">Prices are per seat a month. Monthly billing costs 20% more. {link}</p>'
             f'</div></section>')
 
 
@@ -243,7 +254,7 @@ GENERAL_FAQ = [
     ('How long does setup take?', 'Most teams are running the same afternoon. Connecting Gmail, Outlook, your calendar, Slack or HubSpot is one click each. No API keys.'),
     ('Can I bring my data from HubSpot or Salesforce?', 'Yes. Import from your old CRM or a CSV file. Omniscient finds duplicates and merges them, and you can undo any merge.'),
     ('Does Omniscient send messages on LinkedIn?', 'Never. LinkedIn steps go to the rep\'s To do and the rep sends them by hand. The Chrome extension only saves the page you are on when you click.'),
-    ('How does billing work?', 'You pay per seat, and every paid seat includes Otto. Yearly billing costs about 20% less than monthly. Free stays free for 2 people and 500 records, without Otto.'),
+    ('How does billing work?', 'You pay per seat. Sales is $40 and Pro is $99 a seat a month, billed yearly, and monthly billing costs 20% more. Free stays free for 2 people and 10,000 records.'),
     ('Can I delete or export my data?', 'Yes. Everything you create can be deleted, and any list exports to CSV.'),
 ]
 
@@ -260,10 +271,10 @@ def faq_html(items, n=7):
 
 # ---------------------------------------------------------------- the closing panel
 TICK = ['808M+ professional profiles', '130M validated work emails', '249 countries', 'Gmail and Outlook', 'Zoom, Google Meet and Teams',
-        'WhatsApp Business', 'Slack', 'HubSpot and Salesforce import', 'Claude, ChatGPT and Cursor over MCP', 'REST API and webhooks', 'Otto in every paid seat']
+        'WhatsApp Business', 'Slack', 'HubSpot and Salesforce import', 'Claude, ChatGPT and Cursor over MCP', 'REST API and webhooks', 'AI agents in every paid seat']
 
 
-def end_html(a, b, path, line='Start with a 14-day free trial of Pro. No card needed.'):
+def end_html(a, b, path, line='Start with a 14-day free trial of Sales. No card needed.', tick=None):
     # The terminal: Claude Code adds Omniscient's MCP server, signs in, then asks a question. The server address is real.
     lines = [
         ('cmd', f'claude mcp add --transport http omniscient {MCP_URL}'),
@@ -281,12 +292,12 @@ def end_html(a, b, path, line='Start with a 14-day free trial of Pro. No card ne
     mark = {'cmd': '<b>$</b> ', 'you': '<b>&gt;</b> ', 'ok': '<b>&#10003;</b> ', 'row': '<b>&#8250;</b> ', 'dim': ''}
     body = ''.join(f'<p class="axe-l axe-l--{k}" style="--k:{i}">{mark[k]}<span>{t}</span></p>' for i, (k, t) in enumerate(lines))
     body += f'<p class="axe-l axe-l--you" style="--k:{len(lines)}"><b>&gt;</b> <span class="axe-caret"></span></p>'
-    tick = ''.join(f'<span>{t}</span>' for t in TICK) * 2
+    tick = ''.join(f'<span>{t}</span>' for t in (tick or TICK)) * 2
     corners = ''.join(f'<i class="axe-c axe-c--{c}" aria-hidden="true"></i>' for c in ('tl', 'tr', 'bl', 'br'))
     return (f'<section class="axe"><div class="wrap"><div class="axe-in" data-axe>{corners}'
             f'<div class="axe-bar" aria-hidden="true"><span><i class="axe-live"></i>Live</span><span>tryomniscient.com{path}</span><span>v2026.12</span></div>'
             f'<div class="axe-grid"><div class="axe-copy"><p class="axe-tag">Ready when you are</p><h2>{a} <span>{b}</span></h2><p class="axe-p">{line}</p>'
             f'<div class="ax-ctas">{btn("Start free", SIGNUP, "light")}{btn("Book a demo", DEMO, "ghost", arrow=False)}</div>'
-            f'<dl class="axe-stats"><div><dt>Profiles to search</dt><dd>808M+</dd></div><div><dt>Countries</dt><dd>249</dd></div><div><dt>Free trial of Pro</dt><dd>14 days</dd></div></dl></div>'
+            f'<dl class="axe-stats"><div><dt>Profiles to search</dt><dd>808M+</dd></div><div><dt>Countries</dt><dd>249</dd></div><div><dt>Free trial of Sales</dt><dd>14 days</dd></div></dl></div>'
             f'<div class="axe-term" aria-hidden="true"><div class="axe-tb"><i></i><i></i><i></i><span>~/northwind, claude</span></div><div class="axe-body">{body}</div></div></div>'
             f'<div class="axe-tick" aria-hidden="true"><div>{tick}</div></div></div></div></section>')

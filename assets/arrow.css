@@ -352,13 +352,13 @@ html.js .axb-card:not(.in) .ax-mt>i::after{transform:scaleX(0)}
 .axp-cycle button:hover{color:var(--ax-ink)}
 .axp-cycle button:focus-visible{outline:2px solid var(--ax-ink);outline-offset:2px}
 .axp-cycle span{display:inline-flex;align-items:center;height:20px;padding:0 7px;border-radius:999px;background:#0a0a0a;color:#fff;font-size:11px}
-.axp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px;align-items:stretch}
-.axp-card{display:flex;flex-direction:column;min-width:0;padding:28px;border-radius:22px;background:#fff;box-shadow:0 0 0 1px var(--ax-line);transition:transform .35s var(--ax-ease),box-shadow .35s var(--ax-ease)}
+.axp-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:44px;align-items:stretch}
+.axp-card{display:flex;flex-direction:column;min-width:0;padding:26px;border-radius:22px;background:#fff;box-shadow:0 0 0 1px var(--ax-line);transition:transform .35s var(--ax-ease),box-shadow .35s var(--ax-ease)}
 .axp-card:hover{transform:translateY(-4px);box-shadow:0 0 0 1px #d8d8d6,0 28px 56px -32px rgba(0,0,0,.3)}
 .axp-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .axp-top h3{margin:0;font-weight:500;font-size:20px;letter-spacing:-.02em}
 .axp-top em{font-style:normal;display:inline-flex;align-items:center;height:24px;padding:0 10px;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;font-size:12px;font-weight:500}
-.axp-d{margin:8px 0 0;min-height:44px;font-size:14.5px;line-height:1.5;color:var(--ax-dim)}
+.axp-d{margin:8px 0 0;min-height:66px;font-size:14.5px;line-height:1.5;color:var(--ax-dim)}
 .axp-price{display:flex;align-items:baseline;gap:8px;margin-top:20px}
 .axp-price b{font-weight:500;font-size:52px;line-height:1;letter-spacing:-.05em;font-variant-numeric:tabular-nums}
 .axp-price span{font-size:14px;color:var(--ax-dim)}
@@ -386,8 +386,13 @@ html.js .axb-card:not(.in) .ax-mt>i::after{transform:scaleX(0)}
 .axp-total{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-top:16px;font-size:14px;color:var(--ax-dim)}
 .axp-total b{font-weight:500;font-size:18px;color:var(--ax-ink);font-variant-numeric:tabular-nums}
 .axp-off{margin:4px 0 0;min-height:18px;font-size:12.5px;color:#086444;text-align:right}
-.axp-cta{margin-top:16px;width:100%}
-.axp-f{list-style:none;margin:24px 0 0;padding:20px 0 0;border-top:1px solid var(--ax-line-l);display:grid;gap:11px}
+.axp-cta{margin-top:20px;width:100%}
+.axp-inc{margin:22px 0 0;padding-top:18px;border-top:1px solid var(--ax-line-l);font-size:13px;color:var(--ax-dim)}
+.is-pop .axp-inc{color:#a8a8a5;border-top-color:rgba(255,255,255,.1)}
+.axp-f{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:11px}
+.axp-f li span{min-width:0;overflow-wrap:break-word}
+.axp-f b{font-weight:500;color:var(--ax-ink)}
+.is-pop .axp-f b{color:#fff}
 .axp-f li{display:flex;align-items:flex-start;gap:10px;font-size:14px;line-height:1.4;color:#3b3b3b}
 .axp-f svg{flex:none;width:14px;height:14px;margin-top:3px}
 /* Pro: the dark card */
@@ -411,11 +416,19 @@ html.js .axb-card:not(.in) .ax-mt>i::after{transform:scaleX(0)}
 .axp-free b{font-weight:500;font-size:15px}
 .axp-free span{font-size:14px;color:var(--ax-dim)}
 .axp-free .ax-ico{width:36px;height:36px;border-radius:50%}
+.axp-adds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.axp-addon{display:flex;align-items:center;gap:14px;padding:18px 20px;border-radius:18px;box-shadow:0 0 0 1px var(--ax-line);background:#fff}
+.axp-addon>div{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.axp-addon b{font-weight:500;font-size:15px}
+.axp-addon span{font-size:13.5px;color:var(--ax-dim)}
+.axp-addon em{flex:none;font-style:normal;font-size:13px;font-weight:500;text-align:right;max-width:40%}
+.axp-addon .ax-ico{flex:none;width:36px;height:36px;border-radius:50%}
 .axp-fine{margin:22px 0 0;text-align:center;font-size:14px;color:var(--ax-dim)}
 .axp-fine a{display:inline-flex;align-items:center;gap:6px;margin-left:6px;color:var(--ax-ink);font-weight:500}
 .axp-fine a .ax-ar{width:14px;height:14px;transition:transform .3s var(--ax-ease)}
 .axp-fine a:hover .ax-ar{transform:translateX(3px)}
-@media (max-width:960px){.axp-grid{grid-template-columns:minmax(0,1fr);max-width:520px;margin-inline:auto}.axp-d{min-height:0}.axp-free{flex-direction:column;align-items:flex-start;max-width:520px;margin-inline:auto}}
+@media (max-width:1120px){.axp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.axp-adds{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){.axp-grid{grid-template-columns:minmax(0,1fr)}.axp-d{min-height:0}.axp-addon{flex-wrap:wrap}.axp-addon em{flex:1 1 100%;max-width:none;text-align:left;padding-left:50px}}
 
 /* ================================================================ questions */
 .axf{padding-block:140px 40px}
@@ -515,4 +528,4 @@ html.js .ax-rv.in{opacity:1;transform:none}
 
 /* One black text: marketing copy is ink, no gray halves */
 .ax-g{color:inherit}
-.ax-k,.ax-lede,.axt-p,.axi-k,.axi-p,.axb-card>p,.axp-d,.axp-fine,.axf-a p,.axp-free span{color:var(--ax-ink)}
+.ax-k,.ax-lede,.axt-p,.axi-k,.axi-p,.axb-card>p,.axp-d,.axp-fine,.axf-a p,.axp-free span,.axp-addon span,.axp-inc{color:var(--ax-ink)}

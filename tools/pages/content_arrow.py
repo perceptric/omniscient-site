@@ -578,7 +578,7 @@ CARDS = {
     'notes': ('Notes after', 'every call', 'Summary, action items and transcript land on the deal as the call ends.',
               ui_list([(img('Zoom'), 'Call ended, 32 minutes', 'Summary, action items, transcript', tg('On the deal', 'g')),
                        (ico('Check'), 'Send the security pack', 'Owner: you, by Friday', ''), (ico('Calendar'), 'Book a call with their CFO', 'Amara will share times', '')])),
-    'meddicc': ('MEDDICC', 'from what buyers say', 'On Business, the fields fill in from calls, each with the quote behind it.',
+    'meddicc': ('MEDDICC', 'from what buyers say', 'On Pro, the fields fill in from calls, each with the quote behind it.',
                 ui_fields('Harbor &amp; Pine', [('Metrics', 'Cut admin time by half', ''), ('Economic buyer', 'Marcus Lee, CFO', ''), ('Decision date', 'Before March', ''), ('Champion', 'Rina Sato', '')], 'MEDDICC')),
     'inbox': ('Replies waiting', 'on you come first', 'The threads that need an answer sit at the top, with the person and company on each.',
               ui_list([(fc('amara'), 'Amara Okafor', 'Can you send the security pack?', tg('Waiting on you', 'o')), (fc('diego'), 'Diego Ruiz', 'Pricing for 60 seats?', tg('Waiting on you', 'o')),

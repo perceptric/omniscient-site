@@ -75,7 +75,7 @@ In each step, the rep makes the call and the CRM does the typing.
 
 AI costs money to run, so vendors price it in different ways. Here are the four you'll see most:
 
-![Four ways AI CRMs charge for AI: Omniscient puts AI in the seat, from $12 per seat a month billed yearly; Attio, Clarify and Salesforce draw AI features from a pool of credits; Day AI charges per agent, with a free plan and agents from $24 a month; and Zoho CRM and Salesforce put their richest AI on upper plans](pricing-models.svg "Four ways to pay for AI")
+![Four ways AI CRMs charge for AI: Omniscient puts AI in the seat, from $40 per seat a month billed yearly; Attio, Clarify and Salesforce draw AI features from a pool of credits; Day AI charges per agent, with a free plan and agents from $24 a month; and Zoho CRM and Salesforce put their richest AI on upper plans](pricing-models.svg "Four ways to pay for AI")
 
 - **AI in the seat:** Each paid seat includes the AI, so you have one number to budget.
 - **Credits:** AI features draw from a monthly pool, so the bill tracks how much you use.
@@ -130,10 +130,10 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing**
 
-- Free: $0 for up to 2 people and 500 records
-- Starter: [$12/seat/month billed annually](/pricing/)
-- Pro: $39/seat/month billed annually
-- Business: $79/seat/month billed annually
+- Free: $0 for up to 2 people and 10,000 records
+- Sales: [$40/seat/month billed annually](/pricing/)
+- Pro: $99/seat/month billed annually
+- Enterprise: custom pricing
 
 ### 2. Salesforce
 
@@ -307,7 +307,7 @@ Clarify is a dedicated AI CRM designed to get a whole small team into the CRM wi
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$12/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$40/seat/month billed annually](/pricing/)
 Salesforce | salesforce.com | 4.4/5 | Agentforce agents at scale | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 Zoho CRM | zoho.com | 4.3/5 | Zia Agents and Agent Studio | [See pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
 Attio | attio.com | Not rated | Custom agents on your own data model | [$40/month billed annually](https://attio.com/pricing)

@@ -85,10 +85,10 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing**
 
-- Free: $0 for up to 2 people and 500 records
-- Starter: [$12/seat/month billed annually](/pricing/)
-- Pro: $39/seat/month billed annually
-- Business: $79/seat/month billed annually
+- Free: $0 for up to 2 people and 10,000 records
+- Sales: [$40/seat/month billed annually](/pricing/)
+- Pro: $99/seat/month billed annually
+- Enterprise: custom pricing
 
 ### 2. HubSpot
 
@@ -445,7 +445,7 @@ Twenty is a dedicated open source CRM designed for startups with engineers who w
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$12/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$40/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Marketing and sales on one CRM | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Pipedrive | pipedrive.com | 4.5/5 | Visual pipeline by deal stage | [See pricing](https://www.pipedrive.com/en/pricing)
 Attio | attio.com | Not rated | Objects you shape yourself | [$40/month for the workspace and first user](https://attio.com/pricing)
@@ -462,7 +462,7 @@ Twenty | twenty.com | Not rated | Open source, free to self-host | [$9/user/mont
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=salesforce-alternatives-for-startups&start=crm)**
 
-![Price per seat a month on yearly billing, on each alternative's first paid plan: Freshsales Growth $9, Twenty Pro $9, monday CRM Basic $12 from 3 seats, Omniscient Starter $12, Copper Basic $23, Salesflare Growth $29 and Attio Plus $35 for each user after the first. Outlined for comparison: Salesforce Starter Suite at $25 and Salesforce Pro Suite at $100. Not shown: HubSpot, Close, folk and Nutshell, which price their first plan in other ways, and Pipedrive and Zoho CRM.](seat-prices.svg)
+![Price per seat a month on yearly billing, on each alternative's first paid plan: Freshsales Growth $9, Twenty Pro $9, monday CRM Basic $12 from 3 seats, Copper Basic $23, Salesflare Growth $29, Attio Plus $35 for each user after the first and Omniscient Sales $40. Outlined for comparison: Salesforce Starter Suite at $25 and Salesforce Pro Suite at $100. Not shown: HubSpot, Close, folk and Nutshell, which price their first plan in other ways, and Pipedrive and Zoho CRM.](seat-prices.svg)
 
 ## Where Salesforce Shines
 

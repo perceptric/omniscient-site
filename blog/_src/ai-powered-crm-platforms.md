@@ -97,10 +97,10 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing**
 
-- Free: $0 for up to 2 people and 500 records
-- Starter: [$12/seat/month billed annually](/pricing/)
-- Pro: $39/seat/month billed annually
-- Business: $79/seat/month billed annually
+- Free: $0 for up to 2 people and 10,000 records
+- Sales: [$40/seat/month billed annually](/pricing/)
+- Pro: $99/seat/month billed annually
+- Enterprise: custom pricing
 
 ### 2. Salesforce
 
@@ -371,7 +371,7 @@ Freshsales is a practical AI-powered CRM platform for startups and mid-sized bus
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$12/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$40/seat/month billed annually](/pricing/)
 Salesforce | salesforce.com | Not rated | Agentforce agents | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 HubSpot | hubspot.com | Not rated | Agents on HubSpot Credits | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Microsoft Dynamics 365 Sales | dynamics.microsoft.com | Not rated | Copilot in Outlook and Teams | [$65/user/month billed annually](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
@@ -416,14 +416,14 @@ One week with your own inbox connected will teach you more than any demo. Run th
 
 The second and third tests matter most. A platform that fills in a wrong amount with confidence costs more than an empty field, because someone will forecast from that number.
 
-![Lowest paid plan on each platform, billed yearly: Freshsales $9 a user, monday CRM $12 a seat, Omniscient $12 a seat, HubSpot from $20 a seat, Day AI $24 an agent, Salesforce $25 a user, Attio $40 a month with 1 seat, Clarify $40 a month for the workspace, and Microsoft Dynamics 365 Sales $65 a user](/assets/blog/ai-powered-crm-platforms/lowest-plans.svg)
+![Lowest paid plan on each platform, billed yearly: Freshsales $9 a user, monday CRM $12 a seat, HubSpot from $20 a seat, Day AI $24 an agent, Salesforce $25 a user, Omniscient $40 a seat, Attio $40 a month with 1 seat, Clarify $40 a month for the workspace, and Microsoft Dynamics 365 Sales $65 a user](/assets/blog/ai-powered-crm-platforms/lowest-plans.svg)
 
 ## Free Plans and Trials
 
 Most of these platforms let you test the AI before you pay:
 
-- **Free plans:** Omniscient (up to 2 people and 500 records), Salesforce Free Suite, HubSpot (up to 2 users), Zoho CRM (up to 3 users), Attio (up to 3 seats), Day AI (teammates who capture meetings) and Clarify (1,000 credits a month).
-- **Free trials:** Omniscient gives 14 days of Pro with no credit card, Salesforce gives 30 days on every Sales Cloud edition, and monday CRM and Freshsales give 14 days.
+- **Free plans:** Omniscient (up to 2 people and 10,000 records), Salesforce Free Suite, HubSpot (up to 2 users), Zoho CRM (up to 3 users), Attio (up to 3 seats), Day AI (teammates who capture meetings) and Clarify (1,000 credits a month).
+- **Free trials:** Omniscient gives 14 days of Sales with no credit card, Salesforce gives 30 days on every Sales Cloud edition, and monday CRM and Freshsales give 14 days.
 - **Talk to sales:** Lightfield and the top editions of Salesforce, HubSpot and Microsoft Dynamics 365 Sales start with a call.
 
 If you want to read more about the idea behind these platforms, see [what an agentic CRM is](/blog/agentic-crm/) and [what an AI CRM is](/blog/what-is-an-ai-crm/). Our list of the [best AI CRMs](/blog/best-ai-crm/) covers more tools, and the [best CRMs for startups](/blog/best-crm-for-startups/) covers smaller teams.

@@ -134,35 +134,15 @@
 
   /* ---------------------------------------------------------------- pricing */
   all(".axp").forEach(function (sec) {
-    var cycle = "y";
-    var cards = all(".axp-card", sec);
-    function money(v) { return "$" + Math.round(v).toLocaleString("en-US"); }
-    function total(card) {
-      var seats = +card.dataset.seats, per = +card.dataset[cycle];
-      var rec = card.querySelector(".axp-add input").checked ? 25 : 0;
-      var sum = (per + rec) * seats, off = seats > 50 ? 0.2 : seats > 20 ? 0.1 : 0;
-      card.querySelector(".axp-price b").textContent = "$" + per;
-      card.querySelector(".axp-bill").textContent = cycle === "y" ? "Billed yearly" : "Billed monthly";
-      card.querySelector(".axp-step output").textContent = seats;
-      card.querySelector(".axp-total b").textContent = money(sum * (1 - off));
-      card.querySelector(".axp-off").textContent = off ? Math.round(off * 100) + "% off for " + seats + " seats, " + money(sum * off) + " saved a month" : "";
-    }
     all(".axp-cycle button", sec).forEach(function (b) {
       b.addEventListener("click", function () {
-        cycle = b.dataset.cycle;
+        var cycle = b.dataset.cycle;
         all(".axp-cycle button", sec).forEach(function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
-        cards.forEach(total);
-      });
-    });
-    cards.forEach(function (card) {
-      all(".axp-step button", card).forEach(function (b) {
-        b.addEventListener("click", function () {
-          card.dataset.seats = Math.max(1, Math.min(100, +card.dataset.seats + +b.dataset.d));
-          total(card);
+        all("[data-" + cycle + "]", sec).forEach(function (el) {
+          var v = el.dataset[cycle];
+          el.textContent = el.tagName === "B" ? "$" + v : v;
         });
       });
-      card.querySelector(".axp-add input").addEventListener("change", function () { total(card); });
-      total(card);
     });
   });
 

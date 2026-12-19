@@ -5,8 +5,9 @@ Each post marks a price or claim "check" when it couldn't be confirmed on the ve
 ## Omniscient (applies to every post)
 
 - Positioning: posts describe Omniscient as an agentic CRM built on Omniscience, the context layer agents query, with Otto answering through skills (see .claude/skills/omniscient-positioning). Deal Room, proposals and Contract Management are gone from every post.
-- Posts quote the Starter price, $19 per seat a month billed yearly, from the home page pricing section.
-- The free trial: posts say 14 days, no card, from the home page.
+- Posts quote the Sales price, $40 per seat a month billed yearly, from /pricing/.
+- The free trial: posts say 14 days of Sales, no card, from /pricing/.
+- December 19, 2026: Omniscient prices changed to Free (2 people, 10,000 records), Sales $40, Pro $99 and Enterprise on request, per seat a month billed yearly, with no seat discounts. Every post, chart and the positioning skill now use them; team-of-5 totals are Sales $200 and Pro $495. Comparisons that said Omniscient cost less (folk, Attio, HubSpot, the lowest-seat charts) were reworded or re-sorted.
 
 ## best-ai-crm (3066 words, 4 visuals)
 

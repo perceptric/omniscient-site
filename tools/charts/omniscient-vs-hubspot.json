@@ -2,7 +2,7 @@
  {
   "file": "pricing.svg",
   "svgTitle": "HubSpot Sales Hub and Omniscient starting prices per seat a month",
-  "desc": "HubSpot Sales Hub: Free $0 for up to 2 users and 1,000 contacts; Starter from $20 per seat a month, with lower prices for new customers; Professional $90 to $100 per seat a month by how you pay, plus a $1,500 onboarding fee paid once; Enterprise from $150 per seat a month, plus a $3,500 onboarding fee paid once. Omniscient, per seat a month billed yearly: Free $0 for up to 2 people and 500 records; Starter $12, and monthly billing costs 20% more; Pro $39 with the pipeline board and forecast; Business $79 with the manager view and call coaching. Plans as of November 2026.",
+  "desc": "HubSpot Sales Hub: Free $0 for up to 2 users and 1,000 contacts; Starter from $20 per seat a month, with lower prices for new customers; Professional $90 to $100 per seat a month by how you pay, plus a $1,500 onboarding fee paid once; Enterprise from $150 per seat a month, plus a $3,500 onboarding fee paid once. Omniscient, per seat a month billed yearly: Free $0 for up to 2 people and 10,000 records; Sales $40 with 2 AI agents prospecting, and monthly billing costs 20% more; Pro $99 with the forecast and call coaching; Enterprise priced on request. Plans as of November 2026.",
   "type": "compare",
   "label": "Pricing",
   "title": "Starting prices per seat a month",
@@ -36,19 +36,19 @@
     "items": [
      {
       "name": "Free: $0",
-      "text": "For up to 2 people and 500 records"
+      "text": "For up to 2 people and 10,000 records"
      },
      {
-      "name": "Starter: $12",
-      "text": "Monthly billing costs 20% more"
+      "name": "Sales: $40",
+      "text": "2 AI agents prospecting, monthly billing costs 20% more"
      },
      {
-      "name": "Pro: $39",
-      "text": "Adds the pipeline board and forecast"
+      "name": "Pro: $99",
+      "text": "Adds the forecast and call coaching"
      },
      {
-      "name": "Business: $79",
-      "text": "Adds the manager view and call coaching"
+      "name": "Enterprise: custom",
+      "text": "Adds SSO, SCIM and audit logs"
      }
     ]
    }
@@ -80,11 +80,22 @@
     "logo": "tryomniscient.com",
     "hero": true,
     "items": [
-     "A Pro seat, with no onboarding fee",
-     "Gmail or Outlook and your calendar",
-     "Your HubSpot data, imported read-only",
-     "Pipelines that keep their HubSpot stages",
-     "Then the forecast reads from your deals"
+     {
+      "name": "Free: $0",
+      "text": "For up to 2 people and 10,000 records"
+     },
+     {
+      "name": "Sales: $40",
+      "text": "2 AI agents prospecting, monthly billing costs 20% more"
+     },
+     {
+      "name": "Pro: $99",
+      "text": "Adds the forecast and call coaching"
+     },
+     {
+      "name": "Enterprise: custom",
+      "text": "Adds SSO, SCIM and audit logs"
+     }
     ],
     "numbered": true
    }

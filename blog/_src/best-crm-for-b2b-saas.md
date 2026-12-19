@@ -85,10 +85,10 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing**
 
-- Free: $0 for up to 2 people and 500 records
-- Starter: [$12/seat/month billed annually](/pricing/)
-- Pro: $39/seat/month billed annually
-- Business: $79/seat/month billed annually
+- Free: $0 for up to 2 people and 10,000 records
+- Sales: [$40/seat/month billed annually](/pricing/)
+- Pro: $99/seat/month billed annually
+- Enterprise: custom pricing
 
 ### 2. HubSpot
 
@@ -443,7 +443,7 @@ Twenty is a dedicated open source CRM designed for product-led SaaS teams with e
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$12/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$40/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Inbound marketing and sales together | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Salesforce | salesforce.com | 4.4/5 | Editions for enterprise sales | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 Attio | attio.com | Not rated | Product usage in your data model | [$40/month for the workspace and first user](https://attio.com/pricing)
@@ -460,7 +460,7 @@ Twenty | twenty.com | Not rated | Open source with full APIs | [$9/user/month bi
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-b2b-saas&start=crm)**
 
-![First paid plan per seat a month: Freshsales Growth $9 billed yearly, Twenty Pro $9 billed yearly, monday CRM Basic $12 billed yearly for 3 seats or more, Omniscient Starter $12 billed yearly, HubSpot Sales Hub Starter from $20, Day AI Turbo $24 per agent billed yearly, Salesforce Starter Suite $25 monthly or yearly, Salesflare Growth $29 billed yearly, Attio Plus $35 for each user after the first and Close Essentials $35 billed yearly. Close Solo is $9 for one user, Clarify charges for AI work with unlimited seats, free and then $50 a month, and Pipedrive and Zoho CRM are not shown](entry-prices.svg)
+![First paid plan per seat a month: Freshsales Growth $9 billed yearly, Twenty Pro $9 billed yearly, monday CRM Basic $12 billed yearly for 3 seats or more, HubSpot Sales Hub Starter from $20, Day AI Turbo $24 per agent billed yearly, Salesforce Starter Suite $25 monthly or yearly, Salesflare Growth $29 billed yearly, Attio Plus $35 for each user after the first, Close Essentials $35 billed yearly and Omniscient Sales $40 billed yearly. Close Solo is $9 for one user, Clarify charges for AI work with unlimited seats, free and then $50 a month, and Pipedrive and Zoho CRM are not shown](entry-prices.svg)
 
 ## What a B2B SaaS Team Needs From Its CRM
 

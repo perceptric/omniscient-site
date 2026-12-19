@@ -188,13 +188,13 @@
   "label": "First team plan",
   "title": "Per seat a month, billed yearly",
   "svgTitle": "First team plan per seat a month on other CRMs, billed yearly",
-  "desc": "The first team plan per seat a month on yearly billing: Omniscient Starter $12, folk Standard $24, Attio Plus $35 per added seat, Close Essentials $35. Pipedrive prices are on its pricing page. From each vendor's site, December 2026.",
+  "desc": "The first team plan per seat a month on yearly billing: Omniscient Sales $40, folk Standard $24, Attio Plus $35 per added seat, Close Essentials $35. Pipedrive prices are on its pricing page. From each vendor's site, December 2026.",
   "rows": [
    {
-    "label": "Omniscient Starter",
+    "label": "Omniscient Sales",
     "logo": "tryomniscient.com",
-    "value": 12,
-    "display": "$12"
+    "value": 40,
+    "display": "$40"
    },
    {
     "label": "folk Standard",

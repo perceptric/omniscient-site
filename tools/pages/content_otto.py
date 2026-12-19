@@ -63,7 +63,7 @@ dict(slug='product/find-leads',
   faq=[('Where do the leads come from?', 'From a global database of 808M+ professionals and 130M validated business emails in 249 countries. Results are checked and shown with why each one fits.'),
        ('Does Otto save leads on his own?', 'No. Otto shows the list, and you pick who to save. Nothing lands in your CRM without your click.'),
        ('Does it use LinkedIn?', 'No. Otto never reads LinkedIn in the background. To save someone from LinkedIn, use the Chrome extension on their profile.'),
-       ('How many leads can I find?', 'Lead searches use credits from your plan. Pro and Business plans include more each month.')],
+       ('How many leads can I find?', 'Sales includes 2,000 new contacts a month with verified emails, and Pro includes 10,000. You can add more on any paid plan.')],
   rel=['product/clean-data', 'product/ask-otto', 'product/chrome-extension']),
 
 # ------------------------------------------------------------------ Skills

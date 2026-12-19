@@ -25,7 +25,7 @@ Never shrink Omniscient to one feature ("answers with quotes", "a CRM that fills
 
 - Headline: "The Agentic CRM for Modern Brands" (on the homepage the last two words swap: Modern, Ambitious, Future-proof or Forward-thinking, then Brands, Agencies or SaaS).
 - Pick line: "Pick Omniscient if you want one agentic CRM for your whole sales motion, from finding leads to closing deals, with Otto doing the busy work."
-- ```tools row: `Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$12 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion`
+- ```tools row: `Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $40 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion`
 - "What you want next" table cell: "One CRM for the whole sales motion, from the first lead to the closed deal".
 
 ## Facts you may state
@@ -44,11 +44,19 @@ Never shrink Omniscient to one feature ("answers with quotes", "a CRM that fills
 
 ## Pricing (state exactly)
 
-14-day free trial of Pro, no credit card. Billed yearly (monthly costs 20% more): Free $0 for up to 2 people and 500 records, with email and calendar sync, workflows from your own mailbox and the Chrome extension (Otto is not included after the trial); Starter $12 per seat a month; Pro $39; Business $79. Free teammates can join a Pro or Business workspace. Paid seats include Otto: Starter has fast answers, Pro adds smart answers, Business adds "Think harder" answers. Otto finds 100 leads in the trial, 1,000 a month per seat on Pro and 2,500 on Business, shared across the workspace. Call recording with a notetaker is a $25 per seat add-on. 21 to 50 seats get 10% off; 51 to 100 seats get 20% off. Check /pricing/ before each post; if it differs from this, use /pricing/ and log it in docs/blog-checks.md.
+14-day free trial of Sales, no credit card. Per seat a month, billed yearly (monthly billing costs 20% more). No seat discounts.
+
+- **Free:** $0, for up to 2 people and 10,000 records. A CRM that fills itself from email and calendar, the Chrome extension and the phone app.
+- **Sales:** $40 a seat a month billed yearly ($48 monthly). Most popular. 2 AI agents prospecting 24/7, 10,000 emails a month, 2,000 new contacts a month from 808M people in 249 countries, verified work emails and mobile numbers (50 mobile numbers a month), warm leads from buying signals and lookalikes, website visitors identified, Otto writes every email and drafts every reply, 4 sending mailboxes included and warmed.
+- **Pro:** $99 a seat a month billed yearly ($119 monthly). Everything in Sales plus 5 AI agents, 50,000 emails a month, 10,000 new contacts a month, 150 mobile numbers a month, 10 sending mailboxes, deal reviews and call coaching, forecast from every call and email, MEDDICC filled in from calls, "Think harder" answers and admin controls.
+- **Enterprise:** custom price (talk to sales). Everything in Pro plus custom agents and volume, SSO, SCIM and audit logs, and onboarding with our team.
+- **Add-ons:** call recording with a notetaker in Meet, Zoom and Teams, $25 a seat a month; more mailboxes, $5 each a month; more emails and contacts, priced by volume.
+
+For a team of 5, Sales is $200 a month and Pro is $495, billed yearly. Check /pricing/ before each post; if it differs from this, use /pricing/ and log it in docs/blog-checks.md.
 
 ## Honest trade-offs you may use
 
-No phone dialer (Close fits phone teams). No bulk marketing email (HubSpot fits). The best parts start on Pro. Newer product with a shorter track record.
+No phone dialer (Close fits phone teams). No bulk marketing email (HubSpot fits). Prospecting and outreach start on Sales; coaching and forecasting start on Pro. Newer product with a shorter track record.
 
 ## Never say
 

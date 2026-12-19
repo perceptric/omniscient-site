@@ -147,7 +147,7 @@ COPY = {
   faq=[("Where do the leads come from?", "From a global database of 808M+ professionals and 130M validated business emails in 249 countries. Each result shows why it matches what you asked for."),
        ("Does Otto add leads by himself?", "No. Otto shows you the list, and you pick who to save. Nothing goes into your CRM without your click."),
        ("Does it use LinkedIn?", "No. Otto never reads LinkedIn in the background. To save someone from LinkedIn, use the Chrome extension while you're on their profile."),
-       ("How many leads can I find?", "Lead searches use credits from your plan. Pro and Business plans include more each month.")]),
+       ("How many leads can I find?", "Sales includes 2,000 new contacts a month with verified emails, and Pro includes 10,000. You can add more on any paid plan.")]),
 
 'product/skills': dict(
   h1="Your best playbook, executed by every rep",
@@ -314,7 +314,7 @@ COPY = {
   faq=[("Is Omniscient a fit before we hire salespeople?", "Yes. Founders run sales in Omniscient themselves, then add their first reps to the same workspace when they're ready."),
        ("How long does setup take?", "Most founders are up and running the same afternoon. Connect Gmail and your calendar, import your list, and Otto takes it from there."),
        ("Will it send emails for me?", "No. Otto writes drafts. You send them from your own inbox, so every email sounds like you."),
-       ("What does it cost?", "Free is $0 for 2 people and 500 records. Paid plans start at $12 per seat a month, billed yearly, and you can try Pro free for 14 days with no card.")]),
+       ("What does it cost?", "Free is $0 for 2 people and 10,000 records. Sales is $40 per seat a month, billed yearly, and you can try it free for 14 days with no card.")]),
 
 'for/sales': dict(
   h1="More selling time. A forecast you can stand behind.",

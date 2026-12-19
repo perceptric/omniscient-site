@@ -30,7 +30,7 @@ Prices are from each vendor's site in November 2026.
 Name | Domain | What it is | Starting price | Best for
 Attio | attio.com | A flexible CRM with email sync, sequences on Pro and AI on credits | [Free for up to 3 users, Plus from $40 a month for the workspace and first user, billed yearly](https://attio.com/pricing) | Teams that want to design their own data model
 HubSpot | hubspot.com | A customer platform with marketing, sales and service hubs on one CRM | [Free for up to 2 users, Sales Hub Starter from $20 per seat a month](https://www.hubspot.com/pricing/sales) | Teams whose leads come from marketing
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [Paid from $12 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [Paid from $40 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 ## Attio vs HubSpot at a glance
@@ -182,8 +182,8 @@ Omniscient is one agentic CRM for the whole sales motion, from finding the next 
 
 Here is what you get on [Omniscient's plans](/pricing/):
 
-- Starter costs $12 per seat a month billed yearly, Pro costs $39 and Business costs $79, with a 14-day free trial of Pro and no credit card.
-- Free teammates can join a Pro or Business workspace, and the CRM's AI is part of every paid seat.
+- Sales costs $40 per seat a month billed yearly and Pro costs $99, Enterprise is priced on request, and Sales is free to try for 14 days with no credit card.
+- The CRM's AI and 2 or more AI agents prospecting 24/7 are part of every paid seat.
 - Otto builds lead lists with work emails, preps and recaps your meetings and keeps the pipeline board and forecast current.
 - Otto answers through [skills](/product/skills/), fixed steps for jobs like researching an account or reviewing the pipeline, so the same question gets the same kind of answer every time.
 - Omniscient imports companies, contacts, deals with their stages, and notes from HubSpot or Attio.

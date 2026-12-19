@@ -33,7 +33,7 @@
  {
   "file": "pricing-models.svg",
   "svgTitle": "How AI CRMs charge for AI",
-  "desc": "Four ways AI CRMs charge for AI: Omniscient puts AI in the seat, from $12 per seat a month billed yearly; Attio, Clarify and Salesforce draw AI features from a pool of credits; Day AI charges per agent, with a free plan and agents from $24 a month; and Zoho CRM and Salesforce put their richest AI on upper plans. From each vendor's site, November 2026.",
+  "desc": "Four ways AI CRMs charge for AI: Omniscient puts AI in the seat, from $40 per seat a month billed yearly; Attio, Clarify and Salesforce draw AI features from a pool of credits; Day AI charges per agent, with a free plan and agents from $24 a month; and Zoho CRM and Salesforce put their richest AI on upper plans. From each vendor's site, November 2026.",
   "type": "cards",
   "label": "Pricing",
   "title": "Four ways to pay for AI",
@@ -42,7 +42,7 @@
    {
     "icon": "user",
     "name": "AI in the seat",
-    "text": "From $19 per seat a month, billed yearly",
+    "text": "From $40 per seat a month, billed yearly",
     "hero": true,
     "logos": [
      "tryomniscient.com"

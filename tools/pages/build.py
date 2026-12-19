@@ -233,7 +233,7 @@ PAGE_CSS = r'''
 .cmpt thead th.pop small{color:#a8a8a5}
 .cmpt tbody th{text-align:left;font-weight:400;color:#3b3b3b;min-width:260px}
 .cmpt tr.grp th{text-align:left;font-weight:600;font-size:13px;color:var(--ink);background:#fafaf9;padding-top:16px}
-.cmpt td:nth-child(4){background:#fafaf9}
+.cmpt td:nth-child(3){background:#fafaf9}
 .cmpt .tick{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#0a0a0a;color:#fff}
 .cmpt .tick svg{width:12px;height:12px}
 .cmpt .no{color:#c4c4c4}
@@ -467,7 +467,7 @@ def page(s, P):
       <input id="hero-email" name="email" type="email" autocomplete="email" placeholder="Work email" required>
       <button class="btn btn-black lg" type="submit">Get started {ic("ChevronRight","i14")}</button>
     </form>
-    <ul class="hchecks"><li>{ic("Check","i14")}Try Pro free for 14 days</li><li>{ic("Check","i14")}No card needed</li></ul>
+    <ul class="hchecks"><li>{ic("Check","i14")}Try Sales free for 14 days</li><li>{ic("Check","i14")}No card needed</li></ul>
   </div>
   <div class="widebox pshot rv">{hero}</div>
   {works}
@@ -526,7 +526,7 @@ def patch_home(s):
     s = s.replace("    location.hash='start'; });", "    location.href=f.action+'?email='+encodeURIComponent(v); });")
     s = re.sub(r'href="#start">(Start free[^<]*)', lambda m: f'href="{SIGNUP}">{m.group(1)}', s)
     s = s.replace('href="#demo">Book a demo', f'href="{DEMO}">Book a demo')
-    s = s.replace('href="#start">Choose Starter', f'href="{SIGNUP}">Choose Starter').replace('href="#demo">Talk to sales', f'href="{DEMO}">Talk to sales')
+    s = s.replace('href="#start">Start free trial', f'href="{SIGNUP}">Start free trial').replace('href="#demo">Talk to sales', f'href="{DEMO}">Talk to sales')
     return s
 
 # ---------- the header and footer for the older pages (blog, pricing, security, privacy, terms, 404) ----------
@@ -590,45 +590,44 @@ def build_chrome(s):
 
 # ---------- the Pricing page, in the same style ----------
 CMP = [
-  ('Capture and records', [
-    ('People in the workspace', '2', 'No limit', 'No limit', 'No limit'),
-    ('Records (people and companies)', '500', 'No limit', 'No limit', 'No limit'),
-    ('Gmail, Outlook and calendar capture', 1, 1, 1, 1),
-    ('Record pages, tables, notes and tasks', 1, 1, 1, 1),
-    ('Chrome extension', 1, 1, 1, 1),
-    ('Custom fields and saved views', 0, 0, 1, 1)]),
+  ('Prospecting', [
+    ('AI agents prospecting 24/7', 0, '2', '5', 'Custom'),
+    ('Emails a month', 0, '10,000', '50,000', 'Custom'),
+    ('New contacts with verified emails a month', 0, '2,000', '10,000', 'Custom'),
+    ('People to search, in 249 countries', 0, '808M', '808M', '808M'),
+    ('Verified work emails', 0, 1, 1, 1),
+    ('Mobile numbers a month', 0, '50', '150', 'Custom'),
+    ('Warm leads from buying signals and lookalikes', 0, 1, 1, 1),
+    ('Website visitors identified', 0, 1, 1, 1)]),
   ('Outreach', [
-    ('Workflows and outbound email from your own mailbox', 1, 1, 1, 1),
-    ('Otto writes workflow emails', 0, 1, 1, 1),
-    ('Leads Otto finds per seat a month', 0, 0, '1,000', '2,500')]),
-  ('Otto and AI', [
-    ('Ask Otto, fast answers', 0, 1, 1, 1),
-    ('Smart answers', 0, 0, 1, 1),
-    ('"Think harder" answers', 0, 0, 0, 1),
-    ('Follow-up email drafts', 0, 1, 1, 1),
-    ('Otto fills fields with proof', 0, 0, 1, 1),
-    ('Agents', 0, '2', '5', '15')]),
-  ('Meetings', [
-    ('Meeting notes from Meet and Zoom transcripts', 0, 1, 1, 1),
-    ('Meeting prep briefs', 0, 0, 1, 1),
-    ('MEDDICC filled in from calls', 0, 0, 0, 1)]),
-  ('Pipeline and reporting', [
-    ('Pipeline board and forecast', 0, 0, 1, 1),
-    ('Deal review and call coaching', 0, 0, 0, 1)]),
-  ('Team and admin', [
-    ('Add Free teammates to a paid workspace', 0, 0, 1, 1),
-    ('Admin controls', 0, 0, 0, 1)]),
+    ('Otto writes every email and drafts every reply', 0, 1, 1, 1),
+    ('Sending mailboxes, warmed for you', 0, '4', '10', 'Custom'),
+    ('Unified inbox', 1, 1, 1, 1)]),
+  ('CRM', [
+    ('Fills itself from email and calendar', 1, 1, 1, 1),
+    ('Records', '10,000', 'No limit', 'No limit', 'No limit'),
+    ('People in the workspace', '2', 'No limit', 'No limit', 'No limit'),
+    ('Chrome extension and phone app', 1, 1, 1, 1)]),
+  ('Coaching', [
+    ('Deal reviews and call coaching', 0, 0, 1, 1),
+    ('Forecast from every call and email', 0, 0, 1, 1),
+    ('MEDDICC filled in from calls', 0, 0, 1, 1),
+    ('"Think harder" answers', 0, 0, 1, 1)]),
+  ('Admin and security', [
+    ('Admin controls', 0, 0, 1, 1),
+    ('SSO, SCIM and audit logs', 0, 0, 0, 1),
+    ('Onboarding with our team', 0, 0, 0, 1)]),
 ]
 
 PRICING_FAQ = [
-  ('Do I have to leave my current CRM?', 'No. Connect your inbox and calendar and run Omniscient next to it. When you are ready, we move your companies, people, deals and notes over from HubSpot, Salesforce, Pipedrive or Attio for you.'),
-  ('What do I get on Free?', 'Free is $0 for as long as you like, for up to 2 people and 500 records. It includes email and calendar sync, workflows from your own mailbox and the Chrome extension. Otto is not included after the 14-day trial.'),
-  ('How many leads can Otto find?', 'The 14-day trial includes 100 leads. Pro includes 1,000 leads a month per seat and Business includes 2,500, shared across the workspace.'),
-  ('Is the AI really included?', 'Yes. Every paid seat includes Otto. Starter has fast answers, Pro adds smart answers, and Business adds "Think harder" answers.'),
-  ('Does a bot join my calls?', 'Only if you want one. Omniscient reads the transcripts Google Meet, Zoom and Teams already create. The call recording add-on sends a notetaker when you would rather Omniscient record the call.'),
-  ('Can Omniscient send follow-up emails for me?', 'Otto writes drafts that you send from your own inbox. Workflows can also send follow-ups from your team\'s own templates, from each owner\'s mailbox, and a reply stops the run.'),
-  ('What if Otto gets something wrong?', 'Every value Otto suggests shows the quote it came from, and it waits for you to accept or skip it. Values a person typed are never changed, and you can undo any change.'),
-  ('Do you offer discounts for bigger teams?', 'Yes. Teams of 21 to 50 seats get 10% off, and 51 to 100 seats get 20% off. For more than 100 seats, talk to us.'),
+  ('Do I have to leave my current CRM?', 'No. Connect your inbox and calendar and run Omniscient next to it. When you are ready, we move your companies, people, deals and notes over from your old CRM for you.'),
+  ('What do I get on Free?', 'Free is $0 for as long as you like, for up to 2 people and 10,000 records. It includes a CRM that fills itself from email and calendar, the unified inbox, the Chrome extension and the phone app. The AI agents and outreach come with Sales.'),
+  ('How many people can the agents reach?', 'Sales includes 2 AI agents prospecting 24/7, 10,000 emails a month and 2,000 new contacts a month with verified emails. Pro raises that to 5 agents, 50,000 emails and 10,000 new contacts. Need more? Add volume on any paid plan.'),
+  ('Where do the leads come from?', 'From 808M people in 249 countries. The agents find warm leads from buying signals, lookalikes of your best customers and the companies visiting your website, then add verified work emails and mobile numbers.'),
+  ('Which mailboxes send the emails?', 'Sales includes 4 sending mailboxes and Pro includes 10, set up and warmed for you. More mailboxes are $5 each a month.'),
+  ('Can I pay monthly?', 'Yes. Monthly billing costs 20% more: Sales is $48 and Pro is $119 a seat a month. Try Sales free for 14 days first, no card needed.'),
+  ('What does Enterprise add?', 'Custom agents and volume, SSO, SCIM and audit logs, and onboarding with our team. Talk to us and we will price it for your team.'),
+  ('Does a bot join my calls?', 'Only if you want one. Omniscient reads the transcripts Google Meet, Zoom and Teams already create. The call recording add-on, $25 a seat a month, sends a notetaker when you would rather Omniscient record the call.'),
 ]
 
 def pricing_page(s):
@@ -636,28 +635,28 @@ def pricing_page(s):
     rows = ''
     for g, items in CMP:
         rows += f'<tr class="grp"><th colspan="5">{g}</th></tr>' + ''.join(f'<tr><th>{n}</th>{cell(a)}{cell(b)}{cell(c)}{cell(d)}</tr>' for n, a, b, c, d in items)
-    table = (f'<div class="cmpt rv"><table><thead><tr><th></th><th>Free<small>$0</small></th><th>Starter<small>$12</small></th><th class="pop">Pro<small>$39</small></th><th>Business<small>$79</small></th></tr></thead><tbody>{rows}</tbody></table></div>')
+    table = (f'<div class="cmpt rv"><table><thead><tr><th></th><th>Free<small>$0</small></th><th class="pop">Sales<small>$40</small></th><th>Pro<small>$99</small></th><th>Enterprise<small>Custom</small></th></tr></thead><tbody>{rows}</tbody></table></div>')
     body = f'''<main id="top">
 <section class="phero">
   <canvas id="hsky" aria-hidden="true"></canvas>
   <div class="wrap">
-    <span class="hpill"><span class="hp-new">Pricing</span><span class="hp-ic">{ic("Dollar")}</span>Per seat, AI included</span>
-    <h1>Pay per seat. Otto is included.</h1>
-    <p class="plede">Every paid seat comes with Otto and the AI behind him, so a busy month never adds a usage bill. Start with a 14-day free trial of Pro.</p>
+    <span class="hpill"><span class="hp-new">Pricing</span><span class="hp-ic">{ic("Dollar")}</span>Per seat, Otto included</span>
+    <h1>Your AI sales team, from $40 a seat.</h1>
+    <p class="plede">AI agents find warm leads, write every email and draft every reply, on a CRM that fills itself. Start with a 14-day free trial of Sales.</p>
     <form class="hero-form" action="{SIGNUP}" novalidate>
       <label class="sr" for="hero-email">Work email</label>
       <input id="hero-email" name="email" type="email" autocomplete="email" placeholder="Work email" required>
       <button class="btn btn-black lg" type="submit">Start free trial {ic("ChevronRight","i14")}</button>
     </form>
-    <ul class="hchecks"><li>{ic("Check","i14")}Try Pro free for 14 days</li><li>{ic("Check","i14")}No card needed</li></ul>
+    <ul class="hchecks"><li>{ic("Check","i14")}Try Sales free for 14 days</li><li>{ic("Check","i14")}No card needed</li></ul>
   </div>
 </section>
 {AX.pricing_html('Pick the plan that fits your team', more=False)}
 <section class="sec" id="compare"><div class="wrap"><div class="sec-head"><div><h2>Everything in each plan</h2></div><div><p>Prices are per seat a month, billed yearly. Monthly billing costs 20% more.</p></div></div>{table}</div></section>
-{industries_part('pricing')}{AX.faq_html(PRICING_FAQ)}
-{AX.end_html('Start free.', 'Pick a plan when it clicks.', '/pricing')}</main>
+{industries_part('pricing')}{AX.faq_html(PRICING_FAQ, n=len(PRICING_FAQ))}
+{AX.end_html('Start free.', 'Pick a plan when it clicks.', '/pricing', tick=[t for t in AX.TICK if 'import' not in t])}</main>
 '''
-    out = shell_html(s, 'Pricing: Omniscient', 'Omniscient pricing per seat, with Otto and the AI included. Free for 2 people, Starter $12, Pro $39, Business $79, billed yearly. Try Pro free for 14 days.', '/pricing/', body)
+    out = shell_html(s, 'Pricing: Omniscient', 'Omniscient pricing per seat. Free for 2 people, Sales $40 and Pro $99 a seat a month billed yearly, Enterprise on request. Try Sales free for 14 days.', '/pricing/', body)
     out = out.replace('<link rel="stylesheet" href="/assets/omni.css">', '<link rel="stylesheet" href="/assets/omni.css">\n<link rel="stylesheet" href="/assets/feature-demo.css">', 1)
     open(os.path.join(ROOT, 'pricing', 'index.html'), 'w').write(with_arrow(out))
 

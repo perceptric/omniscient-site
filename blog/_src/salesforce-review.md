@@ -26,7 +26,7 @@ If you want a CRM that runs the whole sales motion for you on day one, from lead
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Salesforce | salesforce.com | A sales CRM platform with Agentforce agents, forecasting and a large app marketplace | [Free Suite at $0, Starter Suite at $25 per user a month](https://www.salesforce.com/sales/pricing/) | Growing and large companies that want a CRM they can shape to any process
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$12 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$40 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 ## What Salesforce is best at
@@ -104,7 +104,7 @@ Here is how the editions work:
 
 For 5 users, Starter Suite comes to $125 a month and Pro Suite to $500. Core costs $975 a month and Advanced $1,975, both billed yearly.
 
-![What a team of 5 users pays a month: Salesforce Starter Suite $125, Pro Suite $500, Core $975 and Advanced $1,975; Omniscient Starter $60, Pro $195 and Business $395, billed yearly](team-cost.svg "A team of 5 users")
+![What a team of 5 users pays a month: Salesforce Starter Suite $125, Pro Suite $500, Core $975 and Advanced $1,975; Omniscient Sales $200 and Pro $495, billed yearly](team-cost.svg "A team of 5 users")
 
 Many teams also budget for setup. Salesforce is often set up by an admin or a partner, and extra Agentforce use beyond the included credits is billed on top.
 
@@ -154,9 +154,9 @@ What Otto does for you:
 
 Moving over is simple. Omniscient [imports from Salesforce](/integrations/) with read-only access, bringing accounts, contacts, leads, opportunities and notes.
 
-Paid seats include the CRM's AI, and [Omniscient's plans](/pricing/) start at $12 per seat a month on Starter, $39 on Pro and $79 on Business, billed yearly, with a 14-day free trial of Pro and no credit card.
+Paid seats include the CRM's AI, and [Omniscient's plans](/pricing/) start at $40 per seat a month on Sales and $99 on Pro, billed yearly, and Enterprise is priced on request. You can try Sales free for 14 days with no credit card.
 
-Salesforce is the better pick for large companies that need deep customization, territory planning and commissions in one platform. The best parts of Omniscient start on Pro, and it is a newer product with a shorter track record.
+Salesforce is the better pick for large companies that need deep customization, territory planning and commissions in one platform. Omniscient's coaching and forecasting start on Pro, and it is a newer product with a shorter track record.
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=salesforce-review&start=crm)**
 
@@ -180,7 +180,7 @@ A: Salesforce replaced them with new editions. Core replaces Enterprise at $195 
 Q: Is Salesforce good for small businesses?
 A: Salesforce works for small businesses through its Free Suite and its Starter Suite at $25 per user a month, which bring sales, service, marketing and commerce together with Slack. Small teams that want built-in AI and agents in a lower seat price often compare agentic CRMs too.
 Q: Which CRM is recommended for teams that want an easier start than Salesforce?
-A: For teams that want an easier start than Salesforce, we'd recommend Omniscient. It is one agentic CRM for the whole sales motion, with Otto finding leads, prepping meetings and keeping deals current, AI in every paid seat from $12 a month billed yearly, and a read-only import from Salesforce. Teams that mainly want sales and marketing together may prefer HubSpot.
+A: For teams that want an easier start than Salesforce, we'd recommend Omniscient. It is one agentic CRM for the whole sales motion, with Otto finding leads, prepping meetings and keeping deals current, AI in every paid seat from $40 a month billed yearly, and a read-only import from Salesforce. Teams that mainly want sales and marketing together may prefer HubSpot.
 ```
 
 ```cta

@@ -79,7 +79,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - [Core category job, linked]
 - [Only-Omniscient strength, e.g. [Answers with the quote behind each fact](/product/ask-otto/)]
 - [Only-Omniscient strength, e.g. [Skills keep every rep's work consistent](/product/skills/)]
-- [Only-Omniscient strength, e.g. [AI included in every paid seat](/pricing/)]
+- [Only-Omniscient strength, e.g. [2 AI agents prospecting in every Sales seat](/pricing/)]
 
 **Cons**
 
@@ -88,10 +88,10 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing**
 
-- Free: $0 for up to 2 people and 500 records
-- Starter: [$12/seat/month billed annually](/pricing/)
-- Pro: $39/seat/month billed annually
-- Business: $79/seat/month billed annually
+- Free: $0 for up to 2 people and 10,000 records
+- Sales: [$40/seat/month billed annually](/pricing/)
+- Pro: $99/seat/month billed annually
+- Enterprise: custom pricing
 ~~~
 
 - Overview: "one of the most relevant", then "Instead of only...", then "That makes it a strong fit for teams that...". Use the value line.

@@ -56,7 +56,7 @@
  {
   "file": "plans.svg",
   "svgTitle": "Omniscient plans a month, billed yearly",
-  "desc": "Omniscient plans a month, billed yearly: Free $0 for up to 2 people and 500 records; Starter $12 per seat; Pro $39 per seat; Business $79 per seat. Monthly billing costs 20% more. Call recording with a notetaker is $25 per seat, 21 to 50 seats get 10% off and 51 to 100 seats get 20% off. From tryomniscient.com, December 2026.",
+  "desc": "Omniscient plans a month, billed yearly: Free $0 for up to 2 people and 10,000 records; Sales $40 per seat; Pro $99 per seat; Enterprise priced on request. Monthly billing costs 20% more. Call recording with a notetaker is $25 per seat. From tryomniscient.com, December 2026.",
   "type": "plans",
   "label": "Omniscient pricing",
   "title": "A month, billed yearly",
@@ -65,38 +65,37 @@
    "Price",
    "Details"
   ],
-  "hero": 2,
+  "hero": 1,
   "rows": [
    {
     "name": "Free",
     "logo": "tryomniscient.com",
     "price": "$0",
-    "note": "For up to 2 people and 500 records"
+    "note": "For up to 2 people and 10,000 records"
    },
    {
-    "name": "Starter",
+    "name": "Sales",
     "logo": "tryomniscient.com",
-    "price": "$12",
+    "price": "$40",
     "unit": "/ seat",
-    "note": "The CRM's AI in every paid seat"
+    "note": "2 AI agents, 10,000 emails and 2,000 new contacts a month",
+    "tag": "14-day free trial"
    },
    {
     "name": "Pro",
     "logo": "tryomniscient.com",
-    "price": "$39",
+    "price": "$99",
     "unit": "/ seat",
-    "note": "The best parts start here, and Free teammates can join",
-    "tag": "14-day free trial"
+    "note": "5 AI agents, coaching and forecasting"
    },
    {
-    "name": "Business",
+    "name": "Enterprise",
     "logo": "tryomniscient.com",
-    "price": "$79",
-    "unit": "/ seat",
-    "note": "Free teammates can join"
+    "price": "Custom",
+    "note": "Custom volume, SSO and onboarding"
    }
   ],
-  "foot": "Monthly billing costs 20% more. Call recording is $25 a seat. 21 to 50 seats get 10% off, 51 to 100 get 20% off."
+  "foot": "Monthly billing costs 20% more. Call recording is $25 a seat, and more mailboxes are $5 each."
  },
  {
   "file": "switch.svg",

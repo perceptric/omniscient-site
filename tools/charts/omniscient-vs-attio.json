@@ -2,7 +2,7 @@
  {
   "file": "pricing.svg",
   "svgTitle": "Attio and Omniscient prices a month, billed yearly",
-  "desc": "Prices a month, billed yearly. Attio: Free $0 for up to 3 users; Plus $40 for the workspace and first user, then $35 per user, up to 10 users; Pro $100 with the first user, then $79 per user; Ultra $1,000 with 5 users, then $189 per user. Omniscient, per seat: Free $0 for up to 2 people and 500 records; Starter $12; Pro $39; Business $79. Omniscient's monthly billing costs 20% more. From attio.com/pricing and tryomniscient.com, November 2026.",
+  "desc": "Prices a month, billed yearly. Attio: Free $0 for up to 3 users; Plus $40 for the workspace and first user, then $35 per user, up to 10 users; Pro $100 with the first user, then $79 per user; Ultra $1,000 with 5 users, then $189 per user. Omniscient, per seat: Free $0 for up to 2 people and 10,000 records; Sales $40; Pro $99; Enterprise priced on request. Omniscient's monthly billing costs 20% more. From attio.com/pricing and tryomniscient.com, November 2026.",
   "type": "plans",
   "label": "Pricing",
   "title": "A month, billed yearly",
@@ -40,26 +40,27 @@
     "name": "Free",
     "logo": "tryomniscient.com",
     "price": "$0",
-    "note": "For up to 2 people and 500 records"
+    "note": "For up to 2 people and 10,000 records"
    },
    {
-    "name": "Starter",
+    "name": "Sales",
     "logo": "tryomniscient.com",
-    "price": "$12",
+    "price": "$40",
     "unit": "/ seat",
-    "note": "Monthly billing costs 20% more"
+    "note": "2 AI agents, 10,000 emails a month; monthly billing costs 20% more"
    },
    {
     "name": "Pro",
     "logo": "tryomniscient.com",
-    "price": "$39",
-    "unit": "/ seat"
+    "price": "$99",
+    "unit": "/ seat",
+    "note": "5 AI agents, coaching and forecasting"
    },
    {
-    "name": "Business",
+    "name": "Enterprise",
     "logo": "tryomniscient.com",
-    "price": "$79",
-    "unit": "/ seat"
+    "price": "Custom",
+    "note": "Custom volume, SSO and onboarding"
    }
   ],
   "foot": "From attio.com/pricing and tryomniscient.com, November 2026."

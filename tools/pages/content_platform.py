@@ -45,7 +45,7 @@ dict(slug='product/prospecting', eyebrows=True, omni=True,
        ('Which buying signals does Omniscient track?', 'Job changes, new roles, hiring, and the company a website form came from. Job changes are checked every two weeks on every saved contact.'),
        ('Does anything save on its own?', 'No. Otto shows the plan and a sample first, and leads save only when you click.'),
        ('Can I start outreach right after saving?', 'Yes. Add saved leads to a workflow with email, text and LinkedIn steps. Emails go out from the owner\'s mailbox in your team\'s words, LinkedIn steps go to the rep\'s To do for them to send by hand, and every reply lands in Replies.')],
-  fin=['From prompt', 'to pipeline,', 'in one chat.'], fin_p='Find your buyers, save them with work emails and start outreach without leaving Omniscient. Try Pro free for 14 days.',
+  fin=['From prompt', 'to pipeline,', 'in one chat.'], fin_p='Find your buyers, save them with work emails and start outreach without leaving Omniscient. Try Sales free for 14 days.',
   rel=['product/outreach', 'product/find-leads', 'product/chrome-extension']),
 
 # ------------------------------------------------------------------ Outreach
@@ -80,7 +80,7 @@ dict(slug='product/outreach', eyebrows=True, omni=True,
        ('Does Otto write my emails?', 'No. Emails come from templates your team writes. Otto builds the workflow around them and fills in details like first names.'),
        ('How does Omniscient protect deliverability?', 'It checks your domain setup and each address before sending, warms up new mailboxes, keeps daily limits and working hours, and pauses when bounces rise.'),
        ('What happens when someone replies?', 'The workflow stops for that person. The reply shows in Replies and on their record, for the owner to answer.')],
-  fin=['Your words.', 'Your mailboxes.', 'Every reply on record.'], fin_p='Set up sending in minutes and run your first campaign from the CRM your team already uses. Try Pro free for 14 days.',
+  fin=['Your words.', 'Your mailboxes.', 'Every reply on record.'], fin_p='Set up sending in minutes and run your first campaign from the CRM your team already uses. Try Sales free for 14 days.',
   rel=['product/prospecting', 'product/workflows', 'product/email-sync']),
 
 # ------------------------------------------------------------------ Agentic CRM
@@ -115,7 +115,7 @@ dict(slug='product/agentic-crm', eyebrows=True, omni=True,
        ('Does Otto change records without asking?', 'No. Each change shows as a card, and nothing is saved until you click. You can undo after.'),
        ('Can I control who sees which fields?', 'Yes. For each role, a field can be hidden, read-only or editable.'),
        ('Is there a phone app?', 'Yes. Log calls, read records offline and add home screen widgets.')],
-  fin=['The CRM', 'that keeps', 'itself current.'], fin_p='Bring your data over in one click and let Otto do the busy work. Try Pro free for 14 days.',
+  fin=['The CRM', 'that keeps', 'itself current.'], fin_p='Bring your data over in one click and let Otto do the busy work. Try Sales free for 14 days.',
   rel=['product/omniscience', 'product/ask-otto', 'product/skills']),
 
 # ------------------------------------------------------------------ Calls & Email Intelligence
@@ -150,7 +150,7 @@ dict(slug='product/calls-email-intelligence', eyebrows=True, omni=True,
        ('What does the recording bot cost?', 'Call recording with a bot is a $25 per seat a month add-on.'),
        ('Who can see my email?', 'You choose. Inbox privacy settings decide which threads your team can read.'),
        ('Does the deal change on its own?', 'No. Otto suggests each update with its quote, and you accept or skip it.')],
-  fin=['Every call.', 'Every email.', 'On the record.'], fin_p='Connect your inbox and calendar in one click and get notes after your next call. Try Pro free for 14 days.',
+  fin=['Every call.', 'Every email.', 'On the record.'], fin_p='Connect your inbox and calendar in one click and get notes after your next call. Try Sales free for 14 days.',
   rel=['product/meetings', 'product/email-sync', 'product/whatsapp']),
 
 # ------------------------------------------------------------------ Outbound
@@ -178,8 +178,8 @@ dict(slug='solutions/outbound', eyebrows=True, omni=True,
   faq=[('Who is this for?', 'Founders, SDRs and sales teams who run their own outbound and want leads, sending and the CRM in one place.'),
        ('Can Omniscient replace my outbound stack?', 'Omniscient covers finding leads, sending email, reading replies and tracking deals. Many teams use it in place of a separate lead tool, sender and CRM.'),
        ('Does Otto write the emails?', 'No. Your team writes the templates. Otto finds the leads and builds the workflow.'),
-       ('How much does it cost?', 'Plans start at $12 per seat a month, billed yearly. Sending mailboxes are billed per mailbox.')],
-  fin=['From prompt', 'to pipeline,', 'in one place.'], fin_p='Find leads, send your first campaign and book meetings from one platform. Try Pro free for 14 days.',
+       ('How much does it cost?', 'Sales is $40 per seat a month, billed yearly, with 4 sending mailboxes included and warmed for you. More mailboxes are $5 each a month.')],
+  fin=['From prompt', 'to pipeline,', 'in one place.'], fin_p='Find leads, send your first campaign and book meetings from one platform. Try Sales free for 14 days.',
   rel=['product/prospecting', 'product/outreach', 'for/founders']),
 
 # ------------------------------------------------------------------ Inbound
@@ -206,7 +206,7 @@ dict(slug='solutions/inbound', eyebrows=True, omni=True,
        ('Can leads go to the right rep?', 'Yes. A workflow sets the owner when the lead arrives and can alert them in Slack.'),
        ('Will I get duplicates?', 'Omniscient matches new leads to people and companies you already have and merges duplicates with their history kept.'),
        ('Can marketing see what turns into pipeline?', 'Yes. Every touch from the first form fill sits on the record, so you can follow each lead into the pipeline.')],
-  fin=['Every lead.', 'The right owner.', 'Right away.'], fin_p='Connect your forms and lead ads and answer your next lead in minutes. Try Pro free for 14 days.',
+  fin=['Every lead.', 'The right owner.', 'Right away.'], fin_p='Connect your forms and lead ads and answer your next lead in minutes. Try Sales free for 14 days.',
   rel=['for/marketing', 'product/workflows', 'product/clean-data']),
 
 # ------------------------------------------------------------------ Expansion
@@ -233,6 +233,6 @@ dict(slug='solutions/expansion', eyebrows=True, omni=True,
        ('How do I spot accounts that need attention?', 'Ask Otto which accounts have gone quiet, or set a workflow that alerts the owner.'),
        ('How are job changes tracked?', 'Omniscient checks your contacts every two weeks and adds a line to the record when someone moves.'),
        ('Can I see what customers said on calls?', 'Yes. Call notes and transcripts sit on the account, and Otto answers with the quote.')],
-  fin=['Keep every account.', 'Grow', 'the best ones.'], fin_p='See each account\'s whole story in one place. Try Pro free for 14 days.',
+  fin=['Keep every account.', 'Grow', 'the best ones.'], fin_p='See each account\'s whole story in one place. Try Sales free for 14 days.',
   rel=['for/customer-success', 'product/calls-email-intelligence', 'product/agentic-crm']),
 ]
