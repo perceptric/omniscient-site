@@ -92,10 +92,10 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing**
 
-- Free: $0 for teammates who only view or log data
-- Starter: [$19/seat/month billed annually](/pricing/)
-- Pro: $49/seat/month billed annually
-- Business: $99/seat/month billed annually
+- Free: $0 for up to 2 people and 500 records
+- Starter: [$12/seat/month billed annually](/pricing/)
+- Pro: $39/seat/month billed annually
+- Business: $79/seat/month billed annually
 
 ### 2. HubSpot
 
@@ -362,7 +362,7 @@ Streak is a dedicated Copper CRM alternative designed to run a full CRM inside G
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$19/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$12/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | Not rated | Free CRM with marketing tools | [Free, then see pricing](https://www.hubspot.com/pricing/sales)
 Pipedrive | pipedrive.com | Not rated | Clear pipeline board | [See pricing](https://www.pipedrive.com/en/pricing)
 Zoho CRM | zoho.com | Not rated | Blueprint process management | [Free, then see pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
@@ -394,9 +394,9 @@ If your team runs its day in Gmail and wants a CRM that feels like part of it, C
 
 Copper's plans start with Basic at $23 a seat a month, billed yearly. Here is how the first paid seat for a team compares across the alternatives that list a yearly price:
 
-![The first paid seat for a team, a month on yearly billing: Copper Basic $23; Omniscient Starter $19; monday CRM Basic $12; folk Standard $24; Salesflare Growth $29; Attio Plus $35 for each added user, after $40 for the workspace and first user; Close Essentials $35; Streak Pro $49. HubSpot, Pipedrive and Zoho CRM list their paid prices on their own sites, and Nutshell lists $13 per user a month.](seat-prices.svg)
+![The first paid seat for a team, a month on yearly billing: Copper Basic $23; Omniscient Starter $12; monday CRM Basic $12; folk Standard $24; Salesflare Growth $29; Attio Plus $35 for each added user, after $40 for the workspace and first user; Close Essentials $35; Streak Pro $49. HubSpot, Pipedrive and Zoho CRM list their paid prices on their own sites, and Nutshell lists $13 per user a month.](seat-prices.svg)
 
-Entry prices tell only part of the story. Copper's Basic plan holds up to 2,500 contacts, and workflows start on Professional at $59 a seat, so price the plan that holds the feature you want for your whole team. Omniscient's [pricing](/pricing/) includes the CRM's AI in every paid seat, with free seats for teammates who only view or log data.
+Entry prices tell only part of the story. Copper's Basic plan holds up to 2,500 contacts, and workflows start on Professional at $59 a seat, so price the plan that holds the feature you want for your whole team. Omniscient's [pricing](/pricing/) includes the CRM's AI in every paid seat, with a Free plan for up to 2 people and 500 records.
 
 ## How to Choose a Copper CRM Alternative
 

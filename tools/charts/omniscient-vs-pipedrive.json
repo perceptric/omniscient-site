@@ -7,29 +7,96 @@
   "label": "Pipedrive plans",
   "title": "What each plan adds",
   "rows": [
-   {"name": "Lite", "logo": "pipedrive.com", "sub": "2,500 per seat", "items": ["Pipeline board", "Insights reports", "AI reports", "Web to mobile calls"]},
-   {"name": "Growth", "logo": "pipedrive.com", "sub": "5,000 per seat", "items": ["Email sync", "Automations", "Sequences", "Forecast view"]},
-   {"name": "Premium", "logo": "pipedrive.com", "sub": "15,000 per seat", "items": ["LeadBooster", "Scoring and enrichment", "Team inbox", "AI email"]},
-   {"name": "Ultimate", "logo": "pipedrive.com", "sub": "20,000 per seat", "items": ["500 custom fields", "500 reports a user", "25 teams"]}
+   {
+    "name": "Lite",
+    "logo": "pipedrive.com",
+    "sub": "2,500 per seat",
+    "items": [
+     "Pipeline board",
+     "Insights reports",
+     "AI reports",
+     "Web to mobile calls"
+    ]
+   },
+   {
+    "name": "Growth",
+    "logo": "pipedrive.com",
+    "sub": "5,000 per seat",
+    "items": [
+     "Email sync",
+     "Automations",
+     "Sequences",
+     "Forecast view"
+    ]
+   },
+   {
+    "name": "Premium",
+    "logo": "pipedrive.com",
+    "sub": "15,000 per seat",
+    "items": [
+     "LeadBooster",
+     "Scoring and enrichment",
+     "Team inbox",
+     "AI email"
+    ]
+   },
+   {
+    "name": "Ultimate",
+    "logo": "pipedrive.com",
+    "sub": "20,000 per seat",
+    "items": [
+     "500 custom fields",
+     "500 reports a user",
+     "25 teams"
+    ]
+   }
   ],
   "foot": "Under each plan: active leads and deals per seat. See Pipedrive's pricing page for prices by currency."
  },
  {
   "file": "plans.svg",
   "svgTitle": "Omniscient plans a month, billed yearly",
-  "desc": "Omniscient plans a month, billed yearly: Free $0 for teammates who only view or log data; Starter $19 per seat; Pro $49 per seat; Business $99 per seat. Monthly billing costs 20% more. Call recording with a bot is $25 per seat, and teams of 21 seats or more get 10% off. From tryomniscient.com, December 2026.",
+  "desc": "Omniscient plans a month, billed yearly: Free $0 for up to 2 people and 500 records; Starter $12 per seat; Pro $39 per seat; Business $79 per seat. Monthly billing costs 20% more. Call recording with a notetaker is $25 per seat, 21 to 50 seats get 10% off and 51 to 100 seats get 20% off. From tryomniscient.com, December 2026.",
   "type": "plans",
   "label": "Omniscient pricing",
   "title": "A month, billed yearly",
-  "head": ["Plan", "Price", "Details"],
+  "head": [
+   "Plan",
+   "Price",
+   "Details"
+  ],
   "hero": 2,
   "rows": [
-   {"name": "Free", "logo": "tryomniscient.com", "price": "$0", "note": "For teammates who only view or log data"},
-   {"name": "Starter", "logo": "tryomniscient.com", "price": "$19", "unit": "/ seat", "note": "The CRM's AI in every paid seat"},
-   {"name": "Pro", "logo": "tryomniscient.com", "price": "$49", "unit": "/ seat", "note": "The best parts start here, with free viewer seats", "tag": "14-day free trial"},
-   {"name": "Business", "logo": "tryomniscient.com", "price": "$99", "unit": "/ seat", "note": "Free viewer seats included"}
+   {
+    "name": "Free",
+    "logo": "tryomniscient.com",
+    "price": "$0",
+    "note": "For up to 2 people and 500 records"
+   },
+   {
+    "name": "Starter",
+    "logo": "tryomniscient.com",
+    "price": "$12",
+    "unit": "/ seat",
+    "note": "The CRM's AI in every paid seat"
+   },
+   {
+    "name": "Pro",
+    "logo": "tryomniscient.com",
+    "price": "$39",
+    "unit": "/ seat",
+    "note": "The best parts start here, and Free teammates can join",
+    "tag": "14-day free trial"
+   },
+   {
+    "name": "Business",
+    "logo": "tryomniscient.com",
+    "price": "$79",
+    "unit": "/ seat",
+    "note": "Free teammates can join"
+   }
   ],
-  "foot": "Monthly billing costs 20% more. Call recording is $25 a seat, and 21 seats or more get 10% off."
+  "foot": "Monthly billing costs 20% more. Call recording is $25 a seat. 21 to 50 seats get 10% off, 51 to 100 get 20% off."
  },
  {
   "file": "switch.svg",
@@ -39,10 +106,26 @@
   "label": "Switching",
   "title": "From Pipedrive to Omniscient in four steps",
   "items": [
-   {"icon": "mail", "name": "Connect your inbox", "text": "Gmail or Outlook and your calendar, while Pipedrive keeps running"},
-   {"icon": "download", "name": "Save what stays", "text": "Activities, products and custom fields as spreadsheets"},
-   {"icon": "upload", "name": "Import from Pipedrive", "text": "Organizations, people, pipelines, deals and notes"},
-   {"icon": "file", "name": "Add your Knowledge", "text": "Pricing, playbook and product facts for Otto"}
+   {
+    "icon": "mail",
+    "name": "Connect your inbox",
+    "text": "Gmail or Outlook and your calendar, while Pipedrive keeps running"
+   },
+   {
+    "icon": "download",
+    "name": "Save what stays",
+    "text": "Activities, products and custom fields as spreadsheets"
+   },
+   {
+    "icon": "upload",
+    "name": "Import from Pipedrive",
+    "text": "Organizations, people, pipelines, deals and notes"
+   },
+   {
+    "icon": "file",
+    "name": "Add your Knowledge",
+    "text": "Pricing, playbook and product facts for Otto"
+   }
   ]
  }
 ]

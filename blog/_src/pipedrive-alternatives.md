@@ -93,10 +93,10 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing**
 
-- Free: $0 for teammates who only view or log data
-- Starter: [$19/seat/month billed annually](/pricing/)
-- Pro: $49/seat/month billed annually
-- Business: $99/seat/month billed annually
+- Free: $0 for up to 2 people and 500 records
+- Starter: [$12/seat/month billed annually](/pricing/)
+- Pro: $39/seat/month billed annually
+- Business: $79/seat/month billed annually
 
 ### 2. HubSpot
 
@@ -457,7 +457,7 @@ Less Annoying CRM is a simple Pipedrive alternative built for small businesses t
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$19/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$12/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Free CRM with marketing tools | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Zoho CRM | zoho.com | 4.3/5 | Blueprint process management | [See pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
 monday CRM | monday.com | 4.7/5 | Agents with simulation mode | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)

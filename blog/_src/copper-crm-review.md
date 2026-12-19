@@ -26,7 +26,7 @@ If you want a CRM that runs the whole sales motion for you on day one, from lead
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Copper | copper.com | A CRM built to work inside Google Workspace, for relationship-focused service businesses | [$23 per seat a month, billed yearly](https://www.copper.com/pricing) | Service businesses that live in Gmail
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$19 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$12 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 ## What Copper is best at
@@ -119,7 +119,7 @@ Copper has no free plan. Every plan starts with a 14-day free trial with no cred
 
 A team of 5 on yearly billing pays $115 a month on Basic, $295 on Professional and $495 on Business.
 
-![What a team of 5 users pays a month on yearly billing: Copper Basic $115, Professional $295 and Business $495; Omniscient Starter $95, Pro $245 and Business $495](team-cost.svg "A team of 5 users, billed yearly")
+![What a team of 5 users pays a month on yearly billing: Copper Basic $115, Professional $295 and Business $495; Omniscient Starter $60, Pro $195 and Business $395](team-cost.svg "A team of 5 users, billed yearly")
 
 Most growing teams price Copper at Professional, since workflow automation, bulk email, reporting and integrations start there. Personal onboarding and premium support are offered to eligible Professional and Business accounts on yearly plans.
 
@@ -163,7 +163,7 @@ What Otto does for you:
 
 ![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
 
-Paid seats include the CRM's AI, and [Omniscient's plans](/pricing/) start at $19 per seat a month on Starter, $49 on Pro and $99 on Business, billed yearly, with a 14-day free trial of Pro and no credit card.
+Paid seats include the CRM's AI, and [Omniscient's plans](/pricing/) start at $12 per seat a month on Starter, $39 on Pro and $79 on Business, billed yearly, with a 14-day free trial of Pro and no credit card.
 
 Omniscient has no bulk marketing email, so a tool built for newsletters fits teams that need one. The best parts of Omniscient start on Pro, and it is a newer product with a shorter track record.
 
@@ -187,7 +187,7 @@ A: Yes, Copper CRM is built to work inside Google Workspace. It syncs Gmail emai
 Q: What are Copper CRM's contact limits?
 A: Copper CRM's Basic plan holds up to 2,500 contacts, Professional up to 15,000 and Business any number. Teams with large client lists or plans to grow should price Professional or Business, since the contact limit rises with each plan.
 Q: Which CRM is recommended for teams that need more than Copper's Gmail tools?
-A: For teams that need more than Copper's Gmail tools, we'd recommend Omniscient. It is one agentic CRM for the whole sales motion, with Otto finding leads, capturing every call and keeping deals current, and AI in every paid seat from $19 a month billed yearly. Teams that mainly want sales and marketing together may prefer HubSpot.
+A: For teams that need more than Copper's Gmail tools, we'd recommend Omniscient. It is one agentic CRM for the whole sales motion, with Otto finding leads, capturing every call and keeping deals current, and AI in every paid seat from $12 a month billed yearly. Teams that mainly want sales and marketing together may prefer HubSpot.
 ```
 
 ```cta

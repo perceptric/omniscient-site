@@ -90,10 +90,10 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing**
 
-- Free: $0 for teammates who only view or log data
-- Starter: [$19/seat/month billed annually](/pricing/)
-- Pro: $49/seat/month billed annually
-- Business: $99/seat/month billed annually
+- Free: $0 for up to 2 people and 500 records
+- Starter: [$12/seat/month billed annually](/pricing/)
+- Pro: $39/seat/month billed annually
+- Business: $79/seat/month billed annually
 
 ### 2. HubSpot
 
@@ -444,7 +444,7 @@ Dex is a personal CRM designed for founders and professionals who want to keep u
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$19/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$12/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Free CRM with marketing tools | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Attio | attio.com | Not rated | Custom objects and lead agents | [$40/month for the first user, then $35/user/month billed annually](https://attio.com/pricing)
 Pipedrive | pipedrive.com | 4.5/5 | Nova meeting notes on every plan | [See pricing](https://www.pipedrive.com/en/pricing)
@@ -480,7 +480,7 @@ Start from what you want next, then run the two tools that match it with your ow
 1. **Do you want one CRM for the whole sales motion?** Try Omniscient, where Otto finds leads, captures every conversation and keeps deals current.
 2. **Do your deals start on LinkedIn?** Salesflare adds a LinkedIn sidebar on every plan, and Copper saves prospects from LinkedIn without switching tabs.
 3. **Do you live in Gmail?** Streak puts your pipeline inside the inbox, and Copper works inside Google Workspace.
-4. **Does seat count drive your bill?** Clarify has unlimited seats, and Omniscient has free seats for teammates who only view or log data.
+4. **Does seat count drive your bill?** Clarify has unlimited seats, and Omniscient is free for up to 2 people and 500 records.
 5. **Does your team call more than it writes?** Go straight to Close.
 6. **Do you want to own the code and the data?** Twenty is the only open source pick here.
 7. **Do you only need to stay in touch?** Dex is a personal CRM for the people you know, without a sales pipeline.

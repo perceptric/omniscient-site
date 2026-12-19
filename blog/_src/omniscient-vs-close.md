@@ -26,7 +26,7 @@ Pick the one that fits how your team talks to buyers, and every conversation mov
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [Paid from $19 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [Paid from $12 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 Close | close.com | A sales CRM with built-in calling, email and SMS, plus Chloe and AI Agents | [$9 a month for 1 user, billed yearly](https://www.close.com/pricing) | Sales teams that sell by phone and email
 ```
 
@@ -142,17 +142,17 @@ Each Close plan adds to the one before it. This is the quickest way to see where
 
 Omniscient charges per seat, billed yearly, and monthly billing costs 20% more:
 
-![Omniscient plans a month, billed yearly: Free $0 for teammates who only view or log data, Starter $19 per seat, Pro $49 per seat and Business $99 per seat, with call recording at $25 a seat and 10% off from 21 seats](plans.svg "Omniscient plans a month, billed yearly")
+![Omniscient plans a month, billed yearly: Free $0 for up to 2 people and 500 records, Starter $12 per seat, Pro $39 per seat and Business $79 per seat, with call recording at $25 a seat, 10% off from 21 seats and 20% off from 51](plans.svg "Omniscient plans a month, billed yearly")
 
 For a team of 5 on yearly billing, the two compare like this:
 
-![What a team of 5 users pays a month on yearly billing: Close Essentials $175, Growth $495 and Scale $695, plus calling and SMS usage; Omniscient Starter $95, Pro $245 and Business $495](team-cost.svg "A team of 5 users, billed yearly")
+![What a team of 5 users pays a month on yearly billing: Close Essentials $175, Growth $495 and Scale $695, plus calling and SMS usage; Omniscient Starter $60, Pro $195 and Business $395](team-cost.svg "A team of 5 users, billed yearly")
 
 A few things move the bill more than the plan price:
 
 - On Close, calls, phone numbers and texts are billed by use. Most outbound calls cost about $0.02 a minute, and numbers start at about $1 a month.
 - Close's AI credits pool across the team each month, and AI work past them is billed on top. The Call Assistant adds $50 a month per account plus $0.02 a recorded minute.
-- On Omniscient, the best parts start on Pro, free viewer seats come with Pro and Business, and every paid seat includes the CRM's AI. See [Omniscient's pricing](/pricing/) for every plan.
+- On Omniscient, the best parts start on Pro, Free teammates can join a Pro or Business workspace, and every paid seat includes the CRM's AI. See [Omniscient's pricing](/pricing/) for every plan.
 
 ## Moving from Close to Omniscient
 
@@ -206,9 +206,9 @@ That is why [Omniscient](/) stands out. It combines lead lists, a shared memory 
 Q: What is the main difference between Omniscient and Close?
 A: The main difference between Omniscient and Close is how each one fits the way you sell. Close is a sales CRM built around the phone, with calling, email and SMS on every plan and dialers on Growth and Scale. Omniscient is an agentic CRM built around meetings and email, where Otto finds leads, preps meetings, recaps calls and suggests deal updates with the quote behind each, all from one shared memory.
 Q: Is Omniscient cheaper than Close?
-A: Omniscient starts at $19 per seat a month billed yearly on Starter, $49 on Pro and $99 on Business, with the CRM's AI in every paid seat. Close Essentials is $35 per user a month, Growth $99 and Scale $139, billed yearly, with calling and SMS billed by use. Close Solo costs $9 a month for 1 user. For a team of 5 on yearly billing, Omniscient Pro comes to $245 a month and Close Growth to $495.
+A: Omniscient starts at $12 per seat a month billed yearly on Starter, $39 on Pro and $79 on Business, with the CRM's AI in every paid seat. Close Essentials is $35 per user a month, Growth $99 and Scale $139, billed yearly, with calling and SMS billed by use. Close Solo costs $9 a month for 1 user. For a team of 5 on yearly billing, Omniscient Pro comes to $195 a month and Close Growth to $495.
 Q: Does Close have a free plan?
-A: No, Close has no free plan. Every Close plan starts with a 14-day free trial with no credit card, and Close offers a 30-day money-back guarantee. Omniscient has a 14-day free trial of Pro with no credit card, plus a free seat for teammates who only view or log data.
+A: No, Close has no free plan. Every Close plan starts with a 14-day free trial with no credit card, and Close offers a 30-day money-back guarantee. Omniscient has a 14-day free trial of Pro with no credit card, plus a Free plan for up to 2 people and 500 records.
 Q: Does Omniscient have a phone dialer like Close?
 A: No, Omniscient has no phone dialer. It captures notes, action items and transcripts from Zoom, Google Meet and Teams calls, and suggests deal updates from them. Teams that make many phone calls a day are a better fit for Close, which has built-in calling on every plan and dialers on Growth and Scale.
 Q: Can I move my data from Close to Omniscient?

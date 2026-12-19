@@ -28,7 +28,7 @@ Prices are from HubSpot's site in November 2026.
 ```tools
 Name | Domain | What it is | Starting price | Best for
 HubSpot | hubspot.com | A CRM platform with sales, marketing, service and website tools on one database | [Free CRM for up to 2 users](https://www.hubspot.com/pricing/sales) | Teams that want sales and marketing on one database
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$19 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$12 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 ## HubSpot plans at a glance
@@ -152,10 +152,10 @@ Here are the easiest ways to lower your HubSpot bill:
 
 Here is what a team of 5 pays a month on each CRM's entry plan and popular plan, from the lowest seat price.
 
-![What a team of 5 pays a month from each plan's lowest seat price: HubSpot Starter from $100 and Professional from $450 plus onboarding; Omniscient Starter $95 and Pro $245; Close Essentials $175 and Growth $495; Copper Basic $115 and Professional $295](compare.svg "A team of 5 users, lowest seat price")
+![What a team of 5 pays a month from each plan's lowest seat price: HubSpot Starter from $100 and Professional from $450 plus onboarding; Omniscient Starter $60 and Pro $195; Close Essentials $175 and Growth $495; Copper Basic $115 and Professional $295](compare.svg "A team of 5 users, lowest seat price")
 
 - **HubSpot:** Starter from $20 per seat a month, Professional $90 to $100 plus onboarding.
-- **Omniscient:** [Starter $19 and Pro $49](/pricing/) per seat a month, billed yearly, with a 14-day free trial of Pro and no credit card.
+- **Omniscient:** [Starter $12 and Pro $39](/pricing/) per seat a month, billed yearly, with a 14-day free trial of Pro and no credit card.
 - **Close:** [Essentials $35 and Growth $99](https://www.close.com/pricing) per user a month, billed yearly, plus calling and SMS usage.
 - **Copper:** [Basic $23 and Professional $59](https://www.copper.com/pricing) per seat a month, billed yearly.
 
@@ -174,12 +174,12 @@ Omniscient is one agentic CRM for the whole sales motion, from finding the next 
 
 Here is how [Omniscient's plans](/pricing/) work, billed yearly:
 
-- **Free:** $0 for teammates who only view or log data.
-- **Starter:** $19 per seat a month.
-- **Pro:** $49 per seat a month, with free viewer seats.
-- **Business:** $99 per seat a month.
+- **Free:** $0 for up to 2 people and 500 records.
+- **Starter:** $12 per seat a month.
+- **Pro:** $39 per seat a month, and Free teammates can join.
+- **Business:** $79 per seat a month.
 
-Paid seats include the CRM's AI, there is no onboarding fee, and monthly billing costs 20% more. Call recording with a bot is a $25 per seat add-on, and teams of 21 seats or more get 10% off. Omniscient has no bulk marketing email or phone dialer, and the best parts start on Pro.
+Paid seats include the CRM's AI, there is no onboarding fee, and monthly billing costs 20% more. Call recording with a bot is a $25 per seat add-on, and teams of 21 to 50 seats get 10% off and 51 to 100 seats get 20% off. Omniscient has no bulk marketing email or phone dialer, and the best parts start on Pro.
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=hubspot-crm-pricing&start=crm)**
 
@@ -201,7 +201,7 @@ A: HubSpot charges a required one-time onboarding fee on Sales Hub Professional 
 Q: What are HubSpot Credits?
 A: HubSpot Credits are a monthly allowance that pays for power features and AI agents. Starter includes 500 credits a month, Professional 3,000 and Enterprise 5,000. Custom agents built with Agent Builder use credits too, so teams that run many agents should watch their usage.
 Q: Which CRM is recommended for teams that want more than HubSpot's pricing offers?
-A: For teams that want more than HubSpot's pricing offers, we'd recommend Omniscient. It is one agentic CRM for the whole sales motion, with AI in every paid seat from $19 a month billed yearly, no onboarding fee and a 14-day free trial of Pro. Teams that mainly want sales and marketing together may prefer HubSpot.
+A: For teams that want more than HubSpot's pricing offers, we'd recommend Omniscient. It is one agentic CRM for the whole sales motion, with AI in every paid seat from $12 a month billed yearly, no onboarding fee and a 14-day free trial of Pro. Teams that mainly want sales and marketing together may prefer HubSpot.
 ```
 
 ```cta

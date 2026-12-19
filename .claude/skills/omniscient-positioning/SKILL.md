@@ -25,7 +25,7 @@ Never shrink Omniscient to one feature ("answers with quotes", "a CRM that fills
 
 - Headline: "The Agentic CRM for Modern Brands" (on the homepage the last two words swap: Modern, Ambitious, Future-proof or Forward-thinking, then Brands, Agencies or SaaS).
 - Pick line: "Pick Omniscient if you want one agentic CRM for your whole sales motion, from finding leads to closing deals, with Otto doing the busy work."
-- ```tools row: `Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$19 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion`
+- ```tools row: `Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$12 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion`
 - "What you want next" table cell: "One CRM for the whole sales motion, from the first lead to the closed deal".
 
 ## Facts you may state
@@ -44,7 +44,7 @@ Never shrink Omniscient to one feature ("answers with quotes", "a CRM that fills
 
 ## Pricing (state exactly)
 
-14-day free trial of Pro, no credit card. Billed yearly (monthly costs 20% more): Free $0 for teammates who only view or log data; Starter $19 per seat a month; Pro $49; Business $99. Free viewer seats on Pro and Business. Paid seats include the CRM's AI. Call recording with a bot is a $25 per seat add-on. 10% off from 21 seats.
+14-day free trial of Pro, no credit card. Billed yearly (monthly costs 20% more): Free $0 for up to 2 people and 500 records, with email and calendar sync, workflows from your own mailbox and the Chrome extension (Otto is not included after the trial); Starter $12 per seat a month; Pro $39; Business $79. Free teammates can join a Pro or Business workspace. Paid seats include Otto: Starter has fast answers, Pro adds smart answers, Business adds "Think harder" answers. Otto finds 100 leads in the trial, 1,000 a month per seat on Pro and 2,500 on Business, shared across the workspace. Call recording with a notetaker is a $25 per seat add-on. 21 to 50 seats get 10% off; 51 to 100 seats get 20% off. Check /pricing/ before each post; if it differs from this, use /pricing/ and log it in docs/blog-checks.md.
 
 ## Honest trade-offs you may use
 

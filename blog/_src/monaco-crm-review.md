@@ -26,7 +26,7 @@ If you want an agentic CRM that runs the whole sales motion with a simple price 
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Monaco | monaco.com | An AI-native revenue platform for startups, with a target market, signals, sequences, agents and a forward-deployed sales expert | [$10,000 upfront commit in credits](https://www.monaco.com/pricing) | Venture-backed startups that want sales set up for them
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$19 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$12 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 ## What Monaco is best at
@@ -147,7 +147,7 @@ What Otto does for you:
 
 ![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
 
-Paid seats include the CRM's AI, and [Omniscient's plans](/pricing/) start at $19 per seat a month on Starter, $49 on Pro and $99 on Business, billed yearly, with a 14-day free trial of Pro and no credit card.
+Paid seats include the CRM's AI, and [Omniscient's plans](/pricing/) start at $12 per seat a month on Starter, $39 on Pro and $79 on Business, billed yearly, with a 14-day free trial of Pro and no credit card.
 
 Omniscient has no phone dialer or bulk marketing email, so teams that need those may pair it with another tool. The best parts of Omniscient start on Pro, and it is a newer product with a shorter track record.
 
@@ -171,7 +171,7 @@ A: Monaco CRM builds and scores your target market, adds buying signals, runs se
 Q: Who is Monaco CRM for?
 A: Monaco CRM is built for startups, especially founder-led and venture-backed teams that want their sales motion set up fast. Monaco's team sets up the target market, scoring, signals, sequences and pipeline on day one, and a forward-deployed sales executive works with each customer.
 Q: Which CRM is recommended for teams that want more than Monaco's pricing offers?
-A: For teams that want more than Monaco's pricing offers, we'd recommend Omniscient. It is one agentic CRM for the whole sales motion, with Otto finding leads, capturing every call and keeping deals current, and AI in every paid seat from $19 a month billed yearly. Teams that want to design their own CRM may prefer Attio.
+A: For teams that want more than Monaco's pricing offers, we'd recommend Omniscient. It is one agentic CRM for the whole sales motion, with Otto finding leads, capturing every call and keeping deals current, and AI in every paid seat from $12 a month billed yearly. Teams that want to design their own CRM may prefer Attio.
 ```
 
 ```cta

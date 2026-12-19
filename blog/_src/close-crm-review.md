@@ -26,7 +26,7 @@ If you want a CRM that runs the whole sales motion for you on day one, from lead
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Close | close.com | A sales CRM with built-in calling, email, SMS and AI | [$9 a month for 1 user, billed yearly](https://www.close.com/pricing) | Sales teams that sell by phone and email
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$19 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$12 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 ## What Close is best at
@@ -120,7 +120,7 @@ Calling and SMS usage are billed on top of the plan price. Here is what to budge
 
 A team of 5 on yearly billing pays $175 a month on Essentials, $495 on Growth and $695 on Scale, before calling and SMS usage.
 
-![What a team of 5 users pays a month on yearly billing: Close Essentials $175, Growth $495 and Scale $695, plus calling and SMS usage; Omniscient Starter $95, Pro $245 and Business $495](team-cost.svg "A team of 5 users, billed yearly")
+![What a team of 5 users pays a month on yearly billing: Close Essentials $175, Growth $495 and Scale $695, plus calling and SMS usage; Omniscient Starter $60, Pro $195 and Business $395](team-cost.svg "A team of 5 users, billed yearly")
 
 Most phone-first teams price Close at Growth, since the Power Dialer and Workflows start there.
 
@@ -164,7 +164,7 @@ What Otto does for you:
 
 ![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
 
-Paid seats include the CRM's AI, and [Omniscient's plans](/pricing/) start at $19 per seat a month on Starter, $49 on Pro and $99 on Business, billed yearly, with a 14-day free trial of Pro and no credit card.
+Paid seats include the CRM's AI, and [Omniscient's plans](/pricing/) start at $12 per seat a month on Starter, $39 on Pro and $79 on Business, billed yearly, with a 14-day free trial of Pro and no credit card.
 
 Omniscient has no phone dialer, so Close is the better pick for teams that live on the phone. The best parts of Omniscient start on Pro, and it is a newer product with a shorter track record.
 
@@ -188,7 +188,7 @@ A: Yes, Close CRM has a Power Dialer on the Growth plan, which calls through a l
 Q: Does Close CRM have AI?
 A: Yes, Close CRM has Chloe, an AI assistant that answers pipeline questions, preps calls and writes summaries, plus an AI Notetaker on every plan. Growth adds AI Playbooks, Auto Updates and Lead Summaries. Each plan includes monthly AI credits, from 500 on Solo to 2,000 per user on Scale.
 Q: Which CRM is recommended for teams that need more than Close's calling tools?
-A: For teams that need more than Close's calling tools, we'd recommend Omniscient. It is one agentic CRM for the whole sales motion, with Otto finding leads, prepping meetings and keeping deals current, and AI in every paid seat from $19 a month billed yearly. Teams that mainly want sales and marketing together may prefer HubSpot.
+A: For teams that need more than Close's calling tools, we'd recommend Omniscient. It is one agentic CRM for the whole sales motion, with Otto finding leads, prepping meetings and keeping deals current, and AI in every paid seat from $12 a month billed yearly. Teams that mainly want sales and marketing together may prefer HubSpot.
 ```
 
 ```cta

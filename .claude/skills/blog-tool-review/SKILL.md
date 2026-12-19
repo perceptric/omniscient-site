@@ -88,10 +88,10 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing**
 
-- Free: $0 for teammates who only view or log data
-- Starter: [$19/seat/month billed annually](/pricing/)
-- Pro: $49/seat/month billed annually
-- Business: $99/seat/month billed annually
+- Free: $0 for up to 2 people and 500 records
+- Starter: [$12/seat/month billed annually](/pricing/)
+- Pro: $39/seat/month billed annually
+- Business: $79/seat/month billed annually
 ~~~
 
 - Overview: "one of the most relevant", then "Instead of only...", then "That makes it a strong fit for teams that...". Use the value line.

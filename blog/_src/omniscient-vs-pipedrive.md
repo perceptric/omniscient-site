@@ -26,7 +26,7 @@ Pick the one that fits how you sell, and your team spends less time on admin and
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [Paid from $19 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [Paid from $12 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 Pipedrive | pipedrive.com | A sales CRM built around a visual pipeline, with automations, sequences and built-in AI | [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing) | Small and growing sales teams that sell through clear stages
 ```
 
@@ -145,14 +145,14 @@ Each Pipedrive plan adds to the one before it. This is the quickest way to see w
 
 Omniscient charges per seat, billed yearly, and monthly billing costs 20% more:
 
-![Omniscient plans a month, billed yearly: Free $0 for teammates who only view or log data, Starter $19 per seat, Pro $49 per seat and Business $99 per seat, with call recording at $25 a seat and 10% off from 21 seats](plans.svg "Omniscient plans a month, billed yearly")
+![Omniscient plans a month, billed yearly: Free $0 for up to 2 people and 500 records, Starter $12 per seat, Pro $39 per seat and Business $79 per seat, with call recording at $25 a seat, 10% off from 21 seats and 20% off from 51](plans.svg "Omniscient plans a month, billed yearly")
 
-For a team of 5 on yearly billing, Omniscient Starter comes to $95 a month, Pro to $245 and Business to $495.
+For a team of 5 on yearly billing, Omniscient Starter comes to $60 a month, Pro to $195 and Business to $395.
 
 Two things move the bill more than the headline price:
 
 - On Pipedrive, email sync, automations and sequences start on Growth, and LeadBooster, the team inbox and AI email start on Premium, so price Pipedrive at the plan that has what you need. Campaigns is a paid add-on on top. Our [Pipedrive pricing guide](/blog/pipedrive-pricing/) walks through each plan.
-- On Omniscient, the best parts start on Pro, free viewer seats come with Pro and Business, and every paid seat includes the CRM's AI. See [Omniscient's pricing](/pricing/) for every plan.
+- On Omniscient, the best parts start on Pro, Free teammates can join a Pro or Business workspace, and every paid seat includes the CRM's AI. See [Omniscient's pricing](/pricing/) for every plan.
 
 ## Moving from Pipedrive to Omniscient
 
@@ -203,9 +203,9 @@ That is why [Omniscient](/) stands out. It combines lead lists, a shared memory 
 Q: What is the main difference between Omniscient and Pipedrive?
 A: The main difference between Omniscient and Pipedrive is how much of the sales work each one does. Pipedrive is a sales CRM built around a visual pipeline, with automations, sequences and AI features spread across its plans. Omniscient is an agentic CRM where Otto finds leads, preps meetings, recaps calls and suggests deal updates with the quote behind each, all from one shared memory.
 Q: Is Omniscient cheaper than Pipedrive?
-A: Omniscient starts at $19 per seat a month billed yearly on Starter, $49 on Pro and $99 on Business. Pipedrive prices its Lite, Growth, Premium and Ultimate plans by currency and billing period on its pricing page. Compare the Pipedrive plan that has the features you need, often Growth or Premium, with Omniscient Pro.
+A: Omniscient starts at $12 per seat a month billed yearly on Starter, $39 on Pro and $79 on Business. Pipedrive prices its Lite, Growth, Premium and Ultimate plans by currency and billing period on its pricing page. Compare the Pipedrive plan that has the features you need, often Growth or Premium, with Omniscient Pro.
 Q: Does Pipedrive have a free trial?
-A: Yes, every Pipedrive plan starts with a 14-day free trial with no credit card required. Omniscient also has a 14-day free trial of Pro with no credit card, plus a free seat for teammates who only view or log data.
+A: Yes, every Pipedrive plan starts with a 14-day free trial with no credit card required. Omniscient also has a 14-day free trial of Pro with no credit card, plus a Free plan for up to 2 people and 500 records.
 Q: Can I move my data from Pipedrive to Omniscient?
 A: Yes, you can move your data from Pipedrive to Omniscient. Omniscient imports from Pipedrive and brings over organizations, people, pipelines, deals and notes, keeping each stage's win probability. Save activities, products and custom fields as spreadsheets first, and run both CRMs side by side before you switch.
 Q: Which CRM is recommended for teams that want AI to do more of the work?

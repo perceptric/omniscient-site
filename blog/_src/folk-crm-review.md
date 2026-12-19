@@ -26,7 +26,7 @@ If you want a CRM that runs the whole sales motion for you on day one, from lead
 ```tools
 Name | Domain | What it is | Starting price | Best for
 folk | folk.app | A CRM for relationship-driven sales, with LinkedIn and WhatsApp capture and AI assistants | [$24 per user a month](https://www.folk.app/pricing) | Teams whose deals start from their network
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$19 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$12 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 ## What folk is best at
@@ -128,7 +128,7 @@ folk has no free plan. Every plan starts with a 14-day free trial with no credit
 
 A team of 5 pays $120 a month on Standard, $240 on Premium and from $400 on Enterprise.
 
-![What a team of 5 users pays a month: folk Standard $120, Premium $240 and Enterprise from $400; Omniscient Starter $95, Pro $245 and Business $495, billed yearly](team-cost.svg "A team of 5 users")
+![What a team of 5 users pays a month: folk Standard $120, Premium $240 and Enterprise from $400; Omniscient Starter $60, Pro $195 and Business $395, billed yearly](team-cost.svg "A team of 5 users")
 
 Most growing teams price folk at Premium, since deals, sequences, dashboards, Zapier and the API start there. Premium also includes folk's migration service.
 
@@ -172,7 +172,7 @@ What Otto does for you:
 
 ![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
 
-Paid seats include the CRM's AI, and [Omniscient's plans](/pricing/) start at $19 per seat a month on Starter, $49 on Pro and $99 on Business, billed yearly, with a 14-day free trial of Pro and no credit card.
+Paid seats include the CRM's AI, and [Omniscient's plans](/pricing/) start at $12 per seat a month on Starter, $39 on Pro and $79 on Business, billed yearly, with a 14-day free trial of Pro and no credit card.
 
 Omniscient has no bulk marketing email, so a tool built for campaigns fits teams that need one. The best parts of Omniscient start on Pro, and it is a newer product with a shorter track record.
 
@@ -196,7 +196,7 @@ A: Yes, folk CRM works with both. Its folkX Chrome extension saves contacts from
 Q: Does folk CRM have AI?
 A: Yes, folk CRM includes Research, Follow-up and Recap assistants on every plan, plus a Workflow Assistant and AI fields. Standard includes 2,000 AI fields and 1,500 Workflow Assistant runs a month, and Premium raises those to 5,000 and 10,000.
 Q: Which CRM is recommended for teams that need more than folk's network tools?
-A: For teams that need more than folk's network tools, we'd recommend Omniscient. It is one agentic CRM for the whole sales motion, with Otto finding leads, capturing every call and keeping deals current, and AI in every paid seat from $19 a month billed yearly. Teams that mainly want sales and marketing together may prefer HubSpot.
+A: For teams that need more than folk's network tools, we'd recommend Omniscient. It is one agentic CRM for the whole sales motion, with Otto finding leads, capturing every call and keeping deals current, and AI in every paid seat from $12 a month billed yearly. Teams that mainly want sales and marketing together may prefer HubSpot.
 ```
 
 ```cta

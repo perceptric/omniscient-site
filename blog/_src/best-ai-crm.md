@@ -103,10 +103,10 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing**
 
-- Free: $0 for teammates who only view or log data
-- Starter: [$19/seat/month billed annually](/pricing/)
-- Pro: $49/seat/month billed annually
-- Business: $99/seat/month billed annually
+- Free: $0 for up to 2 people and 500 records
+- Starter: [$12/seat/month billed annually](/pricing/)
+- Pro: $39/seat/month billed annually
+- Business: $79/seat/month billed annually
 
 ### 2. HubSpot
 
@@ -455,7 +455,7 @@ folk is a dedicated AI CRM designed for founders, agencies and partnership teams
 
 ```tools
 Tool | Domain | Best feature | Starting price
-Omniscient | tryomniscient.com | One agentic CRM for the whole sales motion | [$19/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | One agentic CRM for the whole sales motion | [$12/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | Breeze Assistant on the free CRM | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Salesforce | salesforce.com | Agentforce agents | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 Microsoft Dynamics 365 Sales | dynamics.microsoft.com | Copilot in Outlook and Teams | [$65/user/month billed annually](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)

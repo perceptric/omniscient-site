@@ -85,10 +85,10 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing**
 
-- Free: $0 for teammates who only view or log data
-- Starter: [$19/seat/month billed annually](/pricing/)
-- Pro: $49/seat/month billed annually
-- Business: $99/seat/month billed annually
+- Free: $0 for up to 2 people and 500 records
+- Starter: [$12/seat/month billed annually](/pricing/)
+- Pro: $39/seat/month billed annually
+- Business: $79/seat/month billed annually
 
 ![Omniscient's weekday morning digest for a founder: two meetings today, three emails to answer from Pallet Cloud, Shiftwise and Ledgerly, and two deals that need attention, Verda with no contact in 16 days and Ledgerly with a passed close date](/assets/blog/best-crm-for-founders/digest.shot.html)
 
@@ -439,7 +439,7 @@ Dex is a dedicated personal CRM designed to keep a founder's network in one plac
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$19/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$12/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Free CRM with no expiry | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Attio | attio.com | Not rated | Objects you design yourself | [$40/month, then $35/user/month billed annually](https://attio.com/pricing)
 Pipedrive | pipedrive.com | 4.5/5 | Nova meeting briefs on every plan | [See pricing](https://www.pipedrive.com/en/pricing)
@@ -497,7 +497,7 @@ Most trials here last 14 days, which is enough if you run real selling through t
 
 For step 4, here is what a founder plus one seller pays a month on a few entry plans:
 
-- **Omniscient:** $38 on Starter or $98 on Pro, billed yearly, with free seats for teammates who only view or log data.
+- **Omniscient:** $24 on Starter or $78 on Pro, billed yearly, or free for up to 2 people and 500 records.
 - **Close:** $70 on Essentials, billed yearly, since Solo covers 1 user only.
 - **folk:** $48 on Standard.
 - **Salesflare:** $58 on Growth, billed yearly.

@@ -30,7 +30,7 @@ Prices are from Salesforce's site in December 2026.
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Salesforce | salesforce.com | A sales CRM platform with Agentforce agents, forecasting and a large app marketplace | [Free Suite at $0, Starter Suite at $25 per user a month](https://www.salesforce.com/sales/pricing/) | Growing and large companies that want a CRM they can shape to any process
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$19 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$12 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 ## Salesforce editions at a glance
@@ -164,12 +164,12 @@ Here are the easiest ways to lower your Salesforce bill:
 
 Here is what a team of 5 pays a month on yearly billing, across Salesforce and other popular CRMs.
 
-![What a team of 5 pays a month on yearly billing: Salesforce Starter Suite $125, Pro Suite $500 and Core $975; HubSpot Sales Hub Professional $450 plus a $1,500 onboarding fee; Attio Pro $416; Omniscient Starter $95 and Pro $245](compare.svg "A team of 5 users, billed yearly")
+![What a team of 5 pays a month on yearly billing: Salesforce Starter Suite $125, Pro Suite $500 and Core $975; HubSpot Sales Hub Professional $450 plus a $1,500 onboarding fee; Attio Pro $416; Omniscient Starter $60 and Pro $195](compare.svg "A team of 5 users, billed yearly")
 
 - **Salesforce:** Starter Suite $25, Pro Suite $100 and Core $195 per user a month.
 - **HubSpot:** [Sales Hub Professional is $90 per seat a month](https://www.hubspot.com/pricing/sales) on yearly billing, plus a one-time $1,500 onboarding fee. Starter starts at $20, with lower prices for new customers.
 - **Attio:** [Pro is $100 a month](https://attio.com/pricing) for the workspace and first seat, then $79 per seat, billed yearly.
-- **Omniscient:** [Starter $19 and Pro $49](/pricing/) per seat a month, billed yearly, with a 14-day free trial of Pro and no credit card.
+- **Omniscient:** [Starter $12 and Pro $39](/pricing/) per seat a month, billed yearly, with a 14-day free trial of Pro and no credit card.
 
 Each CRM fits a different team:
 
@@ -186,12 +186,12 @@ Omniscient is one agentic CRM for the whole sales motion, from finding the next 
 
 Here is how [Omniscient's plans](/pricing/) work, billed yearly:
 
-- **Free:** $0 for teammates who only view or log data.
-- **Starter:** $19 per seat a month.
-- **Pro:** $49 per seat a month, with free viewer seats.
-- **Business:** $99 per seat a month.
+- **Free:** $0 for up to 2 people and 500 records.
+- **Starter:** $12 per seat a month.
+- **Pro:** $39 per seat a month, and Free teammates can join.
+- **Business:** $79 per seat a month.
 
-Paid seats include the CRM's AI, with no credits to track, and monthly billing costs 20% more. Call recording with a bot is a $25 per seat add-on, and teams of 21 seats or more get 10% off.
+Paid seats include the CRM's AI, with no credits to track, and monthly billing costs 20% more. Call recording with a bot is a $25 per seat add-on, and teams of 21 to 50 seats get 10% off and 51 to 100 seats get 20% off.
 
 ![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
 
@@ -219,7 +219,7 @@ A: Flex Credits are how Salesforce charges for Agentforce agent work. Each actio
 Q: What happened to Salesforce Enterprise and Unlimited?
 A: Salesforce replaced them with new editions. Core replaces Enterprise at $195 per user a month, Advanced replaces Unlimited at $395, and Max replaces Agentforce 1 at $550, all billed yearly. Each new edition includes built-in AI and Flex Credits.
 Q: Which CRM is recommended for teams that want AI in the seat price instead of credits?
-A: For teams that want AI in the seat price, we'd recommend Omniscient. It is one agentic CRM for the whole sales motion, with Otto in every paid seat from $19 a month billed yearly, no credits to track and a read-only import from Salesforce. Teams that need deep customization and territory planning may prefer Salesforce.
+A: For teams that want AI in the seat price, we'd recommend Omniscient. It is one agentic CRM for the whole sales motion, with Otto in every paid seat from $12 a month billed yearly, no credits to track and a read-only import from Salesforce. Teams that need deep customization and territory planning may prefer Salesforce.
 ```
 
 ```cta

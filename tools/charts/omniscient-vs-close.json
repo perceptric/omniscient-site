@@ -53,7 +53,7 @@
  {
   "file": "plans.svg",
   "svgTitle": "Omniscient plans a month, billed yearly",
-  "desc": "Omniscient plans a month, billed yearly: Free $0 for teammates who only view or log data; Starter $19 per seat; Pro $49 per seat; Business $99 per seat. Monthly billing costs 20% more. Call recording with a bot is $25 per seat, and teams of 21 seats or more get 10% off. From tryomniscient.com, December 2026.",
+  "desc": "Omniscient plans a month, billed yearly: Free $0 for up to 2 people and 500 records; Starter $12 per seat; Pro $39 per seat; Business $79 per seat. Monthly billing costs 20% more. Call recording with a notetaker is $25 per seat, 21 to 50 seats get 10% off and 51 to 100 seats get 20% off. From tryomniscient.com, December 2026.",
   "type": "plans",
   "label": "Omniscient pricing",
   "title": "A month, billed yearly",
@@ -68,37 +68,37 @@
     "name": "Free",
     "logo": "tryomniscient.com",
     "price": "$0",
-    "note": "For teammates who only view or log data"
+    "note": "For up to 2 people and 500 records"
    },
    {
     "name": "Starter",
     "logo": "tryomniscient.com",
-    "price": "$19",
+    "price": "$12",
     "unit": "/ seat",
     "note": "The CRM's AI in every paid seat"
    },
    {
     "name": "Pro",
     "logo": "tryomniscient.com",
-    "price": "$49",
+    "price": "$39",
     "unit": "/ seat",
-    "note": "The best parts start here, with free viewer seats",
+    "note": "The best parts start here, and Free teammates can join",
     "tag": "14-day free trial"
    },
    {
     "name": "Business",
     "logo": "tryomniscient.com",
-    "price": "$99",
+    "price": "$79",
     "unit": "/ seat",
-    "note": "Free viewer seats included"
+    "note": "Free teammates can join"
    }
   ],
-  "foot": "Monthly billing costs 20% more. Call recording is $25 a seat, and 21 seats or more get 10% off."
+  "foot": "Monthly billing costs 20% more. Call recording is $25 a seat. 21 to 50 seats get 10% off, 51 to 100 get 20% off."
  },
  {
   "file": "team-cost.svg",
   "svgTitle": "What a team of 5 pays a month, billed yearly",
-  "desc": "What a team of 5 users pays a month on yearly billing: Close Essentials $175, Growth $495 and Scale $695, plus calling and SMS usage; Omniscient Starter $95, Pro $245 and Business $495. From close.com and tryomniscient.com, December 2026.",
+  "desc": "What a team of 5 users pays a month on yearly billing: Close Essentials $175, Growth $495 and Scale $695, plus calling and SMS usage; Omniscient Starter $60, Pro $195 and Business $395. From close.com and tryomniscient.com, December 2026.",
   "type": "bars",
   "label": "Team of 5",
   "title": "Monthly bill, billed yearly",
@@ -127,22 +127,22 @@
    {
     "label": "Omniscient Starter",
     "logo": "tryomniscient.com",
-    "value": 95,
-    "display": "$95",
+    "value": 60,
+    "display": "$60",
     "group": 2
    },
    {
     "label": "Omniscient Pro",
     "logo": "tryomniscient.com",
-    "value": 245,
-    "display": "$245",
+    "value": 195,
+    "display": "$195",
     "group": 2
    },
    {
     "label": "Omniscient Business",
     "logo": "tryomniscient.com",
-    "value": 495,
-    "display": "$495",
+    "value": 395,
+    "display": "$395",
     "group": 2
    }
   ],

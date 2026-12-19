@@ -2,7 +2,7 @@
  {
   "file": "pricing.svg",
   "svgTitle": "HubSpot Sales Hub and Omniscient starting prices per seat a month",
-  "desc": "HubSpot Sales Hub: Free $0 for up to 2 users and 1,000 contacts; Starter from $20 per seat a month, with lower prices for new customers; Professional $90 to $100 per seat a month by how you pay, plus a $1,500 onboarding fee paid once; Enterprise from $150 per seat a month, plus a $3,500 onboarding fee paid once. Omniscient, per seat a month billed yearly: Free $0 for teammates who only view or log data; Starter $19, and monthly billing costs 20% more; Pro $49 with the pipeline board and forecast; Business $99 with the manager view and call coaching. Plans as of November 2026.",
+  "desc": "HubSpot Sales Hub: Free $0 for up to 2 users and 1,000 contacts; Starter from $20 per seat a month, with lower prices for new customers; Professional $90 to $100 per seat a month by how you pay, plus a $1,500 onboarding fee paid once; Enterprise from $150 per seat a month, plus a $3,500 onboarding fee paid once. Omniscient, per seat a month billed yearly: Free $0 for up to 2 people and 500 records; Starter $12, and monthly billing costs 20% more; Pro $39 with the pipeline board and forecast; Business $79 with the manager view and call coaching. Plans as of November 2026.",
   "type": "compare",
   "label": "Pricing",
   "title": "Starting prices per seat a month",
@@ -36,18 +36,18 @@
     "items": [
      {
       "name": "Free: $0",
-      "text": "For teammates who only view or log data"
+      "text": "For up to 2 people and 500 records"
      },
      {
-      "name": "Starter: $19",
+      "name": "Starter: $12",
       "text": "Monthly billing costs 20% more"
      },
      {
-      "name": "Pro: $49",
+      "name": "Pro: $39",
       "text": "Adds the pipeline board and forecast"
      },
      {
-      "name": "Business: $99",
+      "name": "Business: $79",
       "text": "Adds the manager view and call coaching"
      }
     ]

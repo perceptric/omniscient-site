@@ -26,7 +26,7 @@ If you want an agentic CRM that runs the whole sales motion with AI in every sea
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Day AI | day.ai | A customer memory with AI agents that each have a name, a job and a person they report to | [$24 per agent a month, billed annually](https://day.ai/pricing) | GTM teams that want to hire agents for set roles
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$19 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$12 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 ## What Day AI is best at
@@ -99,7 +99,7 @@ The more agents you run, the less each one costs. From 21 to 50 agents, Turbo dr
 
 Day AI prices the agents you deploy, so a team's bill depends on how many people get an agent and which tier. Here is what a team of 5 pays a month:
 
-![What a team of 5 pays a month: on Day AI, 1 Professional and 4 Turbo agents cost $156, 5 Professional agents $300 and 5 Executive agents $1,000; on Omniscient, Starter costs $95, Pro $245 and Business $495](team-cost.svg "A team of 5's monthly bill")
+![What a team of 5 pays a month: on Day AI, 1 Professional and 4 Turbo agents cost $156, 5 Professional agents $300 and 5 Executive agents $1,000; on Omniscient, Starter costs $60, Pro $195 and Business $395](team-cost.svg "A team of 5's monthly bill")
 
 1. **One Professional agent and four Turbo agents:** $156 a month.
 2. **Five Professional agents:** $300 a month.
@@ -149,7 +149,7 @@ What Otto does for you:
 
 ![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
 
-Paid seats include the CRM's AI, and [Omniscient's plans](/pricing/) start at $19 per seat a month on Starter, $49 on Pro and $99 on Business, billed yearly, with a 14-day free trial of Pro and no credit card. Free viewer seats come with Pro and Business. Omniscient also imports your data from HubSpot, Salesforce, Attio and Pipedrive.
+Paid seats include the CRM's AI, and [Omniscient's plans](/pricing/) start at $12 per seat a month on Starter, $39 on Pro and $79 on Business, billed yearly, with a 14-day free trial of Pro and no credit card. Free teammates can join a Pro or Business workspace. Omniscient also imports your data from HubSpot, Salesforce, Attio and Pipedrive.
 
 Omniscient has no phone dialer or bulk marketing email, so teams that need those may pair it with another tool. The best parts of Omniscient start on Pro, and it is a newer product with a shorter track record.
 
@@ -173,7 +173,7 @@ A: Yes, Day AI works as a CRM. Its agents create and update people and organizat
 Q: What are Day AI agents?
 A: Day AI agents are AI workers with a name, a job description and a person they report to. They start from templates such as a Business Development Representative or Account Executive, read the shared customer memory, and run skills on a schedule, when something happens or when you ask.
 Q: Which CRM is recommended for teams that want more than Day AI's pricing offers?
-A: For teams that want more than Day AI's pricing offers, we'd recommend Omniscient. It is one agentic CRM for the whole sales motion, with Otto finding leads, capturing every call and keeping deals current, and AI in every paid seat from $19 a month billed yearly. Teams that want records that update themselves in one system may prefer Lightfield.
+A: For teams that want more than Day AI's pricing offers, we'd recommend Omniscient. It is one agentic CRM for the whole sales motion, with Otto finding leads, capturing every call and keeping deals current, and AI in every paid seat from $12 a month billed yearly. Teams that want records that update themselves in one system may prefer Lightfield.
 ```
 
 ```cta

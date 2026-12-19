@@ -28,7 +28,7 @@ Plan features and limits are from Pipedrive's help center in December 2026.
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Pipedrive | pipedrive.com | A sales CRM built around a visual pipeline, with automations, sequences and built-in AI | [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing) | Small sales teams that sell through clear stages
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$19 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$12 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 ![Pipedrive homepage](tool:pipedrive.com)
@@ -146,11 +146,11 @@ A few simple choices keep the bill down.
 
 Pipedrive is one of several CRMs priced per seat for small sales teams. Here is what the first team plan costs on four other CRMs when billed yearly:
 
-![The first team plan per seat a month on yearly billing: Omniscient Starter $19, folk Standard $24, Attio Plus $35 per added seat and Close Essentials $35](compare.svg "First team plan per seat a month on other CRMs, billed yearly")
+![The first team plan per seat a month on yearly billing: Omniscient Starter $12, folk Standard $24, Attio Plus $35 per added seat and Close Essentials $35](compare.svg "First team plan per seat a month on other CRMs, billed yearly")
 
 Each one is a good fit for a different team:
 
-- **[Omniscient](/pricing/):** $19 per seat a month on Starter, $49 on Pro and $99 on Business, billed yearly. It runs the whole sales motion, from finding leads to closing deals, with Otto doing the busy work. Paid seats include the CRM's AI, and teammates who only view or log data are free.
+- **[Omniscient](/pricing/):** $12 per seat a month on Starter, $39 on Pro and $79 on Business, billed yearly. It runs the whole sales motion, from finding leads to closing deals, with Otto doing the busy work. Paid seats include the CRM's AI, and the Free plan covers up to 2 people and 500 records.
 - **[folk](https://www.folk.app/pricing):** $24 per user a month on Standard and $48 on Premium, billed yearly. It fits teams whose deals start from their network.
 - **[Attio](https://attio.com/pricing):** Plus is $40 a month for the workspace with one seat, then $35 per added seat, billed yearly. Pro is $100, then $79 per added seat. It fits teams that like to design their own CRM.
 - **[Close](https://www.close.com/pricing):** Essentials is $35 per user a month and Growth is $99, billed yearly. It fits teams that sell by phone, with calling built in.
