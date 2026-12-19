@@ -512,3 +512,7 @@ html.js .axe-in .axe-l.on{opacity:1;transition:opacity .25s}
 html.js .ax-rv{opacity:0;transform:translateY(16px);transition:opacity .8s var(--ax-ease,ease),transform .8s var(--ax-ease,ease)}
 html.js .ax-rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){html.js .ax-rv{opacity:1;transform:none;transition:none}}
+
+/* One black text: marketing copy is ink, no gray halves */
+.ax-g{color:inherit}
+.ax-k,.ax-lede,.axt-p,.axi-k,.axi-p,.axb-card>p,.axp-d,.axp-fine,.axf-a p,.axp-free span{color:var(--ax-ink)}

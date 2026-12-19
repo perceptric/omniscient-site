@@ -139,7 +139,7 @@ def lead(n, name, mail, co, g, k):
 
 def p_describe():
     s = Scene('Describe', cr('Otto', 'Find leads'))
-    ask(s, 'Heads of sales at US fintech companies with 50 to 200 people, new in the role this year.')
+    ask(s, 'Hey Otto, could you find me heads of sales at US fintech companies with 50 to 200 people who started in the role this year?')
     used(s, 3, 'search plan, people search, CRM check')
     say(s, 'My plan: heads and VPs of sales, fintech, United States, 50 to 200 people, started in the last 12 months.')
     k = s.take(1)
@@ -210,12 +210,12 @@ page('product/prospecting', 'Prospecting', 'Describe your buyer.', 'Get the list
 page('product/find-leads', 'Find leads', 'Ask for your buyers.', 'Otto brings back the list.',
      'Say the role, industry, size or place in your own words. Otto finds the people who fit and marks the ones already in your CRM.',
      [('SearchIcon', 'Search by role, industry, size and place'), ('Building', 'Find more companies like your best ones'), ('Users', 'People already in your CRM are marked')],
-     [s_find('Marketing leaders at software companies in Berlin with 20 to 100 people.',
+     [s_find('Hey Otto, could you find me marketing leaders at software companies in Berlin with 20 to 100 people?',
              'My plan: heads and VPs of marketing, software, Berlin, 20 to 100 people. <b>8 sample leads</b> first:',
              [[who('leo', 'Leo Brandt'), 'Northwind Health', 'Head of Marketing'],
               [who('theo', 'Theo Kim'), 'Verda Robotics', 'VP Marketing, started in May'],
               [who('rina', 'Rina Sato'), 'Pallet Cloud', 'Already in your CRM']]),
-      (lambda s: (ask(s, 'Find 20 companies like Harbor & Pine and Northwind Health.'), used(s, 2, 'company search, CRM check'),
+      (lambda s: (ask(s, 'Hey Otto, could you find me 20 companies like Harbor & Pine and Northwind Health?'), used(s, 2, 'company search, CRM check'),
                   say(s, 'I matched on industry, size and location. Here are the closest ones.'),
                   table(s, ['Company', 'Industry', 'People'], [['Atlas Cargo', 'Logistics', '140'], ['Pallet Cloud', 'Software', '120'], ['Verda Robotics', 'Robotics', '85']]),
                   acts(s, ['Find the decision makers', 'Save companies']), s)[-1])(Scene('Lookalikes', cr('Otto', 'Find leads'))),
@@ -250,11 +250,11 @@ page('product/outreach', 'Outreach', 'One workflow.', 'Email, LinkedIn and text.
 page('product/agentic-crm', 'Agentic CRM', 'Ask your CRM a question.', 'Otto answers with the proof.',
      'Otto reads every email, call and note. He answers with the source, suggests the updates, and nothing saves until you approve.',
      [('Sparkles', 'Answers with the quote and date'), ('Check', 'You approve every change'), ('Undo', 'Every merge and fill can be undone')],
-     [s_ask_table('Which deals over $50k have no next step?', 4, 'list deals, read emails, read notes, check tasks',
+     [s_ask_table('Hey Otto, which deals over $50k have no next step?', 4, 'list deals, read emails, read notes, check tasks',
                   'I found <b>3 deals</b> over $50k with no next step. Harbor &amp; Pine has the most at stake.',
                   ['Deal', 'Amount', 'Last touch'], [['Harbor &amp; Pine', '$126,500', 'Call, 9 days ago'], ['Verda Robotics', '$61,000', 'Email, 12 days ago'], ['Northwind Health', '$84,000', 'Meeting, 3 weeks ago']],
                   ['Suggest next steps', 'Open the list']),
-      s_change('Update', 'Move Harbor & Pine to Proposal and log a note.', 'Here is what I will change.',
+      s_change('Update', 'Hey Otto, could you move Harbor & Pine to Proposal and log a note?', 'Here is what I will change.',
                [('Stage', 'Discovery → Proposal', by_otto()), ('Note', 'Pricing sent, they review it Friday', by_otto())], 'Harbor &amp; Pine updated'),
       s_merge('Clean'),
       (lambda s: (raw(s, f'<div class="fd-input">/<span style="color:#a3a3a3">Pick a skill</span><span class="fd-send">{ic("ArrowUp", "i14")}</span></div>'),
@@ -284,7 +284,7 @@ page('product/omniscience', 'Omniscience', 'Every email, call and meeting.', 'On
           (ic_box('Mail'), 'Rina asked for pricing', 'Email, 9:14 AM', ''),
           (ic_box('Calendar'), 'Discovery call with Rina and Marcus', 'Meeting, Tue 10:00 AM', ''),
           (ic_box('Video'), 'Call notes added', 'Zoom, Tue 10:40 AM', '')], head=f'{face("rina", True)}Rina Sato, Pallet Cloud'), s)[-1])(Scene('Capture', cr('People', 'Rina Sato'))),
-      (lambda s: (ask(s, 'What did Pallet Cloud say about pricing?'), used(s, 3, 'search emails, search calls, read notes'),
+      (lambda s: (ask(s, 'Hey Otto, what did Pallet Cloud say about pricing?'), used(s, 3, 'search emails, search calls, read notes'),
           say(s, 'They asked for 40 seats at the yearly price and want a start in March.', '<b>"If we can start in March, 40 seats works for us."</b> Rina Sato, call on Nov 12'),
           acts(s, ['Open the call', 'Ask a follow up']), s)[-1])(Scene('Recall', cr('Otto', 'Ask'))),
       (lambda s: (fields(s, f'{ic("Building", "i14")}Pallet Cloud', [
@@ -353,14 +353,14 @@ page('product/email-sync', 'Email sync', 'Connect your inbox.', 'Every thread fi
 page('product/ask-otto', 'Ask Otto', 'Ask about any deal.', 'Get the answer and the proof.',
      'Otto reads every email, call and note on the record. He answers with the quote behind it, and lays out any change for you to approve.',
      [('Chat', 'Ask in the app, on a record or in Slack'), ('Sparkles', 'The quote and date behind each answer'), ('Check', 'Nothing saves until you approve')],
-     [(lambda s: (ask(s, 'Who signs off on the Harbor & Pine deal?'), used(s, 2, 'search emails, read notes'),
+     [(lambda s: (ask(s, 'Hey Otto, who signs off on the Harbor & Pine deal?'), used(s, 2, 'search emails, read notes'),
           say(s, '<b>Marcus Lee</b>, their CFO. Rina said he signs anything over $100k.', '<b>"Marcus signs off on anything over 100k."</b> Rina Sato, email on Nov 4'),
           acts(s, ['Open Marcus Lee', 'Ask a follow up']), s)[-1])(Scene('Answer', cr('Otto', 'Ask'))),
-      s_ask_table('List my deals closing this month.', 3, 'list deals, read stages, check last touch',
+      s_ask_table('Hey Otto, could you list my deals closing this month?', 3, 'list deals, read stages, check last touch',
                   'You have <b>4 deals</b> closing this month, worth $289,500.',
                   ['Deal', 'Stage', 'Amount'], [['Harbor &amp; Pine', tag('Proposal', 'p'), '$126,500'], ['Northwind Health', tag('Contract', 'b'), '$84,000'], ['Verda Robotics', tag('Proposal', 'p'), '$61,000'], ['Atlas Cargo', tag('Discovery', 'o'), '$18,000']],
                   ['Save as a view', 'Export']),
-      s_change('Act', 'Add Theo Kim from Atlas Cargo and log my call notes.', 'Here is what I will add.',
+      s_change('Act', 'Hey Otto, could you add Theo Kim from Atlas Cargo and log my call notes?', 'Here is what I will add.',
                [('New person', 'Theo Kim, Atlas Cargo', by_otto()), ('Note', 'Wants a pilot for 10 seats in January', by_otto())], 'Added Theo Kim and 1 note')])
 
 page('product/skills', 'Skills', 'Your best playbook.', 'Run the same way by every rep.',
@@ -387,7 +387,7 @@ page('product/knowledge', 'Knowledge', 'Teach Otto your business.', 'Every answe
           (ic_box('Paperclip'), 'Sales playbook.pdf', 'File, 24 pages', ''),
           (ic_box('Globe'), 'tryomniscient.com/security', 'Link', '')], head='Knowledge', right='3 sources'),
           rows(s, [(ic_box('Upload', True), 'Brand voice.pdf', 'Added just now', tag('Ready', 'g'))], each=False), s)[-1])(Scene('Teach', cr('Knowledge'))),
-      (lambda s: (ask(s, 'What would 400 seats cost on Pro, paid yearly?'), used(s, 1, 'read knowledge'),
+      (lambda s: (ask(s, 'Hey Otto, what would 400 seats cost on Pro, paid yearly?'), used(s, 1, 'read knowledge'),
           say(s, '400 seats on Pro come to <b>$19,600 a month</b>, billed yearly.', 'From <b>Pricing 2026</b>, section "Pro"'),
           acts(s, ['Open Pricing 2026', 'Draft a reply']), s)[-1])(Scene('Answer', cr('Otto', 'Ask'))),
       (lambda s: (bubble(s, '<b>Diego Ruiz</b><br>What would 400 seats cost us?'),

@@ -24,7 +24,7 @@ def btn(text, href, kind='line', arrow=True, cls=''):
 
 def two(a, b):
     """A two-tone headline: the first half in ink, the second in gray."""
-    return f'{a} <span class="ax-g">{b}</span>'
+    return f'{a} <span class="ax-g">{b}</span>' if b else a
 
 
 # ---------------------------------------------------------------- the pinned tab section

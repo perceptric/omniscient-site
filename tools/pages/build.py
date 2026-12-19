@@ -185,7 +185,7 @@ PAGE_CSS = r'''
 .cmp-new .cmp-h{color:#a8a8a5}
 .cmp-h svg{width:16px;height:16px;color:#fff}
 .cmp ul{list-style:none;margin:0;padding:0}
-.cmp li{display:flex;align-items:flex-start;gap:12px;padding:15px 0;border-top:1px solid #ececea;font-size:16px;line-height:1.45;letter-spacing:-.01em;color:#6b6b6b}
+.cmp li{display:flex;align-items:flex-start;gap:12px;padding:15px 0;border-top:1px solid #ececea;font-size:16px;line-height:1.45;letter-spacing:-.01em;color:#0a0a0a}
 .cmp-new li{border-top-color:rgba(255,255,255,.1);color:#f4f4f2}
 .cmp li>svg{flex:none;width:16px;height:16px;margin-top:3px;color:#b5b5b2}
 .cmp li i{flex:none;width:22px;height:22px;border-radius:50%;background:#f4f4f2;color:#0a0a0a;display:grid;place-items:center;margin-top:0}
@@ -272,7 +272,7 @@ body.cosmic .pr-items{margin-top:40px}
 body.cosmic .pr-it b{font-weight:400;color:#8a8a8a;text-decoration:line-through;text-decoration-color:rgba(0,0,0,.3)}
 body.cosmic .pr-it p{display:flex;align-items:flex-start;gap:10px;margin-top:8px;color:var(--ink);font-size:16.5px}
 body.cosmic .pr-it p svg{flex:none;margin-top:4px;color:#086444}
-body.cosmic .sec-title.duo{color:#8a8a8a}
+body.cosmic .sec-title.duo{color:var(--ink)}
 body.cosmic .sec-title.duo span{color:var(--ink)}
 body.cosmic .prows{padding-top:110px}
 .pstats{padding-block:110px 20px}

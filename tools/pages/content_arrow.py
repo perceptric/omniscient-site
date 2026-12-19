@@ -59,7 +59,7 @@ def n_deliver():
 
 def n_focus():
     s = Scene('Focus', cr('Otto', 'Ask'))
-    ask(s, 'Where should I spend my time this week?', 'sam')
+    ask(s, 'Hey Otto, where should I spend my time this week?', 'sam')
     used(s, 3, 'list deals, read emails, check meetings')
     say(s, 'Three deals are close and one needs you personally. <b>Harbor &amp; Pine</b> is waiting on your pricing.')
     table(s, ['Deal', 'Why now', 'Amount'], [
@@ -94,7 +94,7 @@ def n_handoff():
 
 
 def n_learn():
-    return s_ask_table('Which lead sources turned into deals this quarter?', 3, 'list deals, read sources, group',
+    return s_ask_table('Hey Otto, which lead sources turned into deals this quarter?', 3, 'list deals, read sources, group',
                        '<b>Webinars</b> brought the fewest leads but the most pipeline. Software companies with 50 to 200 people closed fastest.',
                        ['Source', 'Deals', 'Pipeline'], [['Webinar', '9', '$412,000'], ['Website form', '14', '$298,500'], ['Lead list', '11', '$187,000'], ['Event', '4', '$96,000']],
                        ['Save as a dashboard', 'Ask a follow up'])
@@ -190,22 +190,22 @@ pros = 'product/prospecting'
 TABS = {}
 
 TABS['home'] = [
-    T('Prospecting', 'Describe your buyer.', 'Otto brings back the list.',
+    T('Prospecting', 'Tell Otto who you want to reach, and he finds them.', '',
       'Tell Otto who you want to reach in plain words. He searches 808M+ professional profiles, finds work emails and saves the leads you pick straight into your CRM.',
       'Radar Plain words, no filters to learn; Mail Work emails with an A to F send grade; Bell Job changes and hiring on every lead', L('Prospecting', pros), sc(pros, 0)),
-    T('Outreach', 'Turn saved leads', 'into a first touch.',
+    T('Outreach', 'Add your saved leads to a workflow to contact them.', '',
       'Add leads to a workflow. Emails go out from each rep\'s own mailbox and texts from your team\'s own numbers, both from your templates. LinkedIn steps land in the rep\'s To do, and the rep sends them by hand.',
       'Mail Email from each rep\'s own mailbox; Check LinkedIn steps in the rep\'s To do; Chat Every reply in one list', L('Outreach', 'product/outreach'), sc('product/outreach', 0)),
-    T('Agentic CRM', 'Ask your CRM anything.', 'Get the answer with proof.',
+    T('Agentic CRM', 'Ask your CRM a question and see where the answer came from.', '',
       'Otto reads every email, call and note. He answers with the source, suggests the updates, and nothing saves until you click.',
       'Sparkles The quote and date behind each answer; Check You approve every change; Undo Every change can be undone', L('Agentic CRM', 'product/agentic-crm'), sc('product/agentic-crm', 0)),
-    T('Calls and email', 'Every call and email,', 'turned into deal updates.',
+    T('Calls and email', 'Otto updates your deals after every call and email.', '',
       'After each call, Otto suggests the new stage, amount and next step, each with the customer\'s own words beside it. One click and the deal is current.',
       'Video Zoom, Google Meet and Teams; Mail Gmail, Outlook and WhatsApp; Check Updates with the quote behind them', ('See Calls &amp; Email Intelligence', '/product/calls-email-intelligence/'), sc('product/calls-email-intelligence', 2), 'Calls and email'),
-    T('Meetings', 'Walk in ready.', 'Walk out with the notes done.',
+    T('Meetings', 'Get a brief before each meeting and notes after it.', '',
       'A one-page brief lands before every meeting: who is coming, what they said last time and what is still open. After the call, the summary and action items land on the deal.',
       'Calendar A brief before every meeting; StickyNote Summary and action items after; Users Shared with the right people', L('Meetings', 'product/meetings'), sc('product/meetings', 0)),
-    T('Chrome extension', 'Save anyone you find.', 'See their record beside the page.',
+    T('Chrome extension', 'Save people from any web page and see their record beside it.', '',
       'On a profile, a company page or a search, save what you see in one click, up to 10 people at a time. The side panel shows what your CRM already knows.',
       'Download Up to 10 people per click; Users Owner, stage and last email beside the page; Ban Never browses or messages for you', ('See the Chrome extension', '/product/chrome-extension/'), sc('product/chrome-extension', 0), 'Chrome'),
 ]
@@ -750,7 +750,7 @@ def i_finance():
 
 def i_recruit():
     s = ws(Scene('Recruiting', cr('Otto', 'Find leads')), 'Tallis Talent')
-    ask(s, 'Find senior backend engineers in Berlin for the Pallet Cloud role', 'sam')
+    ask(s, 'Hey Otto, could you find me senior backend engineers in Berlin for the Pallet Cloud role?', 'sam')
     used(s, 3, 'search plan, people search, CRM check')
     table(s, ['Candidate', 'Now at', 'Fit'], [
         [who('MK', 'Mara Klein'), 'Verda Robotics', tag('Strong', 'g')],

@@ -1,5 +1,5 @@
 /* Home page nav, menus and footer for the older pages. Written by tools/pages/build.py. */
-.oc{display:contents;--bg:#ffffff; --ink:#0a0a0a; --dim:#6b6b6b; --muted:#8a8a8a; --rule:#ebebeb; --field:#f4f4f2; --night:#000;
+.oc{display:contents;--bg:#ffffff; --ink:#0a0a0a; --dim:#0a0a0a; --muted:#0a0a0a; --rule:#ebebeb; --field:#f4f4f2; --night:#000;
   /* app tokens, black and white */
   --a-shell:#fafaf8; --a-panel:#ffffff; --a-canvas:#fafafa; --a-hover:#f5f5f5;
   --a-heading:#0f0f0f; --a-ink:#171717; --a-muted:#6c6c6d; --a-nav:#333333; --a-faint:#737373; --a-light:#a3a3a3;
