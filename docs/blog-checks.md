@@ -431,3 +431,14 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - Apollo.io (annual billing shown, "SAVE 24%") and folk ("Pay yearly −20%") monthly prices sit behind their toggles, so the post gives yearly prices only.
 - Clarify Starter monthly price ($50) now read in its pricing FAQ; the post adds it.
 - Re-read today and unchanged: Attio, Close, Monaco ($10,000 upfront commit).
+
+## day-ai-alternatives (2026-12-19)
+- No G2 ratings: g2.com returned 403, so every tool shows "Not rated".
+- Omniscient prices: the omniscient-positioning skill still lists Starter $19, Pro $49 and Business $99 with Free for view-only teammates, but /pricing/ changed today (commit 404cc06) to Free for up to 2 people and 500 records, Starter $12, Pro $39 and Business $79, billed yearly. The post uses the live /pricing/ figures. The skill needs updating, and older posts still show $19.
+- Day AI: Monthly/Annual toggle read today. Annual: Turbo $24, Professional $60, Executive $200; monthly: $30, $75, $250; Super $800 a month on annual plans only.
+- Lightfield: Growth (up to 20 seats) and Enterprise (21+) are "Talk to sales", billed annually; extra capture seat $200 a month billed annually. No plan prices, so the post says "Custom pricing, contact sales".
+- How to export data out of Day AI isn't stated on its pricing or home page; the move steps say to export or ask its team.
+- HubSpot Starter shows $7/mo/seat next to $20/mo/seat (lower price for new customers); the post keeps "from $20, with lower prices for new customers".
+- Apollo.io and folk monthly prices weren't read (toggle text not captured), so the post gives yearly prices. folk Enterprise is "starting price, annual billing only".
+- Attio Ultra's workspace price wasn't in the rendered text today ("Includes 5 seats, annual billing", then $189 a seat), so the post gives only the seat price.
+- Re-read today and unchanged: Attio Plus and Pro, Clarify, Close, Monaco ($10,000 upfront commit).
