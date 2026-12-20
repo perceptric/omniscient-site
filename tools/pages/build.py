@@ -57,24 +57,39 @@ FAMILY = {
 BY = {p[0]: p for p in PAGES}
 url = lambda slug: f'/{slug}/'
 
+# Menu icons that differ from the page's own icon in PAGES.
+NAV_ICON = {'product/find-leads': 'UserSearch', 'product/ask-otto': 'Bot', 'solutions/outbound': 'Megaphone'}
+# The Hairline figure at the top of each menu column (assets/hairline-site.js).
+NAV_FIG = {'product/prospecting': 'dish', 'product/outreach': 'relay', 'product/agentic-crm': 'hub',
+           'product/calls-email-intelligence': 'phosphor', 'Personas': 'riffle', 'Use cases': 'router',
+           'Learn': 'drawer', 'Company': 'vault', 'Ecosystem': 'patch'}
+NAV_ICONS = sorted({NAV_ICON.get(p[0], p[3]) for p in PAGES} | set(NAV_ICON.values())
+                   | {'StickyNote', 'Scale', 'Chat', 'Landmark', 'Dollar', 'Mail', 'Globe', 'Code', 'Wrench'})
+
 def nav_html():
     chev = '<svg class="mm-c" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>'
     arrow = '<svg class="mm-ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+    # Every menu link gets an icon, and every column opens with a Hairline figure (assets/hairline-site.js mounts it).
+    ic = lambda n: f'<span class="mm-ic" aria-hidden="true"><svg><use href="#i-{n}"/></svg></span>'
+    fig = lambda name: f'<div class="mm-fig" data-hl="{name}" aria-hidden="true"></div>'
+    def item(href, icon, name, line=''):
+        sub = f'<span>{line}</span>' if line else ''
+        return f'<a class="mm-i mm-ix" href="{href}">{ic(icon)}<b>{name}</b>{sub}</a>'
     # Product: one column per part of the platform, like Solutions and Resources.
     def pcol(fam, feats):
-        items = ''.join(f'<a class="mm-i" href="{url(f)}"><b>{BY[f][1]}</b></a>' for f in feats)
-        return f'<div class="mm-col"><a class="mm-h mm-hl" href="{url(fam)}">{BY[fam][1]}</a>{items}</div>'
+        items = ''.join(item(url(f), NAV_ICON.get(f, BY[f][3]), BY[f][1]) for f in feats)
+        return f'<div class="mm-col">{fig(NAV_FIG[fam])}<a class="mm-h mm-hl" href="{url(fam)}">{BY[fam][1]}</a>{items}</div>'
     product = '<div class="mm mm-sm mm-p4" id="mm-product" role="menu"><div class="mm-in">' + ''.join(pcol(f, x) for f, x in FAMILY.items()) + '</div></div>'
     def scol(title, group):
-        items = ''.join(f'<a class="mm-i" href="{url(s)}"><b>{n}</b><span>{d}</span></a>' for s, n, d, i, g in PAGES if g == group)
-        return f'<div class="mm-col"><p class="mm-h">{title}</p>{items}</div>'
+        items = ''.join(item(url(s), NAV_ICON.get(s, i), n, d) for s, n, d, i, g in PAGES if g == group)
+        return f'<div class="mm-col">{fig(NAV_FIG[title])}<p class="mm-h">{title}</p>{items}</div>'
     sol = '<div class="mm mm-sm" id="mm-sol" role="menu"><div class="mm-in">' + scol('Personas', 'Teams') + scol('Use cases', 'Use cases') + '</div></div>'
     def rcol(title, items):
-        return f'<div class="mm-col"><p class="mm-h">{title}</p>' + ''.join(f'<a class="mm-i" href="{h}"><b>{t}</b><span>{d}</span></a>' for t, d, h in items) + '</div>'
+        return f'<div class="mm-col">{fig(NAV_FIG[title])}<p class="mm-h">{title}</p>' + ''.join(item(h, i, t, d) for t, d, h, i in items) + '</div>'
     res = ('<div class="mm mm-sm mm-p3" id="mm-res" role="menu"><div class="mm-in">'
-      + rcol('Learn', [('Blog', 'Guides for modern GTM teams', '/blog/'), ('Compare', 'Omniscient vs Attio, HubSpot and more', '/blog/omniscient-vs-attio/'), ('FAQ', 'Quick answers', '/#faq')])
-      + rcol('Company', [('Security', 'How we keep your data safe', '/security/'), ('Pricing', 'Per seat, with Otto included', '/pricing/'), ('Contact', 'hello@tryomniscient.com', 'mailto:hello@tryomniscient.com')])
-      + rcol('Ecosystem', [('Apps', 'Connect the tools you use', url('integrations')), ('MCP', 'Use Omniscient from your AI app', url('product/mcp')), ('Developers', 'API keys and webhooks', url('developers'))])
+      + rcol('Learn', [('Blog', 'Guides for modern GTM teams', '/blog/', 'StickyNote'), ('Compare', 'Omniscient vs Attio, HubSpot and more', '/blog/omniscient-vs-attio/', 'Scale'), ('FAQ', 'Quick answers', '/#faq', 'Chat')])
+      + rcol('Company', [('Security', 'How we keep your data safe', '/security/', 'Landmark'), ('Pricing', 'Per seat, with Otto included', '/pricing/', 'Dollar'), ('Contact', 'hello@tryomniscient.com', 'mailto:hello@tryomniscient.com', 'Mail')])
+      + rcol('Ecosystem', [('Apps', 'Connect the tools you use', url('integrations'), 'Globe'), ('MCP', 'Use Omniscient from your AI app', url('product/mcp'), 'Code'), ('Developers', 'API keys and webhooks', url('developers'), 'Wrench')])
       + '</div></div>')
     return f'''<header class="nav">
   <div class="wrap">
@@ -576,7 +591,7 @@ def build_chrome(s):
     js = s[s.index('<script>\n(() => {'):]
     open(os.path.join(ROOT, 'assets', 'chrome.js'), 'w').write('/* Home page menus for the older pages. Written by tools/pages/build.py. */\n' + cut(js, '/* nav: mega menus', '/* hero email field'))
     mark = re.search(r'<symbol id="mark".*?</symbol>', s, flags=re.S).group(0)
-    mark += ''.join(re.search(rf'<symbol id="i-{n}".*?</symbol>', s, flags=re.S).group(0) for n in sorted({BY[f][3] for f in FAMILY}))
+    mark += ''.join(re.search(rf'<symbol id="i-{n}".*?</symbol>', s, flags=re.S).group(0) for n in sorted({BY[f][3] for f in FAMILY} | set(NAV_ICONS)))
     defs = f'<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>{mark}</defs></svg>'
     open(os.path.join(ROOT, 'partials', 'header.html'), 'w').write(f'<div class="oc">\n{defs}\n{nav_html()}\n</div>\n')
     open(os.path.join(ROOT, 'partials', 'footer.html'), 'w').write(f'<div class="oc">\n{footer_html()}\n</div>\n')

@@ -19,6 +19,11 @@ export function applyLayout(html) {
     const re = new RegExp(`<!-- ${name}:start -->[\\s\\S]*?<!-- ${name}:end -->`);
     html = html.replace(re, () => `<!-- ${name}:start -->\n${content}\n<!-- ${name}:end -->`);
   }
+  // Every page gets the Hairline layer: the figures in the menus and the figure band under each hero.
+  // data-src names the library, so it gets the same ?v= stamp and the module can import it lazily.
+  if (!html.includes("/assets/hairline-site.js") && html.includes("</head>")) {
+    html = html.replace("</head>", `<link rel="stylesheet" href="/assets/hairline-site.css">\n<script type="module" src="/assets/hairline-site.js" data-src="/assets/hairline.js"></script>\n</head>`);
+  }
   return html
     .replace(/(href|src)="\/assets\/([\w.-]+\.(?:css|js))(\?v=\w+)?"/g, (_, attr, name) => `${attr}="/assets/${name}?v=${version(name)}"`)
     // The site icons are served with a year-long cache, so they get the same stamp: a new icon reaches browsers at once.
@@ -26,7 +31,7 @@ export function applyLayout(html) {
 }
 
 // Folders that hold no pages. blog/_src holds the blog's Markdown sources.
-const skip = new Set(["node_modules", ".git", "partials", "tools", "assets", "_src"]);
+const skip = new Set(["node_modules", ".git", ".claude", "partials", "tools", "assets", "_src"]);
 function pages(dir) {
   return readdirSync(dir).flatMap((name) => {
     const p = join(dir, name);
