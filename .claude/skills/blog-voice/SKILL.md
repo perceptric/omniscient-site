@@ -63,13 +63,22 @@ In "X alternatives" and "best X" posts, the Listicle Content Structure Guideline
 
 These make copy sound machine-written. Never start a sentence with: Interestingly, Thankfully, Refreshingly, Luckily, Fortunately, Conveniently, Frankly, Personally, Honestly, Admittedly, Notably, Importantly, Essentially, Ultimately, In short, That said, It's worth noting.
 
-## 4. Plain, warm, short
+## 4. Plain, warm, professional
 
-- About 9th grade words. Short sentences. One idea per sentence.
-- Talk to the reader as "you". "We'd" is fine for advice ("Close is the one we'd pick for a phone team"). Never talk about us as the makers of Omniscient (section 6).
-- Lead with what the reader gets, then how.
+Write like a friendly expert helping a smart friend pick a CRM over coffee. The reader should feel welcome and helped, never sold to or talked down to. Warm never means casual: no slang, no jokes about people or products, no hype.
+
+- **8th grade words.** Pick the everyday word: "use" for "utilize", "help" for "facilitate", "buy" for "purchase", "about" for "approximately". Explain a term the first time it shows up ("an API, the way two apps talk to each other").
+- **Mix sentence lengths.** Most sentences stay under 20 words. Mix short ones with a few longer ones that explain why, so the post flows. One idea per sentence.
+- **Talk to the reader.** Use "you" and contractions (you're, it's, don't, you'll). "We'd" is fine for advice ("Close is the one we'd pick for a phone team"). Never talk about us as the makers of Omniscient (section 6).
+- **Give each tip a reason** in the same or next sentence: "Start on the free plan, so you can test it with your real inbox before you pay." Never two bare commands in a row.
+- **Suggest gently.** "Try", "it helps to", "a good rule is", "you'll usually want". Keep firm words for steps that must happen.
+- **Keep honest hedges** ("usually", "often", "in most cases") when they're true.
+- **Be kind about hard parts.** "Moving your data can take an afternoon, so it helps to start with one pipeline." Never scold.
+- **Use linking words** like "so", "that way", "for example" and "here's why" to explain. Cut stiff ones: "Furthermore", "Moreover", "Additionally", "In conclusion".
+- Lead with what the reader gets, then how. Open the post with what the reader will learn, and end with one helpful next step and a friendly closing line.
 - No "not X, but Y", "X, not Y", or lists of exactly three for rhythm. No em dashes, no exclamation marks, no word "quietly".
-- No hype ("revolutionary", "game-changing", "powerful", "seamless", "robust", "cutting-edge", "unlock", "supercharge", "leverage").
+- No hype ("revolutionary", "game-changing", "game-changer", "powerful", "seamless", "robust", "cutting-edge", "unlock", "supercharge", "leverage", "delve", "elevate", "streamline", "empower").
+- No chatbot lines ("Great question", "Let's dive in", "In today's fast-paced world", "Whether you're a ... or a ..."), no "simply", "just" as filler, "obviously" or "of course", no sarcasm and no ALL CAPS.
 - Neutral, professional words about people and deals. Never "owe", "chase", "going cold", "nobody". Never "rival" or "rivals": name the product, or say "other CRMs".
 - Call Omniscient's agent Otto. Never "the AI" for Otto's work.
 
@@ -88,12 +97,20 @@ So:
 - Describe Omniscient in the third person, exactly like every other tool: "Omniscient leaves the field empty when the site doesn't say."
 - Earn trust with specific, correct, fair facts about every tool.
 
+## Polish pass with the writing plugins
+
+After the draft is done, run these in order. They polish; the rules in this file, the Listicle guideline and the omniscient-positioning facts always win where a plugin suggests something else (for example, a plugin's em dashes, extra headings, new claims or a different list format).
+
+1. **`humanizer:humanizer`** (or `humanize-writing:humanize-writing`, or `matematic-humanizer:humanizer-en`): strip AI tells from the prose: staged openers, one-line closers, forced triads, "not X but Y", stock AI words, bold labels on every bullet, filler and flat rhythm. Change wording only. Every number, price, date, name, link and claim stays exactly as it was.
+2. **`searchfit-seo:seo-check`** (or `searchfit-seo:on-page-seo`): the `target_keyword` sits in the title, the H1, the first 100 words, one H2 and the meta description; the meta description is 140 to 160 characters and reads like a person wrote it; links to Omniscient's product pages and related posts stay in place. Never stuff the keyword into sentences where it reads oddly.
+3. **Reading level:** run `node tools/readability.mjs <slug>`. Aim for grade 8 or lower and about 15 words a sentence or fewer. The score is a guide: fix long, stacked sentences and long words, and never cut a fact to lower it.
+
 ## Review pass
 
-Before you finish, search the draft:
+Before you finish, reread the post as a new reader would. Rewrite any line that sounds cold, bossy, salesy or stiff. Then search the draft:
 
 ```
-grep -niE "homepage|pricing page (lists|shows|says)|read on|didn't load|we didn't see|not listed|give up|still fits|falls short|stops at|interestingly|thankfully|refreshingly|luckily|fortunately|conveniently|frankly|personally|honestly|admittedly|notably|quietly|rivals\?|we build|we built|we wrote|we made|we chose|our own|our importer|our team|which side we sit|our product|—|!" <file>
+grep -niE "homepage|pricing page (lists|shows|says)|read on|didn't load|we didn't see|not listed|give up|still fits|falls short|stops at|interestingly|thankfully|refreshingly|luckily|fortunately|conveniently|frankly|personally|honestly|admittedly|notably|quietly|rivals\?|we build|we built|we wrote|we made|we chose|our own|our importer|our team|which side we sit|our product|furthermore|moreover|additionally|in conclusion|delve|simply|obviously|seamless|robust|leverage|unlock|game.changer|great question|dive in|—|!" <file>
 ```
 
 Rewrite every hit unless it is a link label, a product name or a screenshot caption.
