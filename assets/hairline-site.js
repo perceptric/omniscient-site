@@ -45,4 +45,44 @@ function menus() {
   new Set(figs.map((f) => f.closest(".mm"))).forEach((m) => m && watch.observe(m, { attributes: true, attributeFilter: ["class"] }));
 }
 
+// ---------- 2. stages: a large figure inside a panel, such as the closing panel's ----------
+function stages() {
+  document.querySelectorAll("[data-hl-fig]").forEach((stage) => {
+    const box = stage.querySelector(".axe-fig") || stage;
+    const out = stage.querySelector("code");
+    const io = new IntersectionObserver(async ([e]) => {
+      if (!e.isIntersecting) return;
+      io.disconnect();
+      stage.classList.add("is-in");
+      const fig = await mount(box, stage.dataset.hlFig, {
+        play: !reduce,
+        intensity: 0.8,
+        onRead: (t) => { if (out) out.textContent = t; },
+      });
+      if (fig) stage.classList.add("is-live");
+    }, { rootMargin: "0px 0px -20% 0px" });
+    io.observe(stage);
+    if (reduce) return;
+    // The whole stage leans a little toward the pointer, on a spring.
+    let tx = 0, ty = 0, x = 0, y = 0, raf = 0;
+    const step = () => {
+      x += (tx - x) * 0.08; y += (ty - y) * 0.08;
+      stage.style.setProperty("--rx", (y * -6).toFixed(2) + "deg");
+      stage.style.setProperty("--ry", (x * 8).toFixed(2) + "deg");
+      stage.style.setProperty("--mx", (50 + x * 30).toFixed(1) + "%");
+      raf = Math.abs(tx - x) + Math.abs(ty - y) > 0.001 ? requestAnimationFrame(step) : 0;
+    };
+    const kick = () => { if (!raf) raf = requestAnimationFrame(step); };
+    const panel = stage.closest(".axe-in") || stage;
+    panel.addEventListener("pointermove", (e) => {
+      const r = stage.getBoundingClientRect();
+      tx = Math.max(-1, Math.min(1, (e.clientX - r.left) / r.width * 2 - 1));
+      ty = Math.max(-1, Math.min(1, (e.clientY - r.top) / r.height * 2 - 1));
+      kick();
+    });
+    panel.addEventListener("pointerleave", () => { tx = 0; ty = 0; kick(); });
+  });
+}
+
 menus();
+stages();

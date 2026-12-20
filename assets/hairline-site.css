@@ -41,3 +41,44 @@
   .nav .mm-fig-in,.nav .mm-i.mm-ix .mm-ic,.nav .mm-i.mm-ix .mm-ic svg{transition:none}
 }
 
+
+/* ---------- the closing panel: a large figure on a stage ---------- */
+.axe-stage{position:relative;min-width:0;aspect-ratio:5/4;perspective:1100px;--rx:0deg;--ry:0deg;--mx:50%;
+  --hairline-plate:#050506;--hairline-hi:#ffffff;--hairline-edge:#9a9aa4;--hairline-mid:#4a4a52;--hairline-lo:#232328;--hairline-stroke:1}
+.axe-fig{position:absolute;inset:0;transform:rotateX(var(--rx)) rotateY(var(--ry)) scale(.9);transform-style:preserve-3d;
+  opacity:0;filter:blur(10px);transition:opacity 1.1s var(--hl-ease),filter 1.1s var(--hl-ease),transform 1.4s var(--hl-ease)}
+.axe-stage.is-in .axe-fig{opacity:1;filter:none;transform:rotateX(var(--rx)) rotateY(var(--ry)) scale(1);transition:opacity 1.1s var(--hl-ease),filter 1.1s var(--hl-ease),transform .2s linear}
+.axe-fig>*{width:100%}
+
+/* three orbits in the same tilt as the figure, turning at different speeds */
+.axe-orb{position:absolute;left:50%;top:52%;border-radius:50%;pointer-events:none;border:1px dashed rgba(255,255,255,.14);
+  transform:translate(-50%,-50%) rotateX(62deg) rotateZ(0deg);opacity:0;transition:opacity 1.6s var(--hl-ease)}
+.axe-orb--1{width:78%;aspect-ratio:1;animation:axe-orbit 38s linear infinite}
+.axe-orb--2{width:104%;aspect-ratio:1;border-style:solid;border-color:rgba(255,255,255,.07);animation:axe-orbit 64s linear infinite reverse}
+.axe-orb--3{width:56%;aspect-ratio:1;border-color:rgba(165,180,252,.22);animation:axe-orbit 24s linear infinite}
+.axe-orb::after{content:"";position:absolute;top:-3px;left:50%;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:#fff;box-shadow:0 0 12px 2px rgba(190,200,255,.8)}
+.axe-orb--2::after{width:4px;height:4px;margin-left:-2px;top:-2px;background:#c7d2fe}
+.axe-stage.is-in .axe-orb{opacity:1}
+.axe-stage.is-in .axe-orb--2{transition-delay:.2s}.axe-stage.is-in .axe-orb--3{transition-delay:.4s}
+@keyframes axe-orbit{from{transform:translate(-50%,-50%) rotateX(62deg) rotateZ(0deg)}to{transform:translate(-50%,-50%) rotateX(62deg) rotateZ(360deg)}}
+
+/* a soft light that follows the pointer across the floor */
+.axe-glow{position:absolute;left:0;right:0;top:30%;bottom:-6%;pointer-events:none;opacity:0;transition:opacity 1.4s var(--hl-ease);
+  background:radial-gradient(42% 34% at var(--mx) 62%,rgba(165,180,252,.20),rgba(165,180,252,0) 70%)}
+.axe-stage.is-in .axe-glow{opacity:1;animation:axe-breathe 5s ease-in-out infinite alternate}
+@keyframes axe-breathe{from{filter:brightness(.8)}to{filter:brightness(1.25)}}
+
+.axe-read{position:absolute;left:50%;bottom:2%;display:flex;align-items:center;gap:10px;margin:0;padding:8px 14px;border-radius:999px;
+  transform:translate(-50%,8px);opacity:0;white-space:nowrap;background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px rgba(255,255,255,.1);
+  backdrop-filter:blur(8px);font:500 12px/1 var(--mono-t,ui-monospace,monospace);color:rgba(255,255,255,.6);transition:opacity .8s var(--hl-ease) .6s,transform .8s var(--hl-ease) .6s}
+.axe-read i{width:7px;height:7px;border-radius:50%;background:#34d399;box-shadow:0 0 0 3px rgba(52,211,153,.2)}
+.axe-read code{font:inherit;color:#fff}
+.axe-read code:empty{display:none}
+.axe-stage.is-live .axe-read{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:860px){.axe-stage{max-width:520px;width:100%;margin:0 auto}}
+@media (prefers-reduced-motion:reduce){
+  .axe-orb,.axe-glow{animation:none}
+  .axe-fig,.axe-read{transition:none;opacity:1;filter:none;transform:none}
+  .axe-read{transform:translate(-50%,0)}
+}
