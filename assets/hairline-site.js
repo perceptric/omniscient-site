@@ -49,7 +49,6 @@ function menus() {
 function stages() {
   document.querySelectorAll("[data-hl-fig]").forEach((stage) => {
     const box = stage.querySelector(".axe-fig") || stage;
-    const out = stage.querySelector("code");
     const io = new IntersectionObserver(async ([e]) => {
       if (!e.isIntersecting) return;
       io.disconnect();
@@ -57,7 +56,6 @@ function stages() {
       const fig = await mount(box, stage.dataset.hlFig, {
         play: !reduce,
         intensity: 0.8,
-        onRead: (t) => { if (out) out.textContent = t; },
       });
       if (fig) stage.classList.add("is-live");
     }, { rootMargin: "0px 0px -20% 0px" });

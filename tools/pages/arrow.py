@@ -301,5 +301,5 @@ def end_html(a, b, path, line='Start with a 14-day free trial of Sales. No card 
             f'<dl class="axe-stats"><div><dt>Profiles to search</dt><dd>808M+</dd></div><div><dt>Countries</dt><dd>249</dd></div><div><dt>Free trial of Sales</dt><dd>14 days</dd></div></dl></div>'
             # The right side is a Hairline figure (Settle): crooked tiles that click into a tree. assets/hairline-site.js mounts it.
             f'<div class="axe-stage" data-hl-fig="settle" aria-hidden="true"><i class="axe-orb axe-orb--1"></i><i class="axe-orb axe-orb--2"></i><i class="axe-orb axe-orb--3"></i>'
-            f'<i class="axe-glow"></i><div class="axe-fig"></div><p class="axe-read"><i></i><span>Everything in its place</span><code></code></p></div></div>'
+            f'<i class="axe-glow"></i><div class="axe-fig"></div></div></div>'
             f'<div class="axe-tick" aria-hidden="true"><div>{tick}</div></div></div></div></section>')
