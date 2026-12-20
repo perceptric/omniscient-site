@@ -140,15 +140,15 @@ dict(slug='for/agencies',
 
 # A real person asks each team page's questions: their photo and role sit on every message they send.
 PERSONA = {
-  'for/founders': ('DM', 'Eric, Founder'),
-  'for/sales': ('JR', 'Jonah, Account Executive'),
-  'for/marketing': ('IB', 'Will, Marketing Lead'),
-  'for/customer-success': ('EB', 'Brian, Customer Success'),
-  'for/agencies': ('LM', 'John, Agency Founder'),
+  'for/founders': ('eric', 'Eric, Founder'),
+  'for/sales': ('jonah', 'Jonah, Account Executive'),
+  'for/marketing': ('will', 'Will, Marketing Lead'),
+  'for/customer-success': ('brian', 'Brian, Customer Success'),
+  'for/agencies': ('john', 'John, Agency Founder'),
 }
 def _personalize(html, face, label):
     html = html.replace('<div class="um"><div class="stack">', f'<div class="um"><div class="stack"><span class="um-by">{label}</span>')
-    return html.replace('<span class="av s28">JR</span></div>', f'<span class="av s28">{face}</span></div>')
+    return html.replace(f'{av("JR")}</div>', f'{av(face)}</div>')
 for _P in PAGES:
     _f, _l = PERSONA[_P['slug']]
     _P['hero'] = _personalize(_P['hero'], _f, _l)

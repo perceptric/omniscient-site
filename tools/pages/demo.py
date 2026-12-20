@@ -8,6 +8,7 @@ from ui import ic
 
 STEP = 0.42  # seconds between parts, the same as --fd-step in feature-demo.css
 HOLD = 3.4   # seconds a finished scene stays before the next one
+from ui import PHOTO, FACES
 P = '/assets/img/people/'
 L = '/assets/logos/'
 OTTO = '<span class="fd-otto"><svg><use href="#otto"/></svg></span>'
@@ -35,7 +36,8 @@ def x(k, cls='', tag='div', extra='', style=''):
 
 def face(n, sm=False):
     c = 'fd-av sm' if sm else 'fd-av'
-    if n in ('amara', 'diego', 'jordan', 'leo', 'marcus', 'rina', 'sam', 'theo'):
+    n = PHOTO.get(n, n)
+    if n in FACES:
         return f'<img class="{c}" src="{P}{n}.jpg" alt="" width="26" height="26" loading="lazy">'
     return f'<span class="{c}">{n}</span>'
 

@@ -1340,6 +1340,9 @@ body.cosmic .tm-stage .tm-win{border-radius:14px 0 0 0!important}
 .fgrid{grid-template-columns:1.2fr repeat(5,minmax(0,1fr))!important}
 @media (max-width:900px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 
+/* portraits drawn with av(): a photo in the round avatar */
+img.av{object-fit:cover;display:block;padding:0;background:none}
+
 /* ===== product and team pages (tools/pages/build.py) ===== */
 .fgrid{grid-template-columns:1.2fr repeat(5,minmax(0,1fr))!important}
 .phero{position:relative;isolation:isolate;overflow:hidden;padding-block:84px 0}

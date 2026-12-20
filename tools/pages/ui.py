@@ -1,7 +1,13 @@
 # Small builders for product screens, in the same classes the home page uses.
 def ic(n, c='i'): return f'<svg class="{c}"><use href="#i-{n}"/></svg>'
 def otto(s=16): return f'<svg width="{s}" height="{s}"><use href="#otto"/></svg>'
-def av(k, s='s28'): return f'<span class="av {s}">{k}</span>'
+# Made-up people in the sample data have a portrait in assets/img/people; real people keep their initials.
+PHOTO = {'JR': 'jonah', 'MK': 'mara', 'LV': 'lea', 'JO': 'jonas', 'AO': 'amara', 'DS': 'diego', 'RP': 'rina'}
+FACES = {'amara', 'diego', 'jordan', 'leo', 'marcus', 'rina', 'sam', 'theo', 'jonah', 'mara', 'lea', 'jonas', 'eric', 'will', 'brian', 'john'}
+def av(k, s='s28'):
+    n = PHOTO.get(k, k if k in FACES else None)
+    if n: return f'<img class="av {s}" src="/assets/img/people/{n}.jpg" alt="" width="28" height="28" loading="lazy">'
+    return f'<span class="av {s}">{k}</span>'
 # sample companies are real companies now; old keys map to their logos
 LOGO_KEY = {'LS':'LI','MV':'ST','NB':'NO','ST':'FI','BS':'VE','CE':'RA','OC':'AB','HG':'SH','GL':'AN','WM':'OA'}
 def logo(k, c='', s=''): return f'<span class="logo {s}">{LOGO_KEY.get(k, k)}</span>'
@@ -127,6 +133,7 @@ LOGOS = logos()
 # WhatsApp Business, from Simple Icons like the home page's logos.
 LOGOS['WhatsApp'] = ('data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMjVEMzY2IiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+V2hhdHNBcHA8L3RpdGxlPjxwYXRoIGQ9Ik0xNy40NzIgMTQuMzgyYy0uMjk3LS4xNDktMS43NTgtLjg2Ny0yLjAzLS45NjctLjI3My0uMDk5LS40NzEtLjE0OC0uNjcuMTUtLjE5Ny4yOTctLjc2Ny45NjYtLjk0IDEuMTY0LS4xNzMuMTk5LS4zNDcuMjIzLS42NDQuMDc1LS4yOTctLjE1LTEuMjU1LS40NjMtMi4zOS0xLjQ3NS0uODgzLS43ODgtMS40OC0xLjc2MS0xLjY1My0yLjA1OS0uMTczLS4yOTctLjAxOC0uNDU4LjEzLS42MDYuMTM0LS4xMzMuMjk4LS4zNDcuNDQ2LS41Mi4xNDktLjE3NC4xOTgtLjI5OC4yOTgtLjQ5Ny4wOTktLjE5OC4wNS0uMzcxLS4wMjUtLjUyLS4wNzUtLjE0OS0uNjY5LTEuNjEyLS45MTYtMi4yMDctLjI0Mi0uNTc5LS40ODctLjUtLjY2OS0uNTEtLjE3My0uMDA4LS4zNzEtLjAxLS41Ny0uMDEtLjE5OCAwLS41Mi4wNzQtLjc5Mi4zNzItLjI3Mi4yOTctMS4wNCAxLjAxNi0xLjA0IDIuNDc5IDAgMS40NjIgMS4wNjUgMi44NzUgMS4yMTMgMy4wNzQuMTQ5LjE5OCAyLjA5NiAzLjIgNS4wNzcgNC40ODcuNzA5LjMwNiAxLjI2Mi40ODkgMS42OTQuNjI1LjcxMi4yMjcgMS4zNi4xOTUgMS44NzEuMTE4LjU3MS0uMDg1IDEuNzU4LS43MTkgMi4wMDYtMS40MTMuMjQ4LS42OTQuMjQ4LTEuMjg5LjE3My0xLjQxMy0uMDc0LS4xMjQtLjI3Mi0uMTk4LS41Ny0uMzQ3bS01LjQyMSA3LjQwM2gtLjAwNGE5Ljg3IDkuODcgMCAwMS01LjAzMS0xLjM3OGwtLjM2MS0uMjE0LTMuNzQxLjk4Mi45OTgtMy42NDgtLjIzNS0uMzc0YTkuODYgOS44NiAwIDAxLTEuNTEtNS4yNmMuMDAxLTUuNDUgNC40MzYtOS44ODQgOS44ODgtOS44ODQgMi42NCAwIDUuMTIyIDEuMDMgNi45ODggMi44OThhOS44MjUgOS44MjUgMCAwMTIuODkzIDYuOTk0Yy0uMDAzIDUuNDUtNC40MzcgOS44ODQtOS44ODUgOS44ODRtOC40MTMtMTguMjk3QTExLjgxNSAxMS44MTUgMCAwMDEyLjA1IDBDNS40OTUgMCAuMTYgNS4zMzUuMTU3IDExLjg5MmMwIDIuMDk2LjU0NyA0LjE0MiAxLjU4OCA1Ljk0NUwuMDU3IDI0bDYuMzA1LTEuNjU0YTExLjg4MiAxMS44ODIgMCAwMDUuNjgzIDEuNDQ4aC4wMDVjNi41NTQgMCAxMS44OS01LjMzNSAxMS44OTMtMTEuODkzYTExLjgyMSAxMS44MjEgMCAwMC0zLjQ4LTguNDEzWiIvPjwvc3ZnPg==', 'Business messaging')
 LOGOS.update({'Claude': ('/assets/blog/logos/claude.ai.png', 'AI assistant'), 'ChatGPT': ('/assets/blog/logos/chatgpt.com.png', 'AI assistant'), 'Cursor': ('/assets/blog/logos/cursor.com.png', 'AI code editor')})
+LOGOS.update({'Facebook': ('/assets/logos/facebook.svg', 'Lead ads'), 'Instagram': ('/assets/logos/instagram.svg', 'Lead ads')})
 def lg(name, size=18):
     return f'<img class="lg" src="{LOGOS[name][0]}" alt="{name}" title="{name}" width="{size}" height="{size}" style="width:{size}px;height:{size}px;border-radius:5px;object-fit:contain;flex:none">'
 

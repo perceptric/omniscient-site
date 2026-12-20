@@ -41,7 +41,7 @@
 
   /* ---------- the team and the data ---------- */
   const TEAM = {
-    JR: ['Jonah Reyes', 'Account Executive', null, 'jonah@northwind.co'], AO: ['Amara Okafor', 'Head of Sales', '/assets/img/people/amara.jpg', 'amara@northwind.co'],
+    JR: ['Jonah Reyes', 'Account Executive', '/assets/img/people/jonah.jpg', 'jonah@northwind.co'], AO: ['Amara Okafor', 'Head of Sales', '/assets/img/people/amara.jpg', 'amara@northwind.co'],
     DS: ['Diego Santos', 'Account Executive', '/assets/img/people/diego.jpg', 'diego@northwind.co'], RP: ['Rina Patel', 'Customer Success', '/assets/img/people/rina.jpg', 'rina@northwind.co'],
     TL: ['Theo Lambert', 'RevOps', '/assets/img/people/theo.jpg', 'theo@northwind.co'],
   };

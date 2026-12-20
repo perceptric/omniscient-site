@@ -303,7 +303,7 @@ page('product/data-model', 'Data model', 'Shape the CRM to fit.', 'How you reall
           (ic_box('Dollar'), 'Opportunities', '312 records', '')], head='Objects', right='Ready on day one'),
           rows(s, [(ic_box('Folder', True), 'Projects', 'Linked to Companies and Opportunities', tag('New', 'g'))], each=False),
           toast(s, 'Created Projects', None), s)[-1])(Scene('Objects', cr('Settings', 'Objects'))),
-      (lambda s: (fields(s, f'{ic("Users", "i14")}Amara Okafor', [
+      (lambda s: (fields(s, f'{face("amara", True)}Amara Okafor', [
           ('Title', 'VP Sales', ''),
           ('Seats wanted', '40', by_otto('Otto, from a call')),
           ('Competitor', 'Uses spreadsheets today', by_otto('Otto, from an email')),

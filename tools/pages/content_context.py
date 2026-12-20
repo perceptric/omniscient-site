@@ -30,7 +30,7 @@ dict(slug='product/omniscience',
       tli('StickyNote', 'c-yel', '<b>Note</b> from Jonah', 'Two teams go first', 'Nov 10'),
       tli('Pencil', '', '<b>Otto</b> set <b>Stage</b> to Negotiation', '"Let\'s lock pricing this week."', 'Nov 9'),
     ], [('Domain', 'linear.app'), ('Relationship', badge('Customer')), ('Industry', 'Software' + src_o()), ('ARR', '$48,000'), ('Employees', '48' + src_o()), ('Owner', av('JR', 's20') + ' Jonah Reyes')],
-    [('AO', 'Karri Saarinen', 'Founder and CEO'), ('RS', 'Tuomas Artman', 'CTO'), ('EB', 'Brian Chesky', 'COO')], 'Ask about Linear'), h=640), w=1360,
+    [('KS', 'Karri Saarinen', 'Founder and CEO'), ('TA', 'Tuomas Artman', 'CTO'), ('JL', 'Jori Lallo', 'Co-founder')], 'Ask about Linear'), h=640), w=1360,
     a=acc('tr', 'Call notes added', 'Linear, 3 updates to review')),
   rows=[
     dict(k='Capture', h='Everything flows in, nothing to type', p='Connect Gmail or Outlook, your calendar and your call recorder once. From then on, every conversation lands on the right company and person.',

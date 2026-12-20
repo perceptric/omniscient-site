@@ -137,9 +137,9 @@ def n_capture():
     s = Scene('Capture', cr('People', 'New leads'))
     rows(s, [
         (ic_box('Globe'), 'Website form: Book a demo', 'Theo Kim, Atlas Cargo', tag('New', 'g')),
-        (ic_box('Users'), 'Facebook lead ad', 'Leo Brandt, Northwind Health', tag('New', 'g')),
-        (ic_box('Users'), 'Instagram lead ad', 'Diego Ruiz, Verda Robotics', tag('Merged', 'b'))], head='Leads today', right='3 sources')
-    fields(s, f'{ic("Users", "i14")}Theo Kim', [
+        (ic_box(logo('facebook')), 'Facebook lead ad', 'Leo Brandt, Northwind Health', tag('New', 'g')),
+        (ic_box(logo('instagram')), 'Instagram lead ad', 'Diego Ruiz, Verda Robotics', tag('Merged', 'b'))], head='Leads today', right='3 sources')
+    fields(s, f'{face("theo", True)}Theo Kim', [
         ('Company', 'Atlas Cargo, 140 people', '<span class="fd-by">Filled</span>'),
         ('Work email', 'theo@atlascargo.com', grade('A')),
         ('Source', 'Website form, Dec 16', '')], right='Created from the form')
@@ -616,8 +616,8 @@ CARDS = {
                 ui_list([(ico('Check'), 'Encrypted at rest', 'Sign-in tokens get a second layer, AES-256', ''), (ico('Ban'), 'Never used for training', 'Google\'s Limited Use rules apply', ''),
                          (ico('Trash'), 'Deleted when you leave', 'Any list exports to CSV first', '')])),
     'forms': ('Forms and lead ads', 'on one record', 'Website forms, webhooks and Facebook and Instagram lead ads create people with details filled in.',
-              ui_list([(ico('Globe'), 'Website form', 'Book a demo', tg('14 today', 'g')), (ico('Users'), 'Facebook lead ads', 'Spring webinar', tg('6 today', 'g')),
-                       (ico('Users'), 'Instagram lead ads', 'Product launch', tg('3 today', 'g')), (ico('Code'), 'Webhook', 'Partner referrals', tg('2 today', 'g'))], 'Lead sources')),
+              ui_list([(ico('Globe'), 'Website form', 'Book a demo', tg('14 today', 'g')), (f'<span class="ax-ico">{img("Facebook", 14)}</span>', 'Facebook lead ads', 'Spring webinar', tg('6 today', 'g')),
+                       (f'<span class="ax-ico">{img("Instagram", 14)}</span>', 'Instagram lead ads', 'Product launch', tg('3 today', 'g')), (ico('Code'), 'Webhook', 'Partner referrals', tg('2 today', 'g'))], 'Lead sources')),
     'routing': ('The right owner,', 'right away', 'A workflow sets the owner, alerts them in Slack and sends the first email from their mailbox.',
                 ui_flow([('Users', 'A lead arrives', 'Form, webhook or lead ad'), ('Briefcase', 'Set the owner', 'Round robin'), (f'<img src="/assets/logos/slack.svg" alt="" width="14" height="14">', 'Alert in Slack', '#inbound'),
                          ('Mail', 'First email', 'From the owner\'s mailbox')])),

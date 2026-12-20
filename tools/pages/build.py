@@ -139,6 +139,9 @@ def cut(s, a, b):
     i = s.index(a); j = s.index(b, i); return s[i:j]
 
 PAGE_CSS = r'''
+/* portraits drawn with av(): a photo in the round avatar */
+img.av{object-fit:cover;display:block;padding:0;background:none}
+
 /* ===== product and team pages (tools/pages/build.py) ===== */
 .fgrid{grid-template-columns:1.2fr repeat(5,minmax(0,1fr))!important}
 .phero{position:relative;isolation:isolate;overflow:hidden;padding-block:84px 0}
