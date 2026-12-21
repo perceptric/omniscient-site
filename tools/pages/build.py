@@ -608,32 +608,31 @@ def build_chrome(s):
 
 # ---------- the Pricing page, in the same style ----------
 CMP = [
-  ('Prospecting', [
-    ('Find leads by asking Otto, from 808M people in 249 countries', 1, 1, 1),
-    ('Leads with verified work emails a month', '100', '2,000', '10,000'),
-    ('Leads\' mobile numbers a month', 0, '50', '150'),
-    ('Visitor identification: companies visiting your website', 0, 1, 1),
-    ('Chrome extension to save a profile in one click', 1, 1, 1)]),
-  ('Outreach', [
-    ('Personalized email campaigns that run on their own', 1, 1, 1),
-    ('Emails a month from your own mailboxes', '5,000', '10,000', '50,000'),
+  ('Find new customers', [
+    ('New leads you can find each month, with verified work emails', '100', '2,000', '10,000'),
+    ('Mobile numbers for your leads each month', 0, '50', '150'),
+    ('See which companies visit your website', 0, 1, 1),
+    ('Save LinkedIn profiles in one click', 1, 1, 1)]),
+  ('Reach out', [
+    ('Email campaigns that send themselves', 1, 1, 1),
+    ('Emails you can send each month, from your own inbox', '5,000', '10,000', '50,000'),
     ('Every reply in one inbox', 1, 1, 1)]),
-  ('CRM', [
-    ('Fills itself in from your email and calendar', 1, 1, 1),
-    ('Meeting notes and follow-up drafts', 1, 1, 1),
+  ('Run your deals', [
+    ('A CRM that fills itself in from your email and calendar', 1, 1, 1),
+    ('AI notes and follow-up drafts from every meeting', 1, 1, 1),
     ('Ask Otto anything about your deals', 1, 1, 1),
-    ('MCP access for Claude, ChatGPT and Cursor', 1, 1, 1),
-    ('Pipeline board and forecast', 0, 1, 1)]),
-  ('Teams', [
-    ('Deal reviews with MEDDICC filled in from calls', 0, 0, 1),
-    ('Manager mode to coach every rep', 0, 0, 1),
+    ('Use your CRM inside ChatGPT and Claude', 1, 1, 1),
+    ('Pipeline board and sales forecast', 0, 1, 1)]),
+  ('Manage your team', [
+    ('AI deal reviews from your calls', 0, 0, 1),
+    ('Coach every rep from one view', 0, 0, 1),
     ('SSO, SCIM and audit logs', 0, 0, 1)]),
 ]
 
 PRICING_FAQ = [
   ('Do I have to leave my current CRM?', 'No. Connect your inbox and calendar and run Omniscient next to it. When you are ready, we move your companies, people, deals and notes over from your old CRM for you.'),
   ('Is there a free plan?', 'Every plan starts with a 14-day free trial, with no card needed, so you can try everything before you pay.'),
-  ('How many people can I reach?', 'Growth includes 5,000 emails and 100 new leads a month. Pro raises that to 10,000 emails and 2,000 leads with verified work emails, and Enterprise to 50,000 emails and 10,000 leads.'),
+  ('How many people can I reach?', 'Each seat on Growth can find 100 new leads and send up to 5,000 emails a month. Pro raises that to 2,000 leads and 10,000 emails, and Enterprise to 10,000 leads and 50,000 emails.'),
   ('Where do the leads come from?', 'From 808M people in 249 countries. The agents find warm leads from buying signals, lookalikes of your best customers and the companies visiting your website, then add verified work emails.'),
   ('Which mailboxes send the emails?', 'Your own. Each rep connects their Gmail or Microsoft 365 mailbox and emails go out from it, so replies land where they already work.'),
   ('Can I pay monthly?', 'Yes. Monthly billing costs 20% more: Growth is $47, Pro is $71 and Enterprise is $155 a seat a month.'),
