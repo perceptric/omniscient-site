@@ -179,10 +179,10 @@ def demo_html(d, link):
 def cta_html(mark_svg, h, p, signup, demo):
     """The closing banner: one headline, one line, Start free and Book a demo."""
     h = ' '.join(h) if isinstance(h, (list, tuple)) else h
-    p = (p or '').replace(' Try Sales free for 14 days.', '').strip()
+    p = (p or '').replace(' Try Omniscient free for 14 days.', '').strip()
     return (f'<section class="ctab"><div class="wrap"><div class="ctab-in rv">'
             f'<span class="ctab-mark" aria-hidden="true">{mark_svg}</span>'
             f'<h2 class="ctab-h">{h}</h2>' + (f'<p class="ctab-p">{p}</p>' if p else '') +
             f'<div class="ctab-c"><a class="btn btn-white lg" href="{signup}">Start free {ic("ChevronRight", "i14")}</a>'
             f'<a class="btn ctab-ghost lg" href="{demo}">Book a demo</a></div>'
-            f'<p class="ctab-s">Try Sales free for 14 days. No card needed.</p></div></div></section>')
+            f'<p class="ctab-s">Try Omniscient free for 14 days. No card needed.</p></div></div></section>')

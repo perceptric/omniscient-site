@@ -485,7 +485,7 @@ def page(s, P):
       <input id="hero-email" name="email" type="email" autocomplete="email" placeholder="Work email" required>
       <button class="btn btn-black lg" type="submit">Get started {ic("ChevronRight","i14")}</button>
     </form>
-    <ul class="hchecks"><li>{ic("Check","i14")}Try Sales free for 14 days</li><li>{ic("Check","i14")}No card needed</li></ul>
+    <ul class="hchecks"><li>{ic("Check","i14")}Try Omniscient free for 14 days</li><li>{ic("Check","i14")}No card needed</li></ul>
   </div>
   <div class="widebox pshot rv">{hero}</div>
   {works}
@@ -609,37 +609,35 @@ def build_chrome(s):
 # ---------- the Pricing page, in the same style ----------
 CMP = [
   ('Prospecting', [
-    ('Find leads by asking Otto, from 808M people in 249 countries', 0, 1, 1, 1),
-    ('Leads with verified work emails a month', 0, '2,000', '10,000', 'Custom'),
-    ('Leads\' mobile numbers a month', 0, '50', '150', 'Custom'),
-    ('Visitor identification: companies visiting your website', 0, 1, 1, 1),
-    ('Chrome extension to save a profile in one click', 1, 1, 1, 1)]),
+    ('Find leads by asking Otto, from 808M people in 249 countries', 1, 1, 1),
+    ('Leads with verified work emails a month', '100', '2,000', '10,000'),
+    ('Leads\' mobile numbers a month', 0, '50', '150'),
+    ('Visitor identification: companies visiting your website', 0, 1, 1),
+    ('Chrome extension to save a profile in one click', 1, 1, 1)]),
   ('Outreach', [
-    ('Automation workflows that run on their own', 1, 1, 1, 1),
-    ('Emails a month from your own mailboxes', '500', '10,000', '50,000', 'Custom'),
-    ('Every reply in one inbox', 1, 1, 1, 1)]),
+    ('Personalized email campaigns that run on their own', 1, 1, 1),
+    ('Emails a month from your own mailboxes', '5,000', '10,000', '50,000'),
+    ('Every reply in one inbox', 1, 1, 1)]),
   ('CRM', [
-    ('Fills itself in from your email and calendar', 1, 1, 1, 1),
-    ('Records', '10,000', 'No limit', 'No limit', 'No limit'),
-    ('People in the workspace', '2', 'No limit', 'No limit', 'No limit'),
-    ('Ask Otto anything about your deals', 0, 1, 1, 1),
-    ('MCP access for Claude, ChatGPT and Cursor', 1, 1, 1, 1),
-    ('Meeting notes and follow-up drafts', 0, 1, 1, 1),
-    ('Pipeline board and forecast', 0, 1, 1, 1)]),
+    ('Fills itself in from your email and calendar', 1, 1, 1),
+    ('Meeting notes and follow-up drafts', 1, 1, 1),
+    ('Ask Otto anything about your deals', 1, 1, 1),
+    ('MCP access for Claude, ChatGPT and Cursor', 1, 1, 1),
+    ('Pipeline board and forecast', 0, 1, 1)]),
   ('Teams', [
-    ('Deal reviews with MEDDICC filled in from calls', 0, 0, 1, 1),
-    ('Manager mode to coach every rep', 0, 0, 1, 1),
-    ('SSO, SCIM and audit logs', 0, 0, 0, 1)]),
+    ('Deal reviews with MEDDICC filled in from calls', 0, 0, 1),
+    ('Manager mode to coach every rep', 0, 0, 1),
+    ('SSO, SCIM and audit logs', 0, 0, 1)]),
 ]
 
 PRICING_FAQ = [
   ('Do I have to leave my current CRM?', 'No. Connect your inbox and calendar and run Omniscient next to it. When you are ready, we move your companies, people, deals and notes over from your old CRM for you.'),
-  ('What do I get on Free?', 'Free is $0 for as long as you like, for up to 2 people and 10,000 records. It includes a CRM that fills itself in from your email and calendar, workflows that send 500 emails a month from your own inbox, and the Chrome extension. Finding leads, the agents and Ask Otto come with Sales.'),
-  ('How many people can I reach?', 'Sales includes 10,000 emails and 2,000 new leads a month with verified work emails. Pro raises that to 50,000 emails and 10,000 leads. If you need more, you can add volume on any paid plan.'),
+  ('Is there a free plan?', 'Every plan starts with a 14-day free trial, with no card needed, so you can try everything before you pay.'),
+  ('How many people can I reach?', 'Growth includes 5,000 emails and 100 new leads a month. Pro raises that to 10,000 emails and 2,000 leads with verified work emails, and Enterprise to 50,000 emails and 10,000 leads.'),
   ('Where do the leads come from?', 'From 808M people in 249 countries. The agents find warm leads from buying signals, lookalikes of your best customers and the companies visiting your website, then add verified work emails.'),
   ('Which mailboxes send the emails?', 'Your own. Each rep connects their Gmail or Microsoft 365 mailbox and emails go out from it, so replies land where they already work.'),
-  ('Can I pay monthly?', 'Yes. Monthly billing costs 20% more: Sales is $71 and Pro is $239 a seat a month. Try Sales free for 14 days first, no card needed.'),
-  ('What does Enterprise add?', 'Custom agents and volume, SSO, SCIM and audit logs, and onboarding with our team. Talk to us and we will price it for your team.'),
+  ('Can I pay monthly?', 'Yes. Monthly billing costs 20% more: Growth is $47, Pro is $71 and Enterprise is $155 a seat a month.'),
+  ('What does Enterprise add?', 'More volume, with 10,000 leads and 50,000 emails a month, plus deal reviews, manager mode, and SSO, SCIM and audit logs.'),
   ('Does a bot join my calls?', 'Only if you want one. Omniscient reads the transcripts Google Meet, Zoom and Teams already create. The call recording add-on, $25 a seat a month, sends a notetaker when you would rather Omniscient record the call.'),
 ]
 
@@ -647,21 +645,21 @@ def pricing_page(s):
     cell = lambda v: (f'<td><span class="tick">{ic("Check","i14")}</span></td>' if v == 1 else '<td><span class="no">–</span></td>' if v == 0 else f'<td><b>{v}</b></td>')
     rows = ''
     for g, items in CMP:
-        rows += f'<tr class="grp"><th colspan="5">{g}</th></tr>' + ''.join(f'<tr><th>{n}</th>{cell(a)}{cell(b)}{cell(c)}{cell(d)}</tr>' for n, a, b, c, d in items)
-    table = (f'<div class="cmpt rv"><table><thead><tr><th></th><th>Free<small>$0</small></th><th class="pop">Sales<small>$59</small></th><th>Pro<small>$199</small></th><th>Enterprise<small>Custom</small></th></tr></thead><tbody>{rows}</tbody></table></div>')
+        rows += f'<tr class="grp"><th colspan="4">{g}</th></tr>' + ''.join(f'<tr><th>{n}</th>{cell(a)}{cell(b)}{cell(c)}</tr>' for n, a, b, c in items)
+    table = (f'<div class="cmpt rv"><table><thead><tr><th></th><th>Growth<small>$39</small></th><th class="pop">Pro<small>$59</small></th><th>Enterprise<small>$129</small></th></tr></thead><tbody>{rows}</tbody></table></div>')
     body = f'''<main id="top">
 <section class="phero">
   <canvas id="hsky" aria-hidden="true"></canvas>
   <div class="wrap">
     <span class="hpill"><span class="hp-new">Pricing</span><span class="hp-ic">{ic("Dollar")}</span>Per seat, Otto included</span>
-    <h1>Your AI sales team, from $59 a seat.</h1>
-    <p class="plede">Find warm leads, email them from your own mailboxes and see every reply, on a CRM that fills itself in. Try Sales free for 14 days.</p>
+    <h1>Your AI sales team, from $39 a seat.</h1>
+    <p class="plede">Find warm leads, email them from your own mailboxes and see every reply, on a CRM that fills itself in. Try it free for 14 days.</p>
     <form class="hero-form" action="{SIGNUP}" novalidate>
       <label class="sr" for="hero-email">Work email</label>
       <input id="hero-email" name="email" type="email" autocomplete="email" placeholder="Work email" required>
       <button class="btn btn-black lg" type="submit">Start free trial {ic("ChevronRight","i14")}</button>
     </form>
-    <ul class="hchecks"><li>{ic("Check","i14")}Try Sales free for 14 days</li><li>{ic("Check","i14")}No card needed</li></ul>
+    <ul class="hchecks"><li>{ic("Check","i14")}Try Omniscient free for 14 days</li><li>{ic("Check","i14")}No card needed</li></ul>
   </div>
 </section>
 {AX.pricing_html('Pick the plan that fits your team', more=False)}
@@ -669,7 +667,7 @@ def pricing_page(s):
 {industries_part('pricing')}{AX.faq_html(PRICING_FAQ, n=len(PRICING_FAQ))}
 {AX.end_html('Start free.', 'Pick a plan when it clicks.', '/pricing', tick=[t for t in AX.TICK if 'import' not in t])}</main>
 '''
-    out = shell_html(s, 'Pricing: Omniscient', 'Omniscient pricing per seat. Free for 2 people, Sales $59 and Pro $199 a seat a month billed yearly, Enterprise on request. Try Sales free for 14 days.', '/pricing/', body)
+    out = shell_html(s, 'Pricing: Omniscient', 'Omniscient pricing per seat: Growth $39, Pro $59 and Enterprise $129 a seat a month, billed yearly. Try it free for 14 days.', '/pricing/', body)
     out = out.replace('<link rel="stylesheet" href="/assets/omni.css">', '<link rel="stylesheet" href="/assets/omni.css">\n<link rel="stylesheet" href="/assets/feature-demo.css">', 1)
     open(os.path.join(ROOT, 'pricing', 'index.html'), 'w').write(with_arrow(out))
 

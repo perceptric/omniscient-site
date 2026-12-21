@@ -352,7 +352,7 @@ html.js .axb-card:not(.in) .ax-mt>i::after{transform:scaleX(0)}
 .axp-cycle button:hover{color:var(--ax-ink)}
 .axp-cycle button:focus-visible{outline:2px solid var(--ax-ink);outline-offset:2px}
 .axp-cycle span{display:inline-flex;align-items:center;height:20px;padding:0 7px;border-radius:999px;background:#0a0a0a;color:#fff;font-size:11px}
-.axp-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:44px;align-items:stretch}
+.axp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px;align-items:stretch;max-width:1120px;margin-left:auto;margin-right:auto}
 .axp-card{display:flex;flex-direction:column;min-width:0;padding:26px;border-radius:22px;background:#fff;box-shadow:0 0 0 1px var(--ax-line);transition:transform .35s var(--ax-ease),box-shadow .35s var(--ax-ease)}
 .axp-card:hover{transform:translateY(-4px);box-shadow:0 0 0 1px #d8d8d6,0 28px 56px -32px rgba(0,0,0,.3)}
 .axp-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
@@ -387,8 +387,8 @@ html.js .axb-card:not(.in) .ax-mt>i::after{transform:scaleX(0)}
 .axp-total b{font-weight:500;font-size:18px;color:var(--ax-ink);font-variant-numeric:tabular-nums}
 .axp-off{margin:4px 0 0;min-height:18px;font-size:12.5px;color:#086444;text-align:right}
 .axp-cta{margin-top:20px;width:100%}
-.axp-inc{margin:22px 0 0;padding-top:18px;border-top:1px solid var(--ax-line-l);font-size:13px;color:var(--ax-dim)}
-.is-pop .axp-inc{color:#a8a8a5;border-top-color:rgba(255,255,255,.1)}
+.axp-inc{margin:22px 0 0;padding-top:18px;border-top:1px solid var(--ax-line-l);font-size:14px;font-weight:500;color:var(--ax-ink)}
+.is-pop .axp-inc{color:#fff;border-top-color:rgba(255,255,255,.1)}
 .axp-f{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:11px}
 .axp-f li span{min-width:0;overflow-wrap:break-word}
 .axp-f b{font-weight:500;color:var(--ax-ink)}
@@ -427,7 +427,7 @@ html.js .axb-card:not(.in) .ax-mt>i::after{transform:scaleX(0)}
 .axp-fine a{display:inline-flex;align-items:center;gap:6px;margin-left:6px;color:var(--ax-ink);font-weight:500}
 .axp-fine a .ax-ar{width:14px;height:14px;transition:transform .3s var(--ax-ease)}
 .axp-fine a:hover .ax-ar{transform:translateX(3px)}
-@media (max-width:1120px){.axp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.axp-adds{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:900px){.axp-grid{grid-template-columns:minmax(0,1fr)}.axp-adds{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:640px){.axp-grid{grid-template-columns:minmax(0,1fr)}.axp-d{min-height:0}.axp-addon{flex-wrap:wrap}.axp-addon em{flex:1 1 100%;max-width:none;text-align:left;padding-left:50px}}
 
 /* ================================================================ questions */

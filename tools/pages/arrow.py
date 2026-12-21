@@ -203,40 +203,27 @@ def bento_html(kicker, a, hl, rest, line, cards, ctas=None):
 PLANS = [
     # name, yearly, monthly (None: Free or Enterprise), line, price note, button, href, "Everything in" line,
     # features as (icon, words), popular. Each line is something a buyer would pay for, as the app has it (plans.ts).
-    ('Free', 0, None, 'For trying Omniscient with one teammate.', 'Up to 2 people', 'Start for free', SIGNUP, '',
+    ('Growth', 39, 47, 'For small teams starting outbound.', None, 'Try it for free', SIGNUP, 'All CRM features you\'d expect, plus:',
      [('Self-filling CRM', 'Every email, meeting and contact lands on the right record, with no typing.'),
-      ('Automation workflows', 'Workflows send email, add LinkedIn steps and update records on their own.'),
+      ('Personalized email campaigns', 'Workflows send email, add LinkedIn steps and update records on their own.'),
+      ('5,000 emails a month', 'Sent from your own Gmail or Microsoft 365 mailboxes, with every reply in one inbox.'),
+      ('100 leads a month', 'Find leads by asking Otto, from 808M people in 249 countries, with verified work emails.'),
+      ('Meeting notes', 'A brief before each call, then notes and a follow-up draft after it.'),
       ('Chrome extension', 'Save a profile from any page in one click.'),
-      ('500 emails a month', 'Sent from your own Gmail or Microsoft 365 mailbox.'),
-      ('10,000 records', 'People and companies together, for up to 2 people.'),
       ('MCP access', 'Connect Claude, ChatGPT or Cursor to your CRM in one click.')], False),
-    ('Sales', 59, 71, 'Your AI sales team. It finds warm leads and emails them for you.', None, 'Start free trial', SIGNUP, '',
-     [('Self-filling CRM', 'Every email, meeting and contact lands on the right record, with no typing.'),
-      ('Automation workflows', 'Workflows send email, add LinkedIn steps and update records on their own.'),
-      ('Chrome extension', 'Save a profile from any page in one click.'),
-      ('10,000 emails a month', 'Sent from your own Gmail or Microsoft 365 mailboxes, with every reply in one inbox.'),
-      ('2,000 leads a month', 'Find leads by asking Otto, from 808M people in 249 countries, with verified work emails.'),
+    ('Pro', 59, 71, 'Your AI sales team, with full lead finding.', None, 'Try it for free', SIGNUP, 'All features on the Growth plan, plus:',
+     [('2,000 leads a month', 'Find leads by asking Otto, from 808M people in 249 countries, with verified work emails.'),
       ('50 mobile numbers a month', 'Mobile numbers for the leads you choose.'),
-      ('Meeting notes', 'A brief before each call, then notes and a follow-up draft after it.'),
-      ('MCP access', 'Connect Claude, ChatGPT or Cursor to your CRM in one click.'),
-      ('Visitor identification', 'See which companies visit your website.')], True),
-    ('Pro', 199, 239, 'For teams scaling outbound and coaching reps.', None, 'Start free trial', SIGNUP, '',
-     [('Self-filling CRM', 'Every email, meeting and contact lands on the right record, with no typing.'),
-      ('Automation workflows', 'Workflows send email, add LinkedIn steps and update records on their own.'),
-      ('Chrome extension', 'Save a profile from any page in one click.'),
-      ('50,000 emails a month', 'Sent from your own Gmail or Microsoft 365 mailboxes, with every reply in one inbox.'),
-      ('10,000 leads a month', 'Find leads by asking Otto, from 808M people in 249 countries, with verified work emails.'),
-      ('150 mobile numbers a month', 'Mobile numbers for the leads you choose.'),
-      ('Meeting notes', 'A brief before each call, then notes and a follow-up draft after it.'),
-      ('MCP access', 'Connect Claude, ChatGPT or Cursor to your CRM in one click.'),
+      ('10,000 emails a month', 'Sent from your own Gmail or Microsoft 365 mailboxes, with every reply in one inbox.'),
       ('Visitor identification', 'See which companies visit your website.'),
+      ('Pipeline board and forecast', 'See every deal by stage and what this quarter will close.')], True),
+    ('Enterprise', 129, 155, 'For teams scaling outbound and coaching reps.', None, 'Try it for free', SIGNUP, 'All features on the Pro plan, plus:',
+     [('10,000 leads a month', 'Find leads by asking Otto, from 808M people in 249 countries, with verified work emails.'),
+      ('150 mobile numbers a month', 'Mobile numbers for the leads you choose.'),
+      ('50,000 emails a month', 'Sent from your own Gmail or Microsoft 365 mailboxes, with every reply in one inbox.'),
       ('Deal reviews', 'MEDDICC filled in from your calls, so you can see what each deal still needs.'),
-      ('Manager mode', "See every rep's pipeline and coach them.")], False),
-    ('Enterprise', None, None, 'For large teams with custom volume and security.', 'Billed yearly', 'Talk to sales', DEMO, '',
-     [('Everything in Pro', None),
-      ('Custom volume', 'Leads and emails sized for your team.'),
-      ('SSO and audit logs', 'SSO, SCIM and audit logs for your security team.'),
-      ('Onboarding', 'Setup and training with our team.')], False),
+      ('Manager mode', "See every rep's pipeline and coach them."),
+      ('SSO, SCIM and audit logs', 'For your security and IT team.')], False),
 ]
 
 ADDONS = [
@@ -256,12 +243,12 @@ def pricing_html(title='Plans that grow with your team', more=True):
         cards += (f'<article class="axp-card{" is-pop" if pop else ""}">'
                   f'<div class="axp-top"><h3>{name}</h3>{"<em>Most popular</em>" if pop else ""}</div><p class="axp-d">{line}</p>'
                   f'{price}'
-                  f'<a class="ax-btn ax-btn--{"light" if pop else "line"} axp-cta" href="{href}">{b}{AR}</a>'
+                  f'<a class="ax-btn ax-btn--{"light" if pop else "dark"} axp-cta" href="{href}">{b}{AR}</a>'
                   + (f'<p class="axp-inc">{inc}</p>' if inc else '') + f'<ul class="axp-f">{li}</ul></article>')
     adds = ''.join(f'<div class="axp-addon"><span class="ax-ico">{ic(i, "i14")}</span><div><b>{n}</b><span>{d}</span></div><em>{p}</em></div>' for i, n, d, p in ADDONS)
     link = '<a href="/pricing/#compare">Compare every feature, plan by plan' + AR + '</a>' if more else ''
     return (f'<section class="axp" id="pricing"><div class="wrap">'
-            f'<div class="axp-head"><h2 class="ax-h2">{title}</h2><p class="ax-lede">Your AI sales team, from $59 a seat. Try Sales free for 14 days, no card needed.</p>'
+            f'<div class="axp-head"><h2 class="ax-h2">{title}</h2><p class="ax-lede">Your AI sales team, from $39 a seat. Try it free for 14 days, no card needed.</p>'
             f'<div class="axp-cycle" role="group" aria-label="Billing period"><button type="button" data-cycle="m" aria-pressed="false">Monthly</button>'
             f'<button type="button" data-cycle="y" aria-pressed="true">Yearly <span>Save 20%</span></button></div></div>'
             f'<div class="axp-grid">{cards}</div>'
@@ -276,7 +263,7 @@ GENERAL_FAQ = [
     ('How long does setup take?', 'Most teams are running the same afternoon. Connecting Gmail, Outlook, your calendar, Slack or HubSpot is one click each. No API keys.'),
     ('Can I bring my data from HubSpot or Salesforce?', 'Yes. Import from your old CRM or a CSV file. Omniscient finds duplicates and merges them, and you can undo any merge.'),
     ('Does Omniscient send messages on LinkedIn?', 'Never. LinkedIn steps go to the rep\'s To do and the rep sends them by hand. The Chrome extension only saves the page you are on when you click.'),
-    ('How does billing work?', 'You pay per seat. Sales is $59 and Pro is $199 a seat a month, billed yearly, and monthly billing costs 20% more. Free stays free for 2 people and 10,000 records.'),
+    ('How does billing work?', 'You pay per seat. Growth is $39, Pro is $59 and Enterprise is $129 a seat a month, billed yearly, and monthly billing costs 20% more. Every plan starts with a 14-day free trial.'),
     ('Can I delete or export my data?', 'Yes. Everything you create can be deleted, and any list exports to CSV.'),
 ]
 
