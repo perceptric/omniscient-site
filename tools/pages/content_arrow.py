@@ -238,8 +238,8 @@ t_replies = T('Replies and reports', 'Every reply in one list,', 'every result i
               'Chat Replies sorted by label; Users The owner on every reply; TableIcon Sends, replies and meetings by workflow', ('See Calls &amp; Email Intelligence', '/product/calls-email-intelligence/'), sc('product/outreach', 3), 'Replies')
 TABS['product/outreach'] = [
     t_build,
-    T('Sending mailboxes', 'Mailboxes and domains,', 'set up for you.',
-      'Get sending mailboxes from inside Omniscient, billed per mailbox, or connect your own Gmail, Microsoft 365 or SMTP. Mailboxes pool together, so one workflow sends from several and keeps each under its limit.',
+    T('Sending mailboxes', 'Send from the mailboxes', 'you already have.',
+      'Connect your own Gmail, Microsoft 365 or SMTP mailboxes. Mailboxes pool together, so one workflow sends from several and keeps each under its limit.',
       'Mail 100 emails a day per mailbox by default; Clock Warm-up from 20, adding 10 a day; Users One pool for the whole team', L('Email sync', 'product/email-sync'), n_mailboxes(), 'Mailboxes'),
     T('Deliverability', 'Protect your domain', 'before the first send.',
       'Omniscient checks SPF, DKIM and DMARC, grades each address from A to F before the first email and warms new mailboxes up slowly. When bounces rise, sending pauses on its own.',
@@ -552,7 +552,7 @@ CARDS = {
     'replies': ('Every reply', 'in one list', 'Replies from every workflow, sorted by label, with the owner on each one.',
                 ui_list([(fc('amara'), 'Amara Okafor', 'Text, Fintech first touch', tg('Interested', 'g')), (fc('theo'), 'Theo Kim', 'Email, Event follow up', tg('Meeting booked', 'p')),
                          (fc('leo'), 'Leo Brandt', 'Email, Fintech first touch', tg('Out of office', 'o'))], 'Replies', 'All owners')),
-    'mailboxes': ('Mailboxes,', 'set up for you', 'Get sending mailboxes inside Omniscient or connect your own. New ones warm up slowly.',
+    'mailboxes': ('Your own mailboxes,', 'sending for you', 'Connect the Gmail or Microsoft 365 mailboxes you already use. New ones start slowly.',
                   ui_meters([(ico('Mail'), 'sam@trynorthwind.com', '84 of 100', '.84'), (ico('Mail'), 'rina@trynorthwind.com', '60 a day', '.6'), (ico('Mail'), 'rina@getnorthwind.com', '40 a day', '.4')], 'Sent today')),
     'deliver': ('Domain checks', 'before the first send', 'SPF, DKIM and DMARC are checked, and sending pauses on its own when bounces rise.',
                 ui_list([(ico('Check'), 'SPF', 'trynorthwind.com', tg('Pass', 'g')), (ico('Check'), 'DKIM', 'trynorthwind.com', tg('Pass', 'g')), (ico('Check'), 'DMARC', 'p=quarantine', tg('Pass', 'g'))])),

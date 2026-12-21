@@ -609,43 +609,34 @@ def build_chrome(s):
 # ---------- the Pricing page, in the same style ----------
 CMP = [
   ('Prospecting', [
-    ('Find leads by asking, from 808M people in 249 countries', 0, 1, 1, 1),
-    ('New contacts with verified work emails a month', 0, '2,000', '10,000', 'Custom'),
+    ('Find leads by asking Otto, from 808M people in 249 countries', 0, 1, 1, 1),
+    ('Leads with verified work emails a month', 0, '2,000', '10,000', 'Custom'),
     ('Leads\' mobile numbers a month', 0, '50', '150', 'Custom'),
-    ('Prospecting agents finding warm leads every day', 0, '2', '5', 'Custom'),
+    ('Agents bringing you new warm leads every day', 0, '2', '5', 'Custom'),
     ('Companies visiting your website', 0, 1, 1, 1),
     ('Chrome extension to save a profile in one click', 1, 1, 1, 1)]),
   ('Outreach', [
-    ('Workflows that run on their own', 1, 1, 1, 1),
-    ('Emails a month', '500', '10,000', '50,000', 'Custom'),
-    ('Sending mailboxes, set up for you', 0, '4', '10', 'Custom')]),
-  ('Agentic CRM', [
-    ('Omniscience: every conversation on the right deal', 1, 1, 1, 1),
-    ('Data model with your own record types', 1, 1, 1, 1),
+    ('Emails a month from your own mailboxes', '500', '10,000', '50,000', 'Custom'),
+    ('Every reply in one inbox', 1, 1, 1, 1)]),
+  ('CRM', [
+    ('Fills itself in from your email and calendar', 1, 1, 1, 1),
     ('Records', '10,000', 'No limit', 'No limit', 'No limit'),
     ('People in the workspace', '2', 'No limit', 'No limit', 'No limit'),
-    ('Clean data, with duplicates merged', 1, 1, 1, 1),
-    ('Ask Otto, with answers quoted from your emails and calls', 0, 1, 1, 1),
-    ('Skills and Knowledge to teach Otto your playbook', 0, 1, 1, 1),
-    ('Pipeline board, forecast and fields filled in by rules', 0, 1, 1, 1)]),
-  ('Calls and email intelligence', [
-    ('Email sync with Gmail or Outlook', 1, 1, 1, 1),
-    ('WhatsApp chats on the right person', 1, 1, 1, 1),
-    ('Meeting briefs, notes and follow-up drafts', 0, 1, 1, 1),
-    ('Deal reviews with MEDDICC filled in from calls', 0, 0, 1, 1)]),
-  ('Teams and security', [
-    ('Manager mode to see and coach every rep', 0, 0, 1, 1),
-    ('Admin controls and roles', 0, 0, 1, 1),
-    ('SSO, SCIM and audit logs', 0, 0, 0, 1),
-    ('Onboarding with our team', 0, 0, 0, 1)]),
+    ('Ask Otto anything about your deals', 0, 1, 1, 1),
+    ('Meeting notes and follow-up drafts', 0, 1, 1, 1),
+    ('Pipeline board and forecast', 0, 1, 1, 1)]),
+  ('Teams', [
+    ('Deal reviews with MEDDICC filled in from calls', 0, 0, 1, 1),
+    ('Manager mode to coach every rep', 0, 0, 1, 1),
+    ('SSO, SCIM and audit logs', 0, 0, 0, 1)]),
 ]
 
 PRICING_FAQ = [
   ('Do I have to leave my current CRM?', 'No. Connect your inbox and calendar and run Omniscient next to it. When you are ready, we move your companies, people, deals and notes over from your old CRM for you.'),
-  ('What do I get on Free?', 'Free is $0 for as long as you like, for up to 2 people and 10,000 records. It includes a CRM that fills itself from email, calendar and WhatsApp, duplicates merged for you, workflows that send 500 emails a month from your own inbox, and the Chrome extension. Finding leads, the prospecting agents and Ask Otto come with Sales.'),
+  ('What do I get on Free?', 'Free is $0 for as long as you like, for up to 2 people and 10,000 records. It includes a CRM that fills itself in from your email and calendar, workflows that send 500 emails a month from your own inbox, and the Chrome extension. Finding leads, the agents and Ask Otto come with Sales.'),
   ('How many people can the agents reach?', 'Sales includes 2 AI agents prospecting 24/7, 10,000 emails a month and 2,000 new contacts a month with verified emails. Pro raises that to 5 agents, 50,000 emails and 10,000 new contacts. Need more? Add volume on any paid plan.'),
   ('Where do the leads come from?', 'From 808M people in 249 countries. The agents find warm leads from buying signals, lookalikes of your best customers and the companies visiting your website, then add verified work emails.'),
-  ('Which mailboxes send the emails?', 'Sales includes 4 sending mailboxes and Pro includes 10, set up for you. More mailboxes are $5 each a month.'),
+  ('Which mailboxes send the emails?', 'Your own. Each rep connects their Gmail or Microsoft 365 mailbox and emails go out from it, so replies land where they already work.'),
   ('Can I pay monthly?', 'Yes. Monthly billing costs 20% more: Sales is $48 and Pro is $119 a seat a month. Try Sales free for 14 days first, no card needed.'),
   ('What does Enterprise add?', 'Custom agents and volume, SSO, SCIM and audit logs, and onboarding with our team. Talk to us and we will price it for your team.'),
   ('Does a bot join my calls?', 'Only if you want one. Omniscient reads the transcripts Google Meet, Zoom and Teams already create. The call recording add-on, $25 a seat a month, sends a notetaker when you would rather Omniscient record the call.'),

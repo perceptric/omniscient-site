@@ -191,7 +191,7 @@ Here is how [Omniscient's plans](/pricing/) work, billed yearly:
 - **Pro:** $99 per seat a month, with 5 AI agents, 50,000 emails, 10,000 new contacts, coaching and forecasting.
 - **Enterprise:** priced on request, with custom volume, SSO and onboarding.
 
-Paid seats include the CRM's AI, so there are no credits to track. Monthly billing costs 20% more. Call recording with a bot is a $25 per seat add-on, and more mailboxes are $5 each a month.
+Paid seats include the CRM's AI, so there are no credits to track. Monthly billing costs 20% more. Call recording with a bot is a $25 per seat add-on.
 
 ![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
 
