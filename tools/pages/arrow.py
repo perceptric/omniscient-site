@@ -207,7 +207,7 @@ PLANS = [
     ('Sales', 40, 48, 'Your AI sales team. It finds warm leads and emails them for you.', None, 'Start free trial', SIGNUP, 'Everything in Free, and:',
      ['<b>2 AI agents prospecting 24/7</b>', '<b>10,000 emails a month</b>', '<b>2,000 new contacts a month</b>, from 808M people in 249 countries',
       'Verified work emails', 'Warm leads from buying signals and lookalikes', 'Website visitors identified',
-      'Otto writes every email and drafts every reply', '4 sending mailboxes included, warmed for you'], True),
+      'Otto writes every email and drafts every reply', '4 sending mailboxes included, set up for you'], True),
     ('Pro', 99, 119, 'For teams scaling outbound and coaching reps.', None, 'Start free trial', SIGNUP, 'Everything in Sales, and:',
      ['<b>5 AI agents prospecting 24/7</b>', '<b>50,000 emails a month</b>', '<b>10,000 new contacts a month</b>',
       '10 sending mailboxes', 'Deal reviews and call coaching', 'Forecast from every call and email', 'MEDDICC filled in from calls',
@@ -218,7 +218,7 @@ PLANS = [
 
 ADDONS = [
     ('Video', 'Call recording', 'A notetaker joins Meet, Zoom and Teams', '+$25 a seat a month'),
-    ('Mail', 'More mailboxes', 'Beyond the ones in your plan, warmed for you', '$5 each a month'),
+    ('Mail', 'More mailboxes', 'Beyond the ones in your plan, set up for you', '$5 each a month'),
     ('UserSearch', 'More emails and contacts', 'Go past your plan\'s monthly limits', 'Priced by volume'),
 ]
 

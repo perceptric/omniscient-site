@@ -618,7 +618,7 @@ CMP = [
     ('Website visitors identified', 0, 1, 1, 1)]),
   ('Outreach', [
     ('Otto writes every email and drafts every reply', 0, 1, 1, 1),
-    ('Sending mailboxes, warmed for you', 0, '4', '10', 'Custom'),
+    ('Sending mailboxes, set up for you', 0, '4', '10', 'Custom'),
     ('Unified inbox', 1, 1, 1, 1)]),
   ('CRM', [
     ('Fills itself from email and calendar', 1, 1, 1, 1),
@@ -641,7 +641,7 @@ PRICING_FAQ = [
   ('What do I get on Free?', 'Free is $0 for as long as you like, for up to 2 people and 10,000 records. It includes a CRM that fills itself from email and calendar, the unified inbox, the Chrome extension and the phone app. The AI agents and outreach come with Sales.'),
   ('How many people can the agents reach?', 'Sales includes 2 AI agents prospecting 24/7, 10,000 emails a month and 2,000 new contacts a month with verified emails. Pro raises that to 5 agents, 50,000 emails and 10,000 new contacts. Need more? Add volume on any paid plan.'),
   ('Where do the leads come from?', 'From 808M people in 249 countries. The agents find warm leads from buying signals, lookalikes of your best customers and the companies visiting your website, then add verified work emails.'),
-  ('Which mailboxes send the emails?', 'Sales includes 4 sending mailboxes and Pro includes 10, set up and warmed for you. More mailboxes are $5 each a month.'),
+  ('Which mailboxes send the emails?', 'Sales includes 4 sending mailboxes and Pro includes 10, set up for you. More mailboxes are $5 each a month.'),
   ('Can I pay monthly?', 'Yes. Monthly billing costs 20% more: Sales is $48 and Pro is $119 a seat a month. Try Sales free for 14 days first, no card needed.'),
   ('What does Enterprise add?', 'Custom agents and volume, SSO, SCIM and audit logs, and onboarding with our team. Talk to us and we will price it for your team.'),
   ('Does a bot join my calls?', 'Only if you want one. Omniscient reads the transcripts Google Meet, Zoom and Teams already create. The call recording add-on, $25 a seat a month, sends a notetaker when you would rather Omniscient record the call.'),
