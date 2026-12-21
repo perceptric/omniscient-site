@@ -96,7 +96,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - [Call notes and deal updates with the customer's words](/product/meetings/)
 - [Answers with the quote behind each fact](/product/ask-otto/)
 - [Skills keep every rep's work consistent](/product/skills/)
-- [AI included in every paid seat](/pricing/)
+- [AI included in every seat](/pricing/)
 
 **Cons**
 
@@ -105,10 +105,10 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing**
 
-- Free: $0 for up to 2 people and 10,000 records
-- Sales: [$59/seat/month billed annually](/pricing/)
-- Pro: $199/seat/month billed annually
-- Enterprise: custom pricing
+- Growth: [$39/seat/month billed annually](/pricing/)
+- Pro: $59/seat/month billed annually
+- Enterprise: $129/seat/month billed annually
+- 14-day free trial on every plan, no card needed
 
 ### 2. HubSpot
 
@@ -457,7 +457,7 @@ folk is a dedicated AI CRM designed for founders, agencies and partnership teams
 
 ```tools
 Tool | Domain | Best feature | Starting price
-Omniscient | tryomniscient.com | One agentic CRM for the whole sales motion | [$59/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | Breeze Assistant on the free CRM | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Salesforce | salesforce.com | Agentforce agents | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 Microsoft Dynamics 365 Sales | dynamics.microsoft.com | Copilot in Outlook and Teams | [$65/user/month billed annually](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
@@ -491,7 +491,7 @@ The second and third questions matter most. A wrong amount filled in with confid
 
 The seat price is one part of the bill, because the AI often comes with an allowance of its own. It helps to know the models before you compare. The 14 CRMs here charge for it in five ways:
 
-1. **AI in the seat:** Omniscient includes the CRM's AI in each paid seat, so a busy month adds no usage bill.
+1. **AI in the seat:** Omniscient includes the CRM's AI in each seat, so a busy month adds no usage bill.
 2. **Credits on top of the seat:** HubSpot, Attio, Close, folk and monday CRM give each paid plan a monthly AI allowance, and heavy use can mean buying more.
 3. **Per agent or capture seat:** Day AI prices each paid seat as an agent, and Lightfield charges for capture seats, with free viewer seats on Pro.
 4. **Credits with any number of seats:** Clarify has a free plan, then charges $40 a month for the workspace on yearly billing, so the credit pool is most of the bill.
@@ -535,7 +535,7 @@ A: An AI CRM saves reps the hours they spend on notes, logging and research, so 
 Q: What features should modern AI CRMs include?
 A: Modern AI CRMs should include email and calendar sync, call notes from Zoom, Google Meet and Teams, AI email drafts, agents for routine work and answers with sources. They should also leave fields a person typed alone. Omniscient adds one shared memory and skills, so every rep gets the same kind of answer.
 Q: Which tool is recommended for teams that need more than AI summaries?
-A: For teams that need more than AI summaries, we'd recommend Omniscient. It is one agentic CRM for the whole sales motion, with Otto finding leads, capturing every conversation and keeping deals current, and AI included in every paid seat. Teams that sell by phone may prefer Close, and teams running marketing on the same platform may prefer HubSpot.
+A: For teams that need more than AI summaries, we'd recommend Omniscient. It is one agentic CRM for the whole sales motion, with Otto finding leads, capturing every conversation and keeping deals current, and AI included in every seat. Teams that sell by phone may prefer Close, and teams running marketing on the same platform may prefer HubSpot.
 ```
 
 ```cta

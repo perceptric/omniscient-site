@@ -26,7 +26,7 @@ If you'd like a CRM that runs the whole sales motion for you on day one, from le
 ```tools
 Name | Domain | What it is | Starting price | Best for
 folk | folk.app | A CRM for relationship-driven sales, with LinkedIn and WhatsApp capture and AI assistants | [$24 per user a month](https://www.folk.app/pricing) | Teams whose deals start from their network
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 ## What folk is best at
@@ -128,7 +128,7 @@ folk doesn't have a free plan. Every plan starts with a 14-day free trial with n
 
 A team of 5 pays $120 a month on Standard, $240 on Premium and from $400 on Enterprise.
 
-![What a team of 5 users pays a month: folk Standard $120, Premium $240 and Enterprise from $400; Omniscient Sales $295 and Pro $995, billed yearly](team-cost.svg "A team of 5 users")
+![What a team of 5 users pays a month: folk Standard $120, Premium $240 and Enterprise from $400; Omniscient Growth $195, Pro $295 and Enterprise $645, billed yearly](team-cost.svg "A team of 5 users")
 
 Most growing teams price folk at Premium, because deals, sequences, dashboards, Zapier and the API start there. Premium also includes folk's migration service, which helps you move in from your old CRM.
 
@@ -172,9 +172,9 @@ Here's what Otto does for you:
 
 ![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
 
-Paid seats include the CRM's AI. [Omniscient's plans](/pricing/) start at $59 per seat a month on Sales and $199 on Pro, billed yearly, and Enterprise is priced on request. You can try Sales free for 14 days with no credit card.
+Every seat includes the CRM's AI. [Omniscient's plans](/pricing/) cost $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly. You can try any plan free for 14 days with no credit card.
 
-Omniscient has no bulk marketing email, so teams that need one will want a tool built for campaigns. Omniscient's coaching and forecasting start on Pro, and it's a newer product with a shorter track record.
+Omniscient has no bulk marketing email, so teams that need one will want a tool built for campaigns. Omniscient's forecast starts on Pro, deal reviews come with Enterprise, and it's a newer product with a shorter track record.
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=folk-crm-review&start=crm)**
 
@@ -196,7 +196,7 @@ A: Yes, folk CRM works with both. Its folkX Chrome extension saves contacts from
 Q: Does folk CRM have AI?
 A: Yes, folk CRM includes Research, Follow-up and Recap assistants on every plan, plus a Workflow Assistant and AI fields. Standard includes 2,000 AI fields and 1,500 Workflow Assistant runs a month, and Premium raises those to 5,000 and 10,000.
 Q: Which CRM is recommended for teams that need more than folk's network tools?
-A: For teams that need more than folk's network tools, we'd recommend Omniscient. It's one agentic CRM for the whole sales motion, with Otto finding leads, capturing every call and keeping deals current, and AI in every paid seat from $59 a month billed yearly. Teams that mainly want sales and marketing together may prefer HubSpot.
+A: For teams that need more than folk's network tools, we'd recommend Omniscient. It's one agentic CRM for the whole sales motion, with Otto finding leads, capturing every call and keeping deals current, and AI in every seat from $39 a month billed yearly. Teams that mainly want sales and marketing together may prefer HubSpot.
 ```
 
 ```cta

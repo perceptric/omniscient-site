@@ -26,7 +26,7 @@ If you want an agentic CRM that runs the whole sales motion with AI in every sea
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Lightfield | lightfield.com | An AI-native CRM that updates itself from every customer interaction, with agents for outbound and deal risk | [$89 per user a month, billed monthly](https://lightfield.com/pricing) | Funded sales teams that want one system
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 ## What Lightfield is best at
@@ -108,7 +108,7 @@ Lightfield prices Pro and above by the workspace, with two kinds of seats. Here'
 
 Starter fits up to 3 seats, so most teams of 5 or more price Lightfield at Pro or Growth. Here's what a team pays a month at each size:
 
-![What a team pays a month, by team size: 1 person pays $89 on Lightfield Starter or $199 on Omniscient Pro; 3 people pay $267 on Lightfield Starter or $597 on Omniscient Pro; 5 people pay $999 on Lightfield Pro or $995 on Omniscient Pro; 10 people pay $2,999 on Lightfield Growth or $1,990 on Omniscient Pro](team-cost.svg "A team's monthly bill, by team size")
+![What a team pays a month, by team size: 1 person pays $89 on Lightfield Starter or $129 on Omniscient Enterprise; 3 people pay $267 on Lightfield Starter or $387 on Omniscient Enterprise; 5 people pay $999 on Lightfield Pro or $645 on Omniscient Enterprise; 10 people pay $2,999 on Lightfield Growth or $1,290 on Omniscient Enterprise](team-cost.svg "A team's monthly bill, by team size")
 
 1. **1 person:** $89 a month on Starter.
 2. **3 people:** $267 a month on Starter.
@@ -157,9 +157,9 @@ Here's what Otto does for you:
 
 ![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
 
-Paid seats include the CRM's AI. [Omniscient's plans](/pricing/) start at $59 per seat a month on Sales and $199 on Pro, billed yearly, and Enterprise is priced on request. You can try Sales free for 14 days with no credit card. If you're moving over, Omniscient also imports your data from HubSpot, Salesforce, Attio and Pipedrive.
+Every seat includes the CRM's AI. [Omniscient's plans](/pricing/) cost $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly. You can try any plan free for 14 days with no credit card. If you're moving over, Omniscient also imports your data from HubSpot, Salesforce, Attio and Pipedrive.
 
-Omniscient has no phone dialer or bulk marketing email, so teams that need those may pair it with another tool. Its coaching and forecasting start on Pro, and it's a newer product with a shorter track record.
+Omniscient has no phone dialer or bulk marketing email, so teams that need those may pair it with another tool. Its forecast starts on Pro, deal reviews come with Enterprise, and it's a newer product with a shorter track record.
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=lightfield-crm-review&start=crm)**
 
@@ -181,7 +181,7 @@ A: A capture seat in Lightfield syncs a person's email and meetings from Google 
 Q: Does Lightfield CRM have AI agents?
 A: Yes, Lightfield CRM has agents that run outbound, flag deals at risk and point you to where to focus next. Ask Lightfield answers questions about your records, and skills run set jobs such as account research, call prep and deal reviews. Workflows on Pro can also include agent steps.
 Q: Which CRM is recommended for teams that want more than Lightfield's pricing offers?
-A: For teams that want more than Lightfield's pricing offers, we'd recommend Omniscient. It's one agentic CRM for the whole sales motion, with Otto finding leads, capturing every call and keeping deals current, and AI in every paid seat from $59 a month billed yearly. Teams that want to design their own CRM may prefer Attio.
+A: For teams that want more than Lightfield's pricing offers, we'd recommend Omniscient. It's one agentic CRM for the whole sales motion, with Otto finding leads, capturing every call and keeping deals current, and AI in every seat from $39 a month billed yearly. Teams that want to design their own CRM may prefer Attio.
 ```
 
 ```cta

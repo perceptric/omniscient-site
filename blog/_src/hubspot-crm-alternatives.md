@@ -45,7 +45,7 @@ A HubSpot CRM alternative solves this.
 - **A steady AI budget:** Some plans include AI in the seat price, so a busy month needs no extra credits.
 - **One shared memory:** Every email, meeting and call lands on the right company, person and deal, so your team and AI agents read from one place.
 
-![Price per seat a month on yearly billing, on each alternative's first paid plan for a team: Freshsales Growth $9, monday CRM Basic $12 with a 3 seat minimum, EngageBay Basic $14.99, Copper Basic $23, Salesflare Growth $29, Close Essentials $35 and Omniscient Sales $59, next to HubSpot Sales Hub Professional at $90 to $100 plus a $1,500 onboarding fee. Not shown: Pipedrive and Zoho CRM, Attio, folk, Nutshell and Less Annoying CRM.](seat-prices.svg)
+![Price per seat a month on yearly billing, on each alternative's first paid plan for a team: Freshsales Growth $9, monday CRM Basic $12 with a 3 seat minimum, EngageBay Basic $14.99, Copper Basic $23, Salesflare Growth $29, Close Essentials $35 and Omniscient Growth $39, next to HubSpot Sales Hub Professional at $90 to $100 plus a $1,500 onboarding fee. Not shown: Pipedrive and Zoho CRM, Attio, folk, Nutshell and Less Annoying CRM.](seat-prices.svg)
 
 ## 13 Best HubSpot CRM Alternatives in 2027!
 
@@ -85,7 +85,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - [Captures every email, meeting and call](/product/email-sync/)
 - [Answers with the quote behind each fact](/product/ask-otto/)
 - [Skills keep every rep's work consistent](/product/skills/)
-- [AI included in every paid seat](/pricing/)
+- [AI included in every seat](/pricing/)
 
 **Cons**
 
@@ -94,10 +94,10 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing**
 
-- Free: $0 for up to 2 people and 10,000 records
-- Sales: [$59/seat/month billed annually](/pricing/)
-- Pro: $199/seat/month billed annually
-- Enterprise: custom pricing
+- Growth: [$39/seat/month billed annually](/pricing/)
+- Pro: $59/seat/month billed annually
+- Enterprise: $129/seat/month billed annually
+- 14-day free trial on every plan, no card needed
 
 ### 2. Pipedrive
 
@@ -450,7 +450,7 @@ Less Annoying CRM is a simple HubSpot CRM alternative built for small businesses
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$59/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
 Pipedrive | pipedrive.com | 4.5/5 | Clear visual pipeline board | [See pricing](https://www.pipedrive.com/en/pricing)
 Zoho CRM | zoho.com | 4.3/5 | Free edition for 3 users | [See pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
 monday CRM | monday.com | 4.7/5 | Sales on monday.com boards | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)

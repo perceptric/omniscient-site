@@ -77,9 +77,9 @@ In each step, the rep makes the decisions and the CRM does the typing.
 
 AI costs money to run, so vendors price it in different ways. Here are the four you'll see most, so you can compare quotes:
 
-![Four ways AI CRMs charge for AI: Omniscient puts AI in the seat, from $59 per seat a month billed yearly; Attio, Clarify and Salesforce draw AI features from a pool of credits; Day AI charges per agent, with a free plan and agents from $24 a month; and Zoho CRM and Salesforce put their richest AI on upper plans](pricing-models.svg "Four ways to pay for AI")
+![Four ways AI CRMs charge for AI: Omniscient puts AI in the seat, from $39 per seat a month billed yearly; Attio, Clarify and Salesforce draw AI features from a pool of credits; Day AI charges per agent, with a free plan and agents from $24 a month; and Zoho CRM and Salesforce put their richest AI on upper plans](pricing-models.svg "Four ways to pay for AI")
 
-- **AI in the seat:** Each paid seat includes the AI, so you have one number to budget.
+- **AI in the seat:** Each seat includes the AI, so you have one number to budget.
 - **Credits:** AI features draw from a monthly pool, so the bill tracks how much you use.
 - **Per agent:** You pay for each agent you deploy, and teammates who only look things up may cost nothing.
 - **Higher editions:** The richest AI sits on upper plans, so you price the plan that has it.
@@ -121,7 +121,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - [Meeting briefs before calls and recaps after](/product/meetings/)
 - [Answers with the quote behind each fact](/product/ask-otto/)
 - [Skills keep every rep's work consistent](/product/skills/)
-- [AI included in every paid seat](/pricing/)
+- [AI included in every seat](/pricing/)
 
 ![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
 
@@ -132,10 +132,10 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing**
 
-- Free: $0 for up to 2 people and 10,000 records
-- Sales: [$59/seat/month billed annually](/pricing/)
-- Pro: $199/seat/month billed annually
-- Enterprise: custom pricing
+- Growth: [$39/seat/month billed annually](/pricing/)
+- Pro: $59/seat/month billed annually
+- Enterprise: $129/seat/month billed annually
+- 14-day free trial on every plan, no card needed
 
 ### 2. Salesforce
 
@@ -309,7 +309,7 @@ Clarify is an AI CRM designed to get a whole small team into the CRM without pay
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$59/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
 Salesforce | salesforce.com | 4.4/5 | Agentforce agents at scale | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 Zoho CRM | zoho.com | 4.3/5 | Zia Agents and Agent Studio | [See pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
 Attio | attio.com | Not rated | Custom agents on your own data model | [$40/month billed annually](https://attio.com/pricing)
@@ -342,7 +342,7 @@ A: An AI CRM saves reps from typing after every call, so the pipeline stays curr
 Q: What features should a modern AI CRM include?
 A: A modern AI CRM should include email and calendar sync, meeting notes and recaps, plain-word questions with sources, and suggested updates that wait for your approval. The strongest tools also run whole jobs through agents and keep every conversation in one shared memory.
 Q: Which AI CRM is recommended for teams that need more than AI features?
-A: Omniscient is recommended for teams that want one agentic CRM for the whole sales motion, with Otto finding leads, capturing calls and keeping deals current, and AI included in every paid seat. Large enterprises with an admin team may prefer Salesforce.
+A: Omniscient is recommended for teams that want one agentic CRM for the whole sales motion, with Otto finding leads, capturing calls and keeping deals current, and AI included in every seat. Large enterprises with an admin team may prefer Salesforce.
 ```
 
 ```cta

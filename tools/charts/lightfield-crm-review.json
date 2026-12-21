@@ -92,7 +92,7 @@
  {
   "file": "team-cost.svg",
   "svgTitle": "What a team pays a month, by team size",
-  "desc": "What a team pays a month, by team size: 1 person pays $89 on Lightfield Starter or $199 on Omniscient Pro; 3 people pay $267 on Lightfield Starter or $597 on Omniscient Pro; 5 people pay $999 on Lightfield Pro or $995 on Omniscient Pro; 10 people pay $2,999 on Lightfield Growth or $1,990 on Omniscient Pro. Lightfield Starter is billed monthly and its Pro and Growth annually; Omniscient Pro is billed yearly. From lightfield.com/pricing and tryomniscient.com, December 2026.",
+  "desc": "What a team pays a month, by team size: 1 person pays $89 on Lightfield Starter or $129 on Omniscient Enterprise; 3 people pay $267 on Lightfield Starter or $387 on Omniscient Enterprise; 5 people pay $999 on Lightfield Pro or $645 on Omniscient Enterprise; 10 people pay $2,999 on Lightfield Growth or $1,290 on Omniscient Enterprise. Lightfield Starter is billed monthly and its Pro and Growth annually; Omniscient Enterprise is billed yearly. From lightfield.com/pricing and tryomniscient.com, December 2026.",
   "type": "bars",
   "label": "By team size",
   "title": "Monthly bill for the team",
@@ -105,10 +105,10 @@
     "group": 1
    },
    {
-    "label": "1 person, Omniscient Pro",
+    "label": "1 person, Omniscient Enterprise",
     "logo": "tryomniscient.com",
-    "value": 199,
-    "display": "$199",
+    "value": 129,
+    "display": "$129",
     "group": 1
    },
    {
@@ -119,10 +119,10 @@
     "group": 2
    },
    {
-    "label": "3 people, Omniscient Pro",
+    "label": "3 people, Omniscient Enterprise",
     "logo": "tryomniscient.com",
-    "value": 597,
-    "display": "$597",
+    "value": 387,
+    "display": "$387",
     "group": 2
    },
    {
@@ -133,10 +133,10 @@
     "group": 3
    },
    {
-    "label": "5 people, Omniscient Pro",
+    "label": "5 people, Omniscient Enterprise",
     "logo": "tryomniscient.com",
-    "value": 995,
-    "display": "$995",
+    "value": 645,
+    "display": "$645",
     "group": 3
    },
    {
@@ -147,13 +147,13 @@
     "group": 4
    },
    {
-    "label": "10 people, Omniscient Pro",
+    "label": "10 people, Omniscient Enterprise",
     "logo": "tryomniscient.com",
-    "value": 1990,
-    "display": "$1,990",
+    "value": 1290,
+    "display": "$1,290",
     "group": 4
    }
   ],
-  "foot": "Starter fits up to 3 seats, so a team of 5 moves to Pro. Lightfield Starter is billed monthly, Pro and Growth annually; Omniscient Pro is billed yearly."
+  "foot": "Starter fits up to 3 seats, so a team of 5 moves to Pro. Lightfield Starter is billed monthly, Pro and Growth annually; Omniscient Enterprise is billed yearly."
  }
 ]

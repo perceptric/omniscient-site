@@ -39,7 +39,7 @@ Attio works well for teams that like to build their own CRM. As the team grows, 
 - **Ready-made setup:** Pipelines, fields and reports work on day one, with less design work.
 - **One shared memory:** The strongest tools put every email, call and note on the right deal, so anyone can ask what happened and see the quote behind the answer.
 
-![Price per seat a month for each plan, from each vendor in December 2026: Omniscient Sales $59 and Pro $199, with Enterprise priced on request; Twenty Pro $9 and Organization $39; monday CRM Basic $12, Standard $17 and Pro $28, from 3 seats; Copper Basic $23, Professional $59 and Business $99; folk Standard $24, Premium $48 and Enterprise from $80; Salesflare Growth $29, Pro $49 and Enterprise $99; Attio Plus $35 and Pro $79 for each user after the first, whose seat comes with a $40 or $100 workspace fee. All on yearly billing. HubSpot, Close, Pipedrive, Clarify, Affinity, Day AI and Lightfield are priced differently and not shown](pricing.svg "Seat prices on yearly billing, for the tools that price per seat")
+![Price per seat a month for each plan, from each vendor in December 2026: Omniscient Growth $39, Pro $59 and Enterprise $129; Twenty Pro $9 and Organization $39; monday CRM Basic $12, Standard $17 and Pro $28, from 3 seats; Copper Basic $23, Professional $59 and Business $99; folk Standard $24, Premium $48 and Enterprise from $80; Salesflare Growth $29, Pro $49 and Enterprise $99; Attio Plus $35 and Pro $79 for each user after the first, whose seat comes with a $40 or $100 workspace fee. All on yearly billing. HubSpot, Close, Pipedrive, Clarify, Affinity, Day AI and Lightfield are priced differently and not shown](pricing.svg "Seat prices on yearly billing, for the tools that price per seat")
 
 ## 13 Best Attio Alternatives in 2027!
 
@@ -81,7 +81,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - [Custom objects, fields and a pipeline board](/product/data-model/)
 - [Answers with the quote behind each fact](/product/ask-otto/)
 - [Skills keep every rep's work consistent](/product/skills/)
-- [AI included in every paid seat](/pricing/)
+- [AI included in every seat](/pricing/)
 
 **Cons**
 
@@ -90,10 +90,10 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing**
 
-- Free: $0 for up to 2 people and 10,000 records
-- Sales: [$59/seat/month billed annually](/pricing/)
-- Pro: $199/seat/month billed annually
-- Enterprise: custom pricing
+- Growth: [$39/seat/month billed annually](/pricing/)
+- Pro: $59/seat/month billed annually
+- Enterprise: $129/seat/month billed annually
+- 14-day free trial on every plan, no card needed
 
 ### 2. HubSpot
 
@@ -446,7 +446,7 @@ Affinity is a specialist AI CRM designed for private capital firms, such as vent
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$59/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Free CRM with marketing tools | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Pipedrive | pipedrive.com | 4.5/5 | Visual pipeline with Nova | [See pricing](https://www.pipedrive.com/en/pricing)
 folk | folk.app | 4.5/5 | LinkedIn capture with folkX | [$24/user/month billed annually](https://www.folk.app/pricing)

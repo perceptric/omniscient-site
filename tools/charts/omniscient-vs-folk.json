@@ -2,7 +2,7 @@
  {
   "file": "pricing.svg",
   "svgTitle": "folk and Omniscient prices a month, billed yearly",
-  "desc": "Prices a month, billed yearly. folk, per user: Standard $24; Premium $48; Enterprise from $80, on yearly billing only; every workspace starts with a 14-day free trial. Omniscient, per seat: Free $0 for up to 2 people and 10,000 records; Sales $59; Pro $199; Enterprise priced on request; monthly billing costs 20% more. From folk.app/pricing and tryomniscient.com, December 2026.",
+  "desc": "Prices a month, billed yearly. folk, per user: Standard $24; Premium $48; Enterprise from $80, on yearly billing only; every workspace starts with a 14-day free trial. Omniscient, per seat: Growth $39; Pro $59; Enterprise $129; monthly billing costs 20% more. From folk.app/pricing and tryomniscient.com, December 2026.",
   "type": "plans",
   "label": "Pricing",
   "title": "A month, billed yearly",
@@ -34,30 +34,25 @@
     "note": "Yearly billing only"
    },
    {
-    "name": "Free",
+    "name": "Growth",
     "logo": "tryomniscient.com",
-    "price": "$0",
-    "note": "For up to 2 people and 10,000 records"
-   },
-   {
-    "name": "Sales",
-    "logo": "tryomniscient.com",
-    "price": "$59",
+    "price": "$39",
     "unit": "/ seat",
-    "note": "2 AI agents, 10,000 emails a month; monthly billing costs 20% more"
+    "note": "Self-filling CRM, email campaigns, 5,000 emails and 100 leads a month"
    },
    {
     "name": "Pro",
     "logo": "tryomniscient.com",
-    "price": "$199",
+    "price": "$59",
     "unit": "/ seat",
-    "note": "5 AI agents, coaching and forecasting"
+    "note": "2,000 leads, 50 mobile numbers and 10,000 emails a month, plus visitor identification"
    },
    {
     "name": "Enterprise",
     "logo": "tryomniscient.com",
-    "price": "Custom",
-    "note": "Custom volume, SSO and onboarding"
+    "price": "$129",
+    "unit": "/ seat",
+    "note": "10,000 leads, 50,000 emails, deal reviews, SSO and audit logs"
    }
   ],
   "foot": "Both start with a 14-day free trial and no credit card."
@@ -65,7 +60,7 @@
  {
   "file": "team-cost.svg",
   "svgTitle": "What a team of 5 pays a month, billed yearly",
-  "desc": "A team of 5 a month on yearly billing: folk Standard $120 and folk Premium $240; Omniscient Sales $295 and Pro $995. From folk.app/pricing and tryomniscient.com, December 2026.",
+  "desc": "A team of 5 a month on yearly billing: folk Standard $120 and folk Premium $240; Omniscient Growth $195, Pro $295 and Enterprise $645. From folk.app/pricing and tryomniscient.com, December 2026.",
   "type": "bars",
   "label": "Team of 5",
   "title": "Monthly bill, billed yearly",
@@ -85,17 +80,24 @@
     "group": 1
    },
    {
-    "label": "Omniscient Sales",
+    "label": "Omniscient Growth",
+    "logo": "tryomniscient.com",
+    "value": 195,
+    "display": "$195",
+    "group": 2
+   },
+   {
+    "label": "Omniscient Pro",
     "logo": "tryomniscient.com",
     "value": 295,
     "display": "$295",
     "group": 2
    },
    {
-    "label": "Omniscient Pro",
+    "label": "Omniscient Enterprise",
     "logo": "tryomniscient.com",
-    "value": 995,
-    "display": "$995",
+    "value": 645,
+    "display": "$645",
     "group": 2
    }
   ]

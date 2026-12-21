@@ -83,7 +83,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - [Lead lists from a plain description of your buyer](/product/find-leads/)
 - [Answers with the quote behind each fact](/product/ask-otto/)
 - [Skills keep every rep's work consistent](/product/skills/)
-- [AI included in every paid seat](/pricing/)
+- [AI included in every seat](/pricing/)
 
 **Cons**
 
@@ -92,10 +92,10 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing**
 
-- Free: $0 for up to 2 people and 10,000 records
-- Sales: [$59/seat/month billed annually](/pricing/)
-- Pro: $199/seat/month billed annually
-- Enterprise: custom pricing
+- Growth: [$39/seat/month billed annually](/pricing/)
+- Pro: $59/seat/month billed annually
+- Enterprise: $129/seat/month billed annually
+- 14-day free trial on every plan, no card needed
 
 ### 2. HubSpot
 
@@ -315,7 +315,7 @@ folk is a friendly Lightfield alternative built for founders and small teams who
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$59/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | Not rated | Free CRM with marketing tools | [Free, then from $20/seat/month](https://www.hubspot.com/pricing/sales)
 Attio | attio.com | Not rated | Your own objects and fields | [$40/month, then $35/seat/month billed annually](https://attio.com/pricing)
 Day AI | day.ai | Not rated | Agents priced by the job | [Free, then $24/agent/month billed annually](https://day.ai/pricing)
@@ -351,9 +351,9 @@ Per-seat pricing is the easiest to plan as you hire, since each new rep adds one
 
 Here's what a team of 5 pays a month to start on each alternative, on yearly billing:
 
-![What a team of 5 pays a month on yearly billing: Omniscient Sales $295 and Pro $995; Clarify Starter $40 for unlimited seats; Day AI $60 for one Professional agent with teammates free; HubSpot Starter from $100; folk Standard $120; Close Essentials $175; Attio Plus $180; Apollo.io Basic $245. Lightfield sells yearly plans through sales, and Monaco starts with a $10,000 upfront commit in credits.](team-cost.svg)
+![What a team of 5 pays a month on yearly billing: Omniscient Growth $195, Pro $295 and Enterprise $645; Clarify Starter $40 for unlimited seats; Day AI $60 for one Professional agent with teammates free; HubSpot Starter from $100; folk Standard $120; Close Essentials $175; Attio Plus $180; Apollo.io Basic $245. Lightfield sells yearly plans through sales, and Monaco starts with a $10,000 upfront commit in credits.](team-cost.svg)
 
-Omniscient's [pricing](/pricing/) includes the CRM's AI in every paid seat. There's also a Free plan for up to 2 people and 10,000 records, and a 14-day free trial of Sales with no credit card, so you can try it before you pay.
+Omniscient's [pricing](/pricing/) includes the CRM's AI in every seat. Every plan also starts with a 14-day free trial with no credit card, so you can try it before you pay.
 
 ## How to Choose a Lightfield Alternative
 

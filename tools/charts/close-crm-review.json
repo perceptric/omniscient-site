@@ -92,7 +92,7 @@
  {
   "file": "team-cost.svg",
   "svgTitle": "What a team of 5 pays a month, billed yearly",
-  "desc": "A team of 5 users a month on yearly billing: Close Essentials $175, Close Growth $495 and Close Scale $695, plus calling and SMS usage; Omniscient Sales $295 and Pro $995. From close.com/pricing and tryomniscient.com, November 2026.",
+  "desc": "A team of 5 users a month on yearly billing: Close Essentials $175, Close Growth $495 and Close Scale $695, plus calling and SMS usage; Omniscient Growth $195, Pro $295 and Enterprise $645. From close.com/pricing and tryomniscient.com, November 2026.",
   "type": "bars",
   "label": "Team of 5",
   "title": "Monthly bill, billed yearly",
@@ -119,17 +119,24 @@
     "group": 1
    },
    {
-    "label": "Omniscient Sales",
+    "label": "Omniscient Growth",
+    "logo": "tryomniscient.com",
+    "value": 195,
+    "display": "$195",
+    "group": 2
+   },
+   {
+    "label": "Omniscient Pro",
     "logo": "tryomniscient.com",
     "value": 295,
     "display": "$295",
     "group": 2
    },
    {
-    "label": "Omniscient Pro",
+    "label": "Omniscient Enterprise",
     "logo": "tryomniscient.com",
-    "value": 995,
-    "display": "$995",
+    "value": 645,
+    "display": "$645",
     "group": 2
    }
   ],

@@ -2,23 +2,30 @@
  {
   "file": "pricing.svg",
   "svgTitle": "What a seat costs on each plan, billed yearly",
-  "desc": "Price per seat a month, mostly on yearly billing, for each plan, from each vendor in December 2026. Omniscient: Sales $59, Pro $199, Enterprise priced on request. Twenty: Pro $9, Organization $39. monday CRM: Basic $12, Standard $17, Pro $28, from 3 seats. Copper: Basic $23, Professional $59, Business $99. folk: Standard $24, Premium $48, Enterprise from $80. Salesflare: Growth $29, Pro $49, Enterprise $99. Attio: Plus $35 and Pro $79 for each user after the first, whose seat comes with the workspace fee of $40 on Plus and $100 on Pro; Ultra costs $1,000 a month with 5 users. folk's Standard and Premium are also $30 and $60 billed monthly. Not shown: HubSpot, Close and Pipedrive, which are priced differently; Clarify, which costs $50 a month for the whole team on Starter; Affinity, which costs $2,000 per user a year on Essential; Day AI, which prices each agent from $24 a month; and Lightfield, which costs $89 per user a month billed monthly on Starter.",
+  "desc": "Price per seat a month, mostly on yearly billing, for each plan, from each vendor in December 2026. Omniscient: Growth $39, Pro $59, Enterprise $129. Twenty: Pro $9, Organization $39. monday CRM: Basic $12, Standard $17, Pro $28, from 3 seats. Copper: Basic $23, Professional $59, Business $99. folk: Standard $24, Premium $48, Enterprise from $80. Salesflare: Growth $29, Pro $49, Enterprise $99. Attio: Plus $35 and Pro $79 for each user after the first, whose seat comes with the workspace fee of $40 on Plus and $100 on Pro; Ultra costs $1,000 a month with 5 users. folk's Standard and Premium are also $30 and $60 billed monthly. Not shown: HubSpot, Close and Pipedrive, which are priced differently; Clarify, which costs $50 a month for the whole team on Starter; Affinity, which costs $2,000 per user a year on Essential; Day AI, which prices each agent from $24 a month; and Lightfield, which costs $89 per user a month billed monthly on Starter.",
   "type": "bars",
   "label": "Pricing",
   "title": "Per seat a month, billed yearly",
   "rows": [
    {
-    "label": "Omniscient Sales",
+    "label": "Omniscient Growth",
+    "logo": "tryomniscient.com",
+    "value": 39,
+    "display": "$39",
+    "group": 1
+   },
+   {
+    "label": "Omniscient Pro",
     "logo": "tryomniscient.com",
     "value": 59,
     "display": "$59",
     "group": 1
    },
    {
-    "label": "Omniscient Pro",
+    "label": "Omniscient Enterprise",
     "logo": "tryomniscient.com",
-    "value": 199,
-    "display": "$199",
+    "value": 129,
+    "display": "$129",
     "group": 1
    },
    {

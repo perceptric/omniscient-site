@@ -81,7 +81,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - [Lead lists built from a plain description](/product/find-leads/)
 - [Answers with the quote behind each fact](/product/ask-otto/)
 - [Skills keep every rep's work consistent](/product/skills/)
-- [AI included in every paid seat](/pricing/)
+- [AI included in every seat](/pricing/)
 
 **Cons**
 
@@ -90,10 +90,10 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing**
 
-- Free: $0 for up to 2 people and 10,000 records
-- Sales: [$59/seat/month billed annually](/pricing/)
-- Pro: $199/seat/month billed annually
-- Enterprise: custom pricing
+- Growth: [$39/seat/month billed annually](/pricing/)
+- Pro: $59/seat/month billed annually
+- Enterprise: $129/seat/month billed annually
+- 14-day free trial on every plan, no card needed
 
 ### 2. HubSpot
 
@@ -444,7 +444,7 @@ Dex is a personal CRM designed for founders and professionals who want to keep u
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$59/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Free CRM with marketing tools | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Attio | attio.com | Not rated | Custom objects and lead agents | [$40/month for the first user, then $35/user/month billed annually](https://attio.com/pricing)
 Pipedrive | pipedrive.com | 4.5/5 | Nova meeting notes on every plan | [See pricing](https://www.pipedrive.com/en/pricing)
@@ -480,7 +480,7 @@ A good rule is to start from what you want next. Then try the two tools that mat
 1. **Do you want one CRM for the whole sales motion?** Try Omniscient, where Otto finds leads, captures every conversation and keeps deals current.
 2. **Do your deals start on LinkedIn?** Salesflare adds a LinkedIn sidebar on every plan, and Copper saves prospects from LinkedIn without switching tabs.
 3. **Do you live in Gmail?** Streak puts your pipeline inside the inbox, and Copper works inside Google Workspace.
-4. **Does seat count drive your bill?** Clarify has unlimited seats, and Omniscient is free for up to 2 people and 10,000 records.
+4. **Does seat count drive your bill?** Clarify has unlimited seats, and Omniscient's Growth plan keeps each seat at $39 a month billed yearly, with the AI included.
 5. **Does your team call more than it writes?** Close is the one we'd pick, since calling is built in.
 6. **Do you want to own the code and the data?** Twenty is the only open source pick here.
 7. **Do you only need to stay in touch?** Dex is a personal CRM for the people you know, without a sales pipeline.

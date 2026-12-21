@@ -47,7 +47,7 @@ A CRM with automatic data entry takes that weight off your team.
 
 Here are the 13 CRMs we'd look at first, from all-in-one agentic CRMs to specialists, with a fair look at what each one does well. Prices are from each vendor's site in November 2026.
 
-![Bar chart of the lowest paid seat a month: HubSpot from $20, Copper $23, folk $24, Salesforce $25, Salesflare $29, Attio $40 with the first user, Coffee $50, Omniscient $59 and Lightfield $89](starting-prices.svg "Lowest paid seat for nine of the 13 CRMs")
+![Bar chart of the lowest paid seat a month: HubSpot from $20, Copper $23, folk $24, Salesforce $25, Salesflare $29, Omniscient $39, Attio $40 with the first user, Coffee $50 and Lightfield $89](starting-prices.svg "Lowest paid seat for nine of the 13 CRMs")
 
 ### CRMs With Automatic Data Entry: Quick Match
 
@@ -85,7 +85,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - [Duplicates merged and company details filled in](/product/clean-data/)
 - [Answers with the quote behind each fact](/product/ask-otto/)
 - [Skills keep every rep's work consistent](/product/skills/)
-- [AI included in every paid seat](/pricing/)
+- [AI included in every seat](/pricing/)
 
 **Cons**
 
@@ -94,10 +94,10 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing**
 
-- Free: $0 for up to 2 people and 10,000 records
-- Sales: [$59/seat/month billed annually](/pricing/)
-- Pro: $199/seat/month billed annually
-- Enterprise: custom pricing
+- Growth: [$39/seat/month billed annually](/pricing/)
+- Pro: $59/seat/month billed annually
+- Enterprise: $129/seat/month billed annually
+- 14-day free trial on every plan, no card needed
 
 ### 2. HubSpot
 
@@ -445,7 +445,7 @@ Affinity is a dedicated CRM for private capital firms, designed to capture relat
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$59/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Email logged for existing contacts | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Salesforce | salesforce.com | 4.4/5 | AI sync of emails and events | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 Attio | attio.com | Not rated | Enrichment on every plan | [$40/month with the first user, billed annually](https://attio.com/pricing)

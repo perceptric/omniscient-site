@@ -121,7 +121,7 @@
   "type": "bars",
   "label": "Team of 5",
   "title": "Monthly bill for 5 users",
-  "desc": "What a team of 5 users pays a month: Salesforce Starter Suite $125, Pro Suite $500, Core $975 and Advanced $1,975; Omniscient Sales $295 and Pro $995, billed yearly. From salesforce.com and tryomniscient.com, December 2026.",
+  "desc": "What a team of 5 users pays a month: Salesforce Starter Suite $125, Pro Suite $500, Core $975 and Advanced $1,975; Omniscient Growth $195, Pro $295 and Enterprise $645, billed yearly. From salesforce.com and tryomniscient.com, December 2026.",
   "rows": [
    {
     "label": "Salesforce Starter Suite",
@@ -152,17 +152,24 @@
     "group": 1
    },
    {
-    "label": "Omniscient Sales",
+    "label": "Omniscient Growth",
+    "logo": "tryomniscient.com",
+    "value": 195,
+    "display": "$195",
+    "group": 2
+   },
+   {
+    "label": "Omniscient Pro",
     "logo": "tryomniscient.com",
     "value": 295,
     "display": "$295",
     "group": 2
    },
    {
-    "label": "Omniscient Pro",
+    "label": "Omniscient Enterprise",
     "logo": "tryomniscient.com",
-    "value": 995,
-    "display": "$995",
+    "value": 645,
+    "display": "$645",
     "group": 2
    }
   ],

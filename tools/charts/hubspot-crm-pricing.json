@@ -92,7 +92,7 @@
  {
   "file": "compare.svg",
   "svgTitle": "What a team of 5 pays a month on yearly billing, HubSpot vs other CRMs",
-  "desc": "A team of 5 users a month, from each plan's lowest seat price: HubSpot Starter from $100 and Professional from $450, plus a $1,500 one-time onboarding fee; Omniscient Sales $295 and Pro $995, billed yearly; Close Essentials $175 and Growth $495, billed yearly, plus calling usage; Copper Basic $115 and Professional $295, billed yearly. From each vendor's site, November 2026.",
+  "desc": "A team of 5 users a month, from each plan's lowest seat price: HubSpot Starter from $100 and Professional from $450, plus a $1,500 one-time onboarding fee; Omniscient Growth $195, Pro $295 and Enterprise $645, billed yearly; Close Essentials $175 and Growth $495, billed yearly, plus calling usage; Copper Basic $115 and Professional $295, billed yearly. From each vendor's site, November 2026.",
   "type": "bars",
   "label": "Team of 5",
   "title": "Monthly bill, lowest seat price",
@@ -112,17 +112,24 @@
     "group": 1
    },
    {
-    "label": "Omniscient Sales",
+    "label": "Omniscient Growth",
+    "logo": "tryomniscient.com",
+    "value": 195,
+    "display": "$195",
+    "group": 2
+   },
+   {
+    "label": "Omniscient Pro",
     "logo": "tryomniscient.com",
     "value": 295,
     "display": "$295",
     "group": 2
    },
    {
-    "label": "Omniscient Pro",
+    "label": "Omniscient Enterprise",
     "logo": "tryomniscient.com",
-    "value": 995,
-    "display": "$995",
+    "value": 645,
+    "display": "$645",
     "group": 2
    },
    {

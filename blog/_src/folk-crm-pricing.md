@@ -28,7 +28,7 @@ Prices are from folk's site in December 2026.
 ```tools
 Name | Domain | What it is | Starting price | Best for
 folk | folk.app | A CRM for relationship-driven sales, with LinkedIn and WhatsApp capture and AI assistants | [$24 per user a month, billed yearly](https://www.folk.app/pricing) | Teams whose deals start from their network
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 ## folk plans at a glance
@@ -137,10 +137,10 @@ A few small choices can lower your folk bill:
 
 Here's what a team of 5 pays each month on each CRM's entry plan and popular plan, billed yearly.
 
-![What a team of 5 users pays a month on yearly billing: folk Standard $120 and Premium $240; Omniscient Sales $295 and Pro $995; Attio Plus $180 and Pro $416; Copper Basic $115 and Professional $295; Close Essentials $175 and Growth $495, plus calling and SMS usage](compare.svg "A team of 5 users, billed yearly")
+![What a team of 5 users pays a month on yearly billing: folk Standard $120 and Premium $240; Omniscient Growth $195, Pro $295 and Enterprise $645; Attio Plus $180 and Pro $416; Copper Basic $115 and Professional $295; Close Essentials $175 and Growth $495, plus calling and SMS usage](compare.svg "A team of 5 users, billed yearly")
 
 - **folk:** [Standard $24 and Premium $48](https://www.folk.app/pricing) per user a month, billed yearly.
-- **Omniscient:** [Sales $59 and Pro $199](/pricing/) per seat a month, billed yearly, with a 14-day free trial of Sales and no credit card.
+- **Omniscient:** [Growth $39, Pro $59 and Enterprise $129](/pricing/) per seat a month, billed yearly, with a 14-day free trial and no credit card.
 - **Attio:** [Plus $40 and Pro $100](https://attio.com/pricing) a month for the workspace and first user, then $35 and $79 per extra user, billed yearly.
 - **Copper:** [Basic $23 and Professional $59](https://www.copper.com/pricing) per seat a month, billed yearly.
 - **Close:** [Essentials $35 and Growth $99](https://www.close.com/pricing) per user a month, billed yearly, plus calling and SMS usage.
@@ -161,12 +161,11 @@ Omniscient is one agentic CRM for the whole sales motion, from finding the next 
 
 Here's how [Omniscient's plans](/pricing/) work, billed yearly:
 
-- **Free:** $0 for up to 2 people and 10,000 records.
-- **Sales:** $59 per seat a month, with 2 AI agents prospecting, 10,000 emails and 2,000 new contacts a month.
-- **Pro:** $199 per seat a month, with 5 AI agents, 50,000 emails, 10,000 new contacts, coaching and forecasting.
-- **Enterprise:** priced on request, with custom volume, SSO and onboarding.
+- **Growth:** $39 per seat a month, with the self-filling CRM, personalized email campaigns, 5,000 emails and 100 leads a month.
+- **Pro:** $59 per seat a month, with 2,000 leads with verified work emails, 50 mobile numbers and 10,000 emails a month, plus visitor identification and the forecast.
+- **Enterprise:** $129 per seat a month, with 10,000 leads, 150 mobile numbers and 50,000 emails a month, plus deal reviews, manager mode, SSO, SCIM and audit logs.
 
-Paid seats include the CRM's AI, and monthly billing costs 20% more. Call recording with a bot is a $25 per seat add-on. Omniscient has no bulk marketing email or phone dialer, and coaching and forecasting start on Pro.
+Every plan starts with a 14-day free trial, no card needed. Each seat includes the CRM's AI, and monthly billing costs 20% more. Call recording with a bot is a $25 per seat add-on. Omniscient has no bulk marketing email or phone dialer, since campaigns go out from each rep's own Gmail or Microsoft 365 mailbox, and the forecast starts on Pro.
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=folk-crm-pricing&start=crm)**
 
@@ -188,7 +187,7 @@ A: Yes, folk is 20% cheaper when you pay yearly. Standard drops from $30 to $24 
 Q: What are folk CRM's limits?
 A: folk CRM's Standard plan includes 500 email finds, 2,000 AI fields, 1,500 Workflow Assistant runs and 2,000 messages per member a month. Premium raises those to 1,000, 5,000, 10,000 and 5,000, with 5 synced accounts per member. Enterprise sets custom limits for each team.
 Q: Which CRM is recommended for teams that want more than folk's pricing offers?
-A: For teams that want more than folk's pricing offers, we'd recommend Omniscient. It's one agentic CRM for the whole sales motion, with AI in every paid seat from $59 a month billed yearly and a 14-day free trial of Sales. Teams that mainly want to design their own CRM may prefer Attio.
+A: For teams that want more than folk's pricing offers, we'd recommend Omniscient. It's one agentic CRM for the whole sales motion, with AI in every seat from $39 a month billed yearly and a 14-day free trial. Teams that mainly want to design their own CRM may prefer Attio.
 ```
 
 ```cta

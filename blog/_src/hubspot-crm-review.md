@@ -26,7 +26,7 @@ If you'd like a CRM that runs the whole sales motion for you on day one, from le
 ```tools
 Name | Domain | What it is | Starting price | Best for
 HubSpot | hubspot.com | A CRM platform with sales, marketing, service and website tools on one database | [Free CRM for up to 2 users](https://www.hubspot.com/pricing/sales) | Teams that want sales and marketing on one database
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 ## What HubSpot is best at
@@ -191,9 +191,9 @@ Here's what Otto does for you:
 
 ![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
 
-Paid seats include the CRM's AI. [Omniscient's plans](/pricing/) start at $59 per seat a month on Sales and $199 on Pro, billed yearly, and Enterprise is priced on request. There's no onboarding fee, and you can try Sales free for 14 days. Omniscient imports your companies, contacts, deals and notes from HubSpot.
+Every seat includes the CRM's AI. [Omniscient's plans](/pricing/) cost $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly. There's no onboarding fee, and you can try any plan free for 14 days. Omniscient imports your companies, contacts, deals and notes from HubSpot.
 
-Omniscient has no bulk marketing email or phone dialer, so HubSpot is the better pick for teams that need both. Omniscient's coaching and forecasting start on Pro, and it's a newer product with a shorter track record. For a closer look, our [Omniscient vs HubSpot](/blog/omniscient-vs-hubspot/) comparison goes through the two feature by feature.
+Omniscient has no bulk marketing email or phone dialer, so HubSpot is the better pick for teams that need both. Omniscient's forecast starts on Pro, deal reviews come with Enterprise, and it's a newer product with a shorter track record. For a closer look, our [Omniscient vs HubSpot](/blog/omniscient-vs-hubspot/) comparison goes through the two feature by feature.
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=hubspot-crm-review&start=crm)**
 
@@ -215,7 +215,7 @@ A: HubSpot Credits are a monthly allowance that pays for power features and AI a
 Q: Is HubSpot good for small businesses?
 A: Yes, HubSpot is good for small businesses that run marketing and sales together, since newsletters, landing pages, forms and the pipeline share one database. The free CRM is a low-cost way to start, and HubSpot for Startups gives Seed and Series A founders 90% off the first year.
 Q: Which CRM is recommended for teams that need more than HubSpot's sales tools?
-A: For teams that need more than HubSpot's sales tools, we'd recommend Omniscient. It is one agentic CRM for the whole sales motion, with Otto finding leads, prepping meetings and keeping deals current, and AI in every paid seat from $59 a month billed yearly. If your team sells mostly by phone, Close may be the better fit.
+A: For teams that need more than HubSpot's sales tools, we'd recommend Omniscient. It is one agentic CRM for the whole sales motion, with Otto finding leads, prepping meetings and keeping deals current, and AI in every seat from $39 a month billed yearly. If your team sells mostly by phone, Close may be the better fit.
 ```
 
 ```cta
