@@ -203,7 +203,7 @@ def bento_html(kicker, a, hl, rest, line, cards, ctas=None):
 PLANS = [
     # name, yearly, monthly (None: Free or Enterprise), line, price note, button, href, "Everything in" line,
     # features as (icon, words), popular. Each line is something a buyer would pay for, as the app has it (plans.ts).
-    ('Free', 0, None, 'For trying Omniscient with one teammate.', 'Up to 2 people', 'Start for free', SIGNUP, 'Get started with:',
+    ('Free', 0, None, 'For trying Omniscient with one teammate.', 'Up to 2 people', 'Start for free', SIGNUP, '',
      [('Orbit', '<b>Omniscience</b>: every email, meeting and chat on the right deal'),
       ('Mail', '<b>Email sync</b> with Gmail or Outlook'),
       ('Chat', '<b>WhatsApp</b> chats on the right person'),
@@ -211,7 +211,7 @@ PLANS = [
       ('TableIcon', '<b>Data model</b> shaped your way, up to 10,000 records'),
       ('Workflow', '<b>Workflows</b> that send 500 emails a month from your inbox'),
       ('Download', '<b>Chrome extension</b> to save a profile in one click')], False),
-    ('Sales', 40, 48, 'Your AI sales team. It finds warm leads and emails them for you.', None, 'Start free trial', SIGNUP, 'Everything in Free, and:',
+    ('Sales', 40, 48, 'Your AI sales team. It finds warm leads and emails them for you.', None, 'Start free trial', SIGNUP, '',
      [('Radar', '<b>Find leads</b> by asking: 2,000 contacts a month with verified work emails, and mobile numbers for 50'),
       ('Bot', '<b>2 prospecting agents</b> finding warm leads every day'),
       ('Workflow', '<b>10,000 emails a month</b> from 4 sending mailboxes we set up for you'),
@@ -220,14 +220,14 @@ PLANS = [
       ('Book', '<b>Knowledge</b> so Otto writes with your pricing, playbook and tone'),
       ('Calendar', '<b>Meetings</b>: a brief before every call, notes and a follow-up draft after'),
       ('TableIcon', 'Pipeline board, forecast and fields filled in by rules')], True),
-    ('Pro', 99, 119, 'For teams scaling outbound and coaching reps.', None, 'Start free trial', SIGNUP, 'Everything in Sales, and:',
+    ('Pro', 99, 119, 'For teams scaling outbound and coaching reps.', None, 'Start free trial', SIGNUP, '',
      [('Radar', '<b>10,000 contacts a month</b>, and mobile numbers for 150'),
       ('Bot', '<b>5 prospecting agents</b> finding warm leads every day'),
       ('Workflow', '<b>50,000 emails a month</b> from 10 sending mailboxes'),
       ('Scale', 'Deal reviews with MEDDICC filled in from your calls'),
       ('Users', 'Manager mode to see and coach every rep'),
       ('Settings', 'Admin controls and roles')], False),
-    ('Enterprise', None, None, 'For large teams with custom volume and security.', 'Billed yearly', 'Talk to sales', DEMO, 'Everything in Pro, and:',
+    ('Enterprise', None, None, 'For large teams with custom volume and security.', 'Billed yearly', 'Talk to sales', DEMO, '',
      [('Sliders', 'Custom agents and volume'),
       ('Landmark', 'SSO, SCIM and audit logs'),
       ('Handshake', 'Onboarding with our team')], False),
@@ -252,7 +252,7 @@ def pricing_html(title='Plans that grow with your team', more=True):
                   f'<div class="axp-top"><h3>{name}</h3>{"<em>Most popular</em>" if pop else ""}</div><p class="axp-d">{line}</p>'
                   f'{price}'
                   f'<a class="ax-btn ax-btn--{"light" if pop else "line"} axp-cta" href="{href}">{b}{AR}</a>'
-                  f'<p class="axp-inc">{inc}</p><ul class="axp-f">{li}</ul></article>')
+                  + (f'<p class="axp-inc">{inc}</p>' if inc else '') + f'<ul class="axp-f">{li}</ul></article>')
     adds = ''.join(f'<div class="axp-addon"><span class="ax-ico">{ic(i, "i14")}</span><div><b>{n}</b><span>{d}</span></div><em>{p}</em></div>' for i, n, d, p in ADDONS)
     link = '<a href="/pricing/#compare">Compare every feature, plan by plan' + AR + '</a>' if more else ''
     return (f'<section class="axp" id="pricing"><div class="wrap">'
