@@ -26,7 +26,7 @@ Pick the one that fits how you sell, and your team can spend less time on admin 
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [Paid from $40 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [Paid from $59 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 folk | folk.app | A CRM for relationship-driven sales, with LinkedIn and WhatsApp capture and AI assistants | [Paid from $24 per user a month, billed yearly](https://www.folk.app/pricing) | Agencies, founders and small teams that sell through their network
 ```
 
@@ -140,15 +140,15 @@ Prices are from each vendor's site in December 2026.
 | | folk | Omniscient |
 |---|---|---|
 | Free | A 14-day trial instead | $0 for up to 2 people and 10,000 records |
-| First paid plan | Standard, $24 per user a month billed yearly | Sales, $40 per seat a month billed yearly |
-| Second paid plan | Premium, $48 per user a month billed yearly | Pro, $99 per seat a month billed yearly |
+| First paid plan | Standard, $24 per user a month billed yearly | Sales, $59 per seat a month billed yearly |
+| Second paid plan | Premium, $48 per user a month billed yearly | Pro, $199 per seat a month billed yearly |
 | Top plan | Enterprise, from $80 per user a month, yearly billing only | Enterprise, priced on request |
-| Extras | Enrichment, AI fields and messages have monthly limits by plan | Call recording at $25 a seat, more mailboxes at $5 each |
+| Extras | Enrichment, AI fields and messages have monthly limits by plan | Call recording at $25 a seat |
 | Trial | 14 days, no credit card | 14 days of Sales, no credit card |
 
 ![folk and Omniscient prices a month, billed yearly](pricing.svg)
 
-For a team of 5 on yearly billing, folk Standard comes to $120 a month and folk Premium to $240. Omniscient Sales comes to $200 and Omniscient Pro to $495.
+For a team of 5 on yearly billing, folk Standard comes to $120 a month and folk Premium to $240. Omniscient Sales comes to $295 and Omniscient Pro to $995.
 
 ![What a team of 5 pays a month, billed yearly](team-cost.svg)
 
@@ -201,7 +201,7 @@ That's why [Omniscient](/) stands out. It combines lead lists, a shared memory o
 Q: What is the main difference between Omniscient and folk?
 A: The main difference between Omniscient and folk is how much of the sales work each one does. folk is a CRM for relationship-driven sales that captures contacts from LinkedIn, email and WhatsApp, with AI assistants on monthly limits. Omniscient is an agentic CRM where Otto finds leads, preps meetings, recaps calls and suggests deal updates with the quote behind each, all from one shared memory.
 Q: Is Omniscient cheaper than folk?
-A: folk costs less on the first paid plan. folk Standard costs $24 per user a month billed yearly, and Omniscient Sales costs $40 per seat a month billed yearly, with 2 AI agents prospecting, 10,000 emails and 2,000 new contacts a month. For a team of 5 on yearly billing, folk Standard comes to $120 a month and Omniscient Sales to $200. folk Premium comes to $240 and Omniscient Pro to $495.
+A: folk costs less on every paid plan. folk Standard costs $24 per user a month billed yearly, and Omniscient Sales costs $59 per seat a month billed yearly, with 2 AI agents prospecting, 10,000 emails and 2,000 new contacts a month. For a team of 5 on yearly billing, folk Standard comes to $120 a month and Omniscient Sales to $295. folk Premium comes to $240 and Omniscient Pro to $995.
 Q: Does folk have a free plan?
 A: folk starts every workspace with a 14-day free trial with all premium features and no credit card. After the trial, you pick a paid plan. Omniscient also has a 14-day trial of Sales with no credit card, plus a Free plan for up to 2 people and 10,000 records.
 Q: Can I move my data from folk to Omniscient?

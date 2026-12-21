@@ -2,7 +2,7 @@
  {
   "file": "pricing.svg",
   "svgTitle": "Attio and Omniscient prices a month, billed yearly",
-  "desc": "Prices a month, billed yearly. Attio: Free $0 for up to 3 users; Plus $40 for the workspace and first user, then $35 per user, up to 10 users; Pro $100 with the first user, then $79 per user; Ultra $1,000 with 5 users, then $189 per user. Omniscient, per seat: Free $0 for up to 2 people and 10,000 records; Sales $40; Pro $99; Enterprise priced on request. Omniscient's monthly billing costs 20% more. From attio.com/pricing and tryomniscient.com, November 2026.",
+  "desc": "Prices a month, billed yearly. Attio: Free $0 for up to 3 users; Plus $40 for the workspace and first user, then $35 per user, up to 10 users; Pro $100 with the first user, then $79 per user; Ultra $1,000 with 5 users, then $189 per user. Omniscient, per seat: Free $0 for up to 2 people and 10,000 records; Sales $59; Pro $199; Enterprise priced on request. Omniscient's monthly billing costs 20% more. From attio.com/pricing and tryomniscient.com, November 2026.",
   "type": "plans",
   "label": "Pricing",
   "title": "A month, billed yearly",
@@ -45,14 +45,14 @@
    {
     "name": "Sales",
     "logo": "tryomniscient.com",
-    "price": "$40",
+    "price": "$59",
     "unit": "/ seat",
     "note": "2 AI agents, 10,000 emails a month; monthly billing costs 20% more"
    },
    {
     "name": "Pro",
     "logo": "tryomniscient.com",
-    "price": "$99",
+    "price": "$199",
     "unit": "/ seat",
     "note": "5 AI agents, coaching and forecasting"
    },

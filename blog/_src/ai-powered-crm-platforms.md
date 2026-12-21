@@ -98,8 +98,8 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Pricing**
 
 - Free: $0 for up to 2 people and 10,000 records
-- Sales: [$40/seat/month billed annually](/pricing/)
-- Pro: $99/seat/month billed annually
+- Sales: [$59/seat/month billed annually](/pricing/)
+- Pro: $199/seat/month billed annually
 - Enterprise: custom pricing
 
 ### 2. Salesforce
@@ -371,7 +371,7 @@ Freshsales is a practical AI-powered CRM platform for startups and mid-sized bus
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$40/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$59/seat/month billed annually](/pricing/)
 Salesforce | salesforce.com | Not rated | Agentforce agents | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 HubSpot | hubspot.com | Not rated | Agents on HubSpot Credits | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Microsoft Dynamics 365 Sales | dynamics.microsoft.com | Not rated | Copilot in Outlook and Teams | [$65/user/month billed annually](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
@@ -416,7 +416,7 @@ One week with your own inbox connected will teach you more than any demo. Here a
 
 The second and third tests matter most. A wrong amount filled in with confidence costs more than an empty field, because someone will forecast from that number.
 
-![Lowest paid plan on each platform, billed yearly: Freshsales $9 a user, monday CRM $12 a seat, HubSpot from $20 a seat, Day AI $24 an agent, Salesforce $25 a user, Omniscient $40 a seat, Attio $40 a month with 1 seat, Clarify $40 a month for the workspace, and Microsoft Dynamics 365 Sales $65 a user](/assets/blog/ai-powered-crm-platforms/lowest-plans.svg)
+![Lowest paid plan on each platform, billed yearly: Freshsales $9 a user, monday CRM $12 a seat, HubSpot from $20 a seat, Day AI $24 an agent, Salesforce $25 a user, Attio $40 a month with 1 seat, Clarify $40 a month for the workspace, Omniscient $59 a seat, and Microsoft Dynamics 365 Sales $65 a user](/assets/blog/ai-powered-crm-platforms/lowest-plans.svg)
 
 ## Free Plans and Trials
 

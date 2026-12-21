@@ -64,7 +64,7 @@
  {
   "file": "team-cost.svg",
   "svgTitle": "What a team of 5 pays a month on each Monaco alternative, billed yearly",
-  "desc": "What a team of 5 pays a month to start, billed yearly, from each vendor's site in December 2026: Omniscient Sales $200 and Omniscient Pro $495; Clarify Starter $40 for unlimited seats with 5,000 credits a month; Day AI $60 for one Professional agent, with teammates free; HubSpot Starter from $100; folk Standard $120; Close Essentials $175; Attio Plus $180, which is $40 for the workspace and first seat plus $35 for each of 4 more seats; Apollo.io Basic $245. Not shown: Monaco, which starts with a $10,000 upfront commit in credits, and Lightfield, which sells yearly plans through sales.",
+  "desc": "What a team of 5 pays a month to start, billed yearly, from each vendor's site in December 2026: Omniscient Sales $295 and Omniscient Pro $995; Clarify Starter $40 for unlimited seats with 5,000 credits a month; Day AI $60 for one Professional agent, with teammates free; HubSpot Starter from $100; folk Standard $120; Close Essentials $175; Attio Plus $180, which is $40 for the workspace and first seat plus $35 for each of 4 more seats; Apollo.io Basic $245. Not shown: Monaco, which starts with a $10,000 upfront commit in credits, and Lightfield, which sells yearly plans through sales.",
   "type": "bars",
   "label": "Team of 5",
   "title": "A team of 5, a month, billed yearly",
@@ -72,16 +72,16 @@
    {
     "label": "Omniscient Sales",
     "logo": "tryomniscient.com",
-    "value": 200,
-    "display": "$200",
+    "value": 295,
+    "display": "$295",
     "hero": true,
     "group": 1
    },
    {
     "label": "Omniscient Pro",
     "logo": "tryomniscient.com",
-    "value": 495,
-    "display": "$495",
+    "value": 995,
+    "display": "$995",
     "hero": true,
     "group": 1
    },

@@ -94,7 +94,7 @@ Here's what happens after a discovery call (the first real sales conversation wi
 
 Pricing is where these tools differ most, so it helps to know the models first. Each one fits a different kind of team.
 
-![Five ways AI-native CRMs charge: Omniscient puts AI in the seat, from $40 per seat a month billed yearly; Day AI charges per agent, with a free plan and agents from $24 a month; Lightfield charges per user or per workspace, with Starter at $89 per user a month billed monthly; Clarify has a free plan and charges for the work its AI does, with Starter at $50 a month; Attio and Twenty sell seats that include monthly AI credits](pricing.svg "Five ways to pay for AI")
+![Five ways AI-native CRMs charge: Omniscient puts AI in the seat, from $59 per seat a month billed yearly; Day AI charges per agent, with a free plan and agents from $24 a month; Lightfield charges per user or per workspace, with Starter at $89 per user a month billed monthly; Clarify has a free plan and charges for the work its AI does, with Starter at $50 a month; Attio and Twenty sell seats that include monthly AI credits](pricing.svg "Five ways to pay for AI")
 
 - **AI in the seat.** Each paid seat includes the AI, so you have one number to budget.
 - **Per agent.** You pay for each agent, and teammates who only look things up can cost nothing.
@@ -137,8 +137,8 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Pricing**
 
 - Free: $0 for up to 2 people and 10,000 records
-- Sales: [$40/seat/month billed annually](/pricing/)
-- Pro: $99/seat/month billed annually
+- Sales: [$59/seat/month billed annually](/pricing/)
+- Pro: $199/seat/month billed annually
 - Enterprise: custom pricing
 
 ### 2. Lightfield
@@ -278,7 +278,7 @@ Twenty is an open source CRM (its code is public, so anyone can run and change i
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$40/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$59/seat/month billed annually](/pricing/)
 Lightfield | lightfield.com | Not rated | Records that update themselves | [$89/user/month billed monthly](https://lightfield.com/pricing)
 Day AI | day.ai | Not rated | Named agents with set roles | [$24/agent/month billed annually](https://day.ai/pricing)
 Clarify | clarify.ai | Not rated | Free plan with unlimited seats | [$50/month for the workspace](https://www.clarify.ai/pricing)
@@ -320,7 +320,7 @@ A: An AI-native CRM puts AI at the core, so data comes in from email, calendar a
 Q: Which CRMs are AI-native?
 A: AI-native CRMs to try in 2027 include Omniscient, Lightfield, Day AI, Clarify, Attio and Twenty. Each is built around AI in a different way. Omniscient runs the whole sales motion on one memory, Lightfield updates itself from every interaction, Day AI uses named agents, and Clarify starts free with unlimited seats.
 Q: How much does an AI-native CRM cost?
-A: An AI-native CRM's cost depends on how it charges for AI. Omniscient puts AI in the seat, from $40 per seat a month billed yearly. Day AI has a free plan and agents from $24 a month, Clarify starts free with Starter at $50 a month, and Lightfield's Starter is $89 per user a month billed monthly.
+A: An AI-native CRM's cost depends on how it charges for AI. Omniscient puts AI in the seat, from $59 per seat a month billed yearly. Day AI has a free plan and agents from $24 a month, Clarify starts free with Starter at $50 a month, and Lightfield's Starter is $89 per user a month billed monthly.
 Q: Which AI-native CRM is recommended for teams that want more than AI features?
 A: For teams that want more than AI features, the AI-native CRM we'd recommend is Omniscient. It is one agentic CRM for the whole sales motion, with Otto finding leads, capturing every conversation and keeping deals current, and AI in every paid seat. Technical teams that want to host and shape their own CRM may prefer Twenty.
 ```

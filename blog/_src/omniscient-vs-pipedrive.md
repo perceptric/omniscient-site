@@ -26,7 +26,7 @@ When you pick the one that fits how you sell, your team spends less time on admi
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [Paid from $40 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [Paid from $59 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 Pipedrive | pipedrive.com | A sales CRM built around a visual pipeline, with automations, sequences and built-in AI | [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing) | Small and growing sales teams that sell through clear stages
 ```
 
@@ -145,9 +145,9 @@ Each Pipedrive plan builds on the one before it. This chart is the quickest way 
 
 Omniscient charges per seat, billed yearly, and monthly billing costs 20% more:
 
-![Omniscient plans a month, billed yearly: Free $0 for up to 2 people and 10,000 records, Sales $40 per seat, Pro $99 per seat and Enterprise priced on request, with call recording at $25 a seat](plans.svg "Omniscient plans a month, billed yearly")
+![Omniscient plans a month, billed yearly: Free $0 for up to 2 people and 10,000 records, Sales $59 per seat, Pro $199 per seat and Enterprise priced on request, with call recording at $25 a seat](plans.svg "Omniscient plans a month, billed yearly")
 
-For a team of 5 on yearly billing, Omniscient Sales comes to $200 a month and Pro to $495.
+For a team of 5 on yearly billing, Omniscient Sales comes to $295 a month and Pro to $995.
 
 Two things move the bill more than the headline price. They're worth keeping in mind:
 
@@ -203,7 +203,7 @@ That's why [Omniscient](/) stands out. It combines lead lists, a shared memory o
 Q: What is the main difference between Omniscient and Pipedrive?
 A: The main difference between Omniscient and Pipedrive is how much of the sales work each one does. Pipedrive is a sales CRM built around a visual pipeline, with automations, sequences and AI features spread across its plans. Omniscient is an agentic CRM where Otto finds leads, preps meetings, recaps calls and suggests deal updates with the quote behind each, all from one shared memory.
 Q: Is Omniscient cheaper than Pipedrive?
-A: Omniscient starts at $40 per seat a month billed yearly on Sales and $99 on Pro, with Enterprise priced on request. Pipedrive prices its Lite, Growth, Premium and Ultimate plans by currency and billing period on its pricing page. A fair way to compare is to set the Pipedrive plan that has the features you need, often Growth or Premium, next to Omniscient Pro.
+A: Omniscient starts at $59 per seat a month billed yearly on Sales and $199 on Pro, with Enterprise priced on request. Pipedrive prices its Lite, Growth, Premium and Ultimate plans by currency and billing period on its pricing page. A fair way to compare is to set the Pipedrive plan that has the features you need, often Growth or Premium, next to Omniscient Pro.
 Q: Does Pipedrive have a free trial?
 A: Yes, every Pipedrive plan starts with a 14-day free trial with no credit card required. Omniscient also has a 14-day free trial of Sales with no credit card, plus a Free plan for up to 2 people and 10,000 records.
 Q: Can I move my data from Pipedrive to Omniscient?

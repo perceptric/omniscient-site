@@ -359,9 +359,9 @@ html.js .axb-card:not(.in) .ax-mt>i::after{transform:scaleX(0)}
 .axp-top h3{margin:0;font-weight:500;font-size:20px;letter-spacing:-.02em}
 .axp-top em{font-style:normal;display:inline-flex;align-items:center;height:24px;padding:0 10px;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;font-size:12px;font-weight:500}
 .axp-d{margin:8px 0 0;min-height:66px;font-size:14.5px;line-height:1.5;color:var(--ax-dim)}
-.axp-price{display:flex;align-items:baseline;gap:8px;margin-top:20px}
+.axp-price{display:flex;flex-wrap:wrap;align-items:baseline;align-content:flex-start;gap:4px 8px;margin-top:20px;min-height:76px}
 .axp-price b{font-weight:500;font-size:52px;line-height:1;letter-spacing:-.05em;font-variant-numeric:tabular-nums}
-.axp-price span{font-size:14px;color:var(--ax-dim)}
+.axp-price span{font-size:14px;color:var(--ax-dim);white-space:nowrap}
 .axp-bill{margin:6px 0 0;font-size:13px;color:var(--ax-faint)}
 .axp-opts{display:grid;gap:8px;margin-top:22px;padding-top:20px;border-top:1px solid var(--ax-line-l)}
 .axp-seats{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14px;font-weight:500}

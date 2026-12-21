@@ -205,29 +205,31 @@ PLANS = [
     # features as (icon, words), popular. Each line is something a buyer would pay for, as the app has it (plans.ts).
     ('Free', 0, None, 'For trying Omniscient with one teammate.', 'Up to 2 people', 'Start for free', SIGNUP, '',
      [('Check', 'A CRM that fills itself in from your email and calendar'),
-      ('Check', 'Email workflows from your own inbox, 500 emails a month'),
+      ('Check', '<b>Automation workflows</b> from your own inbox, 500 emails a month'),
       ('Check', 'Chrome extension to save a profile in one click'),
       ('Check', 'Up to 10,000 records')], False),
-    ('Sales', 40, 48, 'Your AI sales team. It finds warm leads and emails them for you.', None, 'Start free trial', SIGNUP, '',
+    ('Sales', 59, 71, 'Your AI sales team. It finds warm leads and emails them for you.', None, 'Start free trial', SIGNUP, '',
      [('Check', 'A CRM that fills itself in from your email and calendar, with no record limit'),
       ('Check', 'Chrome extension to save a profile in one click'),
       ('Check', '<b>Find leads by asking Otto</b>: 2,000 a month with verified work emails'),
       ('Check', '<b>2 agents</b> bringing you new warm leads every day'),
       ('Check', 'Mobile numbers for 50 leads a month'),
+      ('Check', '<b>Automation workflows</b> that send email, add LinkedIn steps and update records on their own'),
       ('Check', '<b>10,000 emails a month</b> from your own mailboxes, with every reply in one inbox'),
       ('Check', '<b>Meeting notes</b> and a follow-up draft after every call'),
       ('Check', '<b>Ask Otto</b> anything about your deals'),
-      ('Check', 'See which companies visit your website')], True),
-    ('Pro', 99, 119, 'For teams scaling outbound and coaching reps.', None, 'Start free trial', SIGNUP, '',
+      ('Check', '<b>Visitor identification</b> to see which companies visit your website')], True),
+    ('Pro', 199, 239, 'For teams scaling outbound and coaching reps.', None, 'Start free trial', SIGNUP, '',
      [('Check', 'A CRM that fills itself in from your email and calendar, with no record limit'),
       ('Check', 'Chrome extension to save a profile in one click'),
       ('Check', '<b>Find leads by asking Otto</b>: 10,000 a month with verified work emails'),
       ('Check', '<b>5 agents</b> bringing you new warm leads every day'),
       ('Check', 'Mobile numbers for 150 leads a month'),
+      ('Check', '<b>Automation workflows</b> that send email, add LinkedIn steps and update records on their own'),
       ('Check', '<b>50,000 emails a month</b> from your own mailboxes, with every reply in one inbox'),
       ('Check', '<b>Meeting notes</b> and a follow-up draft after every call'),
       ('Check', '<b>Ask Otto</b> anything about your deals'),
-      ('Check', 'See which companies visit your website'),
+      ('Check', '<b>Visitor identification</b> to see which companies visit your website'),
       ('Check', '<b>Deal reviews</b> with MEDDICC filled in from your calls'),
       ('Check', '<b>Manager mode</b> to coach every rep')], False),
     ('Enterprise', None, None, 'For large teams with custom volume and security.', 'Billed yearly', 'Talk to sales', DEMO, '',
@@ -259,7 +261,7 @@ def pricing_html(title='Plans that grow with your team', more=True):
     adds = ''.join(f'<div class="axp-addon"><span class="ax-ico">{ic(i, "i14")}</span><div><b>{n}</b><span>{d}</span></div><em>{p}</em></div>' for i, n, d, p in ADDONS)
     link = '<a href="/pricing/#compare">Compare every feature, plan by plan' + AR + '</a>' if more else ''
     return (f'<section class="axp" id="pricing"><div class="wrap">'
-            f'<div class="axp-head"><h2 class="ax-h2">{title}</h2><p class="ax-lede">Your AI sales team, from $40 a seat. Try Sales free for 14 days, no card needed.</p>'
+            f'<div class="axp-head"><h2 class="ax-h2">{title}</h2><p class="ax-lede">Your AI sales team, from $59 a seat. Try Sales free for 14 days, no card needed.</p>'
             f'<div class="axp-cycle" role="group" aria-label="Billing period"><button type="button" data-cycle="m" aria-pressed="false">Monthly</button>'
             f'<button type="button" data-cycle="y" aria-pressed="true">Yearly <span>Save 20%</span></button></div></div>'
             f'<div class="axp-grid">{cards}</div>'
@@ -274,7 +276,7 @@ GENERAL_FAQ = [
     ('How long does setup take?', 'Most teams are running the same afternoon. Connecting Gmail, Outlook, your calendar, Slack or HubSpot is one click each. No API keys.'),
     ('Can I bring my data from HubSpot or Salesforce?', 'Yes. Import from your old CRM or a CSV file. Omniscient finds duplicates and merges them, and you can undo any merge.'),
     ('Does Omniscient send messages on LinkedIn?', 'Never. LinkedIn steps go to the rep\'s To do and the rep sends them by hand. The Chrome extension only saves the page you are on when you click.'),
-    ('How does billing work?', 'You pay per seat. Sales is $40 and Pro is $99 a seat a month, billed yearly, and monthly billing costs 20% more. Free stays free for 2 people and 10,000 records.'),
+    ('How does billing work?', 'You pay per seat. Sales is $59 and Pro is $199 a seat a month, billed yearly, and monthly billing costs 20% more. Free stays free for 2 people and 10,000 records.'),
     ('Can I delete or export my data?', 'Yes. Everything you create can be deleted, and any list exports to CSV.'),
 ]
 

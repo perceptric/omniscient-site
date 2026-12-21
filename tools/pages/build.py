@@ -613,9 +613,10 @@ CMP = [
     ('Leads with verified work emails a month', 0, '2,000', '10,000', 'Custom'),
     ('Leads\' mobile numbers a month', 0, '50', '150', 'Custom'),
     ('Agents bringing you new warm leads every day', 0, '2', '5', 'Custom'),
-    ('Companies visiting your website', 0, 1, 1, 1),
+    ('Visitor identification: companies visiting your website', 0, 1, 1, 1),
     ('Chrome extension to save a profile in one click', 1, 1, 1, 1)]),
   ('Outreach', [
+    ('Automation workflows that run on their own', 1, 1, 1, 1),
     ('Emails a month from your own mailboxes', '500', '10,000', '50,000', 'Custom'),
     ('Every reply in one inbox', 1, 1, 1, 1)]),
   ('CRM', [
@@ -637,7 +638,7 @@ PRICING_FAQ = [
   ('How many people can the agents reach?', 'Sales includes 2 AI agents prospecting 24/7, 10,000 emails a month and 2,000 new contacts a month with verified emails. Pro raises that to 5 agents, 50,000 emails and 10,000 new contacts. Need more? Add volume on any paid plan.'),
   ('Where do the leads come from?', 'From 808M people in 249 countries. The agents find warm leads from buying signals, lookalikes of your best customers and the companies visiting your website, then add verified work emails.'),
   ('Which mailboxes send the emails?', 'Your own. Each rep connects their Gmail or Microsoft 365 mailbox and emails go out from it, so replies land where they already work.'),
-  ('Can I pay monthly?', 'Yes. Monthly billing costs 20% more: Sales is $48 and Pro is $119 a seat a month. Try Sales free for 14 days first, no card needed.'),
+  ('Can I pay monthly?', 'Yes. Monthly billing costs 20% more: Sales is $71 and Pro is $239 a seat a month. Try Sales free for 14 days first, no card needed.'),
   ('What does Enterprise add?', 'Custom agents and volume, SSO, SCIM and audit logs, and onboarding with our team. Talk to us and we will price it for your team.'),
   ('Does a bot join my calls?', 'Only if you want one. Omniscient reads the transcripts Google Meet, Zoom and Teams already create. The call recording add-on, $25 a seat a month, sends a notetaker when you would rather Omniscient record the call.'),
 ]
@@ -647,13 +648,13 @@ def pricing_page(s):
     rows = ''
     for g, items in CMP:
         rows += f'<tr class="grp"><th colspan="5">{g}</th></tr>' + ''.join(f'<tr><th>{n}</th>{cell(a)}{cell(b)}{cell(c)}{cell(d)}</tr>' for n, a, b, c, d in items)
-    table = (f'<div class="cmpt rv"><table><thead><tr><th></th><th>Free<small>$0</small></th><th class="pop">Sales<small>$40</small></th><th>Pro<small>$99</small></th><th>Enterprise<small>Custom</small></th></tr></thead><tbody>{rows}</tbody></table></div>')
+    table = (f'<div class="cmpt rv"><table><thead><tr><th></th><th>Free<small>$0</small></th><th class="pop">Sales<small>$59</small></th><th>Pro<small>$199</small></th><th>Enterprise<small>Custom</small></th></tr></thead><tbody>{rows}</tbody></table></div>')
     body = f'''<main id="top">
 <section class="phero">
   <canvas id="hsky" aria-hidden="true"></canvas>
   <div class="wrap">
     <span class="hpill"><span class="hp-new">Pricing</span><span class="hp-ic">{ic("Dollar")}</span>Per seat, Otto included</span>
-    <h1>Your AI sales team, from $40 a seat.</h1>
+    <h1>Your AI sales team, from $59 a seat.</h1>
     <p class="plede">AI agents find warm leads, write every email and draft every reply, on a CRM that fills itself. Start with a 14-day free trial of Sales.</p>
     <form class="hero-form" action="{SIGNUP}" novalidate>
       <label class="sr" for="hero-email">Work email</label>
@@ -668,7 +669,7 @@ def pricing_page(s):
 {industries_part('pricing')}{AX.faq_html(PRICING_FAQ, n=len(PRICING_FAQ))}
 {AX.end_html('Start free.', 'Pick a plan when it clicks.', '/pricing', tick=[t for t in AX.TICK if 'import' not in t])}</main>
 '''
-    out = shell_html(s, 'Pricing: Omniscient', 'Omniscient pricing per seat. Free for 2 people, Sales $40 and Pro $99 a seat a month billed yearly, Enterprise on request. Try Sales free for 14 days.', '/pricing/', body)
+    out = shell_html(s, 'Pricing: Omniscient', 'Omniscient pricing per seat. Free for 2 people, Sales $59 and Pro $199 a seat a month billed yearly, Enterprise on request. Try Sales free for 14 days.', '/pricing/', body)
     out = out.replace('<link rel="stylesheet" href="/assets/omni.css">', '<link rel="stylesheet" href="/assets/omni.css">\n<link rel="stylesheet" href="/assets/feature-demo.css">', 1)
     open(os.path.join(ROOT, 'pricing', 'index.html'), 'w').write(with_arrow(out))
 

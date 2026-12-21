@@ -26,7 +26,7 @@ Once you pick the one that fits how your team talks to buyers, every conversatio
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [Paid from $40 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [Paid from $59 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 Close | close.com | A sales CRM with built-in calling, email and SMS, plus Chloe and AI Agents | [$9 a month for 1 user, billed yearly](https://www.close.com/pricing) | Sales teams that sell by phone and email
 ```
 
@@ -142,11 +142,11 @@ Each Close plan adds to the one before it. This is the quickest way to see where
 
 Omniscient charges per seat, billed yearly, and monthly billing costs 20% more:
 
-![Omniscient plans a month, billed yearly: Free $0 for up to 2 people and 10,000 records, Sales $40 per seat, Pro $99 per seat and Enterprise priced on request, with call recording at $25 a seat](plans.svg "Omniscient plans a month, billed yearly")
+![Omniscient plans a month, billed yearly: Free $0 for up to 2 people and 10,000 records, Sales $59 per seat, Pro $199 per seat and Enterprise priced on request, with call recording at $25 a seat](plans.svg "Omniscient plans a month, billed yearly")
 
 For a team of 5 on yearly billing, the two compare like this:
 
-![What a team of 5 users pays a month on yearly billing: Close Essentials $175, Growth $495 and Scale $695, plus calling and SMS usage; Omniscient Sales $200 and Pro $495](team-cost.svg "A team of 5 users, billed yearly")
+![What a team of 5 users pays a month on yearly billing: Close Essentials $175, Growth $495 and Scale $695, plus calling and SMS usage; Omniscient Sales $295 and Pro $995](team-cost.svg "A team of 5 users, billed yearly")
 
 It's easy to look only at the plan price, but a few things can move the bill more:
 
@@ -206,7 +206,7 @@ That is why [Omniscient](/) stands out. It combines lead lists, a shared memory 
 Q: What is the main difference between Omniscient and Close?
 A: The main difference between Omniscient and Close is how each one fits the way you sell. Close is a sales CRM built around the phone, with calling, email and SMS on every plan and dialers on Growth and Scale. Omniscient is an agentic CRM built around meetings and email, where Otto finds leads, preps meetings, recaps calls and suggests deal updates with the quote behind each, all from one shared memory.
 Q: Is Omniscient cheaper than Close?
-A: Omniscient starts at $40 per seat a month billed yearly on Sales and $99 on Pro, and Enterprise is priced on request. Every paid seat includes the CRM's AI. Close Essentials is $35 per user a month, Growth $99 and Scale $139, billed yearly, with calling and SMS billed by use. Close Solo costs $9 a month for 1 user. For a team of 5 on yearly billing, Omniscient Pro and Close Growth both come to $495 a month, and Close calling and SMS are billed on top.
+A: Omniscient starts at $59 per seat a month billed yearly on Sales and $199 on Pro, and Enterprise is priced on request. Every paid seat includes the CRM's AI. Close Essentials is $35 per user a month, Growth $99 and Scale $139, billed yearly, with calling and SMS billed by use. Close Solo costs $9 a month for 1 user. For a team of 5 on yearly billing, Close Growth comes to $495 a month plus calling and SMS, and Omniscient Pro comes to $995, so Close costs less on seats. Omniscient's seat includes the CRM's AI and agents that find leads for you.
 Q: Does Close have a free plan?
 A: No, Close has no free plan. Every Close plan starts with a 14-day free trial with no credit card, and Close offers a 30-day money-back guarantee. Omniscient has a 14-day free trial of Sales with no credit card, plus a Free plan for up to 2 people and 10,000 records.
 Q: Does Omniscient have a phone dialer like Close?

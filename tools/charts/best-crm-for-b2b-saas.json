@@ -2,7 +2,7 @@
  {
   "file": "entry-prices.svg",
   "svgTitle": "First paid plan per seat a month for 10 B2B SaaS CRMs",
-  "desc": "The first paid plan for a team, per seat a month, as of November 2026. Freshsales Growth $9, billed yearly. Twenty Pro $9, billed yearly. monday CRM Basic $12, billed yearly, for 3 seats or more. HubSpot Sales Hub Starter from $20. Day AI Turbo $24, per agent, billed yearly. Salesforce Starter Suite $25, monthly or yearly. Salesflare Growth $29, billed yearly. Attio Plus $35 for each user after the first, billed yearly. Close Essentials $35, billed yearly. Omniscient Sales $40, billed yearly. Close Solo costs $9 for one user, and Clarify is priced by AI work with unlimited seats, free and then $50 a month. Pipedrive's and Zoho CRM's paid plans are on their sites.",
+  "desc": "The first paid plan for a team, per seat a month, as of November 2026. Freshsales Growth $9, billed yearly. Twenty Pro $9, billed yearly. monday CRM Basic $12, billed yearly, for 3 seats or more. HubSpot Sales Hub Starter from $20. Day AI Turbo $24, per agent, billed yearly. Salesforce Starter Suite $25, monthly or yearly. Salesflare Growth $29, billed yearly. Attio Plus $35 for each user after the first, billed yearly. Close Essentials $35, billed yearly. Omniscient Sales $59, billed yearly. Close Solo costs $9 for one user, and Clarify is priced by AI work with unlimited seats, free and then $50 a month. Pipedrive's and Zoho CRM's paid plans are on their sites.",
   "type": "bars",
   "label": "Pricing",
   "title": "First paid plan, per seat a month",
@@ -73,8 +73,8 @@
    {
     "label": "Omniscient Sales",
     "logo": "tryomniscient.com",
-    "value": 40,
-    "display": "$40",
+    "value": 59,
+    "display": "$59",
     "group": 1
    }
   ],

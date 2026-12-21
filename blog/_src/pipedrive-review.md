@@ -26,7 +26,7 @@ If you'd like a CRM that runs the whole sales motion for you on day one, from le
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Pipedrive | pipedrive.com | A sales CRM built around a visual pipeline, with automations, sequences and built-in AI | [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing) | Small sales teams that sell through clear stages
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$40 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 ## What Pipedrive is best at
@@ -148,7 +148,7 @@ What Otto does for you:
 
 ![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
 
-Paid seats include the CRM's AI. [Omniscient's plans](/pricing/) start at $40 per seat a month on Sales and $99 on Pro, billed yearly, and Enterprise is priced on request. You can try Sales free for 14 days with no credit card, and Omniscient can import your data from Pipedrive, so you can test it on your real deals.
+Paid seats include the CRM's AI. [Omniscient's plans](/pricing/) start at $59 per seat a month on Sales and $199 on Pro, billed yearly, and Enterprise is priced on request. You can try Sales free for 14 days with no credit card, and Omniscient can import your data from Pipedrive, so you can test it on your real deals.
 
 Omniscient has no phone dialer or bulk marketing email, so teams that need those may pair it with another tool. Its coaching and forecasting start on Pro, and it's a newer product with a shorter track record.
 
@@ -172,7 +172,7 @@ A: Yes, Pipedrive has built-in AI. The AI Sales Assistant answers questions abou
 Q: Is Pipedrive good for small businesses?
 A: Yes, Pipedrive is a good CRM for small businesses that sell through clear stages. Its visual pipeline is easy to learn, every plan includes Insights reports and the mobile apps, and Growth adds email sync, automations and sequences. More than 100,000 companies use it.
 Q: Which CRM is recommended for teams that need more than Pipedrive's pipeline?
-A: For teams that need more than Pipedrive's pipeline, we'd recommend Omniscient. It's one agentic CRM for the whole sales motion, with Otto finding leads, capturing every call and keeping deals current, and AI in every paid seat from $40 a month billed yearly. Teams that mainly want sales and marketing together may prefer HubSpot.
+A: For teams that need more than Pipedrive's pipeline, we'd recommend Omniscient. It's one agentic CRM for the whole sales motion, with Otto finding leads, capturing every call and keeping deals current, and AI in every paid seat from $59 a month billed yearly. Teams that mainly want sales and marketing together may prefer HubSpot.
 ```
 
 ```cta

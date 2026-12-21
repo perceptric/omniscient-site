@@ -26,7 +26,7 @@ When you pick the one that fits how you sell today and where you plan to grow, y
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [Paid from $40 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [Paid from $59 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 Salesforce | salesforce.com | A sales CRM platform with Agentforce agents, forecasting, Slack and a large app marketplace | [Free Suite at $0, Starter Suite at $25 per user a month](https://www.salesforce.com/sales/pricing/) | Growing and large companies that want a CRM they can shape to any process
 ```
 
@@ -137,11 +137,11 @@ Each Salesforce edition adds to the one before it. Here's the quickest way to se
 
 Omniscient charges per seat, billed yearly, and monthly billing costs 20% more:
 
-![Omniscient plans a month, billed yearly: Free $0 for up to 2 people and 10,000 records, Sales $40 per seat, Pro $99 per seat and Enterprise priced on request, with call recording at $25 a seat](plans.svg "Omniscient plans a month, billed yearly")
+![Omniscient plans a month, billed yearly: Free $0 for up to 2 people and 10,000 records, Sales $59 per seat, Pro $199 per seat and Enterprise priced on request, with call recording at $25 a seat](plans.svg "Omniscient plans a month, billed yearly")
 
 For a team of 5 on yearly billing, the two compare like this:
 
-![What a team of 5 users pays a month on yearly billing: Salesforce Starter Suite $125, Pro Suite $500 and Core $975; Omniscient Sales $200 and Pro $495](team-cost.svg "A team of 5 users, billed yearly")
+![What a team of 5 users pays a month on yearly billing: Salesforce Starter Suite $125, Pro Suite $500 and Core $975; Omniscient Sales $295 and Pro $995](team-cost.svg "A team of 5 users, billed yearly")
 
 A few things move the bill more than the edition price, so they're worth planning for:
 
@@ -199,7 +199,7 @@ That's why [Omniscient](/) stands out. It combines lead lists, a shared memory o
 Q: What is the main difference between Omniscient and Salesforce?
 A: The main difference between Omniscient and Salesforce is how much each one is built for you. Salesforce is a CRM platform that an admin or partner shapes to your process, with Agentforce agents paid by use. Omniscient is an agentic CRM that works on day one, where Otto finds leads, preps meetings, recaps calls and suggests deal updates with the quote behind each, all from one shared memory.
 Q: Is Omniscient cheaper than Salesforce?
-A: Omniscient starts at $40 per seat a month billed yearly on Sales and $99 on Pro, and Enterprise is priced on request. Every paid seat includes the CRM's AI. Salesforce Starter Suite is $25 per user a month, Pro Suite $100 and Core $195, with built-in AI starting on Core. For a team of 5 on yearly billing, Omniscient Pro comes to $495 a month and Salesforce Core to $975.
+A: Omniscient starts at $59 per seat a month billed yearly on Sales and $199 on Pro, and Enterprise is priced on request. Every paid seat includes the CRM's AI. Salesforce Starter Suite is $25 per user a month, Pro Suite $100 and Core $195, with built-in AI starting on Core. For a team of 5 on yearly billing, Omniscient Pro comes to $995 a month, about the same as Salesforce Core at $975, and Omniscient Sales comes to $295.
 Q: Does Salesforce have a free plan?
 A: Yes, Salesforce has a Free Suite at $0 that covers leads, accounts, contacts and opportunities, and every Sales Cloud edition has a free 30-day trial. Omniscient has a 14-day free trial of Sales with no credit card, plus a Free plan for up to 2 people and 10,000 records.
 Q: Can I move my data from Salesforce to Omniscient?
