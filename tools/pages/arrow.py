@@ -201,19 +201,35 @@ def bento_html(kicker, a, hl, rest, line, cards, ctas=None):
 
 # ---------------------------------------------------------------- pricing
 PLANS = [
-    # name, yearly, monthly (None: Free or Enterprise), line, price note, button, href, "Everything in" line, features, popular
+    # name, yearly, monthly (None: Free or Enterprise), line, price note, button, href, "Everything in" line,
+    # features as (icon, words), popular. Each line is something a buyer would pay for, as the app has it (plans.ts).
     ('Free', 0, None, 'For trying Omniscient with one teammate.', 'Up to 2 people', 'Start for free', SIGNUP, 'Get started with:',
-     ['A CRM that fills itself from email and calendar', '10,000 records', 'Chrome extension and phone app'], False),
+     [('Mail', 'A CRM that fills itself from your email and calendar'),
+      ('TableIcon', '10,000 records'),
+      ('Workflow', 'Email follow-ups from your own inbox, 500 a month'),
+      ('Globe', 'Chrome extension and phone app')], False),
     ('Sales', 40, 48, 'Your AI sales team. It finds warm leads and emails them for you.', None, 'Start free trial', SIGNUP, 'Everything in Free, and:',
-     ['<b>2 AI agents prospecting 24/7</b>', '<b>10,000 emails a month</b>', '<b>2,000 new contacts a month</b>, from 808M people in 249 countries',
-      'Verified work emails', 'Warm leads from buying signals and lookalikes', 'Website visitors identified',
-      'Otto writes every email and drafts every reply', '4 sending mailboxes included, set up for you'], True),
+     [('Bot', '<b>2 AI agents</b> finding warm leads every day'),
+      ('UserSearch', '<b>2,000 new contacts a month</b> with verified work emails, from 808M people in 249 countries'),
+      ('Chat', '<b>50 mobile numbers a month</b>'),
+      ('Mail', '<b>10,000 emails a month</b> from 4 sending mailboxes we set up for you'),
+      ('Radar', 'See which companies visit your website'),
+      ('Mic', 'Meeting notes, with the follow-up email drafted for you'),
+      ('StickyNote', 'A prep brief before every call'),
+      ('Dollar', 'Pipeline board and forecast'),
+      ('Sparkles', 'Ask Otto anything about your deals')], True),
     ('Pro', 99, 119, 'For teams scaling outbound and coaching reps.', None, 'Start free trial', SIGNUP, 'Everything in Sales, and:',
-     ['<b>5 AI agents prospecting 24/7</b>', '<b>50,000 emails a month</b>', '<b>10,000 new contacts a month</b>',
-      '10 sending mailboxes', 'Deal reviews and call coaching', 'Forecast from every call and email', 'MEDDICC filled in from calls',
-      '"Think harder" answers', 'Admin controls'], False),
+     [('Bot', '<b>5 AI agents</b> finding warm leads every day'),
+      ('UserSearch', '<b>10,000 new contacts a month</b>'),
+      ('Chat', '<b>150 mobile numbers a month</b>'),
+      ('Mail', '<b>50,000 emails a month</b> from 10 sending mailboxes'),
+      ('Scale', 'Deal reviews with MEDDICC filled in from calls'),
+      ('Users', 'Manager mode to see and coach every rep'),
+      ('Settings', 'Admin controls and roles')], False),
     ('Enterprise', None, None, 'For large teams with custom volume and security.', 'Billed yearly', 'Talk to sales', DEMO, 'Everything in Pro, and:',
-     ['Custom agents and volume', 'SSO, SCIM and audit logs', 'Onboarding with our team'], False),
+     [('Sliders', 'Custom agents and volume'),
+      ('Landmark', 'SSO, SCIM and audit logs'),
+      ('Handshake', 'Onboarding with our team')], False),
 ]
 
 ADDONS = [
@@ -226,7 +242,7 @@ ADDONS = [
 def pricing_html(title='Plans that grow with your team', more=True):
     cards = ''
     for name, y, m, line, note, b, href, inc, feats, pop in PLANS:
-        li = ''.join(f'<li>{ic("Check", "i14")}<span>{f}</span></li>' for f in feats)
+        li = ''.join(f'<li>{ic(i, "i14")}<span>{f}</span></li>' for i, f in feats)
         if m:
             price = f'<div class="axp-price"><b data-y="{y}" data-m="{m}">${y}</b><span>per seat a month</span></div><p class="axp-bill" data-y="Billed yearly" data-m="Billed monthly">Billed yearly</p>'
         else:

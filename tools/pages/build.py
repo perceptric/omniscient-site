@@ -608,30 +608,31 @@ def build_chrome(s):
 
 # ---------- the Pricing page, in the same style ----------
 CMP = [
-  ('Prospecting', [
-    ('AI agents prospecting 24/7', 0, '2', '5', 'Custom'),
-    ('Emails a month', 0, '10,000', '50,000', 'Custom'),
-    ('New contacts with verified emails a month', 0, '2,000', '10,000', 'Custom'),
+  ('Finding leads', [
+    ('AI agents finding warm leads every day', 0, '2', '5', 'Custom'),
+    ('New contacts with verified work emails a month', 0, '2,000', '10,000', 'Custom'),
+    ('Mobile numbers a month', 0, '50', '150', 'Custom'),
     ('People to search, in 249 countries', 0, '808M', '808M', '808M'),
-    ('Verified work emails', 0, 1, 1, 1),
     ('Warm leads from buying signals and lookalikes', 0, 1, 1, 1),
-    ('Website visitors identified', 0, 1, 1, 1)]),
+    ('Companies visiting your website', 0, 1, 1, 1)]),
   ('Outreach', [
-    ('Otto writes every email and drafts every reply', 0, 1, 1, 1),
+    ('Emails a month', '500', '10,000', '50,000', 'Custom'),
     ('Sending mailboxes, set up for you', 0, '4', '10', 'Custom'),
-    ('Unified inbox', 1, 1, 1, 1)]),
+    ('Email follow-ups drafted for you', 0, 1, 1, 1),
+    ('Every reply in one inbox', 1, 1, 1, 1)]),
   ('CRM', [
     ('Fills itself from email and calendar', 1, 1, 1, 1),
     ('Records', '10,000', 'No limit', 'No limit', 'No limit'),
     ('People in the workspace', '2', 'No limit', 'No limit', 'No limit'),
+    ('Meeting notes and prep briefs', 0, 1, 1, 1),
+    ('Pipeline board and forecast', 0, 1, 1, 1),
+    ('Ask Otto about your deals', 0, 1, 1, 1),
     ('Chrome extension and phone app', 1, 1, 1, 1)]),
   ('Coaching', [
-    ('Deal reviews and call coaching', 0, 0, 1, 1),
-    ('Forecast from every call and email', 0, 0, 1, 1),
-    ('MEDDICC filled in from calls', 0, 0, 1, 1),
-    ('"Think harder" answers', 0, 0, 1, 1)]),
+    ('Deal reviews with MEDDICC filled in from calls', 0, 0, 1, 1),
+    ('Manager mode to see and coach every rep', 0, 0, 1, 1)]),
   ('Admin and security', [
-    ('Admin controls', 0, 0, 1, 1),
+    ('Admin controls and roles', 0, 0, 1, 1),
     ('SSO, SCIM and audit logs', 0, 0, 0, 1),
     ('Onboarding with our team', 0, 0, 0, 1)]),
 ]
