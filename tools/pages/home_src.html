@@ -2196,14 +2196,27 @@ function drawFig(f, T){
   const el=document.querySelector('.swap'); if(!el) return;
   const words=el.dataset.words.split('|'); let i=0;
   const make=(w,cls)=>{ const s=document.createElement('span'); s.textContent=w; if(cls) s.className=cls; el.appendChild(s); return s; };
-  make(words[0],'on');
+  let cur=make(words[0],'on'), fadeIn=0;
   if(reduce) return;
-  setInterval(()=>{
-    const old=el.querySelector('.on'); i=(i+1)%words.length;
+  // Only `cur` is ever shown. Background tabs bunch timers up, so every tick first clears any leftover phrase
+  // and a pending fade-in, and the fade-in only applies to the phrase that is still current.
+  const tick=()=>{
+    if(document.hidden) return;
+    clearTimeout(fadeIn);
+    el.querySelectorAll('span').forEach(s=>{ if(s!==cur) s.remove(); });
     // the old phrase fades out first, then the new one fades in, so two phrases never blur over each other
-    if(old){ old.classList.remove('on'); setTimeout(()=>old.remove(),700); }
-    const nw=make(words[i]); setTimeout(()=>nw.classList.add('on'),520);
-  },4200);
+    const old=cur; old.classList.remove('on'); setTimeout(()=>old.remove(),700);
+    i=(i+1)%words.length; const nw=cur=make(words[i]);
+    fadeIn=setTimeout(()=>{ if(nw===cur) nw.classList.add('on'); },520);
+  };
+  setInterval(tick,4200);
+  // back on the tab: show the current phrase alone, with nothing half-faded
+  document.addEventListener('visibilitychange',()=>{
+    if(document.hidden) return;
+    clearTimeout(fadeIn);
+    el.querySelectorAll('span').forEach(s=>{ if(s!==cur) s.remove(); });
+    cur.classList.add('on');
+  });
 })();
 
 
