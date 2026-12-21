@@ -611,7 +611,7 @@ CMP = [
   ('Finding leads', [
     ('AI agents finding warm leads every day', 0, '2', '5', 'Custom'),
     ('New contacts with verified work emails a month', 0, '2,000', '10,000', 'Custom'),
-    ('Mobile numbers a month', 0, '50', '150', 'Custom'),
+    ('Leads\' mobile numbers a month', 0, '50', '150', 'Custom'),
     ('People to search, in 249 countries', 0, '808M', '808M', '808M'),
     ('Warm leads from buying signals and lookalikes', 0, 1, 1, 1),
     ('Companies visiting your website', 0, 1, 1, 1)]),
