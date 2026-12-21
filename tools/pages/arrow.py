@@ -208,17 +208,17 @@ PLANS = [
       ('Automation workflows', 'Workflows send email, add LinkedIn steps and update records on their own.'),
       ('Chrome extension', 'Save a profile from any page in one click.'),
       ('500 emails a month', 'Sent from your own Gmail or Microsoft 365 mailbox.'),
-      ('10,000 records', 'People and companies together, for up to 2 people.')], False),
+      ('10,000 records', 'People and companies together, for up to 2 people.'),
+      ('MCP access', 'Connect Claude, ChatGPT or Cursor to your CRM in one click.')], False),
     ('Sales', 59, 71, 'Your AI sales team. It finds warm leads and emails them for you.', None, 'Start free trial', SIGNUP, '',
      [('Self-filling CRM', 'Every email, meeting and contact lands on the right record, with no typing.'),
       ('Automation workflows', 'Workflows send email, add LinkedIn steps and update records on their own.'),
       ('Chrome extension', 'Save a profile from any page in one click.'),
       ('10,000 emails a month', 'Sent from your own Gmail or Microsoft 365 mailboxes, with every reply in one inbox.'),
       ('2,000 leads a month', 'Find leads by asking Otto, from 808M people in 249 countries, with verified work emails.'),
-      ('2 AI agents', 'Each agent finds new warm leads every day for you to approve.'),
       ('50 mobile numbers a month', 'Mobile numbers for the leads you choose.'),
       ('Meeting notes', 'A brief before each call, then notes and a follow-up draft after it.'),
-      ('Ask Otto', 'Ask anything about your deals, with answers quoted from your emails and calls.'),
+      ('MCP access', 'Connect Claude, ChatGPT or Cursor to your CRM in one click.'),
       ('Visitor identification', 'See which companies visit your website.')], True),
     ('Pro', 199, 239, 'For teams scaling outbound and coaching reps.', None, 'Start free trial', SIGNUP, '',
      [('Self-filling CRM', 'Every email, meeting and contact lands on the right record, with no typing.'),
@@ -226,16 +226,15 @@ PLANS = [
       ('Chrome extension', 'Save a profile from any page in one click.'),
       ('50,000 emails a month', 'Sent from your own Gmail or Microsoft 365 mailboxes, with every reply in one inbox.'),
       ('10,000 leads a month', 'Find leads by asking Otto, from 808M people in 249 countries, with verified work emails.'),
-      ('5 AI agents', 'Each agent finds new warm leads every day for you to approve.'),
       ('150 mobile numbers a month', 'Mobile numbers for the leads you choose.'),
       ('Meeting notes', 'A brief before each call, then notes and a follow-up draft after it.'),
-      ('Ask Otto', 'Ask anything about your deals, with answers quoted from your emails and calls.'),
+      ('MCP access', 'Connect Claude, ChatGPT or Cursor to your CRM in one click.'),
       ('Visitor identification', 'See which companies visit your website.'),
       ('Deal reviews', 'MEDDICC filled in from your calls, so you can see what each deal still needs.'),
       ('Manager mode', "See every rep's pipeline and coach them.")], False),
     ('Enterprise', None, None, 'For large teams with custom volume and security.', 'Billed yearly', 'Talk to sales', DEMO, '',
      [('Everything in Pro', None),
-      ('Custom volume', 'Agents, leads and emails sized for your team.'),
+      ('Custom volume', 'Leads and emails sized for your team.'),
       ('SSO and audit logs', 'SSO, SCIM and audit logs for your security team.'),
       ('Onboarding', 'Setup and training with our team.')], False),
 ]
@@ -294,7 +293,7 @@ def faq_html(items, n=7):
 
 # ---------------------------------------------------------------- the closing panel
 TICK = ['808M+ professional profiles', '130M validated work emails', '249 countries', 'Gmail and Outlook', 'Zoom, Google Meet and Teams',
-        'WhatsApp Business', 'Slack', 'HubSpot and Salesforce import', 'Claude, ChatGPT and Cursor over MCP', 'REST API and webhooks', 'AI agents in every paid seat']
+        'WhatsApp Business', 'Slack', 'HubSpot and Salesforce import', 'Claude, ChatGPT and Cursor over MCP', 'REST API and webhooks', 'Visitor identification']
 
 
 def end_html(a, b, path, line='Start with a 14-day free trial of Sales. No card needed.', tick=None):

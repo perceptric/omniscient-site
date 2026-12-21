@@ -612,7 +612,6 @@ CMP = [
     ('Find leads by asking Otto, from 808M people in 249 countries', 0, 1, 1, 1),
     ('Leads with verified work emails a month', 0, '2,000', '10,000', 'Custom'),
     ('Leads\' mobile numbers a month', 0, '50', '150', 'Custom'),
-    ('Agents bringing you new warm leads every day', 0, '2', '5', 'Custom'),
     ('Visitor identification: companies visiting your website', 0, 1, 1, 1),
     ('Chrome extension to save a profile in one click', 1, 1, 1, 1)]),
   ('Outreach', [
@@ -624,6 +623,7 @@ CMP = [
     ('Records', '10,000', 'No limit', 'No limit', 'No limit'),
     ('People in the workspace', '2', 'No limit', 'No limit', 'No limit'),
     ('Ask Otto anything about your deals', 0, 1, 1, 1),
+    ('MCP access for Claude, ChatGPT and Cursor', 1, 1, 1, 1),
     ('Meeting notes and follow-up drafts', 0, 1, 1, 1),
     ('Pipeline board and forecast', 0, 1, 1, 1)]),
   ('Teams', [
@@ -635,7 +635,7 @@ CMP = [
 PRICING_FAQ = [
   ('Do I have to leave my current CRM?', 'No. Connect your inbox and calendar and run Omniscient next to it. When you are ready, we move your companies, people, deals and notes over from your old CRM for you.'),
   ('What do I get on Free?', 'Free is $0 for as long as you like, for up to 2 people and 10,000 records. It includes a CRM that fills itself in from your email and calendar, workflows that send 500 emails a month from your own inbox, and the Chrome extension. Finding leads, the agents and Ask Otto come with Sales.'),
-  ('How many people can the agents reach?', 'Sales includes 2 AI agents prospecting 24/7, 10,000 emails a month and 2,000 new contacts a month with verified emails. Pro raises that to 5 agents, 50,000 emails and 10,000 new contacts. Need more? Add volume on any paid plan.'),
+  ('How many people can I reach?', 'Sales includes 10,000 emails and 2,000 new leads a month with verified work emails. Pro raises that to 50,000 emails and 10,000 leads. If you need more, you can add volume on any paid plan.'),
   ('Where do the leads come from?', 'From 808M people in 249 countries. The agents find warm leads from buying signals, lookalikes of your best customers and the companies visiting your website, then add verified work emails.'),
   ('Which mailboxes send the emails?', 'Your own. Each rep connects their Gmail or Microsoft 365 mailbox and emails go out from it, so replies land where they already work.'),
   ('Can I pay monthly?', 'Yes. Monthly billing costs 20% more: Sales is $71 and Pro is $239 a seat a month. Try Sales free for 14 days first, no card needed.'),
@@ -655,7 +655,7 @@ def pricing_page(s):
   <div class="wrap">
     <span class="hpill"><span class="hp-new">Pricing</span><span class="hp-ic">{ic("Dollar")}</span>Per seat, Otto included</span>
     <h1>Your AI sales team, from $59 a seat.</h1>
-    <p class="plede">AI agents find warm leads, write every email and draft every reply, on a CRM that fills itself. Start with a 14-day free trial of Sales.</p>
+    <p class="plede">Find warm leads, email them from your own mailboxes and see every reply, on a CRM that fills itself in. Try Sales free for 14 days.</p>
     <form class="hero-form" action="{SIGNUP}" novalidate>
       <label class="sr" for="hero-email">Work email</label>
       <input id="hero-email" name="email" type="email" autocomplete="email" placeholder="Work email" required>
