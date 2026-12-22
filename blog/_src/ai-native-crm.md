@@ -88,7 +88,7 @@ Here's what happens after a discovery call (the first real sales conversation wi
 - **The call lands on the deal.** Notes, action items and the transcript from Zoom, Google Meet or Teams attach to the right opportunity.
 - **Otto suggests updates with proof.** Stage, amount and next step changes each come with the customer's words behind them.
 - **Nothing changes until you accept.** Every suggestion waits in the Suggestions inbox, and you can undo any of it.
-- **Anyone can ask.** A manager asks [Otto](/product/ask-otto/) how the deal is going and gets an answer with the quote and date behind each fact.
+- **Anyone can ask.** A manager asks [Otto](/product/ask-ai/) how the deal is going and gets an answer with the quote and date behind each fact.
 
 ## How AI-Native CRMs Charge for AI
 
@@ -126,7 +126,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Lead lists from a plain description of your buyer](/product/find-leads/)
 - [Deal updates with the customer's words](/product/meetings/)
-- [Answers with the quote behind each fact](/product/ask-otto/)
+- [Answers with the quote behind each fact](/product/ask-ai/)
 - [Skills keep every rep's work consistent](/product/skills/)
 - [AI included in every seat](/pricing/)
 

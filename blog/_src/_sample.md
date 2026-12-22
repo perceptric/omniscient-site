@@ -22,7 +22,7 @@ A callout is a short framed note, one or two sentences long.
 
 Bulleted lists use square bullets:
 
-- One item with a [link](/product/ask-otto/)
+- One item with a [link](/product/ask-ai/)
 - A second item that runs long enough to wrap onto a second line on a phone, so the indent can be checked
   - A nested item
 - A third item

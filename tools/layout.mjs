@@ -21,7 +21,8 @@ export function applyLayout(html) {
   }
   // Every page gets the Hairline layer: the figures in the menus and the figure band under each hero.
   // data-src names the library, so it gets the same ?v= stamp and the module can import it lazily.
-  if (!html.includes("/assets/hairline-site.js") && html.includes("</head>")) {
+  // The pages from tools/site/build.py bring their own figures (assets/web.js).
+  if (!html.includes("/assets/hairline-site.js") && !html.includes("/assets/web.js") && html.includes("</head>")) {
     html = html.replace("</head>", `<link rel="stylesheet" href="/assets/hairline-site.css">\n<script type="module" src="/assets/hairline-site.js" data-src="/assets/hairline.js"></script>\n</head>`);
   }
   return html

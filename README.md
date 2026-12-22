@@ -8,7 +8,14 @@ The app itself lives at app.tryomniscient.com. This repo is only the marketing s
 
 | Path | What |
 |---|---|
-| `index.html` | The home page. Written by `tools/pages/build.py` from `tools/pages/home_src.html` (its CSS, scripts, icons and hero): the hero, then the shared parts below. Edit `home_src.html`, not `index.html`. |
+| `index.html`, `product/`, `solutions/`, `for/`, `integrations/`, `developers/`, `security/`, `pricing/` | The home page and every landing page. Written by `tools/site/build.py`, so edit the source, never the built file. |
+| `tools/site/pages/<path>.html` | The source of each landing page: a `title:` and a `description:` line, a line of `---`, then the page's HTML. The file path is the URL (`product/meetings.html` becomes `/product/meetings/`, `index.html` is the home page). |
+| `tools/site/nav.html`, `tools/site/footer.html`, `tools/site/icons.html` | The menu, the footer and the icons of the landing pages. Each page gets only the icons it uses. The blog and legal pages use `partials/` instead, so change a menu link in both places. |
+| `assets/web.css`, `assets/web-scenes.css`, `assets/web.js` | The landing pages' styles and motion: menus, the pinned walk-through (each stage plays its product scene), the people around the globe, the line figures, the pause button and the home page form, which opens the app's sign-up page with the email filled in. |
+| `assets/web-figures.js`, `assets/web-hairline.js`, `assets/web-globe.js` | The Hairline line figures and the globe the landing pages load. |
+| `assets/app-demo.html`, `assets/app-demo.css`, `assets/app-demo.js` | The clickable sample app (Northwind) in the home page hero and near the top of most pages, shown in an iframe. The part after `#` opens a screen: `#companies`, `#deals`, `#mt:m1`, `#co:stripe`, `#wf:w1` or `#ask=<question>`. |
+| `assets/img/web/`, `assets/logos/web/` | Photos (Unsplash and Pexels, free to use) and logos for the landing pages. |
+| `tools/pages/` | The old landing page builder, retired in December 2026 and kept for reference. |
 | `privacy/index.html`, `terms/index.html` | Privacy and Terms. One folder per page. The URL is the folder path. |
 | `404.html` | Page not found. |
 | `partials/head.html` | Icons, fonts and the shared CSS. |
@@ -16,10 +23,7 @@ The app itself lives at app.tryomniscient.com. This repo is only the marketing s
 | `assets/base.css` | Brand tokens, reset, type, tags, buttons, the header with the Product and Resources menus, the phone menu, footer, reading pages. |
 | `assets/home4.css`, `assets/home4.js` | The home page (`docs/home-v4.md`): the agentic hero with a live Scout search, the four-tools scene, the four parts (Prospect, Unify, Close, Sign and renew) and the Omniscience band. |
 | `assets/home.css`, `assets/home.js` | The old home page's styles, still used by `pricing/`, `security/` and the product pages' shots. |
-| `pricing/index.html` | Pricing in the new style, written by `tools/pages/build.py` (plans from the home page, the comparison in `CMP`, questions in `PRICING_FAQ`). |
-| `security/index.html` | Security in the new style, written by `tools/pages/build.py` from `tools/pages/content_company.py`. |
 | `assets/img/founders/` | Founder photos for the home page's lead list, from Wikimedia Commons (credited under the list). |
-| `product/<page>/`, `integrations/`, `developers/`, `for/<team>/` | The product pages (Omniscience, Data model, Clean data, Meetings, Email sync, Ask Otto, Find leads, Skills, Knowledge, Workflows, Chrome extension, MCP), Integrations, Developers and the five team pages. Written by `tools/pages/build.py` from the copy in `tools/pages/content_*.py`: run `python3 tools/pages/build.py`, then `node tools/layout.mjs`. They share `assets/omni.css` and `assets/omni.js`, which the build cuts from `tools/pages/home_src.html`, so they always match the home page. Below the hero every page uses the same parts, after Arrowsterr's home page: the pinned tab section, the bento, pricing, questions and the closing panel. Every landing page except the `/for/` team pages also gets "Powering the world's best GTM teams" before the questions: one tab per industry (SaaS, Agencies, Legal, Local services, Financial services, Recruiting) with its own scene and sample workspace (`industries_html` in `arrow.py`, copy and scenes in `INDUSTRIES` in `content_arrow.py`). The home page also keeps its persona section (`#teams`, one person per team asking Otto, the "Customers" link in the menu), cut from `home_src.html` and placed between the pinned tabs and the bento. Markup in `tools/pages/arrow.py`, copy and scenes per page in `tools/pages/content_arrow.py`, styles and motion in `assets/arrow.css` and `assets/arrow.js`. Add `?flat` to a page's address to see every tab stacked. The old `/product/crm/`, `/product/automation/` and `/product/contract-management/` redirect to Omniscience, Workflows and Ask Otto. |
 | `assets/img/people/` | Portraits used in the product shots, from Unsplash (free to use, credited in the footer). |
 | `assets/site.js` | Opens and closes the menus, the phone menu, the header line on scroll and scroll reveals. |
 | `assets/scenes.js`, `assets/scenes.css` | Scenes: small product screens in HTML and CSS that play step by step. A part with `data-at="n"` comes in at step n and one with `data-off="n"` leaves; `data-t` lists the wait before each step. The Product and Resources menus' scenes (written in `partials/header.html`; the product ones are shown again on the product pages' other-product cards) play while the menu is open and loop on the hovered card; product page scenes and the home page's four security scenes play once in view and again on hover or tap. Transform and opacity only; reduced motion shows the last frame. |
@@ -34,11 +38,13 @@ The app itself lives at app.tryomniscient.com. This repo is only the marketing s
 
 ## Editing
 
-- **A page:** edit its `index.html` between `<!-- header:end -->` and `<!-- footer:start -->`.
+- **A landing page:** edit its file in `tools/site/pages/`, then run `python3 tools/site/build.py` and `node tools/layout.mjs`.
+- **A legal page:** edit its `index.html` between `<!-- header:end -->` and `<!-- footer:start -->`.
 - **Header, footer, icons or fonts:** edit the file in `partials/`, then run `node tools/layout.mjs`.
 - **CSS or JS:** edit the file in `assets/`, then run `node tools/layout.mjs`. It adds `?v=<hash>` to each CSS and JS
   link, so browsers fetch the new file.
-- **New page:** copy a page folder, change the content and the tags under `<!-- head:end -->`
+- **New landing page:** add a file under `tools/site/pages/`, link it in `tools/site/nav.html` and `tools/site/footer.html`, then run both commands.
+- **New legal page:** copy a page folder, change the content and the tags under `<!-- head:end -->`
   (title, description, canonical, og tags), then run `node tools/layout.mjs`. It adds the page to `sitemap.xml`.
 - **Blog post:** write `blog/_src/<slug>.md` and build it. See "Blog" below.
 - **Privacy or Terms:** edit the text in `privacy/index.html` or `terms/index.html` and change the

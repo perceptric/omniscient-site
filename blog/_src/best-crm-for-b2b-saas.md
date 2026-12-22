@@ -74,7 +74,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Website forms and webhooks for demo requests](/product/find-leads/)
 - [Call notes with MEDDICC and BANT](/product/meetings/)
-- [Answers with the quote behind each fact](/product/ask-otto/)
+- [Answers with the quote behind each fact](/product/ask-ai/)
 - [Skills keep every rep's work consistent](/product/skills/)
 - [AI included in every seat](/pricing/)
 

@@ -74,7 +74,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Pipeline board, forecast and custom objects](/product/data-model/)
 - [Imports from Salesforce, HubSpot, Attio and Pipedrive](/integrations/)
-- [Answers with the quote behind each fact](/product/ask-otto/)
+- [Answers with the quote behind each fact](/product/ask-ai/)
 - [Skills keep every rep's work consistent](/product/skills/)
 - [AI included in every seat](/pricing/)
 

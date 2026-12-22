@@ -81,7 +81,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Gmail and Outlook sync with replies to answer first](/product/email-sync/)
 - [Suggests deal updates from every meeting](/product/meetings/)
-- [Answers with the quote behind each fact](/product/ask-otto/)
+- [Answers with the quote behind each fact](/product/ask-ai/)
 - [Builds lead lists from a plain description](/product/find-leads/)
 - [AI included in every seat](/pricing/)
 

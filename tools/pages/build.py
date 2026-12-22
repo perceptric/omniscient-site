@@ -1,7 +1,11 @@
 # Builds the product, integration, developer and team pages in the home page's style.
 # Shared look: assets/omni.css and assets/omni.js are cut from index.html, so they always match the home page.
 # Run: python3 tools/pages/build.py [batch ...]   then: node tools/layout.mjs
+# RETIRED in December 2026: the pages now come from tools/site/build.py. This file stays for reference. Running it would
+# overwrite the live pages with the old design, so it stops here unless you pass --old-design.
 import os, re, sys, html
+if '--old-design' not in sys.argv: sys.exit('These pages are built by tools/site/build.py now. Run: python3 tools/site/build.py')
+sys.argv.remove('--old-design')
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 sys.path.insert(0, os.path.dirname(__file__))
 from ui import ic, blogo, LOGOS

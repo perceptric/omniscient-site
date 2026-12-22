@@ -74,7 +74,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Every email and meeting captured](/product/email-sync/)
 - [Lead lists from a plain description](/product/find-leads/)
-- [Answers with the quote behind each fact](/product/ask-otto/)
+- [Answers with the quote behind each fact](/product/ask-ai/)
 - [Skills keep every answer consistent](/product/skills/)
 - [AI included in every seat](/pricing/)
 

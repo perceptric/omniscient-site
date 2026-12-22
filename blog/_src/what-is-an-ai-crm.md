@@ -119,7 +119,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Email, calendar and call notes on the right record](/product/email-sync/)
 - [Meeting briefs before calls and recaps after](/product/meetings/)
-- [Answers with the quote behind each fact](/product/ask-otto/)
+- [Answers with the quote behind each fact](/product/ask-ai/)
 - [Skills keep every rep's work consistent](/product/skills/)
 - [AI included in every seat](/pricing/)
 

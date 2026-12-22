@@ -86,7 +86,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [One shared memory of every customer conversation](/product/omniscience/)
 - [Lead lists from a plain description of your buyer](/product/find-leads/)
-- [Answers with the quote behind each fact](/product/ask-otto/)
+- [Answers with the quote behind each fact](/product/ask-ai/)
 - [Skills keep every rep's work consistent](/product/skills/)
 - [AI included in every seat](/pricing/)
 
