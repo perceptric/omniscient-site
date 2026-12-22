@@ -47,8 +47,8 @@ Never shrink Omniscient to one feature ("answers with quotes", "a CRM that fills
 14-day free trial, no credit card. Per seat a month, billed yearly (monthly billing costs 20% more). No Free plan and no seat discounts.
 
 - **Growth:** $39 a seat a month billed yearly ($47 monthly). For small teams starting to reach new buyers. A CRM that fills itself in, email campaigns that send themselves, up to 5,000 emails a month, 100 new leads a month, AI notes from every meeting, saving LinkedIn profiles in one click, and the CRM inside ChatGPT and Claude.
-- **Pro:** $59 a seat a month billed yearly ($71 monthly). Most popular. For teams that want a steady flow of new leads. Everything in Growth plus 2,000 new leads a month, 50 mobile numbers a month, up to 10,000 emails a month, the companies visiting your website, and the pipeline board and sales forecast.
-- **Enterprise:** $129 a seat a month billed yearly ($155 monthly). For larger teams that need more volume and coaching. Everything in Pro plus 10,000 new leads a month, 150 mobile numbers a month, up to 50,000 emails a month, AI deal reviews from calls, coaching every rep from one view, and SSO, SCIM and audit logs.
+- **Pro:** $59 a seat a month billed yearly ($71 monthly). Most popular. For teams that want a steady flow of new leads. Everything in Growth plus 2,000 new leads a month, up to 10,000 emails a month, the companies visiting your website, and the pipeline board and sales forecast.
+- **Enterprise:** $129 a seat a month billed yearly ($155 monthly). For larger teams that need more volume and coaching. Everything in Pro plus 10,000 new leads a month, up to 50,000 emails a month, AI deal reviews from calls, coaching every rep from one view, and SSO, SCIM and audit logs.
 - **Add-ons:** call recording with a notetaker in Meet, Zoom and Teams, $25 a seat a month; more emails and contacts past the plan's monthly limits, priced by volume.
 
 For a team of 5, Growth is $195 a month, Pro is $295 and Enterprise is $645, billed yearly. Check /pricing/ before each post; if it differs from this, use /pricing/ and log it in docs/blog-checks.md.

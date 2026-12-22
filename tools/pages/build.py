@@ -610,7 +610,6 @@ def build_chrome(s):
 CMP = [
   ('Find new customers', [
     ('New leads you can find each month, with verified work emails', '100', '2,000', '10,000'),
-    ('Mobile numbers for your leads each month', 0, '50', '150'),
     ('See which companies visit your website', 0, 1, 1),
     ('Save LinkedIn profiles in one click', 1, 1, 1)]),
   ('Reach out', [
