@@ -25,7 +25,7 @@ Never shrink Omniscient to one feature ("answers with quotes", "a CRM that fills
 
 - Headline: "The Agentic CRM for Modern Brands" (on the homepage the last two words swap: Modern, Ambitious, Future-proof or Forward-thinking, then Brands, Agencies or SaaS).
 - Pick line: "Pick Omniscient if you want one agentic CRM for your whole sales motion, from finding leads to closing deals, with Otto doing the busy work."
-- ```tools row: `Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $40 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion`
+- ```tools row: `Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion`
 - "What you want next" table cell: "One CRM for the whole sales motion, from the first lead to the closed deal".
 
 ## Facts you may state
@@ -44,19 +44,18 @@ Never shrink Omniscient to one feature ("answers with quotes", "a CRM that fills
 
 ## Pricing (state exactly)
 
-14-day free trial of Sales, no credit card. Per seat a month, billed yearly (monthly billing costs 20% more). No seat discounts.
+14-day free trial, no credit card. Per seat a month, billed yearly (monthly billing costs 20% more). No Free plan and no seat discounts.
 
-- **Free:** $0, for up to 2 people and 10,000 records. A CRM that fills itself from email and calendar, the Chrome extension and the phone app.
-- **Sales:** $40 a seat a month billed yearly ($48 monthly). Most popular. 2 AI agents prospecting 24/7, 10,000 emails a month, 2,000 new contacts a month from 808M people in 249 countries, verified work emails, warm leads from buying signals and lookalikes, website visitors identified, Otto writes every email and drafts every reply, 4 sending mailboxes included and warmed.
-- **Pro:** $99 a seat a month billed yearly ($119 monthly). Everything in Sales plus 5 AI agents, 50,000 emails a month, 10,000 new contacts a month, 10 sending mailboxes, deal reviews and call coaching, forecast from every call and email, MEDDICC filled in from calls, "Think harder" answers and admin controls.
-- **Enterprise:** custom price (talk to sales). Everything in Pro plus custom agents and volume, SSO, SCIM and audit logs, and onboarding with our team.
-- **Add-ons:** call recording with a notetaker in Meet, Zoom and Teams, $25 a seat a month; more mailboxes, $5 each a month; more emails and contacts, priced by volume.
+- **Growth:** $39 a seat a month billed yearly ($47 monthly). For small teams starting to reach new buyers. A CRM that fills itself in, email campaigns that send themselves, up to 5,000 emails a month, 100 new leads a month, AI notes from every meeting, saving LinkedIn profiles in one click, and the CRM inside ChatGPT and Claude.
+- **Pro:** $59 a seat a month billed yearly ($71 monthly). Most popular. For teams that want a steady flow of new leads. Everything in Growth plus 2,000 new leads a month, 50 mobile numbers a month, up to 10,000 emails a month, the companies visiting your website, and the pipeline board and sales forecast.
+- **Enterprise:** $129 a seat a month billed yearly ($155 monthly). For larger teams that need more volume and coaching. Everything in Pro plus 10,000 new leads a month, 150 mobile numbers a month, up to 50,000 emails a month, AI deal reviews from calls, coaching every rep from one view, and SSO, SCIM and audit logs.
+- **Add-ons:** call recording with a notetaker in Meet, Zoom and Teams, $25 a seat a month; more emails and contacts past the plan's monthly limits, priced by volume.
 
-For a team of 5, Sales is $200 a month and Pro is $495, billed yearly. Check /pricing/ before each post; if it differs from this, use /pricing/ and log it in docs/blog-checks.md.
+For a team of 5, Growth is $195 a month, Pro is $295 and Enterprise is $645, billed yearly. Check /pricing/ before each post; if it differs from this, use /pricing/ and log it in docs/blog-checks.md.
 
 ## Honest trade-offs you may use
 
-No phone dialer (Close fits phone teams). No bulk marketing email (HubSpot fits). Prospecting and outreach start on Sales; coaching and forecasting start on Pro. Newer product with a shorter track record.
+No phone dialer (Close fits phone teams). No bulk marketing email (HubSpot fits). Lead finding and outreach start on Growth; the pipeline forecast starts on Pro, and coaching on Enterprise. Newer product with a shorter track record.
 
 ## Never say
 
