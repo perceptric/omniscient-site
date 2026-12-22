@@ -1,0 +1,113 @@
+[
+ {
+  "file": "pricing.svg",
+  "svgTitle": "Copper and Omniscient prices a month, billed yearly",
+  "desc": "Prices per seat a month, billed yearly. Copper: Basic $23 with up to 2,500 contacts; Professional $59 with up to 15,000 contacts, workflow automation and bulk email; Business $99 with unlimited contacts, email series and custom reports. Omniscient: Growth $39 with a CRM that fills itself in, email campaigns, 5,000 emails and 100 new leads a month; Pro $59 with 2,000 new leads and 10,000 emails a month, website visitors and the forecast; Enterprise $129 with 10,000 new leads and 50,000 emails a month, deal reviews, SSO and audit logs. From copper.com/pricing and tryomniscient.com/pricing, December 2026.",
+  "type": "plans",
+  "label": "Pricing",
+  "title": "A month, billed yearly",
+  "head": [
+   "Plan",
+   "Price",
+   "Details"
+  ],
+  "rows": [
+   {
+    "name": "Basic",
+    "logo": "copper.com",
+    "price": "$23",
+    "unit": "/ seat",
+    "note": "Up to 2,500 contacts, pipelines and projects"
+   },
+   {
+    "name": "Professional",
+    "logo": "copper.com",
+    "price": "$59",
+    "unit": "/ seat",
+    "note": "Up to 15,000 contacts, workflows and bulk email"
+   },
+   {
+    "name": "Business",
+    "logo": "copper.com",
+    "price": "$99",
+    "unit": "/ seat",
+    "note": "Unlimited contacts, email series and custom reports"
+   },
+   {
+    "name": "Growth",
+    "logo": "tryomniscient.com",
+    "price": "$39",
+    "unit": "/ seat",
+    "note": "Self-filling CRM, email campaigns, 5,000 emails and 100 leads a month"
+   },
+   {
+    "name": "Pro",
+    "logo": "tryomniscient.com",
+    "price": "$59",
+    "unit": "/ seat",
+    "note": "2,000 leads and 10,000 emails a month, website visitors and the forecast"
+   },
+   {
+    "name": "Enterprise",
+    "logo": "tryomniscient.com",
+    "price": "$129",
+    "unit": "/ seat",
+    "note": "10,000 leads, 50,000 emails, deal reviews, SSO and audit logs"
+   }
+  ],
+  "foot": "From copper.com/pricing and tryomniscient.com/pricing, December 2026."
+ },
+ {
+  "file": "team-cost.svg",
+  "type": "bars",
+  "label": "Team of 5",
+  "title": "What a team of 5 pays a month",
+  "svgTitle": "What a team of 5 pays a month on yearly billing",
+  "desc": "What a team of 5 users pays a month on yearly billing: Copper Basic $115, Professional $295 and Business $495; Omniscient Growth $195, Pro $295 and Enterprise $645. From copper.com/pricing and tryomniscient.com/pricing, December 2026.",
+  "rows": [
+   {
+    "label": "Copper Basic",
+    "logo": "copper.com",
+    "value": 115,
+    "display": "$115",
+    "group": 1
+   },
+   {
+    "label": "Copper Professional",
+    "logo": "copper.com",
+    "value": 295,
+    "display": "$295",
+    "group": 1
+   },
+   {
+    "label": "Copper Business",
+    "logo": "copper.com",
+    "value": 495,
+    "display": "$495",
+    "group": 1
+   },
+   {
+    "label": "Omniscient Growth",
+    "logo": "tryomniscient.com",
+    "value": 195,
+    "display": "$195",
+    "group": 2
+   },
+   {
+    "label": "Omniscient Pro",
+    "logo": "tryomniscient.com",
+    "value": 295,
+    "display": "$295",
+    "group": 2
+   },
+   {
+    "label": "Omniscient Enterprise",
+    "logo": "tryomniscient.com",
+    "value": 645,
+    "display": "$645",
+    "group": 2
+   }
+  ],
+  "foot": "Per seat prices times 5, billed yearly."
+ }
+]

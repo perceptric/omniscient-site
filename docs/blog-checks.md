@@ -455,3 +455,12 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - folk prices are labeled "Billed yearly"; monthly prices weren't read.
 - Freshsales: "Freddy intent scores" became contact scoring on Pro, as the plan page shows. Attio's startup discount answer is collapsed on its page, so that pro came out.
 - Less Annoying CRM: calendar logging and the daily follow-up email weren't on the pricing page, so the entry now says email logging.
+
+## Omniscient vs Copper (2026-12-22)
+
+- Omniscient prices: the omniscient-positioning skill still lists Free, Sales $40, Pro $99 and Enterprise (custom), while /pricing/ today shows Growth $39, Pro $59 and Enterprise $129 a seat a month billed yearly, with no Free plan and a 14-day trial. The post uses /pricing/. The skill needs updating.
+- /pricing/ lists 50 and 150 mobile numbers a month on Pro and Enterprise. The owner asked on December 19 to drop mobile numbers from pricing, so the post leaves them out.
+- Copper's pricing page says "Start free, no credit card required" without a trial length, so the post gives no number of days.
+- Copper's AI email template writer and rewriter aren't tied to a plan on its pricing page, so the post names them without a plan.
+- Copper's pricing page lists no call recording or call notes of its own, only calling apps (JustCall, RingCentral); the post says so.
+- No ratings in this post (versus posts carry none).
