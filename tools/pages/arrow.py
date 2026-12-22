@@ -283,7 +283,7 @@ TICK = ['808M+ professional profiles', '130M validated work emails', '249 countr
         'WhatsApp Business', 'Slack', 'HubSpot and Salesforce import', 'Claude, ChatGPT and Cursor over MCP', 'REST API and webhooks', 'Visitor identification']
 
 
-def end_html(a, b, path, line='Start with a 14-day free trial of Sales. No card needed.', tick=None):
+def end_html(a, b, path, line='Start with a 14-day free trial of Pro. No card needed.', tick=None):
     # The terminal: Claude Code adds Omniscient's MCP server, signs in, then asks a question. The server address is real.
     lines = [
         ('cmd', f'claude mcp add --transport http omniscient {MCP_URL}'),
@@ -307,7 +307,7 @@ def end_html(a, b, path, line='Start with a 14-day free trial of Sales. No card 
             f'<div class="axe-bar" aria-hidden="true"><span><i class="axe-live"></i>Live</span><span>tryomniscient.com{path}</span><span>v2026.12</span></div>'
             f'<div class="axe-grid"><div class="axe-copy"><p class="axe-tag">Ready when you are</p><h2>{a} <span>{b}</span></h2><p class="axe-p">{line}</p>'
             f'<div class="ax-ctas">{btn("Start free", SIGNUP, "light")}{btn("Book a demo", DEMO, "ghost", arrow=False)}</div>'
-            f'<dl class="axe-stats"><div><dt>Profiles to search</dt><dd>808M+</dd></div><div><dt>Countries</dt><dd>249</dd></div><div><dt>Free trial of Sales</dt><dd>14 days</dd></div></dl></div>'
+            f'<dl class="axe-stats"><div><dt>Profiles to search</dt><dd>808M+</dd></div><div><dt>Countries</dt><dd>249</dd></div><div><dt>Free trial of Pro</dt><dd>14 days</dd></div></dl></div>'
             # The right side is a Hairline figure (Settle): crooked tiles that click into a tree. assets/hairline-site.js mounts it.
             f'<div class="axe-stage" data-hl-fig="settle" aria-hidden="true"><i class="axe-orb axe-orb--1"></i><i class="axe-orb axe-orb--2"></i><i class="axe-orb axe-orb--3"></i>'
             f'<i class="axe-glow"></i><div class="axe-fig"></div></div></div>'

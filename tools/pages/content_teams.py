@@ -33,7 +33,7 @@ dict(slug='for/founders',
     ('Mail', 'Follow-ups on time', 'Drafts after every call, sent by you.')]),
   faq=[('Is Omniscient a fit before we have a sales team?', 'Yes. Founders use Omniscient to run sales themselves, then add their first reps to the same workspace.'),
        ('How long does setup take?', 'Most founders are running the same afternoon. Connect Gmail and your calendar, import your list, and Otto takes it from there.'),
-       ('Will it send emails for me?', 'Yes, on Sales. Your prospecting agents find warm leads, you approve them, and a workflow sends the emails Otto wrote from your mailboxes. Replies wait in your inbox with a draft ready.'),
+       ('Will it send emails for me?', 'Yes, on Pro. Your prospecting agents find warm leads, you approve them, and a workflow sends the emails Otto wrote from your mailboxes. Replies wait in your inbox with a draft ready.'),
        ('What does it cost?', 'There is a free plan, and paid plans are per seat. See pricing on the home page.')],
   rel=['product/ask-otto', 'product/find-leads', 'product/meetings']),
 

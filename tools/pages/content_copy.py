@@ -313,7 +313,7 @@ COPY = {
     ('Users', 'Ready to scale', 'Add your first reps to the same workspace.')]),
   faq=[("Is Omniscient a fit before we hire salespeople?", "Yes. Founders run sales in Omniscient themselves, then add their first reps to the same workspace when they're ready."),
        ("How long does setup take?", "Most founders are up and running the same afternoon. Connect Gmail and your calendar, import your list, and Otto takes it from there."),
-       ("Will it send emails for me?", "Yes, on Sales. Your prospecting agents find warm leads, you approve them, and a workflow sends the emails Otto wrote from your mailboxes. Replies wait in your inbox with a draft ready."),
+       ("Will it send emails for me?", "Yes, on Pro. Your prospecting agents find warm leads, you approve them, and a workflow sends the emails Otto wrote from your mailboxes. Replies wait in your inbox with a draft ready."),
        ("What does it cost?", "Plans start at $39 a seat a month, billed yearly, and you can try Omniscient free for 14 days with no card.")]),
 
 'for/sales': dict(
