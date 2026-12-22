@@ -1,0 +1,90 @@
+[
+ {
+  "file": "pricing.svg",
+  "svgTitle": "How Monaco and Omniscient charge",
+  "desc": "How Monaco and Omniscient charge. Monaco: a $10,000 upfront commit buys 1,000,000 credits at one cent each, then monthly billing for what you use, with unlimited users and agents and no platform fee. Omniscient, per seat a month billed yearly: Growth $39 with a CRM that fills itself in, email campaigns, 5,000 emails and 100 new leads a month; Pro $59 with 2,000 new leads and 10,000 emails a month, website visitors and the forecast; Enterprise $129 with 10,000 new leads and 50,000 emails a month, deal reviews, SSO and audit logs. From monaco.com/pricing and tryomniscient.com/pricing, December 2026.",
+  "type": "plans",
+  "label": "Pricing",
+  "title": "How each one charges",
+  "head": [
+   "Plan",
+   "Price",
+   "Details"
+  ],
+  "rows": [
+   {
+    "name": "Upfront commit",
+    "logo": "monaco.com",
+    "price": "$10,000",
+    "note": "1,000,000 credits at one cent, unlimited users and agents"
+   },
+   {
+    "name": "After the credits",
+    "logo": "monaco.com",
+    "price": "Usage",
+    "note": "Billed monthly for what you use, no lock-in"
+   },
+   {
+    "name": "Growth",
+    "logo": "tryomniscient.com",
+    "price": "$39",
+    "unit": "/ seat",
+    "note": "Self-filling CRM, email campaigns, 5,000 emails and 100 leads a month"
+   },
+   {
+    "name": "Pro",
+    "logo": "tryomniscient.com",
+    "price": "$59",
+    "unit": "/ seat",
+    "note": "2,000 leads and 10,000 emails a month, website visitors and the forecast"
+   },
+   {
+    "name": "Enterprise",
+    "logo": "tryomniscient.com",
+    "price": "$129",
+    "unit": "/ seat",
+    "note": "10,000 leads, 50,000 emails, deal reviews, SSO and audit logs"
+   }
+  ],
+  "foot": "From monaco.com/pricing and tryomniscient.com/pricing, December 2026. Omniscient prices are billed yearly."
+ },
+ {
+  "file": "start-cost.svg",
+  "svgTitle": "What it takes to start",
+  "desc": "What it takes to start: Monaco begins with a $10,000 upfront commit in credits, which it says covers roughly the first three months for most customers; a team of 5 pays $7,740 for a full year on Omniscient Enterprise, $3,540 on Omniscient Pro and $2,340 on Omniscient Growth, billed yearly. From monaco.com/pricing and tryomniscient.com/pricing, December 2026.",
+  "type": "bars",
+  "label": "Getting started",
+  "title": "What you pay to begin",
+  "rows": [
+   {
+    "label": "Monaco",
+    "logo": "monaco.com",
+    "value": 10000,
+    "display": "$10,000",
+    "group": 1
+   },
+   {
+    "label": "Omniscient Enterprise, team of 5",
+    "logo": "tryomniscient.com",
+    "value": 7740,
+    "display": "$7,740",
+    "group": 1
+   },
+   {
+    "label": "Omniscient Pro, team of 5",
+    "logo": "tryomniscient.com",
+    "value": 3540,
+    "display": "$3,540",
+    "group": 1
+   },
+   {
+    "label": "Omniscient Growth, team of 5",
+    "logo": "tryomniscient.com",
+    "value": 2340,
+    "display": "$2,340",
+    "group": 1
+   }
+  ],
+  "foot": "Monaco: upfront commit in credits, then usage billed monthly once they run out. Omniscient: a full year, billed yearly."
+ }
+]

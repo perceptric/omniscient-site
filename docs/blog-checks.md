@@ -464,3 +464,11 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - Copper's AI email template writer and rewriter aren't tied to a plan on its pricing page, so the post names them without a plan.
 - Copper's pricing page lists no call recording or call notes of its own, only calling apps (JustCall, RingCentral); the post says so.
 - No ratings in this post (versus posts carry none).
+
+## Omniscient vs Monaco: Which AI CRM Wins? (2027) (omniscient-vs-monaco, 2026-12-22)
+
+- Monaco: monaco.com, /pricing, /product and /company read today. $10,000 upfront commit for 1,000,000 credits at one cent, then monthly usage with no lock-in; no seats or platform fee; unlimited users and agents; forward-deployed AE and GTM strategy support. The pricing FAQ now shows the $10,000 "covers roughly the first three months" for most customers. Investors (Benchmark, Founders Fund, Greenoaks, Human Capital) are logo alt text on /company; Sam Blond is listed as "Fmr. CRO Brex, Zenefits".
+- No trial is offered on monaco.com; it starts with "Request demo", so the post says it starts with a demo call.
+- How to export data out of Monaco isn't stated on monaco.com; the move steps say to ask the Monaco account executive.
+- No G2 rating: G2 returned 403.
+- Omniscient: /pricing/ read today matches the positioning skill (Growth $39, Pro $59, Enterprise $129, 14-day trial, no mobile numbers listed). Workflow stop on reply isn't in the positioning facts, so the post says workflows stop when a meeting is booked.
