@@ -45,11 +45,7 @@ A HubSpot CRM alternative solves this.
 - **A steady AI budget:** Some plans include AI in the seat price, so a busy month needs no extra credits.
 - **One shared memory:** Every email, meeting and call lands on the right company, person and deal, so your team and AI agents read from one place.
 
-<<<<<<< Updated upstream
-![Price per seat a month on yearly billing, on each alternative's first paid plan for a team: Freshsales Growth $9, monday CRM Basic $12 with a 3 seat minimum, EngageBay Basic $14.99, Copper Basic $23, Salesflare Growth $29, Close Essentials $35 and Omniscient Growth $39, next to HubSpot Sales Hub Professional at $90 to $100 plus a $1,500 onboarding fee. Not shown: Pipedrive and Zoho CRM, Attio, folk, Nutshell and Less Annoying CRM.](seat-prices.svg)
-=======
-![Price per seat a month on yearly billing, on each alternative's first paid plan for a team: Freshsales Growth $9, monday CRM Basic $12 with a 3 seat minimum, EngageBay Basic $13.79, Zoho CRM Standard $14, Copper Basic $23, folk Standard $24, Salesflare Growth $29, Close Essentials $35 and Omniscient Sales $40, next to HubSpot Sales Hub Professional at $90 to $100 plus a $1,500 onboarding fee. Not shown: Pipedrive, Attio, Nutshell and Less Annoying CRM.](seat-prices.svg)
->>>>>>> Stashed changes
+![Price per seat a month on yearly billing, on each alternative's first paid plan for a team: Freshsales Growth $9, monday CRM Basic $12 with a 3 seat minimum, EngageBay Basic $13.79, Zoho CRM Standard $14, Copper Basic $23, folk Standard $24, Salesflare Growth $29, Close Essentials $35 and Omniscient Growth $39, next to HubSpot Sales Hub Professional at $90 to $100 plus a $1,500 onboarding fee. Not shown: Pipedrive, Attio, Nutshell and Less Annoying CRM.](seat-prices.svg)
 
 ## 13 Best HubSpot CRM Alternatives in 2027!
 
@@ -89,11 +85,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - [Captures every email, meeting and call](/product/email-sync/)
 - [Answers with the quote behind each fact](/product/ask-otto/)
 - [Skills keep every rep's work consistent](/product/skills/)
-<<<<<<< Updated upstream
 - [AI included in every seat](/pricing/)
-=======
-- [2 AI agents prospecting in every Sales seat](/pricing/)
->>>>>>> Stashed changes
 
 **Cons**
 
@@ -425,18 +417,7 @@ Less Annoying CRM is a simple HubSpot CRM alternative built for small businesses
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-<<<<<<< Updated upstream
 Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
-Pipedrive | pipedrive.com | 4.5/5 | Clear visual pipeline board | [See pricing](https://www.pipedrive.com/en/pricing)
-Zoho CRM | zoho.com | 4.3/5 | Free edition for 3 users | [See pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
-monday CRM | monday.com | 4.7/5 | Sales on monday.com boards | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)
-Freshsales | freshsales.io | 4.5/5 | Phone, email and chat | [$9/user/month billed annually](https://www.freshworks.com/crm/pricing/)
-EngageBay | engagebay.com | Not rated | Marketing and sales together | [$14.99/user/month billed annually](https://www.engagebay.com/pricing)
-Nutshell | nutshell.com | Not rated | AI call and meeting notes | [$13/user/month](https://www.nutshell.com/pricing)
-Close | close.com | 4.7/5 | Built-in calling and Power Dialer | [$9/month billed annually](https://www.close.com/pricing)
-Salesflare | salesflare.com | 4.7/5 | Automatic capture from your inbox | [$29/user/month billed annually](https://salesflare.com/pricing)
-=======
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$40/seat/month billed annually](/pricing/)
 Pipedrive | pipedrive.com | Not rated | Clear visual pipeline board | [See pricing](https://www.pipedrive.com/en/pricing)
 Zoho CRM | zoho.com | Not rated | Free edition for 3 users | [$14/user/month billed annually](https://www.zoho.com/crm/zohocrm-pricing.html)
 monday CRM | monday.com | Not rated | Sales on monday.com boards | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)
@@ -445,7 +426,6 @@ EngageBay | engagebay.com | Not rated | Marketing and sales together | [$13.79/u
 Nutshell | nutshell.com | Not rated | AI call and meeting summaries | [$13/user/month](https://www.nutshell.com/pricing)
 Close | close.com | Not rated | Built-in calling and Power Dialer | [$9/month billed annually](https://www.close.com/pricing)
 Salesflare | salesflare.com | Not rated | Automatic capture from your inbox | [$29/user/month billed annually](https://salesflare.com/pricing)
->>>>>>> Stashed changes
 Attio | attio.com | Not rated | Your own objects and fields | [$40/month, then $35/user/month billed annually](https://attio.com/pricing)
 Copper | copper.com | Not rated | Works inside Gmail | [$23/seat/month billed annually](https://www.copper.com/pricing)
 folk | folk.app | Not rated | LinkedIn capture for your network | [$24/user/month billed annually](https://www.folk.app/pricing)
