@@ -443,3 +443,15 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - Apollo.io and folk monthly prices weren't read (toggle text not captured), so the post gives yearly prices. folk Enterprise is "starting price, annual billing only".
 - Attio Ultra's workspace price wasn't in the rendered text today ("Includes 5 seats, annual billing", then $189 a seat), so the post gives only the seat price.
 - Re-read today and unchanged: Attio Plus and Pro, Clarify, Close, Monaco ($10,000 upfront commit).
+
+## hubspot-crm-alternatives (refresh, December 20, 2026)
+
+- No ratings: G2 returned 403 today, so every rating block was removed and the recap table reads "Not rated".
+- Pipedrive's pricing page returned 403, so its prices stay "See pricing". Its cons now use what its feature pages show (LeadBooster add-on, Marketplace apps); "every seat is billed" and the LinkedIn Marketplace app were not confirmed and came out.
+- HubSpot's free plan no longer shows a 1,000 contact limit on the pricing page, so it came out of the text and chart. Starter shows $7 for new customers next to $20; the post keeps "from $20 with lower prices for new customers". The HubSpot for Startups 90% offer wasn't shown, so the post says only that it has offers for Seed and Series A.
+- Zoho CRM now shows edition prices (Standard $14/$20, Professional $23/$35, Enterprise $40/$50); "free migration help from HubSpot" became "free onboarding", since the page shows Free Onboarding. "Zia" isn't named on the page, so it reads "AI agents".
+- EngageBay's yearly Basic is $13.79 ($14.99 monthly); the old post said $14.99 billed annually.
+- Nutshell now has a fifth plan at $79 (name not shown) and includes email marketing in every plan; the add-on con now says advanced email marketing reporting. The page doesn't label its prices yearly or monthly.
+- folk prices are labeled "Billed yearly"; monthly prices weren't read.
+- Freshsales: "Freddy intent scores" became contact scoring on Pro, as the plan page shows. Attio's startup discount answer is collapsed on its page, so that pro came out.
+- Less Annoying CRM: calendar logging and the daily follow-up email weren't on the pricing page, so the entry now says email logging.

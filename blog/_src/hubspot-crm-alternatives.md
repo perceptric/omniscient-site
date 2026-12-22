@@ -2,11 +2,11 @@
 title: "13 Best HubSpot CRM Alternatives in 2027"
 slug: hubspot-crm-alternatives
 target_keyword: "hubspot crm alternatives"
-meta_description: "The 13 best HubSpot CRM alternatives in 2027 for small sales teams, from Omniscient to Pipedrive and Zoho CRM, with ratings, pros, cons and today's prices."
+meta_description: "The 13 best HubSpot CRM alternatives in 2027, from Omniscient to Pipedrive and Zoho CRM, with pros, cons and December 2026 prices for small sales teams."
 type: alternatives
 topic: crm
 updated: 2026-12-20
-summary: "13 HubSpot CRM alternatives for 2027, led by Omniscient, with a rating, pros, cons and prices for each, plus a recap table to help you compare."
+summary: "13 HubSpot CRM alternatives for 2027, led by Omniscient, with pros, cons and current prices for each, plus a recap table to compare them."
 ---
 
 # 13 Best HubSpot CRM Alternatives in 2027
@@ -36,7 +36,7 @@ Some add a built-in agent that drafts follow-ups and suggests deal updates from 
 
 HubSpot is a great fit for teams that start free and want marketing and sales on one record. As a small team grows, though, the next step can feel big. The free CRM covers 2 users. [Sales Hub Professional](https://www.hubspot.com/pricing/sales), where sequences and forecasting start, costs $90 to $100 per seat a month plus a $1,500 onboarding fee.
 
-![HubSpot Sales Hub plans and what each adds. Free: $0, up to 2 users and 1,000 contacts, with HubSpot branding on emails. Starter: from $20 a seat a month, with lower prices for new customers and 500 HubSpot Credits a month. Professional: $90 to $100 a seat a month, with sequences, forecasting and 3,000 credits, plus a $1,500 onboarding fee paid once. Enterprise: from $150 a seat a month, with 5,000 credits, plus a $3,500 onboarding fee paid once.](hubspot-plans.svg)
+![HubSpot Sales Hub plans and what each adds. Free: $0, up to 2 users, with HubSpot branding. Starter: from $20 a seat a month, with lower prices for new customers and 500 HubSpot Credits a month. Professional: $90 to $100 a seat a month, with sequences, forecasting and 3,000 credits, plus a $1,500 onboarding fee paid once. Enterprise: from $150 a seat a month, with 5,000 credits, plus a $3,500 onboarding fee paid once.](hubspot-plans.svg)
 
 A HubSpot CRM alternative solves this.
 
@@ -45,11 +45,15 @@ A HubSpot CRM alternative solves this.
 - **A steady AI budget:** Some plans include AI in the seat price, so a busy month needs no extra credits.
 - **One shared memory:** Every email, meeting and call lands on the right company, person and deal, so your team and AI agents read from one place.
 
+<<<<<<< Updated upstream
 ![Price per seat a month on yearly billing, on each alternative's first paid plan for a team: Freshsales Growth $9, monday CRM Basic $12 with a 3 seat minimum, EngageBay Basic $14.99, Copper Basic $23, Salesflare Growth $29, Close Essentials $35 and Omniscient Growth $39, next to HubSpot Sales Hub Professional at $90 to $100 plus a $1,500 onboarding fee. Not shown: Pipedrive and Zoho CRM, Attio, folk, Nutshell and Less Annoying CRM.](seat-prices.svg)
+=======
+![Price per seat a month on yearly billing, on each alternative's first paid plan for a team: Freshsales Growth $9, monday CRM Basic $12 with a 3 seat minimum, EngageBay Basic $13.79, Zoho CRM Standard $14, Copper Basic $23, folk Standard $24, Salesflare Growth $29, Close Essentials $35 and Omniscient Sales $40, next to HubSpot Sales Hub Professional at $90 to $100 plus a $1,500 onboarding fee. Not shown: Pipedrive, Attio, Nutshell and Less Annoying CRM.](seat-prices.svg)
+>>>>>>> Stashed changes
 
 ## 13 Best HubSpot CRM Alternatives in 2027!
 
-Here's the full list, so you can find the one that fits your team. Prices are from each vendor's site in November 2026, and ratings are from Capterra.
+Here's the full list, so you can find the one that fits your team. Prices are from each vendor's site in December 2026.
 
 ### HubSpot CRM Alternatives: Quick Match
 
@@ -85,7 +89,11 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - [Captures every email, meeting and call](/product/email-sync/)
 - [Answers with the quote behind each fact](/product/ask-otto/)
 - [Skills keep every rep's work consistent](/product/skills/)
+<<<<<<< Updated upstream
 - [AI included in every seat](/pricing/)
+=======
+- [2 AI agents prospecting in every Sales seat](/pricing/)
+>>>>>>> Stashed changes
 
 **Cons**
 
@@ -101,27 +109,23 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 2. Pipedrive
 
-```rating
-4.5 | Capterra | https://www.capterra.com/p/132666/Pipedrive/reviews/
-```
-
 **Overview**
 
-Pipedrive is one of the most widely used HubSpot CRM alternatives for small sales teams that plan their week around a pipeline. Its AI Sales Assistant predicts which deals you're likely to win and suggests which leads to focus on. Nova, its meeting assistant, comes with every plan and writes a brief before each call, then drafts CRM updates for you to review. This makes it a common choice for teams that want a clear pipeline more than marketing tools.
+Pipedrive is one of the most widely used HubSpot CRM alternatives for small sales teams that plan their week around a pipeline. Its AI Sales Assistant predicts each deal's chance of winning and recommends the next best step. Nova, its meeting assistant, comes with every plan: it builds a brief before each call, records and transcribes the call, and keeps the CRM up to date. This makes it a common choice for teams that want a clear pipeline more than marketing tools.
 
 **Pros**
 
 - Clear, visual pipeline board
 - Nova meeting assistant on every plan
 - More than 500 integrations
-- MCP server for ChatGPT and Claude
+- AI win predictions for every deal
 - 14-day free trial, no credit card
 
 **Cons**
 
-- Every seat is billed, assigned or not
-- LeadBooster lead capture is an add-on below Premium
-- LinkedIn capture needs a Marketplace app
+- LeadBooster lead capture is a paid add-on
+- Less focus on finding new leads than agentic CRMs
+- Several tools come through Marketplace apps
 
 **Pricing**
 
@@ -129,20 +133,16 @@ Pipedrive is one of the most widely used HubSpot CRM alternatives for small sale
 
 ### 3. Zoho CRM
 
-```rating
-4.3 | Capterra | https://www.capterra.com/p/155928/Zoho-CRM/reviews/
-```
-
 **Overview**
 
-Zoho CRM is one of the most established HubSpot CRM alternatives for small teams that want to start free and grow with one vendor. Its free edition covers 3 users with contact management, workflow automation and up to 10 email templates. Paid editions add calling, several pipelines, sales forecasting and AI agents from Zia. A key strength is free migration help for teams moving off HubSpot, which makes it attractive for teams partway through a switch.
+Zoho CRM is one of the most established HubSpot CRM alternatives for small teams that want to start free and grow with one vendor. Its free edition covers 3 users with contact management, workflow automation and custom email templates. Standard adds built-in calling, several pipelines and sales forecasting, and Professional adds AI agents. A key strength is free onboarding help, which makes it attractive for teams partway through a switch.
 
 **Pros**
 
 - Contact management and workflow automation
 - Sales forecasting from the Standard edition
-- Zia AI agents on Professional
-- Free migration help from HubSpot
+- AI agents on Professional
+- Free onboarding help
 - Free plan for up to 3 users
 
 **Cons**
@@ -154,17 +154,15 @@ Zoho CRM is one of the most established HubSpot CRM alternatives for small teams
 **Pricing**
 
 - Free: $0/month, up to 3 users
-- Standard, Professional and Enterprise: [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- Standard: [$14/user/month billed annually](https://www.zoho.com/crm/zohocrm-pricing.html) or $20/user/month billed monthly
+- Professional: $23/user/month billed annually or $35/user/month billed monthly
+- Enterprise: $40/user/month billed annually or $50/user/month billed monthly
 
 ### 4. monday CRM
 
-```rating
-4.7 | Capterra | https://www.capterra.com/p/245800/Monday-CRM/reviews/
-```
-
 **Overview**
 
-monday CRM is a strong HubSpot CRM alternative for teams that already run their projects on monday.com boards. You shape pipelines, contacts and automations around your own process. Its AI plans add agents that source leads, prep you for meetings and take meeting notes. A key strength is one platform from the first lead to the work after a deal closes, which makes it attractive for teams that want sales and delivery on the same boards.
+monday CRM is a strong HubSpot CRM alternative for teams that already run their projects on monday.com boards. You shape pipelines, contacts and automations around your own process, and its plans add AI agents and an AI notetaker. A key strength is one platform from the first lead to the work after a deal closes, which makes it attractive for teams that want sales and delivery on the same boards.
 
 **Pros**
 
@@ -189,18 +187,14 @@ monday CRM is a strong HubSpot CRM alternative for teams that already run their 
 
 ### 5. Freshsales
 
-```rating
-4.5 | Capterra | https://www.capterra.com/p/155563/Freshsales/reviews/
-```
-
 **Overview**
 
-Freshsales is a practical HubSpot CRM alternative for startups and small businesses that want phone, email and chat in one CRM at a low seat price. Freddy, its AI, gives each lead an intent score and points reps to the deals that need attention. A key strength is a low entry price with all three channels included, which makes it attractive for teams that want calls in the CRM from day one.
+Freshsales is a practical HubSpot CRM alternative for startups and small businesses that want phone, email and chat in one CRM at a low seat price. Pro adds contact scoring, deal insights and sales sequences, so reps know which deals need attention. A key strength is a low entry price with all three channels included, which makes it attractive for teams that want calls in the CRM from day one.
 
 **Pros**
 
 - Phone, email and chat on Growth
-- Freddy AI intent scores for every lead
+- Contact scoring on Pro
 - Sales sequences and deal insights on Pro
 - Kanban view of the pipeline
 - 14-day free trial
@@ -235,33 +229,34 @@ EngageBay is a budget-friendly HubSpot CRM alternative that helps startups and s
 
 - Free plan contact limits can feel tight
 - More marketing-focused than agentic sales CRMs
-- Contact limits can feel tight on Basic
+- AI conversations come in monthly allowances
 
 **Pricing**
 
 - Free: $0/month for up to 15 users, 250 contacts
-- Basic: [$14.99/user/month billed annually](https://www.engagebay.com/pricing)
-- Growth and Pro: [See EngageBay's pricing](https://www.engagebay.com/pricing)
+- Basic: [$13.79/user/month billed annually](https://www.engagebay.com/pricing) or $14.99/user/month billed monthly
+- Growth: $59.79/user/month billed annually or $64.99/user/month billed monthly
+- Pro: $110.39/user/month billed annually or $119.99/user/month billed monthly
 
 ### 7. Nutshell
 
 **Overview**
 
-Nutshell is a practical HubSpot CRM alternative for small businesses that want their pipeline and their email marketing from one vendor. Its AI takes notes on your calls and meetings and files them on the right lead. Pro adds 5 pipelines, sales automation and AI recaps with next steps. A key strength is free support and data migration during the trial, which makes it attractive for teams that want help with the switch.
+Nutshell is a practical HubSpot CRM alternative for small businesses that want their pipeline and their email marketing from one vendor. Its AI summarizes your calls and meetings and researches and scores your leads. Pro adds 5 pipelines, sales automation and AI recaps with next steps. A key strength is free support and data migration during the trial, which makes it attractive for teams that want help with the switch.
 
 **Pros**
 
-- AI notes from calls and meetings
-- Two-way Gmail and Outlook sync
+- AI call and meeting summaries
+- Email and calendar sync
 - Sales automation and 5 pipelines on Pro
 - Free support and data migration
 - 14-day free trial, no credit card
 
 **Cons**
 
-- Email marketing is a paid add-on
+- Advanced email marketing reporting is a paid add-on
 - AI work runs on a monthly allowance
-- Open lead limits can feel tight on Foundation
+- Five plans to compare before you choose
 
 **Pricing**
 
@@ -271,10 +266,6 @@ Nutshell is a practical HubSpot CRM alternative for small businesses that want t
 - Business: $59/user/month
 
 ### 8. Close
-
-```rating
-4.7 | Capterra | https://www.capterra.com/p/132667/Close-io/reviews/
-```
 
 **Overview**
 
@@ -303,13 +294,9 @@ Close is a strong HubSpot CRM alternative for SDRs, account executives and found
 
 ### 9. Salesflare
 
-```rating
-4.7 | Capterra | https://www.capterra.com/p/149522/Salesflare/reviews/
-```
-
 **Overview**
 
-Salesflare is a strong HubSpot CRM alternative for small B2B teams that want the CRM to fill itself in. It builds contacts and deals from your inbox, email signatures, calendar and company websites. Then it logs every conversation on a timeline. A key strength is automatic capture paired with personalized email campaigns, which makes it attractive for teams that want both in one tool.
+Salesflare is a strong HubSpot CRM alternative for small B2B teams that want the CRM to fill itself in. It captures CRM data from your email and calendar on its own, and tracks emails, links and website visits. A key strength is automatic capture paired with personalized email campaigns, which makes it attractive for teams that want both in one tool.
 
 **Pros**
 
@@ -323,7 +310,7 @@ Salesflare is a strong HubSpot CRM alternative for small B2B teams that want the
 
 - No free plan
 - Email flows and custom dashboards start on Pro
-- Capture is semi-automatic, so some records need review
+- Automatic capture may need some review at first
 
 **Pricing**
 
@@ -335,14 +322,14 @@ Salesflare is a strong HubSpot CRM alternative for small B2B teams that want the
 
 **Overview**
 
-Attio is a flexible HubSpot CRM alternative built for startups and revenue teams that want to design their own data model. It connects to your inbox and calendar, and you shape objects (your own record types) and fields around how your business works. Its agents research, score and route new leads. It is a relevant option for teams where someone enjoys designing objects and workflows.
+Attio is a flexible HubSpot CRM alternative built for startups and revenue teams that want to design their own data model. It connects to your inbox and calendar, and you shape objects (your own record types) and fields around how your business works. Agents and workflows come with every plan. It is a relevant option for teams where someone enjoys designing objects and workflows.
 
 **Pros**
 
-- Custom objects and relationships
+- Custom objects on Pro
 - Email and calendar sync
 - Sequences and Call Intelligence on Pro
-- Startup program with up to 80% off
+- Send 1,000 emails a month on Plus
 - Free plan for up to 3 users
 
 **Cons**
@@ -359,10 +346,6 @@ Attio is a flexible HubSpot CRM alternative built for startups and revenue teams
 - Ultra: $1,000/month with 5 users, then $189/user/month, billed annually
 
 ### 11. Copper
-
-```rating
-4.4 | Capterra | https://www.capterra.com/p/141642/Copper/reviews/
-```
 
 **Overview**
 
@@ -390,17 +373,13 @@ Copper is a dedicated HubSpot CRM alternative designed for service businesses th
 
 ### 12. folk
 
-```rating
-4.5 | Capterra | https://www.capterra.com/p/251534/folk/reviews/
-```
-
 **Overview**
 
-folk is a dedicated HubSpot CRM alternative designed for founders and agencies whose deals start in their own network. Its Chrome extension saves people from LinkedIn and Sales Navigator. Its AI assistants find and enrich leads and score them against your ideal customer. Email campaigns come with Standard, which suits sellers who write to their own lists. Many teams use it as a specialized tool to organize relationships before they build out a full sales pipeline.
+folk is a dedicated HubSpot CRM alternative designed for founders and agencies whose deals start in their own network. Its LinkedIn extension saves people as you browse, and its AI researches, enriches and follows up on your contacts. Email campaigns come with Standard, which suits sellers who write to their own lists. Many teams use it as a specialized tool to organize relationships before they build out a full sales pipeline.
 
 **Pros**
 
-- LinkedIn and Sales Navigator extension
+- LinkedIn extension
 - Email campaigns on Standard
 - Email, calendar and WhatsApp sync
 - Good fit for founders and agencies
@@ -410,28 +389,24 @@ folk is a dedicated HubSpot CRM alternative designed for founders and agencies w
 
 - No free plan
 - Sequences and custom objects start on Premium
-- AI magic fields come with monthly limits
+- AI fields and enrichment come with monthly limits
 
 **Pricing**
 
-- Standard: [$24/user/month](https://www.folk.app/pricing)
-- Premium: $48/user/month
+- Standard: [$24/user/month billed annually](https://www.folk.app/pricing)
+- Premium: $48/user/month billed annually
 - Enterprise: from $80/user/month billed annually
 
 ### 13. Less Annoying CRM
 
-```rating
-4.8 | Capterra | https://www.capterra.com/p/118921/Less-Annoying-CRM/reviews/
-```
-
 **Overview**
 
-Less Annoying CRM is a simple HubSpot CRM alternative built for small businesses that want contacts, leads and follow-ups for one flat price. It logs emails from a Google or Outlook inbox and saves each calendar event to the right contact. A daily email lists the people to follow up with. It sits between a spreadsheet and a full CRM. It is a relevant option for users who mainly need tidy records and reminders without paying for a much larger stack.
+Less Annoying CRM is a simple HubSpot CRM alternative built for small businesses that want contacts, leads and follow-ups for one flat price. It logs your emails on the right contact and keeps contacts, companies and follow-ups in one plan. It sits between a spreadsheet and a full CRM. It is a relevant option for users who mainly need tidy records and reminders without paying for a much larger stack.
 
 **Pros**
 
-- Unlimited contacts, pipelines and custom fields
-- Email and calendar logging
+- Unlimited contacts and companies
+- Email logging
 - Free email and phone support
 - Very simple, one plan for everything
 - 30-day free trial, no credit card
@@ -439,7 +414,7 @@ Less Annoying CRM is a simple HubSpot CRM alternative built for small businesses
 **Cons**
 
 - No free plan
-- No built-in AI or email sequences
+- Fewer automation tools than agentic CRMs
 - May feel small for very large contact lists
 
 **Pricing**
@@ -450,6 +425,7 @@ Less Annoying CRM is a simple HubSpot CRM alternative built for small businesses
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
+<<<<<<< Updated upstream
 Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
 Pipedrive | pipedrive.com | 4.5/5 | Clear visual pipeline board | [See pricing](https://www.pipedrive.com/en/pricing)
 Zoho CRM | zoho.com | 4.3/5 | Free edition for 3 users | [See pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
@@ -459,10 +435,21 @@ EngageBay | engagebay.com | Not rated | Marketing and sales together | [$14.99/u
 Nutshell | nutshell.com | Not rated | AI call and meeting notes | [$13/user/month](https://www.nutshell.com/pricing)
 Close | close.com | 4.7/5 | Built-in calling and Power Dialer | [$9/month billed annually](https://www.close.com/pricing)
 Salesflare | salesflare.com | 4.7/5 | Automatic capture from your inbox | [$29/user/month billed annually](https://salesflare.com/pricing)
+=======
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$40/seat/month billed annually](/pricing/)
+Pipedrive | pipedrive.com | Not rated | Clear visual pipeline board | [See pricing](https://www.pipedrive.com/en/pricing)
+Zoho CRM | zoho.com | Not rated | Free edition for 3 users | [$14/user/month billed annually](https://www.zoho.com/crm/zohocrm-pricing.html)
+monday CRM | monday.com | Not rated | Sales on monday.com boards | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)
+Freshsales | freshsales.io | Not rated | Phone, email and chat | [$9/user/month billed annually](https://www.freshworks.com/crm/pricing/)
+EngageBay | engagebay.com | Not rated | Marketing and sales together | [$13.79/user/month billed annually](https://www.engagebay.com/pricing)
+Nutshell | nutshell.com | Not rated | AI call and meeting summaries | [$13/user/month](https://www.nutshell.com/pricing)
+Close | close.com | Not rated | Built-in calling and Power Dialer | [$9/month billed annually](https://www.close.com/pricing)
+Salesflare | salesflare.com | Not rated | Automatic capture from your inbox | [$29/user/month billed annually](https://salesflare.com/pricing)
+>>>>>>> Stashed changes
 Attio | attio.com | Not rated | Your own objects and fields | [$40/month, then $35/user/month billed annually](https://attio.com/pricing)
-Copper | copper.com | 4.4/5 | Works inside Gmail | [$23/seat/month billed annually](https://www.copper.com/pricing)
-folk | folk.app | 4.5/5 | LinkedIn capture for your network | [$24/user/month](https://www.folk.app/pricing)
-Less Annoying CRM | lessannoyingcrm.com | 4.8/5 | One simple plan | [$15/user/month](https://www.lessannoyingcrm.com/pricing)
+Copper | copper.com | Not rated | Works inside Gmail | [$23/seat/month billed annually](https://www.copper.com/pricing)
+folk | folk.app | Not rated | LinkedIn capture for your network | [$24/user/month billed annually](https://www.folk.app/pricing)
+Less Annoying CRM | lessannoyingcrm.com | Not rated | One simple plan | [$15/user/month](https://www.lessannoyingcrm.com/pricing)
 ```
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=hubspot-crm-alternatives&start=crm)**
@@ -471,11 +458,11 @@ Less Annoying CRM | lessannoyingcrm.com | 4.8/5 | One simple plan | [$15/user/mo
 
 HubSpot is a strong fit for small teams that want to start free and add marketing tools on the same CRM later. A team of two may never outgrow the free CRM. Here's what it does well, from [HubSpot's Sales Hub plans](https://www.hubspot.com/pricing/sales):
 
-- **A free CRM with no end date.** It covers up to 2 users, with contacts, deal pipelines, email tracking and meetings.
+- **A free CRM with no end date.** It covers up to 2 users, with free sales tools and no credit card needed.
 - **Room to grow.** You can add seats, hubs and features as the team grows.
 - **Sales tools on Professional.** Sequences and forecasting start on Professional, at $90 to $100 per seat a month plus a one-time $1,500 onboarding fee.
 - **AI on credits.** Starter includes 500 HubSpot Credits a month, Professional 3,000 and Enterprise 5,000.
-- **A startup program.** [HubSpot for Startups](https://www.hubspot.com/startups) gives eligible Seed and Series A founders 90% off the first year.
+- **A startup program.** [HubSpot for Startups](https://www.hubspot.com/startups) has offers and discounts for founders at Seed and Series A.
 
 If two founders need a contact list and a deal pipeline, the free CRM is a great place to stay. If you'd like a closer look, our [Omniscient vs HubSpot](/blog/omniscient-vs-hubspot/) comparison goes through the two feature by feature.
 
