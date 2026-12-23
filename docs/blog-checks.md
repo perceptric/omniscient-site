@@ -472,3 +472,13 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - How to export data out of Monaco isn't stated on monaco.com; the move steps say to ask the Monaco account executive.
 - No G2 rating: G2 returned 403.
 - Omniscient: /pricing/ read today matches the positioning skill (Growth $39, Pro $59, Enterprise $129, 14-day trial, no mobile numbers listed). Workflow stop on reply isn't in the positioning facts, so the post says workflows stop when a meeting is booked.
+
+## omniscient-vs-lightfield (2026-12-23)
+- No G2 rating: g2.com returned 403, so the post has no rating block.
+- Lightfield lists no prices: Growth (up to 20 seats, base credits, up to 750,000 records) and Enterprise (21+ seats) are "Talk to sales", billed annually. The only listed price is an extra capture seat at $200 a month, billed annually. The post gives no plan price and no team cost for Lightfield.
+- Lightfield's viewer seat FAQ still names a "Pro" plan, which isn't on the pricing page anymore. The post says everyone else in the workspace gets a viewer seat, without naming plans.
+- Lightfield's site doesn't say how to export your data, so the post suggests asking your Lightfield contact for an export.
+- Lightfield shows no free trial, only "Request demo".
+- The Omniscient trial's "100 leads and 500 emails" comes from /pricing/; the positioning skill doesn't list it. /pricing/ otherwise matches the skill.
+- The Ask Lightfield and target accounts images are reused from lightfield-crm-review (lightfield.com product views).
+

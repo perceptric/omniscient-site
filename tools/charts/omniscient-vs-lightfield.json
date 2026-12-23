@@ -1,0 +1,43 @@
+[
+ {
+  "file": "pricing.svg",
+  "svgTitle": "How Lightfield and Omniscient charge",
+  "desc": "How Lightfield and Omniscient charge. Lightfield sells yearly plans through its sales team: Growth for up to 20 seats, with base credits and up to 750,000 records; Enterprise for 21 seats and up, with custom record limits; an extra capture seat costs $200 a month, billed annually. Omniscient, per seat a month billed yearly: Growth $39 with 5,000 emails and 100 new leads a month; Pro $59 with 10,000 emails and 2,000 new leads a month, website visitors and the forecast; Enterprise $129 with 50,000 emails and 10,000 new leads a month, deal reviews, SSO and audit logs. From lightfield.com/pricing and tryomniscient.com/pricing, December 2026.",
+  "type": "plans",
+  "label": "Pricing",
+  "title": "How each one charges",
+  "head": ["Plan", "Price", "Details"],
+  "rows": [
+   {"name": "Growth", "logo": "lightfield.com", "price": "Sales", "note": "Up to 20 seats, base credits, up to 750,000 records, billed annually"},
+   {"name": "Enterprise", "logo": "lightfield.com", "price": "Sales", "note": "21 seats and up, custom record limits, billed annually"},
+   {"name": "Extra capture seat", "logo": "lightfield.com", "price": "$200", "unit": "/ month", "note": "Billed annually"},
+   {"name": "Growth", "logo": "tryomniscient.com", "price": "$39", "unit": "/ seat", "note": "5,000 emails and 100 new leads a month, call notes"},
+   {"name": "Pro", "logo": "tryomniscient.com", "price": "$59", "unit": "/ seat", "note": "10,000 emails and 2,000 leads a month, website visitors, forecast"},
+   {"name": "Enterprise", "logo": "tryomniscient.com", "price": "$129", "unit": "/ seat", "note": "50,000 emails and 10,000 leads a month, deal reviews, SSO"}
+  ],
+  "foot": "From lightfield.com/pricing and tryomniscient.com/pricing, December 2026. Omniscient prices are billed yearly."
+ },
+ {
+  "file": "getting-started.svg",
+  "svgTitle": "How you get started with Lightfield and Omniscient",
+  "desc": "How you get started. Lightfield: request a demo, its agent and team move your old CRM data and rebuild your data model, it can run beside Salesforce or HubSpot with a two-way sync, and plans are billed annually. Omniscient: a 14-day free trial with no credit card, connect your inbox and calendar in minutes, import from HubSpot, Salesforce, Attio or Pipedrive, and pay yearly or monthly.",
+  "type": "compare",
+  "label": "Getting started",
+  "title": "Your first week with each one",
+  "cols": [
+   {"name": "Lightfield", "logo": "lightfield.com", "items": [
+     {"name": "Request a demo", "text": "Its team helps you pick a plan"},
+     {"name": "White glove move", "text": "Its agent and team bring over your old CRM"},
+     {"name": "Run side by side", "text": "Two-way sync with Salesforce or HubSpot"},
+     {"name": "Billed annually", "text": "Growth up to 20 seats, Enterprise 21 and up"}
+   ]},
+   {"name": "Omniscient", "logo": "tryomniscient.com", "hero": true, "items": [
+     {"name": "14-day free trial", "text": "No credit card, with 100 leads and 500 emails"},
+     {"name": "Connect in minutes", "text": "Gmail or Outlook and your calendar"},
+     {"name": "Import your CRM", "text": "From HubSpot, Salesforce, Attio or Pipedrive"},
+     {"name": "Yearly or monthly", "text": "From $39 a seat, monthly costs 20% more"}
+   ]}
+  ],
+  "foot": "From lightfield.com and tryomniscient.com, December 2026."
+ }
+]
