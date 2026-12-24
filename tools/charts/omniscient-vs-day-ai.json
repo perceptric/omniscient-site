@@ -1,0 +1,39 @@
+[
+ {
+  "file": "pricing.svg",
+  "svgTitle": "How Day AI and Omniscient charge",
+  "desc": "How Day AI and Omniscient charge. Day AI prices each agent a month, billed annually: Free $0 for teammates who capture meetings and email, Turbo $24 for task help and email drafts, Professional $60 for pipeline and campaign sequences, Executive $200 for campaigns from lists or customer memory and contact identification, and Super $800 on annual plans only for prospecting net-new accounts. Every workspace needs at least one Professional or Executive agent. Omniscient prices each seat a month, billed yearly: Growth $39 with 5,000 emails and 100 new leads a month, Pro $59 with 10,000 emails and 2,000 new leads a month, website visitors and the forecast, and Enterprise $129 with 50,000 emails and 10,000 new leads a month, deal reviews, SSO and audit logs. From day.ai/pricing and tryomniscient.com/pricing, December 2026.",
+  "type": "plans",
+  "label": "Pricing",
+  "title": "How each one charges",
+  "head": ["Plan", "Price", "Details"],
+  "rows": [
+   {"name": "Free", "logo": "day.ai", "price": "$0", "note": "Teammates capture meetings and email, then search and share"},
+   {"name": "Turbo", "logo": "day.ai", "price": "$24", "unit": "/ agent", "note": "Tasks, email drafts, web search, 2 skill slots"},
+   {"name": "Professional", "logo": "day.ai", "price": "$60", "unit": "/ agent", "note": "Pipeline, campaign sequences, analytics, 5 skill slots"},
+   {"name": "Executive", "logo": "day.ai", "price": "$200", "unit": "/ agent", "note": "Campaigns from lists or memory, contact identification"},
+   {"name": "Super", "logo": "day.ai", "price": "$800", "unit": "/ agent", "note": "Prospecting net-new accounts, annual plans only"},
+   {"name": "Growth", "logo": "tryomniscient.com", "price": "$39", "unit": "/ seat", "note": "5,000 emails and 100 new leads a month, call notes"},
+   {"name": "Pro", "logo": "tryomniscient.com", "price": "$59", "unit": "/ seat", "note": "10,000 emails and 2,000 leads a month, website visitors, forecast"},
+   {"name": "Enterprise", "logo": "tryomniscient.com", "price": "$129", "unit": "/ seat", "note": "50,000 emails and 10,000 leads a month, deal reviews, SSO"}
+  ],
+  "foot": "Day AI prices are per agent, billed annually. Omniscient prices are per seat, billed yearly. December 2026."
+ },
+ {
+  "file": "team-cost.svg",
+  "type": "bars",
+  "label": "Team of 5",
+  "title": "Monthly bill for five people",
+  "svgTitle": "What a team of 5 pays a month on Day AI and Omniscient",
+  "desc": "What a team of 5 pays a month. On Day AI, billed annually: one Professional agent with four free teammates costs $60, one Professional and four Turbo agents cost $156, and five Professional agents cost $300. On Omniscient, billed yearly: Growth costs $195, Pro $295 and Enterprise $645. From day.ai/pricing and tryomniscient.com/pricing, December 2026.",
+  "rows": [
+   {"label": "Day AI, 1 Professional agent and 4 free teammates", "logo": "day.ai", "value": 60, "display": "$60", "group": 1},
+   {"label": "Day AI, 1 Professional and 4 Turbo agents", "logo": "day.ai", "value": 156, "display": "$156", "group": 1},
+   {"label": "Day AI, 5 Professional agents", "logo": "day.ai", "value": 300, "display": "$300", "group": 1},
+   {"label": "Omniscient Growth", "logo": "tryomniscient.com", "value": 195, "display": "$195", "group": 2},
+   {"label": "Omniscient Pro", "logo": "tryomniscient.com", "value": 295, "display": "$295", "group": 2},
+   {"label": "Omniscient Enterprise", "logo": "tryomniscient.com", "value": 645, "display": "$645", "group": 2}
+  ],
+  "foot": "Day AI prices are per agent, billed annually. Omniscient prices are per seat, billed yearly."
+ }
+]

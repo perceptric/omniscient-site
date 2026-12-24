@@ -482,3 +482,12 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - The Omniscient trial's "100 leads and 500 emails" comes from /pricing/; the positioning skill doesn't list it. /pricing/ otherwise matches the skill.
 - The Ask Lightfield and target accounts images are reused from lightfield-crm-review (lightfield.com product views).
 
+
+## Omniscient vs Day AI: Which AI CRM Wins? (2027) (2026-12-24)
+
+- No G2 rating: g2.com/products/day-ai/reviews returned 403.
+- Day AI's cards show $60, $200 and $24 with a Monthly/Annual switch; the volume table says the prices reflect annual billing, and the page's description gives Professional at $75 a month. The post gives $75 monthly for Professional only; Turbo and Executive monthly prices weren't shown, so they're left out.
+- Day AI's pricing says every workspace needs a Professional or Executive agent, so the post doesn't call Free a way to start on its own. The homepage offers a free month through an onboarding prompt; left out, since its terms weren't shown.
+- How to export data from Day AI isn't stated on its site, so the post suggests asking Day AI's team.
+- Day AI's integrations list Gmail and Google Calendar for email; Outlook wasn't listed, so the post states only what each tool connects to.
+- /pricing/ matches the omniscient-positioning skill.
