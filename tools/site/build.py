@@ -49,6 +49,7 @@ def page(path, source):
     # the open page is marked in the menu
     nav = NAV.replace(f'<a href="/{path}/"', f'<a aria-current="page" href="/{path}/"') if path else NAV
     globe = '<script src="/assets/web-globe.js" defer></script>\n' if 'id="horizon"' in body else ''
+    globe += '<script src="/assets/web-brain.js" defer></script>\n' if 'id="brain"' in body else ''
     return stamp(f'''<!doctype html>
 <html lang="en-US">
 <head>
