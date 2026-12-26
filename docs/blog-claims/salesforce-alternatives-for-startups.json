@@ -1245,10 +1245,10 @@
       "evidence": "Counted from the numbered headings"
     },
     {
-      "id": "team-example",
-      "claim": "The five-person Bristol startup selling carbon reports to hotels, and its hotels, calls and leads (a chain with 300 hotels, the best 20 names), are made up",
+      "id": "team-size",
+      "claim": "A startup of five people",
       "status": "example",
-      "evidence": "The post says the team is made up where it first appears"
+      "evidence": "Sample size for the math"
     },
     {
       "id": "salesforce-team-of-5",

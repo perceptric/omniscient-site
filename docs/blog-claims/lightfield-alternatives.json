@@ -837,10 +837,10 @@
       "evidence": "$200 x 12"
     },
     {
-      "id": "montreal-team",
-      "claim": "The six-person Montreal team, with four people who sell and two who look after customers, is made up",
+      "id": "team-size",
+      "claim": "A team of six, with four people who sell and two who look after customers",
       "status": "example",
-      "evidence": "The post says so when it first names the team"
+      "evidence": "Sample size for the math"
     },
     {
       "id": "omni-team-of-6",

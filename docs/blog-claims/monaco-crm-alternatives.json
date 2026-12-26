@@ -831,10 +831,10 @@
       "evidence": "Counted from the numbered headings"
     },
     {
-      "id": "tampa-team",
-      "claim": "The Tampa team of two founders and one rep is made up, and so are its tests of 20 emails and 20 calls",
+      "id": "team-size",
+      "claim": "A team of three, with two founders and one rep, and a test of 20 emails and 20 calls",
       "status": "example",
-      "evidence": "The post says the team exists only in the guide"
+      "evidence": "Sample size for the math"
     },
     {
       "id": "omni-team-of-3",

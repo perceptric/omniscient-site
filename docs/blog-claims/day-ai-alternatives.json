@@ -837,10 +837,10 @@
       "evidence": "3 x $60, then $180 x 12"
     },
     {
-      "id": "leeds-team",
-      "claim": "The five-person Leeds agency, with three sellers and two people who run setups, is made up",
+      "id": "team-size",
+      "claim": "A team of five, with three people who sell and two who read",
       "status": "example",
-      "evidence": "The post says so when it first names the agency"
+      "evidence": "Sample size for the math"
     },
     {
       "id": "hubspot-pro-3",

@@ -493,7 +493,7 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 
 ## Close CRM Pricing: Plans and Costs Explained (2027) (close-crm-pricing, 2026-12-26)
 
-- Every figure and its source is in docs/blog-claims/close-crm-pricing.json. The Denver team is made up, and the post says so in the intro.
+- Every figure and its source is in docs/blog-claims/close-crm-pricing.json.
 - Lead enrichment has two prices on Close's help center: AI credits (AI Credits article) and $0.05 a field (Variable Usage Costs article). The post says it uses credits, which matches the pricing page, and gives no price per field.
 - Close doesn't say if an unanswered call is billed, so the example counts all 40 calls a day at up to two minutes.
 - Close's yearly plans: the pricing page doesn't say if the year is charged up front, so the post says "billed yearly".
@@ -501,7 +501,7 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 
 ## Copper CRM Pricing: Plans and Costs Explained (2027) (copper-crm-pricing, 2026-12-26)
 
-- Every figure and its source is in docs/blog-claims/copper-crm-pricing.json. The Austin agency is made up, and the post says so in the intro.
+- Every figure and its source is in docs/blog-claims/copper-crm-pricing.json.
 - New today: the comparison table's check and cross marks were read from the page code. Sales opportunities, leads, revenue tracking, the AI email tools and email open tracking start on Professional, and click tracking on Business. Copper's help center backs this up ("Basic (without Sales Tracking)").
 - Fixed on December 26, 2026: copper-crm-review, omniscient-vs-copper and copper-crm-alternatives now say Basic has no sales tracking, and name the plan for email tracking, the AI email tools, Google Sheets, permissions, single sign-on and the app connections. Each has a claim log.
 - Copper doesn't say which plans have pipeline card flags, so the review names no plan for them.

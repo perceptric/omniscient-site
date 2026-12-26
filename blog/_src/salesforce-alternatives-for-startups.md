@@ -34,9 +34,9 @@ They usually run as a web app, with a mobile app, a Chrome extension or a Gmail 
 
 ## Why Do You Need a Salesforce Alternative for Your Startup?
 
-Our example is a five-person startup in Bristol that sells carbon reports to hotels. There are two founders, two sellers and an analyst, and no one's job title includes the word "admin". We made them up, and the prices are real.
+Salesforce works best with someone to look after it, and on a team of five, there's usually no one with "admin" in their job title. The features you'd want also sit a step above the entry price.
 
-Salesforce's Starter Suite would cost them $125 a month. It has no Flow Builder, the tool that automates steps, and no quotes or forecast. Those start on Pro Suite, at $500 a month for five, billed yearly. Even there, the whole company gets 5 flows, and someone has to build them. A Salesforce alternative solves this.
+Starter Suite costs five people $125 a month. It has no Flow Builder, the tool that automates steps, and no quotes or forecast. Those start on Pro Suite, at $500 a month for five, billed yearly. Even there, the whole company gets 5 flows, and someone has to build them. A Salesforce alternative solves this.
 
 ![Price per user a month for each Salesforce Sales Cloud edition. Free Suite: $0. Starter Suite: $25, billed monthly or yearly. Pro Suite: $100, billed yearly, and the first edition with quoting and forecasting. Core: $195, Advanced: $395 and Max: $550, each billed yearly. Agentforce starts free with Foundations, and more AI actions use Flex Credits at $500 per 100,000.](salesforce-editions.svg)
 
@@ -68,9 +68,9 @@ What does your startup want next?
 
 Who looks after Salesforce at a five-person startup? Often it's a founder, on a Sunday night. Omniscient is a Salesforce alternative that gives much of that job to Otto, its built-in agent.
 
-On a call, a hotel manager mentions that her board meets on the 14th. Otto suggests that date as the next step, shows you the sentence it came from and waits for your yes.
+A buyer mentions that the board meets on the 14th, which is easy to forget once the next call starts. Otto suggests that date as the next step, shows the sentence it came from and waits for your yes.
 
-Know the limits first. It's a newer product than Salesforce, with no phone dialer and no bulk marketing email.
+Omniscient is newer than Salesforce, with no phone dialer and no bulk marketing email.
 
 What you get is one agentic CRM for the whole sales motion, from the first lead list to the closed deal, on Omniscience, one shared memory of every customer conversation. Five Pro seats cost $295 a month, billed annually, against $500 for Pro Suite.
 
@@ -108,7 +108,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 Two founders can be selling from HubSpot tonight and pay nothing for it, with no end date. For a startup that hasn't hired yet, that's a very good Salesforce alternative.
 
-The Bristol founders might use it like this. A hotel group fills in a form on their site. Before the call, one founder asks Breeze Assistant to research the group and draft some questions. Marketing, sales and service share one CRM, so the form and the call sit on the same record.
+Say a lead fills in your form and you've had no time to look them up. You can ask Breeze Assistant to research the company and draft some questions. Marketing, sales and service share one CRM, so the form and the call sit on the same record.
 
 Then the team grows, and the math changes. Five seats on Professional, where sequences and forecasting start, cost $450 to $500 a month plus $1,500 for onboarding. That's no saving on Salesforce Pro Suite. If a forecast is your reason to leave, Zoho CRM has one on its lowest paid plan.
 
@@ -141,7 +141,7 @@ Then the team grows, and the math changes. Five seats on Professional, where seq
 
 **Overview**
 
-Your first sales hire starts on Monday. What will she see when she opens the CRM? On Pipedrive, it's a board with every hotel in its stage, and she can work out what to do without a training day.
+Your first sales hire starts on Monday, and by noon she's asking who spoke to each lead last. On Pipedrive, she opens a board with every deal in its stage, and she can work out what to do without a training day.
 
 Her AI Sales Assistant flags the deals she's most likely to win or lose. Nova writes a brief before her first call and drafts the CRM updates afterward, and she approves them.
 
@@ -169,9 +169,9 @@ That short learning curve is the case for this Salesforce alternative. A founder
 
 **Overview**
 
-If custom objects are the part of Salesforce you'd miss, try Attio first. An object is a type of record, and here you can invent your own without calling a consultant.
+If custom objects are the part of Salesforce you'd miss, try Attio first. An object is a type of record, and here you can make your own without a consultant.
 
-The Bristol team would want one called Reports. Each hotel gets one a year, so they'd link it to the hotel, add a due date and see who needs a renewal call next. Contacts and companies build themselves from email and calendar.
+When contract end dates live in a spreadsheet, a renewal can pass before anyone calls. Here, you'd link each contract to its customer, add the end date and see who to call next. Contacts and companies build themselves from email and calendar.
 
 Venture-backed startups should look hard at this Salesforce alternative. With up to 10 seats, you can get 80% off a year of Pro, which takes five people from $416 a month to about $83. Someone still has to enjoy designing the setup. Twenty also has custom objects, from $9 a user, and it asks for more technical skill.
 
@@ -187,7 +187,7 @@ Venture-backed startups should look hard at this Salesforce alternative. With up
 
 - Custom objects start on Pro, so without the startup discount five people pay $416 a month, billed annually
 - The discount needs an application within 90 days of opening your workspace, and it drops to 30% in year two
-- Single sign-on costs $30 more per seat on Pro, so a big hotel chain's security rules could add $150 a month
+- Single sign-on costs $30 more per seat on Pro, so one large customer's security rules could add $150 a month
 
 **Pricing**
 
@@ -206,7 +206,7 @@ Venture-backed startups should look hard at this Salesforce alternative. With up
 
 It's the last Friday of the month, and the investor update needs one number: what will close next quarter? Zoho CRM can answer from Standard, its lowest paid plan. On Salesforce, a forecast takes Pro Suite.
 
-The two sellers keep their hotel deals up to date, the forecast adds them up, and the founder copies the figure into her email. Calling is built into the same plan, so a rep can ring a slow hotel before the number goes out.
+Your sellers keep their deals up to date, the forecast adds them up, and you copy the figure into your email. That beats guessing the night before. Calling is built into the same plan, so a rep can check on a slow deal before the number goes out.
 
 There's no contract with this Salesforce alternative, which suits a startup that isn't sure how many people it will have in June. The trade is time. Zoho has four paid editions with long feature lists, where Freshsales has three plans you can compare over coffee.
 
@@ -237,9 +237,9 @@ There's no contract with this Salesforce alternative, which suits a startup that
 
 **Overview**
 
-Hotels are a good business to phone, because somebody is always at the front desk. If that's how your startup sells, Close is the Salesforce alternative to try, with calling, texts and email in every plan.
+After a day of calls, it's hard to remember who asked you to try again next week. If your startup sells by phone, Close is the Salesforce alternative to try, with calling, texts and email in every plan.
 
-A seller rings a hotel in Bath and gets the name of the person who handles energy bills. She texts him, then emails a sample report, all from one place. On Friday, the founder asks Chloe, the AI assistant, which hotels asked for a call back.
+A rep calls a company and gets the name of the right person. She texts him, then emails the quote, all from one place. On Friday, you can ask Chloe, the AI assistant, which leads asked for a call back.
 
 You won't need an admin for the move, since Close brings standard data over from Salesforce for free. Five people on Essentials pay $175 a month, billed annually. Freshsales has a phone built in for $45, and it's a better buy if calls are only a small part of your week.
 
@@ -272,9 +272,9 @@ You won't need an admin for the move, since Close brings standard data over from
 
 **Overview**
 
-Logging is the first habit to go when a startup gets busy. You win the hotel, start on the report and never write down who said yes. Salesflare is a Salesforce alternative that does more of that writing for you.
+Logging is the first habit to go when a startup gets busy. You win the deal, start the work and never write down who said yes. Salesflare is a Salesforce alternative that does more of that writing for you.
 
-Both Bristol founders come home from a hotel trade fair with a stack of new contacts. They send their emails as usual, and Salesflare adds the people and companies, using the email signatures to fill in the details. A LinkedIn sidebar helps them find the next few.
+Say you come home from a trade show with a stack of new contacts. You send your emails as usual, and Salesflare adds the people and companies, using the email signatures to fill in the details. A LinkedIn sidebar helps you find the next few.
 
 It's a comfortable fit for founders who sell by email. You'd bring your Salesforce data in yourselves, though, because having it done for you is listed on Enterprise. Nutshell and Close include that help on cheaper plans.
 
@@ -308,7 +308,7 @@ It's a comfortable fit for founders who sell by email. You'd bring your Salesfor
 
 Freshsales will look familiar after Salesforce. Leads get a score, reps get territories, and deals move across a board. The difference shows up on the invoice.
 
-One Bristol seller covers Wales and the other covers the South West. With territories on Pro, a new hotel in Cardiff goes to the right person, and Freddy, the AI, scores how keen the lead looks and suggests a next move. Five people on Pro pay $195 a month, billed annually. On Growth they'd pay $45 and still have phone, email and chat.
+Without clear territories, two reps can end up emailing the same buyer. On Pro, each new lead goes to the person who covers that area, and Freddy, the AI, scores how keen the lead looks and suggests a next move. Five people on Pro pay $195 a month, billed annually. On Growth they'd pay $45 and still have phone, email and chat.
 
 This Salesforce alternative suits a team that liked how Salesforce worked and wants a simpler version. If you built custom objects there, check Twenty or Attio before you commit. Freshsales keeps custom modules for its top plan.
 
@@ -340,9 +340,9 @@ This Salesforce alternative suits a team that liked how Salesforce worked and wa
 
 **Overview**
 
-If your startup already plans its week on monday.com, the CRM can be one more board. Everyone knows how to use it, which takes care of the training.
+When a CRM feels like extra work, reps stop updating it, and soon no one trusts what it says. If your startup already plans its week on monday.com, the CRM can be one more board, and everyone knows how to use it.
 
-After a call with a hotel, the right fields fill in on their own. Another agent prepares notes for the next meeting. When the founders decide they need a stage called "Waiting for energy bills", they add it themselves, with no developer and no ticket.
+After a call, the right fields fill in on their own. Another agent prepares notes for the next meeting. When you need a stage called "Waiting for legal", you add it yourself, with no developer and no ticket.
 
 Five people on Standard pay $85 a month, billed annually, for this Salesforce alternative. That's less than Starter Suite at $125. A founder watching the bank balance should know that the yearly price means paying for all twelve months at once.
 
@@ -373,7 +373,7 @@ Five people on Standard pay $85 a month, billed annually, for this Salesforce al
 
 Free onboarding, free data migration and no setup fees. Nutshell offers the three things a startup without an admin would ask for first.
 
-So the Bristol founder signs up for the trial, and Nutshell's team helps bring the Salesforce records across. From then on, each call is transcribed, summed up and logged. On Growth, a rule sends every new hotel lead to one of the two sellers, so there's no morning debate about who takes it.
+You sign up for the trial, and Nutshell's team helps bring the Salesforce records across. From then on, each call is transcribed, summed up and logged. On Growth, a rule sends every new lead to one of your sellers, so an inquiry doesn't sit all day because each of them thought the other had it.
 
 Five people on Growth pay $125 a month, billed annually. That's exactly what Salesforce Starter Suite costs, and here a person helps you get going. It's a Salesforce alternative for small teams that want a hand. Technical founders who'd rather build their own will find more to play with in Twenty.
 
@@ -387,7 +387,7 @@ Five people on Growth pay $125 a month, billed annually. That's exactly what Sal
 
 **Cons**
 
-- Foundation holds 100 open leads, so one good trade fair could push you to Growth at $25
+- Foundation holds 100 open leads, so one good event could push you to Growth at $25
 - Growth shares 20 AI outcomes a month, so call summaries and lead research could run dry before the month ends
 - Phone support starts on Enterprise at $79, so on other plans you'd use live support when something breaks
 
@@ -408,9 +408,9 @@ Five people on Growth pay $125 a month, billed annually. That's exactly what Sal
 
 For a small team on Google Workspace, Copper is hardly a place you go. It sits inside Gmail and Google Calendar, so the CRM is open whenever your email is.
 
-A founder answers a hotel's general manager from the train. Copper logs the email, and she checks the account's history without leaving the message. The meeting they agree on is logged from her calendar.
+A customer writes back after two months, and you can't recall what you last agreed. You check the account's history without leaving the message, and Copper logs your reply. The meeting you set up is logged from your calendar.
 
-This Salesforce alternative was made for service businesses that sell through relationships, and a carbon reporting startup is close to that. Budget for Professional, at $295 a month for five, billed annually. Basic pipelines don't track won or lost deals, so they can't stand in for Salesforce opportunities. If Gmail isn't the center of your day, Pipedrive has a deal board on every plan.
+This Salesforce alternative was made for service businesses that sell through relationships. If that's you, budget for Professional, at $295 a month for five, billed annually. Basic pipelines don't track won or lost deals, so they can't stand in for Salesforce opportunities. If Gmail isn't the center of your day, Pipedrive has a deal board on every plan.
 
 **Pros**
 
@@ -440,9 +440,9 @@ This Salesforce alternative was made for service businesses that sell through re
 
 **Overview**
 
-Before a startup has a sales process, it has a list of people. folk is a Salesforce alternative for that early stretch, when stages and forecasts would be more ceremony than help.
+Before a startup has a sales process, it has a list of people, often split between a spreadsheet and someone's phone. folk is a Salesforce alternative for that early stretch, when stages and forecasts would get in the way.
 
-One Bristol founder searches Sales Navigator for sustainability managers at hotel groups and saves them with folk's Chrome extension. An assistant scores each one against the kind of customer they want and adds company details from the web. She writes to the best 20 the same day.
+You search Sales Navigator for the job titles you sell to and save the people you find with folk's Chrome extension. An assistant scores each one against the kind of customer you want and adds company details from the web.
 
 It starts to strain once you track real deals. Those need Premium, where five people pay $240 a month, billed annually, though folk's team will import your old CRM for you on that plan. If you already think in stages, Freshsales has a deal board on its $9 plan.
 
@@ -470,11 +470,11 @@ It starts to strain once you track real deals. Those need Premium, where five pe
 
 **Overview**
 
-Does your startup have an engineer who'd like to own the CRM? Twenty is open source, so she can run it on your own servers for free, read the code and change it.
+Does your startup have an engineer who'd like to own the CRM? Twenty is open source, so she can run it on your own servers for free and change the code.
 
-Most small teams would take the managed cloud. She adds an object for carbon reports, builds a workflow that reminds the seller before each one is due and connects Claude through the built-in MCP server (a standard way for AI tools to reach your data). Now anyone can ask which hotels are up for renewal.
+Most small teams would take the managed cloud. She adds an object for partners, builds a workflow that reminds a seller when a check-in is due and connects Claude through the built-in MCP server (a standard way for AI tools to reach your data). Now anyone can ask which open deals have no next step.
 
-Five people pay $45 a month, billed annually, for that. Attio also lets you build custom objects and needs no server, but it costs the same team $416. Without an engineer, this Salesforce alternative could become the very setup project you were trying to avoid.
+Five people pay $45 a month, billed annually, for that. Attio also lets you build custom objects and needs no server, but it costs the same team $416. Without an engineer, this Salesforce alternative could become the setup project you were trying to avoid.
 
 **Pros**
 
@@ -535,13 +535,13 @@ We'd stay on Salesforce and take another look at renewal if:
 - Someone on your team already runs Salesforce well, so the setup work is done.
 - Your team uses custom objects and automations you built in Salesforce every day.
 
-The Bristol team ticks none of those yet. If they land a chain with 300 hotels and a purchasing department, the answer could change.
+If none of those fit yet, a simpler CRM is usually enough. The answer could change once you land a very large customer with its own purchasing department.
 
 ## How to Choose a Salesforce Alternative
 
 Be honest about one thing before you compare features: who will set this up, and when? A tool that needs a free week won't get one at a startup. With that in mind:
 
-1. **Name your main job.** Pick the one thing the CRM must do best, such as finding leads or logging calls. The Bristol team would choose logging, because their sellers also help with the reports.
+1. **Name your main job.** Pick the one thing the CRM must do best, such as finding leads or logging calls. If your sellers also help deliver the work, logging is a good choice, because they have the least time to type.
 2. **Count the seats you'll have at renewal.** Two hires take Omniscient Pro from $295 to $413 a month, billed annually, and Salesforce Pro Suite from $500 to $700. Budget for the bigger number.
 3. **Check where AI is priced.** Some CRMs include it in the seat, and others use credits or a shared monthly allowance that can run dry mid-month.
 4. **Ask who moves the data.** Close and Nutshell do it for free. Elsewhere, find out whether your accounts, contacts, leads and opportunities all come across.
@@ -574,9 +574,9 @@ Try to keep Salesforce open until the totals in both CRMs agree. It's a dull che
 
 A Salesforce alternative earns its place at a startup when your team can run it without an admin. Decide who will set it up, price the seats you'll have next year, and the list of 13 gets short.
 
-Then raise the bar. The CRM should find your next customer and write down what the last one said, because no one else on a small team has time to.
+The CRM should also find your next customer and write down what the last one said, because no one else on a small team has time to.
 
-That's why [Omniscient](/) stands out. It puts lead lists, sourced answers and up-to-date deals in one place. For teams that want one agentic CRM for the whole sales motion, it's the strongest option. Start with a handful of live deals, and good luck with Thursday's pitch.
+That's why [Omniscient](/) stands out. It puts lead lists, sourced answers and up-to-date deals in one place. For teams that want one agentic CRM for the whole sales motion, it's the strongest option. Start with a few live deals, and good luck with Thursday's pitch.
 
 ```faq
 Q: What is a Salesforce alternative for startups?
