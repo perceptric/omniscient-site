@@ -145,6 +145,12 @@
       "claim": "Sample figures in the example graphics and the Northwind screenshots: 48, 80, $24,000, $36,000, 48,000, 412, 744, 96",
       "status": "example",
       "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
+    },
+    {
+      "id": "hubspot-notetaker",
+      "claim": "HubSpot's AI notetaker works with Google Meet, Microsoft Teams and Zoom, and comes with Sales Hub Starter, Professional and Enterprise",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales/ai-notetaker"
     }
   ]
 }

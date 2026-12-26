@@ -517,5 +517,5 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - Omniscient's lead and email limits are per seat on /pricing/, so every post now says so.
 - close-crm-pricing: at $6.50 a day in calls and texts, the $100 limit is reached on working day 16, so it now says the fourth week.
 - ai-powered-crm-platforms: "One platform for five tools" for Lightfield didn't match the text under it, so it's now "CRM, recorder and sequencer in one".
-- Not checked: HubSpot's notetaker is listed from Starter in best-ai-crm and crm-with-automatic-data-entry, while omniscient-vs-hubspot says transcripts start on Professional. HubSpot's pricing page should settle it.
+- omniscient-vs-hubspot said HubSpot's call transcripts start on Professional. HubSpot's notetaker page says it comes with Starter, so the table now says that, like the other posts.
 - No product pictures yet, only homepages: Zoho CRM, monday CRM, Freshsales, Salesflare, Nutshell, Clarify, Day AI, Streak, Affinity, Salesforce, Dex, Nimble, EngageBay, Less Annoying CRM, Apollo.io and Coffee. Their sites couldn't be opened from the cloud session.

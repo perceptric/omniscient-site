@@ -55,7 +55,7 @@ The biggest differences are in calling, marketing email and how you pay for AI. 
 | Email and calendar | Email tracking and a meeting scheduler on the free CRM | Each email and meeting lands on the right record, and replies waiting on you rise to the top |
 | Email sequences | From Professional | Workflows send emails from your team's own templates, with waits and branches |
 | Answers about your accounts | Breeze Assistant on the free CRM, and a data agent for custom questions | Ask Otto, from every email, call and note, with the quote and date behind each fact |
-| Call notes | Transcripts of recorded calls, from Professional | Notes, action items and transcripts from Meet, Zoom and Teams |
+| Call notes | A [notetaker](https://www.hubspot.com/products/sales/ai-notetaker) for Meet, Zoom and Teams, from Starter | Notes, action items and transcripts from Meet, Zoom and Teams |
 | Lead finding | Prospecting agent, at 100 HubSpot Credits a lead | Otto builds lead lists with work emails, finds people at a company and lookalike companies |
 | Forecast | From Professional | Pipeline board and forecast from Pro |
 | Calling | 500 minutes on Starter, 3,000 on Professional | No dialer |
