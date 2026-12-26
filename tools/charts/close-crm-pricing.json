@@ -1,0 +1,173 @@
+[
+ {
+  "file": "plans.svg",
+  "svgTitle": "Close plans a month, billed yearly",
+  "desc": "Close plans a month on yearly billing: Solo $9 for 1 user, or $19 billed monthly; Essentials $35 per user, or $49 billed monthly; Growth $99 per user, or $109 billed monthly, with the Power Dialer; Scale $139 per user, or $149 billed monthly, with the Predictive Dialer. Calls and texts are billed on top. From close.com/pricing, December 2026.",
+  "type": "plans",
+  "label": "Close pricing",
+  "title": "A month, billed yearly",
+  "head": [
+   "Plan",
+   "Billed yearly",
+   "Details"
+  ],
+  "rows": [
+   {
+    "name": "Solo",
+    "logo": "close.com",
+    "price": "$9",
+    "unit": "/ month",
+    "note": "1 user, $19 billed monthly"
+   },
+   {
+    "name": "Essentials",
+    "logo": "close.com",
+    "price": "$35",
+    "unit": "/ user",
+    "note": "$49 billed monthly"
+   },
+   {
+    "name": "Growth",
+    "logo": "close.com",
+    "price": "$99",
+    "unit": "/ user",
+    "note": "$109 billed monthly, adds the Power Dialer"
+   },
+   {
+    "name": "Scale",
+    "logo": "close.com",
+    "price": "$139",
+    "unit": "/ user",
+    "note": "$149 billed monthly, adds the Predictive Dialer"
+   }
+  ],
+  "foot": "Calls and texts are billed on top."
+ },
+ {
+  "file": "real-cost.svg",
+  "svgTitle": "What a team of 5 pays Close a month, with and without calls and texts",
+  "desc": "What five reps pay Close a month on yearly billing, plan price against the full bill with $143.75 of calls, texts, numbers and registration: Essentials $175 and $319; Growth $495 and $639; Scale $695 and $839. Based on 40 two-minute calls and 10 short texts a day per rep over 21 days at Close's US rates, December 2026.",
+  "type": "bars",
+  "label": "Team of 5",
+  "title": "Plan price and the real bill",
+  "rows": [
+   {
+    "label": "Essentials",
+    "logo": "close.com",
+    "value": 175,
+    "display": "$175",
+    "group": 1
+   },
+   {
+    "label": "With calls and texts",
+    "logo": "close.com",
+    "value": 319,
+    "display": "$319",
+    "group": 1
+   },
+   {
+    "label": "Growth",
+    "logo": "close.com",
+    "value": 495,
+    "display": "$495",
+    "group": 2
+   },
+   {
+    "label": "With calls and texts",
+    "logo": "close.com",
+    "value": 639,
+    "display": "$639",
+    "group": 2
+   },
+   {
+    "label": "Scale",
+    "logo": "close.com",
+    "value": 695,
+    "display": "$695",
+    "group": 3
+   },
+   {
+    "label": "With calls and texts",
+    "logo": "close.com",
+    "value": 839,
+    "display": "$839",
+    "group": 3
+   }
+  ],
+  "foot": "40 two-minute calls and 10 short texts a day per rep, 21 days."
+ },
+ {
+  "file": "compare.svg",
+  "svgTitle": "What a team of 5 pays a month on yearly billing, Close vs other CRMs",
+  "desc": "A team of 5 a month on yearly billing: Close Essentials $175 and Growth $495, plus calls and texts; Omniscient Growth $195, Pro $295 and Enterprise $645; Copper Basic $115 and Professional $295; Salesflare Growth $145 and Pro $245. From each vendor's site, December 2026.",
+  "type": "bars",
+  "label": "Team of 5",
+  "title": "Monthly bill, billed yearly",
+  "rows": [
+   {
+    "label": "Close Essentials",
+    "logo": "close.com",
+    "value": 175,
+    "display": "$175",
+    "group": 1
+   },
+   {
+    "label": "Close Growth",
+    "logo": "close.com",
+    "value": 495,
+    "display": "$495",
+    "group": 1
+   },
+   {
+    "label": "Omniscient Growth",
+    "logo": "tryomniscient.com",
+    "value": 195,
+    "display": "$195",
+    "group": 2
+   },
+   {
+    "label": "Omniscient Pro",
+    "logo": "tryomniscient.com",
+    "value": 295,
+    "display": "$295",
+    "group": 2
+   },
+   {
+    "label": "Omniscient Enterprise",
+    "logo": "tryomniscient.com",
+    "value": 645,
+    "display": "$645",
+    "group": 2
+   },
+   {
+    "label": "Copper Basic",
+    "logo": "copper.com",
+    "value": 115,
+    "display": "$115",
+    "group": 3
+   },
+   {
+    "label": "Copper Professional",
+    "logo": "copper.com",
+    "value": 295,
+    "display": "$295",
+    "group": 3
+   },
+   {
+    "label": "Salesflare Growth",
+    "logo": "salesflare.com",
+    "value": 145,
+    "display": "$145",
+    "group": 4
+   },
+   {
+    "label": "Salesflare Pro",
+    "logo": "salesflare.com",
+    "value": 245,
+    "display": "$245",
+    "group": 4
+   }
+  ],
+  "foot": "Close bills calls and texts on top."
+ }
+]

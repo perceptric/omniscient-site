@@ -1,0 +1,173 @@
+[
+ {
+  "file": "plans.svg",
+  "svgTitle": "Copper plans per seat a month, billed yearly",
+  "desc": "Copper plans per seat a month on yearly billing: Basic $23, or $29 billed monthly, with up to 2,500 contacts and no sales tracking; Professional $59, or $69 billed monthly, with up to 15,000 contacts and sales tracking; Business $99, or $134 billed monthly, with unlimited contacts. From copper.com/pricing, December 2026.",
+  "type": "plans",
+  "label": "Copper pricing",
+  "title": "Per seat a month, billed yearly",
+  "head": [
+   "Plan",
+   "Billed yearly",
+   "Details"
+  ],
+  "rows": [
+   {
+    "name": "Basic",
+    "logo": "copper.com",
+    "price": "$23",
+    "unit": "/ seat",
+    "note": "2,500 contacts, no sales tracking"
+   },
+   {
+    "name": "Professional",
+    "logo": "copper.com",
+    "price": "$59",
+    "unit": "/ seat",
+    "note": "15,000 contacts, adds sales tracking"
+   },
+   {
+    "name": "Business",
+    "logo": "copper.com",
+    "price": "$99",
+    "unit": "/ seat",
+    "note": "Unlimited contacts, adds email series"
+   }
+  ],
+  "foot": "Billed monthly: $29, $69 and $134."
+ },
+ {
+  "file": "team-cost.svg",
+  "svgTitle": "What a team of 5 pays Copper a month, yearly against monthly billing",
+  "desc": "What five seats of Copper cost a month: Basic $115 billed yearly or $145 billed monthly; Professional $295 or $345; Business $495 or $670. From copper.com/pricing, December 2026.",
+  "type": "bars",
+  "label": "Team of 5",
+  "title": "Yearly against monthly billing",
+  "rows": [
+   {
+    "label": "Basic, yearly",
+    "logo": "copper.com",
+    "value": 115,
+    "display": "$115",
+    "group": 1
+   },
+   {
+    "label": "Basic, monthly",
+    "logo": "copper.com",
+    "value": 145,
+    "display": "$145",
+    "group": 1
+   },
+   {
+    "label": "Professional, yearly",
+    "logo": "copper.com",
+    "value": 295,
+    "display": "$295",
+    "group": 2
+   },
+   {
+    "label": "Professional, monthly",
+    "logo": "copper.com",
+    "value": 345,
+    "display": "$345",
+    "group": 2
+   },
+   {
+    "label": "Business, yearly",
+    "logo": "copper.com",
+    "value": 495,
+    "display": "$495",
+    "group": 3
+   },
+   {
+    "label": "Business, monthly",
+    "logo": "copper.com",
+    "value": 670,
+    "display": "$670",
+    "group": 3
+   }
+  ],
+  "foot": "Before tax."
+ },
+ {
+  "file": "compare.svg",
+  "svgTitle": "What a team of 5 pays a month on yearly billing, Copper vs other CRMs",
+  "desc": "A team of 5 a month on yearly billing: Copper Basic $115, Professional $295 and Business $495; Omniscient Growth $195, Pro $295 and Enterprise $645; Close Essentials $175 and Growth $495, plus calls and texts; Salesflare Growth $145 and Pro $245. From each vendor's site, December 2026.",
+  "type": "bars",
+  "label": "Team of 5",
+  "title": "Monthly bill, billed yearly",
+  "rows": [
+   {
+    "label": "Copper Basic",
+    "logo": "copper.com",
+    "value": 115,
+    "display": "$115",
+    "group": 1
+   },
+   {
+    "label": "Copper Professional",
+    "logo": "copper.com",
+    "value": 295,
+    "display": "$295",
+    "group": 1
+   },
+   {
+    "label": "Copper Business",
+    "logo": "copper.com",
+    "value": 495,
+    "display": "$495",
+    "group": 1
+   },
+   {
+    "label": "Omniscient Growth",
+    "logo": "tryomniscient.com",
+    "value": 195,
+    "display": "$195",
+    "group": 2
+   },
+   {
+    "label": "Omniscient Pro",
+    "logo": "tryomniscient.com",
+    "value": 295,
+    "display": "$295",
+    "group": 2
+   },
+   {
+    "label": "Omniscient Enterprise",
+    "logo": "tryomniscient.com",
+    "value": 645,
+    "display": "$645",
+    "group": 2
+   },
+   {
+    "label": "Close Essentials",
+    "logo": "close.com",
+    "value": 175,
+    "display": "$175",
+    "group": 3
+   },
+   {
+    "label": "Close Growth",
+    "logo": "close.com",
+    "value": 495,
+    "display": "$495",
+    "group": 3
+   },
+   {
+    "label": "Salesflare Growth",
+    "logo": "salesflare.com",
+    "value": 145,
+    "display": "$145",
+    "group": 4
+   },
+   {
+    "label": "Salesflare Pro",
+    "logo": "salesflare.com",
+    "value": 245,
+    "display": "$245",
+    "group": 4
+   }
+  ],
+  "foot": "Close bills calls and texts on top."
+ }
+]
