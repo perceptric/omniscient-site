@@ -627,10 +627,10 @@
       "evidence": "5 x $39, 5 x $59, 5 x $129"
     },
     {
-      "id": "prague-team",
-      "claim": "The four-person design agency in Prague, its leads, the food brand, the 60 people from a design fair, the 20 best leads and the quoted sentences are made up",
+      "id": "example-list",
+      "claim": "60 new contacts from an event, and starting with the 20 best leads",
       "status": "example",
-      "evidence": "The post says the agency is made up in its second paragraph"
+      "evidence": "Sample size for the math"
     },
     {
       "id": "omni-team-of-4",

@@ -207,10 +207,10 @@
       "evidence": "5 x $39, 5 x $59, 5 x $129"
     },
     {
-      "id": "dallas-team",
-      "claim": "The six reps in Dallas, the churches, the committee, the $30,000 building fund, the four months and the quoted sentences are made up",
+      "id": "example-buyer-quote",
+      "claim": "A buyer mentions $30,000 on a call and Otto suggests that amount",
       "status": "example",
-      "evidence": "The post says the team is made up in its second paragraph"
+      "evidence": "Example of what a buyer or user might say, to show the feature"
     },
     {
       "id": "close-recordings",

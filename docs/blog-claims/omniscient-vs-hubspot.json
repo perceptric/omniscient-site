@@ -135,10 +135,10 @@
       "evidence": "7 x $39, 7 x $59, 12 x $413"
     },
     {
-      "id": "example-ottawa",
-      "claim": "A made-up buyer asks for 12 bikes",
+      "id": "example-buyer-quote",
+      "claim": "A buyer says they'd take 12 seats on a call",
       "status": "example",
-      "evidence": "Part of the made-up Ottawa team's story"
+      "evidence": "Example of what a buyer or user might say, to show the feature"
     }
   ]
 }

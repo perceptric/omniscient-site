@@ -363,16 +363,16 @@
       "evidence": "10 x $39, 10 x $59, 10 x $129"
     },
     {
-      "id": "omni-emails-per-rep",
-      "claim": "5,000 emails a month shared by three reps is more than 1,600 each",
-      "status": "math",
-      "evidence": "5,000 / 3 = 1,666"
+      "id": "example-list",
+      "claim": "A team of 10, and 200 target companies to load",
+      "status": "example",
+      "evidence": "Sample size for the math"
     },
     {
-      "id": "example-seattle",
-      "claim": "The made-up Seattle startup has 10 people and could load 200 clinic groups",
-      "status": "example",
-      "evidence": "Part of the made-up Seattle team's story"
+      "id": "emails-a-day",
+      "claim": "5,000 emails a month is more than 160 a day",
+      "status": "math",
+      "evidence": "5,000 / 31 = 161"
     }
   ]
 }

@@ -111,10 +111,10 @@
       "evidence": "5 x $39, 5 x $59, 5 x $129"
     },
     {
-      "id": "geneva-team",
-      "claim": "The six-person executive search firm in Geneva, its 3,000 candidates, 40 active clients, 200 breakfast guests, the 2021 lunch and the quoted sentences are made up",
+      "id": "example-list",
+      "claim": "3,000 contacts for the AI field limit, 200 webinar invitations and 40 active customers to move first",
       "status": "example",
-      "evidence": "The post says the firm is made up in its second paragraph"
+      "evidence": "Sample size for the math"
     },
     {
       "id": "folk-limits",

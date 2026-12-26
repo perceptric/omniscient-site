@@ -255,10 +255,10 @@
       "evidence": "5 x $39, 5 x $59, 5 x $129"
     },
     {
-      "id": "helsinki-team",
-      "claim": "The Helsinki team of eight, the grocery chain with 40 stores (12 live, 28 waiting), the 40 buyers and the quoted sentences are made up",
+      "id": "example-list",
+      "claim": "A price update goes to 40 customers at once, under the bulk send limit of 50",
       "status": "example",
-      "evidence": "The post says the team is made up in its second paragraph"
+      "evidence": "Sample size for the math"
     },
     {
       "id": "attio-objects",

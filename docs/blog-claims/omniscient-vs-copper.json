@@ -69,10 +69,10 @@
       "evidence": "$47/$39 = 1.205, $71/$59 = 1.203, $155/$129 = 1.202, prices from https://tryomniscient.com/pricing/"
     },
     {
-      "id": "melbourne-team",
-      "claim": "The five-person architecture firm in Melbourne, its proposals, the school hall with a fee under $60,000, the board meeting on the 14th and the quoted sentences are made up",
+      "id": "example-buyer-quote",
+      "claim": "A buyer mentions a price under $60,000 and a board meeting on the 14th on a call",
       "status": "example",
-      "evidence": "The post says the firm is made up in its second paragraph"
+      "evidence": "Example of what a buyer or user might say, to show the feature"
     },
     {
       "id": "bulk-email-gmail",

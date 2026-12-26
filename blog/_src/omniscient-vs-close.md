@@ -14,7 +14,7 @@ summary: "A friendly look at Close and Omniscient side by side on calling, meeti
 
 Count the phone calls your team made yesterday. If it's more than a few dozen, you may already have your answer in the Omniscient vs Close question, because Close has a phone built in and Omniscient doesn't have a dialer at all.
 
-Many teams sit somewhere in the middle, though. So we'll follow six reps in Dallas who sell security systems to churches. We made them up, and the prices and limits they run into are real. They call church offices to get a foot in the door, then sit down with a building committee to win the job.
+Many teams sit somewhere in the middle, though. You call to get the first meeting, then win the deal over video calls and long email threads. Dial by hand and the morning is gone after a handful of calls. Skip the notes after a meeting and no one can say what you promised.
 
 By the end, you'll know which CRM suits the way you sell and what it would cost, phone bill included. 📞
 
@@ -32,14 +32,14 @@ Close | close.com | A sales CRM with built-in calling, email and SMS, plus Chloe
 
 ## Where Close shines
 
-Say the church offices on the Dallas list only pick up in the mornings. That leaves about three hours to reach as many as possible, and Close is made for those three hours. On Growth, the Power Dialer works through the list for you. When a call reaches voicemail, the rep drops in a recorded message and moves on.
+Say the people on your list only pick up in the mornings. That leaves about three hours to reach as many as possible, and Close is made for those three hours. On Growth, the Power Dialer works through the list for you. When a call reaches voicemail, the rep drops in a recorded message and moves on.
 
 ![Close homepage](tool:close.com)
 
 You don't need Growth to use the phone. Every plan has calling, email and SMS, and each call logs to the lead on its own. These parts help too:
 
-- Smart Views turn the pipeline into lists, such as every church that hasn't heard from you in a month.
-- Local Presence, from Essentials, shows a local number. A pastor in Tulsa sees a Tulsa number, even when the call comes from Dallas.
+- Smart Views turn the pipeline into lists, such as every lead that hasn't heard from you in a month.
+- Local Presence, from Essentials, shows a local number. A buyer two states away sees a number from their own area.
 - Chloe, Close's AI assistant, answers questions about your leads and can take action in Close. AI Agents can call, qualify and follow up with new leads.
 - Scale adds the Predictive Dialer and live call coaching, which helps when you have new reps to train.
 - Close connects to more than 100 tools and has an MCP server for ChatGPT and Claude. Its high-volume API starts on Essentials.
@@ -54,11 +54,11 @@ The missing dialer isn't the only gap to plan for. Omniscient has no bulk market
 
 ![Omniscient homepage](tool:tryomniscient.com)
 
-Its strength is everything around the call: one agentic CRM for the whole sales motion. The Dallas team would notice it most on committee night.
+Its strength is everything around the call: one agentic CRM for the whole sales motion. You'd notice it most around a big meeting.
 
-A building committee might have seven people around the table, and each cares about something different. On Pro, Otto, the built-in agent, writes the rep a one-page brief that afternoon. It lists who's coming and which questions are still open. If the meeting is on Zoom, Google Meet or Teams, the notes and action items are on the deal soon after it ends.
+You expected one buyer, and now there are seven names on the invite. On Pro, Otto, the built-in agent, writes you a one-page brief before the meeting. It lists who's coming and which questions are still open. If you meet on Zoom, Google Meet or Teams, the notes and action items are on the deal soon after it ends.
 
-Then comes the slow part, because committees often take weeks to decide. When the treasurer finally emails with a question, it rises to the top of the inbox with a reply drafted. The rep checks it and sends it from their own address. If that rep is away, a teammate can ask Otto what was agreed about the side-door cameras. The answer comes with the quote and the date.
+Then comes the slow part, because a group can take weeks to decide. When their finance lead finally emails with a question, it rises to the top of your inbox with a reply drafted. You check it and send it from your own address. If you're away that day, a teammate can ask Otto what was agreed about the start date. The answer comes with the quote and the date.
 
 ## Omniscient vs Close feature by feature
 
@@ -79,11 +79,11 @@ The first and sixth rows matter most here. Close is the stronger one for calling
 
 ## Calls, meetings and email
 
-Follow one sale and you can see where each CRM earns its price. A rep calls a church in Plano, and the office manager says, "You'd have to talk to our building committee." That first call belongs to Close. The rep dialed from the CRM, the call logged itself, and the next number is already ringing.
+Follow one sale and you can see where each CRM earns its price. A rep calls a new company, and whoever answers says, "You'd have to talk to our operations manager." That first call belongs to Close. The rep dialed from the CRM, the call logged itself, and the next number is already ringing.
 
-Recordings stay for 30 days on Solo and Essentials, 90 days on Growth and with no time limit on Scale. If the committee takes four months to decide, a rep on Growth can no longer replay that first call. So it's worth writing down anything that matters. A written transcript of phone calls comes from the Call Assistant, which is a paid add-on. For online meetings, the AI Notetaker is on every plan and captures notes, summaries and next steps.
+Recordings stay for 30 days on Solo and Essentials, 90 days on Growth and with no time limit on Scale. If a buyer takes four months to decide, a rep on Growth can no longer replay that first call. So it's worth writing down anything that matters. A written transcript of phone calls comes from the Call Assistant, which is a paid add-on. For online meetings, the AI Notetaker is on every plan and captures notes, summaries and next steps.
 
-Omniscient comes in from the committee meeting onward. "We have $30,000 in the building fund, and we'd like it done before the summer camps," the treasurer says. Otto suggests that amount and a new close date, each with those words beside it. The rep accepts or skips each one, and the deal stays as it was until they do.
+Omniscient comes in from the first meeting onward. Say the buyer tells you, "We have $30,000 set aside, and we'd like it done before the summer." Otto suggests that amount and a new close date, each with those words beside it. You accept or skip each one, and the deal stays as it was until you do.
 
 ![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
 
@@ -105,19 +105,19 @@ Credits pay for AI Agents, enrichment, Auto Updates and Chloe chats past a weekl
 
 In Omniscient, the CRM's AI is in the seat price. Otto reads from [Omniscience](/product/omniscience/), a shared memory that holds the team's emails, calls and meetings. Claude, ChatGPT and Cursor can read it too, through the [MCP server](/product/mcp/).
 
-You can also teach Otto how your team does a job. That's called a [skill](/product/skills/), and it's a set of steps Otto follows the same way each time. Ready ones cover finding leads, researching an account, preparing for a meeting, wrapping up a call and reviewing the pipeline. A Dallas manager could add a "committee recap" that always lists who has a vote and what worries them. Prices and common objections go in [Knowledge](/product/knowledge/), so Otto's drafts quote the right ones.
+You can also teach Otto how your team does a job. That's called a [skill](/product/skills/), and it's a set of steps Otto follows the same way each time. Ready ones cover finding leads, researching an account, preparing for a meeting, wrapping up a call and reviewing the pipeline. A manager could add a "meeting recap" that always lists who has a say and what worries them. Prices and common objections go in [Knowledge](/product/knowledge/), so Otto's drafts quote the right ones.
 
 ## Finding new leads
 
-Where will next month's churches come from? Close can collect inquiries through website forms on every plan, and you can load a list of your own. AI Enrichment then fills in contact and company details, and AI Agents can make the first call, using AI credits.
+Your reps can only call the names you give them, so where will next month's come from? Close can collect inquiries through website forms on every plan, and you can load a list of your own. AI Enrichment then fills in contact and company details, and AI Agents can make the first call, using AI credits.
 
-With Omniscient, you'd start by describing the buyer: "operations directors at large churches in Texas and Oklahoma." Otto comes back with a few sample leads, then a full list with work emails. It can also look for people at one church you name, or for places like your best customers. You choose which ones to save. Growth includes 100 new leads a month per seat, and the [Find leads](/product/find-leads/) page shows how a search works.
+With Omniscient, you'd start by describing the buyer: "operations directors at manufacturers in the Midwest." Otto comes back with a few sample leads, then a full list with work emails. It can also look for people at one company you name, or for companies like your best customers. You choose which ones to save. Growth includes 100 new leads a month per seat, and the [Find leads](/product/find-leads/) page shows how a search works.
 
-Try this with your own market before you count on it. A small church run by volunteers may not have anyone with a work email, and then a phone and a good list will take you further.
+Try this with your own market before you count on it. A very small business may have no work email to find, and then a phone and a good list will take you further.
 
 ## Omniscient vs Close plans
 
-Two Close plans fit six reps who call every morning, and the gap between them is wide. Essentials costs $35 per user a month and has no automatic dialer. Growth costs $99 and has the Power Dialer. Solo is $9 a month for 1 user, and Scale is $139 per user. Those are yearly billing prices. Billed monthly, the four plans are $19, $49, $109 and $149.
+Two Close plans fit a team of six that calls every day, and the gap between them is wide. Essentials costs $35 per user a month and has no automatic dialer. Growth costs $99 and has the Power Dialer. Solo is $9 a month for 1 user, and Scale is $139 per user. Those are yearly billing prices. Billed monthly, the four plans are $19, $49, $109 and $149.
 
 Each plan starts with a 14-day free trial, with no credit card. New customers can also get their first subscription payment back within 30 days.
 
@@ -133,7 +133,7 @@ Omniscient costs $39 a seat a month on Growth, $59 on Pro and $129 on Enterprise
 
 ![Omniscient plans a month, billed yearly: Growth $39 per seat, Pro $59 per seat and Enterprise $129 per seat, each with a 14-day free trial](plans.svg "Omniscient plans a month, billed yearly")
 
-With yearly billing, the Dallas team would pay $210 a month for Close Essentials or $594 for Growth. Omniscient would be $234 on Growth or $354 on Pro. If your team is five people, this chart has your numbers:
+With yearly billing, a team of six pays $210 a month for Close Essentials or $594 for Growth. Omniscient would be $234 on Growth or $354 on Pro. If your team is five people, this chart has your numbers:
 
 ![What a team of 5 users pays a month on yearly billing: Close Essentials $175, Growth $495 and Scale $695, plus calling and SMS usage; Omniscient Growth $195, Pro $295 and Enterprise $645](team-cost.svg "A team of 5 users, billed yearly")
 
@@ -161,13 +161,13 @@ This order keeps the calls going while you move:
 5. Add your Knowledge: Add your pricing, playbook and product facts, so Otto uses them in answers and drafts.
 ```
 
-Sort out your phone numbers before you cancel, since church offices may still call the old ones back. Our list of [Close CRM alternatives](/blog/close-crm-alternatives/) covers other places to go.
+Sort out your phone numbers before you cancel, since buyers may still call the old ones back. Our list of [Close CRM alternatives](/blog/close-crm-alternatives/) covers other places to go.
 
 ## Which one should you choose
 
-For the Dallas team, we'd pick Close. Every sale starts with a call to a church office, and no amount of meeting prep makes up for a missing dialer. They could begin on Essentials and move to Growth when dialing by hand gets slow.
+If your day is mostly calls, pick Close. No amount of meeting prep makes up for a missing dialer. You could begin on Essentials and move to Growth when dialing by hand gets slow.
 
-We'd change our mind if referrals started bringing in most of the work. Then the week would fill up with committee meetings, and Omniscient Pro would cost $240 a month less than Close Growth.
+If your week is mostly meetings and email, pick Omniscient. For a team of six, Omniscient Pro costs $240 a month less than Close Growth, and you wouldn't be paying for a dialer you rarely use.
 
 Choose Close if:
 
