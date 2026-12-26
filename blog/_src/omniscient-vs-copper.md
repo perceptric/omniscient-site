@@ -5,7 +5,7 @@ target_keyword: "omniscient vs copper"
 meta_description: "Omniscient vs Copper for 2027, side by side: Gmail, records, AI help, email, pricing for a team of 5 and switching, so you can pick the CRM that fits your team."
 type: versus
 topic: crm
-updated: 2026-12-22
+updated: 2026-12-26
 summary: "A friendly side-by-side of Copper and Omniscient on Gmail, records, AI help, email, seat pricing and switching, with December 2026 plans from both."
 ---
 
@@ -38,13 +38,14 @@ Copper is a friendly CRM for service businesses, like agencies, consulting firms
 Here's how [Copper's plans](https://www.copper.com/pricing) work:
 
 - Every plan includes pipelines, project management, task automation and contact enrichment, so new contacts get filled-in details.
-- The Chrome extension brings Copper into Gmail and Google Calendar, and it syncs your Google contacts, Drive files and Sheets.
-- Professional adds workflow automation, bulk email and reporting, and it raises the limit from 2,500 to 15,000 contacts.
+- Pipelines on Basic come ["without Sales Tracking"](https://support.copper.com/en/articles/9533612-working-with-new-pipelines), so you can't mark a deal Won or Lost or see what each stage is worth until Professional.
+- The Chrome extension brings Copper into Gmail and Google Calendar, and it syncs your Google contacts and Drive files. Google Sheets sync starts on Professional.
+- Professional adds sales tracking, workflow automation, bulk email and reporting, and it raises the limit from 2,500 to 15,000 contacts.
 - Business adds email series, custom reports, multi-currency and unlimited contacts.
 
 ![An email open in Gmail with the Copper Chrome extension panel on the right, showing an Add To Copper button and the sender's address, website, LinkedIn and company details](/assets/blog/copper-crm-review/copper-gmail.webp "The Copper extension in Gmail. Image: Copper help center")
 
-Copper is the one we'd point a small agency to if the team wants clients, deals and projects in one simple place next to Gmail. It also has iOS and Android apps, Zapier for more than 5,000 other apps, and an API.
+Copper is the one we'd point a small agency to if the team wants clients, deals and projects in one simple place next to Gmail. It also has iOS and Android apps and Zapier for more than 5,000 other apps, and Professional adds an API.
 
 ## Where Omniscient shines
 
@@ -70,12 +71,13 @@ Here's a quick side-by-side look at the two. [Copper's plans](https://www.copper
 |---|---|---|
 | Email and calendar | Gmail and Google Calendar, inside the Chrome extension | Gmail, Outlook and your calendar |
 | Contacts | 2,500 on Basic, 15,000 on Professional, unlimited on Business | Companies, people and opportunities on every plan |
+| Sales tracking | From Professional. Basic has pipelines without Won, Lost or stage totals | Opportunities on every plan, with the pipeline board and forecast from Pro |
 | Finding new leads | Contact enrichment for people you add | Lead lists with verified work emails, from 100 a month on Growth to 10,000 on Enterprise |
 | Sends email | Bulk email from Professional, email series on Business | Email campaigns that send themselves, from 5,000 emails a month on Growth |
-| Calls | Calling apps like JustCall and RingCentral connect to Copper | Notes, action items and transcripts from Meet, Zoom and Teams |
-| AI help | An AI email template writer and rewriter | Otto finds leads, preps meetings, recaps calls and answers with the quote behind each fact |
+| Calls | Calling apps like JustCall and RingCentral connect from Professional | Notes, action items and transcripts from Meet, Zoom and Teams |
+| AI help | An AI email template writer and rewriter, from Professional | Otto finds leads, preps meetings, recaps calls and answers with the quote behind each fact |
 | Projects | Project pipelines for the work after a deal closes | Custom objects and fields in the data model |
-| Connects to | Zapier, Slack, QuickBooks, DocuSign, an API and mobile apps | MCP for Claude, ChatGPT and Cursor, and a REST API with webhooks |
+| Connects to | Zapier and mobile apps on every plan. Slack, QuickBooks, DocuSign and an API from Professional | MCP for Claude, ChatGPT and Cursor, and a REST API with webhooks |
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=omniscient-vs-copper&start=crm)**
 
@@ -91,7 +93,7 @@ Omniscient saves each email, meeting and transcript to the right company, person
 
 ## AI in Copper and Omniscient
 
-Copper's AI helps you write. It can draft an email template for a common moment, like a quote reminder or a referral request, and it can rewrite a sentence so it reads clearer or warmer.
+Copper's AI helps you write, and it starts on Professional. It can draft an email template for a common moment, like a quote reminder or a referral request, and it can rewrite a sentence so it reads clearer or warmer.
 
 ![The Copper Edit Email Template window with a Draft an email template for me option and a menu of template types such as Webform Response, Quote Reminder and Request Referrals](/assets/blog/copper-crm-review/copper-ai-template.webp "AI email template drafts. Image: Copper help center")
 
@@ -111,7 +113,7 @@ Since every rep runs the same steps, the same question gets the same kind of ans
 
 ## Email: where Copper shines
 
-Copper is great for keeping in touch with the clients you already have. Professional adds bulk email, so you can send a personal-feeling note to a group, and Copper tracks opens and clicks so you can see who read it. Business adds email series, a set of emails that go out over time.
+Copper is great for keeping in touch with the clients you already have. Professional adds bulk email, so you can send a personal-feeling note to a group and see who opened it. Business adds click tracking and email series, a set of emails that go out over time.
 
 ![A Copper workflow automation trigger set to run when a specific field is updated on an opportunity, with conditions for Status equals Won and Pipeline equals Sales](/assets/blog/copper-crm-review/copper-workflow.webp "A workflow automation trigger. Image: Copper help center")
 
@@ -142,7 +144,7 @@ For a team of 5 on yearly billing, Copper Basic comes to $115 a month, Professio
 
 Two things tend to move the bill more than the headline price:
 
-- On Copper, workflows, bulk email and reporting start on Professional, so it helps to price Copper at Professional if you need any of them.
+- On Copper, sales tracking, workflows, bulk email and reporting start on Professional, so price it there if you need any of them. Our [Copper CRM pricing guide](/blog/copper-crm-pricing/) covers what Basic leaves out.
 - On Omniscient, the forecast and website visitors start on Pro, and deal reviews come with Enterprise. Every seat includes the CRM's AI and new leads with verified work emails.
 
 ## Moving from Copper to Omniscient

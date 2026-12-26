@@ -5,7 +5,7 @@ target_keyword: "copper crm"
 meta_description: "Our Copper CRM review for 2027: what Copper does best, how it works inside Google Workspace, its pipelines and projects, plans and limits, and who it fits."
 type: review
 topic: crm
-updated: 2026-12-20
+updated: 2026-12-26
 summary: "A friendly Copper CRM review: what Copper does best, how it works inside Google Workspace, what each plan includes and which service businesses it fits."
 ---
 
@@ -37,9 +37,9 @@ Copper is best at fitting into Google Workspace. It connects to your Google acco
 
 Here's what stands out once you start using it:
 
-- **Built for Google Workspace.** Gmail, Google Calendar, Contacts, Drive and Sheets sync with Copper, and the Chrome extension works right inside Gmail.
+- **Built for Google Workspace.** Gmail, Google Calendar, Contacts and Drive sync with Copper, and the Chrome extension works right inside Gmail.
 - **Easy to set up.** You don't need to write code or hire an admin to get Copper running.
-- **Deals and projects together.** Pipelines track the sale, and project management tracks the work after it closes.
+- **Deals and projects together.** Pipelines follow each deal, and project management tracks the work after it closes.
 - **Built for repeat business.** An activity feed, rekindle emails and feedback follow-ups help you stay close to past clients.
 - **Trusted by many teams.** More than 30,000 companies use Copper.
 
@@ -49,13 +49,15 @@ Here are the parts of Copper that service teams use most, with links to Copper's
 
 ### Google Workspace integration
 
-Copper syncs Gmail email, contacts and files, Google Calendar and Google Contacts. It also works with Google Drive, Google Sheets and Looker Studio. The Chrome extension shows client details next to each email, so you can add a contact or update a deal without switching tabs.
+Copper syncs Gmail email, contacts and files, Google Calendar and Google Contacts. It also works with Google Drive on every plan, and with Google Sheets and Looker Studio from Professional. The Chrome extension shows client details next to each email, so you can add a contact or update a deal without switching tabs.
 
 ![An email open in Gmail with the Copper Chrome extension panel on the right, showing an Add To Copper button and the sender's address, website, LinkedIn and company details](copper-gmail.webp "The Copper extension in Gmail. Image: Copper help center")
 
 ### Pipelines and deal management
 
-Drag-and-drop pipelines track each deal by stage. Flags and alerts point out deals that need attention, so nothing slips past you. Copper also tracks revenue and helps with contracts and proposals.
+Drag-and-drop pipelines show each deal by stage. Flags and alerts point out deals that need attention, so nothing slips past you.
+
+Every plan has pipelines, but Copper's help center lists the ones on Basic as ["without Sales Tracking"](https://support.copper.com/en/articles/9533612-working-with-new-pipelines). On Basic, you can't mark a deal Won or Lost, see what each stage is worth or set a chance of winning. Those start on Professional, along with leads, sales opportunities and revenue tracking. If someone asks you every Friday what's in the pipeline, price Professional from the start.
 
 ![A Copper pipeline board with Discovery Call Booked, Demo and Negotiation stages, deal cards with company, contact and value, and a Pipeline card flags panel with High Value and Slipping flags turned on](copper-pipeline.webp "A pipeline board with card flags. Image: Copper help center")
 
@@ -67,7 +69,7 @@ Copper includes project management on every plan, so your team can track client 
 
 ### Email and automation
 
-Copper includes email templates and open and click tracking, so you can see when people read your emails. Basic includes task automation. Professional adds workflow automation and bulk email, and Business adds email series, Copper's way to send a set of follow-up emails over time. Copper also includes an AI email template generator and an AI email rewriter.
+Every plan includes email templates and task automation. Professional adds workflow automation, bulk email and open tracking, so you can see who opened your note. It also adds two AI tools: one drafts email templates, and the other tidies up your wording. Business adds click tracking and email series, Copper's way to send a set of follow-up emails over time.
 
 ![A Copper workflow automation trigger set to run when a specific field is updated on an opportunity, with conditions for Status equals Won and Pipeline equals Sales](copper-workflow.webp "A workflow automation trigger. Image: Copper help center")
 
@@ -81,7 +83,7 @@ Professional adds reporting, with activity and pipeline reports. Business adds c
 
 ### Integrations and mobile
 
-Copper connects to tools such as Slack, Zendesk, DocuSign, QuickBooks, PandaDoc, Mailchimp, RingCentral and JustCall, and to more than 5,000 apps through Zapier. It also has an API (a way for other apps to connect) and mobile apps for iOS and Android.
+Every plan comes with mobile apps for iOS and Android, a LinkedIn connection and Zapier, which links Copper to more than 5,000 other apps. Professional adds direct connections to Slack, Zendesk, DocuSign, QuickBooks, PandaDoc, Mailchimp, RingCentral and JustCall, plus an API (a way for other apps to connect).
 
 ## Getting started with Copper
 
@@ -92,7 +94,7 @@ Copper is quick to set up, since it reads from the Google account you already us
 2. Add the Chrome extension: Install it, so you can see client details and update deals right inside Gmail.
 3. Bring in your data: Import contacts and deals from a spreadsheet, and export them any time.
 4. Set up your pipeline: Name your deal stages and add custom fields, labels and owners, so the CRM matches how you work.
-5. Invite your team: Add teammates and set their permissions. Copper also supports single sign-on with Okta.
+5. Invite your team: Add your teammates. Professional lets you set their permissions, and Business adds single sign-on with Okta.
 ```
 
 Most small teams can work in Copper on day one. You can add automations and reports later, as you grow.
@@ -102,18 +104,18 @@ Most small teams can work in Copper on day one. You can add automations and repo
 Here's how [Copper's plans](https://www.copper.com/pricing) work:
 
 ```callout
-Prices are from Copper's site in November 2026.
+Prices are from Copper's site in December 2026.
 ```
 
 ![Copper plans per seat a month on yearly billing: Basic $23, or $29 billed monthly, with up to 2,500 contacts; Professional $59, or $69 billed monthly, with up to 15,000 contacts; Business $99, or $134 billed monthly, with any number of contacts](plans.svg "Copper plans on yearly billing")
 
-- **Basic:** $23 per seat a month billed yearly, or $29 billed monthly, with up to 2,500 contacts.
-- **Professional:** $59 per seat a month billed yearly, or $69 billed monthly, with up to 15,000 contacts.
+- **Basic:** $23 per seat a month billed yearly, or $29 billed monthly, with up to 2,500 contacts and no sales tracking.
+- **Professional:** $59 per seat a month billed yearly, or $69 billed monthly, with up to 15,000 contacts and sales tracking.
 - **Business:** $99 per seat a month billed yearly, or $134 billed monthly, with any number of contacts.
 
 Copper doesn't have a free plan. Every plan starts with a 14-day free trial with no credit card, and yearly billing saves up to 26%. Prices don't include taxes and fees.
 
-![What each Copper plan adds: Basic has pipelines, project management, task automation and contact enrichment; Professional adds workflow automation, bulk email, reporting and integrations; Business adds email series, custom reports, multi-currency and premium support](plan-adds.svg "What each Copper plan adds")
+![What each Copper plan adds: Basic has pipelines without sales tracking, project management, task automation and contact enrichment; Professional adds sales tracking, workflow automation, bulk email, reporting and integrations; Business adds email series, custom reports, multi-currency and premium support](plan-adds.svg "What each Copper plan adds")
 
 ### What a team of 5 pays
 
@@ -121,7 +123,7 @@ A team of 5 on yearly billing pays $115 a month on Basic, $295 on Professional a
 
 ![What a team of 5 users pays a month on yearly billing: Copper Basic $115, Professional $295 and Business $495; Omniscient Growth $195, Pro $295 and Enterprise $645](team-cost.svg "A team of 5 users, billed yearly")
 
-Most growing teams price Copper at Professional, because workflow automation, bulk email, reporting and integrations start there. Personal onboarding and premium support are offered to eligible Professional and Business accounts on yearly plans.
+Most growing teams price Copper at Professional, because sales tracking, workflow automation, bulk email, reporting and most integrations start there. Our [Copper CRM pricing guide](/blog/copper-crm-pricing/) works through what each plan costs a team of five. Personal onboarding and premium support are offered to eligible Professional and Business accounts on yearly plans.
 
 ## Who Copper is for
 
@@ -171,7 +173,7 @@ Omniscient has no bulk marketing email, so teams that need one will want a tool 
 
 ## Conclusion
 
-Copper is a simple, friendly CRM for service businesses that live in Google Workspace. It brings your clients, deals and projects into Gmail with almost no setup.
+Copper is a simple, friendly CRM for service businesses that live in Google Workspace. It brings your clients, deals and projects into Gmail with almost no setup. Sales teams should price Professional, since Basic doesn't track sales.
 
 The best CRM in 2027 does more than sync your inbox. It should find the next customer, capture every conversation in one memory, keep deals current with proof and include its AI in the seat price.
 
@@ -181,9 +183,9 @@ That's why [Omniscient](/) stands out. It combines [lead finding](/product/find-
 Q: How much does Copper CRM cost?
 A: Copper CRM costs $23 per seat a month on Basic, billed yearly, or $29 billed monthly. Professional is $59 per seat a month billed yearly, or $69 monthly, and Business is $99 billed yearly, or $134 monthly. Every plan starts with a 14-day free trial with no credit card.
 Q: Does Copper CRM have a free plan?
-A: No, Copper CRM doesn't have a free plan. Every plan starts with a 14-day free trial, and you don't need a credit card. After the trial, Basic is the lowest-cost plan at $23 per seat a month on yearly billing, with up to 2,500 contacts.
+A: No, Copper CRM doesn't have a free plan. Every plan starts with a 14-day free trial, and you don't need a credit card. After the trial, Basic is the lowest-cost plan at $23 per seat a month on yearly billing. It holds up to 2,500 contacts and doesn't include sales tracking.
 Q: Does Copper CRM work with Gmail?
-A: Yes, Copper CRM is built to work inside Google Workspace. It syncs Gmail email, contacts and files, Google Calendar and Google Contacts, and works with Google Drive and Sheets. Its Chrome extension shows client details next to each email in Gmail.
+A: Yes, Copper CRM is built to work inside Google Workspace. It syncs Gmail email, contacts and files, Google Calendar and Google Contacts, and works with Google Drive. Google Sheets sync starts on Professional. Its Chrome extension shows client details next to each email in Gmail.
 Q: What are Copper CRM's contact limits?
 A: Copper CRM's Basic plan holds up to 2,500 contacts, Professional up to 15,000 and Business any number. If you have a large client list or plan to grow, it helps to price Professional or Business, since the contact limit rises with each plan.
 Q: Which CRM is recommended for teams that need more than Copper's Gmail tools?

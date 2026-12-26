@@ -2,7 +2,7 @@
  {
   "file": "pricing.svg",
   "svgTitle": "Copper and Omniscient prices a month, billed yearly",
-  "desc": "Prices per seat a month, billed yearly. Copper: Basic $23 with up to 2,500 contacts; Professional $59 with up to 15,000 contacts, workflow automation and bulk email; Business $99 with unlimited contacts, email series and custom reports. Omniscient: Growth $39 with a CRM that fills itself in, email campaigns, 5,000 emails and 100 new leads a month; Pro $59 with 2,000 new leads and 10,000 emails a month, website visitors and the forecast; Enterprise $129 with 10,000 new leads and 50,000 emails a month, deal reviews, SSO and audit logs. From copper.com/pricing and tryomniscient.com/pricing, December 2026.",
+  "desc": "Prices per seat a month, billed yearly. Copper: Basic $23 with up to 2,500 contacts and no sales tracking; Professional $59 with up to 15,000 contacts, sales tracking and bulk email; Business $99 with unlimited contacts, email series and custom reports. Omniscient: Growth $39 with a CRM that fills itself in, email campaigns, 5,000 emails and 100 new leads a month; Pro $59 with 2,000 new leads and 10,000 emails a month, website visitors and the forecast; Enterprise $129 with 10,000 new leads and 50,000 emails a month, deal reviews, SSO and audit logs. From copper.com/pricing and tryomniscient.com/pricing, December 2026.",
   "type": "plans",
   "label": "Pricing",
   "title": "A month, billed yearly",
@@ -17,14 +17,14 @@
     "logo": "copper.com",
     "price": "$23",
     "unit": "/ seat",
-    "note": "Up to 2,500 contacts, pipelines and projects"
+    "note": "Up to 2,500 contacts, no sales tracking"
    },
    {
     "name": "Professional",
     "logo": "copper.com",
     "price": "$59",
     "unit": "/ seat",
-    "note": "Up to 15,000 contacts, workflows and bulk email"
+    "note": "Up to 15,000 contacts, sales tracking"
    },
    {
     "name": "Business",

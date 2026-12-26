@@ -72,7 +72,8 @@ Ratings: only the Capterra scores already in our posts (listed under each tool).
 - No free plan. 14-day free trial on every plan, no credit card (copper.com homepage FAQ). Prices are in USD, before taxes and fees.
 - Basic pipelines come without sales tracking (support.copper.com, Working with New Pipelines), and the comparison table crosses out sales opportunities and leads on Basic. So Won and Lost, deal totals by stage and win percentages start on Professional.
 - Contacts: 2,500, 15,000, unlimited. Custom fields: 25, 50, unlimited.
-- From Professional: workflow automation, bulk email, open tracking, the AI email writer and rewriter, API, Slack, QuickBooks, Mailchimp, DocuSign, Zendesk, Google Sheets. From Business: email series, click tracking, custom reports, multi-currency, forms without Copper's branding.
+- From Professional: workflow automation, bulk email, open tracking, the AI email writer and rewriter, API, Slack, QuickBooks, Mailchimp, DocuSign, Zendesk, Google Sheets. From Business: email series, click tracking, custom reports, multi-currency, Okta single sign-on, forms without Copper's branding.
+- Also from Professional: Looker Studio, PandaDoc, JustCall, RingCentral, activity and pipeline reports, team permissions. On every plan: Drive sync, email templates, task automation, LinkedIn, Zapier, mobile apps.
 - Basic: $23/seat/month billed annually or $29/seat/month billed monthly
 - Professional: $59/seat/month billed annually or $69/seat/month billed monthly
 - Business: $99/seat/month billed annually or $134/seat/month billed monthly

@@ -2,7 +2,7 @@
  {
   "file": "plan-adds.svg",
   "svgTitle": "What each Copper plan adds",
-  "desc": "What each Copper plan adds, with prices a month billed yearly: Basic, $23 per seat, includes pipelines, project management, task automation, contact enrichment and up to 2,500 contacts. Professional, $59 per seat, adds workflow automation, bulk email, reporting, integrations and up to 15,000 contacts. Business, $99 per seat, adds email series, custom reports, multi-currency, premium support and unlimited contacts. From copper.com/pricing, December 2026.",
+  "desc": "What each Copper plan adds, with prices a month billed yearly: Basic, $23 per seat, includes pipelines without sales tracking, project management, task automation, contact enrichment and up to 2,500 contacts. Professional, $59 per seat, adds sales tracking, workflow automation, bulk email, reporting, integrations and up to 15,000 contacts. Business, $99 per seat, adds email series, custom reports, multi-currency, premium support and unlimited contacts. From copper.com/pricing, December 2026.",
   "type": "adds",
   "label": "Copper plans",
   "title": "What each plan adds",
@@ -13,7 +13,7 @@
     "sub": "$23 per seat",
     "items": [
      "2,500 contacts",
-     "Pipelines",
+     "Pipelines, no sales tracking",
      "Project management",
      "Task automation",
      "Contact enrichment"
@@ -25,6 +25,7 @@
     "sub": "$59 per seat",
     "items": [
      "15,000 contacts",
+     "Sales tracking",
      "Workflow automation",
      "Bulk email",
      "Reporting",

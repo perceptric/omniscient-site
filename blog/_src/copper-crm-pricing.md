@@ -120,7 +120,7 @@ The Austin agency lands on Professional at $295 a month, or $3,540 a year. If a 
 Copper doesn't list usage fees or credit packs, so there's little to add here. Still, three things can raise what you spend:
 
 - **Tax:** Copper's prices are in US dollars, before taxes and fees.
-- **The apps you connect:** Copper links to JustCall and RingCentral for calls, and to DocuSign and PandaDoc for documents. Each of those has its own subscription.
+- **The apps you connect:** from Professional, Copper links to JustCall and RingCentral for calls, and to DocuSign and PandaDoc for documents. Each of those has its own subscription.
 - **Growing past a limit:** contact number 2,501 is one more than Basic holds, and for five people, Professional costs $180 more a month. If you're at 2,200 today, price Professional now.
 
 Hands-on help depends on your plan too. Personal onboarding and a customer success manager are for eligible Professional and Business teams on yearly billing. Every plan gets live chat, the help center and webinars.

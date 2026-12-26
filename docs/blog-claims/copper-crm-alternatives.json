@@ -1,0 +1,108 @@
+{
+  "evidence_scope": "copper.com/pricing (cards and the check and cross marks in its table), support.copper.com articles on pipelines and the AI email tools, tryomniscient.com/pricing. Attio, Salesflare and Close prices re-read December 26. The other vendors were last read December 13 or earlier and weren't re-read for this Copper update.",
+  "checked": "2026-12-26",
+  "claims": [
+    {
+      "id": "plans",
+      "claim": "Basic $23 or $29 monthly with 2,500 contacts and 25 custom fields; Professional $59 or $69 with 15,000 contacts and 50 custom fields; Business $99 or $134 with unlimited contacts and custom fields; USD, before taxes and fees",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "trial",
+      "claim": "Every plan starts with a 14-day free trial, no credit card; no free plan in the plan list",
+      "status": "supported",
+      "evidence": "https://www.copper.com/ (homepage FAQ) https://www.copper.com/"
+    },
+    {
+      "id": "no-sales-tracking",
+      "claim": "Pipelines on Basic come without sales tracking; without it, statuses are Done, Won't Do and On Hold, deal value isn't added up by stage and win percentages can't be set",
+      "status": "supported",
+      "evidence": "https://support.copper.com/en/articles/9533612-working-with-new-pipelines"
+    },
+    {
+      "id": "opportunities",
+      "claim": "The plan table crosses out sales opportunities, leads and revenue tracking on Basic, and checks them on Professional and Business",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (table)"
+    },
+    {
+      "id": "table",
+      "claim": "Every plan: Drive sync, email templates, task automation, contact enrichment, projects, pipelines, LinkedIn, Zapier (5,000+ apps), mobile apps. From Professional: Google Sheets and Looker Studio, bulk email, open tracking, AI template writer and rewriter, workflow automation, activity and pipeline reports, team permissions, Slack, Zendesk, DocuSign, QuickBooks, PandaDoc, Mailchimp, RingCentral, JustCall, API. Business only: click tracking, email series, custom reports, multi-currency, Okta single sign-on",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (check and cross marks in the table, 62 rows)"
+    },
+    {
+      "id": "ai-plans",
+      "claim": "Both AI email tools are on Professional and Business",
+      "status": "supported",
+      "evidence": "https://support.copper.com/en/articles/11123056-ai-email-rewriter and https://support.copper.com/en/articles/10057873-ai-email-template-creation"
+    },
+    {
+      "id": "omni-plans",
+      "claim": "Growth $39 with 100 new leads and 5,000 emails a month, Pro $59 with the pipeline board and forecast, Enterprise $129 with 10,000 leads; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "count",
+      "claim": "The post lists 11 tools",
+      "status": "math",
+      "evidence": "Counted: headings 1 to 11"
+    },
+    {
+      "id": "attio",
+      "claim": "Plus $40 then $35 a user yearly, or $50 then $44; Pro $100 then $79, or $125 then $99; Ultra $1,000 with 5 users then $189; 14-day trial",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "close",
+      "claim": "Solo $9 or $19, Essentials $35 or $49, Growth $99 or $109, Scale $139 or $149; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "salesflare",
+      "claim": "Growth $29 or $39, Pro $49 or $64, Enterprise $99 or $124 from 5 users; 30-day trial, no card",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "monday",
+      "claim": "Basic $12 or $18, Standard $17 or $25, Pro $28 or $41",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing; read December 13, 2026, see docs/blog-prices.md and docs/blog-checks.md"
+    },
+    {
+      "id": "nutshell",
+      "claim": "Foundation $13, Growth $25, Pro $42, Business $59 a user; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing; read December 13, 2026, see docs/blog-prices.md and docs/blog-checks.md"
+    },
+    {
+      "id": "folk",
+      "claim": "Standard $24, Premium $48, Enterprise from $80, billed annually; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing; read December 13, 2026, see docs/blog-prices.md and docs/blog-checks.md"
+    },
+    {
+      "id": "streak",
+      "claim": "Free $0 Gmail tools; Pro $49 or $59, Pro+ $69 or $89, Enterprise $129 or $159",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing; read December 13, 2026, see docs/blog-prices.md and docs/blog-checks.md"
+    },
+    {
+      "id": "hubspot-zoho",
+      "claim": "HubSpot has a $0 plan; Zoho has a free edition for up to 3 users",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales and https://www.zoho.com/crm/zohocrm-pricing.html; read December 13, 2026, see docs/blog-prices.md and docs/blog-checks.md"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "14-day trial, no card, and an app marketplace",
+      "status": "supported",
+      "evidence": "https://www.pipedrive.com/ homepage and Marketplace, see docs/blog-checks.md"
+    }
+  ]
+}
