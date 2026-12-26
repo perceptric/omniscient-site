@@ -1109,8 +1109,8 @@
     {
       "id": "zoho-yearly",
       "claim": "Zoho CRM yearly billing saves up to 34%",
-      "status": "supported",
-      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (line kept from the live post)"
+      "status": "math",
+      "evidence": "docs/blog-prices.md: Professional is $23 billed annually or $35 monthly, and 1 - 23/35 = 34%"
     },
     {
       "id": "salesforce-team-of-11",

@@ -504,7 +504,7 @@ Pipedrive | pipedrive.com | 4.5/5 | Call updates you approve | [See pricing](htt
 Salesflare | salesflare.com | 4.7/5 | Contacts from email signatures | [$29/user/month billed annually](https://salesflare.com/pricing)
 Copper | copper.com | 4.4/5 | Capture inside Gmail | [$23/seat/month billed annually](https://www.copper.com/pricing)
 folk | folk.app | 4.5/5 | WhatsApp, email and calendar sync | [$24/user/month billed annually](https://www.folk.app/pricing)
-Day AI | day.ai | Not rated | Customer Memory for agents | [$24/agent/month billed annually](https://day.ai/pricing)
+Day AI | day.ai | Not rated | Customer Memory for agents | [$60/month for the first agent, billed annually](https://day.ai/pricing)
 Lightfield | lightfield.com | Not rated | Slack captured with email | [Custom pricing, billed annually](https://lightfield.com/pricing)
 Clarify | clarify.ai | Not rated | Free call recorder, unlimited seats | [$40/month for the workspace, billed annually](https://www.clarify.ai/pricing)
 Coffee | coffee.ai | Not rated | Clean data in your current CRM | [$50/user/month](https://coffee.ai/pricing)

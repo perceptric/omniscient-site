@@ -879,13 +879,13 @@
       "evidence": "https://www.apollo.io/pricing (already in the live post, read December 19, 2026; not on the December 26 sheet)"
     },
     {
-      "id": "close-3",
+      "id": "close-3-seats",
       "claim": "Three Close Essentials users cost $105 a month, billed annually",
       "status": "math",
       "evidence": "3 x $35"
     },
     {
-      "id": "folk-2",
+      "id": "folk-2-seats",
       "claim": "Two folk Standard users cost $48 a month, billed annually",
       "status": "math",
       "evidence": "2 x $24"

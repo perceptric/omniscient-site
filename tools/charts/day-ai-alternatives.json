@@ -2,7 +2,7 @@
  {
   "file": "how-they-charge.svg",
   "svgTitle": "How Day AI and its alternatives charge",
-  "desc": "Six ways these tools charge, from each vendor's site in December 2026. Day AI: a price per agent, from $24 a month billed annually, with teammates free once a Professional agent is on the workspace. Omniscient, HubSpot, Apollo.io, Close and folk: a price per seat. Attio: a monthly workspace fee that includes one seat, then a price for each added seat. Lightfield: yearly plans through its sales team, Growth for up to 20 seats and Enterprise for 21 and up. Clarify: unlimited seats, with plans priced by monthly credits. Monaco: a $10,000 upfront commit in usage credits, then pay as you go.",
+  "desc": "Six ways these tools charge, from each vendor's site in December 2026. Day AI: a price per agent, $60 a month for the first and from $24 for more, billed annually, with teammates free. Omniscient, HubSpot, Apollo.io, Close and folk: a price per seat. Attio: a monthly workspace fee that includes one seat, then a price for each added seat. Lightfield: yearly plans through its sales team, Growth for up to 20 seats and Enterprise for 21 and up. Clarify: unlimited seats, with plans priced by monthly credits. Monaco: a $10,000 upfront commit in usage credits, then pay as you go.",
   "type": "cards",
   "label": "Pricing",
   "title": "Six ways to pay",
@@ -11,7 +11,7 @@
    {
     "icon": "bot",
     "name": "Per agent",
-    "text": "Agents from $24 a month, teammates free with a Professional agent",
+    "text": "First agent $60 a month, then from $24, with teammates free",
     "logos": [
      "day.ai"
     ]

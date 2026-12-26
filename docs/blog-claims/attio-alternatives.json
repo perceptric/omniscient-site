@@ -1260,7 +1260,7 @@
       "id": "hubspot-apps",
       "claim": "HubSpot has more than 2,000 marketplace integrations",
       "status": "supported",
-      "evidence": "docs/blog-claims/pipedrive-alternatives.json and the post before this edit"
+      "evidence": "blog/_src/hubspot-crm-review.md and this post before the edit, both citing hubspot.com (https://www.hubspot.com/)"
     },
     {
       "id": "folk-team-of-9",

@@ -529,6 +529,8 @@ Limits:
 - Data is hosted in the United States, in an Amazon datacenter in North Virginia. Why it matters: A team that must keep customer data in another country should check this first.
 
 Strengths:
+- It syncs with your Google or Outlook inbox and calendar, so emails and meetings are logged on each contact (lessannoyingcrm.com, December 26, 2026).
+- It emails you a daily list of who to follow up with.
 - Every feature is included in the one price.
 - Support by email and phone is free, even during the trial.
 - There is no contract, and you can cancel anytime.
