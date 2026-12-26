@@ -13,7 +13,7 @@ summary: "A friendly guide to Pipedrive pricing: how the four plans work, the li
 
 Pipedrive pricing is per seat, so your bill is one number times the people on your team. Picking that number is the hard part. The four plans share the same pipeline board, and they differ in email sync, automations and how many deals you can keep.
 
-To see which limits matter, we'll follow four people in Glasgow who sell commercial kitchens to schools, hotels and care homes. The company is made up, and the limits it runs into are Pipedrive's own.
+It's easy to set everything up on one plan, then find that the feature you need sits a plan higher. This guide shows which limits a team of four is likely to reach first.
 
 By the end, you'll know which seat price to look up, what might be added to it and what to compare it with. 💰
 
@@ -58,7 +58,7 @@ Each plan keeps what's in the one before it. This chart shows where a feature st
 
 ## Lite
 
-A kitchen for a primary school goes from first call to site survey, design, quote and fitting date. Lite handles that part well, because each step is a column and the job is a card you drag along. You get:
+If your deals live in a spreadsheet, it's hard to see which ones have stopped moving. Lite handles that part well, because each step is a column and each deal is a card you drag along. You get:
 
 - **Pipelines you shape.** You name your stages, drag deals forward and choose what each deal card shows.
 - **Insights reports.** Up to 15 reports per user, plus AI report creation from a plain prompt.
@@ -66,11 +66,11 @@ A kitchen for a primary school goes from first call to site survey, design, quot
 - **Security.** Admins can require two-factor login (a code on your phone as well as a password) for everyone.
 - **Room to grow.** Up to 2,500 leads and deals per seat and 30 custom fields.
 
-The gap is email. Lite doesn't sync it, so when the head teacher writes to move the survey, someone has to copy that into the deal. One seller can live with that. With four people quoting at once, a missed note could send the fitters on the wrong day.
+The gap is email. Lite doesn't sync it, so when a buyer writes to change the order or move a meeting, someone has to copy that into the deal. One seller can live with that. With four people quoting at once, one missed change could mean sending the wrong quote.
 
 ## Growth
 
-On Growth, the head teacher's email lands on the deal by itself, so whoever books the fitters sees the new date. It's the plan we'd price first for Glasgow. It adds:
+On Growth, the buyer's email lands on the deal by itself, so any teammate can see what changed. It's the plan we'd price first for a team of four. It adds:
 
 - **Email sync.** Connect one email account per user, so emails show up on the deal and the contact.
 - **Automations.** Up to 50 active automations, with up to 3 if/else steps (small "if this, then that" choices) in each one.
@@ -79,11 +79,11 @@ On Growth, the head teacher's email lands on the deal by itself, so whoever book
 - **Contacts timeline.** Emails, calls and meetings for each contact in date order.
 - **Higher limits.** 5,000 leads and deals per seat, 100 custom fields and 50 reports per user.
 
-Watch the word "company" in those limits. The 50 automations and 5 sequences are shared, so four sellers can't each keep a private set. It helps to agree on one sequence for schools, one for hotels and one for care homes. That leaves two spare.
+The 50 automations and 5 sequences are shared by the whole company, so four sellers can't each keep a private set. It helps to agree on one sequence for new leads, one for after the demo and one for quotes with no reply. That leaves two spare.
 
 ## Premium
 
-Premium earns its price when leads start arriving from your website. A hotel manager opens the chat at 10 p.m. to ask about a dishwasher line, and the chatbot takes the details. You get:
+Premium earns its price when leads start arriving from your website. If someone asks about price at 10 p.m., they may have booked a call elsewhere before you see the message. Premium's chatbot takes their details while you're offline. You get:
 
 - **LeadBooster.** A chatbot, live chat, web forms and Prospector, a database to source new leads. It used to be a paid add-on.
 - **Scoring and enrichment.** Custom scores for deal fit, and 100 enrichment credits for company data like industry and revenue.
@@ -92,7 +92,7 @@ Premium earns its price when leads start arriving from your website. A hotel man
 - **AI email.** AI email writing, summaries, suggested replies and AI notifications.
 - **More of everything.** 3 synced email accounts per user, 150 automations, 25 sequences, 250 reports per user and 300 custom fields.
 
-Glasgow has a real reason to look here, because Projects can track the fitting after the quote is signed. If they already plan fittings in a tool they like, Growth is enough.
+Projects is a good reason to look here if you track work after the quote is signed, such as onboarding. If you already plan that in a tool you like, Growth may be enough.
 
 ## Ultimate
 
@@ -103,7 +103,7 @@ Ultimate is mostly about control: who can see a deal, who can export the list an
 - **The highest limits.** 20,000 leads and deals per seat, 500 custom fields, 500 reports per user, 250 automations, 50 sequences and 5 synced inboxes per user.
 - **Bigger team setup.** Up to 25 teams, 25 visibility groups, 25 permission sets and 5 shared team inboxes.
 
-Pipedrive notes that Ultimate is generally priced lower than the old Enterprise plan it replaced. Even so, a company of four has little use for 25 teams.
+Pipedrive notes that Ultimate is generally priced lower than the old Enterprise plan it replaced. Even so, four people have little use for 25 teams.
 
 ## What costs extra
 
@@ -111,7 +111,7 @@ Your seats will be most of the bill. Two things can be added to it, and the firs
 
 ### Top-ups
 
-Say Glasgow fills its 50 automations. A top-up adds 50 more without moving all four seats to Premium. Top-ups start on Growth, and you can buy several of the same one, up to a set maximum. The price depends on monthly or yearly billing, and it's in your billing settings. Here are the [top-ups](https://support.pipedrive.com/en/article/top-ups) on offer:
+Say you've used all 50 automations. A top-up adds 50 more without moving every seat to Premium. Top-ups start on Growth, and you can buy several of the same one, up to a set maximum. The price depends on monthly or yearly billing, and it's in your billing settings. Here are the [top-ups](https://support.pipedrive.com/en/article/top-ups) on offer:
 
 ![Pipedrive top-ups: 50 more reports, 50 more automations, 50 more custom fields, 25,000 more leads and deals or 250,000 more API tokens from Growth up; 10 more teams, visibility groups or permission sets from Premium up](top-ups.svg "Pipedrive top-ups")
 
@@ -128,7 +128,7 @@ You don't pay extra for Pipedrive's AI, though your plan decides how much of it 
 
 ## How to pay less for Pipedrive
 
-Start with the seats, since the plan price is multiplied by every one. If one of Glasgow's four only fits kitchens, three seats may do. Then work through these:
+Start with the seats, since the plan price is multiplied by every one. If one of your four people doesn't sell, three seats may do. Then work through these:
 
 ```steps
 1. Start with the free trial: Every plan has a 14-day free trial with no credit card, so it helps to test the plan you think you need first.
@@ -157,7 +157,7 @@ For more, see our [Pipedrive review](/blog/pipedrive-review/) and our list of [P
 
 Omniscient has no phone dialer and no bulk marketing email. The pipeline board and forecast start on Pro, and deal reviews on Enterprise. It's newer than Pipedrive, with a shorter track record.
 
-The better fit is a team that wants one agentic CRM for the whole sales motion. Say Glasgow's order book is thin for spring. They describe the buyer, such as care home groups in central Scotland, and Otto, the built-in agent, builds a lead list with work emails. After each call, Otto writes the notes and drafts a follow-up to send from your own inbox. Every email and meeting is kept in a shared memory called Omniscience, so anyone can ask what a customer was promised.
+The better fit is a team that wants one agentic CRM for the whole sales motion. A tidy board doesn't help much when there aren't enough deals on it. Describe the buyer, and Otto, the built-in agent, builds a lead list with work emails. After each call, Otto writes the notes and drafts a follow-up to send from your own inbox. Every email and meeting is kept in a shared memory called Omniscience, so anyone can ask what a customer was promised.
 
 You can bring your data over from Pipedrive and try any plan free for 14 days, with no credit card.
 
@@ -169,7 +169,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 Pick Growth if more than one person sells, because shared deals need email on them. Lite is fine for a solo seller who doesn't mind logging emails by hand. Move to Premium when you want website chat, a team inbox or AI email, and to Ultimate when you need strict rules on who sees what.
 
-Glasgow would start its trial on Growth. Try the same with five live deals and your real inbox, then check your usage in Settings before day 14. Good luck with the choice.
+A good next step is a Growth trial with five live deals and your real inbox. Check your usage in Settings before day 14. Good luck with the choice.
 
 ```cta
 See how Omniscient runs your whole sales motion, from the first lead to the closed deal.

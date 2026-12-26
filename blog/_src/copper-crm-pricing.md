@@ -13,7 +13,7 @@ summary: "A friendly guide to Copper CRM pricing: what each plan costs, the sale
 
 Copper CRM pricing is easy to read. There are three plans, from $23 to $99 a seat a month on yearly billing, with no usage fees listed on top. The tricky part is Basic. It includes pipelines, and it doesn't track sales in them, which is a surprise to find after you've moved your deals over.
 
-To see what that means in practice, we'll follow a five-person branding agency in Austin. The agency is made up, and the prices and limits are Copper's own. It runs on Gmail and has 3,100 contacts, from old clients to people met at conferences.
+Then the choice is between moving again or paying more than twice as much per seat. This guide shows what each plan does and doesn't do, with the totals for a team of five.
 
 By the end, you'll know which plan fits your team, what you'd pay for it and what to check during the free trial. 📬
 
@@ -35,7 +35,7 @@ Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motio
 
 ## Copper plans at a glance
 
-Two lines decide the plan for most teams: how many contacts you have, and whether you need to track sales. The Austin agency has 3,100 contacts, so Basic is out before anyone looks at a feature. Here's how [Copper's plans](https://www.copper.com/pricing) compare:
+Two lines decide the plan for most teams: how many contacts you have, and whether you need to track sales. Every old lead and past buyer counts, so contacts add up fast. With 3,100, Basic is out before you look at a single feature. Here's how [Copper's plans](https://www.copper.com/pricing) compare:
 
 | Plan | Billed yearly, per seat a month | Billed monthly | Contacts | Sales tracking |
 |---|---|---|---|---|
@@ -73,7 +73,7 @@ If you're tracking client projects, none of this will bother you. If someone ask
 
 ## Copper Professional ($59 a seat a month)
 
-A new client says yes on a call. On Professional, someone in the Austin agency drags the deal to Won, and a workflow can set up the next step while they're still smiling about it. Copper says 63% of its customers started on this plan, and it's easy to see why, since this is where Copper becomes a sales CRM:
+The buyer says yes on a call, and then the next step waits until someone remembers it. On Professional, you mark the deal Won and a workflow can set up that next step for you. Copper says 63% of its customers started on this plan, and it's easy to see why, since this is where Copper becomes a sales CRM:
 
 - **Sales tracking:** leads, opportunities, deal values, win percentages and sales reports.
 - Room for 15,000 contacts and 50 custom fields.
@@ -82,7 +82,7 @@ A new client says yes on a call. On Professional, someone in the Austin agency d
 - **Copper's AI email tools:** one drafts templates, and the other tidies up your wording.
 - **Integrations:** Slack, QuickBooks, Mailchimp, DocuSign, Zendesk, Google Sheets and the API.
 
-Bulk email has a limit that's easy to miss. Copper sends through your own Gmail account, so [Gmail's daily sending limits](https://support.copper.com/en/articles/8823288-sending-bulk-emails) apply. That's fine for a note to 80 past clients. For a newsletter to all 3,100 contacts, the agency would want the Mailchimp connection.
+Bulk email has a limit that's easy to miss. Copper sends through your own Gmail account, so [Gmail's daily sending limits](https://support.copper.com/en/articles/8823288-sending-bulk-emails) apply. That's fine for a note to 80 past clients. For a newsletter to 3,100 contacts, you'd want the Mailchimp connection.
 
 ![A Copper pipeline board with Discovery Call Booked, Demo and Negotiation stages, deal cards with company, contact and value, and a Pipeline card flags panel with High Value and Slipping flags turned on](/assets/blog/copper-crm-review/copper-pipeline.webp "A sales pipeline with deal values. Image: Copper help center")
 
@@ -97,7 +97,7 @@ Business costs $40 more a seat, or $200 a month for a team of five. It earns tha
 - Multi-currency, for teams that bill in dollars and pounds.
 - Web forms without Copper's branding.
 
-The Austin agency has room for almost 12,000 more contacts on Professional and bills in dollars. So the one real reason to move up would be email series. Before paying $200 a month for it, they could test whether a workflow and a good template do the job.
+With 3,100 contacts, you'd still have room for almost 12,000 more on Professional. So the main reason to move up is often email series: you send a quote, hear nothing back, and the second email never gets written. Before paying $200 more a month, see whether a workflow and a good template do the job.
 
 ![A Copper workflow automation trigger set to run when a specific field is updated on an opportunity, with conditions for Status equals Won and Pipeline equals Sales](/assets/blog/copper-crm-review/copper-workflow.webp "A workflow that starts when a deal is won. Image: Copper help center")
 
@@ -111,7 +111,7 @@ Copper's bill is the easy kind. You multiply the seat price by your team, and th
 | Professional | $295 | $345 | $600 |
 | Business | $495 | $670 | $2,100 |
 
-The Austin agency lands on Professional at $295 a month, or $3,540 a year. If a small logo project brings in $4,000, one extra client a year pays for the whole team.
+Most sales teams land on Professional, which is $295 a month or $3,540 a year for five people. If a typical deal brings in $4,000, one extra deal a year pays for the whole team.
 
 ![What a team of 5 pays Copper a month: Basic $115 billed yearly or $145 monthly, Professional $295 or $345, Business $495 or $670](team-cost.svg "Five seats, yearly against monthly billing")
 
@@ -156,9 +156,9 @@ Here's who each one suits:
 
 ### How Omniscient compares on price
 
-First, where it stops. Omniscient isn't built for running client projects, and it has no bulk marketing email. An agency that wants to plan the work after the deal closes, right beside Gmail, will feel more at home in Copper.
+First, where it stops. Omniscient isn't built for running client projects, and it has no bulk marketing email. A team that wants to plan the work after the deal closes, right beside Gmail, will feel more at home in Copper.
 
-It's a better match if your problem comes before the deal. The Austin agency has 3,100 people it already knows, and a CRM that stores them won't introduce it to anyone new. Omniscient is one agentic CRM for the whole sales motion. Otto, its built-in agent, builds lead lists with work emails, writes up your meetings and suggests deal updates. All of it goes into [Omniscience](/product/omniscience/), a shared memory of every customer conversation, from Gmail or Outlook.
+It's a better match if your problem comes before the deal. You can have thousands of contacts and still have no new deals this month. Omniscient is one agentic CRM for the whole sales motion. Otto, its built-in agent, builds lead lists with work emails, writes up your meetings and suggests deal updates. All of it goes into [Omniscience](/product/omniscience/), a shared memory of every customer conversation, from Gmail or Outlook.
 
 [Omniscient's plans](/pricing/), billed yearly, cost:
 

@@ -357,10 +357,10 @@
       "evidence": "6 x 39, 6 x 59, 6 x 129, 6 x 59, 6 x 49"
     },
     {
-      "id": "lyon",
-      "claim": "Team of six in Lyon selling booking software to vets",
+      "id": "team-size",
+      "claim": "Teams of five and six people",
       "status": "example",
-      "evidence": "Made up; the post says so in the intro"
+      "evidence": "Sample size for the math"
     }
   ]
 }

@@ -333,10 +333,10 @@
       "evidence": "195 + 150; x 8; 395 + 150"
     },
     {
-      "id": "raleigh",
-      "claim": "Eight people in Raleigh selling medical furniture; a quote for 12 exam tables; $1,800 earned on a typical order",
+      "id": "team-size",
+      "claim": "Teams of five and eight people; four $1,800 deals cover $7,200",
       "status": "example",
-      "evidence": "Made up; the post says so in the intro. 7,200 / 1,800 = 4"
+      "evidence": "Sample size for the math; 7,200 / 1,800 = 4"
     },
     {
       "id": "others-team-of-5",

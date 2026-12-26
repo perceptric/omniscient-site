@@ -406,21 +406,21 @@
     },
     {
       "id": "folk-client-fee",
-      "claim": "One $6,000 campaign plan covers more than three years of Premium",
+      "claim": "One $6,000 deal covers more than three years of Premium for three people",
       "status": "example",
-      "evidence": "Made-up fee for the made-up Boston firm; 6,000 / 1,728 = 3.5"
+      "evidence": "Sample size for the math; 6,000 / 1,728 = 3.5"
     },
     {
       "id": "folk-emails",
-      "claim": "The firm sends 40 emails a week",
+      "claim": "A team that sends 40 emails a week stays under the limits",
       "status": "example",
-      "evidence": "Made up; well under 2,000 messages per member a month"
+      "evidence": "Sample size for the math; well under 2,000 messages per member a month"
     },
     {
-      "id": "boston",
-      "claim": "Three-person fundraising consultancy in Boston",
+      "id": "team-size",
+      "claim": "Teams of three and five people",
       "status": "example",
-      "evidence": "Made up; the post says so in the intro"
+      "evidence": "Sample size for the math"
     },
     {
       "id": "others-team-of-5",

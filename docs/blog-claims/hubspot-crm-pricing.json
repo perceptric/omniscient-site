@@ -297,16 +297,16 @@
       "evidence": "3 x 90; view-only seats are free on paid plans"
     },
     {
-      "id": "hubspot-refit",
-      "claim": "A pool refit earns $3,000, ten quotes a month, 2,000 hotels on a newsletter",
+      "id": "deal-size",
+      "claim": "Two extra $3,000 deals cover the $5,700 difference; ten quotes a month",
       "status": "example",
-      "evidence": "Made up for the Brisbane team; 2 x 3,000 covers 5,700"
+      "evidence": "Sample size for the math; 2 x 3,000 covers 5,700"
     },
     {
-      "id": "brisbane",
-      "claim": "Team of five in Brisbane selling pool equipment to hotels",
+      "id": "team-size",
+      "claim": "A team of five, with two who only check the numbers",
       "status": "example",
-      "evidence": "Made up; the post says so in the intro"
+      "evidence": "Sample size for the math"
     },
     {
       "id": "others-team-of-5",

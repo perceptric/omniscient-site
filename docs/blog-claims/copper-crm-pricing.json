@@ -58,9 +58,9 @@
     },
     {
       "id": "team",
-      "claim": "The Austin agency: five people, 3,100 contacts, bills in dollars, a note to 80 past clients, a $4,000 logo project, 2,200 contacts today",
+      "claim": "A team of five; 3,100 contacts, or 2,200 near the Basic limit; a note to 80 past clients; a $4,000 deal",
       "status": "example",
-      "evidence": "Made up; the intro says so"
+      "evidence": "Sample size for the math; $4,000 is more than the $3,540 a year for five seats"
     },
     {
       "id": "team-cost",

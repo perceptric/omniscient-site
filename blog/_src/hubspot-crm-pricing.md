@@ -13,7 +13,7 @@ summary: "A friendly guide to HubSpot CRM pricing: the free CRM, each Sales Hub 
 
 HubSpot CRM pricing is gentle at the bottom and steep in the middle. Two people can use it free. Five people pay from $100 a month on Starter, and the next plan up starts at $450 a month, plus a one-time $1,500 onboarding fee.
 
-We'll walk that staircase with a team of five in Brisbane that sells pool equipment to hotels. They're made up, and the prices are HubSpot's. We're looking at Sales Hub, the part of HubSpot built for sales teams.
+That's a big jump if all you wanted was follow-up emails that send themselves. This guide covers Sales Hub, the part of HubSpot built for sales teams, and adds up each plan for a team of five.
 
 By the end, you'll know what your first year would really cost and whether you can stay on the cheaper step. 💰
 
@@ -46,13 +46,13 @@ Look at the gap between the second and third rows. A Professional seat costs mor
 
 ![HubSpot Sales Hub plans per seat a month: Free $0 for up to 2 users; Starter from $20 with 500 HubSpot Credits and a lower price for new customers; Professional $90 to $100 with 3,000 credits and a $1,500 onboarding fee; Enterprise from $150 with 5,000 credits and a $3,500 onboarding fee](plans.svg "Sales Hub plans per seat a month")
 
-You can pay monthly or yearly on the paid plans. Prices are in US dollars before tax, so a team in Brisbane should allow for the exchange rate too.
+You can pay monthly or yearly on the paid plans. Prices are in US dollars before tax, so allow for the exchange rate if you use another currency.
 
 ![HubSpot homepage](tool:hubspot.com)
 
 ## HubSpot Free
 
-If the Brisbane company were still its two founders, this page could stop here. The free CRM costs $0 with no credit card and no end date, and it holds a real pipeline:
+If only two of you sell, you may not need to pay yet. The free CRM costs $0 with no credit card and no end date, and it holds a real pipeline:
 
 - Contact, company and deal management.
 - Deal pipelines.
@@ -65,7 +65,7 @@ The limit is people. Free covers 2 users, so the day you hire a third, you're ch
 
 ## HubSpot Sales Hub Starter
 
-A resort asks for a price on six pool pumps. On Starter, the rep can call them back from HubSpot, and a simple workflow can handle the routine step after it. For five people, that's from $100 a month. Starter adds:
+Starter takes some of the small jobs off a rep's day. They can call a buyer back without leaving HubSpot, and a simple workflow can handle the routine step after it. For five people, that's from $100 a month. Starter adds:
 
 - Up to 15 pipelines.
 - Up to 50 workflows, with some limits on triggers and actions.
@@ -74,11 +74,11 @@ A resort asks for a price on six pool pumps. On Starter, the rep can call them b
 - 1,000 meeting links.
 - 500 HubSpot Credits a month.
 
-What you won't find is sequences or the forecast tool. When the resort goes silent for two weeks, the rep has to remember to write again.
+What you won't find is sequences or the forecast tool. When a buyer goes silent after the quote, the rep has to remember to write again.
 
 ## HubSpot Sales Hub Professional
 
-Professional is where that second email sends itself. A sequence follows up with the resort, then stops on its own when they reply or book a meeting. You'd pay $90 to $100 per seat a month, by how you pay, plus $1,500 once. It includes:
+Professional is where that second email sends itself. A sequence follows up with the buyer, then stops on its own when they reply or book a meeting. You'd pay $90 to $100 per seat a month, by how you pay, plus $1,500 once. It includes:
 
 - **Sequences:** 5,000 sequences per account, with up to 10 email templates in each and 500 email sends per user a day.
 - **Forecasting:** default and custom forecasting.
@@ -110,7 +110,7 @@ Three hundred and fifty pipelines is a good clue to who Enterprise is for. It su
 
 ## What a team of 5 pays
 
-The Brisbane team's first year costs from $1,200 on Starter or from $6,900 on Professional. Here's the math, using each plan's lowest seat price:
+A team of five pays from $1,200 in its first year on Starter, or from $6,900 on Professional. Here's the math, using each plan's lowest seat price:
 
 | Plan | A month | Onboarding, once | First year |
 |---|---|---|---|
@@ -120,7 +120,7 @@ The Brisbane team's first year costs from $1,200 on Starter or from $6,900 on Pr
 
 Spread over 12 months, the Professional onboarding fee works out at $125 a month. From the second year it's gone, and five seats cost from $5,400.
 
-So is Professional worth $5,700 more in year one? If a hotel pool refit earns them $3,000, two extra jobs would pay for it. If they send ten quotes a month, a calendar reminder may do the job for now.
+So is Professional worth $5,700 more in year one? If a typical deal earns you $3,000, two extra deals would pay for it. If you send ten quotes a month, a calendar reminder may do the job for now.
 
 ## What costs extra
 
@@ -147,7 +147,7 @@ Starter includes 500 credits a month, Professional 3,000 and Enterprise 5,000. I
 
 The easiest saving is a seat you never buy, because people who only look don't need to pay:
 
-1. **Use free view-only seats.** Every paid plan has as many as you like. If two of Brisbane's five only check numbers, three Professional seats cost from $270 a month in place of $450.
+1. **Use free view-only seats.** Every paid plan has as many as you like. If two of your five people only check the numbers, three Professional seats cost from $270 a month in place of $450.
 2. **Apply to HubSpot for Startups.** Seed and Series A founders can get 90% off the first year on the [startup program](https://www.hubspot.com/startups).
 3. **Ask about new-customer pricing.** HubSpot offers lower Starter prices to new customers.
 4. **Stay on Starter until follow-up hurts.** Move up when quotes slip because someone forgot to write.
@@ -170,9 +170,9 @@ Our reviews of [HubSpot](/blog/hubspot-crm-review/), [Close](/blog/close-crm-rev
 
 ### How Omniscient compares on price
 
-If the Brisbane team wants a monthly newsletter to 2,000 hotels, HubSpot is the better buy. Omniscient has no bulk marketing email and no phone dialer. Its pipeline board and forecast start on Pro, and deal reviews on Enterprise. It's also newer than HubSpot, with a shorter track record.
+For sending a monthly newsletter to your whole contact list, HubSpot is the better buy. Omniscient has no bulk marketing email and no phone dialer. Its pipeline board and forecast start on Pro, and deal reviews on Enterprise. It's also newer than HubSpot, with a shorter track record.
 
-It fits when the hard part is finding the right hotels and keeping up with each one. Omniscient is one agentic CRM for the whole sales motion. Describe the buyer, such as resorts with more than one pool, and Otto, its built-in agent, builds the list with work emails. After a call, Otto suggests the new amount with the hotel manager's words beside it, and the rep accepts it. [Omniscience](/product/omniscience/) keeps every one of those conversations in a shared memory.
+It fits when the hard part is finding the right buyers, or when reps have stopped updating deals, so no one trusts the numbers. Omniscient is one agentic CRM for the whole sales motion. Describe the buyer, and Otto, its built-in agent, builds the list with work emails. After a call, Otto suggests the new amount with the buyer's words beside it, and the rep accepts it. [Omniscience](/product/omniscience/) keeps every one of those conversations in a shared memory.
 
 [Omniscient's plans](/pricing/), billed yearly, have the CRM's AI in the seat price and no onboarding fee:
 

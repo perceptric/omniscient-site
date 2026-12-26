@@ -471,10 +471,10 @@
       "evidence": "4 x 5,000"
     },
     {
-      "id": "glasgow",
-      "claim": "Four people in Glasgow selling commercial kitchens; a 10 p.m. chat; five live deals in the trial",
+      "id": "team-size",
+      "claim": "A team of four; three sequences in use leaves two spare; five live deals in the trial",
       "status": "example",
-      "evidence": "Made up; the post says so in the intro"
+      "evidence": "Sample size for the math; 5 - 3 = 2"
     },
     {
       "id": "omni-team-of-4",

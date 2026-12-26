@@ -100,9 +100,9 @@
     },
     {
       "id": "team",
-      "claim": "The Denver team: five reps, 40 calls a day of up to two minutes, 10 short texts a day, 21 working days",
+      "claim": "A team of five, 40 calls a day each of up to two minutes, 10 short texts a day, 21 working days",
       "status": "example",
-      "evidence": "Made up; the intro says so"
+      "evidence": "Sample size for the math"
     },
     {
       "id": "leads-example",
