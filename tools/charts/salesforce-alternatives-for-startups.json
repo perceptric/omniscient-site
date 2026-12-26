@@ -65,13 +65,13 @@
  {
   "file": "salesforce-editions.svg",
   "svgTitle": "Salesforce Sales Cloud editions, price per user a month",
-  "desc": "Price per user a month for each Salesforce Sales Cloud edition, as of November 2026. Free Suite: $0, for up to 2 users. Starter Suite: $25, billed monthly or yearly. Pro Suite: $100, billed yearly, and the first edition with sales quoting and forecasting. Core: $195, Advanced: $395 and Max: $550, each billed yearly. Agentforce starts free with Foundations, and more AI actions use Flex Credits, at $500 per 100,000 credits.",
+  "desc": "Price per user a month for each Salesforce Sales Cloud edition, as of December 2026. Free Suite: $0. Starter Suite: $25, billed monthly or yearly. Pro Suite: $100, billed yearly, and the first edition with sales quoting and forecasting. Core: $195, Advanced: $395 and Max: $550, each billed yearly. Agentforce starts free with Foundations, and more AI actions use Flex Credits, at $500 per 100,000 credits.",
   "type": "bars",
   "label": "Salesforce Sales Cloud",
-  "title": "Price per user a month, editions as of November 2026",
+  "title": "Price per user a month, editions as of December 2026",
   "rows": [
    {
-    "label": "Free Suite, up to 2 users",
+    "label": "Free Suite",
     "logo": "salesforce.com",
     "value": 0,
     "display": "$0"

@@ -11,17 +11,19 @@ summary: "A friendly guide to 11 Copper CRM alternatives for 2027, led by Omnisc
 
 # 11 Best Copper CRM Alternatives in 2027
 
-Copper shows your team every contact and deal right inside Gmail, so the CRM sits where the work already happens. What that sidebar can keep out of view is the bigger picture, like which leads to reach next, what a buyer said on last week's call and which deals need a nudge.
+On Copper's Basic plan, you can move a deal across a board, but you can't mark it Won or see what each stage adds up to. Both start on Professional, which costs $36 more per seat a month on yearly billing.
 
-If you're looking at Copper CRM alternatives, you want a sales CRM that syncs your inbox and calendar and adds what you need next. It logs every email and meeting on the right record, so the pipeline stays current. Founders, SDRs, account executives and agencies use one to sell from one place.
+That jump is a fair moment to look at Copper CRM alternatives. They're sales CRMs that sync your inbox and calendar and log each email on the right deal. Founders, SDRs, account executives and agencies use them. Some want to stay inside Gmail, and others are ready for a CRM with its own tab.
 
-You'll come away with a short list and a pipeline that keeps up with your inbox while your team keeps selling. 📬
+By the end, you'll know which ones keep you in Google Workspace, what seven seats cost and when Copper Professional is still the better buy. 📬
 
 ## What Is a Copper CRM Alternative?
 
 **A Copper CRM alternative is a sales CRM that tracks contacts and deals by syncing your email, calendar and meetings to each record.**
 
-You bring in your people, companies, opportunities and notes, and the new CRM logs each conversation on the right deal as you work. Most run as a web app with mobile apps, and many add a Gmail or Chrome extension so the CRM stays close to your inbox.
+You bring in your people, companies, opportunities and notes. After that, a client's email shows up on her record without anyone copying it there.
+
+These CRMs work with Gmail in two ways. Some put a panel beside your messages, the way Copper does. Others run in their own tab and read your inbox in the background. The second kind gives you more room, and the first saves you a click on every email, so it helps to know which one your team would really use.
 
 Most tools include:
 
@@ -30,7 +32,7 @@ Most tools include:
 - ✅ Email templates and sequences
 - ✅ Workflows and reports
 
-Some add a built-in agent (an AI helper inside the CRM) that writes meeting notes and suggests deal updates for you to accept. That way, your pipeline reflects what buyers really said, and you spend less time typing.
+Some also have a built-in agent, an AI helper that writes your meeting notes and suggests changes to a deal for you to accept.
 
 ## Why Do You Need a Copper CRM Alternative?
 
@@ -38,16 +40,16 @@ Some add a built-in agent (an AI helper inside the CRM) that writes meeting note
 
 ![What each Copper plan adds, with prices a month billed yearly: Basic, $23 per seat, includes up to 2,500 contacts, pipelines without sales tracking, project management, task automation and contact enrichment. Professional, $59 per seat, adds up to 15,000 contacts, sales tracking, workflow automation, bulk email, reporting and integrations. Business, $99 per seat, adds unlimited contacts, email series, custom reports, multi-currency and premium support.](plan-adds.svg)
 
-When your team wants something next to that, a Copper CRM alternative can help.
+What does that mean for a real budget? Take a made-up interior design studio in Lisbon with seven people. Basic costs them $161 a month on yearly billing, and Professional costs $413. If they'd use the workflows and bulk email as well, that can be money well spent. If they'd use little beyond Won, Lost and a total, a Copper CRM alternative can help:
 
-- **A free way to start:** Some CRMs have a free plan for small teams, so you can test with real deals.
-- **Outlook as well as Gmail:** Several work with both inboxes, which helps teams outside Google Workspace.
-- **Lead lists built in:** A few find new leads from a plain description, so prospecting starts in the CRM.
-- **One shared memory:** Every email, meeting and call lands on the right company, person and deal, so your team and AI agents read from one place.
+- **A free way to start:** Zoho CRM and Attio are free for 3 people and HubSpot for 2, so the owner can test one with real clients before moving all seven.
+- **Outlook as well as Gmail:** Salesflare has a sidebar for each, which helps when a partner at the studio isn't on Google.
+- **Lead lists built in:** Omniscient builds a list from a plain description, such as "boutique hotels and architects in Lisbon".
+- **One shared memory:** Ask Omniscient what a client said about her budget in June, and you get the answer with the quote.
 
 ## 11 Best Copper CRM Alternatives in 2027!
 
-Here's the list, with an honest look at what each tool does well. Prices are from each vendor's site in December 2026.
+For each one, we look at how it works with Gmail and which plan has the deal tracking Copper Basic leaves out. Prices are from each vendor's site in December 2026.
 
 ### Copper CRM Alternatives: Quick Match
 
@@ -69,7 +71,9 @@ What do you want next?
 
 **Overview**
 
-Omniscient is one of the most relevant Copper CRM alternatives for teams that want one agentic CRM for the whole sales motion. Instead of only logging emails and meetings from Gmail, Otto, its built-in agent, finds leads, captures every email, meeting and call and suggests deal updates with the quote behind each, all on Omniscience, one shared memory of every customer conversation. That makes it a strong fit for B2B teams that want their inbox to move the pipeline without juggling several tools.
+The price may look familiar. Omniscient Pro costs $59 a seat billed annually, the same as Copper Professional, so our studio of seven would pay $413 a month for either one. Copper works from a panel inside Gmail. This Copper CRM alternative runs in its own tab, so people who never want to leave their inbox may miss that.
+
+What you get is one agentic CRM for the whole sales motion. A hotel owner replies on Sunday night, and on Monday her email tops your list. You talk on Google Meet, and Otto, the built-in agent, writes the notes. She wants two layouts before she decides, so Otto suggests that as the next step, with her words beside it. It all stays in Omniscience, one shared memory of every customer conversation.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=copper-crm-alternatives&start=crm
@@ -87,8 +91,8 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Cons**
 
-- Not a Gmail sidebar CRM that lives inside the inbox
-- Not built for bulk marketing email
+- No panel inside Gmail, so your team opens a second tab to see a client's history
+- The pipeline board and forecast start on Pro at $59, so Growth at $39 won't replace your Copper board
 
 **Pricing**
 
@@ -101,46 +105,54 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Overview**
 
-HubSpot is one of the most widely used Copper CRM alternatives for teams that want marketing, sales and service tools on one CRM. Its free CRM never expires and connects to Gmail and Outlook, and Sales Hub Starter adds calling, a prospecting agent and a notetaker as a team grows. Breeze Assistant researches companies and preps reps for sales calls. This makes it a common choice for teams that want to start free and add marketing later.
+Two people at the studio could start on HubSpot today and pay nothing. It has extensions for Gmail and Outlook, so a Copper user will know where to look.
+
+This Copper CRM alternative begins earlier than the first email, too. A couple sees your work online, fills in a form and gets your newsletter while they wait for a building permit. Months later they write back, and the designer can read that whole history on their record. It suits a studio that wants its website to bring in clients.
+
+The bill is the thing to watch. The forecast tool starts on Professional, where seven people pay $630 to $700 a month. Salesflare has a Gmail sidebar and no contact limit for $203, billed annually.
 
 **Pros**
 
-- Contact management and deal pipelines
 - Gmail and Outlook extensions
+- Contact management and deal pipelines
 - Forms, landing pages and email marketing
 - Over 2,000 apps in its marketplace
-- Free CRM to start
+- Free plan for up to 2 users
 
 **Cons**
 
-- Onboarding fees can apply on higher tiers
-- Sequences and forecasting sit on higher tiers
-- AI agents draw on monthly HubSpot Credits
+- The free plan stops at 2 users, so a studio of seven needs paid seats for everyone who edits a deal
+- The forecast tool starts on Professional, so on Starter someone adds up the month in a spreadsheet
+- You can't cut seats before your renewal date, so a designer hired for one project stays on the bill
 
 **Pricing**
 
-- Free: $0/month
+- Free: $0/month, up to 2 users
 - Starter, Professional and Enterprise: [See HubSpot's pricing](https://www.hubspot.com/pricing/sales)
 
 ### 3. Pipedrive
 
 **Overview**
 
-Pipedrive is one of the most established Copper CRM alternatives for small sales teams that plan their week around a pipeline board. Its AI Sales Assistant suggests which deals and leads to work next, and Nova, its meeting assistant, writes a brief before each call and drafts CRM updates for you to review. This makes it a common choice for teams that want a clear, step-by-step sales process more than a CRM inside the inbox.
+"What's in the pipeline, and what's it worth?" The studio's owner asks every Friday, and Copper Basic can't tell her. In Pipedrive, the board is the first thing she'd see, and on Growth a forecast view shows the revenue in each stage.
+
+Say a client asks for a kitchen quote. The designer drags the deal along, and Nova, the meeting assistant, writes a brief before the next call and drafts the updates afterward. The past clients can all come along as well, because Pipedrive sets no limit on contacts. Copper Basic stops at 2,500.
+
+This Copper CRM alternative is an app of its own, though. If your designers treat Gmail as their whole desk, Streak puts the board inside the inbox and will feel closer to home.
 
 **Pros**
 
-- Clear, visual pipeline board
-- Nova meeting assistant on every plan
+- Drag-and-drop pipelines on every plan
+- Forecast view of revenue by stage on Growth
+- No limit on contacts
 - Marketplace of add-on apps
-- MCP server for ChatGPT and Claude
 - 14-day free trial, no credit card
 
 **Cons**
 
-- LinkedIn capture needs a Marketplace app
-- LeadBooster lead capture is an add-on below Premium
-- Every seat is billed, assigned or not
+- Email sync starts on Growth, so on Lite a Gmail team logs each message by hand
+- Growth syncs 1 email account a user, so a designer who also answers the studio's shared inbox has to pick one
+- Lite holds 2,500 leads and deals a seat, and closed ones count, so a long client history will need archiving
 
 **Pricing**
 
@@ -150,21 +162,25 @@ Pipedrive is one of the most established Copper CRM alternatives for small sales
 
 **Overview**
 
-Zoho CRM is a large Copper CRM alternative used by founders, sales managers and growing teams that want to start free and keep growing with one vendor. Its free edition covers up to 3 users, and paid editions add cadences, more pipelines and Zia AI agents. A key strength is Blueprint, its process management, which keeps every deal moving through the steps you set and suits teams with a defined sales process.
+Every studio has a step that gets skipped. In Lisbon it's the site visit, and the quote goes out with the wrong ceiling height. Zoho CRM's Blueprint is made for that. You set the order once on Professional, say first call, site visit, budget, then quote, and each deal follows it.
+
+Zoho also has extensions for Gmail and Outlook, and sales forecasts start on Standard, its lowest paid edition. So you wouldn't have to climb plans to see what's coming in.
+
+It asks more of you than Copper does. This Copper CRM alternative is one part of a large set of business apps, and it rewards the person who enjoys settings. A designer who wants the CRM to stay out of sight will be happier with Streak.
 
 **Pros**
 
-- Cadences, Zoho's sequences, on paid editions
-- Blueprint process management
+- Sales forecasts from Standard
+- Blueprint process management on Professional
 - Gmail and Outlook extensions
 - Large suite of Zoho business apps
 - Free plan for up to 3 users
 
 **Cons**
 
-- One pipeline on the free edition
-- AI agents sit on higher editions
-- Many editions to compare before you choose
+- Inbox integration starts on Standard, so the free edition won't suit a team that works from Gmail
+- Professional comes with 3 blueprints, so homes, hotels and offices would use them all
+- Listed prices leave out VAT, as Copper's leave out taxes, so a Lisbon studio should add it to both before comparing
 
 **Pricing**
 
@@ -175,21 +191,25 @@ Zoho CRM is a large Copper CRM alternative used by founders, sales managers and 
 
 **Overview**
 
-Salesflare is a strong Copper CRM alternative for small and medium B2B teams that want the CRM to keep itself up to date. It fills in contacts and deals from your inbox, email signatures, calendar and company websites, and shows who on your team knows whom. A key strength is automatic capture that works with both Gmail and Outlook, which makes it attractive for teams that sell by email from either inbox.
+For a studio that likes Copper and dislikes the jump to Professional, Salesflare is the first one we'd open. It has a Gmail sidebar, so the daily habit stays the same. Growth costs $203 a month for seven people, billed annually, which is about half of Copper Professional.
+
+Picture an email from an architect you've never met. Salesflare shows that a colleague already knows him, so you ask her about him before you answer. His details fill in from his signature, and no contact limit is waiting further on.
+
+Unlike Streak, this Copper CRM alternative works in Outlook as well. Copper has project management on every plan, though. If you track fit-outs there, decide where they'll live before you move.
 
 **Pros**
 
-- Automatic capture from email and calendar
 - Gmail and Outlook sidebars
-- Email and website tracking
-- Relationship intelligence across the team
+- Contact details filled in from emails and signatures
+- Shows who on your team knows whom
+- No hidden limits on contacts or pipelines
 - 30-day free trial, no credit card
 
 **Cons**
 
-- No free plan
-- Fewer AI agents than agentic CRMs
-- Lead finder credits can run out on Growth
+- Email workflows with more than one step start on Pro at $49, which is $343 a month for seven
+- User permissions start on Pro, so on Growth you can't limit who edits or deletes a client's record
+- Custom reports start on Pro, so an owner who wants her own Friday numbers pays $20 more per user
 
 **Pricing**
 
@@ -201,21 +221,25 @@ Salesflare is a strong Copper CRM alternative for small and medium B2B teams tha
 
 **Overview**
 
-Close is a strong Copper CRM alternative for SDRs, account executives and founders who sell by phone and email. Calling, email and SMS come with every plan, so reps work each lead from one inbox. A key strength is the dialers: the Power Dialer on Growth and the Predictive Dialer on Scale, which make it a good fit for teams that run high-volume calls.
+Close is the odd one out here, because it starts with the phone. Most design studios won't need that. One that has hired someone to call hotel groups all week might.
+
+Her day would look like this. On Growth, the Power Dialer takes her down the list of hotels, and when a manager asks for photos, she sends a text or an email from the same inbox. Meanwhile, the designers would wonder where Gmail went, since this Copper CRM alternative is built around its own inbox.
+
+The plan rule matters for a mixed team. Everyone shares one plan, so giving that caller a dialer puts all seven people on Growth. HubSpot has calling from Starter, which is a softer landing for a studio that phones now and then.
 
 **Pros**
 
-- Built-in calling, email and SMS
-- Power Dialer and Predictive Dialer
-- Local Presence calling from Essentials
-- Fast, focused interface
-- 14-day free trial
+- Calling, email and SMS on every plan
+- Power Dialer on Growth and Predictive Dialer on Scale
+- Unlimited leads from Essentials
+- Chloe AI assistant on every plan
+- 14-day free trial, no credit card
 
 **Cons**
 
-- No free plan
-- Calls and texts are billed by use on top
-- Less focus on lead finding than agentic CRMs
+- Growth costs $693 a month for seven billed annually, so one rep's dialer costs the studio as much as Copper Business
+- Calls, texts and phone numbers are billed on top of every plan, so the total moves from month to month
+- On a yearly plan, a downgrade waits until the term ends, so try monthly billing first if you aren't sure
 
 **Pricing**
 
@@ -228,75 +252,85 @@ Close is a strong Copper CRM alternative for SDRs, account executives and founde
 
 **Overview**
 
-monday CRM is a strong Copper CRM alternative for teams that want sales, marketing and delivery on the same monday.com boards. Calls, emails and meetings fill the right CRM fields on their own, and from Standard an AI Outreach caller agent and a lead sourcer agent join the team. A key strength is project boards that sit next to deals, which makes it attractive for service teams that move from a signed deal straight into delivery.
+A hotel says yes on Tuesday, and by Wednesday someone has to order forty chairs. In monday CRM, the order and the deal sit on the same monday.com boards, so whoever buys the chairs can see what was agreed.
+
+Copper has projects on every plan as well, so why switch? Cost is one reason. Standard is $17 a seat billed annually, or $119 a month for the studio, against $161 for Copper Basic. The other is who gets to look. Viewers are free, so the bookkeeper can check a deal without a paid seat. Streak would charge for her.
+
+You'd be working in boards and columns all day with this Copper CRM alternative. A visual thinker will enjoy that, and someone who joined Copper to have fewer screens may not.
 
 **Pros**
 
-- Fields that fill from calls, emails and meetings
 - Projects and delivery on the same boards
-- Lead sourcer agent for new leads
-- Good fit for teams already on monday.com
-- Free to start, no credit card
+- Two-way Gmail and Outlook email from Standard
+- Unlimited pipelines on every plan
+- Free read-only viewers on every plan
+- 14-day free trial, no credit card
 
 **Cons**
 
-- Seat minimums can raise the bill for solo users
-- Email sequences start on higher plans
-- AI agents draw on AI credits
+- Two-way Gmail sync starts on Standard, so skip the $12 Basic plan if your work arrives by email
+- Basic allows 5 columns a board, so client, designer, budget, stage and deadline fill it
+- Email sequences start on Pro at $28, so automatic follow-ups cost seven people $196 a month
 
 **Pricing**
 
 - Basic: [$12/seat/month billed annually](https://mondaycrm.ai/pricing) or $18/seat/month billed monthly
 - Standard: $17/seat/month billed annually or $25/seat/month billed monthly
 - Pro: $28/seat/month billed annually or $41/seat/month billed monthly
-- Enterprise: Custom pricing, contact sales
+- Ultimate: Custom pricing, contact sales
 
 ### 8. Nutshell
 
 **Overview**
 
-Nutshell is a practical Copper CRM alternative for small businesses that want their pipeline and their email marketing from one vendor. It syncs your email and calendar, transcribes and summarizes your calls and logs them on the right lead, and a chatbot, forms and landing pages come with every plan. A key strength is free data migration during the trial, which makes it attractive for teams that want help moving off Copper.
+At ten at night, a couple finds your site and types a question about their flat. With Nutshell, a chatbot can answer, and a form can catch their details for the morning. Both come with every plan, along with landing pages.
+
+Email to past clients works differently from Copper too. Copper's bulk email starts on Professional and goes through Gmail, so Gmail's daily limits apply. Nutshell sells email marketing by list size, from $25 a month for 1,000 contacts. If you write to old clients every season, this Copper CRM alternative keeps that next to the pipeline.
+
+HubSpot offers a similar mix, and its Professional plan adds a $1,500 onboarding fee. Nutshell's onboarding is free. A studio that lives on referrals won't need either.
 
 **Pros**
 
-- AI notes from calls and meetings
-- Chatbot, forms and landing pages included
-- Unlimited contacts on every plan
-- Free live support and onboarding
+- Chatbot, forms and landing pages on every plan
+- Unlimited contacts and storage
+- Email and calendar sync
+- Free onboarding and data migration
 - 14-day free trial, no credit card
 
 **Cons**
 
-- Advanced email marketing is a paid add-on
-- AI work runs on a monthly allowance
-- Custom pipelines and automation sit on higher plans
+- Foundation stops at 100 open leads, so a good month of website inquiries can push you to Growth
+- Activity reports start on Growth at $25 billed annually, so an owner who wants them pays $175 a month for seven
+- Foundation shares 10 AI outcomes a month, so seven people could use up the call summaries in a week
 
 **Pricing**
 
-- Foundation: [$13/user/month](https://www.nutshell.com/pricing)
-- Growth: $25/user/month
-- Pro: $42/user/month
-- Business: $59/user/month
+- Foundation: [$13/user/month billed annually](https://www.nutshell.com/pricing)
+- Growth: $25/user/month billed annually
+- Pro: $42/user/month billed annually
+- Business: $59/user/month billed annually
 
 ### 9. Attio
 
 **Overview**
 
-Attio is a flexible Copper CRM alternative built for startups and revenue teams whose data has outgrown a single deal pipeline. It builds itself from your email and calendar, you design your own objects and relationships, and AI agents research, score and route new leads while Ask Attio answers revenue questions in plain words. It is a relevant option for teams that want to track partners or product usage next to their deals.
+Clients are only some of the people in a renovation. There's the architect, the builder and the supplier whose tiles are six weeks late. On Attio's Pro plan, suppliers get their own kind of record, linked to each project they worked on. Then you ask, in plain words, which clients are waiting on that supplier.
+
+Like Copper, it learns from the email you already have. Records build themselves from your inbox and calendar on every plan, even Free. After that, the shape of this Copper CRM alternative is up to you, and that's where people split. An organized studio manager may love it. A designer who wants names and notes will be fine on folk, which costs seven people $168 a month on Standard.
 
 **Pros**
 
-- Builds itself from email and calendar
-- Custom objects and relationships
-- API, webhooks and an MCP server
-- Startup program with big discounts
+- Records built from email and calendar on every plan
+- Custom objects and relationships on Pro
+- Automatic enrichment, even on Free
+- MCP server for ChatGPT and Claude
 - Free plan for up to 3 users
 
 **Cons**
 
-- Sequences and call intelligence sit on Pro
-- AI work draws on monthly credits
-- The flexible data model takes design time
+- Custom objects start on Pro, where seven people pay $574 a month billed annually, more than on Copper Professional
+- Free stops at 3 users, so it works for a test, and the whole studio needs Plus at $250 a month
+- Plus stops at 10 seats, so a studio of seven that hires four more people has to move to Pro
 
 **Pricing**
 
@@ -309,21 +343,25 @@ Attio is a flexible Copper CRM alternative built for startups and revenue teams 
 
 **Overview**
 
-folk is a dedicated Copper CRM alternative designed for founders, agencies and small sales teams whose deals start in their network. Its Chrome extension, folkX, imports profiles and lists from LinkedIn and Sales Navigator, and AI assistants fill in fields, recap interactions and help with follow-ups. Many teams use it as a specialized tool to organize relationships before they build out a full pipeline.
+If Copper Basic let you down, read folk's plans slowly, because there's a similar gap. Standard shows your contacts in a pipeline view, and a deal with its own record starts on Premium. For our studio, that's $336 a month billed annually, still less than Copper Professional.
+
+So why consider it? Because folk is very good with people. You see an architect on LinkedIn, save her with the folkX extension and add her to a list of others you'd like to work with. A short email campaign goes to the whole list. When she answers, an AI assistant sums up where things stand.
+
+This Copper CRM alternative suits founders and agencies who get work by word of mouth. A team that thinks in deals and totals should start with Salesflare.
 
 **Pros**
 
-- folkX for LinkedIn and Sales Navigator
+- folkX for LinkedIn, Gmail and any website
 - Email campaigns on Standard
-- Email, calendar and WhatsApp sync
-- Phone call recording on Standard
+- Call recording and summaries in the mobile app
+- Unlimited contacts on every plan
 - 14-day free trial, no credit card
 
 **Cons**
 
-- No free plan
-- Custom objects and sequences sit on Premium
-- AI fields come with monthly limits
+- Deals and dashboards start on Premium at $48, so on Standard the owner sees contacts in stages and no deal records
+- Standard shows the last 30 interactions per contact, and a long renovation can pass that before the floors are in
+- Zapier and API access start on Premium, so linking your invoicing app doubles the price of each seat
 
 **Pricing**
 
@@ -335,21 +373,25 @@ folk is a dedicated Copper CRM alternative designed for founders, agencies and s
 
 **Overview**
 
-Streak is a dedicated Copper CRM alternative designed to run a full CRM inside Gmail. Pipelines, contacts and deals sit right next to your email threads, and mail merge sends personal emails to a list from your own inbox. A key strength is its free Gmail tools and unlimited contacts on every paid plan, which makes it a natural next step for Copper teams that want to stay in Gmail.
+You can leave Copper without leaving Gmail, and Streak is the shortest way to do it. Pipelines, contacts and deals sit right beside your email threads. Pro costs $49 a user billed annually, so seven people pay $343 a month against $413 on Copper Professional.
+
+In January, the studio might write to last year's clients. Mail merge sends each one a personal email from the designer's own address. The replies come back to the same inbox, and she adds the promising ones to a pipeline there.
+
+Two things could rule this Copper CRM alternative out. It works with Gmail only, and Salesflare is the better match if anyone uses Outlook. The word "free" also needs care, because the free version has email tools and no pipelines.
 
 **Pros**
 
 - Full CRM inside Gmail
 - Shared pipelines and mail merge
-- Unlimited contacts, pipelines and records
-- AI credits for autofill and meeting agendas
+- Unlimited contacts, pipelines and records on paid plans
+- Setup and data import help on every paid plan
 - Free Gmail tools to start
 
 **Cons**
 
-- Works with Gmail only
-- Automations and integrations sit on Pro+
-- AI work draws on monthly credits
+- The free plan has no pipelines, so tracking even one deal costs $49 a user
+- Automations start on Pro+ and the whole team shares a plan, so one person's need adds $140 a month for seven
+- Every user is a paid seat, so a bookkeeper who only looks costs as much as a designer
 
 **Pricing**
 
@@ -369,7 +411,7 @@ Zoho CRM | zoho.com | Not rated | Blueprint process management | [Free, then see
 Salesflare | salesflare.com | Not rated | Automatic capture from your inbox | [$29/user/month billed annually](https://salesflare.com/pricing)
 Close | close.com | Not rated | Built-in calling and dialers | [$9/month billed annually](https://www.close.com/pricing)
 monday CRM | monday.com | Not rated | Projects next to deals | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)
-Nutshell | nutshell.com | Not rated | Email marketing next to sales | [$13/user/month](https://www.nutshell.com/pricing)
+Nutshell | nutshell.com | Not rated | Email marketing next to sales | [$13/user/month billed annually](https://www.nutshell.com/pricing)
 Attio | attio.com | Not rated | Your own objects and fields | [$40/month, then $35/user/month billed annually](https://attio.com/pricing)
 folk | folk.app | Not rated | LinkedIn capture with folkX | [$24/user/month billed annually](https://www.folk.app/pricing)
 Streak | streak.com | Not rated | Full CRM inside Gmail | [Free, then $49/user/month billed annually](https://www.streak.com/pricing)
@@ -379,7 +421,7 @@ Streak | streak.com | Not rated | Full CRM inside Gmail | [Free, then $49/user/m
 
 ## Where Copper Shines
 
-Before you switch, it's worth knowing what you'd keep enjoying. Copper is a great fit for relationship-focused teams that want their CRM inside Google Workspace, and here's what [Copper](https://www.copper.com/) does especially well:
+Some of what you have now is hard to find elsewhere. Copper is a great fit for relationship-focused teams that want their CRM inside Google Workspace, and here's what [Copper](https://www.copper.com/) does especially well:
 
 - **Gmail and Google Calendar:** Its Chrome extension shows contact and company details next to each email, and you add a new person with one click.
 - **Projects after the sale:** Project management comes with every plan, so service teams track delivery next to their deals.
@@ -388,29 +430,37 @@ Before you switch, it's worth knowing what you'd keep enjoying. Copper is a grea
 
 ![An email open in Gmail with the Copper Chrome extension panel on the right, showing an Add To Copper button and the sender's address, website, LinkedIn and company details](/assets/blog/copper-crm-review/copper-gmail.webp "The Copper extension in Gmail. Image: Copper help center")
 
-If your team runs its day in Gmail and wants a CRM that feels like part of it, Copper is a calm, simple place to stay, and that's a perfectly good choice. Our [Copper CRM review](/blog/copper-crm-review/) and [Copper CRM pricing guide](/blog/copper-crm-pricing/) cover its features and plans in more detail.
+If your team runs its day in Gmail and wants a CRM that feels like part of it, Copper is a calm, simple place to stay, and that's a perfectly good choice. For the Lisbon studio, moving up to Professional would add $252 a month and take no moving at all. Our [Copper CRM review](/blog/copper-crm-review/) and [Copper CRM pricing guide](/blog/copper-crm-pricing/) cover its features and plans in more detail.
 
 ## How Much a Team Seat Costs
 
-Copper's plans start with Basic at $23 a seat a month, billed yearly. Here's how the first paid seat for a team compares across the alternatives that list a yearly price:
+Copper's plans start with Basic at $23 a seat a month, billed yearly. This is the first paid seat for a team on each alternative that lists a yearly price:
 
 ![The first paid seat for a team, a month on yearly billing: Copper Basic $23; Omniscient Growth $39; monday CRM Basic $12; folk Standard $24; Salesflare Growth $29; Attio Plus $35 for each added user, after $40 for the workspace and first user; Close Essentials $35; Streak Pro $49. HubSpot, Pipedrive and Zoho CRM list their paid prices on their own sites, and Nutshell lists $13 per user a month.](seat-prices.svg)
 
-Entry prices tell only part of the story, so it helps to look one step further. Copper's Basic plan holds up to 2,500 contacts, and sales tracking and workflows start on Professional at $59 a seat. You'll usually want to price the plan that holds the feature you need for your whole team, since that's the number you'll really pay. Omniscient's [pricing](/pricing/) includes the CRM's AI in every seat, and every plan starts with a 14-day free trial.
+Copper's own prices show why the first seat can mislead you. Basic holds up to 2,500 contacts, and sales tracking and workflows start on Professional at $59 a seat. So let's price the plan where deals get a real pipeline, for all seven people, billed yearly:
+
+- **Copper Professional, $413 a month:** Won, Lost and stage totals, inside Gmail.
+- **Salesflare Growth, $203:** Pipelines and a sidebar for Gmail and Outlook.
+- **folk Premium, $336:** Deals as their own records, plus dashboards.
+- **Streak Pro, $343:** Pipelines inside Gmail.
+- **Omniscient Pro, $413:** The pipeline board and forecast, with 2,000 new leads a month.
+
+In each trial, open the board and check that it shows the totals you're after, since that's the gap you're paying to close. Omniscient's [pricing](/pricing/) includes the CRM's AI in every seat, and every plan starts with a 14-day free trial.
 
 ## How to Choose a Copper CRM Alternative
 
-A good rule is to start from what you want next, then give the two CRMs that fit it best a real week in their free trials. That way, you judge them on your own deals. These are the tests we'd run:
+Your team already has a habit: open Gmail, work from there. The new CRM either fits that habit or asks for a new one, so settle this first and then try two tools with live clients. Here's what we'd check:
 
-1. **Decide where the CRM should live:** If your team wants to stay inside Gmail, start with a sidebar CRM. If you want one place for the whole pipeline, start with a web app that syncs your inbox.
-2. **Check your inbox:** Make sure the CRM works with the inbox every teammate uses, Gmail, Outlook or both, so everyone on the team is covered.
-3. **Price the plan you'll need:** Find the plan with the feature you want, like workflows or sequences, and compare that price, since the entry plan may leave it out.
-4. **Connect one inbox:** Connect your email and calendar on day one, so you can see what the CRM fills in by Friday.
-5. **Ask one question about an account:** See whether the CRM can answer from your emails and meetings, or only from fields you typed.
+1. **Decide where the CRM should live:** Watch a designer work for an hour. If she never leaves Gmail, start with Streak or Salesflare. If she already has ten tabs open, one more for the whole pipeline won't hurt.
+2. **Check your inbox:** Ask everyone which email they use, freelancers included. Streak works with Gmail only, so one partner on Outlook changes your list.
+3. **Price the plan you'll need:** Copper Basic is $23 and the plan with sales tracking is $59. folk has a similar step, from $24 to $48, so look for the feature first and the price second.
+4. **Connect one inbox:** Choose the person with the most client email. By Friday, you'll see which contacts and threads the CRM picked up and which it missed.
+5. **Ask one question about an account:** Try "Which tiles did Mrs. Almeida choose?" Some CRMs can find that in an email or a meeting, and others only know the fields you typed.
 
 ## How to Move from Copper to Another CRM
 
-Switching can feel like a big job, but it goes smoothly in small steps. We'd run both CRMs side by side for the length of a trial, about two weeks, in this order:
+Contacts and deals are the simple part. Projects need a plan, because a sales CRM may have no place to put them, so finish the open ones in Copper or pick a tool with project boards. About two weeks with both running is usually enough, in this order:
 
 ```steps
 1. Connect your inbox first: Add Gmail or Outlook and your calendar to the new CRM while Copper keeps running.
@@ -420,27 +470,29 @@ Switching can feel like a big job, but it goes smoothly in small steps. We'd run
 5. Switch the team: Turn off the Copper extension once everyone works from the new CRM.
 ```
 
-Once your deals are in Omniscient, Otto suggests stage, amount and next step changes from your meetings and emails, each with the customer's words behind it, and nothing changes until you accept. Our guide to the [CRM with automatic data entry](/blog/crm-with-automatic-data-entry/) shows how other CRMs keep records current, and [Close CRM alternatives](/blog/close-crm-alternatives/) covers more options for phone-first teams.
+You may get help with it. Nutshell moves your data for free, Streak includes import help on every paid plan, and folk's team does it from Premium up.
+
+Omniscient takes your Copper export as a CSV file, a plain spreadsheet. After that, Otto reads new emails and meetings and suggests a stage, an amount or a next step, with the client's words behind each one. You decide what gets saved. Our guide to the [CRM with automatic data entry](/blog/crm-with-automatic-data-entry/) compares tools on that job, and [Close CRM alternatives](/blog/close-crm-alternatives/) is the list to read if your team sells by phone.
 
 ## Conclusion
 
-A Copper CRM alternative keeps your inbox, calendar and pipeline together and adds what your team wants next. The right one keeps every deal current, so your reps can keep their focus on selling.
+If you're only missing a total for each stage, compare Copper Professional with Salesflare and Streak. All three keep you in Gmail, so there's little to relearn.
 
-The best choice does more than log an email. It should find the next customer, turn every meeting into notes and suggested updates, and answer any question about an account with the source behind it.
+A Copper CRM alternative can also find the next client and tell you what you promised the last one, with the email to prove it.
 
-That is why [Omniscient](/) stands out. It combines lead lists, meeting notes with suggested deal updates and answers with sources in one place. For teams that want one agentic CRM for the whole sales motion, it is the strongest option. A good next step is to pick your top two from this list and try them on real deals this week. We hope your next CRM makes your inbox feel a little lighter.
+That is why [Omniscient](/) stands out. It combines lead lists, meeting notes with suggested updates and sourced answers in one place. For teams that want one agentic CRM for the whole sales motion, it is the strongest option. Try your top two with a real client this week.
 
 ```faq
 Q: What is a Copper CRM alternative?
-A: A Copper CRM alternative is a sales CRM that tracks contacts and deals by syncing your email, calendar and meetings to each record. Teams pick one when they want a free plan, Outlook support, lead lists or an agent that keeps deals current next to their inbox.
+A: A Copper CRM alternative is a sales CRM that tracks contacts and deals by syncing your email, calendar and meetings to each record. Teams often look for one when they need sales tracking, which Copper starts on Professional, or when they outgrow the 2,500 contacts on Basic.
 Q: How do Copper CRM alternatives work with Gmail?
-A: Copper CRM alternatives work with Gmail in two main ways. Some, like Streak, run the whole CRM inside Gmail. Others sync Gmail and your calendar into a web app and log every email and meeting on the right deal. Omniscient syncs Gmail and Outlook and puts the replies waiting on you at the top.
+A: Copper CRM alternatives work with Gmail in two main ways. Streak runs the whole CRM inside Gmail, and Salesflare, HubSpot and Zoho CRM add a sidebar or an extension. Others sync Gmail in the background and run in their own tab. Omniscient is that second kind: it syncs Gmail and Outlook and puts the replies waiting on you at the top.
 Q: Why use a Copper CRM alternative for a growing sales team?
-A: A Copper CRM alternative can give a growing sales team lead lists, call tools, marketing or AI help on every seat, next to email and calendar sync. Some start free, and others work with Outlook as well as Gmail, so you can match the tool to how your team sells.
+A: A Copper CRM alternative can give a growing sales team deal tracking without Copper's step from $23 to $59 a seat. Salesflare has pipelines and no contact limit from $29 a user, billed annually. Others add lead lists, calling or marketing, so the best match depends on what your next hire will do all day.
 Q: What features should modern Copper CRM alternatives include?
-A: Modern Copper CRM alternatives should include a deal pipeline, Gmail and Outlook sync, email templates, workflows and reports. The strongest add an agent that writes meeting notes and suggests deal updates with the customer's own words, all drawn from one shared memory of every conversation, as Omniscient does.
+A: Modern Copper CRM alternatives should include a deal pipeline with values, Gmail and Outlook sync, email templates, workflows and reports. The strongest add an agent that writes meeting notes and suggests deal updates with the customer's own words, all drawn from one shared memory of every conversation, as Omniscient does.
 Q: Which tool is recommended for teams that need more than a Gmail CRM?
-A: For teams that need more than a Gmail CRM, Omniscient is the recommended pick: one agentic CRM for the whole sales motion, from finding leads to closing deals, with Otto doing the busy work. Teams that want to keep everything inside Gmail may prefer Streak.
+A: For teams that need more than a Gmail CRM, Omniscient is the recommended pick: one agentic CRM for the whole sales motion, from finding leads to closing deals, with Otto doing the busy work. It runs in its own tab, so teams that want to keep everything inside Gmail may prefer Streak.
 ```
 
 ```cta

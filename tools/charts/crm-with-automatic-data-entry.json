@@ -48,7 +48,7 @@
  {
   "file": "starting-prices.svg",
   "svgTitle": "Starting price of the lowest paid seat",
-  "desc": "The lowest paid seat a month for nine CRMs with automatic data entry: HubSpot from $20, Copper $23 billed yearly, folk $24, Salesforce $25, Salesflare $29 billed yearly, Omniscient $39 billed yearly, Attio $40 for the workspace and first user billed yearly, Coffee $50 and Lightfield $89 billed monthly. Day AI, Clarify, Affinity and Pipedrive are left out because they price per agent, per workspace, per year, or have no figure here.",
+  "desc": "The lowest paid seat a month for eight CRMs with automatic data entry: HubSpot from $20, Copper $23 billed yearly, folk $24, Salesforce $25, Salesflare $29 billed yearly, Omniscient $39 billed yearly, Attio $40 for the workspace and first user billed yearly and Coffee $50. Day AI, Clarify, Affinity, Lightfield and Pipedrive are left out because they price per agent, per workspace, per year or through sales, or have no figure here.",
   "type": "bars",
   "label": "Starting prices",
   "title": "Lowest paid seat, per month",
@@ -100,15 +100,9 @@
     "logo": "coffee.ai",
     "value": 50,
     "display": "$50"
-   },
-   {
-    "label": "Lightfield",
-    "logo": "lightfield.com",
-    "value": 89,
-    "display": "$89"
    }
   ],
-  "foot": "Lowest paid tier per seat or user. Billing terms vary; see each entry. Left out: Day AI (per agent), Clarify (per workspace), Affinity (per year), Pipedrive."
+  "foot": "Lowest paid tier per seat or user. Billing terms vary; see each entry. Left out: Day AI (per agent), Clarify (per workspace), Affinity (per year), Lightfield (through sales) and Pipedrive."
  },
  {
   "file": "what-fills.svg",

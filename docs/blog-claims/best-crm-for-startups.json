@@ -1,0 +1,1170 @@
+{
+  "evidence_scope": "Own pages of Attio, Close, Copper, folk, HubSpot, monday CRM, Pipedrive, Salesflare, Streak, Twenty, Zoho CRM, and tryomniscient.com/pricing",
+  "checked": "2026-12-26",
+  "claims": [
+    {
+      "id": "attio-prices",
+      "claim": "Attio: Free: $0/month, up to 3 seats; Plus: $40/month for the workspace with 1 seat, then $35/seat/month billed annually; or $50/month with 1 seat, then $44/seat/month billed monthly. Up to 10 seats; Pro: $100/month for the workspace with 1 seat, then $79/seat/month billed annually; or $125/month with 1 seat, then $99/seat/month billed monthly; Ultra: $1,000/month for the workspace with 5 seats, then $189/seat/month, billed annually only",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-trial",
+      "claim": "Attio: 14-day free trial of Pro on every new workspace; afterwards admins can choose any plan, including Free",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-1",
+      "claim": "Attio: Sequences and call intelligence start on Pro. The comparison table marks both as not included on Free and Plus.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-2",
+      "claim": "Attio: Custom objects start on Pro. Free and Plus are marked as not including them.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-3",
+      "claim": "Attio: Plus is for teams of up to 10; the comparison table lists 10 seats for Plus and no limit on Pro.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-4",
+      "claim": "Attio: SSO, SCIM and audit logs on Pro need the Governance add-on at $30 per seat a month, billed annually. They are included with Ultra.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-5",
+      "claim": "Attio: Extra workspace credits on paid plans start at $70 a month billed annually, or $85 billed monthly, for 5,000 credits.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-6",
+      "claim": "Attio: The Free plan stops at 3 users, 50,000 records and 3 objects.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-7",
+      "claim": "Attio: On Free, email sharing covers subject lines and metadata. Full, workspace-wide email sharing starts on Plus.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-8",
+      "claim": "Attio: Ultra is billed annually only and starts at $1,000 a month with 5 seats.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-9",
+      "claim": "Attio: The Free plan includes Ask Attio, automatic enrichment, workflows, and email and calendar sync.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-10",
+      "claim": "Attio: Every plan includes the Attio MCP server, which connects tools such as Claude and ChatGPT to the workspace.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-11",
+      "claim": "Attio: Records are built from your email and calendar on every plan, including Free.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-12",
+      "claim": "Attio: Venture-backed startups with up to 10 seats get 80% off annual Pro and credits in year one and 30% off in year two, if they apply within 90 days of creating the workspace.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-13",
+      "claim": "Attio: Plan upgrades are prorated and downgrades take effect at the next renewal.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-14",
+      "claim": "Attio: Ask Attio credits per user a month: 200 on Free, 1,000 on Plus, 3,000 on Pro, 5,000 on Ultra. Workspace credits: 250, 1,500, 10,000 and 20,000.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "close-prices",
+      "claim": "Close: Solo: $9/month billed annually or $19/month billed monthly, 1 user; Essentials: $35/user/month billed annually or $49/user/month billed monthly; Growth: $99/user/month billed annually or $109/user/month billed monthly; Scale: $139/user/month billed annually or $149/user/month billed monthly",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-trial",
+      "claim": "Close: 14-day free trial, no credit card required, with calling and AI credits included",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-1",
+      "claim": "Close: Solo is for 1 user only and holds up to 10,000 leads.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-2",
+      "claim": "Close: Workflows, which automate emails, SMS and next steps, start on Growth at $99/user/month billed annually.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-3",
+      "claim": "Close: The Power Dialer starts on Growth, and the Predictive Dialer starts on Scale at $139/user/month billed annually.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-4",
+      "claim": "Close: Calls, texts and phone numbers are billed on top of every plan.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-5",
+      "claim": "Close: Call Assistant, which transcribes and summarizes phone calls, costs $50/month per account plus $0.02 per recorded minute on every plan.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-6",
+      "claim": "Close: Included AI credits (500 on Solo, then 1,000, 1,500 and 2,000 per user a month) do not roll over.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-7",
+      "claim": "Close: Everyone in an organization is on the same paid plan.",
+      "status": "supported",
+      "evidence": "https://help.close.com/account-management/plans-and-billing"
+    },
+    {
+      "id": "close-8",
+      "claim": "Close: On annual plans, downgrades and cancellations wait until the end of the term.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-9",
+      "claim": "Close: Calling is built in on every plan, so there is no separate phone system to buy.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-10",
+      "claim": "Close: Users and leads are unlimited from Essentials.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-11",
+      "claim": "Close: Every plan includes the Chloe assistant and AI Agents.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-12",
+      "claim": "Close: Every plan can connect to AI tools such as ChatGPT and Claude through MCP.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-13",
+      "claim": "Close: Close moves standard data from HubSpot, Salesforce, Pipedrive and other CRMs for free.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-14",
+      "claim": "Close: New customers can get their first subscription payment back within 30 days.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "copper-prices",
+      "claim": "Copper: Basic: $23/seat/month billed annually or $29/seat/month billed monthly; Professional: $59/seat/month billed annually or $69/seat/month billed monthly; Business: $99/seat/month billed annually or $134/seat/month billed monthly",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-trial",
+      "claim": "Copper: 14-day free trial on every plan, no credit card required",
+      "status": "supported",
+      "evidence": "https://www.copper.com"
+    },
+    {
+      "id": "copper-1",
+      "claim": "Copper: Pipelines on Basic come without sales tracking, so Won and Lost statuses, deal totals by stage and win percentages start on Professional.",
+      "status": "supported",
+      "evidence": "https://support.copper.com/en/articles/9533612-working-with-new-pipelines"
+    },
+    {
+      "id": "copper-2",
+      "claim": "Copper: Contacts are capped at 2,500 on Basic and 15,000 on Professional, and unlimited on Business.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-3",
+      "claim": "Copper: Workflow automation, bulk email and reporting start on Professional.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-4",
+      "claim": "Copper: Email series, custom reports and multi-currency start on Business at $99/seat/month billed annually.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-5",
+      "claim": "Copper: Bulk email goes out through Gmail, so Gmail's daily sending limits apply.",
+      "status": "supported",
+      "evidence": "https://support.copper.com/en/articles/8823288-sending-bulk-emails"
+    },
+    {
+      "id": "copper-6",
+      "claim": "Copper: Personal onboarding is for eligible Business and Professional accounts on annual billing.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-7",
+      "claim": "Copper: Listed prices leave out taxes and fees.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-8",
+      "claim": "Copper: Copper works inside Gmail and Google Calendar through a Chrome extension on every plan.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-9",
+      "claim": "Copper: Google contacts sync on every plan, so people you email are captured.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-10",
+      "claim": "Copper: Task automation is included on every plan.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-11",
+      "claim": "Copper: LinkedIn contacts can be added in one click on every plan.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-12",
+      "claim": "Copper: Business removes the contact limit.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "folk-prices",
+      "claim": "folk: Standard: $24/user/month billed yearly ($288 for the year) or $30/user/month billed monthly; Premium: $48/user/month billed yearly ($576 for the year) or $60/user/month billed monthly; Enterprise: From $80/user/month, annual billing only",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-trial",
+      "claim": "folk: 14-day free trial with the premium features, no credit card",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-1",
+      "claim": "folk: Email sequences start on Premium, $48/user/month billed yearly. The table marks them as not included on Standard.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-2",
+      "claim": "folk: Deals and other custom objects start on Premium. Standard has pipeline views of contacts, but the table marks deal objects as not included.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-3",
+      "claim": "folk: API access and Zapier and Make connections start on Premium. The table marks both as not included on Standard.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-4",
+      "claim": "folk: Standard shows the last 30 interactions per contact. Premium and Enterprise show the full history.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-5",
+      "claim": "folk: Dashboards start on Premium. The table marks them as not included on Standard.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-6",
+      "claim": "folk: Standard lets each member sync 1 account and Premium lets each member sync 5. A WhatsApp account counts as one.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-7",
+      "claim": "folk: Group-level permissions and hiding sensitive interactions start on Enterprise, from $80/user/month with annual billing only.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-8",
+      "claim": "folk: If you do not upgrade when the 2-week trial ends, folk blocks the account. You can ask for one more week.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-9",
+      "claim": "folk: Contacts are unlimited on every plan.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-10",
+      "claim": "folk: The folkX Chrome extension saves contacts from LinkedIn, Gmail and any website, on every plan.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-11",
+      "claim": "folk: Email, calendar and WhatsApp sync is included from Standard.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-12",
+      "claim": "folk: Every plan includes call recording from the mobile app, with a transcript and summary.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-13",
+      "claim": "folk: Every plan includes MCP access, so Claude and ChatGPT can search and update the workspace.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-14",
+      "claim": "folk: From Premium, folk’s team imports your data from your current CRM.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "hubspot-prices",
+      "claim": "HubSpot: Free: $0/month, up to 2 users; Starter: from $20/seat/month, with lower prices for new customers; Professional: $90 to $100/seat/month by how you pay, plus $1,500 one-time onboarding; Enterprise: from $150/seat/month, plus $3,500 one-time onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-1",
+      "claim": "HubSpot: Sequences need Sales Hub or Service Hub Professional or Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-2",
+      "claim": "HubSpot: The forecast tool needs Sales Hub or Service Hub Professional or Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/forecast/set-up-the-forecast-tool"
+    },
+    {
+      "id": "hubspot-3",
+      "claim": "HubSpot: Each sequence holds up to 10 email templates.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-4",
+      "claim": "HubSpot: You can't reduce the number of seats you bought until your next renewal date.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/manage-seats"
+    },
+    {
+      "id": "hubspot-5",
+      "claim": "HubSpot: Unused HubSpot Credits expire at the end of each usage period and don't roll over.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing"
+    },
+    {
+      "id": "hubspot-6",
+      "claim": "HubSpot: Professional requires a $1,500 one-time onboarding fee.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-7",
+      "claim": "HubSpot: The free plan covers up to 2 users.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-8",
+      "claim": "HubSpot: View-only seats are free and unlimited on Starter, Professional and Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/manage-seats"
+    },
+    {
+      "id": "hubspot-9",
+      "claim": "HubSpot: Sequences stop on their own when a contact replies or books a meeting.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-10",
+      "claim": "HubSpot: Sales and marketing run on one database.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-11",
+      "claim": "HubSpot: There is a free plan at $0.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "monday-prices",
+      "claim": "monday CRM: Basic: $12/seat/month billed annually or $18/seat/month billed monthly; Standard: $17/seat/month billed annually or $25/seat/month billed monthly; Pro: $28/seat/month billed annually or $41/seat/month billed monthly; Ultimate: Custom pricing, contact sales",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "monday-trial",
+      "claim": "monday CRM: 14-day free trial, no credit card",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "monday-1",
+      "claim": "monday CRM: Plans start from 3 users.",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "monday-2",
+      "claim": "monday CRM: Basic holds 1,000 active contacts and deals. Standard holds 10,000 and Pro holds 100,000.",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "monday-3",
+      "claim": "monday CRM: Email sequences and mass emails start on Pro at $28/seat/month billed annually.",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "monday-4",
+      "claim": "monday CRM: Standard includes 250 custom automations a month. Pro includes 25,000.",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "monday-5",
+      "claim": "monday CRM: Basic allows 5 columns per board and Standard allows 15.",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "monday-6",
+      "claim": "monday CRM: The trial AI credits are given one time: 6,000 on Basic, Standard and Pro.",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "monday-7",
+      "claim": "monday CRM: An annual plan is paid in one upfront payment.",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "monday-8",
+      "claim": "monday CRM: After the refund period, monday gives no refunds for downgrades.",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "monday-9",
+      "claim": "monday CRM: Every plan includes unlimited free viewers with read-only access.",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "monday-10",
+      "claim": "monday CRM: Every plan includes unlimited pipelines you can change without a developer.",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "monday-11",
+      "claim": "monday CRM: Two-way email with Gmail and Outlook is marked as included from Standard at $17/seat/month billed annually.",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "monday-12",
+      "claim": "monday CRM: A yearly plan cancelled within 30 days gets a prorated refund.",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "monday-13",
+      "claim": "monday CRM: You can start without a credit card.",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "monday-14",
+      "claim": "monday CRM: 24/7 customer support is marked as included on every plan.",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "pipedrive-trial",
+      "claim": "Pipedrive: 14-day free trial, no credit card",
+      "status": "supported",
+      "evidence": "https://www.pipedrive.com/ (read December 13, 2026)"
+    },
+    {
+      "id": "pipedrive-1",
+      "claim": "Pipedrive: Email sync starts on Growth.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/email-sync"
+    },
+    {
+      "id": "pipedrive-2",
+      "claim": "Pipedrive: Automations start on Growth, with 50 a company (150 on Premium, 250 on Ultimate).",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/workflow-automation"
+    },
+    {
+      "id": "pipedrive-3",
+      "claim": "Pipedrive: Lite holds 2,500 leads and deals a seat, and Growth 5,000 a seat.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive"
+    },
+    {
+      "id": "pipedrive-4",
+      "claim": "Pipedrive: AI email writing starts on Premium.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/pipedrive-ai"
+    },
+    {
+      "id": "pipedrive-5",
+      "claim": "Pipedrive: Growth has 5 sequences a company, Premium 25 and Ultimate 50.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive"
+    },
+    {
+      "id": "pipedrive-6",
+      "claim": "Pipedrive: Growth syncs 1 email account a user, Premium 3.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive"
+    },
+    {
+      "id": "pipedrive-7",
+      "claim": "Pipedrive: LeadBooster (chatbot, live chat, Prospector and web forms) is included from Premium.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans"
+    },
+    {
+      "id": "pipedrive-8",
+      "claim": "Pipedrive: Pipedrive sets no limit on contacts.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive"
+    },
+    {
+      "id": "pipedrive-9",
+      "claim": "Pipedrive: Growth includes a forecast view of revenue by pipeline stage.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans"
+    },
+    {
+      "id": "pipedrive-10",
+      "claim": "Pipedrive: Top-ups raise one limit without a plan change.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/top-ups"
+    },
+    {
+      "id": "pipedrive-11",
+      "claim": "Pipedrive: Drag-and-drop visual pipelines on every plan.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans"
+    },
+    {
+      "id": "salesflare-prices",
+      "claim": "Salesflare: Growth: $29/user/month billed annually or $39/user/month billed monthly; Pro: $49/user/month billed annually or $64/user/month billed monthly; Enterprise: $99/user/month billed annually or $124/user/month billed monthly, minimum 5 users",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-trial",
+      "claim": "Salesflare: 30-day free trial, no credit card required",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-1",
+      "claim": "Salesflare: Email workflows with more than one step start on Pro at $49/user/month billed annually.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-2",
+      "claim": "Salesflare: User permissions, including limits on what people can see, edit or delete, start on Pro.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-3",
+      "claim": "Salesflare: Custom dashboards and custom reports start on Pro.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-4",
+      "claim": "Salesflare: Enterprise has a minimum of 5 users, so it starts at $495/month billed annually.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-5",
+      "claim": "Salesflare: Growth comes with 5 lead credits, Pro with 100 and Enterprise with 250; extra monthly credits start at 250 for $39.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-6",
+      "claim": "Salesflare: Having Salesflare import your data for you is listed on Enterprise, at $99/user/month billed annually with 5 users or more.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-7",
+      "claim": "Salesflare: Paying monthly costs $39/user on Growth and $64/user on Pro, against $29 and $49 billed annually.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-8",
+      "claim": "Salesflare: Salesflare fills in contact and company details from emails, signatures and social profiles on every plan.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-9",
+      "claim": "Salesflare: There are no hidden limits on contacts, custom fields, workflows or pipelines.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-10",
+      "claim": "Salesflare: It works in LinkedIn, Gmail and Outlook and has iOS and Android apps, from Growth up.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-11",
+      "claim": "Salesflare: Personalized email campaigns are included from Growth.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-12",
+      "claim": "Salesflare: Onboarding is free.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-13",
+      "claim": "Salesflare: You can cancel at any time, with no multi-year contract.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "streak-prices",
+      "claim": "Streak: Free: $0. Gmail email tools only, no CRM pipelines; Pro: $49/user/month billed annually or $59/user/month billed monthly; Pro+: $69/user/month billed annually or $89/user/month billed monthly; Enterprise: $129/user/month billed annually or $159/user/month billed monthly",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "streak-trial",
+      "claim": "Streak: 14-day free trial of Pro+, with 1,000 AI credits",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "streak-1",
+      "claim": "Streak: The free plan has no CRM pipelines.",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "streak-2",
+      "claim": "Streak: Automations, Zapier and integrations such as Slack and Calendly start on Pro+ at $69/user/month billed annually.",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "streak-3",
+      "claim": "Streak: Everyone on a Streak team has to be on the same plan.",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "streak-4",
+      "claim": "Streak: There is no view-only price. Every user on the team counts as a paid seat.",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "streak-5",
+      "claim": "Streak: Pro includes 20 AI credits per user a month, against 150 on Pro+ and 500 on Enterprise. Unused credits don't roll over.",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "streak-6",
+      "claim": "Streak: Extra AI credits start at $100/month for 1,000 and are billed as a recurring add-on.",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "streak-7",
+      "claim": "Streak: Custom roles, custom permissions and data validation rules start on Enterprise at $129/user/month billed annually.",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "streak-8",
+      "claim": "Streak: Every paid plan includes unlimited contacts, pipelines and records.",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "streak-9",
+      "claim": "Streak: The free plan includes email and link tracking, snippets and 50 mail merge sends a day.",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "streak-10",
+      "claim": "Streak: The MCP server is included on every paid plan, so Claude, ChatGPT or Gemini can find deals and update records.",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "streak-11",
+      "claim": "Streak: Pipeline setup, data import help and team training are included on every paid plan.",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "streak-12",
+      "claim": "Streak: Contact enrichment is included on every paid plan.",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "streak-13",
+      "claim": "Streak: Pro+ and Enterprise keep a former employee's email history without a paid seat.",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "twenty-prices",
+      "claim": "Twenty: Pro (cloud): $9/user/month billed annually; Organization (cloud): $19/user/month billed annually; Enterprise (cloud): $39/user/month billed annually; Self-hosted: Pro is free; Organization is $19/user/month billed annually for up to 50 seats; Enterprise is contact sales",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-trial",
+      "claim": "Twenty: 30-day free trial of Cloud, no credit card",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-1",
+      "claim": "Twenty: Control over who can see and edit each record starts on Organization, $19/user/month billed annually. Pro has the standard Admin and Member roles.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-2",
+      "claim": "Twenty: Free call recording hours start on Organization, with 10 per user a month shared by the workspace. Pro has no free hours.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-3",
+      "claim": "Twenty: On Cloud, SSO is on Enterprise only, at $39/user/month billed annually.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-4",
+      "claim": "Twenty: LinkedIn messaging starts on Organization. The table marks it No on Pro.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-5",
+      "claim": "Twenty: Validation rules start on Organization. The table marks them No on Pro.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-6",
+      "claim": "Twenty: Workflows, AI agents and apps use shared workspace credits. Pro gets 1 credit per user a month, and extra packs cost $1 per credit, from $20/month.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-7",
+      "claim": "Twenty: Usage limits for team members and apps start on Organization. The table marks spending controls No on Pro.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-8",
+      "claim": "Twenty: Self-hosted Organization costs $19/user/month with annual billing and supports up to 50 seats.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-9",
+      "claim": "Twenty: Twenty is open source, and you can self-host it or use the managed cloud.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-10",
+      "claim": "Twenty: Custom objects, fields, views and no-code workflows are unlimited at no extra charge.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-11",
+      "claim": "Twenty: Google and Microsoft email and calendar sync is included from Pro.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-12",
+      "claim": "Twenty: AI agents that score leads and draft follow-up emails are included from Pro.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-13",
+      "claim": "Twenty: Every Cloud workspace has an MCP server for Claude, ChatGPT and Cursor.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-14",
+      "claim": "Twenty: You can import from Salesforce or HubSpot by CSV or through the API.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "zoho-prices",
+      "claim": "Zoho CRM: Free: $0/month, up to 3 users; Standard, Professional, Enterprise, Ultimate: US prices don't load for our reader, so link \"See Zoho's pricing\"",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
+    },
+    {
+      "id": "zoho-trial",
+      "claim": "Zoho CRM: Free trial on Standard, Professional and Enterprise. The saved page doesn't give its length.",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
+    },
+    {
+      "id": "zoho-1",
+      "claim": "Zoho CRM: The Free plan stops at 3 users and 5,000 records across all modules. Standard holds 100,000 records.",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "zoho-2",
+      "claim": "Zoho CRM: Standard allows 10 custom fields per module. Professional allows 155.",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "zoho-3",
+      "claim": "Zoho CRM: Blueprint, Zoho's guided sales process, starts on Professional with 3 blueprints. Enterprise has 50.",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "zoho-4",
+      "claim": "Zoho CRM: Zoho's AI agents start on Professional. The comparison table also marks call transcription, record summaries and the writing assistant from Professional.",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
+    },
+    {
+      "id": "zoho-5",
+      "claim": "Zoho CRM: Mass email is capped at 250 a day for the whole company on Standard, 500 on Professional and 1,000 on Enterprise.",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "zoho-6",
+      "claim": "Zoho CRM: The Free plan caps individual email at 50 per user a day and 150 for the company, and the table marks inbox integration from Standard.",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "zoho-7",
+      "claim": "Zoho CRM: Territory management and forecasts by territory start on Enterprise.",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "zoho-8",
+      "claim": "Zoho CRM: Listed prices leave out local taxes such as VAT and GST.",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
+    },
+    {
+      "id": "zoho-9",
+      "claim": "Zoho CRM: The Free plan covers 3 users and includes workflow automation.",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
+    },
+    {
+      "id": "zoho-10",
+      "claim": "Zoho CRM: There is no contract. You can pay monthly or yearly and change plans.",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
+    },
+    {
+      "id": "zoho-11",
+      "claim": "Zoho CRM: Cadences for email, task, call and WhatsApp follow-ups start on Standard.",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "zoho-12",
+      "claim": "Zoho CRM: Sales forecasting starts on Standard, the lowest paid plan, with 5 forecasts.",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "zoho-13",
+      "claim": "Zoho CRM: Built-in calling is listed on Standard.",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
+    },
+    {
+      "id": "zoho-14",
+      "claim": "Zoho CRM: Paid plans come with Zoho's Classic support.",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
+    },
+    {
+      "id": "omni-plans",
+      "claim": "Omniscient: Growth $39 billed yearly or $47 monthly, 100 new leads and 5,000 emails a month; Pro $59 or $71, 2,000 leads and 10,000 emails, pipeline board and forecast; Enterprise $129 or $155, 10,000 leads and 50,000 emails; 14-day trial, no card; monthly costs 20% more",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omni-team",
+      "claim": "Five Omniscient seats cost $195, $295 or $645 a month billed yearly",
+      "status": "math",
+      "evidence": "5 x $39, 5 x $59, 5 x $129"
+    },
+    {
+      "id": "rating-zoho-crm",
+      "claim": "Rated 4.3 on Capterra",
+      "status": "supported",
+      "evidence": "https://www.capterra.com/p/155928/Zoho-CRM/reviews/ (docs/blog-prices.md)"
+    },
+    {
+      "id": "rating-copper",
+      "claim": "Rated 4.4 on Capterra",
+      "status": "supported",
+      "evidence": "https://www.capterra.com/p/141642/Copper/reviews/ (docs/blog-prices.md)"
+    },
+    {
+      "id": "rating-salesforce",
+      "claim": "Rated 4.4 on Capterra",
+      "status": "supported",
+      "evidence": "https://www.capterra.com/p/61368/Salesforce/reviews/ (docs/blog-prices.md)"
+    },
+    {
+      "id": "rating-streak",
+      "claim": "Rated 4.5 on Capterra",
+      "status": "supported",
+      "evidence": "https://www.capterra.com/p/124465/Streak/reviews/ (docs/blog-prices.md)"
+    },
+    {
+      "id": "rating-pipedrive",
+      "claim": "Rated 4.5 on Capterra",
+      "status": "supported",
+      "evidence": "https://www.capterra.com/p/132666/Pipedrive/reviews/ (docs/blog-prices.md)"
+    },
+    {
+      "id": "rating-hubspot-crm",
+      "claim": "Rated 4.5 on Capterra",
+      "status": "supported",
+      "evidence": "https://www.capterra.com/p/152373/HubSpot-CRM/reviews/ (docs/blog-prices.md)"
+    },
+    {
+      "id": "rating-folk",
+      "claim": "Rated 4.5 on Capterra",
+      "status": "supported",
+      "evidence": "https://www.capterra.com/p/251534/folk/reviews/ (docs/blog-prices.md)"
+    },
+    {
+      "id": "rating-close-io",
+      "claim": "Rated 4.7 on Capterra",
+      "status": "supported",
+      "evidence": "https://www.capterra.com/p/132667/Close-io/reviews/ (docs/blog-prices.md)"
+    },
+    {
+      "id": "rating-salesflare",
+      "claim": "Rated 4.7 on Capterra",
+      "status": "supported",
+      "evidence": "https://www.capterra.com/p/149522/Salesflare/reviews/ (docs/blog-prices.md)"
+    },
+    {
+      "id": "rating-monday-crm",
+      "claim": "Rated 4.7 on Capterra",
+      "status": "supported",
+      "evidence": "https://www.capterra.com/p/245800/Monday-CRM/reviews/ (docs/blog-prices.md)"
+    },
+    {
+      "id": "count",
+      "claim": "The post lists 13 tools",
+      "status": "math",
+      "evidence": "Counted from the numbered headings"
+    },
+    {
+      "id": "team-example",
+      "claim": "The Nairobi company growing from 3 to 11 people and selling stock software to pharmacies is made up",
+      "status": "example",
+      "evidence": "The post says so where the team first appears"
+    },
+    {
+      "id": "monday-viewers-example",
+      "claim": "Five of the eleven Nairobi people sell and six only look",
+      "status": "example",
+      "evidence": "Part of the made-up team, 5 + 6 = 11"
+    },
+    {
+      "id": "omni-team-of-2-and-11",
+      "claim": "Two Omniscient Pro seats cost $118 a month and eleven cost $649 billed yearly, $220 more than eleven Growth seats at $429",
+      "status": "math",
+      "evidence": "2 x $59 = $118, 11 x $59 = $649, 11 x $39 = $429, $649 - $429 = $220"
+    },
+    {
+      "id": "hubspot-startups",
+      "claim": "HubSpot for Startups takes up to 90% off year one for Seed and Series A founders",
+      "status": "supported",
+      "evidence": "docs/blog-checks.md (HubSpot for Startups entries), https://www.hubspot.com/startups"
+    },
+    {
+      "id": "hubspot-team-of-5",
+      "claim": "Five HubSpot Professional seats cost $450 to $500 a month",
+      "status": "math",
+      "evidence": "5 x $90 = $450, 5 x $100 = $500"
+    },
+    {
+      "id": "attio-team",
+      "claim": "Attio billed annually costs $180 a month for five on Plus, $355 for ten on Plus, $416 for five on Pro and $890 for eleven on Pro",
+      "status": "math",
+      "evidence": "$40 + 4 x $35 = $180, $40 + 9 x $35 = $355, $100 + 4 x $79 = $416, $100 + 10 x $79 = $890"
+    },
+    {
+      "id": "attio-discount",
+      "claim": "Five Attio Pro seats cost about $83 a month with 80% off and $291 with 30% off",
+      "status": "math",
+      "evidence": "$416 x 0.20 = $83.20, $416 x 0.70 = $291.20"
+    },
+    {
+      "id": "zoho-yearly",
+      "claim": "Zoho CRM yearly billing saves up to 34%",
+      "status": "math",
+      "evidence": "docs/blog-prices.md: Professional is $23 billed annually or $35 monthly, and 1 - 23/35 = 34%"
+    },
+    {
+      "id": "salesforce-team-of-11",
+      "claim": "Eleven Salesforce users cost $275 a month on Starter Suite and $1,100 on Pro Suite, and API access on Pro Suite adds $275",
+      "status": "math",
+      "evidence": "11 x $25 = $275, 11 x $100 = $1,100, 11 x $25 = $275"
+    },
+    {
+      "id": "monday-team-of-5",
+      "claim": "Five monday CRM Pro seats cost $140 a month, or $1,680 upfront for the year",
+      "status": "math",
+      "evidence": "5 x $28 = $140, $140 x 12 = $1,680"
+    },
+    {
+      "id": "close-team",
+      "claim": "Close Essentials costs $70 for two, $175 for five and $385 for eleven, and Growth $1,089 for eleven, a month billed annually",
+      "status": "math",
+      "evidence": "2 x $35, 5 x $35, 11 x $35, 11 x $99"
+    },
+    {
+      "id": "close-vs-salesflare",
+      "claim": "Five people pay $30 more a month on Close Essentials than on Salesflare Growth",
+      "status": "math",
+      "evidence": "$175 - $145 = $30"
+    },
+    {
+      "id": "folk-team-of-5",
+      "claim": "Five folk users pay $120 a month on Standard and $240 on Premium billed yearly",
+      "status": "math",
+      "evidence": "5 x $24, 5 x $48"
+    },
+    {
+      "id": "salesflare-team",
+      "claim": "Salesflare Growth costs $58 for two, $87 for three, $145 for five and $319 for eleven, and Pro $245 for five, a month billed annually",
+      "status": "math",
+      "evidence": "2 x $29, 3 x $29, 5 x $29, 11 x $29, 5 x $49"
+    },
+    {
+      "id": "copper-team",
+      "claim": "Five Copper Professional seats cost $295 a month and eleven Business seats $1,089, billed annually",
+      "status": "math",
+      "evidence": "5 x $59 = $295, 11 x $99 = $1,089"
+    },
+    {
+      "id": "streak-team-of-11",
+      "claim": "Eleven Streak Pro users pay $539 a month billed annually, and Pro+ adds $220",
+      "status": "math",
+      "evidence": "11 x $49 = $539, 11 x ($69 - $49) = $220"
+    },
+    {
+      "id": "twenty-team",
+      "claim": "Twenty Pro costs $18 for two, $45 for five and $99 for eleven, and Organization $209 for eleven, a month billed annually",
+      "status": "math",
+      "evidence": "2 x $9, 5 x $9, 11 x $9, 11 x $19"
+    }
+  ]
+}

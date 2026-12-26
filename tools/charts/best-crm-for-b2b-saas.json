@@ -2,7 +2,7 @@
  {
   "file": "entry-prices.svg",
   "svgTitle": "First paid plan per seat a month for 10 B2B SaaS CRMs",
-  "desc": "The first paid plan for a team, per seat a month, as of November 2026. Freshsales Growth $9, billed yearly. Twenty Pro $9, billed yearly. monday CRM Basic $12, billed yearly, for 3 seats or more. HubSpot Sales Hub Starter from $20. Day AI Turbo $24, per agent, billed yearly. Salesforce Starter Suite $25, monthly or yearly. Salesflare Growth $29, billed yearly. Attio Plus $35 for each user after the first, billed yearly. Close Essentials $35, billed yearly. Omniscient Growth $39, billed yearly. Close Solo costs $9 for one user, and Clarify is priced by AI work with unlimited seats, free and then $50 a month. Pipedrive's and Zoho CRM's paid plans are on their sites.",
+  "desc": "The first paid plan for a team, per seat a month, as of December 2026. Freshsales Growth $9, billed yearly. Twenty Pro $9, billed yearly. monday CRM Basic $12, billed yearly, for 3 seats or more. HubSpot Sales Hub Starter from $20. Day AI Professional $60 for the first agent, billed yearly. Salesforce Starter Suite $25, monthly or yearly. Salesflare Growth $29, billed yearly. Attio Plus $35 for each user after the first, billed yearly. Close Essentials $35, billed yearly. Omniscient Growth $39, billed yearly. Close Solo costs $9 for one user, and Clarify is priced by AI work with unlimited seats, free and then $40 a month billed yearly. Pipedrive's and Zoho CRM's paid plans are on their sites.",
   "type": "bars",
   "label": "Pricing",
   "title": "First paid plan, per seat a month",
@@ -33,13 +33,6 @@
     "logo": "hubspot.com",
     "value": 20,
     "display": "From $20",
-    "group": 1
-   },
-   {
-    "label": "Day AI Turbo, per agent",
-    "logo": "day.ai",
-    "value": 24,
-    "display": "$24",
     "group": 1
    },
    {
@@ -76,9 +69,16 @@
     "value": 39,
     "display": "$39",
     "group": 1
+   },
+   {
+    "label": "Day AI Professional, first agent",
+    "logo": "day.ai",
+    "value": 60,
+    "display": "$60",
+    "group": 1
    }
   ],
-  "foot": "Billed yearly, except Salesforce (monthly or yearly) and HubSpot. Plans as of November 2026. Close Solo is $9 for one user, and Clarify charges for AI work, free and then $50 a month, with unlimited seats. See Pipedrive's and Zoho CRM's plans on their sites."
+  "foot": "Billed yearly, except Salesforce (monthly or yearly) and HubSpot. Plans as of December 2026. Close Solo is $9 for one user, and Clarify charges for AI work, free and then $40 a month billed yearly, with unlimited seats. See Pipedrive's and Zoho CRM's plans on their sites."
  },
  {
   "file": "product-usage.svg",

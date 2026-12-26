@@ -95,7 +95,7 @@
  {
   "file": "seat-prices.svg",
   "svgTitle": "Price per seat a month, billed yearly: the lowest paid plan and the first plan with email sequences",
-  "desc": "Price per seat a month on yearly billing. folk: Standard $24, email sequences on Premium at $48. Omniscient: Growth $39, with personalized email campaigns, 5,000 emails a month. Attio: Plus $35, sequences on Pro at $79. Salesflare: Growth $29, email workflows on Pro at $49. Copper: Basic $23, email series on Business at $99. Streak: Pro $49, with mail merge and automatic follow ups. Twenty: Pro $9, with workflows on every plan. Nimble: one plan at $24.90, with email sequences included. Dex: Premium $12, mail merge on Professional at $20. Close: Solo $9 for one user, workflows on Growth at $99. Not shown: HubSpot, Pipedrive, Breakcold and Clarify.",
+  "desc": "Price per seat a month on yearly billing. folk: Standard $24, email sequences on Premium at $48. Omniscient: Growth $39, with personalized email campaigns, 5,000 emails a month. Attio: Plus $35, sequences on Pro at $79. Salesflare: Growth $29, email workflows on Pro at $49. Copper: Basic $23, email series on Business at $99. Streak: Pro $49, with mail merge and automatic follow ups. Twenty: Pro $9, with workflows on every plan. Nimble: one plan at $29.90. Dex: Premium $12, mail merge on Professional at $20. Close: Solo $9 for one user, workflows on Growth at $99. Not shown: HubSpot, Pipedrive, Breakcold and Clarify.",
   "type": "matrix",
   "label": "Per seat a month, billed yearly",
   "title": "Lowest paid plan and first plan with email sequences",
@@ -169,8 +169,8 @@
    {
     "name": "Nimble",
     "cells": [
-     "$24.90 one plan",
-     "$24.90 same plan"
+     "$29.90 one plan",
+     "Ask Nimble"
     ],
     "logo": "nimble.com"
    },
