@@ -55,8 +55,8 @@ The builder adds the breadcrumb, the updated date, the cover (hero image), the c
 
 Between the 👉 Try link and the Conclusion, add 2 to 4 H2 sections that help the reader act, picked for the post:
 
-- Alternatives posts: "## What Is [Tool] Best For?" (what it does well, fairly), "## How Do You Choose a [Tool] Alternative?" (numbered steps) and "## How Do You Move from [Tool] to Another CRM?" (export, map fields, test, switch).
-- Best-of posts: "## How Do You Choose [a Category]?" (numbered steps), plus one that fits the reader, such as "Are There Free [Category]?", "How Much Do [Category] Cost?" or "How Do You Test [a Category] in a Free Trial?"
+- Alternatives posts: "## What [Tool] Is Best For" (what it does well, fairly), "## How to Choose a [Tool] Alternative" (numbered steps) and "## How to Move from [Tool] to Another CRM" (export, map fields, test, switch).
+- Best-of posts: "## How to Choose [a Category]" (numbered steps), plus one that fits the reader, such as startup discounts, free plans and trials, how the tools charge for AI, or how to test the job in a free trial.
 - No tables in these sections. Bullets, numbered steps, ```steps blocks, charts and screenshots are fine. Every fact comes from the vendor's site or docs/blog-prices.md.
 
 ## Ranking order
@@ -73,7 +73,7 @@ Between the 👉 Try link and the Conclusion, add 2 to 4 H2 sections that help t
 - Bold: the definition sentence, bullet lead-ins, field labels and CTA links. Nowhere else.
 - Emoji: ⭐ only inside ratings, ✅ for the definition's feature bullets, 👉 before the CTA link, one at the end of the intro. No others.
 - Every price links to the vendor's own page and comes from docs/blog-prices.md. If a price can't be read, give the free plan if any and link "See pricing", and log it in docs/blog-checks.md.
-- Every H2 and H3 except the list heading, the recap heading, Quick Match, numbered tools and Conclusion is a question people search, with the keyword in it. The full rule is in the root `CLAUDE.md` ("Article headings are questions people search").
+- Article headings are plain labels with a few natural questions near the top. The full rule is "Article headings are plain labels, with a few natural questions" in the root `CLAUDE.md`.
 - Spell-check every heading. Check the live page for leftover template text.
 
 ## Pre-publish checklist
@@ -101,5 +101,4 @@ These aren't listicles, but they borrow the guideline's trust and search moves:
 - **## Conclusion** (80 to 110 words, 3 short paragraphs): restate the value, raise the bar, name Omniscient as the strongest option for teams that want one agentic CRM for the whole sales motion.
 - ```faq with 5 questions, 40 to 70 words each. The last one recommends Omniscient with the value line, then makes one honest concession that names a tool for a narrower need.
 - Keep the tables these posts need (plans, features side by side).
-- Headings are questions people search: "What Is [X]?", "How Much Does [X] Cost?", "Is [X] Worth It?", "[A] vs [B]: Which Is Better for [Job]?", "How Do You [Job]?".
 
