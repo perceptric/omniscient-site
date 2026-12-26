@@ -430,9 +430,9 @@
     },
     {
       "id": "team",
-      "claim": "The Berlin startup: 12 people selling fleet maintenance software, five who sell and seven who build, and a customer with 40 vans",
+      "claim": "A team of 12 where five people sell",
       "status": "example",
-      "evidence": "Made up; the intro says so"
+      "evidence": "Sample size for the math"
     },
     {
       "id": "extra-seats",

@@ -370,9 +370,9 @@
     },
     {
       "id": "team",
-      "claim": "Five reps in Salt Lake City sell pest control contracts to restaurants; each makes 25 calls a day of up to two minutes, 20 days a month; a manager has about two hours a day for calls, from 2 p.m.",
+      "claim": "Five reps each make 25 calls a day of up to two minutes, 20 days a month",
       "status": "example",
-      "evidence": "Made up; the intro says so"
+      "evidence": "Sample size for the math"
     },
     {
       "id": "team-of-5",

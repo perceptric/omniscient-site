@@ -364,9 +364,9 @@
     },
     {
       "id": "team",
-      "claim": "The five-person PR firm in Paris, its cookware client, the 300 journalists on its press list, 40 business cards and ten years of contacts",
+      "claim": "A team of five, a campaign to 300 people, 40 business cards and ten years of contacts",
       "status": "example",
-      "evidence": "Made up; the intro says so"
+      "evidence": "Sample size for the math"
     },
     {
       "id": "folk-team-of-5",
@@ -376,7 +376,7 @@
     },
     {
       "id": "folk-campaign-math",
-      "claim": "Six announcements to 300 journalists use 1,800 of the 2,000 messages one member can send on Standard",
+      "claim": "Six announcements to 300 people use 1,800 of the 2,000 messages one member can send on Standard",
       "status": "math",
       "evidence": "6 x 300"
     },

@@ -81,12 +81,6 @@
       "evidence": "https://tryomniscient.com/ (home page names Gmail and Microsoft 365)"
     },
     {
-      "id": "team",
-      "claim": "A 9-person event agency in Toronto on Google Workspace; one deal is a two-day conference for a dental association with an $80,000 budget and a board vote on May 12; on site at 6 a.m.",
-      "status": "example",
-      "evidence": "Made up; the intro says so"
-    },
-    {
       "id": "team-9",
       "claim": "Nine Copper seats cost $207, $531 or $891 a month billed yearly; Professional is $324 more than Basic and Business $360 more than Professional",
       "status": "math",
@@ -94,15 +88,15 @@
     },
     {
       "id": "contacts-example",
-      "claim": "2,100 contacts plus 500 conference speakers is 2,600, past Basic's 2,500",
+      "claim": "2,100 contacts plus an import of 500 leads is 2,600, past Basic's 2,500",
       "status": "example",
-      "evidence": "Made-up counts against the real limit in docs/blog-tool-facts.md"
+      "evidence": "Sample size for the math; the limit is in docs/blog-tool-facts.md"
     },
     {
       "id": "bulk-example",
-      "claim": "300 past guests invited to an open house by bulk email",
+      "claim": "300 past clients invited to a webinar by bulk email",
       "status": "example",
-      "evidence": "Made-up count"
+      "evidence": "Sample size for the math"
     },
     {
       "id": "bulk-gmail",

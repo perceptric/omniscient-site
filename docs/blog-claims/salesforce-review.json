@@ -352,9 +352,9 @@
     },
     {
       "id": "team",
-      "claim": "The Manchester lift company: 15 people, six of them reps, and the hotel in Leeds that needs two lifts",
+      "claim": "A team of six reps",
       "status": "example",
-      "evidence": "Made up; the intro says so"
+      "evidence": "Sample size for the math"
     },
     {
       "id": "sf-team-of-5",

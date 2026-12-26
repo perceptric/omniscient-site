@@ -471,12 +471,6 @@
       "evidence": "5 x $39, 5 x $59, 5 x $129"
     },
     {
-      "id": "team",
-      "claim": "A 7-person startup in Barcelona sells a booking API to gyms; its customer is a gym chain in Valencia that wants to start by September",
-      "status": "example",
-      "evidence": "Made up; the intro says so"
-    },
-    {
       "id": "team-cost",
       "claim": "Seven people pay $250 a month on Attio Plus and $574 on Pro, billed yearly; the gap is $324",
       "status": "math",
@@ -490,9 +484,9 @@
     },
     {
       "id": "eleven",
-      "claim": "Plus stops at 10 users, so a team of 7 leaves it with the fourth hire; Pro for 11 people is $890 a month",
+      "claim": "Plus stops at 10 users, so one more hire moves the team to Pro; Pro for 11 people is $890 a month",
       "status": "math",
-      "evidence": "7 + 4 = 11; $100 + 10 x $79"
+      "evidence": "10 + 1 = 11; $100 + 10 x $79"
     },
     {
       "id": "startup-math",
@@ -544,7 +538,7 @@
     },
     {
       "id": "bulk-math",
-      "claim": "400 gyms take 8 sends",
+      "claim": "400 contacts take 8 sends of 50",
       "status": "math",
       "evidence": "400 / 50"
     },
