@@ -18,7 +18,7 @@ STATUSES = {"supported", "math", "example", "unsupported", "uncertain"}
 MAX_AGE_DAYS = 31
 
 # $1,234.50, 29%, 2,500, 14-day, 0.014
-FIGURE = re.compile(r"(?<![\w.,/#-])\$?\d[\d,]*(?:\.\d+)?%?(?![\w/])")
+FIGURE = re.compile(r"(?<![\w.,/#-])\$?\d[\d,]*(?:\.\d+)?%?(?!\w|[.,]\d|/\d)")
 YEAR = re.compile(r"^20\d\d$")
 
 
@@ -37,7 +37,7 @@ def prose(md):
     """The post as a reader sees it: no front matter, link addresses, image paths or list numbers."""
     md = re.sub(r"\A---\n.*?\n---\n", "", md, flags=re.S)
     md = re.sub(r"\]\([^)\s]*(\s+\"([^\"]*)\")?\)", lambda m: "] " + (m.group(2) or ""), md)
-    md = re.sub(r"(?m)^\s*\d+\.\s", "", md)
+    md = re.sub(r"(?m)^\s*(?:#+\s+)?\d+\.\s", "", md)
     return re.sub(r"https?://\S+", "", md)
 
 
