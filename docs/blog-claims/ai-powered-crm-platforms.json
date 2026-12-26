@@ -912,13 +912,13 @@
       "id": "example-notes",
       "claim": "Ten sellers at two hours a week spend 20 hours on notes, half of a 40-hour job",
       "status": "example",
-      "evidence": "A made-up workload, worded as \"Say each of Orla's ten sellers spends\""
+      "evidence": "Sample workload for the math, worded as a \"say you have\" example"
     },
     {
       "id": "example-team",
-      "claim": "Orla and her 20-person Dublin company are made up, and the post says so in the intro",
+      "claim": "The sums use a sales team of 10 in a company of 20",
       "status": "example",
-      "evidence": "A made-up company, so readers can follow one budget through the post"
+      "evidence": "Sample size for the math"
     },
     {
       "id": "dayai-ten-agents",

@@ -381,10 +381,10 @@
       "evidence": "$195 - $125, 12 x ($500 - $295)"
     },
     {
-      "id": "example-birmingham",
-      "claim": "The made-up company's buyer asks for 80 harnesses, and it wants 50 new firms",
+      "id": "example-sizes",
+      "claim": "A buyer asks for 80 seats, and a team wants 50 new companies to call",
       "status": "example",
-      "evidence": "Part of the made-up Birmingham team's story"
+      "evidence": "Sample size for the math"
     }
   ]
 }

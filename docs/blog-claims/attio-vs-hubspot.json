@@ -183,10 +183,10 @@
       "evidence": "5 x $39, 5 x $59, 5 x $129"
     },
     {
-      "id": "team",
-      "claim": "Six people in Oslo who sell training to shipping firms, a firm with 14 ships, the fleet managers and the 30 people a rep wants to reach",
+      "id": "example-sizes",
+      "claim": "A team of six, a customer with 14 locations and 30 new buyers to reach",
       "status": "example",
-      "evidence": "Made up; the intro says so"
+      "evidence": "Sample size for the math"
     },
     {
       "id": "attio-team-of-6",

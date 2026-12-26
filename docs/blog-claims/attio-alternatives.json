@@ -1222,9 +1222,9 @@
     },
     {
       "id": "team-example",
-      "claim": "The nine-person Austin startup selling a returns tool to online shops is made up, and so are the 200 shop owners and three warehouses",
+      "claim": "The sums use a team of nine",
       "status": "example",
-      "evidence": "The post says so where the team first appears"
+      "evidence": "Sample size for the math"
     },
     {
       "id": "attio-team-of-9",

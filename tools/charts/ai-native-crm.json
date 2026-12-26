@@ -55,7 +55,7 @@
  {
   "file": "pricing.svg",
   "svgTitle": "How AI-native CRMs charge for AI",
-  "desc": "Five ways AI-native CRMs charge: Omniscient puts AI in the seat, from $39 per seat a month billed yearly; Day AI charges per agent, with a free plan and agents from $24 a month; Lightfield sells yearly plans through its sales team, with $200 a month for each extra capture seat; Clarify has a free plan and charges for the work its AI does, with Starter at $40 a month billed yearly; Attio and Twenty sell seats that include monthly AI credits. From each vendor's site, December 2026.",
+  "desc": "Five ways AI-native CRMs charge: Omniscient puts AI in the seat, from $39 per seat a month billed yearly; Day AI charges per agent, at $60 a month for the first agent and from $24 for more, with teammates free; Lightfield sells yearly plans through its sales team, with $200 a month for each extra capture seat; Clarify has a free plan and charges for the work its AI does, with Starter at $40 a month billed yearly; Attio and Twenty sell seats that include monthly AI credits. From each vendor's site, December 2026.",
   "type": "cards",
   "label": "Pricing",
   "title": "Five ways to pay for AI",
@@ -73,7 +73,7 @@
    {
     "icon": "bot",
     "name": "Per agent",
-    "text": "Free plan, then agents from $24 a month",
+    "text": "First agent $60 a month, then from $24",
     "logos": [
      "day.ai"
     ]

@@ -143,7 +143,7 @@ The next hire is where the two feel most different. A sixth seller on Omniscient
 
 Start with the export, because it's the one step you can't do alone. The rest can happen while Lightfield keeps running, which gives you time to compare the same deals in both.
 
-![How you get started. Lightfield: request a demo, its agent and team move your old CRM data, it can run beside Salesforce or HubSpot with a two-way sync, and plans are billed annually. Omniscient: a 14-day free trial with no credit card, connect your inbox and calendar in minutes, import from HubSpot, Salesforce, Attio or Pipedrive, and pay yearly or monthly](getting-started.svg)
+![How you get started. Lightfield: request a demo, its agent and team move your old CRM data, on Enterprise it can run beside Salesforce or HubSpot with a two-way sync, and plans are billed annually. Omniscient: a 14-day free trial with no credit card, connect your inbox and calendar in minutes, import from HubSpot, Salesforce, Attio or Pipedrive, and pay yearly or monthly](getting-started.svg)
 
 ```steps
 1. Connect your inbox: Add Gmail or Outlook and your calendar, so Omniscient starts building records from your real conversations.

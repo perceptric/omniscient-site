@@ -14,7 +14,7 @@ summary: "A friendly side-by-side look at Omniscient vs Salesforce on setup, AI 
 
 Salesforce can be shaped to fit almost any company. Someone has to do the shaping, though, and in a team of twelve that person usually has another job. That's the heart of Omniscient vs Salesforce: a platform you build on, or a smaller CRM that arrives ready and has an AI agent doing much of the admin.
 
-We'll follow twelve people in Birmingham who sell safety gear, such as harnesses and hard hats, to building firms. Five are sales reps, and none of the twelve is a full-time CRM admin. The company is made up, and the prices and plan limits are real.
+When no one has time for it, the field everyone needs never gets added, and reps go back to their own spreadsheets. So this guide looks at what each CRM asks of a team with no full-time admin.
 
 If you need service, marketing and sales on one system, you can probably stop here and pick Salesforce. Omniscient is made for the sales side, and it has no bulk marketing email. If you're after a CRM your reps will keep up to date, read on. By the end, you'll know what each would cost for your team. 🚀
 
@@ -32,7 +32,7 @@ Salesforce | salesforce.com | A sales CRM platform with Agentforce agents, forec
 
 ## Where Salesforce shines
 
-Say the Birmingham company opens three more branches, each with its own approval rules for big discounts. Salesforce can model that. An admin adds the fields, page layouts, roles and approval steps, then builds flows (rules that run steps for you) to send each quote to the right manager.
+Say you open three more regions, each with its own approval rules for big discounts. Salesforce can model that. An admin adds the fields, page layouts, roles and approval steps, then builds flows (rules that run steps for you) to send each quote to the right manager.
 
 ![How Salesforce charges for Agentforce: Salesforce Foundations is free to start; Flex Credits cost $500 per 100,000 credits, paid per action; Conversations cost $2 each for customer-facing agents; Core, Advanced and Max include 500,000, 1 million and 2.75 million Flex Credits per org](/assets/blog/salesforce-review/agentforce.svg "How Salesforce charges for Agentforce")
 
@@ -47,17 +47,17 @@ Our [Salesforce review](/blog/salesforce-review/) goes through each of these in 
 
 ## Where Omniscient shines
 
-It's only fair to start with what Birmingham wouldn't get. For commissions, territory maps or a service team, you'd want Salesforce. Omniscient has no phone dialer and no bulk marketing email. The pipeline board and sales forecast need the Pro plan, and AI deal reviews need Enterprise. It's also a young product next to Salesforce, with a shorter track record.
+It's only fair to start with what you wouldn't get. For commissions, territory maps or a service team, you'd want Salesforce. Omniscient has no phone dialer and no bulk marketing email. The pipeline board and sales forecast need the Pro plan, and AI deal reviews need Enterprise. It's also a young product next to Salesforce, with a shorter track record.
 
 What it offers is one agentic CRM for the whole sales motion that a sales manager can set up without help. Otto, its built-in agent, handles much of the typing and looking up.
 
 ![Omniscient homepage](tool:tryomniscient.com)
 
-You can see it in the questions a team like this asks all week:
+You can see it in the questions a sales team asks all week:
 
-- **"Who else could we sell to?"** A rep describes the buyer, say "roofing contractors in the Midlands with their own crews". Otto brings back a list with work emails, and the rep saves the ones that fit.
-- **"What do I need to know before this call?"** Otto's brief covers who's coming and what's still open, such as the harness sizes they haven't confirmed.
-- **"Did anyone write that down?"** After the call there are notes, action items and a suggested new amount. The site manager's own words sit beside it, ready to accept or skip.
+- **"Who else could we sell to?"** A rep describes the buyer, say "software companies with their own support team". Otto brings back a list with work emails, and the rep saves the ones that fit.
+- **"What do I need to know before this call?"** On Pro, Otto's brief covers who's coming and what's still open, such as the budget they haven't confirmed.
+- **"Did anyone write that down?"** After the call there are notes, action items and a suggested new amount. The buyer's own words sit beside it, ready to accept or skip.
 - **"What did we promise them in spring?"** Anyone can ask, even if the rep has left. The answer comes with the quote and its date.
 
 ## Omniscient vs Salesforce feature by feature
@@ -79,11 +79,11 @@ Read this table with one plan in mind for each side, because most Salesforce row
 
 ## How each CRM keeps deals up to date
 
-In Salesforce, your process keeps deals current. Emails and events sync to the record, reps update the fields you ask for at each stage, and flows act on those changes. For example, a flow could alert the manager when an order goes over a set amount.
+In Salesforce, your process keeps deals current. Emails and events sync to the record, reps update the fields you ask for at each stage, and flows act on those changes. For example, a flow could alert the manager when a deal goes over a set amount.
 
-The number of flows depends on your plan. Free Suite and Starter Suite don't include Flow Builder, and Pro Suite allows five for the whole company. Five rules run out quickly once discounts, reorders and late deliveries each need one.
+The number of flows depends on your plan. Free Suite and Starter Suite don't include Flow Builder, and Pro Suite allows five for the whole company. Five rules run out quickly once discounts, renewals and new leads each need one.
 
-In Omniscient, the conversation keeps deals current. Suppose a site manager says, "We've won the second site, so make it 80 harnesses." Otto suggests a new amount and shows that sentence next to it. The rep accepts it in a click or skips it, and nothing moves on its own.
+In Omniscient, the conversation keeps deals current. Suppose a buyer says, "The support team wants in too, so make it 80 seats." Otto suggests a new amount and shows that sentence next to it. The rep accepts it in a click or skips it, and nothing moves on its own.
 
 ![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
 
@@ -102,17 +102,17 @@ Salesforce has the wider set of AI agents, and most of it starts on Core at $195
 
 Flex Credits pay for agent work, and each action uses some. If you go past the included amount, you buy more, so check [today's credit prices](https://www.salesforce.com/agentforce/pricing/) before you set an agent loose on a long list. Salesforce Foundations is a free way to start building agents and see how much they use.
 
-Omniscient has one agent, and it's part of every seat. Ask Otto "Which builders mentioned a failed inspection?" and it reads [Omniscience](/product/omniscience/), the shared memory of your emails, calls, meetings and notes. Each result shows the quote and date, so a rep can check it before picking up the phone.
+Omniscient has one agent, and it's part of every seat. Ask Otto "Which deals are waiting on budget approval?" and it reads [Omniscience](/product/omniscience/), the shared memory of your emails, calls, meetings and notes. Each result shows the quote and date, so a rep can check it before picking up the phone.
 
-Otto follows [skills](/product/skills/), which are saved steps for one job. With five reps, that keeps account research and call notes in the same shape, whoever asks. The sales manager could add a Workspace skill that checks each big order for sizes, delivery site and inspection date.
+Otto follows [skills](/product/skills/), which are saved steps for one job. That keeps account research and call notes in the same shape, whoever asks. A sales manager could add a Workspace skill that checks each big deal for a next step, a close date and who signs.
 
-Put your product facts and price list in [Knowledge](/product/knowledge/) first. That way, a draft about harnesses uses your figures. The [MCP server](/product/mcp/), a standard way for AI tools to connect, lets Claude, ChatGPT or Cursor read the same memory.
+Put your product facts and price list in [Knowledge](/product/knowledge/) first. That way, the pricing email you promised on the call starts from the right figures. The [MCP server](/product/mcp/), a standard way for AI tools to connect, lets Claude, ChatGPT or Cursor read the same memory.
 
 ## Finding new leads
 
-Need 50 new building firms by Friday? On Salesforce, the built-in route is Agentforce for Sales. It starts at $150 per user a month as an add-on to Core or Advanced, and Max includes it. On Core, that makes $345 a person, or $1,725 a month for five reps. AgentExchange apps are another way, and many teams connect a separate data provider for contact details.
+Need 50 new companies to call by Friday? On Salesforce, the built-in route is Agentforce for Sales. It starts at $150 per user a month as an add-on to Core or Advanced, and Max includes it. On Core, that makes $345 a person, or $1,725 a month for five reps. AgentExchange apps are another way, and many teams connect a separate data provider for contact details.
 
-In Omniscient, lead finding comes with the first plan. You describe the firms you want, and Otto lists them with work emails. It can also name the right people at one company, or find firms like your best customers. Growth includes 100 new leads a month and Pro includes 2,000, so 50 by Friday fits in either.
+In Omniscient, lead finding comes with the first plan. You describe the companies you want, and Otto lists them with work emails. It can also name the right people at one company, or find companies like your best customers. Growth includes 100 new leads a month and Pro includes 2,000, so 50 by Friday fits in either.
 
 ## Omniscient vs Salesforce plans
 
@@ -130,17 +130,17 @@ Omniscient charges per seat, billed yearly, and monthly billing costs 20% more:
 
 ![Omniscient plans a month, billed yearly: Growth $39 per seat, Pro $59 per seat and Enterprise $129 per seat, each with a 14-day free trial](plans.svg "Omniscient plans a month, billed yearly")
 
-If only the five Birmingham reps log in, here's the monthly bill:
+Say only your five reps log in. Here's the monthly bill:
 
 ![What a team of 5 users pays a month on yearly billing: Salesforce Starter Suite $125, Pro Suite $500 and Core $975; Omniscient Growth $195, Pro $295 and Enterprise $645](team-cost.svg "A team of 5 users, billed yearly")
 
-Salesforce is cheaper at the start: Starter Suite saves the five reps $70 a month over Omniscient Growth. The order flips once the manager wants a forecast. That means Pro Suite at $500 or Omniscient Pro at $295, a gap of $2,460 over a year.
+Salesforce is cheaper at the start: Starter Suite saves five reps $70 a month over Omniscient Growth. The order flips once a manager wants a forecast that isn't a guess. That means Pro Suite at $500 or Omniscient Pro at $295, a gap of $2,460 over a year.
 
-Now give all twelve people a login. Starter Suite comes to $300 a month and Pro Suite to $1,200, while Omniscient Pro comes to $708. So decide early whether the warehouse and accounts need their own seats.
+Now give a team of twelve a login each. Starter Suite comes to $300 a month and Pro Suite to $1,200, while Omniscient Pro comes to $708. So decide early whether support and finance need seats.
 
 Then look at what sits on top:
 
-- API access, the link your stock system would use, costs $25 more per user on Pro Suite. For five reps, that takes $500 up to $625.
+- API access, the link your billing system would use, costs $25 more per user on Pro Suite. For five reps, that takes $500 up to $625.
 - Many teams pay an admin or a partner for setup. Our [Salesforce pricing guide](/blog/salesforce-pricing/) covers each edition and add-on.
 - On Omniscient, more emails and contacts past the monthly limits cost extra. See [Omniscient's pricing](/pricing/) for each plan's numbers.
 
@@ -150,7 +150,7 @@ Look up your Salesforce renewal date before anything else. From Pro Suite up, yo
 
 ![Omniscient's Import dialog with Salesforce picked from a row of logos for HubSpot, Salesforce, Attio and Pipedrive, a line saying it brings over accounts, contacts, opportunities with their stages, and notes, and a Salesforce import running with its counts](/assets/blog/salesforce-alternatives-for-startups/import.shot.html)
 
-The importer brings over accounts, contacts, unconverted leads, opportunities with their stages and owners, and classic notes. Files, tasks, events, cases, enhanced notes and custom objects stay behind. If your safety certificates are saved as files in Salesforce, export those first.
+The importer brings over accounts, contacts, unconverted leads, opportunities with their stages and owners, and classic notes. Files, tasks, events, cases, enhanced notes and custom objects stay behind. If your signed contracts are saved as files in Salesforce, export those first.
 
 ![Moving from Salesforce to Omniscient in four steps: connect your inbox and calendar while Salesforce keeps running, save files, tasks, events and custom objects, import from Salesforce, then add your Knowledge so Otto uses it in answers and drafts](switch.svg "Moving from Salesforce to Omniscient")
 
@@ -181,7 +181,7 @@ Choose Omniscient if:
 - You want a forecast and lead finding without paying for a larger platform.
 - Your deals live in emails and calls, and people need to look back at them.
 
-For Birmingham, we'd try Omniscient Pro with the five reps. If the company opens those three branches and hires an admin, Salesforce deserves another look.
+If you have five reps and no admin, we'd try Omniscient Pro first. If you later hire an admin and each region needs its own rules, Salesforce deserves another look.
 
 ## Conclusion
 

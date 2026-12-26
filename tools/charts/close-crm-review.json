@@ -2,7 +2,7 @@
  {
   "file": "plans.svg",
   "svgTitle": "Close plans a month, billed yearly",
-  "desc": "Close plans a month on yearly billing: Solo $9 for 1 user, or $19 billed monthly; Essentials $35 per user, or $49 billed monthly; Growth $99 per user, or $109 billed monthly; Scale $139 per user, or $149 billed monthly. Calling and SMS usage is billed on top. From close.com/pricing, November 2026.",
+  "desc": "Close plans a month on yearly billing: Solo $9 for 1 user, or $19 billed monthly; Essentials $35 per user, or $49 billed monthly; Growth $99 per user, or $109 billed monthly; Scale $139 per user, or $149 billed monthly. Calling and SMS usage is billed on top. From close.com/pricing, December 2026.",
   "type": "plans",
   "label": "Close pricing",
   "title": "A month, billed yearly",
@@ -92,7 +92,7 @@
  {
   "file": "team-cost.svg",
   "svgTitle": "What a team of 5 pays a month, billed yearly",
-  "desc": "A team of 5 users a month on yearly billing: Close Essentials $175, Close Growth $495 and Close Scale $695, plus calling and SMS usage; Omniscient Growth $195, Pro $295 and Enterprise $645. From close.com/pricing and tryomniscient.com, November 2026.",
+  "desc": "A team of 5 users a month on yearly billing: Close Essentials $175, Close Growth $495 and Close Scale $695, plus calling and SMS usage; Omniscient Growth $195, Pro $295 and Enterprise $645. From close.com/pricing and tryomniscient.com, December 2026.",
   "type": "bars",
   "label": "Team of 5",
   "title": "Monthly bill, billed yearly",

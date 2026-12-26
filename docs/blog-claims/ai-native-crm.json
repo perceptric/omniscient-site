@@ -645,10 +645,10 @@
       "evidence": "Counted from the numbered headings"
     },
     {
-      "id": "team",
-      "claim": "A 6-person startup in Zurich that sells lab robots, its engineer and founders, and the pharma company in Basel",
+      "id": "team-size",
+      "claim": "The sums use a team of six",
       "status": "example",
-      "evidence": "Made up; the intro says so"
+      "evidence": "Sample size for the math"
     },
     {
       "id": "omni-team-of-6",

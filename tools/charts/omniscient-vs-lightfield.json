@@ -20,7 +20,7 @@
  {
   "file": "getting-started.svg",
   "svgTitle": "How you get started with Lightfield and Omniscient",
-  "desc": "How you get started. Lightfield: request a demo, its agent and team move your old CRM data and rebuild your data model, it can run beside Salesforce or HubSpot with a two-way sync, and plans are billed annually. Omniscient: a 14-day free trial with no credit card, connect your inbox and calendar in minutes, import from HubSpot, Salesforce, Attio or Pipedrive, and pay yearly or monthly.",
+  "desc": "How you get started. Lightfield: request a demo, its agent and team move your old CRM data and rebuild your data model, on Enterprise it can run beside Salesforce or HubSpot with a two-way sync, and plans are billed annually. Omniscient: a 14-day free trial with no credit card, connect your inbox and calendar in minutes, import from HubSpot, Salesforce, Attio or Pipedrive, and pay yearly or monthly.",
   "type": "compare",
   "label": "Getting started",
   "title": "Your first week with each one",
@@ -28,7 +28,7 @@
    {"name": "Lightfield", "logo": "lightfield.com", "items": [
      {"name": "Request a demo", "text": "Its team helps you pick a plan"},
      {"name": "White glove move", "text": "Its agent and team bring over your old CRM"},
-     {"name": "Run side by side", "text": "Two-way sync with Salesforce or HubSpot"},
+     {"name": "Run side by side", "text": "Two-way sync with Salesforce or HubSpot, on Enterprise"},
      {"name": "Billed annually", "text": "Growth up to 20 seats, Enterprise 21 and up"}
    ]},
    {"name": "Omniscient", "logo": "tryomniscient.com", "hero": true, "items": [

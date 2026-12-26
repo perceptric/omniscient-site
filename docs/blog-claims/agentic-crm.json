@@ -567,10 +567,10 @@
       "evidence": "Counted from the numbered headings"
     },
     {
-      "id": "team",
-      "claim": "Five people in Vancouver who sell heat pumps to apartment owners, their Burnaby landlord and the quotes in the post",
+      "id": "team-size",
+      "claim": "The sums use a team of five",
       "status": "example",
-      "evidence": "Made up; the intro says so"
+      "evidence": "Sample size for the math"
     },
     {
       "id": "agentforce-team-of-5",

@@ -585,10 +585,10 @@
       "evidence": "Counted from the numbered headings"
     },
     {
-      "id": "team",
-      "claim": "An owner and two reps in Nashville who sell point-of-sale systems to bars, with their 20 customers, 1 a.m. email and demos",
+      "id": "team-size",
+      "claim": "The sums use a team of three, and a small team is said to have 20 customers",
       "status": "example",
-      "evidence": "Made up; the intro says so"
+      "evidence": "Sample size for the math"
     },
     {
       "id": "omni-team-of-3",
