@@ -5,7 +5,7 @@ description: The structure for Omniscient's "X alternatives", "best CRM for Y" a
 
 # List posts: alternatives and best-of
 
-This follows Vincent's Listicle Content Structure Guideline (the Claude Doc at https://claude.ai/artifact/ArhYY4bMAvD4VxzqzoRkkJ). When the guideline and another skill disagree, the guideline wins.
+This follows Vincent's Listicle Content Structure Guideline (the Claude Doc at https://claude.ai/artifact/ArhYY4bMAvD4VxzqzoRkkJ). The guideline decides the structure: sections, order, tables, emoji and counts. The root `CLAUDE.md` decides the prose ("Make articles interesting to read" and "List posts and reviews"): a point of view, entries compared by name, a consequence for every drawback and a different opening for every entry. When the two disagree about a sentence, `CLAUDE.md` wins.
 
 Omniscient's value line, repeated in the #1 overview, the recap table, the conclusion, FAQ 5 and the CTAs: **one agentic CRM for the whole sales motion**.
 
@@ -39,7 +39,7 @@ The builder adds the breadcrumb, the updated date, the cover (hero image), the c
 4. **## Why Do You Need [a Category] for [Job]?** (100 to 150 words). One or two sentences on the limit of the current way, then "[A category] solves this.", then 4 bullets, each with a **bold lead-in of 2 to 4 words** and one sentence. The last bullet is the one Omniscient does best. Alternatives posts: "## Why Do You Need an Attio Alternative?"
 5. **## [N] Best [Category] in 2027!** One line under it.
 6. **### [Category]: Quick Match** A ```tree block that routes 3 or 4 reader questions to the tools. Optional, placed right before entry 1.
-7. **Tool entries 1 to N**, numbered `### 1. Omniscient`, each built with the blog-tool-review skill (130 to 180 words each).
+7. **Tool entries 1 to N**, numbered `### 1. Omniscient`, each built with the blog-tool-review skill (150 to 240 words each).
 8. **## [N] Best [Category] in 2027: Recap Table** A ```tools block with the header line `Tool | Domain | Rating | Best feature | Starting price`, one row per tool in list order. Rating is "4.7/5" for a tool with a score in docs/blog-prices.md, else "Not rated". Best feature is 2 to 6 words; Omniscient's is the value line. Starting price is the lowest paid tier, in the same unit as the entry, linked to the pricing page. This block also gives every numbered heading its logo and screenshot.
 9. **Right under the table:** `👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=<slug>&start=crm)**`
 10. **## Conclusion** (80 to 110 words, 3 short paragraphs): restate the category's value in 2 sentences; raise the bar (what the best tool must do beyond the basic job, using Omniscient's strengths as the test); then "That is why [Omniscient](/) stands out. It combines [feature], [feature] and [feature] in one place. For teams that want one agentic CRM for the whole sales motion, it is the strongest option."
@@ -72,7 +72,7 @@ Between the 👉 Try link and the Conclusion, add 2 to 4 H2 sections that help t
 - Tables: the recap table only. No other tables in the body. Charts and screenshots are fine.
 - Bold: the definition sentence, bullet lead-ins, field labels and CTA links. Nowhere else.
 - Emoji: ⭐ only inside ratings, ✅ for the definition's feature bullets, 👉 before the CTA link, one at the end of the intro. No others.
-- Every price links to the vendor's own page and comes from docs/blog-prices.md. If a price can't be read, give the free plan if any and link "See pricing", and log it in docs/blog-checks.md.
+- Every price links to the vendor's own page and comes from docs/blog-prices.md. Omniscient's come from the omniscient-positioning skill, checked against /pricing/. If a price can't be read, give the free plan if any and link "See pricing", and log it in docs/blog-checks.md.
 - Article headings are plain labels with a few natural questions near the top. The full rule is "Article headings are plain labels, with a few natural questions" in the root `CLAUDE.md`.
 - Spell-check every heading. Check the live page for leftover template text.
 
@@ -83,7 +83,10 @@ Between the 👉 Try link and the Conclusion, add 2 to 4 H2 sections that help t
 - Intro is 3 paragraphs, 100 to 150 words.
 - Definition H2 opens with a bold one-sentence definition.
 - Every entry has Overview, Pros, Cons, Pricing in that order (Rating first when there is a score).
-- Omniscient has 1 or 2 cons; every other tool has 3, at least 2 naming a gap Omniscient fills.
+- Omniscient has 2 cons that would change a buyer's mind; every other tool has 3, and each con says what it means for the reader.
+- Read the first sentence of every overview in a row. No two open the same way, and none could sit under another tool's name.
+- At least a third of the entries compare the tool with another one on the list by name.
+- The claim check passes (blog-fact-check skill).
 - One pricing format across all entries.
 - Recap table matches the entries (order, rating, starting price).
 - Value line in the #1 overview, recap table, conclusion, FAQ 5 and CTAs.

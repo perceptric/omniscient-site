@@ -72,7 +72,7 @@ Before you finish, read the first two sentences of every section. If a reader co
 
 ### List posts and reviews
 
-These come from studying Zapier's list of IT automation software. A brand's own list-post rules win where they differ.
+These come from studying Zapier's list of IT automation software. In this repo, the blog skills decide the parts of a list post: its sections, their order, the tables, the emoji and the word counts. The habits below decide how the sentences inside those parts are written, and they win when an older skill asks for vaguer or more uniform prose.
 
 - **Have a point of view.** Say who would love this tool, who would get annoyed with it, and what surprised you. A page of features leaves the reader to work that out alone.
 - **Only claim what really happened.** Write "we tested" when someone on the team used it. Otherwise say how you looked: help docs, demo videos, plan pages, user reviews. Zapier's writer admits which way it was, and it makes the rest easier to trust.

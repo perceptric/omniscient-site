@@ -29,35 +29,33 @@ Write instead:
 
 Dates of research and unconfirmed details belong in `docs/blog-checks.md`, never in the post. Keep one dated line per post at most: "Prices are from each vendor's site in November 2026."
 
-## 2. Frame everything positively
+## 2. Be warm, and be straight about limits
 
-Describe what each product is great at and who it is for. Reasons to switch are about what the reader wants next, never about what is wrong with the product they use.
+Describe what each product is great at and who it is for, and tell the reader plainly where it stops. A buyer who finds the limit after paying feels tricked by whoever wrote the guide. The honest line is often the one they remember.
 
-Never write:
-- "what you'd give up", "still fits plenty of teams", "falls short", "lacks", "limited to", "only", "stops at", "hard to replace", "the catch", "watch out", "beware"
-- "Why teams leave X", "X's limits", "Cons" headings that read as a takedown
-- Sentences about another product that start with "But" or "However"
+- **State a limit as a fact with a consequence:** "Workflows start on Growth, so on Essentials every follow-up depends on someone remembering it." Words like "only", "no", "stops at" and "the catch" are fine when the fact is true and checked.
+- **Aim at the plan or the feature, never at the company or the people who use it.** No takedowns, no sarcasm, no "beware".
+- **Give praise the same detail.** If the limit has a number, the strength gets one too.
+- **Hold Omniscient to the same rule.** Say what it doesn't do before you list what it does.
+- **Say it once.** Then move on to what the reader can do about it.
 
-Write instead:
-
-| Negative | Positive |
+| Vague or unkind | Straight and kind |
 |---|---|
-| Attio still fits plenty of teams, so it helps to know what you'd give up. | Attio is a great fit for teams that like to design their own CRM. Here is where it shines. |
-| Why teams look for an Attio alternative | Why Do You Need an Attio Alternative? |
-| Free stops at 3 seats and Plus at 10. | Free covers up to 3 seats, and Plus up to 10. |
-| Sequences send email only. | Sequences are built for email. |
-| Watch the step from Starter to Pro. | Teams that grow past 3 seats move to Pro. |
+| Contact limits can feel tight on some plans. | Basic holds 2,500 contacts, so count yours before you pick it. |
+| Sequences are built for email. | Sequences send email only, so calls and LinkedIn steps need another tool. |
+| Why teams leave X | When teams look beyond X |
+| Close is overpriced for small teams. | The Power Dialer starts at $99 a user, so a team that rarely calls would pay for something it doesn't use. |
+| Attio still fits plenty of teams, so it helps to know what you'd give up. | Attio is a great fit for teams that like to design their own CRM. Here is where it shines, and where it asks more of you. |
 
-A plain trade-off is fine when the reader needs it to choose ("Close is the better pick for teams that sell by phone, since Omniscient has no dialer"). Say it once, kindly, and move on.
+### List posts: structure from the guideline, prose from CLAUDE.md
 
-### List posts: the Listicle guideline wins
-
-In "X alternatives" and "best X" posts, the Listicle Content Structure Guideline (blog-alternatives-post and blog-tool-review skills) overrides this section where they differ:
-- Every competitor entry has a **Cons** list of 3 short, fair, true limits, and at least 2 name a gap Omniscient fills. Words like "no", "limited" and "only" are fine inside a con. Keep the overview and pros warm and specific.
-- Omniscient's entry has 1 or 2 cons, written as scope.
+In "X alternatives" and "best X" posts, the Listicle Content Structure Guideline (blog-alternatives-post and blog-tool-review skills) sets the parts:
+- Every competitor entry has a **Cons** list of 3 true limits, each with its consequence. Omniscient's entry has 2.
 - The list H2 ends with "!" ("## 13 Best Attio Alternatives in 2027!"). No other exclamation marks.
 - Emoji: ⭐ in ratings, ✅ for the definition's feature bullets, 👉 before the CTA link, one at the end of the intro. No others.
 - Tables: the recap table only.
+
+The writing inside those parts follows "Make articles interesting to read" and "List posts and reviews" in the root `CLAUDE.md`. If an older line in a skill asks for vaguer or more uniform prose, `CLAUDE.md` wins.
 
 ## 3. Drop the filler openers
 
@@ -70,7 +68,7 @@ Write like a friendly expert helping a smart friend pick a CRM over coffee. The 
 - **8th grade words.** Pick the everyday word: "use" for "utilize", "help" for "facilitate", "buy" for "purchase", "about" for "approximately". Explain a term the first time it shows up ("an API, the way two apps talk to each other").
 - **Mix sentence lengths.** Most sentences stay under 20 words. Mix short ones with a few longer ones that explain why, so the post flows. One idea per sentence.
 - **Talk to the reader.** Use "you" and contractions (you're, it's, don't, you'll). "We'd" is fine for advice ("Close is the one we'd pick for a phone team"). Never talk about us as the makers of Omniscient (section 6).
-- **Give each tip a reason** in the same or next sentence: "Start on the free plan, so you can test it with your real inbox before you pay." Never two bare commands in a row.
+- **Give each tip a reason** in the same or next sentence: "Start with the free trial, so you can test it with your real inbox before you pay." Never two bare commands in a row.
 - **Suggest gently.** "Try", "it helps to", "a good rule is", "you'll usually want". Keep firm words for steps that must happen.
 - **Keep honest hedges** ("usually", "often", "in most cases") when they're true.
 - **Be kind about hard parts.** "Moving your data can take an afternoon, so it helps to start with one pipeline." Never scold.
@@ -84,7 +82,7 @@ Write like a friendly expert helping a smart friend pick a CRM over coffee. The 
 
 ## 5. Talking about Omniscient
 
-Confident and calm. Describe it the same way you describe everyone else: what it is, what it is best at, who it fits. Lead with the Omniscience context layer and skills (see the omniscient-positioning skill). Give one honest trade-off. Never claim to be best for everyone.
+Confident and calm. Describe it the same way you describe everyone else: what it is, what it is best at, who it fits. Lead with the Omniscience context layer and skills (see the omniscient-positioning skill). Give the honest trade-off that matters most to this reader, and give it early. Never claim to be best for everyone.
 
 ## 6. The post is a guide, never a vendor speaking
 
@@ -103,18 +101,22 @@ Name each section plainly ("Attio Pricing", "How to Choose an Attio Alternative"
 
 ## Polish pass with the writing plugins
 
-After the draft is done, run these in order. They polish; the rules in this file, the Listicle guideline and the omniscient-positioning facts always win where a plugin suggests something else (for example, a plugin's em dashes, extra headings, new claims or a different list format).
+After the draft is done and its claims are checked (blog-fact-check skill), save a copy, then run these in order. They polish; the rules in this file, the Listicle guideline and the omniscient-positioning facts always win where a plugin suggests something else (for example, a plugin's em dashes, extra headings, new claims or a different list format).
 
 1. **`humanizer:humanizer`** (or `humanize-writing:humanize-writing`, or `matematic-humanizer:humanizer-en`): strip AI tells from the prose: staged openers, one-line closers, forced triads, "not X but Y", stock AI words, bold labels on every bullet, filler and flat rhythm. Change wording only. Every number, price, date, name, link and claim stays exactly as it was.
 2. **`searchfit-seo:seo-check`** (or `searchfit-seo:on-page-seo`): the `target_keyword` sits in the title, the H1, the first 100 words, one H2 and the meta description; the meta description is 140 to 160 characters and reads like a person wrote it; links to Omniscient's product pages and related posts stay in place. Never stuff the keyword into sentences where it reads oddly.
 3. **Reading level:** run `node tools/readability.mjs <slug>`. Aim for grade 8 or lower and about 15 words a sentence or fewer. The score is a guide: fix long, stacked sentences and long words, and never cut a fact to lower it.
 
+Then compare the polished post with the copy you saved, so no price or limit changed on the way: `python3 .claude/skills/blog-fact-check/scripts/compare_edit.py <before.md> blog/_src/<slug>.md`.
+
 ## Review pass
 
-Before you finish, reread the post as a new reader would. Rewrite any line that sounds cold, bossy, salesy or stiff. Then search the draft:
+Before you finish, read the first two sentences of every section. If a reader could guess them without opening the post, add an example, a number or the honest catch.
+
+Then reread the post as a new reader would. Rewrite any line that sounds cold, bossy, salesy or stiff. Then search the draft:
 
 ```
-grep -niE "homepage|pricing page (lists|shows|says)|read on|didn't load|we didn't see|not listed|give up|still fits|falls short|stops at|interestingly|thankfully|refreshingly|luckily|fortunately|conveniently|frankly|personally|honestly|admittedly|notably|quietly|rivals\?|we build|we built|we wrote|we made|we chose|our own|our importer|our team|which side we sit|our product|furthermore|moreover|additionally|in conclusion|delve|simply|obviously|seamless|robust|leverage|unlock|game.changer|great question|dive in|—|!" <file>
+grep -niE "homepage|pricing page (lists|shows|says)|read on|didn't load|we didn't see|not listed|still fits|falls short|interestingly|thankfully|refreshingly|luckily|fortunately|conveniently|frankly|personally|honestly|admittedly|notably|quietly|rivals\?|we build|we built|we wrote|we made|we chose|our own|our importer|our team|which side we sit|our product|furthermore|moreover|additionally|in conclusion|delve|simply|obviously|seamless|robust|leverage|unlock|game.changer|great question|dive in|—|!" <file>
 ```
 
 Rewrite every hit unless it is a link label, a product name or a screenshot caption.

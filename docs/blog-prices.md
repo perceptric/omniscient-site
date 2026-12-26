@@ -1,18 +1,19 @@
-# Blog price sheet (checked November 20 to 23, 2026)
+# Blog price sheet (checked November 20 to 23, 2026; lines with a later date were re-read then)
 
 Every list post takes prices from here. Each line was read on the vendor's own pricing page this month. Write prices in the listicle format: `Tier: $X/user/month billed annually or $Y/user/month billed monthly`. Where a page gives one figure with no billing label, write the figure with no billing term. Where we couldn't read a price, link "See pricing" to the vendor's page and log it in docs/blog-checks.md.
 
 Ratings: only the Capterra scores already in our posts (listed under each tool). G2 blocks our reader, so no G2 scores. Never add a score that isn't listed here.
 
 ## Omniscient (from the omniscient-positioning skill)
-- 14-day free trial of Pro, no credit card. Monthly billing costs 20% more.
-- Free: $0 for teammates who only view or log data
-- Starter: $19/seat/month billed annually
-- Pro: $49/seat/month billed annually
-- Business: $99/seat/month billed annually
+- Read on tryomniscient.com/pricing on December 26, 2026. If the two ever differ, /pricing/ is right and this sheet needs fixing.
+- 14-day free trial on every plan, no credit card, with 100 leads and 500 emails. No Free plan. Monthly billing costs 20% more.
+- Growth: $39/seat/month billed annually or $47/seat/month billed monthly. 100 new leads and 5,000 emails a month
+- Pro (most popular): $59/seat/month billed annually or $71/seat/month billed monthly. 2,000 leads and 10,000 emails a month, plus the pipeline board, forecast and meeting prep briefs
+- Enterprise: $129/seat/month billed annually or $155/seat/month billed monthly. 10,000 leads and 50,000 emails a month, plus deal reviews, SSO, SCIM and audit logs
+- A team of 5, billed annually: $195, $295 or $645 a month
 - No call recording bot and no manager mode or coaching view: neither is built, so never list them.
 
-## Attio (attio.com/pricing)
+## Attio (attio.com/pricing, main prices re-read December 26, 2026)
 - Free: $0/month, up to 3 users
 - Plus: $40/month for the workspace and first user, then $35/user/month billed annually; or $50, then $44/user/month billed monthly. Up to 10 users
 - Pro: $100/month for the workspace and first user, then $79/user/month billed annually; or $125, then $99/user/month billed monthly
@@ -40,8 +41,13 @@ Ratings: only the Capterra scores already in our posts (listed under each tool).
 - Pricing page returns 403 to our reader. Write "[See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)" and no figures.
 - Rating: 4.5/5 on Capterra (https://www.capterra.com/p/132666/Pipedrive/reviews/)
 
-## Close (close.com/pricing)
-- No free plan. 14-day free trial, no credit card.
+## Close (close.com/pricing, re-read December 26, 2026)
+- No free plan. 14-day free trial, no credit card. 30-day money-back guarantee on a new customer's first plan payment.
+- Everyone in an organization shares one plan (help.close.com, Plans and Billing). Discounts for 10+ seats on a 12+ month commitment, by request.
+- Usage on top (close.com/rates, updated December 16, 2026): US and Canada calls from $0.014/minute out and $0.0085 in, US texts $0.0083 per 160-character segment, US local numbers $1.15/month. Each call rounds up to a full minute, then to a full cent, and each text rounds up to a full cent.
+- US texting registration: $4.50 plus $15 one time, then $1.50/month, for businesses sending under 6,000 messages a day
+- Default monthly spending limit on usage: $100. Calls stop at the limit until an admin raises it.
+- Call Assistant: $50/month per account plus $0.02 per recorded minute. Extra AI credits: from $20/month for 1,200. Extra organizations: $50/month, with 1 included on Growth and Scale.
 - Solo: $9/month billed annually or $19/month billed monthly, 1 user
 - Essentials: $35/user/month billed annually or $49/user/month billed monthly
 - Growth: $99/user/month billed annually or $109/user/month billed monthly
@@ -62,8 +68,11 @@ Ratings: only the Capterra scores already in our posts (listed under each tool).
 - Yearly saves 33%. "Start free, no credit card needed."
 - Rating: 4.7/5 on Capterra (https://www.capterra.com/p/245800/Monday-CRM/reviews/)
 
-## Copper (copper.com/pricing)
-- No free plan. "Start free, no credit card required"; trial length not stated.
+## Copper (copper.com/pricing, re-read December 26, 2026)
+- No free plan. 14-day free trial on every plan, no credit card (copper.com homepage FAQ). Prices are in USD, before taxes and fees.
+- Basic pipelines come without sales tracking (support.copper.com, Working with New Pipelines), and the comparison table crosses out sales opportunities and leads on Basic. So Won and Lost, deal totals by stage and win percentages start on Professional.
+- Contacts: 2,500, 15,000, unlimited. Custom fields: 25, 50, unlimited.
+- From Professional: workflow automation, bulk email, open tracking, the AI email writer and rewriter, API, Slack, QuickBooks, Mailchimp, DocuSign, Zendesk, Google Sheets. From Business: email series, click tracking, custom reports, multi-currency, forms without Copper's branding.
 - Basic: $23/seat/month billed annually or $29/seat/month billed monthly
 - Professional: $59/seat/month billed annually or $69/seat/month billed monthly
 - Business: $99/seat/month billed annually or $134/seat/month billed monthly
@@ -97,7 +106,7 @@ Ratings: only the Capterra scores already in our posts (listed under each tool).
 - Growth: $2,999/month for the workspace billed annually
 - Enterprise: Custom pricing, contact sales
 
-## Salesflare (salesflare.com/pricing)
+## Salesflare (salesflare.com/pricing, re-read December 26, 2026)
 - No free plan. 30-day free trial, no credit card.
 - Growth: $29/user/month billed annually or $39/user/month billed monthly
 - Pro: $49/user/month billed annually or $64/user/month billed monthly

@@ -5,8 +5,7 @@ Each post marks a price or claim "check" when it couldn't be confirmed on the ve
 ## Omniscient (applies to every post)
 
 - Positioning: posts describe Omniscient as an agentic CRM built on Omniscience, the context layer agents query, with Otto answering through skills (see .claude/skills/omniscient-positioning). Deal Room, proposals and Contract Management are gone from every post.
-- Posts quote the Sales price, $40 per seat a month billed yearly, from /pricing/.
-- The free trial: posts say 14 days of Sales, no card, from /pricing/.
+- December 26, 2026: /pricing/ shows Growth $39, Pro $59 and Enterprise $129 a seat a month billed yearly ($47, $71 and $155 monthly), no Free plan, and a 14-day trial on every plan with no card. The skills and docs/blog-prices.md now match it. The older lines below are history.
 - December 19, 2026: Omniscient prices changed to Free (2 people, 10,000 records), Sales $40, Pro $99 and Enterprise on request, per seat a month billed yearly, with no seat discounts. Every post, chart and the positioning skill now use them; team-of-5 totals are Sales $200 and Pro $495. Comparisons that said Omniscient cost less (folk, Attio, HubSpot, the lowest-seat charts) were reworded or re-sorted.
 
 ## best-ai-crm (3066 words, 4 visuals)
@@ -491,3 +490,19 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - How to export data from Day AI isn't stated on its site, so the post suggests asking Day AI's team.
 - Day AI's integrations list Gmail and Google Calendar for email; Outlook wasn't listed, so the post states only what each tool connects to.
 - /pricing/ matches the omniscient-positioning skill.
+
+## Close CRM Pricing: Plans and Costs Explained (2027) (close-crm-pricing, 2026-12-26)
+
+- Every figure and its source is in docs/blog-claims/close-crm-pricing.json. The Denver team is made up, and the post says so in the intro.
+- Lead enrichment has two prices on Close's help center: AI credits (AI Credits article) and $0.05 a field (Variable Usage Costs article). The post says it uses credits, which matches the pricing page, and gives no price per field.
+- Close doesn't say if an unanswered call is billed, so the example counts all 40 calls a day at up to two minutes.
+- Close's yearly plans: the pricing page doesn't say if the year is charged up front, so the post says "billed yearly".
+- No rating: pricing posts carry none, and G2 can't be read from here.
+
+## Copper CRM Pricing: Plans and Costs Explained (2027) (copper-crm-pricing, 2026-12-26)
+
+- Every figure and its source is in docs/blog-claims/copper-crm-pricing.json. The Austin agency is made up, and the post says so in the intro.
+- New today: the comparison table's check and cross marks were read from the page code. Sales opportunities, leads, revenue tracking, the AI email tools and email open tracking start on Professional, and click tracking on Business. Copper's help center backs this up ("Basic (without Sales Tracking)").
+- The published Copper posts don't mention the sales tracking gap on Basic. copper-crm-review also lists open and click tracking and the AI email tools without a plan. Worth an update.
+- Copper doesn't say what happens when an account passes its contact limit, so the post only says how many each plan holds.
+- Copper MCP for Claude is in private beta, by invitation, so the post leaves it out.

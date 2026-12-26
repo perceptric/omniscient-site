@@ -14,6 +14,7 @@ Third-party Claude Code skills, copied as-is from their public repos. Each folde
 | Matt Pocock Skills | github.com/mattpocock/skills |
 | Superpowers | github.com/obra/superpowers |
 | Karpathy Skills | github.com/forrestchang/andrej-karpathy-skills |
+| Fact check (blog-fact-check, adapted) | github.com/Israelmusondaayliffe/plugins (claim-boundary-checker, MIT and CC-BY-SA-4.0) and github.com/matematicsolutions/matematic-humanizer (humanizer-en, MIT), via perceptric-site |
 | Motion skills (motion-director, web-motion-auditor) | github.com/frankxai/awesome-motion-design-agent-skills (CC0), via perceptric-site |
 
 Running cost: none on its own. Skills only add to Claude tokens when one loads in a session.
