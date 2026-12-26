@@ -40,12 +40,12 @@ Some also have a built-in agent, an AI helper that writes your meeting notes and
 
 ![What each Copper plan adds, with prices a month billed yearly: Basic, $23 per seat, includes up to 2,500 contacts, pipelines without sales tracking, project management, task automation and contact enrichment. Professional, $59 per seat, adds up to 15,000 contacts, sales tracking, workflow automation, bulk email, reporting and integrations. Business, $99 per seat, adds unlimited contacts, email series, custom reports, multi-currency and premium support.](plan-adds.svg)
 
-What does that mean for a real budget? Take a made-up interior design studio in Lisbon with seven people. Basic costs them $161 a month on yearly billing, and Professional costs $413. If they'd use the workflows and bulk email as well, that can be money well spent. If they'd use little beyond Won, Lost and a total, a Copper CRM alternative can help:
+What does that mean for a real budget? Basic costs a team of seven $161 a month on yearly billing, and Professional costs $413. If you'd use the workflows and bulk email as well, that can be money well spent. If you'd use little beyond Won, Lost and a total, a Copper CRM alternative can help:
 
-- **A free way to start:** Zoho CRM and Attio are free for 3 people and HubSpot for 2, so the owner can test one with real clients before moving all seven.
-- **Outlook as well as Gmail:** Salesflare has a sidebar for each, which helps when a partner at the studio isn't on Google.
-- **Lead lists built in:** Omniscient builds a list from a plain description, such as "boutique hotels and architects in Lisbon".
-- **One shared memory:** Ask Omniscient what a client said about her budget in June, and you get the answer with the quote.
+- **A free way to start:** Zoho CRM and Attio are free for 3 people and HubSpot for 2, so you can test one with real clients before moving everyone.
+- **Outlook as well as Gmail:** Salesflare has a sidebar for each, which helps when someone on your team isn't on Google.
+- **Lead lists built in:** Omniscient builds a list from a plain description, such as "founders of marketing agencies in the UK".
+- **One shared memory:** Ask Omniscient what a client said about budget in June, and you get the answer with the quote.
 
 ## 11 Best Copper CRM Alternatives in 2027!
 
@@ -71,9 +71,9 @@ What do you want next?
 
 **Overview**
 
-The price may look familiar. Omniscient Pro costs $59 a seat billed annually, the same as Copper Professional, so our studio of seven would pay $413 a month for either one. Copper works from a panel inside Gmail. This Copper CRM alternative runs in its own tab, so people who never want to leave their inbox may miss that.
+The price may look familiar. Omniscient Pro costs $59 a seat billed annually, the same as Copper Professional, so a team of seven pays $413 a month for either one. Copper works from a panel inside Gmail. This Copper CRM alternative runs in its own tab, so people who never want to leave their inbox may miss that.
 
-What you get is one agentic CRM for the whole sales motion. A hotel owner replies on Sunday night, and on Monday her email tops your list. You talk on Google Meet, and Otto, the built-in agent, writes the notes. She wants two layouts before she decides, so Otto suggests that as the next step, with her words beside it. It all stays in Omniscience, one shared memory of every customer conversation.
+What you get is one agentic CRM for the whole sales motion. A buyer replies on Sunday night, and on Monday her email tops your list. You talk on Google Meet, and Otto, the built-in agent, writes the notes. She wants two quotes before she decides, so Otto suggests that as the next step, with her words beside it. It all stays in Omniscience, one shared memory of every customer conversation.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=copper-crm-alternatives&start=crm
@@ -105,9 +105,9 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Overview**
 
-Two people at the studio could start on HubSpot today and pay nothing. It has extensions for Gmail and Outlook, so a Copper user will know where to look.
+Two of you could start on HubSpot today and pay nothing. It has extensions for Gmail and Outlook, so a Copper user will know where to look.
 
-This Copper CRM alternative begins earlier than the first email, too. A couple sees your work online, fills in a form and gets your newsletter while they wait for a building permit. Months later they write back, and the designer can read that whole history on their record. It suits a studio that wants its website to bring in clients.
+This Copper CRM alternative begins earlier than the first email, too. Someone fills in a form on your site, reads your newsletter for months and then writes to you. In most inboxes, that looks like a stranger. Here, the rep sees the whole history. It suits a team that wants its website to bring in clients.
 
 The bill is the thing to watch. The forecast tool starts on Professional, where seven people pay $630 to $700 a month. Salesflare has a Gmail sidebar and no contact limit for $203, billed annually.
 
@@ -121,9 +121,9 @@ The bill is the thing to watch. The forecast tool starts on Professional, where 
 
 **Cons**
 
-- The free plan stops at 2 users, so a studio of seven needs paid seats for everyone who edits a deal
+- The free plan stops at 2 users, so a team of seven needs paid seats for everyone who edits a deal
 - The forecast tool starts on Professional, so on Starter someone adds up the month in a spreadsheet
-- You can't cut seats before your renewal date, so a designer hired for one project stays on the bill
+- You can't cut seats before your renewal date, so someone hired for one project stays on the bill
 
 **Pricing**
 
@@ -134,11 +134,11 @@ The bill is the thing to watch. The forecast tool starts on Professional, where 
 
 **Overview**
 
-"What's in the pipeline, and what's it worth?" The studio's owner asks every Friday, and Copper Basic can't tell her. In Pipedrive, the board is the first thing she'd see, and on Growth a forecast view shows the revenue in each stage.
+"What's in the pipeline, and what's it worth?" Your manager asks every Friday, and Copper Basic can't tell you. In Pipedrive, the board is the first thing you see, and on Growth a forecast view shows the revenue in each stage.
 
-Say a client asks for a kitchen quote. The designer drags the deal along, and Nova, the meeting assistant, writes a brief before the next call and drafts the updates afterward. The past clients can all come along as well, because Pipedrive sets no limit on contacts. Copper Basic stops at 2,500.
+Say a client asks for a quote. The rep drags the deal along, and Nova, the meeting assistant, writes a brief before the next call and drafts the updates afterward. Your past clients can all come along as well, because Pipedrive sets no limit on contacts. Copper Basic stops at 2,500.
 
-This Copper CRM alternative is an app of its own, though. If your designers treat Gmail as their whole desk, Streak puts the board inside the inbox and will feel closer to home.
+This Copper CRM alternative is an app of its own, though. If your reps treat Gmail as their whole desk, Streak puts the board inside the inbox and will feel closer to home.
 
 **Pros**
 
@@ -151,7 +151,7 @@ This Copper CRM alternative is an app of its own, though. If your designers trea
 **Cons**
 
 - Email sync starts on Growth, so on Lite a Gmail team logs each message by hand
-- Growth syncs 1 email account a user, so a designer who also answers the studio's shared inbox has to pick one
+- Growth syncs 1 email account a user, so a rep who also answers a shared inbox has to pick one
 - Lite holds 2,500 leads and deals a seat, and closed ones count, so a long client history will need archiving
 
 **Pricing**
@@ -162,11 +162,11 @@ This Copper CRM alternative is an app of its own, though. If your designers trea
 
 **Overview**
 
-Every studio has a step that gets skipped. In Lisbon it's the site visit, and the quote goes out with the wrong ceiling height. Zoho CRM's Blueprint is made for that. You set the order once on Professional, say first call, site visit, budget, then quote, and each deal follows it.
+Every team has a step that gets skipped. Often it's the budget question, and then the quote goes out at twice what the buyer can spend. Zoho CRM's Blueprint is made for that. You set the order once on Professional, say first call, demo, budget, then quote, and each deal follows it.
 
 Zoho also has extensions for Gmail and Outlook, and sales forecasts start on Standard, its lowest paid edition. So you wouldn't have to climb plans to see what's coming in.
 
-It asks more of you than Copper does. This Copper CRM alternative is one part of a large set of business apps, and it rewards the person who enjoys settings. A designer who wants the CRM to stay out of sight will be happier with Streak.
+It asks more of you than Copper does. This Copper CRM alternative is one part of a large set of business apps, and it rewards the person who enjoys settings. A rep who wants the CRM to stay out of sight will be happier with Streak.
 
 **Pros**
 
@@ -179,8 +179,8 @@ It asks more of you than Copper does. This Copper CRM alternative is one part of
 **Cons**
 
 - Inbox integration starts on Standard, so the free edition won't suit a team that works from Gmail
-- Professional comes with 3 blueprints, so homes, hotels and offices would use them all
-- Listed prices leave out VAT, as Copper's leave out taxes, so a Lisbon studio should add it to both before comparing
+- Professional comes with 3 blueprints, so new deals, renewals and partner deals would use them all
+- Listed prices leave out VAT, as Copper's leave out taxes, so add the tax to both before you compare
 
 **Pricing**
 
@@ -191,11 +191,11 @@ It asks more of you than Copper does. This Copper CRM alternative is one part of
 
 **Overview**
 
-For a studio that likes Copper and dislikes the jump to Professional, Salesflare is the first one we'd open. It has a Gmail sidebar, so the daily habit stays the same. Growth costs $203 a month for seven people, billed annually, which is about half of Copper Professional.
+If you like Copper and dislike the jump to Professional, Salesflare is the first one we'd open. It has a Gmail sidebar, so the daily habit stays the same. Growth costs $203 a month for seven people, billed annually, which is about half of Copper Professional.
 
-Picture an email from an architect you've never met. Salesflare shows that a colleague already knows him, so you ask her about him before you answer. His details fill in from his signature, and no contact limit is waiting further on.
+Two reps email the same buyer in one week, and the buyer is the one who notices. Salesflare shows who on your team already knows someone, so you can ask before you write. New contact details fill in from email signatures, and no contact limit is waiting further on.
 
-Unlike Streak, this Copper CRM alternative works in Outlook as well. Copper has project management on every plan, though. If you track fit-outs there, decide where they'll live before you move.
+Unlike Streak, this Copper CRM alternative works in Outlook as well. Copper has project management on every plan, though. If you track client work there, decide where it'll live before you move.
 
 **Pros**
 
@@ -209,7 +209,7 @@ Unlike Streak, this Copper CRM alternative works in Outlook as well. Copper has 
 
 - Email workflows with more than one step start on Pro at $49, which is $343 a month for seven
 - User permissions start on Pro, so on Growth you can't limit who edits or deletes a client's record
-- Custom reports start on Pro, so an owner who wants her own Friday numbers pays $20 more per user
+- Custom reports start on Pro, so a manager who wants different numbers each Friday pays $20 more per user
 
 **Pricing**
 
@@ -221,11 +221,11 @@ Unlike Streak, this Copper CRM alternative works in Outlook as well. Copper has 
 
 **Overview**
 
-Close is the odd one out here, because it starts with the phone. Most design studios won't need that. One that has hired someone to call hotel groups all week might.
+Close is the odd one out here, because it starts with the phone. If your deals begin with an email, you won't need that. A team with someone on calls all week might.
 
-Her day would look like this. On Growth, the Power Dialer takes her down the list of hotels, and when a manager asks for photos, she sends a text or an email from the same inbox. Meanwhile, the designers would wonder where Gmail went, since this Copper CRM alternative is built around its own inbox.
+That rep's day would look like this. On Growth, the Power Dialer works down the call list, and when a buyer says "send me something", a text or an email goes out from the same inbox. Meanwhile, everyone else would wonder where Gmail went, since this Copper CRM alternative is built around its own inbox.
 
-The plan rule matters for a mixed team. Everyone shares one plan, so giving that caller a dialer puts all seven people on Growth. HubSpot has calling from Starter, which is a softer landing for a studio that phones now and then.
+The plan rule matters for a mixed team. Everyone shares one plan, so giving that rep a dialer puts all seven people on Growth. HubSpot has calling from Starter, which is a softer landing for a team that phones now and then.
 
 **Pros**
 
@@ -237,7 +237,7 @@ The plan rule matters for a mixed team. Everyone shares one plan, so giving that
 
 **Cons**
 
-- Growth costs $693 a month for seven billed annually, so one rep's dialer costs the studio as much as Copper Business
+- Growth costs $693 a month for seven billed annually, so one rep's dialer costs the team as much as Copper Business
 - Calls, texts and phone numbers are billed on top of every plan, so the total moves from month to month
 - On a yearly plan, a downgrade waits until the term ends, so try monthly billing first if you aren't sure
 
@@ -252,9 +252,9 @@ The plan rule matters for a mixed team. Everyone shares one plan, so giving that
 
 **Overview**
 
-A hotel says yes on Tuesday, and by Wednesday someone has to order forty chairs. In monday CRM, the order and the deal sit on the same monday.com boards, so whoever buys the chairs can see what was agreed.
+The client says yes on Tuesday, and on Wednesday someone who wasn't on the call starts the work. In monday CRM, the project and the deal sit on the same monday.com boards, so they can see what was agreed.
 
-Copper has projects on every plan as well, so why switch? Cost is one reason. Standard is $17 a seat billed annually, or $119 a month for the studio, against $161 for Copper Basic. The other is who gets to look. Viewers are free, so the bookkeeper can check a deal without a paid seat. Streak would charge for her.
+Copper has projects on every plan as well, so why switch? Cost is one reason. Standard is $17 a seat billed annually, or $119 a month for seven, against $161 for Copper Basic. The other is who gets to look. Viewers are free, so your bookkeeper can check a deal without a paid seat. Streak would charge for one.
 
 You'd be working in boards and columns all day with this Copper CRM alternative. A visual thinker will enjoy that, and someone who joined Copper to have fewer screens may not.
 
@@ -269,7 +269,7 @@ You'd be working in boards and columns all day with this Copper CRM alternative.
 **Cons**
 
 - Two-way Gmail sync starts on Standard, so skip the $12 Basic plan if your work arrives by email
-- Basic allows 5 columns a board, so client, designer, budget, stage and deadline fill it
+- Basic allows 5 columns a board, so client, owner, amount, stage and close date fill it
 - Email sequences start on Pro at $28, so automatic follow-ups cost seven people $196 a month
 
 **Pricing**
@@ -283,11 +283,11 @@ You'd be working in boards and columns all day with this Copper CRM alternative.
 
 **Overview**
 
-At ten at night, a couple finds your site and types a question about their flat. With Nutshell, a chatbot can answer, and a form can catch their details for the morning. Both come with every plan, along with landing pages.
+A question comes in through your website at ten at night, and by morning that buyer may have asked someone else. With Nutshell, a chatbot can answer, and a form can catch their details. Both come with every plan, along with landing pages.
 
-Email to past clients works differently from Copper too. Copper's bulk email starts on Professional and goes through Gmail, so Gmail's daily limits apply. Nutshell sells email marketing by list size, from $25 a month for 1,000 contacts. If you write to old clients every season, this Copper CRM alternative keeps that next to the pipeline.
+Email to past clients works differently from Copper too. Copper's bulk email starts on Professional and goes through Gmail, so Gmail's daily limits apply. Nutshell sells email marketing by list size, from $25 a month for 1,000 contacts. If you write to old clients every quarter, this Copper CRM alternative keeps that next to the pipeline.
 
-HubSpot offers a similar mix, and its Professional plan adds a $1,500 onboarding fee. Nutshell's onboarding is free. A studio that lives on referrals won't need either.
+HubSpot offers a similar mix, and its Professional plan adds a $1,500 onboarding fee. Nutshell's onboarding is free. A team that lives on referrals won't need either.
 
 **Pros**
 
@@ -300,7 +300,7 @@ HubSpot offers a similar mix, and its Professional plan adds a $1,500 onboarding
 **Cons**
 
 - Foundation stops at 100 open leads, so a good month of website inquiries can push you to Growth
-- Activity reports start on Growth at $25 billed annually, so an owner who wants them pays $175 a month for seven
+- Activity reports start on Growth at $25 billed annually, so a manager who wants them pays $175 a month for seven
 - Foundation shares 10 AI outcomes a month, so seven people could use up the call summaries in a week
 
 **Pricing**
@@ -314,9 +314,9 @@ HubSpot offers a similar mix, and its Professional plan adds a $1,500 onboarding
 
 **Overview**
 
-Clients are only some of the people in a renovation. There's the architect, the builder and the supplier whose tiles are six weeks late. On Attio's Pro plan, suppliers get their own kind of record, linked to each project they worked on. Then you ask, in plain words, which clients are waiting on that supplier.
+Some deals stall because of a person who isn't on them, such as a supplier who's running late. On Attio's Pro plan, suppliers get their own kind of record, linked to each project they work on. Then you ask, in plain words, which clients are waiting on that supplier.
 
-Like Copper, it learns from the email you already have. Records build themselves from your inbox and calendar on every plan, even Free. After that, the shape of this Copper CRM alternative is up to you, and that's where people split. An organized studio manager may love it. A designer who wants names and notes will be fine on folk, which costs seven people $168 a month on Standard.
+Like Copper, it learns from the email you already have. Records build themselves from your inbox and calendar on every plan, even Free. After that, the shape of this Copper CRM alternative is up to you, and that's where people split. An organized operations manager may love it. A rep who wants names and notes will be fine on folk, which costs seven people $168 a month on Standard.
 
 **Pros**
 
@@ -329,8 +329,8 @@ Like Copper, it learns from the email you already have. Records build themselves
 **Cons**
 
 - Custom objects start on Pro, where seven people pay $574 a month billed annually, more than on Copper Professional
-- Free stops at 3 users, so it works for a test, and the whole studio needs Plus at $250 a month
-- Plus stops at 10 seats, so a studio of seven that hires four more people has to move to Pro
+- Free stops at 3 users, so it works for a test, and a team of seven needs Plus at $250 a month
+- Plus stops at 10 seats, so a team of seven that hires four more people has to move to Pro
 
 **Pricing**
 
@@ -343,9 +343,9 @@ Like Copper, it learns from the email you already have. Records build themselves
 
 **Overview**
 
-If Copper Basic let you down, read folk's plans slowly, because there's a similar gap. Standard shows your contacts in a pipeline view, and a deal with its own record starts on Premium. For our studio, that's $336 a month billed annually, still less than Copper Professional.
+If Copper Basic let you down, read folk's plans slowly, because there's a similar gap. Standard shows your contacts in a pipeline view, and a deal with its own record starts on Premium. For seven people, that's $336 a month billed annually, still less than Copper Professional.
 
-So why consider it? Because folk is very good with people. You see an architect on LinkedIn, save her with the folkX extension and add her to a list of others you'd like to work with. A short email campaign goes to the whole list. When she answers, an AI assistant sums up where things stand.
+So why consider it? Because folk is very good with people. You find someone on LinkedIn, mean to write and forget by lunch. With the folkX extension, you save the profile to a list, and one short email campaign goes to everyone on it. When someone answers, an AI assistant sums up where things stand.
 
 This Copper CRM alternative suits founders and agencies who get work by word of mouth. A team that thinks in deals and totals should start with Salesflare.
 
@@ -359,8 +359,8 @@ This Copper CRM alternative suits founders and agencies who get work by word of 
 
 **Cons**
 
-- Deals and dashboards start on Premium at $48, so on Standard the owner sees contacts in stages and no deal records
-- Standard shows the last 30 interactions per contact, and a long renovation can pass that before the floors are in
+- Deals and dashboards start on Premium at $48, so on Standard you see contacts in stages and no deal records
+- Standard shows the last 30 interactions per contact, and a slow deal can pass that before the contract is signed
 - Zapier and API access start on Premium, so linking your invoicing app doubles the price of each seat
 
 **Pricing**
@@ -375,7 +375,7 @@ This Copper CRM alternative suits founders and agencies who get work by word of 
 
 You can leave Copper without leaving Gmail, and Streak is the shortest way to do it. Pipelines, contacts and deals sit right beside your email threads. Pro costs $49 a user billed annually, so seven people pay $343 a month against $413 on Copper Professional.
 
-In January, the studio might write to last year's clients. Mail merge sends each one a personal email from the designer's own address. The replies come back to the same inbox, and she adds the promising ones to a pipeline there.
+When did you last write to the clients you won a year ago? In Streak, mail merge sends each one a personal email from your own address. The replies come back to the same inbox, and you add the promising ones to a pipeline there.
 
 Two things could rule this Copper CRM alternative out. It works with Gmail only, and Salesflare is the better match if anyone uses Outlook. The word "free" also needs care, because the free version has email tools and no pipelines.
 
@@ -391,7 +391,7 @@ Two things could rule this Copper CRM alternative out. It works with Gmail only,
 
 - The free plan has no pipelines, so tracking even one deal costs $49 a user
 - Automations start on Pro+ and the whole team shares a plan, so one person's need adds $140 a month for seven
-- Every user is a paid seat, so a bookkeeper who only looks costs as much as a designer
+- Every user is a paid seat, so a bookkeeper who only looks costs as much as a rep
 
 **Pricing**
 
@@ -430,7 +430,7 @@ Some of what you have now is hard to find elsewhere. Copper is a great fit for r
 
 ![An email open in Gmail with the Copper Chrome extension panel on the right, showing an Add To Copper button and the sender's address, website, LinkedIn and company details](/assets/blog/copper-crm-review/copper-gmail.webp "The Copper extension in Gmail. Image: Copper help center")
 
-If your team runs its day in Gmail and wants a CRM that feels like part of it, Copper is a calm, simple place to stay, and that's a perfectly good choice. For the Lisbon studio, moving up to Professional would add $252 a month and take no moving at all. Our [Copper CRM review](/blog/copper-crm-review/) and [Copper CRM pricing guide](/blog/copper-crm-pricing/) cover its features and plans in more detail.
+If your team runs its day in Gmail and wants a CRM that feels like part of it, Copper is a calm, simple place to stay, and that's a perfectly good choice. For a team of seven, moving up to Professional adds $252 a month and takes no moving at all. Our [Copper CRM review](/blog/copper-crm-review/) and [Copper CRM pricing guide](/blog/copper-crm-pricing/) cover its features and plans in more detail.
 
 ## How Much a Team Seat Costs
 
@@ -452,11 +452,11 @@ In each trial, open the board and check that it shows the totals you're after, s
 
 Your team already has a habit: open Gmail, work from there. The new CRM either fits that habit or asks for a new one, so settle this first and then try two tools with live clients. Here's what we'd check:
 
-1. **Decide where the CRM should live:** Watch a designer work for an hour. If she never leaves Gmail, start with Streak or Salesflare. If she already has ten tabs open, one more for the whole pipeline won't hurt.
-2. **Check your inbox:** Ask everyone which email they use, freelancers included. Streak works with Gmail only, so one partner on Outlook changes your list.
+1. **Decide where the CRM should live:** Watch a rep work for an hour. If they never leave Gmail, start with Streak or Salesflare. If they already have ten tabs open, one more for the whole pipeline won't hurt.
+2. **Check your inbox:** Ask everyone which email they use, freelancers included. Streak works with Gmail only, so one person on Outlook changes your list.
 3. **Price the plan you'll need:** Copper Basic is $23 and the plan with sales tracking is $59. folk has a similar step, from $24 to $48, so look for the feature first and the price second.
 4. **Connect one inbox:** Choose the person with the most client email. By Friday, you'll see which contacts and threads the CRM picked up and which it missed.
-5. **Ask one question about an account:** Try "Which tiles did Mrs. Almeida choose?" Some CRMs can find that in an email or a meeting, and others only know the fields you typed.
+5. **Ask one question about an account:** Try "What discount did we offer them?" Some CRMs can find that in an email or a meeting, and others only know the fields you typed.
 
 ## How to Move from Copper to Another CRM
 

@@ -1179,12 +1179,6 @@
       "evidence": "Sample data inside the product screenshot pipeline.shot.html"
     },
     {
-      "id": "team-example",
-      "claim": "The five-person Portland team selling booking software to dance studios is made up",
-      "status": "example",
-      "evidence": "The post says so where the team first appears"
-    },
-    {
       "id": "hubspot-team-of-5",
       "claim": "Five HubSpot Professional seats cost $450 to $500 a month",
       "status": "math",

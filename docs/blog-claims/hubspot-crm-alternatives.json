@@ -1077,10 +1077,10 @@
       "evidence": "Counted from the numbered headings"
     },
     {
-      "id": "team-example",
-      "claim": "The six-person Denver team selling staff scheduling to cafes, and its cafes, calls and signups (40 signups, 2,000 cafes, 300 chats), are made up",
+      "id": "sample-sizes",
+      "claim": "40 signups, 2,000 newsletter contacts and 300 chats a month are round numbers for the sums",
       "status": "example",
-      "evidence": "The post says the team is made up where it first appears"
+      "evidence": "Sample size for the math"
     },
     {
       "id": "hubspot-credits",

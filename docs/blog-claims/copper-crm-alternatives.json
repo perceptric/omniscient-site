@@ -1029,12 +1029,6 @@
       "evidence": "https://support.copper.com/en/articles/11123056-ai-email-rewriter and https://support.copper.com/en/articles/10057873-ai-email-template-creation"
     },
     {
-      "id": "lisbon-studio",
-      "claim": "A made-up interior design studio of seven in Lisbon",
-      "status": "example",
-      "evidence": "Invented example, and the post says so"
-    },
-    {
       "id": "copper-team-of-7",
       "claim": "Copper for seven seats, billed yearly: Basic $161, Professional $413, $252 between them; Professional costs $36 more a seat than Basic",
       "status": "math",

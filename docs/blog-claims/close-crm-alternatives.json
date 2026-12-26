@@ -999,12 +999,6 @@
       "evidence": "Counted from the numbered headings"
     },
     {
-      "id": "phoenix-team",
-      "claim": "A made-up team of four in Phoenix that sells solar maintenance plans to schools",
-      "status": "example",
-      "evidence": "Invented example, and the post says so"
-    },
-    {
       "id": "close-team-of-4",
       "claim": "Close for four users, billed yearly: Essentials $140 a month, Growth $396, and $256 between them",
       "status": "math",
