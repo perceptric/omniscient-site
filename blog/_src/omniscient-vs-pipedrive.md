@@ -1,28 +1,32 @@
 ---
 title: "Omniscient vs Pipedrive: Which CRM Is Best for You? (2027)"
+meta_description: "Omniscient vs Pipedrive compared on pipelines, AI, lead finding, plans and data migration in 2027, with clear advice on which CRM fits your sales team."
 slug: omniscient-vs-pipedrive
 target_keyword: "omniscient vs pipedrive"
-meta_description: "Omniscient vs Pipedrive for 2027, side by side: pipelines, AI, call notes, email, plans and switching, so you can pick the CRM that fits how your team sells."
 type: versus
 topic: crm
 updated: 2026-12-26
 read_minutes: 10
-summary: "A friendly, side-by-side look at Omniscient vs Pipedrive on pipelines, AI, call notes, email, plans and switching, with December 2026 plan details from both."
+summary: "Pipedrive gives you a visual pipeline on every plan. Omniscient adds an AI agent that finds leads and suggests deal updates. Here's how they compare."
 ---
 
 # Omniscient vs Pipedrive: Which CRM Is Best for You? (2027)
 
-If your team wants a board where every deal has a card, Pipedrive gives you one on its first plan, Lite. In Omniscient, the board starts on Pro at $59 a seat a month, billed yearly. So why compare Omniscient vs Pipedrive at all? Because the board is only half the job, and someone still has to find the deals and keep the cards right.
+Pipedrive is a sales CRM built around a visual pipeline. Every deal is a card, and your team drags it from one stage to the next. Omniscient is an agentic CRM, where an AI agent called Otto finds leads and suggests deal updates from your emails and calls.
 
-A board only helps while it's true. Once reps stop updating it, no one trusts it, and the night before the forecast meeting you're asking each of them what's real. So we'll look at how each CRM handles your board, your emails, your calls and your search for new customers.
+If all you need is a board, the answer is simple. Pipedrive includes one on its first plan, Lite. In Omniscient, the board starts on Pro, at $59 a seat a month, billed yearly.
 
-By the end, you'll know which one your team would still be using in six months. 🚀
+But a board is only useful when the cards are right. Someone has to find the deals, log the emails and update the stages. When that stops happening, managers end up asking each rep what's real before every forecast meeting.
 
-**Pipedrive is the better fit for small teams that want a clear visual pipeline and simple automations. Omniscient is the better fit for B2B teams that want an AI agent to find leads and suggest deal updates from their emails and calls.**
+So we'll compare the two on the work around the board as well:
 
-- Pipedrive is a great choice if your deals follow the same steps each time and your team is happy to move the cards.
-- Omniscient is a great choice if cards go out of date by Wednesday, or you've run out of companies to call.
-- If you're unsure, it helps to run both for a few weeks, since Omniscient works beside your current CRM.
+1. Keeping deals up to date
+2. AI features
+3. Finding new leads
+4. Plans and limits
+5. Moving your data
+
+**The short version: Pipedrive is the better fit for small teams that want a clear visual pipeline and simple automations. Omniscient is the better fit for B2B teams that want an AI agent to find leads and suggest deal updates from their emails and calls.**
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
@@ -30,40 +34,43 @@ Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motio
 Pipedrive | pipedrive.com | A sales CRM built around a visual pipeline, with automations, sequences and built-in AI | [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing) | Small and growing sales teams that sell through clear stages
 ```
 
-## Where Pipedrive shines
+Not sure which one describes your team? Omniscient works beside your current CRM, so you can run both for a few weeks.
 
-If your deals tend to move the same way, from first call to demo to quote, Pipedrive was made for you. You name a column for each step and drag the card along, and a manager can see what's coming without asking anyone.
+## Pipedrive overview
+
+Pipedrive works best when your deals follow the same steps every time, such as first call, demo and quote. You name a column for each step, and a manager can see what's coming without asking anyone.
 
 ![Pipedrive homepage](tool:pipedrive.com)
 
-It's also generous in places you might not expect:
+A few things stand out:
 
-- **Nova is on every plan.** Pipedrive's meeting intelligence writes a brief before a call, records and transcribes it, then drafts a recap and CRM updates you approve in one click.
-- **Contacts have no limit.** Every buyer you've ever quoted can stay in the CRM.
-- **Automations start on Growth.** One could remind a rep to call when a quote has sat unanswered. The company gets 50 of them to share.
-- **It connects widely.** There's a Marketplace of add-on apps for the jobs Pipedrive doesn't do itself.
+- **Meeting intelligence on every plan:** Nova writes a brief before a call, records and transcribes it, then drafts a recap and CRM updates. You approve them in one click.
+- **Unlimited contacts:** You can keep every buyer you've ever quoted.
+- **Automations from Growth:** For example, one can remind a rep to call when a quote hasn't been answered. The company shares 50 of them.
+- **Marketplace:** Add-on apps cover the jobs Pipedrive doesn't do itself.
 
 ![The Pipedrive Deals view in pipeline mode, with columns for Qualified, Contact Made, Demo Scheduled, Proposal Made and Negotiations Started, each holding deal cards with a value and owner](/assets/blog/pipedrive-review/pipedrive-pipeline.webp "The pipeline board. Image: Pipedrive help center")
 
-More than 100,000 companies in 179 countries use it, so a new hire may already know their way around. Our [Pipedrive review](/blog/pipedrive-review/) covers each feature in more detail.
+It's also widely used, with more than 100,000 companies in 179 countries, so a new hire may already know how it works. Read our [Pipedrive review](/blog/pipedrive-review/) for a closer look at each feature.
 
-## Where Omniscient shines
+## Omniscient overview
 
-A team that's on the phone all day should stay with Pipedrive, because Omniscient has no phone dialer. It has no bulk marketing email either. The pipeline board and forecast come with Pro, AI deal reviews come with Enterprise, and the product is newer, with a shorter track record.
-
-What it adds is everything around the board. Omniscient is one agentic CRM for the whole sales motion, and Otto, its built-in agent, works on a deal from before it has a card.
+Omniscient is one agentic CRM for the whole sales motion. Otto starts working on a deal before it has a card.
 
 ![Omniscient homepage](tool:tryomniscient.com)
 
-Take one deal. You describe your buyer to Otto, say "B2B companies with a sales team and two or more offices", and get a lead list with work emails. You save the ones that fit and write to the right person at each.
+Here's one deal from start to finish:
 
-One of them books a video call, and on Pro, Otto prepares a short brief beforehand. During the call the buyer says, "We like it, but legal has to approve it before we start." That line ends up in the notes, and Otto suggests a next step: set up a call with legal. You accept it, so the card is right before your next meeting starts.
+- **Lead list:** You describe your buyer, such as "B2B companies with a sales team and two or more offices". Otto returns a list with work emails, and you save the ones that fit.
+- **Call prep:** One of them books a video call. On Pro, Otto prepares a short brief.
+- **Deal update:** During the call, the buyer says, "We like it, but legal has to approve it before we start." Otto adds that to the notes and suggests a next step, a call with legal. You accept it, and the card is up to date.
+- **Handover:** Three weeks later, a teammate takes over and asks what's holding the deal up. They get the buyer's sentence and the date it was said.
 
-Three weeks later, a teammate takes over the deal and asks what's holding it up. They get the buyer's sentence and the date it was said, even if you're on vacation.
+Omniscient isn't the right choice for a team that's on the phone all day, because it has no dialer. It has no bulk marketing email either. The pipeline board and forecast come with Pro, AI deal reviews come with Enterprise, and it has a shorter track record than Pipedrive.
 
-## Omniscient vs Pipedrive feature by feature
+## Omniscient vs Pipedrive features
 
-Email sync and lead finding are the rows to read twice, because they decide which Pipedrive plan you'd need. [Pipedrive's help center](https://support.pipedrive.com/en/article/new-pipedrive-plans) has the full list by plan.
+Pay the most attention to email sync and lead finding, because they decide which Pipedrive plan you'd need. For the full list by plan, see [Pipedrive's help center](https://support.pipedrive.com/en/article/new-pipedrive-plans).
 
 | | Pipedrive | Omniscient |
 |---|---|---|
@@ -78,21 +85,23 @@ Email sync and lead finding are the rows to read twice, because they decide whic
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=omniscient-vs-pipedrive&start=crm)**
 
-## How each CRM keeps deals up to date
+## 1. Keeping deals up to date
 
-Pipedrive relies on people moving cards, with some good help. On Growth, synced emails land on the deal, and automations can react when it changes stage. After a call, Nova drafts updates for you to approve. Lite has no email sync, though, so each "yes, go ahead" from a buyer would need logging by hand.
+In Pipedrive, people move the cards, and the software helps. On Growth, synced emails land on the deal and automations react when it changes stage. After a call, Nova drafts updates for you to approve.
+
+Lite is different. It has no email sync, so when a buyer writes "yes, go ahead", someone has to log it by hand.
 
 ![The Pipedrive automation builder asking for the next step, with choices for an instant condition, an if/else condition, wait for condition, action and delay](/assets/blog/pipedrive-review/pipedrive-automation.webp "Choosing an automation step. Image: Pipedrive help center")
 
-Omniscient files each email, meeting and transcript under the right company, person and deal. Otto then suggests a new stage, amount or next step, with the words it came from. You accept or skip each one, and the deal stays as it was until you do.
+In Omniscient, every email, meeting and transcript is filed under the right company, person and deal. Otto then suggests a new stage, amount or next step, and shows the words it came from. You accept or skip each one.
 
 ![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
 
-So both ask before they change a deal. Nova starts from the call. Otto also has the account's emails and notes to work with, which helps when a buyer agrees to six seats on Monday's call and emails on Thursday to make it five.
+Both tools ask before they change a deal. The difference is what they look at. Nova works from the call. Otto also has the account's emails and notes, which helps when a buyer agrees to six seats on Monday's call, then emails on Thursday to make it five.
 
-## AI in Pipedrive and Omniscient
+## 2. AI features
 
-Pipedrive's AI depends on your plan, and the part that writes for you comes later than most people expect. Here's how [Pipedrive AI](https://support.pipedrive.com/en/article/pipedrive-ai) is split:
+What you get from [Pipedrive AI](https://support.pipedrive.com/en/article/pipedrive-ai) depends on your plan. AI email writing doesn't start until Premium:
 
 | Pipedrive AI feature | Lite | Growth | Premium | Ultimate |
 |---|---|---|---|---|
@@ -105,98 +114,105 @@ Pipedrive's AI depends on your plan, and the part that writes for you comes late
 
 ![The Pipedrive Sales Assistant panel greeting the user, with options to ask about your data or ask about Pipedrive, and an Ask your first question button](/assets/blog/pipedrive-review/pipedrive-assistant.webp "The AI Sales Assistant. Image: Pipedrive help center")
 
-The Sales Assistant is the one to try first. It predicts which deals you're likely to win or lose and suggests which leads to follow up. A manager could check it on Monday morning, before choosing which deals to talk through with the team.
+Of these, the Sales Assistant is the best place to start. It predicts wins and losses across your deals and suggests leads to follow up. Managers can use it to decide which deals to go through with the team.
 
-Otto comes with every Omniscient seat, on all three plans. Ask it "Which buyers said our price was too high?" and it searches [Omniscience](/product/omniscience/), the shared memory of your emails, calls, meetings and notes. You see each quote and its date, so you can tell a real pattern from one tough negotiator.
+In Omniscient, Otto comes with every seat on all three plans. It does three things that are useful here:
 
-For work you repeat, Otto uses [skills](/product/skills/), which are saved steps for one job. Reviewing the pipeline and wrapping up a call come ready made. You could write one in plain words that checks each deal for a budget, a decision maker and a start date before it goes in the forecast.
+- **Answers questions with proof.** Ask "Which buyers said our price was too high?" and Otto searches [Omniscience](/product/omniscience/), the shared memory of your emails, calls, meetings and notes. Each quote has a date, so you can tell a real pattern from one tough negotiator.
+- **Repeats a job the same way.** [Skills](/product/skills/) are saved steps for one job. Reviewing the pipeline and wrapping up a call come ready made. You could write your own to check each deal for a budget, a decision maker and a start date before it goes in the forecast.
+- **Uses your own facts.** Put your price list in [Knowledge](/product/knowledge/), and Otto uses it for drafts and answers.
 
-It helps to put your price list in [Knowledge](/product/knowledge/), since Otto uses it for drafts and answers. And if your team already works in Claude, ChatGPT or Cursor, the [MCP server](/product/mcp/) (a standard way for AI tools to connect to your data) lets it read the same memory.
+If your team works in Claude, ChatGPT or Cursor, the [MCP server](/product/mcp/) (a standard way for AI tools to connect to your data) lets it read the same memory.
 
-## Finding new leads
+## 3. Finding new leads
 
-What happens when you've called everyone on your list? In Pipedrive, you'd look at Premium. It includes LeadBooster, with a chatbot and live chat for your website, web forms and Prospector, a database for finding new leads. Premium also adds scoring and company details such as industry and size.
+In Pipedrive, lead finding comes with Premium. That plan includes LeadBooster, which has a chatbot and live chat for your website, web forms, and Prospector, a database of new leads. You also get scoring and company details such as industry and size.
 
-That suits a team with steady website visitors, since the chatbot can catch a buyer who looks you up at 10pm. On Lite or Growth, you'd need another way to find leads.
+This suits teams with steady website traffic, since the chatbot can catch a buyer who visits at 10pm. On Lite or Growth, you'd need another way to find leads.
 
-Omniscient includes lead finding on its first plan. You describe the buyer, and Otto builds the list, finds the right people at a company you name, or finds companies like your best customers. Each lead saves only when you click. Growth covers 100 new leads a month, and Pro covers 2,000. (Two reps would do well to write to 100 properly.)
+In Omniscient, lead finding is on the first plan. Describe the buyer, and Otto builds the list. It can also find the right people at a company you name, or companies like your best customers. Leads are saved only when you click.
 
-## Omniscient vs Pipedrive plans
+Growth covers 100 new leads a month and Pro covers 2,000. For two reps who write each email with care, 100 is a reasonable number.
 
-For most teams, the fair match is Pipedrive Growth or Premium against Omniscient Pro. Pipedrive sells four plans per seat: Lite, Growth, Premium and Ultimate. They replaced Essential, Advanced, Professional, Power and Enterprise in 2025. Its prices change by currency and billing period, so check [Pipedrive's pricing](https://www.pipedrive.com/en/pricing) for today's figures.
+## 4. Plans and limits
+
+For most teams, the fair comparison is Pipedrive Growth or Premium against Omniscient Pro.
 
 ```callout
 Plan details are from each vendor's site in December 2026.
 ```
 
+### Pipedrive plans
+
+Pipedrive sells four plans per seat: Lite, Growth, Premium and Ultimate. In 2025, they replaced Essential, Advanced, Professional, Power and Enterprise, so ignore those names in older articles. Prices vary by currency and billing period. You'll find today's figures on [Pipedrive's pricing](https://www.pipedrive.com/en/pricing) page.
+
 ![What each Pipedrive plan adds: Lite has the pipeline board, Insights reports, AI reports and web to mobile calls; Growth adds email sync, automations, sequences and the forecast; Premium adds LeadBooster, scoring and enrichment, the team inbox and AI email; Ultimate adds the highest limits with 500 custom fields and 500 reports per user](plan-adds.svg "What each Pipedrive plan adds")
 
-Two limits matter for a team of five on Growth. There are 5 sequences for the whole company, so that's one each. And every seat adds room for 5,000 leads and deals, or 25,000 in all. Won and lost deals count too, so archive old ones now and then. Campaigns, for newsletters, is a paid add-on. Our [Pipedrive pricing guide](/blog/pipedrive-pricing/) walks through each plan.
+If you're a team of five on Growth, check these limits first:
+
+- **Sequences:** 5 for the whole company, so one each.
+- **Leads and deals:** 5,000 per seat, or 25,000 in all. Won and lost deals count too, so archive old ones now and then.
+- **Newsletters:** Campaigns is a paid add-on.
+
+We go through every plan in our [Pipedrive pricing guide](/blog/pipedrive-pricing/).
+
+### Omniscient plans
 
 Omniscient has three plans. These are the yearly prices per seat, and paying monthly adds 20%:
 
 ![Omniscient plans a month, billed yearly: Growth $39 per seat, Pro $59 per seat and Enterprise $129 per seat, each with a 14-day free trial](plans.svg "Omniscient plans a month, billed yearly")
 
-A team of five pays $195 a month on Growth, $295 on Pro or $645 on Enterprise. If you're used to working from a board, you'll want Pro. See [Omniscient's pricing](/pricing/) for what each plan includes, then put $295 beside your Pipedrive quote for five.
+A team of five pays $195 a month on Growth, $295 on Pro or $645 on Enterprise. If your team works from a board, you'll want Pro, so compare $295 with your Pipedrive quote for five. [Omniscient's pricing](/pricing/) shows what each plan includes.
 
-## Moving from Pipedrive to Omniscient
+## 5. Moving from Pipedrive to Omniscient
 
-Your columns come with you, which saves the longest argument in any CRM move. Omniscient imports straight from Pipedrive: organizations, people, pipelines, deals and notes, with each stage's win probability.
+Your stages move with you, so your team doesn't have to agree on new ones. Omniscient imports organizations, people, pipelines, deals and notes straight from Pipedrive, along with each stage's win probability.
 
 ![Omniscient's pipeline board after a Pipedrive import, with opportunities in the stages brought over from Pipedrive: Qualified, Contact made, Demo scheduled and Proposal made. Each card shows its amount, owner and next step, and a suggested update from a call raises Pallet Cloud's amount from $18,000 to $30,000, waiting to be accepted or skipped.](/assets/blog/pipedrive-alternatives/pipeline.shot.html)
 
-Some things don't come across. Activities, products and custom fields stay in Pipedrive, so if you keep renewal dates or contract details there, you'll need that spreadsheet export in step 2:
+Three things stay behind: activities, products and custom fields. If you keep renewal dates or contract details in them, make sure you do the export in step 2:
 
 ![Moving from Pipedrive to Omniscient in four steps: connect your inbox and calendar while Pipedrive keeps running, export activities, products and custom fields as spreadsheets, import from Pipedrive, then add your Knowledge so Otto uses it in answers and drafts](switch.svg "Moving from Pipedrive to Omniscient")
 
 ```steps
-1. Connect your inbox: Add Gmail or Outlook and your calendar while Pipedrive keeps running, so nothing is missed during the move.
-2. Save what stays behind: Export activities, products and custom fields from Pipedrive as spreadsheets, so you have a copy of everything.
+1. Connect your inbox: Add Gmail or Outlook and your calendar. Keep Pipedrive running so nothing is missed during the move.
+2. Save what stays behind: Export activities, products and custom fields from Pipedrive as spreadsheets.
 3. Import from Pipedrive: Bring over organizations, people, pipelines, deals and notes, with each stage's win probability.
-4. Add your Knowledge: Add your pricing, playbook and product facts, so Otto uses them in answers and drafts.
+4. Add your Knowledge: Give Otto your pricing, playbook and product facts to use in answers and drafts.
 ```
 
-Try keeping both open until one full deal has gone from first email to closed. By then you'll know what you miss.
+We'd keep both open until one deal has gone all the way from first email to closed. By then, you'll know what you miss.
 
-## Which one should you choose
+## Which one should you pick?
 
-Open your board today and count the cards that are wrong. If it's one or two, your team keeps a CRM well, and Pipedrive will reward that. If it's most of them, a tidier board won't help much, and an agent that suggests the changes might.
+Open your board today and count the cards that are wrong. If it's one or two, your team keeps a CRM well, and Pipedrive is a great match. If it's most of them, a tidier board won't fix much. An agent that suggests the changes might.
 
-Choose Pipedrive if:
+- **Pick Pipedrive** if you want a board from the first plan and a tool your team can learn in a day. It also suits teams that start calls on the web and finish them on their phones, or that want to send newsletters to past customers from the CRM.
+- **Pick Omniscient** if you have to go out and find your customers, or if what buyers agree to is spread over calls and long email threads. You also get AI writing and lead finding without moving up two plans.
 
-- You want a board from the first plan and a tool your team can learn in a day.
-- You start calls on the web and finish them on your phone.
-- You send newsletters to past customers and want them run from the CRM.
+If both sound like you, think about where new business comes from. We'd go with Pipedrive Growth when buyers mostly come to you, and with Omniscient Pro when you have to win over companies that don't know you yet.
 
-Choose Omniscient if:
-
-- New customers have to be found, because they rarely find you.
-- What a buyer agrees to is spread over calls and long email threads.
-- You want AI writing and lead finding without moving up two plans.
-
-Plenty of small teams would be happy with either. If buyers mostly come to you, we'd pick Pipedrive Growth. If you need to win companies you've never spoken to, we'd pick Omniscient Pro.
-
-Still weighing your options? Our roundup of [Pipedrive alternatives](/blog/pipedrive-alternatives/) compares more CRMs.
+For more options, see our roundup of [Pipedrive alternatives](/blog/pipedrive-alternatives/).
 
 ## Conclusion
 
-Pipedrive is one of the easiest ways to get a small team selling from the same board. Go straight to Growth if you can, because a board without email sync leaves a lot of copying to do.
+Pipedrive is one of the easiest ways to get a small team selling from the same board. Go straight to Growth if you can, because without email sync, your team will do a lot of copying.
 
-If your trouble starts before the board or between the cards, [Omniscient](/) is the stronger option. It's one agentic CRM for the whole sales motion: Otto finds the buyers, writes up the calls and suggests what to change, and you make each decision.
+If finding deals and keeping them current is the harder part, [Omniscient](/) is the stronger option. It's one agentic CRM for the whole sales motion: Otto finds the buyers, writes up the calls and suggests what to change, and you make each decision.
 
-Both have a 14-day free trial with no credit card. Try running the same five live orders through each, and trust the one your team opens without being asked.
+Both have a 14-day free trial with no credit card. Run the same five deals through each, and see which one your team opens without being asked.
 
 ```faq
-Q: What is the main difference between Omniscient and Pipedrive?
-A: The main difference between Omniscient and Pipedrive is where each one starts. Pipedrive starts from a visual board that your team keeps moving, with automations, sequences and AI spread across its plans. Omniscient starts from your conversations. Otto finds leads, writes up calls and suggests deal updates with the quote behind each one, and the board comes with Pro.
+Q: What is the difference between Omniscient and Pipedrive?
+A: Pipedrive is built around a visual board that your team keeps moving, with automations, sequences and AI spread across its plans. Omniscient is built around your conversations. Otto finds leads, writes up calls and suggests deal updates with the quote behind each one, and the board comes with Pro.
 Q: Is Omniscient cheaper than Pipedrive?
-A: Whether Omniscient is cheaper than Pipedrive depends on the plan you need and your currency. Omniscient costs $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly. Pipedrive's prices vary by currency and billing period. For a fair check, compare Omniscient Pro with the Pipedrive plan that has your must-haves, usually Growth or Premium.
-Q: Does Pipedrive have a free trial?
-A: Yes, every Pipedrive plan starts with a 14-day free trial, and you don't need a credit card. Pick the plan you'd really buy, because Lite won't show you email sync or automations. Omniscient's trial is also 14 days with no card, so you can run the two side by side.
-Q: Can I move my data from Pipedrive to Omniscient?
-A: Yes, you can move your data from Pipedrive to Omniscient. The importer brings over organizations, people, pipelines, deals and notes, and keeps each stage's win probability. Activities, products and custom fields don't come across, so save those as spreadsheets first. You can keep Pipedrive running while you compare.
-Q: Which CRM is recommended for teams that want AI to do more of the work?
-A: For teams that want AI to do more of the sales work, we'd recommend Omniscient. It's one agentic CRM for the whole sales motion, and Otto comes with every seat from $39 a month, billed yearly. If you mainly want a simple board with a Marketplace of add-on apps, Pipedrive is a very good pick.
+A: It depends on the plan you need and your currency. Omniscient costs $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly. Pipedrive's prices vary by currency and billing period. For a fair check, compare Omniscient Pro with the Pipedrive plan that has your must-haves, usually Growth or Premium.
+Q: Can you try Pipedrive for free?
+A: Yes. Every Pipedrive plan starts with a 14-day free trial, and you don't need a credit card. Choose the plan you'd really buy, because Lite won't show you email sync or automations. Omniscient's trial is also 14 days with no card, so you can test both at the same time.
+Q: How do I move my data from Pipedrive to Omniscient?
+A: Use Omniscient's importer. It brings over organizations, people, pipelines, deals and notes, and keeps each stage's win probability. Activities, products and custom fields don't come across, so save those as spreadsheets first. You can keep Pipedrive running while you compare.
+Q: Which CRM is best for teams that want AI to do more of the work?
+A: We'd recommend Omniscient. It's one agentic CRM for the whole sales motion, and Otto comes with every seat from $39 a month, billed yearly. If you mainly want a simple board with a Marketplace of add-on apps, Pipedrive is a very good pick.
 ```
 
 ```cta

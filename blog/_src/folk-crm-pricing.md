@@ -2,26 +2,26 @@
 title: "folk CRM Pricing: Plans and Costs Explained (2027)"
 slug: folk-crm-pricing
 target_keyword: "folk crm pricing"
-meta_description: "folk CRM pricing for 2027 in plain words: Standard, Premium and Enterprise, yearly vs monthly billing, the limits on each plan and what a team of 5 pays."
+meta_description: "Should you pay for folk Standard or Premium? See folk CRM pricing for 2027, the limits on each plan, what yearly billing saves and what a team of 5 pays."
 type: pricing
 topic: crm
 updated: 2026-12-26
-summary: "A friendly guide to folk CRM pricing: what Standard, Premium and Enterprise cost, what yearly billing saves, each plan's limits and what a team of 5 pays."
+summary: "folk Standard costs $24 a user and Premium costs $48. Here's what you get for each, where the limits are and what a team of 5 pays."
 ---
 
 # folk CRM Pricing: Plans and Costs Explained (2027)
 
-folk CRM pricing doubles between the first plan and the second, from $24 to $48 a user a month on yearly billing. That jump decides most people's bill, because deals, email sequences and full contact history all sit on the far side of it.
+Most of the decision about folk CRM pricing comes down to one question: Standard or Premium?
 
-Is it worth paying double? folk is built for teams that sell to people they already know, and Standard may be enough. But if you need one Premium feature, everyone on the team pays for it. This guide adds up both for teams of three and five.
+Standard costs $24 a user a month on yearly billing. Premium costs $48, exactly double. Deals, email sequences and full contact history are only on Premium, and since the whole team shares a plan, one person who needs a Premium feature moves everyone up.
 
-By the end, you'll have a monthly number for your team and know which plan to try first. 💰
+folk is built for teams that sell to people they already know, and for some of them Standard is enough. This guide will help you work out if yours is one of them. We cover what each plan includes, the monthly limits, and the total for teams of three and five.
 
 ## How much does folk CRM cost?
 
-**folk CRM costs $24 per user a month on Standard and $48 on Premium when billed yearly, or $30 and $60 billed monthly, and Enterprise starts at $80 on annual billing.** For a team of three, that's $72 a month on Standard or $144 on Premium.
+**folk CRM costs $24 per user a month on Standard and $48 on Premium when billed yearly, or $30 and $60 billed monthly, and Enterprise starts at $80 on annual billing.** A team of three pays $72 a month on Standard or $144 on Premium.
 
-There's no free plan. You get a 14-day free trial with the Premium features and no credit card. Put the end date in your calendar, because folk blocks the account if you haven't picked a plan by then. You can ask for one more week.
+folk has no free plan. There's a 14-day free trial with the Premium features and no credit card. When it ends, folk blocks your account until you pick a plan, so make a note of the date. If you need more time, you can ask for one more week.
 
 ```callout
 Prices are from folk's site in December 2026.
@@ -33,9 +33,9 @@ folk | folk.app | A CRM for relationship-driven sales, with LinkedIn and WhatsAp
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
-## folk plans at a glance
+## folk pricing plans
 
-Contacts are unlimited on every plan, so the size of your address list never pushes you up a tier. What moves you up is how you work with those people. Here's how [folk's plans](https://www.folk.app/pricing) compare:
+Here are [folk's plans](https://www.folk.app/pricing) side by side:
 
 | Plan | Billed yearly | Billed monthly | Best for |
 |---|---|---|---|
@@ -47,64 +47,78 @@ Contacts are unlimited on every plan, so the size of your address list never pus
 
 ![folk homepage](tool:folk.app)
 
-## folk Standard
+One thing you won't pay more for is contacts. They're unlimited on every plan, so a long address list never forces an upgrade.
 
-You find a good lead on LinkedIn, mean to add them later and lose them among your open tabs. With folkX, the Chrome extension, they're in the CRM in a moment, and your next email to them is logged too. Standard covers that whole job for $24 a user:
+### Standard: for capturing contacts and simple pipelines
 
-- Pipeline management with unlimited contacts, groups and views.
-- folkX, which saves contacts from LinkedIn, Gmail and any website.
-- Email, calendar and WhatsApp sync, with 1 synced account per member.
-- Email campaigns, templates and campaign analytics.
-- Research, Follow-up and Recap assistants, plus AI fields and the Workflow Assistant.
-- Phone call recording, the mobile app and the MCP server.
+Standard gives you the core of folk for $24 a user:
 
-Standard shows only the last 30 interactions on each contact. That's plenty for someone you met last month. A customer you've worked with for years will have far more emails than that, so the price you first agreed can drop out of view. The pipeline also holds contacts, so a renewal and a new project with the same customer can't each be a deal of their own.
+- Pipeline management with unlimited contacts, groups and views
+- folkX, the Chrome extension that saves contacts from LinkedIn, Gmail and any website
+- Email, calendar and WhatsApp sync, with 1 synced account per member
+- Email campaigns, templates and campaign analytics
+- Research, Follow-up and Recap assistants, plus AI fields and the Workflow Assistant
+- Phone call recording, the mobile app and the MCP server
 
-## folk Premium
+So if your main problem is that good LinkedIn leads never make it into a CRM, Standard solves it.
 
-Premium costs a team of three $72 a month more than Standard. For that, one customer can have two deals open at once, each with its own stage, so you can tell which one is stuck. It adds:
+It has two gaps to know about:
 
-- **Deals and custom objects:** track deals and other record types linked to people and companies.
-- **Email sequences:** automated emails sent in steps over time.
-- **Dashboards:** charts on any group, so you can follow your pipeline and team activity.
-- **Workspace roles:** Owner, Admin and Member roles for settings and billing.
-- **API and integrations:** the REST API (the way other apps talk to folk) plus Zapier and Make.
-- **Full history:** every past email, meeting and message on each contact.
-- **More room:** 5 synced accounts per member and higher monthly limits.
-- **Migration service:** folk's team imports your data from your current CRM for you.
+- **Contact history is short.** You only see the last 30 interactions with each contact. That's enough for someone you met last month, but with a customer of several years, older emails (like the one where you agreed on a price) drop out of view.
+- **There are no deals.** The pipeline holds contacts. If the same customer has a renewal and a new project going, you can't track them as two separate deals.
 
-If you need even one of the first two, price Premium from the start. You can't add deals or sequences to Standard on their own.
+### Premium: for deals, sequences and full history
 
-## folk Enterprise
+Premium closes both gaps. One customer can have several deals open, each with its own stage, and you see every past email, meeting and message.
 
-Some contacts aren't for the whole team, such as investors or a buyer who wants talks kept private. Limits on who sees which contacts start on Enterprise, from $80 per user a month on annual billing. You get everything in Premium, plus:
+You also get:
 
-- Custom limits for enrichment, messages and AI fields.
-- Security controls that hide internal emails and keep sensitive contacts private.
-- Group-level permissions for each member on each group.
-- 1:1 onboarding with a dedicated account manager.
-- Custom integrations and priority support.
-- Payment by invoice.
+- **Custom objects:** other record types linked to people and companies
+- **Email sequences:** automated emails sent in steps over time
+- **Dashboards:** charts on any group, so you can follow your pipeline and team activity
+- **Workspace roles:** Owner, Admin and Member roles for settings and billing
+- **API and integrations:** the REST API (the way other apps talk to folk), Zapier and Make
+- **Higher limits:** 5 synced accounts per member and larger monthly allowances
+- **Migration service:** folk's team imports the data from your current CRM
 
-Three seats start at $240 a month, so a small team would want a strong privacy reason to go there.
+For a team of three, all of this costs $72 a month more than Standard. You can't buy deals or sequences as an add-on, so if you need either one, budget for Premium from the start.
 
-## Credits and limits on each plan
+### Enterprise: for privacy and custom limits
 
-The number most likely to surprise you is the smallest: one synced account per person on Standard. WhatsApp counts as an account, so a rep whose buyers message there has to choose between WhatsApp and email. Premium allows five.
+Enterprise starts at $80 per user a month on annual billing. The main reason to choose it is control over who sees which contacts, which matters if you keep investors or confidential buyers in the CRM.
+
+It includes everything in Premium, plus:
+
+- Custom limits for enrichment, messages and AI fields
+- Security controls that hide internal emails and keep sensitive contacts private
+- Group-level permissions for each member on each group
+- 1:1 onboarding with a dedicated account manager
+- Custom integrations and priority support
+- Payment by invoice
+
+Three seats start at $240 a month. For a small team, that only makes sense with a strong privacy need.
+
+## folk's monthly limits
+
+Each plan comes with monthly allowances for email finds, AI and messages:
 
 ![folk monthly limits: Standard includes 500 email finds, 2,000 AI fields, 1,500 Workflow Assistant runs and 2,000 messages per member a month, 1 synced account per member and 1 custom domain; Premium includes 1,000 email finds, 5,000 AI fields, 10,000 Workflow Assistant runs and 5,000 messages per member a month, 5 synced accounts per member and 3 custom domains](limits.svg "folk monthly limits by plan")
 
-- **Find emails:** 500 a month on Standard and 1,000 on Premium.
-- **AI fields:** 2,000 a month on Standard and 5,000 on Premium.
-- **Workflow Assistant:** 1,500 runs a month on Standard and 10,000 on Premium.
-- **Messages:** 2,000 per member a month on Standard and 5,000 on Premium.
-- **Custom domains:** 1 on Standard and 3 on Premium.
+- **Find emails:** 500 a month on Standard, 1,000 on Premium
+- **AI fields:** 2,000 a month on Standard, 5,000 on Premium
+- **Workflow Assistant:** 1,500 runs a month on Standard, 10,000 on Premium
+- **Messages:** 2,000 per member a month on Standard, 5,000 on Premium
+- **Custom domains:** 1 on Standard, 3 on Premium
 
-If your team sends 40 emails a week, you won't come near these. If you enrich large lists or run lots of workflows, compare them with a normal month first. Enterprise limits are custom.
+Enterprise limits are custom.
 
-## What a team of 5 pays
+Will you hit them? If your team sends 40 emails a week, no. If you enrich large lists or run a lot of workflows, compare these numbers with what you do in a normal month.
 
-Five people pay $120 a month on Standard or $240 on Premium, billed yearly. folk has no workspace fee, so you can multiply the seat price by your headcount and stop there.
+The limit that affects more people is synced accounts. Standard allows one per person, and WhatsApp counts as an account. A rep who talks to buyers on both WhatsApp and email would have to pick one. On Premium, they can connect five.
+
+## What does folk cost for a team of 5?
+
+A team of 5 pays $120 a month on Standard or $240 a month on Premium, on yearly billing. There's no workspace fee, so the total is always the seat price times the number of people.
 
 ![A team of 5 users pays folk a month: Standard $120 on yearly billing or $150 billed monthly; Premium $240 on yearly billing or $300 billed monthly; Enterprise from $400 on annual billing](team-cost.svg "A team of 5 users")
 
@@ -114,76 +128,82 @@ Five people pay $120 a month on Standard or $240 on Premium, billed yearly. folk
 | Premium | $240 a month, $2,880 a year | $300 a month | $144 a month, $1,728 a year |
 | Enterprise | From $400 a month | Not sold monthly | From $240 a month |
 
-Three people on Premium pay $1,728 a year. If one new deal brings in $6,000, that covers folk for more than three years.
+Is Premium worth it for a small team? Three people pay $1,728 a year for it. If a new deal brings in $6,000, one deal covers folk for more than three years.
 
-## What costs extra
+### Costs that aren't on the price tag
 
-folk's bill has few add-ons. The extra cost comes from moving a plan up, and everyone moves together:
+folk has few add-ons, but three details can change your total:
 
-- **One feature can double the bill:** if a single rep needs sequences, the whole team pays the Premium price.
-- **Connections count too:** Zapier, Make and the API start on Premium, so linking folk to your invoicing tool costs $48 a user.
-- **Payment method:** Standard and Premium are paid by credit card, and Enterprise can pay by invoice.
+- **Upgrades apply to everyone.** If a single rep needs sequences, the whole team pays the Premium price.
+- **Integrations need Premium.** Zapier, Make and the API start there, so connecting folk to your invoicing tool means paying $48 a user.
+- **Payment method depends on the plan.** You pay for Standard and Premium by credit card. Enterprise can pay by invoice.
 
-## How to pay less for folk
+## How to choose between Standard and Premium
 
-Your cheapest move is to find out early whether Standard is enough. The trial shows you Premium's features, so it won't tell you by itself.
+The free trial gives you the Premium features, so it's easy to get used to them before you know if you need them. Here's a way to use the trial to decide:
 
-1. **Work the trial as if you were on Standard.** Skip deals and sequences for the first week. If you don't miss them, three people save $864 a year.
-2. **Pay yearly once you've decided.** It takes 20% off Standard and Premium. For a team of 5, that's $360 a year on Standard and $720 on Premium.
-3. **Count members carefully.** folk charges for each member of your workspace, so add the people who work in it every day.
-4. **Check your limits after a month.** Look at email finds, AI fields and messages, so you move up only when you need to.
+1. **Spend the first week without deals and sequences.** This is what Standard feels like. If you don't miss them, a team of three saves $864 a year.
+2. **Count who really needs a seat.** folk charges for each member of your workspace, so only add people who work in it every day.
+3. **Switch to yearly billing once you've decided.** It takes 20% off Standard and Premium. For a team of 5, that's $360 a year on Standard and $720 on Premium.
+4. **Review your limits after a month.** Look at email finds, AI fields and messages, and only upgrade if you're running out.
 
-## folk CRM pricing vs other CRMs
+## folk pricing compared with other CRMs
 
-folk Premium costs less for a team of 5 than the popular plan of any other CRM here. With three people or fewer, though, Attio has a free plan, and that's hard to beat on price.
+For a team of 5, folk Premium costs less than the popular plan of any other CRM in this chart. If you have three people or fewer, look at Attio too, because it has a free plan.
 
 ![What a team of 5 users pays a month on yearly billing: folk Standard $120 and Premium $240; Omniscient Growth $195, Pro $295 and Enterprise $645; Attio Plus $180 and Pro $416; Copper Basic $115 and Professional $295; Close Essentials $175 and Growth $495, plus calling and SMS usage](compare.svg "A team of 5 users, billed yearly")
 
-These are yearly-billing prices per user a month, with the team each CRM suits:
+These are the prices per user a month on yearly billing, and who each CRM is for:
 
-- **folk:** [Standard $24 and Premium $48](https://www.folk.app/pricing), for teams whose deals start from their network and LinkedIn.
-- **Omniscient:** [Growth $39, Pro $59 and Enterprise $129](/pricing/), for B2B teams that also need to meet people they don't know yet.
-- **Attio:** [Plus $40 and Pro $100](https://attio.com/pricing) for the workspace and first user, then $35 and $79 per extra user, for teams that want to design their own objects.
-- **Copper:** [Basic $23 and Professional $59](https://www.copper.com/pricing), for service businesses that live in Google Workspace.
-- **Close:** [Essentials $35 and Growth $99](https://www.close.com/pricing), plus calling and SMS usage, for teams that sell mostly by phone.
+- **folk:** [Standard $24 and Premium $48](https://www.folk.app/pricing). For teams whose deals start from their network and LinkedIn.
+- **Omniscient:** [Growth $39, Pro $59 and Enterprise $129](/pricing/). For B2B teams that also need to reach people they don't know yet.
+- **Attio:** [Plus $40 and Pro $100](https://attio.com/pricing) for the workspace and first user, then $35 and $79 per extra user. For teams that want to design their own objects.
+- **Copper:** [Basic $23 and Professional $59](https://www.copper.com/pricing). For service businesses that live in Google Workspace.
+- **Close:** [Essentials $35 and Growth $99](https://www.close.com/pricing), plus calling and SMS usage. For teams that sell mostly by phone.
 
-Our [folk CRM review](/blog/folk-crm-review/) goes deeper on the features, and our list of [folk alternatives](/blog/folk-crm-alternatives/) compares it with 12 other CRMs.
+See our [folk CRM review](/blog/folk-crm-review/) for more on the features, or our list of [folk alternatives](/blog/folk-crm-alternatives/) for 12 other CRMs.
 
-### How Omniscient compares on price
+### Is Omniscient worth paying more for?
 
-Plan for plan, folk costs less, so here's what to weigh before you pay more. Omniscient has no phone dialer and no bulk marketing email. Its pipeline board and forecast start on Pro, and deal reviews on Enterprise. It's also a newer product, with a shorter track record.
+It depends on where your next customers will come from.
 
-It earns the higher price when your own network runs dry: you've written to everyone you know, and next month's pipeline is still thin. Omniscient is one agentic CRM for the whole sales motion, and that includes finding buyers. Describe who you sell to, and Otto, the built-in agent, builds a lead list with work emails. After a first call, Otto writes the notes and suggests the next step. It's all saved in [Omniscience](/product/omniscience/), so a colleague can ask what was promised and see the quote.
+If your network keeps bringing in deals, folk is the cheaper choice. Omniscient also has no phone dialer and no bulk marketing email, and its pipeline board and forecast only start on Pro. It's a newer product too, with a shorter track record.
 
-[Omniscient's plans](/pricing/), billed yearly, include the CRM's AI:
+If you've already written to everyone you know, you need a CRM that finds new buyers. That's where Omniscient fits. It's one agentic CRM for the whole sales motion, and it works like this:
+
+- You describe who you sell to, and Otto, the built-in agent, builds a lead list with work emails.
+- After a first call, Otto writes the notes and suggests the next step.
+- Everything is saved in [Omniscience](/product/omniscience/), so a colleague can ask what was promised and see the quote.
+
+[Omniscient's plans](/pricing/) include the CRM's AI. On yearly billing, they cost:
 
 - **Growth:** $39 per seat a month, with 5,000 emails and 100 new leads. Three seats cost $117.
-- **Pro:** $59 per seat a month, with 10,000 emails and 2,000 new leads, plus website visitor signals, the board and the forecast. Three seats cost $177.
+- **Pro:** $59 per seat a month, with 10,000 emails and 2,000 new leads, plus website visitor signals, the pipeline board and the forecast. Three seats cost $177.
 - **Enterprise:** $129 per seat a month, with 50,000 emails and 10,000 new leads, plus deal reviews, SSO, SCIM and audit logs. Three seats cost $387.
 
-Paying monthly costs 20% more. The 14-day free trial needs no card.
+Monthly billing costs 20% more. There's a 14-day free trial, and you don't need a card for it.
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=folk-crm-pricing&start=crm)**
 
 ## Conclusion
 
-folk is fairly priced for teams that win work through people they know. Choose Standard for contacts and a light pipeline, and Premium if you need deals, sequences or a client's full history.
+folk is fairly priced for teams that win work through people they know. Go with Standard for contacts and a light pipeline. Go with Premium if you need deals, sequences or a client's full history.
 
-If your next client is someone you haven't met, you'll want a CRM that helps you find them.
+If your next client is someone you haven't met yet, consider [Omniscient](/). It's the strongest option for teams that want one agentic CRM for the whole sales motion, because [lead finding](/product/find-leads/), [one shared memory](/product/omniscience/) and [skills](/product/skills/) are all in the same place.
 
-That's why [Omniscient](/) stands out. It brings [lead finding](/product/find-leads/), [one shared memory](/product/omniscience/) and [skills](/product/skills/) into the same CRM. For teams that want one agentic CRM for the whole sales motion, it's the strongest option. A good next step is to add your last ten new contacts to both trials.
+To compare the two, add your last ten new contacts to both trials.
 
 ```faq
-Q: How much does folk CRM cost?
-A: folk CRM costs $24 per user a month on Standard and $48 on Premium when billed yearly, or $30 and $60 billed monthly. Enterprise starts at $80 per user a month on annual billing. A team of 5 on yearly billing pays $120 a month on Standard or $240 on Premium.
-Q: Does folk CRM have a free plan?
-A: No, folk CRM doesn't have a free plan. You can try it free for 14 days without a credit card. After that, folk blocks the account until you choose a plan, though you can ask for one more week. Standard is the lowest-cost plan, at $24 per user a month on yearly billing.
-Q: Is folk cheaper if you pay yearly?
-A: Yes, folk is 20% cheaper when you pay yearly. Standard drops from $30 to $24 per user a month, and Premium drops from $60 to $48. For a team of 5, that saves $360 a year on Standard and $720 a year on Premium. Enterprise is sold on annual billing only.
-Q: What are folk CRM's limits?
-A: folk CRM's Standard plan includes 500 email finds, 2,000 AI fields, 1,500 Workflow Assistant runs and 2,000 messages per member a month. It also shows the last 30 interactions per contact. Premium raises the monthly limits to 1,000, 5,000, 10,000 and 5,000 and shows the full history. Enterprise limits are custom.
-Q: Which CRM is recommended for teams that want more than folk's pricing offers?
-A: For teams that want more than folk's pricing offers, we'd recommend Omniscient. It's one agentic CRM for the whole sales motion, with AI in every seat from $39 a month billed yearly, and Otto finding new leads as well as keeping deals current. Teams that mainly want to design their own CRM may prefer Attio.
+Q: What is the price of folk CRM?
+A: On yearly billing, folk costs $24 per user a month on Standard and $48 on Premium. On monthly billing, it's $30 and $60. Enterprise starts at $80 per user a month and is billed annually. A team of 5 on yearly billing pays $120 a month for Standard or $240 for Premium.
+Q: Is there a free version of folk?
+A: No, but you can try it free for 14 days without a credit card. After the trial, folk blocks the account until you choose a plan, though you can ask for one more week. The cheapest plan is Standard, at $24 per user a month on yearly billing.
+Q: How much can you save by paying folk yearly?
+A: You save 20%. Standard goes from $30 to $24 per user a month, and Premium goes from $60 to $48. For a team of 5, that adds up to $360 a year on Standard or $720 on Premium. Enterprise is only sold on annual billing.
+Q: What limits does folk have on each plan?
+A: Standard includes 500 email finds, 2,000 AI fields, 1,500 Workflow Assistant runs and 2,000 messages per member a month, and shows the last 30 interactions per contact. Premium raises the monthly limits to 1,000, 5,000, 10,000 and 5,000 and shows the full history. Enterprise limits are custom.
+Q: What should I use if I need more than folk offers?
+A: We'd recommend Omniscient. It's one agentic CRM for the whole sales motion, where Otto finds new leads and keeps deals current, and AI is included in every seat from $39 a month billed yearly. If you mainly want to design your own CRM, Attio may suit you better.
 ```
 
 ```cta

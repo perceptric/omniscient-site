@@ -2,28 +2,34 @@
 title: "Attio Review (2027): Is It a Good CRM?"
 slug: attio-review
 target_keyword: "attio crm"
-meta_description: "Our Attio CRM review for 2027: what Attio does best, its key features, Plus, Pro and Ultra pricing, how AI credits work and which teams it suits best."
+meta_description: "Is Attio CRM right for your team? This 2027 review covers its key features, pricing on Plus, Pro and Ultra, how its AI credits work and who it fits best."
 type: review
 topic: crm
 updated: 2026-12-26
-summary: "A friendly look at what Attio CRM does best, its key features, how its new workspace pricing and AI credits work, and the teams it fits best."
+summary: "What Attio CRM does well, what each plan costs, how its AI credits work, and which teams should pick it."
 ---
 
 # Attio Review (2027): Is It a Good CRM?
 
-Most deals have a piece that doesn't fit the CRM. The buyer signs through a partner, or the contract covers several locations, and there's no field for either. So it goes in a note, or in a spreadsheet that one rep keeps up to date.
+Attio is a CRM that you design yourself. Most CRMs hand you a fixed set of boxes for companies, contacts and deals. Attio lets you add your own, then decide how they connect.
 
-Attio CRM lets you add the missing box yourself. You choose which record types it holds and how they link together. That freedom takes some planning, and the best parts of it start on Pro.
+That raises three questions for anyone who's thinking about buying it:
 
-By the end, you'll know whether Attio fits your team, which plan to price and how its AI credits work. 🧭
+- Is it worth the setup time?
+- Which plan do you actually need?
+- How far do the AI credits go?
+
+This review answers all three. We'll go through Attio's key features, what a real team pays on each plan, and the teams that should look at something else.
 
 ## Is Attio a good CRM?
 
-**Attio is a good CRM for teams that want to design their own system, with custom objects, relationships and workflows that match how they sell.** It fits startups and investors best, and its free plan covers a team of up to 3.
+**Yes, Attio is a good CRM for teams that want to design their own system, with custom objects, relationships and workflows that match how they sell.** Startups and investors get the most out of it, and the free plan covers a team of up to 3.
 
-Most of the designing happens on Pro, though. Custom objects, sequences and call recording all start there, and Pro costs a team of seven $574 a month on yearly billing. A startup discount can take most of that away, so read that part before you rule it out.
+The catch is that most of the designing happens on Pro. Custom objects, sequences and call recording all start there. For a team of seven, Pro costs $574 a month on yearly billing. There is a startup discount that takes most of that away, and we cover it in the pricing section.
 
-If you'd rather start with a CRM that's already laid out for sales, look at an agentic CRM like Omniscient too. It has an AI agent that finds leads and suggests deal updates. Its pipeline board starts on Pro, at $59 a seat a month billed yearly.
+If you'd rather have a CRM that comes ready for sales, consider an agentic CRM like Omniscient. It has an AI agent that finds leads and suggests deal updates. Its pipeline board starts on Pro, at $59 a seat a month billed yearly.
+
+Here's how the two compare at a glance:
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
@@ -33,55 +39,74 @@ Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motio
 
 ## What Attio is best at
 
-Attio is best at holding the part of your business that usually ends up in a spreadsheet. Say you sell through partners. On Pro, you can make partners a record type of their own, then open one and see every deal tied to it.
+Attio is best at holding the data that other CRMs have no place for.
+
+Let's say you sell through partners. In most CRMs, the partner's name ends up in a note or a spreadsheet. On Attio Pro, you can make partners a record type of their own, then open one and see every deal tied to it.
 
 ![Attio homepage](tool:attio.com)
 
-You don't have to type it all in, either. Email and calendar sync add the people and companies you talk to on every plan, Free included, and enrichment looks up details about them.
+It also does well in three other areas:
 
-Attio has moved toward agents as well. You can build [custom agents](https://attio.com/platform/custom-agents) for your own tasks, and a [web agent](https://attio.com/platform/web-agent) researches companies for you.
+- **Automatic data entry:** Email and calendar sync add the people and companies you talk to, and enrichment looks up details about them. Both work on every plan, Free included.
+- **Agents:** You can build [custom agents](https://attio.com/platform/custom-agents) for your own tasks. There's also a [web agent](https://attio.com/platform/web-agent) that researches companies for you.
+- **Developer tools:** Every plan comes with the API, webhooks, an MCP server (a way for AI tools such as Claude and ChatGPT to read your CRM) and an App SDK (a kit for building your own apps).
 
-It's also a CRM developers tend to like. Every plan gets the API, webhooks, an MCP server (a way for AI tools such as Claude and ChatGPT to read your CRM) and an App SDK (a kit for building your own apps). There are iOS and Android apps, too.
+Attio has iOS and Android apps as well.
 
 ## Attio CRM key features
 
-Here's what Attio's main features do in a normal sales week, and the plan each one starts on. Each feature links to Attio's own page if you'd like to read more.
+Attio has six features that matter most to a sales team. For each one, we'll look at what it does and which plan it starts on.
 
-### Flexible data model
+### 1. Flexible data model
 
-Attio's [data model](https://attio.com/platform/data) starts with standard objects such as companies, people and deals. Custom objects (your own record types) and relationships start on Pro. So Plus has room for 5 objects, and none of them can be one of your own, such as contracts or locations.
+The [data model](https://attio.com/platform/data) is the main reason to choose Attio. You start with standard objects such as companies, people and deals. From Pro, you can add custom objects (your own record types) and the relationships between them.
 
-The number of objects grows with the plan, from 3 on Free and 5 on Plus to 12 on Pro and any number on Ultra. Past 12, each extra object costs $400 a month on yearly billing.
+This means Plus has room for 5 objects, but none of them can be one of your own, such as contracts or locations.
 
-Records rarely run out for a small team. Free holds 50,000 records, Plus 250,000, Pro 1,000,000 and Ultra 3,000,000.
+Here's how the limits grow with each plan:
+
+- **Free:** 3 objects and 50,000 records
+- **Plus:** 5 objects and 250,000 records
+- **Pro:** 12 objects and 1,000,000 records
+- **Ultra:** any number of objects and 3,000,000 records
+
+Past 12 objects, each extra one costs $400 a month on yearly billing. Records are rarely the problem for a small team. Objects are.
 
 ![An Attio Deals board in a kanban view with Outreach, Lead, In Progress and Won columns, each card showing the company, owner, deal type, domain and revenue range](attio-pipeline.webp "A deals pipeline in kanban view. Image: Attio help center")
 
 ![An Attio company record for Mailchimp with company details on the left and an Overview tab showing highlights, recent activity, emails and notes](attio-record.webp "A company record page. Image: Attio help center")
 
-### Email and calendar sync with enrichment
+### 2. Email and calendar sync with enrichment
 
-"Who spoke to them last?" New hires ask it all day. Every plan syncs email and calendar, so the answer should be on the record. On Free, teammates see that an email was sent and can't read what it said. Sharing the full text starts on Plus.
+Every Attio plan syncs your email and calendar, so each record shows who spoke to a customer and when.
 
-Each user connects 1 account on Free and Plus, 2 on Pro and 3 or more on Ultra. [Enrichment](https://attio.com/platform/enrichment) fills in company and person details. From Plus up, Attio also writes summaries and labels for your emails.
+What your teammates can see depends on the plan. On Free, they see that an email was sent, but they can't read it. Sharing the full text starts on Plus, and from there Attio also writes summaries and labels for your emails.
+
+Each user connects 1 account on Free and Plus, 2 on Pro, and 3 or more on Ultra. [Enrichment](https://attio.com/platform/enrichment) then fills in the company and person details.
 
 ![An Attio Companies table with description, first email interaction, last calendar interaction and estimated ARR columns, and a menu of interaction attributes such as connection strength](attio-interactions.webp "Email and calendar data on company records. Image: Attio help center")
 
-### Ask Attio and agents
+### 3. Ask Attio and agents
 
-Your call starts in ten minutes, and you can't remember how the last one ended. Type "prep my next meeting" and [Ask Attio](https://attio.com/platform/ask) answers from your own data. It also helps you create lists and reports. Custom agents take the jobs that repeat, such as routing new leads or researching a company before a call.
+[Ask Attio](https://attio.com/platform/ask) is a chat that answers from your own CRM data. Type "prep my next meeting" and it tells you who you're meeting and where the deal stands. It can also help you create lists and reports.
 
-Both use credits, which we'll get to under pricing.
+Custom agents handle the work that repeats, such as routing new leads or researching a company before a call.
+
+Both of them use credits, which we'll explain in the pricing section.
 
 ![An Ask Attio chat where a user asks to prep their next meeting and gets a meeting overview with the prospect, deal stage, deal size and external participants](attio-ask.webp "Ask Attio prepping a meeting. Image: Attio help center")
 
-### Call Intelligence
+### 4. Call Intelligence
 
-It's hard to run a good call and write down what the buyer says about budget at the same time. [Call Intelligence](https://attio.com/platform/call-intelligence) records your meetings and turns them into summaries linked to the right people, companies and deals. It starts on Pro, so a team on Plus needs another recorder or a careful note-taker.
+[Call Intelligence](https://attio.com/platform/call-intelligence) records your meetings and turns them into summaries, linked to the right people, companies and deals. Reps can focus on the conversation instead of typing notes.
 
-### Sequences and email sending
+It starts on Pro. If you're on Plus, you'll need another recorder or someone to take notes.
 
-One cold email rarely gets a reply, and the second one is easy to forget. [Sequences](https://attio.com/platform/sequences) send personal outreach in steps, and they start on Pro. You can send email from Attio on any plan, within these limits:
+### 5. Sequences and email sending
+
+[Sequences](https://attio.com/platform/sequences) send personal outreach in steps, so the second and third email go out without anyone remembering them. They start on Pro.
+
+You can send regular email from Attio on any plan, within these limits:
 
 | Attio plan | Emails a month per user | Bulk send at once | Sequences |
 |---|---|---|---|
@@ -90,21 +115,26 @@ One cold email rarely gets a reply, and the second one is easy to forget. [Seque
 | Pro | Unlimited | 50 | Yes |
 | Ultra | Unlimited | 50 | Yes |
 
-If you want to tell 400 contacts about a new feature, that's 8 separate sends of 50. A newsletter needs another tool.
+The 50-email cap is the one to watch. To tell 400 contacts about a new feature, you'd need 8 separate sends. For newsletters, you'll want another tool.
 
 ![An Attio sequence step with an automated email, a first name variable and an AI Composer block set to a friendly introduction](attio-sequence.webp "An AI content block in a sequence email. Image: Attio help center")
 
-### Workflows and reporting
+### 6. Workflows and reporting
 
-The buyer says yes, and the people who have to deliver it find out days later. A [workflow](https://attio.com/platform/workflows) closes that gap: it sends alerts, moves records and connects other tools when something changes. Workflows run on every plan and use the shared credit pool.
+[Workflows](https://attio.com/platform/workflows) send alerts, move records and connect other tools when something changes. For example, when a deal is won, a workflow can tell the people who have to deliver it. Workflows run on every plan and use the shared credit pool.
 
-[Reporting and forecasts](https://attio.com/platform/reporting) show your pipeline in real time. You get 3 reports on Free, 15 on Plus, 100 on Pro and as many as you like on Ultra. Plus adds funnels and segments, and Pro adds targets and trends.
+[Reporting and forecasts](https://attio.com/platform/reporting) show your pipeline in real time. The number of reports depends on your plan:
+
+- **Free:** 3 reports
+- **Plus:** 15 reports, plus funnels and segments
+- **Pro:** 100 reports, plus targets and trends
+- **Ultra:** as many as you like
 
 ![An Attio Revenue Dashboard with a total deal value metric and a stacked bar chart of active deals by team member across deal stages](attio-dashboard.webp "A revenue dashboard. Image: Attio help center")
 
 ## Attio pricing
 
-Attio's price has two parts: one for the workspace, which includes your first user, and a lower one for each person you add. Here is how [Attio's plans](https://attio.com/pricing) work on yearly billing:
+Attio's price has two parts: a price for the workspace, which includes your first user, and a lower price for each user you add. Here is how [Attio's plans](https://attio.com/pricing) work on yearly billing:
 
 ```callout
 Prices are from Attio's site in December 2026.
@@ -121,21 +151,24 @@ Prices are from Attio's site in December 2026.
 
 Every new workspace starts with a 14-day free trial of Pro. When it ends, you can pick any plan, Free included.
 
-Ultra adds SQL access (a way to query your data) through the API and MCP, a data connector, any number of objects and reports, and Governance. That last one covers single sign-on and audit logs. On Pro it's an add-on for $30 per user a month, billed yearly, so a team of seven would pay $210 more.
+What does Ultra add? You get SQL access (a way to query your data) through the API and MCP, a data connector, unlimited objects and reports, and Governance, which covers single sign-on and audit logs. If Governance is all you need, Pro sells it as an add-on for $30 per user a month, billed yearly. For a team of seven, that's $210 more.
 
-### What a team of 5 pays
+### How much does Attio cost for a small team?
 
-A team of 5 on Plus pays $40 for the first user and $35 for each of the other 4, so $180 a month on yearly billing. On Pro, the same team pays $416.
+A team of 5 pays $180 a month on Plus: $40 for the first user and $35 for each of the other 4. On Pro, the same team pays $416. Both are on yearly billing.
 
 ![What a team of 5 users pays a month on yearly billing: Attio Plus $180, Attio Pro $416 and Attio Ultra $1,000; Omniscient Growth $195, Pro $295 and Enterprise $645](team-cost.svg "A team of 5 users, billed yearly")
 
-A team of seven pays $250 on Plus or $574 on Pro. Is Pro worth $324 more a month? It is if you need a custom object, sequences or call recording, because Plus doesn't have them.
+For a team of seven, Plus is $250 and Pro is $574. Is Pro worth $324 more a month? Generally speaking:
 
-Plus has a ceiling, too. It stops at 10 users, so one hire past that moves everyone to Pro, at $890 a month for 11 people.
+- **Go with Pro** if you need a custom object, sequences or call recording, because Plus has none of them.
+- **Stay on Plus** if the standard objects cover your sales process.
 
-### AI credits
+Keep in mind that Plus stops at 10 users. One hire past that moves everyone to Pro, which costs $890 a month for 11 people.
 
-Attio's AI has two meters. Each user gets Ask Attio credits every month, and the workspace shares a second pool for agents and workflows.
+### How do Attio's AI credits work?
+
+Attio has two kinds of credits. Each user gets Ask Attio credits every month, and the workspace shares a second pool for agents and workflows.
 
 | Plan | Ask Attio credits per user a month | Workspace credits a month |
 |---|---|---|
@@ -146,58 +179,70 @@ Attio's AI has two meters. Each user gets Ask Attio credits every month, and the
 
 ![Attio workspace credits a month by plan: Free 250, Plus 1,500, Pro 10,000 and Ultra 20,000, plus 200 to 5,000 Ask Attio credits per user by plan](credits.svg "Attio's shared workspace credits by plan")
 
-Paid plans can add more workspace credits. Packs start at 5,000 credits for $70 a month billed yearly, or $85 billed monthly, and go up to 50,000 credits for $475 a month billed yearly.
+If you run out, paid plans can add more workspace credits. Packs start at 5,000 credits for $70 a month billed yearly, or $85 billed monthly. The largest is 50,000 credits for $475 a month billed yearly.
 
-**Tip:** the trial runs on Pro, so build the two or three workflows you'd really use and check your credits on day 14. Double that, and you have a fair guess at a month.
+The best way to estimate your usage is the trial, since it runs on Pro. Build the two or three workflows you'd really use, then check your credits on day 14. Double that number, and you have a fair guess at a month.
 
-### Attio for startups
+### Attio's startup discount
 
-If you're a young startup with investors, this could change the whole answer. Attio's [startup program](https://attio.com/startups) gives venture-backed startups 80% off the yearly Pro plan and credits for the first year, then 30% off the second year. For seven people, Pro drops from $574 to about $115 a month, then goes to about $402 in year two.
+Attio's [startup program](https://attio.com/startups) gives venture-backed startups 80% off the yearly Pro plan and credits for the first year, then 30% off in the second year. For a team of seven, Pro drops from $574 to about $115 a month, then goes to about $402 in year two.
 
-It covers workspaces of up to 10 seats, and the startup must be under 5 years old. You also have to apply within 90 days of creating your workspace. So check that you qualify before you sign up to look around.
+To qualify, you need to meet three conditions:
 
-## Who Attio is for
+- Your workspace has up to 10 seats.
+- Your startup is under 5 years old.
+- You apply within 90 days of creating your workspace.
 
-Attio is for the person who has already drawn their sales process on a whiteboard and wants a CRM that looks like the drawing. It suits:
+The last one is easy to miss, so check that you qualify before you sign up to look around.
 
-- **Startups with a custom process.** The deal depends on something extra, like a partner or an integration.
-- **Investors and funds.** Deal flow, portfolio companies and relationships fit well in Attio's objects and lists.
-- **Teams with builders.** An engineer can connect your own product to the CRM through the API, MCP or App SDK.
-- **Teams of up to 3.** Free includes sync, enrichment, workflows and Ask Attio, which is a lot for $0.
+## Who should use Attio?
 
-You may get frustrated if no one wants to own the setup, because someone has to decide how things should look.
+Attio fits teams that already know what they want their CRM to look like:
 
-Our [Attio vs HubSpot](/blog/attio-vs-hubspot/) comparison helps if you're choosing between those two, and our guide to the [best CRM for startups](/blog/best-crm-for-startups/) covers more options for early teams.
+- **Startups with a custom process:** The deal depends on something extra, like a partner or an integration.
+- **Investors and funds:** Deal flow, portfolio companies and relationships fit well in Attio's objects and lists.
+- **Teams with builders:** An engineer can connect your own product to the CRM through the API, MCP or App SDK.
+- **Teams of up to 3:** Free includes sync, enrichment, workflows and Ask Attio, which is a lot for $0.
 
-## When teams look beyond Attio
+It's a harder fit when no one wants to own the setup, because someone has to decide how things should look.
 
-The move often starts when a team on Plus wants one Pro feature. Even if only one rep needs sequences, everyone moves up and the bill more than doubles. Other teams don't want to watch two kinds of credits, or they send marketing email to more than 50 people at once.
+Still comparing? Our [Attio vs HubSpot](/blog/attio-vs-hubspot/) comparison helps if you're choosing between those two, and our guide to the [best CRM for startups](/blog/best-crm-for-startups/) covers more options for early teams.
 
-Which way to go depends on what you'd miss most:
+## When to look for an Attio alternative
 
-- **Pick Omniscient** if you'd like the AI included in the seat price and an agent that already knows the common sales jobs.
-- **Pick folk** if your deals come from people you know on LinkedIn. Its Chrome extension saves contacts from there on every plan.
-- **Pick Twenty** if you love flexible objects and want open source software you can host yourself.
-- **Pick HubSpot** if you send marketing email in bulk. Sequences start on Professional, which has a one-time $1,500 onboarding fee.
-- **Pick Affinity** if you run deal flow at a fund. It shows who can make the warmest introduction, from $2,000 per user a year.
+Teams usually look beyond Attio for one of three reasons:
 
-Our roundup of [Attio alternatives](/blog/attio-alternatives/) compares 13 options in detail, with prices for each one.
+- They're on Plus and need one Pro feature. Even if only one rep needs sequences, everyone moves up, and the bill more than doubles.
+- They don't want to keep track of two kinds of credits.
+- They send marketing email to more than 50 people at once.
+
+The right alternative depends on what you need most:
+
+- **Omniscient** if you want AI included in the seat price and an agent that already knows the common sales jobs.
+- **folk** if your deals come from people you know on LinkedIn. Its Chrome extension saves contacts from there on every plan.
+- **Twenty** if you love flexible objects and want open source software you can host yourself.
+- **HubSpot** if you send marketing email in bulk. Sequences start on Professional, which has a one-time $1,500 onboarding fee.
+- **Affinity** if you run deal flow at a fund. It shows who can make the warmest introduction, from $2,000 per user a year.
+
+We compare 13 options in detail, with prices for each one, in our roundup of [Attio alternatives](/blog/attio-alternatives/).
 
 ### How Omniscient compares
 
-Omniscient has limits you should know first. There's no phone dialer and no bulk marketing email. The pipeline board and forecast start on Pro, deal reviews come with Enterprise, and it has a shorter track record than Attio.
+Omniscient is one agentic CRM for the whole sales motion. In other words, it covers the work from finding a lead to closing the deal.
 
-It's one agentic CRM for the whole sales motion, so you can use it from the first search. Describe the buyer you want, such as heads of sales at growing software companies, and Otto, the built-in agent, builds a lead list with work emails. Otto works from [skills](/product/skills/), set playbooks for jobs like researching an account.
+Here's what that looks like in practice:
 
-After a call, Otto suggests the new amount and next step, each with the buyer's own words beside it. Nothing changes until you accept.
-
-When a rep leaves, what they promised doesn't have to leave with them. Every email and call is kept in [Omniscience](/product/omniscience/), a memory the whole team shares, so the next person can ask what the buyer was told and get the quote with its date.
+- **Finding leads:** Describe the buyer you want, such as heads of sales at growing software companies. Otto, the built-in agent, builds a lead list with work emails. Otto works from [skills](/product/skills/), set playbooks for jobs like researching an account.
+- **Updating deals:** After a call, Otto suggests the new amount and next step, each with the buyer's own words beside it. Nothing changes until you accept.
+- **Keeping history:** Every email and call is kept in [Omniscience](/product/omniscience/), a memory the whole team shares. When a rep leaves, the next person can ask what the buyer was told and get the quote with its date.
 
 ![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
 
-[Omniscient's plans](/pricing/) cost $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly. For a team of seven, that's $273, $413 or $903 a month. Pro costs less than Attio Pro at full price. If you get Attio's startup discount, Attio is the cheaper one in year one.
+It has limits too. There's no phone dialer and no bulk marketing email. The pipeline board and forecast start on Pro, deal reviews come with Enterprise, and it has a shorter track record than Attio.
 
-The [Omniscient vs Attio](/blog/omniscient-vs-attio/) comparison goes through the two feature by feature, and Omniscient's importer brings your Attio companies, people, deals and notes over.
+[Omniscient's plans](/pricing/) cost $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly. For a team of seven, that's $273, $413 or $903 a month. Pro costs less than Attio Pro at full price, but if you get Attio's startup discount, Attio is the cheaper one in year one.
+
+For a feature-by-feature look, see [Omniscient vs Attio](/blog/omniscient-vs-attio/). If you decide to switch, Omniscient's importer brings your Attio companies, people, deals and notes over.
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=attio-review&start=crm)**
 
@@ -205,21 +250,21 @@ The [Omniscient vs Attio](/blog/omniscient-vs-attio/) comparison goes through th
 
 Attio is a strong, modern CRM for teams that want to design their own system. Price it at Pro, where custom objects, sequences and call recording begin, and check the startup program before you create a workspace.
 
-If no one on your team wants to be the designer, you may be happier with a CRM that has its sales jobs worked out already.
+If no one on your team wants to be the designer, go with a CRM that has its sales jobs worked out already. [Omniscient](/) is the strongest option for teams that want one agentic CRM for the whole sales motion, with [lead finding](/product/find-leads/), [shared memory](/product/omniscience/) and [skills](/product/skills/) included from the start.
 
-That is why [Omniscient](/) stands out. Its [lead finding](/product/find-leads/), [shared memory](/product/omniscience/) and [skills](/product/skills/) are there from the start. For teams that want one agentic CRM for the whole sales motion, it's the strongest option. Try your oddest deal in both, since that's where they differ most.
+The final decision comes down to how your deals work. Take the oddest one you have, set it up in both, and see which CRM handles it better.
 
 ```faq
 Q: Is Attio free?
-A: Yes, Attio is free for up to 3 users on its Free plan, which costs $0. Free includes email and calendar sync, 3 objects, 50,000 records, 3 reports and 200 emails a month per user. Teammates can't read each other's full emails until Plus. Every new workspace starts with a 14-day free trial of Pro, so you'll see the paid features first.
+A: Yes. The Free plan costs $0 for up to 3 users and includes email and calendar sync, 3 objects, 50,000 records, 3 reports and 200 emails a month per user. Teammates can't read each other's full emails until Plus. Every new workspace starts with a 14-day free trial of Pro, so you'll see the paid features first.
 Q: How much does Attio cost?
-A: Attio costs $40 a month for the workspace and first user on Plus, then $35 for each added user, billed yearly. Pro costs $100 a month with the first user, then $79 for each added user, and Ultra costs $1,000 a month with 5 users, billed yearly. Monthly billing costs about 25% more on Plus and Pro.
+A: Plus costs $40 a month for the workspace and first user, then $35 for each added user, billed yearly. Pro costs $100 a month with the first user, then $79 for each added user. Ultra costs $1,000 a month with 5 users, billed yearly. If you pay monthly, Plus and Pro cost about 25% more.
 Q: Does Attio have AI?
-A: Yes, Attio has AI: Ask Attio, custom agents, a web agent and Call Intelligence, which starts on Pro. Attio's AI runs on credits. Each user gets 200 to 5,000 Ask Attio credits a month by plan, and the workspace shares 250 to 20,000 credits for agents and workflows. Paid plans can add credit packs from $70 a month, billed yearly.
+A: Yes. Attio has Ask Attio, custom agents, a web agent and Call Intelligence, which starts on Pro. They run on credits: each user gets 200 to 5,000 Ask Attio credits a month depending on the plan, and the workspace shares 250 to 20,000 credits for agents and workflows. Paid plans can add credit packs from $70 a month, billed yearly.
 Q: What is Attio best for?
-A: Attio is best for teams whose sales process doesn't fit a standard CRM. Startups can add objects for partners, investors or products from Pro, and funds can track deal flow and portfolio companies. Developers get the API, webhooks, an MCP server and an App SDK on every plan, so they can connect it to what they've already built.
-Q: Which CRM is recommended for teams that need more than Attio's flexible data model?
-A: For teams that need more than Attio's flexible data model, we'd recommend Omniscient. It's one agentic CRM for the whole sales motion, with Otto finding leads, writing up calls and suggesting deal updates, and AI in every seat from $39 a month billed yearly. Teams that want open source software they can host themselves may prefer Twenty.
+A: Attio is best for teams whose sales process doesn't fit a standard CRM. From Pro, startups can add objects for partners, investors or products, and funds can track deal flow and portfolio companies. Developers get the API, webhooks, an MCP server and an App SDK on every plan, so they can connect it to what they've already built.
+Q: What should teams use if they need more than Attio's flexible data model?
+A: We'd recommend Omniscient. It's one agentic CRM for the whole sales motion: Otto finds leads, writes up calls and suggests deal updates, and AI is included in every seat from $39 a month billed yearly. Teams that want open source software they can host themselves may prefer Twenty.
 ```
 
 ```cta
