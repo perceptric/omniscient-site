@@ -63,7 +63,7 @@ These make copy sound machine-written. Never start a sentence with: Interestingl
 
 ## 4. Plain, warm, professional
 
-Write like a friendly expert helping a smart friend pick a CRM over coffee. The reader should feel welcome and helped, never sold to or talked down to. Warm never means casual: no slang, no jokes about people or products, no hype. Warm also means interesting: follow one example team through the post, compare new ideas to everyday things, and turn prices into the reader's own numbers. The full list is "Make articles interesting to read" in the root `CLAUDE.md`.
+Write like a friendly expert helping a smart friend pick a CRM over coffee. The reader should feel welcome and helped, never sold to or talked down to. Warm never means casual: no slang, no jokes about people or products, no hype. Warm also means interesting: start from problems every sales team knows, compare new ideas to everyday things, and turn prices into the reader's own numbers. Keep examples general and about "you". Never follow an invented company in a named city or niche trade, and never write that an example is made up. The full list is "Make articles interesting to read" in the root `CLAUDE.md`.
 
 - **8th grade words.** Pick the everyday word: "use" for "utilize", "help" for "facilitate", "buy" for "purchase", "about" for "approximately". Explain a term the first time it shows up ("an API, the way two apps talk to each other").
 - **Mix sentence lengths.** Most sentences stay under 20 words. Mix short ones with a few longer ones that explain why, so the post flows. One idea per sentence.
@@ -111,7 +111,7 @@ Then compare the polished post with the copy you saved, so no price or limit cha
 
 ## Review pass
 
-Run `python3 .claude/skills/blog-voice/scripts/audit_post.py <slug>` first. It finds template openings, drawbacks with no consequence, wrong lengths and sentences copied from another post. It can't tell whether a line is true or worth reading, so you still do the rest by hand.
+Run `python3 .claude/skills/blog-voice/scripts/audit_post.py <slug>` first. It finds notes that say an example is made up, niche stories, template openings, drawbacks with no consequence, wrong lengths and sentences copied from another post. It can't tell whether a line is true or worth reading, so you still do the rest by hand.
 
 Before you finish, read the first two sentences of every section. If a reader could guess them without opening the post, add an example, a number or the honest catch.
 

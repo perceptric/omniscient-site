@@ -28,14 +28,14 @@ Write `docs/blog-claims/<slug>.json` while you draft. One entry can cover severa
   "claims": [
     { "id": "plans", "claim": "Essentials costs $35 a user billed yearly, or $49 monthly", "status": "supported", "evidence": "https://www.close.com/pricing" },
     { "id": "team-essentials", "claim": "A team of 5 pays $175 on Essentials", "status": "math", "evidence": "5 x $35 = $175" },
-    { "id": "calls", "claim": "Each rep makes 40 calls a day", "status": "example", "evidence": "The made-up Denver team; the post says so" }
+    { "id": "calls", "claim": "Each rep makes 40 calls a day", "status": "example", "evidence": "A sample workload for the math, worded as 'if you make 40 calls a day'" }
   ]
 }
 ```
 
 - **supported:** the page says it, at the scope you're claiming. If the source covers less, narrow the sentence.
 - **math:** worked out from supported figures, with the sum written down.
-- **example:** a detail of the made-up team. The post says it's made up the first time it appears.
+- **example:** a sample size or workload used for math. Word it as "if", "say" or "for a team of five", so it never reads as a real customer. The post never says it's made up.
 - **unsupported** or **uncertain:** take it out, narrow it, or find its source. The check fails until you do.
 
 Log claims without figures too, when a buyer would act on them ("everyone shares one plan", "calls stop at the limit").

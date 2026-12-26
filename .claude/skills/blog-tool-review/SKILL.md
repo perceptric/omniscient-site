@@ -48,7 +48,7 @@ Picture a rep with 40 names to call before lunch. On Growth, the Power Dialer wo
 - **Rating:** the ```rating block only when docs/blog-prices.md lists a score for the tool. Otherwise leave it out. Never invent or round up a score.
 - **Overview** (70 to 130 words, 1 to 3 short paragraphs). It has four jobs, in any order that reads well:
   - Say what the tool is, with the category keyword, in the first two sentences.
-  - Show one job from start to finish, so the reader can picture using it: one lead, one call, one deal.
+  - Show one job from start to finish, so the reader can picture using it: one lead, one call, one deal. Use a moment any sales team knows, told as "you" or "a rep". No named characters, cities or niche trades.
   - Say who would love it, and who would get annoyed with it.
   - Compare it with another tool on the list by name, when there's a real difference in price, plan or approach.
   - Start each overview differently: a moment the reader knows, a first impression, an everyday comparison, or the one thing that sets the tool apart. Never "[Tool] is a strong [category] for [roles] who [job]", because twelve of those in a row read like a form.

@@ -49,7 +49,9 @@ Headings stay plain (see the rule above). The interest goes in the text under th
 
 - **Open with the reader's goal and what's at stake.** Say what they want and what happens without it, then list what they'll be able to do by the end ("By the end of this guide, you'll know how to...").
 - **Answer first, then add the interesting part.** Start each section with a straight answer, then give the catch, the reason or the exception.
-- **Follow one example the whole way.** Pick one realistic reader, such as a three-lawyer family firm in Tucson, and bring them back in most sections. Say it's made up the first time.
+- **Write about problems every reader has had.** Talk to "you" and "your team", and use moments any sales team knows: a follow-up nobody sent, notes that never reached the CRM, a deal that went silent, a forecast built on guesses, a bill that jumps with the next hire.
+- **No stories about a made-up company.** Don't invent a team in a named city or a niche trade (nonprofits, museums, pharmacies, roofers, churches) and follow it through the post. Readers skip what isn't about them. For math, a plain team size is enough: "A team of five pays $195 a month."
+- **Never say an example is made up.** No "they're made up", "we invented them" or "the prices are real". If a line needs that note, rewrite it so it's about the reader. The same goes for the opposite: never present an invented person, customer, quote or result as real.
 - **Get inside someone's head.** Write out the questions their customer is silently asking, in that person's own words: "Can I afford this? Will they call me back?"
 - **Compare new ideas to everyday things.** One short comparison per hard idea is plenty: "A backlink works a bit like a referral from another lawyer."
 - **Ask the reader's next question for them.** A line like "So how do you pick the first page?" carries people from one section to the next. Use it a few times per article.
@@ -65,6 +67,7 @@ Interest never comes from made-up facts, quotes, clients or results. It also doe
 | Flat | Interesting |
 |---|---|
 | Reviews are important for local rankings. | Two firms sit side by side on the map. One has 4 reviews and the other has 60. Which one would you call first? |
+| Reps forget to follow up. | The call went well and you said you'd send pricing. Then two more calls came in. It's Thursday, and the email still isn't written. |
 | SEO takes several months. | Plan for several months. That's hard when the bill arrives every month, so agree now on what you'll check at day 30, 60 and 90. |
 | Practice area pages should be detailed. | Someone facing a custody hearing wants to know what happens next. Tell them, in order, and your page has already helped. |
 

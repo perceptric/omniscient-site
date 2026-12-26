@@ -47,6 +47,18 @@ def bullets(s):
     return re.findall(r"(?m)^- (.+)$", s or "")
 
 
+DISCLOSURE = re.compile(r"\bmade[- ]up\b|\bmade (?:him|her|them|it|this|these|this \w+) up\b|\bwe invented\b|\b(?:is|are|he's|she's|they're|it's) invented\b|\bfiction(?:al)?\b|\bfictitious\b|\bimaginary\b|\bhypothetical\b|\bexists? only in this\b|\b(?:prices?|limits?|numbers?)[^.]{0,40}\b(?:is|are) real\b|\bteam we'll follow\b|\bwe'll follow\b", re.I)
+NICHE = re.compile(r"\b(?:non-?profits?|charit(?:y|ies)|donors?|food banks?|museums?|church(?:es)?|schools?|dent(?:al|ists?)|pharmac(?:y|ies|ists?)|clinics?|vets?|hotels?|restaurants?|cafes?|baker(?:y|ies)|bars|gyms?|studios?|roof(?:s|ers?|ing)?|heat pumps?|freight|shippers?|trucking|lanes?|warehouse(?:s)?|racking|boat builders?|labs?|e-bikes?|pest control|solar|architects?|renovations?|landlords?|supermarkets?|kitchens?|salons?|breweries|florists?|weddings?)\b", re.I)
+CITY = re.compile(r"\b(?:Glasgow|Leeds|Vancouver|Rotterdam|Berlin|Dublin|Tallinn|Portland|Lyon|Helsinki|Oslo|Zurich|Phoenix|Melbourne|Calgary|San Diego|Bristol|Dallas|Toronto|Montreal|Nairobi|Tampa|Lisbon|Austin|Ottawa|Nashville|Denver|Raleigh|Geneva|Manchester|Atlanta|Warsaw|Salt Lake City|Prague|Boston|Copenhagen|Chicago|Brisbane|Barcelona|Seattle|Milwaukee|London|Tucson)\b")
+PEOPLE = re.compile(r"\b(?:Maya|Orla|Diego|Priya|Nina|Leo|Dana|Omar|Elena|Jonas|Ravi|Lena|Carla|Theo|Aisha|Ines|Rosa|Noah|Emma|Zoe|Nora|Felix|Iris|Owen|Ruth|Milo)\b")
+
+
+def prose(b):
+    """The words a reader reads: no image lines, link targets or tree and tools blocks."""
+    b = re.sub(r"```(?:tools|tree|rating)\n.*?```", "", b, flags=re.S)
+    return re.sub(r"\]\([^)]*\)", "]", re.sub(r"(?m)^!\[.*$", "", b))
+
+
 def sentences(md):
     md = re.sub(r"```.*?```", "", body(md), flags=re.S)
     for x in re.split(r"(?<=[.!?])\s+|\n", plain(md)):
@@ -73,6 +85,13 @@ def audit(slug, md, everywhere):
                 out.append(f"FAQ answer is {words(a)} words (40 to 70): {a[:50]}")
     for m in BANNED.finditer(re.sub(r"\]\([^)]*\)", "]", b)):
         out.append(f"banned wording: {m.group(0)!r}")
+    text = prose(md)
+    for m in DISCLOSURE.finditer(text):
+        out.append(f"says an example is made up, or follows a team: {m.group(0)!r}")
+    for label, rx in (("niche story", NICHE), ("named city", CITY), ("named character", PEOPLE)):
+        hits = [m.group(0).lower() for m in rx.finditer(text)]
+        if hits:
+            out.append(f"{label}: " + ", ".join(f"{h} x{hits.count(h)}" for h in sorted(set(hits))))
     if STOCK.search(b):
         out.append(f"stock phrases: {len(STOCK.findall(b))}")
     if kind in LISTS:
