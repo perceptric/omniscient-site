@@ -130,7 +130,7 @@ Ratings: only the Capterra scores already in our posts (listed under each tool).
 
 ## Nutshell (nutshell.com/pricing)
 - 14-day free trial, no credit card.
-- Foundation: $13/user/month; Growth: $25/user/month; Pro: $42/user/month; Business: $59/user/month (no billing label on the headline figures)
+- Billed annually or monthly, per user a month: Foundation $13 or $19; Growth $25 or $32; Pro $42 or $49; Business $59 or $67; Enterprise $79 or $89 (re-read December 26, 2026)
 
 ## Less Annoying CRM (lessannoyingcrm.com/pricing)
 - One plan: $15/user/month. 30-day free trial, no credit card.

@@ -84,7 +84,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Core category job, linked to its product page]
 - [Core category job, linked]
-- [Only-Omniscient strength, e.g. [Answers with the quote behind each fact](/product/ask-otto/)]
+- [Only-Omniscient strength, e.g. [Answers with the quote behind each fact](/product/ask-ai/)]
 - [Only-Omniscient strength, e.g. [Skills keep every rep's work consistent](/product/skills/)]
 - [Only-Omniscient strength, e.g. [New leads with work emails in every seat](/product/find-leads/)]
 
@@ -101,6 +101,6 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ~~~
 
 - Overview: use the value line, and say what Omniscient doesn't do before the reader reaches the pros. Saying it early makes the rest easier to believe.
-- 5 pros: the first 2 cover the category job, the last 3 cover what only Omniscient does. Link each to its product page (/product/omniscience/, /product/ask-otto/, /product/skills/, /product/find-leads/, /product/meetings/, /product/email-sync/, /product/clean-data/, /product/workflows/, /pricing/).
+- 5 pros: the first 2 cover the category job, the last 3 cover what only Omniscient does. Link each to its product page (/product/omniscience/, /product/ask-ai/, /product/skills/, /product/find-leads/, /product/meetings/, /product/email-sync/, /product/clean-data/, /product/workflows/, /pricing/).
 - 2 cons that would change a buyer's mind, from "Honest trade-offs you may use" in the omniscient-positioning skill. "Not a standalone X tool" is a compliment dressed as a con, so leave it out.
 - Facts and prices come only from the omniscient-positioning skill, checked against /pricing/ on the day you write. There is no Free plan. Every plan has a 14-day free trial with no card.

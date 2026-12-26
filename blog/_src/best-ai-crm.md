@@ -449,8 +449,8 @@ folk is a dedicated AI CRM designed for founders, agencies and partnership teams
 
 **Pricing**
 
-- Standard: [$24/user/month](https://www.folk.app/pricing)
-- Premium: $48/user/month
+- Standard: [$24/user/month billed annually](https://www.folk.app/pricing)
+- Premium: $48/user/month billed annually
 - Enterprise: from $80/user/month billed annually
 
 ## 14 Best AI CRMs in 2027: Recap Table
@@ -470,7 +470,7 @@ monday CRM | monday.com | Lead Sourcing Agent | [$12/seat/month billed annually]
 Pipedrive | pipedrive.com | Nova meeting briefs | [See pricing](https://www.pipedrive.com/en/pricing)
 Freshsales | freshsales.io | Freddy AI intent scores | [$9/user/month billed annually](https://www.freshworks.com/crm/pricing/)
 Close | close.com | Built-in calling with AI | [$9/month billed annually](https://www.close.com/pricing)
-folk | folk.app | LinkedIn capture with AI fields | [$24/user/month](https://www.folk.app/pricing)
+folk | folk.app | LinkedIn capture with AI fields | [$24/user/month billed annually](https://www.folk.app/pricing)
 ```
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-crm&start=crm)**

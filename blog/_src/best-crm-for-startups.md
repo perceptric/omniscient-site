@@ -332,8 +332,8 @@ folk is a strong CRM for startup founders and small sales teams who find clients
 
 **Pricing**
 
-- Standard: [$24/user/month](https://www.folk.app/pricing)
-- Premium: $48/user/month
+- Standard: [$24/user/month billed annually](https://www.folk.app/pricing)
+- Premium: $48/user/month billed annually
 - Enterprise: from $80/user/month billed annually
 
 ### 10. Salesflare
@@ -466,7 +466,7 @@ Zoho CRM | zoho.com | 4.3/5 | Free plan for 3 users | [See pricing](https://www.
 Salesforce | salesforce.com | 4.4/5 | Editions for complex sales | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 monday CRM | monday.com | 4.7/5 | Boards with AI agents | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)
 Close | close.com | 4.7/5 | Built-in calling, email and SMS | [$9/month billed annually](https://www.close.com/pricing)
-folk | folk.app | 4.5/5 | LinkedIn extension and assistants | [$24/user/month](https://www.folk.app/pricing)
+folk | folk.app | 4.5/5 | LinkedIn extension and assistants | [$24/user/month billed annually](https://www.folk.app/pricing)
 Salesflare | salesflare.com | 4.7/5 | Fills itself in from email | [$29/user/month billed annually](https://salesflare.com/pricing)
 Copper | copper.com | 4.4/5 | Works inside Google Workspace | [$23/seat/month billed annually](https://www.copper.com/pricing)
 Streak | streak.com | 4.5/5 | Pipelines inside Gmail | [$49/user/month billed annually](https://www.streak.com/pricing)

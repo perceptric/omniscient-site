@@ -205,8 +205,8 @@ folk is a strong CRM for founders whose deals come from their network and Linked
 
 **Pricing**
 
-- Standard: [$24/user/month](https://www.folk.app/pricing)
-- Premium: $48/user/month
+- Standard: [$24/user/month billed annually](https://www.folk.app/pricing)
+- Premium: $48/user/month billed annually
 - Enterprise: from $80/user/month billed annually
 
 ### 6. Close
@@ -442,7 +442,7 @@ Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales
 HubSpot | hubspot.com | 4.5/5 | Free CRM with no expiry | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Attio | attio.com | Not rated | Objects you design yourself | [$40/month, then $35/user/month billed annually](https://attio.com/pricing)
 Pipedrive | pipedrive.com | 4.5/5 | Nova meeting briefs on every plan | [See pricing](https://www.pipedrive.com/en/pricing)
-folk | folk.app | 4.5/5 | LinkedIn extension and reminders | [$24/user/month](https://www.folk.app/pricing)
+folk | folk.app | 4.5/5 | LinkedIn extension and reminders | [$24/user/month billed annually](https://www.folk.app/pricing)
 Close | close.com | 4.7/5 | Built-in calling, email and SMS | [$9/month billed annually](https://www.close.com/pricing)
 Salesflare | salesflare.com | 4.7/5 | Fills itself in from email | [$29/user/month billed annually](https://salesflare.com/pricing)
 Lightfield | lightfield.com | Not rated | Capture and call recording | [Custom pricing, billed annually](https://lightfield.com/pricing)

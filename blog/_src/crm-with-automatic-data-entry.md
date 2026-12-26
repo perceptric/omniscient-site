@@ -303,8 +303,8 @@ folk is a widely used AI CRM that helps founders, agencies and partnership teams
 
 **Pricing**
 
-- Standard: [$24/user/month](https://www.folk.app/pricing)
-- Premium: $48/user/month
+- Standard: [$24/user/month billed annually](https://www.folk.app/pricing)
+- Premium: $48/user/month billed annually
 - Enterprise: from $80/user/month billed annually
 
 ### 9. Day AI
@@ -451,7 +451,7 @@ Attio | attio.com | Not rated | Enrichment on every plan | [$40/month with the f
 Pipedrive | pipedrive.com | 4.5/5 | Call updates you approve | [See pricing](https://www.pipedrive.com/en/pricing)
 Salesflare | salesflare.com | 4.7/5 | Contacts from email signatures | [$29/user/month billed annually](https://salesflare.com/pricing)
 Copper | copper.com | 4.4/5 | Capture inside Gmail | [$23/seat/month billed annually](https://www.copper.com/pricing)
-folk | folk.app | 4.5/5 | WhatsApp, email and calendar sync | [$24/user/month](https://www.folk.app/pricing)
+folk | folk.app | 4.5/5 | WhatsApp, email and calendar sync | [$24/user/month billed annually](https://www.folk.app/pricing)
 Day AI | day.ai | Not rated | Customer Memory for agents | [$24/agent/month billed annually](https://day.ai/pricing)
 Lightfield | lightfield.com | Not rated | Slack captured with email | [Custom pricing, billed annually](https://lightfield.com/pricing)
 Clarify | clarify.ai | Not rated | Free call recorder, unlimited seats | [$40/month for the workspace, billed annually](https://www.clarify.ai/pricing)

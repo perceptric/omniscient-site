@@ -349,10 +349,10 @@ Nutshell is a practical sales CRM for small businesses that want their pipeline 
 
 **Pricing**
 
-- Foundation: [$13/user/month](https://www.nutshell.com/pricing)
-- Growth: $25/user/month
-- Pro: $42/user/month
-- Business: $59/user/month
+- Foundation: [$13/user/month billed annually](https://www.nutshell.com/pricing)
+- Growth: $25/user/month billed annually
+- Pro: $42/user/month billed annually
+- Business: $59/user/month billed annually
 
 ### 11. Copper
 
@@ -410,8 +410,8 @@ folk is a dedicated relationship CRM designed for founders whose deals start in 
 
 **Pricing**
 
-- Standard: [$24/user/month](https://www.folk.app/pricing)
-- Premium: $48/user/month
+- Standard: [$24/user/month billed annually](https://www.folk.app/pricing)
+- Premium: $48/user/month billed annually
 - Enterprise: from $80/user/month billed annually
 
 ### 13. Twenty
@@ -454,9 +454,9 @@ Close | close.com | 4.7/5 | Calling and SMS built in | [$9/month billed annually
 Salesflare | salesflare.com | 4.7/5 | Capture plus email campaigns | [$29/user/month billed annually](https://salesflare.com/pricing)
 Freshsales | freshsales.io | 4.5/5 | Low starting seat price | [$9/user/month billed annually](https://www.freshworks.com/crm/pricing/)
 monday CRM | monday.com | 4.7/5 | Sales on project boards | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)
-Nutshell | nutshell.com | Not rated | Free migration during the trial | [$13/user/month](https://www.nutshell.com/pricing)
+Nutshell | nutshell.com | Not rated | Free migration during the trial | [$13/user/month billed annually](https://www.nutshell.com/pricing)
 Copper | copper.com | 4.4/5 | A CRM inside Gmail | [$23/seat/month billed annually](https://www.copper.com/pricing)
-folk | folk.app | 4.5/5 | LinkedIn capture for founders | [$24/user/month](https://www.folk.app/pricing)
+folk | folk.app | 4.5/5 | LinkedIn capture for founders | [$24/user/month billed annually](https://www.folk.app/pricing)
 Twenty | twenty.com | Not rated | Open source, free to self-host | [$9/user/month billed annually](https://twenty.com/pricing)
 ```
 

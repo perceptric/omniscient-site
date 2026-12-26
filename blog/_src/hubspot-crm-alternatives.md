@@ -252,10 +252,10 @@ Nutshell is a practical HubSpot CRM alternative for small businesses that want t
 
 **Pricing**
 
-- Foundation: [$13/user/month](https://www.nutshell.com/pricing)
-- Growth: $25/user/month
-- Pro: $42/user/month
-- Business: $59/user/month
+- Foundation: [$13/user/month billed annually](https://www.nutshell.com/pricing)
+- Growth: $25/user/month billed annually
+- Pro: $42/user/month billed annually
+- Business: $59/user/month billed annually
 
 ### 8. Close
 
@@ -423,7 +423,7 @@ Zoho CRM | zoho.com | Not rated | Free edition for 3 users | [$14/user/month bil
 monday CRM | monday.com | Not rated | Sales on monday.com boards | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)
 Freshsales | freshsales.io | Not rated | Phone, email and chat | [$9/user/month billed annually](https://www.freshworks.com/crm/pricing/)
 EngageBay | engagebay.com | Not rated | Marketing and sales together | [$13.79/user/month billed annually](https://www.engagebay.com/pricing)
-Nutshell | nutshell.com | Not rated | AI call and meeting summaries | [$13/user/month](https://www.nutshell.com/pricing)
+Nutshell | nutshell.com | Not rated | AI call and meeting summaries | [$13/user/month billed annually](https://www.nutshell.com/pricing)
 Close | close.com | Not rated | Built-in calling and Power Dialer | [$9/month billed annually](https://www.close.com/pricing)
 Salesflare | salesflare.com | Not rated | Automatic capture from your inbox | [$29/user/month billed annually](https://salesflare.com/pricing)
 Attio | attio.com | Not rated | Your own objects and fields | [$40/month, then $35/user/month billed annually](https://attio.com/pricing)

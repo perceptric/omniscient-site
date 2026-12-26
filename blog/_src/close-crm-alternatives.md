@@ -247,10 +247,10 @@ Nutshell is a practical Close CRM alternative for small businesses that want the
 
 **Pricing**
 
-- Foundation: [$13/user/month](https://www.nutshell.com/pricing)
-- Growth: $25/user/month
-- Pro: $42/user/month
-- Business: $59/user/month
+- Foundation: [$13/user/month billed annually](https://www.nutshell.com/pricing)
+- Growth: $25/user/month billed annually
+- Pro: $42/user/month billed annually
+- Business: $59/user/month billed annually
 
 ### 8. Salesflare
 
@@ -367,7 +367,7 @@ Pipedrive | pipedrive.com | Not rated | Clear pipeline board | [See pricing](htt
 Zoho CRM | zoho.com | Not rated | Blueprint process management | [Free, then see pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
 Freshsales | freshsales.io | Not rated | Phone, email and chat | [$9/user/month billed annually](https://www.freshworks.com/crm/pricing/)
 monday CRM | monday.com | Not rated | AI Outreach caller agent | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)
-Nutshell | nutshell.com | Not rated | Email marketing next to sales | [$13/user/month](https://www.nutshell.com/pricing)
+Nutshell | nutshell.com | Not rated | Email marketing next to sales | [$13/user/month billed annually](https://www.nutshell.com/pricing)
 Salesflare | salesflare.com | Not rated | Automatic capture from your inbox | [$29/user/month billed annually](https://salesflare.com/pricing)
 Attio | attio.com | Not rated | Your own objects and fields | [$40/month, then $35/user/month billed annually](https://attio.com/pricing)
 Copper | copper.com | Not rated | Works inside Gmail | [$23/seat/month billed annually](https://www.copper.com/pricing)

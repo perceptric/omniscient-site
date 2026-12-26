@@ -273,10 +273,10 @@ Nutshell is a practical Copper CRM alternative for small businesses that want th
 
 **Pricing**
 
-- Foundation: [$13/user/month](https://www.nutshell.com/pricing)
-- Growth: $25/user/month
-- Pro: $42/user/month
-- Business: $59/user/month
+- Foundation: [$13/user/month billed annually](https://www.nutshell.com/pricing)
+- Growth: $25/user/month billed annually
+- Pro: $42/user/month billed annually
+- Business: $59/user/month billed annually
 
 ### 9. Attio
 
@@ -369,7 +369,7 @@ Zoho CRM | zoho.com | Not rated | Blueprint process management | [Free, then see
 Salesflare | salesflare.com | Not rated | Automatic capture from your inbox | [$29/user/month billed annually](https://salesflare.com/pricing)
 Close | close.com | Not rated | Built-in calling and dialers | [$9/month billed annually](https://www.close.com/pricing)
 monday CRM | monday.com | Not rated | Projects next to deals | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)
-Nutshell | nutshell.com | Not rated | Email marketing next to sales | [$13/user/month](https://www.nutshell.com/pricing)
+Nutshell | nutshell.com | Not rated | Email marketing next to sales | [$13/user/month billed annually](https://www.nutshell.com/pricing)
 Attio | attio.com | Not rated | Your own objects and fields | [$40/month, then $35/user/month billed annually](https://attio.com/pricing)
 folk | folk.app | Not rated | LinkedIn capture with folkX | [$24/user/month billed annually](https://www.folk.app/pricing)
 Streak | streak.com | Not rated | Full CRM inside Gmail | [Free, then $49/user/month billed annually](https://www.streak.com/pricing)

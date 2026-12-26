@@ -64,4 +64,4 @@ Deal Room, proposals, the Library, Experiences, Contract Management, contracts, 
 
 ## Links
 
-/product/omniscience/, /product/ask-otto/, /product/skills/, /product/find-leads/, /product/meetings/, /product/email-sync/, /product/clean-data/, /product/workflows/, /product/knowledge/, /product/data-model/, /integrations/, /product/mcp/, /developers/, /for/founders/, /for/sales/, /for/marketing/, /for/customer-success/, /for/agencies/, /pricing/.
+/product/omniscience/, /product/ask-ai/, /product/skills/, /product/find-leads/, /product/meetings/, /product/email-sync/, /product/clean-data/, /product/workflows/, /product/knowledge/, /product/data-model/, /integrations/, /product/mcp/, /developers/, /for/founders/, /for/sales/, /for/marketing/, /for/customer-success/, /for/agencies/, /pricing/.
