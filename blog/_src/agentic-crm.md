@@ -11,17 +11,30 @@ summary: "What an agentic CRM is, how its agents work across a sale, how vendors
 
 # What Is an Agentic CRM? Definition, Examples and Best Tools
 
-A classic CRM only knows what someone found time to type. A buyer can tell you on Tuesday that they want a price for both offices before their June budget meeting, and on Thursday the CRM still shows one office and no date.
+An agentic CRM has AI agents that read your emails and calls, do the next piece of work and hand it to you for approval. A classic CRM only knows what someone found time to type.
 
-An agentic CRM closes that gap with AI agents. They read the emails and calls, do the next piece of work and hand it to you for approval.
+That gap shows up fast. A buyer can tell you on Tuesday that they want a price for both offices before their June budget meeting, and on Thursday a classic CRM still shows one office and no date.
 
-This guide explains what an agentic CRM is, how its four layers work, and how it differs from a classic CRM with AI. After that, we look at how vendors charge for agents and compare 6 tools, using a team of five for the math.
+Below, we explain the four layers of an agentic CRM and how vendors charge for agents, then compare 6 tools, using a team of five for the math.
 
 ## What is an agentic CRM?
 
 **An agentic CRM is a CRM where AI agents read every customer conversation and do the busy work of the sale, while people make the calls that matter.**
 
-The word "agentic" means the software can take several steps toward a goal. A chatbot can tell you what the buyer said about price. An agent can also prepare tomorrow's meeting, draft the follow-up and suggest a new close date for you to sign off.
+The word "agentic" means the software can take several steps toward a goal. A chatbot stops once it has answered you. An agent carries on to the next job:
+
+```graphic
+kind: cols
+# You ask: "What did the buyer say about price?"
+col: Chatbot | [= Answers]
++ Finds the line in the last call
+- You write the follow-up
+- You change the deal yourself
+col: Agent | [+ Does the work]
++ Finds the line in the last call
++ Drafts the follow-up for you to send
++ Suggests the new amount for you to accept
+```
 
 Many CRMs now have a chat box, so how do you tell the two apart? An agentic CRM has three things:
 
@@ -43,19 +56,43 @@ The layers are also useful during a trial. If the results disappoint you, check 
 
 An agent can't help with a deal if it never saw the call. The CRM has to sync your email, calendar and call notes to the right company, person and deal.
 
+In this Emails table from Omniscient, look at the Company column. Each thread is already matched to a customer, and nobody filed it by hand (the screenshots in this guide show a made-up company called Northwind):
+
+![The Emails table in Omniscient showing the latest threads, whether the last message was sent or received, and the company each belongs to](/assets/blog/product/emails-list.webp "Every thread is matched to a company")
+
 Here's a quick way to test it: have a buyer's message come in from a personal address, and see if it lands on their company's deal.
 
 ### 2. Skills: a fixed way to do each job
 
 If you ask two reps to write up a call, one may give you a full page and the other four words. A skill fixes that. It's a set of steps for one job, like a recipe card, so both write-ups cover who was there and what was promised.
 
+In Omniscient, skills sit in a library. Each card says what the skill does, so you know what you'll get before you run it:
+
+![Omniscient's skills library with Find leads, Research an account and Draft an email](/assets/blog/product/skills.webp "Three of the ready-made skills: Find leads, Research an account and Draft an email")
+
 ### 3. Agents: the ones doing the work
 
-The agent picks a skill, reads the memory and does the job. What you get back might be a lead list or an email that's ready to send. Read it before you use it, because an agent can mishear a call just as a new hire can.
+The agent picks a skill, reads the memory and does the job. What you get back might be a lead list or an email that's ready to send. Here, a rep asked for a reply with the price of 80 more seats, and got a full draft back:
+
+![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "The Draft an email skill at work. The email waits until the rep sends it.")
+
+Read it before you use it, because an agent can mishear a call just as a new hire can.
 
 ### 4. You: the final approval
 
-Let's say the agent suggests doubling a deal's amount. Next to the suggestion is what the buyer said: "Let's do both teams." If they meant it, you accept and the amount changes. If they were only thinking out loud, you skip it, and your forecast (your best guess at what will close) stays accurate.
+Let's say Otto, the agent in Omniscient, suggests doubling a deal's amount. Next to the suggestion is what the buyer said:
+
+```graphic
+kind: quote
+# Did the buyer mean it?
+who: Buyer | Demo call
+say: This would save my team a lot of time. ==Let's do both teams==, and I'll check the budget with finance.
+set: Amount | $18,000 | $36,000
+set: Next step | - | Ask about budget for both teams
+note: Example data
+```
+
+If they meant it, you accept and the amount changes. If they were only thinking out loud, you skip it, and your forecast (your best guess at what will close) stays accurate.
 
 ## Agentic CRM examples: what agents do on a deal
 
@@ -74,7 +111,24 @@ Here's what each step looks like:
 6. Review: Every morning, the agent flags the deals that need attention and tells you why.
 ```
 
-People still run the demo and judge how the buyer reacts to the price.
+For step 6, this is the kind of morning email you'd get. The numbers at the top tell you how many meetings, replies and deals need you today:
+
+![A morning digest email from Omniscient: two meetings today, three emails to answer and two deals that need attention](/assets/blog/product/morning-digest.webp "A daily digest from Omniscient")
+
+### What stays with you
+
+Each of these jobs has a part that an agent shouldn't do. People still run the demo and judge how the buyer reacts to the price:
+
+```graphic
+kind: table
+# Who does what on a deal
+Job | The agent | You
+Finding buyers | Builds the list from your description | [= Pick who to save]
+After a call | Writes notes and suggests changes | [= Accept or skip]
+The follow-up | Drafts it from the thread | [= Edit and send]
+The demo | Prepares a brief | [= Run it]
+The price | Finds what you offered before | [= Decide the discount]
+```
 
 ## Agentic CRM vs classic CRM with AI
 
@@ -117,15 +171,19 @@ Prices were checked on each vendor's own site in December 2026, except HubSpot's
 
 Omniscient is one agentic CRM for the whole sales motion. Otto, the built-in agent, finds new buyers, drafts follow-ups and answers questions from Omniscience, one shared memory of every customer conversation.
 
-It's especially useful when your calls run back to back and there's no time to write them up. Otto writes the notes for you and suggests a new close date, with the buyer's words beside it.
+It's especially useful when your calls run back to back and there's no time to write them up. Otto writes the notes for you. They're short enough to read between two calls: a summary, what you learned, and who does what next.
+
+![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a 30-minute Google Meet call")
+
+It also suggests changes to the deal, such as a new close date, with the buyer's words behind each one. In the panel on the right, the two suggestions sit under the fields they'd change:
+
+![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A check accepts the change, an X skips it")
 
 There are limits to know about. Omniscient has no phone dialer or bulk marketing email. The pipeline board and forecast start on Pro, and deal reviews come with Enterprise. It's also newer than Salesforce, with a shorter track record.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=agentic-crm&start=crm
 ```
-
-![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
 
 **Pros:**
 
@@ -150,6 +208,10 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ### 2. Attio
 
 Attio is an agentic CRM for teams that want to design their own agents. For example, if you want reps to call the best-fit leads first, you can describe how to score a lead in plain words, pick the AI model and run it on every record as a [custom agent](https://attio.com/platform/custom-agents).
+
+Its workflows show you each run step by step. This one starts when a record is created, then adds it to a list, and the history on the right shows that it used 1 credit:
+
+![An Attio workflow run that starts when a record is created, passes through a Switch step and adds the record to a list, with the run history showing 1 credit used](/assets/blog/attio-pricing/attio-workflow.webp "A finished workflow run, with its credit cost. Image: Attio help center")
 
 That control takes time, so someone on your team has to enjoy the work. If you'd rather start on Monday, Omniscient comes with skills for the common jobs.
 
@@ -205,7 +267,9 @@ Once your first Professional agent is on, teammates join for free. Attio, by com
 
 ### 4. Lightfield
 
-Lightfield has agents for both sides of a meeting: finding one and following up on it. It can build a list of likely buyers, write to them by email and LinkedIn, and record the first video call. Later, it flags the deal if it's at risk.
+Lightfield has agents for both sides of a meeting: finding one and following up on it. It can build a list of likely buyers, write to them by email and LinkedIn, and record the first video call. Later, it flags the deal if it's at risk. The list of target accounts is where that starts. Each account has a score, so reps can work from the top down:
+
+![The Lightfield app showing a Target accounts list with a score, status and contacts for each account, a sidebar with Up next, For review, Knowledge, Skills and Automations, and a weekly lookalike discovery adding new accounts](/assets/blog/lightfield-crm-review/lightfield-accounts.webp "Accounts scored and ready for outreach. Image: lightfield.com")
 
 It suits funded teams that do a lot of outreach. The plans begin with a sales call and a yearly bill, though. If you want to start this afternoon, try Day AI instead.
 
@@ -236,6 +300,10 @@ It suits funded teams that do a lot of outreach. The plans begin with a sales ca
 ```
 
 HubSpot keeps marketing and sales on one database, and its agents benefit from that. If someone fills in your demo form on Friday night, the Prospecting Agent can start a personal email to them before anyone is back on Monday. The rep can also see the form on the contact's record.
+
+An AI-written email looks like this in the sales workspace. The rep can regenerate it before pressing Start outreach:
+
+![HubSpot's sales workspace showing an AI-written outreach email for a contact, with an associated play, a regenerate button and a Start outreach button](/assets/blog/hubspot-crm-review/hubspot-prospecting.webp "An AI-written first email, ready for review. Image: HubSpot Knowledge Base")
 
 You'll find all of its agents in [Agent Hub](https://www.hubspot.com/products/artificial-intelligence).
 

@@ -508,3 +508,14 @@ Prices now come from docs/blog-prices.md (checked November 20 to 23). Ratings ar
 - copper-crm-alternatives: "More than 500 integrations" for Pipedrive had no source on file, so it's now "Marketplace of add-on apps". Six other posts still carry the figure.
 - Copper doesn't say what happens when an account passes its contact limit, so the post only says how many each plan holds.
 - Copper MCP for Claude is in private beta, by invitation, so the post leaves it out.
+
+## New pictures and worked examples in all 47 posts (2026-12-26)
+
+- The drawn Omniscient mockups are gone. Every Omniscient picture is now a screenshot of the real app in `assets/blog/product/`, with a made-up company called Northwind in it.
+- Sums in the new graphics are in each post's docs/blog-claims file (`graphic-math-*`). Sample data is under `sample-figures`.
+- `vendor-picture-figures` are numbers visible in a vendor's own help center picture, such as Attio's credits page. They're an example workspace, not a limit.
+- Omniscient's lead and email limits are per seat on /pricing/, so every post now says so.
+- close-crm-pricing: at $6.50 a day in calls and texts, the $100 limit is reached on working day 16, so it now says the fourth week.
+- ai-powered-crm-platforms: "One platform for five tools" for Lightfield didn't match the text under it, so it's now "CRM, recorder and sequencer in one".
+- Not checked: HubSpot's notetaker is listed from Starter in best-ai-crm and crm-with-automatic-data-entry, while omniscient-vs-hubspot says transcripts start on Professional. HubSpot's pricing page should settle it.
+- No product pictures yet, only homepages: Zoho CRM, monday CRM, Freshsales, Salesflare, Nutshell, Clarify, Day AI, Streak, Affinity, Salesforce, Dex, Nimble, EngageBay, Less Annoying CRM, Apollo.io and Coffee. Their sites couldn't be opened from the cloud session.

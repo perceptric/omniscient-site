@@ -277,6 +277,24 @@
       "claim": "Most outbound calls cost about $0.02 a minute (US calls $0.014) and phone numbers start at about $1 a month (US local numbers $1.15)",
       "status": "supported",
       "evidence": "https://www.close.com/pricing and https://close.com/rates/united-states (docs/blog-checks.md, December 15, 2026; docs/blog-claims/close-crm-pricing.json)"
+    },
+    {
+      "id": "graphic-math-1",
+      "claim": "Calls and Call Assistant add $482",
+      "status": "math",
+      "evidence": "216 + 266 = 482"
+    },
+    {
+      "id": "graphic-math-2",
+      "claim": "Growth with calling costs about $1,076 for six",
+      "status": "math",
+      "evidence": "594 + 482 = 1,076"
+    },
+    {
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics and the Northwind screenshots: $22,000, 29, 31, 48",
+      "status": "example",
+      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
     }
   ]
 }

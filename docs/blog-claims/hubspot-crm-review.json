@@ -493,6 +493,24 @@
       "claim": "Four Omniscient Pro seats cost $236 a month, $2,832 a year",
       "status": "math",
       "evidence": "4 x $59, 12 x $236"
+    },
+    {
+      "id": "graphic-math-1",
+      "claim": "Four Professional seats cost $4,320 a year at the lowest price",
+      "status": "math",
+      "evidence": "4 x 90 x 12 = 4,320"
+    },
+    {
+      "id": "graphic-math-2",
+      "claim": "Four Professional seats cost $4,800 a year at the highest price",
+      "status": "math",
+      "evidence": "4 x 100 x 12 = 4,800"
+    },
+    {
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics and the Northwind screenshots: 80",
+      "status": "example",
+      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
     }
   ]
 }

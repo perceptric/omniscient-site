@@ -12,15 +12,13 @@ summary: "Attio lets you design your own data model. HubSpot connects marketing 
 
 # Attio vs HubSpot: Which CRM Is the Best? (2027)
 
-Attio and HubSpot are both CRMs with a free plan, but they're built around different ideas.
+**HubSpot is the better fit for teams whose leads come from marketing, and Attio is the better fit for teams that want to design their own data model.** Both have a free plan, but they're built around different ideas.
 
 **Attio is built around your data.** You decide what it keeps track of. If a customer has 14 locations, each with its own contract and renewal date, you can give every location its own record.
 
 **HubSpot is built around the customer's journey.** It connects your website, marketing and sales, so when someone fills in a form, your rep can see how they found you.
 
-That gives us the short answer: **HubSpot is the better fit for teams whose leads come from marketing, and Attio is the better fit for teams that want to design their own data model.**
-
-The long answer depends on plans and price. In both CRMs, it's easy to buy the cheap plan, then find that the feature you need is two steps up. In this article, we'll compare what each plan really includes and what a team of six would pay.
+Watch the plans as well as the features. In both CRMs, it's easy to buy the cheap plan, then find that the feature you need is two steps up. So we'll compare what each plan really includes and what a team of six would pay.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
@@ -54,14 +52,20 @@ Attio is good at tracking things that most CRMs have no place for, such as locat
 
 ![Attio homepage](tool:attio.com)
 
-Here's what you get on [Attio's plans](https://attio.com/pricing):
+### What you get on each plan
 
 - **Email and calendar sync on every plan.** Even Free shows when you first and last spoke to someone.
 - **Workflows, AI agents and an MCP server on every plan.** The MCP server links Attio to AI tools like Claude.
 - **More objects (types of record) as you move up.** Free has 3, Plus has 5 and Pro has 12. You can make your own from Pro.
 - **A 14-day free trial of Pro** for each new workspace.
 
-The downside is that someone has to design it all. If no one on your team wants that job, you'll be paying for flexibility you don't use.
+You'll find the rest on [Attio's plans](https://attio.com/pricing) page. To see what the sync gives you, look at the date columns in this list. Nobody typed those in, so you can spot the companies that have gone quiet:
+
+![An Attio Companies table with description, first email interaction, last calendar interaction and estimated ARR columns, and a menu of interaction attributes such as connection strength](/assets/blog/attio-review/attio-interactions.webp "Attio: email and calendar data on company records. Image: Attio help center")
+
+### The downside: someone has to design it
+
+If no one on your team wants that job, you'll be paying for flexibility you don't use.
 
 ## What is HubSpot good at?
 
@@ -69,7 +73,19 @@ HubSpot is good at showing your reps what happened before the first call. If a b
 
 ![HubSpot homepage](tool:hubspot.com)
 
-Here's what you get on the paid [Sales Hub plans](https://www.hubspot.com/pricing/sales):
+Here's how that history builds up, without the rep typing anything:
+
+```graphic
+kind: flow
+# What your rep sees before the first call
+from: What the buyer does | Reads a blog post, Fills in a form, Books a demo
+doc | HubSpot adds it to one record | Along with where they first came from
+person | Your rep opens the record | And knows what to talk about
+```
+
+### What you get on the paid plans
+
+These are the main things on each of the [Sales Hub plans](https://www.hubspot.com/pricing/sales):
 
 - **Starter:** 500 calling minutes a month, a Notetaker for meetings and up to 50 simple workflows.
 - **Professional:** sequences, a forecast, lead scoring, up to 300 workflows and AI that studies your calls.
@@ -77,7 +93,9 @@ Here's what you get on the paid [Sales Hub plans](https://www.hubspot.com/pricin
 
 HubSpot also connects with over 2,000 apps, so you can probably keep the tools you have.
 
-The downside is the step up to Professional. On top of the seats, you pay a $1,500 onboarding fee once. You also can't drop a seat until your contract renews.
+### The downside: the step up to Professional
+
+On top of the seats, you pay a $1,500 onboarding fee once. You also can't drop a seat until your contract renews.
 
 ## Which plan has the features you need?
 
@@ -93,15 +111,34 @@ Based on that, here's which plans to compare:
 
 ## Data model
 
+### Attio lets you add your own objects
+
 Attio is the more flexible of the two. You start with people, companies and deals. From Pro, you can add your own objects and link them how you like.
 
-HubSpot starts with contacts, companies and deals. Below Enterprise, anything else has to fit inside one of those. A customer's location might become a field on the company, for instance. That works with one location, but not with 14.
+HubSpot starts with contacts, companies and deals. Below Enterprise, anything else has to fit inside one of those. Take the customer with 14 locations again:
 
-The fixed structure does have an advantage, because most sales teams can use it on day one. HubSpot also gives each deal stage a chance of winning, so a forecast can use it right away. Attio's stages are a plain list without those numbers.
+```graphic
+kind: cols
+# One customer, 14 locations
+col: {attio.com} Attio Pro | [+ Fits]
++ One record for the customer
++ A linked record for each of the 14 locations
++ Each has its own contract and renewal date
+col: {hubspot.com} HubSpot below Enterprise | [- Doesn't fit]
++ One record for the customer
+- Location is a field on the company
+- That works for one location, not for 14
+```
 
-![An Attio Deals board in a kanban view with Outreach, Lead, In Progress and Won columns, each card showing the company, owner, deal type, domain and revenue range](/assets/blog/attio-review/attio-pipeline.webp "Attio: a deals pipeline in kanban view. Image: Attio help center")
+### HubSpot's stages are ready for a forecast
+
+The fixed structure does have an advantage, because most sales teams can use it on day one. HubSpot also gives each deal stage a chance of winning, so a forecast can use it right away. You can see the percentage beside each stage here:
 
 ![HubSpot deal pipeline settings listing stages such as Pilot / Proof of Concept, Procurement & Legal Review, Closed Won and Closed Lost, each with a win probability, while a new Manager Approved stage is added](/assets/blog/hubspot-crm-review/hubspot-pipeline.webp "HubSpot: setting up deal stages. Image: HubSpot Knowledge Base")
+
+Attio's stages are a plain list without those numbers. What you get instead is a board where you choose what each card shows, such as the deal type or revenue range:
+
+![An Attio Deals board in a kanban view with Outreach, Lead, In Progress and Won columns, each card showing the company, owner, deal type, domain and revenue range](/assets/blog/attio-review/attio-pipeline.webp "Attio: a deals pipeline in kanban view. Image: Attio help center")
 
 ## Email, sequences and calls
 
@@ -113,11 +150,19 @@ Both CRMs put your emails on the right record. The main differences are in follo
 | Sequences | From Pro | Professional and Enterprise, up to 500 emails per user a day on Professional |
 | Meeting recording | Call Intelligence on Pro, for Zoom, Google Meet and Microsoft Teams | [Notetaker](https://www.hubspot.com/products/sales/ai-notetaker) on Starter, for Google Meet, Microsoft Teams and Zoom |
 
-If your team spends most of the day on calls, pick HubSpot. Starter includes 500 calling minutes a month and Professional includes 3,000. Professional also turns calls into text.
+### If you call all day, pick HubSpot
 
-Attio's sequences work best for people who already know you, such as a follow-up you promised after a demo. They're sent from your own Gmail or Microsoft account, as its [help center](https://attio.com/help/reference/automations/sequences/create-a-sequence) explains.
+Starter includes 500 calling minutes a month and Professional includes 3,000. Professional also turns calls into text. A rep picks a phone number in the contacts list, and the dial pad opens on top of it:
+
+![A HubSpot contacts list with a phone number selected and the HubSpot calling window open with a dial pad](/assets/blog/hubspot-crm-review/hubspot-calling.webp "HubSpot: calling a contact from the contacts list. Image: HubSpot Knowledge Base")
+
+### How the sequences differ
+
+Attio's sequences work best for people who already know you, such as a follow-up you promised after a demo. They're sent from your own Gmail or Microsoft account, as its [help center](https://attio.com/help/reference/automations/sequences/create-a-sequence) explains. In this step, the block under the greeting is left for Attio's AI to write, with the instruction "Friendly introduction":
 
 ![An Attio sequence step with an automated email, a first name variable and an AI Composer block set to a friendly introduction](/assets/blog/attio-review/attio-sequence.webp "Attio: an AI content block in a sequence email. Image: Attio help center")
+
+In HubSpot, the example below is a template. The company and first name are filled in for each contact, and the rest stays the same:
 
 ![A HubSpot sequence step, Automated Email Day 1, with company and first name tokens in the email and a menu to edit, replace or clone the email](/assets/blog/hubspot-crm-review/hubspot-sequence.webp "HubSpot: an automated email step in a sequence. Image: HubSpot Knowledge Base")
 
@@ -125,9 +170,13 @@ Attio's sequences work best for people who already know you, such as a follow-up
 
 Neither CRM sends LinkedIn messages for you. You either send them by hand or pay for another tool.
 
-**In HubSpot**, you can add a LinkedIn step to a sequence from Professional. It's a [reminder](https://knowledge.hubspot.com/sequences/create-and-edit-sequences): when it's due, LinkedIn's Sales Navigator opens on the contact, and you send the message yourself. You need your own [Sales Navigator](https://business.linkedin.com/sales-solutions/compare-plans) plan.
+### In HubSpot, you get a reminder
 
-**In Attio**, you connect an outside app. Here are two options:
+You can add a LinkedIn step to a sequence from Professional. It's a [reminder](https://knowledge.hubspot.com/sequences/create-and-edit-sequences): when it's due, LinkedIn's Sales Navigator opens on the contact, and you send the message yourself. You need your own [Sales Navigator](https://business.linkedin.com/sales-solutions/compare-plans) plan.
+
+### In Attio, you connect another app
+
+Here are two options:
 
 - **lemlist:** Sends emails and LinkedIn steps in one campaign. The [lemlist app](https://attio.com/apps/lemlist) adds people from Attio to it.
 - **HeyReach:** Sends from many LinkedIn accounts and charges for each one. Its [Attio app](https://attio.com/apps/hey-reach) logs who accepted and who replied.
@@ -144,11 +193,21 @@ Attio and HubSpot both charge for AI in credits. Attio gives each person their o
 | Shared pool | 250 to 20,000 workspace credits a month, by plan | 500 a month on Starter, 3,000 on Professional and 5,000 on Enterprise |
 | Unused credits | Renew each month on your billing date | Reset each month and don't roll over |
 
+### How far the credits go
+
 Let's say six people are on HubSpot Starter. They share 500 [credits](https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing), or about 83 each. When the credits run out, the features that use them pause until the next month, unless you add more.
 
-In Attio, an admin can cap how much of the pool goes to Ask Attio. Its [credits guide](https://attio.com/help/reference/workspace-settings-billing/manage-workspace-and-seat-credits) shows how.
+In Attio, an admin can cap how much of the pool goes to Ask Attio. Its [credits guide](https://attio.com/help/reference/workspace-settings-billing/manage-workspace-and-seat-credits) shows how. The cap is the "Set a limit" switch on this page, above the list of who has used what:
+
+![The Ask Attio usage settings page showing 1,000 credits per member, 8 of 10 members using Ask Attio, a workspace credit limit toggle and usage by member](/assets/blog/attio-pricing/attio-credits.webp "Attio: Ask Attio credits per member. Image: Attio help center")
+
+### What you can ask
+
+Both have an assistant that gets you ready for the day. Ask Attio can prepare one meeting, with the deal stage and who's coming from outside your company:
 
 ![An Ask Attio chat where a user asks to prep their next meeting and gets a meeting overview with the prospect, deal stage, deal size and external participants](/assets/blog/attio-review/attio-ask.webp "Attio: Ask Attio prepping a meeting. Image: Attio help center")
+
+HubSpot's Breeze Assistant can write a brief for the whole day. The panel beside it lists what it used to write the answer:
 
 ![Breeze Assistant answering a request for today's priorities with a day brief, next to a panel showing the business and user context it used](/assets/blog/hubspot-crm-review/hubspot-breeze.webp "HubSpot: Breeze Assistant and the context it used. Image: HubSpot Knowledge Base")
 
@@ -158,12 +217,23 @@ The two charge in different ways. Attio has one price for the workspace and its 
 
 ![Attio and HubSpot Sales Hub prices a month. Attio, billed yearly: Free $0 for up to 3 users, Plus $40 with the first user, then $35 per user, up to 10 users, Pro $100 with the first user, then $79 per user, with sequences and Call Intelligence, Ultra $1,000 with 5 users, then $189 per user. HubSpot Sales Hub: Free $0 for up to 2 users and 1,000 contacts, Starter from $20 per seat with lower prices for new customers, Professional $90 to $100 per seat by how you pay plus a $1,500 onboarding fee paid once, Enterprise from $150 per seat plus a $3,500 onboarding fee paid once.](pricing.svg)
 
-Now let's price a team of six that needs sequences:
+### What six people pay for sequences
 
-- **Attio Pro:** $495 a month billed yearly, or $5,940 over the first year.
-- **HubSpot Professional:** $540 to $600 a month plus $1,500 once, or at least $7,980 over the first year.
+Sequences start on Attio Pro and HubSpot Professional. Here's the first year for a team of six:
 
-A few things can change that bill later:
+```graphic
+kind: table
+# Six people, first year, with sequences
+The bill | {attio.com} Attio Pro | {hubspot.com} HubSpot Professional
+First person | $100 a month | $90 to $100 a month
+The other five | $79 each, or $395 | $90 to $100 each, or $450 to $500
+Each month | [+ $495] | [~ $540 to $600]
+Paid once | None | $1,500 onboarding
+First year | [+ $5,940] | [~ At least $7,980]
+note: Attio is billed yearly. HubSpot's seat price depends on how you pay.
+```
+
+### What can change the bill later
 
 - **HubSpot renewals:** Starter costs less for new customers, so ask what a seat costs when you renew.
 - **Attio monthly billing:** Plus is $50, then $44 per user. Pro is $125, then $99, so a team of six would pay $620.
@@ -185,17 +255,29 @@ Omniscient is one agentic CRM for the whole sales motion. "Agentic" means it has
 
 ![Omniscient homepage](tool:tryomniscient.com)
 
-**Feature highlights:**
+### Otto finds the leads
 
-- **Lead finding:** Describe the companies you want, and Otto builds a list with work emails.
-- **Deal updates:** After a video call, Otto suggests the next step with the buyer's own words beside it. You accept or skip.
-- **Shared memory:** Emails, calls and notes all go into [Omniscience](/product/omniscience/). When a rep leaves, a teammate can ask what the customer was promised and get the quote with its date.
-- **Skills:** Otto works through [skills](/product/skills/), fixed steps for each job, so two reps who ask the same thing get the same kind of answer.
-- **Import:** You can bring companies, contacts, deals and notes over from HubSpot or Attio.
+Describe the companies you want, and Otto builds a list with work emails. You choose who to save. This one is for Northwind, the made-up company in our screenshots:
 
-**Limits:** It can't dial a phone or send bulk marketing email. The pipeline board and forecast start on Pro, and deal reviews need Enterprise. It's newer than Attio and HubSpot, with a shorter track record.
+![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "Otto's list of buyers, before anyone is saved")
 
-**Price:** [Omniscient's plans](/pricing/) cost $39 a seat on Growth, $59 on Pro and $129 on Enterprise, billed yearly. For six people, that's $234, $354 or $774 a month. AI is in the seat price, so there are no credits to count. The trial is free for 14 days, with no credit card.
+### Otto suggests the deal updates
+
+After a video call, Otto suggests the next step with the buyer's own words beside it. You accept or skip. On the right of this deal, there's one suggestion under Close date and another under Next step:
+
+![An Omniscient opportunity with Otto's brief, a timeline of meetings and emails, and fields such as amount, close date and next step on the right](/assets/blog/product/deal-record.webp "Everything about one deal on one page")
+
+### It remembers what was said
+
+Emails, calls and notes all go into [Omniscience](/product/omniscience/). When a rep leaves, a teammate can ask what the customer was promised and get the quote with its date. Otto works through [skills](/product/skills/), fixed steps for each job, so two reps who ask the same thing get the same kind of answer.
+
+You can bring companies, contacts, deals and notes over from HubSpot or Attio.
+
+### Limits and price
+
+Omniscient can't dial a phone or send bulk marketing email. The pipeline board and forecast start on Pro, and deal reviews need Enterprise. It's newer than Attio and HubSpot, with a shorter track record.
+
+[Omniscient's plans](/pricing/) cost $39 a seat on Growth, $59 on Pro and $129 on Enterprise, billed yearly. For six people, that's $234, $354 or $774 a month. AI is in the seat price, so there are no credits to count. The trial is free for 14 days, with no credit card.
 
 If campaigns bring in your buyers, HubSpot is still the better fit. If you want to design your own CRM, that's Attio.
 

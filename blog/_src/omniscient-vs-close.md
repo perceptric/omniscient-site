@@ -12,13 +12,11 @@ summary: "Close is built for selling by phone, and Omniscient is built for selli
 
 # Omniscient vs Close: Which CRM Is Best for You? (2027)
 
-How does your team win deals: on the phone, or in meetings?
+Pick Close if you sell by phone and want calling, dialers and texting in the same place as your leads. Pick Omniscient if you're a B2B team that sells in meetings and by email, and you want an agent to find leads and take care of the write-ups.
 
-That one question answers most of the Omniscient vs Close debate. Close has a phone built into every plan. Omniscient has no dialer at all, and puts its effort into finding leads and writing up what was said in meetings and email.
+Close has a phone built into every plan. Omniscient has no dialer at all, and puts its effort into finding leads and writing up what was said in meetings and email.
 
-Of course, many teams do some of both: a phone call gets the first meeting, and video calls and long email threads win the deal. If that's you, the details below matter more, including the phone bill that comes on top of Close's plans.
-
-**Pick Close if you sell by phone and want calling, dialers and texting in the same place as your leads. Pick Omniscient if you're a B2B team that sells in meetings and by email, and you want an agent to find leads and take care of the write-ups.**
+Many teams do some of both: a phone call gets the first meeting, and video calls and long email threads win the deal. If that's you, this Omniscient vs Close comparison goes into the details that matter, including the phone bill that comes on top of Close's plans.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
@@ -26,11 +24,20 @@ Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motio
 Close | close.com | A sales CRM with built-in calling, email and SMS, plus Chloe and AI Agents | [$9 a month for 1 user, billed yearly](https://www.close.com/pricing) | Sales teams that sell by phone and email
 ```
 
-Generally speaking:
+A normal day on your team will usually settle it:
 
-- **Close:** fits teams whose normal day is a list of numbers to dial.
-- **Omniscient:** fits teams whose normal day is two or three long meetings, plus the emails that come with them.
-- **Both:** if your week has plenty of each, run them side by side for a few weeks. Omniscient works beside your current CRM.
+```graphic
+kind: rows
+# What does your Tuesday look like?
+> Close or Omniscient, by how the day goes
+A list of numbers to dial before lunch | [~ Close] | The dialer moves on to the next call for you
+Three long meetings, then the emails | [+ Omniscient] | Otto writes the notes and drafts the replies
+Coaching new reps while they're on calls | [~ Close] | Live call coaching comes with Scale
+Looking for buyers you don't know yet | [+ Omniscient] | Otto builds the list from one sentence
+Just you and a phone | [~ Close] | Solo is $9 a month, billed yearly
+```
+
+If your week has plenty of each, run them side by side for a few weeks. Omniscient works beside your current CRM.
 
 ## What you get with Close
 
@@ -38,17 +45,27 @@ Close is a sales CRM built around the phone. Calling, email and SMS come with ev
 
 ![Close homepage](tool:close.com)
 
-The Power Dialer is the feature that phone teams buy it for. It starts on Growth and works through a list for you. If a call goes to voicemail, the rep leaves a recorded message and the next one starts. If your buyers only pick up during three hours in the morning, it helps you reach as many as possible in that time.
+### Calls and texts from the lead's page
 
-Other features worth knowing about:
+Reps don't need a second app to reach someone. Here, a rep is texting a lead from the lead's own record, with a template picker and a button to send it later:
 
-- **Smart Views:** these are lists built from your pipeline, such as leads you haven't contacted in a month.
-- **Local Presence:** shows buyers a number from their own area, even when you're two states away. It starts on Essentials.
-- **Chloe and AI Agents:** Chloe, the AI assistant, answers questions about your leads and can take action in Close. AI Agents work on new leads: they can call them, qualify them and follow up.
-- **Predictive Dialer and live call coaching:** both come with Scale, and the coaching helps when you have new reps to train.
-- **Integrations:** there are more than 100 of them, plus an MCP server for ChatGPT and Claude. Its high-volume API starts on Essentials.
+![A Close lead record with the SMS composer open, showing a From number, a To contact, a template picker and Send and Schedule buttons](/assets/blog/close-crm-review/close-sms.webp "Texting a lead from the CRM, on every plan. Image: Close help center")
+
+Local Presence, from Essentials, shows buyers a number from their own area, even when you're two states away.
+
+### A dialer that works through the list
+
+The Power Dialer is the feature that phone teams buy Close for. It starts on Growth. If a call goes to voicemail, the rep leaves a recorded message and the next one starts. If your buyers only pick up during three hours in the morning, it helps you reach as many as possible in that time.
+
+Scale adds the Predictive Dialer and live call coaching, which helps when you have new reps to train. The Options menu is where you turn on predictive calling and pick the number to call from:
 
 ![The Close dialer screen showing Calls Made Today and a Start Calling button, with a Dialer Options menu for predictive calling, the outbound number and Reduced Ring Time](/assets/blog/close-crm-review/close-power-dialer.webp "Dialer options in Close. Image: Close help center")
+
+### The rest of the CRM
+
+- **Smart Views:** these are lists built from your pipeline, such as leads you haven't contacted in a month.
+- **Chloe and AI Agents:** Chloe, the AI assistant, answers questions about your leads and can take action in Close. AI Agents work on new leads: they can call them, qualify them and follow up.
+- **Integrations:** there are more than 100 of them, plus an MCP server for ChatGPT and Claude. Its high-volume API starts on Essentials.
 
 For teams that win deals over the phone, we'd buy Close. We look at each feature in more detail in our [Close CRM review](/blog/close-crm-review/).
 
@@ -58,11 +75,25 @@ Omniscient is one agentic CRM for the whole sales motion. Its strength is everyt
 
 ![Omniscient homepage](tool:tryomniscient.com)
 
-**Before the meeting.** The invite was for one buyer, and now it has seven names. On Pro, Otto, the built-in agent, writes a one-page brief with who's coming and which questions are still open.
+### Before the meeting
 
-**Right after it.** If you met on Zoom, Google Meet or Teams, the notes and action items are on the deal soon after the meeting ends.
+The invite was for one buyer, and now it has seven names. On Pro, Otto, the built-in agent, writes a one-page brief with who's coming and which questions are still open.
 
-**In the weeks that follow.** Groups take time to decide. When their finance lead finally emails with a question, the message rises to the top of your inbox with a reply drafted. You edit it if needed, then send it from your own address. And if you're away, a teammate can ask Otto what was agreed about the start date. The answer includes the quote and when it was said.
+### Right after it
+
+If you met on Zoom, Google Meet or Teams, the notes and action items are on the deal soon after the meeting ends. These are from Northwind, a made-up company we use for the Omniscient screenshots in this post. Notice that the notes name who signs, what he's waiting for and who owes what next:
+
+![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a 30-minute Google Meet call")
+
+### In the weeks that follow
+
+Groups take time to decide. When their finance lead finally emails with a question, the message rises to the top of your inbox with a reply drafted. You edit it if needed, then send it from your own address.
+
+If you're away, a teammate can ask Otto what was agreed about the start date. In this answer, they'd learn that the rollout begins in Chicago in January and what the CFO still needs before he signs:
+
+![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "A teammate can catch up without calling you")
+
+### What it doesn't have
 
 There are gaps to plan for besides the dialer. Bulk marketing email isn't available. The pipeline board and forecast need Pro, and deal reviews need Enterprise. Omniscient is also newer than most CRMs, so its track record is shorter.
 
@@ -97,13 +128,27 @@ Keep an eye on how long recordings last, though:
 - **Growth:** 90 days
 - **Scale:** no time limit
 
-This matters for slow deals. When a buyer needs four months to decide, a rep on Growth has already lost the recording of that first call, so important details should be written down. Written transcripts of phone calls come from the Call Assistant, which is a paid add-on. Online meetings are covered on every plan by the AI Notetaker, which captures notes, summaries and next steps.
+This matters for slow deals. When a buyer needs four months to decide, a rep on Growth has already lost the recording of that first call, so important details should be written down.
+
+Written transcripts of phone calls come from the Call Assistant, which is a paid add-on. Online meetings are covered on every plan by the AI Notetaker. It gives you a summary, the recording and how much each person talked:
+
+![A meeting in Close with an AI summary in bullet points, a meeting recording player and a talk-time split between two speakers](/assets/blog/close-crm-review/close-notetaker.webp "The AI Notetaker comes with every plan. Image: Close help center")
 
 ### The meetings after it
 
-This is where Omniscient comes in. Say the buyer tells you, "We have $30,000 set aside, and we'd like it done before the summer." Otto turns that into two suggestions, an amount and a new close date, and shows the buyer's words next to each. The deal only changes when you accept them.
+This is where Omniscient comes in. Say the buyer tells you what they can spend and when they need it. Otto turns that into two suggestions, an amount and a new close date:
 
-![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
+```graphic
+kind: quote
+# One budget talk, two updates on the deal
+who: Buyer | Second meeting
+say: ==We have $30,000 set aside, and we'd like it done before the summer.== Can you send something I can show my boss?
+set: Amount | $22,000 | $30,000
+set: Close date | Aug 31 | May 29
+note: Example data
+```
+
+The buyer's words stay next to each suggestion, and the deal only changes when you accept them.
 
 Close has something similar called Auto Updates, on Growth and Scale. If you're buying Growth for the dialer anyway, it's included.
 
@@ -123,7 +168,11 @@ Every Close plan comes with a monthly allowance:
 | AI Playbooks and Auto Updates | | | Yes | Yes |
 | AI credits a month | 500 | 1,000 per user | 1,500 per user | 2,000 per user |
 
-You spend credits on AI Agents, enrichment and Auto Updates. Chloe chats use them too, once you're past a weekly allowance. The whole team shares the pool, up to a cap of 10,000 a month on Essentials, 15,000 on Growth and 20,000 on Scale. For example, six reps on Growth would share 9,000. Unused credits expire at the end of the month, so a slow December won't help you in January.
+You spend credits on AI Agents, enrichment and Auto Updates. Chloe chats use them too, once you're past a weekly allowance. In the chat below, Chloe offers to pull themes and action items out of 14 conversations at once:
+
+![The Chloe chat panel in Close with suggested prompts such as summarizing key themes and finding action items across 14 conversations](/assets/blog/close-crm-review/close-chloe.webp "Chloe, Close's AI assistant. Image: Close help center")
+
+The whole team shares the pool, up to a cap of 10,000 a month on Essentials, 15,000 on Growth and 20,000 on Scale. For example, six reps on Growth would share 9,000. Unused credits expire at the end of the month, so a slow December won't help you in January.
 
 ### Omniscient: included in the seat price
 
@@ -138,9 +187,17 @@ You can also teach Otto how your team works, in two ways:
 
 Reps can only call the names you give them, so it's worth asking where next month's will come from.
 
-**With Close,** you can collect inquiries through website forms on every plan or load a list of your own. From there, AI Enrichment completes the contact and company details, and an AI Agent can place the first call. Both use AI credits.
+### In Close, you bring the names
 
-**With Omniscient,** you describe the buyer, such as "operations directors at manufacturers in the Midwest." Otto shows you a few sample leads, then a full list with work emails. You can also name a company to find people there, or ask for companies that resemble your best customers. You choose which ones to save. Growth includes 100 new leads a month per seat, and you can see how a search works on the [Find leads](/product/find-leads/) page.
+You can collect inquiries through website forms on every plan or load a list of your own. From there, AI Enrichment completes the contact and company details, and an AI Agent can place the first call. Both use AI credits.
+
+### In Omniscient, you describe the buyer
+
+A sentence is enough, such as "heads of operations at logistics companies in the Midwest." Otto shows you a few sample leads, then a full list with work emails, and you choose which ones to save. That search found 48 people in our example:
+
+![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "Names, titles and companies from one sentence")
+
+You can also name a company to find people there, or ask for companies that resemble your best customers. Growth includes 100 new leads a month per seat, and you can see how a search works on the [Find leads](/product/find-leads/) page.
 
 Before you count on it, test it with your own market. A very small business may have no work email to find, and in that case a phone and a good list will take you further.
 
@@ -182,9 +239,20 @@ For a team of five, use this chart instead:
 
 ### Don't forget the phone bill
 
-Calls on Close are billed by use. Expect about $0.02 a minute for most outbound calls, and about $1 a month and up for each phone number.
+Calls on Close are billed by use, on top of the plan. Expect about $0.02 a minute for most outbound calls, and about $1 a month and up for each phone number.
 
-Let's say each of those six reps makes 30 calls a day at three minutes each. Over 20 workdays, that's 10,800 minutes, or up to $216. If you also transcribe every call with the Call Assistant, add $266, which is $50 for the account plus $0.02 a minute.
+Let's say each of those six reps makes 30 calls a day at three minutes each. Over 20 workdays, that's 10,800 minutes. If you also transcribe every call with the Call Assistant, calling adds up to $482 to a $594 plan:
+
+```graphic
+kind: table
+# One month of calling on Close for six reps
+> 30 calls a day each, three minutes a call, 20 workdays
+Line on the bill | How it adds up | A month
+Growth plan, billed yearly | 6 users x $99 | $594
+Outbound calls | 10,800 minutes x $0.02 | Up to $216
+Call Assistant | $50 + 10,800 minutes x $0.02 | $266
+Total | Before phone numbers, about $1 each and up | [~ About $1,076]
+```
 
 With Omniscient you'd pay for calls too, because you'd need a separate phone service. Ask what yours charges before you compare totals.
 
@@ -194,9 +262,11 @@ The most important thing to protect is your call history. Close exports leads, c
 
 ![Moving from Close to Omniscient in four steps: connect your inbox and calendar while Close keeps running, export leads, contacts and opportunities from Close as CSV files, import your contacts so each column matches a field, then add your Knowledge so Otto uses it in answers and drafts](switch.svg "Moving from Close to Omniscient")
 
-In the import screen, you tell Omniscient which field each column belongs to. It recognizes people by email address, so check any contact that doesn't have one.
+To bring the CSV in, you attach it to a chat with Otto. Otto matches each column to a field and shows you the plan, like the one below. If a match is wrong, change it, then press Import.
 
-![Omniscient's Import people from CSV dialog with 312 rows found, each column matched to a field: Full name to Name, Email to Email (required), Job title to Title, Phone to Phone and Company to Skip, with an Import 312 rows button](/assets/blog/folk-crm-alternatives/import.shot.html)
+![Otto's import plan for a CSV of contacts, with each column of the file matched to a field: Full name, Email, Job title and Company](/assets/blog/product/import-csv.webp "Check the columns before anything is imported")
+
+People are recognized by email address, so check any contact that doesn't have one.
 
 Here's the order that keeps calls going while you move:
 
@@ -244,7 +314,7 @@ A: No. Close offers a 14-day free trial on every plan, with no credit card, and 
 Q: Does Omniscient have a phone dialer like Close?
 A: No, it doesn't. It works from online meetings instead: you get notes, action items and transcripts from Zoom, Google Meet and Teams, along with suggested deal updates. If your reps make many phone calls a day, go with Close, which has calling on every plan and the Power Dialer from Growth.
 Q: Can I move my data from Close to Omniscient?
-A: Yes. Close exports leads, contacts and opportunities as CSV files. Import the contacts file into Omniscient and match its columns to your fields. Keep a JSON export as well, since that's the only file with your past calls, emails and notes.
+A: Yes. Close exports leads, contacts and opportunities as CSV files. Attach the contacts file to a chat with Otto, check how its columns match your fields, then import it. Keep a JSON export as well, since that's the only file with your past calls, emails and notes.
 ```
 
 ```cta

@@ -697,6 +697,12 @@
       "claim": "Day AI context graph, named agents, action items, MCP and API; Clarify's Rep agent and AI fields; Attio custom agents; Lightfield agents for outbound and deals at risk",
       "status": "supported",
       "evidence": "Already in the post, checked November 29, 2026 (docs/blog-checks.md, ai-native-crm)"
+    },
+    {
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics and the Northwind screenshots: 15, 31, 48, 80",
+      "status": "example",
+      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
     }
   ]
 }

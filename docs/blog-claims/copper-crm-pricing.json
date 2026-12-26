@@ -133,6 +133,12 @@
       "claim": "Five Salesflare users cost $145 or $245 a month",
       "status": "math",
       "evidence": "5 x $29, 5 x $49"
+    },
+    {
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics and the Northwind screenshots: 1,800, 48",
+      "status": "example",
+      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
     }
   ]
 }

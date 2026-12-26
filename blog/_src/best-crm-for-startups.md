@@ -11,11 +11,9 @@ summary: "13 CRMs for startups compared on what they cost as you hire, with free
 
 # 13 Best CRMs for Startups in 2027
 
-A spreadsheet works fine as a CRM while the founder is the only one selling. It stops working when you hire your first rep, because they need to know which deals are theirs and who spoke to each buyer last.
+The best CRM for startups is Omniscient if you sell through email and meetings, HubSpot if you're two cofounders who want it free, and Pipedrive if your first rep has never used a CRM. All three keep founders, first reps and SDRs (the people who book first meetings) on the same record.
 
-The best CRM for startups answers those questions on its own. It fills in from email, meetings and calls, so founders, first reps and SDRs (the people who book first meetings) all work from the same record.
-
-The harder question is the price. A plan that's cheap for three people can jump when you add the fourth or the eleventh.
+Check the price at your next team size before you pick. A plan that's cheap for three people can jump when you add the fourth or the eleventh.
 
 In this guide, we'll look at:
 
@@ -41,9 +39,22 @@ So what makes a CRM right for a startup? Look for four things:
 
 ## Why startups need a CRM
 
-A spreadsheet usually breaks when a second person starts selling. Two people email the same buyer, or the reason for last month's discount stays in one person's inbox.
+A spreadsheet usually breaks when a second person starts selling. Picture your first rep's first morning with each one:
 
-Here's what a CRM gives you instead:
+```graphic
+kind: cols
+# Your first rep's first morning
+col: Spreadsheet | [- Asks the founder]
+- Which of these deals are mine?
+- Who spoke to this buyer last?
+- Why did they get a discount?
+col: CRM | [+ Opens the deal]
++ The owner is on every deal
++ The last email and call are on the timeline
++ The discount is in the email thread
+```
+
+A CRM gives you four things:
 
 - **Easier handovers:** The new rep reads the deal's history, so the founder doesn't have to join every call to explain it.
 - **Predictable costs:** You can look up what seat five and seat eleven cost before you hire.
@@ -82,9 +93,17 @@ Who sells today?
 
 Omniscient is one agentic CRM for the whole sales motion. For a startup, the main benefit is that every new hire starts with the full history of each customer.
 
-Let's say a rep is about to make their first call. They can ask Otto, the built-in agent, "What did we promise them on price?" and get the answer along with the line from the email it came from.
+Let's say a rep is taking over a deal. They ask Otto, the built-in agent, what the customer agreed to on the last call. In this example from a made-up company called Northwind, they learn the start date and what's holding up the signature:
 
-Otto also finds leads and writes up meetings. All of it goes into Omniscience, a shared memory that your second hire and your tenth both read from.
+![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "A new rep catches up with one question")
+
+Otto also finds leads. The rep describes the buyer in one sentence, then picks who to save:
+
+![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "48 leads from one sentence")
+
+All of it goes into Omniscience, a shared memory that your second hire and your tenth both read from. Emails get there without anyone filing them. Each thread in this list is already matched to its company:
+
+![The Emails table in Omniscient showing the latest threads, whether the last message was sent or received, and the company each belongs to](/assets/blog/product/emails-list.webp "Every sales thread, matched to its company")
 
 There are two limits to know about. Omniscient has no phone dialer, so if your team calls buyers all day, go with Close. It's also a newer product with a shorter track record than HubSpot.
 
@@ -112,7 +131,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - Enterprise: $129/seat/month billed annually
 - 14-day free trial on every plan, no card needed
 
-![Omniscient's Mail and calendar sync step with the suggested settings: contacts and accounts are added when you reach out, personal addresses are left out, only external meetings are tracked, the first sync reads one month back, teammates get full access, and a do not track box takes emails or domains](/assets/blog/best-crm-for-startups/sync.shot.html)
+
 
 ### 2. HubSpot
 
@@ -128,6 +147,10 @@ HubSpot makes sense for two kinds of startups: two cofounders who want a free CR
 In both cases, marketing and sales share the same record. You also get Breeze Assistant, HubSpot's AI helper, which researches an account and prepares you before a call.
 
 At full price, the forecast is what makes HubSpot expensive. It starts on Professional, where five seats cost $450 to $500 a month. Zoho CRM has a forecast on its lowest paid plan.
+
+For that price, each rep submits a number and you see the gap to your goal:
+
+![The HubSpot forecast tool showing goal, closed won, gap and forecast submission for all teams, with a panel to submit a forecast amount and note for Q3 2025](/assets/blog/hubspot-crm-review/hubspot-forecast.webp "Submitting a forecast. Image: HubSpot Knowledge Base")
 
 **Pros:**
 
@@ -153,6 +176,10 @@ At full price, the forecast is what makes HubSpot expensive. It starts on Profes
 ### 3. Attio
 
 Attio is a strong pick for startups whose customers don't fit a standard CRM. On Pro, you can create your own record types for things like contracts, locations or partners, then link each one to the right company. Attio also adds company details such as size and category for you.
+
+In this list, the description and estimated ARR columns were filled in that way. The date columns come from your team's email and calendar:
+
+![An Attio Companies table with description, first email interaction, last calendar interaction and estimated ARR columns, and a menu of interaction attributes such as connection strength](/assets/blog/attio-review/attio-interactions.webp "A company list with details filled in. Image: Attio help center")
 
 Before you choose it, check how fast you plan to hire. Plus holds 10 people, so your eleventh hire moves the whole team to Pro. The bill goes from $355 a month for ten people to $890 for eleven, billed annually. On most CRMs here, you'd only pay for one more seat.
 
@@ -189,7 +216,9 @@ Choose Pipedrive if your first rep has never used a CRM. Each deal is a card on 
 
 Nova, the meeting assistant, comes with every plan. It writes a brief before each demo and a transcript after it, then suggests updates that the rep can approve, edit or skip.
 
-For investor updates, Growth has a forecast view that shows expected revenue by stage.
+For investor updates, Growth has a forecast view of your expected revenue. Here, deals are grouped by the month they should close, with a total at the top of each:
+
+![The Pipedrive forecast view, with deals grouped by expected close month and a total value for each month](/assets/blog/pipedrive-review/pipedrive-forecast.webp "The forecast view. Image: Pipedrive help center")
 
 How does it compare with Attio? Attio gives you more freedom to shape your records. Pipedrive has most of that decided for you, which is often what a small team needs.
 
@@ -323,6 +352,10 @@ You can shape the boards yourself, with your own columns and as many pipelines a
 
 If your first sales hire will spend the day on the phone, go with Close. Calling, texting and email are built in, so a rep can call a lead, get no answer and send a text from the same screen. When the founder takes the demo later, the whole exchange is there to read.
 
+To text a lead, the rep picks a number and a template on the lead's page, then sends it now or schedules it:
+
+![A Close lead record with the SMS composer open, showing a From number, a To contact, a template picker and Send and Schedule buttons](/assets/blog/close-crm-review/close-sms.webp "Texting a lead from the CRM, on every plan. Image: Close help center")
+
 The price depends on your team size:
 
 - **One person:** $9 a month on Solo, billed annually.
@@ -359,6 +392,10 @@ For the same five people, Salesflare Growth costs $145 and suits a team that mos
 ```
 
 Many startups get their first customers through people they know, and folk is a CRM for that stage. You save a LinkedIn profile with the folkX extension. Then folk's assistants research the contact and suggest when to follow up.
+
+You turn each assistant on from one page. The follow-up assistant here is already active:
+
+![The folk assistants page with the Follow-up assistant, marked Active, and the Research assistant, each with a short description](/assets/blog/folk-crm-review/folk-assistants.webp "folk assistants. Image: folk help center")
 
 It costs $120 a month for five people on Standard and $240 on Premium, billed annually.
 
@@ -425,6 +462,10 @@ This is a good fit for teams that forget to log things. If you want to control w
 ```
 
 Does your company already run on Google Workspace? If so, Copper will change your habits the least. A rep can save a new lead and book a demo without leaving Gmail and Google Calendar.
+
+The Copper panel opens to the right of the email. For a new sender, it has an Add To Copper button above the details it found:
+
+![An email open in Gmail with the Copper Chrome extension panel on the right, showing an Add To Copper button and the sender's address, website, LinkedIn and company details](/assets/blog/copper-crm-review/copper-gmail.webp "The Copper extension in Gmail. Image: Copper help center")
 
 The question is which plan to get:
 
@@ -494,6 +535,8 @@ Twenty is an open source CRM for startups that have an engineer to spare. You ca
 
 What would you build? One idea is a small app that opens a deal every time someone finishes a free trial of your product, so the rep sees it in the pipeline.
 
+![Six parts of Twenty side by side: a data model table, a kanban view with Figma and Notion deals, a workflow, a filtered company list, email sync and a dashboard](/assets/blog/vendors/twenty-crm-tools.webp "The main parts of Twenty. Image: Twenty on GitHub")
+
 It's also one of the cheapest options here. Cloud Pro costs $45 a month for five people and $99 for eleven, billed annually. The same eleven would pay $275 on Salesforce Starter Suite.
 
 Without an engineer to shape it, though, you may never use the freedom you're choosing it for.
@@ -546,12 +589,28 @@ Twenty | twenty.com | Not rated | Open source and self-hostable | [$9/user/month
 
 HubSpot and Attio both run startup programs, and both give you the biggest discount in the first year.
 
-- **HubSpot for Startups:** Seed and Series A founders get 90% off in year one, plus discounts on HubSpot Credits as they grow. The [startup program](https://www.hubspot.com/startups) page shows what you pay after year one.
-- **Attio for Startups:** You get 80% off the yearly Pro plan and credits in year one, then 30% off in year two, with up to 10 seats. You must be VC-backed or tied to an Attio startup partner, and incorporated less than 5 years ago. See the [Attio startup page](https://attio.com/startups) for details.
+### HubSpot for Startups
 
-Make sure you budget for the second year too. Five people on Attio Pro normally pay $416 a month. With the discount, that's about $83 in year one and $291 in year two.
+Seed and Series A founders get 90% off in year one, plus discounts on HubSpot Credits as they grow. The [startup program](https://www.hubspot.com/startups) page shows what you pay after year one.
+
+### Attio for Startups
+
+You get 80% off the yearly Pro plan and credits in year one, then 30% off in year two, with up to 10 seats. You must be VC-backed or tied to an Attio startup partner, and incorporated less than 5 years ago. See the [Attio startup page](https://attio.com/startups) for details.
 
 Attio also has a deadline. You need to apply within 90 days of creating the workspace, and a team with eleven seats is already over the limit. If you've raised money and you're still small, apply before you start hiring.
+
+### Budget for the second year too
+
+The discount shrinks quickly. Here's what five people on Attio Pro pay as it runs out:
+
+```graphic
+kind: rows
+# Attio Pro for five people, year by year
+> A month, on yearly billing
+Year one | [+ About $83] | 80% off
+Year two | [~ $291] | 30% off
+Full price | [- $416] | No discount
+```
 
 For the other CRMs on this list, ask the sales team about startup pricing before you sign.
 
@@ -559,7 +618,7 @@ For the other CRMs on this list, ask the sales team about startup pricing before
 
 You can try every CRM here before you pay. With free plans, the limit is usually headcount. Zoho CRM and Attio are both free for a team of three, but neither covers a fourth person.
 
-**CRMs with a free plan:**
+### CRMs with a free plan
 
 - **HubSpot:** Free CRM for up to 2 users.
 - **Attio:** Free plan for up to 3 users, plus a 14-day trial of Pro.
@@ -568,7 +627,9 @@ You can try every CRM here before you pay. With free plans, the limit is usually
 - **Streak:** Free Gmail tools without pipelines, plus a 14-day trial of Pro+.
 - **Twenty:** Free to host yourself, plus a 30-day cloud trial with no credit card.
 
-**CRMs with a free trial only (no credit card needed):**
+### CRMs with a free trial only
+
+None of these ask for a credit card:
 
 - **Omniscient:** 14 days on any plan.
 - **Pipedrive:** 14 days.
@@ -584,24 +645,30 @@ A CRM that suits three people may not suit eleven. Choose for the stage you expe
 
 ![Which CRM fits each stage of a startup: a founder selling alone needs capture without typing, from Omniscient, folk, Streak or HubSpot's free CRM; a first sales hire needs a pipeline learned in a day, from Pipedrive, Close, Salesflare or Omniscient; a small sales team needs a forecast and access rules, from HubSpot, Attio, Zoho CRM or monday CRM; a custom sales process needs custom objects and an admin, from Salesforce, Attio or Twenty](/assets/blog/best-crm-for-startups/crm-by-stage.svg)
 
-Here are the four stages and what each one needs:
-
-1. **A founder selling alone** needs a CRM that captures data without typing: Omniscient, folk, Streak or HubSpot's free CRM.
-2. **A first sales hire** needs a pipeline they can learn in a day: Pipedrive, Close, Salesflare or Omniscient.
-3. **A small sales team** needs a forecast and access rules: HubSpot, Attio, Zoho CRM or monday CRM.
-4. **A custom sales process** needs custom objects and an admin: Salesforce, Attio or Twenty.
+If you're between two stages, go with the later one. For example, if a founder sells alone today but plans to hire a rep in spring, pick a pipeline the rep can learn in a day.
 
 ### How much does a CRM cost as you grow?
 
-This is the monthly bill for two, five and eleven people, on yearly billing:
+Look at how each bill moves as you read across. Attio changes plan twice, while the others only add seats:
 
-- **Omniscient Pro:** $118, $295 and $649, with the board and forecast included.
-- **Attio:** $0 on Free, $180 on Plus and $890 on Pro.
-- **Close Essentials:** $70, $175 and $385, plus calls and texts.
-- **Salesflare Growth:** $58, $145 and $319.
-- **Twenty Pro:** $18, $45 and $99 on its cloud.
+```graphic
+kind: table
+# The bill at two, five and eleven people
+> A month, on yearly billing
+CRM | 2 people | 5 people | 11 people
+{tryomniscient.com} Omniscient Pro | $118 | $295 | $649
+{attio.com} Attio | $0 on Free | $180 on Plus | $890 on Pro
+{close.com} Close Essentials | $70 | $175 | $385
+{salesflare.com} Salesflare Growth | $58 | $145 | $319
+{twenty.com} Twenty Pro (cloud) | $18 | $45 | $99
+note: Omniscient Pro includes the board and forecast. Close bills calls and texts on top.
+```
 
-Hiring also changes how you work. A new rep will ask things you've never written down, like how much discount is normal. In Omniscient, Otto's [skills](/product/skills/) help with this, because a new rep who asks a question gets the same kind of answer the founder would.
+### What changes when you hire?
+
+A new rep will ask things you've never written down, like how much discount is normal. In Omniscient, Otto's [skills](/product/skills/) help with this. A skill is a set of steps for one job, so a new rep who runs it works the way the founder would. The rep types / in Ask and picks one:
+
+![Omniscient's skills library with Find leads, Research an account and Draft an email](/assets/blog/product/skills.webp "Ready-made skills for finding leads, research and email")
 
 ## How to choose a CRM for your startup
 
@@ -633,7 +700,9 @@ Many startups outgrow their first CRM, so don't worry too much about picking one
 
 Before you import, ask how the new CRM matches companies. Small businesses without a website are the hardest to place, and a wrong match takes longer to fix than a missing one.
 
-Some vendors help with the move. Omniscient imports from HubSpot, Salesforce, Attio and Pipedrive. Close brings standard data over from HubSpot, Salesforce and Pipedrive for free.
+Some vendors help with the move. Close brings standard data over from HubSpot, Salesforce and Pipedrive for free. Omniscient imports from HubSpot, Salesforce, Attio and Pipedrive, and you'll find all four on its Integrations page:
+
+![Omniscient's Integrations page with Gmail and Google Calendar connected, and HubSpot, Salesforce, Attio and Pipedrive in the list](/assets/blog/product/integrations.webp "The Integrations page")
 
 ## Conclusion
 

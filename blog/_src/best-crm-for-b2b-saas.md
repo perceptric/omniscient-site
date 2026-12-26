@@ -11,9 +11,9 @@ summary: "13 CRMs for B2B SaaS teams compared on demo requests, product usage, r
 
 # 13 Best CRMs for B2B SaaS in 2027
 
-In B2B SaaS, closing the deal is only the start. The customer has to use the product, renew next year and ideally buy more seats. To manage that, you need sales history, billing and product usage in one place, and they often sit in three different tools.
+The best CRM for B2B SaaS depends on where your deals start. We'd pick Omniscient if you sell through demos and email, HubSpot if your content brings buyers in, and Attio if they sign up inside your product.
 
-That's why the best CRM for B2B SaaS isn't always the most popular one. It has to do four things well:
+In SaaS, closing the deal is only the start. The customer has to use the product, renew next year and ideally buy more seats, so your CRM has to do four things well:
 
 - Sync your inbox, calendar and calls
 - Keep everyone involved in a purchase on one account
@@ -26,7 +26,17 @@ We compared 13 CRMs against those needs. In this guide, you'll see what each one
 
 **A CRM for B2B SaaS is a sales tool that keeps every account, buyer and subscription deal on record by logging each email, call and meeting in the right place.**
 
-The goal is one shared history per customer. For example, the demo in March, the price you agreed and the seats added in June are all on the same page, no matter who worked on them. When it's time to renew, the person making the call can read what sales promised.
+The goal is one shared history per customer, no matter who worked on the account. Here's one customer's year, and who needs each part of it later:
+
+```graphic
+kind: table
+# One customer, one page, all year
+When | What happened | Who needs it later
+March | The demo, and the price you agreed | [= Account executive]
+June | Seats were added | [= Customer success]
+Renewal | The customer asks about March's price | [+ Whoever makes the call]
+note: Example data
+```
 
 Most of these tools include:
 
@@ -81,6 +91,14 @@ Omniscient is one agentic CRM for the whole sales motion. Otto, its built-in age
 
 Everything Otto does runs on Omniscience, one shared memory of every customer conversation. That's especially useful in SaaS, where the person who renews an account is often not the person who sold it. If a customer says they were promised a lower price, ask Otto. You'll get the rep's own words and the date they were written.
 
+The screenshots here show a made-up company called Northwind. Its customer Lumen Health wants to grow from 120 to 200 seats. Look at the ringed lines, where each fact has the customer's own words under it:
+
+![The Lumen Health record in Omniscient with Otto's brief at the top and three facts ringed, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "A customer record with the words behind each fact")
+
+Before the expansion call, Otto writes a brief (on Pro and up). This one says who's coming and what's still open, and it spots that the deal is now worth closer to $48,000 than the $36,000 on record:
+
+![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A prep brief for a customer who wants more seats")
+
 It fits teams that sell through demos and email. Your engineers can also send plan and seat counts in through the REST API.
 
 There are two jobs it doesn't do. It has no phone dialer, and it doesn't send bulk marketing email, so you'll need a separate tool for your product newsletter.
@@ -120,6 +138,10 @@ HubSpot is the best choice when buyers find you through content. Marketing, sale
 To get the value, you need someone who owns the website and the nurture emails. A founder who does cold outreach alone would leave much of it unused.
 
 The price also changes a lot between plans. Sequences, which send follow-ups for you, start on Professional, where four seats cost $360 to $400 a month. For comparison, Attio includes sequences on Pro at $337 a month for four on annual billing.
+
+Here's one step of a HubSpot sequence. The gray tokens fill in each buyer's company and first name:
+
+![A HubSpot sequence step, Automated Email Day 1, with company and first name tokens in the email and a menu to edit, replace or clone the email](/assets/blog/hubspot-crm-review/hubspot-sequence.webp "An automated email step in a sequence. Image: HubSpot Knowledge Base")
 
 **Pros:**
 
@@ -181,6 +203,10 @@ Larger setups often need an admin too, and a 7-person company rarely has one.
 
 With Attio, you can see product usage right next to a customer's emails and calls. Usage comes in through a sync app such as Polytomic or Hightouch. When an account pays for 20 seats and only 6 people are active this month, your customer success manager can step in well before the renewal.
 
+Everything about a company sits on one record. In this one, details are on the left, with recent activity, emails and notes beside them:
+
+![An Attio company record for Mailchimp with company details on the left and an Overview tab showing highlights, recent activity, emails and notes](/assets/blog/attio-review/attio-record.webp "A company record page. Image: Attio help center")
+
 You also design the CRM yourself. A customer and its workspaces, for example, can be separate records with a link between them. This makes Attio popular with SaaS teams that have a data person.
 
 Keep in mind that someone has to do that design work, and that custom objects start on Pro. For four people, Pro is $337 a month on annual billing. If you want a board that's ready on day one, Pipedrive is quicker to set up.
@@ -217,6 +243,10 @@ Pipedrive calculates recurring revenue for you. Add a customer's plan as a recur
 This works well for SaaS plans with fixed billing terms. Usage-based pricing is harder, because the math follows the billing settings on the deal.
 
 Should you pick Pipedrive or HubSpot? It depends on where you need help. HubSpot covers more of what happens before a deal exists, such as forms and nurture emails. Pipedrive is simpler once the demo is booked.
+
+From there, each deal is a card with its value on it, and it moves from Qualified to Negotiations Started:
+
+![The Pipedrive Deals view in pipeline mode, with columns for Qualified, Contact Made, Demo Scheduled, Proposal Made and Negotiations Started, each holding deal cards with a value and owner](/assets/blog/pipedrive-review/pipedrive-pipeline.webp "The pipeline board. Image: Pipedrive help center")
 
 **Pros:**
 
@@ -340,6 +370,10 @@ Choose it if your team finds its own buyers. If most customers sign up inside yo
 
 If your SDRs book demos by phone, start with Close. Calling, texting and email all happen on one record. When a customer's trial ends on Friday, a rep can call them, text the upgrade link and send a summary without switching tools. On Growth, the Power Dialer then moves on to the next trial on the list.
 
+This is the dialer before a session. The menu sets how it calls and which number shows up on the buyer's phone:
+
+![The Close dialer screen showing Calls Made Today and a Start Calling button, with a Dialer Options menu for predictive calling, the outbound number and Reduced Ring Time](/assets/blog/close-crm-review/close-power-dialer.webp "Dialer options in Close. Image: Close help center")
+
 It isn't the right tool for a product-led company whose buyers never want a call.
 
 Price is the other thing to check. On yearly billing, four people on Growth pay $396 a month, and calls and texts are billed on top. Freshsales also has a built-in phone, and its plan with sequences costs the same team $156.
@@ -461,6 +495,8 @@ Twenty is an open source CRM, which makes it a good match for technical teams. Y
 
 It gives you a lot of room to build. For example, an engineer can add a "seats used" field and fill it through the API every night. Your customer success manager then gets a view of customers who use less than half of what they pay for, and can ask Claude about any of them through Twenty's MCP server.
 
+![Twenty's layout editor, with a fields panel open over a company record, the workspace menu and a visits chart](/assets/blog/vendors/twenty-layouts.webp "You choose which fields each page shows in Twenty. Image: Twenty on GitHub")
+
 Attio offers similar freedom but keeps custom objects for Pro. In Twenty, they cost nothing extra. If you have no engineer to spare, use the cloud version or choose another tool.
 
 **Pros:**
@@ -513,19 +549,41 @@ And here's what the first paid plan costs per seat:
 
 ## What to look for in a B2B SaaS CRM
 
-SaaS companies sell to the same account several times: the first purchase, the renewal, then maybe a second team. Each of those sales starts in a different way and needs something different from your CRM:
+SaaS companies sell to the same account several times: the first purchase, the renewal, then maybe a second team. Each of those sales starts in a different way and needs something different from your CRM.
 
-- **Inbound demo request:** The CRM should capture the form, record the channel and send it to a rep quickly.
-- **Outbound to your ideal customers:** You need to find accounts that fit, then log every LinkedIn and email touch so you know what each one has heard from you.
-- **Sales-led deal:** Everyone in the buying group should be on one deal, with notes from every call.
-- **Product-led signup:** Product usage should show on the account, so reps can tell an active trial from an empty one.
-- **Renewal or expansion:** You need renewal dates and what each account pays.
+You probably don't need all five below right away. Start with the one behind most of your last quarter's revenue, then check that the CRM can support the next one when you get there.
 
-You probably don't need all five right away. Start with the one behind most of your last quarter's revenue. If that's demo requests, look at forms and response time first. Then check that the CRM can support the next one when you get there.
+### Inbound demo requests need a fast reply
+
+The CRM should capture the form, record the channel and send it to a rep quickly.
+
+Some buyers look around for days before they fill in that form. On Omniscient Pro, you can see which companies they come from. The first one here has viewed 14 pages in 4 visits, so it's worth a call:
+
+![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "Companies visiting your website, on Pro and up")
+
+### Outbound needs a record of every touch
+
+You need to find accounts that fit, then log every LinkedIn and email touch so you know what each one has heard from you.
+
+### Sales-led deals need the whole buying group
+
+Everyone who's involved should be on one deal, with notes from every call.
+
+### Product-led signups need usage on the account
+
+That's how reps tell an active trial from an empty one.
+
+### Renewals and expansions need dates and amounts
+
+You need to see when each account renews and what it pays.
 
 ### Do you need a data warehouse for product usage?
 
 Not at first. A nightly script that sends each account's plan and seat count through the CRM's API works well for a while.
+
+Each number needs a field to land in. In Omniscient, you add your own next to the standard ones, like Health, ARR and Plan at the bottom of this list:
+
+![The fields on the Companies object in Omniscient, some standard and some custom, such as Relationship, Health, ARR and Plan](/assets/blog/product/data-model.webp "Standard and custom fields on Companies")
 
 Omniscient has a REST API with webhooks for this, and most CRMs on this list have an API too. Just make sure you ask what it costs. Salesforce, for example, charges $25 more per user for API access on Pro Suite.
 
@@ -541,12 +599,19 @@ Two weeks is enough to choose a CRM if you test it with one real deal. We recomm
 5. Price the plan you'll grow into: Take the plan with forecasting and next year's seat count, then compare yearly and monthly billing.
 ```
 
-Don't skip step 5, because the price differences are large. Let's say four people want follow-up emails that send automatically. On yearly billing, that costs:
+Don't skip step 5, because the price differences are large. Let's say four people want follow-up emails that send automatically:
 
-- **Freshsales Pro:** $156 a month
-- **Omniscient Growth:** $156 a month, or $236 on Pro with the pipeline board and forecast
-- **Salesflare Pro:** $196 a month
-- **Attio Pro:** $337 a month
+```graphic
+kind: table
+# What automatic follow-ups cost four people
+> A month, on yearly billing
+Plan | Four people | What else it adds
+{freshsales.io} Freshsales Pro | $156 | Territories and contact scoring
+{tryomniscient.com} Omniscient Growth | $156 | Lead finding and call notes
+{salesflare.com} Salesflare Pro | $196 | User permissions
+{tryomniscient.com} Omniscient Pro | $236 | Pipeline board and forecast
+{attio.com} Attio Pro | $337 | Custom objects and call intelligence
+```
 
 Twelve of the 13 CRMs have a free plan or a free trial, so you can run these checks before you pay. The exception is Day AI. Its free seats come with a paid agent, so ask what you can try first.
 

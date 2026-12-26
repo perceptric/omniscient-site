@@ -11,17 +11,28 @@ summary: "What an AI CRM is, the four levels of AI you'll find inside one, how v
 
 # What Is an AI CRM? Definition, Examples and Best Tools
 
-A CRM is where your team tracks customers and deals. A traditional one only knows what someone typed into it. If a buyer emails on Thursday night asking for six seats before the end of the quarter, and no one logs it, the CRM has no idea.
+An AI CRM goes through your inbox, calendar and calls, records what matters and helps with the next step. A traditional CRM, the place where your team tracks customers and deals, only knows what someone typed into it.
 
-An AI CRM reads that email for you. It goes through your inbox, calendar and calls, records what matters and helps with the next step.
+Say a buyer emails on Thursday night asking for six seats before the end of the quarter. If no one logs it, a traditional CRM has no idea. An AI CRM reads that email for you.
 
-This guide explains what an AI CRM is, the four levels of AI inside one, and how vendors charge for it. Then we compare 7 AI CRMs, with what each one would cost a team of three.
+Below, we cover the four levels of AI inside a CRM and how vendors charge for it, then compare 7 AI CRMs, with what each one would cost a team of three.
 
 ## What is an AI CRM?
 
 **An AI CRM is a customer relationship manager that uses AI to capture customer data, answer questions about it and do routine sales work for you.**
 
-It starts by connecting to your inbox, calendar and call notes. A language model, which is the kind of AI that reads and writes text, works out who each message is about. It then files the message under the right person, company and deal. In the example above, the email would land on the buyer's record, along with the six seats and the deadline.
+It starts by connecting to your inbox, calendar and call notes. A language model, which is the kind of AI that reads and writes text, works out who each message is about. It then files the message under the right person, company and deal. In the example above, the email would land on the buyer's record, along with the six seats and the deadline. Here's what Otto, the AI agent in Omniscient, would suggest from it:
+
+```graphic
+kind: quote
+# One late email, three updates ready to accept
+who: Buyer | Email, Thursday 9:40 PM
+say: Hi, sorry to write so late. ==Could we get six seats before the end of the quarter?== My manager is asking.
+set: Seats | - | 6
+set: Close date | - | Mar 31
+set: Next step | - | Send a price for six seats
+note: Example data
+```
 
 Most AI CRMs share the same core features:
 
@@ -36,6 +47,16 @@ There is one clear limit. An AI CRM only knows what it can see. If you agree on 
 
 It depends on how many customers you have. With around 20, a shared spreadsheet can do the job for a while. The trouble starts when two reps email the same buyer in one week, or when a promise gets lost between them.
 
+```graphic
+kind: rows
+# Spreadsheet or AI CRM?
+> Go by what went wrong last month
+You have about 20 customers and know them all | [= Spreadsheet] | It can do the job for a while
+Two of you emailed the same buyer in one week | [+ AI CRM] | Both emails land on one record
+Someone asked what you promised, and nobody knew | [+ AI CRM] | You can ask, and see where the answer came from
+Most deals are agreed over lunch | [~ Either] | Someone has to type it in both ways
+```
+
 At that point, an AI CRM gives you:
 
 - **Less data entry:** Emails and calls are filed without anyone typing.
@@ -43,7 +64,9 @@ At that point, an AI CRM gives you:
 - **Better meetings:** A short brief is ready before you join the call.
 - **One shared memory:** If a rep is off sick, a teammate can see what was promised.
 
-A common worry is whether the AI will email customers without asking. The answer varies by tool, so check the settings before you connect an inbox. In Omniscient, the first tool on our list, the AI writes the draft and you press send. (It has no phone dialer, so calling is a job for another tool.)
+A common worry is whether the AI will email customers without asking. The answer varies by tool, so check the settings before you connect an inbox. In Omniscient, the first tool on our list, the AI writes the draft and you press send. The email below hasn't gone anywhere yet, and it won't until the rep opens it in Gmail and sends it (the screenshots show a made-up company called Northwind):
+
+![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft is only a draft until you send it")
 
 ## The four levels of AI in a CRM
 
@@ -55,6 +78,10 @@ When a vendor says its CRM "has AI", that can mean a button that rewrites your e
 2. **Insights** point things out, such as a lead worth calling or a customer who might leave.
 3. **Automation** does the filing: it logs emails, fills fields and merges duplicates.
 4. **Agents** do a whole job, such as building a list of companies that look like your best customers.
+
+Level 4 is easiest to understand when you see one. Someone asks for heads of operations at Midwest logistics companies, and the agent comes back with 48 people to choose from:
+
+![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "A level 4 job: the whole list, from one sentence")
 
 If data entry is what your team skips, level 3 is the one to look for first. A CRM built around level 4 is often called an [agentic CRM](/blog/agentic-crm/).
 
@@ -73,6 +100,18 @@ Here's what a normal day looks like for a rep when the AI handles the reading an
 
 The rep still runs the demo and agrees on the price. Those parts don't change.
 
+### What the morning looks like
+
+The digest in step 1 is an email you can read on your phone. This one says there are two meetings and three replies to write, and lists them by customer:
+
+![A morning digest email from Omniscient: two meetings today, three emails to answer and two deals that need attention](/assets/blog/product/morning-digest.webp "A daily digest from Omniscient")
+
+### What the deal looks like after the call
+
+By step 3, the call is on the deal's timeline. You can see it at the bottom here, with a short summary and a button to read the full notes:
+
+![A deal's activity in Omniscient: an upcoming meeting, an email from the customer and a past call with Otto's notes](/assets/blog/product/deal-timeline.webp "A call written up on the deal, next to the emails and the next meeting")
+
 ## How do AI CRMs charge for AI?
 
 Prices vary a lot. A team of three can use an AI CRM for nothing, or pay $1,035 a month for Salesforce with its sales agents. Most of that gap comes down to four pricing models:
@@ -83,6 +122,20 @@ Prices vary a lot. A team of three can use an AI CRM for nothing, or pay $1,035 
 - **Credits:** AI features spend from a monthly pool, like data on a phone plan. When the pool is empty, you wait or pay for more.
 - **Per agent:** You pay for each AI agent, and your teammates may join free.
 - **Higher editions:** The best AI is only on the bigger plans, so those are the plans to compare on price.
+
+Here's how that turns out for a team of three on yearly billing:
+
+```graphic
+kind: rows
+# What three people pay a month
+{clarify.ai} Clarify Free | [+ $0] | 1,000 credits a month for the whole team
+{attio.com} Attio Free | [+ $0] | Ask Attio, but no call notes until Pro
+{day.ai} Day AI | [= $60] | One Professional agent, teammates free
+{salesforce.com} Salesforce Starter Suite | [= $75] | AI sync of emails, events and contacts
+{tryomniscient.com} Omniscient Growth | [= $117] | AI in every seat, no credits
+{attio.com} Attio Pro | [= $258] | Adds call notes
+{salesforce.com} Salesforce with sales agents | [= From $1,035] | Core plus Agentforce for Sales
+```
 
 Not sure how many credits you'd need? Start with a free plan and see how much of the pool one normal week uses.
 
@@ -109,9 +162,15 @@ What matters most to you?
 
 Omniscient is one agentic CRM for the whole sales motion, so it covers the work from the first lead to the closed deal. Otto, its AI agent, finds new buyers, writes up calls and drafts replies. All of that runs on [Omniscience](/product/omniscience/), one shared memory of every customer conversation.
 
-That memory is most useful right before a call. Ask Otto what the buyer said about budget last time, and you get their words along with the date.
+That memory is most useful right before a call. Ask Otto what the buyer agreed to last time, and you get the short version. In this answer, look at the second half: it lists what the buyer is still waiting for, and offers to save it as the next step.
+
+![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "A quick check before the next call")
 
 It has limits. There's no phone dialer or bulk marketing email. The pipeline board and forecast need Pro, and deal reviews need Enterprise. It's also newer than Salesforce, with a shorter track record.
+
+If you do go for Pro, this is the board. Each card shows the company, the amount, the close date and who owns it:
+
+![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on Pro and up")
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=what-is-an-ai-crm&start=crm
@@ -124,8 +183,6 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - [Backs every answer with the customer's quote](/product/ask-ai/)
 - [Uses shared skills, so all reps work the same way](/product/skills/)
 - [Includes AI in every seat](/pricing/)
-
-![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
 
 **Cons:**
 
@@ -205,7 +262,11 @@ There's a free edition that gives a team of three a place to keep a customer lis
 
 Attio is an AI CRM that you shape yourself. You choose the records and fields, a bit like building a spreadsheet that knows your customers.
 
-The free plan is a good way to test it. Connect three inboxes, and the people you email become contacts with company details filled in. From there, you can ask Ask Attio questions such as "Which customers haven't heard from us since May?"
+The free plan is a good way to test it. Connect three inboxes, and the people you email become contacts with company details filled in. On a company's page, those details sit on the left, with emails and notes on the right:
+
+![An Attio company record for Mailchimp with company details on the left and an Overview tab showing highlights, recent activity, emails and notes](/assets/blog/attio-review/attio-record.webp "A company page with details, emails and notes. Image: Attio help center")
+
+From there, you can ask Ask Attio questions such as "Which customers haven't heard from us since May?"
 
 Attio works best when someone on the team enjoys setting things up. If no one does, try Clarify first.
 
@@ -262,6 +323,10 @@ This model works well for people who are comfortable handing work over. It costs
 ### 6. Lightfield
 
 Lightfield combines a CRM with a meeting recorder and an email tool. It records your demo, suggests updates to the deal and sends the follow-up emails in order.
+
+You can also ask it about everything it has recorded. Here, someone asks why accounts were lost last quarter, and the answer names the blocker that came up most:
+
+![The Ask Lightfield chat answering what the accounts lost last quarter had in common, with a short summary of the shared blocker and the open deals it affects](/assets/blog/lightfield-crm-review/lightfield-ask.webp "One question, answered from every lost account. Image: lightfield.com")
 
 That's a good match for a growing team that already pays for a recorder and an email tool separately. For a first AI CRM, it's a bigger commitment, because you buy it through a sales call and pay for the year. Clarify records calls too, and you can sign up for it tonight.
 

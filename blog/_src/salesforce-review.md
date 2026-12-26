@@ -11,17 +11,27 @@ summary: "What Salesforce Sales Cloud does best, how its six editions and Agentf
 
 # Salesforce Review (2027): Is It a Good CRM?
 
-People who have used Salesforce at a big company tend to have strong opinions about it. Some miss it, and some are glad to be rid of it. Both groups are describing the same product: a CRM that can be shaped to almost any way of selling, as long as someone does the shaping.
+Salesforce is a good CRM if your sales process is complicated and you have someone to set it up. If you're a small team that wants to start selling this week, it's probably more than you need, and the feature you want is often one edition above the price you had in mind.
 
-That makes the usual question, whether Salesforce is good, less useful than a second one: is it good for a team like yours? The answer depends mostly on the edition. Salesforce Sales Cloud has six of them, and the one feature you need is often a level above the price you had in mind.
+People who have used it at a big company tend to have strong opinions. Some miss it, and some are glad to be rid of it. Both groups are describing the same product: a CRM that can be shaped to almost any way of selling, as long as someone does the shaping.
 
-This Salesforce CRM review explains what the platform does best, which edition each feature starts on, and what it costs for a small team. We also cover when to pick something lighter. All prices are in US dollars.
+This Salesforce CRM review explains what Sales Cloud does best, which of its six editions each feature starts on, and what it costs for a small team. We also cover when to pick something lighter. All prices are in US dollars.
 
 ## Is Salesforce a good CRM?
 
 **Salesforce is a good CRM for companies that want one platform they can shape to almost any sales process, with room to grow into thousands of users.** Mid-market and enterprise teams get the most from it, especially with an admin or partner to set it up. Small teams can start on the free or starter suites.
 
 The entry price can be misleading, though. Starter Suite costs $25 a user a month, but quotes and forecasting start on Pro Suite, which costs $100 billed yearly. For a team of six, needing to send quotes from the CRM takes the bill from $150 a month to $600.
+
+```graphic
+kind: table
+# How one missing feature changes the bill for six people
+You need | Lowest edition | Six people, a month
+Email marketing and the mobile app | Starter Suite, $25 | [+ $150]
+Quotes and a forecast | Pro Suite, $100 | [~ $600]
+Insights from your sales calls | Core, $195 | [- $1,170]
+note: Pro Suite and Core are billed yearly.
+```
 
 If that sounds like more CRM than you need, consider an agentic CRM like Omniscient, which has an AI agent that helps keep deals up to date. The tradeoff is flexibility: Salesforce can be shaped much further. Omniscient also has no phone dialer.
 
@@ -33,9 +43,26 @@ Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motio
 
 ## What does Salesforce do better than other CRMs?
 
-Its main strength is handling sales processes that don't fit a standard form. Imagine that every deal you sell needs a security review and a legal sign-off, and then the contract renews each year. In Salesforce, each of those can be its own kind of record, with its own fields, page and rules.
+It handles sales processes that don't fit a standard form, and it keeps handling them as you grow.
 
-Its second strength is scale. The same platform runs a 5-person team and a sales floor of thousands, so you're unlikely to outgrow it. When you need something it doesn't do, AgentExchange has thousands of apps, and there's a large network of partners and admins to ask.
+### You can give every step its own record
+
+Imagine that every deal you sell needs a security review and a legal sign-off, and then the contract renews each year. In Salesforce, each of those can be its own kind of record, with its own fields, page and rules.
+
+```graphic
+kind: cards
+# One deal, three custom records
+lock | Security review | Fields for the reviewer, the date and the result. | [= Has its own page]
+doc | Legal sign-off | A rule can hold the deal until legal says yes. | [= Has its own page]
+clock | Yearly renewal | Its own amount and date, separate from the first sale. | [= Has its own page]
+note: Example of how a company might set this up
+```
+
+### You're unlikely to outgrow it
+
+The same platform runs a 5-person team and a sales floor of thousands. When you need something it doesn't do, AgentExchange has thousands of apps, and there's a large network of partners and admins to ask.
+
+### Someone has to run it
 
 The two strengths have the same cost. A system that can do anything has to be told what to do, and it's possible to end up with a very capable CRM that only one person on your team understands.
 
@@ -49,15 +76,15 @@ What changes as you move up is how much the system tells you. On Core and above,
 
 ### Agentforce, Salesforce's AI agents
 
-[Agentforce](https://www.salesforce.com/sales/) is a family of AI agents that can research prospects, prep deals, nurture leads and flag risks before a deal stalls. It belongs to the upper half of the price list, and there are two things to understand about how it's sold.
+[Agentforce](https://www.salesforce.com/sales/) is a family of AI agents that can research prospects, prep deals, nurture leads and flag risks before a deal stalls. It belongs to the upper half of the price list, so check two things: what's included, and what isn't.
 
-The first is what's included. [Core and above include built-in AI](https://www.salesforce.com/sales/pricing/) with Agentforce skills, plus a set of Flex Credits for agent work. Each org gets 500,000 credits on Core, 1 million on Advanced and 2.75 million on Max.
+**Included:** [Core and above include built-in AI](https://www.salesforce.com/sales/pricing/) with Agentforce skills, plus a set of Flex Credits for agent work. Each org gets 500,000 credits on Core, 1 million on Advanced and 2.75 million on Max.
 
-The second is what isn't. The full Agentforce for Sales only comes with Max. On Core and Advanced, it's an add-on from $150 per user a month, which takes a Core seat from $195 to $345.
+**Not included:** the full Agentforce for Sales only comes with Max. On Core and Advanced, it's an add-on from $150 per user a month, which takes a Core seat from $195 to $345.
+
+If you run through your credits, you can buy [Flex Credits at $500 per 100,000](https://www.salesforce.com/agentforce/pricing/), paid per action. Customer-facing agents can also be priced at $2 per conversation. To try building an agent first, you can start free with Salesforce Foundations. Here are all four side by side:
 
 ![How Salesforce charges for Agentforce: Salesforce Foundations is free to start; Flex Credits cost $500 per 100,000 credits, paid per action; Conversations cost $2 each for customer-facing agents; Core, Advanced and Max include 500,000, 1 million and 2.75 million Flex Credits per org](agentforce.svg "How Salesforce charges for Agentforce")
-
-If you run through your credits, you can buy [Flex Credits at $500 per 100,000](https://www.salesforce.com/agentforce/pricing/), paid per action. Customer-facing agents can also be priced at $2 per conversation. To try building an agent first, you can start free with Salesforce Foundations.
 
 ### Email sync and activity capture
 
@@ -150,17 +177,48 @@ You can also read our guide to [what an agentic CRM is](/blog/agentic-crm/), or 
 
 These two suit different companies. If you need territory planning, commissions or deep customization, choose Salesforce. Omniscient is for smaller teams that want less typing and less setup.
 
-Omniscient is one agentic CRM for the whole sales motion, and most of the work is done by Otto, its built-in agent. Suppose a buyer tells you on a Teams call that half the order can wait until next year. Otto writes the notes and suggests a smaller amount for the deal, with the buyer's words beside it. You check it and accept.
+Omniscient is one agentic CRM for the whole sales motion, and most of the work is done by Otto, its built-in agent. Here's what that looks like in practice.
 
-What the buyer said doesn't get lost, either. Later on, your manager can ask, "Which buyers told us to come back next year?" and get the answer with quotes and dates. That works because every email, meeting and call is kept in [Omniscience](/product/omniscience/), a shared memory. Otto also builds lead lists with work emails, and its [skills](/product/skills/) cover jobs such as researching an account or reviewing the pipeline.
+### After a call, Otto suggests the change
 
-![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
+Suppose a buyer tells you on a Teams call that half the order can wait until next year. Otto writes the notes and suggests a smaller amount for the deal, with the buyer's words beside it. You check it and accept.
 
-To be clear about its limits, Omniscient has no phone dialer or bulk marketing email. Its pipeline board and forecast start on Pro, and deal reviews come with Enterprise. It's also a much newer product than Salesforce, with a shorter track record.
+```graphic
+kind: quote
+# Half the order moves to next year, and so does the amount
+who: Buyer | Teams call
+say: We still want to go ahead. ==Let's do 20 units now, and the other 20 can wait until next year.==
+set: Amount | $40,000 | $20,000
+note: Example data
+```
+
+The notes land on the meeting itself, with what you learned and who does what next. The screenshots here show a made-up company called Northwind.
+
+![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a Google Meet call")
+
+### Later on, anyone can ask about it
+
+What the buyer said doesn't get lost, either. Your manager can ask, "Which buyers told us to come back next year?" and get the answer with quotes and dates. That works because every email, meeting and call is kept in [Omniscience](/product/omniscience/), a shared memory.
+
+When someone asks what a customer agreed to, Otto lists it, along with what's still in the way:
+
+![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Asking Otto what a customer agreed to")
+
+Otto also builds lead lists with work emails, and its [skills](/product/skills/) cover jobs such as researching an account or reviewing the pipeline.
+
+### Where Omniscient falls short
+
+Omniscient has no phone dialer or bulk marketing email. Its pipeline board and forecast start on Pro, and deal reviews come with Enterprise. It's also a much newer product than Salesforce, with a shorter track record.
+
+### What it costs, and how to test it
 
 [Omniscient's plans](/pricing/) cost $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly, and AI comes with every seat. A team of six would pay $354 a month on Omniscient Pro, compared with $600 on Salesforce Pro Suite.
 
-You don't have to leave Salesforce to test it. The [import from Salesforce](/integrations/) uses read-only access and brings over accounts, contacts, leads, opportunities and notes. The trial is free for 14 days with no credit card.
+You don't have to leave Salesforce to test it. The [import from Salesforce](/integrations/) uses read-only access and brings over accounts, contacts, leads, opportunities and notes. You start it in Settings, under Imports:
+
+![Omniscient's Imports page with Salesforce picked, a Connect Salesforce button and two finished imports below it](/assets/blog/product/import-salesforce.webp "One click to connect Salesforce")
+
+The trial is free for 14 days with no credit card.
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=salesforce-review&start=crm)**
 

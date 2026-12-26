@@ -1231,6 +1231,36 @@
       "claim": "Bills and credits are worked out for a team of eight, and the opening pictures five calls by 4:45",
       "status": "example",
       "evidence": "Sample size for the math"
+    },
+    {
+      "id": "graphic-math-1",
+      "claim": "Eight Omniscient Pro seats cost $472",
+      "status": "math",
+      "evidence": "8 x 59 = 472"
+    },
+    {
+      "id": "graphic-math-2",
+      "claim": "Eight folk Premium seats cost $384",
+      "status": "math",
+      "evidence": "8 x 48 = 384"
+    },
+    {
+      "id": "graphic-math-3",
+      "claim": "Eight people on Attio Pro cost $653",
+      "status": "math",
+      "evidence": "100 + 7 x 79 = 653"
+    },
+    {
+      "id": "graphic-math-4",
+      "claim": "Eight Dynamics Sales Enterprise seats cost $840",
+      "status": "math",
+      "evidence": "8 x 105 = 840"
+    },
+    {
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics and the Northwind screenshots: $36,000, $48,000, 31",
+      "status": "example",
+      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
     }
   ]
 }

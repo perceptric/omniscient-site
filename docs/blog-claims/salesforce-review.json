@@ -391,6 +391,12 @@
       "claim": "Six Omniscient Pro seats cost $354 a month billed yearly",
       "status": "math",
       "evidence": "6 x $59"
+    },
+    {
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics and the Northwind screenshots: 20, $20,000, $40,000",
+      "status": "example",
+      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
     }
   ]
 }

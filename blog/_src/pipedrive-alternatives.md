@@ -11,11 +11,9 @@ summary: "Compare 13 Pipedrive alternatives by how you sell, with pros, cons and
 
 # 13 Best Pipedrive Alternatives in 2027
 
-Pipedrive is a sales CRM built around one clear idea: a board that shows where every deal stands.
+The best Pipedrive alternative is Omniscient if you want your deals to stay current without typing, HubSpot if marketing is growing as fast as sales, and Close if your team sells by phone. If you like Pipedrive's board and only miss email sync, stay and upgrade instead.
 
-The board only works if someone keeps it up to date, though. On the Lite plan, reps log emails by hand and remember each follow-up themselves, because email sync and automations start on Growth.
-
-If you're looking at Pipedrive alternatives, you're probably trying to answer one of these questions:
+The board only works if someone keeps it up to date. On the Lite plan, reps log emails by hand and remember each follow-up themselves, because email sync and automations start on Growth. That usually leads to one of these questions:
 
 - Which CRM keeps deals current with less typing?
 - Which one has the feature we need on a lower plan?
@@ -44,7 +42,11 @@ Most of these tools run as a web app with mobile apps. Some add a Chrome extensi
 
 Most teams start looking because the feature they want is on a higher plan.
 
-With [Pipedrive](https://www.pipedrive.com/en) Lite, the board depends on how much your reps type. When the week gets busy, they stop updating it, and soon no one trusts the numbers. To fix that, you'd move up:
+This is the board in question. Each card has a value and an owner, and it stays in its column until someone moves it:
+
+![The Pipedrive Deals view in pipeline mode, with columns for Qualified, Contact Made, Demo Scheduled, Proposal Made and Negotiations Started, each holding deal cards with a value and owner](/assets/blog/pipedrive-review/pipedrive-pipeline.webp "The pipeline board. Image: Pipedrive help center")
+
+With [Pipedrive](https://www.pipedrive.com/en) Lite, that board depends on how much your reps type. When the week gets busy, they stop updating it, and soon no one trusts the numbers. To fix that, you'd move up:
 
 - **Growth** adds email sync, automations and the forecast view, with 5 sequences for the whole company to share.
 - **Premium** includes LeadBooster, the lead capture kit.
@@ -85,7 +87,21 @@ What do you want next?
 
 Omniscient is a Pipedrive alternative that covers the whole sales motion in one agentic CRM. It's best for teams that sell through email and meetings.
 
-Its built-in agent, Otto, does the updating that reps tend to skip. If a buyer asks for more seats on Thursday's call, Otto suggests the new amount with the buyer's own words beside it, and you accept or skip.
+Its built-in agent, Otto, does the updating that reps tend to skip. If a buyer asks for more seats on Thursday's call, Otto suggests the new amount with the buyer's own words beside it, and you accept or skip:
+
+```graphic
+kind: quote
+# A deal update no one had to type
+who: Buyer | Thursday's call
+say: The pilot went well. ==We'll need 25 seats now, not 15==, because the support team wants in too.
+set: Seats | 15 | 25
+set: Amount | $18,000 | $30,000
+note: Example data
+```
+
+You can also ask Otto which deals need you. In this example from a made-up company called Northwind, it lists three that close soon, then offers to fix an amount that's out of date:
+
+![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000 with the Confirm button ringed](/assets/blog/product/otto-deals-this-week.webp "Nothing changes until you press Confirm")
 
 Otto also finds leads with work emails and writes up your calls. All of it goes into Omniscience, one shared memory of every customer conversation.
 
@@ -95,9 +111,9 @@ It has limits you should know before you try it. There's no phone dialer, so a t
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=pipedrive-alternatives&start=crm
 ```
 
-This is what the board looks like after a Pipedrive import:
+The board will feel familiar. Each column adds up its deals, and each card shows the company, amount, close date and owner:
 
-![Omniscient's pipeline board after a Pipedrive import, with opportunities in the stages brought over from Pipedrive: Qualified, Contact made, Demo scheduled and Proposal made. Each card shows its amount, owner and next step, and a suggested update from a call raises Pallet Cloud's amount from $18,000 to $30,000, waiting to be accepted or skipped.](pipeline.shot.html)
+![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on Pro and up")
 
 **Pros:**
 
@@ -130,6 +146,10 @@ HubSpot is the Pipedrive alternative to consider when marketing is growing as fa
 You can start small, because two people can use it free for as long as they like.
 
 It gets expensive when you move up. Sequences start on Professional, where a team of five pays $450 to $500 a month. Freshsales has sequences on Pro for $195.
+
+In a HubSpot sequence, you write each email once, and it fills in the buyer's name and company:
+
+![A HubSpot sequence step, Automated Email Day 1, with company and first name tokens in the email and a menu to edit, replace or clone the email](/assets/blog/hubspot-crm-review/hubspot-sequence.webp "An automated email step in a sequence. Image: HubSpot Knowledge Base")
 
 **Pros:**
 
@@ -260,6 +280,10 @@ SDRs and founders who like talking to people are the best fit. The move is easie
 
 If your team mostly emails, choose something else. Automated follow-ups cost $99 a user here, and you'd be paying for a dialer you don't use. Salesflare Pro sends multi-step email follow-ups for $49.
 
+On Growth, those follow-ups are called Workflows. The list shows how many leads are active in each one and how many met the goal:
+
+![The Close Workflows list with workflows such as New Lead Outreach and SMS Customer Follow Up, each with active, bounced and goal met numbers](/assets/blog/close-crm-review/close-workflows.webp "Workflows start on Growth. Image: Close help center")
+
 **Pros:**
 
 - Calls, SMS and email on every plan
@@ -348,6 +372,10 @@ Attio is a flexible CRM for businesses that don't fit on a board of deal cards.
 
 Let's say partners send you new customers and earn a fee for it. In Attio, you can give partners their own kind of record and link each one to the customers they sent. Then you can ask in plain words who brought in the most this year.
 
+You ask in a chat panel. Here, someone wants help with their next meeting, and the answer starts with the prospect and the deal:
+
+![An Ask Attio chat where a user asks to prep their next meeting and gets a meeting overview with the prospect, deal stage, deal size and external participants](/assets/blog/attio-review/attio-ask.webp "Ask Attio prepping a meeting. Image: Attio help center")
+
 Startups with unusual data get the most out of that freedom. In exchange, someone has to design the setup, and it should be a person who enjoys it. If you'd rather have a ready-made board, your team will be selling sooner on Less Annoying CRM.
 
 **Pros:**
@@ -379,7 +407,11 @@ Startups with unusual data get the most out of that freedom. In exchange, someon
 
 Copper puts the CRM inside Gmail. When a new lead writes in, the rep can save the contact, read past emails and book a meeting from the same window.
 
-On Professional, a won deal can then become a project for the people who do the work. This is the reason to pick Copper over Streak, which also works in Gmail. Agencies and consultants benefit the most, because much of their work starts after the deal is signed.
+On Professional, a won deal can then become a project for the people who do the work. In this automation, the trigger is an opportunity in the Sales pipeline that changes to Won:
+
+![A Copper workflow automation trigger set to run when a specific field is updated on an opportunity, with conditions for Status equals Won and Pipeline equals Sales](/assets/blog/copper-crm-review/copper-workflow.webp "A workflow that starts when a deal is won. Image: Copper help center")
+
+This is the reason to pick Copper over Streak, which also works in Gmail. Agencies and consultants benefit the most, because much of their work starts after the deal is signed.
 
 Copper is built around Google Workspace. If your team uses Outlook, choose another tool.
 
@@ -419,7 +451,11 @@ A typical workflow has three steps:
 
 An AI assistant can also recap your last exchange before you write back.
 
-If your team runs on deal stages, compare the plans first. Standard shows contacts in a pipeline view, but a deal with its own record needs Premium at $48. Salesflare also works inside LinkedIn, and its pipelines start at $29.
+If your team runs on deal stages, compare the plans first. Standard shows contacts in a pipeline view, but a deal with its own record needs Premium at $48.
+
+You can see the difference on this board, where each card is a person:
+
+![A folk pipeline board with To contact, Contacted and Book intro call columns, contact cards with company, tags and owner, and Add people, Email all and Enrich all buttons](/assets/blog/folk-crm-review/folk-pipeline.webp "A folk pipeline board. Image: folk help center") Salesflare also works inside LinkedIn, and its pipelines start at $29.
 
 **Pros:**
 
@@ -531,6 +567,19 @@ Less Annoying CRM | lessannoyingcrm.com | 4.8/5 | One simple plan | [$15/user/mo
 
 Stay if the pipeline itself works for you and you're only missing email sync. Moving from Lite to Growth takes less effort than changing CRMs, as long as your company can share 5 sequences.
 
+```graphic
+kind: rows
+# Upgrade Pipedrive, or switch?
+> Start with what you're missing today
+Email sync, and the board is fine | [~ Upgrade to Growth] | Less work than changing CRMs
+Forms and chat for your website | [~ Upgrade to Premium] | LeadBooster is included
+Calls, texts and email in one place | [+ Close] | They're part of every plan
+Marketing and sales on one database | [+ HubSpot] | Forms and emails show on the deal
+New leads, call notes and deal updates | [+ Omniscient] | Otto does the work, you approve it
+```
+
+### What's hard to replace
+
 [Pipedrive](https://www.pipedrive.com/en) also has features that are hard to replace:
 
 - **A visual pipeline on every plan:** Reps drag deals through stages, and the board shows what to work on next. On Omniscient, the board starts on Pro.
@@ -539,15 +588,35 @@ Stay if the pipeline itself works for you and you're only missing email sync. Mo
 - **Unlimited contacts:** Pipedrive limits leads and deals instead, and a top-up raises one limit without a plan change.
 - **A Marketplace of add-on apps:** You can connect tools you already pay for, and add LinkedIn that way too.
 
+The Sales Assistant opens as a chat, with a choice between your data and help with Pipedrive itself:
+
+![The Pipedrive Sales Assistant panel greeting the user, with options to ask about your data or ask about Pipedrive, and an Ask your first question button](/assets/blog/pipedrive-review/pipedrive-assistant.webp "The AI Sales Assistant. Image: Pipedrive help center")
+
 ## How to choose a Pipedrive alternative
 
-Start with the one thing you wish Pipedrive did. Pick the two CRMs that do it best, then run a real week through both free trials. During that week, check five things:
+Start with the one thing you wish Pipedrive did. Pick the two CRMs that do it best, then run a real week through both free trials. During that week, check five things.
 
-1. **The price of the plan you'll use.** Let's say five of you want sequences. Freshsales looks like $45 a month for five, but the plan with sequences is $195. On monday CRM, it's $140 on Pro.
-2. **How much it fills in without help.** Connect one inbox on day one and look again on Friday. If a rep still types in phone numbers, you have your answer.
-3. **Where call notes end up.** Log one real call and see what happens to the notes and the next step. It tells you more about the typing you'll save than a demo video.
-4. **What it knows about a customer.** Ask "What did they say about price?" Some CRMs answer from your emails and calls, while others only know the fields you typed.
-5. **What viewers cost.** HubSpot's paid plans and monday CRM let people view for free. Streak charges for every one of them, so a founder and a bookkeeper add two seats.
+### 1. The price of the plan you'll use
+
+Let's say five of you want sequences. Freshsales looks like $45 a month for five, but the plan with sequences is $195. On monday CRM, it's $140 on Pro.
+
+### 2. How much it fills in without help
+
+Connect one inbox on day one and look again on Friday. If a rep still types in phone numbers, you have your answer.
+
+### 3. Where call notes end up
+
+Log one real call and see what happens to the notes and the next step. It tells you more about the typing you'll save than a demo video. In Omniscient, a call ends up as a short summary, with next steps under each person's name:
+
+![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a Google Meet call")
+
+### 4. What it knows about a customer
+
+Ask "What did they say about price?" Some CRMs answer from your emails and calls, while others only know the fields you typed.
+
+### 5. What viewers cost
+
+HubSpot's paid plans and monday CRM let people view for free. Streak charges for every one of them, so a founder and a bookkeeper add two seats.
 
 ## How to move from Pipedrive to another CRM
 
@@ -565,7 +634,27 @@ Follow these five steps:
 
 Some vendors will help you with the move. Close and Nutshell move your data for free, and folk's team imports it from Premium up.
 
-Omniscient has its own Pipedrive importer, and it also imports from HubSpot, Salesforce and Attio. Once your deals are in, Otto reads new meetings and emails and suggests a stage, amount or next step, with the customer's words behind each one. Your board doesn't change until you accept.
+### What moves from Pipedrive to Omniscient
+
+Omniscient has its own Pipedrive importer, and it also imports from HubSpot, Salesforce and Attio. Your stages come with you, so the board starts out the way you left it:
+
+```graphic
+kind: table
+# From Pipedrive to Omniscient
+Pipedrive | Omniscient | What to know
+Organizations | Companies | Website comes from people's work email
+People | People | Matched by email, so no duplicates
+Pipelines | Pipelines | Each stage keeps its win probability
+Deals | Opportunities | Won and lost deals keep their status
+Notes | Notes | Stay with the same record
+Activities, products and custom fields | [- Stay in Pipedrive] | Export these first
+```
+
+You run it from Settings, then Imports. Pick Pipedrive at the top and press Connect:
+
+![Omniscient's Imports page with Pipedrive picked, a Connect Pipedrive button and two finished imports from other CRMs below it](/assets/blog/product/import-pipedrive.webp "One click to connect Pipedrive")
+
+Once your deals are in, Otto reads new meetings and emails and suggests a stage, amount or next step, with the customer's words behind each one. Your board doesn't change until you accept.
 
 Is typing your main complaint? Our guide to the [CRM with automatic data entry](/blog/crm-with-automatic-data-entry/) looks at that one job. For agents and call notes, read about the [best AI CRM](/blog/best-ai-crm/).
 

@@ -11,9 +11,7 @@ summary: "What you get for Monaco CRM's $10,000 start, how it works step by step
 
 # Monaco CRM Review (2027): Is It a Good CRM?
 
-It costs **$10,000** to start with Monaco CRM, paid the day you sign. For a young startup, that's a serious amount of money to spend before a single email goes out.
-
-So what do you get for it?
+It costs **$10,000** to start with Monaco CRM, paid the day you sign. That can be money well spent if you've raised a round and want someone to set up sales for you, and it's a lot if you're still working out who buys from you.
 
 Monaco is an AI-native revenue platform for startups, which means AI does much of the sales work inside it. You also get a person: a sales expert from Monaco who works alongside your team. In this review, we'll break down what the $10,000 pays for, what happens once it's spent, and which startups should consider it.
 
@@ -35,7 +33,11 @@ Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motio
 
 Most new CRMs are empty until you fill them. Monaco isn't, and that's its biggest strength. On day one, it already shows the companies you could sell to, each with a score and the people likely to buy.
 
+The pitch is aimed at founders who haven't sold before. On the homepage, one of Monaco's investors says it takes away risk for "founders without sales backgrounds":
+
 ![Monaco homepage](tool:monaco.com)
+
+### Monaco's team sets it up with you
 
 Monaco's team does the rest of the setup with you:
 
@@ -43,6 +45,21 @@ Monaco's team does the rest of the setup with you:
 - They import the pipeline you already have.
 
 From there, agents draft emails, send reminders and update records. Users and agents are both unlimited, so your engineers can have access without costing you a seat.
+
+Here's how that splits the work, next to a CRM you set up yourself:
+
+```graphic
+kind: table
+# Who does the setup?
+Job | {monaco.com} Monaco | {tryomniscient.com} Omniscient
+A list of companies to sell to | [+ There on day one] | You describe the buyer, Otto builds the list
+Outreach | [+ Monaco's team sets it up] | You build it
+Your current pipeline | [+ Monaco's team imports it] | You run the import
+A sales expert | [+ Included] | [- Not included]
+Cost to start | $10,000 upfront | From $39 a seat a month, billed yearly
+```
+
+### It comes with people, for better or worse
 
 This won't suit everyone. Monaco comes with people, a sales call and a plan, so founders who like to figure things out alone may find it a poor match.
 
@@ -59,6 +76,8 @@ Monaco starts with your [total addressable market](https://www.monaco.com/produc
 Next, AI scores every account and gives a short reason for the fit. If you have hundreds of companies and time to call ten, the score tells you where to start. And because you can read the reason, you can overrule it when you know better.
 
 Building the list uses the same credits as everything else, so part of your $10,000 is gone before outreach begins.
+
+In this list, every account has a score, and Monaco also shows who's connected to each one:
 
 ![The Monaco accounts table listing companies with a status, an A score marked Burning, industries, the people connected to each account, and yes or no columns for common investor and sales-led growth](monaco-accounts.webp "Scored accounts in Monaco. Image: monaco.com")
 
@@ -84,7 +103,7 @@ As a deal progresses, Monaco moves the stage along with buying signals and fills
 
 ### Step 6: Ask what to do next
 
-Ask Monaco is a chat for deciding where your time should go. Ask it for the top leads to work on, and it suggests who to contact and what to do.
+Ask Monaco is a chat for deciding where your time should go. Ask it for the top leads to work on, and it suggests who to contact and what to do. Here, someone asks for five leads and a plan for reaching them:
 
 ![The Chat with Monaco panel answering a request for the top 5 leads to prioritize, with a short table of accounts, scores and statuses](monaco-chat.webp "Ask Monaco. Image: monaco.com")
 
@@ -110,7 +129,16 @@ It works in three stages:
 
 Stage three is where the budget gets harder to predict. Nothing pauses when your credits run out. The agents keep working, and your bill now depends on the size of your market, the signals you run and how much you send.
 
-There are two ways to stay on top of it. First, the product shows your spend by category in near real time, so check it each week. Second, Monaco gives you a cost estimate on a call. Ask for a normal month and a busy month, so you know the range.
+There are two ways to stay on top of it. First, the product shows your spend by category in near real time, so check it each week. Second, Monaco gives you a cost estimate on a call. Ask for a normal month and a busy month, so you know the range. These are the numbers to bring to that call:
+
+```graphic
+kind: rows
+# What moves your Monaco bill after the first $10,000?
+More companies in your market | [- Bill goes up] | Building the list uses credits
+More signals to watch | [- Bill goes up] | Tell Monaco which ones you'd run
+More emails each week | [- Bill goes up] | Agree on how many companies you'll reach
+Three more people on your team | [+ No change] | Users are unlimited
+```
 
 ### Monaco's starting cost vs a year of Omniscient
 
@@ -153,17 +181,31 @@ If that's you, here are four options:
 
 ### A closer look at Omniscient
 
-Omniscient gives you the tools and leaves the selling to you. In practice, that looks like this:
+Omniscient gives you the tools and leaves the selling to you. The result is one agentic CRM for the whole sales motion, with you in charge of it. The screenshots below show it with a made-up company called Northwind.
 
-- **You find leads yourself.** Describe your buyer, such as "operations leads at software companies with 20 to 200 staff", and Otto, the built-in agent, builds a lead list with work emails.
-- **You approve each deal update.** If a buyer says on Zoom that they can't switch systems until next quarter, Otto suggests a new next step with that sentence beside it. It's up to you to accept.
-- **Your team can look anything up.** Next quarter, anyone can ask why the deal waited and see what the buyer said. That comes from [Omniscience](/product/omniscience/), a memory your AI agents can read from too.
+Setup is the part Monaco's team would do for you. Here, Otto, the built-in agent, asks for your website and uses it to set up your pipeline and fields:
 
-The result is one agentic CRM for the whole sales motion, with you in charge of it.
+![Otto's first question in Omniscient, asking for a company website so it can set up the pipeline, fields and words for the business](/assets/blog/product/setup-with-otto.webp "Setup starts with your website address")
 
-![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
+### You find leads yourself
 
-Now for the limits. There's no phone dialer or bulk marketing email. The pipeline board and forecast start on Pro, and deal reviews come with Enterprise. It's also a newer product with a shorter track record.
+Describe your buyer, such as "operations leads at software companies with 20 to 200 staff", and Otto builds a lead list with work emails. In this one, a rep asked for heads of operations in logistics and got 48 people to choose from:
+
+![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "Nobody is saved until you click Save")
+
+### You approve each deal update
+
+If a buyer says on Zoom that they can't switch systems until next quarter, Otto suggests a new next step with that sentence beside it. It's up to you to accept.
+
+### Your team can look anything up
+
+Next quarter, anyone can ask why the deal waited and see what the buyer said. That comes from [Omniscience](/product/omniscience/), a memory your AI agents can read from too. You can also open the deal and scroll. This one is waiting on answers for the CFO, and both the email and the call notes say so:
+
+![A deal's activity in Omniscient: an upcoming meeting, an email from the customer and a past call with Otto's notes](/assets/blog/product/deal-timeline.webp "Emails, meetings and call notes on one timeline")
+
+### What it doesn't do, and what it costs
+
+There's no phone dialer or bulk marketing email. The pipeline board and forecast start on Pro, and deal reviews come with Enterprise. It's also a newer product with a shorter track record.
 
 [Omniscient's plans](/pricing/) cost $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly, with the CRM's AI included. Growth finds 100 new leads a month and Pro finds 2,000, so go with Pro if you're serious about outbound. The free trial runs for 14 days and doesn't need a credit card.
 

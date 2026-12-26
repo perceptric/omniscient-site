@@ -925,6 +925,24 @@
       "claim": "Ten Day AI Professional agents cost $600 a month at annual rates",
       "status": "math",
       "evidence": "10 x $60 = $600"
+    },
+    {
+      "id": "graphic-math-1",
+      "claim": "Salesforce Core with Agentforce for Sales starts at $345 a user a month",
+      "status": "math",
+      "evidence": "195 + 150 = 345"
+    },
+    {
+      "id": "vendor-picture-figures",
+      "claim": "Figures shown in a vendor's own product picture: 950, 421, 8,241, 2,923, 4,897",
+      "status": "supported",
+      "evidence": "docs/blog-checks.md, the vendor's help center picture credited in the caption"
+    },
+    {
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics and the Northwind screenshots: 48,000, 80, 22",
+      "status": "example",
+      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
     }
   ]
 }

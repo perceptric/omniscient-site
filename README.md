@@ -34,7 +34,9 @@ The app itself lives at app.tryomniscient.com. This repo is only the marketing s
 | `tools/layout.mjs` | Copies the partials into every page, stamps the CSS and JS links and rebuilds `sitemap.xml`. |
 | `blog/_src/<slug>.md` | Blog posts in Markdown. `tools/blog.mjs` writes `blog/<slug>/index.html` and `blog/index.html`. A file whose name starts with `_` is a draft (`_sample.md` uses every block). |
 | `assets/blog.css`, `assets/blog.js` | Blog posts and the index: contents that follow the reading position, the topic filter, shots that play once. |
-| `assets/blog/<slug>/` | A post's pictures and `*.shot.html` snippets, plus the `cover.svg` and `og.png` share image the build writes. |
+| `assets/blog/<slug>/` | A post's pictures, plus the `cover.svg` and `og.png` share image the build writes. |
+| `assets/blog/product/` | Screenshots of the real Omniscient app, shared by every post. The company in them, Northwind, is made up. |
+| `assets/blog/vendors/` | Other tools' own product pictures that aren't tied to one post. Their captions name the source. |
 | `.htaccess` | 404 page, https/www redirects, icon redirects, unknown paths to the app. |
 
 ## Editing
@@ -72,11 +74,12 @@ Posts are Markdown files in `blog/_src/`. `tools/blog.mjs` (Node 22, no npm pack
 ### Add a post
 
 1. Write `blog/_src/<slug>.md`: the frontmatter, then one `#` title line, then the post.
-2. Put its pictures in `assets/blog/<slug>/`: SVG charts and diagrams, and `<name>.shot.html` snippets for product
-   shots drawn like the ones on the product pages. At least 3 per post. Charts follow the calm style: a white
+2. Put its pictures in `assets/blog/<slug>/`: SVG charts and diagrams, and product
+   pictures from the vendor, credited in the caption. For Omniscient, use the real screenshots in
+   `assets/blog/product/` instead of drawing the app. At least 3 per post. Charts follow the calm style: a white
    ground with no outer frame (the page rounds it and adds the shadow), a small gray Inter label over a one-tone
    title, light #EBEBEB lines, rounded boxes, dark gray (#333333) for marks and bars, and black (#0A0A0A) only for
-   Omniscient or the one thing that matters. No green. Shots use `var(--frame)` for lines and `var(--solid)` for dark fills.
+   Omniscient or the one thing that matters. No green.
 3. Draw charts from a spec: write `tools/charts/<slug>.json` (types and fields are listed at the top of `tools/charts.mjs`) and run `node tools/charts.mjs <slug>`. Every chart gets the same look: a light canvas, one white card, icons, logos and black as the one accent. Then run `node tools/blog.mjs <slug>` and fix what it prints. Preview at http://localhost:8000/blog/<slug>/.
 4. Run `node tools/blog.mjs --all`, so the index, the related posts on other pages and `sitemap.xml` pick it up.
 5. Commit the `.md` file, `blog/<slug>/`, `blog/index.html`, `sitemap.xml` and `assets/blog/<slug>/` (with the
@@ -131,6 +134,7 @@ code and `---`. These fenced blocks render in the brand:
 | ` ```cta ` | One line of text. | That line with the "Start free" button to the app. |
 | ` ```faq ` | `Q:` and `A:` lines. A blank line starts a second paragraph in an answer. No heading above it. | A "FAQs" heading (in the contents list), questions that open and close, plus FAQPage JSON-LD. |
 | ` ```steps ` | `1. Title: text` lines. | A numbered step list on a white card. |
+| ` ```graphic ` | A titled picture made of page text: `kind: table`, `rows`, `cards`, `cols`, `flow` or `quote`, then `# Title`, an optional `> subtitle` and its lines. `[+ green]`, `[- red]`, `[~ yellow]` and `[= gray]` make pills, `{hubspot.com}` a logo, `{otto}` the owl and `==words==` a highlight. Every kind is listed at the top of `tools/blog/graphic.mjs`. | A white card on the starry panel. It stays sharp and stacks on a phone. Use it for worked examples, side by side choices and before and after. |
 | ` ```tree ` | A decision tree: `# Title`, then one question, then its branches indented under it as `Label: answer`. An answer ending in `?` is a further question with its own branches; any other answer ends the path with 1 to 4 tools split by commas, plus `\| a short note` if needed. See below. | A tree on the gray band: the question on top, labeled branches joined by lines, and tool cards with each tool's logo, linked to its numbered `###` section. Steps rise in once in view. |
 
 A ` ```tree ` replaces a "reason → tools" picture. Put the most decisive question first, give each question 2 to 4

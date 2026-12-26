@@ -11,11 +11,11 @@ summary: "What makes a CRM AI-native, how it differs from a CRM with AI added on
 
 # AI-Native CRM: Definition and Best Tools (2027)
 
-Most CRMs start from a form. A rep fills in the amount, the stage and the close date, and anything that doesn't fit a field goes into a note. If a buyer says "We can't sign before the new budget opens in May", that detail is only saved if someone writes it down.
+An AI-native CRM is built around AI from the start: it reads your emails and calls and fills in the record from what people said. A CRM with AI added on still starts from a form that someone has to complete.
 
-An AI-native CRM starts from the conversation instead. It reads the email or call, keeps that sentence with the right deal and builds the record from it.
+Take a buyer who says "We can't sign before the new budget opens in May". In most CRMs, that detail is only saved if a rep writes it down. An AI-native CRM keeps the sentence with the right deal and builds the record from it.
 
-This guide covers what an AI-native CRM is, how it compares with a CRM that has AI added on, and how to spot a real one. We then look at 6 tools and what they'd cost a team of six.
+We'll follow that one sentence through this guide, then look at 6 tools and what they'd cost a team of six.
 
 ## What is an AI-native CRM?
 
@@ -36,10 +36,24 @@ If you're new to the topic, start with [what an AI CRM is](/blog/what-is-an-ai-c
 
 ## AI-native CRM vs CRM with AI added on
 
-Both kinds of CRM can answer questions, but they look in different places. Let's go back to the buyer who can't sign before May, and ask each CRM when the deal can close.
+Both kinds of CRM can answer questions, but they look in different places. Let's go back to the buyer who can't sign before May, and ask each CRM the same thing:
 
-- **The CRM with AI added on** usually looks at the close date a rep typed, and answers March.
-- **The AI-native CRM** finds the sentence about the new budget, and answers May.
+```graphic
+kind: cols
+# "When can this deal close?"
+> Same buyer, same question, two answers
+col: CRM with AI added on | [- March]
+- Reads the close date a rep typed last month
+- The May budget was said on a call nobody wrote up
+- Nothing shows that the date is old
+col: AI-native CRM | [+ May]
++ Finds the sentence about the new budget
++ Shows who said it and when
++ Suggests moving the close date
+note: Example data
+```
+
+The two answers differ because of what sits underneath the AI. This is how each one is put together:
 
 ![An AI-added CRM starts from records reps type in, keeps them in a classic database, adds AI features on top that are often an add-on or credits, and leaves reps to update fields. An AI-native CRM starts from every email, call and meeting, keeps them in one shared memory, has agents build lists, notes and deal updates, and lets you accept each change with proof](native-vs-added.svg "Where the AI sits")
 
@@ -69,6 +83,10 @@ You can check each of them yourself:
 4. **Click a field the AI filled in.** It should take you to the sentence it came from, and you should be able to undo it.
 5. **Ask what one busy month of AI would cost.** A clear number is a good sign.
 
+Number 4 is the quickest to try. This is what a pass looks like in Omniscient (the screenshots show a made-up company called Northwind). Under each fact is the line it came from, and how long ago it was written:
+
+![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Three facts, each with the sentence it came from")
+
 ## What an AI-native CRM does at each stage of a sale
 
 An AI-native CRM works from the same memory at every stage. Here's how that would look for the buyer who's waiting for May:
@@ -84,21 +102,49 @@ An AI-native CRM works from the same memory at every stage. Here's how that woul
 
 The value comes from how the steps connect. The buyer mentions the May budget at step 4. That moves the close date at step 5, and it's part of the answer your manager gets at step 6.
 
+On a deal, all of it comes together at the top. The short brief here was written from meetings and emails, and it names the one thing holding up the signature:
+
+![An Omniscient opportunity in Negotiation with its stage bar, Otto's brief, the next meeting and the latest activity](/assets/blog/product/deal-brief.webp "A deal in Negotiation. The brief says what it is waiting for.")
+
 ## AI-native CRM example: how Omniscient handles a deal
 
 To make this more concrete, let's follow the same sentence through one product.
 
-The buyer mentions May on a Google Meet call. Here's what happens next in Omniscient:
+The buyer mentions May on a Google Meet call. Here's what happens next in Omniscient.
 
-- **The call is saved.** Notes, action items and the transcript go to the company's opportunity.
-- **Otto suggests an update.** Otto, the built-in agent, proposes a new close date and next step, with the buyer's sentence next to them.
-- **You decide.** Both changes wait in the Suggestions inbox until you accept, and you can undo them later.
+### The call lands on the deal
 
-![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
+Notes, action items and the transcript go to the company's opportunity. In our demo account, you can see a past call at the bottom of the timeline, with Otto's notes under it. The customer's email and the next meeting are right above:
 
-Now let's say it's a month later, you're out sick, and your manager asks [Otto](/product/ask-ai/) when the deal can close. The answer includes the month, the quote and the day it was said. It comes from [Omniscience](/product/omniscience/), the shared memory under the whole CRM. And because Otto works through [skills](/product/skills/), which are fixed steps for each job, the next person who asks gets the same kind of answer.
+![A deal's activity in Omniscient: an upcoming meeting, an email from the customer and a past call with Otto's notes](/assets/blog/product/deal-timeline.webp "A call, an email and the next meeting on the same deal")
 
-Omniscient doesn't cover everything. It has no phone dialer and doesn't send bulk marketing email. The pipeline board and forecast come with Pro, and deal reviews with Enterprise. It's also a newer product than the big names.
+### Otto suggests the change, and you decide
+
+Otto, the built-in agent, proposes a new close date and next step, with the buyer's sentence next to them:
+
+```graphic
+kind: quote
+# One sentence moves the close date
+who: Buyer | Google Meet call
+say: We like it, but ==we can't sign before the new budget opens in May==. Can you send me the terms so I have them ready?
+set: Close date | Mar 31 | May 15
+set: Next step | Follow up | Send the terms
+note: Example data
+```
+
+Both changes wait in the Suggestions inbox until you accept, and you can undo them later.
+
+### A month later, anyone can ask
+
+Let's say you're out sick, and your manager asks [Otto](/product/ask-ai/) when the deal can close. The answer includes the month, the quote and the day it was said. It comes from [Omniscience](/product/omniscience/), the shared memory under the whole CRM. And because Otto works through [skills](/product/skills/), which are fixed steps for each job, the next person who asks gets the same kind of answer.
+
+Here's that kind of question about another deal. Otto says what the customer agreed to, then what's still missing before they sign:
+
+![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "What was agreed, what is still open and who has to do it")
+
+### What it doesn't cover
+
+Omniscient has no phone dialer and doesn't send bulk marketing email. The pipeline board and forecast come with Pro, and deal reviews with Enterprise. It's also a newer product than the big names.
 
 ## How do AI-native CRMs charge for AI?
 
@@ -114,7 +160,20 @@ There are five pricing models:
 - **Pay for AI work:** Clarify's seats are free, and the AI uses up credits.
 - **Seats plus credits:** Attio and Twenty include a monthly pool of AI credits and sell you more.
 
-All of these are prices on yearly billing. If you're considering a plan with credits, count last month's meetings first. For example, one meeting summary on Clarify uses 30 credits, so the free plan covers about 33 of them.
+For a team of six on yearly billing, that works out like this:
+
+```graphic
+kind: rows
+# What six people pay a month
+{clarify.ai} Clarify Starter | [= $40] | Everyone shares 5,000 credits a month
+{twenty.com} Twenty Pro | [= $54] | 1 AI credit a user, then extra packs
+{day.ai} Day AI | [= $60] | One Professional agent, teammates free
+{tryomniscient.com} Omniscient Growth | [= $234] | AI in every seat, no credits
+{attio.com} Attio Pro | [= $495] | Custom objects and monthly AI credits
+{lightfield.com} Lightfield | [~ Ask sales] | Yearly plan, priced on a call
+```
+
+If you're considering a plan with credits, count last month's meetings first. For example, one meeting summary on Clarify uses 30 credits, so the free plan covers about 33 of them.
 
 ## The 6 best AI-native CRMs to try in 2027
 
@@ -128,7 +187,13 @@ Prices come from each vendor's own site and were checked in December 2026.
 
 Omniscient builds each record from Omniscience, one shared memory of every customer conversation. Otto suggests the fields and you accept them. If someone asks where a number in the forecast came from, you can click the amount and see the sentence behind it.
 
-The same memory supports one agentic CRM for the whole sales motion. Otto finds new buyers with work emails, prepares you for the demo and drafts the follow-up.
+The same memory supports one agentic CRM for the whole sales motion. Otto finds new buyers with work emails, prepares you for the demo and drafts the follow-up. Finding buyers starts with one sentence about who you sell to:
+
+![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "Six of 48 heads of operations at Midwest logistics companies")
+
+The follow-up comes from the thread. This draft answers a pricing question, and it also covers what the buyer's IT director asked in another email:
+
+![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft written from the thread. You edit it, then send it from Gmail.")
 
 It's a good fit for teams that sell through email and meetings. If you'd rather host your CRM yourself, look at Twenty.
 
@@ -159,6 +224,10 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ### 2. Lightfield
 
 Lightfield collects data from three places: your email, your Slack and your meetings. If a buyer asks about price by email and about the start date on a video call, both end up on the same record with suggested updates. A new hire can then open Chat and ask who spoke to that buyer last.
+
+Bigger questions work too. Here, someone asks what the accounts lost last quarter had in common, and Lightfield finds the same blocker in four of the six:
+
+![The Ask Lightfield chat answering what the accounts lost last quarter had in common, with a short summary of the shared blocker and the open deals it affects](/assets/blog/lightfield-crm-review/lightfield-ask.webp "A question across every lost account. Image: lightfield.com")
 
 There's one condition. Lightfield only captures people who have a capture seat, so if a rep goes without one, their customer emails stay out of the memory.
 
@@ -244,7 +313,9 @@ Before you settle in, check the price of the next plan up, because it's a big st
 
 ### 5. Attio
 
-Attio takes a different approach to being AI-native: you design the data, and the AI reads it. Let's say you want to track renewal dates. You'd create a record type for contracts, link each one to its company, then have Ask Attio list the ones that end this month. People and companies are filled in from your email and calendar.
+Attio takes a different approach to being AI-native: you design the data, and the AI reads it. Let's say you want to track renewal dates. You'd create a record type for contracts, link each one to its company, then have Ask Attio list the ones that end this month. People and companies are filled in from your email and calendar. In the table below, look at the "First email" and "Last calendar" columns, which nobody had to type:
+
+![An Attio Companies table with description, first email interaction, last calendar interaction and estimated ARR columns, and a menu of interaction attributes such as connection strength](/assets/blog/attio-review/attio-interactions.webp "Columns filled in from email and calendar. Image: Attio help center")
 
 Attio is a strong choice if you track more than companies and deals. If you'd rather have the structure decided for you, Omniscient may be faster to start with.
 
@@ -274,6 +345,8 @@ Attio is a strong choice if you track more than companies and deals. If you'd ra
 Twenty is an open source CRM, which means its code is public. You can host it for free or pay for the cloud version. Hosting it yourself helps when a buyer's security team asks where you keep their data, because the answer is your own server.
 
 The cloud version has AI agents that score leads and draft follow-up emails, and it costs $54 a month for six people.
+
+![Six parts of Twenty side by side: a data model table, a kanban view with Figma and Notion deals, a workflow, a filtered company list, email sync and a dashboard](/assets/blog/vendors/twenty-crm-tools.webp "The main parts of Twenty. Image: Twenty on GitHub")
 
 Of the tools here, Twenty is the loosest fit with the AI-native label, since more of the setup is up to you. It suits teams with a developer. If you don't have one, look at Attio.
 

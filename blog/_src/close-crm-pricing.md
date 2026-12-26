@@ -11,11 +11,9 @@ summary: "What each Close plan costs, how calls and texts change the bill, and t
 
 # Close CRM Pricing: Plans and Costs Explained (2027)
 
-Your Close bill has two parts: the plan and the phone.
+Close costs $9 a month for one person, or $35 to $139 a user a month for a team, billed yearly. Calls, texts and phone numbers are charged on top, and for a busy team they can add almost 30% to the bill.
 
-The plan is the easy one. There are four, and they cost from $9 to $139 a user a month on yearly billing. The phone part covers calls, texts and phone numbers. Close charges for them separately, and for a busy team they can add almost 30% to the bill.
-
-This guide covers both parts of Close CRM pricing. First we go through the four plans and who each one fits. Then we work out the full monthly bill for a team of five that calls all day, so you can swap in your own numbers.
+So Close CRM pricing has two parts: the plan and the phone. Below, we go through the four plans and who each one fits. Then we work out the full monthly bill for a team of five that calls all day, so you can swap in your own numbers.
 
 ## How much does Close CRM cost?
 
@@ -47,11 +45,25 @@ Here's what [Close's plans](https://www.close.com/pricing) cost and who can use 
 | Growth | $99 | $109 | Any number of users and leads |
 | Scale | $139 | $149 | Any number of users and leads |
 
+The biggest step is from Essentials to Growth, where the price per user nearly triples. That's because the Power Dialer and automated follow-up both start on Growth:
+
 ![Close plans a month on yearly billing: Solo $9 for 1 user, or $19 billed monthly; Essentials $35 per user, or $49 billed monthly; Growth $99 per user, or $109 billed monthly, with the Power Dialer; Scale $139 per user, or $149 billed monthly, with the Predictive Dialer](plans.svg "Close plans on yearly billing")
 
-The biggest step is from Essentials to Growth, where the price per user nearly triples. That's because the Power Dialer and automated follow-up both start on Growth.
+### Everyone shares the same plan
 
-Before you choose, there's one rule to know: everyone in your account shares [the same plan](https://help.close.com/account-management/plans-and-billing). You can't put three callers on Growth and leave two account managers on Essentials. So start with the plan your busiest reps need, then multiply it by the whole team.
+Before you choose, there's one rule to know: everyone in your account is on [the same plan](https://help.close.com/account-management/plans-and-billing). You can't put three callers on Growth and leave two account managers on Essentials.
+
+```graphic
+kind: table
+# Three callers, two account managers
+> A month, on yearly billing
+Who | If you could mix plans | What you pay
+3 callers | Growth, $297 | Growth, $297
+2 account managers | Essentials, $70 | Growth, $198
+Total | $367 [- Not possible] | $495 [= One plan]
+```
+
+So start with the plan your busiest reps need, then multiply it by the whole team. You can start the free trial from Close's homepage:
 
 ![Close homepage](tool:close.com)
 
@@ -64,6 +76,10 @@ Solo is for a founder who does all the selling. It includes:
 - The AI Notetaker for meetings
 - Chloe, Close's AI assistant
 - 500 AI credits a month
+
+Chloe can read across many conversations at once. In this chat, it has 14 of them open and suggests looking for objections or action items:
+
+![The Chloe chat panel in Close with suggested prompts such as summarizing key themes and finding action items across 14 conversations](/assets/blog/close-crm-review/close-chloe.webp "Chloe, Close's AI assistant. Image: Close help center")
 
 Solo only allows 1 user. Once you hire your first rep, you both need Essentials, and the bill goes from $9 to $70 a month. That's still a fair price for two people.
 
@@ -81,11 +97,15 @@ Here's what it adds to Solo:
 
 Notice that Close only reminds you to follow up. The email itself is still yours to write and send, because bulk email, scheduled emails and automated sequences all start on Growth. That works with 20 open leads. With 200, some of them will be missed.
 
+Texts work the same way. A rep picks a template, then sends it from the lead's page:
+
 ![A Close lead record with the SMS composer open, showing a From number, a To contact, a template picker and Send and Schedule buttons](/assets/blog/close-crm-review/close-sms.webp "Texting a lead from the CRM, on every plan. Image: Close help center")
 
 ### 3. Growth: $99 a user a month
 
 Growth is the plan Close recommends, and the first one built for high call volume. The Power Dialer works through a list one number after another. If a call goes to voicemail, the rep drops a recorded message in one click, and a Workflow sends the follow-up email.
+
+This is the screen a rep sees before a calling session. The counter shows how many calls they've made today:
 
 ![The Close dialer screen showing Calls Made Today and a Start Calling button, with a Dialer Options menu for predictive calling, the outbound number and Reduced Ring Time](/assets/blog/close-crm-review/close-power-dialer.webp "Dialer options in Close. Image: Close help center")
 
@@ -98,16 +118,33 @@ On top of Essentials, you get:
 - **Automatic lead assignment:** new leads go to the right rep
 - **Longer recordings and more credits:** 90 days of call recordings and 1,500 AI credits per user a month
 
-Is it worth $64 more a user? Over 21 working days, that comes to about $3 a day per rep. Generally speaking:
-
-- **Go with Growth** if your reps make around 40 calls a day. The dialer only has to save each of them a few minutes to pay for itself.
-- **Stay on Essentials** if they make about five.
+Workflows cover the follow-up. For each one, this list shows how many leads are active, how many bounced and how many met the goal:
 
 ![The Close Workflows list with workflows such as New Lead Outreach and SMS Customer Follow Up, each with active, bounced and goal met numbers](/assets/blog/close-crm-review/close-workflows.webp "Workflows start on Growth. Image: Close help center")
 
+#### Is Growth worth $64 more a user?
+
+Over 21 working days, $64 comes to about $3 a day per rep. Whether that's cheap depends on how much they call:
+
+```graphic
+kind: cols
+# What the extra $64 works out to per call
+> One rep, 21 working days a month
+col: 40 calls a day | [+ Go with Growth]
++ 840 calls a month
++ About 8 cents more a call
++ The dialer only has to save a few minutes a day
+col: 5 calls a day | [~ Stay on Essentials]
+~ 105 calls a month
+~ About 61 cents more a call
+~ Dialing by hand is fine at this pace
+```
+
 ### 4. Scale: $139 a user a month
 
-Scale is for teams with a manager who coaches callers. That manager can listen to a live call, whisper advice that only the rep hears, or join the conversation.
+Scale is for teams with a manager who coaches callers. That manager can listen to a live call, whisper advice that only the rep hears, or join the conversation. The three buttons sit at the top of the call:
+
+![A Close lead record during a live call, with Listen, Whisper and Barge buttons at the top and a Call Coaching entry on the call](/assets/blog/close-crm-review/close-coaching.webp "Live call coaching on Scale. Image: Close help center")
 
 It also adds:
 
@@ -118,8 +155,6 @@ It also adds:
 - 2,000 AI credits per user a month
 
 A team of five pays $695 a month, which is $200 more than on Growth. If no one has time to listen in on calls, you'd be paying for coaching tools you don't use. Upgrades start right away, so you can always move up later.
-
-![A Close lead record during a live call, with Listen, Whisper and Barge buttons at the top and a Call Coaching entry on the call](/assets/blog/close-crm-review/close-coaching.webp "Live call coaching on Scale. Image: Close help center")
 
 ## What does a team of 5 really pay for Close?
 
@@ -136,25 +171,54 @@ To get that number, we assume each rep makes 40 calls a day at up to two minutes
 | US texting registration | Monthly fee | $1.50 |
 | Total | | $638.75 |
 
-The US rate is $0.014 a minute, so why does a call cost $0.03? Because Close rounds twice: each call goes up to a full minute, then the price goes up to a full cent. A 70-second call counts as two minutes, and two minutes at $0.014 becomes $0.03. You won't notice it on one call, but this team makes 4,200.
+The phone adds the same amount on every plan, $143.75 a month for this team. That makes it nearly as big as the plan itself on Essentials:
 
 ![What a team of 5 pays Close a month on yearly billing, plan price against the full bill with $143.75 of calls, texts and numbers: Essentials $175 and $319, Growth $495 and $639, Scale $695 and $839](real-cost.svg "Five reps, 40 calls a day each")
 
+### Why a short call costs $0.03
+
+The US rate is $0.014 a minute, so why does a call cost $0.03? Because Close rounds twice: each call goes up to a full minute, then the price goes up to a full cent.
+
+```graphic
+kind: table
+# How a 70-second call becomes 3 cents
+steps: Round up the minutes | Multiply by $0.014 | Round up to a full cent
+The call | Counts as | At $0.014 a minute | You pay
+40 seconds | 1 minute | $0.014 | $0.02
+70 seconds | 2 minutes | $0.028 | [= $0.03]
+2 minutes | 2 minutes | $0.028 | [= $0.03]
+```
+
+You won't notice it on one call, but this team makes 4,200.
+
 ### Two things to set up before you start calling
 
-- **Raise your spending limit.** Close sets a [monthly limit](https://help.close.com/account-management/variable-usage-costs-calling-sms-phone-numbers-ai-tools/managing-your-usage-balance) of $100 on calls and texts by default, and outgoing calls stop when you reach it. The team above would get there in the third week. You can change it under Settings, Billing, then Usage.
+- **Raise your spending limit.** Close sets a [monthly limit](https://help.close.com/account-management/variable-usage-costs-calling-sms-phone-numbers-ai-tools/managing-your-usage-balance) of $100 on calls and texts by default, and outgoing calls stop when you reach it. The team above would get there in the fourth week. You can change it under Settings, Billing, then Usage.
 - **Register your numbers for texting.** US carriers require it from any business that texts from these numbers. For a team this size, it costs $19.50 once, plus the $1.50 a month in the table.
 
 ## Extra costs to plan for
 
-Calls and texts are the largest extra. These are the others:
+Calls and texts are the largest extra. These are the others.
 
-- **Call Assistant:** transcribes and sums up phone calls for $50 a month per account, plus $0.02 for each recorded minute. If you used it on all 4,200 calls above, it could cost up to $218 a month, which is more than the calls themselves.
-- **AI credits:** packs start at $20 a month for 1,200 credits. [Credits](https://help.close.com/account-management/variable-usage-costs-calling-sms-phone-numbers-ai-tools/ai-credits) pay for AI voice agents, lead enrichment, Auto Updates and extra chats with Chloe. They reset every month, so unused ones don't carry over.
-- **Extra organizations:** $50 a month each if you run a second business or brand. Growth and Scale include one.
-- **International calls:** rates depend on the country. A call to Germany costs from $0.0283 to $0.3763 a minute, so check your countries on [Close's rate page](https://close.com/rates).
+### Call Assistant: $50 a month plus $0.02 a minute
 
-Much of the AI doesn't cost extra, though. The meeting Notetaker uses no credits on any plan, and lead summaries and AI email rewrites use none on Growth and Scale.
+It transcribes and sums up phone calls. The $50 is per account, and you pay $0.02 for each recorded minute. If you used it on all 4,200 calls above, it could cost up to $218 a month, which is more than the calls themselves.
+
+### AI credits: from $20 a month
+
+Packs start at 1,200 credits. [Credits](https://help.close.com/account-management/variable-usage-costs-calling-sms-phone-numbers-ai-tools/ai-credits) pay for AI voice agents, lead enrichment, Auto Updates and extra chats with Chloe. They reset every month, so unused ones don't carry over.
+
+### A second business: $50 a month
+
+Each extra organization costs $50 a month if you run a second business or brand. Growth and Scale include one.
+
+### International calls: it depends on the country
+
+A call to Germany costs from $0.0283 to $0.3763 a minute, so check your countries on [Close's rate page](https://close.com/rates).
+
+### AI that doesn't cost extra
+
+Lead summaries and AI email rewrites use no credits on Growth and Scale. The meeting Notetaker uses none on any plan. After a meeting, you get the recording, a short summary and how much each person talked:
 
 ![A meeting in Close with an AI summary in bullet points, a meeting recording player and a talk-time split between two speakers](/assets/blog/close-crm-review/close-notetaker.webp "The AI Notetaker comes with every plan. Image: Close help center")
 
@@ -169,6 +233,8 @@ Much of the AI doesn't cost extra, though. The meeting Notetaker uses no credits
 ## Close pricing vs Omniscient, Copper and Salesflare
 
 Of these four CRMs, Close costs the most. It also does the job of a phone system, so if you'd pay for a separate dialer anyway, the gap is smaller than the chart suggests.
+
+The prices below are for the plan only:
 
 ![What a team of 5 pays a month on yearly billing: Close Essentials $175 and Growth $495, plus calls and texts; Omniscient Growth $195, Pro $295 and Enterprise $645; Copper Basic $115 and Professional $295; Salesflare Growth $145 and Pro $245](compare.svg "A team of 5 users, billed yearly")
 
@@ -190,7 +256,19 @@ So which one fits your team?
 
 If your reps make 40 calls a day, buy Close. Omniscient has no phone dialer.
 
-If your deals start with an email and close in a meeting, the answer changes. Omniscient is one agentic CRM for the whole sales motion, from finding the next customer to closing the deal. Otto, its built-in agent, finds leads with work emails, turns meetings into notes and keeps deals current. Everything is stored in [Omniscience](/product/omniscience/), a shared memory of every customer conversation, so reps don't have to search their inbox for what the buyer said about budget.
+If your deals start with an email and close in a meeting, the answer changes. Omniscient is one agentic CRM for the whole sales motion, from finding the next customer to closing the deal. Otto, its built-in agent, finds leads with work emails, turns meetings into notes and keeps deals current.
+
+Here's one deal as an example. (The screenshots show a made-up company called Northwind and its made-up customers.) A buyer at Lumen Health asks for a price by email, and her IT director asks about single sign-on in another thread. Otto's draft answers both:
+
+![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft from Otto. The rep edits it and presses send.")
+
+The day before the meeting, the rep opens a prep brief. It says who owns the budget, what's still open and which questions to ask. Prep briefs start on Pro.
+
+![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A prep brief, ready before the call")
+
+Everything is stored in [Omniscience](/product/omniscience/), a shared memory of every customer conversation, so reps don't have to search their inbox for what a buyer said. On a deal, it looks like one timeline of emails, meetings and call notes:
+
+![A deal's activity in Omniscient: an upcoming meeting, an email from the customer and a past call with Otto's notes](/assets/blog/product/deal-timeline.webp "Emails, meetings and call notes on one timeline")
 
 [Omniscient's plans](/pricing/) on yearly billing:
 

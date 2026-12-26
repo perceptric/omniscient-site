@@ -11,9 +11,9 @@ summary: "Outgrowing folk? Compare 13 folk CRM alternatives on deals, reports, L
 
 # 13 Best folk CRM Alternatives in 2027
 
-folk is a CRM for keeping track of the people you know. You save a profile from LinkedIn, folk remembers who that person is, and your whole team can see the relationship.
+The folk CRM alternative closest to what you have now is Nimble, which also starts from people. If you want to track deals, look at Pipedrive or Less Annoying CRM, and if you've run out of people you know, Omniscient finds new buyers and tracks the deal after that.
 
-Things get harder when those relationships turn into deals. On folk, a deal with its own record needs the Premium plan, and so do sequences and dashboards. The Standard plan also shows only the last 30 interactions with each person.
+Teams usually start looking when relationships turn into deals. On folk, a deal with its own record needs the Premium plan, and so do sequences and dashboards. The Standard plan also shows only the last 30 interactions with each person.
 
 If you've reached that point, you probably have a few questions:
 
@@ -22,13 +22,27 @@ If you've reached that point, you probably have a few questions:
 - What would your team pay?
 - Is it better to just upgrade folk?
 
-We wrote this guide to answer them. It compares 13 folk CRM alternatives for founders, SDRs (reps who book first meetings), account executives and agencies, using a team of four for the math.
+This guide compares 13 folk CRM alternatives for founders, SDRs (reps who book first meetings), account executives and agencies, using a team of four for the math.
 
 ## What is a folk CRM alternative?
 
 **A folk CRM alternative is a CRM that keeps your contacts, conversations and deals in one place by syncing your inbox, your calendar and the profiles you save.**
 
-The difference from folk is the focus. folk tells you who everyone is and how you met. The alternatives also track what you're working on together, such as an open project, its value and the date it should be signed.
+The difference from folk is the focus. folk tells you who everyone is and how you met. The alternatives also track what you're working on together:
+
+```graphic
+kind: cols
+# One person, two kinds of record
+col: Maria, the contact | [= Who she is]
++ Met at a conference in May
++ Head of finance at a software company
++ Last message: Tuesday, on WhatsApp
+col: Maria, the deal | [+ What you're working on]
++ Worth $12,000
++ Waiting on a quote
++ Should be signed by June 30
+note: Example data
+```
 
 Most of them have these features in common:
 
@@ -43,11 +57,30 @@ Most run as a web app with a Chrome extension or an inbox sidebar. Many use AI t
 
 The most common reason is that folk Standard can't tell you what your deals are worth.
 
+### Deals double the bill
+
 A team of four pays $96 a month for Standard, billed annually. To see which deals will close this quarter, they need deals and dashboards, which start on Premium. That doubles the bill to $192. With long-time customers, the oldest emails have also dropped out of view on Standard.
 
 Here's what Premium adds:
 
 ![folk's Standard plan at $24 and Premium plan at $48 per user a month. Email sequences, custom objects and deals, dashboards and API access are on Premium only. Monthly limits on Standard and Premium: find emails 500 and 1,000; magic fields 2,000 and 5,000; Workflow Assistant 1,500 and 10,000; messages per member 2,000 and 5,000; synced accounts per member 1 and 5; interactions shared, the last 30 or the full history](folk-plans.svg "What folk Premium adds over Standard")
+
+If deals are all you're missing, compare that $192 with what the same four people would pay for pipelines elsewhere:
+
+```graphic
+kind: table
+# What four people pay to track deals
+> The first plan with deal pipelines, a month
+Plan | A month | Next to folk Premium
+{folk.app} folk Premium | $192 | [= Same]
+{lessannoyingcrm.com} Less Annoying CRM | $60 before tax | [+ $132 less]
+{streak.com} Streak Pro | $196 | [~ $4 more]
+{copper.com} Copper Professional | $236 | [- $44 more]
+{tryomniscient.com} Omniscient Pro | $236 | [- $44 more]
+note: Billed yearly, except Less Annoying CRM, which has one monthly price
+```
+
+### Other gaps an alternative can fill
 
 Depending on what you're missing, an alternative can solve it in a different way:
 
@@ -84,9 +117,13 @@ What do you need next?
 
 Omniscient is one agentic CRM for the whole sales motion, from finding a lead to closing the deal.
 
-That starting point is the main difference from folk. folk works with people you already know. With Omniscient, you describe the people you want to reach, such as finance directors at software companies, and Otto, its built-in agent, builds a lead list with work emails.
+That starting point is the main difference from folk. folk works with people you already know. With Omniscient, you describe the people you want to reach, and Otto, its built-in agent, builds a lead list with work emails. In these screenshots, a made-up company called Northwind is looking for heads of operations it has never met:
 
-Once you're talking to them, every email and meeting goes into Omniscience, one shared memory of every customer conversation. Otto then drafts the next follow-up in your voice, and you send it.
+![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "One sentence in, 48 leads out. You pick who to save.")
+
+Once you're talking to them, every email and meeting goes into Omniscience, one shared memory of every customer conversation. Otto then drafts the next follow-up in your voice, and you send it. This draft gives one buyer the price they asked for and adds an answer for their IT director:
+
+![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft from Otto. The rep edits it and presses send.")
 
 There are two things it won't do. It doesn't automate LinkedIn, so you send messages there yourself. It also has no phone dialer, so a team that calls all day should look at Close.
 
@@ -122,7 +159,9 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 HubSpot puts marketing, sales and service on one CRM, which makes it a good choice for a company that's growing in all three.
 
-If you're worried about losing LinkedIn when you leave folk, HubSpot covers it. With a paid Sales Navigator account, a sequence can mix LinkedIn steps with emails. For example, the first step is an email and the second is a LinkedIn message. The sequence stops on its own when the buyer replies.
+If you're worried about losing LinkedIn when you leave folk, HubSpot covers it. With a paid Sales Navigator account, a sequence can mix LinkedIn steps with emails. For example, the first step is an email and the second is a LinkedIn message. The sequence stops on its own when the buyer replies. Here's what an email step looks like:
+
+![A HubSpot sequence step, Automated Email Day 1, with company and first name tokens in the email and a menu to edit, replace or clone the email](/assets/blog/hubspot-crm-review/hubspot-sequence.webp "HubSpot: an automated email step in a sequence. Image: HubSpot Knowledge Base")
 
 For a small team, it's a lot to pay for. Sequences need Professional, which costs $360 to $400 a month for four people, plus onboarding. Attio Pro includes sequences for $337 billed annually.
 
@@ -151,7 +190,11 @@ For a small team, it's a lot to pay for. Sequences need Professional, which cost
 
 With Attio, you design the CRM yourself. You decide which records it holds and how they link to each other.
 
-Let's say you want to know which partner sent you your last five deals. A contact list can't answer that, because its records aren't connected. In Attio Pro, you can create a Partner record and link it to every deal and customer that came through them. Email and calendar sync fill in the basics.
+Let's say you want to know which partner sent you your last five deals. A contact list can't answer that, because its records aren't connected. In Attio Pro, you can create a Partner record and link it to every deal and customer that came through them.
+
+Email and calendar sync fill in the basics. This company page already has recent activity, emails and notes in one view:
+
+![An Attio company record for Mailchimp with company details on the left and an Overview tab showing highlights, recent activity, emails and notes](/assets/blog/attio-review/attio-record.webp "A company record page. Image: Attio help center")
 
 Attio is a great fit if someone on your team enjoys designing systems. If all four of you want something that works as it comes, Less Annoying CRM asks for far fewer decisions. Twenty offers the same kind of freedom at a lower price.
 
@@ -184,7 +227,11 @@ Attio is a great fit if someone on your team enjoys designing systems. If all fo
 
 folk is organized around people. Pipedrive is organized around deals, and that's exactly why some teams switch to it.
 
-Each deal is a card with a value on it, and you drag the card along as the deal moves forward. During calls, Nova, the meeting assistant, records the conversation and drafts a recap for you to approve. On Growth, the forecast view shows how much money sits at every stage.
+Each deal is a card with a value on it, and you drag the card along as the deal moves forward:
+
+![The Pipedrive Deals view in pipeline mode, with columns for Qualified, Contact Made, Demo Scheduled, Proposal Made and Negotiations Started, each holding deal cards with a value and owner](/assets/blog/pipedrive-review/pipedrive-pipeline.webp "The pipeline board. Image: Pipedrive help center")
+
+During calls, Nova, the meeting assistant, records the conversation and drafts a recap for you to approve. On Growth, the forecast view shows how much money sits at every stage.
 
 The personal side of your network gets less room here. If that matters to you, Nimble builds contact records from email, calendars and social accounts.
 
@@ -250,7 +297,9 @@ Price won't settle this one. Four people pay $196 a month on Salesflare Pro and 
 
 Close is a sales CRM with calling, texting and email built in. Everything you say to a buyer stays in one place, whichever channel you used.
 
-This helps most when a team shares its leads. If you call a buyer, get no answer and send a text, a teammate can open the lead, see both, and reply when the buyer writes back on your day off.
+This helps most when a team shares its leads. If you call a buyer, get no answer and send a text, a teammate can open the lead, see both, and reply when the buyer writes back on your day off. Texts are written on the lead itself, from a template if you like:
+
+![A Close lead record with the SMS composer open, showing a From number, a To contact, a template picker and Send and Schedule buttons](/assets/blog/close-crm-review/close-sms.webp "Texting a lead from the CRM, on every plan. Image: Close help center")
 
 For four people, Essentials costs $140 a month billed annually, less than folk Premium. If you need automated follow-ups, the math changes. They start on Growth at $396, and Salesflare Pro sends them for $196.
 
@@ -285,7 +334,9 @@ Close isn't the right pick if you mostly keep in touch over lunch and LinkedIn, 
 
 Copper is a CRM that runs inside Gmail and Google Calendar. It's made with agencies and consultancies in mind, where the relationship continues after the contract is signed.
 
-You can save a new client straight from their email. Then, on Professional, a won deal can turn into a project, so the people doing the work can see the dates and next steps.
+You can save a new client straight from their email. Then, on Professional, a won deal can turn into a project, so the people doing the work can see the dates and next steps. You set up a workflow that starts when a deal's status changes to Won:
+
+![A Copper workflow automation trigger set to run when a specific field is updated on an opportunity, with conditions for Status equals Won and Pipeline equals Sales](/assets/blog/copper-crm-review/copper-workflow.webp "A workflow that starts when a deal is won. Image: Copper help center")
 
 That feature is the main reason to pay for Copper. Four seats on Professional cost $236 a month billed annually. If your work ends at the signature, Streak Pro puts pipelines in the same Gmail window for $196. And if anyone on your team uses Outlook, choose Nimble or Salesflare instead.
 
@@ -375,6 +426,8 @@ Keep an eye on your credits, because AI features pause when they run out. Genera
 Twenty is an open source CRM. The code is public, and you can run it on your own server, so your team holds the data on everyone you know.
 
 You also decide what the CRM keeps track of. From the settings page, you can add a Contract and a Location without code. A workflow can then remind you to call whenever a new contract starts.
+
+![Twenty's layout editor, with a fields panel open over a company record, the workspace menu and a visits chart](/assets/blog/vendors/twenty-layouts.webp "You choose which fields each page shows in Twenty. Image: Twenty on GitHub")
 
 On Twenty's own cloud, four people pay $36 a month on Pro, billed annually. Attio would charge them $337 for custom objects. In return for that price, you do more of the setup yourself, so it suits a team with one patient, technical person. If you don't have one, try Nimble.
 
@@ -515,13 +568,29 @@ Dex | getdex.com | Not rated | Personal network reminders | [$12/user/month bill
 
 ## When should you stay with folk?
 
-Sometimes the best alternative to folk is a bigger folk plan. It does several things well, and you'd be giving them up:
+Sometimes the best alternative to folk is a bigger folk plan. It does several things well, and you'd be giving them up.
 
-- **Capture from almost anywhere:** [folkX](https://www.folk.app/), its Chrome extension, saves people from LinkedIn, Sales Navigator, Instagram, X and other sites, including whole lists.
-- **WhatsApp on every plan:** Direct chats from the last 12 months are added to each contact. On Standard, each person syncs 1 account, so you choose between WhatsApp and email.
-- **AI assistants:** The Research, Follow-up and Recap assistants come with every plan.
-- **Unlimited contacts:** [Standard](https://www.folk.app/pricing) also includes email campaigns at $24 per user a month.
-- **Calls and mobile:** The mobile app records calls with a transcript and summary, and it scans business cards.
+### It saves people from almost anywhere
+
+[folkX](https://www.folk.app/), its Chrome extension, saves people from LinkedIn, Sales Navigator, Instagram, X and other sites, including whole lists. The panel opens on the profile you're looking at:
+
+![The folkX side panel open on a LinkedIn profile, showing the saved contact with Enrich, Open in folk, details, interactions and notes](/assets/blog/folk-crm-review/folk-folkx.webp "folkX on a LinkedIn profile. Image: folk help center")
+
+### WhatsApp is on every plan
+
+Direct chats from the last 12 months are added to each contact, message by message:
+
+![folk's Past interactions panel showing a synced WhatsApp conversation with Maria Acosta, message by message with times](/assets/blog/folk-crm-review/folk-whatsapp.webp "WhatsApp chats logged on a contact. Image: folk help center")
+
+On Standard, each person syncs 1 account, so you choose between WhatsApp and email.
+
+### The first plan includes a lot
+
+[Standard](https://www.folk.app/pricing) has unlimited contacts and email campaigns at $24 per user a month. The mobile app records calls with a transcript and summary, and it scans business cards. The Research, Follow-up and Recap assistants come with every plan, too, and you switch on the ones you want:
+
+![The folk assistants page with the Follow-up assistant, marked Active, and the Research assistant, each with a short description](/assets/blog/folk-crm-review/folk-assistants.webp "folk assistants. Image: folk help center")
+
+### Premium may be all you need
 
 If the four of you talk to clients on WhatsApp all day, Premium at $192 may well be the right answer. You'd get deals, dashboards, the full history and 5 synced accounts each, with nothing to move. For a closer look at each plan, read our [folk CRM review](/blog/folk-crm-review/).
 
@@ -564,9 +633,9 @@ A good folk CRM alternative keeps the people you know and shows you the work you
 
 The best ones also help when your own network runs out. They find people you haven't met, then remember what was said once you have.
 
-[Omniscient](/) is the strongest option for teams that want one agentic CRM for the whole sales motion, because it has new leads, shared memory and drafted follow-ups in one place. You can test it with a single folk group first. Export the group as a CSV, and it imports as people, matched on email:
+[Omniscient](/) is the strongest option for teams that want one agentic CRM for the whole sales motion, because it has new leads, shared memory and drafted follow-ups in one place. You can test it with a single folk group first. Export the group as a CSV, attach it to a chat with Otto and check how each column was matched before you press Import:
 
-![Omniscient's Import people from CSV dialog with 312 rows found, each column matched to a field: Full name to Name, Email to Email (required), Job title to Title, Phone to Phone and Company to Skip, with an Import 312 rows button](import.shot.html)
+![Otto's import plan for a CSV of contacts, with each column of the file matched to a field: Full name, Email, Job title and Company](/assets/blog/product/import-csv.webp "Otto matches each column in a CSV before anything is imported")
 
 ```faq
 Q: What is a folk CRM alternative?

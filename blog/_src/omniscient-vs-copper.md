@@ -11,15 +11,15 @@ summary: "Copper keeps your existing clients organized inside Gmail. Omniscient 
 
 # Omniscient vs Copper: Which CRM Is Best for You? (2027)
 
-Copper is a CRM that lives inside Gmail. You open an email, and the client's record is right there next to it. Omniscient is an agentic CRM: a separate app where an AI agent finds new leads, writes up your calls and suggests what to change on each deal.
+Copper is the better choice for service teams that spend the whole day in Gmail and want a simple CRM there. Omniscient is the better choice for teams that need new clients and want an agent to find them and follow up on every call.
 
-So although both are called CRMs, they solve different problems. Copper keeps you close to the clients you already have. Omniscient helps you win the ones you don't.
+With Copper, you open an email and the client's record is right there next to it. Omniscient is a separate app, where an AI agent finds new leads, writes up your calls and suggests what to change on each deal.
 
 This Omniscient vs Copper guide walks through what each one does well, how they compare feature by feature, and what a team of five would pay.
 
 ## Omniscient vs Copper at a glance
 
-**Copper is the better choice for service teams that spend the whole day in Gmail and want a simple CRM there. Omniscient is the better choice for teams that need new clients and want an agent to find them and follow up on every call.**
+If most of your work is repeat or referred, and nobody on the team wants another app to open, start with Copper. If quiet months are a bigger worry than a messy inbox, start with Omniscient.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
@@ -27,15 +27,23 @@ Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motio
 Copper | copper.com | A CRM built into Gmail and Google Calendar, with pipelines, projects and workflows | [From $23 per seat a month, billed yearly](https://www.copper.com/pricing) | Service businesses that run their day in Google Workspace
 ```
 
-If most of your work is repeat or referred, and nobody on the team wants another app to open, start with Copper. If quiet months are a bigger worry than a messy inbox, start with Omniscient.
-
 What if you need both? Omniscient works beside your current CRM, so you can try the two together for a few weeks. Just expect one difference: Omniscient reads your mailbox from its own app, so it won't show up inside Gmail like Copper does.
 
 ## Copper: a CRM inside your inbox
 
-The main benefit of Copper is that nobody has to go anywhere to use it. Let's say an old customer writes to you after two years. The same Gmail tab shows their company, their details and what you last talked about. For a team that sees CRM updates as homework, this makes a real difference.
+The main benefit of Copper is that nobody has to go anywhere to use it.
 
 ![Copper homepage](tool:copper.com)
+
+### The client's record sits beside the email
+
+Let's say an old customer writes to you after two years. The same Gmail tab shows their company, their details and what you last talked about. For a team that sees CRM updates as homework, this makes a real difference.
+
+Here's the panel for someone who isn't in the CRM yet. One button adds them:
+
+![An email open in Gmail with the Copper Chrome extension panel on the right, showing an Add To Copper button and the sender's address, website, LinkedIn and company details](/assets/blog/copper-crm-review/copper-gmail.webp "The Copper extension in Gmail. Image: Copper help center")
+
+### Basic can't tell you what your deals are worth
 
 The [plans](https://www.copper.com/pricing) are quite different from each other, so here's what you get at each level:
 
@@ -45,9 +53,11 @@ The [plans](https://www.copper.com/pricing) are quite different from each other,
 
 Be careful with Basic. Its pipelines come ["without Sales Tracking"](https://support.copper.com/en/articles/9533612-working-with-new-pipelines), which means you can move a deal through its steps, but you can't mark it Won or Lost, and you can't see what each stage is worth.
 
-![An email open in Gmail with the Copper Chrome extension panel on the right, showing an Add To Copper button and the sender's address, website, LinkedIn and company details](/assets/blog/copper-crm-review/copper-gmail.webp "The Copper extension in Gmail. Image: Copper help center")
+### It also handles the work after the sale
 
-Copper also handles what happens after the sale. On Professional, you could track a deal until the client signs, then manage the work itself in a project pipeline. That's a good match for service teams.
+On Professional, you could track a deal until the client signs, then manage the work itself in a project pipeline. That's a good match for service teams. Each project gets its own group of tasks, with an owner and a due date on every line:
+
+![The Copper My Tasks list grouped by project, with each task's priority, activity type, owner, related record and due date](/assets/blog/copper-crm-review/copper-projects.webp "Tasks grouped by project, on every plan. Image: Copper help center")
 
 As for the rest of your tools, there are iOS and Android apps, Zapier connects Copper to more than 5,000 other apps, and Professional opens up the API.
 
@@ -57,15 +67,19 @@ Finding the next client is usually the first job to slip when current clients fi
 
 ![Omniscient homepage](tool:tryomniscient.com)
 
-Here's how it works:
+### From one sentence to a first meeting
 
-1. You describe who you want to meet, for example "IT managers at mid-size accounting firms."
+1. You describe who you want to meet, for example "heads of operations at logistics companies in the Midwest."
 2. Otto, the built-in agent, comes back with a list of people and verified work emails. You save the ones you like.
 3. A [workflow](/product/workflows/) sends your team's own introduction email and waits a few days. It stops if someone books a meeting.
 4. On Pro, you get a one-page brief to read before that meeting.
 5. After the meeting, the buyer's budget, timing worries and next step are written up on the deal. You check them and correct anything that's off.
 
-There are several limits to weigh against that:
+This is the second step, for that same request. (The Omniscient screenshots in this post show Northwind, a made-up company.) Otto says how it read the request, then lists the closest matches:
+
+![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "48 people you haven't met, and a button to save the ones you want")
+
+### What you'd give up
 
 - Nothing sits inside Gmail.
 - There's no phone dialer and no bulk marketing email.
@@ -82,7 +96,7 @@ Start with the rows on sales tracking and finding new leads, since those two dec
 | Email and calendar | Gmail and Google Calendar, inside the Chrome extension | Gmail, Outlook and your calendar, in a separate app |
 | Contacts | 2,500 on Basic, 15,000 on Professional, unlimited on Business | Companies, people and opportunities on every plan |
 | Sales tracking | From Professional. Basic has pipelines without Won, Lost or stage totals | Opportunities on every plan, with the pipeline board and forecast from Pro |
-| Finding new leads | Contact enrichment for people you add | Lead lists with verified work emails, from 100 a month on Growth to 10,000 on Enterprise |
+| Finding new leads | Contact enrichment for people you add | Lead lists with verified work emails, from 100 a seat each month on Growth to 10,000 on Enterprise |
 | Sends email | Bulk email from Professional, email series on Business | Email campaigns that send themselves, from 5,000 emails a month on Growth |
 | Calls | Calling apps like JustCall and RingCentral connect from Professional | Notes, action items and transcripts from Meet, Zoom and Teams |
 | AI help | An AI email template writer and rewriter, from Professional | Otto finds leads, recaps calls and answers with the quote behind each fact |
@@ -95,42 +109,100 @@ Start with the rows on sales tracking and finding new leads, since those two dec
 
 Neither CRM asks you to log emails by hand. The question is who moves the deal forward once the emails are in.
 
-**In Copper, a person does.** Emails land on the client's record as you write them. Deal recommendations then suggest a next step, based on upcoming meetings, tasks and emails that are waiting for a reply. This helps you catch the quote you sent three weeks ago that nobody answered. Someone on the team still has to update the deal.
+### In Copper, a person does
+
+Emails land on the client's record as you write them. Deal recommendations then suggest a next step, based on upcoming meetings, tasks and emails that are waiting for a reply. This helps you catch the quote you sent three weeks ago that nobody answered.
+
+The board helps too. With card flags turned on, deals that are slipping stand out from the rest:
 
 ![A Copper pipeline board with Discovery Call Booked, Demo and Negotiation stages, deal cards with company, contact and value, and a Pipeline card flags panel with High Value and Slipping flags turned on](/assets/blog/copper-crm-review/copper-pipeline.webp "A pipeline board with card flags. Image: Copper help center")
 
-**In Omniscient, Otto drafts the update and a person approves it.** For example, a buyer says on a call, "The board meets on the 14th, and we need the price under $60,000." Otto suggests a lower amount and a new next step, and quotes that sentence next to both. You can accept or skip each suggestion.
+Someone on the team still has to update the deal.
 
-![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
+### In Omniscient, Otto drafts it and a person approves
+
+For example, a buyer mentions their budget and their board meeting in the same breath. Otto suggests a lower amount and a new next step:
+
+```graphic
+kind: quote
+# A budget and a deadline, straight onto the deal
+who: Client | Scoping call
+say: ==The board meets on the 14th, and we need the price at $60,000 or less.== Can you take another look at the scope?
+set: Amount | $72,000 | $60,000
+set: Next step | Wait for feedback | Send the new price before the 14th
+note: Example data
+```
+
+You can accept or skip each suggestion. The deal then opens with a short brief from Otto, so whoever looks at it next can see what it's waiting on. In this one, that's a security questionnaire the CFO wants before he signs:
+
+![An Omniscient opportunity in Negotiation with its stage bar, Otto's brief, the next meeting and the latest activity](/assets/blog/product/deal-brief.webp "The brief at the top says what the deal is waiting on")
 
 ## AI features: a writing helper vs an agent
 
-Copper's AI helps you write. It's available from Professional, where it can draft a template for things like a quote reminder or a referral request, or reword a sentence that sounds stiff. If your team puts off emails because the first line is hard to write, this may be all the AI you need.
+Copper's AI helps you write. Omniscient's AI does a wider job, because Otto can read the full history of a client.
+
+### Copper helps with the first line
+
+The AI is available from Professional. It can draft a template for things like a quote reminder or a referral request, or reword a sentence that sounds stiff. If your team puts off emails because the first line is hard to write, this may be all the AI you need. You pick the kind of email from a menu:
 
 ![The Copper Edit Email Template window with a Draft an email template for me option and a menu of template types such as Webform Response, Quote Reminder and Request Referrals](/assets/blog/copper-crm-review/copper-ai-template.webp "AI email template drafts. Image: Copper help center")
 
-Omniscient's AI does a wider job, because Otto can read the full history of a client. Three parts work together:
+### Otto remembers what each client said
 
-- **[Omniscience](/product/omniscience/)** is the shared history: emails, calls, meetings and notes from the whole team. Ask "What did we say was included in the price?" and you get the answer, the exact words and the day they were said. It's a lot faster than searching your inbox with a client on the phone.
+Otto reads from [Omniscience](/product/omniscience/), the shared history of emails, calls, meetings and notes from the whole team. Ask "What did we say was included in the price?" and you get the answer, the exact words and the day they were said. It's a lot faster than searching your inbox with a client on the phone.
+
+The same facts sit on the client's page. Here, Otto noted a board date and a question about sign-on, each with the line it came from:
+
+![The Lumen Health record in Omniscient with Otto's brief at the top and three facts ringed, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "A client record with the words behind each fact")
+
+Two more things shape what Otto does:
+
 - **[Skills](/product/skills/)** are written steps that Otto follows for jobs you repeat. A few come ready to use, such as one for wrapping up a call and one for spotting deals that need attention. You can write your own too, for instance a first-meeting skill that makes every summary cover budget, timing and who decides.
 - **[Knowledge](/product/knowledge/)** holds your prices and past projects, and Otto uses them when it drafts an email.
 
 ## Email: past clients or new buyers?
 
-If you want to write to all your past clients at once, use Copper. Think of the "Here's what we finished this year" note that many teams send in December. On Professional, you can send it in one go and see who opened it.
+Use Copper to write to all your past clients at once. Use Omniscient to write to new buyers.
+
+### Copper for the year-end note
+
+Think of the "Here's what we finished this year" note that many teams send in December. On Professional, you can send it in one go and see who opened it.
 
 Two details to know first:
 
 - The emails go out through your own Gmail, so [Gmail's daily sending limits](https://support.copper.com/en/articles/8823288-sending-bulk-emails) apply. A long list may take a few days.
 - Click tracking and email series (sets of emails that go out over time) are on Business.
 
+Professional has workflow automation too. This one is set to run when a deal in the Sales pipeline is marked Won:
+
 ![A Copper workflow automation trigger set to run when a specific field is updated on an opportunity, with conditions for Status equals Won and Pipeline equals Sales](/assets/blog/copper-crm-review/copper-workflow.webp "A workflow automation trigger. Image: Copper help center")
 
-If you want to write to new buyers, use Omniscient. Workflows send from your own mailboxes, with up to 5,000 emails a month per seat on Growth. The replies are collected in one list, and Otto has a draft ready for each. It isn't meant for the December note, so keep Copper or a newsletter tool for that.
+### Omniscient for people you haven't met
+
+Workflows send from your own mailboxes, with up to 5,000 emails a month per seat on Growth. It isn't meant for the December note, so keep Copper or a newsletter tool for that.
+
+The replies are collected in one list, and Otto has a draft ready for each. The "Last" column shows who wrote last, so anything marked Received may be waiting on you:
+
+![The Emails table in Omniscient showing the latest threads, whether the last message was sent or received, and the company each belongs to](/assets/blog/product/emails-list.webp "Every sales thread, matched to its company")
 
 ## How much do Copper and Omniscient cost?
 
-For most teams, price won't decide this one. The middle plans, Copper Professional and Omniscient Pro, both cost $59 per seat a month, billed yearly.
+For most teams, price won't decide this one. The middle plans, Copper Professional and Omniscient Pro, both cost $59 per seat a month, billed yearly. What you get for it is quite different:
+
+```graphic
+kind: cols
+# What $59 a seat buys
+col: {copper.com} Copper Professional | [~ For clients you have]
++ Each client's record inside Gmail
++ Won, Lost and what each stage is worth
++ One email to all your past clients
+- You find the new contacts yourself
+col: {tryomniscient.com} Omniscient Pro | [+ For clients you need]
++ Up to 2,000 new leads a month per seat
++ A pipeline board, a forecast and meeting briefs
++ Call notes and suggested deal updates
+- No bulk marketing email, and nothing inside Gmail
+```
 
 ```callout
 Prices are from each vendor's site in December 2026.
@@ -158,13 +230,24 @@ Every month, on yearly billing, five people would pay:
 
 Basic looks like a bargain, but remember that it has no sales tracking. It shows which deals are open and can't add up what they're worth, so your forecast is still a guess. Going from that to a real sales pipeline costs $180 more a month. Our [Copper CRM pricing guide](/blog/copper-crm-pricing/) covers what else Basic leaves out.
 
-With Omniscient, moving from Growth to Pro costs five people $100 more a month. In return, you get the pipeline board, the forecast, meeting briefs and 2,000 new leads a month per seat.
+With Omniscient, moving from Growth to Pro costs five people $100 more a month. In return, you get the forecast, meeting briefs, 2,000 new leads a month per seat and this board, with the total for each stage at the top of its column:
+
+![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on Pro and up")
 
 Keep in mind that Copper's prices are in US dollars before tax. If you pay in another currency, the bill will show a different number.
 
 ## How to move from Copper to Omniscient
 
 Clean up before you export. Years of synced Gmail contacts usually include old suppliers and people who asked one question and never wrote again, and there's no need to bring them along.
+
+```graphic
+kind: rows
+# What to bring from Copper, and what to leave
+Contacts and companies you still work with | [+ Bring] | Duplicates are merged when they arrive
+Open deals | [+ Bring] | They become opportunities
+Projects in progress | [~ Finish there] | Start new clients in Omniscient instead
+Old suppliers and one-time questions | [- Leave] | Delete them before you export
+```
 
 ```steps
 1. Connect your inbox: Add Gmail or Outlook and your calendar. Keep Copper running while Omniscient builds records from your real conversations.
@@ -173,7 +256,7 @@ Clean up before you export. Years of synced Gmail contacts usually include old s
 4. Fill in Knowledge: Add pricing, your playbook and product facts, so Otto can use them in answers and drafts.
 ```
 
-These steps cover contacts, companies and deals, but not projects. One way to handle projects is to finish the current ones in Copper and start new clients in Omniscient. That way, nothing changes systems halfway through.
+Projects aren't part of these steps. Finishing the current ones in Copper means nothing changes systems halfway through.
 
 ## Which one should you choose?
 

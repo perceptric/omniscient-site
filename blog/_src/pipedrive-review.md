@@ -11,11 +11,11 @@ summary: "The pros and cons of Pipedrive, how its main features work, what each 
 
 # Pipedrive Review (2027): Is It a Good CRM?
 
-Pipedrive is a sales CRM built around a visual pipeline. Every deal is a card on a board, and you move the card from column to column as you sell. If a deal stops moving, you can see it.
+Pipedrive is a good CRM if you sell in clear stages and want to see every deal on one board. The tradeoff is that your reps have to keep that board up to date, and the cheapest plan has no email sync.
 
-It's a simple idea, and it has worked for a lot of teams: more than 100,000 companies in 179 countries use Pipedrive.
+It's a sales CRM built around a visual pipeline. Every deal is a card, and you move the card from column to column as you sell. If a deal stops moving, you can see it. It's a simple idea, and it has worked for a lot of teams: more than 100,000 companies in 179 countries use Pipedrive.
 
-But is it the right CRM for your team? In this Pipedrive review, we'll look at:
+In this Pipedrive review, we'll look at:
 
 - What Pipedrive does well, and where it leaves work for you
 - How each main feature works, and which plan it needs
@@ -53,7 +53,9 @@ The board answers one question better than anything else in Pipedrive: which dea
 
 Say a quote has been in the same column for three weeks. Pipedrive flags it, and you can see that no call is planned. You've learned what you'd normally find out in a status meeting, just by opening the board.
 
-There's a practical benefit for hiring too. Pipedrive is so widely used that your next rep may have worked in it before.
+### Your next rep may already know it
+
+There's a practical benefit for hiring too. Pipedrive is so widely used that your next rep may have worked in it before. Pipedrive's homepage shows the board they'd be working in:
 
 ![Pipedrive homepage](tool:pipedrive.com)
 
@@ -65,6 +67,8 @@ New leads don't go straight to the board. They wait in the Leads Inbox until the
 
 Every plan includes [customizable pipelines](https://support.pipedrive.com/en/article/how-can-i-customize-my-pipeline-stages), and you can have more than one. For example, you could use one for new sales and another for renewals. You also choose which fields show on each card. Deals that have gone too long without an update are marked, which Pipedrive calls deal rotting.
 
+In this board, each column is a stage, and each card shows what the deal is worth and who owns it:
+
 ![The Pipedrive Deals view in pipeline mode, with columns for Qualified, Contact Made, Demo Scheduled, Proposal Made and Negotiations Started, each holding deal cards with a value and owner](pipedrive-pipeline.webp "The pipeline board. Image: Pipedrive help center")
 
 ### 2. Email sync and the Sales Inbox
@@ -73,6 +77,20 @@ For most teams, this feature decides which plan to buy, because [email sync](htt
 
 With sync on, a buyer's reply is linked to the right contact and deal. Without it, a rep has to log each email. If they forget to log the one where the buyer changed the quote, someone else may send the old price.
 
+```graphic
+kind: cols
+# A buyer emails: "Can you quote 40 units, not 25?"
+col: On Lite | [- No email sync]
+- The email stays in one rep's inbox
+- The rep copies it into the deal by hand
+- If they forget, a teammate may quote 25
+col: On Growth | [+ Email sync]
++ The email is linked to the contact and the deal
++ Anyone who opens the deal can read it
++ Whoever writes the quote can check it says 40
+note: Example data
+```
+
 The Sales Inbox also gives you:
 
 - Templates and signatures
@@ -80,23 +98,25 @@ The Sales Inbox also gives you:
 - Group emailing
 - Email scheduling
 
-Growth syncs one email account per user. If your reps work from more than one address, look at Premium. It syncs three and adds a team inbox for shared addresses.
+You can work through replies from one list:
 
 ![The Pipedrive Sales Inbox with folders for Inbox, Drafts, Outbox, Sent and Archive, and a list of email conversations with labels and filters](pipedrive-inbox.webp "The Sales Inbox. Image: Pipedrive help center")
 
+Growth syncs one email account per user. If your reps work from more than one address, look at Premium. It syncs three and adds a team inbox for shared addresses.
+
 ### 3. Automations
 
-An [automation](https://support.pipedrive.com/en/article/workflow-automation) does something for you when a deal changes. For instance, when a deal moves to the quote stage, it can add a check-in call for the rep. You can add delay steps and if/else conditions ("if this happens, do that").
+An [automation](https://support.pipedrive.com/en/article/workflow-automation) does something for you when a deal changes. For instance, when a deal moves to the quote stage, it can add a check-in call for the rep. You can add delay steps and if/else conditions ("if this happens, do that"). You build it one step at a time, picking what comes next from this menu:
 
 ![The Pipedrive automation builder asking for the next step, with choices for an instant condition, an if/else condition, wait for condition, action and delay](pipedrive-automation.webp "Choosing an automation step. Image: Pipedrive help center")
 
 ### 4. Sequences
 
-Sequences line up follow-up emails and activities for a lead or deal over several days, and like automations, they start on Growth.
-
-Growth gives the whole company 50 automations and 5 sequences to share. For a team of four, 50 automations is plenty. Sequences are tighter: if three reps each want one for new inquiries and one for old quotes, you've already reached six. You can either agree on a shared set early, or move to Premium, which has 25.
+Sequences line up follow-up emails and activities for a lead or deal over several days, and like automations, they start on Growth. The sample below has research on day one, a call on day two and an email on day three:
 
 ![The Pipedrive Sequences page in Pulse, with a sample sequence of customer research on day 1, an intro call on day 2 and a meeting follow-up email on day 3](pipedrive-sequences.webp "Building a sequence. Image: Pipedrive help center")
+
+Growth gives the whole company 50 automations and 5 sequences to share. For a team of four, 50 automations is plenty. Sequences are tighter: if three reps each want one for new inquiries and one for old quotes, you've already reached six. You can either agree on a shared set early, or move to Premium, which has 25.
 
 ### 5. AI Sales Assistant, Nova and AI email
 
@@ -108,6 +128,8 @@ Pipedrive's AI is split by plan. The parts that answer questions and take notes 
 - **AI report creation:** builds a report for you.
 - **Nova:** Pipedrive's meeting intelligence, which captures what matters before, during and after calls.
 
+You open the Sales Assistant in a side panel and type your question:
+
 ![The Pipedrive Sales Assistant panel greeting the user, with options to ask about your data or ask about Pipedrive, and an Ask your first question button](pipedrive-assistant.webp "The AI Sales Assistant. Image: Pipedrive help center")
 
 **From Premium:**
@@ -115,17 +137,19 @@ Pipedrive's AI is split by plan. The parts that answer questions and take notes 
 - **AI email writing:** drafts an email from your prompt.
 - **Email summaries:** give you the short version of a conversation.
 
-On Lite and Growth, reps write their own follow-ups.
+On Lite and Growth, reps write their own follow-ups. On Premium, they describe the email, pick a tone and a length, and get a draft:
 
 ![The Pipedrive Write my email window generating a draft from a prompt, with settings for email tone and email length](pipedrive-ai-email.webp "AI email writing. Image: Pipedrive help center")
 
 ### 6. Insights and forecasting
 
-Every plan has Insights reports and dashboards for deals, activities and revenue. Premium adds more dashboards, custom field reports and team goals.
+Every plan has Insights reports and dashboards for deals, activities and revenue. Premium adds more dashboards, custom field reports and team goals. A sales manager can see deal progress and activities for the whole team on one screen:
+
+![A Pipedrive Insights team dashboard with charts for deal progress, deal conversion, revenue forecast, activities completed and deals started](pipedrive-dashboard.webp "An Insights dashboard. Image: Pipedrive help center")
 
 From Growth, you also get the [forecast view](https://support.pipedrive.com/en/article/the-forecast-view-revenue-projection). It groups deals by close date and shows the expected revenue for each month. The forecast depends on those dates being right. When a buyer pushes a decision from March to May, a rep has to change the close date, or March will look better than it is.
 
-![A Pipedrive Insights team dashboard with charts for deal progress, deal conversion, revenue forecast, activities completed and deals started](pipedrive-dashboard.webp "An Insights dashboard. Image: Pipedrive help center")
+The total for each month sits at the top of its column:
 
 ![The Pipedrive forecast view, with deals grouped by expected close month and a total value for each month](pipedrive-forecast.webp "The forecast view. Image: Pipedrive help center")
 
@@ -197,20 +221,46 @@ If any of these sound familiar, consider:
 
 Omniscient is one agentic CRM for the whole sales motion. In other words, it helps with the steps before and after the board as well.
 
-**What it does:**
+### What it does before the first call
 
-- **Finds leads:** You describe a good buyer, such as purchasing managers at growing manufacturers. Otto, the built-in agent, then builds a lead list with work emails.
-- **Prepares you for meetings:** On Pro, you get a prep brief before the first call.
-- **Suggests deal updates:** If the buyer asks for a new quote by Friday, Otto writes the notes and suggests that as the next step, with the buyer's own words next to it. The deal doesn't change until you accept.
-- **Remembers everything:** Every email and meeting is saved in [Omniscience](/product/omniscience/), a shared memory your team and AI agents read from. When a rep leaves, the next one can ask what was promised and see the exact words with their date.
+You describe a good buyer, such as purchasing managers at growing manufacturers. Otto, the built-in agent, then builds a lead list with work emails. On Pro, you also get a prep brief before the first call.
 
-![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
+### What it does after each call
 
-**What it doesn't do:** There's no phone dialer and no bulk marketing email, so you'd need another tool for those. The pipeline board and forecast start on Pro, while Pipedrive has the board on every plan. Deal reviews come with Enterprise. It's also a newer product, with a shorter track record.
+If the buyer asks for a new quote by Friday, Otto writes the notes and suggests that as the next step, with the buyer's own words next to it. The deal doesn't change until you accept.
 
-**What it costs:** [Omniscient's plans](/pricing/) are $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly, with the CRM's AI in every seat. For a team of four, that's $156, $236 or $516 a month. If you work from a board, choose Pro.
+```graphic
+kind: quote
+# The next step comes from what the buyer said
+who: Buyer | Second call
+say: We're nearly there. ==Can you send me a new quote for 40 units by Friday?== I'll take it to our owner on Monday.
+set: Next step | Follow up next week | Send the quote for 40 units by Friday
+note: Example data
+```
 
-Every plan has a 14-day trial with no credit card. You can import your data from Pipedrive, so you'll be testing it on deals you already know.
+### What it remembers
+
+Every email and meeting is saved in [Omniscience](/product/omniscience/), a shared memory your team and AI agents read from. When a rep leaves, the next one can ask what was promised and see the exact words with their date.
+
+You'll find those words on the customer's record too. The three ringed facts below each have the line they came from. This is Omniscient with a made-up company called Northwind.
+
+![The Lumen Health record in Omniscient with Otto's brief at the top and three facts ringed, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "A customer record with the words behind each fact")
+
+### What it doesn't do
+
+There's no phone dialer and no bulk marketing email, so you'd need another tool for those. Deal reviews come with Enterprise. It's also a newer product, with a shorter track record.
+
+The pipeline board and forecast start on Pro, while Pipedrive has the board on every plan. If you're used to Pipedrive, this one will look familiar:
+
+![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on Pro and up")
+
+### What it costs
+
+[Omniscient's plans](/pricing/) are $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly, with the CRM's AI in every seat. For a team of four, that's $156, $236 or $516 a month. If you work from a board, choose Pro.
+
+Every plan has a 14-day trial with no credit card. You can import your data from Pipedrive, so you'll be testing it on deals you already know. Go to Settings, then Imports, and connect it:
+
+![Omniscient's Imports page with Pipedrive picked, a Connect Pipedrive button and two finished imports below it](/assets/blog/product/import-pipedrive.webp "One click to connect Pipedrive")
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=pipedrive-review&start=crm)**
 

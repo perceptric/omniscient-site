@@ -895,6 +895,24 @@
       "claim": "A team of 5 pays $120 on folk Standard, $175 on Close Essentials and $245 on Apollo Basic, and from $100 on HubSpot Starter",
       "status": "math",
       "evidence": "5 x $24, 5 x $35, 5 x $49, 5 x $20"
+    },
+    {
+      "id": "graphic-math-1",
+      "claim": "Three Omniscient Growth seats cost $117",
+      "status": "math",
+      "evidence": "3 x 39 = 117"
+    },
+    {
+      "id": "graphic-math-2",
+      "claim": "Two Omniscient Growth seats cost $78",
+      "status": "math",
+      "evidence": "2 x 39 = 78"
+    },
+    {
+      "id": "vendor-picture-figures",
+      "claim": "Figures shown in a vendor's own product picture: 950",
+      "status": "supported",
+      "evidence": "docs/blog-checks.md, the vendor's help center picture credited in the caption"
     }
   ]
 }

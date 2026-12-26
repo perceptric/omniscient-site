@@ -1177,6 +1177,36 @@
       "claim": "Six Omniscient Pro seats cost $354 a month billed annually",
       "status": "math",
       "evidence": "6 x $59 = $354"
+    },
+    {
+      "id": "graphic-math-1",
+      "claim": "Six Omniscient Pro seats cost $4,248 a year",
+      "status": "math",
+      "evidence": "6 x 59 x 12 = 4,248"
+    },
+    {
+      "id": "graphic-math-2",
+      "claim": "Six Freshsales Pro seats cost $2,808 a year",
+      "status": "math",
+      "evidence": "6 x 39 x 12 = 2,808"
+    },
+    {
+      "id": "graphic-math-3",
+      "claim": "Six Zoho CRM Standard seats cost $1,008 a year",
+      "status": "math",
+      "evidence": "6 x 14 x 12 = 1,008"
+    },
+    {
+      "id": "vendor-picture-figures",
+      "claim": "Figures shown in a vendor's own product picture: 950",
+      "status": "supported",
+      "evidence": "docs/blog-checks.md, the vendor's help center picture credited in the caption"
+    },
+    {
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics and the Northwind screenshots: 48",
+      "status": "example",
+      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
     }
   ]
 }

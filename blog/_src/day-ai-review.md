@@ -11,25 +11,29 @@ summary: "How Day AI's agents and customer memory work, what you pay per agent, 
 
 # Day AI Review (2027): Is It a Good CRM?
 
-Most CRMs charge you for each person who logs in. The Day AI CRM charges you for each AI agent you put to work.
+Day AI is a good CRM if you want AI agents with set jobs and someone on your team is happy to manage them. The Day AI CRM charges for each agent instead of each person: $60 a month for one that manages your pipeline, and nothing for teammates who don't need one.
 
-It starts by building one memory from your team's email, calendar, meetings and Slack. You then set up named agents that work from that memory, a bit like hiring for a role. Each one has a job title and a person it reports to. Teammates who don't need an agent can join free.
+It starts by building one memory from your team's email, calendar, meetings and Slack. You then set up named agents that work from that memory, a bit like hiring for a role.
 
-It's a different way to buy a CRM, so the usual questions need different answers. How many agents do you need? Which tier should they be on? And does paying per agent work out cheaper than paying per seat?
-
-Let's go through them one by one.
+Below, we cover how many agents you need, which tier they should be on, and whether paying per agent works out cheaper than paying per seat.
 
 ## Is Day AI a good CRM?
 
 **Day AI is a good CRM for go-to-market teams that want AI agents with clear jobs, working from one memory of every customer conversation.** (Go-to-market teams are the people who find, win and keep customers.) Revenue leaders and operations people will get the most from it, especially if they like to design how their agents work.
 
-It can also be a bargain for a small team. Take a team of three, where two people sell and one helps out:
+It can also be a bargain for a small team where not everyone sells. Take a team of three:
 
-- The two sellers each need a Professional agent at $60 a month.
-- The third person joins free.
-- The total is $120 a month.
+```graphic
+kind: table
+# What a team of three pays Day AI
+Person | Agent | A month
+First seller | Professional | $60
+Second seller | Professional | $60
+Teammate who helps out | None | [+ Free]
+Total | [~ Billed upfront: $1,440] | $120
+```
 
-The catch is that Day AI bills annually and upfront, so the first invoice is $1,440.
+The catch is in that last row. Day AI bills annually and upfront, so the first invoice is $1,440.
 
 If you'd rather pay per person, consider Omniscient. It's an agentic CRM that includes lead finding on every plan. It hasn't been around as long, and you need Pro, at $59 a seat a month billed yearly, to get a pipeline board.
 
@@ -41,15 +45,21 @@ Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motio
 
 ## How Day AI works
 
-There are three ideas to understand before you look at the features.
+Day AI gives you agents that do the work around your conversations. There are three ideas to understand before you look at the features.
 
 ![Day AI homepage](tool:day.ai)
 
-**Agents do the work after a conversation.** When a call ends, your agent turns it into a summary and action items, and it can draft the follow-up. This is what Day AI does best. If you promised to send pricing and then went straight into another call, the draft is there when you get back.
+### Agents do the work after a conversation
 
-**Agents learn, and they share.** Besides a name, every agent gets a job description and a manager on your team, and that person's feedback teaches it how to do the job. What one agent finds out is available to the others. So if a teammate's agent researched an account on Tuesday, yours doesn't have to do it again on Wednesday.
+When a call ends, your agent turns it into a summary and action items, and it can draft the follow-up. This is what Day AI does best. If you promised to send pricing and then went straight into another call, the draft is there when you get back.
 
-**You decide what they're allowed to do.** You can set any tool an agent uses to always allow, needs approval or off. An audit trail shows what ran. For example, a careful team might allow drafts, but approve anything that goes to a customer.
+### Agents learn, and they share
+
+Besides a name, every agent gets a job description and a manager on your team, and that person's feedback teaches it how to do the job. What one agent finds out is available to the others. So if a teammate's agent researched an account on Tuesday, yours doesn't have to do it again on Wednesday.
+
+### You decide what they're allowed to do
+
+You can set any tool an agent uses to always allow, needs approval or off. An audit trail shows what ran. For example, a careful team might allow drafts, but approve anything that goes to a customer.
 
 ## Day AI key features
 
@@ -75,6 +85,8 @@ Higher plans can use any template at or below their tier. For sellers, the Accou
 
 What about teammates who only help out? They can skip agents, since Free still captures their meetings and emails.
 
+To set one up, you go through four steps. The last one is where you decide what needs your approval:
+
 ![How a Day AI agent is set up: pick a template, connect the email, calendar, recordings and Slack it may read, add skills that run on a schedule, an event or when you ask, and set each tool to always allow, needs approval or off](how-agents.svg "Setting up a Day AI agent")
 
 ### Skills and automated skill slots
@@ -87,7 +99,18 @@ There's a limit on how many can run by themselves:
 - **Professional:** 5
 - **Executive and Super:** 10
 
-Skills can run as often as every 4 hours. Five slots may sound like plenty, but a morning briefing, call prep, follow-ups, stale deals and a weekly report already fill them.
+Skills can run as often as every 4 hours. Five slots may sound like plenty, but watch how quickly one seller's agent fills them:
+
+```graphic
+kind: table
+# How a Professional agent uses its five slots
+Skill that runs by itself | Slots left
+Morning briefing | 4
+Call prep | 3
+Follow-ups | 2
+Stale deals | 1
+Weekly report | [- None]
+```
 
 ### Pipeline, campaigns and prospecting
 
@@ -116,6 +139,8 @@ These are [Day AI's plans](https://day.ai/pricing) on annual billing, paid upfro
 Prices are from Day AI's site in December 2026.
 ```
 
+Prices run from $24 to $800 an agent, so look at the step between Professional and Executive before you plan on moving up:
+
 ![Day AI plans per agent a month, billed annually: Free $0, Turbo $24, Professional $60, Executive $200 and Super $800 on annual plans only](plans.svg "Day AI plans per agent a month")
 
 - **Free:** $0. Teammates can capture their meetings, emails and interactions, then search, view and share them.
@@ -125,6 +150,8 @@ Prices are from Day AI's site in December 2026.
 - **Super:** $800 per agent a month, on annual plans only. Adds prospecting for net-new accounts and lookalikes of your best customers.
 
 Agents can move up or down a tier at any time, and the bill changes right away. That's a good reason to start small. Buy one Professional agent for $720 a year, let everyone else join free, and see how it does.
+
+Here's what each step up adds:
 
 ![What each Day AI plan adds: Free has Gmail and calendar capture, meeting recording and search; Turbo adds tasks, email drafts, web search and 2 skill slots; Professional adds pipeline, campaign sequences, analytics and 5 skill slots; Executive adds campaigns from lists or memory, contact identification and 10 skill slots; Super adds net-new prospecting and 20 Custom Smart Properties](plan-adds.svg "What each Day AI plan adds")
 
@@ -178,19 +205,43 @@ If one of those is you, here's what we'd look at next:
 
 ### Day AI vs Omniscient
 
-These two have a lot in common. Both keep a shared memory of your conversations, and both have AI that works from it. The differences are in how many agents you manage, what you pay for, and where the work begins.
+These two have a lot in common. Both keep a shared memory of your conversations, and both have AI that works from it. They differ in how many agents you manage, what you pay for and where the work begins:
 
-**Agents.** Day AI gives you many agents to set up. Omniscient has one, called Otto, that works from a memory called [Omniscience](/product/omniscience/). Its [skills](/product/skills/) cover the usual jobs, like researching an account, and owners can write more.
+```graphic
+kind: table
+# Day AI and Omniscient side by side
+What to compare | {day.ai} Day AI | {tryomniscient.com} Omniscient
+You pay for | Each agent | Each person
+Agents to set up | Several, one per job | One, called Otto
+Finding new companies | On Super, $800 a month | [+ On every plan]
+Teammates who only help out | [+ Free] | A paid seat
+```
 
-**Finding customers.** Omniscient is one agentic CRM for the whole sales motion, so every plan can find leads, starting with 100 new ones a month on Growth. Tell Otto who you sell to, such as finance leads at mid-size software companies, and it comes back with a lead list that includes work emails.
+### You work with one agent, Otto
 
-**Updating deals.** Let's say a buyer tells you they'll decide by the end of the quarter. Otto suggests that close date along with a next step, and shows you what the buyer said. The deal only changes when you accept.
+Otto works from a memory called [Omniscience](/product/omniscience/). Instead of setting up an agent for each job, you pick a [skill](/product/skills/). The usual jobs are ready to use, like the three below, and owners can write more. The screenshots here show a made-up company called Northwind.
 
-![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
+![Omniscient's skills library with Find leads, Research an account and Draft an email](/assets/blog/product/skills.webp "Ready-made skills. Type / in Ask to use one.")
 
-**Limits.** With Omniscient, everyone needs a paid seat, including teammates who only help out. It doesn't have a phone dialer or bulk marketing email. You need Pro for the pipeline board and forecast, and Enterprise for deal reviews. As a newer product, it also has a shorter track record.
+### Finding customers comes with every plan
 
-**Price.** [Omniscient's plans](/pricing/) cost $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly, with the CRM's AI included. For a team of three, that's $117, $177 or $387 a month. If you only need help with the customers you have, Day AI's $120 is the better price.
+Omniscient is one agentic CRM for the whole sales motion, so every plan can find leads, starting with 100 new ones a seat each month on Growth. Tell Otto who you sell to, such as finance leads at mid-size software companies, and it comes back with a lead list that includes work emails.
+
+### Otto asks before it changes a deal
+
+Day AI lets you set approvals tool by tool. Otto asks each time. In this answer, it lists the deals that need attention, then notices that one customer's email points to a bigger amount. The deal only changes when the rep presses Confirm:
+
+![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000 with the Confirm button ringed](/assets/blog/product/otto-deals-this-week.webp "Otto suggests the new amount and waits")
+
+### Everyone needs a seat
+
+With Omniscient, everyone needs a paid seat, including teammates who only help out. It doesn't have a phone dialer or bulk marketing email, and as a newer product, it has a shorter track record.
+
+You need Enterprise for deal reviews, and Pro for the forecast and the pipeline board. The board shows each deal's amount, close date and owner by stage:
+
+![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on Pro and up")
+
+[Omniscient's plans](/pricing/) cost $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly, with the CRM's AI included. For a team of three, that's $117, $177 or $387 a month. If you only need help with the customers you have, Day AI's $120 is the better price.
 
 Moving from HubSpot, Salesforce, Attio or Pipedrive? Omniscient imports your data.
 

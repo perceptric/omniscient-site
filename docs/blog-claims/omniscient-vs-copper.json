@@ -103,6 +103,12 @@
       "claim": "Copper has a 14-day free trial on every plan, no credit card",
       "status": "supported",
       "evidence": "https://www.copper.com/ (docs/blog-tool-facts.md, December 26, 2026)"
+    },
+    {
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics and the Northwind screenshots: 48, $72,000",
+      "status": "example",
+      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
     }
   ]
 }

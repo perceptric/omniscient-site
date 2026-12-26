@@ -313,6 +313,42 @@
       "claim": "Five people on Attio cost $180 a month on Plus or $416 on Pro, billed yearly",
       "status": "math",
       "evidence": "$40 + 4 x $35 = $180; $100 + 4 x $79 = $416"
+    },
+    {
+      "id": "graphic-math-1",
+      "claim": "With the startup discount, Attio Pro is $341 cheaper for eight",
+      "status": "math",
+      "evidence": "472 - 131 = 341"
+    },
+    {
+      "id": "graphic-math-2",
+      "claim": "Eleven Omniscient Pro seats cost $649",
+      "status": "math",
+      "evidence": "11 x 59 = 649"
+    },
+    {
+      "id": "graphic-math-3",
+      "claim": "Omniscient Pro is $241 cheaper for eleven",
+      "status": "math",
+      "evidence": "890 - 649 = 241"
+    },
+    {
+      "id": "graphic-math-4",
+      "claim": "With single sign-on, Attio is $139 cheaper for eight",
+      "status": "math",
+      "evidence": "8 x 129 - (653 + 8 x 30) = 139"
+    },
+    {
+      "id": "vendor-picture-figures",
+      "claim": "Figures shown in a vendor's own product picture: 8,241, 2,923, 421, 4,897",
+      "status": "supported",
+      "evidence": "docs/blog-checks.md, the vendor's help center picture credited in the caption"
+    },
+    {
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics and the Northwind screenshots: 18, 52, 61",
+      "status": "example",
+      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
     }
   ]
 }

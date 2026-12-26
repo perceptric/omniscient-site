@@ -11,11 +11,11 @@ summary: "How Pipedrive's four plans differ, the limits you'll reach on each, wh
 
 # Pipedrive Pricing: Plans and Costs Explained (2027)
 
-Pipedrive charges per seat. You pick one of four plans, multiply the seat price by the number of people on your team, and you have most of your bill.
+Pipedrive pricing is per seat: you pick one of four plans and multiply its price by the number of people on your team. Most small sales teams need Growth, the second plan, because Lite has no email sync, automations or sequences.
 
-So Pipedrive pricing is really a question of which plan you need. All four have the same pipeline board. The differences are in email sync, automations, and how many leads and deals you can keep.
+All four plans have the same pipeline board. What changes is the tools around it, and how many leads and deals you can keep.
 
-This guide explains those differences, using a team of four as the example. We'll cover:
+This guide explains the differences, using a team of four as the example. We'll cover:
 
 - What each plan includes and where it stops
 - What can be added to your bill
@@ -43,6 +43,8 @@ Name | Domain | What it is | Starting price | Best for
 Pipedrive | pipedrive.com | A sales CRM built around a visual pipeline, with automations, sequences and built-in AI | [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing) | Small sales teams that sell through clear stages
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
+
+You can start the free trial from Pipedrive's homepage:
 
 ![Pipedrive homepage](tool:pipedrive.com)
 
@@ -76,7 +78,11 @@ Every plan includes everything in the one before it. The chart below shows where
 
 ### 1. Lite
 
-Lite is for sellers who mainly want a clear, visual pipeline. You get:
+Lite is for sellers who mainly want a clear, visual pipeline. It's the same board you'd get on the bigger plans:
+
+![The Pipedrive Deals view in pipeline mode, with columns for Qualified, Contact Made, Demo Scheduled, Proposal Made and Negotiations Started, each holding deal cards with a value and owner](/assets/blog/pipedrive-review/pipedrive-pipeline.webp "The pipeline board, on every plan. Image: Pipedrive help center")
+
+You get:
 
 - **Pipelines:** name your own stages, drag deals between them and choose what each deal card shows
 - **Insights reports:** up to 15 per user, plus AI report creation from a plain prompt
@@ -97,7 +103,23 @@ Growth is the plan to price first for a team of four. Emails appear on the deal 
 - **Contacts timeline:** emails, calls and meetings for each contact in date order
 - **Limits:** 5,000 leads and deals per seat, 100 custom fields and 50 reports per user
 
-Remember that the whole company shares the 50 automations and 5 sequences. Before anyone builds their own, agree on the ones you all need. For example, you could have one sequence for new leads, one for after the demo and one for quotes with no reply. That still leaves two.
+The forecast view puts each deal under the month it should close, with a total at the top:
+
+![The Pipedrive forecast view, with deals grouped by expected close month and a total value for each month](/assets/blog/pipedrive-review/pipedrive-forecast.webp "The forecast view, from Growth. Image: Pipedrive help center")
+
+Some of those limits grow with your team, and some don't. The whole company shares the 50 automations and 5 sequences, however many seats you buy:
+
+```graphic
+kind: table
+# What does a team of four get on Growth?
+Limit | What Growth gives you | For four people
+Leads and deals | 5,000 per seat | [+ 20,000 to share]
+Synced email accounts | 1 per user | [+ 4]
+Active automations | 50 per company | [~ Still 50]
+Sequences | 5 per company | [~ Still 5]
+```
+
+Before anyone builds their own, agree on the ones you all need. For example, you could have one sequence for new leads, one for after the demo and one for quotes with no reply. That still leaves two.
 
 ### 3. Premium
 
@@ -111,6 +133,10 @@ It adds:
 - **Projects and Smart Docs:** track work after the sale, and send documents for signature from the deal
 - **AI email:** AI email writing, summaries, suggested replies and AI notifications
 - **Limits:** 3 synced email accounts per user, 150 automations, 25 sequences, 250 reports per user and 300 custom fields
+
+With AI email, a seller types what the email should say, then picks a tone and a length:
+
+![The Pipedrive Write my email window generating a draft from a prompt, with settings for email tone and email length](/assets/blog/pipedrive-review/pipedrive-ai-email.webp "AI email writing, from Premium. Image: Pipedrive help center")
 
 Projects is useful if you handle work like onboarding after a deal is signed. If you already have a project tool you like, Growth may be enough.
 
@@ -127,7 +153,17 @@ According to Pipedrive, Ultimate is generally priced lower than the old Enterpri
 
 ## What can you add to a Pipedrive plan?
 
-Seats make up most of the bill. There are two kinds of extras, and it's easy to confuse them: top-ups raise a limit, and add-ons give you a new tool.
+Seats make up most of the bill. There are two kinds of extras, and it's easy to confuse them: top-ups raise a limit, and add-ons give you a new tool. Sometimes the answer is a bigger plan, and sometimes it's fewer seats:
+
+```graphic
+kind: rows
+# Top-up, add-on or bigger plan?
+> Four things a team on Growth might run into
+You've used all 50 automations | [+ Top-up] | Adds 50 more without moving every seat
+You want to send a newsletter | [~ Add-on] | Campaigns is sold separately
+You want a chatbot on your website | [~ Premium] | LeadBooster comes with it
+One of your four people doesn't sell | [+ Fewer seats] | You pay for three
+```
 
 ### Top-ups
 
@@ -152,6 +188,10 @@ No, but the plan decides which [AI features](https://support.pipedrive.com/en/ar
 - **Premium and Ultimate:** all of those, plus AI email writing, summaries and suggested replies
 
 So on Growth, your sellers still write each follow-up themselves.
+
+The Sales Assistant comes with all four plans. It answers questions about your deals, or about Pipedrive itself:
+
+![The Pipedrive Sales Assistant panel greeting the user, with options to ask about your data or ask about Pipedrive, and an Ask your first question button](/assets/blog/pipedrive-review/pipedrive-assistant.webp "The Sales Assistant, on every plan. Image: Pipedrive help center")
 
 ## How to pay less for Pipedrive
 
@@ -189,6 +229,14 @@ Choose Omniscient if your problem is that there aren't enough deals on the board
 - **Before the first call:** describe your buyer, and Otto, the built-in agent, builds a lead list with work emails.
 - **After each call:** Otto writes the notes and drafts a follow-up for you to send from your own inbox.
 - **Later on:** every email and meeting is kept in a shared memory called Omniscience, so anyone can ask what a customer was promised.
+
+This is one of those follow-ups, from a made-up company called Northwind. The customer asked for the price of 80 more seats, and Otto wrote the reply:
+
+![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft from Otto. The rep edits it and presses send.")
+
+Otto uses the same memory when you ask where to spend your week. It names the deals and says what each one is waiting on:
+
+![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000 with the Confirm button ringed](/assets/blog/product/otto-deals-this-week.webp "Nothing changes until you press Confirm")
 
 If you already use Pipedrive, you can bring your data over. Every plan is free to try for 14 days, with no credit card.
 

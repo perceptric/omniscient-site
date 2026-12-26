@@ -11,11 +11,9 @@ summary: "We compare 11 AI-powered CRM platforms on their agents, their data and
 
 # 11 Best AI-Powered CRM Platforms in 2027
 
-Two CRM quotes can both mention AI and mean very different things. If one says $25 a user and the other says $105, it's hard to tell which of them has the AI switched on.
+If you want one price with the AI switched on, start with Omniscient: ten sellers pay $390 a month and there are no AI credits to track. Clarify costs less if you can keep an eye on credits, and Microsoft Dynamics 365 Sales is the natural pick for a company that runs on Outlook and Teams.
 
-That's because vendors sell AI in different ways. It can come with the seat, run on credits, start two plans higher or be sold by the agent.
-
-So for each AI-powered CRM platform in this guide, we answer two questions:
+Comparing the rest is harder, because vendors sell AI in different ways. If one quote says $25 a user and another says $105, it's hard to tell which of them has the AI in it. So for each AI-powered CRM platform here, we answer two questions:
 
 - Which plan does the AI start on?
 - What does that plan cost once you add everyone up?
@@ -27,6 +25,10 @@ We compare 11 platforms, and we do the math for a sales team of 10 in a company 
 **An AI-powered CRM platform is a CRM that captures customer conversations, keeps the records current and runs agents that do sales work, all on one shared set of data.**
 
 The shared data is what makes it a platform. If you add an AI button to an older CRM, it can sum up the record that's open on your screen. On a platform, every agent and every answer draws on the same history. An email a buyer sent in March still counts when someone prepares for a call in June.
+
+You can see this on a customer record in Omniscient (the screenshots show a made-up company called Northwind). Two people wrote in about two different things, and the ringed facts keep both, with their words underneath:
+
+![The Lumen Health record in Omniscient with Otto's brief at the top and three facts ringed, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "One record, built from emails by two different people")
 
 To build that history, the platform connects to your inbox, calendar and meeting tools, then matches each conversation to the right company, person and deal. Most run in the browser. They offer add-ons for Slack, Outlook or Chrome, and an API (the way two apps talk to each other) for everything else.
 
@@ -47,8 +49,12 @@ An AI-powered CRM platform takes over most of that work. In return for the price
 
 - **Records that fill themselves in:** Contacts, notes and deal fields are updated from each email and call.
 - **Agents that prepare the work:** Research and follow-up drafts are ready before a seller asks for them.
-- **Fewer status meetings:** Managers can ask about any deal and read the answer.
 - **One memory for people and agents:** Every answer and update comes from the same history, with its source.
+- **Fewer status meetings:** Managers can ask about any deal and read the answer.
+
+Here's that last one in practice. Someone asks which deals need attention this week, and the answer names three, with what each one is waiting for:
+
+![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000 with the Confirm button ringed](/assets/blog/product/otto-deals-this-week.webp "The question a status meeting is usually for. Nothing changes until you press Confirm.")
 
 Do you need one yet? With two people and ten open deals, a spreadsheet may be enough. The case gets stronger with every seller you add.
 
@@ -85,15 +91,17 @@ What will decide it for your team?
 
 Omniscient includes the AI in every seat, so you can put one figure in the budget. Ten seats on Growth cost $390 a month at $39 each, billed annually. The AI costs the same in a slow month as it does in a busy one.
 
-It's one agentic CRM for the whole sales motion, so it goes from finding leads to closing deals. For example, when a buyer writes back about price, Otto, the built-in agent, drafts the reply from what was agreed on the last call, and you send it.
+It's one agentic CRM for the whole sales motion, so it goes from finding leads to closing deals. For example, when a buyer writes back about price, Otto, the built-in agent, drafts the reply from what was agreed on the last call, and you send it. This draft gives one buyer her price, then answers a security question that her colleague sent in a separate email:
 
-There are limits, though. Growth includes 100 new leads and 5,000 emails a month, and anything above that is a paid add-on. There's also no phone dialer or bulk marketing email. If you send a monthly newsletter, you'll still need a tool like HubSpot.
+![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "One reply that answers two people. The seller edits it and sends it.")
+
+There are limits, though. Growth includes 100 new leads and 5,000 emails a month per seat, and anything above that is a paid add-on. There's also no phone dialer or bulk marketing email. If you send a monthly newsletter, you'll still need a tool like HubSpot. And the pipeline board, below, comes with Pro. Each column shows how many deals are in it and what they're worth together:
+
+![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board starts on Pro, which is $590 a month for ten")
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=ai-powered-crm-platforms&start=crm
 ```
-
-![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/ai-powered-crm-platforms/record.shot.html)
 
 **Pros:**
 
@@ -149,7 +157,9 @@ Larger companies choose this AI-powered CRM platform because an admin can adapt 
 
 ### 3. HubSpot
 
-HubSpot runs its AI on credits, much like a prepaid phone. Each paid Sales Hub plan comes with a monthly pool of HubSpot Credits: 500 on Starter and 3,000 on Professional. The agents use them up as they work, and any leftovers expire.
+HubSpot runs its AI on credits, much like a prepaid phone. Each paid Sales Hub plan comes with a monthly pool of HubSpot Credits: 500 on Starter and 3,000 on Professional. The agents use them up as they work, and any leftovers expire. A meter in the top bar shows how much is gone, and you can set monthly limits from the same pop-up:
+
+![The HubSpot Credits usage pop-up in the top bar showing 950 of 20,000 credits used, a reset date and View usage and Set monthly limits buttons](/assets/blog/hubspot-crm-pricing/hubspot-credits-usage.webp "The meter to check before the end of a busy quarter. Image: HubSpot Knowledge Base")
 
 What do the credits pay for? The Customer agent answers questions that come in after hours, and the Prospecting agent finds names your sellers can contact next.
 
@@ -186,6 +196,8 @@ Here's what you get on the two plans that have AI:
 
 - **Sales Enterprise:** Copilot sums up a customer's record and helps you prepare for the call, inside Outlook or Teams. Prebuilt agents are included.
 - **Sales Premium:** This adds 1,000 Copilot Credits per user, which pay for agents that qualify leads and research accounts. It costs $450 a month more for ten people.
+
+![The Copilot pane in Dynamics 365 Sales, with buttons to get account news, ask about customer updates and prepare for sales meetings](/assets/blog/vendors/dynamics-copilot.webp "Copilot in Dynamics 365 Sales. Image: Microsoft Learn")
 
 This AI-powered CRM platform is best for companies that already work in Microsoft 365 and have someone to run it. If you don't have that person, HubSpot takes less effort.
 
@@ -242,6 +254,10 @@ Attio has two kinds of credits, so you need to understand both before you pick a
 
 - **Ask Attio credits** belong to each person: 1,000 a month on Plus and 3,000 on Pro. You use them when you ask a question, such as which deals have gone silent since May.
 - **Workspace credits** are shared by everyone: 1,500 on Plus and 10,000 on Pro. They're used when a workflow runs AI, for example over a batch of new leads.
+
+The Credits page in settings shows where they go. In this example, workflows used more than half of the 8,241 credits, and people asking questions used only 421:
+
+![The Attio Credits settings page showing 8,241 of 10,000 credits consumed in the current billing period, a daily bar chart, and usage split into Ask Attio 421, Workflows 4,897 and AI Autofill 2,923](/assets/blog/attio-pricing/attio-credits-page.webp "A month of workspace credits, split by what used them. Image: Attio help center")
 
 HubSpot has a single pool, which is easier to keep track of.
 
@@ -301,7 +317,11 @@ Before you choose this AI-powered CRM platform, check which jobs each agent can 
 
 ### 8. Lightfield
 
-Lightfield puts a CRM, a call recorder, a sequencer and an enrichment tool on one platform. It doesn't publish its prices, so you'll need to work out a few numbers before the sales call.
+Lightfield puts a CRM, a call recorder, a sequencer and an enrichment tool on one platform. The sidebar gives you an idea of how much is in there: sequences, automations, skills and knowledge sit next to a scored list of target accounts.
+
+![The Lightfield app showing a Target accounts list with a score, status and contacts for each account, a sidebar with Up next, For review, Knowledge, Skills and Automations, and a weekly lookalike discovery adding new accounts](/assets/blog/lightfield-crm-review/lightfield-accounts.webp "Target accounts in Lightfield, with everything else in the sidebar. Image: lightfield.com")
+
+It doesn't publish its prices, so you'll need to work out a few numbers before the sales call.
 
 The first is how many people need their emails and meetings captured. That takes a capture seat, which is also where the AI works, suggesting record updates after each demo. In a company of 20, that might be the 10 people in sales. The other 10 only need to look things up, and viewer seats cover that.
 
@@ -434,7 +454,7 @@ Microsoft Dynamics 365 Sales | dynamics.microsoft.com | Not rated | Copilot in O
 Zoho CRM | zoho.com | Not rated | AI agents on Professional | [See pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
 Attio | attio.com | Not rated | Ask Attio agent | [$40/month with 1 seat, billed annually](https://attio.com/pricing)
 Day AI | day.ai | Not rated | Customer Memory for agents | [$60/month for the first agent, billed annually](https://day.ai/pricing)
-Lightfield | lightfield.com | Not rated | One platform for five tools | [Contact sales](https://lightfield.com/pricing)
+Lightfield | lightfield.com | Not rated | CRM, recorder and sequencer in one | [Contact sales](https://lightfield.com/pricing)
 Clarify | clarify.ai | Not rated | Unlimited seats on every plan | [$40/month for the workspace, billed annually](https://www.clarify.ai/pricing)
 monday CRM | monday.com | Not rated | Visual boards with AI | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)
 Freshsales | freshsales.io | Not rated | Contact scoring and deal insights | [$9/user/month billed annually](https://www.freshworks.com/crm/pricing/)
@@ -450,11 +470,29 @@ The 11 platforms here use five pricing models:
 
 ![Five ways AI-powered CRM platforms charge for AI: Omniscient includes AI in the seat; HubSpot and Attio give each plan a monthly AI allowance; Day AI prices each agent; Clarify charges credits with unlimited seats; and Salesforce, Microsoft Dynamics 365 Sales, Zoho CRM, Freshsales, monday CRM and Lightfield tie more AI to higher plans, add-ons or a sales quote](/assets/blog/ai-powered-crm-platforms/ai-pricing.svg)
 
+Here's what each one means in practice:
+
 - **AI in the seat:** Omniscient includes the AI in every seat, so more calls don't raise the bill. Leads and emails have monthly limits instead.
 - **An allowance per plan:** HubSpot and Attio refill a pool of credits every month. monday CRM gives you 6,000 credits once, then sells more.
 - **Per agent:** Day AI charges a flat rate for each agent, based on the jobs it can do. Teammates join free.
 - **Credits with unlimited seats:** Clarify charges for the work its AI does and doesn't count seats.
 - **Higher plans, add-ons or a quote:** Microsoft Dynamics 365 Sales starts its AI on Enterprise, and Zoho CRM on Professional. Salesforce and Freshsales sell their agents as add-ons. Lightfield prices each plan with you.
+
+### Who needs a paid seat?
+
+In a company of 20 with 10 sellers, the other ten only look things up now and then. Whether they add to the bill depends on the vendor:
+
+```graphic
+kind: table
+# 10 sellers, 10 people who only look things up
+Platform | The 10 sellers | Everyone else
+{hubspot.com} HubSpot | 10 paid seats | [+ Free view-only seats]
+{monday.com} monday CRM | 10 paid seats | [+ Free read-only viewers]
+{lightfield.com} Lightfield | Capture seats | [~ Viewer seats]
+{day.ai} Day AI | At least one $60 agent | [+ Join free]
+{clarify.ai} Clarify | No charge per seat | [+ No charge per seat]
+{tryomniscient.com} Omniscient | 10 paid seats | [~ Priced per seat]
+```
 
 ### What 10 sellers pay with the AI switched on
 
@@ -495,9 +533,15 @@ Then start a free trial and run these tests in order:
 
 Two of these deserve extra attention.
 
-**Tests two and three protect your forecast.** If the AI fills in a wrong amount and no one notices, that number ends up in your forecast, and a cheap platform becomes an expensive one.
+### Tests two and three protect your forecast
 
-**Test six is the one people skip.** On a platform with credits, check how many you've used by the last day of the trial, then multiply that by your team size. If one seller used a tenth of the monthly pool in a week, ten sellers would empty it in that same week.
+If the AI fills in a wrong amount and no one notices, that number ends up in your forecast, and a cheap platform becomes an expensive one. The safest setup is one where the AI suggests and a person accepts. In this deal, the close date is still December 22, and the AI's new date waits underneath it:
+
+![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "The typed value stays. The AI's version waits for a check or an X.")
+
+### Test six is the one people skip
+
+On a platform with credits, check how many you've used by the last day of the trial, then multiply that by your team size. If one seller used a tenth of the monthly pool in a week, ten sellers would empty it in that same week.
 
 ### Compare the plan with the AI, not the lowest plan
 
@@ -505,7 +549,19 @@ Here's the lowest paid plan on each platform:
 
 ![Lowest paid plan on each platform, billed yearly: Freshsales $9 a user, monday CRM $12 a seat, HubSpot from $20 a seat, Salesforce $25 a user, Omniscient $39 a seat, Attio $40 a month with 1 seat, Clarify $40 a month for the workspace, Day AI $60 for the first agent, and Microsoft Dynamics 365 Sales $65 a user](/assets/blog/ai-powered-crm-platforms/lowest-plans.svg)
 
-The lowest plan often doesn't include the AI. On most of these platforms, including Freshsales and Microsoft Dynamics 365 Sales, the plan with the AI costs more than the one in this chart.
+The lowest plan often doesn't include the AI you came for. Here's the lowest plan next to the one we'd budget for, going by what each section above says about its AI:
+
+```graphic
+kind: table
+# The lowest plan and the one to budget for
+> Per person a month
+Platform | Lowest plan | Budget for | What you get for it
+{freshsales.io} Freshsales | $9 | [= $39 on Pro] | Contact scoring, deal insights
+{hubspot.com} HubSpot | From $20 | [= From $90 on Professional] | 3,000 credits, sequences
+{salesforce.com} Salesforce | $25 | [= From $345 on Core] | Deal scoring, Agentforce for Sales
+{dynamics.microsoft.com} Dynamics 365 Sales | $65 | [= $105 on Enterprise] | Copilot, prebuilt agents
+{tryomniscient.com} Omniscient | $39 | [= $39 on Growth] | AI in every seat
+```
 
 ## Which AI-powered CRM platforms have a free plan or trial?
 

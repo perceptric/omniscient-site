@@ -187,6 +187,48 @@
       "claim": "Five Salesflare users cost $145 or $245 a month",
       "status": "math",
       "evidence": "5 x $29, 5 x $49"
+    },
+    {
+      "id": "graphic-math-1",
+      "claim": "Three Growth seats cost $297",
+      "status": "math",
+      "evidence": "3 x 99 = 297"
+    },
+    {
+      "id": "graphic-math-2",
+      "claim": "Two Growth seats cost $198",
+      "status": "math",
+      "evidence": "2 x 99 = 198"
+    },
+    {
+      "id": "graphic-math-3",
+      "claim": "Three Growth and two Essentials seats would cost $367",
+      "status": "math",
+      "evidence": "3 x 99 + 2 x 35 = 367"
+    },
+    {
+      "id": "graphic-math-4",
+      "claim": "40 calls a day for 21 days is 840 calls",
+      "status": "math",
+      "evidence": "40 x 21 = 840"
+    },
+    {
+      "id": "graphic-math-5",
+      "claim": "5 calls a day for 21 days is 105 calls",
+      "status": "math",
+      "evidence": "5 x 21 = 105"
+    },
+    {
+      "id": "graphic-math-6",
+      "claim": "The extra $64 is about 61 cents a call over 105 calls",
+      "status": "math",
+      "evidence": "round(6400/105) = 61"
+    },
+    {
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics and the Northwind screenshots: 80",
+      "status": "example",
+      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
     }
   ]
 }

@@ -157,6 +157,18 @@
       "claim": "The folk alternatives post compares 13 more CRMs",
       "status": "math",
       "evidence": "Counted from the 13 numbered headings in blog/_src/folk-crm-alternatives.md"
+    },
+    {
+      "id": "graphic-math-1",
+      "claim": "Six Omniscient Pro seats include up to 12,000 new leads a month",
+      "status": "math",
+      "evidence": "6 x 2000 = 12,000"
+    },
+    {
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics and the Northwind screenshots: 48, 31",
+      "status": "example",
+      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
     }
   ]
 }

@@ -319,6 +319,24 @@
       "claim": "Five Omniscient Pro seats cost $3,540 a year",
       "status": "math",
       "evidence": "295 x 12"
+    },
+    {
+      "id": "graphic-math-1",
+      "claim": "Three Professional seats cost from $3,240 a year",
+      "status": "math",
+      "evidence": "3 x 90 x 12 = 3,240"
+    },
+    {
+      "id": "graphic-math-2",
+      "claim": "With onboarding, three Professional seats cost from $4,740 the first year",
+      "status": "math",
+      "evidence": "3 x 90 x 12 + 1500 = 4,740"
+    },
+    {
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics and the Northwind screenshots: 1,800, 4,000, 5,200, 6,000, 48,000",
+      "status": "example",
+      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
     }
   ]
 }

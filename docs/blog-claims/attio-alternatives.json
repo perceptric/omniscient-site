@@ -1309,6 +1309,36 @@
       "claim": "Nine people on Copper Professional pay $531 a month billed annually",
       "status": "math",
       "evidence": "9 x $59 = $531"
+    },
+    {
+      "id": "graphic-math-1",
+      "claim": "folk Premium is $300 less than Attio Pro for nine",
+      "status": "math",
+      "evidence": "732 - 432 = 300"
+    },
+    {
+      "id": "graphic-math-2",
+      "claim": "HubSpot Professional is $78 more than Attio Pro for nine at its lowest seat price",
+      "status": "math",
+      "evidence": "810 - 732 = 78"
+    },
+    {
+      "id": "graphic-math-3",
+      "claim": "HubSpot Professional is $168 more than Attio Pro for nine at its highest seat price",
+      "status": "math",
+      "evidence": "900 - 732 = 168"
+    },
+    {
+      "id": "graphic-math-4",
+      "claim": "Close Growth is $159 more than Attio Pro for nine",
+      "status": "math",
+      "evidence": "891 - 732 = 159"
+    },
+    {
+      "id": "vendor-picture-figures",
+      "claim": "Figures shown in a vendor's own product picture: 8,241, 2,923, 421, 4,897",
+      "status": "supported",
+      "evidence": "docs/blog-checks.md, the vendor's help center picture credited in the caption"
     }
   ]
 }

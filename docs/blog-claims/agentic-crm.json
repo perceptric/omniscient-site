@@ -619,6 +619,12 @@
       "claim": "Attio custom agents, model choice and run log; Day AI named agents and notetaker; HubSpot Agent Hub, Prospecting and Data Agents; Agentforce SDR and Sales Coach agents",
       "status": "supported",
       "evidence": "Already in the post and linked there; https://attio.com/platform/custom-agents, https://www.hubspot.com/products/artificial-intelligence, https://www.salesforce.com/agentforce/"
+    },
+    {
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics and the Northwind screenshots: 80, $18,000, $36,000",
+      "status": "example",
+      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
     }
   ]
 }

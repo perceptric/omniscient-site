@@ -11,13 +11,11 @@ summary: "Six Salesforce editions from $0 to $550 a user, explained: what each o
 
 # Salesforce Pricing: Plans and Costs Explained (2027)
 
-Salesforce CRM pricing is hard to follow for three reasons:
+Salesforce CRM pricing runs from $0 to $550 a user a month, across six editions. Most small teams end up choosing between two of them: Starter Suite at $25, or Pro Suite at $100 if they need quotes and a forecast.
 
-- There are six editions, and they range from $0 to $550 a user a month.
-- The larger ones were renamed, so older guides no longer match.
-- Many teams also pay for add-ons, and one add-on can cost more than the edition itself.
+Two things make it hard to follow. The larger editions were renamed, so older guides no longer match. Many teams also pay for add-ons, and one add-on can cost more than the edition itself.
 
-We wrote this guide to make it easier. You'll learn what each edition costs and includes, how the AI credits work, and what teams of five and eight pay in a year.
+Below, you'll learn what each edition costs and includes, how the AI credits work, and what teams of five and eight pay in a year.
 
 ## How much does Salesforce CRM cost?
 
@@ -96,6 +94,15 @@ Check two limits before you sign:
 - **Five flows isn't many.** If you use one to assign new leads, one to flag old quotes and one to tell finance about a won deal, more than half are gone.
 - **API access costs extra.** It's how other software talks to Salesforce, and here it's $25 more per user a month. If you need to connect your billing system, Pro Suite really costs $125 a user, or $1,000 a month for eight people.
 
+```graphic
+kind: table
+# What a Pro Suite seat costs once you connect your software
+On yearly billing | One user, a month | Eight users, a month
+Pro Suite | $100 | $800
+API access | + $25 | + $200
+What you pay | [~ $125] | [~ $1,000]
+```
+
 ### 4. Core: $195 per user a month
 
 Core is for teams that want Salesforce to help them decide which deals need attention. It includes opportunity scoring, conversation intelligence for calls and a closer view of the pipeline for managers. You also get:
@@ -154,6 +161,18 @@ You should also budget for setup, since Salesforce is often set up by an admin o
 
 Add-ons can raise your total quickly. For example, adding Agentforce for Sales to Core takes each seat from $195 to at least $345. For eight people, that's $2,760 a month.
 
+```graphic
+kind: table
+# The same seat, with and without Agentforce for Sales
+Edition | On its own | With Agentforce for Sales
+Core | $195 | [- From $345]
+Advanced | $395 | [- From $545]
+Max | $550 | [+ $550, it's included]
+note: Per user a month, billed yearly
+```
+
+This chart shows what the other add-ons cost:
+
 ![Common Salesforce add-ons per user a month: Agentforce User License $5, plus Flex Credits; Agentforce Coworker $50; Sales Programs from $100; Agentforce for Sales from $150; Revenue Cloud from $200; Revenue Intelligence from $220](add-ons.svg "Common add-ons per user a month")
 
 These are the extras to ask about:
@@ -168,6 +187,16 @@ These are the extras to ask about:
 ### How do Flex Credits work?
 
 Every action an AI agent takes uses credits. A standard action takes 20, which comes to about $0.10. That means the 500,000 credits in Core cover about 25,000 standard actions.
+
+```graphic
+kind: table
+# How far do Flex Credits go?
+Where they come from | Credits | Standard actions
+One extra block, $500 | 100,000 | [= About 5,000]
+Included in Core | 500,000 | [= About 25,000]
+Included in Advanced | 1 million | [= About 50,000]
+note: At 20 credits for each standard action
+```
 
 If you only want to see what agents can do, Salesforce Foundations is free and comes with a small set of credits. Once you need more, you can buy blocks of 100,000 or move to an edition that includes them.
 
@@ -198,9 +227,21 @@ It depends on the size of your team and what you need from a CRM.
 
 **Stay with Salesforce** if you're a large company that needs deep customization, territory planning or commissions. Omniscient has no phone dialer and no bulk marketing email. The pipeline board and forecast start on Pro, deal reviews start on Enterprise, and it's a much newer product with a shorter track record.
 
-**Consider Omniscient** if you're a small B2B team that wants one agentic CRM for the whole sales motion. Tell Otto, its built-in agent, who you want to sell to, and it builds a lead list with work emails. After a call, Otto suggests the new amount with the buyer's words next to it, and nothing changes until the rep accepts. Every conversation is kept in [Omniscience](/product/omniscience/), so if a rep leaves, the next one can ask what each buyer was promised.
+**Consider Omniscient** if you're a small B2B team that wants one agentic CRM for the whole sales motion. Tell Otto, its built-in agent, who you want to sell to, and it builds a lead list with work emails.
 
-![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
+### Deals keep up with your calls
+
+After a call, Otto suggests the new amount with the buyer's words next to it, and nothing changes until the rep accepts. On this deal, it has suggested a new close date and next step on the right. The company in these screenshots, Northwind, is made up.
+
+![An Omniscient opportunity with Otto's brief, a timeline of meetings and emails, and fields such as amount, close date and next step on the right](/assets/blog/product/deal-record.webp "Everything about one deal on one page")
+
+### A new rep can see what was promised
+
+Every conversation is kept in [Omniscience](/product/omniscience/), so if a rep leaves, the next one can ask what each buyer was promised. The brief on each customer keeps their own words too. This one tells the new rep that pricing is due by Friday, and why:
+
+![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact keeps the customer's own words")
+
+### What Omniscient costs for eight people
 
 [Omniscient's plans](/pricing/) include the CRM's AI, so you don't have credits to track. On yearly billing, they cost:
 
@@ -208,7 +249,11 @@ It depends on the size of your team and what you need from a CRM.
 - **Pro:** $59 per seat a month, with 10,000 emails and 2,000 new leads, plus website visitor signals, the pipeline board and the forecast. Eight seats cost $472.
 - **Enterprise:** $129 per seat a month, with 50,000 emails and 10,000 new leads, plus deal reviews, SSO, SCIM and audit logs. Eight seats cost $1,032.
 
-Monthly billing costs 20% more. The free trial lasts 14 days with no card. If you want to test it with your own data, Omniscient [imports from Salesforce](/integrations/) with read-only access and brings over accounts, contacts, leads, opportunities and notes.
+Monthly billing costs 20% more. The free trial lasts 14 days with no card.
+
+If you want to test it with your own data, Omniscient [imports from Salesforce](/integrations/) with read-only access and brings over accounts, contacts, leads, opportunities and notes. Your Salesforce stays as it is.
+
+![Omniscient's Imports page with Salesforce picked, a Connect Salesforce button and two finished imports below it](/assets/blog/product/import-salesforce.webp "One click to connect Salesforce")
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=salesforce-pricing&start=crm)**
 

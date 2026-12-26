@@ -439,6 +439,18 @@
       "claim": "The folk alternatives post compares it with 12 other CRMs",
       "status": "supported",
       "evidence": "blog/_src/folk-crm-alternatives.md, see docs/blog-checks.md"
+    },
+    {
+      "id": "graphic-math-1",
+      "claim": "Four Standard seats cost $96",
+      "status": "math",
+      "evidence": "4 x 24 = 96"
+    },
+    {
+      "id": "graphic-math-2",
+      "claim": "Four Premium seats cost $192",
+      "status": "math",
+      "evidence": "4 x 48 = 192"
     }
   ]
 }

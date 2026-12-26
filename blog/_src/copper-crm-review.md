@@ -11,17 +11,17 @@ summary: "What it's like to run a CRM inside Google Workspace, what each Copper 
 
 # Copper CRM Review (2027): Is It a Good CRM?
 
-If your team runs on Gmail, your client history already lives there. The problem is that each thread sits in one person's inbox. When that person is out, a simple question like "What did we agree with this client?" has no answer.
+Copper is a good CRM if your team runs on Gmail and wins work through relationships. Budget for the Professional plan at $59 a seat a month billed yearly, because the $23 Basic plan can't track which deals you've won.
 
-Copper CRM is built to fix that. Instead of asking your team to open another app, it puts the client record next to the email, inside Gmail and Google Calendar.
+Copper CRM puts the client record next to the email, inside Gmail and Google Calendar. Without it, each thread sits in one person's inbox. When that person is out, a simple question like "What did we agree with this client?" has no answer.
 
-Copper is easy to like. But there's a gap in its lowest plan that will matter to most sales teams, and you can miss it when you compare prices. In this article, we'll look at what Copper does well, what that gap is, and which plan to budget for.
+Below, we look at what Copper does well, what's missing from Basic, and which plan to pick.
 
 ## Is Copper a good CRM?
 
 **Copper is a good CRM for service businesses that run their day in Google Workspace and want client relationships, deals and projects in one simple tool.** Agencies, consultancies and small teams can use it without an admin to set it up.
 
-Now for the gap: the Basic plan, at $23 a seat a month billed yearly, has pipelines with no sales tracking. Seeing which deals you've won, and for how much, takes Professional at $59.
+The gap in Basic is easy to miss when you compare prices. It has pipelines, but no sales tracking. Seeing which deals you've won, and for how much, takes Professional.
 
 Copper also assumes you already know your clients. If finding new ones is the bigger problem, compare it with an agentic CRM like Omniscient, where an AI agent builds lead lists for you. You'd pay the same $59 a seat to get its pipeline board, on Pro, and it hasn't been around as long as Copper.
 
@@ -35,9 +35,9 @@ Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motio
 
 A CRM only helps if people keep it up to date, and they tend to stop when it means opening another tab. Copper's answer is to bring the CRM to the inbox.
 
-Say a new prospect emails you. Copper's Chrome extension shows their details in a panel beside the message, and you add them to the CRM in one click. There's no code to write and no admin to hire.
-
 ![Copper homepage](tool:copper.com)
+
+Say a new prospect emails you. Copper's Chrome extension shows their details in a panel beside the message, and you add them to the CRM in one click. There's no code to write and no admin to hire.
 
 Copper is also good at the second sale. Past clients who were happy with your work are often the easiest to sell to, and Copper gives you an activity feed, rekindle emails and feedback follow-ups to stay close to them.
 
@@ -58,25 +58,42 @@ This is the main reason to choose Copper. It works with:
 
 In practice, this removes the copying and pasting of names and phone numbers. It's a one-minute job, and also the first one to be skipped when the day gets busy.
 
+Here's the panel next to an email. The Add To Copper button sits above the sender's company details:
+
 ![An email open in Gmail with the Copper Chrome extension panel on the right, showing an Add To Copper button and the sender's address, website, LinkedIn and company details](copper-gmail.webp "The Copper extension in Gmail. Image: Copper help center")
 
 ### Pipelines and deal management
 
 Copper shows deals on drag-and-drop pipelines, so you can follow one from first call to quote to signed. Flags and alerts tell you which deals to look at.
 
-You get pipelines on every plan. However, the help center describes Basic's as ["without Sales Tracking"](https://support.copper.com/en/articles/9533612-working-with-new-pipelines). Here's what that means on Basic:
-
-- You can't mark a deal Won or Lost.
-- You can't see what each stage is worth.
-- You can't set a chance of winning.
-
-You get all three on Professional, plus leads, sales opportunities and revenue tracking. In other words, if someone will ask you for a forecast of next quarter, Basic can't produce one.
+Two of those flags are turned on in this board, High Value and Slipping:
 
 ![A Copper pipeline board with Discovery Call Booked, Demo and Negotiation stages, deal cards with company, contact and value, and a Pipeline card flags panel with High Value and Slipping flags turned on](copper-pipeline.webp "A pipeline board with card flags. Image: Copper help center")
+
+### What Basic leaves out
+
+You get pipelines on every plan. However, the help center describes Basic's as ["without Sales Tracking"](https://support.copper.com/en/articles/9533612-working-with-new-pipelines). Here's what that means day to day:
+
+```graphic
+kind: cols
+# What your pipeline can tell you
+col: Basic | [- No sales tracking]
+- You can't mark a deal Won or Lost
+- You can't see what each stage is worth
+- You can't set a chance of winning
+col: Professional | [+ Sales tracking]
++ Mark deals Won or Lost
++ See what each stage is worth
++ Set a chance of winning
+```
+
+Professional also has leads, sales opportunities and revenue tracking. If someone will ask you for a forecast of next quarter, Basic can't produce one.
 
 ### Projects and tasks
 
 Copper also covers what happens after the sale. Project management comes with every plan, including tasks, reminders and task automation. That way, a promise made on a sales call, like a first draft by Friday, becomes a task instead of a line in someone's notes.
+
+This list groups the tasks by project, with an owner and a due date for each:
 
 ![The Copper My Tasks list grouped by project, with each task's priority, activity type, owner, related record and due date](copper-projects.webp "Tasks grouped by project. Image: Copper help center")
 
@@ -85,14 +102,22 @@ Copper also covers what happens after the sale. Project management comes with ev
 Email tools are spread across the three plans:
 
 - **Every plan:** email templates and task automation.
-- **Professional:** workflow automation, bulk email and open tracking, so you can see who opened your note. It also has two AI tools. One drafts email templates, and the other tidies up your wording.
+- **Professional:** workflow automation, bulk email, open tracking and two AI writing tools.
 - **Business:** email series (Copper's way to send a set of emails over time) and click tracking.
 
-Keep in mind that bulk email goes out through Gmail, so [Gmail's daily sending limits](https://support.copper.com/en/articles/8823288-sending-bulk-emails) apply. Inviting 300 past clients to a webinar is fine. If your list is much bigger, sending may be spread over several days.
+A workflow starts when something changes in the CRM. This one runs when a deal in the Sales pipeline is marked Won:
 
 ![A Copper workflow automation trigger set to run when a specific field is updated on an opportunity, with conditions for Status equals Won and Pipeline equals Sales](copper-workflow.webp "A workflow automation trigger. Image: Copper help center")
 
+Keep in mind that bulk email goes out through Gmail, so [Gmail's daily sending limits](https://support.copper.com/en/articles/8823288-sending-bulk-emails) apply. Inviting 300 past clients to a webinar is fine. If your list is much bigger, sending may be spread over several days.
+
+### AI writing tools
+
+Copper's AI helps you write. On Professional, one tool drafts an email template once you pick the type, such as a quote reminder or a referral request:
+
 ![The Copper Edit Email Template window with a Draft an email template for me option and a menu of template types such as Webform Response, Quote Reminder and Request Referrals](copper-ai-template.webp "AI email template drafts. Image: Copper help center")
+
+The other tidies up your wording. Highlight a sentence, then pick Spruce it up or Tidy it up:
 
 ![A Copper Send Email window with a sentence highlighted and Spruce it up and Tidy it up buttons for the AI email rewriter](copper-ai-rewriter.webp "The AI email rewriter. Image: Copper help center")
 
@@ -132,6 +157,8 @@ Here's how [Copper's plans](https://www.copper.com/pricing) break down:
 Prices are from Copper's site in December 2026.
 ```
 
+Check the contact limit beside each price as well as the price itself:
+
 ![Copper plans per seat a month on yearly billing: Basic $23, or $29 billed monthly, with up to 2,500 contacts; Professional $59, or $69 billed monthly, with up to 15,000 contacts; Business $99, or $134 billed monthly, with any number of contacts](plans.svg "Copper plans on yearly billing")
 
 - **Basic:** $23 per seat a month billed yearly, or $29 billed monthly. Up to 2,500 contacts, with no sales tracking.
@@ -140,17 +167,31 @@ Prices are from Copper's site in December 2026.
 
 Yearly billing saves up to 26%, and prices don't include taxes and fees. You can try any plan free for 14 days with no credit card.
 
+This is what you get with each step up:
+
 ![What each Copper plan adds: Basic has pipelines without sales tracking, project management, task automation and contact enrichment; Professional adds sales tracking, workflow automation, bulk email, reporting and integrations; Business adds email series, custom reports, multi-currency and premium support](plan-adds.svg "What each Copper plan adds")
 
 ### Basic vs Professional: which one do you need?
 
 For a team of 5 on yearly billing, Basic costs $115 a month, Professional $295 and Business $495.
 
+Professional costs the same as Omniscient Pro, so we've put both on one chart:
+
 ![What a team of 5 users pays a month on yearly billing: Copper Basic $115, Professional $295 and Business $495; Omniscient Growth $195, Pro $295 and Enterprise $645](team-cost.svg "A team of 5 users, billed yearly")
 
 For a team of nine, it's $207, $531 or $891 a month. So the step from Basic to Professional costs nine people $324 a month. We think it's worth it, because without sales tracking you don't know what you've sold.
 
-The contact limit may push you there anyway. With 2,100 contacts today, a single import of 500 leads puts you over Basic's cap. The next step, Business, is another $360 a month. You can leave that until you want email series.
+The contact limit may push you there anyway. Let's say you have 2,100 contacts today and import one list of leads:
+
+```graphic
+kind: table
+# How one import outgrows Basic
+When | Contacts | Basic's limit of 2,500
+Today | 2,100 | [+ Fits]
+After importing 500 leads | 2,600 | [- 100 over]
+```
+
+The step after that, Business, costs nine people another $360 a month. You can leave it until you want email series.
 
 One more detail: personal onboarding and premium support only come with yearly billing, for eligible Professional and Business accounts. If you pay monthly, you'll do the setup yourself.
 
@@ -184,19 +225,47 @@ Which CRM you choose next depends on what's missing:
 
 ### How does Omniscient compare with Copper?
 
+Copper looks after the clients you have. Omniscient is one agentic CRM for the whole sales motion, so it helps you find them too.
+
 Let's start with what you'd give up. Omniscient has no project management for client work, no bulk marketing email and no phone dialer. You need Pro for the pipeline board and forecast, and Enterprise for deal reviews. It's also the newer product, with a shorter track record.
 
-What you'd gain is help before the first email. Omniscient is one agentic CRM for the whole sales motion, and Otto, its built-in agent, can find the clients too. Describe a good one, such as marketing leads at growing software companies, and you get a lead list with work emails.
+### Otto finds clients you haven't met
 
-Otto also helps after a call. If the buyer mentioned a budget and the date they'll decide, it suggests the amount and the next step on the deal, with the buyer's words beside each. Nothing changes until you accept.
+Otto, Omniscient's built-in agent, builds lead lists with work emails. You describe a good client in one sentence, such as heads of operations at Midwest logistics companies, and pick from the people it finds. The screenshots here show a made-up company called Northwind.
 
-Your team's emails and calls go into a shared memory called [Omniscience](/product/omniscience/). If a colleague takes over an account, they can ask Otto in Slack what the client was promised, and Otto answers with the quote and its date.
+![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "Otto lists the matches, and you choose who to save")
 
-![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
+### The whole team can see each client's emails
+
+Omniscient works in Gmail or Outlook, and it files each thread under the right company. Look at the Last column in this table, which shows whether the client or your team wrote last:
+
+![The Emails table in Omniscient showing the latest threads, whether the last message was sent or received, and the company each belongs to](/assets/blog/product/emails-list.webp "Every sales thread, matched to its company")
+
+Emails and calls go into a shared memory called [Omniscience](/product/omniscience/). If a colleague takes over an account, they can ask Otto in Slack what the client was promised, and Otto answers with the quote and its date.
+
+### Calls end up on the deal
+
+After a call, Otto writes the notes and adds them to the deal, next to the emails and the next meeting:
+
+![A deal's activity in Omniscient: an upcoming meeting, an email from the customer and a past call with Otto's notes](/assets/blog/product/deal-timeline.webp "Emails, meetings and call notes on one timeline")
+
+If the buyer mentioned a budget and the date they'll decide, Otto suggests the amount and the next step, with the buyer's words beside each. Nothing changes until you accept.
+
+### Which one for $59?
 
 [Omniscient's plans](/pricing/) cost $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly, with the CRM's AI in every seat. For a team of nine, that's $351, $531 or $1,161 a month.
 
-Since Pro and Copper Professional cost the same, the question is what you need more: projects beside your inbox, or help finding the next client.
+Since Pro and Copper Professional cost the same, choose by what you need more:
+
+```graphic
+kind: rows
+# Copper Professional or Omniscient Pro?
+> Both are $59 a seat a month, billed yearly
+You run client projects after the sale | [~ Copper] | Project management comes with every plan
+Your next clients are people you don't know yet | [+ Omniscient] | Otto builds the lead list
+You email 300 past clients at once | [~ Copper] | Omniscient has no bulk marketing email
+Half the company uses Outlook | [+ Omniscient] | It works with Gmail and Outlook
+```
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=copper-crm-review&start=crm)**
 

@@ -11,9 +11,11 @@ summary: "What each Attio plan costs, a simple formula for your team's bill, wha
 
 # Attio Pricing: Plans and Costs Explained (2027)
 
-Attio pricing doesn't work like most CRM pricing. Instead of one price per seat, you pay for a workspace that includes your first user, then a lower price for each user you add. AI is measured separately, with two kinds of credits.
+Attio is free for up to 3 people. After that, you pay $40 a month on Plus or $100 on Pro for the workspace and your first user, then $35 or $79 for each person you add, billed yearly.
 
-As a result, it's hard to look at the plans and know what your team will pay. This guide does the math for you. We'll cover what each plan includes, what teams of five and six pay, what costs extra, and how to bring the bill down. All prices are in US dollars.
+That's why it's hard to look at Attio pricing and know what your own team will pay. AI adds another layer, because it runs on two kinds of credits.
+
+Below, we work out the bill for teams of five and six, show what costs extra and list four ways to pay less. All prices are in US dollars.
 
 ## How much does Attio cost?
 
@@ -44,14 +46,29 @@ Here's how [Attio's plans](https://attio.com/pricing) compare on yearly billing:
 | Pro | $100 | $79 | Any number | $125, then $99 per user |
 | Ultra | $1,000, with 5 users | $189 | Any number | Yearly billing |
 
+The chart shows the same plans as cards. Look at the gap between the first user and each added one:
+
 ![Attio's plans a month on yearly billing: Free $0 for up to 3 users; Plus $40 with the first user, then $35 per added user, up to 10 users; Pro $100 with the first user, then $79 per added user, adding sequences and Call Intelligence; Ultra $1,000 with 5 users, then $189 per added user, billed yearly](plans.svg "Attio's plans on yearly billing")
 
-Two questions narrow it down for most teams:
+### Which plan fits your team?
 
-- **How many people need access?** Free stops at 3 users and Plus stops at 10.
-- **Do you need sequences?** If you want follow-up emails that send themselves, you need Pro or higher.
+Two questions narrow it down for most teams. How many people need access? Free stops at 3 users and Plus stops at 10. And do you need sequences? If you want follow-up emails that send themselves, you need Pro or higher.
+
+```graphic
+kind: rows
+# Which Attio plan fits your team?
+> Monthly totals on yearly billing
+Two founders leaving a spreadsheet | [+ Free, $0] | You're under the 3-user limit
+Six people who need to read each other's emails | [+ Plus, $215] | Shared email starts here
+Six people who want follow-ups to send themselves | [~ Pro, $495] | Sequences start on Pro
+Six people who also need single sign-on | [~ Pro, $675] | With the Governance add-on. Ultra costs $1,189
+```
+
+### Try Pro first, but don't build on it yet
 
 Every new workspace starts with a 14-day free trial of Pro. It's easy to build your setup around features that Plus doesn't have, so write down which Pro tools you really use. When the trial ends, an admin can pick any plan, Free included.
+
+You can start that trial from Attio's homepage:
 
 ![Attio homepage](tool:attio.com)
 
@@ -72,11 +89,15 @@ It includes:
 
 The main limit is shared email. Teammates can see that you wrote to a buyer and what the subject line was, but they need Plus to read the message.
 
+You do get a real pipeline, though. On this board, each card is a deal with its owner and revenue range:
+
 ![An Attio Deals board in a kanban view with Outreach, Lead, In Progress and Won columns, each card showing the company, owner, deal type, domain and revenue range](/assets/blog/attio-review/attio-pipeline.webp "A deals pipeline in kanban view. Image: Attio help center")
 
 ### Plus: from $40 a month for up to 10 users
 
-The best reason to pay for Plus is that everyone can read the emails on a company's record. If a rep is off sick and their buyer calls, a teammate can open the record and catch up.
+The best reason to pay for Plus is that everyone can read the emails on a company's record. If a rep is off sick and their buyer calls, a teammate can open the record and catch up. On this one, the latest emails sit right under the recent activity:
+
+![An Attio company record for Mailchimp with company details on the left and an Overview tab showing highlights, recent activity, emails and notes](/assets/blog/attio-review/attio-record.webp "A company record page. Image: Attio help center")
 
 For $215 a month, a team of six gets:
 
@@ -89,7 +110,19 @@ For $215 a month, a team of six gets:
 
 Plus doesn't include sequences, call recording or custom objects.
 
-You should also plan for the 10-user limit. Ten people on Plus pay $355 a month. When you hire one more, all 11 move to Pro, and the bill goes to $890.
+You should also plan for the 10-user limit. When you hire person 11, everyone moves to Pro, and the bill more than doubles:
+
+```graphic
+kind: cols
+# What happens when you hire person 11
+> Monthly totals on yearly billing
+col: 10 people on Plus | [+ $355 a month]
++ $40 for the workspace and first user
++ $315 for nine more, at $35 each
+col: 11 people on Pro | [- $890 a month]
+- $100 for the workspace and first user
+- $790 for ten more, at $79 each
+```
 
 ### Pro: from $100 a month for any number of users
 
@@ -105,6 +138,8 @@ Here's what the extra money buys:
 - **More accounts:** 2 email and calendar accounts per user.
 - **More AI:** 3,000 Ask Attio credits per user and 10,000 workspace credits a month.
 - **More records:** up to 1,000,000, then $240 a month per extra million on yearly billing.
+
+Here's one step of a sequence. The email is automatic, and an AI block writes the friendly opening line for each person:
 
 ![An Attio sequence step with an automated email, a first name variable and an AI Composer block set to a friendly introduction](/assets/blog/attio-review/attio-sequence.webp "A sequence email, a Pro feature. Image: Attio help center")
 
@@ -130,7 +165,21 @@ On Plus and Pro, the formula is the same:
 
 **Workspace price + (added-user price x everyone except the first person)**
 
-For six people on Pro, that's $100 plus 5 times $79, or $495 a month. Ultra already includes 5 users, so you only add $189 for each user after the fifth.
+Here's the formula with six people on Pro, plus one extra some teams need:
+
+```graphic
+kind: table
+# Six people on Pro, line by line
+> A month, on yearly billing
+What you pay for | The math | A month
+Workspace and first user | 1 at $100 | $100
+Five added users | 5 at $79 | $395
+Total for seats | $100 + $395 | [= $495]
+Single sign-on, if you need it | 6 at $30 | $180
+Total with single sign-on | $495 + $180 | [= $675]
+```
+
+Ultra already includes 5 users, so you only add $189 for each user after the fifth.
 
 Here's the result for teams of 5 and 6:
 
@@ -146,12 +195,26 @@ Over a full year, a team of six pays $2,580 on Plus or $5,940 on Pro. That diffe
 
 ## What costs extra on Attio?
 
-If you stay inside your plan's limits, seats are all you pay for. There are four possible extras, and most teams will only ever meet the first one:
+If you stay inside your plan's limits, seats are all you pay for. There are four possible extras, and most teams will only ever meet the first one.
 
-- **Workspace credits:** On yearly billing, packs cost $70 a month for 5,000 credits, $120 for 10,000, $260 for 25,000 and $475 for 50,000. On monthly billing, they cost $85, $150, $330 and $595. They're available on paid plans.
-- **Extra objects:** On Pro, each object past 12 costs $400 a month on yearly billing, or $500 monthly.
-- **Extra records:** On Pro and Ultra, each extra million costs $240 a month on yearly billing, or $300 monthly.
-- **Governance:** On Pro, it costs $30 per user a month, billed yearly. Ultra includes it.
+### Workspace credits: from $70 a month
+
+If your workflows and agents run out of credits, you can buy a pack on any paid plan:
+
+| Credits a month | Billed yearly | Billed monthly |
+|---|---|---|
+| 5,000 | $70 | $85 |
+| 10,000 | $120 | $150 |
+| 25,000 | $260 | $330 |
+| 50,000 | $475 | $595 |
+
+### Extra objects and records: from $240 a month
+
+On Pro, each object past 12 costs $400 a month on yearly billing, or $500 monthly. On Pro and Ultra, each extra million records costs $240 a month on yearly billing, or $300 monthly.
+
+### Governance: $30 per user a month
+
+This is the add-on for single sign-on on Pro. It's billed yearly, and Ultra includes it.
 
 ## How do Attio's AI credits work?
 
@@ -169,36 +232,61 @@ Here's how many you get on each plan:
 | Pro | 3,000 | 10,000 |
 | Ultra | 5,000 | 20,000 |
 
+The shared pool is the one that grows most from plan to plan:
+
 ![Attio workspace credits a month by plan: Free 250, Plus 1,500, Pro 10,000 and Ultra 20,000, plus 200 to 5,000 Ask Attio credits per user by plan](credits.svg "Attio's shared workspace credits by plan")
 
-On Plus, keep an eye on the shared pool. A team of six gets 6,000 Ask Attio credits in total, but only 1,500 for every workflow and agent it runs. If you need more, a 5,000-credit pack brings Plus to $285 a month, which is still $210 less than Pro.
+### On Plus, watch the shared pool
 
-There are three details worth knowing:
+A team of six gets 6,000 Ask Attio credits in total, but only 1,500 for every workflow and agent it runs. If you need more, a 5,000-credit pack brings Plus to $285 a month, which is still $210 less than Pro.
 
-- **Ask Attio can use the shared pool.** It spends seat credits first, then workspace credits. An admin can set a limit so one person doesn't use up the team's share.
-- **Some AI is free.** Record summaries on paid plans and emails sent straight from a sequence use no credits.
-- **You can track usage.** Admins will find it under Workspace settings, then Billing, then Usage.
+Some AI is free, too. Record summaries on paid plans and emails sent straight from a sequence use no credits.
+
+### Check what's using your credits
+
+Admins will find usage under Workspace settings, then Billing, then Usage. In this example, the team has used 8,241 of its 10,000 credits, and more than half of that went to workflows:
 
 ![The Attio Credits settings page showing 8,241 of 10,000 credits consumed in the current billing period, a daily bar chart, and usage split into Ask Attio 421, Workflows 4,897 and AI Autofill 2,923](attio-credits-page.webp "Workspace credit usage in settings. Image: Attio help center")
 
+### Set a limit on Ask Attio
+
+Ask Attio spends seat credits first, then workspace credits. An admin can set a limit so one person doesn't use up the team's share. The switch is on this page, above the list of who used what:
+
 ![The Attio Ask Attio usage settings page showing 1,000 credits per member, 8 of 10 members using Ask Attio, a workspace credit limit toggle and usage by member](attio-credits.webp "Ask Attio credits per member. Image: Attio help center")
 
-For the cost of each workflow step and AI action, see Attio's [credits guide](https://attio.com/help/reference/workspace-settings-billing/manage-workspace-and-seat-credits).
+### Test a workflow before you turn it on for everyone
+
+Each run shows what it cost. This one starts when a record is created, adds it to a list and uses 1 credit:
 
 ![An Attio workflow run that starts when a record is created, passes through a Switch step and adds the record to a list, with the run history showing 1 credit used](attio-workflow.webp "A workflow run and its credit cost. Image: Attio help center")
 
+For the cost of each workflow step and AI action, see Attio's [credits guide](https://attio.com/help/reference/workspace-settings-billing/manage-workspace-and-seat-credits).
+
 ## 4 ways to pay less for Attio
 
-1. **Apply for the startup program.** This is the biggest saving. Venture-backed startups with up to 10 users get 80% off the yearly Pro plan and credits for the first year, then 30% off the second year. A team of six would pay $99 a month in year one instead of $495. You have to apply within 90 days of creating your workspace, on the [startup program page](https://attio.com/startups).
-2. **Switch to yearly billing once you're sure.** You save about 20% on Plus and Pro. For six people on Pro, that's $1,500 a year.
-3. **Start small.** Upgrades apply right away and are prorated (you pay only for the time left), so there's no penalty for beginning on Free or Plus.
-4. **Measure your credits during the trial.** Run your real workflows for 14 days and check the total. For example, 4,000 workspace credits fits easily on Pro but is far too many for Plus.
+### 1. Apply for the startup program
 
-Downgrades work differently. They only take effect at your next renewal, so plan a move down before that date.
+This is the biggest saving. Venture-backed startups with up to 10 users get 80% off the yearly Pro plan and credits for the first year, then 30% off the second year. A team of six would pay $99 a month in year one instead of $495. You have to apply within 90 days of creating your workspace, on the [startup program page](https://attio.com/startups).
+
+### 2. Switch to yearly billing once you're sure
+
+You save about 20% on Plus and Pro. For six people on Pro, that's $1,500 a year.
+
+### 3. Start small
+
+Upgrades apply right away and are prorated (you pay only for the time left), so there's no penalty for beginning on Free or Plus.
+
+### 4. Measure your credits during the trial
+
+Run your real workflows for 14 days and check the total. For example, 4,000 workspace credits fits easily on Pro but is far too many for Plus.
+
+One warning: downgrades only take effect at your next renewal, so plan a move down before that date.
 
 ## Attio pricing vs other CRMs
 
 Is Attio expensive? It depends on the plan. For a team of 5, Plus costs less than Omniscient Growth, while Pro costs the most of the four popular plans we compared.
+
+Here's every plan we checked, side by side:
 
 ![What a team of 5 pays a month on yearly billing: Attio Plus $180 and Pro $416; Omniscient Growth $195, Pro $295 and Enterprise $645; Copper Basic $115 and Professional $295; Salesflare Growth $145 and Pro $245](compare.svg "A team of 5 users, billed yearly")
 
@@ -222,7 +310,19 @@ Price is only part of the decision, so here's who each one fits:
 
 Omniscient is one agentic CRM for the whole sales motion, and its AI comes in the seat price, so there's no credit pool to manage.
 
-The AI agent is called Otto. You describe a good buyer, and Otto builds a lead list with work emails. After a demo, it writes the notes and suggests the next step for the rep to accept. Every email and call is kept in [Omniscience](/product/omniscience/), a memory the whole team can ask.
+The AI agent is called Otto. You describe a good buyer, and Otto builds a lead list with work emails. After a demo, it writes the notes and suggests the next step for the rep to accept.
+
+These are Otto's notes from a call. (All our screenshots show a made-up company called Northwind and its made-up customers.) Look at the last part, where each next step has a person's name on it:
+
+![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Otto's notes, with who does what next")
+
+Every email and call is kept in [Omniscience](/product/omniscience/), a memory the whole team can ask. So when you open a customer, each fact in Otto's brief has their own words under it. Here, Lumen Health wants pricing by Friday because its board meets on the 16th:
+
+![The Lumen Health record in Omniscient with Otto's brief at the top and three facts ringed, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "A customer record with the words behind each fact")
+
+If you're looking at Attio for its data model, you can add custom objects and fields in Omniscient too. On this page, the team added ARR, Health and Plan to every company:
+
+![The fields on the Companies object in Omniscient, some standard and some custom, such as Relationship, Health, ARR and Plan](/assets/blog/product/data-model.webp "Standard and custom fields on Companies")
 
 Here's what [Omniscient's plans](/pricing/) cost, billed yearly:
 

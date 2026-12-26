@@ -1243,6 +1243,12 @@
       "claim": "12 of the 13 CRMs have a free plan or a free trial",
       "status": "math",
       "evidence": "Every tool in docs/blog-tool-facts.md except Day AI lists a trial or a free plan you can start alone; Clarify and HubSpot have a free plan"
+    },
+    {
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics and the Northwind screenshots: 120, $36,000, $48,000",
+      "status": "example",
+      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
     }
   ]
 }

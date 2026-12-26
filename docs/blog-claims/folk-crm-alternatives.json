@@ -1219,6 +1219,24 @@
       "claim": "The import screenshot shows 312 rows",
       "status": "example",
       "evidence": "Sample data inside the product screenshot import.shot.html"
+    },
+    {
+      "id": "graphic-math-1",
+      "claim": "Less Annoying CRM is $132 less than folk Premium for four",
+      "status": "math",
+      "evidence": "192 - 60 = 132"
+    },
+    {
+      "id": "graphic-math-2",
+      "claim": "Streak Pro is $4 more than folk Premium for four",
+      "status": "math",
+      "evidence": "196 - 192 = 4"
+    },
+    {
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics and the Northwind screenshots: $12,000, 48, 80",
+      "status": "example",
+      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
     }
   ]
 }

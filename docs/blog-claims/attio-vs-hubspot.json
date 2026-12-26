@@ -223,6 +223,30 @@
       "claim": "Attio: 3 objects on Free, 5 on Plus and 12 on Pro; 3, 15 and 100 reports; 200 and 1,000 emails a month on Free and Plus",
       "status": "supported",
       "evidence": "Already in the post, read November 2026 at https://attio.com/pricing (docs/blog-checks.md, attio-vs-hubspot)"
+    },
+    {
+      "id": "graphic-math-1",
+      "claim": "Five added Attio Pro users cost $395",
+      "status": "math",
+      "evidence": "5 x 79 = 395"
+    },
+    {
+      "id": "graphic-math-2",
+      "claim": "Five HubSpot Professional seats cost $450 at the lowest price",
+      "status": "math",
+      "evidence": "5 x 90 = 450"
+    },
+    {
+      "id": "graphic-math-3",
+      "claim": "Five HubSpot Professional seats cost $500 at the highest price",
+      "status": "math",
+      "evidence": "5 x 100 = 500"
+    },
+    {
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics and the Northwind screenshots: 48",
+      "status": "example",
+      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
     }
   ]
 }

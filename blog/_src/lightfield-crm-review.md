@@ -11,11 +11,11 @@ summary: "How Lightfield CRM keeps records up to date, what its plans and captur
 
 # Lightfield CRM Review (2027): Is It a Good CRM?
 
-Lightfield CRM is an AI-native CRM that updates itself from your emails, meetings and Slack. When a buyer says on a call that the budget is approved, Lightfield puts that on the deal for you. Its agents then use what they know to run outbound and flag deals at risk.
+Lightfield CRM is a good fit for funded sales teams that want their emails, meetings and Slack to keep the CRM up to date. The harder part is the price: you only get it on a sales call, and extra seats that record calls cost $200 a month each.
 
-The product is fairly easy to understand. The pricing takes more work, because the plan price comes from a sales call and extra seats that record calls cost more.
+Here's the idea behind it. When a buyer says on a call that the budget is approved, this AI-native CRM puts that on the deal for you. Its agents then use what they know to run outbound and flag deals at risk.
 
-This review covers both. We'll go through what Lightfield does, how its seats and credits work, and the questions to ask before you sign.
+Below, we'll go through what Lightfield does, how its seats and credits work, and the questions to ask before you sign.
 
 ## Is Lightfield a good CRM?
 
@@ -33,19 +33,37 @@ Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motio
 
 ## What Lightfield does well
 
-**It removes data entry.** Calls are recorded and transcribed, and the account, contact and deal are updated from what the buyer said. Reps don't have to stop between calls to write things up.
+Lightfield's own homepage sums up the pitch: it updates itself, and it tells everyone what to do next.
 
 ![Lightfield homepage](tool:lightfield.com)
 
-**It replaces several tools.** The CRM, call recorder, sequencer and enrichment are one platform, so nobody copies a contact from one tool to another. That helps a lot at a startup where no one is in charge of software.
+### It removes data entry
 
-**It's open to developers.** Your engineers can read and write records in three ways:
+Calls are recorded and transcribed, and the account, contact and deal are updated from what the buyer said. Reps don't have to stop between calls to write things up.
+
+```graphic
+kind: flow
+# How "the budget is approved" gets onto the deal
+from: What Lightfield captures | Emails, Meetings, Slack
+spark | Lightfield updates the records | The approved budget goes on the account, contact and deal
+team | Agents work from it | They run outbound and flag deals at risk
+```
+
+### It replaces several tools
+
+The CRM, call recorder, sequencer and enrichment are one platform, so nobody copies a contact from one tool to another. That helps a lot at a startup where no one is in charge of software.
+
+### It's open to developers
+
+Your engineers can read and write records in three ways:
 
 - An API, which is how two apps talk to each other
 - An MCP server, which lets AI tools use the CRM
 - A command line tool
 
-Lightfield also has solid backing. More than 5,000 companies use it, and it raised a $47 million Series A led by a16z.
+### It has solid backing
+
+More than 5,000 companies use Lightfield, and it raised a $47 million Series A led by a16z.
 
 ## A closer look at Lightfield's features
 
@@ -59,13 +77,15 @@ This only works for people who have a **capture seat**. If a founder without one
 
 The data model is flexible too. You can create custom objects (your own record types), relationships and pipelines. For example, if your customers have several locations, you can make locations an object. Growth holds up to 750,000 records.
 
-![The Lightfield app showing a Target accounts list with a score, status and contacts for each account, a sidebar with Up next, For review, Knowledge, Skills and Automations, and a weekly lookalike discovery adding new accounts](lightfield-accounts.webp "Target accounts in Lightfield. Image: lightfield.com")
-
 ### Asking questions with Ask Lightfield
 
 Ask Lightfield is a chat that answers questions from your records, such as "What did the deals we lost last quarter have in common?" It can run code and pull data to find the answer, which saves you from building the analysis in a spreadsheet.
 
-It comes with skills, which are set playbooks for common jobs:
+In this example from Lightfield, four of the six lost accounts named the same blocker, and the answer also counts the open deals where it has come up:
+
+![The Ask Lightfield chat answering what the accounts lost last quarter had in common, with a short summary of the shared blocker and the open deals it affects](lightfield-ask.webp "Ask Lightfield. Image: lightfield.com")
+
+Ask Lightfield also comes with skills, which are set playbooks for common jobs:
 
 - Account research
 - Call prep
@@ -75,21 +95,23 @@ It comes with skills, which are set playbooks for common jobs:
 
 With these, a new rep can prepare for a call the same way your best rep does.
 
-![The Ask Lightfield chat answering what the accounts lost last quarter had in common, with a short summary of the shared blocker and the open deals it affects](lightfield-ask.webp "Ask Lightfield. Image: lightfield.com")
-
 ### Building workflows in plain language
 
 To build a workflow, you describe what you want and Lightfield turns it into steps you can check. "When a new account is added, research the company and leave a note for the rep" is enough to start with.
 
-[Workflows and automations](https://docs.lightfield.app/help/settings/workflows/) are part of Growth. Something has to trigger them, such as a new record or a deal update. From there, the steps can include agent requests, record updates, delays, HTTP requests and notes.
-
-Every workflow draws on workspace credits, which the whole team shares. Start with the two or three that save the most time, then see how many credits they use.
+[Workflows and automations](https://docs.lightfield.app/help/settings/workflows/) are part of Growth. Something has to trigger them, such as a new record or a deal update. From there, the steps can include agent requests, record updates, delays, HTTP requests and notes. You pick them from the panel on the right:
 
 ![The Lightfield workflow builder with a manual trigger and an agent request step, and an Add Step panel listing agent, record, utility and note steps](lightfield-workflow.webp "Building a workflow. Image: Lightfield docs")
 
+Every workflow draws on workspace credits, which the whole team shares. Start with the two or three that save the most time, then see how many credits they use.
+
 ### Finding and contacting new accounts
 
-Once you know who your best customers are, Lightfield's agents can look for similar companies and add them to your target list. Email and LinkedIn sequences then enroll those accounts and send each step over time.
+Once you know who your best customers are, Lightfield's agents can look for similar companies and add them to your target list. Each account gets a score, so you can see which ones to start with:
+
+![The Lightfield app showing a Target accounts list with a score, status and contacts for each account, a sidebar with Up next, For review, Knowledge, Skills and Automations, and a weekly lookalike discovery adding new accounts](lightfield-accounts.webp "Target accounts in Lightfield. Image: lightfield.com")
+
+Email and LinkedIn sequences then enroll those accounts and send each step over time.
 
 Prospecting, list building, enrichment and sequences all come with Growth. However, sequences and advanced enrichment use the same credits as workflows, so a busy month of outbound can empty the pool earlier than planned.
 
@@ -130,7 +152,21 @@ The type of seat affects your bill more than the size of your team. The two type
 - **Capture seats** sync a person's email and meetings, record their calls and update records automatically.
 - **Viewer seats** let people see the records they have access to and ask questions in chat.
 
-Take a team of 12 with five sellers. Those five need capture seats, since their calls and emails belong in the CRM. The other seven can work from viewer seats.
+Take a team of 12 with five sellers. The five need capture seats, since their calls and emails belong in the CRM. The other seven can work from viewer seats.
+
+```graphic
+kind: table
+# Who needs which seat on a team of 12
+> Ask one question: do their calls belong in the CRM?
+Who | What they do | Seat
+Five sellers | Take sales calls and email buyers | [~ Capture]
+A founder who joins sales calls | Talks to buyers now and then | [~ Capture]
+An engineer | Looks up what a customer asked for | [+ Viewer]
+A marketer | Asks chat why deals were lost | [+ Viewer]
+note: Example team. Extra capture seats are $200 a month each, billed annually.
+```
+
+If one of the seven is a founder who joins sales calls, count six capture seats.
 
 Then there are **workspace credits**, which pay for automations, workflows, sequences and advanced enrichment. The team shares one yearly pool. Credits you don't use don't carry over, and going past the pool costs extra unless you set a hard cap.
 
@@ -176,15 +212,38 @@ Depending on which of these applies to you:
 
 Both CRMs capture your conversations and update deals from them. They differ in how you buy them, and in what happens before a change reaches the record.
 
-**Capture.** Omniscient pulls in Gmail, Outlook, your calendar and call notes from Zoom, Google Meet and Teams, and puts each one on the right person, company and deal. If a buyer names a number on a call, Otto, the built-in agent, suggests a new amount and next step with the buyer's words beside each. Nothing changes until you accept.
+```graphic
+kind: cards
+# A buyer says the budget is approved
+lightfield.com | Lightfield | Updates the deal from what the buyer said on the call. | [= Updated for you]
+tryomniscient.com | Omniscient | Otto suggests the change and shows the buyer's sentence next to it. | [= You accept or skip]
+```
 
-**Outbound.** You describe your buyer, and Otto builds a lead list with work emails. Omniscient never automates LinkedIn, so if you depend on LinkedIn sequences, Lightfield is the better pick.
+### Deal updates wait for your OK
 
-**Memory.** Every customer conversation goes into [Omniscience](/product/omniscience/), a shared memory. A new hire can ask what was agreed on price months ago and get the quote with its date.
+Omniscient pulls in Gmail, Outlook, your calendar and call notes from Zoom, Google Meet and Teams, and puts each one on the right person, company and deal. If a buyer names a number on a call, Otto, the built-in agent, suggests a new amount and next step with the buyer's words beside each. Nothing changes until you accept.
+
+On this deal, Otto has suggested a new close date and next step. The screenshots here are from Omniscient, with a made-up company called Northwind.
+
+![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Accept with the check mark, skip with the X")
+
+### Outbound runs on email, with no LinkedIn sequences
+
+You describe your buyer, and Otto builds a lead list with work emails. Omniscient never automates LinkedIn, so if you depend on LinkedIn sequences, Lightfield is the better pick.
+
+Workflows handle planned follow-ups. This one waits three days after a deal reaches Proposal. If the buyer hasn't replied by then, it sends a reply in the same thread:
+
+![An Omniscient workflow that starts when an opportunity moves to Proposal, waits three days, then tells the owner if the buyer replied or sends a reply in the same thread if they didn't](/assets/blog/product/workflow.webp "A follow-up for proposals that go quiet")
+
+### Anyone can ask what was agreed
+
+Every customer conversation goes into [Omniscience](/product/omniscience/), a shared memory. A new hire can ask what was agreed on price months ago and get the quote with its date. Here, a rep asks about the last call and learns what the customer is still waiting for:
+
+![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Asking Otto what a customer agreed to")
 
 Together, that makes Omniscient one agentic CRM for the whole sales motion.
 
-![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
+### What Omniscient costs, and what it's missing
 
 There are gaps you should know about. Omniscient has no phone dialer or bulk marketing email, its pipeline board and forecast start on Pro, and deal reviews come with Enterprise.
 

@@ -1051,6 +1051,24 @@
       "claim": "folk Premium for four users: $192 a month",
       "status": "math",
       "evidence": "4 x $48 = $192"
+    },
+    {
+      "id": "graphic-math-1",
+      "claim": "Three Close Essentials seats cost $105",
+      "status": "math",
+      "evidence": "3 x 35 = 105"
+    },
+    {
+      "id": "graphic-math-2",
+      "claim": "Three Close Growth seats cost $297",
+      "status": "math",
+      "evidence": "3 x 99 = 297"
+    },
+    {
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics and the Northwind screenshots: 48, 31",
+      "status": "example",
+      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
     }
   ]
 }

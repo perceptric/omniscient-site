@@ -907,6 +907,12 @@
       "claim": "A team of 5 pays $120 on folk Standard, $175 on Close Essentials, $180 on Attio Plus and $245 on Apollo Basic, and from $100 on HubSpot Starter",
       "status": "math",
       "evidence": "5 x $24, 5 x $35, $40 + 4 x $35, 5 x $49, 5 x $20"
+    },
+    {
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics and the Northwind screenshots: $30,000",
+      "status": "example",
+      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
     }
   ]
 }

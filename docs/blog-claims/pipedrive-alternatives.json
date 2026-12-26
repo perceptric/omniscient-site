@@ -1237,6 +1237,12 @@
       "claim": "Copper Business costs $40 more a seat than Professional, and Salesflare Pro $20 more a user than Growth",
       "status": "math",
       "evidence": "$99 - $59 = $40, $49 - $29 = $20"
+    },
+    {
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics and the Northwind screenshots: 48,000",
+      "status": "example",
+      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
     }
   ]
 }

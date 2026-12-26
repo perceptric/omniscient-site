@@ -15,3 +15,6 @@ These articles are the writing style. Read them, then write like them.
 - [What Is Automation Testing?](https://katalon.com/resources-center/blog/what-is-automation-testing)
 - [What Is a Software Factory?](https://katalon.com/resources-center/blog/what-is-a-software-factory)
 - [Autonomous Testing: Are We There Yet?](https://katalon.com/resources-center/blog/autonomous-testing-are-we-there-yet)
+- [How We Use AI in Google Ads (and Where We Don't)](https://www.saltwaterdigital.com/how-we-use-ai-in-google-ads-and-where-we-dont/), for the structure as well as the style
+- [Window and Doors Local and Organic SEO](https://www.saltwaterdigital.com/window-doors-local-organic-seo/)
+- [SEO for Law Firms](https://arrowsterr.com/blog/seo-for-law-firms/), for how it uses pictures

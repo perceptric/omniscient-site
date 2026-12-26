@@ -16,6 +16,7 @@ import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { applyLayout } from "./layout.mjs";
 import { coverArt, toolsOf } from "./covers.mjs";
+import { graphic } from "./blog/graphic.mjs";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const SRC = join(root, "blog", "_src");
@@ -605,6 +606,7 @@ function special(kind, body, ctx) {
     case "rating": return rating(body, ctx, false);
     case "try": return tryButton(body, ctx);
     case "tree": return tree(body, ctx);
+    case "graphic": return graphic(body, { inline, esc, logoFor, ctx });
     default:
       if (kind && !["", "text", "txt", "html", "css", "js", "json", "bash", "sh", "md", "markdown", "sql", "ts", "tsx", "yaml"].includes(kind)) ctx.warn(`unknown block \`\`\`${kind}: shown as code`);
       return `<pre class="bl-code"><code>${esc(body.join("\n"))}</code></pre>`;

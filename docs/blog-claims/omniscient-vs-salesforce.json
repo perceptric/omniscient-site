@@ -385,6 +385,18 @@
       "claim": "A buyer asks for 80 seats, and a team wants 50 new companies to call",
       "status": "example",
       "evidence": "Sample size for the math"
+    },
+    {
+      "id": "graphic-math-1",
+      "claim": "Five Salesforce Max seats cost $2,750",
+      "status": "math",
+      "evidence": "5 x 550 = 2,750"
+    },
+    {
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics and the Northwind screenshots: $36,000, $48,000, 20, 48,000",
+      "status": "example",
+      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
     }
   ]
 }

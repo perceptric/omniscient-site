@@ -361,6 +361,24 @@
       "claim": "Teams of five and six people",
       "status": "example",
       "evidence": "Sample size for the math"
+    },
+    {
+      "id": "graphic-math-1",
+      "claim": "Nine added users on Plus cost $315",
+      "status": "math",
+      "evidence": "9 x 35 = 315"
+    },
+    {
+      "id": "graphic-math-2",
+      "claim": "Ten added users on Pro cost $790",
+      "status": "math",
+      "evidence": "10 x 79 = 790"
+    },
+    {
+      "id": "graphic-math-3",
+      "claim": "Five added users on Pro cost $395",
+      "status": "math",
+      "evidence": "5 x 79 = 395"
     }
   ]
 }

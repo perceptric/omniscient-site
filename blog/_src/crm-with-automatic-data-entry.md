@@ -11,17 +11,13 @@ summary: "13 CRMs that fill in contacts, activity and deal fields for you, compa
 
 # 13 Best CRMs With Automatic Data Entry in 2027
 
-Sales reps don't like typing notes into a CRM, and it's easy to see why. It takes time away from selling, and it's usually put off until the end of the day. By then, some of the details are forgotten.
+If you want the CRM to fill in everything, from new leads to call notes and deal updates, start with Omniscient. If you mostly need contacts and emails filed, Copper is a natural fit for Gmail and Salesflare works with both Gmail and Outlook.
 
-A CRM with automatic data entry solves most of this. It reads your email, calendar and calls, then writes the contacts, activity and deal details for you.
-
-However, "automatic" means something different in every tool. Some only log emails. Others also write call notes and update your deals. So for each of the 13 CRMs in this guide, we'll answer three questions:
+The right CRM with automatic data entry depends on what your reps are tired of typing, because "automatic" means something different in every tool. Some only log emails. Others also write call notes and update your deals. So for each of the 13 CRMs in this guide, we'll answer three questions:
 
 - What does it fill in on its own?
 - Where does it get that data?
 - What does a rep still have to type?
-
-We've written it for founders, SDRs, account executives and agencies.
 
 ## What is a CRM with automatic data entry?
 
@@ -39,6 +35,16 @@ Most tools include:
 They usually run as a web app connected to Gmail or Outlook. Some add a Chrome extension or a meeting recorder.
 
 There is one limit you should know about: software can only file what it can read. If you talk to a buyer in a hallway, there's no email and no recording, so someone still has to write it down.
+
+```graphic
+kind: table
+# What gets typed for you, and what doesn't
+What happened | A good CRM fills in | Your rep
+A buyer emails you | The contact, the company and the thread | [+ Nothing to type]
+You meet on a video call | Notes, next steps and a suggested update | [~ Checks it]
+A website form comes in | The new lead and their company | [+ Nothing to type]
+You bump into them at an event | Nothing. There's nothing to read | [- Types a note]
+```
 
 ## Why is automatic data entry important for sales?
 
@@ -83,17 +89,33 @@ What should it fill in for you?
 
 Omniscient fills in your records from three places: Gmail or Outlook, your calendar, and calls on Zoom, Google Meet and Teams. It writes contacts, company details, activity and call notes, and all of this comes with Growth.
 
-You can also tell it what to look for. In the example below, a custom Competitor field is filled from an email, and Omniscient shows the sentence it came from.
+**Each fact keeps its sentence.** On a customer's record, Otto, the built-in agent, writes a short brief and lists what it found. Here it picked up a next step, a deadline and an open question, and you can read the customer's own words under each (the screenshots show a made-up company called Northwind):
 
-What's left for your reps? They accept or skip each deal change that Otto, the built-in agent, suggests. They also type a note after a visit or a cell phone call.
+![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Nobody typed any of this. Each fact shows where it came from.")
+
+**You can add your own fields.** Relationship, Health, ARR and Plan are all custom in this list, next to the standard ones:
+
+![The fields on the Companies object in Omniscient, some standard and some custom, such as Relationship, Health, ARR and Plan](/assets/blog/product/data-model.webp "Standard and custom fields on a company")
+
+A field can be filled from a conversation too. Say you add one called Competitor. When a buyer names another vendor in an email, that's enough for Otto to suggest a value:
+
+```graphic
+kind: quote
+# A custom field, filled from one email
+who: Buyer | Email
+say: Thanks for the demo. ==We're also looking at Pipedrive==, so could you send a comparison before Thursday?
+set: Competitor | - | Pipedrive
+set: Next step | - | Send a comparison by Thursday
+note: Example data
+```
+
+What's left for your reps? They accept or skip each deal change that Otto suggests. They also type a note after a visit or a cell phone call.
 
 Data entry is only part of what it does. Omniscient is one agentic CRM for the whole sales motion, so Otto finds new leads as well. It works from Omniscience, one shared memory of every customer conversation.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-with-automatic-data-entry&start=crm
 ```
-
-![Omniscient's settings for a custom opportunity field named Competitor, set to Fill when empty, next to the Shiftwise opportunity, where Otto found the competitor and the next step in an email, each with the sentence it came from](field-rule.shot.html)
 
 **Pros:**
 
@@ -122,6 +144,10 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ```
 
 HubSpot logs email automatically, even on the free plan. You connect your work inbox, and every email with an existing contact goes on their record. You can use a never log list to keep private addresses out.
+
+Once emails and calls are logged, a manager can count them without asking anyone. This report shows emails sent and calls made:
+
+![A HubSpot completed activities report in the Sales analytics suite, with a horizontal bar chart of emails sent to contacts and calls](/assets/blog/hubspot-crm-review/hubspot-reports.webp "Logged emails and calls in a report. Image: HubSpot Knowledge Base")
 
 The important word is "existing". When someone writes to you for the first time, HubSpot doesn't create the contact by default. A rep adds them by hand, or you turn on a beta setting that creates contacts from email.
 
@@ -190,6 +216,10 @@ Attio does two kinds of data entry on every plan, including Free:
 - **Enrichment:** when you add a company, details such as headcount and funding are filled in.
 - **Sync:** people and activity come from your inbox and calendar.
 
+You can see both in one table. The descriptions come from enrichment, and the "First email" and "Last calendar" columns come from sync:
+
+![An Attio Companies table with description, first email interaction, last calendar interaction and estimated ARR columns, and a menu of interaction attributes such as connection strength](/assets/blog/attio-review/attio-interactions.webp "Enrichment and sync side by side. Image: Attio help center")
+
 Calls are different. Call intelligence, which records and analyzes meetings, starts on Pro. That's $416 a month for five reps on yearly billing, compared with $180 on Plus. If call notes are your main problem, try Clarify first, because it records and summarizes calls on its free plan.
 
 Attio also expects you to design your own CRM. Some teams love that. If you'd rather have everything decided for you, it can be tiring.
@@ -223,7 +253,11 @@ Attio also expects you to design your own CRM. Some teams love that. If you'd ra
 
 Would you rather check every update before it's saved? Then Pipedrive is a good choice. Nova, its meeting intelligence, records and transcribes calls on every plan and drafts the CRM updates. For example, if the close date moved to next month, the rep reads the change and approves it in one click.
 
-Check your plan for email, though. Two-way sync starts on Growth, with one account per user. On Lite, reps log emails by hand. On any plan, they still need to write notes for visits and for calls Nova didn't hear.
+Check your plan for email, though. Two-way sync starts on Growth, with one account per user. Synced email shows up in a Sales Inbox, with labels and filters to sort conversations:
+
+![The Pipedrive Sales Inbox with folders for Inbox, Drafts, Outbox, Sent and Archive, and a list of email conversations with labels and filters](/assets/blog/pipedrive-review/pipedrive-inbox.webp "Synced email in the Sales Inbox. Image: Pipedrive help center")
+
+On Lite, reps log emails by hand. On any plan, they still need to write notes for visits and for calls Nova didn't hear.
 
 The opposite approach is Clarify, which moves deals along by itself.
 
@@ -288,6 +322,10 @@ Copper does a similar job, but only for teams on Google. Salesflare has a sideba
 
 For teams on Google Workspace, Copper is the most natural fit. It runs inside Gmail and Google Calendar. When you email a new lead and book a demo, Copper creates the contact, adds details through enrichment, and logs the emails and the meeting. Contact capture and enrichment come with every plan.
 
+It all happens in a panel beside the email. The sender here isn't in the CRM yet, but their website, LinkedIn and company details are already there under the Add To Copper button:
+
+![An email open in Gmail with the Copper Chrome extension panel on the right, showing an Add To Copper button and the sender's address, website, LinkedIn and company details](/assets/blog/copper-crm-review/copper-gmail.webp "A new sender in Gmail, ready to add to Copper. Image: Copper help center")
+
 Deals are where you need to be careful. Basic pipelines have no Won or Lost and no totals by stage, so you'd have to add up your open deals somewhere else. Sales tracking starts on Professional, at $295 a month for five reps on yearly billing. In folk, deals start on Premium, which costs $240 for the same team.
 
 We'd recommend it for service businesses on Google Workspace. If you use Outlook, go with Salesflare.
@@ -318,7 +356,11 @@ We'd recommend it for service businesses on Google Workspace. If you use Outlook
 4.5 | Capterra | https://www.capterra.com/p/251534/folk/reviews/
 ```
 
-If your buyers prefer WhatsApp to email, look at folk. It syncs WhatsApp chats alongside email and calendar, which means conversations on your phone end up in the CRM too. Agents update the contact after each interaction, and magic fields (folk's AI fields) fill in details you choose, such as team size.
+If your buyers prefer WhatsApp to email, look at folk. It syncs WhatsApp chats alongside email and calendar, which means conversations on your phone end up in the CRM too. This is how one looks on a contact, message by message:
+
+![folk's Past interactions panel showing a synced WhatsApp conversation with Maria Acosta, message by message with times](/assets/blog/folk-crm-review/folk-whatsapp.webp "A WhatsApp chat on a contact, with nothing typed in. Image: folk help center")
+
+Agents update the contact after each interaction, and magic fields (folk's AI fields) fill in details you choose, such as team size.
 
 The mobile app also records calls and writes a summary, on every plan.
 
@@ -382,6 +424,10 @@ With Lightfield, what gets captured depends on the type of seat:
 
 - **Capture seat:** The person's email, meetings and Slack flow into the CRM. Calls are recorded and transcribed, and records get suggested updates to review.
 - **Viewer seat:** The person can read everything and ask questions, but nothing from their own inbox is captured.
+
+Either way, everyone can ask about what was captured. For example, what did the accounts lost last quarter have in common?
+
+![The Ask Lightfield chat answering what the accounts lost last quarter had in common, with a short summary of the shared blocker and the open deals it affects](/assets/blog/lightfield-crm-review/lightfield-ask.webp "An answer built from captured conversations. Image: lightfield.com")
 
 This means five reps who all talk to buyers need five capture seats. Ask how many are included in Growth, because each extra one costs $200 a month, billed annually.
 
@@ -522,13 +568,35 @@ To make this concrete, let's follow one deal. A buyer emails one of your reps to
 
 Omniscient reads both from the inbox, calendar and meeting notes you connect. Everything goes into [Omniscience](/product/omniscience/), the shared memory that puts each email, meeting, call and note on the right company, person and deal.
 
-Here's what happens at each point:
+### The first email is filed
 
-- **The first email comes in.** It's filed under the company and the person who wrote it. If it needs a reply, it moves to the top of the inbox.
-- **Private emails stay private.** Each person controls their own inbox privacy settings.
-- **The record is cleaned up.** If the company was already in the CRM under an old name, the two records merge with their full history. Emails and company details are filled in, and you can undo any of it.
-- **The call becomes notes.** Otto writes notes, action items and transcripts from Zoom, Google Meet and Teams.
-- **The deal gets a suggested update.** If the buyer asks for more seats on the call, Otto suggests the new amount with the buyer's words behind it. It waits in a Suggestions inbox until the rep accepts.
+It goes under the company and the person who wrote it. If it needs a reply, it moves to the top of the inbox. In the Emails table, the Last column shows whether you or the customer wrote last:
+
+![The Emails table in Omniscient showing the latest threads, whether the last message was sent or received, and the company each belongs to](/assets/blog/product/emails-list.webp "Each thread, with its company and who wrote last")
+
+### Private emails stay private
+
+Each person controls their own inbox privacy settings. In this team, Marcus shares everything, while Priya only shares who she wrote to and when:
+
+![Omniscient's Mail and calendar settings with a connected inbox and two teammates ringed, one sharing everything and one sharing only who and when](/assets/blog/product/inbox-sharing.webp "Two teammates, two different settings")
+
+### The record is cleaned up
+
+If the company was already in the CRM under an old name, the two records merge with their full history. Emails and company details are filled in, and you can undo any of it.
+
+### The call becomes notes
+
+Otto writes notes, action items and transcripts from Zoom, Google Meet and Teams. These notes from a Google Meet call end with a list of who promised to do what:
+
+![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Call notes, with next steps for each side")
+
+### The deal gets a suggested update
+
+If the buyer asks for more seats on the call, Otto suggests the new amount with the buyer's words behind it. It waits in a Suggestions inbox until the rep accepts. You can also accept it on the deal itself. Here, a new close date and next step are waiting:
+
+![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two updates the rep can accept with one click each")
+
+### What the rep still types
 
 What if the rep visits the buyer in person the week after? They'll still need to type a line or two, because there's no recording to read.
 
