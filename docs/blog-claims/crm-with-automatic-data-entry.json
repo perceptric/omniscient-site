@@ -1024,9 +1024,9 @@
     },
     {
       "id": "ex-team",
-      "claim": "Five reps in Atlanta sell dental equipment and each spends half an hour a day on data entry, 12.5 hours a week together",
+      "claim": "Five reps who each spend half an hour a day on data entry lose 12.5 hours a week together",
       "status": "example",
-      "evidence": "Made-up team, said so in the post: 5 reps x 0.5 hours x 5 days = 12.5"
+      "evidence": "Sample size for the math: 5 reps x 0.5 hours x 5 days = 12.5"
     },
     {
       "id": "omni-team-5-growth-pro",

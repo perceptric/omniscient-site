@@ -1138,15 +1138,15 @@
     },
     {
       "id": "ex-team",
-      "claim": "Example team in Tallinn: 7 people, 4 of them CRM users, whose first ten customers were tracked in a spreadsheet",
+      "claim": "A SaaS company of 7 people, 4 of them CRM users, that tracked its first ten customers in a spreadsheet",
       "status": "example",
-      "evidence": "Made-up company, said so in the post"
+      "evidence": "Sample size for the math"
     },
     {
       "id": "ex-usage",
       "claim": "A customer's active users fall from 20 to 6, or 20 paid seats with 6 people active",
       "status": "example",
-      "evidence": "Made-up account that shows what a usage field looks like"
+      "evidence": "Sample numbers that show what a usage field looks like"
     },
     {
       "id": "omni-team-of-4",
@@ -1186,9 +1186,9 @@
     },
     {
       "id": "pipedrive-mrr",
-      "claim": "A firm with 20 seats at $15 a month is $300 in MRR and $3,600 in ARR",
+      "claim": "A customer with 20 seats at $15 a month is $300 in MRR and $3,600 in ARR",
       "status": "example",
-      "evidence": "Made-up deal: 20 x $15 = $300, $300 x 12 = $3,600"
+      "evidence": "Sample size for the math: 20 x $15 = $300, $300 x 12 = $3,600"
     },
     {
       "id": "zoho-customers",

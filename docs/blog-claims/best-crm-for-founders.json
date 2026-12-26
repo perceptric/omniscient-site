@@ -1126,9 +1126,9 @@
     },
     {
       "id": "founder-example",
-      "claim": "The founder in Portland, Maine selling a grant-writing tool to nonprofits, his fifteen minutes a day and his ten calls a month are made up",
+      "claim": "A founder with fifteen minutes a day for sales and ten calls a month, which leaves 700 of Clarify's 1,000 free credits",
       "status": "example",
-      "evidence": "The post says so where he first appears"
+      "evidence": "Sample size for the math: 10 x 30 = 300, 1,000 - 300 = 700"
     },
     {
       "id": "digest-example",

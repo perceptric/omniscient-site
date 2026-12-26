@@ -1066,15 +1066,15 @@
     },
     {
       "id": "team-example",
-      "claim": "The Nairobi company growing from 3 to 11 people and selling stock software to pharmacies is made up",
+      "claim": "A startup growing from 3 to 11 people",
       "status": "example",
-      "evidence": "The post says so where the team first appears"
+      "evidence": "Sample size for the math"
     },
     {
       "id": "monday-viewers-example",
-      "claim": "Five of the eleven Nairobi people sell and six only look",
+      "claim": "Five people in a team of eleven sell and six only look",
       "status": "example",
-      "evidence": "Part of the made-up team, 5 + 6 = 11"
+      "evidence": "Sample size for the math, 5 + 6 = 11"
     },
     {
       "id": "omni-team-of-2-and-11",
