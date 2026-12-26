@@ -34,7 +34,7 @@ Some also find new leads or record your calls. Say a shop owner mentions in a me
 
 ## Why Do You Need an Attio Alternative?
 
-Meet the team we'll follow: a nine-person startup in Austin that sells a returns tool to online shops. The team is made up, but every price they'd pay is real. All nine have a seat on Attio Plus, which comes to $320 a month billed annually.
+Say you're a nine-person startup selling software to online shops. All nine of you have a seat on Attio Plus, which comes to $320 a month billed annually.
 
 Then the two reps ask for sequences, the emails that follow up on their own. Those start on Pro, where the same nine seats cost $732. Staying on Plus has a limit too: it stops at 10 seats, so they have room for one more hire.
 

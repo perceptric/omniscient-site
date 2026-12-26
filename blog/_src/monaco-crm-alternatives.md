@@ -34,7 +34,7 @@ A few also bring an AI agent that drafts the follow-ups or updates the deal afte
 
 ## Why Do You Need a Monaco CRM Alternative?
 
-Picture two founders and their first sales rep in Tampa. They sell inspection software to roofers. They exist only in this guide, though the prices they'd pay are real.
+Picture two founders and their first sales rep in Tampa. They sell inspection software to roofers.
 
 They like what [Monaco](https://www.monaco.com/) offers. The trouble is timing. They don't yet know if roofers answer emails or only pick up the phone, and $10,000 is a lot to spend on finding out. An alternative lets them learn that first:
 

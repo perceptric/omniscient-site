@@ -11,7 +11,7 @@ summary: "A friendly guide to the best CRM for founders who still sell: 13 picks
 
 # 13 Best CRMs for Founders in 2027
 
-It's just before eight, and a founder in Portland, Maine has fifteen minutes for sales. He sells a grant-writing tool to nonprofits, and he's the only one selling it. A food bank has asked about price. Below that sits an investor who wants last month's numbers, and further down is a museum he promised to answer on Friday. (He's made up. The prices in this guide are real.)
+It's just before eight, and you have fifteen minutes for sales. One buyer has asked about price. Below that sits an investor who wants last month's numbers, and further down is someone you promised to answer on Friday.
 
 The best CRM for founders sorts that inbox for you. It reads your email, calendar and calls, keeps a record of each deal and shows who's waiting, so a short morning is enough to stay on top of it.
 

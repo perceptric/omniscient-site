@@ -13,7 +13,7 @@ summary: "A plain guide to the best AI CRM for your team: 14 tools compared on w
 
 It's 4:45 on a Thursday, and a rep has five sales calls behind her. None of them are in the CRM yet. The best AI CRM for your team is the one that gives her that last hour back, because it wrote things down while she was selling.
 
-This guide compares 14 of them by what the AI does in a rep's day. We'll follow one made-up team the whole way: eight reps in Chicago who sell freight tracking to shippers and trucking companies. It's written for sales leads, and founders and account executives can use it too. By the end, you'll know which tools suit the way your reps work, what to test first and where each one stops.
+This guide compares 14 of them by what the AI does in a rep's day. The examples use a team of eight reps in Chicago who sell to shippers and trucking companies. It's written for sales leads, and founders and account executives can use it too. By the end, you'll know which tools suit the way your reps work, what to test first and where each one stops.
 
 The payoff is a pipeline your manager can forecast from, and reps who are done when the last call ends. 🤖
 

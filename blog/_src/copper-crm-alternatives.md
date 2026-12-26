@@ -40,7 +40,7 @@ Some also have a built-in agent, an AI helper that writes your meeting notes and
 
 ![What each Copper plan adds, with prices a month billed yearly: Basic, $23 per seat, includes up to 2,500 contacts, pipelines without sales tracking, project management, task automation and contact enrichment. Professional, $59 per seat, adds up to 15,000 contacts, sales tracking, workflow automation, bulk email, reporting and integrations. Business, $99 per seat, adds unlimited contacts, email series, custom reports, multi-currency and premium support.](plan-adds.svg)
 
-What does that mean for a real budget? Take a made-up interior design studio in Lisbon with seven people. Basic costs them $161 a month on yearly billing, and Professional costs $413. If they'd use the workflows and bulk email as well, that can be money well spent. If they'd use little beyond Won, Lost and a total, a Copper CRM alternative can help:
+What does that mean for a real budget? Take an interior design studio with seven people. Basic costs them $161 a month on yearly billing, and Professional costs $413. If they'd use the workflows and bulk email as well, that can be money well spent. If they'd use little beyond Won, Lost and a total, a Copper CRM alternative can help:
 
 - **A free way to start:** Zoho CRM and Attio are free for 3 people and HubSpot for 2, so the owner can test one with real clients before moving all seven.
 - **Outlook as well as Gmail:** Salesflare has a sidebar for each, which helps when a partner at the studio isn't on Google.

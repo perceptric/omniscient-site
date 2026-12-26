@@ -13,7 +13,7 @@ summary: "A friendly guide to Close CRM pricing: what each plan costs, what call
 
 Close CRM pricing looks simple at first: four plans, from $9 to $139 a user a month on yearly billing. The part that's easy to miss is the phone bill. Calls, texts and phone numbers are charged on top of the plan, and a busy team can add almost 30% to its bill that way.
 
-So this guide follows one team through the math. They're five reps in Denver who sell scheduling software to dental offices. We made them up, and every price they pay is real.
+So this guide follows one team through the math. Say it's five reps in Denver who sell scheduling software to dental offices.
 
 By the end, you'll know what each plan costs, which extras to budget for and how to work out your own number before you talk to anyone. 📞
 

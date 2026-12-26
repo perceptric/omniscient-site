@@ -34,7 +34,7 @@ The word "CRM" matters here. HubSpot also sells marketing tools, and many altern
 
 ## Why Do You Need a HubSpot CRM Alternative?
 
-Meet the team we'll follow through this guide: a founder, four sellers and one marketer in Denver who sell staff scheduling to cafes. They're made up, and the prices they'd pay are real.
+Take a team of six in Denver who sell staff scheduling to cafes: a founder, four sellers and one marketer.
 
 They outgrew the free CRM when the third person needed a login. Now they want sequences, the emails that follow up on their own until someone replies. On [Sales Hub Professional](https://www.hubspot.com/pricing/sales), six seats cost $540 to $600 a month, and the $1,500 onboarding fee lands on top of the first bill.
 

@@ -34,7 +34,7 @@ Some add a built-in agent, an AI helper that writes your call notes and suggests
 
 ## Why Do You Need a Pipedrive Alternative?
 
-Let's follow one team through this guide: a founder and four reps in Portland who sell booking software to dance studios. We made them up, and the prices they'd pay are real. They're on [Pipedrive](https://www.pipedrive.com/en) Lite, and they like the board.
+Take a founder and four reps in Portland who sell booking software to dance studios. They're on [Pipedrive](https://www.pipedrive.com/en) Lite, and they like the board.
 
 Then they want more. Email sync, automations and the forecast view start on Growth, with 5 sequences for the whole company to share. LeadBooster, the lead capture kit, comes with Premium. Each wish is another plan away, and [Pipedrive's pricing](https://www.pipedrive.com/en/pricing) shows what that costs today.
 

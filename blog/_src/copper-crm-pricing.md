@@ -13,7 +13,7 @@ summary: "A friendly guide to Copper CRM pricing: what each plan costs, the sale
 
 Copper CRM pricing is easy to read. There are three plans, from $23 to $99 a seat a month on yearly billing, with no usage fees listed on top. The tricky part is Basic. It includes pipelines, and it doesn't track sales in them, which is a surprise to find after you've moved your deals over.
 
-To see what that means in practice, we'll follow a five-person branding agency in Austin. The agency is made up, and the prices and limits are Copper's own. It runs on Gmail and has 3,100 contacts, from old clients to people met at conferences.
+To see what that means in practice, take a five-person branding agency in Austin. It runs on Gmail and has 3,100 contacts, from old clients to people met at conferences.
 
 By the end, you'll know which plan fits your team, what you'd pay for it and what to check during the free trial. 📬
 

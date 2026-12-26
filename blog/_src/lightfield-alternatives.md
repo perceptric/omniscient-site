@@ -34,7 +34,7 @@ When it works, your Monday meeting can start with the deals, because the updatin
 
 ## Why Do You Need a Lightfield Alternative?
 
-Meet the team we'll follow: six people in Montreal who sell scheduling software to labs. They're invented, and every price we quote them is real. A founder and three reps sell, and two colleagues look after customers.
+Take a team of six in Montreal who sell scheduling software to labs. A founder and three reps sell, and two colleagues look after customers.
 
 All six talk to labs. On [Lightfield](https://www.lightfield.com/), the people whose emails and meetings get logged need a capture seat, and each one beyond your plan's share costs $200 a month, billed annually. That's $2,400 a year per person, on top of a plan price you'll learn on the call. Here's what an alternative can offer:
 

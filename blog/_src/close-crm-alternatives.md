@@ -36,7 +36,7 @@ Some also have a built-in agent, an AI helper that writes up the call and sugges
 
 ## Why Do You Need a Close CRM Alternative?
 
-Let's follow a made-up team through real prices: four people in Phoenix who sell solar maintenance plans to schools. They use [Close](https://www.close.com/) Essentials, which costs them $140 a month on yearly billing, with calls and texts on top.
+Take a team of four in Phoenix who sell solar maintenance plans to schools. They use [Close](https://www.close.com/) Essentials, which costs them $140 a month on yearly billing, with calls and texts on top.
 
 Now one rep wants the Power Dialer. It starts on Growth at $99 a user, and everyone in a Close account shares one plan. The seats jump to $396 a month for all four, and they cost the same in July, when the school offices are empty.
 

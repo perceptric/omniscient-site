@@ -34,7 +34,7 @@ They usually run as a web app, with a mobile app, a Chrome extension or a Gmail 
 
 ## Why Do You Need a Salesforce Alternative for Your Startup?
 
-Our example is a five-person startup in Bristol that sells carbon reports to hotels. There are two founders, two sellers and an analyst, and no one's job title includes the word "admin". We made them up, and the prices are real.
+Take a five-person startup in Bristol that sells carbon reports to hotels. There are two founders, two sellers and an analyst, and no one's job title includes the word "admin".
 
 Salesforce's Starter Suite would cost them $125 a month. It has no Flow Builder, the tool that automates steps, and no quotes or forecast. Those start on Pro Suite, at $500 a month for five, billed yearly. Even there, the whole company gets 5 flows, and someone has to build them. A Salesforce alternative solves this.
 

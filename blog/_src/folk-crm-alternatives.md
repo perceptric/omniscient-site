@@ -34,7 +34,7 @@ Put together, they answer two questions at once: "Who do we know there?" and "Wh
 
 ## Why Do You Need a folk CRM Alternative?
 
-Let's use one firm as our example: four recruiters in Rotterdam who find engineers for shipping companies. The firm is invented, and the prices we quote for them are real. On folk Standard, they pay $96 a month billed annually.
+Say you're a team of four recruiters in Rotterdam. On folk Standard, they pay $96 a month billed annually.
 
 They seem to know everyone in the port. What they can't see is which open roles will bring in a fee this quarter, because deals and dashboards start on Premium. That doubles the bill to $192. And with a client they've served for years, the oldest emails have dropped out of view.
 

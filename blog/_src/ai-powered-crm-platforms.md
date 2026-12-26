@@ -11,9 +11,9 @@ summary: "A plain guide to 11 AI-powered CRM platforms, compared on their agents
 
 # 11 Best AI-Powered CRM Platforms in 2027
 
-Orla has two quotes on her screen. One says $25 a user, the other says $105, and both mention AI. Which one turns it on?
+You have two quotes on your screen. One says $25 a user, the other says $105, and both mention AI. Which one turns it on?
 
-That's the hard part of choosing an AI-powered CRM platform. The AI might be in the seat, run on credits, start two plans higher or be sold by the agent, so the price at the top of the page can mislead you. This guide sorts 11 platforms by what their AI costs and which plan it starts on. Orla is made up, and so is her employer: a 20-person company in Dublin that sells hotel booking software, with 10 people in sales. The prices come from each vendor.
+That's the hard part of choosing an AI-powered CRM platform. The AI might be in the seat, run on credits, start two plans higher or be sold by the agent, so the price at the top of the page can mislead you. This guide sorts 11 platforms by what their AI costs and which plan it starts on. The examples use a 20-person company with 10 people in sales. The prices come from each vendor.
 
 By the end, you'll know which plan to ask for and what a busy month could add to the bill. 🚀
 

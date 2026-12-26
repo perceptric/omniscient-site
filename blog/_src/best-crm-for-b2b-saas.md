@@ -36,7 +36,7 @@ That way, the person handling a renewal can read what the person who made the sa
 
 ## Why Do You Need a CRM for B2B SaaS Sales?
 
-Meet the team we'll follow: a 7-person company in Tallinn that sells invoicing software to accountants. The company is made up, and the prices it would pay are real. Four people need the CRM every day: a founder, two account executives and a customer success manager. The other three build the product.
+Say you're a 7-person company that sells invoicing software to accountants. Four people need the CRM every day: a founder, two account executives and a customer success manager. The other three build the product.
 
 A spreadsheet carried them through their first ten customers. Then a demo request sat unread over a weekend, and a customer left before anyone noticed its logins had dropped. A CRM for B2B SaaS solves this.
 

@@ -34,7 +34,7 @@ The good ones save the same hour an agent would: the one your seller spends afte
 
 ## Why Do You Need a Day AI Alternative?
 
-Our example is a five-person agency in Leeds that sets up payroll for restaurants. The agency is made up and the prices aren't. The owner and two colleagues sell, and the other two run the setups.
+Take a five-person agency in Leeds that sets up payroll for restaurants. The owner and two colleagues sell, and the other two run the setups.
 
 One Professional agent on [Day AI](https://day.ai/) would cost them $60 a month. If all three sellers want an agent to manage their own deals, it's $180 a month, paid as $2,160 upfront for the year. An alternative can suit them better if they want:
 

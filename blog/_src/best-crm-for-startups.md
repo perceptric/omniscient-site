@@ -11,7 +11,7 @@ summary: "A friendly guide to the best CRM for startups: 13 options with ratings
 
 # 13 Best CRMs for Startups in 2027
 
-Three people in Nairobi sell stock software to pharmacies. The founder knows every deal by heart, so a spreadsheet does the job for now. Next year they plan to be eleven, and the first rep they hire will ask, "Which pharmacies are mine, and what did you promise them?" (We made this team up. The prices they'd pay are real.)
+Three people in Nairobi sell stock software to pharmacies. The founder knows every deal by heart, so a spreadsheet does the job for now. Next year they plan to be eleven, and the first rep they hire will ask, "Which pharmacies are mine, and what did you promise them?"
 
 The best CRM for startups has that answer ready. It's a shared record of every deal, filled in from email, meetings and calls, and founders, first reps and SDRs (the people who book first meetings) all work from it. The tricky part is the price, because a plan that's cheap for three people can jump at the fourth or the eleventh.
 

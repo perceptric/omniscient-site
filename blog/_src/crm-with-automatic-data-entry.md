@@ -34,7 +34,7 @@ Here's the honest limit: software can only file what it can read. A chat in a ha
 
 ## Why Do You Need a CRM With Automatic Data Entry for Sales?
 
-Let's borrow a team for this guide: five reps in Atlanta who sell dental equipment. They're invented, and the plan prices we work out for them are real. Suppose each one spends half an hour a day copying things into the CRM. That's 12.5 hours a week across the team, and the notes from Friday afternoon are still missing.
+Take a team of five reps who sell dental equipment. Suppose each one spends half an hour a day copying things into the CRM. That's 12.5 hours a week across the team, and the notes from Friday afternoon are still missing.
 
 A CRM with automatic data entry takes that weight off them.
 
