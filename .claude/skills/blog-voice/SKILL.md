@@ -65,7 +65,7 @@ These make copy sound machine-written. Never start a sentence with: Interestingl
 
 ## 4. Plain, warm, professional
 
-Write like a friendly expert helping a smart friend pick a CRM over coffee. The reader should feel welcome and helped, never sold to or talked down to. Warm never means casual: no slang, no jokes about people or products, no hype.
+Write like a friendly expert helping a smart friend pick a CRM over coffee. The reader should feel welcome and helped, never sold to or talked down to. Warm never means casual: no slang, no jokes about people or products, no hype. Warm also means interesting: follow one example team through the post, compare new ideas to everyday things, and turn prices into the reader's own numbers. The full list is "Make articles interesting to read" in the root `CLAUDE.md`.
 
 - **8th grade words.** Pick the everyday word: "use" for "utilize", "help" for "facilitate", "buy" for "purchase", "about" for "approximately". Explain a term the first time it shows up ("an API, the way two apps talk to each other").
 - **Mix sentence lengths.** Most sentences stay under 20 words. Mix short ones with a few longer ones that explain why, so the post flows. One idea per sentence.
