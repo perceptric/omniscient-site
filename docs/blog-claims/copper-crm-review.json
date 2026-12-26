@@ -79,6 +79,60 @@
       "claim": "Microsoft 365 is a product name",
       "status": "supported",
       "evidence": "https://tryomniscient.com/ (home page names Gmail and Microsoft 365)"
+    },
+    {
+      "id": "team",
+      "claim": "A 9-person event agency in Toronto on Google Workspace; one deal is a two-day conference for a dental association with an $80,000 budget and a board vote on May 12; on site at 6 a.m.",
+      "status": "example",
+      "evidence": "Made up; the intro says so"
+    },
+    {
+      "id": "team-9",
+      "claim": "Nine Copper seats cost $207, $531 or $891 a month billed yearly; Professional is $324 more than Basic and Business $360 more than Professional",
+      "status": "math",
+      "evidence": "9 x $23, 9 x $59, 9 x $99; $531 - $207; $891 - $531"
+    },
+    {
+      "id": "contacts-example",
+      "claim": "2,100 contacts plus 500 conference speakers is 2,600, past Basic's 2,500",
+      "status": "example",
+      "evidence": "Made-up counts against the real limit in docs/blog-tool-facts.md"
+    },
+    {
+      "id": "bulk-example",
+      "claim": "300 past guests invited to an open house by bulk email",
+      "status": "example",
+      "evidence": "Made-up count"
+    },
+    {
+      "id": "bulk-gmail",
+      "claim": "Bulk email goes out through Gmail, so Gmail's daily sending limits apply",
+      "status": "supported",
+      "evidence": "https://support.copper.com/en/articles/8823288-sending-bulk-emails"
+    },
+    {
+      "id": "omni-team-9",
+      "claim": "Nine Omniscient seats cost $351, $531 or $1,161 a month billed yearly",
+      "status": "math",
+      "evidence": "9 x $39, 9 x $59, 9 x $129"
+    },
+    {
+      "id": "folk-premium",
+      "claim": "folk's email sequences start on Premium at $48 a user a month billed yearly; it syncs WhatsApp and saves contacts from LinkedIn",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "close-calling",
+      "claim": "Close has calling built in on every plan",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "omni-limits",
+      "claim": "Omniscient has no phone dialer and no bulk marketing email, isn't for running client projects, has deal reviews on Enterprise, and is a newer product with a shorter track record",
+      "status": "supported",
+      "evidence": ".claude/skills/omniscient-positioning/SKILL.md, Honest trade-offs"
     }
   ]
 }

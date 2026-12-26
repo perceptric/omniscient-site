@@ -1,0 +1,144 @@
+{
+  "evidence_scope": "Own pages of HubSpot, and tryomniscient.com/pricing",
+  "checked": "2026-12-26",
+  "claims": [
+    {
+      "id": "hubspot-prices",
+      "claim": "HubSpot: Free: $0/month, up to 2 users; Starter: from $20/seat/month, with lower prices for new customers; Professional: $90 to $100/seat/month by how you pay, plus $1,500 one-time onboarding; Enterprise: from $150/seat/month, plus $3,500 one-time onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-1",
+      "claim": "HubSpot: Sequences need Sales Hub or Service Hub Professional or Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-2",
+      "claim": "HubSpot: The forecast tool needs Sales Hub or Service Hub Professional or Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/forecast/set-up-the-forecast-tool"
+    },
+    {
+      "id": "hubspot-3",
+      "claim": "HubSpot: Each sequence holds up to 10 email templates.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-4",
+      "claim": "HubSpot: You can't reduce the number of seats you bought until your next renewal date.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/manage-seats"
+    },
+    {
+      "id": "hubspot-5",
+      "claim": "HubSpot: Unused HubSpot Credits expire at the end of each usage period and don't roll over.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing"
+    },
+    {
+      "id": "hubspot-6",
+      "claim": "HubSpot: Professional requires a $1,500 one-time onboarding fee.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-7",
+      "claim": "HubSpot: The free plan covers up to 2 users.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-8",
+      "claim": "HubSpot: View-only seats are free and unlimited on Starter, Professional and Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/manage-seats"
+    },
+    {
+      "id": "hubspot-9",
+      "claim": "HubSpot: Sequences stop on their own when a contact replies or books a meeting.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-10",
+      "claim": "HubSpot: Sales and marketing run on one database.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-11",
+      "claim": "HubSpot: There is a free plan at $0.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "omni-plans",
+      "claim": "Omniscient: Growth $39 billed yearly or $47 monthly, 100 new leads and 5,000 emails a month; Pro $59 or $71, 2,000 leads and 10,000 emails, pipeline board and forecast; Enterprise $129 or $155, 10,000 leads and 50,000 emails; 14-day trial, no card; monthly costs 20% more",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omni-team",
+      "claim": "Five Omniscient seats cost $195, $295 or $645 a month billed yearly",
+      "status": "math",
+      "evidence": "5 x $39, 5 x $59, 5 x $129"
+    },
+    {
+      "id": "hubspot-free-contacts",
+      "claim": "HubSpot: the free CRM holds up to 1,000 contacts",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (already in the post)"
+    },
+    {
+      "id": "hubspot-credits",
+      "claim": "HubSpot Credits a month: Starter 500, Professional 3,000, Enterprise 5,000; the prospecting agent uses 100 credits a lead",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md, https://www.hubspot.com/products/artificial-intelligence/credits"
+    },
+    {
+      "id": "hubspot-calling",
+      "claim": "HubSpot calling minutes a month: 500 on Starter, 3,000 on Professional, 12,000 on Enterprise; sequence sends per user a day: 500 on Professional, 1,000 on Enterprise",
+      "status": "supported",
+      "evidence": "https://blog.hubspot.com/sales/hubspot-sales-hub-pricing"
+    },
+    {
+      "id": "hubspot-credit-leads",
+      "claim": "Leads the monthly credits cover: 5 on Starter, 30 on Professional, 50 on Enterprise",
+      "status": "math",
+      "evidence": "500 / 100, 3,000 / 100, 5,000 / 100"
+    },
+    {
+      "id": "hubspot-team-of-7",
+      "claim": "Seven HubSpot seats: Starter from $140 a month, Professional $630 to $700",
+      "status": "math",
+      "evidence": "7 x $20, 7 x $90, 7 x $100"
+    },
+    {
+      "id": "hubspot-year-of-7",
+      "claim": "Seven Professional seats cost $9,060 to $9,900 in the first year with onboarding",
+      "status": "math",
+      "evidence": "12 x $630 + $1,500, 12 x $700 + $1,500"
+    },
+    {
+      "id": "hubspot-team-of-5",
+      "claim": "Five Professional seats cost $450 to $500 a month",
+      "status": "math",
+      "evidence": "5 x $90, 5 x $100"
+    },
+    {
+      "id": "omni-team-of-7",
+      "claim": "Seven Omniscient seats billed yearly: Growth $273 a month, Pro $413 a month or $4,956 a year",
+      "status": "math",
+      "evidence": "7 x $39, 7 x $59, 12 x $413"
+    },
+    {
+      "id": "example-ottawa",
+      "claim": "A made-up buyer asks for 12 bikes",
+      "status": "example",
+      "evidence": "Part of the made-up Ottawa team's story"
+    }
+  ]
+}

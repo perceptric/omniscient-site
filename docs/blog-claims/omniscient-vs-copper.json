@@ -67,6 +67,42 @@
       "claim": "Omniscient costs about 20% more on monthly billing",
       "status": "math",
       "evidence": "$47/$39 = 1.205, $71/$59 = 1.203, $155/$129 = 1.202, prices from https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "melbourne-team",
+      "claim": "The five-person architecture firm in Melbourne, its proposals, the school hall with a fee under $60,000, the board meeting on the 14th and the quoted sentences are made up",
+      "status": "example",
+      "evidence": "The post says the firm is made up in its second paragraph"
+    },
+    {
+      "id": "bulk-email-gmail",
+      "claim": "Copper's bulk email goes out through Gmail, so Gmail's daily sending limits apply",
+      "status": "supported",
+      "evidence": "https://support.copper.com/en/articles/8823288-sending-bulk-emails (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "copper-step",
+      "claim": "Copper Professional costs $180 a month more than Basic for five people",
+      "status": "math",
+      "evidence": "$295 - $115"
+    },
+    {
+      "id": "omni-step",
+      "claim": "Omniscient Pro costs $100 a month more than Growth for five people",
+      "status": "math",
+      "evidence": "$295 - $195"
+    },
+    {
+      "id": "omni-pro-adds",
+      "claim": "Omniscient Pro adds the pipeline board and forecast, meeting prep briefs and 2,000 new leads a month per seat; Growth includes 100 leads and 5,000 emails a month per seat",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (compare plans table in pricing/index.html)"
+    },
+    {
+      "id": "trial-copper",
+      "claim": "Copper has a 14-day free trial on every plan, no credit card",
+      "status": "supported",
+      "evidence": "https://www.copper.com/ (docs/blog-tool-facts.md, December 26, 2026)"
     }
   ]
 }

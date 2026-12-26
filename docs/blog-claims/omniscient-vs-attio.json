@@ -1,0 +1,318 @@
+{
+  "evidence_scope": "Own pages of Attio, HubSpot, Pipedrive, and tryomniscient.com/pricing",
+  "checked": "2026-12-26",
+  "claims": [
+    {
+      "id": "attio-prices",
+      "claim": "Attio: Free: $0/month, up to 3 seats; Plus: $40/month for the workspace with 1 seat, then $35/seat/month billed annually; or $50/month with 1 seat, then $44/seat/month billed monthly. Up to 10 seats; Pro: $100/month for the workspace with 1 seat, then $79/seat/month billed annually; or $125/month with 1 seat, then $99/seat/month billed monthly; Ultra: $1,000/month for the workspace with 5 seats, then $189/seat/month, billed annually only",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-trial",
+      "claim": "Attio: 14-day free trial of Pro on every new workspace; afterwards admins can choose any plan, including Free",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-1",
+      "claim": "Attio: Sequences and call intelligence start on Pro. The comparison table marks both as not included on Free and Plus.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-2",
+      "claim": "Attio: Custom objects start on Pro. Free and Plus are marked as not including them.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-3",
+      "claim": "Attio: Plus is for teams of up to 10; the comparison table lists 10 seats for Plus and no limit on Pro.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-4",
+      "claim": "Attio: SSO, SCIM and audit logs on Pro need the Governance add-on at $30 per seat a month, billed annually. They are included with Ultra.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-5",
+      "claim": "Attio: Extra workspace credits on paid plans start at $70 a month billed annually, or $85 billed monthly, for 5,000 credits.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-6",
+      "claim": "Attio: The Free plan stops at 3 users, 50,000 records and 3 objects.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-7",
+      "claim": "Attio: On Free, email sharing covers subject lines and metadata. Full, workspace-wide email sharing starts on Plus.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-8",
+      "claim": "Attio: Ultra is billed annually only and starts at $1,000 a month with 5 seats.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-9",
+      "claim": "Attio: The Free plan includes Ask Attio, automatic enrichment, workflows, and email and calendar sync.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-10",
+      "claim": "Attio: Every plan includes the Attio MCP server, which connects tools such as Claude and ChatGPT to the workspace.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-11",
+      "claim": "Attio: Records are built from your email and calendar on every plan, including Free.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-12",
+      "claim": "Attio: Venture-backed startups with up to 10 seats get 80% off annual Pro and credits in year one and 30% off in year two, if they apply within 90 days of creating the workspace.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-13",
+      "claim": "Attio: Plan upgrades are prorated and downgrades take effect at the next renewal.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-14",
+      "claim": "Attio: Ask Attio credits per user a month: 200 on Free, 1,000 on Plus, 3,000 on Pro, 5,000 on Ultra. Workspace credits: 250, 1,500, 10,000 and 20,000.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "hubspot-prices",
+      "claim": "HubSpot: Free: $0/month, up to 2 users; Starter: from $20/seat/month, with lower prices for new customers; Professional: $90 to $100/seat/month by how you pay, plus $1,500 one-time onboarding; Enterprise: from $150/seat/month, plus $3,500 one-time onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-1",
+      "claim": "HubSpot: Sequences need Sales Hub or Service Hub Professional or Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-2",
+      "claim": "HubSpot: The forecast tool needs Sales Hub or Service Hub Professional or Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/forecast/set-up-the-forecast-tool"
+    },
+    {
+      "id": "hubspot-3",
+      "claim": "HubSpot: Each sequence holds up to 10 email templates.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-4",
+      "claim": "HubSpot: You can't reduce the number of seats you bought until your next renewal date.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/manage-seats"
+    },
+    {
+      "id": "hubspot-5",
+      "claim": "HubSpot: Unused HubSpot Credits expire at the end of each usage period and don't roll over.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing"
+    },
+    {
+      "id": "hubspot-6",
+      "claim": "HubSpot: Professional requires a $1,500 one-time onboarding fee.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-7",
+      "claim": "HubSpot: The free plan covers up to 2 users.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-8",
+      "claim": "HubSpot: View-only seats are free and unlimited on Starter, Professional and Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/manage-seats"
+    },
+    {
+      "id": "hubspot-9",
+      "claim": "HubSpot: Sequences stop on their own when a contact replies or books a meeting.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-10",
+      "claim": "HubSpot: Sales and marketing run on one database.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-11",
+      "claim": "HubSpot: There is a free plan at $0.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "pipedrive-trial",
+      "claim": "Pipedrive: 14-day free trial, no credit card",
+      "status": "supported",
+      "evidence": "https://www.pipedrive.com/ (read December 13, 2026)"
+    },
+    {
+      "id": "pipedrive-1",
+      "claim": "Pipedrive: Email sync starts on Growth.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/email-sync"
+    },
+    {
+      "id": "pipedrive-2",
+      "claim": "Pipedrive: Automations start on Growth, with 50 a company (150 on Premium, 250 on Ultimate).",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/workflow-automation"
+    },
+    {
+      "id": "pipedrive-3",
+      "claim": "Pipedrive: Leads and deals a seat: 2,500 on Lite, 5,000 on Growth, 15,000 on Premium and 20,000 on Ultimate, up to 300,000 a company.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive"
+    },
+    {
+      "id": "pipedrive-4",
+      "claim": "Pipedrive: AI email writing starts on Premium.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/pipedrive-ai"
+    },
+    {
+      "id": "pipedrive-5",
+      "claim": "Pipedrive: Growth has 5 sequences a company, Premium 25 and Ultimate 50.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive"
+    },
+    {
+      "id": "pipedrive-6",
+      "claim": "Pipedrive: Growth syncs 1 email account a user, Premium 3.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive"
+    },
+    {
+      "id": "pipedrive-7",
+      "claim": "Pipedrive: LeadBooster (chatbot, live chat, Prospector and web forms) is included from Premium.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans"
+    },
+    {
+      "id": "pipedrive-8",
+      "claim": "Pipedrive: Pipedrive sets no limit on contacts.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive"
+    },
+    {
+      "id": "pipedrive-9",
+      "claim": "Pipedrive: Growth includes a forecast view of revenue by pipeline stage.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans"
+    },
+    {
+      "id": "pipedrive-10",
+      "claim": "Pipedrive: Top-ups raise one limit without a plan change.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/top-ups"
+    },
+    {
+      "id": "pipedrive-11",
+      "claim": "Pipedrive: Drag-and-drop visual pipelines on every plan.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans"
+    },
+    {
+      "id": "omni-plans",
+      "claim": "Omniscient: Growth $39 billed yearly or $47 monthly, 100 new leads and 5,000 emails a month; Pro $59 or $71, 2,000 leads and 10,000 emails, pipeline board and forecast; Enterprise $129 or $155, 10,000 leads and 50,000 emails; 14-day trial, no card; monthly costs 20% more",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omni-team",
+      "claim": "Five Omniscient seats cost $195, $295 or $645 a month billed yearly",
+      "status": "math",
+      "evidence": "5 x $39, 5 x $59, 5 x $129"
+    },
+    {
+      "id": "helsinki-team",
+      "claim": "The Helsinki team of eight, the grocery chain with 40 stores (12 live, 28 waiting), the 40 buyers and the quoted sentences are made up",
+      "status": "example",
+      "evidence": "The post says the team is made up in its second paragraph"
+    },
+    {
+      "id": "attio-objects",
+      "claim": "Attio: up to 3 objects on Free, 5 on Plus and 12 on Pro; up to 3, 15 or 100 reports; 1 synced account per user on Free and Plus, 2 on Pro; 200, 1,000 or unlimited emails a month per user; bulk send to 10, 50 and 50 people at once",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (already in the post; docs/blog-prices.md and docs/blog-checks.md)"
+    },
+    {
+      "id": "attio-team-of-8",
+      "claim": "Eight people on Attio cost $285 a month on Plus or $653 on Pro, billed yearly",
+      "status": "math",
+      "evidence": "$40 + 7 x $35 = $285; $100 + 7 x $79 = $653"
+    },
+    {
+      "id": "omni-team-of-8",
+      "claim": "Eight Omniscient seats cost $312, $472 or $1,032 a month, billed yearly",
+      "status": "math",
+      "evidence": "8 x $39, 8 x $59, 8 x $129"
+    },
+    {
+      "id": "attio-startup-8",
+      "claim": "With 80% off, eight people on yearly Attio Pro pay about $131 a month",
+      "status": "math",
+      "evidence": "$653 x 0.2 = $130.60"
+    },
+    {
+      "id": "attio-gap",
+      "claim": "Attio Plus is $27 a month cheaper than Omniscient Growth for eight people, and Omniscient Pro is $181 cheaper than Attio Pro",
+      "status": "math",
+      "evidence": "$312 - $285 = $27; $653 - $472 = $181"
+    },
+    {
+      "id": "attio-team-of-11",
+      "claim": "11 people on Attio Pro cost $890 a month, billed yearly",
+      "status": "math",
+      "evidence": "$100 + 10 x $79 = $890"
+    },
+    {
+      "id": "attio-sso-8",
+      "claim": "Eight people on Attio Pro with the Governance add-on cost $893 a month",
+      "status": "math",
+      "evidence": "$653 + 8 x $30 = $893"
+    },
+    {
+      "id": "attio-emails-8",
+      "claim": "Eight people on Attio Plus can send 8,000 emails a month",
+      "status": "math",
+      "evidence": "8 x 1,000"
+    },
+    {
+      "id": "attio-team-of-5",
+      "claim": "Five people on Attio cost $180 a month on Plus or $416 on Pro, billed yearly",
+      "status": "math",
+      "evidence": "$40 + 4 x $35 = $180; $100 + 4 x $79 = $416"
+    }
+  ]
+}

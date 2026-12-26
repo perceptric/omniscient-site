@@ -1,0 +1,390 @@
+{
+  "evidence_scope": "Own pages of Attio, HubSpot, Pipedrive, Salesforce Sales Cloud, and tryomniscient.com/pricing",
+  "checked": "2026-12-26",
+  "claims": [
+    {
+      "id": "attio-prices",
+      "claim": "Attio: Free: $0/month, up to 3 seats; Plus: $40/month for the workspace with 1 seat, then $35/seat/month billed annually; or $50/month with 1 seat, then $44/seat/month billed monthly. Up to 10 seats; Pro: $100/month for the workspace with 1 seat, then $79/seat/month billed annually; or $125/month with 1 seat, then $99/seat/month billed monthly; Ultra: $1,000/month for the workspace with 5 seats, then $189/seat/month, billed annually only",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-trial",
+      "claim": "Attio: 14-day free trial of Pro on every new workspace; afterwards admins can choose any plan, including Free",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-1",
+      "claim": "Attio: Sequences and call intelligence start on Pro. The comparison table marks both as not included on Free and Plus.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-2",
+      "claim": "Attio: Custom objects start on Pro. Free and Plus are marked as not including them.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-3",
+      "claim": "Attio: Plus is for teams of up to 10; the comparison table lists 10 seats for Plus and no limit on Pro.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-4",
+      "claim": "Attio: SSO, SCIM and audit logs on Pro need the Governance add-on at $30 per seat a month, billed annually. They are included with Ultra.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-5",
+      "claim": "Attio: Extra workspace credits on paid plans start at $70 a month billed annually, or $85 billed monthly, for 5,000 credits.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-6",
+      "claim": "Attio: The Free plan stops at 3 users, 50,000 records and 3 objects.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-7",
+      "claim": "Attio: On Free, email sharing covers subject lines and metadata. Full, workspace-wide email sharing starts on Plus.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-8",
+      "claim": "Attio: Ultra is billed annually only and starts at $1,000 a month with 5 seats.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-9",
+      "claim": "Attio: The Free plan includes Ask Attio, automatic enrichment, workflows, and email and calendar sync.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-10",
+      "claim": "Attio: Every plan includes the Attio MCP server, which connects tools such as Claude and ChatGPT to the workspace.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-11",
+      "claim": "Attio: Records are built from your email and calendar on every plan, including Free.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-12",
+      "claim": "Attio: Venture-backed startups with up to 10 seats get 80% off annual Pro and credits in year one and 30% off in year two, if they apply within 90 days of creating the workspace.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-13",
+      "claim": "Attio: Plan upgrades are prorated and downgrades take effect at the next renewal.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-14",
+      "claim": "Attio: Ask Attio credits per user a month: 200 on Free, 1,000 on Plus, 3,000 on Pro, 5,000 on Ultra. Workspace credits: 250, 1,500, 10,000 and 20,000.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "hubspot-prices",
+      "claim": "HubSpot: Free: $0/month, up to 2 users; Starter: from $20/seat/month, with lower prices for new customers; Professional: $90 to $100/seat/month by how you pay, plus $1,500 one-time onboarding; Enterprise: from $150/seat/month, plus $3,500 one-time onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-1",
+      "claim": "HubSpot: Sequences need Sales Hub or Service Hub Professional or Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-2",
+      "claim": "HubSpot: The forecast tool needs Sales Hub or Service Hub Professional or Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/forecast/set-up-the-forecast-tool"
+    },
+    {
+      "id": "hubspot-3",
+      "claim": "HubSpot: Each sequence holds up to 10 email templates.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-4",
+      "claim": "HubSpot: You can't reduce the number of seats you bought until your next renewal date.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/manage-seats"
+    },
+    {
+      "id": "hubspot-5",
+      "claim": "HubSpot: Unused HubSpot Credits expire at the end of each usage period and don't roll over.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing"
+    },
+    {
+      "id": "hubspot-6",
+      "claim": "HubSpot: Professional requires a $1,500 one-time onboarding fee.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-7",
+      "claim": "HubSpot: The free plan covers up to 2 users.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-8",
+      "claim": "HubSpot: View-only seats are free and unlimited on Starter, Professional and Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/manage-seats"
+    },
+    {
+      "id": "hubspot-9",
+      "claim": "HubSpot: Sequences stop on their own when a contact replies or books a meeting.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-10",
+      "claim": "HubSpot: Sales and marketing run on one database.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-11",
+      "claim": "HubSpot: There is a free plan at $0.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "pipedrive-trial",
+      "claim": "Pipedrive: 14-day free trial, no credit card",
+      "status": "supported",
+      "evidence": "https://www.pipedrive.com/ (read December 13, 2026)"
+    },
+    {
+      "id": "pipedrive-1",
+      "claim": "Pipedrive: Email sync starts on Growth.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/email-sync"
+    },
+    {
+      "id": "pipedrive-2",
+      "claim": "Pipedrive: Automations start on Growth, with 50 a company (150 on Premium, 250 on Ultimate).",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/workflow-automation"
+    },
+    {
+      "id": "pipedrive-3",
+      "claim": "Pipedrive: Leads and deals a seat: 2,500 on Lite, 5,000 on Growth, 15,000 on Premium and 20,000 on Ultimate, up to 300,000 a company.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive"
+    },
+    {
+      "id": "pipedrive-4",
+      "claim": "Pipedrive: AI email writing starts on Premium.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/pipedrive-ai"
+    },
+    {
+      "id": "pipedrive-5",
+      "claim": "Pipedrive: Growth has 5 sequences a company, Premium 25 and Ultimate 50.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive"
+    },
+    {
+      "id": "pipedrive-6",
+      "claim": "Pipedrive: Growth syncs 1 email account a user, Premium 3.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive"
+    },
+    {
+      "id": "pipedrive-7",
+      "claim": "Pipedrive: LeadBooster (chatbot, live chat, Prospector and web forms) is included from Premium.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans"
+    },
+    {
+      "id": "pipedrive-8",
+      "claim": "Pipedrive: Pipedrive sets no limit on contacts.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive"
+    },
+    {
+      "id": "pipedrive-9",
+      "claim": "Pipedrive: Growth includes a forecast view of revenue by pipeline stage.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans"
+    },
+    {
+      "id": "pipedrive-10",
+      "claim": "Pipedrive: Top-ups raise one limit without a plan change.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/top-ups"
+    },
+    {
+      "id": "pipedrive-11",
+      "claim": "Pipedrive: Drag-and-drop visual pipelines on every plan.",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans"
+    },
+    {
+      "id": "salesforce-prices",
+      "claim": "Salesforce Sales Cloud: Free Suite: $0/user/month (comparison table, no billing label); Starter Suite: $25/user/month, billed monthly or annually; Pro Suite: $100/user/month billed annually; Core: $195/user/month billed annually; Advanced: $395/user/month billed annually; Max: $550/user/month billed annually",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-trial",
+      "claim": "Salesforce Sales Cloud: 30-day free trial, no credit card. The Starter Suite trial covers up to 10 users.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-1",
+      "claim": "Salesforce Sales Cloud: Quoting and forecasting start on Pro Suite at $100/user/month. The comparison table marks Quotes as not included on Free Suite and Starter Suite.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-2",
+      "claim": "Salesforce Sales Cloud: Flow Builder, the automation tool, is marked as not included on Free Suite and Starter Suite. Pro Suite allows 5 flows per org.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-3",
+      "claim": "Salesforce Sales Cloud: Web Services API access is marked as not included on Free Suite and Starter Suite, and costs an extra $25/user/month on Pro Suite.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-4",
+      "claim": "Salesforce Sales Cloud: Advanced pipeline management and forecasting, opportunity scoring and conversation intelligence start on Core at $195/user/month.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-5",
+      "claim": "Salesforce Sales Cloud: Lead scoring is a paid extra on Core at $195/user/month and is included from Advanced at $395.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-6",
+      "claim": "Salesforce Sales Cloud: Agentforce for Sales starts at $150/user/month as an add-on. It is sold for Core and Advanced and included in Max.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-7",
+      "claim": "Salesforce Sales Cloud: Pro Suite and every plan above it is priced on annual billing, and Salesforce says most of its products use annual contracts.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-8",
+      "claim": "Salesforce Sales Cloud: The Salesforce Mobile App is marked as not included on Free Suite. It starts on Starter Suite at $25/user/month.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-9",
+      "claim": "Salesforce Sales Cloud: Starter Suite is $25/user/month and can be billed monthly or annually.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-10",
+      "claim": "Salesforce Sales Cloud: Starter Suite syncs emails, events and contacts automatically.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-11",
+      "claim": "Salesforce Sales Cloud: Gmail or Outlook email integration is marked as included on every plan, Free Suite too.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-12",
+      "claim": "Salesforce Sales Cloud: Starter Suite covers sales, service, marketing and commerce, and includes Slack at no extra cost.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-13",
+      "claim": "Salesforce Sales Cloud: Premier Success support is included with Core, Advanced and Max.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-14",
+      "claim": "Salesforce Sales Cloud: You can add products or move up a plan at any time.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "omni-plans",
+      "claim": "Omniscient: Growth $39 billed yearly or $47 monthly, 100 new leads and 5,000 emails a month; Pro $59 or $71, 2,000 leads and 10,000 emails, pipeline board and forecast; Enterprise $129 or $155, 10,000 leads and 50,000 emails; 14-day trial, no card; monthly costs 20% more",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omni-team",
+      "claim": "Five Omniscient seats cost $195, $295 or $645 a month billed yearly",
+      "status": "math",
+      "evidence": "5 x $39, 5 x $59, 5 x $129"
+    },
+    {
+      "id": "salesforce-credits",
+      "claim": "Flex Credits per org: 500,000 on Core, 1 million on Advanced, 2.75 million a year on Max",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-agentforce-image",
+      "claim": "The Agentforce chart shows Flex Credits at $500 per 100,000 and Conversations at $2",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/agentforce/pricing/ (docs/blog-prices.md; not rechecked on December 26)"
+    },
+    {
+      "id": "salesforce-team-of-5",
+      "claim": "Five users: Starter Suite $125, Pro Suite $500, Core $975; Pro Suite with API access $625; Core with Agentforce for Sales $1,725",
+      "status": "math",
+      "evidence": "5 x $25, 5 x $100, 5 x $195, 5 x $125, 5 x $345"
+    },
+    {
+      "id": "salesforce-team-of-12",
+      "claim": "Twelve users: Starter Suite $300, Pro Suite $1,200, Omniscient Pro $708",
+      "status": "math",
+      "evidence": "12 x $25, 12 x $100, 12 x $59"
+    },
+    {
+      "id": "salesforce-gaps",
+      "claim": "Starter Suite is $70 a month less than Omniscient Growth for five; Omniscient Pro is $2,460 a year less than Pro Suite for five",
+      "status": "math",
+      "evidence": "$195 - $125, 12 x ($500 - $295)"
+    },
+    {
+      "id": "example-birmingham",
+      "claim": "The made-up company's buyer asks for 80 harnesses, and it wants 50 new firms",
+      "status": "example",
+      "evidence": "Part of the made-up Birmingham team's story"
+    }
+  ]
+}

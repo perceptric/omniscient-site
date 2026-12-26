@@ -1,0 +1,366 @@
+{
+  "evidence_scope": "Own pages of Attio, Copper, Salesflare, and tryomniscient.com/pricing",
+  "checked": "2026-12-26",
+  "claims": [
+    {
+      "id": "attio-prices",
+      "claim": "Attio: Free: $0/month, up to 3 seats; Plus: $40/month for the workspace with 1 seat, then $35/seat/month billed annually; or $50/month with 1 seat, then $44/seat/month billed monthly. Up to 10 seats; Pro: $100/month for the workspace with 1 seat, then $79/seat/month billed annually; or $125/month with 1 seat, then $99/seat/month billed monthly; Ultra: $1,000/month for the workspace with 5 seats, then $189/seat/month, billed annually only",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-trial",
+      "claim": "Attio: 14-day free trial of Pro on every new workspace; afterwards admins can choose any plan, including Free",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-1",
+      "claim": "Attio: Sequences and call intelligence start on Pro. The comparison table marks both as not included on Free and Plus.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-2",
+      "claim": "Attio: Custom objects start on Pro. Free and Plus are marked as not including them.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-3",
+      "claim": "Attio: Plus is for teams of up to 10; the comparison table lists 10 seats for Plus and no limit on Pro.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-4",
+      "claim": "Attio: SSO, SCIM and audit logs on Pro need the Governance add-on at $30 per seat a month, billed annually. They are included with Ultra.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-5",
+      "claim": "Attio: Extra workspace credits on paid plans start at $70 a month billed annually, or $85 billed monthly, for 5,000 credits.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-6",
+      "claim": "Attio: The Free plan stops at 3 users, 50,000 records and 3 objects.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-7",
+      "claim": "Attio: On Free, email sharing covers subject lines and metadata. Full, workspace-wide email sharing starts on Plus.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-8",
+      "claim": "Attio: Ultra is billed annually only and starts at $1,000 a month with 5 seats.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-9",
+      "claim": "Attio: The Free plan includes Ask Attio, automatic enrichment, workflows, and email and calendar sync.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-10",
+      "claim": "Attio: Every plan includes the Attio MCP server, which connects tools such as Claude and ChatGPT to the workspace.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-11",
+      "claim": "Attio: Records are built from your email and calendar on every plan, including Free.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-12",
+      "claim": "Attio: Venture-backed startups with up to 10 seats get 80% off annual Pro and credits in year one and 30% off in year two, if they apply within 90 days of creating the workspace.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-13",
+      "claim": "Attio: Plan upgrades are prorated and downgrades take effect at the next renewal.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-14",
+      "claim": "Attio: Ask Attio credits per user a month: 200 on Free, 1,000 on Plus, 3,000 on Pro, 5,000 on Ultra. Workspace credits: 250, 1,500, 10,000 and 20,000.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "copper-prices",
+      "claim": "Copper: Basic: $23/seat/month billed annually or $29/seat/month billed monthly; Professional: $59/seat/month billed annually or $69/seat/month billed monthly; Business: $99/seat/month billed annually or $134/seat/month billed monthly",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-trial",
+      "claim": "Copper: 14-day free trial on every plan, no credit card required",
+      "status": "supported",
+      "evidence": "https://www.copper.com"
+    },
+    {
+      "id": "copper-1",
+      "claim": "Copper: Pipelines on Basic come without sales tracking, so Won and Lost statuses, deal totals by stage and win percentages start on Professional.",
+      "status": "supported",
+      "evidence": "https://support.copper.com/en/articles/9533612-working-with-new-pipelines"
+    },
+    {
+      "id": "copper-2",
+      "claim": "Copper: Contacts are capped at 2,500 on Basic and 15,000 on Professional, and unlimited on Business.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-3",
+      "claim": "Copper: Workflow automation, bulk email and reporting start on Professional.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-4",
+      "claim": "Copper: Email series, custom reports and multi-currency start on Business at $99/seat/month billed annually.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-5",
+      "claim": "Copper: Bulk email goes out through Gmail, so Gmail's daily sending limits apply.",
+      "status": "supported",
+      "evidence": "https://support.copper.com/en/articles/8823288-sending-bulk-emails"
+    },
+    {
+      "id": "copper-6",
+      "claim": "Copper: Personal onboarding is for eligible Business and Professional accounts on annual billing.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-7",
+      "claim": "Copper: Listed prices leave out taxes and fees.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-8",
+      "claim": "Copper: Copper works inside Gmail and Google Calendar through a Chrome extension on every plan.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-9",
+      "claim": "Copper: Google contacts sync on every plan, so people you email are captured.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-10",
+      "claim": "Copper: Task automation is included on every plan.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-11",
+      "claim": "Copper: LinkedIn contacts can be added in one click on every plan.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-12",
+      "claim": "Copper: Business removes the contact limit.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "salesflare-prices",
+      "claim": "Salesflare: Growth: $29/user/month billed annually or $39/user/month billed monthly; Pro: $49/user/month billed annually or $64/user/month billed monthly; Enterprise: $99/user/month billed annually or $124/user/month billed monthly, minimum 5 users",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-trial",
+      "claim": "Salesflare: 30-day free trial, no credit card required",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-1",
+      "claim": "Salesflare: Email workflows with more than one step start on Pro at $49/user/month billed annually.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-2",
+      "claim": "Salesflare: User permissions, including limits on what people can see, edit or delete, start on Pro.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-3",
+      "claim": "Salesflare: Custom dashboards and custom reports start on Pro.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-4",
+      "claim": "Salesflare: Enterprise has a minimum of 5 users, so it starts at $495/month billed annually.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-5",
+      "claim": "Salesflare: Growth comes with 5 lead credits, Pro with 100 and Enterprise with 250; extra monthly credits start at 250 for $39.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-6",
+      "claim": "Salesflare: Having Salesflare import your data for you is listed on Enterprise, at $99/user/month billed annually with 5 users or more.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-7",
+      "claim": "Salesflare: Paying monthly costs $39/user on Growth and $64/user on Pro, against $29 and $49 billed annually.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-8",
+      "claim": "Salesflare: Salesflare fills in contact and company details from emails, signatures and social profiles on every plan.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-9",
+      "claim": "Salesflare: There are no hidden limits on contacts, custom fields, workflows or pipelines.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-10",
+      "claim": "Salesflare: It works in LinkedIn, Gmail and Outlook and has iOS and Android apps, from Growth up.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-11",
+      "claim": "Salesflare: Personalized email campaigns are included from Growth.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-12",
+      "claim": "Salesflare: Onboarding is free.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-13",
+      "claim": "Salesflare: You can cancel at any time, with no multi-year contract.",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "omni-plans",
+      "claim": "Omniscient: Growth $39 billed yearly or $47 monthly, 100 new leads and 5,000 emails a month; Pro $59 or $71, 2,000 leads and 10,000 emails, pipeline board and forecast; Enterprise $129 or $155, 10,000 leads and 50,000 emails; 14-day trial, no card; monthly costs 20% more",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omni-team",
+      "claim": "Five Omniscient seats cost $195, $295 or $645 a month billed yearly",
+      "status": "math",
+      "evidence": "5 x $39, 5 x $59, 5 x $129"
+    },
+    {
+      "id": "attio-plan-limits",
+      "claim": "Plus: 5 objects, up to 250,000 records, bulk sends of up to 50, 15 reports. Free: bulk sends of 10, 3 reports, 200 emails a user. Pro: 12 objects, then $400 a month each yearly or $500 monthly, 1,000,000 records, then $240 a month per extra million yearly or $300 monthly, 100 reports, 8 rules an object, 10 teams. Ultra: 3,000,000 records",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (read for the November version of this post; docs/blog-checks.md)"
+    },
+    {
+      "id": "attio-packs",
+      "claim": "Credit packs: $70 for 5,000, $120 for 10,000, $260 for 25,000, $475 for 50,000 a month yearly; $85, $150, $330, $595 monthly",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (read for the November version of this post; the $70 and $85 pair re-read December 26, docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "attio-shots",
+      "claim": "Help center screenshots show 8,241 of 10,000 credits, Ask Attio 421, Workflows 4,897, AI Autofill 2,923",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/workspace-settings-billing/manage-workspace-and-seat-credits"
+    },
+    {
+      "id": "attio-team-of-5",
+      "claim": "Five users: Plus $180, Pro $416, Ultra $1,000 yearly; $226 and $521 monthly",
+      "status": "math",
+      "evidence": "40 + 4 x 35; 100 + 4 x 79; 5 users included; 50 + 4 x 44; 125 + 4 x 99"
+    },
+    {
+      "id": "attio-team-of-6",
+      "claim": "Six users: Plus $215, Pro $495 ($280 more), Ultra $1,189 yearly; $270 and $620 monthly; $2,580 and $5,940 a year; yearly billing saves $1,500 on Pro",
+      "status": "math",
+      "evidence": "40 + 5 x 35; 100 + 5 x 79; 1,000 + 189; 50 + 5 x 44; 125 + 5 x 99; x 12; (620 - 495) x 12"
+    },
+    {
+      "id": "attio-ten-to-eleven",
+      "claim": "Ten users on Plus pay $355; 11 on Pro pay $890",
+      "status": "math",
+      "evidence": "40 + 9 x 35; 100 + 10 x 79"
+    },
+    {
+      "id": "attio-governance",
+      "claim": "Six Pro seats with Governance cost $675; the smallest Ultra year is $12,000",
+      "status": "math",
+      "evidence": "495 + 6 x 30; 1,000 x 12"
+    },
+    {
+      "id": "attio-credits-of-6",
+      "claim": "Six users on Plus share 6,000 Ask Attio credits; Plus with a 5,000-credit pack costs $285, $210 less than Pro",
+      "status": "math",
+      "evidence": "6 x 1,000; 215 + 70; 495 - 285"
+    },
+    {
+      "id": "attio-startup-of-6",
+      "claim": "Pro at 80% off for six users is $99 a month",
+      "status": "math",
+      "evidence": "495 x 0.2"
+    },
+    {
+      "id": "attio-trial-credits",
+      "claim": "Using 4,000 workspace credits fits Pro (10,000) and is too many for Plus (1,500)",
+      "status": "example",
+      "evidence": "Round number picked for the example; plan limits from https://attio.com/pricing"
+    },
+    {
+      "id": "others-team-of-5",
+      "claim": "Five seats: Copper $115 and $295, Salesflare $145 and $245",
+      "status": "math",
+      "evidence": "5 x 23, 5 x 59, 5 x 29, 5 x 49"
+    },
+    {
+      "id": "others-team-of-6",
+      "claim": "Six seats: Omniscient $234, $354, $774; Copper Professional $354; Salesflare Pro $294",
+      "status": "math",
+      "evidence": "6 x 39, 6 x 59, 6 x 129, 6 x 59, 6 x 49"
+    },
+    {
+      "id": "lyon",
+      "claim": "Team of six in Lyon selling booking software to vets",
+      "status": "example",
+      "evidence": "Made up; the post says so in the intro"
+    }
+  ]
+}

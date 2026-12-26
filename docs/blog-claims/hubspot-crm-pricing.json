@@ -1,0 +1,324 @@
+{
+  "evidence_scope": "Own pages of Close, Copper, HubSpot, and tryomniscient.com/pricing",
+  "checked": "2026-12-26",
+  "claims": [
+    {
+      "id": "close-prices",
+      "claim": "Close: Solo: $9/month billed annually or $19/month billed monthly, 1 user; Essentials: $35/user/month billed annually or $49/user/month billed monthly; Growth: $99/user/month billed annually or $109/user/month billed monthly; Scale: $139/user/month billed annually or $149/user/month billed monthly",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-trial",
+      "claim": "Close: 14-day free trial, no credit card required, with calling and AI credits included",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-1",
+      "claim": "Close: Solo is for 1 user only and holds up to 10,000 leads.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-2",
+      "claim": "Close: Workflows, which automate emails, SMS and next steps, start on Growth at $99/user/month billed annually.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-3",
+      "claim": "Close: The Power Dialer starts on Growth, and the Predictive Dialer starts on Scale at $139/user/month billed annually.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-4",
+      "claim": "Close: Calls, texts and phone numbers are billed on top of every plan.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-5",
+      "claim": "Close: Call Assistant, which transcribes and summarizes phone calls, costs $50/month per account plus $0.02 per recorded minute on every plan.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-6",
+      "claim": "Close: Included AI credits (500 on Solo, then 1,000, 1,500 and 2,000 per user a month) do not roll over.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-7",
+      "claim": "Close: Everyone in an organization is on the same paid plan.",
+      "status": "supported",
+      "evidence": "https://help.close.com/account-management/plans-and-billing"
+    },
+    {
+      "id": "close-8",
+      "claim": "Close: On annual plans, downgrades and cancellations wait until the end of the term.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-9",
+      "claim": "Close: Calling is built in on every plan, so there is no separate phone system to buy.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-10",
+      "claim": "Close: Users and leads are unlimited from Essentials.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-11",
+      "claim": "Close: Every plan includes the Chloe assistant and AI Agents.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-12",
+      "claim": "Close: Every plan can connect to AI tools such as ChatGPT and Claude through MCP.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-13",
+      "claim": "Close: Close moves standard data from HubSpot, Salesforce, Pipedrive and other CRMs for free.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-14",
+      "claim": "Close: New customers can get their first subscription payment back within 30 days.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "copper-prices",
+      "claim": "Copper: Basic: $23/seat/month billed annually or $29/seat/month billed monthly; Professional: $59/seat/month billed annually or $69/seat/month billed monthly; Business: $99/seat/month billed annually or $134/seat/month billed monthly",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-trial",
+      "claim": "Copper: 14-day free trial on every plan, no credit card required",
+      "status": "supported",
+      "evidence": "https://www.copper.com"
+    },
+    {
+      "id": "copper-1",
+      "claim": "Copper: Pipelines on Basic come without sales tracking, so Won and Lost statuses, deal totals by stage and win percentages start on Professional.",
+      "status": "supported",
+      "evidence": "https://support.copper.com/en/articles/9533612-working-with-new-pipelines"
+    },
+    {
+      "id": "copper-2",
+      "claim": "Copper: Contacts are capped at 2,500 on Basic and 15,000 on Professional, and unlimited on Business.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-3",
+      "claim": "Copper: Workflow automation, bulk email and reporting start on Professional.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-4",
+      "claim": "Copper: Email series, custom reports and multi-currency start on Business at $99/seat/month billed annually.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-5",
+      "claim": "Copper: Bulk email goes out through Gmail, so Gmail's daily sending limits apply.",
+      "status": "supported",
+      "evidence": "https://support.copper.com/en/articles/8823288-sending-bulk-emails"
+    },
+    {
+      "id": "copper-6",
+      "claim": "Copper: Personal onboarding is for eligible Business and Professional accounts on annual billing.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-7",
+      "claim": "Copper: Listed prices leave out taxes and fees.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-8",
+      "claim": "Copper: Copper works inside Gmail and Google Calendar through a Chrome extension on every plan.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-9",
+      "claim": "Copper: Google contacts sync on every plan, so people you email are captured.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-10",
+      "claim": "Copper: Task automation is included on every plan.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-11",
+      "claim": "Copper: LinkedIn contacts can be added in one click on every plan.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-12",
+      "claim": "Copper: Business removes the contact limit.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "hubspot-prices",
+      "claim": "HubSpot: Free: $0/month, up to 2 users; Starter: from $20/seat/month, with lower prices for new customers; Professional: $90 to $100/seat/month by how you pay, plus $1,500 one-time onboarding; Enterprise: from $150/seat/month, plus $3,500 one-time onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-1",
+      "claim": "HubSpot: Sequences need Sales Hub or Service Hub Professional or Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-2",
+      "claim": "HubSpot: The forecast tool needs Sales Hub or Service Hub Professional or Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/forecast/set-up-the-forecast-tool"
+    },
+    {
+      "id": "hubspot-3",
+      "claim": "HubSpot: Each sequence holds up to 10 email templates.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-4",
+      "claim": "HubSpot: You can't reduce the number of seats you bought until your next renewal date.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/manage-seats"
+    },
+    {
+      "id": "hubspot-5",
+      "claim": "HubSpot: Unused HubSpot Credits expire at the end of each usage period and don't roll over.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing"
+    },
+    {
+      "id": "hubspot-6",
+      "claim": "HubSpot: Professional requires a $1,500 one-time onboarding fee.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-7",
+      "claim": "HubSpot: The free plan covers up to 2 users.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-8",
+      "claim": "HubSpot: View-only seats are free and unlimited on Starter, Professional and Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/manage-seats"
+    },
+    {
+      "id": "hubspot-9",
+      "claim": "HubSpot: Sequences stop on their own when a contact replies or books a meeting.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-10",
+      "claim": "HubSpot: Sales and marketing run on one database.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-11",
+      "claim": "HubSpot: There is a free plan at $0.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "omni-plans",
+      "claim": "Omniscient: Growth $39 billed yearly or $47 monthly, 100 new leads and 5,000 emails a month; Pro $59 or $71, 2,000 leads and 10,000 emails, pipeline board and forecast; Enterprise $129 or $155, 10,000 leads and 50,000 emails; 14-day trial, no card; monthly costs 20% more",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omni-team",
+      "claim": "Five Omniscient seats cost $195, $295 or $645 a month billed yearly",
+      "status": "math",
+      "evidence": "5 x $39, 5 x $59, 5 x $129"
+    },
+    {
+      "id": "hubspot-plan-limits",
+      "claim": "Free: 1 meeting link, 10 dashboards. Starter: 15 pipelines, 50 workflows, 500 minutes, 1 number, 30 dashboards with 50 reports, 1,000 meeting links, 500 credits. Professional: 5,000 sequences, 500 sends a user a day, 100 custom reports, 75 dashboards, 300 workflows, 100 pipelines, 5 playbooks, 5 lead scores, 3,000 minutes, 3 numbers, 750 hours, 3,000 credits. Enterprise: 1,000 workflows, 350 pipelines, 500 reports, 100 dashboards, 1,000 sends, 12,000 minutes, 1,500 hours, 5,000 credits",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read November 20 to 23, docs/blog-prices.md and docs/blog-checks.md)"
+    },
+    {
+      "id": "hubspot-shots",
+      "claim": "Help center screenshots: seats at $75, $150, $140 and $150; 3,000 included plus 5,000 added credits; 0 of 8,000 and 950 of 20,000 credits used",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing and https://knowledge.hubspot.com/account-management/manage-seats"
+    },
+    {
+      "id": "hubspot-startups",
+      "claim": "Seed and Series A founders can get 90% off the first year",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/startups"
+    },
+    {
+      "id": "hubspot-team-of-5",
+      "claim": "Five seats: Starter from $100 a month, $1,200 a year; Professional from $450, $5,400 a year, $6,900 with onboarding; Enterprise from $750, $12,500 with onboarding; onboarding is $125 a month over 12 months; Professional costs $5,700 more than Starter in year one",
+      "status": "math",
+      "evidence": "5 x 20 x 12; 5 x 90 x 12 + 1,500; 5 x 150 x 12 + 3,500; 1,500 / 12; 6,900 - 1,200"
+    },
+    {
+      "id": "hubspot-three-seats",
+      "claim": "Three Professional seats cost from $270 a month",
+      "status": "math",
+      "evidence": "3 x 90; view-only seats are free on paid plans"
+    },
+    {
+      "id": "hubspot-refit",
+      "claim": "A pool refit earns $3,000, ten quotes a month, 2,000 hotels on a newsletter",
+      "status": "example",
+      "evidence": "Made up for the Brisbane team; 2 x 3,000 covers 5,700"
+    },
+    {
+      "id": "brisbane",
+      "claim": "Team of five in Brisbane selling pool equipment to hotels",
+      "status": "example",
+      "evidence": "Made up; the post says so in the intro"
+    },
+    {
+      "id": "others-team-of-5",
+      "claim": "Five seats: Close $175 and $495, Copper $115 and $295",
+      "status": "math",
+      "evidence": "5 x 35, 5 x 99, 5 x 23, 5 x 59"
+    },
+    {
+      "id": "omni-year",
+      "claim": "Five Omniscient Pro seats cost $3,540 a year",
+      "status": "math",
+      "evidence": "295 x 12"
+    }
+  ]
+}

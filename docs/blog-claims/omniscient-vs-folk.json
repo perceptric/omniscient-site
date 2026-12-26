@@ -1,0 +1,162 @@
+{
+  "evidence_scope": "Own pages of folk, and tryomniscient.com/pricing",
+  "checked": "2026-12-26",
+  "claims": [
+    {
+      "id": "folk-prices",
+      "claim": "folk: Standard: $24/user/month billed yearly ($288 for the year) or $30/user/month billed monthly; Premium: $48/user/month billed yearly ($576 for the year) or $60/user/month billed monthly; Enterprise: From $80/user/month, annual billing only",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-trial",
+      "claim": "folk: 14-day free trial with the premium features, no credit card",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-1",
+      "claim": "folk: Email sequences start on Premium, $48/user/month billed yearly. The table marks them as not included on Standard.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-2",
+      "claim": "folk: Deals and other custom objects start on Premium. Standard has pipeline views of contacts, but the table marks deal objects as not included.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-3",
+      "claim": "folk: API access and Zapier and Make connections start on Premium. The table marks both as not included on Standard.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-4",
+      "claim": "folk: Standard shows the last 30 interactions per contact. Premium and Enterprise show the full history.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-5",
+      "claim": "folk: Dashboards start on Premium. The table marks them as not included on Standard.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-6",
+      "claim": "folk: Standard lets each member sync 1 account and Premium lets each member sync 5. A WhatsApp account counts as one.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-7",
+      "claim": "folk: Group-level permissions and hiding sensitive interactions start on Enterprise, from $80/user/month with annual billing only.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-8",
+      "claim": "folk: If you do not upgrade when the 2-week trial ends, folk blocks the account. You can ask for one more week.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-9",
+      "claim": "folk: Contacts are unlimited on every plan.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-10",
+      "claim": "folk: The folkX Chrome extension saves contacts from LinkedIn, Gmail and any website, on every plan.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-11",
+      "claim": "folk: Email, calendar and WhatsApp sync is included from Standard.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-12",
+      "claim": "folk: Every plan includes call recording from the mobile app, with a transcript and summary.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-13",
+      "claim": "folk: Every plan includes MCP access, so Claude and ChatGPT can search and update the workspace.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-14",
+      "claim": "folk: From Premium, folk’s team imports your data from your current CRM.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "omni-plans",
+      "claim": "Omniscient: Growth $39 billed yearly or $47 monthly, 100 new leads and 5,000 emails a month; Pro $59 or $71, 2,000 leads and 10,000 emails, pipeline board and forecast; Enterprise $129 or $155, 10,000 leads and 50,000 emails; 14-day trial, no card; monthly costs 20% more",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omni-team",
+      "claim": "Five Omniscient seats cost $195, $295 or $645 a month billed yearly",
+      "status": "math",
+      "evidence": "5 x $39, 5 x $59, 5 x $129"
+    },
+    {
+      "id": "geneva-team",
+      "claim": "The six-person executive search firm in Geneva, its 3,000 candidates, 40 active clients, 200 breakfast guests, the 2021 lunch and the quoted sentences are made up",
+      "status": "example",
+      "evidence": "The post says the firm is made up in its second paragraph"
+    },
+    {
+      "id": "folk-limits",
+      "claim": "folk's monthly limits: Standard 500 find-emails, 2,000 AI fields, 1,500 Workflow Assistant and 2,000 messages per member; Premium 1,000, 5,000, 10,000 and 5,000",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (already in the post; also in blog/_src/folk-crm-pricing.md)"
+    },
+    {
+      "id": "folk-team-of-6",
+      "claim": "Six people on folk cost $144 a month on Standard, $288 on Premium and from $480 on Enterprise, billed yearly",
+      "status": "math",
+      "evidence": "6 x $24, 6 x $48, 6 x $80"
+    },
+    {
+      "id": "omni-team-of-6",
+      "claim": "Six Omniscient seats cost $234 on Growth or $354 on Pro a month, billed yearly",
+      "status": "math",
+      "evidence": "6 x $39, 6 x $59"
+    },
+    {
+      "id": "folk-gap-6",
+      "claim": "folk Premium costs $66 a month less than Omniscient Pro for six people",
+      "status": "math",
+      "evidence": "$354 - $288"
+    },
+    {
+      "id": "folk-team-of-5",
+      "claim": "Five people on folk cost $120 a month on Standard or $240 on Premium, billed yearly",
+      "status": "math",
+      "evidence": "5 x $24, 5 x $48"
+    },
+    {
+      "id": "import-shot",
+      "claim": "The import screenshot shows 312 rows found",
+      "status": "example",
+      "evidence": "Sample data in /assets/blog/folk-crm-alternatives/import.shot.html"
+    },
+    {
+      "id": "alternatives-count",
+      "claim": "The folk alternatives post compares 13 more CRMs",
+      "status": "math",
+      "evidence": "Counted from the 13 numbered headings in blog/_src/folk-crm-alternatives.md"
+    }
+  ]
+}

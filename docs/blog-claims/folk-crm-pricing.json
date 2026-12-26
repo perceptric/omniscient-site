@@ -1,0 +1,444 @@
+{
+  "evidence_scope": "Own pages of Attio, Close, Copper, folk, and tryomniscient.com/pricing",
+  "checked": "2026-12-26",
+  "claims": [
+    {
+      "id": "attio-prices",
+      "claim": "Attio: Free: $0/month, up to 3 seats; Plus: $40/month for the workspace with 1 seat, then $35/seat/month billed annually; or $50/month with 1 seat, then $44/seat/month billed monthly. Up to 10 seats; Pro: $100/month for the workspace with 1 seat, then $79/seat/month billed annually; or $125/month with 1 seat, then $99/seat/month billed monthly; Ultra: $1,000/month for the workspace with 5 seats, then $189/seat/month, billed annually only",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-trial",
+      "claim": "Attio: 14-day free trial of Pro on every new workspace; afterwards admins can choose any plan, including Free",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-1",
+      "claim": "Attio: Sequences and call intelligence start on Pro. The comparison table marks both as not included on Free and Plus.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-2",
+      "claim": "Attio: Custom objects start on Pro. Free and Plus are marked as not including them.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-3",
+      "claim": "Attio: Plus is for teams of up to 10; the comparison table lists 10 seats for Plus and no limit on Pro.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-4",
+      "claim": "Attio: SSO, SCIM and audit logs on Pro need the Governance add-on at $30 per seat a month, billed annually. They are included with Ultra.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-5",
+      "claim": "Attio: Extra workspace credits on paid plans start at $70 a month billed annually, or $85 billed monthly, for 5,000 credits.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-6",
+      "claim": "Attio: The Free plan stops at 3 users, 50,000 records and 3 objects.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-7",
+      "claim": "Attio: On Free, email sharing covers subject lines and metadata. Full, workspace-wide email sharing starts on Plus.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-8",
+      "claim": "Attio: Ultra is billed annually only and starts at $1,000 a month with 5 seats.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-9",
+      "claim": "Attio: The Free plan includes Ask Attio, automatic enrichment, workflows, and email and calendar sync.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-10",
+      "claim": "Attio: Every plan includes the Attio MCP server, which connects tools such as Claude and ChatGPT to the workspace.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-11",
+      "claim": "Attio: Records are built from your email and calendar on every plan, including Free.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-12",
+      "claim": "Attio: Venture-backed startups with up to 10 seats get 80% off annual Pro and credits in year one and 30% off in year two, if they apply within 90 days of creating the workspace.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-13",
+      "claim": "Attio: Plan upgrades are prorated and downgrades take effect at the next renewal.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-14",
+      "claim": "Attio: Ask Attio credits per user a month: 200 on Free, 1,000 on Plus, 3,000 on Pro, 5,000 on Ultra. Workspace credits: 250, 1,500, 10,000 and 20,000.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "close-prices",
+      "claim": "Close: Solo: $9/month billed annually or $19/month billed monthly, 1 user; Essentials: $35/user/month billed annually or $49/user/month billed monthly; Growth: $99/user/month billed annually or $109/user/month billed monthly; Scale: $139/user/month billed annually or $149/user/month billed monthly",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-trial",
+      "claim": "Close: 14-day free trial, no credit card required, with calling and AI credits included",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-1",
+      "claim": "Close: Solo is for 1 user only and holds up to 10,000 leads.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-2",
+      "claim": "Close: Workflows, which automate emails, SMS and next steps, start on Growth at $99/user/month billed annually.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-3",
+      "claim": "Close: The Power Dialer starts on Growth, and the Predictive Dialer starts on Scale at $139/user/month billed annually.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-4",
+      "claim": "Close: Calls, texts and phone numbers are billed on top of every plan.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-5",
+      "claim": "Close: Call Assistant, which transcribes and summarizes phone calls, costs $50/month per account plus $0.02 per recorded minute on every plan.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-6",
+      "claim": "Close: Included AI credits (500 on Solo, then 1,000, 1,500 and 2,000 per user a month) do not roll over.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-7",
+      "claim": "Close: Everyone in an organization is on the same paid plan.",
+      "status": "supported",
+      "evidence": "https://help.close.com/account-management/plans-and-billing"
+    },
+    {
+      "id": "close-8",
+      "claim": "Close: On annual plans, downgrades and cancellations wait until the end of the term.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-9",
+      "claim": "Close: Calling is built in on every plan, so there is no separate phone system to buy.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-10",
+      "claim": "Close: Users and leads are unlimited from Essentials.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-11",
+      "claim": "Close: Every plan includes the Chloe assistant and AI Agents.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-12",
+      "claim": "Close: Every plan can connect to AI tools such as ChatGPT and Claude through MCP.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-13",
+      "claim": "Close: Close moves standard data from HubSpot, Salesforce, Pipedrive and other CRMs for free.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-14",
+      "claim": "Close: New customers can get their first subscription payment back within 30 days.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "copper-prices",
+      "claim": "Copper: Basic: $23/seat/month billed annually or $29/seat/month billed monthly; Professional: $59/seat/month billed annually or $69/seat/month billed monthly; Business: $99/seat/month billed annually or $134/seat/month billed monthly",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-trial",
+      "claim": "Copper: 14-day free trial on every plan, no credit card required",
+      "status": "supported",
+      "evidence": "https://www.copper.com"
+    },
+    {
+      "id": "copper-1",
+      "claim": "Copper: Pipelines on Basic come without sales tracking, so Won and Lost statuses, deal totals by stage and win percentages start on Professional.",
+      "status": "supported",
+      "evidence": "https://support.copper.com/en/articles/9533612-working-with-new-pipelines"
+    },
+    {
+      "id": "copper-2",
+      "claim": "Copper: Contacts are capped at 2,500 on Basic and 15,000 on Professional, and unlimited on Business.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-3",
+      "claim": "Copper: Workflow automation, bulk email and reporting start on Professional.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-4",
+      "claim": "Copper: Email series, custom reports and multi-currency start on Business at $99/seat/month billed annually.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-5",
+      "claim": "Copper: Bulk email goes out through Gmail, so Gmail's daily sending limits apply.",
+      "status": "supported",
+      "evidence": "https://support.copper.com/en/articles/8823288-sending-bulk-emails"
+    },
+    {
+      "id": "copper-6",
+      "claim": "Copper: Personal onboarding is for eligible Business and Professional accounts on annual billing.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-7",
+      "claim": "Copper: Listed prices leave out taxes and fees.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-8",
+      "claim": "Copper: Copper works inside Gmail and Google Calendar through a Chrome extension on every plan.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-9",
+      "claim": "Copper: Google contacts sync on every plan, so people you email are captured.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-10",
+      "claim": "Copper: Task automation is included on every plan.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-11",
+      "claim": "Copper: LinkedIn contacts can be added in one click on every plan.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "copper-12",
+      "claim": "Copper: Business removes the contact limit.",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "folk-prices",
+      "claim": "folk: Standard: $24/user/month billed yearly ($288 for the year) or $30/user/month billed monthly; Premium: $48/user/month billed yearly ($576 for the year) or $60/user/month billed monthly; Enterprise: From $80/user/month, annual billing only",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-trial",
+      "claim": "folk: 14-day free trial with the premium features, no credit card",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-1",
+      "claim": "folk: Email sequences start on Premium, $48/user/month billed yearly. The table marks them as not included on Standard.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-2",
+      "claim": "folk: Deals and other custom objects start on Premium. Standard has pipeline views of contacts, but the table marks deal objects as not included.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-3",
+      "claim": "folk: API access and Zapier and Make connections start on Premium. The table marks both as not included on Standard.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-4",
+      "claim": "folk: Standard shows the last 30 interactions per contact. Premium and Enterprise show the full history.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-5",
+      "claim": "folk: Dashboards start on Premium. The table marks them as not included on Standard.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-6",
+      "claim": "folk: Standard lets each member sync 1 account and Premium lets each member sync 5. A WhatsApp account counts as one.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-7",
+      "claim": "folk: Group-level permissions and hiding sensitive interactions start on Enterprise, from $80/user/month with annual billing only.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-8",
+      "claim": "folk: If you do not upgrade when the 2-week trial ends, folk blocks the account. You can ask for one more week.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-9",
+      "claim": "folk: Contacts are unlimited on every plan.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-10",
+      "claim": "folk: The folkX Chrome extension saves contacts from LinkedIn, Gmail and any website, on every plan.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-11",
+      "claim": "folk: Email, calendar and WhatsApp sync is included from Standard.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-12",
+      "claim": "folk: Every plan includes call recording from the mobile app, with a transcript and summary.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-13",
+      "claim": "folk: Every plan includes MCP access, so Claude and ChatGPT can search and update the workspace.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-14",
+      "claim": "folk: From Premium, folk’s team imports your data from your current CRM.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "omni-plans",
+      "claim": "Omniscient: Growth $39 billed yearly or $47 monthly, 100 new leads and 5,000 emails a month; Pro $59 or $71, 2,000 leads and 10,000 emails, pipeline board and forecast; Enterprise $129 or $155, 10,000 leads and 50,000 emails; 14-day trial, no card; monthly costs 20% more",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omni-team",
+      "claim": "Five Omniscient seats cost $195, $295 or $645 a month billed yearly",
+      "status": "math",
+      "evidence": "5 x $39, 5 x $59, 5 x $129"
+    },
+    {
+      "id": "folk-limits",
+      "claim": "Standard: 500 email finds, 2,000 AI fields, 1,500 Workflow Assistant runs, 2,000 messages per member, 1 custom domain. Premium: 1,000, 5,000, 10,000, 5,000 and 3 domains",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (read December 1, docs/blog-checks.md)"
+    },
+    {
+      "id": "folk-team-of-5",
+      "claim": "Five users: Standard $120 a month or $1,440 a year, $150 monthly; Premium $240 or $2,880, $300 monthly; Enterprise from $400; yearly saves $360 and $720",
+      "status": "math",
+      "evidence": "5 x 24, 5 x 30, 5 x 48, 5 x 60, 5 x 80, x 12; (150 - 120) x 12; (300 - 240) x 12"
+    },
+    {
+      "id": "folk-team-of-3",
+      "claim": "Three users: Standard $72 a month or $864 a year; Premium $144 or $1,728; Enterprise from $240; Premium costs $72 a month or $864 a year more",
+      "status": "math",
+      "evidence": "3 x 24, 3 x 48, 3 x 80, x 12"
+    },
+    {
+      "id": "folk-client-fee",
+      "claim": "One $6,000 campaign plan covers more than three years of Premium",
+      "status": "example",
+      "evidence": "Made-up fee for the made-up Boston firm; 6,000 / 1,728 = 3.5"
+    },
+    {
+      "id": "folk-emails",
+      "claim": "The firm sends 40 emails a week",
+      "status": "example",
+      "evidence": "Made up; well under 2,000 messages per member a month"
+    },
+    {
+      "id": "boston",
+      "claim": "Three-person fundraising consultancy in Boston",
+      "status": "example",
+      "evidence": "Made up; the post says so in the intro"
+    },
+    {
+      "id": "others-team-of-5",
+      "claim": "Five seats: Attio $180 and $416, Copper $115 and $295, Close $175 and $495",
+      "status": "math",
+      "evidence": "40 + 4 x 35, 100 + 4 x 79, 5 x 23, 5 x 59, 5 x 35, 5 x 99"
+    },
+    {
+      "id": "omni-team-of-3",
+      "claim": "Three Omniscient seats cost $117, $177 or $387",
+      "status": "math",
+      "evidence": "3 x 39, 3 x 59, 3 x 129"
+    },
+    {
+      "id": "folk-alternatives",
+      "claim": "The folk alternatives post compares it with 12 other CRMs",
+      "status": "supported",
+      "evidence": "blog/_src/folk-crm-alternatives.md, see docs/blog-checks.md"
+    }
+  ]
+}

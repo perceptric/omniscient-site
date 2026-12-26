@@ -1,0 +1,390 @@
+{
+  "evidence_scope": "Own pages of Attio, HubSpot, Lightfield, Monaco, and tryomniscient.com/pricing",
+  "checked": "2026-12-26",
+  "claims": [
+    {
+      "id": "attio-prices",
+      "claim": "Attio: Free: $0/month, up to 3 seats; Plus: $40/month for the workspace with 1 seat, then $35/seat/month billed annually; or $50/month with 1 seat, then $44/seat/month billed monthly. Up to 10 seats; Pro: $100/month for the workspace with 1 seat, then $79/seat/month billed annually; or $125/month with 1 seat, then $99/seat/month billed monthly; Ultra: $1,000/month for the workspace with 5 seats, then $189/seat/month, billed annually only",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-trial",
+      "claim": "Attio: 14-day free trial of Pro on every new workspace; afterwards admins can choose any plan, including Free",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-1",
+      "claim": "Attio: Sequences and call intelligence start on Pro. The comparison table marks both as not included on Free and Plus.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-2",
+      "claim": "Attio: Custom objects start on Pro. Free and Plus are marked as not including them.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-3",
+      "claim": "Attio: Plus is for teams of up to 10; the comparison table lists 10 seats for Plus and no limit on Pro.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-4",
+      "claim": "Attio: SSO, SCIM and audit logs on Pro need the Governance add-on at $30 per seat a month, billed annually. They are included with Ultra.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-5",
+      "claim": "Attio: Extra workspace credits on paid plans start at $70 a month billed annually, or $85 billed monthly, for 5,000 credits.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-6",
+      "claim": "Attio: The Free plan stops at 3 users, 50,000 records and 3 objects.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-7",
+      "claim": "Attio: On Free, email sharing covers subject lines and metadata. Full, workspace-wide email sharing starts on Plus.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-8",
+      "claim": "Attio: Ultra is billed annually only and starts at $1,000 a month with 5 seats.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-9",
+      "claim": "Attio: The Free plan includes Ask Attio, automatic enrichment, workflows, and email and calendar sync.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-10",
+      "claim": "Attio: Every plan includes the Attio MCP server, which connects tools such as Claude and ChatGPT to the workspace.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-11",
+      "claim": "Attio: Records are built from your email and calendar on every plan, including Free.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-12",
+      "claim": "Attio: Venture-backed startups with up to 10 seats get 80% off annual Pro and credits in year one and 30% off in year two, if they apply within 90 days of creating the workspace.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-13",
+      "claim": "Attio: Plan upgrades are prorated and downgrades take effect at the next renewal.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-14",
+      "claim": "Attio: Ask Attio credits per user a month: 200 on Free, 1,000 on Plus, 3,000 on Pro, 5,000 on Ultra. Workspace credits: 250, 1,500, 10,000 and 20,000.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "hubspot-prices",
+      "claim": "HubSpot: Free: $0/month, up to 2 users; Starter: from $20/seat/month, with lower prices for new customers; Professional: $90 to $100/seat/month by how you pay, plus $1,500 one-time onboarding; Enterprise: from $150/seat/month, plus $3,500 one-time onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-1",
+      "claim": "HubSpot: Sequences need Sales Hub or Service Hub Professional or Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-2",
+      "claim": "HubSpot: The forecast tool needs Sales Hub or Service Hub Professional or Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/forecast/set-up-the-forecast-tool"
+    },
+    {
+      "id": "hubspot-3",
+      "claim": "HubSpot: Each sequence holds up to 10 email templates.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-4",
+      "claim": "HubSpot: You can't reduce the number of seats you bought until your next renewal date.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/manage-seats"
+    },
+    {
+      "id": "hubspot-5",
+      "claim": "HubSpot: Unused HubSpot Credits expire at the end of each usage period and don't roll over.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing"
+    },
+    {
+      "id": "hubspot-6",
+      "claim": "HubSpot: Professional requires a $1,500 one-time onboarding fee.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-7",
+      "claim": "HubSpot: The free plan covers up to 2 users.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-8",
+      "claim": "HubSpot: View-only seats are free and unlimited on Starter, Professional and Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/manage-seats"
+    },
+    {
+      "id": "hubspot-9",
+      "claim": "HubSpot: Sequences stop on their own when a contact replies or books a meeting.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-10",
+      "claim": "HubSpot: Sales and marketing run on one database.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-11",
+      "claim": "HubSpot: There is a free plan at $0.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "lightfield-prices",
+      "claim": "Lightfield: Growth: Price not shown, contact sales; billed annually. Up to 20 seats; Enterprise: Price not shown, contact sales; billed annually. 21+ seats; Extra capture seat: $200/month per capture seat, billed annually",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-trial",
+      "claim": "Lightfield: No trial was found on the saved pricing page",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-1",
+      "claim": "Lightfield: Growth and Enterprise are both sold through Talk to sales, and the page points buyers to a call to choose a pricing model.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-2",
+      "claim": "Lightfield: Growth is billed annually, with up to 20 seats and up to 750,000 records.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-3",
+      "claim": "Lightfield: An additional capture seat costs $200 a month, billed annually.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-4",
+      "claim": "Lightfield: Email and meeting sync, recording and automatic record updates are for users with a capture seat.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-5",
+      "claim": "Lightfield: Customers who go over their credits without a cap are billed at a pre-agreed overage rate.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-6",
+      "claim": "Lightfield: Unused workspace credits do not carry over at year end.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-7",
+      "claim": "Lightfield: Custom roles and permissions by object and record, and audit logs, are listed on Enterprise, which is for 21+ seats.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-8",
+      "claim": "Lightfield: Bi-directional CRM sync and custom integrations are listed on Enterprise.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-9",
+      "claim": "Lightfield: One platform takes the place of a CRM, call recorder, sequencer and enrichment tools.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-10",
+      "claim": "Lightfield: Growth includes email and LinkedIn sequences, prospecting, list building and enrichment.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-11",
+      "claim": "Lightfield: Growth captures email and Slack, records meetings and suggests record updates.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-12",
+      "claim": "Lightfield: Workspace members on Growth and Enterprise get viewer seats, which can view records and query them in Chat.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-13",
+      "claim": "Lightfield: Credits are pooled across the workspace, and you can put a hard cap on usage.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "monaco-prices",
+      "claim": "Monaco: Upfront commit: $10,000 in one payment at signature, for 1,000,000 credits at one cent each. No seat fees and no platform fee; After the credits: Monthly usage billing for what you use; no typical monthly figure is given",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-trial",
+      "claim": "Monaco: No trial was found on the saved pages; the call to action is Request demo",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-1",
+      "claim": "Monaco: Monaco starts with a $10,000 upfront commitment.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-2",
+      "claim": "Monaco: The $10,000 is one payment, due at signature.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-3",
+      "claim": "Monaco: For most customers the $10,000 covers roughly the first three months.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-4",
+      "claim": "Monaco: When the credits run out, billing moves to monthly usage and nothing pauses.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-5",
+      "claim": "Monaco: Cost depends on the size of your target market, the signals you run and the outbound you send.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-6",
+      "claim": "Monaco: Building the target account list, signals and agents all draw from the same credit balance.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-7",
+      "claim": "Monaco: Monaco gives a cost estimate for your motion on a call.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-8",
+      "claim": "Monaco: There are no seat fees or platform fee, and users and agents are unlimited.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-9",
+      "claim": "Monaco: Target accounts and buyers are built for you and ready on day 1.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-10",
+      "claim": "Monaco: A forward-deployed account executive helps build and run the motion.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-11",
+      "claim": "Monaco: Spend is broken down by category inside the product in near real time.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-12",
+      "claim": "Monaco: The database, signals, sequences, pipeline tracking and call recording are in one platform.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/"
+    },
+    {
+      "id": "monaco-13",
+      "claim": "Monaco: Emails, calls, meeting recordings and messages are captured and summarized automatically.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/"
+    },
+    {
+      "id": "omni-plans",
+      "claim": "Omniscient: Growth $39 billed yearly or $47 monthly, 100 new leads and 5,000 emails a month; Pro $59 or $71, 2,000 leads and 10,000 emails, pipeline board and forecast; Enterprise $129 or $155, 10,000 leads and 50,000 emails; 14-day trial, no card; monthly costs 20% more",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omni-team",
+      "claim": "Five Omniscient seats cost $195, $295 or $645 a month billed yearly",
+      "status": "math",
+      "evidence": "5 x $39, 5 x $59, 5 x $129"
+    },
+    {
+      "id": "team",
+      "claim": "The San Diego startup: two founders and two engineers selling parts tracking to boat builders, its Rhode Island prospect and its East Coast buyer with 20 to 200 staff",
+      "status": "example",
+      "evidence": "Made up; the intro says so"
+    },
+    {
+      "id": "monaco-month",
+      "claim": "$10,000 over about three months is roughly $3,300 a month",
+      "status": "math",
+      "evidence": "$10,000 / 3 = $3,333, our arithmetic (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "omni-year-team-of-5",
+      "claim": "Five Omniscient seats for a year cost $2,340, $3,540 or $7,740 billed yearly",
+      "status": "math",
+      "evidence": "12 x $195, 12 x $295, 12 x $645"
+    },
+    {
+      "id": "omni-year-team-of-4",
+      "claim": "Four Omniscient seats for a year cost $1,872 on Growth or $2,832 on Pro",
+      "status": "math",
+      "evidence": "4 x $39 x 12, 4 x $59 x 12"
+    }
+  ]
+}

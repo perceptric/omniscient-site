@@ -1,0 +1,138 @@
+{
+  "evidence_scope": "Own pages of Monaco, and tryomniscient.com/pricing",
+  "checked": "2026-12-26",
+  "claims": [
+    {
+      "id": "monaco-prices",
+      "claim": "Monaco: Upfront commit: $10,000 in one payment at signature, for 1,000,000 credits at one cent each. No seat fees and no platform fee; After the credits: Monthly usage billing for what you use; no typical monthly figure is given",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-trial",
+      "claim": "Monaco: No trial was found on the saved pages; the call to action is Request demo",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-1",
+      "claim": "Monaco: Monaco starts with a $10,000 upfront commitment.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-2",
+      "claim": "Monaco: The $10,000 is one payment, due at signature.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-3",
+      "claim": "Monaco: For most customers the $10,000 covers roughly the first three months.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-4",
+      "claim": "Monaco: When the credits run out, billing moves to monthly usage and nothing pauses.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-5",
+      "claim": "Monaco: Cost depends on the size of your target market, the signals you run and the outbound you send.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-6",
+      "claim": "Monaco: Building the target account list, signals and agents all draw from the same credit balance.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-7",
+      "claim": "Monaco: Monaco gives a cost estimate for your motion on a call.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-8",
+      "claim": "Monaco: There are no seat fees or platform fee, and users and agents are unlimited.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-9",
+      "claim": "Monaco: Target accounts and buyers are built for you and ready on day 1.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-10",
+      "claim": "Monaco: A forward-deployed account executive helps build and run the motion.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-11",
+      "claim": "Monaco: Spend is broken down by category inside the product in near real time.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-12",
+      "claim": "Monaco: The database, signals, sequences, pipeline tracking and call recording are in one platform.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/"
+    },
+    {
+      "id": "monaco-13",
+      "claim": "Monaco: Emails, calls, meeting recordings and messages are captured and summarized automatically.",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/"
+    },
+    {
+      "id": "omni-plans",
+      "claim": "Omniscient: Growth $39 billed yearly or $47 monthly, 100 new leads and 5,000 emails a month; Pro $59 or $71, 2,000 leads and 10,000 emails, pipeline board and forecast; Enterprise $129 or $155, 10,000 leads and 50,000 emails; 14-day trial, no card; monthly costs 20% more",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omni-team",
+      "claim": "Five Omniscient seats cost $195, $295 or $645 a month billed yearly",
+      "status": "math",
+      "evidence": "5 x $39, 5 x $59, 5 x $129"
+    },
+    {
+      "id": "omni-team-of-3",
+      "claim": "Three Omniscient seats cost $117, $177 or $387 a month billed yearly; Pro is $2,124 a year, or $213 a month on monthly billing",
+      "status": "math",
+      "evidence": "3 x $39, 3 x $59, 3 x $129, 12 x $177, 3 x $71"
+    },
+    {
+      "id": "omni-year-of-5",
+      "claim": "A year for five on Omniscient costs $2,340, $3,540 or $7,740",
+      "status": "math",
+      "evidence": "12 x $195, 12 x $295, 12 x $645"
+    },
+    {
+      "id": "monaco-credits",
+      "claim": "Monaco's $10,000 buys 1,000,000 credits at one cent",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "example-miami",
+      "claim": "The made-up Miami startup's customers pay $400 a month, or $4,800 a year, so $10,000 is a little over two of them; its buyers have 20 or more staff",
+      "status": "example",
+      "evidence": "Made-up price for the example; 12 x $400, $10,000 / $4,800 = 2.08"
+    },
+    {
+      "id": "monaco-month",
+      "claim": "Monaco's $10,000 over roughly three months is about $3,300 a month",
+      "status": "math",
+      "evidence": "$10,000 / 3 = $3,333"
+    }
+  ]
+}

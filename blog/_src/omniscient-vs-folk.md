@@ -5,24 +5,26 @@ target_keyword: "omniscient vs folk"
 meta_description: "Omniscient vs folk for 2027, in plain words: contact capture, AI, email, plans and switching, so you can see which CRM fits the way your team likes to sell."
 type: versus
 topic: crm
-updated: 2026-12-20
+updated: 2026-12-26
 read_minutes: 10
 summary: "A friendly look at Omniscient vs folk side by side: contact capture, AI, email, plans and switching, with December 2026 prices from both."
 ---
 
 # Omniscient vs folk: Which CRM Is Best for You? (2027)
 
-If you're weighing Omniscient vs folk, here's some good news: both save your team from typing contacts into a spreadsheet. Each one pulls people and conversations in from the tools you already use. A feature list rarely shows how much of the sales work each CRM does after a contact is saved, or what that costs as your team grows, so that's what this guide looks at.
+Some businesses run on who you know. If a deal can start with a WhatsApp message from someone you had lunch with in 2021, the Omniscient vs folk question deserves a careful look, because folk was made for that kind of selling.
 
-folk is a CRM for relationship-driven sales, built around capturing your network from LinkedIn, email and WhatsApp. Omniscient is an agentic CRM where Otto, its built-in agent, does the busy work from the first lead to the closed deal. Below, you'll find contact capture, AI, email, pricing and switching side by side, written for founders, agencies, SDRs (sales reps who book first meetings) and account executives.
+Our example is a six-person executive search firm in Geneva. They find senior leaders for companies, so they need to stay close to candidates and to the companies that hire them. The firm is made up, and the prices and limits it meets are real.
 
-Pick the one that fits how you sell, and your team can spend less time on admin and more time with buyers. 🚀
+By the end, you'll know which CRM suits your network, which plan you'd really need and what it costs for your team. 🚀
 
-**folk is the better fit for teams whose deals start from their network and messaging apps, and Omniscient is the better fit for teams that want one agentic CRM for the whole sales motion, with Otto doing the busy work.**
+**folk is the better fit for teams whose deals start from their network and messaging apps, and Omniscient is the better fit for teams that need to find new clients and keep every deal up to date from calls and emails.**
 
-- Pick folk if your deals start on LinkedIn and WhatsApp and you want a simple, friendly place to keep those contacts.
-- Pick Omniscient if you want one CRM that runs your whole sales motion from day one, from finding leads to closing deals.
-- Not sure yet? It's fine to run both for a few weeks, since Omniscient works beside your current CRM.
+- Pick folk if you already know most of the people you'll do business with this year.
+- Pick Omniscient if you don't, and you'd like an agent to find them and write up what they say.
+- Still torn? Omniscient works beside your current CRM, so you can keep folk open while you test it.
+
+Omniscient has no bulk marketing email, so a newsletter to your whole network would stay in folk or another tool.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
@@ -32,50 +34,46 @@ folk | folk.app | A CRM for relationship-driven sales, with LinkedIn and WhatsAp
 
 ## Where folk shines
 
-folk is great at turning your network into a pipeline. Its Chrome extension, folkX, saves people from LinkedIn, Gmail and any website in one click. Then email, calendar and WhatsApp sync fill in each contact's history for you.
+A recruiter finds a promising finance chief on LinkedIn. With folk's Chrome extension, folkX, she saves him in one click and adds him to a group. When they start chatting on WhatsApp, those messages show up on his contact as well. A colleague can open his page next spring and see who in the firm knows him best.
 
 ![folk homepage](tool:folk.app)
 
-Here's how [folk's plans](https://www.folk.app/pricing) work:
+You get a lot of that on the first of [folk's plans](https://www.folk.app/pricing):
 
-- Every plan has pipeline views, email campaigns, contact enrichment, AI fields, AI assistants and the LinkedIn extension.
-- Email, calendar and WhatsApp sync come on every plan. WhatsApp logs your direct chats from the last 12 months on each contact.
-- Phone call recording comes on every plan. You call from the mobile app, and folk records, transcribes and summarizes the call.
+- Every plan has pipeline views, email campaigns, contact enrichment, AI fields and assistants, plus unlimited contacts.
+- Email, calendar and WhatsApp sync are on every plan. WhatsApp brings your direct chats onto each contact.
+- You can record phone calls from the mobile app on any plan, and folk writes the transcript and summary.
 - Premium adds deals and custom objects, email sequences, dashboards, workspace roles, the API and Zapier and Make apps.
 
 ![A folk sales pipeline board with Demo booked and In discussion columns, contact cards with company, tags and owner, and Add people, Email all and Enrich all buttons](/assets/blog/folk-crm-review/folk-pipeline.webp "A folk pipeline board. Image: folk help center")
 
-folk is where we'd point an agency or a founder who sells through their network. Its assistants research a company and fill in key fields. They also flag a conversation that has gone quiet, with a reply drafted in your tone, and recap recent interactions on any contact. If you'd like a closer look, our [folk CRM review](/blog/folk-crm-review/) covers each one in more detail.
+Check the sync limit before you choose Standard. Each person can connect one account there, and WhatsApp counts as one. So a recruiter who uses both has to pick between email and WhatsApp. Premium raises that to five.
+
+folk's assistants help with the part of networking that slips. They research a company, point out a conversation that has gone quiet and draft a reply in your tone. Our [folk CRM review](/blog/folk-crm-review/) shows each one in more detail.
 
 ## Where Omniscient shines
 
-Omniscient is one agentic CRM for the whole sales motion, from finding the next customer to closing the deal and keeping the account. Otto, its built-in agent, does the busy work at every step. All of it runs on Omniscience, a shared memory of every customer conversation. Otto works through skills, which are fixed playbooks for each job, so answers stay accurate and consistent.
+For a firm that lives on its network, a few things may be missing. Omniscient has no phone dialer and no bulk marketing email. Growth comes without the pipeline board and forecast, which start on Pro, and deal reviews are an Enterprise feature. It has also been around for less time than most CRMs, so its track record is shorter.
 
 ![Omniscient homepage](tool:tryomniscient.com)
 
-Here's what that looks like from the first lead to the closed deal:
+It's the stronger choice when your own contacts run out. Omniscient is one agentic CRM for the whole sales motion, and Otto, its built-in agent, can start from a stranger. Suppose the Geneva firm wants to do more work with medical device companies, where it knows almost no one. A partner asks for "HR directors at Swiss medical device companies." Otto returns names and verified work emails, and she saves the ones worth writing to.
 
-- **Find customers:** Describe your buyer, and Otto builds a lead list with work emails, finds the right people at a company or finds companies like your best customers. Leads save on your click.
-- **Capture everything:** Gmail, Outlook, your calendar and call notes from Zoom, Google Meet and Teams land on the right person, company and deal. Duplicates merge with their full history.
-- **Engage and meet:** Replies waiting on you rise to the top, and Otto drafts follow-ups you send from your own inbox. Each meeting gets a prep brief before it and notes after it.
-- **Manage the pipeline:** Accounts, contacts, opportunities and custom objects, a pipeline board and forecast, and fields Otto fills with proof for you to accept.
-- **Run the business:** Ask anything and get an answer with the quote and date behind each fact. On Enterprise, you also get AI deal reviews from calls.
-
-If you send bulk email to a list, folk is the better pick, since Omniscient has no bulk sends. Omniscient is also a newer product with a shorter track record.
+A month later, one of those directors agrees to a video call. On Pro, a one-page brief is waiting beforehand. After the call, the notes and action items are on the deal. When another partner takes over, he can ask what the client said about relocation and read the answer in the client's own words, with the date.
 
 ## Omniscient vs folk feature by feature
 
-Here's how the two compare at a glance. [folk's plans](https://www.folk.app/pricing) cover its side in more detail.
+The rows on LinkedIn capture and deals are the ones to read twice. The first shows folk at its best, and the second may decide your folk plan for you. [folk's plans](https://www.folk.app/pricing) cover its side in more detail.
 
 | | folk | Omniscient |
 |---|---|---|
-| Email and calendar sync | Gmail and Outlook on every plan, 1 synced account per member on Standard and 5 on Premium | Gmail, Outlook and your calendar |
+| Email and calendar sync | Gmail, Outlook and WhatsApp on every plan, 1 synced account per member on Standard and 5 on Premium | Gmail, Outlook and your calendar |
 | Capture from LinkedIn | folkX saves profiles from LinkedIn, Gmail and any site in one click | The Chrome extension saves the profile you're on when you click |
-| Messaging apps | WhatsApp sync on every plan | Email and meetings |
+| Finding new people | folkX saves the people you come across, and email finds come with a monthly limit | Lead lists with work emails from a plain description, 100 a month per seat on Growth |
 | Call notes | Phone call recording from the mobile app on every plan | Notes, action items and transcripts from Meet, Zoom and Teams |
 | Sends email | Campaigns on every plan, sequences from Premium | Otto drafts and you send from your own inbox, and workflows send emails from your team's templates |
 | Deals and custom objects | From Premium | Opportunities, custom objects and fields in the data model |
-| Reports | Dashboards from Premium | Pipeline board, forecast and dashboards from a sentence |
+| Reports | Dashboards from Premium | Dashboards from a sentence, with the pipeline board and forecast from Pro |
 | AI | AI fields and assistants with monthly limits by plan | Otto in the seat price, with the quote and date behind each fact |
 | Agent access | MCP on every plan, the API from Premium | MCP server for Claude, ChatGPT and Cursor, and a REST API with webhooks |
 
@@ -83,19 +81,17 @@ Here's how the two compare at a glance. [folk's plans](https://www.folk.app/pric
 
 ## How each CRM keeps contacts up to date
 
-folk builds each contact from the places you talk. Synced email, calendar and WhatsApp accounts log interactions. Relationship intelligence shows each contact's last interaction and who on your team knows them best, and AI fields fill custom fields from a prompt. On Standard, each contact shows its last 30 interactions, and Premium keeps the full history.
+In executive search, you might speak to the same person for years before there's a role to offer. folk logs those emails, meetings and WhatsApp chats on the contact and shows when you last spoke. AI fields can fill in details from a prompt, such as the languages someone works in. Standard shows only the last 30 interactions, though. With a candidate you've known for five years, the early conversations drop out of view, and you'd need Premium to see them.
 
 ![folk's Past interactions panel showing a synced WhatsApp conversation with Maria Acosta, message by message with times](/assets/blog/folk-crm-review/folk-whatsapp.webp "WhatsApp chats logged on a contact. Image: folk help center")
 
-Omniscient saves each email, meeting and transcript to the right company, person and deal. After a call, Otto suggests stage, amount and next step changes, each with the quote it came from. You accept or skip each one, and nothing changes until you do, so you stay in control.
+Omniscient pays closest attention to the deal. If a client says, "The board wants someone in place by September, and the budget has gone up," Otto suggests a new close date and next step with that line beside them. The partner checks each one and accepts it or skips it. The record doesn't change by itself.
 
 ![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
 
 ## AI in folk and Omniscient
 
-This is where the two differ most. folk's AI is a set of assistants and AI fields, and each has a monthly limit by plan. Omniscient's AI is Otto, who reads the same shared memory that every step of the sales motion runs on.
-
-Here's how folk's monthly limits grow with each plan:
+folk splits its AI into small helpers, and each has a monthly allowance. The table is worth a look before you hand them a big job:
 
 | folk plan | Find emails | AI fields | Workflow Assistant | Messages per member |
 |---|---|---|---|---|
@@ -103,35 +99,25 @@ Here's how folk's monthly limits grow with each plan:
 | Premium | 1,000 | 5,000 | 10,000 | 5,000 |
 | Enterprise | Custom | Custom | Custom | Custom |
 
+Say the firm wants AI to fill one field for each of its 3,000 candidates. Ask folk whether the AI field limit is shared by the whole team, because that decides if Standard is enough.
+
 ![The folk assistants page with the Follow-up assistant, marked Active, and the Research assistant, each with a short description](/assets/blog/folk-crm-review/folk-assistants.webp "folk assistants. Image: folk help center")
 
-[Omniscience](/product/omniscience/) puts every email, call, meeting and note in one place that Otto can read. When you ask what Pallet Cloud said about pricing, the answer draws on the whole account, and each fact shows its quote and the date it was said. Claude, ChatGPT or Cursor can read the same memory through the [MCP server](/product/mcp/), which lets outside AI tools connect to it.
+Omniscient has one agent, and its use is part of the seat price. Otto reads [Omniscience](/product/omniscience/), where the firm's emails, calls, meetings and notes sit together, so you can ask about a client without knowing which partner spoke to them. If you prefer to ask from Claude, ChatGPT or Cursor, connect the [MCP server](/product/mcp/), which lets outside AI tools read the same memory. folk has MCP on every plan too.
 
-Otto answers through [skills](/product/skills/), which are fixed steps for one job in the Agent Skills format. You can pick one with / in Ask, or let Otto pick the right one. These come ready to use:
-
-| Skill | What you get |
-|---|---|
-| Find leads | A lead list with work emails from a short description of your buyer |
-| Research an account | What your emails, calls and notes say about a company, with the source of each fact |
-| Prep a meeting | A brief on who's coming and what's still open |
-| Wrap up a call | Notes, action items and suggested deal updates, each with its quote |
-| Review the pipeline | Deals that need attention and why |
-
-Owners and admins write Workspace skills, and each person can add Personal skills. Otto also reads your [Knowledge](/product/knowledge/), such as pricing and your playbook. The CRM's AI comes with each seat, so you have one number to plan around.
+To get the same kind of answer every time, use a [skill](/product/skills/). It's a short set of instructions for one job, and Omniscient includes several, such as preparing for a meeting or wrapping up a call. The Geneva firm could write a "client intake" skill that always notes the role, the salary range and who decides. Search fees and terms belong in [Knowledge](/product/knowledge/), so Otto doesn't guess at them in a draft.
 
 ## Email sending: where folk shines
 
-folk sends email from inside the CRM, to one contact or a whole group, and it does this well. Messages come on every plan, and campaign analytics track opens, clicks, replies and bounces. You can also authenticate your own sending domains, which helps your emails reach the inbox. Email sequences start on Premium.
+folk is the one to use when many people should hear from you at once. The firm could invite 200 finance leaders to a breakfast from inside the CRM, then see who opened, clicked or replied. Campaigns like that are on every plan. You can also verify your own sending domain, which helps your emails reach the inbox. Follow-ups that go out by themselves are called sequences, and they start on Premium.
 
 ![A folk email sequence step with a Wait 3 days delay, a From sender, 3 recipients sent one by one, templates and a Stop if replies toggle](/assets/blog/folk-crm-review/folk-sequence.webp "Building an email sequence. Image: folk help center")
 
-Omniscient reads your Gmail or Outlook mailbox to fill in records. Replies waiting on you rise to the top. Otto drafts the next email from the thread, and it goes out from your own account when you click Send.
-
-[Workflows](/product/workflows/) start on events like a stage change or a booked meeting, then send emails from your team's own templates, wait, branch or post Slack alerts. If you want to send campaigns to a whole group at once, folk is the better pick.
+With Omniscient, email starts from what's happening on a deal. The client who wrote back overnight is at the top of your list, and Otto has a draft ready for you to edit and send. [Workflows](/product/workflows/) take care of the routine ones. When a deal moves to a new stage, a workflow can send one of your templates, wait a few days or post an alert in Slack. For the breakfast invitation, folk is the better tool.
 
 ## Omniscient vs folk pricing
 
-folk charges per user, with a 20% saving for yearly billing. Omniscient charges per seat, and monthly billing costs 20% more.
+folk costs less at each step, and the gap is smaller than it first looks once you pick the plan you need. folk's monthly billing costs $30 a user on Standard and $60 on Premium. Omniscient's costs 20% more than its yearly price.
 
 ```callout
 Prices are from each vendor's site in December 2026.
@@ -148,18 +134,17 @@ Prices are from each vendor's site in December 2026.
 
 ![folk and Omniscient prices a month, billed yearly](pricing.svg)
 
-For a team of 5 on yearly billing, folk Standard comes to $120 a month and folk Premium to $240. Omniscient Growth comes to $195, Omniscient Pro to $295 and Omniscient Enterprise to $645.
+For six people on yearly billing, folk is $144 a month on Standard and $288 on Premium. Omniscient is $234 on Growth and $354 on Pro. The chart shows the same plans for a team of five:
 
 ![What a team of 5 pays a month, billed yearly](team-cost.svg)
 
-Two things tend to move the bill more than the headline price:
+Standard probably won't last long in Geneva. The firm wants each search tracked as a deal, and most of its recruiters use both email and WhatsApp. That makes Premium the fair comparison, at $66 a month less than Omniscient Pro. Our [folk pricing guide](/blog/folk-crm-pricing/) walks through each plan, and [Omniscient's pricing](/pricing/) has the details for the other side.
 
-- On folk, deals, sequences, dashboards and the API start on Premium, so it helps to price folk at Premium if you need any of them. Our [folk pricing guide](/blog/folk-crm-pricing/) walks through each plan.
-- On Omniscient, the forecast starts on Pro, deal reviews come with Enterprise, and every seat includes the CRM's AI. See [Omniscient's pricing](/pricing/) for every plan.
+One more cost matters if your work is confidential. On folk, limiting who sees a group of contacts and hiding sensitive interactions start on Enterprise. That's from $480 a month for six people, with yearly billing only. Ask both companies to show you their privacy settings before you add a confidential search.
 
 ## Moving from folk to Omniscient
 
-You don't have to switch in one go, which takes a lot of pressure off. Omniscient runs beside your current CRM, so you can compare both on real deals first.
+Start by deciding what counts as a contact worth moving. A search firm may have thousands of candidates in folk and only 40 active clients. You could bring over the clients first and leave the candidates where they are for now.
 
 ![Omniscient's Import people from CSV dialog with 312 rows found, each column matched to a field: Full name to Name, Email to Email (required), Job title to Title, Phone to Phone and Company to Skip, with an Import 312 rows button](/assets/blog/folk-crm-alternatives/import.shot.html)
 
@@ -170,44 +155,45 @@ You don't have to switch in one go, which takes a lot of pressure off. Omniscien
 4. Add your Knowledge: Add your pricing, playbook and product facts, so Otto uses them in answers and drafts.
 ```
 
+Email is a required column in the import. Contacts you only know from LinkedIn or WhatsApp may not have one, so look for the gaps in your file first.
+
 ## Which one should you choose
 
-There's no wrong answer here. The choice comes down to where your deals start, and how much of the sales motion you'd like the CRM to run for you.
+We'd choose folk Premium for the Geneva firm. Its business depends on people it already knows, many of them on WhatsApp, and folk keeps those relationships warm for less money. The answer changes if the partners set a goal of winning clients in a new industry. Then their network can't help much, and Omniscient Pro would earn the extra $66.
 
 Choose folk if:
 
-- Your deals start on LinkedIn and WhatsApp, and you want one click to save each contact.
-- You send campaigns to a whole group from inside the CRM.
-- You want to record phone calls from a mobile app.
+- Your best contacts are on LinkedIn and WhatsApp.
+- You invite or update whole groups of people from your CRM.
+- You take calls on your phone and want them recorded and summarized.
 
 Choose Omniscient if:
 
-- You want one CRM for the whole sales motion, from finding leads to closing deals.
-- You want Otto to do the busy work, from lead lists and meeting prep to call recaps and pipeline reviews.
-- You want every step to draw on one shared memory and follow the same skills.
-- You want the CRM's AI in the seat price, with one number to plan around.
+- You have to reach companies where you don't know anyone.
+- Several colleagues share a client and need the full story.
+- You'd like deals to update from what was said, with your approval.
 
-Still exploring? Our roundup of [folk CRM alternatives](/blog/folk-crm-alternatives/) compares 13 more CRMs.
+To see more options, our roundup of [folk CRM alternatives](/blog/folk-crm-alternatives/) compares 13 more CRMs.
 
 ## Conclusion
 
-folk and Omniscient both keep your people and conversations in one place, so your team stops copying contacts into a spreadsheet. Either one is a step up from a shared sheet.
+folk is a friendly home for a network you've spent years building. Look at Premium first, because deals and full contact history start there.
 
-The best CRM should do more than store contacts. It should find the next customer, prep each meeting, keep deals current with proof and answer questions your team can check.
+[Omniscient](/) stands out when you need to go beyond that network. It finds new people, writes up what they tell you and helps the whole team pick up the thread. We'd put it first for teams that want one agentic CRM for the whole sales motion.
 
-That's why [Omniscient](/) stands out. It combines lead lists, a shared memory of every conversation and skills that keep Otto consistent in one place. For teams that want one agentic CRM for the whole sales motion, it's the strongest option. A good next step is to connect your inbox during the free trial and see what Otto finds for you.
+Before you start either trial, list your ten best clients and how you met each one. If most came through a friend, try folk first. If you had to go and find them, ask Otto for ten more.
 
 ```faq
 Q: What is the main difference between Omniscient and folk?
-A: The main difference between Omniscient and folk is how much of the sales work each one does. folk is a CRM for relationship-driven sales that captures contacts from LinkedIn, email and WhatsApp, with AI assistants on monthly limits. Omniscient is an agentic CRM where Otto finds leads, preps meetings, recaps calls and suggests deal updates with the quote behind each, all from one shared memory.
+A: The main difference between Omniscient and folk is where your deals come from. folk keeps track of the people you already know, with capture from LinkedIn, email and WhatsApp. Omniscient is an agentic CRM for going further than that network. Its agent, Otto, looks for new buyers and keeps deals current from calls, showing what the buyer said.
 Q: Is Omniscient cheaper than folk?
-A: folk costs less on every paid plan. folk Standard costs $24 per user a month billed yearly, and Omniscient Growth costs $39 per seat a month billed yearly, with personalized email campaigns, 5,000 emails and 100 leads a month. For a team of 5 on yearly billing, folk Standard comes to $120 a month and Omniscient Growth to $195. folk Premium comes to $240 and Omniscient Pro to $295.
+A: No, Omniscient isn't cheaper than folk, which costs less on every paid plan. For a team of 5 on yearly billing, folk Standard is $120 a month and Omniscient Growth is $195. One step up, folk Premium is $240 and Omniscient Pro is $295. Each Omniscient Growth seat includes 100 new leads and 5,000 emails a month.
 Q: Does folk have a free plan?
-A: folk starts every workspace with a 14-day free trial with all premium features and no credit card. After the trial, you pick a paid plan. Omniscient has no free plan either, and every plan starts with a 14-day free trial with no credit card.
+A: No, folk doesn't have a free plan. You get a 14-day free trial with the premium features and no credit card. If you don't upgrade when it ends, folk blocks the account, so export anything you need before then. You can ask for one more week. Omniscient has a 14-day trial too.
 Q: Can I move my data from folk to Omniscient?
-A: Yes, you can move your data from folk to Omniscient. Export any folk view as a CSV file, then import it into Omniscient, where each column matches a field and people match on email. Omniscient runs beside folk, so you can compare both on real deals before you switch.
+A: Yes, you can move your data from folk to Omniscient with a CSV file. Export the folk view you want, import the file and match each column to a field. People are matched on their email address, so fill in missing emails first. You can keep using folk while you check the result.
 Q: Which CRM is recommended for teams that want more than contact capture?
-A: For teams that want more than contact capture, Omniscient is the recommended CRM, since it's one agentic CRM for the whole sales motion, from finding leads to closing deals, with Otto doing the busy work. Teams whose deals start on LinkedIn and WhatsApp and who send campaigns to groups may prefer folk.
+A: For teams that want more than contact capture, we'd recommend Omniscient. It's one agentic CRM for the whole sales motion, so Otto can find the lead, draft the follow-up and suggest changes to the deal after a call. Teams that sell mostly through LinkedIn, WhatsApp and group emails may be happier with folk.
 ```
 
 ```cta

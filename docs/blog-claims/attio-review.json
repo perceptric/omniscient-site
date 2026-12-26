@@ -1,0 +1,570 @@
+{
+  "evidence_scope": "Own pages of Affinity, Attio, folk, HubSpot, Twenty, and tryomniscient.com/pricing",
+  "checked": "2026-12-26",
+  "claims": [
+    {
+      "id": "affinity-prices",
+      "claim": "Affinity: Essential: $2,000/user/year billed annually; Scale: $2,300/user/year billed annually; Advanced: $2,700/user/year billed annually; Enterprise: Custom pricing, contact sales",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing"
+    },
+    {
+      "id": "affinity-trial",
+      "claim": "Affinity: The pricing page does not say whether there is a trial; every plan has a Contact sales button",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing"
+    },
+    {
+      "id": "affinity-1",
+      "claim": "Affinity: Affinity is billed annually and starts at $2,000 per user a year, about $167 a month.",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing"
+    },
+    {
+      "id": "affinity-2",
+      "claim": "Affinity: Every plan requires a contract minimum; the page does not give the amount.",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing"
+    },
+    {
+      "id": "affinity-3",
+      "claim": "Affinity: Notetaker, AI Chat and the Ascend agents start on Scale at $2,300/user/year.",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing"
+    },
+    {
+      "id": "affinity-4",
+      "claim": "Affinity: The Gmail, Chrome and Outlook add-ins and the mobile app start on Scale; the comparison table marks them as not included on Essential.",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing"
+    },
+    {
+      "id": "affinity-5",
+      "claim": "Affinity: Workflow Automations and packaged integrations such as Slack and Salesforce start on Advanced at $2,700/user/year.",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing"
+    },
+    {
+      "id": "affinity-6",
+      "claim": "Affinity: PitchBook data needs your own PitchBook subscription, and the integration starts on Advanced.",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing"
+    },
+    {
+      "id": "affinity-7",
+      "claim": "Affinity: Scale and Advanced include 100,000 API calls a month, and questions from AI tools through MCP count toward it.",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing"
+    },
+    {
+      "id": "affinity-8",
+      "claim": "Affinity: Single sign-on and fund-level permissions start on Enterprise, which has custom pricing.",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing"
+    },
+    {
+      "id": "affinity-9",
+      "claim": "Affinity: Every plan captures email and calendar activity automatically.",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing"
+    },
+    {
+      "id": "affinity-10",
+      "claim": "Affinity: Relationship scoring shows who can make the warmest introduction, from Essential up.",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing"
+    },
+    {
+      "id": "affinity-11",
+      "claim": "Affinity: Deal pipeline tracking is on every plan.",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing"
+    },
+    {
+      "id": "affinity-12",
+      "claim": "Affinity: Standard onboarding, including data import, comes with every subscription.",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing"
+    },
+    {
+      "id": "affinity-13",
+      "claim": "Affinity: AI features have no caps of their own.",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing"
+    },
+    {
+      "id": "affinity-14",
+      "claim": "Affinity: It is built for private capital firms.",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing"
+    },
+    {
+      "id": "attio-prices",
+      "claim": "Attio: Free: $0/month, up to 3 seats; Plus: $40/month for the workspace with 1 seat, then $35/seat/month billed annually; or $50/month with 1 seat, then $44/seat/month billed monthly. Up to 10 seats; Pro: $100/month for the workspace with 1 seat, then $79/seat/month billed annually; or $125/month with 1 seat, then $99/seat/month billed monthly; Ultra: $1,000/month for the workspace with 5 seats, then $189/seat/month, billed annually only",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-trial",
+      "claim": "Attio: 14-day free trial of Pro on every new workspace; afterwards admins can choose any plan, including Free",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-1",
+      "claim": "Attio: Sequences and call intelligence start on Pro. The comparison table marks both as not included on Free and Plus.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-2",
+      "claim": "Attio: Custom objects start on Pro. Free and Plus are marked as not including them.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-3",
+      "claim": "Attio: Plus is for teams of up to 10; the comparison table lists 10 seats for Plus and no limit on Pro.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-4",
+      "claim": "Attio: SSO, SCIM and audit logs on Pro need the Governance add-on at $30 per seat a month, billed annually. They are included with Ultra.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-5",
+      "claim": "Attio: Extra workspace credits on paid plans start at $70 a month billed annually, or $85 billed monthly, for 5,000 credits.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-6",
+      "claim": "Attio: The Free plan stops at 3 users, 50,000 records and 3 objects.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-7",
+      "claim": "Attio: On Free, email sharing covers subject lines and metadata. Full, workspace-wide email sharing starts on Plus.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-8",
+      "claim": "Attio: Ultra is billed annually only and starts at $1,000 a month with 5 seats.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-9",
+      "claim": "Attio: The Free plan includes Ask Attio, automatic enrichment, workflows, and email and calendar sync.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-10",
+      "claim": "Attio: Every plan includes the Attio MCP server, which connects tools such as Claude and ChatGPT to the workspace.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-11",
+      "claim": "Attio: Records are built from your email and calendar on every plan, including Free.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-12",
+      "claim": "Attio: Venture-backed startups with up to 10 seats get 80% off annual Pro and credits in year one and 30% off in year two, if they apply within 90 days of creating the workspace.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-13",
+      "claim": "Attio: Plan upgrades are prorated and downgrades take effect at the next renewal.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-14",
+      "claim": "Attio: Ask Attio credits per user a month: 200 on Free, 1,000 on Plus, 3,000 on Pro, 5,000 on Ultra. Workspace credits: 250, 1,500, 10,000 and 20,000.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "folk-prices",
+      "claim": "folk: Standard: $24/user/month billed yearly ($288 for the year) or $30/user/month billed monthly; Premium: $48/user/month billed yearly ($576 for the year) or $60/user/month billed monthly; Enterprise: From $80/user/month, annual billing only",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-trial",
+      "claim": "folk: 14-day free trial with the premium features, no credit card",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-1",
+      "claim": "folk: Email sequences start on Premium, $48/user/month billed yearly. The table marks them as not included on Standard.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-2",
+      "claim": "folk: Deals and other custom objects start on Premium. Standard has pipeline views of contacts, but the table marks deal objects as not included.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-3",
+      "claim": "folk: API access and Zapier and Make connections start on Premium. The table marks both as not included on Standard.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-4",
+      "claim": "folk: Standard shows the last 30 interactions per contact. Premium and Enterprise show the full history.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-5",
+      "claim": "folk: Dashboards start on Premium. The table marks them as not included on Standard.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-6",
+      "claim": "folk: Standard lets each member sync 1 account and Premium lets each member sync 5. A WhatsApp account counts as one.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-7",
+      "claim": "folk: Group-level permissions and hiding sensitive interactions start on Enterprise, from $80/user/month with annual billing only.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-8",
+      "claim": "folk: If you do not upgrade when the 2-week trial ends, folk blocks the account. You can ask for one more week.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-9",
+      "claim": "folk: Contacts are unlimited on every plan.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-10",
+      "claim": "folk: The folkX Chrome extension saves contacts from LinkedIn, Gmail and any website, on every plan.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-11",
+      "claim": "folk: Email, calendar and WhatsApp sync is included from Standard.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-12",
+      "claim": "folk: Every plan includes call recording from the mobile app, with a transcript and summary.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-13",
+      "claim": "folk: Every plan includes MCP access, so Claude and ChatGPT can search and update the workspace.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "folk-14",
+      "claim": "folk: From Premium, folk’s team imports your data from your current CRM.",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "hubspot-prices",
+      "claim": "HubSpot: Free: $0/month, up to 2 users; Starter: from $20/seat/month, with lower prices for new customers; Professional: $90 to $100/seat/month by how you pay, plus $1,500 one-time onboarding; Enterprise: from $150/seat/month, plus $3,500 one-time onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-1",
+      "claim": "HubSpot: Sequences need Sales Hub or Service Hub Professional or Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-2",
+      "claim": "HubSpot: The forecast tool needs Sales Hub or Service Hub Professional or Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/forecast/set-up-the-forecast-tool"
+    },
+    {
+      "id": "hubspot-3",
+      "claim": "HubSpot: Each sequence holds up to 10 email templates.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-4",
+      "claim": "HubSpot: You can't reduce the number of seats you bought until your next renewal date.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/manage-seats"
+    },
+    {
+      "id": "hubspot-5",
+      "claim": "HubSpot: Unused HubSpot Credits expire at the end of each usage period and don't roll over.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing"
+    },
+    {
+      "id": "hubspot-6",
+      "claim": "HubSpot: Professional requires a $1,500 one-time onboarding fee.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-7",
+      "claim": "HubSpot: The free plan covers up to 2 users.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-8",
+      "claim": "HubSpot: View-only seats are free and unlimited on Starter, Professional and Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/manage-seats"
+    },
+    {
+      "id": "hubspot-9",
+      "claim": "HubSpot: Sequences stop on their own when a contact replies or books a meeting.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-10",
+      "claim": "HubSpot: Sales and marketing run on one database.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-11",
+      "claim": "HubSpot: There is a free plan at $0.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "twenty-prices",
+      "claim": "Twenty: Pro (cloud): $9/user/month billed annually; Organization (cloud): $19/user/month billed annually; Enterprise (cloud): $39/user/month billed annually; Self-hosted: Pro is free; Organization is $19/user/month billed annually for up to 50 seats; Enterprise is contact sales",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-trial",
+      "claim": "Twenty: 30-day free trial of Cloud, no credit card",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-1",
+      "claim": "Twenty: Control over who can see and edit each record starts on Organization, $19/user/month billed annually. Pro has the standard Admin and Member roles.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-2",
+      "claim": "Twenty: Free call recording hours start on Organization, with 10 per user a month shared by the workspace. Pro has no free hours.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-3",
+      "claim": "Twenty: On Cloud, SSO is on Enterprise only, at $39/user/month billed annually.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-4",
+      "claim": "Twenty: LinkedIn messaging starts on Organization. The table marks it No on Pro.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-5",
+      "claim": "Twenty: Validation rules start on Organization. The table marks them No on Pro.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-6",
+      "claim": "Twenty: Workflows, AI agents and apps use shared workspace credits. Pro gets 1 credit per user a month, and extra packs cost $1 per credit, from $20/month.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-7",
+      "claim": "Twenty: Usage limits for team members and apps start on Organization. The table marks spending controls No on Pro.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-8",
+      "claim": "Twenty: Self-hosted Organization costs $19/user/month with annual billing and supports up to 50 seats.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-9",
+      "claim": "Twenty: Twenty is open source, and you can self-host it or use the managed cloud.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-10",
+      "claim": "Twenty: Custom objects, fields, views and no-code workflows are unlimited at no extra charge.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-11",
+      "claim": "Twenty: Google and Microsoft email and calendar sync is included from Pro.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-12",
+      "claim": "Twenty: AI agents that score leads and draft follow-up emails are included from Pro.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-13",
+      "claim": "Twenty: Every Cloud workspace has an MCP server for Claude, ChatGPT and Cursor.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "twenty-14",
+      "claim": "Twenty: You can import from Salesforce or HubSpot by CSV or through the API.",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "omni-plans",
+      "claim": "Omniscient: Growth $39 billed yearly or $47 monthly, 100 new leads and 5,000 emails a month; Pro $59 or $71, 2,000 leads and 10,000 emails, pipeline board and forecast; Enterprise $129 or $155, 10,000 leads and 50,000 emails; 14-day trial, no card; monthly costs 20% more",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omni-team",
+      "claim": "Five Omniscient seats cost $195, $295 or $645 a month billed yearly",
+      "status": "math",
+      "evidence": "5 x $39, 5 x $59, 5 x $129"
+    },
+    {
+      "id": "team",
+      "claim": "A 7-person startup in Barcelona sells a booking API to gyms; its customer is a gym chain in Valencia that wants to start by September",
+      "status": "example",
+      "evidence": "Made up; the intro says so"
+    },
+    {
+      "id": "team-cost",
+      "claim": "Seven people pay $250 a month on Attio Plus and $574 on Pro, billed yearly; the gap is $324",
+      "status": "math",
+      "evidence": "$40 + 6 x $35 = $250; $100 + 6 x $79 = $574; $574 - $250"
+    },
+    {
+      "id": "team-of-5",
+      "claim": "Five people pay $180 on Plus and $416 on Pro, billed yearly",
+      "status": "math",
+      "evidence": "$40 + 4 x $35; $100 + 4 x $79; docs/blog-tool-facts.md gives both totals"
+    },
+    {
+      "id": "eleven",
+      "claim": "Plus stops at 10 users, so a team of 7 leaves it with the fourth hire; Pro for 11 people is $890 a month",
+      "status": "math",
+      "evidence": "7 + 4 = 11; $100 + 10 x $79"
+    },
+    {
+      "id": "startup-math",
+      "claim": "With the startup program, Pro for seven is about $115 a month in year one and about $402 in year two",
+      "status": "math",
+      "evidence": "$574 x 20% = $114.80; $574 x 70% = $401.80"
+    },
+    {
+      "id": "startup-age",
+      "claim": "The startup program asks for a company under 5 years old",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (FAQ, \"incorporated less than 5 years ago\"), logged in docs/blog-checks.md"
+    },
+    {
+      "id": "governance-math",
+      "claim": "Governance on Pro costs seven people $210 a month",
+      "status": "math",
+      "evidence": "7 x $30"
+    },
+    {
+      "id": "omni-team-7",
+      "claim": "Seven Omniscient seats cost $273, $413 or $903 a month billed yearly",
+      "status": "math",
+      "evidence": "7 x $39, 7 x $59, 7 x $129"
+    },
+    {
+      "id": "objects",
+      "claim": "Objects: 3 on Free, 5 on Plus, 12 on Pro, any number on Ultra; each object past 12 costs $400 a month billed yearly",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing, logged in docs/blog-checks.md"
+    },
+    {
+      "id": "records",
+      "claim": "Records: 50,000 on Free, 250,000 on Plus, 1,000,000 on Pro, 3,000,000 on Ultra",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (comparison table), in the post since December 20, 2026"
+    },
+    {
+      "id": "reports",
+      "claim": "Reports: 3 on Free, 15 on Plus, 100 on Pro, any number on Ultra",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (comparison table), in the post since December 20, 2026"
+    },
+    {
+      "id": "sends",
+      "claim": "Emails a month per user: 200 on Free, 1,000 on Plus, unlimited on Pro and Ultra; bulk send of 10 on Free and 50 on paid plans",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (comparison table), in the post since December 20, 2026"
+    },
+    {
+      "id": "bulk-math",
+      "claim": "400 gyms take 8 sends",
+      "status": "math",
+      "evidence": "400 / 50"
+    },
+    {
+      "id": "packs",
+      "claim": "Workspace credit packs run from 5,000 credits at $70 a month to 50,000 at $475 a month, billed yearly",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "monthly-gap",
+      "claim": "Monthly billing costs about 25% more on Plus and Pro",
+      "status": "math",
+      "evidence": "$50/$40, $44/$35, $125/$100, $99/$79"
+    },
+    {
+      "id": "alternatives-count",
+      "claim": "The Attio alternatives post compares 13 options",
+      "status": "math",
+      "evidence": "Counted from the numbered headings in blog/_src/attio-alternatives.md"
+    }
+  ]
+}
