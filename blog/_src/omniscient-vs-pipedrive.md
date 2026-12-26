@@ -59,7 +59,7 @@ Here's what that looks like from the first lead to the closed deal:
 - **Capture everything:** Gmail, Outlook, your calendar and call notes from Zoom, Google Meet and Teams land on the right person, company and deal. Duplicates merge with their full history.
 - **Engage and meet:** Replies waiting on you rise to the top, and Otto drafts follow-ups you send from your own inbox. Each meeting gets a prep brief before it and notes after it.
 - **Manage the pipeline:** Accounts, contacts, opportunities and custom objects, a pipeline board and forecast, and fields Otto fills with proof for you to accept.
-- **Run the business:** Ask anything and get an answer with the quote and date behind each fact. Manager mode adds deal reviews, rep scorecards and call coaching.
+- **Run the business:** Ask anything and get an answer with the quote and date behind each fact. On Enterprise, you also get AI deal reviews from calls.
 
 Pipedrive is the better pick for phone-heavy teams that call from the web app and finish on their phone, and for bulk email campaigns, since Omniscient has no dialer and no bulk sends. Omniscient is also a newer product with a shorter track record.
 
@@ -71,11 +71,11 @@ Here's how the two compare at a glance. [Pipedrive's help center](https://suppor
 |---|---|---|
 | Pipeline | A drag-and-drop board on every plan, with custom stages and deal cards | A pipeline board and forecast, with fields Otto fills from your conversations |
 | Email sync | Two-way sync from Growth, with 1 account per user on Growth, 3 on Premium and 5 on Ultimate | Gmail, Outlook and your calendar, with replies waiting on you at the top |
-| Call notes | Nova on every plan: a brief, a recording and transcript, a recap and drafted updates | Notes, action items and transcripts from Meet, Zoom and Teams, with a recording bot at $25 a seat |
+| Call notes | Nova on every plan: a brief, a recording and transcript, a recap and drafted updates | Notes, action items and transcripts from Meet, Zoom and Teams |
 | Finding leads | Prospector and web forms in LeadBooster, included from Premium | Lead lists with work emails from a plain description, people at a company and lookalike companies |
 | Sends email | Sequences from Growth, and Campaigns as a paid add-on | Otto drafts and you send from your own inbox, and workflows send emails from your team's templates |
 | AI | Sales Assistant and AI reports on every plan, AI email from Premium | Otto in the seat price, with the quote and date behind each fact |
-| Reports | Insights reports on every plan, forecasts from Growth | Dashboards and reports from a sentence, a forecast and manager mode |
+| Reports | Insights reports on every plan, forecasts from Growth | Dashboards and reports from a sentence, and a forecast |
 | Agent access | An API and a Pipedrive MCP server | MCP server for Claude, ChatGPT and Cursor, and a REST API with webhooks |
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=omniscient-vs-pipedrive&start=crm)**
@@ -145,14 +145,14 @@ Each Pipedrive plan builds on the one before it. This chart is the quickest way 
 
 Omniscient charges per seat, billed yearly, and monthly billing costs 20% more:
 
-![Omniscient plans a month, billed yearly: Growth $39 per seat, Pro $59 per seat and Enterprise $129 per seat, each with a 14-day free trial, and call recording at $25 a seat](plans.svg "Omniscient plans a month, billed yearly")
+![Omniscient plans a month, billed yearly: Growth $39 per seat, Pro $59 per seat and Enterprise $129 per seat, each with a 14-day free trial](plans.svg "Omniscient plans a month, billed yearly")
 
 For a team of 5 on yearly billing, Omniscient Growth comes to $195 a month, Pro to $295 and Enterprise to $645.
 
 Two things move the bill more than the headline price. They're worth keeping in mind:
 
 - On Pipedrive, email sync, automations and sequences start on Growth, and LeadBooster, the team inbox and AI email start on Premium, so it helps to price Pipedrive at the plan that has what you need. Campaigns is a paid add-on on top. Our [Pipedrive pricing guide](/blog/pipedrive-pricing/) walks through each plan.
-- On Omniscient, the forecast starts on Pro, deal reviews and manager mode come with Enterprise, and every seat includes the CRM's AI. See [Omniscient's pricing](/pricing/) for every plan.
+- On Omniscient, the forecast starts on Pro, deal reviews come with Enterprise, and every seat includes the CRM's AI. See [Omniscient's pricing](/pricing/) for every plan.
 
 ## Moving from Pipedrive to Omniscient
 

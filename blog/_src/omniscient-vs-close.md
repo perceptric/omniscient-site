@@ -59,7 +59,7 @@ Here's what that looks like from the first lead to the closed deal:
 - **Capture everything:** Gmail, Outlook, your calendar and call notes from Zoom, Google Meet and Teams land on the right person, company and deal. Duplicates merge with their full history.
 - **Engage and meet:** Replies waiting on you rise to the top, and Otto drafts follow-ups you send from your own inbox. Each meeting gets a prep brief before it and notes after it.
 - **Manage the pipeline:** Accounts, contacts, opportunities and custom objects, a pipeline board and forecast, and fields Otto fills with proof for you to accept.
-- **Run the business:** Ask anything and get an answer with the quote and date behind each fact. Manager mode adds deal reviews, rep scorecards and call coaching.
+- **Run the business:** Ask anything and get an answer with the quote and date behind each fact. On Enterprise, you also get AI deal reviews from calls.
 
 It helps to know the trade-offs too. Close is the better pick for teams that sell by phone, since Omniscient has no phone dialer. Omniscient also has no bulk marketing email, its forecast starts on Pro, and it's a newer product with a shorter track record.
 
@@ -72,7 +72,7 @@ Here's how the two line up, one feature at a time. If you want to see which Clos
 | Calling | Built-in calling on every plan, the Power Dialer on Growth and the Predictive Dialer on Scale | No phone dialer, with call notes from Zoom, Google Meet and Teams |
 | Email | Email on every plan, with bulk email, scheduling and Send As on Growth | Gmail, Outlook and your calendar, with replies waiting on you at the top |
 | SMS | Texting on every plan, billed by use, with text scheduling on Growth | Follow-ups by email, drafted by Otto and sent from your own inbox |
-| Meeting notes | The AI Notetaker on every plan, and a Call Assistant for phone calls at $50 a month per account plus $0.02 a minute | Notes, action items and transcripts from Zoom, Google Meet and Teams, with a recording bot at $25 a seat |
+| Meeting notes | The AI Notetaker on every plan, and a Call Assistant for phone calls at $50 a month per account plus $0.02 a minute | Notes, action items and transcripts from Zoom, Google Meet and Teams |
 | Keeping deals current | Auto Updates on Growth and Scale, which use AI credits | Otto suggests stage, amount and next step changes with the quote behind each |
 | Finding leads | AI Enrichment and website forms on every plan | Lead lists with work emails from a plain description, people at a company and lookalike companies |
 | AI | Chloe and AI Agents on every plan, paid with monthly AI credits | Otto in the seat price, with the quote and date behind each fact |
@@ -142,7 +142,7 @@ Each Close plan adds to the one before it. This is the quickest way to see where
 
 Omniscient charges per seat, billed yearly, and monthly billing costs 20% more:
 
-![Omniscient plans a month, billed yearly: Growth $39 per seat, Pro $59 per seat and Enterprise $129 per seat, each with a 14-day free trial, and call recording at $25 a seat](plans.svg "Omniscient plans a month, billed yearly")
+![Omniscient plans a month, billed yearly: Growth $39 per seat, Pro $59 per seat and Enterprise $129 per seat, each with a 14-day free trial](plans.svg "Omniscient plans a month, billed yearly")
 
 For a team of 5 on yearly billing, the two compare like this:
 
@@ -152,7 +152,7 @@ It's easy to look only at the plan price, but a few things can move the bill mor
 
 - On Close, calls, phone numbers and texts are billed by use. Most outbound calls cost about $0.02 a minute, and numbers start at about $1 a month.
 - Close's AI credits pool across the team each month, and AI work past them is billed on top. The Call Assistant adds $50 a month per account plus $0.02 a recorded minute.
-- On Omniscient, the forecast starts on Pro, deal reviews and manager mode come with Enterprise, and every seat includes the CRM's AI. See [Omniscient's pricing](/pricing/) for every plan.
+- On Omniscient, the forecast starts on Pro, deal reviews come with Enterprise, and every seat includes the CRM's AI. See [Omniscient's pricing](/pricing/) for every plan.
 
 ## Moving from Close to Omniscient
 

@@ -163,9 +163,9 @@ Here's how [Omniscient's plans](/pricing/) work, billed yearly:
 
 - **Growth:** $39 per seat a month, with the self-filling CRM, personalized email campaigns, 5,000 emails and 100 leads a month.
 - **Pro:** $59 per seat a month, with 2,000 leads with verified work emails and 10,000 emails a month, plus visitor identification and the forecast.
-- **Enterprise:** $129 per seat a month, with 10,000 leads and 50,000 emails a month, plus deal reviews, manager mode, SSO, SCIM and audit logs.
+- **Enterprise:** $129 per seat a month, with 10,000 leads and 50,000 emails a month, plus deal reviews, SSO, SCIM and audit logs.
 
-Every plan starts with a 14-day free trial, no card needed. Each seat includes the CRM's AI, and monthly billing costs 20% more. Call recording with a bot is a $25 per seat add-on. Omniscient has no bulk marketing email or phone dialer, since campaigns go out from each rep's own Gmail or Microsoft 365 mailbox, and the forecast starts on Pro.
+Every plan starts with a 14-day free trial, no card needed. Each seat includes the CRM's AI, and monthly billing costs 20% more. Omniscient has no bulk marketing email or phone dialer, since campaigns go out from each rep's own Gmail or Microsoft 365 mailbox, and the forecast starts on Pro.
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=folk-crm-pricing&start=crm)**
 

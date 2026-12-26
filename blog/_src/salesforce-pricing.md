@@ -188,9 +188,9 @@ Here is how [Omniscient's plans](/pricing/) work, billed yearly:
 
 - **Growth:** $39 per seat a month, with the self-filling CRM, personalized email campaigns, 5,000 emails and 100 leads a month.
 - **Pro:** $59 per seat a month, with 2,000 leads with verified work emails and 10,000 emails a month, plus visitor identification and the forecast.
-- **Enterprise:** $129 per seat a month, with 10,000 leads and 50,000 emails a month, plus deal reviews, manager mode, SSO, SCIM and audit logs.
+- **Enterprise:** $129 per seat a month, with 10,000 leads and 50,000 emails a month, plus deal reviews, SSO, SCIM and audit logs.
 
-Every plan starts with a 14-day free trial, no card needed. Each seat includes the CRM's AI, so there are no credits to track. Monthly billing costs 20% more. Call recording with a bot is a $25 per seat add-on.
+Every plan starts with a 14-day free trial, no card needed. Each seat includes the CRM's AI, so there are no credits to track. Monthly billing costs 20% more.
 
 ![Omniscient opportunity record for Pallet Cloud, where Otto filled the amount, close date and decision maker from a discovery call with the quote behind each one, and two more changes wait in Suggestions](/assets/blog/best-ai-crm/record.shot.html)
 

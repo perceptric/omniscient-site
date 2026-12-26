@@ -58,7 +58,7 @@ Here's what that looks like from the first lead to the closed deal:
 - **Capture everything:** Gmail, Outlook, your calendar and call notes from Zoom, Google Meet and Teams land on the right person, company and deal. Duplicates merge with their full history.
 - **Engage and meet:** Replies waiting on you rise to the top, and Otto drafts follow-ups you send from your own inbox. Each meeting gets a prep brief before it and notes after it.
 - **Manage the pipeline:** Accounts, contacts, opportunities and custom objects, a pipeline board and forecast, and fields Otto fills with proof for you to accept.
-- **Run the business:** Ask anything and get an answer with the quote and date behind each fact. Manager mode adds deal reviews, rep scorecards and call coaching.
+- **Run the business:** Ask anything and get an answer with the quote and date behind each fact. On Enterprise, you also get AI deal reviews from calls.
 
 Copper is the better pick if you want a CRM that sits inside Gmail itself, since Omniscient is a separate app that reads your mailbox. Omniscient is also a newer product with a shorter track record.
 
@@ -131,7 +131,7 @@ Prices are from each vendor's site in December 2026.
 | Second paid plan | Professional, $59 per seat a month billed yearly | Pro, $59 per seat a month billed yearly |
 | Top plan | Business, $99 per seat a month billed yearly | Enterprise, $129 per seat a month billed yearly |
 | Monthly billing | Basic $29, Professional $69 and Business $134 per seat | Costs 20% more |
-| Extras | Personal onboarding for eligible yearly Professional and Business plans | Call recording at $25 a seat, more emails and leads priced by volume |
+| Extras | Personal onboarding for eligible yearly Professional and Business plans | More emails and leads priced by volume |
 | Trial | Free start, no credit card | 14 days free, no credit card |
 
 ![Copper and Omniscient prices per seat a month, billed yearly. Copper: Basic $23, Professional $59 and Business $99. Omniscient: Growth $39, Pro $59 and Enterprise $129](pricing.svg)
@@ -143,7 +143,7 @@ For a team of 5 on yearly billing, Copper Basic comes to $115 a month, Professio
 Two things tend to move the bill more than the headline price:
 
 - On Copper, workflows, bulk email and reporting start on Professional, so it helps to price Copper at Professional if you need any of them.
-- On Omniscient, the forecast and website visitors start on Pro, and deal reviews and coaching come with Enterprise. Every seat includes the CRM's AI and new leads with verified work emails.
+- On Omniscient, the forecast and website visitors start on Pro, and deal reviews come with Enterprise. Every seat includes the CRM's AI and new leads with verified work emails.
 
 ## Moving from Copper to Omniscient
 

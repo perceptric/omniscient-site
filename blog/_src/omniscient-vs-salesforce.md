@@ -57,7 +57,7 @@ Here's what that looks like from the first lead to the closed deal:
 - **Capture everything:** Gmail, Outlook, your calendar and call notes from Zoom, Google Meet and Teams land on the right person, company and deal. Duplicates merge with their full history.
 - **Engage and meet:** Replies waiting on you rise to the top, and Otto drafts follow-ups you send from your own inbox. Each meeting gets a prep brief before it and notes after it.
 - **Manage the pipeline:** Accounts, contacts, opportunities and custom objects, a pipeline board and forecast, and fields Otto fills with proof for you to accept.
-- **Run the business:** Ask anything and get an answer with the quote and date behind each fact. Manager mode adds deal reviews, rep scorecards and call coaching.
+- **Run the business:** Ask anything and get an answer with the quote and date behind each fact. On Enterprise, you also get AI deal reviews from calls.
 
 Salesforce is the better pick for companies that need deep customization across many teams, built-in sales planning and commissions, or service and marketing on the same platform. Omniscient has no phone dialer and no bulk marketing email, and it's a newer product with a shorter track record.
 
@@ -70,10 +70,10 @@ Here's how the two compare at a glance. If you want to see which edition include
 | Setup | Built to be shaped by an admin or partner, with objects, flows and layouts | Pipelines, fields and imports work on day one, with no admin needed |
 | Pipeline | Opportunity management on every edition, with stages, products and contacts on each deal | A pipeline board and forecast, with fields Otto fills from your conversations |
 | Email | Gmail and Outlook integration, with activity capture adding emails and meetings to records | Gmail, Outlook and your calendar, with replies waiting on you at the top |
-| Call notes | Call summaries and conversation intelligence, included or available to buy by edition | Notes, action items and transcripts from Meet, Zoom and Teams, with a recording bot at $25 a seat |
+| Call notes | Call summaries and conversation intelligence, included or available to buy by edition | Notes, action items and transcripts from Meet, Zoom and Teams |
 | Finding leads | Agentforce prospecting, available to buy on the higher editions | Lead lists with work emails from a plain description, people at a company and lookalike companies |
 | AI | Built-in AI and Flex Credits from Core, with agent actions paid per use beyond the included credits | Otto in the seat price, with the quote and date behind each fact |
-| Reports | Reports and dashboards, with Tableau Next on the top editions | Dashboards and reports from a sentence, a forecast and manager mode |
+| Reports | Reports and dashboards, with Tableau Next on the top editions | Dashboards and reports from a sentence, and a forecast |
 | Agent access | Headless Sales in Slack, Teams, ChatGPT and Claude, plus a large API | MCP server for Claude, ChatGPT and Cursor, and a REST API with webhooks |
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=omniscient-vs-salesforce&start=crm)**
@@ -137,7 +137,7 @@ Each Salesforce edition adds to the one before it. Here's the quickest way to se
 
 Omniscient charges per seat, billed yearly, and monthly billing costs 20% more:
 
-![Omniscient plans a month, billed yearly: Growth $39 per seat, Pro $59 per seat and Enterprise $129 per seat, each with a 14-day free trial, and call recording at $25 a seat](plans.svg "Omniscient plans a month, billed yearly")
+![Omniscient plans a month, billed yearly: Growth $39 per seat, Pro $59 per seat and Enterprise $129 per seat, each with a 14-day free trial](plans.svg "Omniscient plans a month, billed yearly")
 
 For a team of 5 on yearly billing, the two compare like this:
 
@@ -147,7 +147,7 @@ A few things move the bill more than the edition price, so they're worth plannin
 
 - On Salesforce, built-in AI starts on Core, and agent work beyond the included Flex Credits is billed on top. Add-ons such as Agentforce for Sales and extra API access cost more per user.
 - Salesforce is often set up by an admin or a partner, so many teams budget for setup time or a partner project. Our [Salesforce pricing guide](/blog/salesforce-pricing/) walks you through each edition and add-on.
-- On Omniscient, the forecast starts on Pro, deal reviews and manager mode come with Enterprise, and every seat includes the CRM's AI. See [Omniscient's pricing](/pricing/) for every plan.
+- On Omniscient, the forecast starts on Pro, deal reviews come with Enterprise, and every seat includes the CRM's AI. See [Omniscient's pricing](/pricing/) for every plan.
 
 ## Moving from Salesforce to Omniscient
 

@@ -59,7 +59,7 @@ Here's what that looks like from the first lead to the closed deal:
 - **Capture everything:** Gmail, Outlook, your calendar and call notes from Zoom, Google Meet and Teams land on the right person, company and deal. Duplicates merge with their full history.
 - **Engage and meet:** Replies waiting on you rise to the top, and Otto drafts follow-ups you send from your own inbox. Each meeting gets a prep brief before it and notes after it.
 - **Manage the pipeline:** Accounts, contacts, opportunities and custom objects, a pipeline board and forecast, and fields Otto fills with proof for you to accept.
-- **Run the business:** Ask anything and get an answer with the quote and date behind each fact. Manager mode adds deal reviews, rep scorecards and call coaching.
+- **Run the business:** Ask anything and get an answer with the quote and date behind each fact. On Enterprise, you also get AI deal reviews from calls.
 
 If you send bulk email to a list, folk is the better pick, since Omniscient has no bulk sends. Omniscient is also a newer product with a shorter track record.
 
@@ -72,10 +72,10 @@ Here's how the two compare at a glance. [folk's plans](https://www.folk.app/pric
 | Email and calendar sync | Gmail and Outlook on every plan, 1 synced account per member on Standard and 5 on Premium | Gmail, Outlook and your calendar |
 | Capture from LinkedIn | folkX saves profiles from LinkedIn, Gmail and any site in one click | The Chrome extension saves the profile you're on when you click |
 | Messaging apps | WhatsApp sync on every plan | Email and meetings |
-| Call notes | Phone call recording from the mobile app on every plan | Notes, action items and transcripts from Meet, Zoom and Teams, with a recording bot at $25 a seat |
+| Call notes | Phone call recording from the mobile app on every plan | Notes, action items and transcripts from Meet, Zoom and Teams |
 | Sends email | Campaigns on every plan, sequences from Premium | Otto drafts and you send from your own inbox, and workflows send emails from your team's templates |
 | Deals and custom objects | From Premium | Opportunities, custom objects and fields in the data model |
-| Reports | Dashboards from Premium | Pipeline board, forecast, dashboards from a sentence and manager mode |
+| Reports | Dashboards from Premium | Pipeline board, forecast and dashboards from a sentence |
 | AI | AI fields and assistants with monthly limits by plan | Otto in the seat price, with the quote and date behind each fact |
 | Agent access | MCP on every plan, the API from Premium | MCP server for Claude, ChatGPT and Cursor, and a REST API with webhooks |
 
@@ -143,7 +143,7 @@ Prices are from each vendor's site in December 2026.
 | First paid plan | Standard, $24 per user a month billed yearly | Growth, $39 per seat a month billed yearly |
 | Second paid plan | Premium, $48 per user a month billed yearly | Pro, $59 per seat a month billed yearly |
 | Top plan | Enterprise, from $80 per user a month, yearly billing only | Enterprise, $129 per seat a month billed yearly |
-| Extras | Enrichment, AI fields and messages have monthly limits by plan | Call recording at $25 a seat |
+| Extras | Enrichment, AI fields and messages have monthly limits by plan | The CRM's AI is in the seat price |
 | Trial | 14 days, no credit card | 14 days on any plan, no credit card |
 
 ![folk and Omniscient prices a month, billed yearly](pricing.svg)
@@ -155,7 +155,7 @@ For a team of 5 on yearly billing, folk Standard comes to $120 a month and folk 
 Two things tend to move the bill more than the headline price:
 
 - On folk, deals, sequences, dashboards and the API start on Premium, so it helps to price folk at Premium if you need any of them. Our [folk pricing guide](/blog/folk-crm-pricing/) walks through each plan.
-- On Omniscient, the forecast starts on Pro, deal reviews and manager mode come with Enterprise, and every seat includes the CRM's AI. See [Omniscient's pricing](/pricing/) for every plan.
+- On Omniscient, the forecast starts on Pro, deal reviews come with Enterprise, and every seat includes the CRM's AI. See [Omniscient's pricing](/pricing/) for every plan.
 
 ## Moving from folk to Omniscient
 

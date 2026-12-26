@@ -59,7 +59,7 @@ Here's what that looks like from the first lead to the closed deal:
 - **Capture everything:** Gmail, Outlook, your calendar and call notes from Zoom, Google Meet and Teams land on the right person, company and deal. Duplicates merge with their full history.
 - **Engage and meet:** Replies waiting on you rise to the top, and Otto drafts follow-ups you send from your own inbox. Each meeting gets a prep brief before it and notes after it.
 - **Manage the pipeline:** Accounts, contacts, opportunities and custom objects, a pipeline board and forecast, and fields Otto fills with proof for you to accept.
-- **Run the business:** Ask anything and get an answer with the quote and date behind each fact. Manager mode adds deal reviews, rep scorecards and call coaching.
+- **Run the business:** Ask anything and get an answer with the quote and date behind each fact. On Enterprise, you also get AI deal reviews from calls.
 
 Attio is the better pick for bulk email to a list, since Omniscient has no bulk sends. Omniscient is also a newer product with a shorter track record.
 
@@ -72,9 +72,9 @@ Here's a quick side-by-side look at the two. [Attio's plans](https://attio.com/p
 | Email and calendar sync | Every plan, 1 account per user on Free and Plus, 2 on Pro | Gmail, Outlook and your calendar |
 | Sends email | Yes, with email sequences from Pro | Otto drafts and you send from your own inbox, and workflows send emails from your team's templates |
 | What the CRM reads for you | First and last interaction and connection strength | Omniscience, one shared memory of every email, call, meeting and note on the right record |
-| Call notes | Call Intelligence records calls, from Pro | Notes, action items and transcripts from Meet, Zoom and Teams, with a recording bot at $25 a seat |
+| Call notes | Call Intelligence records calls, from Pro | Notes, action items and transcripts from Meet, Zoom and Teams |
 | Custom objects | From Pro, with up to 12 objects in all | Custom objects and fields in the data model |
-| Reports | Up to 3, 15 or 100 reports on Free, Plus and Pro | Pipeline board, forecast, dashboards from a sentence and manager mode |
+| Reports | Up to 3, 15 or 100 reports on Free, Plus and Pro | Pipeline board, forecast and dashboards from a sentence |
 | AI answers | Ask Attio, on monthly credits | Ask Otto, in the seat price, with the quote and date behind each fact |
 | Agent access | API, webhooks, an MCP server and an App SDK on every plan | MCP server for Claude, ChatGPT and Cursor, and a REST API with webhooks |
 
@@ -147,7 +147,7 @@ Prices are from each vendor's site in November 2026.
 | Second paid plan | Pro, $100 a month with the first user, then $79 per user billed yearly | Pro, $59 per seat a month billed yearly |
 | Top plan | Ultra, $1,000 a month with 5 users, then $189 per user, billed yearly | Enterprise, $129 per seat a month billed yearly |
 | Monthly billing | Plus is $50, then $44 per user, and Pro is $125, then $99 per user | Costs 20% more |
-| Extras | AI runs on seat and workspace credits | Call recording at $25 a seat |
+| Extras | AI runs on seat and workspace credits | The CRM's AI is in the seat price |
 | Trial | 14 days of Pro | 14 days on any plan, no credit card |
 
 ![Attio and Omniscient prices a month, billed yearly. Attio: Free $0 for up to 3 users; Plus $40 with the first user, then $35 per user, up to 10 users; Pro $100 with the first user, then $79 per user; Ultra $1,000 with 5 users, then $189 per user. Omniscient, per seat: Growth $39, Pro $59 and Enterprise $129](pricing.svg)
@@ -157,7 +157,7 @@ For a team of 5 on yearly billing, Attio Plus comes to $180 a month and Attio Pr
 Two things tend to move the bill more than the headline price:
 
 - On Attio, sequences, Call Intelligence and custom objects start on Pro, so it helps to price Attio at Pro if you need any of them.
-- On Omniscient, the forecast starts on Pro, deal reviews and manager mode come with Enterprise, and every seat includes the CRM's AI.
+- On Omniscient, the forecast starts on Pro, deal reviews come with Enterprise, and every seat includes the CRM's AI.
 
 ## Moving from Attio to Omniscient
 

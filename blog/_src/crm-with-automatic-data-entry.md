@@ -471,7 +471,7 @@ Here's what happens in the background as you work:
 - **Emails and meetings land on the right record.** Each conversation is filed under the right person, company and deal, and replies waiting on you rise to the top of your inbox.
 - **Inbox privacy stays in your hands.** Each person controls their inbox privacy settings, so private mail stays private.
 - **Duplicates merge and details fill in.** Duplicates merge with their full history, emails and company details fill in, and you can undo any of it.
-- **Calls become notes.** Otto writes notes, action items and transcripts from Zoom, Google Meet and Teams. A recording bot is optional, as a $25 per seat add-on.
+- **Calls become notes.** Otto writes notes, action items and transcripts from Zoom, Google Meet and Teams.
 - **Deal changes come with proof.** After a call, Otto suggests stage, amount and next step changes, each with the customer's words behind it. They wait in a Suggestions inbox, and nothing changes until you accept.
 
 Once the records are full, you can [ask Otto](/product/ask-ai/) about any account in plain words and get an answer with the quote and date behind each fact. If you'd like to see a call from start to finish, the [Meetings page](/product/meetings/) walks through one.

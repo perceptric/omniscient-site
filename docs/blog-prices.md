@@ -10,7 +10,7 @@ Ratings: only the Capterra scores already in our posts (listed under each tool).
 - Starter: $19/seat/month billed annually
 - Pro: $49/seat/month billed annually
 - Business: $99/seat/month billed annually
-- Call recording with a bot: $25/seat/month add-on. 10% off from 21 seats.
+- No call recording bot and no manager mode or coaching view: neither is built, so never list them.
 
 ## Attio (attio.com/pricing)
 - Free: $0/month, up to 3 users

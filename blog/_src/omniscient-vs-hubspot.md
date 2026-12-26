@@ -77,7 +77,7 @@ Here's what that looks like from the first lead to the closed deal:
 - **Capture everything:** Email and meetings from Gmail or Outlook land on the right person, company and deal.
 - **Engage and meet:** Replies waiting on you rise to the top, and Otto drafts follow-ups you send from your own inbox. Each meeting gets a prep brief before it and notes after it.
 - **Manage the pipeline:** A pipeline board and forecast, custom objects and fields, and fields Otto fills with proof for you to accept.
-- **Run the business:** Ask Otto anything in the app, in Slack or by voice, and get an answer with the quote and date behind each fact. Manager mode adds deal reviews, rep scorecards and call coaching.
+- **Run the business:** Ask Otto anything in the app, in Slack or by voice, and get an answer with the quote and date behind each fact. On Enterprise, you also get AI deal reviews from calls.
 
 If you need marketing email or phone selling, HubSpot is the better pick, since Omniscient has no bulk marketing email or dialer. Omniscient is also a newer product with a shorter track record.
 
@@ -156,7 +156,7 @@ Say you're a team of 5 that wants a forecast. HubSpot Professional comes to $450
 It helps to check where the features you need start:
 
 - On HubSpot, sequences and forecasting start on Professional. CPQ (quoting tools) and billing come with [Revenue Hub](https://www.hubspot.com/pricing/sales), a separate product.
-- On Omniscient, the pipeline board and forecast start on Pro, deal reviews and manager mode come with Enterprise, and a call recording bot costs $25 per seat on top.
+- On Omniscient, the pipeline board and forecast start on Pro, and deal reviews come with Enterprise.
 
 ## Omniscient vs HubSpot setup
 

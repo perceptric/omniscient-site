@@ -58,7 +58,7 @@ Here's what that looks like from the first lead to the closed deal:
 - **Capture everything:** Gmail, Outlook, your calendar and call notes from Zoom, Google Meet and Teams land on the right person, company and deal. Duplicates merge with their full history.
 - **Engage and meet:** Replies waiting on you rise to the top, and Otto drafts follow-ups you send from your own inbox. Each meeting gets a prep brief before it and notes after it.
 - **Manage the pipeline:** Accounts, contacts, opportunities and custom objects, a pipeline board and forecast, and fields Otto fills with proof for you to accept.
-- **Run the business:** Ask anything and get an answer with the quote and date behind each fact. On Enterprise, you also get AI deal reviews from calls and one view to coach every rep.
+- **Run the business:** Ask anything and get an answer with the quote and date behind each fact. On Enterprise, you also get AI deal reviews from calls.
 
 You set Omniscient up yourself, and you can connect your inbox in a few minutes. Monaco is the better pick if you'd like a sales expert to build and run your outbound with you, since Omniscient is software you run. Omniscient is also a newer product with a shorter track record.
 
@@ -128,7 +128,7 @@ Prices are from each vendor's site in December 2026.
 | To start | A $10,000 upfront commit, which buys 1,000,000 credits at one cent each | Growth $39, Pro $59 or Enterprise $129 per seat a month, billed yearly |
 | After that | Monthly billing for what you use, with no lock-in | The same seat price, billed yearly, or 20% more billed monthly |
 | Users | Unlimited users and agents | One seat for each person who sells |
-| Extras | A forward-deployed account executive and strategy support are included | Call recording at $25 a seat, more emails and leads priced by volume |
+| Extras | A forward-deployed account executive and strategy support are included | More emails and leads priced by volume |
 | Trial | Starts with a demo call | 14 days free, no credit card |
 
 ![How Monaco and Omniscient charge. Monaco: a $10,000 upfront commit buys 1,000,000 credits at one cent each, then monthly billing for what you use, with unlimited users. Omniscient: Growth $39, Pro $59 and Enterprise $129 per seat a month, billed yearly](pricing.svg)

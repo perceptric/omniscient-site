@@ -14,11 +14,11 @@ Never shrink Omniscient to one feature ("answers with quotes", "a CRM that fills
 ### End to end, in order
 
 1. **Find customers:** lead lists from a plain description, people at a company, lookalike companies, job changes, the Chrome extension, website forms and webhooks for inbound leads.
-2. **Capture everything:** Gmail, Outlook, calendar, Zoom, Google Meet and Teams notes (optional recording bot), duplicates merged, details filled in, inbox privacy settings, imports from HubSpot, Salesforce, Attio and Pipedrive.
+2. **Capture everything:** Gmail, Outlook, calendar, Zoom, Google Meet and Teams notes, duplicates merged, details filled in, inbox privacy settings, imports from HubSpot, Salesforce, Attio and Pipedrive.
 3. **Engage:** emails to answer at the top, Otto's follow-up drafts in your voice from Knowledge, the team's own templates, sent from your own inbox.
 4. **Meet:** prep briefs, notes, action items, transcripts, suggested stage, amount and next step updates with the customer's words, MEDDICC and BANT from calls.
 5. **Manage the pipeline:** accounts, contacts, opportunities, custom objects and fields, pipeline board and forecast, fields filled with proof and a Suggestions inbox, AI columns, saved views.
-6. **Run the business:** ask anything with sources, manager mode (deal reviews, rep scorecards, call coaching), dashboards and reports from a sentence, record scoring, daily digest and Slack alerts.
+6. **Run the business:** ask anything with sources, deal reviews, dashboards and reports from a sentence, record scoring, daily digest and Slack alerts.
 7. **Automate and extend:** workflows, one-click apps, REST API, webhooks, MCP for Claude, ChatGPT and Cursor.
 
 ### Lines to reuse
@@ -48,8 +48,9 @@ Never shrink Omniscient to one feature ("answers with quotes", "a CRM that fills
 
 - **Growth:** $39 a seat a month billed yearly ($47 monthly). For small teams starting to reach new buyers. A CRM that fills itself in, email campaigns that send themselves, up to 5,000 emails a month, 100 new leads a month, AI notes from every meeting, saving LinkedIn profiles in one click, and the CRM inside ChatGPT and Claude.
 - **Pro:** $59 a seat a month billed yearly ($71 monthly). Most popular. For teams that want a steady flow of new leads. Everything in Growth plus 2,000 new leads a month, up to 10,000 emails a month, the companies visiting your website, and the pipeline board and sales forecast.
-- **Enterprise:** $129 a seat a month billed yearly ($155 monthly). For larger teams that need more volume and coaching. Everything in Pro plus 10,000 new leads a month, up to 50,000 emails a month, AI deal reviews from calls, coaching every rep from one view, and SSO, SCIM and audit logs.
-- **Add-ons:** call recording with a notetaker in Meet, Zoom and Teams, $25 a seat a month; more emails and contacts past the plan's monthly limits, priced by volume.
+- **Enterprise:** $129 a seat a month billed yearly ($155 monthly). For larger teams that need more volume. Everything in Pro plus 10,000 new leads a month, up to 50,000 emails a month, AI deal reviews from calls, and SSO, SCIM and audit logs.
+- **Not built, so never list them:** a call recording bot, manager mode, rep scorecards or a coaching view.
+- **Add-ons:** more emails and contacts past the plan's monthly limits, priced by volume.
 
 For a team of 5, Growth is $195 a month, Pro is $295 and Enterprise is $645, billed yearly. Check /pricing/ before each post; if it differs from this, use /pricing/ and log it in docs/blog-checks.md.
 
