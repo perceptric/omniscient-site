@@ -97,16 +97,16 @@ So:
 - Describe Omniscient in the third person, exactly like every other tool: "Omniscient leaves the field empty when the site doesn't say."
 - Earn trust with specific, correct, fair facts about every tool.
 
-## 7. Headings are questions people search
+## 7. Headings are plain labels
 
-Every H2 and H3 in a post is a plain question someone would type into Google, with the keyword in it: "What Is [X]?", "Why Do You Need [X]?", "How Does [X] Work?", "How Much Does [X] Cost?". Boring and repetitive is right. The full rule, with examples, is in the root `CLAUDE.md` ("Article headings are questions people search").
+Name each section plainly ("Attio Pricing", "How to Choose an Attio Alternative"), and use a question only where a reader would ask one ("What Is an Attio Alternative?"). That's usually 1 to 4 near the top. The full rule is "Article headings are plain labels, with a few natural questions" in the root `CLAUDE.md`.
 
 ## Polish pass with the writing plugins
 
 After the draft is done, run these in order. They polish; the rules in this file, the Listicle guideline and the omniscient-positioning facts always win where a plugin suggests something else (for example, a plugin's em dashes, extra headings, new claims or a different list format).
 
 1. **`humanizer:humanizer`** (or `humanize-writing:humanize-writing`, or `matematic-humanizer:humanizer-en`): strip AI tells from the prose: staged openers, one-line closers, forced triads, "not X but Y", stock AI words, bold labels on every bullet, filler and flat rhythm. Change wording only. Every number, price, date, name, link and claim stays exactly as it was.
-2. **`searchfit-seo:seo-check`** (or `searchfit-seo:on-page-seo`): the `target_keyword` sits in the title, the H1, the first 100 words, most H2s and the meta description; the meta description is 140 to 160 characters and reads like a person wrote it; links to Omniscient's product pages and related posts stay in place. Never stuff the keyword into sentences where it reads oddly.
+2. **`searchfit-seo:seo-check`** (or `searchfit-seo:on-page-seo`): the `target_keyword` sits in the title, the H1, the first 100 words, one H2 and the meta description; the meta description is 140 to 160 characters and reads like a person wrote it; links to Omniscient's product pages and related posts stay in place. Never stuff the keyword into sentences where it reads oddly.
 3. **Reading level:** run `node tools/readability.mjs <slug>`. Aim for grade 8 or lower and about 15 words a sentence or fewer. The score is a guide: fix long, stacked sentences and long words, and never cut a fact to lower it.
 
 ## Review pass
