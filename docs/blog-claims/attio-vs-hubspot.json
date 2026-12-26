@@ -1,0 +1,228 @@
+{
+  "evidence_scope": "Own pages of Attio, HubSpot, and tryomniscient.com/pricing",
+  "checked": "2026-12-26",
+  "claims": [
+    {
+      "id": "attio-prices",
+      "claim": "Attio: Free: $0/month, up to 3 seats; Plus: $40/month for the workspace with 1 seat, then $35/seat/month billed annually; or $50/month with 1 seat, then $44/seat/month billed monthly. Up to 10 seats; Pro: $100/month for the workspace with 1 seat, then $79/seat/month billed annually; or $125/month with 1 seat, then $99/seat/month billed monthly; Ultra: $1,000/month for the workspace with 5 seats, then $189/seat/month, billed annually only",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-trial",
+      "claim": "Attio: 14-day free trial of Pro on every new workspace; afterwards admins can choose any plan, including Free",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-1",
+      "claim": "Attio: Sequences and call intelligence start on Pro. The comparison table marks both as not included on Free and Plus.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-2",
+      "claim": "Attio: Custom objects start on Pro. Free and Plus are marked as not including them.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-3",
+      "claim": "Attio: Plus is for teams of up to 10; the comparison table lists 10 seats for Plus and no limit on Pro.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-4",
+      "claim": "Attio: SSO, SCIM and audit logs on Pro need the Governance add-on at $30 per seat a month, billed annually. They are included with Ultra.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-5",
+      "claim": "Attio: Extra workspace credits on paid plans start at $70 a month billed annually, or $85 billed monthly, for 5,000 credits.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-6",
+      "claim": "Attio: The Free plan stops at 3 users, 50,000 records and 3 objects.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-7",
+      "claim": "Attio: On Free, email sharing covers subject lines and metadata. Full, workspace-wide email sharing starts on Plus.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-8",
+      "claim": "Attio: Ultra is billed annually only and starts at $1,000 a month with 5 seats.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-9",
+      "claim": "Attio: The Free plan includes Ask Attio, automatic enrichment, workflows, and email and calendar sync.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-10",
+      "claim": "Attio: Every plan includes the Attio MCP server, which connects tools such as Claude and ChatGPT to the workspace.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-11",
+      "claim": "Attio: Records are built from your email and calendar on every plan, including Free.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-12",
+      "claim": "Attio: Venture-backed startups with up to 10 seats get 80% off annual Pro and credits in year one and 30% off in year two, if they apply within 90 days of creating the workspace.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-13",
+      "claim": "Attio: Plan upgrades are prorated and downgrades take effect at the next renewal.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-14",
+      "claim": "Attio: Ask Attio credits per user a month: 200 on Free, 1,000 on Plus, 3,000 on Pro, 5,000 on Ultra. Workspace credits: 250, 1,500, 10,000 and 20,000.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "hubspot-prices",
+      "claim": "HubSpot: Free: $0/month, up to 2 users; Starter: from $20/seat/month, with lower prices for new customers; Professional: $90 to $100/seat/month by how you pay, plus $1,500 one-time onboarding; Enterprise: from $150/seat/month, plus $3,500 one-time onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-1",
+      "claim": "HubSpot: Sequences need Sales Hub or Service Hub Professional or Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-2",
+      "claim": "HubSpot: The forecast tool needs Sales Hub or Service Hub Professional or Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/forecast/set-up-the-forecast-tool"
+    },
+    {
+      "id": "hubspot-3",
+      "claim": "HubSpot: Each sequence holds up to 10 email templates.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-4",
+      "claim": "HubSpot: You can't reduce the number of seats you bought until your next renewal date.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/manage-seats"
+    },
+    {
+      "id": "hubspot-5",
+      "claim": "HubSpot: Unused HubSpot Credits expire at the end of each usage period and don't roll over.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing"
+    },
+    {
+      "id": "hubspot-6",
+      "claim": "HubSpot: Professional requires a $1,500 one-time onboarding fee.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-7",
+      "claim": "HubSpot: The free plan covers up to 2 users.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-8",
+      "claim": "HubSpot: View-only seats are free and unlimited on Starter, Professional and Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/manage-seats"
+    },
+    {
+      "id": "hubspot-9",
+      "claim": "HubSpot: Sequences stop on their own when a contact replies or books a meeting.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-10",
+      "claim": "HubSpot: Sales and marketing run on one database.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-11",
+      "claim": "HubSpot: There is a free plan at $0.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "omni-plans",
+      "claim": "Omniscient: Growth $39 billed yearly or $47 monthly, 100 new leads and 5,000 emails a month; Pro $59 or $71, 2,000 leads and 10,000 emails, pipeline board and forecast; Enterprise $129 or $155, 10,000 leads and 50,000 emails; 14-day trial, no card; monthly costs 20% more",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omni-team",
+      "claim": "Five Omniscient seats cost $195, $295 or $645 a month billed yearly",
+      "status": "math",
+      "evidence": "5 x $39, 5 x $59, 5 x $129"
+    },
+    {
+      "id": "team",
+      "claim": "Six people in Oslo who sell training to shipping firms, a firm with 14 ships, the fleet managers and the 30 people a rep wants to reach",
+      "status": "example",
+      "evidence": "Made up; the intro says so"
+    },
+    {
+      "id": "attio-team-of-6",
+      "claim": "Six people on Attio cost $215 a month on Plus and $495 on Pro billed yearly ($5,940 a year), or $620 on Pro billed monthly",
+      "status": "math",
+      "evidence": "$40 + 5 x $35, $100 + 5 x $79, 12 x $495, $125 + 5 x $99"
+    },
+    {
+      "id": "hubspot-team-of-6",
+      "claim": "Six people on HubSpot cost from $120 a month on Starter and $540 to $600 on Professional, so at least $7,980 in the first year with onboarding",
+      "status": "math",
+      "evidence": "6 x $20, 6 x $90, 6 x $100, 12 x $540 + $1,500"
+    },
+    {
+      "id": "omni-team-of-6",
+      "claim": "Six Omniscient seats cost $234, $354 or $774 a month billed yearly",
+      "status": "math",
+      "evidence": "6 x $39, 6 x $59, 6 x $129"
+    },
+    {
+      "id": "hubspot-credits-each",
+      "claim": "500 HubSpot Credits shared by six people is about 83 each",
+      "status": "math",
+      "evidence": "500 / 6; credits a month by plan (500, 3,000, 5,000) from docs/blog-prices.md"
+    },
+    {
+      "id": "hubspot-plan-limits",
+      "claim": "HubSpot Sales Hub: 500 calling minutes and 50 workflows on Starter, 3,000 minutes and 300 workflows on Professional, 500 sequence emails per user a day on Professional, 10 dashboards on Free, 1,000 contacts on Free, over 2,000 apps",
+      "status": "supported",
+      "evidence": "Already in the post, read November 2026 at https://www.hubspot.com/pricing/sales (docs/blog-checks.md, attio-vs-hubspot)"
+    },
+    {
+      "id": "attio-plan-limits",
+      "claim": "Attio: 3 objects on Free, 5 on Plus and 12 on Pro; 3, 15 and 100 reports; 200 and 1,000 emails a month on Free and Plus",
+      "status": "supported",
+      "evidence": "Already in the post, read November 2026 at https://attio.com/pricing (docs/blog-checks.md, attio-vs-hubspot)"
+    }
+  ]
+}

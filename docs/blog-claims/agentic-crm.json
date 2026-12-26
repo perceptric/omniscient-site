@@ -1,0 +1,624 @@
+{
+  "evidence_scope": "Own pages of Attio, Close, Day AI, HubSpot, Lightfield, Salesforce Sales Cloud, and tryomniscient.com/pricing",
+  "checked": "2026-12-26",
+  "claims": [
+    {
+      "id": "attio-prices",
+      "claim": "Attio: Free: $0/month, up to 3 seats; Plus: $40/month for the workspace with 1 seat, then $35/seat/month billed annually; or $50/month with 1 seat, then $44/seat/month billed monthly. Up to 10 seats; Pro: $100/month for the workspace with 1 seat, then $79/seat/month billed annually; or $125/month with 1 seat, then $99/seat/month billed monthly; Ultra: $1,000/month for the workspace with 5 seats, then $189/seat/month, billed annually only",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-trial",
+      "claim": "Attio: 14-day free trial of Pro on every new workspace; afterwards admins can choose any plan, including Free",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-1",
+      "claim": "Attio: Sequences and call intelligence start on Pro. The comparison table marks both as not included on Free and Plus.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-2",
+      "claim": "Attio: Custom objects start on Pro. Free and Plus are marked as not including them.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-3",
+      "claim": "Attio: Plus is for teams of up to 10; the comparison table lists 10 seats for Plus and no limit on Pro.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-4",
+      "claim": "Attio: SSO, SCIM and audit logs on Pro need the Governance add-on at $30 per seat a month, billed annually. They are included with Ultra.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-5",
+      "claim": "Attio: Extra workspace credits on paid plans start at $70 a month billed annually, or $85 billed monthly, for 5,000 credits.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-6",
+      "claim": "Attio: The Free plan stops at 3 users, 50,000 records and 3 objects.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-7",
+      "claim": "Attio: On Free, email sharing covers subject lines and metadata. Full, workspace-wide email sharing starts on Plus.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-8",
+      "claim": "Attio: Ultra is billed annually only and starts at $1,000 a month with 5 seats.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-9",
+      "claim": "Attio: The Free plan includes Ask Attio, automatic enrichment, workflows, and email and calendar sync.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-10",
+      "claim": "Attio: Every plan includes the Attio MCP server, which connects tools such as Claude and ChatGPT to the workspace.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-11",
+      "claim": "Attio: Records are built from your email and calendar on every plan, including Free.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-12",
+      "claim": "Attio: Venture-backed startups with up to 10 seats get 80% off annual Pro and credits in year one and 30% off in year two, if they apply within 90 days of creating the workspace.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-13",
+      "claim": "Attio: Plan upgrades are prorated and downgrades take effect at the next renewal.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-14",
+      "claim": "Attio: Ask Attio credits per user a month: 200 on Free, 1,000 on Plus, 3,000 on Pro, 5,000 on Ultra. Workspace credits: 250, 1,500, 10,000 and 20,000.",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "close-prices",
+      "claim": "Close: Solo: $9/month billed annually or $19/month billed monthly, 1 user; Essentials: $35/user/month billed annually or $49/user/month billed monthly; Growth: $99/user/month billed annually or $109/user/month billed monthly; Scale: $139/user/month billed annually or $149/user/month billed monthly",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-trial",
+      "claim": "Close: 14-day free trial, no credit card required, with calling and AI credits included",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-1",
+      "claim": "Close: Solo is for 1 user only and holds up to 10,000 leads.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-2",
+      "claim": "Close: Workflows, which automate emails, SMS and next steps, start on Growth at $99/user/month billed annually.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-3",
+      "claim": "Close: The Power Dialer starts on Growth, and the Predictive Dialer starts on Scale at $139/user/month billed annually.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-4",
+      "claim": "Close: Calls, texts and phone numbers are billed on top of every plan.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-5",
+      "claim": "Close: Call Assistant, which transcribes and summarizes phone calls, costs $50/month per account plus $0.02 per recorded minute on every plan.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-6",
+      "claim": "Close: Included AI credits (500 on Solo, then 1,000, 1,500 and 2,000 per user a month) do not roll over.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-7",
+      "claim": "Close: Everyone in an organization is on the same paid plan.",
+      "status": "supported",
+      "evidence": "https://help.close.com/account-management/plans-and-billing"
+    },
+    {
+      "id": "close-8",
+      "claim": "Close: On annual plans, downgrades and cancellations wait until the end of the term.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-9",
+      "claim": "Close: Calling is built in on every plan, so there is no separate phone system to buy.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-10",
+      "claim": "Close: Users and leads are unlimited from Essentials.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-11",
+      "claim": "Close: Every plan includes the Chloe assistant and AI Agents.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-12",
+      "claim": "Close: Every plan can connect to AI tools such as ChatGPT and Claude through MCP.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-13",
+      "claim": "Close: Close moves standard data from HubSpot, Salesforce, Pipedrive and other CRMs for free.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-14",
+      "claim": "Close: New customers can get their first subscription payment back within 30 days.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "dayai-prices",
+      "claim": "Day AI: Free: $0/month for teammates, once the workspace has a Professional agent or higher; Turbo: $24/agent/month; the page says prices reflect annual billing, paid upfront. It shows no separate monthly-billing figure; Professional: $60/agent/month; the page says prices reflect annual billing, paid upfront. It shows no separate monthly-billing figure; Executive: $200/agent/month; the page says prices reflect annual billing, paid upfront. It shows no separate monthly-billing figure; Super: $800/agent/month, annual plans only",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing"
+    },
+    {
+      "id": "dayai-trial",
+      "claim": "Day AI: No trial was found on the saved pricing page",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing"
+    },
+    {
+      "id": "dayai-1",
+      "claim": "Day AI: Every workspace needs at least one Professional or Executive agent, and Professional is $60/agent/month at annual rates.",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing"
+    },
+    {
+      "id": "dayai-2",
+      "claim": "Day AI: Pipeline and opportunity management starts on Professional. The table marks it as not included on Free and Turbo.",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing"
+    },
+    {
+      "id": "dayai-3",
+      "claim": "Day AI: The listed prices reflect annual billing, paid upfront.",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing"
+    },
+    {
+      "id": "dayai-4",
+      "claim": "Day AI: Contact identification starts on Executive at $200/agent/month.",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing"
+    },
+    {
+      "id": "dayai-5",
+      "claim": "Day AI: Creating campaigns from existing lists starts on Executive at $200/agent/month. Professional can draft and send campaign sequences.",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing"
+    },
+    {
+      "id": "dayai-6",
+      "claim": "Day AI: Prospecting for net-new accounts is on Super, at $800/agent/month on annual plans only.",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing"
+    },
+    {
+      "id": "dayai-7",
+      "claim": "Day AI: Professional has 5 automated skill slots, Turbo has 2, and Executive and Super have 10.",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing"
+    },
+    {
+      "id": "dayai-8",
+      "claim": "Day AI: Teammates join free once the workspace has a Professional agent or higher.",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing"
+    },
+    {
+      "id": "dayai-9",
+      "claim": "Day AI: Pricing is a flat monthly rate per agent, with no per-seat fees and no usage-based pricing.",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing"
+    },
+    {
+      "id": "dayai-10",
+      "claim": "Day AI: Free teammates still get their meetings, emails and interactions captured.",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing"
+    },
+    {
+      "id": "dayai-11",
+      "claim": "Day AI: You can change an agent’s tier at any time and billing adjusts immediately.",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing"
+    },
+    {
+      "id": "dayai-12",
+      "claim": "Day AI: Volume discounts apply automatically from 21 agents.",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing"
+    },
+    {
+      "id": "hubspot-prices",
+      "claim": "HubSpot: Free: $0/month, up to 2 users; Starter: from $20/seat/month, with lower prices for new customers; Professional: $90 to $100/seat/month by how you pay, plus $1,500 one-time onboarding; Enterprise: from $150/seat/month, plus $3,500 one-time onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-1",
+      "claim": "HubSpot: Sequences need Sales Hub or Service Hub Professional or Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-2",
+      "claim": "HubSpot: The forecast tool needs Sales Hub or Service Hub Professional or Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/forecast/set-up-the-forecast-tool"
+    },
+    {
+      "id": "hubspot-3",
+      "claim": "HubSpot: Each sequence holds up to 10 email templates.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-4",
+      "claim": "HubSpot: You can't reduce the number of seats you bought until your next renewal date.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/manage-seats"
+    },
+    {
+      "id": "hubspot-5",
+      "claim": "HubSpot: Unused HubSpot Credits expire at the end of each usage period and don't roll over.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing"
+    },
+    {
+      "id": "hubspot-6",
+      "claim": "HubSpot: Professional requires a $1,500 one-time onboarding fee.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-7",
+      "claim": "HubSpot: The free plan covers up to 2 users.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-8",
+      "claim": "HubSpot: View-only seats are free and unlimited on Starter, Professional and Enterprise.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/manage-seats"
+    },
+    {
+      "id": "hubspot-9",
+      "claim": "HubSpot: Sequences stop on their own when a contact replies or books a meeting.",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-10",
+      "claim": "HubSpot: Sales and marketing run on one database.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-11",
+      "claim": "HubSpot: There is a free plan at $0.",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "lightfield-prices",
+      "claim": "Lightfield: Growth: Price not shown, contact sales; billed annually. Up to 20 seats; Enterprise: Price not shown, contact sales; billed annually. 21+ seats; Extra capture seat: $200/month per capture seat, billed annually",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-trial",
+      "claim": "Lightfield: No trial was found on the saved pricing page",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-1",
+      "claim": "Lightfield: Growth and Enterprise are both sold through Talk to sales, and the page points buyers to a call to choose a pricing model.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-2",
+      "claim": "Lightfield: Growth is billed annually, with up to 20 seats and up to 750,000 records.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-3",
+      "claim": "Lightfield: An additional capture seat costs $200 a month, billed annually.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-4",
+      "claim": "Lightfield: Email and meeting sync, recording and automatic record updates are for users with a capture seat.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-5",
+      "claim": "Lightfield: Customers who go over their credits without a cap are billed at a pre-agreed overage rate.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-6",
+      "claim": "Lightfield: Unused workspace credits do not carry over at year end.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-7",
+      "claim": "Lightfield: Custom roles and permissions by object and record, and audit logs, are listed on Enterprise, which is for 21+ seats.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-8",
+      "claim": "Lightfield: Bi-directional CRM sync and custom integrations are listed on Enterprise.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-9",
+      "claim": "Lightfield: One platform takes the place of a CRM, call recorder, sequencer and enrichment tools.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-10",
+      "claim": "Lightfield: Growth includes email and LinkedIn sequences, prospecting, list building and enrichment.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-11",
+      "claim": "Lightfield: Growth captures email and Slack, records meetings and suggests record updates.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-12",
+      "claim": "Lightfield: Workspace members on Growth and Enterprise get viewer seats, which can view records and query them in Chat.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "lightfield-13",
+      "claim": "Lightfield: Credits are pooled across the workspace, and you can put a hard cap on usage.",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "salesforce-prices",
+      "claim": "Salesforce Sales Cloud: Free Suite: $0/user/month (comparison table, no billing label); Starter Suite: $25/user/month, billed monthly or annually; Pro Suite: $100/user/month billed annually; Core: $195/user/month billed annually; Advanced: $395/user/month billed annually; Max: $550/user/month billed annually",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-trial",
+      "claim": "Salesforce Sales Cloud: 30-day free trial, no credit card. The Starter Suite trial covers up to 10 users.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-1",
+      "claim": "Salesforce Sales Cloud: Quoting and forecasting start on Pro Suite at $100/user/month. The comparison table marks Quotes as not included on Free Suite and Starter Suite.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-2",
+      "claim": "Salesforce Sales Cloud: Flow Builder, the automation tool, is marked as not included on Free Suite and Starter Suite. Pro Suite allows 5 flows per org.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-3",
+      "claim": "Salesforce Sales Cloud: Web Services API access is marked as not included on Free Suite and Starter Suite, and costs an extra $25/user/month on Pro Suite.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-4",
+      "claim": "Salesforce Sales Cloud: Advanced pipeline management and forecasting, opportunity scoring and conversation intelligence start on Core at $195/user/month.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-5",
+      "claim": "Salesforce Sales Cloud: Lead scoring is a paid extra on Core at $195/user/month and is included from Advanced at $395.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-6",
+      "claim": "Salesforce Sales Cloud: Agentforce for Sales starts at $150/user/month as an add-on. It is sold for Core and Advanced and included in Max.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-7",
+      "claim": "Salesforce Sales Cloud: Pro Suite and every plan above it is priced on annual billing, and Salesforce says most of its products use annual contracts.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-8",
+      "claim": "Salesforce Sales Cloud: The Salesforce Mobile App is marked as not included on Free Suite. It starts on Starter Suite at $25/user/month.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-9",
+      "claim": "Salesforce Sales Cloud: Starter Suite is $25/user/month and can be billed monthly or annually.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-10",
+      "claim": "Salesforce Sales Cloud: Starter Suite syncs emails, events and contacts automatically.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-11",
+      "claim": "Salesforce Sales Cloud: Gmail or Outlook email integration is marked as included on every plan, Free Suite too.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-12",
+      "claim": "Salesforce Sales Cloud: Starter Suite covers sales, service, marketing and commerce, and includes Slack at no extra cost.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-13",
+      "claim": "Salesforce Sales Cloud: Premier Success support is included with Core, Advanced and Max.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-14",
+      "claim": "Salesforce Sales Cloud: You can add products or move up a plan at any time.",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "omni-plans",
+      "claim": "Omniscient: Growth $39 billed yearly or $47 monthly, 100 new leads and 5,000 emails a month; Pro $59 or $71, 2,000 leads and 10,000 emails, pipeline board and forecast; Enterprise $129 or $155, 10,000 leads and 50,000 emails; 14-day trial, no card; monthly costs 20% more",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omni-team",
+      "claim": "Five Omniscient seats cost $195, $295 or $645 a month billed yearly",
+      "status": "math",
+      "evidence": "5 x $39, 5 x $59, 5 x $129"
+    },
+    {
+      "id": "rating-salesforce",
+      "claim": "Rated 4.4 on Capterra",
+      "status": "supported",
+      "evidence": "https://www.capterra.com/p/61368/Salesforce/reviews/ (docs/blog-prices.md)"
+    },
+    {
+      "id": "rating-hubspot-crm",
+      "claim": "Rated 4.5 on Capterra",
+      "status": "supported",
+      "evidence": "https://www.capterra.com/p/152373/HubSpot-CRM/reviews/ (docs/blog-prices.md)"
+    },
+    {
+      "id": "count",
+      "claim": "The post lists 6 tools",
+      "status": "math",
+      "evidence": "Counted from the numbered headings"
+    },
+    {
+      "id": "team",
+      "claim": "Five people in Vancouver who sell heat pumps to apartment owners, their Burnaby landlord and the quotes in the post",
+      "status": "example",
+      "evidence": "Made up; the intro says so"
+    },
+    {
+      "id": "agentforce-team-of-5",
+      "claim": "Salesforce Core with Agentforce for Sales starts at $345 a person, so five people pay $1,725 a month",
+      "status": "math",
+      "evidence": "$195 + $150 = $345, and 5 x $345 = $1,725"
+    },
+    {
+      "id": "salesforce-vs-hubspot",
+      "claim": "$1,725 is over three times the $500 five people pay for HubSpot Professional",
+      "status": "math",
+      "evidence": "1,725 / 500 = 3.45"
+    },
+    {
+      "id": "attio-pro-team-of-5",
+      "claim": "Five people on Attio Pro cost $416 a month billed annually",
+      "status": "math",
+      "evidence": "$100 + 4 x $79"
+    },
+    {
+      "id": "day-ai-super-year",
+      "claim": "One Day AI Super agent costs $9,600 a year",
+      "status": "math",
+      "evidence": "12 x $800"
+    },
+    {
+      "id": "lightfield-two-seats",
+      "claim": "Two extra Lightfield capture seats cost $4,800 a year",
+      "status": "math",
+      "evidence": "2 x $200 x 12"
+    },
+    {
+      "id": "hubspot-team-of-5",
+      "claim": "Five people on HubSpot Professional cost $450 to $500 a month, and at least $1,950 in the first month with onboarding",
+      "status": "math",
+      "evidence": "5 x $90, 5 x $100, and $450 + $1,500"
+    },
+    {
+      "id": "best-ai-crm-count",
+      "claim": "The best AI CRM post compares 14 tools",
+      "status": "math",
+      "evidence": "Counted from the numbered headings in blog/_src/best-ai-crm.md"
+    },
+    {
+      "id": "older-tool-claims",
+      "claim": "Attio custom agents, model choice and run log; Day AI named agents and notetaker; HubSpot Agent Hub, Prospecting and Data Agents; Agentforce SDR and Sales Coach agents",
+      "status": "supported",
+      "evidence": "Already in the post and linked there; https://attio.com/platform/custom-agents, https://www.hubspot.com/products/artificial-intelligence, https://www.salesforce.com/agentforce/"
+    }
+  ]
+}
