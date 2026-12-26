@@ -81,7 +81,7 @@ Ratings: only the Capterra scores already in our posts (listed under each tool).
 
 ## Zoho CRM (zoho.com/crm/zohocrm-pricing.html)
 - Free: $0/month, up to 3 users
-- Paid plan figures don't load for our reader. Write "Standard, Professional and Enterprise: [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)". Yearly saves up to 34%.
+- Standard: $14/user/month billed annually or $20 billed monthly; Professional: $23 or $35; Enterprise: $40 or $50 (read in a browser in December, see docs/blog-checks.md). A plain request sees no US prices, so re-read them in a browser, or link "See Zoho's pricing".
 - Rating: 4.3/5 on Capterra (https://www.capterra.com/p/155928/Zoho-CRM/reviews/)
 
 ## Twenty (twenty.com/pricing, re-read December 26, 2026)
@@ -155,7 +155,7 @@ Ratings: only the Capterra scores already in our posts (listed under each tool).
 
 ## EngageBay (engagebay.com/pricing)
 - Free: $0/month for up to 15 users, 250 contacts
-- Basic: $14.99/user/month billed annually (Growth and Pro figures are unlabeled; link to the pricing page for them)
+- Basic: $13.79/user/month billed annually or $14.99 billed monthly; Growth: $59.79 or $64.99; Pro: $110.39 or $119.99 (docs/blog-checks.md)
 
 ## Coffee (coffee.ai/pricing)
 - Grande: $50/user/month, 14-day free trial
