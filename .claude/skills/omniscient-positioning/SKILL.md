@@ -56,7 +56,7 @@ For a team of 5, Growth is $195 a month, Pro is $295 and Enterprise is $645, bil
 
 ## Honest trade-offs you may use
 
-No phone dialer (Close fits phone teams). No bulk marketing email (HubSpot fits). Lead finding and outreach start on Growth; the pipeline forecast starts on Pro, and coaching on Enterprise. Newer product with a shorter track record.
+No phone dialer (Close fits phone teams). No bulk marketing email (HubSpot fits). Lead finding and outreach start on Growth; the pipeline forecast starts on Pro, and deal reviews on Enterprise. Newer product with a shorter track record.
 
 ## Never say
 
