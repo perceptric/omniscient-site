@@ -38,7 +38,7 @@ Let's follow one team through this guide: a founder and four reps in Portland wh
 
 Then they want more. Email sync, automations and the forecast view start on Growth, with 5 sequences for the whole company to share. LeadBooster, the lead capture kit, comes with Premium. Each wish is another plan away, and [Pipedrive's pricing](https://www.pipedrive.com/en/pricing) shows what that costs today.
 
-![Pipedrive's four plans and what each adds: Lite has 2,500 leads and deals per user, with LeadBooster at extra cost; Growth adds sequences and the forecast view, 5,000 leads and deals per user and up to 50 reports; Premium includes LeadBooster and the team inbox, up to 25 sequences and 15,000 leads and deals in total; Ultimate allows up to 500 custom fields and 500 reports per user. LinkedIn isn't part of any plan, and Marketplace apps such as LinkMatch add it.](plans.svg)
+![Pipedrive's four plans and what each adds: Lite has 2,500 leads and deals per user, with LeadBooster at extra cost; Growth adds sequences and the forecast view, 5,000 leads and deals per user and up to 50 reports; Premium includes LeadBooster and the team inbox, up to 25 sequences and 15,000 leads and deals per user; Ultimate allows up to 500 custom fields and 500 reports per user. LinkedIn isn't part of any plan, and Marketplace apps such as LinkMatch add it.](plans.svg)
 
 A Pipedrive alternative can put some of that within reach sooner:
 

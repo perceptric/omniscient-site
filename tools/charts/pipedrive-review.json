@@ -2,7 +2,7 @@
  {
   "file": "plans.svg",
   "svgTitle": "Pipedrive plans and limits",
-  "desc": "Pipedrive plans and their limits: Lite has pipelines, Insights and AI reports with 2,500 active leads and deals per user; Growth adds email sync, automations and sequences with 5,000 per user; Premium adds LeadBooster, custom scoring and the team inbox with 15,000 leads and deals per company; Ultimate adds contact data enrichment and security rules, with up to 500 custom fields and 500 reports per user. From Pipedrive's help center, November 2026.",
+  "desc": "Pipedrive plans and their limits: Lite has pipelines, Insights and AI reports with 2,500 leads and deals per user; Growth adds email sync, automations and sequences with 5,000 per user; Premium adds LeadBooster, custom scoring and the team inbox with 15,000 leads and deals per user; Ultimate adds contact data enrichment and security rules, with up to 500 custom fields and 500 reports per user. From Pipedrive's help center, November 2026.",
   "type": "matrix",
   "label": "Pipedrive plans",
   "title": "Four plans, by limits",
@@ -35,7 +35,7 @@
     "name": "Premium",
     "cells": [
      "LeadBooster, scoring, team inbox",
-     "15,000 leads and deals per company"
+     "15,000 leads and deals per user"
     ]
    },
    {

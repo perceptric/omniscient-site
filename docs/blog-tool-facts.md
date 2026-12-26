@@ -36,7 +36,7 @@ Sources: https://knowledge.hubspot.com/account-management/manage-seats, https://
 Limits:
 - Email sync starts on Growth. Why it matters: On Lite, reps log emails by hand.
 - Automations start on Growth, with 50 a company (150 on Premium, 250 on Ultimate). Why it matters: On Lite, someone has to remember each follow-up.
-- Lite holds 2,500 leads and deals a seat, and Growth 5,000 a seat. Why it matters: Won, lost and open deals all count, so old ones need archiving.
+- Leads and deals a seat: 2,500 on Lite, 5,000 on Growth, 15,000 on Premium and 20,000 on Ultimate, up to 300,000 a company. Why it matters: Won, lost and open deals all count, so old ones need archiving.
 - AI email writing starts on Premium. Why it matters: Reps on Lite and Growth write their own follow-ups.
 - Growth has 5 sequences a company, Premium 25 and Ultimate 50. Why it matters: The whole company shares them, so reps can't each keep a set.
 - Growth syncs 1 email account a user, Premium 3. Why it matters: A rep with two inboxes needs Premium.
