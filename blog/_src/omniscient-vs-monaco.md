@@ -57,7 +57,7 @@ It helps at three points where deals often slip.
 
 **Before the first email.** You describe your buyer in a sentence, like "software companies with 20 or more staff." Otto returns a lead list with work emails, and you pick who's worth writing to. When someone replies, that email moves to the top with a draft answer under it.
 
-**Around the call.** It's hard to sound prepared when you can't remember what this buyer asked last time. A brief beforehand says who's coming and what they asked. If they say, "We need this live before our contract ends in March," Otto puts it in the notes and suggests a next step for you to accept.
+**Around the call.** It's hard to sound prepared when you can't remember what this buyer asked last time. On Pro, a brief beforehand says who's coming and what they asked. If they say, "We need this live before our contract ends in March," Otto puts it in the notes and suggests a next step for you to accept.
 
 **After they sign.** Whoever looks after the customer next asks Otto what was promised, and gets the buyer's words with the date. That can save you a handover meeting.
 

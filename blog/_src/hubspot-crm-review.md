@@ -172,7 +172,7 @@ For a wider view, our roundup of [HubSpot CRM alternatives](/blog/hubspot-crm-al
 
 If your marketers send a newsletter each week, keep HubSpot for it. Omniscient has no bulk marketing email and no phone dialer. Its pipeline board and forecast start on Pro, deal reviews come with Enterprise, and it's a newer product with a shorter track record.
 
-Your reps may need something different. They can type "IT managers at mid-size software companies", and Otto, Omniscient's agent, builds a lead list with work emails. Before a call, there's a brief to read. After it, Otto suggests a new amount and next step, with the buyer's words beside each, and you decide what to accept.
+Your reps may need something different. They can type "IT managers at mid-size software companies", and Otto, Omniscient's agent, builds a lead list with work emails. On Pro, there's a brief to read before a call. After it, Otto suggests a new amount and next step, with the buyer's words beside each, and you decide what to accept.
 
 When someone new takes over an account and asks what the customer was promised, the answer comes with the quote and its date. It's drawn from [Omniscience](/product/omniscience/), a shared memory of every customer conversation. Otto works from [skills](/product/skills/), set playbooks for jobs like prepping a meeting, and your team can write its own. Together, that's one agentic CRM for the whole sales motion.
 

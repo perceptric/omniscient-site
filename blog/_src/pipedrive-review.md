@@ -160,7 +160,7 @@ Here's where we'd look for each one:
 
 Let's start with where it stops. Omniscient has no phone dialer and no bulk marketing email, so you'd need another tool for those. The pipeline board and forecast start on Pro, and deal reviews come with Enterprise. It's also a newer product than Pipedrive, with a shorter track record.
 
-What you get for that is one agentic CRM for the whole sales motion. You describe a good buyer, such as purchasing managers at growing manufacturers, and Otto, the built-in agent, builds a lead list with work emails. Before the first meeting there's a prep brief.
+What you get for that is one agentic CRM for the whole sales motion. You describe a good buyer, such as purchasing managers at growing manufacturers, and Otto, the built-in agent, builds a lead list with work emails. On Pro, there's a prep brief before the first meeting.
 
 On the call, the buyer asks for a new quote by Friday. Otto writes the notes and suggests that as the next step, with the buyer's own words next to it. Nothing changes on the deal until you accept. If that rep leaves, the next one can ask what was promised and see the exact words with their date. That works because every email and meeting is saved in [Omniscience](/product/omniscience/), a shared memory your team and AI agents read from.
 

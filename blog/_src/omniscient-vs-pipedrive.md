@@ -57,7 +57,7 @@ What it adds is everything around the board. Omniscient is one agentic CRM for t
 
 Take one deal. You describe your buyer to Otto, say "B2B companies with a sales team and two or more offices", and get a lead list with work emails. You save the ones that fit and write to the right person at each.
 
-One of them books a video call, and Otto prepares a short brief beforehand. During the call the buyer says, "We like it, but legal has to approve it before we start." That line ends up in the notes, and Otto suggests a next step: set up a call with legal. You accept it, so the card is right before your next meeting starts.
+One of them books a video call, and on Pro, Otto prepares a short brief beforehand. During the call the buyer says, "We like it, but legal has to approve it before we start." That line ends up in the notes, and Otto suggests a next step: set up a call with legal. You accept it, so the card is right before your next meeting starts.
 
 Three weeks later, a teammate takes over the deal and asks what's holding it up. They get the buyer's sentence and the date it was said, even if you're on vacation.
 
