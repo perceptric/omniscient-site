@@ -111,6 +111,8 @@ Then compare the polished post with the copy you saved, so no price or limit cha
 
 ## Review pass
 
+Run `python3 .claude/skills/blog-voice/scripts/audit_post.py <slug>` first. It finds template openings, drawbacks with no consequence, wrong lengths and sentences copied from another post. It can't tell whether a line is true or worth reading, so you still do the rest by hand.
+
 Before you finish, read the first two sentences of every section. If a reader could guess them without opening the post, add an example, a number or the honest catch.
 
 Then reread the post as a new reader would. Rewrite any line that sounds cold, bossy, salesy or stiff. Then search the draft:
