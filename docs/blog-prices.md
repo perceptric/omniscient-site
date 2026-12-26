@@ -19,7 +19,7 @@ Ratings: only the Capterra scores already in our posts (listed under each tool).
 - Pro: $100/month for the workspace and first user, then $79/user/month billed annually; or $125, then $99/user/month billed monthly
 - Ultra: $1,000/month with 5 users, then $189/user/month, billed annually
 - 14-day free trial of Pro. Startup program: 80% off yearly Pro and credits in year 1, 30% in year 2, up to 10 users.
-- AI on credits: 100 to 2,500 Ask Attio credits per user a month, 250 to 20,000 workspace credits a month by plan.
+- AI on credits: 200 to 5,000 Ask Attio credits per user a month, 250 to 20,000 workspace credits a month by plan.
 
 ## HubSpot Sales Hub (hubspot.com/pricing/sales)
 - Free: $0/month, up to 2 users
@@ -84,28 +84,28 @@ Ratings: only the Capterra scores already in our posts (listed under each tool).
 - Paid plan figures don't load for our reader. Write "Standard, Professional and Enterprise: [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)". Yearly saves up to 34%.
 - Rating: 4.3/5 on Capterra (https://www.capterra.com/p/155928/Zoho-CRM/reviews/)
 
-## Twenty (twenty.com/pricing)
+## Twenty (twenty.com/pricing, re-read December 26, 2026)
 - Self-hosting the open-source version is free. 30-day free trial, no credit card.
 - Pro: $9/user/month billed annually
-- Organization: $39/user/month billed annually
-- Enterprise: from $50,000/year
+- Organization: $19/user/month billed annually
+- Enterprise: $39/user/month billed annually, with SSO
 
 ## Day AI (day.ai/pricing)
 - Free: $0/month. Charged per agent, teammates free once a Professional agent or higher is on the workspace.
 - Turbo: $24/agent/month; Professional: $60/agent/month; Executive: $200/agent/month (the page says prices reflect annual billing, paid upfront)
 - Super: $800/agent/month, annual plans only
 
-## Clarify (clarify.ai/pricing)
+## Clarify (clarify.ai/pricing, re-read December 26, 2026)
 - Free: $0/month, unlimited seats, 1,000 credits a month
-- Starter: $50/month for the workspace, unlimited seats, billed monthly or annually
+- Starter: $40/month for the workspace billed annually or $50/month billed monthly, unlimited seats, 5,000 credits a month
 - Growth: from $1,000/month, billed annually
 - Enterprise: Custom pricing, contact sales
 
-## Lightfield (lightfield.com/pricing)
-- Starter: $89/user/month billed monthly, up to 3 seats, 14-day free trial
-- Pro: $999/month for the workspace billed annually, 5 capture seats, any number of viewer seats
-- Growth: $2,999/month for the workspace billed annually
-- Enterprise: Custom pricing, contact sales
+## Lightfield (lightfield.com/pricing, re-read December 26, 2026)
+- Growth: Custom pricing through sales, billed annually, up to 20 seats
+- Enterprise: Custom pricing through sales, billed annually, 21 seats or more
+- Extra capture seat: $200/month billed annually
+- The $89, $999 and $2,999 plans are no longer shown, so don't use them.
 
 ## Salesflare (salesflare.com/pricing, re-read December 26, 2026)
 - No free plan. 30-day free trial, no credit card.
@@ -140,7 +140,7 @@ Ratings: only the Capterra scores already in our posts (listed under each tool).
 - 7-day free trial, card required.
 - Premium: $12/user/month billed annually or $20/user/month billed monthly
 - Professional: $20/user/month billed annually or $34/user/month billed monthly
-- Team: $40/user/month billed monthly
+- Team: $39/seat/month billed annually or $49/seat/month billed monthly, minimum 2 seats
 
 ## Affinity (affinity.co/pricing)
 - Essential: $2,000/user/year; Scale: $2,300/user/year; Advanced: $2,700/user/year, billed annually

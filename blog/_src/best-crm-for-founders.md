@@ -292,10 +292,9 @@ Lightfield is an AI CRM built for founders who want capture and call recording i
 
 **Pricing**
 
-- Starter: [$89/user/month billed monthly](https://lightfield.com/pricing), up to 3 seats
-- Pro: $999/month for the workspace billed annually, 5 capture seats
-- Growth: $2,999/month for the workspace billed annually
-- Enterprise: Custom pricing, contact sales
+- Growth: [Custom pricing](https://lightfield.com/pricing), billed annually, up to 20 seats
+- Enterprise: Custom pricing, billed annually, 21 seats or more
+- Extra capture seat: $200/month billed annually
 
 ### 9. Day AI
 
@@ -347,7 +346,7 @@ Clarify is an autonomous AI CRM built for founders who want every teammate in at
 **Pricing**
 
 - Free: [$0/month](https://www.clarify.ai/pricing), unlimited seats, 1,000 credits a month
-- Starter: $50/month for the workspace, billed monthly or annually
+- Starter: $40/month for the workspace billed annually or $50/month billed monthly, with 5,000 credits a month
 - Growth: from $1,000/month billed annually
 - Enterprise: Custom pricing, contact sales
 
@@ -375,8 +374,8 @@ Twenty is a dedicated open source CRM designed for technical founders who want t
 
 - Self-hosted: $0 for the open source version
 - Pro: [$9/user/month billed annually](https://twenty.com/pricing)
-- Organization: $39/user/month billed annually
-- Enterprise: from $50,000/year
+- Organization: $19/user/month billed annually
+- Enterprise: $39/user/month billed annually
 
 ### 12. Streak
 
@@ -433,7 +432,7 @@ Dex is a dedicated personal CRM designed to keep a founder's network in one plac
 
 - Premium: [$12/user/month billed annually](https://getdex.com/pricing) or $20/user/month billed monthly
 - Professional: $20/user/month billed annually or $34/user/month billed monthly
-- Team: $40/user/month billed monthly
+- Team: $39/seat/month billed annually or $49/seat/month billed monthly, from 2 seats
 
 ## 13 Best CRMs for Founders in 2027: Recap Table
 
@@ -446,9 +445,9 @@ Pipedrive | pipedrive.com | 4.5/5 | Nova meeting briefs on every plan | [See pri
 folk | folk.app | 4.5/5 | LinkedIn extension and reminders | [$24/user/month](https://www.folk.app/pricing)
 Close | close.com | 4.7/5 | Built-in calling, email and SMS | [$9/month billed annually](https://www.close.com/pricing)
 Salesflare | salesflare.com | 4.7/5 | Fills itself in from email | [$29/user/month billed annually](https://salesflare.com/pricing)
-Lightfield | lightfield.com | Not rated | Capture and call recording | [$89/user/month billed monthly](https://lightfield.com/pricing)
+Lightfield | lightfield.com | Not rated | Capture and call recording | [Custom pricing, billed annually](https://lightfield.com/pricing)
 Day AI | day.ai | Not rated | Agents with free teammate seats | [$24/agent/month billed annually](https://day.ai/pricing)
-Clarify | clarify.ai | Not rated | Unlimited seats, priced by credits | [$50/month for the workspace](https://www.clarify.ai/pricing)
+Clarify | clarify.ai | Not rated | Unlimited seats, priced by credits | [$40/month for the workspace, billed annually](https://www.clarify.ai/pricing)
 Twenty | twenty.com | Not rated | Open source and self-hostable | [$9/user/month billed annually](https://twenty.com/pricing)
 Streak | streak.com | 4.5/5 | Pipelines inside Gmail | [$49/user/month billed annually](https://www.streak.com/pricing)
 Dex | getdex.com | Not rated | Personal network in one place | [$12/user/month billed annually](https://getdex.com/pricing)

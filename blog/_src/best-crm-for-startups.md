@@ -451,8 +451,8 @@ Twenty is a dedicated open source CRM designed for technical startups that want 
 
 - Self-hosted: $0 for the open source version
 - Pro: [$9/user/month billed annually](https://twenty.com/pricing)
-- Organization: $39/user/month billed annually
-- Enterprise: from $50,000/year
+- Organization: $19/user/month billed annually
+- Enterprise: $39/user/month billed annually
 
 ## 13 Best CRMs for Startups in 2027: Recap Table
 

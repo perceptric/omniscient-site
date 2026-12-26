@@ -128,7 +128,7 @@ Omniscient reads your Gmail or Outlook mailbox to fill in records. Replies waiti
 
 ## AI in Attio and Omniscient
 
-Attio prices its AI with credits. Each user gets 100 to 2,500 Ask Attio credits a month, and the workspace gets 250 to 20,000 credits a month, depending on the plan. Workspace credits pay for AI features and workflows.
+Attio prices its AI with credits. Each user gets 200 to 5,000 Ask Attio credits a month, and the workspace gets 250 to 20,000 credits a month, depending on the plan. Workspace credits pay for AI features and workflows.
 
 Omniscient puts the CRM's AI in the seat price, so Ask Otto and skills like finding leads run on each seat, with one number to plan around.
 

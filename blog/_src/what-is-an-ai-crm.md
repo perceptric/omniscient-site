@@ -273,10 +273,9 @@ Lightfield is an AI CRM built for funded sales teams, founders and revenue leade
 
 **Pricing**
 
-- Starter: [$89/user/month billed monthly](https://lightfield.com/pricing), up to 3 seats
-- Pro: $999/month for the workspace billed annually
-- Growth: $2,999/month for the workspace billed annually
-- Enterprise: Custom pricing, contact sales
+- Growth: [Custom pricing](https://lightfield.com/pricing), billed annually, up to 20 seats
+- Enterprise: Custom pricing, billed annually, 21 seats or more
+- Extra capture seat: $200/month billed annually
 
 ### 7. Clarify
 
@@ -301,7 +300,7 @@ Clarify is an AI CRM designed to get a whole small team into the CRM without pay
 **Pricing**
 
 - Free: [$0/month](https://www.clarify.ai/pricing) with unlimited seats and 1,000 credits a month
-- Starter: $50/month for the workspace billed monthly or annually
+- Starter: $40/month for the workspace billed annually or $50/month billed monthly, with 5,000 credits a month
 - Growth: from $1,000/month billed annually
 - Enterprise: Custom pricing, contact sales
 
@@ -314,8 +313,8 @@ Salesforce | salesforce.com | 4.4/5 | Agentforce agents at scale | [$25/user/mon
 Zoho CRM | zoho.com | 4.3/5 | Zia Agents and Agent Studio | [See pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
 Attio | attio.com | Not rated | Custom agents on your own data model | [$40/month billed annually](https://attio.com/pricing)
 Day AI | day.ai | Not rated | Agents on a shared customer memory | [$24/agent/month billed annually](https://day.ai/pricing)
-Lightfield | lightfield.com | Not rated | Recording and outbound in one tool | [$89/user/month billed monthly](https://lightfield.com/pricing)
-Clarify | clarify.ai | Not rated | Unlimited seats, priced by credits | [$50/month for the workspace](https://www.clarify.ai/pricing)
+Lightfield | lightfield.com | Not rated | Recording and outbound in one tool | [Custom pricing, billed annually](https://lightfield.com/pricing)
+Clarify | clarify.ai | Not rated | Unlimited seats, priced by credits | [$40/month for the workspace, billed annually](https://www.clarify.ai/pricing)
 ```
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=what-is-an-ai-crm&start=crm)**

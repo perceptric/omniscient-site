@@ -47,7 +47,7 @@ A CRM with automatic data entry takes that weight off your team.
 
 Here are the 13 CRMs we'd look at first, from all-in-one agentic CRMs to specialists, with a fair look at what each one does well. Prices are from each vendor's site in November 2026.
 
-![Bar chart of the lowest paid seat a month: HubSpot from $20, Copper $23, folk $24, Salesforce $25, Salesflare $29, Omniscient $39, Attio $40 with the first user, Coffee $50 and Lightfield $89](starting-prices.svg "Lowest paid seat for nine of the 13 CRMs")
+![Bar chart of the lowest paid seat a month: HubSpot from $20, Copper $23, folk $24, Salesforce $25, Salesflare $29, Omniscient $39, Attio $40 with the first user and Coffee $50](starting-prices.svg "Lowest paid seat for eight of the 13 CRMs")
 
 ### CRMs With Automatic Data Entry: Quick Match
 
@@ -356,10 +356,9 @@ Lightfield is an AI CRM built to update itself from every customer interaction. 
 
 **Pricing**
 
-- Starter: [$89/user/month billed monthly](https://lightfield.com/pricing), up to 3 seats
-- Pro: $999/month for the workspace billed annually, with 5 capture seats
-- Growth: $2,999/month for the workspace billed annually
-- Enterprise: Custom pricing, contact sales
+- Growth: [Custom pricing](https://lightfield.com/pricing), billed annually, up to 20 seats
+- Enterprise: Custom pricing, billed annually, 21 seats or more
+- Extra capture seat: $200/month billed annually
 
 ### 11. Clarify
 
@@ -384,7 +383,7 @@ Clarify is a dedicated AI CRM designed to turn every call into an updated deal. 
 **Pricing**
 
 - Free: [$0/month](https://www.clarify.ai/pricing) with unlimited seats and 1,000 credits a month
-- Starter: $50/month for the workspace billed monthly or annually
+- Starter: $40/month for the workspace billed annually or $50/month billed monthly, with 5,000 credits a month
 - Growth: from $1,000/month billed annually
 - Enterprise: Custom pricing, contact sales
 
@@ -454,8 +453,8 @@ Salesflare | salesflare.com | 4.7/5 | Contacts from email signatures | [$29/user
 Copper | copper.com | 4.4/5 | Capture inside Gmail | [$23/seat/month billed annually](https://www.copper.com/pricing)
 folk | folk.app | 4.5/5 | WhatsApp, email and calendar sync | [$24/user/month](https://www.folk.app/pricing)
 Day AI | day.ai | Not rated | Customer Memory for agents | [$24/agent/month billed annually](https://day.ai/pricing)
-Lightfield | lightfield.com | Not rated | Slack captured with email | [$89/user/month billed monthly](https://lightfield.com/pricing)
-Clarify | clarify.ai | Not rated | Free call recorder, unlimited seats | [$50/month for the workspace](https://www.clarify.ai/pricing)
+Lightfield | lightfield.com | Not rated | Slack captured with email | [Custom pricing, billed annually](https://lightfield.com/pricing)
+Clarify | clarify.ai | Not rated | Free call recorder, unlimited seats | [$40/month for the workspace, billed annually](https://www.clarify.ai/pricing)
 Coffee | coffee.ai | Not rated | Clean data in your current CRM | [$50/user/month](https://coffee.ai/pricing)
 Affinity | affinity.co | Not rated | Relationship strength scores | [$2,000/user/year billed annually](https://www.affinity.co/pricing)
 ```

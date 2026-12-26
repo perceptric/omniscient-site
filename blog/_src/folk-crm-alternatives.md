@@ -324,7 +324,7 @@ Clarify is an AI CRM built for small teams that want everyone in the CRM without
 **Pricing**
 
 - Free: [$0/month](https://www.clarify.ai/pricing), unlimited seats, 1,000 credits a month
-- Starter: $50/month for the workspace, billed monthly or annually
+- Starter: $40/month for the workspace billed annually or $50/month billed monthly, with 5,000 credits a month
 - Growth: from $1,000/month billed annually
 - Enterprise: Custom pricing, contact sales
 
@@ -346,14 +346,14 @@ Twenty is an open source CRM designed for technical teams that want to own their
 
 - More of the CRM to set up yourself
 - AI tasks are capped on lower plans
-- Custom roles and SSO start on Organization
+- Record permissions start on Organization, and SSO on Enterprise
 
 **Pricing**
 
 - Self-hosted: [$0 for the open-source version](https://twenty.com/pricing)
 - Pro: $9/user/month billed annually
-- Organization: $39/user/month billed annually
-- Enterprise: from $50,000/year
+- Organization: $19/user/month billed annually
+- Enterprise: $39/user/month billed annually
 
 ### 11. Streak
 
@@ -438,7 +438,7 @@ Dex is a personal CRM designed for founders and professionals who want to keep u
 
 - Premium: [$12/user/month billed annually](https://getdex.com/pricing) or $20/user/month billed monthly
 - Professional: $20/user/month billed annually or $34/user/month billed monthly
-- Team: $40/user/month billed monthly
+- Team: $39/seat/month billed annually or $49/seat/month billed monthly, from 2 seats
 
 ## 13 Best folk CRM Alternatives in 2027: Recap Table
 
@@ -452,7 +452,7 @@ Salesflare | salesflare.com | 4.7/5 | Automatic capture with LinkedIn sidebar | 
 Close | close.com | 4.7/5 | Built-in calling and dialers | [$9/month billed annually](https://www.close.com/pricing)
 Copper | copper.com | 4.4/5 | CRM inside Google Workspace | [$23/seat/month billed annually](https://www.copper.com/pricing)
 Nimble | nimble.com | 4.4/5 | Sequences in one plan | [$29.90/seat/month billed annually](https://www.nimble.com/pricing/)
-Clarify | clarify.ai | Not rated | Unlimited seats, priced by credits | [$50/month for the workspace](https://www.clarify.ai/pricing)
+Clarify | clarify.ai | Not rated | Unlimited seats, priced by credits | [$40/month for the workspace, billed annually](https://www.clarify.ai/pricing)
 Twenty | twenty.com | Not rated | Open source data model | [$9/user/month billed annually](https://twenty.com/pricing)
 Streak | streak.com | 4.5/5 | Pipelines inside Gmail | [$49/user/month billed annually](https://www.streak.com/pricing)
 Less Annoying CRM | lessannoyingcrm.com | 4.8/5 | One simple flat plan | [$15/user/month](https://www.lessannoyingcrm.com/pricing)

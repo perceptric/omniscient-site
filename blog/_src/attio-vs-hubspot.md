@@ -144,7 +144,7 @@ Both tools measure AI use with credits, and each counts them in its own way:
 
 | | Attio | HubSpot Sales Hub |
 |---|---|---|
-| Per seat | 100 to 2,500 Ask Attio credits per user a month, by plan | Shared pool instead |
+| Per seat | 200 to 5,000 Ask Attio credits per user a month, by plan | Shared pool instead |
 | Shared pool | 250 to 20,000 workspace credits a month, by plan | 500 a month on Starter, 3,000 on Professional and 5,000 on Enterprise |
 | Unused credits | Renew each month on your billing date | Reset each month and don't roll over |
 

@@ -408,7 +408,7 @@ Clarify is a dedicated AI CRM designed for fast-moving go-to-market teams that w
 **Pricing**
 
 - Free: $0/month, unlimited seats, 1,000 credits a month
-- Starter: [$50/month for the workspace, billed monthly or annually](https://www.clarify.ai/pricing)
+- Starter: [$40/month for the workspace billed annually](https://www.clarify.ai/pricing) or $50/month billed monthly, with 5,000 credits a month
 - Growth: from $1,000/month billed annually
 - Enterprise: Custom pricing, contact sales
 
@@ -436,8 +436,8 @@ Twenty is a dedicated open source CRM designed for product-led SaaS teams with e
 
 - Self-hosted: $0 for the open source version
 - Pro: [$9/user/month billed annually](https://twenty.com/pricing)
-- Organization: $39/user/month billed annually
-- Enterprise: from $50,000/year
+- Organization: $19/user/month billed annually
+- Enterprise: $39/user/month billed annually
 
 ## 13 Best CRMs for B2B SaaS in 2027: Recap Table
 
@@ -454,13 +454,13 @@ Freshsales | freshsales.io | 4.5/5 | Sequences at a low seat price | [$9/user/mo
 Close | close.com | 4.7/5 | Built-in calling and dialers | [$9/month billed annually](https://www.close.com/pricing)
 Salesflare | salesflare.com | 4.7/5 | Capture plus email campaigns | [$29/user/month billed annually](https://salesflare.com/pricing)
 Day AI | day.ai | Not rated | Agents priced per agent | [$24/agent/month billed annually](https://day.ai/pricing)
-Clarify | clarify.ai | Not rated | Unlimited seats, paid AI credits | [$50/month for the workspace](https://www.clarify.ai/pricing)
+Clarify | clarify.ai | Not rated | Unlimited seats, paid AI credits | [$40/month for the workspace, billed annually](https://www.clarify.ai/pricing)
 Twenty | twenty.com | Not rated | Open source with full APIs | [$9/user/month billed annually](https://twenty.com/pricing)
 ```
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-b2b-saas&start=crm)**
 
-![First paid plan per seat a month: Freshsales Growth $9 billed yearly, Twenty Pro $9 billed yearly, monday CRM Basic $12 billed yearly for 3 seats or more, HubSpot Sales Hub Starter from $20, Day AI Turbo $24 per agent billed yearly, Salesforce Starter Suite $25 monthly or yearly, Salesflare Growth $29 billed yearly, Attio Plus $35 for each user after the first, Close Essentials $35 billed yearly and Omniscient Growth $39 billed yearly. Close Solo is $9 for one user, Clarify charges for AI work with unlimited seats, free and then $50 a month, and Pipedrive and Zoho CRM are not shown](entry-prices.svg)
+![First paid plan per seat a month: Freshsales Growth $9 billed yearly, Twenty Pro $9 billed yearly, monday CRM Basic $12 billed yearly for 3 seats or more, HubSpot Sales Hub Starter from $20, Day AI Turbo $24 per agent billed yearly, Salesforce Starter Suite $25 monthly or yearly, Salesflare Growth $29 billed yearly, Attio Plus $35 for each user after the first, Close Essentials $35 billed yearly and Omniscient Growth $39 billed yearly. Close Solo is $9 for one user, Clarify charges for AI work with unlimited seats, free and then $40 a month billed yearly, and Pipedrive and Zoho CRM are not shown](entry-prices.svg)
 
 ## What a B2B SaaS Team Needs From Its CRM
 

@@ -39,7 +39,7 @@ Attio works well for teams that like to build their own CRM. As the team grows, 
 - **Ready-made setup:** Pipelines, fields and reports work on day one, with less design work.
 - **One shared memory:** The strongest tools put every email, call and note on the right deal, so anyone can ask what happened and see the quote behind the answer.
 
-![Price per seat a month for each plan, from each vendor in December 2026: Omniscient Growth $39, Pro $59 and Enterprise $129; Twenty Pro $9 and Organization $39; monday CRM Basic $12, Standard $17 and Pro $28, from 3 seats; Copper Basic $23, Professional $59 and Business $99; folk Standard $24, Premium $48 and Enterprise from $80; Salesflare Growth $29, Pro $49 and Enterprise $99; Attio Plus $35 and Pro $79 for each user after the first, whose seat comes with a $40 or $100 workspace fee. All on yearly billing. HubSpot, Close, Pipedrive, Clarify, Affinity, Day AI and Lightfield are priced differently and not shown](pricing.svg "Seat prices on yearly billing, for the tools that price per seat")
+![Price per seat a month for each plan, from each vendor in December 2026: Omniscient Growth $39, Pro $59 and Enterprise $129; Twenty Pro $9 and Organization $19; monday CRM Basic $12, Standard $17 and Pro $28, from 3 seats; Copper Basic $23, Professional $59 and Business $99; folk Standard $24, Premium $48 and Enterprise from $80; Salesflare Growth $29, Pro $49 and Enterprise $99; Attio Plus $35 and Pro $79 for each user after the first, whose seat comes with a $40 or $100 workspace fee. All on yearly billing. HubSpot, Close, Pipedrive, Clarify, Affinity, Day AI and Lightfield are priced differently and not shown](pricing.svg "Seat prices on yearly billing, for the tools that price per seat")
 
 ## 13 Best Attio Alternatives in 2027!
 
@@ -326,10 +326,9 @@ Lightfield is a dedicated AI CRM designed to update itself from every customer i
 
 **Pricing**
 
-- Starter: [$89/user/month billed monthly](https://lightfield.com/pricing), up to 3 seats
-- Pro: $999/month for the workspace billed annually, 5 capture seats
-- Growth: $2,999/month for the workspace billed annually
-- Enterprise: Custom pricing, contact sales
+- Growth: [Custom pricing](https://lightfield.com/pricing), billed annually, up to 20 seats
+- Enterprise: Custom pricing, billed annually, 21 seats or more
+- Extra capture seat: $200/month billed annually
 
 ### 10. Clarify
 
@@ -354,7 +353,7 @@ Clarify is an AI CRM built for small teams that want everyone in the CRM without
 **Pricing**
 
 - Free: [$0/month](https://www.clarify.ai/pricing), unlimited seats, 1,000 credits a month
-- Starter: $50/month for the workspace, billed monthly or annually
+- Starter: $40/month for the workspace billed annually or $50/month billed monthly, with 5,000 credits a month
 - Growth: from $1,000/month billed annually
 - Enterprise: Custom pricing, contact sales
 
@@ -376,14 +375,14 @@ Twenty is an open source CRM designed for teams that want to own their CRM and i
 
 - More of the CRM to set up yourself
 - AI tasks are capped on lower plans
-- Custom roles and SSO start on Organization
+- Record permissions start on Organization, and SSO on Enterprise
 
 **Pricing**
 
 - Self-hosted: [$0 for the open-source version](https://twenty.com/pricing)
 - Pro: $9/user/month billed annually
-- Organization: $39/user/month billed annually
-- Enterprise: from $50,000/year
+- Organization: $19/user/month billed annually
+- Enterprise: $39/user/month billed annually
 
 ### 12. Copper
 
@@ -454,8 +453,8 @@ monday CRM | monday.com | 4.7/5 | Flexible boards with AI agents | [$12/seat/mon
 Close | close.com | 4.7/5 | Built-in calling and dialers | [$9/month billed annually](https://www.close.com/pricing)
 Salesflare | salesflare.com | 4.7/5 | CRM that fills itself in | [$29/user/month billed annually](https://salesflare.com/pricing)
 Day AI | day.ai | Not rated | Agents on a shared memory | [$24/agent/month billed annually](https://day.ai/pricing)
-Lightfield | lightfield.com | Not rated | Self-updating records and recording | [$89/user/month billed monthly](https://lightfield.com/pricing)
-Clarify | clarify.ai | Not rated | Unlimited seats, priced by credits | [$50/month for the workspace](https://www.clarify.ai/pricing)
+Lightfield | lightfield.com | Not rated | Self-updating records and recording | [Custom pricing, billed annually](https://lightfield.com/pricing)
+Clarify | clarify.ai | Not rated | Unlimited seats, priced by credits | [$40/month for the workspace, billed annually](https://www.clarify.ai/pricing)
 Twenty | twenty.com | Not rated | Open source data model | [$9/user/month billed annually](https://twenty.com/pricing)
 Copper | copper.com | 4.4/5 | CRM inside Gmail | [$23/seat/month billed annually](https://www.copper.com/pricing)
 Affinity | affinity.co | Not rated | Relationship scoring for investors | [$2,000/user/year billed annually](https://www.affinity.co/pricing)

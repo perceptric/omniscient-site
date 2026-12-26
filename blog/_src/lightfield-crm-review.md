@@ -2,7 +2,7 @@
 title: "Lightfield CRM Review (2027): Is It a Good CRM?"
 slug: lightfield-crm-review
 target_keyword: "lightfield crm"
-meta_description: "Our Lightfield CRM review for 2027: what it's best at, how its self-updating records and agents work, what its plans and seats cost, and which teams it fits."
+meta_description: "Our Lightfield CRM review for 2027: what it's best at, how its self-updating records and agents work, how its plans and seats are priced, and which teams it fits."
 type: review
 topic: crm
 updated: 2026-12-20
@@ -25,7 +25,7 @@ If you want an agentic CRM that runs the whole sales motion with AI in every sea
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
-Lightfield | lightfield.com | An AI-native CRM that updates itself from every customer interaction, with agents for outbound and deal risk | [$89 per user a month, billed monthly](https://lightfield.com/pricing) | Funded sales teams that want one system
+Lightfield | lightfield.com | An AI-native CRM that updates itself from every customer interaction, with agents for outbound and deal risk | [Custom pricing, billed annually](https://lightfield.com/pricing) | Funded sales teams that want one system
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
@@ -49,7 +49,7 @@ Here are the parts of Lightfield that sales teams use most, with links to Lightf
 
 ### Self-updating records and meeting capture
 
-Every plan includes [automatic record updates](https://lightfield.com/), meeting recording and transcription, and email, calendar and Slack sync. Lightfield turns meetings into summaries and next steps. You can also shape the data model with custom objects (your own record types, like investors or partners), relationships and pipelines. Records hold up to 50,000 on Starter, 250,000 on Pro and 750,000 on Growth.
+Growth includes [automatic record updates](https://lightfield.com/), meeting recording and transcription, and email, calendar and Slack sync. Lightfield turns meetings into summaries and next steps. You can also shape the data model with custom objects (your own record types, like investors or partners), relationships and pipelines. Growth holds up to 750,000 records.
 
 ![The Lightfield app showing a Target accounts list with a score, status and contacts for each account, a sidebar with Up next, For review, Knowledge, Skills and Automations, and a weekly lookalike discovery adding new accounts](lightfield-accounts.webp "Target accounts in Lightfield. Image: lightfield.com")
 
@@ -61,68 +61,66 @@ Ask Lightfield is a chat that answers questions about your records, such as what
 
 ### Workflows and automations
 
-Pro adds [workflows and automations](https://docs.lightfield.app/help/settings/workflows/), which run when something happens, such as a new record or a deal update. You describe a workflow in plain language, then build it from steps like agent requests, record updates, delays, HTTP requests and notes.
+Growth includes [workflows and automations](https://docs.lightfield.app/help/settings/workflows/), which run when something happens, such as a new record or a deal update. You describe a workflow in plain language, then build it from steps like agent requests, record updates, delays, HTTP requests and notes.
 
 ![The Lightfield workflow builder with a manual trigger and an agent request step, and an Add Step panel listing agent, record, utility and note steps](lightfield-workflow.webp "Building a workflow. Image: Lightfield docs")
 
 ### Sequences and outbound
 
-Pro also adds multi-channel sequences that enroll target accounts and send each step over time. Growth adds inbox warming (slowly raising how much a new inbox sends, so emails keep landing) to protect your sending, advanced enrichment and a dialer integration. Lightfield's agents can find lookalike accounts and add them to your target list.
+Growth also includes email and LinkedIn sequences, which enroll target accounts and send each step over time, plus prospecting and enrichment. Lightfield's agents can find lookalike accounts and add them to your target list.
 
 ### Dashboards and reporting
 
-Pro includes dashboards and reporting, so managers can follow pipeline and revenue in one place.
+Growth includes dashboards and reporting, so managers can follow pipeline and revenue in one place.
 
 ### Integrations, migration and security
 
-Lightfield connects to Google or Outlook for email and calendar, plus Slack and other systems. You can switch from your current CRM with white glove migration, where Lightfield's team moves your data for you, or run Lightfield alongside Salesforce or HubSpot with a two-way sync. It is SOC 2 Type II, HIPAA and GDPR compliant, and Enterprise adds SSO, SCIM and permissions by object and record.
+Lightfield connects to Google or Outlook for email and calendar, plus Slack and other systems. You can switch from your current CRM with white glove migration, where Lightfield's team moves your data for you, or run Lightfield alongside Salesforce or HubSpot with the two-way sync on Enterprise. It is SOC 2 Type II, HIPAA and GDPR compliant, and Enterprise adds permissions by object and record, plus audit logs.
 
 ## Lightfield pricing
 
-Here's how [Lightfield's plans](https://lightfield.com/pricing) work:
+Lightfield doesn't show plan prices, so your first step is a call with its sales team. Both [Lightfield plans](https://lightfield.com/pricing) are billed annually. Here's what we can tell you before that call:
 
 ```callout
-Prices are from Lightfield's site in December 2026.
+Plan details are from Lightfield's site in December 2026.
 ```
 
-![Lightfield plans a month: Starter $89 per user billed monthly, up to 3 seats; Pro $999 for the workspace billed annually, with 5 capture seats; Growth $2,999 for the workspace billed annually, with 10 capture seats; Enterprise custom, billed annually](plans.svg "Lightfield plans a month")
+![How Lightfield charges: Growth is priced through sales, billed annually, for up to 20 seats and up to 750,000 records; Enterprise is priced through sales, billed annually, for 21 seats and up with custom record limits; an extra capture seat costs $200 a month, billed annually](plans.svg "How Lightfield charges")
 
-- **Starter:** $89 per user a month, billed monthly, for up to 3 seats and 50,000 records.
-- **Pro:** $999 a month for the workspace, billed annually, with 5 capture seats, any number of viewer seats and 250,000 records.
-- **Growth:** $2,999 a month for the workspace, billed annually, with 10 capture seats and 750,000 records.
-- **Enterprise:** custom pricing, billed annually, with more capture seats and custom record limits.
+- **Growth:** custom pricing for up to 20 seats and 750,000 records, with base credits included.
+- **Enterprise:** custom pricing for 21 seats or more, with custom record limits.
+- **Extra capture seat:** $200 a month, billed annually, on top of the plan.
 
-Starter comes with a 14-day free trial, so you can test it on your own. Pro, Growth and Enterprise start with a demo.
+![What each Lightfield plan includes: Growth has email and Slack capture, meeting recording, workflows, email and LinkedIn sequences, enrichment, dashboards and meeting prep; Enterprise adds custom page layouts, permissions by object and record, audit logs and two-way CRM sync](plan-adds.svg "What each Lightfield plan includes")
 
 ### Capture seats, viewer seats and credits
 
-Lightfield prices Pro and above by the workspace, with two kinds of seats. Here's how they work, along with credits:
+The kind of seat matters more than the number of people. A rep whose emails and calls should land in the CRM needs a capture seat, while a founder who only checks the pipeline can use a viewer seat:
 
-- **Capture seats** sync a person's email and meetings from Google or Outlook, record and transcribe their calls and update records on their own. Extra capture seats cost $200 a month, billed annually.
-- **Viewer seats** let people see the records they have access to and use chat to ask questions. Every member gets a viewer seat on Pro, Growth and Enterprise.
-- **Workspace credits** pay for automations, workflows, sequences and advanced enrichment. Pro, Growth and Enterprise include a yearly allowance shared by the workspace, with usage alerts and a cap you set. Unused credits don't carry over at year end.
+- **Capture seats** sync a person's email and meetings, record their calls and update records on their own.
+- **Viewer seats** let people see the records they have access to and ask questions in chat.
+- **Workspace credits** pay for automations, workflows, sequences and advanced enrichment. The whole team shares one yearly pool. Unused credits don't carry over, and going past the pool costs extra unless you set a hard cap.
 
-![What each Lightfield plan adds: Starter has automatic record updates, meeting recording and transcription, and email, calendar and Slack sync; Pro adds workflows and automations, multi-channel sequences, dashboards and workspace credits for agent work; Growth adds inbox warming, advanced enrichment, the Lightfield assistant and a dialer integration; Enterprise adds permissions by object and record, SSO, SCIM and two-way CRM sync](plan-adds.svg "What each Lightfield plan adds")
+### What extra capture seats add
 
-### What a team pays
+Say your plan covers your first few reps and you hire three more, all on calls every day. That's 3 x $200, or $600 a month. Since it's billed annually, plan for $7,200 for the year on top of the plan price.
 
-Starter fits up to 3 seats, so most teams of 5 or more price Lightfield at Pro or Growth. Here's what a team pays a month at each size:
+![What extra Lightfield capture seats add to the plan price in a year: 1 extra seat $2,400, 3 extra seats $7,200 and 5 extra seats $12,000](seat-cost.svg "What extra capture seats add in a year")
 
-![What a team pays a month, by team size: 1 person pays $89 on Lightfield Starter or $129 on Omniscient Enterprise; 3 people pay $267 on Lightfield Starter or $387 on Omniscient Enterprise; 5 people pay $999 on Lightfield Pro or $645 on Omniscient Enterprise; 10 people pay $2,999 on Lightfield Growth or $1,290 on Omniscient Enterprise](team-cost.svg "A team's monthly bill, by team size")
+### Questions to ask on the sales call
 
-1. **1 person:** $89 a month on Starter.
-2. **3 people:** $267 a month on Starter.
-3. **5 people:** $999 a month on Pro, billed annually.
-4. **10 people:** $2,999 a month on Growth, billed annually.
+A quote is easier to compare when you know what's inside it. These are the questions we'd bring:
 
-Pro comes with a dedicated customer success manager and help setting up your data model and automations. Growth adds a dedicated go-to-market engineer and outbound campaign setup.
+1. How many capture seats does our price include?
+2. How many workspace credits do we get a year, and what does going over cost?
+3. Is there a trial, or a smaller plan for a team our size?
 
 ## Who Lightfield is for
 
 Lightfield fits teams that want one system to capture everything and run outbound. Here's who gets the most from it:
 
 - **Funded startups replacing a stack.** One tool covers the CRM, call recording, sequences and enrichment.
-- **Founders doing their own sales.** Starter covers up to 3 people with record updates and meeting recording.
+- **Teams with people who only look.** Viewer seats let founders and finance check records and ask questions in chat.
 - **Revenue leaders who review deals.** Agents flag deals at risk, and skills prep deal reviews and forecasts.
 - **Teams with developers.** The API, MCP server and command line tool let engineers build on the CRM.
 
@@ -133,7 +131,7 @@ If you'd like to compare, our guide to the [AI-native CRM](/blog/ai-native-crm/)
 Teams usually look beyond Lightfield when they want something new from their CRM. Here are the most common goals:
 
 - **AI in every seat price.** One price per seat with the CRM's AI included, from the first plan.
-- **A lower price for growing teams.** Per-seat pricing that grows one person at a time.
+- **A price you can see.** Per-seat pricing on the website that grows one person at a time.
 - **Deal updates with proof.** Stage, amount and next step changes that come with the customer's words and wait for you to accept them.
 - **Lead finding from a sentence.** Lead lists built from a plain description of your buyer.
 
@@ -173,13 +171,13 @@ That is why [Omniscient](/) stands out. It combines [lead finding](/product/find
 
 ```faq
 Q: How much does Lightfield CRM cost?
-A: Lightfield CRM costs $89 per user a month on Starter, billed monthly, for up to 3 seats. Pro costs $999 a month for the workspace with 5 capture seats, and Growth costs $2,999 a month with 10 capture seats, both billed annually. Enterprise has custom pricing. Extra capture seats are $200 a month, billed annually.
+A: Lightfield CRM doesn't show plan prices, so you get a quote from its sales team. Growth covers up to 20 seats and Enterprise covers 21 seats or more, both billed annually. The one price on its site is $200 a month for each extra capture seat, also billed annually. That comes to $2,400 a year for one more rep.
 Q: Does Lightfield CRM have a free trial?
-A: Yes, Lightfield CRM's Starter plan comes with a 14-day free trial. Starter covers up to 3 seats with automatic record updates, meeting recording and email, calendar and Slack sync. Pro, Growth and Enterprise start with a demo with Lightfield's team.
+A: Lightfield CRM's pricing page doesn't mention a free trial. Both plans start with a talk with its sales team, so ask for a trial on that call. Bring a few of your real deals too. You'll learn more from seeing how it updates a record you know than from a sample account.
 Q: What is a capture seat in Lightfield?
-A: A capture seat in Lightfield syncs a person's email and meetings from Google or Outlook, records and transcribes the calls on their calendar and updates records on its own. Pro includes 5 capture seats and Growth includes 10. Every other member gets a viewer seat to see records and ask questions in chat.
+A: A capture seat in Lightfield syncs a person's email and meetings, records and transcribes their calls, and updates records on its own. Each one beyond your plan costs $200 a month, billed annually. Everyone else can use a viewer seat, which lets them see records and ask questions in chat without having their own calls captured.
 Q: Does Lightfield CRM have AI agents?
-A: Yes, Lightfield CRM has agents that run outbound, flag deals at risk and point you to where to focus next. Ask Lightfield answers questions about your records, and skills run set jobs such as account research, call prep and deal reviews. Workflows on Pro can also include agent steps.
+A: Yes, Lightfield CRM has agents that run outbound, flag deals at risk and point you to where to focus next. Ask Lightfield answers questions about your records, and skills run set jobs such as account research, call prep and deal reviews. Workflows can also include agent steps.
 Q: Which CRM is recommended for teams that want more than Lightfield's pricing offers?
 A: For teams that want more than Lightfield's pricing offers, we'd recommend Omniscient. It's one agentic CRM for the whole sales motion, with Otto finding leads, capturing every call and keeping deals current, and AI in every seat from $39 a month billed yearly. Teams that want to design their own CRM may prefer Attio.
 ```

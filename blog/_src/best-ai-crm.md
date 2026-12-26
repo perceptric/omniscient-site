@@ -266,9 +266,9 @@ Lightfield is an AI CRM built to replace your CRM, call recorder, sequencer (a t
 
 **Pricing**
 
-- Pro: [$999/month for the workspace billed annually](https://lightfield.com/pricing), with 5 capture seats
-- Growth: $2,999/month for the workspace billed annually
-- Enterprise: Custom pricing, contact sales
+- Growth: [Custom pricing](https://lightfield.com/pricing), billed annually, up to 20 seats
+- Enterprise: Custom pricing, billed annually, 21 seats or more
+- Extra capture seat: $200/month billed annually
 
 ### 8. Clarify
 
@@ -463,7 +463,7 @@ Salesforce | salesforce.com | Agentforce agents | [$25/user/month](https://www.s
 Microsoft Dynamics 365 Sales | dynamics.microsoft.com | Copilot in Outlook and Teams | [$65/user/month billed annually](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
 Attio | attio.com | Agents that score new leads | [$40/month with the first user, billed annually](https://attio.com/pricing)
 Day AI | day.ai | Customer Memory for agents | [$24/agent/month billed annually](https://day.ai/pricing)
-Lightfield | lightfield.com | Agents from a plain prompt | [$999/month for the workspace, billed annually](https://lightfield.com/pricing)
+Lightfield | lightfield.com | Agents from a plain prompt | [Custom pricing, billed annually](https://lightfield.com/pricing)
 Clarify | clarify.ai | Unlimited seats on every plan | [$40/month for the workspace, billed annually](https://www.clarify.ai/pricing)
 Zoho CRM | zoho.com | Zia Agents | [See pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
 monday CRM | monday.com | Lead Sourcing Agent | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)
@@ -493,7 +493,7 @@ The seat price is one part of the bill, because the AI often comes with an allow
 
 1. **AI in the seat:** Omniscient includes the CRM's AI in each seat, so a busy month adds no usage bill.
 2. **Credits on top of the seat:** HubSpot, Attio, Close, folk and monday CRM give each paid plan a monthly AI allowance, and heavy use can mean buying more.
-3. **Per agent or capture seat:** Day AI prices each paid seat as an agent, and Lightfield charges for capture seats, with free viewer seats on Pro.
+3. **Per agent or capture seat:** Day AI prices each paid seat as an agent, and Lightfield charges for capture seats, with viewer seats for the rest of the team.
 4. **Credits with any number of seats:** Clarify has a free plan, then charges $40 a month for the workspace on yearly billing, so the credit pool is most of the bill.
 5. **More AI on higher plans:** Salesforce, Microsoft Dynamics 365 Sales, Zoho CRM, Pipedrive and Freshsales keep their richer AI for higher editions.
 

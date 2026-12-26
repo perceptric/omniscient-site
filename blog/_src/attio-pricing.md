@@ -56,7 +56,7 @@ Free costs $0 for up to 3 users, and it's a real CRM for a small team. Here's wh
 - 3 objects and up to 50,000 records.
 - 200 emails a month per user, and bulk sends of up to 10 at once.
 - 3 reports.
-- 100 Ask Attio credits per user and 250 workspace credits a month.
+- 200 Ask Attio credits per user and 250 workspace credits a month.
 - The API, webhooks, the MCP server, the App SDK and mobile apps.
 
 If you're a founder or a two-person team, Free is a great place to start your CRM.
@@ -72,7 +72,7 @@ Plus costs $40 a month for the workspace and first user, and $35 for each added 
 - 15 reports, with funnels and segments.
 - Email summaries and labels.
 - Private lists.
-- 500 Ask Attio credits per user and 1,500 workspace credits a month.
+- 1,000 Ask Attio credits per user and 1,500 workspace credits a month.
 
 Plus is a good fit for a small team that has outgrown Free and doesn't need sequences or call recording yet.
 
@@ -86,7 +86,7 @@ Pro costs $100 a month for the workspace and first user, and $79 for each added 
 - **More reporting:** 100 reports, with targets and trends.
 - **Rules and teams:** 8 rules per object and up to 10 teams.
 - **More accounts:** 2 email and calendar accounts per user.
-- **More AI:** 1,000 Ask Attio credits per user and 10,000 workspace credits a month.
+- **More AI:** 3,000 Ask Attio credits per user and 10,000 workspace credits a month.
 - **Records:** up to 1,000,000, then $240 a month per extra million on yearly billing.
 
 If you need sequences, call recording or custom objects, it helps to price Attio at Pro, since all three start here.
@@ -102,7 +102,7 @@ Ultra costs $1,000 a month with 5 users included, and $189 for each added user. 
 - SQL access through the API and MCP.
 - A data connector.
 - Governance, which adds single sign-on, user provisioning, audit logs and data controls.
-- 2,500 Ask Attio credits per user and 20,000 workspace credits a month.
+- 5,000 Ask Attio credits per user and 20,000 workspace credits a month.
 - 3 or more email and calendar accounts per user.
 
 ## What a team of 5 pays
@@ -130,12 +130,12 @@ Credits can feel confusing at first, so here's the short version. Attio prices i
 
 | Plan | Ask Attio credits per user a month | Workspace credits a month |
 |---|---|---|
-| Free | 100 | 250 |
-| Plus | 500 | 1,500 |
-| Pro | 1,000 | 10,000 |
-| Ultra | 2,500 | 20,000 |
+| Free | 200 | 250 |
+| Plus | 1,000 | 1,500 |
+| Pro | 3,000 | 10,000 |
+| Ultra | 5,000 | 20,000 |
 
-![Attio workspace credits a month by plan: Free 250, Plus 1,500, Pro 10,000 and Ultra 20,000, plus 100 to 2,500 Ask Attio credits per user by plan](credits.svg "Attio's shared workspace credits by plan")
+![Attio workspace credits a month by plan: Free 250, Plus 1,500, Pro 10,000 and Ultra 20,000, plus 200 to 5,000 Ask Attio credits per user by plan](credits.svg "Attio's shared workspace credits by plan")
 
 A few details make planning easier:
 
@@ -211,9 +211,9 @@ That is why [Omniscient](/) stands out. It combines [AI in every seat](/pricing/
 Q: How much does Attio cost?
 A: Attio costs $0 on Free for up to 3 users. On yearly billing, Plus costs $40 a month for the workspace and first user, then $35 for each added user, and Pro costs $100, then $79 for each added user. Ultra costs $1,000 a month with 5 users, billed yearly. A team of 5 pays $180 a month on Plus or $416 on Pro.
 Q: Is Attio free?
-A: Yes, Attio is free for up to 3 users on its Free plan. Free includes email and calendar sync, 3 objects, 50,000 records, 3 reports, 200 emails a month per user and 100 Ask Attio credits per user. Every new workspace also starts with a 14-day free trial of Pro, with every Pro feature.
+A: Yes, Attio is free for up to 3 users on its Free plan. Free includes email and calendar sync, 3 objects, 50,000 records, 3 reports, 200 emails a month per user and 200 Ask Attio credits per user. Every new workspace also starts with a 14-day free trial of Pro, with every Pro feature.
 Q: What are Attio credits?
-A: Attio credits pay for the CRM's AI, and there are two kinds. Seat credits pay for Ask Attio, from 100 to 2,500 per user a month by plan. Workspace credits pay for workflows, AI attributes and agents, from 250 to 20,000 a month, and paid plans can buy more from $70 a month on yearly billing.
+A: Attio credits pay for the CRM's AI, and there are two kinds. Seat credits pay for Ask Attio, from 200 to 5,000 per user a month by plan. Workspace credits pay for workflows, AI attributes and agents, from 250 to 20,000 a month, and paid plans can buy more from $70 a month on yearly billing.
 Q: Does Attio have a startup discount?
 A: Yes, Attio has a startup discount for venture-backed startups with up to 10 users. They get 80% off the yearly Pro plan and credits for the first year, then 30% off the second year. You can apply within 90 days of creating your workspace on Attio's startup program page.
 Q: Which CRM is recommended for teams that want more than Attio's credit-based AI?

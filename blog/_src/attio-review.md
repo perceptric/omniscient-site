@@ -135,12 +135,12 @@ Attio prices its AI with credits. Each user gets Ask Attio credits every month, 
 
 | Plan | Ask Attio credits per user a month | Workspace credits a month |
 |---|---|---|
-| Free | 100 | 250 |
-| Plus | 500 | 1,500 |
-| Pro | 1,000 | 10,000 |
-| Ultra | 2,500 | 20,000 |
+| Free | 200 | 250 |
+| Plus | 1,000 | 1,500 |
+| Pro | 3,000 | 10,000 |
+| Ultra | 5,000 | 20,000 |
 
-![Attio workspace credits a month by plan: Free 250, Plus 1,500, Pro 10,000 and Ultra 20,000, plus 100 to 2,500 Ask Attio credits per user by plan](credits.svg "Attio's shared workspace credits by plan")
+![Attio workspace credits a month by plan: Free 250, Plus 1,500, Pro 10,000 and Ultra 20,000, plus 200 to 5,000 Ask Attio credits per user by plan](credits.svg "Attio's shared workspace credits by plan")
 
 Paid plans can add more workspace credits. Packs start at 5,000 credits for $70 a month billed yearly, or $85 billed monthly, and go up to 50,000 credits for $475 a month billed yearly.
 
@@ -208,7 +208,7 @@ A: Yes, Attio is free for up to 3 users on its Free plan, which costs $0. Free i
 Q: How much does Attio cost?
 A: Attio costs $40 a month for the workspace and first user on Plus, then $35 for each added user, billed yearly. Pro costs $100 a month with the first user, then $79 for each added user, and Ultra costs $1,000 a month with 5 users, billed yearly. Monthly billing costs about 25% more on Plus and Pro.
 Q: Does Attio have AI?
-A: Yes, Attio has AI: Ask Attio, custom agents, a web agent and Call Intelligence, which starts on Pro. Attio's AI runs on credits. Each user gets 100 to 2,500 Ask Attio credits a month by plan, and the workspace shares 250 to 20,000 credits for agents and workflows. Paid plans can add credit packs from $70 a month, billed yearly.
+A: Yes, Attio has AI: Ask Attio, custom agents, a web agent and Call Intelligence, which starts on Pro. Attio's AI runs on credits. Each user gets 200 to 5,000 Ask Attio credits a month by plan, and the workspace shares 250 to 20,000 credits for agents and workflows. Paid plans can add credit packs from $70 a month, billed yearly.
 Q: What is Attio best for?
 A: Attio is best for teams that want to shape the CRM around their own process. Startups add objects for partners, investors or products, and funds track deal flow and portfolio companies. Builders get the API, webhooks, an MCP server and an App SDK on every plan, and reps on the go get iOS and Android apps.
 Q: Which CRM is recommended for teams that need more than Attio's flexible data model?

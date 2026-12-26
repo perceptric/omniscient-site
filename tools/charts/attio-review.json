@@ -2,7 +2,7 @@
  {
   "file": "credits.svg",
   "svgTitle": "Attio workspace credits a month by plan",
-  "desc": "Attio workspace credits a month, shared by the team: Free 250, Plus 1,500, Pro 10,000, Ultra 20,000. Each user also gets Ask Attio credits a month: 100 on Free, 500 on Plus, 1,000 on Pro and 2,500 on Ultra. Extra workspace credits start at 5,000 for $70 a month billed yearly. From attio.com/pricing, November 2026.",
+  "desc": "Attio workspace credits a month, shared by the team: Free 250, Plus 1,500, Pro 10,000, Ultra 20,000. Each user also gets Ask Attio credits a month: 200 on Free, 1,000 on Plus, 3,000 on Pro and 5,000 on Ultra. Extra workspace credits start at 5,000 for $70 a month billed yearly. From attio.com/pricing, November 2026.",
   "type": "bars",
   "label": "AI credits",
   "title": "Workspace credits a month",
@@ -32,7 +32,7 @@
     "display": "20,000"
    }
   ],
-  "foot": "Plus 100 to 2,500 Ask Attio credits per user, by plan."
+  "foot": "Plus 200 to 5,000 Ask Attio credits per user, by plan."
  },
  {
   "file": "pricing.svg",

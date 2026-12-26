@@ -87,7 +87,7 @@ Most vendors are adding agents, so a good rule is to ask one question when you c
 
 Pricing is where agentic CRMs differ most, and you'll usually see one of four models:
 
-![Four ways agentic CRMs charge: Omniscient puts AI in the seat, from $39 per seat a month billed yearly; Day AI charges per agent, with a free plan and agents from $24 a month; Lightfield charges per user or per workspace, with Starter at $89 per user a month billed monthly; HubSpot, Attio and Salesforce run agents and AI features on credits](pricing-models.svg "Four ways to pay for agents")
+![Four ways agentic CRMs charge: Omniscient puts AI in the seat, from $39 per seat a month billed yearly; Day AI charges per agent, with a free plan and agents from $24 a month; Lightfield sells yearly plans through its sales team, with $200 a month for each extra capture seat; HubSpot, Attio and Salesforce run agents and AI features on credits](pricing-models.svg "Four ways to pay for agents")
 
 - **AI in the seat.** Each seat includes the agent.
 - **Per agent.** You pay for each agent, and teammates who only look things up can cost nothing.
@@ -211,10 +211,9 @@ Lightfield is an AI-native CRM built to update itself from every customer intera
 
 **Pricing**
 
-- Starter: [$89/user/month billed monthly](https://lightfield.com/pricing), up to 3 seats
-- Pro: $999/month for the workspace billed annually, with 5 capture seats
-- Growth: $2,999/month for the workspace billed annually
-- Enterprise: Custom pricing, contact sales
+- Growth: [Custom pricing](https://lightfield.com/pricing), billed annually, up to 20 seats
+- Enterprise: Custom pricing, billed annually, 21 seats or more
+- Extra capture seat: $200/month billed annually
 
 ### 5. HubSpot
 
@@ -283,7 +282,7 @@ Tool | Domain | Rating | Best feature | Starting price
 Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
 Attio | attio.com | Not rated | Custom agents from plain words | [$40/month with the first user, billed annually](https://attio.com/pricing)
 Day AI | day.ai | Not rated | Named agents with set roles | [$24/agent/month billed annually](https://day.ai/pricing)
-Lightfield | lightfield.com | Not rated | Agents for outbound and deal risk | [$89/user/month billed monthly](https://lightfield.com/pricing)
+Lightfield | lightfield.com | Not rated | Agents for outbound and deal risk | [Custom pricing, billed annually](https://lightfield.com/pricing)
 HubSpot | hubspot.com | 4.5/5 | Agent Hub across the platform | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Salesforce | salesforce.com | 4.4/5 | Agentforce sales agents | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 ```
@@ -320,7 +319,7 @@ A: An agentic CRM is a CRM with AI agents built in that do sales work for you, s
 Q: How is an agentic CRM different from a CRM with AI?
 A: An agentic CRM runs whole jobs across the sale, while a CRM with AI mostly answers questions and writes summaries on top of data your team types in. The agentic CRM reads email, calendar and calls on its own, works through shared skills so every rep's work stays consistent, and waits for you to accept each change.
 Q: How much does an agentic CRM cost?
-A: An agentic CRM's cost depends on its pricing model. Omniscient puts AI in the seat, from $39 per seat a month billed yearly. Day AI has a free plan and agents from $24 a month, and Lightfield's Starter is $89 per user a month, billed monthly. HubSpot, Attio and Salesforce run agents and AI features on credits.
+A: An agentic CRM's cost depends on its pricing model. Omniscient puts AI in the seat, from $39 per seat a month billed yearly. Day AI has a free plan and agents from $24 a month, and Lightfield sells yearly plans through its sales team. HubSpot, Attio and Salesforce run agents and AI features on credits.
 Q: What features should a modern agentic CRM include?
 A: A modern agentic CRM should capture email, calendar and calls on the right records, run shared skills for each job, and have agents that find leads, prep meetings and update deals. Every change should show its source, wait for your approval and be easy to undo. Omniscient adds one shared memory your team and agents can ask anything.
 Q: Which agentic CRM is recommended for teams that need more than AI features?

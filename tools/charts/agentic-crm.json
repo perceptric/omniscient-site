@@ -33,7 +33,7 @@
  {
   "file": "pricing-models.svg",
   "svgTitle": "How agentic CRMs charge for agents",
-  "desc": "Four ways agentic CRMs charge: Omniscient puts AI in the seat, from $39 per seat a month billed yearly; Day AI charges per agent, with a free plan and agents from $24 a month; Lightfield charges per user or per workspace, with Starter at $89 per user a month billed monthly; HubSpot, Attio and Salesforce run agents and AI features on credits. From each vendor's site, November 2026.",
+  "desc": "Four ways agentic CRMs charge: Omniscient puts AI in the seat, from $39 per seat a month billed yearly; Day AI charges per agent, with a free plan and agents from $24 a month; Lightfield sells yearly plans through its sales team, with $200 a month for each extra capture seat; HubSpot, Attio and Salesforce run agents and AI features on credits. From each vendor's site, November 2026.",
   "type": "cards",
   "label": "Pricing",
   "title": "Four ways to pay for agents",
@@ -42,7 +42,7 @@
    {
     "icon": "user",
     "name": "AI in the seat",
-    "text": "From $59 per seat a month, billed yearly",
+    "text": "From $39 per seat a month, billed yearly",
     "hero": true,
     "logos": [
      "tryomniscient.com"
@@ -58,8 +58,8 @@
    },
    {
     "icon": "building",
-    "name": "Seat or workspace",
-    "text": "Starter $89 per user a month, billed monthly",
+    "name": "Yearly plan through sales",
+    "text": "Extra capture seats are $200 a month, billed annually",
     "logos": [
      "lightfield.com"
     ]
