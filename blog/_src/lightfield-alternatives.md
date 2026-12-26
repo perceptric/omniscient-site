@@ -11,25 +11,25 @@ summary: "What 9 Lightfield CRM alternatives fill in automatically, what each on
 
 # 9 Best Lightfield Alternatives in 2027
 
-Omniscient and Clarify are the Lightfield CRM alternatives to try first, because both update deals from your meetings and both publish their prices. Pick Omniscient if you also want new leads and one CRM for the whole sales motion, or Clarify if you want the recorder and unlimited seats included.
+Lightfield is an AI CRM that records your calls and takes most of the data entry out of keeping a deal up to date. After a call, you already have a recording, a transcript and a suggested update for the deal. The price is harder to find out. Both of its plans are sold through its sales team and billed by the year, so you have to book a call to learn the cost.
 
-Lightfield itself takes most of the data entry out of a CRM. After a call, you already have a recording, a transcript and a suggested update for the deal. What you don't have is a price. Both of its plans are sold through its sales team and billed by the year, so finding out the cost means booking a call.
+Omniscient and Clarify are the Lightfield CRM alternatives to try first, because both update deals from your meetings and both publish their prices. Omniscient is an agentic CRM for the whole sales motion, so it suits teams that also want new leads. Clarify is an AI CRM that includes the recorder and unlimited seats.
 
-The 9 tools in this guide also fill in records from your email, calendar and meetings. Most of them publish their prices, and several let you start a trial with your own inbox today.
+This guide compares 9 tools that fill in records from your email, calendar and meetings. Most of them publish their prices, and several let you start a trial with your own inbox today.
 
-For each one, we'll answer three questions:
+For each one, it covers three things:
 
-- Which parts of a record does it fill in?
-- What does it cost for a team of six?
-- What do you still have to type yourself?
+- Which parts of a record the tool fills in
+- What it costs for a team of six
+- What you still have to type yourself
 
 ## What is a Lightfield alternative?
 
 **A Lightfield alternative is an AI CRM that fills in customer records from your emails, calendar and calls, usually at a price you can see before you talk to sales.**
 
-These tools read your inbox, your calendar and the transcripts of your calls, then use them to update the CRM. They do it in two ways. Some facts, such as a job title, may be added automatically. Others come as a suggestion that you accept or reject. For deal amounts, you'll want the second kind, because a wrong number can end up in your forecast.
+These tools read your inbox, your calendar and the transcripts of your calls, then use them to update the CRM. They do this in two ways. Some facts, such as a job title, may be added automatically. Others come as a suggestion that you accept or reject. For deal amounts, the second way is safer, because a wrong number can end up in your forecast.
 
-Here's what most of them include:
+Most of them include these features:
 
 - Email and calendar sync
 - Contact and company details filled in for you
@@ -40,17 +40,17 @@ Founders, sales reps and customer success teams use them for the same reason: ev
 
 ## When should you look for a Lightfield alternative?
 
-The most common trigger is having more people who talk to customers than your plan covers.
+Teams usually start looking for an alternative when more people talk to customers than their plan covers.
 
 ### Every person on calls needs a capture seat
 
-Consider a team of six, where four people sell and two look after customers. All six have calls worth keeping. On [Lightfield](https://www.lightfield.com/), people need a capture seat to have their emails and meetings logged. Each one beyond your plan's share costs $200 a month, billed annually. That's $2,400 a year per person, on top of a plan price you'll only learn on the call.
+A team of six is a good example. Four people sell and two look after customers, and all six have calls worth keeping. On [Lightfield](https://www.lightfield.com/), people need a capture seat to have their emails and meetings logged. Each one beyond your plan's share costs $200 a month, billed annually. That's $2,400 a year per person, on top of a plan price that you only learn on the call.
 
-### What you get by switching
+### What an alternative gives you
 
-With an alternative, you can get:
+Depending on the tool, switching can give you:
 
-- **A public price:** Close and folk publish a price for each plan, so you can work out the cost tonight.
+- **A public price:** Close and folk publish a price for each plan, so you can work out the cost before you talk to anyone.
 - **A trial with your own inbox:** Attio, Close and folk each give you 14 days, which is long enough to see what gets filled in.
 - **Monthly billing:** Attio and Close let you pay by the month while you decide.
 - **One shared memory:** Omniscient shows the customer's own words beside each suggested change, so you can check it before it's saved.
@@ -59,7 +59,7 @@ With an alternative, you can get:
 
 We looked at two things for every tool: what it fills in without being asked, and what that costs. Prices were read on each company's own site in December 2026.
 
-Even with the best of them, some typing is left. This is what six of the tools do for you, and what's still yours:
+Every one of these tools still leaves some typing to you. The table below shows what six of them fill in and what stays with your team:
 
 ```graphic
 kind: table
@@ -73,7 +73,7 @@ Tool | Fills in for you | Still yours
 {folk.app} folk Standard | Emails, chats and call transcripts | [- Pipeline totals]
 ```
 
-Not sure where to begin? Follow the branches below:
+The decision tree below matches each tool to what you need most:
 
 ```tree
 # Which Lightfield alternative should you try first?
@@ -93,13 +93,13 @@ What do you need most?
 
 ### 1. Omniscient
 
-Omniscient is one agentic CRM for the whole sales motion, and its price is public. For six people, Growth costs $234 a month.
+Omniscient is an agentic CRM for the whole sales motion, which means one tool finds leads, writes up meetings and suggests deal updates. Its prices are public, and Growth costs $234 a month for six people.
 
-Record updates come from Otto, the built-in agent. Otto reads the meeting transcript from Zoom, Google Meet or Teams and writes the notes. These are from a call at Northwind, a made-up company, with what was learned and who does what next:
+Record updates come from Otto, the built-in agent. Otto reads the meeting transcript from Zoom, Google Meet or Teams and writes the notes. The notes below are from a call at Northwind, a made-up company, with what was learned and who does what next:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a Google Meet call")
 
-Otto then suggests what to change on the deal, with the buyer's words beside each suggestion. Let's say a buyer wants to start small:
+Otto then suggests what to change on the deal, with the buyer's words beside each suggestion. In this example, a buyer wants to start with a smaller order:
 
 ```graphic
 kind: quote
@@ -111,13 +111,13 @@ set: Next step | - | Send a price for one team
 note: Example data
 ```
 
-On the deal, each suggestion sits under the field it would change. Press the check to accept it or the X to skip it:
+On the deal, each suggestion appears under the field it would change. You press the check to accept it or the X to skip it:
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggestions waiting on a deal. Nothing changes until you accept.")
 
 Otto also finds new leads and drafts follow-ups. Everything is stored in Omniscience, one shared memory of every customer conversation.
 
-What it doesn't have is a call recorder or phone dialer of its own. If you want recording from the same vendor, Lightfield does more.
+Omniscient doesn't have a call recorder or phone dialer of its own. If you want recording from the same vendor, Lightfield does more.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=lightfield-alternatives&start=crm
@@ -145,16 +145,16 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 2. HubSpot
 
-If many of your leads come from your website, start with HubSpot. Marketing and sales share one database, so when someone fills in a form, the rep can see what they read before calling back.
+HubSpot is a CRM platform where marketing and sales share one database. It's a good choice if many of your leads come from your website, because the rep can see what someone read before they filled in a form.
 
-How much of Lightfield can it replace? That depends on the plan, because HubSpot spreads the same features across tiers:
+How much of Lightfield it can replace depends on the plan, because HubSpot spreads the same features across tiers:
 
 - **Starter** has a notetaker that can write up your first meeting.
-- **Professional** is where sequences start, so automated follow-up has to wait until then. This is one step of a sequence:
+- **Professional** adds sequences, so automated follow-up isn't available before this plan. This is one step of a sequence:
 
 ![A HubSpot sequence step, Automated Email Day 1, with company and first name tokens in the email and a menu to edit, replace or clone the email](/assets/blog/hubspot-crm-review/hubspot-sequence.webp "HubSpot: an automated email step in a sequence. Image: HubSpot Knowledge Base")
 
-For a team of six, moving from Starter to Professional is the difference between $120 a month and $540 or more. Attio's sequences also need a higher plan, at $495 for six. If you want fewer plans to compare, HubSpot may not be for you.
+For a team of six, moving from Starter to Professional takes the cost from $120 a month to $540 or more. Attio's sequences also need a higher plan, at $495 for six. If you want fewer plans to compare, HubSpot may not be the right choice.
 
 **Pros:**
 
@@ -179,15 +179,15 @@ For a team of six, moving from Starter to Professional is the difference between
 
 ### 3. Attio
 
-Attio starts filling in your CRM as soon as you connect your inbox. It creates people and companies from your email and calendar, and it does this even on the free plan.
+Attio is a CRM that creates records from your inbox and lets you decide exactly how they look. It creates people and companies from your email and calendar as soon as you connect them, even on the free plan.
 
 When a buyer writes to you for the first time, they appear as a contact, tied to their company, with company details added. You don't have to copy anything from an email signature. In this table, the description, first email and last meeting are all filled in:
 
 ![An Attio Companies table with description, first email interaction, last calendar interaction and estimated ARR columns, and a menu of interaction attributes such as connection strength](/assets/blog/attio-review/attio-interactions.webp "Email and calendar data on company records. Image: Attio help center")
 
-Calls are different. Attio's call intelligence starts on Pro, so on Plus you still write the meeting notes yourself. If meetings are your main concern, Clarify is the cheaper test, because it records and sums up calls on its free plan.
+Calls work differently. Attio's call intelligence starts on Pro, so on Plus you still write the meeting notes yourself. If meetings are your main concern, Clarify costs less to test, because it records and sums up calls on its free plan.
 
-Attio is the right Lightfield alternative if you want to decide exactly how your records look.
+For this reason, Attio suits teams that care more about the design of their records than about call notes.
 
 **Pros:**
 
@@ -212,11 +212,11 @@ Attio is the right Lightfield alternative if you want to decide exactly how your
 
 ### 4. Day AI
 
-On Lightfield, only people with a capture seat have their conversations logged. On Day AI, the whole team does, as long as you pay for one Professional agent at $60 a month.
+Day AI is an AI-native CRM that captures conversations for the whole team, as long as you pay for one Professional agent at $60 a month. On Lightfield, only people with a capture seat have their conversations logged.
 
-This matters because customers often share their plans with the person who supports them, and the rep only hears about it weeks later. Day AI captures that meeting even though your colleague has no paid seat. When the rep asks what's changed on the account, the agent already knows.
+This matters because customers often share their plans with the person who supports them, and the rep only hears about it weeks later. Day AI captures that meeting even though your colleague has no paid seat. When the rep asks what's changed on the account, the agent already has the answer.
 
-It's a generous model for teams with a few sellers and lots of customer calls. Just keep in mind that you'll be buying agents and jobs. A founder who only wants to buy six seats may prefer folk or Omniscient.
+The model works well for teams with a few sellers and many customer calls. It also means that you buy agents and jobs instead of seats. A founder who only wants to buy six seats may prefer folk or Omniscient.
 
 **Pros:**
 
@@ -241,11 +241,11 @@ It's a generous model for teams with a few sellers and lots of customer calls. J
 
 ### 5. Clarify
 
-Of all the tools here, Clarify will feel the most familiar to Lightfield users. It also has a recorder, enrichment and an AI sales agent. The main difference is that you can see the price: $40 a month for all six people.
+Clarify is an AI CRM with a call recorder, enrichment and an AI sales agent, which makes it the closest tool on this list to Lightfield. The main difference is that you can see the price, which is $40 a month for all six people.
 
 The AI runs on credits. A meeting summary costs 30, so Starter's allowance covers about 166 of them. For a team of six, that's around 27 each if you spend credits on nothing else.
 
-What happens when the credits run out? Your calls keep recording, because recording uses no credits. Summaries and deal updates wait for the next cycle, unless you've turned on extra credits.
+When the credits run out, your calls keep recording, because recording uses no credits. Summaries and deal updates wait for the next cycle, unless you've turned on extra credits.
 
 **Pros:**
 
@@ -258,7 +258,7 @@ What happens when the credits run out? Your calls keep recording, because record
 **Cons:**
 
 - Free covers about 33 meeting summaries a month for the whole workspace. Six people get about five each, which could be gone in a week or two.
-- Once credits run out, new calls are recorded but not summarized, so you're back to typing notes.
+- Once credits run out, new calls are recorded but not summarized, so you go back to typing notes.
 - Role-based access is on Enterprise, which is priced by sales. If you need strict access rules, you'll still have to ask for a quote.
 
 **Pricing:**
@@ -270,18 +270,18 @@ What happens when the credits run out? Your calls keep recording, because record
 
 ### 6. Monaco
 
-Like Lightfield, Monaco starts with a sales call. This time you know the first number before you join, because the $10,000 commitment is published.
+Monaco is a sales CRM that also builds your target list and helps you run the outreach. It starts with a sales call, as Lightfield does, but the $10,000 commitment is published, so you know the first number before you join.
 
-For that money, you get two things:
+The payment covers two things:
 
 - **Automatic records:** Emails, calls, meeting recordings and messages are all captured and summed up for you.
 - **Help with outreach:** Monaco builds and scores a list of target accounts, and one of its account executives helps run the campaigns.
 
-You can also ask it where to start. Here, someone asks for the top 5 leads to prioritize and gets a short table back:
+You can also ask Monaco where to start. In this example, someone asks for the top 5 leads to prioritize and gets a short table back:
 
 ![The Chat with Monaco panel answering a request for the top 5 leads to prioritize, with a short table of accounts, scores and statuses](/assets/blog/monaco-crm-review/monaco-chat.webp "Ask Monaco. Image: monaco.com")
 
-It suits a startup that has funding but few contacts. If you already have enough leads to talk to, you'd be paying for help you don't need. Clarify fills in records for far less.
+Monaco suits a startup that has funding but few contacts. If you already have enough leads to talk to, you'd be paying for help you don't need, and Clarify fills in records for far less.
 
 **Pros:**
 
@@ -305,11 +305,11 @@ It suits a startup that has funding but few contacts. If you already have enough
 
 ### 7. Apollo.io
 
-Apollo.io helps at an earlier stage than Lightfield. Its database already holds the details of people you haven't met, so you can fill in a contact before the first conversation.
+Apollo.io is a contact database with email sequences built in, and it helps at an earlier stage than Lightfield. The database already holds the details of people you haven't met, so you can fill in a contact before the first conversation.
 
-A rep searches for the job titles you sell to, saves the people who fit and starts an email sequence. Each contact comes with the basics in place, which means no copying from LinkedIn into a form.
+A rep searches for the job titles you sell to, saves the people who fit and starts an email sequence. Each contact comes with the basic details in place, so nobody has to copy them from LinkedIn into a form.
 
-The gap appears after the first meeting. Call recording is listed under Professional, where six seats cost $474 a month. Lightfield builds lists too, and it keeps working after the meeting. So choose Apollo.io if you need more meetings, and pair it with a CRM that's better at capturing them.
+Apollo.io does less after the first meeting. Call recording is listed under Professional, where six seats cost $474 a month. Lightfield builds lists too, and it keeps working after the meeting. Apollo.io is therefore a good choice if you need more meetings, and it works best with a CRM that's better at capturing them.
 
 **Pros:**
 
@@ -334,13 +334,13 @@ The gap appears after the first meeting. Call recording is listed under Professi
 
 ### 8. Close
 
-Close is a CRM for teams that sell by phone. Reps call from the lead itself, so every call and the texts around it are already on the record. Nobody has to remember to log a call made from a cell phone. Here's a rep texting from the lead:
+Close is a CRM for teams that sell by phone, with calling and texting inside the lead record. Reps call from the lead itself, so every call and the texts around it are saved there without anyone logging them. In this example, a rep is texting from the lead:
 
 ![A Close lead record with the SMS composer open, showing a From number, a To contact, a template picker and Send and Schedule buttons](/assets/blog/close-crm-review/close-sms.webp "Texting a lead from the CRM, on every plan. Image: Close help center")
 
 Transcripts cost extra. Call Assistant writes the transcript and summary for $50 a month per account, plus $0.02 a recorded minute. If your team recorded 1,000 minutes, you'd pay $70, which is less than half the price of one extra capture seat on Lightfield.
 
-If your calls are mostly booked video meetings, you'd be paying for a phone system you rarely use. Attio or Clarify would be a better fit.
+If your calls are mostly booked video meetings, you'd be paying for a phone system you rarely use. In that case, Attio or Clarify is a better fit.
 
 **Pros:**
 
@@ -365,15 +365,15 @@ If your calls are mostly booked video meetings, you'd be paying for a phone syst
 
 ### 9. folk
 
-Does your team sell through events, introductions and LinkedIn? folk is better at keeping track of people than of deals, which suits this kind of selling.
+folk is a CRM for teams that sell through events, introductions and LinkedIn. It's better at keeping track of people than of deals, which suits this kind of selling.
 
-When you meet someone at a conference, you save them from LinkedIn the same day. The next time you speak, the mobile app records the call and writes the transcript. Each one is listed with a short summary:
+When you meet someone at a conference, you can save them from LinkedIn the same day. The next time you speak, the mobile app records the call and writes the transcript. Each call is listed with a short summary:
 
 ![The folk Calls view listing recorded phone calls with contact, summary, duration and date](/assets/blog/folk-crm-review/folk-calls.webp "Recorded calls in folk. Image: folk help center")
 
 Emails, meetings and WhatsApp messages are added to the same contact.
 
-Six people on Standard pay $144 a month, the lowest per-seat bill on this list after HubSpot Starter. At that price, some features are left out: there are no sequences on Standard, and deals need Premium. If you want company records built from your inbox, Attio is closer to what you're after.
+Six people on Standard pay $144 a month, the lowest per-seat bill on this list after HubSpot Starter. Some features aren't included at that price: there are no sequences on Standard, and deals need Premium. If you want company records built from your inbox, Attio is a better fit.
 
 **Pros:**
 
@@ -385,7 +385,7 @@ Six people on Standard pay $144 a month, the lowest per-seat bill on this list a
 
 **Cons:**
 
-- Standard shows a contact's last 30 interactions, so you lose sight of the first months of a long sale.
+- Standard shows a contact's last 30 interactions, so the first months of a long sale may no longer be visible.
 - Dashboards start on Premium at $48. On Standard, you count the pipeline by hand.
 - folk blocks the account if you haven't upgraded when the trial ends, so export anything you want to keep before day 14.
 
@@ -397,7 +397,7 @@ Six people on Standard pay $144 a month, the lowest per-seat bill on this list a
 
 ## Lightfield alternatives compared
 
-Here are all 9 tools side by side:
+The table below compares all 9 tools on their best feature and starting price:
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
@@ -426,28 +426,28 @@ Growth includes email and LinkedIn sequences, list building and enrichment. In t
 
 ### Everyone can ask about any account
 
-Lightfield captures email, Slack and meetings, and each one can lead to a suggested record update. Workspace members can then open any record and ask about it in Chat without a full seat. It can compare accounts too, such as what the ones lost last quarter had in common:
+Lightfield captures email, Slack and meetings, and each one can lead to a suggested record update. Workspace members can then open any record and ask about it in Chat without a full seat. Chat can also compare accounts, such as what the ones lost last quarter had in common:
 
 ![The Ask Lightfield chat answering what the accounts lost last quarter had in common, with a short summary of the shared blocker and the open deals it affects](/assets/blog/lightfield-crm-review/lightfield-ask.webp "Ask Lightfield. Image: lightfield.com")
 
 ### You can describe a workflow in plain words
 
-Tell Lightfield what you want, and it puts the workflow to work. In the builder, you can add agent, record and note steps yourself:
+You tell Lightfield what you want, and it sets up the workflow for you. In the builder, you can also add agent, record and note steps yourself:
 
 ![The Lightfield workflow builder with a manual trigger and an agent request step, and an Add Step panel listing agent, record, utility and note steps](/assets/blog/lightfield-crm-review/lightfield-workflow.webp "Building a workflow. Image: Lightfield docs")
 
 ### It has controls for larger teams
 
-Larger teams have one more reason to stay. Enterprise, for 21 seats and up, adds audit logs, roles by object and record, and a two-way sync with your current CRM. To see more of the product, read our [Lightfield CRM review](/blog/lightfield-crm-review/).
+The Enterprise plan, for 21 seats and up, adds audit logs, roles by object and record, and a two-way sync with your current CRM. To see more of the product, read our [Lightfield CRM review](/blog/lightfield-crm-review/).
 
 ## How do Lightfield and its alternatives charge?
 
 Lightfield's bill has two parts:
 
 - **A yearly plan,** priced on a call. Growth goes up to 20 seats.
-- **A shared pool of credits,** used for things like automations and sequences. Credits you haven't used when the year ends are gone. Going over is billed at a rate you agree in advance, unless you set a hard cap.
+- **A shared pool of credits,** used for things like automations and sequences. Credits you haven't used when the year ends are lost. Usage above the pool is billed at a rate you agree in advance, unless you set a hard cap.
 
-Here's how the other tools compare:
+The other tools charge by the seat, the agent, the workspace or in credits:
 
 ![Six ways these tools charge: Lightfield, yearly plans through sales plus $200 a month for each extra capture seat; Omniscient, HubSpot, Apollo.io, Close and folk, a price per seat; Attio, a workspace fee with 1 seat, then each added seat; Day AI, a price per agent, with the first at $60 a month, more from $24 and teammates free; Clarify, unlimited seats with a free plan, then Starter from $40 a month; Monaco, a $10,000 commit in credits, then pay as you go](how-they-charge.svg)
 
@@ -467,11 +467,11 @@ On [Omniscient](/pricing/), for example, the sixth person takes Growth from $195
 
 ## How to choose a Lightfield alternative
 
-The best test is a real one. Pick a customer meeting from this week, run it through each tool you're considering, and compare the records you're left with.
+The most reliable test uses your own customers. Pick a customer meeting from this week, run it through each tool you're considering, and compare the records you get. These five checks help you compare them:
 
 1. **Open the record an hour later.** Check which fields changed and which are still blank, then count the ones you had to type yourself.
 2. **Check where each change came from.** A new close date is only useful if you can see the sentence behind it. Without that, someone has to listen to the call again.
-3. **Test the way you really talk to customers.** Attio, Clarify and Omniscient suit booked meetings. If your buyers tend to call without warning, start with Close.
+3. **Test the way you talk to customers.** Attio, Clarify and Omniscient suit booked meetings. If your buyers tend to call without warning, start with Close.
 4. **Count everyone who talks to customers.** Include the people who look after accounts but never sell. A per-seat tool charges for each of them, while Day AI and Clarify don't.
 5. **Ask what stops when the credits run out.** Find this out before a busy month, because that's when up-to-date records matter most.
 
@@ -500,13 +500,13 @@ If you're moving to Omniscient, its team moves your accounts, contacts, deals an
 
 The right Lightfield alternative writes down what your customers say, so your reps can move on to the next call. It also shows you the price before you commit.
 
-But filling in fields is only the start. Your CRM should also help you find the next customer and show you the sentence behind every number it changes.
+Filling in fields is only one part of the job. Your CRM should also help you find the next customer and show you the sentence behind every number it changes.
 
-[Omniscient](/) covers all of that, with lead lists, meeting notes with suggested updates and answers with sources in one place. For teams that want one agentic CRM for the whole sales motion, it's the strongest option. Try it on tomorrow's first meeting and check what it writes down for you.
+[Omniscient](/) covers all of that, with lead lists, meeting notes with suggested updates and answers with sources in one place. For teams that want one agentic CRM for the whole sales motion, it's the strongest option. To test it, use it for tomorrow's first meeting and check what it writes down for you.
 
 ```faq
 Q: What is a Lightfield alternative?
-A: It's an AI CRM that fills in customer records from your emails, calendar and calls. Teams usually look for a Lightfield alternative when they want to see the price first, pay by the month, or avoid buying a capture seat for each person who talks to customers.
+A: A Lightfield alternative is an AI CRM that fills in customer records from your emails, calendar and calls. Teams usually look for one when they want to see the price first, pay by the month, or avoid buying a capture seat for each person who talks to customers.
 Q: How do Lightfield alternatives update CRM records?
 A: They use the conversations you already have. Attio creates people and companies from your inbox, Clarify sums up recorded calls, and Close logs phone calls as you make them. Omniscient reads the meeting transcript and suggests a new stage, amount or next step, with the customer's sentence beside it so you can check it.
 Q: Is a Lightfield alternative easier to budget for as you grow?
@@ -514,7 +514,7 @@ A: Usually, yes, because you know the price of the next seat before you hire. Cl
 Q: What features should you look for in a Lightfield alternative?
 A: Look for email and calendar sync, call notes, contact details that fill in on their own, a pipeline and a way to find new leads. The strongest tools also show the customer's words behind each change and answer questions from one shared memory of every conversation, as Omniscient does.
 Q: Which Lightfield alternative is best if you need more than self-updating records?
-A: We'd recommend Omniscient. It's one agentic CRM for the whole sales motion, from finding leads to closing deals, with Otto doing the busy work. If you want one vendor to record your calls as well, Clarify may be a better fit, or Lightfield itself.
+A: We recommend Omniscient. It's an agentic CRM for the whole sales motion, from finding leads to closing deals, and its agent Otto does the busy work. If you want one vendor to record your calls as well, Clarify may be a better fit, or Lightfield itself.
 ```
 
 ```cta

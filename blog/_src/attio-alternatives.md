@@ -11,40 +11,39 @@ summary: "13 Attio alternatives compared on setup, sequences, AI costs and price
 
 # 13 Best Attio Alternatives in 2027
 
-The best Attio alternative depends on why you're leaving. Pick Omniscient if you want one agentic CRM that also finds leads and writes up calls, Pipedrive if you want a pipeline that's ready on day one, folk or Salesflare if you want sequences for less, and Twenty if you want to keep building.
+Attio is a flexible CRM where you design the objects, fields and lists your team works with. Attio alternatives do the same core job, but most of them come with more of the setup already done.
 
-Most teams leave for one of three reasons. Someone has to maintain what you build in Attio, heavy AI use eats into your credits, and email sequences only start on the Pro plan.
+Most teams start looking for one of three reasons. Someone has to maintain what the team builds in Attio, heavy AI use runs through the credits, and email sequences only start on the Pro plan. The best alternative depends on which of these applies to you:
 
-So these are the questions to ask of any Attio alternatives you're considering:
+- **Omniscient** is an agentic CRM that also finds leads and writes up calls, so it fits teams that want one tool for the whole sales motion.
+- **Pipedrive** is a sales CRM with a pipeline that's ready on day one.
+- **folk and Salesflare** are CRMs that include sequences for less than Attio Pro.
+- **Twenty** is an open source CRM for teams that want to keep building.
 
-- Which ones are ready to use without a long setup?
-- Which ones include sequences at a lower price?
-- What happens to the custom objects you've already built?
-
-We compare 13 of them for founders, SDRs, account executives and agencies. For each one, you'll see who it fits, where it falls short and what it costs. We use a team of nine for the math, so you can compare the bills directly.
+This guide compares 13 Attio alternatives for founders, SDRs, account executives and agencies. For each one, you'll see how it works, who it fits, where it falls short and what it costs. We use a team of nine for the math, so you can compare the bills directly.
 
 ## What is an Attio alternative?
 
-**An Attio alternative is a CRM that keeps your companies, people and deals in one place by syncing your email, calendar and meetings.** It does the same core job as Attio. The difference is how much of it comes ready-made.
+**An Attio alternative is a CRM that keeps your companies, people and deals in one place by syncing your email, calendar and meetings.** It does the same core job as Attio, and the main difference is how much of it comes ready-made.
 
-Attio is closer to a blank spreadsheet, where you decide what every table looks like. Most alternatives are closer to a template: the stages and fields are already there when you sign in.
+Attio works like a blank spreadsheet, where you decide what every table looks like. Most alternatives work like a template, where the stages and fields are already there when you sign in.
 
-They usually run as a web app, often with a Chrome extension or an inbox sidebar. Most of them come with:
+Most Attio alternatives run as a web app, often with a Chrome extension or an inbox sidebar. They usually include:
 
 - Email and calendar sync
 - A pipeline board with deal stages
 - Contact and company enrichment
 - AI help with follow-ups
 
-Some go further and find new leads or record your calls. For example, if a buyer says in a meeting that they need to start before the end of the quarter, the CRM can suggest that date on the deal, and a rep only has to confirm it.
+Some also find new leads or record your calls. For example, if a buyer says in a meeting that they need to start before the end of the quarter, the CRM can suggest that date on the deal, and a rep only has to confirm it.
 
 ## Why do teams switch from Attio?
 
-The most common reason is cost, and it tends to come up when a team needs one more feature.
+The most common reason is cost, which usually comes up when a team needs a feature from a higher plan. The other two are AI use that's hard to budget for and the time it takes to maintain the workspace.
 
-### Sequences more than double the bill
+### Sequences start on the Pro plan
 
-A team of nine on Attio Plus pays $320 a month billed annually. Sequences, the emails that follow up on their own, start on Pro, where the same nine seats cost $732. Here's what nine people would pay for them elsewhere:
+Sequences are emails that follow up on their own until someone replies. In Attio, they start on Pro. A team of nine on Attio Plus pays $320 a month billed annually, and the same nine seats on Pro cost $732. This table shows what nine people would pay for sequences in other CRMs:
 
 ```graphic
 kind: table
@@ -59,33 +58,36 @@ Plan | A month | Next to Attio Pro
 note: Yearly billing. HubSpot Professional also has a $1,500 onboarding fee, paid once.
 ```
 
-Staying on Plus isn't a long-term answer either, because it stops at 10 seats. A team of nine has room for one more hire.
+Plus also stops at 10 seats, so a team of nine has room for one more hire before it has to move up.
 
-### AI use is hard to predict
+### AI and workflows run on credits
 
-Attio's workflows and AI run on credits. In this example from Attio's help center, a workspace has used 8,241 of its 10,000 credits, and workflows took more than half of that:
+Attio's workflows and AI features draw from a monthly pool of credits, so the cost depends on how much your team uses them. In this example from Attio's help center, a workspace has used 8,241 of its 10,000 credits, and workflows took more than half of that:
 
 ![The Attio Credits settings page showing 8,241 of 10,000 credits consumed in the current billing period, a daily bar chart, and usage split into Ask Attio 421, Workflows 4,897 and AI Autofill 2,923](/assets/blog/attio-pricing/attio-credits-page.webp "Workspace credit usage in settings. Image: Attio help center")
 
-Day AI charges per agent and has no usage fees, so your bill stays the same in a busy week.
+Some alternatives price AI in a different way. Day AI is a CRM that charges per agent and has no usage fees, so the bill stays the same in a busy week.
 
-### Someone has to build it
+### Someone has to build and maintain it
 
-Pipedrive opens on a visual pipeline, so reps can add deals before anyone designs an object. Omniscient does more of the upkeep for you. It keeps every email, call and note with the right deal, so a new hire can ask what a customer was promised and read the quote.
+In Attio, a person on your team designs the objects, adds the fields and keeps them in order. Other CRMs reduce that work in two ways:
+
+- **A ready-made structure:** Pipedrive opens on a visual pipeline, so reps can add deals before anyone designs an object.
+- **Upkeep done for you:** Omniscient keeps every email, call and note with the right deal, so a new hire can ask what a customer was promised and read the quote.
 
 ### What each alternative charges per seat
 
-Seat prices run from $9 to $129 a month. When you read the chart, look for the plan that has the feature you need, since the cheapest one often doesn't:
+Seat prices run from $9 to $129 a month. The cheapest plan often leaves out the feature you need, so compare the plan that includes it:
 
 ![Price per seat a month for each plan, from each vendor in December 2026: Omniscient Growth $39, Pro $59 and Enterprise $129; Twenty Pro $9 and Organization $19; monday CRM Basic $12, Standard $17 and Pro $28, from 3 seats; Copper Basic $23, Professional $59 and Business $99; folk Standard $24, Premium $48 and Enterprise from $80; Salesflare Growth $29, Pro $49 and Enterprise $99; Attio Plus $35 and Pro $79 for each user after the first, whose seat comes with a $40 or $100 workspace fee. All on yearly billing. HubSpot, Close, Pipedrive, Clarify, Affinity, Day AI and Lightfield are priced differently and not shown](pricing.svg "Seat prices on yearly billing, for the tools that price per seat")
 
 ## The 13 best Attio alternatives in 2027
 
-We start with the tool that covers the most ground, then move to the ones built for a more specific way of working. Prices come from each vendor's site in November and December 2026, and star ratings are Capterra's.
+The list starts with the tool that covers most of the sales process, then moves to the ones built for a more specific way of working. Prices come from each vendor's site in November and December 2026, and star ratings are Capterra's.
 
 ### Which Attio alternative fits your team?
 
-If you already know what you want next, this chart takes you to a shortlist:
+If you already know what you need from your next CRM, this chart gives you a shortlist:
 
 ```tree
 # Find your Attio alternative
@@ -107,21 +109,21 @@ What do you need from your next CRM?
 
 ### 1. Omniscient
 
-Omniscient is one agentic CRM for the whole sales motion, from finding leads to closing deals. Its built-in agent, Otto, takes over most of the upkeep that falls on one person in a small team, like adding fields and reminding everyone to log their calls.
+Omniscient is an agentic CRM for the whole sales motion, from finding leads to closing deals. Its built-in agent, Otto, builds lead lists, writes up meetings and keeps deals current. In a small team, that covers much of the upkeep that usually falls on one person, such as adding fields and reminding everyone to log their calls.
 
-After a demo, Otto writes the notes and suggests what to change on the deal. These screenshots show a made-up company called Northwind. Look at the two ringed fields on the right, where a new close date and next step are waiting for a yes or no:
+After a demo, Otto writes the notes and suggests what to change on the deal. The screenshots below show a made-up company called Northwind. In the first one, a new close date and a new next step are ringed on the right, and each waits for a person to accept or skip it:
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggestions waiting on a deal. You accept or skip each one.")
 
-Everything is stored in Omniscience, one shared memory of every customer conversation. When a colleague asks what Brightline agreed to, Otto answers from the call:
+Every email, meeting, call and note is stored in Omniscience, a shared memory of every customer conversation. Because the whole team reads from it, a colleague can ask what Brightline agreed to and Otto answers from the call:
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Asking Otto what a customer agreed to, instead of asking the rep")
 
-You can still add your own objects and fields, as you do in Attio. Here, Health, ARR and Plan are custom fields on Companies:
+You can also add your own objects and fields, as you do in Attio. Here, Health, ARR and Plan are custom fields on Companies:
 
 ![The fields on the Companies object in Omniscient, some standard and some custom, such as Relationship, Health, ARR and Plan](/assets/blog/product/data-model.webp "Standard and custom fields on Companies")
 
-What you won't find is a dialer or a newsletter tool. For daily phone work, go with Close. For newsletters, go with HubSpot.
+Omniscient doesn't include a phone dialer or a newsletter tool. For daily phone work, Close is a better fit, and for newsletters, HubSpot is.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=attio-alternatives&start=crm
@@ -137,8 +139,8 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Cons:**
 
-- The pipeline board and forecast start on Pro at $59 billed annually. If your team works from an Attio board today, skip Growth.
-- The Attio importer doesn't bring custom objects. You'll need time to rebuild the ones you still use.
+- The pipeline board and forecast start on Pro at $59 billed annually, so a team that works from an Attio board today needs Pro instead of Growth.
+- The Attio importer doesn't bring custom objects, so you'll need time to rebuild the ones you still use.
 
 **Pricing:**
 
@@ -153,15 +155,15 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 4.5 | Capterra | https://www.capterra.com/p/152373/HubSpot-CRM/reviews/
 ```
 
-Choose HubSpot if you want marketing and sales on one database. The guide a lead downloaded and the emails they opened sit on the same record as the deal, so a rep knows what someone has read before the first call.
+HubSpot is a CRM that keeps marketing and sales on one database. The guide a lead downloaded and the emails they opened sit on the same record as the deal, so a rep knows what someone has read before the first call. This makes it a good fit for teams that want both departments in one tool.
 
-Its sequences are easy to follow, too. Each step is one email, with the contact's name and company filled in:
+HubSpot also has sequences. Each step is one email, with the contact's name and company filled in:
 
 ![A HubSpot sequence step, Automated Email Day 1, with company and first name tokens in the email and a menu to edit, replace or clone the email](/assets/blog/hubspot-crm-review/hubspot-sequence.webp "HubSpot: an automated email step in a sequence. Image: HubSpot Knowledge Base")
 
-Don't choose it to save money on sequences, though. They start on Professional at $90 to $100 a seat, while an added seat on Attio Pro is $79 billed annually. For nine people, that comes to $810 to $900 a month.
+Sequences cost more here than in Attio. They start on Professional at $90 to $100 a seat, while an added seat on Attio Pro is $79 billed annually. For nine people, that comes to $810 to $900 a month.
 
-The same goes for credits. HubSpot's AI agents run on them too, so if credits are why you're leaving Attio, Day AI is a better match because it has no usage fees at all.
+HubSpot's AI agents run on credits as well. If credits are the reason you're leaving Attio, Day AI is a better match because it has no usage fees.
 
 **Pros:**
 
@@ -173,9 +175,9 @@ The same goes for credits. HubSpot's AI agents run on them too, so if credits ar
 
 **Cons:**
 
-- Professional has a $1,500 onboarding fee. Nine seats would cost at least $2,310 in the first month.
+- Professional has a $1,500 onboarding fee, so nine seats would cost at least $2,310 in the first month.
 - Unused HubSpot Credits expire each period, so you can't save them for a busier month.
-- The free plan covers 2 users, one fewer than Attio's. Three cofounders would have to pay.
+- The free plan covers 2 users, one fewer than Attio's, so a team of three cofounders would have to pay.
 
 **Pricing:**
 
@@ -190,13 +192,13 @@ The same goes for credits. HubSpot's AI agents run on them too, so if credits ar
 4.5 | Capterra | https://www.capterra.com/p/132666/Pipedrive/reviews/
 ```
 
-The sales pipeline is the heart of Pipedrive, and it's on every plan. Where an Attio workspace can fill up with lists, Pipedrive gives the whole team one board to look at, with a value and an owner on every deal:
+Pipedrive is a sales CRM built around a visual pipeline, which is included on every plan. An Attio workspace can fill up with lists, while Pipedrive gives the whole team one board to look at, with a value and an owner on every deal:
 
 ![The Pipedrive Deals view in pipeline mode, with columns for Qualified, Contact Made, Demo Scheduled, Proposal Made and Negotiations Started, each holding deal cards with a value and owner](/assets/blog/pipedrive-review/pipedrive-pipeline.webp "The pipeline board. Image: Pipedrive help center")
 
-It also has a meeting assistant called Nova. Before a call, Nova writes the rep a short brief. Afterward, it drafts a recap and the CRM updates, which the rep approves. Then the deal moves to the next stage.
+It also has a meeting assistant called Nova. Before a call, Nova writes the rep a short brief. Afterward, it drafts a recap and the CRM updates, which the rep approves before the deal moves to the next stage.
 
-This suits sales managers who want everyone working from the same view. It's a weaker fit for the person who enjoyed designing objects in Attio, since Pipedrive keeps its focus on deals. For them, we'd suggest Twenty.
+Pipedrive suits sales managers who want everyone working from the same view. It's a weaker fit for people who enjoy designing objects in Attio, because it keeps its focus on deals. For them, Twenty is the closer match.
 
 **Pros:**
 
@@ -208,9 +210,9 @@ This suits sales managers who want everyone working from the same view. It's a w
 
 **Cons:**
 
-- Email sync starts on Growth. Reps on Lite log messages by hand, which Attio does for you even on Free.
+- Email sync starts on Growth. Reps on Lite log messages by hand, while Attio syncs them even on Free.
 - Growth comes with 5 sequences for the whole company, so nine people would have to agree on what goes in them.
-- It's built around deals more than custom objects. Records you designed in Attio may not have a natural place to go.
+- It's built around deals more than custom objects, so records you designed in Attio may not have a natural place to go.
 
 **Pricing:**
 
@@ -223,15 +225,15 @@ This suits sales managers who want everyone working from the same view. It's a w
 4.5 | Capterra | https://www.capterra.com/p/251534/folk/reviews/
 ```
 
-If your best leads are people you met at events or added on LinkedIn, folk is made for that kind of list.
+folk is a CRM for relationships, made for people whose best leads come from events, introductions and LinkedIn.
 
-The process is simple. Open a list in LinkedIn or Sales Navigator and save it with folkX, the Chrome extension. On a single profile, the panel shows the saved contact with your notes and past interactions:
+You start with a list in LinkedIn or Sales Navigator and save it with folkX, folk's Chrome extension. On a single profile, the panel shows the saved contact with your notes and past interactions:
 
 ![The folkX side panel open on a LinkedIn profile, showing the saved contact with Enrich, Open in folk, details, interactions and notes](/assets/blog/folk-crm-review/folk-folkx.webp "folkX on a LinkedIn profile. Image: folk help center")
 
-Magic fields, which are columns that the AI fills in, can then note what each company sells. From there, you pick the ten best matches and write to them.
+Once the contacts are saved, Magic fields can fill in the details. These are columns that the AI completes, such as what each company sells. You can then pick the best matches on the list and write to them.
 
-The pricing has a step that will look familiar to Attio users: deals, custom objects and sequences all start on the second plan. The step is smaller here. Nine people on Premium pay $432 a month, billed annually.
+folk's pricing is built like Attio's, because deals, custom objects and sequences all start on the second plan. The increase is smaller, though. Nine people on Premium pay $432 a month, billed annually.
 
 **Pros:**
 
@@ -243,9 +245,9 @@ The pricing has a step that will look familiar to Attio users: deals, custom obj
 
 **Cons:**
 
-- Standard has no deal records. If you track deal amounts, the real price to compare is Premium at $48.
+- Standard has no deal records. If you track deal amounts, compare the price of Premium at $48.
 - Zapier, Make and API access start on Premium, so connecting your own product doubles the price per user.
-- When the trial ends, folk blocks your account unless you upgrade. There's no free plan to go back to, as there is in Attio.
+- When the trial ends, folk blocks your account unless you upgrade, and there's no free plan to go back to as there is in Attio.
 
 **Pricing:**
 
@@ -259,11 +261,11 @@ The pricing has a step that will look familiar to Attio users: deals, custom obj
 4.7 | Capterra | https://www.capterra.com/p/245800/Monday-CRM/reviews/
 ```
 
-monday CRM is a good option for people who liked adding columns in Attio. Your pipeline is a monday.com board, and you choose what goes on it: a renewal date in one column, the person who signs in another.
+monday CRM is a sales CRM built on monday.com boards, which makes it a good option for people who like adding columns in Attio. Your pipeline is a board, and you choose what goes on it, such as a renewal date in one column and the person who signs in another.
 
 It also connects sales to delivery. Once a deal closes, the launch plan can live on the next board, where the person setting it up can see what was sold.
 
-Before you pick a plan, count your columns. Basic allows 5 per board and Standard allows 15, while Twenty has no limit on fields. And if you left Attio to do less building, Pipedrive will suit you better.
+The number of columns depends on your plan. Basic allows 5 per board and Standard allows 15, while Twenty has no limit on fields. monday CRM also asks you to do some building, so if you left Attio to do less of that, Pipedrive will suit you better.
 
 **Pros:**
 
@@ -275,9 +277,9 @@ Before you pick a plan, count your columns. Basic allows 5 per board and Standar
 
 **Cons:**
 
-- Basic allows 5 columns per board. Owner, stage, value, close date and next step use all of them.
-- The 6,000 trial AI credits are given once. To use AI every month, you'd need an add-on.
-- Sequences and mass email start on Pro at $28 billed annually. The $12 plan won't fill the gap you had on Attio Plus.
+- Basic allows 5 columns per board, and owner, stage, value, close date and next step use all of them.
+- The 6,000 trial AI credits are given once, so you'd need an add-on to use AI every month.
+- Sequences and mass email start on Pro at $28 billed annually. The $12 plan has neither.
 
 **Pricing:**
 
@@ -292,13 +294,13 @@ Before you pick a plan, count your columns. Basic allows 5 per board and Standar
 4.7 | Capterra | https://www.capterra.com/p/132667/Close-io/reviews/
 ```
 
-Close is a sales CRM with a phone built into every plan. If your team makes a lot of calls, try it first.
+Close is a sales CRM with a phone built into every plan, so it fits teams that make a lot of calls.
 
 Calls, texts and emails all stay on the same lead. A rep can dial, get no answer, text a time to try again and send a short email without switching tools. On Growth, the Power Dialer then works through the rest of the list. This is the screen a rep starts from:
 
 ![The Close dialer screen showing Calls Made Today and a Start Calling button, with a Dialer Options menu for predictive calling, the outbound number and Reduced Ring Time](/assets/blog/close-crm-review/close-power-dialer.webp "Dialer options in Close. Image: Close help center")
 
-It makes less sense if only a few of you make calls, because everyone shares one plan. For nine people, Growth costs $891 a month billed annually, which is more than Attio Pro. If follow-up emails are all you need, Salesflare does that for about half the price per user.
+Close is less suited to teams where only a few people make calls, because everyone shares one plan. For nine people, Growth costs $891 a month billed annually, which is more than Attio Pro. If follow-up emails are all you need, Salesflare has them for about half the price per user.
 
 **Pros:**
 
@@ -310,9 +312,9 @@ It makes less sense if only a few of you make calls, because everyone shares one
 
 **Cons:**
 
-- Workflows start on Growth at $99. Automated follow-ups cost $20 more per user than an added seat on Attio Pro.
-- Phone call transcripts need Call Assistant, which is $50 a month plus $0.02 a minute. Long calls add up.
-- Included AI credits don't roll over, so you'd still have credits to watch after leaving Attio.
+- Workflows start on Growth at $99, which is $20 more per user than an added seat on Attio Pro.
+- Phone call transcripts need Call Assistant, which is $50 a month plus $0.02 a minute.
+- Included AI credits don't roll over, so you'd still have a balance to watch after leaving Attio.
 
 **Pricing:**
 
@@ -327,11 +329,11 @@ It makes less sense if only a few of you make calls, because everyone shares one
 4.7 | Capterra | https://www.capterra.com/p/149522/Salesflare/reviews/
 ```
 
-Did you like Attio's automatic records but never touch the object settings? Then look at Salesflare, a CRM for small B2B teams that fills in contacts from emails, signatures and calendars.
+Salesflare is a CRM for small B2B teams that fills in contacts from emails, signatures and calendars. It keeps the automatic records you get in Attio, without asking you to design the objects behind them.
 
-For example, when a buyer writes back with a new phone number in the signature, Salesflare adds it to the contact. You see it in a sidebar inside Gmail or Outlook. On Pro, you can also schedule a second and third email to go out after the first.
+For example, when a buyer writes back with a new phone number in the signature, Salesflare adds it to the contact. You see the update in a sidebar inside Gmail or Outlook. On Pro, you can also schedule a second and third email to go out after the first.
 
-Nine people on Pro pay $441 a month billed annually, or $291 less than on Attio Pro. Custom fields and pipelines are unlimited, so there's room for light tailoring. If you need entirely new record types, Twenty is the one to read about.
+Nine people on Pro pay $441 a month billed annually, or $291 less than on Attio Pro. Custom fields and pipelines are unlimited, so there's room for light tailoring. If you need entirely new record types, Twenty is a better choice.
 
 **Pros:**
 
@@ -343,7 +345,7 @@ Nine people on Pro pay $441 a month billed annually, or $291 less than on Attio 
 
 **Cons:**
 
-- Multi-step email workflows start on Pro. On Growth, reps have to remember every second email themselves.
+- Multi-step email workflows start on Pro. On Growth, reps send every second email themselves.
 - Growth includes 5 lead credits. Finding more new companies in the app costs from $39 a month.
 - Data import by the Salesflare team is listed on Enterprise at $99, so ask how much help you'd get when leaving Attio.
 
@@ -355,11 +357,11 @@ Nine people on Pro pay $441 a month billed annually, or $291 less than on Attio 
 
 ### 8. Day AI
 
-With Day AI, you pay for agents instead of seats. Each agent has a job and a person it reports to. Quinn, for example, prepares people for meetings using old emails, past meetings and Slack.
+Day AI is a CRM run by AI agents, and you pay for the agents instead of seats. Each agent has a job and a person it reports to. Quinn, for example, prepares people for meetings using old emails, past meetings and Slack.
 
-If an agent drafts a follow-up afterward, it waits for a person to approve it before anything goes out.
+When an agent drafts a follow-up afterward, it waits for a person to approve it before anything goes out.
 
-The pricing is the main draw for anyone who's tired of counting credits: a flat monthly rate per agent, with teammates joining free once the workspace has a Professional agent. Clarify has no seat prices either, but its AI stops when credits run out. If you prefer to shape every record by hand, working through an agent may take some getting used to.
+The pricing suits teams that don't want to count credits. You pay a flat monthly rate per agent, and teammates join free once the workspace has a Professional agent. Clarify has no seat prices either, but its AI stops when credits run out. If you prefer to shape every record by hand, working through an agent may take some getting used to.
 
 **Pros:**
 
@@ -371,7 +373,7 @@ The pricing is the main draw for anyone who's tired of counting credits: a flat 
 
 **Cons:**
 
-- Every workspace needs at least a Professional agent. You start at $60 a month billed annually, even though Turbo costs $24.
+- Every workspace needs at least a Professional agent, so the starting price is $60 a month billed annually, even though Turbo costs $24.
 - Listed prices are paid a year upfront, so the first agent costs $720 on day one.
 - Finding brand-new accounts is part of the $800 Super agent. Most small teams will need another way to build lead lists.
 
@@ -384,15 +386,15 @@ The pricing is the main draw for anyone who's tired of counting credits: a flat 
 
 ### 9. Lightfield
 
-Lightfield answers one worry about leaving Attio: losing what's in it. This AI CRM has an agent that moves your records, history and pipelines for you, and it supports custom objects as well.
+Lightfield is an AI CRM with an agent that moves your records, history and pipelines over from your old system. It supports custom objects as well, so it suits teams that are worried about losing what they've built in Attio.
 
-Once you're set up, Lightfield records and transcribes each meeting and suggests what to change on the record. You can send the follow-up by email or LinkedIn from the same place.
+After the move, Lightfield records and transcribes each meeting and suggests what to change on the record. You can send the follow-up by email or LinkedIn from the same place.
 
-You can also ask it about many accounts at once. In this one, it looks for what last quarter's lost accounts had in common, then names the open deals with the same problem:
+You can also ask it questions that cover many accounts at once. In this example, it looks for what last quarter's lost accounts had in common, then names the open deals with the same problem:
 
 ![The Ask Lightfield chat answering what the accounts lost last quarter had in common, with a short summary of the shared blocker and the open deals it affects](/assets/blog/lightfield-crm-review/lightfield-ask.webp "Ask Lightfield. Image: lightfield.com")
 
-What it costs is harder to say. Both plans are sold through a call and billed for the year, while Twenty shows its prices and lets you start tonight. We'd consider it for funded teams that have time for a sales call.
+Lightfield doesn't publish its plan prices. Both plans are sold through a call and billed for the year, while Twenty shows its prices and lets you start on your own. For that reason, we'd consider Lightfield for funded teams that have time for a sales call.
 
 **Pros:**
 
@@ -404,7 +406,7 @@ What it costs is harder to say. Both plans are sold through a call and billed fo
 
 **Cons:**
 
-- Both plans go through sales. You can't compare the cost with your Attio bill until you've had a call.
+- Both plans go through sales, so you can't compare the cost with your Attio bill until you've had a call.
 - An extra capture seat is $200 a month billed annually, so each added rep whose calls get logged costs $2,400 a year.
 - Work past your credits is billed at an agreed rate. Set a hard cap before your first sequence runs.
 
@@ -416,11 +418,11 @@ What it costs is harder to say. Both plans are sold through a call and billed fo
 
 ### 10. Clarify
 
-On Attio Plus, every extra login costs $35. Clarify has unlimited seats on every plan, and Starter costs $40 a month for the whole workspace, billed annually. That makes it easy to give the support lead access too.
+Clarify is an AI CRM that charges for the workspace instead of the seat. Every plan has unlimited seats, and Starter costs $40 a month for the whole workspace, billed annually. On Attio Plus, every extra login costs $35, so Clarify makes it easier to give people like a support lead access too.
 
-It's an AI CRM that records your calls and updates records from them. Its agent, named Rep, can also draft a campaign after a good demo and enroll similar companies in it.
+Clarify records your calls and updates records from them. Its agent, named Rep, can also draft a campaign after a good demo and enroll similar companies in it.
 
-You still have credits to think about. A meeting summary uses 30, so Starter's 5,000 cover about 166 a month if you use them for nothing else. Overall, Clarify fits small teams with simple data and many people who need to look in. For complex data, Twenty gives you more room.
+The AI features run on credits. A meeting summary uses 30, so Starter's 5,000 cover about 166 a month if you use them for nothing else. Overall, Clarify fits small teams with simple data and many people who need to look in. For complex data, Twenty gives you more room.
 
 **Pros:**
 
@@ -432,8 +434,8 @@ You still have credits to think about. A meeting summary uses 30, so Starter's 5
 
 **Cons:**
 
-- Starter allows 2 custom objects. An Attio workspace with several record types of your own won't fit.
-- AI features pause when credits run out. Call summaries can stop mid-month unless you pay for extra.
+- Starter allows 2 custom objects, so an Attio workspace with several record types of your own won't fit.
+- AI features pause when credits run out, so call summaries can stop mid-month unless you pay for extra.
 - Workflow automation starts on Growth, so you'd go from $40 to at least $1,000 a month, billed for the year.
 
 **Pricing:**
@@ -445,13 +447,13 @@ You still have credits to think about. A meeting summary uses 30, so Starter's 5
 
 ### 11. Twenty
 
-For teams that want to keep building, Twenty is the closest match on this list. It's an open source CRM with unlimited custom objects and fields on its cheapest cloud plan. Attio saves custom objects for Pro.
+Twenty is an open source CRM with unlimited custom objects and fields on its cheapest cloud plan. Attio saves custom objects for Pro, so Twenty is the closest match on this list for teams that want to keep building.
 
-Let's say some of your customers have several locations, and you need to know which one each deal is for. In Twenty, you can create a Location object, link it to each company, and build a workflow that tells you when a customer adds another. An engineer can even run it all on your own server.
+For example, some of your customers may have several locations, and you need to know which one each deal is for. In Twenty, you can create a Location object, link it to each company, and build a workflow that tells you when a customer adds another. An engineer can even run it all on your own server. The layout editor lets you choose which fields each page shows:
 
 ![Twenty's layout editor, with a fields panel open over a company record, the workspace menu and a visits chart](/assets/blog/vendors/twenty-layouts.webp "You choose which fields each page shows in Twenty. Image: Twenty on GitHub")
 
-It's also much cheaper: nine people on Organization pay $171 a month billed annually, against $732 on Attio Pro. The trade-off is time. If maintaining Attio already feels like someone's full-time job, moving here won't change that. Pipedrive or Salesflare would.
+Twenty is also much cheaper. Nine people on Organization pay $171 a month billed annually, against $732 on Attio Pro. The trade-off is time, because you still have to set up and maintain the system yourself. If that's the part of Attio you want to leave behind, Pipedrive or Salesflare is a better choice.
 
 **Pros:**
 
@@ -465,7 +467,7 @@ It's also much cheaper: nine people on Organization pay $171 a month billed annu
 
 - More of the CRM is left for you to set up, so plan for a few days before the reps move in.
 - Pro includes 1 workflow and AI credit per user a month. Regular use means buying credit packs from $20 a month.
-- Free call recording hours and record permissions start on Organization. Many sales teams will pay $19 instead of $9.
+- Free call recording hours and record permissions start on Organization, so many sales teams will pay $19 instead of $9.
 
 **Pricing:**
 
@@ -480,13 +482,13 @@ It's also much cheaper: nine people on Organization pay $171 a month billed annu
 4.4 | Capterra | https://www.capterra.com/p/141642/Copper/reviews/
 ```
 
-Copper is a CRM that lives inside Gmail and Google Calendar, through a Chrome extension. It's meant for people who never get used to opening a separate CRM tab.
+Copper is a CRM that lives inside Gmail and Google Calendar, through a Chrome extension. It's made for people who'd rather not keep a separate CRM tab open.
 
 When a buyer writes in with a question about a quote, the rep can save the sender as a contact, read the last conversation and find the right file without closing the inbox. The Copper panel sits to the right of the email:
 
 ![An email open in Gmail with the Copper Chrome extension panel on the right, showing an Add To Copper button and the sender's address, website, LinkedIn and company details](/assets/blog/copper-crm-review/copper-gmail.webp "The Copper extension in Gmail. Image: Copper help center")
 
-It works best for agencies and service firms on Google Workspace, and there's very little to design. To track deals properly, you'd need Professional, at $531 a month billed annually for nine. Salesflare Growth covers pipelines and an inbox sidebar for $261, and it works with Outlook too.
+Copper works best for agencies and service firms on Google Workspace, and there's very little to design. To track deals properly, you need Professional, at $531 a month billed annually for nine. Salesflare Growth covers pipelines and an inbox sidebar for $261, and it works with Outlook too.
 
 **Pros:**
 
@@ -498,7 +500,7 @@ It works best for agencies and service firms on Google Workspace, and there's ve
 
 **Cons:**
 
-- Pipelines on Basic have no Won or Lost. If you track deal values in Attio, budget for Professional at $59.
+- Pipelines on Basic have no Won or Lost. If you track deal values in Attio, you'll need Professional at $59.
 - Basic stops at 2,500 contacts. Attio has been adding people from your inbox, so check your count first.
 - Email series start on Business at $99, which is more per seat than Attio Pro.
 
@@ -510,11 +512,11 @@ It works best for agencies and service firms on Google Workspace, and there's ve
 
 ### 13. Affinity
 
-Affinity is an AI CRM for private capital firms, such as venture capital and private equity funds. If you don't invest for a living, you can skip it.
+Affinity is an AI CRM for private capital firms, such as venture capital and private equity funds. It isn't meant for companies outside investing.
 
-It captures the firm's emails and meetings, then shows which partner knows a founder best. An associate can ask that partner for the introduction, and two partners don't end up writing to the same founder without knowing it.
+It captures the firm's emails and meetings, then uses them to show which partner knows a founder best. An associate can ask that partner for the introduction, and two partners don't end up writing to the same founder without knowing it.
 
-Funds that built their own deal tracker in Attio could stop maintaining it, because pipelines and relationship scores are ready on every plan. The price reflects that audience. Essential works out at about $167 a user a month on yearly billing. folk also starts from the people you know, for $24.
+Funds that built their own deal tracker in Attio could stop maintaining it, because pipelines and relationship scores are ready on every plan. The price reflects that audience. Essential works out at about $167 a user a month on yearly billing, while folk, which also starts from the people you know, costs $24.
 
 **Pros:**
 
@@ -526,7 +528,7 @@ Funds that built their own deal tracker in Attio could stop maintaining it, beca
 
 **Cons:**
 
-- Every plan has a contract minimum on top of yearly billing. Ask for that amount before you compare seats.
+- Every plan has a contract minimum on top of yearly billing, so ask for that amount before you compare seats.
 - Meeting notes and the Gmail and Outlook add-ins start on Scale, so firms that work from email pay $2,300 a user.
 - PitchBook data on Advanced requires your own PitchBook subscription, which means two bills.
 
@@ -562,47 +564,47 @@ Affinity | affinity.co | Not rated | Relationship scoring for investors | [$2,00
 
 ## When should you stay with Attio?
 
-Stay if you'd miss what you already have. A few things in [Attio's plans](https://attio.com/pricing) are hard to match.
+Attio is still the right choice for some teams, mainly those that use its automatic records and its data model every day. These are the parts of [Attio's plans](https://attio.com/pricing) that are hard to match elsewhere.
 
 ### Records that build themselves
 
-Every plan, even Free, comes with email sync, calendar sync and enrichment. The first email and last meeting with each company fill in on their own, as columns in the table:
+Every plan, including Free, comes with email sync, calendar sync and enrichment. The first email and last meeting with each company fill in on their own, as columns in the table:
 
 ![An Attio Companies table with description, first email interaction, last calendar interaction and estimated ARR columns, and a menu of interaction attributes such as connection strength](/assets/blog/attio-review/attio-interactions.webp "Email and calendar data on company records. Image: Attio help center")
 
 ### A data model that grows
 
-Free has 3 objects, Plus has 5 and Pro has 12, with no limit on Ultra. Custom ones start on Pro.
+The number of objects grows with the plan. Free has 3, Plus has 5 and Pro has 12, with no limit on Ultra. Custom objects start on Pro.
 
 ### AI answers on any plan
 
-Ask Attio includes 200 credits per user a month on Free, 1,000 on Plus and 3,000 on Pro. It can prep you for a meeting with the deal stage, the deal size and who's coming:
+Ask Attio is a chat that answers questions about your workspace. It includes 200 credits per user a month on Free, 1,000 on Plus and 3,000 on Pro. For example, it can prep you for a meeting with the deal stage, the deal size and who's coming:
 
 ![An Ask Attio chat where a user asks to prep their next meeting and gets a meeting overview with the prospect, deal stage, deal size and external participants](/assets/blog/attio-review/attio-ask.webp "Ask Attio prepping a meeting. Image: Attio help center")
 
 ### A free plan and a startup discount
 
-Free covers 3 users and 50,000 records, and every new workspace starts with 14 days of Pro.
+The Free plan covers 3 users and 50,000 records, and every new workspace starts with 14 days of Pro.
 
-Venture-backed teams with up to 10 seats can also get 80% off yearly Pro in year 1 and 30% off in year 2. You have to apply within 90 days of creating the workspace. For nine people, 80% off turns $732 a month into about $146 for the first year, so do that math before you leave.
+Venture-backed teams with up to 10 seats can also get 80% off yearly Pro in year 1 and 30% off in year 2. You have to apply within 90 days of creating the workspace. For nine people, 80% off turns $732 a month into about $146 for the first year, so check whether you qualify before you leave.
 
-Attio is also a great tool for anyone who enjoys designing a system. For a closer look at how it differs from our first pick, see [Omniscient vs Attio](/blog/omniscient-vs-attio/).
+Attio also suits anyone who enjoys designing a system. For a closer look at how it differs from our first pick, see [Omniscient vs Attio](/blog/omniscient-vs-attio/).
 
 ## How to choose an Attio alternative
 
-Start with the reason you're leaving. It will narrow 13 tools to two or three, and these steps take care of the rest:
+Start with the reason you're leaving, because it narrows 13 tools down to two or three. These steps help you choose between them:
 
 1. **Name the gap.** If you don't have time to maintain Attio, look at Pipedrive or Omniscient. If Pro is too expensive, look at Salesflare, folk or Clarify.
 2. **Price the plan you need.** Compare the plan that has your must-have feature, instead of the entry price. For sequences, nine people on yearly billing pay $432 a month on folk Premium, $441 on Salesflare Pro and $891 on Close Growth.
 3. **Plan for next year's headcount.** With three more hires, a team of nine passes the Plus limit and pays $969 a month on Attio Pro. On Clarify Starter, twelve people cost the same $40 as nine.
-4. **Ask what happens when credits run out.** Attio sells 5,000 more workspace credits from $70 a month on yearly billing. Clarify pauses its AI. Day AI has no usage fees.
+4. **Ask what happens when credits run out.** The answer differs by tool. Attio sells 5,000 more workspace credits from $70 a month on yearly billing, Clarify pauses its AI, and Day AI has no usage fees.
 5. **Test with a deal you know well.** Connect one inbox, wait a couple of days, then open that deal. The people, the last email and the next step should all be right without anyone typing them in.
 
 ## How to move from Attio to another CRM
 
 Companies, people and deals usually move quickly. Custom objects take longer, so review them before you start. If no one opened an object last month, you may not need to rebuild it.
 
-We recommend running the new CRM next to Attio for a couple of weeks, in this order:
+We recommend running the new CRM next to Attio for a couple of weeks. Follow this order:
 
 ```steps
 1. Connect your inbox first: Link Gmail or Outlook and your calendar to the new CRM. Attio keeps running while the new timeline fills up.
@@ -617,7 +619,7 @@ Omniscient has an importer for Attio, as well as for HubSpot, Salesforce and Pip
 
 ![Omniscient's Imports page with Attio picked, a Connect Attio button and two finished imports below it](/assets/blog/product/import-attio.webp "One click to connect Attio")
 
-Your standard records come over in one step. Custom objects don't, so you'll need the spreadsheets from step 2 when you set up the new data model:
+Your standard records come over in one step. Custom objects don't, so you'll need the spreadsheets from step 2 when you set up the new data model. This is how each type of record is handled:
 
 ```graphic
 kind: rows
@@ -632,9 +634,9 @@ Workflows and sequences | [- Rebuild] | Leave these for last
 
 ## Conclusion
 
-The best Attio alternative keeps the automatic records and removes whatever made you leave, whether that's the building or the price of Pro.
+The best Attio alternative keeps the automatic records you're used to and solves the problem that made you look, whether that's the time spent building or the price of Pro.
 
-If you're tired of the upkeep, look for a CRM that also does part of the work: finding the next customer, writing up the meeting and showing where each fact came from. [Omniscient](/) is the strongest option here for teams that want one agentic CRM for the whole sales motion, with lead lists, call notes and a shared memory of every conversation in one place.
+If upkeep is the main problem, look for a CRM that also does part of the work: finding the next customer, writing up the meeting and showing where each fact came from. [Omniscient](/) is an agentic CRM that does all three, with lead lists, call notes and a shared memory of every conversation in one place. That makes it the strongest option here for teams that want one CRM for the whole sales motion.
 
 To test it, import your Attio data and open five deals you know well. The latest emails, meetings and call notes should be on one timeline, like this:
 
@@ -644,7 +646,7 @@ To test it, import your Attio data and open five deals you know well. The latest
 Q: What is the best Attio alternative?
 A: It depends on why you're leaving. An Attio alternative should keep your companies, people and deals in one place by syncing your email, calendar and meetings. Teams usually switch because they want sequences or call notes without paying for Attio Pro, or because they'd like a CRM that needs less design work than custom objects do.
 Q: How do Attio alternatives keep customer records up to date?
-A: They connect to Gmail or Outlook and your calendar, then match each email and meeting to the right company, person and deal. Some do more. Salesflare reads email signatures for new phone numbers, and in Omniscient, Otto suggests stage, amount and next step updates from your calls. Nothing changes until you accept.
+A: They connect to Gmail or Outlook and your calendar, then match each email and meeting to the right company, person and deal. Some tools go further. Salesflare reads email signatures for new phone numbers, and in Omniscient, Otto suggests stage, amount and next step updates from your calls. Nothing changes until you accept.
 Q: Is there an Attio alternative with cheaper sequences?
 A: Yes. Salesflare has multi-step emails on Pro at $49 a user. If follow-ups aren't your only concern, Clarify gives everyone a login for one workspace price, and Pipedrive has a pipeline ready on day one. The right choice depends on whether you sell by email, by phone or through people you know.
 Q: What features should you look for in an Attio alternative?

@@ -11,17 +11,17 @@ summary: "What an agentic CRM is, how its agents work across a sale, how vendors
 
 # What Is an Agentic CRM? Definition, Examples and Best Tools
 
-An agentic CRM has AI agents that read your emails and calls, do the next piece of work and hand it to you for approval. A classic CRM only knows what someone found time to type.
+An agentic CRM is a CRM with built-in AI agents that read your emails and calls, do the next piece of sales work and hand it to you for approval. The agents can log a meeting, draft a follow-up or suggest a new close date without a rep starting each task. A classic CRM depends on people for all of this, so it only knows what someone found time to type.
 
-That gap shows up fast. A buyer can tell you on Tuesday that they want a price for both offices before their June budget meeting, and on Thursday a classic CRM still shows one office and no date.
+The difference shows up between conversations. For example, a buyer may tell you on Tuesday that they want a price for both offices before their June budget meeting. If nobody writes that down, a classic CRM still shows one office and no date on Thursday, while an agentic CRM has already suggested both changes.
 
-Below, we explain the four layers of an agentic CRM and how vendors charge for agents, then compare 6 tools, using a team of five for the math.
+This guide explains what an agentic CRM is, how its four layers work and how vendors charge for agents. It then compares 6 tools, using a team of five to work out the costs.
 
 ## What is an agentic CRM?
 
 **An agentic CRM is a CRM where AI agents read every customer conversation and do the busy work of the sale, while people make the calls that matter.**
 
-The word "agentic" means the software can take several steps toward a goal. A chatbot stops once it has answered you. An agent carries on to the next job:
+The word "agentic" means the software can take several steps toward a goal. A chatbot stops once it has answered your question, while an agent carries on to the next job. Here is how the two handle the same request:
 
 ```graphic
 kind: cols
@@ -36,51 +36,51 @@ col: Agent | [+ Does the work]
 + Suggests the new amount for you to accept
 ```
 
-Many CRMs now have a chat box, so how do you tell the two apart? An agentic CRM has three things:
+Many CRMs now include a chat box, so it helps to know what to look for. An agentic CRM has three things:
 
 - **Built-in agents:** They come with the product and work on your team's own records.
 - **Visible sources:** Each change shows where it came from, such as a line in an email.
 - **Your approval:** Changes wait until you accept them.
 
-An agentic CRM isn't the right fit for every team. If your reps are on the phone all day, a phone-first CRM such as Close makes more sense. Omniscient, the first tool on our list, has no dialer.
+An agentic CRM isn't the right fit for every team. If your reps are on the phone all day, a phone-first CRM such as Close makes more sense, because Omniscient, the first tool on our list, has no dialer.
 
 ## How does an agentic CRM work?
 
-An agent needs three things to do its job: something to read, a set way to do the work, and a person to approve it. Together with the agent itself, those make up the four layers of an agentic CRM.
+An agent needs three things to do its job: something to read, a set way to do the work, and a person to approve it. Together with the agent itself, these make up the four layers of an agentic CRM:
 
 ![How an agentic CRM works in four layers: a memory of every email, call, meeting and note on the right record; skills, fixed playbooks for each job; an agent that runs the skill on the memory and does the work; and you, who accept or skip each change before it lands](how-it-works.svg "Four layers of an agentic CRM")
 
-The layers are also useful during a trial. If the results disappoint you, check which one is letting you down.
+The layers also help you during a trial. If the results are poor, you can check each layer in turn and find out which one is causing the problem.
 
 ### 1. Memory: every conversation in one place
 
-An agent can't help with a deal if it never saw the call. The CRM has to sync your email, calendar and call notes to the right company, person and deal.
+Memory is the record of every conversation your team has with a customer. An agent can't help with a deal if it never saw the call, so the CRM has to sync your email, calendar and call notes to the right company, person and deal.
 
-In this Emails table from Omniscient, look at the Company column. Each thread is already matched to a customer, and nobody filed it by hand (the screenshots in this guide show a made-up company called Northwind):
+The Emails table in Omniscient shows how this works. In the Company column, each thread is already matched to a customer, and nobody filed it by hand. The Omniscient screenshots in this guide show a made-up company called Northwind.
 
 ![The Emails table in Omniscient showing the latest threads, whether the last message was sent or received, and the company each belongs to](/assets/blog/product/emails-list.webp "Every thread is matched to a company")
 
-Here's a quick way to test it: have a buyer's message come in from a personal address, and see if it lands on their company's deal.
+To test this layer, have a buyer's message come in from a personal address and check whether it lands on their company's deal.
 
 ### 2. Skills: a fixed way to do each job
 
-If you ask two reps to write up a call, one may give you a full page and the other four words. A skill fixes that. It's a set of steps for one job, like a recipe card, so both write-ups cover who was there and what was promised.
+A skill is a set of steps for one job, similar to a recipe card. Without one, two reps who write up the same call may give you very different results: one writes a full page and the other writes four words. With a skill, both write-ups cover who was there and what was promised.
 
-In Omniscient, skills sit in a library. Each card says what the skill does, so you know what you'll get before you run it:
+In Omniscient, skills are kept in a library. Each card says what the skill does, so you know what you'll get before you run it:
 
 ![Omniscient's skills library with Find leads, Research an account and Draft an email](/assets/blog/product/skills.webp "Three of the ready-made skills: Find leads, Research an account and Draft an email")
 
 ### 3. Agents: the ones doing the work
 
-The agent picks a skill, reads the memory and does the job. What you get back might be a lead list or an email that's ready to send. Here, a rep asked for a reply with the price of 80 more seats, and got a full draft back:
+The agent picks a skill, reads the memory and does the job. The result might be a lead list or an email that's ready to send. In the example below, a rep asked for a reply with the price of 80 more seats and got a full draft back:
 
 ![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "The Draft an email skill at work. The email waits until the rep sends it.")
 
-Read it before you use it, because an agent can mishear a call just as a new hire can.
+Read each result before you use it, because an agent can mishear a call just as a new hire can.
 
 ### 4. You: the final approval
 
-Let's say Otto, the agent in Omniscient, suggests doubling a deal's amount. Next to the suggestion is what the buyer said:
+The last layer is the person who approves the work. The agent suggests a change, shows the evidence for it, and waits. In the example below, Otto, the agent in Omniscient, suggests doubling a deal's amount and shows what the buyer said:
 
 ```graphic
 kind: quote
@@ -92,15 +92,15 @@ set: Next step | - | Ask about budget for both teams
 note: Example data
 ```
 
-If they meant it, you accept and the amount changes. If they were only thinking out loud, you skip it, and your forecast (your best guess at what will close) stays accurate.
+If the buyer meant it, you accept the suggestion and the amount changes. If they were only thinking out loud, you skip it. Either way, your forecast (your best guess at what will close) stays accurate.
 
 ## Agentic CRM examples: what agents do on a deal
 
-Agents can take on typing, logging and research at every step of a deal:
+Agents can take on typing, logging and research at every step of a deal. The diagram below shows what that covers:
 
 ![At each step of the sale, an agentic CRM builds lead lists from a plain description of your buyer, logs every email, meeting and call on the right deal, drafts follow-ups in your voice, preps a brief before each call and a recap after, suggests stage, amount and next step changes with proof, and flags deals that need attention](sales-steps.svg "Busy work an agent takes on across the sale")
 
-Here's what each step looks like:
+Here is what the agent does at each step, and what it leaves for you:
 
 ```steps
 1. Find customers: You describe your buyer in plain words. The agent returns a list of matching companies and people, with work emails.
@@ -111,13 +111,13 @@ Here's what each step looks like:
 6. Review: Every morning, the agent flags the deals that need attention and tells you why.
 ```
 
-For step 6, this is the kind of morning email you'd get. The numbers at the top tell you how many meetings, replies and deals need you today:
+For step 6, Omniscient sends the review as a morning email. The numbers at the top tell you how many meetings, replies and deals need you today:
 
 ![A morning digest email from Omniscient: two meetings today, three emails to answer and two deals that need attention](/assets/blog/product/morning-digest.webp "A daily digest from Omniscient")
 
 ### What stays with you
 
-Each of these jobs has a part that an agent shouldn't do. People still run the demo and judge how the buyer reacts to the price:
+Each of these jobs has a part that an agent shouldn't do. People still run the demo and judge how the buyer reacts to the price. The table below shows how the work is divided:
 
 ```graphic
 kind: table
@@ -132,7 +132,7 @@ The price | Finds what you offered before | [= Decide the discount]
 
 ## Agentic CRM vs classic CRM with AI
 
-The simplest way to see the difference is to look at both an hour after a sales call. A classic CRM with AI can usually sum up the notes once someone adds them. An agentic CRM already has the notes, and it's asking you to approve a new close date.
+The main difference is how much of the job gets done without you. After a sales call, a classic CRM with AI can usually sum up the notes once someone adds them. An agentic CRM has already collected the notes and asks you to approve a new close date.
 
 | | Classic CRM with AI | Agentic CRM |
 |---|---|---|
@@ -142,13 +142,13 @@ The simplest way to see the difference is to look at both an hour after a sales 
 | How changes are made | Reps update fields by hand | The agent suggests changes with proof, and you accept |
 | How AI is priced | Often as an add-on or credits | In the seat, per agent or on credits |
 
-The line between the two is getting blurry, because HubSpot and Salesforce now sell agents as well. A good question to ask in a demo is: which jobs can the agent finish on the plan we'd buy?
+The two categories are getting closer, because HubSpot and Salesforce now sell agents as well. When you book a demo, ask which jobs the agent can finish on the plan you would buy.
 
 ## How much does an agentic CRM cost?
 
-For a team of five, an agentic CRM could cost $195 a month or $1,725 a month, billed yearly. The first number is Omniscient Growth. The second is Salesforce Core with its sales agents added.
+For a team of five, an agentic CRM can cost anywhere from $195 to $1,725 a month, billed yearly. The first number is Omniscient Growth, and the second is Salesforce Core with its sales agents added.
 
-The gap is that wide because vendors charge for agents in four different ways:
+The range is this wide because vendors charge for agents in four different ways:
 
 ![Four ways agentic CRMs charge: Omniscient puts AI in the seat, from $39 per seat a month billed yearly; Day AI charges per agent, at $60 a month for the first agent and from $24 for more, with teammates free; Lightfield sells yearly plans through its sales team, with $200 a month for each extra capture seat; HubSpot, Attio and Salesforce run agents and AI features on credits](pricing-models.svg "Four ways to pay for agents")
 
@@ -157,11 +157,11 @@ The gap is that wide because vendors charge for agents in four different ways:
 - **A yearly plan through sales:** You find out the price after a call.
 - **Credits:** Agents use up a monthly pool, so a busy month can cost more.
 
-Before you commit to a year, run one real week through the tool. If it uses credits, you'll see how quickly the pool empties.
+Before you commit to a year, run one real week of work through the tool. If it uses credits, this shows you how quickly the pool empties.
 
 ## The 6 best agentic CRMs to try in 2027
 
-Each of these tools is good at a different job. For each one, we cover what its agents do best, where it falls short and what it costs.
+These tools are good at different jobs. For each one, we cover what its agents do best, where it falls short and what it costs.
 
 ```callout
 Prices were checked on each vendor's own site in December 2026, except HubSpot's, which are from November.
@@ -169,17 +169,17 @@ Prices were checked on each vendor's own site in December 2026, except HubSpot's
 
 ### 1. Omniscient
 
-Omniscient is one agentic CRM for the whole sales motion. Otto, the built-in agent, finds new buyers, drafts follow-ups and answers questions from Omniscience, one shared memory of every customer conversation.
+Omniscient is an agentic CRM for the whole sales motion, from finding a lead to closing the deal. Otto, the built-in agent, finds new buyers, drafts follow-ups and answers questions. It works from Omniscience, one shared memory of every customer conversation.
 
-It's especially useful when your calls run back to back and there's no time to write them up. Otto writes the notes for you. They're short enough to read between two calls: a summary, what you learned, and who does what next.
+Otto also writes your call notes, which helps when calls run back to back and there's no time to write them up. The notes include a summary, what you learned and who does what next, and they're short enough to read between two calls:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a 30-minute Google Meet call")
 
-It also suggests changes to the deal, such as a new close date, with the buyer's words behind each one. In the panel on the right, the two suggestions sit under the fields they'd change:
+After the call, Otto suggests changes to the deal, such as a new close date, with the buyer's words behind each one. In the panel on the right, the two suggestions sit under the fields they would change:
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A check accepts the change, an X skips it")
 
-There are limits to know about. Omniscient has no phone dialer or bulk marketing email. The pipeline board and forecast start on Pro, and deal reviews come with Enterprise. It's also newer than Salesforce, with a shorter track record.
+Omniscient has some limits. It has no phone dialer or bulk marketing email. The pipeline board and forecast start on Pro, and deal reviews come with Enterprise. It is also newer than Salesforce, with a shorter track record.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=agentic-crm&start=crm
@@ -196,7 +196,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Cons:**
 
 - The pipeline board starts on Pro at $59. For five people, that's $295 a month.
-- There's no phone dialer, so a team that calls through lists needs a second tool.
+- There is no phone dialer, so a team that calls through lists needs a second tool.
 
 **Pricing:**
 
@@ -207,13 +207,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 2. Attio
 
-Attio is an agentic CRM for teams that want to design their own agents. For example, if you want reps to call the best-fit leads first, you can describe how to score a lead in plain words, pick the AI model and run it on every record as a [custom agent](https://attio.com/platform/custom-agents).
+Attio is an agentic CRM for teams that want to design their own agents. You describe the job in plain words, pick the AI model and run it on every record as a [custom agent](https://attio.com/platform/custom-agents). For example, if you want reps to call the best-fit leads first, you can describe how to score a lead and let the agent do the scoring.
 
-Its workflows show you each run step by step. This one starts when a record is created, then adds it to a list, and the history on the right shows that it used 1 credit:
+Its workflows show each run step by step. The workflow below starts when a record is created and then adds that record to a list. The history on the right shows that the run used 1 credit:
 
 ![An Attio workflow run that starts when a record is created, passes through a Switch step and adds the record to a list, with the run history showing 1 credit used](/assets/blog/attio-pricing/attio-workflow.webp "A finished workflow run, with its credit cost. Image: Attio help center")
 
-That control takes time, so someone on your team has to enjoy the work. If you'd rather start on Monday, Omniscient comes with skills for the common jobs.
+This level of control takes time to set up, so someone on your team has to enjoy the work. If you want something that works sooner, Omniscient comes with skills for the common jobs.
 
 **Pros:**
 
@@ -238,11 +238,11 @@ That control takes time, so someone on your team has to enjoy the work. If you'd
 
 ### 3. Day AI
 
-Day AI sells agents in tiers, and each tier can do more than the one below. That means you should decide on the job before you look at the price.
+Day AI is an agentic CRM that sells its agents in tiers, where each tier can do more than the one below. For this reason, decide which job you want done before you look at the price.
 
-A Professional agent costs $60 a month. It catches the action items from a meeting, manages the deal and drafts the follow-up you promised. If you want an agent to find new companies, you need a Super agent at $800.
+A Professional agent costs $60 a month. It catches the action items from a meeting, manages the deal and drafts the follow-up you promised. An agent that finds new companies is a Super agent, which costs $800.
 
-Once your first Professional agent is on, teammates join for free. Attio, by comparison, charges for each person. Day AI is a good fit for teams that have a few jobs to hand over and many people who only need to look things up.
+Once your first Professional agent is on, teammates join for free, while Attio charges for each person. This makes Day AI a good fit for teams that have a few jobs to hand over and many people who only need to look things up.
 
 **Pros:**
 
@@ -267,11 +267,11 @@ Once your first Professional agent is on, teammates join for free. Attio, by com
 
 ### 4. Lightfield
 
-Lightfield has agents for both sides of a meeting: finding one and following up on it. It can build a list of likely buyers, write to them by email and LinkedIn, and record the first video call. Later, it flags the deal if it's at risk. The list of target accounts is where that starts. Each account has a score, so reps can work from the top down:
+Lightfield is an agentic CRM with agents for both outreach and follow-up. It can build a list of likely buyers, write to them by email and LinkedIn, and record the first video call. Later, it flags the deal if it's at risk. The work starts from the list of target accounts, where each account has a score so reps can work from the top down:
 
 ![The Lightfield app showing a Target accounts list with a score, status and contacts for each account, a sidebar with Up next, For review, Knowledge, Skills and Automations, and a weekly lookalike discovery adding new accounts](/assets/blog/lightfield-crm-review/lightfield-accounts.webp "Accounts scored and ready for outreach. Image: lightfield.com")
 
-It suits funded teams that do a lot of outreach. The plans begin with a sales call and a yearly bill, though. If you want to start this afternoon, try Day AI instead.
+Lightfield suits funded teams that do a lot of outreach. Its plans begin with a sales call and a yearly bill, so if you want to start right away, Day AI is easier to try.
 
 **Pros:**
 
@@ -299,15 +299,15 @@ It suits funded teams that do a lot of outreach. The plans begin with a sales ca
 4.5 | Capterra | https://www.capterra.com/p/152373/HubSpot-CRM/reviews/
 ```
 
-HubSpot keeps marketing and sales on one database, and its agents benefit from that. If someone fills in your demo form on Friday night, the Prospecting Agent can start a personal email to them before anyone is back on Monday. The rep can also see the form on the contact's record.
+HubSpot is a CRM platform that keeps marketing and sales on one database, and its agents work from that shared data. For example, if someone fills in your demo form on Friday night, the Prospecting Agent can start a personal email to them before anyone is back on Monday. The rep can also see the form on the contact's record.
 
-An AI-written email looks like this in the sales workspace. The rep can regenerate it before pressing Start outreach:
+The email appears in the sales workspace, where the rep can regenerate it before pressing Start outreach:
 
 ![HubSpot's sales workspace showing an AI-written outreach email for a contact, with an associated play, a regenerate button and a Start outreach button](/assets/blog/hubspot-crm-review/hubspot-prospecting.webp "An AI-written first email, ready for review. Image: HubSpot Knowledge Base")
 
-You'll find all of its agents in [Agent Hub](https://www.hubspot.com/products/artificial-intelligence).
+All of its agents are listed in [Agent Hub](https://www.hubspot.com/products/artificial-intelligence).
 
-HubSpot is a natural choice if your website and newsletter already run on it. If you only want sales agents, it's a lot of product to pay for. Five people on Professional cost $450 to $500 a month, which is more than on Attio Pro.
+HubSpot works best if your website and newsletter already run on it. If you only want sales agents, you would pay for a lot of product you don't need. Five people on Professional cost $450 to $500 a month, which is more than on Attio Pro.
 
 **Pros:**
 
@@ -336,12 +336,12 @@ HubSpot is a natural choice if your website and newsletter already run on it. If
 4.4 | Capterra | https://www.capterra.com/p/61368/Salesforce/reviews/
 ```
 
-Salesforce sells its agents under the name [Agentforce](https://www.salesforce.com/agentforce/). Two of them stand out for sales teams:
+Salesforce is an enterprise CRM that sells its AI agents under the name [Agentforce](https://www.salesforce.com/agentforce/). Two of these agents are especially useful for sales teams:
 
 - **The Sales Development Representative (SDR) agent** answers a prospect's questions and books the meeting.
 - **The Sales Coach agent** lets reps rehearse a deal, so new hires don't have to practice on real buyers.
 
-It's a good fit for large companies with an admin on staff. For a team of five, Core with sales agents costs at least $1,725 a month, over three times the price of HubSpot Professional.
+Salesforce is a good fit for large companies with an admin on staff. For a team of five, Core with sales agents costs at least $1,725 a month, over three times the price of HubSpot Professional.
 
 **Pros:**
 
@@ -354,7 +354,7 @@ It's a good fit for large companies with an admin on staff. For a team of five, 
 **Cons:**
 
 - Agentforce for Sales starts at $150 a user on top of Core, so each person costs $345 or more.
-- Deal scoring starts on Core at $195. Starter Suite won't rank your deals.
+- Deal scoring starts on Core at $195. Starter Suite doesn't rank your deals.
 - Setup works best with an admin or partner, so include that person in your budget.
 
 **Pricing:**
@@ -364,7 +364,7 @@ It's a good fit for large companies with an admin on staff. For a team of five, 
 - Pro Suite: $100/user/month billed annually
 - Core: $195/user/month billed annually
 
-Here's how the six compare side by side:
+The table below compares the six tools side by side:
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
@@ -382,9 +382,7 @@ Salesforce | salesforce.com | 4.4/5 | Agentforce sales agents | [$25/user/month]
 
 ## How to choose an agentic CRM
 
-Start with the job your team skips most, and judge each tool on that job first. For many teams, it's the write-up after a call.
-
-From there, follow these five steps:
+Start with the job your team skips most often, and judge each tool on that job first. For many teams, this is the write-up after a call. Then follow these five steps:
 
 ```steps
 1. List your busy work: Write down what your reps spend time on, like logging calls or preparing for meetings. This is what you'll test.
@@ -394,7 +392,7 @@ From there, follow these five steps:
 5. Price the plan you'd use: Add up seats, agents and credits on the plan that has the features you need.
 ```
 
-During the trial, keep a count of the suggestions you accept and the ones you skip. If you're skipping half of them by Friday, the agent is creating work instead of saving it.
+During the trial, count the suggestions you accept and the ones you skip. If you skip half of them, the agent is creating work instead of saving it.
 
 ## Conclusion
 
@@ -402,19 +400,19 @@ An agentic CRM does the busy work and leaves the decisions to you. The best ones
 
 Among the tools in this guide, [Omniscient](/) is the strongest option for teams that want one agentic CRM for the whole sales motion. It brings [lead finding](/product/find-leads/), [one shared memory](/product/omniscience/) and [skills](/product/skills/) together in one place.
 
-To see if it works for you, test it on a call write-up your team skipped last week.
+A good first test is a call write-up your team skipped last week. Run it through the tool and check whether the notes and suggested changes are ones you would accept.
 
 ```faq
 Q: What does an agentic CRM do?
 A: An agentic CRM has built-in AI agents that do sales work for you, such as finding leads, logging calls, preparing meetings and updating deals. The agents read your customer conversations. In most cases, you accept or skip each change they suggest. People still talk to the buyer, agree on the price and decide what goes in the forecast.
 Q: What is the difference between an agentic CRM and a CRM with AI?
-A: An agentic CRM completes whole jobs across the sale. A CRM with AI mostly answers questions and writes summaries when you ask. For example, after a call, an agentic CRM brings you the notes and a suggested close date. Many classic CRMs now sell agents too, so check which jobs they can do on the plan you'd buy.
+A: An agentic CRM completes whole jobs across the sale, while a CRM with AI mostly answers questions and writes summaries when you ask. For example, after a call, an agentic CRM brings you the notes and a suggested close date. Many classic CRMs now sell agents too, so check which jobs they can do on the plan you'd buy.
 Q: How do vendors price an agentic CRM?
 A: It depends on the vendor. Omniscient includes agents in the seat, from $39 a month billed yearly. Day AI charges per agent, and each workspace needs one from $60 a month. HubSpot and Attio run AI on credits, and Lightfield sells yearly plans through its sales team. Salesforce's sales agents start at $150 a user on top of the plan.
 Q: What features should an agentic CRM have?
 A: It should capture email, calendar and calls on the right records, and have agents that find leads, prepare meetings and suggest deal updates. Every change should show its source, wait for your approval and be easy to undo. Shared skills also help, because two reps then get the same quality of work. Omniscient keeps all of this on one shared memory.
 Q: Which agentic CRM is best for teams that need more than AI features?
-A: We'd recommend Omniscient. It's one agentic CRM for the whole sales motion: Otto finds leads, writes up calls and suggests deal updates, and AI is in every seat. Large teams that already use Salesforce may prefer Agentforce, since it adds agents to the CRM they have.
+A: We'd recommend Omniscient. It is an agentic CRM for the whole sales motion: Otto finds leads, writes up calls and suggests deal updates, and AI is in every seat. Large teams that already use Salesforce may prefer Agentforce, since it adds agents to the CRM they have.
 ```
 
 ```cta

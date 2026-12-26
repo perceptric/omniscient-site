@@ -11,21 +11,25 @@ summary: "14 AI CRMs compared on what their AI does for a sales team, how they c
 
 # 14 Best AI CRMs in 2027
 
-The best AI CRM for most B2B sales teams is Omniscient, because one agent handles the whole sale, from finding leads to updating deals. HubSpot is better if marketing needs the same platform, and Close is better if your reps sell by phone.
+The best AI CRM for most B2B sales teams is Omniscient, because its agent works on the whole sale, from finding leads to updating deals. The right choice for your team depends on how you sell, and these are the three we'd look at first:
 
-Almost every CRM now says it has AI, but some only write emails. Others take notes on your calls, update your deals and research new leads. To tell them apart, ask three questions:
+- **Omniscient** is an agentic CRM for the whole sales motion, and it suits B2B teams that sell through email and meetings.
+- **HubSpot** is a CRM that marketing and sales can share, so it's better if both teams need the same platform.
+- **Close** is a CRM with calling built in, so it's better if your reps sell by phone.
+
+Almost every CRM now says it has AI, but the AI does different jobs in each one. Some CRMs only write emails, while others take notes on your calls, update your deals and research new leads. To compare them, ask three questions about each tool:
 
 - What does the AI do, and what is still left to your reps?
 - How is the AI priced?
-- Can you trust what it writes?
+- Can you check what it writes?
 
-Below, we answer them for 14 tools and work out the monthly bill for a team of eight where that helps you compare.
+This guide explains what an AI CRM is and how it helps a sales team. Then it compares 14 tools on features, pros, cons and price, with the monthly bill for a team of eight where that helps you compare.
 
 ## What is an AI CRM?
 
 **An AI CRM is a CRM that uses AI to read your email, calendar and calls, so it can fill in records, answer questions and do sales work for you.**
 
-First, the CRM matches each conversation to the right company, person and deal. Then language models (AI that reads and writes text) pull out the facts and draft what comes next. In the better tools, you check the result before it's saved:
+An AI CRM works in two steps. First, it matches each conversation to the right company, person and deal. Then language models (AI that reads and writes text) pull out the facts and draft what comes next. In the better tools, you check the result before it's saved, as this diagram shows:
 
 ```graphic
 kind: flow
@@ -35,11 +39,11 @@ spark | The AI works out what changed | A new date, a next step, a follow-up to 
 person | You check it | Accept the change, edit it or skip it
 ```
 
-Agents go one step further and carry out whole jobs, such as researching a new company before the first meeting.
+Many AI CRMs also have agents. An agent carries out a whole job instead of a single step, such as researching a new company before the first meeting.
 
-Most AI CRMs are web apps that connect to Gmail or Outlook and your meeting tools. Many also come with a Slack or Chrome add-on.
+Most AI CRMs are web apps that connect to Gmail or Outlook and to your meeting tools. Many also come with a Slack or Chrome add-on.
 
-Here's what you can expect from most of them:
+Most of them include:
 
 - Automatic record updates
 - Meeting notes and summaries
@@ -48,23 +52,23 @@ Here's what you can expect from most of them:
 
 ## Why use an AI CRM for sales?
 
-With a classic CRM, every call creates a second task: typing it up. That task is the first to go when the week gets busy. The records fall behind, and the forecast ends up based on what people remember.
+With a classic CRM, reps have to type up every call after it ends. When the week gets busy, this is often the first task they skip. The records then fall behind, and the forecast ends up based on what people remember.
 
-An AI CRM does that second task for you. It helps at four points in a rep's week.
+An AI CRM writes those records from the email, meeting or call itself, so reps only need to check them. This helps a sales team in three places: before a call, after a call and in pipeline reviews.
 
-### Before a call, there's a brief to read
+### Meeting prep before a call
 
-You get a short page on who the buyer is and what you promised last time. Here's one from Omniscient, where briefs come with Pro (the screenshots show a made-up company called Northwind). Look at "Where things stand": the deal says $36,000, but the buyer's last email points to $48,000.
+Before a call, the AI writes a short brief on who the buyer is and what you promised last time. The example below is from Omniscient, where briefs come with Pro. The screenshots show a made-up company called Northwind. Under "Where things stand", the brief points out that the deal says $36,000, while the buyer's last email points to $48,000:
 
 ![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "Everything to know before the call, on one page")
 
-### After a call, the notes write themselves
+### Notes and follow-ups after a call
 
-Notes and next steps are added to the deal while you're in the next meeting. The follow-up is drafted from the email thread, and you edit it and send.
+After a call, the AI adds the notes and next steps to the deal and drafts the follow-up from the email thread. The rep edits the draft and sends it, so there is less to type up.
 
-### In pipeline reviews, managers can check the facts
+### Answers with sources in pipeline reviews
 
-Managers can ask about a deal and get an answer from one shared memory, with the quote behind it. Under each fact here, you can read what the customer wrote and when:
+In a pipeline review, managers can ask about a deal and get an answer from one shared memory, with the quote behind it. In this example, each fact has the customer's own words and the date under it:
 
 ![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "The quote under each fact is what makes it easy to check")
 
@@ -72,13 +76,13 @@ Managers can ask about a deal and get an answer from one shared memory, with the
 
 We start with our top pick, then move from the best-known platforms to the more specialized ones. Prices are from each vendor's site in November and December 2026.
 
-Pay attention to how each tool charges for its AI, because the seat price doesn't always include it. There are five models:
+The seat price doesn't always include the AI, so check how each tool charges for it. There are five pricing models:
 
 ![Five ways AI CRMs charge for AI: Omniscient includes AI in the seat; HubSpot, Attio, Close, folk and monday CRM add AI credits to the seat; Day AI and Lightfield charge for the agents or capture seats the AI works for; Clarify charges for credits with any number of seats; and Salesforce, Microsoft Dynamics 365, Zoho CRM, Pipedrive and Freshsales put more AI on their higher editions](/assets/blog/best-ai-crm/ai-pricing.svg)
 
 ### Which AI CRM should you try first?
 
-If you already know what matters most to your team, use this chart to narrow the list down:
+The chart below matches each tool to the need it covers best. Start with what matters most to your team, then follow the branch:
 
 ```tree
 # Which AI CRM to try first
@@ -107,17 +111,17 @@ What decides it for your team?
 
 ### 1. Omniscient
 
-Omniscient is one agentic CRM for the whole sales motion. Its built-in agent, Otto, finds new leads, drafts follow-ups, writes up calls and answers questions, all from the same shared memory.
+Omniscient is an agentic CRM for the whole sales motion, from finding the first lead to closing the deal. Its built-in agent, Otto, finds new leads, drafts follow-ups, writes up calls and answers questions. All of this runs on one shared memory of your emails, meetings and calls, so each answer uses the full history of the customer.
 
-**It starts before there's a deal.** A rep types who they want to sell to, and Otto comes back with names, titles and companies. In this one, the request was heads of operations at Midwest logistics companies:
+**Finding leads:** A rep describes who they want to sell to, and Otto returns a list with names, titles and companies. In this example, the request was heads of operations at Midwest logistics companies:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "48 leads from one sentence. Nothing is saved until you press Save.")
 
-**Then it keeps the deal current.** Let's say a buyer mentions on a call that the budget has moved to March. Otto suggests a new close date and shows the buyer's own words beside it. You accept or skip, so nothing changes without you. On the deal below, look at the right-hand side, where two suggestions wait under Close date and Next step:
+**Updating deals:** Otto also suggests changes to a deal based on what the buyer says. For example, if a buyer mentions on a call that the budget has moved to March, Otto suggests a new close date and shows the buyer's own words beside it. You accept or skip each suggestion, so nothing changes without you. The deal below has two suggestions waiting on the right, under Close date and Next step:
 
 ![An Omniscient opportunity with Otto's brief, a timeline of meetings and emails, and fields such as amount, close date and next step on the right](/assets/blog/product/deal-record.webp "One deal, with two suggestions waiting on the right")
 
-It's a good fit if your deals move through email and meetings. It has no phone dialer, so if your reps work through call lists, go with Close. It's also newer than HubSpot or Salesforce and has a shorter track record.
+Omniscient suits teams whose deals move through email and meetings. It has no phone dialer, so Close is a better option for reps who work through call lists. It's also newer than HubSpot or Salesforce and has a shorter track record.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-crm&start=crm
@@ -145,13 +149,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 2. HubSpot
 
-HubSpot is the easiest AI CRM to try, because its assistant comes with the free CRM. Breeze Assistant can research a company and summarize a record, which is useful when you have a call coming up with someone you've never spoken to. The panel on the right lists the context it used for an answer:
+HubSpot is a CRM for sales and marketing teams that includes an AI assistant on its free plan, which makes it the easiest one here to try. The assistant, called Breeze Assistant, can research a company and summarize a record before a call. The panel on the right lists the context it used for an answer:
 
 ![Breeze Assistant answering a request for today's priorities with a day brief, next to a panel showing the business and user context it used](/assets/blog/hubspot-crm-review/hubspot-breeze.webp "Breeze Assistant and the context it used. Image: HubSpot Knowledge Base")
 
-The free plan covers 2 people. Starter adds a notetaker. There's also a prospecting agent that watches for buying signals, and it runs on HubSpot Credits.
+The free plan covers 2 people, and Starter adds a notetaker. There's also a prospecting agent that watches for buying signals, and it runs on HubSpot Credits.
 
-The cost goes up once you need automated follow-up. Sequences start on Professional, and that's $720 to $800 a month for a team of eight. Freshsales has them at $39 a user. HubSpot is worth the difference when your marketing team will use it too.
+The cost goes up once you need automated follow-up. Sequences start on Professional, which is $720 to $800 a month for a team of eight, while Freshsales has them at $39 a user. HubSpot is worth the difference when your marketing team will use it too.
 
 **Pros:**
 
@@ -163,9 +167,9 @@ The cost goes up once you need automated follow-up. Sequences start on Professio
 
 **Cons:**
 
-- Sequences start on Professional, so on Starter every second and third email is sent by hand
+- Sequences start on Professional, so reps on Starter send the second and third email by hand
 - Unused HubSpot Credits expire each period, so you can't save them for a busier month
-- Professional comes with a $1,500 onboarding fee, which is a lot to spend before you know the AI works for you
+- Professional comes with a $1,500 onboarding fee, which you pay before you know how well the AI works for you
 
 **Pricing:**
 
@@ -176,14 +180,14 @@ The cost goes up once you need automated follow-up. Sequences start on Professio
 
 ### 3. Salesforce
 
-If you manage a large sales team, Salesforce is one to look at early. Its Agentforce agents research prospects and flag deals at risk, so managers can spend a pipeline meeting on the deals that need it.
+Salesforce is a CRM for large sales teams, and its AI agents are called Agentforce. They research prospects and flag deals at risk, so managers can spend a pipeline meeting on the deals that need attention.
 
-You need to read the plans carefully, though, because the AI comes in two parts:
+The AI is split across the plans, so it helps to know what each one includes:
 
 - **Starter Suite ($25):** syncs emails, events and contacts automatically.
 - **Core ($195, billed annually):** adds deal scoring. The Agentforce for Sales add-on starts at $150 a user on top.
 
-For eight reps, Core with those agents costs at least $2,760 a month. That can make sense for a big company. For a small team, Zoho CRM is a better place to start, since its agents come with the second paid plan.
+For eight reps, Core with those agents costs at least $2,760 a month. A big company can justify that, but a small team is better off starting with Zoho CRM, where agents come with the second paid plan.
 
 **Pros:**
 
@@ -208,13 +212,13 @@ For eight reps, Core with those agents costs at least $2,760 a month. That can m
 
 ### 4. Microsoft Dynamics 365 Sales
 
-Microsoft Dynamics 365 Sales is the AI CRM for companies that run on Outlook and Teams. Copilot works inside both, so reps don't have to switch apps. When a buyer emails to ask about a quote, Copilot sums up the open deal and drafts the reply. The rep checks it and sends.
+Microsoft Dynamics 365 Sales is an AI CRM for companies that already run on Outlook and Teams. Its assistant, Copilot, works inside both, so reps don't have to switch apps. For example, when a buyer emails to ask about a quote, Copilot sums up the open deal and drafts the reply, and the rep checks it before sending.
 
-It also has two agents that work in the background. One prioritizes leads, and the other looks for risks in open deals. Managers also get a forecast that adds up what each rep has won, committed and still has open:
+It also has two agents that work in the background. One prioritizes leads, and the other looks for risks in open deals. Managers get a forecast as well, which adds up what each rep has won, committed and still has open:
 
 ![A Dynamics 365 Sales forecast for one quarter, listing a manager and two people with quota, forecast, won, committed, best case and pipeline amounts](/assets/blog/vendors/dynamics-forecast.webp "A quarterly forecast in Dynamics 365 Sales. Image: Microsoft Learn")
 
-Copilot and the agents start on Sales Enterprise at $105 a user, billed annually. If AI is why you're buying, you can skip the $65 plan. You'll also want IT staff to set it up, as with Salesforce. A team of eight that works in Gmail is better off with something lighter, such as Attio.
+Copilot and the agents start on Sales Enterprise at $105 a user, billed annually, so the $65 plan isn't enough if AI is the reason you're buying. As with Salesforce, you'll want IT staff to set it up. A team of eight that works in Gmail is better off with something lighter, such as Attio.
 
 **Pros:**
 
@@ -238,13 +242,13 @@ Copilot and the agents start on Sales Enterprise at $105 a user, billed annually
 
 ### 5. Attio
 
-Attio lets you design the CRM first, then puts AI on top of it. On Pro, you can create your own record types for things like contracts, locations or partners, and link them to the companies they belong to.
+Attio is a customizable CRM where you design the records first, and the AI then works with that structure. On Pro, you can create your own record types for things like contracts, locations or partners, and link them to the companies they belong to.
 
-The AI then works with that structure. An agent researches and scores new leads, so reps know where to start. Managers can type a question to Ask Attio in plain words, such as which deals should close this month. Reps can ask it to prep a meeting, and it pulls the stage, the deal size and who's coming from the CRM:
+The AI helps in two ways. An agent researches and scores new leads, so reps know where to start. Ask Attio, its assistant, answers questions in plain words, such as which deals should close this month. It can also prep a meeting by pulling the stage, the deal size and the attendees from the CRM:
 
 ![An Ask Attio chat where a user asks to prep their next meeting and gets a meeting overview with the prospect, deal stage, deal size and external participants](/assets/blog/attio-review/attio-ask.webp "Ask Attio getting a rep ready for a meeting. Image: Attio help center")
 
-You need someone who enjoys the setup. If no one on your team does, Pipedrive comes with a ready-made pipeline and will get you selling sooner.
+Attio works best when someone on your team enjoys setting up a system. If nobody does, Pipedrive comes with a ready-made pipeline and takes less time to start with.
 
 **Pros:**
 
@@ -269,11 +273,11 @@ You need someone who enjoys the setup. If no one on your team does, Pipedrive co
 
 ### 6. Day AI
 
-What if you could hire an AI agent the way you hire a person? That's the idea behind Day AI. You write a job description for the agent, give it skills, and choose who it reports to.
+Day AI is an AI CRM that charges for agents instead of seats. You set up an agent much like you would hire a person: you write its job description, give it skills and choose who it reports to.
 
 Agents work from Customer Memory, which Day AI builds from your team's email, meetings and Slack. For example, an agent that looks after your open deals can draft the pricing email you promised on a call. It waits for your approval before anything goes out, and an audit trail records each step.
 
-You pay per agent instead of per seat, and teammates join free once you have a Professional agent. Clarify doesn't charge for seats either, but it meters the AI in credits. If your team isn't ready to hand work to an agent, Pipedrive's suggestions are an easier first step.
+Teammates join free once you have a Professional agent, so the bill depends on how many agents you run. Clarify doesn't charge for seats either, but it meters the AI in credits. If your team isn't ready to hand work to an agent, Pipedrive's suggestions are an easier first step.
 
 **Pros:**
 
@@ -298,13 +302,13 @@ You pay per agent instead of per seat, and teammates join free once you have a P
 
 ### 7. Lightfield
 
-Many sales teams pay for a CRM, a call recorder, a sequencer (a tool that sends follow-ups in order) and an enrichment tool. Lightfield is an AI CRM that replaces all four.
+Lightfield is an AI CRM that replaces four tools many sales teams pay for separately: the CRM, a call recorder, a sequencer (a tool that sends follow-ups in order) and an enrichment tool.
 
-After a demo, it turns the recording into suggested updates on the buyer's record. You can also build an agent by describing it. A prompt like "After every demo, draft a recap for me to check" is enough. In the workflow builder, that prompt goes in an Agent request step:
+After a demo, Lightfield turns the recording into suggested updates on the buyer's record. You can also build an agent by describing the job, with a prompt like "After every demo, draft a recap for me to check". In the workflow builder, that prompt goes in an Agent request step:
 
 ![The Lightfield workflow builder with a manual trigger and an agent request step, and an Add Step panel listing agent, record, utility and note steps](/assets/blog/lightfield-crm-review/lightfield-workflow.webp "An agent request inside a Lightfield workflow. Image: Lightfield docs")
 
-It makes the most sense for a growing team that already pays for those separate tools. The downside is that you can't start on your own: both plans are sold through a sales call and billed for the year. Clarify also records calls and updates deals, and it has a free plan.
+Lightfield makes the most sense for a growing team that already pays for those separate tools. You can't sign up on your own, because both plans are sold through a sales call and billed for the year. Clarify also records calls and updates deals, and it has a free plan.
 
 **Pros:**
 
@@ -328,11 +332,11 @@ It makes the most sense for a growing team that already pays for those separate 
 
 ### 8. Clarify
 
-Clarify gives you unlimited seats on every plan, including the free one. This matters more than it sounds. When a support agent hears that a customer wants to buy more, they can log it, because they already have access. For comparison, HubSpot's free plan stops at 2 people.
+Clarify is an AI CRM with unlimited seats on every plan, including the free one. This is useful when people outside sales talk to customers. For example, a support agent who hears that a customer wants to buy more can log it, because they already have access. For comparison, HubSpot's free plan stops at 2 people.
 
-It covers the main AI jobs as well. You get a prep note for the day's meetings, call recording with or without a bot, and deal updates after each call. New contacts are added from your inbox.
+Clarify covers the main AI jobs as well. It writes a prep note for the day's meetings, records calls with or without a bot, and updates the deal after each call. It also adds new contacts from your inbox.
 
-What you pay for is credits. A meeting summary costs 30, so the free plan covers about 33 a month for the whole team, or four a rep on a team of eight. That's enough for a test. A busy team will want Starter at $40 a month, billed annually.
+Instead of seats, you pay for credits. A meeting summary costs 30, so the free plan covers about 33 a month for the whole team, or four a rep on a team of eight. That's enough to test it, but a busy team will need Starter at $40 a month, billed annually.
 
 **Pros:**
 
@@ -357,11 +361,11 @@ What you pay for is credits. A meeting summary costs 30, so the free plan covers
 
 ### 9. Zoho CRM
 
-Zoho CRM is strongest at predictions. Its AI assistant, Zia, flags unusual changes in your numbers and predicts which customers might leave. That gives you time to call them before the renewal date.
+Zoho CRM is a CRM with an AI assistant, Zia, that focuses on predictions. Zia flags unusual changes in your numbers and predicts which customers might leave, so you have time to call them before the renewal date.
 
-For the repeat work, there are Zia Agents, which handle jobs like following up on new leads. You can pick a ready-made one from the Agent Store or build your own in Agent Studio.
+For repeat work, there are Zia Agents, which handle jobs like following up on new leads. You can pick a ready-made agent from the Agent Store or build your own in Agent Studio.
 
-It's the natural choice if your company already uses other Zoho apps. Just set aside some time to compare plans, because Zoho has many editions and bundles. Freshsales has only three.
+Zoho CRM is the natural choice if your company already uses other Zoho apps. It takes some time to compare plans, though, because Zoho has many editions and bundles, while Freshsales has only three.
 
 **Pros:**
 
@@ -384,11 +388,11 @@ It's the natural choice if your company already uses other Zoho apps. Just set a
 
 ### 10. monday CRM
 
-With monday CRM, sales and delivery work on the same boards. Once a deal is signed, the people who do the work can see what was sold and when it's due.
+monday CRM is a CRM built on monday.com boards, so sales and delivery teams work in the same place. Once a deal is signed, the people who do the work can see what was sold and when it's due.
 
-AI keeps those boards up to date. It takes details from your calls, emails and meetings and puts them in the right fields. If you need more pipeline, the Lead Sourcing Agent brings you scored leads.
+The AI keeps those boards up to date by taking details from your calls, emails and meetings and putting them in the right fields. If you need more pipeline, the Lead Sourcing Agent finds and scores leads for you.
 
-Choose it if your team already plans its work in monday.com. If only sales will use the CRM, Pipedrive is simpler. Also keep in mind that the included AI credits are given once, not every month.
+Choose monday CRM if your team already plans its work in monday.com. If only sales will use the CRM, Pipedrive is simpler. Keep in mind that the included AI credits are given once, not every month.
 
 **Pros:**
 
@@ -413,13 +417,13 @@ Choose it if your team already plans its work in monday.com. If only sales will 
 
 ### 11. Pipedrive
 
-Pipedrive is a pipeline CRM first, and its AI helps you decide what to work on. It picks out the deals that need attention and suggests a next step for each. For a rep with twenty open deals and an hour to spare, that's very practical. You can also ask its Sales Assistant about your data, or how a feature works:
+Pipedrive is a pipeline CRM whose AI helps reps decide what to work on. It picks out the open deals that need attention and suggests a next step for each, which is useful for a rep with twenty open deals and limited time. You can also ask its Sales Assistant about your data, or about how a feature works:
 
 ![The Pipedrive Sales Assistant panel greeting the user, with options to ask about your data or ask about Pipedrive, and an Ask your first question button](/assets/blog/pipedrive-review/pipedrive-assistant.webp "Pipedrive's AI Sales Assistant. Image: Pipedrive help center")
 
-Nova is its meeting intelligence. It briefs you before a call, then writes a recap and drafts the CRM updates for you to approve in one click. monday CRM fills in its fields without that step, so with Pipedrive you do a little more and control a little more.
+Pipedrive's meeting intelligence is called Nova. It briefs you before a call, then writes a recap and drafts the CRM updates, which you approve in one click. monday CRM fills in its fields without that step, so Pipedrive takes a little more work and gives you a little more control.
 
-Sales managers who plan by stage will like it. However, if you want an agent that finds leads for you, look at Attio or monday CRM.
+Pipedrive suits sales managers who plan by stage. If you want an agent that finds leads for you, look at Attio or monday CRM.
 
 **Pros:**
 
@@ -442,11 +446,11 @@ Sales managers who plan by stage will like it. However, if you want an agent tha
 
 ### 12. Freshsales
 
-Who should your reps call first? Freshsales answers that with Freddy AI, which scores each contact on how likely they are to buy. Reps call the best leads straight from the CRM, and Freddy drafts emails for the rest.
+Freshsales is a CRM for inside sales teams that uses AI to decide which leads to call first. The AI, called Freddy AI, scores each contact on how likely they are to buy. Reps can call the best leads straight from the CRM, and Freddy drafts emails for the rest.
 
-It's also one of the more affordable options here. A team of eight pays $312 a month on Pro, less than half of what HubSpot Professional costs. Make sure you price it at Pro, though. Growth is $9 a user, billed annually, but contact scoring only starts on Pro at $39.
+It's also one of the more affordable options here. A team of eight pays $312 a month on Pro, less than half of what HubSpot Professional costs. Compare it at the Pro price, though, because contact scoring starts on Pro at $39. Growth is $9 a user, billed annually, and doesn't include it.
 
-We'd pick it for inside sales teams with long lead lists. If you want agents that finish a whole job, Day AI does more.
+Freshsales is a good fit for teams with long lead lists. If you want agents that finish a whole job, Day AI does more.
 
 **Pros:**
 
@@ -470,15 +474,19 @@ We'd pick it for inside sales teams with long lead lists. If you want agents tha
 
 ### 13. Close
 
-Close has calling, email and SMS built into the CRM. The call happens inside the record, so there's much less to write up afterward.
+Close is a CRM with calling, email and SMS built in. Because the call happens inside the record, reps have much less to write up afterward.
 
-Here's how a new lead moves through it. An AI agent asks a few qualifying questions and books a meeting. On Growth, the Power Dialer works through the rest of the call list one number at a time. If someone wants the details in writing, the rep sends a text.
+A new lead usually goes through these steps:
 
-This is the dialer before a session starts. Predictive calling, which rings several leads at once, is a switch in the options:
+- An AI agent asks a few qualifying questions and books a meeting.
+- On Growth, the Power Dialer works through the rest of the call list one number at a time.
+- If a lead wants the details in writing, the rep sends a text from the same record.
+
+The screenshot below shows the dialer before a session starts. Predictive calling, which rings several leads at once, is a switch in the options:
 
 ![The Close dialer screen showing Calls Made Today and a Start Calling button, with a Dialer Options menu for predictive calling, the outbound number and Reduced Ring Time](/assets/blog/close-crm-review/close-power-dialer.webp "Close's dialer, pointed at a list of new demo leads. Image: Close help center")
 
-That makes it the best fit for phone teams. A founder who sells alone can also get it for $9 a month on Solo, billed annually. If your team sells by email, the price is harder to justify: automated follow-up starts at $99 a user, while folk has sequences at $48.
+Close is the best fit here for phone teams, and a founder who sells alone can get it for $9 a month on Solo, billed annually. For teams that sell by email, the price is harder to justify. Automated follow-up starts at $99 a user, while folk has sequences at $48.
 
 **Pros:**
 
@@ -503,15 +511,13 @@ That makes it the best fit for phone teams. A founder who sells alone can also g
 
 ### 14. folk
 
-folk is built for people who sell through their network. You find someone on LinkedIn, save them with the folkX extension, and an AI assistant drafts the first message. The extension opens beside the profile, so you never leave LinkedIn:
+folk is a CRM for people who sell through their network, such as founders and agencies. You find someone on LinkedIn and save them with the folkX extension, and an AI assistant drafts the first message. The extension opens beside the profile, so you never leave LinkedIn:
 
 ![The folkX side panel open on a LinkedIn profile, showing the saved contact with Enrich, Open in folk, details, interactions and notes](/assets/blog/folk-crm-review/folk-folkx.webp "folkX open next to a LinkedIn profile. Image: folk help center")
 
-When you come back to that contact months later, a short summary tells you where you left off.
+folk also uses AI to keep each contact useful over time. When you come back to someone months later, a short summary tells you where you left off. With Magic fields, you describe a detail once, and the AI fills it in for each contact.
 
-It also has Magic fields. You describe a detail once, and AI fills it in for each contact.
-
-Founders and agencies will get the most value from it. A sales team of eight with a quota may outgrow it, because deals need Premium at $48, billed annually. Pipedrive has deal pipelines on every plan.
+A sales team of eight with a quota may outgrow folk, because deals need Premium at $48, billed annually. Pipedrive has deal pipelines on every plan.
 
 **Pros:**
 
@@ -535,7 +541,7 @@ Founders and agencies will get the most value from it. A sales team of eight wit
 
 ## AI CRM comparison table
 
-Here are all 14 tools side by side, with the lowest paid price for each:
+This table shows all 14 tools side by side, with the lowest paid price for each:
 
 ```tools
 Tool | Domain | Best feature | Starting price
@@ -559,7 +565,7 @@ folk | folk.app | LinkedIn capture with AI fields | [$24/user/month billed annua
 
 ## What makes a good AI CRM?
 
-We judged every CRM on this list on five questions:
+A good AI CRM uses all of your conversations, shows where each fact came from and is priced in a way you can predict. We judged every CRM on this list on five questions:
 
 - **Where do the facts come from?** If the AI only reads call notes, it misses everything that was agreed by email.
 - **Can you see the proof?** When a field shows the email or quote it came from, a rep can check it in seconds.
@@ -567,7 +573,7 @@ We judged every CRM on this list on five questions:
 - **How is the AI priced?** Credits, agents and higher plans all change the cost of a busy month.
 - **Can a small team set it up?** If it takes weeks before the AI helps, people return to their old habits.
 
-The second and third questions matter most. People notice an empty field. A wrong one goes straight into the forecast. Here's what to look for when you open a field the AI filled in:
+The second and third questions matter most. An empty field is easy to notice, but a wrong value can go into the forecast without anyone checking it. The comparison below shows the same close date without a source and with one:
 
 ```graphic
 kind: cols
@@ -584,7 +590,7 @@ col: March 31, with a source | [+ Easy to check]
 
 ## How do AI CRMs charge for AI?
 
-The seat price is only part of the cost. Many AI CRMs also meter the AI, so a month full of calls can cost more than a quiet one. The 14 tools fall into five groups:
+AI CRMs charge for AI in the seat price, in credits, per agent or through higher plans. When the AI is metered, a month full of calls can cost more than a quiet one. The 14 tools fall into five groups:
 
 1. **AI included in the seat:** With Omniscient, more meetings don't add an AI bill. Leads and emails do have monthly limits, 100 and 5,000 a seat on Growth.
 2. **Seat plus credits:** HubSpot, Attio, Close and folk give each paid plan a monthly AI allowance. monday CRM gives its credits once, then you buy more.
@@ -592,7 +598,7 @@ The seat price is only part of the cost. Many AI CRMs also meter the AI, so a mo
 4. **Credits with unlimited seats:** Clarify has a free plan, then costs $40 a month for the workspace on yearly billing. Most of your bill depends on credits.
 5. **More AI on higher plans:** Salesforce, Microsoft Dynamics 365 Sales, Zoho CRM, Pipedrive and Freshsales save their richer AI for higher editions.
 
-These five models make a big difference to the bill. Here's what eight reps would pay, at yearly prices where there's a choice, on the plan with the features most sales teams need:
+The model you choose makes a big difference to the bill. The chart below shows what eight reps would pay on the plan with the features most sales teams need, at yearly prices where there's a choice:
 
 ```graphic
 kind: rows
@@ -608,11 +614,11 @@ kind: rows
 {salesforce.com} Salesforce Core with Agentforce | [= From $2,760] | Deal scoring and sales agents
 ```
 
-Before you sign, ask each vendor what your busiest month would cost. For many teams, that's the last month of the quarter. Our guide to [AI-powered CRM platforms](/blog/ai-powered-crm-platforms/) works out those bills for a team of 10.
+Before you sign, ask each vendor what your busiest month would cost, which for many teams is the last month of the quarter. Our guide to [AI-powered CRM platforms](/blog/ai-powered-crm-platforms/) works out those bills for a team of 10.
 
 ## How to choose an AI CRM
 
-Don't decide based on the demo, because demo data is always clean. Pick two CRMs from this list and test both with your own inbox. These are the seven checks to run, in order:
+The best way to choose an AI CRM is to test it with your own inbox, because the data in a demo is always clean. Pick two CRMs from this list and run these seven checks on both, in order:
 
 ```steps
 1. Connect one real inbox: Add your email and calendar on day one, then see what the CRM has written by Friday.
@@ -624,23 +630,23 @@ Don't decide based on the demo, because demo data is always clean. Pick two CRMs
 7. Plan the switch: Ask how contacts, deals and notes come over from your current CRM.
 ```
 
-For the last check, ask to see the import screen. In Omniscient, it's in Settings, then Imports. You pick the CRM you're leaving and connect it, and finished imports are listed below with what came across:
+For the last check, ask to see the import screen. In Omniscient, it's in Settings, under Imports. You pick the CRM you're leaving and connect it, and finished imports are listed below with what came across:
 
 ![Omniscient's Imports page with HubSpot picked, a Connect HubSpot button and two finished imports below it](/assets/blog/product/import-hubspot.webp "Moving from HubSpot: pick it, connect it, then check the counts")
 
-It helps to give the first four checks to your most skeptical rep. If they want to keep the tool, everyone else probably will too.
+It helps to give the first four checks to your most skeptical rep. If they want to keep the tool, the rest of the team will probably accept it too.
 
-You can do all of this for free with most of the CRMs here, since they have a free plan or a free trial. There are two exceptions: Lightfield starts with a sales call, and Day AI needs one paid agent.
+You can run these checks for free with most of the CRMs here, since they have a free plan or a free trial. There are two exceptions: Lightfield starts with a sales call, and Day AI needs one paid agent.
 
 For more options, see our lists of the [best CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/) and the [best CRMs for startups](/blog/best-crm-for-startups/).
 
 ## Conclusion
 
-A good AI CRM prepares you before a call and writes it up afterward. The best ones also help you find the next customer, and they show the proof behind every update so you can trust a deal you didn't work yourself.
+A good AI CRM prepares you before a call and writes it up afterward. The best ones also help you find the next customer, and they show the proof behind every update, so you can trust a deal you didn't work on yourself.
 
 For teams that want one agentic CRM for the whole sales motion, [Omniscient](/) is the strongest option. It combines [lead finding](/product/find-leads/), [one shared memory](/product/omniscience/) and [skills](/product/skills/) in one place.
 
-Start small: connect one rep's inbox this week, and see what the CRM has written down by Friday.
+To get started, connect one rep's inbox this week and check what the CRM has written down by Friday.
 
 ```faq
 Q: What is an AI CRM?
@@ -652,7 +658,7 @@ A: It usually is if your reps spend a lot of time typing up calls and looking up
 Q: What features should an AI CRM have?
 A: Look for email and calendar sync, call notes from Zoom, Google Meet and Teams, AI email drafts, agents for routine work, and answers with sources. The AI should also leave alone any field a person typed. Omniscient adds one shared memory and skills, so every rep gets the same kind of answer.
 Q: Which AI CRM is best if you need more than AI summaries?
-A: We'd recommend Omniscient. It's one agentic CRM for the whole sales motion: it finds leads, writes up conversations and suggests deal updates with the customer's words, and AI is included in every seat. If your team sells by phone, Close may suit you better. If marketing needs to work on the same platform, consider HubSpot.
+A: We'd recommend Omniscient, an agentic CRM for the whole sales motion. It finds leads, writes up conversations and suggests deal updates with the customer's words, and AI is included in every seat. If your team sells by phone, Close may suit you better. If marketing needs to work on the same platform, consider HubSpot.
 ```
 
 ```cta

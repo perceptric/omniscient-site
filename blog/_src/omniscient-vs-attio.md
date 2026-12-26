@@ -12,11 +12,11 @@ summary: "Attio lets you design your own CRM. Omniscient gives you an agent that
 
 # Omniscient vs Attio: Which CRM Is Best for You? (2027)
 
-Attio suits teams that want to design their own data model. Omniscient suits teams that want an agent to find leads and prepare deal updates for them.
+Attio is a flexible CRM that lets you design your own data model, so you decide what a record is and how records connect. Omniscient is an agentic CRM for the whole sales motion, where an AI agent called Otto finds leads and prepares deal updates for you. Both are modern CRMs with AI built in, but they put it to different uses.
 
-Both are modern CRMs with AI built in. In Attio, you decide what a record is and how records connect. In Omniscient, you tell Otto, its built-in agent, who you want to sell to, and it keeps each deal current as you talk to them.
+In general, Attio suits teams that want to shape the CRM around their business. Omniscient suits teams that want the CRM to do more of the sales work, such as building a lead list or keeping each deal current as they talk to buyers.
 
-In this Omniscient vs Attio comparison, we'll look at how each one keeps records up to date, answers questions, sends email and charges for it all.
+This Omniscient vs Attio comparison looks at how each one keeps records up to date, answers questions, sends email and charges for it all. It also covers how to move from Attio to Omniscient.
 
 ## The short answer
 
@@ -34,13 +34,13 @@ Attio | attio.com | A flexible CRM with email sequences, call recording and AI o
 
 ## What is Attio best at?
 
-Attio is best at storing things that other CRMs don't expect.
+Attio is a CRM with a data model you can change, which makes it good at storing things that other CRMs don't expect. You can set up records for whatever your business tracks and link them to the companies they belong to.
 
 ![Attio homepage](tool:attio.com)
 
 ### Records that fit your business
 
-Say one of your customers has a dozen locations, each with its own contact and start date. A single company record can't hold that very well. On Attio Pro, you could create a Locations object and give each location its own record, like this:
+Some information doesn't fit on a single company record. For example, one customer may have a dozen locations, each with its own contact and start date. On Attio Pro, you could create a Locations object and give each location its own record, like this:
 
 ```graphic
 kind: table
@@ -57,24 +57,24 @@ note: Example data
 
 [Attio's plans](https://attio.com/pricing) also include:
 
-- **Email and calendar sync:** on every plan, Free included, so records start filling in from day one.
+- **Email and calendar sync:** On every plan, Free included, so records start filling in from day one.
 - **Objects:** 3 on Free, 5 on Plus and up to 12 on Pro. Custom objects and formula attributes start on Pro.
-- **Call Intelligence:** from Pro, it records and transcribes Zoom, Google Meet and Microsoft Teams calls.
-- **Developer and mobile access:** every plan has an API, webhooks, an MCP server and an App SDK, along with iOS and Android apps.
+- **Call Intelligence:** From Pro, it records and transcribes Zoom, Google Meet and Microsoft Teams calls.
+- **Developer and mobile access:** Every plan has an API, webhooks, an MCP server and an App SDK, along with iOS and Android apps.
 
-You can shape the deals board too. The cards in this one carry fields such as deal type and revenue range:
+You can also change what the deals board shows. The cards in this board carry fields such as deal type and revenue range:
 
 ![An Attio Deals board in a kanban view with Outreach, Lead, In Progress and Won columns, each card showing the company, owner, deal type, domain and revenue range](/assets/blog/attio-review/attio-pipeline.webp "A deals pipeline in kanban view. Image: Attio help center")
 
-### Startups should check the discount first
+### The startup discount
 
-Attio's startup program takes 80% off yearly Pro in the first year and 30% off in the second. It's open to venture-backed startups with up to 10 seats, and you have to apply within 90 days of creating your workspace.
+Attio has a startup program that takes 80% off yearly Pro in the first year and 30% off in the second. It's open to venture-backed startups with up to 10 seats, and you have to apply within 90 days of creating your workspace.
 
-For a team of eight, the first year goes from $653 a month to about $131. If you qualify, we'd start with Attio.
+For a team of eight, the discount brings the first year from $653 a month down to about $131. If you qualify, we'd start with Attio.
 
 ## What is Omniscient best at?
 
-Omniscient is one agentic CRM for the whole sales motion, and its strongest area is the work that happens before and after a call.
+Omniscient is an agentic CRM for the whole sales motion, and its strongest area is the work that happens before and after a call. This includes finding the buyer, preparing for the meeting, writing the notes and updating the deal.
 
 ![Omniscient homepage](tool:tryomniscient.com)
 
@@ -84,19 +84,19 @@ You describe a buyer in a sentence, such as "finance directors at mid-size softw
 
 When a lead writes back, the message goes to the top of your inbox with an answer drafted and ready to edit.
 
-### Getting you ready for the meeting
+### Getting ready for the meeting
 
-On Pro, you get a one-page brief before the meeting. This one comes from Northwind, a made-up company we use for all the Omniscient screenshots here. Look at "Open items" and "Questions to ask," which are the parts you'd otherwise dig out of old emails:
+On Pro, you get a one-page brief before each meeting, so you don't have to search old emails for the details. This one comes from Northwind, a made-up company we use for all the Omniscient screenshots here. The most useful parts are "Open items" and "Questions to ask":
 
 ![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "Who's coming and what's still open, on one page")
 
-### What it leaves out
+### What Omniscient doesn't have
 
-There's no bulk marketing email and no phone dialer. You need Pro for the pipeline board and forecast, and Enterprise for deal reviews. It's also a newer product with a shorter track record.
+Omniscient has no bulk marketing email and no phone dialer. You need Pro for the pipeline board and forecast, and Enterprise for deal reviews. It's also a newer product with a shorter track record.
 
 ## Omniscient vs Attio: features side by side
 
-Custom objects and sending email are the two rows that settle the choice for many teams. For more on Attio's side, see [its plans](https://attio.com/pricing) and [help center](https://attio.com/help).
+The table below compares the main features of both CRMs. For many teams, the custom objects and sending email rows settle the choice. For more on Attio's side, see [its plans](https://attio.com/pricing) and [help center](https://attio.com/help).
 
 | | Attio | Omniscient |
 |---|---|---|
@@ -113,19 +113,19 @@ Custom objects and sending email are the two rows that settle the choice for man
 
 ## Keeping records up to date
 
-Both CRMs fill in records without manual logging. They differ in what they do with the information afterward.
+Both CRMs fill in records from your email and calendar, without manual logging. They differ in what they do with the information afterward.
 
 ### In Attio
 
-A company record tells you when you first wrote, when you last met and how strong the connection is. Plus and higher plans add AI summaries and labels for your emails. Pro adds Call Intelligence, which puts a summary of each call on the right records.
+Attio keeps a history of your contact with each company. A company record tells you when you first wrote, when you last met and how strong the connection is. Plus and higher plans add AI summaries and labels for your emails. Pro adds Call Intelligence, which puts a summary of each call on the right records. In this table, the details appear as columns next to each company:
 
 ![An Attio Companies table with description, first email interaction, last calendar interaction and estimated ARR columns, and a menu of interaction attributes such as connection strength](/assets/blog/attio-review/attio-interactions.webp "Email and calendar data on company records. Image: Attio help center")
 
 ### In Omniscient
 
-Omniscient focuses on the deal. Say a buyer tells you on a call, "We can start with one team if we're live before June." Otto suggests a new amount and close date, and puts that sentence beside them. You can accept the date, correct the amount and move on. Until you do, nothing on the deal changes.
+Omniscient uses the information to keep the deal current. For example, if a buyer tells you on a call, "We can start with one team if we're live before June," Otto suggests a new amount and close date, and puts that sentence beside them. You can accept the date and correct the amount. Until you do, nothing on the deal changes.
 
-On the deal below, two suggestions are waiting: an earlier close date and a more exact next step. The check accepts one and the X skips it.
+On the deal below, two suggestions are waiting: an earlier close date and a more exact next step. The check accepts a suggestion and the X skips it.
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Otto suggests the change. You decide on each one.")
 
@@ -133,38 +133,38 @@ Attio's AI can update records too. The fairest way to compare them is to run the
 
 ## Asking questions about your customers
 
-In both CRMs, you can type a question like "What did we promise them about setup?" and get an answer from your own data.
+Both CRMs have an AI assistant that answers from your own data. You can type a question like "What did we promise them about setup?" in either one. They differ in how you pay for the answer and what comes with it.
 
 ### Ask Attio
 
-Attio's version is Ask Attio, which runs on monthly credits. Here, someone asked it to prep their next meeting, and it came back with the deal stage, the deal size and who's attending:
+Ask Attio is an AI assistant that runs on monthly credits. Here, someone asked it to prep their next meeting, and it came back with the deal stage, the deal size and who's attending:
 
 ![An Ask Attio chat where a user asks to prep their next meeting and gets a meeting overview with the prospect, deal stage, deal size and external participants](/assets/blog/attio-review/attio-ask.webp "Ask Attio prepping a meeting. Image: Attio help center")
 
 ### Ask Otto
 
-Otto is part of the seat price. It answers from [Omniscience](/product/omniscience/), the shared memory that holds all your emails, calls and notes. Every fact comes with the quote and the day it was said, so two colleagues who remember a promise differently can check it.
+Otto is an AI agent that comes with every Omniscient seat. It answers from [Omniscience](/product/omniscience/), the shared memory that holds all your emails, calls and notes. Every fact comes with the quote and the day it was said, so two colleagues who remember a promise differently can check it.
 
-You can see that under each line of this brief:
+This brief on a customer shows the quotes under each fact:
 
 ![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "The customer's own words sit under each fact")
 
-Claude, ChatGPT and Cursor can read the same memory through Omniscient's [MCP server](/product/mcp/). Attio has an MCP server on every plan as well, so this one is a tie.
+Claude, ChatGPT and Cursor can read the same memory through Omniscient's [MCP server](/product/mcp/). Attio has an MCP server on every plan as well, so the two are equal here.
 
 ### Questions you ask every week
 
-Omniscient has two more things to help with these:
+Omniscient has two more features that help with questions you ask often:
 
-- **[Skills](/product/skills/)** are saved sets of steps for one job. Omniscient comes with some for jobs such as researching an account or reviewing the pipeline. Owners and admins can add more that everyone uses. With a "renewal check" skill, for instance, everyone gets the same report.
-- **[Knowledge](/product/knowledge/)** holds reference material for Otto to read, such as your price list.
+- **[Skills](/product/skills/):** Saved sets of steps for one job. Omniscient comes with some for jobs such as researching an account or reviewing the pipeline, and owners and admins can add more that everyone uses. With a "renewal check" skill, for instance, everyone gets the same report.
+- **[Knowledge](/product/knowledge/):** Reference material for Otto to read, such as your price list.
 
 ## Which one is better for sending email?
 
-Attio is better for one message to many people. Omniscient is better for emails that follow a deal.
+Attio is better for sending one message to many people. Omniscient is better for emails that follow a deal, such as a reply or a reminder about a proposal.
 
 ### Attio: one message to a whole list
 
-Attio sends to as many as 50 people at once on Plus and Pro, so a price change can reach 40 customers in one go. Here's what each [Attio plan](https://attio.com/pricing) allows:
+Attio sends to as many as 50 people at once on Plus and Pro. For example, if you change your prices, you can tell 40 customers in one send. Here's what each [Attio plan](https://attio.com/pricing) allows:
 
 | Attio plan | Emails a month per user | Bulk send at once | Email sequences |
 |---|---|---|---|
@@ -178,13 +178,13 @@ On Plus, eight people could send 8,000 emails a month between them. Automatic fo
 
 ### Omniscient: the next email on a deal
 
-Let's say a deal moves to Proposal and the buyer goes quiet. A [workflow](/product/workflows/) waits three days, then checks for a reply. If there is one, the rep hears about it. If there isn't, one of your team's own templates goes out in the same thread:
+Omniscient sends planned follow-ups through a [workflow](/product/workflows/), which is a set of steps that starts when something happens on a deal. In the example below, the workflow starts when a deal moves to Proposal. It waits three days, then checks for a reply. If there is one, it tells the rep. If there isn't, it sends one of your team's own templates in the same thread:
 
 ![An Omniscient workflow that starts when an opportunity moves to Proposal, waits three days, then tells the owner if the buyer replied or sends a reply in the same thread if they didn't](/assets/blog/product/workflow.webp "A three-day check on every proposal")
 
 ## AI credits vs AI in the seat price
 
-This is where a busy month can change your bill.
+Attio charges for AI with credits, and Omniscient includes it in the seat price. This affects how much your bill can change in a busy month.
 
 ### Attio uses two sets of credits
 
@@ -192,13 +192,13 @@ The first set belongs to each user and pays for Ask Attio. It's 200 credits a mo
 
 The second set is shared by the workspace and covers AI features and workflows, from 250 on Free to 20,000 on Ultra. When the shared credits run out, you can buy 5,000 more for $70 a month, billed annually.
 
-Attio shows you where they go. The workspace below has used 8,241 of its 10,000 credits, and workflows took more than half of them:
+You can see how the credits are used in Attio's settings. The workspace below has used 8,241 of its 10,000 credits, and workflows took more than half of them:
 
 ![The Attio Credits settings page showing 8,241 of 10,000 credits consumed in the current billing period, a daily bar chart, and usage split into Ask Attio 421, Workflows 4,897 and AI Autofill 2,923](/assets/blog/attio-pricing/attio-credits-page.webp "Workspace credit usage in settings. Image: Attio help center")
 
 ### Omniscient limits leads and emails instead
 
-The CRM's AI is included in the seat price. What it limits is volume. A Growth seat comes with 100 new leads and 5,000 emails a month, while a Pro seat comes with 2,000 leads and 10,000 emails. If you need more, that's a paid add-on.
+The CRM's AI is included in the seat price, and the limits are on volume. A Growth seat comes with 100 new leads and 5,000 emails a month, while a Pro seat comes with 2,000 leads and 10,000 emails. If you need more, that's a paid add-on.
 
 ## Omniscient vs Attio pricing
 
@@ -222,7 +222,7 @@ Prices are from each vendor's site in December 2026.
 
 ### What a team would pay
 
-Attio is $27 cheaper on the first plan for a team of eight, and Omniscient is $181 cheaper on the second. The discount, team size and single sign-on (one company login for every app) can each change that:
+For a team of eight, Attio is $27 cheaper on the first plan, and Omniscient is $181 cheaper on the second. The startup discount, team size and single sign-on (one company login for every app) can each change that:
 
 ```graphic
 kind: table
@@ -238,17 +238,17 @@ The team | Attio | Omniscient | Cheaper
 
 Three things explain most of those gaps:
 
-- **Custom objects:** in Attio, those need Pro, so the second row is the one to compare if you want them.
+- **Custom objects:** In Attio, those need Pro, so the second row is the one to compare if you want them.
 - **Team size:** Attio Plus stops at 10 users. With an eleventh, everyone moves to Pro.
-- **Single sign-on:** on Attio Pro it's a $30 add-on per seat. Omniscient keeps it on Enterprise.
+- **Single sign-on:** On Attio Pro, it's a $30 add-on per seat. Omniscient keeps it on Enterprise.
 
 ## How to move from Attio to Omniscient
 
-Omniscient has an importer for Attio, which brings over companies, people, deals and notes. Go to Settings, then Imports, pick Attio and connect it. When it's done, you see the counts, like the 61 accounts, 18 opportunities and 52 notes in this one:
+Omniscient has an importer for Attio, which brings over companies, people, deals and notes. Go to Settings, then Imports, pick Attio and connect it. When the import is done, you see how many records came across. The one below brought over 61 accounts, 18 opportunities and 52 notes:
 
 ![Omniscient's Imports page with Attio picked, a Connect Attio button and two finished imports below it, one of them from Attio with 61 accounts, 18 opportunities and 52 notes](/assets/blog/product/import-attio.webp "One click to connect Attio")
 
-Custom objects take longer, because anything you designed yourself has to be set up again. In Omniscient, you add fields on the object they belong to. The ones marked Custom here were made by the team:
+Custom objects take longer, because anything you designed yourself has to be set up again. In Omniscient, you add fields on the object they belong to. In this example, the fields marked Custom were made by the team:
 
 ![The fields on the Companies object in Omniscient, some standard and some custom, such as Relationship, Health, ARR and Plan](/assets/blog/product/data-model.webp "Standard and custom fields on Companies")
 
@@ -263,7 +263,7 @@ Here's the full order:
 
 ## Omniscient or Attio: which should you choose?
 
-It depends on what takes up your week.
+The right choice depends on what your team needs more help with: organizing information or finding and closing deals.
 
 **Choose Attio if:**
 
@@ -277,19 +277,19 @@ It depends on what takes up your week.
 - You want proof, in the buyer's own words, before a deal changes.
 - You don't want to keep track of AI credits.
 
-As for plans, go with Attio Pro if you get the startup discount. If you'd pay full price and an empty pipeline is the bigger problem, go with Omniscient Pro. And if neither feels right, our roundup of [Attio alternatives](/blog/attio-alternatives/) compares 13 more CRMs.
+As for plans, go with Attio Pro if you get the startup discount. If you'd pay full price and need more leads in your pipeline, go with Omniscient Pro. If neither one fits, our roundup of [Attio alternatives](/blog/attio-alternatives/) compares 13 more CRMs.
 
 ## Conclusion
 
-If your customers don't fit the usual company and deal records, Attio is a great choice. With the startup discount, it's also hard to beat on price.
+Attio is a great choice if your customers don't fit the usual company and deal records. With the startup discount, it also costs less than Omniscient in the first year.
 
-[Omniscient](/) is the strongest option for teams that want one agentic CRM for the whole sales motion. Finding leads and writing up calls are handled for you, and you see the buyer's words before a deal changes.
+[Omniscient](/) is the strongest option for teams that want one agentic CRM for the whole sales motion. It finds leads and writes up calls for you, and you see the buyer's words before a deal changes.
 
 To decide between them, take three open deals and one real call, and run them through both trials.
 
 ```faq
 Q: What is the main difference between Omniscient and Attio?
-A: Attio is a flexible CRM that you shape around your own objects, with AI that runs on credits. Omniscient is an agentic CRM where Otto, the built-in agent, finds leads, writes up calls and suggests deal updates, each with the buyer's quote next to it. In short, you design Attio, and you delegate to Omniscient.
+A: Attio is a flexible CRM that you shape around your own objects, with AI that runs on credits. Omniscient is an agentic CRM where Otto, the built-in agent, finds leads, writes up calls and suggests deal updates, each with the buyer's quote next to it. Attio gives you more control over the data model, and Omniscient does more of the sales work for you.
 Q: Is Omniscient cheaper than Attio?
 A: It depends on the plan. For a team of 5 on yearly billing, Attio Plus is $180 a month and Omniscient Growth is $195, so Attio is a little cheaper. One step up, Attio Pro is $416 and Omniscient Pro is $295. Startups that get Attio's 80% discount would pay less with Attio.
 Q: How is Ask Otto different from Ask Attio?

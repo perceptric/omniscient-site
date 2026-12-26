@@ -11,32 +11,32 @@ summary: "What makes a CRM AI-native, how it differs from a CRM with AI added on
 
 # AI-Native CRM: Definition and Best Tools (2027)
 
-An AI-native CRM is built around AI from the start: it reads your emails and calls and fills in the record from what people said. A CRM with AI added on still starts from a form that someone has to complete.
+An AI-native CRM is a CRM that was built around AI from the start. It reads your emails and calls, and fills in each record from what people said. A CRM with AI added on works the other way around: it starts from a form that someone has to complete, and the AI works on whatever was entered.
 
-Take a buyer who says "We can't sign before the new budget opens in May". In most CRMs, that detail is only saved if a rep writes it down. An AI-native CRM keeps the sentence with the right deal and builds the record from it.
+The difference matters when a buyer shares something important in conversation, such as "We can't sign before the new budget opens in May". In most CRMs, that detail is only saved if a rep writes it down. An AI-native CRM keeps the sentence with the right deal and builds the record from it.
 
-We'll follow that one sentence through this guide, then look at 6 tools and what they'd cost a team of six.
+This guide explains what makes a CRM AI-native, how to recognize one and how vendors charge for the AI, using that sentence as the example throughout. It then compares 6 tools and what each would cost a team of six.
 
 ## What is an AI-native CRM?
 
 **An AI-native CRM is a CRM designed around AI from the start, where the system reads every customer conversation and AI agents do the busy work of the sale, while people make the calls that matter.**
 
-A useful comparison is electric light in a house. Some houses are wired while they're being built. Others were built for candles, and the cables were added later along the walls. Both have light, but "native" describes the first one.
+The word "native" describes when the AI was added. It's similar to electric light in a house. Some houses are wired while they're being built, and others were built for candles and had the cables added later along the walls. Both have light, but only the first was designed for it.
 
-In a CRM, that wiring is the data:
+In a CRM, being designed for AI comes down to four parts:
 
 - **Capture:** Email, calendar and call notes come in without anyone typing.
 - **Memory:** The CRM keeps what people said and fills in the fields from it.
 - **Agents:** They build lead lists, prepare meetings and suggest updates, all from the same history.
 - **Proof:** You can trace a field back to its source, then accept or skip the change.
 
-The trade-off is age. Omniscient, the first tool on our list, has a shorter track record than HubSpot or Salesforce, and it has no phone dialer.
+The trade-off is that these products are younger. Omniscient, the first tool on our list, has a shorter track record than HubSpot or Salesforce, and it has no phone dialer.
 
 If you're new to the topic, start with [what an AI CRM is](/blog/what-is-an-ai-crm/). For a closer look at the agents, read our guide to the [agentic CRM](/blog/agentic-crm/).
 
 ## AI-native CRM vs CRM with AI added on
 
-Both kinds of CRM can answer questions, but they look in different places. Let's go back to the buyer who can't sign before May, and ask each CRM the same thing:
+Both kinds of CRM can answer questions, but they look for the answer in different places. A CRM with AI added on reads the fields your reps filled in. An AI-native CRM reads the conversations themselves. The graphic below shows how each one handles the buyer who can't sign before May:
 
 ```graphic
 kind: cols
@@ -53,11 +53,11 @@ col: AI-native CRM | [+ May]
 note: Example data
 ```
 
-The two answers differ because of what sits underneath the AI. This is how each one is put together:
+The two answers differ because of what sits underneath the AI. The next diagram shows how each kind of CRM is put together:
 
 ![An AI-added CRM starts from records reps type in, keeps them in a classic database, adds AI features on top that are often an add-on or credits, and leaves reps to update fields. An AI-native CRM starts from every email, call and meeting, keeps them in one shared memory, has agents build lists, notes and deal updates, and lets you accept each change with proof](native-vs-added.svg "Where the AI sits")
 
-Here's a side-by-side comparison:
+The table below compares them side by side:
 
 | | CRM with AI added on | AI-native CRM |
 |---|---|---|
@@ -67,15 +67,15 @@ Here's a side-by-side comparison:
 | How records stay current | Reps update them by hand | Agents suggest updates with proof |
 | How AI is priced | Often as an add-on or credits | In the seat, per agent or on credits |
 
-This doesn't mean a classic CRM is the wrong choice. Many are adding agents fast and doing it well, and a large one may have features that a young CRM hasn't built yet. Before you switch, make a list of what you'd miss.
+A classic CRM can still be the right choice. Many of them are adding agents quickly and doing it well, and a large one may have features that a young CRM hasn't built yet. Before you switch, make a list of the features you'd miss.
 
 ## How to tell if a CRM is AI-native
 
-Many CRMs describe themselves as AI-powered, so the label doesn't tell you much. There are five signs to look for:
+Many CRMs describe themselves as AI-powered, so the label alone doesn't tell you much. There are five signs to look for:
 
 ![Five signs a CRM is AI-native: it was built around AI from day one; it reads every conversation from email, calendar and calls on its own; its agents run whole jobs beyond answers and summaries; it shows a source behind every change; and its AI pricing is clear, whether in the seat, per agent or on credits](signs.svg "5 signs a CRM is AI-native")
 
-You can check each of them yourself:
+You can check each of them yourself during a trial:
 
 1. **Look for the AI after you sign up.** If it's part of the core product, there's nothing to switch on or buy first.
 2. **Email yourself from an address the CRM has never seen.** A contact should be created on its own.
@@ -83,13 +83,13 @@ You can check each of them yourself:
 4. **Click a field the AI filled in.** It should take you to the sentence it came from, and you should be able to undo it.
 5. **Ask what one busy month of AI would cost.** A clear number is a good sign.
 
-Number 4 is the quickest to try. This is what a pass looks like in Omniscient (the screenshots show a made-up company called Northwind). Under each fact is the line it came from, and how long ago it was written:
+Number 4 is the quickest to try. The screenshot below shows what a pass looks like in Omniscient, where each fact has the line it came from under it, along with how long ago it was written. All Omniscient screenshots in this guide show a made-up company called Northwind.
 
 ![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Three facts, each with the sentence it came from")
 
 ## What an AI-native CRM does at each stage of a sale
 
-An AI-native CRM works from the same memory at every stage. Here's how that would look for the buyer who's waiting for May:
+An AI-native CRM works from the same memory at every stage of the sale. Here is how that would look for the buyer who's waiting for May:
 
 ```steps
 1. Find customers: You describe your buyer in plain words. An agent builds a list of companies and people who match, with work emails.
@@ -100,27 +100,27 @@ An AI-native CRM works from the same memory at every stage. Here's how that woul
 6. Review: Managers can ask about any deal and get an answer with sources, so there's no need for a status meeting.
 ```
 
-The value comes from how the steps connect. The buyer mentions the May budget at step 4. That moves the close date at step 5, and it's part of the answer your manager gets at step 6.
+The value comes from how these steps connect. The buyer mentions the May budget at step 4, the close date moves at step 5, and the same detail is part of the answer your manager gets at step 6.
 
-On a deal, all of it comes together at the top. The short brief here was written from meetings and emails, and it names the one thing holding up the signature:
+On a deal, this information is collected at the top of the page. The short brief below was written from meetings and emails, and it names the one thing holding up the signature:
 
 ![An Omniscient opportunity in Negotiation with its stage bar, Otto's brief, the next meeting and the latest activity](/assets/blog/product/deal-brief.webp "A deal in Negotiation. The brief says what it is waiting for.")
 
 ## AI-native CRM example: how Omniscient handles a deal
 
-To make this more concrete, let's follow the same sentence through one product.
+The steps above are general, so this section follows the same sentence through one product.
 
-The buyer mentions May on a Google Meet call. Here's what happens next in Omniscient.
+In this example, the buyer mentions May on a Google Meet call, and Omniscient handles the rest in three stages.
 
 ### The call lands on the deal
 
-Notes, action items and the transcript go to the company's opportunity. In our demo account, you can see a past call at the bottom of the timeline, with Otto's notes under it. The customer's email and the next meeting are right above:
+After the call, the notes, action items and transcript go to the company's opportunity. In our demo account, a past call appears at the bottom of the timeline with Otto's notes under it, and the customer's email and the next meeting are right above:
 
 ![A deal's activity in Omniscient: an upcoming meeting, an email from the customer and a past call with Otto's notes](/assets/blog/product/deal-timeline.webp "A call, an email and the next meeting on the same deal")
 
 ### Otto suggests the change, and you decide
 
-Otto, the built-in agent, proposes a new close date and next step, with the buyer's sentence next to them:
+Otto, the built-in agent, then proposes a new close date and next step, with the buyer's sentence next to them:
 
 ```graphic
 kind: quote
@@ -132,23 +132,23 @@ set: Next step | Follow up | Send the terms
 note: Example data
 ```
 
-Both changes wait in the Suggestions inbox until you accept, and you can undo them later.
+Both changes wait in the Suggestions inbox until you accept them, and you can undo them later.
 
 ### A month later, anyone can ask
 
-Let's say you're out sick, and your manager asks [Otto](/product/ask-ai/) when the deal can close. The answer includes the month, the quote and the day it was said. It comes from [Omniscience](/product/omniscience/), the shared memory under the whole CRM. And because Otto works through [skills](/product/skills/), which are fixed steps for each job, the next person who asks gets the same kind of answer.
+The sentence stays useful after the deal is updated. If you're out sick and your manager asks [Otto](/product/ask-ai/) when the deal can close, the answer includes the month, the quote and the day it was said. It comes from [Omniscience](/product/omniscience/), the shared memory under the whole CRM. Otto works through [skills](/product/skills/), which are fixed steps for each job, so the next person who asks gets the same kind of answer.
 
-Here's that kind of question about another deal. Otto says what the customer agreed to, then what's still missing before they sign:
+Below is a similar question about another deal. Otto says what the customer agreed to, then what's still missing before they sign:
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "What was agreed, what is still open and who has to do it")
 
 ### What it doesn't cover
 
-Omniscient has no phone dialer and doesn't send bulk marketing email. The pipeline board and forecast come with Pro, and deal reviews with Enterprise. It's also a newer product than the big names.
+Omniscient has no phone dialer and doesn't send bulk marketing email. The pipeline board and forecast come with Pro, and deal reviews with Enterprise. It is also a newer product than the big names.
 
 ## How do AI-native CRMs charge for AI?
 
-Look at the AI pricing as closely as the seat price. A team of six pays $54 a month on Twenty Pro and $495 on Attio Pro, and both of them meter some of the AI on top.
+Vendors charge for AI separately from seats in many cases, so compare both prices. A team of six pays $54 a month on Twenty Pro and $495 on Attio Pro, and both of them meter some of the AI on top.
 
 There are five pricing models:
 
@@ -160,7 +160,7 @@ There are five pricing models:
 - **Pay for AI work:** Clarify's seats are free, and the AI uses up credits.
 - **Seats plus credits:** Attio and Twenty include a monthly pool of AI credits and sell you more.
 
-For a team of six on yearly billing, that works out like this:
+Here is what each model costs a team of six on yearly billing:
 
 ```graphic
 kind: rows
@@ -177,7 +177,7 @@ If you're considering a plan with credits, count last month's meetings first. Fo
 
 ## The 6 best AI-native CRMs to try in 2027
 
-These tools all build records from what customers say, but they collect it in different ways. That's the main thing to compare.
+All six tools build records from what customers say, but they collect that information in different ways. This is the main thing to compare.
 
 ```callout
 Prices come from each vendor's own site and were checked in December 2026.
@@ -185,17 +185,17 @@ Prices come from each vendor's own site and were checked in December 2026.
 
 ### 1. Omniscient
 
-Omniscient builds each record from Omniscience, one shared memory of every customer conversation. Otto suggests the fields and you accept them. If someone asks where a number in the forecast came from, you can click the amount and see the sentence behind it.
+Omniscient is an agentic CRM for the whole sales motion, and it builds each record from Omniscience, one shared memory of every customer conversation. Otto, its AI agent, suggests the fields and you accept them. If someone asks where a number in the forecast came from, you can click the amount and see the sentence behind it.
 
-The same memory supports one agentic CRM for the whole sales motion. Otto finds new buyers with work emails, prepares you for the demo and drafts the follow-up. Finding buyers starts with one sentence about who you sell to:
+Otto uses the same memory for the rest of the sale. It finds new buyers with work emails, prepares you for the demo and drafts the follow-up. To find buyers, you write one sentence about who you sell to:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "Six of 48 heads of operations at Midwest logistics companies")
 
-The follow-up comes from the thread. This draft answers a pricing question, and it also covers what the buyer's IT director asked in another email:
+The follow-up is written from the email thread. The draft below answers a pricing question, and it also covers what the buyer's IT director asked in another email:
 
 ![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft written from the thread. You edit it, then send it from Gmail.")
 
-It's a good fit for teams that sell through email and meetings. If you'd rather host your CRM yourself, look at Twenty.
+Omniscient is a good fit for teams that sell through email and meetings. If you'd rather host your CRM yourself, look at Twenty.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=ai-native-crm&start=crm
@@ -212,7 +212,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Cons:**
 
 - The pipeline board and forecast start on Pro at $59, so six people pay $354 a month to get them.
-- It's a newer product. Use the 14-day trial to test the parts you'd rely on.
+- It is a newer product, so use the 14-day trial to test the parts you'd rely on.
 
 **Pricing:**
 
@@ -223,15 +223,15 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 2. Lightfield
 
-Lightfield collects data from three places: your email, your Slack and your meetings. If a buyer asks about price by email and about the start date on a video call, both end up on the same record with suggested updates. A new hire can then open Chat and ask who spoke to that buyer last.
+Lightfield is an AI-native CRM that collects its data from your email, your Slack and your meetings. If a buyer asks about price by email and about the start date on a video call, both end up on the same record with suggested updates. A new hire can then open Chat and ask who spoke to that buyer last.
 
-Bigger questions work too. Here, someone asks what the accounts lost last quarter had in common, and Lightfield finds the same blocker in four of the six:
+You can also ask about many accounts at once. In the example below, someone asks what the accounts lost last quarter had in common, and Lightfield finds the same blocker in four of the six:
 
 ![The Ask Lightfield chat answering what the accounts lost last quarter had in common, with a short summary of the shared blocker and the open deals it affects](/assets/blog/lightfield-crm-review/lightfield-ask.webp "A question across every lost account. Image: lightfield.com")
 
-There's one condition. Lightfield only captures people who have a capture seat, so if a rep goes without one, their customer emails stay out of the memory.
+Lightfield only captures people who have a capture seat. If a rep goes without one, their customer emails stay out of the memory.
 
-Day AI captures free teammates too. What you get with Lightfield is the built-in call recorder and email sequences.
+Day AI captures free teammates too, so it's the better choice if you want everyone covered. Lightfield makes more sense if you want a built-in call recorder and email sequences.
 
 **Pros:**
 
@@ -255,11 +255,11 @@ Day AI captures free teammates too. What you get with Lightfield is the built-in
 
 ### 3. Day AI
 
-Day AI turns your email, calendar and meetings into a context graph, which is a map of how people, companies and conversations connect. For example, when a buyer copies in someone from purchasing, the agent can see where that person fits before your next call.
+Day AI is an AI-native CRM that turns your email, calendar and meetings into a context graph, which is a map of how people, companies and conversations connect. For example, when a buyer copies in someone from purchasing, the agent can see where that person fits before your next call.
 
-On top of the graph, you add named agents. One Professional agent costs $60 a month, and the rest of the team joins free, with their own meetings captured as well.
+You add named agents on top of the graph. One Professional agent costs $60 a month, and the rest of the team joins free, with their own meetings captured as well.
 
-Clarify is cheaper for a whole team at $40, but it meters the AI.
+This suits teams where many people talk to customers but only a few jobs need an agent. Clarify is cheaper for a whole team at $40, but it meters the AI.
 
 **Pros:**
 
@@ -284,11 +284,11 @@ Clarify is cheaper for a whole team at $40, but it meters the AI.
 
 ### 4. Clarify
 
-Clarify gives you unlimited seats on every plan. This matters for an AI-native CRM, because the shared memory has a gap for every teammate who isn't in it, and teams often leave people out to save on seats. In Clarify, everyone can join at no extra cost, and AI fields fill in from what was said on their calls.
+Clarify is an AI-native CRM with unlimited seats on every plan. This matters because the shared memory has a gap for every teammate who isn't in it, and teams often leave people out to save on seats. In Clarify, everyone can join at no extra cost, and AI fields fill in from what was said on their calls.
 
-It's also an inexpensive way to test the idea. A team of six shares one $40 Starter plan billed annually, compared with $234 on Omniscient Growth.
+It is also an inexpensive way to test an AI-native CRM. A team of six shares one $40 Starter plan billed annually, compared with $234 on Omniscient Growth.
 
-Before you settle in, check the price of the next plan up, because it's a big step.
+Before you commit, check the price of the next plan up, because Growth costs far more than Starter.
 
 **Pros:**
 
@@ -302,7 +302,7 @@ Before you settle in, check the price of the next plan up, because it's a big st
 
 - Workflow automation starts on Growth, which takes you from $40 to at least $1,000 a month.
 - AI features pause when credits run out, so deal updates can stop in the middle of the month.
-- Starter allows 2 custom objects. That's not enough for contracts, locations and partners together.
+- Starter allows 2 custom objects, which isn't enough for contracts, locations and partners together.
 
 **Pricing:**
 
@@ -313,7 +313,7 @@ Before you settle in, check the price of the next plan up, because it's a big st
 
 ### 5. Attio
 
-Attio takes a different approach to being AI-native: you design the data, and the AI reads it. Let's say you want to track renewal dates. You'd create a record type for contracts, link each one to its company, then have Ask Attio list the ones that end this month. People and companies are filled in from your email and calendar. In the table below, look at the "First email" and "Last calendar" columns, which nobody had to type:
+Attio is an AI-native CRM where you design the data and the AI reads it. For example, to track renewal dates, you would create a record type for contracts, link each one to its company, then have Ask Attio list the ones that end this month. People and companies are filled in from your email and calendar. In the table below, nobody had to type the "First email" and "Last calendar" columns:
 
 ![An Attio Companies table with description, first email interaction, last calendar interaction and estimated ARR columns, and a menu of interaction attributes such as connection strength](/assets/blog/attio-review/attio-interactions.webp "Columns filled in from email and calendar. Image: Attio help center")
 
@@ -330,7 +330,7 @@ Attio is a strong choice if you track more than companies and deals. If you'd ra
 **Cons:**
 
 - Custom objects start on Pro, where six people pay $495 a month billed annually.
-- On Free, teammates see subject lines but not the email text. The shared memory has gaps until you move to Plus.
+- On Free, teammates see subject lines but not the email text, so the shared memory has gaps until you move to Plus.
 - AI uses monthly credits, and extra ones start at $70 a month, so a busy month can cost more.
 
 **Pricing:**
@@ -342,13 +342,13 @@ Attio is a strong choice if you track more than companies and deals. If you'd ra
 
 ### 6. Twenty
 
-Twenty is an open source CRM, which means its code is public. You can host it for free or pay for the cloud version. Hosting it yourself helps when a buyer's security team asks where you keep their data, because the answer is your own server.
+Twenty is an open source CRM, which means its code is public and you can host it yourself for free or pay for the cloud version. Hosting it yourself helps when a buyer's security team asks where you keep their data, because it stays on your own server.
 
-The cloud version has AI agents that score leads and draft follow-up emails, and it costs $54 a month for six people.
+The cloud version has AI agents that score leads and draft follow-up emails, and it costs $54 a month for six people. The image below shows the main parts of the product, including the data model, workflows and email sync:
 
 ![Six parts of Twenty side by side: a data model table, a kanban view with Figma and Notion deals, a workflow, a filtered company list, email sync and a dashboard](/assets/blog/vendors/twenty-crm-tools.webp "The main parts of Twenty. Image: Twenty on GitHub")
 
-Of the tools here, Twenty is the loosest fit with the AI-native label, since more of the setup is up to you. It suits teams with a developer. If you don't have one, look at Attio.
+Of the six tools, Twenty is the loosest fit with the AI-native label, since more of the setup is up to you. It suits teams with a developer. If you don't have one, look at Attio.
 
 **Pros:**
 
@@ -362,7 +362,7 @@ Of the tools here, Twenty is the loosest fit with the AI-native label, since mor
 
 - Pro includes 1 AI credit per user a month. Busy agents will need extra packs, from $20 a month.
 - Free call recording hours start on Organization, so a team that sells on video should budget $19 a user.
-- Limits on who can see each record also start there. On Pro, you can't keep a deal private.
+- Limits on who can see each record also start on Organization. On Pro, you can't keep a deal private.
 
 **Pricing:**
 
@@ -371,7 +371,7 @@ Of the tools here, Twenty is the loosest fit with the AI-native label, since mor
 - Organization: $19/user/month billed annually
 - Enterprise: $39/user/month billed annually
 
-Here's a summary of all six:
+The table below summarizes all six tools:
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
@@ -389,7 +389,7 @@ Twenty | twenty.com | Not rated | Open source with AI agents | [$9/user/month bi
 
 ## How to choose an AI-native CRM
 
-The most reliable test is to give two tools the same week of real conversations and see which one knows more by Friday. Here's how to run it:
+The most reliable way to choose is to give two tools the same week of real conversations and compare what each one recorded. Follow these steps to run the test:
 
 ```steps
 1. List your busy work: Note which jobs take up your reps' time, such as logging calls, preparing meetings or building lists.
@@ -411,15 +411,15 @@ To test it, connect one inbox, wait a week, then ask when your biggest deal can 
 
 ```faq
 Q: What does AI-native mean in a CRM?
-A: It means the CRM was designed around AI from the start. An AI-native CRM reads your email, calls and meetings, keeps what was said with the right company, person and deal, and fills in the record from that. AI agents use the same history to build lead lists and suggest deal updates, while people make the calls that matter.
+A: AI-native means the CRM was designed around AI from the start. An AI-native CRM reads your email, calls and meetings, keeps what was said with the right company, person and deal, and fills in the record from that. AI agents use the same history to build lead lists and suggest deal updates, while people make the calls that matter.
 Q: What is the difference between an AI-native CRM and a CRM with AI?
 A: An AI-native CRM collects its data from email, calendar and calls, and its AI works on that data from day one. A CRM with AI added on began as a database that people type into, and got a chat box or summaries later. To tell which one you have, click a field the AI filled in and see if it shows you the source.
 Q: Which CRMs are AI-native?
 A: Omniscient, Lightfield, Day AI, Clarify, Attio and Twenty are the ones to try in 2027. Omniscient keeps every conversation in one memory. Lightfield records and captures for people with a capture seat, Day AI maps contacts for named agents, and Clarify has a free plan with unlimited seats. Attio and Twenty let you design the data model, and the AI works on it.
 Q: How much does an AI-native CRM cost?
-A: Anywhere from $0 to $1,000 or more a month, depending on how the vendor charges for AI. On yearly billing, Twenty starts at $9 a user, Omniscient at $39 a seat with AI included, and Clarify at $40 for the whole team. Day AI needs at least one agent at $60, and Lightfield shares its prices on a sales call.
+A: An AI-native CRM costs anywhere from $0 to $1,000 or more a month, depending on how the vendor charges for AI. On yearly billing, Twenty starts at $9 a user, Omniscient at $39 a seat with AI included, and Clarify at $40 for the whole team. Day AI needs at least one agent at $60, and Lightfield shares its prices on a sales call.
 Q: Which AI-native CRM is best for teams that want more than AI features?
-A: We'd recommend Omniscient. It's one agentic CRM for the whole sales motion: Otto finds leads, writes up calls and answers questions from one shared memory, and the AI is in every seat. Technical teams that want to host and shape their own CRM may prefer Twenty.
+A: We'd recommend Omniscient. It is an agentic CRM for the whole sales motion: Otto finds leads, writes up calls and answers questions from one shared memory, and the AI is in every seat. Technical teams that want to host and shape their own CRM may prefer Twenty.
 ```
 
 ```cta

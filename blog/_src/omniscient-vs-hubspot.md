@@ -12,11 +12,11 @@ summary: "How Omniscient and HubSpot Sales Hub compare on features, AI, email, c
 
 # Omniscient vs HubSpot: Which CRM Is Best for You? (2027)
 
-Pick HubSpot if marketing brings in your customers. Pick Omniscient if your sales reps find their own buyers and close them over email and meetings. Both keep your companies, contacts and deals in one place, so the real difference is who does the work around them, and what you pay once the free plan runs out.
+HubSpot is a CRM platform that keeps sales, marketing and service tools on one database. Omniscient is an agentic CRM for the whole sales motion, where an AI agent called Otto finds leads, writes up calls and keeps deals current. Both store your companies, contacts and deals in one place, so the Omniscient vs HubSpot decision comes down to who does the work around those records and what you pay as your team grows.
 
-That second part surprises people. HubSpot is free for two people, with no end date. For seven people who want a sales forecast, it starts at $630 a month plus a $1,500 onboarding fee.
+The price gap depends on your team size and the features you need. HubSpot is free for two people, with no end date. For seven people who want a sales forecast, it starts at $630 a month plus a $1,500 onboarding fee.
 
-Below, we do the same jobs in both CRMs: find a buyer, get ready for a call, update a deal and move the data across.
+This guide compares the two on features, AI, email, calling, price and setup. It also covers how to move your data from HubSpot to Omniscient, and which teams each CRM fits best.
 
 ## Omniscient vs HubSpot: the short answer
 
@@ -24,8 +24,8 @@ Below, we do the same jobs in both CRMs: find a buyer, get ready for a call, upd
 
 Generally speaking:
 
-- **Choose HubSpot** if your marketer's newsletter brings in the leads, or your reps make a lot of phone calls. Omniscient has no bulk marketing email and no phone dialer.
-- **Choose Omniscient** if your reps lose hours to list building and call notes, and you want Otto to do that work.
+- **Choose HubSpot** if your leads come from a newsletter or website, or if your reps make a lot of phone calls. Omniscient has no bulk marketing email and no phone dialer.
+- **Choose Omniscient** if your reps spend hours building lists and writing call notes, and you want Otto to do that work.
 - **Try both** if you're not sure. Omniscient has a 14-day free trial, and it reads your HubSpot data without changing anything in it.
 
 ```tools
@@ -47,7 +47,7 @@ You're two people with no budget | [~ HubSpot] | The free CRM covers two users
 
 ## Features side by side
 
-The biggest differences are in calling, marketing email and how you pay for AI. We compare [HubSpot Sales Hub](https://www.hubspot.com/pricing/sales) here, which is the part of HubSpot built for sales teams, with [Omniscient's plans](/pricing/).
+The two CRMs share the basics, such as email and calendar sync, call notes and a pipeline. The biggest differences are in calling, marketing email and how you pay for AI. The table below compares [HubSpot Sales Hub](https://www.hubspot.com/pricing/sales), which is the part of HubSpot built for sales teams, with [Omniscient's plans](/pricing/).
 
 | | HubSpot Sales Hub | Omniscient |
 |---|---|---|
@@ -66,58 +66,58 @@ The biggest differences are in calling, marketing email and how you pay for AI. 
 
 ## What HubSpot does best
 
-HubSpot is strongest when marketing and sales work on the same customers. Let's say someone fills in a form on your site, reads two newsletters, then asks for a demo. Because both teams share one database, the rep can see that whole history before the first call.
+HubSpot is a CRM platform that works best when marketing and sales look after the same customers. Both teams share one database, so they see the same history for each contact. For example, when someone fills in a form on your site, reads two newsletters and then asks for a demo, the rep can see all of it before the first call.
 
 ![HubSpot homepage](tool:hubspot.com)
 
-It's also easy to start with:
+HubSpot is also easy to start with, for four reasons:
 
-- **Free CRM:** The [free plan](https://www.hubspot.com/products/crm) covers two users and 1,000 contacts. A third teammate means a paid plan.
-- **AI help from day one:** Breeze Assistant, HubSpot's AI helper, comes with the free CRM. It can research companies and summarize records.
+- **Free CRM:** The [free plan](https://www.hubspot.com/products/crm) covers two users and 1,000 contacts. You need a paid plan when a third teammate joins.
+- **Built-in AI help:** Breeze Assistant, HubSpot's AI helper, comes with the free CRM. It can research companies and summarize records.
 - **Mobile app:** The [app](https://www.hubspot.com/products/crm/mobile) is free on iOS and Android.
-- **Free view-only seats:** On paid plans, these are unlimited, so a manager who only looks things up doesn't add to the bill.
+- **Free view-only seats:** These are unlimited on paid plans, so a manager who only looks things up doesn't add to the bill.
 
 ## What Omniscient does best
 
-Omniscient is one agentic CRM for the whole sales motion. Otto does much of the work that sits between customer conversations, so reps can spend that time selling.
+Omniscient is an agentic CRM for the whole sales motion, which means it covers the work from finding a lead to closing the deal. Otto does much of the work that sits between customer conversations, such as building lists and writing notes, so reps can spend that time selling.
 
 ![Omniscient homepage](tool:tryomniscient.com)
 
-Here's what that looks like at three points in a deal. The screenshots are from Omniscient, with a made-up company called Northwind.
+The three examples below show how this works at different points in a deal. The screenshots are from Omniscient, with a made-up company called Northwind.
 
 ### Finding buyers
 
-A rep describes who they want to sell to. Otto returns a list of people with verified work emails. The rep reads through it and saves the good ones, so nobody lands in the CRM by accident.
+A rep describes who they want to sell to, and Otto returns a list of people with verified work emails. The rep reads through the list and saves the ones that fit, so nobody is added to the CRM without a person choosing them. This is what a finished list looks like:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "One sentence in, 48 leads out. The rep picks which ones to save.")
 
-Requests from the form on your website go into the same CRM.
+Leads who fill in the form on your website go into the same CRM, so inbound and outbound leads are in one place.
 
 ### Getting ready for a meeting
 
-On Pro, reps get a brief before each call. It covers who's coming, where the deal stands and what's still open. In this one, the brief also spots that the buyer now wants 80 more seats, which is worth more than the amount on the deal.
+On Pro, reps get a brief before each call. It covers who's coming, where the deal stands and what's still open. This one also points out that the buyer now wants 80 more seats, which is worth more than the amount on the deal:
 
 ![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A prep brief, ready before the call")
 
-Afterward, Otto writes the notes and action items, then drafts a follow-up. The rep checks it and sends it from their own inbox.
+After the meeting, Otto writes the notes and action items, then drafts a follow-up. The rep checks the draft and sends it from their own inbox.
 
 ### Covering for a teammate
 
-If a buyer asks a question while their rep is on holiday, anyone can ask Otto what was agreed. You can ask in the app, in Slack or by voice.
+Because every conversation is saved in one shared memory, anyone on the team can ask Otto what was agreed with a customer. This helps when a buyer has a question while their rep is on holiday. You can ask in the app, in Slack or by voice.
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Asking Otto what a customer agreed to")
 
-### Where it falls short
+### Where Omniscient falls short
 
-The pipeline board and forecast start on Pro, and AI deal reviews come with Enterprise. A marketer would need a second tool for newsletters. Omniscient is also a much newer product than HubSpot, with a shorter track record.
+Omniscient has a few limits to consider before you choose it. The pipeline board and forecast start on Pro, and AI deal reviews come with Enterprise. A marketer would need a second tool for newsletters. Omniscient is also a much newer product than HubSpot, with a shorter track record.
 
 ## How does each CRM keep records up to date?
 
-Both can fill in fields for you, but they start from different places.
+Both CRMs can fill in fields for you, but they start from different places.
 
 **HubSpot starts from a question.** You set one up in its [data agent](https://www.hubspot.com/products/artificial-intelligence/ai-data-agent), such as "How many salespeople does this company have?" The agent checks your transcripts, emails, meetings and the web, then writes the answer to the record.
 
-**Omniscient starts from the conversation.** If a buyer says "we'd take 12 seats if we can start before May", Otto suggests a new amount and close date, with that sentence beside them. The rep accepts or skips each one. Until then, the deal doesn't change.
+**Omniscient starts from the conversation.** Otto reads what the buyer said and suggests the changes that follow from it. For example, if a buyer says "we'd take 12 seats if we can start before May", Otto suggests a new amount and close date, with that sentence beside them. The rep accepts or skips each suggestion, and the deal doesn't change until they do.
 
 ```graphic
 kind: quote
@@ -133,27 +133,27 @@ On the deal itself, each suggestion sits under the field it would change, with a
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggestions waiting on a deal")
 
-Omniscient also handles duplicates, which is how two reps end up emailing the same buyer. [Clean data](/product/clean-data/) merges them with their full history, fills in missing work emails and company facts, and lets you undo any of it.
+Omniscient also handles duplicate records, which can lead to two reps emailing the same buyer. [Clean data](/product/clean-data/) merges duplicates with their full history, fills in missing work emails and company facts, and lets you undo any of it.
 
 ## Ask Otto vs Breeze
 
-You can ask either CRM to catch you up on an account. In HubSpot, that job is spread over Breeze Assistant, the data agent and other agents that run on HubSpot Credits. In Omniscient, you ask Otto for everything.
+Breeze Assistant is an AI helper built into HubSpot, and Otto is an AI agent built into Omniscient. Both can catch you up on an account. In HubSpot, the work is split between Breeze Assistant, the data agent and other agents that run on HubSpot Credits. In Omniscient, one agent answers every question.
 
-Here's the same kind of question in both. Breeze Assistant puts together a brief for the day and lists the context it used:
+Here's the same kind of question in both. In the first screenshot, Breeze Assistant puts together a brief for the day and lists the context it used:
 
 ![Breeze Assistant answering a request for today's priorities with a day brief, next to a panel showing the business and user context it used](/assets/blog/hubspot-crm-review/hubspot-breeze.webp "Breeze Assistant and the context it used. Image: HubSpot Knowledge Base")
 
-Otto names the deals that need you this week and says what each one is waiting for. When it finds something out of date, it offers to fix it:
+In the second, Otto names the deals that need attention this week and says what each one is waiting for. When it finds something out of date, it offers to fix it:
 
 ![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000 with the Confirm button ringed](/assets/blog/product/otto-deals-this-week.webp "Nothing changes until you press Confirm")
 
-Otto's answers come from [Omniscience](/product/omniscience/), a shared memory of every email, call, meeting and note. For example, you can ask "Which buyers worried about price?" and get each buyer's words with a date. That lets you check the facts before you offer anyone a better deal.
+Otto's answers come from [Omniscience](/product/omniscience/), a shared memory of every email, call, meeting and note. For example, you can ask "Which buyers worried about price?" and get each buyer's words with a date. This lets you check the facts before you make an offer.
 
 ![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words and how long ago they said them](/assets/blog/product/facts-with-quotes.webp "Each fact keeps the customer's own words")
 
-Three things shape how Otto works:
+You can shape how Otto works in three ways:
 
-- **[Skills](/product/skills/):** Fixed steps for one job, such as researching an account or wrapping up a call. Some come ready made. You can also write your own in plain words, like a "quote check" that asks for seat count, start date and who signs. Type / in Ask to pick one, or let Otto choose.
+- **[Skills](/product/skills/):** Fixed steps for one job, such as researching an account or wrapping up a call. Some come ready made, and you can write your own in plain words. A "quote check" skill, for example, could ask for seat count, start date and who signs. Type / in Ask to pick one, or let Otto choose.
 - **[Knowledge](/product/knowledge/):** Your prices and sales playbook, which Otto reads before it answers.
 - **[MCP server](/product/mcp/):** A standard way for AI tools to connect to apps. With it, Claude, ChatGPT and Cursor can read the same memory.
 
@@ -161,7 +161,7 @@ Three things shape how Otto works:
 
 ### Calls and sequences
 
-For phone calls and high-volume email, we'd pick HubSpot, as long as you're on the right plan. Here's what each paid [HubSpot plan](https://blog.hubspot.com/sales/hubspot-sales-hub-pricing) includes:
+HubSpot is the stronger choice for phone calls and high-volume email, as long as you're on the right plan. The table shows what each paid [HubSpot plan](https://blog.hubspot.com/sales/hubspot-sales-hub-pricing) includes:
 
 | HubSpot plan | Calling minutes a month | Email sequences |
 |---|---|---|
@@ -169,7 +169,7 @@ For phone calls and high-volume email, we'd pick HubSpot, as long as you're on t
 | Professional | 3,000 | Up to 500 email sends per user a day |
 | Enterprise | 12,000 | Up to 1,000 email sends per user a day |
 
-A sequence is a set of follow-up emails that go out over several days. HubSpot's sequences stop when someone replies or books a meeting, so a buyer who has said yes won't get another nudge. Starter doesn't have them, which means your reps send each follow-up by hand.
+A sequence is a set of follow-up emails that go out over several days. HubSpot's sequences stop when someone replies or books a meeting, so a buyer who has already said yes doesn't get another reminder. Starter doesn't include sequences, which means your reps send each follow-up by hand. The first screenshot below shows one step in a sequence, and the second shows a call placed from the contacts list:
 
 ![A HubSpot sequence step, Automated Email Day 1, with company and first name tokens in the email and a menu to edit, replace or clone the email](/assets/blog/hubspot-crm-review/hubspot-sequence.webp "An automated email step in a sequence. Image: HubSpot Knowledge Base")
 
@@ -177,31 +177,33 @@ A sequence is a set of follow-up emails that go out over several days. HubSpot's
 
 ### Replies and follow-ups
 
-Omniscient focuses on replies instead. Emails waiting on you rise to the top, and Otto drafts the next one from the thread. This one answers the buyer's pricing question, then adds the answer their IT director asked for in a separate email:
+Omniscient puts its effort into replies. Emails waiting on you rise to the top, and Otto drafts the next one from the thread. This draft answers the buyer's pricing question, then adds the answer their IT director asked for in a separate email:
 
 ![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft from Otto. The rep edits it and presses send.")
 
-For planned follow-ups, you build a [workflow](/product/workflows/). It starts on an event, such as a stage change or a booked meeting, and it can send your team's templates, wait, branch or post a Slack alert. Growth covers up to 5,000 emails a month, and Pro up to 10,000.
+For planned follow-ups, you build a [workflow](/product/workflows/). A workflow starts on an event, such as a stage change or a booked meeting, and it can send your team's templates, wait, branch or post a Slack alert. Growth covers up to 5,000 emails a month, and Pro up to 10,000. This one follows up on proposals that haven't been answered:
 
 ![An Omniscient workflow that starts when an opportunity moves to Proposal, waits three days, then tells the owner if the buyer replied or sends a reply in the same thread if they didn't](/assets/blog/product/workflow.webp "A follow-up for proposals that go quiet")
 
 ## How do HubSpot Credits work?
 
-HubSpot charges for its AI agents with [HubSpot Credits](https://www.hubspot.com/products/artificial-intelligence/credits). The prospecting agent uses 100 credits a lead, so if you spend your credits on nothing else, each plan covers:
+HubSpot Credits are the units HubSpot uses to charge for its AI agents. Each paid plan includes a monthly amount of [HubSpot Credits](https://www.hubspot.com/products/artificial-intelligence/credits), and each agent spends them as it works. The prospecting agent uses 100 credits a lead, so if you spend your credits on nothing else, each plan covers:
 
 - **Starter:** 500 credits, or five leads a month
 - **Professional:** 3,000 credits, or 30 leads a month
 - **Enterprise:** 5,000 credits, or 50 leads a month
 
+HubSpot can also write the outreach email. The screenshot below shows one in the sales workspace, with buttons to regenerate the text or start the outreach:
+
 ![HubSpot's sales workspace showing an AI-written outreach email for a contact, with an associated play, a regenerate button and a Start outreach button](/assets/blog/hubspot-crm-review/hubspot-prospecting.webp "An AI-written outreach email in the sales workspace. Image: HubSpot Knowledge Base")
 
-Unused credits expire at the end of each usage period. If your sales go up and down, the credits you didn't use in a slow month won't be there for a busy one.
+Unused credits expire at the end of each usage period. If your sales go up and down during the year, the credits you didn't use in a slow month won't carry over to a busy one.
 
-In Omniscient, the CRM's AI is part of the seat price, so asking Otto questions doesn't use up a balance. What does have a monthly limit is new leads: 100 a seat on Growth, 2,000 on Pro and 10,000 on Enterprise.
+Omniscient works differently. The CRM's AI is part of the seat price, so asking Otto questions doesn't use up a balance. New leads do have a monthly limit, which is 100 a seat on Growth, 2,000 on Pro and 10,000 on Enterprise.
 
 ## Omniscient vs HubSpot pricing
 
-HubSpot costs less to start with. Omniscient costs less once you need a forecast, because HubSpot Professional has a higher seat price and a required onboarding fee, paid once.
+HubSpot costs less to start with, because it has a free plan and a cheaper first paid plan. Omniscient costs less once you need a forecast, because HubSpot Professional has a higher seat price and a required onboarding fee, paid once.
 
 ```callout
 Prices are from each vendor's site in November 2026.
@@ -219,23 +221,23 @@ Prices are from each vendor's site in November 2026.
 
 ![HubSpot Sales Hub and Omniscient starting prices per seat a month. HubSpot: Free $0 for up to 2 users and 1,000 contacts, Starter from $20 with lower prices for new customers, Professional $90 to $100 by how you pay plus $1,500 onboarding once, Enterprise from $150 plus $3,500 onboarding once. Omniscient, billed yearly: Growth $39, Pro $59 and Enterprise $129, each with a 14-day free trial](/assets/blog/omniscient-vs-hubspot/pricing.svg)
 
-To see what that means in practice, let's price a team of seven with a seat for everyone:
+As an example, here's what a team of seven would pay with a seat for everyone:
 
 - **HubSpot Starter:** from $140 a month, with no sequences or forecast.
 - **Omniscient Growth:** $273 a month billed yearly, with no pipeline board or forecast.
 - **HubSpot Professional:** $630 to $700 a month, plus $1,500 once. That's $9,060 to $9,900 over the first year.
 - **Omniscient Pro:** $413 a month billed yearly, or $4,956 for the year. Monthly billing costs 20% more.
 
-The gap can be smaller than it looks, for two reasons:
+Two things can make the gap smaller:
 
 - **View-only seats:** If two of the seven only look at records, HubSpot's free view-only seats bring Professional down to $450 to $500 for five.
-- **Marketing email:** Your marketer would need a newsletter tool next to Omniscient, so add its price. HubSpot's own marketing email sits in Marketing Hub, so check that cost as well.
+- **Marketing email:** With Omniscient, your marketer would need a separate newsletter tool, so add its price. HubSpot's own marketing email sits in Marketing Hub, so check that cost as well.
 
 If you also need quoting tools and billing, those come with [Revenue Hub](https://www.hubspot.com/pricing/sales), a separate HubSpot product.
 
 ## How long does it take to set up?
 
-Neither forecast works until your deals are in the CRM. With HubSpot Professional, you pay for onboarding and set up or import your pipelines. With Omniscient, you connect your inbox and run an import:
+Neither forecast works until your deals are in the CRM, so most of the setup is about getting them there. With HubSpot Professional, you pay for onboarding and set up or import your pipelines. With Omniscient, you connect your inbox and run an import. The chart shows what each one needs:
 
 ![What each tool needs before the forecast works. HubSpot Professional: a Sales Hub Professional or Enterprise seat, $90 to $100 a seat a month by how you pay, the required $1,500 onboarding paid once, and your pipelines set up or imported, after which sequences and the forecast are on. Omniscient Pro: a Pro seat at $59 a month billed yearly, with no onboarding fee, Gmail or Outlook and your calendar connected, your HubSpot data imported read-only, and pipelines that keep their stages from HubSpot, after which the forecast reads from your deals](/assets/blog/omniscient-vs-hubspot/setup.svg)
 
@@ -250,12 +252,14 @@ If you already use HubSpot, you can keep it running through all four steps:
 
 ## How to move from HubSpot to Omniscient
 
-The importer reads HubSpot and never writes back to it, so you can change your mind later. Here's what comes across:
+Omniscient has an importer that reads your HubSpot data and never writes back to it, so HubSpot stays as it was if you change your mind. Here's what comes across:
 
 - Companies become accounts.
 - Contacts become people.
 - Deals become opportunities, with their amount, close date, owner and stage.
 - Notes stay attached to the record they belong to.
+
+You start the import from the Imports page, which also lists the ones you've already run:
 
 ![Omniscient's Imports page with HubSpot picked, a Connect HubSpot button and two finished imports below it, one from Attio and one from HubSpot with 412 accounts, 96 opportunities and 744 notes](/assets/blog/product/import-hubspot.webp "One click to connect HubSpot")
 
@@ -264,19 +268,19 @@ Custom properties, workflows and sequences don't come across. List the ones your
 Before you start, check two things:
 
 - **Owner emails:** Owners are matched by email, so invite each rep with the address they use in HubSpot.
-- **Your renewal date:** HubSpot lets you reduce seats only when you renew, so plan the move around it.
+- **Your renewal date:** HubSpot lets you reduce seats only when you renew, so plan the move around that date.
 
 For a full walkthrough of a switch, see our roundup of [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/).
 
 ## Which one should you choose?
 
-Look at your last ten new customers and ask where each one came from. If most of them read your emails or filled in a form, go with HubSpot. If a rep found them and won them over in meetings, go with Omniscient.
+The right choice depends on where your customers come from. A simple way to check is to look at your last ten new customers and note how each one found you. If most of them read your emails or filled in a form, HubSpot fits better. If a rep found them and won them over in meetings, Omniscient fits better.
 
 **HubSpot makes sense when:**
 
 - Your marketer needs email, landing pages and the CRM on one database.
 - Your reps start conversations by phone, or through sequences at high volume.
-- You're two people, and the free CRM covers what you need.
+- You're a team of two, and the free CRM covers what you need.
 
 **Omniscient makes sense when:**
 
@@ -284,23 +288,23 @@ Look at your last ten new customers and ask where each one came from. If most of
 - Deals change in meetings, and the CRM is often a week behind.
 - The whole team needs a board and forecast, without an onboarding fee.
 
-If it's still close, go by who books the demos. When it's mostly your newsletter and website, pick HubSpot. When it's mostly your reps, pick Omniscient Pro.
+If your customers come from both, look at who books most of the demos. Pick HubSpot when it's mostly your newsletter and website, and Omniscient Pro when it's mostly your reps.
 
 ## Conclusion
 
-HubSpot is hard to beat for two founders on the free CRM, or for a company where marketing fills the pipeline. Its bill climbs when you need sequences and a forecast, so price Professional before you build on Starter.
+HubSpot is a strong choice for two founders on the free CRM, and for companies where marketing brings in most of the pipeline. Its cost rises when you need sequences and a forecast, so check the price of Professional before you build your process on Starter.
 
-For a team that finds its own buyers, [Omniscient](/) is the stronger choice. It's one agentic CRM for the whole sales motion, with lead lists, call notes and answers you can check, and its AI is included in the seat price.
+[Omniscient](/) is the stronger choice for a team that finds its own buyers. It's one agentic CRM for the whole sales motion, with lead lists, call notes and answers you can check, and its AI is included in the seat price.
 
-To test it, import your HubSpot deals into a free trial and ask Otto about one you know well. You'll quickly see how good the answers are.
+To test it, import your HubSpot deals into a free trial and ask Otto about one you know well. Comparing its answer with what you remember will show you how accurate it is.
 
 ```faq
 Q: What is the difference between Omniscient and HubSpot?
-A: HubSpot is a platform with sales, marketing and service hubs on one database, and its AI agents run on credits. Omniscient covers sales only: Otto finds leads, writes up calls and suggests deal updates. It doesn't have marketing email, so a team with a marketer may need a second tool.
+A: HubSpot is a platform with sales, marketing and service hubs on one database, and its AI agents run on credits. Omniscient is an agentic CRM that covers sales only, where Otto finds leads, writes up calls and suggests deal updates. It doesn't have marketing email, so a team with a marketer may need a second tool.
 Q: Is Omniscient cheaper than HubSpot?
-A: It depends on the plan. If you need a forecast, Omniscient is cheaper: Pro is $59 per seat a month billed yearly, while HubSpot Professional is $90 to $100 plus $1,500 once for onboarding. Before that, HubSpot is cheaper. It's free for up to two users, and Starter is from $20, compared with $39 billed yearly for Omniscient Growth.
+A: It depends on the plan. If you need a forecast, Omniscient is cheaper, because Pro is $59 per seat a month billed yearly, while HubSpot Professional is $90 to $100 plus $1,500 once for onboarding. If you don't need a forecast, HubSpot is cheaper. It's free for up to two users, and Starter is from $20, compared with $39 billed yearly for Omniscient Growth.
 Q: What makes Ask Otto different from HubSpot's AI?
-A: Mainly how you pay for it and what comes with each answer. HubSpot's agents use HubSpot Credits, which expire if you don't use them. Otto is included in every Omniscient seat. It answers from your emails, calls, meetings and notes, and shows the quote and date behind each fact so you can check it.
+A: The two differ in how you pay and in what comes with each answer. HubSpot's agents use HubSpot Credits, which expire if you don't use them. Otto is included in every Omniscient seat. It answers from your emails, calls, meetings and notes, and shows the quote and date behind each fact so you can check it.
 Q: Can I import my HubSpot data into Omniscient?
 A: Yes. Omniscient's importer brings over companies, contacts, pipelines, deals and notes. It reads HubSpot and never writes back, so you can run both while you compare. Custom properties, workflows and sequences stay in HubSpot, so plan which ones you'll rebuild.
 Q: Which CRM should you move to when you outgrow a free CRM?
