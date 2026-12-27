@@ -1,0 +1,114 @@
+{
+  "evidence_scope": "Pricing pages of the 13 vendors, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "omniscient",
+      "claim": "Basic $39, Pro $69, Enterprise $339; leads $0.02 to $0.04; lead lists and outreach on Basic; notes and deal updates on Pro; free seats for non-sellers on Pro; 14-day trial with 100 leads",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 with a lower price for new customers; Professional from $100",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales"
+    },
+    {
+      "id": "hubspot-fee",
+      "claim": "$1,500 onboarding on Professional; sequences need Professional",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md"
+    },
+    {
+      "id": "lacrm",
+      "claim": "One plan at $15 a user plus tax; 30-day trial; free phone and email support; best under 50,000 contacts and companies; daily email",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/pricing"
+    },
+    {
+      "id": "bigin",
+      "claim": "Free edition at $0 for a single user with 500 records, three automations, booking page, built-in phone and web forms; QuickBooks and payment links on paid plans; AI on Premier",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "No email sync or automations on Lite; AI writing and LeadBooster from Premium; no contact limit; 14-day trial",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md"
+    },
+    {
+      "id": "capsule",
+      "claim": "Free at $0 for two users with 250 contacts; Starter $18 with 30,000 contacts and a shared mailbox; Growth $36 with email sync, automations, AI summaries and project boards; Xero and QuickBooks",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/"
+    },
+    {
+      "id": "nutshell",
+      "claim": "Foundation $13 with 100 open leads; Growth $25; Pro $42 with automation; free migration and onboarding; phone support on Enterprise",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "monday",
+      "claim": "Basic $12 with 1,000 contacts and deals; Standard $17 with email sync; Pro $28 with sequences; three users minimum; free viewers",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "freshsales",
+      "claim": "Growth $9 with phone, chat and email; Pro $39; Enterprise $59; first 500 AI agent sessions included",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/"
+    },
+    {
+      "id": "copper",
+      "claim": "Basic $23 with 2,500 contacts and no won or lost tracking; Professional $59",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "salesflare",
+      "claim": "Growth $29; Pro $49 with multi-step workflows; 30-day trial; sidebars for Outlook, Gmail and LinkedIn",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesforce",
+      "claim": "Starter Suite $25, monthly or yearly, with sales, service, marketing and Slack; Pro Suite $100 with quotes; 30-day trial",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "close",
+      "claim": "Solo $9; Essentials $35; Growth $99; calls and texts billed on top; one plan per organization",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "zoho",
+      "claim": "Zoho CRM is free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/free-crm.html"
+    },
+    {
+      "id": "bills",
+      "claim": "4 people: Omniscient 4 x 39 = $156 plus 200 leads x $0.04 = $8, so $164; HubSpot 4 x 20 = $80 and 4 x 100 = $400; Less Annoying 4 x 15 = $60; Capsule 4 x 36 = $144 and 4 x 18 = $72; Nutshell 4 x 25 = $100; monday 4 x 17 = $68; Freshsales 4 x 9 = $36; Copper 4 x 23 = $92 and 4 x 59 = $236; Salesflare 4 x 29 = $116; Salesforce 4 x 25 = $100; Close 4 x 35 = $140",
+      "status": "math",
+      "evidence": "https://capsulecrm.com/pricing/"
+    },
+    {
+      "id": "example",
+      "claim": "The coffee machine company, its 40 calls a day, 15 customers, companies with 50 to 200 people, 50 people in two years and the $15 to $40 range are illustrations or rounded from the bills",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 13 tools with prices from December 2026",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md"
+    }
+  ]
+}
