@@ -249,7 +249,7 @@ Every image needs alt text, and every SVG a `<title>`.
 - **Not served:** `Caddyfile` answers 403 for any path with a part that starts with `_` (so `blog/_src/`) and for
   `*.shot.html`; `.dockerignore` keeps sources, docs and tools out of the image.
 - **Publishing on a schedule:** `docs/blog-queue.csv` gives each queued post a random time (`publish_at`, UTC), 4 or 5 a
-  day, best-of lists and how-tos first. Put a finished draft in `blog/_src/_<slug>.md` with `slug: <slug>`, its pictures in
+  day: best-CRM lists first, plus one beginner (TOFU) article a day. No "vs" or pricing posts. Put a finished draft in `blog/_src/_<slug>.md` with `slug: <slug>`, its pictures in
   `assets/blog/<slug>/` and its claim log in `docs/blog-claims/`, and `.github/workflows/publish-blog.yml` puts it live
   within about 15 to 30 minutes of its time. Don't commit `blog/<slug>/` for a draft. `node tools/blog-publish.mjs` shows what's
   due and which drafts are missing. A draft whose facts were checked more than 14 days ago waits. To pause it all, disable

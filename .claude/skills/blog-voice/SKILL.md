@@ -5,7 +5,14 @@ description: The Omniscient writing doc. Read the sample articles here before yo
 
 # Omniscient writing doc
 
-These articles are the writing style. Read them, then write like them.
+These articles are the writing style. Read a few right before you write, then write like them. There are no other style rules: be free.
+
+The main samples, above the rest of the list:
+
+- [MagpieReply blog](https://magpiereply.com/blog/)
+- [Saltwater Digital blog](https://www.saltwaterdigital.com/blog/)
+
+More samples:
 
 - [How to Build a Test Automation Tech Stack](https://katalon.com/resources-center/blog/how-to-build-a-test-automation-techstack)
 - [What Is Retesting?](https://katalon.com/resources-center/blog/what-is-retesting)
