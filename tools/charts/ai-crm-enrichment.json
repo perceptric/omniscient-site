@@ -1,0 +1,4 @@
+[{"file":"check.svg","svgTitle":"Checking 200 enriched values by hand","desc":"Out of 200 values on 25 companies, 152 were right, 34 were left empty and 14 were wrong.","type":"bars","label":"25 companies, 8 fields each","title":"200 values, checked by hand","rows":[
+{"label":"Right","value":152,"display":"152","hero":true},
+{"label":"Left empty","value":34,"display":"34"},
+{"label":"Wrong","value":14,"display":"14"}],"max":152}]
