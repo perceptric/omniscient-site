@@ -110,11 +110,27 @@ const SCENES = {
     });
     S.push([600 + T.length * 3900, () => cur.classList.remove("on")]); return S;
   },
+  outbound(p) {
+    const N = $$(".nodes li", p), M = $$(".ob-m", p), hot = $("[data-hot]", p), bk = $(".ob-b", p), book = N[3], all = [...N, ...M, hot, bk]; all.forEach((x) => x.classList.add("off")); N.forEach((n) => n.classList.remove("first"));
+    const show = (x) => () => x.classList.remove("off");
+    return [...N.slice(0, 3).map((n, i) => [400 + i * 700, show(n)]), [2900, show(M[0])], [3900, show(hot)], [4600, () => { show(book)(); book.classList.add("first"); }], [5900, show(M[1])], [7600, show(bk)]];
+  },
+  inboxes(p) {
+    const go = $("[data-done]", p), T = $$("[data-st]", p), st = (t, on) => { t.textContent = on ? "Ready" : "Setting up"; t.classList.toggle("g", on); t.classList.toggle("o", !on); };
+    undo(go); inboxCount(p, 3); T.forEach((t) => st(t, false)); $$(".ib-r li", p).forEach((l) => l.classList.add("off"));
+    const L = $$(".ib-r li", p), more = $("[data-more]", p);
+    return [[1000, () => press(more, () => inboxCount(p, 6))], [1700, () => press(more, () => inboxCount(p, 9))], [2700, () => press(go, () => { done(go); })], ...L.map((l, i) => [3000 + i * 250, () => l.classList.remove("off")]), ...T.map((t, i) => [4300 + i * 600, () => st(t, true)])];
+  },
   ext(p) {
     const go = $("[data-done]", p), L = $$(".ex-s li", p), tag = $(".ex-w .t", p); undo(go); L.forEach((l) => l.classList.add("off")); tag.classList.add("off");
     return [[1400, () => press(go, () => { done(go); tag.classList.remove("off"); })], ...L.map((l, i) => [2000 + i * 320, () => l.classList.remove("off")])];
   },
 };
+// more inboxes: 3 on a domain, 15 emails a day and $5 a month each
+function inboxCount(p, n) {
+  n = Math.min(15, Math.max(3, n)); $("[data-num]", p).textContent = n; $("[data-day]", p).textContent = n * 15; $("[data-dom]", p).textContent = n / 3; $("[data-cost]", p).textContent = usd(n * 5) + "/mo";
+  $$(".ib-r li", p).forEach((l, i) => (l.hidden = i >= n / 3)); $("[data-less]", p).disabled = n <= 3; $("[data-more]", p).disabled = n >= 15;
+}
 function scene(p) {
   if (calm) return; clearTimeout(p.next); const S = SCENES[p.dataset.scene](p).sort((a, b) => a[0] - b[0]); let i = 0, t = 0;
   p.finish = () => { clearTimeout(p.next); while (i < S.length) S[i++][1](); };
@@ -191,7 +207,7 @@ function mount(root, signal) {
     let n = 750, timer = 0; const set = (x) => { n = Math.min(25000, Math.max(50, Math.round((x || 750) / 50) * 50)); show(); };
     const show = () => {
       const yearly = $('[data-bill="y"]', root)?.getAttribute("aria-pressed") !== "false", s = n.toLocaleString("en-US");
-      $$("[data-n]", root).forEach((b) => (b.tagName === "INPUT" ? (b.value = s) : (b.textContent = s)));
+      $$('[data-n=""]', root).forEach((b) => (b.tagName === "INPUT" ? (b.value = s) : (b.textContent = s)));
       $$("[data-plan]", box).forEach((card) => {
         const [y, m, usd, pack] = card.dataset.plan.split(",").map(Number), t = (yearly ? y : m) + Math.floor(n / pack) * usd;
         $("[data-tot]", card).textContent = "$" + t.toLocaleString("en-US");
@@ -210,6 +226,7 @@ function mount(root, signal) {
   });
   const fit = () => $$(".fd-sc", root).forEach((s) => { s.style.zoom = 1; const st = s.parentNode; if (!st.offsetHeight || !matchMedia("(min-width: 1000px) and (min-height: 690px)").matches) return; const pad = parseFloat(getComputedStyle(s).paddingTop) * 2, need = [...s.children].reduce((a, c) => a + c.offsetHeight + 10, pad - 10); s.style.zoom = Math.max(.7, Math.min(st.clientWidth > 560 ? 1.18 : 1, st.clientHeight / need)).toFixed(3); });
   fit(); document.fonts.ready.then(fit); addEventListener("resize", fit, { signal });
+  $$('[data-scene="inboxes"]', root).forEach((p) => [["less", -3], ["more", 3]].forEach(([k, d]) => ($(`[data-${k}]`, p).onclick = () => { p.finish?.(); undo($("[data-done]", p)); inboxCount(p, +$("[data-num]", p).textContent + d); })));
   $$(".bd", root).forEach(board); onStill.push(() => still && $$("[data-scene]", root).forEach((p) => p.finish?.()));
   // a scene on its own plays when it's reached
   const own = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { own.unobserve(e.target); play(e.target); } }), { threshold: .35 }); $$("[data-scene]:not(.out-p)", root).forEach((p) => own.observe(p));
