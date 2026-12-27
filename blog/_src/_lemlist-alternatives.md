@@ -98,7 +98,7 @@ You'd miss a few lemlist extras: voice notes on LinkedIn, texting, and calling a
 
 ### 4. NetHunt
 
-[NetHunt](https://nethunt.com/) is a CRM that sits in Gmail. On its Business plan it runs sequences that mix email with messages on what it calls "Professional Network", which is LinkedIn with its hat pulled down.
+[NetHunt](https://nethunt.com/) is a CRM that sits in Gmail. On its Business plan it runs sequences that mix email with messages on what it calls "Professional Network". We take that to mean LinkedIn, so ask them to confirm it.
 
 The interesting part is that the contact, the deal and the sequence are in one place. lemlist sends activity to your CRM. Here there's nothing to send.
 
