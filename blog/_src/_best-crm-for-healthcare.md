@@ -163,7 +163,7 @@ You sell scheduling software, or ultrasound machines, or cleaning for operating 
 
 Omniscient finds clinics that fit and the person who decides, checks the email address, writes a first message and follows up. When they reply, it keeps what they told you.
 
-![An Otto email draft in Omniscient, ready to check and send](/assets/blog/product/otto-email-draft.webp "A first email to someone who runs a clinic, not to a patient")
+![An Otto email draft in Omniscient, ready to check and send](/assets/blog/product/otto-email-draft.webp "Otto writes the draft, you check it and send")
 
 If you *are* the clinic and want to keep patient information, this is the wrong tool. Please don't put any in. We'd rather say it here than in an email later.
 
