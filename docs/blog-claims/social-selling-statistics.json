@@ -1,0 +1,79 @@
+{
+  "evidence_scope": "Every statistic read on the publisher's own page on 2026-12-27: HubSpot marketing statistics, LinkedIn social selling, SSI and Sales Navigator pages, Salesforce marketing statistics. Third-party numbers quoted on those pages left out; DataReportal, Sprout Social and Pew pages could not be opened, so nothing is cited from them",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "s1-3",
+      "claim": "Social outreach response 42% vs. 26% for email; 35% say social is top source of high-quality leads (65% don't); 45% rate social very effective against 44% in-person and 35% video calls (HubSpot 2025)",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/marketing-statistics"
+    },
+    {
+      "id": "s4-7",
+      "claim": "Leaders create 45% more opportunities; 51% more likely to reach quota; 78% of social sellers outsell peers; top sellers with 150% of quota or more 53% against 25% expanded network, 2022 State of Sales",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/resources/sales-terms/social-selling"
+    },
+    {
+      "id": "s8",
+      "claim": "Sales Navigator sellers with at least four connections at a target account are 16% more likely to close",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/resources/SSI"
+    },
+    {
+      "id": "s9",
+      "claim": "Personalized InMails can increase acceptance rates by 40%",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/resources/sales-terms/social-selling"
+    },
+    {
+      "id": "s10-11",
+      "claim": "InMails 3x more likely to be accepted than a cold call and 6x more than email; 71% higher InMail response rates and 22% higher win rates when buyers show intent",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator/is-it-worth-it"
+    },
+    {
+      "id": "s12",
+      "claim": "More than 1 billion members",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator"
+    },
+    {
+      "id": "s13",
+      "claim": "Sales cycle requires engaging up to 11 people within a target account; most sellers connect with only a few",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/resources/SSI"
+    },
+    {
+      "id": "s14-16",
+      "claim": "53% of shoppers discover products on social platforms, up from 46% in 2023; 76% of Gen Z and 36% of baby boomers; 93% of marketers use social media",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/marketing/marketing-statistics/"
+    },
+    {
+      "id": "s17-21",
+      "claim": "42% of marketers use LinkedIn, an increase of 11%; 70% Instagram; 43% Facebook among highest ROI; 26% plan to explore selling directly on social in 2026; 23% list social shopping tools among biggest ROI drivers",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/marketing-statistics"
+    },
+    {
+      "id": "own",
+      "claim": "10 answers to 40 messages = 25%",
+      "status": "math",
+      "evidence": "Sample month"
+    },
+    {
+      "id": "order",
+      "claim": "Statistic numbers in the list: 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21; a person of 27; a $20,000 machine",
+      "status": "example",
+      "evidence": "Numbering and illustrations"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Side panel on LinkedIn profiles shows CRM status and saves people in one click; LinkedIn steps wait in To do and are sent by hand",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension/ and https://tryomniscient.com/product/outreach/"
+    }
+  ]
+}
