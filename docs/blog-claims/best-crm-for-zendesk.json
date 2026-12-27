@@ -1,0 +1,96 @@
+{
+  "evidence_scope": "Zendesk's Sell pages, the Zendesk pages of Nutshell, Capsule and Copper, Zapier pairs for Zendesk and the pricing pages of the CRMs, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "nutshell-plans",
+      "claim": "Foundation $13 a user billed yearly or $19 monthly, Growth $25 or $32, Pro $42 or $49, Business $59 or $67, Enterprise $79 or $89. 100 open leads on Foundation. Sales automation from Pro. 1,000 marketing contacts cost $25 a month. 14-day trial, no card. Free live support",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "hubspot-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "capsule-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 250 contacts. Billed yearly a user a month: Starter $18, Growth $36, Advanced $54, Ultimate $72; monthly $22, $40, $60, $75. 14-day trial, no card. 30,000 contacts on Starter, 60,000 on Growth. Email sync, workflow automations and 5 pipelines from Growth; premium integrations such as Xero and Zendesk from Starter",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/"
+    },
+    {
+      "id": "copper-plans",
+      "claim": "Basic $23 a seat billed yearly or $29 monthly, Professional $59 or $69, Business $99 or $134. 2,500 contacts on Basic, 15,000 on Professional. Sales tracking, workflows, bulk email, reports and API start on Professional; email series on Business. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing and https://support.copper.com/en/articles/9533612-working-with-new-pipelines"
+    },
+    {
+      "id": "salesforce-plans",
+      "claim": "Free Suite $0, Starter Suite $25 a user, Pro Suite $100 a user billed yearly, Core $195 a user billed yearly. Forecasting and quotes from Pro Suite. No Flow Builder or API on Starter; API on Pro Suite is an extra $25. 30-day trial",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "nut-z",
+      "claim": "Native integration: tickets, updates and agent replies sync to Nutshell by matching email; Zendesk shows Nutshell customer data",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/integrations/zendesk"
+    },
+    {
+      "id": "zs",
+      "claim": "Zendesk Sell and Support exchange data; email sync and tracking",
+      "status": "supported",
+      "evidence": "https://www.zendesk.com/sell/features/"
+    },
+    {
+      "id": "zs-price",
+      "claim": "The Sell pricing address opens Zendesk's main price list, without a Sell plan, on December 27, 2026",
+      "status": "supported",
+      "evidence": "https://www.zendesk.com/pricing/sell/"
+    },
+    {
+      "id": "cap-z",
+      "claim": "Capsule connects with Zendesk, a premium integration from Starter",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/integrations/"
+    },
+    {
+      "id": "cop-z",
+      "claim": "Zendesk integration; view support tickets on related records",
+      "status": "supported",
+      "evidence": "https://www.copper.com/integrations/zendesk and https://www.copper.com/pricing"
+    },
+    {
+      "id": "zap-z",
+      "claim": "Zapier pairs for HubSpot and Salesforce with Zendesk",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/zendesk/integrations/hubspot and https://zapier.com/apps/zendesk/integrations/salesforce"
+    },
+    {
+      "id": "own-z",
+      "claim": "About 100 apps including Zendesk, on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "five",
+      "claim": "5 x $13 = $65; 5 x $20 = $100; 5 x $39 = $195; 5 x $18 = $90; 5 x $59 = $295; 5 x $100 = $500",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example",
+      "claim": "Karen, ten more seats, a ticket open nine days, deals above $50,000, the ten biggest customers",
+      "status": "example",
+      "evidence": "the example company"
+    }
+  ]
+}
