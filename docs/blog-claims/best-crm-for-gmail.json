@@ -1,0 +1,96 @@
+{
+  "evidence_scope": "Gmail and pricing pages of the 11 vendors and Google's Gmail limits page, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "omniscient",
+      "claim": "Gmail sync with up to a year of past emails; replies first; drafts; three privacy levels; $39 Basic and $69 Pro plus leads; extension for LinkedIn and company sites; 14-day trial",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/email-sync and https://tryomniscient.com/pricing and https://tryomniscient.com/product/chrome-extension"
+    },
+    {
+      "id": "streak",
+      "claim": "Built into Gmail; splits threads; warns when a teammate already contacted someone; free email tools with 50 mail merge sends a day; Pro $49, Pro+ $69 with automations; same plan for everyone",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing and https://www.streak.com/features"
+    },
+    {
+      "id": "copper",
+      "claim": "Chrome extension in Gmail and Calendar, Drive, Sheets, Recommended for Google Workspace; Basic $23 with 2,500 contacts; Professional $59; Business $99 with email series; bulk email uses Gmail limits",
+      "status": "supported",
+      "evidence": "https://www.copper.com/gmail-crm and https://www.copper.com/pricing"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Connects Gmail, logs emails and tracks opens; free for two users at $0; Professional from $100",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm/gmail and https://www.hubspot.com/products/sales"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "Gmail add-on side panel; separate Chrome profile advice; email sync from Growth with one account a user",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/pipedrive-gmail-add-on and https://support.pipedrive.com/en/article/email-sync"
+    },
+    {
+      "id": "attio",
+      "claim": "Creates records from email and calendar; Chrome extension for Gmail; Free $0 with three seats shares metadata only; Plus $40 then $35; Pro $100 then $79 with sequences",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/email-calendar/email-and-calendar-syncing and https://attio.com/apps and https://attio.com/pricing"
+    },
+    {
+      "id": "salesflare",
+      "claim": "Fills contacts from signatures; sidebar in Gmail and LinkedIn; Growth $29, Pro $49 with multi-step workflows and permissions",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing and https://salesflare.com"
+    },
+    {
+      "id": "nutshell",
+      "claim": "Browser extension in Gmail; sync on every plan; Foundation $13 with 100 open leads; Growth $25; Pro $42 with automation; templates from Gmail on Business $59",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "nimble",
+      "claim": "One plan at $29.90 a seat billed annually, 25,000 contacts, Prospector in Gmail, AI sequences, support by chat and email; email marketing $15 a month",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/"
+    },
+    {
+      "id": "folk",
+      "claim": "Gmail threads on contacts, send from Gmail address, folkX; Standard $24 with last 30 interactions; Premium $48",
+      "status": "supported",
+      "evidence": "https://www.folk.app/integrations/gmail and https://www.folk.app/pricing"
+    },
+    {
+      "id": "clarify",
+      "claim": "Gmail, Calendar and Meet capture, afternoon recap; Free $0 with 1,000 credits; Starter $40; Growth from $1,000",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/integrations/google-workspace and https://www.clarify.ai/pricing"
+    },
+    {
+      "id": "gmail",
+      "claim": "A Gmail account may be limited after more than 500 emails in a day; work accounts have their own limits",
+      "status": "supported",
+      "evidence": "https://support.google.com/mail/answer/22839"
+    },
+    {
+      "id": "five",
+      "claim": "5 seats: Omniscient 39 = $195; Nutshell 13 = $65 and 42 = $210; folk 24 = $120 and 48 = $240; Salesflare 29 = $145 and 49 = $245; Streak 49 = $245 and 69 = $345; Attio Plus 40 + 4 x 35 = $180, Pro 100 + 4 x 79 = $416; Copper 23 = $115 and 99 = $495",
+      "status": "math",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "example",
+      "claim": "60 open deals, 80 more seats in the screenshot and a 20 minute test are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 11 tools, read December 27, 2026",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md"
+    }
+  ]
+}

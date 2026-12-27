@@ -1,0 +1,8 @@
+[{"file":"five-people.svg","svgTitle":"Monthly cost for five Gmail users","desc":"Nutshell $65 for sync and $210 with automated follow-up, Copper $115 and $495, folk $120 and $240, Attio $180 and $416, Omniscient $195 plus leads for both, Salesflare $145 and $245, Streak $245 and $345.","type":"bars","label":"Five people, billed yearly","title":"Sync, and sync with automated follow-up","rows":[
+{"label":"Omniscient","logo":"tryomniscient.com","value":195,"display":"$195+, both","hero":true},
+{"label":"Nutshell","logo":"nutshell.com","value":210,"display":"$65 / $210"},
+{"label":"folk","logo":"folk.app","value":240,"display":"$120 / $240"},
+{"label":"Salesflare","logo":"salesflare.com","value":245,"display":"$145 / $245"},
+{"label":"Streak","logo":"streak.com","value":345,"display":"$245 / $345"},
+{"label":"Attio","logo":"attio.com","value":416,"display":"$180 / $416"},
+{"label":"Copper","logo":"copper.com","value":495,"display":"$115 / $495"}],"max":560,"foot":"First price: email sync. Second: automated follow-up, which the bar shows. + means leads cost extra."}]
