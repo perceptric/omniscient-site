@@ -1,0 +1,31 @@
+{
+  "evidence_scope": "Definition checked against Cognism's intent data guide; tryomniscient.com/product/prospecting; lists and results are worked examples",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "Intent data shows which accounts are actively researching relevant topics, products or services",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/intent-data"
+    },
+    {
+      "id": "example",
+      "claim": "A list of 200 companies with 20 on top, companies with 50 to 500 staff, a 3,000-person firm, a company with 12 employees",
+      "status": "example",
+      "evidence": "Sample sizes, worded as 'say you sell'"
+    },
+    {
+      "id": "test",
+      "claim": "9 meetings from 100 is more than twice 4 meetings from 100",
+      "status": "math",
+      "evidence": "9 / 4 = 2.25, worded as 'suppose'"
+    },
+    {
+      "id": "omniscient-visits",
+      "claim": "Omniscient shows companies that visited your site and job changes on saved leads",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/prospecting/ and https://tryomniscient.com/pricing/"
+    }
+  ]
+}
