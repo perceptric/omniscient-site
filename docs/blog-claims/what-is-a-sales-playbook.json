@@ -1,0 +1,31 @@
+{
+  "evidence_scope": "General definition; Salesforce sales enablement guide for context; tryomniscient.com ask-ai and skills pages; the trailer rental pages are worked examples",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "enablement",
+      "claim": "Sales enablement gives sellers the onboarding, training, coaching and content they need; a playbook is one of these materials",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/enablement/what-is-sales-enablement/"
+    },
+    {
+      "id": "example",
+      "claim": "A 20-second answer; 80 pages as too long; $80 cheaper, $60 less for the smaller trailer; 1 AM and 1:50 in the story",
+      "status": "example",
+      "evidence": "Sample playbook page; the text tells readers to use their own true story"
+    },
+    {
+      "id": "omniscient-ask",
+      "claim": "Ask what customers said and get answers with quotes and dates",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/"
+    },
+    {
+      "id": "omniscient-skills",
+      "claim": "Skills are written instructions that Otto follows",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/skills/"
+    }
+  ]
+}
