@@ -1,0 +1,156 @@
+{
+  "evidence_scope": "tryomniscient.com/pricing and the pricing or product pages of the ten other vendors, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "omni-prices",
+      "claim": "Basic $39 yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. Leads bought 50 at a time, shared by the team, unused ones stay. 14-day trial of Pro with 100 leads, no card. Free seats for non-sellers on Pro. About 100 apps",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "omni-five",
+      "claim": "5 x 39 = $195, 5 x 69 = $345",
+      "status": "math",
+      "evidence": "https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "example-week",
+      "claim": "In the example week, 20 inquiries at 10 minutes each are 200 minutes, more than three hours; the lead search for logistics companies in the Midwest with 200 to 1,000 employees is the prompt in the screenshot; 48,000 is the amount in the screenshot",
+      "status": "example",
+      "evidence": "Math: 20 x 10 = 200 minutes"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Free CRM for up to two users and 1,000 contacts with no expiration, Breeze Assistant included. Starter from $20 or $10 for new customers, Professional from $100, Enterprise from $150",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm and https://www.hubspot.com/products/sales"
+    },
+    {
+      "id": "hubspot-five",
+      "claim": "5 x 20 = $100, 5 x 100 = $500",
+      "status": "math",
+      "evidence": "https://www.hubspot.com/products/sales"
+    },
+    {
+      "id": "hubspot-credits",
+      "claim": "Unused HubSpot Credits expire each period; many agents run on credits",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing"
+    },
+    {
+      "id": "nutshell",
+      "claim": "Foundation $13 or $19, Growth $25 or $32, Pro $42 or $49, Business $59 or $67, Enterprise $79 or $89. AI outcomes 10 on Foundation, 40 on Pro; AI lead recaps and next steps on Pro; AI assists unlimited; chatbot on every plan; two-way SMS $16 a user; free live support, onboarding and migration; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "nutshell-math",
+      "claim": "5 x 13 = $65, 5 x 42 = $210, 42 + 16 = $58",
+      "status": "math",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "bigin",
+      "claim": "Bigin: simple CRM for small businesses moving from spreadsheets. Express has 3 team pipelines and 10 custom fields a module; Premier has writing assistant, record summary, reply assistant, CrossSell Genie, Churn Analyzer and 1,000 AI credits a month; payment links, QuickBooks, booking page, WhatsApp; a Bigin 360 plan",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
+    },
+    {
+      "id": "salesforce",
+      "claim": "Starter Suite $25 a user billed monthly or annually with Employee Agent, lead scoring, free Slack and guided onboarding; Pro Suite $100 billed annually, contract required; 30-day trial",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/small-business/pricing/"
+    },
+    {
+      "id": "salesforce-math",
+      "claim": "5 x 25 = $125; 100 / 25 = 4 times",
+      "status": "math",
+      "evidence": "https://www.salesforce.com/small-business/pricing/"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "AI import assistant, AI reports and card scanner on all four plans; AI email creation on Premium and Ultimate; some features in beta; account settings access needed to enable",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/pipedrive-ai"
+    },
+    {
+      "id": "pipedrive-mcp",
+      "claim": "Pipedrive connects to Claude and ChatGPT on every plan",
+      "status": "supported",
+      "evidence": "https://www.pipedrive.com/en/features/mcp-server"
+    },
+    {
+      "id": "freshsales",
+      "claim": "Growth $9, Pro $39, Enterprise $59 billed annually; contact scoring and deal insights on Pro, forecasting insights on Enterprise; Freddy AI Agent $49 per 100 sessions, 500 sessions once per account; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/"
+    },
+    {
+      "id": "freshsales-math",
+      "claim": "5 x 9 = $45, 5 x 39 = $195",
+      "status": "math",
+      "evidence": "https://www.freshworks.com/crm/pricing/"
+    },
+    {
+      "id": "monday",
+      "claim": "Basic $12 or $18, Standard $17 or $25, Pro $28 or $41; plans start from 3 users; 6,000 one-time AI credits; Basic 1,000 active contacts and deals; meeting prep agent, notetaker, lead sourcer and agent builder on Standard; no card for the trial",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "monday-math",
+      "claim": "5 x 17 = $85",
+      "status": "math",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "salesflare",
+      "claim": "Growth $29 or $39, Pro $49 or $64, Enterprise $99 or $124; 5 lead credits on Growth, 250 more a month for $39; multi-email workflows on Pro; captures contact data from emails and signatures and logs meetings and calls",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "salesflare-math",
+      "claim": "5 x 29 = $145",
+      "status": "math",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "clarify",
+      "claim": "Free with 1,000 credits and unlimited seats, Starter $40 yearly or $50 monthly with 5,000 credits, Growth from $1,000 billed annually with workflow automation; 30 credits a meeting summary; 1 campaign on Free; AI pauses at zero credits; optional spend cap",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing"
+    },
+    {
+      "id": "clarify-math",
+      "claim": "1,000 / 30 = about 33 meeting summaries",
+      "status": "math",
+      "evidence": "https://www.clarify.ai/pricing"
+    },
+    {
+      "id": "streak",
+      "claim": "Pro $49 or $59, Pro+ $69 or $89, Enterprise $129 or $159; 20 AI credits a user a month on Pro, pooled; most actions 1 credit; free plan has email tools only; 14-day trial of Pro+",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "streak-math",
+      "claim": "5 x 49 = $245, 5 x 20 = 100 credits",
+      "status": "math",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "read-date",
+      "claim": "Prices were read on December 27, 2026",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "count",
+      "claim": "The post covers 11 tools; HubSpot, Clarify and Streak list a free plan at $0",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing and https://www.hubspot.com/products/sales and https://www.streak.com/pricing"
+    }
+  ]
+}
