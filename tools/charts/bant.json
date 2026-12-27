@@ -1,0 +1,5 @@
+[{"file":"order.svg","svgTitle":"The order to ask BANT questions in","desc":"Need, then timeline, then authority, then budget.","type":"steps","label":"Same four letters, better order","title":"Start with the problem, end with the money","cols":4,"prefix":"Ask","items":[
+{"icon":"target","name":"Need","text":"What made you look into this now?"},
+{"icon":"calendar","name":"Timeline","text":"Is there a date it has to be done by?"},
+{"icon":"users","name":"Authority","text":"Who else will have an opinion?"},
+{"icon":"dollar","name":"Budget","text":"What do they expect it to cost?"}]}]
