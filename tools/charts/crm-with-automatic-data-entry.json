@@ -1,147 +1,379 @@
 [
- {
-  "file": "email-checks.svg",
-  "svgTitle": "Which emails become CRM data in Omniscient",
-  "desc": "A new email comes in or goes out. Bulk mail like a newsletter is skipped. Mail from a no reply or billing address is skipped. An address or domain on your do not track list is skipped. A personal address like gmail.com is left out. Someone new who wrote to you first is not added. Every other email is filed under the person, company and deal, and Otto reads the thread for facts, each with its quote. Personal addresses and new senders follow your sync settings, shown the way we suggest them, and emails with only your own team on them are skipped too.",
-  "type": "steps",
-  "label": "Which emails reach a record",
-  "title": "Five checks before an email is filed",
-  "cols": 1,
-  "items": [
-   {
-    "icon": "mail",
-    "name": "A new email comes in or goes out"
-   },
-   {
-    "icon": "inbox",
-    "name": "Bulk mail, like a newsletter?",
-    "out": "Skipped"
-   },
-   {
-    "icon": "x",
-    "name": "From a no reply or billing address?",
-    "out": "Skipped"
-   },
-   {
-    "icon": "lock",
-    "name": "On your do not track list?",
-    "out": "Skipped"
-   },
-   {
-    "icon": "user",
-    "name": "A personal address, like gmail.com?",
-    "out": "Left out"
-   },
-   {
-    "icon": "users",
-    "name": "Someone new who wrote to you first?",
-    "out": "Not added"
-   },
-   {
-    "icon": "check",
-    "name": "Filed under the person, company and deal",
-    "text": "Otto reads the thread for facts, each with its quote"
-   }
-  ],
-  "foot": "Each check passes to the next when the answer is no. Personal addresses and first emails from new people follow your sync settings, shown here the way we suggest them. Emails with only your own team on them are skipped too."
- },
- {
-  "file": "starting-prices.svg",
-  "svgTitle": "Starting price of the lowest paid seat",
-  "desc": "The lowest paid seat a month for eight CRMs with automatic data entry: HubSpot from $20, Copper $23 billed yearly, folk $24, Salesforce $25, Salesflare $29 billed yearly, Omniscient $39 billed yearly, Attio $40 for the workspace and first user billed yearly and Coffee $50. Day AI, Clarify, Affinity, Lightfield and Pipedrive are left out because they price per agent, per workspace, per year or through sales, or have no figure here.",
-  "type": "bars",
-  "label": "Starting prices",
-  "title": "Lowest paid seat, per month",
-  "rows": [
-   {
-    "label": "HubSpot",
-    "logo": "hubspot.com",
-    "value": 20,
-    "display": "$20"
-   },
-   {
-    "label": "Copper",
-    "logo": "copper.com",
-    "value": 23,
-    "display": "$23"
-   },
-   {
-    "label": "folk",
-    "logo": "folk.app",
-    "value": 24,
-    "display": "$24"
-   },
-   {
-    "label": "Salesforce",
-    "logo": "salesforce.com",
-    "value": 25,
-    "display": "$25"
-   },
-   {
-    "label": "Salesflare",
-    "logo": "salesflare.com",
-    "value": 29,
-    "display": "$29"
-   },
-   {
-    "label": "Omniscient",
-    "logo": "tryomniscient.com",
-    "value": 39,
-    "display": "$39"
-   },
-   {
-    "label": "Attio",
-    "logo": "attio.com",
-    "value": 40,
-    "display": "$40"
-   },
-   {
-    "label": "Coffee",
-    "logo": "coffee.ai",
-    "value": 50,
-    "display": "$50"
-   }
-  ],
-  "foot": "Lowest paid tier per seat or user. Billing terms vary; see each entry. Left out: Day AI (per agent), Clarify (per workspace), Affinity (per year), Lightfield (through sales) and Pipedrive."
- },
- {
-  "file": "what-fills.svg",
-  "svgTitle": "What Omniscient fills on its own and what waits for you",
-  "desc": "How Omniscient's agent Otto writes to records. Fills on its own: new people and companies by your sync settings, each email and meeting on the right record, call notes and facts with their quotes, company details from the company's own website when empty, amount and close date when empty and Otto is at least 85% sure, and fields set to Fill when empty on the same terms. Waits for you to accept or skip: every change of stage, a value that would replace one already there, a value Otto is less than 85% sure of, and a field value read from a private inbox. Left alone or dropped: a field a person typed stays as it is, and a field rule value under 60% sure or with no quote is dropped.",
-  "type": "compare",
-  "label": "What Otto may write",
-  "title": "Fills on its own, or waits for you",
-  "cols": [
-   {
-    "name": "Fills on its own",
-    "hero": true,
+  {
+    "file": "email-checks.svg",
+    "svgTitle": "Which emails become CRM data in Omniscient",
+    "desc": "A new email comes in or goes out. Bulk mail like a newsletter is skipped. Mail from a no reply or billing address is skipped. An address or domain on your do not track list is skipped. A personal address like gmail.com is left out. Someone new who wrote to you first is not added. Every other email is filed under the person, company and deal, and Otto reads the thread for facts, each with its quote. Personal addresses and new senders follow your sync settings, shown the way we suggest them, and emails with only your own team on them are skipped too.",
+    "type": "steps",
+    "label": "Which emails reach a record",
+    "title": "Five checks before an email is filed",
+    "cols": 1,
     "items": [
-     "New people and companies, by your sync settings",
-     "Each email and meeting, on the right record",
-     "Call notes, and facts with their quotes",
-     "Company details from its own website, when empty",
-     "Amount and close date, when empty and 85% sure",
-     "Fields set to Fill when empty, on the same terms"
+      {
+        "icon": "mail",
+        "name": "A new email comes in or goes out"
+      },
+      {
+        "icon": "inbox",
+        "name": "Bulk mail, like a newsletter?",
+        "out": "Skipped"
+      },
+      {
+        "icon": "x",
+        "name": "From a no reply or billing address?",
+        "out": "Skipped"
+      },
+      {
+        "icon": "lock",
+        "name": "On your do not track list?",
+        "out": "Skipped"
+      },
+      {
+        "icon": "user",
+        "name": "A personal address, like gmail.com?",
+        "out": "Left out"
+      },
+      {
+        "icon": "users",
+        "name": "Someone new who wrote to you first?",
+        "out": "Not added"
+      },
+      {
+        "icon": "check",
+        "name": "Filed under the person, company and deal",
+        "text": "Otto reads the thread for facts, each with its quote"
+      }
+    ],
+    "foot": "Each check passes to the next when the answer is no. Personal addresses and first emails from new people follow your sync settings, shown here the way we suggest them. Emails with only your own team on them are skipped too."
+  },
+  {
+    "file": "starting-prices.svg",
+    "svgTitle": "Starting price of the lowest paid seat",
+    "desc": "The lowest paid seat a month for eight CRMs with automatic data entry: HubSpot from $20, Copper $23 billed yearly, folk $24, Salesforce $25, Salesflare $29 billed yearly, Omniscient $39 billed yearly, Attio $40 for the workspace and first user billed yearly and Coffee $50. Day AI, Clarify, Affinity, Lightfield and Pipedrive are left out because they price per agent, per workspace, per year or through sales, or have no figure here.",
+    "type": "bars",
+    "label": "Starting prices",
+    "title": "Lowest paid seat, per month",
+    "rows": [
+      {
+        "label": "HubSpot",
+        "logo": "hubspot.com",
+        "value": 20,
+        "display": "$20"
+      },
+      {
+        "label": "Copper",
+        "logo": "copper.com",
+        "value": 23,
+        "display": "$23"
+      },
+      {
+        "label": "folk",
+        "logo": "folk.app",
+        "value": 24,
+        "display": "$24"
+      },
+      {
+        "label": "Salesforce",
+        "logo": "salesforce.com",
+        "value": 25,
+        "display": "$25"
+      },
+      {
+        "label": "Salesflare",
+        "logo": "salesflare.com",
+        "value": 29,
+        "display": "$29"
+      },
+      {
+        "label": "Omniscient",
+        "logo": "tryomniscient.com",
+        "value": 39,
+        "display": "$39"
+      },
+      {
+        "label": "Attio",
+        "logo": "attio.com",
+        "value": 40,
+        "display": "$40"
+      },
+      {
+        "label": "Coffee",
+        "logo": "coffee.ai",
+        "value": 50,
+        "display": "$50"
+      }
+    ],
+    "foot": "Lowest paid tier per seat or user. Billing terms vary; see each entry. Left out: Day AI (per agent), Clarify (per workspace), Affinity (per year), Lightfield (through sales) and Pipedrive."
+  },
+  {
+    "file": "what-fills.svg",
+    "svgTitle": "What Omniscient fills on its own and what waits for you",
+    "desc": "How Omniscient's agent Otto writes to records. Fills on its own: new people and companies by your sync settings, each email and meeting on the right record, call notes and facts with their quotes, company details from the company's own website when empty, amount and close date when empty and Otto is at least 85% sure, and fields set to Fill when empty on the same terms. Waits for you to accept or skip: every change of stage, a value that would replace one already there, a value Otto is less than 85% sure of, and a field value read from a private inbox. Left alone or dropped: a field a person typed stays as it is, and a field rule value under 60% sure or with no quote is dropped.",
+    "type": "compare",
+    "label": "What Otto may write",
+    "title": "Fills on its own, or waits for you",
+    "cols": [
+      {
+        "name": "Fills on its own",
+        "hero": true,
+        "items": [
+          "New people and companies, by your sync settings",
+          "Each email and meeting, on the right record",
+          "Call notes, and facts with their quotes",
+          "Company details from its own website, when empty",
+          "Amount and close date, when empty and 85% sure",
+          "Fields set to Fill when empty, on the same terms"
+        ]
+      },
+      {
+        "name": "Waits for you",
+        "items": [
+          "Every change of stage",
+          "A value that would replace one already there",
+          "A value Otto is less than 85% sure of",
+          "A field value from a private inbox"
+        ],
+        "sub": "Accept or skip each one"
+      },
+      {
+        "name": "Left alone or dropped",
+        "items": [
+          "A field a person typed stays as it is",
+          "A rule value under 60% sure, or with no quote"
+        ],
+        "mark": "dash"
+      }
     ]
-   },
-   {
-    "name": "Waits for you",
-    "items": [
-     "Every change of stage",
-     "A value that would replace one already there",
-     "A value Otto is less than 85% sure of",
-     "A field value from a private inbox"
+  },
+  {
+    "file": "what-each-fills-2027.svg",
+    "svgTitle": "What 13 CRMs fill in by themselves",
+    "desc": "What each CRM fills in. Omniscient: new people forms, WhatsApp, one click, emails and meetings yes, call notes from Pro, deal fields you approve, from Pro. Attio: new people yes, emails and meetings yes, call notes from Pro, deal fields if you build it. Clarify: new people yes, emails and meetings yes, call notes every plan, deal fields yes, uses credits. Day AI: new people yes, emails and meetings yes, call notes every plan, deal fields by your rules, from Professional. HubSpot: new people if you switch it on, emails and meetings known contacts, call notes from Starter, deal fields you choose, from Starter. Pipedrive: new people you add them, emails and meetings from Growth, call notes every plan, deal fields you approve, every plan. Lightfield: new people yes, emails and meetings yes, call notes capture seat, deal fields you approve. Salesflare: new people yes, emails and meetings yes, and phone calls, call notes no, deal fields no. Streak: new people you pick, emails and meetings yes, call notes from recordings, deal fields one click, uses credits. folk: new people from Google contacts, emails and meetings yes, call notes phone calls, deal fields aI fields. Copper: new people you approve, emails and meetings yes, call notes one click, deal fields no. Salesforce: new people yes, emails and meetings yes, call notes from Core, deal fields if you build it. Affinity: new people yes, emails and meetings yes, call notes from Scale, deal fields by rule, on Advanced.",
+    "type": "matrix",
+    "label": "Automatic data entry, December 2026",
+    "title": "What fills in by itself, and on which plan",
+    "labelWidth": 170,
+    "head": [
+      {
+        "name": "New people"
+      },
+      {
+        "name": "Emails, meetings"
+      },
+      {
+        "name": "Call notes"
+      },
+      {
+        "name": "Deal fields"
+      }
     ],
-    "sub": "Accept or skip each one"
-   },
-   {
-    "name": "Left alone or dropped",
-    "items": [
-     "A field a person typed stays as it is",
-     "A rule value under 60% sure, or with no quote"
+    "rows": [
+      {
+        "name": "Omniscient",
+        "logo": "tryomniscient.com",
+        "cells": [
+          "Forms, WhatsApp, one click",
+          true,
+          "From Pro",
+          "You approve, from Pro"
+        ],
+        "hero": true
+      },
+      {
+        "name": "Attio",
+        "logo": "attio.com",
+        "cells": [
+          true,
+          true,
+          "From Pro",
+          "If you build it"
+        ]
+      },
+      {
+        "name": "Clarify",
+        "logo": "clarify.ai",
+        "cells": [
+          true,
+          true,
+          "Every plan",
+          "Yes, uses credits"
+        ]
+      },
+      {
+        "name": "Day AI",
+        "logo": "day.ai",
+        "cells": [
+          true,
+          true,
+          "Every plan",
+          "By your rules, from Professional"
+        ]
+      },
+      {
+        "name": "HubSpot",
+        "logo": "hubspot.com",
+        "cells": [
+          "If you switch it on",
+          "Known contacts",
+          "From Starter",
+          "You choose, from Starter"
+        ]
+      },
+      {
+        "name": "Pipedrive",
+        "logo": "pipedrive.com",
+        "cells": [
+          "You add them",
+          "From Growth",
+          "Every plan",
+          "You approve, every plan"
+        ]
+      },
+      {
+        "name": "Lightfield",
+        "logo": "lightfield.com",
+        "cells": [
+          true,
+          true,
+          "Capture seat",
+          "You approve"
+        ]
+      },
+      {
+        "name": "Salesflare",
+        "logo": "salesflare.com",
+        "cells": [
+          true,
+          "Yes, and phone calls",
+          false,
+          false
+        ]
+      },
+      {
+        "name": "Streak",
+        "logo": "streak.com",
+        "cells": [
+          "You pick",
+          true,
+          "From recordings",
+          "One click, uses credits"
+        ]
+      },
+      {
+        "name": "folk",
+        "logo": "folk.app",
+        "cells": [
+          "From Google contacts",
+          true,
+          "Phone calls",
+          "AI fields"
+        ]
+      },
+      {
+        "name": "Copper",
+        "logo": "copper.com",
+        "cells": [
+          "You approve",
+          true,
+          "One click",
+          false
+        ]
+      },
+      {
+        "name": "Salesforce",
+        "logo": "salesforce.com",
+        "cells": [
+          true,
+          true,
+          "From Core",
+          "If you build it"
+        ]
+      },
+      {
+        "name": "Affinity",
+        "logo": "affinity.co",
+        "cells": [
+          true,
+          true,
+          "From Scale",
+          "By rule, on Advanced"
+        ]
+      }
     ],
-    "mark": "dash"
-   }
-  ]
- }
+    "foot": "From each company's own pages. A check means it works by default."
+  },
+  {
+    "file": "call-notes-bill-2027.svg",
+    "svgTitle": "Monthly bill for five people on the first paid plan with call notes",
+    "desc": "Monthly bill for five people, December 2026. Clarify Starter, whole company $40. Day AI, one Professional agent $60. HubSpot Starter $100. folk Standard, phone calls $120. Streak Pro $245. Omniscient Pro, before leads $345. Attio Pro $416. Affinity Scale $958. Salesforce Core $975.",
+    "type": "bars",
+    "label": "Five people, per month",
+    "title": "The first paid plan that covers call notes",
+    "rows": [
+      {
+        "label": "Clarify Starter, whole company",
+        "logo": "clarify.ai",
+        "value": 40,
+        "display": "$40",
+        "group": 1
+      },
+      {
+        "label": "Day AI, one Professional agent",
+        "logo": "day.ai",
+        "value": 60,
+        "display": "$60",
+        "group": 1
+      },
+      {
+        "label": "HubSpot Starter",
+        "logo": "hubspot.com",
+        "value": 100,
+        "display": "$100",
+        "group": 1
+      },
+      {
+        "label": "folk Standard, phone calls",
+        "logo": "folk.app",
+        "value": 120,
+        "display": "$120",
+        "group": 1
+      },
+      {
+        "label": "Streak Pro",
+        "logo": "streak.com",
+        "value": 245,
+        "display": "$245",
+        "group": 1
+      },
+      {
+        "label": "Omniscient Pro, before leads",
+        "logo": "tryomniscient.com",
+        "value": 345,
+        "display": "$345",
+        "group": 1,
+        "hero": true
+      },
+      {
+        "label": "Attio Pro",
+        "logo": "attio.com",
+        "value": 416,
+        "display": "$416",
+        "group": 1
+      },
+      {
+        "label": "Affinity Scale",
+        "logo": "affinity.co",
+        "value": 958,
+        "display": "$958",
+        "group": 1
+      },
+      {
+        "label": "Salesforce Core",
+        "logo": "salesforce.com",
+        "value": 975,
+        "display": "$975",
+        "group": 1
+      }
+    ],
+    "foot": "Yearly billing where offered. Affinity is $2,300 a person a year, divided by 12. Clarify includes 5,000 credits."
+  }
 ]
