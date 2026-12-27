@@ -1,0 +1,7 @@
+[{"file":"noise.svg","svgTitle":"Slack messages a week from the CRM","desc":"290 messages a week when every change is sent to Slack, made up of 140 contact updates, 90 notes and 60 stage changes. 16 a week with three chosen alerts.","type":"bars","label":"Slack messages a week, team of five","title":"Everything, or the three that matter","rows":[
+{"label":"Contact updates","value":140,"display":"140","group":"Send everything: 290"},
+{"label":"Notes added","value":90,"display":"90","group":"Send everything: 290"},
+{"label":"Stage changes","value":60,"display":"60","group":"Send everything: 290"},
+{"label":"New leads","value":9,"display":"9","hero":true,"group":"Send three alerts: 16"},
+{"label":"Quiet quotes","value":4,"display":"4","hero":true,"group":"Send three alerts: 16"},
+{"label":"Big deals closed","value":3,"display":"3","hero":true,"group":"Send three alerts: 16"}],"max":140}]
