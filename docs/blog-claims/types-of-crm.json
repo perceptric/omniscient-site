@@ -1,0 +1,25 @@
+{
+  "evidence_scope": "Types checked against Salesforce's types of CRM guide; tryomniscient.com home, outreach, workflows and ask-ai pages; the chair rental company is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "types",
+      "claim": "There are four types of CRM software: operational, analytical, collaborative and strategic; strategic focuses on long-term customer relationships",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/crm/types-of-crm/"
+    },
+    {
+      "id": "example",
+      "claim": "200 chairs for a wedding; 400 orders in two years; hotels are 15% of customers and 40% of the money; 25 customers",
+      "status": "example",
+      "evidence": "Sample rental company"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Deals, outreach, workflows, answers with quotes, shared history logged automatically",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/ and https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/product/workflows/ and https://tryomniscient.com/product/ask-ai/"
+    }
+  ]
+}
