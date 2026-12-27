@@ -58,7 +58,7 @@
     },
     {
       "id": "math",
-      "claim": "Four reps: Omniscient 4 x 39 = $156 plus 1,000 x $0.04 = $40, together $196; Close 4 x 99 = $396; Apollo 4 x 49 = $196, 4 x 79 = $316; Attio Pro 100 + 3 x 79 = $337; HubSpot 4 x 100 = $400; Freshsales 4 x 39 = $156; monday 4 x 28 = $112; folk 4 x 48 = $192; 700 x 4 in 100 = 28",
+      "claim": "Four reps: Omniscient 4 x 39 = $156 plus 1,000 x $0.04 = $40, together $196; Close 4 x 99 = $396; Apollo 4 x 49 = $196, 4 x 79 = $316; Attio Pro 100 + 3 x 79 = $337; HubSpot 4 x 100 = $400; Freshsales 4 x 39 = $156; monday sells a pack of 5: 5 x 28 = $140; folk 4 x 48 = $192; 700 x 4 in 100 = 28",
       "status": "math",
       "evidence": "docs/blog-prices.md"
     },
@@ -73,6 +73,12 @@
       "claim": "The list covers 9 tools",
       "status": "supported",
       "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "monday-packs",
+      "status": "supported",
+      "claim": "monday CRM seats are sold in packs of 3, 5, 10, 15, 20, 25, 30 and 40",
+      "evidence": "https://monday.com/crm/pricing"
     }
   ]
 }

@@ -89,7 +89,7 @@ Phone, email, sequences and scoring in one plan, at a price that lets you hire a
 
 Better at organizing than at reaching out, though Pro has sequences. Choose it if your outbound ends in a project.
 
-**Four reps:** [$112 a month on Pro](https://monday.com/crm/pricing), plus leads.
+**Four reps:** [$140 a month on Pro](https://monday.com/crm/pricing), plus leads. Seats come in packs, so you'd buy five.
 
 ### 9. folk
 
@@ -108,7 +108,7 @@ Attio | attio.com | Building your own system | No | [$337/month](https://attio.c
 HubSpot | hubspot.com | Outbound next to inbound | Credits | [$400/month](https://www.hubspot.com/products/sales)
 Pipedrive | pipedrive.com | A clear pipeline | On Premium | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Freshsales | freshsales.io | Everything on a budget | No | [$156/month](https://www.freshworks.com/crm/pricing/)
-monday CRM | monday.com | Sales that become projects | No | [$112/month](https://monday.com/crm/pricing)
+monday CRM | monday.com | Sales that become projects | No | [$140/month for 5 seats](https://monday.com/crm/pricing)
 folk | folk.app | Small, careful lists | Finds emails | [$192/month](https://www.folk.app/pricing)
 ```
 
