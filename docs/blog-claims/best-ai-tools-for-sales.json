@@ -1,0 +1,102 @@
+{
+  "evidence_scope": "Product and pricing pages of the 13 tools, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "claude-plans",
+      "claim": "Free; Pro $17 a month with a yearly payment of $200 or $20 monthly; Max from $100",
+      "status": "supported",
+      "evidence": "https://claude.com/pricing"
+    },
+    {
+      "id": "apollo-plans",
+      "claim": "Free $0 with no time limit, sending from Gmail only; Basic $49 a seat billed yearly; Professional $79 with AI, call recording and CRM links; everyone on the same plan; unused credits expire; 240M+ (240 million) contacts and 30M+ accounts; agents research, build lists, write outreach, follow up and book meetings, asking at key moments; works inside Claude and ChatGPT",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing, https://www.apollo.io/ and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "lusha-plans",
+      "claim": "Free 40 credits a month; Starter $37.45 a month billed yearly ($49.90 monthly) with 400 credits; Pro $52.45 ($69.90) with 600; Premium $299.95 ($399.90) with 3,400 (3400); priced by credits; 515M+ contacts and 29M+ companies; each email has a confidence score and date; MCP",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/ and https://www.lusha.com/"
+    },
+    {
+      "id": "clay-plans",
+      "claim": "Free with up to 200 rows a table, Launch from $185 a month, Growth from $495 a month with CRM sync, Enterprise custom; unlimited seats; 150+ data partners; Claygent agents with a reasoning trace; unused credits; Data Credits and Actions",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing and https://www.clay.com/claygent"
+    },
+    {
+      "id": "granola-plans",
+      "claim": "Basic $0 with limited meeting history; Business $14 a user a month; Enterprise from $35; bot-free, records device audio; works with any meeting app; startups get 12 months of Business free",
+      "status": "supported",
+      "evidence": "https://www.granola.ai/pricing"
+    },
+    {
+      "id": "fireflies-plans",
+      "claim": "Free $0; Pro $10 a seat billed yearly or $18 monthly with unlimited transcription; Business $19 or $29 with video recording and unlimited storage; Enterprise $39 yearly",
+      "status": "supported",
+      "evidence": "https://fireflies.ai/pricing"
+    },
+    {
+      "id": "gong-plans",
+      "claim": "No prices on the page; licenses per user plus a platform fee by number of users; captures calls, emails, meetings; agents for pipeline review, coaching, deal risk; forecasting; 5,000+ revenue teams",
+      "status": "supported",
+      "evidence": "https://www.gong.io/pricing and https://www.gong.io/platform"
+    },
+    {
+      "id": "mixmax-plans",
+      "claim": "Free for 50 recipients a month; $29 a user for 100, $89 for 1,500, $129 for 3,000, billed yearly; all features on every paid plan; 14-day trial; Gmail",
+      "status": "supported",
+      "evidence": "https://www.mixmax.com/pricing"
+    },
+    {
+      "id": "lemlist-plans",
+      "claim": "Email $55 a month billed yearly or $69 monthly with unlimited users and 50,000 emails; Multichannel $87 a user billed yearly or $109 monthly; Enterprise custom; 650M+ database; email, LinkedIn, calls, WhatsApp, SMS; Parallel Dialer calls up to 5 leads at once; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.lemlist.com/pricing and https://www.lemlist.com/"
+    },
+    {
+      "id": "calendly-plans",
+      "claim": "Free; Standard $10 a seat a month billed yearly; Teams $16; Enterprise from $15k a year; reminders and confirmations; Notetaker",
+      "status": "supported",
+      "evidence": "https://calendly.com/pricing"
+    },
+    {
+      "id": "notion-plans",
+      "claim": "Free $0; Plus $10 a seat; Business $20 a seat with Notion Agent and 1,500 credits, meeting notes; Custom Agents",
+      "status": "supported",
+      "evidence": "https://www.notion.com/pricing and https://www.notion.com/product/ai"
+    },
+    {
+      "id": "zapier-plans",
+      "claim": "Free 100 tasks a month; Professional from $19.99 a month billed yearly with 750 tasks; Team $69 with 2,000 tasks; 10,000+ apps",
+      "status": "supported",
+      "evidence": "https://zapier.com/pricing"
+    },
+    {
+      "id": "cal",
+      "claim": "Reminders and confirmations; Notetaker sold as an add-on; one event type on Free, unlimited from Standard",
+      "status": "supported",
+      "evidence": "https://calendly.com/pricing"
+    },
+    {
+      "id": "gong2",
+      "claim": "Coaching based on real calls",
+      "status": "supported",
+      "evidence": "https://www.gong.io/platform"
+    },
+    {
+      "id": "example",
+      "claim": "Lena, Bram, 14 tabs, 200 websites, 300 strangers, times of day 8:30, 9:15, 10:00, 11:30, 4:00, 5:40; the list covers 13 tools, 30 people",
+      "status": "example",
+      "evidence": "the example day"
+    }
+  ]
+}
