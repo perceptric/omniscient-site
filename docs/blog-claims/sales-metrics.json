@@ -1,0 +1,61 @@
+{
+  "evidence_scope": "Formulas checked against Cognism's sales KPI guide and sales terms; tryomniscient.com pages; the water cooler company's quarter is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "Sales KPIs measure performance: pipeline coverage, win rate, sales cycle, CAC, churn",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/b2b-sales-kpis"
+    },
+    {
+      "id": "formulas",
+      "claim": "CAC is spend divided by new customers; churn is customers lost divided by customers at the start",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/sales-terms"
+    },
+    {
+      "id": "quarter",
+      "claim": "200 leads, 50 opportunities, 15 won, 25 lost, 10 open, $90,000 sales, $100,000 target, $27,000 spent; 40 site visits, 38 quotes; 60% attainment and 30% win rate as cases; 15 metrics; 100 dials",
+      "status": "example",
+      "evidence": "Sample quarter for a water cooler company; 15 + 25 + 10 = 50"
+    },
+    {
+      "id": "sums",
+      "claim": "$90,000 / $100,000 = 90%; $90,000 / 15 = $6,000; 50 / 200 = 25%; 15 / 40 = 37.5%; 15 / 50 = 30%; $27,000 / 15 = $1,800; 6 / 120 = 5%; 10 x $6,000 = $60,000; 0.6 coverage",
+      "status": "math",
+      "evidence": "From the sample quarter"
+    },
+    {
+      "id": "cycle",
+      "claim": "20 + 30 + 35 + 45 + 70 = 200 days, / 5 = 40",
+      "status": "math",
+      "evidence": "Sample deals"
+    },
+    {
+      "id": "goal",
+      "claim": "$108,000 / $6,000 = 18 deals; 18 / 40 = 45%; $108,000 / 15 = $7,200",
+      "status": "math",
+      "evidence": "From the sample quarter"
+    },
+    {
+      "id": "average",
+      "claim": "($60,000 + 9 x $2,000) / 10 = $78,000 / 10 = $7,800",
+      "status": "math",
+      "evidence": "Sample deals"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Calls saved with notes, stage and amount suggested for approval; ask questions in plain words",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/product/ask-ai/"
+    },
+    {
+      "id": "numbering",
+      "claim": "List numbers 10, 11, 12, 13, 14, 15",
+      "status": "math",
+      "evidence": "Count of the metrics in the list: 11, 12, 13, 14"
+    }
+  ]
+}
