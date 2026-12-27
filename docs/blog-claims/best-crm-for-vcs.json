@@ -1,0 +1,90 @@
+{
+  "evidence_scope": "Vendors' pricing and product pages, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "affinity",
+      "claim": "Essential $2,000, Scale $2,300 and Advanced $2,700 a user a year, about $167 a month on Essential; contract minimum; automatic email and calendar capture; relationship scores; notetaker and AI chat, Gmail and Outlook add-ins and mobile app from Scale; workflow automation and PitchBook from Advanced; made for private capital",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing"
+    },
+    {
+      "id": "attio",
+      "claim": "Free at $0 for 3 seats and 50,000 records with email and calendar sync, subject lines and metadata shared; Plus $40 with one seat then $35, up to 10 seats; Pro $100 with one seat then $79, with sequences, call intelligence and custom objects; Ultra $1,000; MCP on every plan; 80% off annual Pro in year one for qualifying startups; 14-day trial of Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Basic $39, Pro $69 and Enterprise $339 a seat a month yearly; leads $0.04, $0.03 and $0.02; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Basic; call notes, briefs, follow-up drafts, deal updates, forecast, skills and free seats for non-sellers on Pro; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 300 leads, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "folk",
+      "claim": "Standard $24 and Premium $48 a user yearly, Enterprise from $80; deals, sequences, dashboards and API from Premium; last 30 interactions on Standard; email, calendar and WhatsApp sync; folkX extension saves from LinkedIn and Gmail; unlimited contacts; MCP on every plan; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "streak",
+      "claim": "Free Gmail tools with no pipelines and 50 mail merge sends a day; Pro $49; Pro+ $69 with automations and integrations; Enterprise $129; everyone on one plan; unlimited pipelines on paid plans; MCP on paid plans; 20 AI credits on Pro and 150 on Pro+",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "copper",
+      "claim": "Basic $23 with 2,500 contacts and no won or lost tracking; Professional $59 with 15,000 contacts, automation and reports; Business $99 with email series and unlimited contacts; works inside Gmail and Google Calendar; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "salesforce",
+      "claim": "Free Suite $0; Starter Suite $25 with sales, service, marketing and Slack, monthly or yearly; Pro Suite $100 with quotes and forecasting; Core $195; 30-day trial",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional from $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales"
+    },
+    {
+      "id": "twenty",
+      "claim": "Open source; self-hosted Pro free; cloud Pro $9, Organization $19, Enterprise $39",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "af-vc",
+      "claim": "Affinity logs activity, relationships and deal history once email and calendar connect; its agents find founder introductions and draft memos",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/solutions/venture-capital"
+    },
+    {
+      "id": "fa-tw",
+      "claim": "Twenty cloud Pro includes about 100 AI tasks a week per member; AI agents and email sync from Pro; an MCP server on every cloud workspace",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "math",
+      "claim": "Five people, 12 months: Affinity 5 x 2,000 = $10,000, 5 x 2,700 = $13,500; Attio Plus (40 + 4 x 35) x 12 = $2,160 is $180 x 12, Pro (100 + 4 x 79) x 12 = $4,992; Omniscient 5 x 69 x 12 = $4,140; folk 5 x 48 x 12 = $2,880, 24 x 12 = $288; Streak 5 x 49 x 12 = $2,940; Copper 5 x 59 x 12 = $3,540; Salesforce 5 x 100 x 12 = $6,000; HubSpot 5 x 20 x 12 = $1,200; Twenty 5 x 9 x 12 = $540",
+      "status": "math",
+      "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "example",
+      "claim": "The seed fund with 1,400 companies a year, 18 months, 900 applications, 40 people, 20 people and 30 introducers are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 9 tools",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md"
+    }
+  ]
+}
