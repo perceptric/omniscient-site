@@ -1,0 +1,102 @@
+{
+  "evidence_scope": "Vendor HIPAA pages of Less Annoying CRM, HubSpot, Zoho, monday.com and HighLevel, Salesforce Health Cloud pricing, Nutshell's healthcare page and the CRM pricing pages, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "lacrm-plans",
+      "claim": "One plan: $15 a user a month plus tax. 30-day trial, no card. Free phone and email support. HIPAA-compliant with a BAA",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/pricing"
+    },
+    {
+      "id": "nutshell-plans",
+      "claim": "Foundation $13 a user billed yearly or $19 monthly, Growth $25 or $32, Pro $42 or $49, Business $59 or $67, Enterprise $79 or $89. 100 open leads on Foundation. Sales automation from Pro. 1,000 marketing contacts cost $25 a month. 14-day trial, no card. Free live support",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "hubspot-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "zoho-plans",
+      "claim": "Free ($0) for up to 3 users and 5,000 records. Cadences and forecasting from Standard. Zoho's AI agents and call transcription from Professional. 10 custom fields a module on Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "monday-plans",
+      "claim": "Basic $12 a seat billed yearly or $18 monthly, Standard $17 or $25, Pro $28 or $41, seats sold in packs of 3, 5, 10, 15 and up. 1,000 active contacts and deals on Basic, 10,000 on Standard. Sequences and mass email from Pro. 250 automations a month on Standard, 25,000 on Pro. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "highlevel-plans",
+      "claim": "Starter $97 a month, Unlimited $297, Agency Pro $497, not per person. One conversation stream for SMS, Messenger, Instagram DM, WhatsApp and live chat; social planner. 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.gohighlevel.com/pricing and https://www.gohighlevel.com/"
+    },
+    {
+      "id": "lacrm-h",
+      "claim": "BAA included at $15 a user, no upgrade tier; PHI only in the fields listed in the BAA; HubSpot and monday CRM only offer HIPAA on Enterprise",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/hipaa"
+    },
+    {
+      "id": "hs-h",
+      "claim": "Sensitive data and HIPAA setting on Enterprise plans",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-security/store-sensitive-data"
+    },
+    {
+      "id": "zoho-h",
+      "claim": "BAA template on request; health information fields encrypted",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/hipaa.html"
+    },
+    {
+      "id": "monday-h",
+      "claim": "HIPAA on the Enterprise plan with the feature enabled and a BAA",
+      "status": "supported",
+      "evidence": "https://monday.com/l/privacy/hipaa-baa/"
+    },
+    {
+      "id": "hl-h",
+      "claim": "HIPAA compliance costs $297 a month on top of the plan; works with the HIPAA module enabled and a BAA signed; $97 + $297 = $394",
+      "status": "supported",
+      "evidence": "https://www.gohighlevel.com/pricing and https://www.gohighlevel.com/hipaa"
+    },
+    {
+      "id": "nut-h",
+      "claim": "Referral pipelines, encryption, role-based access, SOC 2 Type II; email and SMS campaigns",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/industries/healthcare"
+    },
+    {
+      "id": "sf-h",
+      "claim": "Health Cloud Sales & Service Core $350, Advanced $525, Sales & Service Max $725 a user a month billed annually; clinical and insurance data models",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/healthcare/cloud/pricing/"
+    },
+    {
+      "id": "six",
+      "claim": "6 x $15 = $90; 6 x $25 = $150; 6 x $20 = $120; 6 x $150 = $900; 6 x $350 = $2,100; 6 x $69 = $414; monday CRM packs: 10 x $12 = $120",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example",
+      "claim": "Dr. Osei who sends 3 a month, twenty referrers, three visits a week, forty doctors",
+      "status": "example",
+      "evidence": "a sample clinic and our own suggestion"
+    }
+  ]
+}
