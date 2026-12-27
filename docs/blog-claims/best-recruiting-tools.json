@@ -1,0 +1,72 @@
+{
+  "evidence_scope": "Product and pricing pages of LinkedIn, Zoho Recruit, folk, Calendly, Notion, Granola and Omniscient, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "calendly-plans",
+      "claim": "Free; Standard $10 a seat a month billed yearly; Teams $16; Enterprise from $15k a year; reminders and confirmations; Notetaker",
+      "status": "supported",
+      "evidence": "https://calendly.com/pricing"
+    },
+    {
+      "id": "notion-plans",
+      "claim": "Free $0; Plus $10 a seat; Business $20 a seat with Notion Agent and 1,500 credits, meeting notes; Custom Agents",
+      "status": "supported",
+      "evidence": "https://www.notion.com/pricing and https://www.notion.com/product/ai"
+    },
+    {
+      "id": "granola-plans",
+      "claim": "Basic $0 with limited meeting history; Business $14 a user a month; Enterprise from $35; bot-free, records device audio; works with any meeting app; startups get 12 months of Business free",
+      "status": "supported",
+      "evidence": "https://www.granola.ai/pricing"
+    },
+    {
+      "id": "folk-plans",
+      "claim": "Standard $24 a user billed yearly or $30 monthly, Premium $48 or $60, Enterprise from $80. 14-day trial, no card. Sequences, deals, API and Zapier start on Premium. Standard shows the last 30 interactions per contact",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "lr",
+      "claim": "150 InMails a month, 40+ filters, 1B+ professionals, Hiring Assistant",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/hire/recruiter and https://business.linkedin.com/hire/hiring-assistant"
+    },
+    {
+      "id": "lrl",
+      "claim": "20+ filters, 30 InMails a month, 1st to 3rd degree network, daily recommendations, occasional hiring",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/hire/recruiter-lite"
+    },
+    {
+      "id": "zr",
+      "claim": "75+ job boards, versions for staffing agencies and corporate HR, AI matching on Professional, 15-day trial then the free plan ($0)",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/recruit/ and https://www.zoho.com/recruit/pricing.html"
+    },
+    {
+      "id": "cr",
+      "claim": "Interview scheduling, reminders, links to applicant tracking systems",
+      "status": "supported",
+      "evidence": "https://calendly.com/solutions/recruiting"
+    },
+    {
+      "id": "own",
+      "claim": "Finds companies by description, checks emails, follows up",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/find-leads/"
+    },
+    {
+      "id": "example",
+      "claim": "Ten hires a year, Dana in Dayton at $84,000, 8:40 on a Tuesday, days 1, 3, 6, 8, 10 and 12, fifteen minutes, 50 profiles, six messages a week",
+      "status": "example",
+      "evidence": "the example hire"
+    }
+  ]
+}
