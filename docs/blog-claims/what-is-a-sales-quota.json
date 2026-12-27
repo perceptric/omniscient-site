@@ -1,0 +1,55 @@
+{
+  "evidence_scope": "Definition and types checked against Salesforce's and Cognism's quota guides; tryomniscient.com/product/meetings; the film equipment hire company is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "A sales quota is a measurable goal sellers are expected to hit in a period, by revenue, volume, activity, profit or a mix",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/sales-quotas/ and https://www.cognism.com/blog/sales-quota"
+    },
+    {
+      "id": "types",
+      "claim": "$100,000 a quarter, 12 contracts, $40,000 margin, 15 meetings, $80,000 plus 5 customers; add 20%",
+      "status": "example",
+      "evidence": "Sample quotas"
+    },
+    {
+      "id": "top",
+      "claim": "$1,200,000 / 4 = $300,000; - $75,000 repeat = $225,000",
+      "status": "math",
+      "evidence": "Sample company"
+    },
+    {
+      "id": "bottom",
+      "claim": "20 opportunities x 30% = 6; 6 x $11,000 = $66,000; x 3 = $198,000; $225,000 - $198,000 = $27,000",
+      "status": "math",
+      "evidence": "Sample team"
+    },
+    {
+      "id": "gap",
+      "claim": "8 x 30% = 2.4; 2.4 x $11,000 = $26,400, around $26,000",
+      "status": "math",
+      "evidence": "Sample plan"
+    },
+    {
+      "id": "split",
+      "claim": "$225,000 / 3 = $75,000; $95,000 + $80,000 + $50,000 = $225,000; 7 of 21 opportunities won",
+      "status": "math",
+      "evidence": "Sample split"
+    },
+    {
+      "id": "behavior",
+      "claim": "Plan spending on $200,000; a 40% discount; pay at 100%; someone at 60%",
+      "status": "example",
+      "evidence": "Sample cases"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Stage and amount are suggested from calls for approval",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    }
+  ]
+}
