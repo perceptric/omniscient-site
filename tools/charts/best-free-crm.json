@@ -1,0 +1,9 @@
+[{"file":"four-people.svg","svgTitle":"Monthly bill for four people on the first paid plan","desc":"Freshsales $36, Twenty $36, Clarify $40, Capsule $72, HubSpot $80, Salesforce $100, Attio $145 and Apollo $196.","type":"bars","label":"Four people, billed yearly","title":"The bill after the free plan","rows":[
+{"label":"Freshsales Growth","logo":"freshsales.io","value":36,"display":"$36"},
+{"label":"Twenty Pro","logo":"twenty.com","value":36,"display":"$36"},
+{"label":"Clarify Starter","logo":"clarify.ai","value":40,"display":"$40","hero":true},
+{"label":"Capsule Starter","logo":"capsulecrm.com","value":72,"display":"$72"},
+{"label":"HubSpot Starter","logo":"hubspot.com","value":80,"display":"$80"},
+{"label":"Salesforce Starter","logo":"salesforce.com","value":100,"display":"$100"},
+{"label":"Attio Plus","logo":"attio.com","value":145,"display":"$145"},
+{"label":"Apollo Basic","logo":"apollo.io","value":196,"display":"$196"}],"foot":"Clarify charges for the workspace, so the bill doesn't change with the team."}]

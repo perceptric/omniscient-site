@@ -1,0 +1,96 @@
+{
+  "evidence_scope": "Pricing and free plan pages of the 11 vendors and Omniscient, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "hubspot",
+      "claim": "Free with no expiry for two users and 1,000 contacts, with contact management, deal pipelines, dashboard and Breeze assistant; Starter from $20 a seat, lower for new customers",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm and https://www.hubspot.com/products/sales"
+    },
+    {
+      "id": "zoho",
+      "claim": "Free forever for three users, 5,000 records, 50 individual emails a user a day, web forms, workflow automation, no forced upgrade; inbox integration from Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/free-crm.html and https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "attio",
+      "claim": "Free for three seats, 50,000 records, email and calendar sync with metadata sharing, enrichment, workflows; Plus $40 with one seat then $35",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "clarify",
+      "claim": "Free with unlimited seats, 1,000 credits a month, 30 credits a meeting summary, 20,000 records, 1 campaign, call recorder; Starter $40 a month",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing"
+    },
+    {
+      "id": "bigin",
+      "claim": "Free for a single user, 500 records across pipelines, contacts, activities and notes, three automations, booking page, built-in phone, web forms, card scanner",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
+    },
+    {
+      "id": "capsule",
+      "claim": "Free for two users with 250 contacts and one pipeline; Starter $18; Growth $36 with email sync",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/"
+    },
+    {
+      "id": "apollo",
+      "claim": "Free plan with no time limit; credits reset monthly; Gmail only for sending; Basic $49 a seat; same plan for everyone",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing"
+    },
+    {
+      "id": "freshsales",
+      "claim": "Comparison page lists a free plan for up to three users; Growth $9",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing-compare/ and https://www.freshworks.com/crm/pricing/"
+    },
+    {
+      "id": "salesforce",
+      "claim": "Free Suite $0 with Gmail and Outlook integration, no mobile app, quotes or Flow Builder; Starter Suite $25",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "brevo",
+      "claim": "Free forever with no card; custom sales pipeline on the free plan; Starter $9 a month from 5,000 emails",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/ and https://www.brevo.com/products/sales-platform/"
+    },
+    {
+      "id": "twenty",
+      "claim": "Self-hosted Pro is free; cloud Pro $9 a user",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "omniscient",
+      "claim": "No free plan; 14-day trial with 100 leads, no card; Basic $39 plus $0.04 a lead",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "bills",
+      "claim": "3 people: HubSpot 3 x 20 = $60; Attio 40 + 2 x 35 = $110; Capsule 3 x 18 = $54. 4 people: Freshsales 4 x 9 = $36; Twenty 4 x 9 = $36; Capsule 4 x 18 = $72; HubSpot 4 x 20 = $80; Salesforce 4 x 25 = $100; Attio 40 + 3 x 35 = $145; Apollo 4 x 49 = $196. 1,000 credits / 30 = 33 summaries",
+      "status": "math",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "example",
+      "claim": "The plant company with 180 contacts and 20 open quotes, contact 251, 100 customers and 30 customers are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 11 free CRMs; 100% free question in the FAQ",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md"
+    }
+  ]
+}
