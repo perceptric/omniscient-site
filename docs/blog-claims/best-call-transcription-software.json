@@ -1,0 +1,108 @@
+{
+  "evidence_scope": "Product and pricing pages of Quo, Dialpad, Aircall, Close, Fireflies, Otter, Granola and tl;dv, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "quo-plans",
+      "claim": "Starter $15 a user billed yearly, Business $23 with AI call summaries and transcripts, Scale $35; one number per user; calls and texts to US and Canada; 7-day trial; Sona AI answers calls",
+      "status": "supported",
+      "evidence": "https://www.quo.com/pricing"
+    },
+    {
+      "id": "dialpad-plans",
+      "claim": "Connect Standard $15 a user billed yearly, Pro $25; Sell $39, $59, $79 with AI transcripts, recording, CRM integrations; AI transcripts and recaps",
+      "status": "supported",
+      "evidence": "https://www.dialpad.com/pricing/"
+    },
+    {
+      "id": "aircall-plans",
+      "claim": "Essentials $30 a license billed yearly with recordings and AI transcripts; Professional $50 with Power Dialer and AI summaries; 3 licenses minimum; extra number $6",
+      "status": "supported",
+      "evidence": "https://aircall.io/pricing/"
+    },
+    {
+      "id": "close-plans",
+      "claim": "Solo $9 a month billed yearly or $19 monthly for 1 user, Essentials $35 or $49 a user, Growth $99 or $109, Scale $139 or $149. Calls, texts and numbers billed on top. Workflows and Power Dialer from Growth. Call Assistant $50 a month plus $0.02 a minute. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "fireflies-plans",
+      "claim": "Free $0; Pro $10 a seat billed yearly or $18 monthly with unlimited transcription; Business $19 or $29 with video recording and unlimited storage; Enterprise $39 yearly",
+      "status": "supported",
+      "evidence": "https://fireflies.ai/pricing"
+    },
+    {
+      "id": "otter-plans",
+      "claim": "Free 300 minutes a month; Pro $16.99 monthly with 1,200 (1200) minutes, less yearly; Business $30 monthly; iOS and Android apps; MCP",
+      "status": "supported",
+      "evidence": "https://otter.ai/pricing"
+    },
+    {
+      "id": "granola-plans",
+      "claim": "Basic $0 with limited meeting history; Business $14 a user a month; Enterprise from $35; bot-free, records device audio; works with any meeting app; startups get 12 months of Business free",
+      "status": "supported",
+      "evidence": "https://www.granola.ai/pricing"
+    },
+    {
+      "id": "quo2",
+      "claim": "AI call summaries and transcripts and auto call recording from Business $23; formerly OpenPhone",
+      "status": "supported",
+      "evidence": "https://www.quo.com/pricing"
+    },
+    {
+      "id": "dia2",
+      "claim": "Real-time transcription and AI Recaps in Dialpad Connect; recording and CRM integrations on Sell; desktops, phones, desk phones",
+      "status": "supported",
+      "evidence": "https://www.dialpad.com/pricing/"
+    },
+    {
+      "id": "air2",
+      "claim": "Recordings and AI transcripts on Essentials, summaries on Professional",
+      "status": "supported",
+      "evidence": "https://aircall.io/pricing/"
+    },
+    {
+      "id": "clo3",
+      "claim": "Call Assistant $50 a month plus $0.02 (two cents) a minute",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "fir2",
+      "claim": "100+ languages, uploads of audio and video",
+      "status": "supported",
+      "evidence": "https://fireflies.ai/pricing"
+    },
+    {
+      "id": "ott2",
+      "claim": "300 minutes free, 3 lifetime file imports on the free plan",
+      "status": "supported",
+      "evidence": "https://otter.ai/pricing"
+    },
+    {
+      "id": "tld",
+      "claim": "Bot or no bot, in-person recording in the mobile app, works offline; free start",
+      "status": "supported",
+      "evidence": "https://tldv.io/ and https://tldv.io/app/pricing/"
+    },
+    {
+      "id": "gra2",
+      "claim": "Records device audio, no bot, doesn't keep audio",
+      "status": "supported",
+      "evidence": "docs/blog-claims/best-crm-for-granola.json and https://www.granola.ai/pricing"
+    },
+    {
+      "id": "own",
+      "claim": "Reads Zoom, Google Meet and notetaker transcripts and uploads on Pro; no phone line, no recording",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/calls-email-intelligence/"
+    },
+    {
+      "id": "example",
+      "claim": "Fifteen or fifty chairs, the 40-minute call, ten seconds",
+      "status": "example",
+      "evidence": "the example call"
+    }
+  ]
+}
