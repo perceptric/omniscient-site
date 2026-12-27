@@ -1,0 +1,6 @@
+[{"file":"plans.svg","svgTitle":"Capsule CRM plans","desc":"Capsule plans per user a month, billed yearly: Free $0 for 2 users and 250 contacts, Starter $18, Growth $36, Advanced $54, Ultimate $72. Growth is where Email Sync, automations and AI start.","type":"plans","label":"Capsule pricing","title":"Per user a month, billed yearly","head":["Plan","Billed yearly","Details"],"hero":2,"rows":[
+{"name":"Free","logo":"capsulecrm.com","price":"$0","unit":"","note":"2 users, 250 contacts"},
+{"name":"Starter","logo":"capsulecrm.com","price":"$18","unit":"/ user","note":"30,000 contacts, 1 pipeline"},
+{"name":"Growth","logo":"capsulecrm.com","price":"$36","unit":"/ user","note":"Email Sync, automations, AI"},
+{"name":"Advanced","logo":"capsulecrm.com","price":"$54","unit":"/ user","note":"120,000 contacts"},
+{"name":"Ultimate","logo":"capsulecrm.com","price":"$72","unit":"/ user","note":"Account manager and training"}]}]
