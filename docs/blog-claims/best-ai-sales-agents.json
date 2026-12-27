@@ -1,0 +1,78 @@
+{
+  "evidence_scope": "Product and pricing pages of Apollo, HubSpot, Salesforce Agentforce, 11x, Clay, Gong, Outreach and Omniscient, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "apollo-plans",
+      "claim": "Free $0 with no time limit, sending from Gmail only; Basic $49 a seat billed yearly; Professional $79 with AI, call recording and CRM links; everyone on the same plan; unused credits expire; 240M+ (240 million) contacts and 30M+ accounts; agents research, build lists, write outreach, follow up and book meetings, asking at key moments; works inside Claude and ChatGPT",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing, https://www.apollo.io/ and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "hubspot-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "elevenx-plans",
+      "claim": "No pricing page; Outbound researches accounts and writes each email and social message, running in 2 weeks, reps make the calls; Inbound answers every lead by voice or chat in under a minute, qualifies and books",
+      "status": "supported",
+      "evidence": "https://www.11x.ai/outbound and https://www.11x.ai/inbound"
+    },
+    {
+      "id": "agentforce-plans",
+      "claim": "Free start with Salesforce Foundations; Flex Credits; editions with Agentforce from $550 a user a month; ranks prospects, writes outreach, answers website visitors, hands over to reps, books meetings, updates opportunities, suggestive or autonomous mode",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/agentforce/pricing/ and https://www.salesforce.com/sales/ai-sales-agent/"
+    },
+    {
+      "id": "clay-plans",
+      "claim": "Free with up to 200 rows a table, Launch from $185 a month, Growth from $495 a month with CRM sync, Enterprise custom; unlimited seats; 150+ data partners; Claygent agents with a reasoning trace; unused credits; Data Credits and Actions",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing and https://www.clay.com/claygent"
+    },
+    {
+      "id": "gong-plans",
+      "claim": "No prices on the page; licenses per user plus a platform fee by number of users; captures calls, emails, meetings; agents for pipeline review, coaching, deal risk; forecasting; 5,000+ revenue teams",
+      "status": "supported",
+      "evidence": "https://www.gong.io/pricing and https://www.gong.io/platform"
+    },
+    {
+      "id": "hs-agent",
+      "claim": "Prospecting agent monitors signals, sources contacts, drafts emails in the rep's voice; you pay when it recommends outreach for a lead; Agent Hub on Starter and up; custom agents use credits",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales/ai-prospecting-agent and https://www.hubspot.com/products/artificial-intelligence/ai-agents"
+    },
+    {
+      "id": "hs-send",
+      "claim": "You can review and edit drafts every time you enroll contacts, and can switch to fully autonomous mode",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales/ai-prospecting-agent"
+    },
+    {
+      "id": "outreach",
+      "claim": "Agents for prospecting, deal execution, conversation intelligence, coaching and forecasting; seats plus AI credits; no prices",
+      "status": "supported",
+      "evidence": "https://www.outreach.ai/ and https://www.outreach.ai/pricing"
+    },
+    {
+      "id": "own",
+      "claim": "Otto finds people from a sentence, drafts emails, sorts replies; approval before sending; facts with quotes; deal updates on Pro",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/omniscience/ and https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "example",
+      "claim": "3 a.m., 11 p.m., 20 people, bakeries in Ohio, Ingrid",
+      "status": "example",
+      "evidence": "the example"
+    }
+  ]
+}
