@@ -1,0 +1,34 @@
+[
+ {
+  "file": "credit-use.svg",
+  "svgTitle": "Where 4,000 Clarify credits go in a month",
+  "desc": "80 meeting summaries use 2,400 credits, 1,200 campaign emails use 1,200, 400 new contacts use 400. That leaves 1,000 of Starter's 5,000.",
+  "type": "bars",
+  "label": "Credits a month",
+  "title": "Where the credits go",
+  "rows": [
+   {
+    "label": "Meeting summaries",
+    "value": 2400,
+    "display": "2,400",
+    "hero": true
+   },
+   {
+    "label": "Campaign emails",
+    "value": 1200,
+    "display": "1,200"
+   },
+   {
+    "label": "New contacts",
+    "value": 400,
+    "display": "400"
+   },
+   {
+    "label": "Left on Starter",
+    "value": 1000,
+    "display": "1,000"
+   }
+  ],
+  "foot": "80 meetings, 400 new contacts and three emails to each. Rates from clarify.ai."
+ }
+]
