@@ -1,0 +1,61 @@
+{
+  "evidence_scope": "Craft advice and a worked example; Google, Microsoft and Close help pages; Omniscient product pages. No law is stated: every official legal site tried was blocked, so the post sends readers to the official rules.",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "c1",
+      "claim": "Used forklift dealer: 4.5 or 5.4 meters lifting height, 2.8 m aisles, May 20, Thursday at 10, minute 14 of a 25-minute call, 30 seconds; delete 30 days after delivery or 90 days after a no; 2,000 calls in four years",
+      "status": "example",
+      "evidence": "Sample situation worded as 'say you sell' and advice"
+    },
+    {
+      "id": "c2",
+      "claim": "Google Meet: paid Workspace editions, computer or Android; saved to the organizer's Drive with a link in the calendar event; people outside the organization and on phones are told; admin can require consent",
+      "status": "supported",
+      "evidence": "https://support.google.com/meet/answer/9308681"
+    },
+    {
+      "id": "c3",
+      "claim": "Teams: More actions, Record; everyone is notified automatically; live transcription",
+      "status": "supported",
+      "evidence": "https://support.microsoft.com/en-us/teams/meetings/start-stop-and-find-meeting-recordings-in-microsoft-teams"
+    },
+    {
+      "id": "c4",
+      "claim": "Close: calling, recording switched on per user, Call Assistant transcribes and summarizes, no announcement or beep to the other person",
+      "status": "supported",
+      "evidence": "https://help.close.com/feature-guide/calling"
+    },
+    {
+      "id": "c5",
+      "claim": "Omniscient has no dialer and no recording bot",
+      "status": "supported",
+      "evidence": ".claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "omniscient-notes",
+      "claim": "Omniscient writes notes with a summary, action items and buyer quotes from Zoom, Google Meet and Teams calls and saves them on the deal",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "omniscient-nobot",
+      "claim": "Omniscient reads the transcripts Google Meet, Zoom and Teams already create, with no bot in the call; works with Fireflies, Fathom, Otter, tl;dv and Read.ai; an uploaded recording becomes notes and next steps",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omniscient-suggest",
+      "claim": "Omniscient suggests stage, amount and next step changes after a call or email with the buyer's words beside each one, and you accept or skip",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "omniscient-ask",
+      "claim": "You can ask Omniscient about any deal or account in plain words, get a list of deals, and see the quote and date behind an answer",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/"
+    }
+  ]
+}
