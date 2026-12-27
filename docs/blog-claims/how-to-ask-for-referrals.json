@@ -1,0 +1,31 @@
+{
+  "evidence_scope": "Definition of referral programs read in Salesforce's guide; tryomniscient.com/product/ask-ai; Kit the bookkeeper is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "idea",
+      "claim": "Referrals rely on word of mouth and the trust that already exists between the customer and the person they refer",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/marketing/loyalty/referral-programs/"
+    },
+    {
+      "id": "funnel",
+      "claim": "40 clients, 25 asked at two a week = 12.5 weeks; 10 of 25 = 40%; 3 of 40 = 7.5%",
+      "status": "math",
+      "evidence": "Sample numbers, introduced with \"Let's say\""
+    },
+    {
+      "id": "check",
+      "claim": "20 seconds to check for open problems",
+      "status": "example",
+      "evidence": "Opinion"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Ask across customers and get names with quote and date",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/"
+    }
+  ]
+}
