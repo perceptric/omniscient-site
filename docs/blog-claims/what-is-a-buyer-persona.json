@@ -1,0 +1,25 @@
+{
+  "evidence_scope": "Definition checked against Salesforce's buyer persona guide; tryomniscient.com/product/ask-ai; the hotel housekeeping app is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "A buyer persona is a fictional representation of your ideal customer based on research, customer data and interviews",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/buyer-persona/"
+    },
+    {
+      "id": "example",
+      "claim": "Aged 38; hotels with 50 to 150 rooms; a 90-room hotel; 14 housekeepers; 15-minute talks",
+      "status": "example",
+      "evidence": "Sample persona"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Ask questions across calls and get answers with quotes",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/"
+    }
+  ]
+}
