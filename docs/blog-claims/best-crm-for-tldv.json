@@ -1,0 +1,84 @@
+{
+  "evidence_scope": "tldv.io integration pages, zapier.com app pairs, tryomniscient.com, and the pricing pages of the CRMs, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 100 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "hubspot-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "pipedrive-plans",
+      "claim": "14-day trial, no card. Email sync and automations start on Growth (50 automations a company). Leads and deals a seat: 2,500 on Lite, 5,000 on Growth. AI email writing on Premium. LeadBooster included from Premium. No limit on contacts",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "salesforce-plans",
+      "claim": "Free Suite $0, Starter Suite $25 a user, Pro Suite $100 a user billed yearly, Core $195 a user billed yearly. Forecasting and quotes from Pro Suite. No Flow Builder or API on Starter; API on Pro Suite is an extra $25. 30-day trial",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "zoho-plans",
+      "claim": "Free ($0) for up to 3 users and 5,000 records. Cadences and forecasting from Standard. Zoho's AI agents and call transcription from Professional. 10 custom fields a module on Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "monday-plans",
+      "claim": "Basic $12 a seat billed yearly or $18 monthly, Standard $17 or $25, Pro $28 or $41, from 3 seats. 1,000 active contacts and deals on Basic, 10,000 on Standard. Sequences and mass email from Pro. 250 automations a month on Standard, 25,000 on Pro. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "attio-plans",
+      "claim": "Free plan is $0. Free up to 3 users. Plus $40 a month with 1 seat then $35 a seat billed yearly ($50 then $44 monthly), up to 10 seats. Pro $100 with 1 seat then $79 a seat billed yearly ($125 then $99 monthly). Ultra $1,000 with 5 seats. Sequences and call recording start on Pro. 14-day Pro trial. MCP on every plan",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "close-plans",
+      "claim": "Solo $9 a month billed yearly or $19 monthly for 1 user, Essentials $35 or $49 a user, Growth $99 or $109, Scale $139 or $149. Calls, texts and numbers billed on top. Workflows and Power Dialer from Growth. Call Assistant $50 a month plus $0.02 a minute. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "tldv-direct",
+      "claim": "HubSpot timeline sync of notes and transcripts; Pipedrive activities or notes on deals and contacts; Salesforce insights and timestamped clips; Zoho notes and transcripts; monday.com tasks and summaries; bot or desktop app without a bot; free plan",
+      "status": "supported",
+      "evidence": "https://tldv.io/integrations/"
+    },
+    {
+      "id": "omni-tldv",
+      "claim": "Pro works with notetakers including tl;dv; free seats on Pro for teammates who don't sell",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "zap",
+      "claim": "Zapier recipes: notes and tasks in Attio, notes in Close",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/attio/integrations/tldv and https://zapier.com/apps/close/integrations/tldv"
+    },
+    {
+      "id": "seven",
+      "claim": "7 x $69 = $483; 4 x $69 = $276; 7 x $20 = $140; 7 x $100 = $700; 7 x $12 = $84; $40 + 6 x $35 = $250; 7 x $35 = $245",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example",
+      "claim": "Two of seven on the call, the other five asking",
+      "status": "example",
+      "evidence": "a sample team"
+    }
+  ]
+}
