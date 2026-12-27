@@ -143,7 +143,7 @@ Two features are still in beta and both are useful. One hides people who are alr
 
 **Cons:**
 
-- Admin work
+- Admin work, and the cheapest plan has no API, so ask if Lusha can connect to it
 - The best parts are in beta
 - Not for a company of two
 
