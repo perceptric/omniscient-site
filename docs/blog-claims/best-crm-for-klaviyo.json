@@ -1,0 +1,108 @@
+{
+  "evidence_scope": "klaviyo.com pricing, nutshell.com and capsulecrm.com integration pages, zapier.com recipes, and the pricing pages of the CRMs, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "hubspot-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "pipedrive-plans",
+      "claim": "14-day trial, no card. Email sync and automations start on Growth (50 automations a company). Leads and deals a seat: 2,500 on Lite, 5,000 on Growth. AI email writing on Premium. LeadBooster included from Premium. No limit on contacts",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "nutshell-plans",
+      "claim": "Foundation $13 a user billed yearly or $19 monthly, Growth $25 or $32, Pro $42 or $49, Business $59 or $67, Enterprise $79 or $89. 100 open leads on Foundation. Sales automation from Pro. 1,000 marketing contacts cost $25 a month. 14-day trial, no card. Free live support",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 100 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "attio-plans",
+      "claim": "Free plan is $0. Free up to 3 users. Plus $40 a month with 1 seat then $35 a seat billed yearly ($50 then $44 monthly), up to 10 seats. Pro $100 with 1 seat then $79 a seat billed yearly ($125 then $99 monthly). Ultra $1,000 with 5 seats. Sequences and call recording start on Pro. 14-day Pro trial. MCP on every plan",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "capsule-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 250 contacts. Billed yearly a user a month: Starter $18, Growth $36, Advanced $54, Ultimate $72; monthly $22, $40, $60, $75. 14-day trial, no card. 30,000 contacts on Starter, 60,000 on Growth. Email sync, workflow automations and 5 pipelines from Growth; premium integrations such as Xero and Zendesk from Starter",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/"
+    },
+    {
+      "id": "zoho-plans",
+      "claim": "Free ($0) for up to 3 users and 5,000 records. Cadences and forecasting from Standard. Zoho's AI agents and call transcription from Professional. 10 custom fields a module on Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "kl-price",
+      "claim": "Free up to 250 active profiles and 500 emails a month; Email from $20 and Marketing from $25 a month at 500 profiles; priced by active profiles",
+      "status": "supported",
+      "evidence": "https://www.klaviyo.com/pricing"
+    },
+    {
+      "id": "kl-crm",
+      "claim": "Autonomous B2C CRM with reviews, helpdesk, email and text on one profile",
+      "status": "supported",
+      "evidence": "https://www.klaviyo.com/pricing"
+    },
+    {
+      "id": "kl-hubspot",
+      "claim": "Recipes: contacts from Klaviyo events, HubSpot contacts to lists, unsubscribe on property change",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/hubspot/integrations/klaviyo"
+    },
+    {
+      "id": "kl-pipedrive",
+      "claim": "Recipes: leads for new profiles, deals and persons for new list members",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/klaviyo/integrations/pipedrive"
+    },
+    {
+      "id": "kl-attio",
+      "claim": "Recipe: create or update Attio records for new profiles",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/attio/integrations/klaviyo"
+    },
+    {
+      "id": "kl-nutshell",
+      "claim": "New Nutshell contacts added to a Klaviyo list and updated; every plan; powered by Zapier and included",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/integrations/klaviyo"
+    },
+    {
+      "id": "kl-capsule",
+      "claim": "New Klaviyo profiles become Capsule contacts through Zapier or Make",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/integrations/klaviyo/"
+    },
+    {
+      "id": "kl-zoho",
+      "claim": "Zoho CRM pairs with Klaviyo on Zapier",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/klaviyo/integrations/zoho-crm"
+    },
+    {
+      "id": "three",
+      "claim": "3 x $20 = $60; 3 x $13 = $39; 3 x $39 = $117; 3 x $18 = $54; 250 / 40 = 6",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example",
+      "claim": "4,000 shoppers and 40 shops; Priya's 200 candles; 10% off your next order",
+      "status": "example",
+      "evidence": "a sample candle brand"
+    }
+  ]
+}
