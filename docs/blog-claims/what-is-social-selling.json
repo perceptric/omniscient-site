@@ -1,0 +1,49 @@
+{
+  "evidence_scope": "Definition checked against LinkedIn's social selling page, LinkedIn's SSI page and Cognism's guide; tryomniscient.com Chrome extension and outreach pages; the packaging seller is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "Social selling is a method for sellers to connect and build relationships with prospects through social networks",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/resources/sales-terms/social-selling"
+    },
+    {
+      "id": "ssi",
+      "claim": "The Social Selling Index has four components: professional brand, finding the right people, engaging with insights, building relationships",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/social-selling-on-linkedin"
+    },
+    {
+      "id": "ssinow",
+      "claim": "A high SSI score doesn't always correlate with measurable sales outcomes",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/resources/SSI"
+    },
+    {
+      "id": "example",
+      "claim": "10x growth and 15 minutes in a bad message; 50 people followed; by the 30th; 3,000 connections",
+      "status": "example",
+      "evidence": "Sample messages and routine"
+    },
+    {
+      "id": "result",
+      "claim": "1 of 20 people; 20 minutes x 21 days = 420 minutes = seven hours",
+      "status": "math",
+      "evidence": "Sample month"
+    },
+    {
+      "id": "automation",
+      "claim": "LinkedIn doesn't permit third-party tools that automate activity",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Chrome extension adds people from LinkedIn and shows if they're in the CRM; LinkedIn steps are done by hand",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension/ and https://tryomniscient.com/product/outreach/"
+    }
+  ]
+}
