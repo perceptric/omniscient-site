@@ -44,19 +44,19 @@ Never shrink Omniscient to one feature ("answers with quotes", "a CRM that fills
 
 ## Pricing (state exactly)
 
-14-day free trial, no credit card. Per seat a month, billed yearly (monthly billing costs 20% more). No Free plan and no seat discounts.
+Read on /pricing/ on December 27, 2026. 14-day free trial of everything in Pro, no credit card, with 100 leads and unlimited outreach emails from your own mailboxes. No Free plan. Each price is one seat plus the leads you pick, billed yearly. Leads are added 50 at a time and shared by the team, and unused ones stay with you.
 
-- **Growth:** $39 a seat a month billed yearly ($47 monthly). For small teams starting to reach new buyers. A CRM that fills itself in, email campaigns that send themselves, up to 5,000 emails a month, 100 new leads a month, AI notes from every meeting, saving LinkedIn profiles in one click, and the CRM inside ChatGPT and Claude.
-- **Pro:** $59 a seat a month billed yearly ($71 monthly). Most popular. For teams that want a steady flow of new leads. Everything in Growth plus 2,000 new leads a month, up to 10,000 emails a month, the companies visiting your website, and the pipeline board and sales forecast.
-- **Enterprise:** $129 a seat a month billed yearly ($155 monthly). For larger teams that need more volume. Everything in Pro plus 10,000 new leads a month, up to 50,000 emails a month, AI deal reviews from calls, and SSO, SCIM and audit logs.
+- **Basic:** $39 a seat a month billed yearly ($47 monthly), plus leads at $0.04 each. Lead lists from one sentence, 1 prospecting AI agent per seat, unlimited outreach emails from your own mailboxes, follow-up workflows, email sync, Chrome extension, pipeline board, custom objects, clean data, MCP for Claude, ChatGPT and Cursor, API and webhooks, about 100 apps.
+- **Pro:** $69 a seat a month billed yearly ($83 monthly), plus leads at $0.03 each. Most popular. Everything in Basic plus 2 prospecting agents per seat, call notes and deal updates from calls and emails, meeting briefs, follow-up drafts, deal reviews, asking about any customer or deal, skills, auto-filled fields, sales forecast, website visits, email opens and clicks, A/B/C testing, free seats for teammates who don't sell.
+- **Enterprise:** $339 a seat a month billed yearly ($407 monthly), plus leads at $0.02 each. Everything in Pro plus 5 prospecting agents per seat, roles and field permissions, SSO and SCIM, audit logs.
+- **Extra mailboxes:** $5 a month each. A mobile number counts as 10 leads.
 - **Not built, so never list them:** a call recording bot, manager mode, rep scorecards or a coaching view.
-- **Add-ons:** more emails and contacts past the plan's monthly limits, priced by volume.
 
-For a team of 5, Growth is $195 a month, Pro is $295 and Enterprise is $645, billed yearly. Check /pricing/ before each post; if it differs from this, use /pricing/ and log it in docs/blog-checks.md.
+For a team of 5, seats cost $195 a month on Basic, $345 on Pro and $1,695 on Enterprise, billed yearly, before leads. Check /pricing/ before each post; if it differs from this, use /pricing/ and log it in docs/blog-checks.md.
 
 ## Honest trade-offs you may use
 
-No phone dialer (Close fits phone teams). No bulk marketing email (HubSpot fits). Lead finding and outreach start on Growth; the pipeline forecast starts on Pro, and deal reviews on Enterprise. Newer product with a shorter track record.
+No phone dialer (Close fits phone teams). No bulk marketing email (HubSpot fits). Lead finding, outreach and the pipeline board start on Basic; call notes, asking about deals, the forecast and deal reviews start on Pro. Leads cost extra on every plan. Newer product with a shorter track record.
 
 ## Never say
 

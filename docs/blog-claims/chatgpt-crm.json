@@ -1,0 +1,96 @@
+{
+ "evidence_scope": "knowledge.hubspot.com ChatGPT connector guide and AI connectors FAQ, attio.com/apps/chatgpt and Attio's MCP guide, pipedrive.com MCP page and Pipedrive's ChatGPT guide, help.close.com ChatGPT and MCP pages, folk.app MCP review and pricing, tryomniscient.com/product/mcp and /pricing",
+ "checked": "2026-12-27",
+ "claims": [
+  {
+   "id": "hubspot-plans",
+   "claim": "The HubSpot connector for ChatGPT works on all HubSpot products and plans; a Super Admin must approve it for users without App Marketplace permissions",
+   "status": "supported",
+   "evidence": "https://knowledge.hubspot.com/integrations/connect-your-hubspot-account-to-chatgpt"
+  },
+  {
+   "id": "hubspot-limits",
+   "claim": "ChatGPT can create or update 10 HubSpot records at a time, has no delete action, and including the word HubSpot turns the connector on. Setup: Plugins, HubSpot, Install plugin, Continue to HubSpot, Connect App. Recommends Write tools set to Needs Approval",
+   "status": "supported",
+   "evidence": "https://knowledge.hubspot.com/integrations/connect-your-hubspot-account-to-chatgpt"
+  },
+  {
+   "id": "training",
+   "claim": "HubSpot's FAQ says connector data isn't used for training on ChatGPT Enterprise, Business and Education; Free, Go, Pro and Plus users can opt out in settings. Close says the setting is under Settings, Data controls",
+   "status": "supported",
+   "evidence": "https://knowledge.hubspot.com/integrations/frequently-asked-questions-ai-connectors and https://help.close.com/integrations/chatgpt"
+  },
+  {
+   "id": "attio",
+   "claim": "Attio connects from Apps in ChatGPT, on all plans, follows your permissions and ships skills such as /end-of-day",
+   "status": "supported",
+   "evidence": "https://attio.com/apps/chatgpt and https://attio.com/help/reference/how-to-guides/attio-mcp-prompts-and-best-practices"
+  },
+  {
+   "id": "attio-unique",
+   "claim": "Attio matches on a unique value such as an email or domain and updates the existing record",
+   "status": "supported",
+   "evidence": "https://attio.com/help/reference/how-to-guides/attio-mcp-prompts-and-best-practices"
+  },
+  {
+   "id": "pipedrive",
+   "claim": "Pipedrive MCP is on every plan with token limits by plan, and is an official connector in ChatGPT's directory",
+   "status": "supported",
+   "evidence": "https://www.pipedrive.com/en/features/mcp-server"
+  },
+  {
+   "id": "pipedrive-setup",
+   "claim": "By address, it needs a Pro, Business, Enterprise or Edu ChatGPT plan and developer mode, with https://mcp.pipedrive.ai/mcp",
+   "status": "supported",
+   "evidence": "https://support.pipedrive.com/en/article/mcp-chatgpt"
+  },
+  {
+   "id": "close",
+   "claim": "Close CRM for ChatGPT has Read, Write safe and Write destructive permissions and replaces the older Close CRM GPT",
+   "status": "supported",
+   "evidence": "https://help.close.com/integrations/chatgpt"
+  },
+  {
+   "id": "folk",
+   "claim": "folk's address is https://mcp.folk.app/mcp, added in ChatGPT through Settings, Apps, Advanced settings, Developer mode, Add Connector",
+   "status": "supported",
+   "evidence": "https://www.folk.app/articles/folk-crm-mcp-review"
+  },
+  {
+   "id": "folk-plans",
+   "claim": "MCP is included on Standard, Premium and Enterprise",
+   "status": "supported",
+   "evidence": "https://www.folk.app/pricing"
+  },
+  {
+   "id": "omniscient",
+   "claim": "Omniscient's MCP address is https://app.tryomniscient.com/api/mcp, an owner or admin approves, access is read only or read and write, with search, get, list, update and note tools",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/product/mcp/"
+  },
+  {
+   "id": "omniscient-price",
+   "claim": "MCP is on every plan. Basic is $39 a seat a month billed yearly plus leads, call notes are on Pro, and the trial is 14 days",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/"
+  },
+  {
+   "id": "prompt-numbers",
+   "claim": "Prompts ask about deals with no contact in 14 days, the last 10 deals lost, and an email under 120 words",
+   "status": "example",
+   "evidence": "Sample wording inside prompts the reader edits; 10 prompts are listed"
+  },
+  {
+   "id": "close-plans",
+   "claim": "Every Close plan includes access to the MCP server",
+   "status": "supported",
+   "evidence": "https://www.close.com/pricing"
+  },
+  {
+   "id": "read-date",
+   "claim": "Pages were read on December 27, 2026",
+   "status": "supported",
+   "evidence": "docs/blog-prices.md and the pages above"
+  }
+ ]
+}
