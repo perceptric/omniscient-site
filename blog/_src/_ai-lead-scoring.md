@@ -84,7 +84,7 @@ kind: rows
 A few dozen leads with a known ending | [+ Language model] | You can describe your best customer, but there's nothing to learn from yet
 A few dozen, and you can't describe that customer | [= Rules] | Start with three rules and write the description this month
 Hundreds or more, steady market | [+ Predictive] | This is what it was made for
-Hundreds or more, but you've changed what you sell | [~ Rules or language model] | Old wins would teach a model old habits
+Hundreds or more, but you've changed what you sell | [~ Rules] | Or a language model. Old wins would teach a model old habits
 ```
 
 There's no magic number of leads. Vendors set their own minimums, so ask for it before you buy, and ask what the tool does if you fall short.
