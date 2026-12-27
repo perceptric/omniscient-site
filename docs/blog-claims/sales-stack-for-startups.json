@@ -1,0 +1,10 @@
+{"evidence_scope":"HubSpot, Attio, Calendly, Fireflies, Apollo, Claude, lemlist, Close and Omniscient pricing pages, and a sample vet software startup","checked":"2026-12-27","claims":[
+{"id":"attio","claim":"Attio Plus $40 a month for the workspace billed annually, additional seats $35; free plan","status":"supported","evidence":"https://attio.com/pricing"},
+{"id":"lemlist","claim":"lemlist Email $55 a month billed annually, unlimited users; credits for 400 emails $16 a month","status":"supported","evidence":"https://www.lemlist.com/pricing"},
+{"id":"fireflies","claim":"Fireflies Free: unlimited transcription, limited summaries; Pro $10 per seat billed annually","status":"supported","evidence":"https://fireflies.ai/pricing"},
+{"id":"calendly","claim":"Calendly Free: one event type, one calendar; Standard $10 per seat billed yearly","status":"supported","evidence":"https://calendly.com/pricing"},
+{"id":"close","claim":"Close Essentials from $35 per user a month billed annually, calling built in","status":"supported","evidence":"https://www.close.com/pricing"},
+{"id":"free","claim":"HubSpot, Apollo and Claude have free plans ($0)","status":"supported","evidence":"https://www.hubspot.com/pricing/sales, https://www.apollo.io/pricing, https://claude.com/pricing"},
+{"id":"omniscient","claim":"Omniscient Pro $69 per seat billed yearly, leads $0.03; notes from Google Meet, Zoom and Teams; no dialer","status":"supported","evidence":"https://tryomniscient.com/pricing/"},
+{"id":"math","claim":"Option A: $75 + $55 + $16 + $20 + $20 = $186, under $190; option B: $138 + $15 + $20 = $173; a little over $2,000 a year; $13 apart","status":"math","evidence":"40+35=75; 2x10=20; 2x69=138; 500x0.03=15; 186x12=2,232; 173x12=2,076"},
+{"id":"example","claim":"Vet clinic software with four people, clinics paying $3,000 a year; stages at 0 to 10 and 10 to 30 customers; 60 leads; 500 leads a month","status":"example","evidence":"Sample startup worded as 'say you're four people making software for vet clinics'"}]}
