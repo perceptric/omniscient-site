@@ -214,5 +214,5 @@ A: Salesforce lists $2 per conversation, or $500 per 100,000 Flex Credits, where
 Q: Is there a free alternative to Agentforce?
 A: Zoho says its Zia Agents are free, with up to 30 million tokens a month on its own models. Freshdesk includes 500 AI agent sessions once per account. Agentforce itself has a free start through Salesforce Foundations.
 Q: Can I use Agentforce without Salesforce CRM?
-A: It's built on the Salesforce platform and works with the data in it. If your customers are in another CRM, an agent from that CRM or from your support tool is usually less work.
+A: Ask Salesforce about your setup before you plan on it. If your customers are in another CRM, start with the agent in that CRM or in your support tool, because it can already see your records.
 ```
