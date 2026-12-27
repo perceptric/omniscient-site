@@ -1,0 +1,37 @@
+{
+  "evidence_scope": "Definition checked against Cognism's buying signals guide; tryomniscient.com prospecting and meetings pages; accounts and points are worked examples",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "A buying signal is an action or behaviour that suggests someone is interested in purchasing",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/buying-signals"
+    },
+    {
+      "id": "list",
+      "claim": "A list of 20 signals, numbered 8 to 20 across the sections; slide 14; 40 accounts; the last 14 days; a page visit at 9:42",
+      "status": "example",
+      "evidence": "Own list and sample sizes"
+    },
+    {
+      "id": "points",
+      "claim": "3 + 3 = 6; 2 + 2 = 4; 1 + 1 = 2",
+      "status": "math",
+      "evidence": "Sample scores"
+    },
+    {
+      "id": "omniscient-signals",
+      "claim": "Job changes and new roles on saved leads; emails that need a reply rise to the top; website visitors",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/prospecting/ and https://tryomniscient.com/product/email-sync/"
+    },
+    {
+      "id": "omniscient-updates",
+      "claim": "Suggested deal updates with the buyer's words after a call",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    }
+  ]
+}
