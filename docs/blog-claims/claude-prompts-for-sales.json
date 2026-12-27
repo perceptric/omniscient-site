@@ -1,0 +1,13 @@
+{
+  "evidence_scope": "Claude help center (projects, Google Workspace connectors), Anthropic's prompting guide, claude.com/solutions/sales, tryomniscient.com product pages",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "projects", "claim": "Projects hold instructions for every chat, work on free accounts, up to five", "status": "supported", "evidence": "https://support.claude.com/en/articles/9517075-what-are-projects"},
+    {"id": "prompting", "claim": "Show the prompt to a colleague with little context; three to five examples give the best results", "status": "supported", "evidence": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices.md"},
+    {"id": "training", "claim": "No training on your data by default on Team and Enterprise plans", "status": "supported", "evidence": "https://claude.com/solutions/sales"},
+    {"id": "mail", "claim": "Claude can work with a connected mailbox and asks for approval of each action by default", "status": "supported", "evidence": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors.md"},
+    {"id": "omniscient", "claim": "MCP for Claude; emails and meetings on the record; meeting briefs; follow-up drafts; own skills picked with a slash", "status": "supported", "evidence": "https://tryomniscient.com/product/mcp/, https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/product/skills/"},
+    {"id": "example", "claim": "A nine-person EV charger installer with two sellers, buildings of 60 to 300 apartments, Maple Court with a board on the 14th, 8 chargers and 12 later, 9 days quiet, 80%, word limits of 60 and 80, 10 messages, six months", "status": "example", "evidence": "Sample business and limits inside the prompts"}
+  ]
+}
