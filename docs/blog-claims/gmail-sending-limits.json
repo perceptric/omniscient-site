@@ -1,0 +1,72 @@
+{
+  "evidence_scope": "Gmail Help, Google for Developers and Google's sender guidelines, opened today; tryomniscient.com/product/outreach",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "free",
+      "claim": "Personal Gmail: more than 500 recipients in one email or more than 500 emails a day triggers \"You have reached a limit for sending mail\"; send again within 1 to 24 hours; bad addresses: \"Messages you sent couldn't be delivered\", may send again after 24 hours; \"receiving mail at a rate that prevents additional messages\"; Google suggests a group",
+      "status": "supported",
+      "evidence": "https://support.google.com/mail/answer/22839?hl=en"
+    },
+    {
+      "id": "workspace",
+      "claim": "Paid Workspace 2,000 a day, trial or personal 500, rolling 24 hours, 100 recipients per message over SMTP, limits per user shared across apps",
+      "status": "supported",
+      "evidence": "https://developers.google.com/workspace/gmail/imap/imap-smtp"
+    },
+    {
+      "id": "merge",
+      "claim": "Mail merge: up to 1,500 recipients a day, last 500 of 2,000 kept for regular mail, Cc and Bcc copies count, unsubscribe link, plans Workspace Individual, Business Standard, Business Plus, Enterprise and Education Standard and Plus",
+      "status": "supported",
+      "evidence": "https://support.google.com/mail/answer/12921167?hl=en"
+    },
+    {
+      "id": "api",
+      "claim": "Gmail API: 500 recipients per message",
+      "status": "supported",
+      "evidence": "https://developers.google.com/workspace/gmail/api/reference/quota"
+    },
+    {
+      "id": "schedule",
+      "claim": "Up to 100 scheduled emails",
+      "status": "supported",
+      "evidence": "https://support.google.com/mail/answer/9214606?hl=en"
+    },
+    {
+      "id": "bounce",
+      "claim": "Bounces come from mailer-daemon with the reason in the text",
+      "status": "supported",
+      "evidence": "https://support.google.com/mail/answer/6596?hl=en"
+    },
+    {
+      "id": "guidelines",
+      "claim": "Raise volume slowly, avoid bursts; close to 5,000 a day to personal Gmail makes you a bulk sender, permanently; one-click unsubscribe and authentication rules",
+      "status": "supported",
+      "evidence": "https://support.google.com/mail/answer/81126?hl=en and https://support.google.com/mail/answer/14229414?hl=en"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Daily limit per mailbox, new mailboxes start slowly, pauses when bounces rise",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/outreach/"
+    },
+    {
+      "id": "hubspot",
+      "claim": "HubSpot has marketing email and a CRM",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md and blog/_src/hubspot-crm-review.md"
+    },
+    {
+      "id": "math",
+      "claim": "620 customers: 500 plus 120; 310 a day leaves 190; one Bcc doubles 620 to 1,240 and 800 to 1,600; three days is about 207 a day",
+      "status": "math",
+      "evidence": "620 - 500 = 120; 620/2 = 310; 500 - 310 = 190; 620 x 2 = 1,240; 800 x 2 = 1,600; 620/3 = 206.7"
+    },
+    {
+      "id": "example",
+      "claim": "A wine importer; 400 emails sent at 4 PM; 10 a day and then 1,900; one email to 50 people in Bcc",
+      "status": "example",
+      "evidence": "Sample business and counts"
+    }
+  ]
+}

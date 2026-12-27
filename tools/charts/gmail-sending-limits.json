@@ -1,0 +1,5 @@
+[{"file":"stopped.svg","svgTitle":"What to do when Gmail stops you","desc":"Stop sending, wait up to 24 hours, find out who already got the email, and split the rest over several days.","type":"steps","label":"You hit the limit","title":"What to do when Gmail stops you","cols":1,"items":[
+{"icon":"shield","name":"Stop sending","text":"Trying again won't speed it up"},
+{"icon":"search","name":"Find out who got it","text":"Sent folder first, then the bounces"},
+{"icon":"clock","name":"Wait","text":"Between 1 and 24 hours"},
+{"icon":"calendar","name":"Split the rest over a few days","text":"And leave room for the replies"}]}]
