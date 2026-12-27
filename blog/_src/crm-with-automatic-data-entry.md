@@ -5,7 +5,7 @@ target_keyword: "crm with automatic data entry"
 meta_description: "Which CRM with automatic data entry saves your team the most typing? Compare 13 tools for 2027 on what they fill in, what's left to do and what they cost."
 type: best-of
 topic: crm
-updated: 2026-12-26
+updated: 2026-12-27
 summary: "13 CRMs that fill in contacts, activity and deal fields for you, compared on what they capture, what reps still type, and what they cost."
 ---
 
@@ -93,7 +93,7 @@ What should it fill in for you?
 
 ### 1. Omniscient
 
-Omniscient is an agentic CRM for the whole sales motion, and data entry is one part of what it does. It fills in your records from three places: Gmail or Outlook, your calendar, and calls on Zoom, Google Meet and Teams. It writes contacts, company details, activity and call notes, and all of this comes with Growth.
+Omniscient is an agentic CRM for the whole sales motion, and it takes most of the typing out of keeping records. It fills them in from three places: Gmail or Outlook, your calendar, and calls on Zoom, Google Meet and Teams. It writes contacts, company details, activity and call notes, and all of this comes with Growth.
 
 **Facts with their source.** On a customer's record, Otto, the built-in agent, writes a short brief and lists what it found. In the example below, it picked up a next step, a deadline and an open question, and you can read the customer's own words under each.
 
@@ -103,7 +103,7 @@ Omniscient is an agentic CRM for the whole sales motion, and data entry is one p
 
 ![The fields on the Companies object in Omniscient, some standard and some custom, such as Relationship, Health, ARR and Plan](/assets/blog/product/data-model.webp "Standard and custom fields on a company")
 
-Otto can fill these fields from a conversation too. For example, if you add a field called Competitor and a buyer names another vendor in an email, Otto suggests a value for it:
+Otto can fill these fields from a conversation too. For example, if you add a field called Competitor and a buyer names another vendor in an email, Otto suggests a value for it, and your rep accepts it with one click:
 
 ```graphic
 kind: quote
@@ -114,9 +114,9 @@ set: Competitor | - | Pipedrive
 set: Next step | - | Send a comparison by Thursday
 ```
 
-Your reps still have two things to do. They accept or skip each deal change that Otto suggests, and they type a note after a visit or a cell phone call.
+**Records that stay correct.** New people and companies are matched by email and website, so the same one usually isn't added twice. Omniscient fills in company details such as industry and size, tells you when a contact changes jobs and keeps the history of every field, so you can see what it used to say.
 
-Beyond data entry, Otto finds new leads as well. It works from Omniscience, one shared memory of every customer conversation, so the records it fills in are also the ones it uses to answer questions.
+Because the records fill themselves in, Otto has more to work with. It can answer questions about any account, find new leads and draft follow-ups, all from Omniscience, one shared memory of every customer conversation.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-with-automatic-data-entry&start=crm
@@ -125,14 +125,18 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Pros:**
 
 - [Files Gmail, Outlook and calendar activity on the right record](/product/email-sync/)
+- [Writes notes from Zoom, Google Meet and Teams calls](/product/meetings/)
+- [Suggests values for your own custom fields](/product/data-model/)
 - [Merges duplicates and fills in company details](/product/clean-data/)
+- [Tells you when a contact changes jobs](/product/clean-data/)
+- [Saves people from LinkedIn with their work email](/product/chrome-extension/)
 - [Shows the quote behind each fact in its answers](/product/ask-ai/)
 - [Uses skills to keep every rep's work consistent](/product/skills/)
 - [Includes AI in every seat](/pricing/)
 
 **Cons:**
 
-- It has no phone dialer and takes notes from Zoom, Google Meet and Teams only, so reps still type up phone calls
+- It takes notes from Zoom, Google Meet and Teams, so reps still type a note after a phone call or a visit
 - The pipeline board and forecast start on Pro at $59, which is $295 a month for five reps on yearly billing
 
 **Pricing:**

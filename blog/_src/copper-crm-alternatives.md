@@ -5,7 +5,7 @@ target_keyword: "copper crm alternatives"
 meta_description: "Compare the 11 best Copper CRM alternatives in 2027, from Streak and Salesflare to Omniscient, with Gmail support, pros, cons and prices for a team of seven."
 type: alternatives
 topic: crm
-updated: 2026-12-26
+updated: 2026-12-27
 summary: "11 Copper CRM alternatives compared on Gmail support, deal tracking and price, plus how to choose one and move your data."
 ---
 
@@ -102,9 +102,9 @@ What does your team need most?
 
 ### 1. Omniscient
 
-Omniscient is an agentic CRM for the whole sales motion, from finding a lead to closing the deal, with an AI agent called Otto that does the busy work along the way. It runs in its own tab instead of a panel in Gmail, so consider that first if your team never wants to leave the inbox.
+Omniscient is an agentic CRM for the whole sales motion, from finding a lead to closing the deal. It keeps the part people like about Copper, which is that Gmail and your calendar fill in the CRM for you. Then it adds an AI agent called Otto that finds new clients, writes up your meetings and drafts your follow-ups.
 
-In return, emails and meetings are added to each client's record for you. For example, when a buyer replies on Sunday night, their email is waiting near the top on Monday, already matched to their company:
+Emails and meetings are added to each client's record without anyone filing them. For example, when a buyer replies on Sunday night, their email is waiting near the top on Monday, already matched to their company:
 
 ![The Emails table in Omniscient showing the latest threads, whether the last message was sent or received, and the company each belongs to](/assets/blog/product/emails-list.webp "Every sales thread, matched to its company")
 
@@ -112,9 +112,9 @@ When you meet the buyer on Google Meet, Otto writes the notes. What the buyer ne
 
 ![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact keeps the customer's own words")
 
-All of this is stored in Omniscience, a shared memory of every customer conversation. When someone on your team has a question about a client, Otto answers it from there.
+All of this is stored in Omniscience, a shared memory of every customer conversation, so anyone on your team can ask about a client and get an answer. When you need new clients, you describe a good one, and Otto builds a list of similar people with their work emails.
 
-The price is the same as Copper Professional. Omniscient Pro costs $59 a seat billed annually, so a team of seven pays $413 a month for either one. That includes the total for each stage, which you'll see at the top of every column:
+For all of that, the price is the same as Copper Professional. Omniscient Pro costs $59 a seat billed annually, so a team of seven pays $413 a month for either one. That includes the pipeline board, with the total for each stage at the top of every column:
 
 ![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on Pro and up, with a total for each stage")
 
@@ -125,14 +125,18 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Pros:**
 
 - [Gmail and Outlook sync that puts replies to answer first](/product/email-sync/)
-- [Deal updates suggested after every meeting](/product/meetings/)
-- [Every answer comes with the quote behind it](/product/ask-ai/)
 - [Turns a plain description into a lead list](/product/find-leads/)
+- [Email follow-ups that run on their own](/product/workflows/)
+- [Notes and deal updates suggested after every meeting](/product/meetings/)
+- [Every answer comes with the quote behind it](/product/ask-ai/)
+- [Custom fields and record types for how you work](/product/data-model/)
+- [Merges duplicates and fills in company details](/product/clean-data/)
+- [Ready-made skills for account research and proposals](/product/skills/)
 - [AI in every seat at no extra cost](/pricing/)
 
 **Cons:**
 
-- There's no panel inside Gmail. To see a client's history, your team opens a second tab.
+- It runs in its own tab. If your team wants to work in a panel beside Gmail all day, Copper will feel more familiar.
 - The pipeline board and forecast start on Pro at $59. Growth at $39 won't replace your Copper board.
 
 **Pricing:**

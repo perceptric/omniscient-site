@@ -943,6 +943,18 @@
       "claim": "Sample figures in the example graphics and the Northwind screenshots: 48,000, 80, 22",
       "status": "example",
       "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
+    },
+    {
+      "id": "omni-features-2",
+      "claim": "Omniscient searches 808M professionals and returns work emails; workflows send from the rep's own mailbox and stop on a reply; replies are sorted by interest; the Chrome extension saves up to 10 people at a time; notes come from Zoom, Google Meet and Teams transcripts with no bot; HubSpot, Salesforce, Attio and Pipedrive import",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/find-leads/, https://tryomniscient.com/product/outreach/, https://tryomniscient.com/product/workflows/, https://tryomniscient.com/product/chrome-extension/, https://tryomniscient.com/pricing/, https://tryomniscient.com/integrations/"
+    },
+    {
+      "id": "omni-features-app",
+      "claim": "Daily lead searches, website visitors and meeting briefs are on Pro; deal reviews, SSO, SCIM and audit logs are on Enterprise; Otto makes demo decks and proposals; the morning digest goes out on weekdays",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/, and the app code read 2026-12-27 (src/lib/plans.ts, src/lib/digest.ts, src/lib/skills/defs/win.ts)"
     }
   ]
 }

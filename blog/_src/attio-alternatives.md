@@ -5,7 +5,7 @@ target_keyword: "attio alternatives"
 meta_description: "We compare the 13 best Attio alternatives in 2027, including Omniscient, HubSpot and Pipedrive, with pros, cons, current prices and tips for switching."
 type: alternatives
 topic: crm
-updated: 2026-12-26
+updated: 2026-12-27
 summary: "13 Attio alternatives compared on setup, sequences, AI costs and price, plus how to choose one and move your data."
 ---
 
@@ -109,9 +109,13 @@ What do you need from your next CRM?
 
 ### 1. Omniscient
 
-Omniscient is an agentic CRM for the whole sales motion, from finding leads to closing deals. Its built-in agent, Otto, builds lead lists, writes up meetings and keeps deals current. In a small team, that covers much of the upkeep that usually falls on one person, such as adding fields and reminding everyone to log their calls.
+Omniscient is an agentic CRM for the whole sales motion, from finding leads to closing deals. You get the flexible records you like in Attio, along with an agent, Otto, that finds buyers, writes up meetings and keeps your deals current. In a small team, that covers much of the upkeep that usually falls on one person.
 
-After a demo, Otto writes the notes and suggests what to change on the deal. In the first screenshot below, a new close date and a new next step are ringed on the right, and each waits for a person to accept or skip it:
+You can add your own objects, fields and relationships, as you do in Attio. Here, Health, ARR and Plan are custom fields on Companies:
+
+![The fields on the Companies object in Omniscient, some standard and some custom, such as Relationship, Health, ARR and Plan](/assets/blog/product/data-model.webp "Standard and custom fields on Companies")
+
+The difference is how those fields get filled. After a demo, Otto writes the notes and suggests what to change on the deal. In the screenshot below, a new close date and a new next step are ringed on the right, and each waits for a person to accept or skip it:
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggestions waiting on a deal. You accept or skip each one.")
 
@@ -119,11 +123,7 @@ Every email, meeting, call and note is stored in Omniscience, a shared memory of
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Asking Otto what a customer agreed to, instead of asking the rep")
 
-You can also add your own objects and fields, as you do in Attio. Here, Health, ARR and Plan are custom fields on Companies:
-
-![The fields on the Companies object in Omniscient, some standard and some custom, such as Relationship, Health, ARR and Plan](/assets/blog/product/data-model.webp "Standard and custom fields on Companies")
-
-Omniscient doesn't include a phone dialer or a newsletter tool. For daily phone work, Close is a better fit, and for newsletters, HubSpot is.
+Omniscient also brings you new business. Otto builds lead lists with work emails from one sentence, and a workflow sends the emails and follow-ups from your own mailbox. When you're ready to move, the Attio importer brings your companies, people, deals and notes across.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=attio-alternatives&start=crm
@@ -131,10 +131,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pros:**
 
+- [Your own custom objects, fields and relationships](/product/data-model/)
+- [Lead lists with work emails, built from one sentence](/product/find-leads/)
+- [Follow-ups that run on their own from your mailbox](/product/workflows/)
+- [Deal updates suggested after every meeting](/product/meetings/)
 - [Gmail and Outlook sync for email and calendar](/product/email-sync/)
-- [Your own custom objects and fields](/product/data-model/)
 - [Every answer comes with the quote behind it](/product/ask-ai/)
 - [Skills that keep the team's work consistent](/product/skills/)
+- [An importer that brings your Attio records over](/integrations/)
 - [AI in every seat at no extra cost](/pricing/)
 
 **Cons:**

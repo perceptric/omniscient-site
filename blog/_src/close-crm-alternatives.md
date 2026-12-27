@@ -5,13 +5,13 @@ target_keyword: "close crm alternatives"
 meta_description: "Compare the 11 best Close CRM alternatives in 2027, with pros, cons and prices for each. See which ones include calling, and what a team of four would pay."
 type: alternatives
 topic: crm
-updated: 2026-12-26
+updated: 2026-12-27
 summary: "11 Close CRM alternatives compared on calling, automated follow-up and price, plus how to choose one and move your data."
 ---
 
 # 11 Best Close CRM Alternatives in 2027
 
-Close is a sales CRM with calling, texting and email built in. The right Close CRM alternative depends on how much your team still calls. If reps dial for part of every day, start with Freshsales, which includes the phone at $9 a user. If most of your deals happen over email and video calls, start with Omniscient, which has no dialer but finds your leads and writes up your meetings.
+Close is a sales CRM with calling, texting and email built in. The right Close CRM alternative depends on how much your team still calls. If reps dial for part of every day, start with Freshsales, which includes the phone at $9 a user. If most of your deals happen over email and video calls, start with Omniscient, which finds your leads, sends your follow-ups and writes up your meetings.
 
 If your reps dial all day, you may be better off staying with Close, and we cover that case later in this guide.
 
@@ -109,11 +109,13 @@ What does your team need most?
 
 ### 1. Omniscient
 
-Omniscient is an agentic CRM for the whole sales motion, which means it finds leads, writes up meetings and suggests updates to your deals in one place. It has no dialer, so reps who work through a call list every morning should stay with Close. As a Close CRM alternative, it fits teams that win most of their deals over email and video calls.
+Omniscient is an agentic CRM for the whole sales motion, and it suits teams that win their deals over email and video calls. Its built-in agent, Otto, finds the leads, writes up the meetings and suggests updates to your deals, so reps have less to do between one conversation and the next.
 
-A deal starts with a list. You describe your buyer to Otto, the built-in agent, and Otto finds people with their work emails. You then choose who to save. This search is for heads of operations:
+A deal starts with a list. You describe your buyer to Otto, and it finds people with their work emails. You then choose who to save. This search is for heads of operations:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "One sentence in, 48 leads out. The rep picks which ones to save.")
+
+Next, a workflow emails them from your own mailbox and follows up until they reply. You can add LinkedIn steps too, which wait in the rep's To do with your team's message filled in.
 
 Once someone replies, you meet them on Zoom, Google Meet or Teams. Otto writes the notes and splits the next steps by who owes what:
 
@@ -137,15 +139,18 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pros:**
 
-- [Turns a plain description into a lead list](/product/find-leads/)
-- [Deal updates suggested after every video call](/product/meetings/)
+- [Turns a plain description into a lead list with work emails](/product/find-leads/)
+- [Email and LinkedIn steps in one workflow](/product/outreach/)
+- [Replies sorted by interest, so you answer the best ones first](/product/outreach/)
+- [Notes and deal updates after every video call](/product/meetings/)
 - [Every answer comes with the quote behind it](/product/ask-ai/)
+- [Gmail and Outlook sync for email and calendar](/product/email-sync/)
 - [Skills that keep the team's work consistent](/product/skills/)
 - [AI in every seat at no extra cost](/pricing/)
 
 **Cons:**
 
-- There's no phone dialer. A team with a daily call list would need a separate calling app.
+- There's no phone dialer. A team with a daily call list should stay with Close or add a separate calling app.
 - The pipeline board and forecast start on Pro at $59 billed annually. For four people who work from a board, that's $236 a month.
 
 **Pricing:**
@@ -513,7 +518,7 @@ Keep in mind that these are entry prices, and the feature you want is often a pl
 - **Freshsales Pro, $156:** Includes sequences, with phone, email and chat built in.
 - **monday CRM Pro, $112:** Includes email sequences next to your projects.
 - **Salesflare Pro, $196:** Includes email workflows with several steps. It has no dialer.
-- **Omniscient Growth, $156:** Includes email campaigns that send themselves and 100 new leads a seat each month. It has no dialer. Pro is $236 and adds the pipeline board and forecast.
+- **Omniscient Growth, $156:** Includes email campaigns that send themselves and 100 new leads a seat each month. Pro is $236 and adds the pipeline board and forecast.
 
 If a plan has no phone, add the price of a calling app before you compare it with Close. Omniscient's [pricing](/pricing/) includes the CRM's AI in every seat, and every plan starts with a 14-day free trial.
 
@@ -567,7 +572,7 @@ A: It can be, when only some of your people use the phone. In Close, everyone sh
 Q: What features should you look for in a Close CRM alternative?
 A: Look for a deal pipeline, email and calendar sync, call notes, workflows and reports. If your team dials, add calling to the list. The strongest options also have an agent that writes meeting notes and suggests deal updates backed by the customer's own words, drawn from one shared memory of every conversation, as Omniscient does.
 Q: Which CRM should you use if you need more than a phone CRM?
-A: We'd recommend Omniscient. It's one agentic CRM for the whole sales motion, from finding leads to closing deals, with Otto doing the busy work. It has no dialer, so if you want calling, chat and email on one low-priced plan, Freshsales may be a better fit.
+A: We'd recommend Omniscient. It's one agentic CRM for the whole sales motion, from finding leads to closing deals, with Otto doing the busy work. If you also want calling and chat on one low-priced plan, look at Freshsales.
 ```
 
 ```cta

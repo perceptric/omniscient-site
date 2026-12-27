@@ -5,7 +5,7 @@ target_keyword: "lightfield crm alternatives"
 meta_description: "Compare the 9 best Lightfield CRM alternatives in 2027. See what each one fills in for you, what it costs a team of six, and what you still type yourself."
 type: alternatives
 topic: crm
-updated: 2026-12-26
+updated: 2026-12-27
 summary: "What 9 Lightfield CRM alternatives fill in automatically, what each one costs a team of six, and where they fall short."
 ---
 
@@ -93,9 +93,9 @@ What do you need most?
 
 ### 1. Omniscient
 
-Omniscient is an agentic CRM for the whole sales motion, which means one tool finds leads, writes up meetings and suggests deal updates. Its prices are public, and Growth costs $234 a month for six people.
+Omniscient is an agentic CRM for the whole sales motion, which means one tool finds leads, runs your outreach, writes up meetings and suggests deal updates. Its prices are public, and Growth costs $234 a month for six people.
 
-Record updates come from Otto, the built-in agent. Otto reads the meeting transcript from Zoom, Google Meet or Teams and writes the notes. The notes below show what was learned on a call and who does what next:
+Record updates come from Otto, the built-in agent. Otto reads the meeting transcript from Zoom, Google Meet or Teams and writes the notes, so no bot has to join your call. The notes below show what was learned and who does what next:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a Google Meet call")
 
@@ -114,9 +114,7 @@ On the deal, each suggestion appears under the field it would change. You press 
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggestions waiting on a deal. Nothing changes until you accept.")
 
-Otto also finds new leads and drafts follow-ups. Everything is stored in Omniscience, one shared memory of every customer conversation.
-
-Omniscient doesn't have a call recorder or phone dialer of its own. If you want recording from the same vendor, Lightfield does more.
+Omniscient also helps you fill the pipeline in the first place. Otto finds new leads with work emails from one sentence, and a workflow emails them from your own mailbox and follows up. Everything is stored in Omniscience, one shared memory of every customer conversation, so Otto knows the full history when it drafts your next email.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=lightfield-alternatives&start=crm
@@ -124,16 +122,19 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pros:**
 
-- [Suggested deal updates with your meeting notes](/product/meetings/)
+- [Notes from Zoom, Google Meet and Teams with no bot in the call](/product/meetings/)
+- [Suggested deal updates with the buyer's words](/product/agentic-crm/)
 - [Lead lists built from a description of your buyer](/product/find-leads/)
+- [Outreach that follows up until the buyer replies](/product/workflows/)
 - [Every answer comes with the quote behind it](/product/ask-ai/)
+- [Your own objects and fields](/product/data-model/)
 - [Skills that keep the whole team's work consistent](/product/skills/)
-- [AI in every seat](/pricing/)
+- [AI in every seat at a public price](/pricing/)
 
 **Cons:**
 
 - The pipeline board and forecast start on Pro at $59. If your team of six reviews deals on a board, you'll pay $354 a month.
-- It's a newer product with a shorter track record than HubSpot, so follow a few live deals through the trial before you switch.
+- It doesn't record calls itself. It reads the transcripts from Zoom, Google Meet and Teams, so transcription has to be on.
 
 **Pricing:**
 

@@ -5,7 +5,7 @@ target_keyword: "best crm for b2b saas"
 meta_description: "Looking for the best CRM for B2B SaaS? We compare 13 tools for 2027, including Omniscient, HubSpot and Attio, with ratings, pros, cons and current prices."
 type: best-of
 topic: crm
-updated: 2026-12-26
+updated: 2026-12-27
 summary: "13 CRMs for B2B SaaS teams compared on demo requests, product usage, renewals and price, with a five-step process for choosing one."
 ---
 
@@ -90,7 +90,7 @@ Where do most of your deals start?
 
 ### 1. Omniscient
 
-Omniscient is an agentic CRM for the whole sales motion, from the first lead to the closed deal. Its built-in agent, Otto, finds leads, writes up calls and suggests deal updates.
+Omniscient is an agentic CRM for the whole sales motion, and it suits SaaS well because it stays useful after the first deal. Its built-in agent, Otto, finds leads, writes up calls and suggests deal updates. It keeps doing that through onboarding, the renewal and the upsell.
 
 Everything Otto does runs on Omniscience, one shared memory of every customer conversation. This is especially useful in SaaS, where the person who renews an account is often not the person who sold it. For example, if a customer says they were promised a lower price, you can ask Otto and get the rep's own words, with the date they were written.
 
@@ -102,9 +102,7 @@ Before the expansion call, Otto writes a brief (on Pro and up). It says who's co
 
 ![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A prep brief for a customer who wants more seats")
 
-Omniscient fits teams that sell through demos and email. Your engineers can also send plan and seat counts in through the REST API.
-
-There are two jobs it doesn't do. It has no phone dialer, and it doesn't send bulk marketing email, so you'll need a separate tool for your product newsletter.
+For new business, you can ask Otto for companies like your best customers, or for ones that are hiring for a role your product helps. Pro also shows which companies have been on your website. Your engineers can send plan and seat counts in through the REST API, and you can keep fields such as ARR, plan and health on each account.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-b2b-saas&start=crm
@@ -112,16 +110,20 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pros:**
 
-- [Captures demo requests through website forms and webhooks](/product/find-leads/)
-- [Writes call notes with MEDDICC and BANT](/product/meetings/)
+- [Finds companies like your best customers](/product/find-leads/)
+- [Shows which companies visit your website, on Pro](/product/prospecting/)
+- [Tracks ARR, plan and health in your own fields](/product/data-model/)
+- [Runs follow-ups for demos, trials and renewals](/product/workflows/)
+- [Writes call notes and suggests deal updates](/product/meetings/)
 - [Shows the quote behind each fact in its answers](/product/ask-ai/)
 - [Uses skills to keep every rep's work consistent](/product/skills/)
+- [Takes in product data through a REST API and webhooks](/developers/)
 - [Includes AI in every seat](/pricing/)
 
 **Cons:**
 
 - The pipeline board and forecast start on Pro at $59, so four seats cost $236 a month instead of $156, billed annually
-- It's newer than HubSpot or Salesforce and has a shorter track record, so test it with a real deal during the trial
+- It doesn't send bulk marketing email, so your product newsletter needs a separate tool
 
 **Pricing:**
 

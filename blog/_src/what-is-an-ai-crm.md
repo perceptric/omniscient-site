@@ -5,7 +5,7 @@ target_keyword: "ai crm"
 meta_description: "An AI CRM captures customer data, answers questions about it and does routine sales work. See how it works, how vendors price the AI and 7 tools to try in 2027."
 type: how-to
 topic: crm
-updated: 2026-12-26
+updated: 2026-12-27
 summary: "What an AI CRM is, the four levels of AI you'll find inside one, how vendors charge for it, and seven AI CRMs worth trying in 2027."
 ---
 
@@ -159,17 +159,19 @@ What matters most to you?
 
 ### 1. Omniscient
 
-Omniscient is an agentic CRM for the whole sales motion, which means it covers the work from the first lead to the closed deal. Otto, its AI agent, finds new buyers, writes up calls and drafts replies. All of this runs on [Omniscience](/product/omniscience/), one shared memory of every customer conversation.
+Omniscient is an agentic CRM for the whole sales motion, which means it covers the work from the first lead to the closed deal. Otto, its AI agent, finds new buyers, sends your follow-ups, writes up calls and drafts replies. All of this runs on [Omniscience](/product/omniscience/), one shared memory of every customer conversation.
 
 Because the conversations are in one place, you can prepare for a call by asking Otto what the buyer agreed to last time. The answer below gives a short summary first. It then lists what the buyer is still waiting for and offers to save it as the next step.
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "A quick check before the next call")
 
-Omniscient has some limits. It doesn't include a phone dialer or bulk marketing email. The pipeline board and forecast need Pro, and deal reviews need Enterprise. It is also newer than Salesforce, with a shorter track record.
+After the call, the CRM catches up with what was said. Otto writes the notes, drafts the follow-up email and suggests what to change on the deal, and you approve it.
 
 On Pro, you manage deals on the pipeline board. Each card shows the company, the amount, the close date and the owner:
 
 ![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on Pro and up")
+
+Otto also brings in new business. You describe your buyer in one sentence, and it finds matching people with their work emails. If you'd like it to handle a job your own way, you can write the steps down as a skill, and it follows them each time.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=what-is-an-ai-crm&start=crm
@@ -177,10 +179,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pros:**
 
+- [Finds new buyers from a plain description](/product/find-leads/)
 - [Files emails, meetings and call notes on the right record](/product/email-sync/)
+- [Follows up by email until the buyer replies](/product/workflows/)
 - [Prepares a brief before each meeting (on Pro) and a recap after it](/product/meetings/)
 - [Includes the customer's quote with every answer](/product/ask-ai/)
 - [Uses shared skills, so all reps work the same way](/product/skills/)
+- [Fills in company details and merges duplicates](/product/clean-data/)
+- [Works from Claude and ChatGPT](/product/mcp/)
 - [Includes AI in every seat](/pricing/)
 
 **Cons:**

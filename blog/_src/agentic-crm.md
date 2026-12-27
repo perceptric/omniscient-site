@@ -5,7 +5,7 @@ target_keyword: "agentic crm"
 meta_description: "An agentic CRM uses AI agents to read customer conversations and do the busy work of a sale. See how it works, how vendors price agents and 6 tools to try."
 type: how-to
 topic: crm
-updated: 2026-12-26
+updated: 2026-12-27
 summary: "What an agentic CRM is, how its agents work across a sale, how vendors charge for them, and the six agentic CRMs worth trying in 2027."
 ---
 
@@ -42,7 +42,7 @@ Many CRMs now include a chat box, so it helps to know what to look for. An agent
 - **Visible sources:** Each change shows where it came from, such as a line in an email.
 - **Your approval:** Changes wait until you accept them.
 
-An agentic CRM isn't the right fit for every team. If your reps are on the phone all day, a phone-first CRM such as Close makes more sense, because Omniscient, the first tool on our list, has no dialer.
+An agentic CRM isn't the right fit for every team. If your reps are on the phone all day, a phone-first CRM such as Close makes more sense.
 
 ## How does an agentic CRM work?
 
@@ -168,17 +168,19 @@ Prices were checked on each vendor's own site in December 2026, except HubSpot's
 
 ### 1. Omniscient
 
-Omniscient is an agentic CRM for the whole sales motion, from finding a lead to closing the deal. Otto, the built-in agent, finds new buyers, drafts follow-ups and answers questions. It works from Omniscience, one shared memory of every customer conversation.
+Omniscient is an agentic CRM for the whole sales motion, from finding a lead to closing the deal. Its built-in agent, Otto, finds new buyers, writes up calls, drafts follow-ups and keeps your deals up to date, so your reps can spend more of the day with customers.
 
-Otto also writes your call notes, which helps when calls run back to back and there's no time to write them up. The notes include a summary, what you learned and who does what next, and they're short enough to read between two calls:
+It starts with your pipeline. You describe a buyer in one sentence, and Otto searches 808M professionals for people who match, with their work emails. On Pro, Otto can repeat that search every day and queue the new leads for you to approve.
+
+When you get a meeting, Otto writes the notes for you. They include a summary, what you learned and who does what next, and they're short enough to read between two calls:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a 30-minute Google Meet call")
 
-After the call, Otto suggests changes to the deal, such as a new close date, with the buyer's words behind each one. In the panel on the right, the two suggestions sit under the fields they would change:
+Then it suggests what to change on the deal, such as a new close date, with the buyer's words behind each suggestion. In the panel on the right, the two suggestions sit under the fields they would change:
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A check accepts the change, an X skips it")
 
-Omniscient has some limits. It has no phone dialer or bulk marketing email. The pipeline board and forecast start on Pro, and deal reviews come with Enterprise. It is also newer than Salesforce, with a shorter track record.
+The same agent helps with the rest of the week too. It can research an account, make a demo deck or a proposal from what the buyer told you, and tell you which deals need attention. All of its work draws on Omniscience, one shared memory of every customer conversation, so each new task starts with the full story.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=agentic-crm&start=crm
@@ -187,15 +189,19 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Pros:**
 
 - [Builds lead lists from a plain description of your buyer](/product/find-leads/)
-- [Suggests deal updates with the customer's own words](/product/meetings/)
+- [Finds new leads every day for you to approve, on Pro](/product/prospecting/)
+- [Runs follow-ups on their own and stops when the buyer replies](/product/workflows/)
+- [Writes call notes from Zoom, Google Meet and Teams](/product/meetings/)
+- [Suggests deal updates with the customer's own words](/product/agentic-crm/)
 - [Shows the quote behind every answer](/product/ask-ai/)
-- [Keeps work consistent across reps with skills](/product/skills/)
+- [Comes with ready-made skills, and you can write your own](/product/skills/)
+- [Works inside Claude and ChatGPT](/product/mcp/)
 - [Includes AI in every seat](/pricing/)
 
 **Cons:**
 
 - The pipeline board starts on Pro at $59. For five people, that's $295 a month.
-- There is no phone dialer, so a team that calls through lists needs a second tool.
+- Deal reviews come with Enterprise at $129, so managers who want them should budget for that plan.
 
 **Pricing:**
 
