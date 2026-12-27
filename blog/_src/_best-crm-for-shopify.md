@@ -74,7 +74,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - Basic: [$39/month](/pricing/), plus $0.04 a lead
 - Pro: $69/month, plus $0.03 a lead
 - Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 100 leads, no card
+- 14-day trial of Pro with 300 leads, no card
 
 **Three people pay:** often just $39 plus leads, since only the person doing trade sales needs it
 
@@ -369,5 +369,5 @@ A: Yes, and many shops should. Klaviyo writes to shoppers, and the CRM holds con
 ```
 
 ```cta
-Describe the shops you'd love to be stocked in. Otto will find the buyers, with 100 free leads to start.
+Describe the shops you'd love to be stocked in. Otto will find the buyers, with 300 free leads to start.
 ```

@@ -56,7 +56,7 @@ Then it watches the conversation. It reads your synced email, so it can tell you
 
 ![Otto drafting a personal note to a customer from their history](/assets/blog/product/otto-email-draft.webp "A note for each shop, ready for you to read")
 
-**Where it stops:** no stock, no order forms, no invoices. Small independent shops can be hard to find in any business database, so test it with your 100 trial leads.
+**Where it stops:** no stock, no order forms, no invoices. Small independent shops can be hard to find in any business database, so test it with your 300 trial leads.
 
 **Price:** [$39 a seat, plus $0.04 a lead](/pricing/).
 
@@ -189,5 +189,5 @@ A: Start with your best shops and look for more of the same kind. Trade shows, d
 ```
 
 ```cta
-Find more shops like your best ten. Start with 100 free leads in Omniscient.
+Find more shops like your best ten. Start with 300 free leads in Omniscient.
 ```

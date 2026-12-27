@@ -44,7 +44,7 @@ Never shrink Omniscient to one feature ("answers with quotes", "a CRM that fills
 
 ## Pricing (state exactly)
 
-Read on /pricing/ on December 27, 2026. 14-day free trial of everything in Pro, no credit card, with 100 leads and unlimited outreach emails from your own mailboxes. No Free plan. Each price is one seat plus the leads you pick, billed yearly. Leads are added 50 at a time and shared by the team, and unused ones stay with you.
+Read on /pricing/ on December 27, 2026. 14-day free trial of everything in Pro, no credit card, with 300 leads and unlimited outreach emails from your own mailboxes. No Free plan. Each price is one seat plus the leads you pick, billed yearly. Leads are added 50 at a time and shared by the team, and unused ones stay with you.
 
 - **Basic:** $39 a seat a month billed yearly ($47 monthly), plus leads at $0.04 each. Lead lists from one sentence, 1 prospecting AI agent per seat, unlimited outreach emails from your own mailboxes, follow-up workflows, email sync, Chrome extension, pipeline board, custom objects, clean data, MCP for Claude, ChatGPT and Cursor, API and webhooks, about 100 apps.
 - **Pro:** $69 a seat a month billed yearly ($83 monthly), plus leads at $0.03 each. Most popular. Everything in Basic plus 2 prospecting agents per seat, call notes and deal updates from calls and emails, meeting briefs, follow-up drafts, deal reviews, asking about any customer or deal, skills, auto-filled fields, sales forecast, website visits, email opens and clicks, A/B/C testing, free seats for teammates who don't sell.

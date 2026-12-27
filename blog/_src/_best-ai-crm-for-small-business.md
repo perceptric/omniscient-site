@@ -119,7 +119,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - Basic: [$39/seat/month billed annually](/pricing/) or $47 billed monthly, plus $0.04 a lead
 - Pro: $69/seat/month billed annually or $83 billed monthly, plus $0.03 a lead
 - Enterprise: $339/seat/month billed annually or $407 billed monthly, plus $0.02 a lead
-- 14-day free trial of Pro with 100 leads, no card needed
+- 14-day free trial of Pro with 300 leads, no card needed
 
 ### 2. HubSpot
 
@@ -461,5 +461,5 @@ A: Check three things before you connect a mailbox: who on your team can see the
 ```
 
 ```cta
-See who your next customers could be. Describe them to Otto and start with 100 free leads.
+See who your next customers could be. Describe them to Otto and start with 300 free leads.
 ```

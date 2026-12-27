@@ -77,7 +77,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - Basic: [$39/month](/pricing/), plus $0.04 a lead
 - Pro: $69/month, plus $0.03 a lead
 - Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 100 leads, no card
+- 14-day trial of Pro with 300 leads, no card
 
 **Three people pay:** $117 a month on Basic, plus leads
 
@@ -339,5 +339,5 @@ A: No. Omniscient finds new buyers and writes to them one at a time from your ow
 ```
 
 ```cta
-Let Brevo keep the newsletter. Describe your next customer to Otto and start with 100 free leads.
+Let Brevo keep the newsletter. Describe your next customer to Otto and start with 300 free leads.
 ```

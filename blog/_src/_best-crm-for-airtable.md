@@ -80,7 +80,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - Basic: [$39/month](/pricing/), plus $0.04 a lead
 - Pro: $69/month, plus $0.03 a lead
 - Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 100 leads, no card
+- 14-day trial of Pro with 300 leads, no card
 
 **Five people pay:** $195 a month on Basic, plus leads
 
@@ -372,5 +372,5 @@ A: Export the table as a CSV, tidy up company names, import a small batch first,
 ```
 
 ```cta
-Bring your base as a CSV. Otto will find the people who should have been in it, with 100 free leads to start.
+Bring your base as a CSV. Otto will find the people who should have been in it, with 300 free leads to start.
 ```
