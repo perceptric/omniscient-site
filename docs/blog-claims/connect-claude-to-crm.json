@@ -1,0 +1,90 @@
+{
+  "evidence_scope": "Claude help center articles on connectors and custom connectors, HubSpot, Attio, Pipedrive, Close, Clarify, Day AI and folk connection guides, tryomniscient.com/product/mcp",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "steps-date",
+      "claim": "Every guide was read on December 27, 2026",
+      "status": "supported",
+      "evidence": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"
+    },
+    {
+      "id": "custom",
+      "claim": "Custom connectors work on Free, Pro, Max, Ultra, Team and Enterprise; Free is limited to one. Steps: + Add, Add custom connector, paste the URL including any path, check the sign-in method, Add. To edit, remove and re-add. Claude connects from Anthropic's cloud, so private servers and VPNs fail. Not verified by Anthropic",
+      "status": "supported",
+      "evidence": "https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp"
+    },
+    {
+      "id": "team",
+      "claim": "Owners add a connector in Organization settings; members sign in one by one; Tools tab has Always allow, Always ask and Blocked, which users can't override; requests are on by default on Team; a shared key gives everyone that key's access",
+      "status": "supported",
+      "evidence": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"
+    },
+    {
+      "id": "trouble",
+      "claim": "Reconnect in a private window; remove access in the service and connect again; \"You already have a connector with this URL\"",
+      "status": "supported",
+      "evidence": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities and https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp"
+    },
+    {
+      "id": "hubspot",
+      "claim": "HubSpot needs a paid Claude plan and Super Admin approval for users without App Marketplace access; 10 records at a time; Write tools to Needs Approval; use the latest models; reconnect after permission changes",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude"
+    },
+    {
+      "id": "hubspot-delete",
+      "claim": "HubSpot's connector can't delete records",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/integrations/frequently-asked-questions-ai-connectors"
+    },
+    {
+      "id": "attio",
+      "claim": "Customize, Connectors, +, Attio, Confirm access; Claude sees only what you can see",
+      "status": "supported",
+      "evidence": "https://attio.com/apps/claude"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "Customize, Connectors, Connect, Allow and install; Claude may not load every tool by default",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/mcp-claude"
+    },
+    {
+      "id": "close",
+      "claim": "Paid plan for the library on the web, free plan works in Claude Desktop; read, write safe and write destructive scopes; cards for leads, contacts and tasks in Claude",
+      "status": "supported",
+      "evidence": "https://help.close.com/docs/mcp-server"
+    },
+    {
+      "id": "clarify",
+      "claim": "Browse connectors, add Clarify, connect and select the organization",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/integrations/mcp"
+    },
+    {
+      "id": "day",
+      "claim": "Day AI is in the Claude directory; claude mcp add day-ai --transport http https://day.ai/api/mcp",
+      "status": "supported",
+      "evidence": "https://day.ai/mcp"
+    },
+    {
+      "id": "folk",
+      "claim": "folk's server address is https://mcp.folk.app/mcp, on every plan",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Address https://app.tryomniscient.com/api/mcp, owner or admin approves, read only or read and write, every plan; 14-day trial; call notes and deal suggestions on Pro",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/mcp and https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "week",
+      "claim": "The weekly routine, with 9:00 on Monday and 16:00 on Friday, is a suggested schedule",
+      "status": "example",
+      "evidence": "Suggested schedule"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+[{"file":"two-ways.svg","svgTitle":"Two ways to connect Claude to a CRM","desc":"The directory has HubSpot, Attio, Pipedrive, Close, Clarify and Day AI: search, connect and sign in. A custom connector suits folk, Omniscient and any CRM with an MCP server: paste the address, check the sign-in method and connect.","type":"cards","label":"Two ways to connect","title":"Look in the directory first","cols":2,"items":[
+{"icon":"search","name":"Directory","text":"Search, connect and sign in. Also has Clarify and Day AI","logos":["hubspot.com","attio.com","pipedrive.com","close.com"],"hero":true},
+{"icon":"link","name":"Custom connector","text":"Paste the server address, check the sign-in method and connect","logos":["tryomniscient.com","folk.app"]}]},
+{"file":"team-setup.svg","svgTitle":"Setting up a CRM connector for a team","desc":"An owner adds the connector in Organization settings, the owner sets what each tool may do, each person connects with their own CRM login, and the team tests with one read-only question.","type":"flow","label":"For a team","title":"One owner, then everyone signs in","items":[
+{"icon":"settings","name":"Owner adds it","text":"In Organization settings"},
+{"icon":"lock","name":"Owner sets limits","text":"Allow, ask or block"},
+{"icon":"key","name":"Each person signs in","text":"With their own CRM login"},
+{"icon":"check","name":"Test it","text":"One read-only question"}],"hero":2}]
