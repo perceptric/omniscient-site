@@ -1,3 +1,5 @@
+# GitHub's own schedule proved unreliable here, so an hourly Claude scheduled task ("Omniscient blog timer") also starts
+# this workflow, which then waits for the exact minute.
 # Publishes the blog's finished drafts at the random times in docs/blog-queue.csv (publish_at, UTC). Checks about every
 # 15 minutes and puts up one post at most, then starts the normal site build. See tools/blog-publish.mjs and README, Blog.
 # To pause publishing: Actions, Publish blog, Disable workflow.
@@ -19,7 +21,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 85
     steps:
       - uses: actions/checkout@v4
         with:
@@ -27,6 +29,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Wait for the exact minute of a post due within the hour
+        run: |
+          node tools/blog-publish.mjs --wait
+          git pull --ff-only origin main
       - id: due
         run: echo "slug=$(node tools/blog-publish.mjs --due)" >> "$GITHUB_OUTPUT"
       - name: Install the browser that draws share images and checks the page

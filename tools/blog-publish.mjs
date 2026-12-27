@@ -2,6 +2,7 @@
 //
 //   node tools/blog-publish.mjs           what's due, what's coming up and which drafts are missing (changes nothing)
 //   node tools/blog-publish.mjs --due     prints the slug that would go live now, or nothing (changes nothing)
+//   node tools/blog-publish.mjs --wait    when nothing is due, waits for a ready post due in the next 62 minutes
 //   node tools/blog-publish.mjs --go      publishes that one post: at most one a run, so late posts never bunch up
 //
 // A finished draft is blog/_src/_<slug>.md with `slug: <slug>` in its frontmatter, its pictures in assets/blog/<slug>/
@@ -68,6 +69,12 @@ const mode = process.argv[2] || "";
 
 if (mode === "--due") {
   if (next) console.log(next.slug);
+} else if (mode === "--wait") {
+  const soon = next ? null : planned.find((r) => new Date(r.publish_at) > now && new Date(r.publish_at) - now <= 62 * 60e3 && !waiting(r.slug));
+  if (soon) {
+    console.log(`Waiting for ${soon.slug} at ${soon.publish_at}`);
+    if (!process.env.BLOG_NOW) await new Promise((done) => setTimeout(done, new Date(soon.publish_at) - now + 1000));
+  } else console.log(next ? `${next.slug} is due` : "Nothing in the next hour");
 } else if (mode === "--go") {
   if (!next) { console.log("Nothing to publish."); process.exit(0); }
   const { slug } = next;
