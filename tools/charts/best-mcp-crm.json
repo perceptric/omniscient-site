@@ -1,0 +1,5 @@
+[{"file":"how-it-works.svg","svgTitle":"How an MCP CRM works","desc":"An AI app such as Claude or ChatGPT sends a request to the CRM's MCP server, the server checks who you are and what you may do, then reads or changes the CRM record.","type":"flow","label":"How it works","title":"From a question to a CRM record","items":[
+{"icon":"chat","name":"You ask","text":"In Claude, ChatGPT or Cursor"},
+{"icon":"plug","name":"MCP server","text":"Offers tools such as search"},
+{"icon":"shield","name":"Permission check","text":"Your login and the access you gave"},
+{"icon":"database","name":"CRM record","text":"Read, or changed with your OK"}],"hero":1}]

@@ -1,0 +1,132 @@
+{
+  "evidence_scope": "MCP guides and pricing pages of the nine vendors, plus monday CRM, Nutshell and Streak, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "omniscient",
+      "claim": "MCP on every plan for Claude, ChatGPT and Cursor; tools search, get_record, list_records, update_record, add_note; owner or admin approves; read only or read and write; turn off any time",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/mcp"
+    },
+    {
+      "id": "omniscient-prices",
+      "claim": "Basic $39, Pro $69, Enterprise $339 a seat yearly plus $0.04, $0.03 and $0.02 a lead; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Connector on all plans; create and update up to 10 records at a time, no delete; Super Admin approval and data permissions; audit log shows user and connector; marketing emails, landing pages and reports; paid Claude plan",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude and https://knowledge.hubspot.com/integrations/frequently-asked-questions-ai-connectors"
+    },
+    {
+      "id": "hubspot-prices",
+      "claim": "Free for up to two users at $0, Starter from $20, Professional from $100, Enterprise from $150",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales and https://www.hubspot.com/products/crm"
+    },
+    {
+      "id": "attio",
+      "claim": "All plans and members; tools for records, notes, tasks, emails and meeting data; approval by default; doesn't draft or send email; matches on unique values; prompt library",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/how-to-guides/attio-mcp-prompts-and-best-practices"
+    },
+    {
+      "id": "attio-prices",
+      "claim": "Free $0 for 3 seats; Plus $40 with 1 seat then $35; Pro $100 then $79; Ultra $1,000 with 5 seats then $189; SQL through MCP on Ultra",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "Every plan, token limits by plan with more to buy, actions in the change log, Skills, listed in both directories, follows user permissions",
+      "status": "supported",
+      "evidence": "https://www.pipedrive.com/en/features/mcp-server"
+    },
+    {
+      "id": "pipedrive-tools",
+      "claim": "Tools for activities, deals, leads, notes and projects; email tools need email sync, which starts on Growth; Claude may not load all tools by default",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/mcp-tools and https://support.pipedrive.com/en/article/email-sync and https://support.pipedrive.com/en/article/mcp-claude"
+    },
+    {
+      "id": "close",
+      "claim": "Three scopes; cards in Claude and ChatGPT; task completion needs write destructive; Cursor, VS Code and n8n",
+      "status": "supported",
+      "evidence": "https://help.close.com/docs/mcp-server"
+    },
+    {
+      "id": "close-prices",
+      "claim": "Solo $9 for one user, Essentials $35, Growth $99, Scale $139 yearly; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "clarify",
+      "claim": "Works with Claude, ChatGPT, Claude Code and Codex; same permissions as in Clarify; admin adds it on Claude for Business",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/integrations/mcp"
+    },
+    {
+      "id": "clarify-prices",
+      "claim": "Free $0 with 1,000 credits, Starter $40 for the workspace, Growth from $1,000 with advanced permissions; unlimited seats",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing"
+    },
+    {
+      "id": "day",
+      "claim": "In the Claude directory; tools match the agent tier; search objects, meeting transcripts, draft emails; SDK",
+      "status": "supported",
+      "evidence": "https://day.ai/mcp"
+    },
+    {
+      "id": "day-prices",
+      "claim": "Turbo $24, Professional $60, Executive $200, Super $800 an agent; teammates $0; at least one Professional or Executive agent needed",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing"
+    },
+    {
+      "id": "folk",
+      "claim": "Hosted server with OAuth for Claude, ChatGPT, Cursor and VS Code; read and write; follows your permissions",
+      "status": "supported",
+      "evidence": "https://www.folk.app/articles/folk-crm-mcp-review"
+    },
+    {
+      "id": "folk-prices",
+      "claim": "Standard $24, Premium $48, Enterprise from $80 yearly; deals from Premium; Standard shows the last 30 interactions; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "twenty",
+      "claim": "Pro $9, Organization $19, Enterprise $39; every cloud workspace has a native MCP server with OAuth, read and write; self-hosting; credit packs from $20 a month",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "others",
+      "claim": "monday runs a hosted MCP server",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/blog/crm-and-sales/crm-api-mcp/"
+    },
+    {
+      "id": "others-2",
+      "claim": "Nutshell's MCP integration is on all plans; Streak's MCP server is on paid plans",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/blog/mcp-server-integration and https://www.streak.com/pricing"
+    },
+    {
+      "id": "private",
+      "claim": "Claude connects from Anthropic's cloud, so a server on a private network needs extra setup",
+      "status": "supported",
+      "evidence": "https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp"
+    },
+    {
+      "id": "date",
+      "claim": "Pages were read on December 27, 2026",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md"
+    }
+  ]
+}
