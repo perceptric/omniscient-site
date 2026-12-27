@@ -1,0 +1,31 @@
+{
+  "evidence_scope": "Definition checked against Cognism's warm calling guide; tryomniscient.com ask-ai, prospecting and outreach pages; Gus the sign maker is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "Warm calls go to people who have already had some contact with or interest in the business; cold calls bring more objections",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/warm-calling-vs-cold-calling"
+    },
+    {
+      "id": "numbers",
+      "claim": "15 a week x 4 = 60; 24 of 60 = 40%; 9 of 60 = 15%; 4 x $1,800 = $7,200",
+      "status": "math",
+      "evidence": "Sample month"
+    },
+    {
+      "id": "creepy",
+      "claim": "A visit at 11:42 last night",
+      "status": "example",
+      "evidence": "Illustration"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Ask who asked for a price; job changes shown; workflows from your own mailbox stop on a reply",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/product/prospecting/ and https://tryomniscient.com/product/outreach/"
+    }
+  ]
+}
