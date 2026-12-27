@@ -1,0 +1,16 @@
+{
+  "evidence_scope": "LinkedIn Help and business.linkedin.com pages opened on Dec 27, 2026; tryomniscient.com product pages",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "notes", "claim": "Free accounts get three personal notes a month", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a563153"},
+    {"id": "connect", "claim": "Connections see each other's posts and updates; LinkedIn suggests connecting with people you know", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a702683"},
+    {"id": "catchup", "claim": "Job changes of your network under My Network, Catch up", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a794280"},
+    {"id": "recs", "claim": "Recommendations come from 1st-degree connections you've worked with", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a541653"},
+    {"id": "search", "claim": "Plain-language search for a role at a company", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a525054"},
+    {"id": "tools", "claim": "Unauthorized extensions and bots that copy data or act for you aren't permitted", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"},
+    {"id": "salesnav", "claim": "Sales Navigator has alerts such as job changes and new content, more filters and a free trial", "status": "supported", "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans"},
+    {"id": "omniscient", "claim": "Emails and calls land on the deal, brief before meetings, job changes tracked after you save a person, never reads LinkedIn in the background", "status": "supported", "evidence": "https://tryomniscient.com/product/meetings/ , https://tryomniscient.com/product/find-leads/ and https://tryomniscient.com/product/email-sync/"},
+    {"id": "example", "claim": "Rob with 14 open deals, three months each, four people per deal, 60 buildings; day nineteen; five minutes; 14 x 2 minutes = 28 minutes; '2017' and '6 AM' in the sample lines", "status": "example", "evidence": "Sample seller"}
+  ]
+}
