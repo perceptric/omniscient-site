@@ -1,0 +1,5 @@
+[{"file":"nimble-bill.svg","svgTitle":"A Nimble bill for four people","desc":"Nimble for four people a month: seats $119.60, email marketing $15, web chat and forms $12, together $146.60.","type":"bars","label":"Team of 4","title":"What the one plan becomes, a month","rows":[
+{"label":"Four seats","logo":"nimble.com","value":119.6,"display":"$119.60","group":1},
+{"label":"Email marketing","logo":"nimble.com","value":15,"display":"$15","group":1},
+{"label":"Web chat and forms","logo":"nimble.com","value":12,"display":"$12","group":1},
+{"label":"Together","logo":"nimble.com","value":146.6,"display":"$146.60","group":1,"hero":true}],"foot":"Seats billed yearly"}]
