@@ -1,0 +1,25 @@
+{
+  "evidence_scope": "Definition is common usage; tryomniscient.com meetings and ask-ai pages; all companies and lines are worked examples",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "A value proposition says who you help, what gets better and why you",
+      "status": "example",
+      "evidence": "Common definition, no source or figure claimed"
+    },
+    {
+      "id": "examples",
+      "claim": "Under 50 people, lunch at 12:15, 15 minutes for ten versions, first 15 seconds of a call",
+      "status": "example",
+      "evidence": "Sample lines and advice"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Calls saved with notes and quotes; ask questions across them",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/product/ask-ai/"
+    }
+  ]
+}
