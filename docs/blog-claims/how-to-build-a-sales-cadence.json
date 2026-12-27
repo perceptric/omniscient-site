@@ -1,0 +1,37 @@
+{
+  "evidence_scope": "Definition checked against Cognism's cadence guide; tryomniscient.com/product/outreach; schedules and counts are worked examples",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "A sales cadence is a structured sequence of touchpoints a salesperson uses to engage prospects",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/how-to-build-cadences-that-convert"
+    },
+    {
+      "id": "example",
+      "claim": "Seven touches on days 1, 1, 3, 6, 9, 12 and 15 to hotels with 140 rooms, a 15-second voicemail, a reply at 11 PM",
+      "status": "example",
+      "evidence": "A sample cadence, worded as 'say you sell'"
+    },
+    {
+      "id": "load",
+      "claim": "10 new prospects a day x 7 touches = 70 touches a day, of which 10 x 2 calls = 20; starting with 30 a day is three times that",
+      "status": "math",
+      "evidence": "Steady state of the sample cadence with no replies"
+    },
+    {
+      "id": "replies",
+      "claim": "12 replies from 100 people is 12%: 4 + 1 + 3 + 4 = 12",
+      "status": "math",
+      "evidence": "Sample split"
+    },
+    {
+      "id": "omniscient-outreach",
+      "claim": "Emails go from your own mailbox, follow-ups stop on a reply or booked meeting, LinkedIn steps wait in To do and are sent by hand",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/outreach/"
+    }
+  ]
+}
