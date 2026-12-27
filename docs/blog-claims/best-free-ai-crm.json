@@ -1,0 +1,144 @@
+{
+  "evidence_scope": "Vendors' pricing pages, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "clarify",
+      "claim": "Free with unlimited seats, 1,000 credits, 30 credits a meeting summary, 20,000 records and one campaign; Starter $40 a month for the workspace with 5,000 credits; Growth from $1,000 with workflow automation; call recorder on every plan",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing"
+    },
+    {
+      "id": "attio",
+      "claim": "Free at $0 for 3 seats and 50,000 records with email and calendar sync, subject lines and metadata shared; Plus $40 with one seat then $35, up to 10 seats; Pro $100 with one seat then $79, with sequences, call intelligence and custom objects; Ultra $1,000; MCP on every plan; 80% off annual Pro in year one for qualifying startups; 14-day trial of Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "salesforce",
+      "claim": "Free Suite $0; Starter Suite $25 with sales, service, marketing and Slack, monthly or yearly; Pro Suite $100 with quotes and forecasting; Core $195; 30-day trial",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "twenty",
+      "claim": "Open source; self-hosted Pro free; cloud Pro $9, Organization $19, Enterprise $39",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "zoho",
+      "claim": "Free at $0 for three users with 5,000 records, web forms, workflows and 50 emails a user a day; no inbox connection on the free plan; US paid prices don't load",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/free-crm.html"
+    },
+    {
+      "id": "capsule",
+      "claim": "Free at $0 for two users with 250 contacts and one pipeline; Starter $18 with 30,000 contacts, templates and a shared mailbox; Growth $36 with 60,000 contacts, 5 pipelines, 5 project boards, automations, email sync and AI summaries; Xero and QuickBooks; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/"
+    },
+    {
+      "id": "brevo",
+      "claim": "Free forever with a custom sales pipeline; Starter $9 a month from 5,000 emails; Standard $18 with marketing automation; phone, meetings and shared inbox",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/"
+    },
+    {
+      "id": "brevo-more",
+      "claim": "Brevo free plan sends up to 300 emails a day; Starter $9 from 5,000 emails a month; Standard $18; Professional $499 from 150,000 emails",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/"
+    },
+    {
+      "id": "apollo",
+      "claim": "Free plan with no time limit; Basic $49 and Professional $79 a seat; contact database and email sequences; credits reset monthly; one plan per account",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional from $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Basic $39, Pro $69 and Enterprise $339 a seat a month yearly; leads $0.04, $0.03 and $0.02; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Basic; call notes, briefs, follow-up drafts, deal updates, forecast, skills and free seats for non-sellers on Pro; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 300 leads, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "fa-at",
+      "claim": "Attio Free gives 200 Ask Attio credits a user and 250 workspace credits a month, with enrichment, workflows, email sync and MCP",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "fa-clar",
+      "claim": "Clarify Free gives 1,000 credits a month with the AI sales agent, meeting intelligence, call recorder and enrichment; a meeting summary costs 30 credits",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing"
+    },
+    {
+      "id": "fa-sf",
+      "claim": "Salesforce Free Suite includes AI that summarizes customer details and drafts emails, plus landing pages and 100 marketing emails a month",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/crm/free-crm/"
+    },
+    {
+      "id": "fa-tw",
+      "claim": "Twenty cloud Pro includes about 100 AI tasks a week per member; AI agents and email sync from Pro; an MCP server on every cloud workspace",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "fa-cap",
+      "claim": "Capsule's AI enrichment, summaries and connectors start on Growth and its AI pipeline generator on Starter",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/"
+    },
+    {
+      "id": "fa-zo",
+      "claim": "Zoho CRM's AI agents, call transcription and writing assistant start on Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "fa-br",
+      "claim": "Brevo's AI content generator and MCP start on Starter",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/"
+    },
+    {
+      "id": "fa-ap",
+      "claim": "Apollo lists AI features and call recording under Professional",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing"
+    },
+    {
+      "id": "trial",
+      "claim": "Omniscient's trial includes 300 leads",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "math",
+      "claim": "30 summaries x 30 credits = 900; 1,000 / 30 = 33 calls a month, about eight a week",
+      "status": "math",
+      "evidence": "https://www.clarify.ai/pricing"
+    },
+    {
+      "id": "example",
+      "claim": "The company with two people, 30 calls and 200 questions is an illustration",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "count",
+      "claim": "4 tools are ranked and 5 are listed as charging for AI, 9 in total",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md"
+    }
+  ]
+}
