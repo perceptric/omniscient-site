@@ -1,0 +1,10 @@
+[{"file":"what-arrives.svg","svgTitle":"What Fireflies sends to each CRM","desc":"What Fireflies says it sends: HubSpot and Salesforce get notes on deals, new contacts and tasks. Attio and Affinity get new contacts and tasks. Pipedrive and Zoho CRM get notes on deals and new leads. Close and folk get new contacts. Salesforce and Close can also sync past meetings. From fireflies.ai, December 2026.","type":"matrix","label":"Fireflies integrations","title":"What arrives after a call","head":[{"name":"Notes on deals"},{"name":"New people"},{"name":"Tasks"},{"name":"Past meetings"}],"rows":[
+{"name":"HubSpot","logo":"hubspot.com","cells":[true,true,true,"-"]},
+{"name":"Salesforce","logo":"salesforce.com","cells":[true,true,true,true]},
+{"name":"Pipedrive","logo":"pipedrive.com","cells":[true,true,"-","-"]},
+{"name":"Zoho CRM","logo":"zoho.com","cells":[true,true,"-","-"]},
+{"name":"Attio","logo":"attio.com","cells":["-",true,true,"-"]},
+{"name":"Affinity","logo":"affinity.co","cells":["-",true,"Reminders","-"]},
+{"name":"Close","logo":"close.com","cells":["-",true,"-",true]},
+{"name":"folk","logo":"folk.app","cells":["-",true,"-","-"]}],
+"foot":"A dash means the Fireflies page for that CRM doesn't mention it."}]
