@@ -1,0 +1,31 @@
+{
+  "evidence_scope": "Definition checked against Salesforce's what is CRM guide; tryomniscient.com omniscience and clean-data pages; the garden center is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "A CRM stores customer information such as contact details, interactions and sales opportunities",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/crm/what-is-crm/"
+    },
+    {
+      "id": "example",
+      "claim": "Green Corner with 12 staff, 9 emails, 3 calls, a visit on March 4, $6,200 last year",
+      "status": "example",
+      "evidence": "Sample record"
+    },
+    {
+      "id": "check",
+      "claim": "20 customers x 5 checks = 100; 68 fine = 68%",
+      "status": "math",
+      "evidence": "Sample check"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Emails, calls and meetings logged automatically; facts with quote and date; duplicates merged, details filled in",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/omniscience/ and https://tryomniscient.com/product/clean-data/"
+    }
+  ]
+}
