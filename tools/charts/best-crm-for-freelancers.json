@@ -1,0 +1,68 @@
+[
+ {
+  "file": "one-year.svg",
+  "svgTitle": "Price for one person",
+  "desc": "Bigin $0; Capsule $0; HubSpot $0; Attio $0; Dex $144; Less Annoying CRM $180; folk $288; Omniscient $468; Streak $588.",
+  "type": "bars",
+  "label": "One freelancer, one year",
+  "title": "Four tools are free and the rest cost $144 to $588 a year",
+  "rows": [
+   {
+    "label": "Bigin",
+    "logo": "zoho.com",
+    "value": 0.0,
+    "display": "$0"
+   },
+   {
+    "label": "Capsule",
+    "logo": "capsulecrm.com",
+    "value": 0.0,
+    "display": "$0"
+   },
+   {
+    "label": "HubSpot",
+    "logo": "hubspot.com",
+    "value": 0.0,
+    "display": "$0"
+   },
+   {
+    "label": "Attio",
+    "logo": "attio.com",
+    "value": 0.0,
+    "display": "$0"
+   },
+   {
+    "label": "Dex",
+    "logo": "getdex.com",
+    "value": 144.0,
+    "display": "$144"
+   },
+   {
+    "label": "Less Annoying CRM",
+    "logo": "lessannoyingcrm.com",
+    "value": 180.0,
+    "display": "$180"
+   },
+   {
+    "label": "folk",
+    "logo": "folk.app",
+    "value": 288.0,
+    "display": "$288"
+   },
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 468.0,
+    "display": "$468",
+    "hero": true
+   },
+   {
+    "label": "Streak",
+    "logo": "streak.com",
+    "value": 588.0,
+    "display": "$588"
+   }
+  ],
+  "foot": "Vendors' pricing pages, December 27, 2026. Paid monthly or yearly at the plan named in the text."
+ }
+]
