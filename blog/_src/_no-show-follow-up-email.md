@@ -2,7 +2,7 @@
 title: "12 No-Show Follow-Up Email Templates (2027)"
 slug: no-show-follow-up-email
 target_keyword: "no show follow up email"
-meta_description: "12 no-show follow-up emails in order, from five minutes into an empty call to the last polite note, plus a reminder that prevents the next one."
+meta_description: "12 no-show follow-up emails in order, from five minutes into an empty call to the last polite note, plus the reminder that helps prevent the next one."
 type: how-to
 topic: crm
 updated: 2026-12-27
