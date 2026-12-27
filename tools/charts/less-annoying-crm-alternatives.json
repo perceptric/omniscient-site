@@ -1,0 +1,62 @@
+[
+ {
+  "file": "team-of-four.svg",
+  "svgTitle": "What four users pay a month for automated follow-ups",
+  "desc": "Monthly cost for four users, billed yearly, on the plan where automated follow-ups start: Nimble $119.60, Omniscient Basic $156 plus leads, Freshsales Pro $156, Nutshell Pro $168, Salesflare Pro $196, Keap $249, Close Growth $396. Less Annoying CRM is $60 without automated emails.",
+  "type": "bars",
+  "label": "Four users, billed yearly",
+  "title": "A month, with follow-ups that run by themselves",
+  "rows": [
+   {
+    "label": "Less Annoying CRM",
+    "logo": "lessannoyingcrm.com",
+    "value": 60,
+    "display": "$60"
+   },
+   {
+    "label": "Nimble",
+    "logo": "nimble.com",
+    "value": 119.6,
+    "display": "$119.60"
+   },
+   {
+    "label": "Omniscient Basic",
+    "logo": "tryomniscient.com",
+    "value": 156,
+    "display": "$156",
+    "hero": true
+   },
+   {
+    "label": "Freshsales Pro",
+    "logo": "freshsales.io",
+    "value": 156,
+    "display": "$156"
+   },
+   {
+    "label": "Nutshell Pro",
+    "logo": "nutshell.com",
+    "value": 168,
+    "display": "$168"
+   },
+   {
+    "label": "Salesflare Pro",
+    "logo": "salesflare.com",
+    "value": 196,
+    "display": "$196"
+   },
+   {
+    "label": "Keap",
+    "logo": "keap.com",
+    "value": 249,
+    "display": "$249"
+   },
+   {
+    "label": "Close Growth",
+    "logo": "close.com",
+    "value": 396,
+    "display": "$396"
+   }
+  ],
+  "foot": "Less Annoying CRM is today's bill, without automatic emails. Omniscient's leads, Keap's setup and Close's calls are extra."
+ }
+]
