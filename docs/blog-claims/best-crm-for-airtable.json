@@ -1,0 +1,102 @@
+{
+  "evidence_scope": "airtable.com integration and sales pages, attio.com/apps/airtable, close.com/integrations, nutshell.com, zapier.com app pairs, and the pricing pages of the CRMs, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 100 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "attio-plans",
+      "claim": "Free up to 3 users. Plus $40 a month with 1 seat then $35 a seat billed yearly ($50 then $44 monthly), up to 10 seats. Pro $100 with 1 seat then $79 a seat billed yearly ($125 then $99 monthly). Ultra $1,000 with 5 seats. Sequences and call recording start on Pro. 14-day Pro trial. MCP on every plan",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "pipedrive-plans",
+      "claim": "14-day trial, no card. Email sync and automations start on Growth (50 automations a company). Leads and deals a seat: 2,500 on Lite, 5,000 on Growth. AI email writing on Premium. LeadBooster included from Premium. No limit on contacts",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "hubspot-plans",
+      "claim": "Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "salesforce-plans",
+      "claim": "Free Suite $0, Starter Suite $25 a user, Pro Suite $100 a user billed yearly, Core $195 a user billed yearly. Forecasting and quotes from Pro Suite. No Flow Builder or API on Starter; API on Pro Suite is an extra $25. 30-day trial",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "close-plans",
+      "claim": "Solo $9 a month billed yearly or $19 monthly for 1 user, Essentials $35 or $49 a user, Growth $99 or $109, Scale $139 or $149. Calls, texts and numbers billed on top. Workflows and Power Dialer from Growth. Call Assistant $50 a month plus $0.02 a minute. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "nutshell-plans",
+      "claim": "Foundation $13 a user billed yearly or $19 monthly, Growth $25 or $32, Pro $42 or $49, Business $59 or $67, Enterprise $79 or $89. 100 open leads on Foundation. Sales automation from Pro. 1,000 marketing contacts cost $25 a month. 14-day trial, no card. Free live support",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "folk-plans",
+      "claim": "Standard $24 a user billed yearly or $30 monthly, Premium $48 or $60, Enterprise from $80. 14-day trial, no card. Sequences, deals, API and Zapier start on Premium. Standard shows the last 30 interactions per contact",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "airtable-sf",
+      "claim": "Salesforce is the only CRM in Airtable's integrations list; the native connection needs an Enterprise subscription and admin permission; Zapier also works; report data syncs in and automations create or update records",
+      "status": "supported",
+      "evidence": "https://www.airtable.com/integrations/salesforce and https://www.airtable.com/integrations"
+    },
+    {
+      "id": "airtable-sales",
+      "claim": "Airtable markets itself as a customizable CRM with account planning, deal execution and pipeline management",
+      "status": "supported",
+      "evidence": "https://www.airtable.com/solutions/sales"
+    },
+    {
+      "id": "attio-airtable",
+      "claim": "Attio's Airtable app version 1.0, Nov 25, 2026; finds bases, reads structure, records and comments; read-only",
+      "status": "supported",
+      "evidence": "https://attio.com/apps/airtable"
+    },
+    {
+      "id": "whalesync",
+      "claim": "Whalesync offers a two-way sync of Close with Airtable, 7-day free trial; also in Attio's app list",
+      "status": "supported",
+      "evidence": "https://close.com/integrations and https://attio.com/apps"
+    },
+    {
+      "id": "nutshell-airtable",
+      "claim": "New Nutshell contacts from new Airtable records; new Nutshell leads added to Airtable; Nutshell sets up, maintains and pays for the connection",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/integrations/airtable"
+    },
+    {
+      "id": "zapier-airtable",
+      "claim": "Templates: HubSpot contacts and deal stages, Pipedrive deals and stages, Close activities, folk people from Airtable",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/airtable/integrations/hubspot, /pipedrive, /close and /folk"
+    },
+    {
+      "id": "five",
+      "claim": "5 x $39 = $195; $40 + 4 x $35 = $180; 5 x $20 = $100; 5 x $25 = $125; 5 x $100 = $500; 5 x $35 = $175; 5 x $13 = $65; 5 x $42 = $210; 5 x $48 = $240",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example",
+      "claim": "Automation number eleven, a list of thirty contacts, fifty rows, five thousand rows, the best ten and a hundred more",
+      "status": "example",
+      "evidence": "sample numbers for a story"
+    }
+  ]
+}
