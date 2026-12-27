@@ -1,0 +1,7 @@
+[{"file":"builds.svg","svgTitle":"Six things to build with the Attio API","desc":"In order: website form, product usage, orders, won deals, Friday export, nightly check.","type":"cards","label":"Attio API","title":"Six builds, in the order to do them","hero":0,"items":[
+{"icon":"file","name":"1. Website form","text":"No more copying from the inbox"},
+{"icon":"activity","name":"2. Product usage","text":"Last login and seats, every night"},
+{"icon":"dollar","name":"3. Orders","text":"What they bought and when it ends"},
+{"icon":"zap","name":"4. Won deals","text":"A webhook tells the next team"},
+{"icon":"download","name":"5. Friday export","text":"One spreadsheet for the boss"},
+{"icon":"check","name":"6. Nightly check","text":"Deals with no owner or next step"}]}]
