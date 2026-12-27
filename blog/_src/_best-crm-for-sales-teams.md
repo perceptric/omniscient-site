@@ -116,11 +116,11 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Finance:** gets dashboards.
 **What annoys people:** it's a work tool that learned sales, and sometimes it shows.
 
-**12 people pay:** [$336 a month on Pro](https://monday.com/crm/pricing).
+**12 people pay:** [$420 a month on Pro](https://monday.com/crm/pricing). Seats come in packs, so you'd buy 15.
 
 ## Sales team CRMs compared
 
-![Bar chart of monthly prices for 12 people: monday CRM $336, Freshsales $468, Nutshell $504, Omniscient $828, Attio $969, Close $1,188, HubSpot $1,200 and Salesforce $1,200](/assets/blog/best-crm-for-sales-teams/twelve.svg "The plan we'd choose for a team of 12")
+![Bar chart of monthly prices for 12 people: monday CRM $420, Freshsales $468, Nutshell $504, Omniscient $828, Attio $969, Close $1,188, HubSpot $1,200 and Salesforce $1,200](/assets/blog/best-crm-for-sales-teams/twelve.svg "The plan we'd choose for a team of 12")
 
 ```tools
 Tool | Domain | Happiest person | Weak spot | Price for 12 people
@@ -132,7 +132,7 @@ Close | close.com | The caller | Complex deals | [$1,188/month plus calls](https
 Attio | attio.com | The builder | Endless choice | [$969/month](https://attio.com/pricing)
 Freshsales | freshsales.io | The budget | Crowded menus | [$468/month](https://www.freshworks.com/crm/pricing/)
 Nutshell | nutshell.com | The new hire | Complex accounts | [$504/month](https://www.nutshell.com/pricing)
-monday CRM | monday.com | The project team | Sales depth | [$336/month](https://monday.com/crm/pricing)
+monday CRM | monday.com | The project team | Sales depth | [$420/month for 15 seats](https://monday.com/crm/pricing)
 ```
 
 ## Let the reps choose
@@ -184,7 +184,7 @@ If your CRM is always a week behind real life, choose [Omniscient](/). The rep t
 Q: What is the best CRM for a sales team?
 A: It depends on how you sell. Omniscient suits teams that want less data entry, HubSpot suits teams that work with marketing, and Close suits teams that sell by phone.
 Q: How much does a CRM cost for a 12-person sales team?
-A: On the plans we compared, from $336 to $1,200 a month. Calling, onboarding and extra leads can add to that.
+A: On the plans we compared, from $420 to $1,200 a month. Calling, onboarding and extra leads can add to that.
 Q: How do I get sales reps to use the CRM?
 A: Choose one that saves them time from the first week. Let them test it with their own deals, and remove every field nobody uses.
 Q: What should a sales manager look at every week?

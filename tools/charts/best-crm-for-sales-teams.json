@@ -2,16 +2,16 @@
  {
   "file": "twelve.svg",
   "svgTitle": "Price for 12 people",
-  "desc": "monday CRM $336; Freshsales $468; Nutshell $504; Omniscient $828; Attio $969; Close $1,188; HubSpot $1,200; Salesforce $1,200.",
+  "desc": "monday CRM $420; Freshsales $468; Nutshell $504; Omniscient $828; Attio $969; Close $1,188; HubSpot $1,200; Salesforce $1,200.",
   "type": "bars",
   "label": "Price a month for a team of 12",
-  "title": "monday CRM costs $336 a month for 12 people and HubSpot and Salesforce cost $1,200",
+  "title": "monday CRM costs $420 a month for 12 people and HubSpot and Salesforce cost $1,200",
   "rows": [
    {
     "label": "monday CRM",
     "logo": "monday.com",
-    "value": 336.0,
-    "display": "$336"
+    "value": 420,
+    "display": "$420"
    },
    {
     "label": "Freshsales",
@@ -57,6 +57,6 @@
     "display": "$1,200"
    }
   ],
-  "foot": "Vendors' pricing pages, December 27, 2026. Yearly billing, plans named in the text."
+  "foot": "Vendors' pricing pages, December 27, 2026. Yearly billing, plans named in the text. monday CRM is priced for its next pack of seats."
  }
 ]

@@ -58,7 +58,7 @@
     },
     {
       "id": "math",
-      "claim": "12 people: Omniscient 12 x 69 = $828; HubSpot 12 x 100 = $1,200; Salesforce 12 x 100 = $1,200; Close 12 x 99 = $1,188; Attio 100 + 11 x 79 = $969; Freshsales 12 x 39 = $468; Nutshell 12 x 42 = $504; monday 12 x 28 = $336",
+      "claim": "12 people: Omniscient 12 x 69 = $828; HubSpot 12 x 100 = $1,200; Salesforce 12 x 100 = $1,200; Close 12 x 99 = $1,188; Attio 100 + 11 x 79 = $969; Freshsales 12 x 39 = $468; Nutshell 12 x 42 = $504; monday sells a pack of 15: 15 x 28 = $420",
       "status": "math",
       "evidence": "docs/blog-prices.md"
     },
@@ -73,6 +73,12 @@
       "claim": "The list covers 9 tools",
       "status": "supported",
       "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "monday-packs",
+      "status": "supported",
+      "claim": "monday CRM seats are sold in packs of 3, 5, 10, 15, 20, 25, 30 and 40",
+      "evidence": "https://monday.com/crm/pricing"
     }
   ]
 }
