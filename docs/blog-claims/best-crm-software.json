@@ -1,0 +1,126 @@
+{
+  "evidence_scope": "Pricing pages of the 15 vendors, read December 27, 2026, plus HubSpot, Pipedrive and Salesforce help pages in docs/blog-tool-facts.md",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "omniscient",
+      "claim": "$39 Basic with leads, outreach, workflows and pipeline; $69 Pro with call notes, briefs and forecast; leads $0.02 to $0.04; 14-day trial, 100 leads, no card; no dialer",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Free $0 for two users and 1,000 contacts; Starter from $20; Professional from $100",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales"
+    },
+    {
+      "id": "hubspot-limits",
+      "claim": "Sequences and the forecast need Professional; $1,500 onboarding; view-only seats are free",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md"
+    },
+    {
+      "id": "salesforce",
+      "claim": "Starter Suite $25; Pro Suite $100 with quotes, forecasting and Flow Builder; Core $195 with scoring and pipeline inspection; 30-day trial",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "dynamics",
+      "claim": "Dynamics 365 Sales Professional $65, Microsoft 365, Enterprise $105, Premium $150 a user, paid yearly; Copilot and prebuilt agents from Enterprise; Outlook record creation and email summaries; export to Excel and Power BI",
+      "status": "supported",
+      "evidence": "https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "Email sync and automations start on Growth; five sequences a company on Growth; 14-day trial",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md"
+    },
+    {
+      "id": "zoho",
+      "claim": "Free for three users and 5,000 records; forecasting, calling and cadences from Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
+    },
+    {
+      "id": "monday",
+      "claim": "Basic $12 with 1,000 contacts and deals; sequences on Pro at $28; from three users",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "close",
+      "claim": "Solo $9; Essentials $35; Growth $99 with workflows and Power Dialer; calls billed on top; one plan per organization",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "attio",
+      "claim": "Free $0 for three seats; Pro $100 with one seat then $79; custom objects, sequences and call recording from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "freshsales",
+      "claim": "Growth $9 with phone, chat and email; Pro $39 with sequences and scoring; Enterprise $59 with forecasting insights",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/"
+    },
+    {
+      "id": "copper",
+      "claim": "Basic $23, 2,500 contacts; Professional $59, 15,000 contacts, with sales tracking, reports and workflows",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "nutshell",
+      "claim": "Foundation $13 with 100 open leads; Growth $25; Pro $42 with sales automation; free live support, onboarding and migration",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "folk",
+      "claim": "Standard $24; Premium $48 with deals and sequences; LinkedIn extension and WhatsApp sync",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "lacrm",
+      "claim": "$15 a user plus tax, one plan, 30-day trial, phone support, daily email, recommended limit of 50,000 contacts and companies",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/pricing"
+    },
+    {
+      "id": "twenty",
+      "claim": "Pro $9 cloud, free self-hosted; Organization $19 with record permissions; unlimited custom objects and workflows",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "ten",
+      "claim": "10 seats: monday 28 = $280; Omniscient 39 = $390; Freshsales 39 = $390 and 9 = $90; Nutshell 42 = $420; folk 48 = $480; Copper 59 = $590; Attio 100 + 9 x 79 = $811; Close 99 = $990; HubSpot 100 = $1,000 and 20 = $200; Salesforce 100 = $1,000",
+      "status": "math",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "leads",
+      "claim": "1,000 leads x $0.04 = $40 a month",
+      "status": "math",
+      "evidence": "https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "calls",
+      "claim": "40 calls a day, 20 people and over 100 people are rules of thumb we suggest",
+      "status": "example",
+      "evidence": "Our suggestion for choosing"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 15 tools; prices read on December 27, 2026",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md"
+    }
+  ]
+}
