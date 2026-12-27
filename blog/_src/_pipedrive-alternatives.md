@@ -52,7 +52,7 @@ I'd compare one specific thing: follow-up emails that go out without anybody rem
 
 ![Monthly cost for eight people with automatic follow-up emails: Clarify Starter $40, monday CRM Pro $280, Freshsales Pro $312, Omniscient Basic $312 before leads, Nutshell Pro $336, Salesflare Pro $392, Streak Pro $392, Attio Pro $653, Close Growth $792 and HubSpot Professional $800](eight-people-2027.svg "Eight people on the first plan that sends follow-ups. Billed yearly, except HubSpot's monthly price")
 
-Two small print notes. monday CRM sells seats in steps, so eight people buy ten. And I couldn't open Pipedrive's own price page or Zoho's US prices, so neither is on the chart. Put your last Pipedrive invoice next to it.
+Two small print notes. monday CRM sells seats in steps, so eight people buy ten. And we left Pipedrive and Zoho off the chart, because we couldn't confirm their US prices. Put your last Pipedrive invoice next to it.
 
 ```tools
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | Boards that need new deals
@@ -334,7 +334,7 @@ The limits have simply moved. Standard allows 10 custom fields for each type of 
 #### Price and plans
 
 - **Free:** $0 for 3 users and 5,000 records
-- **Paid plans:** [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html). US prices didn't load for us
+- **Paid plans:** [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
 
 ### 11. Less Annoying CRM
 
