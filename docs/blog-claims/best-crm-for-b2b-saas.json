@@ -976,15 +976,15 @@
     },
     {
       "id": "omni-plans",
-      "claim": "Omniscient: Growth $39 billed yearly or $47 monthly, 100 new leads and 5,000 emails a month; Pro $59 or $71, 2,000 leads and 10,000 emails, pipeline board and forecast; Enterprise $129 or $155, 10,000 leads and 50,000 emails; 14-day trial, no card; monthly costs 20% more",
+      "claim": "Omniscient: Growth $65 billed yearly or $78 monthly, 1,000 new leads with checked work emails, 5,000 outreach emails and 5 sending mailboxes a month, with the pipeline board, meeting briefs, AI notes and workflows; Pro $99 or $119, 2,000 leads, 10,000 emails and 10 sending mailboxes, forecast and targets, website visitors, fields filled by rules and 2 prospecting agents; Enterprise $149 or $179, 10,000 leads, 50,000 emails and 15 sending mailboxes; 14-day trial, no card; monthly costs 20% more",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/"
     },
     {
       "id": "omni-team",
-      "claim": "Five Omniscient seats cost $195, $295 or $645 a month billed yearly",
+      "claim": "Five Omniscient seats cost $325, $495 or $745 a month billed yearly",
       "status": "math",
-      "evidence": "5 x $39, 5 x $59, 5 x $129"
+      "evidence": "5 x $65, 5 x $99, 5 x $149"
     },
     {
       "id": "rating-zoho-crm",
@@ -1150,9 +1150,9 @@
     },
     {
       "id": "omni-team-of-4",
-      "claim": "Four Omniscient seats cost $156 a month on Growth or $236 on Pro, billed yearly",
+      "claim": "Four Omniscient seats cost $260 a month on Growth or $396 on Pro, billed yearly. Freshsales Pro at $156 and Salesflare Pro at $196 cost less",
       "status": "math",
-      "evidence": "4 x $39 = $156, 4 x $59 = $236"
+      "evidence": "4 x $65 = $260, 4 x $99 = $396, 4 x $39 = $156, 4 x $49 = $196"
     },
     {
       "id": "hubspot-team-of-4",
@@ -1258,9 +1258,9 @@
     },
     {
       "id": "omni-features-app",
-      "claim": "Daily lead searches, website visitors and meeting briefs are on Pro; deal reviews, SSO, SCIM and audit logs are on Enterprise; Otto makes demo decks and proposals; the morning digest goes out on weekdays",
+      "claim": "Daily lead searches and website visitors are on Pro; the pipeline board and meeting briefs are on every plan; deal reviews, SSO, SCIM and audit logs are on Enterprise; Otto makes demo decks and proposals; the morning digest goes out on weekdays",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/, and the app code read 2026-12-27 (src/lib/plans.ts, src/lib/digest.ts, src/lib/skills/defs/win.ts)"
+      "evidence": "https://tryomniscient.com/pricing/ for the plans, and the app code read 2026-12-27 (src/lib/digest.ts, src/lib/skills/defs/win.ts) for the rest"
     }
   ]
 }

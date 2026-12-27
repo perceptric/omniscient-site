@@ -23,7 +23,7 @@ The plans matter as much as the features. In both CRMs, the feature you need may
 Name | Domain | What it is | Starting price | Best for
 Attio | attio.com | A flexible CRM with email sync, sequences on Pro and AI on credits | [Free for up to 3 users, Plus from $40 a month for the workspace and first user, billed yearly](https://attio.com/pricing) | Teams that want to design their own data model
 HubSpot | hubspot.com | A customer platform with marketing, sales and service hubs on one CRM | [Free for up to 2 users, Sales Hub Starter from $20 per seat a month](https://www.hubspot.com/pricing/sales) | Teams whose leads come from marketing
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $65 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 The third tool in the table is Omniscient, which is an agentic CRM with a built-in AI agent. Consider it if you want that agent to find leads and write up your calls. It has no phone dialer and no bulk marketing email.
@@ -274,9 +274,9 @@ You can bring companies, contacts, deals and notes over from HubSpot or Attio.
 
 ### Limits and price
 
-Omniscient can't dial a phone or send bulk marketing email. The pipeline board and forecast start on Pro, and deal reviews need Enterprise. It's newer than Attio and HubSpot, with a shorter track record.
+Omniscient can't dial a phone or send bulk marketing email. The forecast starts on Pro, and deal reviews need Enterprise. It's newer than Attio and HubSpot, with a shorter track record.
 
-[Omniscient's plans](/pricing/) cost $39 a seat on Growth, $59 on Pro and $129 on Enterprise, billed yearly. For six people, that's $234, $354 or $774 a month. AI is in the seat price, so there are no credits to count. The trial is free for 14 days, with no credit card.
+[Omniscient's plans](/pricing/) cost $65 a seat on Growth, $99 on Pro and $149 on Enterprise, billed yearly. For six people, that's $390, $594 or $894 a month. Attio Pro is cheaper than Omniscient Pro, at $495, while Omniscient Growth costs less than Attio Pro and HubSpot Professional. Each Growth seat comes with 1,000 new leads a month, sending mailboxes and the pipeline board. AI is in the seat price, so there are no credits to count. The trial is free for 14 days, with no credit card.
 
 HubSpot is still the better fit if campaigns bring in your buyers, and Attio is the better fit if you want to design your own CRM.
 

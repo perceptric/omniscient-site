@@ -35,12 +35,12 @@ Total | [~ Billed upfront: $1,440] | $120
 
 Keep the last row in mind when you budget. Day AI bills annually and upfront, so the first invoice is $1,440.
 
-If you'd rather pay per person, you can compare Day AI with Omniscient. Omniscient is an agentic CRM for the whole sales motion, and it includes lead finding on every plan. It hasn't been around as long, and you need Pro, at $59 a seat a month billed yearly, to get a pipeline board.
+If you'd rather pay per person, you can compare Day AI with Omniscient. Omniscient is an agentic CRM for the whole sales motion, and it includes lead finding and a pipeline board on every plan. Plans start at $65 a seat a month billed yearly, and it hasn't been around as long.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Day AI | day.ai | A customer memory with AI agents that each have a name, a job and a person they report to | [$24 per agent a month, billed annually](https://day.ai/pricing) | GTM teams that want to hire agents for set roles
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$65 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 ## How Day AI works
@@ -159,7 +159,7 @@ Here's what each step up adds:
 
 The cost depends on how many people get an agent and which tier each one is on. Here are three ways to set up a team of 5:
 
-![What a team of 5 pays a month: on Day AI, 1 Professional and 4 Turbo agents cost $156, 5 Professional agents $300 and 5 Executive agents $1,000; on Omniscient, Growth costs $195, Pro $295 and Enterprise $645](team-cost.svg "A team of 5's monthly bill")
+![What a team of 5 pays a month: on Day AI, 1 Professional and 4 Turbo agents cost $156, 5 Professional agents $300 and 5 Executive agents $1,000; on Omniscient, Growth costs $325, Pro $495 and Enterprise $745](team-cost.svg "A team of 5's monthly bill")
 
 1. **One Professional agent and four Turbo agents:** $156 a month
 2. **Five Professional agents:** $300 a month
@@ -225,7 +225,7 @@ Otto is Omniscient's built-in agent, and it works from a shared memory called [O
 
 ### Finding customers comes with every plan
 
-Every Omniscient plan can find leads, starting with 100 new ones a seat each month on Growth. You tell Otto who you sell to, such as finance leads at mid-size software companies, and it comes back with a lead list that includes work emails.
+Every Omniscient plan can find leads, starting with 1,000 new ones a seat each month on Growth. You tell Otto who you sell to, such as finance leads at mid-size software companies, and it comes back with a lead list that includes work emails.
 
 ### Otto asks before it changes a deal
 
@@ -237,11 +237,11 @@ Day AI lets you set approvals tool by tool, while Otto asks each time. In the an
 
 With Omniscient, everyone needs a paid seat, including teammates who only help out. It doesn't have a phone dialer or bulk marketing email, and as a newer product, it has a shorter track record.
 
-You need Pro for the forecast and the pipeline board, and Enterprise for deal reviews. The board shows each deal's amount, close date and owner by stage:
+You need Pro for the forecast and Enterprise for deal reviews. The pipeline board comes with every plan, and it shows each deal's amount, close date and owner by stage:
 
-![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on Pro and up")
+![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on every plan")
 
-[Omniscient's plans](/pricing/) cost $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly, with the CRM's AI included. For a team of three, that's $117, $177 or $387 a month. If you only need help with the customers you have, Day AI's $120 is the better price.
+[Omniscient's plans](/pricing/) cost $65 per seat a month on Growth, $99 on Pro and $149 on Enterprise, billed yearly, with the CRM's AI included. For a team of three, that's $195, $297 or $447 a month. Day AI is cheaper for that team at $120, so it's the better price if you only need help with the customers you have. Each Growth seat includes 1,000 new leads a month with checked work emails, 5 sending mailboxes, workflows, AI notes and the pipeline board.
 
 If you're moving from HubSpot, Salesforce, Attio or Pipedrive, Omniscient can import your data.
 
@@ -265,7 +265,7 @@ A: Yes, it works as a CRM on its own. Its agents create and update people and or
 Q: What can a Day AI agent do?
 A: A Day AI agent is an AI worker with a name, a job description and a person it reports to. It starts from a template, such as Business Development Representative or Account Executive, and reads the shared customer memory. It then runs skills on a schedule, when something happens or when you ask. You choose which tools need your approval.
 Q: What's the best option if Day AI's pricing doesn't fit your team?
-A: We'd recommend Omniscient, an agentic CRM for the whole sales motion with AI in every seat, from $39 a month billed yearly. Its agent, Otto, finds leads, writes up calls and suggests deal updates. If you mainly want records that update themselves in one system, look at Lightfield as well.
+A: We'd recommend Omniscient, an agentic CRM for the whole sales motion with AI in every seat, from $65 a month billed yearly. Its agent, Otto, finds leads, writes up calls and suggests deal updates. If you mainly want records that update themselves in one system, look at Lightfield as well.
 ```
 
 ```cta

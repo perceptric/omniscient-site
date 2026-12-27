@@ -36,7 +36,7 @@ If you want a CRM with less setup, you can compare Salesforce with Omniscient. O
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Salesforce | salesforce.com | A sales CRM platform with Agentforce agents, forecasting and a large app marketplace | [Free Suite at $0, Starter Suite at $25 per user a month](https://www.salesforce.com/sales/pricing/) | Growing and large companies that want a CRM they can shape to any process
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$65 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 ## What does Salesforce do better than other CRMs?
@@ -137,7 +137,7 @@ One detail to plan for is the flow limit on Pro Suite. If you build one flow eac
 
 A team of 5 pays $125 a month on Starter Suite and $500 on Pro Suite. After that, the price climbs quickly, to $975 a month on Core and $1,975 on Advanced, both billed yearly. Here's how those totals compare with Omniscient's:
 
-![What a team of 5 users pays a month: Salesforce Starter Suite $125, Pro Suite $500, Core $975 and Advanced $1,975; Omniscient Growth $195, Pro $295 and Enterprise $645, billed yearly](team-cost.svg "A team of 5 users")
+![What a team of 5 users pays a month: Salesforce Starter Suite $125, Pro Suite $500, Core $975 and Advanced $1,975; Omniscient Growth $325, Pro $495 and Enterprise $745, billed yearly](team-cost.svg "A team of 5 users")
 
 For a team of six, Pro Suite is $600 a month, or $7,200 for the year. Core is $1,170 a month, or $14,040 a year.
 
@@ -207,11 +207,11 @@ Otto also builds lead lists with work emails, and its [skills](/product/skills/)
 
 ### Where Omniscient falls short
 
-Omniscient has no phone dialer or bulk marketing email. Its pipeline board and forecast start on Pro, and deal reviews come with Enterprise. It's also a much newer product than Salesforce, with a shorter track record.
+Omniscient has no phone dialer or bulk marketing email. Its forecast starts on Pro, and deal reviews come with Enterprise. It's also a much newer product than Salesforce, with a shorter track record.
 
 ### What it costs, and how to test it
 
-[Omniscient's plans](/pricing/) cost $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly, and AI comes with every seat. A team of six would pay $354 a month on Omniscient Pro, compared with $600 on Salesforce Pro Suite.
+[Omniscient's plans](/pricing/) cost $65 per seat a month on Growth, $99 on Pro and $149 on Enterprise, billed yearly, and AI comes with every seat. A team of six would pay $594 a month on Omniscient Pro, which is about the same as $600 on Salesforce Pro Suite. If you don't need a forecast, Growth is $390 a month for six. Each Growth seat includes 1,000 new leads a month with checked work emails, 5 sending mailboxes, workflows, AI notes and the pipeline board.
 
 You can test it without leaving Salesforce. The [import from Salesforce](/integrations/) uses read-only access and brings over accounts, contacts, leads, opportunities and notes. You start it in Settings, under Imports:
 
@@ -239,7 +239,7 @@ A: They were replaced. Core takes the place of Enterprise at $195 per user a mon
 Q: Is Salesforce good for small businesses?
 A: It can be, especially on Starter Suite at $25 per user a month, which covers sales, service, marketing and commerce and comes with Slack. The cost jumps when you need quotes, a forecast or automated flows. Those start on Pro Suite at $100 per user a month, billed yearly.
 Q: What is an easier CRM to start with than Salesforce?
-A: Omniscient is an agentic CRM for the whole sales motion, and it's the one we'd recommend. Otto, its agent, finds leads, preps meetings and suggests deal updates, from $39 a seat a month billed yearly. A read-only import brings your Salesforce records over. Teams that mainly want sales and marketing together may prefer HubSpot.
+A: Omniscient is an agentic CRM for the whole sales motion, and it's the one we'd recommend. Otto, its agent, finds leads, preps meetings and suggests deal updates, from $65 a seat a month billed yearly. A read-only import brings your Salesforce records over. Teams that mainly want sales and marketing together may prefer HubSpot.
 ```
 
 ```cta

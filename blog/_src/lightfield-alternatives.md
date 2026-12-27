@@ -93,7 +93,7 @@ What do you need most?
 
 ### 1. Omniscient
 
-Omniscient is an agentic CRM for the whole sales motion, which means one tool finds leads, runs your outreach, writes up meetings and suggests deal updates. Its prices are public, and Growth costs $234 a month for six people.
+Omniscient is an agentic CRM for the whole sales motion, which means one tool finds leads, runs your outreach, writes up meetings and suggests deal updates. Its prices are public, and Growth costs $390 a month for six people.
 
 Record updates come from Otto, the built-in agent. Otto reads the meeting transcript from Zoom, Google Meet or Teams and writes the notes, so no bot has to join your call. The notes below show what was learned and who does what next:
 
@@ -133,14 +133,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Cons:**
 
-- The pipeline board and forecast start on Pro at $59. If your team of six reviews deals on a board, you'll pay $354 a month.
+- The forecast and targets start on Pro at $99. If your team of six needs them, you'll pay $594 a month.
 - It doesn't record calls itself. It reads the transcripts from Zoom, Google Meet and Teams, so transcription has to be on.
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
+- Growth: [$65/seat/month billed annually](/pricing/)
+- Pro: $99/seat/month billed annually
+- Enterprise: $149/seat/month billed annually
 - 14-day free trial on every plan, no card needed
 
 ### 2. HubSpot
@@ -401,7 +401,7 @@ The table below compares all 9 tools on their best feature and starting price:
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$65/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | Not rated | Free CRM with marketing tools | [Free, then from $20/seat/month](https://www.hubspot.com/pricing/sales)
 Attio | attio.com | Not rated | Your own objects and fields | [$40/month, then $35/seat/month billed annually](https://attio.com/pricing)
 Day AI | day.ai | Not rated | Agents priced by the job | [$60/month for the first agent, billed annually](https://day.ai/pricing)
@@ -461,9 +461,9 @@ If you decide to take the sales call, these five questions will make the quote e
 
 You can then put the answers next to the prices below. They're for a team of five, so add one more seat for a team of six:
 
-![What a team of 5 pays a month on yearly billing: Omniscient Growth $195, Pro $295 and Enterprise $645; Clarify Starter $40 for unlimited seats; Day AI $60 for one Professional agent with teammates free; HubSpot Starter from $100; folk Standard $120; Close Essentials $175; Attio Plus $180; Apollo.io Basic $245. Lightfield sells yearly plans through sales, and Monaco starts with a $10,000 upfront commit in credits.](team-cost.svg)
+![What a team of 5 pays a month on yearly billing: Omniscient Growth $325, Pro $495 and Enterprise $745; Clarify Starter $40 for unlimited seats; Day AI $60 for one Professional agent with teammates free; HubSpot Starter from $100; folk Standard $120; Close Essentials $175; Attio Plus $180; Apollo.io Basic $245. Lightfield sells yearly plans through sales, and Monaco starts with a $10,000 upfront commit in credits.](team-cost.svg)
 
-On [Omniscient](/pricing/), for example, the sixth person takes Growth from $195 to $234 a month. The AI that suggests updates is part of the seat, so there's no capture seat to add.
+On [Omniscient](/pricing/), for example, the sixth person takes Growth from $325 to $390 a month. The AI that suggests updates is part of the seat, so there's no capture seat to add.
 
 ## How to choose a Lightfield alternative
 

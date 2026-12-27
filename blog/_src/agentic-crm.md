@@ -145,11 +145,11 @@ The two categories are getting closer, because HubSpot and Salesforce now sell a
 
 ## How much does an agentic CRM cost?
 
-For a team of five, an agentic CRM can cost anywhere from $195 to $1,725 a month, billed yearly. The first number is Omniscient Growth, and the second is Salesforce Core with its sales agents added.
+For a team of five, an agentic CRM can cost anywhere from $60 to $1,725 a month, billed yearly. The first number is Day AI with one agent and free teammates, and the second is Salesforce Core with its sales agents added. Omniscient Growth, with the agent in every seat, is $325.
 
 The range is this wide because vendors charge for agents in four different ways:
 
-![Four ways agentic CRMs charge: Omniscient puts AI in the seat, from $39 per seat a month billed yearly; Day AI charges per agent, at $60 a month for the first agent and from $24 for more, with teammates free; Lightfield sells yearly plans through its sales team, with $200 a month for each extra capture seat; HubSpot, Attio and Salesforce run agents and AI features on credits](pricing-models.svg "Four ways to pay for agents")
+![Four ways agentic CRMs charge: Omniscient puts AI in the seat, from $65 per seat a month billed yearly; Day AI charges per agent, at $60 a month for the first agent and from $24 for more, with teammates free; Lightfield sells yearly plans through its sales team, with $200 a month for each extra capture seat; HubSpot, Attio and Salesforce run agents and AI features on credits](pricing-models.svg "Four ways to pay for agents")
 
 - **AI in the seat:** Every seat includes the agent, so your bill only changes when you hire.
 - **Per agent:** You pay for each agent, and your teammates may join free.
@@ -200,14 +200,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Cons:**
 
-- The pipeline board starts on Pro at $59. For five people, that's $295 a month.
-- Deal reviews come with Enterprise at $129, so managers who want them should budget for that plan.
+- The sales forecast starts on Pro at $99. For five people, that's $495 a month.
+- Deal reviews come with Enterprise at $149, so managers who want them should budget for that plan.
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
+- Growth: [$65/seat/month billed annually](/pricing/)
+- Pro: $99/seat/month billed annually
+- Enterprise: $149/seat/month billed annually
 - 14-day free trial on every plan, no card needed
 
 ### 2. Attio
@@ -373,7 +373,7 @@ The table below compares the six tools side by side:
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$65/seat/month billed annually](/pricing/)
 Attio | attio.com | Not rated | Custom agents from plain words | [$40/month with the first user, billed annually](https://attio.com/pricing)
 Day AI | day.ai | Not rated | Named agents with set roles | [$60/month for the first agent, billed annually](https://day.ai/pricing)
 Lightfield | lightfield.com | Not rated | Agents for outbound and deal risk | [Custom pricing, billed annually](https://lightfield.com/pricing)
@@ -413,7 +413,7 @@ A: An agentic CRM has built-in AI agents that do sales work for you, such as fin
 Q: What is the difference between an agentic CRM and a CRM with AI?
 A: An agentic CRM completes whole jobs across the sale, while a CRM with AI mostly answers questions and writes summaries when you ask. For example, after a call, an agentic CRM brings you the notes and a suggested close date. Many classic CRMs now sell agents too, so check which jobs they can do on the plan you'd buy.
 Q: How do vendors price an agentic CRM?
-A: It depends on the vendor. Omniscient includes agents in the seat, from $39 a month billed yearly. Day AI charges per agent, and each workspace needs one from $60 a month. HubSpot and Attio run AI on credits, and Lightfield sells yearly plans through its sales team. Salesforce's sales agents start at $150 a user on top of the plan.
+A: It depends on the vendor. Omniscient includes agents in the seat, from $65 a month billed yearly. Day AI charges per agent, and each workspace needs one from $60 a month. HubSpot and Attio run AI on credits, and Lightfield sells yearly plans through its sales team. Salesforce's sales agents start at $150 a user on top of the plan.
 Q: What features should an agentic CRM have?
 A: It should capture email, calendar and calls on the right records, and have agents that find leads, prepare meetings and suggest deal updates. Every change should show its source, wait for your approval and be easy to undo. Shared skills also help, because two reps then get the same quality of work. Omniscient keeps all of this on one shared memory.
 Q: Which agentic CRM is best for teams that need more than AI features?

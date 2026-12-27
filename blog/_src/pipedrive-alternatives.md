@@ -108,7 +108,7 @@ You can also ask Otto which deals need attention. In this example, it lists thre
 
 The pipeline board works much like Pipedrive's. Each column adds up its deals, and each card shows the company, amount, close date and owner:
 
-![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on Pro and up")
+![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on every plan")
 
 When the board needs new deals, Otto finds leads with work emails from one sentence, and a workflow writes to them from your own mailbox until they reply. Everything they say goes into Omniscience, a shared memory of every customer conversation that your team can ask questions. The Pipedrive importer brings your existing deals, people and notes across.
 
@@ -130,14 +130,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Cons:**
 
-- The pipeline board and forecast start on Pro at $59, so Growth won't replace your Pipedrive board.
+- The forecast starts on Pro at $99, while Pipedrive has a forecast view on Growth, its second plan.
 - It has no phone dialer or bulk marketing email, so phone teams and newsletter senders will need a second tool.
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
+- Growth: [$65/seat/month billed annually](/pricing/)
+- Pro: $99/seat/month billed annually
+- Enterprise: $149/seat/month billed annually
 - 14-day free trial on every plan, no card needed
 
 ### 2. HubSpot
@@ -551,7 +551,7 @@ Here's how the 13 tools compare on rating, best feature and starting price:
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$65/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Free CRM with marketing tools | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Zoho CRM | zoho.com | 4.3/5 | Blueprint process management | [See pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
 monday CRM | monday.com | 4.7/5 | Agents with simulation mode | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)
@@ -587,7 +587,7 @@ New leads, call notes and deal updates | [+ Omniscient] | Otto does the work, yo
 
 [Pipedrive](https://www.pipedrive.com/en) also has features that are hard to replace:
 
-- **A visual pipeline on every plan:** Reps drag deals through stages, and the board shows what to work on next. On Omniscient, the board starts on Pro.
+- **A visual pipeline on every plan:** Reps drag deals through stages, and the board shows what to work on next.
 - **Nova on every plan:** It records and transcribes meetings, then drafts a recap and CRM updates that you approve in one click.
 - **An AI Sales Assistant:** It suggests which deals and leads to work next, which helps when a rep's board is full.
 - **Unlimited contacts:** Pipedrive limits leads and deals instead, and a top-up raises one limit without a plan change.

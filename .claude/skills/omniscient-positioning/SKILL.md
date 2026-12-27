@@ -61,7 +61,7 @@ No phone dialer (Close fits phone teams). No bulk marketing email (HubSpot fits)
 
 ## Never say
 
-Deal Room, proposals, the Library, Experiences, Contract Management, contracts, e-signatures, renewal-notice alerts, Scout, tasks. Otto never writes contract text. Omniscient never automates LinkedIn. Never claim Omniscient lacks lead finding.
+Deal Room, proposals, the Library, Experiences, Contract Management, contracts, e-signatures, renewal-notice alerts, Scout, tasks. Otto never writes contract text. Omniscient never sends LinkedIn messages for you: a workflow can hold LinkedIn steps, the team writes the words (Otto never does), and each rep presses Send on LinkedIn. Never claim Omniscient lacks lead finding.
 
 ## Links
 

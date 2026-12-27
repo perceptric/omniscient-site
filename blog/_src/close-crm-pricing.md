@@ -31,7 +31,7 @@ Prices are from Close's site in December 2026.
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Close | close.com | A sales CRM with built-in calling, email, SMS and AI | [$9 a month for 1 user, billed yearly](https://www.close.com/pricing) | Sales teams that sell by phone and email
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$65 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 ## Close's four plans compared
@@ -234,16 +234,16 @@ There are five ways to pay less for Close:
 
 ## Close pricing vs Omniscient, Copper and Salesflare
 
-On its popular plan, Close costs the most of these four CRMs. It also does the job of a phone system, so if you'd pay for a separate dialer anyway, the gap is smaller than the chart suggests.
+On their popular plans, Close and Omniscient cost the most of these four CRMs, at $99 a user a month each, and Close charges for calls and texts on top. Close also does the job of a phone system, so if you'd pay for a separate dialer anyway, it's better value than the chart suggests.
 
 The prices in the chart are for the plan only:
 
-![What a team of 5 pays a month on yearly billing: Close Essentials $175 and Growth $495, plus calls and texts; Omniscient Growth $195, Pro $295 and Enterprise $645; Copper Basic $115 and Professional $295; Salesflare Growth $145 and Pro $245](compare.svg "A team of 5 users, billed yearly")
+![What a team of 5 pays a month on yearly billing: Close Essentials $175 and Growth $495, plus calls and texts; Omniscient Growth $325, Pro $495 and Enterprise $745; Copper Basic $115 and Professional $295; Salesflare Growth $145 and Pro $245](compare.svg "A team of 5 users, billed yearly")
 
 | CRM | First plan for a team, per user a month | Popular plan, per user a month | Free trial |
 |---|---|---|---|
 | Close | [Essentials, $35](https://www.close.com/pricing) | [Growth, $99](https://www.close.com/pricing) | 14 days, no credit card |
-| Omniscient | [Growth, $39](/pricing/) | [Pro, $59](/pricing/) | 14 days, no credit card |
+| Omniscient | [Growth, $65](/pricing/) | [Pro, $99](/pricing/) | 14 days, no credit card |
 | Copper | [Basic, $23](https://www.copper.com/pricing) | [Professional, $59](https://www.copper.com/pricing) | 14 days, no credit card |
 | Salesflare | [Growth, $29](https://salesflare.com/pricing) | [Pro, $49](https://salesflare.com/pricing) | 30 days, no credit card |
 
@@ -264,7 +264,7 @@ Here's how it handles one deal. A buyer at Lumen Health asks for a price by emai
 
 ![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft from Otto. The rep edits it and presses send.")
 
-The day before the meeting, the rep opens a prep brief, which says who owns the budget, what's still open and which questions to ask. Prep briefs start on Pro, and they look like this:
+The day before the meeting, the rep opens a prep brief, which says who owns the budget, what's still open and which questions to ask. Prep briefs are on every plan, and they look like this:
 
 ![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A prep brief, ready before the call")
 
@@ -274,9 +274,9 @@ Everything is stored in [Omniscience](/product/omniscience/), which is a shared 
 
 Here's what [Omniscient's plans](/pricing/) cost on yearly billing:
 
-- **Growth:** $39 per seat a month, with 100 new leads and 5,000 emails a month. Five seats cost $195.
-- **Pro:** $59 per seat a month, with 2,000 new leads and 10,000 emails a month, plus the pipeline board and forecast. Five seats cost $295.
-- **Enterprise:** $129 per seat a month, with 10,000 new leads and 50,000 emails a month, plus deal reviews and single sign-on. Five seats cost $645.
+- **Growth:** $65 per seat a month, with 1,000 new leads, 5,000 outreach emails and 5 sending mailboxes a month, plus the pipeline board. Five seats cost $325. Close Essentials is cheaper, at $175 plus calls and texts.
+- **Pro:** $99 per seat a month, with 2,000 new leads, 10,000 outreach emails and 10 sending mailboxes a month, plus the forecast. Five seats cost $495, the same as Close Growth before calls and texts.
+- **Enterprise:** $149 per seat a month, with 10,000 new leads, 50,000 outreach emails and 15 sending mailboxes a month, plus deal reviews and single sign-on. Five seats cost $745.
 
 The CRM's AI is included in the seat price. Omniscient is newer than Close and has a shorter track record, so use the 14-day trial to run a real week of deals before you decide.
 
@@ -302,7 +302,7 @@ A: It depends on how much you want to automate. Essentials costs $35 a user, and
 Q: Can users on the same Close account have different plans?
 A: No, a Close organization uses one plan for everyone. If two reps need the Power Dialer, the whole team moves to Growth. Choose the plan for your busiest reps first, then calculate the cost for every user.
 Q: What's a good CRM for teams that sell by email and meetings instead of phone?
-A: We'd recommend Omniscient, which is an agentic CRM for the whole sales motion. Otto finds leads, writes up meetings and keeps deals current, from $39 a seat a month billed yearly. If your reps spend the day dialing, Close is the better choice.
+A: We'd recommend Omniscient, which is an agentic CRM for the whole sales motion. Otto finds leads, writes up meetings and keeps deals current, from $65 a seat a month billed yearly. If your reps spend the day dialing, Close is the better choice.
 ```
 
 ```cta

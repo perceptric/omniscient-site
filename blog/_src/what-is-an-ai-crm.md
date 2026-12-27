@@ -115,7 +115,7 @@ By step 3, the call has been added to the deal's timeline. In the screenshot bel
 
 AI CRM prices vary a lot. A team of three can use one for nothing, or pay $1,035 a month for Salesforce with its sales agents. Most of the difference comes from how the vendor charges for AI, and there are four common pricing models:
 
-![Four ways AI CRMs charge for AI: Omniscient puts AI in the seat, from $39 per seat a month billed yearly; Attio, Clarify and Salesforce draw AI features from a pool of credits; Day AI charges per agent, at $60 a month for the first agent and from $24 for more, with teammates free; and Zoho CRM and Salesforce put their richest AI on upper plans](pricing-models.svg "Four ways to pay for AI")
+![Four ways AI CRMs charge for AI: Omniscient puts AI in the seat, from $65 per seat a month billed yearly; Attio, Clarify and Salesforce draw AI features from a pool of credits; Day AI charges per agent, at $60 a month for the first agent and from $24 for more, with teammates free; and Zoho CRM and Salesforce put their richest AI on upper plans](pricing-models.svg "Four ways to pay for AI")
 
 - **AI in the seat:** The AI is part of each seat, no matter how much you use it.
 - **Credits:** AI features spend from a monthly pool, similar to data on a phone plan. When the pool is empty, you wait or pay for more.
@@ -131,7 +131,7 @@ kind: rows
 {attio.com} Attio Free | [+ $0] | Ask Attio, but no call notes until Pro
 {day.ai} Day AI | [= $60] | One Professional agent, teammates free
 {salesforce.com} Salesforce Starter Suite | [= $75] | AI sync of emails, events and contacts
-{tryomniscient.com} Omniscient Growth | [= $117] | AI in every seat, no credits
+{tryomniscient.com} Omniscient Growth | [= $195] | AI in every seat, no credits
 {attio.com} Attio Pro | [= $258] | Adds call notes
 {salesforce.com} Salesforce with sales agents | [= From $1,035] | Core plus Agentforce for Sales
 ```
@@ -167,9 +167,9 @@ Because the conversations are in one place, you can prepare for a call by asking
 
 After the call, the CRM catches up with what was said. Otto writes the notes, drafts the follow-up email and suggests what to change on the deal, and you approve it.
 
-On Pro, you manage deals on the pipeline board. Each card shows the company, the amount, the close date and the owner:
+You manage deals on the pipeline board, which comes with every plan. Each card shows the company, the amount, the close date and the owner:
 
-![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on Pro and up")
+![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on every plan")
 
 Otto also brings in new business. You describe your buyer in one sentence, and it finds matching people with their work emails. If you'd like it to handle a job your own way, you can write the steps down as a skill, and it follows them each time.
 
@@ -182,7 +182,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - [Finds new buyers from a plain description](/product/find-leads/)
 - [Files emails, meetings and call notes on the right record](/product/email-sync/)
 - [Follows up by email until the buyer replies](/product/workflows/)
-- [Prepares a brief before each meeting (on Pro) and a recap after it](/product/meetings/)
+- [Prepares a brief before each meeting and a recap after it](/product/meetings/)
 - [Includes the customer's quote with every answer](/product/ask-ai/)
 - [Uses shared skills, so all reps work the same way](/product/skills/)
 - [Fills in company details and merges duplicates](/product/clean-data/)
@@ -191,14 +191,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Cons:**
 
-- The pipeline board starts on Pro at $59, which is $177 a month for a team of three.
-- There is no free plan. After the 14-day trial, three people pay at least $117 a month.
+- The sales forecast starts on Pro at $99, which is $297 a month for a team of three.
+- There is no free plan. After the 14-day trial, three people pay at least $195 a month.
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
+- Growth: [$65/seat/month billed annually](/pricing/)
+- Pro: $99/seat/month billed annually
+- Enterprise: $149/seat/month billed annually
 - 14-day free trial on every plan, no card needed
 
 ### 2. Salesforce
@@ -302,7 +302,7 @@ Day AI is an AI CRM that charges for its AI agents and lets your teammates join 
 
 The agent reads your email, meetings and Slack. After a demo, it can prepare the follow-up while you're on your next call, and an approval trail shows you what it did.
 
-This model suits teams that are comfortable handing work over to an agent. For three people, it costs about half as much as Omniscient Growth, but the bill grows once each person wants an agent of their own.
+This model suits teams that are comfortable handing work over to an agent. For three people, it costs less than a third as much as Omniscient Growth, but the bill grows once each person wants an agent of their own. An Omniscient seat also covers 1,000 new leads a month.
 
 **Pros:**
 
@@ -388,7 +388,7 @@ This makes Clarify a good first AI CRM for a small team with a few calls a week.
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$65/seat/month billed annually](/pricing/)
 Salesforce | salesforce.com | 4.4/5 | Agentforce agents at scale | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 Zoho CRM | zoho.com | 4.3/5 | Zia Agents and Agent Studio | [See pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
 Attio | attio.com | Not rated | Custom agents on your own data model | [$40/month billed annually](https://attio.com/pricing)

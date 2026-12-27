@@ -131,14 +131,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Cons:**
 
-- The pipeline board and forecast start on Pro at $59 billed annually. For eleven people, that's $649 a month, $220 more than Growth.
+- The sales forecast starts on Pro at $99 billed annually. For eleven people, that's $1,089 a month, $374 more than Growth.
 - There's no phone dialer, so reps who sell by phone need a separate calling tool.
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
+- Growth: [$65/seat/month billed annually](/pricing/)
+- Pro: $99/seat/month billed annually
+- Enterprise: $149/seat/month billed annually
 - 14-day free trial on every plan, no card needed
 
 ### 2. HubSpot
@@ -576,7 +576,7 @@ This table sums up all 13 CRMs, with the lowest paid price for each:
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$65/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Free CRM and startup discount | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Attio | attio.com | Not rated | Objects you design yourself | [$40/month, then $35/user/month billed annually](https://attio.com/pricing)
 Pipedrive | pipedrive.com | 4.5/5 | Nova meeting briefs on every plan | [See pricing](https://www.pipedrive.com/en/pricing)
@@ -664,12 +664,12 @@ kind: table
 # The bill at two, five and eleven people
 > A month, on yearly billing
 CRM | 2 people | 5 people | 11 people
-{tryomniscient.com} Omniscient Pro | $118 | $295 | $649
+{tryomniscient.com} Omniscient Growth | $130 | $325 | $715
 {attio.com} Attio | $0 on Free | $180 on Plus | $890 on Pro
 {close.com} Close Essentials | $70 | $175 | $385
 {salesflare.com} Salesflare Growth | $58 | $145 | $319
 {twenty.com} Twenty Pro (cloud) | $18 | $45 | $99
-note: Omniscient Pro includes the board and forecast. Close bills calls and texts on top.
+note: Omniscient Growth includes the pipeline board. Its forecast starts on Pro, at $1,089 for eleven. Close bills calls and texts on top.
 ```
 
 ### Training new reps in the CRM

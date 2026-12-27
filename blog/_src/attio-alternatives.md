@@ -77,9 +77,9 @@ In Attio, a person on your team designs the objects, adds the fields and keeps t
 
 ### What each alternative charges per seat
 
-Seat prices run from $9 to $129 a month. The cheapest plan often leaves out the feature you need, so compare the plan that includes it:
+Seat prices run from $9 to $149 a month. The cheapest plan often leaves out the feature you need, so compare the plan that includes it:
 
-![Price per seat a month for each plan, from each vendor in December 2026: Omniscient Growth $39, Pro $59 and Enterprise $129; Twenty Pro $9 and Organization $19; monday CRM Basic $12, Standard $17 and Pro $28, from 3 seats; Copper Basic $23, Professional $59 and Business $99; folk Standard $24, Premium $48 and Enterprise from $80; Salesflare Growth $29, Pro $49 and Enterprise $99; Attio Plus $35 and Pro $79 for each user after the first, whose seat comes with a $40 or $100 workspace fee. All on yearly billing. HubSpot, Close, Pipedrive, Clarify, Affinity, Day AI and Lightfield are priced differently and not shown](pricing.svg "Seat prices on yearly billing, for the tools that price per seat")
+![Price per seat a month for each plan, from each vendor in December 2026: Omniscient Growth $65, Pro $99 and Enterprise $149; Twenty Pro $9 and Organization $19; monday CRM Basic $12, Standard $17 and Pro $28, from 3 seats; Copper Basic $23, Professional $59 and Business $99; folk Standard $24, Premium $48 and Enterprise from $80; Salesflare Growth $29, Pro $49 and Enterprise $99; Attio Plus $35 and Pro $79 for each user after the first, whose seat comes with a $40 or $100 workspace fee. All on yearly billing. HubSpot, Close, Pipedrive, Clarify, Affinity, Day AI and Lightfield are priced differently and not shown](pricing.svg "Seat prices on yearly billing, for the tools that price per seat")
 
 ## The 13 best Attio alternatives in 2027
 
@@ -143,14 +143,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Cons:**
 
-- The pipeline board and forecast start on Pro at $59 billed annually, so a team that works from an Attio board today needs Pro instead of Growth.
+- The forecast and targets start on Pro at $99 billed annually, so a team that plans against a quarterly number needs Pro instead of Growth.
 - The Attio importer doesn't bring custom objects, so you'll need time to rebuild the ones you still use.
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
+- Growth: [$65/seat/month billed annually](/pricing/)
+- Pro: $99/seat/month billed annually
+- Enterprise: $149/seat/month billed annually
 - 14-day free trial on every plan, no card needed
 
 ### 2. HubSpot
@@ -549,7 +549,7 @@ Here are all 13 tools side by side, with each one's best feature and starting pr
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$65/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Free CRM with marketing tools | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Pipedrive | pipedrive.com | 4.5/5 | Visual pipeline with Nova | [See pricing](https://www.pipedrive.com/en/pricing)
 folk | folk.app | 4.5/5 | LinkedIn capture with folkX | [$24/user/month billed annually](https://www.folk.app/pricing)

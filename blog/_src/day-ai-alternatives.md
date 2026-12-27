@@ -59,7 +59,7 @@ Tool | Three sellers | Two readers | Total
 {day.ai} Day AI, an agent each | $180 | [+ Free] | $180
 {clarify.ai} Clarify Starter | $40 for everyone | [+ Free] | $40
 {hubspot.com} HubSpot Professional | $270 to $300 | [+ Free] | $270 to $300
-{tryomniscient.com} Omniscient Growth | $117 | [= $78] | $195
+{tryomniscient.com} Omniscient Growth | $195 | [= $130] | $325
 note: Clarify's AI runs on shared credits. HubSpot adds $1,500 once for onboarding.
 ```
 
@@ -130,14 +130,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Cons:**
 
-- You pay for each person. Five seats on Growth cost $195 a month, while one Professional Day AI agent costs $60.
-- The pipeline board and forecast start on Pro at $59, which comes to $295 a month for a team of five.
+- You pay for each person. Five seats on Growth cost $325 a month, while one Professional Day AI agent costs $60.
+- The forecast and targets start on Pro at $99, which comes to $495 a month for a team of five.
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
+- Growth: [$65/seat/month billed annually](/pricing/)
+- Pro: $99/seat/month billed annually
+- Enterprise: $149/seat/month billed annually
 - 14-day free trial on every plan, no card needed
 
 ### 2. HubSpot
@@ -395,7 +395,7 @@ The table below compares all 9 tools on their best feature and starting price:
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$65/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | Not rated | Free CRM with marketing tools | [Free, then from $20/seat/month](https://www.hubspot.com/pricing/sales)
 Attio | attio.com | Not rated | Your own objects and fields | [$40/month, then $35/seat/month billed annually](https://attio.com/pricing)
 Lightfield | lightfield.com | Not rated | One platform for several sales tools | [Custom pricing, contact sales](https://www.lightfield.com/pricing)
@@ -439,9 +439,9 @@ The best model for your budget depends on your team and how much work you give t
 
 This is what a team of five pays per month on yearly billing:
 
-![What a team of 5 pays a month on yearly billing: Omniscient Growth $195, Pro $295 and Enterprise $645; Day AI $60 for one Professional agent with teammates free; Clarify Starter $40 for unlimited seats; HubSpot Starter from $100; folk Standard $120; Close Essentials $175; Attio Plus $180; Apollo.io Basic $245. Lightfield sells yearly plans through sales, and Monaco starts with a $10,000 upfront commit in credits.](team-cost.svg)
+![What a team of 5 pays a month on yearly billing: Omniscient Growth $325, Pro $495 and Enterprise $745; Day AI $60 for one Professional agent with teammates free; Clarify Starter $40 for unlimited seats; HubSpot Starter from $100; folk Standard $120; Close Essentials $175; Attio Plus $180; Apollo.io Basic $245. Lightfield sells yearly plans through sales, and Monaco starts with a $10,000 upfront commit in credits.](team-cost.svg)
 
-Note that the Day AI bar assumes one agent for everybody. With an agent for each of three sellers, it's $180, which is close to the $195 that five seats cost on Omniscient's Growth plan. [Omniscient's pricing](/pricing/) includes the AI in each of those seats, and you get 14 days to try it without a card.
+Note that the Day AI bar assumes one agent for everybody. With an agent for each of three sellers, it's $180, which is still less than the $325 that five seats cost on Omniscient's Growth plan. [Omniscient's pricing](/pricing/) includes the AI, the pipeline board and 1,000 new leads a month in each of those seats, while a Day AI agent that finds new companies is $800. You get 14 days to try Omniscient without a card.
 
 ## How to choose a Day AI alternative
 
@@ -492,7 +492,7 @@ An owner or admin can also write a skill for the whole team, so everyone's meeti
 
 ## Conclusion
 
-The right Day AI alternative depends on who's on your team. If you have many sellers, a price per seat is often the better deal. If you have many readers, Day AI may still be the cheapest option.
+The right Day AI alternative depends on who's on your team. If you have many sellers, compare the price per seat with what each seat includes, such as new leads and outreach emails. If you have many readers, Day AI may still be the cheapest option.
 
 Price is only half of the decision. The tool should also help you find your next customer and show you where each answer came from.
 

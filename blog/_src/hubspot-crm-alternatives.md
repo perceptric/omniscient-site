@@ -79,7 +79,7 @@ An alternative can bring that cost down, or add something HubSpot doesn't have:
 
 This chart compares the first paid plans:
 
-![Price per seat a month on yearly billing, on each alternative's first paid plan for a team: Freshsales Growth $9, monday CRM Basic $12 with a 3 seat minimum, EngageBay Basic $13.79, Zoho CRM Standard $14, Copper Basic $23, folk Standard $24, Salesflare Growth $29, Close Essentials $35 and Omniscient Growth $39, next to HubSpot Sales Hub Professional at $90 to $100 plus a $1,500 onboarding fee. Not shown: Pipedrive, Attio, Nutshell and Less Annoying CRM.](seat-prices.svg)
+![Price per seat a month on yearly billing, on each alternative's first paid plan for a team: Freshsales Growth $9, monday CRM Basic $12 with a 3 seat minimum, EngageBay Basic $13.79, Zoho CRM Standard $14, Copper Basic $23, folk Standard $24, Salesflare Growth $29, Close Essentials $35 and Omniscient Growth $65, next to HubSpot Sales Hub Professional at $90 to $100 plus a $1,500 onboarding fee. Not shown: Pipedrive, Attio, Nutshell and Less Annoying CRM.](seat-prices.svg)
 
 ## The 13 best HubSpot CRM alternatives in 2027
 
@@ -105,7 +105,7 @@ What do you need the new CRM to do best?
 
 ### 1. Omniscient
 
-Omniscient is an agentic CRM that covers the whole sales motion, from finding leads to closing deals, at one price per seat. In HubSpot, sequences and AI agents push you toward a higher plan or more credits. In Omniscient, follow-up workflows, call notes and the AI agent all come with the $39 plan.
+Omniscient is an agentic CRM that covers the whole sales motion, from finding leads to closing deals, at one price per seat. In HubSpot, sequences and AI agents push you toward a higher plan or more credits. In Omniscient, follow-up workflows, call notes and the AI agent all come with the $65 plan.
 
 That agent is called Otto. A rep who needs new buyers describes one in a sentence, and Otto comes back with 48 people and their work emails:
 
@@ -119,7 +119,7 @@ All of this is kept in Omniscience, a shared memory of every customer conversati
 
 ![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact keeps the customer's own words")
 
-Moving over is straightforward, because the HubSpot importer brings your companies, people, deals and notes with it. Six Pro seats cost $354 a month, billed annually, with the pipeline board, the forecast and website visitors included.
+Moving over is straightforward, because the HubSpot importer brings your companies, people, deals and notes with it. Six Growth seats cost $390 a month, billed annually, with the pipeline board and 1,000 new leads a seat included. Pro adds the forecast and website visitors for $594, which is about what six HubSpot Professional seats cost before onboarding.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=hubspot-crm-alternatives&start=crm
@@ -140,13 +140,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Cons:**
 
 - It has no bulk marketing email. A marketer who sends a monthly newsletter from HubSpot will need a separate tool.
-- The pipeline board and forecast start on Pro at $59, so Growth won't replace your HubSpot deal board.
+- The forecast starts on Pro at $99 a seat, while Zoho CRM has one on its $14 plan.
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
+- Growth: [$65/seat/month billed annually](/pricing/)
+- Pro: $99/seat/month billed annually
+- Enterprise: $149/seat/month billed annually
 - 14-day free trial on every plan, no card needed
 
 ### 2. Pipedrive
@@ -519,7 +519,7 @@ Here are the 13 tools side by side, with the best feature and starting price of 
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$65/seat/month billed annually](/pricing/)
 Pipedrive | pipedrive.com | Not rated | Clear visual pipeline board | [See pricing](https://www.pipedrive.com/en/pricing)
 Zoho CRM | zoho.com | Not rated | Free edition for 3 users | [$14/user/month billed annually](https://www.zoho.com/crm/zohocrm-pricing.html)
 monday CRM | monday.com | Not rated | Sales on monday.com boards | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)
@@ -575,7 +575,7 @@ kind: table
 > On yearly billing. HubSpot at its lowest Professional price.
 Plan | First year | What to know
 {hubspot.com} HubSpot Professional | $7,980 | $1,500 of it is onboarding
-{tryomniscient.com} Omniscient Pro | $4,248 | No newsletter tool
+{tryomniscient.com} Omniscient Pro | $7,128 | Forecast and 2,000 new leads a seat each month, no newsletter tool
 {nutshell.com} Nutshell Pro | $3,324 | With email marketing for 1,000 contacts
 {freshsales.io} Freshsales Pro | $2,808 | No forecasting insights
 {zoho.com} Zoho CRM Standard | $1,008 | Mass email stops at 250 a day

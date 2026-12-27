@@ -94,27 +94,33 @@
     },
     {
       "id": "omni-plans",
-      "claim": "Omniscient: Growth $39 billed yearly or $47 monthly, 100 new leads and 5,000 emails a month; Pro $59 or $71, 2,000 leads and 10,000 emails, pipeline board and forecast; Enterprise $129 or $155, 10,000 leads and 50,000 emails; 14-day trial, no card; monthly costs 20% more",
+      "claim": "Omniscient: Growth $65 billed yearly or $78 monthly, 1,000 new leads, 5,000 outreach emails and 5 sending mailboxes a month, with the pipeline board and meeting briefs; Pro $99 or $119, 2,000 leads, 10,000 emails and 10 sending mailboxes, plus the forecast and free teammate seats; Enterprise $149 or $179, 10,000 leads, 50,000 emails and 15 sending mailboxes; 14-day trial, no card; monthly costs 20% more",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/"
     },
     {
       "id": "omni-team",
-      "claim": "Five Omniscient seats cost $195, $295 or $645 a month billed yearly",
+      "claim": "Five Omniscient seats cost $325, $495 or $745 a month billed yearly",
       "status": "math",
-      "evidence": "5 x $39, 5 x $59, 5 x $129"
+      "evidence": "5 x $65, 5 x $99, 5 x $149"
     },
     {
       "id": "omni-team-of-3",
-      "claim": "Three Omniscient seats cost $117, $177 or $387 a month billed yearly; Pro is $2,124 a year, or $213 a month on monthly billing",
+      "claim": "Three Omniscient seats cost $195, $297 or $447 a month billed yearly; a year is $2,340 on Growth or $3,564 on Pro, and Growth is $234 a month on monthly billing. A year of Growth for three is less than a quarter of $10,000",
       "status": "math",
-      "evidence": "3 x $39, 3 x $59, 3 x $129, 12 x $177, 3 x $71"
+      "evidence": "3 x $65, 3 x $99, 3 x $149, 12 x $195, 12 x $297, 3 x $78; $2,340 / $10,000 = 23.4%"
+    },
+    {
+      "id": "leads-a-day",
+      "claim": "1,000 new leads a month is about 50 per working day",
+      "status": "math",
+      "evidence": "1,000 / 20 workdays = 50"
     },
     {
       "id": "omni-year-of-5",
-      "claim": "A year for five on Omniscient costs $2,340, $3,540 or $7,740",
+      "claim": "A year for five on Omniscient costs $3,900, $5,940 or $8,940",
       "status": "math",
-      "evidence": "12 x $195, 12 x $295, 12 x $645"
+      "evidence": "12 x $325, 12 x $495, 12 x $745"
     },
     {
       "id": "monaco-credits",

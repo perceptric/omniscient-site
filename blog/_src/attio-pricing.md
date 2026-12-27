@@ -27,12 +27,12 @@ For a team of six, the total is $215 a month on Plus or $495 on Pro, which is At
 Prices are from Attio's site in December 2026.
 ```
 
-Omniscient is an agentic CRM for the whole sales motion, and we use it as a comparison in this guide. It has a flat price per seat, so your bill is that price times the number of people. It has no phone dialer, and its pipeline board starts on Pro at $59 a seat a month billed yearly.
+Omniscient is an agentic CRM for the whole sales motion, and we use it as a comparison in this guide. It has a flat price per seat, so your bill is that price times the number of people. Plans start at $65 a seat a month billed yearly, and each one includes the pipeline board. It has no phone dialer.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Attio | attio.com | A flexible CRM with custom agents, email sequences and call recording, with AI on credits | [Paid from $40 a month for the workspace and first user, billed yearly](https://attio.com/pricing) | Teams that want to design their own data model
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$65 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 ## Attio's plans compared
@@ -287,20 +287,20 @@ The trial is a good time to find out how many credits you need. Run your real wo
 
 ## Attio pricing vs other CRMs
 
-How Attio compares with other CRMs depends on the plan. For a team of 5, Plus costs less than Omniscient Growth, while Pro costs the most of the four popular plans we compared.
+How Attio compares with other CRMs depends on the plan. For a team of 5, Plus costs less than Omniscient Growth, at $180 a month against $325, and Attio Pro costs less than Omniscient Pro, at $416 against $495. Each Omniscient seat includes 1,000 new leads a month on Growth or 2,000 on Pro, with checked work emails, sending mailboxes, workflows and AI notes.
 
 The chart shows every plan we checked, side by side:
 
-![What a team of 5 pays a month on yearly billing: Attio Plus $180 and Pro $416; Omniscient Growth $195, Pro $295 and Enterprise $645; Copper Basic $115 and Professional $295; Salesflare Growth $145 and Pro $245](compare.svg "A team of 5 users, billed yearly")
+![What a team of 5 pays a month on yearly billing: Attio Plus $180 and Pro $416; Omniscient Growth $325, Pro $495 and Enterprise $745; Copper Basic $115 and Professional $295; Salesflare Growth $145 and Pro $245](compare.svg "A team of 5 users, billed yearly")
 
 | CRM | First paid plan, per user a month | Popular plan, per user a month | Free trial |
 |---|---|---|---|
 | Attio | Plus, $40 for the first user, then $35 | Pro, $100 for the first user, then $79 | 14 days of Pro |
-| Omniscient | [Growth, $39](/pricing/) | [Pro, $59](/pricing/) | 14 days on every plan, no credit card |
+| Omniscient | [Growth, $65](/pricing/) | [Pro, $99](/pricing/) | 14 days on every plan, no credit card |
 | Copper | [Basic, $23](https://www.copper.com/pricing) | [Professional, $59](https://www.copper.com/pricing) | 14 days, no credit card |
 | Salesflare | [Growth, $29](https://salesflare.com/pricing) | [Pro, $49](https://salesflare.com/pricing) | 30 days, no credit card |
 
-For a team of six, the popular plans cost $495 on Attio, $354 on Omniscient, $354 on Copper and $294 on Salesflare.
+For a team of six, the popular plans cost $594 on Omniscient, $495 on Attio, $354 on Copper and $294 on Salesflare.
 
 Price is only part of the decision. Here's what each CRM is and who it suits:
 
@@ -329,13 +329,13 @@ Omniscient also supports custom objects and fields, which matters if you're look
 
 Here's what [Omniscient's plans](/pricing/) cost, billed yearly:
 
-- **Growth:** $39 per seat a month, with 5,000 emails and 100 new leads. Six seats cost $234.
-- **Pro:** $59 per seat a month, with 10,000 emails and 2,000 new leads, plus website visitor signals, the board and the forecast. Six seats cost $354.
-- **Enterprise:** $129 per seat a month, with 50,000 emails and 10,000 new leads, plus deal reviews, SSO, SCIM and audit logs. Six seats cost $774.
+- **Growth:** $65 per seat a month, with 1,000 new leads, 5,000 outreach emails and 5 sending mailboxes, plus the pipeline board. Six seats cost $390.
+- **Pro:** $99 per seat a month, with 2,000 new leads, 10,000 outreach emails and 10 sending mailboxes, plus website visitor signals and the forecast. Six seats cost $594.
+- **Enterprise:** $149 per seat a month, with 10,000 new leads, 50,000 outreach emails and 15 sending mailboxes, plus deal reviews, SSO, SCIM and audit logs. Six seats cost $894.
 
 Monthly billing costs 20% more. The free trial runs for 14 days and doesn't need a card.
 
-Omniscient has limits too. It has no phone dialer and no bulk marketing email. The pipeline board and forecast start on Pro, and deal reviews start on Enterprise. It's also newer than Attio, with a shorter track record.
+Omniscient has limits too. It has no phone dialer and no bulk marketing email. The forecast starts on Pro, and deal reviews start on Enterprise. It's also newer than Attio, with a shorter track record.
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=attio-pricing&start=crm)**
 
@@ -357,7 +357,7 @@ A: Attio credits are how you pay for AI in Attio, and there are two kinds. Seat 
 Q: Does Attio have a startup discount?
 A: Yes. Venture-backed startups with up to 10 users get 80% off the yearly Pro plan and credits for the first year, then 30% off the second year. You need to apply within 90 days of creating your workspace.
 Q: Which CRM includes AI without credits?
-A: We'd recommend Omniscient, which is an agentic CRM for the whole sales motion with AI in every seat, from $39 a month billed yearly. Otto finds leads, writes up meetings and suggests deal updates. If you're a small B2B team that wants a simple sales CRM, you may prefer Salesflare.
+A: We'd recommend Omniscient, which is an agentic CRM for the whole sales motion with AI in every seat, from $65 a month billed yearly. Otto finds leads, writes up meetings and suggests deal updates. If you're a small B2B team that wants a simple sales CRM, you may prefer Salesflare.
 ```
 
 ```cta

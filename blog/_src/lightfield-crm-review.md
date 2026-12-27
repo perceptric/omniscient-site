@@ -28,7 +28,7 @@ If a published price and a free trial matter to you, you can compare Lightfield 
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Lightfield | lightfield.com | An AI-native CRM that updates itself from every customer interaction, with agents for outbound and deal risk | [Custom pricing, billed annually](https://lightfield.com/pricing) | Funded sales teams that want one system
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$65 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 ## What Lightfield does well
@@ -233,7 +233,7 @@ On the deal below, Otto has suggested a new close date and next step.
 
 ### Outbound runs on email, with no LinkedIn sequences
 
-To find new buyers in Omniscient, you describe who you sell to, and Otto builds a lead list with work emails. Omniscient never automates LinkedIn, so if you depend on LinkedIn sequences, Lightfield is the better pick.
+To find new buyers in Omniscient, you describe who you sell to, and Otto builds a lead list with work emails. You send LinkedIn messages yourself in Omniscient, so if you depend on LinkedIn sequences, Lightfield is the better pick.
 
 Workflows handle planned follow-ups. The one below waits three days after a deal reaches Proposal. If the buyer hasn't replied by then, it sends a reply in the same thread:
 
@@ -249,12 +249,12 @@ Together, these features cover the whole sales motion in one agentic CRM.
 
 ### What Omniscient costs, and its limits
 
-Omniscient has no phone dialer or bulk marketing email. Its pipeline board and forecast start on Pro, and deal reviews come with Enterprise.
+Omniscient has no phone dialer or bulk marketing email. The pipeline board is on every plan, the forecast starts on Pro, and deal reviews come with Enterprise.
 
-[Omniscient's plans](/pricing/) are billed yearly and include the CRM's AI. Growth is $39 per seat a month, Pro is $59 and Enterprise is $129. For the same team of 12, here's how that adds up:
+[Omniscient's plans](/pricing/) are billed yearly and include the CRM's AI. Growth is $65 per seat a month, Pro is $99 and Enterprise is $149. For the same team of 12, here's how that adds up:
 
-- **Seats for the five sellers only:** $195, $295 or $645 a month
-- **Seats for all 12 people:** $468, $708 or $1,548 a month
+- **Seats for the five sellers only:** $325, $495 or $745 a month
+- **Seats for all 12 people:** $780, $1,188 or $1,788 a month
 
 You can compare those numbers with your Lightfield quote when it arrives. You can also try any Omniscient plan free for 14 days with no credit card, and import your data from HubSpot, Salesforce, Attio and Pipedrive.
 
@@ -276,7 +276,7 @@ A: It's the seat type that syncs a person's email and meetings, records and tran
 Q: Does Lightfield CRM have AI agents?
 A: Yes. Its agents run outbound, flag deals at risk and show you where to focus next. You can also ask about your records in chat, or run a skill for a set job such as account research or call prep. Workflows can include agent steps as well, and those use your shared credits.
 Q: What is a good Lightfield alternative with public pricing?
-A: We'd recommend Omniscient, an agentic CRM for the whole sales motion. Its agent, Otto, finds leads, writes up calls and suggests deal updates, from $39 a seat a month billed yearly. Every price is public, and you can start a free trial today. If you want to design your own CRM, Attio may suit you better.
+A: We'd recommend Omniscient, an agentic CRM for the whole sales motion. Its agent, Otto, finds leads, writes up calls and suggests deal updates, from $65 a seat a month billed yearly. Every price is public, and you can start a free trial today. If you want to design your own CRM, Attio may suit you better.
 ```
 
 ```cta

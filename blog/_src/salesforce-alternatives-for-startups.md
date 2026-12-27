@@ -50,7 +50,7 @@ A Salesforce alternative can help in four ways:
 
 - **Lower cost per hire:** HubSpot, Attio and Zoho CRM have free plans. Freshsales Growth covers all five people for $45 a month.
 - **Less setup:** Nutshell and Close move your data for free.
-- **An earlier forecast:** Zoho CRM includes one on its lowest paid plan, and Omniscient's starts at $59 a seat.
+- **An earlier forecast:** Zoho CRM includes one on its lowest paid plan, and Freshsales has forecasting insights at $59 a user.
 - **Less manual logging:** Omniscient writes up each meeting and suggests the deal changes, so your records stay accurate in a busy week.
 
 If the forecast is why you're leaving, compare the plan that includes it instead of the entry price. The table below does that for a team of five. Zoho CRM isn't in it because its prices are on its own site:
@@ -59,9 +59,9 @@ If the forecast is why you're leaving, compare the plan that includes it instead
 kind: rows
 # What a forecast costs a team of five
 > A month. HubSpot depends on how you pay, the rest is yearly billing.
-{tryomniscient.com} Omniscient Pro | [+ $295] | The pipeline board comes with it
 {freshsales.io} Freshsales Enterprise | [+ $295] | Forecasting insights are on the top plan
 {hubspot.com} HubSpot Professional | [~ $450 to $500] | Plus $1,500 once for onboarding
+{tryomniscient.com} Omniscient Pro | [~ $495] | 2,000 new leads a seat each month come with it
 {salesforce.com} Salesforce Pro Suite | [~ $500] | Quotes and 5 flows come with it
 ```
 
@@ -98,9 +98,9 @@ After that, the records fill in from your email, calendar and calls. In the scre
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggestions waiting on a deal")
 
-You can still shape it around your process. You can add your own objects, fields and relationships, set rules for each stage and build workflows, all without writing code. The forecast and the pipeline board come with Pro. Five Pro seats cost $295 a month billed annually, compared with $500 for Pro Suite. This is the board, with a total at the top of each stage:
+You can still shape it around your process. You can add your own objects, fields and relationships, set rules for each stage and build workflows, all without writing code. The pipeline board comes with every plan, and five Growth seats cost $325 a month billed annually. The forecast comes with Pro, where five seats cost $495, about the same as the $500 for Pro Suite. This is the board, with a total at the top of each stage:
 
-![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on Pro and up")
+![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on every plan")
 
 Omniscient also does work that would need more tools around Salesforce. Otto finds leads with work emails, workflows send the outreach, and every conversation is kept in Omniscience, a shared memory that your team can ask questions.
 
@@ -122,14 +122,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Cons:**
 
-- The pipeline board and forecast start on Pro at $59, so Growth won't be enough if you report a forecast to investors.
-- SSO, SCIM and audit logs come with Enterprise at $129, so plan for that if a large customer asks for them.
+- The forecast starts on Pro at $99, so Growth won't be enough if you report a forecast to investors.
+- SSO, SCIM and audit logs come with Enterprise at $149, so plan for that if a large customer asks for them.
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
+- Growth: [$65/seat/month billed annually](/pricing/)
+- Pro: $99/seat/month billed annually
+- Enterprise: $149/seat/month billed annually
 - 14-day free trial on every plan, no card needed
 
 ### 2. HubSpot
@@ -563,7 +563,7 @@ Here are all 13 tools side by side, with the lowest paid price for each:
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$65/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Marketing and sales on one CRM | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Pipedrive | pipedrive.com | 4.5/5 | Visual pipeline by deal stage | [See pricing](https://www.pipedrive.com/en/pricing)
 Attio | attio.com | Not rated | Objects you shape yourself | [$40/month for the workspace and first user](https://attio.com/pricing)
@@ -582,7 +582,7 @@ Twenty | twenty.com | Not rated | Open source, free to self-host | [$9/user/mont
 
 This chart compares the first paid plan of each alternative with two Salesforce plans:
 
-![Price per seat a month on yearly billing, on each alternative's first paid plan: Freshsales Growth $9, Twenty Pro $9, monday CRM Basic $12 from 3 seats, Copper Basic $23, Salesflare Growth $29, Attio Plus $35 for each user after the first and Omniscient Growth $39. Outlined for comparison: Salesforce Starter Suite at $25 and Salesforce Pro Suite at $100. Not shown: HubSpot, Close, folk and Nutshell, which price their first plan in other ways, and Pipedrive and Zoho CRM.](seat-prices.svg)
+![Price per seat a month on yearly billing, on each alternative's first paid plan: Freshsales Growth $9, Twenty Pro $9, monday CRM Basic $12 from 3 seats, Copper Basic $23, Salesflare Growth $29, Attio Plus $35 for each user after the first and Omniscient Growth $65. Outlined for comparison: Salesforce Starter Suite at $25 and Salesforce Pro Suite at $100. Not shown: HubSpot, Close, folk and Nutshell, which price their first plan in other ways, and Pipedrive and Zoho CRM.](seat-prices.svg)
 
 ## When should a startup stay on Salesforce?
 
@@ -621,7 +621,7 @@ Write down the one thing your CRM must do best, such as finding leads or logging
 
 ### 2. Price the team you'll have at renewal
 
-Work out the cost for the team you expect to have in a year. With two more hires, Omniscient Pro goes from $295 to $413 a month billed annually, and Salesforce Pro Suite goes from $500 to $700.
+Work out the cost for the team you expect to have in a year. With two more hires, Omniscient Pro goes from $495 to $693 a month billed annually, and Salesforce Pro Suite goes from $500 to $700.
 
 ### 3. Check how AI is priced
 
@@ -700,7 +700,7 @@ Q: How do Salesforce alternatives keep CRM data up to date?
 A: They connect to Gmail or Outlook and your calendar, then log each email and meeting on the right company, person and deal. Agentic CRMs also read your call notes and suggest a new stage, amount or next step. You decide whether to accept each suggestion.
 
 Q: How much can a startup save by leaving Salesforce?
-A: It depends on the features you need. To get a forecast on Salesforce, five people pay $500 a month for Pro Suite, billed yearly. Omniscient Pro includes a forecast and costs the same team $295, and Zoho CRM has one on its lowest paid plan. You also save the time an admin would spend on setup.
+A: It depends on the features you need. To get a forecast on Salesforce, five people pay $500 a month for Pro Suite, billed yearly. Freshsales Enterprise has forecasting insights for $295, and Zoho CRM has a forecast on its lowest paid plan. Omniscient Pro costs about the same as Pro Suite, at $495, and includes 2,000 new leads a seat each month. You also save the time an admin would spend on setup.
 
 Q: What features should a Salesforce alternative have?
 A: Look for email and calendar sync, a visual pipeline, custom fields and objects, a Salesforce import and a forecast. The strongest options also find leads, take notes from your calls and answer questions about any account with the source behind each answer, all from one shared memory of every customer conversation.

@@ -26,12 +26,12 @@ There are two limits to know about before you compare prices:
 - **Basic has no sales tracking.** It has pipelines, but seeing which deals you've won, and for how much, takes Professional.
 - **Copper assumes you already know your clients.** It helps you look after them, and finding new ones is up to you.
 
-If finding new clients is the bigger problem, compare Copper with Omniscient. Omniscient is an agentic CRM for the whole sales motion, and its AI agent builds lead lists for you. Its pipeline board comes with Pro, which is also $59 a seat, and it hasn't been around as long as Copper.
+If finding new clients is the bigger problem, compare Copper with Omniscient. Omniscient is an agentic CRM for the whole sales motion, and its AI agent builds lead lists for you. Its pipeline board comes with every plan, from $65 a seat a month billed yearly. It hasn't been around as long as Copper.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Copper | copper.com | A CRM built to work inside Google Workspace, for relationship-focused service businesses | [$23 per seat a month, billed yearly](https://www.copper.com/pricing) | Service businesses that live in Gmail
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$65 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 ## Where Copper stands out
@@ -172,9 +172,9 @@ This is what you get with each step up:
 
 ### Basic vs Professional: which one do you need?
 
-For a team of 5 on yearly billing, Basic costs $115 a month, Professional $295 and Business $495. Professional costs the same as Omniscient Pro, so this chart shows both:
+For a team of 5 on yearly billing, Basic costs $115 a month, Professional $295 and Business $495. Professional comes to $30 a month less than Omniscient Growth, and this chart shows both:
 
-![What a team of 5 users pays a month on yearly billing: Copper Basic $115, Professional $295 and Business $495; Omniscient Growth $195, Pro $295 and Enterprise $645](team-cost.svg "A team of 5 users, billed yearly")
+![What a team of 5 users pays a month on yearly billing: Copper Basic $115, Professional $295 and Business $495; Omniscient Growth $325, Pro $495 and Enterprise $745](team-cost.svg "A team of 5 users, billed yearly")
 
 For a team of nine, it's $207, $531 or $891 a month. The step from Basic to Professional therefore costs nine people $324 a month. We think it's worth it, because without sales tracking you don't know what you've sold.
 
@@ -224,7 +224,7 @@ The right CRM to move to depends on what's missing:
 
 Omniscient is an agentic CRM for the whole sales motion, so it covers finding clients as well as looking after them. The work of finding leads, writing notes and suggesting updates is done by Otto, its built-in agent.
 
-There are things you'd give up by switching. Omniscient has no project management for client work, no bulk marketing email and no phone dialer. You need Pro for the pipeline board and forecast, and Enterprise for deal reviews. It's also the newer product, with a shorter track record.
+There are things you'd give up by switching. Omniscient has no project management for client work, no bulk marketing email and no phone dialer. You need Pro for the forecast, and Enterprise for deal reviews. It's also the newer product, with a shorter track record.
 
 ### Finding new clients with Otto
 
@@ -248,16 +248,16 @@ After a call, Otto writes the notes and adds them to the deal, next to the email
 
 If the buyer mentioned a budget and the date they'll decide, Otto suggests the amount and the next step, with the buyer's words beside each. Nothing changes until you accept.
 
-### Copper Professional vs Omniscient Pro
+### Copper Professional vs Omniscient Growth
 
-[Omniscient's plans](/pricing/) cost $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly, with the CRM's AI in every seat. For a team of nine, that's $351, $531 or $1,161 a month.
+[Omniscient's plans](/pricing/) cost $65 per seat a month on Growth, $99 on Pro and $149 on Enterprise, billed yearly, with the CRM's AI in every seat. For a team of nine, that's $585, $891 or $1,341 a month.
 
-Pro and Copper Professional cost the same, so the choice comes down to which features you need more:
+Copper Professional is cheaper than Growth, by $6 a seat. Each Growth seat includes 1,000 new leads a month with checked work emails, 5 sending mailboxes, workflows, AI notes and the pipeline board. If you want a forecast, you'd need Omniscient Pro, which costs the same as Copper Business. After that, the choice comes down to which features you need more:
 
 ```graphic
 kind: rows
-# Copper Professional or Omniscient Pro?
-> Both are $59 a seat a month, billed yearly
+# Copper Professional or Omniscient Growth?
+> Copper is $59 a seat a month and Omniscient is $65, billed yearly
 You run client projects after the sale | [~ Copper] | Project management comes with every plan
 Your next clients are people you don't know yet | [+ Omniscient] | Otto builds the lead list
 You email 300 past clients at once | [~ Copper] | Omniscient has no bulk marketing email
@@ -284,7 +284,7 @@ A: Yes, it's built to work inside Google Workspace. The Chrome extension shows c
 Q: How many contacts can you store in Copper CRM?
 A: Basic holds up to 2,500 contacts, Professional up to 15,000, and Business any number. Suppliers and past clients count too, so include them when you do the math. If you're already close to 2,500, price Professional now, because one big import could move you there.
 Q: What CRM should you use if you need more than Copper's Gmail tools?
-A: Omniscient is an agentic CRM for the whole sales motion, and it's the one we'd recommend. Otto, its agent, finds leads, writes up calls and suggests deal updates, and AI is in every seat from $39 a month billed yearly. HubSpot may be the better pick if you mainly want sales and marketing together.
+A: Omniscient is an agentic CRM for the whole sales motion, and it's the one we'd recommend. Otto, its agent, finds leads, writes up calls and suggests deal updates, and AI is in every seat from $65 a month billed yearly. HubSpot may be the better pick if you mainly want sales and marketing together.
 ```
 
 ```cta

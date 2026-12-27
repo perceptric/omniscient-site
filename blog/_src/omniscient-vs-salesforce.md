@@ -24,7 +24,7 @@ This guide covers how the two differ on setup, AI, lead finding and cost, and ho
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $65 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 Salesforce | salesforce.com | A sales CRM platform with Agentforce agents, forecasting, Slack and a large app marketplace | [Free Suite at $0, Starter Suite at $25 per user a month](https://www.salesforce.com/sales/pricing/) | Growing and large companies that want a CRM they can shape to any process
 ```
 
@@ -94,7 +94,7 @@ Reps can ask Otto questions in plain words. These are three common ones:
 
 - **Who else could we sell to?** A rep describes the buyer, such as "software companies with their own support team". Otto returns a list with work emails, and the rep saves the ones that fit.
 - **What did we promise them in spring?** Anyone can ask, even if the rep has left. The answer has the quote and its date.
-- **What should I know before this call?** On Pro, Otto's brief covers who's coming and what's still open.
+- **What should I know before this call?** Otto's brief covers who's coming and what's still open.
 
 Here's an example of a brief. Under "Where things stand", Otto points out that the deal says $36,000 but the customer's last email is closer to $48,000:
 
@@ -102,7 +102,7 @@ Here's an example of a brief. Under "Where things stand", Otto points out that t
 
 ### Where Omniscient covers less ground
 
-Omniscient has no commissions, territory maps or service tools, no phone dialer and no bulk marketing email. The pipeline board and sales forecast need the Pro plan, and AI deal reviews need Enterprise. It's also a young product with a shorter track record.
+Omniscient has no commissions, territory maps or service tools, no phone dialer and no bulk marketing email. The sales forecast needs the Pro plan, and AI deal reviews need Enterprise. It's also a young product with a shorter track record.
 
 ## Omniscient vs Salesforce: side-by-side comparison
 
@@ -111,7 +111,7 @@ Most of the Salesforce rows change as you move up its editions, so it helps to p
 | | Salesforce | Omniscient |
 |---|---|---|
 | Setup | Built to be shaped by an admin or partner, with objects, flows and layouts | Pipelines, fields and imports work on day one, with no admin needed |
-| Pipeline | Opportunity management on every edition, with forecasting from Pro Suite | A pipeline board and forecast from Pro, with fields Otto fills from your conversations |
+| Pipeline | Opportunity management on every edition, with forecasting from Pro Suite | A pipeline board on every plan and a forecast from Pro, with fields Otto fills from your conversations |
 | Email | Gmail and Outlook integration on every edition, with automatic email and event sync on Starter Suite | Gmail, Outlook and your calendar, with replies waiting on you at the top |
 | Call notes | Conversation intelligence from Core | Notes, action items and key quotes from Meet, Zoom and Teams |
 | Finding leads | Agentforce for Sales, from $150 per user a month on top of Core or Advanced, and included in Max | Lead lists with work emails from a plain description, people at a company and lookalike companies |
@@ -195,8 +195,8 @@ kind: table
 Plan | Per person | Five reps, a month
 {salesforce.com} Salesforce Core, with Agentforce for Sales | $195, plus from $150 | [~ $1,725]
 {salesforce.com} Salesforce Max | $550, with it included | [~ $2,750]
-{tryomniscient.com} Omniscient Growth | $39, with 100 new leads a month each | [+ $195]
-{tryomniscient.com} Omniscient Pro | $59, with 2,000 new leads a month each | [+ $295]
+{tryomniscient.com} Omniscient Growth | $65, with 1,000 new leads a month each | [+ $325]
+{tryomniscient.com} Omniscient Pro | $99, with 2,000 new leads a month each | [+ $495]
 note: Billed yearly. The Salesforce plans also come with built-in AI, Flex Credits and more.
 ```
 
@@ -206,7 +206,7 @@ On Omniscient, you describe the companies you want, and Otto lists them with wor
 
 ## Omniscient vs Salesforce pricing
 
-Salesforce charges per user and Omniscient charges per seat, so both bills grow with your team. Two plan names are easy to confuse. Salesforce's Enterprise edition is now called Core, at $195 per user a month. Omniscient's top plan is called Enterprise, at $129 a seat.
+Salesforce charges per user and Omniscient charges per seat, so both bills grow with your team. Two plan names are easy to confuse. Salesforce's Enterprise edition is now called Core, at $195 per user a month. Omniscient's top plan is called Enterprise, at $149 a seat.
 
 ```callout
 Plan details are from each vendor's site in December 2026.
@@ -231,20 +231,20 @@ There's also a free 30-day trial with no credit card. The chart below shows what
 
 Omniscient has three plans, priced per seat. These are the yearly prices, and monthly billing costs 20% more:
 
-![Omniscient plans a month, billed yearly: Growth $39 per seat, Pro $59 per seat and Enterprise $129 per seat, each with a 14-day free trial](plans.svg "Omniscient plans a month, billed yearly")
+![Omniscient plans a month, billed yearly: Growth $65 per seat, Pro $99 per seat and Enterprise $149 per seat, each with a 14-day free trial](plans.svg "Omniscient plans a month, billed yearly")
 
 ### What five reps pay
 
 The chart below compares the monthly cost for a team of five:
 
-![What a team of 5 users pays a month on yearly billing: Salesforce Starter Suite $125, Pro Suite $500 and Core $975; Omniscient Growth $195, Pro $295 and Enterprise $645](team-cost.svg "A team of 5 users, billed yearly")
+![What a team of 5 users pays a month on yearly billing: Salesforce Starter Suite $125, Pro Suite $500 and Core $975; Omniscient Growth $325, Pro $495 and Enterprise $745](team-cost.svg "A team of 5 users, billed yearly")
 
-Which one is cheaper depends on whether you need a forecast:
+The price gap depends on whether you need a forecast:
 
-- **Without a forecast, Salesforce is cheaper.** Starter Suite saves five reps $70 a month over Omniscient Growth.
-- **With a forecast, Omniscient is cheaper.** Salesforce Pro Suite costs $500 a month and Omniscient Pro costs $295, a gap of $2,460 over a year.
+- **Without a forecast, Salesforce is cheaper.** Starter Suite saves five reps $200 a month over Omniscient Growth. For the extra money, each Growth seat has 1,000 new leads a month with work emails, 5 sending mailboxes, workflows, call notes and the pipeline board.
+- **With a forecast, they cost about the same.** Salesforce Pro Suite costs $500 a month and Omniscient Pro costs $495, a gap of $60 over a year. The Omniscient price includes 2,000 new leads a month per seat.
 
-The number of logins matters too. For a team of twelve, Starter Suite is $300 a month, Omniscient Pro is $708 and Pro Suite is $1,200. Decide early whether support and finance need seats.
+The number of logins matters too. For a team of twelve, Starter Suite is $300 a month, Omniscient Pro is $1,188 and Pro Suite is $1,200. Decide early whether support and finance need seats.
 
 ### Extra costs to plan for
 
@@ -317,13 +317,13 @@ To test it, connect one rep's inbox and calendar for a week beside your current 
 Q: What is the difference between Omniscient and Salesforce?
 A: Salesforce is a platform that an admin or partner shapes to your process, with room for service, marketing and many teams. Omniscient is an agentic CRM that's made for sales teams and works without an admin. Its agent, Otto, finds leads, writes up calls and suggests deal updates with the quote behind each one.
 Q: Is Omniscient cheaper than Salesforce?
-A: Yes, once you need a forecast. For five people, Omniscient Pro is $295 a month and Salesforce Pro Suite is $500, both billed yearly. If you don't need a forecast, Salesforce is cheaper: Starter Suite is $125 a month, while Omniscient Growth is $195 billed yearly. Salesforce Core, with built-in AI, is $975.
+A: It depends on what you need. With a forecast, the two cost about the same: for five people, Omniscient Pro is $495 a month and Salesforce Pro Suite is $500, both billed yearly. If you don't need a forecast, Salesforce is cheaper: Starter Suite is $125 a month, while Omniscient Growth is $325 billed yearly. If you want built-in lead finding, Omniscient is much cheaper, because Salesforce Core with Agentforce for Sales starts at $1,725.
 Q: Is there a free version of Salesforce?
 A: Yes. The Free Suite costs $0 and covers leads, accounts, contacts and opportunities. It doesn't include the mobile app, which starts on Starter Suite at $25 per user a month. You can also try Salesforce free for 30 days. Omniscient has a 14-day free trial on every plan, with no credit card.
 Q: What data can I move from Salesforce to Omniscient?
 A: The importer brings over accounts, contacts, leads, opportunities with their stages and owners, and classic notes. Files, tasks, events and custom objects stay in Salesforce, so export those first. You can run both side by side until your renewal date.
 Q: Which CRM is best for small and mid-sized sales teams?
-A: For B2B sales teams without a CRM admin, we'd recommend Omniscient. It's one agentic CRM for the whole sales motion, with Otto in every seat from $39 a month, billed yearly. If you need service and marketing on the same system, or have complex processes across many teams, Salesforce is the better pick.
+A: For B2B sales teams without a CRM admin, we'd recommend Omniscient. It's one agentic CRM for the whole sales motion, with Otto in every seat from $65 a month, billed yearly. If you need service and marketing on the same system, or have complex processes across many teams, Salesforce is the better pick.
 ```
 
 ```cta

@@ -58,7 +58,7 @@ An AI CRM writes those records from the email, meeting or call itself, so reps o
 
 ### Meeting prep before a call
 
-Before a call, the AI writes a short brief on who the buyer is and what you promised last time. The example below is from Omniscient, where briefs come with Pro. Under "Where things stand", the brief points out that the deal says $36,000, while the buyer's last email points to $48,000:
+Before a call, the AI writes a short brief on who the buyer is and what you promised last time. The example below is from Omniscient, where briefs come with every plan. Under "Where things stand", the brief points out that the deal says $36,000, while the buyer's last email points to $48,000:
 
 ![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "Everything to know before the call, on one page")
 
@@ -123,7 +123,7 @@ Omniscient is an agentic CRM for the whole sales motion, from finding the first 
 
 ![An Omniscient opportunity with Otto's brief, a timeline of meetings and emails, and fields such as amount, close date and next step on the right](/assets/blog/product/deal-record.webp "One deal, with two suggestions waiting on the right")
 
-**Winning the deal:** Otto can also research an account and make a demo deck or a proposal. On Pro, it prepares you for each meeting and reviews the whole pipeline. These jobs are called skills, and you can write your own, so every rep works the way your best one does.
+**Winning the deal:** Otto can also research an account, make a demo deck and prepare you for each meeting. These jobs are called skills, and you can write your own, so every rep works the way your best one does.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-crm&start=crm
@@ -143,14 +143,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Cons:**
 
-- The pipeline board and forecast start on Pro at $59 billed annually, which is $20 a seat more than Growth
+- The sales forecast starts on Pro at $99 billed annually, which is $34 a seat more than Growth
 - There's no phone dialer, so reps who call all day need a separate calling tool
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
+- Growth: [$65/seat/month billed annually](/pricing/)
+- Pro: $99/seat/month billed annually
+- Enterprise: $149/seat/month billed annually
 - 14-day free trial on every plan, no card needed
 
 ### 2. HubSpot
@@ -551,7 +551,7 @@ This table shows all 14 tools side by side, with the lowest paid price for each:
 
 ```tools
 Tool | Domain | Best feature | Starting price
-Omniscient | tryomniscient.com | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | One agentic CRM for the whole sales motion | [$65/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | Breeze Assistant on the free CRM | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Salesforce | salesforce.com | Agentforce agents | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 Microsoft Dynamics 365 Sales | dynamics.microsoft.com | Copilot in Outlook and Teams | [$65/user/month billed annually](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
@@ -598,7 +598,7 @@ col: March 31, with a source | [+ Easy to check]
 
 AI CRMs charge for AI in the seat price, in credits, per agent or through higher plans. When the AI is metered, a month full of calls can cost more than a quiet one. The 14 tools fall into five groups:
 
-1. **AI included in the seat:** With Omniscient, more meetings don't add an AI bill. Leads and emails do have monthly limits, 100 and 5,000 a seat on Growth.
+1. **AI included in the seat:** With Omniscient, more meetings don't add an AI bill. Leads and emails do have monthly limits, 1,000 and 5,000 a seat on Growth.
 2. **Seat plus credits:** HubSpot, Attio, Close and folk give each paid plan a monthly AI allowance. monday CRM gives its credits once, then you buy more.
 3. **Per agent or capture seat:** Day AI charges for each agent. Lightfield charges for capture seats and offers viewer seats for everyone else.
 4. **Credits with unlimited seats:** Clarify has a free plan, then costs $40 a month for the workspace on yearly billing. Most of your bill depends on credits.
@@ -612,13 +612,15 @@ kind: rows
 > Lowest to highest, before any extra credits
 {clarify.ai} Clarify Starter | [= $40] | Unlimited seats. The AI pauses when credits run out
 {freshsales.io} Freshsales Pro | [= $312] | Contact scoring and deal insights
-{tryomniscient.com} Omniscient Growth | [= $312] | AI in every seat. The pipeline board needs Pro, at $472
 {folk.app} folk Premium | [= $384] | Deals and sequences
+{tryomniscient.com} Omniscient Growth | [= $520] | AI in every seat, with the pipeline board
 {attio.com} Attio Pro | [= $653] | Call intelligence and sequences
 {hubspot.com} HubSpot Professional | [= $720 to $800] | Sequences, plus $1,500 once for onboarding
 {dynamics.microsoft.com} Dynamics 365 Sales Enterprise | [= $840] | Copilot and the agents
 {salesforce.com} Salesforce Core with Agentforce | [= From $2,760] | Deal scoring and sales agents
 ```
+
+Freshsales and folk both cost less than Omniscient here. The Omniscient price covers 1,000 new leads a seat each month with checked emails, sending mailboxes, workflows and call notes.
 
 Before you sign, ask each vendor what your busiest month would cost, which for many teams is the last month of the quarter. Our guide to [AI-powered CRM platforms](/blog/ai-powered-crm-platforms/) works out those bills for a team of 10.
 

@@ -41,7 +41,7 @@ Plan features and limits are from Pipedrive's help center in December 2026.
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Pipedrive | pipedrive.com | A sales CRM built around a visual pipeline, with automations, sequences and built-in AI | [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing) | Small sales teams that sell through clear stages
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$65 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 You can start the free trial from Pipedrive's homepage:
@@ -211,11 +211,11 @@ The plan price is multiplied by every seat, so seats are the first thing to chec
 
 To see if Pipedrive's Growth price is a good one, compare it with what other CRMs charge for their first team plan:
 
-![The first team plan per seat a month on yearly billing: Omniscient Growth $39, folk Standard $24, Attio Plus $35 per added seat and Close Essentials $35](compare.svg "First team plan per seat a month on other CRMs, billed yearly")
+![The first team plan per seat a month on yearly billing: Omniscient Growth $65, folk Standard $24, Attio Plus $35 per added seat and Close Essentials $35](compare.svg "First team plan per seat a month on other CRMs, billed yearly")
 
 A first plan often leaves out something you need, so look at the second one too. Here's what each CRM is and what a team of four pays a month on yearly billing:
 
-- **[Omniscient](/pricing/)** is an agentic CRM for B2B teams that want help finding leads as well as closing them. It costs $156 on Growth ($39 a seat), $236 on Pro ($59) or $516 on Enterprise ($129).
+- **[Omniscient](/pricing/)** is an agentic CRM for B2B teams that want help finding leads as well as closing them. It costs $260 on Growth ($65 a seat), $396 on Pro ($99) or $596 on Enterprise ($149). Growth costs more than the other three first plans, and each seat comes with 1,000 new leads a month, sending mailboxes and AI notes.
 - **[folk](https://www.folk.app/pricing)** is a CRM for teams whose deals start from their network. It costs $96 on Standard ($24 a user) or $192 on Premium ($48), and you need Premium to track deals as their own records.
 - **[Attio](https://attio.com/pricing)** is a flexible CRM for teams that like to design their own setup. It costs $145 on Plus ($40 with one seat, then $35 each) or $337 on Pro ($100, then $79 each).
 - **[Close](https://www.close.com/pricing)** is a sales CRM for teams that sell by phone. It costs $140 on Essentials ($35 a user) or $396 on Growth ($99), plus calls and texts.
@@ -224,7 +224,7 @@ A first plan often leaves out something you need, so look at the second one too.
 
 ### Pipedrive or Omniscient?
 
-Omniscient is an agentic CRM for the whole sales motion, from finding the first lead to closing the deal. Pipedrive is the better choice if you mainly want a pipeline board. It has one on every plan, while Omniscient's board and forecast start on Pro, at $59 a seat a month billed yearly. Omniscient also has no phone dialer and no bulk marketing email, deal reviews are only on Enterprise, and it's a newer product with a shorter track record.
+Omniscient is an agentic CRM for the whole sales motion, from finding the first lead to closing the deal. Pipedrive is the better choice if a pipeline board is all you need. Both CRMs have one on every plan. An Omniscient seat also covers lead finding and meeting notes, so it makes sense if you'll use those too. Its forecast starts on Pro, at $99 a seat a month billed yearly. Omniscient also has no phone dialer and no bulk marketing email, deal reviews are only on Enterprise, and it's a newer product with a shorter track record.
 
 Choose Omniscient if your problem is that there aren't enough deals on the board. Its built-in agent, Otto, helps at each stage:
 

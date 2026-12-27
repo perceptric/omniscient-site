@@ -69,7 +69,7 @@ Some of these CRMs fill in nearly everything, and others do one part of the job 
 
 Prices were read on each vendor's site in November and December 2026. The chart below shows the lowest paid seat for eight of the 13:
 
-![Bar chart of the lowest paid seat a month: HubSpot from $20, Copper $23, folk $24, Salesforce $25, Salesflare $29, Omniscient $39, Attio $40 with the first user and Coffee $50](starting-prices.svg "Lowest paid seat for eight of the 13 CRMs")
+![Bar chart of the lowest paid seat a month: HubSpot from $20, Copper $23, folk $24, Salesforce $25, Salesflare $29, Attio $40 with the first user, Coffee $50 and Omniscient $65](starting-prices.svg "Lowest paid seat for eight of the 13 CRMs")
 
 ### Which CRM should you start with?
 
@@ -137,13 +137,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Cons:**
 
 - It takes notes from Zoom, Google Meet and Teams, so reps still type a note after a phone call or a visit
-- The pipeline board and forecast start on Pro at $59, which is $295 a month for five reps on yearly billing
+- The forecast and fields filled by your own rules start on Pro at $99, which is $495 a month for five reps on yearly billing
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
+- Growth: [$65/seat/month billed annually](/pricing/)
+- Pro: $99/seat/month billed annually
+- Enterprise: $149/seat/month billed annually
 - 14-day free trial on every plan, no card needed
 
 ### 2. HubSpot
@@ -552,7 +552,7 @@ The table below summarizes all 13 tools:
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$65/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Email logged for existing contacts | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Salesforce | salesforce.com | 4.4/5 | AI sync of emails and events | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 Attio | attio.com | Not rated | Enrichment on every plan | [$40/month with the first user, billed annually](https://attio.com/pricing)
@@ -642,7 +642,7 @@ Step 4 has a large effect on the bill. For five reps, call notes cost:
 
 - **Clarify Starter:** about $40 a month, for up to 166 summaries
 - **HubSpot Starter:** from $100 a month
-- **Omniscient Growth:** $195 a month
+- **Omniscient Growth:** $325 a month
 - **Attio Pro:** $416 a month
 
 All of these are on yearly billing, except HubSpot's.

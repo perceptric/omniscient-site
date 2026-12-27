@@ -160,15 +160,15 @@
     },
     {
       "id": "omni-plans",
-      "claim": "Omniscient Growth $39 with 100 new leads and 5,000 emails a month, Pro $59 with 2,000 leads and 10,000 emails plus the pipeline board and forecast, Enterprise $129 with 10,000 leads and 50,000 emails plus deal reviews and SSO; 14-day trial, no card",
+      "claim": "Omniscient Growth $65 with 1,000 new leads, 5,000 outreach emails, 5 sending mailboxes, the pipeline board and meeting briefs, Pro $99 with 2,000 leads, 10,000 emails and 10 sending mailboxes plus the forecast and website visitors, Enterprise $149 with 10,000 leads, 50,000 emails and 15 sending mailboxes plus deal reviews and SSO; 14-day trial, no card",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/"
     },
     {
       "id": "omni-team",
-      "claim": "Five Omniscient seats cost $195, $295 or $645 a month",
+      "claim": "Five Omniscient seats cost $325, $495 or $745 a month",
       "status": "math",
-      "evidence": "5 x $39, 5 x $59, 5 x $129"
+      "evidence": "5 x $65, 5 x $99, 5 x $149"
     },
     {
       "id": "omni-limits",
@@ -229,6 +229,12 @@
       "claim": "Sample figures in the example graphics and the Northwind screenshots: 80",
       "status": "example",
       "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
+    },
+    {
+      "id": "omni-vs-close-team-of-5",
+      "claim": "For five people, Omniscient Pro and Close Growth both cost $495 a month before Close's calls and texts, and Close Essentials costs less than Omniscient Growth ($175 against $325)",
+      "status": "math",
+      "evidence": "5 x $99 = $495 on both; 5 x $35 = $175 against 5 x $65 = $325"
     }
   ]
 }

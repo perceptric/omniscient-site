@@ -111,14 +111,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Cons:**
 
-- There's no free plan after the 14-day trial. You'd pay at least $39 a month, billed annually, while you're still finding your first customers.
-- The pipeline board starts on Pro at $59, so budget for that plan if you want to see your deals in stages.
+- There's no free plan after the 14-day trial. You'd pay at least $65 a month, billed annually, while you're still finding your first customers.
+- The sales forecast starts on Pro at $99, so budget for that plan if you want to see which deals are likely to close.
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
+- Growth: [$65/seat/month billed annually](/pricing/)
+- Pro: $99/seat/month billed annually
+- Enterprise: $149/seat/month billed annually
 - 14-day free trial on every plan, no card needed
 
 ### 2. HubSpot
@@ -547,7 +547,7 @@ This table sums up all 13 CRMs, with the lowest paid price for each:
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$65/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Free CRM with no expiry | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Attio | attio.com | Not rated | Objects you design yourself | [$40/month, then $35/user/month billed annually](https://attio.com/pricing)
 Pipedrive | pipedrive.com | 4.5/5 | Nova meeting briefs on every plan | [See pricing](https://www.pipedrive.com/en/pricing)
@@ -641,7 +641,7 @@ During the trial, go through these five checks:
 
 ### How much does a CRM cost for one or two people?
 
-For step 4, this table shows the price for you alone, then with one more seller. Close has the biggest increase, because Solo covers 1 user only and the two of you move to Essentials:
+For step 4, this table shows the price for you alone, then with one more seller. The other paid plans double, but Close goes from $9 to $70, because Solo covers 1 user only and the two of you move to Essentials:
 
 ```graphic
 kind: table
@@ -653,8 +653,8 @@ CRM | Just you | You and one seller
 {close.com} Close | $9 on Solo | $70 on Essentials
 {folk.app} folk Standard | $24 | $48
 {salesflare.com} Salesflare Growth | $29 | $58
-{tryomniscient.com} Omniscient Growth | $39 | $78
-{tryomniscient.com} Omniscient Pro | $59 | $118
+{tryomniscient.com} Omniscient Growth | $65 | $130
+{tryomniscient.com} Omniscient Pro | $99 | $198
 ```
 
 ## Conclusion

@@ -15,7 +15,7 @@ Lightfield is an AI-native CRM that updates itself from every customer interacti
 
 The two have a lot in common. Both turn calls into notes, suggest updates to your records and help you find new buyers. The main difference is how you buy and set them up: Lightfield is sold through a demo and a yearly contract, while Omniscient is self-serve.
 
-LinkedIn is the other big difference. Lightfield has LinkedIn sequences built in, and Omniscient never automates LinkedIn. If your team books meetings that way, Lightfield is the better choice.
+LinkedIn is the other big difference. Lightfield has LinkedIn sequences built in. In Omniscient, you can add LinkedIn steps to a workflow, and you send each message yourself. If your team books most of its meetings on LinkedIn, Lightfield is the better choice.
 
 For other teams, the decision takes a closer look. This Omniscient vs Lightfield guide compares lead finding, AI, outbound and price, with the costs worked out for a team of ten.
 
@@ -25,7 +25,7 @@ For other teams, the decision takes a closer look. This Omniscient vs Lightfield
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $65 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 Lightfield | lightfield.com | An AI-native CRM for enterprise sales that updates itself from every customer interaction, with agents for outbound and deal reviews | [Yearly plans through its sales team](https://lightfield.com/pricing) | Growing sales teams that want a CRM set up and moved for them
 ```
 
@@ -65,7 +65,7 @@ Because there's a two-week trial, you can test it on your own deals before you p
 
 Once Gmail and your calendar are connected, emails and meetings start landing on the right company, and duplicate contacts are merged.
 
-After a customer call, Otto writes up the notes on every plan and prepares a follow-up draft in your tone. On Pro, you also get a brief before the call. The notes end with the next steps, and each one has a name beside it:
+After a customer call, Otto writes up the notes on every plan and prepares a follow-up draft in your tone. You also get a brief before the call. The notes end with the next steps, and each one has a name beside it:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a Google Meet call, with who does what next")
 
@@ -79,7 +79,7 @@ After that, try a question that covers many customers, such as which ones want a
 
 ### Limits of Omniscient
 
-You do the setup yourself, as there's no team to rebuild your old CRM. Omniscient has no phone dialer, no bulk marketing email and no LinkedIn sequences. The pipeline board and forecast need Pro, deal reviews need Enterprise, and the product's track record is still short.
+You do the setup yourself, as there's no team to rebuild your old CRM. Omniscient has no phone dialer, no bulk marketing email, and you send LinkedIn messages by hand. The forecast needs Pro, deal reviews need Enterprise, and the product's track record is still short.
 
 ## Omniscient vs Lightfield: feature comparison
 
@@ -88,9 +88,9 @@ The two are close on calls, lead finding and AI help, and they differ most on Li
 | | Lightfield | Omniscient |
 |---|---|---|
 | Getting started | Request a demo, and its team moves your old CRM for you | Connect your inbox and calendar in minutes, with a 14-day free trial |
-| Finding buyers | Scored target accounts, list building and a weekly lookalike discovery | Lead lists with verified work emails, from 100 a seat each month on Growth to 10,000 on Enterprise |
+| Finding buyers | Scored target accounts, list building and a weekly lookalike discovery | Lead lists with verified work emails, from 1,000 a seat each month on Growth to 10,000 on Enterprise |
 | Buying signals | Executive hires, headcount growth, job changes, tech stack changes and new funding | Job changes, lookalike companies and the companies visiting your website on Pro |
-| Outbound | Email and LinkedIn sequences, with agents drafting emails to approve | Email campaigns that send themselves, from 5,000 emails a seat each month on Growth |
+| Outbound | Email and LinkedIn sequences, with agents drafting emails to approve | Email campaigns that send themselves, from 5,000 emails a seat each month on Growth, plus LinkedIn steps you send yourself |
 | Calls and meetings | Meeting recording and transcription, with suggested record updates | Notes, action items and key quotes from Meet, Zoom and Teams, with suggested deal updates |
 | AI help | Ask Lightfield, a chat over your records, plus a proactive assistant | Otto answers with sources and works through skills for each job |
 | Running beside another CRM | Two-way sync with Salesforce or HubSpot, on Enterprise (21 seats and up) | Imports from HubSpot, Salesforce, Attio and Pipedrive |
@@ -162,15 +162,17 @@ Sales calls can include private details about your customers. Before you record 
 
 ## 3. Outbound
 
-Outbound means contacting buyers who haven't contacted you. Both tools do this by email, and only Lightfield adds LinkedIn.
+Outbound means contacting buyers who haven't contacted you. Both tools cover email and LinkedIn, but they handle LinkedIn differently.
 
 ### Lightfield: email and LinkedIn
 
 Lightfield is the better choice if you use LinkedIn. Its sequences cover both channels, while agents research each account and draft emails for approval. Keep in mind that sequences and advanced enrichment use workspace credits, and the whole team shares that pool.
 
-### Omniscient: email
+### Omniscient: email, with LinkedIn steps you send
 
 In Omniscient, you add people to a [workflow](/product/workflows/). It sends from your own mailboxes and stops when someone books a meeting. Replies land in one inbox, where Otto drafts the next email for you to send.
+
+You can add LinkedIn steps to the same workflow. When one is due, it waits in your To do with your team's message filled in, and you press Send on LinkedIn yourself.
 
 Workflows can also follow up on deals you already have. This one waits three days after a proposal, then does one of two things, depending on whether the buyer replied:
 
@@ -195,13 +197,13 @@ Prices are from each vendor's site in December 2026.
 | | Lightfield | Omniscient |
 |---|---|---|
 | How it's priced | Yearly plans through its sales team | Per seat a month |
-| Plans | Growth for up to 20 seats, Enterprise for 21 seats and up | Growth $39, Pro $59 or Enterprise $129 per seat a month, billed yearly |
-| Included | Base workspace credits, and up to 750,000 records on Growth | New leads and emails each month, from 100 leads and 5,000 emails a seat on Growth |
+| Plans | Growth for up to 20 seats, Enterprise for 21 seats and up | Growth $65, Pro $99 or Enterprise $149 per seat a month, billed yearly |
+| Included | Base workspace credits, and up to 750,000 records on Growth | New leads and emails each month, from 1,000 leads and 5,000 emails a seat on Growth |
 | Extra seats | An extra capture seat is $200 a month, billed annually | Each added seller is one more seat at the same price |
 | Billing | Annually | Yearly, or 20% more billed monthly |
 | Trial | Starts with a demo | 14 days free, no credit card |
 
-![How Lightfield and Omniscient charge. Lightfield sells yearly plans through its sales team: Growth for up to 20 seats with base credits and up to 750,000 records, and Enterprise for 21 seats and up, plus $200 a month for each extra capture seat, billed annually. Omniscient: Growth $39, Pro $59 and Enterprise $129 per seat a month, billed yearly](pricing.svg)
+![How Lightfield and Omniscient charge. Lightfield sells yearly plans through its sales team: Growth for up to 20 seats with base credits and up to 750,000 records, and Enterprise for 21 seats and up, plus $200 a month for each extra capture seat, billed annually. Omniscient: Growth $65, Pro $99 and Enterprise $149 per seat a month, billed yearly](pricing.svg)
 
 ### Capture seats in Lightfield
 
@@ -213,26 +215,26 @@ Ask about credits as well. They run for a year, unused ones don't carry over, an
 
 ### What the same team pays on Omniscient
 
-Omniscient has one type of seat, so the cost depends on how many people log in:
+Every paid seat on an Omniscient plan costs the same, so the cost depends on how many people need one:
 
 | Seats | Growth | Pro | Enterprise |
 |---|---|---|---|
-| Five sellers | $195 a month | $295 a month | $645 a month |
-| All ten people | $390 a month | $590 a month | $1,290 a month |
+| Five sellers | $325 a month | $495 a month | $745 a month |
+| All ten people | $650 a month | $990 a month | $1,490 a month |
 
-These are yearly billing prices, and there are no seat discounts. Before you buy ten seats, check whether everyone needs to log in, or whether some people can read answers that others share.
+These are yearly billing prices, and there are no seat discounts. Before you buy ten seats, check whether everyone needs a paid one. Pro and Enterprise include free seats for teammates, whose emails and meetings feed the CRM at no extra cost.
 
 ### The cost of adding a seller
 
-The gap widens as you hire. A sixth seller on Omniscient Pro adds $59 a month. On Lightfield, a seller beyond your included capture seats adds $200. The table below shows the same team of ten, with the new hire in the last row:
+The gap widens as you hire. A sixth seller on Omniscient Pro adds $99 a month. On Lightfield, a seller beyond your included capture seats adds $200. The table below shows the same team of ten, with the new hire in the last row:
 
 ```graphic
 kind: table
 # Ten people, five sellers: who needs which seat?
 Who | {lightfield.com} Lightfield | {tryomniscient.com} Omniscient Pro
-Five sellers | [~ A capture seat each] | $295 a month in all
-Five people who look things up | [+ Viewer seats] | $59 a month for each one who logs in
-A sixth seller | $200 a month past your included seats | [+ $59 a month]
+Five sellers | [~ A capture seat each] | $495 a month in all
+Five people who look things up | [+ Viewer seats] | $99 a month for each one who needs a paid seat
+A sixth seller | $200 a month past your included seats | [+ $99 a month]
 ```
 
 ## How to move from Lightfield to Omniscient
@@ -280,9 +282,9 @@ If you'd rather judge from your own deals, we recommend [Omniscient](/). It's on
 
 ```faq
 Q: What is the difference between Omniscient and Lightfield?
-A: The main difference is how you buy and set them up. Lightfield sells yearly plans through its sales team, which also moves your old CRM for you. Omniscient has a set price per seat and a free trial, and you connect it yourself. Both capture calls, suggest record updates and find buyers. Only Lightfield has LinkedIn sequences.
+A: The main difference is how you buy and set them up. Lightfield sells yearly plans through its sales team, which also moves your old CRM for you. Omniscient has a set price per seat and a free trial, and you connect it yourself. Both capture calls, suggest record updates and find buyers. Lightfield also has LinkedIn sequences, while in Omniscient you send LinkedIn messages yourself.
 Q: Is Lightfield more expensive than Omniscient?
-A: You need a quote to know, because Lightfield doesn't show plan prices. Its Growth plan covers up to 20 seats, and an extra capture seat is $200 a month, billed annually. Omniscient is $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly. Five people on Pro cost $295 a month.
+A: You need a quote to know, because Lightfield doesn't show plan prices. Its Growth plan covers up to 20 seats, and an extra capture seat is $200 a month, billed annually. Omniscient is $65 per seat a month on Growth, $99 on Pro and $149 on Enterprise, billed yearly. Five people on Pro cost $495 a month.
 Q: Can you try Omniscient for free?
 A: Yes. Every plan has a 14-day free trial, with no credit card. Start it in a week when you have a few customer calls booked, so you can see the notes on real meetings. Lightfield starts with a demo, where its team helps you pick a plan.
 Q: How do I move my data from Lightfield to Omniscient?

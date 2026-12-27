@@ -20,7 +20,7 @@ This Omniscient vs Close comparison covers calling, meeting notes, AI and lead f
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $65 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 Close | close.com | A sales CRM with built-in calling, email and SMS, plus Chloe and AI Agents | [$9 a month for 1 user, billed yearly](https://www.close.com/pricing) | Sales teams that sell by phone and email
 ```
 
@@ -79,7 +79,7 @@ Omniscient is an agentic CRM for the whole sales motion, from finding a lead to 
 
 ### Before the meeting
 
-On Pro, Otto, the built-in agent, writes a one-page brief before each meeting. It covers who's coming and which questions are still open. This is useful when an invite that started with one buyer now has seven names on it.
+Otto, the built-in agent, writes a one-page brief before each meeting. It covers who's coming and which questions are still open. This is useful when an invite that started with one buyer now has seven names on it.
 
 ### After the meeting
 
@@ -97,7 +97,7 @@ If you're away, a teammate can ask Otto what was agreed. In this answer, they le
 
 ### What Omniscient doesn't have
 
-Besides the dialer, there are a few gaps to plan for. Bulk marketing email isn't available. The pipeline board and forecast need Pro, and deal reviews need Enterprise. Omniscient is also newer than most CRMs, so its track record is shorter.
+Besides the dialer, there are a few gaps to plan for. Bulk marketing email isn't available. The forecast needs Pro, and deal reviews need Enterprise. Omniscient is also newer than most CRMs, so its track record is shorter.
 
 ## Omniscient vs Close: feature comparison
 
@@ -198,7 +198,7 @@ You describe the buyer in a sentence, such as "heads of operations at logistics 
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "Names, titles and companies from one sentence")
 
-You can also name a company to find people there, or ask for companies that resemble your best customers. Growth includes 100 new leads a month per seat, and the [Find leads](/product/find-leads/) page shows how a search works.
+You can also name a company to find people there, or ask for companies that resemble your best customers. Growth includes 1,000 new leads a month per seat, and the [Find leads](/product/find-leads/) page shows how a search works.
 
 We recommend testing it with your own market before you rely on it. Very small businesses may have no work email to find, and in that case a phone and a good list will work better.
 
@@ -223,20 +223,22 @@ Plan details are from each vendor's site in December 2026.
 
 ### Omniscient plans
 
-[Omniscient's pricing](/pricing/) is per seat: $39 a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly. Monthly billing costs 20% more.
+[Omniscient's pricing](/pricing/) is per seat: $65 a month on Growth, $99 on Pro and $149 on Enterprise, billed yearly. Monthly billing costs 20% more.
 
-![Omniscient plans a month, billed yearly: Growth $39 per seat, Pro $59 per seat and Enterprise $129 per seat, each with a 14-day free trial](plans.svg "Omniscient plans a month, billed yearly")
+![Omniscient plans a month, billed yearly: Growth $65 per seat, Pro $99 per seat and Enterprise $149 per seat, each with a 14-day free trial](plans.svg "Omniscient plans a month, billed yearly")
 
 ### What a team of six would pay
 
 On yearly billing, a team of six pays:
 
 - **Close:** $210 a month on Essentials or $594 on Growth
-- **Omniscient:** $234 a month on Growth or $354 on Pro
+- **Omniscient:** $390 a month on Growth or $594 on Pro
+
+Close Essentials costs the least. Each Omniscient Growth seat includes 1,000 new leads a month with checked emails, 5 sending mailboxes, workflows, AI notes and the pipeline board.
 
 The chart below shows the same comparison for a team of five:
 
-![What a team of 5 users pays a month on yearly billing: Close Essentials $175, Growth $495 and Scale $695, plus calling and SMS usage; Omniscient Growth $195, Pro $295 and Enterprise $645](team-cost.svg "A team of 5 users, billed yearly")
+![What a team of 5 users pays a month on yearly billing: Close Essentials $175, Growth $495 and Scale $695, plus calling and SMS usage; Omniscient Growth $325, Pro $495 and Enterprise $745](team-cost.svg "A team of 5 users, billed yearly")
 
 ### Calling costs on Close
 
@@ -295,7 +297,7 @@ You could begin on Essentials, then move to Growth when dialing by hand gets slo
 - You want the CRM to find new buyers.
 - Each deal passes through several people, and everyone needs the full story.
 
-You'd also save money by not paying for a dialer you rarely use. For six people, Omniscient Pro is $240 a month cheaper than Close Growth.
+You'd also save money by not paying for a dialer you rarely use. For six people, Omniscient Growth is $204 a month cheaper than Close Growth, and Omniscient Pro costs the same.
 
 ## Conclusion
 
@@ -309,7 +311,7 @@ Both have a 14-day free trial. To decide between them, count your calls and your
 Q: What is the main difference between Omniscient and Close?
 A: The main difference is the phone. Every Close plan has calling, email and SMS, and Growth and Scale add dialers. Omniscient doesn't have a dialer, and it's made for deals that happen in meetings and email. Its agent, Otto, finds leads, writes up meetings and suggests deal updates, with the buyer's quote as proof.
 Q: Is Omniscient cheaper than Close?
-A: It depends on the plan. On the entry plan, Close is a little cheaper: a team of 5 on yearly billing pays $175 a month for Close Essentials and $195 for Omniscient Growth. Once you need the Power Dialer, Omniscient is cheaper, since Close Growth is $495 and Omniscient Pro is $295. Remember to add calls and texts, which Close bills separately.
+A: It depends on the plan. For a team of 5 on yearly billing, Close Essentials is cheaper, at $175 a month against $325 for Omniscient Growth, which includes 1,000 new leads a seat. Close Growth, the plan with the Power Dialer, costs $495, the same as Omniscient Pro and $170 more than Omniscient Growth. Remember to add calls and texts, which Close bills separately.
 Q: Does Close have a free plan?
 A: No. Close offers a 14-day free trial on every plan, with no credit card, and new customers have 30 days to get their first subscription payment back. Omniscient has no free plan either. It also offers a 14-day trial on each plan with no card needed.
 Q: Does Omniscient have a phone dialer like Close?

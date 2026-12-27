@@ -30,7 +30,7 @@ Prices are from Copper's site in December 2026.
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Copper | copper.com | A CRM built to work inside Google Workspace, for relationship-focused service businesses | [$23 per seat a month, billed yearly](https://www.copper.com/pricing) | Service businesses that live in Gmail
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$65 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 ## Which Copper plan do you need?
@@ -205,18 +205,18 @@ There are four other ways to keep the bill down:
 
 ## How Copper's pricing compares with other CRMs
 
-Copper Basic is the cheapest starting plan of these four CRMs. On the plans most sales teams use, the order changes: Copper Professional costs the same as Omniscient Pro, and $10 more a seat than Salesflare Pro. The chart shows what that means for five people:
+Copper Basic is the cheapest starting plan of these four CRMs. On the plans most sales teams use, the order changes: Salesflare Pro is the cheapest, and Copper Professional costs $10 more a seat than that. Omniscient Pro and Close Growth both cost $40 more a seat than Copper Professional. The chart shows what that means for five people:
 
-![What a team of 5 pays a month on yearly billing: Copper Basic $115, Professional $295 and Business $495; Omniscient Growth $195, Pro $295 and Enterprise $645; Close Essentials $175 and Growth $495, plus calls and texts; Salesflare Growth $145 and Pro $245](compare.svg "A team of 5 users, billed yearly")
+![What a team of 5 pays a month on yearly billing: Copper Basic $115, Professional $295 and Business $495; Omniscient Growth $325, Pro $495 and Enterprise $745; Close Essentials $175 and Growth $495, plus calls and texts; Salesflare Growth $145 and Pro $245](compare.svg "A team of 5 users, billed yearly")
 
 | CRM | First plan for a team, per user a month | Popular plan, per user a month | Free trial |
 |---|---|---|---|
 | Copper | [Basic, $23](https://www.copper.com/pricing) | [Professional, $59](https://www.copper.com/pricing) | 14 days, no credit card |
-| Omniscient | [Growth, $39](/pricing/) | [Pro, $59](/pricing/) | 14 days, no credit card |
+| Omniscient | [Growth, $65](/pricing/) | [Pro, $99](/pricing/) | 14 days, no credit card |
 | Close | [Essentials, $35](https://www.close.com/pricing) | [Growth, $99](https://www.close.com/pricing) | 14 days, no credit card |
 | Salesflare | [Growth, $29](https://salesflare.com/pricing) | [Pro, $49](https://salesflare.com/pricing) | 30 days, no credit card |
 
-Since the prices are similar, it helps to compare what each CRM is built for:
+Price is only part of the decision, so it helps to compare what each CRM is built for:
 
 - **Copper** is a Google Workspace CRM for service teams that want clients, deals and projects side by side.
 - **Omniscient** is an agentic CRM for B2B teams that want help finding new clients as well as keeping track of them.
@@ -225,20 +225,20 @@ Since the prices are similar, it helps to compare what each CRM is built for:
 
 ### Copper vs Omniscient on price
 
-Copper Professional and Omniscient Pro both cost $59 a seat, so the choice depends on what you need next:
+Copper is the cheaper of the two. Copper Professional costs $59 a seat and Omniscient Growth costs $65, and both show you what your pipeline is worth, so the choice depends on what you need next:
 
 ```graphic
 kind: cols
-# What $59 a seat buys
-> Yearly billing. Five seats cost $295 a month on both
+# What $59 and $65 a seat buy
+> Yearly billing. Five seats cost $295 a month on Copper and $325 on Omniscient
 col: {copper.com} Copper Professional | [~ Clients you have]
 + Sales tracking next to your Gmail inbox
 + Projects and tasks after the deal closes
 + Bulk email with open tracking
-col: {tryomniscient.com} Omniscient Pro | [+ Clients you want]
-+ 2,000 new leads a seat each month
+col: {tryomniscient.com} Omniscient Growth | [+ Clients you want]
++ 1,000 new leads a seat each month
 + Notes and deal updates from meetings
-+ Pipeline board and forecast
++ Pipeline board and briefs before meetings
 - No client projects or bulk marketing email
 ```
 
@@ -254,13 +254,13 @@ Otto also writes up your meetings and suggests deal updates. Omniscient works wi
 
 Here's what [Omniscient's plans](/pricing/) cost on yearly billing:
 
-- **Growth:** $39 per seat a month, with 100 new leads and 5,000 emails a month. Five seats cost $195.
-- **Pro:** $59 per seat a month, with 2,000 new leads and 10,000 emails a month, plus the pipeline board and forecast. Five seats cost $295, the same as Copper Professional.
-- **Enterprise:** $129 per seat a month, with 10,000 new leads and 50,000 emails a month, plus deal reviews and single sign-on. Five seats cost $645.
+- **Growth:** $65 per seat a month, with 1,000 new leads, 5,000 outreach emails and 5 sending mailboxes a month, plus the pipeline board. Five seats cost $325, which is $30 more than Copper Professional.
+- **Pro:** $99 per seat a month, with 2,000 new leads, 10,000 outreach emails and 10 sending mailboxes a month, plus the forecast. Five seats cost $495, the same as Copper Business.
+- **Enterprise:** $149 per seat a month, with 10,000 new leads, 50,000 outreach emails and 15 sending mailboxes a month, plus deal reviews and single sign-on. Five seats cost $745.
 
-On both CRMs, you need the second plan to see your whole pipeline. Copper's sales tracking starts on Professional, and Omniscient's pipeline board and forecast start on Pro. Omniscient's board adds up the value of each stage at the top of its column:
+Omniscient's pipeline board is on every plan, and its forecast starts on Pro. On Copper, sales tracking starts on Professional, the second plan. Omniscient's board adds up the value of each stage at the top of its column:
 
-![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on Pro and up")
+![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on every plan")
 
 Keep in mind that Omniscient is the newer product, with a shorter track record.
 
@@ -272,7 +272,7 @@ For more detail, read our [Copper CRM review](/blog/copper-crm-review/), the [Om
 
 Copper is good value for service teams that work in Gmail. Choose Basic if you only manage contacts and projects, and plan for Professional from the start if you need to know what your deals are worth.
 
-For the same $59 a seat, you can also get a CRM that finds the next client, writes up the meeting and keeps the deal current. [Omniscient](/) combines [lead finding](/product/find-leads/), [one shared memory](/product/omniscience/) and [skills](/product/skills/), and it's the strongest option for teams that want one agentic CRM for the whole sales motion.
+For $65 a seat, which is $6 more than Professional, you can get a CRM that finds the next client, writes up the meeting and keeps the deal current. [Omniscient](/) combines [lead finding](/product/find-leads/), [one shared memory](/product/omniscience/) and [skills](/product/skills/), and it's the strongest option for teams that want one agentic CRM for the whole sales motion.
 
 Both trials last 14 days, so you can run the same five deals through each and compare.
 
@@ -286,7 +286,7 @@ A: Copper's contact limit depends on the plan. Basic holds up to 2,500 contacts,
 Q: How much do you save with yearly billing on Copper?
 A: A Basic seat drops from $29 to $23 a month, a Professional seat from $69 to $59 and a Business seat from $134 to $99. A team of five on Professional saves $600 a year. Use the free trial before you commit, so you know it's the right plan.
 Q: Which CRM should you use if you need to find new clients too?
-A: We'd recommend Omniscient, which is an agentic CRM for the whole sales motion. Otto finds leads, writes up meetings and keeps deals current, from $39 a seat a month billed yearly. If you mostly manage client projects in Gmail, Copper is the better choice.
+A: We'd recommend Omniscient, which is an agentic CRM for the whole sales motion. Otto finds leads, writes up meetings and keeps deals current, from $65 a seat a month billed yearly. If you mostly manage client projects in Gmail, Copper is the better choice.
 ```
 
 ```cta

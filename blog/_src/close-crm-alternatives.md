@@ -151,13 +151,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Cons:**
 
 - There's no phone dialer. A team with a daily call list should stay with Close or add a separate calling app.
-- The pipeline board and forecast start on Pro at $59 billed annually. For four people who work from a board, that's $236 a month.
+- The forecast and targets start on Pro at $99 billed annually. For four people, that's $396 a month, the same as Close Growth.
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
+- Growth: [$65/seat/month billed annually](/pricing/)
+- Pro: $99/seat/month billed annually
+- Enterprise: $149/seat/month billed annually
 - 14-day free trial on every plan, no card needed
 
 ### 2. HubSpot
@@ -461,7 +461,7 @@ This table sums up the 11 tools, with each one's best feature and starting price
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$65/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | Not rated | Free CRM with marketing tools | [Free, then see pricing](https://www.hubspot.com/pricing/sales)
 Pipedrive | pipedrive.com | Not rated | Clear pipeline board | [See pricing](https://www.pipedrive.com/en/pricing)
 Zoho CRM | zoho.com | Not rated | Blueprint process management | [Free, then see pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
@@ -510,7 +510,7 @@ For more detail, read our [Close CRM review](/blog/close-crm-review/) for the fe
 
 Close's team plans start with Essentials at $35 a user a month, billed yearly, and calls and texts are billed by use on top. Here's the first paid seat for a team on each alternative that lists a yearly price:
 
-![The first paid seat for a team, a month on yearly billing: Close Essentials $35; Omniscient Growth $39; Freshsales Growth $9; monday CRM Basic $12; Copper Basic $23; folk Standard $24; Salesflare Growth $29; Attio Plus $35 for each added user, after $40 for the workspace and first user. HubSpot, Pipedrive and Zoho CRM list their paid prices on their own sites, and Nutshell lists $13 per user a month.](seat-prices.svg)
+![The first paid seat for a team, a month on yearly billing: Close Essentials $35; Omniscient Growth $65; Freshsales Growth $9; monday CRM Basic $12; Copper Basic $23; folk Standard $24; Salesflare Growth $29; Attio Plus $35 for each added user, after $40 for the workspace and first user. HubSpot, Pipedrive and Zoho CRM list their paid prices on their own sites, and Nutshell lists $13 per user a month.](seat-prices.svg)
 
 Keep in mind that these are entry prices, and the feature you want is often a plan or two higher. For example, here's what four people pay a month, billed yearly, for follow-up that sends itself:
 
@@ -518,7 +518,7 @@ Keep in mind that these are entry prices, and the feature you want is often a pl
 - **Freshsales Pro, $156:** Includes sequences, with phone, email and chat built in.
 - **monday CRM Pro, $112:** Includes email sequences next to your projects.
 - **Salesflare Pro, $196:** Includes email workflows with several steps. It has no dialer.
-- **Omniscient Growth, $156:** Includes email campaigns that send themselves and 100 new leads a seat each month. Pro is $236 and adds the pipeline board and forecast.
+- **Omniscient Growth, $260:** Costs more than Freshsales, monday CRM or Salesflare. It includes email campaigns that send themselves, the pipeline board and 1,000 new leads with work emails a seat each month. Pro is $396 and adds the forecast.
 
 If a plan has no phone, add the price of a calling app before you compare it with Close. Omniscient's [pricing](/pricing/) includes the CRM's AI in every seat, and every plan starts with a 14-day free trial.
 

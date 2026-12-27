@@ -28,7 +28,7 @@ If marketing isn't a big part of your plan, you can compare HubSpot with Omnisci
 ```tools
 Name | Domain | What it is | Starting price | Best for
 HubSpot | hubspot.com | A CRM platform with sales, marketing, service and website tools on one database | [Free CRM for up to 2 users](https://www.hubspot.com/pricing/sales) | Teams that want sales and marketing on one database
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$65 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 ## Why do teams choose HubSpot?
@@ -241,7 +241,7 @@ That work starts with finding buyers. A rep can type "IT managers at mid-size so
 
 ### Reps get a brief before each call
 
-A prep brief is a short summary of what a rep should know before a meeting. On Pro, Otto writes one for each meeting. In the one below, "Where things stand" notes that the buyer now wants more seats than the deal says.
+A prep brief is a short summary of what a rep should know before a meeting. Otto writes one for each meeting, on every plan. In the one below, "Where things stand" notes that the buyer now wants more seats than the deal says.
 
 ![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A prep brief, ready before the call")
 
@@ -259,9 +259,9 @@ To do this, Otto works from [skills](/product/skills/), which are set playbooks 
 
 ### What Omniscient costs, and its limits
 
-Omniscient has no bulk marketing email, so if your marketers send a newsletter each week, keep HubSpot for it. It also has no phone dialer. The pipeline board and forecast require Pro, deal reviews require Enterprise, and it's a newer product with a shorter track record.
+Omniscient has no bulk marketing email, so if your marketers send a newsletter each week, keep HubSpot for it. It also has no phone dialer. The forecast requires Pro, deal reviews require Enterprise, and it's a newer product with a shorter track record.
 
-[Omniscient's plans](/pricing/) cost $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly, with the CRM's AI included. For the same four reps, Pro is $236 a month, or $2,832 for the year, with no onboarding fee.
+[Omniscient's plans](/pricing/) cost $65 per seat a month on Growth, $99 on Pro and $149 on Enterprise, billed yearly, with the CRM's AI included. For the same four reps, Pro is $396 a month, or $4,752 for the year, with no onboarding fee. HubSpot Professional's seats can cost a little less, at $360 to $400 a month, but the $1,500 fee makes its first year more expensive. Each Omniscient Pro seat also includes 2,000 new leads a month with checked work emails and 10 sending mailboxes. If you don't need a forecast, Growth is $260 a month for the four of them.
 
 ### You can try it with your HubSpot data
 
@@ -291,7 +291,7 @@ A: No, they expire at the end of each period. Credits are a monthly allowance fo
 Q: Is HubSpot good for small businesses?
 A: Yes, especially if you run marketing and sales together, since newsletters, landing pages, forms and the pipeline share one database. Two people can start free. Look at the Professional price early, because that's where automated follow-up begins. Funded startups can get 90% off the first year.
 Q: What's the best CRM if you need more than HubSpot's sales tools?
-A: We'd recommend Omniscient, an agentic CRM for the whole sales motion. Its agent, Otto, finds leads, preps meetings and suggests deal updates, from $39 a seat a month billed yearly. Forecasting starts on Pro at $59. If your team sells mostly by phone, Close may be the better fit.
+A: We'd recommend Omniscient, an agentic CRM for the whole sales motion. Its agent, Otto, finds leads, preps meetings and suggests deal updates, from $65 a seat a month billed yearly. Forecasting starts on Pro at $99. If your team sells mostly by phone, Close may be the better fit.
 ```
 
 ```cta

@@ -195,16 +195,22 @@
       "evidence": "https://www.folk.app/pricing"
     },
     {
+      "id": "close-integrations",
+      "claim": "Close: More than 100 integrations.",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
       "id": "omni-plans",
-      "claim": "Omniscient: Growth $39 billed yearly or $47 monthly, 100 new leads and 5,000 emails a month; Pro $59 or $71, 2,000 leads and 10,000 emails, pipeline board and forecast; Enterprise $129 or $155, 10,000 leads and 50,000 emails; 14-day trial, no card; monthly costs 20% more",
+      "claim": "Omniscient: Growth $65 billed yearly or $78 monthly, 1,000 new leads, 5,000 outreach emails and 5 sending mailboxes a month, with the pipeline board and meeting briefs; Pro $99 or $119, 2,000 leads, 10,000 emails and 10 sending mailboxes, plus the forecast and free teammate seats; Enterprise $149 or $179, 10,000 leads, 50,000 emails and 15 sending mailboxes; 14-day trial, no card; monthly costs 20% more",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/"
     },
     {
       "id": "omni-team",
-      "claim": "Five Omniscient seats cost $195, $295 or $645 a month billed yearly",
+      "claim": "Five Omniscient seats cost $325, $495 or $745 a month billed yearly",
       "status": "math",
-      "evidence": "5 x $39, 5 x $59, 5 x $129"
+      "evidence": "5 x $65, 5 x $99, 5 x $149"
     },
     {
       "id": "example-buyer-quote",
@@ -238,15 +244,15 @@
     },
     {
       "id": "omni-team-of-6",
-      "claim": "Six Omniscient seats cost $234 on Growth or $354 on Pro a month, billed yearly",
+      "claim": "Six Omniscient seats cost $390 on Growth or $594 on Pro a month, billed yearly",
       "status": "math",
-      "evidence": "6 x $39, 6 x $59"
+      "evidence": "6 x $65, 6 x $99"
     },
     {
       "id": "close-gap-6",
-      "claim": "Omniscient Pro costs $240 a month less than Close Growth for six people",
+      "claim": "For six people, Omniscient Growth costs $204 a month less than Close Growth, and Omniscient Pro costs the same; for five people, Omniscient Growth costs $170 less",
       "status": "math",
-      "evidence": "$594 - $354"
+      "evidence": "$594 - $390 = $204; $594 = $594; $495 - $325 = $170"
     },
     {
       "id": "close-minutes",

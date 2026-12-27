@@ -98,7 +98,7 @@ In this example, a customer called Lumen Health wants to grow from 120 to 200 se
 
 ![The Lumen Health record in Omniscient with Otto's brief at the top and three facts ringed, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "A customer record with the words behind each fact")
 
-Before the expansion call, Otto writes a brief (on Pro and up). It says who's coming and what's still open. In this example, it also points out that the deal is now worth closer to $48,000 than the $36,000 on record:
+Before the expansion call, Otto writes a brief. It says who's coming and what's still open. In this example, it also points out that the deal is now worth closer to $48,000 than the $36,000 on record:
 
 ![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A prep brief for a customer who wants more seats")
 
@@ -122,14 +122,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Cons:**
 
-- The pipeline board and forecast start on Pro at $59, so four seats cost $236 a month instead of $156, billed annually
+- The sales forecast starts on Pro at $99, so four seats cost $396 a month instead of $260, billed annually
 - It doesn't send bulk marketing email, so your product newsletter needs a separate tool
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
+- Growth: [$65/seat/month billed annually](/pricing/)
+- Pro: $99/seat/month billed annually
+- Enterprise: $149/seat/month billed annually
 - 14-day free trial on every plan, no card needed
 
 ### 2. HubSpot
@@ -531,7 +531,7 @@ This table compares the 13 CRMs on rating, best feature and starting price:
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$65/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Inbound marketing and sales together | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Salesforce | salesforce.com | 4.4/5 | Editions for enterprise sales | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 Attio | attio.com | Not rated | Product usage in your data model | [$40/month for the workspace and first user](https://attio.com/pricing)
@@ -550,7 +550,7 @@ Twenty | twenty.com | Not rated | Open source with full APIs | [$9/user/month bi
 
 The chart below shows what the first paid plan costs per seat:
 
-![First paid plan per seat a month: Freshsales Growth $9 billed yearly, Twenty Pro $9 billed yearly, monday CRM Basic $12 billed yearly for 3 seats or more, HubSpot Sales Hub Starter from $20, Day AI Professional $60 for the first agent billed yearly, Salesforce Starter Suite $25 monthly or yearly, Salesflare Growth $29 billed yearly, Attio Plus $35 for each user after the first, Close Essentials $35 billed yearly and Omniscient Growth $39 billed yearly. Close Solo is $9 for one user, Clarify charges for AI work with unlimited seats, free and then $40 a month billed yearly, and Pipedrive and Zoho CRM are not shown](entry-prices.svg)
+![First paid plan per seat a month: Freshsales Growth $9 billed yearly, Twenty Pro $9 billed yearly, monday CRM Basic $12 billed yearly for 3 seats or more, HubSpot Sales Hub Starter from $20, Day AI Professional $60 for the first agent billed yearly, Salesforce Starter Suite $25 monthly or yearly, Salesflare Growth $29 billed yearly, Attio Plus $35 for each user after the first, Close Essentials $35 billed yearly and Omniscient Growth $65 billed yearly. Close Solo is $9 for one user, Clarify charges for AI work with unlimited seats, free and then $40 a month billed yearly, and Pipedrive and Zoho CRM are not shown](entry-prices.svg)
 
 ## What to look for in a B2B SaaS CRM
 
@@ -612,11 +612,13 @@ kind: table
 > A month, on yearly billing
 Plan | Four people | What else it adds
 {freshsales.io} Freshsales Pro | $156 | Territories and contact scoring
-{tryomniscient.com} Omniscient Growth | $156 | Lead finding and call notes
 {salesflare.com} Salesflare Pro | $196 | User permissions
-{tryomniscient.com} Omniscient Pro | $236 | Pipeline board and forecast
+{tryomniscient.com} Omniscient Growth | $260 | Lead finding, call notes and the board
 {attio.com} Attio Pro | $337 | Custom objects and call intelligence
+{tryomniscient.com} Omniscient Pro | $396 | Forecast and website visitors
 ```
+
+Freshsales and Salesflare both cost less than Omniscient here. The Omniscient price covers 1,000 new leads a seat each month with checked emails, sending mailboxes and call notes.
 
 Twelve of the 13 CRMs have a free plan or a free trial, so you can run these checks before you pay. The exception is Day AI. Its free seats come with a paid agent, so ask what you can try first.
 

@@ -30,7 +30,7 @@ Generally speaking:
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $65 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 HubSpot | hubspot.com | A CRM platform with sales, marketing and service hubs | [Free CRM for up to 2 users, Starter from $20 per seat a month](https://www.hubspot.com/pricing/sales) | Teams that want marketing and sales tools on one database
 ```
 
@@ -57,7 +57,7 @@ The two CRMs share the basics, such as email and calendar sync, call notes and a
 | Answers about your accounts | Breeze Assistant on the free CRM, and a data agent for custom questions | Ask Otto, from every email, call and note, with the quote and date behind each fact |
 | Call notes | A [notetaker](https://www.hubspot.com/products/sales/ai-notetaker) for Meet, Zoom and Teams, from Starter | Notes, action items and key quotes from Meet, Zoom and Teams |
 | Lead finding | Prospecting agent, at 100 HubSpot Credits a lead | Otto builds lead lists with work emails, finds people at a company and lookalike companies |
-| Forecast | From Professional | Pipeline board and forecast from Pro |
+| Forecast | From Professional | From Pro, with the pipeline board on every plan |
 | Calling | 500 minutes on Starter, 3,000 on Professional | No dialer |
 | Marketing email | Yes, in Marketing Hub | No |
 | How AI is paid for | HubSpot Credits, with a monthly amount on each paid plan | In the seat price |
@@ -95,7 +95,7 @@ Leads who fill in the form on your website go into the same CRM, so inbound and 
 
 ### Getting ready for a meeting
 
-On Pro, reps get a brief before each call. It covers who's coming, where the deal stands and what's still open. This one also points out that the buyer now wants 80 more seats, which is worth more than the amount on the deal:
+Reps get a brief before each call. It covers who's coming, where the deal stands and what's still open. This one also points out that the buyer now wants 80 more seats, which is worth more than the amount on the deal:
 
 ![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A prep brief, ready before the call")
 
@@ -109,7 +109,7 @@ Because every conversation is saved in one shared memory, anyone on the team can
 
 ### Where Omniscient falls short
 
-Omniscient has a few limits to consider before you choose it. The pipeline board and forecast start on Pro, and AI deal reviews come with Enterprise. A marketer would need a second tool for newsletters. Omniscient is also a much newer product than HubSpot, with a shorter track record.
+Omniscient has a few limits to consider before you choose it. The forecast starts on Pro, and AI deal reviews come with Enterprise. A marketer would need a second tool for newsletters. Omniscient is also a much newer product than HubSpot, with a shorter track record.
 
 ## How does each CRM keep records up to date?
 
@@ -198,38 +198,40 @@ HubSpot can also write the outreach email. The screenshot below shows one in the
 
 Unused credits expire at the end of each usage period. If your sales go up and down during the year, the credits you didn't use in a slow month won't carry over to a busy one.
 
-Omniscient works differently. The CRM's AI is part of the seat price, so asking Otto questions doesn't use up a balance. New leads do have a monthly limit, which is 100 a seat on Growth, 2,000 on Pro and 10,000 on Enterprise.
+Omniscient works differently. The CRM's AI is part of the seat price, so asking Otto questions doesn't use up a balance. New leads do have a monthly limit, which is 1,000 a seat on Growth, 2,000 on Pro and 10,000 on Enterprise.
 
 ## Omniscient vs HubSpot pricing
 
-HubSpot costs less to start with, because it has a free plan and a cheaper first paid plan. Omniscient costs less once you need a forecast, because HubSpot Professional has a higher seat price and a required onboarding fee, paid once.
+HubSpot costs less to start with, because it has a free plan and a cheaper first paid plan. Once you need a forecast, the seat prices are close, at $90 to $100 on HubSpot Professional and $99 on Omniscient Pro. For a small team, Omniscient costs less in the first year, because HubSpot Professional has a required onboarding fee, paid once. After that, HubSpot's $90 price is lower.
 
 ```callout
-Prices are from each vendor's site in November 2026.
+HubSpot's prices are from its site in November 2026, and Omniscient's are from December 2026.
 ```
 
 | | HubSpot Sales Hub | Omniscient |
 |---|---|---|
 | Free | $0 for up to 2 users and 1,000 contacts | No free plan |
-| First paid plan | Starter, from $20 per seat a month, with lower prices for new customers | Growth, $39 per seat a month billed yearly |
-| Plan with a forecast | Professional, $90 to $100 per seat a month by how you pay | Pro, $59 per seat a month billed yearly |
-| Top plan | Enterprise, from $150 per seat a month | Enterprise, $129 per seat a month billed yearly |
+| First paid plan | Starter, from $20 per seat a month, with lower prices for new customers | Growth, $65 per seat a month billed yearly |
+| Plan with a forecast | Professional, $90 to $100 per seat a month by how you pay | Pro, $99 per seat a month billed yearly |
+| Top plan | Enterprise, from $150 per seat a month | Enterprise, $149 per seat a month billed yearly |
 | Onboarding | $1,500 once on Professional, $3,500 once on Enterprise | None |
 | AI | 500, 3,000 or 5,000 HubSpot Credits a month by plan | In the seat price |
 | Trial | Free plan instead | 14 days on any plan, no credit card |
 
-![HubSpot Sales Hub and Omniscient starting prices per seat a month. HubSpot: Free $0 for up to 2 users and 1,000 contacts, Starter from $20 with lower prices for new customers, Professional $90 to $100 by how you pay plus $1,500 onboarding once, Enterprise from $150 plus $3,500 onboarding once. Omniscient, billed yearly: Growth $39, Pro $59 and Enterprise $129, each with a 14-day free trial](/assets/blog/omniscient-vs-hubspot/pricing.svg)
+![HubSpot Sales Hub and Omniscient starting prices per seat a month. HubSpot: Free $0 for up to 2 users and 1,000 contacts, Starter from $20 with lower prices for new customers, Professional $90 to $100 by how you pay plus $1,500 onboarding once, Enterprise from $150 plus $3,500 onboarding once. Omniscient, billed yearly: Growth $65, Pro $99 and Enterprise $149, each with a 14-day free trial](/assets/blog/omniscient-vs-hubspot/pricing.svg)
 
 As an example, here's what a team of seven would pay with a seat for everyone:
 
 - **HubSpot Starter:** from $140 a month, with no sequences or forecast.
-- **Omniscient Growth:** $273 a month billed yearly, with no pipeline board or forecast.
+- **Omniscient Growth:** $455 a month billed yearly, with the pipeline board, 1,000 new leads a seat and call notes, but no forecast.
 - **HubSpot Professional:** $630 to $700 a month, plus $1,500 once. That's $9,060 to $9,900 over the first year.
-- **Omniscient Pro:** $413 a month billed yearly, or $4,956 for the year. Monthly billing costs 20% more.
+- **Omniscient Pro:** $693 a month billed yearly, or $8,316 for the year. Monthly billing costs 20% more.
 
-Two things can make the gap smaller:
+That makes Omniscient Pro $744 to $1,584 cheaper in the first year. From the second year, HubSpot Professional is $7,560 to $8,400, so it can cost less. Each Omniscient Pro seat also has 2,000 new leads a month and 10 sending mailboxes.
 
-- **View-only seats:** If two of the seven only look at records, HubSpot's free view-only seats bring Professional down to $450 to $500 for five.
+Two more things can change the total:
+
+- **View-only seats:** If two of the seven only look at records, HubSpot's free view-only seats bring Professional down to $450 to $500 for five. That's less than seven Omniscient Pro seats.
 - **Marketing email:** With Omniscient, your marketer would need a separate newsletter tool, so add its price. HubSpot's own marketing email sits in Marketing Hub, so check that cost as well.
 
 If you also need quoting tools and billing, those come with [Revenue Hub](https://www.hubspot.com/pricing/sales), a separate HubSpot product.
@@ -238,7 +240,7 @@ If you also need quoting tools and billing, those come with [Revenue Hub](https:
 
 Neither forecast works until your deals are in the CRM, so most of the setup is about getting them there. With HubSpot Professional, you pay for onboarding and set up or import your pipelines. With Omniscient, you connect your inbox and run an import. The chart shows what each one needs:
 
-![What each tool needs before the forecast works. HubSpot Professional: a Sales Hub Professional or Enterprise seat, $90 to $100 a seat a month by how you pay, the required $1,500 onboarding paid once, and your pipelines set up or imported, after which sequences and the forecast are on. Omniscient Pro: a Pro seat at $59 a month billed yearly, with no onboarding fee, Gmail or Outlook and your calendar connected, your HubSpot data imported read-only, and pipelines that keep their stages from HubSpot, after which the forecast reads from your deals](/assets/blog/omniscient-vs-hubspot/setup.svg)
+![What each tool needs before the forecast works. HubSpot Professional: a Sales Hub Professional or Enterprise seat, $90 to $100 a seat a month by how you pay, the required $1,500 onboarding paid once, and your pipelines set up or imported, after which sequences and the forecast are on. Omniscient Pro: a Pro seat at $99 a month billed yearly, with no onboarding fee, Gmail or Outlook and your calendar connected, your HubSpot data imported read-only, and pipelines that keep their stages from HubSpot, after which the forecast reads from your deals](/assets/blog/omniscient-vs-hubspot/setup.svg)
 
 If you already use HubSpot, you can keep it running through all four steps:
 
@@ -301,13 +303,13 @@ To test it, import your HubSpot deals into a free trial and ask Otto about one y
 Q: What is the difference between Omniscient and HubSpot?
 A: HubSpot is a platform with sales, marketing and service hubs on one database, and its AI agents run on credits. Omniscient is an agentic CRM that covers sales only, where Otto finds leads, writes up calls and suggests deal updates. It doesn't have marketing email, so a team with a marketer may need a second tool.
 Q: Is Omniscient cheaper than HubSpot?
-A: It depends on the plan. If you need a forecast, Omniscient is cheaper, because Pro is $59 per seat a month billed yearly, while HubSpot Professional is $90 to $100 plus $1,500 once for onboarding. If you don't need a forecast, HubSpot is cheaper. It's free for up to two users, and Starter is from $20, compared with $39 billed yearly for Omniscient Growth.
+A: It depends on the plan. If you need a forecast, Omniscient is cheaper in the first year for a team of seven, because Pro is $99 per seat a month billed yearly, while HubSpot Professional is $90 to $100 plus $1,500 once for onboarding. After that, HubSpot can cost less. If you don't need a forecast, HubSpot is cheaper. It's free for up to two users, and Starter is from $20, compared with $65 billed yearly for Omniscient Growth.
 Q: What makes Ask Otto different from HubSpot's AI?
 A: The two differ in how you pay and in what comes with each answer. HubSpot's agents use HubSpot Credits, which expire if you don't use them. Otto is included in every Omniscient seat. It answers from your emails, calls, meetings and notes, and shows the quote and date behind each fact so you can check it.
 Q: Can I import my HubSpot data into Omniscient?
 A: Yes. Omniscient's importer brings over companies, contacts, pipelines, deals and notes. It reads HubSpot and never writes back, so you can run both while you compare. Custom properties, workflows and sequences stay in HubSpot, so plan which ones you'll rebuild.
 Q: Which CRM should you move to when you outgrow a free CRM?
-A: We'd recommend Omniscient if your reps find their own buyers. It's one agentic CRM for the whole sales motion, from $39 a seat a month billed yearly, or $59 if you want the pipeline board and forecast. If most of your leads come from marketing email and landing pages, HubSpot is the better pick.
+A: We'd recommend Omniscient if your reps find their own buyers. It's one agentic CRM for the whole sales motion, from $65 a seat a month billed yearly with the pipeline board, or $99 if you want the forecast. If most of your leads come from marketing email and landing pages, HubSpot is the better pick.
 ```
 
 ```cta

@@ -13,7 +13,7 @@ summary: "11 Copper CRM alternatives compared on Gmail support, deal tracking an
 
 Copper is a CRM for Google Workspace teams that runs inside Gmail and Google Calendar. Most people start comparing Copper CRM alternatives when they reach a gap in its cheapest plan. On Basic, you can move a deal across a board, but you can't mark it Won or see what each stage adds up to. To do either, you need Professional, which costs $36 more per seat a month on yearly billing.
 
-If you want to stay inside Gmail, the closest alternatives are Streak and Salesflare, and both cost less than Copper Professional. If you're happy to work in a separate tab, Omniscient costs the same as Professional and also finds leads and writes up your meetings.
+If you want to stay inside Gmail, the closest alternatives are Streak and Salesflare, and both cost less than Copper Professional. If you're happy to work in a separate tab, Omniscient also finds leads and writes up your meetings, from $65 a seat, which is $6 more than Professional.
 
 We compared 11 tools to answer three questions:
 
@@ -114,9 +114,9 @@ When you meet the buyer on Google Meet, Otto writes the notes. What the buyer ne
 
 All of this is stored in Omniscience, a shared memory of every customer conversation, so anyone on your team can ask about a client and get an answer. When you need new clients, you describe a good one, and Otto builds a list of similar people with their work emails.
 
-For all of that, the price is the same as Copper Professional. Omniscient Pro costs $59 a seat billed annually, so a team of seven pays $413 a month for either one. That includes the pipeline board, with the total for each stage at the top of every column:
+Omniscient Growth costs $65 a seat billed annually, so a team of seven pays $455 a month, or $42 more than on Copper Professional. Each seat comes with 1,000 new leads a month with checked work emails. It also includes the pipeline board, with the total for each stage at the top of every column:
 
-![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on Pro and up, with a total for each stage")
+![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on every plan, with a total for each stage")
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=copper-crm-alternatives&start=crm
@@ -137,13 +137,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Cons:**
 
 - It runs in its own tab. If your team wants to work in a panel beside Gmail all day, Copper will feel more familiar.
-- The pipeline board and forecast start on Pro at $59. Growth at $39 won't replace your Copper board.
+- The forecast and targets start on Pro at $99, which costs seven people $693 a month.
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
+- Growth: [$65/seat/month billed annually](/pricing/)
+- Pro: $99/seat/month billed annually
+- Enterprise: $149/seat/month billed annually
 - 14-day free trial on every plan, no card needed
 
 ### 2. HubSpot
@@ -458,7 +458,7 @@ Here's how the 11 tools compare on their best feature and starting price:
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$65/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | Not rated | Free CRM with marketing tools | [Free, then see pricing](https://www.hubspot.com/pricing/sales)
 Pipedrive | pipedrive.com | Not rated | Clear pipeline board | [See pricing](https://www.pipedrive.com/en/pricing)
 Zoho CRM | zoho.com | Not rated | Blueprint process management | [Free, then see pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
@@ -505,7 +505,7 @@ Upgrading is also the easiest option, because you don't have to migrate anything
 
 Copper's plans start with Basic at $23 a seat a month, billed yearly. Here's the first paid seat for a team on each alternative that lists a yearly price:
 
-![The first paid seat for a team, a month on yearly billing: Copper Basic $23; Omniscient Growth $39; monday CRM Basic $12; folk Standard $24; Salesflare Growth $29; Attio Plus $35 for each added user, after $40 for the workspace and first user; Close Essentials $35; Streak Pro $49. HubSpot, Pipedrive and Zoho CRM list their paid prices on their own sites, and Nutshell lists $13 per user a month.](seat-prices.svg)
+![The first paid seat for a team, a month on yearly billing: Copper Basic $23; Omniscient Growth $65; monday CRM Basic $12; folk Standard $24; Salesflare Growth $29; Attio Plus $35 for each added user, after $40 for the workspace and first user; Close Essentials $35; Streak Pro $49. HubSpot, Pipedrive and Zoho CRM list their paid prices on their own sites, and Nutshell lists $13 per user a month.](seat-prices.svg)
 
 The price of the first seat can be misleading, and Copper is a good example. Basic holds up to 2,500 contacts, but sales tracking and workflows start on Professional at $59 a seat. A fairer comparison is the plan where deals get a real pipeline:
 
@@ -518,7 +518,7 @@ Plan | A month | What you get
 {folk.app} folk Premium | $336 | Dashboards, and deals as their own records
 {streak.com} Streak Pro | $343 | Pipelines inside Gmail
 {copper.com} Copper Professional | $413 | Won, Lost and stage totals, inside Gmail
-{tryomniscient.com} Omniscient Pro | $413 | Board and forecast, plus 2,000 new leads a seat each month
+{tryomniscient.com} Omniscient Growth | $455 | Board with stage totals, plus 1,000 new leads a seat each month
 note: Billed yearly
 ```
 

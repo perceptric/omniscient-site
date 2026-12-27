@@ -75,7 +75,7 @@ Plan | A month | Next to folk Premium
 {lessannoyingcrm.com} Less Annoying CRM | $60 before tax | [+ $132 less]
 {streak.com} Streak Pro | $196 | [~ $4 more]
 {copper.com} Copper Professional | $236 | [- $44 more]
-{tryomniscient.com} Omniscient Pro | $236 | [- $44 more]
+{tryomniscient.com} Omniscient Growth | $260 | [- $68 more]
 note: Billed yearly, except Less Annoying CRM, which has one monthly price
 ```
 
@@ -146,14 +146,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Cons:**
 
-- The pipeline board and forecast start on Pro at $59. For four people, that's $236 a month billed annually, more than folk Premium.
+- It costs more than folk. Four people pay $260 a month on Growth billed annually, with the pipeline board and 1,000 new leads a seat included, and the forecast starts on Pro at $99 a seat.
 - LinkedIn messages are sent by hand. Your team's text is filled in, and you press Send on LinkedIn yourself.
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
+- Growth: [$65/seat/month billed annually](/pricing/)
+- Pro: $99/seat/month billed annually
+- Enterprise: $149/seat/month billed annually
 - 14-day free trial on every plan, no card needed
 
 ### 2. HubSpot
@@ -554,7 +554,7 @@ Here are all 13 tools side by side, with their Capterra rating, best feature and
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$65/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Free CRM with marketing tools | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Attio | attio.com | Not rated | Custom objects and lead agents | [$40/month for the first user, then $35/user/month billed annually](https://attio.com/pricing)
 Pipedrive | pipedrive.com | 4.5/5 | Nova meeting notes on every plan | [See pricing](https://www.pipedrive.com/en/pricing)

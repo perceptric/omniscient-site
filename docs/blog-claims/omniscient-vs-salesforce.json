@@ -340,15 +340,15 @@
     },
     {
       "id": "omni-plans",
-      "claim": "Omniscient: Growth $39 billed yearly or $47 monthly, 100 new leads and 5,000 emails a month; Pro $59 or $71, 2,000 leads and 10,000 emails, pipeline board and forecast; Enterprise $129 or $155, 10,000 leads and 50,000 emails; 14-day trial, no card; monthly costs 20% more",
+      "claim": "Omniscient: Growth $65 billed yearly or $78 monthly, 1,000 new leads, 5,000 outreach emails and 5 sending mailboxes a month; Pro $99 or $119, 2,000 leads, 10,000 emails and 10 sending mailboxes, plus the forecast, website visitors, 2 prospecting agents and free teammate seats; Enterprise $149 or $179, 10,000 leads, 50,000 emails and 15 sending mailboxes; pipeline board, meeting briefs and custom objects on every plan; 14-day trial, no card; monthly costs 20% more",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/"
     },
     {
       "id": "omni-team",
-      "claim": "Five Omniscient seats cost $195, $295 or $645 a month billed yearly",
+      "claim": "Five Omniscient seats cost $325, $495 or $745 a month billed yearly",
       "status": "math",
-      "evidence": "5 x $39, 5 x $59, 5 x $129"
+      "evidence": "5 x $65, 5 x $99, 5 x $149"
     },
     {
       "id": "salesforce-credits",
@@ -370,15 +370,15 @@
     },
     {
       "id": "salesforce-team-of-12",
-      "claim": "Twelve users: Starter Suite $300, Pro Suite $1,200, Omniscient Pro $708",
+      "claim": "Twelve users: Starter Suite $300, Pro Suite $1,200, Omniscient Pro $1,188",
       "status": "math",
-      "evidence": "12 x $25, 12 x $100, 12 x $59"
+      "evidence": "12 x $25, 12 x $100, 12 x $99"
     },
     {
       "id": "salesforce-gaps",
-      "claim": "Starter Suite is $70 a month less than Omniscient Growth for five; Omniscient Pro is $2,460 a year less than Pro Suite for five",
+      "claim": "Starter Suite is $200 a month less than Omniscient Growth for five; Omniscient Pro is $60 a year less than Pro Suite for five",
       "status": "math",
-      "evidence": "$195 - $125, 12 x ($500 - $295)"
+      "evidence": "$325 - $125, 12 x ($500 - $495)"
     },
     {
       "id": "example-sizes",

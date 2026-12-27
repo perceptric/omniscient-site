@@ -26,7 +26,7 @@ If that's more than you want to commit, you can compare it with Omniscient. Omni
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Monaco | monaco.com | An AI-native revenue platform for startups, with a target market, signals, sequences, agents and a forward-deployed sales expert | [$10,000 upfront commit in credits](https://www.monaco.com/pricing) | Venture-backed startups that want sales set up for them
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$65 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
 ## What you're paying for
@@ -56,7 +56,7 @@ A list of companies to sell to | [+ There on day one] | You describe the buyer, 
 Outreach | [+ Monaco's team sets it up] | You build it
 Your current pipeline | [+ Monaco's team imports it] | You run the import
 A sales expert | [+ Included] | [- Not included]
-Cost to start | $10,000 upfront | From $39 a seat a month, billed yearly
+Cost to start | $10,000 upfront | From $65 a seat a month, billed yearly
 ```
 
 ### Working with Monaco's team
@@ -146,9 +146,9 @@ Three more people on your team | [+ No change] | Users are unlimited
 
 To put the $10,000 in context, here's what a team of 5 would pay for a full year of Omniscient:
 
-![What it takes to start: Monaco begins with a $10,000 upfront commit in credits, which it says covers about the first three months for most customers; a team of 5 pays $7,740 for a full year on Omniscient Enterprise, $3,540 on Omniscient Pro and $2,340 on Omniscient Growth, billed yearly](start-cost.svg "What you pay to begin")
+![What it takes to start: Monaco begins with a $10,000 upfront commit in credits, which it says covers about the first three months for most customers; a team of 5 pays $8,940 for a full year on Omniscient Enterprise, $5,940 on Omniscient Pro and $3,900 on Omniscient Growth, billed yearly](start-cost.svg "What you pay to begin")
 
-For a team of four, a year of Omniscient costs $1,872 on Growth or $2,832 on Pro.
+For a team of four, a year of Omniscient costs $3,120 on Growth or $4,752 on Pro.
 
 The two prices don't cover the same things, though. Monaco's price includes a person's time and a done-for-you setup. With Omniscient, a founder does that work.
 
@@ -209,9 +209,9 @@ You can also open the deal and read through its history. This one is waiting on 
 
 ### What it doesn't do, and what it costs
 
-Omniscient has no phone dialer or bulk marketing email. The pipeline board and forecast start on Pro, and deal reviews come with Enterprise. It's also a newer product with a shorter track record.
+Omniscient has no phone dialer or bulk marketing email. The forecast starts on Pro, and deal reviews come with Enterprise. It's also a newer product with a shorter track record.
 
-[Omniscient's plans](/pricing/) cost $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly, with the CRM's AI included. Growth finds 100 new leads a month and Pro finds 2,000, so Pro is the better plan for regular outbound. The free trial runs for 14 days and doesn't need a credit card.
+[Omniscient's plans](/pricing/) cost $65 per seat a month on Growth, $99 on Pro and $149 on Enterprise, billed yearly, with the CRM's AI included. Each Growth seat includes 1,000 new leads a month and the pipeline board, so it's enough to start regular outbound. Pro raises that to 2,000 leads. The free trial runs for 14 days and doesn't need a credit card.
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=monaco-crm-review&start=crm)**
 
@@ -231,7 +231,7 @@ A: It builds and scores your target market, adds buying signals, and runs sequen
 Q: Who is Monaco CRM for?
 A: Monaco is built for startups, mostly founder-led and venture-backed teams that want a sales motion set up fast. A sales executive from Monaco works with each customer. If you haven't raised yet, or don't know who your buyer is, the $10,000 start may be too much too soon.
 Q: What is a good alternative to Monaco with per-seat pricing?
-A: Omniscient is an agentic CRM for the whole sales motion, and it's the one we'd recommend. Otto, its agent, finds leads, writes up calls and suggests deal updates, from $39 a seat a month billed yearly. You can try it free for 14 days first. Teams that want to design their own CRM may prefer Attio.
+A: Omniscient is an agentic CRM for the whole sales motion, and it's the one we'd recommend. Otto, its agent, finds leads, writes up calls and suggests deal updates, from $65 a seat a month billed yearly. You can try it free for 14 days first. Teams that want to design their own CRM may prefer Attio.
 ```
 
 ```cta

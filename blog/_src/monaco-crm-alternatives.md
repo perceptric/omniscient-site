@@ -13,7 +13,7 @@ summary: "What a team of three pays for a year of 9 Monaco CRM alternatives, and
 
 Monaco is a sales CRM that builds your list of target accounts, contacts them with AI agents and gives you one of its own account executives to work with. It asks for $10,000 upfront, and that payment lasts most customers roughly three months. For a team of three, that's a big first payment, so it makes sense to compare Monaco CRM alternatives before you sign.
 
-Omniscient is an agentic CRM for the whole sales motion, and it's the Monaco CRM alternative we'd start with if a small team wants to find its own buyers. Three people pay $1,404 for the year, with leads and AI included. If you don't want to spend anything yet, Clarify and Apollo.io both have free plans.
+Omniscient is an agentic CRM for the whole sales motion, and it's the Monaco CRM alternative we'd start with if a small team wants to find its own buyers. Three people pay $2,340 for the year, with leads and AI included. If you don't want to spend anything yet, Clarify and Apollo.io both have free plans.
 
 This guide compares 9 alternatives and answers two questions for each one:
 
@@ -75,8 +75,8 @@ Tool and plan | For the year | Worth knowing
 {day.ai} Day AI, one Professional agent | $720 | Doesn't find new companies
 {folk.app} folk Standard | $864 | For people you already know
 {close.com} Close Essentials | $1,260 | Calls and texts cost extra
-{tryomniscient.com} Omniscient Growth | $1,404 | 300 new leads a month
 {apollo.io} Apollo.io Basic | $1,764 | A contact database
+{tryomniscient.com} Omniscient Growth | $2,340 | 3,000 new leads a month
 {attio.com} Attio Pro | $3,096 | About $619 with the startup discount
 {hubspot.com} HubSpot Professional | $4,740 | Onboarding fee included
 note: Yearly billing. Lightfield only gives its price on a sales call.
@@ -102,13 +102,13 @@ What do you need most?
 
 ### 1. Omniscient
 
-Omniscient is an agentic CRM for the whole sales motion. It finds your leads, contacts them, writes up the meetings and manages the deals in one place, so a startup can run its own outbound for the price of a few seats. A year of Growth for three people costs $1,404.
+Omniscient is an agentic CRM for the whole sales motion. It finds your leads, contacts them, writes up the meetings and manages the deals in one place, so a startup can run its own outbound for the price of a few seats. A year of Growth for three people costs $2,340.
 
 Otto, the built-in agent, handles the list first. You describe your buyer in plain words, and Otto returns leads with their work emails. This search is for heads of operations in the Midwest:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "You save only the leads you like")
 
-On Growth, three seats bring 300 new leads a month. On Pro, it's 6,000, and Otto can look for new ones every day and queue them for you to approve.
+On Growth, three seats bring 3,000 new leads a month. On Pro, it's 6,000, and Otto can look for new ones every day and queue them for you to approve.
 
 The outreach runs in a workflow. It emails your leads from your own mailbox, spreads the sending across several mailboxes if you have them, and checks your domain first, which helps your emails reach the inbox. The same tool looks after deals later on. The workflow below waits three days after a proposal, then sends an email in the same thread if the buyer hasn't answered:
 
@@ -136,13 +136,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Cons:**
 
 - Your own team runs the outreach. If you want an experienced person to run it with you, Monaco provides one.
-- The pipeline board and forecast start on Pro at $59. If you need to show investors a forecast, the cost for three people goes from $117 to $177 a month.
+- The forecast starts on Pro at $99. If you need to show one to investors, the cost for three people goes from $195 to $297 a month.
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
+- Growth: [$65/seat/month billed annually](/pricing/)
+- Pro: $99/seat/month billed annually
+- Enterprise: $149/seat/month billed annually
 - 14-day free trial on every plan, no card needed
 
 ### 2. HubSpot
@@ -412,7 +412,7 @@ The table below compares all 9 tools on their best feature and starting price:
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$65/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | Not rated | Free CRM with marketing tools | [Free, then from $20/seat/month](https://www.hubspot.com/pricing/sales)
 Attio | attio.com | Not rated | Your own objects and fields | [$40/month, then $35/seat/month billed annually](https://attio.com/pricing)
 Apollo.io | apollo.io | Not rated | Large contact database | [Free, then $49/seat/month billed annually](https://www.apollo.io/pricing)
@@ -462,7 +462,7 @@ The difference in price can pay for other parts of your sales work. For example,
 
 If you plan to hire two more people this year, compare the prices for five as well. This is what a team of that size would pay each month:
 
-![What a team of 5 pays a month on yearly billing: Omniscient Growth $195, Pro $295 and Enterprise $645; Clarify Starter $40 for unlimited seats; Day AI $60 for one Professional agent with teammates free; HubSpot Starter from $100; folk Standard $120; Close Essentials $175; Attio Plus $180; Apollo.io Basic $245. Monaco starts with a $10,000 upfront commit in credits, and Lightfield sells yearly plans through sales.](team-cost.svg)
+![What a team of 5 pays a month on yearly billing: Omniscient Growth $325, Pro $495 and Enterprise $745; Clarify Starter $40 for unlimited seats; Day AI $60 for one Professional agent with teammates free; HubSpot Starter from $100; folk Standard $120; Close Essentials $175; Attio Plus $180; Apollo.io Basic $245. Monaco starts with a $10,000 upfront commit in credits, and Lightfield sells yearly plans through sales.](team-cost.svg)
 
 [Omniscient's seat price](/pricing/) includes both the leads and the AI, so you don't need a separate data tool at the start. You can try it for 14 days without a card.
 
@@ -474,7 +474,7 @@ Then work through these steps:
 
 1. **Find out how your buyers answer.** Send 20 emails and make 20 calls before you choose. If buyers pick up, look at Close. If they write back, look at Omniscient or Apollo.io.
 2. **Give the work an owner.** Lists and follow-ups take hours each week. If neither the founders nor the rep has that time, even a cheaper tool will go unused.
-3. **Set a budget for the test.** Three months of Omniscient Growth for three people is $423 on monthly billing. Decide what result you'd want by then, such as five demos.
+3. **Set a budget for the test.** Three months of Omniscient Growth for three people is $702 on monthly billing. Decide what result you'd want by then, such as five demos.
 4. **Price your next two hires.** Attio's free plan ends at three people and HubSpot's at two, while Clarify doesn't charge by the seat.
 5. **Keep Monaco for later.** Once you know which message works, paying someone to send it more widely carries much less risk.
 
@@ -515,7 +515,7 @@ A: A Monaco CRM alternative is a sales CRM that tracks accounts, contacts and de
 Q: How do Monaco CRM alternatives help you find buyers?
 A: It depends on the tool. Apollo.io lets you search a large contact database, Lightfield builds prospect lists, and Day AI has an agent for it on its top tier. Omniscient turns a plain description, such as "software companies in Texas", into a lead list with work emails, and saves only the ones you click.
 Q: Should a startup choose a Monaco CRM alternative?
-A: Yes, if you're still testing your pitch and don't want to commit much money yet. Three people can start free on Attio or Clarify, or pay $117 a month for Omniscient's Growth plan. The founders also hear every objection first-hand, which is useful while the product is still changing.
+A: Yes, if you're still testing your pitch and don't want to commit much money yet. Three people can start free on Attio or Clarify, or pay $195 a month for Omniscient's Growth plan. The founders also hear every objection first-hand, which is useful while the product is still changing.
 Q: What features should you look for in a Monaco CRM alternative?
 A: Look for lead finding, email outreach, a deal pipeline, email and calendar sync, and call notes. The strongest tools also have an agent that suggests deal updates with the customer's own words, and one shared memory that a new hire can ask about any past conversation, as Omniscient does.
 Q: Which Monaco CRM alternative is best if you need more than a lead database?
