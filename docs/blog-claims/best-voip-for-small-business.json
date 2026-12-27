@@ -1,0 +1,96 @@
+{
+  "evidence_scope": "Product and pricing pages of Quo, Google Voice, RingCentral, Dialpad, Aircall, JustCall, Kixie and Close, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "quo-plans",
+      "claim": "Starter $15 a user billed yearly, Business $23 with AI call summaries and transcripts, Scale $35; one number per user; calls and texts to US and Canada; 7-day trial; Sona AI answers calls",
+      "status": "supported",
+      "evidence": "https://www.quo.com/pricing"
+    },
+    {
+      "id": "ringcentral-plans",
+      "claim": "Core $20 a user billed yearly or $30 monthly; Advanced $25 or $35; Ultra $35 or $45; 25 texts a user on Core, 100 on Advanced; on-demand recording on Core",
+      "status": "supported",
+      "evidence": "https://www.ringcentral.com/pricing/business-phone"
+    },
+    {
+      "id": "dialpad-plans",
+      "claim": "Connect Standard $15 a user billed yearly, Pro $25; Sell $39, $59, $79 with AI transcripts, recording, CRM integrations; AI transcripts and recaps",
+      "status": "supported",
+      "evidence": "https://www.dialpad.com/pricing/"
+    },
+    {
+      "id": "aircall-plans",
+      "claim": "Essentials $30 a license billed yearly with recordings and AI transcripts; Professional $50 with Power Dialer and AI summaries; 3 licenses minimum; extra number $6",
+      "status": "supported",
+      "evidence": "https://aircall.io/pricing/"
+    },
+    {
+      "id": "justcall-plans",
+      "claim": "$29 a user a month billed yearly (2 users minimum), $49, $89; Business needs 10 users; calls, texts, transcription, WhatsApp",
+      "status": "supported",
+      "evidence": "https://justcall.io/pricing/"
+    },
+    {
+      "id": "close-plans",
+      "claim": "Solo $9 a month billed yearly or $19 monthly for 1 user, Essentials $35 or $49 a user, Growth $99 or $109, Scale $139 or $149. Calls, texts and numbers billed on top. Workflows and Power Dialer from Growth. Call Assistant $50 a month plus $0.02 a minute. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "gv",
+      "claim": "Google Voice Starter $10 for up to 10 users, Standard $20 with ring groups and auto attendants, Premier $30; voicemail transcription; calls follow Google Calendar working hours; needs a Workspace plan; 14 countries",
+      "status": "supported",
+      "evidence": "https://workspace.google.com/products/voice/"
+    },
+    {
+      "id": "quo3",
+      "claim": "Sona answers calls; shared numbers with internal notes; US and Canada included",
+      "status": "supported",
+      "evidence": "https://www.quo.com/pricing"
+    },
+    {
+      "id": "rc2",
+      "claim": "25 texts a user on Core, desk phone rentals, multi-level menus",
+      "status": "supported",
+      "evidence": "https://www.ringcentral.com/pricing/business-phone"
+    },
+    {
+      "id": "dia3",
+      "claim": "AI transcripts and recaps in Connect; desk phones",
+      "status": "supported",
+      "evidence": "https://www.dialpad.com/pricing/"
+    },
+    {
+      "id": "kix",
+      "claim": "PowerDialer, voicemail drop, CRM integrations, no prices shown",
+      "status": "supported",
+      "evidence": "https://www.kixie.com/pricing/"
+    },
+    {
+      "id": "jc3",
+      "claim": "Bulk SMS and power dialer on Pro; WhatsApp",
+      "status": "supported",
+      "evidence": "https://justcall.io/pricing/"
+    },
+    {
+      "id": "own",
+      "claim": "No phone dialer; WhatsApp Business chats, email and meetings on the record",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/whatsapp/"
+    },
+    {
+      "id": "four",
+      "claim": "4 x $10 = $40; 4 x $20 = $80; 4 x $15 = $60; 4 x $29 = $116; 4 x $30 = $120; 4 x $35 = $140",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example",
+      "claim": "Geoff's gutters, the birthday cake, eighty voicemails, ten calls a day, press 1, ten minutes away",
+      "status": "example",
+      "evidence": "the example business"
+    }
+  ]
+}
