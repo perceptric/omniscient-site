@@ -1,0 +1,162 @@
+{
+  "evidence_scope": "Vendors' LinkedIn and pricing pages and LinkedIn's own rules, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "omniscient",
+      "claim": "Basic $39, Pro $69 and Enterprise $339 a seat a month yearly; leads $0.04, $0.03 and $0.02; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Basic; call notes, briefs, follow-up drafts, deal updates, forecast, skills and free seats for non-sellers on Pro; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 100 leads, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "folk",
+      "claim": "Standard $24 and Premium $48 a user yearly, Enterprise from $80; deals, sequences, dashboards and API from Premium; last 30 interactions on Standard; email, calendar and WhatsApp sync; folkX extension saves from LinkedIn and Gmail; unlimited contacts; MCP on every plan; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "clarify",
+      "claim": "Free with unlimited seats, 1,000 credits, 30 credits a meeting summary, 20,000 records and one campaign; Starter $40 a month for the workspace with 5,000 credits; Growth from $1,000 with workflow automation; call recorder on every plan",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing"
+    },
+    {
+      "id": "salesflare",
+      "claim": "Growth $29; Pro $49 with multi-step workflows, permissions and custom dashboards; Enterprise $99 for 5 users or more; works in Gmail, Outlook and LinkedIn with mobile apps; fills in contact details from emails and signatures; no hidden limits; 5 lead credits on Growth and 100 on Pro; 30-day trial",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "copper",
+      "claim": "Basic $23 with 2,500 contacts and no won or lost tracking; Professional $59 with 15,000 contacts, automation and reports; Business $99 with email series and unlimited contacts; works inside Gmail and Google Calendar; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "dex",
+      "claim": "Premium $12 a month, Professional $20, Team $39 a seat with two seats minimum; LinkedIn sync up to 2,500 connections on Premium and 9,000 on Professional; 7-day trial with a card; Gmail, Outlook, calendar and WhatsApp; birthdays and reminders",
+      "status": "supported",
+      "evidence": "https://getdex.com/pricing"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional from $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales"
+    },
+    {
+      "id": "close",
+      "claim": "Solo $9 for one user with 10,000 leads; Essentials $35; Growth $99 with Workflows and Power Dialer; Scale $139 with Predictive Dialer; calls and texts billed on top; Call Assistant $50 a month plus $0.02 a minute; one plan per organization; MCP on every plan; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "nutshell",
+      "claim": "Foundation $13 with 100 open leads; Growth $25; Pro $42 with sales automation and meeting scheduler; Business $59; Enterprise $79; free onboarding, migration and live support; unlimited contacts; web chat, forms and landing pages on every plan; email marketing from $25 a month for 1,000 contacts; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "nimble",
+      "claim": "One plan at $29.90 a user a month yearly with 25,000 contacts, Microsoft 365 and Google Workspace, Gmail and Outlook add-ins, sequences and MCP; email marketing from $15 a month more; web forms and chat $12",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/"
+    },
+    {
+      "id": "capsule",
+      "claim": "Free at $0 for two users with 250 contacts and one pipeline; Starter $18 with 30,000 contacts, templates and a shared mailbox; Growth $36 with 60,000 contacts, 5 pipelines, 5 project boards, automations, email sync and AI summaries; Xero and QuickBooks; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/"
+    },
+    {
+      "id": "l-rule",
+      "claim": "LinkedIn doesn't permit unauthorized third-party software, including bots, browser extensions and AI agents, that copies data, changes the site or automates activity; official APIs and approved partners are allowed; watch for tools that ask for your login or session token",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "l-omni",
+      "claim": "Omniscient's extension saves a person or company in one click, up to 10 at a time, finds a work email, works only when you click, and queues LinkedIn steps for you to send yourself",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension/"
+    },
+    {
+      "id": "l-hs",
+      "claim": "HubSpot's Sales Navigator integration needs Sales Navigator Advanced Plus and a Sales Hub Professional or Enterprise seat; it shows LinkedIn information on records and doesn't import contacts",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/integrations/how-to-connect-hubspot-and-linkedin-sales-navigator"
+    },
+    {
+      "id": "l-clar",
+      "claim": "Clarify connects LinkedIn on Starter, syncs conversations beside email, lets you approve AI-drafted messages and adds LinkedIn steps that stop on a reply",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/integrations/linkedin"
+    },
+    {
+      "id": "l-folk",
+      "claim": "folkX saves people from LinkedIn with name, role, company and profile link in one click",
+      "status": "supported",
+      "evidence": "https://www.folk.app/integrations/linkedin"
+    },
+    {
+      "id": "l-cop",
+      "claim": "Copper's Chrome extension adds leads from LinkedIn, checks for duplicates, and lets you log notes, create tasks and change deal stages there; message logging is planned",
+      "status": "supported",
+      "evidence": "https://www.copper.com/integrations/linkedin"
+    },
+    {
+      "id": "l-cl",
+      "claim": "Close saves people from LinkedIn as leads with its extension and logs LinkedIn steps",
+      "status": "supported",
+      "evidence": "https://www.close.com/integrations/linkedin"
+    },
+    {
+      "id": "l-cap",
+      "claim": "Capsule pulls contact details from LinkedIn into contacts",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/integrations/linkedin"
+    },
+    {
+      "id": "l-nut",
+      "claim": "Nutshell's LinkedIn extension saves profiles in one click and keeps contact details up to date",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "l-sfl",
+      "claim": "Salesflare works in a sidebar on LinkedIn, Gmail and Outlook",
+      "status": "supported",
+      "evidence": "https://salesflare.com/"
+    },
+    {
+      "id": "l-nim",
+      "claim": "Nimble Prospector builds contacts from LinkedIn and other websites",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/"
+    },
+    {
+      "id": "l-dex",
+      "claim": "Dex's extension syncs LinkedIn connections in the background",
+      "status": "supported",
+      "evidence": "https://getdex.com/pricing"
+    },
+    {
+      "id": "example",
+      "claim": "The two partners with 40 conversations a month, 2,000 connections, 20 minutes, and the message with 14 old accounts are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 11 tools",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "li-export",
+      "claim": "From December 20, 2026 the connections export has name, profile URL and connection date, without email, company or title",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1339364"
+    }
+  ]
+}

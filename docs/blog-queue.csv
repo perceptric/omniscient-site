@@ -72,7 +72,7 @@ day,publish_on,publish_at,status,slug,type,title,target_keyword,links_to,notes,p
 76,2027-01-01,2027-01-01T16:47Z,queued,best-crm-for-microsoft-teams,best-of,9 Best CRMs for Microsoft Teams (2027),teams crm integration,/product/meetings/,N=9; title number must match tools written,,A
 77,2027-01-02,2027-01-02T21:31Z,queued,best-crm-for-slack,best-of,9 Best CRMs for Slack Users (2027),slack crm,/integrations/,N=9; title number must match tools written,,A
 78,2027-01-02,2027-01-02T13:39Z,queued,best-crm-for-linkedin,best-of,11 Best CRMs for LinkedIn in 2027,linkedin crm,/product/chrome-extension/,N=11; title number must match tools written,,A
-79,2027-01-02,2027-01-02T11:47Z,queued,best-crm-for-claude,best-of,9 Best CRMs for Claude Users (2027),crm for claude,/product/mcp/,N=9; title number must match tools written,,A
+79,,,backlog,best-crm-for-claude,best-of,9 Best CRMs for Claude Users (2027),crm for claude,/product/mcp/,"Merged into best-mcp-crm: same tools, same question (which CRM works with Claude). N=9; title number must match tools written",,A
 80,2027-02-16,2027-02-16T05:38Z,queued,hubspot-migration,how-to,HubSpot Migration Guide: How to Move Your CRM (2027),migrate from hubspot,/integrations/,,,D
 81,2027-02-19,2027-02-19T06:43Z,queued,salesforce-migration,how-to,Salesforce Migration Guide: How to Move Your CRM (2027),migrate from salesforce,/integrations/,,,D
 82,2027-02-18,2027-02-18T18:50Z,queued,attio-migration,how-to,Attio Migration Guide: How to Move Your CRM (2027),migrate from attio,/integrations/,,,D
