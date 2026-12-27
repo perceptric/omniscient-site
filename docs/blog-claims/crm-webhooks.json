@@ -1,0 +1,15 @@
+{
+  "evidence_scope": "Developer pages of HubSpot, Attio and Twenty, help pages of HubSpot and Pipedrive, tryomniscient.com. The receiver code was run on Node 22 with four test messages.",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "hubspot", "claim": "HubSpot webhooks are set in a developer app; retried up to 10 times over 24 hours; five-second timeout; batches of up to 100 events; X-HubSpot-Signature", "status": "supported", "evidence": "https://developers.hubspot.com/docs/api-reference/latest/webhooks/guide"},
+    {"id": "hubspot-wf", "claim": "Webhook action in workflows on Professional and Enterprise", "status": "supported", "evidence": "https://knowledge.hubspot.com/workflows/how-do-i-use-webhooks-with-hubspot-workflows"},
+    {"id": "attio", "claim": "Attio: settings or API; up to 10 retries over about 3 days; 5-second timeout; Attio-Signature is a hex SHA256 HMAC of the body; Idempotency-Key; https only", "status": "supported", "evidence": "https://docs.attio.com/rest-api/guides/webhooks"},
+    {"id": "twenty", "claim": "Twenty: Settings, Developers, Webhooks; non-2xx logged as delivery failures; signature header", "status": "supported", "evidence": "https://docs.twenty.com/developers/extend/webhooks"},
+    {"id": "pipedrive", "claim": "Pipedrive: Tools and apps, Webhooks", "status": "supported", "evidence": "https://support.pipedrive.com/en/article/webhooks"},
+    {"id": "code", "claim": "The receiver was run with a good message, a repeat, a wrong signature and none: work done once, last two refused with 401", "status": "supported", "evidence": "Local run on Node 22, https://docs.attio.com/rest-api/guides/webhooks for the signature format"},
+    {"id": "omniscient", "claim": "Webhooks for chosen events with delivery status; workflows with Slack alerts, owner, template email, wait", "status": "supported", "evidence": "https://tryomniscient.com/developers/"},
+    {"id": "example", "claim": "An aquarium company: six people, 15 deals a month, 900 kilos, eleven days, deal 4417, polling at 9:00, 9:05, 9:10, 9:15, won 9:11, eight seconds, three tanks, sample payload, listening on port 3000 and answering 200, dated 2027-02-11T16:42:08Z", "status": "example", "evidence": "Sample business"}
+  ]
+}
