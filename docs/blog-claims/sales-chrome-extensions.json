@@ -1,0 +1,20 @@
+{
+  "evidence_scope": "HubSpot help pages, salesloft.com, apollo.io, streak.com, Pipedrive and LinkedIn help, tryomniscient.com, opened December 27, 2026. Salesloft's help center needs a login, so no Salesloft steps are given.",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "hs-install", "claim": "Gmail in Chrome, all plans, install steps, admin install, Outlook add-in needs Microsoft 365 and a connected inbox", "status": "supported", "evidence": "https://knowledge.hubspot.com/connected-email/how-to-install-hubspot-sales"},
+    {"id": "hs-track", "claim": "Track and Log boxes, choose records, create contacts, old emails not logged, click tracking needs Sales Hub plan and seat, sender address must belong to the user", "status": "supported", "evidence": "https://knowledge.hubspot.com/connected-email/track-and-log-emails-with-the-hubspot-sales-chrome-extension"},
+    {"id": "hs-opens", "claim": "Opens use an invisible image, can be affected by settings and forwards; France and Italy need consent", "status": "supported", "evidence": "https://knowledge.hubspot.com/connected-email/understand-hubspot-sales-email-open-and-click-tracking"},
+    {"id": "hs-replies", "claim": "Logging replies needs a connected inbox", "status": "supported", "evidence": "https://knowledge.hubspot.com/connected-email/what-features-are-supported-by-my-email-provider-and-require-a-connected-inbox"},
+    {"id": "hs-remove", "claim": "Extensions > Manage Extensions > Remove, clear cache; inbox stays connected", "status": "supported", "evidence": "https://knowledge.hubspot.com/connected-email/uninstall-the-hubspot-sales-email-extension"},
+    {"id": "salesloft", "claim": "Salesloft Connect: Salesloft features directly from Gmail or Outlook", "status": "supported", "evidence": "https://www.salesloft.com/platform/integrations"},
+    {"id": "apollo", "claim": "Works on websites, in the CRM and in Gmail; finds emails; lists and sequences; free to download, works with the free plan", "status": "supported", "evidence": "https://www.apollo.io/product/chrome-extension"},
+    {"id": "streak", "claim": "CRM inside Gmail; Chrome, Safari and Edge", "status": "supported", "evidence": "https://www.streak.com/"},
+    {"id": "pipedrive", "claim": "Gmail add-on from Google Workspace Marketplace, side panel with person, deals, activities, notes; add new people", "status": "supported", "evidence": "https://support.pipedrive.com/en/article/pipedrive-gmail-add-on"},
+    {"id": "linkedin", "claim": "LinkedIn doesn't permit unauthorized extensions that copy data or automate activity; accounts can be restricted", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"},
+    {"id": "omniscient", "claim": "Extension saves people and companies, side panel with owner, deal stage and emails, LinkedIn steps sent by hand, Chrome, Edge, Arc, Brave, only when you click", "status": "supported", "evidence": "https://tryomniscient.com/product/chrome-extension/"},
+    {"id": "date", "claim": "Pages read on December 27, 2026", "status": "supported", "evidence": "https://knowledge.hubspot.com/connected-email/how-to-install-hubspot-sales and the pages above, opened December 27, 2026"},
+    {"id": "aside", "claim": "Free PDF converter from 2023", "status": "example", "evidence": "Aside"}
+  ]
+}
