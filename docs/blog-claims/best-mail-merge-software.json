@@ -1,0 +1,96 @@
+{
+  "evidence_scope": "Google, Microsoft and vendor help and pricing pages for the 8 tools, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "streak-plans",
+      "claim": "Free plan is $0. Free Gmail tools with no pipelines, Pro $49 a user billed yearly or $59 monthly, Pro+ $69 or $89, Enterprise $129 or $159. Automations and Zapier from Pro+. 20 AI credits a user on Pro, 150 on Pro+. 14-day trial of Pro+",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "mixmax-plans",
+      "claim": "Free for 50 recipients a month; $29 a user for 100, $89 for 1,500, $129 for 3,000, billed yearly; all features on every paid plan; 14-day trial; Gmail",
+      "status": "supported",
+      "evidence": "https://www.mixmax.com/pricing"
+    },
+    {
+      "id": "brevo-plans",
+      "claim": "Free plan with no card; Starter from $9 a month (5,000 emails), Standard from $18 with automation; AI content; MCP for ChatGPT and Claude",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/"
+    },
+    {
+      "id": "folk-plans",
+      "claim": "Standard $24 a user billed yearly or $30 monthly, Premium $48 or $60, Enterprise from $80. 14-day trial, no card. Sequences, deals, API and Zapier start on Premium. Standard shows the last 30 interactions per contact",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "nimble-plans",
+      "claim": "One plan: $29.90 a seat a month billed yearly or $35.90 monthly, 25,000 contacts, Microsoft 365 and Google Workspace. 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "gmail",
+      "claim": "Eligible plans incl. Business Standard and Workspace Individual; any spreadsheet column as a merge tag; up to 1,500 recipients a day; no merge tags in the subject line",
+      "status": "supported",
+      "evidence": "https://support.google.com/mail/answer/12921167"
+    },
+    {
+      "id": "limits",
+      "claim": "Free Gmail 500 a day, Workspace 2,000 a day",
+      "status": "supported",
+      "evidence": "https://support.google.com/a/answer/166852"
+    },
+    {
+      "id": "word",
+      "claim": "Classic Outlook needed for merging from Word with contacts; new Outlook merge has no personalized fields; no attachments on Windows; letters, labels, envelopes, email",
+      "status": "supported",
+      "evidence": "https://support.microsoft.com/en-us/word/use-mail-merge-for-bulk-email-letters-labels-and-envelopes and https://support.microsoft.com/en-us/outlook"
+    },
+    {
+      "id": "exchange",
+      "claim": "Exchange Online 10,000 recipients a day",
+      "status": "supported",
+      "evidence": "https://learn.microsoft.com/en-us/defender-office-365/outbound-spam-sending-limits-troubleshoot"
+    },
+    {
+      "id": "streak2",
+      "claim": "50 mail merge sends a day on Free, 1,500 a day on paid, automatic follow-ups",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "folk2",
+      "claim": "5,000 messages a member a month, duplicates merged, campaign analytics",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "nim",
+      "claim": "1,000 emails per license a month shared between group messages and sequences; merge any field",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/"
+    },
+    {
+      "id": "own",
+      "claim": "Sends from Gmail or Microsoft 365 mailboxes, follows up, stops on reply",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/outreach/"
+    },
+    {
+      "id": "example",
+      "claim": "200 people, 10 a day then 1,900, Rosa, 2009",
+      "status": "example",
+      "evidence": "the examples in the post"
+    }
+  ]
+}
