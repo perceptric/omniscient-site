@@ -1,0 +1,126 @@
+{
+  "evidence_scope": "WhatsApp and pricing pages of Kommo, respond.io, Zoho CRM, HubSpot, NetHunt, Pipedrive, folk and Omniscient, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "kommo-plans",
+      "claim": "Base $25 a user a month, Advanced $35, Pro $45, billed for 6 months ($150, $210 and $270 a user). Base has 1 WhatsApp number and 1 Instagram account, each extra user adds a channel; Advanced 3 and 3; Pro unlimited. Lead form ads from Meta, TikTok and LinkedIn; Instagram DMs and comments, comment to DM, story replies; one TikTok business account; Facebook pages; Telegram. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/pricing/"
+    },
+    {
+      "id": "respond-plans",
+      "claim": "Starter $79 a month billed yearly ($99 monthly) with 5 users, Growth $159 ($199), Advanced $279 ($349). 1,000 active contacts to start from Growth. Extra users $12 to $30. Zapier and Make on Advanced. WhatsApp, Messenger, Instagram, calls",
+      "status": "supported",
+      "evidence": "https://respond.io/pricing"
+    },
+    {
+      "id": "zoho-plans",
+      "claim": "Free ($0) for up to 3 users and 5,000 records. Cadences and forecasting from Standard. Zoho's AI agents and call transcription from Professional. 10 custom fields a module on Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "nethunt-plans",
+      "claim": "Billed yearly a user a month: Basic $24, Basic Plus $34; monthly $30 and $42; Business $60 and Business Plus $84 monthly, yearly price on request. Google Workspace integration, deals, several pipelines, API and MCP on Basic; mass email and WhatsApp from Basic Plus; sales automation from Business",
+      "status": "supported",
+      "evidence": "https://nethunt.com/pricing"
+    },
+    {
+      "id": "pipedrive-plans",
+      "claim": "14-day trial, no card. Email sync and automations start on Growth (50 automations a company). Leads and deals a seat: 2,500 on Lite, 5,000 on Growth. AI email writing on Premium. LeadBooster included from Premium. No limit on contacts",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "hubspot-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "folk-plans",
+      "claim": "Standard $24 a user billed yearly or $30 monthly, Premium $48 or $60, Enterprise from $80. 14-day trial, no card. Sequences, deals, API and Zapier start on Premium. Standard shows the last 30 interactions per contact",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "kom",
+      "claim": "Chat-first CRM, 1 WhatsApp number on Base, billed for 6 months",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/buy/tariff/"
+    },
+    {
+      "id": "res",
+      "claim": "WhatsApp calls, assigning chats; Zapier and Make on Advanced; Meta's fees not included",
+      "status": "supported",
+      "evidence": "https://respond.io/pricing"
+    },
+    {
+      "id": "zoh",
+      "claim": "WhatsApp messages on records, notifications, templates and automatic notifications by workflow",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/whatsapp.html"
+    },
+    {
+      "id": "net",
+      "claim": "Customer records from WhatsApp chats, history saved, personal messengers",
+      "status": "supported",
+      "evidence": "https://nethunt.com/integrations/whatsapp and https://nethunt.com/pricing"
+    },
+    {
+      "id": "pip",
+      "claim": "WhatsApp Business app built by Pipedrive, links chats to deals",
+      "status": "supported",
+      "evidence": "https://www.pipedrive.com/en/marketplace"
+    },
+    {
+      "id": "own",
+      "claim": "WhatsApp Business number only, matched by phone number, reply from the record, approved templates after 24 hours",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/whatsapp/"
+    },
+    {
+      "id": "hub",
+      "claim": "Marketing Hub or Service Hub Professional; 1,000 template messages a month; messages no longer appear in the phone app unless coexistence is used; 24-hour sessions",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox"
+    },
+    {
+      "id": "fol",
+      "claim": "Logs direct WhatsApp chats from the last 12 months on contacts",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "wa-app",
+      "claim": "The WhatsApp Business app is free and made for small businesses",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/blog/whatsapp-crm/"
+    },
+    {
+      "id": "wa-fee",
+      "claim": "Incoming messages are free; template prices vary by country and category",
+      "status": "supported",
+      "evidence": "https://respond.io/pricing and https://www.wati.io/pricing/"
+    },
+    {
+      "id": "four",
+      "claim": "4 x $25 = $100; 4 x $34 = $136; 4 x $39 = $156; 4 x $24 = $96; respond.io Starter $79 for up to 5 users",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example",
+      "claim": "Omar's tile company, 400 square meters, six countries, eight people on one number",
+      "status": "example",
+      "evidence": "the example company"
+    }
+  ]
+}
