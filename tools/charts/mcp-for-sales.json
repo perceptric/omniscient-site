@@ -1,0 +1,3 @@
+[{"file":"prep-time.svg","svgTitle":"Minutes of prep for four calls","desc":"By hand, 4 calls at 12 minutes each take 48 minutes. With MCP, reading the briefs takes 3 minutes each, 12 in total.","type":"bars","label":"Getting ready for 4 calls","title":"From 48 minutes to 12","rows":[
+{"label":"Opening tabs, 12 minutes a call","value":48,"display":"48 min"},
+{"label":"Reading the briefs, 3 minutes a call","value":12,"display":"12 min","hero":true}],"max":48}]
