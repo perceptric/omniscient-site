@@ -1,0 +1,14 @@
+{
+  "evidence_scope": "Google, Microsoft and respond.io help pages and tryomniscient.com, opened December 27, 2026. WhatsApp's help articles didn't load their text and Apple's site couldn't be opened, so no steps are given for either.",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "consent", "claim": "Many jurisdictions require consent by all parties; it's up to you to follow the law; page is about Android's Phone app", "status": "supported", "evidence": "https://support.google.com/phoneapp/answer/9803950"},
+    {"id": "respond", "claim": "respond.io steps to turn on WhatsApp Calls, record button when recording is enabled, 2,000 messaging limit in 24 hours, permission for 7 days or permanent, no business-started calls to USA, Canada and others, one person answers", "status": "supported", "evidence": "https://respond.io/help/whatsapp/whatsapp-business-calling-api"},
+    {"id": "meet", "claim": "Meet recording: paid Workspace editions or Google One 2 TB, computer or Android, Video call options > Meeting records, saved in Drive, email link, notice on joining", "status": "supported", "evidence": "https://support.google.com/meet/answer/9308681"},
+    {"id": "teams", "claim": "Teams: More actions > Record, language, Confirm, Audio only, everyone notified, admin and licence needed", "status": "supported", "evidence": "https://support.microsoft.com/en-us/office/record-a-meeting-in-microsoft-teams-34dfbe7f-b07d-4a27-b4c6-de62f1348c24"},
+    {"id": "android", "claim": "Android screen recording steps, audio choice, Photos > Collections > On this device > Movies; nothing about the other side of a call", "status": "supported", "evidence": "https://support.google.com/android/answer/9075928"},
+    {"id": "omniscient", "claim": "WhatsApp Business chats on the record; no call recording for WhatsApp, no dialer", "status": "supported", "evidence": "https://tryomniscient.com/product/whatsapp/"},
+    {"id": "example", "claim": "Marisol's windows: 14 windows, May 6, 30% deposit, 34-minute file", "status": "example", "evidence": "Sample summary"}
+  ]
+}
