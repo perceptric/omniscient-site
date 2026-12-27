@@ -122,17 +122,27 @@ function mount(root, signal) {
   $$("[data-done]", root).forEach((b) => (b.onclick = () => done(b)));
   $$(".ps", root).forEach((b) => (b.onclick = () => { still = !still; sync(); onStill.forEach((f) => f()); }));
   $$("[data-bill]", root).forEach((b) => (b.onclick = () => { $$("[data-bill]", root).forEach((x) => x.setAttribute("aria-pressed", x === b)); $$("[data-y]", root).forEach((p) => (p.textContent = p.dataset[b.dataset.bill])); }));
-  // the contact packs: the slider picks one, and the numbers and both figures follow it. It shows itself moving until someone takes it.
+  // the contact packs: the slider picks one, and the numbers and both figures follow it. It slides across once, then rests at the first pack. Each plan card adds up its own total: the plan, and the smallest pack for what it doesn't include (monthTotal() in the app).
   $$("[data-packs]", root).forEach((box) => {
     const packs = box.dataset.packs.split("|").map((x) => x.split(",").map(Number)), last = packs.length - 1, r = $("input", box), knob = $(".pk-k", box);
     const put = (k, v) => $$(`[data-k="${k}"]`, box).forEach((n) => n.textContent !== v && (n.textContent = v)), n = (x) => x.toLocaleString("en-US");
-    let at = +r.value, was = -1, move = 0, taken = false, seen = false, nudge = 0;
+    let at = +r.value, was = -1, move = 0, taken = false;
+    const sums = () => {
+      const c = packs[Math.max(0, was)][1], yearly = $('[data-bill="y"]', root)?.getAttribute("aria-pressed") !== "false";
+      $$("[data-plan]", root).forEach((card) => {
+        const [y, m, has] = card.dataset.plan.split(",").map(Number), base = yearly ? y : m, gap = c - has, more = gap > 0 ? (packs.find((x) => x[1] >= gap) ?? packs[last])[0] : 0;
+        const to = (k, v) => ($(`[data-tot="${k}"]`, card).textContent = v);
+        to("n", n(c)); to("sum", "$" + (base + more)); to("why", more ? `$${base} plan + $${more} contacts` : "Contacts included");
+      });
+    };
+    $$("[data-bill]", root).forEach((b) => b.addEventListener("click", sums, { signal }));
     const show = (v) => {
       at = Math.max(0, Math.min(last, v)); r.value = at; box.style.setProperty("--at", at / last);
       $$("[data-fig]", box).forEach((el) => { el.dataset.value = at; el.hl?.set(at); });
       const i = Math.round(at), [p, c] = packs[i];
       if (i === was) return; was = i;
       put("price", "$" + p); put("n", n(c)); put("m", n(c / 10)); put("each", "$" + (p / c).toFixed(3).replace(/0$/, "") + " a contact");
+      sums();
       r.setAttribute("aria-valuetext", `$${p} for ${n(c)} contacts`); $$(".pk-s li", box).forEach((l, k) => l.classList.toggle("on", k === i));
     };
     const glide = (stops, then) => { // [where, ms] one after another
@@ -141,16 +151,15 @@ function mount(root, signal) {
       const f = (t) => { const [to, ms] = stops[k], q = Math.min(1, Math.max(0, (t - t0) / ms)); show(from + (to - from) * (q < .5 ? 4 * q ** 3 : 1 - (-2 * q + 2) ** 3 / 2)); if (q === 1) { if (++k === stops.length) return then?.(); from = to; t0 = t; } move = requestAnimationFrame(f); };
       move = requestAnimationFrame(f);
     };
-    const take = () => { if (!taken) { taken = true; clearTimeout(nudge); box.classList.add("held"); } cancelAnimationFrame(move); };
-    const again = () => { clearTimeout(nudge); nudge = setTimeout(() => { if (taken) return; if (seen && !still) glide([[at + .34, 420], [at - .2, 420], [Math.round(at), 340]], again); else again(); }, 4200); };
+    const take = () => { if (!taken) { taken = true; box.classList.add("held"); } cancelAnimationFrame(move); };
     r.step = "any"; show(at);
     r.addEventListener("pointerdown", take, { signal }); r.addEventListener("input", () => { take(); show(+r.value); }, { signal });
     r.addEventListener("change", () => glide([[Math.round(at), 260]]), { signal });
     r.addEventListener("keydown", (e) => { const d = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1, PageUp: 1, PageDown: -1, Home: -9, End: 9 }[e.key]; if (d) { e.preventDefault(); take(); glide([[Math.max(0, Math.min(last, Math.round(at) + d)), 260]]); } }, { signal });
     $$(".pk-s li", box).forEach((l, i) => (l.onclick = () => { take(); glide([[i, 420]]); }));
-    const eye = new IntersectionObserver(([e]) => { const first = !seen && e.isIntersecting && !box.shown; seen = e.isIntersecting; if (first && !taken && !still) { box.shown = true; setTimeout(() => taken || still || glide([[0, 500], [last, 1700], [1, 1100]], again), 500); } }, { threshold: .55 });
-    eye.observe(r); signal.addEventListener("abort", () => { eye.disconnect(); clearTimeout(nudge); cancelAnimationFrame(move); });
-    onStill.push(() => { if (still && !taken) { clearTimeout(nudge); glide([[Math.round(at), 200]]); } else if (!taken) again(); });
+    const eye = new IntersectionObserver(([e]) => { if (!e.isIntersecting || box.shown || taken || still) return; box.shown = true; eye.disconnect(); setTimeout(() => taken || still || glide([[last, 1700], [last, 350], [0, 1300]]), 500); }, { threshold: .6 });
+    eye.observe(r); signal.addEventListener("abort", () => { eye.disconnect(); cancelAnimationFrame(move); });
+    onStill.push(() => { if (still && !taken) glide([[0, 200]]); });
   });
   const fit = () => $$(".fd-sc", root).forEach((s) => { s.style.zoom = 1; const st = s.parentNode; if (!st.offsetHeight || !matchMedia("(min-width: 1000px) and (min-height: 690px)").matches) return; const pad = parseFloat(getComputedStyle(s).paddingTop) * 2, need = [...s.children].reduce((a, c) => a + c.offsetHeight + 10, pad - 10); s.style.zoom = Math.max(.7, Math.min(st.clientWidth > 560 ? 1.18 : 1, st.clientHeight / need)).toFixed(3); });
   fit(); document.fonts.ready.then(fit); addEventListener("resize", fit, { signal });
