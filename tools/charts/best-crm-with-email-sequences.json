@@ -1,0 +1,62 @@
+[
+ {
+  "file": "three.svg",
+  "svgTitle": "Price for three people",
+  "desc": "monday CRM $84; Nimble $90; Omniscient $117; Freshsales $117; folk $144; Attio $258; Close $297; HubSpot $300.",
+  "type": "bars",
+  "label": "Three people, a plan with sequences",
+  "title": "A plan with sequences costs three people $84 to $300 a month",
+  "rows": [
+   {
+    "label": "monday CRM",
+    "logo": "monday.com",
+    "value": 84.0,
+    "display": "$84"
+   },
+   {
+    "label": "Nimble",
+    "logo": "nimble.com",
+    "value": 90.0,
+    "display": "$90"
+   },
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 117.0,
+    "display": "$117",
+    "hero": true
+   },
+   {
+    "label": "Freshsales",
+    "logo": "freshsales.io",
+    "value": 117.0,
+    "display": "$117"
+   },
+   {
+    "label": "folk",
+    "logo": "folk.app",
+    "value": 144.0,
+    "display": "$144"
+   },
+   {
+    "label": "Attio",
+    "logo": "attio.com",
+    "value": 258.0,
+    "display": "$258"
+   },
+   {
+    "label": "Close",
+    "logo": "close.com",
+    "value": 297.0,
+    "display": "$297"
+   },
+   {
+    "label": "HubSpot",
+    "logo": "hubspot.com",
+    "value": 300.0,
+    "display": "$300"
+   }
+  ],
+  "foot": "Vendors' pricing pages, December 27, 2026. Yearly billing. Nimble is $89.70."
+ }
+]
