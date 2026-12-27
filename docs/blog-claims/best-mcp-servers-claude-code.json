@@ -1,0 +1,114 @@
+{
+  "evidence_scope": "Claude Code's MCP documentation, the npm package pages of the servers, and the MCP pages of Notion, Slack and Omniscient, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "cc-add",
+      "claim": "claude mcp add commands and scopes local, project and user; project servers in .mcp.json need approval; environment variables expand; tool search on by default; verify trust, prompt injection risk",
+      "status": "supported",
+      "evidence": "https://code.claude.com/docs/en/mcp"
+    },
+    {
+      "id": "cc-gh",
+      "claim": "GitHub's remote server at api.githubcopilot.com/mcp with a fine-grained personal access token",
+      "status": "supported",
+      "evidence": "https://code.claude.com/docs/en/mcp"
+    },
+    {
+      "id": "cc-db",
+      "claim": "DBHub with --dsn and a read-only database user, example port 5432",
+      "status": "supported",
+      "evidence": "https://code.claude.com/docs/en/mcp"
+    },
+    {
+      "id": "cc-sentry",
+      "claim": "Sentry at mcp.sentry.dev/mcp, sign in with /mcp",
+      "status": "supported",
+      "evidence": "https://code.claude.com/docs/en/mcp"
+    },
+    {
+      "id": "cc-notion",
+      "claim": "Notion at mcp.notion.com/mcp",
+      "status": "supported",
+      "evidence": "https://code.claude.com/docs/en/mcp"
+    },
+    {
+      "id": "c7",
+      "claim": "Context7 fetches version-specific docs; works without a key up to a monthly limit; sign-in gives 1,000 free calls per month",
+      "status": "supported",
+      "evidence": "https://www.npmjs.com/package/@upstash/context7-mcp"
+    },
+    {
+      "id": "pw",
+      "claim": "Uses accessibility snapshots; recommends CLI and skills for coding agents as more token-efficient",
+      "status": "supported",
+      "evidence": "https://www.npmjs.com/package/@playwright/mcp"
+    },
+    {
+      "id": "cdt",
+      "claim": "Traces, network, console; exposes browser content; usage statistics with --no-usage-statistics to opt out",
+      "status": "supported",
+      "evidence": "https://www.npmjs.com/package/chrome-devtools-mcp"
+    },
+    {
+      "id": "db",
+      "claim": "Read-only mode adds a guardrail and cannot replace database permissions; several databases",
+      "status": "supported",
+      "evidence": "https://www.npmjs.com/package/@bytebase/dbhub"
+    },
+    {
+      "id": "st",
+      "claim": "@stripe/mcp is deprecated; hosted server at mcp.stripe.com",
+      "status": "supported",
+      "evidence": "https://www.npmjs.com/package/@stripe/mcp"
+    },
+    {
+      "id": "fc",
+      "claim": "Keyless scrape, search and parse with limits; crawl needs a key",
+      "status": "supported",
+      "evidence": "https://www.npmjs.com/package/firecrawl-mcp"
+    },
+    {
+      "id": "ex",
+      "claim": "Hosted at mcp.exa.ai/mcp; web search and fetch by default",
+      "status": "supported",
+      "evidence": "https://www.npmjs.com/package/exa-mcp-server"
+    },
+    {
+      "id": "no",
+      "claim": "The self-hosted Notion package is no longer actively maintained",
+      "status": "supported",
+      "evidence": "https://www.npmjs.com/package/@notionhq/notion-mcp-server"
+    },
+    {
+      "id": "sl",
+      "claim": "Slack MCP server searches messages and files, reads threads and sends messages; set up through partner apps",
+      "status": "supported",
+      "evidence": "https://slack.com/help/articles/48855576908307-Guide-to-MCP-in-Slack"
+    },
+    {
+      "id": "own",
+      "claim": "Omniscient's MCP address, read only or read and write, sign-in",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/mcp/"
+    },
+    {
+      "id": "example",
+      "claim": "PR 456, a 4 MB hero image, Dana's audit on the 18th, thirty servers",
+      "status": "example",
+      "evidence": "the example project"
+    },
+    {
+      "id": "count",
+      "claim": "The article covers 12 servers",
+      "status": "math",
+      "evidence": "counted in the article"
+    }
+  ]
+}
