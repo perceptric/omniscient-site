@@ -113,7 +113,7 @@ Most of the Salesforce rows change as you move up its editions, so it helps to p
 | Setup | Built to be shaped by an admin or partner, with objects, flows and layouts | Pipelines, fields and imports work on day one, with no admin needed |
 | Pipeline | Opportunity management on every edition, with forecasting from Pro Suite | A pipeline board and forecast from Pro, with fields Otto fills from your conversations |
 | Email | Gmail and Outlook integration on every edition, with automatic email and event sync on Starter Suite | Gmail, Outlook and your calendar, with replies waiting on you at the top |
-| Call notes | Conversation intelligence from Core | Notes, action items and transcripts from Meet, Zoom and Teams |
+| Call notes | Conversation intelligence from Core | Notes, action items and key quotes from Meet, Zoom and Teams |
 | Finding leads | Agentforce for Sales, from $150 per user a month on top of Core or Advanced, and included in Max | Lead lists with work emails from a plain description, people at a company and lookalike companies |
 | AI | Built-in AI and Flex Credits from Core, with agent actions paid per use beyond the included credits | Otto in the seat price, with the quote and date behind each fact |
 | Reports | Reports and dashboards, with Tableau Next on the top editions | Dashboards and reports from a sentence, and a forecast from Pro |

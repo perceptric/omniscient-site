@@ -102,7 +102,7 @@ The table below compares the main features side by side. Email sync and lead fin
 |---|---|---|
 | Pipeline | A drag-and-drop board on every plan, with custom stages and deal cards | A pipeline board and forecast from Pro, with fields Otto fills from your conversations |
 | Email sync | Two-way sync from Growth, with 1 account per user on Growth, 3 on Premium and 5 on Ultimate | Gmail, Outlook and your calendar, with replies waiting on you at the top |
-| Call notes | Nova on every plan: a brief, a recording and transcript, a recap and drafted updates | Notes, action items and transcripts from Meet, Zoom and Teams |
+| Call notes | Nova on every plan: a brief, a recording and transcript, a recap and drafted updates | Notes, action items and key quotes from Meet, Zoom and Teams |
 | Finding leads | Prospector and web forms in LeadBooster, included from Premium | Lead lists with work emails from a plain description, people at a company and lookalike companies |
 | Sends email | Sequences from Growth, and Campaigns as a paid add-on | Otto drafts and you send from your own inbox, and workflows send emails from your team's templates |
 | AI | Sales Assistant and AI reports on every plan, AI email from Premium | Otto in the seat price, with the quote and date behind each fact |
@@ -127,7 +127,7 @@ Lite works differently, because it has no email sync. When a buyer writes "yes, 
 
 ### How it works in Omniscient
 
-In Omniscient, every email, meeting and transcript is filed under the right company, person and deal. Otto reads them and suggests a new stage, amount or next step, along with the words the suggestion came from. You accept or skip each one.
+In Omniscient, every email, meeting and call note is filed under the right company, person and deal. Otto reads them and suggests a new stage, amount or next step, along with the words the suggestion came from. You accept or skip each one.
 
 Emails and calls also share one timeline. In this example, Monday's call and an email that came in after it sit one above the other:
 

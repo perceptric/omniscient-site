@@ -91,7 +91,7 @@ The two are close on calls, lead finding and AI help, and they differ most on Li
 | Finding buyers | Scored target accounts, list building and a weekly lookalike discovery | Lead lists with verified work emails, from 100 a seat each month on Growth to 10,000 on Enterprise |
 | Buying signals | Executive hires, headcount growth, job changes, tech stack changes and new funding | Job changes, lookalike companies and the companies visiting your website on Pro |
 | Outbound | Email and LinkedIn sequences, with agents drafting emails to approve | Email campaigns that send themselves, from 5,000 emails a seat each month on Growth |
-| Calls and meetings | Meeting recording and transcription, with suggested record updates | Notes, action items and transcripts from Meet, Zoom and Teams, with suggested deal updates |
+| Calls and meetings | Meeting recording and transcription, with suggested record updates | Notes, action items and key quotes from Meet, Zoom and Teams, with suggested deal updates |
 | AI help | Ask Lightfield, a chat over your records, plus a proactive assistant | Otto answers with sources and works through skills for each job |
 | Running beside another CRM | Two-way sync with Salesforce or HubSpot, on Enterprise (21 seats and up) | Imports from HubSpot, Salesforce, Attio and Pipedrive |
 | How you pay | Yearly plans through sales, with workspace credits for automations and sequences | A set price per seat, billed yearly or monthly |

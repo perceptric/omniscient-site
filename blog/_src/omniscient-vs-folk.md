@@ -104,7 +104,7 @@ Two rows in this table deserve a second look: LinkedIn capture, which is one of 
 | Email and calendar sync | Gmail, Outlook and WhatsApp on every plan, 1 synced account per member on Standard and 5 on Premium | Gmail, Outlook and your calendar |
 | Capture from LinkedIn | folkX saves profiles from LinkedIn, Gmail and any site in one click | The Chrome extension saves the profile you're on when you click |
 | Finding new people | folkX saves the people you come across, and email finds come with a monthly limit | Lead lists with work emails from a plain description, 100 a month per seat on Growth |
-| Call notes | Phone call recording from the mobile app on every plan | Notes, action items and transcripts from Meet, Zoom and Teams |
+| Call notes | Phone call recording from the mobile app on every plan | Notes, action items and key quotes from Meet, Zoom and Teams |
 | Sends email | Campaigns on every plan, sequences from Premium | Otto drafts and you send from your own inbox, and workflows send emails from your team's templates |
 | Deals and custom objects | From Premium | Opportunities, custom objects and fields in the data model |
 | Reports | Dashboards from Premium | Dashboards from a sentence, with the pipeline board and forecast from Pro |
