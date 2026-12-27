@@ -1,0 +1,14 @@
+{
+  "evidence_scope": "The template and advice are ours; tryomniscient.com product pages",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "nov", "claim": "31,200 to 34,800 is up 11.5%; 58 + 7 - 2 = 63; 612,000 / 51,000 = 12 months", "status": "math", "evidence": "34,800 / 31,200 = 1.1154; 58 + 7 - 2 = 63; 612,000 / 51,000 = 12"},
+    {"id": "feb", "claim": "36,500 to 35,100 is down 3.8%; 67 + 2 - 1 = 68; 458,000 / 53,000 is just under 9; 458,000 / 44,000 is about 10", "status": "math", "evidence": "35,100 / 36,500 = 0.9616; 458 / 53 = 8.6; 458 / 44 = 10.4"},
+    {"id": "runway", "claim": "600,000 / 50,000 = 12 months", "status": "math", "evidence": "600,000 / 50,000 = 12"},
+    {"id": "routine", "claim": "10 + 15 + 10 + 5 + 5 = 45 minutes", "status": "math", "evidence": "Sum of the five steps"},
+    {"id": "example", "claim": "PawPlan: $31,200, $34,800, $612,000, $51,000, $36,500, $35,100, $458,000, $53,000, $44,000; four people, 19 days, five clinics, group of 5 to 20 clinics, 6% of revenue, $1,000, 15 minutes, $1.5 million, 80 to 250 clinics, May", "status": "example", "evidence": "Sample company in the three filled-in updates"},
+    {"id": "length", "claim": "About 300 words, one screen", "status": "example", "evidence": "Our advice"},
+    {"id": "omniscient", "claim": "Ask in plain words which deals moved, who went quiet, why a customer said no, with the emails and calls behind the answer", "status": "supported", "evidence": "https://tryomniscient.com/product/ask-ai/"}
+  ]
+}
