@@ -178,7 +178,7 @@
     },
     {
       "id": "m-table",
-      "claim": "Bills at 3, 8 and 20: Omniscient $207, $552, $1,380; HubSpot $60, $800, $2,000 (Starter for 8 is $160); Attio $0, $285, $1,601; Salesforce $75, $800, $2,000; Close $105, $792, $1,980 (Essentials for 8 is $280); monday $51, $224, $560; Zoho $0, $112, $800; Freshsales $27, $312, $1,180; Salesflare $87, $392, $980 (Growth for 8 is $232); Twenty $27, $152, $380",
+      "claim": "Bills at 3, 8 and 20: Omniscient $207, $552, $1,380; HubSpot $60, $800, $2,000 (Starter for 8 is $160); Attio $0, $285, $1,601; Salesforce $75, $800, $2,000; Close $105, $792, $1,980 (Essentials for 8 is $280); monday $51, $280 (10 seats), $560; Zoho $0, $112, $800; Freshsales $27, $312, $1,180; Salesflare $87, $392, $980 (Growth for 8 is $232); Twenty $27, $152, $380",
       "status": "math",
       "evidence": "seats x plan price; Attio Plus 40 + 7 x 35 = 285, Pro 100 + 19 x 79 = 1,601"
     },
@@ -190,7 +190,7 @@
     },
     {
       "id": "m-sellers",
-      "claim": "12 sellers: monday $336, Omniscient $828, HubSpot $1,200",
+      "claim": "12 sellers: monday $420 (15 seats at $28), Omniscient $828, HubSpot $1,200",
       "status": "math",
       "evidence": "12 x 28, 12 x 69, 12 x 100"
     },
@@ -202,7 +202,7 @@
     },
     {
       "id": "m-other",
-      "claim": "monday eight Pro seats a year $2,688; Lightfield capture seat $2,400 a year; Pro Suite is $75 over Starter; Clarify Starter covers about 166 summaries and five sellers with ten calls a week need about 217",
+      "claim": "monday ten Pro seats a year $3,360; seats sold in packs of 3, 5, 10, 15, 20 (team size menu on https://monday.com/crm/pricing); Lightfield capture seat $2,400 a year; Pro Suite is $75 over Starter; Clarify Starter covers about 166 summaries and five sellers with ten calls a week need about 217",
       "status": "math",
       "evidence": "8 x 28 x 12; 200 x 12; 100 - 25; 5,000 / 30; 5 x 10 x 52 / 12"
     },

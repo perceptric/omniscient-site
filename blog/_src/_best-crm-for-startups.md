@@ -296,7 +296,7 @@ The difference is how you buy it. There's no public price, and both plans start 
 
 When a school signs, somebody has to import its students, set up the instructors' calendars and train the front desk. monday CRM is good at that handover, because it's boards all the way down and viewers are free on every plan. The rep moves the deal to won, and onboarding sees it on the same board.
 
-**As you grow:** mind the caps. Basic holds 1,000 contacts and deals together, and Standard gives you 250 automations a month. Email sequences start on Pro. You also pay the year in one go, so eight Pro seats is $2,688 on the first day. Plans start at three seats, and it's worth asking how bigger teams are grouped.
+**As you grow:** mind the caps. Basic holds 1,000 contacts and deals together, and Standard gives you 250 automations a month. Email sequences start on Pro. You also pay the year in one go, and seats come in packs: 3, 5, 10, 15, 20 and so on. Eight people buy ten seats, which on Pro is $3,360 on the first day.
 
 **Pros:**
 
@@ -462,7 +462,7 @@ This is the table I'd put in front of a cofounder. Each column uses the plan you
 | Attio | $0 (Free) | $285 (Plus) | $1,601 (Pro) |
 | Salesforce | $75 (Starter Suite) | $800 (Pro Suite) | $2,000 (Pro Suite) |
 | Close | $105 (Essentials) | $792 (Growth) | $1,980 (Growth) |
-| monday CRM | $51 (Standard) | $224 (Pro) | $560 (Pro) |
+| monday CRM | $51 (Standard) | $280 (Pro, 10 seats) | $560 (Pro) |
 | Zoho CRM | $0 (Free) | $112 (Standard) | $800 (Enterprise) |
 | Freshsales | $27 (Growth) | $312 (Pro) | $1,180 (Enterprise) |
 | Clarify | $40 (Starter) | $40 (Starter) | From $1,000 (Growth) |
@@ -473,7 +473,7 @@ That's list price with everybody on a paid seat. Pipedrive and Lightfield aren't
 
 Now take out the people who only look. Omniscient, HubSpot and monday CRM all let them in for free, and it changes the bill a lot:
 
-![Monthly bill at 20 people when only the 12 sellers have paid seats: monday CRM Pro $336, Omniscient Pro $828 and HubSpot Professional $1,200, against $560, $1,380 and $2,000 with everyone paid](sellers-2027.svg)
+![Monthly bill at 20 people when only the 12 sellers have paid seats: monday CRM Pro $420 for its pack of 15 seats, Omniscient Pro $828 and HubSpot Professional $1,200, against $560, $1,380 and $2,000 with everyone paid](sellers-2027.svg)
 
 So before you compare anything, count your sellers. It's a smaller number than your headcount, and it's the one you should be paying for.
 
