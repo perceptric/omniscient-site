@@ -1,0 +1,43 @@
+{
+  "evidence_scope": "Definitions checked against Cognism's sales qualification and MQL vs SQL guides; tryomniscient.com product pages; the restaurant training company is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "An SQL has met agreed criteria such as fit, need, authority and timing and is ready for sales",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/sales-qualification"
+    },
+    {
+      "id": "example",
+      "claim": "300 leads, 60 MQLs, 24 SQLs, 6 customers; a chain with 90 sites; Tandoor House with 14 restaurants and approval over $15,000",
+      "status": "example",
+      "evidence": "Sample month and a sample handover note"
+    },
+    {
+      "id": "mqlsql",
+      "claim": "24 of 60 = 40%",
+      "status": "math",
+      "evidence": "24 / 60"
+    },
+    {
+      "id": "sqlcust",
+      "claim": "6 of 24 = 25%",
+      "status": "math",
+      "evidence": "6 / 24"
+    },
+    {
+      "id": "omniscient-notes",
+      "claim": "Call notes with action items and the buyer's quotes are saved on the deal",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "omniscient-ask",
+      "claim": "Ask what was said and get the quote and date",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/"
+    }
+  ]
+}
