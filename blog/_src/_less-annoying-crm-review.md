@@ -48,7 +48,7 @@ Picture a commercial cleaning company with three people in the office. Dana quot
 
 In Less Annoying CRM, their week would go like this.
 
-**Monday, 7 AM.** Dana gets an email with everything due today: four quotes to chase, two site visits. This morning email is the feature I'd miss most. Small teams rarely lose work because their CRM lacks something. They lose it because nobody opened the CRM.
+**Monday, 7 AM.** Dana gets an email with everything due today: four quotes to chase, two site visits. This morning email is the feature I'd point to first. Small teams rarely lose work because their CRM lacks something. They lose it because nobody opened the CRM.
 
 **Tuesday.** She visits a dental office and moves the quote from "Site visit" to "Quoted" on the board. Moving it starts an automation, which adds a task to call him back. The board also shows the total value sitting in each stage.
 
