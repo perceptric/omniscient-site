@@ -1,0 +1,49 @@
+{
+  "evidence_scope": "Definition checked against Cognism's go-to-market guide; tryomniscient.com product pages; the repair app plan is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "A go-to-market strategy is a plan for launching a product or service and reaching customers",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/what-is-a-go-to-market-strategy"
+    },
+    {
+      "id": "motions",
+      "claim": "Sales-led, product-led and partner-led are common go-to-market motions",
+      "status": "example",
+      "evidence": "Common names for ways of selling; general advice, no figure or source claimed"
+    },
+    {
+      "id": "example",
+      "claim": "A 60-slide deck, prices of $20 a month and $20,000, property managers with 100 to 500 apartments in Chicago, $1.50 per apartment, 10 customers and 2,000 apartments by day 90, 15 interviews, 200 more like them, 50 calls against 50,000 page views",
+      "status": "example",
+      "evidence": "Sample plan, worded as 'say you've built'"
+    },
+    {
+      "id": "fit",
+      "claim": "2,000 / 10 = 200 apartments each; 200 x $1.50 = $300 a month; x 10 = $3,000 a month",
+      "status": "math",
+      "evidence": "From the sample plan"
+    },
+    {
+      "id": "cost",
+      "claim": "3 hours x $25 = $75 a day; x 20 working days = $1,500 a month",
+      "status": "math",
+      "evidence": "Sample cost of the problem"
+    },
+    {
+      "id": "days",
+      "claim": "Days 1 to 30, 31 to 60, 61 to 90; 89 days after launch day",
+      "status": "math",
+      "evidence": "90 - 1 = 89"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Finds people to talk to, keeps call notes and emails, answers questions with quotes",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/product/find-leads/"
+    }
+  ]
+}
