@@ -3,6 +3,12 @@
   "checked": "2026-12-27",
   "claims": [
     {
+      "id": "pipedrive-ai-writing",
+      "claim": "AI email writing starts on Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans"
+    },
+    {
       "id": "omni",
       "claim": "Basic $39, Pro $69, Enterprise $339 a seat yearly; leads $0.04, $0.03, $0.02; lead lists and outreach on Basic; call notes with no bot, asking about any customer, skills and free seats for teammates who don't sell on Pro; roles, SSO and audit logs on Enterprise; imports from HubSpot, Salesforce, Attio and Pipedrive; 14-day trial, no card; the page lists no startup program and no free plan",
       "status": "supported",

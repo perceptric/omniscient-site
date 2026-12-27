@@ -139,7 +139,7 @@ For a sales team, starting from the deal makes the most sense. The mistake in mo
 
 **Where it stops:** it only makes sense if you sell from Pipedrive. Nobody should move CRMs for a signature.
 
-**Price:** the page blocks automated readers, so [check it here](https://www.pipedrive.com/en/pricing).
+**Price:** see [Pipedrive's pricing](https://www.pipedrive.com/en/pricing).
 
 ## Before You Cancel DocuSign
 

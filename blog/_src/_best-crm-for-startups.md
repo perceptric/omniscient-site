@@ -227,7 +227,7 @@ Pipedrive is a board with your deals on it. A new rep gets it in a morning, and 
 
 - No email sync on the first plan, Lite
 - Sequences and automations are shared by everyone
-- You'll have to open the price page yourself, since it blocks automated readers
+- AI email writing waits until Premium
 
 **Pricing:**
 
@@ -469,7 +469,7 @@ This is the table I'd put in front of a cofounder. Each column uses the plan you
 | Salesflare | $87 (Growth) | $392 (Pro) | $980 (Pro) |
 | Twenty | $27 (Pro) | $152 (Organization) | $380 (Organization) |
 
-That's list price with everybody on a paid seat. Pipedrive and Lightfield aren't in it because we couldn't read a price. Clarify's $40 assumes 5,000 credits are enough. Calls on Close, and leads on Omniscient, come on top.
+That's list price with everybody on a paid seat. Pipedrive and Lightfield aren't in it: check [Pipedrive's pricing](https://www.pipedrive.com/en/pricing) yourself, and Lightfield doesn't publish one. Clarify's $40 assumes 5,000 credits are enough. Calls on Close, and leads on Omniscient, come on top.
 
 Now take out the people who only look. Omniscient, HubSpot and monday CRM all let them in for free, and it changes the bill a lot:
 

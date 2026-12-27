@@ -43,7 +43,7 @@ A few details that don't fit in a picture:
 - **Enterprise** adds territories and forecasts by territory, record sharing rules and a sandbox to test changes in.
 - **Ultimate** is mostly bigger numbers.
 
-About the price: Zoho's page fills in its US prices with a script that didn't load for me, so I won't quote figures I couldn't see. Look at [Zoho's pricing page](https://www.zoho.com/crm/zohocrm-pricing.html), and remember that local taxes come on top.
+For today's price in your currency, look at [Zoho's pricing page](https://www.zoho.com/crm/zohocrm-pricing.html), and remember that local taxes come on top.
 
 ## Which Edition Would You Need?
 

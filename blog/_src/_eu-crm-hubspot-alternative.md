@@ -101,7 +101,7 @@ As a sales tool, it's the easiest of these to explain to somebody new. Cards mov
 
 **What you give up from HubSpot:** most of the marketing. Email sync starts on the second plan, Growth.
 
-**Price:** the page blocks automated readers, so [check it here](https://www.pipedrive.com/en/pricing). Our [Pipedrive review](/blog/pipedrive-review/) has more.
+**Price:** see [Pipedrive's pricing](https://www.pipedrive.com/en/pricing). Our [Pipedrive review](/blog/pipedrive-review/) has more.
 
 ## Your Data in the EU, the Company Elsewhere
 

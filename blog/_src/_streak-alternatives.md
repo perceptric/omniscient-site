@@ -281,7 +281,7 @@ You keep a foot in Gmail with its add-on, a side panel where you can add contact
 
 #### Price and plans
 
-[Pipedrive's pricing page](https://www.pipedrive.com/en/pricing) wouldn't load for us, so check it there. The plans are Lite, Growth, Premium and Ultimate, with a 14-day trial.
+See [Pipedrive's pricing](https://www.pipedrive.com/en/pricing). The plans are Lite, Growth, Premium and Ultimate, with a 14-day trial.
 
 ### 9. Nutshell
 

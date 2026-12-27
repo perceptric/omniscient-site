@@ -60,7 +60,7 @@ Here's the agency's monthly bill on the first plan in each tool that has both de
 
 ![Monthly cost for five people: Clarify Starter $40, Twenty Pro $45, HubSpot Starter $100, Salesflare Growth $145, Nimble $149.50, Attio Plus $180, Capsule Growth $180, Omniscient Basic $195 before leads, folk Premium $240, Streak Pro $245, Copper Professional $295 and Affinity Essential $833](five-people-2027.svg "Five people. Billed yearly, except HubSpot's monthly list price")
 
-Clarify's free plan has deals too, but its LinkedIn connection starts on Starter, and folk people will want that. Two tools are missing: Pipedrive's price page wouldn't load for us, and Dex has no deals.
+Clarify's free plan has deals too, but its LinkedIn connection starts on Starter, and folk people will want that. Two tools are missing: Pipedrive, whose prices you'll find on its own page, and Dex, which has no deals.
 
 Look at the middle of that chart. Six tools sit between $100 and $200, so price won't choose for you. What you do all day will.
 
@@ -285,7 +285,7 @@ But it's the opposite of folk in one way that matters. Somebody with no open dea
 
 #### Price and plans
 
-Lite, Growth, Premium and Ultimate. [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing) for today's figures, because the page didn't load for us. The trial is 14 days with no card.
+Lite, Growth, Premium and Ultimate. [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing) for today's figures. The trial is 14 days with no card.
 
 ### 8. HubSpot
 

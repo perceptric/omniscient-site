@@ -225,7 +225,7 @@ Start on Growth. That's where email sync and automations begin. On Lite you'd ha
 
 #### Price and plans
 
-Lite, Growth, Premium and Ultimate, with a 14-day trial. The prices didn't load for us, so [check Pipedrive's page](https://www.pipedrive.com/en/pricing).
+Lite, Growth, Premium and Ultimate, with a 14-day trial. See [Pipedrive's pricing](https://www.pipedrive.com/en/pricing).
 
 ### 7. Freshsales
 
@@ -295,7 +295,7 @@ The price you pay is order. Capsule is tidy. Zoho is a hardware shop: it has the
 #### Price and plans
 
 - **Free:** $0 for 3 users and 5,000 records
-- **Paid:** US prices didn't load for us, so [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- **Paid:** [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
 
 ## If you're tired of typing
 

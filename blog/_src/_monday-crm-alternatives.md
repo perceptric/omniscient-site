@@ -113,7 +113,7 @@ For the translation agency, that's the easiest swap on this list to explain to t
 
 #### Pricing
 
-Lite, Growth, Premium and Ultimate. Its price page didn't load for us, so [look there](https://www.pipedrive.com/en/pricing). The trial is 14 days.
+Lite, Growth, Premium and Ultimate. See [Pipedrive's pricing](https://www.pipedrive.com/en/pricing). The trial is 14 days.
 
 ### 3. Attio
 

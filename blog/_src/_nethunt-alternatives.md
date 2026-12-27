@@ -216,7 +216,7 @@ For a wine importer who wants "email on Monday, WhatsApp on Wednesday, call on F
 #### Price and plans
 
 - **Free:** $0 for 3 users
-- **Paid:** US prices didn't load for us, so [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- **Paid:** [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
 
 ### 8. Freshsales
 

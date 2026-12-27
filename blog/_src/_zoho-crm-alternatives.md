@@ -84,7 +84,7 @@ Ask your reps to show you their real pipeline. If it opens in Excel, look at [Pi
 
 **What you give up:** depth. Your 40 Zoho workflows need to become 50 or fewer automations for the whole company on Growth. Probably healthy.
 
-**Cost for six:** I couldn't load the price page, so [check it here](https://www.pipedrive.com/en/pricing). Our [Pipedrive review](/blog/pipedrive-review/) goes through the plans.
+**Cost for six:** see [Pipedrive's pricing](https://www.pipedrive.com/en/pricing). Our [Pipedrive review](/blog/pipedrive-review/) goes through the plans.
 
 ### 3. Nutshell: for the ones scared of the move itself
 

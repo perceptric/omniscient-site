@@ -163,7 +163,7 @@ Some people try an AI CRM and find out they liked moving the cards. No shame in 
 
 **Mind this:** nothing much fills in on its own. You log the notes, or they aren't there.
 
-**Price for four:** we couldn't open its price page, so [check there](https://www.pipedrive.com/en/pricing).
+**Price for four:** see [Pipedrive's pricing](https://www.pipedrive.com/en/pricing).
 
 ### 10. Twenty
 

@@ -153,7 +153,7 @@ It's a sales tool through and through. The people in your account who aren't dea
 
 #### Price and plans
 
-Four plans: Lite, Growth, Premium and Ultimate. We couldn't load its price page, so check [Pipedrive's pricing](https://www.pipedrive.com/en/pricing) for today's figures. Trial of 14 days, no card.
+Four plans: Lite, Growth, Premium and Ultimate. See [Pipedrive's pricing](https://www.pipedrive.com/en/pricing) for today's figures. Trial of 14 days, no card.
 
 ### 5. HubSpot
 

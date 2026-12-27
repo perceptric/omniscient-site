@@ -149,7 +149,7 @@ You also get forecasts and email cadences on Standard, and a free plan for 3 peo
 #### Price and plans
 
 - **Free:** $0 for 3 users and 5,000 records
-- **Paid plans:** US prices didn't load for us, so [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- **Paid plans:** [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
 
 ### 4. folk
 

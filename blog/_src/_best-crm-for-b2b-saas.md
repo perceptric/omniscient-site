@@ -161,7 +161,7 @@ Pipedrive does one SaaS thing nicely. Add your plan to a deal as a recurring pro
 
 **Watch out for:** recurring products, email sync and automations all start on Growth, the second plan. Growth holds 5,000 leads and deals per person, closed ones included.
 
-**Price:** its [pricing page](https://www.pipedrive.com/en/pricing) doesn't open for automated readers, so check it there. The 14-day trial needs no card.
+**Price:** see [Pipedrive's pricing](https://www.pipedrive.com/en/pricing). The 14-day trial needs no card.
 
 ### 6. Day AI
 

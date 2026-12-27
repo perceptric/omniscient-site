@@ -268,7 +268,7 @@ It isn't cheap. The free version has email tracking and small mail merges, but n
 
 If you have sticky notes on a wall, Pipedrive is that wall. Each deal is a card, you drag it along, and it's obvious which column is getting crowded. You'll understand it before your coffee's ready.
 
-The entry plan has a gap that matters for one person: Lite doesn't sync your email. You'd be copying messages in by hand. Email sync and automations start on Growth, so that's the plan to price. We can't quote it, because Pipedrive's pricing page turns away automated readers.
+The entry plan has a gap that matters for one person: Lite doesn't sync your email. You'd be copying messages in by hand. Email sync and automations start on Growth, so that's the plan to price.
 
 **Pros:**
 
