@@ -19,7 +19,7 @@ Not for everyone. DocuSign can check identities, bulk-send, collect payments and
 
 ## Count Your Contracts First
 
-DocuSign calls each thing you send an envelope. On its [eSignature page](https://www.docusign.com/products/electronic-signature), read in December 2026, Personal is $11 a month for 5 envelopes a month. Standard is $30 per user a month and Business Pro is $45, and both of those come with 100 envelopes per user *per year*.
+DocuSign calls each thing you send an envelope. On its [eSignature page](https://www.docusign.com/products/electronic-signature), read in December 2026, Personal is $11 a month for 5 envelopes a month. Standard is $30 per user a month and Business Pro is $45, and both of those come with 100 envelopes per user *per year*. Those are the prices for a year's commitment paid monthly.
 
 Say you own a commercial cleaning company. You and your office manager send about 15 service contracts a month. That's 180 a year.
 
