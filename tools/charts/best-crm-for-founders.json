@@ -102,5 +102,65 @@
    }
   ],
   "foot": "Do not track list: people at the emails and domains you add never sync from your inbox. From Omniscient's inbox settings. Only an inbox's owner can change its rule."
+ },
+ {
+  "file": "one-seat-2027.svg",
+  "svgTitle": "What one person pays for follow-ups that send themselves",
+  "desc": "A month for one person: Clarify Free $0, 1 campaign; Omniscient Basic $39; folk Premium $48; Salesflare Pro $49; Day AI Professional $60; Close Growth $99; Attio Pro $100; HubSpot Professional From $100. HubSpot adds $1,500 once for onboarding. Omniscient is before leads.",
+  "type": "bars",
+  "label": "One person, per month",
+  "title": "The price of follow-ups that send themselves",
+  "rows": [
+   {
+    "label": "Clarify Free",
+    "logo": "clarify.ai",
+    "value": 0,
+    "display": "$0"
+   },
+   {
+    "label": "Omniscient Basic",
+    "logo": "tryomniscient.com",
+    "value": 39,
+    "display": "$39",
+    "hero": true
+   },
+   {
+    "label": "folk Premium",
+    "logo": "folk.app",
+    "value": 48,
+    "display": "$48"
+   },
+   {
+    "label": "Salesflare Pro",
+    "logo": "salesflare.com",
+    "value": 49,
+    "display": "$49"
+   },
+   {
+    "label": "Day AI Professional",
+    "logo": "day.ai",
+    "value": 60,
+    "display": "$60"
+   },
+   {
+    "label": "Close Growth",
+    "logo": "close.com",
+    "value": 99,
+    "display": "$99"
+   },
+   {
+    "label": "Attio Pro",
+    "logo": "attio.com",
+    "value": 100,
+    "display": "$100"
+   },
+   {
+    "label": "HubSpot Professional",
+    "logo": "hubspot.com",
+    "value": 100,
+    "display": "From $100"
+   }
+  ],
+  "foot": "Yearly billing where offered. Clarify Free runs 1 campaign at a time. HubSpot adds $1,500 once. Omniscient is before leads."
  }
 ]
