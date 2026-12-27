@@ -1,0 +1,67 @@
+{
+  "evidence_scope": "Definition checked against Cognism's pipeline guide; tryomniscient.com/product/workflows; all numbers are worked examples",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "A sales funnel shows the narrowing of potential buyers at each stage of the purchasing process",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/sales-pipeline"
+    },
+    {
+      "id": "example",
+      "claim": "4,000 visits, 120 leads, 48 conversations, 24 offers and 6 customers in one month",
+      "status": "example",
+      "evidence": "Sample numbers, worded as 'say you sell'"
+    },
+    {
+      "id": "rates",
+      "claim": "120/4,000 = 3%, 48/120 = 40%, 24/48 = 50%, 6/24 = 25%, 6/4,000 = 0.15%",
+      "status": "math",
+      "evidence": "Later number divided by earlier number"
+    },
+    {
+      "id": "visits33",
+      "claim": "4,000 visits are 33 times the 120 leads",
+      "status": "math",
+      "evidence": "4,000 / 120 = 33.3"
+    },
+    {
+      "id": "double",
+      "claim": "8,000 visits gives 240 leads, 96 conversations, 48 offers, 12 customers",
+      "status": "math",
+      "evidence": "8,000 x 3%, x 40%, x 50%, x 25%"
+    },
+    {
+      "id": "callback",
+      "claim": "At 60%, 72 conversations, 36 offers, 9 customers",
+      "status": "math",
+      "evidence": "120 x 60%, x 50%, x 25%"
+    },
+    {
+      "id": "offers",
+      "claim": "At 33%, 8 of 24 offers",
+      "status": "math",
+      "evidence": "24 / 3 = 8"
+    },
+    {
+      "id": "nocall",
+      "claim": "72 leads never had a conversation",
+      "status": "math",
+      "evidence": "120 - 48 = 72"
+    },
+    {
+      "id": "small",
+      "claim": "1 of 4 offers is 25%, 2 of 4 is 50%; wait for about 20",
+      "status": "math",
+      "evidence": "1/4 and 2/4"
+    },
+    {
+      "id": "omniscient-routing",
+      "claim": "A workflow can set the owner of a new lead, alert them in Slack and send the first email",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/workflows/"
+    }
+  ]
+}

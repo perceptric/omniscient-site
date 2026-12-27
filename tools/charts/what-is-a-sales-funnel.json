@@ -1,0 +1,2 @@
+[{"file":"funnel.svg","type":"bars","label":"Sales funnel example","title":"4,000 visits, 6 customers","desc":"4,000 visits, 120 leads, 48 conversations, 24 offers, 6 customers. The bars after the first are drawn against the 120 leads.","max":120,"foot":"Bars are drawn against the 120 leads. Visits would be 33 times as long.","rows":[
+{"label":"Leads","value":120,"display":"120"},{"label":"Conversations","value":48,"display":"48","hero":true},{"label":"Offers","value":24,"display":"24"},{"label":"Customers","value":6,"display":"6"}]}]
