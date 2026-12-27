@@ -227,7 +227,7 @@ If nobody makes you use Salesforce, pick something smaller.
 
 - One-way contacts
 - Wants an administrator
-- Dear for three once you need the good plan
+- The cheapest plan has no API, so ask if Quo can connect to it
 
 **Pricing (per user):**
 
