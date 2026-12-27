@@ -1,0 +1,4 @@
+[{"file":"routes.svg","svgTitle":"Three ways to get call notes into a CRM","desc":"Copy the summary yourself, use a notetaker app that sends notes to the CRM, or use a CRM that reads the transcript itself.","type":"cards","label":"From call to CRM","title":"Three routes from the same transcript","cols":3,"items":[
+{"icon":"pencil","name":"Copy it yourself","text":"Paste the meeting app's summary onto the deal","tag":"A few calls a month"},
+{"icon":"mic","name":"Notetaker app","text":"It writes the note and sends it to your CRM","tag":"You love your CRM"},
+{"icon":"database","name":"The CRM does it","text":"It reads the call and files the note on the deal","tag":"One tool for both","hero":true}]}]
