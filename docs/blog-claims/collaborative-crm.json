@@ -1,0 +1,8 @@
+{"evidence_scope":"HubSpot, Salesforce, Streak and Zoho pages, tryomniscient.com/pricing, /product/email-sync and /product/whatsapp, and a sample freight forwarder","checked":"2026-12-27","claims":[
+{"id":"omniscient","claim":"From $39 per seat a month billed annually; emails, meetings and WhatsApp chats saved on the customer; email privacy per person; free teammate seats from Pro; not a help desk","status":"supported","evidence":"https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/email-sync/"},
+{"id":"hubspot","claim":"Mentions in notes and comments notify a colleague, on all products and plans; free plan","status":"supported","evidence":"https://knowledge.hubspot.com/records/mention-a-user-on-a-record and https://www.hubspot.com/pricing/sales"},
+{"id":"salesforce","claim":"Salesforce from $25 per user a month; Slack and Salesforce work together, records updated through conversation","status":"supported","evidence":"https://www.salesforce.com/sales/pricing/ and https://www.salesforce.com/slack/"},
+{"id":"streak","claim":"CRM inside Gmail with pipelines and team-wide email logging","status":"supported","evidence":"https://www.streak.com/"},
+{"id":"zoho","claim":"Portals for customers, partners and vendors with controlled access","status":"supported","evidence":"https://www.zoho.com/crm/customization/portals.html"},
+{"id":"count","claim":"5 tools, four agreements, three types","status":"math","evidence":"Counted on the page"},
+{"id":"example","claim":"Freight forwarder with 24 people: 6 sales, 11 operations, 4 service, 3 finance; two containers a month; invoice 12 days late","status":"example","evidence":"Sample company worded as 'say you're a freight forwarder'; 6+11+4+3 = 24"}]}
