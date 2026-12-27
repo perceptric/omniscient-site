@@ -1,0 +1,4 @@
+[{"file":"rentals.svg","type":"bars","label":"May to September","title":"Rentals per bike per week","desc":"Lake hotel 5.2, old town hotel 4.5, airport hotel 1.5.","rows":[
+{"label":"Lake hotel","value":5.2,"display":"5.2","hero":true},
+{"label":"Old town hotel","value":4.5,"display":"4.5"},
+{"label":"Airport hotel","value":1.5,"display":"1.5"}]}]

@@ -1,0 +1,55 @@
+{
+  "evidence_scope": "Craft advice and a worked example; Google and Microsoft help pages; Omniscient product pages",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "c1",
+      "claim": "E-bike rental to six hotels, ten (10) bikes each; rentals per bike per week 5.2, 4.5 and 1.5; $25 a day for guests; $70 per bike a month; a 40-room hotel; Thursday, 45 minutes; March 4, March 11, Apr 2, Apr 15; at most 30 words a slide; the deck with 30 logos",
+      "status": "example",
+      "evidence": "Sample situation worded as 'say you rent out'"
+    },
+    {
+      "id": "c2",
+      "claim": "10 x 4.5 x $25 = $1,125; x 22 weeks = $24,750; 10 x $70 x 5 = $3,500; $24,750 - $3,500 = $21,250; with $20 a day: 10 x 4.5 x 20 x 22 = $19,800",
+      "status": "math",
+      "evidence": "sums"
+    },
+    {
+      "id": "c3",
+      "claim": "Gemini in Google Slides makes a full presentation with an eligible Workspace or Google AI plan: Presentation in the start screen, Add sources, Match presentation style, a plan you edit and approve; desktop and English only",
+      "status": "supported",
+      "evidence": "https://support.google.com/docs/answer/17111393"
+    },
+    {
+      "id": "c4",
+      "claim": "Copilot in PowerPoint: icon at the bottom right, describe the presentation, answers about audience and length; Word styles; start from your template; depends on the Microsoft 365 subscription",
+      "status": "supported",
+      "evidence": "https://support.microsoft.com/en-us/powerpoint/copilot/create-a-new-presentation-with-copilot-in-powerpoint"
+    },
+    {
+      "id": "c5",
+      "claim": "Lists from Ask can be exported to CSV",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/"
+    },
+    {
+      "id": "omniscient-timeline",
+      "claim": "Emails, meetings, calls and WhatsApp chats land on the account's timeline",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/calls-email-intelligence/"
+    },
+    {
+      "id": "omniscient-ask",
+      "claim": "You can ask Omniscient about any deal or account in plain words, get a list of deals, and see the quote and date behind an answer",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/"
+    },
+    {
+      "id": "omniscient-brief",
+      "claim": "Omniscient writes a one-page brief before each customer meeting: who's coming, what they said last time, what's still open",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    }
+  ]
+}
