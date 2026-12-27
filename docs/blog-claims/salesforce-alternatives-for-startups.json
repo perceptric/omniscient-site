@@ -2,6 +2,12 @@
  "evidence_scope": "Vendor pricing, product and startup pages opened December 27, 2026; docs/blog-prices.md and docs/blog-tool-facts.md for HubSpot onboarding fees and some plan limits",
  "checked": "2026-12-27",
  "claims": [
+    {
+      "id": "hubspot-startup-years",
+      "claim": "HubSpot for Startups: 90% off year one, 50% year two, 25% year three; raised pre-seed, seed or Series A, not Series B; approved partner or verified venture funding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/startups/about"
+    },
   {
    "id": "sf",
    "claim": "Salesforce: Free Suite; Starter $25 a user a month, monthly or yearly, with lead, account, contact and opportunity management and email sync, no forecast; quotes and forecast from Pro Suite at $100 billed yearly; 5 flows per org; API $25 a user on Pro Suite",

@@ -69,7 +69,7 @@ Notice how close it all is. Between the cheapest and Salesforce there's $3,444 o
 This is where a startup really saves:
 
 - **Attio** takes 80% off the first year of Pro and 30% off the second, for venture-backed startups with up to 10 seats. The $6,888 above becomes about $1,378. Apply within 90 days of creating your workspace.
-- **HubSpot** takes 90% off the first year for Seed and Series A startups it accepts. Ask what year two costs before you say yes, because by then you'll have moved in.
+- **HubSpot** takes [90% off year one, 50% off year two and 25% off year three](https://www.hubspot.com/startups/about) for startups it accepts, from pre-seed to Series A. You need verified venture funding or one of its partners behind you. Work out year four before you say yes, because by then you'll have moved in.
 - **Zoho** gives credits to startups that come through one of its partner incubators.
 
 ## The 13 tools
@@ -451,7 +451,7 @@ A: Starter is $25 a user a month. Quotes and a forecast begin on Pro Suite, at $
 Q: Can I cancel Salesforce in the middle of a contract?
 A: Plan on paying to the end of the term. The standard agreement renews for a year unless you give written notice at least 30 days before it ends, so check your order form for the date.
 Q: Does Attio or HubSpot give startups a discount?
-A: Both do. Attio takes 80% off the first year of Pro for venture-backed startups with up to 10 seats. HubSpot takes 90% off the first year for Seed and Series A startups it accepts.
+A: Both do. Attio takes 80% off the first year of Pro for venture-backed startups with up to 10 seats. HubSpot takes 90% off the first year, 50% off the second and 25% off the third for funded startups it accepts.
 ```
 
 ```cta
