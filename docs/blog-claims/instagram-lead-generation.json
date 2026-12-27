@@ -1,0 +1,13 @@
+{
+  "evidence_scope": "HubSpot help, Kommo, Instagram help page title and description, tryomniscient.com, opened December 27, 2026. Instagram's step-by-step pages didn't load their text, so no Instagram steps are given.",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "account", "claim": "Professional accounts give access to business tools and controls", "status": "supported", "evidence": "https://help.instagram.com/502981923235522"},
+    {"id": "hubspot", "claim": "Create lead ads with a Meta form from HubSpot; form can't be edited after creating; ads can appear on Facebook and Instagram", "status": "supported", "evidence": "https://knowledge.hubspot.com/ads/create-facebook-and-linkedin-lead-ads-in-hubspot"},
+    {"id": "kommo", "claim": "Kommo's inbox takes Instagram chats", "status": "supported", "evidence": "https://www.kommo.com/unified-inbox/"},
+    {"id": "omniscient", "claim": "Instagram lead ads come in as inbound leads; workflow sets owner, Slack alert, first email", "status": "supported", "evidence": "https://tryomniscient.com/integrations/ and https://tryomniscient.com/product/workflows/"},
+    {"id": "math", "claim": "200 / 40 forms = 5; 200 / 2 orders = 100; 30+20+10+30+30 = 120 minutes, two hours", "status": "math", "evidence": "Division and sum"},
+    {"id": "example", "claim": "Inês the potter: 9,400 followers, 120 plates, 40 pieces, 5 weeks, 30 plates, 22 restaurants, 9 samples, 1,800 first order, 24 cm, 28 cm, 80 plates, 60 plates, 300 restaurants, 500 and 10,000 followers, 20 followers", "status": "example", "evidence": "Sample business"}
+  ]
+}
