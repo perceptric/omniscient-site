@@ -1,0 +1,90 @@
+{
+  "evidence_scope": "Product and pricing pages of Affinity, Claude, ZoomInfo, Clay, Fireflies, Zapier, ChatGPT and Omniscient, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "affinity-plans",
+      "claim": "Essential $2,000 a user a year, Scale $2,300, Advanced $2,700, billed yearly, with a contract minimum. Notetaker and AI chat from Scale",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing"
+    },
+    {
+      "id": "claude-plans",
+      "claim": "Free; Pro $17 a month with a yearly payment of $200 or $20 monthly; Max from $100",
+      "status": "supported",
+      "evidence": "https://claude.com/pricing"
+    },
+    {
+      "id": "zoominfo-plans",
+      "claim": "Packages start at $3K ($3,000) a year; free trial; pay once per record and updates are free for 12 months; Copilot ranks accounts, finds buying committees, drafts emails; Chorus conversation intelligence",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/pricing and https://www.zoominfo.com/copilot"
+    },
+    {
+      "id": "clay-plans",
+      "claim": "Free with up to 200 rows a table, Launch from $185 a month, Growth from $495 a month with CRM sync, Enterprise custom; unlimited seats; 150+ data partners; Claygent agents with a reasoning trace; unused credits; Data Credits and Actions",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing and https://www.clay.com/claygent"
+    },
+    {
+      "id": "fireflies-plans",
+      "claim": "Free $0; Pro $10 a seat billed yearly or $18 monthly with unlimited transcription; Business $19 or $29 with video recording and unlimited storage; Enterprise $39 yearly",
+      "status": "supported",
+      "evidence": "https://fireflies.ai/pricing"
+    },
+    {
+      "id": "chatgpt-plans",
+      "claim": "Free with unlimited everyday text messages and limits on tools, may show ads in some countries; Plus $20 a month with higher limits",
+      "status": "supported",
+      "evidence": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus and https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq"
+    },
+    {
+      "id": "zapier-plans",
+      "claim": "Free 100 tasks a month; Professional from $19.99 a month billed yearly with 750 tasks; Team $69 with 2,000 tasks; 10,000+ apps",
+      "status": "supported",
+      "evidence": "https://zapier.com/pricing"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "aff2",
+      "claim": "Built for private capital, relationship scoring, deal-level privacy, Ascend agents that sum up CIMs and prepare meetings; Scale adds AI Chat and Ascend",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/industries/private-equity and https://www.affinity.co/product/affinity-pricing"
+    },
+    {
+      "id": "cla3",
+      "claim": "Works in Excel, Word and PowerPoint, builds and updates models",
+      "status": "supported",
+      "evidence": "https://claude.com/claude-for-microsoft-365"
+    },
+    {
+      "id": "zoo3",
+      "claim": "From $3,000 a year",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/pricing"
+    },
+    {
+      "id": "fir4",
+      "claim": "100+ languages, questions across calls",
+      "status": "supported",
+      "evidence": "https://fireflies.ai/pricing"
+    },
+    {
+      "id": "own",
+      "claim": "Finds companies from a description, checked emails, facts with quotes, follow-ups by date",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/prospecting/"
+    },
+    {
+      "id": "example",
+      "claim": "The hinge man, 63, 34 years, forty letters a year, 1,900 pages in nine days, 300 people, 2023, founded before 2000",
+      "status": "example",
+      "evidence": "the example deal"
+    }
+  ]
+}
