@@ -1,0 +1,17 @@
+{
+  "evidence_scope": "business.linkedin.com and LinkedIn Help pages opened on Dec 27, 2026; tryomniscient.com product pages",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "pages", "claim": "Complete Pages get 30% more weekly views; weekly posting 2x engagement; images 2x comments; video 5x engagement; For Business, Create a Company Page; free", "status": "supported", "evidence": "https://business.linkedin.com/advertise/linkedin-pages"},
+    {"id": "auction", "claim": "Ads are sold by auction and the charge depends on the objective, such as website clicks", "status": "supported", "evidence": "https://business.linkedin.com/advertise/ads/pricing"},
+    {"id": "size", "claim": "Minimum audience 300 members, 50,000 or more suggested for single image ads", "status": "supported", "evidence": "https://business.linkedin.com/advertise/ads/audience"},
+    {"id": "boost", "claim": "Boosting turns a post from the Page into a paid promotion with a chosen audience", "status": "supported", "evidence": "https://business.linkedin.com/advertise/ads/boosting"},
+    {"id": "forms", "claim": "Lead Gen Forms come prefilled; LinkedIn suggests 3 to 4 fields", "status": "supported", "evidence": "https://www.linkedin.com/help/lms/answer/a421181"},
+    {"id": "tag", "claim": "Insight Tag is needed for website retargeting", "status": "supported", "evidence": "https://www.linkedin.com/help/lms/answer/a418880"},
+    {"id": "analytics", "claim": "Analytics with Content, Visitors and Followers", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a565590"},
+    {"id": "followers", "claim": "Follower demographics by location, seniority, job function, industry and company size", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a570460"},
+    {"id": "omniscient", "claim": "Emails and calls land on the deal; ask in plain words about deals", "status": "supported", "evidence": "https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/product/email-sync/"},
+    {"id": "example", "claim": "Nadia's freezer company: forty people, six hours a week (2+1+1.5+0.5+1), 20 posts in 90 days, 8 posts and 20 comments, weeks 1 to 7, 8 to 11 and 12, followers 410 to 690, research followers 95 to 260, 7 requests, 3 deals, 1 order; 40 jobs; 3 AM call", "status": "example", "evidence": "Sample company and plan"}
+  ]
+}
