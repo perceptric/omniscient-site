@@ -1,0 +1,15 @@
+{
+  "evidence_scope": "HubSpot, Pipedrive and Zapier pages and tryomniscient.com, opened December 27, 2026. WhatsApp's help articles showed only their titles.",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "omniscient", "claim": "Business number only, sign in with Meta, one number for the team, matched by phone number, reply from the record, new number becomes a person, templates after 24 hours, everyone can see; no calls", "status": "supported", "evidence": "https://tryomniscient.com/product/whatsapp/"},
+    {"id": "hubspot", "claim": "Marketing or Service Hub Professional or Enterprise; steps; messages leave the app; no history; Unknown visitor; 24-hour sessions; personal accounts can't connect", "status": "supported", "evidence": "https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox"},
+    {"id": "pipedrive-setup", "claim": "Beta, Growth plan and up, global admin, setup steps, works with the WhatsApp Business app, 180 days of messages and 14 days of media", "status": "supported", "evidence": "https://support.pipedrive.com/en/article/whatsapp-integration-setup"},
+    {"id": "pipedrive", "claim": "Linked by phone number and to open deals; Meta charges per message delivered, by market and category; 24-hour rule and templates", "status": "supported", "evidence": "https://support.pipedrive.com/en/article/whatsapp-integration"},
+    {"id": "zapier", "claim": "WhatsApp Business trigger when a customer sends a message; can send within 24 hours; API doesn't expose message history", "status": "supported", "evidence": "https://zapier.com/apps/whatsapp-business/integrations"},
+    {"id": "export", "claim": "WhatsApp help center page titled How to export your chat history", "status": "supported", "evidence": "https://faq.whatsapp.com/1180414079177245"},
+    {"id": "date", "claim": "Read on December 27, 2026", "status": "supported", "evidence": "https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox and the pages above, opened December 27, 2026"},
+    {"id": "example", "claim": "Noor's flower import, 06 1234 5678 and +31 6 1234 5678, left in 2022, ten or fifty chats", "status": "example", "evidence": "Sample business"}
+  ]
+}
