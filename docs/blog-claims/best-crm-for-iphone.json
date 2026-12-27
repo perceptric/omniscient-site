@@ -1,0 +1,114 @@
+{
+  "evidence_scope": "App Store pages of HubSpot, Pipedrive, Zoho CRM, Nutshell, folk, Attio and Copper, and the pricing pages of the CRMs, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "pipedrive-plans",
+      "claim": "14-day trial, no card. Email sync and automations start on Growth (50 automations a company). Leads and deals a seat: 2,500 on Lite, 5,000 on Growth. AI email writing on Premium. LeadBooster included from Premium. No limit on contacts",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "hubspot-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "nutshell-plans",
+      "claim": "Foundation $13 a user billed yearly or $19 monthly, Growth $25 or $32, Pro $42 or $49, Business $59 or $67, Enterprise $79 or $89. 100 open leads on Foundation. Sales automation from Pro. 1,000 marketing contacts cost $25 a month. 14-day trial, no card. Free live support",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "folk-plans",
+      "claim": "Standard $24 a user billed yearly or $30 monthly, Premium $48 or $60, Enterprise from $80. 14-day trial, no card. Sequences, deals, API and Zapier start on Premium. Standard shows the last 30 interactions per contact",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "zoho-plans",
+      "claim": "Free ($0) for up to 3 users and 5,000 records. Cadences and forecasting from Standard. Zoho's AI agents and call transcription from Professional. 10 custom fields a module on Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "copper-plans",
+      "claim": "Basic $23 a seat billed yearly or $29 monthly, Professional $59 or $69, Business $99 or $134. 2,500 contacts on Basic, 15,000 on Professional. Sales tracking, workflows, bulk email, reports and API start on Professional; email series on Business. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing and https://support.copper.com/en/articles/9533612-working-with-new-pipelines"
+    },
+    {
+      "id": "attio-plans",
+      "claim": "Free plan is $0. Free up to 3 users. Plus $40 a month with 1 seat then $35 a seat billed yearly ($50 then $44 monthly), up to 10 seats. Pro $100 with 1 seat then $79 a seat billed yearly ($125 then $99 monthly). Ultra $1,000 with 5 seats. Sequences and call recording start on Pro. 14-day Pro trial. MCP on every plan",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "ios-pd",
+      "claim": "iOS 18.6 or later, iPhone and iPad, map, voice notes, offline syncing",
+      "status": "supported",
+      "evidence": "https://apps.apple.com/us/app/id921456160"
+    },
+    {
+      "id": "ios-hs",
+      "claim": "4.7 stars, about 16,000 ratings (shown as 16K), iOS 17, iPhone and iPad",
+      "status": "supported",
+      "evidence": "https://apps.apple.com/us/app/id1107711722"
+    },
+    {
+      "id": "ios-nut",
+      "claim": "3.3 stars from 94 ratings, iOS 16.4; iPad app announced Nov 9; email, call and text in the app from December; voice notes and card scan",
+      "status": "supported",
+      "evidence": "https://apps.apple.com/us/app/id337938121"
+    },
+    {
+      "id": "ios-folk",
+      "claim": "iPhone only, iOS 16.4; card scan with AI, voice notes",
+      "status": "supported",
+      "evidence": "https://apps.apple.com/us/app/id6761423430"
+    },
+    {
+      "id": "ios-zoho",
+      "claim": "iOS 16, iPhone and iPad; check-in, caller ID, offline, voice notes",
+      "status": "supported",
+      "evidence": "https://apps.apple.com/us/app/id444908810"
+    },
+    {
+      "id": "ios-copper",
+      "claim": "4.7 stars, iOS 15, iPad; offline support for key areas since Sep 29; card scan",
+      "status": "supported",
+      "evidence": "https://apps.apple.com/us/app/id941438829"
+    },
+    {
+      "id": "ios-attio",
+      "claim": "iPhone only, iOS 26, 3.5 stars from 30 ratings; Ask Attio by voice",
+      "status": "supported",
+      "evidence": "https://apps.apple.com/us/app/id1511545395"
+    },
+    {
+      "id": "copper-p",
+      "claim": "Pipelines and sales tracking start on Professional",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "four",
+      "claim": "4 x $20 = $80; 4 x $13 = $52; 4 x $24 = $96; 4 x $23 = $92; $40 + 3 x $35 = $145; 4 x $39 = $156",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example",
+      "claim": "Gianna, six restaurants a day, twenty cards, Lucio's",
+      "status": "example",
+      "evidence": "a team of four selling wine, used as the example"
+    }
+  ]
+}
