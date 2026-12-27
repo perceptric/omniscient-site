@@ -1,0 +1,43 @@
+{
+  "evidence_scope": "Facts about the book checked against Salesforce Canada's Challenger article; tryomniscient.com ask-ai and meetings pages; the laundry pitch is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "book",
+      "claim": "Matthew Dixon and Brent Adamson of the Corporate Executive Board surveyed 6,000 B2B sales reps for The Challenger Sale",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/ca/blog/challenger-sales-model/"
+    },
+    {
+      "id": "profiles",
+      "claim": "Five profiles: Hard Worker, Lone Wolf, Relationship Builder, Problem Solver, Challenger; Relationship Builder least successful; 40 per cent (40%) of high performers were Challengers, 50 per cent (50%) in complex sales",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/ca/blog/challenger-sales-model/"
+    },
+    {
+      "id": "threet",
+      "claim": "Challengers teach, tailor and take control",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/ca/blog/challenger-sales-model/"
+    },
+    {
+      "id": "tuesday",
+      "claim": "40% on Tuesday less a quarter of it (10 points) = 30%",
+      "status": "math",
+      "evidence": "Sample pitch"
+    },
+    {
+      "id": "fifty",
+      "claim": "50 conversations with laundries",
+      "status": "example",
+      "evidence": "Sample case"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Ask across calls and emails, with quotes; briefs before meetings",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/product/meetings/"
+    }
+  ]
+}
