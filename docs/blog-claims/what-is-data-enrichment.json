@@ -1,0 +1,37 @@
+{
+  "evidence_scope": "Definition checked against Cognism's enrichment guides; tryomniscient.com/product/clean-data; Julie Moreau and the 50-record test are worked examples",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "Enrichment adds missing contact, firmographic, technographic and event details to existing records",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/crm-enrichment"
+    },
+    {
+      "id": "example",
+      "claim": "An 85-person company, a 400-person company as a guess, 2,000 contacts, a test of 50 records, top 30 accounts by hand, a size split at 50 people",
+      "status": "example",
+      "evidence": "Sample sizes"
+    },
+    {
+      "id": "test",
+      "claim": "41 of 50 = 82%; 37 of 41 = 90%; 2,000 x 82% = 1,640; about 10% of those, roughly 160, wrong",
+      "status": "math",
+      "evidence": "41/50, 37/41 = 90.2%, 1,640 x 9.8% = 160"
+    },
+    {
+      "id": "gdpr",
+      "claim": "GDPR needs a lawful basis, information to the person and deletion on request",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/gdpr-marketing"
+    },
+    {
+      "id": "omniscient-clean",
+      "claim": "Omniscient fills in emails and company details, merges duplicates with full history, with undo",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/clean-data/"
+    }
+  ]
+}
