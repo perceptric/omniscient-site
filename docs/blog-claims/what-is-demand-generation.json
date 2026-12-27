@@ -1,0 +1,37 @@
+{
+  "evidence_scope": "Definition checked against Cognism's demand generation vs lead generation guide; Google Search Console help; tryomniscient.com pages; the label printer company is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "Demand generation creates awareness and interest in a company's products; lead generation turns attention into leads",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/demand-generation-vs-lead-generation"
+    },
+    {
+      "id": "market",
+      "claim": "2,000 companies / (5 years x 12 = 60 months) = 33 a month; 2,000 - 33 = 1,967",
+      "status": "math",
+      "evidence": "Sample market, worded as 'say'"
+    },
+    {
+      "id": "example",
+      "claim": "Going through your last 20 calls; only 40 possible customers and 40 lunches",
+      "status": "example",
+      "evidence": "Advice and a sample case"
+    },
+    {
+      "id": "omniscient-ask",
+      "claim": "Ask about calls and deals in plain words, answers come with quotes",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/"
+    },
+    {
+      "id": "gsc",
+      "claim": "Search Console shows the queries people use to find a site",
+      "status": "supported",
+      "evidence": "https://support.google.com/webmasters/answer/7576553"
+    }
+  ]
+}
