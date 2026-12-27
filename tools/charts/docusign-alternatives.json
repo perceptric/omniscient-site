@@ -1,0 +1,5 @@
+[{"file":"per-contract.svg","svgTitle":"What one signed contract costs","desc":"Cost per signed contract at 180 contracts a year: DocuSign Standard $4.00, PandaDoc Starter $2.53, Microsoft SharePoint $2.00, Google Workspace $0 extra.","type":"bars","label":"2 senders, 180 contracts a year","title":"What one signed contract costs","rows":[
+{"label":"DocuSign Standard","logo":"docusign.com","value":4,"display":"$4.00"},
+{"label":"PandaDoc Starter","logo":"pandadoc.com","value":2.53,"display":"$2.53"},
+{"label":"Microsoft SharePoint","logo":"microsoft.com","value":2,"display":"$2.00"},
+{"label":"Google Workspace","logo":"workspace.google.com","value":0,"display":"$0 extra","hero":true}]}]
