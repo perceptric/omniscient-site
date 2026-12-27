@@ -1,0 +1,72 @@
+{
+  "evidence_scope": "monaco.com/pricing and Monaco's December 7, 2026 pricing article, tryomniscient.com/pricing, attio.com/pricing and hubspot.com",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "monaco",
+      "claim": "$10,000 upfront buys 1,000,000 credits at one cent each; roughly the first three months for most customers; then monthly usage; nothing pauses; no seats or platform fee; unlimited users and agents; credits don't expire month to month; no commitment beyond $10,000; four usage categories; TAM pre-built, forward-deployed AE, strategy support, live usage breakdown",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "monaco-article",
+      "claim": "Monaco's own comparison with per-seat CRMs; HubSpot Professional onboarding is $1,500; sequences across email and LinkedIn and call recording run in one system",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/blog/monaco-pricing-vs-per-seat-crm"
+    },
+    {
+      "id": "monaco-math",
+      "claim": "1 credit = $0.01, so 100 credits = $1. $10,000 / 3 = $3,333 a month, / 2 = $5,000, / 5 = $2,000. $3,333 x 12 = about $40,000",
+      "status": "math",
+      "evidence": "https://www.monaco.com/pricing"
+    },
+    {
+      "id": "stack",
+      "claim": "The $3,000 a month figure is a comparison point near the $3,333 pace; a team of 30 is an example size",
+      "status": "example",
+      "evidence": "Comparison point based on $10,000 / 3"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Basic $39, Pro $69, Enterprise $339 a seat yearly plus $0.04, $0.03, $0.02 a lead, 50 at a time; 14-day trial with 100 leads, no card",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "omniscient-math",
+      "claim": "5 x 39 = $195 and x 12 = $2,340; 5 x 69 = $345 and x 12 = $4,140; 5 x 339 = $1,695; 1,000 leads x $0.03 x 12 = $360",
+      "status": "math",
+      "evidence": "https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "attio",
+      "claim": "Pro $100 a month with 1 seat, then $79 a seat, billed annually",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-math",
+      "claim": "100 + 4 x 79 = $416, x 12 = $4,992",
+      "status": "math",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Sales Hub Professional starts at $100 a seat a month",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales"
+    },
+    {
+      "id": "hubspot-math",
+      "claim": "5 x 100 x 12 + 1,500 = $7,500; 10 x 100 = $1,000 a month",
+      "status": "math",
+      "evidence": "https://www.hubspot.com/products/sales"
+    },
+    {
+      "id": "date",
+      "claim": "Prices were read on December 27, 2026",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md"
+    }
+  ]
+}
