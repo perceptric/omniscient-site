@@ -1,0 +1,37 @@
+{
+  "evidence_scope": "Definition checked against Salesforce's sales enablement guide; tryomniscient.com meetings and ask-ai pages; the safety floor company is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "Sales enablement gives sellers the onboarding, training, coaching, content, analytics and technology that help them close more deals",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/enablement/what-is-sales-enablement/"
+    },
+    {
+      "id": "example",
+      "claim": "A 30-day plan, 40 slides, 10 recorded calls, 16 weeks down to 11, 15 minutes to prepare a call",
+      "status": "example",
+      "evidence": "Sample cases for a safety floor company"
+    },
+    {
+      "id": "win",
+      "claim": "10 / 50 = 20%; 13 / 50 = 26%; three more",
+      "status": "math",
+      "evidence": "Sample win rates"
+    },
+    {
+      "id": "omniscient-meetings",
+      "claim": "A brief before meetings, notes and next steps after",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "omniscient-ask",
+      "claim": "Ask what was said and see the quote",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/"
+    }
+  ]
+}
