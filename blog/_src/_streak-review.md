@@ -65,13 +65,13 @@ Two rules shape the bill more than the feature list does:
 1. **Everyone is on the same plan.** One person who needs automations moves all four to Pro+.
 2. **There's no cheaper seat for looking.** The bookkeeper who checks what was booked this month costs the same as the person who booked it.
 
-For a team of four, that's fine. For a company where four sell and ten watch, do the sum before the trial, because you'll like the trial.
+For a team of four, that's fine. For a company where four sell and ten watch, do the sum before you start the trial.
 
 ## Streak's AI, and how far the credits go
 
 The AI reads what's in the box: emails, notes, comments, files. It can write a summary, answer a question about the deal and show its sources, prepare a meeting agenda, or fill in fields from the conversation or from the web.
 
-I like that it works on the deal in front of you. "What did Lisbon say about the microphone?" is a question worth having answered.
+The useful part, on paper, is that it works on the deal in front of you. "What did Lisbon say about the microphone?" is a question worth having answered.
 
 It runs on credits, pooled across the team:
 
@@ -131,7 +131,7 @@ Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motio
 
 ## The verdict
 
-Streak has been at this since 2011, and it shows in how well it fits into Gmail. For our four people at the speakers' bureau I'd put Pro on the card, run it for a month, and only move up when somebody can name the automation they're missing.
+Streak has been building inside Gmail since 2011, and everything on its pages follows from that one choice. We haven't used it, so let the trial have the last word. For our four people at the speakers' bureau I'd put Pro on the card, run it for a month, and only move up when somebody can name the automation they're missing.
 
 Do one test in the trial. Take five live deals, put them in a pipeline, and don't tell anybody to update anything. After a week, open it. If the picture is right, you've found your CRM. If it's half right, look at which half, because that's the part of your business that doesn't happen in email.
 
