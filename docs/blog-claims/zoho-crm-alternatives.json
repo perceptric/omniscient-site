@@ -1,0 +1,114 @@
+{
+ "evidence_scope": "Zoho's pricing and edition comparison pages and the pricing pages of the 11 tools (Pipedrive and HubSpot from help centers and our dated price sheet)",
+ "checked": "2026-12-27",
+ "claims": [
+  {
+   "id": "zoho",
+   "claim": "Zoho CRM: free for 3 users and 5,000 records, paid prices linked and not stated; Standard, Professional and Enterprise; monthly or yearly with no contract; 100,000 records, 10 custom fields per module, cadences and forecasting on Standard; Blueprint and AI agents on Professional; 250 mass emails a day on Standard",
+   "status": "supported",
+   "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and https://www.zoho.com/crm/comparison.html"
+  },
+  {
+   "id": "omniscient",
+   "claim": "Omniscient: Basic $39, Pro $69, Enterprise $339 a seat a month billed yearly ($47, $83, $407 monthly), leads from $0.04, 14-day trial with 100 leads and no card; pipeline board, outreach, past and new email sync, custom objects, workflows and MCP on every plan; call notes from Zoom, Meet and Teams transcripts, deal updates with quotes, forecast, asking about deals and free seats for teammates who don't sell on Pro; roles and field permissions and SSO on Enterprise; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn steps wait in To do; no dialer, no bulk newsletters",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/ and the product pages"
+  },
+  {
+   "id": "pipedrive",
+   "claim": "Pipedrive: contacts not limited; email sync, 50 automations, 5 sequences and a forecast view on Growth; AI email writing, LeadBooster and Projects on Premium; 2,500 leads and deals a seat on Lite; 14-day trial without a card",
+   "status": "supported",
+   "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans and docs/blog-tool-facts.md (vendor pages read December 26, 2026)"
+  },
+  {
+   "id": "nutshell",
+   "claim": "Nutshell: Foundation $13, Growth $25, Pro $42, Business $59, Enterprise $79 a user a month billed yearly ($19, $32, $49, $67, $89 monthly); 100 open leads on Foundation; unlimited contacts; free live support, onboarding and data migration; forms, landing pages and AI chatbot on every plan; email marketing $5 for 100 contacts, $12 for 500 and $25 for 1,000; sales automation, meeting scheduler, 5 pipelines and AI lead recaps on Pro; activity reports, quotas and lead assignment rules on Growth; 10, 20 and 40 AI outcomes; two-way texting $16 a user; quotes and invoices $79 a month; phone support and SSO on Enterprise; reports in plain English; 14-day trial, no card",
+   "status": "supported",
+   "evidence": "https://www.nutshell.com/pricing"
+  },
+  {
+   "id": "hubspot",
+   "claim": "HubSpot: free plan for up to 2 users; Starter from $20 a seat; Professional $90 to $100 a seat with $1,500 onboarding; sequences and forecast on Professional; Enterprise from $150 with $3,500 onboarding; free view-only seats on paid plans; seats can't be reduced until renewal; sales and marketing on one database",
+   "status": "supported",
+   "evidence": "https://www.hubspot.com/pricing/sales, docs/blog-prices.md and docs/blog-tool-facts.md (vendor pages read December 26, 2026)"
+  },
+  {
+   "id": "freshsales",
+   "claim": "Freshsales: Growth $9, Pro $39, Enterprise $59 a user a month billed yearly; chat, email and phone, kanban view and basic workflows on Growth; sales sequences, contact scoring, deal insights and territory management on Pro; forecasting insights and custom modules on Enterprise; AI agent $49 per 100 sessions, 500 free once; 14-day trial",
+   "status": "supported",
+   "evidence": "https://www.freshworks.com/crm/pricing/"
+  },
+  {
+   "id": "attio",
+   "claim": "Attio: free for 3 seats; Plus $40 a month with 1 seat then $35 a seat, up to 10 seats; Pro $100 with 1 seat then $79 a seat; Ultra $1,000 a month; billed yearly; records built from email and calendar, Ask Attio, enrichment and workflows on Free; sequences, call intelligence and custom objects on Pro; 50,000 records and 3 objects on Free; MCP on every plan; 80% off year one for venture-backed startups",
+   "status": "supported",
+   "evidence": "https://attio.com/pricing"
+  },
+  {
+   "id": "capsule",
+   "claim": "Capsule: free for 2 users and 250 contacts; Starter $18, Growth $36, Advanced $54, Ultimate $72 a user a month billed yearly ($22, $40, $60, $75 monthly); 30,000 contacts and shared mailbox on Starter; automations, email sync, 5 pipelines, 5 project boards, forecast reports, AI summaries and ChatGPT and Claude connectors on Growth; Xero and QuickBooks; Transpond for campaigns; no setup fee, 14-day trial without a card",
+   "status": "supported",
+   "evidence": "https://capsulecrm.com/pricing/"
+  },
+  {
+   "id": "close",
+   "claim": "Close: Solo $9 for 1 user, Essentials $35, Growth $99, Scale $139 a user a month billed yearly ($19, $49, $109, $149 monthly); calling, email and SMS built in on every plan, usage billed on top; Power Dialer and Workflows on Growth; everyone on one plan; free migration from other CRMs; no free plan, 14-day trial",
+   "status": "supported",
+   "evidence": "https://www.close.com/pricing"
+  },
+  {
+   "id": "monday",
+   "claim": "monday CRM: Basic $12, Standard $17, Pro $28 a seat a month billed yearly ($18, $25, $41 monthly), from 3 seats; 1,000, 10,000 and 100,000 active contacts and deals; 5, 15 and 75 columns a board; 250 and 25,000 automations a month; sequences and mass email on Pro; free viewers; 14-day trial, no card",
+   "status": "supported",
+   "evidence": "https://mondaycrm.ai/pricing"
+  },
+  {
+   "id": "salesforce",
+   "claim": "Salesforce: Free Suite $0; Starter Suite $25 a user a month, monthly or yearly; Pro Suite $100, Core $195 billed yearly; quotes and forecasting from Pro Suite; Flow Builder not on Starter, 5 flows on Pro Suite; Starter trial up to 10 users for 30 days, no card",
+   "status": "supported",
+   "evidence": "https://www.salesforce.com/sales/pricing/"
+  },
+  {
+   "id": "lacrm",
+   "claim": "Less Annoying CRM: $15 a user a month plus tax, everything included, 30-day trial without a card, free phone and email support, unlimited pipelines and custom fields; no built-in AI; bulk email through Mailchimp or Tarvent; emails log going forward for existing contacts",
+   "status": "supported",
+   "evidence": "https://www.lessannoyingcrm.com/pricing and https://www.lessannoyingcrm.com/help/using-ai-with-lacrm"
+  },
+  {
+   "id": "bigin",
+   "claim": "Bigin is Zoho's CRM for small businesses moving from spreadsheets, with a free single-user edition; Zoho CRM data export up to 10 times for free",
+   "status": "supported",
+   "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
+  },
+  {
+   "id": "mondayseats",
+   "claim": "monday CRM seats are sold in steps of 3, 5, 10, 15, 20",
+   "status": "supported",
+   "evidence": "https://mondaycrm.ai/pricing"
+  },
+  {
+   "id": "attioobj",
+   "claim": "Attio Plus allows up to 10 seats; custom objects start on Pro",
+   "status": "supported",
+   "evidence": "https://attio.com/pricing"
+  },
+  {
+   "id": "math",
+   "claim": "Six seats: Omniscient $234 and $414; Nutshell Pro $252; HubSpot $120 and $540; Freshsales $54, $234, $354; Attio Plus $215 and Pro $495; Capsule $108 and $216; Close $210 and $594; monday ten seats $170 and $280; Salesforce $150 and $600; Less Annoying CRM $90",
+   "status": "math",
+   "evidence": "6x39, 6x69, 6x42, 6x20, 6x90, 6x9, 6x39, 6x59, 40+5x35, 100+5x79, 6x18, 6x36, 6x35, 6x99, 10x17, 10x28, 6x25, 6x100, 6x15"
+  },
+  {
+   "id": "count",
+   "claim": "11 tools are written up",
+   "status": "math",
+   "evidence": "Count of the numbered sections"
+  },
+  {
+   "id": "example",
+   "claim": "A dental supplies distributor with six sellers, 1,900 clinics and 40 workflows; import 50 clinics first",
+   "status": "example",
+   "evidence": "Sample team for the math"
+  }
+ ]
+}
