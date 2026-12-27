@@ -1,0 +1,10 @@
+[{"file":"four-agents.svg","svgTitle":"What four people pay a month","desc":"Yearly billing for four people, per month: Calendly Standard $40, NetHunt Basic Plus $136, Omniscient Basic $156 before leads, Streak Pro $196, Salesflare Pro $196, Apollo Basic $196, HubSpot Professional $400 plus onboarding, against Mixmax at $116 to $356.","type":"bars","label":"4 people, billed yearly, per month","title":"What four people pay a month","rows":[
+{"label":"Calendly Standard","logo":"calendly.com","value":40,"display":"$40"},
+{"label":"Mixmax, 100 people","logo":"mixmax.com","value":116,"display":"$116"},
+{"label":"NetHunt Basic Plus","logo":"nethunt.com","value":136,"display":"$136"},
+{"label":"Omniscient Basic","logo":"tryomniscient.com","value":156,"display":"$156","hero":true},
+{"label":"Streak Pro","logo":"streak.com","value":196,"display":"$196"},
+{"label":"Salesflare Pro","logo":"salesflare.com","value":196,"display":"$196"},
+{"label":"Apollo Basic","logo":"apollo.io","value":196,"display":"$196"},
+{"label":"Mixmax, 1,500 people","logo":"mixmax.com","value":356,"display":"$356"},
+{"label":"HubSpot Professional","logo":"hubspot.com","value":400,"display":"$400"}]}]

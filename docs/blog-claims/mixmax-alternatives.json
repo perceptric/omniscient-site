@@ -1,0 +1,84 @@
+{
+ "evidence_scope": "Pricing and help pages of Mixmax and the eight tools",
+ "checked": "2026-12-27",
+ "claims": [
+  {
+   "id": "mixmax",
+   "claim": "50 recipients free with limits; $29 for 100, $89 for 1,500 recipients per user a month billed yearly; add-ons $9 (branding, dialer); in Gmail; polls, scheduling, CRM sync",
+   "status": "supported",
+   "evidence": "https://www.mixmax.com/pricing"
+  },
+  {
+   "id": "gmail",
+   "claim": "Mail merge on Workspace Individual, Business Standard, Business Plus, Enterprise Standard and Plus; 1,500 recipients a day, no monthly limit; spreadsheet",
+   "status": "supported",
+   "evidence": "https://support.google.com/mail/answer/12921167"
+  },
+  {
+   "id": "gcal",
+   "claim": "Appointment schedules and booking pages",
+   "status": "supported",
+   "evidence": "https://support.google.com/calendar/answer/10729749"
+  },
+  {
+   "id": "calendly",
+   "claim": "Free: one event type; Standard $10 a seat a month yearly, unlimited event types",
+   "status": "supported",
+   "evidence": "https://calendly.com/pricing"
+  },
+  {
+   "id": "streak",
+   "claim": "Free $0: tracking, snippets, mail merge 50 a day; Pro $49 a user yearly with automatic follow-ups in mail merge; Calendly on Pro+; one plan per team",
+   "status": "supported",
+   "evidence": "https://www.streak.com/pricing"
+  },
+  {
+   "id": "nethunt",
+   "claim": "Basic $24, Basic Plus $34 a user yearly; campaigns on Basic Plus; multichannel sequences on Business",
+   "status": "supported",
+   "evidence": "https://nethunt.com/pricing"
+  },
+  {
+   "id": "salesflare",
+   "claim": "Growth $29, Pro $49 a user yearly; 30-day trial; Gmail, Outlook, LinkedIn sidebars; multi-step workflows on Pro",
+   "status": "supported",
+   "evidence": "https://salesflare.com/pricing"
+  },
+  {
+   "id": "apollo",
+   "claim": "Free $0; Basic $49 a seat yearly; credits expire",
+   "status": "supported",
+   "evidence": "https://www.apollo.io/pricing"
+  },
+  {
+   "id": "hubspot",
+   "claim": "Sequences with call and LinkedIn tasks",
+   "status": "supported",
+   "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+  },
+  {
+   "id": "hubspot-price",
+   "claim": "Sales Hub Professional $100 a seat a month, $1,500 onboarding",
+   "status": "supported",
+   "evidence": "docs/blog-prices.md (hubspot.com/pricing/sales)"
+  },
+  {
+   "id": "omniscient",
+   "claim": "Basic $39 yearly a seat; Pro $69 with opens, clicks and call notes; leads $0.04 or less; stops on reply or meeting; 14-day trial, no card",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/"
+  },
+  {
+   "id": "math",
+   "claim": "4 x $29 = $116; 4 x $89 = $356; 4 x $10 = $40; 4 x $34 = $136; 4 x $39 = $156; 4 x $49 = $196; 4 x $100 = $400",
+   "status": "math",
+   "evidence": "Arithmetic"
+  },
+  {
+   "id": "example",
+   "claim": "Speakers bureau with four agents, 250 organizers each, 2028 conferences, three sample emails on day 0, 4 and 14, 20-minute intro, two minutes, 0:40, ten people",
+   "status": "example",
+   "evidence": "Sample workload and template"
+  }
+ ]
+}
