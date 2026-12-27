@@ -87,7 +87,7 @@ A sensible middle: scoring, territories, sequences and a phone, for less than mo
 
 Good if the work after the sale is the hard part. For doors, that means measuring, building and fitting. Sales and projects share a board, and people like using it.
 
-**35 seats:** [$980 a month on Pro](https://monday.com/crm/pricing).
+**35 seats:** [$1,120 a month on Pro](https://monday.com/crm/pricing). It sells packs, so you'd buy 40.
 **Needs an administrator?** Someone tidy.
 
 ### 8. Attio
@@ -106,7 +106,7 @@ The friendly one. Free help with moving in, a real person on support and prices 
 
 ## What 35 seats cost
 
-![Bar chart of monthly prices for 35 seats: monday CRM $980, Freshsales $1,365, Nutshell $1,470, Dynamics $2,275, Omniscient $2,415, Attio $2,786, HubSpot $3,500 and Salesforce $3,500](/assets/blog/best-crm-for-midsize-companies/seats.svg "Software only. Setup, training and your own time come on top")
+![Bar chart of monthly prices for 35 seats: monday CRM $1,120, Freshsales $1,365, Nutshell $1,470, Dynamics $2,275, Omniscient $2,415, Attio $2,786, HubSpot $3,500 and Salesforce $3,500](/assets/blog/best-crm-for-midsize-companies/seats.svg "Software only. Setup, training and your own time come on top")
 
 ```tools
 Tool | Domain | Best for | Weak spot | Price for 35 seats
@@ -116,7 +116,7 @@ Omniscient | tryomniscient.com | A CRM that stays filled in | No tickets or prod
 Dynamics 365 Sales | microsoft.com | Microsoft finance | Setup | [$2,275/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
 Zoho CRM | zoho.com | Many functions, one supplier | Many settings | [See Zoho](https://www.zoho.com/crm/zohocrm-pricing.html)
 Freshsales | freshsales.io | A fair price with a phone | Fewer specialists to hire | [$1,365/month](https://www.freshworks.com/crm/pricing/)
-monday CRM | monday.com | Work after the sale | Light on sales depth | [$980/month](https://monday.com/crm/pricing)
+monday CRM | monday.com | Work after the sale | Light on sales depth | [$1,120/month for 40 seats](https://monday.com/crm/pricing)
 Attio | attio.com | Young, fast companies | Formal controls | [$2,786/month](https://attio.com/pricing)
 Nutshell | nutshell.com | An easy move | Complex approvals | [$1,470/month](https://www.nutshell.com/pricing)
 ```
@@ -161,7 +161,7 @@ If your real trouble is that nobody updates the CRM, a bigger CRM won't fix it. 
 Q: What is the best CRM for a midsize company?
 A: HubSpot suits companies that want sales, marketing and service together. Salesforce suits complex processes. Omniscient suits teams whose CRM is always out of date.
 Q: How much does a CRM cost for a midsize company?
-A: For 35 seats, the plans we compared cost from $980 to $3,500 a month for software. Setup, moving data and training come on top.
+A: For 35 seats, the plans we compared cost from $1,120 to $3,500 a month for software. Setup, moving data and training come on top.
 Q: Do midsize companies need Salesforce?
 A: Not always. It's worth it when you have complicated products, approvals or territories and someone to look after it.
 Q: How long does it take to switch CRMs?

@@ -58,7 +58,7 @@
     },
     {
       "id": "math",
-      "claim": "35 seats: HubSpot 35 x 100 = $3,500; Salesforce 35 x 100 = $3,500, 35 x 195 = $6,825; Omniscient 35 x 69 = $2,415, 20 x 69 = $1,380; Dynamics 35 x 65 = $2,275, 35 x 105 = $3,675; Freshsales 35 x 39 = $1,365; monday 35 x 28 = $980; Attio 100 + 34 x 79 = $2,786; Nutshell 35 x 42 = $1,470, 35 x 59 = $2,065; 35 people x 2 days = 70 days",
+      "claim": "35 seats: HubSpot 35 x 100 = $3,500; Salesforce 35 x 100 = $3,500, 35 x 195 = $6,825; Omniscient 35 x 69 = $2,415, 20 x 69 = $1,380; Dynamics 35 x 65 = $2,275, 35 x 105 = $3,675; Freshsales 35 x 39 = $1,365; monday sells a pack of 40: 40 x 28 = $1,120; Attio 100 + 34 x 79 = $2,786; Nutshell 35 x 42 = $1,470, 35 x 59 = $2,065; 35 people x 2 days = 70 days",
       "status": "math",
       "evidence": "docs/blog-prices.md"
     },
@@ -79,6 +79,12 @@
       "claim": "The list covers 9 tools",
       "status": "supported",
       "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "monday-packs",
+      "status": "supported",
+      "claim": "monday CRM seats are sold in packs of 3, 5, 10, 15, 20, 25, 30 and 40",
+      "evidence": "https://monday.com/crm/pricing"
     }
   ]
 }
