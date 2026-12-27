@@ -1,0 +1,6 @@
+[{"file":"five-ways.svg","svgTitle":"Five ways to connect a CRM, from easy to hard","desc":"Built in, marketplace app, connector tool, AI assistant, your own code.","type":"steps","label":"From easy to hard","title":"Take the first one that does the job","prefix":"Way","hero":0,"items":[
+{"icon":"plug","name":"Built in","text":"Sign in and it works. Email, calendar"},
+{"icon":"gift","name":"A marketplace app","text":"Check who made it first"},
+{"icon":"route","name":"A connector tool","text":"Zapier, Make or n8n, by clicking"},
+{"icon":"chat","name":"An AI assistant","text":"For questions, not for daily jobs"},
+{"icon":"key","name":"Your own code","text":"For the system only you have"}]}]
