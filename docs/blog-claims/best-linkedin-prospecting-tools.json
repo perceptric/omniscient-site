@@ -1,0 +1,120 @@
+{
+  "evidence_scope": "LinkedIn's help pages and the product and pricing pages of the 8 tools, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "salesnav-plans",
+      "claim": "Core $119.99 a month or $1,079.88 a year (12 x $89.99); Advanced $159.99 or $1,799.88 a year; 50+ filters; 1+ billion (1 billion) members; job change alerts; CRM link on Advanced Plus",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans and https://business.linkedin.com/sell/sales-navigator"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "folk-plans",
+      "claim": "Standard $24 a user billed yearly or $30 monthly, Premium $48 or $60, Enterprise from $80. 14-day trial, no card. Sequences, deals, API and Zapier start on Premium. Standard shows the last 30 interactions per contact",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "lusha-plans",
+      "claim": "Free 40 credits a month; Starter $37.45 a month billed yearly ($49.90 monthly) with 400 credits; Pro $52.45 ($69.90) with 600; Premium $299.95 ($399.90) with 3,400 (3400); priced by credits; 515M+ contacts and 29M+ companies; each email has a confidence score and date; MCP",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/ and https://www.lusha.com/"
+    },
+    {
+      "id": "apollo-plans",
+      "claim": "Free $0 with no time limit, sending from Gmail only; Basic $49 a seat billed yearly; Professional $79 with AI, call recording and CRM links; everyone on the same plan; unused credits expire; 240M+ (240 million) contacts and 30M+ accounts; agents research, build lists, write outreach, follow up and book meetings, asking at key moments; works inside Claude and ChatGPT",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing, https://www.apollo.io/ and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "nimble-plans",
+      "claim": "One plan: $29.90 a seat a month billed yearly or $35.90 monthly, 25,000 contacts, Microsoft 365 and Google Workspace. 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/"
+    },
+    {
+      "id": "clarify-plans",
+      "claim": "Free plan is $0. Free with unlimited seats and 1,000 credits a month, Starter $40 a month billed yearly or $50 monthly for the workspace with 5,000 credits, Growth from $1,000 a month. A meeting summary uses 30 credits. 20,000 records on Free",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing"
+    },
+    {
+      "id": "rules",
+      "claim": "LinkedIn doesn't permit unauthorized third-party software, including bots, extensions and AI agents, that copies data or automates activity; accounts may be restricted; don't share credentials",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "free",
+      "claim": "Monthly search limit on free accounts, resets on the 1st",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a564226"
+    },
+    {
+      "id": "notes",
+      "claim": "Three invitations a month with a note on free accounts",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a563153"
+    },
+    {
+      "id": "catch",
+      "claim": "My Network, Catch up shows job changes; people search understands sentences and quotes with OR",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a794280 and https://www.linkedin.com/help/linkedin/answer/a525054"
+    },
+    {
+      "id": "comments",
+      "claim": "Generic comments may get limited visibility",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a524166"
+    },
+    {
+      "id": "nav",
+      "claim": "Filters: changed jobs in 90 days, posted recently, past customer; 50 InMails a month",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/sales-navigator/answer/a1452817 and https://www.linkedin.com/help/sales-navigator/answer/a101030"
+    },
+    {
+      "id": "own",
+      "claim": "Extension saves on click, finds a work email, shows owner, deal stage and past emails; LinkedIn steps are sent by hand",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension/"
+    },
+    {
+      "id": "folkx",
+      "claim": "folkX saves people into groups; templates usable inside LinkedIn",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "clar",
+      "claim": "Clarify syncs LinkedIn conversations on Starter; you approve drafts",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing"
+    },
+    {
+      "id": "lush",
+      "claim": "Extension; pushes to Salesforce and HubSpot",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/"
+    },
+    {
+      "id": "nimb",
+      "claim": "Nimble Prospector builds contact profiles from LinkedIn and other websites",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/"
+    },
+    {
+      "id": "example",
+      "claim": "Joris, 26 tabs, ten people a week, 20 people or 20 minutes, 300 others, forty minutes, ninth person",
+      "status": "example",
+      "evidence": "the example"
+    }
+  ]
+}
