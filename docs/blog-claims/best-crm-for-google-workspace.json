@@ -1,0 +1,120 @@
+{
+  "evidence_scope": "Google, Copper, Streak, NetHunt, Capsule, Attio, HubSpot, Salesflare and Less Annoying CRM pages and pricing, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 100 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "copper-plans",
+      "claim": "Basic $23 a seat billed yearly or $29 monthly, Professional $59 or $69, Business $99 or $134. 2,500 contacts on Basic, 15,000 on Professional. Sales tracking, workflows, bulk email, reports and API start on Professional; email series on Business. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing and https://support.copper.com/en/articles/9533612-working-with-new-pipelines"
+    },
+    {
+      "id": "streak-plans",
+      "claim": "Free plan is $0. Free Gmail tools with no pipelines, Pro $49 a user billed yearly or $59 monthly, Pro+ $69 or $89, Enterprise $129 or $159. Automations and Zapier from Pro+. 20 AI credits a user on Pro, 150 on Pro+. 14-day trial of Pro+",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "hubspot-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "salesflare-plans",
+      "claim": "Growth $29 a user billed yearly or $39 monthly, Pro $49 or $64, Enterprise $99 or $124 with a minimum of 5 users. Multi-step email workflows from Pro. 30-day trial, no card",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "nethunt-plans",
+      "claim": "Billed yearly a user a month: Basic $24, Basic Plus $34; monthly $30 and $42; Business $60 and Business Plus $84 monthly, yearly price on request. Google Workspace integration, deals, several pipelines, API and MCP on Basic; mass email and WhatsApp from Basic Plus; sales automation from Business",
+      "status": "supported",
+      "evidence": "https://nethunt.com/pricing"
+    },
+    {
+      "id": "attio-plans",
+      "claim": "Free plan is $0. Free up to 3 users. Plus $40 a month with 1 seat then $35 a seat billed yearly ($50 then $44 monthly), up to 10 seats. Pro $100 with 1 seat then $79 a seat billed yearly ($125 then $99 monthly). Ultra $1,000 with 5 seats. Sequences and call recording start on Pro. 14-day Pro trial. MCP on every plan",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "capsule-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 250 contacts. Billed yearly a user a month: Starter $18, Growth $36, Advanced $54, Ultimate $72; monthly $22, $40, $60, $75. 14-day trial, no card. 30,000 contacts on Starter, 60,000 on Growth. Email sync, workflow automations and 5 pipelines from Growth; premium integrations such as Xero and Zendesk from Starter",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/"
+    },
+    {
+      "id": "lacrm-plans",
+      "claim": "One plan: $15 a user a month plus tax. 30-day trial, no card. Free phone and email support. HIPAA-compliant with a BAA",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/pricing"
+    },
+    {
+      "id": "copper-google",
+      "claim": "Works with Gmail, Contacts, Calendar, Drive, Sheets and Gemini; recordings and transcripts added in one click; Recommended for Google Workspace; Chrome extension on every plan",
+      "status": "supported",
+      "evidence": "https://www.copper.com/google-workspace-crm and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "streak-google",
+      "claim": "Gmail, Calendar, Drive, Sheets and Chat; AI data entry from emails; free plan has no pipelines",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing and https://www.streak.com/"
+    },
+    {
+      "id": "hs-gmail",
+      "claim": "Connect an individual Gmail account on all plans",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/connected-email/connect-your-inbox-to-hubspot"
+    },
+    {
+      "id": "nethunt",
+      "claim": "Works inside Gmail with a Chrome extension",
+      "status": "supported",
+      "evidence": "https://nethunt.com/"
+    },
+    {
+      "id": "attio-gmail",
+      "claim": "Syncs email and calendar, creates people and companies from the inbox; private events don't sync; Google Drive files and folders sync to records",
+      "status": "supported",
+      "evidence": "https://attio.com/apps/gmail and https://attio.com/apps/google-drive"
+    },
+    {
+      "id": "capsule-gmail",
+      "claim": "Gmail add-on on every plan incl. Free, works in Gmail on Android; calendar feed is view only",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/integrations/gmail/ and https://capsulecrm.com/integrations/google-calendar/"
+    },
+    {
+      "id": "lacrm-google",
+      "claim": "Google inbox and calendar log to the contact automatically",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/"
+    },
+    {
+      "id": "salesflare-side",
+      "claim": "Email and LinkedIn sidebar; tracks opens and website visits",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "omni-google",
+      "claim": "Gmail and Google Calendar connect with one sign-in; notes from Google Meet with no bot; sharing levels per person",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/integrations/ and https://tryomniscient.com/product/email-sync/"
+    },
+    {
+      "id": "four",
+      "claim": "4 x $39 = $156; 4 x $23 = $92; 4 x $59 = $236; 4 x $49 = $196; 4 x $20 = $80; 4 x $29 = $116; 4 x $24 = $96; $40 + 3 x $35 = $145; 4 x $18 = $72; 4 x $15 = $60",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    }
+  ]
+}
