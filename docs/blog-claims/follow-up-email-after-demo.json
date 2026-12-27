@@ -1,0 +1,10 @@
+{
+  "evidence_scope": "tryomniscient.com/product/meetings and /pricing; everything else is a worked example or our advice",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "omniscient", "claim": "After a call on Zoom, Google Meet or Teams, the summary and action items are on the deal, Otto drafts the follow-up in your tone, and suggested stage and next step changes come with the quote and save when you accept", "status": "supported", "evidence": "https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/pricing/"},
+    {"id": "example", "claim": "A landscaping company with 34 people on paper timesheets, 20 minutes with the owner, a call at 2 PM, a check-back on June 8", "status": "example", "evidence": "Sample buyer for the email templates"},
+    {"id": "recording", "claim": "A recording of 52 minutes where the payroll part starts at 31:10", "status": "example", "evidence": "Sample recording used to show how to point at a moment. 31 10"}
+  ]
+}

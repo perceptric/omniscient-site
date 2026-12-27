@@ -1,0 +1,6 @@
+[{"file":"parts.svg","svgTitle":"Five parts of a demo follow-up","desc":"In order: their problem in their words, the two or three things that solve it, open questions answered by name, the price, and one next step with a date.","type":"steps","label":"Demo follow-up","title":"Five parts, in this order","cols":1,"prefix":"Part","hero":4,"items":[
+{"icon":"chat","name":"Their problem","text":"In the words they used"},
+{"icon":"check","name":"What solves it","text":"Two or three things, no feature tour"},
+{"icon":"users","name":"Open questions","text":"Answered next to the person's name"},
+{"icon":"tag","name":"The price","text":"Or what you need before you can give one"},
+{"icon":"calendar","name":"One next step","text":"Who, how long and which day"}]}]
