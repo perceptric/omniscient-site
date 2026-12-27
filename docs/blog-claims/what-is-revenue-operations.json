@@ -1,0 +1,37 @@
+{
+  "evidence_scope": "Definition checked against Cognism's revenue operations guide; tryomniscient.com product pages; the climbing gym software company is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "RevOps aligns sales, marketing and customer success through shared processes, data and technology across the customer lifecycle",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/revenue-operations"
+    },
+    {
+      "id": "example",
+      "claim": "300 leads counted by marketing, 140 by sales; 85 duplicate companies; a 30-minute meeting; leads of 200, 60 and 40 with 2, 12 and 4 customers",
+      "status": "example",
+      "evidence": "Sample week and sample quarter"
+    },
+    {
+      "id": "rates",
+      "claim": "2 / 200 = 1%; 12 / 60 = 20%; 4 / 40 = 10%",
+      "status": "math",
+      "evidence": "Customers divided by leads"
+    },
+    {
+      "id": "omniscient-clean",
+      "claim": "Merges duplicates and fills in details",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/clean-data/"
+    },
+    {
+      "id": "omniscient-one",
+      "claim": "Emails, calls, meetings and deals linked together; workflows set owners and send Slack alerts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/omniscience/ and https://tryomniscient.com/product/workflows/"
+    }
+  ]
+}
