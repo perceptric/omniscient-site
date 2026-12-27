@@ -70,11 +70,73 @@ const near = new IntersectionObserver((es) => es.forEach((e) => {
   set(); onStill.push(set);
 }), { rootMargin: "300px" });
 
+// the platform's scenes. Each is a list of steps, [ms, what happens], from its first frame to the page as it's written. Pausing jumps to the end.
+const usd = (n) => "$" + n.toLocaleString("en-US");
+const tally = (bd) => $$("[data-col]", bd).forEach((c) => { const d = $$(".dl", c); $("[data-q]", c).textContent = d.length; $("[data-sum]", c).textContent = usd(d.reduce((a, x) => a + +x.dataset.v, 0)); });
+const press = (b, f) => { b.classList.add("tap"); setTimeout(() => b.classList.remove("tap"), 180); f(); };
+const SCENES = {
+  scout(p) {
+    const rows = $$(".sc-r", p), n = $("[data-count]", p), line = $("[data-line]", p), go = $("[data-done]", p), at = (v) => { n.textContent = v; line.style.transform = `scaleX(${v / 300})`; };
+    rows.forEach((r) => { r.classList.add("off", "no"); r.classList.remove("in"); }); undo(go); go.hidden = true; at(0);
+    const S = [], N = [38, 91, 146, 191, 225, 247]; let was = 0;
+    N.forEach((v, i) => { const from = was, t = 700 + i * 1000; for (let k = 1; k <= 8; k++) S.push([t + k * 120, () => at(Math.round(from + ((v - from) * k) / 8))]); S.push([t, () => { rows[i].classList.remove("off"); rows[i].classList.add("in"); }]); was = v; });
+    rows.forEach((r, i) => S.push([7300 + i * 170, () => { r.classList.remove("no"); go.hidden = false; }]));
+    S.push([9400, () => press(go, () => done(go))]); return S;
+  },
+  signals(p) {
+    const C = $$(".sg-c", p), L = $$(".sg-w i", p), H = $$(".heat i", p), r = $(".sg-r", p), says = $("[data-heat]", p), go = $("[data-done]", p), W = ["Looking around", "Getting warmer", "Reach out now"];
+    C.forEach((c) => { c.classList.add("off"); c.classList.remove("go"); }); L.forEach((l) => l.classList.add("off")); H.forEach((h) => h.classList.remove("on")); r.classList.add("cold"); says.textContent = "Watching for signals"; undo(go); go.hidden = true;
+    return C.flatMap((c, i) => [[500 + i * 1900, () => { c.classList.remove("off"); c.classList.add("go"); }], [1600 + i * 1900, () => { L[i].classList.remove("off"); H[i].classList.add("on"); says.textContent = W[i]; if (i === 2) { r.classList.remove("cold"); go.hidden = false; } }]]).concat([[8200, () => press(go, () => done(go))]]);
+  },
+  calls(p) {
+    const U = $$(".cl-u li", p), F = $$(".cl-d li", p), left = $("[data-left]", p), say = () => (left.textContent = U.filter((u) => !u.classList.contains("ok")).length);
+    const take = (i) => { if (U[i].classList.contains("ok")) return; U[i].classList.remove("now"); U[i].classList.add("ok"); F[i].classList.add("ok", "hit"); say(); };
+    U.forEach((u, i) => { u.classList.remove("ok", "now"); F[i].classList.remove("ok", "hit"); $(".ic", u).onclick = (e) => press(e.currentTarget, () => take(i)); }); say();
+    return U.flatMap((u, i) => [[900 + i * 2200, () => u.classList.contains("ok") || u.classList.add("now")], [2300 + i * 2200, () => press($(".ic", u), () => take(i))]]);
+  },
+  deals(p) {
+    const bd = $(".bd", p), cur = $(".bd-c", p), col = (n) => $(`[data-col="${n}"]>div`, bd), card = (n) => $$(".dl", bd).find((d) => $("strong", d).textContent === n), S = [];
+    const box = (e) => { const a = e.getBoundingClientRect(), b = bd.getBoundingClientRect(); return { x: a.left - b.left, y: a.top - b.top, w: a.width }; };
+    const put = (c, to) => { col(to).prepend(c); c.style.transform = ""; c.classList.remove("up", "fly"); $$(".over", bd).forEach((x) => x.classList.remove("over")); tally(bd); };
+    const point = (x, y) => (cur.style.transform = `translate(${x}px,${y}px)`), T = [["Northwind Health", "Discovery", "Proposal"], ["Harbor & Pine", "Negotiation", "Won"]].filter(([, , to]) => col(to).offsetParent);
+    T.forEach(([n, from]) => put(card(n), from)); cur.classList.remove("on"); point(bd.clientWidth * .5, bd.clientHeight * .8);
+    T.forEach(([n, , to], i) => {
+      const t = 600 + i * 3900, c = card(n);
+      S.push([t, () => { const b = box(c); cur.classList.add("on"); point(b.x + b.w * .6, b.y + 26); }],
+        [t + 1300, () => c.classList.add("up")],
+        [t + 1600, () => { const b = box(c), d = box(col(to)); c.classList.add("fly"); c.style.transform = `translate(${d.x + 8 - b.x}px,${d.y - b.y}px)`; point(d.x + 8 + b.w * .6, d.y + 26); }],
+        [t + 2200, () => col(to).parentNode.classList.add("over")],
+        [t + 2900, () => { put(c, to); c.classList.add("land"); setTimeout(() => c.classList.remove("land"), 500); }]);
+    });
+    S.push([600 + T.length * 3900, () => cur.classList.remove("on")]); return S;
+  },
+  ext(p) {
+    const go = $("[data-done]", p), L = $$(".ex-s li", p), tag = $(".ex-w .t", p); undo(go); L.forEach((l) => l.classList.add("off")); tag.classList.add("off");
+    return [[1400, () => press(go, () => { done(go); tag.classList.remove("off"); })], ...L.map((l, i) => [2000 + i * 320, () => l.classList.remove("off")])];
+  },
+};
+function scene(p) {
+  if (calm) return; clearTimeout(p.next); const S = SCENES[p.dataset.scene](p).sort((a, b) => a[0] - b[0]); let i = 0, t = 0;
+  p.finish = () => { clearTimeout(p.next); while (i < S.length) S[i++][1](); };
+  const step = () => { while (i < S.length && S[i][0] <= t) S[i++][1](); if (i < S.length) { p.next = setTimeout(step, S[i][0] - t); t = S[i][0]; } };
+  still ? p.finish() : step();
+}
+// a deal can be dragged with the mouse too
+function board(bd) {
+  $$(".dl", bd).forEach((c) => (c.onpointerdown = (e) => {
+    if (e.pointerType !== "mouse" || e.button) return; e.preventDefault(); bd.closest("[data-scene]").finish?.(); c.setPointerCapture(e.pointerId);
+    const x = e.clientX, y = e.clientY, over = (m) => $$("[data-col]", bd).find((s) => { const r = s.getBoundingClientRect(); return m.clientX > r.left && m.clientX < r.right; }); c.classList.add("up");
+    c.onpointermove = (m) => { c.style.transform = `translate(${m.clientX - x}px,${m.clientY - y}px)`; const o = over(m); $$("[data-col]", bd).forEach((s) => s.classList.toggle("over", s === o)); };
+    c.onpointerup = c.onpointercancel = (m) => { c.onpointermove = c.onpointerup = c.onpointercancel = null; const o = m.type === "pointerup" && over(m); c.classList.remove("up"); c.style.transform = ""; $$(".over", bd).forEach((s) => s.classList.remove("over")); if (o && !o.contains(c)) $("div", o).prepend(c); tally(bd); };
+  }));
+}
+
 // close-up demos: each one starts over when its stage opens
 function play(p) {
   const me = (p.run = (p.run || 0) + 1), sc = $(".fd-sc", p), wait = (ms, f) => setTimeout(() => me === p.run && f(), ms), type = $("[data-type]", p);
   if (sc) { sc.classList.remove("is-on"); sc.offsetWidth; sc.classList.add("is-on"); }
   if (calm) return;
+  if (p.dataset.scene) return scene(p);
   if (type) { const s = type.dataset.type; let i = 0; type.textContent = ""; type.classList.add("car"); const step = () => { if (me !== p.run) return; type.textContent = s.slice(0, (i += 2)); i < s.length ? setTimeout(step, 34) : type.classList.remove("car"); }; wait(250, step); }
   $$("[data-n]", p).forEach((el) => { const to = +el.dataset.n, u = el.dataset.u, t0 = performance.now(); const f = (t) => { if (me !== p.run) return; const k = Math.min(1, (t - t0) / 1200), v = Math.round(to * (1 - (1 - k) ** 4)); el.textContent = u ? "$" + v + u : v; if (k < 1) requestAnimationFrame(f); }; requestAnimationFrame(f); });
   const seg = $("[data-seg]", p); if (seg) { page(seg, 0); wait(3000, () => still || page(seg, 1)); wait(6200, () => still || page(seg, 2)); }
@@ -118,8 +180,8 @@ function sync() { document.body.classList.toggle("still", still); $$(".ps").forE
 // start everything inside one page
 function mount(root, signal) {
   $$("[data-fig]", root).forEach((el) => el.closest(".mm") || near.observe(el));
-  $$("[data-seg]", root).forEach((s) => $$("button", s).forEach((b, i) => (b.onclick = () => { s.closest(".out-p").run++; page(s, i); })));
-  $$("[data-done]", root).forEach((b) => (b.onclick = () => done(b)));
+  $$("[data-seg]", root).forEach((s) => $$("button", s).forEach((b, i) => (b.onclick = () => { (s.closest(".out-p") || s).run++; page(s, i); })));
+  $$("[data-done]", root).forEach((b) => (b.onclick = () => { b.closest("[data-scene]")?.finish?.(); done(b); }));
   $$(".ps", root).forEach((b) => (b.onclick = () => { still = !still; sync(); onStill.forEach((f) => f()); }));
   $$("[data-bill]", root).forEach((b) => (b.onclick = () => { $$("[data-bill]", root).forEach((x) => x.setAttribute("aria-pressed", x === b)); $$("[data-y]", root).forEach((p) => (p.textContent = p.dataset[b.dataset.bill])); }));
   // a plan's tips: Escape closes the open one until the pointer or focus leaves it
@@ -148,6 +210,9 @@ function mount(root, signal) {
   });
   const fit = () => $$(".fd-sc", root).forEach((s) => { s.style.zoom = 1; const st = s.parentNode; if (!st.offsetHeight || !matchMedia("(min-width: 1000px) and (min-height: 690px)").matches) return; const pad = parseFloat(getComputedStyle(s).paddingTop) * 2, need = [...s.children].reduce((a, c) => a + c.offsetHeight + 10, pad - 10); s.style.zoom = Math.max(.7, Math.min(st.clientWidth > 560 ? 1.18 : 1, st.clientHeight / need)).toFixed(3); });
   fit(); document.fonts.ready.then(fit); addEventListener("resize", fit, { signal });
+  $$(".bd", root).forEach(board); onStill.push(() => still && $$("[data-scene]", root).forEach((p) => p.finish?.()));
+  // a scene on its own plays when it's reached
+  const own = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { own.unobserve(e.target); play(e.target); } }), { threshold: .35 }); $$("[data-scene]:not(.out-p)", root).forEach((p) => own.observe(p));
   $$(".use", root).forEach((u) => walk(u, signal)); sync();
 }
 // the home form: a work email opens the sign-up page with the address filled in
