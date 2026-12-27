@@ -1,0 +1,31 @@
+{
+  "evidence_scope": "Definition checked against Cognism's outbound sales guide; FTC CAN-SPAM guide; tryomniscient.com outreach page; the acoustic panel seller and her rates are worked examples",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "Outbound sales means the seller contacts potential customers first, by calls, emails and social messages",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/outbound-sales"
+    },
+    {
+      "id": "example",
+      "claim": "50 companies, 5 or 6 contacts, half an hour, asking for 30 minutes, 100 on Monday, 10 to 20 people a day",
+      "status": "example",
+      "evidence": "Advice and sample messages"
+    },
+    {
+      "id": "sums",
+      "claim": "3 x 4 = 12 meetings; 12 x 3 = 36 conversations; 36 x 10 = 360 people; 360 / 20 days = 18 a day; at one in five, 36 x 5 = 180, or 9 a day",
+      "status": "math",
+      "evidence": "Sample rates worked backwards"
+    },
+    {
+      "id": "omniscient-outreach",
+      "claim": "Finds people, drafts emails, follows up from your own mailbox, stops on a reply or booked meeting; LinkedIn steps are done by hand",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/outreach/"
+    }
+  ]
+}
