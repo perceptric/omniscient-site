@@ -1,0 +1,114 @@
+{
+  "evidence_scope": "knowledge.hubspot.com Shopify data sync, capsulecrm.com, nutshell.com and klaviyo.com pages, zapier.com app pairs, and the pricing pages of the CRMs, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 100 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "hubspot-plans",
+      "claim": "Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "capsule-plans",
+      "claim": "Free for up to 2 users and 250 contacts. Billed yearly a user a month: Starter $18, Growth $36, Advanced $54, Ultimate $72; monthly $22, $40, $60, $75. 14-day trial, no card. 30,000 contacts on Starter, 60,000 on Growth. Email sync, workflow automations and 5 pipelines from Growth; premium integrations such as Xero and Zendesk from Starter",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/"
+    },
+    {
+      "id": "nutshell-plans",
+      "claim": "Foundation $13 a user billed yearly or $19 monthly, Growth $25 or $32, Pro $42 or $49, Business $59 or $67, Enterprise $79 or $89. 100 open leads on Foundation. Sales automation from Pro. 1,000 marketing contacts cost $25 a month. 14-day trial, no card. Free live support",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "pipedrive-plans",
+      "claim": "14-day trial, no card. Email sync and automations start on Growth (50 automations a company). Leads and deals a seat: 2,500 on Lite, 5,000 on Growth. AI email writing on Premium. LeadBooster included from Premium. No limit on contacts",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "close-plans",
+      "claim": "Solo $9 a month billed yearly or $19 monthly for 1 user, Essentials $35 or $49 a user, Growth $99 or $109, Scale $139 or $149. Calls, texts and numbers billed on top. Workflows and Power Dialer from Growth. Call Assistant $50 a month plus $0.02 a minute. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "attio-plans",
+      "claim": "Free up to 3 users. Plus $40 a month with 1 seat then $35 a seat billed yearly ($50 then $44 monthly), up to 10 seats. Pro $100 with 1 seat then $79 a seat billed yearly ($125 then $99 monthly). Ultra $1,000 with 5 seats. Sequences and call recording start on Pro. 14-day Pro trial. MCP on every plan",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "salesforce-plans",
+      "claim": "Free Suite $0, Starter Suite $25 a user, Pro Suite $100 a user billed yearly, Core $195 a user billed yearly. Forecasting and quotes from Pro Suite. No Flow Builder or API on Starter; API on Pro Suite is an extra $25. 30-day trial",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "hs-shopify",
+      "claim": "All products and plans; contacts, companies, products, orders, carts, abandoned checkouts and discount codes (beta); records sync within 10 minutes of a change; several stores; orders one way; variants don't sync; company sync only for Shopify Plus; Data Hub Starter for custom field mappings",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/integrations/connect-hubspot-and-shopify-via-data-sync"
+    },
+    {
+      "id": "klaviyo-app",
+      "claim": "Klaviyo's app in the Shopify App Store unifies Shopify data; welcome and abandoned-checkout flows",
+      "status": "supported",
+      "evidence": "https://apps.shopify.com/klaviyo-email-marketing"
+    },
+    {
+      "id": "sf-commerce",
+      "claim": "Salesforce sells commerce software",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/commerce/"
+    },
+    {
+      "id": "klaviyo",
+      "claim": "Klaviyo calls itself the autonomous B2C CRM; free up to 250 active profiles and 500 emails a month; Email from $20, Marketing from $25 for 500 profiles; reviews and helpdesk; email, SMS, WhatsApp",
+      "status": "supported",
+      "evidence": "https://www.klaviyo.com/pricing and https://www.klaviyo.com/"
+    },
+    {
+      "id": "capsule-shopify",
+      "claim": "A sale creates a contact with order number, items and total value; cart activity; project boards",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/integrations/shopify/"
+    },
+    {
+      "id": "nutshell-shopify",
+      "claim": "Contacts from new paid orders, leads from abandoned carts; every plan at no extra cost; Nutshell sets up the connection",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/integrations/shopify"
+    },
+    {
+      "id": "zapier-shopify",
+      "claim": "Pipedrive leads from abandoned carts, notes for new customers, orders from activities, deal updates on fulfilled orders; Salesforce contacts, leads and records; Close leads from orders; Attio records from orders",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/pipedrive/integrations/shopify, https://zapier.com/apps/salesforce/integrations/shopify, https://zapier.com/apps/close/integrations/shopify, https://zapier.com/apps/attio/integrations/shopify"
+    },
+    {
+      "id": "omni-ads",
+      "claim": "Facebook and Instagram lead ads flow into Omniscient",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/integrations/"
+    },
+    {
+      "id": "three",
+      "claim": "3 x $20 = $60; 3 x $18 = $54; 3 x $13 = $39; 3 x $42 = $126; 3 x $35 = $105; 3 x $25 = $75; 3 x $100 = $300",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example",
+      "claim": "A candle shop with a hotel group order of four hundred, a $3,000 trade basket, 1,900 shoppers, a search for hotels in Vermont with 20 to 80 rooms, 11pm",
+      "status": "example",
+      "evidence": "a sample shop"
+    }
+  ]
+}
