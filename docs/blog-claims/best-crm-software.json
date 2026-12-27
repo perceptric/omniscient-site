@@ -70,7 +70,7 @@
     },
     {
       "id": "copper",
-      "claim": "Basic $23, 2,500 contacts; Professional $59, 15,000 contacts, with sales tracking, reports and workflows",
+      "claim": "Basic $23, 2,500 contacts; Professional $59, 15,000 contacts, with sales tracking, reports and workflows; Business $99 with email series",
       "status": "supported",
       "evidence": "https://www.copper.com/pricing"
     },
@@ -100,7 +100,7 @@
     },
     {
       "id": "ten",
-      "claim": "10 seats: monday 28 = $280; Omniscient 39 = $390; Freshsales 39 = $390 and 9 = $90; Nutshell 42 = $420; folk 48 = $480; Copper 59 = $590; Attio 100 + 9 x 79 = $811; Close 99 = $990; HubSpot 100 = $1,000 and 20 = $200; Salesforce 100 = $1,000",
+      "claim": "10 seats: monday 28 = $280; Omniscient 39 = $390; Freshsales 39 = $390 and 9 = $90; Nutshell 42 = $420; folk 48 = $480; Copper Business 99 = $990; Attio 100 + 9 x 79 = $811; Close 99 = $990; HubSpot 100 = $1,000 and 20 = $200; Salesforce 100 = $1,000",
       "status": "math",
       "evidence": "https://attio.com/pricing"
     },

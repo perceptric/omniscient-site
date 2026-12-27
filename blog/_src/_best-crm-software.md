@@ -193,7 +193,7 @@ Copper sits inside Gmail. You open an email and the customer's details, deals an
 
 **Look elsewhere if** you have a long contact list. Basic stops at 2,500 contacts and Professional at 15,000.
 
-**What you'll pay:** Basic is $23 a seat, but won and lost deals, reports and workflows start on Professional at $59.
+**What you'll pay:** Basic is $23 a seat, but won and lost deals, reports and workflows start on Professional at $59. Automated email series need Business at $99.
 
 ### 11. folk
 
@@ -253,7 +253,7 @@ There's one plan. It costs $15 a user, everything is in it, and a person answers
 
 Front-page prices compare the cheapest plans, and the cheapest plan rarely has automated follow-up. This chart shows the first plan that does, for ten people:
 
-![Monthly cost for ten people on the first plan with automated follow-up: Omniscient Basic $390 plus leads, monday CRM Pro $280, Freshsales Pro $390, Nutshell Pro $420, folk Premium $480, Copper Professional $590, Attio Pro $811, Close Growth $990, HubSpot Professional $1,000 and Salesforce Pro Suite $1,000](/assets/blog/best-crm-software/ten-people.svg)
+![Monthly cost for ten people on the first plan with automated follow-up: Omniscient Basic $390 plus leads, monday CRM Pro $280, Freshsales Pro $390, Nutshell Pro $420, folk Premium $480, Attio Pro $811, Copper Business $990, Close Growth $990, HubSpot Professional $1,000 and Salesforce Pro Suite $1,000](/assets/blog/best-crm-software/ten-people.svg)
 
 Some of these gaps are larger than the front page suggests. Freshsales goes from $90 to $390 for ten people. HubSpot goes from $200 to $1,000, before onboarding. Neither is a trick, and both list it clearly. But it's better to know in week one than in month four.
 

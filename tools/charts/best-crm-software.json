@@ -1,11 +1,74 @@
-[{"file":"ten-people.svg","svgTitle":"Monthly cost for ten people on the first plan with automated follow-up","desc":"Omniscient Basic $390 plus leads, monday CRM Pro $280, Freshsales Pro $390, Nutshell Pro $420, folk Premium $480, Copper Professional $590, Attio Pro $811, Close Growth $990, HubSpot Professional $1,000 and Salesforce Pro Suite $1,000.","type":"bars","label":"Ten people, billed yearly","title":"First plan with automated follow-up","rows":[
-{"label":"monday CRM Pro","logo":"monday.com","value":280,"display":"$280"},
-{"label":"Omniscient Basic","logo":"tryomniscient.com","value":390,"display":"$390+","hero":true},
-{"label":"Freshsales Pro","logo":"freshsales.io","value":390,"display":"$390"},
-{"label":"Nutshell Pro","logo":"nutshell.com","value":420,"display":"$420"},
-{"label":"folk Premium","logo":"folk.app","value":480,"display":"$480"},
-{"label":"Copper Professional","logo":"copper.com","value":590,"display":"$590"},
-{"label":"Attio Pro","logo":"attio.com","value":811,"display":"$811"},
-{"label":"Close Growth","logo":"close.com","value":990,"display":"$990"},
-{"label":"HubSpot Professional","logo":"hubspot.com","value":1000,"display":"$1,000"},
-{"label":"Salesforce Pro Suite","logo":"salesforce.com","value":1000,"display":"$1,000"}],"foot":"+ means the leads you choose cost extra. Calls, onboarding and tax aren't included."}]
+[
+ {
+  "file": "ten-people.svg",
+  "svgTitle": "Monthly cost for ten people on the first plan with automated follow-up",
+  "desc": "Omniscient Basic $390 plus leads, monday CRM Pro $280, Freshsales Pro $390, Nutshell Pro $420, folk Premium $480, Attio Pro $811, Copper Business $990, Close Growth $990, HubSpot Professional $1,000 and Salesforce Pro Suite $1,000.",
+  "type": "bars",
+  "label": "Ten people, billed yearly",
+  "title": "First plan with automated follow-up",
+  "rows": [
+   {
+    "label": "monday CRM Pro",
+    "logo": "monday.com",
+    "value": 280,
+    "display": "$280"
+   },
+   {
+    "label": "Omniscient Basic",
+    "logo": "tryomniscient.com",
+    "value": 390,
+    "display": "$390+",
+    "hero": true
+   },
+   {
+    "label": "Freshsales Pro",
+    "logo": "freshsales.io",
+    "value": 390,
+    "display": "$390"
+   },
+   {
+    "label": "Nutshell Pro",
+    "logo": "nutshell.com",
+    "value": 420,
+    "display": "$420"
+   },
+   {
+    "label": "folk Premium",
+    "logo": "folk.app",
+    "value": 480,
+    "display": "$480"
+   },
+   {
+    "label": "Attio Pro",
+    "logo": "attio.com",
+    "value": 811,
+    "display": "$811"
+   },
+   {
+    "label": "Copper Business",
+    "logo": "copper.com",
+    "value": 990,
+    "display": "$990"
+   },
+   {
+    "label": "Close Growth",
+    "logo": "close.com",
+    "value": 990,
+    "display": "$990"
+   },
+   {
+    "label": "HubSpot Professional",
+    "logo": "hubspot.com",
+    "value": 1000,
+    "display": "$1,000"
+   },
+   {
+    "label": "Salesforce Pro Suite",
+    "logo": "salesforce.com",
+    "value": 1000,
+    "display": "$1,000"
+   }
+  ],
+  "foot": "+ means the leads you choose cost extra. Calls, onboarding and tax aren't included."
+ }
+]
