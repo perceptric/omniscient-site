@@ -1,0 +1,43 @@
+{
+  "evidence_scope": "Definition checked against Salesforce's territory management guide and Cognism's territory plan guide; tryomniscient.com/product/workflows; the playground company is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "A sales territory is a group of customers or prospects assigned to a rep or team, by geography, industry or other criteria",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/performance-management/sales-territory-management/"
+    },
+    {
+      "id": "types",
+      "claim": "Under or over 50 staff; 40 companies each; 40 schools in two areas; more than 200 beds",
+      "status": "example",
+      "evidence": "Sample territories"
+    },
+    {
+      "id": "count",
+      "claim": "420 + 180 = 600; 60 + 180 + 360 = 600",
+      "status": "math",
+      "evidence": "Sample market"
+    },
+    {
+      "id": "visits",
+      "claim": "60 x 6 = 360; 180 x 2 = 360; total 720; 6 visits x 44 weeks = 264; x 3 = 792; 72 spare = about 10%",
+      "status": "math",
+      "evidence": "Sample workload"
+    },
+    {
+      "id": "split",
+      "claim": "24 + 20 + 16 = 60 A customers; 250 + 240 + 230 = 720 visits; drives of 35 minutes, 1 h 20 min and 2 h 10 min",
+      "status": "math",
+      "evidence": "Sample split"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Workflows set an owner and send Slack alerts; companies have an owner field",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/workflows/"
+    }
+  ]
+}
