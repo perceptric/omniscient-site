@@ -1,0 +1,37 @@
+{
+  "evidence_scope": "Definition checked against Salesforce's CRM implementation guide; tryomniscient.com email sync and integrations pages; the dental equipment company is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "CRM implementation is the process of setting up and integrating a CRM: needs, installation, configuration and training",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/crm/crm-implementation/"
+    },
+    {
+      "id": "rows",
+      "claim": "310 + 45 + 640 = 995 moved; 995 + 5,200 + 3,900 + 3,905 = 14,000; 995 / 14,000 = 7%, leaving 93%",
+      "status": "math",
+      "evidence": "Sample spreadsheet"
+    },
+    {
+      "id": "steps",
+      "claim": "36 of 45 open deals = 80%",
+      "status": "math",
+      "evidence": "Sample check"
+    },
+    {
+      "id": "example",
+      "claim": "200 people, 20 test rows, a 30-minute session, reviews after 30 and 90 days",
+      "status": "example",
+      "evidence": "Advice"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Connects inboxes and calendars; imports from HubSpot, Salesforce, Attio, Pipedrive or CSV; merges duplicates",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/integrations/ and https://tryomniscient.com/product/clean-data/"
+    }
+  ]
+}
