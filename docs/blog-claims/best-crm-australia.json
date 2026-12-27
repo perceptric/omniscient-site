@@ -1,0 +1,126 @@
+{
+  "evidence_scope": "zoho.com data centers, HubSpot knowledge base on data hosting, salesforce.com/au pricing, Xero pages of Capsule and Nutshell, and the pricing pages of the CRMs, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "hubspot-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "zoho-plans",
+      "claim": "Free ($0) for up to 3 users and 5,000 records. Cadences and forecasting from Standard. Zoho's AI agents and call transcription from Professional. 10 custom fields a module on Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "capsule-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 250 contacts. Billed yearly a user a month: Starter $18, Growth $36, Advanced $54, Ultimate $72; monthly $22, $40, $60, $75. 14-day trial, no card. 30,000 contacts on Starter, 60,000 on Growth. Email sync, workflow automations and 5 pipelines from Growth; premium integrations such as Xero and Zendesk from Starter",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "pipedrive-plans",
+      "claim": "14-day trial, no card. Email sync and automations start on Growth (50 automations a company). Leads and deals a seat: 2,500 on Lite, 5,000 on Growth. AI email writing on Premium. LeadBooster included from Premium. No limit on contacts",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "monday-plans",
+      "claim": "Basic $12 a seat billed yearly or $18 monthly, Standard $17 or $25, Pro $28 or $41, seats sold in packs of 3, 5, 10, 15 and up. 1,000 active contacts and deals on Basic, 10,000 on Standard. Sequences and mass email from Pro. 250 automations a month on Standard, 25,000 on Pro. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "attio-plans",
+      "claim": "Free plan is $0. Free up to 3 users. Plus $40 a month with 1 seat then $35 a seat billed yearly ($50 then $44 monthly), up to 10 seats. Pro $100 with 1 seat then $79 a seat billed yearly ($125 then $99 monthly). Ultra $1,000 with 5 seats. Sequences and call recording start on Pro. 14-day Pro trial. MCP on every plan",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "salesforce-plans",
+      "claim": "Free Suite $0, Starter Suite $25 a user, Pro Suite $100 a user billed yearly, Core $195 a user billed yearly. Forecasting and quotes from Pro Suite. No Flow Builder or API on Starter; API on Pro Suite is an extra $25. 30-day trial",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "zoho-dc",
+      "claim": "Sydney primary and Melbourne secondary data center",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/know-your-datacenter.html"
+    },
+    {
+      "id": "hs-dc",
+      "claim": "HubSpot data center in Sydney, Australia; assigned by IP location at sign-up; can be changed on paid plans",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-security/hubspot-cloud-infrastructure-and-data-hosting-frequently-asked-questions"
+    },
+    {
+      "id": "hs-xero",
+      "claim": "HubSpot data sync with Xero",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/integrations/connect-hubspot-and-xero-data-sync"
+    },
+    {
+      "id": "cap-xero",
+      "claim": "Capsule shows due dates, payments and estimates from Xero",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/integrations/xero-crm/"
+    },
+    {
+      "id": "sf-au",
+      "claim": "Starter Suite AU$35, Pro Suite AU$140 billed annually, Core AU$273",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/au/sales/pricing/"
+    },
+    {
+      "id": "zap-xero",
+      "claim": "Xero pairs with Pipedrive, Salesforce, Attio, monday.com and Zoho CRM on Zapier",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/xero/integrations/pipedrive"
+    },
+    {
+      "id": "own-249",
+      "claim": "808M professionals in 249 countries",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/find-leads/"
+    },
+    {
+      "id": "ios-pd",
+      "claim": "Pipedrive's app works offline and syncs later",
+      "status": "supported",
+      "evidence": "https://apps.apple.com/us/app/id921456160"
+    },
+    {
+      "id": "eofy",
+      "claim": "The Australian financial year ends on June 30",
+      "status": "math",
+      "evidence": "the calendar"
+    },
+    {
+      "id": "four",
+      "claim": "4 x US$20 = US$80; 4 x US$18 = US$72; 4 x A$35 = A$140; 2 x US$39 = US$78; monday CRM five-seat pack: 5 x US$12 = US$60; US$40 + 3 x US$35 = US$145",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "usd",
+      "claim": "The same totals without the prefix: $80, $72, $78, $60, $145",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example",
+      "claim": "9:15 in Geelong, 13 hours until support is back; a pool builder with four people; ten calls a day",
+      "status": "example",
+      "evidence": "the example business and our own suggestion"
+    }
+  ]
+}
