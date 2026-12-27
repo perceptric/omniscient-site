@@ -1,0 +1,7 @@
+[{"file":"plan.svg","svgTitle":"A two-week plan for leaving Attio","desc":"Day 1: decide what each list becomes. Day 2: export and save transcripts. Days 3 and 4: import the core records. Days 5 to 7: rebuild lists and objects. Week 2: work in the new CRM. Last day: export again, then cancel.","type":"steps","label":"Small team, two weeks","title":"From paper to cancel button","cols":3,"prefix":"Step","items":[
+{"icon":"list","name":"Day 1","text":"Decide what each list becomes, on paper"},
+{"icon":"download","name":"Day 2","text":"Export it all. Save the call transcripts"},
+{"icon":"upload","name":"Days 3 and 4","text":"Connect inboxes, import the core records"},
+{"icon":"database","name":"Days 5 to 7","text":"Rebuild lists and custom objects"},
+{"icon":"users","name":"Week 2","text":"Everyone works in the new CRM"},
+{"icon":"check","name":"Last day","text":"Export once more, check, then cancel"}]}]
