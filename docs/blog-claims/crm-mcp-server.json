@@ -1,0 +1,90 @@
+{
+  "evidence_scope": "MCP pages of Omniscient, Attio, Pipedrive, Close, folk, Clarify, Day AI, Dex, HubSpot, monday CRM and Zoho, and Claude's help center",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "standard",
+      "claim": "MCP is an open standard created by Anthropic; custom connectors use OAuth without Claude seeing the password; servers may carry hidden instructions and Claude's protections attempt to block them",
+      "status": "supported",
+      "evidence": "https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp"
+    },
+    {
+      "id": "block",
+      "claim": "In Claude, a connector's write tools can be blocked",
+      "status": "supported",
+      "evidence": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"
+    },
+    {
+      "id": "omniscient",
+      "claim": "https://app.tryomniscient.com/api/mcp on every plan, five tools, read only or read and write, owner or admin approves, API key option, API at 600 requests a minute per key, field history",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/mcp"
+    },
+    {
+      "id": "attio",
+      "claim": "https://mcp.attio.com/mcp on every plan; SQL through MCP on Ultra",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/how-to-guides/attio-mcp-prompts-and-best-practices and https://attio.com/pricing"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "https://mcp.pipedrive.ai/mcp on every plan with token limits; tools named getDeals, updateDeal; actions in the change log; Claude may not load every tool by default",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/mcp-tools and https://www.pipedrive.com/en/features/mcp-server"
+    },
+    {
+      "id": "close",
+      "claim": "https://mcp.close.com/mcp, three scopes, API key header for Cursor and VS Code",
+      "status": "supported",
+      "evidence": "https://help.close.com/docs/mcp-server"
+    },
+    {
+      "id": "folk",
+      "claim": "https://mcp.folk.app/mcp, on every plan",
+      "status": "supported",
+      "evidence": "https://www.folk.app/articles/folk-crm-mcp-review and https://www.folk.app/pricing"
+    },
+    {
+      "id": "clarify",
+      "claim": "https://api.clarify.ai/mcp",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/integrations/mcp"
+    },
+    {
+      "id": "day",
+      "claim": "https://day.ai/api/mcp, tools match the agent's tier",
+      "status": "supported",
+      "evidence": "https://day.ai/mcp"
+    },
+    {
+      "id": "dex",
+      "claim": "https://mcp.getdex.com/mcp; Premium has a monthly limit, Professional is unlimited",
+      "status": "supported",
+      "evidence": "https://getdex.com/docs/ai/mcp-server"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Connectors for Claude and ChatGPT; no delete; audit log shows user and connector; Super Admin approval; ChatGPT business plans don't train on connector data, personal plans opt out",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/integrations/frequently-asked-questions-ai-connectors"
+    },
+    {
+      "id": "api-mcp",
+      "claim": "APIs fit known, repeatable workflows and MCP fits conversational ones; both work together",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/blog/crm-and-sales/crm-api-mcp/"
+    },
+    {
+      "id": "zoho",
+      "claim": "Zoho MCP lets you build a server for Zoho apps by choosing actions",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/mcp/"
+    },
+    {
+      "id": "others",
+      "claim": "Nutshell, Streak and Twenty have MCP servers",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/blog/mcp-server-integration and https://www.streak.com/pricing and https://twenty.com/pricing"
+    }
+  ]
+}

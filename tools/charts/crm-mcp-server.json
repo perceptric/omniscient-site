@@ -1,0 +1,5 @@
+[{"file":"request-path.svg","svgTitle":"The path of one CRM request through an MCP server","desc":"The AI app picks a tool, the server checks the sign-in and access level, the CRM applies the person's own permissions, and the records come back with the answer.","type":"flow","label":"One request","title":"Two checks before any record comes back","items":[
+{"icon":"chat","name":"AI app","text":"Picks a tool, such as search"},
+{"icon":"key","name":"MCP server","text":"Checks sign-in and access level"},
+{"icon":"shield","name":"CRM","text":"Applies your own permissions"},
+{"icon":"check","name":"Answer","text":"Written from the records"}],"hero":1}]
