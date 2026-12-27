@@ -85,6 +85,12 @@
       "claim": "The other 29 minutes; Clip 14",
       "status": "example",
       "evidence": "a sample call"
+    },
+    {
+      "id": "monday-packs",
+      "status": "supported",
+      "claim": "monday CRM seats are sold in packs of 3, 5, 10, 15, 20, 25, 30 and 40; six people buy 10: 10 x 12 = $120",
+      "evidence": "https://monday.com/crm/pricing"
     }
   ]
 }

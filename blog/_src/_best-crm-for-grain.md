@@ -215,7 +215,7 @@ That's a very good use of a recording. The designer hears the brief from the cli
 - Pro: $28/month
 - Every plan starts at three seats
 
-**Six people pay:** $72 a month on Basic
+**Six people pay:** $120 a month on Basic, because seats come in packs and you'd buy ten
 
 ### 7. Close
 
@@ -280,12 +280,12 @@ Omniscient | tryomniscient.com | It takes its own notes | $414 plus leads | Deal
 Salesforce | salesforce.com | Every related record | $150 | Heavy reporting
 Pipedrive | pipedrive.com | A note, by Zapier | See Pipedrive's site | Simple boards
 Attio | attio.com | Any record, by Zapier | $215 | Custom records
-monday CRM | monday.com | The client's item, by Zapier | $72 | Sale then project
+monday CRM | monday.com | The client's item, by Zapier | $120 for 10 seats | Sale then project
 Close | close.com | The lead, by Zapier | $210 plus calls | Phone sellers
 Less Annoying CRM | lessannoyingcrm.com | The contact, by Zapier | $90 | Keeping it simple
 ```
 
-![Monthly CRM price for six people: monday CRM $72, Less Annoying CRM $90, HubSpot $120, Salesforce $150, Close $210, Attio $215, Omniscient $414](/assets/blog/best-crm-for-grain/six-people.svg)
+![Monthly CRM price for six people: Less Annoying CRM $90, HubSpot $120, monday CRM $120, Salesforce $150, Close $210, Attio $215, Omniscient $414](/assets/blog/best-crm-for-grain/six-people.svg)
 
 Grain comes on top of these. [See Grain's pricing](https://grain.com/pricing) for today's price of the two Full seats.
 
