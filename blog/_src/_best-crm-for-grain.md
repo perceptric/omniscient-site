@@ -122,7 +122,7 @@ Grain also suggests values for the fields you choose. For each field you can say
 **Cons:**
 
 - Grain Business needed here as well
-- Someone has to look after Salesforce
+- Someone has to look after Salesforce, and its cheapest plan has no API, so ask if Grain can connect to it
 - Too much for most agencies of six
 
 **Pricing (per user):**
