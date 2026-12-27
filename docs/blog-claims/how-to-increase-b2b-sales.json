@@ -1,0 +1,49 @@
+{
+  "evidence_scope": "Advice; levers checked against Cognism's guide to B2B sales; tryomniscient.com home, email sync, founders, inbound, prospecting and outreach pages; the fire door company is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "levers",
+      "claim": "200 leads x 25% = 50 quotes x 20% = 10 orders x $8,000 = $80,000. 240 leads: 60 quotes, 12 orders, $96,000 (+$16,000). 30% of 50 = 15 orders, $120,000 (+$40,000). $8,800 x 10 = $88,000 (+$8,000)",
+      "status": "math",
+      "evidence": "Sample quarter; 20% more leads, 10% bigger orders"
+    },
+    {
+      "id": "weekly",
+      "claim": "20 a week x 13 weeks = 260",
+      "status": "math",
+      "evidence": "Compared with 2,000 at once"
+    },
+    {
+      "id": "time",
+      "claim": "One day of five = 20%",
+      "status": "math",
+      "evidence": "Sample week"
+    },
+    {
+      "id": "discount",
+      "claim": "Margin 25% less a 10% discount = 15 points left of 25, so 40% of the profit is gone",
+      "status": "math",
+      "evidence": "On the original price"
+    },
+    {
+      "id": "example",
+      "claim": "Your 20 best customers, 14 pages of company history",
+      "status": "example",
+      "evidence": "Illustrations"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Emails needing a reply, quiet deals flagged, inbound leads get an owner and first email, lead finding, follow-ups that stop on reply, notes written",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/email-sync/ and https://tryomniscient.com/for/founders/ and https://tryomniscient.com/solutions/inbound/ and https://tryomniscient.com/product/prospecting/ and https://tryomniscient.com/product/outreach/"
+    },
+    {
+      "id": "order",
+      "claim": "Way number 11 and the other numbers in the table refer to the list above",
+      "status": "example",
+      "evidence": "The article's own list"
+    }
+  ]
+}
