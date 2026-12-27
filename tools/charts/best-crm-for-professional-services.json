@@ -1,0 +1,62 @@
+[
+ {
+  "file": "ten-people.svg",
+  "svgTitle": "Price for ten people",
+  "desc": "Capsule $180; HubSpot $200; Salesforce $250; Attio $355; Omniscient $390; Copper $590; Dynamics $650; Affinity $1,667.",
+  "type": "bars",
+  "label": "Price a month for ten people",
+  "title": "Capsule is the cheapest here and Affinity costs about nine times more",
+  "rows": [
+   {
+    "label": "Capsule",
+    "logo": "capsulecrm.com",
+    "value": 180.0,
+    "display": "$180"
+   },
+   {
+    "label": "HubSpot",
+    "logo": "hubspot.com",
+    "value": 200.0,
+    "display": "$200"
+   },
+   {
+    "label": "Salesforce",
+    "logo": "salesforce.com",
+    "value": 250.0,
+    "display": "$250"
+   },
+   {
+    "label": "Attio",
+    "logo": "attio.com",
+    "value": 355.0,
+    "display": "$355"
+   },
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 390.0,
+    "display": "$390",
+    "hero": true
+   },
+   {
+    "label": "Copper",
+    "logo": "copper.com",
+    "value": 590.0,
+    "display": "$590"
+   },
+   {
+    "label": "Dynamics",
+    "logo": "microsoft.com",
+    "value": 650.0,
+    "display": "$650"
+   },
+   {
+    "label": "Affinity",
+    "logo": "affinity.co",
+    "value": 1667.0,
+    "display": "$1,667"
+   }
+  ],
+  "foot": "Vendors' pricing pages, December 27, 2026. Affinity is billed yearly."
+ }
+]
