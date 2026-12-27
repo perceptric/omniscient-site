@@ -213,7 +213,7 @@ ZoomInfo connects to Zoho directly, both reading and sending. Zoho has its own d
 
 ### 7. Attio
 
-**Best for:** young companies with their own data model
+**Best for:** young companies that like a clean table
 
 Sellers can push records from ZoomInfo into Attio, and ZoomInfo's agents can, too. It's a newer connection. The extension doesn't recognize Attio's people yet, and it only goes in one direction.
 
@@ -221,7 +221,7 @@ Attio enriches companies by itself, so compare what it finds with what you're bu
 
 **Pros:**
 
-- Records arrive in your own structure
+- Records arrive in lists you design
 - Enriches by itself, too
 - Pleasant for sellers
 
@@ -278,7 +278,7 @@ Omniscient | tryomniscient.com | None, finds its own leads | $690 plus leads | S
 Microsoft Dynamics 365 | microsoft.com | Full, with an app | $650 | Microsoft companies
 Pipedrive | pipedrive.com | Export and extension | See Pipedrive's site | No operations person
 Zoho CRM | zoho.com | Both ways | See Zoho's site | Saving on software
-Attio | attio.com | Export | $355 | Own data model
+Attio | attio.com | Export | $355 | Clean tables
 monday CRM | monday.com | Reads your boards | $120 | Occasional use
 ```
 

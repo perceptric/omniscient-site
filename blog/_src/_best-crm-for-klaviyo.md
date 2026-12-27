@@ -192,7 +192,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Best for:** brands with stockists, press and creators
 
-Shops, journalists, the woman with the candle channel. Attio lets each be its own kind of record with its own list. A Zapier recipe creates or updates a record when a new profile shows up in Klaviyo.
+Shops, journalists, the woman with the candle channel. Attio lets you keep a separate list for each, with its own columns. A Zapier recipe creates or updates a record when a new profile shows up in Klaviyo.
 
 Filter that. You want the forty trade buyers in Attio, not the four thousand.
 
@@ -310,7 +310,7 @@ Now nobody who bought one candle gets a sales call, and no shop with three branc
 
 If you only sell to shoppers, stay in Klaviyo. If you sell to shops as well, start free with Attio, or take Nutshell so that every new stockist lands on the trade newsletter by itself. HubSpot is the one to grow into.
 
-When you'd like more Priyas, [ask Omniscient to find some](/). The first 100 are free.
+When you'd like more Priyas, [ask Omniscient to find some](/). The first 300 are free.
 
 **Read more:** [the best CRMs for founders](/blog/best-crm-for-founders/), or [our list of AI CRMs](/blog/best-ai-crm/).
 
@@ -329,5 +329,5 @@ A: It's free for up to 250 active profiles and 500 emails a month. Email starts 
 ```
 
 ```cta
-Describe the shops you'd love to be in, and Otto finds the first 100 for free.
+Describe the shops you'd love to be in, and Otto finds the first 300 for free.
 ```

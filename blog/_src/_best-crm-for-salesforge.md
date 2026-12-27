@@ -306,7 +306,7 @@ A CRM knows things Salesforge doesn't. Use that before you press start.
 
 HubSpot wins this one without much of a fight. The labels create deals, it's free for two, and the setup takes an evening. Attio is the better choice if your lists change all the time, and folk is the nicest for people you've met.
 
-If you'd like to try fewer emails and better reasons, [Omniscient](/) finds the first 100 people for free. Send forty. See what happens.
+If you'd like to try fewer emails and better reasons, [Omniscient](/) finds the first 300 people for free. Send forty. See what happens.
 
 **Read more:** our list of [AI CRMs](/blog/best-ai-crm/), or [folk CRM alternatives](/blog/folk-crm-alternatives/).
 

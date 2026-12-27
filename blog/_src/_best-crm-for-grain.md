@@ -213,7 +213,7 @@ That's a very good use of a recording. The designer hears the brief from the cli
 - Basic: [$12/month](https://mondaycrm.ai/pricing)
 - Standard: $17/month
 - Pro: $28/month
-- Every plan starts at three seats
+- Seats come in packs of 3, 5, 10, 15 and up
 
 **Six people pay:** $120 a month on Basic, because seats come in packs and you'd buy ten
 

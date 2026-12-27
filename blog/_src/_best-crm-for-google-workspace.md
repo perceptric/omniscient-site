@@ -239,7 +239,7 @@ Automation is on the Business plan, and NetHunt only gives the yearly price for 
 
 Connect Gmail and Attio builds your people and companies from the inbox, live. It's a bit magical the first time. You open it and there's everyone you've written to, sorted by company.
 
-After that it's yours to shape. Tables, views, your own record types. Google Drive files and folders can sync to a record, too.
+After that it's yours to shape. Tables, views, and on Pro your own record types. Google Drive files and folders can sync to a record, too.
 
 One detail worth knowing: events marked private in Google Calendar stay out of Attio. Your dentist remains your business.
 
@@ -372,5 +372,5 @@ A: It can be, if you check two things first: which emails it reads, and who in y
 ```
 
 ```cta
-Connect Gmail in a minute, tell Otto who you'd like to meet, and write to the first 100 people free.
+Connect Gmail in a minute, tell Otto who you'd like to meet, and write to the first 300 people free.
 ```

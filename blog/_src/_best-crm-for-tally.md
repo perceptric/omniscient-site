@@ -303,7 +303,7 @@ And write a better thank-you page. "Thanks, we'll be in touch" is what everyone 
 
 Attio is the easy winner. It connects without Zapier and it's free for one person. HubSpot is a good second if you want a mailing list, and Pipedrive if your form is really a request for a quote.
 
-When you're ready to go and find people instead of waiting for them, [Omniscient](/) will show you the first 100.
+When you're ready to go and find people instead of waiting for them, [Omniscient](/) will show you the first 300.
 
 **Read more:** our [Attio review](/blog/attio-review/), or [the best CRMs for founders](/blog/best-crm-for-founders/).
 

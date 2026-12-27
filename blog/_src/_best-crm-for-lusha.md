@@ -353,5 +353,5 @@ A: It checks for existing contacts and companies before it exports to HubSpot an
 ```
 
 ```cta
-Describe who you sell to, and let Otto bring the first 100 free, each with a reason to write.
+Describe who you sell to, and let Otto bring the first 300 free, each with a reason to write.
 ```

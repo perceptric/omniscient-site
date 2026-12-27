@@ -34,7 +34,7 @@
     },
     {
       "id": "monday-plans",
-      "claim": "Basic $12 a seat billed yearly or $18 monthly, Standard $17 or $25, Pro $28 or $41, from 3 seats. 1,000 active contacts and deals on Basic, 10,000 on Standard. Sequences and mass email from Pro. 250 automations a month on Standard, 25,000 on Pro. 14-day trial, no card",
+      "claim": "Basic $12 a seat billed yearly or $18 monthly, Standard $17 or $25, Pro $28 or $41, seats sold in packs of 3, 5, 10, 15 and up. 1,000 active contacts and deals on Basic, 10,000 on Standard. Sequences and mass email from Pro. 250 automations a month on Standard, 25,000 on Pro. 14-day trial, no card",
       "status": "supported",
       "evidence": "https://mondaycrm.ai/pricing"
     },
@@ -70,7 +70,7 @@
     },
     {
       "id": "seven",
-      "claim": "7 x $69 = $483; 4 x $69 = $276; 7 x $20 = $140; 7 x $100 = $700; 7 x $12 = $84; $40 + 6 x $35 = $250; 7 x $35 = $245",
+      "claim": "7 x $69 = $483; 4 x $69 = $276; 7 x $20 = $140; 7 x $100 = $700; monday CRM seats come in packs, so 10 x $12 = $120; $40 + 6 x $35 = $250; 7 x $35 = $245",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },

@@ -201,9 +201,9 @@ As a CRM it's lighter than the ones above. As a way to keep your word, it's grea
 - Basic: [$12/month](https://mondaycrm.ai/pricing)
 - Standard: $17/month
 - Pro: $28/month
-- Every plan starts at three seats
+- Seats come in packs of 3, 5, 10, 15 and up
 
-**Seven people pay:** $84 a month on Basic
+**Seven people pay:** $120 a month on Basic, because seats come in packs and you'd buy ten
 
 ### 7. Attio
 
@@ -267,12 +267,12 @@ HubSpot | hubspot.com | Direct, on the timeline | $140 | Several teams
 Pipedrive | pipedrive.com | Direct, activity or note | See Pipedrive's site | Deals
 Salesforce | salesforce.com | Direct, with clips | $700 | Forecast meetings
 Zoho CRM | zoho.com | Direct, notes and transcript | See Zoho's site | Low prices
-monday CRM | monday.com | Direct, tasks | $84 | Keeping promises
+monday CRM | monday.com | Direct, tasks | $120 for ten seats | Keeping promises
 Attio | attio.com | Zapier, notes and tasks | $250 | Startups
 Close | close.com | Zapier, notes | $245 plus calls | Phone teams
 ```
 
-![Monthly CRM price for seven people: monday CRM $84, HubSpot $140, Close $245, Attio $250, Omniscient $483, Salesforce $700](/assets/blog/best-crm-for-tldv/seven-people.svg)
+![Monthly CRM price for seven people: monday CRM $120, HubSpot $140, Close $245, Attio $250, Omniscient $483, Salesforce $700](/assets/blog/best-crm-for-tldv/seven-people.svg)
 
 These are the CRM alone. [See tl;dv's pricing](https://tldv.io/app/pricing/) for the plan that includes your connection.
 

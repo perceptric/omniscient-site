@@ -244,6 +244,7 @@ Limits:
 - Basic allows 5 columns per board and Standard allows 15. Why it matters: Five columns go quickly once you track owner, stage, value, close date and next step.
 - The trial AI credits are given one time: 6,000 on Basic, Standard and Pro. Why it matters: Budget for the paid AI credits add-on if the team plans to use the AI every month.
 - An annual plan is paid in one upfront payment. Why it matters: Five Pro seats at $28 means $1,680 due on day one.
+- monday CRM sells seats in packs: 3, 5, 10, 15, 20, 25, 30 and 40 (mondaycrm.ai/pricing, December 27, 2026). Why it matters: Seven people pay for ten seats, so never multiply the price by the exact headcount.
 - After the refund period, monday gives no refunds for downgrades. Why it matters: Start with the seats and plan you need now, because moving down later doesn't return money.
 
 Strengths:

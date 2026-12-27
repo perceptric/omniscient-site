@@ -351,5 +351,5 @@ A: For careful outreach from your own mailbox, yes. For high volumes over many m
 ```
 
 ```cta
-Write to fewer people who fit better. Otto finds the first 100 free and keeps the deal when they answer.
+Write to fewer people who fit better. Otto finds the first 300 free and keeps the deal when they answer.
 ```

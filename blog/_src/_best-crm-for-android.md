@@ -293,7 +293,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - Basic: [$39/month](/pricing/), plus $0.04 a lead
 - Pro: $69/month, plus $0.03 a lead
 - Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 100 leads, no card
+- 14-day trial of Pro with 300 leads, no card
 
 **Five people pay:** $195 a month on Basic, plus leads
 
@@ -354,5 +354,5 @@ A: In the browser, yes. There's no app to install, so for a day on the road pick
 ```
 
 ```cta
-Fill next week's route tonight. Your first 100 people to visit are free.
+Fill next week's route tonight. Your first 300 people to visit are free.
 ```
