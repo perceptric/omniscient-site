@@ -1,0 +1,31 @@
+{
+  "evidence_scope": "Definition checked against Salesforce's AI SDR guide; tryomniscient.com prospecting and outreach pages; the floor scales company is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "An AI SDR automates top-of-funnel activities like lead qualification, outreach and engagement and schedules meetings for human reps",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/ai-sales-agent/ai-sdr/"
+    },
+    {
+      "id": "week",
+      "claim": "60 companies less 15 = 45; less 4 = 41 emails; 3 of 41 = about 7%; compared with 400",
+      "status": "math",
+      "evidence": "Sample week; before, 12 companies and 12 emails"
+    },
+    {
+      "id": "example",
+      "claim": "200 companies, 50 emails, 2,000 or 20 emails, 40 possible customers, under 80 words, 20 a day, a reply at 9:02",
+      "status": "example",
+      "evidence": "Advice and illustrations"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Finds companies and people with work emails, marks who is in the CRM; emails from your own mailbox stop on reply or booking; LinkedIn steps sent by hand",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/prospecting/ and https://tryomniscient.com/product/outreach/"
+    }
+  ]
+}
