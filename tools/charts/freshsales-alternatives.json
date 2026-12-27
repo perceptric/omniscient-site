@@ -1,0 +1,62 @@
+[
+ {
+  "file": "seven-people.svg",
+  "svgTitle": "What seven people cost a month with automatic follow-ups",
+  "desc": "Freshsales Pro $273; Omniscient Basic $273; monday CRM Pro $280; Nutshell Pro $294; Salesflare Pro $343; Attio Pro $574; HubSpot Professional $630; Close Growth $693",
+  "type": "bars",
+  "label": "Seven people, billed yearly",
+  "title": "A month, with automatic follow-ups",
+  "rows": [
+   {
+    "label": "Freshsales Pro",
+    "logo": "freshsales.io",
+    "value": 273,
+    "display": "$273"
+   },
+   {
+    "label": "Omniscient Basic",
+    "logo": "tryomniscient.com",
+    "value": 273,
+    "display": "$273",
+    "hero": true
+   },
+   {
+    "label": "monday CRM Pro",
+    "logo": "monday.com",
+    "value": 280,
+    "display": "$280"
+   },
+   {
+    "label": "Nutshell Pro",
+    "logo": "nutshell.com",
+    "value": 294,
+    "display": "$294"
+   },
+   {
+    "label": "Salesflare Pro",
+    "logo": "salesflare.com",
+    "value": 343,
+    "display": "$343"
+   },
+   {
+    "label": "Attio Pro",
+    "logo": "attio.com",
+    "value": 574,
+    "display": "$574"
+   },
+   {
+    "label": "HubSpot Professional",
+    "logo": "hubspot.com",
+    "value": 630,
+    "display": "$630"
+   },
+   {
+    "label": "Close Growth",
+    "logo": "close.com",
+    "value": 693,
+    "display": "$693"
+   }
+  ],
+  "foot": "monday CRM is priced for ten seats. Omniscient's leads, Close's calls and HubSpot's onboarding are extra."
+ }
+]
