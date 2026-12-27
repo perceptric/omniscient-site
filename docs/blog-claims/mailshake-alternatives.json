@@ -1,0 +1,138 @@
+{
+ "evidence_scope": "Pricing and feature pages of Mailshake, Instantly, Salesforge, lemlist, Apollo, Mixmax, Close, HubSpot; Outreach's help center; LinkedIn and Google help; tryomniscient.com",
+ "checked": "2026-12-27",
+ "claims": [
+  {
+   "id": "mailshake",
+   "claim": "Email Outreach $49 a month (unlimited users, 2 addresses, unlimited sends), extra mailbox $12, Sales Engagement $99 with 10 addresses and a dialer, no free trial, billed for sending addresses, Data Finder $19",
+   "status": "supported",
+   "evidence": "https://mailshake.com/pricing/"
+  },
+  {
+   "id": "mailshake-linkedin",
+   "claim": "LinkedIn Automation isn't available yet, coming soon, $19 a month per account",
+   "status": "supported",
+   "evidence": "https://mailshake.com/linkedin-automation/"
+  },
+  {
+   "id": "mailshake-leads",
+   "claim": "Mark leads won or lost in Mailshake, Lead Catcher",
+   "status": "supported",
+   "evidence": "https://mailshake.com/features/"
+  },
+  {
+   "id": "instantly",
+   "claim": "Growth $47 (5,000 emails, 1,000 uploaded contacts, unlimited accounts and warmup), Hypergrowth $107 (25,000 contacts, 125,000 emails, built-in CRM), Light Speed $358; 450M+ lead database sold as credits",
+   "status": "supported",
+   "evidence": "https://instantly.ai/pricing"
+  },
+  {
+   "id": "instantly-linkedin",
+   "claim": "Outreach page mentions email, LinkedIn and webhook sequences",
+   "status": "supported",
+   "evidence": "https://instantly.ai/outreach"
+  },
+  {
+   "id": "google",
+   "claim": "Keep spam rates below 0.3%",
+   "status": "supported",
+   "evidence": "https://support.google.com/mail/answer/81126"
+  },
+  {
+   "id": "salesforge",
+   "claim": "Pro $48 for 1 user and 1 LinkedIn sender, Growth $96 with unlimited users and LinkedIn senders, billed monthly; unlimited mailboxes; Agent Frank $499; 14-day trial",
+   "status": "supported",
+   "evidence": "https://www.salesforge.ai/pricing"
+  },
+  {
+   "id": "salesforge-li",
+   "claim": "Profile view, connection, email in one sequence; LinkedIn reply pauses email; Primebox mobile app",
+   "status": "supported",
+   "evidence": "https://www.salesforge.ai/linkedin-automation"
+  },
+  {
+   "id": "linkedin",
+   "claim": "LinkedIn doesn't permit software that automates activity; accounts may be restricted",
+   "status": "supported",
+   "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+  },
+  {
+   "id": "lemlist",
+   "claim": "Email $69 a month, unlimited users, 50,000 emails; Multichannel $109 a user monthly; yearly saves 20%; LinkedIn, SMS, calls; WhatsApp and dialers add-ons; 650M+ database; 14-day trial of Multichannel features",
+   "status": "supported",
+   "evidence": "https://www.lemlist.com/pricing"
+  },
+  {
+   "id": "apollo",
+   "claim": "Free plan with no time limit ($0), Basic $49, Professional $79 a seat a month billed yearly; same plan for all; unused and bought credits expire; sequences for every account",
+   "status": "supported",
+   "evidence": "https://www.apollo.io/pricing"
+  },
+  {
+   "id": "apollo-engage",
+   "claim": "Sequence steps across email, call and networking platforms; dialer",
+   "status": "supported",
+   "evidence": "https://www.apollo.io/product/sales-engagement"
+  },
+  {
+   "id": "mixmax",
+   "claim": "Free for 50 recipients, $29 for 100, $89 for 1,500 per user a month billed yearly; scheduling and AI notes included; dialer add-on; works in Gmail; 14-day trial without a card",
+   "status": "supported",
+   "evidence": "https://www.mixmax.com/pricing"
+  },
+  {
+   "id": "close",
+   "claim": "Growth $99 yearly or $109 monthly a user; workflows from Growth; usage on top; unlimited leads; 14-day trial",
+   "status": "supported",
+   "evidence": "https://www.close.com/pricing"
+  },
+  {
+   "id": "close-wf",
+   "claim": "Workflows with email, text, call tasks, stop on reply",
+   "status": "supported",
+   "evidence": "https://www.close.com/workflows"
+  },
+  {
+   "id": "hubspot",
+   "claim": "Sequences: automated email, call, InMail and connection request tasks; one-to-one, from connected inbox; stops on reply or booking",
+   "status": "supported",
+   "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+  },
+  {
+   "id": "hubspot-price",
+   "claim": "Sales Hub Professional starts at $100 a seat a month; $1,500 onboarding",
+   "status": "supported",
+   "evidence": "https://www.hubspot.com/products/sales and docs/blog-tool-facts.md (hubspot.com/pricing/sales)"
+  },
+  {
+   "id": "outreach",
+   "claim": "Step types, activation permission, topics in the help center, Salesforce list view",
+   "status": "supported",
+   "evidence": "https://support.outreach.io/support/solutions/articles/159000425632-how-to-create-an-outreach-sequence"
+  },
+  {
+   "id": "omniscient",
+   "claim": "Basic $47 monthly or $39 yearly a seat plus $0.04 a lead; unlimited outreach emails within mailbox limits; replies sorted; LinkedIn steps sent by hand; asking about customers on Pro; 14-day trial without a card; no phone dialer",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/outreach/"
+  },
+  {
+   "id": "bill",
+   "claim": "3 reps: Mailshake $49 + $12 = $61; Omniscient 3 x $47 = $141; Apollo 3 x $49 = $147; HubSpot 3 x $100 = $300; Close 3 x $109 = $327; lemlist Multichannel 3 x $109 = $327; $61 - $47 = $14",
+   "status": "math",
+   "evidence": "Sums of the prices above"
+  },
+  {
+   "id": "volume",
+   "claim": "600 x 4 = 2,400 emails; 2,400 / 20 = 120 a day; 120 / 40 = 3 mailboxes; 600 / 3 = 200 each",
+   "status": "math",
+   "evidence": "Arithmetic"
+  },
+  {
+   "id": "example",
+   "claim": "Translation agency with three reps, 600 prospects, 40 a day per mailbox; 60 hospitals; 80 careful emails; 5,000 cold emails; farm of 25; eleven answers; thirty or twenty reps; half speed 20 a day; two or three weeks; the $300 tool",
+   "status": "example",
+   "evidence": "Sample workload and advice"
+  }
+ ]
+}
