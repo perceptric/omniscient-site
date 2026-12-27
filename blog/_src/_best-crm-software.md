@@ -59,22 +59,22 @@ How do most of your customers start?
 Prices are in US dollars, on yearly billing, and were read on December 27, 2026.
 
 ```tools
-Tool | Domain | Best feature | Starting price
-Omniscient | tryomniscient.com | Finds leads, contacts them and keeps deals current | [$39/seat/month](/pricing/)
-HubSpot | hubspot.com | Sales and marketing on one database | [$0 for two users](https://www.hubspot.com/products/sales)
-Salesforce | salesforce.com | Can be shaped to almost any process | [$25/user/month](https://www.salesforce.com/sales/pricing/)
-Microsoft Dynamics 365 Sales | dynamics.microsoft.com | Works inside Outlook, Teams and Excel | [$65/user/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
-Pipedrive | pipedrive.com | A pipeline anyone can read | [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
-Zoho CRM | zoho.com | A lot of features, and a free plan for three | [$0 for three users](https://www.zoho.com/crm/zohocrm-pricing.html)
-monday CRM | monday.com | Sales and delivery on the same boards | [$12/seat/month, from three users](https://mondaycrm.ai/pricing)
-Close | close.com | Phone, text and email in one screen | [$9/month for one user](https://www.close.com/pricing)
-Attio | attio.com | You design the records | [$0 for three seats](https://attio.com/pricing)
-Freshsales | freshsales.io | Phone, chat and email at a low entry price | [$9/user/month](https://www.freshworks.com/crm/pricing/)
-Copper | copper.com | Lives inside Gmail | [$23/seat/month](https://www.copper.com/pricing)
-Nutshell | nutshell.com | Free live support and data migration | [$13/user/month](https://www.nutshell.com/pricing)
-folk | folk.app | Saves contacts from LinkedIn and WhatsApp | [$24/user/month](https://www.folk.app/pricing)
-Less Annoying CRM | lessannoyingcrm.com | One plan with everything in it | [$15/user/month](https://www.lessannoyingcrm.com/pricing)
-Twenty | twenty.com | Open source | [$9/user/month](https://twenty.com/pricing)
+Tool | Domain | Best feature | Starting price | Best for
+Omniscient | tryomniscient.com | Finds leads, contacts them and keeps deals current | [$39/seat/month](/pricing/) | B2B teams that contact new customers
+HubSpot | hubspot.com | Sales and marketing on one database | [$0 for two users](https://www.hubspot.com/products/sales) | Teams with many marketing leads
+Salesforce | salesforce.com | Can be shaped to almost any process | [$25/user/month](https://www.salesforce.com/sales/pricing/) | Large companies with an admin
+Microsoft Dynamics 365 Sales | dynamics.microsoft.com | Works inside Outlook, Teams and Excel | [$65/user/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing) | Companies on Microsoft 365
+Pipedrive | pipedrive.com | A pipeline anyone can read | [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing) | Small teams new to a CRM
+Zoho CRM | zoho.com | A lot of features, and a free plan for three | [$0 for three users](https://www.zoho.com/crm/zohocrm-pricing.html) | Teams that want many features for less
+monday CRM | monday.com | Sales and delivery on the same boards | [$12/seat/month, from three users](https://mondaycrm.ai/pricing) | Agencies and installers
+Close | close.com | Phone, text and email in one screen | [$9/month for one user](https://www.close.com/pricing) | Phone sales
+Attio | attio.com | You design the records | [$0 for three seats](https://attio.com/pricing) | Teams with their own record types
+Freshsales | freshsales.io | Phone, chat and email at a low entry price | [$9/user/month](https://www.freshworks.com/crm/pricing/) | Sites with live chat
+Copper | copper.com | Lives inside Gmail | [$23/seat/month](https://www.copper.com/pricing) | Google Workspace teams
+Nutshell | nutshell.com | Free live support and data migration | [$13/user/month](https://www.nutshell.com/pricing) | Teams leaving a spreadsheet
+folk | folk.app | Saves contacts from LinkedIn and WhatsApp | [$24/user/month](https://www.folk.app/pricing) | Recruiters and partnerships
+Less Annoying CRM | lessannoyingcrm.com | One plan with everything in it | [$15/user/month](https://www.lessannoyingcrm.com/pricing) | People who want one simple plan
+Twenty | twenty.com | Open source | [$9/user/month](https://twenty.com/pricing) | Teams with a developer
 ```
 
 ## Best for B2B teams that go out and find customers
