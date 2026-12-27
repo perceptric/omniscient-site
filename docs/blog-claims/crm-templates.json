@@ -1,0 +1,8 @@
+{"evidence_scope":"Google Docs Editors help on importing and dropdowns, attio.com/pricing, HubSpot pricing, tryomniscient.com/pricing, three CSV files on this site, and a sample sign shop","checked":"2026-12-27","claims":[
+{"id":"google-import","claim":"In Google Sheets, File > Import accepts CSV with options such as Replace current sheet and Insert new sheets","status":"supported","evidence":"https://support.google.com/docs/answer/40608"},
+{"id":"google-dropdown","claim":"Insert > Dropdown makes a dropdown list for selected cells","status":"supported","evidence":"https://support.google.com/docs/answer/186103"},
+{"id":"free-plans","claim":"HubSpot and Attio have free plans","status":"supported","evidence":"https://www.hubspot.com/pricing/sales and https://attio.com/pricing"},
+{"id":"omniscient","claim":"14-day trial and no free plan; CSV import, email saved on the record, follow-ups by stage, lead lists","status":"supported","evidence":"https://tryomniscient.com/pricing/"},
+{"id":"count","claim":"3 sheets: Sheet 1, Sheet 2, Sheet 3; two formulas; four signs to switch and one to stay","status":"math","evidence":"Counted on the page"},
+{"id":"example","claim":"Sign shop with three people and around 90 customers; phones 555-0141, 555-0172, 555-0118; deals of $1,850, $4,200, $11,400, $960 and $2,300 with dates Jan 6, 8, 12 and 14; log on Dec 18 and 19; board on January 20; 34 columns in a typical template; ranges to H500; 8 AM","status":"example","evidence":"Rows in the downloadable sheets"},
+{"id":"math","claim":"$17,450 of open deals; 20 minutes a day each over 21 days is 14 hours for two people","status":"math","evidence":"1,850 + 4,200 + 11,400 = 17,450; 2 x 20 x 21 = 840 minutes = 14 h"}]}
