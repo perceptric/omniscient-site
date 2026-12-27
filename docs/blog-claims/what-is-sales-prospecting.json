@@ -1,0 +1,43 @@
+{
+  "evidence_scope": "Definition checked against Cognism's sales prospecting guide; tryomniscient.com/product/find-leads; the rota app and its ratios are a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "Prospecting is identifying potential customers and reaching out to start a conversation",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/b2b-prospecting"
+    },
+    {
+      "id": "example",
+      "claim": "Shift-planning app for restaurants, 85 staff, groups with 3 to 10 locations, fifty companies, 25 companies on Monday",
+      "status": "example",
+      "evidence": "Sample business and list sizes"
+    },
+    {
+      "id": "ratios",
+      "claim": "1 in 4 opportunities, 1 in 2 meetings and 1 in 25 people contacted",
+      "status": "example",
+      "evidence": "Sample ratios, worded as 'say'"
+    },
+    {
+      "id": "backward",
+      "claim": "2 customers x 4 = 8 opportunities, x 2 = 16 meetings, x 25 = 400 people a month, / 20 working days = 20 a day",
+      "status": "math",
+      "evidence": "Multiplied from the sample ratios"
+    },
+    {
+      "id": "better",
+      "claim": "At 1 in 15, 16 x 15 = 240 people a month, / 20 = 12 a day",
+      "status": "math",
+      "evidence": "16 x 15 and 240 / 20"
+    },
+    {
+      "id": "omniscient-leads",
+      "claim": "Omniscient builds a lead list with work emails from a description, and you choose who to save",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/find-leads/"
+    }
+  ]
+}
