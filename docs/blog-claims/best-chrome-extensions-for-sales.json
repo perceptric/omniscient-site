@@ -1,0 +1,114 @@
+{
+  "evidence_scope": "Product and pricing pages of HubSpot, Mixmax, Streak, Apollo, Lusha, Fireflies, Claude and Omniscient, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "hubspot-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "mixmax-plans",
+      "claim": "Free for 50 recipients a month; $29 a user for 100, $89 for 1,500, $129 for 3,000, billed yearly; all features on every paid plan; 14-day trial; Gmail",
+      "status": "supported",
+      "evidence": "https://www.mixmax.com/pricing"
+    },
+    {
+      "id": "streak-plans",
+      "claim": "Free plan is $0. Free Gmail tools with no pipelines, Pro $49 a user billed yearly or $59 monthly, Pro+ $69 or $89, Enterprise $129 or $159. Automations and Zapier from Pro+. 20 AI credits a user on Pro, 150 on Pro+. 14-day trial of Pro+",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "apollo-plans",
+      "claim": "Free $0 with no time limit, sending from Gmail only; Basic $49 a seat billed yearly; Professional $79 with AI, call recording and CRM links; everyone on the same plan; unused credits expire; 240M+ (240 million) contacts and 30M+ accounts; agents research, build lists, write outreach, follow up and book meetings, asking at key moments; works inside Claude and ChatGPT",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing, https://www.apollo.io/ and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "lusha-plans",
+      "claim": "Free 40 credits a month; Starter $37.45 a month billed yearly ($49.90 monthly) with 400 credits; Pro $52.45 ($69.90) with 600; Premium $299.95 ($399.90) with 3,400 (3400); priced by credits; 515M+ contacts and 29M+ companies; each email has a confidence score and date; MCP",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/ and https://www.lusha.com/"
+    },
+    {
+      "id": "fireflies-plans",
+      "claim": "Free $0; Pro $10 a seat billed yearly or $18 monthly with unlimited transcription; Business $19 or $29 with video recording and unlimited storage; Enterprise $39 yearly",
+      "status": "supported",
+      "evidence": "https://fireflies.ai/pricing"
+    },
+    {
+      "id": "claude-plans",
+      "claim": "Free; Pro $17 a month with a yearly payment of $200 or $20 monthly; Max from $100",
+      "status": "supported",
+      "evidence": "https://claude.com/pricing"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "hubx",
+      "claim": "Free email tracking with the Sales extension for Gmail, Outlook and Office 365",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales/email-tracking"
+    },
+    {
+      "id": "mixx",
+      "claim": "Extension for Gmail, first ten minutes",
+      "status": "supported",
+      "evidence": "https://www.mixmax.com/"
+    },
+    {
+      "id": "strx",
+      "claim": "Free email and link tracking, snippets, mail merge 50 a day",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "apx",
+      "claim": "Free extension, 1M+ (more than a million) users, find emails, add to a sequence",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/product/chrome-extension"
+    },
+    {
+      "id": "lux",
+      "claim": "Contact data on professional networks, CRM and company sites",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/lusha-extension/"
+    },
+    {
+      "id": "firx",
+      "claim": "Chrome extension, live transcription, 100+ languages",
+      "status": "supported",
+      "evidence": "https://fireflies.ai/pricing"
+    },
+    {
+      "id": "clx",
+      "claim": "Reads, clicks, types and fills forms; paid plans only; Anthropic calls it still risky",
+      "status": "supported",
+      "evidence": "https://claude.com/claude-in-chrome and https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome"
+    },
+    {
+      "id": "lir",
+      "claim": "Rules on browser extensions",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "own",
+      "claim": "Works on click, up to 10 at a time, work email, shows owner, deal and recent emails, Chrome, Edge, Arc and Brave",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension/"
+    },
+    {
+      "id": "example",
+      "claim": "Nineteen icons and eleven hidden, a day with 9:05, 9:40, 10:15, 11:00, 14:30 and 16:00, twelve supplier pages, Sara and Tom",
+      "status": "example",
+      "evidence": "the example day"
+    }
+  ]
+}
