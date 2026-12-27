@@ -584,5 +584,96 @@ function mount({ stage, svg, read }, value) {
 }
 hairline({ name: "field", means: "A market as a grid of companies. The ones near the pointer stand up, and the closest one lights up.", rules: [1, 3, 5, 6], range: [34, 52, 70], tour: [[130, 190], [200, 150], [280, 190], [200, 230], null], mount });
 }
+{
+/** Leads: a floor of open spots. The bigger the pack, the more people stand up on it, and one after another lights up as found. */
+const NX = 5, NY = 4, PITCH = 29, PAD = 16, W = PAD * 2 + (NX - 1) * PITCH, D = PAD * 2 + (NY - 1) * PITCH, HOLD = [3, 6, 10, 15, 20];
+function mount({ stage, svg, read }, value) {
+  const C = Cam(45, 0.5, 1.98);
+  fit(C, [[0, 0, -5], [W, D, -5], [W, 0, 0], [0, D, 0], [0, 0, 26]], 200, 164);
+  const P = proj(C), front = facing(C), g = mk("g", {}, svg);
+  let count = 0, paused = false, clock = 0, found = -1, near = null;
+  put(solid(g), box(P, front, 0, 0, W, D, -5, 0, 10, 2));
+  const spots = Array.from({ length: NX * NY }, (_, k) => { const i = k % NX, j = (k / NX) | 0; return { x: PAD + i * PITCH, y: PAD + j * PITCH, rank: 0 }; });
+  // the same shuffled order every time, so people turn up all over the floor
+  spots.map((s, k) => [(k * 7 + 9) % 20, s]).sort((a, b) => a[0] - b[0]).forEach(([, s], r) => (s.rank = r));
+  spots.sort((a, b) => a.x + a.y - b.x - b.y);
+  spots.forEach((s) => place(flatDot(g, C, 1.7, "dot off"), P(s.x, s.y, 0)));
+  spots.forEach((s) => { s.up = spring(0, { k: 170, c: 15, eps: 0.002 }); s.hop = spring(0, { k: 190, c: 14, eps: 0.02 }); s.el = solid(g); s.head = mk("ellipse", { class: "sil" }, s.el.g); s.was = NaN; });
+  const draw = (s) => {
+    const u = clamp(s.up.x, 0, 1.25), key = u * 100 + s.hop.x;
+    if (key === s.was) return;
+    s.was = key; s.el.g.style.display = u < 0.03 ? "none" : "";
+    if (u < 0.03) return;
+    const z = Math.max(0, s.hop.x), h = 13 * u, R = 7 * Math.min(1, 0.4 + u * 0.6), c = P(s.x, s.y, z + h + 5.6 * u), r = 5.2 * C.S * Math.min(1.05, u);
+    put(s.el, disc(P, front, s.x, s.y, R, z, z + h, 1.8));
+    s.head.setAttribute("cx", r2(c[0])); s.head.setAttribute("cy", r2(c[1])); s.head.setAttribute("rx", r2(r)); s.head.setAttribute("ry", r2(r));
+  };
+  const light = (k) => { found = k; spots.forEach((s) => { const on = s.rank === k; s.el.sil.classList.toggle("hi", on); s.head.classList.toggle("hi", on); s.hop.t = on ? 7 : 0; }); };
+  const aim = (v) => { const a = clamp(v, 0, 4), i = Math.min(3, a | 0); count = Math.round(lerp(HOLD[i], HOLD[i + 1], a - i)); spots.forEach((s) => (s.up.t = s.rank < count ? 1 : 0)); if (found >= count || found < 0) light(count - 1); read.textContent = `${count} people`; };
+  aim(value);
+  const api = live(stage, svg, (dt) => {
+    let m = false;
+    if (!paused && !near) { clock += dt; if (clock > 0.95) { clock = 0; light((found + 1) % count); } m = true; }
+    for (const s of spots) { if (stepS(s.up, dt)) m = true; if (stepS(s.hop, dt)) m = true; draw(s); }
+    return m;
+  }, (p) => {
+    near = p; let best = null, d = 1e9;
+    for (const s of spots) { if (s.rank >= count) continue; const q = P(s.x, s.y, 9), e = Math.hypot(q[0] - p[0], q[1] - p[1]); if (e < d) { d = e; best = s; } }
+    if (best && best.rank !== found) light(best.rank);
+  }, () => { near = null; clock = 0; }, aim);
+  api.still = (on) => { paused = on; api.set(api.at ?? value); };
+  const set = api.set; api.set = (v) => { api.at = v; set(v); };
+  return api;
+}
+hairline({ name: "leads", means: "A floor of open spots. The bigger the pack, the more people stand up, and each one lights up as it is found.", rules: [1, 3, 5, 8], range: [0, 1, 4], tour: [], mount });
+}
+{
+/** Outbox: envelopes slide off a tray and fly away. The bigger the pack, the more lanes are sending. */
+const LANES = 5, PITCH = 30, W = LANES * PITCH + 8, Y1 = 84, Y0 = -62, EACH = 3, EW = 26, ED = 19, SPEED = 0.17;
+function mount({ stage, svg, read }, value) {
+  const C = Cam(45, 0.5, 1.78);
+  fit(C, [[0, 24, -5], [W, 100, -5], [W, 24, 0], [0, 100, 0], [W, -44, 30], [0, -44, 30]], 200, 160);
+  const P = proj(C), front = facing(C), g = mk("g", {}, svg);
+  let at = 0, paused = false, fast = 1;
+  put(solid(g), box(P, front, 0, 24, W, 100, -5, 0, 9, 2));
+  const mid = (i) => 4 + PITCH * (i + 0.5);
+  const lanes = Array.from({ length: LANES }, (_, i) => {
+    mk("path", { class: "nf dash", d: seg(P(mid(i), 32, 0), P(mid(i), 92, 0)) }, g);
+    return { i, on: spring(0, { k: 60, c: 14, eps: 0.004 }) };
+  });
+  for (const L of lanes) {
+    const row = mk("g", {}, g);
+    L.row = row;
+    L.mail = Array.from({ length: EACH }, (_, k) => { const el = solid(row), flap = mk("path", { class: "nf" }, el.g); return { el, flap, t: ((k + 0.5) / EACH + L.i * 0.23) % 1 }; });
+    // the one nearest the viewer is painted last
+    L.mail.slice().sort((a, b) => b.t - a.t).forEach((m) => row.append(m.el.g));
+    if (L.i === 2) { L.mail[0].el.sil.classList.add("hi"); }
+  }
+  const fly = (L, m) => {
+    const t = m.t, x = mid(L.i), y = lerp(Y1, Y0, t), rise = clamp((t - 0.38) / 0.62, 0, 1), z = 46 * rise * rise, lift = 5 * rise;
+    const show = clamp(t / 0.12, 0, 1) * clamp((1 - t) / 0.2, 0, 1) * clamp(L.on.x, 0, 1);
+    m.el.g.style.opacity = r2(show); m.el.g.style.display = show < 0.02 ? "none" : "";
+    if (show < 0.02) return;
+    const x0 = x - EW / 2, x1 = x + EW / 2, y0 = y - ED / 2, y1 = y + ED / 2;
+    put(m.el, box(P, front, x0, y0, x1, y1, z + 0.6, z + 2.6, 2, 0.8));
+    m.flap.setAttribute("d", open([P(x0 + 1.4, y1 - 1.2, z + 2.6), P(x, y - 0.6 - lift * 0.1, z + 2.6), P(x1 - 1.4, y1 - 1.2, z + 2.6)]));
+  };
+  const aim = (v) => { at = v; lanes.forEach((L) => { const r = [2, 1, 3, 0, 4].indexOf(L.i); L.on.t = clamp(v + 1 - r, 0, 1); }); read.textContent = `${Math.ceil(v) + 1} lanes`; };
+  aim(value);
+  lanes.forEach((L) => { L.on.x = L.on.t; L.mail.forEach((m) => fly(L, m)); });
+  const api = live(stage, svg, (dt) => {
+    let m = false;
+    const go = paused ? 0 : dt * SPEED * fast * (1 + at * 0.12);
+    for (const L of lanes) {
+      if (stepS(L.on, dt)) m = true;
+      for (const e of L.mail) { e.t += go; if (e.t >= 1) { e.t -= 1; L.row.append(e.el.g); } fly(L, e); }
+    }
+    return m || !paused;
+  }, () => { fast = 1.9; }, () => { fast = 1; }, aim);
+  api.still = (on) => { paused = on; api.set(at); };
+  return api;
+}
+hairline({ name: "outbox", means: "Envelopes slide off a tray and fly away. The bigger the pack, the more lanes are sending.", rules: [1, 2, 5, 8], range: [0, 1, 4], tour: [], mount });
+}
 }
 export default FIGS;
