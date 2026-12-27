@@ -1,0 +1,17 @@
+{
+  "evidence_scope": "Twenty's MCP help page, introduction, AI overview and pricing page; Claude help center on custom connectors; Attio, HubSpot and Close MCP pages; tryomniscient.com.",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "server", "claim": "Every Cloud workspace has an MCP server; address is workspace URL plus /mcp; self-hosted uses its own domain and SERVER_URL must match; config from Settings, AI, MCP; OAuth or API key; config file places; about a hundred tools; tool names; delete to trash, destroy permanent; modes direct and meta; Claude, Claude Code, Codex and ChatGPT load tools on demand; skills load in Claude; troubleshooting 401, no browser, timeout; API key at Settings, Developers, API and role at Settings, Members, Roles", "status": "supported", "evidence": "https://docs.twenty.com/user-guide/ai/capabilities/mcp"},
+    {"id": "notfor", "claim": "Twenty says it isn't for 'Teams that want a CRM they never have to think about'; open source, self-hostable", "status": "supported", "evidence": "https://docs.twenty.com/getting-started/introduction.md"},
+    {"id": "chat", "claim": "Twenty's chat knows the page you are on", "status": "supported", "evidence": "https://docs.twenty.com/user-guide/ai/overview.md"},
+    {"id": "claude-net", "claim": "Claude reaches remote servers from Anthropic's cloud over the public internet; local config servers in Claude Desktop use the local network", "status": "supported", "evidence": "https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp"},
+    {"id": "claude-tools", "claim": "Tools can be set to allow, ask or block in the connector's settings", "status": "supported", "evidence": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"},
+    {"id": "attio", "claim": "Attio MCP on every plan, custom objects", "status": "supported", "evidence": "https://docs.attio.com/mcp/overview"},
+    {"id": "hubspot", "claim": "HubSpot's connector works on every HubSpot plan", "status": "supported", "evidence": "https://knowledge.hubspot.com/integrations/frequently-asked-questions-ai-connectors"},
+    {"id": "close", "claim": "Close MCP on every plan with three scopes: read, safe write, destructive write; calling built in", "status": "supported", "evidence": "https://help.close.com/docs/mcp-server"},
+    {"id": "omniscient", "claim": "Five tools (search, open, list, update, add a note), none deletes; every plan; fills in from inbox and calendar", "status": "supported", "evidence": "https://tryomniscient.com/product/mcp/"},
+    {"id": "example", "claim": "A two-person sound and lighting rental firm with 300 deals; minutes 0, 10, 25, 45 and 60; 30 days; 10 records then fifty", "status": "example", "evidence": "Sample business"}
+  ]
+}

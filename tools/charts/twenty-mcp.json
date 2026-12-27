@@ -1,0 +1,4 @@
+[{"file":"modes.svg","svgTitle":"The three modes of Twenty's MCP server","desc":"Standard: plain address, about a hundred tools, start here. Direct: several hundred tools, one per object and action. Meta: only a few tools, for apps that load everything at the start.","type":"cards","label":"Twenty MCP","title":"One server, three modes","hero":0,"items":[
+{"icon":"plug","name":"Standard","text":"/mcp. About a hundred tools. Start here"},
+{"icon":"layers","name":"Direct","text":"?mode=direct. Several hundred, one per object and action"},
+{"icon":"zap","name":"Meta","text":"?mode=meta. Only a few, for apps that load every tool at once"}]}]
