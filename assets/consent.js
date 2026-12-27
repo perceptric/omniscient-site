@@ -26,20 +26,20 @@
     });
   }
 
-  var css = ".ck{position:fixed;left:16px;bottom:16px;z-index:1000;width:min(380px,calc(100vw - 32px));padding:18px 18px 16px;border-radius:16px;background:#fff;color:#0a0a0a;"
+  var css = ".ck{position:fixed;left:16px;bottom:16px;z-index:1000;width:min(380px,calc(100vw - 32px));padding:18px 18px 16px;border-radius:16px;background:#fff;color:#2a2b30;"
     + "box-shadow:0 0 0 1px rgba(0,0,0,.08),0 24px 60px -18px rgba(0,0,0,.28),0 2px 6px rgba(0,0,0,.05);font:400 14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;"
     + "-webkit-font-smoothing:antialiased;opacity:0;transform:translateY(8px);filter:blur(2px);transition:opacity .4s cubic-bezier(.22,1,.36,1),transform .4s cubic-bezier(.22,1,.36,1),filter .4s}"
     + ".ck.on{opacity:1;transform:none;filter:none}"
     + ".ck b{display:block;font-weight:500;font-size:15px;letter-spacing:-.01em;margin-bottom:4px}"
-    + ".ck p{margin:0;color:#0a0a0a;overflow-wrap:break-word}"
-    + ".ck p a{color:#0a0a0a;text-decoration:underline;text-underline-offset:2px}"
+    + ".ck p{margin:0;color:#2a2b30;overflow-wrap:break-word}"
+    + ".ck p a{color:#2a2b30;text-decoration:underline;text-underline-offset:2px}"
     + ".ck-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}"
     + ".ck button{display:inline-flex;align-items:center;justify-content:center;height:36px;padding:0 16px;border:0;border-radius:999px;font-family:inherit;font-weight:500;font-size:14px;line-height:1;cursor:pointer;transition:background .15s,box-shadow .15s}"
-    + ".ck .ck-y{background:#0a0a0a;color:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.85),0 1px 3px rgba(0,0,0,.4)}"
+    + ".ck .ck-y{background:#2a2b30;color:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.85),0 1px 3px rgba(0,0,0,.4)}"
     + ".ck .ck-y:hover{background:#262626}"
-    + ".ck .ck-n{background:#fff;color:#0a0a0a;box-shadow:0 0 0 1px rgba(0,0,0,.12),0 1px 2px rgba(0,0,0,.06)}"
+    + ".ck .ck-n{background:#fff;color:#2a2b30;box-shadow:0 0 0 1px rgba(0,0,0,.12),0 1px 2px rgba(0,0,0,.06)}"
     + ".ck .ck-n:hover{box-shadow:0 0 0 1px rgba(0,0,0,.22),0 2px 4px rgba(0,0,0,.1)}"
-    + ".ck button:focus-visible{outline:2px solid #0a0a0a;outline-offset:2px}"
+    + ".ck button:focus-visible{outline:2px solid #2a2b30;outline-offset:2px}"
     + "@media (prefers-reduced-motion:reduce){.ck{transition:none}}";
 
   var card;

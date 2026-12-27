@@ -16,8 +16,8 @@
 @keyframes mo-ping{0%{box-shadow:var(--rest),0 0 0 0 rgba(255,255,255,.55)}100%{box-shadow:var(--rest),0 0 0 14px rgba(255,255,255,0)}}
 @keyframes mo-bump{40%{transform:scale(1.08)}}
 @keyframes mo-press{50%{transform:scale(.84)}}
-.caret{display:inline-block;width:1.5px;height:17px;background:#0a0a0a;margin-left:1px;vertical-align:-3px;animation:mo-blink 1s steps(1) infinite}
-.spn{width:12px;height:12px;border-radius:50%;border:1.5px solid #d4d4d4;border-top-color:#0a0a0a;animation:mo-spin .8s linear infinite;flex:none}
+.caret{display:inline-block;width:1.5px;height:17px;background:#2a2b30;margin-left:1px;vertical-align:-3px;animation:mo-blink 1s steps(1) infinite}
+.spn{width:12px;height:12px;border-radius:50%;border:1.5px solid #d4d4d4;border-top-color:#2a2b30;animation:mo-spin .8s linear infinite;flex:none}
 .shim{background:linear-gradient(90deg,#9b9b9b 0%,#9b9b9b 35%,#1a1a1a 50%,#9b9b9b 65%,#9b9b9b 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent!important;animation:mo-shim 1.4s linear infinite}
 
 /* ---------- 1. Pipeline on demand ---------- */
@@ -29,7 +29,7 @@
 .s1b .composer .typed{display:inline-flex;align-items:center;gap:6px;min-height:20px;white-space:nowrap}
 .s1b .composer .caret{display:none}
 .s1b .composer.typing .caret{display:inline-block}
-.kchip{display:inline-flex;align-items:center;gap:5px;border-radius:6px;background:#0a0a0a;color:#fff;padding:2px 8px;font-size:12px;font-weight:500;animation:mo-in .35s cubic-bezier(.22,1,.36,1) both}
+.kchip{display:inline-flex;align-items:center;gap:5px;border-radius:6px;background:#2a2b30;color:#fff;padding:2px 8px;font-size:12px;font-weight:500;animation:mo-in .35s cubic-bezier(.22,1,.36,1) both}
 .kchip.gone{display:none}
 .s1b .send{transition:opacity .3s,transform .2s}
 .s1b .send.idle{opacity:.28}
@@ -69,7 +69,7 @@ body.cosmic .vis-in.row{gap:76px}
 .tlx .tli:last-child::before{display:block}
 .s2t .acc-ic{background:#fff!important;box-shadow:0 0 0 1px rgba(255,255,255,.2)}
 .s2t .acc-ic img{width:15px;height:15px}
-.s2t .acc-ic svg{color:#0a0a0a}
+.s2t .acc-ic svg{color:#2a2b30}
 .acc.mx{animation:none!important}
 .acc.bump{animation:mo-bump .45s ease!important}
 
@@ -77,11 +77,11 @@ body.cosmic .vis-in.row{gap:76px}
 .h3s{display:grid;flex:1}
 .h3s>span{grid-area:1/1;display:flex;align-items:center;gap:8px}
 .wv{display:inline-flex;align-items:center;gap:2px;height:14px}
-.wv i{width:2px;height:100%;border-radius:2px;background:#0a0a0a;animation:wv 1s ease-in-out infinite;transform-origin:50% 50%}
+.wv i{width:2px;height:100%;border-radius:2px;background:#2a2b30;animation:wv 1s ease-in-out infinite;transform-origin:50% 50%}
 .wv i:nth-child(2){animation-delay:-.2s}.wv i:nth-child(3){animation-delay:-.45s}.wv i:nth-child(4){animation-delay:-.7s}.wv i:nth-child(5){animation-delay:-.1s}
 @keyframes wv{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
 .pbar{width:120px;height:4px;border-radius:4px;background:#ececec;overflow:hidden;margin-left:6px}
-.pbar i{display:block;height:100%;background:#0a0a0a;border-radius:inherit;transform:scaleX(0);transform-origin:left}
+.pbar i{display:block;height:100%;background:#2a2b30;border-radius:inherit;transform:scaleX(0);transform-origin:left}
 .pbar i.go{transform:scaleX(1);transition:transform 1.7s cubic-bezier(.45,0,.25,1)}
 .hmin{font-weight:400;color:var(--t4)}
 .s3 .urow{position:relative}
@@ -105,11 +105,11 @@ body.cosmic .vis-in.row{gap:76px}
 .s4f .hit{box-shadow:0 0 0 1.5px #0C8C5E,0 0 0 6px rgba(12,140,94,.14),0 10px 30px -14px rgba(0,0,0,.3)!important}
 .s4f .step small,.s4f .trig small{font-variant-numeric:tabular-nums}
 .tok{position:absolute;left:calc(100% + 18px);top:0;display:flex;align-items:center;gap:7px;height:30px;padding:0 11px 0 4px;border-radius:999px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08),0 10px 24px -10px rgba(0,0,0,.45);font-size:12.5px;font-weight:500;white-space:nowrap;transition:transform .7s cubic-bezier(.65,0,.35,1),opacity .4s}
-.tok .av{width:22px;height:22px;line-height:22px;font-size:8.5px;background:#0a0a0a!important;color:#fff!important}
+.tok .av{width:22px;height:22px;line-height:22px;font-size:8.5px;background:#2a2b30!important;color:#fff!important}
 .tok::before{content:"";position:absolute;right:100%;top:50%;width:14px;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.6))}
 .tok.x{opacity:0}
 .s4f .step .tile{transition:background .3s,color .3s}
-.s4f .step.hit .tile{background:#0a0a0a;color:#fff}
+.s4f .step.hit .tile{background:#2a2b30;color:#fff}
 .s4f .ring-b{animation:bell .6s ease}
 @keyframes bell{20%{transform:rotate(14deg)}40%{transform:rotate(-12deg)}60%{transform:rotate(8deg)}80%{transform:rotate(-4deg)}}
 .acc-stat .spark path{transition:stroke-dashoffset 1.2s cubic-bezier(.45,0,.25,1)}

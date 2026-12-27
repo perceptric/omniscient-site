@@ -13,7 +13,7 @@
   --mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
   /* Text */
-  --ink: #0a0a0a;
+  --ink: #2a2b30;
   --ink-2: #333333;
   --muted: #6c6c6d;
   --faint: #a3a3a3;
@@ -25,7 +25,7 @@
   --tint: #f5f5f5;
   --hover: #f4f4f2;
   --pressed: #ebebea;
-  --solid: #0a0a0a;
+  --solid: #2a2b30;
 
   /* Hairlines, and the soft ring around raised things */
   --line: #ebebeb;
@@ -34,7 +34,7 @@
   --rail: #ebebea;
 
   /* The primary action is dark gray */
-  --brand: #0a0a0a;
+  --brand: #2a2b30;
   --brand-hover: #262626;
   --brand-soft: #f2f2f2;
   --brand-halo: #e4e4e2;
@@ -42,12 +42,12 @@
   --brand-on-dark: #a3a3a3;
 
   /* Green is the one accent: the Point, live lines, scores, won numbers, focus. About 5% of a view. Shared with Claritia. */
-  --signal: #0a0a0a;
+  --signal: #2a2b30;
   --signal-strong: #000000;
-  --signal-text: #0a0a0a;
+  --signal-text: #2a2b30;
   --signal-soft: #f2f2f0;
   --signal-line: #e4e4e2;
-  --mint: #0a0a0a;
+  --mint: #2a2b30;
 
   /* Status and object colors: a soft fill with a deep text */
   --green: #086444;
@@ -82,7 +82,7 @@
   --sh-chip: 0 1px 2px rgba(0,0,0,.08), 0 0 0 1px rgba(0,0,0,.06);
   --sh-outline: 0 0 0 1px rgba(0,0,0,.1), 0 1px 3px rgba(0,0,0,.16);
   --sh-primary: 0 0 0 1px rgba(0,0,0,.8), 0 1px 3px rgba(0,0,0,.4), 1px 4px 8px rgba(0,0,0,.12);
-  --sh-focus: 0 0 0 1px #0a0a0a, 0 1px 3px rgba(0,0,0,.16), 0 0 0 3px rgba(10,10,10,.12);
+  --sh-focus: 0 0 0 1px #2a2b30, 0 1px 3px rgba(0,0,0,.16), 0 0 0 3px rgba(10,10,10,.12);
   --shadow-pop: 0 12px 32px -6px rgba(0,0,0,.12), 0 0 0 1px rgba(111,107,107,.1), 0 1px 3px rgba(63,70,75,.1);
   --shadow-heavy: 0 0 0 1px rgba(0,0,0,.04), 0 6px 6px -3px rgba(0,0,0,.04), 0 12px 12px -6px rgba(0,0,0,.03), 0 24px 48px -16px rgba(0,0,0,.18);
 

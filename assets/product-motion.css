@@ -28,8 +28,8 @@ html.pm .conn.mx.x{transform:scaleY(0)!important;opacity:1!important;filter:none
 .pm-typed{position:absolute;left:0;top:50%;transform:translateY(-50%);display:none;align-items:center;gap:6px;white-space:nowrap;color:var(--t1);visibility:visible}
 .pm-typing .pm-typed{display:flex}
 .pm-typing .pm-ph{visibility:hidden}
-.pm-caret{display:inline-block;width:1.5px;height:16px;background:#0a0a0a;flex:none;animation:pm-blink 1s steps(1) infinite}
-.pm-kchip{display:inline-flex;align-items:center;gap:5px;border-radius:6px;background:#0a0a0a;color:#fff;padding:2px 8px;font-size:12px;font-weight:500;flex:none}
+.pm-caret{display:inline-block;width:1.5px;height:16px;background:#2a2b30;flex:none;animation:pm-blink 1s steps(1) infinite}
+.pm-kchip{display:inline-flex;align-items:center;gap:5px;border-radius:6px;background:#2a2b30;color:#fff;padding:2px 8px;font-size:12px;font-weight:500;flex:none}
 .pm-send{transition:opacity .3s}
 .pm-send.idle{opacity:.28}
 .pm-send.press{animation:pm-press .3s ease}
@@ -37,7 +37,7 @@ html.pm .conn.mx.x{transform:scaleY(0)!important;opacity:1!important;filter:none
 /* Otto thinking */
 .pm-om-body{position:relative}
 .pm-think{position:absolute;left:0;top:2px;display:flex;align-items:center;gap:8px;font-size:13.5px;white-space:nowrap;z-index:1}
-.pm-spn{width:12px;height:12px;border-radius:50%;border:1.5px solid #d4d4d4;border-top-color:#0a0a0a;animation:pm-spin .8s linear infinite;flex:none}
+.pm-spn{width:12px;height:12px;border-radius:50%;border:1.5px solid #d4d4d4;border-top-color:#2a2b30;animation:pm-spin .8s linear infinite;flex:none}
 .pm-shim{background:linear-gradient(90deg,#9b9b9b 0%,#9b9b9b 35%,#1a1a1a 50%,#9b9b9b 65%,#9b9b9b 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:pm-shim 1.4s linear infinite}
 
 /* rows land with a soft green flash */

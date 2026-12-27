@@ -12,9 +12,9 @@
 .ic--check { color: var(--brand); }
 
 /* Otto credit: his face and his name */
-.byotto { --o-body: #0a0a0a; --o-beak: #d4d4d4; display: inline-flex; align-items: center; gap: 4px; height: 20px; padding: 0 7px 0 4px; border-radius: 999px; background: var(--hover); color: var(--ink); font-size: 11.5px; font-weight: 500; white-space: nowrap; }
+.byotto { --o-body: #2a2b30; --o-beak: #d4d4d4; display: inline-flex; align-items: center; gap: 4px; height: 20px; padding: 0 7px 0 4px; border-radius: 999px; background: var(--hover); color: var(--ink); font-size: 11.5px; font-weight: 500; white-space: nowrap; }
 .byotto .otto { width: 14px; height: 14px; }
-.otto { --o-body: #0a0a0a; --o-beak: #d4d4d4; }
+.otto { --o-body: #2a2b30; --o-beak: #d4d4d4; }
 
 /* Fit drawn with the mark's four quarters */
 .quarters path.on { fill: var(--brand); }
@@ -47,7 +47,7 @@
 .band__copy { display: flex; flex-direction: column; gap: 18px; }
 .band__copy .lead { max-width: 480px; }
 .step { font-family: var(--mono); font-size: 13px; font-weight: 400; color: var(--faint); }
-.eyebrow .otto { --o-body: #0a0a0a; --o-beak: #d4d4d4; width: 18px; height: 18px; }
+.eyebrow .otto { --o-body: #2a2b30; --o-beak: #d4d4d4; width: 18px; height: 18px; }
 @media (min-width: 1024px) {
   .band { padding: 128px 0; }
   .band__in { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 64px; }
@@ -451,7 +451,7 @@ html:not(.js) .crit::after { transform: scaleX(1); }
 .switch__from img { width: 24px; height: 24px; object-fit: contain; border-radius: 4px; filter: grayscale(1) contrast(1.2); }
 .switch__line { flex: 1; min-width: 32px; height: 0; margin: 0 4px 0 12px; border-top: 1px dashed var(--line-strong); position: relative; }
 .switch__line::after { content: ""; position: absolute; right: 0; top: -5px; width: 8px; height: 8px; border-top: 1px solid var(--faint); border-right: 1px solid var(--faint); transform: rotate(45deg); }
-.switch__to { --o-body: #0a0a0a; --o-beak: #d4d4d4; display: flex; align-items: center; justify-content: center; width: 72px; height: 72px; flex-shrink: 0; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--panel); }
+.switch__to { --o-body: #2a2b30; --o-beak: #d4d4d4; display: flex; align-items: center; justify-content: center; width: 72px; height: 72px; flex-shrink: 0; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--panel); }
 @media (min-width: 1024px) { .switch { padding: 128px 0; } .switch__in { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 64px; } }
 @media (max-width: 560px) { .switch__line, .switch__to { display: none; } .switch__from { width: 100%; } }
 

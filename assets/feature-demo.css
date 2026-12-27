@@ -3,7 +3,7 @@
    points, a pill link and one thin bar per scene), and an app window on the right that plays each scene. The bars
    fill on their own, a click jumps to a scene, hover pauses it. Transform and opacity only; reduced motion shows the
    finished scene. Inside the window the app's own tokens: white, black ink, gray hairlines, ring shadows, pills. */
-.fd{--fd-ink:#0a0a0a;--fd-body:#171717;--fd-mute:#6c6c6d;--fd-faint:#a3a3a3;--fd-line:#ebebeb;--fd-line-l:#f2f2f2;--fd-canvas:#fafafa;--fd-hover:#f5f5f5;
+.fd{--fd-ink:#2a2b30;--fd-body:#171717;--fd-mute:#6c6c6d;--fd-faint:#a3a3a3;--fd-line:#ebebeb;--fd-line-l:#f2f2f2;--fd-canvas:#fafafa;--fd-hover:#f5f5f5;
   --fd-ease:cubic-bezier(.22,1,.36,1);--fd-step:.42s;
   --fd-ring:0 0 0 1px rgba(0,0,0,.06),0 1px 1px -.5px rgba(0,0,0,.04),0 3px 3px -1.5px rgba(0,0,0,.02),0 12px 12px -6px rgba(0,0,0,.02);
   position:relative;padding-block:140px 40px}
@@ -38,7 +38,7 @@
 
 /* the window */
 /* the window sits in a black panel: a near-black field, faint stars, starlight from above */
-.fd-art{grid-area:art;position:relative;isolation:isolate;padding:clamp(14px,3vw,40px);border-radius:20px;background-color:#050506;
+.fd-art{grid-area:art;position:relative;isolation:isolate;padding:clamp(14px,3vw,40px);border-radius:20px;background-color:#202126;
   background-image:radial-gradient(ellipse 70% 55% at 50% 0%,rgba(170,180,255,.13),transparent 70%),var(--stars-tile,none),radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px);
   background-size:auto,520px 520px,18px 18px;box-shadow:0 0 0 1px rgba(0,0,0,.06),0 2px 4px rgba(0,0,0,.04),0 30px 70px -36px rgba(0,0,0,.45)}
 .fd-win{position:relative;border-radius:16px;background:#fff;color:var(--fd-body);font:400 13px/1.45 var(--sans,Inter,system-ui,sans-serif);text-align:left;overflow:hidden;
@@ -198,16 +198,16 @@
   background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.07),0 1px 1px -.5px rgba(0,0,0,.04),0 12px 12px -6px rgba(0,0,0,.02),0 40px 80px -40px rgba(0,0,0,.18)}
 .ctab-in::before{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(rgba(0,0,0,.09) 1px,transparent 1px);background-size:22px 22px;
   -webkit-mask-image:radial-gradient(60% 70% at 50% 40%,#000,transparent);mask-image:radial-gradient(60% 70% at 50% 40%,#000,transparent)}
-.ctab-mark{width:56px;height:56px;margin-bottom:30px;border-radius:16px;background:#0a0a0a;display:grid;place-items:center;box-shadow:0 0 0 1px #0a0a0a,0 10px 24px -10px rgba(0,0,0,.45)}
+.ctab-mark{width:56px;height:56px;margin-bottom:30px;border-radius:16px;background:#2a2b30;display:grid;place-items:center;box-shadow:0 0 0 1px #2a2b30,0 10px 24px -10px rgba(0,0,0,.45)}
 .ctab-mark svg{width:34px;height:34px;color:#fff}
-.ctab-h{margin:0;font-weight:600;font-size:clamp(36px,5.4vw,72px);line-height:1.02;letter-spacing:-.05em;color:#0a0a0a;max-width:16ch;text-wrap:balance}
-.ctab-p{margin:22px auto 0;max-width:46ch;font-size:18px;line-height:1.5;color:#0a0a0a;text-wrap:balance}
+.ctab-h{margin:0;font-weight:600;font-size:clamp(36px,5.4vw,72px);line-height:1.02;letter-spacing:-.05em;color:#2a2b30;max-width:16ch;text-wrap:balance}
+.ctab-p{margin:22px auto 0;max-width:46ch;font-size:18px;line-height:1.5;color:#2a2b30;text-wrap:balance}
 .ctab-c{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:34px}
-.ctab-c .btn-white{background:#0a0a0a;color:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.85),0 1px 3px rgba(0,0,0,.4),1px 4px 8px rgba(0,0,0,.12)}
+.ctab-c .btn-white{background:#2a2b30;color:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.85),0 1px 3px rgba(0,0,0,.4),1px 4px 8px rgba(0,0,0,.12)}
 .ctab-c .btn-white:hover{background:#262626}
-.ctab-ghost{background:#fff;color:#0a0a0a;box-shadow:0 0 0 1px rgba(0,0,0,.1),0 1px 3px rgba(0,0,0,.16)}
+.ctab-ghost{background:#fff;color:#2a2b30;box-shadow:0 0 0 1px rgba(0,0,0,.1),0 1px 3px rgba(0,0,0,.16)}
 .ctab-ghost:hover{box-shadow:0 0 0 1px rgba(0,0,0,.2),0 2px 4px rgba(0,0,0,.14)}
-.ctab-s{margin:20px 0 0;font-size:13.5px;color:#0a0a0a}
+.ctab-s{margin:20px 0 0;font-size:13.5px;color:#2a2b30}
 .ctab-mark rect{transform-box:fill-box;transform-origin:center;animation:ctab-cell 3.2s ease-in-out infinite;animation-delay:var(--d,0s)}
 @keyframes ctab-cell{0%,100%{opacity:1}50%{opacity:.35}}
 @media (max-width:600px){.ctab{padding-block:110px 90px}.ctab-in{border-radius:22px}.ctab-c .btn{flex:1 1 100%;justify-content:center}}
@@ -261,7 +261,7 @@ html:not(.js) .fd-x.fd-go{display:none}
 .fd-cb.off{background:var(--fd-line-l);box-shadow:inset 0 0 0 1.5px #e2e2e2}
 .fd-click{position:relative}
 .fd-cur{position:absolute;left:58%;top:58%;z-index:3;width:18px;height:18px;opacity:0;pointer-events:none}
-.fd-cur svg{width:18px;height:18px;fill:#0a0a0a;stroke:#fff;stroke-width:1.6;stroke-linejoin:round;filter:drop-shadow(0 2px 3px rgba(0,0,0,.3))}
+.fd-cur svg{width:18px;height:18px;fill:#2a2b30;stroke:#fff;stroke-width:1.6;stroke-linejoin:round;filter:drop-shadow(0 2px 3px rgba(0,0,0,.3))}
 .fd-sc.is-on .fd-cur{animation:fd-cur 1.9s var(--fd-ease) calc(.3s + var(--k,0) * var(--fd-step)) both}
 @keyframes fd-cur{0%{opacity:0;transform:translate(90px,70px)}15%{opacity:1}55%{transform:none}64%{transform:scale(.82)}72%{transform:none;opacity:1}100%{opacity:0;transform:none}}
 .fd-live{width:8px;height:8px;border-radius:50%;background:#16a34a;box-shadow:0 0 0 3px rgba(22,163,74,.15)}

@@ -264,7 +264,7 @@
 .bl-gfx__pill--no { background: var(--red-soft); color: var(--red); }
 .bl-gfx__pill--wait { background: #fff6d6; color: #7a5600; }
 .bl-gfx__pill--plain { background: #f3f3f3; color: var(--ink); }
-.bl-gfx__otto { width: 20px; height: 20px; vertical-align: -4px; fill: #0a0a0a; }
+.bl-gfx__otto { width: 20px; height: 20px; vertical-align: -4px; fill: #2a2b30; }
 .bl-body .bl-gfx .bl-gfx__logo { display: inline-block; width: 18px; height: 18px; margin: 0; vertical-align: -4px; border-radius: 4px; box-shadow: none; object-fit: contain; }
 .bl-gfx__i { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .bl-gfx mark { padding: 1px 3px; border-radius: 4px; background: #fff0b8; color: inherit; }
