@@ -312,16 +312,16 @@ So start with a CSV import for your old contacts, then switch the connection on.
 ## All 9 next to each other
 
 ```tools
-Tool | Domain | Link to ActiveCampaign | Four people a month
-Omniscient | tryomniscient.com | CSV, API or webhooks | $138 plus leads
-ActiveCampaign's own CRM | activecampaign.com | Part of it | See their site
-Pipedrive | pipedrive.com | Out to deals, contacts in | See Pipedrive's site
-Salesforce | salesforce.com | Two-way, Enterprise only | $50 for two sellers
-Freshsales | freshsales.io | Standard integration | $36
-HubSpot | hubspot.com | Zapier | $80
-Close | close.com | Two-way, through middleware | $70 for two sellers
-Attio | attio.com | Zapier | $145
-Capsule | capsulecrm.com | New contacts in | $72
+Tool | Domain | Link to ActiveCampaign | Four people a month | Best for
+Omniscient | tryomniscient.com | CSV, API or webhooks | $138 plus leads | Finding buyers and running calls
+ActiveCampaign's own CRM | activecampaign.com | Part of it | See their site | Short sales cycles
+Pipedrive | pipedrive.com | Out to deals, contacts in | See Pipedrive's site | Most small teams
+Salesforce | salesforce.com | Two-way, Enterprise only | $50 for two sellers | Companies on Enterprise
+Freshsales | freshsales.io | Standard integration | $36 | Phone and chat on a budget
+HubSpot | hubspot.com | Zapier | $80 | Teams thinking of moving
+Close | close.com | Two-way, through middleware | $70 for two sellers | Calling fast
+Attio | attio.com | Zapier | $145 | Building your own setup
+Capsule | capsulecrm.com | New contacts in | $72 | A tidy address book
 ```
 
 ## The handoff is the hard part

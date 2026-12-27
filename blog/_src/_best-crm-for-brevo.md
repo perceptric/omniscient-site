@@ -285,15 +285,15 @@ It also shows which pages a contact visits on your site after they click an emai
 ## The 8 CRMs compared
 
 ```tools
-Tool | Domain | How it links to Brevo | Three people a month
-Omniscient | tryomniscient.com | CSV file, API or webhooks | $117 plus leads
-Brevo Sales | brevo.com | It's part of Brevo | $0 up to 50 open deals
-HubSpot | hubspot.com | Two-way sync | $60
-Pipedrive | pipedrive.com | Direct, with an API key | See Pipedrive's site
-Salesforce | salesforce.com | Two-way, on Brevo's bigger plans | $75
-Attio | attio.com | Zapier | $0
-Zoho CRM | zoho.com | Zapier or ApiX-Drive | $0 up to 5,000 records
-Salesflare | salesflare.com | Zapier | $87
+Tool | Domain | How it links to Brevo | Three people a month | Best for
+Omniscient | tryomniscient.com | CSV file, API or webhooks | $117 plus leads | Finding new customers
+Brevo Sales | brevo.com | It's part of Brevo | $0 up to 50 open deals | A short list of deals
+HubSpot | hubspot.com | Two-way sync | $60 | A proper two-way sync
+Pipedrive | pipedrive.com | Direct, with an API key | See Pipedrive's site | Emails when a deal moves
+Salesforce | salesforce.com | Two-way, on Brevo's bigger plans | $75 | Brevo Professional users
+Attio | attio.com | Zapier | $0 | Three people, no budget
+Zoho CRM | zoho.com | Zapier or ApiX-Drive | $0 up to 5,000 records | Teams already on Zoho
+Salesflare | salesflare.com | Zapier | $87 | People who hate typing
 ```
 
 The CRM price is only half of it, because the link can decide your Brevo plan. This is the CRM plus Brevo Standard at $18, or Brevo Professional where the link needs it:
