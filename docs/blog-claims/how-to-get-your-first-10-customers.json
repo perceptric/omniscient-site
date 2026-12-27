@@ -1,0 +1,37 @@
+{
+  "evidence_scope": "Advice; tryomniscient.com founders, prospecting and outreach pages; the museum loan tool is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "where",
+      "claim": "A rough picture of ten customers, worded as roughly and no law",
+      "status": "example",
+      "evidence": "Opinion"
+    },
+    {
+      "id": "group",
+      "claim": "Museums with 5 to 30 staff; about 140 in a state; a 20-minute talk; 80 loans; ten thousand customers",
+      "status": "example",
+      "evidence": "Sample market"
+    },
+    {
+      "id": "list",
+      "claim": "100 names x 5 minutes = 500 minutes = 8.3 hours",
+      "status": "math",
+      "evidence": "Sample list"
+    },
+    {
+      "id": "funnel",
+      "claim": "100 written to, 25 answer, 12 calls, 5 try, 3 pay; then 3 + 4 + 3 = 10; advice for 20 and 30 calls",
+      "status": "example",
+      "evidence": "Sample numbers, introduced with \"Let's say\""
+    },
+    {
+      "id": "omniscient",
+      "claim": "Emails and calls kept per person, ask with quotes, finds leads, follow-ups",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/for/founders/ and https://tryomniscient.com/product/prospecting/ and https://tryomniscient.com/product/outreach/"
+    }
+  ]
+}
