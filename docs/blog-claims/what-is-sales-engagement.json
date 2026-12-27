@@ -1,0 +1,31 @@
+{
+  "evidence_scope": "Definition checked against Salesforce's sales engagement guide; tryomniscient.com outreach page; the theater sound system seller is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "Sales engagement is any interaction between a prospect and a seller, from the first outreach email to the closing handshake, across channels",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/engagement-platform/guide/"
+    },
+    {
+      "id": "example",
+      "claim": "A 30-page catalog; day 14; five contacts in two weeks; 200 people; fewer than 20 new people a week",
+      "status": "example",
+      "evidence": "Sample contacts and advice"
+    },
+    {
+      "id": "reply",
+      "claim": "12 / 80 = 15%",
+      "status": "math",
+      "evidence": "Sample reply rate"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Emails go out from your mailbox, follow-ups stop on a reply or booked meeting, LinkedIn steps are done by hand",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/outreach/"
+    }
+  ]
+}
