@@ -1,0 +1,5 @@
+[{"file":"searches.svg","svgTitle":"Four starter searches for Sales Navigator","desc":"First the right companies, then the right people, then the ones with a reason to talk this month, then companies that are growing.","type":"cards","label":"Your first hour","title":"Four searches, in this order","cols":2,"items":[
+{"icon":"building","name":"1. The right companies","text":"Industry, headcount, headquarters","tag":"Save as a list"},
+{"icon":"users","name":"2. The right people","text":"Your list, then function and seniority","tag":"Check the titles"},
+{"icon":"signal","name":"3. A reason to talk","text":"New job, recent post, past customer","tag":"One at a time","hero":true},
+{"icon":"trending","name":"4. Growing teams","text":"Headcount growth by department","tag":"Ask why"}]}]
