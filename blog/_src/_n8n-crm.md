@@ -59,7 +59,7 @@ You can use n8n Cloud, where they run it for you, or put it on your own server.
 
 The self-hosted Community edition is free, and it has nearly everything. So people say "n8n is free", and it is, in the way a puppy is free. Somebody has to update it, back it up and notice when the server is full.
 
-My advice: start with Cloud. The trial is 14 days with 1,000 runs, and you'll know by then if you like it. Download your workflows before it ends, because the trial deletes itself. Move to your own server later if you have someone who enjoys that. There's always one.
+My advice: start with Cloud. There's a free trial, and you'll know by the end of it if you like n8n. Download your workflows before it ends, because the trial deletes itself. Move to your own server later if you have someone who enjoys that. There's always one.
 
 ## Build the First One: Website Form to CRM
 
@@ -205,7 +205,7 @@ A: No. n8n moves information between tools. You need a CRM as well, and n8n conn
 Q: Which CRMs work with n8n?
 A: HubSpot, Salesforce, Pipedrive, Zoho CRM, Copper, Affinity, Freshworks and several more have their own nodes. Any CRM with an API works through the HTTP Request node.
 Q: Is n8n free?
-A: The self-hosted Community edition is free, and you look after the server. n8n Cloud is paid, with a 14-day trial.
+A: The self-hosted Community edition is free, and you look after the server. n8n Cloud is paid, with a free trial.
 Q: Can I connect n8n to HubSpot?
 A: Yes. Use a HubSpot service key or OAuth for the normal node. The HubSpot Trigger needs a developer API key instead.
 Q: Do I need to know how to code?
