@@ -1,0 +1,4 @@
+[{"file":"levels.svg","svgTitle":"The three access levels of Close MCP","desc":"Read looks at leads, calls and deals. Write safe also adds notes, leads and drafts. Write destructive also edits and deletes.","type":"cards","label":"Close MCP access","title":"Look, add, or change","hero":1,"items":[
+{"icon":"eye","name":"Read","text":"Looks at leads, deals, emails and calls"},
+{"icon":"pencil","name":"Write safe","text":"Also adds notes, new leads and drafts"},
+{"icon":"key","name":"Write destructive","text":"Also edits and deletes what's there"}]}]
