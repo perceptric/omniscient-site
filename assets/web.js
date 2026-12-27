@@ -122,6 +122,11 @@ function mount(root, signal) {
   $$("[data-done]", root).forEach((b) => (b.onclick = () => done(b)));
   $$(".ps", root).forEach((b) => (b.onclick = () => { still = !still; sync(); onStill.forEach((f) => f()); }));
   $$("[data-bill]", root).forEach((b) => (b.onclick = () => { $$("[data-bill]", root).forEach((x) => x.setAttribute("aria-pressed", x === b)); $$("[data-y]", root).forEach((p) => (p.textContent = p.dataset[b.dataset.bill])); }));
+  // the contact packs: the slider picks one, and every number follows it
+  $$("[data-packs]", root).forEach((box) => {
+    const packs = box.dataset.packs.split("|").map((x) => x.split(",").map(Number)), r = $("input", box), put = (k, v) => $$(`[data-k="${k}"]`, box).forEach((n) => (n.textContent = v));
+    (r.oninput = () => { const [p, c] = packs[r.value]; put("price", "$" + p); put("n", c.toLocaleString("en-US")); put("m", (c / 10).toLocaleString("en-US")); put("each", "$" + (p / c).toFixed(3).replace(/0$/, "") + " a contact"); r.style.setProperty("--at", (r.value / (packs.length - 1)) * 100 + "%"); r.setAttribute("aria-valuetext", `$${p} for ${c.toLocaleString("en-US")} contacts`); })();
+  });
   const fit = () => $$(".fd-sc", root).forEach((s) => { s.style.zoom = 1; const st = s.parentNode; if (!st.offsetHeight || !matchMedia("(min-width: 1000px) and (min-height: 690px)").matches) return; const pad = parseFloat(getComputedStyle(s).paddingTop) * 2, need = [...s.children].reduce((a, c) => a + c.offsetHeight + 10, pad - 10); s.style.zoom = Math.max(.7, Math.min(st.clientWidth > 560 ? 1.18 : 1, st.clientHeight / need)).toFixed(3); });
   fit(); document.fonts.ready.then(fit); addEventListener("resize", fit, { signal });
   $$(".use", root).forEach((u) => walk(u, signal)); sync();
