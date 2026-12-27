@@ -1,0 +1,114 @@
+{
+  "evidence_scope": "The pricing and calling pages of Close, Freshsales, HighLevel, HubSpot, Zoho CRM, Pipedrive and Aircall, and the JustCall and Kixie pricing pages, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "close-plans",
+      "claim": "Solo $9 a month billed yearly or $19 monthly for 1 user, Essentials $35 or $49 a user, Growth $99 or $109, Scale $139 or $149. Calls, texts and numbers billed on top. Workflows and Power Dialer from Growth. Call Assistant $50 a month plus $0.02 a minute. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "freshsales-plans",
+      "claim": "Growth $9 a user billed yearly, Pro $39, Enterprise $59. Sequences, contact scoring and deal insights from Pro. Phone, chat and email built in. 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/"
+    },
+    {
+      "id": "highlevel-plans",
+      "claim": "Starter $97 a month, Unlimited $297, Agency Pro $497, not per person. One conversation stream for SMS, Messenger, Instagram DM, WhatsApp and live chat; social planner. 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.gohighlevel.com/pricing and https://www.gohighlevel.com/"
+    },
+    {
+      "id": "pipedrive-plans",
+      "claim": "14-day trial, no card. Email sync and automations start on Growth (50 automations a company). Leads and deals a seat: 2,500 on Lite, 5,000 on Growth. AI email writing on Premium. LeadBooster included from Premium. No limit on contacts",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "hubspot-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "zoho-plans",
+      "claim": "Free ($0) for up to 3 users and 5,000 records. Cadences and forecasting from Standard. Zoho's AI agents and call transcription from Professional. 10 custom fields a module on Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "cl-call",
+      "claim": "Power Dialer on Growth, Predictive Dialer and live call coaching on Scale, Local Presence Calling, voicemail drop",
+      "status": "supported",
+      "evidence": "https://close.com/calling and https://close.com/pricing"
+    },
+    {
+      "id": "cl-extra",
+      "claim": "Calls, texts and numbers billed on top; Call Assistant costs extra",
+      "status": "supported",
+      "evidence": "https://help.close.com/account-management/plans-and-billing"
+    },
+    {
+      "id": "fs-phone",
+      "claim": "Chat, email and phone on Growth",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/"
+    },
+    {
+      "id": "hl-text",
+      "claim": "Missed call text-back, automated outbound call connect, call tracking",
+      "status": "supported",
+      "evidence": "https://www.gohighlevel.com/"
+    },
+    {
+      "id": "air",
+      "claim": "Essentials $30 and Professional $50 a license a month, minimum 3 users; Power Dialer takes up to 1,000 numbers; Pipedrive integration",
+      "status": "supported",
+      "evidence": "https://aircall.io/pricing/ and https://aircall.io/integrations/"
+    },
+    {
+      "id": "hs-call",
+      "claim": "Calling minutes depend on the subscription and reset on the first of the month",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/calling/make-calls-in-the-hubspot-browser"
+    },
+    {
+      "id": "jk",
+      "claim": "JustCall and Kixie list power dialers",
+      "status": "supported",
+      "evidence": "https://justcall.io/pricing/ and https://www.kixie.com/pricing/"
+    },
+    {
+      "id": "zo-call",
+      "claim": "One-click calls with multiple telephony providers, logged automatically",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/lead-management/omnichannel.html"
+    },
+    {
+      "id": "own-mob",
+      "claim": "A mobile number costs 10 leads",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "three",
+      "claim": "3 x $99 = $297; 3 x $9 = $27; 3 x $50 = $150; 3 x $20 = $60; 1 x $39",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example",
+      "claim": "Three callers with 60 calls a day, a call to Dana at 9, 180 numbers, 20 seconds, 10 and 4:50, 20, 30, 40 and 100 calls a day as a rule of thumb",
+      "status": "example",
+      "evidence": "the example team and our own rough guide"
+    }
+  ]
+}
