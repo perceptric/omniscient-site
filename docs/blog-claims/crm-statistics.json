@@ -1,0 +1,91 @@
+{
+  "evidence_scope": "Every statistic read on the publisher's own page on 2026-12-27: Salesforce sales statistics, conversation intelligence, CRM benefits and CRM strategy pages; HubSpot marketing statistics page. Third-party numbers quoted on those pages (Gartner, McKinsey, Zippia, Prezentor) left out",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "s1",
+      "claim": "Sales reps spend 60% of their time on non-selling tasks (three days of five; leaves 40%)",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/state-of-sales/sales-statistics/ no. 17"
+    },
+    {
+      "id": "s2-4",
+      "claim": "Average of 8 tools; 42% overwhelmed by too many tools; 84% of teams without an all-in-one platform plan to consolidate",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/state-of-sales/sales-statistics/ no. 24, 25, 27"
+    },
+    {
+      "id": "s5",
+      "claim": "57% of sales professionals say the sales cycle is getting longer",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/state-of-sales/sales-statistics/ no. 15"
+    },
+    {
+      "id": "s6-9",
+      "claim": "19% of data inaccessible; 70% most valuable insights trapped in unstructured data; 87% unified data is key; 84% outputs only as good as inputs",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/state-of-sales/sales-statistics/ no. 8 to 11"
+    },
+    {
+      "id": "s10-11",
+      "claim": "Average company manages 897 apps, only 29% integrated; only 2% of organizations have more than half connected",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/crm/benefits-of-crm/"
+    },
+    {
+      "id": "s12-14",
+      "claim": "74% of teams with AI prioritize data hygiene; 51% of leaders say silos delay AI; 51% of sales pros say security concerns halt AI",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/state-of-sales/sales-statistics/ no. 12 to 14"
+    },
+    {
+      "id": "s15-16",
+      "claim": "83% of teams with AI saw revenue growth versus 66% without; 80% of reps with AI find it easy to get insights versus 54% without",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/conversation-intelligence/guide/"
+    },
+    {
+      "id": "s17-20",
+      "claim": "85% of reps with agents freed for higher-value work; 94% of leaders with agents call them essential; 88% of reps with agents say better odds; high performers 1.7x more likely to use prospecting agents",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/state-of-sales/sales-statistics/ no. 3, 6, 7, 21"
+    },
+    {
+      "id": "s21",
+      "claim": "73% of customers say companies treat them as an individual, up from 39% in 2023",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/crm/strategy/"
+    },
+    {
+      "id": "s22-25",
+      "claim": "96% of prospects research first; 78% of salespeople call CRM effective for alignment; over 27% alignment a challenge and 8% a goal; 52% of marketers without a CRM versus 87% using HubSpot",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/marketing-statistics"
+    },
+    {
+      "id": "sample",
+      "claim": "4,000+ sales professionals, Seventh Edition State of Sales, 2026",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/state-of-sales/sales-statistics/"
+    },
+    {
+      "id": "order",
+      "claim": "Statistic numbers in the list: 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 and a joking 26",
+      "status": "example",
+      "evidence": "The article's own numbering"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Emails, calls and meetings logged; ask with quote and date",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/email-sync/ and https://tryomniscient.com/product/ask-ai/"
+    },
+    {
+      "id": "s20",
+      "claim": "High performers are 1.7 times more likely than underperformers to use prospecting agents",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/state-of-sales/sales-statistics/ no. 7"
+    }
+  ]
+}
