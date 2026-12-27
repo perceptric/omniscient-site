@@ -1,0 +1,5 @@
+[{"file":"sum.svg","svgTitle":"What a fast call back could be worth","desc":"Of 900 forms a month, 300 arrive outside office hours. A call at once turns 60 into meetings, and 12 of those buy.","type":"bars","label":"One month of forms","title":"What answering at once could bring","rows":[
+{"label":"Forms filled in","value":900,"display":"900","group":1},
+{"label":"After hours","value":300,"display":"300","group":1},
+{"label":"Meetings, one in five","value":60,"display":"60","group":1},
+{"label":"Customers, one in five","value":12,"display":"12","group":1,"hero":true}],"foot":"Put your own numbers in"}]

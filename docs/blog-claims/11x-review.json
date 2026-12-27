@@ -1,0 +1,15 @@
+{"evidence_scope":"www.11x.ai pages and terms opened December 27, 2026. docs.11x.ai, help.11x.ai and the pricing page did not load.","checked":"2026-12-27","claims":[
+{"id":"inbound","claim":"Voice agent calls back in under 60 seconds after a form fill, 24/7, qualifies, books or transfers live, follows up by phone, SMS, email and WhatsApp, transcript attached","status":"supported","evidence":"https://www.11x.ai/inbound"},
+{"id":"voice","claim":"Voice choice, playbooks, guardrails, simulated test calls, flagged weak answers","status":"supported","evidence":"https://www.11x.ai/"},
+{"id":"outbound","claim":"Database of 400M contacts (400 million), signals, email and social messages, reps call from the power dialer, sending domains managed","status":"supported","evidence":"https://www.11x.ai/outbound and https://www.11x.ai/platform/analytics-deliverability/ai-deliverability-mailbox-health"},
+{"id":"consent","claim":"AI voice is for inbound and consented calls to existing customers; reps make outbound calls","status":"supported","evidence":"https://www.11x.ai/compare/11x-vs-artisan and https://www.11x.ai/platform/outreach-workflows/consented-outbound-calling"},
+{"id":"crm","claim":"Salesforce, HubSpot, Pipedrive and Zoho connectors, API for others, read and write permissions, field mapping","status":"supported","evidence":"https://www.11x.ai/platform/integrations/crm-integration"},
+{"id":"review","claim":"Messages can be reviewed before sending, or autopilot","status":"supported","evidence":"https://www.11x.ai/platform/research-messaging/ai-personalization"},
+{"id":"support","claim":"Onboarding, dedicated CSM and Slack support for all customers","status":"supported","evidence":"https://www.11x.ai/compare/11x-vs-artisan"},
+{"id":"terms","claim":"Prepaid non-refundable credits, service stops at zero, non-cancelable payments, term set in the order form, termination for material breach not fixed in 30 days, customer warrants consent, 11x may name the customer on its website","status":"supported","evidence":"https://www.11x.ai/legal/terms"},
+{"id":"checkr","claim":"Checkr reports 7,000+ automated calls to inbound customers; company size 500 to 1,000","status":"supported","evidence":"https://www.11x.ai/case-study/checkr"},
+{"id":"names","claim":"Alice does outbound and Julian is the voice agent","status":"supported","evidence":"https://www.11x.ai/platform/integrations/crm-integration"},
+{"id":"sum","claim":"900 forms, 300 after hours, 60 meetings, 12 customers; at 40 forms about 13 after hours and 2 or 3 meetings","status":"math","evidence":"900/3, 300/5, 60/5, 40/3, 13/5"},
+{"id":"close","claim":"Close Essentials $35 a user yearly, calling, texts and email on every plan","status":"supported","evidence":"https://www.close.com/pricing"},
+{"id":"omni","claim":"Omniscient from $39 a seat plus $0.04 a lead, 14-day trial, outreach from own mailbox, no calling","status":"supported","evidence":"https://tryomniscient.com/pricing/"},
+{"id":"example","claim":"Payroll software for trucking firms with three people on new leads; a form at 9:40 on a Friday","status":"example","evidence":"Sample business"}]}
