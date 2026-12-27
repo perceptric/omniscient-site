@@ -84,7 +84,7 @@ Pricing by workspace and not by person makes this attractive. Three workspaces w
 
 Each business can have its own area with its own boards, for sales and for the work after. Owners who like to see everything in color will be happy.
 
-**Together, seven people:** [$84 a month on Basic](https://monday.com/crm/pricing).
+**Together, seven people:** [$120 a month on Basic](https://monday.com/crm/pricing). Seats come in packs, so you'd buy ten.
 **Watch out:** separate accounts each need three seats.
 
 ### 6. Capsule
@@ -116,7 +116,7 @@ Attio | attio.com | A linked table of businesses | Shared customers | [$250/mont
 Pipedrive | pipedrive.com | A pipeline each | Clear sales steps | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Omniscient | tryomniscient.com | A field and a pipeline | One view of a customer | [$273/month](/pricing/)
 Clarify | clarify.ai | A workspace each | Many people, small bill | [$40/month](https://www.clarify.ai/pricing)
-monday CRM | monday.com | Boards for each | Sales plus projects | [$84/month](https://monday.com/crm/pricing)
+monday CRM | monday.com | Boards for each | Sales plus projects | [$120/month for 10 seats](https://monday.com/crm/pricing)
 Capsule | capsulecrm.com | A pipeline each | Tidy small companies | [$252/month](https://capsulecrm.com/pricing/)
 HubSpot | hubspot.com | Ask about brands | Several websites | [$140/month](https://www.hubspot.com/products/sales)
 Less Annoying CRM | lessannoyingcrm.com | A pipeline each | No fuss | [$105/month](https://www.lessannoyingcrm.com/pricing)

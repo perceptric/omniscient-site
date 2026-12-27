@@ -58,7 +58,7 @@
     },
     {
       "id": "math",
-      "claim": "Seven people: Attio 40 + 6 x 35 = $250; Omniscient 7 x 39 = $273, 3 x 69 = $207; Clarify 3 x 40 = $120; monday 7 x 12 = $84; Capsule 7 x 36 = $252, 7 x 18 = $126; HubSpot 7 x 20 = $140; LACRM 7 x 15 = $105",
+      "claim": "Seven people: Attio 40 + 6 x 35 = $250; Omniscient 7 x 39 = $273, 3 x 69 = $207; Clarify 3 x 40 = $120; monday sells a pack of 10: 10 x 12 = $120; Capsule 7 x 36 = $252, 7 x 18 = $126; HubSpot 7 x 20 = $140; LACRM 7 x 15 = $105",
       "status": "math",
       "evidence": "docs/blog-prices.md"
     },
@@ -73,6 +73,12 @@
       "claim": "The list covers 8 tools",
       "status": "supported",
       "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "monday-packs",
+      "status": "supported",
+      "claim": "monday CRM seats are sold in packs of 3, 5, 10, 15, 20, 25, 30 and 40",
+      "evidence": "https://monday.com/crm/pricing"
     }
   ]
 }
