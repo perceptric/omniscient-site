@@ -100,7 +100,7 @@ Claude | claude.ai | Drafts and web research | [Free plan](https://claude.com/pr
 
 ![An email drafted by Otto in Omniscient that answers a buyer's questions, with a button to open it in Gmail](/assets/blog/product/otto-email-draft.webp "He drafts. You read it, fix the title and press send")
 
-He doesn't dial the phone or join your calls as a bot, and he doesn't write LinkedIn messages. If your day is 80 cold calls, Close is a better home.
+He doesn't dial the phone or join your calls as a bot, and he doesn't write LinkedIn messages. If your day is 80 cold calls, Close is a better home. Mind the plan, too: finding leads and writing campaigns are on Basic, while questions about deals, briefs and call notes start on Pro, at $69 a seat a month.
 
 **Pick it if** you want prep, notes, follow-ups and new leads in one place.
 
