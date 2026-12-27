@@ -1,0 +1,5 @@
+[{"file":"march.svg","type":"bars","label":"Workwear company, March","title":"What led to four orders","desc":"72 new contacts, 18 conversations, 9 quotes and 4 orders.","rows":[
+{"label":"New contacts","value":72,"display":"72"},
+{"label":"Conversations","value":18,"display":"18"},
+{"label":"Quotes","value":9,"display":"9"},
+{"label":"Orders","value":4,"display":"4","hero":true}]}]
