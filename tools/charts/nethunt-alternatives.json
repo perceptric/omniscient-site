@@ -1,0 +1,10 @@
+[{"file":"follow-ups.svg","svgTitle":"What automatic follow-ups cost four people","desc":"Four people a month on the first plan with automatic follow-ups: Nimble $119.60, Freshsales Pro $156, Omniscient Basic $156 before leads, folk Premium $192, Salesflare Pro $196, Streak Pro $196, NetHunt Business $240, Copper Business $396, Close Growth $396.","type":"bars","label":"Team of 4","title":"First plan with automatic follow-ups, a month","rows":[
+{"label":"Nimble","logo":"nimble.com","value":119.6,"display":"$119.60","group":1},
+{"label":"Freshsales Pro","logo":"freshsales.io","value":156,"display":"$156","group":1},
+{"label":"Omniscient Basic","logo":"tryomniscient.com","value":156,"display":"$156","hero":true,"group":1},
+{"label":"folk Premium","logo":"folk.app","value":192,"display":"$192","group":1},
+{"label":"Salesflare Pro","logo":"salesflare.com","value":196,"display":"$196","group":1},
+{"label":"Streak Pro","logo":"streak.com","value":196,"display":"$196","group":1},
+{"label":"NetHunt Business","logo":"nethunt.com","value":240,"display":"$240","group":1},
+{"label":"Copper Business","logo":"copper.com","value":396,"display":"$396","group":1},
+{"label":"Close Growth","logo":"close.com","value":396,"display":"$396","group":1}],"foot":"Billed yearly, NetHunt Business billed monthly"}]
