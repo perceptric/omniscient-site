@@ -1,0 +1,49 @@
+{
+  "evidence_scope": "Definition checked against Cognism's revenue operations guide; tryomniscient.com/product/meetings; the photo booth company is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "Pipeline velocity is the rate at which opportunities generate revenue, typically measured per day",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/revenue-operations"
+    },
+    {
+      "id": "base",
+      "claim": "40 deals x $3,000 x 25% (0.25) = $30,000; / 30 days = $1,000 a day; x 30 = $30,000 a month; 10 won / 40 finished with 30 lost = 25%",
+      "status": "math",
+      "evidence": "Sample numbers for a photo booth company"
+    },
+    {
+      "id": "ten",
+      "claim": "10% changes: 44 deals, $3,300, 0.275, 27 days give $1,100, $1,100, $1,100 and $1,111; all four: 44 x 3,300 x 0.275 / 27 = $1,479",
+      "status": "math",
+      "evidence": "39,930 / 27 = 1,478.9; 30,000 / 27 = 1,111.1"
+    },
+    {
+      "id": "segments",
+      "claim": "Agencies 10 x $6,000 x 20% / 60 days = $200; venues 30 x $2,000 x 30% / 20 days = $900; 900 / 200 = 4.5 times",
+      "status": "math",
+      "evidence": "12,000 / 60; 18,000 / 20"
+    },
+    {
+      "id": "wait",
+      "claim": "Wait until there are 20 or so deals",
+      "status": "example",
+      "evidence": "Advice"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Emails and calls are added to the deal; suggested stage and amount after a call, for approval",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "decimals",
+      "claim": "20% = 0.2 and 30% = 0.3",
+      "status": "math",
+      "evidence": "Same rates written as decimals"
+    }
+  ]
+}
