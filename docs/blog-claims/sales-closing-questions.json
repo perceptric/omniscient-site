@@ -1,0 +1,43 @@
+{
+  "evidence_scope": "Craft advice and a worked example; Omniscient product pages",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "c1",
+      "claim": "50 questions, numbered 1 to 50, in groups 1 to 8, 9 to 16, 17 to 24, 25 to 32 (and to 38 with timing 33 to 38), 39 to 45 and 46 to 50; question 51; numbers 18 and 30 are discussed",
+      "status": "math",
+      "evidence": "8+8+8+8+6+7+5=50"
+    },
+    {
+      "id": "c2",
+      "claim": "Linen rental, a 60-room hotel, a scale of 1 to 10, spare set for 20 rooms, wedding on the 14th, start on the 7th or 21st, May 7",
+      "status": "example",
+      "evidence": "Sample situation worded as 'say you rent out linen'"
+    },
+    {
+      "id": "omniscient-notes",
+      "claim": "Omniscient writes notes with a summary, action items and buyer quotes from Zoom, Google Meet and Teams calls and saves them on the deal",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "omniscient-suggest",
+      "claim": "Omniscient suggests stage, amount and next step changes after a call or email with the buyer's words beside each one, and you accept or skip",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "omniscient-ask",
+      "claim": "You can ask Omniscient about any deal or account in plain words, get a list of deals, and see the quote and date behind an answer",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/"
+    },
+    {
+      "id": "omniscient-email",
+      "claim": "Emails that need an answer move to the top, Omniscient drafts replies in your tone and you send them",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/calls-email-intelligence/"
+    }
+  ]
+}
