@@ -60,7 +60,7 @@ Most comparisons price a team that stands still. Yours won't. Let's say those fo
 
 ![Cost of a year with four people for six months and ten for six: Freshsales Enterprise $4,956, Omniscient Pro $5,796 before leads, Attio Pro $6,888, Salesforce Pro Suite $8,400 and HubSpot Professional $9,900 with onboarding](hiring-year-2027.svg "Four people until July, then ten. At yearly billing rates, except HubSpot's monthly one")
 
-Zoho CRM and Pipedrive also have a forecast on their cheaper plans. They're missing because I couldn't read their US prices.
+Zoho CRM and Pipedrive also have a forecast on their cheaper plans. We left them off the chart because we couldn't confirm their US prices.
 
 Notice how close it all is. Between the cheapest and Salesforce there's $3,444 over the whole year. If you're leaving *only* to save money, look at the hours too.
 
@@ -279,7 +279,7 @@ It's built around people, companies, leads and deals. Your 40 sensors would end 
 
 #### Price and plans
 
-- **Lite, Growth, Premium and Ultimate:** [see Pipedrive's pricing](https://www.pipedrive.com/en/pricing). The page wouldn't open for us
+- **Lite, Growth, Premium and Ultimate:** [see Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
 
 ### 8. Close
 
@@ -398,13 +398,13 @@ There's no long contract, either. You can pay by the month and change plan when 
 #### Price and plans
 
 - **Free:** $0 for 3 users and 5,000 records
-- **Paid plans:** [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html). US prices didn't load for us
+- **Paid plans:** [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
 
 ### 13. monday CRM
 
 A pilot is a sale that turns into a project. Somebody climbs the poles. Somebody calls the county. If your company already plans that work in monday, [monday CRM](https://mondaycrm.ai/) puts the sale on the board next to it.
 
-I wouldn't choose it for selling alone. And check the seat count: they're sold in steps, so four people pay for five.
+I wouldn't choose it for selling alone. And price the pack, not the person: seats come in packs of 3, 5, 10 and up. Your four sellers pay for 5 seats, which is $140 a month on Pro.
 
 #### Pros
 

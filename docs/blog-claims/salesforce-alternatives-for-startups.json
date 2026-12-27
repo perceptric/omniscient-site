@@ -124,7 +124,7 @@
   },
   {
    "id": "monday",
-   "claim": "Basic $12, Standard $17, Pro $28 billed yearly, Ultimate by quote; seats in steps, so four people buy five; Basic holds 1,000 active contacts and deals; two-way email on Standard; sequences on Pro; unlimited free viewers",
+   "claim": "Basic $12, Standard $17, Pro $28 billed yearly, Ultimate by quote; seats in packs of 3, 5, 10 and up, so four people buy 5, $140 a month on Pro (5 x $28); Basic holds 1,000 active contacts and deals; two-way email on Standard; sequences on Pro; unlimited free viewers",
    "status": "supported",
    "evidence": "https://mondaycrm.ai/pricing"
   },
