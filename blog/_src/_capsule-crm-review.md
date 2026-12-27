@@ -15,7 +15,7 @@ There's a type of business that every CRM demo forgets. It wins a job, and then 
 
 Take an interior design studio with five people. A dentist asks for a quote to redo her waiting room. Somebody visits, somebody writes the proposal, she says yes, and now there are eleven weeks of tiles, electricians and a sofa that's stuck in Rotterdam. In most sales CRMs the story ends at "Closed won", with confetti. For the studio, that's page one.
 
-Capsule was built with that studio in mind. The customer, the deal and the project live in the same place, and it's simple enough that the person who hates software will open it.
+Capsule was built with that studio in mind. The customer, the deal and the project live in the same place, and the vocabulary is small enough for the person who hates software.
 
 **Capsule is a good CRM for small service businesses: studios, consultants, accountants, installers. Expect to pay for the Growth plan, $36 per user a month billed yearly, because that's where automatic email logging, automations and the AI start. If you need to find new customers from scratch, or you sell by phone all day, pick something else.**
 
@@ -40,9 +40,9 @@ Send the client a photo update | [= Day 14] | Before she has to ask for one
 Check the furniture delivery | [= Day 21] | One week after the update
 ```
 
-Each task falls due a set number of days after the Track starts, or after the task before it is done. Tracks work on every plan, free one included. It's a humble feature, and I'd bet it saves more embarrassment than any AI button on the page.
+Each task falls due a set number of days after the Track starts, or after the task before it is done. Tracks work on every plan, free one included. It's a humble feature, and for a business like this one it matters more than any AI button on the page.
 
-### You can understand it in an afternoon
+### There isn't much to learn
 
 Contacts, opportunities, projects, tasks. That's about the whole vocabulary. There's no setup fee, and Capsule says its support is done by people on every plan.
 
@@ -54,9 +54,9 @@ Capsule connects to Xero, QuickBooks, FreeAgent and FreshBooks, along with Slack
 
 ## The email question to ask before you buy
 
-Here's the thing I'd want a friend to tell me.
+The help center has a detail that the plan cards don't dwell on.
 
-On Free and Starter, somebody has to tell Capsule about each conversation. There's an add-on for Gmail and one for Outlook on Microsoft 365. You open the email, press a button, and Capsule keeps every later message in that conversation. Or you BCC a private "drop box" address. Both work. They also rely on five people remembering, for every new conversation, on a busy Thursday.
+On Free and Starter, somebody has to tell Capsule about each conversation. There's an add-on for Gmail and one for Outlook on Microsoft 365. You open the email, press a button, and Capsule keeps every later message in that conversation. Or you BCC a private "drop box" address. Both rely on five people remembering, for every new conversation, on a busy Thursday.
 
 **Email Sync**, which files everything you exchange with a person, starts on Growth. Even there, it isn't one big switch. Each person connects their own mailbox, and then you turn syncing on **contact by contact**. When you do, you can pull in the old emails with that person too.
 
