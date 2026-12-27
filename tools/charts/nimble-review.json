@@ -1,0 +1,6 @@
+[{"file":"nimble-three.svg","svgTitle":"Nimble for three people, with extras","desc":"Nimble for three people a month: seats $89.70, email marketing $15, web forms and chat $12, 100 extra credits $10, together $126.70.","type":"bars","label":"Team of 3","title":"The seats, and the extras, a month","rows":[
+{"label":"Three seats","logo":"nimble.com","value":89.7,"display":"$89.70","group":1},
+{"label":"Newsletters","logo":"nimble.com","value":15,"display":"$15","group":1},
+{"label":"Web forms and chat","logo":"nimble.com","value":12,"display":"$12","group":1},
+{"label":"100 more credits","logo":"nimble.com","value":10,"display":"$10","group":1},
+{"label":"Together","logo":"nimble.com","value":126.7,"display":"$126.70","group":1,"hero":true}],"foot":"Seats billed yearly"}]
