@@ -1,0 +1,31 @@
+{
+  "evidence_scope": "Definition checked against Salesforce's conversation intelligence guide; tryomniscient.com meetings, calls-email-intelligence and ask-ai pages; the beehive company is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "Conversation intelligence uses AI and machine learning to collect and analyze a sales team's interactions with customers, giving summaries and trends",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/conversation-intelligence/guide/"
+    },
+    {
+      "id": "patterns",
+      "claim": "18 of 40 calls = 45%",
+      "status": "math",
+      "evidence": "Sample calls"
+    },
+    {
+      "id": "example",
+      "claim": "Minute 14 of a call; talking for 80% of the call and learning 20%; a budget under 2,000",
+      "status": "example",
+      "evidence": "Illustrations"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Works with Zoom, Google Meet and Teams; summary, action items and quotes on the deal; suggested changes to accept or skip; ask across calls and emails",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/calls-email-intelligence/ and https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/product/ask-ai/"
+    }
+  ]
+}
