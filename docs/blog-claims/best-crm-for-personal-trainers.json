@@ -1,0 +1,60 @@
+{
+  "evidence_scope": "trainerize.com, mindbodyonline.com, kommo.com and the pricing pages of the CRMs, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "kommo-plans",
+      "claim": "Base $25 a user a month, Advanced $35, Pro $45, billed for 6 months ($150, $210 and $270 a user). Base has 1 WhatsApp number and 1 Instagram account, each extra user adds a channel; Advanced 3 and 3; Pro unlimited. Lead form ads from Meta, TikTok and LinkedIn; Instagram DMs and comments, comment to DM, story replies; one TikTok business account; Facebook pages; Telegram. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/pricing/"
+    },
+    {
+      "id": "lacrm-plans",
+      "claim": "One plan: $15 a user a month plus tax. 30-day trial, no card. Free phone and email support. HIPAA-compliant with a BAA",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/pricing"
+    },
+    {
+      "id": "hubspot-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "highlevel-plans",
+      "claim": "Starter $97 a month, Unlimited $297, Agency Pro $497, not per person. One conversation stream for SMS, Messenger, Instagram DM, WhatsApp and live chat; social planner. 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.gohighlevel.com/pricing and https://www.gohighlevel.com/"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "tz",
+      "claim": "Free for 1 client; Grow $10 a month for up to 2 clients; Pro from $25 for 5 clients to $135 for 50; annual billing saves 10%; clients use it free; business and payments add-ons",
+      "status": "supported",
+      "evidence": "https://www.trainerize.com/pricing/"
+    },
+    {
+      "id": "mb",
+      "claim": "Starting at $79 a month per location; Starter, Accelerate, Ultimate; email and text campaigns, AI front desk and sales pipeline on Ultimate; Mindbody app",
+      "status": "supported",
+      "evidence": "https://www.mindbodyonline.com/business/pricing"
+    },
+    {
+      "id": "kommo-ig",
+      "claim": "Instagram DMs and comments, WhatsApp, TikTok",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/pricing/"
+    },
+    {
+      "id": "example",
+      "claim": "Twenty-five clients, ninety people in a company, 6:10 a.m., the texts to send and when, fifteen clients or minutes",
+      "status": "example",
+      "evidence": "one trainer used as the example, and our own suggestions"
+    }
+  ]
+}
