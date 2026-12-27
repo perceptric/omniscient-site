@@ -1,0 +1,37 @@
+{
+  "evidence_scope": "Gmail Help on mail merge; tryomniscient.com product pages and pricing; the rest is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "gmail",
+      "claim": "Gmail mail merge on eligible paid plans: any spreadsheet column can be a merge tag, tags are inserted with @, no tags in subject lines, automatic unsubscribe link at the bottom",
+      "status": "supported",
+      "evidence": "https://support.google.com/mail/answer/12921167?hl=en"
+    },
+    {
+      "id": "omniscient-campaign",
+      "claim": "Describe who you want to reach, then review what Otto wrote before the first email goes out",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (AI campaign builder; Does Omniscient contact them for me?)"
+    },
+    {
+      "id": "omniscient-history",
+      "claim": "Otto's drafts use your history with the account",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/email-sync/"
+    },
+    {
+      "id": "example",
+      "claim": "A seller of acoustic panels writing to 60 restaurants; openers under 20 words; AI reading 40 reviews",
+      "status": "example",
+      "evidence": "Sample business"
+    },
+    {
+      "id": "time",
+      "claim": "60 people at 6 minutes is 6 hours; with AI 40 + 30 + 60 minutes is 2 h 10 min; about four hours saved",
+      "status": "math",
+      "evidence": "60 x 6 = 360 min; 40 + 30 + 60 = 130 min = 2 h 10; 360 - 130 = 230 min, close to four hours"
+    }
+  ]
+}
