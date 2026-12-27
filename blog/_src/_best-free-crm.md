@@ -259,9 +259,9 @@ A: Google doesn't have a free CRM of its own. You can connect a free CRM such as
 Q: What is the catch with a free CRM?
 A: The limits. Most free CRMs cap users, contacts or emails, and leave out automated follow-up. When you pass a limit, you usually pay for every user, not only the new one.
 Q: Does Omniscient have a free plan?
-A: No. Omniscient has a 14-day trial with 100 leads and no card. After that, it starts at $39 a seat a month on yearly billing, plus the leads you choose.
+A: No. Omniscient has a 14-day trial with 300 leads and no card. After that, it starts at $39 a seat a month on yearly billing, plus the leads you choose.
 ```
 
 ```cta
-Ready for a CRM that finds customers too? Take 100 leads for a test drive, free for 14 days.
+Ready for a CRM that finds customers too? Take 300 leads for a test drive, free for 14 days.
 ```

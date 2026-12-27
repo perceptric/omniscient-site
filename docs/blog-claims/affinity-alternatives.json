@@ -40,7 +40,7 @@
   },
   {
    "id": "omniscient",
-   "claim": "Omniscient: Basic $39, Pro $69, Enterprise $339 a seat a month billed yearly ($47, $83, $407 monthly), leads from $0.04, 14-day trial with 100 leads and no card; pipeline board, outreach, past and new email sync, custom objects, workflows and MCP on every plan; call notes from Zoom, Meet and Teams transcripts, deal updates with quotes, forecast, asking about deals and free seats for teammates who don't sell on Pro; roles and field permissions and SSO on Enterprise; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn steps wait in To do; no dialer, no bulk newsletters",
+   "claim": "Omniscient: Basic $39, Pro $69, Enterprise $339 a seat a month billed yearly ($47, $83, $407 monthly), leads from $0.04, 14-day trial with 300 leads and no card; pipeline board, outreach, past and new email sync, custom objects, workflows and MCP on every plan; call notes from Zoom, Meet and Teams transcripts, deal updates with quotes, forecast, asking about deals and free seats for teammates who don't sell on Pro; roles and field permissions and SSO on Enterprise; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn steps wait in To do; no dialer, no bulk newsletters",
    "status": "supported",
    "evidence": "https://tryomniscient.com/pricing/ and the product pages"
   },

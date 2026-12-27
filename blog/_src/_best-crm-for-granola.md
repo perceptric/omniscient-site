@@ -356,5 +356,5 @@ A: It adds notes and, in Salesforce, meeting records. Changing the stage, amount
 ```
 
 ```cta
-Let your next call update the deal by itself. Try Omniscient free for 14 days with 100 leads.
+Let your next call update the deal by itself. Try Omniscient free for 14 days with 300 leads.
 ```

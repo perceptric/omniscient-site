@@ -334,7 +334,7 @@ One more thing. A number in Lusha isn't permission to call it. The rules depend 
 
 For two people, start with HubSpot's free plan. The connection is direct and the signals give you something to say. Capsule is the calmer choice, and Close is the one to pay for if you'll truly phone all hundred.
 
-If you write first and call later, you might not need two tools. [Omniscient](/) gives you 100 leads in the trial, so you can compare them with the people you'd have bought.
+If you write first and call later, you might not need two tools. [Omniscient](/) gives you 300 leads in the trial, so you can compare them with the people you'd have bought.
 
 **Read more:** our list of [CRMs for founders](/blog/best-crm-for-founders/), or [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/).
 

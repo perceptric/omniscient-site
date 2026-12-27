@@ -133,7 +133,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 #### Price and plans
 
-Basic $39 and Pro $69 a seat a month, billed yearly, plus leads from $0.04 each. Two weeks free with 100 leads, no card. You can import a CSV file, which is what Less Annoying CRM exports.
+Basic $39 and Pro $69 a seat a month, billed yearly, plus leads from $0.04 each. Two weeks free with 300 leads, no card. You can import a CSV file, which is what Less Annoying CRM exports.
 
 ### 4. Pipedrive
 

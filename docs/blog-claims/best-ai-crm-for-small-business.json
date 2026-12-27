@@ -4,7 +4,7 @@
   "claims": [
     {
       "id": "omni-prices",
-      "claim": "Basic $39 yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. Leads bought 50 at a time, shared by the team, unused ones stay. 14-day trial of Pro with 100 leads, no card. Free seats for non-sellers on Pro. About 100 apps",
+      "claim": "Basic $39 yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. Leads bought 50 at a time, shared by the team, unused ones stay. 14-day trial of Pro with 300 leads, no card. Free seats for non-sellers on Pro. About 100 apps",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing"
     },

@@ -304,7 +304,7 @@ The fifth one stops the most common complaint we can think of: "I fixed that num
 
 Salesforce and Dynamics 365 give you the whole of ZoomInfo. HubSpot gives you most of it with less effort. Pipedrive and Zoho CRM take the contacts and leave the cleaning to you.
 
-And if two people use it on a good week, cancel nothing yet. [Try Omniscient](/) beside it for 14 days with 100 leads, search for the same people in both, and see which ones answer.
+And if two people use it on a good week, cancel nothing yet. [Try Omniscient](/) beside it for 14 days with 300 leads, search for the same people in both, and see which ones answer.
 
 **Read more:** our [Salesforce review](/blog/salesforce-review/), or [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/).
 

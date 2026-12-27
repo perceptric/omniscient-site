@@ -89,7 +89,7 @@ After the first meeting, Otto writes the notes and suggests what to change on th
 
 **Look elsewhere if** your reps dial all day, because there's no built-in phone. It's also a younger product than most on this list, so spend the trial on real deals.
 
-**What you'll pay:** [Basic is $39 a seat](/pricing/) and covers leads, outreach and the pipeline. Pro is $69 and adds call notes, meeting briefs and the forecast. Leads cost extra, from $0.02 to $0.04 each by plan. The trial is 14 days with 100 leads and no card.
+**What you'll pay:** [Basic is $39 a seat](/pricing/) and covers leads, outreach and the pipeline. Pro is $69 and adds call notes, meeting briefs and the forecast. Leads cost extra, from $0.02 to $0.04 each by plan. The trial is 14 days with 300 leads and no card.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-software&start=crm
@@ -295,5 +295,5 @@ A: A small team can connect email and add live deals in a day. Salesforce and Dy
 ```
 
 ```cta
-See your own pipeline in Omniscient, with 100 leads to start. The trial is free for 14 days.
+See your own pipeline in Omniscient, with 300 leads to start. The trial is free for 14 days.
 ```

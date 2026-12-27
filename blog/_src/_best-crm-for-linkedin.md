@@ -181,7 +181,7 @@ A: It can. LinkedIn doesn't permit unauthorized tools that copy data or automate
 Q: Can I export my LinkedIn connections to a CRM?
 A: Partly. You can download a file and import it, but [LinkedIn's help page](https://www.linkedin.com/help/linkedin/answer/a1339364) says that from December 20, 2026 it has only names, profile links and the date you connected. Emails, companies and job titles are no longer included.
 Q: What is the best free CRM for LinkedIn?
-A: Capsule is free for two users with 250 contacts. Omniscient has a 14-day free trial with 100 leads and no card.
+A: Capsule is free for two users with 250 contacts. Omniscient has a 14-day free trial with 300 leads and no card.
 ```
 
 ```cta

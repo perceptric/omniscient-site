@@ -6,7 +6,7 @@ Ratings: only the Capterra scores already in our posts (listed under each tool).
 
 ## Omniscient (tryomniscient.com/pricing, re-read December 27, 2026)
 - The plans changed on December 27: Growth, Pro and Enterprise at $39, $59 and $129 are gone. /pricing/ is right if this sheet ever differs.
-- 14-day free trial of everything in Pro, no credit card, with 100 leads. No Free plan. Every price is one seat plus the leads you pick.
+- 14-day free trial of everything in Pro, no credit card, with 300 leads. No Free plan. Every price is one seat plus the leads you pick.
 - Basic: $39/seat/month billed annually or $47/seat/month billed monthly, plus $0.04 a lead. Includes the pipeline board, outreach, MCP and the API
 - Pro (most popular): $69/seat/month billed annually or $83/seat/month billed monthly, plus $0.03 a lead. Adds call notes, deal updates, meeting briefs, deal reviews, forecast, skills and website visits
 - Enterprise: $339/seat/month billed annually or $407/seat/month billed monthly, plus $0.02 a lead. Adds roles and field permissions, SSO, SCIM and audit logs

@@ -153,7 +153,7 @@ What it costs for five people, billed yearly:
 - **Pro:** $345 a month, plus $0.03 a lead
 - **Enterprise:** $1,695 a month, plus $0.02 a lead
 
-Monaco has the edge in one important way: a person from their team builds the motion with you. With Omniscient, you do that part. The 14-day trial includes 100 leads and needs no card, so you can find out whether your team can run it before you spend anything.
+Monaco has the edge in one important way: a person from their team builds the motion with you. With Omniscient, you do that part. The 14-day trial includes 300 leads and needs no card, so you can find out whether your team can run it before you spend anything.
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=monaco-crm-pricing&start=crm)**
 
