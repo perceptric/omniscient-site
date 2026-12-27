@@ -1,0 +1,25 @@
+{
+  "evidence_scope": "Definition checked against Cognism's decision maker guide; tryomniscient.com omniscience and meetings pages; the nursing home group is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "In complex sales budget owners, technical evaluators, procurement, legal, end users and senior leaders may all influence the outcome; together they are the buying committee",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/decision-makers-in-b2b"
+    },
+    {
+      "id": "example",
+      "claim": "A 30-person company, a 40-page brochure",
+      "status": "example",
+      "evidence": "Sample details"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Shows champion, final say and missing finance contact; briefs before meetings",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/omniscience/ and https://tryomniscient.com/product/meetings/"
+    }
+  ]
+}
