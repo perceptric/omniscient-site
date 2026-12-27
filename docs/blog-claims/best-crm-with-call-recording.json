@@ -1,0 +1,120 @@
+{
+  "evidence_scope": "The call recording and pricing pages of Close, Clarify, Attio, folk, Nutshell, Twenty and Zoho CRM, Omniscient's own pages, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "close-plans",
+      "claim": "Solo $9 a month billed yearly or $19 monthly for 1 user, Essentials $35 or $49 a user, Growth $99 or $109, Scale $139 or $149. Calls, texts and numbers billed on top. Workflows and Power Dialer from Growth. Call Assistant $50 a month plus $0.02 a minute. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "clarify-plans",
+      "claim": "Free plan is $0. Free with unlimited seats and 1,000 credits a month, Starter $40 a month billed yearly or $50 monthly for the workspace with 5,000 credits, Growth from $1,000 a month. A meeting summary uses 30 credits. 20,000 records on Free",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing"
+    },
+    {
+      "id": "attio-plans",
+      "claim": "Free plan is $0. Free up to 3 users. Plus $40 a month with 1 seat then $35 a seat billed yearly ($50 then $44 monthly), up to 10 seats. Pro $100 with 1 seat then $79 a seat billed yearly ($125 then $99 monthly). Ultra $1,000 with 5 seats. Sequences and call recording start on Pro. 14-day Pro trial. MCP on every plan",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "folk-plans",
+      "claim": "Standard $24 a user billed yearly or $30 monthly, Premium $48 or $60, Enterprise from $80. 14-day trial, no card. Sequences, deals, API and Zapier start on Premium. Standard shows the last 30 interactions per contact",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "nutshell-plans",
+      "claim": "Foundation $13 a user billed yearly or $19 monthly, Growth $25 or $32, Pro $42 or $49, Business $59 or $67, Enterprise $79 or $89. 100 open leads on Foundation. Sales automation from Pro. 1,000 marketing contacts cost $25 a month. 14-day trial, no card. Free live support",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "twenty-plans",
+      "claim": "Self-hosting is free; cloud Pro $9 a user billed yearly, Organization $19, Enterprise $39. 30-day trial, no card. API, webhooks and MCP",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "zoho-plans",
+      "claim": "Free ($0) for up to 3 users and 5,000 records. Cadences and forecasting from Standard. Zoho's AI agents and call transcription from Professional. 10 custom fields a module on Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "clo",
+      "claim": "Call Assistant transcribes and summarizes recorded calls over 30 seconds, $50 a month plus $0.02 (2 cents) a recorded minute; searchable; unlimited retention on Scale",
+      "status": "supported",
+      "evidence": "https://help.close.com/feature-guide/calling/call-assistant and https://close.com/pricing"
+    },
+    {
+      "id": "cla",
+      "claim": "Call recorder and notetaker on the free plan; recording doesn't use credits",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing"
+    },
+    {
+      "id": "att",
+      "claim": "Records, transcribes in 100+ languages, links to records, SPICED template; call intelligence on Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/platform/call-intelligence and https://attio.com/pricing"
+    },
+    {
+      "id": "fol",
+      "claim": "Calls from the mobile app recorded, transcribed and summarised on every plan",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "nut",
+      "claim": "Aircall calls and AI summaries appear in Nutshell within seconds; summaries work with click-to-call; shared monthly AI allowance",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/integrations/aircall and https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "air",
+      "claim": "Aircall Essentials $30 a license with recordings and transcripts, 3 users minimum",
+      "status": "supported",
+      "evidence": "https://aircall.io/pricing/"
+    },
+    {
+      "id": "twe",
+      "claim": "Call recorder: 10 free hours a user a month on Organization, shared, none on Pro; 5 x 10 = 50 hours",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "zoh",
+      "claim": "Call transcription and call emotion in Zia, transcription from Professional; works with telephony providers",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/complete-feature-list.html"
+    },
+    {
+      "id": "own",
+      "claim": "Notetakers and uploads from Pro; facts with quotes; no recorder",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "five",
+      "claim": "5 x $35 + $50 = $225; $100 + 4 x $79 = $416; 5 x $24 = $120; 5 x $13 + 5 x $30 = $215; 5 x $19 = $95; 5 x $69 = $345",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example",
+      "claim": "The free setup dispute, a team of five",
+      "status": "example",
+      "evidence": "the example team"
+    }
+  ]
+}
