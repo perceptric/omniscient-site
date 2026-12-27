@@ -1,0 +1,14 @@
+{
+  "evidence_scope": "Google's email sender guidelines; tryomniscient.com product pages; the plan is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "google", "claim": "Google advises raising volume slowly, avoiding bursts, not sending to people who didn't sign up, and using SPF, DKIM and DMARC", "status": "supported", "evidence": "https://support.google.com/mail/answer/81126?hl=en"},
+    {"id": "omniscient", "claim": "Omniscient finds companies that fit a description, sends from your own mailboxes within a daily limit, starts new mailboxes slowly, stops on a reply, no phone dialer", "status": "supported", "evidence": "https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/product/find-leads/ and .claude/skills/omniscient-positioning/SKILL.md"},
+    {"id": "close", "claim": "Close suits teams that call a lot", "status": "supported", "evidence": "docs/blog-tool-facts.md and blog/_src/close-crm-review.md"},
+    {"id": "math", "claim": "4 customers from 12 quotes (one in three), 24 conversations (half), 480 roasters (5 in 100), 1,440 emails at three each, 29 a day over 50 working days, two mailboxes at about 15; 200 roasters bring one or two customers", "status": "math", "evidence": "4 x 3 = 12; 12 x 2 = 24; 24 / 0.05 = 480; 480 x 3 = 1,440; 1,440 / 50 = 28.8; 200 x 0.05 / 2 / 3 = 1.7"},
+    {"id": "weeks", "claim": "12 weeks: 2 to prepare, 2 to try (10 days, 40 roasters), weeks 5 to 11 (35 days, 440 roasters), week 12 (5 days) makes 50 days; the 440 get up to 1,320 emails over 40 days, about 33 a day", "status": "math", "evidence": "10 + 35 + 5 = 50; 40 + 440 = 480; 440 x 3 / 40 = 33"},
+    {"id": "rules-of-thumb", "claim": "Bounces below 2 or 3%, the last 10% of the strategy", "status": "example", "evidence": "Our own rules of thumb, called that in the text"},
+    {"id": "example", "claim": "Small-run coffee bags from 500 pieces, 20 bag pictures a month, the first 100 roasters by hand, 80 calls a day, 300 emails a day", "status": "example", "evidence": "Sample business"}
+  ]
+}

@@ -1,0 +1,5 @@
+[{"file":"plan.svg","svgTitle":"The 12-week plan","desc":"Weeks 1 and 2: build the list and set up email. Weeks 3 and 4: write to 40 roasters. Weeks 5 to 11: write to the other 440. Week 12: review.","type":"steps","label":"One quarter","title":"The 12-week plan","cols":1,"numbers":["Weeks 1 and 2","Weeks 3 and 4","Weeks 5 to 11","Week 12"],"items":[
+{"icon":"search","name":"Prepare","text":"Build the list, set up the mailboxes"},
+{"icon":"mail","name":"Try it on 40","text":"Read every reply twice"},
+{"icon":"send","name":"Write to the other 440","text":"A bit every day"},
+{"icon":"chart","name":"Review","text":"Keep, change or stop"}]}]
