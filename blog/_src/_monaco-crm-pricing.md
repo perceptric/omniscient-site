@@ -179,5 +179,5 @@ A: Omniscient starts at $39 a seat a month billed yearly, plus the leads you cho
 ```
 
 ```cta
-Find your first 100 leads free, and see how far your own team can take it.
+Find your first 300 leads free, and see how far your own team can take it.
 ```
