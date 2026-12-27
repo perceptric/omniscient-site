@@ -1,0 +1,4 @@
+[{"file":"hours.svg","svgTitle":"Answers per hour of work","desc":"Email brought 1.8 answers per hour, phone 1.2 and a card at the site 0.3.","type":"bars","label":"200 roofers","title":"Answers per hour of work","max":1.8,"rows":[
+{"label":"Email (7 answers)","value":1.75,"display":"1.8"},
+{"label":"Phone (31 answers)","value":1.19,"display":"1.2","hero":true},
+{"label":"Card at the site (5)","value":0.33,"display":"0.3"}]}]
