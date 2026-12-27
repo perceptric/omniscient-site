@@ -1,0 +1,61 @@
+{
+  "evidence_scope": "Definitions checked against Cognism's MQL and MQL vs SQL guides; tryomniscient.com product pages; the scoring table is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "An MQL is a potential customer identified by marketing as more likely to buy, through visits, downloads, webinars and similar",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/mql"
+    },
+    {
+      "id": "vs",
+      "claim": "An MQL shows interest and is not ready to buy; an SQL is ready for sales",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/mql-vs-sql"
+    },
+    {
+      "id": "example",
+      "claim": "200 leads in a month, a builder with 60 staff, points of 20, 15, 10, 5 and -10 with a line at 60, 20 to 200 staff",
+      "status": "example",
+      "evidence": "Sample rules"
+    },
+    {
+      "id": "manager",
+      "claim": "20 + 15 + 15 + 15 + 10 = 75",
+      "status": "math",
+      "evidence": "Fit 50 plus interest 25"
+    },
+    {
+      "id": "painter",
+      "claim": "20 + 15 + 10 = 45",
+      "status": "math",
+      "evidence": "Industry, owner, guide"
+    },
+    {
+      "id": "lookback",
+      "claim": "14 of 20 customers saw pricing and 5 came to a webinar; 10 or 12 points",
+      "status": "example",
+      "evidence": "Sample counts, worded as 'if'"
+    },
+    {
+      "id": "accepted",
+      "claim": "30 good, 12 too early and 8 wrong fit of 50 is 60% good",
+      "status": "math",
+      "evidence": "30 + 12 + 8 = 50; 30 of 50 = 60%"
+    },
+    {
+      "id": "omniscient-score",
+      "claim": "Omniscient scores records and shows website visits, emails and calls",
+      "status": "supported",
+      "evidence": ".claude/skills/omniscient-positioning/SKILL.md, https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omniscient-route",
+      "claim": "A workflow can set the owner of a new lead and alert them in Slack",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/workflows/"
+    }
+  ]
+}
