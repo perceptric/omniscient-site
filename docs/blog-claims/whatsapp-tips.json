@@ -1,0 +1,12 @@
+{
+  "evidence_scope": "respond.io help pages, Kommo and tryomniscient.com, opened December 27, 2026. WhatsApp's own help articles showed only their titles, so there are no taps to follow in the app.",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "optin", "claim": "Marketing templates are for contacts who have opted in", "status": "supported", "evidence": "https://respond.io/help/whatsapp/whatsapp-message-templates"},
+    {"id": "window", "claim": "Free-form messages only within 24 hours of the customer's last message, then a pre-approved template", "status": "supported", "evidence": "https://respond.io/help/whatsapp/whatsapp-pricing"},
+    {"id": "kommo", "claim": "Kommo has a shared inbox for chats", "status": "supported", "evidence": "https://www.kommo.com/unified-inbox/"},
+    {"id": "omniscient", "claim": "WhatsApp Business chats on the record next to emails and meetings, reply from the record, business numbers only, no calls", "status": "supported", "evidence": "https://tryomniscient.com/product/whatsapp/"},
+    {"id": "example", "claim": "Tomasz's forklifts: 2.5-ton Toyota, four machines, 2 pm, 5 minutes, battery from 2023, the 14th, 12 months' warranty, Friday at 5, Day 2, Day 7, 30 seconds; tip numbers 1, 2, 4, 9, 10 and 12", "status": "example", "evidence": "Sample messages and advice"}
+  ]
+}
