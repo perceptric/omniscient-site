@@ -1,0 +1,15 @@
+{
+  "evidence_scope": "Outreach's support articles on its MCP server, Claude, ChatGPT and the gray toggle; Claude marketplace pages for Apollo and Salesloft; tryomniscient.com. outreach.ai and developers.outreach.io are blocked on our network.",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "server", "claim": "More than 60 tools; Amplify add-on with active credits needed; admin path Administration, Organization, Org Info; create on by default, delete off by default; works with Claude, ChatGPT, Copilot, Gemini, Agentforce, VS Code; delete tools ask for confirmation; sequence_enable resumes steps for everyone enrolled; bulk add runs as a batch; throttle defaults to 50 a day; page both lists update tools and says editing isn't possible; needs a licensed user; API limits; not for large data sets; one query can be five or more calls", "status": "supported", "evidence": "https://support.outreach.io/support/solutions/articles/159000425158"},
+    {"id": "claude", "claim": "Customize, Connectors, Add, Browse Connectors; browser account trap; Tool permissions; Outreach recommends Always allow", "status": "supported", "evidence": "https://support.outreach.io/support/solutions/articles/159000435681-use-outreach-mcp-with-claude"},
+    {"id": "chatgpt", "claim": "chatgpt.com/apps, gear, Advanced Settings, Developer Mode; Create app; URL https://api.outreach.io/mcp/; Who am I in Outreach?", "status": "supported", "evidence": "https://support.outreach.io/support/solutions/articles/159000429132"},
+    {"id": "gray", "claim": "Toggle is gray without Amplify", "status": "supported", "evidence": "https://support.outreach.io/support/solutions/articles/159000429906-why-is-the-mcp-toggle-grayed-out-"},
+    {"id": "apollo", "claim": "Finds people, gets emails and phone numbers, loads them into an Apollo sequence", "status": "supported", "evidence": "https://claude.com/marketplace/plugins/apollo"},
+    {"id": "salesloft", "claim": "Listed tools only look up accounts, people, opportunities, conversations and transcripts", "status": "supported", "evidence": "https://claude.com/marketplace/plugins/salesloft"},
+    {"id": "omniscient", "claim": "Finds leads, sends from your own mailbox, stops on a reply, LinkedIn steps by hand; MCP tools search, open, list, update, add a note", "status": "supported", "evidence": "https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/product/mcp/"},
+    {"id": "example", "claim": "Nine reps selling forklift fleet tracking, 40 sequences, 340 people in 'test', eleven warehouse managers, 60 days, 20 or more forklifts, a 60-person sales floor", "status": "example", "evidence": "Sample team"}
+  ]
+}
