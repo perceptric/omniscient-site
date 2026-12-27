@@ -1,0 +1,17 @@
+{
+  "evidence_scope": "calendly.com/help and integration pages, Pipedrive Marketplace listings and knowledge base, zapier.com app and pricing pages, tryomniscient.com product pages",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "zap-steps", "claim": "Integrations & apps, Connect Zapier; Create a new Zap, Calendly, trigger, scope user or organization, Test trigger; free or paid Zapier account; admin or owner for organization scope; separate triggers for canceled and no-show; filters need a paid Zapier plan; Zaps can be built from an AI tool", "status": "supported", "evidence": "https://calendly.com/help/calendly-zapier"},
+    {"id": "zap-pipedrive", "claim": "Ready templates that create deals, leads and people in Pipedrive from new Calendly invitees; Zapier MCP works with Claude and ChatGPT", "status": "supported", "evidence": "https://zapier.com/apps/calendly/integrations/pipedrive"},
+    {"id": "zap-plan", "claim": "Free Zapier has two-step Zaps, multi-step is on paid plans", "status": "supported", "evidence": "https://zapier.com/pricing"},
+    {"id": "outfunnel", "claim": "Calendly Sync by Outfunnel: install steps, creates contacts, leads, deals, activities or notes, updates matches, shows source and page visits", "status": "supported", "evidence": "https://www.pipedrive.com/en/marketplace/app/calendly-sync/0356741bcb89ba03"},
+    {"id": "ulgebra", "claim": "Calendly Events for Pipedrive by Ulgebra: book from a contact, event history, booking links, personal access token", "status": "supported", "evidence": "https://www.pipedrive.com/en/marketplace/app/calendly-events-for-pipedrive/1c850596d819c2d9"},
+    {"id": "scheduler", "claim": "Pipedrive meeting scheduler: Growth and higher or LeadBooster, one active general link on Growth and unlimited above, menu path, embed, booking creates an activity", "status": "supported", "evidence": "https://support.pipedrive.com/en/article/scheduler"},
+    {"id": "native", "claim": "Calendly's directory lists Pipedrive and the entry links to zapier.com/apps/calendly/integrations/pipedrive", "status": "supported", "evidence": "https://calendly.com/integration"},
+    {"id": "calendly-features", "claim": "Calendly has payments, routing forms and no-show tracking", "status": "supported", "evidence": "https://calendly.com/help and https://calendly.com/help/calendly-zapier"},
+    {"id": "omniscient", "claim": "Gmail, Outlook and calendar sync, notes from Zoom, Google Meet and Teams, suggested updates, workflows start from a booked meeting", "status": "supported", "evidence": "https://tryomniscient.com/product/workflows/ and https://tryomniscient.com/integrations/"},
+    {"id": "example", "claim": "A kitchen ventilation company with three Calendly events; Thursday at 2; five test bookings; under an hour", "status": "example", "evidence": "Sample business, 'say you fit ventilation'"}
+  ]
+}
