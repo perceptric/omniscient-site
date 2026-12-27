@@ -1,0 +1,90 @@
+{
+  "evidence_scope": "Product and pricing pages of Google Sheets, Notion, Streak, folk, Woodpecker, monday CRM, HubSpot and Omniscient, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "notion-plans",
+      "claim": "Free $0; Plus $10 a seat; Business $20 a seat with Notion Agent and 1,500 credits, meeting notes; Custom Agents",
+      "status": "supported",
+      "evidence": "https://www.notion.com/pricing and https://www.notion.com/product/ai"
+    },
+    {
+      "id": "streak-plans",
+      "claim": "Free plan is $0. Free Gmail tools with no pipelines, Pro $49 a user billed yearly or $59 monthly, Pro+ $69 or $89, Enterprise $129 or $159. Automations and Zapier from Pro+. 20 AI credits a user on Pro, 150 on Pro+. 14-day trial of Pro+",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "folk-plans",
+      "claim": "Standard $24 a user billed yearly or $30 monthly, Premium $48 or $60, Enterprise from $80. 14-day trial, no card. Sequences, deals, API and Zapier start on Premium. Standard shows the last 30 interactions per contact",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "woodpecker-plans",
+      "claim": "From $29 a month for the whole team, team members and email accounts free; free email checking; 100 lead finder credits; 14-day trial; LinkedIn steps",
+      "status": "supported",
+      "evidence": "https://woodpecker.co/pricing/"
+    },
+    {
+      "id": "monday-plans",
+      "claim": "Basic $12 a seat billed yearly or $18 monthly, Standard $17 or $25, Pro $28 or $41, seats sold in packs of 3, 5, 10, 15 and up. 1,000 active contacts and deals on Basic, 10,000 on Standard. Sequences and mass email from Pro. 250 automations a month on Standard, 25,000 on Pro. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "hubspot-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "gsh",
+      "claim": "Free with a Google account, shared editing",
+      "status": "supported",
+      "evidence": "https://workspace.google.com/products/sheets/"
+    },
+    {
+      "id": "nott",
+      "claim": "2,443 CRM templates, more than 2,000",
+      "status": "supported",
+      "evidence": "https://www.notion.com/templates/category/crm"
+    },
+    {
+      "id": "str3",
+      "claim": "Magic fields such as last reply and time in stage; pipelines from Pro",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "fol2",
+      "claim": "Groups, bulk messages with names; sequences on Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "woo2",
+      "claim": "Unlimited team members and mailboxes, address checks",
+      "status": "supported",
+      "evidence": "https://woodpecker.co/pricing/"
+    },
+    {
+      "id": "own",
+      "claim": "Email sync puts messages on each person; ask Otto who hasn't answered",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/email-sync/"
+    },
+    {
+      "id": "example",
+      "claim": "60 podcasts, 40 sponsors, 100 shops, Ben and Amira, 3, 5, 10 and 12 March or June, row 214, 40 opens, 12 answers, 2, 3 and 5 answers, seven columns",
+      "status": "example",
+      "evidence": "the example campaign"
+    }
+  ]
+}
