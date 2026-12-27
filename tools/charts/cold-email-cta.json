@@ -1,0 +1,5 @@
+[{"file":"choose.svg","svgTitle":"Which CTA to use","desc":"A first email to a stranger: a yes or no question, or permission to send something. Not sure it's the right person: ask for a name. They replied: a short meeting. The last email: no ask.","type":"cards","label":"Choosing","title":"Match the ask to how well they know you","cols":1,"items":[
+{"icon":"mail","name":"First email","text":"A yes or no question, or an offer to send something","tag":"1 to 15","hero":true},
+{"icon":"users","name":"Maybe the wrong person","text":"Ask for a first name","tag":"16 to 19"},
+{"icon":"calendar","name":"They answered","text":"A short meeting with a clear result","tag":"20 to 22"},
+{"icon":"flag","name":"Last email","text":"Ask for nothing, leave something useful","tag":"23 to 25"}]}]

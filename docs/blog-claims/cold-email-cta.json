@@ -1,0 +1,11 @@
+{
+  "evidence_scope": "tryomniscient.com/product/outreach; the CTAs and endings are our own worked examples",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "omniscient", "claim": "Replies come into one list with labels such as Interested and Not interested; the workflow stops for a person who replies", "status": "supported", "evidence": "https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/pricing/"},
+    {"id": "count", "claim": "25 CTAs: 5 + 5 + 5 + 4 + 3 + 3; number 13 and number 1 are named in the text", "status": "math", "evidence": "5 + 5 + 5 + 4 + 3 + 3 = 25"},
+    {"id": "costs", "claim": "Rough effort of each ask: 5 seconds, 15 seconds, 1 minute, 5 minutes, 30 minutes", "status": "example", "evidence": "Our own rough guess at the reader's effort, shown as a scale"},
+    {"id": "example", "claim": "Skylark drone roof inspections: next door on the 14th, 20 minutes, Tuesday at 11", "status": "example", "evidence": "Sample business"}
+  ]
+}
