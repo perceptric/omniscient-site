@@ -1,0 +1,49 @@
+{
+  "evidence_scope": "Definition and kinds of value checked against Salesforce's value selling guide; tryomniscient.com meetings and ask-ai pages; the warehouse door is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "Value selling helps prospects solve problems while delivering economic impact: cost savings, time savings, competitive advantage and risk mitigation",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/blog/sales/value-selling/"
+    },
+    {
+      "id": "door",
+      "claim": "A door at $14,000 that opens in two seconds instead of twenty, opened 100 times a day; a sum of $300 a year",
+      "status": "example",
+      "evidence": "Sample case for a cold warehouse"
+    },
+    {
+      "id": "year",
+      "claim": "$900 x 12 = $10,800; 3 hours x $25 x 50 weeks = $3,750; 4 x $600 = $2,400; total $16,950",
+      "status": "math",
+      "evidence": "Sums of the sample table"
+    },
+    {
+      "id": "fix",
+      "claim": "$16,950 x 60% (0.6) = $10,170, rounded down to $10,000",
+      "status": "math",
+      "evidence": "Sample estimate"
+    },
+    {
+      "id": "payback",
+      "claim": "$14,000 / $10,000 = 1.4 years x 12 = 16.8 months, about 17",
+      "status": "math",
+      "evidence": "Sample payback"
+    },
+    {
+      "id": "upto",
+      "claim": "\"Our customers save up to 80%\" as a line to avoid",
+      "status": "example",
+      "evidence": "Sample of poor wording"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Notes and quotes from calls; ask questions and see quote and date",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/product/ask-ai/"
+    }
+  ]
+}
