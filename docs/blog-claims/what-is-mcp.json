@@ -1,0 +1,37 @@
+{
+  "evidence_scope": "modelcontextprotocol.io introduction and Anthropic's announcement, both read; tryomniscient.com MCP page; the organ repair company is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "MCP is an open-source standard for connecting AI applications to external systems; compared to a USB-C port; supported by Claude, ChatGPT, Visual Studio Code and Cursor",
+      "status": "supported",
+      "evidence": "https://modelcontextprotocol.io/docs/getting-started/intro"
+    },
+    {
+      "id": "history",
+      "claim": "Anthropic open-sourced MCP, announced November 25, 2024; servers expose data and clients connect",
+      "status": "supported",
+      "evidence": "https://www.anthropic.com/news/model-context-protocol"
+    },
+    {
+      "id": "pairs",
+      "claim": "5 x 20 = 100 connections; 5 + 20 = 25",
+      "status": "math",
+      "evidence": "Sample count"
+    },
+    {
+      "id": "drawer",
+      "claim": "Everybody over 35 has a drawer of cables",
+      "status": "example",
+      "evidence": "A joke"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Works with Claude, ChatGPT, Cursor and apps that support remote MCP servers; one address; owner or admin approves; read only or read and write; add notes, update deals",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/mcp/"
+    }
+  ]
+}
