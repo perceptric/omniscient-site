@@ -325,16 +325,16 @@ It costs far more than anything else here, and there's a minimum contract. Affin
 Same company in every row: five people, billed yearly, before Fireflies.
 
 ```tools
-Tool | Domain | Rating | Where the note goes | Five people a month
-Omniscient | tryomniscient.com | - | The deal, with suggested updates | $345 plus leads
-HubSpot | hubspot.com | - | Contact, company and deal | $100
-Pipedrive | pipedrive.com | - | Contact, lead or deal | See Pipedrive's site
-Attio | attio.com | - | Person and company | $180
-Salesforce | salesforce.com | - | Lead, contact or opportunity | $125
-Close | close.com | - | Contact | $175 plus calls
-folk | folk.app | - | Person and company | $240
-Zoho CRM | zoho.com | - | Lead, contact or deal | See Zoho's site
-Affinity | affinity.co | - | Person and organization | About $833
+Tool | Domain | Where the note goes | Five people a month
+Omniscient | tryomniscient.com | The deal, with suggested updates | $345 plus leads
+HubSpot | hubspot.com | Contact, company and deal | $100
+Pipedrive | pipedrive.com | Contact, lead or deal | See Pipedrive's site
+Attio | attio.com | Person and company | $180
+Salesforce | salesforce.com | Lead, contact or opportunity | $125
+Close | close.com | Contact | $175 plus calls
+folk | folk.app | Person and company | $240
+Zoho CRM | zoho.com | Lead, contact or deal | See Zoho's site
+Affinity | affinity.co | Person and organization | About $833
 ```
 
 Fireflies Pro adds $50 a month for the five of them.
