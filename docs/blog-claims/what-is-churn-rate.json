@@ -1,0 +1,49 @@
+{
+  "evidence_scope": "Definition checked against Salesforce's customer churn guide and Cognism's sales terms; tryomniscient.com customer success page; the fruit basket company is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "Customer churn is the percentage of customers who end their relationship with a business in a period; customers lost divided by customers at the start",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/analytics/customer-churn/ and https://www.cognism.com/blog/sales-terms"
+    },
+    {
+      "id": "march",
+      "claim": "6 / 200 = 3%; 5% leave means 95% stay",
+      "status": "math",
+      "evidence": "Sample month"
+    },
+    {
+      "id": "year",
+      "claim": "200 x 97% (0.97) to the power 3 = 183; to 6 = 167; to 12 = 139; 0.97 to 12 = 69%, so 31% leave; 200 - 139 = 61; at 1.5%, 200 x 0.985 to 12 = 167, so 33 leave; 61 - 33 = 28",
+      "status": "math",
+      "evidence": "0.97^12 = 0.694; 0.985^12 = 0.834"
+    },
+    {
+      "id": "revenue",
+      "claim": "6 x $80 = $480; / $40,000 = 1.2%; $900 added; a bank at $3,000",
+      "status": "math",
+      "evidence": "Sample revenue"
+    },
+    {
+      "id": "groups",
+      "claim": "40 / 90 = 44%; 17 / 80 = 21%; 3 / 30 = 10%; offices under 20 people, 20 to 100, over 100; 90 + 80 + 30 = 200",
+      "status": "math",
+      "evidence": "Sample groups"
+    },
+    {
+      "id": "quiet",
+      "claim": "List customers not heard from in 60 days",
+      "status": "example",
+      "evidence": "Advice"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Ask which customers have gone quiet; answers come with the quote and date",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/for/customer-success/ and https://tryomniscient.com/product/ask-ai/"
+    }
+  ]
+}
