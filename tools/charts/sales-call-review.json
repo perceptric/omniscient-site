@@ -1,0 +1,6 @@
+[{"file":"parts.svg","type":"bars","label":"Tom's call with Annika, 32 minutes","title":"Where the time went","desc":"Hello 3 minutes, questions 6, presentation 15, price 5, what's next 3.","rows":[
+{"label":"Hello","value":3,"display":"3 min"},
+{"label":"Questions","value":6,"display":"6 min"},
+{"label":"Presentation","value":15,"display":"15 min","hero":true},
+{"label":"Price","value":5,"display":"5 min"},
+{"label":"What's next","value":3,"display":"3 min"}]}]

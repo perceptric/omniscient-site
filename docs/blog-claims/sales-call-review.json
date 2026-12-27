@@ -1,0 +1,43 @@
+{
+  "evidence_scope": "Craft advice and a worked example; Omniscient product pages",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "c1",
+      "claim": "Translation agency: 32-minute call, Tom talks 21 of 32 minutes, eleven languages (written 11), nine days; after six weeks 48%, calls with a date 3 of 10 then 6 of 10, 2 of 10 then 7 of 10; half-hour review with steps at 5, 10, 20, 27 and 30 minutes; a play of 30 seconds; a team of 30 reps",
+      "status": "example",
+      "evidence": "Sample situation introduced as 'our example' and advice"
+    },
+    {
+      "id": "c2",
+      "claim": "3 + 6 + 15 + 5 + 3 = 32; 15/32 = 47%, nearly half; 21/32 = 66%, about two-thirds",
+      "status": "math",
+      "evidence": "sums"
+    },
+    {
+      "id": "omniscient-notes",
+      "claim": "Omniscient writes notes with a summary, action items and buyer quotes from Zoom, Google Meet and Teams calls and saves them on the deal",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "omniscient-nobot",
+      "claim": "Omniscient reads the transcripts Google Meet, Zoom and Teams already create, with no bot in the call; works with Fireflies, Fathom, Otter, tl;dv and Read.ai; an uploaded recording becomes notes and next steps",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omniscient-ask",
+      "claim": "You can ask Omniscient about any deal or account in plain words, get a list of deals, and see the quote and date behind an answer",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/"
+    },
+    {
+      "id": "omniscient-noscore",
+      "claim": "Omniscient has no phone dialer, call recording bot, rep scorecards or coaching view",
+      "status": "supported",
+      "evidence": ".claude/skills/omniscient-positioning/SKILL.md"
+    }
+  ]
+}
