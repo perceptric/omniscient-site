@@ -1,0 +1,72 @@
+{
+  "evidence_scope": "Vendors' pricing and product pages, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "dex",
+      "claim": "Premium $12 a month, Professional $20, Team $39 a seat with two seats minimum; LinkedIn sync up to 2,500 connections on Premium and 9,000 on Professional; 7-day trial with a card; Gmail, Outlook, calendar and WhatsApp; birthdays and reminders",
+      "status": "supported",
+      "evidence": "https://getdex.com/pricing"
+    },
+    {
+      "id": "capsule",
+      "claim": "Free at $0 for two users with 250 contacts and one pipeline; Starter $18 with 30,000 contacts, templates and a shared mailbox; Growth $36 with 60,000 contacts, 5 pipelines, 5 project boards, automations, email sync and AI summaries; Xero and QuickBooks; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/"
+    },
+    {
+      "id": "folk",
+      "claim": "Standard $24 and Premium $48 a user yearly, Enterprise from $80; deals, sequences, dashboards and API from Premium; last 30 interactions on Standard; email, calendar and WhatsApp sync; folkX extension saves from LinkedIn and Gmail; unlimited contacts; MCP on every plan; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "attio",
+      "claim": "Free at $0 for 3 seats and 50,000 records with email and calendar sync, subject lines and metadata shared; Plus $40 with one seat then $35, up to 10 seats; Pro $100 with one seat then $79, with sequences, call intelligence and custom objects; Ultra $1,000; MCP on every plan; 80% off annual Pro in year one for qualifying startups; 14-day trial of Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "nimble",
+      "claim": "One plan at $29.90 a user a month yearly with 25,000 contacts, Microsoft 365 and Google Workspace, Gmail and Outlook add-ins, sequences and MCP; email marketing from $15 a month more; web forms and chat $12",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/"
+    },
+    {
+      "id": "bigin",
+      "claim": "Free at $0 for one user with 500 records, 3 automations, booking page, built-in phone, web forms and card scanner; Express 50,000 records with QuickBooks, payment links and WhatsApp; Premier 100,000 records with AI; US prices don't load",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
+    },
+    {
+      "id": "lacrm",
+      "claim": "One plan at $15 a user plus tax; 30-day trial with no card; free phone and email support; best under 50,000 contacts and companies; daily agenda email; Google or Outlook",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/pricing"
+    },
+    {
+      "id": "twenty",
+      "claim": "Open source; self-hosted Pro free; cloud Pro $9, Organization $19, Enterprise $39",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Basic $39, Pro $69 and Enterprise $339 a seat a month yearly; leads $0.04, $0.03 and $0.02; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Basic; call notes, briefs, follow-up drafts, deal updates, forecast, skills and free seats for non-sellers on Pro; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 300 leads, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "example",
+      "claim": "380 contacts, the 15 and the 60, 45 days, 12 people, 20 seconds and Jun are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 9 tools",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md"
+    }
+  ]
+}
