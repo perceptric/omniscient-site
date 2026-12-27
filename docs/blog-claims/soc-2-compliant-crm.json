@@ -1,0 +1,144 @@
+{
+  "evidence_scope": "Vendors' own security, trust and pricing pages, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "folk",
+      "claim": "Standard $24 and Premium $48 a user yearly, Enterprise from $80; deals, sequences, dashboards and API from Premium; last 30 interactions on Standard; email, calendar and WhatsApp sync; folkX extension saves from LinkedIn and Gmail; unlimited contacts; MCP on every plan; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "close",
+      "claim": "Solo $9 for one user with 10,000 leads; Essentials $35; Growth $99 with Workflows and Power Dialer; Scale $139 with Predictive Dialer; calls and texts billed on top; Call Assistant $50 a month plus $0.02 a minute; one plan per organization; MCP on every plan; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "Prices not readable; email sync, automations and forecast from Growth with 5 sequences a company, 50 automations and one synced account a user; AI email writing and LeadBooster from Premium, which has 25 sequences; no contact limit; 14-day trial, no card; 2,500 leads and deals a seat on Lite and 5,000 on Growth",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans"
+    },
+    {
+      "id": "monday",
+      "claim": "Basic $12 with 1,000 contacts and deals; Standard $17 with two-way email and 250 automations a month; Pro $28 with sequences and 25,000 automations; three users minimum; free viewers; 24/7 support; 14-day trial, no free plan",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "nutshell",
+      "claim": "Foundation $13 with 100 open leads; Growth $25; Pro $42 with sales automation and meeting scheduler; Business $59; Enterprise $79; free onboarding, migration and live support; unlimited contacts; web chat, forms and landing pages on every plan; email marketing from $25 a month for 1,000 contacts; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "clarify",
+      "claim": "Free with unlimited seats, 1,000 credits, 30 credits a meeting summary, 20,000 records and one campaign; Starter $40 a month for the workspace with 5,000 credits; Growth from $1,000 with workflow automation; call recorder on every plan",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing"
+    },
+    {
+      "id": "dayai",
+      "claim": "Professional $60 an agent; Turbo $24; Executive $200; Super $800 with prospecting; free teammates once one Professional agent is paid; billed yearly upfront",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing"
+    },
+    {
+      "id": "lightfield",
+      "claim": "Growth and Enterprise sold through sales with no public price; up to 20 seats on Growth; extra capture seat $200 a month; email and LinkedIn sequences, prospecting and meeting recording; Slack captured",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "zoho",
+      "claim": "Free at $0 for three users with 5,000 records, web forms, workflows and 50 emails a user a day; no inbox connection on the free plan; US paid prices don't load",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/free-crm.html"
+    },
+    {
+      "id": "so-folk",
+      "claim": "folk lists SOC 2 with audited security, availability and confidentiality controls, and GDPR compliance",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "so-pd",
+      "claim": "Pipedrive says it adheres to SOC 2 and SOC 3, ISO/IEC 27001:2013 and ISO 27701:2019 and GDPR, with AWS data centers in Europe and the US",
+      "status": "supported",
+      "evidence": "https://www.pipedrive.com/en/features/privacy-security"
+    },
+    {
+      "id": "so-close",
+      "claim": "Close has a SOC 2 Type II report on request and GDPR information",
+      "status": "supported",
+      "evidence": "https://www.close.com/security"
+    },
+    {
+      "id": "so-mon",
+      "claim": "monday.com lists SOC 1 Type II and SOC 2 Type II reports, ISO 27001, 27017, 27018, 27032 and 27701 and a HIPAA agreement",
+      "status": "supported",
+      "evidence": "https://monday.com/trustcenter"
+    },
+    {
+      "id": "so-nut",
+      "claim": "Nutshell received a SOC 2 Type 2 audit",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/security"
+    },
+    {
+      "id": "so-clar",
+      "claim": "Clarify is SOC 2 Type 2 compliant, supports HIPAA, and hosts in the US only with EU hosting planned",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/security"
+    },
+    {
+      "id": "so-day",
+      "claim": "Day AI has a SOC 2 Type II report under NDA with encryption at rest and in transit",
+      "status": "supported",
+      "evidence": "https://day.ai/trust"
+    },
+    {
+      "id": "so-lf",
+      "claim": "Lightfield lists SOC 2 Type II and HIPAA, with ISO 27001 coming soon",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "so-zoho",
+      "claim": "Zoho is SOC 1 and SOC 2 Type 2 compliant, ISO/IEC 27017 certified, with EU data centers in Amsterdam and Dublin",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/compliance.html"
+    },
+    {
+      "id": "so-omni",
+      "claim": "Omniscient's security page covers encryption, per-person sharing rules, change history and no training on customer data, and does not list a SOC 2 report",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/security/"
+    },
+    {
+      "id": "soc",
+      "claim": "SOC 2 is an attestation by an independent auditor; Type 1 looks at a point in time and Type 2 at a period",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/security"
+    },
+    {
+      "id": "math",
+      "claim": "monday CRM: 3 seats x $12 = $36 a month",
+      "status": "math",
+      "evidence": "https://monday.com/crm/pricing"
+    },
+    {
+      "id": "example",
+      "claim": "140 questions, questions 23 and 24, 80 pages, 30 minutes, Friday the 14th and six weeks are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 9 tools",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md"
+    }
+  ]
+}
