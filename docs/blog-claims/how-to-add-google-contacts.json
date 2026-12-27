@@ -1,0 +1,17 @@
+{
+  "evidence_scope": "Google Contacts and Google Account help articles, tryomniscient.com product pages",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "add", "claim": "Create contact, Create multiple contacts, Save; Android Add button and Add fields; Other contacts and the Gmail setting", "status": "supported", "evidence": "https://support.google.com/contacts/answer/1069522"},
+    {"id": "import", "claim": "Template, keep header row, one contact per row, download CSV, Import > Select file; phone needs + and country code (+49 89 1234567 is a format sample); birthday YYYY-MM-DD; CSV and vCard; missing details in notes", "status": "supported", "evidence": "https://support.google.com/contacts/answer/15147365"},
+    {"id": "labels", "claim": "Manage labels > Apply", "status": "supported", "evidence": "https://support.google.com/contacts/answer/30970"},
+    {"id": "sync", "claim": "Google Contacts sync for device and SIM contacts, not for Workspace accounts, depends on the phone", "status": "supported", "evidence": "https://support.google.com/contacts/answer/9423168"},
+    {"id": "iphone", "claim": "Settings > Apps > Contacts > Add account > Google", "status": "supported", "evidence": "https://support.google.com/accounts/answer/17302831"},
+    {"id": "export", "claim": "Export steps on computer; can't select all in Directory; Android Fix & manage > Export to file, VCF", "status": "supported", "evidence": "https://support.google.com/contacts/answer/7199294"},
+    {"id": "merge", "claim": "Merge & fix, Merge or Merge all", "status": "supported", "evidence": "https://support.google.com/contacts/answer/7078226"},
+    {"id": "trash", "claim": "Trash keeps contacts 30 days; undo changes for the last 30 days", "status": "supported", "evidence": "https://support.google.com/contacts/answer/7280886"},
+    {"id": "omniscient", "claim": "CSV import, Gmail and Outlook sync, details filled in, duplicates merged, replies on top", "status": "supported", "evidence": "https://tryomniscient.com/integrations/ and https://tryomniscient.com/product/clean-data/"},
+    {"id": "example", "claim": "A refrigerated trailer seller with 63 cards from a Munich fair in Sept 2026, 12 trailers, 20 seconds, half an hour, ten people, five minutes, a courier from 2019", "status": "example", "evidence": "Sample business"}
+  ]
+}
