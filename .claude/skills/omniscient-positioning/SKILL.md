@@ -25,7 +25,7 @@ Never shrink Omniscient to one feature ("answers with quotes", "a CRM that fills
 
 - Headline: "The AI platform for revenue growth". Talk about what the reader gets (more buyers, more meetings, more closed deals) before features, and skip sales jargon such as ICP, sales stack or carrying a number. "Agentic CRM" still names the category in comparison posts and on /product/agentic-crm/.
 - Pick line: "Pick Omniscient if you want one agentic CRM for your whole sales motion, from finding leads to closing deals, with Otto doing the busy work."
-- ```tools row: `Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion`
+- ```tools row: `Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $65 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion`
 - "What you want next" table cell: "One CRM for the whole sales motion, from the first lead to the closed deal".
 
 ## Facts you may state
@@ -46,17 +46,18 @@ Never shrink Omniscient to one feature ("answers with quotes", "a CRM that fills
 
 14-day free trial, no credit card. Per seat a month, billed yearly (monthly billing costs 20% more). No Free plan and no seat discounts.
 
-- **Growth:** $39 a seat a month billed yearly ($47 monthly). For small teams starting to reach new buyers. A CRM that fills itself in, email campaigns that send themselves, up to 5,000 emails a month, 100 new leads a month, AI notes from every meeting, saving LinkedIn profiles in one click, and the CRM inside ChatGPT and Claude.
-- **Pro:** $59 a seat a month billed yearly ($71 monthly). Most popular. For teams that want a steady flow of new leads. Everything in Growth plus 2,000 new leads a month, up to 10,000 emails a month, the companies visiting your website, and the pipeline board and sales forecast.
-- **Enterprise:** $129 a seat a month billed yearly ($155 monthly). For larger teams that need more volume. Everything in Pro plus 10,000 new leads a month, up to 50,000 emails a month, AI deal reviews from calls, and SSO, SCIM and audit logs.
+- **Growth:** $65 a seat a month billed yearly ($78 monthly). For founders and small teams who want more customers. 1,000 new leads a month with checked work emails, up to 5,000 outreach emails a month, 5 sending mailboxes, a CRM that fills itself in, the pipeline board, briefs before meetings, AI notes and follow-ups after them, Otto, the Chrome extension, and the CRM inside ChatGPT and Claude.
+- **Pro:** $99 a seat a month billed yearly ($119 monthly). Most popular. For teams who want new leads coming in every day. Everything in Growth plus 2,000 new leads, up to 10,000 outreach emails, 10 sending mailboxes, 50 mobile numbers a month, 2 AI prospecting agents, the companies visiting your website, the sales forecast and targets, fields filled by rules, and free seats for teammates.
+- **Enterprise:** $149 a seat a month billed yearly ($179 monthly). For larger teams who want more volume and full control. Everything in Pro plus 10,000 new leads, up to 50,000 outreach emails, 15 sending mailboxes, 150 mobile numbers a month, 5 AI prospecting agents, deal reviews and MEDDIC from calls, Think harder, roles and field permissions, SSO, SCIM and audit logs.
+- **What counts as an outreach email:** one a workflow sends. Emails people write and send themselves don't count.
 - **Not built, so never list them:** a call recording bot, manager mode, rep scorecards or a coaching view.
-- **Add-ons:** more emails and contacts past the plan's monthly limits, priced by volume.
+- **Add-ons:** more sending mailboxes ($4 each a month billed yearly, $5 monthly), Business Mail ($2.75 or $3.50 a mailbox) and Books ($20 or $25 a workspace).
 
-For a team of 5, Growth is $195 a month, Pro is $295 and Enterprise is $645, billed yearly. Check /pricing/ before each post; if it differs from this, use /pricing/ and log it in docs/blog-checks.md.
+For a team of 5, Growth is $325 a month, Pro is $495 and Enterprise is $745, billed yearly. Check /pricing/ before each post; if it differs from this, use /pricing/ and log it in docs/blog-checks.md.
 
 ## Honest trade-offs you may use
 
-No phone dialer (Close fits phone teams). No bulk marketing email (HubSpot fits). Lead finding and outreach start on Growth; the pipeline forecast starts on Pro, and deal reviews on Enterprise. Newer product with a shorter track record.
+No phone dialer (Close fits phone teams). No bulk marketing email (HubSpot fits). Lead finding and outreach start on Growth; the pipeline board is on every plan, the forecast starts on Pro, and deal reviews on Enterprise. Newer product with a shorter track record.
 
 ## Never say
 

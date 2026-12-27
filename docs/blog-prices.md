@@ -5,12 +5,12 @@ Every list post takes prices from here. Each line was read on the vendor's own p
 Ratings: only the Capterra scores already in our posts (listed under each tool). G2 blocks our reader, so no G2 scores. Never add a score that isn't listed here.
 
 ## Omniscient (from the omniscient-positioning skill)
-- Read on tryomniscient.com/pricing on December 26, 2026. If the two ever differ, /pricing/ is right and this sheet needs fixing.
+- New prices, December 27, 2026 (tools/site/pages/pricing.html). If this sheet and /pricing/ ever differ, /pricing/ is right and this sheet needs fixing.
 - 14-day free trial on every plan, no credit card, with 100 leads and 500 emails. No Free plan. Monthly billing costs 20% more.
-- Growth: $39/seat/month billed annually or $47/seat/month billed monthly. 100 new leads and 5,000 emails a month
-- Pro (most popular): $59/seat/month billed annually or $71/seat/month billed monthly. 2,000 leads and 10,000 emails a month, plus the pipeline board, forecast and meeting prep briefs
-- Enterprise: $129/seat/month billed annually or $155/seat/month billed monthly. 10,000 leads and 50,000 emails a month, plus deal reviews, SSO, SCIM and audit logs
-- A team of 5, billed annually: $195, $295 or $645 a month
+- Growth: $65/seat/month billed annually or $78/seat/month billed monthly. 1,000 new leads, 5,000 outreach emails and 5 sending mailboxes a month, with the pipeline board, meeting briefs and notes, workflows, Otto and the Chrome extension
+- Pro (most popular): $99/seat/month billed annually or $119/seat/month billed monthly. 2,000 leads, 10,000 emails and 10 sending mailboxes, plus 2 prospecting agents, website visitors, 50 mobile numbers, the forecast and targets, fields filled by rules and free seats
+- Enterprise: $149/seat/month billed annually or $179/seat/month billed monthly. 10,000 leads, 50,000 emails and 15 sending mailboxes, plus deal reviews, 5 prospecting agents, 150 mobile numbers, roles and field permissions, SSO, SCIM and audit logs
+- A team of 5, billed annually: $325, $495 or $745 a month
 - No call recording bot and no manager mode or coaching view: neither is built, so never list them.
 
 ## Attio (attio.com/pricing, main prices re-read December 26, 2026)
