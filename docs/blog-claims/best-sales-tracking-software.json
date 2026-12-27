@@ -1,0 +1,96 @@
+{
+  "evidence_scope": "Product and pricing pages of Google Sheets, Less Annoying CRM, Pipedrive, Zoho CRM, Nutshell, HubSpot, monday CRM and Omniscient, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "lacrm-plans",
+      "claim": "One plan: $15 a user a month plus tax. 30-day trial, no card. Free phone and email support. HIPAA-compliant with a BAA",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/pricing"
+    },
+    {
+      "id": "pipedrive-plans",
+      "claim": "14-day trial, no card. Email sync and automations start on Growth (50 automations a company). Leads and deals a seat: 2,500 on Lite, 5,000 on Growth. AI email writing on Premium. LeadBooster included from Premium. No limit on contacts",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "zoho-plans",
+      "claim": "Free ($0) for up to 3 users and 5,000 records. Cadences and forecasting from Standard. Zoho's AI agents and call transcription from Professional. 10 custom fields a module on Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "nutshell-plans",
+      "claim": "Foundation $13 a user billed yearly or $19 monthly, Growth $25 or $32, Pro $42 or $49, Business $59 or $67, Enterprise $79 or $89. 100 open leads on Foundation. Sales automation from Pro. 1,000 marketing contacts cost $25 a month. 14-day trial, no card. Free live support",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "hubspot-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "monday-plans",
+      "claim": "Basic $12 a seat billed yearly or $18 monthly, Standard $17 or $25, Pro $28 or $41, seats sold in packs of 3, 5, 10, 15 and up. 1,000 active contacts and deals on Basic, 10,000 on Standard. Sequences and mass email from Pro. 250 automations a month on Standard, 25,000 on Pro. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "gsh2",
+      "claim": "Free with a Google account; Gemini in Sheets on eligible plans",
+      "status": "supported",
+      "evidence": "https://workspace.google.com/products/sheets/"
+    },
+    {
+      "id": "pdash",
+      "claim": "Customizable dashboards that show bottlenecks",
+      "status": "supported",
+      "evidence": "https://www.pipedrive.com/en/crm/features/sales-dashboard"
+    },
+    {
+      "id": "zofo",
+      "claim": "Forecasts and custom reports by plan; Free has 3 users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/complete-feature-list.html"
+    },
+    {
+      "id": "nurep",
+      "claim": "Activity reports and sales quotas from Growth at $25",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "own",
+      "claim": "Answers questions with reasons from emails and calls on Pro; free seats for people who don't sell",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "six",
+      "claim": "6 x $15 = $90; 6 x $20 = $120; 6 x $100 = $600; 10 x $12 = $120; 6 x $25 = $150; 5 x $69 = $345",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "fore",
+      "claim": "80% of $40,000 = $32,000; 30% of $60,000 = $18,000; 5% (1 in 20) of $100,000 = $5,000; total $200,000 and $55,000",
+      "status": "math",
+      "evidence": "the sums in the post"
+    },
+    {
+      "id": "example",
+      "claim": "$84,000 or $91,000, 4:30 on Friday, Dan at 90 percent, 60 charts, twenty sales a month, 8 in 10, 3 in 10, the hotel, 15 minutes",
+      "status": "example",
+      "evidence": "the example team"
+    }
+  ]
+}
