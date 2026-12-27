@@ -1,0 +1,68 @@
+[
+ {
+  "file": "three-people.svg",
+  "svgTitle": "Monthly cost for three people",
+  "desc": "Clarify Starter $40; Less Annoying CRM $45; Capsule Starter $54; Copper Basic $69; folk Standard $72; Salesflare Growth $87; Nimble $90; Omniscient Basic $117+; Streak Pro $147.",
+  "type": "bars",
+  "label": "Three people, billed yearly",
+  "title": "First paid plan, a month",
+  "rows": [
+   {
+    "label": "Clarify Starter",
+    "logo": "clarify.ai",
+    "value": 40.0,
+    "display": "$40"
+   },
+   {
+    "label": "Less Annoying CRM",
+    "logo": "lessannoyingcrm.com",
+    "value": 45.0,
+    "display": "$45"
+   },
+   {
+    "label": "Capsule Starter",
+    "logo": "capsulecrm.com",
+    "value": 54.0,
+    "display": "$54"
+   },
+   {
+    "label": "Copper Basic",
+    "logo": "copper.com",
+    "value": 69.0,
+    "display": "$69"
+   },
+   {
+    "label": "folk Standard",
+    "logo": "folk.app",
+    "value": 72.0,
+    "display": "$72"
+   },
+   {
+    "label": "Salesflare Growth",
+    "logo": "salesflare.com",
+    "value": 87.0,
+    "display": "$87"
+   },
+   {
+    "label": "Nimble",
+    "logo": "nimble.com",
+    "value": 90.0,
+    "display": "$90"
+   },
+   {
+    "label": "Omniscient Basic",
+    "logo": "tryomniscient.com",
+    "value": 117.0,
+    "display": "$117+",
+    "hero": true
+   },
+   {
+    "label": "Streak Pro",
+    "logo": "streak.com",
+    "value": 147.0,
+    "display": "$147"
+   }
+  ],
+  "foot": "Clarify charges for the workspace. Omniscient adds $0.04 for each lead you choose."
+ }
+]
