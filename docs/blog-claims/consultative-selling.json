@@ -1,0 +1,31 @@
+{
+  "evidence_scope": "Definition checked against Salesforce's sales methodologies guide; tryomniscient.com/product/meetings; the hotel lighting conversation is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "Consultative selling focuses on understanding the customer's challenges and recommending products or services to resolve them, advising rather than pushing",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/blog/sales/sales-methodologies/"
+    },
+    {
+      "id": "others",
+      "claim": "SPIN stands for situation, problem, implication and need-payoff; solution selling offers tailored solutions to the customer's problems",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/blog/sales/sales-methodologies/"
+    },
+    {
+      "id": "example",
+      "claim": "20 lights asked for, 8 path lights plus 1 replacement = 9 fittings; a $40 item in a hardware store; 60 customers",
+      "status": "example",
+      "evidence": "Sample conversation"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Notes and quotes from calls, a brief before the next one",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    }
+  ]
+}
