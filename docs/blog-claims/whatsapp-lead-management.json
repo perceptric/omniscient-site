@@ -1,0 +1,14 @@
+{
+  "evidence_scope": "respond.io help, Kommo, HubSpot help, Pipedrive help and tryomniscient.com, opened December 27, 2026.",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "window", "claim": "Free-form messages for 24 hours after the last customer message, then paid pre-approved templates", "status": "supported", "evidence": "https://respond.io/help/whatsapp/whatsapp-pricing"},
+    {"id": "kommo", "claim": "Kommo connects WhatsApp to a shared inbox and pipeline", "status": "supported", "evidence": "https://www.kommo.com/whatsapp/"},
+    {"id": "hubspot", "claim": "HubSpot connects WhatsApp Business on some plans", "status": "supported", "evidence": "https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox"},
+    {"id": "pipedrive", "claim": "Pipedrive connects WhatsApp Business on some plans", "status": "supported", "evidence": "https://support.pipedrive.com/en/article/whatsapp-integration"},
+    {"id": "omniscient", "claim": "New number becomes a person with WhatsApp name, link to a company, chat on the record, ask what they said, business numbers only, no calls", "status": "supported", "evidence": "https://tryomniscient.com/product/whatsapp/"},
+    {"id": "math", "claim": "24 chats, 15 leads, 24 - 15 = 9 others", "status": "math", "evidence": "Subtraction"},
+    {"id": "example", "claim": "Kwame's solar company: 400 m² roof, 19 days, visit at 10, 9 visits or offers, 3 unanswered, 60 days, 20 minutes, at 5, 6 pm, 10 new inquiries a week as a rule of thumb", "status": "example", "evidence": "Sample business and advice"}
+  ]
+}
