@@ -1,0 +1,5 @@
+[{"file":"where-days-go.svg","type":"bars","label":"Playground order, 52 days","title":"Where the days go","desc":"From first visit to site measure: 6 days. Drawing and price: 11 days. Waiting for the governors' meeting: 27 days. Purchase order: 8 days.","rows":[
+{"label":"First visit to site measure","value":6,"display":"6 days"},
+{"label":"Drawing and price","value":11,"display":"11 days"},
+{"label":"Waiting for the governors","value":27,"display":"27 days","hero":true},
+{"label":"Purchase order","value":8,"display":"8 days"}]}]

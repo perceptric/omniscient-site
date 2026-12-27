@@ -1,0 +1,61 @@
+{
+  "evidence_scope": "HubSpot's reports help page, Omniscient product pages, and a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "c1",
+      "claim": "Playground equipment seller, $18,000 average order, wins after 34, 41, 47, 52, 58, 63 and 210 days; losses 95 days; 52 days and 9 hours of work; check at day 80; a 14-page PDF",
+      "status": "example",
+      "evidence": "Sample situation worded as 'say you sell'"
+    },
+    {
+      "id": "c2",
+      "claim": "34+41+47+52+58+63+210 = 505; 505 / 7 = 72; median 52",
+      "status": "math",
+      "evidence": "505/7=72.1; the fourth of seven sorted values is 52"
+    },
+    {
+      "id": "c3",
+      "claim": "6 + 11 + 27 + 8 = 52 days",
+      "status": "math",
+      "evidence": "sum"
+    },
+    {
+      "id": "c4",
+      "claim": "30 x 25% x $18,000 / 52 = $2,596; / 42 = $3,214; difference $618; ten days shorter",
+      "status": "math",
+      "evidence": "135000/52=2596.15; 135000/42=3214.29"
+    },
+    {
+      "id": "c5",
+      "claim": "20% of $18,000 = $3,600",
+      "status": "math",
+      "evidence": "18000*0.2"
+    },
+    {
+      "id": "c6",
+      "claim": "HubSpot has a deal velocity report (average days to close) and a time spent in deal stage report",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/reports/create-sales-reports-in-the-sales-analytics-suite"
+    },
+    {
+      "id": "omniscient-timeline",
+      "claim": "Emails, meetings, calls and WhatsApp chats land on the account's timeline",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/calls-email-intelligence/"
+    },
+    {
+      "id": "omniscient-ask",
+      "claim": "You can ask Omniscient about any deal or account in plain words, get a list of deals, and see the quote and date behind an answer",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/"
+    },
+    {
+      "id": "omniscient-workflow",
+      "claim": "Workflows start on a stage or field change, new record, booked meeting, email, schedule or webhook, and can send template emails, wait, branch on a reply and alert the owner in Slack",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/workflows/"
+    }
+  ]
+}
