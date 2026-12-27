@@ -1,0 +1,114 @@
+{
+  "evidence_scope": "Vendors' pricing, mobile and real estate pages, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "hubspot",
+      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional from $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "Prices not readable; email sync, automations and forecast from Growth with 5 sequences a company, 50 automations and one synced account a user; AI email writing and LeadBooster from Premium, which has 25 sequences; no contact limit; 14-day trial, no card; 2,500 leads and deals a seat on Lite and 5,000 on Growth",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Basic $39, Pro $69 and Enterprise $339 a seat a month yearly; leads $0.04, $0.03 and $0.02; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Basic; call notes, briefs, follow-up drafts, deal updates, forecast, skills and free seats for non-sellers on Pro; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 300 leads, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "close",
+      "claim": "Solo $9 for one user with 10,000 leads; Essentials $35; Growth $99 with Workflows and Power Dialer; Scale $139 with Predictive Dialer; calls and texts billed on top; Call Assistant $50 a month plus $0.02 a minute; one plan per organization; MCP on every plan; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "nutshell",
+      "claim": "Foundation $13 with 100 open leads; Growth $25; Pro $42 with sales automation and meeting scheduler; Business $59; Enterprise $79; free onboarding, migration and live support; unlimited contacts; web chat, forms and landing pages on every plan; email marketing from $25 a month for 1,000 contacts; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "lacrm",
+      "claim": "One plan at $15 a user plus tax; 30-day trial with no card; free phone and email support; best under 50,000 contacts and companies; daily agenda email; Google or Outlook",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/pricing"
+    },
+    {
+      "id": "zoho",
+      "claim": "Free at $0 for three users with 5,000 records, web forms, workflows and 50 emails a user a day; no inbox connection on the free plan; US paid prices don't load",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/free-crm.html"
+    },
+    {
+      "id": "copper",
+      "claim": "Basic $23 with 2,500 contacts and no won or lost tracking; Professional $59 with 15,000 contacts, automation and reports; Business $99 with email series and unlimited contacts; works inside Gmail and Google Calendar; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "salesforce",
+      "claim": "Free Suite $0; Starter Suite $25 with sales, service, marketing and Slack, monthly or yearly; Pro Suite $100 with quotes and forecasting; Core $195; 30-day trial",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "capsule",
+      "claim": "Free at $0 for two users with 250 contacts and one pipeline; Starter $18 with 30,000 contacts, templates and a shared mailbox; Growth $36 with 60,000 contacts, 5 pipelines, 5 project boards, automations, email sync and AI summaries; Xero and QuickBooks; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/"
+    },
+    {
+      "id": "re-hs",
+      "claim": "HubSpot describes a free CRM for real estate agents with contacts, deals, follow-up email and meeting scheduling",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm/real-estate"
+    },
+    {
+      "id": "re-pd",
+      "claim": "Pipedrive has a real estate page: pipelines for properties, investors and buyers, notes on the phone between showings and automatic follow-ups",
+      "status": "supported",
+      "evidence": "https://www.pipedrive.com/en/industries/real-estate-crm"
+    },
+    {
+      "id": "mb-pd",
+      "claim": "Pipedrive's mobile app has a Nearby map with a 10km default radius",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/the-nearby-feature"
+    },
+    {
+      "id": "mb-zo",
+      "claim": "Zoho's RouteIQ shows CRM records on a map, builds optimized routes and checks reps in and out at customers",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/routeiq/"
+    },
+    {
+      "id": "mb-wa",
+      "claim": "Omniscient connects a WhatsApp Business number and shows chats on the right person",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/whatsapp/"
+    },
+    {
+      "id": "math",
+      "claim": "Five people: HubSpot 5 x 20 = $100; Omniscient 5 x 39 = $195; Close 5 x 35 = $175; Nutshell 5 x 13 = $65; LACRM 5 x 15 = $75; Copper 5 x 59 = $295; Salesforce 5 x 25 = $125",
+      "status": "math",
+      "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "example",
+      "claim": "The agency of five, 40 minutes, 30 enquiries, 10 p.m., 600 past clients, 200 agents, 14 Elm Street, Saturday at 10 and moving every ten years or so are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 9 tools",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md"
+    }
+  ]
+}
