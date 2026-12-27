@@ -1,0 +1,12 @@
+{
+  "evidence_scope": "tryomniscient.com/product/email-sync, /product/workflows and /product/outreach; the templates are worked examples",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "omniscient", "claim": "Emails that need a reply move to the top, Otto drafts follow-ups from the history with the account, you send from your own inbox", "status": "supported", "evidence": "https://tryomniscient.com/product/email-sync/"},
+    {"id": "workflows", "claim": "Teams save their own templates and a workflow can wait and send an email when there is no reply", "status": "supported", "evidence": "https://tryomniscient.com/product/workflows/"},
+    {"id": "title", "claim": "15 templates, numbered 1 to 15 in three groups (1 to 5, 6 to 10, 11 to 15); numbers 14 and 15 are best written by hand", "status": "math", "evidence": "5 + 5 + 5 = 15"},
+    {"id": "examples", "claim": "Coffee supplier details: offices of 60, 25, 45 and 80 people, 40 people met at a show, 34 pages, phone 555 0142, two people going out for 15 minutes, trial ends on the 28th and pick-up on the 29th, 1,140 cups, January 6", "status": "example", "evidence": "Sample details inside the templates"},
+    {"id": "length", "claim": "Template 7 is under 50 words", "status": "math", "evidence": "Counted: the body has 45 words without the greeting"}
+  ]
+}
