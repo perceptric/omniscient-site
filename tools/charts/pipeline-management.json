@@ -1,0 +1,5 @@
+[{"file":"jobs.svg","type":"steps","label":"Pipeline management","title":"Four jobs, from daily to monthly","desc":"Keep it true: remove deals that aren't deals, weekly. Keep it moving: every deal has a next step with a date, daily. Keep it full: add enough new deals to reach the target, weekly. Read it: see where deals stop, monthly.","prefix":"Job","cols":2,"hero":0,"items":[
+{"icon":"eye","name":"Keep it true","text":"Every week: remove what isn't a deal"},
+{"icon":"route","name":"Keep it moving","text":"Every day: do the next steps that are due"},
+{"icon":"filter","name":"Keep it full","text":"Every week: start enough new deals"},
+{"icon":"chart","name":"Read it","text":"Every month: see where deals stop"}]}]

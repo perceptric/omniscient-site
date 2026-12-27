@@ -1,0 +1,73 @@
+{
+  "evidence_scope": "Craft advice and a worked example; Omniscient facts from its live product pages; Close's calling from its site",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "c1",
+      "claim": "Coffee machine company: three sellers, $8,000 contracts, $120,000 quarter target; 14, 9, 11 and 3 deals; won 24 of 80; deals over $10,000; quotes take 18 days, look at day 19, call at day 40; nearly $300,000",
+      "status": "example",
+      "evidence": "Sample situation worded as 'say you run'"
+    },
+    {
+      "id": "c2",
+      "claim": "14, 9, 11, 3 deals x $8,000 = $112,000, $72,000, $88,000, $24,000; 37 deals, $296,000",
+      "status": "math",
+      "evidence": "37*8000=296000"
+    },
+    {
+      "id": "c3",
+      "claim": "After removing 6 + 2 + 4 = 12: 8, 7, 7, 3 = 25 deals; $64,000 + $56,000 + $56,000 + $24,000 = $200,000; 12 of 37 is about a third",
+      "status": "math",
+      "evidence": "25*8000=200000"
+    },
+    {
+      "id": "c4",
+      "claim": "24/80 = 30%; $120,000 / 30% = $400,000; $200,000 short = 25 deals of $8,000; 25 visits over three sellers is eight or nine each",
+      "status": "math",
+      "evidence": "400000-200000=200000; 200000/8000=25"
+    },
+    {
+      "id": "c5",
+      "claim": "Review agenda: 5 + 5 + 15 + 5 = 30 minutes; 20 or 30 deals fit a spreadsheet; closed 12 and added 7; March 31",
+      "status": "example",
+      "evidence": "Advice and sample numbers"
+    },
+    {
+      "id": "c6",
+      "claim": "Close has calling built in",
+      "status": "supported",
+      "evidence": "https://www.close.com/ (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "omniscient-timeline",
+      "claim": "Emails, meetings, calls and WhatsApp chats land on the account's timeline",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/calls-email-intelligence/"
+    },
+    {
+      "id": "omniscient-suggest",
+      "claim": "Omniscient suggests stage, amount and next step changes after a call or email with the buyer's words beside each one, and you accept or skip",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "omniscient-ask",
+      "claim": "You can ask Omniscient about any deal or account in plain words, get a list of deals, and see the quote and date behind an answer",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/"
+    },
+    {
+      "id": "omniscient-nonext",
+      "claim": "You can ask which deals over an amount have no next step and get a list with amount and last contact",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/agentic-crm/"
+    },
+    {
+      "id": "omniscient-noscore",
+      "claim": "Omniscient has no phone dialer, call recording bot, rep scorecards or coaching view",
+      "status": "supported",
+      "evidence": ".claude/skills/omniscient-positioning/SKILL.md"
+    }
+  ]
+}
