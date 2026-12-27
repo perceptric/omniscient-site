@@ -1,0 +1,138 @@
+{
+  "evidence_scope": "Vendors' phone integration and pricing pages, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "nutshell",
+      "claim": "Foundation $13 with 100 open leads; Growth $25; Pro $42 with sales automation and meeting scheduler; Business $59; Enterprise $79; free onboarding, migration and live support; unlimited contacts; web chat, forms and landing pages on every plan; email marketing from $25 a month for 1,000 contacts; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "close",
+      "claim": "Solo $9 for one user with 10,000 leads; Essentials $35; Growth $99 with Workflows and Power Dialer; Scale $139 with Predictive Dialer; calls and texts billed on top; Call Assistant $50 a month plus $0.02 a minute; one plan per organization; MCP on every plan; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "copper",
+      "claim": "Basic $23 with 2,500 contacts and no won or lost tracking; Professional $59 with 15,000 contacts, automation and reports; Business $99 with email series and unlimited contacts; works inside Gmail and Google Calendar; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "capsule",
+      "claim": "Free at $0 for two users with 250 contacts and one pipeline; Starter $18 with 30,000 contacts, templates and a shared mailbox; Growth $36 with 60,000 contacts, 5 pipelines, 5 project boards, automations, email sync and AI summaries; Xero and QuickBooks; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/"
+    },
+    {
+      "id": "attio",
+      "claim": "Free at $0 for 3 seats and 50,000 records with email and calendar sync, subject lines and metadata shared; Plus $40 with one seat then $35, up to 10 seats; Pro $100 with one seat then $79, with sequences, call intelligence and custom objects; Ultra $1,000; MCP on every plan; 80% off annual Pro in year one for qualifying startups; 14-day trial of Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional from $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "Prices not readable; email sync, automations and forecast from Growth with 5 sequences a company, 50 automations and one synced account a user; AI email writing and LeadBooster from Premium, which has 25 sequences; no contact limit; 14-day trial, no card; 2,500 leads and deals a seat on Lite and 5,000 on Growth",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans"
+    },
+    {
+      "id": "salesforce",
+      "claim": "Free Suite $0; Starter Suite $25 with sales, service, marketing and Slack, monthly or yearly; Pro Suite $100 with quotes and forecasting; Core $195; 30-day trial",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Basic $39, Pro $69 and Enterprise $339 a seat a month yearly; leads $0.04, $0.03 and $0.02; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Basic; call notes, briefs, follow-up drafts, deal updates, forecast, skills and free seats for non-sellers on Pro; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 100 leads, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "ph-at",
+      "claim": "Attio calls from a record through the Aircall desktop app and adds a note to the person after the call; mobile isn't supported and you dial in Aircall",
+      "status": "supported",
+      "evidence": "https://attio.com/apps/aircall"
+    },
+    {
+      "id": "ph-at-rc",
+      "claim": "Attio calls from a person record with RingCentral's embedded phone",
+      "status": "supported",
+      "evidence": "https://attio.com/apps/ringcentral"
+    },
+    {
+      "id": "ph-nut",
+      "claim": "Nutshell makes Aircall calls, shows them within seconds and writes AI summaries; automatic logging needs one matching contact with that number",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/integrations/aircall"
+    },
+    {
+      "id": "ph-nut-rc",
+      "claim": "Nutshell logs and summarizes RingCentral calls on every plan at no extra cost; its own click-to-call starts on Pro; its own texts are $16 a user a month with 150 sends",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/integrations/ringcentral"
+    },
+    {
+      "id": "ph-cap",
+      "claim": "Capsule makes and receives Aircall calls and logs activities, texts, recordings and voicemails",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/integrations/aircall"
+    },
+    {
+      "id": "ph-cop",
+      "claim": "Copper logs RingCentral calls and texts automatically, with click-to-dial and notes during the call; most integrations start on Professional",
+      "status": "supported",
+      "evidence": "https://www.copper.com/integrations/ringcentral"
+    },
+    {
+      "id": "ph-cl",
+      "claim": "Close has built-in calling; it also syncs Ringover calls, texts, notes and tags",
+      "status": "supported",
+      "evidence": "https://www.close.com/integrations/ringover"
+    },
+    {
+      "id": "ph-cop-ro",
+      "claim": "Copper calls in one click with Ringover and syncs contacts and call logs",
+      "status": "supported",
+      "evidence": "https://www.copper.com/integrations/ringover"
+    },
+    {
+      "id": "ph-zap",
+      "claim": "Zapier connects Aircall with HubSpot, Pipedrive and Salesforce",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/aircall/integrations"
+    },
+    {
+      "id": "ph-zap-rc",
+      "claim": "Zapier connects RingCentral with HubSpot, Pipedrive, Salesforce and Zoho CRM",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/ringcentral/integrations"
+    },
+    {
+      "id": "i-omni",
+      "claim": "Google Calendar, Gmail, Outlook, Zoom, Google Meet, Microsoft Teams, Slack and WhatsApp connect with one sign-in each; notes come from the transcripts Meet, Zoom and Teams already create; Slack alerts and answers in channels; import from HubSpot, Salesforce, Attio and Pipedrive; Chrome extension saves from LinkedIn and Sales Navigator, up to 10 at a time, and never posts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/integrations/"
+    },
+    {
+      "id": "example",
+      "claim": "The coffee machine company of eight, 40 calls a day, ext. 12, the visit on the 9th and 30 seconds are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 9 tools",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md"
+    }
+  ]
+}
