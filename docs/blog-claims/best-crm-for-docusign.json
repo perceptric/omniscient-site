@@ -1,0 +1,126 @@
+{
+  "evidence_scope": "Vendors' DocuSign integration and pricing pages, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "omniscient",
+      "claim": "Basic $39, Pro $69 and Enterprise $339 a seat a month yearly; leads $0.04, $0.03 and $0.02; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Basic; call notes, briefs, follow-up drafts, deal updates, forecast, skills and free seats for non-sellers on Pro; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 100 leads, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "Prices not readable; email sync, automations and forecast from Growth with 5 sequences a company, 50 automations and one synced account a user; AI email writing and LeadBooster from Premium, which has 25 sequences; no contact limit; 14-day trial, no card; 2,500 leads and deals a seat on Lite and 5,000 on Growth",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans"
+    },
+    {
+      "id": "attio",
+      "claim": "Free at $0 for 3 seats and 50,000 records with email and calendar sync, subject lines and metadata shared; Plus $40 with one seat then $35, up to 10 seats; Pro $100 with one seat then $79, with sequences, call intelligence and custom objects; Ultra $1,000; MCP on every plan; 80% off annual Pro in year one for qualifying startups; 14-day trial of Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "copper",
+      "claim": "Basic $23 with 2,500 contacts and no won or lost tracking; Professional $59 with 15,000 contacts, automation and reports; Business $99 with email series and unlimited contacts; works inside Gmail and Google Calendar; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "nutshell",
+      "claim": "Foundation $13 with 100 open leads; Growth $25; Pro $42 with sales automation and meeting scheduler; Business $59; Enterprise $79; free onboarding, migration and live support; unlimited contacts; web chat, forms and landing pages on every plan; email marketing from $25 a month for 1,000 contacts; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "capsule",
+      "claim": "Free at $0 for two users with 250 contacts and one pipeline; Starter $18 with 30,000 contacts, templates and a shared mailbox; Growth $36 with 60,000 contacts, 5 pipelines, 5 project boards, automations, email sync and AI summaries; Xero and QuickBooks; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/"
+    },
+    {
+      "id": "dayai",
+      "claim": "Professional $60 an agent; Turbo $24; Executive $200; Super $800 with prospecting; free teammates once one Professional agent is paid; billed yearly upfront",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional from $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales"
+    },
+    {
+      "id": "salesforce",
+      "claim": "Free Suite $0; Starter Suite $25 with sales, service, marketing and Slack, monthly or yearly; Pro Suite $100 with quotes and forecasting; Core $195; 30-day trial",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "d-pd",
+      "claim": "Pipedrive creates DocuSign envelopes from a document on a deal or contact and stores the signed document in Pipedrive",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/pipedrive-integration-docusign"
+    },
+    {
+      "id": "d-at",
+      "claim": "Attio prepares a Docusign envelope from a record with a template, signers and fields filled in; each member connects their own account; an admin account logs activity",
+      "status": "supported",
+      "evidence": "https://attio.com/apps/docusign"
+    },
+    {
+      "id": "d-cop",
+      "claim": "Copper fills Docusign templates and stores signed documents on accounts and contacts",
+      "status": "supported",
+      "evidence": "https://www.copper.com/integrations/docusign"
+    },
+    {
+      "id": "d-nut",
+      "claim": "Nutshell updates a lead when a DocuSign envelope is sent or completed, through Zapier; signed files stay in DocuSign",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/integrations/docusign"
+    },
+    {
+      "id": "d-cap",
+      "claim": "Capsule updates opportunities when Docusign documents are completed, through Zapier",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/integrations/docusign"
+    },
+    {
+      "id": "d-day",
+      "claim": "Day AI creates and sends Docusign envelopes, manages templates and tracks signatures",
+      "status": "supported",
+      "evidence": "https://day.ai/integrations"
+    },
+    {
+      "id": "sf-docusign",
+      "claim": "DocuSign apps for Salesforce pull customer data into agreements, write data back and generate documents from quotes",
+      "status": "supported",
+      "evidence": "https://www.docusign.com/integrations/salesforce"
+    },
+    {
+      "id": "omni-api",
+      "claim": "Omniscient has an API and webhooks and no ready-made DocuSign app on its integrations page",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/developers/"
+    },
+    {
+      "id": "example",
+      "claim": "The forklift leasing company with 30 contracts a month, the nine days and the dates 1st and 20th are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 9 tools",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "hs-docusign",
+      "claim": "HubSpot creates, sends and tracks DocuSign envelopes on contacts, companies and deals, fills template fields, lets you download the PDF, sends from workflows, works on all plans and needs a paid DocuSign plan",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/integrations/use-the-docusign-integration"
+    }
+  ]
+}
