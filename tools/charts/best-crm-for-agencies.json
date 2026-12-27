@@ -1,0 +1,74 @@
+[
+ {
+  "file": "studio.svg",
+  "svgTitle": "Monthly bill for three sellers at an agency",
+  "desc": "monday CRM Standard $51; HubSpot Starter $60; Salesflare Growth $87; Nimble $90; Capsule Growth $108; Attio Plus $110; folk Premium $144; Streak Pro $147; Copper Professional $177; Omniscient Pro $210.",
+  "type": "bars",
+  "label": "Three people who sell, billed yearly",
+  "title": "What the studio pays a month",
+  "rows": [
+   {
+    "label": "monday CRM Standard",
+    "logo": "monday.com",
+    "value": 51.0,
+    "display": "$51"
+   },
+   {
+    "label": "HubSpot Starter",
+    "logo": "hubspot.com",
+    "value": 60.0,
+    "display": "$60"
+   },
+   {
+    "label": "Salesflare Growth",
+    "logo": "salesflare.com",
+    "value": 87.0,
+    "display": "$87"
+   },
+   {
+    "label": "Nimble",
+    "logo": "nimble.com",
+    "value": 90.0,
+    "display": "$90"
+   },
+   {
+    "label": "Capsule Growth",
+    "logo": "capsulecrm.com",
+    "value": 108.0,
+    "display": "$108"
+   },
+   {
+    "label": "Attio Plus",
+    "logo": "attio.com",
+    "value": 110.0,
+    "display": "$110"
+   },
+   {
+    "label": "folk Premium",
+    "logo": "folk.app",
+    "value": 144.0,
+    "display": "$144"
+   },
+   {
+    "label": "Streak Pro",
+    "logo": "streak.com",
+    "value": 147.0,
+    "display": "$147"
+   },
+   {
+    "label": "Copper Professional",
+    "logo": "copper.com",
+    "value": 177.0,
+    "display": "$177"
+   },
+   {
+    "label": "Omniscient Pro",
+    "logo": "tryomniscient.com",
+    "value": 210.0,
+    "display": "$210",
+    "hero": true
+   }
+  ],
+  "foot": "Attio and HubSpot also have free plans. Omniscient includes 100 leads and free seats for the rest of the studio."
+ }
+]
