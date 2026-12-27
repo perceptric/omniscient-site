@@ -970,7 +970,8 @@ export function coverArt({ slug, type = "", topic = "", title = "", body = "", t
   if (type === "versus" || / vs\.? /i.test(title)) {
     const [a, b] = domainsIn(title);
     art = brandVersus(k, rnd, { a: a || tools[0], b: b || tools[1] || "hubspot.com" });
-  } else if (type === "review") {
+  } else if (type === "review" || (type === "alternatives" && tools.length && !tools.includes("tryomniscient.com"))) {
+    // An alternatives post that doesn't list Omniscient shows the tool itself, never Omniscient as its replacement.
     art = brandReview(k, rnd, { subject: subjectOf() || tools[0] });
   } else if (type === "pricing") {
     art = brandPricing(k, rnd, { subject: subjectOf() || tools[0] });
