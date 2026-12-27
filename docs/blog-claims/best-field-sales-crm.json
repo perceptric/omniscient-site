@@ -1,0 +1,126 @@
+{
+  "evidence_scope": "Vendors' mobile and pricing pages, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "nutshell",
+      "claim": "Foundation $13 with 100 open leads; Growth $25; Pro $42 with sales automation and meeting scheduler; Business $59; Enterprise $79; free onboarding, migration and live support; unlimited contacts; web chat, forms and landing pages on every plan; email marketing from $25 a month for 1,000 contacts; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "Prices not readable; email sync, automations and forecast from Growth with 5 sequences a company, 50 automations and one synced account a user; AI email writing and LeadBooster from Premium, which has 25 sequences; no contact limit; 14-day trial, no card; 2,500 leads and deals a seat on Lite and 5,000 on Growth",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans"
+    },
+    {
+      "id": "zoho",
+      "claim": "Free at $0 for three users with 5,000 records, web forms, workflows and 50 emails a user a day; no inbox connection on the free plan; US paid prices don't load",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/free-crm.html"
+    },
+    {
+      "id": "capsule",
+      "claim": "Free at $0 for two users with 250 contacts and one pipeline; Starter $18 with 30,000 contacts, templates and a shared mailbox; Growth $36 with 60,000 contacts, 5 pipelines, 5 project boards, automations, email sync and AI summaries; Xero and QuickBooks; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional from $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales"
+    },
+    {
+      "id": "salesforce",
+      "claim": "Free Suite $0; Starter Suite $25 with sales, service, marketing and Slack, monthly or yearly; Pro Suite $100 with quotes and forecasting; Core $195; 30-day trial",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesflare",
+      "claim": "Growth $29; Pro $49 with multi-step workflows, permissions and custom dashboards; Enterprise $99 for 5 users or more; works in Gmail, Outlook and LinkedIn with mobile apps; fills in contact details from emails and signatures; no hidden limits; 5 lead credits on Growth and 100 on Pro; 30-day trial",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Basic $39, Pro $69 and Enterprise $339 a seat a month yearly; leads $0.04, $0.03 and $0.02; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Basic; call notes, briefs, follow-up drafts, deal updates, forecast, skills and free seats for non-sellers on Pro; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 300 leads, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "mb-nut",
+      "claim": "Nutshell's mobile app has a map view to plan visits, a business card scanner and voice logging with AI, at no extra cost on every plan",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/mobile-crm"
+    },
+    {
+      "id": "mb-pd",
+      "claim": "Pipedrive's mobile app has a Nearby map with a 10km default radius",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/the-nearby-feature"
+    },
+    {
+      "id": "mb-pd-off",
+      "claim": "Pipedrive's iOS and Android apps work offline and update later",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/can-pipedrive-be-used-offline"
+    },
+    {
+      "id": "mb-pd-card",
+      "claim": "Pipedrive's mobile app scans business cards",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/card-scanner-mobile"
+    },
+    {
+      "id": "mb-cap",
+      "claim": "Capsule's app works offline, logs calls, shows a contact on a map and is included on every plan",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/features/mobile-app/"
+    },
+    {
+      "id": "mb-zo",
+      "claim": "Zoho's RouteIQ shows CRM records on a map, builds optimized routes and checks reps in and out at customers",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/routeiq/"
+    },
+    {
+      "id": "mb-hs",
+      "claim": "HubSpot's mobile app has caller ID linked to the CRM and calls with a HubSpot number",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/mobile"
+    },
+    {
+      "id": "mb-wa",
+      "claim": "Omniscient connects a WhatsApp Business number and shows chats on the right person",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/whatsapp/"
+    },
+    {
+      "id": "sf-mob",
+      "claim": "The Salesforce mobile app starts on Starter Suite",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "math",
+      "claim": "Six reps: Nutshell 6 x 13 = $78, 6 x 42 = $252; Capsule 6 x 18 = $108; HubSpot 6 x 20 = $120; Salesforce 6 x 25 = $150; Salesflare 6 x 29 = $174; Omniscient 6 x 39 = $234, 6 x 69 = $414; 6 reps x 40 minutes x 4 days = 16 hours",
+      "status": "math",
+      "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "example",
+      "claim": "The six reps with 900 shops, 2:15 p.m., 20 minutes, 40 rakes, the 14th, 60 reps and 20 visits are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 8 tools",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md"
+    }
+  ]
+}
