@@ -1,0 +1,5 @@
+[{"file":"who-does-what.svg","svgTitle":"Who does what to turn on Salesforce MCP","desc":"The Salesforce admin turns it on and registers the agent, the AI admin adds the plugin and the keys, each rep signs in with their own account, and the team tests with a read-only question.","type":"steps","label":"Setup","title":"Three people, four steps","cols":2,"hero":3,"items":[
+{"icon":"shield","name":"Salesforce admin","text":"Turns it on, gives people access and registers the AI app as an agent"},
+{"icon":"key","name":"Claude or ChatGPT admin","text":"Adds the plugin, enters the keys if asked and picks who gets it"},
+{"icon":"user","name":"Each rep","text":"Signs in with their own Salesforce account"},
+{"icon":"search","name":"Everyone","text":"Tests with a question about an account they know well"}]}]
