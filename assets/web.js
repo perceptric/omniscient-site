@@ -122,18 +122,16 @@ function mount(root, signal) {
   $$("[data-done]", root).forEach((b) => (b.onclick = () => done(b)));
   $$(".ps", root).forEach((b) => (b.onclick = () => { still = !still; sync(); onStill.forEach((f) => f()); }));
   $$("[data-bill]", root).forEach((b) => (b.onclick = () => { $$("[data-bill]", root).forEach((x) => x.setAttribute("aria-pressed", x === b)); $$("[data-y]", root).forEach((p) => (p.textContent = p.dataset[b.dataset.bill])); }));
-  // the contact packs: the slider picks one, and the numbers and both figures follow it. It slides across once, then rests at the first pack. Each plan card adds up its own total: the plan, and the smallest pack for what it doesn't include (monthTotal() in the app).
+  // a plan's tips: Escape closes the open one until the pointer or focus leaves it
+  $$(".tp", root).forEach((l) => { l.onkeydown = (e) => e.key === "Escape" && l.classList.add("off"); l.onmouseleave = l.onfocusout = () => l.classList.remove("off"); });
+  // the contact packs: the slider picks one, and the numbers and both figures follow it. It slides across once, then rests at the first pack. Each plan card adds the pack to its own contacts and price (monthTotal() in the app).
   $$("[data-packs]", root).forEach((box) => {
     const packs = box.dataset.packs.split("|").map((x) => x.split(",").map(Number)), last = packs.length - 1, r = $("input", box), knob = $(".pk-k", box);
     const put = (k, v) => $$(`[data-k="${k}"]`, box).forEach((n) => n.textContent !== v && (n.textContent = v)), n = (x) => x.toLocaleString("en-US");
     let at = +r.value, was = -1, move = 0, taken = false;
     const sums = () => {
-      const c = packs[Math.max(0, was)][1], yearly = $('[data-bill="y"]', root)?.getAttribute("aria-pressed") !== "false";
-      $$("[data-plan]", root).forEach((card) => {
-        const [y, m, has] = card.dataset.plan.split(",").map(Number), base = yearly ? y : m, gap = c - has, more = gap > 0 ? (packs.find((x) => x[1] >= gap) ?? packs[last])[0] : 0;
-        const to = (k, v) => ($(`[data-tot="${k}"]`, card).textContent = v);
-        to("n", n(c)); to("sum", "$" + (base + more)); to("why", more ? `$${base} plan + $${more} contacts` : "Contacts included");
-      });
+      const [p, c] = packs[Math.max(0, was)], yearly = $('[data-bill="y"]', root)?.getAttribute("aria-pressed") !== "false";
+      $$("[data-plan]", root).forEach((card) => { const [y, m, has] = card.dataset.plan.split(",").map(Number); $('[data-tot="n"]', card).textContent = n(has + c); $('[data-tot="sum"]', card).textContent = "$" + ((yearly ? y : m) + p); });
     };
     $$("[data-bill]", root).forEach((b) => b.addEventListener("click", sums, { signal }));
     const show = (v) => {
