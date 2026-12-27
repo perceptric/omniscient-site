@@ -1,0 +1,162 @@
+{
+  "evidence_scope": "Vendors' security, hosting and pricing pages, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "hubspot",
+      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional from $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "Prices not readable; email sync, automations and forecast from Growth with 5 sequences a company, 50 automations and one synced account a user; AI email writing and LeadBooster from Premium, which has 25 sequences; no contact limit; 14-day trial, no card; 2,500 leads and deals a seat on Lite and 5,000 on Growth",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans"
+    },
+    {
+      "id": "zoho",
+      "claim": "Free at $0 for three users with 5,000 records, web forms, workflows and 50 emails a user a day; no inbox connection on the free plan; US paid prices don't load",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/free-crm.html"
+    },
+    {
+      "id": "brevo",
+      "claim": "Free forever with a custom sales pipeline; Starter $9 a month from 5,000 emails; Standard $18 with marketing automation; phone, meetings and shared inbox",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/"
+    },
+    {
+      "id": "brevo-more",
+      "claim": "Brevo free plan sends up to 300 emails a day; Starter $9 from 5,000 emails a month; Standard $18; Professional $499 from 150,000 emails",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/"
+    },
+    {
+      "id": "twenty",
+      "claim": "Open source; self-hosted Pro free; cloud Pro $9, Organization $19, Enterprise $39",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "salesforce",
+      "claim": "Free Suite $0; Starter Suite $25 with sales, service, marketing and Slack, monthly or yearly; Pro Suite $100 with quotes and forecasting; Core $195; 30-day trial",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "dynamics",
+      "claim": "Sales Professional $65, Enterprise $105 with Copilot, Premium $150; Copilot in Outlook creates and edits records and drafts emails",
+      "status": "supported",
+      "evidence": "https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing"
+    },
+    {
+      "id": "so-folk",
+      "claim": "folk lists SOC 2 with audited security, availability and confidentiality controls, and GDPR compliance",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "so-clar",
+      "claim": "Clarify is SOC 2 Type 2 compliant, supports HIPAA, and hosts in the US only with EU hosting planned",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/security"
+    },
+    {
+      "id": "so-close",
+      "claim": "Close has a SOC 2 Type II report on request and GDPR information",
+      "status": "supported",
+      "evidence": "https://www.close.com/security"
+    },
+    {
+      "id": "so-pd",
+      "claim": "Pipedrive says it adheres to SOC 2 and SOC 3, ISO/IEC 27001:2013 and ISO 27701:2019 and GDPR, with AWS data centers in Europe and the US",
+      "status": "supported",
+      "evidence": "https://www.pipedrive.com/en/features/privacy-security"
+    },
+    {
+      "id": "so-omni",
+      "claim": "Omniscient's security page covers encryption, per-person sharing rules, change history and no training on customer data, and does not list a SOC 2 report",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/security/"
+    },
+    {
+      "id": "eu-hs",
+      "claim": "HubSpot hosts accounts in the US, Canada, Australia or the European Union (Germany), on AWS; usage data goes to the US",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-security/hubspot-cloud-infrastructure-and-data-hosting-frequently-asked-questions"
+    },
+    {
+      "id": "eu-pd",
+      "claim": "Pipedrive uses AWS data centers in Europe and the US; EU customers contract with its Estonian company",
+      "status": "supported",
+      "evidence": "https://www.pipedrive.com/en/features/privacy-security"
+    },
+    {
+      "id": "eu-zo",
+      "claim": "Zoho's EU data center is in Amsterdam with a second in Dublin",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/know-your-datacenter.html"
+    },
+    {
+      "id": "eu-br",
+      "claim": "Brevo is hosted in the EU and GDPR compliant",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/gdpr/"
+    },
+    {
+      "id": "eu-sf",
+      "claim": "Salesforce offers an EU operating zone on Hyperforce to control storage and processing of EU customer data",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/platform/public-cloud-infrastructure/"
+    },
+    {
+      "id": "eu-ms",
+      "claim": "Microsoft's EU Data Boundary stores and processes customer data in the EU and EFTA for its cloud",
+      "status": "supported",
+      "evidence": "https://www.microsoft.com/en-us/trust-center/privacy/european-data-boundary-eudb"
+    },
+    {
+      "id": "eu-tw",
+      "claim": "Twenty can be self-hosted on your own infrastructure",
+      "status": "supported",
+      "evidence": "https://docs.twenty.com/developers/self-host/self-host"
+    },
+    {
+      "id": "eu-law",
+      "claim": "GDPR fines reach 4% of annual global turnover or 20 million euros, whichever is greater",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/gdpr.html"
+    },
+    {
+      "id": "cap-gd",
+      "claim": "Capsule has a GDPR page, is hosted on AWS and uses standard contractual clauses for transfers",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/gdpr/"
+    },
+    {
+      "id": "om-del",
+      "claim": "Omniscient deletes stored emails and meetings when you disconnect, and does not train AI on them",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/security/"
+    },
+    {
+      "id": "names",
+      "claim": "Dynamics 365 is a product name",
+      "status": "supported",
+      "evidence": "https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing"
+    },
+    {
+      "id": "example",
+      "claim": "Pieter's request, the 28th, 30 days after leaving and ten random notes are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 7 tools",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md"
+    }
+  ]
+}
