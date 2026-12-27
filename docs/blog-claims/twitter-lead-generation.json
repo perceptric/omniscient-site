@@ -1,0 +1,12 @@
+{
+  "evidence_scope": "Google help pages and tryomniscient.com product pages opened December 27, 2026. X's own help pages could not be opened, so no X click steps are given.",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "operators", "claim": "site:, quotation marks and after: with a date (2026-12-01) work in Google, no space after the colon", "status": "supported", "evidence": "https://support.google.com/websearch/answer/2466433"},
+    {"id": "alerts", "claim": "Google Alerts emails you when new results show up", "status": "supported", "evidence": "https://support.google.com/websearch/answer/4815696"},
+    {"id": "math", "claim": "2 replies a day over 20 working days is 40; 20 minutes x 20 days is about 7 hours; 5+10+3+2 = 20 minutes", "status": "math", "evidence": "2 x 20 = 40; 20 x 20 / 60 = 6.7 hours"},
+    {"id": "example", "claim": "Lena the bookkeeper: 11 at night, 40 replies, 14 months of refunds, ten accounts, 500 people, 30 people, $30 sale, five conversations", "status": "example", "evidence": "Sample business and posts"},
+    {"id": "omniscient", "claim": "Finds work emails; emails and meetings land on the record; X is not in the list of integrations", "status": "supported", "evidence": "https://tryomniscient.com/product/find-leads/ and https://tryomniscient.com/integrations/"}
+  ]
+}
