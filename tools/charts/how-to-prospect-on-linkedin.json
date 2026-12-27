@@ -1,0 +1,6 @@
+[{"file":"two-weeks.svg","svgTitle":"Prospecting on LinkedIn over two weeks","desc":"Days 1 and 2 list 20 companies. Days 2 to 4 find the right people. Days 4 to 8 follow and comment. Days 8 to 10 invite and message. Days 11 to 14 follow up and call.","type":"steps","label":"Two weeks, under an hour a day","title":"One list, from search to first call","cols":2,"prefix":"Step","items":[
+{"icon":"building","name":"List 20 companies","text":"Days 1 and 2. Cross off the ones that don't fit"},
+{"icon":"search","name":"Find who owns it","text":"Days 2 to 4. One or two people each, one reason"},
+{"icon":"chat","name":"Be seen","text":"Days 4 to 8. Follow, and comment like a colleague"},
+{"icon":"send","name":"Invite and write","text":"Days 8 to 10. By hand, about their week"},
+{"icon":"phone","name":"Follow up, then call","text":"Days 11 to 14. Once here, then email or phone"}]}]

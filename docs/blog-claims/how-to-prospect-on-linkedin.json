@@ -1,0 +1,18 @@
+{
+  "evidence_scope": "LinkedIn Help pages opened on Dec 27, 2026; tryomniscient.com product pages",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "search", "claim": "Search bar, Companies and People tabs, All filters", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a523136"},
+    {"id": "250", "claim": "Free search shows up to 250 results", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a520842"},
+    {"id": "natural", "claim": "Plain-language people search, no quotation marks", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a525054"},
+    {"id": "boolean", "claim": "Operators in capitals, square brackets and * not supported", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a524335"},
+    {"id": "commercial", "claim": "Commercial use limit, resets on the 1st, number not shown, People tab views count, name searches don't", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a564226"},
+    {"id": "notes", "claim": "Three notes a month on free, 200 characters, Premium unlimited", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a563153"},
+    {"id": "restrict", "claim": "Ignored or spam-marked invitations can pause sending; most end within one week; invite people you know and trust; tools that copy or automate can lead to restriction", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a551012 and https://www.linkedin.com/help/linkedin/answer/a1341387"},
+    {"id": "withdraw", "claim": "No new invitation for up to three weeks after withdrawing; My Network, invitations, Sent", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a568295"},
+    {"id": "follow", "claim": "Following puts posts in your feed without an invitation", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a702683"},
+    {"id": "omniscient", "claim": "Lookalike companies with work emails; LinkedIn steps wait in To do; emails go from your own mailbox and stop on a reply", "status": "supported", "evidence": "https://tryomniscient.com/product/find-leads/ and https://tryomniscient.com/product/outreach/"},
+    {"id": "example", "claim": "20 companies, 16 fit, 27 people, 10 with a reason, 6 accept, 4 answer, 2 calls; five working days, 15 minutes, four and thirty people, fourteen days", "status": "example", "evidence": "Sample fortnight: 20-4=16 companies, 27-10=17 people without a reason yet"}
+  ]
+}
