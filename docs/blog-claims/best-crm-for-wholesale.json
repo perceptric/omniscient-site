@@ -1,0 +1,102 @@
+{
+  "evidence_scope": "Vendors' pricing and product pages, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "omniscient",
+      "claim": "Basic $39, Pro $69 and Enterprise $339 a seat a month yearly; leads $0.04, $0.03 and $0.02; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Basic; call notes, briefs, follow-up drafts, deal updates, forecast, skills and free seats for non-sellers on Pro; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 100 leads, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "Prices not readable; email sync, automations and forecast from Growth with 5 sequences a company, 50 automations and one synced account a user; AI email writing and LeadBooster from Premium, which has 25 sequences; no contact limit; 14-day trial, no card; 2,500 leads and deals a seat on Lite and 5,000 on Growth",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans"
+    },
+    {
+      "id": "capsule",
+      "claim": "Free at $0 for two users with 250 contacts and one pipeline; Starter $18 with 30,000 contacts, templates and a shared mailbox; Growth $36 with 60,000 contacts, 5 pipelines, 5 project boards, automations, email sync and AI summaries; Xero and QuickBooks; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/"
+    },
+    {
+      "id": "zoho",
+      "claim": "Free at $0 for three users with 5,000 records, web forms, workflows and 50 emails a user a day; no inbox connection on the free plan; US paid prices don't load",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/free-crm.html"
+    },
+    {
+      "id": "brevo",
+      "claim": "Free forever with a custom sales pipeline; Starter $9 a month from 5,000 emails; Standard $18 with marketing automation; phone, meetings and shared inbox",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/"
+    },
+    {
+      "id": "brevo-more",
+      "claim": "Brevo free plan sends up to 300 emails a day; Starter $9 from 5,000 emails a month; Standard $18; Professional $499 from 150,000 emails",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/"
+    },
+    {
+      "id": "monday",
+      "claim": "Basic $12 with 1,000 contacts and deals; Standard $17 with two-way email and 250 automations a month; Pro $28 with sequences and 25,000 automations; three users minimum; free viewers; 24/7 support; 14-day trial, no free plan",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "copper",
+      "claim": "Basic $23 with 2,500 contacts and no won or lost tracking; Professional $59 with 15,000 contacts, automation and reports; Business $99 with email series and unlimited contacts; works inside Gmail and Google Calendar; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "nutshell",
+      "claim": "Foundation $13 with 100 open leads; Growth $25; Pro $42 with sales automation and meeting scheduler; Business $59; Enterprise $79; free onboarding, migration and live support; unlimited contacts; web chat, forms and landing pages on every plan; email marketing from $25 a month for 1,000 contacts; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional from $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales"
+    },
+    {
+      "id": "i-pd-rot",
+      "claim": "Pipedrive can mark deals that sit too long in red",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/the-rotting-feature"
+    },
+    {
+      "id": "o-cs",
+      "claim": "Omniscient shows renewals in the next 90 days, flags accounts that have gone quiet or lost a key contact, checks job changes every two weeks, keeps renewal and health fields and quotes customers with name and date",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/for/customer-success/"
+    },
+    {
+      "id": "math",
+      "claim": "monday CRM: 3 seats x $12 = $36 a month; 30 samples - 11 orders = 19",
+      "status": "math",
+      "evidence": "https://monday.com/crm/pricing"
+    },
+    {
+      "id": "leads-extra",
+      "claim": "Pipedrive and Nutshell sell lead finding as extras",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "example",
+      "claim": "The hot sauce brand with 140 shops, 30 samples, 11 orders, 19 without, 60 tasks, a 6 and 10 week gap, order by the 15th and growth to 300 shops are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 9 tools",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md"
+    }
+  ]
+}
