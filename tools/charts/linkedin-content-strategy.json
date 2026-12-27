@@ -1,0 +1,5 @@
+[{"file":"formats.svg","svgTitle":"Which LinkedIn format fits which idea","desc":"Text for a question or story, a photo for something you can point at, a document for a checklist, video to show how.","type":"cards","label":"Start with one, add a second later","title":"Pick the format from the idea","cols":2,"items":[
+{"icon":"chat","name":"Text","text":"A question, a story or an opinion","tag":"10 minutes","hero":true},
+{"icon":"eye","name":"Photo","text":"Something you can point at","tag":"5 minutes"},
+{"icon":"file","name":"Document","text":"A checklist people will keep","tag":"30 minutes"},
+{"icon":"mic","name":"Video","text":"When showing beats telling","tag":"20 minutes"}]}]

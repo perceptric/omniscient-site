@@ -1,0 +1,61 @@
+{
+  "evidence_scope": "LinkedIn Help and business.linkedin.com pages opened on Dec 27, 2026; tryomniscient.com product pages",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "twice",
+      "claim": "Posting twice a week, up to five times more profile views on average; list of formats",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a7134086"
+    },
+    {
+      "id": "limit",
+      "claim": "Posts can have up to 3,000 characters and can be scheduled",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a528176"
+    },
+    {
+      "id": "article",
+      "claim": "Articles have settings for how they show up on search engines",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a522427"
+    },
+    {
+      "id": "video",
+      "claim": "Video drives 5x more engagement on Pages",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/advertise/linkedin-pages"
+    },
+    {
+      "id": "comments",
+      "claim": "Generic, repetitive or AI-looking comments may get limited visibility",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a524166"
+    },
+    {
+      "id": "slop",
+      "claim": "Generic content without a clear point of view is less likely to be widely distributed; the 'Seems like AI slop' option",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1481496"
+    },
+    {
+      "id": "analytics",
+      "claim": "Impressions, members reached, saves, sends, profile viewers from this post, viewer demographics; figures are estimates; impressions include repeat views",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a516971"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Emails and calls collect on the record",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/email-sync/ and https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "example",
+      "claim": "Femi: ninety minutes a week, posts with 3,100 and 1,240 impressions, 88 and 19 reactions, 1 and 34 saves and sends, 0 and 3 messages; nine days of storage; under 1,000 characters",
+      "status": "example",
+      "evidence": "Sample broker and posts"
+    }
+  ]
+}
