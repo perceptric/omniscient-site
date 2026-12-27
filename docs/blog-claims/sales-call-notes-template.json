@@ -1,0 +1,49 @@
+{
+  "evidence_scope": "Craft advice, templates and a worked example; Omniscient product and pricing pages; Close's calling from its site",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "c1",
+      "claim": "Van tracking seller, 22 minutes with Dev, a plumbing firm with 14 vans, 15 calls a day, renewal May 1, call Mar 9 at 8:30, plumbers answer at 7:45 and not at 11, $30 a van",
+      "status": "example",
+      "evidence": "Sample situation worded as 'say you sell'"
+    },
+    {
+      "id": "c2",
+      "claim": "Write maybe 20 words during the call; notes readable in 30 seconds; 80 to 120 words; a 20-minute call",
+      "status": "example",
+      "evidence": "Advice, not a statistic"
+    },
+    {
+      "id": "c3",
+      "claim": "Close has calling built in",
+      "status": "supported",
+      "evidence": "https://www.close.com/ (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "omniscient-notes",
+      "claim": "Omniscient writes notes with a summary, action items and buyer quotes from Zoom, Google Meet and Teams calls and saves them on the deal",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "omniscient-nobot",
+      "claim": "Omniscient reads the transcripts Google Meet, Zoom and Teams already create, with no bot in the call; works with Fireflies, Fathom, Otter, tl;dv and Read.ai; an uploaded recording becomes notes and next steps",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omniscient-suggest",
+      "claim": "Omniscient suggests stage, amount and next step changes after a call or email with the buyer's words beside each one, and you accept or skip",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "omniscient-noscore",
+      "claim": "Omniscient has no phone dialer, call recording bot, rep scorecards or coaching view",
+      "status": "supported",
+      "evidence": ".claude/skills/omniscient-positioning/SKILL.md"
+    }
+  ]
+}
