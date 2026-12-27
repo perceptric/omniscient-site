@@ -1,0 +1,37 @@
+{
+  "evidence_scope": "Definition checked against Cognism's inbound vs outbound guide; tryomniscient.com inbound and workflows pages; the uniform supplier is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "Inbound means the customer comes to you, outbound means you reach out first",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/inbound-vs-outbound-marketing"
+    },
+    {
+      "id": "example",
+      "claim": "Message at 4:40, hotel group with 220 staff, restaurant chain with 90 staff, 60 pages of fabric, a call at 11",
+      "status": "example",
+      "evidence": "Sample inquiries for a uniform supplier"
+    },
+    {
+      "id": "slow",
+      "claim": "40 inquiries: 10 wins = 25%; 6 wins = 15%; 4 fewer x $2,000 = $8,000",
+      "status": "math",
+      "evidence": "Sample numbers, the text says they are there to show the sum"
+    },
+    {
+      "id": "omniscient-inbound",
+      "claim": "Workflows start when a lead comes in, set an owner, wait and send Slack messages",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/workflows/"
+    },
+    {
+      "id": "omniscient-inbox",
+      "claim": "Emails that need a reply come first",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/email-sync/"
+    }
+  ]
+}
