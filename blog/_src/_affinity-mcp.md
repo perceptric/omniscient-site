@@ -123,11 +123,11 @@ That last one is my pick. Funds don't lose deals because nobody knew the company
 If you run a private fund and Affinity fits, stay. We don't know of a CRM server with relationship strength built in the same way. These are for people who want something Affinity isn't made for, or who are on Essential and wondering whether to move up or move on.
 
 ```tools
-Tool | Domain | Best for | Plans with MCP
-Omniscient | tryomniscient.com | A company that sells to customers | Every plan
-Affinity | affinity.co | A fund that lives on who knows whom | Scale and up
-folk | folk.app | A small fund or studio on a tight budget | Every plan
-Attio | attio.com | A fund that wants its own data model | Every plan
+Tool | Domain | What it is | Plans with MCP | Best for
+Omniscient | tryomniscient.com | A CRM that fills itself in | Every plan | A company that sells to customers
+Affinity | affinity.co | A CRM for private capital | Scale and up | A fund that lives on who knows whom
+folk | folk.app | A light CRM built around people | Every plan | A small fund or studio
+Attio | attio.com | A CRM you shape yourself | Every plan | A fund that wants its own data model
 ```
 
 **folk** thinks in people rather than deals, which suits small investors, studios and agencies. Its MCP server is on every plan, at `https://mcp.folk.app/mcp`. It's lighter: you get contacts, notes and history, and less of the fund machinery.
