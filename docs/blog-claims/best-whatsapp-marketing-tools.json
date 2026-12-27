@@ -1,0 +1,114 @@
+{
+  "evidence_scope": "Product and pricing pages of Wati, respond.io, Kommo, Brevo, Klaviyo, HighLevel, HubSpot and Zoho CRM, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "wati-plans",
+      "claim": "Wati $64 a month with 3 users and 15,000 broadcasts a month, Pro $135 with 5 users and unlimited broadcasts, extra users $39, billed quarterly; template messages charged on top",
+      "status": "supported",
+      "evidence": "https://www.wati.io/pricing/"
+    },
+    {
+      "id": "respond-plans",
+      "claim": "Starter $79 a month billed yearly ($99 monthly) with 5 users, Growth $159 ($199), Advanced $279 ($349). 1,000 active contacts to start from Growth. Extra users $12 to $30. Zapier and Make on Advanced. WhatsApp, Messenger, Instagram, calls",
+      "status": "supported",
+      "evidence": "https://respond.io/pricing"
+    },
+    {
+      "id": "kommo-plans",
+      "claim": "Base $25 a user a month, Advanced $35, Pro $45, billed for 6 months ($150, $210 and $270 a user). Base has 1 WhatsApp number and 1 Instagram account, each extra user adds a channel; Advanced 3 and 3; Pro unlimited. Lead form ads from Meta, TikTok and LinkedIn; Instagram DMs and comments, comment to DM, story replies; one TikTok business account; Facebook pages; Telegram. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/pricing/"
+    },
+    {
+      "id": "brevo-plans",
+      "claim": "Free plan with no card; Starter from $9 a month (5,000 emails), Standard from $18 with automation; AI content; MCP for ChatGPT and Claude",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/"
+    },
+    {
+      "id": "klaviyo-plans",
+      "claim": "Free up to 250 profiles; email from $20 a month; $25 and up as the list grows",
+      "status": "supported",
+      "evidence": "https://www.klaviyo.com/pricing"
+    },
+    {
+      "id": "highlevel-plans",
+      "claim": "Starter $97 a month, Unlimited $297, Agency Pro $497, not per person. One conversation stream for SMS, Messenger, Instagram DM, WhatsApp and live chat; social planner. 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.gohighlevel.com/pricing and https://www.gohighlevel.com/"
+    },
+    {
+      "id": "zoho-plans",
+      "claim": "Free ($0) for up to 3 users and 5,000 records. Cadences and forecasting from Standard. Zoho's AI agents and call transcription from Professional. 10 custom fields a module on Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "hubspot-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "brw",
+      "claim": "WhatsApp is an additional channel on Brevo plans",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/"
+    },
+    {
+      "id": "klw",
+      "claim": "Abandoned cart messages with product photos, order and shipping updates, two-way chats",
+      "status": "supported",
+      "evidence": "https://www.klaviyo.com/products/whatsapp"
+    },
+    {
+      "id": "hiw",
+      "claim": "Native WhatsApp, bulk messaging and automations",
+      "status": "supported",
+      "evidence": "https://www.gohighlevel.com/whatsapp"
+    },
+    {
+      "id": "huw",
+      "claim": "WhatsApp needs Marketing Hub or Service Hub Professional, 1,000 templates a month, business accounts only",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox"
+    },
+    {
+      "id": "zow",
+      "claim": "Automated WhatsApp messages from workflow rules, alerts when customers write",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/whatsapp.html"
+    },
+    {
+      "id": "apps",
+      "claim": "WhatsApp Business App is free, the Platform is paid",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/blog/whatsapp-crm/"
+    },
+    {
+      "id": "own",
+      "claim": "WhatsApp Business chats on the record, reply from there, templates after 24 hours, no bulk campaigns, no personal numbers",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/whatsapp/"
+    },
+    {
+      "id": "meta",
+      "claim": "Free-form replies for 24 hours after the customer's last message, templates after",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox and https://tryomniscient.com/product/whatsapp/"
+    },
+    {
+      "id": "three",
+      "claim": "3 x $25 = $75",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example",
+      "claim": "The sofa shop, 20% off, Leo and Marta, eleven people, 4,000 people, 20 people, 200 by Friday, 8 p.m., eight local businesses",
+      "status": "example",
+      "evidence": "the example shop"
+    }
+  ]
+}
