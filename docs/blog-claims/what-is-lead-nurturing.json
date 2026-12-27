@@ -1,0 +1,43 @@
+{
+  "evidence_scope": "Definition checked against Cognism's lead nurturing guide; tryomniscient.com/product/workflows; the office cleaning story and its sums are worked examples",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "Lead nurturing is building and keeping relationships through marketing and communication until people are ready to buy",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/what-is-lead-nurturing-how-can-you-do-it"
+    },
+    {
+      "id": "dates",
+      "claim": "A contract that ends September 30 with sixty days' notice means notice by August 1",
+      "status": "math",
+      "evidence": "September 30 minus 60 days = August 1"
+    },
+    {
+      "id": "example",
+      "claim": "400 checklist downloads, 15 people nurtured by hand, look back at 20 lost deals",
+      "status": "example",
+      "evidence": "Sample sizes"
+    },
+    {
+      "id": "result",
+      "claim": "40 people said later, 12 come back, 3 buy at $9,000 a year = $27,000",
+      "status": "math",
+      "evidence": "3 x 9,000, worded as 'say'"
+    },
+    {
+      "id": "omniscient-workflow",
+      "claim": "A workflow sends the team's own templates with waits and stops when they reply",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/workflows/"
+    },
+    {
+      "id": "omniscient-ask",
+      "claim": "Ask what a buyer said and get the quote and date",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/"
+    }
+  ]
+}
