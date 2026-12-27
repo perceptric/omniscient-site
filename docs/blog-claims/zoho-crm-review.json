@@ -1,0 +1,84 @@
+{
+ "evidence_scope": "Zoho CRM's edition comparison page (updated May 12, 2026), pricing page, homepage and free CRM page; pricing pages of the other tools named; tryomniscient.com",
+ "checked": "2026-12-27",
+ "claims": [
+  {
+   "id": "lacrm",
+   "claim": "Less Annoying CRM: $15 a user a month plus tax, everything included, 30-day trial without a card, free phone and email support, unlimited pipelines and custom fields; no built-in AI; bulk email through Mailchimp or Tarvent; emails log going forward for existing contacts",
+   "status": "supported",
+   "evidence": "https://www.lessannoyingcrm.com/pricing and https://www.lessannoyingcrm.com/help/using-ai-with-lacrm"
+  },
+  {
+   "id": "pipedrive",
+   "claim": "Pipedrive: contacts not limited; email sync, 50 automations, 5 sequences and a forecast view on Growth; AI email writing, LeadBooster and Projects on Premium; 2,500 leads and deals a seat on Lite; 14-day trial without a card",
+   "status": "supported",
+   "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans and docs/blog-tool-facts.md (vendor pages read December 26, 2026)"
+  },
+  {
+   "id": "omniscient",
+   "claim": "Omniscient: Basic $39, Pro $69, Enterprise $339 a seat a month billed yearly ($47, $83, $407 monthly), leads from $0.04, 14-day trial with 100 leads and no card; pipeline board, outreach, past and new email sync, custom objects, workflows and MCP on every plan; call notes from Zoom, Meet and Teams transcripts, deal updates with quotes, forecast, asking about deals and free seats for teammates who don't sell on Pro; roles and field permissions and SSO on Enterprise; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn steps wait in To do; no dialer, no bulk newsletters",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/ and the product pages"
+  },
+  {
+   "id": "table",
+   "claim": "More than 300 rows; 15 text components per wizard screen; 60 days of import history",
+   "status": "supported",
+   "evidence": "https://www.zoho.com/crm/comparison.html"
+  },
+  {
+   "id": "free",
+   "claim": "Free: 3 users, 5,000 records, 1 pipeline, no email integration, custom fields or custom reports, workflow emails only to CRM users; no card, no time limit",
+   "status": "supported",
+   "evidence": "https://www.zoho.com/crm/comparison.html and https://www.zoho.com/crm/free-crm.html"
+  },
+  {
+   "id": "standard",
+   "claim": "Standard: email integration, cadences with email, task, call and WhatsApp, 5 forecasts, 10 custom fields per module, 5 marketplace extensions",
+   "status": "supported",
+   "evidence": "https://www.zoho.com/crm/comparison.html"
+  },
+  {
+   "id": "pro",
+   "claim": "Professional: Zia features and agents, call transcription and summary, 3 Blueprints, 155 custom fields, field-level security, deduplicate option, QuickBooks",
+   "status": "supported",
+   "evidence": "https://www.zoho.com/crm/comparison.html"
+  },
+  {
+   "id": "ent",
+   "claim": "Enterprise: territory management and forecasts, data sharing rules, sandbox, 50 Blueprints; Ultimate up to 500 modules",
+   "status": "supported",
+   "evidence": "https://www.zoho.com/crm/comparison.html"
+  },
+  {
+   "id": "mass",
+   "claim": "Mass email 250, 500 and 1,000 a day per company; Zoho Campaigns recommended for campaigns",
+   "status": "supported",
+   "evidence": "https://www.zoho.com/crm/comparison.html"
+  },
+  {
+   "id": "suite",
+   "claim": "50+ unified business apps; quotes, invoices, purchase orders, portals, CPQ",
+   "status": "supported",
+   "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and https://www.zoho.com/crm/comparison.html"
+  },
+  {
+   "id": "contract",
+   "claim": "No contract, monthly or yearly; taxes extra; since 2005; AI at its core",
+   "status": "supported",
+   "evidence": "https://www.zoho.com/crm/ and https://www.zoho.com/crm/comparison.html"
+  },
+  {
+   "id": "math",
+   "claim": "1,400 customers at 250, 500 and 1,000 a day take 6, 3 and 2 days",
+   "status": "math",
+   "evidence": "1400/250=5.6, 1400/500=2.8, 1400/1000=1.4, rounded up"
+  },
+  {
+   "id": "example",
+   "claim": "A wine importer with nine reps, 1,400 customers; import 200 first; thirty demos a week",
+   "status": "example",
+   "evidence": "Sample team for choosing an edition"
+  }
+ ]
+}

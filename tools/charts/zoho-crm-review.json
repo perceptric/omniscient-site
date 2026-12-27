@@ -1,0 +1,5 @@
+[{"file":"editions.svg","svgTitle":"What each Zoho CRM edition adds","desc":"Free: 3 users, leads, contacts and deals, 5,000 records. Standard: email sync, cadences, 5 forecasts, 10 custom fields per module. Professional: Zia AI, 3 Blueprints, 155 custom fields, field-level security. Enterprise: territories, 50 Blueprints, sandbox.","type":"adds","label":"Editions","title":"What each edition adds","rows":[
+{"name":"Free","logo":"zoho.com","sub":"3 users","items":["Leads and deals","5,000 records","1 pipeline"]},
+{"name":"Standard","logo":"zoho.com","items":["Email sync","Cadences","5 forecasts"]},
+{"name":"Professional","logo":"zoho.com","items":["Zia AI","3 Blueprints","155 custom fields"]},
+{"name":"Enterprise","logo":"zoho.com","items":["Territories","50 Blueprints","Sandbox"]}],"foot":"From Zoho's edition comparison page. Limits are per module or per company."}]
