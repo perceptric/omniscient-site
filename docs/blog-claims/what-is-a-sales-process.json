@@ -1,0 +1,37 @@
+{
+  "evidence_scope": "Definition checked against Cognism's sales process guide; tryomniscient.com/product/skills and /product/meetings; the architecture example and counts are worked examples",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "A sales process is a set of repeatable steps that turns prospects into customers",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/8-stages-b2b-sales-process"
+    },
+    {
+      "id": "example",
+      "claim": "Time tracking for architects: 15-minute call, more than 10 staff, 40-minute discovery, about six hours a week lost, 20 minutes of forms",
+      "status": "example",
+      "evidence": "A sample process, worded as 'say you sell'"
+    },
+    {
+      "id": "funnel",
+      "claim": "36 of 60 = 60%, 27 of 36 = 75%, 24 of 27 = 89%, 6 of 24 = 25%, 24 - 6 = 18 lost",
+      "status": "math",
+      "evidence": "Sample counts, worded as 'suppose'"
+    },
+    {
+      "id": "omniscient-skills",
+      "claim": "Owners and admins write skills, playbooks the AI follows for each job",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/skills/"
+    },
+    {
+      "id": "omniscient-updates",
+      "claim": "It reads call notes and suggests deal updates to accept",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    }
+  ]
+}
