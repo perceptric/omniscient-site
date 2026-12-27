@@ -73,6 +73,8 @@ Here's the same team elsewhere, on the first plan I'd seriously use to track dea
 
 Two things stand out. Copper looks like the cheap one and costs more than Streak here, because its $23 plan doesn't track won and lost deals. And most of the savings come from giving up "inside Gmail". On this chart, only NetHunt offers both.
 
+## The alternatives, one by one
+
 ### 1. Omniscient
 
 [Omniscient](/) is our agentic CRM, and it answers one specific complaint about working from an inbox: it's a fine place to keep deals, and it has little to say about where the next one comes from.
