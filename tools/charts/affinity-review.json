@@ -1,0 +1,29 @@
+[
+ {
+  "file": "five-people.svg",
+  "svgTitle": "What Affinity costs a five-person fund for one year",
+  "desc": "Five people for a year: Essential $10,000, Scale $11,500, Advanced $13,500.",
+  "type": "bars",
+  "label": "Five people, one year",
+  "title": "The yearly Affinity bill",
+  "rows": [
+   {
+    "label": "Essential",
+    "value": 10000,
+    "display": "$10,000"
+   },
+   {
+    "label": "Scale",
+    "value": 11500,
+    "display": "$11,500",
+    "hero": true
+   },
+   {
+    "label": "Advanced",
+    "value": 13500,
+    "display": "$13,500"
+   }
+  ],
+  "foot": "From affinity.co/pricing. Every plan also has a contract minimum that isn't published."
+ }
+]
