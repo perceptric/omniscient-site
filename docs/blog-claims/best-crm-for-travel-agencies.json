@@ -1,0 +1,66 @@
+{
+  "evidence_scope": "travefy.com, kommo.com and the pricing pages of the CRMs, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "lacrm-plans",
+      "claim": "One plan: $15 a user a month plus tax. 30-day trial, no card. Free phone and email support. HIPAA-compliant with a BAA",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/pricing"
+    },
+    {
+      "id": "kommo-plans",
+      "claim": "Base $25 a user a month, Advanced $35, Pro $45, billed for 6 months ($150, $210 and $270 a user). Base has 1 WhatsApp number and 1 Instagram account, each extra user adds a channel; Advanced 3 and 3; Pro unlimited. Lead form ads from Meta, TikTok and LinkedIn; Instagram DMs and comments, comment to DM, story replies; one TikTok business account; Facebook pages; Telegram. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/pricing/"
+    },
+    {
+      "id": "pipedrive-plans",
+      "claim": "14-day trial, no card. Email sync and automations start on Growth (50 automations a company). Leads and deals a seat: 2,500 on Lite, 5,000 on Growth. AI email writing on Premium. LeadBooster included from Premium. No limit on contacts",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "hubspot-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "zoho-plans",
+      "claim": "Free ($0) for up to 3 users and 5,000 records. Cadences and forecasting from Standard. Zoho's AI agents and call transcription from Professional. 10 custom fields a module on Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "tv",
+      "claim": "$39 for the first seat, $20 for each extra advisor, billed annually; 10 or more advisors by quote; 10-day trial; itineraries, CRM dashboard, commission tracking; up to three trip options side by side",
+      "status": "supported",
+      "evidence": "https://travefy.com/plans/pricing and https://travefy.com/"
+    },
+    {
+      "id": "kommo-wa",
+      "claim": "WhatsApp, Instagram and Facebook pages in one inbox",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/pricing/"
+    },
+    {
+      "id": "three",
+      "claim": "$39 + 2 x $20 = $79; 3 x $15 = $45; 3 x $25 = $75; 3 x $20 = $60; 3 x $39 = $117",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example",
+      "claim": "The Hendersons, a fourteen-day safari, sixty people on a retreat, and the welcome-home calendar",
+      "status": "example",
+      "evidence": "an agency of three used as the example, and our own suggestion"
+    }
+  ]
+}
