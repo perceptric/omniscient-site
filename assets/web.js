@@ -15,19 +15,6 @@ const onStill = [];
   document.documentElement.style.setProperty("--stars", `url(${c.toDataURL()})`);
 }
 
-// the word in the headline
-if ($("#chip")) {
-  const chip = $("#chip"), words = ["builds your pipeline", "runs your outbound", "updates every deal", "calls your forecast"]; let at = 0;
-  const wide = (w) => { const t = chip.cloneNode(); t.removeAttribute("id"); t.style.cssText = "position:absolute;visibility:hidden;width:auto"; t.innerHTML = `<span>${w}</span>`; chip.parentNode.append(t); const x = t.getBoundingClientRect().width; t.remove(); return x; };
-  const fit = () => chip.offsetParent && (chip.style.width = Math.ceil(wide(words[at])) + 1 + "px");
-  document.fonts.ready.then(fit); addEventListener("resize", fit);
-  setInterval(() => {
-    if (still || document.hidden) return;
-    const el = chip.firstElementChild; at = (at + 1) % words.length; el.className = "out";
-    setTimeout(() => { el.textContent = words[at]; el.className = "in"; fit(); el.offsetWidth; el.className = ""; }, 260);
-  }, 3000);
-}
-
 // people riding around the globe
 if ($("#horizon")) {
   const box = $("#horizon"), ride = $("#ride");
