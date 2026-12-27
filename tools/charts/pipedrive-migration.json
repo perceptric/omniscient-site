@@ -1,0 +1,11 @@
+[{"file":"activities.svg","svgTitle":"214 open activities in Pipedrive","desc":"120 long overdue, 36 internal, 58 promises to customers.","type":"bars","label":"Open activities before the move","title":"214 reminders, 58 promises","rows":[
+{"label":"Over a month late","value":120,"display":"120"},
+{"label":"Internal","value":36,"display":"36"},
+{"label":"Promised to a customer","value":58,"display":"58","hero":true}],"max":120},
+{"file":"week.svg","svgTitle":"A one-week Pipedrive move","desc":"Monday tidy, Tuesday export and import, Wednesday check, Thursday promises, Friday go live, a week later cancel.","type":"steps","label":"Nine people, one week","title":"Monday to Friday, then cancel","cols":3,"prefix":"Step","items":[
+{"icon":"filter","name":"Monday","text":"Close dead deals and old activities"},
+{"icon":"download","name":"Tuesday","text":"Export it all, then import"},
+{"icon":"check","name":"Wednesday","text":"Compare deals and totals"},
+{"icon":"calendar","name":"Thursday","text":"Carry over open promises"},
+{"icon":"rocket","name":"Friday","text":"Work in the new CRM only"},
+{"icon":"shield","name":"A week later","text":"Cancel, with the exports saved"}]}]
