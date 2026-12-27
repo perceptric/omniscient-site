@@ -1,0 +1,49 @@
+{
+  "evidence_scope": "Craft advice and a worked example; Omniscient facts from its live product pages",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "c1",
+      "claim": "Priya runs operations at a seafood wholesaler with three warehouses; a freezer weekend cost about $11,000 once a year, manual checks take 5 hours a week at $24 an hour, page 41 of a notebook, twice in ten years",
+      "status": "example",
+      "evidence": "Sample situation worded as 'say you sell'"
+    },
+    {
+      "id": "c2",
+      "claim": "5 x 52 x $24 = $6,240; $11,000 + $6,240 = $17,240, about $17,000",
+      "status": "math",
+      "evidence": "5*52*24=6240; 11000+6240=17240"
+    },
+    {
+      "id": "c3",
+      "claim": "A 30-minute call: 3, 12, 8, 4 and 3 minutes",
+      "status": "math",
+      "evidence": "3+12+8+4+3=30"
+    },
+    {
+      "id": "c4",
+      "claim": "35 questions, numbered 1 to 35; pick around eight to ten; 20 is too many; question numbers 10, 13, 18, 19, 20, 23, 24, 31 and 35 in the picks",
+      "status": "example",
+      "evidence": "Advice, counted in the post"
+    },
+    {
+      "id": "omniscient-notes",
+      "claim": "Omniscient writes notes with a summary, action items and buyer quotes from Zoom, Google Meet and Teams calls and saves them on the deal",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "omniscient-suggest",
+      "claim": "Omniscient suggests stage, amount and next step changes after a call or email with the buyer's words beside each one, and you accept or skip",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "omniscient-facts",
+      "claim": "Budget, decision maker and timing fields fill in from what the buyer said, with the quote, on Pro",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    }
+  ]
+}

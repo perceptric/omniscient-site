@@ -1,0 +1,6 @@
+[{"file":"call-plan.svg","type":"bars","label":"Discovery call","title":"How to spend 30 minutes","desc":"Open and agree the plan: 3 minutes. Their situation and the last time it went wrong: 12 minutes. What it costs and why now: 8 minutes. Who decides and how: 4 minutes. Next step with a day: 3 minutes.","rows":[
+{"label":"Say hello, agree the plan","value":3,"display":"3 min"},
+{"label":"How it works today, what went wrong","value":12,"display":"12 min","hero":true},
+{"label":"What it costs, why now","value":8,"display":"8 min"},
+{"label":"Who decides, and how","value":4,"display":"4 min"},
+{"label":"Next step, with a day on it","value":3,"display":"3 min"}]}]
