@@ -178,7 +178,7 @@ Rosa can see who's on the way to Tom without asking the group chat.
 - Basic: [$12/month](https://mondaycrm.ai/pricing)
 - Standard: $17/month
 - Pro: $28/month
-- Every plan starts at three seats
+- Seats come in packs of 3, 5, 10, 15 and up
 
 **Three people pay:** $36 a month on Basic
 
@@ -271,7 +271,7 @@ Texts aren't on the list, so if your customers text, choose another.
 
 **Best for:** teams whose best conversations are on video and email
 
-No phone, no texts, no Quo connection. If you answer calls all day like Rosa does, take one of the eight above. We mean it.
+No phone, no Quo connection, and it only sends texts as a step in your outreach. If you answer calls all day like Rosa does, take one of the eight above. We mean it.
 
 But plenty of companies have Quo for the front door and do the real selling in meetings. There, Omniscient writes the notes, suggests what to change on the deal and follows up by email. If a phone call matters, upload the recording on Pro and Otto reads that one, too.
 
@@ -289,7 +289,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Cons:**
 
-- No phone and no texting
+- No phone line, and texts only as part of outreach
 - No Quo connection
 - Wrong tool for a front desk
 
