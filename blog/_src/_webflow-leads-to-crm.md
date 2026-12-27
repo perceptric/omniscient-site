@@ -138,6 +138,8 @@ Decide these four things before you switch it on:
 
 In [Omniscient](/), the CRM we make, one [workflow](/product/workflows/) takes care of the owner, the first email and the alert. It can start from a form or a webhook, gives the lead to the next person in line, posts in Slack and sends the first email from that person's own mailbox. We don't have an app in Webflow's marketplace, so you'd connect it with a webhook, and that takes somebody who isn't scared of one. If you want a one-click app inside Webflow, HubSpot has that and we don't.
 
+![A workflow in Omniscient with a trigger, waits and emails](/assets/blog/product/workflow.webp "One workflow from the first trigger to the follow-up")
+
 ![A deal board in Omniscient](/assets/blog/product/pipeline-board.webp "Where a quote request should end up: in a column, with an owner")
 
 ## Test It Like a Stranger
