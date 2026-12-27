@@ -1,0 +1,16 @@
+{
+  "evidence_scope": "LinkedIn company pages and help, Microsoft's 2026 annual report, Sales Navigator filter definitions, tryomniscient.com product pages",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "webflow", "claim": "Read on December 27, 2026: Webflow: View all 4,601 employees, company size 501-1,000", "status": "supported", "evidence": "https://www.linkedin.com/company/webflow-inc-"},
+    {"id": "stripe", "claim": "Stripe: View all 17,173 employees, company size 5,001-10,000 (5,001 to 10,000)", "status": "supported", "evidence": "https://www.linkedin.com/company/stripe"},
+    {"id": "microsoft-li", "claim": "Microsoft: View all 229,056 employees", "status": "supported", "evidence": "https://www.linkedin.com/company/microsoft"},
+    {"id": "microsoft-ar", "claim": "As of June 30, 2026, approximately 223,000 full-time employees, 121,000 in the US, 102,000 internationally, 43,000 in sales and marketing, under Human capital resources; 10-K is the name of the US yearly report", "status": "supported", "evidence": "https://www.microsoft.com/investor/reports/ar26/index.html"},
+    {"id": "times", "claim": "One Webflow number is more than four times the other", "status": "math", "evidence": "4,601 / 1,000 = 4.6"},
+    {"id": "li-help", "claim": "Members appear when they pick the company in their experience, only current ones, admins can't add anyone by hand, up to 30 days to update, wrong picks happen, the count is clickable", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a542848"},
+    {"id": "salesnav", "claim": "Filters for company headcount and headcount growth over 12 months", "status": "supported", "evidence": "https://www.linkedin.com/help/sales-navigator/answer/a1452817"},
+    {"id": "omniscient", "claim": "Industry, size and location fill in with a source; list from a sentence such as software companies in Berlin with 20 to 100 people", "status": "supported", "evidence": "https://tryomniscient.com/product/clean-data/ and https://tryomniscient.com/product/find-leads/"},
+    {"id": "example", "claim": "A first aid trainer with 80 local companies and a line at 50 people: 46 + 21 + 13 = 80; sample sizes 300 and 25, 120, 12, 40 and 80; a 51-200 range as a sample", "status": "example", "evidence": "Sample business and rules of thumb"}
+  ]
+}
