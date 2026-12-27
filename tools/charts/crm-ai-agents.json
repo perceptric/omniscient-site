@@ -1,0 +1,4 @@
+[{"file":"trust.svg","svgTitle":"How much freedom to give an AI agent","desc":"First two weeks: it reads and reports. After that: it suggests and you approve. Later: it acts alone on small things you can undo.","type":"steps","label":"Trust, in stages","title":"How much freedom to give an agent","cols":3,"prefix":"Stage","items":[
+{"icon":"search","name":"It reads","text":"Weeks 1 and 2. It reports to you and changes nothing"},
+{"icon":"check","name":"It suggests","text":"You approve each change and send each email"},
+{"icon":"refresh","name":"It acts","text":"Only small things that are easy to undo"}]}]
