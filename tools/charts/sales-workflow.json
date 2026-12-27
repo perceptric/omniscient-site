@@ -1,0 +1,4 @@
+[{"file":"hours.svg","type":"bars","label":"Shredding company, 90 inquiries a month","title":"Hours a month on the sales workflow","desc":"Before: 54 hours. After five small automations: 25.5 hours, of which 15 are phone calls in both cases.","rows":[
+{"label":"Before","value":54,"display":"54 h"},
+{"label":"After","value":25.5,"display":"25.5 h","hero":true},
+{"label":"Talking to customers (both)","value":15,"display":"15 h"}]}]

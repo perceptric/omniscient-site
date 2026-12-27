@@ -1,0 +1,49 @@
+{
+  "evidence_scope": "Craft advice and a worked example; Omniscient workflows page; Zapier's home page",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "c1",
+      "claim": "Document shredding company: 90 inquiries, 60 calls, 40 quotes, 15 customers a month; minutes 4, 6, 15, 18, 12, 16; a lead at 9:12, seen at 10:40, called Wed 15:30 after 11:05, quote 16:00, 11 quiet days, 9:30, 14:00 and a reply at 9:13; waits of 3 and 4 days",
+      "status": "example",
+      "evidence": "Sample situation worded as 'say you run'"
+    },
+    {
+      "id": "c2",
+      "claim": "90x4=360 min=6h; 90x6=9h; 60x15=15h; 40x18=12h; 40x12=8h; 15x16=4h; total 54; 54-15 = 39",
+      "status": "math",
+      "evidence": "sums"
+    },
+    {
+      "id": "c3",
+      "claim": "After: 0 + 1.5 (90 x 1 min) + 15 + 6 (40 x 9) + 2 (40 x 3) + 1 (15 x 4) = 25.5; 54 - 25.5 = 28.5",
+      "status": "math",
+      "evidence": "sums"
+    },
+    {
+      "id": "c4",
+      "claim": "Zapier connects apps",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/custify/integrations and https://zapier.com/"
+    },
+    {
+      "id": "c5",
+      "claim": "Workflows: emails go from your mailbox with team templates, can be saved as a draft, paused, and show who's on which step; outreach stops on a reply",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/workflows/ and https://tryomniscient.com/product/outreach/"
+    },
+    {
+      "id": "omniscient-workflow",
+      "claim": "Workflows start on a stage or field change, new record, booked meeting, email, schedule or webhook, and can send template emails, wait, branch on a reply and alert the owner in Slack",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/workflows/"
+    },
+    {
+      "id": "omniscient-noscore",
+      "claim": "Omniscient has no phone dialer, call recording bot, rep scorecards or coaching view",
+      "status": "supported",
+      "evidence": ".claude/skills/omniscient-positioning/SKILL.md"
+    }
+  ]
+}
