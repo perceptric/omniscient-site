@@ -30,7 +30,7 @@ Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motio
 
 ```graphic
 kind: cols
-title: Twenty at a glance
+# Twenty at a glance
 col: Good
 + Custom records and fields on the $9 plan
 + Free to host yourself
