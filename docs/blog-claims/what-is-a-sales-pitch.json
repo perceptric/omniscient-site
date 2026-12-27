@@ -1,0 +1,25 @@
+{
+  "evidence_scope": "Definition checked against Salesforce's sales pitch guide; tryomniscient.com/product/meetings; the hand dryer company and its pitches are worked examples",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "A sales pitch is a conversation, in person, by phone or digital, designed to convince a potential customer to buy",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pitch-examples/"
+    },
+    {
+      "id": "example",
+      "claim": "20, 15 and 30 seconds; 60 to 80 words; $140 a month on paper towels; a dryer at $900; the 14th; a restaurant with 14 tables; use each version 20 times",
+      "status": "example",
+      "evidence": "Sample pitches and advice"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Notes and quotes after calls, a brief before meetings",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    }
+  ]
+}
