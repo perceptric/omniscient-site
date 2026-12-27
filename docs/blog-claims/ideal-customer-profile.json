@@ -1,0 +1,37 @@
+{
+  "evidence_scope": "Definition checked against Cognism's ICP guide; tryomniscient.com/product/find-leads; the route planning profile is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "An ideal customer profile describes the perfect company you want to target: more likely to buy, stay and refer",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/ideal-customer-profile"
+    },
+    {
+      "id": "example",
+      "claim": "Food wholesalers with 10 to 50 vans; customers with 22, 14, 300 and 8 vans; the screenshot lists 48 leads",
+      "status": "example",
+      "evidence": "Sample profile for a route planning company, worded as 'say you make'"
+    },
+    {
+      "id": "scores",
+      "claim": "2+3+3+3 = 11; 1+3+3+3 = 10; 3+1+1+1 = 6; 1+2+1+1 = 5",
+      "status": "math",
+      "evidence": "Added from the example table"
+    },
+    {
+      "id": "advice",
+      "claim": "Mark 20 current companies, talk to 15 people, 30 minutes every six months",
+      "status": "example",
+      "evidence": "Suggested sample sizes"
+    },
+    {
+      "id": "omniscient-leads",
+      "claim": "Omniscient builds a lead list from a description and finds lookalike companies",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/find-leads/"
+    }
+  ]
+}
