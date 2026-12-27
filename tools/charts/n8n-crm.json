@@ -1,0 +1,4 @@
+[{"file":"first-workflow.svg","svgTitle":"The first n8n workflow, in three boxes","desc":"Webhook receives the form, code tidies it, HTTP Request adds the person to the CRM.","type":"flow","label":"Your first workflow","title":"Website form in, one tidy contact out","hero":2,"items":[
+{"icon":"inbox","name":"Form arrives","text":"Webhook node"},
+{"icon":"filter","name":"Tidy up","text":"Code node"},
+{"icon":"users","name":"Add to CRM","text":"HTTP Request"}]}]

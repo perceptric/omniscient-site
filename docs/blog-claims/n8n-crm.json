@@ -1,0 +1,20 @@
+{
+  "evidence_scope": "n8n's documentation (docs.n8n.io), Attio's API reference, tryomniscient.com. n8n.io itself is blocked here, so no prices. The workflow in the post was imported into a local n8n 2.35.7 and run with three form messages against a small local stand-in for Attio, not against a live Attio workspace or n8n 3.",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "nodes", "claim": "App and trigger nodes for HubSpot, Salesforce, Pipedrive, Copper, Affinity; app node only for Zoho CRM; also Freshworks, Microsoft Dynamics, monday.com, Keap, HighLevel; no docs page for Attio or Close, December 2026", "status": "supported", "evidence": "https://docs.n8n.io/llms.txt and https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.zohocrm"},
+    {"id": "hubspot", "claim": "HubSpot node: Create/Update a contact; HubSpot trigger allows one webhook at a time, a second stops the first", "status": "supported", "evidence": "https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.hubspottrigger"},
+    {"id": "hubspot-key", "claim": "Service key or OAuth for the HubSpot node, developer API key for the trigger", "status": "supported", "evidence": "https://docs.n8n.io/integrations/builtin/credentials/hubspot"},
+    {"id": "predefined", "claim": "HTTP Request can use a saved credential: Authentication, Predefined Credential Type", "status": "supported", "evidence": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.hubspot"},
+    {"id": "hosting", "claim": "Community edition is free with almost the complete feature set; Cloud trial 14 days, 1,000 executions, instance deleted afterwards", "status": "supported", "evidence": "https://docs.n8n.io/deploy/use-n8n-cloud/start-your-free-trial and https://docs.n8n.io/choose-how-to-use-n8n"},
+    {"id": "webhook", "claim": "Test and production URLs; test webhook active 120 seconds; Listen for test event; Header auth", "status": "supported", "evidence": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/workflow-development"},
+    {"id": "publish", "claim": "Edits save by themselves and stay in draft until published", "status": "supported", "evidence": "https://docs.n8n.io/build/understand-workflows/save-and-publish-workflows"},
+    {"id": "error", "claim": "An error workflow starts with Error Trigger and is chosen in each workflow's Settings", "status": "supported", "evidence": "https://docs.n8n.io/build/flow-logic/handle-errors-gracefully"},
+    {"id": "paste", "claim": "A workflow's JSON can be pasted onto the canvas", "status": "supported", "evidence": "https://docs.n8n.io/build/manage-workflows/export-and-import"},
+    {"id": "attio", "claim": "PUT with matching_attribute updates or creates; the scopes; names as Last, First; v2 API address; node versions and positions 2, 4.2, 220 and 440 in the pasted JSON", "status": "supported", "evidence": "https://docs.attio.com/docs/attribute-types/attribute-types-personal-name"},
+    {"id": "omniscient", "claim": "API with webhooks, workflows, saves emails and meetings", "status": "supported", "evidence": "https://tryomniscient.com/integrations/"},
+    {"id": "math", "claim": "15 inquiries a week x 4 minutes is one hour", "status": "math", "evidence": "15 x 4 = 60"},
+    {"id": "example", "claim": "A six-person sauna builder, two or forty saunas, quiet quotes after 14 days on Monday at 8, a person checks the first 30, the joke about 2019", "status": "example", "evidence": "Sample business"}
+  ]
+}
