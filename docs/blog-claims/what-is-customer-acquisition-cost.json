@@ -1,0 +1,55 @@
+{
+  "evidence_scope": "Formula checked against Salesforce's customer acquisition guide and Cognism's sales terms; tryomniscient.com; the kitchen hood company is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "CAC is the total cost of acquiring one new customer: total acquisition cost divided by new customers",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/marketing/customer-acquisition/"
+    },
+    {
+      "id": "intro",
+      "claim": "$500 of ads for five customers, really $900 each, against $3,000 or $700",
+      "status": "example",
+      "evidence": "Sample numbers"
+    },
+    {
+      "id": "costs",
+      "claim": "$6,000 + $21,000 + $4,500 + $900 + $3,600 = $36,000; / 24 = $1,500; ads only $6,000 / 24 = $250",
+      "status": "math",
+      "evidence": "Sample quarter for a kitchen hood company"
+    },
+    {
+      "id": "payback",
+      "claim": "$250 x 60% = $150 a month; $1,500 / $150 = 10 months",
+      "status": "math",
+      "evidence": "Sample customer"
+    },
+    {
+      "id": "ltv",
+      "claim": "48 months x $150 = $7,200; / $1,500 = 4.8",
+      "status": "math",
+      "evidence": "Four years"
+    },
+    {
+      "id": "channels",
+      "claim": "$15,000 / 6 = $2,500; $9,000 / 5 = $1,800; $10,000 / 8 = $1,250; $2,000 / 5 = $400; costs add to $36,000 and customers to 24",
+      "status": "math",
+      "evidence": "Sample split"
+    },
+    {
+      "id": "typing",
+      "claim": "A third of $21,000 = $7,000",
+      "status": "math",
+      "evidence": "$21,000 / 3"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Emails, calls and meetings are logged automatically and follow-ups drafted",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/email-sync/ and https://tryomniscient.com/product/meetings/"
+    }
+  ]
+}
