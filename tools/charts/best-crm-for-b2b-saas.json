@@ -115,5 +115,101 @@
    }
   ],
   "foot": "The same path Attio describes on its own blog, October 2026."
+ },
+ {
+  "file": "plans-2027.svg",
+  "svgTitle": "Monthly bill for five people on 12 SaaS CRM plans",
+  "desc": "Monthly bill for five people, billed yearly, December 2026. Clarify Starter, whole company $40. Twenty Pro $45. Day AI, one Professional agent $60. monday CRM Pro $140. Attio Plus $180. Freshsales Pro $195. Salesflare Pro $245. Omniscient Pro, before leads $345. Attio Pro $416. Close Growth, before calls $495. HubSpot Professional $500. Salesforce Pro Suite $500.",
+  "type": "bars",
+  "label": "Five people, billed yearly",
+  "title": "Monthly bill on the plan a SaaS team needs",
+  "rows": [
+   {
+    "label": "Clarify Starter, whole company",
+    "logo": "clarify.ai",
+    "value": 40,
+    "display": "$40",
+    "group": 1
+   },
+   {
+    "label": "Twenty Pro",
+    "logo": "twenty.com",
+    "value": 45,
+    "display": "$45",
+    "group": 1
+   },
+   {
+    "label": "Day AI, one Professional agent",
+    "logo": "day.ai",
+    "value": 60,
+    "display": "$60",
+    "group": 1
+   },
+   {
+    "label": "monday CRM Pro",
+    "logo": "monday.com",
+    "value": 140,
+    "display": "$140",
+    "group": 1
+   },
+   {
+    "label": "Attio Plus",
+    "logo": "attio.com",
+    "value": 180,
+    "display": "$180",
+    "group": 1
+   },
+   {
+    "label": "Freshsales Pro",
+    "logo": "freshsales.io",
+    "value": 195,
+    "display": "$195",
+    "group": 1
+   },
+   {
+    "label": "Salesflare Pro",
+    "logo": "salesflare.com",
+    "value": 245,
+    "display": "$245",
+    "group": 1
+   },
+   {
+    "label": "Omniscient Pro, before leads",
+    "logo": "tryomniscient.com",
+    "value": 345,
+    "display": "$345",
+    "group": 1,
+    "hero": true
+   },
+   {
+    "label": "Attio Pro",
+    "logo": "attio.com",
+    "value": 416,
+    "display": "$416",
+    "group": 1
+   },
+   {
+    "label": "Close Growth, before calls",
+    "logo": "close.com",
+    "value": 495,
+    "display": "$495",
+    "group": 1
+   },
+   {
+    "label": "HubSpot Professional",
+    "logo": "hubspot.com",
+    "value": 500,
+    "display": "$500",
+    "group": 1
+   },
+   {
+    "label": "Salesforce Pro Suite",
+    "logo": "salesforce.com",
+    "value": 500,
+    "display": "$500",
+    "group": 1
+   }
+  ],
+  "foot": "Pipedrive and Zoho CRM are left out. HubSpot is $100 a seat, before one-time onboarding."
  }
 ]
