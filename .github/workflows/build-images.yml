@@ -8,9 +8,19 @@
 # To deploy by hand: Actions, Build images, Run workflow (or: gh workflow run build-images.yml).
 name: Build images
 
+# Blog drafts don't start a build: writers push them all day, and each push would cancel the build before it. A post
+# goes live through publish-blog.yml, which starts this workflow by hand. A push that only changes files listed here
+# goes live with the next build.
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'blog/_src/**'
+      - 'assets/blog/**'
+      - 'docs/**'
+      - 'tools/charts/**'
+      - '.claude/**'
+      - 'README.md'
   workflow_dispatch:
 
 permissions:
