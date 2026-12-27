@@ -1,0 +1,31 @@
+{
+  "evidence_scope": "Google's email sender guidelines; tryomniscient.com/product/outreach and /pricing; the subject lines are our own",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "google",
+      "claim": "Google: subject lines should be accurate and not misleading; no Re: or Fwd: unless it's a real reply or forward",
+      "status": "supported",
+      "evidence": "https://support.google.com/mail/answer/81126?hl=en"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Omniscient can run up to three versions of an email and show which gets replies",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (A/B/C testing: Try up to three versions of an email and see which gets replies)"
+    },
+    {
+      "id": "count",
+      "claim": "50 subject lines: 10 + 8 + 7 + 6 + 6 + 5 + 4 + 4",
+      "status": "math",
+      "evidence": "10 + 8 + 7 + 6 + 6 + 5 + 4 + 4 = 50"
+    },
+    {
+      "id": "examples",
+      "claim": "Tideline cleaning company: 30 new desks, a 5 AM cleaner, 11 as a line number, a list of 60 people",
+      "status": "example",
+      "evidence": "Sample business for the subject lines. 27 30 8"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+[{"file":"method.svg","svgTitle":"The subject is already in your email","desc":"Write the email first, underline the most specific words, cut to two to six words, and check that it's true and matches the email.","type":"steps","label":"In a minute","title":"Find the subject inside the email","cols":1,"prefix":"Step","hero":1,"items":[
+{"icon":"pencil","name":"Write the email","text":"To one person, about one thing"},
+{"icon":"search","name":"Underline the specifics","text":"Places, objects, times, numbers"},
+{"icon":"filter","name":"Cut it down","text":"Two to six words, the best one first"},
+{"icon":"check","name":"Check it's true","text":"And that the email delivers it"}]}]
