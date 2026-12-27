@@ -1,0 +1,49 @@
+{
+  "evidence_scope": "LinkedIn Help pages opened on Dec 27, 2026; tryomniscient.com product pages",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "notes",
+      "claim": "Connection notes: 200 characters, three a month on a free account",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a563153"
+    },
+    {
+      "id": "inmail",
+      "claim": "InMail: 200 characters in the subject, 2,000 in the body, needs Premium; Open Profile members can be messaged for free",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a546814"
+    },
+    {
+      "id": "messaging",
+      "claim": "You can message connections, and send message requests to coworkers and group members",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a541865"
+    },
+    {
+      "id": "tools",
+      "claim": "Bots and extensions that send messages aren't permitted and accounts can be restricted",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "omniscient",
+      "claim": "LinkedIn steps wait in To do with the team's words, sent by hand; emails stop on a reply",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/outreach/"
+    },
+    {
+      "id": "example",
+      "claim": "Ines's messages and her tally: 12 and 8, 15 and 6, 14 and 2, 9 and 5; 8:45 queue; a retired man in 2019; twenty messages in about an hour; 200 people",
+      "status": "example",
+      "evidence": "Sample seller and messages"
+    },
+    {
+      "id": "count",
+      "claim": "20 templates, numbered 1 to 20: 1 to 5, 6 to 9, 10 to 13, 14 to 16, 17 to 18, 19 to 20; number 11 is They're growing",
+      "status": "example",
+      "evidence": "Counted in the post"
+    }
+  ]
+}
