@@ -1,0 +1,31 @@
+{
+  "evidence_scope": "Definitions checked against Salesforce's upselling and cross-selling guides; tryomniscient.com expansion and ask-ai pages; the coffee cart company is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "Upselling encourages a more expensive version; cross-selling offers complementary products to existing customers",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/what-is-upselling/ and https://www.salesforce.com/sales/cross-selling/"
+    },
+    {
+      "id": "event",
+      "claim": "250 people, a 20-minute break, 40 coffees per cart and 80 with two, $600 for the second cart, a line at 10:35, 60 people",
+      "status": "example",
+      "evidence": "Sample event"
+    },
+    {
+      "id": "growth",
+      "claim": "40 x $5,000 = $200,000; one in five = 8; 8 x $2,000 = $16,000 = 8%",
+      "status": "math",
+      "evidence": "Sample customers; $16,000 / $5,000 = 3.2 new customers"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Calls and emails from the team land on the same company; ask across them with quotes",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/solutions/expansion/ and https://tryomniscient.com/product/ask-ai/"
+    }
+  ]
+}
