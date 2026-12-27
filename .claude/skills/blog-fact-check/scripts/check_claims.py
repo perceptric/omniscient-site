@@ -16,6 +16,7 @@ from pathlib import Path
 
 STATUSES = {"supported", "math", "example", "unsupported", "uncertain"}
 MAX_AGE_DAYS = 31
+MAX_AGE_NO_PRICES = 90  # logs with "prices": false, the same limit as tools/blog-publish.mjs
 
 # $1,234.50, 29%, 2,500, 14-day, 0.014
 FIGURE = re.compile(r"(?<![\w.,/#-])\$?\d[\d,]*(?:\.\d+)?%?(?!\w|[.,]\d|/\d)")
@@ -47,7 +48,7 @@ def check_log(data, today):
         errors.append("evidence_scope is empty: say which pages were read")
     try:
         age = (today - datetime.date.fromisoformat(data["checked"])).days
-        if age > MAX_AGE_DAYS:
+        if age > (MAX_AGE_NO_PRICES if data.get("prices") is False else MAX_AGE_DAYS):
             errors.append(f"checked {age} days ago: read the prices again before publishing")
     except (KeyError, TypeError, ValueError):
         errors.append("checked must be a date like 2026-12-26")
