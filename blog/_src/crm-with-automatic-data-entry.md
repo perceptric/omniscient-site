@@ -593,7 +593,7 @@ If the company was already in the CRM under an old name, the two records merge w
 
 ### The call becomes notes
 
-Otto writes notes, action items and transcripts from Zoom, Google Meet and Teams. The notes below, from a Google Meet call, end with a list of who promised to do what:
+Otto writes notes, action items and key quotes from Zoom, Google Meet and Teams. The notes below, from a Google Meet call, end with a list of who promised to do what:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Call notes, with next steps for each side")
 

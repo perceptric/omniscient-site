@@ -108,7 +108,7 @@ The two rows that matter most are calling and finding leads. Close is stronger i
 | Calling | Built-in calling on every plan, the Power Dialer on Growth and the Predictive Dialer on Scale | No phone dialer, with call notes from Zoom, Google Meet and Teams |
 | Email | Email on every plan, with bulk email, scheduling and Send As on Growth | Gmail, Outlook and your calendar, with replies waiting on you at the top |
 | SMS | Texting on every plan, billed by use, with text scheduling on Growth | Follow-ups by email, drafted by Otto and sent from your own inbox |
-| Meeting notes | The AI Notetaker on every plan, and a Call Assistant for phone calls at $50 a month per account plus $0.02 a minute | Notes, action items and transcripts from Zoom, Google Meet and Teams |
+| Meeting notes | The AI Notetaker on every plan, and a Call Assistant for phone calls at $50 a month per account plus $0.02 a minute | Notes, action items and key quotes from Zoom, Google Meet and Teams |
 | Keeping deals current | Auto Updates on Growth and Scale, which use AI credits | Otto suggests stage, amount and next step changes with the quote behind each |
 | Finding leads | AI Enrichment and website forms on every plan | Lead lists with work emails from a plain description, people at a company and lookalike companies |
 | AI | Chloe and AI Agents on every plan, paid with monthly AI credits | Otto in the seat price, with the quote and date behind each fact |
@@ -313,7 +313,7 @@ A: It depends on the plan. On the entry plan, Close is a little cheaper: a team 
 Q: Does Close have a free plan?
 A: No. Close offers a 14-day free trial on every plan, with no credit card, and new customers have 30 days to get their first subscription payment back. Omniscient has no free plan either. It also offers a 14-day trial on each plan with no card needed.
 Q: Does Omniscient have a phone dialer like Close?
-A: No. Omniscient works from online meetings instead, so you get notes, action items and transcripts from Zoom, Google Meet and Teams, along with suggested deal updates. If your reps make many phone calls a day, go with Close, which has calling on every plan and the Power Dialer from Growth.
+A: No. Omniscient works from online meetings instead, so you get notes, action items and key quotes from Zoom, Google Meet and Teams, along with suggested deal updates. If your reps make many phone calls a day, go with Close, which has calling on every plan and the Power Dialer from Growth.
 Q: Can I move my data from Close to Omniscient?
 A: Yes. Close exports leads, contacts and opportunities as CSV files. Attach the contacts file to a chat with Otto, check how its columns match your fields, then import it. Keep a JSON export as well, since that's the only file with your past calls, emails and notes.
 ```

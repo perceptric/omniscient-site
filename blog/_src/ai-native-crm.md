@@ -113,7 +113,7 @@ In this example, the buyer mentions May on a Google Meet call, and Omniscient ha
 
 ### The call lands on the deal
 
-After the call, the notes, action items and transcript go to the company's opportunity. In our demo account, a past call appears at the bottom of the timeline with Otto's notes under it, and the customer's email and the next meeting are right above:
+After the call, the notes, action items and key quotes go to the company's opportunity. In our demo account, a past call appears at the bottom of the timeline with Otto's notes under it, and the customer's email and the next meeting are right above:
 
 ![A deal's activity in Omniscient: an upcoming meeting, an email from the customer and a past call with Otto's notes](/assets/blog/product/deal-timeline.webp "A call, an email and the next meeting on the same deal")
 

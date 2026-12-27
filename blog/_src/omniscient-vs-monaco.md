@@ -116,7 +116,7 @@ The "People help" row in this table explains most of the price difference. In th
 | Finding buyers | Your whole target market, pre-built and scored, with AI search by meaning | Lead lists with verified work emails, from 100 a seat each month on Growth to 10,000 on Enterprise |
 | Buying signals | Custom signals like job posts and tech stack, plus website visitors and demo requests | Job changes, lookalike companies and the companies visiting your website on Pro |
 | Outbound | Ready sequences, and Autopilot picks who to email and when | Email campaigns that send themselves, from 5,000 emails a month on Growth |
-| Calls and meetings | Recordings captured and summarized on the right record | Notes, action items and transcripts from Meet, Zoom and Teams |
+| Calls and meetings | Recordings captured and summarized on the right record | Notes, action items and key quotes from Meet, Zoom and Teams |
 | Pipeline | Stages that move with signals, risk flags and fields that fill in | A pipeline board and forecast from Pro, and fields Otto fills with the quote behind each |
 | AI help | Ask Monaco, a chat for priorities and sales insights | Otto answers with sources and works through skills for each job |
 | People help | A forward-deployed account executive and strategy support | Self-serve: you set it up and run it yourself |

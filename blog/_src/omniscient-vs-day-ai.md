@@ -91,7 +91,7 @@ Day AI and Omniscient overlap more than most CRMs, because both build a memory f
 | Pipeline | From Professional | Opportunities on every plan, with the board and forecast from Pro |
 | Finding buyers | Contact identification on Executive, net-new and lookalike prospecting on Super | Lead lists with verified work emails, from 100 a seat each month on Growth to 10,000 on Enterprise |
 | Outbound | Campaign sequences from Professional, campaigns from lists or memory on Executive | Email campaigns that send themselves, from 5,000 emails a month on Growth |
-| Calls and meetings | A notetaker for Zoom, Google Meet and Teams, plus Gong, Granola and Fireflies | Notes, action items and transcripts from Meet, Zoom and Teams, with suggested deal updates |
+| Calls and meetings | A notetaker for Zoom, Google Meet and Teams, plus Gong, Granola and Fireflies | Notes, action items and key quotes from Meet, Zoom and Teams, with suggested deal updates |
 | Other CRMs | Agents read and update Salesforce and HubSpot, and look up Attio and Affinity | Imports from HubSpot, Salesforce, Attio and Pipedrive |
 | How you pay | Per agent, with teammates free | A set price per seat, billed yearly or monthly |
 

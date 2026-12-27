@@ -102,7 +102,7 @@ The table below compares the main features of both CRMs. For many teams, the cus
 | Email and calendar sync | Every plan, 1 account per user on Free and Plus, 2 on Pro | Gmail, Outlook and your calendar |
 | Sends email | One at a time or in bulk, with email sequences from Pro | Otto drafts and you send from your own inbox, and workflows send emails from your team's templates |
 | What the CRM reads for you | First and last interaction and connection strength, plus email summaries from Plus | Every email, call, meeting and note, saved on the right record |
-| Call notes | Call Intelligence records calls, from Pro | Notes, action items and transcripts from Meet, Zoom and Teams |
+| Call notes | Call Intelligence records calls, from Pro | Notes, action items and key quotes from Meet, Zoom and Teams |
 | Custom objects | From Pro, with up to 12 objects in all | Custom objects and fields in the data model |
 | Reports | Up to 3, 15 or 100 reports on Free, Plus and Pro | Dashboards from a sentence, with the pipeline board and forecast from Pro |
 | AI answers | Ask Attio, on monthly credits | Ask Otto, in the seat price, with the quote and date behind each fact |

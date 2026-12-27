@@ -100,7 +100,7 @@ In this table, look at the rows on sales tracking and finding new leads first, s
 | Sales tracking | From Professional. Basic has pipelines without Won, Lost or stage totals | Opportunities on every plan, with the pipeline board and forecast from Pro |
 | Finding new leads | Contact enrichment for people you add | Lead lists with verified work emails, from 100 a seat each month on Growth to 10,000 on Enterprise |
 | Sends email | Bulk email from Professional, email series on Business | Email campaigns that send themselves, from 5,000 emails a month on Growth |
-| Calls | Calling apps like JustCall and RingCentral connect from Professional | Notes, action items and transcripts from Meet, Zoom and Teams |
+| Calls | Calling apps like JustCall and RingCentral connect from Professional | Notes, action items and key quotes from Meet, Zoom and Teams |
 | AI help | An AI email template writer and rewriter, from Professional | Otto finds leads, recaps calls and answers with the quote behind each fact |
 | Projects | Project pipelines for the work after a deal closes | Custom objects and fields in the data model |
 | Connects to | Zapier and mobile apps on every plan. Slack, QuickBooks, DocuSign and an API from Professional | MCP for Claude, ChatGPT and Cursor, and a REST API with webhooks |
