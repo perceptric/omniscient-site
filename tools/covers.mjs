@@ -33,6 +33,12 @@ const NAMES = [
   ["pipedrive", "pipedrive.com"], ["salesforce", "salesforce.com"], ["heyreach", "heyreach.io"], ["expandi", "expandi.io"],
   ["dripify", "dripify.com"], ["lemlist", "lemlist.com"], ["waalaxy", "waalaxy.com"], ["zoho", "zoho.com"],
   ["close", "close.com"], ["monday", "monday.com"], ["salesflare", "salesflare.com"], ["copper", "copper.com"],
+  ["less annoying", "lessannoyingcrm.com"], ["affinity", "affinity.co"], ["clarify", "clarify.ai"],
+  ["freshsales", "freshsales.io"], ["streak", "streak.com"], ["capsule", "capsulecrm.com"], ["twenty", "twenty.com"],
+  ["nimble", "nimble.com"], ["nethunt", "nethunt.com"], ["airtable", "airtable.com"], ["mailshake", "mailshake.com"],
+  ["docusign", "docusign.com"], ["mixmax", "mixmax.com"], ["kommo", "kommo.com"], ["11x", "11x.ai"],
+  ["agentforce", "salesforce.com"], ["calendly", "calendly.com"], ["notion", "notion.com"], ["webflow", "webflow.com"],
+  ["cursor", "cursor.com"],
   ["skylead", "skylead.io"], ["dux-soup", "dux-soup.com"], ["dux soup", "dux-soup.com"], ["meetalfred", "meetalfred.com"],
 ];
 
