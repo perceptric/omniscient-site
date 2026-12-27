@@ -1,0 +1,4 @@
+[{"file":"credits.svg","svgTitle":"How far 50 InMail credits go at different reply rates","desc":"With 5 percent answering you can send about 52 messages. With 20 percent, about 62. With 40 percent, about 83.","type":"bars","label":"50 credits a month","title":"Messages you can send, by how many people answer","rows":[
+{"label":"5% answer","value":52,"display":"52"},
+{"label":"20% answer","value":62,"display":"62"},
+{"label":"40% answer","value":83,"display":"83","hero":true}]}]
