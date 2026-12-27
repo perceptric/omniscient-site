@@ -1,0 +1,4 @@
+[{"file":"team-cost.svg","svgTitle":"What four people pay for Streak a month","desc":"Four people on Streak, a month, billed yearly: Pro $196, Pro+ $276, Enterprise $516. Everyone on a team has the same plan.","type":"bars","label":"Team of 4","title":"Streak a month, billed yearly","rows":[
+{"label":"Pro","logo":"streak.com","value":196,"display":"$196","group":1},
+{"label":"Pro+","logo":"streak.com","value":276,"display":"$276","group":1},
+{"label":"Enterprise","logo":"streak.com","value":516,"display":"$516","group":1}],"foot":"Everyone on a team has the same plan"}]
