@@ -1,0 +1,67 @@
+{
+  "evidence_scope": "Definitions checked against Cognism's and Salesforce's own guides; Omniscient facts from tryomniscient.com product pages; all sums are worked examples",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "A sales pipeline shows where each potential customer is in the sales process",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/sales-pipeline"
+    },
+    {
+      "id": "funnel",
+      "claim": "A pipeline shows the internal process deal by deal, a funnel shows how buyers narrow at each stage; people mix the two up",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/sales-pipeline"
+    },
+    {
+      "id": "example",
+      "claim": "Dental clinic software at $6,000 a year with 28 open deals: 12 leads, 8 qualified, 5 demo, 3 proposal, closing 5%, 20%, 40% and 60% of the time",
+      "status": "example",
+      "evidence": "Sample numbers for the weighted pipeline sum, worded as 'say you sell'"
+    },
+    {
+      "id": "values",
+      "claim": "$72,000 + $48,000 + $30,000 + $18,000 = $168,000",
+      "status": "math",
+      "evidence": "12, 8, 5 and 3 deals x $6,000; 12 + 8 + 5 + 3 = 28"
+    },
+    {
+      "id": "weighted",
+      "claim": "$3,600 + $9,600 + $12,000 + $10,800 = $36,000, which is six clinics",
+      "status": "math",
+      "evidence": "72,000 x 5%, 48,000 x 20%, 30,000 x 40%, 18,000 x 60%; 36,000 / 6,000 = 6"
+    },
+    {
+      "id": "winrate",
+      "claim": "6 won and 18 lost is 6 / 24 = 25%",
+      "status": "math",
+      "evidence": "6 / (6 + 18)"
+    },
+    {
+      "id": "target",
+      "claim": "5 customers at one win in four needs 20 deals",
+      "status": "math",
+      "evidence": "5 x 4 = 20"
+    },
+    {
+      "id": "habits",
+      "claim": "Look back 60 days in sent mail, review for 20 minutes a week, 100 website visitors in the funnel question",
+      "status": "example",
+      "evidence": "Advice and a sample size, not statistics"
+    },
+    {
+      "id": "omniscient-suggest",
+      "claim": "Omniscient suggests stage, amount and next step changes with the buyer's words, and you accept",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "omniscient-board",
+      "claim": "Omniscient has a pipeline board with amount, close date and owner on each card",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    }
+  ]
+}

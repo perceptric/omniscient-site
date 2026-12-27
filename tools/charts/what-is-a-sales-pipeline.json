@@ -1,0 +1,7 @@
+[{"file":"stages.svg","type":"steps","label":"Sales pipeline stages","title":"What the buyer has done at each stage","desc":"Six stages. Lead: they fit, or they showed interest. Qualified: they told you about a problem you can solve. Demo: they saw the product. Proposal: they asked for a price. Negotiation: they said yes in principle. Won: they signed.","prefix":"Stage","cols":2,"items":[
+{"icon":"user","name":"Lead","text":"They fit, or they showed interest"},
+{"icon":"chat","name":"Qualified","text":"They told you about a problem you can solve"},
+{"icon":"eye","name":"Demo","text":"They saw the product"},
+{"icon":"file","name":"Proposal","text":"They asked for a price"},
+{"icon":"pencil","name":"Negotiation","text":"They said yes in principle"},
+{"icon":"check","name":"Won","text":"They signed"}]}]
