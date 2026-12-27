@@ -1,0 +1,55 @@
+{
+  "evidence_scope": "Definition and the 3:1 rule of thumb checked against Cognism's sales KPI guide; tryomniscient.com/product/ask-ai; the awning installer is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "Pipeline coverage compares pipeline with quota; a healthy ratio is usually around 3:1, depending on close rate and sales cycle",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/b2b-sales-kpis"
+    },
+    {
+      "id": "intro",
+      "claim": "$120,000 / $80,000 = 1.5x; one in four of $120,000 = $30,000",
+      "status": "math",
+      "evidence": "Sample numbers"
+    },
+    {
+      "id": "needed",
+      "claim": "1 / 50% = 2x; 1 / 33% = 3x; 1 / 25% = 4x; 1 / 20% = 5x; 1 / 10% = 10x; 3x with one in five = 60% of target",
+      "status": "math",
+      "evidence": "1 divided by win rate; 3 x 0.2 = 0.6"
+    },
+    {
+      "id": "example",
+      "claim": "$80,000 - $20,000 = $60,000 left; $190,000 - $40,000 = $150,000 usable; $150,000 / $60,000 = 2.5x; 1 / 30% = 3.3x; $60,000 x 3.3 = $198,000; $60,000 / 0.3 = $200,000; $50,000 short / $5,000 = 10 deals",
+      "status": "math",
+      "evidence": "Sample quarter for an awning installer"
+    },
+    {
+      "id": "dates",
+      "claim": "Six weeks (42 days) before March 31 is February 17",
+      "status": "math",
+      "evidence": "March 31 minus 42 days"
+    },
+    {
+      "id": "stages",
+      "claim": "$70,000 x 15% = $10,500; $50,000 x 35% = $17,500; $30,000 x 80% = $24,000; total $52,000 on $150,000",
+      "status": "math",
+      "evidence": "Sum of the three"
+    },
+    {
+      "id": "clean",
+      "claim": "Remove deals with no contact in 60 days",
+      "status": "example",
+      "evidence": "Advice"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Ask questions about deals in plain words; stage and amount suggested for approval",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/product/meetings/"
+    }
+  ]
+}
