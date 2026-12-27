@@ -1,0 +1,25 @@
+{
+  "evidence_scope": "Advice; tryomniscient.com ask-ai and omniscience pages; the restaurant kitchen company is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "cost",
+      "claim": "10 designs a month at 6 hours, 3 won, 4 never going to happen: 4 x 6 = 24 hours = 4 more designs; 3 of the 6 serious ones won = half, so 2 more kitchens",
+      "status": "math",
+      "evidence": "Sample month, introduced with \"Let's say\""
+    },
+    {
+      "id": "prices",
+      "claim": "A $60,000 kitchen, a $400 design, a range between $40,000 and $90,000",
+      "status": "example",
+      "evidence": "Sample prices of the example business"
+    },
+    {
+      "id": "omniscient",
+      "claim": "All emails, calls and meetings on the record; ask across deals; shows missing people such as a finance contact",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/product/omniscience/"
+    }
+  ]
+}
