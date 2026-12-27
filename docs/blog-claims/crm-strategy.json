@@ -1,0 +1,31 @@
+{
+  "evidence_scope": "Definition checked against Salesforce's CRM strategy guide; tryomniscient.com home, data-model and expansion pages; the coffee machine company is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "A CRM strategy is a plan that businesses use to manage interactions with current and potential customers, using data and technology",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/crm/strategy/"
+    },
+    {
+      "id": "who",
+      "claim": "30 of 180 customers = one in six, bringing in 60% of the money in the example; offices with more than 100 people",
+      "status": "math",
+      "evidence": "Sample customers"
+    },
+    {
+      "id": "goals",
+      "claim": "Next-day repairs 55% to 85%; renewals 78% to 88%; recommendations 9 to 20; contracts ending within 60 days; about 70 words on the page against a 40-page version",
+      "status": "example",
+      "evidence": "Sample goals"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Logs emails, calls and meetings; custom fields; renewals coming up with a brief",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/ and https://tryomniscient.com/product/data-model/ and https://tryomniscient.com/solutions/expansion/"
+    }
+  ]
+}
