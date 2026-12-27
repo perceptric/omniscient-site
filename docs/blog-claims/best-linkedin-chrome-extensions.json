@@ -1,0 +1,126 @@
+{
+  "evidence_scope": "LinkedIn's help pages and the product and pricing pages of folk, Dex, Nimble, Salesflare, Copper, Close, Nutshell and Omniscient, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "folk-plans",
+      "claim": "Standard $24 a user billed yearly or $30 monthly, Premium $48 or $60, Enterprise from $80. 14-day trial, no card. Sequences, deals, API and Zapier start on Premium. Standard shows the last 30 interactions per contact",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "dex-plans",
+      "claim": "Premium $12 a month billed yearly or $20 monthly, Professional $20 or $34, Team $39 or $49 a seat with a minimum of 2",
+      "status": "supported",
+      "evidence": "https://getdex.com/pricing and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "nimble-plans",
+      "claim": "One plan: $29.90 a seat a month billed yearly or $35.90 monthly, 25,000 contacts, Microsoft 365 and Google Workspace. 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/"
+    },
+    {
+      "id": "salesflare-plans",
+      "claim": "Growth $29 a user billed yearly or $39 monthly, Pro $49 or $64, Enterprise $99 or $124 with a minimum of 5 users. Multi-step email workflows from Pro. 30-day trial, no card",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "copper-plans",
+      "claim": "Basic $23 a seat billed yearly or $29 monthly, Professional $59 or $69, Business $99 or $134. 2,500 contacts on Basic, 15,000 on Professional. Sales tracking, workflows, bulk email, reports and API start on Professional; email series on Business. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing and https://support.copper.com/en/articles/9533612-working-with-new-pipelines"
+    },
+    {
+      "id": "close-plans",
+      "claim": "Solo $9 a month billed yearly or $19 monthly for 1 user, Essentials $35 or $49 a user, Growth $99 or $109, Scale $139 or $149. Calls, texts and numbers billed on top. Workflows and Power Dialer from Growth. Call Assistant $50 a month plus $0.02 a minute. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "nutshell-plans",
+      "claim": "Foundation $13 a user billed yearly or $19 monthly, Growth $25 or $32, Pro $42 or $49, Business $59 or $67, Enterprise $79 or $89. 100 open leads on Foundation. Sales automation from Pro. 1,000 marketing contacts cost $25 a month. 14-day trial, no card. Free live support",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "lir2",
+      "claim": "LinkedIn doesn't permit third-party software, including browser extensions and AI agents, that copies data, changes the site or automates activity; it may restrict accounts",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "linote",
+      "claim": "Free accounts get a few connection notes a month",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a563153"
+    },
+    {
+      "id": "liexp",
+      "claim": "Connections export has name, profile link and date, without email",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1339364"
+    },
+    {
+      "id": "fx",
+      "claim": "folkX saves name, role, company and profile in one click",
+      "status": "supported",
+      "evidence": "https://www.folk.app/integrations/linkedin"
+    },
+    {
+      "id": "dx",
+      "claim": "LinkedIn sync of 2,500 connections on Premium, in the background; trial with a card",
+      "status": "supported",
+      "evidence": "https://getdex.com/pricing"
+    },
+    {
+      "id": "nx",
+      "claim": "Prospector works on LinkedIn and other websites",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/"
+    },
+    {
+      "id": "sx",
+      "claim": "Sidebar on LinkedIn, Gmail and Outlook; email finder",
+      "status": "supported",
+      "evidence": "https://salesflare.com/"
+    },
+    {
+      "id": "cx2",
+      "claim": "Adds leads, checks for duplicates, notes, tasks and stages; message logging planned",
+      "status": "supported",
+      "evidence": "https://www.copper.com/integrations/linkedin"
+    },
+    {
+      "id": "clx2",
+      "claim": "Saves people as leads, logs LinkedIn steps",
+      "status": "supported",
+      "evidence": "https://www.close.com/integrations/linkedin"
+    },
+    {
+      "id": "nux",
+      "claim": "Saves profiles in one click and keeps details up to date",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "own",
+      "claim": "One click, up to 10 at once, work email, shows colleagues' history, LinkedIn steps sent by hand",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension/"
+    },
+    {
+      "id": "example",
+      "claim": "The Head of Operations with pallets, thirty people, 500 profiles, five a day and not fifty, eleven years, 10:02 and 10:04, 3 warehouses",
+      "status": "example",
+      "evidence": "the example search"
+    }
+  ]
+}
