@@ -1,0 +1,4 @@
+[{"file":"five-people.svg","svgTitle":"The first Kommo bill for five people","desc":"What five people pay Kommo for the first 6 months: Base $750, Advanced $1,050, Pro $1,350.","type":"bars","label":"5 users, first 6 months","title":"The first bill for five people","rows":[
+{"label":"Base","logo":"kommo.com","value":750,"display":"$750"},
+{"label":"Advanced","logo":"kommo.com","value":1050,"display":"$1,050"},
+{"label":"Pro","logo":"kommo.com","value":1350,"display":"$1,350"}]}]
