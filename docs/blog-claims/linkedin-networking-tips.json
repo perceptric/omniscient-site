@@ -1,0 +1,21 @@
+{
+  "evidence_scope": "LinkedIn Help pages opened on Dec 27, 2026",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "edit", "claim": "Me, View Profile, edit icon; headline, location and current position in the same section; the network isn't notified", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a547248"},
+    {"id": "recs", "claim": "Recommendations from 1st-degree connections you've worked with, no limit on requests or giving", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a541653"},
+    {"id": "views", "claim": "Viewers may be shown by name; free accounts must show name and headline to see their own viewer history", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a568195"},
+    {"id": "connect", "claim": "Connect with people you know, follow those you haven't met, add a note after an event", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a702683"},
+    {"id": "groups", "claim": "Search and choose Groups, ask to join; group members count as part of your network and can get message requests", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a544795 , https://www.linkedin.com/help/linkedin/answer/a545636 and https://www.linkedin.com/help/linkedin/answer/a541865"},
+    {"id": "events", "claim": "Events can be in person or online; Events tab in search", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a550232 and https://www.linkedin.com/help/linkedin/answer/a523136"},
+    {"id": "notes", "claim": "Three personal notes a month on free, 200 characters", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a563153"},
+    {"id": "comments", "claim": "Generic or repetitive comments may get limited visibility", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a524166"},
+    {"id": "chat", "claim": "Group chat with two or more 1st-degree connections", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a566306"},
+    {"id": "catchup", "claim": "Catch up tab shows job changes, hiring, work anniversaries, birthdays", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a794280"},
+    {"id": "limits", "claim": "Too many ignored invitations can pause sending, most often for about one week; 30,000 connection maximum", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a551012"},
+    {"id": "accept", "claim": "LinkedIn recommends accepting people you know; the sender isn't told when you ignore", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a540852"},
+    {"id": "posting", "claim": "Twice a week, up to five times more profile views on average", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a7134086"},
+    {"id": "example", "claim": "Dee, a lighting designer; 412 connections, 390 not spoken to, sixty percent, eleven people, a group of 90,000; 15 minutes a week (5+5+3+2); ten weeks gives ten messages, twenty comments, ten people", "status": "example", "evidence": "Sample person and plan"}
+  ]
+}
