@@ -94,7 +94,7 @@
     },
     {
       "id": "bills",
-      "claim": "4 people: Omniscient 4 x 39 = $156 plus 200 leads x $0.04 = $8, so $164; HubSpot 4 x 20 = $80 and 4 x 100 = $400; Less Annoying 4 x 15 = $60; Capsule 4 x 36 = $144 and 4 x 18 = $72; Nutshell 4 x 25 = $100; monday 4 x 17 = $68; Freshsales 4 x 9 = $36; Copper 4 x 23 = $92 and 4 x 59 = $236; Salesflare 4 x 29 = $116; Salesforce 4 x 25 = $100; Close 4 x 35 = $140",
+      "claim": "4 people: Omniscient 4 x 39 = $156 plus 200 leads x $0.04 = $8, so $164; HubSpot 4 x 20 = $80 and 4 x 100 = $400; Less Annoying 4 x 15 = $60; Capsule 4 x 36 = $144 and 4 x 18 = $72; Nutshell 4 x 25 = $100; monday sells a pack of 5: 5 x 17 = $85; Freshsales 4 x 9 = $36; Copper 4 x 23 = $92 and 4 x 59 = $236; Salesflare 4 x 29 = $116; Salesforce 4 x 25 = $100; Close 4 x 35 = $140",
       "status": "math",
       "evidence": "https://capsulecrm.com/pricing/"
     },
@@ -109,6 +109,12 @@
       "claim": "The list covers 13 tools with prices from December 2026",
       "status": "supported",
       "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "monday-packs",
+      "status": "supported",
+      "claim": "monday CRM seats are sold in packs of 3, 5, 10, 15, 20, 25, 30 and 40",
+      "evidence": "https://monday.com/crm/pricing"
     }
   ]
 }

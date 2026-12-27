@@ -249,7 +249,7 @@ It's flexible enough that you can also build a mess. Ask one person to own the s
 
 **Pricing:** [Basic $12 a seat](https://mondaycrm.ai/pricing), Standard $17, Pro $28.
 
-**The coffee company pays:** $68 a month on Standard.
+**The coffee company pays:** $85 a month on Standard. Seats come in packs, so four people buy five.
 
 ### 9. Freshsales
 
@@ -378,7 +378,7 @@ Bigin by Zoho CRM | zoho.com | Gets one person started | [$0 for one user](https
 Pipedrive | pipedrive.com | Shows deals on a board | [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing) | Check Growth
 Capsule | capsulecrm.com | Joins sales and projects | [$0 for two users](https://capsulecrm.com/pricing/) | $144
 Nutshell | nutshell.com | Helps with the setup | [$13/user/month](https://www.nutshell.com/pricing) | $100
-monday CRM | monday.com | Bends to your process | [$12/seat/month](https://mondaycrm.ai/pricing) | $68
+monday CRM | monday.com | Bends to your process | [$12/seat/month](https://mondaycrm.ai/pricing) | $85 for 5 seats
 Freshsales | freshsales.io | Handles calls and chats | [$9/user/month](https://www.freshworks.com/crm/pricing/) | $36
 Copper | copper.com | Works inside Gmail | [$23/seat/month](https://www.copper.com/pricing) | $236
 Salesflare | salesflare.com | Fills itself in | [$29/user/month](https://salesflare.com/pricing) | $116
@@ -388,7 +388,7 @@ Close | close.com | Makes calling fast | [$9/month for one user](https://www.clo
 
 And the same bills in order, from low to high:
 
-![Monthly bill for a four-person company: Freshsales $36, Less Annoying CRM $60, monday CRM $68, HubSpot Starter $80, Nutshell $100, Salesforce $100, Salesflare $116, Close $140 plus calls, Capsule $144, Omniscient $164 with 200 leads, and Copper $236](/assets/blog/best-crm-for-small-business/bills.svg)
+![Monthly bill for a four-person company: Freshsales $36, Less Annoying CRM $60, HubSpot Starter $80, monday CRM $85, Nutshell $100, Salesforce $100, Salesflare $116, Close $140 plus calls, Capsule $144, Omniscient $164 with 200 leads, and Copper $236](/assets/blog/best-crm-for-small-business/bills.svg)
 
 Bigin and Pipedrive are missing from the chart because we couldn't read their US prices.
 

@@ -1,12 +1,80 @@
-[{"file":"bills.svg","svgTitle":"Monthly bill for a four-person company","desc":"Freshsales $36, Less Annoying CRM $60, monday CRM $68, HubSpot Starter $80, Nutshell $100, Salesforce $100, Salesflare $116, Close $140 plus calls, Capsule $144, Omniscient $164 with 200 leads, and Copper $236.","type":"bars","label":"Four people, billed yearly","title":"What the coffee company pays a month","rows":[
-{"label":"Freshsales Growth","logo":"freshsales.io","value":36,"display":"$36"},
-{"label":"Less Annoying CRM","logo":"lessannoyingcrm.com","value":60,"display":"$60"},
-{"label":"monday CRM Standard","logo":"monday.com","value":68,"display":"$68"},
-{"label":"HubSpot Starter","logo":"hubspot.com","value":80,"display":"$80"},
-{"label":"Nutshell Growth","logo":"nutshell.com","value":100,"display":"$100"},
-{"label":"Salesforce Starter","logo":"salesforce.com","value":100,"display":"$100"},
-{"label":"Salesflare Growth","logo":"salesflare.com","value":116,"display":"$116"},
-{"label":"Close Essentials","logo":"close.com","value":140,"display":"$140+"},
-{"label":"Capsule Growth","logo":"capsulecrm.com","value":144,"display":"$144"},
-{"label":"Omniscient Basic","logo":"tryomniscient.com","value":164,"display":"$164","hero":true},
-{"label":"Copper Professional","logo":"copper.com","value":236,"display":"$236"}],"foot":"Omniscient includes 200 leads. + means calls and texts are billed on top. Before tax."}]
+[
+ {
+  "file": "bills.svg",
+  "svgTitle": "Monthly bill for a four-person company",
+  "desc": "Freshsales $36, Less Annoying CRM $60, monday CRM $85, HubSpot Starter $80, Nutshell $100, Salesforce $100, Salesflare $116, Close $140 plus calls, Capsule $144, Omniscient $164 with 200 leads, and Copper $236.",
+  "type": "bars",
+  "label": "Four people, billed yearly",
+  "title": "What the coffee company pays a month",
+  "rows": [
+   {
+    "label": "Freshsales Growth",
+    "logo": "freshsales.io",
+    "value": 36,
+    "display": "$36"
+   },
+   {
+    "label": "Less Annoying CRM",
+    "logo": "lessannoyingcrm.com",
+    "value": 60,
+    "display": "$60"
+   },
+   {
+    "label": "HubSpot Starter",
+    "logo": "hubspot.com",
+    "value": 80,
+    "display": "$80"
+   },
+   {
+    "label": "monday CRM Standard",
+    "logo": "monday.com",
+    "value": 85,
+    "display": "$85"
+   },
+   {
+    "label": "Nutshell Growth",
+    "logo": "nutshell.com",
+    "value": 100,
+    "display": "$100"
+   },
+   {
+    "label": "Salesforce Starter",
+    "logo": "salesforce.com",
+    "value": 100,
+    "display": "$100"
+   },
+   {
+    "label": "Salesflare Growth",
+    "logo": "salesflare.com",
+    "value": 116,
+    "display": "$116"
+   },
+   {
+    "label": "Close Essentials",
+    "logo": "close.com",
+    "value": 140,
+    "display": "$140+"
+   },
+   {
+    "label": "Capsule Growth",
+    "logo": "capsulecrm.com",
+    "value": 144,
+    "display": "$144"
+   },
+   {
+    "label": "Omniscient Basic",
+    "logo": "tryomniscient.com",
+    "value": 164,
+    "display": "$164",
+    "hero": true
+   },
+   {
+    "label": "Copper Professional",
+    "logo": "copper.com",
+    "value": 236,
+    "display": "$236"
+   }
+  ],
+  "foot": "Omniscient includes 200 leads. + means calls and texts are billed on top. Before tax. monday CRM is priced for its next pack of seats."
+ }
+]
