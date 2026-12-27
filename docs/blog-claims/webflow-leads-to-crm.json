@@ -1,0 +1,16 @@
+{
+  "evidence_scope": "Webflow integration pages, HubSpot and Pipedrive help pages, tryomniscient.com, all opened December 27, 2026. help.webflow.com could not be opened.",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "hubspot-app", "claim": "HubSpot app in the Webflow marketplace: install steps, maps Webflow forms, basic mapping in lower plans", "status": "supported", "evidence": "https://webflow.com/integrations/hubspot"},
+    {"id": "non-hubspot", "claim": "Non-HubSpot forms: settings path and limits (email field, hidden fields, repeated entries, same cookie)", "status": "supported", "evidence": "https://knowledge.hubspot.com/forms/use-non-hubspot-forms"},
+    {"id": "salesforce", "claim": "Form Connector is a third-party app; keeps entries in Webflow; error notices; Web-to-Lead", "status": "supported", "evidence": "https://webflow.com/integrations/salesforce"},
+    {"id": "zapier", "claim": "New Form Submission trigger, steps, form must be published and have an entry, renamed form, two-step Zaps on the free plan", "status": "supported", "evidence": "https://webflow.com/integrations/zapier"},
+    {"id": "pipedrive", "claim": "No native app; Zapier, Make, n8n, viaSocket; lead must be linked to a person or organization; Code Embed steps; form_submission webhook, signature", "status": "supported", "evidence": "https://webflow.com/integrations/pipedrive"},
+    {"id": "pipedrive-forms", "claim": "Leads > Web Forms > New Web Form; LeadBooster add-on; Share and embed; Copy to clipboard", "status": "supported", "evidence": "https://support.pipedrive.com/en/article/web-forms"},
+    {"id": "attio", "claim": "Attio through Zapier with Create or Update Record matched by email; Fillout forms", "status": "supported", "evidence": "https://webflow.com/integrations/attio"},
+    {"id": "omniscient", "claim": "Workflow starts from a form or webhook, round robin owner, Slack alert, first email from the owner's mailbox", "status": "supported", "evidence": "https://tryomniscient.com/product/workflows/"},
+    {"id": "example", "claim": "Padel court builder, Ana Duarte, 4 courts, nine days, four quote requests, Field 3 and Field 4", "status": "example", "evidence": "Sample business"}
+  ]
+}
