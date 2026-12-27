@@ -1,0 +1,5 @@
+[{"file":"flow.svg","svgTitle":"Who goes first in an AI-first CRM","desc":"The client writes, the CRM suggests, you decide, the team knows.","type":"steps","label":"One email in an AI-first CRM","title":"The software goes first, you go last","cols":4,"prefix":"Step","items":[
+{"icon":"mail","name":"Client writes","text":"Portuguese too, before the trade fair"},
+{"icon":"sparkles","name":"CRM suggests","text":"Two changes and a draft reply"},
+{"icon":"check","name":"You decide","text":"Accept one, correct the date"},
+{"icon":"users","name":"Team knows","text":"It's on the deal, with the quote"}]}]
