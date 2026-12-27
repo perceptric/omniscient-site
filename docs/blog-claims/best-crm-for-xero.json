@@ -1,0 +1,90 @@
+{
+  "evidence_scope": "Xero pages of HubSpot, Capsule, Nutshell and Copper, Zapier pairs for Xero, and the pricing pages of the CRMs, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "hubspot-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "capsule-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 250 contacts. Billed yearly a user a month: Starter $18, Growth $36, Advanced $54, Ultimate $72; monthly $22, $40, $60, $75. 14-day trial, no card. 30,000 contacts on Starter, 60,000 on Growth. Email sync, workflow automations and 5 pipelines from Growth; premium integrations such as Xero and Zendesk from Starter",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/"
+    },
+    {
+      "id": "nutshell-plans",
+      "claim": "Foundation $13 a user billed yearly or $19 monthly, Growth $25 or $32, Pro $42 or $49, Business $59 or $67, Enterprise $79 or $89. 100 open leads on Foundation. Sales automation from Pro. 1,000 marketing contacts cost $25 a month. 14-day trial, no card. Free live support",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "pipedrive-plans",
+      "claim": "14-day trial, no card. Email sync and automations start on Growth (50 automations a company). Leads and deals a seat: 2,500 on Lite, 5,000 on Growth. AI email writing on Premium. LeadBooster included from Premium. No limit on contacts",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "copper-plans",
+      "claim": "Basic $23 a seat billed yearly or $29 monthly, Professional $59 or $69, Business $99 or $134. 2,500 contacts on Basic, 15,000 on Professional. Sales tracking, workflows, bulk email, reports and API start on Professional; email series on Business. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing and https://support.copper.com/en/articles/9533612-working-with-new-pipelines"
+    },
+    {
+      "id": "zoho-plans",
+      "claim": "Free ($0) for up to 3 users and 5,000 records. Cadences and forecasting from Standard. Zoho's AI agents and call transcription from Professional. 10 custom fields a module on Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "hs-x",
+      "claim": "Sync contacts, products, invoices and payments one-way or both ways; all products and plans, with additional subscriptions for some features",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/integrations/connect-hubspot-and-xero-data-sync"
+    },
+    {
+      "id": "cap-x",
+      "claim": "Shows payment due dates, paid status and estimates; add customers to Xero; Capsule is the source for contact data",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/integrations/xero-crm/"
+    },
+    {
+      "id": "nut-x",
+      "claim": "Built-in integration updates contacts with orders; creates a Xero invoice when a lead is won and an estimate when a lead is created",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/integrations/xero"
+    },
+    {
+      "id": "cop-x",
+      "claim": "Xero listed under accounting and invoicing",
+      "status": "supported",
+      "evidence": "https://www.copper.com/integrations"
+    },
+    {
+      "id": "zap-x",
+      "claim": "Pipedrive and Zoho CRM pair with Xero on Zapier",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/xero/integrations/pipedrive and https://zapier.com/apps/xero/integrations/zoho-crm"
+    },
+    {
+      "id": "three",
+      "claim": "3 x $20 = $60; 3 x $18 = $54; 3 x $25 = $75; 3 x $23 = $69; 1 x $39",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example",
+      "claim": "Tom, Fatima, a café with an invoice sixty days late, ten best customers",
+      "status": "example",
+      "evidence": "a wholesaler of three used as the example"
+    }
+  ]
+}
