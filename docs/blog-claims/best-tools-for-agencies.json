@@ -1,0 +1,120 @@
+{
+  "evidence_scope": "Product and pricing pages of Omniscient, Apollo, Calendly, Copper, HighLevel, monday, Slack, Notion, Granola, Grain, Claude, ChatGPT and Zapier, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "apollo-plans",
+      "claim": "Free $0 with no time limit, sending from Gmail only; Basic $49 a seat billed yearly; Professional $79 with AI, call recording and CRM links; everyone on the same plan; unused credits expire; 240M+ (240 million) contacts and 30M+ accounts; agents research, build lists, write outreach, follow up and book meetings, asking at key moments; works inside Claude and ChatGPT",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing, https://www.apollo.io/ and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "calendly-plans",
+      "claim": "Free; Standard $10 a seat a month billed yearly; Teams $16; Enterprise from $15k a year; reminders and confirmations; Notetaker",
+      "status": "supported",
+      "evidence": "https://calendly.com/pricing"
+    },
+    {
+      "id": "copper-plans",
+      "claim": "Basic $23 a seat billed yearly or $29 monthly, Professional $59 or $69, Business $99 or $134. 2,500 contacts on Basic, 15,000 on Professional. Sales tracking, workflows, bulk email, reports and API start on Professional; email series on Business. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing and https://support.copper.com/en/articles/9533612-working-with-new-pipelines"
+    },
+    {
+      "id": "highlevel-plans",
+      "claim": "Starter $97 a month, Unlimited $297, Agency Pro $497, not per person. One conversation stream for SMS, Messenger, Instagram DM, WhatsApp and live chat; social planner. 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.gohighlevel.com/pricing and https://www.gohighlevel.com/"
+    },
+    {
+      "id": "monday-plans",
+      "claim": "Basic $12 a seat billed yearly or $18 monthly, Standard $17 or $25, Pro $28 or $41, seats sold in packs of 3, 5, 10, 15 and up. 1,000 active contacts and deals on Basic, 10,000 on Standard. Sequences and mass email from Pro. 250 automations a month on Standard, 25,000 on Pro. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "slack-plans",
+      "claim": "Free $0; Pro $7.25 a user billed yearly or $8.75 monthly; Business+ $15 or $18 with search and AI; 50% off for 3 months for new teams",
+      "status": "supported",
+      "evidence": "https://slack.com/pricing"
+    },
+    {
+      "id": "notion-plans",
+      "claim": "Free $0; Plus $10 a seat; Business $20 a seat with Notion Agent and 1,500 credits, meeting notes; Custom Agents",
+      "status": "supported",
+      "evidence": "https://www.notion.com/pricing and https://www.notion.com/product/ai"
+    },
+    {
+      "id": "granola-plans",
+      "claim": "Basic $0 with limited meeting history; Business $14 a user a month; Enterprise from $35; bot-free, records device audio; works with any meeting app; startups get 12 months of Business free",
+      "status": "supported",
+      "evidence": "https://www.granola.ai/pricing"
+    },
+    {
+      "id": "grain-plans",
+      "claim": "Free $0; paid seats $19 a month; notes with or without a bot; 14-day trial",
+      "status": "supported",
+      "evidence": "https://grain.com/pricing"
+    },
+    {
+      "id": "claude-plans",
+      "claim": "Free; Pro $17 a month with a yearly payment of $200 or $20 monthly; Max from $100",
+      "status": "supported",
+      "evidence": "https://claude.com/pricing"
+    },
+    {
+      "id": "chatgpt-plans",
+      "claim": "Free with unlimited everyday text messages and limits on tools, may show ads in some countries; Plus $20 a month with higher limits",
+      "status": "supported",
+      "evidence": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus and https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq"
+    },
+    {
+      "id": "zapier-plans",
+      "claim": "Free 100 tasks a month; Professional from $19.99 a month billed yearly with 750 tasks; Team $69 with 2,000 tasks; 10,000+ apps",
+      "status": "supported",
+      "evidence": "https://zapier.com/pricing"
+    },
+    {
+      "id": "cal2",
+      "claim": "Questions on the booking form, reminders; Teams $16",
+      "status": "supported",
+      "evidence": "https://calendly.com/pricing"
+    },
+    {
+      "id": "cop4",
+      "claim": "Closed deals become projects",
+      "status": "supported",
+      "evidence": "https://www.copper.com/"
+    },
+    {
+      "id": "hil2",
+      "claim": "Your own branding for clients on higher plans, not priced per person",
+      "status": "supported",
+      "evidence": "https://www.gohighlevel.com/pricing"
+    },
+    {
+      "id": "ownseat",
+      "claim": "Free seats on Pro for people who don't sell",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "sum",
+      "claim": "2 x $69 = $138; 8 x $7.25 = $58; 8 x $10 = $80; 3 x $20 = $60; $138 + $58 + $80 + $0 + $60 = $336; $336 / 8 = $42",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example",
+      "claim": "13 tools, eight people, five clients, 11 p.m. voice messages, Lena, Synkly at $29, 20 or 2,000 names, forty ideas (40), 35 bad ones, 5 p.m., six o'clock",
+      "status": "example",
+      "evidence": "the example agency"
+    }
+  ]
+}
