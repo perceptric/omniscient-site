@@ -1,0 +1,108 @@
+{
+  "evidence_scope": "salesforge.ai pricing and integration pages, attio.com/apps/salesforge, folk.app/integrations/salesforge, zapier.com app pairs, and the pricing pages of the CRMs, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "hubspot-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "attio-plans",
+      "claim": "Free plan is $0. Free up to 3 users. Plus $40 a month with 1 seat then $35 a seat billed yearly ($50 then $44 monthly), up to 10 seats. Pro $100 with 1 seat then $79 a seat billed yearly ($125 then $99 monthly). Ultra $1,000 with 5 seats. Sequences and call recording start on Pro. 14-day Pro trial. MCP on every plan",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "salesforce-plans",
+      "claim": "Free Suite $0, Starter Suite $25 a user, Pro Suite $100 a user billed yearly, Core $195 a user billed yearly. Forecasting and quotes from Pro Suite. No Flow Builder or API on Starter; API on Pro Suite is an extra $25. 30-day trial",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "folk-plans",
+      "claim": "Standard $24 a user billed yearly or $30 monthly, Premium $48 or $60, Enterprise from $80. 14-day trial, no card. Sequences, deals, API and Zapier start on Premium. Standard shows the last 30 interactions per contact",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "pipedrive-plans",
+      "claim": "14-day trial, no card. Email sync and automations start on Growth (50 automations a company). Leads and deals a seat: 2,500 on Lite, 5,000 on Growth. AI email writing on Premium. LeadBooster included from Premium. No limit on contacts",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 100 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "salesflare-plans",
+      "claim": "Growth $29 a user billed yearly or $39 monthly, Pro $49 or $64, Enterprise $99 or $124 with a minimum of 5 users. Multi-step email workflows from Pro. 30-day trial, no card",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "streak-plans",
+      "claim": "Free plan is $0. Free Gmail tools with no pipelines, Pro $49 a user billed yearly or $59 monthly, Pro+ $69 or $89, Enterprise $129 or $159. Automations and Zapier from Pro+. 20 AI credits a user on Pro, 150 on Pro+. 14-day trial of Pro+",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "sf-hubspot",
+      "claim": "Two-way sync every 15 minutes, activity recorded, reply labels create deals mapped to pipeline stages, list import with field mapping",
+      "status": "supported",
+      "evidence": "https://www.salesforge.ai/integrations/hubspot"
+    },
+    {
+      "id": "sf-attio",
+      "claim": "Import from an Attio list with a tag, sync either or both ways every 15 minutes, optional deletion sync",
+      "status": "supported",
+      "evidence": "https://www.salesforge.ai/integrations/attio"
+    },
+    {
+      "id": "sf-salesforce",
+      "claim": "Import leads with custom fields; labels update Lead Status",
+      "status": "supported",
+      "evidence": "https://www.salesforge.ai/integrations/salesforce"
+    },
+    {
+      "id": "sf-folk",
+      "claim": "Import a folk group into email and LinkedIn sequences with an API key",
+      "status": "supported",
+      "evidence": "https://www.folk.app/integrations/salesforge"
+    },
+    {
+      "id": "sf-pipedrive",
+      "claim": "Import contacts; positive replies create deals through Zapier or webhooks",
+      "status": "supported",
+      "evidence": "https://www.salesforge.ai/integrations/pipedrive"
+    },
+    {
+      "id": "sf-price",
+      "claim": "Pro $48 a month with 5,000 emails; Growth $96 with 50,000 emails; many mailboxes; LinkedIn senders",
+      "status": "supported",
+      "evidence": "https://www.salesforge.ai/pricing"
+    },
+    {
+      "id": "sf-list",
+      "claim": "HubSpot, Salesforce, Attio, folk, Pipedrive and Breakcold listed; Zapier and webhooks",
+      "status": "supported",
+      "evidence": "https://www.salesforge.ai/integrations"
+    },
+    {
+      "id": "zap",
+      "claim": "Salesflare and Streak pair with Salesforge on Zapier",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/salesforge/integrations/salesflare and https://zapier.com/apps/salesforge/integrations/streak"
+    },
+    {
+      "id": "two",
+      "claim": "2 x $100 = $200; 2 x $48 = $96; 2 x $39 = $78; 2 x $29 = $58; 2 x $69 = $138",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    }
+  ]
+}
