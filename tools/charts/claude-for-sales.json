@@ -1,0 +1,6 @@
+[{"file":"five-parts.svg","svgTitle":"The five parts of a Claude setup for sales","desc":"Project knows your business, connectors see what's going on, plugin knows sales, your skill knows how you do it, schedule makes it happen.","type":"steps","label":"One hour of setup","title":"Five parts, in the order to add them","prefix":"Part","hero":4,"items":[
+{"icon":"file","name":"A project","text":"Knows your business"},
+{"icon":"plug","name":"Connectors","text":"See your email, calendar and CRM"},
+{"icon":"layers","name":"The Sales plugin","text":"Knows how sales work is done"},
+{"icon":"pencil","name":"Your own skill","text":"Knows how you do it"},
+{"icon":"clock","name":"A schedule","text":"Makes it happen without you"}]}]
