@@ -1,0 +1,25 @@
+{
+  "evidence_scope": "Definition checked against Cognism's contact management tools guide and Salesforce's contact management page; tryomniscient.com email sync, clean-data and ask-ai pages; the brewery contact is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "Contact management tools help you track and organize contacts and interactions with them",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/contact-management-tools"
+    },
+    {
+      "id": "example",
+      "claim": "January 12; 20 seconds to read; 900 contacts down to 400; up to 50 people in a phone; 200 people; 31 tags",
+      "status": "example",
+      "evidence": "Sample record and advice"
+    },
+    {
+      "id": "omniscient",
+      "claim": "People and conversations are added from inbox and calendar; duplicates merged; ask questions in plain words",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/email-sync/ and https://tryomniscient.com/product/clean-data/ and https://tryomniscient.com/product/ask-ai/"
+    }
+  ]
+}
