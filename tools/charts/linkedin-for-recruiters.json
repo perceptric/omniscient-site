@@ -1,0 +1,5 @@
+[{"file":"where.svg","svgTitle":"Four places a good candidate might be right now","desc":"At a big hospital and tired of nights. Studied in your city and moved away. Commuting an hour each way. In a lab and missing the animals.","type":"cards","label":"Before you touch a filter","title":"Where is a good vet right now?","cols":2,"items":[
+{"icon":"clock","name":"At a big hospital","text":"Two to five years in, tired of nights","tag":"Offer: no nights","hero":true},
+{"icon":"flag","name":"Studied here, moved away","text":"Knows the city, may want it back","tag":"Offer: come home"},
+{"icon":"route","name":"An hour's drive each way","text":"Works near you, lives nearer","tag":"Offer: ten minutes"},
+{"icon":"search","name":"In a lab","text":"Left clinical work and misses it","tag":"Offer: patients"}]}]

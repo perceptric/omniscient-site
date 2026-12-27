@@ -1,0 +1,20 @@
+{
+  "evidence_scope": "LinkedIn Help and business.linkedin.com pages opened on Dec 27, 2026; tryomniscient.com product pages",
+  "checked": "2026-12-27",
+  "claims": [
+    {"id": "lite", "claim": "Recruiter Lite: $0 trial, 20+ filters, 30 InMails, up to 3rd-degree network, best for a few hires a year; Recruiter: 40+ filters, 150 InMails, all members, ATS integration", "status": "supported", "evidence": "https://business.linkedin.com/hire/recruiter-lite"},
+    {"id": "recruiter", "claim": "Recruiter pricing varies by company size and seats; Hiring Assistant is an add-on; RPS+ for staffing firms; 40+ filters", "status": "supported", "evidence": "https://business.linkedin.com/hire/recruiter"},
+    {"id": "freejob", "claim": "One free job at a time, up to 14 days, application limit typically 10 to 30, needs a Page; Jobs, Post a free job; screening questions; rejection settings; #Hiring frame", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a517777"},
+    {"id": "promoted", "claim": "Promoted jobs: budget you set, up to 350 invites, 5 InMails per job, unlimited applicants; hidden from search after the limit; 25 recommended candidates on a free job", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a519737"},
+    {"id": "coworkers", "claim": "LinkedIn notifies coworkers and close connections about a job post", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a517545"},
+    {"id": "spotlights", "claim": "Have company connections and Interested in your company in both; Open to work and Active talent in Recruiter only", "status": "supported", "evidence": "https://www.linkedin.com/help/recruiter/answer/a414283"},
+    {"id": "rate", "claim": "Response rate of at least 13% on 100 or more InMails in 14 days; bulk sending off for two weeks", "status": "supported", "evidence": "https://www.linkedin.com/help/recruiter/answer/a413271"},
+    {"id": "credits", "claim": "150 and 30 credits, more can be bought; to follow up you start a new InMail", "status": "supported", "evidence": "https://www.linkedin.com/help/recruiter/answer/a745199"},
+    {"id": "back", "claim": "Credit back if accepted, declined or answered within 90 days", "status": "supported", "evidence": "https://www.linkedin.com/help/recruiter/answer/a412114"},
+    {"id": "tips", "claim": "Don't paste the job description or link; give a reason to reply", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a547125"},
+    {"id": "hiringpro", "claim": "Hiring Pro drafts posts, sorts applicants, suggests candidates; the hirer is responsible for the decision", "status": "supported", "evidence": "https://business.linkedin.com/hire/hiring-pro"},
+    {"id": "boolean", "claim": "AND, OR, NOT in capitals", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a524335"},
+    {"id": "omniscient", "claim": "Client emails, calls and next steps on one record, for agencies", "status": "supported", "evidence": "https://tryomniscient.com/for/agencies/"},
+    {"id": "example", "claim": "Sandra: nine clinics, four vets and three receptionists, 26 applicants in nine days, 30 InMails, 12 answered, 12 back, 5 talks, 3 interviews, 1 hire; pay of £58,000 to £66,000", "status": "example", "evidence": "Sample recruiter, job and month"}
+  ]
+}
