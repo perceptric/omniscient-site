@@ -1,0 +1,43 @@
+{
+  "evidence_scope": "Definition checked against Salesforce's relationship selling guide; tryomniscient.com omniscience, ask-ai and prospecting pages; the flower supplier is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "Relationship selling prioritizes the connection between buyer and seller over the immediate transaction and builds trust over time",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/relationship-selling/"
+    },
+    {
+      "id": "a",
+      "claim": "Six months x $400 = $2,400; a competitor $30 cheaper",
+      "status": "math",
+      "evidence": "Sample customer A"
+    },
+    {
+      "id": "b",
+      "claim": "48 x $400 = $19,200; 36 x $250 = $9,000; total $28,200",
+      "status": "math",
+      "evidence": "Sample customer B"
+    },
+    {
+      "id": "groups",
+      "claim": "20 + 60 + 120 = 200 customers; 60 / 3 months = 20 emails a month; 120 x 2 = 240 notes a year",
+      "status": "math",
+      "evidence": "Sample contact plan"
+    },
+    {
+      "id": "example",
+      "claim": "By noon and done by 11:30; 90 people with a merge field; 30 customers at the market",
+      "status": "example",
+      "evidence": "Sample details"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Facts from calls and emails kept with dates; ask who has gone quiet; job changes shown",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/omniscience/ and https://tryomniscient.com/product/prospecting/"
+    }
+  ]
+}
