@@ -1,0 +1,16 @@
+{
+  "evidence_scope": "Attio's MCP developer docs, help article, prompt guide and Claude app page; the MCP notes for HubSpot, Close and folk logged in docs/blog-claims/connect-claude-to-crm.json; tryomniscient.com/product/mcp and /pricing",
+  "checked": "2026-12-27",
+  "claims": [
+    {"id": "server", "claim": "Hosted server at https://mcp.attio.com/mcp, OAuth, no API keys, works with Claude, ChatGPT and Cursor; ChatGPT: Apps, search Attio, connect", "status": "supported", "evidence": "https://docs.attio.com/mcp/overview"},
+    {"id": "claude", "claim": "Claude: Customize, Connectors, +, Attio, choose workspace, Confirm access; Claude only sees what you can see", "status": "supported", "evidence": "https://attio.com/apps/claude"},
+    {"id": "plans", "claim": "Available on all plans and for all workspace members; Ask Attio is in the product and needs no setup", "status": "supported", "evidence": "https://attio.com/help/reference/attio-ai/attio-mcp"},
+    {"id": "verify", "claim": "The check question, choosing the workspace at sign-in, an admin may need to enable the connector, asks for approval before most tools by default, Attio MCP doesn't draft or send email, list the options of a field first", "status": "supported", "evidence": "https://attio.com/help/reference/how-to-guides/attio-mcp-prompts-and-best-practices"},
+    {"id": "tools", "claim": "Tool groups in the table; merging makes one new record; deleting a view removes it for everyone and leaves records; SQL isn't on every plan; 25 write requests a second per workspace", "status": "supported", "evidence": "https://docs.attio.com/mcp/overview"},
+    {"id": "hubspot", "claim": "HubSpot connectors for Claude and ChatGPT on every plan, no deleting", "status": "supported", "evidence": "https://knowledge.hubspot.com/integrations/frequently-asked-questions-ai-connectors"},
+    {"id": "close", "claim": "Close scopes: read, write safe, write destructive", "status": "supported", "evidence": "https://help.close.com/docs/mcp-server"},
+    {"id": "folk", "claim": "folk has its own MCP address", "status": "supported", "evidence": "https://www.folk.app/pricing"},
+    {"id": "omniscient", "claim": "MCP on every plan, read only or read and write, owner or admin approves; five tools; Basic from $39 a seat a month billed yearly; 14-day trial; call write-ups and suggestions from Zoom, Meet and Teams", "status": "supported", "evidence": "https://tryomniscient.com/product/mcp/ and https://tryomniscient.com/pricing/"},
+    {"id": "example", "claim": "A seller with around 40 open deals and two colleagues; 10 prompts with more than a month and 60 days", "status": "example", "evidence": "Sample situation for the prompts"}
+  ]
+}

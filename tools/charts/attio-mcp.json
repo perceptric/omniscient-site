@@ -1,0 +1,5 @@
+[{"file":"how-it-works.svg","svgTitle":"How Attio MCP works","desc":"You ask in plain words, the AI app picks a tool, Attio checks your permissions, and the answer or change comes back.","type":"flow","label":"How it works","title":"One question, from chat to CRM","items":[
+{"icon":"chat","name":"You ask","text":"In Claude, ChatGPT or Cursor"},
+{"icon":"wand","name":"AI picks a tool","text":"Search, note, task or update"},
+{"icon":"shield","name":"Attio checks","text":"Only what you may see"},
+{"icon":"check","name":"You get it","text":"An answer, or a change to approve"}],"hero":3}]
