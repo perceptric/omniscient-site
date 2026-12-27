@@ -6,7 +6,7 @@
 //
 // A finished draft is blog/_src/_<slug>.md with `slug: <slug>` in its frontmatter, its pictures in assets/blog/<slug>/
 // and its claim log in docs/blog-claims/<slug>.json. A draft that isn't there, or whose facts were checked more than
-// 14 days ago, waits and the next due post goes instead. Times are UTC.
+// 14 days ago (90 when the log says "prices": false), waits and the next due post goes instead. Times are UTC.
 import { readFileSync, writeFileSync, existsSync, renameSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
@@ -15,6 +15,7 @@ import { join } from "node:path";
 const root = fileURLToPath(new URL("..", import.meta.url));
 const QUEUE = join(root, "docs", "blog-queue.csv");
 const MAX_AGE = 14;
+const MAX_AGE_NO_PRICES = 90; // claim logs with "prices": false: no price or plan limit anywhere in the post
 const now = process.env.BLOG_NOW ? new Date(process.env.BLOG_NOW) : new Date();
 const today = now.toISOString().slice(0, 10);
 
@@ -47,10 +48,10 @@ const log = (slug) => join(root, "docs", "blog-claims", `${slug}.json`);
 function waiting(slug) {
   if (!existsSync(src(`_${slug}`))) return "no draft yet";
   if (!existsSync(log(slug))) return "no claim log";
-  let checked;
-  try { checked = JSON.parse(readFileSync(log(slug), "utf8")).checked; } catch { return "claim log can't be read"; }
+  let checked, prices;
+  try { ({ checked, prices } = JSON.parse(readFileSync(log(slug), "utf8"))); } catch { return "claim log can't be read"; }
   const age = (now - new Date(`${checked}T00:00:00Z`)) / 864e5;
-  if (!(age <= MAX_AGE)) return `facts last checked ${checked}: check them again`;
+  if (!(age <= (prices === false ? MAX_AGE_NO_PRICES : MAX_AGE))) return `facts last checked ${checked}: check them again`;
   return "";
 }
 

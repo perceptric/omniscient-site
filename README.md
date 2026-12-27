@@ -237,7 +237,7 @@ Every image needs alt text, and every SVG a `<title>`.
 | `node tools/blog.mjs --index` | Rebuilds `blog/index.html` only. |
 
 - **What the build checks:** missing pictures or alt text, links to pages that don't exist here (the server would
-  send them to the app), links to posts with no source yet, length outside the type's range, the
+  send them to the app), links to posts with no source yet, the
   `meta_description` length, fewer than 3 pictures, prices left as `check` or empty, a `rating` or `try` line it
   can't read, a rating away from its tool heading, em dashes, exclamation marks and banned words. It prints each one under the post. A post it can't read is skipped, and the rest still build.
 - **Share images:** `og.png` (1200x630) needs Playwright. Without it, posts use the site's default share image.
@@ -252,7 +252,7 @@ Every image needs alt text, and every SVG a `<title>`.
   day: best-CRM lists first, plus one beginner (TOFU) article a day. No "vs" or pricing posts. Put a finished draft in `blog/_src/_<slug>.md` with `slug: <slug>`, its pictures in
   `assets/blog/<slug>/` and its claim log in `docs/blog-claims/`, and `.github/workflows/publish-blog.yml` puts it live
   within about 15 to 30 minutes of its time. Don't commit `blog/<slug>/` for a draft. `node tools/blog-publish.mjs` shows what's
-  due and which drafts are missing. A draft whose facts were checked more than 14 days ago waits. To pause it all, disable
+  due and which drafts are missing. A draft whose facts were checked more than 14 days ago waits (90 days if its claim log says `"prices": false`). The `writer` column splits the unwritten posts between writing sessions. To pause it all, disable
   the "Publish blog" workflow in GitHub Actions.
 - **Removing a post:** delete its `.md`, `blog/<slug>/` and `assets/blog/<slug>/`, add its path to the "Removed pages" redirect in `Caddyfile` (else the server sends it to the app), then run `--all`.
 
