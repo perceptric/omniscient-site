@@ -1,0 +1,4 @@
+[{"file":"speed.svg","svgTitle":"Quotes that became orders, by how fast they were sent","desc":"Same day: 15 of 30, 50 percent. Next day: 10 of 28, 36 percent. Later: 5 of 26, 19 percent.","type":"bars","label":"84 quotes in one quarter","title":"Quotes that became orders, by speed","rows":[
+{"label":"Same day, 30","value":50,"display":"50%","hero":true},
+{"label":"Next day, 28","value":36,"display":"36%"},
+{"label":"Later, 26","value":19,"display":"19%"}],"max":60}]
