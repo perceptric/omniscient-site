@@ -1,0 +1,4 @@
+[{"file":"eight-people.svg","svgTitle":"Twenty for eight people","desc":"Twenty cloud for eight people a month, billed yearly: Pro $72, Organization $152, Enterprise $312.","type":"bars","label":"Team of 8","title":"Twenty's cloud plans, a month","rows":[
+{"label":"Pro","logo":"twenty.com","value":72,"display":"$72","group":1,"hero":true},
+{"label":"Organization","logo":"twenty.com","value":152,"display":"$152","group":1},
+{"label":"Enterprise","logo":"twenty.com","value":312,"display":"$312","group":1}],"foot":"Billed yearly"}]
