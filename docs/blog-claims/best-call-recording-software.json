@@ -1,0 +1,108 @@
+{
+  "evidence_scope": "Product and pricing pages of Gong, Fireflies, Grain, tl;dv, Close, Aircall, JustCall and Dialpad, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "gong-plans",
+      "claim": "No prices on the page; licenses per user plus a platform fee by number of users; captures calls, emails, meetings; agents for pipeline review, coaching, deal risk; forecasting; 5,000+ revenue teams",
+      "status": "supported",
+      "evidence": "https://www.gong.io/pricing and https://www.gong.io/platform"
+    },
+    {
+      "id": "fireflies-plans",
+      "claim": "Free $0; Pro $10 a seat billed yearly or $18 monthly with unlimited transcription; Business $19 or $29 with video recording and unlimited storage; Enterprise $39 yearly",
+      "status": "supported",
+      "evidence": "https://fireflies.ai/pricing"
+    },
+    {
+      "id": "grain-plans",
+      "claim": "Free $0; paid seats $19 a month; notes with or without a bot; 14-day trial",
+      "status": "supported",
+      "evidence": "https://grain.com/pricing"
+    },
+    {
+      "id": "close-plans",
+      "claim": "Solo $9 a month billed yearly or $19 monthly for 1 user, Essentials $35 or $49 a user, Growth $99 or $109, Scale $139 or $149. Calls, texts and numbers billed on top. Workflows and Power Dialer from Growth. Call Assistant $50 a month plus $0.02 a minute. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "aircall-plans",
+      "claim": "Essentials $30 a license billed yearly with recordings and AI transcripts; Professional $50 with Power Dialer and AI summaries; 3 licenses minimum; extra number $6",
+      "status": "supported",
+      "evidence": "https://aircall.io/pricing/"
+    },
+    {
+      "id": "justcall-plans",
+      "claim": "$29 a user a month billed yearly (2 users minimum), $49, $89; Business needs 10 users; calls, texts, transcription, WhatsApp",
+      "status": "supported",
+      "evidence": "https://justcall.io/pricing/"
+    },
+    {
+      "id": "dialpad-plans",
+      "claim": "Connect Standard $15 a user billed yearly, Pro $25; Sell $39, $59, $79 with AI transcripts, recording, CRM integrations; AI transcripts and recaps",
+      "status": "supported",
+      "evidence": "https://www.dialpad.com/pricing/"
+    },
+    {
+      "id": "gon2",
+      "claim": "Captures calls, emails and meetings; agents for coaching, pipeline review; platform fee plus seats",
+      "status": "supported",
+      "evidence": "https://www.gong.io/pricing"
+    },
+    {
+      "id": "fir3",
+      "claim": "Unlimited transcription from Pro, video on Business, search and AskFred, 100+ languages",
+      "status": "supported",
+      "evidence": "https://fireflies.ai/pricing"
+    },
+    {
+      "id": "gr3",
+      "claim": "Clips, with or without a bot",
+      "status": "supported",
+      "evidence": "https://grain.com/pricing"
+    },
+    {
+      "id": "tl3",
+      "claim": "Questions across many meetings, in-person recording, works offline",
+      "status": "supported",
+      "evidence": "https://tldv.io/"
+    },
+    {
+      "id": "ai3",
+      "claim": "Recordings and transcripts on Essentials; summaries and talk-to-listen ratio on Professional; recordings kept up to 1 year",
+      "status": "supported",
+      "evidence": "https://aircall.io/pricing/"
+    },
+    {
+      "id": "jc4",
+      "claim": "Automatic recording, consent rules by state, AI call scoring on higher plans",
+      "status": "supported",
+      "evidence": "https://justcall.io/product/record-phone-calls/"
+    },
+    {
+      "id": "di4",
+      "claim": "Sell $39, $59, $79; live guidance such as \"Talking too fast\"; unlimited US and Canada minutes; 1-year retrieval",
+      "status": "supported",
+      "evidence": "https://www.dialpad.com/pricing/"
+    },
+    {
+      "id": "own",
+      "claim": "Reads Zoom, Google Meet, notetakers and uploads on Pro at $69; doesn't record",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/calls-email-intelligence/"
+    },
+    {
+      "id": "six",
+      "claim": "6 x $19 = $114; 6 x $29 = $174; 6 x $30 = $180; 6 x $35 = $210; 6 x $39 = $234; 1,400 - 3 = 1,397",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example",
+      "claim": "1,400 calls, Biscuit, Martin, 40 seconds, 30 seconds, thirty sellers (30), 20 minutes a week",
+      "status": "example",
+      "evidence": "the example team"
+    }
+  ]
+}
