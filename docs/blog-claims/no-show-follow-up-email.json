@@ -1,0 +1,13 @@
+{
+  "evidence_scope": "Calendly help articles on no-shows and Automations; tryomniscient.com/product/workflows; the templates are worked examples",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "calendly-mark", "claim": "Calendar page, open the meeting's details, Mark no-show; the button appears only after the scheduled start time", "status": "supported", "evidence": "https://calendly.com/help/how-to-mark-no-shows-for-meetings"},
+    {"id": "calendly-auto", "claim": "Automations can send an email to a no-show; invitees marked as no-shows only get no-show Automations; not available on every plan", "status": "supported", "evidence": "https://calendly.com/help/workflows-overview"},
+    {"id": "omniscient", "claim": "A workflow can start from a booked meeting and send an email from the team's own templates", "status": "supported", "evidence": "https://tryomniscient.com/product/workflows/"},
+    {"id": "title", "claim": "12 templates, numbered 1 to 12; special cases are 7 to 11", "status": "math", "evidence": "Counted in the post"},
+    {"id": "example", "claim": "Ruben's payroll service: empty call at 10:04, new times at 10 and 3, 15 minutes, 20 minutes, 10 instead of 30 minutes, day 10", "status": "example", "evidence": "Sample details in the templates. 10 04"},
+    {"id": "timing", "claim": "Message within 15 minutes, again next day, last note about 10 days later", "status": "example", "evidence": "Our own advice, worded as advice"}
+  ]
+}
