@@ -1,0 +1,17 @@
+{
+  "evidence_scope": "Google Contacts help articles, tryomniscient.com product pages",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "delegate", "claim": "Settings > Delegate access > Invite delegate > Send, up to 25 names; Workspace, same domain, admin must turn on contact sharing, computer only; what delegates can and can't do; older delegates may have lost access; found under Delegated contacts", "status": "supported", "evidence": "https://support.google.com/contacts/answer/2590392"},
+    {"id": "export", "claim": "Select contacts, More actions > Export, Google CSV", "status": "supported", "evidence": "https://support.google.com/contacts/answer/7199294"},
+    {"id": "import", "claim": "Import > Select file > Import, CSV or vCard", "status": "supported", "evidence": "https://support.google.com/contacts/answer/15147365"},
+    {"id": "phone", "claim": "Android: contact, Contact settings, Share contact", "status": "supported", "evidence": "https://support.google.com/contacts/answer/30970?hl=en&co=GENIE.Platform%3DAndroid"},
+    {"id": "own", "claim": "Your info > Share sends a VCF file", "status": "supported", "evidence": "https://support.google.com/contacts/answer/17214226"},
+    {"id": "merge", "claim": "Menu > Merge & fix", "status": "supported", "evidence": "https://support.google.com/contacts/answer/7078226"},
+    {"id": "undo", "claim": "Settings > Undo changes, past 30 days, contacts added after that time won't show", "status": "supported", "evidence": "https://support.google.com/contacts/answer/7280886"},
+    {"id": "other", "claim": "People you email are kept in Other contacts", "status": "supported", "evidence": "https://support.google.com/contacts/answer/1069522"},
+    {"id": "omniscient", "claim": "Gmail sync puts people and emails on shared records, duplicates merge, three sharing levels for an inbox, made for B2B teams", "status": "supported", "evidence": "https://tryomniscient.com/product/email-sync/ and https://tryomniscient.com/product/whatsapp/ (What the team sees)"},
+    {"id": "example", "claim": "An architecture studio of four with 900 contacts, six for the engineer, fifteen years, one roofer; 'three requests'; ten minutes of tidying", "status": "example", "evidence": "Sample business"}
+  ]
+}
