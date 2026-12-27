@@ -1,0 +1,31 @@
+{
+  "evidence_scope": "Craft advice, templates and a worked example; Omniscient product and pricing pages",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "c1",
+      "claim": "University with 85 rooms, six people in the room, one talks for 40 minutes, 12 rooms in the new library, Jun 4, Jun 9 at 10:00, free until 2:30, manager for the first 15 minutes",
+      "status": "example",
+      "evidence": "Sample situation worded as 'say you sell'"
+    },
+    {
+      "id": "omniscient-notes",
+      "claim": "Omniscient writes notes with a summary, action items and buyer quotes from Zoom, Google Meet and Teams calls and saves them on the deal",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "omniscient-brief",
+      "claim": "Omniscient writes a one-page brief before each customer meeting: who's coming, what they said last time, what's still open",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "omniscient-nobot",
+      "claim": "Omniscient reads the transcripts Google Meet, Zoom and Teams already create, with no bot in the call; works with Fireflies, Fathom, Otter, tl;dv and Read.ai; an uploaded recording becomes notes and next steps",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    }
+  ]
+}
