@@ -1,0 +1,25 @@
+{
+  "evidence_scope": "15 contact pages opened in a browser on December 27, 2026; tryomniscient.com product pages",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "count", "claim": "15 pages opened on December 27, 2026", "status": "supported", "evidence": "The 15 page addresses below, opened in a browser that day, from https://www.notion.com/contact-sales to https://www.zoominfo.com/about/contact"},
+    {"id": "notion", "claim": "One question, 'What's your work email?', and Next", "status": "supported", "evidence": "https://www.notion.com/contact-sales"},
+    {"id": "cursor", "claim": "Work email, 'What can we help you with?', Continue; Patrick Collison quote; logos; banner saying Cursor is now Grok Build", "status": "supported", "evidence": "https://cursor.com/contact-sales"},
+    {"id": "close", "claim": "Work email and number of users as buttons from Just me to 200+; free trial line", "status": "supported", "evidence": "https://close.com/demo"},
+    {"id": "zendesk", "claim": "5 fields, phone with hours, closed December 24, 2026 to January 1, 2027, 'shortly'", "status": "supported", "evidence": "https://www.zendesk.com/contact/"},
+    {"id": "calendly", "claim": "5 fields, optional message, text about an expert", "status": "supported", "evidence": "https://calendly.com/contact"},
+    {"id": "lemlist", "claim": "6 fields: first name, last name, email, number of people, language, note; quote; headline and promise; free trial button", "status": "supported", "evidence": "https://www.lemlist.com/contact-sales"},
+    {"id": "claude", "claim": "Quick results and complex needs; Enterprise by card; chat; sales supports complex deals like 500+ seats and BAAs", "status": "supported", "evidence": "https://claude.com/contact-sales"},
+    {"id": "workspace", "claim": "Three choices before the form, chat, support", "status": "supported", "evidence": "https://workspace.google.com/contact/"},
+    {"id": "brevo", "claim": "Four cards with buttons, Enterprise plan line", "status": "supported", "evidence": "https://www.brevo.com/contact/"},
+    {"id": "hubspot", "claim": "Two cards, phone for sales, button for support, quoted line", "status": "supported", "evidence": "https://www.hubspot.com/company/contact"},
+    {"id": "docusign", "claim": "Call us now, Not an enterprise?, Need product help?, customer result", "status": "supported", "evidence": "https://www.docusign.com/contact-sales"},
+    {"id": "airtable", "claim": "9 fields, all marked required; customer results; JetBlue from weeks to minutes; Help Center", "status": "supported", "evidence": "https://www.airtable.com/contact-sales"},
+    {"id": "slack", "claim": "About 10 fields; four options in the help menu; phone; schedule a demo; 'Your meeting has been booked' confirmation text", "status": "supported", "evidence": "https://slack.com/contact-sales"},
+    {"id": "zapier", "claim": "11 fields, step 1 of 2, the two automation questions and their options", "status": "supported", "evidence": "https://zapier.com/l/contact-sales"},
+    {"id": "zoominfo", "claim": "Menu set to 'I want to talk to sales', name, email, phone, job title (5 fields with the menu), phone number in the first line, Remove my profile link", "status": "supported", "evidence": "https://www.zoominfo.com/about/contact"},
+    {"id": "omniscient", "claim": "A form can start a workflow with round robin owner, Slack alert and first email from the owner's mailbox; stops on reply", "status": "supported", "evidence": "https://tryomniscient.com/product/workflows/ and https://tryomniscient.com/product/outreach/"},
+    {"id": "example", "claim": "Booking software for climbing gyms, a 20-minute call with Nadia; 30 seats, 20 people, four requests a month, ten minutes, 2021", "status": "example", "evidence": "Sample business and page text"}
+  ]
+}
