@@ -1,0 +1,61 @@
+{
+  "evidence_scope": "Definition checked against Cognism's sales terms; tryomniscient.com/product/meetings; the elevator service company is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "Sales forecasting predicts future sales revenue and which deals will close",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/sales-terms"
+    },
+    {
+      "id": "lastyear",
+      "claim": "$150,000 x 1.10 = $165,000, 10% ahead",
+      "status": "math",
+      "evidence": "Sample numbers for an elevator service company"
+    },
+    {
+      "id": "weighted",
+      "claim": "12, 9 and 5 deals = 26; $120,000 x 20% = $24,000; $90,000 x 40% = $36,000; $60,000 x 75% = $45,000; total $270,000 and $105,000",
+      "status": "math",
+      "evidence": "Sums of the rows"
+    },
+    {
+      "id": "groups",
+      "claim": "$60,000 + $55,000 = $115,000; + $155,000 = $270,000",
+      "status": "math",
+      "evidence": "Same 26 deals in three groups"
+    },
+    {
+      "id": "top",
+      "claim": "30 inquiries x 20% = 6 x $9,000 = $54,000 a month; x 3 = $162,000",
+      "status": "math",
+      "evidence": "Sample numbers"
+    },
+    {
+      "id": "gap",
+      "claim": "$165,000 or $162,000 against $105,000 leaves about $60,000 to find; sensible number $160,000",
+      "status": "math",
+      "evidence": "$162,000 - $105,000 = $57,000"
+    },
+    {
+      "id": "error",
+      "claim": "$160,000 - $136,000 = $24,000; / $160,000 = 15%",
+      "status": "math",
+      "evidence": "Sample result"
+    },
+    {
+      "id": "dates",
+      "claim": "A board meeting on the 14th; a deal at $18,000; the next 30 days",
+      "status": "example",
+      "evidence": "Sample details"
+    },
+    {
+      "id": "omniscient",
+      "claim": "After a call it suggests amount, stage and next step for approval, with quotes",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    }
+  ]
+}
