@@ -1,0 +1,49 @@
+{
+  "evidence_scope": "Definition checked against Cognism's data decay guide; the 22.5% figure read on HubSpot's own page; tryomniscient.com clean-data and prospecting pages; the list and call sums are worked examples",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "Data decay is the gradual erosion of data accuracy over time as people change roles and companies change",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/data-decay"
+    },
+    {
+      "id": "rate",
+      "claim": "Email marketing databases naturally degrade by about 22.5% every year; MarketingSherpa research shows 2.1% per month",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/database-decay"
+    },
+    {
+      "id": "drawer",
+      "claim": "1,000 x 0.979 to the power 6 = 880; to 12 = 775; to 24 = 601",
+      "status": "math",
+      "evidence": "0.979^6 = 0.8804; ^12 = 0.7752; ^24 = 0.6009"
+    },
+    {
+      "id": "calls",
+      "claim": "One in five of 40 calls = 8; x 3 minutes = 24 minutes; x 220 days = 5,280 minutes = 88 hours",
+      "status": "math",
+      "evidence": "Sample salesperson"
+    },
+    {
+      "id": "check",
+      "claim": "11 of 50 = 22%; 22% of 1,000 = 220",
+      "status": "math",
+      "evidence": "Sample check"
+    },
+    {
+      "id": "date",
+      "claim": "\"Checked on January 14\"",
+      "status": "example",
+      "evidence": "Sample note"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Fills in missing details, merges duplicates with undo; job changes shown",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/clean-data/ and https://tryomniscient.com/product/prospecting/"
+    }
+  ]
+}
