@@ -1,0 +1,31 @@
+{
+  "evidence_scope": "Definition and common objections checked against Cognism's objection guides; tryomniscient.com ask-ai and meetings pages; the cleaning robot seller is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "Objection handling is when a salesperson addresses a prospect's concerns so the sale can move forward; common objections are need, trust, budget and authority",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/objection-handling and https://www.cognism.com/blog/sales-objections"
+    },
+    {
+      "id": "floor",
+      "claim": "2 hours x $20 = $40 a night; x 30 nights = $1,200 a month, against $700",
+      "status": "math",
+      "evidence": "Sample sum"
+    },
+    {
+      "id": "lost",
+      "claim": "18 / 30 = 60%",
+      "status": "math",
+      "evidence": "Sample count of lost deals"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Ask across calls and get quotes; a brief before meetings",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/product/meetings/"
+    }
+  ]
+}
