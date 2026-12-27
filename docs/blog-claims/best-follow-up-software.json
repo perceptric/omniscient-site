@@ -1,0 +1,84 @@
+{
+  "evidence_scope": "Product and pricing pages of Gmail, Mixmax, Streak, Less Annoying CRM, Salesflare, HubSpot, Close and Omniscient, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "lacrm-plans",
+      "claim": "One plan: $15 a user a month plus tax. 30-day trial, no card. Free phone and email support. HIPAA-compliant with a BAA",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/pricing"
+    },
+    {
+      "id": "streak-plans",
+      "claim": "Free plan is $0. Free Gmail tools with no pipelines, Pro $49 a user billed yearly or $59 monthly, Pro+ $69 or $89, Enterprise $129 or $159. Automations and Zapier from Pro+. 20 AI credits a user on Pro, 150 on Pro+. 14-day trial of Pro+",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "mixmax-plans",
+      "claim": "Free for 50 recipients a month; $29 a user for 100, $89 for 1,500, $129 for 3,000, billed yearly; all features on every paid plan; 14-day trial; Gmail",
+      "status": "supported",
+      "evidence": "https://www.mixmax.com/pricing"
+    },
+    {
+      "id": "salesflare-plans",
+      "claim": "Growth $29 a user billed yearly or $39 monthly, Pro $49 or $64, Enterprise $99 or $124 with a minimum of 5 users. Multi-step email workflows from Pro. 30-day trial, no card",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "hubspot-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "close-plans",
+      "claim": "Solo $9 a month billed yearly or $19 monthly for 1 user, Essentials $35 or $49 a user, Growth $99 or $109, Scale $139 or $149. Calls, texts and numbers billed on top. Workflows and Power Dialer from Growth. Call Assistant $50 a month plus $0.02 a minute. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "gm",
+      "claim": "Snooze brings an email back to the top of the inbox at the chosen time",
+      "status": "supported",
+      "evidence": "https://support.google.com/mail/answer/7622010"
+    },
+    {
+      "id": "lac2",
+      "claim": "A daily email with who to touch base with; $15 a user, one plan",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/"
+    },
+    {
+      "id": "str2",
+      "claim": "Email and link tracking and 50 mail merges a day free",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "sf3",
+      "claim": "Automated reminders, who to follow up next",
+      "status": "supported",
+      "evidence": "https://salesflare.com/"
+    },
+    {
+      "id": "own",
+      "claim": "Drafts from emails and call notes, stops on reply, returns on a date",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/outreach/"
+    },
+    {
+      "id": "example",
+      "claim": "Karen's fence, ten quotes a week, day 3, day 10 and day 21, 20 cm, the 12th",
+      "status": "example",
+      "evidence": "the example quote"
+    }
+  ]
+}
