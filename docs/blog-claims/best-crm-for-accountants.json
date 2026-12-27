@@ -1,0 +1,84 @@
+{
+  "evidence_scope": "Vendors' pricing and product pages, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "capsule",
+      "claim": "Free at $0 for two users with 250 contacts and one pipeline; Starter $18 with 30,000 contacts, templates and a shared mailbox; Growth $36 with 60,000 contacts, 5 pipelines, 5 project boards, automations, email sync and AI summaries; Xero and QuickBooks; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Basic $39, Pro $69 and Enterprise $339 a seat a month yearly; leads $0.04, $0.03 and $0.02; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Basic; call notes, briefs, follow-up drafts, deal updates, forecast, skills and free seats for non-sellers on Pro; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 100 leads, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "zoho",
+      "claim": "Free at $0 for three users with 5,000 records, web forms, workflows and 50 emails a user a day; no inbox connection on the free plan; US paid prices don't load",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/free-crm.html"
+    },
+    {
+      "id": "lacrm",
+      "claim": "One plan at $15 a user plus tax; 30-day trial with no card; free phone and email support; best under 50,000 contacts and companies; daily agenda email; Google or Outlook",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/pricing"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional from $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales"
+    },
+    {
+      "id": "monday",
+      "claim": "Basic $12 with 1,000 contacts and deals; Standard $17 with two-way email and 250 automations a month; Pro $28 with sequences and 25,000 automations; three users minimum; free viewers; 24/7 support; 14-day trial, no free plan",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "nimble",
+      "claim": "One plan at $29.90 a user a month yearly with 25,000 contacts, Microsoft 365 and Google Workspace, Gmail and Outlook add-ins, sequences and MCP; email marketing from $15 a month more; web forms and chat $12",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/"
+    },
+    {
+      "id": "copper",
+      "claim": "Basic $23 with 2,500 contacts and no won or lost tracking; Professional $59 with 15,000 contacts, automation and reports; Business $99 with email series and unlimited contacts; works inside Gmail and Google Calendar; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "nutshell",
+      "claim": "Foundation $13 with 100 open leads; Growth $25; Pro $42 with sales automation and meeting scheduler; Business $59; Enterprise $79; free onboarding, migration and live support; unlimited contacts; web chat, forms and landing pages on every plan; email marketing from $25 a month for 1,000 contacts; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "math",
+      "claim": "Six people: monday 6 x 12 = $72, Standard 6 x 17 = $102; Nutshell 6 x 13 = $78, Growth 6 x 25 = $150; LACRM 6 x 15 = $90; Capsule 6 x 18 = $108, Growth 6 x 36 = $216; HubSpot 6 x 20 = $120; Nimble 6 x 29.90 = $179.40, about $179; Omniscient 6 x 39 = $234; Copper Basic 6 x 23 = $138, Professional 6 x 59 = $354",
+      "status": "math",
+      "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "nut-qb",
+      "claim": "Nutshell connects to QuickBooks through its App Marketplace",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/integrations/calendly"
+    },
+    {
+      "id": "example",
+      "claim": "The firm of six with 80 clients, 31 missing, 200 emails, December 9 and January 20 are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 9 tools",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md"
+    }
+  ]
+}
