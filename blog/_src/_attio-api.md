@@ -91,7 +91,7 @@ curl -X PUT \
     "data": {
       "values": {
         "email_addresses": ["ines@hotelmarlin.com"],
-        "name": "Ines Duarte",
+        "name": "Duarte, Ines",
         "company": [{
           "target_object": "companies",
           "domains": [{ "domain": "hotelmarlin.com" }]
@@ -128,6 +128,8 @@ If you have the Ultra plan, 5 and 6 get easier, because you can send the API a S
 ## The Mistakes That Cost a Day
 
 **Creating instead of matching.** There are two ways to add a record. `POST` always makes a new one, or complains. `PUT` with a matching attribute updates or creates. Use `POST` in a loop and forget the domain, and on Monday you have 400 Hotel Marlins.
+
+**Writing names the friendly way.** Attio reads a name as "Last, First". Send "Ines Duarte" without the comma and it files the whole thing under her first name. Then your lovely email starts "Hi Ines Duarte".
 
 **Expecting deals to match by themselves.** Companies have domains and people have emails. A deal has nothing unique by default. Attio suggests adding your own field, such as the quote number, and matching on that. Do it before the first import, not after.
 
