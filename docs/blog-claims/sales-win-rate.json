@@ -1,0 +1,49 @@
+{
+  "evidence_scope": "Craft advice and a worked example; Omniscient product and pricing pages",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "c1",
+      "claim": "Fire alarm maintenance company: 80 finished deals, 20 won, 60 lost (26 no decision, 22 competitor, 12 not a fit); sources 16/9, 18/6, 12/2, 34/3; 9 hours a tender and 5 a referral; 12% of the value; 10 deals a quarter; aim for 30 referrals; at 40% 14 more; 50 finished deals a year; 30-minute review; a 20-minute job",
+      "status": "example",
+      "evidence": "Sample situation worded as 'say you sell'"
+    },
+    {
+      "id": "c2",
+      "claim": "20/80 = 25%; 9/16 = 56%; 6/18 = 33%; 2/12 = 17%; 3/34 = 9%; 16+18+12+34 = 80; 9+6+2+3 = 20; 26+22+12 = 60",
+      "status": "math",
+      "evidence": "sums"
+    },
+    {
+      "id": "c3",
+      "claim": "34 x 9 = 306 hours, 306/3 = 102 a win; 16 x 5 = 80, 80/9 = about 9; one win in 10 deals is 10 points",
+      "status": "math",
+      "evidence": "sums"
+    },
+    {
+      "id": "c4",
+      "claim": "34 - 12 = 22 fewer tenders; 80 - 22 = 58; 20/58 = 34%; 12 x 9 = 108; 306 - 108 = 198 hours, about five 40-hour weeks; 14 x 40% = 5.6",
+      "status": "math",
+      "evidence": "sums"
+    },
+    {
+      "id": "omniscient-ask",
+      "claim": "You can ask Omniscient about any deal or account in plain words, get a list of deals, and see the quote and date behind an answer",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/"
+    },
+    {
+      "id": "omniscient-timeline",
+      "claim": "Emails, meetings, calls and WhatsApp chats land on the account's timeline",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/calls-email-intelligence/"
+    },
+    {
+      "id": "omniscient-reports",
+      "claim": "Reports and charts from a question",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    }
+  ]
+}

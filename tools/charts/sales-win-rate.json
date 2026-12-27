@@ -1,0 +1,5 @@
+[{"file":"by-source.svg","type":"bars","label":"Fire alarm maintenance, last year","title":"Win rate by where the deal came from","desc":"Referrals: 56%, 9 of 16. Website: 33%, 6 of 18. Cold outreach: 17%, 2 of 12. Tenders: 9%, 3 of 34.","max":100,"rows":[
+{"label":"Referral (9 of 16)","value":56,"display":"56%","hero":true},
+{"label":"Website (6 of 18)","value":33,"display":"33%"},
+{"label":"Cold outreach (2 of 12)","value":17,"display":"17%"},
+{"label":"Tenders (3 of 34)","value":9,"display":"9%"}]}]
