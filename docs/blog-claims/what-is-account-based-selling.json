@@ -1,0 +1,31 @@
+{
+  "evidence_scope": "Definition checked against Cognism's account based selling guide; tryomniscient.com/product/omniscience; the energy monitoring account plan and sums are worked examples",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "Account based selling targets high-value accounts by engaging the key decision-makers within them",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/the-modern-guide-to-account-based-selling"
+    },
+    {
+      "id": "cost",
+      "claim": "40 hours x $60 = $2,400 per company; at one in five wins, 5 x $2,400 = $12,000 per customer; $12,000 / $3,000 = four years; against $90,000 a year",
+      "status": "math",
+      "evidence": "Sample numbers, worded as 'say'"
+    },
+    {
+      "id": "example",
+      "claim": "A list of 20 companies, a 20-minute weekly meeting",
+      "status": "example",
+      "evidence": "Suggested sizes"
+    },
+    {
+      "id": "omniscient-people",
+      "claim": "Omniscience links people, companies and deals, shows champions and decision makers and when a finance contact is missing",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/omniscience/"
+    }
+  ]
+}
