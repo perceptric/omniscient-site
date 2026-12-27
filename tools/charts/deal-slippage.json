@@ -1,0 +1,10 @@
+[{"file":"twenty-deals.svg","type":"bars","label":"Racking company, one quarter","title":"Where the 20 deals due by December 31 ended up","desc":"Won: 8 deals. Lost: 5 deals. Slipped into the next quarter: 7 deals, which is 35%.","rows":[
+{"label":"Won","value":8,"display":"8 deals"},
+{"label":"Lost","value":5,"display":"5 deals"},
+{"label":"Slipped to next quarter","value":7,"display":"7 deals","hero":true}]},
+{"file":"warning-signs.svg","type":"cards","label":"Early warning","title":"Five signs a deal is about to slip","desc":"No next meeting is booked. Replies get slower. You only talk to one person. They missed a small promise. The date has moved before.","cols":2,"items":[
+{"icon":"calendar","name":"No next meeting","text":"The last call ended with \"let's talk soon\""},
+{"icon":"clock","name":"Slower replies","text":"Hours became days"},
+{"icon":"user","name":"Only one contact","text":"You've never met the person who signs"},
+{"icon":"flag","name":"A missed small promise","text":"The floor plan was due on Tuesday","hero":true},
+{"icon":"refresh","name":"The date moved before","text":"Once is life, three times is a pattern"}]}]

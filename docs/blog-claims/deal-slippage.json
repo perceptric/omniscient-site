@@ -1,0 +1,55 @@
+{
+  "evidence_scope": "HubSpot and Pipedrive help pages read on Dec 27, 2026; Omniscient product pages; a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "c1",
+      "claim": "Racking seller: average order $30,000, 20 deals due by December 31 on October 1; 8 won, 5 lost, 7 slipped; dates Oct 2, 9, 14, 16, Nov 13, 20, December 29; quotes such as the 24th, 31st, 10th, 12th, 40th; 25 minutes into a call",
+      "status": "example",
+      "evidence": "Sample situation worded as 'say you sell'"
+    },
+    {
+      "id": "c2",
+      "claim": "7/20 = 35%; 7 x $30,000 = $210,000; 8 + 5 + 7 = 20; 3 + 2 + 1 + 1 = 7 reasons",
+      "status": "math",
+      "evidence": "sums"
+    },
+    {
+      "id": "c3",
+      "claim": "HubSpot has a deal push rate report by owner, team or deal stage",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/reports/create-sales-reports-in-the-sales-analytics-suite"
+    },
+    {
+      "id": "c4",
+      "claim": "HubSpot sales workspace has preset views Stalled Deals and Stale Close Date (close date before today)",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/prospecting/create-and-manage-deals-in-the-sales-workspace"
+    },
+    {
+      "id": "c5",
+      "claim": "Pipedrive: set idle days per stage; a rotten deal shows red on the tile in pipeline view",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/the-rotting-feature"
+    },
+    {
+      "id": "c6",
+      "claim": "Omniscient has no ready-made slippage report listed on its pages",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omniscient-suggest",
+      "claim": "Omniscient suggests stage, amount and next step changes after a call or email with the buyer's words beside each one, and you accept or skip",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "omniscient-ask",
+      "claim": "You can ask Omniscient about any deal or account in plain words, get a list of deals, and see the quote and date behind an answer",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/"
+    }
+  ]
+}
