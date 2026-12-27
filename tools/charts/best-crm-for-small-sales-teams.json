@@ -1,0 +1,68 @@
+[
+ {
+  "file": "follow-up.svg",
+  "svgTitle": "Monthly cost of automated follow-up for five sellers",
+  "desc": "monday CRM Pro $140; Freshsales Pro $195; Omniscient Basic $207; Nutshell Pro $210; folk Premium $240; Salesflare Pro $245; Attio Pro $416; Close Growth $495+; HubSpot Professional $500.",
+  "type": "bars",
+  "label": "Five sellers, billed yearly",
+  "title": "What automated follow-up costs a month",
+  "rows": [
+   {
+    "label": "monday CRM Pro",
+    "logo": "monday.com",
+    "value": 140.0,
+    "display": "$140"
+   },
+   {
+    "label": "Freshsales Pro",
+    "logo": "freshsales.io",
+    "value": 195.0,
+    "display": "$195"
+   },
+   {
+    "label": "Omniscient Basic",
+    "logo": "tryomniscient.com",
+    "value": 207.0,
+    "display": "$207",
+    "hero": true
+   },
+   {
+    "label": "Nutshell Pro",
+    "logo": "nutshell.com",
+    "value": 210.0,
+    "display": "$210"
+   },
+   {
+    "label": "folk Premium",
+    "logo": "folk.app",
+    "value": 240.0,
+    "display": "$240"
+   },
+   {
+    "label": "Salesflare Pro",
+    "logo": "salesflare.com",
+    "value": 245.0,
+    "display": "$245"
+   },
+   {
+    "label": "Attio Pro",
+    "logo": "attio.com",
+    "value": 416.0,
+    "display": "$416"
+   },
+   {
+    "label": "Close Growth",
+    "logo": "close.com",
+    "value": 495.0,
+    "display": "$495+"
+   },
+   {
+    "label": "HubSpot Professional",
+    "logo": "hubspot.com",
+    "value": 500.0,
+    "display": "$500"
+   }
+  ],
+  "foot": "Omniscient includes 300 leads. + means calls and texts are billed on top. HubSpot also has a $1,500 setup fee."
+ }
+]
