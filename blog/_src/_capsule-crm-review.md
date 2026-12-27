@@ -56,9 +56,9 @@ Capsule connects to Xero, QuickBooks, FreeAgent and FreshBooks, along with Slack
 
 Here's the thing I'd want a friend to tell me.
 
-On Free and Starter, emails don't file themselves. You get a private "drop box" address, and you BCC it when you write to a client or forward their mail to it. It works. It also relies on five people remembering, every time, on a busy Thursday.
+On Free and Starter, somebody has to tell Capsule about each conversation. There's an add-on for Gmail and one for Outlook on Microsoft 365. You open the email, press a button, and Capsule keeps every later message in that conversation. Or you BCC a private "drop box" address. Both work. They also rely on five people remembering, for every new conversation, on a busy Thursday.
 
-**Email Sync**, which files them for you, starts on Growth. Even there, it isn't one big switch. Each person connects their own mailbox, and then you turn syncing on **contact by contact**. When you do, you can pull in the old emails with that person too.
+**Email Sync**, which files everything you exchange with a person, starts on Growth. Even there, it isn't one big switch. Each person connects their own mailbox, and then you turn syncing on **contact by contact**. When you do, you can pull in the old emails with that person too.
 
 There's a nice side to this. Nobody's chat with their sister ends up in the CRM. The less nice side is that a brand new client isn't synced until somebody remembers to flip the switch. Capsule softens that with a "Send and Sync" button, which turns it on as you send the first email.
 
@@ -91,11 +91,11 @@ For the studio's five people, billed yearly:
 
 | Plan | Per month | What decides it |
 |---|---|---|
-| Starter | $90 | One pipeline, 30,000 contacts, email filed by hand |
+| Starter | $90 | One pipeline, 30,000 contacts, email saved one conversation at a time |
 | Growth | $180 | Email Sync, automations, five pipelines, the AI, dashboards |
 | Advanced | $270 | Growth with higher limits |
 
-The gap between Starter and Growth is $90 a month, or $1,080 a year. That's the actual decision. If your team already lives by the BCC habit and you run one simple pipeline, Starter is a fair price for a tidy CRM. If "did anyone reply to the dentist?" is a sentence you hear weekly, get Growth.
+The gap between Starter and Growth is $90 a month, or $1,080 a year. That's the actual decision. If your team is good at pressing the button and you run one simple pipeline, Starter is a fair price for a tidy CRM. If "did anyone reply to the dentist?" is a sentence you hear weekly, get Growth.
 
 You can't mix. The plan covers the whole account, so you can't put two people on Growth and leave three on Starter.
 
@@ -142,7 +142,7 @@ If your sales problem is "we keep dropping the ball", Capsule will fix a good pa
 Q: Is Capsule CRM free?
 A: There's a free plan for up to 2 users and 250 contacts, with one sales pipeline and five custom fields. It has no time limit. Paid plans start at $18 per user a month billed yearly, or $22 billed monthly.
 Q: Does Capsule sync with Gmail and Outlook?
-A: Yes, on Growth and above. Each user connects a mailbox and turns on Email Sync for each contact. On Free and Starter you store emails by copying in or forwarding to a private Capsule address.
+A: Yes, on Growth and above. Each user connects a mailbox and turns on Email Sync for each contact. On Free and Starter you save a conversation with the Gmail or Outlook add-on, or by copying in a private Capsule address.
 Q: Does Capsule have project management?
 A: Yes. You get project boards with stages, tasks and emails linked to the client. Growth includes five boards, and automations can create a project when a deal is won.
 Q: Can I use Capsule with ChatGPT or Claude?
