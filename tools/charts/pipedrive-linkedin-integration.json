@@ -1,0 +1,5 @@
+[{"file":"by-hand.svg","svgTitle":"Logging a LinkedIn contact in Pipedrive by hand","desc":"Add the lead, paste the profile link, note what they said, and set the next activity.","type":"flow","label":"About a minute per person","title":"From a LinkedIn reply to a dated next step","items":[
+{"icon":"user","name":"Add the lead","text":"Person and company, in Leads Inbox"},
+{"icon":"link","name":"Paste the link","text":"Profile, and where they came from"},
+{"icon":"chat","name":"Note their words","text":"One line, copied as they wrote it"},
+{"icon":"calendar","name":"Set the activity","text":"What you'll do, and on which day"}],"hero":3}]
