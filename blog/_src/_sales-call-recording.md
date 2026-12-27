@@ -92,7 +92,7 @@ It depends on one thing: is it a video meeting or a phone call?
 ```graphic
 kind: rows
 # How do you talk to buyers?
-Mostly video meetings | [+ Your meeting tool] | Google Meet, Teams and Zoom can record or transcribe, depending on your plan
+Mostly video meetings | [+ Your meeting tool] | Look for recording or a transcript in its settings. Your plan decides
 Mostly phone calls | [+ CRM with calling] | Or a phone system. The recording ends up with the customer, not on one person's phone
 In person | [= Notes] | Or ask first. A phone on the table changes the mood
 ```

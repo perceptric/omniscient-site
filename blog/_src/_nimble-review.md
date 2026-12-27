@@ -53,6 +53,7 @@ After reading a few dozen CRM price pages, this one is like a glass of water. Th
 
 ```graphic
 kind: cols
+# What Nimble's price covers
 col: In the plan
 + Contacts, deals and workflows
 + Email sequences

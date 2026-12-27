@@ -42,6 +42,7 @@ So if you use the project boards every day, be slow to leave. If you're on Growt
 
 ```graphic
 kind: cols
+# Stay with Capsule or leave?
 col: Stay with Capsule if
 + You use the project boards every week
 + Your team knows it and keeps it up to date
