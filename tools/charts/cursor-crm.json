@@ -1,0 +1,3 @@
+[{"file":"where-to-ask.svg","svgTitle":"What to ask in Cursor and what to do in the CRM","desc":"In Cursor: who reported a bug, who asked for a feature, who to email when it ships, what was agreed about a script. In the CRM: moving deals, weekly alerts, planning the day, reports.","type":"compare","label":"Where to ask","title":"Does the question involve code?","cols":[
+{"name":"Yes: ask in Cursor","logo":"cursor.com","hero":true,"items":["Who does this bug hurt?","Who asked for this feature?","Who should hear that it shipped?","What did we agree about their data?"]},
+{"name":"No: stay in the CRM","sub":"","items":["Moving deals along","Weekly alerts for quiet deals","Planning today's calls","Reports and the forecast"]}]}]

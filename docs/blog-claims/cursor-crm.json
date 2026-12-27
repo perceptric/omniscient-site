@@ -1,0 +1,15 @@
+{
+  "evidence_scope": "Cursor's own MCP guide and homepage, MCP docs from Attio, Close and Twenty, HubSpot's agent tools page, tryomniscient.com/product/mcp",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "cursor", "claim": "Marketplace Add to Cursor button with OAuth; mcp.json in ~/.cursor for all projects or .cursor in a project; url and headers fields; admins can set up team servers from the dashboard and teammates still authenticate; agents run commands and edit files", "status": "supported", "evidence": "https://cursor.com/guides/coding-agent-mcp"},
+    {"id": "spacex", "claim": "Cursor is part of SpaceX; cursor.com/docs/mcp and the help pages redirect to docs.grok.com/build", "status": "supported", "evidence": "https://cursor.com/ (Recent highlights: 'Cursor is now a part of SpaceX'; footer names Grok Build) and the redirect seen on December 27, 2026"},
+    {"id": "attio", "claim": "https://mcp.attio.com/mcp, login, no API key, Cursor supported", "status": "supported", "evidence": "https://docs.attio.com/mcp/overview"},
+    {"id": "close", "claim": "https://mcp.close.com/mcp, Add to Cursor button, Install, Connect, choose organization and scope, Allow; read, write safe, write destructive", "status": "supported", "evidence": "https://help.close.com/docs/mcp-server"},
+    {"id": "twenty", "claim": "https://your-workspace.twenty.com/mcp, OAuth or API key, Cursor's mcp.json, can change the data model, self-hosted option, open source", "status": "supported", "evidence": "https://docs.twenty.com/user-guide/ai/capabilities/mcp"},
+    {"id": "hubspot", "claim": "HubSpot's developer tools page lists Cursor", "status": "supported", "evidence": "https://developers.hubspot.com/ai-tools/mcp"},
+    {"id": "omniscient", "claim": "Address, approve page or API key, read only or read and write; Gmail, Outlook and calendar sync; facts with quotes", "status": "supported", "evidence": "https://tryomniscient.com/product/mcp/ and https://tryomniscient.com/product/omniscience/"},
+    {"id": "example", "claim": "Two founders with scheduling software for 62 physiotherapy clinics, ten hours a day, twenty lines, four clinics of which three agree, six months, forty notes, four out of five uses need reading", "status": "example", "evidence": "Sample business and workload"}
+  ]
+}
