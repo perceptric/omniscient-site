@@ -1,0 +1,6 @@
+[{"file":"ramp.svg","type":"bars","label":"New rep, first five months","title":"Sales a month on the way to full speed","desc":"Month 1: $0. Month 2: $7,500. Month 3: $15,000. Month 4: $22,500. Month 5: $30,000, the same as an experienced rep.","rows":[
+{"label":"Month 1","value":0,"display":"$0"},
+{"label":"Month 2","value":7500,"display":"$7,500"},
+{"label":"Month 3","value":15000,"display":"$15,000"},
+{"label":"Month 4","value":22500,"display":"$22,500"},
+{"label":"Month 5","value":30000,"display":"$30,000","hero":true}]}]
