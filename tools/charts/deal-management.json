@@ -1,0 +1,5 @@
+[{"file":"people.svg","type":"cards","label":"Alder Dairy, February","title":"Four people decide this deal","desc":"Ellen, owner: wants it. Marc, owner: has to sign too, hasn't said much. Piotr, plant manager: can block it. The bank: pays for it and wants to see the payback.","cols":2,"items":[
+{"icon":"star","name":"Ellen, owner","text":"Wants it. Rings you back","tag":"With us"},
+{"icon":"user","name":"Marc, owner","text":"Has to sign too. \"Not my thing\"","tag":"Don't know"},
+{"icon":"shield","name":"Piotr, plant manager","text":"Can stop it if the cold store goes off","tag":"Not met","hero":true},
+{"icon":"dollar","name":"The bank","text":"Wants to see how fast it pays back","tag":"Not met"}]}]

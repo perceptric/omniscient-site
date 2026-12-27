@@ -1,0 +1,49 @@
+{
+  "evidence_scope": "Craft advice and a worked example; Omniscient product and pricing pages; Close's calling from its site",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "c1",
+      "claim": "Solar installer and a cheese maker: $140,000 deal, about 60 hours of work, dates Mar 4, 14, 18, 25, Apr 1, 6, 24, 29 and 30, a $900 order, payback of nine or six years, 20 or 30 lost reasons",
+      "status": "example",
+      "evidence": "Sample situation worded as 'say you install'"
+    },
+    {
+      "id": "c2",
+      "claim": "Close has calling built in",
+      "status": "supported",
+      "evidence": "https://www.close.com/ (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "omniscient-timeline",
+      "claim": "Emails, meetings, calls and WhatsApp chats land on the account's timeline",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/calls-email-intelligence/"
+    },
+    {
+      "id": "omniscient-suggest",
+      "claim": "Omniscient suggests stage, amount and next step changes after a call or email with the buyer's words beside each one, and you accept or skip",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "omniscient-review",
+      "claim": "Deal reviews show what's going well on a deal, what's missing and what to do next, from real calls; on Pro",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omniscient-board",
+      "claim": "Omniscient has a pipeline board with amount, close date and owner on each card, custom fields and saved views",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/data-model/"
+    },
+    {
+      "id": "omniscient-noscore",
+      "claim": "Omniscient has no phone dialer, call recording bot, rep scorecards or coaching view",
+      "status": "supported",
+      "evidence": ".claude/skills/omniscient-positioning/SKILL.md"
+    }
+  ]
+}
