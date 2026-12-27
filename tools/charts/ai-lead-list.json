@@ -1,0 +1,6 @@
+[{"file":"funnel.svg","svgTitle":"What is left of a list of 300","desc":"300 names found, 254 after removing companies that don't build anything, 235 after removing people already in the CRM, 197 with a verified email, 170 after removing the wrong people.","type":"bars","label":"Cabinet shops in three states","title":"From 300 names to 170 worth writing to","rows":[
+{"label":"Found","value":300,"display":"300"},
+{"label":"Really build cabinets","value":254,"display":"254"},
+{"label":"Not in the CRM yet","value":235,"display":"235"},
+{"label":"Verified email","value":197,"display":"197"},
+{"label":"Right person","value":170,"display":"170","hero":true}],"max":300}]

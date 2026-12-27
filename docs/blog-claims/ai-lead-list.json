@@ -1,0 +1,5 @@
+{"evidence_scope":"tryomniscient.com/product/find-leads and /product/prospecting, Google's email sender guidelines","checked":"2026-12-27","prices":false,"claims":[
+{"id":"google","claim":"Keep reported spam rate below 0.3%","status":"supported","evidence":"https://support.google.com/a/answer/81126"},
+{"id":"omni","claim":"808 million professionals; sample leads first; reason for each match; people already in the CRM are marked; work email graded A to F; lookalike companies","status":"supported","evidence":"https://tryomniscient.com/product/find-leads/"},
+{"id":"funnel","claim":"300 - 46 = 254; 254 - 19 = 235; 235 - 38 = 197; 197 - 27 = 170; 3 in 10 wrong on 300 is 90","status":"math","evidence":"Subtraction; 0.3 x 300"},
+{"id":"example","claim":"A maker of dust collection systems, $18,000 a sale, 15 to 150 people, past buyers 20 to 90 people, not up to 500, 10 sample names, 20 first, more than 40 people; a 51 to 200 employee filter; asked for 20 names in Ohio; rules of thumb of 100 to 200 leads a month and not 5,000","status":"example","evidence":"Sample situation and advice"}]}
