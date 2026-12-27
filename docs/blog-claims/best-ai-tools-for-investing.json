@@ -1,0 +1,96 @@
+{
+  "evidence_scope": "Product and pricing pages of Attio, folk, Affinity, Notion, Granola, ChatGPT, Dex and Omniscient, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "attio-plans",
+      "claim": "Free plan is $0. Free up to 3 users. Plus $40 a month with 1 seat then $35 a seat billed yearly ($50 then $44 monthly), up to 10 seats. Pro $100 with 1 seat then $79 a seat billed yearly ($125 then $99 monthly). Ultra $1,000 with 5 seats. Sequences and call recording start on Pro. 14-day Pro trial. MCP on every plan",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "affinity-plans",
+      "claim": "Essential $2,000 a user a year, Scale $2,300, Advanced $2,700, billed yearly, with a contract minimum. Notetaker and AI chat from Scale",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing"
+    },
+    {
+      "id": "granola-plans",
+      "claim": "Basic $0 with limited meeting history; Business $14 a user a month; Enterprise from $35; bot-free, records device audio; works with any meeting app; startups get 12 months of Business free",
+      "status": "supported",
+      "evidence": "https://www.granola.ai/pricing"
+    },
+    {
+      "id": "notion-plans",
+      "claim": "Free $0; Plus $10 a seat; Business $20 a seat with Notion Agent and 1,500 credits, meeting notes; Custom Agents",
+      "status": "supported",
+      "evidence": "https://www.notion.com/pricing and https://www.notion.com/product/ai"
+    },
+    {
+      "id": "chatgpt-plans",
+      "claim": "Free with unlimited everyday text messages and limits on tools, may show ads in some countries; Plus $20 a month with higher limits",
+      "status": "supported",
+      "evidence": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus and https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq"
+    },
+    {
+      "id": "folk-plans",
+      "claim": "Standard $24 a user billed yearly or $30 monthly, Premium $48 or $60, Enterprise from $80. 14-day trial, no card. Sequences, deals, API and Zapier start on Premium. Standard shows the last 30 interactions per contact",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "dex-plans",
+      "claim": "Premium $12 a month billed yearly or $20 monthly, Professional $20 or $34, Team $39 or $49 a seat with a minimum of 2",
+      "status": "supported",
+      "evidence": "https://getdex.com/pricing and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "att3",
+      "claim": "Free up to three users, fills in from email and calendar, AI attributes",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "aff3",
+      "claim": "Founder brief, warm introductions, drafts outreach, for venture capital",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/industries/venture-capital"
+    },
+    {
+      "id": "dex3",
+      "claim": "Job changes, birthdays, reminders",
+      "status": "supported",
+      "evidence": "https://getdex.com/"
+    },
+    {
+      "id": "folk3",
+      "claim": "WhatsApp sync, LinkedIn extension, groups",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "own",
+      "claim": "Lead list from a sentence, answers with sources, follow-ups; made for sales",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/find-leads/"
+    },
+    {
+      "id": "sum",
+      "claim": "1,000 - 6 = 994; $0 Attio + $42 (3 x $14 Granola) + $0 Notion + $20 = $62, under $100",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example",
+      "claim": "Parking founder in 2023, $20 million, 1,000 companies, 200 calls, 40 looks, 300 to watch, 14 investments, 600 people, 3 p.m., since 2024",
+      "status": "example",
+      "evidence": "the example fund"
+    }
+  ]
+}
