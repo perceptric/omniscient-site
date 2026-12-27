@@ -1,0 +1,6 @@
+{"evidence_scope":"tryomniscient.com/pricing and product pages, close.com/pricing, and a sample uniform supplier","checked":"2026-12-27","claims":[
+{"id":"count","claim":"20 features in groups 1 to 7, 8 to 13, 14 to 17 and 18 to 20","status":"math","evidence":"Twenty numbered sections"},
+{"id":"omniscient","claim":"No dialer; meeting notes, answers about deals and forecast from Pro; roles and permissions on Enterprise; email privacy on every plan","status":"supported","evidence":"https://tryomniscient.com/pricing/"},
+{"id":"close","claim":"Close has built-in calling","status":"supported","evidence":"https://www.close.com/pricing"},
+{"id":"example","claim":"Uniform supplier with eight people, four in sales, about 600 customers, eleven colors; hotels with over 80 rooms; score of 87; Misc 2; dashboard with 24 tiles; 400+ integrations as a typical boast; feature scores of 2, 1 and 0; features 1, 2, 3, 5, 6, 8, 10, 16 score 2; 4, 7, 9, 11, 12, 13, 14, 20 score 1; 15, 17, 18, 19 score 0","status":"example","evidence":"Sample company worded as 'say you supply uniforms'"},
+{"id":"math","claim":"24 points at most","status":"math","evidence":"8 features x 2 + 8 features x 1 = 24; 8 + 8 + 4 = 20 features"}]}
