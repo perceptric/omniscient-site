@@ -1,0 +1,15 @@
+{
+  "evidence_scope": "The MCP project's build-a-server guide and Inspector page, Anthropic's docs on building servers, Claude help center, tryomniscient.com. The code in the post was run on Dec 27, 2026 with Python 3.13, mcp 2.4.1 and the MCP Inspector, over stdio and streamable HTTP; the outputs quoted are the ones it gave.",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "sdk", "claim": "Python 3.11 or higher, uv, mcp[cli]; docstrings become tool descriptions; annotations are hints; config file places; quit the desktop app fully; tools, resources, prompts", "status": "supported", "evidence": "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server.md"},
+    {"id": "inspector", "claim": "npx @modelcontextprotocol/inspector opens a browser tester and needs Node.js", "status": "supported", "evidence": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector.md"},
+    {"id": "run", "claim": "The code runs as printed: check_stock PF-221 gives 'Pump 220 V: 6 in stock at $62.00 each'; gasket search finds GH-058 (140) and BO-330 (35); http address http://127.0.0.1:8000/mcp", "status": "supported", "evidence": "Run on our own machine on Dec 27, 2026, following https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server.md"},
+    {"id": "claude", "claim": "Streamable HTTP; OAuth, static credential or none; Claude calls from Anthropic's side; mcp-server-dev plugin; long results are limited", "status": "supported", "evidence": "https://claude.com/docs/connectors/building"},
+    {"id": "js", "claim": "Anthropic has a JavaScript quickstart", "status": "supported", "evidence": "https://claude.com/docs/connectors/building/quickstart"},
+    {"id": "owner", "claim": "Owner path: Organization settings, Connectors, Add, Custom, Web", "status": "supported", "evidence": "https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp"},
+    {"id": "omniscient", "claim": "Five MCP tools; API for accounts, contacts, deals, notes and custom records", "status": "supported", "evidence": "https://tryomniscient.com/developers/ and https://tryomniscient.com/product/mcp/"},
+    {"id": "example", "claim": "An espresso machine parts seller, its stock file (58 mm, 220 V, $4.50, $18.00, $9.80), eleven questions a day, 4,000 rows, up to 20 parts", "status": "example", "evidence": "Sample business"}
+  ]
+}

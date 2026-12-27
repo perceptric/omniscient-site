@@ -1,0 +1,5 @@
+[{"file":"how.svg","svgTitle":"What happens when someone asks a question","desc":"A person asks Claude about a gasket. Claude picks the find_parts tool. The server looks in stock.csv. Claude answers with the number in stock.","type":"flow","label":"One question, start to finish","title":"Your server is the third step","hero":2,"items":[
+{"icon":"chat","name":"You ask","text":"\"Got a gasket for a Rancilio?\""},
+{"icon":"sparkles","name":"Claude picks","text":"It chooses find_parts"},
+{"icon":"database","name":"Your server looks","text":"It reads stock.csv"},
+{"icon":"check","name":"Claude answers","text":"\"Two kinds. 140 and 35 in stock\""}]}]
