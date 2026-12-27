@@ -1,0 +1,84 @@
+{
+  "evidence_scope": "HubSpot's connector FAQ, Claude and ChatGPT guides, hubspot.com/ai-tools and hubspot.com/claude, and the MCP and pricing pages of the four alternatives",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "apps",
+      "claim": "Claude, ChatGPT and Copilot create and update; Gemini is read-only for contacts, companies and deals; no delete anywhere, not even a phone number; bulk actions limited to 10 records; audit log shows user and connector",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/integrations/frequently-asked-questions-ai-connectors"
+    },
+    {
+      "id": "admin",
+      "claim": "Super Admins or App Marketplace access connect without approval; others need approval; Google Workspace admins manage Gemini; a Microsoft 365 admin then a HubSpot admin set up Copilot; conversations permission and Sensitive Data read-only",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/integrations/frequently-asked-questions-ai-connectors"
+    },
+    {
+      "id": "limits",
+      "claim": "One HubSpot account at a time; some saved reports return a permissions error, a known limitation; training statements per AI app; HubSpot may collect anonymized summaries of tool calls",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/integrations/frequently-asked-questions-ai-connectors"
+    },
+    {
+      "id": "claude",
+      "claim": "Setup path, all plans, paid Claude plan, web, desktop and mobile, objects, reports, drafts metadata only, web analytics, attribution and journey reports not supported, Write tools to Needs Approval, example prompts",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude"
+    },
+    {
+      "id": "chatgpt",
+      "claim": "Plugins, HubSpot, Install plugin, Connect App",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/integrations/connect-your-hubspot-account-to-chatgpt"
+    },
+    {
+      "id": "server",
+      "claim": "HubSpot's MCP server powers its AI connectors and can be connected to any compatible AI client with read and write access",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/ai-tools"
+    },
+    {
+      "id": "plugin",
+      "claim": "HubSpot Sales Plugin for Claude with skills for call prep, daily summary, follow-ups, debrief and pipeline review",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/claude"
+    },
+    {
+      "id": "rounds",
+      "claim": "300 contacts / 10 at a time = 30 rounds",
+      "status": "math",
+      "evidence": "https://knowledge.hubspot.com/integrations/frequently-asked-questions-ai-connectors"
+    },
+    {
+      "id": "omniscient",
+      "claim": "MCP on every plan, read only possible; from $39 a seat yearly; 14-day trial",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/mcp and https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "attio",
+      "claim": "MCP on every plan; SQL on Ultra; free for three seats at $0",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "MCP on every plan with token limits, change log, Skills",
+      "status": "supported",
+      "evidence": "https://www.pipedrive.com/en/features/mcp-server"
+    },
+    {
+      "id": "close",
+      "claim": "Three scopes; Solo $9 a month for one user yearly",
+      "status": "supported",
+      "evidence": "https://help.close.com/docs/mcp-server and https://www.close.com/pricing"
+    },
+    {
+      "id": "date",
+      "claim": "Pages were read on December 27, 2026",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md"
+    }
+  ]
+}

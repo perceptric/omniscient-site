@@ -1,0 +1,5 @@
+[{"file":"setup.svg","svgTitle":"How to set up HubSpot MCP","desc":"A Super Admin approves the connector, chooses which data it may use, each person signs in with their own HubSpot login, and write tools are set to ask first.","type":"flow","label":"Setup","title":"Approve once, then everyone connects","items":[
+{"icon":"shield","name":"Approve","text":"A Super Admin allows it"},
+{"icon":"database","name":"Choose data","text":"Pick what it may use"},
+{"icon":"key","name":"Sign in","text":"Each person, own login"},
+{"icon":"check","name":"Ask first","text":"Write tools need approval"}],"hero":3}]
