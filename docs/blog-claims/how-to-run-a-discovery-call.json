@@ -1,0 +1,37 @@
+{
+  "evidence_scope": "Definition checked against Cognism's discovery call guide; tryomniscient.com/product/meetings; the returns call is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "A discovery call is the first conversation with a prospect, to find out if they have a problem you can solve and are a good fit",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/discovery-calls-101"
+    },
+    {
+      "id": "plan",
+      "claim": "A 30-minute plan: minutes 3 to 10, 10 to 20, 20 to 25, 25 to 28 and 28 to 30; 15 minutes for a small product, 45 for a complicated one",
+      "status": "example",
+      "evidence": "Suggested schedule and a list of 15 questions, 11 to 15 numbered"
+    },
+    {
+      "id": "cost",
+      "claim": "40 returns a day x 6 minutes = 240 minutes = four hours",
+      "status": "math",
+      "evidence": "40 x 6 / 60"
+    },
+    {
+      "id": "omniscient-brief",
+      "claim": "A one-page brief before each meeting: who's coming, last time, open questions",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "omniscient-notes",
+      "claim": "Notes, action items and key quotes after the call, and a drafted follow-up you send",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    }
+  ]
+}
