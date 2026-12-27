@@ -1,0 +1,14 @@
+{
+  "evidence_scope": "LinkedIn Help and business.linkedin.com pages opened on Dec 27, 2026; tryomniscient.com product pages",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "ssi", "claim": "SSI is a 0 to 100 score on four areas; LinkedIn says a high score doesn't always correlate with sales outcomes and can distract from closing deals", "status": "supported", "evidence": "https://business.linkedin.com/sell/resources/SSI"},
+    {"id": "posting", "claim": "Members who post twice a week see up to five times more profile views on average", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a7134086"},
+    {"id": "comments", "claim": "Generic or repetitive comments may get limited visibility", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a524166"},
+    {"id": "catchup", "claim": "My Network, Catch up shows job changes and hiring", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a794280"},
+    {"id": "keywords", "claim": "LinkedIn suggests keywords in the headline and summary, and warns against keyword stuffing", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a1588796 and https://www.linkedin.com/help/linkedin/answer/a524188"},
+    {"id": "omniscient", "claim": "Doesn't read LinkedIn or write there; emails and calls from Zoom, Google Meet and Teams land on the record; brief before meetings; LinkedIn steps wait in To do and are sent by hand", "status": "supported", "evidence": "https://tryomniscient.com/product/meetings/ , https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/product/email-sync/"},
+    {"id": "example", "claim": "A broker with about 300 breweries in reach and a list of 30; 25 minutes a day (5+10+4+5+1); one customer over 13 weeks with the phone call in week 11; 29 others on the list (30 minus 1); form of 14 pages; pages 6 to 9; monthly counts of 8, 4, 1 or 2; 20 minutes; two to three months", "status": "example", "evidence": "Sample plan and rough guidance, worded as such"}
+  ]
+}
