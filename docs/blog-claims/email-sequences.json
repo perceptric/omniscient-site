@@ -1,0 +1,11 @@
+{
+  "evidence_scope": "tryomniscient.com/product/workflows and /product/outreach; the sequence is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "omniscient", "claim": "Workflows start from a stage change, new record, booked meeting, form or webhook, send the team's own emails with waits, and end when the person replies; everything shows on the record", "status": "supported", "evidence": "https://tryomniscient.com/product/workflows/ and https://tryomniscient.com/product/outreach/"},
+    {"id": "hubspot", "claim": "HubSpot has marketing email", "status": "supported", "evidence": ".claude/skills/omniscient-positioning/SKILL.md (honest trade-offs) and docs/blog-tool-facts.md"},
+    {"id": "example", "claim": "Spanish lessons for hotels: 12-week course, a hotel with 45 staff, a 40 minute lesson at 2:30, 30 minutes twice a week, a group starting on the 15th, emails after 2, 6 and 10 days, renewal 60 days before the end", "status": "example", "evidence": "Sample business and dates. 30"},
+    {"id": "results", "claim": "300 people: starts of 19, 9, 24, 4 and 13 make 69, or 23%; unsubscribes of 3, 2, 4, 14 and 5 make 28, and 14 is half", "status": "math", "evidence": "19+9+24+4+13 = 69; 69/300 = 23%; 3+2+4+14+5 = 28; 14/28 = 50%"}
+  ]
+}
