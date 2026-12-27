@@ -166,7 +166,7 @@ HubSpot is a good home for people who came in through your website and never ans
 
 Pipedrive keeps the deal moving once the excitement of a reply is over. Instantly can take people and deals from it, start outreach from a pipeline stage and track that next to the deal.
 
-A favorite use of ours: a stage called "Not now". Deals that land there go into a gentle campaign for next quarter, and come back when they answer.
+Here's a good use for that: a stage called "Not now". Deals that land there go into a gentle campaign for next quarter, and come back when they answer.
 
 **Pros:**
 
