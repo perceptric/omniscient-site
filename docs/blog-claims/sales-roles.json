@@ -1,0 +1,25 @@
+{
+  "evidence_scope": "SDR role checked against Cognism's SDR guide; tryomniscient.com home, meetings, workflows, sales and customer success pages; the hospital customer is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "sdr",
+      "claim": "An SDR is an employee whose job is to generate sales pipeline through prospecting, identifying and qualifying potential customers; usually entry-level",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/sales-development-representative"
+    },
+    {
+      "id": "rule",
+      "claim": "An AE handles 12 new meetings a month and an SDR books 15; 40 long relationships and 400 short ones; week 10 and month 11",
+      "status": "example",
+      "evidence": "Sample numbers"
+    },
+    {
+      "id": "omniscient",
+      "claim": "All calls and emails on one customer record; briefs before meetings; workflows set the owner of a new lead",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/product/workflows/ and https://tryomniscient.com/for/customer-success/"
+    }
+  ]
+}
