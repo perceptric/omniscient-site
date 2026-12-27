@@ -1,0 +1,55 @@
+{
+  "evidence_scope": "HubSpot's health score help page, Zendesk's customer success software page, Zapier's Custify page, Omniscient's customer success page, and a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "c1",
+      "claim": "Vet booking software with 120 clinics, six calls a week; 8 lost, 40 that stayed; scores 9, 6 and 3 of 10; 12 signals and a 7.5% weight; fewer than about 100 customers for a spreadsheet",
+      "status": "example",
+      "evidence": "Sample situation worded as 'say you make'"
+    },
+    {
+      "id": "c2",
+      "claim": "Paws 2+2+1+2+2=9; Hill Farm 2+0+2+1+1=6; Elm Street 0+1+2+0+0=3; 6 of 8 = 75%; 4 of 40 = 10%; 6+2=8; 4+36=40; 120-8=112 stayed; 112 x 10% = about 11",
+      "status": "math",
+      "evidence": "sums"
+    },
+    {
+      "id": "c3",
+      "claim": "HubSpot: score built from event groups or property groups that add or subtract points, max points per group, thresholds and labels, ready groups for support tickets, engagement and NPS; Service Hub Professional or Enterprise and a Service Seat",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/help-desk/customize-a-health-score-in-the-customer-success-workspace"
+    },
+    {
+      "id": "c4",
+      "claim": "Gainsight and Totango are customer success platforms",
+      "status": "supported",
+      "evidence": "https://www.zendesk.com/service/analytics/customer-success-software/"
+    },
+    {
+      "id": "c5",
+      "claim": "Custify is a customer success platform",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/custify/integrations"
+    },
+    {
+      "id": "c6",
+      "claim": "Omniscient's REST API can write records",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/developers/"
+    },
+    {
+      "id": "omniscient-cs",
+      "claim": "Renewal dates on the account, view of what renews in the next 90 days with a brief for the owner, accounts gone quiet or that lost a key contact flagged, a health field with your own options that Omniscient can suggest updates to",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/for/customer-success/"
+    },
+    {
+      "id": "omniscient-ask",
+      "claim": "You can ask Omniscient about any deal or account in plain words, get a list of deals, and see the quote and date behind an answer",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/"
+    }
+  ]
+}
