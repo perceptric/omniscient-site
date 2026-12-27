@@ -1,0 +1,17 @@
+{
+  "evidence_scope": "Zoho CRM's developer pages on MCP servers, setup and FAQs, the Zoho MCP product page, Zoho CRM's Claude marketplace page; HubSpot and Attio MCP pages; tryomniscient.com. Zoho's pages don't state which CRM editions include MCP, and the post says so.",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "servers", "claim": "Five servers per organization: one global, four quick start (automation, module customisation, data operations, data insights); custom servers; tools and access settings; global tool set fixed; activity logs; profile permissions apply", "status": "supported", "evidence": "https://www.zoho.com/crm/developer/docs/mcp/servers.html"},
+    {"id": "faq", "claim": "Several servers at once; deleted records go to the recycle bin; actions limited to your role", "status": "supported", "evidence": "https://www.zoho.com/crm/developer/docs/mcp/faqs.html"},
+    {"id": "claude", "claim": "Claude Desktop: Plugins, Connectors, Add, Add Custom Connector, paste name and URL, authenticate", "status": "supported", "evidence": "https://www.zoho.com/crm/developer/docs/mcp/setup/claude.html"},
+    {"id": "editors", "claim": "Setup, Developer Hub, MCP for AI Agents, Install, choose the editor", "status": "supported", "evidence": "https://www.zoho.com/crm/developer/docs/mcp/setup/vscode.html"},
+    {"id": "listing", "claim": "Zoho CRM in Claude's directory with eight regional addresses and tools that include delete records and create field", "status": "supported", "evidence": "https://claude.com/marketplace/plugins/zoho-crm"},
+    {"id": "zohomcp", "claim": "Zoho MCP is a separate product for building servers across Zoho apps and hundreds of outside ones", "status": "supported", "evidence": "https://www.zoho.com/mcp/"},
+    {"id": "hubspot", "claim": "HubSpot's connector works on every HubSpot plan", "status": "supported", "evidence": "https://knowledge.hubspot.com/integrations/frequently-asked-questions-ai-connectors"},
+    {"id": "attio", "claim": "Attio MCP on every plan, custom objects", "status": "supported", "evidence": "https://docs.attio.com/mcp/overview"},
+    {"id": "omniscient", "claim": "One address, five tools, read only possible, no delete, every plan", "status": "supported", "evidence": "https://tryomniscient.com/product/mcp/"},
+    {"id": "example", "claim": "A tile distributor with two showrooms, six reps, 87 fields, deals over $5,000, 30 days, 10 days in Samples sent", "status": "example", "evidence": "Sample business"}
+  ]
+}
