@@ -1,0 +1,54 @@
+[
+ {
+  "file": "per-person.svg",
+  "svgTitle": "monday CRM Pro, cost per person who uses it",
+  "desc": "Pro at $28 a seat billed yearly, sold in steps of 3, 5 and 10 seats. Per real person: 1 people $84, 2 people $42, 3 people $28, 4 people $35, 5 people $28, 6 people $47, 8 people $35, 10 people $28",
+  "type": "bars",
+  "label": "monday CRM Pro, billed yearly",
+  "title": "What each real person costs a month",
+  "rows": [
+   {
+    "label": "1 person",
+    "value": 84,
+    "display": "$84"
+   },
+   {
+    "label": "2 people",
+    "value": 42,
+    "display": "$42"
+   },
+   {
+    "label": "3 people",
+    "value": 28,
+    "display": "$28"
+   },
+   {
+    "label": "4 people",
+    "value": 35,
+    "display": "$35"
+   },
+   {
+    "label": "5 people",
+    "value": 28,
+    "display": "$28"
+   },
+   {
+    "label": "6 people",
+    "value": 47,
+    "display": "$47",
+    "hero": true
+   },
+   {
+    "label": "8 people",
+    "value": 35,
+    "display": "$35"
+   },
+   {
+    "label": "10 people",
+    "value": 28,
+    "display": "$28"
+   }
+  ],
+  "foot": "Seats are sold in steps of 3, 5 and 10. The total is divided by the people using it."
+ }
+]
