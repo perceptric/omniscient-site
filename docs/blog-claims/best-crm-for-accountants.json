@@ -58,7 +58,7 @@
     },
     {
       "id": "math",
-      "claim": "Six people: monday 6 x 12 = $72, Standard 6 x 17 = $102; Nutshell 6 x 13 = $78, Growth 6 x 25 = $150; LACRM 6 x 15 = $90; Capsule 6 x 18 = $108, Growth 6 x 36 = $216; HubSpot 6 x 20 = $120; Nimble 6 x 29.90 = $179.40, about $179; Omniscient 6 x 39 = $234; Copper Basic 6 x 23 = $138, Professional 6 x 59 = $354",
+      "claim": "Six people: monday sells a pack of 10: 10 x 12 = $120, Standard 10 x 17 = $170; Nutshell 6 x 13 = $78, Growth 6 x 25 = $150; LACRM 6 x 15 = $90; Capsule 6 x 18 = $108, Growth 6 x 36 = $216; HubSpot 6 x 20 = $120; Nimble 6 x 29.90 = $179.40, about $179; Omniscient 6 x 39 = $234; Copper Basic 6 x 23 = $138, Professional 6 x 59 = $354",
       "status": "math",
       "evidence": "docs/blog-prices.md"
     },
@@ -79,6 +79,12 @@
       "claim": "The list covers 9 tools",
       "status": "supported",
       "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "monday-packs",
+      "status": "supported",
+      "claim": "monday CRM seats are sold in packs of 3, 5, 10, 15, 20, 25, 30 and 40",
+      "evidence": "https://monday.com/crm/pricing"
     }
   ]
 }

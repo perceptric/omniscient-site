@@ -93,7 +93,7 @@ HubSpot is best at bringing people in. A page that says "Switching accountants? 
 
 Not a practice tool, but you can build something close: a board with 80 clients, a column for "documents received" and a color for trouble. Everyone in the office can see January at a glance, for better or worse.
 
-**For six people:** [$72 a month on Basic](https://monday.com/crm/pricing), $102 on Standard with two-way email.
+**For six people:** [$120 a month on Basic](https://monday.com/crm/pricing), $170 on Standard with two-way email. Seats come in packs, and the one after five is ten.
 
 **Missing:** anything that knows about tax. You're drawing it yourself.
 
@@ -123,7 +123,7 @@ Nutshell helps with setup, moves your spreadsheet for free, and has forms and ch
 
 ## What does each cost for a firm of six?
 
-![Monthly cost for six people: monday CRM $72, Nutshell $78, Less Annoying CRM $90, Capsule $108, HubSpot Starter $120, Nimble $179, Omniscient Basic $234 and Copper Professional $354](/assets/blog/best-crm-for-accountants/six.svg)
+![Monthly cost for six people: Nutshell $78, Less Annoying CRM $90, Capsule $108, HubSpot Starter $120, monday CRM $120, Nimble $179, Omniscient Basic $234 and Copper Professional $354](/assets/blog/best-crm-for-accountants/six.svg)
 
 ```tools
 Tool | Domain | Accounting link | Best for | Price for 6 people
@@ -132,7 +132,7 @@ Omniscient | tryomniscient.com | None ready-made | Email history and new clients
 Zoho CRM | zoho.com | Zoho's own books | One supplier for all | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html)
 Less Annoying CRM | lessannoyingcrm.com | Not listed | People who dislike software | [$90/month](https://www.lessannoyingcrm.com/pricing)
 HubSpot | hubspot.com | In its app store | Being found online | [$120/month](https://www.hubspot.com/products/sales)
-monday CRM | monday.com | In its app store | Seeing all 80 clients at once | [$72/month](https://monday.com/crm/pricing)
+monday CRM | monday.com | In its app store | Seeing all 80 clients at once | [$120/month for 10 seats](https://monday.com/crm/pricing)
 Nimble | nimble.com | Not listed | Microsoft 365 firms | [$179.40/month](https://www.nimble.com/pricing/)
 Copper | copper.com | Through other tools | Google firms | [$354/month](https://www.copper.com/pricing)
 Nutshell | nutshell.com | QuickBooks | Help with setup | [$78/month](https://www.nutshell.com/pricing)

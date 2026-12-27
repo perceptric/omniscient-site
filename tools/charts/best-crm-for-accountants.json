@@ -2,17 +2,11 @@
  {
   "file": "six.svg",
   "svgTitle": "Monthly CRM cost for six people",
-  "desc": "monday CRM Basic $72; Nutshell Foundation $78; Less Annoying CRM $90; Capsule Starter $108; HubSpot Starter $120; Nimble $179; Omniscient Basic $234; Copper Professional $354.",
+  "desc": "monday CRM Basic $120; Nutshell Foundation $78; Less Annoying CRM $90; Capsule Starter $108; HubSpot Starter $120; Nimble $179; Omniscient Basic $234; Copper Professional $354.",
   "type": "bars",
   "label": "per month",
   "title": "A CRM for a firm of six",
   "rows": [
-   {
-    "label": "monday CRM Basic",
-    "logo": "monday.com",
-    "value": 72.0,
-    "display": "$72"
-   },
    {
     "label": "Nutshell Foundation",
     "logo": "nutshell.com",
@@ -30,6 +24,12 @@
     "logo": "capsulecrm.com",
     "value": 108.0,
     "display": "$108"
+   },
+   {
+    "label": "monday CRM Basic",
+    "logo": "monday.com",
+    "value": 120,
+    "display": "$120"
    },
    {
     "label": "HubSpot Starter",
@@ -57,6 +57,6 @@
     "display": "$354"
    }
   ],
-  "foot": "Yearly prices, read December 27, 2026"
+  "foot": "Yearly prices, read December 27, 2026. monday CRM is priced for its next pack of seats."
  }
 ]
