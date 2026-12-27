@@ -1,0 +1,90 @@
+{
+  "evidence_scope": "grain.com integration and pricing pages, zapier.com app pairs, and the pricing pages of the CRMs, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "hubspot-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 100 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "salesforce-plans",
+      "claim": "Free Suite $0, Starter Suite $25 a user, Pro Suite $100 a user billed yearly, Core $195 a user billed yearly. Forecasting and quotes from Pro Suite. No Flow Builder or API on Starter; API on Pro Suite is an extra $25. 30-day trial",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "pipedrive-plans",
+      "claim": "14-day trial, no card. Email sync and automations start on Growth (50 automations a company). Leads and deals a seat: 2,500 on Lite, 5,000 on Growth. AI email writing on Premium. LeadBooster included from Premium. No limit on contacts",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "attio-plans",
+      "claim": "Free plan is $0. Free up to 3 users. Plus $40 a month with 1 seat then $35 a seat billed yearly ($50 then $44 monthly), up to 10 seats. Pro $100 with 1 seat then $79 a seat billed yearly ($125 then $99 monthly). Ultra $1,000 with 5 seats. Sequences and call recording start on Pro. 14-day Pro trial. MCP on every plan",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "monday-plans",
+      "claim": "Basic $12 a seat billed yearly or $18 monthly, Standard $17 or $25, Pro $28 or $41, from 3 seats. 1,000 active contacts and deals on Basic, 10,000 on Standard. Sequences and mass email from Pro. 250 automations a month on Standard, 25,000 on Pro. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "close-plans",
+      "claim": "Solo $9 a month billed yearly or $19 monthly for 1 user, Essentials $35 or $49 a user, Growth $99 or $109, Scale $139 or $149. Calls, texts and numbers billed on top. Workflows and Power Dialer from Growth. Call Assistant $50 a month plus $0.02 a minute. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "lacrm-plans",
+      "claim": "One plan: $15 a user a month plus tax. 30-day trial, no card. Free phone and email support. HIPAA-compliant with a BAA",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/pricing"
+    },
+    {
+      "id": "grain-seats",
+      "claim": "Pay only for Full seats; unlimited free Lite seats; Business needs at least two Full seats",
+      "status": "supported",
+      "evidence": "https://grain.com/pricing"
+    },
+    {
+      "id": "grain-hubspot",
+      "claim": "Notes on contacts, companies and deals; creates missing contacts; updates properties with custom prompts; Business or Enterprise",
+      "status": "supported",
+      "evidence": "https://grain.com/integrations/hubspot"
+    },
+    {
+      "id": "grain-sf",
+      "claim": "Activity on leads, contacts, accounts, opportunities; choose members; field values proposed, automatic or review; Business and Enterprise",
+      "status": "supported",
+      "evidence": "https://grain.com/integrations/salesforce"
+    },
+    {
+      "id": "zap",
+      "claim": "Grain pairs with Pipedrive, Attio, monday.com, Close and Less Annoying CRM on Zapier",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/grain/integrations/pipedrive, https://zapier.com/apps/attio/integrations/grain and https://zapier.com/apps/grain/integrations/less-annoying-crm"
+    },
+    {
+      "id": "six",
+      "claim": "6 x $20 = $120; 6 x $69 = $414; 6 x $25 = $150; $40 + 5 x $35 = $215; 6 x $12 = $72; 6 x $35 = $210; 6 x $15 = $90",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example",
+      "claim": "The other 29 minutes; Clip 14",
+      "status": "example",
+      "evidence": "a sample call"
+    }
+  ]
+}
