@@ -1,0 +1,114 @@
+{
+  "evidence_scope": "Vendors' pricing and product pages, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "salesforce",
+      "claim": "Free Suite $0; Starter Suite $25 with sales, service, marketing and Slack, monthly or yearly; Pro Suite $100 with quotes and forecasting; Core $195; 30-day trial",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Basic $39, Pro $69 and Enterprise $339 a seat a month yearly; leads $0.04, $0.03 and $0.02; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Basic; call notes, briefs, follow-up drafts, deal updates, forecast, skills and free seats for non-sellers on Pro; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 100 leads, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 a seat, lower for new customers; Professional from $100 plus $1,500 onboarding, with sequences and forecast; Enterprise from $150 plus $3,500; free view-only seats on paid plans; up to 10 templates a sequence",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales"
+    },
+    {
+      "id": "zoho",
+      "claim": "Free at $0 for three users with 5,000 records, web forms, workflows and 50 emails a user a day; no inbox connection on the free plan; US paid prices don't load",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/free-crm.html"
+    },
+    {
+      "id": "dynamics",
+      "claim": "Sales Professional $65, Enterprise $105 with Copilot, Premium $150; Copilot in Outlook creates and edits records and drafts emails",
+      "status": "supported",
+      "evidence": "https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing"
+    },
+    {
+      "id": "lacrm",
+      "claim": "One plan at $15 a user plus tax; 30-day trial with no card; free phone and email support; best under 50,000 contacts and companies; daily agenda email; Google or Outlook",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/pricing"
+    },
+    {
+      "id": "capsule",
+      "claim": "Free at $0 for two users with 250 contacts and one pipeline; Starter $18 with 30,000 contacts, templates and a shared mailbox; Growth $36 with 60,000 contacts, 5 pipelines, 5 project boards, automations, email sync and AI summaries; Xero and QuickBooks; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/"
+    },
+    {
+      "id": "copper",
+      "claim": "Basic $23 with 2,500 contacts and no won or lost tracking; Professional $59 with 15,000 contacts, automation and reports; Business $99 with email series and unlimited contacts; works inside Gmail and Google Calendar; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "Prices not readable; email sync, automations and forecast from Growth with 5 sequences a company, 50 automations and one synced account a user; AI email writing and LeadBooster from Premium, which has 25 sequences; no contact limit; 14-day trial, no card; 2,500 leads and deals a seat on Lite and 5,000 on Growth",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans"
+    },
+    {
+      "id": "so-pd",
+      "claim": "Pipedrive says it adheres to SOC 2 and SOC 3, ISO/IEC 27001:2013 and ISO 27701:2019 and GDPR, with AWS data centers in Europe and the US",
+      "status": "supported",
+      "evidence": "https://www.pipedrive.com/en/features/privacy-security"
+    },
+    {
+      "id": "so-zoho",
+      "claim": "Zoho is SOC 1 and SOC 2 Type 2 compliant, ISO/IEC 27017 certified, with EU data centers in Amsterdam and Dublin",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/compliance.html"
+    },
+    {
+      "id": "so-omni",
+      "claim": "Omniscient's security page covers encryption, per-person sharing rules, change history and no training on customer data, and does not list a SOC 2 report",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/security/"
+    },
+    {
+      "id": "o-cs",
+      "claim": "Omniscient shows renewals in the next 90 days, flags accounts that have gone quiet or lost a key contact, checks job changes every two weeks, keeps renewal and health fields and quotes customers with name and date",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/for/customer-success/"
+    },
+    {
+      "id": "math",
+      "claim": "Five people: Salesforce 5 x 25 = $125, 5 x 100 = $500; Omniscient 5 x 69 = $345, 3 x 69 = $207; HubSpot $100; Dynamics 5 x 65 = $325; LACRM $75; Capsule $90; Copper 5 x 59 = $295",
+      "status": "math",
+      "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "lac-hipaa",
+      "claim": "Less Annoying CRM lists HIPAA compliance as included",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/pricing"
+    },
+    {
+      "id": "names",
+      "claim": "Dynamics 365 is a product name",
+      "status": "supported",
+      "evidence": "https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing"
+    },
+    {
+      "id": "example",
+      "claim": "The practice with 260 households, Mr. Okonkwo and 20 minutes are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 9 tools",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md"
+    }
+  ]
+}
