@@ -1,0 +1,37 @@
+{
+  "evidence_scope": "Closing techniques checked against Salesforce's closing guide; tryomniscient.com ask-ai, meetings and omniscience pages; the festival tent deal is a worked example",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "techniques",
+      "claim": "Common sales closing techniques include the summary close and the assumptive close",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/blog/sales/sales-closing-techniques/"
+    },
+    {
+      "id": "example",
+      "claim": "19 days of silence, an $18,000 tent, 400 people, the dates May 20, April 22, April 20, April 13 and April 6, holding the 22nd, a $1,000 discount",
+      "status": "example",
+      "evidence": "Sample deal"
+    },
+    {
+      "id": "rate",
+      "claim": "9 / 30 = 30%",
+      "status": "math",
+      "evidence": "Sample win rate"
+    },
+    {
+      "id": "omniscient-ask",
+      "claim": "Ask what they agreed to and what's open, with quotes; next step suggested for approval",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "omniscient-quiet",
+      "claim": "Shows deals that have gone quiet",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/for/founders/"
+    }
+  ]
+}
