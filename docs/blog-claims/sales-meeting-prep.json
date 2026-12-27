@@ -1,0 +1,5 @@
+{"evidence_scope":"tryomniscient.com/product/meetings and /product/skills","checked":"2026-12-27","prices":false,"claims":[
+{"id":"omni","claim":"One-page brief before each customer meeting: who's coming, what they said last time, open questions, deal; built from past emails and calls; for new people uses company information; notes after the call on the same record","status":"supported","evidence":"https://tryomniscient.com/product/meetings/"},
+{"id":"skills","claim":"Prep a meeting is a ready-made skill, and people can write their own in plain words","status":"supported","evidence":"https://tryomniscient.com/product/skills/"},
+{"id":"math","claim":"5 + 3 + 3 + 4 = 15 minutes; 6 x 15 = 90 minutes; 6 x 5 = 30 minutes, so 60 saved; 14 gyms = 3 + 11","status":"math","evidence":"Sums"},
+{"id":"example","claim":"A gym flooring seller; 14 gyms, about $64,000 for the first three; meeting at 2 PM, 1:55 and 1:58; a meeting 15 minutes shorter; 30 minute call","status":"example","evidence":"Sample situation and rules of thumb"}]}
