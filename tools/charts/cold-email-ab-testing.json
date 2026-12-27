@@ -1,0 +1,5 @@
+[{"file":"sample.svg","svgTitle":"People needed per version","desc":"With a normal reply rate of 5 percent, each version needs about 8,200 people to spot 6 percent, 1,500 to spot 7.5 percent, 430 to spot 10 percent and 140 to spot 15 percent.","type":"bars","label":"Normal reply rate: 5%","title":"People needed per version","max":8200,"rows":[
+{"label":"To spot 6%","value":8200,"display":"8,200"},
+{"label":"To spot 7.5%","value":1500,"display":"1,500"},
+{"label":"To spot 10%","value":430,"display":"430","hero":true},
+{"label":"To spot 15%","value":140,"display":"140"}]}]
