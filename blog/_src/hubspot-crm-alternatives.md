@@ -107,7 +107,7 @@ What do you need the new CRM to do best?
 
 Omniscient is an agentic CRM that covers the whole sales motion, from finding leads to closing deals. Its built-in agent, Otto, finds leads with work emails, writes up meetings and suggests changes to your deals.
 
-The screenshots below show how this works at a made-up company called Northwind. A rep who needs new buyers describes one in a sentence, and Otto comes back with 48 people:
+The screenshots below show how this works. A rep who needs new buyers describes one in a sentence, and Otto comes back with 48 people:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "One sentence in, 48 leads out. The rep picks which ones to save.")
 

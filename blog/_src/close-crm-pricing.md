@@ -260,7 +260,7 @@ Omniscient is an agentic CRM for the whole sales motion, from finding the next c
 
 Omniscient has no phone dialer, so if your reps make 40 calls a day, Close is the better choice. If your deals start with an email and close in a meeting, Omniscient is the better fit.
 
-Here's how it handles one deal. (The screenshots show a made-up company called Northwind and its made-up customers.) A buyer at Lumen Health asks for a price by email, and her IT director asks about single sign-on in another thread. Otto drafts a reply that answers both:
+Here's how it handles one deal. A buyer at Lumen Health asks for a price by email, and her IT director asks about single sign-on in another thread. Otto drafts a reply that answers both:
 
 ![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft from Otto. The rep edits it and presses send.")
 

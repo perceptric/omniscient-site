@@ -111,7 +111,7 @@ What does your team need most?
 
 Omniscient is an agentic CRM for the whole sales motion, which means it finds leads, writes up meetings and suggests updates to your deals in one place. It has no dialer, so reps who work through a call list every morning should stay with Close. As a Close CRM alternative, it fits teams that win most of their deals over email and video calls.
 
-A deal starts with a list. You describe your buyer to Otto, the built-in agent, and Otto finds people with their work emails. You then choose who to save. The screenshots here show a made-up company called Northwind, which is looking for heads of operations:
+A deal starts with a list. You describe your buyer to Otto, the built-in agent, and Otto finds people with their work emails. You then choose who to save. This search is for heads of operations:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "One sentence in, 48 leads out. The rep picks which ones to save.")
 
@@ -127,7 +127,6 @@ kind: quote
 who: Buyer | Video call
 say: We like it. ==The budget gets signed off in March==, so I can't do anything before then.
 set: Close date | Jan 31 | Mar 31
-note: Example data
 ```
 
 All of it is kept in Omniscience, a shared memory of every customer conversation. Your team can ask Otto about any account and see the quote behind each answer.

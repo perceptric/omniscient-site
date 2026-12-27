@@ -219,7 +219,7 @@ Teammates who only help out | [+ Free] | A paid seat
 
 ### You work with one agent, Otto
 
-Otto is Omniscient's built-in agent, and it works from a shared memory called [Omniscience](/product/omniscience/). Instead of setting up an agent for each job, you pick a [skill](/product/skills/). The usual jobs are ready to use, like the three below, and owners can write more. The screenshots here show a made-up company called Northwind.
+Otto is Omniscient's built-in agent, and it works from a shared memory called [Omniscience](/product/omniscience/). Instead of setting up an agent for each job, you pick a [skill](/product/skills/). The usual jobs are ready to use, like the three below, and owners can write more.
 
 ![Omniscient's skills library with Find leads, Research an account and Draft an email](/assets/blog/product/skills.webp "Ready-made skills. Type / in Ask to use one.")
 

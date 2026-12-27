@@ -59,7 +59,7 @@ Omniscient is an agentic CRM for the whole sales motion, which means one tool co
 
 ![Omniscient homepage](tool:tryomniscient.com)
 
-Because there's a two-week trial, you can test it on your own deals before you pay. The sections below cover the features to try first. The company in our screenshots, Northwind, is made up.
+Because there's a two-week trial, you can test it on your own deals before you pay. The sections below cover the features to try first.
 
 ### Email sync and call notes
 

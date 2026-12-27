@@ -232,7 +232,7 @@ Choose Omniscient if your problem is that there aren't enough deals on the board
 - **After each call:** Otto writes the notes and drafts a follow-up for you to send from your own inbox.
 - **Later on:** every email and meeting is kept in a shared memory called Omniscience, so anyone can ask what a customer was promised.
 
-The draft below is one of those follow-ups, from a made-up company called Northwind. The customer asked for the price of 80 more seats, and Otto wrote the reply:
+The draft below is one of those follow-ups. The customer asked for the price of 80 more seats, and Otto wrote the reply:
 
 ![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft from Otto. The rep edits it and presses send.")
 

@@ -50,7 +50,6 @@ col: AI-native CRM | [+ May]
 + Finds the sentence about the new budget
 + Shows who said it and when
 + Suggests moving the close date
-note: Example data
 ```
 
 The two answers differ because of what sits underneath the AI. The next diagram shows how each kind of CRM is put together:
@@ -83,7 +82,7 @@ You can check each of them yourself during a trial:
 4. **Click a field the AI filled in.** It should take you to the sentence it came from, and you should be able to undo it.
 5. **Ask what one busy month of AI would cost.** A clear number is a good sign.
 
-Number 4 is the quickest to try. The screenshot below shows what a pass looks like in Omniscient, where each fact has the line it came from under it, along with how long ago it was written. All Omniscient screenshots in this guide show a made-up company called Northwind.
+Number 4 is the quickest to try. The screenshot below shows what a pass looks like in Omniscient, where each fact has the line it came from under it, along with how long ago it was written.
 
 ![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Three facts, each with the sentence it came from")
 
@@ -129,7 +128,6 @@ who: Buyer | Google Meet call
 say: We like it, but ==we can't sign before the new budget opens in May==. Can you send me the terms so I have them ready?
 set: Close date | Mar 31 | May 15
 set: Next step | Follow up | Send the terms
-note: Example data
 ```
 
 Both changes wait in the Suggestions inbox until you accept them, and you can undo them later.

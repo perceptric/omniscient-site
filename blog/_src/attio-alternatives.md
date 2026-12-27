@@ -111,7 +111,7 @@ What do you need from your next CRM?
 
 Omniscient is an agentic CRM for the whole sales motion, from finding leads to closing deals. Its built-in agent, Otto, builds lead lists, writes up meetings and keeps deals current. In a small team, that covers much of the upkeep that usually falls on one person, such as adding fields and reminding everyone to log their calls.
 
-After a demo, Otto writes the notes and suggests what to change on the deal. The screenshots below show a made-up company called Northwind. In the first one, a new close date and a new next step are ringed on the right, and each waits for a person to accept or skip it:
+After a demo, Otto writes the notes and suggests what to change on the deal. In the first screenshot below, a new close date and a new next step are ringed on the right, and each waits for a person to accept or skip it:
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggestions waiting on a deal. You accept or skip each one.")
 

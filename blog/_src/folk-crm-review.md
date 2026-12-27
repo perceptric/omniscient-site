@@ -225,7 +225,7 @@ Its strength is how much of the sale it covers. Omniscient is an agentic CRM for
 
 You describe your ideal client, and Otto builds a lead list with work emails. It can also find companies that look like your best client.
 
-On Pro, you can also start with companies that have been on your website. This page lists them, with how many pages they read. The first one has visited four times. (The screenshots here show a made-up company called Northwind.)
+On Pro, you can also start with companies that have been on your website. This page lists them, with how many pages they read. The first one has visited four times.
 
 ![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "Companies visiting your website, on Pro and up")
 
@@ -240,7 +240,6 @@ who: Buyer | Scoping call
 say: We liked the proposal. ==We've set aside $30,000 and want to start in March==, so let's get it signed.
 set: Amount | $22,000 | $30,000
 set: Next step | - | Send paperwork for a March start
-note: Example data
 ```
 
 ### Remembering what a client wanted

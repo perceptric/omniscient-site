@@ -315,7 +315,7 @@ Omniscient is an agentic CRM for the whole sales motion, from finding leads to c
 
 The agent is called Otto. You describe a good buyer, and Otto builds a lead list with work emails. After a demo, it writes the notes and suggests the next step for the rep to accept.
 
-These are Otto's notes from a call. (All our screenshots show a made-up company called Northwind and its made-up customers.) The last part lists the next steps, each with a person's name on it:
+These are Otto's notes from a call. The last part lists the next steps, each with a person's name on it:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Otto's notes, with who does what next")
 

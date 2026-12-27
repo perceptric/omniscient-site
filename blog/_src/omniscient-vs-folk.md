@@ -79,7 +79,7 @@ Omniscient is an agentic CRM for the whole sales motion, which means it covers t
 
 Lead finding helps when you want to sell into an industry where you know almost no one. You tell Otto who you're after, and it returns names and verified work emails. You save the ones worth writing to.
 
-The screenshot below shows that search for logistics. The names come from a made-up example, as do the other Omniscient screenshots in this post. None of these people were in the CRM before someone asked:
+The screenshot below shows that search for logistics. None of these people were in the CRM before someone asked:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "A first list in an industry where you know nobody")
 
@@ -138,7 +138,6 @@ who: Client | Video call
 say: Good news from our side. ==The board wants this running by September, so send the quote next week.==
 set: Close date | Nov 30 | Aug 31
 set: Next step | Check in after the board meets | Send the quote next week
-note: Example data
 ```
 
 Nothing is saved until you accept it. On the deal page, the open suggestions sit in the column on the right, next to the deal's emails and meetings:

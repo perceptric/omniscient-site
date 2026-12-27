@@ -50,7 +50,6 @@ Location | Contact | Start date | Status
 Austin | Dana, site manager | Jan 12 | [+ Live]
 Denver | Luis, front desk lead | Feb 2 | [~ Starting]
 Tampa | Not named yet | Mar 9 | [= Planned]
-note: Example data
 ```
 
 ### What's in the plans
@@ -86,7 +85,7 @@ When a lead writes back, the message goes to the top of your inbox with an answe
 
 ### Getting ready for the meeting
 
-On Pro, you get a one-page brief before each meeting, so you don't have to search old emails for the details. This one comes from Northwind, a made-up company we use for all the Omniscient screenshots here. The most useful parts are "Open items" and "Questions to ask":
+On Pro, you get a one-page brief before each meeting, so you don't have to search old emails for the details. The most useful parts of this one are "Open items" and "Questions to ask":
 
 ![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "Who's coming and what's still open, on one page")
 

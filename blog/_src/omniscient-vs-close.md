@@ -83,7 +83,7 @@ On Pro, Otto, the built-in agent, writes a one-page brief before each meeting. I
 
 ### After the meeting
 
-If you met on Zoom, Google Meet or Teams, the notes and action items are on the deal soon after the meeting ends. The notes below are from Northwind, a made-up company we use for the Omniscient screenshots in this post. They name who signs, what he's waiting for and who owes what next:
+If you met on Zoom, Google Meet or Teams, the notes and action items are on the deal soon after the meeting ends. The notes below name who signs, what he's waiting for and who owes what next:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a 30-minute Google Meet call")
 
@@ -147,7 +147,6 @@ who: Buyer | Second meeting
 say: ==We have $30,000 set aside, and we'd like it done before the summer.== Can you send something I can show my boss?
 set: Amount | $22,000 | $30,000
 set: Close date | Aug 31 | May 29
-note: Example data
 ```
 
 The buyer's words stay next to each suggestion, and the deal only changes when you accept them.

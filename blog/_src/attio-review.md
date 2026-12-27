@@ -266,7 +266,7 @@ We compare 13 options in detail, with prices for each one, in our roundup of [At
 
 Omniscient is an agentic CRM for the whole sales motion. In other words, it covers the work from finding a lead to closing the deal, and it comes with that work already set up.
 
-You can still shape it to fit your team. These are the fields on Companies, where the first five are standard and the team added the last four. The screenshots here show a made-up company called Northwind.
+You can still shape it to fit your team. These are the fields on Companies, where the first five are standard and the team added the last four.
 
 ![The fields on the Companies object in Omniscient, some standard and some custom, such as Relationship, Health, ARR and Plan](/assets/blog/product/data-model.webp "The fields marked Custom are the ones this team added")
 

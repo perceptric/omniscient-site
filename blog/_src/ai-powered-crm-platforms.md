@@ -30,7 +30,7 @@ We compare 11 platforms and work out the costs for a sales team of 10 in a compa
 
 The shared data is what makes it a platform. An AI button added to an older CRM can sum up the record that's open on your screen. On a platform, every agent and every answer uses the same history, so an email a buyer sent in March is still available when someone prepares for a call in June.
 
-A customer record in Omniscient shows how this looks. In the screenshot below, two people wrote in about two different things, and the ringed facts keep both, with their words underneath. All Omniscient screenshots in this guide show a made-up company called Northwind.
+A customer record in Omniscient shows how this looks. In the screenshot below, two people wrote in about two different things, and the ringed facts keep both, with their words underneath.
 
 ![The Lumen Health record in Omniscient with Otto's brief at the top and three facts ringed, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "One record, built from emails by two different people")
 

@@ -103,7 +103,7 @@ Omniscient is an agentic CRM for the whole sales motion, with the AI included in
 
 Otto builds lead lists, writes up meetings and suggests deal changes for you to accept. All of this draws on Omniscience, one shared memory of every customer conversation.
 
-You can see that memory on a customer's record. The one below belongs to a made-up company called Lumen Health. Under each fact is the sentence the customer wrote, with how long ago they wrote it:
+You can see that memory on a customer's record. The one below is for Lumen Health. Under each fact is the sentence the customer wrote, with how long ago they wrote it:
 
 ![The Lumen Health record in Omniscient with Otto's brief at the top and three facts ringed, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "A customer record with the words behind each fact")
 

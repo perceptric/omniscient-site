@@ -56,7 +56,7 @@ The layers also help you during a trial. If the results are poor, you can check 
 
 Memory is the record of every conversation your team has with a customer. An agent can't help with a deal if it never saw the call, so the CRM has to sync your email, calendar and call notes to the right company, person and deal.
 
-The Emails table in Omniscient shows how this works. In the Company column, each thread is already matched to a customer, and nobody filed it by hand. The Omniscient screenshots in this guide show a made-up company called Northwind.
+The Emails table in Omniscient shows how this works. In the Company column, each thread is already matched to a customer, and nobody filed it by hand.
 
 ![The Emails table in Omniscient showing the latest threads, whether the last message was sent or received, and the company each belongs to](/assets/blog/product/emails-list.webp "Every thread is matched to a company")
 
@@ -89,7 +89,6 @@ who: Buyer | Demo call
 say: This would save my team a lot of time. ==Let's do both teams==, and I'll check the budget with finance.
 set: Amount | $18,000 | $36,000
 set: Next step | - | Ask about budget for both teams
-note: Example data
 ```
 
 If the buyer meant it, you accept the suggestion and the amount changes. If they were only thinking out loud, you skip it. Either way, your forecast (your best guess at what will close) stays accurate.

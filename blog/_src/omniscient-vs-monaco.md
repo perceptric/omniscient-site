@@ -78,7 +78,7 @@ Omniscient is an agentic CRM for the whole sales motion, at a price a small team
 
 ![Omniscient homepage](tool:tryomniscient.com)
 
-The sections below follow one deal through the product. The pictures use a made-up company called Northwind.
+The sections below follow one deal through the product.
 
 ### Before the first meeting
 

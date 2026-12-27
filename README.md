@@ -35,7 +35,7 @@ The app itself lives at app.tryomniscient.com. This repo is only the marketing s
 | `blog/_src/<slug>.md` | Blog posts in Markdown. `tools/blog.mjs` writes `blog/<slug>/index.html` and `blog/index.html`. A file whose name starts with `_` is a draft (`_sample.md` uses every block). |
 | `assets/blog.css`, `assets/blog.js` | Blog posts and the index: contents that follow the reading position, the topic filter, shots that play once. |
 | `assets/blog/<slug>/` | A post's pictures, plus the `cover.svg` and `og.png` share image the build writes. |
-| `assets/blog/product/` | Screenshots of the real Omniscient app, shared by every post. The company in them, Northwind, is made up. |
+| `assets/blog/product/` | Screenshots of the real Omniscient app, shared by every post. The company in them is Northwind. |
 | `assets/blog/vendors/` | Other tools' own product pictures that aren't tied to one post. Their captions name the source. |
 | `.htaccess` | 404 page, https/www redirects, icon redirects, unknown paths to the app. |
 

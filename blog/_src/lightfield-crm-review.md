@@ -163,7 +163,7 @@ Five sellers | Take sales calls and email buyers | [~ Capture]
 A founder who joins sales calls | Talks to buyers now and then | [~ Capture]
 An engineer | Looks up what a customer asked for | [+ Viewer]
 A marketer | Asks chat why deals were lost | [+ Viewer]
-note: Example team. Extra capture seats are $200 a month each, billed annually.
+note: Extra capture seats are $200 a month each, billed annually.
 ```
 
 If one of the seven is a founder who joins sales calls, you'd need six capture seats.
@@ -227,7 +227,7 @@ tryomniscient.com | Omniscient | Otto suggests the change and shows the buyer's 
 
 Omniscient pulls in Gmail, Outlook, your calendar and call notes from Zoom, Google Meet and Teams, and puts each one on the right person, company and deal. If a buyer names a number on a call, Otto, the built-in agent, suggests a new amount and next step with the buyer's words beside each. Nothing changes until you accept.
 
-On the deal below, Otto has suggested a new close date and next step. The screenshots here are from Omniscient, with a made-up company called Northwind.
+On the deal below, Otto has suggested a new close date and next step.
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Accept with the check mark, skip with the X")
 

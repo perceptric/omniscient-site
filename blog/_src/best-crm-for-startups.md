@@ -99,7 +99,7 @@ Who sells today?
 
 Omniscient is an agentic CRM for the whole sales motion, so a startup can find leads, follow up and manage deals in one tool. For a growing team, the main benefit is that every new hire starts with the full history of each customer.
 
-That history is easy to search, because reps can ask Otto, the built-in agent. For example, a rep who takes over a deal can ask what the customer agreed to on the last call. In this example from a made-up company called Northwind, the answer covers the start date and what's holding up the signature:
+That history is easy to search, because reps can ask Otto, the built-in agent. For example, a rep who takes over a deal can ask what the customer agreed to on the last call. In this example, the answer covers the start date and what's holding up the signature:
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "A new rep catches up with one question")
 

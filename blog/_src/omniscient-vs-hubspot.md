@@ -83,7 +83,7 @@ Omniscient is an agentic CRM for the whole sales motion, which means it covers t
 
 ![Omniscient homepage](tool:tryomniscient.com)
 
-The three examples below show how this works at different points in a deal. The screenshots are from Omniscient, with a made-up company called Northwind.
+The three examples below show how this works at different points in a deal.
 
 ### Finding buyers
 
@@ -126,7 +126,6 @@ who: Buyer | Pricing call
 say: It looks good to us. ==We'd take 12 seats if we can start before May==, so send me the paperwork this week.
 set: Amount | $24,000 | $36,000
 set: Close date | Jun 30 | Apr 30
-note: Example data
 ```
 
 On the deal itself, each suggestion sits under the field it would change, with a check to accept it and an X to skip it:

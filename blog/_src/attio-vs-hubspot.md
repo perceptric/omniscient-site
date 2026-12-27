@@ -256,7 +256,7 @@ Omniscient is an agentic CRM for the whole sales motion, from finding leads to c
 
 ### Otto finds the leads
 
-You describe the companies you want, and Otto builds a list with work emails. You then choose who to save. The list below is for Northwind, the made-up company in our screenshots:
+You describe the companies you want, and Otto builds a list with work emails. You then choose who to save. Here's a list Otto built:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "Otto's list of buyers, before anyone is saved")
 

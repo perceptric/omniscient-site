@@ -39,7 +39,6 @@ When | What happened | Who needs it later
 March | The demo, and the price you agreed | [= Account executive]
 June | Seats were added | [= Customer success]
 Renewal | The customer asks about March's price | [+ Whoever makes the call]
-note: Example data
 ```
 
 Most of these tools include:
@@ -95,7 +94,7 @@ Omniscient is an agentic CRM for the whole sales motion, from the first lead to 
 
 Everything Otto does runs on Omniscience, one shared memory of every customer conversation. This is especially useful in SaaS, where the person who renews an account is often not the person who sold it. For example, if a customer says they were promised a lower price, you can ask Otto and get the rep's own words, with the date they were written.
 
-The screenshots here show a made-up company called Northwind. Its customer Lumen Health wants to grow from 120 to 200 seats. In the ringed lines on this record, each fact has the customer's own words under it:
+In this example, a customer called Lumen Health wants to grow from 120 to 200 seats. In the ringed lines on this record, each fact has the customer's own words under it:
 
 ![The Lumen Health record in Omniscient with Otto's brief at the top and three facts ringed, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "A customer record with the words behind each fact")
 

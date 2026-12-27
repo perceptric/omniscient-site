@@ -53,7 +53,6 @@ kind: cards
 lock | Security review | Fields for the reviewer, the date and the result. | [= Has its own page]
 doc | Legal sign-off | A rule can hold the deal until legal says yes. | [= Has its own page]
 clock | Yearly renewal | Its own amount and date, separate from the first sale. | [= Has its own page]
-note: Example of how a company might set this up
 ```
 
 ### Room to grow
@@ -190,10 +189,9 @@ kind: quote
 who: Buyer | Teams call
 say: We still want to go ahead. ==Let's do 20 units now, and the other 20 can wait until next year.==
 set: Amount | $40,000 | $20,000
-note: Example data
 ```
 
-The notes are saved on the meeting itself, with what you learned and who does what next. The screenshots here show a made-up company called Northwind.
+The notes are saved on the meeting itself, with what you learned and who does what next.
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a Google Meet call")
 

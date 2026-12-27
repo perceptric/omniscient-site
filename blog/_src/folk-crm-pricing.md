@@ -225,7 +225,7 @@ For more on the features, see our [folk CRM review](/blog/folk-crm-review/). For
 
 Omniscient is an agentic CRM for the whole sales motion, which means it also helps you find buyers you don't know yet. If your network keeps bringing in deals, folk is the cheaper choice. Omniscient also has no phone dialer and no bulk marketing email, and its pipeline board and forecast only start on Pro. It's a newer product too, with a shorter track record.
 
-Omniscient is worth the higher price once you've written to everyone you know and need new buyers. You describe who you sell to, and Otto, the built-in agent, builds a lead list with work emails. (The screenshots show a made-up company called Northwind.) In the example below, Otto has found a list of people, and nobody is added until the rep presses Save:
+Omniscient is worth the higher price once you've written to everyone you know and need new buyers. You describe who you sell to, and Otto, the built-in agent, builds a lead list with work emails. In the example below, Otto has found a list of people, and nobody is added until the rep presses Save:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "48 people to write to, from one sentence")
 

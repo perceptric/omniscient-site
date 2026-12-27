@@ -31,7 +31,6 @@ say: Hi, sorry to write so late. ==Could we get six seats before the end of the 
 set: Seats | - | 6
 set: Close date | - | Mar 31
 set: Next step | - | Send a price for six seats
-note: Example data
 ```
 
 Most AI CRMs share the same core features:
@@ -64,7 +63,7 @@ Once you reach that point, an AI CRM gives you:
 - **Better meetings:** A short brief is ready before you join the call.
 - **One shared memory:** If a rep is off sick, a teammate can see what was promised.
 
-Many teams also want to know whether the AI will email customers without asking. This varies by tool, so check the settings before you connect an inbox. In Omniscient, the first tool on our list, the AI writes the draft and you press send. The screenshot below shows one of these drafts, which stays unsent until the rep opens it in Gmail and sends it. All Omniscient screenshots in this guide show a made-up company called Northwind.
+Many teams also want to know whether the AI will email customers without asking. This varies by tool, so check the settings before you connect an inbox. In Omniscient, the first tool on our list, the AI writes the draft and you press send. The screenshot below shows one of these drafts, which stays unsent until the rep opens it in Gmail and sends it.
 
 ![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft is only a draft until you send it")
 

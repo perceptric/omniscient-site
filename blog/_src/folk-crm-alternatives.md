@@ -41,7 +41,6 @@ col: Maria, the deal | [+ What you're working on]
 + Worth $12,000
 + Waiting on a quote
 + Should be signed by June 30
-note: Example data
 ```
 
 Most of them have these features in common:
@@ -117,7 +116,7 @@ What do you need next?
 
 Omniscient is an agentic CRM for the whole sales motion. That means one tool covers the work from finding a lead to closing the deal, and Otto, its built-in AI agent, does the busy work at each step.
 
-The main difference from folk is where that work starts. folk helps you keep up with people you already know, while Omniscient can also find people you haven't met. You describe who you want to reach, and Otto builds a lead list with their work emails. The screenshots in this section show a made-up company called Northwind, which is looking for heads of operations:
+The main difference from folk is where that work starts. folk helps you keep up with people you already know, while Omniscient can also find people you haven't met. You describe who you want to reach, and Otto builds a lead list with their work emails. This search is for heads of operations:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "One sentence in, 48 leads out. You pick who to save.")
 

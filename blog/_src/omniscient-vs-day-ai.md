@@ -71,7 +71,7 @@ Here's what Omniscient does at each stage of a deal:
 - **Meeting them:** On Pro, you get a one-page brief before the call.
 - **Updating the deal:** When the buyer says they have to be live by May, Otto suggests a new close date with that sentence next to it, and you click accept.
 
-This is how the last step looks on a deal. (Our screenshots use a made-up company, Northwind.) On the right, Otto has suggested an earlier close date and a clearer next step, and both are waiting for someone to accept or skip them:
+This is how the last step looks on a deal. On the right, Otto has suggested an earlier close date and a clearer next step, and both are waiting for someone to accept or skip them:
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "The old value stays until you accept the new one")
 
@@ -143,7 +143,6 @@ Call prep | [+ Slot 3] | Set to run when a meeting is booked
 Friday nudge | [+ Slot 4] | Set to run on a schedule
 Deal risk flag | [+ Slot 5] | Watches for stalled deals
 A sixth job | [- No slot left] | You'd need another agent or a higher tier
-note: Example setup
 ```
 
 ### Omniscient: one agent for everyone

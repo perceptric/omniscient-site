@@ -100,10 +100,9 @@ who: Buyer | Thursday's call
 say: The pilot went well. ==We'll need 25 seats now, not 15==, because the support team wants in too.
 set: Seats | 15 | 25
 set: Amount | $18,000 | $30,000
-note: Example data
 ```
 
-You can also ask Otto which deals need attention. In this example from a made-up company called Northwind, it lists three that close soon, then offers to fix an amount that's out of date:
+You can also ask Otto which deals need attention. In this example, it lists three that close soon, then offers to fix an amount that's out of date:
 
 ![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000 with the Confirm button ringed](/assets/blog/product/otto-deals-this-week.webp "Nothing changes until you press Confirm")
 

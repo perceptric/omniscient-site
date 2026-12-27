@@ -90,7 +90,7 @@ What does your startup want next?
 
 Omniscient is an agentic CRM for the whole sales motion, from the first lead list to the closed deal. It's a good Salesforce alternative if a founder is currently doing the admin's job, because Otto, its built-in agent, takes over much of that work.
 
-The screenshots below come from a made-up company called Northwind. In the first one, a customer needs security answers by Friday before they'll sign. Otto suggests a new next step and an earlier close date, and each one waits for someone to accept or skip it:
+In the first screenshot below, a customer needs security answers by Friday before they'll sign. Otto suggests a new next step and an earlier close date, and each one waits for someone to accept or skip it:
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggestions waiting on a deal")
 

@@ -62,7 +62,7 @@ Omniscient is an agentic CRM for the whole sales motion, so one tool covers find
 
 ![Omniscient homepage](tool:tryomniscient.com)
 
-The easiest way to explain it is to follow one deal from the first list to a change of owner. The screenshots in this post show Northwind, a company we made up.
+The easiest way to explain it is to follow one deal from the first list to a change of owner.
 
 ### Finding the buyer
 
@@ -78,7 +78,6 @@ kind: quote
 who: Buyer | Demo call
 say: We like it, but ==legal has to approve it before we start==.
 set: Next step | Send the quote | Book a call with legal
-note: Example data
 ```
 
 Once you accept the suggestion, the deal is up to date.
@@ -144,7 +143,6 @@ kind: table
 When | What the buyer says | {pipedrive.com} Nova | {tryomniscient.com} Otto
 Monday's call | "Let's go with six seats" | [+ Drafts the update] | [+ Suggests six seats]
 Thursday's email | "Can we make it five?" | [~ Your rep updates it] | [+ Suggests five seats]
-note: Example data
 ```
 
 ## 2. AI features

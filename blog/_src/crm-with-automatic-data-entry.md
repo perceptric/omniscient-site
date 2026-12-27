@@ -95,7 +95,7 @@ What should it fill in for you?
 
 Omniscient is an agentic CRM for the whole sales motion, and data entry is one part of what it does. It fills in your records from three places: Gmail or Outlook, your calendar, and calls on Zoom, Google Meet and Teams. It writes contacts, company details, activity and call notes, and all of this comes with Growth.
 
-**Facts with their source.** On a customer's record, Otto, the built-in agent, writes a short brief and lists what it found. In the example below, it picked up a next step, a deadline and an open question, and you can read the customer's own words under each. All Omniscient screenshots in this guide show a made-up company called Northwind.
+**Facts with their source.** On a customer's record, Otto, the built-in agent, writes a short brief and lists what it found. In the example below, it picked up a next step, a deadline and an open question, and you can read the customer's own words under each.
 
 ![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Nobody typed any of this. Each fact shows where it came from.")
 
@@ -112,7 +112,6 @@ who: Buyer | Email
 say: Thanks for the demo. ==We're also looking at Pipedrive==, so could you send a comparison before Thursday?
 set: Competitor | - | Pipedrive
 set: Next step | - | Send a comparison by Thursday
-note: Example data
 ```
 
 Your reps still have two things to do. They accept or skip each deal change that Otto suggests, and they type a note after a visit or a cell phone call.

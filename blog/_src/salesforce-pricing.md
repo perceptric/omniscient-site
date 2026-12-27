@@ -238,7 +238,7 @@ Omniscient is an agentic CRM for the whole sales motion, from finding leads to c
 
 ### How Otto keeps deals up to date
 
-After a call, Otto suggests the new amount with the buyer's words next to it, and nothing changes until the rep accepts. (The company in these screenshots, Northwind, is made up.) On the deal below, it has suggested a new close date and next step, which you can see on the right:
+After a call, Otto suggests the new amount with the buyer's words next to it, and nothing changes until the rep accepts. On the deal below, it has suggested a new close date and next step, which you can see on the right:
 
 ![An Omniscient opportunity with Otto's brief, a timeline of meetings and emails, and fields such as amount, close date and next step on the right](/assets/blog/product/deal-record.webp "Everything about one deal on one page")
 

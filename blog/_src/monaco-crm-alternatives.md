@@ -104,7 +104,7 @@ What do you need most?
 
 Omniscient is an agentic CRM for the whole sales motion, which means it covers finding leads, contacting them, writing up meetings and managing deals in one place. It suits startups that want to run their own outreach without doing the manual work behind it.
 
-Otto, the built-in agent, handles the list first. You describe your buyer in plain words, and Otto returns leads with their work emails. This example uses a made-up company called Northwind, which is looking for heads of operations in the Midwest:
+Otto, the built-in agent, handles the list first. You describe your buyer in plain words, and Otto returns leads with their work emails. This search is for heads of operations in the Midwest:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "You save only the leads you like")
 

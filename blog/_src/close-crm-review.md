@@ -216,7 +216,7 @@ Close and Omniscient help at different points in a sale. Close is a calling CRM,
 
 If your team makes calls all day, stay with Close. Omniscient has no dialer and no bulk marketing email. The pipeline board and forecast start on Pro, deal reviews come with Enterprise, and it's a newer product with a shorter track record.
 
-Omniscient makes more sense for bigger deals, which often take several meetings. The next three sections show what it does at each stage, with screenshots from a made-up company called Northwind.
+Omniscient makes more sense for bigger deals, which often take several meetings. The next three sections show what it does at each stage.
 
 ### Before the first meeting: building a lead list
 

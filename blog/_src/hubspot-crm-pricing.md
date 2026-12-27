@@ -189,7 +189,6 @@ Month | You get | You use | What happens
 January | 3,000 | 1,200 | [- 1,800 expire]
 February | 3,000 | 4,000 | [- 1,000 over]
 Both months | 6,000 | 5,200 | [~ Still short in February]
-note: Example usage
 ```
 
 If AI agents are the main reason you're buying HubSpot, set a monthly limit during setup and check your usage each week. The total, the reset date and a button to add credits are all in Account and Billing:
@@ -246,7 +245,7 @@ Omniscient is an agentic CRM for the whole sales motion, from finding buyers to 
 
 HubSpot is the better buy for some teams. Omniscient doesn't send bulk marketing email, so if you want to send a monthly newsletter to your whole contact list, use HubSpot. Omniscient has no phone dialer either, and its pipeline board and forecast only start on Pro. It's also a newer product with a shorter track record.
 
-Omniscient suits teams with one of the two problems below. The screenshots show a made-up company called Northwind.
+Omniscient suits teams with one of the two problems below.
 
 #### You don't have enough of the right buyers
 

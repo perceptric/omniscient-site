@@ -228,7 +228,7 @@ There are things you'd give up by switching. Omniscient has no project managemen
 
 ### Finding new clients with Otto
 
-Otto builds lead lists with work emails. You describe a good client in one sentence, such as heads of operations at Midwest logistics companies, and pick from the people it finds. The screenshots here show a made-up company called Northwind.
+Otto builds lead lists with work emails. You describe a good client in one sentence, such as heads of operations at Midwest logistics companies, and pick from the people it finds.
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "Otto lists the matches, and you choose who to save")
 

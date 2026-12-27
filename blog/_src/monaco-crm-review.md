@@ -183,7 +183,7 @@ If any of these apply to you, here are four options:
 
 ### A closer look at Omniscient
 
-Omniscient is an agentic CRM for the whole sales motion, from finding leads to closing deals. It gives you the tools and an AI agent called Otto, and your team stays in charge of the selling. The screenshots below show it with a made-up company called Northwind.
+Omniscient is an agentic CRM for the whole sales motion, from finding leads to closing deals. It gives you the tools and an AI agent called Otto, and your team stays in charge of the selling.
 
 Setup is the part Monaco's team would do for you. In Omniscient, Otto asks for your website and uses it to set up your pipeline and fields:
 

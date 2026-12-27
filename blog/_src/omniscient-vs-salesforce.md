@@ -78,7 +78,7 @@ Omniscient is an agentic CRM for the whole sales motion that a sales manager can
 
 ### Setup starts with your website
 
-Otto, its built-in agent, asks for your website address, then sets up the pipeline, fields and words for your business. This is the first screen you'd see, filled in for Northwind, a made-up company you'll see in all our screenshots:
+Otto, its built-in agent, asks for your website address, then sets up the pipeline, fields and words for your business. This is the first screen you'd see:
 
 ![Otto's first question in Omniscient, asking for a company website so it can set up the pipeline, fields and words for the business](/assets/blog/product/setup-with-otto.webp "Setup starts with your website address")
 
@@ -142,7 +142,6 @@ who: Buyer | Call about the rollout
 say: ==The support team wants in too, so make it 80 seats.== Can you send me a new quote?
 set: Amount | $36,000 | $48,000
 set: Next step | Follow up next week | Send a quote for 80 seats
-note: Example data
 ```
 
 The rep accepts or skips each suggestion, and nothing changes on its own.

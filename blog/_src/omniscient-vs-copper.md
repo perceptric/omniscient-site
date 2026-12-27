@@ -75,7 +75,7 @@ Omniscient is an agentic CRM for the whole sales motion, which starts with findi
 4. On Pro, you get a one-page brief to read before that meeting.
 5. After the meeting, the buyer's budget, timing worries and next step are written up on the deal. You check them and correct anything that's off.
 
-The screenshot below shows the second step for that same request. (The Omniscient screenshots in this post show Northwind, a made-up company.) Otto says how it read the request, then lists the closest matches:
+The screenshot below shows the second step for that same request. Otto says how it read the request, then lists the closest matches:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "48 people you haven't met, and a button to save the ones you want")
 
@@ -132,7 +132,6 @@ who: Client | Scoping call
 say: ==The board meets on the 14th, and we need the price at $60,000 or less.== Can you take another look at the scope?
 set: Amount | $72,000 | $60,000
 set: Next step | Wait for feedback | Send the new price before the 14th
-note: Example data
 ```
 
 You can accept or skip each suggestion. The deal then opens with a short brief from Otto, so whoever looks at it next can see what it's waiting on. In this one, that's a security questionnaire the CFO wants before he signs:

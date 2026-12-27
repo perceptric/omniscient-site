@@ -88,7 +88,6 @@ col: On Growth | [+ Email sync]
 + The email is linked to the contact and the deal
 + Anyone who opens the deal can read it
 + Whoever writes the quote can check it says 40
-note: Example data
 ```
 
 Email sync comes with the Sales Inbox, where you also get:
@@ -237,14 +236,13 @@ kind: quote
 who: Buyer | Second call
 say: We're nearly there. ==Can you send me a new quote for 40 units by Friday?== I'll take it to our owner on Monday.
 set: Next step | Follow up next week | Send the quote for 40 units by Friday
-note: Example data
 ```
 
 ### What it remembers
 
 Every email and meeting is saved in [Omniscience](/product/omniscience/), which is a shared memory that your team and AI agents read from. When a rep leaves, the next one can ask what was promised and see the exact words with their date.
 
-You'll find those words on the customer's record too. In the record below, the three ringed facts each have the line they came from. This is Omniscient with a made-up company called Northwind.
+You'll find those words on the customer's record too. In the record below, the three ringed facts each have the line they came from.
 
 ![The Lumen Health record in Omniscient with Otto's brief at the top and three facts ringed, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "A customer record with the words behind each fact")
 

@@ -58,7 +58,7 @@ An AI CRM writes those records from the email, meeting or call itself, so reps o
 
 ### Meeting prep before a call
 
-Before a call, the AI writes a short brief on who the buyer is and what you promised last time. The example below is from Omniscient, where briefs come with Pro. The screenshots show a made-up company called Northwind. Under "Where things stand", the brief points out that the deal says $36,000, while the buyer's last email points to $48,000:
+Before a call, the AI writes a short brief on who the buyer is and what you promised last time. The example below is from Omniscient, where briefs come with Pro. Under "Where things stand", the brief points out that the deal says $36,000, while the buyer's last email points to $48,000:
 
 ![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "Everything to know before the call, on one page")
 

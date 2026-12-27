@@ -104,7 +104,7 @@ What does your team need most?
 
 Omniscient is an agentic CRM for the whole sales motion, from finding a lead to closing the deal, with an AI agent called Otto that does the busy work along the way. It runs in its own tab instead of a panel in Gmail, so consider that first if your team never wants to leave the inbox.
 
-In return, emails and meetings are added to each client's record for you. For example, when a buyer replies on Sunday night, their email is waiting near the top on Monday, already matched to their company. The screenshots here show a made-up company called Northwind:
+In return, emails and meetings are added to each client's record for you. For example, when a buyer replies on Sunday night, their email is waiting near the top on Monday, already matched to their company:
 
 ![The Emails table in Omniscient showing the latest threads, whether the last message was sent or received, and the company each belongs to](/assets/blog/product/emails-list.webp "Every sales thread, matched to its company")
 

@@ -244,7 +244,7 @@ col: {tryomniscient.com} Omniscient Pro | [+ Clients you want]
 
 Copper helps you manage the clients you have, including the work after the deal closes. Omniscient isn't built for running client projects, and it has no bulk marketing email, so choose Copper if you need either one.
 
-Omniscient is an agentic CRM for the whole sales motion, and that starts with finding the next client. You tell Otto, its built-in agent, who you want to reach, and it builds a list with work emails. (The screenshots show a made-up company called Northwind.) In the example below, a rep asked for heads of operations at logistics companies:
+Omniscient is an agentic CRM for the whole sales motion, and that starts with finding the next client. You tell Otto, its built-in agent, who you want to reach, and it builds a list with work emails. In the example below, a rep asked for heads of operations at logistics companies:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "One sentence in, 48 leads out. The rep picks which ones to save.")
 

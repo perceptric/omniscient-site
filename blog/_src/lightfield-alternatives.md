@@ -95,7 +95,7 @@ What do you need most?
 
 Omniscient is an agentic CRM for the whole sales motion, which means one tool finds leads, writes up meetings and suggests deal updates. Its prices are public, and Growth costs $234 a month for six people.
 
-Record updates come from Otto, the built-in agent. Otto reads the meeting transcript from Zoom, Google Meet or Teams and writes the notes. The notes below are from a call at Northwind, a made-up company, with what was learned and who does what next:
+Record updates come from Otto, the built-in agent. Otto reads the meeting transcript from Zoom, Google Meet or Teams and writes the notes. The notes below show what was learned on a call and who does what next:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a Google Meet call")
 
@@ -108,7 +108,6 @@ who: Buyer | Demo call
 say: ==We'd start with one team, then add the rest in spring.== Can you send me a price for that?
 set: Amount | $30,000 | $10,000
 set: Next step | - | Send a price for one team
-note: Example data
 ```
 
 On the deal, each suggestion appears under the field it would change. You press the check to accept it or the X to skip it:

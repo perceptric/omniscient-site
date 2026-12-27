@@ -81,7 +81,7 @@ How do most of your deals start?
 
 Omniscient is an agentic CRM for the whole sales motion, so a founder can find buyers, follow up and prepare for calls in one tool. The feature founders will use most is the morning digest. Every weekday, it sends you today's meetings, the emails to answer and the deals that need attention.
 
-The example below is from a made-up company called Northwind. The first email to answer is from Lumen Health, which wants a price for 80 more seats:
+In the example below, the first email to answer is from Lumen Health, which wants a price for 80 more seats:
 
 ![A morning digest email from Omniscient: two meetings today, three emails to answer and two deals that need attention](/assets/blog/product/morning-digest.webp "Your sales day in one email")
 

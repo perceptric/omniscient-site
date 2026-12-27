@@ -109,7 +109,7 @@ del{text-decoration-thickness:1px}
 .box{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding:12px 14px;border-radius:14px;box-shadow:var(--card)}
 
 /* platform walk-through: pinned while you scroll on wide screens, a plain list with a sticky menu on small ones */
-.use{--steps:6}.pin{display:contents}
+.use{--steps:5}.pin{display:contents}
 .tabs{position:sticky;top:64px;z-index:5;display:flex;align-items:center;gap:10px;background:#fff;border-bottom:1px solid var(--line);margin-bottom:14px}
 .tabs [role=tablist]{display:flex;gap:clamp(12px,2vw,28px);overflow-x:auto;scrollbar-width:none;flex:1;margin-left:-6px}
 .tabs [role=tab]{flex:none;position:relative;display:flex;align-items:center;gap:9px;min-height:52px;padding:0 6px;font-size:clamp(16px,1.45vw,19px);font-weight:500;letter-spacing:-.02em;border-radius:8px}.tabs [role=tab]:focus-visible{outline:none;background:#f0f0f0}.tabs [role=tab] .i{width:18px;height:18px}

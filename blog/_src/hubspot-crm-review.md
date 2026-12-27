@@ -241,7 +241,7 @@ That work starts with finding buyers. A rep can type "IT managers at mid-size so
 
 ### Reps get a brief before each call
 
-A prep brief is a short summary of what a rep should know before a meeting. On Pro, Otto writes one for each meeting. The one below is from a made-up company called Northwind. Under "Where things stand", it notes that the buyer now wants more seats than the deal says.
+A prep brief is a short summary of what a rep should know before a meeting. On Pro, Otto writes one for each meeting. In the one below, "Where things stand" notes that the buyer now wants more seats than the deal says.
 
 ![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A prep brief, ready before the call")
 
