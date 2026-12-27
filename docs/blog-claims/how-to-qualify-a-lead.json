@@ -1,0 +1,31 @@
+{
+  "evidence_scope": "Frameworks checked against Cognism's sales qualification guide; tryomniscient.com/product/meetings; the clinic call and score are worked examples",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "frameworks",
+      "claim": "BANT is budget, authority, need and timing, one of the oldest and simplest; CHAMP is challenges, authority, money, prioritization; MEDDIC is metrics, economic buyer, decision criteria, decision process, identify pain, champion and suits enterprise sales",
+      "status": "supported",
+      "evidence": "https://www.cognism.com/blog/sales-qualification"
+    },
+    {
+      "id": "length",
+      "claim": "A 15-minute qualifying call",
+      "status": "example",
+      "evidence": "Suggested length"
+    },
+    {
+      "id": "score",
+      "claim": "Ravi scores 2 + 2 + 1 + 2 + 2 = 9 out of 10",
+      "status": "math",
+      "evidence": "Five questions at up to 2 points = 10"
+    },
+    {
+      "id": "omniscient-notes",
+      "claim": "Notes from Zoom, Google Meet and Teams; budget, decision maker and timing filled in with the buyer's words; you approve before anything saves",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    }
+  ]
+}
