@@ -1,0 +1,17 @@
+{
+  "evidence_scope": "Google Contacts, Gmail and Google Account help articles, tryomniscient.com product pages",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "android", "claim": "Contacts app, switch account by profile picture, All contacts, Label; labels on computer; email a label from Gmail; click To, Cc or Bcc in Gmail to pick contacts", "status": "supported", "evidence": "https://support.google.com/contacts/answer/30970"},
+    {"id": "iphone", "claim": "Settings > Apps > Contacts > Add account > Google", "status": "supported", "evidence": "https://support.google.com/accounts/answer/17302831"},
+    {"id": "other", "claim": "Other contacts holds people you emailed, not visible on phones", "status": "supported", "evidence": "https://support.google.com/contacts/answer/1069522"},
+    {"id": "device", "claim": "Contacts saved in device storage stay on that device; Google Contacts sync, not for Workspace accounts", "status": "supported", "evidence": "https://support.google.com/contacts/answer/9423168"},
+    {"id": "trash", "claim": "Trash for 30 days, Recover, Other contacts don't go to Trash, Undo changes drops later contacts", "status": "supported", "evidence": "https://support.google.com/contacts/answer/7280886"},
+    {"id": "operators", "claim": "from:, to:, OR, has:attachment, filename:pdf, quotes, after:/before: with dates such as 2023/01/01 and 2024/01/01, in:anywhere includes Spam and Trash", "status": "supported", "evidence": "https://support.google.com/mail/answer/7190"},
+    {"id": "directory", "claim": "Directory of coworkers shows in work accounts, administrator turns it on", "status": "supported", "evidence": "https://support.google.com/contacts/answer/2590392 and https://support.google.com/contacts/answer/7199294"},
+    {"id": "merge", "claim": "Merge & fix and Merge all", "status": "supported", "evidence": "https://support.google.com/contacts/answer/7078226"},
+    {"id": "omniscient", "claim": "Shared record from Gmail and Outlook, plain-word questions, answers with their source", "status": "supported", "evidence": "https://tryomniscient.com/product/omniscience/ and https://tryomniscient.com/product/ask-ai/"},
+    {"id": "example", "claim": "A maintenance manager for nine bakeries looking for Ralf or Rolf after three years; five people; five seconds", "status": "example", "evidence": "Sample situation"}
+  ]
+}
