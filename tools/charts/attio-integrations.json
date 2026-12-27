@@ -1,0 +1,6 @@
+[{"file":"first-five.svg","svgTitle":"The first five Attio connections for a small team","desc":"Gmail, Typeform, Slack, Stripe, Google Sheets, in that order.","type":"steps","label":"Cooking classes for offices","title":"Five connections, in this order","hero":0,"items":[
+{"icon":"mail","name":"Gmail","text":"Everyone's inbox, not only the boss's"},
+{"icon":"file","name":"Typeform","text":"A new inquiry makes a person and a deal"},
+{"icon":"chat","name":"Slack","text":"One channel, two alerts"},
+{"icon":"dollar","name":"Stripe","text":"Deposit paid, the deal moves on"},
+{"icon":"list","name":"Google Sheets","text":"A row for the chef: date, people, allergies"}]}]
