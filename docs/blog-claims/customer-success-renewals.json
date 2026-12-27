@@ -1,0 +1,43 @@
+{
+  "evidence_scope": "Craft advice and a worked example; Omniscient's customer success page",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "c1",
+      "claim": "Care training seller: 64 nursing homes, 14 renewals (8, 4 and 2) worth $98,000, 46 of 52 staff up to date, price from $6,800 to $7,000, a $200 rise, 40 new courses, renewal September 1; timeline of 120, 90, 60 and 30 days; 20 minutes of prep",
+      "status": "example",
+      "evidence": "Sample situation worded as 'say you sell' and advice"
+    },
+    {
+      "id": "c2",
+      "claim": "$66,000 + $14,000 + $10,000 + $8,000 = $98,000; after: $66,000 + $19,000 + $7,000 + $0 = $92,000; 10+2+1+1 = 14",
+      "status": "math",
+      "evidence": "sums"
+    },
+    {
+      "id": "c3",
+      "claim": "13 of 14 = 93%; 98,000 - 3,000 - 8,000 = $87,000, 89%; 92,000/98,000 = 94%; $3,000 lost on the smaller renewal; gross retention can't exceed 100%",
+      "status": "math",
+      "evidence": "sums"
+    },
+    {
+      "id": "omniscient-cs",
+      "claim": "Renewal dates on the account, view of what renews in the next 90 days with a brief for the owner, accounts gone quiet or that lost a key contact flagged, a health field with your own options that Omniscient can suggest updates to",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/for/customer-success/"
+    },
+    {
+      "id": "omniscient-workflow",
+      "claim": "Workflows start on a stage or field change, new record, booked meeting, email, schedule or webhook, and can send template emails, wait, branch on a reply and alert the owner in Slack",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/workflows/"
+    },
+    {
+      "id": "omniscient-ask",
+      "claim": "You can ask Omniscient about any deal or account in plain words, get a list of deals, and see the quote and date behind an answer",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/"
+    }
+  ]
+}
