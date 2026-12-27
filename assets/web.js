@@ -124,15 +124,15 @@ function mount(root, signal) {
   $$("[data-bill]", root).forEach((b) => (b.onclick = () => { $$("[data-bill]", root).forEach((x) => x.setAttribute("aria-pressed", x === b)); $$("[data-y]", root).forEach((p) => (p.textContent = p.dataset[b.dataset.bill])); }));
   // a plan's tips: Escape closes the open one until the pointer or focus leaves it
   $$(".tp", root).forEach((l) => { l.onkeydown = (e) => e.key === "Escape" && l.classList.add("off"); l.onmouseleave = l.onfocusout = () => l.classList.remove("off"); });
-  // the leads on every plan card: minus and plus move by 50 (hold to go faster) or type a number, and each price is its plan plus its leads (monthTotal() and LEAD_CENTS in the app)
+  // the leads on every plan card: minus and plus move by 50 (hold to go faster) or type a number, and each price is its plan plus its leads (monthTotal() and LEAD_PACK in the app)
   $$("[data-packs]", root).forEach((box) => {
     let n = 750, timer = 0; const set = (x) => { n = Math.min(25000, Math.max(50, Math.round((x || 750) / 50) * 50)); show(); };
     const show = () => {
       const yearly = $('[data-bill="y"]', root)?.getAttribute("aria-pressed") !== "false", s = n.toLocaleString("en-US");
       $$("[data-n]", root).forEach((b) => (b.tagName === "INPUT" ? (b.value = s) : (b.textContent = s)));
       $$("[data-plan]", box).forEach((card) => {
-        const [y, m, c] = card.dataset.plan.split(",").map(Number), t = (yearly ? y : m) + (n * c) / 100;
-        $("[data-tot]", card).textContent = "$" + t.toLocaleString("en-US", { minimumFractionDigits: t % 1 ? 2 : 0 });
+        const [y, m, usd, pack] = card.dataset.plan.split(",").map(Number), t = (yearly ? y : m) + Math.floor(n / pack) * usd;
+        $("[data-tot]", card).textContent = "$" + t.toLocaleString("en-US");
       });
       $$("[data-step]", box).forEach((b) => b.setAttribute("aria-disabled", b.dataset.step < 0 ? n <= 50 : n >= 25000));
     };
