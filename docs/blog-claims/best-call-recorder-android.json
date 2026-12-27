@@ -1,0 +1,72 @@
+{
+  "evidence_scope": "Google Play listings, Google's Phone app help and the pricing pages of Quo, Dialpad, Otter, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "quo-plans",
+      "claim": "Starter $15 a user billed yearly, Business $23 with AI call summaries and transcripts, Scale $35; one number per user; calls and texts to US and Canada; 7-day trial; Sona AI answers calls",
+      "status": "supported",
+      "evidence": "https://www.quo.com/pricing"
+    },
+    {
+      "id": "dialpad-plans",
+      "claim": "Connect Standard $15 a user billed yearly, Pro $25; Sell $39, $59, $79 with AI transcripts, recording, CRM integrations; AI transcripts and recaps",
+      "status": "supported",
+      "evidence": "https://www.dialpad.com/pricing/"
+    },
+    {
+      "id": "otter-plans",
+      "claim": "Free 300 minutes a month; Pro $16.99 monthly with 1,200 (1200) minutes, less yearly; Business $30 monthly; iOS and Android apps; MCP",
+      "status": "supported",
+      "evidence": "https://otter.ai/pricing"
+    },
+    {
+      "id": "gph",
+      "claim": "Phone app is free ($0) and records individual calls, selected contacts or unknown numbers; certain devices and carriers only; participants are notified",
+      "status": "supported",
+      "evidence": "https://support.google.com/phoneapp/answer/9803950"
+    },
+    {
+      "id": "cub",
+      "claim": "4.1 stars, 50M+ (50 million) downloads, automatic recording, WhatsApp and Viber, cloud copies, uses Accessibility services",
+      "status": "supported",
+      "evidence": "https://play.google.com/store/apps/details?id=com.catalinagroup.callrecorder"
+    },
+    {
+      "id": "tap",
+      "claim": "3.6 stars, recordings of any length, transcription, needs 3-way calling, 7-day free trial then a subscription; reviews mention missing recordings",
+      "status": "supported",
+      "evidence": "https://play.google.com/store/apps/details?id=com.tapeacall.com"
+    },
+    {
+      "id": "cx",
+      "claim": "4.0 stars, 10M+ (10 million) downloads, rules per contact, Dropbox and Drive, ads",
+      "status": "supported",
+      "evidence": "https://play.google.com/store/apps/details?id=com.smsrobot.callrecorder"
+    },
+    {
+      "id": "ott3",
+      "claim": "Free plan $0; 4.8 stars on Google Play; records in-person talks",
+      "status": "supported",
+      "evidence": "https://play.google.com/store/apps/details?id=com.aisense.otter"
+    },
+    {
+      "id": "evr",
+      "claim": "4.7 stars, 100M+ (100 million) downloads, no time limits, on-device transcripts, ads",
+      "status": "supported",
+      "evidence": "https://play.google.com/store/apps/details?id=com.coffeebeanventures.easyvoicerecorder"
+    },
+    {
+      "id": "own",
+      "claim": "Upload recordings on Pro; no recorder, no mobile app",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/calls-email-intelligence/"
+    },
+    {
+      "id": "example",
+      "claim": "The insurance call (it's always covered), four minutes, forty minutes, six weeks",
+      "status": "example",
+      "evidence": "the example call"
+    }
+  ]
+}
