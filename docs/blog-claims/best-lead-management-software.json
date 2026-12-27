@@ -1,0 +1,96 @@
+{
+  "evidence_scope": "Product and pricing pages of HubSpot, Pipedrive, Zoho CRM, Freshsales, Close, Nutshell, monday CRM and Omniscient, read December 27, 2026",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "hubspot-plans",
+      "claim": "Free plan is $0. Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales, https://www.hubspot.com/products/crm, https://knowledge.hubspot.com/sequences/create-and-edit-sequences and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "pipedrive-plans",
+      "claim": "14-day trial, no card. Email sync and automations start on Growth (50 automations a company). Leads and deals a seat: 2,500 on Lite, 5,000 on Growth. AI email writing on Premium. LeadBooster included from Premium. No limit on contacts",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "zoho-plans",
+      "claim": "Free ($0) for up to 3 users and 5,000 records. Cadences and forecasting from Standard. Zoho's AI agents and call transcription from Professional. 10 custom fields a module on Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "freshsales-plans",
+      "claim": "Growth $9 a user billed yearly, Pro $39, Enterprise $59. Sequences, contact scoring and deal insights from Pro. Phone, chat and email built in. 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/"
+    },
+    {
+      "id": "close-plans",
+      "claim": "Solo $9 a month billed yearly or $19 monthly for 1 user, Essentials $35 or $49 a user, Growth $99 or $109, Scale $139 or $149. Calls, texts and numbers billed on top. Workflows and Power Dialer from Growth. Call Assistant $50 a month plus $0.02 a minute. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "nutshell-plans",
+      "claim": "Foundation $13 a user billed yearly or $19 monthly, Growth $25 or $32, Pro $42 or $49, Business $59 or $67, Enterprise $79 or $89. 100 open leads on Foundation. Sales automation from Pro. 1,000 marketing contacts cost $25 a month. 14-day trial, no card. Free live support",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "monday-plans",
+      "claim": "Basic $12 a seat billed yearly or $18 monthly, Standard $17 or $25, Pro $28 or $41, seats sold in packs of 3, 5, 10, 15 and up. 1,000 active contacts and deals on Basic, 10,000 on Standard. Sequences and mass email from Pro. 250 automations a month on Standard, 25,000 on Pro. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "pip2",
+      "claim": "Leads Inbox separate from deals; next activity date on each item (https://support.pipedrive.com/en/article/activities); LeadBooster with forms and chat from Premium or as an add-on",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "zoh2",
+      "claim": "Assignment rules, workflows; free for 3 users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "nut2",
+      "claim": "Forms, landing pages and web chat on every plan; free live support",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "clo2",
+      "claim": "Smart Views refill; Power Dialer on Growth",
+      "status": "supported",
+      "evidence": "https://close.com/calling"
+    },
+    {
+      "id": "own",
+      "claim": "Website forms with an owner alert, workflows, follow-ups stop on reply",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/workflows/"
+    },
+    {
+      "id": "four",
+      "claim": "4 x $9 = $36; 4 x $13 = $52; 5 x $12 = $60 (seats in packs of 5); 4 x $20 = $80; 4 x $35 = $140; 4 x $39 = $156",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example",
+      "claim": "Saturday 9:14, Sam and Jo, leads over $10,000, the points table, 50 leads, six tries over three weeks",
+      "status": "example",
+      "evidence": "the example company"
+    }
+  ]
+}
