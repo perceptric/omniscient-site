@@ -1,0 +1,15 @@
+{
+  "evidence_scope": "affinity.co pricing page, MCP announcement and integrations page, Affinity's listing in Claude's marketplace, Claude help center on connectors; folk and Attio facts from their logs; tryomniscient.com. support.affinity.co and developer.affinity.co are blocked on our network, so no Affinity-side clicks are given.",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "plans", "claim": "Hosted MCP server from Scale up (Scale, Advanced, Enterprise), not Essential; four plans; 12 Ascend skills; MCP counts toward the monthly API calls on Scale and Advanced, unlimited on Enterprise; relationship scoring", "status": "supported", "evidence": "https://www.affinity.co/pricing"},
+    {"id": "tools", "claim": "31 tools for Claude, including get_relationship_strengths, get_notes, get_meetings, get_transcript_fragments, create_note, create_reminder, create_list_entry; address https://mcp.affinity.co/mcp; made by Affinity; updates records as deals progress", "status": "supported", "evidence": "https://claude.com/marketplace/plugins/affinity"},
+    {"id": "apps", "claim": "Works with Claude, ChatGPT, Gemini and Copilot by pasting the hosted address; own permissions apply; more write operations coming", "status": "supported", "evidence": "https://www.affinity.co/blog/affinity-is-building-the-best-mcp-for-private-capital and https://www.affinity.co/product/integrations"},
+    {"id": "claude", "claim": "+ then Connectors then Manage connectors; Connect; owner path Organization settings, Connectors, Browse connectors, Add to your team; Tools tab with Always allow, Always ask, Blocked", "status": "supported", "evidence": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"},
+    {"id": "folk", "claim": "folk MCP at https://mcp.folk.app/mcp on every plan", "status": "supported", "evidence": "https://www.folk.app/pricing"},
+    {"id": "attio", "claim": "Attio MCP on all plans; semantic note search, call transcripts, creating fields", "status": "supported", "evidence": "https://docs.attio.com/mcp/overview"},
+    {"id": "omniscient", "claim": "Leads from a description, emails and meetings on the account, call write-ups, MCP on every plan with read only", "status": "supported", "evidence": "https://tryomniscient.com/product/mcp/ and https://tryomniscient.com/pricing/"},
+    {"id": "example", "claim": "A seven-person fund with 40 names, three partners, nine that moved, two years, four months", "status": "example", "evidence": "Sample fund"}
+  ]
+}
