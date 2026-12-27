@@ -42,19 +42,17 @@ If you're five people with a spreadsheet, you can stop reading after the next se
 
 Attio scores the companies that come in and decides who gets a person, so the Details box is where you explain why you're worth forty minutes. It also decides what you'll be shown. Something like this:
 
-```
-We're 6 people and sell audio guides to museums. About 90 open
-deals, each one takes around 9 months, and there are usually 3 or 4
-people involved: a director, someone in education, someone in IT
-and a grant officer.
-
-We're on spreadsheets and Gmail today. In the call I'd like to see:
-1. One deal with four people on it, and how we'd know who's gone quiet
-2. How a grant deadline would show up and remind us
-3. A report of deals by the year the money arrives
-
-We'd like to decide by the end of February.
-```
+> We're 6 people and sell audio guides to museums. About 90 open deals, each one takes around 9 months, and there are usually 3 or 4 people involved: a director, someone in education, someone in IT and a grant officer.
+>
+> We're on spreadsheets and Gmail today. In the call I'd like to see:
+>
+> 1\. One deal with four people on it, and how we'd know who's gone quiet
+>
+> 2\. How a grant deadline would show up and remind us
+>
+> 3\. A report of deals by the year the money arrives
+>
+> We'd like to decide by the end of February.
 
 It's short, and whoever reads it can already build something for you. The date at the end helps too. A salesperson with a date treats you differently from one with a "maybe".
 
