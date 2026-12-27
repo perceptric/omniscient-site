@@ -1,0 +1,6 @@
+[{"file":"check.svg","svgTitle":"The two-minute check","desc":"Five checks before sending an AI follow-up: names, numbers and dates, promises, sensitive remarks, and the first and last line, which you write yourself.","type":"steps","label":"Before you press send","title":"The two-minute check","cols":1,"prefix":"Check","items":[
+{"icon":"user","name":"Names","text":"Transcripts spell them by ear"},
+{"icon":"calendar","name":"Numbers and dates","text":"Find each one in the transcript"},
+{"icon":"hand","name":"Promises","text":"Who said it, and did they say might?"},
+{"icon":"lock","name":"Sensitive remarks","text":"Would you mind if they forwarded it?"},
+{"icon":"pencil","name":"First and last line","text":"Write these two yourself"}]}]

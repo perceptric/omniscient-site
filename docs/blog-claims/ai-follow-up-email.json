@@ -1,0 +1,14 @@
+{
+  "evidence_scope": "Google Meet and Gmail help pages, Microsoft support pages on Copilot in Outlook, tryomniscient.com product pages",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {"id": "meet-notes", "claim": "Take notes for me writes notes into Google Docs, emails the organizer a link to the recap after the meeting, and needs an eligible Workspace edition or Google AI plan", "status": "supported", "evidence": "https://support.google.com/meet/answer/14754931?hl=en&co=GENIE.Platform%3DDesktop"},
+    {"id": "gmail", "claim": "Help me write: Compose or reply, prompt bar at the bottom, Shorten option, uses details from other emails and Drive files, Sources button", "status": "supported", "evidence": "https://support.google.com/mail/answer/13384326?hl=en&co=GENIE.Platform%3DDesktop"},
+    {"id": "outlook", "claim": "Copilot icon, Draft in a new mail", "status": "supported", "evidence": "https://support.microsoft.com/en-us/outlook/copilot-pages/draft-an-email-message-with-copilot-in-outlook"},
+    {"id": "outlook-instructions", "claim": "Draft Instructions in Copilot settings apply to later drafts", "status": "supported", "evidence": "https://support.microsoft.com/en-us/outlook/copilot-outlook/ask-copilot-to-make-email-drafts-sound-like-you"},
+    {"id": "omniscient", "claim": "Omniscient writes notes and action items from Zoom, Google Meet and Teams transcripts; Otto drafts follow-ups in your tone; you send from your own inbox", "status": "supported", "evidence": "https://tryomniscient.com/product/meetings/ , https://tryomniscient.com/product/email-sync/ and https://tryomniscient.com/pricing/"},
+    {"id": "example", "claim": "Call ends 10:58, next at 11, writing at 4:30; a 30-minute call; under 130 words; the finished email is around 100 words", "status": "example", "evidence": "Sample situation: a stock software seller and a brewery with two sites; word count of the sample email"},
+    {"id": "length", "claim": "100 to 150 words covers most calls", "status": "example", "evidence": "Our own rule of thumb, worded as advice"}
+  ]
+}
