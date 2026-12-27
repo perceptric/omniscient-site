@@ -107,5 +107,35 @@
    }
   ],
   "foot": "HubSpot: Seed and Series A founders. Attio: up to 10 users, yearly Pro. Bar length shows the share taken off the list price. From hubspot.com/startups and attio.com/startups, November 2026."
+ },
+ {
+  "file": "sellers-2027.svg",
+  "svgTitle": "Monthly bill for 20 people when only the 12 sellers have paid seats",
+  "desc": "monday CRM Pro $336 instead of $560; Omniscient Pro $828 instead of $1,380; HubSpot Professional $1,200 instead of $2,000.",
+  "type": "bars",
+  "label": "Per month",
+  "title": "20 people, 12 of them sellers",
+  "rows": [
+   {
+    "label": "monday CRM Pro",
+    "logo": "monday.com",
+    "value": 336,
+    "display": "$336"
+   },
+   {
+    "label": "Omniscient Pro",
+    "logo": "tryomniscient.com",
+    "value": 828,
+    "display": "$828",
+    "hero": true
+   },
+   {
+    "label": "HubSpot Professional",
+    "logo": "hubspot.com",
+    "value": 1200,
+    "display": "$1,200"
+   }
+  ],
+  "foot": "With everyone on a paid seat: $560, $1,380 and $2,000."
  }
 ]
