@@ -1,0 +1,4 @@
+[{"file":"reports.svg","svgTitle":"Spam reports out of 1,000 emails","desc":"Google wants fewer than 1 spam report per 1,000 emails. At 3 per 1,000 the trouble starts.","type":"cards","label":"Out of 1,000 emails","title":"How many spam reports are too many?","cols":1,"items":[
+{"icon":"check","name":"Fewer than 1","text":"Where Google wants you","tag":"Below 0.1%"},
+{"icon":"eye","name":"1 or 2","text":"Find out who's annoyed, and why","tag":"0.1 to 0.2%"},
+{"icon":"shield","name":"3 or more","text":"The line Google says never to reach","tag":"0.3%","hero":true}]}]
