@@ -182,5 +182,47 @@
    }
   ],
   "foot": "Salesforce shown for comparison. Plans include different features. Not shown: HubSpot, Close, folk and Nutshell, which price their first plan in other ways, and Pipedrive and Zoho CRM (see their sites)."
+ },
+ {
+  "file": "hiring-year-2027.svg",
+  "type": "bars",
+  "svgTitle": "What a year costs a startup that goes from four sellers to ten",
+  "desc": "Freshsales Enterprise $4,956; Omniscient Pro $5,796; Attio Pro $6,888; Salesforce Pro Suite $8,400; HubSpot Professional $9,900",
+  "label": "Four people for six months, then ten",
+  "title": "A year on the first plan with a forecast",
+  "rows": [
+   {
+    "label": "Freshsales Enterprise",
+    "logo": "freshsales.io",
+    "value": 4956,
+    "display": "$4,956"
+   },
+   {
+    "label": "Omniscient Pro",
+    "logo": "tryomniscient.com",
+    "value": 5796,
+    "display": "$5,796",
+    "hero": true
+   },
+   {
+    "label": "Attio Pro",
+    "logo": "attio.com",
+    "value": 6888,
+    "display": "$6,888"
+   },
+   {
+    "label": "Salesforce Pro Suite",
+    "logo": "salesforce.com",
+    "value": 8400,
+    "display": "$8,400"
+   },
+   {
+    "label": "HubSpot Professional",
+    "logo": "hubspot.com",
+    "value": 9900,
+    "display": "$9,900"
+   }
+  ],
+  "foot": "Before startup discounts. Omniscient is before leads. HubSpot includes $1,500 of onboarding."
  }
 ]
