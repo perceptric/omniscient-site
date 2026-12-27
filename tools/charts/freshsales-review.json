@@ -1,0 +1,4 @@
+[{"file":"plans.svg","svgTitle":"What each Freshsales plan adds","desc":"Growth $9: phone, chat, email, kanban view, basic workflows. Pro $39 adds sales sequences, contact scoring, deal insights and territories. Enterprise $59 adds forecasting insights, custom modules, field permissions and audit logs.","type":"adds","label":"Freshsales","title":"What each plan adds","rows":[
+{"name":"Growth","logo":"freshsales.io","sub":"$9","items":["Phone and chat","Email","Kanban view","Basic workflows"]},
+{"name":"Pro","logo":"freshsales.io","sub":"$39","items":["Sequences","Lead scores","Deal insights","Territories"]},
+{"name":"Enterprise","logo":"freshsales.io","sub":"$59","items":["Forecast insights","Custom modules","Audit logs"]}],"foot":"Per user a month, billed yearly. From freshworks.com/crm/pricing."}]

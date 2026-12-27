@@ -1,0 +1,66 @@
+{
+ "evidence_scope": "freshworks.com: Freshsales pricing, sales, features, Freddy AI and Suite pages; pricing pages of the tools named; tryomniscient.com",
+ "checked": "2026-12-27",
+ "claims": [
+  {
+   "id": "freshsales",
+   "claim": "Freshsales: Growth $9, Pro $39, Enterprise $59 a user a month billed yearly; chat, email and phone, kanban view and basic workflows on Growth; sales sequences, contact scoring, deal insights and territory management on Pro; forecasting insights and custom modules on Enterprise; AI agent $49 per 100 sessions, 500 free once; 14-day trial",
+   "status": "supported",
+   "evidence": "https://www.freshworks.com/crm/pricing/"
+  },
+  {
+   "id": "zoho",
+   "claim": "Zoho CRM: free for 3 users and 5,000 records, paid prices linked and not stated; Standard, Professional and Enterprise; monthly or yearly with no contract; 100,000 records, 10 custom fields per module, cadences and forecasting on Standard; Blueprint and AI agents on Professional; 250 mass emails a day on Standard",
+   "status": "supported",
+   "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and https://www.zoho.com/crm/comparison.html"
+  },
+  {
+   "id": "close",
+   "claim": "Close: Solo $9 for 1 user, Essentials $35, Growth $99, Scale $139 a user a month billed yearly ($19, $49, $109, $149 monthly); calling, email and SMS built in on every plan, usage billed on top; Power Dialer and Workflows on Growth; everyone on one plan; free migration from other CRMs; no free plan, 14-day trial",
+   "status": "supported",
+   "evidence": "https://www.close.com/pricing"
+  },
+  {
+   "id": "omniscient",
+   "claim": "Omniscient: Basic $39, Pro $69, Enterprise $339 a seat a month billed yearly ($47, $83, $407 monthly), leads from $0.04, 14-day trial with 100 leads and no card; pipeline board, outreach, past and new email sync, custom objects, workflows and MCP on every plan; call notes from Zoom, Meet and Teams transcripts, deal updates with quotes, forecast, asking about deals and free seats for teammates who don't sell on Pro; roles and field permissions and SSO on Enterprise; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn steps wait in To do; no dialer, no bulk newsletters",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/ and the product pages"
+  },
+  {
+   "id": "features",
+   "claim": "Rotten deals by deal age; phone with call logs and recordings; website chat; two-way email with Gmail and Outlook add-ons; offline mode, check-in and voice notes in the mobile app; Freshdesk sync shows tickets; 14-day trial without a card; Freddy scores contacts, finds duplicates, detects out-of-office replies, deal insights",
+   "status": "supported",
+   "evidence": "https://www.freshworks.com/crm/features/"
+  },
+  {
+   "id": "freddy",
+   "claim": "Freddy writes emails and scores contacts",
+   "status": "supported",
+   "evidence": "https://www.freshworks.com/crm/freddy-ai/"
+  },
+  {
+   "id": "suite",
+   "claim": "Freshsales Suite combines sales and marketing: campaigns, landing pages, segments",
+   "status": "supported",
+   "evidence": "https://www.freshworks.com/crm/suite/ and https://www.freshworks.com/crm/features/"
+  },
+  {
+   "id": "addons",
+   "claim": "Branded documents $19 a user a month; AI agent $49 per 100 sessions, 500 free once per account; bought sessions expire with the payment cycle; annual billing saves 20%",
+   "status": "supported",
+   "evidence": "https://www.freshworks.com/crm/pricing/"
+  },
+  {
+   "id": "math",
+   "claim": "Five people: $45, $195, $295; 300 chats at $49 per 100 is $147 a month; 500 free sessions last under two months",
+   "status": "math",
+   "evidence": "5x9, 5x39, 5x59; 3x49; 500/300"
+  },
+  {
+   "id": "example",
+   "claim": "A scaffolding rental firm with five sellers; 300 chats a month; last 20 won deals; 21 days",
+   "status": "example",
+   "evidence": "Sample team"
+  }
+ ]
+}
