@@ -202,25 +202,25 @@ function mount(root, signal) {
   $$("[data-bill]", root).forEach((b) => (b.onclick = () => { $$("[data-bill]", root).forEach((x) => x.setAttribute("aria-pressed", x === b)); $$("[data-y]", root).forEach((p) => (p.textContent = p.dataset[b.dataset.bill])); }));
   // a plan's tips: Escape closes the open one until the pointer or focus leaves it
   $$(".tp", root).forEach((l) => { l.onkeydown = (e) => e.key === "Escape" && l.classList.add("off"); l.onmouseleave = l.onfocusout = () => l.classList.remove("off"); });
-  // the leads on every plan card: minus and plus move by 50 (hold to go faster) or type a number, and each price is its plan plus its leads (monthTotal() and LEAD_PACK in the app)
-  $$("[data-packs]", root).forEach((box) => {
-    let n = 750, timer = 0; const set = (x) => { n = Math.min(25000, Math.max(50, Math.round((x || 750) / 50) * 50)); show(); };
+  // the leads on each plan card: the plan's own come with it, minus and plus move by 500 (hold to go faster), and the tip and the price show what the extra ones add
+  $$("[data-packs] [data-plan]", root).forEach((card) => {
+    const [y, m, cents, inc] = card.dataset.plan.split(",").map(Number), top = 25000, f = (x) => x.toLocaleString("en-US");
+    let n = inc, timer = 0;
     const show = () => {
-      const yearly = $('[data-bill="y"]', root)?.getAttribute("aria-pressed") !== "false", s = n.toLocaleString("en-US");
-      $$('[data-n=""]', root).forEach((b) => (b.tagName === "INPUT" ? (b.value = s) : (b.textContent = s)));
-      $$("[data-plan]", box).forEach((card) => {
-        const [y, m, usd, pack] = card.dataset.plan.split(",").map(Number), t = (yearly ? y : m) + Math.floor(n / pack) * usd;
-        $("[data-tot]", card).textContent = "$" + t.toLocaleString("en-US");
-      });
-      $$("[data-step]", box).forEach((b) => b.setAttribute("aria-disabled", b.dataset.step < 0 ? n <= 50 : n >= 25000));
+      const yearly = $('[data-bill="y"]', root)?.getAttribute("aria-pressed") !== "false", more = n - inc, usd = more * cents / 100;
+      $("[data-leads]", card).textContent = f(n);
+      $("[data-tot]", card).textContent = "$" + f((yearly ? y : m) + usd);
+      $("[data-xt]", card).textContent = more ? `Includes $${f(usd)} for ${f(more)} extra leads` : (yearly ? "Billed yearly" : "Billed monthly");
+      $("[data-t1]", card).textContent = more ? `${f(more)} extra leads: +$${f(usd)} a month` : `${f(inc)} leads included`;
+      $("[data-t2]", card).textContent = more ? `${f(inc)} come with the plan. Extra leads are ${cents} cents each.` : `Extra leads are ${cents} cents each. Press + to add 500 for $${cents * 5} a month.`;
+      $$("[data-step]", card).forEach((b) => b.setAttribute("aria-disabled", b.dataset.step < 0 ? n <= inc : n >= top));
     };
-    const stop = () => { clearTimeout(timer); timer = 0; };
-    $$("[data-step]", box).forEach((b) => {
-      let held = false; const by = +b.dataset.step, go = (wait) => { timer = setTimeout(() => { held = true; set(n + by); go(70); }, wait); };
+    const set = (x) => { n = Math.min(top, Math.max(inc, x)); show(); }, stop = () => { clearTimeout(timer); timer = 0; };
+    $$("[data-step]", card).forEach((b) => {
+      let held = false; const by = +b.dataset.step, go = (wait) => { timer = setTimeout(() => { held = true; set(n + by); go(90); }, wait); };
       b.onpointerdown = () => { held = false; stop(); go(400); }; b.onpointerup = b.onpointerleave = b.onpointercancel = stop;
       b.onclick = () => { if (!held) set(n + by); held = false; };
     });
-    $$("input[data-n]", box).forEach((b) => { b.onfocus = () => b.select(); b.onchange = () => set(+b.value.replace(/\D/g, "")); b.onkeydown = (e) => e.key === "Enter" && b.blur(); });
     signal?.addEventListener("abort", stop);
     $$("[data-bill]", root).forEach((b) => b.addEventListener("click", show, { signal })); show();
   });
