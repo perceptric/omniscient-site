@@ -7,6 +7,9 @@ import hashlib, html, os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 SITE = 'https://tryomniscient.com'
+# The extension's Chrome Web Store page. Paste the link here once it's live: the Chrome extension page then says
+# "Add to Chrome". While it's empty, the page points to the free trial and the extension's page in the app's Settings.
+STORE = ''
 
 
 def read(*p):
@@ -33,6 +36,24 @@ def stamp(text):
 for name in ('web-figures.js', 'web.js', 'app-demo.html'):
     write(stamp(read(ROOT, 'assets', name)), ROOT, 'assets', name)
 
+
+
+def installs():
+    """The extension page's buttons, and how step 2 says to add it, with or without a store link."""
+    arrow = '<svg class="i" aria-hidden="true"><use href="#i-ArrowRight"/></svg>'
+    app, demo = 'https://app.tryomniscient.com/signup', 'mailto:hello@tryomniscient.com?subject=Omniscient%20demo'
+
+    def pair(tone):
+        if STORE:
+            return (f'<a class="b{tone}" href="{STORE}"><img src="/assets/logos/web/chrome.svg" alt="">Add to Chrome</a>'
+                    f'<a class="b o" href="{app}">Start free trial</a>')
+        return f'<a class="b{tone}" href="{app}">Start free trial {arrow}</a><a class="b o" href="{demo}">Book a demo</a>'
+    step = (f'Get it from the <a href="{STORE}">Chrome Web Store</a>, then sign in with your Omniscient account.' if STORE else
+            'In Omniscient, open Settings and choose Chrome extension under Connections.')
+    return {'{{install}}': pair(''), '{{install-night}}': pair(' l'), '{{install-step}}': step}
+
+
+INSTALLS = installs()
 NAV, FOOTER = read(HERE, 'nav.html').strip(), read(HERE, 'footer.html').strip()
 ICONS = dict(re.findall(r'(?s)<symbol id="([\w-]+)"(.*?</symbol>)', read(HERE, 'icons.html')))
 SCRIPT = read(ROOT, 'assets', 'web.js')
@@ -42,6 +63,8 @@ FROM_SCRIPT = {'i-' + n for n in re.findall(r'"([A-Z][A-Za-z0-9]+)"', SCRIPT)}
 def page(path, source):
     meta, body = source.split('\n---\n', 1)
     meta = dict(line.split(': ', 1) for line in meta.splitlines())
+    for k, v in INSTALLS.items():
+        body = body.replace(k, v)
     title, text = html.escape(meta['title']), html.escape(meta['description'])
     url = f'{SITE}/{path}/' if path else f'{SITE}/'
     used = set(re.findall(r'href="#([\w-]+)"', NAV + body + FOOTER)) | FROM_SCRIPT
@@ -50,6 +73,8 @@ def page(path, source):
     nav = NAV.replace(f'<a href="/{path}/"', f'<a aria-current="page" href="/{path}/"') if path else NAV
     globe = '<script src="/assets/web-globe.js" defer></script>\n' if 'id="horizon"' in body else ''
     globe += '<script src="/assets/web-cosmos.js" defer></script>\n' if 'id="brain"' in body else ''
+    globe += '<script type="module" src="/assets/web-ext.js"></script>\n' if 'id="ext"' in body else ''
+    ext = '<link rel="stylesheet" href="/assets/web-ext.css">\n' if 'id="ext"' in body else ''
     return stamp(f'''<!doctype html>
 <html lang="en-US">
 <head>
@@ -79,7 +104,7 @@ def page(path, source):
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap">
 <link rel="stylesheet" href="/assets/web-scenes.css">
 <link rel="stylesheet" href="/assets/web.css">
-</head>
+{ext}</head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>{icons}</defs></svg>
 {NAV if not path else nav}
