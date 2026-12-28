@@ -121,6 +121,12 @@
       "claim": "Omar's tile company, 400 square meters, six countries, eight people on one number",
       "status": "example",
       "evidence": "the example company"
+    },
+    {
+      "id": "omniscient-new-sums",
+      "claim": "Omniscient sums on the new plans: 4 x $139 = $556",
+      "status": "math",
+      "evidence": "4 x $139 = $556. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

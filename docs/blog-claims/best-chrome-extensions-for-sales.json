@@ -109,6 +109,12 @@
       "claim": "Nineteen icons and eleven hidden, a day with 9:05, 9:40, 10:15, 11:00, 14:30 and 16:00, twelve supplier pages, Sara and Tom",
       "status": "example",
       "evidence": "the example day"
+    },
+    {
+      "id": "omniscient-new-plans",
+      "claim": "Omniscient plans: $139: Pro, billed yearly; 750: verified contacts a seat each month on Email",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

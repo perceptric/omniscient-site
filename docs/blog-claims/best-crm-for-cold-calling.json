@@ -109,6 +109,12 @@
       "claim": "Three callers with 60 calls a day, a call to Dana at 9, 180 numbers, 20 seconds, 10 and 4:50, 20, 30, 40 and 100 calls a day as a rule of thumb",
       "status": "example",
       "evidence": "the example team and our own rough guide"
+    },
+    {
+      "id": "omniscient-new-sums",
+      "claim": "Omniscient sums on the new plans: 750 contacts on one Email seat / 10 per mobile number = 75",
+      "status": "math",
+      "evidence": "750 contacts on one Email seat / 10 per mobile number = 75. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

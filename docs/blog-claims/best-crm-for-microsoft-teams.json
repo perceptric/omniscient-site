@@ -133,6 +133,12 @@
       "claim": "The list covers 9 tools",
       "status": "supported",
       "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "omniscient-new-sums",
+      "claim": "Omniscient sums on the new plans: 12 x $139 = $1,668",
+      "status": "math",
+      "evidence": "12 x $139 = $1,668. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

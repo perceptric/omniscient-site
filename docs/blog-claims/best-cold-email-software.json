@@ -91,6 +91,12 @@
       "claim": "Tom, the Leeds building, shelves, days 1, 4, 11 and 25, 20 a day, 200 heads of logistics, 60-odd words, 100,000 emails, ten and 30 minutes, 20 minutes for the records",
       "status": "example",
       "evidence": "the example email"
+    },
+    {
+      "id": "omniscient-new-plans",
+      "claim": "Omniscient plans: $139: Pro, billed yearly; 750: verified contacts a seat each month on Email",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

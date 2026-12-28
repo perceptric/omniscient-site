@@ -151,6 +151,18 @@
       "claim": "The post covers 11 tools; HubSpot, Clarify and Streak list a free plan at $0",
       "status": "supported",
       "evidence": "https://www.clarify.ai/pricing and https://www.hubspot.com/products/sales and https://www.streak.com/pricing"
+    },
+    {
+      "id": "omniscient-new-plans",
+      "claim": "Omniscient plans: $139: Pro, billed yearly; $167: Pro, billed monthly; $95: Multichannel, billed monthly; 1,500: verified contacts a seat each month on Pro; 750: verified contacts a seat each month on Email",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
+    },
+    {
+      "id": "omniscient-new-sums",
+      "claim": "Omniscient sums on the new plans: 5 x $139 = $695; 5 x 750 = 3,750",
+      "status": "math",
+      "evidence": "5 x $139 = $695; 5 x 750 = 3,750. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

@@ -85,6 +85,12 @@
       "claim": "The form took ten minutes; a cake for forty",
       "status": "example",
       "evidence": "a sample freelancer"
+    },
+    {
+      "id": "omniscient-new-plans",
+      "claim": "Omniscient plans: $139: Pro, billed yearly; 1,500: verified contacts a seat each month on Pro; 750: verified contacts a seat each month on Email",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

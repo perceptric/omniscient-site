@@ -85,6 +85,12 @@
       "claim": "Forty people (40), 30 quotes, 20 open quotes, eleven seconds, four steps over three weeks, ten minutes, twenty minutes",
       "status": "example",
       "evidence": "the example small businesses"
+    },
+    {
+      "id": "omniscient-new-sums",
+      "claim": "Omniscient sums on the new plans: 3 x $79 = $237",
+      "status": "math",
+      "evidence": "3 x $79 = $237. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

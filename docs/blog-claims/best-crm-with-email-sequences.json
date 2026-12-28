@@ -73,6 +73,12 @@
       "claim": "The list covers 9 tools",
       "status": "supported",
       "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "omniscient-new-sums",
+      "claim": "Omniscient sums on the new plans: 3 x 750 = 2,250",
+      "status": "math",
+      "evidence": "3 x 750 = 2,250. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

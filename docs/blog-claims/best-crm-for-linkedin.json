@@ -157,6 +157,12 @@
       "claim": "From December 20, 2026 the connections export has name, profile URL and connection date, without email, company or title",
       "status": "supported",
       "evidence": "https://www.linkedin.com/help/linkedin/answer/a1339364"
+    },
+    {
+      "id": "omniscient-new-sums",
+      "claim": "Omniscient sums on the new plans: 2 x $79 = $158; 2 x $39 = $78",
+      "status": "math",
+      "evidence": "2 x $79 = $158; 2 x $39 = $78. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

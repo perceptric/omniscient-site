@@ -109,6 +109,12 @@
       "claim": "Marek, ten salespeople, Leeds",
       "status": "example",
       "evidence": "the example company"
+    },
+    {
+      "id": "omniscient-new-plans",
+      "claim": "Omniscient plans: 1,500: verified contacts a seat each month on Pro; 750: verified contacts a seat each month on Email",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

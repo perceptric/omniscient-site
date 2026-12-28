@@ -103,6 +103,12 @@
       "claim": "Leila, payroll, 200 saved people, 50 people, fifteen minutes split 3, 5, 4, 2 and 1, three gyms",
       "status": "example",
       "evidence": "the example routine"
+    },
+    {
+      "id": "omniscient-new-plans",
+      "claim": "Omniscient plans: $139: Pro, billed yearly; $79: Multichannel, billed yearly; 1,000: verified contacts a seat each month on Multichannel; 1,500: verified contacts a seat each month on Pro; 750: verified contacts a seat each month on Email",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

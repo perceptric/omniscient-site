@@ -103,6 +103,12 @@
       "claim": "5 x $13 = $65; 5 x $18 = $90; 5 x $9 = $45; 5 x $20 = $100; 5 x $29 = $145; 5 x $39 = $195",
       "status": "math",
       "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "omniscient-new-plans",
+      "claim": "Omniscient plans: $139: Pro, billed yearly; 1,500: verified contacts a seat each month on Pro; 750: verified contacts a seat each month on Email",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

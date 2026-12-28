@@ -103,6 +103,18 @@
    "claim": "Dental chair seller, two reps, 150 clinics, 5,000 people, two weeks, eleven of twelve clinics, ten years of contacts",
    "status": "example",
    "evidence": "Sample workload"
+  },
+  {
+   "id": "omniscient-new-plans",
+   "claim": "Omniscient plans: 750: verified contacts a seat each month on Email",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
+  },
+  {
+   "id": "omniscient-new-sums",
+   "claim": "Omniscient sums on the new plans: 2 x $95 = $190",
+   "status": "math",
+   "evidence": "2 x $95 = $190. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
   }
  ]
 }

@@ -127,6 +127,18 @@
       "claim": "The setup takes ten minutes; a partner with eight founder calls a week",
       "status": "example",
       "evidence": "A sample workload and a rough setup time"
+    },
+    {
+      "id": "omniscient-new-plans",
+      "claim": "Omniscient plans: 1,500: verified contacts a seat each month on Pro; 750: verified contacts a seat each month on Email",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
+    },
+    {
+      "id": "omniscient-new-sums",
+      "claim": "Omniscient sums on the new plans: 5 x $139 = $695",
+      "status": "math",
+      "evidence": "5 x $139 = $695. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

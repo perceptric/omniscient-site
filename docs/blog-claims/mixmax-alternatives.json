@@ -79,6 +79,18 @@
    "claim": "Speakers bureau with four agents, 250 organizers each, 2028 conferences, three sample emails on day 0, 4 and 14, 20-minute intro, two minutes, 0:40, ten people",
    "status": "example",
    "evidence": "Sample workload and template"
+  },
+  {
+   "id": "omniscient-new-plans",
+   "claim": "Omniscient plans: $139: Pro, billed yearly; $79: Multichannel, billed yearly; 750: verified contacts a seat each month on Email",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
+  },
+  {
+   "id": "omniscient-new-sums",
+   "claim": "Omniscient sums on the new plans: 4 x $79 = $316",
+   "status": "math",
+   "evidence": "4 x $79 = $316. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
   }
  ]
 }

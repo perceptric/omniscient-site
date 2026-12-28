@@ -79,6 +79,12 @@
       "status": "supported",
       "claim": "monday CRM seats are sold in packs of 3, 5, 10, 15, 20, 25, 30 and 40",
       "evidence": "https://monday.com/crm/pricing"
+    },
+    {
+      "id": "omniscient-new-sums",
+      "claim": "Omniscient sums on the new plans: 12 x $139 = $1,668; 12 x 1,500 = 18,000",
+      "status": "math",
+      "evidence": "12 x $139 = $1,668; 12 x 1,500 = 18,000. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

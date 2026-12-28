@@ -109,6 +109,12 @@
       "claim": "Gianna, six restaurants a day, twenty cards, Lucio's",
       "status": "example",
       "evidence": "a team of four selling wine, used as the example"
+    },
+    {
+      "id": "omniscient-new-plans",
+      "claim": "Omniscient plans: $139: Pro, billed yearly; 1,500: verified contacts a seat each month on Pro; 750: verified contacts a seat each month on Email",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

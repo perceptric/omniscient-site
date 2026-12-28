@@ -73,6 +73,12 @@
    "claim": "Driving school with two branches, five office users, sixty chats a week, ten lessons, 9:40 message, day 12, four numbers, ten chats a week",
    "status": "example",
    "evidence": "Sample business"
+  },
+  {
+   "id": "omniscient-new-sums",
+   "claim": "Omniscient sums on the new plans: 5 x $139 = $695",
+   "status": "math",
+   "evidence": "5 x $139 = $695. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
   }
  ]
 }

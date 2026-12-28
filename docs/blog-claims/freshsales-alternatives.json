@@ -109,6 +109,12 @@
    "claim": "A solar installer with seven people in sales; 10 or 80 calls a day; property managers in Arizona with 50 to 200 people",
    "status": "example",
    "evidence": "Sample team for the math"
+  },
+  {
+   "id": "omniscient-new-sums",
+   "claim": "Omniscient sums on the new plans: 7 x 750 = 5,250",
+   "status": "math",
+   "evidence": "7 x 750 = 5,250. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
   }
  ]
 }

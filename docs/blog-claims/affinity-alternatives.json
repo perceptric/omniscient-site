@@ -109,6 +109,12 @@
    "claim": "A private equity firm of eight; a firm with 80 people; ten mandates a year; a new fund with 60 companies; an advisor with 20 years of contacts",
    "status": "example",
    "evidence": "Sample firms"
+  },
+  {
+   "id": "omniscient-new-sums",
+   "claim": "Omniscient sums on the new plans: 8 seats x $139 x 12 = $13,344",
+   "status": "math",
+   "evidence": "8 seats x $139 x 12 = $13,344. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
   }
  ]
 }

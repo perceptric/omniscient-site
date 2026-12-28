@@ -283,6 +283,12 @@
       "claim": "The post compares 13 CRMs",
       "status": "math",
       "evidence": "13 numbered entries"
+    },
+    {
+      "id": "omniscient-new-sums",
+      "claim": "Omniscient sums on the new plans: 5 x 1,500 = 7,500",
+      "status": "math",
+      "evidence": "5 x 1,500 = 7,500. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

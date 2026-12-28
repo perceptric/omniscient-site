@@ -91,6 +91,12 @@
       "claim": "Saturday 9:14, Sam and Jo, leads over $10,000, the points table, 50 leads, six tries over three weeks",
       "status": "example",
       "evidence": "the example company"
+    },
+    {
+      "id": "omniscient-new-plans",
+      "claim": "Omniscient plans: 1,500: verified contacts a seat each month on Pro; 750: verified contacts a seat each month on Email",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

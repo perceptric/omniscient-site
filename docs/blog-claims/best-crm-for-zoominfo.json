@@ -109,6 +109,12 @@
       "claim": "Baker & Sons with 140 employees; 48 people in the screenshot",
       "status": "example",
       "evidence": "a sample company"
+    },
+    {
+      "id": "omniscient-new-sums",
+      "claim": "Omniscient sums on the new plans: 10 x 750 = 7,500",
+      "status": "math",
+      "evidence": "10 x 750 = 7,500. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

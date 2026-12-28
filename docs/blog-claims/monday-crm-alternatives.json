@@ -97,6 +97,12 @@
    "claim": "A translation agency with five sellers, 2,300 contacts and deals and a board with 23 columns",
    "status": "example",
    "evidence": "Sample team for the math"
+  },
+  {
+   "id": "omniscient-new-sums",
+   "claim": "Omniscient sums on the new plans: 5 x $139 = $695",
+   "status": "math",
+   "evidence": "5 x $139 = $695. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
   }
  ]
 }

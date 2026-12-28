@@ -127,6 +127,12 @@
       "claim": "A training company with three people, 4,000 contacts and twenty live quotes; the lead search for HR managers at companies with 200 to 1,000 people; deal number 51",
       "status": "example",
       "evidence": "a sample company and a sample search"
+    },
+    {
+      "id": "omniscient-new-sums",
+      "claim": "Omniscient sums on the new plans: 3 x 750 = 2,250",
+      "status": "math",
+      "evidence": "3 x 750 = 2,250. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

@@ -91,6 +91,18 @@
       "claim": "40 tabs, 39 of them Gmail, the 40th the CRM; 15 minutes; 80 activities by Tuesday",
       "status": "example",
       "evidence": "a typical day"
+    },
+    {
+      "id": "omniscient-new-plans",
+      "claim": "Omniscient plans: $139: Pro, billed yearly; 750: verified contacts a seat each month on Email",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
+    },
+    {
+      "id": "omniscient-new-sums",
+      "claim": "Omniscient sums on the new plans: 3 x $79 = $237",
+      "status": "math",
+      "evidence": "3 x $79 = $237. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

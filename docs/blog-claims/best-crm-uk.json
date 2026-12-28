@@ -103,6 +103,18 @@
       "claim": "A kitchen company in Leeds with six people, forty restaurants, forty-question form, 8 January",
       "status": "example",
       "evidence": "the example business and our own suggestion"
+    },
+    {
+      "id": "omniscient-new-plans",
+      "claim": "Omniscient plans: $139: Pro, billed yearly; 1,500: verified contacts a seat each month on Pro; 750: verified contacts a seat each month on Email",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
+    },
+    {
+      "id": "omniscient-new-sums",
+      "claim": "Omniscient sums on the new plans: 6 x $39 = $234; 6 x $139 = $834",
+      "status": "math",
+      "evidence": "6 x $39 = $234; 6 x $139 = $834. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

@@ -91,6 +91,18 @@
       "claim": "$84,000 or $91,000, 4:30 on Friday, Dan at 90 percent, 60 charts, twenty sales a month, 8 in 10, 3 in 10, the hotel, 15 minutes",
       "status": "example",
       "evidence": "the example team"
+    },
+    {
+      "id": "omniscient-new-plans",
+      "claim": "Omniscient plans: $139: Pro, billed yearly; 1,500: verified contacts a seat each month on Pro; 750: verified contacts a seat each month on Email",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
+    },
+    {
+      "id": "omniscient-new-sums",
+      "claim": "Omniscient sums on the new plans: 6 x $139 = $834",
+      "status": "math",
+      "evidence": "6 x $139 = $834. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

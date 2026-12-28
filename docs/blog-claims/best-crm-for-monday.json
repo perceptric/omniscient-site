@@ -97,6 +97,12 @@
       "claim": "A company of twelve where three people sell and nine deliver",
       "status": "example",
       "evidence": "a sample team"
+    },
+    {
+      "id": "omniscient-new-plans",
+      "claim": "Omniscient plans: 1,500: verified contacts a seat each month on Pro; 750: verified contacts a seat each month on Email",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

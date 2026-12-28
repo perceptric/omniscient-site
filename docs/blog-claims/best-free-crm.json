@@ -91,6 +91,12 @@
       "claim": "The list covers 11 free CRMs; 100% free question in the FAQ",
       "status": "supported",
       "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "omniscient-new-plans",
+      "claim": "Omniscient plans: $139: Pro, billed yearly",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

@@ -109,6 +109,12 @@
       "claim": "212 contacts, Mike Osei, 140 people, 80,000 records, 50 people, tools A and B, 95% match rate, 20%",
       "status": "example",
       "evidence": "the example list"
+    },
+    {
+      "id": "omniscient-new-plans",
+      "claim": "Omniscient plans: $139: Pro, billed yearly; 1,500: verified contacts a seat each month on Pro; 750: verified contacts a seat each month on Email",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
     }
   ]
 }

@@ -91,6 +91,12 @@
    "claim": "Pages were read on December 27, 2026",
    "status": "supported",
    "evidence": "docs/blog-prices.md and the pages above"
+  },
+  {
+   "id": "omniscient-new-plans",
+   "claim": "Omniscient plans: 750: verified contacts a seat each month on Email",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
   }
  ]
 }

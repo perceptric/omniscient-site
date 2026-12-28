@@ -2,25 +2,137 @@
  "evidence_scope": "Less Annoying CRM's homepage, pricing, tour, about, integrations and comparison pages and its help center; tryomniscient.com/pricing and product pages",
  "checked": "2026-12-27",
  "claims": [
-  {"id":"price","claim":"$15 per user a month plus tax, one tier, no contract, 30-day trial without a card, unlimited pipelines and custom fields, 25GB per user, HIPAA and BAA, free email and phone support, 50,000 suggested contact limit, mobile app","status":"supported","evidence":"https://www.lessannoyingcrm.com/pricing"},
-  {"id":"company","claim":"Two brothers, 2009, self-funded, 10,000+ small businesses, morning email of what's due","status":"supported","evidence":"https://www.lessannoyingcrm.com/"},
-  {"id":"discount","claim":"No annual or volume discount, and the reason","status":"supported","evidence":"https://www.lessannoyingcrm.com/help/discounts-for-advanced-payments-or-volume-licensing"},
-  {"id":"tour","claim":"Board and list view with totals by status, activity reports exported to a spreadsheet, form builder, read-only/no access/full access per person, two-way Google and Outlook calendar sync","status":"supported","evidence":"https://www.lessannoyingcrm.com/tour"},
-  {"id":"email","claim":"Logs Gmail, Microsoft or IMAP, up to 3 accounts, only emails going forward, only existing contacts, first 5 recipients, forwarding by hand works","status":"supported","evidence":"https://www.lessannoyingcrm.com/help/log-email-communication-with-a-contact-or-a-company"},
-  {"id":"bulk","claim":"LACRM doesn't handle email directly; Mailchimp or Tarvent for bulk email","status":"supported","evidence":"https://www.lessannoyingcrm.com/help/how-can-i-send-emails-to-groups-of-people"},
-  {"id":"automations","claim":"Actions: assign, note, task, group, pipeline item; run by hand, on a status change or when a form is submitted","status":"supported","evidence":"https://www.lessannoyingcrm.com/help/creating-automations and https://www.lessannoyingcrm.com/help-topics/automations"},
-  {"id":"ai","claim":"No built-in AI, the warning, AppConnect, third-party MCP server and Zapier","status":"supported","evidence":"https://www.lessannoyingcrm.com/help/using-ai-with-lacrm"},
-  {"id":"forecast","claim":"Sales forecasting and a built-in email client are marked with a cross for Less Annoying CRM","status":"supported","evidence":"https://www.lessannoyingcrm.com/comparison/pipedrive-vs-less-annoying-crm"},
-  {"id":"integrations","claim":"JustCall, CallHippo, AppConnect, Mailchimp, Zapier, open API","status":"supported","evidence":"https://www.lessannoyingcrm.com/integrations"},
-  {"id":"industries","claim":"Setups for insurance agents, consultants, real estate agents, nonprofits and more","status":"supported","evidence":"https://www.lessannoyingcrm.com/industry"},
-  {"id":"support","claim":"Phone support 9 AM to 4:30 PM Central on weekdays; £14 in pounds","status":"supported","evidence":"https://www.lessannoyingcrm.com/help/can-i-use-lacrm-if-im-not-in-the-us"},
-  {"id":"cancel","claim":"Data kept for a year after closing","status":"supported","evidence":"https://www.lessannoyingcrm.com/help/data-after-account-cancellation"},
-  {"id":"imports","claim":"The team helps with the first 3 imports","status":"supported","evidence":"https://www.lessannoyingcrm.com/help-topics/importing-contacts"},
-  {"id":"close","claim":"Close has calling built in on every plan","status":"supported","evidence":"https://www.close.com/pricing"},
-  {"id":"pipedrive","claim":"Pipedrive has a forecast view","status":"supported","evidence":"docs/blog-tool-facts.md (support.pipedrive.com, read December 26, 2026)"},
-  {"id":"hubspot","claim":"HubSpot runs sales and marketing on one database","status":"supported","evidence":"docs/blog-tool-facts.md (HubSpot, read December 26, 2026)"},
-  {"id":"omniscient","claim":"Omniscient Basic $39 and Pro $69 a seat a month billed yearly plus leads; call notes on Pro; past emails sync; 14-day trial","status":"supported","evidence":"https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/email-sync/"},
-  {"id":"math","claim":"3 users: $45 a month, $540 a year; on Omniscient $117 or $207 a month before leads","status":"math","evidence":"3 x $15 = $45, x 12 = $540; 3 x $39 = $117; 3 x $69 = $207"},
-  {"id":"example","claim":"A cleaning company with three office staff, about 180 clients and 40 open quotes, and a 7 AM email; fifteen calls a week","status":"example","evidence":"A sample business to show a week of use"}
+  {
+   "id": "price",
+   "claim": "$15 per user a month plus tax, one tier, no contract, 30-day trial without a card, unlimited pipelines and custom fields, 25GB per user, HIPAA and BAA, free email and phone support, 50,000 suggested contact limit, mobile app",
+   "status": "supported",
+   "evidence": "https://www.lessannoyingcrm.com/pricing"
+  },
+  {
+   "id": "company",
+   "claim": "Two brothers, 2009, self-funded, 10,000+ small businesses, morning email of what's due",
+   "status": "supported",
+   "evidence": "https://www.lessannoyingcrm.com/"
+  },
+  {
+   "id": "discount",
+   "claim": "No annual or volume discount, and the reason",
+   "status": "supported",
+   "evidence": "https://www.lessannoyingcrm.com/help/discounts-for-advanced-payments-or-volume-licensing"
+  },
+  {
+   "id": "tour",
+   "claim": "Board and list view with totals by status, activity reports exported to a spreadsheet, form builder, read-only/no access/full access per person, two-way Google and Outlook calendar sync",
+   "status": "supported",
+   "evidence": "https://www.lessannoyingcrm.com/tour"
+  },
+  {
+   "id": "email",
+   "claim": "Logs Gmail, Microsoft or IMAP, up to 3 accounts, only emails going forward, only existing contacts, first 5 recipients, forwarding by hand works",
+   "status": "supported",
+   "evidence": "https://www.lessannoyingcrm.com/help/log-email-communication-with-a-contact-or-a-company"
+  },
+  {
+   "id": "bulk",
+   "claim": "LACRM doesn't handle email directly; Mailchimp or Tarvent for bulk email",
+   "status": "supported",
+   "evidence": "https://www.lessannoyingcrm.com/help/how-can-i-send-emails-to-groups-of-people"
+  },
+  {
+   "id": "automations",
+   "claim": "Actions: assign, note, task, group, pipeline item; run by hand, on a status change or when a form is submitted",
+   "status": "supported",
+   "evidence": "https://www.lessannoyingcrm.com/help/creating-automations and https://www.lessannoyingcrm.com/help-topics/automations"
+  },
+  {
+   "id": "ai",
+   "claim": "No built-in AI, the warning, AppConnect, third-party MCP server and Zapier",
+   "status": "supported",
+   "evidence": "https://www.lessannoyingcrm.com/help/using-ai-with-lacrm"
+  },
+  {
+   "id": "forecast",
+   "claim": "Sales forecasting and a built-in email client are marked with a cross for Less Annoying CRM",
+   "status": "supported",
+   "evidence": "https://www.lessannoyingcrm.com/comparison/pipedrive-vs-less-annoying-crm"
+  },
+  {
+   "id": "integrations",
+   "claim": "JustCall, CallHippo, AppConnect, Mailchimp, Zapier, open API",
+   "status": "supported",
+   "evidence": "https://www.lessannoyingcrm.com/integrations"
+  },
+  {
+   "id": "industries",
+   "claim": "Setups for insurance agents, consultants, real estate agents, nonprofits and more",
+   "status": "supported",
+   "evidence": "https://www.lessannoyingcrm.com/industry"
+  },
+  {
+   "id": "support",
+   "claim": "Phone support 9 AM to 4:30 PM Central on weekdays; £14 in pounds",
+   "status": "supported",
+   "evidence": "https://www.lessannoyingcrm.com/help/can-i-use-lacrm-if-im-not-in-the-us"
+  },
+  {
+   "id": "cancel",
+   "claim": "Data kept for a year after closing",
+   "status": "supported",
+   "evidence": "https://www.lessannoyingcrm.com/help/data-after-account-cancellation"
+  },
+  {
+   "id": "imports",
+   "claim": "The team helps with the first 3 imports",
+   "status": "supported",
+   "evidence": "https://www.lessannoyingcrm.com/help-topics/importing-contacts"
+  },
+  {
+   "id": "close",
+   "claim": "Close has calling built in on every plan",
+   "status": "supported",
+   "evidence": "https://www.close.com/pricing"
+  },
+  {
+   "id": "pipedrive",
+   "claim": "Pipedrive has a forecast view",
+   "status": "supported",
+   "evidence": "docs/blog-tool-facts.md (support.pipedrive.com, read December 26, 2026)"
+  },
+  {
+   "id": "hubspot",
+   "claim": "HubSpot runs sales and marketing on one database",
+   "status": "supported",
+   "evidence": "docs/blog-tool-facts.md (HubSpot, read December 26, 2026)"
+  },
+  {
+   "id": "omniscient",
+   "claim": "Omniscient Basic $39 and Pro $69 a seat a month billed yearly plus leads; call notes on Pro; past emails sync; 14-day trial",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/email-sync/"
+  },
+  {
+   "id": "math",
+   "claim": "3 users: $45 a month, $540 a year; on Omniscient $117 or $207 a month before leads",
+   "status": "math",
+   "evidence": "3 x $15 = $45, x 12 = $540; 3 x $39 = $117; 3 x $69 = $207"
+  },
+  {
+   "id": "example",
+   "claim": "A cleaning company with three office staff, about 180 clients and 40 open quotes, and a 7 AM email; fifteen calls a week",
+   "status": "example",
+   "evidence": "A sample business to show a week of use"
+  },
+  {
+   "id": "omniscient-new-plans",
+   "claim": "Omniscient plans: $139: Pro, billed yearly",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
+  },
+  {
+   "id": "omniscient-new-sums",
+   "claim": "Omniscient sums on the new plans: 3 x $139 = $417",
+   "status": "math",
+   "evidence": "3 x $139 = $417. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
+  }
  ]
 }
