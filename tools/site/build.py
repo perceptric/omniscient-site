@@ -48,8 +48,8 @@ def installs():
             return (f'<a class="b{tone}" href="{STORE}"><img src="/assets/logos/web/chrome.svg" alt="">Add to Chrome</a>'
                     f'<a class="b o" href="{app}">Start free trial</a>')
         return f'<a class="b{tone}" href="{app}">Start free trial {arrow}</a><a class="b o" href="{demo}">Book a demo</a>'
-    step = (f'Get it from the <a href="{STORE}">Chrome Web Store</a>, then sign in with your Omniscient account.' if STORE else
-            'In Omniscient, open Settings and choose Chrome extension under Connections.')
+    step = (f'Get it from the <a href="{STORE}">Chrome Web Store</a>, then click Connect in Omniscient, under Settings, Chrome extension.' if STORE else
+            'In Omniscient, open Settings, then Chrome extension. Download it there, add it to Chrome and click Connect.')
     return {'{{install}}': pair(''), '{{install-night}}': pair(' l'), '{{install-step}}': step}
 
 

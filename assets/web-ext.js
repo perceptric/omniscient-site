@@ -1,4 +1,4 @@
-// The Chrome extension page: a browser you can use (four pages, each with its own save) and the LinkedIn to-do list.
+// The Chrome extension page: a browser you can use (five pages, each with its own save) and the LinkedIn to-do list.
 // The browser walks through its pages once by itself, until someone uses it or pauses the motion.
 const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -9,7 +9,8 @@ const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const show = (n) => {
     tabs.forEach((t, i) => { t.setAttribute("aria-selected", i === n); t.tabIndex = i === n ? 0 : -1; panes[i].classList.toggle("on", i === n); });
     const l = tabs[n].parentNode; l.scrollLeft = tabs[n].offsetLeft - l.offsetLeft - (l.clientWidth - tabs[n].offsetWidth) / 2;
-    $("[data-at]", url).textContent = tabs[n].dataset.url; url.classList.toggle("web", !tabs[n].dataset.url.startsWith("linkedin"));
+    $("[data-at]", url).textContent = tabs[n].dataset.url; url.classList.toggle("web", !/^(linkedin|mail)/.test(tabs[n].dataset.url));
+    $("img", url).src = `/assets/logos/web/${tabs[n].dataset.url.startsWith("mail") ? "gmail" : "linkedin"}.svg`;
   };
   const save = (pane) => {
     const b = $("[data-save]", pane); if (b.getAttribute("aria-disabled") === "true") return;
@@ -48,11 +49,13 @@ const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
     $("[data-sent]", li).onclick = () => {
       const tag = $(".t", li); tag.textContent = "Sent"; tag.classList.replace("bl", "g"); li.classList.remove("on");
       const next = items[i + 1], n = items.length - i - 1; left.textContent = n ? `${n} left` : "All done for today";
-      if (next) { next.classList.add("on"); $("[data-sent]", next).focus({ preventScroll: true }); }
+      if (next) { next.classList.add("on"); $("[data-insert]", next).focus({ preventScroll: true }); }
     };
+    // as in the extension: the words go in the open chat, the person presses Send, and the step marks itself sent
+    $("[data-insert]", li).onclick = (e) => { const b = e.currentTarget; if (b.dataset.in) return; b.dataset.in = 1; b.textContent = "Now press Send on LinkedIn"; setTimeout(() => li.classList.contains("on") && $("[data-sent]", li).click(), 1800); };
     $("[data-copy]", li).onclick = async (e) => {
       const b = e.currentTarget;
-      try { await navigator.clipboard.writeText($(".x-msg p", li).textContent); b.textContent = "Copied"; setTimeout(() => (b.textContent = "Copy message"), 1600); } catch { getSelection().selectAllChildren($(".x-msg p", li)); }
+      try { await navigator.clipboard.writeText($(".x-msg p", li).textContent); b.textContent = "Copied"; setTimeout(() => (b.textContent = "Copy"), 1600); } catch { getSelection().selectAllChildren($(".x-msg p", li)); }
     };
   });
 }
