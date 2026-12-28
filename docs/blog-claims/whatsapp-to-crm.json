@@ -3,6 +3,7 @@
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
+    {"id": "omniscient-history", "claim": "Old WhatsApp chats come over to Omniscient when you connect", "status": "supported", "evidence": "docs/blog-owner-facts.md (confirmed December 28, 2026)"},
     {"id": "omniscient", "claim": "Business number only, sign in with Meta, one number for the team, matched by phone number, reply from the record, new number becomes a person, templates after 24 hours, everyone can see; no calls", "status": "supported", "evidence": "https://tryomniscient.com/product/whatsapp/"},
     {"id": "hubspot", "claim": "Marketing or Service Hub Professional or Enterprise; steps; messages leave the app; no history; Unknown visitor; 24-hour sessions; personal accounts can't connect", "status": "supported", "evidence": "https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox"},
     {"id": "pipedrive-setup", "claim": "Beta, Growth plan and up, global admin, setup steps, works with the WhatsApp Business app, 180 days of messages and 14 days of media", "status": "supported", "evidence": "https://support.pipedrive.com/en/article/whatsapp-integration-setup"},

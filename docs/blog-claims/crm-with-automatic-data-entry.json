@@ -6,7 +6,7 @@
       "id": "omni-new-people",
       "claim": "Omniscient creates a new person when someone new turns up in your email; sync settings decide who is added",
       "status": "supported",
-      "evidence": "Confirmed by the site owner on December 28, 2026; sync settings as in the live post, https://tryomniscient.com/blog/crm-with-automatic-data-entry/"
+      "evidence": "docs/blog-owner-facts.md (confirmed December 28, 2026); sync settings as in the live post, https://tryomniscient.com/blog/crm-with-automatic-data-entry/"
     },
     {
       "id": "omni-prices",

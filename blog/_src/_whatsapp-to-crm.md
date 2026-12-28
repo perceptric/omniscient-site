@@ -35,7 +35,7 @@ kind: table
 # WhatsApp in four CRMs and tools
 > From each company's own pages, December 27, 2026
 Setup | Where chats show up | Old chats | Good to know
-{tryomniscient.com} Omniscient | On the person, next to emails and meetings | Not promised. Ask us | [= One number for the team]
+{tryomniscient.com} Omniscient | On the person, next to emails and meetings | [+ Brought in] | [= One number for the team]
 {hubspot.com} HubSpot | In the shared inbox and on the contact | [- Not brought in] | [~ Leaves the phone app]
 {pipedrive.com} Pipedrive | Sales Inbox, and on people and deals | [+ Up to 180 days] | [~ Beta, Growth plan and up]
 {zapier.com} Zapier | Wherever you send them | [- Not brought in] | [= For other CRMs]
@@ -52,7 +52,7 @@ This one is ours. It's a CRM that keeps your emails and meetings on each custome
 4. Send a test: Write to the number from your own phone and look at your record.
 ```
 
-From then on, new chats land on the person with that phone number, and everyone on your team can see them. You answer from the record, and it goes out from your business number. If a new number writes in, it becomes a new person with their WhatsApp name, and you can link them to a company.
+Your old chats come over too, so last week's order is there on the first day. From then on, new chats land on the person with that phone number, and everyone on your team can see them. You answer from the record, and it goes out from your business number. If a new number writes in, it becomes a new person with their WhatsApp name, and you can link them to a company.
 
 ![A record in Omniscient with emails, meetings and other conversations in order](/assets/blog/product/deal-timeline.webp "WhatsApp chats join the emails and meetings on the record")
 
@@ -127,7 +127,7 @@ So write three templates before you need them. For Noor:
 3. If we leave this CRM one day, what happens to the number and the chats?
 4. Who on the team can read the messages?
 
-I'd get the first two answers in writing. For Pipedrive and HubSpot they're above. For ours, write to us before you connect, since our page doesn't promise either one.
+I'd get the first two answers in writing. For Pipedrive and HubSpot they're above. In Omniscient, your old chats come over. Ask us how far back they go, and whether the app on your phone keeps working, before you connect your main number.
 
 If you're nervous, use a new number for the first month. Put it on your website and leave the old one alone. You'll learn how it feels with ten customers and not with all of them.
 
@@ -149,7 +149,7 @@ Before any of that, fix the phone numbers. Then somebody writes "same as last we
 Q: Can I connect my personal WhatsApp to a CRM?
 A: Not to Omniscient, HubSpot or Pipedrive. They connect through WhatsApp's official business platform, which needs a WhatsApp Business number.
 Q: Will my old WhatsApp chats show up in the CRM?
-A: It depends on the CRM. HubSpot only brings in new messages. Pipedrive can import up to 180 days if you connect the WhatsApp Business app and approve sharing. Export important chats before you start.
+A: It depends on the CRM. Omniscient brings your old chats over. HubSpot only brings in new messages. Pipedrive can import up to 180 days if you connect the WhatsApp Business app and approve sharing. Export important chats before you start.
 Q: Can I still use WhatsApp on my phone after connecting?
 A: HubSpot's help page says messages stop showing in the app after you connect. Pipedrive can work side by side with the WhatsApp Business app. Always ask before you connect your main number.
 Q: Is WhatsApp CRM integration free?
