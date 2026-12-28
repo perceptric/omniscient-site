@@ -249,7 +249,8 @@ Every image needs alt text, and every SVG a `<title>`.
 - **Not served:** `Caddyfile` answers 403 for any path with a part that starts with `_` (so `blog/_src/`) and for
   `*.shot.html`; the `Dockerfile` keeps sources, docs and tools out of the finished image.
 - **Publishing on a schedule:** the server does it by itself. `docs/blog-queue.csv` gives each queued post a random time
-  (`publish_at`, UTC), 4 or 5 a day. A finished draft is `blog/_src/_<slug>.md` with `slug: <slug>`, its pictures in
+  (`publish_at`, UTC), 4 or 5 a day: best-CRM lists first, plus one beginner (TOFU) article a day. No "vs" or pricing
+  posts. A finished draft is `blog/_src/_<slug>.md` with `slug: <slug>`, its pictures in
   `assets/blog/<slug>/` and its claim log in `docs/blog-claims/`. Each site build packs the next 30 days of finished posts
   into the image, and `deploy/serve.sh` on the server puts each one live within 20 seconds of its time, even if GitHub is
   down. A post whose facts will be over 14 days old by then stays out until they're checked again (90 days for a post with
@@ -257,6 +258,10 @@ Every image needs alt text, and every SVG a `<title>`.
   - `node tools/blog-publish.mjs` shows what's due, what's coming up and what's missing.
   - `node tools/blog-publish.mjs --catch-up` records the posts that went live in this repo. Run it now and then, and commit.
   - `https://tryomniscient.com/version.json` shows the last post the server put up and how many are waiting.
+  - The daily writing run makes sure every post due in the next 48 hours says "ready", whichever writer it belongs to: when
+    one waits on old facts, reread its sources, fix every price or limit that changed, then set the log's `checked` to that
+    day (`"prices": false` marks a post with no prices). Never change the date without rereading. The `writer` column
+    splits the unwritten posts between writing sessions.
   - To move or stop a post, change its `publish_at` or `status` in the queue and push before its time. To pause them all,
     do that for every row.
 - **Removing a post:** delete its `.md`, `blog/<slug>/` and `assets/blog/<slug>/`, add its path to the "Removed pages" redirect in `Caddyfile` (else the server sends it to the app), then run `--all`.
