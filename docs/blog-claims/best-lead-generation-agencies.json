@@ -1,0 +1,72 @@
+{
+  "evidence_scope": "Websites and pricing pages of Belkins, CIENCE, Martal, SalesRoads, Callbox and Cleverly, read December 28, 2026",
+  "checked": "2026-12-28",
+  "claims": [
+    {
+      "id": "belk",
+      "claim": "Retainer from 220 appointments a year, pay per meeting from 10 per package, email, calls, SMS, LinkedIn, ads; weekly strategy meetings on the retainer",
+      "status": "supported",
+      "evidence": "https://belkins.io/pricing and https://belkins.io/"
+    },
+    {
+      "id": "cien",
+      "claim": "Campaign team $2,000, platform $499, SDR $1,750 offshore or $3,500 US and Europe; $4,249 starting price; monthly; under 14 days; one month with 10 held meetings $5,474; bonus counts held meetings even if the buyer doesn't buy",
+      "status": "supported",
+      "evidence": "https://www.cience.com/pricing/"
+    },
+    {
+      "id": "cien2",
+      "claim": "$2,000 + $499 + $3,500 = $5,999; $5,474 / 10 = $547; $5,474 / 4 = $1,369",
+      "status": "math",
+      "evidence": "sums from the pricing page"
+    },
+    {
+      "id": "mart",
+      "claim": "Flat monthly fee, Tier 2 through negotiation and signature; typical two-rep month 7,500-12,000 emails, 1,300-1,700 calls, 7-10 booked meetings",
+      "status": "supported",
+      "evidence": "https://martal.ca/pricing/"
+    },
+    {
+      "id": "srds",
+      "claim": "$11,950 per four weeks for 1 SDR, $16,750 for 2, $23,500 for 3; never shared; cancel anytime; works in your CRM",
+      "status": "supported",
+      "evidence": "https://salesroads.com/pricing/"
+    },
+    {
+      "id": "srd2",
+      "claim": "52 weeks / 4 = 13 bills a year, not 12",
+      "status": "math",
+      "evidence": "sums"
+    },
+    {
+      "id": "call",
+      "claim": "Campaigns in Thai, Vietnamese, Mandarin, Filipino, Portuguese, Spanish; event follow-up; in-house staff; software, IT and cybersecurity",
+      "status": "supported",
+      "evidence": "https://www.callboxinc.com/"
+    },
+    {
+      "id": "clev",
+      "claim": "LinkedIn plans $397 to $997 a month; cold email pay per meeting-ready lead with no contract; no guarantee on numbers",
+      "status": "supported",
+      "evidence": "https://www.cleverly.co/faq"
+    },
+    {
+      "id": "lirule",
+      "claim": "LinkedIn doesn't allow software that automates activity",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "own",
+      "claim": "Finds companies, checks emails, writes and follows up; Pro $69 a seat; no phone dialer",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "example",
+      "claim": "Bruno at 2 p.m., customers worth $10,000, $300, $2,000, $3,000 and $20,000, 200 cards from a fair, 90 days, ten strangers",
+      "status": "example",
+      "evidence": "the example buyer"
+    }
+  ]
+}
