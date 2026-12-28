@@ -31,7 +31,7 @@ A deck arrives | 1,000 | [+ Sort, sum up, find doubles]
 A first call | 200 | [+ Notes, so you can listen]
 A proper look | 40 | [+ Research, questions, memo]
 Yes | 6 | [~ This bit's yours]
-No, but keep an eye on them | 300 | [+ Remember why, and when to look again]
+No, but keep an eye on them | 300 | [+ Remember why you passed]
 ```
 
 ## The 8 best AI tools for investment teams
