@@ -13,7 +13,7 @@
     {"id": "streak", "claim": "CRM inside Gmail; Chrome, Safari and Edge", "status": "supported", "evidence": "https://www.streak.com/"},
     {"id": "pipedrive", "claim": "Gmail add-on from Google Workspace Marketplace, side panel with person, deals, activities, notes; add new people", "status": "supported", "evidence": "https://support.pipedrive.com/en/article/pipedrive-gmail-add-on"},
     {"id": "linkedin", "claim": "LinkedIn doesn't permit unauthorized extensions that copy data or automate activity; accounts can be restricted", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"},
-    {"id": "omniscient", "claim": "Extension saves people and companies, side panel with owner, deal stage and emails, LinkedIn steps sent by hand, Chrome, Edge, Arc, Brave, only when you click", "status": "supported", "evidence": "https://tryomniscient.com/product/chrome-extension/"},
+    {"id": "omniscient", "claim": "Extension saves people and companies, side panel with owner, deal stage and emails, LinkedIn steps by hand from To do, or sent from your own account on Multichannel, Chrome, Edge, Arc, Brave, only when you click", "status": "supported", "evidence": "https://tryomniscient.com/product/chrome-extension/"},
     {"id": "date", "claim": "Pages read on December 27, 2026", "status": "supported", "evidence": "https://knowledge.hubspot.com/connected-email/how-to-install-hubspot-sales and the pages above, opened December 27, 2026"},
     {"id": "aside", "claim": "Free PDF converter from 2023", "status": "example", "evidence": "Aside"}
   ]

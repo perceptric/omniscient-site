@@ -41,7 +41,7 @@ Two names are missing from this list, 4Degrees and DealCloud. Both are made for 
 
 ## The Bill for Eight People
 
-![Yearly cost for eight people: Affinity Advanced $21,600, Salesforce Pro Suite $9,600, Attio Pro $7,836, Omniscient Pro $6,624, Streak Pro+ $6,624, Copper Professional $5,664, folk Premium $4,608, Dex Team $3,744 and Clarify Starter $480](eight-people.svg "Eight people for a year, at each vendor's yearly price")
+![Yearly cost for eight people: Affinity Advanced $21,600, Omniscient Pro $13,344, Salesforce Pro Suite $9,600, Attio Pro $7,836, Streak Pro+ $6,624, Copper Professional $5,664, folk Premium $4,608, Dex Team $3,744 and Clarify Starter $480](eight-people.svg "Eight people for a year, at each vendor's yearly price")
 
 Clarify isn't a typo. It charges per workspace, not per person. More on the catch below.
 
@@ -129,7 +129,7 @@ Then look at [Omniscient](/). It logs email and meetings by itself too, then doe
 
 **What it lacks next to Affinity:** relationship scores, LPs, funds and PitchBook. If those words mean something to you every day, choose one of the first five.
 
-**For eight:** $6,624 a year on Pro or $3,744 on Basic, plus any leads you buy.
+**For eight:** $13,344 a year on Pro, or $3,744 on Email. Pro has the call notes, deal reviews and forecast. That makes it the most expensive after Affinity on the chart above, so start with Email if lists, outreach and a pipeline are all you need.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=affinity-alternatives&start=crm

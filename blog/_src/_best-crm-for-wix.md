@@ -226,12 +226,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/) with 750 verified contacts
+- Multichannel: $79/month with 1,000 contacts, adds LinkedIn
+- Pro: $139/month with 1,500 contacts, adds call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**One person pays:** $39 a month on Basic, plus leads
+**One person pays:** $39 a month on Email
 
 ## All 7, on one screen
 
@@ -243,7 +244,7 @@ Zoho CRM | zoho.com | Zapier | $0 | No budget
 monday CRM | monday.com | Zapier | $36 | Requests and schedule
 HubSpot | hubspot.com | Zapier | $60 | Instant replies
 Streak | streak.com | Gmail | $147 | Gmail people
-Omniscient | tryomniscient.com | API | $39 plus leads | Winning offices
+Omniscient | tryomniscient.com | API | $39 | Winning offices
 ```
 
 ![Monthly price for three people: Zoho CRM $0, Freshsales $27, monday CRM $36, Omniscient for one $39, Less Annoying CRM $45, HubSpot $60, Streak $147](/assets/blog/best-crm-for-wix/three-people.svg)
@@ -287,5 +288,5 @@ A: If you've ever lost a job because a message was forgotten, yes. One saved wee
 ```
 
 ```cta
-Find the offices around the corner. 300 leads free.
+Find the offices around the corner. 300 contacts free.
 ```

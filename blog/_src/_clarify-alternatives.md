@@ -57,7 +57,7 @@ And here's the bit the price tables hide:
 | Tool | People | AI and automation |
 |---|---|---|
 | Clarify | Free to add | Credits, shared by everyone |
-| Omniscient | Counted | Included in the plan. New leads cost extra |
+| Omniscient | Counted | Included in the plan, with 750 new contacts a seat or more |
 | Attio | Counted | Credits per plan, more for sale |
 | Day AI | Free teammates | A flat price per agent |
 | Lightfield | Capture seats counted | Pooled credits |
@@ -81,9 +81,9 @@ Apart from that, the two are cousins. Both keep records from email and meetings,
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=clarify-alternatives&start=crm
 ```
 
-**Where Clarify wins:** it has a phone dialer and we don't. It can record a call by itself, while Omniscient uses the transcript from Zoom, Meet, Teams or your notetaker. It can send LinkedIn steps, and in Omniscient those wait for you to send by hand. And eight casual users cost nothing extra there.
+**Where Clarify wins:** it has a phone dialer and we don't. It can record a call by itself, while Omniscient uses the transcript from Zoom, Meet, Teams or your notetaker. It sends LinkedIn steps from its $40 plan, and Omniscient does that from Multichannel, at $79 a seat. And eight casual users cost nothing extra there.
 
-**Price for four:** $156 a month on Basic, $276 on Pro, billed yearly. Notes from calls and questions about deals are on Pro. Leads start at $0.04 each.
+**Price for four:** $156 a month on Email, $316 on Multichannel with LinkedIn, $556 on Pro, billed yearly. Notes from calls and questions about deals are on Pro. Every seat includes at least 750 verified contacts a month.
 
 ### 2. Attio
 
@@ -196,7 +196,7 @@ What made you look around?
   I want less AI in my day: Salesflare, Pipedrive
 ```
 
-For our four trainers it's nearly a tie. If they only need more summaries, they should pay Clarify for the next credit step. If they want follow-ups that run by themselves, they'd move, and Omniscient Basic at $156 is a long way from $1,000.
+For our four trainers it's nearly a tie. If they only need more summaries, they should pay Clarify for the next credit step. If they want follow-ups that run by themselves, they'd move, and Omniscient Email at $156 is a long way from $1,000.
 
 ## Before You Switch Off Clarify
 
@@ -212,7 +212,7 @@ A: It has a free plan with unlimited seats, 1,000 credits a month and 20,000 rec
 Q: What happens when Clarify credits run out?
 A: AI features pause until the next billing cycle, unless you're on a paid plan and turn on extra credits. Meetings are still recorded.
 Q: Which Clarify alternatives don't use credits?
-A: Day AI says it has no usage pricing. Omniscient charges per seat, plus new leads if you buy them. Attio, Lightfield, Twenty and Monaco all use credits in some form.
+A: Day AI says it has no usage pricing. Omniscient charges per seat, with a set number of new contacts included each month. Attio, Lightfield, Twenty and Monaco all use credits in some form.
 ```
 
 ```cta

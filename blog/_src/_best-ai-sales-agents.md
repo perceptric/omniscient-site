@@ -102,7 +102,7 @@ There are others on the same shelf, for customer questions for example, and you 
 
 Ours is called Otto. Tell Otto who you want: "Bakeries in Ohio with more than three shops." Otto finds them, writes the emails, sorts the replies and puts the interested ones in front of you.
 
-Then most agents go home. Otto stays. It reads the replies and the meeting notes, updates the deal, and says, "Ingrid asked for a price on Tuesday. Here's a draft." When you want to know why it thinks something, it shows you the sentence.
+Then most agents go home. Otto stays. On Pro, it reads the replies and the meeting notes, updates the deal, and says, "Ingrid asked for a price on Tuesday. Here's a draft." When you want to know why it thinks something, it shows you the sentence.
 
 You choose how much it does alone. Start with approving everything. It's a bit slower, and you'll sleep well.
 
@@ -126,14 +126,15 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - Doesn't make or answer phone calls
 - It's your CRM, not an add-on for another one
-- Deal updates and call notes are on Pro
+- Deal updates, call notes and answers are on Pro
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn
+- Pro: $139/month, with 1,500 contacts
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
 ### 4. 11x
 
@@ -279,7 +280,7 @@ Gong's agents read every call and email in the company. Then they go through the
 Tool | Domain | The job | Starts at | Best for
 Apollo | apollo.io | Finding and writing | $0 | Small outbound teams
 HubSpot's prospecting agent | hubspot.com | Watching companies | $20 a seat plus credits | HubSpot users
-Omniscient | tryomniscient.com | Finding, then the whole deal | $39 a seat plus leads | Teams without a big CRM
+Omniscient | tryomniscient.com | Finding, then the whole deal | From $39 a seat | Teams without a big CRM
 11x | 11x.ai | Calling back | Ask | Lots of inbound leads
 Salesforce Agentforce | salesforce.com | You decide | $0 | Salesforce companies
 Clay's Claygent | clay.com | Research | $0 | Odd questions

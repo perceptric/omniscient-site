@@ -198,7 +198,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Finds companies that should be members](/product/find-leads/)
 - Good at sponsors and partners
-- [Ask Otto](/product/ask-ai/) who's gone quiet
+- [Ask Otto](/product/ask-ai/) who's gone quiet, on Pro
 
 **Cons:**
 
@@ -208,12 +208,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn steps
+- Pro: $139/month, with 1,500 contacts and call notes
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**One person pays:** $39 a month on Basic for whoever looks after sponsors, plus leads
+**One person pays:** $39 a month on Email for whoever looks after sponsors
 
 ### 7. Salesforce
 
@@ -252,7 +253,7 @@ Glue Up | glueup.com | Yes, both | About $250 | Chambers with staff
 HubSpot | hubspot.com | Build it | $60 | Recruiting online
 Less Annoying CRM | lessannoyingcrm.com | No | $45 | Small offices
 Zoho CRM | zoho.com | Build it | $0 | Tight budgets
-Omniscient | tryomniscient.com | No | $39 plus leads | Sponsors
+Omniscient | tryomniscient.com | No | $39 for one person | Sponsors
 Salesforce | salesforce.com | With add-ons | $75 | National bodies
 ```
 
@@ -300,5 +301,5 @@ A: Look for the ones who stop showing up, and call them within 90 days. By the t
 ```
 
 ```cta
-1,600 companies haven't joined yet. Find the first 300 free.
+1,600 companies haven't joined yet. Find the first 300 in the free trial.
 ```

@@ -62,7 +62,7 @@ Twenty has spoiled you in one way. It gives you unlimited custom record types on
 
 Say you run a company that inspects wind turbines with drones. You have six people. Besides companies and deals, you keep a record for every wind farm and every turbine. Here's the bill for six, on the first plan in each tool that lets you do that:
 
-![Monthly cost for six people on the first plan with custom records: Clarify $40, Twenty $54, Omniscient $234, folk $288, Freshsales $354, Attio $495, Close $834](custom-records.svg "Billed yearly. Clarify's plan allows two custom record types. Omniscient is before leads")
+![Monthly cost for six people on the first plan with custom records: Clarify $40, Twenty $54, Omniscient $234, folk $288, Freshsales $354, Attio $495, Close $834](custom-records.svg "Billed yearly. Clarify's plan allows two custom record types.")
 
 So before you go anywhere, ask how many of your record types you truly use. If it's one, a few extra fields on the company might do, and then nearly every tool on this page gets cheaper.
 
@@ -88,18 +88,20 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - Finds buyers and emails them
 - Custom records from the first plan
-- Free seats on Pro for people who don't sell
+- 750 verified contacts a month with each seat
 
 #### Cons
 
 - Not open source
-- Over four times Twenty's seat price, plus leads
+- Over four times Twenty's seat price
 - No phone dialer
 
 #### Price and plans
 
-- **Basic:** $39 per seat a month billed yearly, plus $0.04 a lead
-- **Pro:** $69, plus $0.03 a lead
+- **Email:** $39 per seat a month billed yearly, with 750 verified contacts
+- **Multichannel:** $79 with 1,000 contacts, adds LinkedIn
+- **Pro:** $139 with 1,500 contacts, adds call notes and a forecast
+- **Enterprise:** custom price
 - 14-day trial, no card
 
 ### 2. Attio

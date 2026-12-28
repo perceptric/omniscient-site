@@ -9,7 +9,7 @@
     {"id": "gray", "claim": "Toggle is gray without Amplify", "status": "supported", "evidence": "https://support.outreach.io/support/solutions/articles/159000429906-why-is-the-mcp-toggle-grayed-out-"},
     {"id": "apollo", "claim": "Finds people, gets emails and phone numbers, loads them into an Apollo sequence", "status": "supported", "evidence": "https://claude.com/marketplace/plugins/apollo"},
     {"id": "salesloft", "claim": "Listed tools only look up accounts, people, opportunities, conversations and transcripts", "status": "supported", "evidence": "https://claude.com/marketplace/plugins/salesloft"},
-    {"id": "omniscient", "claim": "Finds leads, sends from your own mailbox, stops on a reply, LinkedIn steps by hand; MCP tools search, open, list, update, add a note", "status": "supported", "evidence": "https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/product/mcp/"},
+    {"id": "omniscient", "claim": "Finds leads, sends from your own mailbox, stops on a reply, LinkedIn steps automatic from Multichannel or by hand; MCP tools search, open, list, update, add a note", "status": "supported", "evidence": "https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/product/mcp/"},
     {"id": "example", "claim": "Nine reps selling forklift fleet tracking, 40 sequences, 340 people in 'test', eleven warehouse managers, 60 days, 20 or more forklifts, a 60-person sales floor", "status": "example", "evidence": "Sample team"}
   ]
 }

@@ -10,7 +10,7 @@
     },
     {
       "id": "omniscient",
-      "claim": "Basic $39, Pro $69 and Enterprise $339 a seat a month yearly; leads $0.04, $0.03 and $0.02; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Basic; call notes, briefs, follow-up drafts, deal updates, forecast, skills and free seats for non-sellers on Pro; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 300 leads, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
+      "claim": "Email $39, Multichannel $79 and Pro $139 a seat a month yearly, Enterprise custom price; 750, 1,000 and 1,500 verified contacts a seat a month, extra $0.04, $0.04 and $0.03; LinkedIn sending from Multichannel; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Email; call notes, briefs, follow-up drafts, deal updates, forecast, skills on Pro, no free seats; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 300 verified contacts, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing"
     },
@@ -76,7 +76,7 @@
     },
     {
       "id": "math",
-      "claim": "Six people, 12 months: Affinity 6 x 2,000 = $12,000, 6 x 2,700 = $16,200; Omniscient 6 x 69 x 12 = $4,968; Salesforce 6 x 100 x 12 = $7,200, 6 x 350 x 12 = $25,200; Attio Plus (40 + 5 x 35) x 12 = $2,580, Pro (100 + 5 x 79) x 12 = $5,940; Dynamics 6 x 65 x 12 = $4,680; folk 6 x 48 x 12 = $3,456; Copper 6 x 59 x 12 = $4,248; HubSpot 6 x 20 x 12 = $1,440",
+      "claim": "Six people, 12 months: Affinity 6 x 2,000 = $12,000, 6 x 2,700 = $16,200; Omniscient 6 x 139 x 12 = $10,008; Salesforce 6 x 100 x 12 = $7,200, 6 x 350 x 12 = $25,200; Attio Plus (40 + 5 x 35) x 12 = $2,580, Pro (100 + 5 x 79) x 12 = $5,940; Dynamics 6 x 65 x 12 = $4,680; folk 6 x 48 x 12 = $3,456; Copper 6 x 59 x 12 = $4,248; HubSpot 6 x 20 x 12 = $1,440",
       "status": "math",
       "evidence": "docs/blog-prices.md"
     },

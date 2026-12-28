@@ -149,7 +149,7 @@
   "label": "Team of 5",
   "title": "Monthly bill for five people",
   "svgTitle": "What a team of 5 pays a month",
-  "desc": "What a team of 5 pays a month: on Day AI, billed annually, one Professional agent and four Turbo agents cost $156, five Professional agents $300 and five Executive agents $1,000; on Omniscient, billed yearly, Growth costs $195, Pro $295 and Enterprise $645. From day.ai/pricing and tryomniscient.com, December 2026.",
+  "desc": "What a team of 5 pays a month: on Day AI, billed annually, one Professional agent and four Turbo agents cost $156, five Professional agents $300 and five Executive agents $1,000; on Omniscient, billed yearly, Email costs $195, Multichannel $395 and Pro $695. From day.ai/pricing and tryomniscient.com, December 2026.",
   "rows": [
    {
     "label": "Day AI, 1 Professional and 4 Turbo agents",
@@ -173,24 +173,24 @@
     "group": 1
    },
    {
-    "label": "Omniscient Growth",
+    "label": "Omniscient Email",
     "logo": "tryomniscient.com",
     "value": 195,
     "display": "$195",
     "group": 2
    },
    {
-    "label": "Omniscient Pro",
+    "label": "Omniscient Multichannel",
     "logo": "tryomniscient.com",
-    "value": 295,
-    "display": "$295",
+    "value": 395,
+    "display": "$395",
     "group": 2
    },
    {
-    "label": "Omniscient Enterprise",
+    "label": "Omniscient Pro",
     "logo": "tryomniscient.com",
-    "value": 645,
-    "display": "$645",
+    "value": 695,
+    "display": "$695",
     "group": 2
    }
   ],

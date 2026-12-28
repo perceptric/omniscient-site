@@ -66,7 +66,7 @@ For Google Meet, it reads the transcript that Meet creates. There's no bot in th
 
 Two things to check: transcription has to be available in your Google Workspace plan, and [call notes are on Pro](/pricing/).
 
-**Price:** Basic $39 a seat, Pro $69, plus leads.
+**Price:** Email $39 a seat, Pro $139. The brief, the call notes and the follow-up drafts are all on Pro, so that's the plan to budget for.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-google-calendar&start=crm

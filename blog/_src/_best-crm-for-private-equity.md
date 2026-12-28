@@ -49,7 +49,7 @@ It has no fund accounting, no investor portal and no wall between deal teams.
 
 ![Companies and owners found by Omniscient that match a request](/assets/blog/product/otto-find-leads.webp "Off-market starts with a list and a reason")
 
-**Eight people pay:** [$6,624 a year on Pro](/pricing/), plus a few cents per lead.
+**Eight people pay:** [$3,744 a year on Email](/pricing/), which finds the owners and writes to them. Pro adds call notes and a brief before each meeting, for $13,344.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-private-equity&start=crm
@@ -118,7 +118,7 @@ DealCloud and Dynamo are other specialist names. We haven't reviewed them, and a
 ```tools
 Tool | Domain | Best for | Finds companies | Price for 8 people
 Affinity | affinity.co | Firms that live on relationships | Data add-ons | [$16,000/year](https://www.affinity.co/pricing)
-Omniscient | tryomniscient.com | Off-market sourcing | Yes | [$6,624/year](/pricing/)
+Omniscient | tryomniscient.com | Off-market sourcing | Yes | [$3,744/year on Email](/pricing/)
 Attio | attio.com | Firms that build their own | With Clay or Apollo | [$7,836/year](https://attio.com/pricing)
 Salesforce | salesforce.com | Several funds | With add-ons | [$9,600/year](https://www.salesforce.com/sales/pricing/)
 Dynamics 365 Sales | microsoft.com | Microsoft firms | No | [$6,240/year](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)

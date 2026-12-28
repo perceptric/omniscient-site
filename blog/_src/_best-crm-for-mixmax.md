@@ -191,22 +191,24 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Sequences and deals in one place](/product/outreach/)
 - Drafts replies from the whole history
-- [Call notes too](/product/meetings/)
+- [Call notes too](/product/meetings/), on Pro
 
 **Cons:**
 
 - Doesn't work inside Gmail
 - No polls or fancy email widgets
+- Opens and clicks start on Multichannel, at $237 a month for three
 - No free plan
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts a month
+- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
+- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Three people pay:** $117 a month on Basic, plus leads
+**Three people pay:** $117 a month on Email
 
 ### 7. monday CRM
 
@@ -268,7 +270,7 @@ Salesforce | salesforce.com | Sidebar, edits, rules | $300 | Salesforce avoiders
 Copper | copper.com | Sequences and logging | $177 | Google Workspace
 Pipedrive | pipedrive.com | Sequences and logging | See Pipedrive's site | Watching deals
 Attio | attio.com | Deal changes start sequences | $0 | Startups
-Omniscient | tryomniscient.com | Does both jobs itself | $117 plus leads | One tool
+Omniscient | tryomniscient.com | Does both jobs itself | $117 | One tool
 monday CRM | monday.com | Sequences and logging | $36 | Projects
 Insightly | insightly.com | Sequences and logging | See its site | Service companies
 ```

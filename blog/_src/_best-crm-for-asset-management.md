@@ -61,7 +61,7 @@ Before a meeting, it writes a brief. Afterward, it suggests what to change and d
 
 It has no relationship score, no fund accounting and no investor portal. Permissions by role, single sign-on and audit logs are on Enterprise. If your firm needs a SOC 2 report from every supplier, note that our security page doesn't list one.
 
-**Costs:** [Pro at $69 a seat, Enterprise at $339](/pricing/).
+**Costs:** [Pro at $139 a seat, Enterprise at a custom price](/pricing/). For 11 people on Pro, $1,529 a month. Only Affinity costs more in this list.
 
 **Take it if** you're a smaller firm that wants the memory without the project.
 
@@ -132,7 +132,7 @@ One pipeline for the raise: first meeting, second meeting, due diligence, commit
 ```tools
 Tool | Domain | Collects email and meetings | Fund structure | Price for 11 people
 Affinity | affinity.co | Yes | Made for it | [From $22,000/year](https://www.affinity.co/pricing)
-Omniscient | tryomniscient.com | Yes | You add it | [$759/month on Pro](/pricing/)
+Omniscient | tryomniscient.com | Yes | You add it | [$1,529/month on Pro](/pricing/)
 Salesforce | salesforce.com | With setup | Anything, with an admin | [$1,100/month on Pro Suite](https://www.salesforce.com/sales/pricing/)
 Dynamics 365 Sales | microsoft.com | Yes, from Outlook | With a partner | [$715/month on Professional](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
 Attio | attio.com | Yes | You design it | [$890/month on Pro](https://attio.com/pricing)

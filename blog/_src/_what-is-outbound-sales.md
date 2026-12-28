@@ -120,7 +120,7 @@ Mostly, with rules, and they differ by country and by channel. Emails, phone cal
 
 Good outbound is mostly consistency, and consistency is mostly remembering. Who did I write to on Tuesday? Who said "try me in March"? Who already answered my colleague?
 
-A spreadsheet manages this up to a point. After that a CRM with outreach built in is a relief. [Omniscient](/product/outreach/) finds people who match your description, drafts the emails, and sends the follow-ups from your own mailbox. They stop when someone replies or books a meeting. LinkedIn steps go on your list for you to do by hand.
+A spreadsheet manages this up to a point. After that a CRM with outreach built in is a relief. [Omniscient](/product/outreach/) finds people who match your description, drafts the emails, and sends the follow-ups from your own mailbox. They stop when someone replies or books a meeting. LinkedIn steps can go on your list for you to do by hand, or go out from your own account on the Multichannel plan.
 
 ![An email draft in Omniscient written by Otto, ready to be checked and sent](/assets/blog/product/otto-email-draft.webp "A draft to edit is easier than an empty page")
 

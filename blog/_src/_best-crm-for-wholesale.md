@@ -56,9 +56,9 @@ Then it watches the conversation. It reads your synced email, so it can tell you
 
 ![Otto drafting a personal note to a customer from their history](/assets/blog/product/otto-email-draft.webp "A note for each shop, ready for you to read")
 
-**Where it stops:** no stock, no order forms, no invoices. Small independent shops can be hard to find in any business database, so test it with your 300 trial leads.
+**Where it stops:** no stock, no order forms, no invoices. Small independent shops can be hard to find in any business database, so test it with your 300 trial contacts.
 
-**Price:** [$39 a seat, plus $0.04 a lead](/pricing/).
+**Price:** [$39 a seat](/pricing/) on Email, with 750 verified contacts a month. Asking questions like the one about samples is on Pro, at $139.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-wholesale&start=crm
@@ -189,5 +189,5 @@ A: Start with your best shops and look for more of the same kind. Trade shows, d
 ```
 
 ```cta
-Find more shops like your best ten. Start with 300 free leads in Omniscient.
+Find more shops like your best ten. Start with 300 free contacts in Omniscient.
 ```

@@ -106,7 +106,7 @@
  {
   "file": "one-seat-2027.svg",
   "svgTitle": "What one person pays for follow-ups that send themselves",
-  "desc": "A month for one person: Clarify Free $0, 1 campaign; Omniscient Basic $39; folk Premium $48; Salesflare Pro $49; Day AI Professional $60; Close Growth $99; Attio Pro $100; HubSpot Professional From $100. HubSpot adds $1,500 once for onboarding. Omniscient is before leads.",
+  "desc": "A month for one person: Clarify Free $0, 1 campaign; Omniscient Email $39; folk Premium $48; Salesflare Pro $49; Day AI Professional $60; Close Growth $99; Attio Pro $100; HubSpot Professional From $100. HubSpot adds $1,500 once for onboarding.",
   "type": "bars",
   "label": "One person, per month",
   "title": "The price of follow-ups that send themselves",
@@ -118,7 +118,7 @@
     "display": "$0"
    },
    {
-    "label": "Omniscient Basic",
+    "label": "Omniscient Email",
     "logo": "tryomniscient.com",
     "value": 39,
     "display": "$39",
@@ -161,6 +161,6 @@
     "display": "From $100"
    }
   ],
-  "foot": "Yearly billing where offered. Clarify Free runs 1 campaign at a time. HubSpot adds $1,500 once. Omniscient is before leads."
+  "foot": "Yearly billing where offered. Clarify Free runs 1 campaign at a time. HubSpot adds $1,500 once."
  }
 ]

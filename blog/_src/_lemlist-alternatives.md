@@ -33,7 +33,7 @@ Tool | Email | LinkedIn | Calls
 {apollo.io} Apollo | [+ Yes] | [~ Task] | [+ Dialer]
 {close.com} Close | [+ Yes] | [- No] | [+ Dialer]
 {nethunt.com} NetHunt | [+ Yes] | [+ Yes] | [~ Partner apps]
-{tryomniscient.com} Omniscient | [+ Yes] | [~ Task] | [- No]
+{tryomniscient.com} Omniscient | [+ Yes] | [+ Automated] | [- No]
 {hubspot.com} HubSpot | [+ Yes] | [~ Task] | [+ Yes]
 ```
 
@@ -43,9 +43,9 @@ Tool | Email | LinkedIn | Calls
 
 Picture a company that sells dental chairs. Two reps, 150 clinics a month. Each clinic gets three emails, one LinkedIn note and, if somebody opens the door, a call. A chair costs as much as a car, so nobody here needs to send 50,000 emails. They need to be remembered by 150 dentists.
 
-![Monthly price for two reps: Instantly Growth $47, Salesforge Growth $96, Apollo Basic $98, Mailshake Sales Engagement $99, Omniscient Basic $100 with leads, NetHunt Business $120, Close Growth $218, lemlist Multichannel $218](/assets/blog/lemlist-alternatives/two-reps.svg "Billed monthly, except Apollo, where we read the yearly price. Call minutes come on top")
+![Monthly price for two reps: Instantly Growth $47, Omniscient Email $94, Salesforge Growth $96, Apollo Basic $98, Mailshake Sales Engagement $99, NetHunt Business $120, Close Growth $218, lemlist Multichannel $218](/assets/blog/lemlist-alternatives/two-reps.svg "Billed monthly, except Apollo, where we read the yearly price. Call minutes come on top")
 
-HubSpot is off the chart, at $200 a month plus $1,500 to start.
+HubSpot is off the chart, at $200 a month plus $1,500 to start. Ours is shown on the Email plan. If you want the LinkedIn note sent for you, Omniscient Multichannel is $190 for the two reps.
 
 ## The 8 Alternatives at a Glance
 
@@ -56,7 +56,7 @@ Salesforge | salesforge.ai | Email and LinkedIn in one sequence | $48 a month fo
 NetHunt | nethunt.com | A CRM inside Gmail with sequences | $60 per user a month for multichannel | Gmail teams that want a CRM too
 Apollo | apollo.io | Contact database, sequences and dialer | $0, or $49 per seat a month billed yearly | Finding the people in the first place
 Close | close.com | Sales CRM with calling and texting | $109 per user a month for workflows | Reps who call first
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly, plus leads](/pricing/) | B2B teams that care what happens after the reply
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | B2B teams that care what happens after the reply
 HubSpot | hubspot.com | CRM with sales and marketing tools | $100 per seat a month for sequences | Teams already in HubSpot
 ```
 
@@ -138,15 +138,15 @@ A dentist writes back: "Interesting, but we renovate in September." What happens
 
 In most outreach tools it's a reply, marked as such, in an inbox. In [Omniscient](/) it's part of the clinic's record. The follow-up date, the person and the thread are together, and when the August task comes up, whoever gets it can see why it exists.
 
-It starts before that, too. You describe the buyer, Omniscient finds people who fit with their work email, and [a workflow](/product/outreach/) writes to them from your own mailbox and stops when they answer. LinkedIn is a step in the same workflow, but the message waits in your To do and you send it yourself.
+It starts before that, too. You describe the buyer, Omniscient finds people who fit with their work email, and [a workflow](/product/outreach/) writes to them from your own mailbox and stops when they answer. LinkedIn is a step in the same workflow. On Multichannel, Omniscient sends the connection request and the message from your own LinkedIn account, starting slow and keeping a steady daily pace. The words are yours. You can also keep that step in your To do and send it yourself.
 
 ![Otto in Omniscient returning people who match a description, with names, titles, companies and work emails](/assets/blog/product/otto-find-leads.webp "Describe the buyer, get names and work emails")
 
-It costs the two reps $94 a month on Basic, billed monthly, and 150 leads add $6.
+It costs the two reps $94 a month on Email, billed monthly. The 150 clinics are covered, because each seat comes with 750 verified contacts a month. With LinkedIn, Multichannel is $190 a month for two, against $218 at lemlist. Salesforge is cheaper than both at $96, though without the CRM.
 
 **Pick it when:** you want one tool from the first email to the signed order.
 
-**Look further when:** you need LinkedIn automation or a phone dialer. We don't have either. If your CRM is fine and you only need a sender, take Instantly.
+**Look further when:** you need a phone dialer, because we don't have one. If your CRM is fine and you only need a sender, take Instantly.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=lemlist-alternatives&start=crm
@@ -178,7 +178,7 @@ And count the steps again when you rebuild. If nobody ever answered a voice note
 
 For the dental chairs: 150 clinics, high price, long wait between first hello and signed order. That isn't a sending problem. It's a remembering problem, and I'd use a CRM with outreach in it. Omniscient if the list has to be found as well, Close if the reps love the phone.
 
-If they were set on automated LinkedIn, Salesforge at $96. And if the count at the start said "all email", lemlist's own $69 plan or Instantly. Both are fine. Nobody ever lost a dentist over $22.
+If they were set on automated LinkedIn, Salesforge at $96, or ours at $190 if the CRM should come with it. And if the count at the start said "all email", lemlist's own $69 plan or Instantly. Both are fine. Nobody ever lost a dentist over $22.
 
 ```faq
 Q: What is the best lemlist alternative?

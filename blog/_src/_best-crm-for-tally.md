@@ -144,12 +144,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts a month
+- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
+- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**One person pays:** $39 a month on Basic or $69 on Pro, plus leads
+**One person pays:** $39 a month on Email, or $139 on Pro to see your website visitors
 
 ### 5. Zoho CRM
 
@@ -270,7 +271,7 @@ Tool | Domain | How Tally connects | One person a month | Best for
 Attio | attio.com | Directly | $0 | The easiest setup
 HubSpot | hubspot.com | Zapier, ready recipes | $0 | Building a list
 Pipedrive | pipedrive.com | Zapier, ready recipes | See Pipedrive's site | Quotes
-Omniscient | tryomniscient.com | Webhook and API | $39 plus leads | Finding people, too
+Omniscient | tryomniscient.com | Webhook and API | $39 | Finding people, too
 Zoho CRM | zoho.com | Zapier, ready recipe | $0 | Free with extras
 Nimble | nimble.com | Zapier, build it | $29.90 | Knowing who wrote
 Streak | streak.com | The email is enough | $49 | Gmail

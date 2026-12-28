@@ -116,16 +116,17 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - No PandaDoc connection
 - You paste the link yourself
-- No free plan
+- The highest total in our price chart
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn
+- Pro: $139/month, with 1,500 contacts
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Four people pay:** $276 a month on Pro, plus leads
+**Four people pay:** $556 a month on Pro, for the call notes and nudges
 
 ### 4. Attio
 
@@ -302,7 +303,7 @@ You won't get product lists or discount rules. You will get Diane's name right.
 Tool | Domain | PandaDoc connection | Four people a month | Best for
 HubSpot | hubspot.com | Embedded, both ways | $80 | Bigger quotes
 Pipedrive | pipedrive.com | Embedded | See Pipedrive's site | Simple sales
-Omniscient | tryomniscient.com | None, paste the link | $276 plus leads | Before and after the quote
+Omniscient | tryomniscient.com | None, paste the link | $556 | Before and after the quote
 Attio | attio.com | Editor and status on the deal | $145 | Startups
 Nutshell | nutshell.com | Built in, signing updates the lead | $52 | Help with setup
 Salesforce | salesforce.com | Embedded, paid add-on | $400 | Approvals
@@ -311,7 +312,7 @@ Freshsales | freshsales.io | PandaDoc's own | $36 | Phoning after
 folk | folk.app | Create from a person | $192 | Small studios
 ```
 
-![Monthly CRM price for four people: Freshsales $36, Nutshell $52, HubSpot $80, Attio $145, folk $192, Omniscient $276, Salesforce Pro Suite $400](/assets/blog/best-crm-for-pandadoc/four-people.svg)
+![Monthly CRM price for four people: Freshsales $36, Nutshell $52, HubSpot $80, Attio $145, folk $192, Salesforce Pro Suite $400, Omniscient $556](/assets/blog/best-crm-for-pandadoc/four-people.svg)
 
 Add PandaDoc Business on top, at $49 for each person who sends.
 

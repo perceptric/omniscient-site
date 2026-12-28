@@ -111,19 +111,19 @@ What decides it for your team?
 
 ### 1. Omniscient
 
-Omniscient is an agentic CRM for the whole sales motion, from finding the first lead to closing the deal. Many CRMs add AI to one step of the sale. In Omniscient, one agent called Otto helps with every part, and it works from one shared memory of your emails, meetings and calls.
+Omniscient is an agentic CRM for the whole sales motion, from finding the first lead to closing the deal. Many CRMs add AI to one step of the sale. In Omniscient, one agent called Otto helps with every part, and it works from one shared memory of your emails, meetings and calls. Lead finding and email outreach start on Email at $39 a seat, and the work around calls and deals comes with Pro at $139.
 
 **Finding leads:** A rep describes who they want to sell to, and Otto returns a list with names, titles, companies and work emails. In this example, the request was heads of operations at Midwest logistics companies:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "48 leads from one sentence. Nothing is saved until you press Save.")
 
-**Reaching out:** The leads go into a workflow, which emails them from the rep's own mailbox and follows up until they reply. Replies come back sorted, so the interested buyers are at the top.
+**Reaching out:** The leads go into a workflow, which emails them from the rep's own mailbox and follows up until they reply. From Multichannel, at $79, it can also send LinkedIn connection requests and messages in your words, from your own account. Replies come back sorted, so the interested buyers are at the top.
 
-**Updating deals:** Otto writes the notes after each call and suggests changes based on what the buyer said. For example, if a buyer mentions that the budget has moved to March, Otto suggests a new close date and shows the buyer's own words beside it. The deal below has two suggestions waiting on the right, under Close date and Next step:
+**Updating deals:** On Pro, Otto writes the notes after each call and suggests changes based on what the buyer said. For example, if a buyer mentions that the budget has moved to March, Otto suggests a new close date and shows the buyer's own words beside it. The deal below has two suggestions waiting on the right, under Close date and Next step:
 
 ![An Omniscient opportunity with Otto's brief, a timeline of meetings and emails, and fields such as amount, close date and next step on the right](/assets/blog/product/deal-record.webp "One deal, with two suggestions waiting on the right")
 
-**Winning the deal:** Otto can also research an account and make a demo deck or a proposal. On Pro, it prepares you for each meeting and reviews the whole pipeline. These jobs are called skills, and you can write your own, so every rep works the way your best one does.
+**Winning the deal:** Also on Pro, Otto can research an account and make a demo deck or a proposal. It prepares you for each meeting and reviews the whole pipeline. These jobs are called skills, and you can write your own, so every rep works the way your best one does.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-crm&start=crm
@@ -133,25 +133,26 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Builds lead lists from a plain description of your buyer](/product/find-leads/)
 - [Runs email follow-ups and sorts the replies](/product/workflows/)
-- [Writes call notes and deal updates with the customer's words](/product/meetings/)
-- [Shows the quote behind each fact in its answers](/product/ask-ai/)
-- [Turns your best rep's way of working into a skill](/product/skills/)
+- [Writes call notes and deal updates with the customer's words, on Pro](/product/meetings/)
+- [Shows the quote behind each fact in its answers, on Pro](/product/ask-ai/)
+- [Turns your best rep's way of working into a skill, on Pro](/product/skills/)
 - [Saves people from LinkedIn with a Chrome extension](/product/chrome-extension/)
 - [Lets you use your CRM from Claude and ChatGPT](/product/mcp/)
 - [Imports from HubSpot, Salesforce, Attio and Pipedrive](/integrations/)
-- [Includes AI in every seat](/pricing/)
+- [Has no AI credits to count on any plan](/pricing/)
 
 **Cons:**
 
-- The pipeline board and forecast start on Pro at $59 billed annually, which is $20 a seat more than Growth
+- Call notes, deal updates and the forecast start on Pro at $139 billed annually, which is $100 a seat more than Email
 - There's no phone dialer, so reps who call all day need a separate calling tool
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
-- 14-day free trial on every plan, no card needed
+- Email: [$39/seat/month billed annually](/pricing/)
+- Multichannel: $79/seat/month billed annually
+- Pro: $139/seat/month billed annually
+- Enterprise: Custom pricing
+- 14-day free trial of Pro, no card needed
 
 ### 2. HubSpot
 
@@ -598,7 +599,7 @@ col: March 31, with a source | [+ Easy to check]
 
 AI CRMs charge for AI in the seat price, in credits, per agent or through higher plans. When the AI is metered, a month full of calls can cost more than a quiet one. The 14 tools fall into five groups:
 
-1. **AI included in the seat:** With Omniscient, more meetings don't add an AI bill. Leads and emails do have monthly limits, 100 and 5,000 a seat on Growth.
+1. **AI included in the seat:** With Omniscient, more meetings don't add an AI bill. Call notes and Ask Otto are part of Pro, and outreach emails are unlimited on every plan. Verified contacts are counted: Email includes 750 a seat each month and Pro 1,500, and extra ones cost 3 to 4 cents each.
 2. **Seat plus credits:** HubSpot, Attio, Close and folk give each paid plan a monthly AI allowance. monday CRM gives its credits once, then you buy more.
 3. **Per agent or capture seat:** Day AI charges for each agent. Lightfield charges for capture seats and offers viewer seats for everyone else.
 4. **Credits with unlimited seats:** Clarify has a free plan, then costs $40 a month for the workspace on yearly billing. Most of your bill depends on credits.
@@ -612,11 +613,12 @@ kind: rows
 > Lowest to highest, before any extra credits
 {clarify.ai} Clarify Starter | [= $40] | Unlimited seats. The AI pauses when credits run out
 {freshsales.io} Freshsales Pro | [= $312] | Contact scoring and deal insights
-{tryomniscient.com} Omniscient Growth | [= $312] | AI in every seat. The pipeline board needs Pro, at $472
+{tryomniscient.com} Omniscient Email | [= $312] | Lead agent, AI emails and a pipeline board
 {folk.app} folk Premium | [= $384] | Deals and sequences
 {attio.com} Attio Pro | [= $653] | Call intelligence and sequences
 {hubspot.com} HubSpot Professional | [= $720 to $800] | Sequences, plus $1,500 once for onboarding
 {dynamics.microsoft.com} Dynamics 365 Sales Enterprise | [= $840] | Copilot and the agents
+{tryomniscient.com} Omniscient Pro | [= $1,112] | Adds call notes, deal updates and a forecast
 {salesforce.com} Salesforce Core with Agentforce | [= From $2,760] | Deal scoring and sales agents
 ```
 
@@ -664,7 +666,7 @@ A: It usually is if your reps spend a lot of time typing up calls and looking up
 Q: What features should an AI CRM have?
 A: Look for email and calendar sync, call notes from Zoom, Google Meet and Teams, AI email drafts, agents for routine work, and answers with sources. The AI should also leave alone any field a person typed. Omniscient adds one shared memory and skills, so every rep gets the same kind of answer.
 Q: Which AI CRM is best if you need more than AI summaries?
-A: We'd recommend Omniscient, an agentic CRM for the whole sales motion. It finds leads, writes up conversations and suggests deal updates with the customer's words, and AI is included in every seat. If your team sells by phone, Close may suit you better. If marketing needs to work on the same platform, consider HubSpot.
+A: We'd recommend Omniscient, an agentic CRM for the whole sales motion. It finds leads on every plan, from $39 a seat, and on Pro, at $139, it writes up conversations and suggests deal updates with the customer's words. If your team sells by phone, Close may suit you better. If marketing needs to work on the same platform, consider HubSpot.
 ```
 
 ```cta

@@ -67,7 +67,7 @@ You can also see which companies are reading your website, so sales can write wh
 
 It doesn't send newsletters or bulk campaigns. Keep Mailchimp, Brevo or whatever you like for that.
 
-**Price:** [from $39 a seat](/pricing/), or Pro at $69.
+**Price:** [$139 a seat on Pro](/pricing/), where you can ask Otto which sources became deals and see website visitors. Email, at $39, has the lead lists, the forms and the pipeline.
 
 **Choose it if** sales keeps saying your leads are bad and you'd like to see for yourself.
 
@@ -152,7 +152,7 @@ Starter Suite includes simple marketing, sales and service together. The serious
 ```tools
 Tool | Domain | Sends campaigns | Shows what they earned | Starting price
 HubSpot | hubspot.com | Yes | Yes | [$20/seat/month](https://www.hubspot.com/products/marketing)
-Omniscient | tryomniscient.com | No | Yes, from email and calls | [$39/seat/month](/pricing/)
+Omniscient | tryomniscient.com | No | Yes, from email and calls | [$139/seat/month on Pro](/pricing/)
 ActiveCampaign | activecampaign.com | Yes | With the pipeline add-on | [$15/month for 1,000 contacts](https://www.activecampaign.com/pricing)
 Brevo | brevo.com | Yes | Simple pipeline | [$0 for 300 emails a day](https://www.brevo.com/pricing/)
 Nutshell | nutshell.com | As an extra | Yes | [$13/user/month](https://www.nutshell.com/pricing)

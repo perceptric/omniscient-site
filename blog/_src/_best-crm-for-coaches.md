@@ -55,7 +55,7 @@ It can also remind you of people you haven't spoken to for months, with a note r
 
 You choose what's shared and what stays private. We'd still connect only your sales calls and leave coaching sessions out.
 
-**One coach pays:** [$69 a month with call notes](/pricing/), $39 without.
+**One coach pays:** [$139 a month with call notes](/pricing/), $39 without.
 **It leaves to you:** bookings, packages and payments.
 
 ```try
@@ -116,7 +116,7 @@ For a small coaching firm on Google Workspace, with two or three coaches sharing
 ```tools
 Tool | Domain | Best for | Booking page | Price for one coach
 Capsule | capsulecrm.com | A free, simple start | No | [$0](https://capsulecrm.com/pricing/)
-Omniscient | tryomniscient.com | Notes and follow-ups after calls | No | [$39 or $69/month](/pricing/)
+Omniscient | tryomniscient.com | Notes and follow-ups after calls | No | [$39 or $139/month](/pricing/)
 Bigin | zoho.com | One coach on a free plan | Yes | [$0](https://www.zoho.com/bigin/pricing.html)
 HubSpot | hubspot.com | Coaches who publish | Yes | [$0 or $20/month](https://www.hubspot.com/products/sales)
 folk | folk.app | Clients by introduction | No | [$24/month](https://www.folk.app/pricing)

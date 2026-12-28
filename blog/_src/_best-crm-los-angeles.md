@@ -99,7 +99,7 @@ LA customers write in more than one language. One shared inbox means whoever spe
 
 LA agencies are famous for doing great work between two terrifying gaps. Everyone's on the job, nobody's looking for the next one, and then it's March.
 
-Omniscient looks for you. Tell it "beverage brands in California with 20 to 200 people" and it finds companies, the marketing lead and their email. It drafts the first note, you fix the joke, and it follows up while you're on set. Then it keeps the notes from the calls.
+Omniscient looks for you. Tell it "beverage brands in California with 20 to 200 people" and it finds companies, the marketing lead and their email. It drafts the first note, you fix the joke, and it follows up while you're on set. On Pro, it keeps the notes from the calls too.
 
 ![Otto finding companies that match a description in Omniscient](/assets/blog/product/otto-find-leads.webp "You describe the client, Otto brings the list")
 
@@ -111,7 +111,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Finds companies and who to write to](/product/find-leads/)
 - Follow-ups run while you work
-- [Asks and answers](/product/ask-ai/) in plain words
+- [Asks and answers](/product/ask-ai/) in plain words, on Pro
 
 **Cons:**
 
@@ -121,12 +121,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/) with 750 verified contacts
+- Multichannel: $79/month with 1,000 contacts, adds LinkedIn
+- Pro: $139/month with 1,500 contacts, adds call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Five people pay:** $195 a month on Basic, plus leads
+**Five people pay:** $195 a month on Email
 
 ### 4. Attio
 
@@ -274,7 +275,7 @@ You can start free with two people. Watch the jump from Starter to Professional:
 Tool | Domain | LA trade | Five people a month | Best for
 Copper | copper.com | Production, post | $115 | Gmail teams
 Kommo | kommo.com | Brands, shops | $125 | Messages
-Omniscient | tryomniscient.com | Agencies, studios | $195 plus leads | New clients
+Omniscient | tryomniscient.com | Agencies, studios | $195 | New clients
 Attio | attio.com | Startups | $180 | Changing your mind
 Close | close.com | Solar, remodeling | $175 plus calls | Calling
 Pipedrive | pipedrive.com | Import, wholesale | See Pipedrive's site | Orders in stages
@@ -326,5 +327,5 @@ A: Yes, California has its own privacy law. Whether it applies to you depends on
 ```
 
 ```cta
-March is coming. Describe your dream client today and get 300 leads free.
+March is coming. Describe your dream client today and get 300 contacts free.
 ```

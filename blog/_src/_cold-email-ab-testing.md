@@ -150,7 +150,7 @@ I'd say that's the right plan for most small teams, and nobody should feel bad f
 
 A spreadsheet and two saved templates work for a first test. Outreach tools can split the list for you.
 
-Ours, [Omniscient](/product/outreach/), can run up to three versions of an email in a workflow, and marks each reply as Interested, Not interested and so on, so you're counting the right thing without reading every "out of office". It won't make a small list bigger, though. With three versions you need the number from the table three times over.
+Ours, [Omniscient](/product/outreach/), can run up to three versions of an email in a workflow on the Multichannel plan, and marks each reply as Interested, Not interested and so on, so you're counting the right thing without reading every "out of office". It won't make a small list bigger, though. With three versions you need the number from the table three times over.
 
 ![A list of people in Omniscient with name, email, title and company, ready to be split for a test](/assets/blog/product/people-list.webp "Split people at random, and keep colleagues in one group")
 

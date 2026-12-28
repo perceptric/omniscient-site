@@ -44,13 +44,13 @@ Gmail and Google Calendar | gmail.com | Mail merge and booking pages you may alr
 Calendly | calendly.com | Booking pages | Free for one event type, $10 per seat a month billed yearly | Meetings
 Streak | streak.com | Tracking, mail merge and pipelines inside Gmail | $0, or $49 per user a month billed yearly | Staying in Gmail
 NetHunt | nethunt.com | A CRM in Gmail | $24 per user a month billed yearly | Gmail teams that need a real CRM
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly, plus leads](/pricing/) | B2B teams that have outgrown the inbox
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | B2B teams that have outgrown the inbox
 Salesflare | salesflare.com | A CRM with a Gmail and Outlook sidebar | $29 per user a month billed yearly | Small teams, Outlook included
 Apollo | apollo.io | Contact database with sequences | $0, or $49 per seat a month billed yearly | Teams that need new contacts
 HubSpot | hubspot.com | CRM with sequences and meeting links | $100 per seat a month for sequences | Growing teams with a budget
 ```
 
-![Yearly billing for four people, per month: Calendly Standard $40, NetHunt Basic Plus $136, Omniscient Basic $156 before leads, Streak Pro $196, Salesflare Pro $196, Apollo Basic $196, HubSpot Professional $400 plus onboarding, against Mixmax at $116 to $356](/assets/blog/mixmax-alternatives/four-agents.svg "Per month for four people. HubSpot also has a $1,500 setup fee, and leads at Omniscient are extra")
+![Yearly billing for four people, per month: Calendly Standard $40, NetHunt Basic Plus $136, Omniscient Email $156, Streak Pro $196, Salesflare Pro $196, Apollo Basic $196, HubSpot Professional $400 plus onboarding, against Mixmax at $116 to $356](/assets/blog/mixmax-alternatives/four-agents.svg "Per month for four people. HubSpot also has a $1,500 setup fee")
 
 ## Keep Gmail, Swap the Add-On
 
@@ -112,11 +112,11 @@ Our bureau's actual problem isn't in the drawer. It's this: an organizer wrote i
 
 ![Emails in Omniscient, filed under the right people and companies](/assets/blog/product/emails-list.webp "Everybody's emails, on the record they belong to")
 
-**It replaces:** sequences, tracking, meeting notes and the CRM behind them.
+**It replaces:** sequences and the CRM behind them on the first plan, tracking from Multichannel, and meeting notes on Pro.
 
 **It doesn't replace:** polls, or widgets inside an email. You also leave Gmail to work in it, which some people don't want. If you're one of them, Streak or NetHunt will make you happier.
 
-**Price:** Basic is $39 a seat a month, billed yearly, with unlimited outreach emails. Opens, clicks and call notes are on Pro, at $69. New leads are $0.04 each or less. The trial is 14 days, without a card.
+**Price:** Email is $39 a seat a month, billed yearly, with unlimited outreach emails and 750 verified contacts. Opens and clicks start on Multichannel, at $79, so tracking for our four agents comes to $316 a month. Call notes are on Pro, at $139. The trial is 14 days, without a card.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=mixmax-alternatives&start=crm

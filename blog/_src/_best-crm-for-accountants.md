@@ -57,7 +57,7 @@ It's neat, quiet and doesn't try to impress anyone. Accountants tend to get alon
 
 It drafts replies and reminders too, and you read them before they go. If you'd like more dentists, it can find them.
 
-**For six people:** [$234 a month on Basic](/pricing/), or fewer seats if only partners win clients.
+**For six people:** [$234 a month on Email](/pricing/), or fewer seats if only partners win clients. Asking questions about clients is on Pro, at $139 a seat.
 
 **Missing:** a client portal, and no place to exchange documents safely. Tax papers shouldn't travel by email anyway.
 
@@ -123,7 +123,7 @@ Nutshell helps with setup, moves your spreadsheet for free, and has forms and ch
 
 ## What does each cost for a firm of six?
 
-![Monthly cost for six people: Nutshell $78, Less Annoying CRM $90, Capsule $108, HubSpot Starter $120, monday CRM $120, Nimble $179, Omniscient Basic $234 and Copper Professional $354](/assets/blog/best-crm-for-accountants/six.svg)
+![Monthly cost for six people: Nutshell $78, Less Annoying CRM $90, Capsule $108, HubSpot Starter $120, monday CRM $120, Nimble $179, Omniscient Email $234 and Copper Professional $354](/assets/blog/best-crm-for-accountants/six.svg)
 
 ```tools
 Tool | Domain | Accounting link | Best for | Price for 6 people

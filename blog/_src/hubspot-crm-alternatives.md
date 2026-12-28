@@ -79,7 +79,7 @@ An alternative can bring that cost down, or add something HubSpot doesn't have:
 
 This chart compares the first paid plans:
 
-![Price per seat a month on yearly billing, on each alternative's first paid plan for a team: Freshsales Growth $9, monday CRM Basic $12 with a 3 seat minimum, EngageBay Basic $13.79, Zoho CRM Standard $14, Copper Basic $23, folk Standard $24, Salesflare Growth $29, Close Essentials $35 and Omniscient Growth $39, next to HubSpot Sales Hub Professional at $90 to $100 plus a $1,500 onboarding fee. Not shown: Pipedrive, Attio, Nutshell and Less Annoying CRM.](seat-prices.svg)
+![Price per seat a month on yearly billing, on each alternative's first paid plan for a team: Freshsales Growth $9, monday CRM Basic $12 with a 3 seat minimum, EngageBay Basic $13.79, Zoho CRM Standard $14, Copper Basic $23, folk Standard $24, Salesflare Growth $29, Close Essentials $35 and Omniscient Email $39, next to HubSpot Sales Hub Professional at $90 to $100 plus a $1,500 onboarding fee. Not shown: Pipedrive, Attio, Nutshell and Less Annoying CRM.](seat-prices.svg)
 
 ## The 13 best HubSpot CRM alternatives in 2027
 
@@ -105,21 +105,21 @@ What do you need the new CRM to do best?
 
 ### 1. Omniscient
 
-Omniscient is an agentic CRM that covers the whole sales motion, from finding leads to closing deals, at one price per seat. In HubSpot, sequences and AI agents push you toward a higher plan or more credits. In Omniscient, follow-up workflows, call notes and the AI agent all come with the $39 plan.
+Omniscient is an agentic CRM that covers the whole sales motion, from finding leads to closing deals. In HubSpot, sequences and AI agents push you toward a higher plan or more credits. In Omniscient, follow-up workflows, the pipeline board and an AI agent that finds leads all come with the $39 Email plan. Call notes, the forecast and answers from your records come with Pro at $139.
 
 That agent is called Otto. A rep who needs new buyers describes one in a sentence, and Otto comes back with 48 people and their work emails:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "One sentence in, 48 leads out. The rep picks which ones to save.")
 
-A workflow then emails them from the rep's own mailbox and follows up until they reply. After a call, Otto writes the notes. They cover what the team learned and what each side promised to do next:
+A workflow then emails them from the rep's own mailbox and follows up until they reply. After a call, Otto writes the notes on Pro. They cover what the team learned and what each side promised to do next:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a Google Meet call")
 
-All of this is kept in Omniscience, a shared memory of every customer conversation. For example, a buyer may tell your rep, "We'll switch when our contract ends in June." When June comes, anyone on the team can ask Otto and get the buyer's words back with the date. The facts on a customer's record work the same way:
+All of this is kept in Omniscience, a shared memory of every customer conversation. For example, a buyer may tell your rep, "We'll switch when our contract ends in June." When June comes, anyone with a Pro seat can ask Otto and get the buyer's words back with the date. The facts on a customer's record work the same way:
 
 ![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact keeps the customer's own words")
 
-Moving over is straightforward, because the HubSpot importer brings your companies, people, deals and notes with it. Six Pro seats cost $354 a month, billed annually, with the pipeline board, the forecast and website visitors included.
+Moving over is straightforward, because the HubSpot importer brings your companies, people, deals and notes with it. The price depends on how much of HubSpot Professional you want to replace. For sequences and a deal board, six Email seats cost $234 a month, billed annually, which is less than half of HubSpot Professional. If you need a forecast too, six Pro seats cost $834, which is more than HubSpot Professional's $540 to $600. Pro includes call notes, website visitors, one LinkedIn account per seat and 1,500 verified contacts a seat each month, with no onboarding fee.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=hubspot-crm-alternatives&start=crm
@@ -129,25 +129,26 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Lead lists with work emails from a plain description](/product/find-leads/)
 - [Follow-up workflows on every plan](/product/workflows/)
-- [Every email, meeting and call captured](/product/email-sync/)
-- [Call notes and suggested deal updates](/product/meetings/)
-- [Answers that show the quote behind each fact](/product/ask-ai/)
+- [Every email and meeting captured](/product/email-sync/)
+- [Call notes and suggested deal updates, on Pro](/product/meetings/)
+- [Answers that show the quote behind each fact, on Pro](/product/ask-ai/)
 - [Website visitors matched to companies, on Pro](/product/prospecting/)
-- [Skills that keep every rep's work consistent](/product/skills/)
+- [Skills that keep every rep's work consistent, on Pro](/product/skills/)
 - [An importer that brings your HubSpot records over](/integrations/)
-- [AI included in every seat, with no credits](/pricing/)
+- [An agent that finds leads and AI that writes your emails, on every plan](/pricing/)
 
 **Cons:**
 
 - It has no bulk marketing email. A marketer who sends a monthly newsletter from HubSpot will need a separate tool.
-- The pipeline board and forecast start on Pro at $59, so Growth won't replace your HubSpot deal board.
+- The forecast starts on Pro at $139, so a team that needs one pays more a seat than on HubSpot Professional. Zoho CRM has forecasts from $14.
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
-- 14-day free trial on every plan, no card needed
+- Email: [$39/seat/month billed annually](/pricing/)
+- Multichannel: $79/seat/month billed annually
+- Pro: $139/seat/month billed annually
+- Enterprise: Custom pricing
+- 14-day free trial of Pro, no card needed
 
 ### 2. Pipedrive
 
@@ -567,19 +568,22 @@ Write down what HubSpot doesn't give you on your current plan, such as a third l
 
 ### 2. Calculate the full first year
 
-Six Professional seats at $90 cost $6,480 a year, and onboarding makes it $7,980. This table shows the same team on four other plans:
+Six Professional seats at $90 cost $6,480 a year, and onboarding makes it $7,980. This table shows the same team on five other plans:
 
 ```graphic
 kind: table
 # The first year for a team of six
 > On yearly billing. HubSpot at its lowest Professional price.
 Plan | First year | What to know
+{tryomniscient.com} Omniscient Pro | $10,008 | Forecast, call notes and verified contacts
 {hubspot.com} HubSpot Professional | $7,980 | $1,500 of it is onboarding
-{tryomniscient.com} Omniscient Pro | $4,248 | No newsletter tool
 {nutshell.com} Nutshell Pro | $3,324 | With email marketing for 1,000 contacts
+{tryomniscient.com} Omniscient Email | $2,808 | Sequences and a deal board, no forecast
 {freshsales.io} Freshsales Pro | $2,808 | No forecasting insights
 {zoho.com} Zoho CRM Standard | $1,008 | Mass email stops at 250 a day
 ```
+
+Omniscient has no newsletter tool on either plan, so add one if you need it.
 
 ### 3. Decide where marketing goes
 

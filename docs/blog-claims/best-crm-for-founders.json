@@ -4,13 +4,13 @@
   "claims": [
     {
       "id": "omni-price",
-      "claim": "Basic $39 yearly or $47 monthly, Pro $69 or $83, per seat; leads $0.04 each on Basic and $0.03 on Pro; 14-day trial of everything in Pro with 300 leads, no card; no free plan",
+      "claim": "Email $39 yearly or $47 monthly, Multichannel $79 or $95, Pro $139 or $167, per seat, with 750, 1,000 and 1,500 verified contacts a month; extra contacts $0.04 each, $0.03 on Pro; 14-day trial of everything in Pro with 300 verified contacts, no card; no free plan",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/"
     },
     {
       "id": "omni-plans",
-      "claim": "Lead lists, outreach agent, follow-up workflows, email sync and email privacy are on Basic; meeting notes with no bot from Google Meet, Zoom and Teams, follow-up drafts and asking about a customer start on Pro",
+      "claim": "Lead lists, outreach agent, follow-up workflows, email sync and email privacy are on Email; meeting notes with no bot from Google Meet, Zoom and Teams, follow-up drafts and asking about a customer start on Pro",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/"
     },

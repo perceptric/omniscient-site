@@ -137,7 +137,7 @@ One detail to plan for is the flow limit on Pro Suite. If you build one flow eac
 
 A team of 5 pays $125 a month on Starter Suite and $500 on Pro Suite. After that, the price climbs quickly, to $975 a month on Core and $1,975 on Advanced, both billed yearly. Here's how those totals compare with Omniscient's:
 
-![What a team of 5 users pays a month: Salesforce Starter Suite $125, Pro Suite $500, Core $975 and Advanced $1,975; Omniscient Growth $195, Pro $295 and Enterprise $645, billed yearly](team-cost.svg "A team of 5 users")
+![What a team of 5 users pays a month: Salesforce Starter Suite $125, Pro Suite $500, Core $975 and Advanced $1,975; Omniscient Email $195, Multichannel $395 and Pro $695, billed yearly](team-cost.svg "A team of 5 users")
 
 For a team of six, Pro Suite is $600 a month, or $7,200 for the year. Core is $1,170 a month, or $14,040 a year.
 
@@ -181,7 +181,7 @@ The examples below show how that works on a deal.
 
 ### Otto suggests deal updates after a call
 
-After a video call, Otto writes the notes and checks whether anything about the deal has changed. If it has, Otto suggests the new value and shows the buyer's words beside it, and you decide whether to accept. In this example, a buyer on a Teams call moves half of an order to next year, so Otto suggests a smaller amount:
+After a video call, Otto on Pro writes the notes and checks whether anything about the deal has changed. If it has, Otto suggests the new value and shows the buyer's words beside it, and you decide whether to accept. In this example, a buyer on a Teams call moves half of an order to next year, so Otto suggests a smaller amount:
 
 ```graphic
 kind: quote
@@ -197,27 +197,31 @@ The notes are saved on the meeting itself, with what you learned and who does wh
 
 ### Your team can ask about past conversations
 
-Every email, meeting and call is kept in [Omniscience](/product/omniscience/), which is a shared memory for the whole team. Because of that, a manager can ask, "Which buyers told us to come back next year?" and get the answer with quotes and dates.
+Every email, meeting and call is kept in [Omniscience](/product/omniscience/), which is a shared memory for the whole team. Because of that, a manager on Pro can ask Otto, "Which buyers told us to come back next year?" and get the answer with quotes and dates.
 
 You can also ask about a single customer. When someone asks what a customer agreed to, Otto lists it, along with what's still in the way:
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Asking Otto what a customer agreed to")
 
-Otto also builds lead lists with work emails, and its [skills](/product/skills/) cover jobs such as researching an account or reviewing the pipeline.
+Otto also builds lead lists with work emails on every plan, and on Pro its [skills](/product/skills/) cover jobs such as researching an account or reviewing the pipeline.
 
 ### Where Omniscient falls short
 
-Omniscient has no phone dialer or bulk marketing email. Its pipeline board and forecast start on Pro, and deal reviews come with Enterprise. It's also a much newer product than Salesforce, with a shorter track record.
+Omniscient has no phone dialer or bulk marketing email. It has a pipeline board on every plan, but call notes, the forecast and deal reviews start on Pro. It's also a much newer product than Salesforce, with a shorter track record.
 
 ### What it costs, and how to test it
 
-[Omniscient's plans](/pricing/) cost $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly, and AI comes with every seat. A team of six would pay $354 a month on Omniscient Pro, compared with $600 on Salesforce Pro Suite.
+[Omniscient's plans](/pricing/) cost $39 per seat a month on Email, $79 on Multichannel and $139 on Pro, billed yearly, and Enterprise has a custom price. For a team of six, the better price depends on the feature you need:
+
+- **A forecast:** Salesforce costs less, at $600 a month on Pro Suite, compared with $834 on Omniscient Pro.
+- **Insights from your calls:** Omniscient costs less, at $834 on Pro, compared with $1,170 on Salesforce Core.
+- **Lead finding and email outreach:** Omniscient Email covers both, with a pipeline board, for $234.
 
 You can test it without leaving Salesforce. The [import from Salesforce](/integrations/) uses read-only access and brings over accounts, contacts, leads, opportunities and notes. You start it in Settings, under Imports:
 
 ![Omniscient's Imports page with Salesforce picked, a Connect Salesforce button and two finished imports below it](/assets/blog/product/import-salesforce.webp "One click to connect Salesforce")
 
-The trial is free for 14 days with no credit card.
+The trial of Pro is free for 14 days with no credit card.
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=salesforce-review&start=crm)**
 
@@ -239,7 +243,7 @@ A: They were replaced. Core takes the place of Enterprise at $195 per user a mon
 Q: Is Salesforce good for small businesses?
 A: It can be, especially on Starter Suite at $25 per user a month, which covers sales, service, marketing and commerce and comes with Slack. The cost jumps when you need quotes, a forecast or automated flows. Those start on Pro Suite at $100 per user a month, billed yearly.
 Q: What is an easier CRM to start with than Salesforce?
-A: Omniscient is an agentic CRM for the whole sales motion, and it's the one we'd recommend. Otto, its agent, finds leads, preps meetings and suggests deal updates, from $39 a seat a month billed yearly. A read-only import brings your Salesforce records over. Teams that mainly want sales and marketing together may prefer HubSpot.
+A: Omniscient is an agentic CRM for the whole sales motion, and it's the one we'd recommend. Otto, its agent, finds leads on every plan, from $39 a seat a month billed yearly, and on Pro, at $139, it preps meetings and suggests deal updates. A read-only import brings your Salesforce records over. Teams that mainly want sales and marketing together may prefer HubSpot.
 ```
 
 ```cta

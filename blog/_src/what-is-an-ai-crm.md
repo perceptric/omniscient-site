@@ -21,7 +21,7 @@ This guide explains how an AI CRM works, the four levels of AI you'll find insid
 
 **An AI CRM is a customer relationship manager that uses AI to capture customer data, answer questions about it and do routine sales work for you.**
 
-You connect the CRM to your inbox, calendar and call notes first. A language model, which is the kind of AI that reads and writes text, then works out who each message is about and files it under the right person, company and deal. In the example above, the email would be saved on the buyer's record along with the six seats and the deadline. The graphic below shows what Otto, the AI agent in Omniscient, would suggest from that email:
+You connect the CRM to your inbox, calendar and call notes first. A language model, which is the kind of AI that reads and writes text, then works out who each message is about and files it under the right person, company and deal. In the example above, the email would be saved on the buyer's record along with the six seats and the deadline. The graphic below shows what Otto, the AI agent in Omniscient, would suggest from that email on the Pro plan:
 
 ```graphic
 kind: quote
@@ -63,7 +63,7 @@ Once you reach that point, an AI CRM gives you:
 - **Better meetings:** A short brief is ready before you join the call.
 - **One shared memory:** If a rep is off sick, a teammate can see what was promised.
 
-Many teams also want to know whether the AI will email customers without asking. This varies by tool, so check the settings before you connect an inbox. In Omniscient, the first tool on our list, the AI writes the draft and you press send. The screenshot below shows one of these drafts, which stays unsent until the rep opens it in Gmail and sends it.
+Many teams also want to know whether the AI will email customers without asking. This varies by tool, so check the settings before you connect an inbox. In Omniscient, the first tool on our list, the AI writes the draft and you approve it before anything goes out. The screenshot below shows one of these drafts, which stays unsent until the rep opens it in Gmail and sends it.
 
 ![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft is only a draft until you send it")
 
@@ -117,7 +117,7 @@ AI CRM prices vary a lot. A team of three can use one for nothing, or pay $1,035
 
 ![Four ways AI CRMs charge for AI: Omniscient puts AI in the seat, from $39 per seat a month billed yearly; Attio, Clarify and Salesforce draw AI features from a pool of credits; Day AI charges per agent, at $60 a month for the first agent and from $24 for more, with teammates free; and Zoho CRM and Salesforce put their richest AI on upper plans](pricing-models.svg "Four ways to pay for AI")
 
-- **AI in the seat:** The AI is part of each seat, no matter how much you use it.
+- **AI in the seat:** The AI is part of each seat, no matter how much you use it. Check which plan has the AI you need, because call notes on Omniscient come with Pro at $139.
 - **Credits:** AI features spend from a monthly pool, similar to data on a phone plan. When the pool is empty, you wait or pay for more.
 - **Per agent:** You pay for each AI agent, and your teammates may join free.
 - **Higher editions:** The best AI is only on the bigger plans, so compare those plans on price.
@@ -131,8 +131,9 @@ kind: rows
 {attio.com} Attio Free | [+ $0] | Ask Attio, but no call notes until Pro
 {day.ai} Day AI | [= $60] | One Professional agent, teammates free
 {salesforce.com} Salesforce Starter Suite | [= $75] | AI sync of emails, events and contacts
-{tryomniscient.com} Omniscient Growth | [= $117] | AI in every seat, no credits
+{tryomniscient.com} Omniscient Email | [= $117] | Lead agent and AI emails, no credits
 {attio.com} Attio Pro | [= $258] | Adds call notes
+{tryomniscient.com} Omniscient Pro | [= $417] | Adds call notes, briefs and deal updates
 {salesforce.com} Salesforce with sales agents | [= From $1,035] | Core plus Agentforce for Sales
 ```
 
@@ -159,19 +160,19 @@ What matters most to you?
 
 ### 1. Omniscient
 
-Omniscient is an agentic CRM for the whole sales motion, which means it covers the work from the first lead to the closed deal. Otto, its AI agent, finds new buyers, sends your follow-ups, writes up calls and drafts replies. All of this runs on [Omniscience](/product/omniscience/), one shared memory of every customer conversation.
+Omniscient is an agentic CRM for the whole sales motion, which means it covers the work from the first lead to the closed deal. Otto, its AI agent, finds new buyers, writes your outreach emails and sends your follow-ups on every plan, from $39 a seat. On Pro, at $139, it also writes up calls and answers questions about your customers. All of this runs on [Omniscience](/product/omniscience/), one shared memory of every customer conversation.
 
-Because the conversations are in one place, you can prepare for a call by asking Otto what the buyer agreed to last time. The answer below gives a short summary first. It then lists what the buyer is still waiting for and offers to save it as the next step.
+Because the conversations are in one place, you can prepare for a call on Pro by asking Otto what the buyer agreed to last time. The answer below gives a short summary first. It then lists what the buyer is still waiting for and offers to save it as the next step.
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "A quick check before the next call")
 
-After the call, the CRM catches up with what was said. Otto writes the notes, drafts the follow-up email and suggests what to change on the deal, and you approve it.
+After the call, the CRM catches up with what was said. On Pro, Otto writes the notes, drafts the follow-up email and suggests what to change on the deal, and you approve it.
 
 On Pro, you manage deals on the pipeline board. Each card shows the company, the amount, the close date and the owner:
 
-![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on Pro and up")
+![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on every plan")
 
-Otto also brings in new business. You describe your buyer in one sentence, and it finds matching people with their work emails. If you'd like it to handle a job your own way, you can write the steps down as a skill, and it follows them each time.
+Otto also brings in new business. You describe your buyer in one sentence, and it finds matching people with their work emails. If you'd like it to handle a job your own way, you can write the steps down as a skill on Pro, and it follows them each time.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=what-is-an-ai-crm&start=crm
@@ -187,19 +188,20 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - [Uses shared skills, so all reps work the same way](/product/skills/)
 - [Fills in company details and merges duplicates](/product/clean-data/)
 - [Works from Claude and ChatGPT](/product/mcp/)
-- [Includes AI in every seat](/pricing/)
+- [Has no AI credits to count](/pricing/)
 
 **Cons:**
 
-- The pipeline board starts on Pro at $59, which is $177 a month for a team of three.
+- Call notes, briefs and suggested deal updates start on Pro at $139, which is $417 a month for a team of three.
 - There is no free plan. After the 14-day trial, three people pay at least $117 a month.
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
-- 14-day free trial on every plan, no card needed
+- Email: [$39/seat/month billed annually](/pricing/)
+- Multichannel: $79/seat/month billed annually
+- Pro: $139/seat/month billed annually
+- Enterprise: Custom pricing
+- 14-day free trial of Pro, no card needed
 
 ### 2. Salesforce
 
@@ -302,7 +304,7 @@ Day AI is an AI CRM that charges for its AI agents and lets your teammates join 
 
 The agent reads your email, meetings and Slack. After a demo, it can prepare the follow-up while you're on your next call, and an approval trail shows you what it did.
 
-This model suits teams that are comfortable handing work over to an agent. For three people, it costs about half as much as Omniscient Growth, but the bill grows once each person wants an agent of their own.
+This model suits teams that are comfortable handing work over to an agent. For three people, it costs about half as much as Omniscient Email, but the bill grows once each person wants an agent of their own.
 
 **Pros:**
 
@@ -425,7 +427,7 @@ A: An AI CRM saves reps from typing after every call, so the records stay closer
 Q: What features should you look for in an AI CRM?
 A: Look for email and calendar sync, meeting notes, plain-word questions with sources, and suggested updates that wait for your approval. Some tools also run whole jobs, such as building a lead list. Omniscient does all of this from one shared memory, so each answer comes with the customer's own words.
 Q: Which AI CRM is best for a team that needs more than AI features?
-A: We'd recommend Omniscient. It is an agentic CRM for the whole sales motion: Otto finds leads, writes up calls and suggests deal updates, and AI is in every seat. Large companies with an admin team may prefer Salesforce, and a tiny team with no budget can start with Clarify.
+A: We'd recommend Omniscient. It is an agentic CRM for the whole sales motion: Otto finds leads on every plan, and on Pro it also writes up calls and suggests deal updates. Large companies with an admin team may prefer Salesforce, and a tiny team with no budget can start with Clarify.
 ```
 
 ```cta

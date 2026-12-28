@@ -53,7 +53,7 @@ Depending on the tool, switching can give you:
 - **A public price:** Close and folk publish a price for each plan, so you can work out the cost before you talk to anyone.
 - **A trial with your own inbox:** Attio, Close and folk each give you 14 days, which is long enough to see what gets filled in.
 - **Monthly billing:** Attio and Close let you pay by the month while you decide.
-- **One shared memory:** Omniscient shows the customer's own words beside each suggested change, so you can check it before it's saved.
+- **One shared memory:** Omniscient Pro shows the customer's own words beside each suggested change, so you can check it before it's saved.
 
 ## The 9 best Lightfield alternatives in 2027
 
@@ -65,7 +65,7 @@ Every one of these tools still leaves some typing to you. The table below shows 
 kind: table
 # What still needs typing?
 Tool | Fills in for you | Still yours
-{tryomniscient.com} Omniscient | Meeting notes, plus suggested amounts and next steps | [+ Accept or skip]
+{tryomniscient.com} Omniscient Pro | Meeting notes, plus suggested amounts and next steps | [+ Accept or skip]
 {clarify.ai} Clarify | Meeting summaries, until your credits run out | [~ Notes after that]
 {attio.com} Attio Plus | People and companies from your inbox | [- Meeting notes]
 {close.com} Close | Calls and texts on the lead | [~ Notes, or pay for transcripts]
@@ -93,9 +93,9 @@ What do you need most?
 
 ### 1. Omniscient
 
-Omniscient is an agentic CRM for the whole sales motion, which means one tool finds leads, runs your outreach, writes up meetings and suggests deal updates. Its prices are public, and Growth costs $234 a month for six people.
+Omniscient is an agentic CRM for the whole sales motion, which means one tool finds leads, runs your outreach, writes up meetings and suggests deal updates. Its prices are public. For the call notes and suggested updates that Lightfield users will want, you need Pro, which costs $834 a month for six people. The Email plan is $234 and covers leads, outreach and the pipeline board.
 
-Record updates come from Otto, the built-in agent. Otto reads the meeting transcript from Zoom, Google Meet or Teams and writes the notes, so no bot has to join your call. The notes below show what was learned and who does what next:
+On Pro, record updates come from Otto, the built-in agent. Otto reads the meeting transcript from Zoom, Google Meet or Teams and writes the notes, so no bot has to join your call. The notes below show what was learned and who does what next:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a Google Meet call")
 
@@ -114,7 +114,7 @@ On the deal, each suggestion appears under the field it would change. You press 
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggestions waiting on a deal. Nothing changes until you accept.")
 
-Omniscient also helps you fill the pipeline in the first place. Otto finds new leads with work emails from one sentence, and a workflow emails them from your own mailbox and follows up. Everything is stored in Omniscience, one shared memory of every customer conversation, so Otto knows the full history when it drafts your next email.
+Omniscient also helps you fill the pipeline in the first place. Otto finds new leads with work emails from one sentence, and a workflow emails them from your own mailbox and follows up. On Multichannel and Pro, the workflow can also send LinkedIn connection requests and messages from your own account. Everything is stored in Omniscience, one shared memory of every customer conversation, so Otto knows the full history when it drafts your next email.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=lightfield-alternatives&start=crm
@@ -122,26 +122,27 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pros:**
 
-- [Notes from Zoom, Google Meet and Teams with no bot in the call](/product/meetings/)
-- [Suggested deal updates with the buyer's words](/product/agentic-crm/)
+- [Notes from Zoom, Google Meet and Teams with no bot in the call, on Pro](/product/meetings/)
+- [Suggested deal updates with the buyer's words, on Pro](/product/agentic-crm/)
 - [Lead lists built from a description of your buyer](/product/find-leads/)
 - [Outreach that follows up until the buyer replies](/product/workflows/)
-- [Every answer comes with the quote behind it](/product/ask-ai/)
+- [Every answer comes with the quote behind it, on Pro](/product/ask-ai/)
 - [Your own objects and fields](/product/data-model/)
-- [Skills that keep the whole team's work consistent](/product/skills/)
+- [Skills that keep the whole team's work consistent, on Pro](/product/skills/)
 - [AI in every seat at a public price](/pricing/)
 
 **Cons:**
 
-- The pipeline board and forecast start on Pro at $59. If your team of six reviews deals on a board, you'll pay $354 a month.
+- Call notes and suggested updates start on Pro at $139, so a team of six pays $834 a month. If meeting notes are all you need, Clarify costs far less.
 - It doesn't record calls itself. It reads the transcripts from Zoom, Google Meet and Teams, so transcription has to be on.
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
-- 14-day free trial on every plan, no card needed
+- Email: [$39/seat/month billed annually](/pricing/)
+- Multichannel: $79/seat/month billed annually
+- Pro: $139/seat/month billed annually
+- Enterprise: Custom pricing
+- 14-day free trial of Pro, no card needed
 
 ### 2. HubSpot
 
@@ -461,9 +462,9 @@ If you decide to take the sales call, these five questions will make the quote e
 
 You can then put the answers next to the prices below. They're for a team of five, so add one more seat for a team of six:
 
-![What a team of 5 pays a month on yearly billing: Omniscient Growth $195, Pro $295 and Enterprise $645; Clarify Starter $40 for unlimited seats; Day AI $60 for one Professional agent with teammates free; HubSpot Starter from $100; folk Standard $120; Close Essentials $175; Attio Plus $180; Apollo.io Basic $245. Lightfield sells yearly plans through sales, and Monaco starts with a $10,000 upfront commit in credits.](team-cost.svg)
+![What a team of 5 pays a month on yearly billing: Omniscient Email $195, Multichannel $395 and Pro $695; Clarify Starter $40 for unlimited seats; Day AI $60 for one Professional agent with teammates free; HubSpot Starter from $100; folk Standard $120; Close Essentials $175; Attio Plus $180; Apollo.io Basic $245. Lightfield sells yearly plans through sales, and Monaco starts with a $10,000 upfront commit in credits.](team-cost.svg)
 
-On [Omniscient](/pricing/), for example, the sixth person takes Growth from $195 to $234 a month. The AI that suggests updates is part of the seat, so there's no capture seat to add.
+On [Omniscient](/pricing/), for example, the sixth person takes Pro from $695 to $834 a month. The AI that suggests updates is part of the Pro seat, so there's no capture seat to add. That makes the sixth person $139 a month, compared with $200 for an extra capture seat on Lightfield.
 
 ## How to choose a Lightfield alternative
 
@@ -502,13 +503,13 @@ The right Lightfield alternative writes down what your customers say, so your re
 
 Filling in fields is only one part of the job. Your CRM should also help you find the next customer and show you the sentence behind every number it changes.
 
-[Omniscient](/) covers all of that, with lead lists, meeting notes with suggested updates and answers with sources in one place. For teams that want one agentic CRM for the whole sales motion, it's the strongest option. To test it, use it for tomorrow's first meeting and check what it writes down for you.
+[Omniscient](/) covers all of that on its Pro plan, with lead lists, meeting notes with suggested updates and answers with sources in one place. For teams that want one agentic CRM for the whole sales motion, it's the strongest option. To test it, use it for tomorrow's first meeting and check what it writes down for you.
 
 ```faq
 Q: What is a Lightfield alternative?
 A: A Lightfield alternative is an AI CRM that fills in customer records from your emails, calendar and calls. Teams usually look for one when they want to see the price first, pay by the month, or avoid buying a capture seat for each person who talks to customers.
 Q: How do Lightfield alternatives update CRM records?
-A: They use the conversations you already have. Attio creates people and companies from your inbox, Clarify sums up recorded calls, and Close logs phone calls as you make them. Omniscient reads the meeting transcript and suggests a new stage, amount or next step, with the customer's sentence beside it so you can check it.
+A: They use the conversations you already have. Attio creates people and companies from your inbox, Clarify sums up recorded calls, and Close logs phone calls as you make them. Omniscient Pro reads the meeting transcript and suggests a new stage, amount or next step, with the customer's sentence beside it so you can check it.
 Q: Is a Lightfield alternative easier to budget for as you grow?
 A: Usually, yes, because you know the price of the next seat before you hire. Clarify and Day AI go further and don't charge for extra teammates. You can also start small, on a free plan or a trial, and commit to a year once the whole team uses the tool.
 Q: What features should you look for in a Lightfield alternative?

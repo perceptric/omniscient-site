@@ -2,10 +2,10 @@
  {
   "file": "seats.svg",
   "svgTitle": "Price for 35 seats",
-  "desc": "monday CRM $1,120; Freshsales $1,365; Nutshell $1,470; Dynamics $2,275; Omniscient $2,415; Attio $2,786; HubSpot $3,500; Salesforce $3,500.",
+  "desc": "monday CRM $1,120; Freshsales $1,365; Nutshell $1,470; Dynamics $2,275; Attio $2,786; HubSpot $3,500; Salesforce $3,500; Omniscient Pro $4,865.",
   "type": "bars",
   "label": "Price a month for 35 seats",
-  "title": "monday CRM costs $1,120 a month for 35 seats and HubSpot and Salesforce cost $3,500",
+  "title": "35 seats cost $1,120 a month on monday CRM and $4,865 on Omniscient Pro",
   "rows": [
    {
     "label": "monday CRM",
@@ -32,13 +32,6 @@
     "display": "$2,275"
    },
    {
-    "label": "Omniscient",
-    "logo": "tryomniscient.com",
-    "value": 2415.0,
-    "display": "$2,415",
-    "hero": true
-   },
-   {
     "label": "Attio",
     "logo": "attio.com",
     "value": 2786.0,
@@ -55,6 +48,13 @@
     "logo": "salesforce.com",
     "value": 3500.0,
     "display": "$3,500"
+   },
+   {
+    "label": "Omniscient Pro",
+    "logo": "tryomniscient.com",
+    "value": 4865,
+    "display": "$4,865",
+    "hero": true
    }
   ],
   "foot": "Vendors' pricing pages, December 27, 2026. Yearly billing, plans named in the text. monday CRM is priced for its next pack of seats."

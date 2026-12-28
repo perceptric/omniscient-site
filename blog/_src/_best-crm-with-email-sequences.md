@@ -32,14 +32,14 @@ Whose address? | [+ Yours] | It should come from you and appear in your sent mai
 
 ### 1. Omniscient
 
-**Plan:** Basic, the first one.
+**Plan:** Email, the first one.
 
 [Omniscient](/) writes each email for the person who'll get it, using what it knows about them. So the first message to a noisy tapas bar isn't the same as the one to a quiet hotel. It finds the restaurants too. You approve before anything goes out, or publish a workflow with emails you've approved.
 
 ![A workflow in Omniscient with emails, waits and a stop on reply](/assets/blog/product/workflow.webp "Write, wait, check for a reply, go on")
 
 **Good to know:** it's for one-to-one outreach, not newsletters.
-**Three people pay:** [$117 a month](/pricing/), plus $0.04 a lead.
+**Three people pay:** [$117 a month](/pricing/), with up to 2,250 verified contacts included.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-with-email-sequences&start=crm
@@ -123,7 +123,7 @@ No plan to climb, which is refreshing. Contacts from Google or Microsoft, a sequ
 
 ```tools
 Tool | Domain | Plan you need | Limit to know | Price for 3 people
-Omniscient | tryomniscient.com | Basic | Leads cost extra | [$117/month](/pricing/)
+Omniscient | tryomniscient.com | Email | A/B tests start on Multichannel | [$117/month](/pricing/)
 Close | close.com | Growth for workflows | One plan for all | [$297/month plus calls](https://www.close.com/pricing)
 HubSpot | hubspot.com | Professional | 10 templates in each | [$300/month](https://www.hubspot.com/products/sales)
 Pipedrive | pipedrive.com | Growth | 5 per company | [See Pipedrive](https://www.pipedrive.com/en/pricing)
@@ -196,7 +196,7 @@ If you'd like every email to sound like you ate the octopus, choose [Omniscient]
 Q: What is an email sequence in a CRM?
 A: It's a set of emails sent to one person over days or weeks. It goes out by itself and stops when the person replies.
 Q: Which CRM includes sequences on its cheapest plan?
-A: Omniscient includes outreach on Basic, and Nimble includes sequences on its only plan. Most others start them on a middle plan.
+A: Omniscient includes outreach on Email, its first plan, and Nimble includes sequences on its only plan. Most others start them on a middle plan.
 Q: How many emails should a sequence have?
 A: Three is a good start for people who don't know you. Add more only if each one brings something new.
 Q: Are email sequences legal?

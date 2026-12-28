@@ -58,11 +58,13 @@ The awkward spot is the middle. Quotes and a forecast start at Pro Suite, for $1
 
 Most comparisons price a team that stands still. Yours won't. Let's say those four sellers become ten in July. Here's twelve months on the first plan with a forecast, six months at each size:
 
-![Cost of a year with four people for six months and ten for six: Freshsales Enterprise $4,956, Omniscient Pro $5,796 before leads, Attio Pro $6,888, Salesforce Pro Suite $8,400 and HubSpot Professional $9,900 with onboarding](hiring-year-2027.svg "Four people until July, then ten. At yearly billing rates, except HubSpot's monthly one")
+![Cost of a year with four people for six months and ten for six: Freshsales Enterprise $4,956, Attio Pro $6,888, Salesforce Pro Suite $8,400, HubSpot Professional $9,900 with onboarding and Omniscient Pro $11,676](hiring-year-2027.svg "Four people until July, then ten. At yearly billing rates, except HubSpot's monthly one")
 
 Zoho CRM and Pipedrive also have a forecast on their cheaper plans. We left them off the chart because we couldn't confirm their US prices.
 
-Notice how close it all is. Between the cheapest and Salesforce there's $3,444 over the whole year. If you're leaving *only* to save money, look at the hours too.
+Our own Pro plan costs the most here. Every seat comes with call notes and 1,500 verified contacts a month, so there's no lead database to buy next to it. If the forecast can wait, our Email plan would be $3,276 for the same year.
+
+Among the others, notice how close it is. Between the cheapest and Salesforce there's $3,444 over the whole year. If you're leaving *only* to save money, look at the hours too.
 
 ### Ask for the startup price
 
@@ -120,16 +122,17 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 #### Cons
 
-- The forecast, call notes and suggested updates are on Pro
-- Leads are paid for on top of seats
-- Single sign-on needs Enterprise, a big step up at $339
+- The forecast, call notes, suggested updates and questions to Otto are on Pro, a big step up at $139
+- Contacts beyond your monthly number cost extra
+- Single sign-on needs Enterprise, which has a custom price
 
 #### Price and plans
 
-- **Basic:** $39 per seat a month billed yearly, plus $0.04 a lead
-- **Pro:** $69, plus $0.03 a lead
-- **Enterprise:** $339, plus $0.02 a lead
-- 14 days free with 300 leads, no card
+- **Email:** $39 per seat a month billed yearly, with 750 verified contacts
+- **Multichannel:** $79, with 1,000 contacts and LinkedIn
+- **Pro:** $139, with 1,500 contacts
+- **Enterprise:** custom price
+- 14 days free with 300 verified contacts, no card
 
 ### 2. Clarify
 
@@ -359,7 +362,7 @@ Once a marketer joins, somebody will ask which webinar brought in the power comp
 
 ![HubSpot's forecast page with a team goal, deals won, the gap, and a panel where a rep submits a number for the quarter](/assets/blog/hubspot-crm-review/hubspot-forecast.webp "The forecast in HubSpot. Image: HubSpot")
 
-At full price it's the most expensive bar on the chart. With 90% off, it's a bargain for a year. Then it isn't, and by then your website, emails and sales all depend on it. Go in with the year-two number written down.
+At full price it's the most expensive bar on the chart after ours. With 90% off, it's a bargain for a year. Then it isn't, and by then your website, emails and sales all depend on it. Go in with the year-two number written down.
 
 #### Pros
 

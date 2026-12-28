@@ -220,7 +220,7 @@ This one's different. It reads the page, and then it clicks and types, while you
 
 You land on somebody's page. The panel tells you if anyone in your company knows them. "Sara met them in May. There's an open deal. Last email: Tuesday." Suddenly you're not a stranger, and you don't send an awkward "Hello, let me introduce us".
 
-If they're new, one click saves them with their company and a work email, up to ten at once. If you want to message them on LinkedIn, it goes in a list and you send it yourself. It does nothing until you click, by design.
+If they're new, one click saves them with their company and a work email, up to ten at once. If you want to message them on LinkedIn, it goes in a list and you send it yourself. Or, from the Multichannel plan, a workflow in Omniscient sends it from your own account. The panel does nothing until you click, by design.
 
 It's a window into Omniscient, though. If you don't use the CRM, there's no point in installing it.
 
@@ -244,10 +244,11 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts a month
+- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
+- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
 ## All 8 compared
 

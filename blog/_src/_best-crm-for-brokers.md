@@ -148,12 +148,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts a month
+- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
+- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Six people pay:** $234 a month on Basic or $414 on Pro, plus leads
+**Six people pay:** $234 a month on Email or $834 on Pro
 
 ### 5. HubSpot
 
@@ -272,7 +273,7 @@ Tool | Domain | Matching buyers to a listing | Six people a month | Best for
 Attio | attio.com | Linked records | $495 | Your own setup
 Pipedrive | pipedrive.com | Labels and filters | See Pipedrive's site | Phone and car
 Affinity | affinity.co | By who knows whom | $1,000 | Selling companies
-Omniscient | tryomniscient.com | Finds new buyers | $234 plus leads | The missing half
+Omniscient | tryomniscient.com | Finds new buyers | $234 | The missing half
 HubSpot | hubspot.com | Lists and emails | $120 | Many inquiries
 Zoho CRM | zoho.com | Own modules | See Zoho's site | Freight and loans
 Copper | copper.com | By hand, in Gmail | $138 | Small Gmail offices

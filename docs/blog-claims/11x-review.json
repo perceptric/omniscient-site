@@ -11,5 +11,5 @@
 {"id":"names","claim":"Alice does outbound and Julian is the voice agent","status":"supported","evidence":"https://www.11x.ai/platform/integrations/crm-integration"},
 {"id":"sum","claim":"900 forms, 300 after hours, 60 meetings, 12 customers; at 40 forms about 13 after hours and 2 or 3 meetings","status":"math","evidence":"900/3, 300/5, 60/5, 40/3, 13/5"},
 {"id":"close","claim":"Close Essentials $35 a user yearly, calling, texts and email on every plan","status":"supported","evidence":"https://www.close.com/pricing"},
-{"id":"omni","claim":"Omniscient from $39 a seat plus $0.04 a lead, 14-day trial, outreach from own mailbox, no calling","status":"supported","evidence":"https://tryomniscient.com/pricing/"},
+{"id":"omni","claim":"Omniscient from $39 a seat with 750 verified contacts a month, 14-day trial, outreach from own mailbox, no calling","status":"supported","evidence":"https://tryomniscient.com/pricing/"},
 {"id":"example","claim":"Payroll software for trucking firms with three people on new leads; a form at 9:40 on a Friday","status":"example","evidence":"Sample business"}]}

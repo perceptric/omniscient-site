@@ -41,7 +41,7 @@
     },
     {
       "id": "omniscient",
-      "claim": "Chrome extension adds people from LinkedIn and shows if they're in the CRM; LinkedIn steps are done by hand",
+      "claim": "Chrome extension adds people from LinkedIn and shows if they're in the CRM; LinkedIn steps by hand from To do, or sent from your own account on Multichannel",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension/ and https://tryomniscient.com/product/outreach/"
     }

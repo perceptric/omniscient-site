@@ -23,7 +23,7 @@
     },
     {
       "id": "omniscient",
-      "claim": "Finds companies and people with work emails, marks who is in the CRM; emails from your own mailbox stop on reply or booking; LinkedIn steps sent by hand",
+      "claim": "Finds companies and people with work emails, marks who is in the CRM; emails from your own mailbox stop on reply or booking; LinkedIn steps sent from your own account from Multichannel, or by hand",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/prospecting/ and https://tryomniscient.com/product/outreach/"
     }

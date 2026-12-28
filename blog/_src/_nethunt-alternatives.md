@@ -23,7 +23,7 @@ One of the nine, Omniscient, is made by us. It's first because it's our blog. Th
 
 Say you run a wine importer with four people selling to restaurants. A restaurant that liked the tasting will forget you by Thursday, unless somebody writes. Here's what four people pay, a month, for the first plan where the second email goes out on its own:
 
-![Monthly cost for four people with automatic follow-ups: Nimble $119.60, Freshsales Pro $156, Omniscient Basic $156, folk Premium $192, Salesflare Pro $196, Streak Pro $196, NetHunt Business $240, Copper Business $396, Close Growth $396](follow-ups.svg "Billed yearly, except NetHunt Business, which shows a monthly price only. Omniscient is before leads")
+![Monthly cost for four people with automatic follow-ups: Nimble $119.60, Freshsales Pro $156, Omniscient Email $156, folk Premium $192, Salesflare Pro $196, Streak Pro $196, NetHunt Business $240, Copper Business $396, Close Growth $396](follow-ups.svg "Billed yearly, except NetHunt Business, which shows a monthly price only")
 
 NetHunt sits in the middle, and that's worth knowing before you spend a week moving. It doesn't publish a yearly price for Business, it says "Talk to us", so ask. And if your company is under three years old, you can apply for 75% off that plan for the first year. For four people that's $60 a month. If you qualify, close this page and fill in their form.
 
@@ -67,13 +67,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 #### Cons
 
 - Not inside Gmail
-- Leads cost extra
+- No phone dialer
 - No newsletters
 
 #### Price and plans
 
-- **Basic:** $39 per seat a month billed yearly, plus $0.04 a lead
-- **Pro:** $69, plus $0.03 a lead, with call notes and deal suggestions
+- **Email:** $39 per seat a month billed yearly, with 750 verified contacts a month
+- **Multichannel:** $79, with 1,000 contacts and LinkedIn messages sent for you
+- **Pro:** $139, with 1,500 contacts, call notes and deal suggestions
 - 14-day trial, no card
 
 ### 2. Nimble

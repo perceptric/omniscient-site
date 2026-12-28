@@ -120,12 +120,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/) with 750 verified contacts
+- Multichannel: $79/month with 1,000 contacts, adds LinkedIn
+- Pro: $139/month with 1,500 contacts, adds call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Two people pay:** $78 a month on Basic, plus leads
+**Two people pay:** $78 a month on Email
 
 ### 4. folk
 
@@ -214,7 +215,7 @@ Open source, with an API on every plan. Add your own fields ("came from Product 
 Tool | Domain | Works with Framer by | Two people a month | Best for
 Attio | attio.com | Webhook | $0 | Startups
 HubSpot | hubspot.com | Framer's plugin | $0 | No setup
-Omniscient | tryomniscient.com | Webhook to the API | $78 plus leads | Finding the right people
+Omniscient | tryomniscient.com | Webhook to the API | $78 | Finding the right people
 folk | folk.app | Webhook, on Premium | $96 | Personal messages
 Nutshell | nutshell.com | Its own form | $26 | Demo requests
 Twenty | twenty.com | Webhook to the API | $18 | Tinkerers

@@ -4,13 +4,15 @@ Every list post takes prices from here. Each line was read on the vendor's own p
 
 Ratings: only the Capterra scores already in our posts (listed under each tool). G2 blocks our reader, so no G2 scores. Never add a score that isn't listed here.
 
-## Omniscient (tryomniscient.com/pricing, re-read December 27, 2026)
-- The plans changed on December 27: Growth, Pro and Enterprise at $39, $59 and $129 are gone. /pricing/ is right if this sheet ever differs.
-- 14-day free trial of everything in Pro, no credit card, with 300 leads. No Free plan. Every price is one seat plus the leads you pick.
-- Basic: $39/seat/month billed annually or $47/seat/month billed monthly, plus $0.04 a lead. Includes the pipeline board, outreach, MCP and the API
-- Pro (most popular): $69/seat/month billed annually or $83/seat/month billed monthly, plus $0.03 a lead. Adds call notes, deal updates, meeting briefs, deal reviews, forecast, skills and website visits
-- Enterprise: $339/seat/month billed annually or $407/seat/month billed monthly, plus $0.02 a lead. Adds roles and field permissions, SSO, SCIM and audit logs
-- A team of 5, billed annually, before leads: $195, $345 or $1,695 a month
+## Omniscient (tryomniscient.com/pricing, re-read December 28, 2026)
+- The plans changed on December 28: Basic at $39, Pro at $69 and Enterprise at $339 plus leads are gone, and so are free seats. /pricing/ is right if this sheet ever differs.
+- 14-day free trial of everything in Pro, no credit card, with 300 verified contacts. No Free plan and no free seats.
+- Email: $39/seat/month billed annually or $47 billed monthly, with 750 verified contacts a month. Includes the pipeline board, email outreach, MCP and the API
+- Multichannel: $79/seat/month billed annually or $95 billed monthly, with 1,000 verified contacts a month and 1 LinkedIn account with automation. Adds opens, clicks and A/B/C testing
+- Pro: $139/seat/month billed annually or $167 billed monthly, with 1,500 verified contacts a month and 1 LinkedIn account. Adds call notes, deal updates, meeting briefs, deal reviews, forecast, Ask Otto, skills and website visits
+- Enterprise: custom price. Adds roles and field permissions, SSO, SCIM and audit logs
+- Extra contacts: $0.04 each on Email and Multichannel, $0.03 on Pro. LinkedIn: $25/month per account on any plan, and turning it off takes $25 off. Extra mailboxes: $5/month each, on every plan
+- A team of 5, billed annually: $195, $395 or $695 a month
 - No call recording bot and no manager mode or coaching view: neither is built, so never list them.
 
 ## Attio (attio.com/pricing, main prices re-read December 26, 2026)

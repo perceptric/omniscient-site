@@ -251,7 +251,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Finds who to visit](/product/find-leads/)
 - A short brief before each meeting, on Pro
-- [Ask Otto](/product/ask-ai/) in plain words
+- [Ask Otto](/product/ask-ai/) in plain words, on Pro
 
 **Cons:**
 
@@ -261,12 +261,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts a month
+- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
+- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Four people pay:** $156 a month on Basic, plus leads
+**Four people pay:** $156 a month on Email
 
 ## The 8 side by side
 
@@ -279,7 +280,7 @@ folk | folk.app | No | iOS 16.4 | $96 | Events
 Zoho CRM | zoho.com | Yes | iOS 16 | See Zoho's site | Older phones
 Copper | copper.com | Yes | iOS 15 | $92 | Gmail teams
 Attio | attio.com | No | iOS 26 | $145 | Voice questions
-Omniscient | tryomniscient.com | In the browser | A browser | $156 plus leads | Who to visit
+Omniscient | tryomniscient.com | In the browser | A browser | $156 | Who to visit
 ```
 
 ![Monthly price for four people: Nutshell $52, HubSpot $80, Copper $92, folk $96, Attio $145, Omniscient $156](/assets/blog/best-crm-for-iphone/four-people.svg)
@@ -321,5 +322,5 @@ A: For a while. You can add notes to a person, but there are no deals, no shared
 ```
 
 ```cta
-Six visits a day? Make them the right six. Your first 300 leads are free.
+Six visits a day? Make them the right six. Your first 300 contacts are free.
 ```

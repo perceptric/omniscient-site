@@ -706,15 +706,15 @@
     },
     {
       "id": "omni-plans",
-      "claim": "Omniscient: Growth $39 billed yearly or $47 monthly, 100 new leads and 5,000 emails a month; Pro $59 or $71, 2,000 leads and 10,000 emails, pipeline board and forecast; Enterprise $129 or $155, 10,000 leads and 50,000 emails; 14-day trial, no card; monthly costs 20% more",
+      "claim": "Omniscient: Email $39 billed yearly or $47 monthly, 750 verified contacts, pipeline board; Multichannel $79 or $95, 1,000 contacts, 1 LinkedIn account; Pro $139 or $167, 1,500 contacts, call notes, briefs, deal updates, forecast and Ask Otto; Enterprise custom price; unlimited emails; 14-day trial of Pro, no card; monthly costs about 20% more",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/"
     },
     {
       "id": "omni-team",
-      "claim": "Five Omniscient seats cost $195, $295 or $645 a month billed yearly",
+      "claim": "Five Omniscient seats cost $195, $395 or $695 a month billed yearly",
       "status": "math",
-      "evidence": "5 x $39, 5 x $59, 5 x $129"
+      "evidence": "5 x $39, 5 x $79, 5 x $139"
     },
     {
       "id": "team",
@@ -754,9 +754,9 @@
     },
     {
       "id": "omni-team-3",
-      "claim": "Three Omniscient seats cost $117, $177 or $387 a month billed yearly",
+      "claim": "Three Omniscient seats cost $117, $237 or $417 a month billed yearly",
       "status": "math",
-      "evidence": "3 x $39, 3 x $59, 3 x $129"
+      "evidence": "3 x $39, 3 x $79, 3 x $139"
     },
     {
       "id": "sample-figures",

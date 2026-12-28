@@ -241,22 +241,23 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Ask your numbers a question](/product/ask-ai/)
 - [Judges deals by what was said](/product/calls-email-intelligence/)
-- The one who asks can have a free seat on Pro
+- Reads your emails and calls, so there's less to type
 
 **Cons:**
 
-- You need Pro for this part
+- You need Pro for this part, and it's the highest price we found
 - Not for shop tills or web orders
 - No mobile app
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts a month
+- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
+- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Six people pay:** $345 a month on Pro, for five sellers and one free seat
+**Six people pay:** $834 a month on Pro
 
 ## All 8 compared
 
@@ -267,12 +268,12 @@ Less Annoying CRM | lessannoyingcrm.com | Typing | $90 | Family businesses
 HubSpot | hubspot.com | Clicks and typing | $120 | Where leads come from
 monday CRM | monday.com | Typing | $120, ten seats | Selling and making
 Nutshell | nutshell.com | Typing | $150 | Personal targets
-Omniscient | tryomniscient.com | Emails and calls | $345 | Honest forecasts
+Omniscient | tryomniscient.com | Emails and calls | $834 | Honest forecasts
 Pipedrive | pipedrive.com | Moving cards | See Pipedrive's site | Office dashboards
 Zoho CRM | zoho.com | Typing | See Zoho's site | Unusual reports
 ```
 
-![Six people a month: Less Annoying CRM $90, HubSpot $120, monday CRM $120, Nutshell $150, Omniscient $345](/assets/blog/best-sales-tracking-software/six-people.svg)
+![Six people a month: Less Annoying CRM $90, HubSpot $120, monday CRM $120, Nutshell $150, Omniscient $834](/assets/blog/best-sales-tracking-software/six-people.svg)
 
 ## What will we sell next month?
 

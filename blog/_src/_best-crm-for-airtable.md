@@ -67,7 +67,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Finds new buyers from a sentence](/product/find-leads/)
 - [Your own fields and record types](/product/data-model/)
-- Emails and calls land on the deal without typing
+- Emails land on the deal without typing, and calls do too on Pro
 
 **Cons:**
 
@@ -77,12 +77,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/) with 750 verified contacts
+- Multichannel: $79/month with 1,000 contacts, adds LinkedIn
+- Pro: $139/month with 1,500 contacts, adds call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Five people pay:** $195 a month on Basic, plus leads
+**Five people pay:** $195 a month on Email
 
 ### 2. Attio
 
@@ -323,7 +324,7 @@ What you give up is everything a CRM arrives with. You build the email logging. 
 
 ```tools
 Tool | Domain | Link to Airtable | Five people a month | Best for
-Omniscient | tryomniscient.com | CSV, API or webhooks | $195 plus leads | Finding new buyers
+Omniscient | tryomniscient.com | CSV, API or webhooks | $195 | Finding new buyers
 Attio | attio.com | Own app, reads only | $180 | People who like to build
 Pipedrive | pipedrive.com | Zapier, both ways | See Pipedrive's site | A simple deal board
 HubSpot | hubspot.com | Zapier, both ways | $100 | Marketing and sales together
@@ -372,5 +373,5 @@ A: Export the table as a CSV, tidy up company names, import a small batch first,
 ```
 
 ```cta
-Bring your base as a CSV. Otto will find the people who should have been in it, with 300 free leads to start.
+Bring your base as a CSV. Otto will find the people who should have been in it, with 300 free contacts to start.
 ```

@@ -107,11 +107,11 @@ Those leads can go straight into a workflow that sends the first email and the f
 
 ![The Emails table in Omniscient showing the latest threads, whether the last message was sent or received, and the company each belongs to](/assets/blog/product/emails-list.webp "Every sales thread, matched to its company")
 
-Everything is stored in Omniscience, a shared memory that your second hire and your tenth both read from. For example, a rep who takes over a deal can ask what the customer agreed to on the last call. Here, the answer covers the start date and what's holding up the signature:
+Everything is stored in Omniscience, a shared memory that your second hire and your tenth both read from. For example, on the Pro plan, a rep who takes over a deal can ask what the customer agreed to on the last call. Here, the answer covers the start date and what's holding up the signature:
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "A new rep catches up with one question")
 
-You can teach new reps the same way. If your first seller has a good way to qualify a deal, write it down once as a skill, and Otto follows those steps for everyone.
+You can teach new reps the same way. If your first seller has a good way to qualify a deal, write it down once as a skill, and Otto follows those steps for everyone on Pro.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-startups&start=crm
@@ -122,24 +122,26 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - [Lead lists with work emails, built from one sentence](/product/find-leads/)
 - [Outreach that follows up until the buyer replies](/product/workflows/)
 - [Emails and meetings filed on the right deal](/product/email-sync/)
-- [Call notes and suggested deal updates after every meeting](/product/meetings/)
-- [Answers that show the quote behind each fact](/product/ask-ai/)
-- [Skills that teach every new rep the same way of working](/product/skills/)
+- [Call notes and suggested deal updates after every meeting, on Pro](/product/meetings/)
+- [Answers that show the quote behind each fact, on Pro](/product/ask-ai/)
+- [Skills that teach every new rep the same way of working, on Pro](/product/skills/)
 - [Custom objects and fields as your process grows](/product/data-model/)
+- [A pipeline board on every plan](/pricing/)
 - [Setup that starts from your website address](/product/agentic-crm/)
 - [AI included in the price of every seat](/pricing/)
 
 **Cons:**
 
-- The pipeline board and forecast start on Pro at $59 billed annually. For eleven people, that's $649 a month, $220 more than Growth.
+- Call notes, Ask Otto and the forecast start on Pro at $139 billed annually. For eleven people, that's $1,529 a month, compared with $429 on Email.
 - There's no phone dialer, so reps who sell by phone need a separate calling tool.
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
-- 14-day free trial on every plan, no card needed
+- Email: [$39/seat/month billed annually](/pricing/)
+- Multichannel: $79/seat/month billed annually, with LinkedIn requests and messages
+- Pro: $139/seat/month billed annually
+- Enterprise: Custom pricing
+- 14-day free trial of Pro, no card needed
 
 ### 2. HubSpot
 
@@ -639,7 +641,7 @@ You can try every CRM here before you pay, either on a free plan or in a free tr
 
 None of these trials ask for a credit card:
 
-- **Omniscient:** 14 days on any plan.
+- **Omniscient:** 14 days of Pro.
 - **Pipedrive:** 14 days.
 - **Close:** 14 days, with calling and AI credits included.
 - **folk:** 14 days with the Premium features.
@@ -664,17 +666,17 @@ kind: table
 # The bill at two, five and eleven people
 > A month, on yearly billing
 CRM | 2 people | 5 people | 11 people
-{tryomniscient.com} Omniscient Pro | $118 | $295 | $649
+{tryomniscient.com} Omniscient Email | $78 | $195 | $429
 {attio.com} Attio | $0 on Free | $180 on Plus | $890 on Pro
 {close.com} Close Essentials | $70 | $175 | $385
 {salesflare.com} Salesflare Growth | $58 | $145 | $319
 {twenty.com} Twenty Pro (cloud) | $18 | $45 | $99
-note: Omniscient Pro includes the board and forecast. Close bills calls and texts on top.
+note: Omniscient Email includes lead finding, outreach and the board. Its forecast is on Pro, at $139 a seat. Close bills calls and texts on top.
 ```
 
 ### Training new reps in the CRM
 
-A new rep will ask things you've never written down, like how much discount is normal. In Omniscient, Otto's [skills](/product/skills/) help with this. A skill is a set of steps for one job, so a new rep who runs it works the way the founder would. The rep types / in Ask and picks one from the library:
+A new rep will ask things you've never written down, like how much discount is normal. In Omniscient, Otto's [skills](/product/skills/) help with this, on the Pro plan. A skill is a set of steps for one job, so a new rep who runs it works the way the founder would. The rep types / in Ask and picks one from the library:
 
 ![Omniscient's skills library with Find leads, Research an account and Draft an email](/assets/blog/product/skills.webp "Ready-made skills for finding leads, research and email")
 
@@ -718,7 +720,7 @@ A CRM for startups should do two things well: let a new rep pick up where the fo
 
 A good CRM can also help you find the next customer and give your board a forecast based on real deals.
 
-[Omniscient](/) is the strongest option for teams that want one agentic CRM for the whole sales motion. It combines lead finding, meeting notes and a shared memory of every conversation. You can try it with your next hire and see how quickly they get up to speed.
+[Omniscient](/) is the strongest option for teams that want one agentic CRM for the whole sales motion. It has lead finding, email outreach and a pipeline board from $39 a seat, and Pro adds meeting notes and answers from every conversation. You can try it with your next hire and see how quickly they get up to speed.
 
 ```faq
 Q: What is a CRM for startups?

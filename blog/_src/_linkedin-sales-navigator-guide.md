@@ -173,7 +173,7 @@ On Core and Advanced, there's no CRM connection, so moving things over is up to 
 
 If you don't have a CRM yet, [the picks for small teams](/blog/best-crm-for-startups/) are a good start.
 
-Ours, [Omniscient](/), overlaps with part of this, so here's the fair version. It has [its own database of people and companies](/product/find-leads/). You describe who you want in plain words, and it gives you names with work emails, plus companies like your best customers. If what you need is a list you can **email**, that may replace Sales Navigator. If you need to **see who's active on LinkedIn, who knows whom, and message them there**, it doesn't. We don't connect to Sales Navigator and don't read LinkedIn. Some teams will want both, and many need only one.
+Ours, [Omniscient](/), overlaps with part of this, so here's the fair version. It has [its own database of people and companies](/product/find-leads/). You describe who you want in plain words, and it gives you names with work emails, plus companies like your best customers. If what you need is a list you can **email**, that may replace Sales Navigator. If you need to **see who's active on LinkedIn and who knows whom**, it doesn't. On our Multichannel plan, $79 a seat, a workflow can send connection requests and messages from your own LinkedIn account, and the replies come into the inbox. It doesn't send InMails, and we don't connect to Sales Navigator. Some teams will want both, and many need only one.
 
 ![Searching for buyers in plain words in Omniscient, with names, titles and companies that match](/assets/blog/product/otto-find-leads.webp "The other way to build a list: describe the buyer and get work emails")
 

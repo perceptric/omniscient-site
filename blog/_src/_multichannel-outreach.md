@@ -140,7 +140,7 @@ If one channel brings nearly everything, be happy and use one channel. "Multicha
 
 For a few dozen people, a phone, an inbox and a shared sheet.
 
-Beyond that, you want one place where all the contacts end up on the same record. Our own CRM is [Omniscient](/product/outreach/). It sends the emails and texts from a workflow, reminds you about the LinkedIn step so that you can do it yourself, and stops when the person replies. [WhatsApp](/product/whatsapp/) and email conversations sit on the same record.
+Beyond that, you want one place where all the contacts end up on the same record. Our own CRM is [Omniscient](/product/outreach/). It sends the emails and texts from a workflow, reminds you about the LinkedIn step so that you can do it yourself, and stops when the person replies. On the Multichannel plan, $79 a seat, it can also send your LinkedIn requests and messages from your own account, at a slow and steady pace. LinkedIn's rules above count for ours too, so for a handful of people I'd keep doing it by hand. [WhatsApp](/product/whatsapp/) and email conversations sit on the same record.
 
 ![A deal timeline in Omniscient where emails, meetings and call notes appear in one history](/assets/blog/product/deal-timeline.webp "One history, so nobody calls the person who answered this morning")
 

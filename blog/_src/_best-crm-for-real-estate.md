@@ -51,7 +51,7 @@ It doesn't list homes, sync with portals or plan open houses.
 
 ![A company record in Omniscient with people, past messages and open deals](/assets/blog/product/company-record.webp "The buyer, what they asked for, and when")
 
-**Five people pay:** [$195 a month on Basic](/pricing/).
+**Five people pay:** [$195 a month on Email](/pricing/).
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-real-estate&start=crm

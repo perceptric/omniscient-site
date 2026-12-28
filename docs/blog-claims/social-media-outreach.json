@@ -7,6 +7,6 @@
     {"id": "automation", "claim": "LinkedIn doesn't permit unauthorized tools that automate activity or send messages; accounts can be restricted", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"},
     {"id": "math", "claim": "25 people over three days is eight or nine a day; 25 / 2 calls is about a dozen names per call", "status": "math", "evidence": "25 / 3 = 8.3; 25 / 2 = 12.5"},
     {"id": "example", "claim": "Kofi's translation agency: 200 firms, 25 people, 15 minutes, eight languages, six countries; days 1 to 14 of the plan (1, 2, 3, 5, 6, 8, 9, 12, 13, 14)", "status": "example", "evidence": "Sample business, messages and plan"},
-    {"id": "omniscient", "claim": "Reminders for LinkedIn steps wait until sent by hand; emails appear on the person's record", "status": "supported", "evidence": "https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/product/email-sync/"}
+    {"id": "omniscient", "claim": "Reminders for LinkedIn steps wait until sent by hand, or go out from your own account from Multichannel; emails appear on the person's record", "status": "supported", "evidence": "https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/product/email-sync/"}
   ]
 }

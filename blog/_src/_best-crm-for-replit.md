@@ -125,7 +125,7 @@ You can host it yourself, and then you're back to phone calls at 3 a.m. We'd let
 
 **Best for:** apps that already know things about the customer
 
-Most small sales apps fail on empty fields. The quote tool needs the company size, and nobody typed it in. Omniscient fills those in by itself: who they are, what was said, what was promised, with the email or call it came from.
+Most small sales apps fail on empty fields. The quote tool needs the company size, and nobody typed it in. Omniscient fills those in by itself: who they are, what was said, what was promised, with the email or call it came from. The facts from calls, and the updates to deals, need our Pro plan.
 
 It has an [API and webhooks](/developers/) on every plan, and [your AI tools can use it directly](/product/mcp/). While Marek builds, it also finds new customers for the ten reps, which isn't something you'll put together in a weekend.
 
@@ -144,17 +144,18 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Cons:**
 
 - No free plan to play on
-- Leads cost extra
+- Everyone needs a paid seat, and $390 for ten is one of the higher prices here
 - No phone line
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts a month
+- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
+- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Ten people pay:** $390 a month on Basic, plus leads
+**Ten people pay:** $390 a month on Email
 
 ### 5. Zoho CRM
 
@@ -245,7 +246,7 @@ Tool | Domain | API starts on | Ten people a month | Best for
 HubSpot | hubspot.com | Free | $200 | Safe experiments
 Attio | attio.com | Free | $355 | Own data shapes
 Twenty | twenty.com | Every plan | $90 | Changing the code
-Omniscient | tryomniscient.com | Every plan | $390 plus leads | Full records
+Omniscient | tryomniscient.com | Every plan | $390 | Full records
 Zoho CRM | zoho.com | Credits by plan | See Zoho's site | Small budgets
 Close | close.com | Every plan | $350 | Calling teams
 Salesforce | salesforce.com | Pro Suite, plus $25 | $1,250 | Large companies

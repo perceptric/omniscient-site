@@ -3,6 +3,6 @@
 {"id":"pandadoc","claim":"PandaDoc Free is $0 for up to 5 documents a month","status":"supported","evidence":"https://www.pandadoc.com/pricing"},
 {"id":"claude","claim":"Claude Free; Pro $17 a month with annual billing","status":"supported","evidence":"https://claude.com/pricing"},
 {"id":"free-crm","claim":"Attio and HubSpot have free plans","status":"supported","evidence":"https://attio.com/pricing and https://www.hubspot.com/pricing/sales"},
-{"id":"omniscient","claim":"Basic $39 per seat a month billed yearly, leads $0.04 each; Pro $69 for call notes and questions about deals","status":"supported","evidence":"https://tryomniscient.com/pricing/"},
+{"id":"omniscient","claim":"Email $39 per seat a month billed yearly with 750 verified contacts; Pro $139 for call notes and questions about deals","status":"supported","evidence":"https://tryomniscient.com/pricing/"},
 {"id":"math","claim":"$27 = $10 + $17; $66 = $27 + $39; $4,800 = 30 x $160; about five contacts a week; $1,280 = 4 pianos x 2 x $160; $468 = 12 x $39","status":"math","evidence":"280 visits / 52 weeks = 5.4"},
 {"id":"example","claim":"Piano tuner with 140 customers at $160 a visit, two visits a year, 30 skipping one; 12 customers in the prompt; hotels within 100 miles; 400 names later; hour split into 10, 20, 15, 10 and 5 minutes","status":"example","evidence":"Sample business worded as 'say you tune and repair pianos'"}]}

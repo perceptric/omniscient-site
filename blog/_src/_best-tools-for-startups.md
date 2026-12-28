@@ -255,14 +255,15 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - No free plan, just a 14-day trial
 - Too early if you have three customers
-- Call notes need Pro
+- Call notes and asking Otto need Pro
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/) with 750 verified contacts
+- Multichannel: $79/month with 1,000 contacts, adds LinkedIn
+- Pro: $139/month with 1,500 contacts, adds call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
 ### 9. Zapier
 
@@ -301,7 +302,7 @@ Claude | claude.ai | Yes | $68 | Ten jobs at once
 Lovable | lovable.dev | Yes | $25 | First versions
 Granola | granola.ai | Yes | $56, or free for a year | Customer calls
 Calendly | calendly.com | Yes | $40 | Booking
-Omniscient | tryomniscient.com | Trial | $156 plus leads | Finding and keeping customers
+Omniscient | tryomniscient.com | Trial | $156 | Finding and keeping customers
 Zapier | zapier.com | Yes | $19.99 | Glue
 ```
 

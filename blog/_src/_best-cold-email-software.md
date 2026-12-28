@@ -252,16 +252,17 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - Each person pays
 - Not for huge volumes
-- LinkedIn steps are sent by you
+- Automatic LinkedIn messages start on Multichannel, at $79 a seat
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts a month
+- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
+- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Three people pay:** $117 a month on Basic, plus leads
+**Three people pay:** $117 a month on Email
 
 ## All 8 compared
 
@@ -273,7 +274,7 @@ Salesforge | salesforge.ai | Separate product | $48 | Many languages
 Mailshake | mailshake.com | 50 credits | $49 | Email and phone
 lemlist | lemlist.com | Yes, with credits | $55 | Personality
 Mixmax | mixmax.com | No | $87 | Short lists in Gmail
-Omniscient | tryomniscient.com | $0.04 each | $117 plus leads | Remembering replies
+Omniscient | tryomniscient.com | 750 a person | $117 | Remembering replies
 Apollo | apollo.io | Yes, with credits | $147 | No list yet
 ```
 

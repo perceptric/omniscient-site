@@ -156,7 +156,7 @@ Make two boards: one for new business, one for renewals. Don't mix them, or the 
 
 **Best for:** agents who insure businesses
 
-The bakery, the roofer, the trucking company with nineteen trucks. If you sell commercial cover or group benefits, Omniscient finds companies that fit and the person who decides. It drafts a first email that mentions the nineteen trucks, follows up, and writes down when their current policy ends as soon as they tell you.
+The bakery, the roofer, the trucking company with nineteen trucks. If you sell commercial cover or group benefits, Omniscient finds companies that fit and the person who decides. It drafts a first email that mentions the nineteen trucks, follows up, and on Pro it writes down when their current policy ends as soon as they tell you.
 
 ![Notes from a call in Omniscient, with what was learned and what to do next](/assets/blog/product/call-notes.webp "What they said, and what to do next, written down for you")
 
@@ -177,15 +177,17 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - Not for personal lines
 - No carriers, policies or commissions
 - No phone dialer
+- The highest total in our price chart
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn
+- Pro: $139/month, with 1,500 contacts
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Four people pay:** $138 a month for the two agents on Pro, plus leads. The other two get free seats
+**Four people pay:** $556 a month on Pro, or $278 if only the two agents need it
 
 ### 6. Zoho CRM
 
@@ -273,13 +275,13 @@ AgencyBloc | agencybloc.com | Part of the system | Ask | Health and life
 HubSpot | hubspot.com | Automatic series on Professional | $80 or $400 | Automation
 Less Annoying CRM | lessannoyingcrm.com | Daily email with who to call | $60 | Simple offices
 Pipedrive | pipedrive.com | Their own board | See Pipedrive's site | Many open quotes
-Omniscient | tryomniscient.com | Dates from your calls | $138 plus leads | Insuring businesses
+Omniscient | tryomniscient.com | Dates from your calls | $556 | Insuring businesses
 Zoho CRM | zoho.com | Reminders you build | See Zoho's site | Tinkerers
 Freshsales | freshsales.io | Simple tasks | $36 | Calling leads
 Salesforce | salesforce.com | Built for brokerages | $1,300 | Many offices
 ```
 
-![Monthly price for an office of four: Freshsales $36, Less Annoying CRM $60, HubSpot $80, Omniscient $138, Salesforce Pro Suite $400](/assets/blog/best-crm-for-insurance/office-of-four.svg)
+![Monthly price for an office of four: Freshsales $36, Less Annoying CRM $60, HubSpot $80, Salesforce Pro Suite $400, Omniscient $556](/assets/blog/best-crm-for-insurance/office-of-four.svg)
 
 ## The 90-day renewal plan
 
@@ -320,5 +322,5 @@ A: Only if the vendor supports it and signs the right agreement with you. Ask be
 ```
 
 ```cta
-Find the nineteen-truck company down the road. Your first 300 leads are free.
+Find the nineteen-truck company down the road. Your first 300 contacts are free.
 ```

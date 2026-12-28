@@ -112,7 +112,7 @@ They help each other. When your company posts something good, share it with a li
 
 As soon as someone's more than a name, put them where your team keeps customers, with a line about what you talked about.
 
-The [Omniscient Chrome extension](/product/chrome-extension/) lets you do that while you're on somebody's LinkedIn profile, and shows whether they're in your CRM already. If you plan a few steps, say a comment, a message and an email, [outreach](/product/outreach/) sends the emails, and the LinkedIn steps wait on your list for you to do yourself. That's how it should be, since the whole thing only works if it's you.
+The [Omniscient Chrome extension](/product/chrome-extension/) lets you do that while you're on somebody's LinkedIn profile, and shows whether they're in your CRM already. If you plan a few steps, say a comment, a message and an email, [outreach](/product/outreach/) sends the emails, and the LinkedIn steps can wait on your list for you to do yourself. The Multichannel plan can send them for you too, from your own account. For social selling I'd do them by hand, since the whole thing only works if it's you.
 
 ![A person list in Omniscient with contacts, companies and latest activity](/assets/blog/product/people-list.webp "Joel, before your colleague calls him cold")
 

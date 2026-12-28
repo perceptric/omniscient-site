@@ -212,7 +212,7 @@ Two people, 1,000 contacts, no bill. Connect your inbox and it logs what you sen
 
 If you're writing to 100 shops about hot sauce, tracking is only half of it. You also need to find the shops, write something that isn't copy and paste, and remember that Ben said, "Not before our refit in June."
 
-Otto does those. He finds shops like the ones that already stock you, writes to each, keeps every answer on their page, and brings Ben back in June with a draft. You never fill in a "status" column. You can ask instead: "Who hasn't answered?"
+Otto does those. He finds shops like the ones that already stock you, writes to each, keeps every answer on their page, and brings Ben back in June with a draft. You never fill in a "status" column. On Pro, you can ask instead: "Who hasn't answered?"
 
 ![A list of people in Omniscient](/assets/blog/product/people-list.webp "Who they are, and when you last spoke")
 
@@ -224,20 +224,21 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Tracks itself](/product/email-sync/)
 - [Finds the next 100](/product/find-leads/)
-- [Answers questions about your outreach](/product/ask-ai/)
+- [Answers questions about your outreach](/product/ask-ai/), on Pro
 
 **Cons:**
 
 - Too much for 60 podcasts
 - No free plan
-- You send LinkedIn messages yourself
+- LinkedIn messages need Multichannel, at $79
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn
+- Pro: $139/month, with 1,500 contacts
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
 ## All 8 compared
 

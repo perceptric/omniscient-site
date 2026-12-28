@@ -146,9 +146,9 @@ Three more people on your team | [+ No change] | Users are unlimited
 
 To put the $10,000 in context, here's what a team of 5 would pay for a full year of Omniscient:
 
-![What it takes to start: Monaco begins with a $10,000 upfront commit in credits, which it says covers about the first three months for most customers; a team of 5 pays $7,740 for a full year on Omniscient Enterprise, $3,540 on Omniscient Pro and $2,340 on Omniscient Growth, billed yearly](start-cost.svg "What you pay to begin")
+![What it takes to start: Monaco begins with a $10,000 upfront commit in credits, which it says covers about the first three months for most customers; a team of 5 pays $8,340 for a full year on Omniscient Pro, $4,740 on Omniscient Multichannel and $2,340 on Omniscient Email, billed yearly](start-cost.svg "What you pay to begin")
 
-For a team of four, a year of Omniscient costs $1,872 on Growth or $2,832 on Pro.
+For a team of four, a year of Omniscient costs $1,872 on Email, $3,792 on Multichannel or $6,672 on Pro.
 
 The two prices don't cover the same things, though. Monaco's price includes a person's time and a done-for-you setup. With Omniscient, a founder does that work.
 
@@ -197,11 +197,11 @@ You describe your buyer, such as "operations leads at software companies with 20
 
 ### Approving deal updates
 
-Otto suggests changes to a deal based on what the buyer says. For example, if a buyer says on Zoom that they can't switch systems until next quarter, Otto suggests a new next step with that sentence beside it. Nothing changes until you accept.
+On Pro, Otto suggests changes to a deal based on what the buyer says. For example, if a buyer says on Zoom that they can't switch systems until next quarter, Otto suggests a new next step with that sentence beside it. Nothing changes until you accept.
 
 ### Looking up past conversations
 
-Emails, meetings and calls are kept in [Omniscience](/product/omniscience/), a shared memory that your team and your AI agents can read from. Next quarter, anyone can ask why the deal waited and see what the buyer said.
+Emails, meetings and calls are kept in [Omniscience](/product/omniscience/), a shared memory that your team and your AI agents can read from. Next quarter, anyone with a Pro seat can ask why the deal waited and see what the buyer said.
 
 You can also open the deal and read through its history. This one is waiting on answers for the CFO, and both the email and the call notes say so:
 
@@ -209,9 +209,9 @@ You can also open the deal and read through its history. This one is waiting on 
 
 ### What it doesn't do, and what it costs
 
-Omniscient has no phone dialer or bulk marketing email. The pipeline board and forecast start on Pro, and deal reviews come with Enterprise. It's also a newer product with a shorter track record.
+Omniscient has no phone dialer or bulk marketing email. Call notes, suggested deal updates, the forecast and deal reviews start on Pro. It's also a newer product with a shorter track record.
 
-[Omniscient's plans](/pricing/) cost $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly, with the CRM's AI included. Growth finds 100 new leads a month and Pro finds 2,000, so Pro is the better plan for regular outbound. The free trial runs for 14 days and doesn't need a credit card.
+[Omniscient's plans](/pricing/) cost $39 per seat a month on Email, $79 on Multichannel and $139 on Pro, billed yearly, with the CRM's AI included. Enterprise has a custom price. Email comes with 750 verified contacts a month per seat, the pipeline board and unlimited outreach emails, so it's enough for regular outbound by email. Multichannel adds LinkedIn messages sent from your own account. The free trial gives you 14 days of Pro and doesn't need a credit card.
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=monaco-crm-review&start=crm)**
 
@@ -219,7 +219,7 @@ Omniscient has no phone dialer or bulk marketing email. The pipeline board and f
 
 Monaco is a strong choice for a funded startup that wants its sales motion built for it, with an expert to help run it. Bring your market size to the demo, and ask for an estimate for month four before you sign.
 
-If $10,000 is too much to spend before your first ten customers, you can start smaller with [Omniscient](/). It's the strongest option for teams that want one agentic CRM for the whole sales motion. [Lead finding](/product/find-leads/), [skills](/product/skills/) for each sales job and [one shared memory](/product/omniscience/) are all priced by the person. The fourteen-day trial gives you enough time to build a first list and write to the ten best names on it.
+If $10,000 is too much to spend before your first ten customers, you can start smaller with [Omniscient](/). It's the strongest option for teams that want one agentic CRM for the whole sales motion. [Lead finding](/product/find-leads/), [one shared memory](/product/omniscience/) and, on Pro, [skills](/product/skills/) for each sales job are all priced by the person. The fourteen-day trial gives you enough time to build a first list and write to the ten best names on it.
 
 ```faq
 Q: How much does Monaco CRM cost?
@@ -231,7 +231,7 @@ A: It builds and scores your target market, adds buying signals, and runs sequen
 Q: Who is Monaco CRM for?
 A: Monaco is built for startups, mostly founder-led and venture-backed teams that want a sales motion set up fast. A sales executive from Monaco works with each customer. If you haven't raised yet, or don't know who your buyer is, the $10,000 start may be too much too soon.
 Q: What is a good alternative to Monaco with per-seat pricing?
-A: Omniscient is an agentic CRM for the whole sales motion, and it's the one we'd recommend. Otto, its agent, finds leads, writes up calls and suggests deal updates, from $39 a seat a month billed yearly. You can try it free for 14 days first. Teams that want to design their own CRM may prefer Attio.
+A: Omniscient is an agentic CRM for the whole sales motion, and it's the one we'd recommend. Otto, its agent, finds leads and drafts outreach from $39 a seat a month billed yearly. On Pro, at $139, it also writes up calls and suggests deal updates. You can try it free for 14 days first. Teams that want to design their own CRM may prefer Attio.
 ```
 
 ```cta

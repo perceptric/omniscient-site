@@ -49,7 +49,7 @@ Omniscient is an agentic CRM for selling to other businesses. You write somethin
 
 ![A search in Omniscient where Otto returns a list of matching people with titles, companies and work emails](/assets/blog/product/otto-find-leads.webp "Ask for the buyers you want, get a list you can write to")
 
-When a buyer says yes to a call, the notes and the next step land on the deal. That's the half of the business Shopify was never meant to track.
+When a buyer says yes to a call, the notes and the next step land on the deal, if you're on Pro. That's the half of the business Shopify was never meant to track.
 
 It has no Shopify connection. Past trade customers come in by CSV, and a developer can send new orders over with the API. And it has no business writing to Jess. For shoppers, you want Klaviyo.
 
@@ -71,12 +71,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn
+- Pro: $139/month, with 1,500 contacts
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Three people pay:** often just $39 plus leads, since only the person doing trade sales needs it
+**Three people pay:** often just $39 on Email, since only the person doing trade sales needs it. 750 verified contacts a month are included
 
 ### 2. HubSpot
 
@@ -315,7 +316,7 @@ For three people it's a lot of machine. For a brand with regional reps, distribu
 
 ```tools
 Tool | Domain | Link to Shopify | Three people a month | Best for
-Omniscient | tryomniscient.com | CSV or API | $39 for one seller, plus leads | Finding trade buyers
+Omniscient | tryomniscient.com | CSV or API | $39 for one seller | Finding trade buyers
 HubSpot | hubspot.com | Direct sync, every plan | $60 | Retail and wholesale together
 Klaviyo | klaviyo.com | Direct | From $20 | Repeat shoppers
 Capsule | capsulecrm.com | Direct | $54 | Small, calm shops
@@ -369,5 +370,5 @@ A: Yes, and many shops should. Klaviyo writes to shoppers, and the CRM holds con
 ```
 
 ```cta
-Describe the shops you'd love to be stocked in. Otto will find the buyers, with 300 free leads to start.
+Describe the shops you'd love to be stocked in. Otto will find the buyers, with 300 free contacts to start.
 ```

@@ -108,21 +108,21 @@ The exception is the layer you win with. If your six prospectors are the engine 
 
 ### What it looks like with fewer tools
 
-**[Omniscient](/)** is ours, and it covers most of the six layers: the customer record, finding, reaching out by email, notes and briefs around meetings, and forecasts and reports. Pro is $69 per seat. The same team would pay:
+**[Omniscient](/)** is ours, and it covers most of the six layers: the customer record, finding, reaching out by email and LinkedIn, notes and briefs around meetings, and forecasts and reports. Pro is $139 per seat. The same team would pay:
 
 | Tool | Seats | Per month |
 |---|---|---|
-| Omniscient Pro | 24 | $1,656 |
+| Omniscient Pro | 24 | $3,336 |
 | PandaDoc Business | 9 | $441 |
 | Calendly Teams | 20 | $320 |
 | Slack Pro | 24 | $174 |
-| **Total** | | **$2,591** |
+| **Total** | | **$4,271** |
 
-Leads come on top, at $0.03 each. Slack is back on the bill, since it no longer comes with the CRM.
+That includes 1,500 verified contacts per seat each month. Slack is back on the bill, since it no longer comes with the CRM.
 
 ![An answer from Otto in Omniscient about which deals need attention this week](/assets/blog/product/otto-deals-this-week.webp "When emails, calls and deals share one place, you can ask about all of them at once")
 
-After the audit, the first stack costs $6,412, so the difference is still large. It isn't the whole story. We don't have a phone dialer, and lemlist does. And Salesforce does things we don't: complicated approval chains, custom apps, a very deep app store. If you have an administrator, processes built over ten years and other departments working in it, stay. Do the audit and keep the savings. Moving makes sense if you use it as an address book with a forecast, and many teams do.
+After the audit, the first stack costs $6,412, so the difference is about $2,100 a month. It isn't the whole story. We don't have a phone dialer, and lemlist does. And Salesforce does things we don't: complicated approval chains, custom apps, a very deep app store. If you have an administrator, processes built over ten years and other departments working in it, stay. Do the audit and keep the savings. Moving makes sense if you use it as an address book with a forecast, and many teams do.
 
 ## How to add a tool without regretting it
 
@@ -168,7 +168,7 @@ A: All the software a sales team uses together: usually a CRM in the middle, plu
 Q: What should a sales tech stack include?
 A: Six things: a customer record, a way to find leads, outreach, meeting tools, quotes and signatures, and reporting. One product can cover several of these.
 Q: How much does a sales tech stack cost?
-A: It depends on the CRM more than anything. A 24-person team with a large CRM and six other tools comes to about $290 per person a month at list prices. With one platform for most of it, the same team can be closer to $110.
+A: It depends on the CRM more than anything. A 24-person team with a large CRM and six other tools comes to about $290 per person a month at list prices. With one platform for most of it, the same team can be closer to $180.
 Q: How many tools should a sales team use?
 A: As few as cover the job. For most teams that's between four and seven. If no one can say who owns a tool, it's one too many.
 Q: How often should you review your sales tech stack?

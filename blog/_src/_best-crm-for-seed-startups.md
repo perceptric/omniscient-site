@@ -42,7 +42,7 @@ If you haven't raised yet and you're still counting customers on your fingers, a
 
 From there it works like a colleague who does the boring half. It suggests deal updates after calls, drafts follow-ups and finds more companies like the ones that bought.
 
-**Four people:** [Pro at $69 a seat](/pricing/) comes to $276 a month. If only two of them sell, the others can have free seats, and it's $138.
+**Four people:** [Pro at $139 a seat](/pricing/) comes to $556 a month. If only two of them sell, two seats are $278. Without call notes and deal updates, four people pay $156 on Email.
 
 **The catch:** there's no free plan after the 14-day trial, and no dialer.
 
@@ -132,15 +132,15 @@ Open source, so your engineers can host it and change it. That's a gift if your 
 
 ## What does it cost as you grow?
 
-![Monthly cost for 12 people: Clarify $40, Twenty $108, HubSpot Starter $240, Salesflare $348, Close $420, folk Premium $576, Omniscient Pro $828, Attio Pro $969 and HubSpot Professional $1,200](/assets/blog/best-crm-for-seed-startups/cost.svg)
+![Monthly cost for 12 people: Clarify $40, Twenty $108, HubSpot Starter $240, Salesflare $348, Close $420, folk Premium $576, Attio Pro $969, HubSpot Professional $1,200 and Omniscient Pro $1,668](/assets/blog/best-crm-for-seed-startups/cost.svg)
 
-A seed team of 12 rarely needs 12 paid seats. Count the people who sell. In Omniscient's case, two sellers on Pro and ten free seats still cost $138.
+A seed team of 12 rarely needs 12 paid seats. Count the people who sell. Twelve on Omniscient Pro is the highest bill in this chart, while two sellers pay $278. On Email, without the call notes, all twelve pay $468.
 
 ## Seed CRMs compared
 
 ```tools
 Tool | Domain | Best at | Free option | Price for 4 people
-Omniscient | tryomniscient.com | Handing over the founder's knowledge | 14-day trial | [$276/month, or $138 with 2 sellers](/pricing/)
+Omniscient | tryomniscient.com | Handing over the founder's knowledge | 14-day trial | [$556/month, or $278 with 2 sellers](/pricing/)
 Attio | attio.com | Your own data model | 3 seats | [$145/month](https://attio.com/pricing)
 HubSpot | hubspot.com | Familiar to every hire | 2 users | [About $80/month](https://www.hubspot.com/products/sales)
 Clarify | clarify.ai | One price for everyone | 1,000 credits | [$40/month](https://www.clarify.ai/pricing)
@@ -173,7 +173,7 @@ For the board, one slide is enough: new deals this quarter, deals won, average t
 
 If your buyers live on the phone, get Close. If your data is unusual and someone enjoys building, get Attio. If you want HubSpot anyway, this is the cheapest year you'll ever have to do it.
 
-For most seed teams, we'd choose [Omniscient](/). The founder's knowledge is the most valuable thing you own right now, and it's already sitting in email and calls. It reads them, so your first AE can start with answers.
+For most seed teams, we'd choose [Omniscient](/). The founder's knowledge is the most valuable thing you own right now, and it's already sitting in email and calls. It reads them, so your first AE can start with answers. On Pro it costs more than most of this list, so give seats to the people who sell and start there.
 
 ```faq
 Q: When should a startup get a CRM?

@@ -240,7 +240,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Pros:**
 
 - [Finds people and follows up](/product/outreach/)
-- Email and texts, plus LinkedIn steps you send
+- Email and texts, plus LinkedIn on Multichannel
 - [Remembers "not until May"](/product/omniscience/)
 
 **Cons:**
@@ -251,12 +251,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn steps
+- Pro: $139/month, with 1,500 contacts and call notes
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Three people pay:** $117 a month on Basic, plus leads
+**Three people pay:** $117 a month on Email, or $237 on Multichannel with LinkedIn
 
 ## All 8 compared
 
@@ -267,7 +268,7 @@ lemlist | lemlist.com | Email | $55 | One person sending
 Mixmax | mixmax.com | Email | $87 | Gmail
 JustCall | justcall.io | Texts and calls | $87 | People who text
 Close | close.com | Phone, texts, email | $105 plus minutes | Phone sales
-Omniscient | tryomniscient.com | Email, texts, LinkedIn by hand | $117 plus leads | Selling to businesses
+Omniscient | tryomniscient.com | Email, texts, LinkedIn from $79 a seat | $117 | Selling to businesses
 Nutshell | nutshell.com | Email, chat | $126 | All in one
 Apollo | apollo.io | Email | $147 | Finding strangers
 ```

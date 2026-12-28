@@ -75,7 +75,7 @@ What makes the answers useful is what sits behind them. Omniscient saves emails 
 
 ![The Lumen Health record in Omniscient with a brief at the top and three facts ringed, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "What Claude or ChatGPT reads when you ask about this company")
 
-You may not need a separate AI app at all. Otto, the agent inside Omniscient, answers the same questions, finds new leads and drafts follow-ups. You can use Otto for daily work and Claude for longer research.
+You may not need a separate AI app at all. Otto, the agent inside Omniscient, finds new leads, and on Pro it answers the same questions and drafts follow-ups. You can use Otto for daily work and Claude for longer research.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-mcp-crm&start=crm
@@ -86,7 +86,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - [Connects to Claude, ChatGPT and Cursor on every plan](/product/mcp/)
 - [Saves emails and contacts without typing](/product/email-sync/)
 - [Keeps the customer's words behind each fact](/product/omniscience/)
-- [Has its own agent for questions and updates](/product/ask-ai/)
+- [Has its own agent for questions and updates on Pro](/product/ask-ai/)
 - [Offers an API and webhooks as well](/developers/)
 - Lets you turn access off at any time
 
@@ -97,9 +97,10 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing:**
 
-- Basic: [$39/seat/month](/pricing/), plus $0.04 a lead
-- Pro: $69/seat/month, plus $0.03 a lead
-- Enterprise: $339/seat/month, plus $0.02 a lead
+- Email: [$39/seat/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/seat/month, with 1,000 contacts and LinkedIn
+- Pro: $139/seat/month, with 1,500 contacts
+- Enterprise: custom price
 - 14-day free trial, no card needed
 
 ### 2. HubSpot
@@ -374,7 +375,7 @@ The third request separates these CRMs the most. A CRM that holds only fields ca
 
 The best MCP CRM is the one that gives an AI app good records to read and gives you control over what it changes. Check the access levels first, then test the answers with your own accounts.
 
-If you want both in one place, try [Omniscient](/). It keeps the records current from your emails and meetings, connects to Claude, ChatGPT and Cursor on every plan, and has its own agent for the work you do every day.
+If you want both in one place, try [Omniscient](/). It keeps the records current from your emails and meetings, connects to Claude, ChatGPT and Cursor on every plan, and has its own agent for finding leads, plus answers and updates on Pro.
 
 ```faq
 Q: Which CRMs have an MCP server?

@@ -253,12 +253,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts a month
+- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
+- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Four people pay:** $156 a month on Basic, plus leads you buy
+**Four people pay:** $156 a month on Email
 
 ## All 8 compared
 
@@ -269,7 +270,7 @@ Nutshell | nutshell.com | Catching | $52 | Local companies
 monday CRM | monday.com | Sharing | $60 | Teams that like boards
 HubSpot | hubspot.com | Catching | $80 | Lots of website leads
 Close | close.com | Speed | $140 plus minutes | Calling
-Omniscient | tryomniscient.com | Keeping | $156 plus leads | Selling to companies
+Omniscient | tryomniscient.com | Keeping | $156 | Selling to companies
 Pipedrive | pipedrive.com | Chasing | See Pipedrive's site | Clear next steps
 Zoho CRM | zoho.com | Sharing | See Zoho's site | Lots of rules
 ```

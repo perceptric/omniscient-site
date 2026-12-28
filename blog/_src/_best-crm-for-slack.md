@@ -57,7 +57,7 @@ It also posts when deals move. The person on the train gets to look out of the w
 
 **Watch out for:** in a channel, everyone sees the answer. Decide which channels are right for customer details.
 
-**Price:** [Basic $39 a seat, Pro $69](/pricing/) with call notes and suggested deal updates.
+**Price:** [$139 a seat on Pro](/pricing/), where Otto answers questions, writes call notes and suggests deal updates. Email, at $39, posts the alerts.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-slack&start=crm
@@ -147,7 +147,7 @@ When an opportunity or project moves, Slack hears about it. Zapier is in the mid
 
 ```tools
 Tool | Domain | Ask it a question | Change a deal from Slack | Starting price
-Omniscient | tryomniscient.com | Yes, in any channel | In the app | [$39/seat/month](/pricing/)
+Omniscient | tryomniscient.com | Yes, in any channel | In the app | [$139/seat/month on Pro](/pricing/)
 Attio | attio.com | Yes | Yes | [$0 for 3 seats](https://attio.com/pricing)
 HubSpot | hubspot.com | Thread summaries | Yes | [$0 for 2 users](https://www.hubspot.com/products/sales)
 Nutshell | nutshell.com | Not listed | Yes | [$13/user/month](https://www.nutshell.com/pricing)

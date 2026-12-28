@@ -85,13 +85,13 @@ In the example below, the first email to answer is from Lumen Health, which want
 
 ![A morning digest email from Omniscient: two meetings today, three emails to answer and two deals that need attention](/assets/blog/product/morning-digest.webp "Your sales day in one email")
 
-To answer it, you ask Otto, the built-in agent, for a reply. In this example, the draft gives the price and also answers a question their IT director asked. You edit it and send it from your own inbox:
+To answer it, you ask Otto, the built-in agent, for a reply (Ask Otto is part of Pro). In this example, the draft gives the price and also answers a question their IT director asked. You edit it and send it from your own inbox:
 
 ![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft from Otto. You edit it and press send.")
 
-Otto helps you find the next customer, too. You describe who you sell to, and it brings back people with their work emails. A workflow then emails them from your own mailbox and follows up for you, so outreach keeps going on the days you're building the product.
+Otto helps you find the next customer, too, on every plan. You describe who you sell to, and it brings back people with their work emails. A workflow then emails them from your own mailbox and follows up for you, so outreach keeps going on the days you're building the product.
 
-After each call, Otto writes the notes and suggests what to change on the deal. It can also make the demo deck or the proposal. Every conversation is kept in Omniscience, a shared memory you can ask questions later, and it will be there for your first sales hire to read.
+On Pro, at $139 a month, Otto also writes the notes after each call and suggests what to change on the deal. It can also make the demo deck or the proposal. Every conversation is kept in Omniscience, a shared memory you can ask questions later, and it will be there for your first sales hire to read.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-founders&start=crm
@@ -102,24 +102,25 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - [Tells you each weekday morning who to answer first](/product/email-sync/)
 - [Finds new buyers from a plain description of who you sell to](/product/find-leads/)
 - [Follows up by email while you do other work](/product/workflows/)
-- [Writes your call notes and next steps](/product/meetings/)
-- [Answers questions in the customer's own words](/product/ask-ai/)
-- [Has skills for account research, demo decks and proposals](/product/skills/)
+- [Writes your call notes and next steps, on Pro](/product/meetings/)
+- [Answers questions in the customer's own words, on Pro](/product/ask-ai/)
+- [Has skills for account research, demo decks and proposals, on Pro](/product/skills/)
 - [Saves people from LinkedIn in one click](/product/chrome-extension/)
 - [Works from Claude or ChatGPT](/product/mcp/)
-- [AI included in the price of every seat](/pricing/)
+- [A pipeline board and an agent that finds leads on every plan](/pricing/)
 
 **Cons:**
 
 - There's no free plan after the 14-day trial. You'd pay at least $39 a month, billed annually, while you're still finding your first customers.
-- The pipeline board starts on Pro at $59, so budget for that plan if you want to see your deals in stages.
+- Call notes, meeting briefs and answers from Otto start on Pro at $139, so a founder who wants help with calls pays $100 a month more than for email alone.
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
-- 14-day free trial on every plan, no card needed
+- Email: [$39/seat/month billed annually](/pricing/)
+- Multichannel: $79/seat/month billed annually
+- Pro: $139/seat/month billed annually
+- Enterprise: Custom pricing
+- 14-day free trial of Pro, no card needed
 
 ### 2. HubSpot
 
@@ -621,7 +622,7 @@ Ask the rep to read five deal timelines and tell you what's missing. From the ti
 
 ### Share your playbook
 
-The rep needs to know how you price and what you promise, and you can start writing that down today. In Omniscient, your pricing, product facts and playbook go in [Knowledge](/product/knowledge/), and Otto uses them in the replies it drafts for you. Later, when your rep asks Otto to research an account or prepare a meeting, it uses the same [skill](/product/skills/) you do.
+The rep needs to know how you price and what you promise, and you can start writing that down today. In Omniscient, your pricing, product facts and playbook go in [Knowledge](/product/knowledge/), and Otto uses them in the replies it drafts for you. Later, on Pro, when your rep asks Otto to research an account or prepare a meeting, it uses the same [skill](/product/skills/) you do.
 
 If you plan to hire several people, our guide to the [best CRM for startups](/blog/best-crm-for-startups/) shows what each new seat adds.
 
@@ -653,8 +654,8 @@ CRM | Just you | You and one seller
 {close.com} Close | $9 on Solo | $70 on Essentials
 {folk.app} folk Standard | $24 | $48
 {salesflare.com} Salesflare Growth | $29 | $58
-{tryomniscient.com} Omniscient Growth | $39 | $78
-{tryomniscient.com} Omniscient Pro | $59 | $118
+{tryomniscient.com} Omniscient Email | $39 | $78
+{tryomniscient.com} Omniscient Pro | $139 | $278
 ```
 
 ## Conclusion

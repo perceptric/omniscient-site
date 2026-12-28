@@ -60,7 +60,7 @@ HubSpot | hubspot.com | CRM with support, prospecting and data agents | $0.50 pe
 monday agents | monday.com | Agents that work on your boards | From $9 per seat a month billed yearly | Teams that run on monday
 Microsoft Copilot Studio | microsoft.com | A builder for custom agents | Pay as you go, in credits | Microsoft companies with an IT team
 Zoho Zia Agents | zoho.com | Ready-made and custom agents | Free, you pay for heavy model use | Zoho users and careful budgets
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly, plus leads](/pricing/) | B2B teams that want sales handled end to end
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | B2B teams that want sales handled end to end
 Agent Frank | salesforge.ai | An AI sales rep for cold outreach | From $499 a month, billed quarterly | Outbound at volume
 11x | 11x.ai | AI agents for outbound and inbound calls | By quote | Larger sales teams
 ```
@@ -145,7 +145,7 @@ The van renter can stop reading here. This last group is for companies that sell
 
 Most agents above answer. [Omniscient](/) is our CRM, and its agents go looking. You describe a customer, say "tour operators in Spain that run group trips", and a prospecting agent finds the people, writes the emails and puts them in a workflow you've approved. Replies are sorted when they come in.
 
-From there it does the work that sellers put off. It reads the email and the call notes, keeps the deal up to date, and shows the sentence each fact came from. If a buyer said "after Easter", that's on the deal, with the quote.
+On Pro, it then does the work that sellers put off. It reads the email and the call notes, keeps the deal up to date, and shows the sentence each fact came from. If a buyer said "after Easter", that's on the deal, with the quote.
 
 ![An agent in Omniscient suggesting updates to a deal, each with the sentence it came from](/assets/blog/product/suggested-updates.webp "You approve the change, and you can see why it was suggested")
 
@@ -155,7 +155,7 @@ It isn't a support bot. If the job is answering customers on your website, choos
 
 **Best when:** you sell B2B and don't want to build anything.
 
-**Costs:** Basic at $39 a seat a month, billed yearly, has one prospecting agent per seat. Call notes and deal updates are on Pro, at $69. Leads are extra, and the trial is 14 days.
+**Costs:** Email at $39 a seat a month, billed yearly, has one prospecting agent and 750 verified contacts per seat. Call notes and deal updates are on Pro, at $139, with two agents per seat. The trial is 14 days.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=agentforce-alternatives&start=crm

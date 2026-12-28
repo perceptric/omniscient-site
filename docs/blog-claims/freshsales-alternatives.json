@@ -10,7 +10,7 @@
   },
   {
    "id": "omniscient",
-   "claim": "Omniscient: Basic $39, Pro $69, Enterprise $339 a seat a month billed yearly ($47, $83, $407 monthly), leads from $0.04, 14-day trial with 300 leads and no card; pipeline board, outreach, past and new email sync, custom objects, workflows and MCP on every plan; call notes from Zoom, Meet and Teams transcripts, deal updates with quotes, forecast, asking about deals and free seats for teammates who don't sell on Pro; roles and field permissions and SSO on Enterprise; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn steps wait in To do; no dialer, no bulk newsletters",
+   "claim": "Omniscient: Email $39, Multichannel $79, Pro $139 a seat a month billed yearly ($47, $95, $167 monthly), Enterprise custom price; 750, 1,000 and 1,500 verified contacts a seat a month included, 14-day trial with 300 verified contacts and no card; pipeline board, outreach, past and new email sync, custom objects, workflows and MCP on every plan; call notes from Zoom, Meet and Teams transcripts, deal updates with quotes, forecast and asking about deals on Pro; roles and field permissions and SSO on Enterprise; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn requests and messages send from your own account from Multichannel, or wait in To do; no dialer, no bulk newsletters",
    "status": "supported",
    "evidence": "https://tryomniscient.com/pricing/ and the product pages"
   },
@@ -94,9 +94,9 @@
   },
   {
    "id": "math",
-   "claim": "Seven people: Freshsales $63, $273, $413; Omniscient $273, $483; Nutshell $175, $294; Close $245, $693; HubSpot $140, $630; Salesflare $203, $343; monday ten seats $280; Capsule $252, $161 less than $413; Attio Pro $574, Plus $250; Copper $161, $413; $59 is over six times $9; a $20 saving",
+   "claim": "Seven people: Freshsales $63, $273, $413; Omniscient $273, $973; Nutshell $175, $294; Close $245, $693; HubSpot $140, $630; Salesflare $203, $343; monday ten seats $280; Capsule $252, $161 less than $413; Attio Pro $574, Plus $250; Copper $161, $413; $59 is over six times $9; a $20 saving",
    "status": "math",
-   "evidence": "7x9, 7x39, 7x59; 7x39, 7x69; 7x25, 7x42; 7x35, 7x99; 7x20, 7x90; 7x29, 7x49; 10x28; 7x36; 100+6x79, 40+6x35; 7x23, 7x59; 59/9=6.6"
+   "evidence": "7x9, 7x39, 7x59; 7x39, 7x139; 7x25, 7x42; 7x35, 7x99; 7x20, 7x90; 7x29, 7x49; 10x28; 7x36; 100+6x79, 40+6x35; 7x23, 7x59; 59/9=6.6"
   },
   {
    "id": "count",

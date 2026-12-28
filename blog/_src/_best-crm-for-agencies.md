@@ -57,25 +57,26 @@ It also keeps the history. Emails with clients are saved, and on Pro your calls 
 
 ![A company record in Omniscient with its people, deals, emails and recent activity in one view](/assets/blog/product/company-record.webp "What a colleague sees when they take over a client")
 
-For the studio, the three people who sell need paid seats. On Pro, the other five can look things up for free.
+For the studio, the three people who sell need seats. Anyone else who wants to look inside needs one too, and all eight on Email would be $312 a month.
 
 It isn't a project tool. You'll still plan the work somewhere else and send invoices from your accounting software.
 
 **Pros:**
 
 - [Finds companies like your best clients](/product/find-leads/)
-- [Keeps emails and call notes on the client](/product/email-sync/)
-- Free seats for the creative team on Pro
+- [Keeps every email on the client](/product/email-sync/), and call notes on Pro
+- 750 verified contacts a seat each month, included
 
 **Cons:**
 
 - No project boards, time tracking or invoices
 - No free plan
+- No free seats for people who only look
 - Role permissions need Enterprise
 
-**Pricing:** [Basic $39 a seat, Pro $69](/pricing/), plus the leads you choose.
+**Pricing:** [Email $39 a seat, Multichannel $79 with LinkedIn, Pro $139 with call notes](/pricing/).
 
-**The studio pays:** $210 a month: three Pro seats and 100 leads.
+**The studio pays:** $117 a month for three Email seats, or $417 on Pro.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-agencies&start=crm
@@ -303,11 +304,11 @@ Nimble has a single plan, and it connects to both Microsoft 365 and Google. It b
 
 Three people sell and eight want access. Here's the bill for the three who sell:
 
-![Monthly bill for three sellers at an agency: monday CRM $51, HubSpot Starter $60, Salesflare $87, Nimble $90, Capsule $108, Attio Plus $110, folk $144, Streak $147, Copper $177, Omniscient Pro $210 with 100 leads](/assets/blog/best-crm-for-agencies/studio.svg)
+![Monthly bill for three sellers at an agency: monday CRM $51, HubSpot Starter $60, Salesflare $87, Nimble $90, Capsule $108, Attio Plus $110, Omniscient Email $117, folk $144, Streak $147, Copper $177](/assets/blog/best-crm-for-agencies/studio.svg)
 
 ```tools
 Tool | Domain | Agency strength | Starting price | Can the creative team look for free?
-Omniscient | tryomniscient.com | Finds clients | [$39/seat/month](/pricing/) | Yes, on Pro
+Omniscient | tryomniscient.com | Finds clients | [$39/seat/month](/pricing/) | No
 folk | folk.app | Keeps a network warm | [$24/user/month](https://www.folk.app/pricing) | No
 Attio | attio.com | Fits odd deals | [$0 for 3 seats](https://attio.com/pricing) | No
 HubSpot | hubspot.com | Your clients use it | [$0 for 2 users](https://www.hubspot.com/products/sales) | Yes, on paid plans
@@ -351,7 +352,7 @@ A: Most need both. The CRM holds people, pitches and renewals, and the project t
 Q: How should an agency track retainers?
 A: Give each retainer an end date and a renewal deal that opens 90 days before it. Then the conversation starts while there's still time to change something.
 Q: How much does an agency CRM cost?
-A: For three people who sell, between $51 and $210 a month on the plans we compared. Check whether designers and project managers need a paid seat as well.
+A: For three people who sell, between $51 and $177 a month on the plans we compared. Check whether designers and project managers need a paid seat as well.
 ```
 
 ```cta

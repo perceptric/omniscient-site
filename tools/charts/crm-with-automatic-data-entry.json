@@ -304,7 +304,7 @@
   {
     "file": "call-notes-bill-2027.svg",
     "svgTitle": "Monthly bill for five people on the first paid plan with call notes",
-    "desc": "Monthly bill for five people, December 2026. Clarify Starter, whole company $40. Day AI, one Professional agent $60. HubSpot Starter $100. folk Standard, phone calls $120. Streak Pro $245. Omniscient Pro, before leads $345. Attio Pro $416. Affinity Scale $958. Salesforce Core $975.",
+    "desc": "Monthly bill for five people, December 2026. Clarify Starter, whole company $40. Day AI, one Professional agent $60. HubSpot Starter $100. folk Standard, phone calls $120. Streak Pro $245. Attio Pro $416. Omniscient Pro $695. Affinity Scale $958. Salesforce Core $975.",
     "type": "bars",
     "label": "Five people, per month",
     "title": "The first paid plan that covers call notes",
@@ -345,19 +345,19 @@
         "group": 1
       },
       {
-        "label": "Omniscient Pro, before leads",
-        "logo": "tryomniscient.com",
-        "value": 345,
-        "display": "$345",
-        "group": 1,
-        "hero": true
-      },
-      {
         "label": "Attio Pro",
         "logo": "attio.com",
         "value": 416,
         "display": "$416",
         "group": 1
+      },
+      {
+        "label": "Omniscient Pro",
+        "logo": "tryomniscient.com",
+        "value": 695,
+        "display": "$695",
+        "group": 1,
+        "hero": true
       },
       {
         "label": "Affinity Scale",

@@ -153,7 +153,7 @@ If you're new to all of this, begin with what social selling *is*: getting to kn
 
 What happens on LinkedIn tends to stay on LinkedIn. You have a nice exchange with somebody in March, and in June your colleague calls them cold.
 
-The [Omniscient Chrome extension](/product/chrome-extension/) helps with that. On someone's LinkedIn profile you can see whether they're in your CRM already and what you last talked about, and save them with a click if they aren't. LinkedIn steps can be part of [your outreach](/product/outreach/) too. They wait in a list with the words filled in, and you send each one yourself. That's how it should be, since number 9 only works if a person wrote it.
+The [Omniscient Chrome extension](/product/chrome-extension/) helps with that. On someone's LinkedIn profile you can see whether they're in your CRM already and what you last talked about, and save them with a click if they aren't. LinkedIn steps can be part of [your outreach](/product/outreach/) too. You write the words, since number 9 only works if a person wrote them. Then they wait in a list for you to send, or, from the Multichannel plan, go out from your own account.
 
 ![A list of people in Omniscient with their job titles and companies](/assets/blog/product/people-list.webp "Four connections at each company are easier to keep up when you can see them")
 

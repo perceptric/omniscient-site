@@ -55,7 +55,7 @@ It also notices when a household has gone quiet, and drafts a personal note for 
 
 It doesn't connect to custodians. Archiving for regulators isn't something it promises, so keep your approved archive. Audit logs and roles are on Enterprise.
 
-**A practice of five pays:** [$345 a month on Pro](/pricing/). With free seats for the two assistants, it's $207.
+**A practice of five pays:** [$695 a month on Pro](/pricing/). It's the highest price here, and notes from client calls and the briefs are included. If only the three advisors use it, it's $417.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-financial-advisors&start=crm
@@ -108,7 +108,7 @@ Best for brokers. Mortgages, business loans and insurance have clear steps, and 
 ```tools
 Tool | Domain | Households | Good at | Price for 5 people
 Salesforce | salesforce.com | With setup | Large, regulated firms | [$125/month on Starter](https://www.salesforce.com/sales/pricing/)
-Omniscient | tryomniscient.com | You add a field | Client memory and briefs | [$345/month on Pro](/pricing/)
+Omniscient | tryomniscient.com | You add a field | Client memory and briefs | [$695/month on Pro](/pricing/)
 HubSpot | hubspot.com | You add a field | Talks, letters, sign-ups | [$100/month](https://www.hubspot.com/products/sales)
 Zoho CRM | zoho.com | You add a module | Rules and permissions | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html)
 Dynamics 365 Sales | microsoft.com | With a partner | Microsoft firms | [$325/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)

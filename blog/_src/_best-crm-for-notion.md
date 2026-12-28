@@ -50,7 +50,7 @@ It has no ready-made Notion app. You can connect through the [API](/developers/)
 ![A list of companies in Omniscient with owner and last contact filled in](/assets/blog/product/companies-list.webp "Last contact, without a formula")
 
 **What you keep in Notion:** everything except people, deals and email.
-**Price:** [$39 a seat a month](/pricing/).
+**Price:** [$139 a seat a month on Pro](/pricing/), for the call notes and the answers. Email, at $39, still fills in people and last contact from your inbox.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-notion&start=crm

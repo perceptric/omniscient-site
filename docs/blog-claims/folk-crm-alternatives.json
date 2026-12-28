@@ -16,13 +16,13 @@
   },
   {
    "id": "omni",
-   "claim": "Omniscient: Basic $39, Pro $69, Enterprise $339 a seat a month billed yearly, plus leads at $0.04, $0.03 and $0.02; pipeline board on Basic; call notes and asking about deals on Pro; everyone picks what the team sees of their inbox; 14-day trial (two weeks) with 300 leads, no card",
+   "claim": "Omniscient: Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price; pipeline board on Email; call notes and asking about deals on Pro; everyone picks what the team sees of their inbox; 14-day trial (two weeks) with 300 verified contacts, no card",
    "status": "supported",
    "evidence": "https://tryomniscient.com/pricing/"
   },
   {
    "id": "omni-pages",
-   "claim": "Omniscient: lead lists from one sentence with graded work emails; sends from your own mailbox and stops on reply; LinkedIn steps sent by hand; extension saves the profile you're on or up to 10 people at a time; past email up to a year; job changes; WhatsApp needs a WhatsApp Business number, a personal number can't connect",
+   "claim": "Omniscient: lead lists from one sentence with graded work emails; sends from your own mailbox and stops on reply; LinkedIn steps by hand from To do, or sent from your own account on Multichannel; extension saves the profile you're on or up to 10 people at a time; past email up to a year; job changes; WhatsApp needs a WhatsApp Business number, a personal number can't connect",
    "status": "supported",
    "evidence": "https://tryomniscient.com/product/find-leads/, /product/outreach/, /product/chrome-extension/, /product/email-sync/, /product/clean-data/, /product/whatsapp/"
   },

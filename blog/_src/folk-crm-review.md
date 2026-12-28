@@ -21,7 +21,7 @@ This folk CRM review covers what it does well, which features need Premium, what
 
 Before you decide on the $24 plan, count the accounts each person needs to connect. Standard syncs one account per member, and WhatsApp counts as one. To sync your inbox and your client chats, you need Premium, at twice the price.
 
-If you also want help finding buyers, compare folk with Omniscient. Omniscient is an agentic CRM for the whole sales motion, so its AI agent builds lead lists and suggests deal updates after each call. It has no bulk marketing email, though, so folk is the better tool for sending one announcement to 300 people.
+If you also want help finding buyers, compare folk with Omniscient. Omniscient is an agentic CRM for the whole sales motion, so its AI agent builds lead lists and, on the Pro plan, suggests deal updates after each call. It has no bulk marketing email, though, so folk is the better tool for sending one announcement to 300 people.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
@@ -164,7 +164,7 @@ This chart shows the features each plan adds:
 
 On yearly billing, five people pay $120 a month on Standard, $240 on Premium or from $400 on Enterprise. The chart puts those totals next to Omniscient's:
 
-![What a team of 5 users pays a month: folk Standard $120, Premium $240 and Enterprise from $400; Omniscient Growth $195, Pro $295 and Enterprise $645, billed yearly](team-cost.svg "A team of 5 users")
+![What a team of 5 users pays a month: folk Standard $120, Premium $240 and Enterprise from $400; Omniscient Email $195, Multichannel $395 and Pro $695, billed yearly](team-cost.svg "A team of 5 users")
 
 We'd budget for Premium. For the extra $120 a month, everyone can sync both email and WhatsApp, and you get deals, sequences, dashboards, Zapier and the API. folk's team also imports your old CRM.
 
@@ -211,19 +211,19 @@ folk works best when you already know the people you want to work with. It becom
 - **Copper** is a CRM that lets you stay inside Gmail. Tracking won and lost deals starts on Professional, at $59 a seat a month billed annually.
 - **HubSpot** is a CRM that puts marketing and deals on one database. Its free plan covers 2 people, so a team of five needs a paid one.
 
-**You sell in video meetings.** In that case, a deal's amount and next step should come from what the client said on the call. Omniscient suggests both after each call, with the client's words beside them.
+**You sell in video meetings.** In that case, a deal's amount and next step should come from what the client said on the call. Omniscient suggests both after each call on its Pro plan, with the client's words beside them.
 
 ### folk vs Omniscient
 
 The first thing to compare is where your clients talk to you. If it's WhatsApp, stay with folk. Omniscient's sync covers Gmail, Outlook, your calendar, and meetings on Zoom, Google Meet and Teams.
 
-Omniscient also has no phone dialer and no bulk marketing email. You'll need Pro for the pipeline board and forecast, and Enterprise for deal reviews. The product is newer than folk, with a shorter track record.
+Omniscient also has no phone dialer and no bulk marketing email. You'll need Pro for call notes, the forecast and deal reviews. The product is newer than folk, with a shorter track record.
 
 Its strength is how much of the sale it covers. Omniscient is an agentic CRM for the whole sales motion, from finding leads to closing deals, and Otto, the built-in agent, does much of the work. The sections below cover three of the jobs it helps with.
 
 ### Finding clients outside your network
 
-You describe your ideal client, and Otto builds a lead list with work emails. It can also find companies that look like your best client.
+You describe your ideal client, and Otto builds a lead list with work emails. It can also find companies that look like your best client. A workflow then emails them for you, and from the Multichannel plan it can send LinkedIn connection requests and messages from your own account too.
 
 On Pro, you can also start with companies that have been on your website. This page lists them, with how many pages they read. The first one has visited four times.
 
@@ -231,7 +231,7 @@ On Pro, you can also start with companies that have been on your website. This p
 
 ### Updating the deal after a call
 
-Otto writes up the notes after each call. If the buyer names a budget or a date, it suggests the change with their words beside it, and you accept or skip:
+On Pro, Otto writes up the notes after each call. If the buyer names a budget or a date, it suggests the change with their words beside it, and you accept or skip:
 
 ```graphic
 kind: quote
@@ -244,13 +244,15 @@ set: Next step | - | Send paperwork for a March start
 
 ### Remembering what a client wanted
 
-Months later, a colleague can ask what the buyer wanted and get the quote with its date. The answer comes from [Omniscience](/product/omniscience/), a shared memory of every customer conversation. You'll also see those quotes on the client's own page. Here, the three ringed facts each keep the words they came from:
+Months later, a colleague on Pro can ask what the buyer wanted and get the quote with its date. The answer comes from [Omniscience](/product/omniscience/), a shared memory of every customer conversation. You'll also see those quotes on the client's own page. Here, the three ringed facts each keep the words they came from:
 
 ![The Lumen Health record in Omniscient with Otto's brief at the top and three facts ringed, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "A customer record with the words behind each fact")
 
 ### What Omniscient costs next to folk
 
-[Omniscient's plans](/pricing/) are $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise. That's on yearly billing, with the CRM's AI in every seat. For five people, Growth is $195 a month, which is less than folk Premium. Pro, the plan with the board, is $295, or $55 more than folk Premium. Both CRMs have a 14-day free trial with no credit card.
+[Omniscient's plans](/pricing/) are $39 per seat a month on Email, $79 on Multichannel and $139 on Pro. That's on yearly billing, with the CRM's AI in every seat, and Enterprise has a custom price.
+
+For five people, Email is $195 a month, which is $45 less than folk Premium. It has the pipeline board, automatic email follow-ups and lead finding. If you want notes from your video calls and suggested deal updates, Pro is $695. If you only need phone calls summed up, folk costs much less, because its mobile app does that on every plan. Both CRMs have a 14-day free trial with no credit card.
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=folk-crm-review&start=crm)**
 
@@ -258,7 +260,7 @@ Months later, a colleague can ask what the buyer wanted and get the quote with i
 
 Choose folk if you win work through people you know and want an easy CRM for keeping in touch with them. Budget for Premium if your clients write by email and WhatsApp, because Standard makes each person choose one.
 
-Choose [Omniscient](/) if your network no longer brings in enough work. It's the strongest option for teams that want one agentic CRM for the whole sales motion, with [lead finding](/product/find-leads/), [skills](/product/skills/) for each sales job and [a shared memory](/product/omniscience/) of your conversations.
+Choose [Omniscient](/) if your network no longer brings in enough work. It's the strongest option for teams that want one agentic CRM for the whole sales motion, with [lead finding](/product/find-leads/), [a shared memory](/product/omniscience/) of your conversations and, on Pro, [skills](/product/skills/) for each sales job.
 
 If you're still not sure, add the last five people you met to both during the free trials, and compare how easy it is to follow up with them.
 
@@ -272,7 +274,7 @@ A: Yes. The folkX Chrome extension saves contacts from LinkedIn and Sales Naviga
 Q: What AI features does folk CRM include?
 A: Every plan has the Research, Follow-up and Recap assistants, plus a Workflow Assistant and AI fields. Standard includes 2,000 AI fields and 1,500 Workflow Assistant runs a month. Premium includes 5,000 and 10,000. You can also connect Claude or ChatGPT to your workspace.
 Q: What should you use if folk's network tools aren't enough?
-A: Omniscient is an agentic CRM for the whole sales motion, and it's the one we'd recommend. Otto, its agent, finds leads, writes up meetings and suggests deal updates, from $39 a seat a month billed yearly. Choose Pro at $59 if you work from a pipeline board. If you mainly want sales and marketing together, consider HubSpot.
+A: Omniscient is an agentic CRM for the whole sales motion, and it's the one we'd recommend. Otto, its agent, finds leads and writes your outreach, and you get a pipeline board, from $39 a seat a month billed yearly. Choose Pro at $139 if you want Otto to write up meetings and suggest deal updates. If you mainly want sales and marketing together, consider HubSpot.
 ```
 
 ```cta

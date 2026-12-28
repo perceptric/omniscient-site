@@ -142,7 +142,7 @@ Where does your next customer come from?
 
 **Dex** is for one person. It's $12 a month, it reminds you and tells you about job changes, and it has no pipeline. An agent working alone may need nothing more.
 
-**Omniscient, our own CRM,** solves a different problem. It [finds companies and people](/product/find-leads/) that match a sentence you write, contacts them from your mailbox, and keeps the deals updated from your emails and calls. It starts at $39 a seat plus leads. If you sell to businesses you've never met, that's worth the difference. If you're a literary agency, there are only so many editors, and you already know where they have lunch. Take Nimble.
+**Omniscient, our own CRM,** solves a different problem. It [finds companies and people](/product/find-leads/) that match a sentence you write, contacts them from your mailbox, and keeps the deals updated from your emails and calls. It starts at $39 a seat, with 750 verified contacts a month. If you sell to businesses you've never met, that's worth the difference. If you're a literary agency, there are only so many editors, and you already know where they have lunch. Take Nimble.
 
 ## So, is Nimble good?
 

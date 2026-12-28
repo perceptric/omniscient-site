@@ -4,7 +4,7 @@
   "claims": [
     {
       "id": "omniscient",
-      "claim": "Basic $39, Pro $69 and Enterprise $339 a seat a month yearly; leads $0.04, $0.03 and $0.02; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Basic; call notes, briefs, follow-up drafts, deal updates, forecast, skills and free seats for non-sellers on Pro; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 300 leads, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
+      "claim": "Email $39, Multichannel $79 and Pro $139 a seat a month yearly, Enterprise custom price; 750, 1,000 and 1,500 verified contacts a seat a month, extra $0.04, $0.04 and $0.03; LinkedIn sending from Multichannel; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Email; call notes, briefs, follow-up drafts, deal updates, forecast, skills on Pro, no free seats; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 300 verified contacts, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing"
     },
@@ -64,7 +64,7 @@
     },
     {
       "id": "math",
-      "claim": "Ten people: Omniscient 10 x 39 = $390, 10 x 69 = $690; Affinity 10 x 2,000 = $20,000 a year, $1,667 a month; Salesforce 10 x 25 = $250, 10 x 100 = $1,000; Dynamics 10 x 65 = $650; Attio 40 + 9 x 35 = $355; Copper 10 x 59 = $590; HubSpot 10 x 20 = $200; Capsule 10 x 18 = $180, 10 x 36 = $360",
+      "claim": "Ten people: Omniscient 10 x 39 = $390, 10 x 139 = $1,390; Affinity 10 x 2,000 = $20,000 a year, $1,667 a month; Salesforce 10 x 25 = $250, 10 x 100 = $1,000; Dynamics 10 x 65 = $650; Attio 40 + 9 x 35 = $355; Copper 10 x 59 = $590; HubSpot 10 x 20 = $200; Capsule 10 x 18 = $180, 10 x 36 = $360",
       "status": "math",
       "evidence": "docs/blog-prices.md"
     },

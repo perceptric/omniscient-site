@@ -302,7 +302,7 @@ And tell your own team what it's for. "To learn" is a fine reason. "To count" is
 
 There's one more job, and none of these quite finish it. On the call, you said you'd send the safety sheet, Martin needs a price for two years, and they decide in May. Who writes that down?
 
-Omniscient does. It doesn't record, so keep the tool you pick here. Connect Zoom, Google Meet or your notetaker, or upload a file, and Otto puts those three things on the deal with the exact words, writes the email with the safety sheet, and asks about Martin. That's on the Pro plan, at $69 a seat.
+Omniscient does. It doesn't record, so keep the tool you pick here. Connect Zoom, Google Meet or your notetaker, or upload a file, and Otto puts those three things on the deal with the exact words, writes the email with the safety sheet, and asks about Martin. That's on the Pro plan, at $139 a seat.
 
 ![Omniscient shows what a customer said and when](/assets/blog/product/facts-with-quotes.webp "What was said, next to what it means for the deal")
 

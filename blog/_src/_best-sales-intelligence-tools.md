@@ -193,15 +193,16 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Cons:**
 
 - It's a whole CRM, not an add-on
-- Reading calls needs Pro
+- Reading calls and answering questions need Pro, at $139
 - No free plan
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn
+- Pro: $139/month, with 1,500 contacts
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
 ### 7. Gong
 
@@ -260,7 +261,7 @@ Apollo | apollo.io | Who | $0 | One screen
 Cognism | cognism.com | Who | Ask | Calling Europe
 LinkedIn Sales Navigator | sales.linkedin.com | Why now | $119.99 a month | Job changes
 Clay | clay.com | Why now | $0 | Odd questions
-Omniscient | tryomniscient.com | Who and what they said | $39 a month | Your own history
+Omniscient | tryomniscient.com | Who and what they said | $139 a month on Pro | Your own history
 Gong | gong.io | What they said | Ask | Managers
 Lusha | lusha.com | Who | $0 | Quick numbers
 ```

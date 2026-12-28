@@ -75,11 +75,11 @@ No software would've come up with Biscuit. You wrote that in your notes, because
 
 This one's for when you want to grow in a particular direction. Say you'd like more hotels, because they have several pianos and pay on time.
 
-Keep the two above and add a CRM. **[Omniscient](/)** is ours, and Basic is $39 a month for one person, before leads, which are $0.04 each. You describe who you're after ("general managers of hotels with a lounge, within 100 miles"), get a list with email addresses, and send a short series that stops as soon as someone answers. Your customers and all your emails with them sit in the same place.
+Keep the two above and add a CRM. **[Omniscient](/)** is ours, and the Email plan is $39 a month for one person, with 750 verified contacts included each month. You describe who you're after ("general managers of hotels with a lounge, within 100 miles"), get a list with email addresses, and send a short series that stops as soon as someone answers. Your customers and all your emails with them sit in the same place.
 
 ![Otto in Omniscient finding a list of people who match a description](/assets/blog/product/otto-find-leads.webp "You describe who you want to meet, and check the list before anything is sent")
 
-At one person's scale, think about it honestly. If one new hotel brings you four pianos, that's eight visits a year, or $1,280. The $39 plan costs $468 a year. One hotel covers it, and if you don't have time to write to hotels, it won't. Our call notes and questions about your deals are on the Pro plan at $69, which you probably don't need alone.
+At one person's scale, think about it honestly. If one new hotel brings you four pianos, that's eight visits a year, or $1,280. The $39 plan costs $468 a year. One hotel covers it, and if you don't have time to write to hotels, it won't. Our call notes and questions about your deals are on the Pro plan at $139, which you probably don't need alone.
 
 If you only want a tidy customer list, [Attio](https://attio.com/pricing) and [HubSpot](https://www.hubspot.com/pricing/sales) both have free plans, and they're a better choice than paying us.
 

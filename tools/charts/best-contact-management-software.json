@@ -1,1 +1,8 @@
-[{"file":"three-people.svg","svgTitle":"What three people pay a month for contact management","desc":"Monthly price for three people: Less Annoying CRM $45, Capsule Starter $54, HubSpot Starter $60, folk Standard $72, Nimble $89.70, Dex Team $117, Omniscient Basic $117 before leads. From the vendors' pricing pages, December 2026.","type":"bars","label":"Three people, a month","title":"One shared list","rows":[{"label":"Less Annoying CRM","logo":"lessannoyingcrm.com","value":45,"display":"$45"},{"label":"Capsule","logo":"capsulecrm.com","value":54,"display":"$54"},{"label":"HubSpot","logo":"hubspot.com","value":60,"display":"$60"},{"label":"folk","logo":"folk.app","value":72,"display":"$72"},{"label":"Nimble","logo":"nimble.com","value":89.7,"display":"$89.70"},{"label":"Dex","logo":"getdex.com","value":117,"display":"$117"},{"label":"Omniscient","logo":"tryomniscient.com","value":117,"display":"$117","hero":true}],"foot":"Google Contacts is $0. Omniscient is before leads."}]
+[{"file":"three-people.svg","svgTitle":"What three people pay a month for contact management","desc":"Monthly price for three people: Less Annoying CRM $45, Capsule Starter $54, HubSpot Starter $60, folk Standard $72, Nimble $89.70, Dex Team $117, Omniscient Email $117. From the vendors' pricing pages, December 2026.","type":"bars","label":"Three people, a month","title":"One shared list","rows":[
+{"label":"Less Annoying CRM","logo":"lessannoyingcrm.com","value":45,"display":"$45"},
+{"label":"Capsule","logo":"capsulecrm.com","value":54,"display":"$54"},
+{"label":"HubSpot","logo":"hubspot.com","value":60,"display":"$60"},
+{"label":"folk","logo":"folk.app","value":72,"display":"$72"},
+{"label":"Nimble","logo":"nimble.com","value":89.7,"display":"$89.70"},
+{"label":"Dex","logo":"getdex.com","value":117,"display":"$117"},
+{"label":"Omniscient","logo":"tryomniscient.com","value":117,"display":"$117","hero":true}],"foot":"Google Contacts is $0."}]

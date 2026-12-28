@@ -46,7 +46,7 @@ The notes themselves are short enough to read in the lift:
 
 It drafts the follow-up email as well. For the payroll team, that's 25 emails a week nobody has to start from a blank page.
 
-**It needs:** transcripts turned on in Zoom, and [the Pro plan](/pricing/) at $69 a seat. Basic, at $39, has everything except the call features.
+**It needs:** transcripts turned on in Zoom, and [the Pro plan](/pricing/) at $139 a seat. That's more than Close or Nutshell ask, and it includes the deal updates, the follow-up drafts and 1,500 verified contacts a month. Email, at $39, has the CRM and outreach without the call features.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-zoom&start=crm
@@ -122,7 +122,7 @@ Day AI starts from the recording and builds the CRM around it. Its notetaker joi
 
 ```tools
 Tool | Domain | After the call you get | Extra guest in the call? | Plan you need
-Omniscient | tryomniscient.com | Notes, quotes, deal updates | No | [Pro, $69/seat](/pricing/)
+Omniscient | tryomniscient.com | Notes, quotes, deal updates | No | [Pro, $139/seat](/pricing/)
 Attio | attio.com | Recording and transcript | Yes | [Pro, from $100/month](https://attio.com/pricing)
 Clarify | clarify.ai | Summary and tasks | Yes | [Free, 1,000 credits](https://www.clarify.ai/pricing)
 Capsule | capsulecrm.com | Zoom's summary and tasks | No | [Check your plan](https://capsulecrm.com/pricing/)

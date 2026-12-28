@@ -100,12 +100,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/) with 750 verified contacts
+- Multichannel: $79/month with 1,000 contacts, adds LinkedIn
+- Pro: $139/month with 1,500 contacts, adds call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**One founder pays:** $39 a month on Basic, plus leads
+**One founder pays:** $39 a month on Email
 
 ### 3. HubSpot
 
@@ -227,7 +228,7 @@ Solo is $9 for exactly one person.
 ```tools
 Tool | Domain | Your app can write to it | One founder a month | Best for
 Attio | attio.com | Yes, plus a Lovable app | $0 | Building on top
-Omniscient | tryomniscient.com | Yes, every plan | $39 plus leads | Finding more users
+Omniscient | tryomniscient.com | Yes, every plan | $39 | Finding more users
 HubSpot | hubspot.com | Yes, on Free too | $0 | Forms, newsletters
 Twenty | twenty.com | Yes, every plan | $9 | Owning the code
 folk | folk.app | From Premium | $48 | LinkedIn and DMs

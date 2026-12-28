@@ -182,15 +182,16 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Cons:**
 
 - Doesn't phone anyone
-- LinkedIn messages wait for you to send them
+- LinkedIn messages need Multichannel, at $79
 - Not for sending 100,000 emails a month
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/) with 750 verified contacts
+- Multichannel: $79/month with 1,000 contacts, adds LinkedIn
+- Pro: $139/month with 1,500 contacts, adds call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
 ### 7. Salesforce Agentforce
 
@@ -249,7 +250,7 @@ Salesforge's Agent Frank | salesforge.ai | If you let it | $48 plus Frank | The 
 Instantly | instantly.ai | Yes | $47 | Trying it cheaply
 Apollo | apollo.io | It asks first | $79 with AI | Staying in charge
 lemlist | lemlist.com | It suggests | $55 | Good timing
-Omniscient | tryomniscient.com | You choose | $39 plus leads | Remembering the maybes
+Omniscient | tryomniscient.com | You choose | $39 | Remembering the maybes
 Salesforce Agentforce | salesforce.com | You choose | $0 | Salesforce users
 Clay | clay.com | You build it | $0 | Tinkerers
 ```
@@ -269,7 +270,7 @@ They turn up | 3 | ...
 They buy | [+ 1] | ...
 ```
 
-With Omniscient, 1,000 leads cost $40 on top of the $39 seat. So that's $79 for three meetings, or about $26 each. If a customer is worth $5,000 to you, wonderful. If a customer is worth $60, please stop reading and go and put up a poster.
+With Omniscient, the $39 seat includes 750 verified contacts, and the other 250 cost $10. So that's $49 for three meetings, or about $16 each. If a customer is worth $5,000 to you, wonderful. If a customer is worth $60, please stop reading and go and put up a poster.
 
 Notice that the tool isn't the expensive part. The expensive part is the 970 people who didn't answer and now have an opinion about you.
 
@@ -321,7 +322,7 @@ Q: What is an AI SDR?
 A: Software that does the first part of selling. It finds people, writes to them, follows up and books meetings, so your team can start at the conversation.
 
 Q: How much does an AI SDR cost?
-A: Tools you steer yourself start at about $39 to $79 a month plus leads. Agents that do the whole job, like Agent Frank and 11x, are priced by volume or after a demo.
+A: Tools you steer yourself start at about $39 to $79 a month. Look at how many contacts that includes. Agents that do the whole job, like Agent Frank and 11x, are priced by volume or after a demo.
 
 Q: Will AI replace SDRs?
 A: It takes over research, first drafts and follow-ups. People are still better at replies, phone calls and noticing that the offer is wrong.

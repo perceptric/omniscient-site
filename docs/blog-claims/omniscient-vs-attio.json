@@ -244,15 +244,15 @@
     },
     {
       "id": "omni-plans",
-      "claim": "Omniscient: Growth $39 billed yearly or $47 monthly, 100 new leads and 5,000 emails a month; Pro $59 or $71, 2,000 leads and 10,000 emails, pipeline board and forecast; Enterprise $129 or $155, 10,000 leads and 50,000 emails; 14-day trial, no card; monthly costs 20% more",
+      "claim": "Omniscient: Email $39 billed yearly or $47 monthly, 750 verified contacts a seat a month, pipeline board and custom objects; Multichannel $79 or $95, 1,000 verified contacts and 1 LinkedIn account; Pro $139 or $167, 1,500 verified contacts, call notes, meeting briefs, deal updates, forecast, deal reviews and Ask Otto; Enterprise at a custom price with SSO and audit logs; unlimited outreach emails on every plan; 14-day trial of Pro, no card; monthly costs about 20% more",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/"
     },
     {
       "id": "omni-team",
-      "claim": "Five Omniscient seats cost $195, $295 or $645 a month billed yearly",
+      "claim": "Five Omniscient seats cost $195, $395 or $695 a month billed yearly",
       "status": "math",
-      "evidence": "5 x $39, 5 x $59, 5 x $129"
+      "evidence": "5 x $39, 5 x $79, 5 x $139"
     },
     {
       "id": "example-list",
@@ -274,9 +274,9 @@
     },
     {
       "id": "omni-team-of-8",
-      "claim": "Eight Omniscient seats cost $312, $472 or $1,032 a month, billed yearly",
+      "claim": "Eight Omniscient seats cost $312 on Email or $1,112 on Pro a month, billed yearly",
       "status": "math",
-      "evidence": "8 x $39, 8 x $59, 8 x $129"
+      "evidence": "8 x $39, 8 x $139"
     },
     {
       "id": "attio-startup-8",
@@ -286,9 +286,9 @@
     },
     {
       "id": "attio-gap",
-      "claim": "Attio Plus is $27 a month cheaper than Omniscient Growth for eight people, and Omniscient Pro is $181 cheaper than Attio Pro",
+      "claim": "For eight people, Attio Plus is $27 a month cheaper than Omniscient Email, Omniscient Email is $341 cheaper than Attio Pro, Attio Pro is $459 cheaper than Omniscient Pro, and Attio Pro with the startup discount is $181 cheaper than Omniscient Email",
       "status": "math",
-      "evidence": "$312 - $285 = $27; $653 - $472 = $181"
+      "evidence": "$312 - $285 = $27; $653 - $312 = $341; $1,112 - $653 = $459; $312 - $131 = $181"
     },
     {
       "id": "attio-team-of-11",
@@ -322,21 +322,21 @@
     },
     {
       "id": "graphic-math-2",
-      "claim": "Eleven Omniscient Pro seats cost $649",
+      "claim": "Eleven Omniscient Email seats cost $429",
       "status": "math",
-      "evidence": "11 x 59 = 649"
+      "evidence": "11 x 39 = 429"
     },
     {
       "id": "graphic-math-3",
-      "claim": "Omniscient Pro is $241 cheaper for eleven",
+      "claim": "Omniscient Email is $461 cheaper than Attio Pro for eleven",
       "status": "math",
-      "evidence": "890 - 649 = 241"
+      "evidence": "890 - 429 = 461"
     },
     {
       "id": "graphic-math-4",
-      "claim": "With single sign-on, Attio is $139 cheaper for eight",
+      "claim": "With single sign-on, Attio Pro costs $893 for eight; Omniscient Enterprise has a custom price",
       "status": "math",
-      "evidence": "8 x 129 - (653 + 8 x 30) = 139"
+      "evidence": "653 + 8 x 30 = 893"
     },
     {
       "id": "vendor-picture-figures",

@@ -42,7 +42,7 @@ If that arrow works, delivery starts without a meeting. If you also want to see 
 
 Omniscient is an agentic CRM. Otto, its agent, finds companies like your best clients, writes to them, books the call, takes the notes and suggests the changes to the deal. It handles the part before the work exists.
 
-Your three sellers need a seat. On Pro, the nine people who deliver the work can join free and look up what was promised.
+Your three sellers need a seat. The finding and writing are on Email, and the call notes and deal suggestions are on Pro. The nine people who deliver the work would each need a paid seat too, so most teams would keep them in monday.com and send them a handover note instead.
 
 ![A workflow in Omniscient with a trigger and the steps that follow it](/assets/blog/product/workflow.webp "A stage change starts the workflow, and the next steps follow")
 
@@ -56,22 +56,23 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Finds new clients for you](/product/find-leads/)
 - [Workflows for the handover](/product/workflows/)
-- Free seats for the delivery team on Pro
+- 750 verified contacts a seat each month, from the first plan
 
 **Cons:**
 
 - No ready-made monday.com connection
-- No project boards of its own
+- No project boards of its own, and no free seats for the delivery team
 - No free plan
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts a month
+- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
+- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Three people pay:** $117 a month on Basic, plus leads
+**Three people pay:** $117 a month on Email
 
 ### 2. monday CRM
 
@@ -307,7 +308,7 @@ Zapier can update a Streak deal when a column changes in monday.com. So the sell
 
 ```tools
 Tool | Domain | Link to monday.com | Three people a month | Best for
-Omniscient | tryomniscient.com | Webhook or API | $117 plus leads | Winning new clients
+Omniscient | tryomniscient.com | Webhook or API | $117 | Winning new clients
 monday CRM | monday.com | Same platform | $51 | One login for everyone
 Pipedrive | pipedrive.com | Zapier, both ways | See Pipedrive's site | A board for deals
 HubSpot | hubspot.com | Listed by monday.com, plus Zapier | $60 | Marketing-led sales
@@ -358,5 +359,5 @@ A: From $12 a seat each month on yearly billing, with a minimum of three seats. 
 ```
 
 ```cta
-Give your boards something to do. Otto finds and writes to your next clients, with 300 free leads to start.
+Give your boards something to do. Otto finds and writes to your next clients, with 300 free contacts to start.
 ```

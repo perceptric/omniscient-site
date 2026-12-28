@@ -130,7 +130,7 @@ You can't count stages you don't record. You need five fields, and they fit in a
 
 Reached is a number you copy from LinkedIn once a month. The rest are people with names. Set up the later stages as a pipeline, so a proposal from LinkedIn sits next to one from a referral and you can compare them. Our [guide for founders choosing a CRM](/blog/best-crm-for-founders/) covers the simple ones.
 
-[Omniscient](/) is ours. It fits from stage 3 on: you add the person, and after that emails and calls land on the record by themselves, and you get a [suggested stage and next step after a call](/product/meetings/) to accept or skip. It doesn't read LinkedIn, so stage 1 and 2 stay with you and your two-minute list. If you'd like the messages planned too, a [workflow](/product/outreach/) can put a LinkedIn step in your To do and send the emails around it.
+[Omniscient](/) is ours. It fits from stage 3 on: you add the person, and after that emails and calls land on the record by themselves, and you get a [suggested stage and next step after a call](/product/meetings/) to accept or skip. It doesn't read LinkedIn, so stage 1 and 2 stay with you and your two-minute list. If you'd like the messages planned too, a [workflow](/product/outreach/) can put a LinkedIn step in your To do and send the emails around it. From the Multichannel plan it can send your LinkedIn message too, from your own account. LinkedIn's rules on automation apply there as well, so for a handful of names a week, by hand is still fine.
 
 ![An Omniscient pipeline board with deals in the Lead, Discovery, Demo and Proposal stages](/assets/blog/product/pipeline-board.webp "The bottom half of the funnel, as a board")
 

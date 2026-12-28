@@ -4,7 +4,7 @@
   "claims": [
     {
       "id": "omniscient",
-      "claim": "Basic $39, Pro $69 and Enterprise $339 a seat a month yearly; leads $0.04, $0.03 and $0.02; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Basic; call notes, briefs, follow-up drafts, deal updates, forecast, skills and free seats for non-sellers on Pro; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 300 leads, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
+      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Email; call notes, briefs, follow-up drafts, deal updates, forecast, and skills on Pro; every person needs a seat; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 300 verified contacts, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing"
     },
@@ -70,13 +70,13 @@
     },
     {
       "id": "math4",
-      "claim": "Four seats: Omniscient Pro 4 x 69 = $276, two sellers 2 x 69 = $138; Attio Plus 40 + 3 x 35 = $145; HubSpot 4 x 20 = $80; Close 4 x 35 = $140; folk 4 x 48 = $192; Salesflare 4 x 29 = $116; Twenty 4 x 9 = $36",
+      "claim": "Four seats: Omniscient Pro 4 x 139 = $556, two sellers 2 x 139 = $278, Email 4 x 39 = $156; Attio Plus 40 + 3 x 35 = $145; HubSpot 4 x 20 = $80; Close 4 x 35 = $140; folk 4 x 48 = $192; Salesflare 4 x 29 = $116; Twenty 4 x 9 = $36",
       "status": "math",
       "evidence": "docs/blog-prices.md"
     },
     {
       "id": "math12",
-      "claim": "Twelve seats: Twenty $108; HubSpot Starter $240; Salesflare $348; Close $420; folk Premium $576; Omniscient Pro $828; Attio Pro 100 + 11 x 79 = $969; HubSpot Professional $1,200",
+      "claim": "Twelve seats: Twenty $108; HubSpot Starter $240; Salesflare $348; Close $420; folk Premium $576; Omniscient Pro $1,668, Email $468; Attio Pro 100 + 11 x 79 = $969; HubSpot Professional $1,200",
       "status": "math",
       "evidence": "docs/blog-prices.md"
     },

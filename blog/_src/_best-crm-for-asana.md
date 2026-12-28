@@ -58,10 +58,10 @@ It keeps every call and email from the sale, so "what exactly did we sell them?"
 
 ![Otto answering what was agreed with a customer, with a source for each point](/assets/blog/product/otto-what-they-agreed.webp "The handover note nobody had to write")
 
-People who install rather than sell can look things up on free seats, which come with Pro.
+Everyone who opens it needs a seat. The installers can do without one if the brief goes into Asana.
 
 **The handover:** the content, not the connection.
-**Price:** [$39 a seat, Pro $69](/pricing/).
+**Price:** [$39 a seat, Pro $139 with call notes and answers](/pricing/).
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-asana&start=crm

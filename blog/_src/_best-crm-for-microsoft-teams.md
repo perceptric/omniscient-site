@@ -57,7 +57,7 @@ Each fact keeps the sentence it came from, so nobody has to argue about what was
 
 It connects to Outlook too, so email and calls sit together. Deal alerts are available in Slack, not in Teams. If alerts are what you need, see HubSpot or Pipedrive.
 
-**Price:** [Basic $39 a seat, Pro $69](/pricing/). Call notes are on Pro.
+**Price:** [Email $39 a seat, Pro $139](/pricing/). Call notes and asking Otto are on Pro, so for 12 sellers that's $1,668 a month.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-microsoft-teams&start=crm
@@ -135,7 +135,7 @@ Its notetaker joins Teams meetings. A newer connection can read and send Teams m
 
 ```tools
 Tool | Domain | Alerts in a channel | Teams calls saved | Starting price
-Omniscient | tryomniscient.com | In Slack only | Yes, no guest | [$39/seat/month](/pricing/)
+Omniscient | tryomniscient.com | In Slack only | Yes, on Pro, no guest | [$39/seat/month](/pricing/)
 Dynamics 365 Sales | microsoft.com | Yes | Yes | [$65/user/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
 HubSpot | hubspot.com | Yes | Yes, admin install | [$0 for 2 users](https://www.hubspot.com/products/sales)
 Attio | attio.com | Not listed | Yes, on Pro | [$0 for 3 seats](https://attio.com/pricing)

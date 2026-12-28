@@ -208,12 +208,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/) with 750 verified contacts
+- Multichannel: $79/month with 1,000 contacts, adds LinkedIn
+- Pro: $139/month with 1,500 contacts, adds call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Five people pay:** $345 a month on Pro, plus leads
+**Five people pay:** $695 a month on Pro, or $195 on Email without the call notes
 
 ### 7. monday CRM
 
@@ -253,11 +254,11 @@ Deltek GovWin IQ | deltek.com | Yes, early | With a CRM | Ask | Early notice
 Salesforce | salesforce.com | No | If you build it | $500 | Large firms
 Microsoft Dynamics 365 | microsoft.com | No | If you build it | $325 | Microsoft shops
 HubSpot | hubspot.com | No | Rename the stages | $100 | First contracts
-Omniscient | tryomniscient.com | No, finds partners | Rename the stages | $345 plus leads | Meeting primes
+Omniscient | tryomniscient.com | No, finds partners | Rename the stages | $695 | Meeting primes
 monday CRM | monday.com | No | Boards | $60 | Proposal month
 ```
 
-![Monthly price for a growth team of five: monday CRM $60, HubSpot $100, Dynamics 365 $325, Omniscient $345, Salesforce $500](/assets/blog/best-crm-for-government-contractors/growth-team.svg)
+![Monthly price for a growth team of five: monday CRM $60, HubSpot $100, Dynamics 365 $325, Salesforce $500, Omniscient $695](/assets/blog/best-crm-for-government-contractors/growth-team.svg)
 
 ## The go or no-go that saves your weekends
 
@@ -299,5 +300,5 @@ A: When you're chasing more than about ten bids at once, or when finance and gro
 ```
 
 ```cta
-Meet the primes before the RFP does. Your first 300 leads are free.
+Meet the primes before the RFP does. Your first 300 contacts are free.
 ```

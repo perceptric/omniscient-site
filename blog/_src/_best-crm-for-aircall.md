@@ -116,7 +116,7 @@ It then drafts the message you promised while you were still talking:
 
 A developer can also send phone calls in through the [API](/developers/).
 
-**Price:** [from $39 a seat, call notes on Pro at $69](/pricing/).
+**Price:** [from $39 a seat, call notes on Pro at $139](/pricing/).
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-aircall&start=crm

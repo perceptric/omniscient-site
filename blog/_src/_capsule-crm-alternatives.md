@@ -38,7 +38,7 @@ On Capsule Growth that's $36 a person billed yearly, so $180 a month. It include
 
 So if you use the project boards every day, be slow to leave. If you're on Growth *only* for the email sync, be quick. Here's what five people pay for a plan where emails are logged on their own:
 
-![Monthly cost for five people on a plan with automatic email logging: Nutshell $65, Less Annoying CRM $75, monday CRM $85, Salesflare $145, Nimble $149.50, Capsule $180, Omniscient $195](email-sync.svg "Billed yearly, December 2026. Less Annoying CRM has one monthly price. Omniscient is before leads")
+![Monthly cost for five people on a plan with automatic email logging: Nutshell $65, Less Annoying CRM $75, monday CRM $85, Salesflare $145, Nimble $149.50, Capsule $180, Omniscient $195](email-sync.svg "Billed yearly, December 2026. Less Annoying CRM has one monthly price")
 
 ```graphic
 kind: cols
@@ -74,7 +74,7 @@ Nimble | nimble.com | A contact manager for Google and Microsoft | [$29.90 per s
 
 Capsule keeps good order in what you already have. If the playground company knows every school in its county and has built at most of them, order isn't the problem. The next county is.
 
-[Omniscient](/) finds people you haven't met. You'd write "facilities managers at school districts in Oregon that have more than ten schools", [get the list](/product/find-leads/), and let it write to them from your own mailbox. It reads the replies and your meetings, keeps each deal's record current, and before a call it shows what was said last time.
+[Omniscient](/) finds people you haven't met. You'd write "facilities managers at school districts in Oregon that have more than ten schools", [get the list](/product/find-leads/), and let it write to them from your own mailbox. It reads the replies and your meetings, puts it all on the right record, and on Pro it also shows what was said last time before a call.
 
 ![A short brief on a deal in Omniscient](/assets/blog/product/deal-brief.webp "The state of a deal in Omniscient, ready before the next call")
 
@@ -88,17 +88,19 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - Finds and contacts new buyers
 - Email sync on the first plan, with up to a year of past emails
-- Free seats on Pro for colleagues who don't sell
+- 750 verified contacts a seat each month on the first plan
 
 #### Cons
 
 - No project boards
-- Costs more than Capsule Growth once you add leads
+- Costs a little more than Capsule Growth, and call notes need Pro at $139
 
 #### Price and plans
 
-- **Basic:** $39 per seat a month billed yearly, plus $0.04 a lead
-- **Pro:** $69, plus $0.03 a lead, with meeting briefs and call notes
+- **Email:** $39 per seat a month billed yearly, with 750 verified contacts
+- **Multichannel:** $79, with 1,000 contacts and LinkedIn
+- **Pro:** $139, with 1,500 contacts, meeting briefs and call notes
+- **Enterprise:** custom price
 - 14-day trial, no card
 
 ## If Capsule costs too much for what you use

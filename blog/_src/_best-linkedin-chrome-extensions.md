@@ -38,7 +38,7 @@ Saves one person when you click | [~ Your call] | Go slowly, and read the rules
 Shows you what your CRM knows | [~ Your call] | It adds a panel to the page
 ```
 
-None of the 8 below is a message robot. We left those out on purpose, and there are a lot of them. A LinkedIn account with eleven years of people in it isn't worth a few extra messages.
+None of the 8 extensions below sends messages while you sleep. We left the message robots out on purpose, and there are a lot of them. Our own CRM can send LinkedIn messages for you, outside the extension, and we explain that at number 8. A LinkedIn account with eleven years of people in it isn't worth a few extra messages.
 
 ## The 8 best LinkedIn extensions
 
@@ -218,7 +218,7 @@ One click to save, and it updates the details when they change. It's a small, ch
 
 Before you save her, ours tells you something: "Jonas emailed her in March." That's worth more than her job title. Then one click, or up to ten people at once, with company and work email.
 
-If you want to message her, you write it or let it wait in a list, and *you* press send on LinkedIn. We'll never do that for you, and the extension sits still until you click it. Afterwards the emails and meetings gather on her page, so by autumn you still know about the pallets.
+If you want to message her, you write it, and it can wait in a list until *you* press send on LinkedIn. From the Multichannel plan you can also put it in a workflow, and it goes out from your own account at a slow, steady daily pace. That's automation, so read LinkedIn's page above before you switch it on. The extension itself sits still until you click it. Afterwards the emails and meetings gather on her page, so by autumn you still know about the pallets.
 
 ![A list of saved people in Omniscient](/assets/blog/product/people-list.webp "Saved people, and when somebody last spoke to them")
 
@@ -234,16 +234,17 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Cons:**
 
-- Doesn't read or send LinkedIn messages
+- LinkedIn messages and replies need Multichannel, at $79
 - Needs the CRM
 - No free plan
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/) with 750 verified contacts
+- Multichannel: $79/month with 1,000 contacts, adds LinkedIn
+- Pro: $139/month with 1,500 contacts, adds call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
 ## All 8 compared
 

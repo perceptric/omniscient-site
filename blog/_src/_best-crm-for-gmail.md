@@ -45,7 +45,7 @@ Prices are in US dollars, billed yearly, and were read on December 27, 2026. The
 
 ```tools
 Tool | Domain | How it works with Gmail | Starting price | First plan with email sync
-Omniscient | tryomniscient.com | Background sync, plus drafts and outreach from your mailbox | [$39/seat/month](/pricing/) | Basic
+Omniscient | tryomniscient.com | Background sync, plus drafts and outreach from your mailbox | [$39/seat/month](/pricing/) | Email
 Streak | streak.com | Inside Gmail | [$49/user/month for the CRM](https://www.streak.com/pricing) | Pro
 Copper | copper.com | Inside Gmail and Google Calendar | [$23/seat/month](https://www.copper.com/pricing) | Basic
 HubSpot | hubspot.com | Connected inbox | [$0 for two users](https://www.hubspot.com/products/crm/gmail) | Free
@@ -96,7 +96,7 @@ Each person decides what the team sees: full threads, only the fact that you wer
 
 ![Inbox sharing settings in Omniscient, where each person chooses how much of their email the team can see](/assets/blog/product/inbox-sharing.webp "Everyone connects their own inbox and sets their own privacy")
 
-Basic is $39 a seat with email sync, outreach and the pipeline board, plus the leads you choose. Follow-up drafts and call notes are on Pro at $69.
+Email is $39 a seat with email sync, outreach, the pipeline board and 750 verified contacts a month. Call notes and follow-up drafts after a call are on Pro at $139.
 
 **Skip it if** you want deals to appear inside the Gmail window. Omniscient has its own app, and its Chrome extension is for LinkedIn and company websites.
 
@@ -172,7 +172,7 @@ It's the best free choice if you also run a website, because forms and live chat
 
 The cheapest plan isn't always the one with sync, and some sync plans leave out follow-up. This chart shows both numbers for a team of five:
 
-![Monthly cost for five Gmail users: Nutshell $65 for sync and $210 with automated follow-up, Copper $115 and $495, folk $120 and $240, Salesflare $145 and $245, Omniscient $195 plus leads for both, Attio $180 and $416, Streak $245 and $345](/assets/blog/best-crm-for-gmail/five-people.svg)
+![Monthly cost for five Gmail users: Nutshell $65 for sync and $210 with automated follow-up, Copper $115 and $495, folk $120 and $240, Salesflare $145 and $245, Omniscient $195 for both, Attio $180 and $416, Streak $245 and $345](/assets/blog/best-crm-for-gmail/five-people.svg)
 
 Attio's $180 is Plus, where the team can read each other's emails. HubSpot and Clarify aren't in the chart, because both sync Gmail for free. Pipedrive isn't either, since we couldn't read its prices.
 

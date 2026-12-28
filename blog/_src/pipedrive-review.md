@@ -39,7 +39,7 @@ In this Pipedrive review, we'll look at:
 - Automations and sequences also start on Growth.
 - The board is only accurate when reps remember to move their cards.
 
-If you want a CRM that finds leads and updates deals from your calls, you can compare Pipedrive with Omniscient. Omniscient is an agentic CRM for the whole sales motion, which means it has a built-in AI agent that does tasks for you. It has no phone dialer, and its pipeline board starts on Pro at $59 a seat a month, billed yearly.
+If you want a CRM that finds leads and updates deals from your calls, you can compare Pipedrive with Omniscient. Omniscient is an agentic CRM for the whole sales motion, which means it has a built-in AI agent that does tasks for you. It has a pipeline board on every plan, from $39 a seat a month billed yearly. It has no phone dialer, and updates from calls start on Pro at $139.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
@@ -228,7 +228,7 @@ Otto is the agent built into Omniscient. You describe a good buyer, such as purc
 
 ### What it does after each call
 
-After a call, Otto writes the notes and suggests updates to the deal. For example, if the buyer asks for a new quote by Friday, it suggests that as the next step, with the buyer's own words next to it. The deal doesn't change until you accept.
+After a call, Otto on Pro writes the notes and suggests updates to the deal. For example, if the buyer asks for a new quote by Friday, it suggests that as the next step, with the buyer's own words next to it. The deal doesn't change until you accept.
 
 ```graphic
 kind: quote
@@ -240,7 +240,7 @@ set: Next step | Follow up next week | Send the quote for 40 units by Friday
 
 ### What it remembers
 
-Every email and meeting is saved in [Omniscience](/product/omniscience/), which is a shared memory that your team and AI agents read from. When a rep leaves, the next one can ask what was promised and see the exact words with their date.
+Every email and meeting is saved in [Omniscience](/product/omniscience/), which is a shared memory that your team and AI agents read from. When a rep leaves, the next one can ask Otto on Pro what was promised and see the exact words with their date.
 
 You'll find those words on the customer's record too. In the record below, the three ringed facts each have the line they came from.
 
@@ -248,17 +248,17 @@ You'll find those words on the customer's record too. In the record below, the t
 
 ### What it doesn't do
 
-Omniscient has no phone dialer and no bulk marketing email, so you'd need another tool for those. Deal reviews come with Enterprise. It's also a newer product, with a shorter track record.
+Omniscient has no phone dialer and no bulk marketing email, so you'd need another tool for those. Call notes and deal reviews start on Pro, while Pipedrive's Nova captures meeting notes on every plan. It's also a newer product, with a shorter track record.
 
-The pipeline board and forecast start on Pro, while Pipedrive has the board on every plan. If you've used Pipedrive, the board will look familiar:
+Like Pipedrive, Omniscient has the pipeline board on every plan, and the forecast starts on Pro. If you've used Pipedrive, the board will look familiar:
 
-![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on Pro and up")
+![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on every plan")
 
 ### What it costs
 
-[Omniscient's plans](/pricing/) are $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly, with the CRM's AI in every seat. For a team of four, that's $156, $236 or $516 a month. If your team works from a pipeline board, choose Pro.
+[Omniscient's plans](/pricing/) are $39 per seat a month on Email, $79 on Multichannel and $139 on Pro, billed yearly, and Enterprise has a custom price. For a team of four, that's $156, $316 or $556 a month. Email covers the pipeline board, email sync, lead finding and follow-up emails. Multichannel adds automatic LinkedIn messages, and Pro adds call notes and suggested deal updates.
 
-Every plan has a 14-day trial with no credit card. You can also import your data from Pipedrive, so you'll be testing Omniscient on deals you already know. To do that, go to Settings, then Imports, and connect it:
+You can try Pro free for 14 days with no credit card. You can also import your data from Pipedrive, so you'll be testing Omniscient on deals you already know. To do that, go to Settings, then Imports, and connect it:
 
 ![Omniscient's Imports page with Pipedrive picked, a Connect Pipedrive button and two finished imports below it](/assets/blog/product/import-pipedrive.webp "One click to connect Pipedrive")
 
@@ -282,7 +282,7 @@ A: Yes, every plan has some. The AI Sales Assistant answers questions about your
 Q: Is Pipedrive good for small businesses?
 A: Yes, if you sell through clear stages. The board is easy to read, contacts are unlimited, and every plan includes reports and mobile apps. Most small teams will want Growth, because on Lite someone has to log each email by hand.
 Q: What should teams use if they need more than a pipeline?
-A: We'd recommend Omniscient, an agentic CRM for the whole sales motion. Its agent, Otto, finds leads, writes up calls and suggests deal updates, from $39 a seat a month billed yearly. If you want a pipeline board as well, choose Pro at $59. Teams that mainly want sales and marketing together may prefer HubSpot.
+A: We'd recommend Omniscient, an agentic CRM for the whole sales motion. Its agent, Otto, finds leads, and every plan has a pipeline board, from $39 a seat a month billed yearly. If you want call notes and suggested deal updates as well, choose Pro at $139. Teams that mainly want sales and marketing together may prefer HubSpot.
 ```
 
 ```cta

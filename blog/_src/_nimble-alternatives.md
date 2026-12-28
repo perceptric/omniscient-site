@@ -94,12 +94,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 #### Cons
 
 - No newsletters and no phone dialer
-- Costs more per seat than Nimble, and leads are extra
+- Costs more per seat than Nimble
 
 #### Price and plans
 
-- **Basic:** $39 per seat a month billed yearly, plus $0.04 a lead
-- **Pro:** $69, plus $0.03 a lead, with call notes, meeting briefs and free seats for people who don't sell
+- **Email:** $39 per seat a month billed yearly, with 750 verified contacts a month
+- **Multichannel:** $79, with 1,000 contacts and LinkedIn messages sent for you
+- **Pro:** $139, with 1,500 contacts, call notes and meeting briefs
 - 14-day trial, no card
 
 ### 2. folk
@@ -357,7 +358,7 @@ It charges by how many emails you send, starting at 5,000 a month for $9.
 | Salesflare Growth | $116 | Multi-step emails |
 | **Nimble, seats only** | **$119.60** | |
 | Capsule Growth | $144 | One plan with everything in it |
-| Omniscient Basic | $156, plus leads | Newsletters |
+| Omniscient Email | $156 | Newsletters |
 | folk Premium | $192 | The lower price |
 | Copper Professional | $236 | Outlook, and 10,000 contacts |
 

@@ -53,7 +53,7 @@ When June comes, you can ask for "small hotels in Portugal and their marketing m
 
 ![Otto drafting a personal email to a past client](/assets/blog/product/otto-email-draft.webp "Written while you were color grading")
 
-**A studio of three pays:** [$117 a month on Basic](/pricing/), or $39 if one person does all the selling.
+**A studio of three pays:** [$117 a month on Email](/pricing/), or $39 if one person does all the selling.
 
 **You'll wish it:** had invoices and mood boards. It doesn't.
 

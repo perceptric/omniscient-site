@@ -4,7 +4,7 @@
   "claims": [
     {
       "id": "omniscient",
-      "claim": "Basic $39, Pro $69, Enterprise $339; leads $0.02 to $0.04; lead lists and outreach on Basic; notes and deal updates on Pro; free seats for non-sellers on Pro; 14-day trial with 300 leads",
+      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price; lead lists and outreach on Email; notes and deal updates on Pro; every person needs a seat; 14-day trial with 300 verified contacts",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing"
     },
@@ -94,7 +94,7 @@
     },
     {
       "id": "bills",
-      "claim": "4 people: Omniscient 4 x 39 = $156 plus 200 leads x $0.04 = $8, so $164; HubSpot 4 x 20 = $80 and 4 x 100 = $400; Less Annoying 4 x 15 = $60; Capsule 4 x 36 = $144 and 4 x 18 = $72; Nutshell 4 x 25 = $100; monday sells a pack of 5: 5 x 17 = $85; Freshsales 4 x 9 = $36; Copper 4 x 23 = $92 and 4 x 59 = $236; Salesflare 4 x 29 = $116; Salesforce 4 x 25 = $100; Close 4 x 35 = $140",
+      "claim": "4 people: Omniscient 4 x 39 = $156; HubSpot 4 x 20 = $80 and 4 x 100 = $400; Less Annoying 4 x 15 = $60; Capsule 4 x 36 = $144 and 4 x 18 = $72; Nutshell 4 x 25 = $100; monday sells a pack of 5: 5 x 17 = $85; Freshsales 4 x 9 = $36; Copper 4 x 23 = $92 and 4 x 59 = $236; Salesflare 4 x 29 = $116; Salesforce 4 x 25 = $100; Close 4 x 35 = $140",
       "status": "math",
       "evidence": "https://capsulecrm.com/pricing/"
     },

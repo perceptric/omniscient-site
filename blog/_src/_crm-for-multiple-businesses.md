@@ -60,13 +60,13 @@ Make one pipeline per business, and everyone understands on sight. Hiding one te
 
 ### 3. Omniscient
 
-[Omniscient](/) helps with the 60 shared customers. It reads the emails of all three businesses and shows the whole relationship. Before you call the packaging client, you'll see that the print shop owes him an answer. You can ask it in plain words: "Which print customers have never bought packaging?"
+[Omniscient](/) helps with the 60 shared customers. It reads the emails of all three businesses and shows the whole relationship. Before you call the packaging client, you'll see that the print shop owes him an answer. On Pro, you can ask it in plain words: "Which print customers have never bought packaging?"
 
 Use a field for the business and a pipeline for each. If you need walls between partners, set up separate accounts.
 
 ![Otto answering a question about deals across the pipeline](/assets/blog/product/otto-deals-this-week.webp "Three businesses, one Monday morning")
 
-**Together, seven people:** [$273 a month on Basic](/pricing/). On Pro, three sellers cost $207 and the other four look things up for free.
+**Together, seven people:** [$273 a month on Email](/pricing/), with one history per customer. Asking Otto questions needs Pro, at $973 for all seven.
 **Watch out:** no invoices. Each company keeps its own books anyway.
 
 ```try

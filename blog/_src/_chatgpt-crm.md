@@ -222,7 +222,7 @@ Many teams use both: the CRM records what happens, and ChatGPT helps them think 
 
 Connecting ChatGPT to your CRM takes a few minutes, and the first benefit is simple: you can ask about your deals in plain words and get an answer from live data. Start with read-only questions this week, then let it add notes once you trust the answers.
 
-If your CRM is mostly empty, ChatGPT won't have much to read. In that case, start with a CRM that fills itself in. [Omniscient](/) puts your emails and meetings on the right record, and [works inside ChatGPT, Claude and Cursor](/product/mcp/) on every plan, [from $39 a seat a month](/pricing/) billed yearly plus the leads you choose.
+If your CRM is mostly empty, ChatGPT won't have much to read. In that case, start with a CRM that fills itself in. [Omniscient](/) puts your emails and meetings on the right record, and [works inside ChatGPT, Claude and Cursor](/product/mcp/) on every plan, [from $39 a seat a month](/pricing/) billed yearly, with 750 verified contacts included.
 
 ```faq
 Q: Can ChatGPT connect to my CRM?

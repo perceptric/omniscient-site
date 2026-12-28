@@ -93,7 +93,7 @@ You can keep editors, agencies and direct clients in separate groups, and write 
 
 Honestly: if you have three clients and they're happy, you're too small for it. If one new client is worth $5,000 to you, a year pays for itself with the first.
 
-**A year costs:** [$468 on Basic](/pricing/), with leads at $0.04 each.
+**A year costs:** [$468 on Email](/pricing/), with 750 verified contacts a month.
 **Choose it if:** you want to pick your clients.
 
 ```try

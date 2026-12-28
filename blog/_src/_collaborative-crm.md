@@ -89,7 +89,7 @@ Zoho CRM | zoho.com | Portals for outside people | [See pricing](https://www.zoh
 
 ### 1. Omniscient: the timeline that fills itself
 
-The hardest part of a shared CRM is getting eleven people in operations to write in it. [Omniscient](/) gets around that by saving emails, meetings and WhatsApp Business chats on the right customer on its own. Each person picks what the team can see from their mailbox. On Pro and above, teammates who only need their email and meetings to feed the CRM don't cost a seat.
+The hardest part of a shared CRM is getting eleven people in operations to write in it. [Omniscient](/) gets around that by saving emails, meetings and WhatsApp Business chats on the right customer on its own. Each person picks what the team can see from their mailbox. Everyone who uses it needs a paid seat, so for eleven people in operations, work out who has to look things up before you add them all.
 
 It isn't a help desk. If customer service handles hundreds of requests a day with ticket numbers and response times, you'll want a support tool next to it.
 

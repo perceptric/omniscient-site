@@ -4,7 +4,7 @@
   "claims": [
     {
       "id": "omni-prices",
-      "claim": "Basic $39, Pro $69, Enterprise $339 a seat a month billed yearly; leads from $0.04 on Basic; 14-day trial with 300 leads, no card; Pro has free seats for teammates who don't sell; call notes, asking about customers and forecast start on Pro",
+      "claim": "Email $39, Multichannel $79, Pro $139 a seat a month billed yearly, Enterprise custom price; 750, 1,000 and 1,500 verified contacts a seat; 14-day trial of Pro with 300 contacts, no card; pipeline board on every plan; LinkedIn automation starts on Multichannel; call notes, asking about customers and forecast start on Pro",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/"
     },
@@ -256,7 +256,7 @@
     },
     {
       "id": "five",
-      "claim": "Five people a month: Clarify $40, Twenty $45, Day AI $60, monday Pro $140, Attio Plus $180, Freshsales Pro $195, Salesflare Pro $245, Omniscient Pro $345, Attio Pro $416, Close Growth $495, HubSpot Professional $500, Salesforce Pro Suite $500; $6,000 a year",
+      "claim": "Five people a month: Clarify $40, Twenty $45, Day AI $60, monday Pro $140, Attio Plus $180, Freshsales Pro $195, Salesflare Pro $245, Attio Pro $416, Close Growth $495, HubSpot Professional $500, Salesforce Pro Suite $500, Omniscient Pro $695 (Email $195); $695 x 12 = $8,340 a year",
       "status": "math",
       "evidence": "5x9=45; 5x28=140; 40+4x35=180; 5x39=195; 5x49=245; 5x69=345; 100+4x79=416; 5x99=495; 5x100=500; 500x12=6,000"
     },

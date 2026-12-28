@@ -73,9 +73,9 @@ kind: table
 Plan | A month | Next to folk Premium
 {folk.app} folk Premium | $192 | [= Same]
 {lessannoyingcrm.com} Less Annoying CRM | $60 before tax | [+ $132 less]
+{tryomniscient.com} Omniscient Email | $156 | [+ $36 less]
 {streak.com} Streak Pro | $196 | [~ $4 more]
 {copper.com} Copper Professional | $236 | [- $44 more]
-{tryomniscient.com} Omniscient Pro | $236 | [- $44 more]
 note: Billed yearly, except Less Annoying CRM, which has one monthly price
 ```
 
@@ -126,7 +126,7 @@ Once you're talking to them, every email and meeting goes into Omniscience, a sh
 
 ![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft from Otto. The rep edits it and presses send.")
 
-You can also hand the follow-ups to a workflow. It emails people from your own mailbox, adds LinkedIn steps with your team's message filled in, and stops when someone replies.
+You can also hand the follow-ups to a workflow. It emails people from your own mailbox and stops when someone replies. From Multichannel, the same workflow also sends LinkedIn connection requests and messages from your own account, in your team's words.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=folk-crm-alternatives&start=crm
@@ -136,25 +136,26 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Finds new people with work emails from a plain description](/product/find-leads/)
 - [Saves up to 10 people at a time from LinkedIn](/product/chrome-extension/)
-- [Runs email and LinkedIn steps in one workflow](/product/outreach/)
+- [Sends email and LinkedIn steps in one workflow, from Multichannel](/product/outreach/)
 - [Syncs email and calendar from Gmail and Outlook](/product/email-sync/)
-- [Writes call notes and suggests deal updates](/product/meetings/)
-- [Answers questions with the quote behind each fact](/product/ask-ai/)
+- [Writes call notes and suggests deal updates, on Pro](/product/meetings/)
+- [Answers questions with the quote behind each fact, on Pro](/product/ask-ai/)
 - [Tells you when a contact changes jobs](/product/clean-data/)
-- [Skills that keep every rep's work consistent](/product/skills/)
+- [Skills that keep every rep's work consistent, on Pro](/product/skills/)
 - [AI included in every seat](/pricing/)
 
 **Cons:**
 
-- The pipeline board and forecast start on Pro at $59. For four people, that's $236 a month billed annually, more than folk Premium.
-- LinkedIn messages are sent by hand. Your team's text is filled in, and you press Send on LinkedIn yourself.
+- Call notes and the forecast start on Pro at $139. For four people, that's $556 a month billed annually, much more than folk Premium at $192.
+- LinkedIn automation comes with Multichannel at $79, or as a $25 a month add-on for each LinkedIn account on Email.
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
-- 14-day free trial on every plan, no card needed
+- Email: [$39/seat/month billed annually](/pricing/)
+- Multichannel: $79/seat/month billed annually, with LinkedIn automation
+- Pro: $139/seat/month billed annually
+- Enterprise: Custom pricing
+- 14-day free trial of Pro, no card needed
 
 ### 2. HubSpot
 
@@ -650,7 +651,7 @@ A: They connect to Gmail or Outlook and your calendar, then match each email and
 Q: Why should a sales team use a folk CRM alternative?
 A: A sales team needs a place for deals as well as people, so everyone can see what's open and what it's worth. Less Annoying CRM does that for $15 a user, Pipedrive adds a forecast view on Growth, and Clarify lets the whole team in for one workspace price.
 Q: What features should a folk CRM alternative have?
-A: Look for email and calendar sync, LinkedIn capture, pipelines and email follow-ups. Also ask how far back the history goes, since you'll depend on it in year three. Omniscient keeps every email, meeting and note in one shared memory, answers questions with the quote behind each fact, and builds lead lists from a plain description.
+A: Look for email and calendar sync, LinkedIn capture, pipelines and email follow-ups. Also ask how far back the history goes, since you'll depend on it in year three. Omniscient keeps every email, meeting and note in one shared memory and builds lead lists from a plain description. On Pro, it also answers questions with the quote behind each fact.
 Q: Which tool should you choose if you need more than a relationship CRM?
 A: We'd recommend Omniscient, since it's one agentic CRM for the whole sales motion, from finding leads to closing deals. Teams that sell mostly by phone may prefer Close, and founders who only want to keep up with their own network may prefer Dex.
 ```

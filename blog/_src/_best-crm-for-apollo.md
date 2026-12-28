@@ -67,7 +67,7 @@ If your four people call as well as write, Close is where the work gets done. Cl
 
 Keep Apollo or Clay if you've built something clever in them. Clay in particular can do odd, wonderful research that we don't try to copy.
 
-**Price:** [$39 a seat, plus $0.04 a lead](/pricing/). A thousand leads cost $40.
+**Price:** [$39 a seat](/pricing/), with 750 verified contacts a month. Extra ones cost $0.04 each.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-apollo&start=crm
@@ -130,7 +130,7 @@ Salesforce | salesforce.com | Zapier | Not checked | [$25/user/month](https://ww
 
 ## Do you need all three tools?
 
-Add it up for four people. Apollo's Basic plan is [$49 a seat](https://www.apollo.io/pricing), so $196 a month. With Attio on Plus at $145, that's $341. Omniscient for four is $156 plus $40 for the thousand leads, so $196.
+Add it up for four people. Apollo's Basic plan is [$49 a seat](https://www.apollo.io/pricing), so $196 a month. With Attio on Plus at $145, that's $341. Omniscient for four is $156 on the Email plan, and the thousand leads fit inside the 3,000 verified contacts that come with it.
 
 That doesn't settle it. If your team knows Apollo's filters by heart, or your Clay table is a small work of art, keep them. If you bought them because "you need a tool for finding people", you may be paying twice for the same thing.
 

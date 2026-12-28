@@ -11,5 +11,5 @@
 {"id":"phone","claim":"Power dialing through the PhoneBurner integration","status":"supported","evidence":"https://www.nimble.com/whats-new/"},
 {"id":"folk","claim":"folk Standard $24, Premium $48 with sequences and deals, WhatsApp","status":"supported","evidence":"https://www.folk.app/pricing"},
 {"id":"dex","claim":"Dex Premium $12 a month yearly, reminders and job changes, no sales pipeline","status":"supported","evidence":"https://getdex.com/pricing and https://getdex.com"},
-{"id":"omni","claim":"Omniscient from $39 a seat plus leads, 14-day trial","status":"supported","evidence":"https://tryomniscient.com/pricing/"},
+{"id":"omni","claim":"Omniscient from $39 a seat, verified contacts included, 14-day trial","status":"supported","evidence":"https://tryomniscient.com/pricing/"},
 {"id":"example","claim":"A literary agency with three people and forty writers","status":"example","evidence":"Sample business"}]}

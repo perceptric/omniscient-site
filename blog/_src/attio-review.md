@@ -21,7 +21,7 @@ Most CRMs give you a fixed set of records for companies, contacts and deals. Att
 
 Most of that design work happens on Pro, because custom objects, sequences and call recording all start there. Attio also has a startup discount that takes most of the cost away in the first year, and we cover it in the pricing section.
 
-If you'd rather have a CRM that comes ready for sales, you can compare Attio with Omniscient. Omniscient is an agentic CRM for the whole sales motion, which means it has an AI agent that finds leads and suggests deal updates. Its pipeline board starts on Pro, at $59 a seat a month billed yearly.
+If you'd rather have a CRM that comes ready for sales, you can compare Attio with Omniscient. Omniscient is an agentic CRM for the whole sales motion, which means it has an AI agent that finds leads and suggests deal updates. Custom objects and the pipeline board are on every plan, from $39 a seat a month billed yearly, and call notes start on Pro at $139.
 
 Here's how the two compare at a glance:
 
@@ -175,7 +175,7 @@ On yearly billing, a team of 5 pays $180 a month on Plus, which is $40 for the f
 
 Here's what that team pays on every paid plan, with Omniscient's prices for comparison:
 
-![What a team of 5 users pays a month on yearly billing: Attio Plus $180, Attio Pro $416 and Attio Ultra $1,000; Omniscient Growth $195, Pro $295 and Enterprise $645](team-cost.svg "A team of 5 users, billed yearly")
+![What a team of 5 users pays a month on yearly billing: Attio Plus $180, Attio Pro $416 and Attio Ultra $1,000; Omniscient Email $195, Multichannel $395 and Pro $695](team-cost.svg "A team of 5 users, billed yearly")
 
 For a team of seven, Plus is $250 a month and Pro is $574, a difference of $324. Whether Pro is worth it depends on the features you need and how fast you're hiring:
 
@@ -266,13 +266,13 @@ We compare 13 options in detail, with prices for each one, in our roundup of [At
 
 Omniscient is an agentic CRM for the whole sales motion. In other words, it covers the work from finding a lead to closing the deal, and it comes with that work already set up.
 
-You can still shape it to fit your team. These are the fields on Companies, where the first five are standard and the team added the last four.
+You can still shape it to fit your team, with custom objects and fields on every plan. These are the fields on Companies, where the first five are standard and the team added the last four.
 
 ![The fields on the Companies object in Omniscient, some standard and some custom, such as Relationship, Health, ARR and Plan](/assets/blog/product/data-model.webp "The fields marked Custom are the ones this team added")
 
 ### Otto suggests updates after a call
 
-Otto is the built-in agent in Omniscient. It builds lead lists with work emails and writes up your calls, working from [skills](/product/skills/), which are set playbooks for jobs like researching an account.
+Otto is the built-in agent in Omniscient. It builds lead lists with work emails on every plan. On Pro, it also writes up your calls and works from [skills](/product/skills/), which are set playbooks for jobs like researching an account.
 
 After a call, Otto also suggests changes to the deal. The two ringed below are a new close date and a new next step. You press the check to accept a suggestion or the X to skip it, and nothing changes until you do.
 
@@ -286,9 +286,15 @@ After a call, Otto also suggests changes to the deal. The two ringed below are a
 
 ### What Omniscient costs, and its limits
 
-Omniscient has no phone dialer and no bulk marketing email. The pipeline board and forecast start on Pro, and deal reviews come with Enterprise. It also has a shorter track record than Attio.
+Omniscient has no phone dialer and no bulk marketing email. Call notes, the forecast and deal reviews start on Pro. It also has a shorter track record than Attio.
 
-[Omniscient's plans](/pricing/) cost $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly. For a team of seven, that's $273, $413 or $903 a month. Omniscient Pro costs less than Attio Pro at full price. However, if you get Attio's startup discount, Attio is the cheaper one in year one.
+[Omniscient's plans](/pricing/) cost $39 per seat a month on Email, $79 on Multichannel and $139 on Pro, billed yearly, and Enterprise has a custom price. For a team of seven, that's $273, $553 or $973 a month.
+
+Which one is cheaper depends on what you need from Attio Pro, which costs the same team $574:
+
+- **For custom objects and automatic email follow-ups, Omniscient is cheaper.** Both are on the Email plan at $273, along with lead finding.
+- **For call notes, Attio is cheaper.** Omniscient has them on Pro at $973, which also includes LinkedIn automation, a forecast and 1,500 verified contacts a seat each month.
+- **With Attio's startup discount, Attio is the cheapest in year one,** at about $115 a month.
 
 If you decide to switch, Omniscient's importer brings over your Attio companies, people, deals and notes. You start it from Settings, then Imports:
 
@@ -302,7 +308,7 @@ For a feature-by-feature comparison, see [Omniscient vs Attio](/blog/omniscient-
 
 Attio is a strong, modern CRM for teams that want to design their own system. When you budget for it, use the price of Pro, where custom objects, sequences and call recording begin. If you're a startup, check the discount program before you create a workspace.
 
-If no one on your team wants to do that design work, go with a CRM that has its sales jobs worked out already. [Omniscient](/) is the strongest option for teams that want one agentic CRM for the whole sales motion, with [lead finding](/product/find-leads/), [shared memory](/product/omniscience/) and [skills](/product/skills/) included from the start.
+If no one on your team wants to do that design work, go with a CRM that has its sales jobs worked out already. [Omniscient](/) is the strongest option for teams that want one agentic CRM for the whole sales motion, with [lead finding](/product/find-leads/) and a [shared memory](/product/omniscience/) from the start, and [skills](/product/skills/) for each sales job on Pro.
 
 The final decision depends on how your deals work. A good way to test both is to take your most unusual deal, set it up in each CRM, and see which one handles it better.
 
@@ -316,7 +322,7 @@ A: Yes. Attio has Ask Attio, custom agents, a web agent and Call Intelligence, w
 Q: What is Attio best for?
 A: Attio is best for teams whose sales process doesn't fit a standard CRM. From Pro, startups can add objects for partners, investors or products, and funds can track deal flow and portfolio companies. Developers get the API, webhooks, an MCP server and an App SDK on every plan, so they can connect it to what they've already built.
 Q: What should teams use if they need more than Attio's flexible data model?
-A: We'd recommend Omniscient, an agentic CRM for the whole sales motion. Its agent, Otto, finds leads, writes up calls and suggests deal updates, and AI is included in every seat from $39 a month billed yearly. Teams that want open source software they can host themselves may prefer Twenty.
+A: We'd recommend Omniscient, an agentic CRM for the whole sales motion. Its agent, Otto, finds leads and writes your outreach from $39 a seat a month billed yearly. Pro, at $139, adds call notes and suggested deal updates. Teams that want open source software they can host themselves may prefer Twenty.
 ```
 
 ```cta

@@ -135,7 +135,7 @@ Does someone on your team already look after servers?
 
 **Look at [Attio](/blog/attio-review/)** if you like the idea of shaping your own CRM and would rather not think about servers or credits. It costs more, and custom records start on its Pro plan.
 
-**Look at Omniscient, which is ours,** if the problem isn't where to put the data but where the next customer comes from. You describe the companies you want, it [finds the people](/product/find-leads/) and emails them from your own mailbox, and on the Pro plan it [suggests deal updates](/product/calls-email-intelligence/) with the sentence from the call or email that backs them up. It has [custom records](/product/data-model/) on every plan too. It isn't open source, you can't host it, and at $39 a seat it costs four times as much as Twenty Pro. For a crane company that gets its work from the same thirty contractors, Twenty is the better buy.
+**Look at Omniscient, which is ours,** if the problem isn't where to put the data but where the next customer comes from. You describe the companies you want, it [finds the people](/product/find-leads/) and emails them from your own mailbox, and on the Pro plan it [suggests deal updates](/product/calls-email-intelligence/) with the sentence from the call or email that backs them up. It has [custom records](/product/data-model/) on every plan too. It isn't open source, you can't host it, and at $39 a seat it costs four times as much as Twenty Pro. Our own Pro, with the deal updates, is $139. For a crane company that gets its work from the same thirty contractors, Twenty is the better buy.
 
 ## The verdict
 

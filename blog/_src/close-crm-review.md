@@ -24,7 +24,7 @@ Two things decide whether it's good value for you:
 - **The plan you need.** The Power Dialer, which works through a call list for you, starts on Growth at $99 a user a month billed yearly.
 - **The size of your team.** Everyone shares one plan. A team of five on Growth pays $495 a month before anyone makes a call.
 
-If your deals are won in meetings and by email, you can also consider Omniscient. Omniscient is an agentic CRM for the whole sales motion, which means its AI agent finds leads, writes up meetings and suggests deal updates. It isn't a good fit for phone sales, because it has no dialer.
+If your deals are won in meetings and by email, you can also consider Omniscient. Omniscient is an agentic CRM for the whole sales motion, which means its AI agent finds leads and, on the Pro plan, writes up meetings and suggests deal updates. It isn't a good fit for phone sales, because it has no dialer.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
@@ -156,7 +156,7 @@ Calls and texts aren't included in any plan. Each one is cheap, but they add up,
 
 On yearly billing, a team of 5 pays $175 a month on Essentials, $495 on Growth or $695 on Scale. Calls and texts come on top. Here's how those plan prices compare with Omniscient's:
 
-![What a team of 5 users pays a month on yearly billing: Close Essentials $175, Growth $495 and Scale $695, plus calling and SMS usage; Omniscient Growth $195, Pro $295 and Enterprise $645](team-cost.svg "A team of 5 users, billed yearly")
+![What a team of 5 users pays a month on yearly billing: Close Essentials $175, Growth $495 and Scale $695, plus calling and SMS usage; Omniscient Email $195, Multichannel $395 and Pro $695](team-cost.svg "A team of 5 users, billed yearly")
 
 To estimate the phone bill, start with how many calls your team makes. For example, if each of the five reps makes 25 calls a day, up to two minutes each, for 20 days a month, that's 2,500 calls. This is the bill on Growth, using [Close's US rates](https://close.com/rates/united-states):
 
@@ -214,7 +214,7 @@ Here are four CRMs to look at, depending on what you need:
 
 Close and Omniscient help at different points in a sale. Close is a calling CRM, so it's most useful once you have a list of people to call. Omniscient is an agentic CRM for the whole sales motion, so it starts earlier, with finding the people who belong on that list.
 
-If your team makes calls all day, stay with Close. Omniscient has no dialer and no bulk marketing email. The pipeline board and forecast start on Pro, deal reviews come with Enterprise, and it's a newer product with a shorter track record.
+If your team makes calls all day, stay with Close. Omniscient has no dialer and no bulk marketing email. Meeting notes, the forecast and deal reviews start on Pro, and it's a newer product with a shorter track record.
 
 Omniscient makes more sense for bigger deals, which often take several meetings. The next three sections show what it does at each stage.
 
@@ -226,7 +226,7 @@ You describe the buyer, and Otto, Omniscient's built-in agent, builds a lead lis
 
 ### After a video call: notes and deal updates
 
-Otto writes up the meeting from the call's transcript. The last section of these notes splits the next steps between the rep and the buyer:
+On Pro, Otto writes up the meeting from the call's transcript. The last section of these notes splits the next steps between the rep and the buyer:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a Google Meet call")
 
@@ -234,15 +234,17 @@ Otto can also suggest a new amount or next step for the deal, each with the buye
 
 ### Months later: finding what was promised
 
-Emails and meetings are kept in [Omniscience](/product/omniscience/), a shared memory that anyone on the team can ask. A new rep can ask, "What did we promise them on price?" and get the quote with its date. Here, a rep asks what a customer agreed to on the last call, and Otto also says what's still in the way of a signature:
+Emails and meetings are kept in [Omniscience](/product/omniscience/), a shared memory that anyone on the team can ask, also on Pro. A new rep can ask, "What did we promise them on price?" and get the quote with its date. Here, a rep asks what a customer agreed to on the last call, and Otto also says what's still in the way of a signature:
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Asking Otto what a customer agreed to")
 
-For each of these jobs, Otto follows [skills](/product/skills/), which are set playbooks that your team can add to.
+For each of these jobs, Otto on Pro follows [skills](/product/skills/), which are set playbooks that your team can add to.
 
 ### What Omniscient costs
 
-[Omniscient's plans](/pricing/) cost $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly, with the CRM's AI included. For five seats, that's $195, $295 or $645 a month.
+[Omniscient's plans](/pricing/) cost $39 per seat a month on Email, $79 on Multichannel and $139 on Pro, billed yearly, with the CRM's AI included. Enterprise has a custom price. For five seats, that's $195, $395 or $695 a month.
+
+Which one to compare with Close depends on what you need. Email has lead lists, the pipeline board and follow-ups that send themselves, and it costs five people $300 a month less than Close Growth. Multichannel adds LinkedIn messages sent from your own account. Pro adds the meeting notes and deal updates above, and it costs the same as Close Scale.
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=close-crm-review&start=crm)**
 
@@ -250,7 +252,7 @@ For each of these jobs, Otto follows [skills](/product/skills/), which are set p
 
 Close is a strong, focused CRM for teams that sell by phone. Start the trial on Growth, let your reps use the Power Dialer for a week, and add the phone bill to the plan price before you decide.
 
-If most of your bigger deals now come from meetings, a dialer won't help you find the next one. In that case, [Omniscient](/) is the strongest option for teams that want one agentic CRM for the whole sales motion. It covers [lead finding](/product/find-leads/), meetings and a [shared memory](/product/omniscience/), with [skills](/product/skills/) for each job.
+If most of your bigger deals now come from meetings, a dialer won't help you find the next one. In that case, [Omniscient](/) is the strongest option for teams that want one agentic CRM for the whole sales motion. It covers [lead finding](/product/find-leads/), meetings and a [shared memory](/product/omniscience/), with [skills](/product/skills/) for each job on Pro.
 
 If you're not sure which one fits, look at how your last five wins started. If most of them began with a phone call, try Close first. If they began with an email or a meeting, try Omniscient.
 
@@ -264,7 +266,7 @@ A: Growth. The Power Dialer calls through a list one lead after another, with vo
 Q: What AI features does Close CRM have?
 A: Every plan includes Chloe, an AI assistant that answers pipeline questions, preps calls and creates tasks, as well as an AI Notetaker for meetings. Growth adds AI Playbooks, Auto Updates and Lead Summaries. AI runs on monthly credits, from 500 on Solo to 2,000 per user on Scale.
 Q: What's a good CRM for teams that need more than calling tools?
-A: Omniscient is an agentic CRM for the whole sales motion, and it's the one we'd recommend. Otto, its agent, finds leads, writes up meetings and suggests deal updates, and AI comes in every seat from $39 a month billed yearly. If you mainly want sales and marketing together, HubSpot may suit you better.
+A: Omniscient is an agentic CRM for the whole sales motion, and it's the one we'd recommend. Otto, its agent, finds leads and drafts outreach from $39 a seat a month billed yearly. On Pro, at $139, it also writes up meetings and suggests deal updates. If you mainly want sales and marketing together, HubSpot may suit you better.
 ```
 
 ```cta

@@ -171,7 +171,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Finds shops that fit](/product/find-leads/)
 - [Drafts and follows up](/product/outreach/)
-- Notes from calls with buyers
+- Notes from calls with buyers, on Pro
 
 **Cons:**
 
@@ -181,12 +181,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn steps
+- Pro: $139/month, with 1,500 contacts and call notes
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Three people pay:** $117 a month on Basic, plus leads
+**Three people pay:** $117 a month on Email
 
 ### 6. Attio
 
@@ -281,7 +282,7 @@ Klaviyo by itself | klaviyo.com | Nothing to connect | From $20, by list size | 
 HubSpot | hubspot.com | Contacts, both ways | $60 | Serious wholesale
 Pipedrive | pipedrive.com | Trade sign-ups become deals | See Pipedrive's site | Trade shows
 Nutshell | nutshell.com | New shops join a list | $39 | Trade newsletter
-Omniscient | tryomniscient.com | Nothing directly | $117 plus leads | Finding shops
+Omniscient | tryomniscient.com | Nothing directly | $117 | Finding shops
 Attio | attio.com | New profiles become records | $0 | Many kinds of people
 Capsule | capsulecrm.com | New profiles become contacts | $54 | Calm and small
 Zoho CRM | zoho.com | By Zapier | $0 | Stock and invoices
@@ -310,7 +311,7 @@ Now nobody who bought one candle gets a sales call, and no shop with three branc
 
 If you only sell to shoppers, stay in Klaviyo. If you sell to shops as well, start free with Attio, or take Nutshell so that every new stockist lands on the trade newsletter by itself. HubSpot is the one to grow into.
 
-When you'd like more Priyas, [ask Omniscient to find some](/). The first 300 are free.
+When you'd like more Priyas, [ask Omniscient to find some](/). The first 300 are free with the trial.
 
 **Read more:** [the best CRMs for founders](/blog/best-crm-for-founders/), or [our list of AI CRMs](/blog/best-ai-crm/).
 
@@ -329,5 +330,5 @@ A: It's free for up to 250 active profiles and 500 emails a month. Email starts 
 ```
 
 ```cta
-Describe the shops you'd love to be in, and Otto finds the first 300 for free.
+Describe the shops you'd love to be in, and Otto finds the first 300 in your free trial.
 ```

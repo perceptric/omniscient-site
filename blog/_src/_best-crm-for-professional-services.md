@@ -37,7 +37,7 @@ Fills itself in: **yes.** Knows who knows whom: **yes.** Private things: **you c
 
 It won't manage projects, timesheets or bills. Keep your practice software for those.
 
-**Ten people pay:** [$390 a month on Basic, $690 on Pro](/pricing/). Colleagues who only look things up are free on Pro.
+**Ten people pay:** [$390 a month on Email, $1,390 on Pro](/pricing/). Email builds the history. Asking it questions, like the one about the building department, is on Pro, and so are call notes.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-professional-services&start=crm
@@ -113,7 +113,7 @@ Treat each tender as a deal with a deadline and Pipedrive will keep you honest a
 
 ```tools
 Tool | Domain | Best for | Fills itself in | Price for 10 people
-Omniscient | tryomniscient.com | Partners who don't type | Yes | [$390/month](/pricing/)
+Omniscient | tryomniscient.com | Partners who don't type | Yes | [$390/month on Email](/pricing/)
 Affinity | affinity.co | Firms living on introductions | Yes | [$20,000/year](https://www.affinity.co/pricing)
 Salesforce | salesforce.com | Large firms | With setup | [$250/month](https://www.salesforce.com/sales/pricing/)
 Dynamics 365 Sales | microsoft.com | Outlook firms | Partly | [$650/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)

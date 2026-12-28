@@ -10,7 +10,7 @@
     {"id": "search", "claim": "Plain-language search for a role at a company", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a525054"},
     {"id": "tools", "claim": "Unauthorized extensions and bots that copy data or act for you aren't permitted", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"},
     {"id": "salesnav", "claim": "Sales Navigator has alerts such as job changes and new content, more filters and a free trial", "status": "supported", "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans"},
-    {"id": "omniscient", "claim": "Emails and calls land on the deal, brief before meetings, job changes tracked after you save a person, never reads LinkedIn in the background", "status": "supported", "evidence": "https://tryomniscient.com/product/meetings/ , https://tryomniscient.com/product/find-leads/ and https://tryomniscient.com/product/email-sync/"},
+    {"id": "omniscient", "claim": "Emails and calls land on the deal, brief before meetings, job changes tracked after you save a person", "status": "supported", "evidence": "https://tryomniscient.com/product/meetings/ , https://tryomniscient.com/product/find-leads/ and https://tryomniscient.com/product/email-sync/"},
     {"id": "example", "claim": "Rob with 14 open deals, three months each, four people per deal, 60 buildings; day nineteen; five minutes; 14 x 2 minutes = 28 minutes; '2017' and '6 AM' in the sample lines", "status": "example", "evidence": "Sample seller"}
   ]
 }

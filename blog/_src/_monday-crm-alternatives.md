@@ -60,7 +60,7 @@ Less Annoying CRM | lessannoyingcrm.com | Contacts, tasks and pipelines at one p
 
 Say you run a translation agency. Five people touch sales, and you've got 2,300 contacts and deals in monday, so Basic is already out. You want follow-ups that send themselves, which puts you on monday's Pro plan: $140 a month, paid as $1,680 for the year.
 
-![Monthly cost for a team of five on the plan where email sequences or sales automation start: monday CRM Pro $140, Freshsales Pro $195, Omniscient Basic $195 plus leads, Nutshell Pro $210, Salesflare Pro $245, Attio Pro $416 and HubSpot Professional from $450](team-of-five.svg "Five seats on the plan where automated follow-ups start, billed yearly")
+![Monthly cost for a team of five on the plan where email sequences or sales automation start: monday CRM Pro $140, Freshsales Pro $195, Omniscient Email $195, Nutshell Pro $210, Salesflare Pro $245, Attio Pro $416 and HubSpot Professional from $450](team-of-five.svg "Five seats on the plan where automated follow-ups start, billed yearly")
 
 Well, look at that. monday is the cheapest bar in the chart. So if someone told you to leave to save money, they haven't done the sum. Leave because the work is awkward, or don't leave.
 
@@ -82,7 +82,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - Records stay current without a "please update the board" message on Fridays
 - Outreach and custom record types from the first plan
-- Free seats on Pro for colleagues who don't sell
+- 750 verified contacts a seat each month, included from the first plan
 
 #### Cons
 
@@ -92,7 +92,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 #### Pricing
 
-Basic $39 and Pro $69 a seat a month, billed yearly, plus leads from $0.04 each. You can start with one seat. Free for 14 days without a card.
+Email is $39 a seat a month, billed yearly. Multichannel, with LinkedIn messages sent for you, is $79. Pro, with the call notes, suggested updates and questions described above, is $139, so our five people would pay $695 for it. You can start with one seat. Free for 14 days without a card.
 
 ### 2. Pipedrive
 

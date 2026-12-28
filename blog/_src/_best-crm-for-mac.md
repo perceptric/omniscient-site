@@ -173,7 +173,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Finds new clients](/product/find-leads/)
 - Works with Gmail and Outlook accounts
-- [Answers questions](/product/ask-ai/) about your clients
+- [Answers questions](/product/ask-ai/) about your clients, on Pro
 
 **Cons:**
 
@@ -183,12 +183,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn
+- Pro: $139/month, with 1,500 contacts
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Two people pay:** $78 a month on Basic, plus leads
+**Two people pay:** $78 a month on Email, with 1,500 verified contacts included
 
 ### 6. Pipedrive
 
@@ -282,7 +283,7 @@ Attio | attio.com | Own app | $0 | Design lovers
 folk | folk.app | Own app | $48 | People you know
 Copper | copper.com | Panel in Gmail | $46 | Google studios
 HubSpot | hubspot.com | Browser or iPad app | $0 | Clients from your site
-Omniscient | tryomniscient.com | Browser | $78 plus leads | An empty calendar
+Omniscient | tryomniscient.com | Browser | $78 | An empty calendar
 Pipedrive | pipedrive.com | Browser or iPad app | See Pipedrive's site | Dragging cards
 Streak | streak.com | Inside Gmail | $98 | Never leaving Gmail
 Capsule | capsulecrm.com | Browser or phone app | $0 | Wanting less

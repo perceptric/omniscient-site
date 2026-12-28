@@ -214,7 +214,7 @@ Zoho isn't picky. It works with many phone providers, puts a call button on ever
 
 Omniscient has no dialer. It doesn't have a phone line. If that's what you came for, Close is up there, and we mean it.
 
-But most bad days on the phone start with a bad list. Wrong person, left last year, company of two. [Omniscient finds the right ones](/product/find-leads/), with mobile numbers if you want them (a mobile number costs 10 leads). It tells you why each is worth calling. And it writes the email that goes out after "just send me something", which is what they'll say.
+But most bad days on the phone start with a bad list. Wrong person, left last year, company of two. [Omniscient finds the right ones](/product/find-leads/), with mobile numbers if you want them (a mobile number uses 10 of your verified contacts, so one Email seat covers 75 a month). It tells you why each is worth calling. And it writes the email that goes out after "just send me something", which is what they'll say.
 
 ![A brief about a company and the person to talk to](/assets/blog/product/meeting-prep.webp "Thirty seconds of reading before you dial")
 
@@ -234,16 +234,17 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - Can't call
 - You need a phone tool as well
-- Mobile numbers use up leads faster
+- Mobile numbers use up contacts faster
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn steps
+- Pro: $139/month, with 1,500 contacts and call notes
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**One person pays:** $39 a month on Basic to build lists for everyone, plus leads
+**One person pays:** $39 a month on Email to build lists for everyone
 
 ## The 7 compared
 
@@ -255,7 +256,7 @@ HighLevel | gohighlevel.com | Calls and texts | $97 plus phone | Call, then text
 Pipedrive with Aircall | pipedrive.com | Power, in Aircall | $150 plus Pipedrive | A real phone system
 HubSpot | hubspot.com | Click to call | $60 | Warmer calls
 Zoho CRM | zoho.com | Your own provider | $0 plus phone | Phones you already have
-Omniscient | tryomniscient.com | None | $39 plus leads | Better lists
+Omniscient | tryomniscient.com | None | $39 for one person | Better lists
 ```
 
 ![Monthly price for three callers before call charges: Freshsales $27, Omniscient for one $39, HubSpot $60, HighLevel $97, Aircall $150, Close $297](/assets/blog/best-crm-for-cold-calling/three-callers.svg)
@@ -301,5 +302,5 @@ A: No. It finds people to call, gives you their details and writes the follow-up
 ```
 
 ```cta
-Bad list, bad day. Get 300 good names free.
+Bad list, bad day. Get 300 good names in the free trial.
 ```

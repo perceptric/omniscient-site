@@ -91,10 +91,10 @@ From there, a workflow emails them from your own mailbox and follows up until th
 
 Two plans make sense for a small business:
 
-- **Basic** has the lead lists, outreach, email sync and pipeline board. Five people pay $195 a month, plus the leads you choose.
-- **Pro** adds call notes, meeting briefs, follow-up drafts and deal updates. Five people pay $345 a month, plus leads.
+- **Email** has the lead lists, outreach, email sync and pipeline board. Five people pay $195 a month.
+- **Pro** adds call notes, meeting briefs, follow-up drafts and deal updates. Five people pay $695 a month.
 
-You choose how many leads to buy, 50 at a time. They cost $0.04 each on Basic, the team shares them, and unused ones stay in your account. People who don't sell, such as your bookkeeper, get a free seat on Pro.
+Each seat comes with verified contacts to write to: 750 a month on Email and 1,500 on Pro. If you need more, they cost 4 cents each on Email and 3 cents on Pro. Everyone who works in the CRM needs a seat, so count your bookkeeper only if they'll use it.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-crm-for-small-business&start=crm
@@ -106,20 +106,21 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - [Follows up by email from your own mailbox](/product/outreach/)
 - [Saves contacts and emails without typing](/product/email-sync/)
 - [Writes call notes and suggests deal updates, on Pro](/product/meetings/)
-- [Answers questions with the customer's own words](/product/ask-ai/)
+- [Answers questions with the customer's own words, on Pro](/product/ask-ai/)
 - [Connects to about 100 apps](/integrations/)
 
 **Cons:**
 
-- There is no free plan. After the 14-day trial, one person pays $39 a month on Basic, so HubSpot or Clarify is a better start with no budget.
+- There is no free plan. After the 14-day trial, one person pays $39 a month on Email, so HubSpot or Clarify is a better start with no budget.
 - It's built for selling to other businesses. A shop or a salon that takes bookings from the public needs a booking tool instead.
 
 **Pricing:**
 
-- Basic: [$39/seat/month billed annually](/pricing/) or $47 billed monthly, plus $0.04 a lead
-- Pro: $69/seat/month billed annually or $83 billed monthly, plus $0.03 a lead
-- Enterprise: $339/seat/month billed annually or $407 billed monthly, plus $0.02 a lead
-- 14-day free trial of Pro with 300 leads, no card needed
+- Email: [$39/seat/month billed annually](/pricing/) or $47 billed monthly, with 750 verified contacts a month
+- Multichannel: $79/seat/month billed annually or $95 billed monthly, with 1,000 contacts and LinkedIn messages sent for you
+- Pro: $139/seat/month billed annually or $167 billed monthly, with 1,500 contacts
+- Enterprise: custom price, talk to us
+- 14-day free trial of Pro with 300 verified contacts, no card needed
 
 ### 2. HubSpot
 
@@ -409,7 +410,7 @@ Streak | streak.com | - | CRM inside Gmail | $49/user/month
 
 The first price on a pricing page is often for a plan without the AI. The chart below uses the plan where the AI described above is included:
 
-![Monthly cost for five people on the plan with the AI, billed yearly: Clarify $40, monday CRM $85, Salesforce $125, Salesflare $145, Omniscient $195 plus leads, Freshsales $195, Nutshell $210 and Streak $245](/assets/blog/best-ai-crm-for-small-business/cost-for-five.svg)
+![Monthly cost for five people on the plan with the AI, billed yearly: Clarify $40, monday CRM $85, Salesforce $125, Salesflare $145, Omniscient $195, Freshsales $195, Nutshell $210 and Streak $245](/assets/blog/best-ai-crm-for-small-business/cost-for-five.svg)
 
 HubSpot, Bigin and Pipedrive aren't in the chart. HubSpot's assistant is in the free version, and the other two show their prices on their own sites.
 
@@ -451,7 +452,7 @@ Q: Is there a free AI CRM for small business?
 A: Yes. HubSpot's free CRM includes its AI assistant for up to two users and 1,000 contacts. Clarify's free plan has unlimited seats and 1,000 AI credits a month, which covers about 33 meeting summaries.
 
 Q: How much does an AI CRM cost for a small business?
-A: On the plans that include AI, five people pay from $40 a month with Clarify to $245 with Streak Pro, billed annually. Omniscient costs $195 a month for five on Basic, plus the leads you choose to buy.
+A: On the plans that include AI, five people pay from $40 a month with Clarify to $245 with Streak Pro, billed annually. Omniscient costs $195 a month for five on Email, with 3,750 verified contacts included. With call notes and deal updates, on Pro, it's $695.
 
 Q: Do I need technical skills to use an AI CRM?
 A: No. You connect a mailbox, import a spreadsheet and name your stages. Nutshell includes free onboarding and data migration if you'd like help with it.
@@ -461,5 +462,5 @@ A: Check three things before you connect a mailbox: who on your team can see the
 ```
 
 ```cta
-See who your next customers could be. Describe them to Otto and start with 300 free leads.
+See who your next customers could be. Describe them to Otto and start with 300 free contacts.
 ```

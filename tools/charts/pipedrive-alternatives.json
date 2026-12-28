@@ -107,7 +107,7 @@
   "file": "eight-people-2027.svg",
   "type": "bars",
   "svgTitle": "What eight people pay a month for automatic follow-up emails",
-  "desc": "Clarify Starter $40; monday CRM Pro $280; Freshsales Pro $312; Omniscient Basic $312; Nutshell Pro $336; Salesflare Pro $392; Streak Pro $392; Attio Pro $653; Close Growth $792; HubSpot Professional $800",
+  "desc": "Clarify Starter $40; monday CRM Pro $280; Freshsales Pro $312; Omniscient Email $312; Nutshell Pro $336; Salesflare Pro $392; Streak Pro $392; Attio Pro $653; Close Growth $792; HubSpot Professional $800",
   "label": "Eight people, a month",
   "title": "Follow-up emails that send themselves",
   "rows": [
@@ -130,7 +130,7 @@
     "display": "$312"
    },
    {
-    "label": "Omniscient Basic",
+    "label": "Omniscient Email",
     "logo": "tryomniscient.com",
     "value": 312,
     "display": "$312",
@@ -173,6 +173,6 @@
     "display": "$800"
    }
   ],
-  "foot": "monday CRM is ten seats. Omniscient is before leads, Close before calls and texts."
+  "foot": "monday CRM is ten seats. Close is before calls and texts."
  }
 ]

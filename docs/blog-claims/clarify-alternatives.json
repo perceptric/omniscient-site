@@ -10,7 +10,7 @@
   },
   {
    "id": "omniscient",
-   "claim": "Omniscient: Basic $39, Pro $69, Enterprise $339 a seat a month billed yearly ($47, $83, $407 monthly), leads from $0.04, 14-day trial with 300 leads and no card; pipeline board, outreach, past and new email sync, custom objects, workflows and MCP on every plan; call notes from Zoom, Meet and Teams transcripts, deal updates with quotes, forecast, asking about deals and free seats for teammates who don't sell on Pro; roles and field permissions and SSO on Enterprise; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn steps wait in To do; no dialer, no bulk newsletters",
+   "claim": "Omniscient: Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price, 14-day trial with 300 verified contacts and no card; pipeline board, outreach, past and new email sync, custom objects, workflows and MCP on every plan; call notes from Zoom, Meet and Teams transcripts, deal updates with quotes, forecast, and asking about deals on Pro; roles and field permissions and SSO on Enterprise; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn steps wait in To do or are sent from Multichannel; no dialer, no bulk newsletters",
    "status": "supported",
    "evidence": "https://tryomniscient.com/pricing/ and the product pages"
   },
@@ -94,9 +94,9 @@
   },
   {
    "id": "math",
-   "claim": "4 people x 12 meetings x 52 / 12 = 208 meetings, 6,240 credits, plus 1,500 emails = 7,740. Four seats: Omniscient $156 and $276; Attio Plus $145, Pro $337; Day AI $60 to $240; Close $140 and $396; Salesflare $116 and $196; folk $96 and $192; HubSpot $80 and $360; Twenty $36",
+   "claim": "4 people x 12 meetings x 52 / 12 = 208 meetings, 6,240 credits, plus 1,500 emails = 7,740. Four seats: Omniscient $156, $316 and $556; Attio Plus $145, Pro $337; Day AI $60 to $240; Close $140 and $396; Salesflare $116 and $196; folk $96 and $192; HubSpot $80 and $360; Twenty $36",
    "status": "math",
-   "evidence": "208x30=6,240; +1,500; 4x39, 4x69; 40+3x35; 100+3x79; 4x60; 4x35, 4x99; 4x29, 4x49; 4x24, 4x48; 4x20, 4x90; 4x9"
+   "evidence": "208x30=6,240; +1,500; 4x39, 4x79, 4x139; 40+3x35; 100+3x79; 4x60; 4x35, 4x99; 4x29, 4x49; 4x24, 4x48; 4x20, 4x90; 4x9"
   },
   {
    "id": "count",

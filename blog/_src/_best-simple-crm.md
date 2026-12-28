@@ -70,7 +70,7 @@ If you only want a list of names and phone numbers, it's more than you need. Les
 
 **What it leaves out:** a free plan, a phone dialer and project boards.
 
-**Pricing:** [from $39 a seat](/pricing/), plus the leads you choose. 14-day trial without a card.
+**Pricing:** [from $39 a seat](/pricing/) on Email, with 750 verified contacts a month for finding customers. Asking questions about any customer or deal is on Pro, at $139. 14-day trial without a card.
 
 **For Rosa:** good if she wants more event planners as customers. Too much if she has enough.
 
@@ -217,7 +217,7 @@ Clarify | clarify.ai | No seats to count | [$0 with 1,000 credits](https://www.c
 
 Here's what three people would pay on the first plan that isn't free:
 
-![Monthly cost for three people: Clarify $40, Less Annoying CRM $45, Capsule $54, Copper $69, folk $72, Salesflare $87, Nimble $90, Omniscient $117 plus leads, Streak $147](/assets/blog/best-simple-crm/three-people.svg)
+![Monthly cost for three people: Clarify $40, Less Annoying CRM $45, Capsule $54, Copper $69, folk $72, Salesflare $87, Nimble $90, Omniscient $117, Streak $147](/assets/blog/best-simple-crm/three-people.svg)
 
 ## The 20-minute test
 

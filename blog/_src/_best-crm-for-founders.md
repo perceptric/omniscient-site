@@ -93,10 +93,11 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Price for one:**
 
-- Basic: [$39/month billed yearly](/pricing/), or $47 monthly
-- Pro: $69/month billed yearly, or $83 monthly
-- Leads are extra: $0.04 each on Basic, $0.03 on Pro
-- 14-day trial with 300 leads, no card
+- Email: [$39/month billed yearly](/pricing/), or $47 monthly, with 750 verified contacts a month
+- Multichannel: $79/month billed yearly, or $95 monthly, with 1,000 contacts and LinkedIn messages
+- Pro: $139/month billed yearly, or $167 monthly, with 1,500 contacts
+- Extra contacts: $0.04 each, or $0.03 on Pro
+- 14-day trial of Pro with 300 verified contacts, no card
 
 ### 2. HubSpot
 
@@ -416,15 +417,15 @@ It doesn't replace a sales CRM. As a second tool, it's good: Dex Premium and Clo
 
 The cheapest plan is rarely the one you'll use. What you'll want soon is the second email, the one that goes out on Thursday if nobody replied to Monday's. So this is what one person pays for a plan that sends it.
 
-![What one person pays each month for follow-ups that send themselves: Clarify Free $0 with one campaign, Omniscient Basic $39, folk Premium $48, Salesflare Pro $49, Day AI Professional $60, Close Growth $99, Attio Pro $100 and HubSpot Professional from $100](one-seat-2027.svg)
+![What one person pays each month for follow-ups that send themselves: Clarify Free $0 with one campaign, Omniscient Email $39, folk Premium $48, Salesflare Pro $49, Day AI Professional $60, Close Growth $99, Attio Pro $100 and HubSpot Professional from $100](one-seat-2027.svg)
 
-HubSpot adds the $1,500 onboarding fee, and our own $39 is before leads. Clarify wins on price if one campaign is enough for you.
+HubSpot adds the $1,500 onboarding fee. Our own $39 includes 750 verified contacts a month. Clarify wins on price if one campaign is enough for you.
 
 And here's the full list, with the plan I'd actually put one founder on:
 
 ```tools
 Tool | Domain | Best for | Plan for one founder | Free option
-Omniscient | tryomniscient.com | Finding buyers and following up | [Basic, $39/month](/pricing/) | 14-day trial
+Omniscient | tryomniscient.com | Finding buyers and following up | [Email, $39/month](/pricing/) | 14-day trial
 HubSpot | hubspot.com | A free start | [Free, $0](https://www.hubspot.com/products/sales) | Yes, 2 users
 Attio | attio.com | Raising and selling | [Free, $0](https://attio.com/pricing) | Yes, 3 users
 folk | folk.app | Introductions | [Premium, $48/month](https://www.folk.app/pricing) | 14-day trial

@@ -116,7 +116,7 @@ Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motio
 
 You might have landed here because someone said "Affinity logs everything by itself" and you thought, I want that. Fair. You can have it without the fund part.
 
-[Omniscient](/) also builds its records from email, calendar and meetings, and suggests updates that a person accepts. It then does the jobs a sales team has: finding new companies, sending follow-ups, forecasting the quarter. You can keep a record of every person on a deal.
+[Omniscient](/) also builds its records from email, calendar and meetings, and suggests updates that a person accepts. It then does the jobs a sales team has: finding new companies, sending follow-ups and, on Pro, forecasting the quarter. You can keep a record of every person on a deal.
 
 ![A company list in Omniscient with owners, last contact and deal value filled in](/assets/blog/product/companies-list.webp "The company list in Omniscient, kept up from email and meetings")
 
