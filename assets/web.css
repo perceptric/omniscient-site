@@ -393,3 +393,4 @@ body.still .dm-spark,body.still .dm-w i{animation-play-state:paused}
 .core .lsw .st{gap:10px;align-items:center}.core .lsw .v{margin:0}
 .core .st .sw{position:relative;width:38px;height:22px;border-radius:99px;background:#d4d4d4;box-shadow:none;transition:background .15s}.sw:after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:transform .15s}.core .st .sw[aria-checked=true]{background:var(--ink)}.sw[aria-checked=true]:after{transform:translateX(16px)}
 .sw:before{content:"";position:absolute;inset:-11px -5px}.lk{transition:opacity .15s}.nolk .lk{opacity:.4}
+.core .ac{display:flex;align-items:center;gap:2px}.core [hidden]{display:none}.core .st .ac button{width:30px;height:30px}.core .st .ac output{min-width:24px;font-size:18px}

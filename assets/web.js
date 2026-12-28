@@ -205,15 +205,17 @@ function mount(root, signal) {
   // the contacts on each plan card: the plan's own are in the price, minus and plus move by the step on the button (hold to go faster), and the tip and the price show what more of them add
   $$("[data-packs] [data-plan]", root).forEach((card) => {
     const [y, m, cents, inc, has] = card.dataset.plan.split(",").map(Number), top = 25000, f = (x) => x.toLocaleString("en-US");
-    let n = inc, on = has, timer = 0;
+    let n = inc, on = has, acc = 1, timer = 0;
     const show = () => {
       const yearly = $('[data-bill="y"]', root)?.getAttribute("aria-pressed") !== "false", more = n - inc, usd = more * cents / 100;
       $("[data-leads]", card).textContent = f(n);
-      $("[data-tot]", card).textContent = "$" + f((yearly ? y : m) + usd + (on - has) * 25);
+      $("[data-tot]", card).textContent = "$" + f((yearly ? y : m) + usd + (on * acc - has) * 25);
       $("[data-xt]", card).textContent = yearly ? "Billed yearly" : "Billed monthly";
       $("[data-t1]", card).textContent = more ? `+${f(more)} for $${f(usd)}/mo` : `$${(cents / 100).toFixed(2)} per extra contact`;
       $("[data-li]", card).setAttribute("aria-checked", !!on); card.classList.toggle("nolk", !on);
-      $("[data-lp]", card).textContent = on && has ? "Included" : "+$25"; $("[data-lt]", card).textContent = on ? "Turn off to save $25/mo" : "1 account for $25/mo";
+      const add = acc - has; $("[data-lp]", card).hidden = !!on; $("[data-ac]", card).hidden = !on; $("[data-an]", card).textContent = acc;
+      $("[data-lt]", card).textContent = !on ? "$25/mo per account" : add ? (has ? "+" : "") + `${add} for $${add * 25}/mo` : "1 account included";
+      $$("[data-as]", card).forEach((b) => b.setAttribute("aria-disabled", b.dataset.as < 0 ? acc <= 1 : acc >= 20));
       $$("[data-step]", card).forEach((b) => b.setAttribute("aria-disabled", b.dataset.step < 0 ? n <= inc : n >= top));
     };
     const set = (x) => { n = Math.min(top, Math.max(inc, x)); show(); }, stop = () => { clearTimeout(timer); timer = 0; };
@@ -222,7 +224,8 @@ function mount(root, signal) {
       b.onpointerdown = () => { held = false; stop(); go(400); }; b.onpointerup = b.onpointerleave = b.onpointercancel = stop;
       b.onclick = () => { if (!held) set(n + by); held = false; };
     });
-    $("[data-li]", card).onclick = () => { on = on ? 0 : 1; show(); };
+    $("[data-li]", card).onclick = () => { on = on ? 0 : 1; acc = 1; show(); };
+    $$("[data-as]", card).forEach((b) => (b.onclick = () => { acc = Math.min(20, Math.max(1, acc + +b.dataset.as)); show(); }));
     signal?.addEventListener("abort", stop);
     $$("[data-bill]", root).forEach((b) => b.addEventListener("click", show, { signal })); show();
   });
