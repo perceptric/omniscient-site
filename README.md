@@ -257,6 +257,9 @@ Every image needs alt text, and every SVG a `<title>`.
   down. A post whose facts will be over 14 days old by then stays out until they're checked again (90 days for a post with
   no prices). Don't commit `blog/<slug>/` for a draft.
   - `node tools/blog-publish.mjs` shows what's due, what's coming up and what's missing.
+  - `node tools/blog-publish.mjs --check` fails when a post due in the next 48 hours can't go live. Every site build runs it,
+    so a post left out shows as a red run. After changing a price in a draft, change its claim log too: a figure that isn't
+    logged keeps the post out.
   - `node tools/blog-publish.mjs --catch-up` records the posts that went live in this repo. Run it now and then, and commit.
   - `https://tryomniscient.com/version.json` shows the last post the server put up and how many are waiting.
   - The daily writing run makes sure every post due in the next 48 hours says "ready", whichever writer it belongs to: when

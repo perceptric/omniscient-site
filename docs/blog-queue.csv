@@ -39,7 +39,7 @@ day,publish_on,publish_at,status,slug,type,title,target_keyword,links_to,notes,p
 41,2027-02-26,2027-02-26T10:07Z,queued,folk-crm-alternatives,refresh,13 Best folk CRM Alternatives in 2027,folk crm alternatives,/pricing/,"REFRESH live post: retitle to this folk-style title, re-check every price and rating today, update `updated`, keep the slug",,D
 42,2026-12-28,2026-12-28T15:32Z,queued,best-mcp-crm,best-of,9 Best MCP CRM Platforms in 2027,best mcp crm,/product/mcp/,N=9; title number must match tools written,,A
 43,2027-02-07,2027-02-07T02:38Z,queued,connect-claude-to-crm,how-to,How to Connect Claude to Your CRM? (2027),claude crm,/product/mcp/,,,A
-44,2026-12-28,2026-12-28T07:33Z,queued,chatgpt-crm,how-to,How to Use ChatGPT With Your CRM? (2027),chatgpt crm,/product/mcp/,,,A
+44,2026-12-28,2026-12-28T07:33Z,published,chatgpt-crm,how-to,How to Use ChatGPT With Your CRM? (2027),chatgpt crm,/product/mcp/,,https://tryomniscient.com/blog/chatgpt-crm/,A
 45,2027-02-08,2027-02-08T17:45Z,queued,crm-mcp-server,how-to,CRM MCP Servers: The Complete Guide (2027),crm mcp,/product/mcp/,,,D
 46,2027-02-09,2027-02-09T00:18Z,queued,hubspot-mcp,how-to,"HubSpot MCP: Features, Setup and Best Alternatives",hubspot mcp,/product/mcp/,,,D
 47,2027-02-08,2027-02-08T03:18Z,queued,attio-mcp,how-to,"Attio MCP: Features, Setup and Best Alternatives",attio mcp,/product/mcp/,,,D

@@ -1,6 +1,7 @@
 // The blog's timetable. Finished drafts go live at their time in docs/blog-queue.csv, and the server does that itself.
 //
 //   node tools/blog-publish.mjs                  what's due, what's coming up and which drafts are missing (changes nothing)
+//   node tools/blog-publish.mjs --check          fails when a post due in the next 48 hours can't go live (build-images.yml)
 //   node tools/blog-publish.mjs --releases DIR   run by Dockerfile on a copy, after --catch-up: writes one folder per post of the
 //                                                next 30 days, DIR/<unix time>-<slug>/, with the files that change when it goes
 //                                                live. deploy/serve.sh on the server copies each in at its time
@@ -70,6 +71,10 @@ const planned = queue.rows.filter((r) => r.status === "queued" && r.publish_at).
 const isDue = (r) => new Date(r.publish_at) <= now;
 const mode = process.argv[2] || "";
 
+const factsPass = (slug) => run("python3", [".claude/skills/blog-fact-check/scripts/check_claims.py", `blog/_src/_${slug}.md`, `docs/blog-claims/${slug}.json`]);
+// The same as waiting(), with the fact check that decides whether a site build takes the post.
+const blocked = (row) => waiting(row) || (factsPass(row.slug) ? "" : "the fact check fails (above): the site build leaves it out");
+
 // Turns drafts into live sources, marks their rows and builds the blog. Each is dated the day it goes live. One with a
 // problem is put back as it was and listed, so a bad post never holds up the rest. Returns the rows that are live.
 function goLive(rows, problems, build = buildAll) {
@@ -84,7 +89,7 @@ function goLive(rows, problems, build = buildAll) {
     const end = draft.indexOf("\n---", 3);
     if (!draft.startsWith("---\n") || end < 0) { problems.push(`${slug}: the draft has no frontmatter`); continue; }
     if (!new RegExp(`\\nslug:\\s*"?${slug}"?\\s*(\\n|$)`).test(draft.slice(0, end))) { problems.push(`${slug}: the draft needs "slug: ${slug}"`); continue; }
-    if (!run("python3", [".claude/skills/blog-fact-check/scripts/check_claims.py", `blog/_src/_${slug}.md`, `docs/blog-claims/${slug}.json`])) { problems.push(`${slug}: the fact check failed`); continue; }
+    if (!factsPass(slug)) { problems.push(`${slug}: the fact check failed`); continue; }
     // A refresh keeps the day it first went live.
     const first = live.match(/^published:\s*"?([\d-]{10})/m)?.[1] || live.match(/^updated:\s*"?([\d-]{10})/m)?.[1] || day;
     const front = draft.slice(0, end).replace(/\n(updated|published):.*/g, "");
@@ -136,8 +141,14 @@ if (mode === "--catch-up") {
   }
   console.log(`${count} posts packed for later, ${problems.length} left out.`);
   problems.forEach((p) => console.log(`  ! ${p}`));
+} else if (mode === "--check") {
+  const soon = planned.filter((r) => new Date(r.publish_at) - now < 48 * 36e5);
+  const bad = soon.map((r) => [r, blocked(r)]).filter(([, why]) => why);
+  for (const [r, why] of bad) console.log(`${process.env.GITHUB_ACTIONS ? "::error::" : "  ! "}${r.slug} won't go live at ${r.publish_at}: ${why}`);
+  console.log(`${soon.length - bad.length} of ${soon.length} posts due in the next 48 hours can go live.`);
+  if (bad.length) process.exitCode = 1;
 } else {
-  const line = (r) => `  ${r.publish_at}  ${r.slug} (${r.type})  ${waiting(r) || (isDue(r) ? "live, not recorded here yet (--catch-up)" : "ready")}`;
+  const line = (r) => `  ${r.publish_at}  ${r.slug} (${r.type})  ${blocked(r) || (isDue(r) ? "live, not recorded here yet (--catch-up)" : "ready")}`;
   const due = planned.filter(isDue);
   console.log(`Due (${due.length}):`);
   due.forEach((r) => console.log(line(r)));

@@ -5,8 +5,9 @@ target_keyword: "chatgpt crm"
 meta_description: "Connect ChatGPT to HubSpot, Attio, Pipedrive, Close, folk or Omniscient. Follow the setup steps for each CRM, then copy 10 prompts for deals, calls and data."
 type: how-to
 topic: crm
-updated: 2026-12-27
 summary: "How to connect ChatGPT to six popular CRMs, 10 prompts to copy, and the settings that keep your customer data safe."
+published: 2026-12-28
+updated: 2026-12-28
 ---
 
 # How to Use ChatGPT With Your CRM? (2027)
