@@ -381,3 +381,12 @@ body.still .dm-spark,body.still .dm-w i{animation-play-state:paused}
 .bill+.plans{margin-top:20px}
 .core li>.v,.core li>.st{flex:none}.core li>span:nth-child(2):not(.lgs){flex:1;min-width:0}.core .st button{flex:none}
 @media(max-width:1100px){.core .st{gap:4px}.core .st output{min-width:56px}}
+.ent{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px 48px;margin-top:14px;padding:30px;border-radius:var(--r);box-shadow:var(--card);text-align:left}
+.ent h3{font-size:20px}.ent .cost{margin:22px 0 18px}.ent .cost b{font-size:34px;letter-spacing:-.04em}.ent .inc{font-weight:500;color:var(--ink)}
+.ent ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px;margin-top:16px}.ent li{display:flex;gap:10px}.ent li .i{flex:none;margin-top:4px}.ent li b{display:block;font-weight:500}.ent li small{display:block;font-size:15px}
+.cx.c4 tr>:first-child:not([colspan]){width:36%}
+@media(max-width:860px){.ent{grid-template-columns:minmax(0,1fr);padding:22px}}
+@media(max-width:700px){.ent ul{grid-template-columns:minmax(0,1fr)}.cx.c4 tr:not(.gr)>:first-child:not([colspan]){width:auto}.cx.c4 thead span{font-size:13px;letter-spacing:-.03em}.cx.c4 tbody td{font-size:14px}}
+.plans.p4 .for{min-height:0}
+.cx.c4 tbody td:nth-child(4){background:none}.cx.c4 thead th:nth-child(4) a{background:none;color:var(--ink)}.cx.c4 thead th:nth-child(3) a{background:var(--ink);color:#fff}
+@media(min-width:701px){.cx.c4 tbody td:nth-child(3){background:#f7f7f7}}

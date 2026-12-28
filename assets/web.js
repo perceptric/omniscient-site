@@ -202,7 +202,7 @@ function mount(root, signal) {
   $$("[data-bill]", root).forEach((b) => (b.onclick = () => { $$("[data-bill]", root).forEach((x) => x.setAttribute("aria-pressed", x === b)); $$("[data-y]", root).forEach((p) => (p.textContent = p.dataset[b.dataset.bill])); }));
   // a plan's tips: Escape closes the open one until the pointer or focus leaves it
   $$(".tp", root).forEach((l) => { l.onkeydown = (e) => e.key === "Escape" && l.classList.add("off"); l.onmouseleave = l.onfocusout = () => l.classList.remove("off"); });
-  // the contacts on each plan card: the plan's own are in the price, minus and plus move by 500 (hold to go faster), and the tip and the price show what more of them add
+  // the contacts on each plan card: the plan's own are in the price, minus and plus move by the step on the button (hold to go faster), and the tip and the price show what more of them add
   $$("[data-packs] [data-plan]", root).forEach((card) => {
     const [y, m, cents, inc] = card.dataset.plan.split(",").map(Number), top = 25000, f = (x) => x.toLocaleString("en-US");
     let n = inc, timer = 0;
