@@ -373,10 +373,10 @@ body.still .dm-spark,body.still .dm-w i{animation-play-state:paused}
 @media(prefers-reduced-motion:reduce){*,*:after,*:before{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 /* plan cards: what every plan has, with the numbers on the right, then what this one adds */
 .plans.p4 .cost{margin-bottom:8px}.plans .cost span{font-size:16px}.plans .xt{margin-bottom:18px;font-size:15px;font-variant-numeric:tabular-nums}
-.plans .core{gap:0;margin-top:20px;border-block:1px solid var(--line)}.plans .core li{align-items:center;min-height:46px;padding:8px 0}.plans .core li+li{border-top:1px solid var(--line)}
+.plans .core{gap:0;margin-top:26px;border-block:1px solid var(--line)}.plans .core li{align-items:center;min-height:46px;padding:8px 0}.plans .core li+li{border-top:1px solid var(--line)}
 .core li>.i,.core .lgs{margin:0}.core .v{display:flex;margin-left:auto;font-weight:500;white-space:nowrap}.core .v .i{margin:0}
-.core .ld{min-height:60px}.core .ld>span:nth-child(2){font-weight:500}.core .st{margin-left:auto}.core .st output{min-width:62px;font-size:20px;letter-spacing:-.03em;text-align:center;font-variant-numeric:tabular-nums}.core .st button{width:34px;height:34px}
-.ld .tip{top:calc(100% + 2px);bottom:auto}.ld .tip b,.ld .tip span{display:block}.ld .tip b{font-weight:500}
+.core .ld{min-height:60px}.core .ld>span:nth-child(2){font-weight:500}.core .st{gap:4px;margin-left:auto}.core .st output{min-width:62px;font-size:20px;letter-spacing:-.03em;text-align:center;font-variant-numeric:tabular-nums}.core .st button{width:34px;height:34px}
+.plans .tip{right:auto;bottom:calc(100% - 4px);width:max-content;max-width:100%;padding:5px 10px;border-radius:8px;background:#fff;color:var(--ink);box-shadow:0 0 0 1px rgba(0,0,0,.1),0 4px 12px rgba(0,0,0,.1);font-size:14px;line-height:1.35}.plans .ld .tip{left:auto;right:0;bottom:calc(100% - 6px);font-variant-numeric:tabular-nums}
 .plans p.inc{margin-top:22px;font-weight:500;color:var(--ink)}.plans .more{margin-top:14px}
 .bill+.plans{margin-top:20px}
 .core li>.v,.core li>.st{flex:none}.core li>span:nth-child(2):not(.lgs){flex:1;min-width:0}.core .st button{flex:none}

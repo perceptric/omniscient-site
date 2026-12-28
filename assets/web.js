@@ -202,7 +202,7 @@ function mount(root, signal) {
   $$("[data-bill]", root).forEach((b) => (b.onclick = () => { $$("[data-bill]", root).forEach((x) => x.setAttribute("aria-pressed", x === b)); $$("[data-y]", root).forEach((p) => (p.textContent = p.dataset[b.dataset.bill])); }));
   // a plan's tips: Escape closes the open one until the pointer or focus leaves it
   $$(".tp", root).forEach((l) => { l.onkeydown = (e) => e.key === "Escape" && l.classList.add("off"); l.onmouseleave = l.onfocusout = () => l.classList.remove("off"); });
-  // the leads on each plan card: the plan's own come with it, minus and plus move by 500 (hold to go faster), and the tip and the price show what the extra ones add
+  // the contacts on each plan card: the plan's own are in the price, minus and plus move by 500 (hold to go faster), and the tip and the price show what more of them add
   $$("[data-packs] [data-plan]", root).forEach((card) => {
     const [y, m, cents, inc] = card.dataset.plan.split(",").map(Number), top = 25000, f = (x) => x.toLocaleString("en-US");
     let n = inc, timer = 0;
@@ -210,9 +210,8 @@ function mount(root, signal) {
       const yearly = $('[data-bill="y"]', root)?.getAttribute("aria-pressed") !== "false", more = n - inc, usd = more * cents / 100;
       $("[data-leads]", card).textContent = f(n);
       $("[data-tot]", card).textContent = "$" + f((yearly ? y : m) + usd);
-      $("[data-xt]", card).textContent = more ? `Includes $${f(usd)} for ${f(more)} extra leads` : (yearly ? "Billed yearly" : "Billed monthly");
-      $("[data-t1]", card).textContent = more ? `${f(more)} extra leads: +$${f(usd)} a month` : `${f(inc)} leads included`;
-      $("[data-t2]", card).textContent = more ? `${f(inc)} come with the plan. Extra leads are ${cents} cents each.` : `Extra leads are ${cents} cents each. Press + to add 500 for $${cents * 5} a month.`;
+      $("[data-xt]", card).textContent = yearly ? "Billed yearly" : "Billed monthly";
+      $("[data-t1]", card).textContent = more ? `+${f(more)} for $${f(usd)}/mo` : `$${(cents / 100).toFixed(2)} per extra contact`;
       $$("[data-step]", card).forEach((b) => b.setAttribute("aria-disabled", b.dataset.step < 0 ? n <= inc : n >= top));
     };
     const set = (x) => { n = Math.min(top, Math.max(inc, x)); show(); }, stop = () => { clearTimeout(timer); timer = 0; };
