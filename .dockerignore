@@ -1,14 +1,3 @@
-# Files the site never serves stay out of the image (Caddyfile refuses them too).
+# Not needed to build the image. The Dockerfile leaves docs, tools, partials and blog sources out of the finished site.
 .git
 .github
-.htaccess
-.dockerignore
-docs
-tools
-partials
-blog/_src
-**/*.shot.html
-README.md
-Dockerfile
-fly.toml
-deploy

@@ -8,17 +8,13 @@
 # To deploy by hand: Actions, Build images, Run workflow (or: gh workflow run build-images.yml).
 name: Build images
 
-# Blog drafts don't start a build: writers push them all day, and each push would cancel the build before it. A post
-# goes live through publish-blog.yml, which starts this workflow by hand. A push that only changes files listed here
-# goes live with the next build.
+# Blog posts don't wait for this workflow: each build packs the next 30 days of finished posts, and the server puts each
+# one up at its time (deploy/serve.sh). A build is only needed to bring it new or changed drafts, so pushes of drafts
+# start one too. One build runs at a time and the newest push waits its turn, so a busy day can't cancel them all.
 on:
   push:
     branches: [main]
     paths-ignore:
-      - 'blog/_src/**'
-      - 'assets/blog/**'
-      - 'docs/**'
-      - 'tools/charts/**'
       - '.claude/**'
       - 'README.md'
   workflow_dispatch:
@@ -29,7 +25,7 @@ permissions:
 
 concurrency:
   group: build-images-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -42,6 +38,24 @@ jobs:
           registry: ghcr.io
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          load: true
+          build-args: |
+            GIT_COMMIT=${{ github.sha }}
+          tags: site:test
+          cache-from: type=gha,scope=omniscient-site
+      - name: Try the image before the server can get it
+        run: |
+          docker run -d --name site --memory 128m -p 8080:8080 site:test
+          docker exec site sh -c 'mkdir -p /releases/1-timer-test/blog/timer-test && echo works > /releases/1-timer-test/blog/timer-test/index.html'
+          sleep 30
+          docker logs site 2>&1 | grep 'blog:' || true
+          for page in / /blog/ /blog/best-ai-crm/ /pricing/ /sitemap.xml /assets/blog.css /assets/blog/best-ai-crm/og.png; do curl -fsS -o /dev/null "http://localhost:8080$page"; done
+          curl -fsS http://localhost:8080/blog/timer-test/ | grep works
+          curl -fsS http://localhost:8080/version.json | grep "$GITHUB_SHA"
+          docker exec site ls /releases | head -5
       - uses: docker/build-push-action@v6
         with:
           context: .

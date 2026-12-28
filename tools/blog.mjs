@@ -1270,7 +1270,10 @@ function catalog() {
     try {
       const p = meta(file);
       const words = plain(p.body.replace(/^(`{3,}|~{3,})[\s\S]*?^\1/gm, " ")).split(/\s+/).filter(Boolean).length;
-      p.readMinutes = p.readMinutes || Math.max(1, Math.round(words / 230));
+      // A built page already shows its reading time: use the same number, so every build order gives the same cards.
+      const page = join(root, "blog", p.slug, "index.html");
+      const shown = !p.readMinutes && !p.draft && existsSync(page) ? readFileSync(page, "utf8").match(/(\d+) min read/)?.[1] : 0;
+      p.readMinutes = p.readMinutes || Number(shown) || Math.max(1, Math.round(words / 230));
       out.push(p);
     } catch { /* reported by the build */ }
   }
