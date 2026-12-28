@@ -37,7 +37,7 @@ day,publish_on,publish_at,status,slug,type,title,target_keyword,links_to,notes,p
 36,2026-12-25,,published,close-crm-pricing,pricing,Close CRM Pricing: Plans and Costs Explained (2027),close crm pricing,/pricing/,,https://tryomniscient.com/blog/close-crm-pricing/,
 37,2026-12-26,,published,copper-crm-pricing,pricing,Copper CRM Pricing: Plans and Costs Explained (2027),copper crm pricing,/pricing/,,https://tryomniscient.com/blog/copper-crm-pricing/,
 41,2027-02-26,2027-02-26T10:07Z,queued,folk-crm-alternatives,refresh,13 Best folk CRM Alternatives in 2027,folk crm alternatives,/pricing/,"REFRESH live post: retitle to this folk-style title, re-check every price and rating today, update `updated`, keep the slug",,D
-42,2026-12-28,2026-12-28T15:32Z,queued,best-mcp-crm,best-of,9 Best MCP CRM Platforms in 2027,best mcp crm,/product/mcp/,N=9; title number must match tools written,,A
+42,2026-12-28,2026-12-28T15:32Z,published,best-mcp-crm,best-of,9 Best MCP CRM Platforms in 2027,best mcp crm,/product/mcp/,N=9; title number must match tools written,https://tryomniscient.com/blog/best-mcp-crm/,A
 43,2027-02-07,2027-02-07T02:38Z,queued,connect-claude-to-crm,how-to,How to Connect Claude to Your CRM? (2027),claude crm,/product/mcp/,,,A
 44,2026-12-28,2026-12-28T07:33Z,published,chatgpt-crm,how-to,How to Use ChatGPT With Your CRM? (2027),chatgpt crm,/product/mcp/,,https://tryomniscient.com/blog/chatgpt-crm/,A
 45,2027-02-08,2027-02-08T17:45Z,queued,crm-mcp-server,how-to,CRM MCP Servers: The Complete Guide (2027),crm mcp,/product/mcp/,,,D
@@ -62,7 +62,7 @@ day,publish_on,publish_at,status,slug,type,title,target_keyword,links_to,notes,p
 65,2027-02-14,2027-02-14T00:38Z,queued,ai-call-coaching,how-to,AI Call Coaching for Sales Teams: A Practical Guide,ai call coaching,/pricing/,,,D
 66,2027-02-16,2027-02-16T07:08Z,queued,ai-crm-dashboards,how-to,AI CRM Dashboards: How to Build Reports by Asking,crm dashboards ai,/pricing/,,,D
 67,2027-02-28,2027-02-28T12:37Z,queued,crm-with-automatic-data-entry,refresh,13 Best CRMs With Automatic Data Entry in 2027,crm with automatic data entry,/pricing/,"REFRESH live post: retitle to this folk-style title, re-check every price and rating today, update `updated`, keep the slug",,D
-68,2026-12-28,2026-12-28T13:23Z,queued,best-ai-crm-for-small-business,best-of,11 Best AI CRMs for Small Business in 2027,best ai crm for small business,/pricing/,N=11; title number must match tools written,,A
+68,2026-12-28,2026-12-28T13:23Z,published,best-ai-crm-for-small-business,best-of,11 Best AI CRMs for Small Business in 2027,best ai crm for small business,/pricing/,N=11; title number must match tools written,https://tryomniscient.com/blog/best-ai-crm-for-small-business/,A
 69,2027-02-15,2027-02-15T04:07Z,queued,crm-ai-agents,how-to,CRM AI Agents: Definition and Best Tools (2027),crm ai agents,/product/skills/,,,D
 71,2026-12-29,2026-12-29T05:40Z,queued,best-crm-for-gmail,best-of,11 Best CRMs for Gmail Users (2027),crm for gmail,/product/email-sync/,N=11; title number must match tools written,,A
 72,2026-12-31,2026-12-31T08:14Z,queued,best-crm-for-outlook,best-of,11 Best CRMs for Outlook Users (2027),crm for outlook,/product/email-sync/,N=11; title number must match tools written,,A
@@ -110,7 +110,7 @@ day,publish_on,publish_at,status,slug,type,title,target_keyword,links_to,notes,p
 114,2027-01-03,2027-01-03T08:36Z,queued,best-crm-for-marketing-teams,best-of,9 Best CRMs for Marketing Teams in 2027,crm for marketing,/for/marketing/,N=9; title number must match tools written,,A
 115,2027-01-04,2027-01-04T21:45Z,queued,best-crm-for-wholesale,best-of,9 Best CRMs for Wholesale Brands in 2027,crm for wholesale,/for/sales/,N=9; title number must match tools written,,A
 116,2026-12-29,2026-12-29T08:01Z,queued,best-free-crm,best-of,11 Best Free CRMs in 2027,free crm,/pricing/,N=11; title number must match tools written,,A
-117,2026-12-28,2026-12-28T16:50Z,queued,best-crm-software,best-of,15 Best CRM Software in 2027,best crm software,/pricing/,N=15; title number must match tools written,,A
+117,2026-12-28,2026-12-28T16:50Z,published,best-crm-software,best-of,15 Best CRM Software in 2027,best crm software,/pricing/,N=15; title number must match tools written,https://tryomniscient.com/blog/best-crm-software/,A
 118,2026-12-30,2026-12-30T15:29Z,queued,best-simple-crm,best-of,11 Best Simple CRMs in 2027,simple crm,/pricing/,N=11; title number must match tools written,,A
 119,2027-01-04,,backlog,best-ai-crm-for-agencies,best-of,11 Best AI CRMs for Agencies (2027),ai crm for agencies,/for/agencies/,Merged into best-crm-for-agencies: the two lists would be nearly the same. N=11; title number must match tools written,,A
 120,2027-01-04,2027-01-04T02:58Z,queued,best-ai-crm-for-founders,best-of,11 Best AI CRMs for Founders (2027),ai crm for founders,/for/founders/,N=11; title number must match tools written,,A
@@ -405,7 +405,7 @@ day,publish_on,publish_at,status,slug,type,title,target_keyword,links_to,notes,p
 720,2027-02-06,2027-02-06T17:43Z,queued,what-is-relationship-selling,how-to,What Is Relationship Selling? Definition and Examples,relationship selling,/product/ask-otto/,TOFU. Title is a draft.,,C
 721,2027-02-17,2027-02-17T07:42Z,queued,how-to-ask-for-referrals,how-to,How to Ask for Referrals: Steps and Templates,how to ask for referrals,/product/ask-otto/,TOFU. Title is a draft.,,C
 724,2027-01-19,2027-01-19T16:44Z,queued,what-is-pipeline-coverage,how-to,What Is Pipeline Coverage? Formula and Examples,pipeline coverage,/product/ask-otto/,TOFU. Title is a draft.,,C
-725,2026-12-28,2026-12-28T19:24Z,queued,what-is-a-sales-pipeline,how-to,"What Is a Sales Pipeline? Stages, Examples and How to Build One",sales pipeline,/product/ask-otto/,TOFU. Title is a draft.,,C
+725,2026-12-28,2026-12-28T19:24Z,published,what-is-a-sales-pipeline,how-to,"What Is a Sales Pipeline? Stages, Examples and How to Build One",sales pipeline,/product/ask-otto/,TOFU. Title is a draft.,https://tryomniscient.com/blog/what-is-a-sales-pipeline/,C
 726,2026-12-30,2026-12-30T12:26Z,queued,what-is-sales-prospecting,how-to,What Is Sales Prospecting? Methods and Examples,sales prospecting,/product/ask-otto/,TOFU. Title is a draft.,,C
 727,2027-01-03,2027-01-03T19:56Z,queued,what-is-b2b-sales,how-to,"What Is B2B Sales? Definition, Process and Examples",b2b sales,/product/ask-otto/,TOFU. Title is a draft.,,C
 728,2027-01-04,2027-01-04T16:09Z,queued,how-to-build-a-sales-cadence,how-to,How to Build a Sales Cadence: Steps and Examples,sales cadence,/product/ask-otto/,TOFU. Title is a draft.,,C

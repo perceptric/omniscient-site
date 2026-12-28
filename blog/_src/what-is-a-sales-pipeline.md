@@ -5,8 +5,9 @@ target_keyword: "sales pipeline"
 meta_description: "A sales pipeline shows every open deal and the step it's on. Learn the usual stages, see a worked example with real sums, and build your own in an afternoon."
 type: how-to
 topic: crm
-updated: 2026-12-27
 summary: "What a sales pipeline is, the stages most teams use, and how to build your first one in an afternoon."
+published: 2026-12-28
+updated: 2026-12-28
 ---
 
 # What Is a Sales Pipeline? Stages, Examples and How to Build One
