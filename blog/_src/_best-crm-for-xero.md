@@ -225,7 +225,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Finds more of your best kind of customer](/product/find-leads/)
 - Writes and follows up
-- [Otto](/product/ask-ai/) answers questions about anyone
+- [Otto](/product/ask-ai/) answers questions about anyone, on Pro
 
 **Cons:**
 
@@ -235,12 +235,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn steps
+- Pro: $139/month, with 1,500 contacts and call notes
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**One person pays:** $39 a month on Basic for Tom, plus leads
+**One person pays:** $39 a month on Email for Tom
 
 ## All 7 at a glance
 
@@ -252,7 +253,7 @@ Nutshell | nutshell.com | Shows orders | $75 | Yes to invoice
 Pipedrive | pipedrive.com | No | See Pipedrive's site | Many quotes
 Copper | copper.com | Ask | $69 | Gmail
 Zoho CRM | zoho.com | No | $0 | No budget
-Omniscient | tryomniscient.com | No | $39 plus leads | Finding more customers
+Omniscient | tryomniscient.com | No | $39 for one person | Finding more customers
 ```
 
 ![Monthly price for a team of three: Zoho CRM $0, Omniscient for one person $39, Capsule $54, HubSpot $60, Copper $69, Nutshell $75](/assets/blog/best-crm-for-xero/team-of-three.svg)
@@ -294,5 +295,5 @@ A: Nutshell can when you win a deal. With Pipedrive, use Zapier to make a draft.
 ```
 
 ```cta
-Your best customers have twins. Find the first 300 free.
+Your best customers have twins. Find the first 300 in the free trial.
 ```

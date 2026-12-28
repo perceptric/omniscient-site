@@ -136,7 +136,7 @@ You want it all with the CRM | [+ Omniscient] | {tryomniscient.com} Lists, email
 
 ![A lead list in Omniscient built from one sentence, with names, titles and companies and a button to save them](/assets/blog/product/otto-find-leads.webp "The sample comes first, so a wrong description costs you nothing")
 
-It has limits. A very odd niche, like "companies with a news page that mentions Japan", still needs the website-reading step above. And if you want LinkedIn messages sent automatically, we don't do that. You send those by hand.
+It has limits. A very odd niche, like "companies with a news page that mentions Japan", still needs the website-reading step above. And LinkedIn messages are yours to write. You can send them by hand, or let the Multichannel plan send them from your own account.
 
 ## Three habits that keep it honest
 

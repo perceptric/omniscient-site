@@ -280,7 +280,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Finds people to visit](/product/find-leads/)
 - [A brief before each meeting](/product/meetings/) on Pro
-- Fills in deals from emails
+- Fills in deals from emails, on Pro
 
 **Cons:**
 
@@ -290,12 +290,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts a month
+- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
+- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Five people pay:** $195 a month on Basic, plus leads
+**Five people pay:** $195 a month on Email
 
 ## Side by side
 
@@ -309,7 +310,7 @@ Capsule | capsulecrm.com | October 23 | $90 | No signal
 Freshsales | freshsales.io | July 31 | $45 | Offline, low price
 HubSpot | hubspot.com | December 17 | $100 | Office on HubSpot
 Salesflare | salesflare.com | October 22 | $145 | Selling to companies
-Omniscient | tryomniscient.com | No app | $195 plus leads | Planning the route
+Omniscient | tryomniscient.com | No app | $195 | Planning the route
 ```
 
 ![Monthly price for five people: Freshsales $45, Nutshell $65, Capsule $90, HubSpot $100, Salesflare $145, Omniscient $195](/assets/blog/best-crm-for-android/five-people.svg)

@@ -152,12 +152,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/) with 750 verified contacts
+- Multichannel: $79/month with 1,000 contacts, adds LinkedIn
+- Pro: $139/month with 1,500 contacts, adds call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Three people pay:** $117 a month on Basic, plus leads
+**Three people pay:** $117 a month on Email
 
 ### 5. Zoho CRM
 
@@ -276,7 +277,7 @@ Tool | Domain | DMs and comments | Ad forms | Three people a month | Best for
 Kommo | kommo.com | Yes, both | Meta, TikTok, LinkedIn | $75 | Selling in DMs
 HubSpot | hubspot.com | With the marketing plan | Zapier | $60 | Proving what works
 HighLevel | gohighlevel.com | DMs | Zapier | $97 | Local businesses
-Omniscient | tryomniscient.com | No | Facebook, Instagram | $117 plus leads | Finding business buyers
+Omniscient | tryomniscient.com | No | Facebook, Instagram | $117 | Finding business buyers
 Zoho CRM | zoho.com | Facebook and X pages | Four networks | $0 | Small budgets
 respond.io | respond.io | DMs | Not the point | $79 | Shared inbox
 folk | folk.app | No | Zapier | $72 | Creators
@@ -326,5 +327,5 @@ A: The same hour if you can. They asked with their phone in their hand, and they
 ```
 
 ```cta
-Followers buy one table. Find the restaurant that needs thirty, with 300 free leads.
+Followers buy one table. Find the restaurant that needs thirty, with 300 free contacts.
 ```

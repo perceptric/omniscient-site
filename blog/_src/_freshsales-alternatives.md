@@ -30,12 +30,12 @@ Tool | Automatic follow-ups | Forecast
 Freshsales | [~ Pro, $39] | [- Enterprise, $59]
 Zoho CRM | [+ First paid plan] | [+ First paid plan]
 Pipedrive | [+ Second plan] | [+ Second plan]
-Omniscient | [+ Basic, $39] | [~ Pro, $69]
+Omniscient | [+ Email, $39] | [- Pro, $139]
 Capsule | [- Not built in] | [+ Growth, $36]
 HubSpot | [- From $90] | [- From $90]
 ```
 
-And if you need a record type of your own, such as a site or a machine, Freshsales has that on Enterprise. Omniscient has it on Basic, Zoho on Standard and Attio on Pro.
+And if you need a record type of your own, such as a site or a machine, Freshsales has that on Enterprise. Omniscient has it on Email, at $39, Zoho on Standard and Attio on Pro.
 
 Zoho wins that table, and it isn't close. (It loses other tables. We'll get there.)
 
@@ -73,7 +73,7 @@ At the same $273 a month, the solar team would get outreach from their own mailb
 
 **Stay if** you need the phone inside the CRM or a chat box on the site. We have neither. And if you sell to homeowners, the lead finder won't do much for you, since it's built around companies.
 
-**Seven people:** $273 a month on Basic, $483 on Pro, where the forecast and the call notes are. Leads cost from $0.04 each.
+**Seven people:** $273 a month on Email, with 5,250 verified contacts included. It's $973 on Pro, where the forecast and the call notes are. If a forecast is all you're upgrading for, Freshsales Enterprise does that for $413.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=freshsales-alternatives&start=crm
@@ -181,7 +181,7 @@ Solar has roofs, permits, inverters and installers. In [Attio](https://attio.com
 
 ## The Seven-Person Bill
 
-![Monthly cost for seven people with automatic follow-up emails: Freshsales Pro $273, Omniscient Basic $273, monday CRM Pro $280, Nutshell Pro $294, Salesflare Pro $343, Attio Pro $574, HubSpot Professional from $630 and Close Growth $693](seven-people.svg "Seven people on the plan where follow-up emails send themselves, billed yearly")
+![Monthly cost for seven people with automatic follow-up emails: Freshsales Pro $273, Omniscient Email $273, monday CRM Pro $280, Nutshell Pro $294, Salesflare Pro $343, Attio Pro $574, HubSpot Professional from $630 and Close Growth $693](seven-people.svg "Seven people on the plan where follow-up emails send themselves, billed yearly")
 
 Freshsales Pro is at the bottom end. So don't move for the price alone. Move because one of the others does the job you're upgrading for, and does it better.
 
@@ -209,7 +209,7 @@ A: Yes. Zoho CRM and Attio are free for up to 3 people, and HubSpot and Capsule 
 Q: Which Freshsales alternative has a built-in phone?
 A: Close has calling, texting and email on every plan, with usage billed on top. It's the strongest choice for teams who call all day.
 Q: Is Freshsales cheaper than its alternatives?
-A: Often, yes. Growth costs $9 a user a month billed yearly. On Pro, at $39, it's level with Omniscient Basic and close to Nutshell Pro at $42.
+A: Often, yes. Growth costs $9 a user a month billed yearly. On Pro, at $39, it's level with Omniscient Email and close to Nutshell Pro at $42.
 ```
 
 ```cta

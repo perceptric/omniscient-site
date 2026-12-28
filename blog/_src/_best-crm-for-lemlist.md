@@ -53,7 +53,7 @@ Here you can ask in plain words: "Who opened twice this week and didn't reply?" 
 
 A specialist like lemlist reaches people on several channels and from many senders. If you send tens of thousands a month, keep one.
 
-**Price:** [$39 a seat, plus $0.04 a lead](/pricing/).
+**Price:** [$39 a seat](/pricing/) on Email, with 750 verified contacts a month. LinkedIn messages in the same workflow start on Multichannel, at $79.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-lemlist&start=crm

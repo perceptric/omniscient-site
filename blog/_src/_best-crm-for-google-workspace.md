@@ -75,12 +75,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn steps
+- Pro: $139/month, with 1,500 contacts and call notes
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Four people pay:** $156 a month on Basic, plus leads
+**Four people pay:** $156 a month on Email, or $556 on Pro with notes from Google Meet
 
 ### 2. Copper
 
@@ -324,7 +325,7 @@ There's no AI agent and no Gmail sidebar to speak of. There's a phone number wit
 
 ```tools
 Tool | Domain | Where it lives | Four people a month | Best for
-Omniscient | tryomniscient.com | Own tab, Gmail connected | $156 plus leads | Finding new people
+Omniscient | tryomniscient.com | Own tab, Gmail connected | $156 | Finding new people
 Copper | copper.com | Inside Gmail and Calendar | $92 | The Google look
 Streak | streak.com | Inside Gmail | $196 | Living in the inbox
 HubSpot | hubspot.com | Own tab, Gmail connected | $80 | Marketing later

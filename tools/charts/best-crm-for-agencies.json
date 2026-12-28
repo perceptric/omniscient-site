@@ -2,7 +2,7 @@
  {
   "file": "studio.svg",
   "svgTitle": "Monthly bill for three sellers at an agency",
-  "desc": "monday CRM Standard $51; HubSpot Starter $60; Salesflare Growth $87; Nimble $90; Capsule Growth $108; Attio Plus $110; folk Premium $144; Streak Pro $147; Copper Professional $177; Omniscient Pro $210.",
+  "desc": "monday CRM Standard $51; HubSpot Starter $60; Salesflare Growth $87; Nimble $90; Capsule Growth $108; Attio Plus $110; Omniscient Email $117; folk Premium $144; Streak Pro $147; Copper Professional $177.",
   "type": "bars",
   "label": "Three people who sell, billed yearly",
   "title": "What the studio pays a month",
@@ -44,6 +44,13 @@
     "display": "$110"
    },
    {
+    "label": "Omniscient Email",
+    "logo": "tryomniscient.com",
+    "value": 117,
+    "display": "$117",
+    "hero": true
+   },
+   {
     "label": "folk Premium",
     "logo": "folk.app",
     "value": 144.0,
@@ -60,15 +67,8 @@
     "logo": "copper.com",
     "value": 177.0,
     "display": "$177"
-   },
-   {
-    "label": "Omniscient Pro",
-    "logo": "tryomniscient.com",
-    "value": 210.0,
-    "display": "$210",
-    "hero": true
    }
   ],
-  "foot": "Attio and HubSpot also have free plans. Omniscient includes 100 leads and free seats for the rest of the studio."
+  "foot": "Attio and HubSpot also have free plans. Omniscient includes 2,250 verified contacts a month."
  }
 ]

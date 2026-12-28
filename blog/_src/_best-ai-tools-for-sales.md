@@ -39,14 +39,15 @@ It's a whole CRM, mind. If your company already has one you love, your boss will
 
 - Replaces your CRM
 - No phone dialer
-- Morning notes and call notes are on Pro
+- Morning notes, call notes and deal updates are on Pro, at $139
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn
+- Pro: $139/month, with 1,500 contacts
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
 ![A morning digest listing which deals need attention](/assets/blog/product/morning-digest.webp "Good morning. Three people are waiting for you")
 
@@ -359,7 +360,7 @@ Someone fills in the form, and you copy it into a sheet, then message the team. 
 
 ```tools
 Tool | Domain | When you'd use it | Starts at | Best for
-Omniscient | tryomniscient.com | All day | $39 | Knowing who's next
+Omniscient | tryomniscient.com | All day | $139 on Pro | Knowing who's next
 Claude | claude.ai | All day | $0 | Thinking and writing
 Apollo | apollo.io | Finding people | $0 | Long lists
 Lusha | lusha.com | Finding people | $0 | One number

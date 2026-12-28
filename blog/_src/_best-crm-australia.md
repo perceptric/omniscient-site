@@ -173,7 +173,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Finds companies in 249 countries](/product/find-leads/), this one included
 - Follow-ups on autopilot
-- [Ask it anything](/product/ask-ai/) about your customers
+- [Ask it anything](/product/ask-ai/) about your customers, on Pro
 
 **Cons:**
 
@@ -183,12 +183,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly, US dollars):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts a month
+- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
+- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Four people pay:** US$78 a month for the two who quote on Basic, plus leads
+**Four people pay:** US$156 a month on Email. If only the two who quote use it, that's US$78
 
 ### 6. Pipedrive
 
@@ -282,13 +283,13 @@ HubSpot | hubspot.com | Data in Sydney, Xero | US$80 | Online inquiries
 Zoho CRM | zoho.com | Sydney and Melbourne | See Zoho's site | Small budgets
 Capsule | capsulecrm.com | Good Xero link | US$72 | Simple teams
 Salesforce | salesforce.com | Priced in A$ | A$140 | Growing fast
-Omniscient | tryomniscient.com | Finds companies here | US$78 plus leads | Selling to businesses
+Omniscient | tryomniscient.com | Finds companies here | US$156 | Selling to businesses
 Pipedrive | pipedrive.com | Works offline | See Pipedrive's site | Quotes on the road
 monday CRM | monday.com | Job and sale | US$60 | Builders
 Attio | attio.com | For startups | US$145 | Software companies
 ```
 
-![Monthly price in US dollars for a team of four: monday CRM $60, Capsule $72, Omniscient $78, HubSpot $80, Attio $145](/assets/blog/best-crm-australia/four-people.svg)
+![Monthly price in US dollars for a team of four: monday CRM $60, Capsule $72, HubSpot $80, Attio $145, Omniscient $156](/assets/blog/best-crm-australia/four-people.svg)
 
 ## Get it ready before June 30
 
@@ -329,5 +330,5 @@ A: Many overseas companies add it to the bill. Check the last step of the checko
 ```
 
 ```cta
-Find the architects, villages and builders near you. Your first 300 leads are free.
+Find the architects, villages and builders near you. Your first 300 contacts are free.
 ```

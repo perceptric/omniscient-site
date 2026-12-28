@@ -59,7 +59,7 @@ Omniscient is an agentic CRM for the whole sale, from finding a buyer to closing
 
 Before the next meeting you get a one-page brief, and you can ask things like "what did they say about security?" and get the quote. If you ever decide to drop the extra subscription, Omniscient also writes its own notes from Zoom, Google Meet and Teams, with no bot in the call.
 
-Call notes and the Fireflies connection are on Pro. Basic has lead lists, outreach and the pipeline board, but it won't read your calls.
+Call notes, meeting briefs and the Fireflies connection are on Pro. Email, the first plan, has lead lists, outreach and the pipeline board, but it won't read your calls.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-fireflies&start=crm
@@ -70,21 +70,22 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - [Suggests deal updates with the quote behind each one](/product/meetings/)
 - Works with Fireflies, or takes notes itself
 - [Finds new buyers and emails them, too](/product/find-leads/)
-- Free seats on Pro for people who don't sell
+- 1,500 verified contacts a seat each month on Pro
 
 **Cons:**
 
-- You need Pro for anything to do with calls
+- You need Pro for anything to do with calls, and at $139 a seat it costs more than most of this list
 - There's no free plan after the 14-day trial
 - It's a newer product than HubSpot or Salesforce, with a shorter track record
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
+- Email: [$39/month](/pricing/), with 750 verified contacts a month
+- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
+- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
+- Enterprise: custom price, talk to us
 
-**Five people pay:** $345 a month on Pro, plus any leads you choose to buy
+**Five people pay:** $695 a month on Pro
 
 ### 2. HubSpot
 
@@ -326,7 +327,7 @@ Same company in every row: five people, billed yearly, before Fireflies.
 
 ```tools
 Tool | Domain | Where the note goes | Five people a month | Best for
-Omniscient | tryomniscient.com | The deal, with suggested updates | $345 plus leads | Deals that update after calls
+Omniscient | tryomniscient.com | The deal, with suggested updates | $695 | Deals that update after calls
 HubSpot | hubspot.com | Contact, company and deal | $100 | Marketing and sales together
 Pipedrive | pipedrive.com | Contact, lead or deal | See Pipedrive's site | A simple deal board
 Attio | attio.com | Person and company | $180 | Building your own setup

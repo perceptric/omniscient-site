@@ -35,7 +35,7 @@ Total | [~ Billed upfront: $1,440] | $120
 
 Keep the last row in mind when you budget. Day AI bills annually and upfront, so the first invoice is $1,440.
 
-If you'd rather pay per person, you can compare Day AI with Omniscient. Omniscient is an agentic CRM for the whole sales motion, and it includes lead finding on every plan. It hasn't been around as long, and you need Pro, at $59 a seat a month billed yearly, to get a pipeline board.
+If you'd rather pay per person, you can compare Day AI with Omniscient. Omniscient is an agentic CRM for the whole sales motion, and it includes lead finding on every plan. The first plan, Email, has a pipeline board too, at $39 a seat a month billed yearly. It hasn't been around as long, and you need Pro, at $139, to get call notes.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
@@ -159,7 +159,7 @@ Here's what each step up adds:
 
 The cost depends on how many people get an agent and which tier each one is on. Here are three ways to set up a team of 5:
 
-![What a team of 5 pays a month: on Day AI, 1 Professional and 4 Turbo agents cost $156, 5 Professional agents $300 and 5 Executive agents $1,000; on Omniscient, Growth costs $195, Pro $295 and Enterprise $645](team-cost.svg "A team of 5's monthly bill")
+![What a team of 5 pays a month: on Day AI, 1 Professional and 4 Turbo agents cost $156, 5 Professional agents $300 and 5 Executive agents $1,000; on Omniscient, Email costs $195, Multichannel $395 and Pro $695](team-cost.svg "A team of 5's monthly bill")
 
 1. **One Professional agent and four Turbo agents:** $156 a month
 2. **Five Professional agents:** $300 a month
@@ -219,17 +219,17 @@ Teammates who only help out | [+ Free] | A paid seat
 
 ### You work with one agent, Otto
 
-Otto is Omniscient's built-in agent, and it works from a shared memory called [Omniscience](/product/omniscience/). Instead of setting up an agent for each job, you pick a [skill](/product/skills/). The usual jobs are ready to use, like the three below, and owners can write more.
+Otto is Omniscient's built-in agent, and it works from a shared memory called [Omniscience](/product/omniscience/). Instead of setting up an agent for each job, on Pro you pick a [skill](/product/skills/). The usual jobs are ready to use, like the three below, and owners can write more.
 
 ![Omniscient's skills library with Find leads, Research an account and Draft an email](/assets/blog/product/skills.webp "Ready-made skills. Type / in Ask to use one.")
 
 ### Finding customers comes with every plan
 
-Every Omniscient plan can find leads, starting with 100 new ones a seat each month on Growth. You tell Otto who you sell to, such as finance leads at mid-size software companies, and it comes back with a lead list that includes work emails.
+Every Omniscient plan can find leads, starting with 750 verified contacts a seat each month on Email. An AI agent keeps looking around the clock. You tell Otto who you sell to, such as finance leads at mid-size software companies, and it comes back with a lead list that includes work emails.
 
 ### Otto asks before it changes a deal
 
-Day AI lets you set approvals tool by tool, while Otto asks each time. In the answer below, it lists the deals that need attention, then notices that one customer's email points to a bigger amount. The deal only changes when the rep presses Confirm:
+Day AI lets you set approvals tool by tool, while Otto asks each time. Asking about your deals is part of Pro. In the answer below, it lists the deals that need attention, then notices that one customer's email points to a bigger amount. The deal only changes when the rep presses Confirm:
 
 ![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000 with the Confirm button ringed](/assets/blog/product/otto-deals-this-week.webp "Otto suggests the new amount and waits")
 
@@ -237,11 +237,11 @@ Day AI lets you set approvals tool by tool, while Otto asks each time. In the an
 
 With Omniscient, everyone needs a paid seat, including teammates who only help out. It doesn't have a phone dialer or bulk marketing email, and as a newer product, it has a shorter track record.
 
-You need Pro for the forecast and the pipeline board, and Enterprise for deal reviews. The board shows each deal's amount, close date and owner by stage:
+The pipeline board is on every plan, and you need Pro for call notes, the forecast and deal reviews. The board shows each deal's amount, close date and owner by stage:
 
-![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on Pro and up")
+![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on every plan")
 
-[Omniscient's plans](/pricing/) cost $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly, with the CRM's AI included. For a team of three, that's $117, $177 or $387 a month. If you only need help with the customers you have, Day AI's $120 is the better price.
+[Omniscient's plans](/pricing/) cost $39 per seat a month on Email, $79 on Multichannel and $139 on Pro, billed yearly, and Enterprise has a custom price. For a team of three, that's $117, $237 or $417 a month. To find new companies by email, Omniscient Email costs far less than a Super agent at $800. If you mostly want meeting notes and help with the customers you have, Day AI's $120 is the better price, because our call notes are on Pro at $417. Pro also covers briefs, the forecast and 1,500 verified contacts a seat each month.
 
 If you're moving from HubSpot, Salesforce, Attio or Pipedrive, Omniscient can import your data.
 
@@ -251,7 +251,7 @@ If you're moving from HubSpot, Salesforce, Attio or Pipedrive, Omniscient can im
 
 Day AI is a strong choice for teams that want AI agents with clear jobs and have someone to manage them. Start with one Professional agent for whoever has the most client meetings, and add another when you trust the first.
 
-Before you choose, check what prospecting costs. If you mostly need help finding new clients, [Omniscient](/) is the strongest option for teams that want one agentic CRM for the whole sales motion. [Lead finding](/product/find-leads/) comes with the first plan, on [a memory](/product/omniscience/) and [skills](/product/skills/) the whole team shares.
+Before you choose, check what prospecting costs. If you mostly need help finding new clients, [Omniscient](/) is the strongest option for teams that want one agentic CRM for the whole sales motion. [Lead finding](/product/find-leads/) comes with the first plan, on [a memory](/product/omniscience/) the whole team shares, and Pro adds [skills](/product/skills/) for each job.
 
 Omniscient is free to try for 14 days, which is enough time to see whether Otto finds companies you'd want to call.
 
@@ -265,7 +265,7 @@ A: Yes, it works as a CRM on its own. Its agents create and update people and or
 Q: What can a Day AI agent do?
 A: A Day AI agent is an AI worker with a name, a job description and a person it reports to. It starts from a template, such as Business Development Representative or Account Executive, and reads the shared customer memory. It then runs skills on a schedule, when something happens or when you ask. You choose which tools need your approval.
 Q: What's the best option if Day AI's pricing doesn't fit your team?
-A: We'd recommend Omniscient, an agentic CRM for the whole sales motion with AI in every seat, from $39 a month billed yearly. Its agent, Otto, finds leads, writes up calls and suggests deal updates. If you mainly want records that update themselves in one system, look at Lightfield as well.
+A: We'd recommend Omniscient, an agentic CRM for the whole sales motion, from $39 a seat a month billed yearly. Its agent, Otto, finds leads on every plan, and on Pro, at $139, it writes up calls and suggests deal updates. If you mainly want records that update themselves in one system, look at Lightfield as well.
 ```
 
 ```cta

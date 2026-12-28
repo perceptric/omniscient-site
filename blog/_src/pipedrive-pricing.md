@@ -211,11 +211,11 @@ The plan price is multiplied by every seat, so seats are the first thing to chec
 
 To see if Pipedrive's Growth price is a good one, compare it with what other CRMs charge for their first team plan:
 
-![The first team plan per seat a month on yearly billing: Omniscient Growth $39, folk Standard $24, Attio Plus $35 per added seat and Close Essentials $35](compare.svg "First team plan per seat a month on other CRMs, billed yearly")
+![The first team plan per seat a month on yearly billing: Omniscient Email $39, folk Standard $24, Attio Plus $35 per added seat and Close Essentials $35](compare.svg "First team plan per seat a month on other CRMs, billed yearly")
 
 A first plan often leaves out something you need, so look at the second one too. Here's what each CRM is and what a team of four pays a month on yearly billing:
 
-- **[Omniscient](/pricing/)** is an agentic CRM for B2B teams that want help finding leads as well as closing them. It costs $156 on Growth ($39 a seat), $236 on Pro ($59) or $516 on Enterprise ($129).
+- **[Omniscient](/pricing/)** is an agentic CRM for B2B teams that want help finding leads as well as closing them. It costs $156 on Email ($39 a seat), which includes lead finding, email outreach and the pipeline board. Multichannel ($79) adds LinkedIn for $316, and Pro ($139) adds call notes and the forecast for $556.
 - **[folk](https://www.folk.app/pricing)** is a CRM for teams whose deals start from their network. It costs $96 on Standard ($24 a user) or $192 on Premium ($48), and you need Premium to track deals as their own records.
 - **[Attio](https://attio.com/pricing)** is a flexible CRM for teams that like to design their own setup. It costs $145 on Plus ($40 with one seat, then $35 each) or $337 on Pro ($100, then $79 each).
 - **[Close](https://www.close.com/pricing)** is a sales CRM for teams that sell by phone. It costs $140 on Essentials ($35 a user) or $396 on Growth ($99), plus calls and texts.
@@ -224,13 +224,13 @@ A first plan often leaves out something you need, so look at the second one too.
 
 ### Pipedrive or Omniscient?
 
-Omniscient is an agentic CRM for the whole sales motion, from finding the first lead to closing the deal. Pipedrive is the better choice if you mainly want a pipeline board. It has one on every plan, while Omniscient's board and forecast start on Pro, at $59 a seat a month billed yearly. Omniscient also has no phone dialer and no bulk marketing email, deal reviews are only on Enterprise, and it's a newer product with a shorter track record.
+Omniscient is an agentic CRM for the whole sales motion, from finding the first lead to closing the deal. Both have a pipeline board on every plan. Pipedrive is the better choice if you mainly want the board and a forecast, because its forecast view comes with Growth, and Omniscient's forecast starts on Pro, at $139 a seat a month billed yearly. Omniscient also has no phone dialer and no bulk marketing email, and it's a newer product with a shorter track record.
 
 Choose Omniscient if your problem is that there aren't enough deals on the board. Its built-in agent, Otto, helps at each stage:
 
-- **Before the first call:** you describe your buyer, and Otto builds a lead list with work emails.
-- **After each call:** Otto writes the notes and drafts a follow-up for you to send from your own inbox.
-- **Later on:** every email and meeting is kept in a shared memory called Omniscience, so anyone can ask what a customer was promised.
+- **Before the first call:** you describe your buyer, and Otto builds a lead list with work emails. This is on every plan, from $39 a seat.
+- **After each call:** on Pro, Otto writes the notes and drafts a follow-up for you to send from your own inbox.
+- **Later on:** every email and meeting is kept in a shared memory called Omniscience, and on Pro, anyone can ask what a customer was promised.
 
 The draft below is one of those follow-ups. The customer asked for the price of 80 more seats, and Otto wrote the reply:
 
@@ -240,7 +240,7 @@ Otto uses the same memory when you ask which deals to work on this week. It name
 
 ![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000 with the Confirm button ringed](/assets/blog/product/otto-deals-this-week.webp "Nothing changes until you press Confirm")
 
-If you already use Pipedrive, you can import your data into Omniscient. Every plan is free to try for 14 days, with no credit card.
+If you already use Pipedrive, you can import your data into Omniscient. You can try Pro free for 14 days, with no credit card.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=pipedrive-pricing&start=crm

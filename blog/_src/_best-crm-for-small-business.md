@@ -67,7 +67,7 @@ It won't do everything. There's no phone dialer, and it doesn't send invoices or
 - [Finds new business customers from a description](/product/find-leads/)
 - [Follows up from your own email address](/product/outreach/)
 - [Saves emails and contacts on its own](/product/email-sync/)
-- People who don't sell get a free seat on Pro
+- Comes with 750 verified contacts a seat each month
 
 **Cons:**
 
@@ -75,9 +75,9 @@ It won't do everything. There's no phone dialer, and it doesn't send invoices or
 - Not made for shops or salons that serve the public
 - Call notes and deal updates start on Pro
 
-**Pricing:** [Basic is $39 a seat](/pricing/), Pro is $69 and Enterprise is $339. Leads are extra, from $0.02 to $0.04 each.
+**Pricing:** [Email is $39 a seat](/pricing/), Multichannel with LinkedIn is $79 and Pro is $139. Enterprise has a custom price. Verified contacts are included, from 750 a seat each month.
 
-**The coffee company pays:** $164 a month. That's four Basic seats and 200 new leads.
+**The coffee company pays:** $156 a month. That's four Email seats, with up to 3,000 new contacts a month included.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-small-business&start=crm
@@ -371,7 +371,7 @@ Here's the same company of four on the plan we'd choose for it:
 
 ```tools
 Tool | Domain | What it does best | Starting price | The company of four pays
-Omniscient | tryomniscient.com | Finds new business customers | [$39/seat/month](/pricing/) | $164 with 200 leads
+Omniscient | tryomniscient.com | Finds new business customers | [$39/seat/month](/pricing/) | $156
 HubSpot | hubspot.com | Turns website visitors into contacts | [$0 for two users](https://www.hubspot.com/products/sales) | $80
 Less Annoying CRM | lessannoyingcrm.com | Stays simple | [$15/user/month](https://www.lessannoyingcrm.com/pricing) | $60
 Bigin by Zoho CRM | zoho.com | Gets one person started | [$0 for one user](https://www.zoho.com/crm/zohocrm-pricing.html) | Ask Zoho
@@ -388,11 +388,11 @@ Close | close.com | Makes calling fast | [$9/month for one user](https://www.clo
 
 And the same bills in order, from low to high:
 
-![Monthly bill for a four-person company: Freshsales $36, Less Annoying CRM $60, HubSpot Starter $80, monday CRM $85, Nutshell $100, Salesforce $100, Salesflare $116, Close $140 plus calls, Capsule $144, Omniscient $164 with 200 leads, and Copper $236](/assets/blog/best-crm-for-small-business/bills.svg)
+![Monthly bill for a four-person company: Freshsales $36, Less Annoying CRM $60, HubSpot Starter $80, monday CRM $85, Nutshell $100, Salesforce $100, Salesflare $116, Close $140 plus calls, Capsule $144, Omniscient $156, and Copper $236](/assets/blog/best-crm-for-small-business/bills.svg)
 
 Bigin and Pipedrive are missing from the chart because we couldn't read their US prices.
 
-The cheapest bill isn't always the cheapest choice. Freshsales costs $36, but it won't find a single new office. Omniscient costs more and brings 200 people to contact. If you have more work than you can handle, take the first. If you have a quiet spring ahead, look at the second.
+The cheapest bill isn't always the cheapest choice. Freshsales costs $36, but it won't find a single new office. Omniscient costs $156 and includes up to 3,000 people to contact each month. If you have more work than you can handle, take the first. If you have a quiet spring ahead, look at the second.
 
 ## How to move from a spreadsheet
 

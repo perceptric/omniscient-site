@@ -102,7 +102,7 @@ For ten people without an admin, it's the friendliest full connection.
 
 Ask around the office how many people log in to ZoomInfo each week. If it's two, you're paying for a warehouse and using a shelf.
 
-Omniscient is the shelf, with the CRM attached. Otto looks for people who fit what you sell, gives a reason for each one, writes the email and keeps the deal. A lead costs $0.03 on Pro, and it's in your pipeline the moment you save it. No matching, no three Bakers.
+Omniscient is the shelf, with the CRM attached. Otto looks for people who fit what you sell, gives a reason for each one, writes the email and keeps the deal. Each seat on Email includes 750 verified contacts a month, extra ones cost 4 cents, and a lead's in your pipeline the moment you save it. No matching, no three Bakers.
 
 ![Otto looking for heads of operations and finding 48 people in Omniscient](/assets/blog/product/otto-find-leads.webp "Say who you're looking for in a normal sentence")
 
@@ -115,8 +115,8 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Pros:**
 
 - [Leads arrive with a reason](/product/find-leads/)
-- Pay by the lead, no yearly data bill
-- [Call notes and deal updates](/product/meetings/) as well
+- Contacts come with the seat, no yearly data bill
+- [Call notes and deal updates](/product/meetings/) on Pro
 
 **Cons:**
 
@@ -126,12 +126,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn steps
+- Pro: $139/month, with 1,500 contacts and call notes
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Ten people pay:** $690 a month on Pro, plus leads
+**Ten people pay:** $390 a month on Email, with up to 7,500 contacts included, or $1,390 on Pro
 
 ### 4. Microsoft Dynamics 365
 
@@ -274,7 +275,7 @@ If data is central to how you sell, choose another. If monday is where your comp
 Tool | Domain | ZoomInfo connection | Ten people a month | Best for
 Salesforce | salesforce.com | Full, with an app | $1,000 | Using all of it
 HubSpot | hubspot.com | Full, with an extension | $200 or $1,000 | Sales and marketing
-Omniscient | tryomniscient.com | None, finds its own leads | $690 plus leads | Small use of ZoomInfo
+Omniscient | tryomniscient.com | None, finds its own leads | $390 | Small use of ZoomInfo
 Microsoft Dynamics 365 | microsoft.com | Full, with an app | $650 | Microsoft companies
 Pipedrive | pipedrive.com | Export and extension | See Pipedrive's site | No operations person
 Zoho CRM | zoho.com | Both ways | See Zoho's site | Saving on software
@@ -282,7 +283,7 @@ Attio | attio.com | Export | $355 | Clean tables
 monday CRM | monday.com | Reads your boards | $120 | Occasional use
 ```
 
-![Monthly CRM price for ten people: monday CRM $120, HubSpot Starter $200, Attio $355, Dynamics 365 $650, Omniscient $690, Salesforce Pro Suite $1,000](/assets/blog/best-crm-for-zoominfo/ten-people.svg)
+![Monthly CRM price for ten people: monday CRM $120, HubSpot Starter $200, Attio $355, Omniscient $390, Dynamics 365 $650, Salesforce Pro Suite $1,000](/assets/blog/best-crm-for-zoominfo/ten-people.svg)
 
 ZoomInfo's Starter package begins at $3,000 a year, which is $250 a month before you add anything.
 
@@ -304,7 +305,7 @@ The fifth one stops the most common complaint we can think of: "I fixed that num
 
 Salesforce and Dynamics 365 give you the whole of ZoomInfo. HubSpot gives you most of it with less effort. Pipedrive and Zoho CRM take the contacts and leave the cleaning to you.
 
-And if two people use it on a good week, cancel nothing yet. [Try Omniscient](/) beside it for 14 days with 300 leads, search for the same people in both, and see which ones answer.
+And if two people use it on a good week, cancel nothing yet. [Try Omniscient](/) beside it for 14 days with 300 verified contacts, search for the same people in both, and see which ones answer.
 
 **Read more:** our [Salesforce review](/blog/salesforce-review/), or [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/).
 
@@ -323,5 +324,5 @@ A: With Salesforce, HubSpot and Dynamics 365 it offers enrichment with duplicate
 ```
 
 ```cta
-Search for the people you'd have bought anyway. Your first 300 leads in Omniscient are free.
+Search for the people you'd have bought anyway. Your first 300 contacts in Omniscient are free with the trial.
 ```

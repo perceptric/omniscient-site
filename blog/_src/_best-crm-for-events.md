@@ -41,7 +41,7 @@ After an event, import your list of attendees or type in those 26 cards, and Ott
 
 **Best for:** teams that live on sponsors and repeat clients.
 **Not for:** tickets, floor plans or run sheets.
-**Price:** [Basic $39 a seat, Pro $69](/pricing/).
+**Price:** [Email $39 a seat, Pro $139](/pricing/). Call notes and asking what you promised are on Pro.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-events&start=crm

@@ -137,7 +137,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pros:**
 
-- [Ask about any customer](/product/ask-ai/) in plain words
+- [Ask about any customer](/product/ask-ai/) in plain words, on Pro
 - Connects to Zendesk on every plan
 - [Finds more like your best ones](/product/find-leads/)
 
@@ -145,16 +145,17 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - Isn't a help desk
 - Not for support chats at volume
-- Leads cost extra
+- The highest total in our price chart
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn
+- Pro: $139/month, with 1,500 contacts
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Five people pay:** $195 a month on Basic, plus leads
+**Five people pay:** $695 a month on Pro, where Otto answers questions about customers. Email is $195, without that
 
 ### 5. Capsule
 
@@ -245,13 +246,13 @@ Tool | Domain | Zendesk connection | Five people a month | Best for
 Nutshell | nutshell.com | Its own, both ways | $65 | Tickets on the timeline
 Zendesk Sell | zendesk.com | Same company | Ask | One vendor
 HubSpot | hubspot.com | Marketplace or Zapier | $100 | The full picture
-Omniscient | tryomniscient.com | Built in | $195 plus leads | Who's ready for more
+Omniscient | tryomniscient.com | Built in | $695 | Who's ready for more
 Capsule | capsulecrm.com | Its own, paid plans | $90 | Small teams
 Copper | copper.com | Its own | $295 | Gmail
 Salesforce | salesforce.com | Zapier or a project | $500 | Big teams
 ```
 
-![Monthly price for five people: Nutshell $65, Capsule $90, HubSpot $100, Omniscient $195, Copper $295, Salesforce $500](/assets/blog/best-crm-for-zendesk/five-in-sales.svg)
+![Monthly price for five people: Nutshell $65, Capsule $90, HubSpot $100, Copper $295, Salesforce $500, Omniscient $695](/assets/blog/best-crm-for-zendesk/five-in-sales.svg)
 
 ## The Karen rule
 

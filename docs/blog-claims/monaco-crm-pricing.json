@@ -28,13 +28,13 @@
     },
     {
       "id": "omniscient",
-      "claim": "Basic $39, Pro $69, Enterprise $339 a seat yearly plus $0.04, $0.03, $0.02 a lead, 50 at a time; 14-day trial with 300 leads, no card",
+      "claim": "Email $39, Multichannel $79, Pro $139 a seat yearly, Enterprise custom price; 750, 1,000 and 1,500 verified contacts a seat a month; 14-day trial with 300 verified contacts, no card",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing"
     },
     {
       "id": "omniscient-math",
-      "claim": "5 x 39 = $195 and x 12 = $2,340; 5 x 69 = $345 and x 12 = $4,140; 5 x 339 = $1,695; 1,000 leads x $0.03 x 12 = $360",
+      "claim": "5 x 39 = $195 and x 12 = $2,340; 5 x 79 = $395 and x 12 = $4,740; 5 x 139 = $695 and x 12 = $8,340; contacts 5 x 750 = 3,750, 5 x 1,000 = 5,000, 5 x 1,500 = 7,500",
       "status": "math",
       "evidence": "https://tryomniscient.com/pricing"
     },

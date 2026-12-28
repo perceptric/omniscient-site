@@ -16,7 +16,7 @@
     },
     {
       "id": "omniscient",
-      "claim": "Basic $39, Pro $69 and Enterprise $339 a seat a month yearly; leads $0.04, $0.03 and $0.02; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Basic; call notes, briefs, follow-up drafts, deal updates, forecast, skills and free seats for non-sellers on Pro; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 300 leads, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
+      "claim": "Email $39, Multichannel $79 and Pro $139 a seat a month yearly, Enterprise custom price; 750, 1,000 and 1,500 verified contacts a seat a month included, extra $0.04, or $0.03 on Pro; LinkedIn from Multichannel; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Email; call notes, briefs, follow-up drafts, deal updates, forecast, skills and Ask Otto on Pro; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 300 verified contacts, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing"
     },
@@ -58,7 +58,7 @@
     },
     {
       "id": "math",
-      "claim": "Seven people: Attio 40 + 6 x 35 = $250; Omniscient 7 x 39 = $273, 3 x 69 = $207; Clarify 3 x 40 = $120; monday sells a pack of 10: 10 x 12 = $120; Capsule 7 x 36 = $252, 7 x 18 = $126; HubSpot 7 x 20 = $140; LACRM 7 x 15 = $105",
+      "claim": "Seven people: Attio 40 + 6 x 35 = $250; Omniscient 7 x 39 = $273, 7 x 139 = $973; Clarify 3 x 40 = $120; monday sells a pack of 10: 10 x 12 = $120; Capsule 7 x 36 = $252, 7 x 18 = $126; HubSpot 7 x 20 = $140; LACRM 7 x 15 = $105",
       "status": "math",
       "evidence": "docs/blog-prices.md"
     },

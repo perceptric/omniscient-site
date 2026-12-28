@@ -74,12 +74,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn
+- Pro: $139/month, with 1,500 contacts
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Three people pay:** $117 a month on Basic, plus leads
+**Three people pay:** $117 a month on Email, with 2,250 verified contacts included
 
 ### 2. Brevo Sales
 
@@ -286,7 +287,7 @@ It also shows which pages a contact visits on your site after they click an emai
 
 ```tools
 Tool | Domain | How it links to Brevo | Three people a month | Best for
-Omniscient | tryomniscient.com | CSV file, API or webhooks | $117 plus leads | Finding new customers
+Omniscient | tryomniscient.com | CSV file, API or webhooks | $117 | Finding new customers
 Brevo Sales | brevo.com | It's part of Brevo | $0 up to 50 open deals | A short list of deals
 HubSpot | hubspot.com | Two-way sync | $60 | A proper two-way sync
 Pipedrive | pipedrive.com | Direct, with an API key | See Pipedrive's site | Emails when a deal moves
@@ -298,7 +299,7 @@ Salesflare | salesflare.com | Zapier | $87 | People who hate typing
 
 The CRM price is only half of it, because the link can decide your Brevo plan. This is the CRM plus Brevo Standard at $18, or Brevo Professional where the link needs it:
 
-![Monthly cost for three people with the CRM and Brevo together: Attio $18, Salesflare $105, Omniscient $135 plus leads, Salesforce $574](/assets/blog/best-crm-for-brevo/with-brevo.svg)
+![Monthly cost for three people with the CRM and Brevo together: Attio $18, Salesflare $105, Omniscient $135, Salesforce $574](/assets/blog/best-crm-for-brevo/with-brevo.svg)
 
 Using Odoo? Brevo lists a connector for it as well. It's a paid add-on made by another company, TeqStars.
 
@@ -339,5 +340,5 @@ A: No. Omniscient finds new buyers and writes to them one at a time from your ow
 ```
 
 ```cta
-Let Brevo keep the newsletter. Describe your next customer to Otto and start with 300 free leads.
+Let Brevo keep the newsletter. Describe your next customer to Otto and start with 300 free contacts.
 ```

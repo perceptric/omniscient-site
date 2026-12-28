@@ -89,9 +89,9 @@ What do you want next?
 
 ### 1. Omniscient
 
-Omniscient is an agentic CRM that covers the whole sales motion, from finding leads to closing deals. You still get a clear pipeline board, and an agent called Otto now does the updating, the note-taking and much of the follow-up.
+Omniscient is an agentic CRM that covers the whole sales motion, from finding leads to closing deals. You still get a clear pipeline board on every plan, from $39 a seat, along with email sync and follow-up emails that send themselves. On Pro, at $139, an agent called Otto also does the updating and the note-taking.
 
-Updates are what reps skip when they're busy, so Otto suggests them. If a buyer asks for more seats on Thursday's call, it suggests the new amount with the buyer's own words beside it, and you accept or skip:
+Updates are what reps skip when they're busy, so on Pro, Otto suggests them. If a buyer asks for more seats on Thursday's call, it suggests the new amount with the buyer's own words beside it, and you accept or skip:
 
 ```graphic
 kind: quote
@@ -102,15 +102,15 @@ set: Seats | 15 | 25
 set: Amount | $18,000 | $30,000
 ```
 
-You can also ask Otto which deals need attention. In this example, it lists three that close soon, then offers to fix an amount that's out of date:
+On Pro, you can also ask Otto which deals need attention. In this example, it lists three that close soon, then offers to fix an amount that's out of date:
 
 ![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000 with the Confirm button ringed](/assets/blog/product/otto-deals-this-week.webp "Nothing changes until you press Confirm")
 
 The pipeline board works much like Pipedrive's. Each column adds up its deals, and each card shows the company, amount, close date and owner:
 
-![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on Pro and up")
+![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on every plan")
 
-When the board needs new deals, Otto finds leads with work emails from one sentence, and a workflow writes to them from your own mailbox until they reply. Everything they say goes into Omniscience, a shared memory of every customer conversation that your team can ask questions. The Pipedrive importer brings your existing deals, people and notes across.
+When the board needs new deals, Otto finds leads with work emails from one sentence, and a workflow writes to them from your own mailbox until they reply. From Multichannel, at $79, it can also send LinkedIn connection requests and messages from your own account. Everything they say goes into Omniscience, a shared memory of every customer conversation that your team can ask questions on Pro. The Pipedrive importer brings your existing deals, people and notes across.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=pipedrive-alternatives&start=crm
@@ -119,26 +119,27 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Pros:**
 
 - [Lead lists with work emails from a plain description](/product/find-leads/)
-- [Suggested deal updates from every call](/product/meetings/)
+- [Suggested deal updates from every call, on Pro](/product/meetings/)
 - [Email follow-ups that stop when the buyer replies](/product/workflows/)
-- [Answers that show the quote behind each fact](/product/ask-ai/)
+- [Answers that show the quote behind each fact, on Pro](/product/ask-ai/)
 - [Gmail and Outlook sync for email and calendar](/product/email-sync/)
 - [Your own fields, record types and stages](/product/data-model/)
-- [Skills that keep every rep's work consistent](/product/skills/)
+- [Skills that keep every rep's work consistent, on Pro](/product/skills/)
 - [An importer that brings your Pipedrive records over](/integrations/)
-- [AI included in every seat](/pricing/)
+- [An agent that finds leads and AI that writes your emails, on every plan](/pricing/)
 
 **Cons:**
 
-- The pipeline board and forecast start on Pro at $59, so Growth won't replace your Pipedrive board.
+- Call notes, suggested deal updates and the forecast start on Pro at $139, so five people pay $695 a month for them. Pipedrive's Nova writes meeting recaps on every plan.
 - It has no phone dialer or bulk marketing email, so phone teams and newsletter senders will need a second tool.
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
-- 14-day free trial on every plan, no card needed
+- Email: [$39/seat/month billed annually](/pricing/)
+- Multichannel: $79/seat/month billed annually
+- Pro: $139/seat/month billed annually
+- Enterprise: Custom pricing
+- 14-day free trial of Pro, no card needed
 
 ### 2. HubSpot
 
@@ -580,14 +581,14 @@ Email sync, and the board is fine | [~ Upgrade to Growth] | Less work than chang
 Forms and chat for your website | [~ Upgrade to Premium] | LeadBooster is included
 Calls, texts and email in one place | [+ Close] | They're part of every plan
 Marketing and sales on one database | [+ HubSpot] | Forms and emails show on the deal
-New leads, call notes and deal updates | [+ Omniscient] | Otto does the work, you approve it
+New leads, call notes and deal updates | [+ Omniscient Pro] | Otto does the work, you approve it
 ```
 
 ### What's hard to replace
 
 [Pipedrive](https://www.pipedrive.com/en) also has features that are hard to replace:
 
-- **A visual pipeline on every plan:** Reps drag deals through stages, and the board shows what to work on next. On Omniscient, the board starts on Pro.
+- **A visual pipeline on every plan:** Reps drag deals through stages, and the board shows what to work on next. Omniscient has a board on every plan too.
 - **Nova on every plan:** It records and transcribes meetings, then drafts a recap and CRM updates that you approve in one click.
 - **An AI Sales Assistant:** It suggests which deals and leads to work next, which helps when a rep's board is full.
 - **Unlimited contacts:** Pipedrive limits leads and deals instead, and a top-up raises one limit without a plan change.
@@ -611,7 +612,7 @@ Connect one inbox on day one and look again on Friday. If a rep still types in p
 
 ### 3. Where call notes end up
 
-Log one real call and see what happens to the notes and the next step. This shows you how much typing you'll save. In Omniscient, a call ends up as a short summary, with next steps under each person's name:
+Log one real call and see what happens to the notes and the next step. This shows you how much typing you'll save. In Omniscient Pro, a call ends up as a short summary, with next steps under each person's name:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a Google Meet call")
 
@@ -657,7 +658,7 @@ You run it from Settings, then Imports. Pick Pipedrive at the top and press Conn
 
 ![Omniscient's Imports page with Pipedrive picked, a Connect Pipedrive button and two finished imports from other CRMs below it](/assets/blog/product/import-pipedrive.webp "One click to connect Pipedrive")
 
-Once your deals are in, Otto reads new meetings and emails and suggests a stage, amount or next step, with the customer's words behind each one. Your board doesn't change until you accept.
+Once your deals are in, Otto on Pro reads new meetings and emails and suggests a stage, amount or next step, with the customer's words behind each one. Your board doesn't change until you accept.
 
 If typing is your main complaint, our guide to the [CRM with automatic data entry](/blog/crm-with-automatic-data-entry/) looks at that one job. For agents and call notes, read about the [best AI CRM](/blog/best-ai-crm/).
 

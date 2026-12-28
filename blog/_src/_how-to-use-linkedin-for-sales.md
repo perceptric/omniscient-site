@@ -141,7 +141,7 @@ Do the typing by hand. LinkedIn doesn't allow unauthorized extensions and bots t
 
 I'd split it like this. LinkedIn tells you about people: where they work, who they know, what changed. Your CRM remembers the deal: what was said, what's promised, what's next.
 
-[Omniscient](/) is the CRM we make, and it doesn't read LinkedIn. It handles the second half. Emails and calls land on the deal by themselves, you get [a brief before each meeting](/product/meetings/), and once you've saved a person it can [track their job changes](/product/find-leads/) from its own data, so you may hear about Priya before day nineteen. What it can't do is notice that Mr. Aldous exists. That part's still yours.
+[Omniscient](/) is the CRM we make, and it doesn't follow what people post on LinkedIn. It handles the second half. Emails and calls land on the deal by themselves, you get [a brief before each meeting](/product/meetings/), and once you've saved a person it can [track their job changes](/product/find-leads/) from its own data, so you may hear about Priya before day nineteen. What it can't do is notice that Mr. Aldous exists. That part's still yours.
 
 ![A deal record in Omniscient with the stage, next meeting, people and a suggested next step](/assets/blog/product/deal-record.webp "Who's in the deal, what's next, and what changed")
 

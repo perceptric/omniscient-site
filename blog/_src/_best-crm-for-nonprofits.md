@@ -74,11 +74,11 @@ Each grant application can be a deal with a deadline, and then a project with re
 
 [Omniscient](/) can't take a donation or print a receipt. It's for the 40 partners and the handful of people who give a lot, where everything depends on knowing them.
 
-It keeps every email and call with a foundation. It tells you when a contact there moves on, so you don't write to someone who left in June. And it can find companies near your river that look like the ones already helping.
+It keeps every email with a foundation, and on Pro the calls too. It tells you when a contact there moves on, so you don't write to someone who left in June. And it can find companies near your river that look like the ones already helping.
 
 ![A brief before a meeting in Omniscient, with past conversations and open questions](/assets/blog/product/meeting-prep.webp "Before you meet the foundation again")
 
-**Four people pay:** [$156 a month on Basic](/pricing/), or $39 if one person does the fundraising.
+**Four people pay:** [$156 a month on Email](/pricing/), or $39 if one person does the fundraising. Notes from calls are on Pro, at $139 a seat.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-nonprofits&start=crm

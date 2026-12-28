@@ -55,9 +55,9 @@ Then it does the part Outlook can't. Ask for "operations managers at wineries in
 
 It lives in its own window, not in a panel inside Outlook. If you want to stay in the inbox all day, look at Salesflare.
 
-**Good:** fills itself in, finds customers, reads Teams calls. **Less good:** no Outlook sidebar, no free plan.
+**Good:** fills itself in, finds customers, reads Teams calls on Pro. **Less good:** no Outlook sidebar, no free plan.
 
-**Price:** [from $39 a seat](/pricing/), plus leads. Six people pay $234 a month on Basic.
+**Price:** [from $39 a seat](/pricing/), or $139 on Pro with the Teams notes. Six people pay $234 a month on Email, with 4,500 verified contacts included.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-outlook&start=crm
@@ -153,7 +153,7 @@ Freshsales has an Outlook add-on and a phone and chat of its own. The Growth pla
 
 ## Outlook CRMs compared
 
-![Monthly price for six Outlook users: Freshsales $54, Less Annoying CRM $90, HubSpot Starter $120, Nutshell $150, Salesflare $174, Nimble $179, Attio Plus $215, Omniscient Basic $234 plus leads, folk Premium $288, Dynamics 365 $390](/assets/blog/best-crm-for-outlook/six-people.svg)
+![Monthly price for six Outlook users: Freshsales $54, Less Annoying CRM $90, HubSpot Starter $120, Nutshell $150, Salesflare $174, Nimble $179, Attio Plus $215, Omniscient Email $234, folk Premium $288, Dynamics 365 $390](/assets/blog/best-crm-for-outlook/six-people.svg)
 
 ```tools
 Tool | Domain | Inside Outlook? | Own Exchange server? | Starting price

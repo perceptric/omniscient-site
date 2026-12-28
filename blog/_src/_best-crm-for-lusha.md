@@ -82,23 +82,24 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Pros:**
 
 - [Finds the person and says why](/product/find-leads/)
-- $0.04 a lead on Basic
+- 750 verified contacts a seat each month on Email
 - [Writes from your own mailbox](/product/outreach/)
 
 **Cons:**
 
 - No dialer
 - No direct Lusha connection
-- Leads are bought 50 at a time
+- A mobile number uses 10 of your contacts
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn
+- Pro: $139/month, with 1,500 contacts
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Two people pay:** $78 a month on Basic, plus leads
+**Two people pay:** $78 a month on Email, with 1,500 verified contacts included
 
 ### 3. Pipedrive
 
@@ -303,7 +304,7 @@ A Zap connects the two. It's the most hands-off way to keep a contact warm on th
 ```tools
 Tool | Domain | Lusha connection | Two people a month | Best for
 HubSpot | hubspot.com | Direct, with signals | $0 | Good reasons to call
-Omniscient | tryomniscient.com | Finds people itself | $78 plus leads | One tool, email first
+Omniscient | tryomniscient.com | Finds people itself | $78 | One tool, email first
 Pipedrive | pipedrive.com | Direct, can overwrite | See Pipedrive's site | Refreshing old deals
 Salesforce | salesforce.com | Direct, bulk refresh | $50 | Large databases
 Zoho CRM | zoho.com | Direct, fills new leads | $0 | Website leads
@@ -334,7 +335,7 @@ One more thing. A number in Lusha isn't permission to call it. The rules depend 
 
 For two people, start with HubSpot's free plan. The connection is direct and the signals give you something to say. Capsule is the calmer choice, and Close is the one to pay for if you'll truly phone all hundred.
 
-If you write first and call later, you might not need two tools. [Omniscient](/) gives you 300 leads in the trial, so you can compare them with the people you'd have bought.
+If you write first and call later, you might not need two tools. [Omniscient](/) gives you 300 verified contacts in the trial, so you can compare them with the people you'd have bought.
 
 **Read more:** our list of [CRMs for founders](/blog/best-crm-for-founders/), or [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/).
 

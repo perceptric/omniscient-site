@@ -218,7 +218,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Finds company bookings](/product/find-leads/)
 - Writes and follows up for you
-- [Ask Otto](/product/ask-ai/) who to chase today
+- [Ask Otto](/product/ask-ai/) who to chase today, on Pro
 
 **Cons:**
 
@@ -228,12 +228,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn
+- Pro: $139/month, with 1,500 contacts
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Two people pay:** $78 a month on Basic, plus leads
+**Two people pay:** $78 a month on Email, with 1,500 verified contacts included
 
 ## The 7 compared
 
@@ -245,7 +246,7 @@ HubSpot | hubspot.com | Own form or Zapier | $0 | Instant answers
 Copper | copper.com | Own form or Zapier | $46 | Gmail
 Pipedrive | pipedrive.com | Zapier | See Pipedrive's site | Many inquiries
 Less Annoying CRM | lessannoyingcrm.com | Zapier | $30 | Hating software
-Omniscient | tryomniscient.com | Own form | $78 plus leads | Company events
+Omniscient | tryomniscient.com | Own form | $78 | Company events
 ```
 
 ![Monthly price for two people: HubSpot $0, Nutshell $26, Less Annoying CRM $30, Capsule $36, Copper $46, Omniscient $78](/assets/blog/best-crm-for-squarespace/two-people.svg)
@@ -291,5 +292,5 @@ A: A Zapier link won't, because it works after the form is sent. An embedded for
 ```
 
 ```cta
-Saturdays sell themselves. Find companies for the Wednesdays, 300 leads free.
+Saturdays sell themselves. Find companies for the Wednesdays, 300 contacts free.
 ```

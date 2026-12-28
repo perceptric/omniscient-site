@@ -54,7 +54,7 @@ What's wrong with the base?
 ```
 
 ```tools
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly, plus leads](/pricing/) | B2B teams that want the CRM to do the work around the records
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | B2B teams that want the CRM to do the work around the records
 Attio | attio.com | A flexible CRM built on objects and lists | $0 for up to 3 seats | People who love Airtable's data model
 folk | folk.app | A light CRM for contacts and relationships | $24 per user a month, billed yearly | Agencies and partnerships
 monday CRM | monday.com | A CRM built from colorful boards | $12 per seat a month, billed yearly, from 3 seats | Teams that sell and then deliver
@@ -83,7 +83,7 @@ It also does something a base can't do on its own: [find people to sell to](/pro
 
 **Not so good for:** the rest of your base. If the same Airtable also runs booth inventory, freelancers and the holiday calendar, leave those tables where they are. Call notes and deal updates also start on Pro, so the cheapest plan won't write up your meetings.
 
-**Price:** Basic is $39 a seat a month billed yearly, Pro is $69. Leads are extra, from $0.04 each on Basic. There's a 14-day trial and no free plan.
+**Price:** Email is $39 a seat a month billed yearly, with 750 verified contacts. Multichannel, with LinkedIn, is $79, and Pro is $139. There's a 14-day trial and no free plan.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=airtable-crm-alternatives&start=crm
@@ -197,7 +197,7 @@ Its homepage says "More than a spreadsheet, less than a CRM". [Less Annoying CRM
 
 Here's the bill for our three booth sellers, on the first plan that would actually do the job. For monday that's Standard, because of email sync. For HubSpot it's three Starter seats, since the free plan ends at two.
 
-![Monthly cost for three sellers, billed yearly: Twenty Pro $27, Notion Plus $30, Less Annoying CRM $45, monday CRM Standard $51, HubSpot Starter $60, folk Standard $72, Attio Plus $110, Omniscient Basic $117 before leads, Streak Pro $147](/assets/blog/airtable-crm-alternatives/three-sellers.svg "Twenty, Notion, monday, folk, Attio, Omniscient and Streak on yearly billing. Checked December 2026")
+![Monthly cost for three sellers, billed yearly: Twenty Pro $27, Notion Plus $30, Less Annoying CRM $45, monday CRM Standard $51, HubSpot Starter $60, folk Standard $72, Attio Plus $110, Omniscient Email $117, Streak Pro $147](/assets/blog/airtable-crm-alternatives/three-sellers.svg "Twenty, Notion, monday, folk, Attio, Omniscient and Streak on yearly billing. Checked December 2026")
 
 Attio can also be free here, since three seats fit on its free plan. And put the 12 hours next to these numbers. If your time is worth $40 an hour, the logging costs you $480 a month, which is more than anything on the chart.
 

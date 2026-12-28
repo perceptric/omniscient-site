@@ -23,7 +23,7 @@ What you need changes fast in the first two years, so this guide goes by number 
 kind: rows
 # The stack at three sizes
 0 to 10 customers | [+ $0 a month] | Free plans and a lot of phone calls
-10 to 30 customers | [~ Under $190] | A proper CRM, and one way to reach new people
+10 to 30 customers | [~ $186 to $298] | A proper CRM, and one way to reach new people
 First sales hire | [= Per person] | Rules, reports and a shared way of working
 ```
 
@@ -49,7 +49,7 @@ You'll find your first ten customers by hand anyway. Amira calls the clinic her 
 
 One thing to do properly from day one: write down why each clinic said yes or no, in their words. It takes two minutes. By customer ten it's the most valuable thing you own.
 
-## Stage 2: ten to thirty customers, under $190 a month
+## Stage 2: ten to thirty customers, $186 to $298 a month
 
 You know this stage has started when something slips. Ben promises a clinic a call after their holiday and forgets. Both of you email the same practice manager. It's time to pay for two things: a CRM that keeps itself up to date, and a steady way to reach new clinics.
 
@@ -72,22 +72,22 @@ You get a good tool for each job, and you can swap one without touching the othe
 
 | Tool | Plan | For two sellers |
 |---|---|---|
-| Omniscient | Pro, $69 per seat | $138 |
-| Leads | 500 a month at $0.03 | $15 |
+| Omniscient | Pro, $139 per seat | $278 |
+| Leads | 3,000 verified contacts a month | Included |
 | Calendly | Standard, $10 per seat | $20 |
-| Total | | $173 a month |
+| Total | | $298 a month |
 
 **[Omniscient](/)** is ours, so weigh this part accordingly. It covers finding clinics, emailing them, the CRM, and notes from Google Meet, Zoom and Teams calls. A reply lands on the right clinic because it's all the same place. What you give up is choice: if you love lemlist's way of doing campaigns, you'll miss it. It also doesn't have a phone dialer. If vets turn out to answer the phone and nothing else, [Close](https://www.close.com/pricing) from $35 per user is a better center for your stack.
 
 All prices are per month with yearly billing. Paying month to month costs more, and for a startup it can still be the smarter choice, since you may well change your mind in April.
 
-![Monthly cost for two sellers: separate tools come to $186 and the all-in-one option to $173](/assets/blog/sales-stack-for-startups/two-options.svg)
+![Monthly cost for two sellers: separate tools come to $186 and the all-in-one option to $298](/assets/blog/sales-stack-for-startups/two-options.svg)
 
-The two come out within $13 of each other, so don't decide on price. Decide on which problem you'd rather have: gluing tools together, or living with one maker's choices.
+Separate tools are $112 a month cheaper. Ours comes with far more contacts, 3,000 a month where lemlist's credits cover up to 400, and you don't have to connect anything. If you're happy to write your own call notes, our Email plan is $78 for two, and with Calendly that's $98. After that, decide which problem you'd rather have: gluing tools together, or living with one maker's choices.
 
 ### Is it worth it?
 
-At $3,000 a customer, the stack costs a little over $2,000 a year. One extra clinic pays for it. If it doesn't bring you one in twelve months, the tools aren't the issue.
+Separate tools cost a little over $2,200 a year, and ours about $3,600. At $3,000 a customer, one or two extra clinics pay for it. If it doesn't bring you one in twelve months, the tools aren't the issue.
 
 ## Stage 3: the first sales hire
 

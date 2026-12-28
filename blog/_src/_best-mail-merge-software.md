@@ -210,7 +210,7 @@ Nimble works with Microsoft 365 as well as Google. Pick a group, use any field y
 
 **Best for:** a merge that carries on until somebody answers
 
-With a normal merge, each email gets a different name. With ours, each email can be about something different. Otto looks at what you know about each person, the last call, what they asked for, and writes from that. You read them before they go.
+With a normal merge, each email gets a different name. With ours, each email can be about something different. Otto looks at what you know about each person, the last email, what they asked for, and writes from that. You read them before they go.
 
 They're sent from your own mailbox. If someone doesn't reply, a second one goes out after a few days. As soon as they answer, it stops, and the answer's sorted for you.
 
@@ -236,10 +236,11 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn steps
+- Pro: $139/month, with 1,500 contacts and call notes
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
 ## The 8 compared
 

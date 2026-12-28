@@ -51,7 +51,7 @@ Affinity has thought about bankers. It scores each relationship from email and c
 
 Each banker decides what the others can see. That isn't the same as a formal wall between deal teams. If you need one, choose Affinity or Salesforce. Roles and audit logs are on Enterprise.
 
-**Six people, one year:** [$4,968 on Pro](/pricing/).
+**Six people, one year:** [$10,008 on Pro](/pricing/), which is the plan that reads calls.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-investment-banking&start=crm
@@ -120,7 +120,7 @@ DealCloud, by Intapp, is the other name you'll hear. We haven't reviewed it. Put
 ```tools
 Tool | Domain | Best for | Walls between deal teams | Price for 6 people
 Affinity | affinity.co | Boutiques to mid-size banks | Yes | [$12,000/year](https://www.affinity.co/pricing)
-Omniscient | tryomniscient.com | Coverage that keeps itself | Per person | [$4,968/year](/pricing/)
+Omniscient | tryomniscient.com | Coverage that keeps itself | Per person | [$10,008/year](/pricing/)
 Salesforce | salesforce.com | Large banks | Yes, with setup | [$7,200/year](https://www.salesforce.com/sales/pricing/)
 Attio | attio.com | Buyer lists your way | Check the plan | [$2,580/year](https://attio.com/pricing)
 Dynamics 365 Sales | microsoft.com | Microsoft firms | Yes, with setup | [$4,680/year](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)

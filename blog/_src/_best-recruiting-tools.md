@@ -230,14 +230,15 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - Not for candidates or applications
 - No free plan
-- LinkedIn messages are sent by you
+- LinkedIn messages need Multichannel, at $79
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn
+- Pro: $139/month, with 1,500 contacts
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
 ## All 8 compared
 

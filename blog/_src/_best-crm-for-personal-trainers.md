@@ -224,7 +224,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Finds companies near you](/product/find-leads/)
 - Writes and follows up while you train
-- [Ask it](/product/ask-ai/) who hasn't answered
+- [Ask it](/product/ask-ai/) who hasn't answered, on Pro
 
 **Cons:**
 
@@ -234,12 +234,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/) with 750 verified contacts
+- Multichannel: $79/month with 1,000 contacts, adds LinkedIn
+- Pro: $139/month with 1,500 contacts, adds call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**One trainer pays:** $39 a month on Basic, plus leads
+**One trainer pays:** $39 a month on Email
 
 ## All 7 next to each other
 
@@ -251,7 +252,7 @@ Less Annoying CRM | lessannoyingcrm.com | Notes, reminders | $15 | Remembering p
 HubSpot | hubspot.com | Forms, booking link | $0 | Starting free
 Mindbody | mindbodyonline.com | Classes, payments | From $79 | Studios
 HighLevel | gohighlevel.com | Ads, texts, pages | $97 | Paid ads
-Omniscient | tryomniscient.com | Finds companies | $39 plus leads | Company classes
+Omniscient | tryomniscient.com | Finds companies | $39 | Company classes
 ```
 
 ![Monthly price for one trainer: HubSpot $0, Less Annoying CRM $15, Kommo $25, Omniscient $39, Mindbody $79, HighLevel $97, Trainerize up to $135](/assets/blog/best-crm-for-personal-trainers/one-trainer.svg)

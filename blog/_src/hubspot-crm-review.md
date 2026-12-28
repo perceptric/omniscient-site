@@ -247,7 +247,7 @@ A prep brief is a short summary of what a rep should know before a meeting. On P
 
 ### Otto drafts the follow-up
 
-After the call, Otto suggests a new amount and next step with the buyer's words beside each, and the rep decides what to accept. Otto can also write the reply. The draft below gives the buyer her price, then answers a question her IT director asked in another email:
+After the call, also on Pro, Otto suggests a new amount and next step with the buyer's words beside each, and the rep decides what to accept. Otto can also write the reply. The draft below gives the buyer her price, then answers a question her IT director asked in another email:
 
 ![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft from Otto. The rep edits it and presses send.")
 
@@ -255,13 +255,20 @@ To do this, Otto works from [skills](/product/skills/), which are set playbooks 
 
 ### Anyone can take over an account
 
-[Omniscience](/product/omniscience/) is a shared memory that keeps every customer conversation. When someone new takes over an account, they can ask what the customer was promised and get the quote with its date.
+[Omniscience](/product/omniscience/) is a shared memory that keeps every customer conversation. When someone new takes over an account, they can ask Otto on Pro what the customer was promised and get the quote with its date.
 
 ### What Omniscient costs, and its limits
 
-Omniscient has no bulk marketing email, so if your marketers send a newsletter each week, keep HubSpot for it. It also has no phone dialer. The pipeline board and forecast require Pro, deal reviews require Enterprise, and it's a newer product with a shorter track record.
+Omniscient has no bulk marketing email, so if your marketers send a newsletter each week, keep HubSpot for it. It also has no phone dialer. The pipeline board is on every plan, but call notes, the forecast and deal reviews require Pro, and it's a newer product with a shorter track record.
 
-[Omniscient's plans](/pricing/) cost $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly, with the CRM's AI included. For the same four reps, Pro is $236 a month, or $2,832 for the year, with no onboarding fee.
+[Omniscient's plans](/pricing/) cost $39 per seat a month on Email, $79 on Multichannel and $139 on Pro, billed yearly, and Enterprise has a custom price.
+
+What you'd pay for the same four reps depends on what they need:
+
+- **Follow-up emails that send themselves:** Email is $156 a month, or $1,872 for the year. That's less than a third of HubSpot Professional's first year.
+- **A forecast as well:** Pro is $556 a month, or $6,672 for the year. HubSpot Professional costs less, at $5,820 to $6,300 in the first year and $4,320 to $4,800 after that.
+
+Pro also includes call notes, meeting briefs, one LinkedIn account per seat and 1,500 verified contacts a seat each month, and there's no onboarding fee on any of these plans.
 
 ### You can try it with your HubSpot data
 
@@ -291,7 +298,7 @@ A: No, they expire at the end of each period. Credits are a monthly allowance fo
 Q: Is HubSpot good for small businesses?
 A: Yes, especially if you run marketing and sales together, since newsletters, landing pages, forms and the pipeline share one database. Two people can start free. Look at the Professional price early, because that's where automated follow-up begins. Funded startups can get 90% off the first year.
 Q: What's the best CRM if you need more than HubSpot's sales tools?
-A: We'd recommend Omniscient, an agentic CRM for the whole sales motion. Its agent, Otto, finds leads, preps meetings and suggests deal updates, from $39 a seat a month billed yearly. Forecasting starts on Pro at $59. If your team sells mostly by phone, Close may be the better fit.
+A: We'd recommend Omniscient, an agentic CRM for the whole sales motion. Its agent, Otto, finds leads on every plan, from $39 a seat a month billed yearly. Meeting briefs, suggested deal updates and forecasting start on Pro at $139. If your team sells mostly by phone, Close may be the better fit.
 ```
 
 ```cta

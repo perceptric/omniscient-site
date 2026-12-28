@@ -189,7 +189,7 @@ Omniscient does the whole line itself. Otto finds people who fit, tells you why,
 
 ![A follow-up workflow in Omniscient: wait three days, check for a reply, then write again or tell the owner](/assets/blog/product/workflow.webp "It writes again only if they haven't answered")
 
-It's not a Salesforge replacement for everyone. Salesforge spreads tens of thousands of emails over many mailboxes and automates LinkedIn. We don't do either. LinkedIn steps come to you as a reminder, and you send them. There's no ready-made link between the two tools.
+It's not a Salesforge replacement for everyone. Salesforge spreads tens of thousands of emails over many mailboxes, and we're made for smaller numbers. LinkedIn we can do: from the Multichannel plan, connection requests and messages go out from your own account, in words you wrote. On Email, that's an extra $25 a month for each LinkedIn account. There's no ready-made link between the two tools.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-salesforge&start=crm
@@ -199,22 +199,23 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [One tool from first name to deal](/product/outreach/)
 - [A reason next to each lead](/product/find-leads/)
-- Notes from the first call as well
+- Notes from the first call as well, on Pro
 
 **Cons:**
 
 - Not for high volumes
-- LinkedIn by hand
+- LinkedIn sending costs extra on the smallest plan
 - No Salesforge connection
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/) with 750 verified contacts
+- Multichannel: $79/month with 1,000 contacts, adds LinkedIn
+- Pro: $139/month with 1,500 contacts, adds call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Two people pay:** $78 a month on Basic, plus leads
+**Two people pay:** $78 a month on Email
 
 ### 7. Salesflare
 
@@ -282,7 +283,7 @@ Attio | attio.com | Needs an automation | $0 | Living lists
 Salesforce | salesforce.com | Change the lead status | $200 | Lead status teams
 folk | folk.app | Needs a Zap | $96 | Warm groups
 Pipedrive | pipedrive.com | Create a deal, by Zapier | See Pipedrive's site | Callers
-Omniscient | tryomniscient.com | Not needed, same tool | $78 plus leads | Fewer, better emails
+Omniscient | tryomniscient.com | Not needed, same tool | $78 | Fewer, better emails
 Salesflare | salesflare.com | Add a contact, by Zapier | $58 | No typing
 Streak | streak.com | Add an entry, by Zapier | $138 | Gmail
 ```

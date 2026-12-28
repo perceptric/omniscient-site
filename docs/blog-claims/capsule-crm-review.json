@@ -15,5 +15,5 @@
 {"id":"transpond","claim":"Transpond is Capsule's separate marketing platform","status":"supported","evidence":"https://capsulecrm.com/pricing/"},
 {"id":"leaving","claim":"Export is CSVs without attachments; data deleted 14 days after cancelling","status":"supported","evidence":"https://capsulecrm.com/support/account-and-security/exporting-and-canceling-your-account/"},
 {"id":"others","claim":"Copper works inside Gmail and Google Calendar; Copper Basic $23 a seat billed yearly; Close has calling on every plan, Essentials $35 a user billed yearly","status":"supported","evidence":"https://www.copper.com/pricing and https://www.close.com/pricing"},
-{"id":"omni","claim":"Omniscient from $39 a seat a month billed yearly plus $0.04 a lead on Basic; call notes and deal suggestions on Pro; 14-day trial; 5 seats $195","status":"supported","evidence":"https://tryomniscient.com/pricing/"},
+{"id":"omni","claim":"Omniscient from $39 a seat a month billed yearly on Email with 750 verified contacts; Pro $139; call notes and deal suggestions on Pro; 14-day trial; 5 seats $195","status":"supported","evidence":"https://tryomniscient.com/pricing/"},
 {"id":"example","claim":"A design studio with five people, eleven weeks of work, Track days 1, 3, 14, 21, three clients in the trial","status":"example","evidence":"Sample business; 14+7=21"}]}

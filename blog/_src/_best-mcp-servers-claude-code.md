@@ -177,7 +177,7 @@ It searches messages and reads threads, so the reason behind a decision ends up 
 
 Here's the surprise. We're a CRM. We've got no business in a terminal, and if you're not at a company that sells something, skip us.
 
-But if you are, somebody in sales knows exactly why the export feature matters, and you're building it from a ticket that says "improve export". Ask Omniscient instead: "Who's asked for a better export, in their own words?" You'll get names, quotes and dates from real calls and emails. It's remarkable how much better a feature gets when you know Dana needs it by the 18th for her auditors.
+But if you are, somebody in sales knows exactly why the export feature matters, and you're building it from a ticket that says "improve export". Ask Omniscient instead: "Who's asked for a better export, in their own words?" You'll get names, quotes and dates from real emails, and from calls on the Pro plan. It's remarkable how much better a feature gets when you know Dana needs it by the 18th for her auditors.
 
 ```
 claude mcp add --transport http omniscient https://app.tryomniscient.com/api/mcp

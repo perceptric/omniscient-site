@@ -210,12 +210,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn
+- Pro: $139/month, with 1,500 contacts
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Three people pay:** $117 a month on Basic, or $207 on Pro, plus leads
+**Three people pay:** $117 a month on Email, or $417 on Pro with the website visits
 
 ### 7. Nutshell
 
@@ -312,7 +313,7 @@ Jetpack CRM | jetpackcrm.com | Is a plugin | $0 to start | Quotes and invoices
 FluentCRM | fluentcrm.com | Is a plugin | $0 to start | Newsletters
 Pipedrive | pipedrive.com | Zapier or form plugin | See Pipedrive's site | Following quotes
 Zoho CRM | zoho.com | Own plugin | $0 | No budget
-Omniscient | tryomniscient.com | Webhook | $117 plus leads | Finding companies
+Omniscient | tryomniscient.com | Webhook | $117 | Finding companies
 Nutshell | nutshell.com | Zapier, included | $39 | Help with setup
 Attio | attio.com | Zapier | $0 | Own lists
 Salesforce | salesforce.com | Plugins by others | $300 | Large companies
@@ -340,7 +341,7 @@ And keep the email notification switched on. Belt, meet braces.
 
 HubSpot is the quickest good answer, and Zoho CRM is the cheapest one for three people. If you'd like everything inside WordPress, take Jetpack CRM for quotes or FluentCRM for newsletters.
 
-When the form goes quiet and you want to go and find the work yourself, [try Omniscient for 14 days](/). It comes with 300 leads.
+When the form goes quiet and you want to go and find the work yourself, [try Omniscient for 14 days](/). It comes with 300 verified contacts.
 
 **Read more:** our [HubSpot CRM review](/blog/hubspot-crm-review/), or the [best CRMs for startups](/blog/best-crm-for-startups/).
 

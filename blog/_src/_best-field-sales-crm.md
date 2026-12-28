@@ -89,7 +89,7 @@ It earns its place for the other day of the week, the fifth one. It finds new sh
 ![A brief before a visit in Omniscient, with history and open questions](/assets/blog/product/meeting-prep.webp "Read this in the parking lot, then go in")
 
 **In the car:** a brief to read, WhatsApp history.
-**Six reps pay:** [$234 a month on Basic](/pricing/), $414 on Pro.
+**Six reps pay:** [$234 a month on Email](/pricing/), or $834 on Pro, which has the page to read before a visit.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-field-sales-crm&start=crm

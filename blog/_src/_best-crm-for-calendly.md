@@ -58,7 +58,7 @@ The brief does the detective work: who they are, what the company does and anyth
 
 After the call, you get notes, suggested deal updates and a drafted follow-up. The answers from your Calendly questions stay in the calendar event, so they won't fill in separate fields.
 
-**Price:** [from $39 a seat, with briefs and call notes on Pro at $69](/pricing/).
+**Price:** [from $39 a seat, with briefs and call notes on Pro at $139](/pricing/).
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-calendly&start=crm
@@ -165,7 +165,7 @@ It takes 15 minutes. If two of the five fail, you'll be glad it was you who foun
 
 If you mostly want bookings recorded and corrected when people change their minds, choose HubSpot. If you book by text and phone, choose Close.
 
-If what you want is to walk into the call prepared and walk out with the follow-up written, choose [Omniscient](/). The booking is the easy part. The half hour after it is where the kitchen gets sold.
+If what you want is to walk into the call prepared and walk out with the follow-up written, choose [Omniscient](/) on its Pro plan. The booking is the easy part. The half hour after it is where the kitchen gets sold.
 
 ```faq
 Q: Does Calendly have a CRM?

@@ -10,7 +10,7 @@
   },
   {
    "id": "omniscient",
-   "claim": "Omniscient: Basic $39, Pro $69, Enterprise $339 a seat a month billed yearly ($47, $83, $407 monthly), leads from $0.04, 14-day trial with 300 leads and no card; pipeline board, outreach, past and new email sync, custom objects, workflows and MCP on every plan; call notes from Zoom, Meet and Teams transcripts, deal updates with quotes, forecast, asking about deals and free seats for teammates who don't sell on Pro; roles and field permissions and SSO on Enterprise; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn steps wait in To do; no dialer, no bulk newsletters",
+   "claim": "Omniscient: Email $39, Multichannel $79, Pro $139 a seat a month billed yearly ($47, $95, $167 monthly), Enterprise custom price, 750 verified contacts a month on Email, 14-day trial with 300 verified contacts and no card; pipeline board, outreach, past and new email sync, custom objects, workflows and MCP on every plan; call notes from Zoom, Meet and Teams transcripts, deal updates with quotes, forecast, and asking about deals on Pro; no free seats; roles and field permissions and SSO on Enterprise; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn steps wait in To do; no dialer, no bulk newsletters",
    "status": "supported",
    "evidence": "https://tryomniscient.com/pricing/ and the product pages"
   },
@@ -94,7 +94,7 @@
   },
   {
    "id": "math",
-   "claim": "Six seats: Omniscient $234 and $414; Nutshell Pro $252; HubSpot $120 and $540; Freshsales $54, $234, $354; Attio Plus $215 and Pro $495; Capsule $108 and $216; Close $210 and $594; monday ten seats $170 and $280; Salesforce $150 and $600; Less Annoying CRM $90",
+   "claim": "Six seats: Omniscient $234 and $834; Nutshell Pro $252; HubSpot $120 and $540; Freshsales $54, $234, $354; Attio Plus $215 and Pro $495; Capsule $108 and $216; Close $210 and $594; monday ten seats $170 and $280; Salesforce $150 and $600; Less Annoying CRM $90",
    "status": "math",
    "evidence": "6x39, 6x69, 6x42, 6x20, 6x90, 6x9, 6x39, 6x59, 40+5x35, 100+5x79, 6x18, 6x36, 6x35, 6x99, 10x17, 10x28, 6x25, 6x100, 6x15"
   },

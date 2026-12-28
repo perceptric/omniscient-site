@@ -89,7 +89,7 @@ After the first meeting, Otto writes the notes and suggests what to change on th
 
 **Look elsewhere if** your reps dial all day, because there's no built-in phone. It's also a younger product than most on this list, so spend the trial on real deals.
 
-**What you'll pay:** [Basic is $39 a seat](/pricing/) and covers leads, outreach and the pipeline. Pro is $69 and adds call notes, meeting briefs and the forecast. Leads cost extra, from $0.02 to $0.04 each by plan. The trial is 14 days with 300 leads and no card.
+**What you'll pay:** [Email is $39 a seat](/pricing/) and covers finding leads, outreach and the pipeline, with 750 verified contacts a month. Multichannel is $79 and adds LinkedIn. Pro is $139 and adds call notes, suggested deal updates, meeting briefs, the forecast and questions to Otto. The trial is 14 days with 300 verified contacts and no card.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-software&start=crm
@@ -253,11 +253,11 @@ There's one plan. It costs $15 a user, everything is in it, and a person answers
 
 Front-page prices compare the cheapest plans, and the cheapest plan rarely has automated follow-up. This chart shows the first plan that does, for ten people:
 
-![Monthly cost for ten people on the first plan with automated follow-up: Omniscient Basic $390 plus leads, monday CRM Pro $280, Freshsales Pro $390, Nutshell Pro $420, folk Premium $480, Attio Pro $811, Copper Business $990, Close Growth $990, HubSpot Professional $1,000 and Salesforce Pro Suite $1,000](/assets/blog/best-crm-software/ten-people.svg)
+![Monthly cost for ten people on the first plan with automated follow-up: monday CRM Pro $280, Omniscient Email $390, Freshsales Pro $390, Nutshell Pro $420, folk Premium $480, Attio Pro $811, Copper Business $990, Close Growth $990, HubSpot Professional $1,000 and Salesforce Pro Suite $1,000](/assets/blog/best-crm-software/ten-people.svg)
 
 Some of these gaps are larger than the front page suggests. Freshsales goes from $90 to $390 for ten people. HubSpot goes from $200 to $1,000, before onboarding. Neither is a trick, and both list it clearly. But it's better to know in week one than in month four.
 
-Then add what the seat price leaves out. For Omniscient, that's leads: 1,000 a month on Basic is another $40. For Close, it's calls. For a CRM without leads, it's the database you buy next to it.
+Then add what the seat price leaves out. For Omniscient, 7,500 verified contacts a month are already in the $390, and extra ones cost $0.04 each. For Close, it's calls. For a CRM without leads, it's the database you buy next to it.
 
 ## How to test a CRM in one week
 
@@ -289,11 +289,11 @@ A: Pipedrive and Less Annoying CRM are the easiest to learn on this list. Pipedr
 Q: Is there good free CRM software?
 A: Yes. HubSpot is free for two users, Attio for three seats and Zoho CRM for three users. Check what's missing, though. Automated follow-up usually needs a paid plan.
 Q: How much does CRM software cost for ten people?
-A: On the first plan with automated follow-up, ten people pay from about $280 a month for monday CRM to $1,000 for HubSpot or Salesforce, on yearly billing. Omniscient Basic is $390 plus the leads you choose.
+A: On the first plan with automated follow-up, ten people pay from about $280 a month for monday CRM to $1,000 for HubSpot or Salesforce, on yearly billing. Omniscient Email is $390, with 7,500 verified contacts a month included.
 Q: How long does it take to set up a CRM?
 A: A small team can connect email and add live deals in a day. Salesforce and Dynamics 365 take longer, because someone has to set up fields, permissions and processes first.
 ```
 
 ```cta
-See your own pipeline in Omniscient, with 300 leads to start. The trial is free for 14 days.
+See your own pipeline in Omniscient, with 300 verified contacts to start. The trial is free for 14 days.
 ```

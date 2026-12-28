@@ -44,7 +44,7 @@ It's on this list because contracts usually aren't the bottleneck. The nine days
 
 You then send the envelope from DocuSign as you do today. A developer can connect the two with the [API and webhooks](/developers/).
 
-**Price:** [from $39 a seat](/pricing/). Deal briefs are on Pro, at $69.
+**Price:** [from $39 a seat](/pricing/). Deal briefs, and facts pulled from calls and emails, are on Pro, at $139.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-docusign&start=crm

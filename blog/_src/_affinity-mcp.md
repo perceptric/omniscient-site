@@ -134,7 +134,7 @@ Attio | attio.com | A CRM you shape yourself | Every plan | A fund that wants it
 
 **Attio** is for the person at the fund who enjoys building things. You can model funds, companies and people as you like, and its server can search notes by meaning, read call transcripts and even add fields. It's included on all plans. Expect to spend a week deciding how your data should look.
 
-**[Omniscient](/)** is ours, and I'll be plain: it isn't made for investing. There's no relationship score and no fund setup. Look at it if you're here because you sell something, or if you're a portfolio company whose investor swears by Affinity. It finds leads from a description, keeps every email and meeting on the right account, writes up your calls and suggests the next step. It [connects to Claude, ChatGPT and Cursor](/product/mcp/) on every plan, with read only as an option.
+**[Omniscient](/)** is ours, and I'll be plain: it isn't made for investing. There's no relationship score and no fund setup. Look at it if you're here because you sell something, or if you're a portfolio company whose investor swears by Affinity. It finds leads from a description, keeps every email and meeting on the right account, and on Pro it writes up your calls and suggests the next step. It [connects to Claude, ChatGPT and Cursor](/product/mcp/) on every plan, with read only as an option.
 
 ![Call notes in Omniscient with a summary, what was learned and the next steps for each side](/assets/blog/product/call-notes.webp "What a sales team gets after a call: who signs, what they compared, and who owes what")
 

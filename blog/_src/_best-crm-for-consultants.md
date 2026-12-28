@@ -54,15 +54,15 @@ This is what a list like that looks like before you pick anyone:
 
 ![A list of matching people in Omniscient after a request in plain words, with names, titles and companies](/assets/blog/product/otto-find-leads.webp "You choose who's worth a message")
 
-It also remembers. If a call ends with "ping me after the budget round", that promise is on the record with the words behind it:
+On Pro, it also remembers. If a call ends with "ping me after the budget round", that promise is on the record with the words behind it:
 
 ![Facts about a customer in Omniscient, each shown with the sentence from the email or call it came from](/assets/blog/product/facts-with-quotes.webp "What the client said, word for word, months later")
 
 If all your work comes through friends and you like it that way, you don't need this. A lighter tool is enough.
 
-**Good:** finds and contacts people for you, keeps every promise. **Less good:** no free plan, no invoices or time tracking.
+**Good:** finds and contacts people for you, keeps every promise on Pro. **Less good:** no free plan, no invoices or time tracking.
 
-**Ingrid pays:** [$41 a month](/pricing/): one Basic seat and 50 leads. Call notes are on Pro, at $69.
+**Ingrid pays:** [$39 a month](/pricing/): one Email seat, with 750 verified contacts a month. Call notes are on Pro, at $139.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-consultants&start=crm
@@ -152,7 +152,7 @@ Clarify records calls and writes summaries, and it saves your emails and contact
 
 ```tools
 Tool | Domain | What it does for you | One person pays | Watch out for
-Omniscient | tryomniscient.com | Finds and contacts new clients | [$39/month plus leads](/pricing/) | No free plan
+Omniscient | tryomniscient.com | Finds and contacts new clients | [$39/month](/pricing/) | No free plan
 folk | folk.app | Keeps a network warm | [$24/month](https://www.folk.app/pricing) | Deals need Premium
 HubSpot | hubspot.com | Catches people who find you | [$0](https://www.hubspot.com/products/sales) | Many menus
 Less Annoying CRM | lessannoyingcrm.com | Reminds you to follow up | [$15/month](https://www.lessannoyingcrm.com/pricing) | Manual entry

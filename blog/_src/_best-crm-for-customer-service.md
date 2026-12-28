@@ -107,7 +107,7 @@ Before a call, there's a short brief, so the customer hears "I saw the second de
 
 It also points out customers who've gone quiet. In service, silence isn't always good news.
 
-**Five people pay:** [$195 a month on Basic, $345 on Pro](/pricing/).
+**Five people pay:** [$695 a month on Pro](/pricing/), where the answers, briefs and call notes are. Email is $195, without those.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-customer-service&start=crm
@@ -125,7 +125,7 @@ monday service | monday.com | Yes | Not listed | [$310/month for 10 seats](https
 Brevo | brevo.com | No | Yes | [From $9/month](https://www.brevo.com/pricing/)
 Nutshell | nutshell.com | No | Yes | [$65/month](https://www.nutshell.com/pricing)
 Capsule | capsulecrm.com | No | No | [$90/month](https://capsulecrm.com/pricing/)
-Omniscient | tryomniscient.com | No | No | [$195/month](/pricing/)
+Omniscient | tryomniscient.com | No | No | [$695/month on Pro](/pricing/)
 ```
 
 ## Start with the ten questions you always get

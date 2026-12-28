@@ -91,7 +91,7 @@ If you're not a customer, don't choose Salesloft for the extension. You'd be buy
 
 This is ours, so weigh what I say. We came at the problem from the other side: if the CRM is connected to your inbox, there's no "Log" box to forget. Emails and meetings [go on the right record](/product/email-sync/) without you ticking anything.
 
-[Our extension](/product/chrome-extension/) is for the other tab, where you look people up. You save a person from their profile or a company from its website in one click. The side panel shows who on your team owns the account, the deal stage and the last emails, so you don't write to somebody your colleague called yesterday. If a follow-up plan has a LinkedIn step, the text waits there, and you send it yourself.
+[Our extension](/product/chrome-extension/) is for the other tab, where you look people up. You save a person from their profile or a company from its website in one click. The side panel shows who on your team owns the account, the deal stage and the last emails, so you don't write to somebody your colleague called yesterday. If a follow-up plan has a LinkedIn step, the text waits there, and you can send it yourself. On the Multichannel plan, our outreach can also send LinkedIn requests and messages from your own account, so weigh LinkedIn's rules (number 4 in the checklist below) before you switch that on.
 
 It works in Chrome, Edge, Arc and Brave, and only when you click.
 

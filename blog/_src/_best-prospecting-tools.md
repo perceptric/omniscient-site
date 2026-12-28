@@ -227,16 +227,17 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Cons:**
 
-- Leads cost a few cents each
+- Past the 750 contacts a month, more cost 4 cents each
 - No phone dialer
 - It's a CRM too, so it's more than a list
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/) with 750 verified contacts
+- Multichannel: $79/month with 1,000 contacts, adds LinkedIn
+- Pro: $139/month with 1,500 contacts, adds call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
 ## All 8 compared
 
@@ -249,7 +250,7 @@ lemlist | lemlist.com | Sending | $55 | People who put it off
 Cognism | cognism.com | Finding the number | Ask | Europe
 Clay | clay.com | Finding what to say | $0 | Clever small lists
 HubSpot | hubspot.com | Picking from your list | $0 | Lots of website visitors
-Omniscient | tryomniscient.com | Finding, checking, writing | $39 plus leads | One-person sales teams
+Omniscient | tryomniscient.com | Finding, checking, writing | $39 | One-person sales teams
 ```
 
 ## What does a list of 500 cost?
@@ -260,7 +261,7 @@ It depends how you pay. In this example, you want 500 people with an email addre
 kind: table
 # 500 people, one month
 Tool | You'd buy | It costs
-Omniscient | Basic, plus 500 leads at $0.04 | [+ $59]
+Omniscient | Email, with 750 contacts a month | [+ $39]
 Clay | Launch, or your own data accounts | [~ From $185]
 Sales Navigator | Core, and you find the emails yourself | [~ $119.99]
 ```
@@ -298,7 +299,7 @@ The third one's our favorite. People will tell you exactly what's wrong with a c
 
 Start with Apollo if this is all new. Take Lusha if you phone, and Sales Navigator if you sell to big companies where the hard part is finding Janet.
 
-If you'd like to say one sentence and get your Tuesday back, [try ours with 300 leads on the house](/product/find-leads/).
+If you'd like to say one sentence and get your Tuesday back, [try ours with 300 contacts on the house](/product/find-leads/).
 
 **Read more:** [CRMs for founders](/blog/best-crm-for-founders/) and [CRMs for startups](/blog/best-crm-for-startups/).
 

@@ -141,7 +141,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Finds owners and facility heads](/product/find-leads/)
 - [Notes and next steps](/product/meetings/) from calls on Pro
-- Free seats on Pro for people who don't sell
+- Verified contacts included with every seat
 
 **Cons:**
 
@@ -151,12 +151,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/) with 750 verified contacts
+- Multichannel: $79/month with 1,000 contacts, adds LinkedIn
+- Pro: $139/month with 1,500 contacts, adds call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Twelve people pay:** $276 a month for the four who sell on Pro, plus leads. The other eight get free seats
+**Twelve people pay:** $556 a month for the four who sell on Pro, or $156 on Email without the call notes
 
 ### 5. HubSpot
 
@@ -306,7 +307,7 @@ Tool | Domain | After you win | Four sellers a month | Best for
 Unanet CRM | unanet.com | Proposals, links to Unanet ERP | Ask | Many proposals
 Deltek Vantagepoint | deltek.com | Same system | Ask | One system for all
 Insightly | insightly.com | Becomes a project | See its site | The handover
-Omniscient | tryomniscient.com | Your project tool | $276 plus leads | Early relationships
+Omniscient | tryomniscient.com | Your project tool | $556 | Early relationships
 HubSpot | hubspot.com | Your project tool | $80 | Work from the website
 Copper | copper.com | Copy into a project | $92 | Small, on Google
 Pipedrive | pipedrive.com | Your project tool | See Pipedrive's site | A clear board
@@ -314,7 +315,7 @@ monday CRM | monday.com | Starts a board | $60 for five seats | Projects in mond
 Salesforce | salesforce.com | Add-ons | $400 | Many offices
 ```
 
-![Monthly price for four sellers: monday CRM $60, HubSpot $80, Copper $92, Omniscient $276, Salesforce $400](/assets/blog/best-crm-for-engineering-firms/four-sellers.svg)
+![Monthly price for four sellers: monday CRM $60, HubSpot $80, Copper $92, Salesforce $400, Omniscient $556](/assets/blog/best-crm-for-engineering-firms/four-sellers.svg)
 
 ## Should we even bid?
 

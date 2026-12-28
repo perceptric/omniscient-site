@@ -224,7 +224,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Pros:**
 
 - [Adds and updates people for you](/product/clean-data/)
-- [Ask who you know somewhere](/product/ask-ai/)
+- [Ask who you know somewhere](/product/ask-ai/), on Pro
 - Remembers conversations, not just numbers
 
 **Cons:**
@@ -235,10 +235,11 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn steps
+- Pro: $139/month, with 1,500 contacts and call notes
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
 ## All 8 compared
 
@@ -251,7 +252,7 @@ Capsule | capsulecrm.com | Yes | $54 | Links to invoices
 folk | folk.app | Yes | $72 | Big networks
 HubSpot | hubspot.com | Yes | $60 | Starting free
 Nimble | nimble.com | Yes | $89.70 | Outlook offices
-Omniscient | tryomniscient.com | Yes | $117 plus leads | Teams that sell
+Omniscient | tryomniscient.com | Yes | $117 | Teams that sell
 ```
 
 ![Three people a month: Less Annoying CRM $45, Capsule $54, HubSpot $60, folk $72, Nimble $89.70, Dex $117, Omniscient $117](/assets/blog/best-contact-management-software/three-people.svg)

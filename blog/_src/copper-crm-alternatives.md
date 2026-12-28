@@ -13,7 +13,7 @@ summary: "11 Copper CRM alternatives compared on Gmail support, deal tracking an
 
 Copper is a CRM for Google Workspace teams that runs inside Gmail and Google Calendar. Most people start comparing Copper CRM alternatives when they reach a gap in its cheapest plan. On Basic, you can move a deal across a board, but you can't mark it Won or see what each stage adds up to. To do either, you need Professional, which costs $36 more per seat a month on yearly billing.
 
-If you want to stay inside Gmail, the closest alternatives are Streak and Salesflare, and both cost less than Copper Professional. If you're happy to work in a separate tab, Omniscient costs the same as Professional and also finds leads and writes up your meetings.
+If you want to stay inside Gmail, the closest alternatives are Streak and Salesflare, and both cost less than Copper Professional. If you're happy to work in a separate tab, Omniscient has a pipeline board, lead finding and email follow-ups for $20 less per seat than Professional. Its meeting notes and forecast are on a higher plan, at $139.
 
 We compared 11 tools to answer three questions:
 
@@ -76,7 +76,7 @@ If your team would use the workflows and bulk email too, Professional can be mon
 - **A free plan:** Zoho CRM and Attio are free for 3 people and HubSpot for 2. You can test one with real clients before moving everyone.
 - **Outlook support:** Salesflare has a sidebar for both Gmail and Outlook, which helps when someone on your team isn't on Google.
 - **Lead lists:** Omniscient builds a list from a plain description, such as "founders of marketing agencies in the UK".
-- **A shared memory:** You can ask Omniscient what a client said about budget in June and get the answer with the quote.
+- **A shared memory:** On the Pro plan, you can ask Omniscient what a client said about budget in June and get the answer with the quote.
 
 ## The 11 best Copper CRM alternatives in 2027
 
@@ -102,21 +102,21 @@ What does your team need most?
 
 ### 1. Omniscient
 
-Omniscient is an agentic CRM for the whole sales motion, from finding a lead to closing the deal. It keeps the part people like about Copper, which is that Gmail and your calendar fill in the CRM for you. Then it adds an AI agent called Otto that finds new clients, writes up your meetings and drafts your follow-ups.
+Omniscient is an agentic CRM for the whole sales motion, from finding a lead to closing the deal. It keeps the part people like about Copper, which is that Gmail and your calendar fill in the CRM for you. Then it adds an AI agent called Otto that finds new clients and writes your outreach emails for you to approve. On Pro, Otto also writes up your meetings and drafts your follow-ups.
 
 Emails and meetings are added to each client's record without anyone filing them. For example, when a buyer replies on Sunday night, their email is waiting near the top on Monday, already matched to their company:
 
 ![The Emails table in Omniscient showing the latest threads, whether the last message was sent or received, and the company each belongs to](/assets/blog/product/emails-list.webp "Every sales thread, matched to its company")
 
-When you meet the buyer on Google Meet, Otto writes the notes. What the buyer needs next goes on their record with the exact words they used. In this example, they want pricing by Friday so it can go to their board:
+When you meet the buyer on Google Meet, Otto writes the notes, which is part of Pro. What the buyer needs next goes on their record with the exact words they used. In this example, they want pricing by Friday so it can go to their board:
 
 ![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact keeps the customer's own words")
 
-All of this is stored in Omniscience, a shared memory of every customer conversation, so anyone on your team can ask about a client and get an answer. When you need new clients, you describe a good one, and Otto builds a list of similar people with their work emails.
+All of this is stored in Omniscience, a shared memory of every customer conversation, so anyone with a Pro seat can ask about a client and get an answer. When you need new clients, you describe a good one, and Otto builds a list of similar people with their work emails. That works on every plan.
 
-For all of that, the price is the same as Copper Professional. Omniscient Pro costs $59 a seat billed annually, so a team of seven pays $413 a month for either one. That includes the pipeline board, with the total for each stage at the top of every column:
+To track deals and win new clients, the Email plan is enough. It costs $39 a seat billed annually, so a team of seven pays $273 a month, compared with $413 on Copper Professional. It includes the pipeline board, with the total for each stage at the top of every column:
 
-![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on Pro and up, with a total for each stage")
+![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on every plan, with a total for each stage")
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=copper-crm-alternatives&start=crm
@@ -127,24 +127,25 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - [Gmail and Outlook sync that puts replies to answer first](/product/email-sync/)
 - [Turns a plain description into a lead list](/product/find-leads/)
 - [Email follow-ups that run on their own](/product/workflows/)
-- [Notes and deal updates suggested after every meeting](/product/meetings/)
-- [Every answer comes with the quote behind it](/product/ask-ai/)
+- [Notes and deal updates suggested after every meeting, on Pro](/product/meetings/)
+- [Every answer comes with the quote behind it, on Pro](/product/ask-ai/)
 - [Custom fields and record types for how you work](/product/data-model/)
 - [Merges duplicates and fills in company details](/product/clean-data/)
-- [Ready-made skills for account research and proposals](/product/skills/)
+- [Ready-made skills for account research and proposals, on Pro](/product/skills/)
 - [AI in every seat at no extra cost](/pricing/)
 
 **Cons:**
 
 - It runs in its own tab. If your team wants to work in a panel beside Gmail all day, Copper will feel more familiar.
-- The pipeline board and forecast start on Pro at $59. Growth at $39 won't replace your Copper board.
+- Meeting notes, deal updates and the forecast start on Pro at $139. Seven people would pay $973 a month, more than twice the price of Copper Professional.
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
-- 14-day free trial on every plan, no card needed
+- Email: [$39/seat/month billed annually](/pricing/)
+- Multichannel: $79/seat/month billed annually, with LinkedIn requests and messages
+- Pro: $139/seat/month billed annually
+- Enterprise: Custom pricing
+- 14-day free trial of Pro, no card needed
 
 ### 2. HubSpot
 
@@ -505,7 +506,7 @@ Upgrading is also the easiest option, because you don't have to migrate anything
 
 Copper's plans start with Basic at $23 a seat a month, billed yearly. Here's the first paid seat for a team on each alternative that lists a yearly price:
 
-![The first paid seat for a team, a month on yearly billing: Copper Basic $23; Omniscient Growth $39; monday CRM Basic $12; folk Standard $24; Salesflare Growth $29; Attio Plus $35 for each added user, after $40 for the workspace and first user; Close Essentials $35; Streak Pro $49. HubSpot, Pipedrive and Zoho CRM list their paid prices on their own sites, and Nutshell lists $13 per user a month.](seat-prices.svg)
+![The first paid seat for a team, a month on yearly billing: Copper Basic $23; Omniscient Email $39; monday CRM Basic $12; folk Standard $24; Salesflare Growth $29; Attio Plus $35 for each added user, after $40 for the workspace and first user; Close Essentials $35; Streak Pro $49. HubSpot, Pipedrive and Zoho CRM list their paid prices on their own sites, and Nutshell lists $13 per user a month.](seat-prices.svg)
 
 The price of the first seat can be misleading, and Copper is a good example. Basic holds up to 2,500 contacts, but sales tracking and workflows start on Professional at $59 a seat. A fairer comparison is the plan where deals get a real pipeline:
 
@@ -515,14 +516,14 @@ kind: table
 > The first plan with a real pipeline, a month
 Plan | A month | What you get
 {salesflare.com} Salesflare Growth | $203 | Pipelines, with a sidebar for Gmail and Outlook
+{tryomniscient.com} Omniscient Email | $273 | Board with stage totals, plus 750 verified contacts a seat each month
 {folk.app} folk Premium | $336 | Dashboards, and deals as their own records
 {streak.com} Streak Pro | $343 | Pipelines inside Gmail
 {copper.com} Copper Professional | $413 | Won, Lost and stage totals, inside Gmail
-{tryomniscient.com} Omniscient Pro | $413 | Board and forecast, plus 2,000 new leads a seat each month
 note: Billed yearly
 ```
 
-During each trial, open the board and check that it shows the totals you need, since that's the gap you're paying to close. Omniscient's [pricing](/pricing/) includes the CRM's AI in every seat, and every plan starts with a 14-day free trial.
+During each trial, open the board and check that it shows the totals you need, since that's the gap you're paying to close. Omniscient's [pricing](/pricing/) includes the CRM's AI in every seat, and you can try Pro free for 14 days.
 
 ## How to choose a Copper CRM alternative
 
@@ -552,7 +553,7 @@ Some vendors help with the move. Nutshell moves your data for free, Streak inclu
 
 If you choose Omniscient, attach your Copper export to a chat with Otto as a CSV file, which is a plain spreadsheet. Otto matches the columns to fields, and nothing is imported until you've checked the plan and pressed Import.
 
-After that, Otto reads new emails and meetings and suggests a stage, an amount or a next step. On this deal, a new close date and next step are waiting for the rep:
+On Pro, Otto then reads new emails and meetings and suggests a stage, an amount or a next step. On this deal, a new close date and next step are waiting for the rep:
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Suggested updates on a deal. You decide what gets saved.")
 
@@ -562,7 +563,7 @@ For more on that job, see our guide to the [CRM with automatic data entry](/blog
 
 If the only thing you're missing is a total for each stage, compare Copper Professional with Salesflare and Streak. All three keep you in Gmail, so your team has very little to relearn.
 
-If you want more from a CRM, such as finding the next client or showing what you promised the last one, look at [Omniscient](/). It's the strongest option for teams that want one agentic CRM for the whole sales motion, with lead lists, meeting notes with suggested updates, and sourced answers in one place.
+If you want more from a CRM, such as finding the next client or showing what you promised the last one, look at [Omniscient](/). It's the strongest option for teams that want one agentic CRM for the whole sales motion, with lead lists, email outreach and a pipeline board from $39 a seat. Pro adds meeting notes with suggested updates and sourced answers.
 
 In both cases, choose your top two and test them with a real client this week.
 
@@ -572,7 +573,7 @@ A: It's a sales CRM you can use in place of Copper. It tracks contacts and deals
 Q: How do Copper CRM alternatives work with Gmail?
 A: Copper CRM alternatives work with Gmail in two main ways. Streak runs the whole CRM inside Gmail, and Salesflare, HubSpot and Zoho CRM add a sidebar or an extension. Others sync Gmail in the background and run in their own tab. Omniscient is one of those: it syncs Gmail and Outlook and puts the replies waiting on you at the top.
 Q: Is there a cheaper alternative to Copper Professional?
-A: Yes. Salesflare has pipelines and no contact limit from $29 a user, billed annually, so a growing team can track deals without Copper's step from $23 to $59 a seat. Other tools add lead lists, calling or marketing, so the best match depends on what your next hire will do all day.
+A: Yes. Salesflare has pipelines and no contact limit from $29 a user, billed annually, so a growing team can track deals without Copper's step from $23 to $59 a seat. Omniscient Email costs $39 a seat with a pipeline board and lead lists. Other tools add calling or marketing, so the best match depends on what your next hire will do all day.
 Q: What features should you look for in a Copper CRM alternative?
 A: Look for a deal pipeline with values, Gmail and Outlook sync, email templates, workflows and reports. The strongest options also have an agent that writes meeting notes and suggests deal updates backed by the customer's own words, drawn from one shared memory of every conversation, as Omniscient does.
 Q: Which CRM should you use if you need more than a Gmail CRM?

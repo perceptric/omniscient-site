@@ -219,12 +219,12 @@ There are five ways to keep your Salesforce bill down:
 
 In this comparison, Salesforce is both the cheapest and the most expensive option. Starter Suite costs the least and Core costs the most:
 
-![What a team of 5 pays a month on yearly billing: Salesforce Starter Suite $125, Pro Suite $500 and Core $975; HubSpot Sales Hub Professional $450 plus a $1,500 onboarding fee; Attio Pro $416; Omniscient Growth $195, Pro $295 and Enterprise $645](compare.svg "A team of 5 users, billed yearly")
+![What a team of 5 pays a month on yearly billing: Salesforce Starter Suite $125, Pro Suite $500 and Core $975; HubSpot Sales Hub Professional $450 plus a $1,500 onboarding fee; Attio Pro $416; Omniscient Email $195, Multichannel $395 and Pro $695](compare.svg "A team of 5 users, billed yearly")
 
 - **Salesforce** is a CRM platform for companies that want to shape it to any process and grow into it for years. Starter Suite costs $25, Pro Suite $100 and Core $195 per user a month.
 - **HubSpot** is a CRM platform for teams that want sales and marketing on one database. [Sales Hub Professional is $90 to $100 per seat a month](https://www.hubspot.com/pricing/sales), depending on how you pay, plus a one-time $1,500 onboarding fee. Starter starts at $20, with lower prices for new customers.
 - **Attio** is a flexible CRM for teams that want to design their own objects and agents. [Pro is $100 a month](https://attio.com/pricing) for the workspace and first seat, then $79 per seat, billed yearly.
-- **Omniscient** is an agentic CRM for B2B teams that want help finding leads and keeping deals current. It costs [$39 on Growth, $59 on Pro and $129 on Enterprise](/pricing/) per seat a month, billed yearly.
+- **Omniscient** is an agentic CRM for B2B teams that want help finding leads and keeping deals current. It costs [$39 on Email, $79 on Multichannel and $139 on Pro](/pricing/) per seat a month, billed yearly, and Enterprise has a custom price.
 
 You can read more in our [Salesforce review](/blog/salesforce-review/), or see lighter options in our list of [Salesforce alternatives for startups](/blog/salesforce-alternatives-for-startups/).
 
@@ -232,19 +232,19 @@ You can read more in our [Salesforce review](/blog/salesforce-review/), or see l
 
 Omniscient is an agentic CRM for the whole sales motion, from finding leads to closing deals. You tell Otto, its built-in agent, who you want to sell to, and it builds a lead list with work emails. Whether it suits you better than Salesforce depends on the size of your team and what you need from a CRM.
 
-**Stay with Salesforce** if you're a large company that needs deep customization, territory planning or commissions. Omniscient has no phone dialer and no bulk marketing email. The pipeline board and forecast start on Pro, deal reviews start on Enterprise, and it's a much newer product with a shorter track record.
+**Stay with Salesforce** if you're a large company that needs deep customization, territory planning or commissions. Omniscient has no phone dialer and no bulk marketing email. The forecast, call notes and deal reviews start on Pro, and it's a much newer product with a shorter track record.
 
 **Consider Omniscient** if you're a small B2B team that wants to find leads, follow up and manage deals in one CRM, with the AI included in the seat price.
 
 ### How Otto keeps deals up to date
 
-After a call, Otto suggests the new amount with the buyer's words next to it, and nothing changes until the rep accepts. On the deal below, it has suggested a new close date and next step, which you can see on the right:
+On the Pro plan, Otto suggests the new amount after a call, with the buyer's words next to it, and nothing changes until the rep accepts. On the deal below, it has suggested a new close date and next step, which you can see on the right:
 
 ![An Omniscient opportunity with Otto's brief, a timeline of meetings and emails, and fields such as amount, close date and next step on the right](/assets/blog/product/deal-record.webp "Everything about one deal on one page")
 
 ### How Omniscient keeps customer history
 
-Every conversation is kept in [Omniscience](/product/omniscience/), which is a shared memory for the whole team. If a rep leaves, the next one can ask what each buyer was promised. The brief on each customer keeps their own words too. The one below tells the new rep that pricing is due by Friday, and why:
+Every conversation is kept in [Omniscience](/product/omniscience/), which is a shared memory for the whole team. If a rep leaves, the next one can ask what each buyer was promised, on Pro. The brief on each customer keeps their own words too. The one below tells the new rep that pricing is due by Friday, and why:
 
 ![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact keeps the customer's own words")
 
@@ -252,11 +252,14 @@ Every conversation is kept in [Omniscience](/product/omniscience/), which is a s
 
 [Omniscient's plans](/pricing/) include the CRM's AI, so you don't have credits to track. Here's what they cost on yearly billing:
 
-- **Growth:** $39 per seat a month, with 5,000 emails and 100 new leads. Eight seats cost $312.
-- **Pro:** $59 per seat a month, with 10,000 emails and 2,000 new leads, plus website visitor signals, the pipeline board and the forecast. Eight seats cost $472.
-- **Enterprise:** $129 per seat a month, with 50,000 emails and 10,000 new leads, plus deal reviews, SSO, SCIM and audit logs. Eight seats cost $1,032.
+- **Email:** $39 per seat a month, with the pipeline board, unlimited outreach emails and 750 verified contacts. Eight seats cost $312.
+- **Multichannel:** $79 per seat a month, with 1,000 verified contacts and LinkedIn requests and messages sent from your own account. Eight seats cost $632.
+- **Pro:** $139 per seat a month, with 1,500 verified contacts, plus call notes, suggested deal updates, the forecast, deal reviews and website visitor signals. Eight seats cost $1,112.
+- **Enterprise:** a custom price, with SSO, SCIM and audit logs.
 
-Monthly billing costs 20% more. The free trial lasts 14 days with no card.
+Next to Salesforce, eight people pay less on Starter Suite, at $200, than on any Omniscient plan. Pro Suite, at $800, is also the cheaper way to get a forecast. If you want AI on your calls as well, Omniscient Pro costs $448 a month less than Core, which is $1,560 for eight.
+
+Monthly billing costs about 20% more. The free trial gives you 14 days of Pro with no card.
 
 You can also test Omniscient with your own data. It [imports from Salesforce](/integrations/) with read-only access and brings over accounts, contacts, leads, opportunities and notes, so your Salesforce stays as it is. You connect it from the Imports page:
 
@@ -268,7 +271,7 @@ You can also test Omniscient with your own data. It [imports from Salesforce](/i
 
 Salesforce is worth the money when you use what you pay for. Start with Starter Suite, move to Pro Suite when you need quotes and a forecast, and consider Core only when deal scoring will change what your reps do.
 
-If you'd rather spend that budget on finding customers, [Omniscient](/) is the strongest option for teams that want one agentic CRM for the whole sales motion. Every seat comes with [lead finding](/product/find-leads/), [one shared memory](/product/omniscience/) and [skills](/product/skills/).
+If you'd rather spend that budget on finding customers, [Omniscient](/) is the strongest option for teams that want one agentic CRM for the whole sales motion. Every seat comes with [lead finding](/product/find-leads/) and [one shared memory](/product/omniscience/), and Pro adds [skills](/product/skills/) for each sales job.
 
 Before you sign for a year, compare the yearly totals and run both trials on the same three quotes.
 

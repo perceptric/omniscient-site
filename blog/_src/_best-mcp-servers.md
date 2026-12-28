@@ -71,7 +71,7 @@ Zapier connects your assistant to more than 10,000 apps through one door. Your b
 
 Ask who signs off on the deal, and you get a name, the sentence they said and the date. Omniscient reads your emails, meetings and calls, so there's something behind the answer. It's also where new customers come from: it finds people, writes to them and follows up.
 
-Paste one address into Claude or ChatGPT, sign in, approve. You can keep it [read only](/product/mcp/) if you're nervous, and switch it off whenever you like. It's on every plan.
+Paste one address into Claude or ChatGPT, sign in, approve. You can keep it [read only](/product/mcp/) if you're nervous, and switch it off whenever you like. It's on every plan, and notes from calls start on Pro.
 
 ```
 https://app.tryomniscient.com/api/mcp

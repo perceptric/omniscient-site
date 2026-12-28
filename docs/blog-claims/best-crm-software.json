@@ -4,7 +4,7 @@
   "claims": [
     {
       "id": "omniscient",
-      "claim": "$39 Basic with leads, outreach, workflows and pipeline; $69 Pro with call notes, briefs and forecast; leads $0.02 to $0.04; 14-day trial, 300 leads, no card; no dialer",
+      "claim": "$39 Email with lead lists, outreach, workflows, pipeline and 750 verified contacts a seat a month; $79 Multichannel with LinkedIn; $139 Pro with call notes, briefs, forecast and Ask Otto; extra contacts $0.04, or $0.03 on Pro; 14-day trial, 300 verified contacts, no card; no dialer",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing"
     },
@@ -106,7 +106,7 @@
     },
     {
       "id": "leads",
-      "claim": "1,000 leads x $0.04 = $40 a month",
+      "claim": "10 seats x 750 = 7,500 verified contacts a month included, extra $0.04 each",
       "status": "math",
       "evidence": "https://tryomniscient.com/pricing"
     },

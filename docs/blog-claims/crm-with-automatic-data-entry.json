@@ -10,7 +10,7 @@
     },
     {
       "id": "omni-prices",
-      "claim": "Basic $39, Pro $69, Enterprise $339 a seat a month billed yearly; leads from $0.04 on Basic; filling missing details counts as one lead; 14-day trial of all of Pro, no card; email and meeting sync on Basic; AI call notes, deal updates, uploading a recording and fields filled by rules on Pro; forms on all plans",
+      "claim": "Email $39, Multichannel $79, Pro $139 a seat a month billed yearly, Enterprise custom price; 750, 1,000 and 1,500 verified contacts a seat a month; 14-day trial of all of Pro, no card; email and meeting sync on Email; AI call notes, deal updates, uploading a recording and fields filled by rules on Pro; forms on all plans",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/"
     },
@@ -250,9 +250,9 @@
     },
     {
       "id": "bill",
-      "claim": "Five people a month: Clarify $40, Day AI $60, HubSpot $100, folk $120, Streak $245, Omniscient $345, Attio $416, Affinity $958, Salesforce $975",
+      "claim": "Five people a month: Clarify $40, Day AI $60, HubSpot $100, folk $120, Streak $245, Attio $416, Omniscient $695, Affinity $958, Salesforce $975",
       "status": "math",
-      "evidence": "5x20=100; 5x24=120; 5x49=245; 5x69=345; 100+4x79=416; 5x2,300/12=958; 5x195=975"
+      "evidence": "5x20=100; 5x24=120; 5x49=245; 100+4x79=416; 5x139=695; 5x2,300/12=958; 5x195=975"
     },
     {
       "id": "example-visit",

@@ -127,7 +127,7 @@ And tell your buyers when you record or transcribe a call. The law on this varie
 
 **Conversation intelligence tools.** Tools like Gong are a category of their own, made for studying calls. Look here if you have a sales manager whose main job is coaching a bigger team, and compare what each one scores and shows. Ask for a trial with your own calls. A demo with their calls always sounds wonderful.
 
-**Omniscient, our CRM.** It isn't a coaching tool. There's no scorecard, no coaching view for managers and no recording bot. What it does on the [Pro plan](/pricing/) is read the transcripts from Zoom, Google Meet and Teams, write the notes and answer questions about them. You can ask "In which calls last week did we agree a date?" and get the calls, with the quotes. And you can save the way you want to review a call as a skill, so everyone uses the same questions.
+**Omniscient, our CRM.** It isn't a coaching tool. There's no scorecard and no recording bot, and coaching for managers comes only with Enterprise, which has a custom price. What it does on the [Pro plan](/pricing/) is read the transcripts from Zoom, Google Meet and Teams, write the notes and answer questions about them. You can ask "In which calls last week did we agree a date?" and get the calls, with the quotes. And you can save the way you want to review a call as a skill, so everyone uses the same questions.
 
 ![Call notes in Omniscient, with a short summary, what we learned and the next steps](/assets/blog/product/call-notes.webp "The notes after a call, with the next steps")
 

@@ -190,7 +190,7 @@ And if discovery shows that they don't need you, say so. It's the quickest way I
 
 Eight good answers aren't worth much if they end up in a notebook on page 41. Put them on the deal the same day, while you can still hear how she said it.
 
-If your calls are on Zoom, Google Meet or Teams, software can do most of that. [Omniscient](/product/meetings/), our CRM, writes the notes after the call and suggests the next step, with the buyer's own words beside it. On the Pro plan it also fills in budget, decision maker and timing from what was said. You check it and accept.
+If your calls are on Zoom, Google Meet or Teams, software can do most of that. [Omniscient](/product/meetings/), our CRM, does it on the Pro plan. It writes the notes after the call and suggests the next step, with the buyer's own words beside it. It also fills in budget, decision maker and timing from what was said. You check it and accept.
 
 ![Call notes in Omniscient with a short summary, what we learned and next steps with an owner](/assets/blog/product/call-notes.webp "What was learned, and who does what next")
 

@@ -71,7 +71,7 @@
     },
     {
       "id": "omniscient",
-      "claim": "Side panel on LinkedIn profiles shows CRM status and saves people in one click; LinkedIn steps wait in To do and are sent by hand",
+      "claim": "Side panel on LinkedIn profiles shows CRM status and saves people in one click; LinkedIn steps wait in To do or go out from your own account from Multichannel",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension/ and https://tryomniscient.com/product/outreach/"
     }

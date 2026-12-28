@@ -2,7 +2,7 @@
  {
   "file": "cost.svg",
   "svgTitle": "Monthly CRM cost for 12 people",
-  "desc": "Clarify Starter $40; Twenty Pro $108; HubSpot Starter $240; Salesflare Growth $348; Close Essentials $420; folk Premium $576; Omniscient Pro $828; Attio Pro $969; HubSpot Professional $1,200.",
+  "desc": "Clarify Starter $40; Twenty Pro $108; HubSpot Starter $240; Salesflare Growth $348; Close Essentials $420; folk Premium $576; Attio Pro $969; HubSpot Professional $1,200; Omniscient Pro $1,668.",
   "type": "bars",
   "label": "per month",
   "title": "What 12 people pay",
@@ -44,13 +44,6 @@
     "display": "$576"
    },
    {
-    "label": "Omniscient Pro",
-    "logo": "tryomniscient.com",
-    "value": 828.0,
-    "display": "$828",
-    "hero": true
-   },
-   {
     "label": "Attio Pro",
     "logo": "attio.com",
     "value": 969.0,
@@ -61,6 +54,13 @@
     "logo": "hubspot.com",
     "value": 1200.0,
     "display": "$1,200"
+   },
+   {
+    "label": "Omniscient Pro",
+    "logo": "tryomniscient.com",
+    "value": 1668,
+    "display": "$1,668",
+    "hero": true
    }
   ],
   "foot": "Yearly prices, every person on a paid seat, read December 27, 2026"

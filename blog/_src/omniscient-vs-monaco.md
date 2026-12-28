@@ -15,7 +15,7 @@ Monaco is an AI-native revenue platform for startups that comes with an experien
 
 Both are made for the same problem. When demos and customer questions fill the week, new buyers don't get contacted. Monaco solves this by adding an expert and ready-made outbound. Omniscient solves it by taking enough admin off your team that they have time to sell.
 
-The two are also priced very differently. Monaco starts with a $10,000 upfront commit, while the Omniscient plan with a pipeline board costs a team of three $177 a month, billed yearly.
+The two are also priced very differently. Monaco starts with a $10,000 upfront commit, while Omniscient Pro, the plan with call notes, briefs and a forecast, costs a team of three $417 a month, billed yearly.
 
 This Omniscient vs Monaco guide covers what you get with each one, how they compare on leads, AI and outbound, and what each one costs to start.
 
@@ -90,21 +90,21 @@ When someone replies, their email moves to the top with a draft answer. In this 
 
 ### Before and after a call
 
-On Pro, you get a brief before each meeting. It says who's coming, what they asked last time and what to ask them:
+On [Pro](/pricing/), you get a brief before each meeting. It says who's coming, what they asked last time and what to ask them:
 
 ![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "The brief for tomorrow's meeting")
 
-After the call, Otto writes the notes and suggests changes to the deal. For example, if the buyer says "We need this live before our contract ends in March", Otto puts it in the notes and suggests a next step for you to accept.
+After the call, Otto writes the notes (also on Pro) and suggests changes to the deal. For example, if the buyer says "We need this live before our contract ends in March", Otto puts it in the notes and suggests a next step for you to accept.
 
 ### After the deal closes
 
-Whoever looks after the customer can ask Otto what was promised, or open the record. The ringed facts below show what the customer said and how long ago, which can save you a handover meeting.
+On Pro, whoever looks after the customer can ask Otto what was promised. On any plan, they can open the record. The ringed facts below show what the customer said and how long ago, which can save you a handover meeting.
 
 ![The Lumen Health record in Omniscient with Otto's brief at the top and three facts ringed, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "A customer record with the words behind each fact")
 
 ### Limits of Omniscient
 
-Omniscient doesn't come with a person to run your outbound. It also has no phone dialer and no bulk marketing email. The pipeline board and forecast need the Pro plan, deal reviews need Enterprise, and it's a newer product with a short track record.
+Omniscient doesn't come with a person to run your outbound. It also has no phone dialer and no bulk marketing email. Every plan has a pipeline board, but call notes, the forecast and deal reviews need the Pro plan. It's also a newer product with a short track record.
 
 ## Omniscient vs Monaco comparison table
 
@@ -113,12 +113,12 @@ The "People help" row in this table explains most of the price difference. In th
 | | Monaco | Omniscient |
 |---|---|---|
 | Getting started | Its team builds your market, signals, sequences and pipeline on day one | Connect your inbox and calendar and start in minutes, with a 14-day free trial |
-| Finding buyers | Your whole target market, pre-built and scored, with AI search by meaning | Lead lists with verified work emails, from 100 a seat each month on Growth to 10,000 on Enterprise |
-| Buying signals | Custom signals like job posts and tech stack, plus website visitors and demo requests | Job changes, lookalike companies and the companies visiting your website on Pro |
-| Outbound | Ready sequences, and Autopilot picks who to email and when | Email campaigns that send themselves, from 5,000 emails a month on Growth |
-| Calls and meetings | Recordings captured and summarized on the right record | Notes, action items and key quotes from Meet, Zoom and Teams |
-| Pipeline | Stages that move with signals, risk flags and fields that fill in | A pipeline board and forecast from Pro, and fields Otto fills with the quote behind each |
-| AI help | Ask Monaco, a chat for priorities and sales insights | Otto answers with sources and works through skills for each job |
+| Finding buyers | Your whole target market, pre-built and scored, with AI search by meaning | Lead lists from a sentence, plus an AI agent that looks for buyers around the clock, with 750 verified contacts a seat each month on Email and 1,500 on Pro |
+| Buying signals | Custom signals like job posts and tech stack, plus website visitors and demo requests | Job changes, lookalike companies and companies that are hiring, plus the ones visiting your website on Pro |
+| Outbound | Ready sequences, and Autopilot picks who to email and when | Email campaigns that send themselves, with unlimited emails on every plan and automatic LinkedIn steps from Multichannel |
+| Calls and meetings | Recordings captured and summarized on the right record | Notes, action items and key quotes from Meet, Zoom and Teams on Pro |
+| Pipeline | Stages that move with signals, risk flags and fields that fill in | A pipeline board on every plan, with a forecast and fields Otto fills with the quote behind each on Pro |
+| AI help | Ask Monaco, a chat for priorities and sales insights | On Pro, Otto answers with sources and works through skills for each job |
 | People help | A forward-deployed account executive and strategy support | Self-serve: you set it up and run it yourself |
 | How you pay | Usage credits, with unlimited users | A set price per seat, billed yearly or monthly |
 
@@ -142,7 +142,9 @@ The [Find leads](/product/find-leads/) skill takes your description and finds co
 
 Otto says why each one fits, and saves them only when you click.
 
-Growth includes 100 new leads a seat each month, and Pro includes 2,000. A hundred is about five per working day, which may be enough for one seller who writes careful emails.
+You can also leave it running. Every plan has an AI agent that looks for new buyers around the clock.
+
+Email includes 750 verified contacts a seat each month, Multichannel 1,000 and Pro 1,500. Even 750 is about 35 per working day, which is plenty for one seller who writes careful emails. A contact's mobile number uses 10 of them.
 
 ## AI agents: acting vs suggesting
 
@@ -158,7 +160,7 @@ There's also a chat, Ask Monaco, which shares insights before you ask for them. 
 
 ### Otto suggests and waits for you
 
-Otto is an AI agent that asks for approval before it changes a deal. After a call, you see a new close date or next step under the one it would replace. Press the check to accept it, or the X to skip it. This takes an extra click, but you always know why a deal changed.
+Otto is an AI agent that asks for approval before it changes a deal. Deal updates and answers from Otto are part of Pro. After a call, you see a new close date or next step under the one it would replace. Press the check to accept it, or the X to skip it. This takes an extra click, but you always know why a deal changed.
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggestions waiting on a deal")
 
@@ -168,8 +170,8 @@ Otto's answers come from [Omniscience](/product/omniscience/), the shared memory
 
 Two features control how Otto works:
 
-- **[Skills](/product/skills/):** set steps for work you repeat, which you start by typing / in Ask. Meeting prep and call wrap-up come ready made, and you can write others in plain words.
-- **[Knowledge](/product/knowledge/):** the place for your prices and product facts. Add them early, so the first draft quotes the right number.
+- **[Skills](/product/skills/):** set steps for work you repeat, included on Pro, which you start by typing / in Ask. Meeting prep and call wrap-up come ready made, and you can write others in plain words.
+- **[Knowledge](/product/knowledge/):** the place for your prices and product facts, on every plan. Add them early, so the first draft quotes the right number.
 
 ## Outbound: autopilot vs workflows
 
@@ -183,11 +185,11 @@ The trade-off is cost. More outreach uses more credits, and when the first $10,0
 
 ### With Omniscient, you decide
 
-In Omniscient, you write the emails and pick the people. A [workflow](/product/workflows/) then sends from your own mailboxes and stops when someone books a meeting. Replies come back to one inbox, each with a draft from Otto. You can see who's waiting on you in the Last column, where Received means the other side wrote last:
+In Omniscient, you pick the people and approve the emails, which you can write yourself or let the AI draft. A [workflow](/product/workflows/) then sends from your own mailboxes and stops when someone books a meeting. From Multichannel, the same workflow can send connection requests and messages in your words from your own LinkedIn account. Replies come back to one inbox, each with a draft from Otto. You can see who's waiting on you in the Last column, where Received means the other side wrote last:
 
 ![The Emails table in Omniscient showing the latest threads, whether the last message was sent or received, and the company each belongs to](/assets/blog/product/emails-list.webp "Every sales thread, matched to its company")
 
-The monthly limits are 5,000 emails a seat on Growth, 10,000 on Pro and 50,000 on Enterprise.
+Outreach emails are unlimited on every plan, so the real limit is how many your mailboxes can safely send.
 
 ## How much do Omniscient and Monaco cost?
 
@@ -200,20 +202,20 @@ Prices are from each vendor's site in December 2026.
 | | Monaco | Omniscient |
 |---|---|---|
 | How it's priced | Usage credits, no seats and no platform fee | Per seat a month |
-| To start | A $10,000 upfront commit, which buys 1,000,000 credits at one cent each | Growth $39, Pro $59 or Enterprise $129 per seat a month, billed yearly |
-| After that | Monthly billing for what you use, with no lock-in | The same seat price, billed yearly, or 20% more billed monthly |
-| Users | Unlimited users and agents | One seat for each person who sells |
-| Extras | A forward-deployed account executive and strategy support are included | More emails and leads priced by volume |
+| To start | A $10,000 upfront commit, which buys 1,000,000 credits at one cent each | Email $39, Multichannel $79 or Pro $139 per seat a month, billed yearly. Enterprise has a custom price |
+| After that | Monthly billing for what you use, with no lock-in | The same seat price, billed yearly, or about 20% more billed monthly |
+| Users | Unlimited users and agents | One seat for each person who logs in |
+| Extras | A forward-deployed account executive and strategy support are included | Extra verified contacts at 4 cents each, or 3 cents on Pro, and extra LinkedIn accounts at $25 a month |
 | Trial | Starts with a demo call | 14 days free, no credit card |
 
-![How Monaco and Omniscient charge. Monaco: a $10,000 upfront commit buys 1,000,000 credits at one cent each, then monthly billing for what you use, with unlimited users. Omniscient: Growth $39, Pro $59 and Enterprise $129 per seat a month, billed yearly](pricing.svg)
+![How Monaco and Omniscient charge. Monaco: a $10,000 upfront commit buys 1,000,000 credits at one cent each, then monthly billing for what you use, with unlimited users. Omniscient: Email $39, Multichannel $79 and Pro $139 per seat a month, billed yearly, and Enterprise at a custom price](pricing.svg)
 
 - **Monaco:** For most customers, the $10,000 lasts roughly three months, or about $3,300 a month at the start. After that, it depends on your market, your signals and how much you send. Ask for an estimate on the demo call.
-- **Omniscient:** Three seats cost $117 a month on Growth, $177 on Pro or $387 on Enterprise, billed yearly. A full year of Pro is $2,124.
+- **Omniscient:** Three seats cost $117 a month on Email, $237 on Multichannel or $417 on Pro, billed yearly. A full year of Pro is $5,004. Enterprise has a custom price.
 
 The chart below shows the same comparison for a team of five:
 
-![What it takes to start: Monaco begins with a $10,000 upfront commit in credits, which it says covers roughly the first three months for most customers; a team of 5 pays $7,740 for a full year on Omniscient Enterprise, $3,540 on Omniscient Pro and $2,340 on Omniscient Growth, billed yearly](start-cost.svg)
+![What it takes to start: Monaco begins with a $10,000 upfront commit in credits, which it says covers roughly the first three months for most customers; a team of 5 pays $8,340 for a full year on Omniscient Pro, $4,740 on Omniscient Multichannel and $2,340 on Omniscient Email, billed yearly](start-cost.svg)
 
 ### When is Monaco worth it?
 
@@ -231,7 +233,7 @@ Five | [+ $24,000] | $14,000 left toward the months after
 
 If Monaco's expert helps you win five customers, the price looks fair. If you can't afford to have $10,000 tied up while you find out, it's too early for Monaco.
 
-Team size matters as well. Monaco's users are unlimited, while every new Omniscient seat on Pro adds $59 a month, so the gap gets smaller as you hire.
+Team size matters as well. Monaco's users are unlimited, while every new Omniscient seat on Pro adds $139 a month, so the gap gets smaller as you hire. With six people, a year of Pro comes to $10,008, about the same as Monaco's first payment, which covers roughly three months.
 
 ## Switching from Monaco to Omniscient
 
@@ -266,7 +268,7 @@ The decision depends on what stops your team from closing more deals. If nobody 
 - You need to know next month's bill in advance.
 - You want to test it on live deals before you talk to sales.
 
-For a team that already books meetings, we recommend starting with Omniscient Pro. Monthly billing is $213 for three people, so the commitment is small. If the calendar is still empty after six months, book a Monaco demo.
+For a team that already books meetings, we recommend starting with Omniscient Pro. Monthly billing is $501 for three people, so you can start without a yearly contract. If all you need is email outreach and a pipeline, Email is $141 for the same three. If the calendar is still empty after six months, book a Monaco demo.
 
 **Read more:** our [Monaco review](/blog/monaco-crm-review/), our roundup of [Monaco alternatives](/blog/monaco-crm-alternatives/) and our guide to the [AI-native CRM](/blog/ai-native-crm/).
 
@@ -274,15 +276,15 @@ For a team that already books meetings, we recommend starting with Omniscient Pr
 
 Monaco is the stronger choice for a funded startup that needs sales skill as much as software. The account executive and the ready-made market can save a lot of guesswork, as long as $10,000 upfront doesn't put the company at risk.
 
-For a small team that can already sell, we recommend [Omniscient](/). It's one agentic CRM for the whole sales motion, and three people can use it for a year on less than a quarter of Monaco's first payment. To test it during the free trial, describe your best customer to Otto in one sentence and check the list you get back.
+For a small team that can already sell, we recommend [Omniscient](/). It's one agentic CRM for the whole sales motion, and three people can use Pro for a year on about half of Monaco's first payment. To test it during the free trial, describe your best customer to Otto in one sentence and check the list you get back.
 
 ```faq
 Q: What is the difference between Omniscient and Monaco?
-A: The main difference is how much of the selling is done for you. Monaco builds your market, signals and sequences, and one of its account executives helps run them. You pay with usage credits. Omniscient is a CRM you run yourself: Otto finds leads, prepares meetings and writes up calls, for a set price per seat.
+A: The main difference is how much of the selling is done for you. Monaco builds your market, signals and sequences, and one of its account executives helps run them. You pay with usage credits. Omniscient is a CRM you run yourself: Otto finds leads on every plan, and on Pro it also prepares meetings and writes up calls, for a set price per seat.
 Q: How much does Monaco cost?
-A: Monaco starts with a $10,000 payment for 1,000,000 usage credits, which covers roughly the first three months for most customers. After that, you pay monthly for what you use. For comparison, Omniscient is $39 per seat a month on Growth, $59 on Pro and $129 on Enterprise, billed yearly. A team of three on Pro pays $2,124 for a full year.
+A: Monaco starts with a $10,000 payment for 1,000,000 usage credits, which covers roughly the first three months for most customers. After that, you pay monthly for what you use. For comparison, Omniscient is $39 per seat a month on Email, $79 on Multichannel and $139 on Pro, billed yearly, and Enterprise has a custom price. A team of three on Pro pays $5,004 for a full year.
 Q: Is there a free trial of Omniscient or Monaco?
-A: Omniscient has a 14-day free trial, with no credit card. That's enough time to connect your inbox, build one lead list and see the notes from a few real calls. Monaco starts with a demo call, where its team estimates what your outbound would cost.
+A: Omniscient has a 14-day free trial of Pro, with no credit card and 300 verified contacts. That's enough time to connect your inbox, build one lead list and see the notes from a few real calls. Monaco starts with a demo call, where its team estimates what your outbound would cost.
 Q: Can you move your data from Monaco to Omniscient?
 A: Yes. Ask your Monaco account executive for an export of your accounts, contacts and deals, then import the files. Omniscient finds duplicates and merges them, and you can undo any merge. Save the text of your best sequences too, so you can reuse them as templates.
 Q: Which AI CRM is best for a small team that wants to start today?

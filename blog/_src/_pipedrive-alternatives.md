@@ -50,7 +50,7 @@ If you've tried those and you're still here, fair enough. You might need more th
 
 I'd compare one specific thing: follow-up emails that go out without anybody remembering. It's a common reason to move up a plan, and it's rarely in the lowest price on the page.
 
-![Monthly cost for eight people with automatic follow-up emails: Clarify Starter $40, monday CRM Pro $280, Freshsales Pro $312, Omniscient Basic $312 before leads, Nutshell Pro $336, Salesflare Pro $392, Streak Pro $392, Attio Pro $653, Close Growth $792 and HubSpot Professional $800](eight-people-2027.svg "Eight people on the first plan that sends follow-ups. Billed yearly, except HubSpot's monthly price")
+![Monthly cost for eight people with automatic follow-up emails: Clarify Starter $40, monday CRM Pro $280, Freshsales Pro $312, Omniscient Email $312, Nutshell Pro $336, Salesflare Pro $392, Streak Pro $392, Attio Pro $653, Close Growth $792 and HubSpot Professional $800](eight-people-2027.svg "Eight people on the first plan that sends follow-ups. Billed yearly, except HubSpot's monthly price")
 
 Two small print notes. monday CRM sells seats in steps, so eight people buy ten. And we left Pipedrive and Zoho off the chart, because we couldn't confirm their US prices. Put your last Pipedrive invoice next to it.
 
@@ -101,15 +101,16 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 #### Cons
 
 - Suggested updates, call notes and the forecast need Pro
-- Leads cost extra on every plan
+- Contacts beyond the 750 a seat on Email cost 4 cents each
 - No dialer and no newsletters
 
 #### Price and plans
 
-- **Basic:** $39 per seat a month billed yearly, plus $0.04 a lead
-- **Pro:** $69, plus $0.03 a lead
-- **Enterprise:** $339, plus $0.02 a lead
-- 14 days free with 300 leads, no card
+- **Email:** $39 per seat a month billed yearly, with 750 verified contacts
+- **Multichannel:** $79, with 1,000 contacts and LinkedIn steps
+- **Pro:** $139, with 1,500 contacts and call notes
+- **Enterprise:** custom price
+- 14 days of Pro free with 300 verified contacts, no card
 
 ### 2. Salesflare
 

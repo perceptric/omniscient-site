@@ -153,12 +153,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn steps
+- Pro: $139/month, with 1,500 contacts and call notes
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Five people pay:** $345 a month on Pro, plus leads
+**Five people pay:** $695 a month on Pro, or $195 on Email without the website visitors
 
 ### 5. ActiveCampaign
 
@@ -272,14 +273,16 @@ Tool | Domain | Connects by | Five people a month | Best for
 HubSpot | hubspot.com | Webflow app | $100 | Marketing teams
 Attio | attio.com | Zapier or form tool | $180 | Software companies
 Pipedrive | pipedrive.com | Embed or Zapier | See Pipedrive's site | A clear board
-Omniscient | tryomniscient.com | Own form or API | $345 plus leads | Silent visitors
+Omniscient | tryomniscient.com | Own form or API | $695 | Silent visitors
 ActiveCampaign | activecampaign.com | Webflow app | By contacts | Email series
 Copper | copper.com | Embed or Zapier | $115 | Google teams
 monday CRM | monday.com | Embed or Zapier | $60 | Agencies
 Salesforce | salesforce.com | Web-to-Lead or Zapier | $125 | Large companies
 ```
 
-![Monthly price for five people: monday CRM $60, HubSpot $100, Copper $115, Salesforce $125, Attio $180, Omniscient $345](/assets/blog/best-crm-for-webflow/five-people.svg)
+![Monthly price for five people: monday CRM $60, HubSpot $100, Copper $115, Salesforce $125, Attio $180, Omniscient $695](/assets/blog/best-crm-for-webflow/five-people.svg)
+
+Ours is the highest bill here, because showing which companies visited is part of Pro. If you only need the people who fill in the form, HubSpot at $100 is the simpler choice.
 
 ## Don't lose the ad on the way
 

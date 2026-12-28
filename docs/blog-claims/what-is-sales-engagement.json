@@ -23,7 +23,7 @@
     },
     {
       "id": "omniscient",
-      "claim": "Emails go out from your mailbox, follow-ups stop on a reply or booked meeting, LinkedIn steps are done by hand",
+      "claim": "Emails go out from your mailbox, follow-ups stop on a reply or booked meeting, LinkedIn steps go out from your own account from Multichannel, or are done by hand",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/outreach/"
     }

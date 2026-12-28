@@ -40,15 +40,17 @@ If a tool asks for your LinkedIn password or a "session cookie", LinkedIn's page
 
 [Omniscient](/) has a [Chrome extension](/product/chrome-extension/) that saves a person, finds their work email and opens their record beside the page. If your partner spoke to them in March, you see it before you write "Great to connect!" to someone you already know.
 
-What we like most is what happens next. Follow-ups on LinkedIn become to-dos, with the message ready to copy. You open the profile and press send. Nothing is posted for you, which is slower than a bot and also why it still sounds like you.
+What we like most is what happens next. Follow-ups on LinkedIn become to-dos, with the message ready to copy. You open the profile and press send, and it still sounds like you.
+
+On the Multichannel plan, Omniscient can also send connection requests and messages for you, from your own LinkedIn account, next to your emails. The words are yours, it starts slowly and it keeps a steady daily pace. That's still the "It acts for you" row in the table above, so read LinkedIn's page and decide which way suits you.
 
 ![A list of people in Omniscient with their companies, job titles and last contact](/assets/blog/product/people-list.webp "Everyone worth remembering, out of the inbox")
 
 **Good for:** teams where LinkedIn starts the conversation and email or a call finishes it.
 
-**Not for:** reading your LinkedIn messages. It doesn't sync them.
+**Not for:** a full copy of your LinkedIn inbox. Replies come into Omniscient on Multichannel.
 
-**Price:** [$39 a seat a month](/pricing/), with leads from $0.04.
+**Price:** [$39 a seat a month](/pricing/) with 750 verified contacts, or $79 on Multichannel with one LinkedIn account. For the two partners that's $78 or $158.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-linkedin&start=crm
@@ -126,7 +128,7 @@ Capsule pulls contact details from LinkedIn into a simple CRM, and it's free for
 
 ```tools
 Tool | Domain | Save a profile | LinkedIn messages in the CRM | Starting price
-Omniscient | tryomniscient.com | One click, with work email | No, you send from a to-do list | [$39/seat/month](/pricing/)
+Omniscient | tryomniscient.com | One click, with work email | Replies, on Multichannel at $79 | [$39/seat/month](/pricing/)
 folk | folk.app | One click | Not listed | [$24/user/month](https://www.folk.app/pricing)
 Clarify | clarify.ai | Through your account | Yes | [$40/month for the team](https://www.clarify.ai/pricing)
 Salesflare | salesflare.com | Sidebar | Not listed | [$29/user/month](https://salesflare.com/pricing)
@@ -181,7 +183,7 @@ A: It can. LinkedIn doesn't permit unauthorized tools that copy data or automate
 Q: Can I export my LinkedIn connections to a CRM?
 A: Partly. You can download a file and import it, but [LinkedIn's help page](https://www.linkedin.com/help/linkedin/answer/a1339364) says that from December 20, 2026 it has only names, profile links and the date you connected. Emails, companies and job titles are no longer included.
 Q: What is the best free CRM for LinkedIn?
-A: Capsule is free for two users with 250 contacts. Omniscient has a 14-day free trial with 300 leads and no card.
+A: Capsule is free for two users with 250 contacts. Omniscient has a 14-day free trial with 300 verified contacts and no card.
 ```
 
 ```cta

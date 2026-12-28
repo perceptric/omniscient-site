@@ -74,7 +74,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **What you give up:** Zoho's inventory side, meaning purchase orders and price books. Hard process rules like Blueprint. A dialer. If those run your day, keep reading.
 
-**Cost for six:** $234 a month on Basic or $414 on Pro, billed yearly, plus the leads you choose to buy. Call notes, deal updates and the forecast need Pro.
+**Cost for six:** $234 a month on Email or $834 on Pro, billed yearly. Verified contacts are included, 750 a seat each month on Email. Call notes, deal updates, the forecast and asking Otto need Pro.
 
 ### 2. Pipedrive: for reps who've quietly gone back to spreadsheets
 
@@ -178,14 +178,14 @@ The name tells you who it's for. [Less Annoying CRM](https://www.lessannoyingcrm
 
 ## What Six People Pay, Side by Side
 
-![Monthly cost for six people: Less Annoying CRM $90, Capsule Growth $216, Freshsales Pro $234, Omniscient Basic $234 plus leads, Nutshell Pro $252, monday CRM Pro $280 for ten seats, Attio Pro $495 and Close Growth $594](six-people.svg "Six people, billed yearly where the vendor offers it")
+![Monthly cost for six people: Less Annoying CRM $90, Capsule Growth $216, Freshsales Pro $234, Omniscient Email $234, Nutshell Pro $252, monday CRM Pro $280 for ten seats, Attio Pro $495 and Close Growth $594](six-people.svg "Six people, billed yearly where the vendor offers it")
 
 | Tool and plan | A month for six | Email sync | Automated follow-up emails |
 |---|---|---|---|
 | Less Annoying CRM | $90 | Yes | No |
 | Capsule Growth | $216 | Yes | No |
 | Freshsales Pro | $234 | Yes | Yes |
-| Omniscient Basic | $234, plus leads | Yes | Yes |
+| Omniscient Email | $234 | Yes | Yes |
 | Nutshell Pro | $252 | Yes | Yes |
 | monday CRM Pro | $280, for ten seats | Yes | Yes |
 | Attio Pro | $495 | Yes | Yes |

@@ -51,7 +51,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Finds new clients while you work](/product/prospecting/)
 - [Remembers every "not yet"](/product/omniscience/)
-- Only sellers need a paid seat on Pro
+- 750 verified contacts a seat each month, included
 
 **Cons:**
 
@@ -61,10 +61,11 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn steps
+- Pro: $139/month, with 1,500 contacts and call notes
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
 ### 2. Apollo
 
@@ -389,15 +390,15 @@ Here's what we'd give eight people: two who sell, six who make.
 kind: table
 # A small, calm stack
 Tool | Who has it | A month
-Omniscient Pro | Two who sell | $138
+Omniscient Email | Two who sell | $78
 Slack Pro | All eight | $58
 Notion Plus | All eight | $80
 Calendly | One, free | $0
 Claude Pro | Three who write | $60
-Together | | [= $336]
+Together | | [= $276]
 ```
 
-That's $42 a person. Your projects live in Notion until it hurts. Then you add a board, and you'll know why you're adding it.
+That's about $35 a person. Your projects live in Notion until it hurts. Then you add a board, and you'll know why you're adding it.
 
 ## The tab funeral
 
@@ -429,7 +430,7 @@ Q: What is the best CRM for an agency?
 A: Omniscient if you need new clients, Copper if you want your contacts inside Gmail, HighLevel if you want to resell software to your own clients.
 
 Q: How much should an agency spend on software?
-A: Our example stack for eight people comes to about $336 a month. If you're far above that, look for twins.
+A: Our example stack for eight people comes to about $276 a month. If you're far above that, look for twins.
 
 Q: Do agencies need separate tools for sales and projects?
 A: Usually, yes. Selling is about people and memory, projects are about dates. monday does both if you'd rather have one place.

@@ -253,12 +253,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/) with 750 verified contacts
+- Multichannel: $79/month with 1,000 contacts, adds LinkedIn
+- Pro: $139/month with 1,500 contacts, adds call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Five people pay:** $345 a month on Pro
+**Five people pay:** $695 a month on Pro, the highest price in our chart. The board without the suggestions is on Email, at $195
 
 ## All 8 compared
 
@@ -270,11 +271,11 @@ Salesflare | salesflare.com | You, with reminders | $145 | Forgetful teams
 Close | close.com | You | $175 plus minutes | Phone sales
 Streak | streak.com | You | $245 | Gmail
 Copper | copper.com | You, with flags | $295 | Google Workspace
-Omniscient | tryomniscient.com | It suggests, you agree | $345 | No time to update
+Omniscient | tryomniscient.com | It suggests, you agree | $695 | No time to update
 Pipedrive | pipedrive.com | You | See Pipedrive's site | Clear boards
 ```
 
-![Five people a month: monday CRM $60, HubSpot $100, Salesflare $145, Close $175, Streak $245, Copper $295, Omniscient $345](/assets/blog/best-pipeline-management-software/five-people.svg)
+![Five people a month: monday CRM $60, HubSpot $100, Salesflare $145, Close $175, Streak $245, Copper $295, Omniscient $695](/assets/blog/best-pipeline-management-software/five-people.svg)
 
 ## Naming your stages
 

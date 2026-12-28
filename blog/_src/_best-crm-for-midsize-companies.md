@@ -51,11 +51,11 @@ It'll do anything your doors business will ever dream up: configured products, t
 
 [Omniscient](/) attacks the reason CRMs fail at this size, which is that people don't fill them in. It reads emails, meetings and calls, proposes updates to the deals and waits for a yes. With 35 people, that's 35 fewer Friday reminders from a manager.
 
-Service colleagues and managers can look things up on free seats, so you may not need 35. If 20 people sell, you'd pay for 20. Single sign-on, roles and audit logs are on Enterprise. It has no quote builder for configured products and no service tickets.
+Everyone who opens it needs a seat, so count first. If only 20 people truly need one, pay for 20. Single sign-on, roles and audit logs are on Enterprise, which has a custom price. It has no quote builder for configured products and no service tickets.
 
 ![Suggested updates to deals in Omniscient, waiting for approval](/assets/blog/product/suggested-updates.webp "The CRM fills in the form, and a person says yes")
 
-**35 seats:** [$2,415 a month on Pro](/pricing/), or $1,380 for 20 sellers with free seats for the rest. Enterprise is $339 a seat.
+**35 seats:** [$4,865 a month on Pro](/pricing/), or $2,780 for 20 seats. That is more than HubSpot or Salesforce Pro Suite at $3,500. Email is $1,365 for 35, without the call notes and deal updates.
 **Needs an administrator?** A few hours a month.
 
 ```try
@@ -106,13 +106,13 @@ The friendly one. Free help with moving in, a real person on support and prices 
 
 ## What 35 seats cost
 
-![Bar chart of monthly prices for 35 seats: monday CRM $1,120, Freshsales $1,365, Nutshell $1,470, Dynamics $2,275, Omniscient $2,415, Attio $2,786, HubSpot $3,500 and Salesforce $3,500](/assets/blog/best-crm-for-midsize-companies/seats.svg "Software only. Setup, training and your own time come on top")
+![Bar chart of monthly prices for 35 seats: monday CRM $1,120, Freshsales $1,365, Nutshell $1,470, Dynamics $2,275, Attio $2,786, HubSpot $3,500, Salesforce $3,500 and Omniscient $4,865](/assets/blog/best-crm-for-midsize-companies/seats.svg "Software only. Setup, training and your own time come on top")
 
 ```tools
 Tool | Domain | Best for | Weak spot | Price for 35 seats
 HubSpot | hubspot.com | Sales, marketing and service together | Price steps | [$3,500/month](https://www.hubspot.com/products/sales)
 Salesforce | salesforce.com | Complex products and rules | Needs a builder | [$3,500/month](https://www.salesforce.com/sales/pricing/)
-Omniscient | tryomniscient.com | A CRM that stays filled in | No tickets or product configurator | [$2,415/month](/pricing/)
+Omniscient | tryomniscient.com | A CRM that stays filled in | No tickets or product configurator | [$4,865/month on Pro](/pricing/)
 Dynamics 365 Sales | microsoft.com | Microsoft finance | Setup | [$2,275/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
 Zoho CRM | zoho.com | Many functions, one supplier | Many settings | [See Zoho](https://www.zoho.com/crm/zohocrm-pricing.html)
 Freshsales | freshsales.io | A fair price with a phone | Fewer specialists to hire | [$1,365/month](https://www.freshworks.com/crm/pricing/)
@@ -145,7 +145,7 @@ Ask each vendor for a customer of your size, and call that customer without the 
 
 That Friday matters. As long as the old one still works, somebody will use it. It'll be Ben.
 
-![Members and their access in Omniscient](/assets/blog/product/members.webp "Who has a paid seat, who looks things up for free")
+![Members and their access in Omniscient](/assets/blog/product/members.webp "Everyone who can open the CRM, in one list")
 
 > Hi all, from Friday at noon the old CRM is read-only. Your open deals are already in the new one, and I've checked ten of each person's by hand. If something's missing, tell me by Wednesday and I'll move it myself. There'll be pizza. Ben
 
@@ -155,13 +155,13 @@ That Friday matters. As long as the old one still works, somebody will use it. I
 
 If marketing, sales and service need one view, choose HubSpot. If your products and rules are complicated, choose Salesforce and hire the keeper on day one.
 
-If your real trouble is that nobody updates the CRM, a bigger CRM won't fix it. Try [Omniscient](/) with one region for two weeks. And whatever you choose, write down what Ben knows before the wedding.
+If your real trouble is that nobody updates the CRM, a bigger CRM won't fix it. Try [Omniscient](/) with one region for two weeks, and see whether the hours it saves are worth the higher price. And whatever you choose, write down what Ben knows before the wedding.
 
 ```faq
 Q: What is the best CRM for a midsize company?
 A: HubSpot suits companies that want sales, marketing and service together. Salesforce suits complex processes. Omniscient suits teams whose CRM is always out of date.
 Q: How much does a CRM cost for a midsize company?
-A: For 35 seats, the plans we compared cost from $1,120 to $3,500 a month for software. Setup, moving data and training come on top.
+A: For 35 seats, the plans we compared cost from $1,120 to $4,865 a month for software. Setup, moving data and training come on top.
 Q: Do midsize companies need Salesforce?
 A: Not always. It's worth it when you have complicated products, approvals or territories and someone to look after it.
 Q: How long does it take to switch CRMs?

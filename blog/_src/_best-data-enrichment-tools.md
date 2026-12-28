@@ -213,7 +213,7 @@ Clarify is a CRM too, and it does the waterfall trick on the free plan: it asks 
 
 Omniscient fills in the usual things, such as titles, companies and checked work emails. It notices when somebody changes jobs and tidies up doubles.
 
-Then there's the other half. Databases can tell you Mike's title. They can't tell you Mike hates his current supplier, has a budget meeting in March, and wants to be called after four. That's in your emails and calls. Otto reads them and puts it on Mike's page, with the sentence he said.
+Then there's the other half. Databases can tell you Mike's title. They can't tell you Mike hates his current supplier, has a budget meeting in March, and wants to be called after four. That's in your emails and calls. Otto reads them and puts it on Mike's page, with the sentence he said. Reading calls is part of our Pro plan, at $139 a seat.
 
 That's enrichment too. We'd say it's the better kind.
 
@@ -232,15 +232,16 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Cons:**
 
 - Made to be your CRM, not a file service
-- Mobile numbers use ten leads each
+- A mobile number uses ten of your verified contacts
 - No free plan
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts a month
+- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
+- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
 ## The 8 compared
 

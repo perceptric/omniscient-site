@@ -58,7 +58,7 @@ Keap | keap.com | Automation, email, texts and invoices together | [from $299 a 
 
 Say you run a sign shop: storefronts, vans, the odd stadium. Four people use the CRM, so you pay $60 a month today. The cheap plan on a pricing page is rarely the one with the thing you're missing, so this chart uses the plan where follow-ups start running by themselves.
 
-![Monthly cost for four users on the plan with automated follow-ups: Less Annoying CRM $60 without them, Nimble $119.60, Omniscient $156 plus leads, Freshsales $156, Nutshell $168, Salesflare $196, Keap $249 and Close $396](team-of-four.svg "Four users, billed yearly, December 2026")
+![Monthly cost for four users on the plan with automated follow-ups: Less Annoying CRM $60 without them, Nimble $119.60, Omniscient $156, Freshsales $156, Nutshell $168, Salesflare $196, Keap $249 and Close $396](team-of-four.svg "Four users, billed yearly, December 2026")
 
 The honest reading: nothing here is as cheap as what you have. You're buying back hours. If the new tool saves each of the four of you less than an hour a month, stay.
 
@@ -111,7 +111,7 @@ Free for 2 users and 250 contacts. Starter $18, Growth $36, Advanced $54 and Ult
 
 ![A lead list in Omniscient built from one sentence, with names, titles and companies and a button to save them](/assets/blog/product/otto-find-leads.webp "One sentence in, a lead list out")
 
-After a Zoom, Google Meet or Teams call, it writes the notes and suggests what to change on the deal. You accept or skip. It also reads your past emails when you connect, so clients don't start with a blank page the way they did in Less Annoying CRM.
+On the Pro plan, it writes the notes after a Zoom, Google Meet or Teams call and suggests what to change on the deal. You accept or skip. It also reads your past emails when you connect, so clients don't start with a blank page the way they did in Less Annoying CRM.
 
 It isn't for everybody leaving. If the sign shop lives on walk-ins and repeat orders, this is more machine than it needs, and Nutshell or Capsule would be a gentler move.
 
@@ -127,13 +127,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 #### Cons
 
-- Call notes and the forecast start on Pro
+- Call notes and the forecast start on Pro, at $139 a seat
 - No phone dialer and no newsletters
 - A newer product than most on this list
 
 #### Price and plans
 
-Basic $39 and Pro $69 a seat a month, billed yearly, plus leads from $0.04 each. Two weeks free with 300 leads, no card. You can import a CSV file, which is what Less Annoying CRM exports.
+Email $39, Multichannel $79 with LinkedIn, and Pro $139 a seat a month, billed yearly. They include 750, 1,000 and 1,500 verified contacts a seat each month. Two weeks free with 300 verified contacts, no card. You can import a CSV file, which is what Less Annoying CRM exports.
 
 ### 4. Pipedrive
 

@@ -22,7 +22,7 @@
   },
   {
    "id": "omni",
-   "claim": "Omniscient: Basic $39, Pro $69, Enterprise $339 a seat a month billed yearly plus $0.04, $0.03, $0.02 a lead; forecast, call notes and deal updates on Pro; single sign-on on Enterprise; custom objects on every plan; 14-day trial with 300 leads, no card; no dialer",
+   "claim": "Omniscient: Email $39, Multichannel $79, Pro $139 a seat a month billed yearly with 750, 1,000 and 1,500 verified contacts, Enterprise custom price; forecast, call notes and deal updates on Pro; single sign-on on Enterprise; custom objects on every plan; 14-day trial with 300 verified contacts, no card; no dialer",
    "status": "supported",
    "evidence": "https://tryomniscient.com/pricing/"
   },
@@ -136,9 +136,9 @@
   },
   {
    "id": "year",
-   "claim": "Six months at four people and six at ten: Freshsales $4,956, Omniscient $5,796, Attio $6,888, Salesforce $8,400, HubSpot $9,900 with $1,500 onboarding; Salesforce less Freshsales is $3,444; Attio after 80% off is about $1,378",
+   "claim": "Six months at four people and six at ten: Freshsales $4,956, Attio $6,888, Salesforce $8,400, HubSpot $9,900 with $1,500 onboarding, Omniscient Pro $11,676, or $3,276 on Email; Salesforce less Freshsales is $3,444; Attio after 80% off is about $1,378",
    "status": "math",
-   "evidence": "6x(4+10)x59; 6x14x69; 6x(337+811); 6x14x100; 8,400+1,500; 8,400-4,956; 6,888x0.2 = 1,377.60"
+   "evidence": "6x(4+10)x59; 6x14x139 and 6x14x39; 6x(337+811); 6x14x100; 8,400+1,500; 8,400-4,956; 6,888x0.2 = 1,377.60"
   },
   {
    "id": "teams",

@@ -1,9 +1,9 @@
-[{"file":"three-reps.svg","svgTitle":"What three reps pay a month for outreach","desc":"Monthly bill for three reps and 600 new prospects: Instantly Growth $47, Mailshake $61, lemlist Email $69, Salesforge Growth $96, Omniscient Basic $141 before leads, Apollo Basic $147, HubSpot Professional $300 plus onboarding, Close Growth $327.","type":"bars","label":"3 reps, 600 new prospects, per month","title":"Team plans stay flat, seat plans multiply","rows":[
+[{"file":"three-reps.svg","svgTitle":"What three reps pay a month for outreach","desc":"Monthly bill for three reps and 600 new prospects: Instantly Growth $47, Mailshake $61, lemlist Email $69, Salesforge Growth $96, Omniscient Email $141, Apollo Basic $147, HubSpot Professional $300 plus onboarding, Close Growth $327.","type":"bars","label":"3 reps, 600 new prospects, per month","title":"Team plans stay flat, seat plans multiply","rows":[
 {"label":"Instantly Growth","logo":"instantly.ai","value":47,"display":"$47"},
 {"label":"Mailshake","logo":"mailshake.com","value":61,"display":"$61"},
 {"label":"lemlist Email","logo":"lemlist.com","value":69,"display":"$69"},
 {"label":"Salesforge Growth","logo":"salesforge.ai","value":96,"display":"$96"},
-{"label":"Omniscient Basic","logo":"tryomniscient.com","value":141,"display":"$141+","hero":true},
+{"label":"Omniscient Email","logo":"tryomniscient.com","value":141,"display":"$141","hero":true},
 {"label":"Apollo Basic","logo":"apollo.io","value":147,"display":"$147"},
 {"label":"HubSpot Professional","logo":"hubspot.com","value":300,"display":"$300+"},
 {"label":"Close Growth","logo":"close.com","value":327,"display":"$327+"}]}]

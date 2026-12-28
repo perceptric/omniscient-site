@@ -137,7 +137,7 @@ That leaves two days before the trial ends, which is about right for an argument
 
 It does [WhatsApp](/product/whatsapp/) as well: one WhatsApp Business number for the team, with each chat on the right person's record next to the emails. If WhatsApp is your side channel, that's plenty. If it's your shop window, with four numbers and a bot at the door, choose Kommo. We don't do Instagram or TikTok messages, and we don't have a chat bot.
 
-For five people, Omniscient starts at $195 a month on [Basic, billed yearly](/pricing/), plus leads. Kommo's Base would be $125 and Advanced $175.
+For five people, Omniscient starts at $195 a month on [Email, billed yearly](/pricing/). Deal updates from your emails and calls are on Pro, which is $695. Kommo's Base would be $125 and Advanced $175.
 
 **You're alone, with ten chats a week.** You may not need a CRM yet. Your phone and a list on paper will do until you start losing people.
 

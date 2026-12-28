@@ -62,13 +62,13 @@ Then the demos start, and this is where Mondays change. On Pro, Otto reads the c
 
 ![Otto answering a question about this week's deals with a list of deals and the reason each one needs attention](/assets/blog/product/otto-deals-this-week.webp "The Monday meeting, answered before Monday")
 
-You should know the gaps. There's no phone dialer, so a team that lives on cold calls needs Close or a separate phone tool. Forecasting and call notes are on Pro, not Basic.
+You should know the gaps. There's no phone dialer, so a team that lives on cold calls needs Close or a separate phone tool. Forecasting and call notes are on Pro, and the first plan leaves them out.
 
 **Pros:**
 
 - [Lead lists](/product/find-leads/) and [sequences](/product/outreach/) from the first plan
 - [Call notes and deal updates](/product/meetings/) without typing on Pro
-- The founder or accountant gets a free seat on Pro
+- Comes with 750 verified contacts a seat each month
 
 **Cons:**
 
@@ -76,9 +76,9 @@ You should know the gaps. There's no phone dialer, so a team that lives on cold 
 - No free plan
 - Permissions by role need Enterprise
 
-**Pricing:** [Basic $39 a seat, Pro $69](/pricing/), plus $0.04 or $0.03 a lead.
+**Pricing:** [Email $39 a seat, Multichannel $79 with LinkedIn, Pro $139](/pricing/).
 
-**The team of five pays:** $207 a month on Basic with 300 leads, or $354 on Pro.
+**The team of five pays:** $195 a month on Email, with up to 3,750 new contacts included, or $695 on Pro.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-small-sales-teams&start=crm
@@ -316,13 +316,13 @@ For five people, choose Pro Suite. It has quotes and forecasting without the ful
 
 This is the price of the first plan with automated follow-up, for five people on yearly billing:
 
-![Monthly cost of automated follow-up for five sellers: monday CRM $140, Freshsales $195, Omniscient $207 with 300 leads, Nutshell $210, folk $240, Salesflare $245, Attio $416, Close $495 plus calls, HubSpot $500](/assets/blog/best-crm-for-small-sales-teams/follow-up.svg)
+![Monthly cost of automated follow-up for five sellers: monday CRM $140, Freshsales $195, Omniscient $195, Nutshell $210, folk $240, Salesflare $245, Attio $416, Close $495 plus calls, HubSpot $500](/assets/blog/best-crm-for-small-sales-teams/follow-up.svg)
 
 And here's what each one brings to the team:
 
 ```tools
 Tool | Domain | Monday meeting superpower | First plan with follow-up | Best for
-Omniscient | tryomniscient.com | Names the deals that need help | [Basic, $39](/pricing/) | B2B teams that need leads too
+Omniscient | tryomniscient.com | Names the deals that need help, on Pro | [Email, $39](/pricing/) | B2B teams that need leads too
 Pipedrive | pipedrive.com | The board on the big screen | [Growth](https://www.pipedrive.com/en/pricing) | Visual managers
 Close | close.com | Every call, counted | [Growth, $99](https://www.close.com/pricing) | Phone teams
 HubSpot | hubspot.com | Where each lead came from | [Professional, $100](https://www.hubspot.com/products/sales) | Website leads
@@ -355,7 +355,7 @@ The second step feels brutal the first time. After a month, the forecast is some
 
 A team that dials should buy Close. A team fed by marketing should look at HubSpot first, and one that mostly wants order should try Pipedrive.
 
-If your five sellers also have to find their own customers, choose [Omniscient](/). You pay for one tool instead of a CRM, a lead database, a sequencer and a notetaker, and Mondays get shorter.
+If your five sellers also have to find their own customers, choose [Omniscient](/). You pay for one tool instead of a CRM, a lead database and a sequencer, at $195 a month. With call notes and the Monday answers it's Pro, at $695. That's the highest price on this page, so start with Email if finding customers is the main job.
 
 ```faq
 Q: What is the best CRM for a small sales team?

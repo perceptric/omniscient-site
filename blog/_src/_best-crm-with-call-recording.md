@@ -258,17 +258,18 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Cons:**
 
 - Doesn't record anything itself
-- Notetakers and uploads need Pro
+- Notetakers and uploads need Pro, the highest total in our price chart
 - No phone line
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn
+- Pro: $139/month, with 1,500 contacts
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Five people pay:** $345 a month on Pro, plus leads
+**Five people pay:** $695 a month on Pro
 
 ## The 8 compared
 
@@ -281,10 +282,10 @@ folk | folk.app | Calls from its app | $120 | Calls on the go
 Nutshell with Aircall | nutshell.com | Phone | $215 | An office phone
 Twenty | twenty.com | Meetings | $95 | Hosting it yourself
 Zoho CRM | zoho.com | Through your provider | See Zoho's site | Phones you have
-Omniscient | tryomniscient.com | No, it reads recordings | $345 plus leads | Using what was said
+Omniscient | tryomniscient.com | No, it reads recordings | $695 | Using what was said
 ```
 
-![Monthly price for five people: Clarify $0, Twenty $95, folk $120, Nutshell with Aircall $215, Close $225, Omniscient $345, Attio $416](/assets/blog/best-crm-with-call-recording/five-people.svg)
+![Monthly price for five people: Clarify $0, Twenty $95, folk $120, Nutshell with Aircall $215, Close $225, Attio $416, Omniscient $695](/assets/blog/best-crm-with-call-recording/five-people.svg)
 
 ## How to ask without making it weird
 

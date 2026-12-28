@@ -150,11 +150,11 @@ After two months you'll have half-finished conversations with a dozen people, in
 
 A sheet with four columns works for a while: name, last thing they said, next date, source. Set yourself one reminder a week to read it.
 
-When it stops working, that's a job for a CRM. Ours is [Omniscient](/), and I'll be plain about the limits: it doesn't read LinkedIn, and it won't write your comments or messages there. It takes over once a conversation moves on. Emails and calls from Zoom, Google Meet or Teams land on Tom's record by themselves, and before you phone him you can read a [short brief](/product/meetings/) with what he said last time.
+When it stops working, that's a job for a CRM. Ours is [Omniscient](/), and I'll be plain about the limits: it won't write your comments or messages on LinkedIn. It takes over once a conversation moves on. Emails and calls from Zoom, Google Meet or Teams land on Tom's record by themselves, and before you phone him you can read a [short brief](/product/meetings/) with what he said last time.
 
 ![A meeting brief in Omniscient with who is coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "What was said, what's open, and what to ask")
 
-If your team also wants LinkedIn steps next to emails, they can wait as reminders in your [To do](/product/outreach/), and you send each one yourself.
+If your team also wants LinkedIn steps next to emails, they can wait as reminders in your [To do](/product/outreach/), and you send each one yourself. On the Multichannel plan they can also go out from your own LinkedIn account. For 30 people you want to know well, I'd send them by hand.
 
 ## When social selling is the wrong tool
 

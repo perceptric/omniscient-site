@@ -85,7 +85,7 @@ We build one of these, so read our entry with that in mind. Everything here come
 
 ```tools
 Tool | Domain | Best feature | Starting price | Best for
-Omniscient | tryomniscient.com | Answers with the quote and the date | [$39/seat/month billed annually](/pricing/) | One place for prep, notes and new leads
+Omniscient | tryomniscient.com | Answers with the quote and the date | [$39/seat/month billed annually, $139 with prep and notes](/pricing/) | One place for prep, notes and new leads
 HubSpot | hubspot.com | Breeze Assistant on every plan | [Free plan](https://knowledge.hubspot.com/ai/use-breeze-assistant) | Teams already in HubSpot
 Close | close.com | Chloe, next to a built-in dialer | [$9/month billed annually](https://www.close.com/pricing) | Selling by phone
 Apollo | apollo.io | Builds lists and email sequences | [Free plan](https://www.apollo.io/ai/assistant) | Finding new people
@@ -100,7 +100,7 @@ Claude | claude.ai | Drafts and web research | [Free plan](https://claude.com/pr
 
 ![An email drafted by Otto in Omniscient that answers a buyer's questions, with a button to open it in Gmail](/assets/blog/product/otto-email-draft.webp "He drafts. You read it, fix the title and press send")
 
-He doesn't dial the phone or join your calls as a bot, and he doesn't write LinkedIn messages. If your day is 80 cold calls, Close is a better home. Mind the plan, too: finding leads and writing campaigns are on Basic, while questions about deals, briefs and call notes start on Pro, at $69 a seat a month.
+He doesn't dial the phone or join your calls as a bot, and he doesn't write LinkedIn messages. If your day is 80 cold calls, Close is a better home. Mind the plan, too: finding leads and writing email campaigns are on Email, the $39 plan, while questions about deals, briefs and call notes start on Pro, at $139 a seat a month.
 
 **Pick it if** you want prep, notes, follow-ups and new leads in one place.
 

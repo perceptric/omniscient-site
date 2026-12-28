@@ -42,7 +42,7 @@ Let's put numbers on it. Say you run a translation agency for medical device mak
 
 On Mailshake, that's Email Outreach at $49 plus one extra mailbox at $12: **$61 a month**, billed monthly. That's the number to beat, or to have a good reason to exceed.
 
-![Monthly bill for three reps and 600 new prospects: Instantly Growth $47, Mailshake $61, lemlist Email $69, Salesforge Growth $96, Omniscient Basic $141 before leads, Apollo Basic $147, HubSpot Professional $300 plus onboarding, Close Growth $327](/assets/blog/mailshake-alternatives/three-reps.svg "Billed monthly, except Apollo, where we read yearly prices. A plus means leads, setup or call minutes come on top")
+![Monthly bill for three reps and 600 new prospects: Instantly Growth $47, Mailshake $61, lemlist Email $69, Salesforge Growth $96, Omniscient Email $141, Apollo Basic $147, HubSpot Professional $300 plus onboarding, Close Growth $327](/assets/blog/mailshake-alternatives/three-reps.svg "Billed monthly, except Apollo, where we read yearly prices. A plus means setup or call minutes come on top")
 
 Mixmax and Outreach aren't on the chart. Mixmax's price depends on recipients per person, and Outreach sells by quote.
 
@@ -53,7 +53,7 @@ Instantly | instantly.ai | Cold email at volume, with unlimited sending accounts
 Salesforge | salesforge.ai | Email and LinkedIn sequences with unlimited mailboxes | $48 a month for one user | LinkedIn and email without seat fees
 lemlist | lemlist.com | Email, LinkedIn, SMS and calls in one sequence | $69 a month with unlimited users, email only | Teams that write to fewer people on more channels
 Apollo | apollo.io | A contact database with sequences on top | $0, or $49 per seat a month billed yearly | Teams that start with no list
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly, plus leads](/pricing/) | B2B teams that want outreach and the CRM in one place
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | B2B teams that want outreach and the CRM in one place
 Mixmax | mixmax.com | Sequences, tracking and scheduling inside Gmail | $29 per user a month, billed yearly | Reps who work from Gmail
 Close | close.com | A sales CRM with calling, texting and email built in | $109 per user a month for workflows | Phone-heavy teams
 HubSpot | hubspot.com | A CRM with marketing and sales tools | $100 per seat a month for sequences | Companies already on HubSpot
@@ -124,15 +124,15 @@ Sending is the easy half. The hard half is Thursday, when eleven people have ans
 
 Then the part an outreach tool leaves out. The person who replied is already a record in your CRM, with the thread on it. When they book a call, the meeting goes there too. In March, when that "talk later" comes back, you can ask Otto, the assistant, what they said (on the Pro plan).
 
-LinkedIn works differently here. The step waits in your To do with the message filled in, and you send it yourself. Slower, yes. Your account also stays yours.
+LinkedIn can sit in the same workflow on the Multichannel plan. Connection requests and messages go out from your own account, in words you wrote, starting slowly and keeping a steady daily pace. Or leave the step in your To do and send it yourself, which is the careful choice, since LinkedIn has rules about automation.
 
 ![A workflow in Omniscient: a deal moves to Proposal, the workflow waits three days, checks for a reply, then alerts the owner or sends an email](/assets/blog/product/workflow.webp "The same kind of workflow runs a first email and the follow-up after a quote")
 
 **Good:** finding, writing, replying and the deal in one place. Outreach emails are unlimited on every plan, within each mailbox's safe daily limit.
 
-**Less good:** three seats cost more than a team plan at Mailshake or Instantly, and leads are extra. There's no phone dialer. If sending is all you need, buy Instantly and keep the difference.
+**Less good:** three seats cost more than a team plan at Mailshake or Instantly, and LinkedIn sending takes the $79 plan. There's no phone dialer. If sending is all you need, buy Instantly and keep the difference.
 
-**Price:** Basic $47 a seat billed monthly or $39 billed yearly, plus $0.04 a lead. 14-day free trial, no card.
+**Price:** Email is $47 a seat billed monthly or $39 billed yearly, with 750 verified contacts a seat each month. Multichannel, with LinkedIn, is $95 or $79. 14-day free trial, no card.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=mailshake-alternatives&start=crm

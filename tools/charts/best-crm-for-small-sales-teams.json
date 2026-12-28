@@ -2,7 +2,7 @@
  {
   "file": "follow-up.svg",
   "svgTitle": "Monthly cost of automated follow-up for five sellers",
-  "desc": "monday CRM Pro $140; Freshsales Pro $195; Omniscient Basic $207; Nutshell Pro $210; folk Premium $240; Salesflare Pro $245; Attio Pro $416; Close Growth $495+; HubSpot Professional $500.",
+  "desc": "monday CRM Pro $140; Freshsales Pro $195; Omniscient Email $195; Nutshell Pro $210; folk Premium $240; Salesflare Pro $245; Attio Pro $416; Close Growth $495+; HubSpot Professional $500.",
   "type": "bars",
   "label": "Five sellers, billed yearly",
   "title": "What automated follow-up costs a month",
@@ -20,10 +20,10 @@
     "display": "$195"
    },
    {
-    "label": "Omniscient Basic",
+    "label": "Omniscient Email",
     "logo": "tryomniscient.com",
-    "value": 207.0,
-    "display": "$207",
+    "value": 195,
+    "display": "$195",
     "hero": true
    },
    {
@@ -63,6 +63,6 @@
     "display": "$500"
    }
   ],
-  "foot": "Omniscient includes 300 leads. + means calls and texts are billed on top. HubSpot also has a $1,500 setup fee."
+  "foot": "Omniscient includes 3,750 verified contacts a month. + means calls and texts are billed on top. HubSpot also has a $1,500 setup fee."
  }
 ]

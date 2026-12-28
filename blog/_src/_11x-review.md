@@ -127,7 +127,7 @@ The first bad sign matters most. If you don't know why people buy, an agent will
 
 **If your problem is speed on the phone, and you have people:** look at a CRM with a dialer, such as [Close](/blog/close-crm-review/). Calls, texts and email are in every plan, from $35 a user for a team. Your reps still have to be awake.
 
-**If your problem is outbound, and you're small:** this is where our own product comes in. [Omniscient](/) is a CRM that [finds buyers](/product/find-leads/) from a sentence, writes to them, and sends from *your* mailbox, with the follow-ups. The price is on the website, from $39 a seat plus $0.04 a lead, and there's a 14-day trial. When someone replies, the deal is already in the CRM, because it is the CRM.
+**If your problem is outbound, and you're small:** this is where our own product comes in. [Omniscient](/) is a CRM that [finds buyers](/product/find-leads/) from a sentence, writes to them, and sends from *your* mailbox, with the follow-ups. The price is on the website, from $39 a seat with 750 verified contacts a month, and there's a 14-day trial. When someone replies, the deal is already in the CRM, because it is the CRM.
 
 ![A list of buyers found from one sentence in Omniscient](/assets/blog/product/otto-find-leads.webp "Finding buyers in Omniscient")
 

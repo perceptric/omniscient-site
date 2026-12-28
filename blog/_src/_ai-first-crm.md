@@ -111,7 +111,7 @@ Before the first email arrives there's a job, too: finding someone to write to. 
 - No built-in phone dialer
 - Call notes, suggested updates and asking about deals start on Pro
 
-**Pricing:** Basic is $39 a seat a month, Pro $69 and Enterprise $339, all billed yearly. Found leads cost a few cents each.
+**Pricing:** Email is $39 a seat a month, Multichannel with LinkedIn $79 and Pro $139, all billed yearly. Enterprise has a custom price. Verified contacts are included, from 750 a seat each month.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=ai-first-crm&start=crm

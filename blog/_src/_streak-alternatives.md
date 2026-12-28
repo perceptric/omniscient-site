@@ -38,7 +38,7 @@ Why are you leaving?
     Yes: NetHunt
     No: Less Annoying CRM, Nutshell, folk
   Someone uses Outlook: Salesflare, folk
-  Many people only look: HubSpot, Omniscient
+  Many people only look: HubSpot
   We've outgrown the inbox: What's missing?
     New buyers: Omniscient
     A phone: Close
@@ -69,7 +69,7 @@ Say you run a translation agency. Four people handle clients and two founders lo
 
 Here's the same team elsewhere, on the first plan I'd seriously use to track deals:
 
-![Monthly cost for six people billed yearly: Less Annoying CRM $90, NetHunt Basic $144, Salesflare Growth $174, Attio Plus $215, Omniscient Basic $234, Streak Pro $294, Copper Professional $354](six-people.svg "From each vendor's pricing page, December 2026. Less Annoying CRM has one monthly price")
+![Monthly cost for six people billed yearly: Less Annoying CRM $90, NetHunt Basic $144, Salesflare Growth $174, Attio Plus $215, Omniscient Email $234, Streak Pro $294, Copper Professional $354](six-people.svg "From each vendor's pricing page, December 2026. Less Annoying CRM has one monthly price")
 
 Two things stand out. Copper looks like the cheap one and costs more than Streak here, because its $23 plan doesn't track won and lost deals. And most of the savings come from giving up "inside Gmail". On this chart, only NetHunt offers both.
 
@@ -93,21 +93,22 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - Finds new people and contacts them from your mailbox
 - Works with Gmail and Outlook
-- Teammates who don't sell get free seats on Pro
+- 750 verified contacts a seat each month on the first plan
 
 #### Cons
 
 - Not inside Gmail
-- Leads cost extra on every plan
+- Everyone who looks in needs a paid seat
 - Newer than most names here
 
 #### Price and plans
 
-- **Basic:** $39 per seat a month billed yearly, plus $0.04 a lead
-- **Pro:** $69, plus $0.03 a lead, with call notes, deal suggestions and the free seats
+- **Email:** $39 per seat a month billed yearly, with 750 verified contacts a month
+- **Multichannel:** $79, with 1,000 contacts and LinkedIn messages sent for you
+- **Pro:** $139, with 1,500 contacts, call notes and deal suggestions
 - 14-day trial, no card
 
-For the translation agency, four paid seats and two free ones on Pro come to $276 a month before leads.
+For the translation agency, all six need a seat. That's $234 a month on Email, which is less than Streak Pro, or $834 on Pro with call notes, which is a good deal more.
 
 ### 2. NetHunt
 

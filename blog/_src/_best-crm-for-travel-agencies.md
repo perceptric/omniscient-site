@@ -219,7 +219,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Finds companies and who plans the trips](/product/find-leads/)
 - Remembers dates and numbers from calls, on Pro
-- [Ask it](/product/ask-ai/) which groups travel in June
+- [Ask it](/product/ask-ai/) which groups travel in June, on Pro
 
 **Cons:**
 
@@ -229,12 +229,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts a month
+- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
+- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Three advisors pay:** $117 a month on Basic, plus leads
+**Three advisors pay:** $117 a month on Email
 
 ## The 7 compared
 
@@ -246,7 +247,7 @@ Kommo | kommo.com | No | $75 | WhatsApp
 Pipedrive | pipedrive.com | No | See Pipedrive's site | Big decisions
 HubSpot | hubspot.com | No | $60 | Newsletters
 Zoho CRM | zoho.com | No | $0 | No budget
-Omniscient | tryomniscient.com | No | $117 plus leads | Company trips
+Omniscient | tryomniscient.com | No | $117 | Company trips
 ```
 
 ![Monthly price for three travel advisors: Zoho CRM $0, Less Annoying CRM $45, HubSpot $60, Kommo $75, Travefy $79, Omniscient $117](/assets/blog/best-crm-for-travel-agencies/three-advisors.svg)
@@ -288,5 +289,5 @@ A: Call three days after they're home, and send one idea three weeks later that 
 ```
 
 ```cta
-Sixty people, one boat, one email. Find companies that travel, with 300 leads free.
+Sixty people, one boat, one email. Find companies that travel, with 300 contacts free.
 ```

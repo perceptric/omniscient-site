@@ -252,7 +252,7 @@ Also: answer fast. If a lead says "send me the price" and it takes you four days
 
 For the price of one rep abroad, you could do quite a lot with one person in your own team who's good on the phone and some software to do the dull half.
 
-That's what we make. You tell Otto who buys from you. It finds companies like that, checks the email addresses, writes a first message to each and follows up. You read them, and you take the calls. It costs $69 a seat on Pro, plus a few cents for each lead.
+That's what we make. You tell Otto who buys from you. It finds companies like that, checks the email addresses, writes a first message to each and follows up. You read them, and you take the calls. It costs [$39 a seat a month](/pricing/) on Email, billed yearly, with 750 verified contacts included. If you'd like LinkedIn messages sent as well, Multichannel is $79.
 
 ![Otto finds companies in Omniscient](/assets/blog/product/otto-find-leads.webp "Say who you're looking for, and check the list yourself")
 

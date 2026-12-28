@@ -56,7 +56,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Outreach and deals in one tool](/product/outreach/)
 - [Finds the people as well](/product/find-leads/)
-- Call notes land on the deal
+- Call notes land on the deal, on Pro
 
 **Cons:**
 
@@ -66,12 +66,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/) with 750 verified contacts
+- Multichannel: $79/month with 1,000 contacts, adds LinkedIn
+- Pro: $139/month with 1,500 contacts, adds call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Three people pay:** $117 a month on Basic, plus leads
+**Three people pay:** $117 a month on Email
 
 ### 2. Instantly CRM
 
@@ -304,7 +305,7 @@ If you read your replies in Gmail anyway, Streak puts the pipeline there. Instan
 
 ```tools
 Tool | Domain | After a good reply | Three people a month | Best for
-Omniscient | tryomniscient.com | Already in the CRM | $117 plus leads | Fewer, better emails
+Omniscient | tryomniscient.com | Already in the CRM | $117 | Fewer, better emails
 Instantly CRM | instantly.ai | Already in the inbox | $107, sending included | Trying it without a new tool
 Close | close.com | Lead, contact and opportunity | $105 plus calls | Calling right away
 HubSpot | hubspot.com | Contact or deal | $60 | Using lists you have

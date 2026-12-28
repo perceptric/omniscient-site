@@ -93,7 +93,7 @@ It's software that helps you contact many people in an organized way. Typically 
 
 The fifth is where trouble starts. The engagement tool knows what you sent, the CRM knows who the customer is, and a cable between them breaks once a month. Then you email someone who became a customer on Friday.
 
-That's the reason some newer CRMs do both. In [Omniscient](/product/outreach/), the emails go out from your own mailbox and follow-ups stop when someone replies or books a meeting. The replies, calls and meetings are saved on the same record as the deal. LinkedIn messages are listed for you to send by hand.
+That's the reason some newer CRMs do both. In [Omniscient](/product/outreach/), the emails go out from your own mailbox and follow-ups stop when someone replies or books a meeting. The replies, calls and meetings are saved on the same record as the deal. LinkedIn messages can go out from your own account in the same workflow, from the Multichannel plan, or wait in your to-do list until you send them.
 
 ![The email list in Omniscient with replies that need an answer](/assets/blog/product/emails-list.webp "Replies first, since those are the people who are talking to you")
 

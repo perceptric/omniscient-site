@@ -224,7 +224,7 @@ A free CRM stores the customers you have. It rarely helps you find the next ones
 
 Try this. Count the hours you spend each week on copying emails, updating deals and looking for people to contact. If it's more than two, compare that with $39 a month.
 
-That's what [Omniscient](/) costs on Basic, plus $0.04 for each lead you choose. It's an agentic CRM for the whole sales motion: Otto, its agent, finds people who fit your description, emails them from your mailbox and keeps the records current. On Pro, it also reads your calls and suggests changes to the deal, like this:
+That's what [Omniscient](/) costs on Email, with 750 verified contacts a month included. It's an agentic CRM for the whole sales motion: Otto, its agent, finds people who fit your description, emails them from your mailbox and keeps the records current. On Pro, at $139, it also reads your calls and suggests changes to the deal, like this:
 
 ![Suggested updates in Omniscient, each with the current value, the new value and the customer's words behind it, ready to accept or dismiss](/assets/blog/product/suggested-updates.webp "Otto suggests the update, and you accept it or not")
 
@@ -259,9 +259,9 @@ A: Google doesn't have a free CRM of its own. You can connect a free CRM such as
 Q: What is the catch with a free CRM?
 A: The limits. Most free CRMs cap users, contacts or emails, and leave out automated follow-up. When you pass a limit, you usually pay for every user, not only the new one.
 Q: Does Omniscient have a free plan?
-A: No. Omniscient has a 14-day trial with 300 leads and no card. After that, it starts at $39 a seat a month on yearly billing, plus the leads you choose.
+A: No. Omniscient has a 14-day trial with 300 verified contacts and no card. After that, it starts at $39 a seat a month on yearly billing, with 750 verified contacts a month included.
 ```
 
 ```cta
-Ready for a CRM that finds customers too? Take 300 leads for a test drive, free for 14 days.
+Ready for a CRM that finds customers too? Take 300 contacts for a test drive, free for 14 days.
 ```

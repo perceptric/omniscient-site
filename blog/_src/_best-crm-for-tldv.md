@@ -52,22 +52,23 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Works with tl;dv](/pricing/)
 - [Suggests changes with proof](/product/meetings/)
-- Colleagues who don't sell can join Pro for free
+- Anyone with a seat can ask what was said
 
 **Cons:**
 
-- Notetakers connect on Pro, not Basic
+- Notetakers connect on Pro, the $139 plan
 - No clips of its own
 - No free plan
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn steps
+- Pro: $139/month, with 1,500 contacts and call notes
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Seven people pay:** $483 a month on Pro, plus leads. If only four of them sell, it's $276
+**Seven people pay:** $973 a month on Pro. If only four of them need a seat, it's $556
 
 ### 2. HubSpot
 
@@ -262,7 +263,7 @@ Close handles phone calls itself. A Zap adds a note for every tl;dv recording, s
 
 ```tools
 Tool | Domain | tl;dv connection | Seven people a month | Best for
-Omniscient | tryomniscient.com | Direct, updates the deal | $483 plus leads | Notes that lead to changes
+Omniscient | tryomniscient.com | Direct, updates the deal | $973 | Notes that lead to changes
 HubSpot | hubspot.com | Direct, on the timeline | $140 | Several teams
 Pipedrive | pipedrive.com | Direct, activity or note | See Pipedrive's site | Deals
 Salesforce | salesforce.com | Direct, with clips | $700 | Forecast meetings
@@ -272,7 +273,9 @@ Attio | attio.com | Zapier, notes and tasks | $250 | Startups
 Close | close.com | Zapier, notes | $245 plus calls | Phone teams
 ```
 
-![Monthly CRM price for seven people: monday CRM $120, HubSpot $140, Close $245, Attio $250, Omniscient $483, Salesforce $700](/assets/blog/best-crm-for-tldv/seven-people.svg)
+![Monthly CRM price for seven people: monday CRM $120, HubSpot $140, Close $245, Attio $250, Salesforce $700, Omniscient $973](/assets/blog/best-crm-for-tldv/seven-people.svg)
+
+Ours is the highest bill here. For that, Otto reads the call and suggests the changes to the deal, and each seat includes 1,500 verified contacts a month. If saved notes are all you need, HubSpot at $140 does it for much less.
 
 These are the CRM alone. [See tl;dv's pricing](https://tldv.io/app/pricing/) for the plan that includes your connection.
 

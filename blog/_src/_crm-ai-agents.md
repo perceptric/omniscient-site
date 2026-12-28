@@ -124,11 +124,11 @@ Omniscient is our CRM, so read this one with that in mind. The agent is called O
 
 ![The skills library in Omniscient, with cards for finding leads, researching an account and drafting an email](/assets/blog/product/skills.webp "Each skill is one job with fixed steps")
 
-On the Pro plan there are also prospecting agents, two for each seat, that keep looking for new leads for you. Changes to your records wait for your OK, and Otto shows the sentence in the email or call that made it suggest them. Emails are drafts until you send them, apart from the ones in a workflow you've written and turned on yourself.
+There's also a prospecting agent that keeps looking for new leads for you, one for each seat, or two on Pro. Changes to your records wait for your OK, and Otto shows the sentence in the email or call that made it suggest them. Emails are drafts until you send them, apart from the ones in a workflow you've written and turned on yourself.
 
 It won't phone anybody, and it doesn't answer support questions on your website. For calls look at Close, for website chat look at HubSpot.
 
-Pricing: Basic is $39 a seat a month, billed yearly, Pro $69 and Enterprise $339. Found leads cost a few cents each on top. The work after a call (notes, deal updates, skills) starts on Pro.
+Pricing: Email is $39 a seat a month, billed yearly, Multichannel $79 and Pro $139. Enterprise has a custom price. Each seat includes verified contacts every month, from 750 on Email to 1,500 on Pro. Skills, asking Otto about a customer and the work after a call (notes, deal updates) start on Pro.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-ai-agents&start=crm

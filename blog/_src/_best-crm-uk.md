@@ -171,7 +171,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Finds companies and names](/product/find-leads/)
 - Picks up dates and promises from calls, on Pro
-- [Otto answers questions](/product/ask-ai/) about any customer
+- [Otto answers questions](/product/ask-ai/) about any customer, on Pro
 
 **Cons:**
 
@@ -181,12 +181,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly, US dollars):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts a month
+- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
+- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Six people pay:** $207 a month for three sellers on Pro, plus leads. The other three get free seats
+**Six people pay:** $234 a month on Email, or $834 on Pro. It's the highest price in our table, so give seats only to the people who'll use it
 
 ### 6. Pipedrive
 
@@ -278,13 +279,13 @@ Capsule | capsulecrm.com | From Manchester | $108 | Simple firms
 HubSpot | hubspot.com | EU data center | $120 | Website inquiries
 Zoho CRM | zoho.com | Data in London | See Zoho's site | Data at home
 Salesforce | salesforce.com | Priced in pounds | £120 | Larger firms
-Omniscient | tryomniscient.com | Finds UK companies | $207 plus leads | New customers
+Omniscient | tryomniscient.com | Finds UK companies | $234 | New customers
 Pipedrive | pipedrive.com | Easy for everyone | See Pipedrive's site | CRM haters
 Attio | attio.com | From London | $215 | Startups
 monday CRM | monday.com | Sale and job | $120 | Fitting and installs
 ```
 
-![Monthly price in US dollars for a UK team of six: Capsule $108, HubSpot $120, monday CRM $120, Omniscient $207, Attio $215](/assets/blog/best-crm-uk/team-of-six.svg)
+![Monthly price in US dollars for a UK team of six: Capsule $108, HubSpot $120, monday CRM $120, Attio $215, Omniscient $234](/assets/blog/best-crm-uk/team-of-six.svg)
 
 ## A short British-to-CRM dictionary
 
@@ -328,5 +329,5 @@ A: The CRM can help you follow the rules, by letting you delete or export a pers
 ```
 
 ```cta
-Find the pub groups, hotels and cafés you haven't met yet. 300 leads free.
+Find the pub groups, hotels and cafés you haven't met yet. 300 contacts free.
 ```

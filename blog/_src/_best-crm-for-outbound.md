@@ -43,7 +43,7 @@ Tell [Omniscient](/) "safety managers at food factories with over 200 staff, in 
 
 There's no dialer. If your reps live on the phone, look at the next one.
 
-**Four reps and 1,000 leads:** [$196 a month on Basic](/pricing/), of which $40 is leads.
+**Four reps and 1,000 leads:** [$156 a month on Email](/pricing/), leads included. Four seats come with up to 3,000 verified contacts a month.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-outbound&start=crm
@@ -101,7 +101,7 @@ For outbound that's nearly personal: 40 names a week, chosen by hand on LinkedIn
 
 ```tools
 Tool | Domain | Best for | Leads included | Price for 4 reps
-Omniscient | tryomniscient.com | Finding and writing in one place | $0.04 each | [$156/month plus leads](/pricing/)
+Omniscient | tryomniscient.com | Finding and writing in one place | 3,000 a month | [$156/month](/pricing/)
 Close | close.com | Calling | No | [$396/month plus calls](https://www.close.com/pricing)
 Apollo | apollo.io | Outbound only | Monthly credits | [$196/month](https://www.apollo.io/pricing)
 Attio | attio.com | Building your own system | No | [$337/month](https://attio.com/pricing)

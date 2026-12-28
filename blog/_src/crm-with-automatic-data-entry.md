@@ -93,7 +93,7 @@ What should it fill in for you?
 
 ### 1. Omniscient
 
-Omniscient is an agentic CRM for the whole sales motion, and it takes most of the typing out of keeping records. It fills them in from three places: Gmail or Outlook, your calendar, and calls on Zoom, Google Meet and Teams. It writes contacts, company details, activity and call notes, and all of this comes with Growth.
+Omniscient is an agentic CRM for the whole sales motion, and it takes most of the typing out of keeping records. It fills them in from three places: Gmail or Outlook, your calendar, and calls on Zoom, Google Meet and Teams. It writes contacts, company details and activity on every plan, from $39 a seat. Call notes, suggested deal updates and fields filled by rules come with Pro, at $139.
 
 **Facts with their source.** On a customer's record, Otto, the built-in agent, writes a short brief and lists what it found. In the example below, it picked up a next step, a deadline and an open question, and you can read the customer's own words under each.
 
@@ -103,7 +103,7 @@ Omniscient is an agentic CRM for the whole sales motion, and it takes most of th
 
 ![The fields on the Companies object in Omniscient, some standard and some custom, such as Relationship, Health, ARR and Plan](/assets/blog/product/data-model.webp "Standard and custom fields on a company")
 
-Otto can fill these fields from a conversation too. For example, if you add a field called Competitor and a buyer names another vendor in an email, Otto suggests a value for it, and your rep accepts it with one click:
+On Pro, Otto can fill these fields from a conversation too. For example, if you add a field called Competitor and a buyer names another vendor in an email, Otto suggests a value for it, and your rep accepts it with one click:
 
 ```graphic
 kind: quote
@@ -116,7 +116,7 @@ set: Next step | - | Send a comparison by Thursday
 
 **Records that stay correct.** New people and companies are matched by email and website, so the same one usually isn't added twice. Omniscient fills in company details such as industry and size, tells you when a contact changes jobs and keeps the history of every field, so you can see what it used to say.
 
-Because the records fill themselves in, Otto has more to work with. It can answer questions about any account, find new leads and draft follow-ups, all from Omniscience, one shared memory of every customer conversation.
+Because the records fill themselves in, Otto has more to work with. It finds new leads on every plan, and on Pro it can answer questions about any account and draft follow-ups after calls, all from Omniscience, one shared memory of every customer conversation.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-with-automatic-data-entry&start=crm
@@ -125,26 +125,27 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Pros:**
 
 - [Files Gmail, Outlook and calendar activity on the right record](/product/email-sync/)
-- [Writes notes from Zoom, Google Meet and Teams calls](/product/meetings/)
-- [Suggests values for your own custom fields](/product/data-model/)
+- [Writes notes from Zoom, Google Meet and Teams calls, on Pro](/product/meetings/)
+- [Suggests values for your own custom fields, on Pro](/product/data-model/)
 - [Merges duplicates and fills in company details](/product/clean-data/)
 - [Tells you when a contact changes jobs](/product/clean-data/)
 - [Saves people from LinkedIn with their work email](/product/chrome-extension/)
-- [Shows the quote behind each fact in its answers](/product/ask-ai/)
-- [Uses skills to keep every rep's work consistent](/product/skills/)
-- [Includes AI in every seat](/pricing/)
+- [Shows the quote behind each fact in its answers, on Pro](/product/ask-ai/)
+- [Uses skills to keep every rep's work consistent, on Pro](/product/skills/)
+- [Has no AI credits to count](/pricing/)
 
 **Cons:**
 
 - It takes notes from Zoom, Google Meet and Teams, so reps still type a note after a phone call or a visit
-- The pipeline board and forecast start on Pro at $59, which is $295 a month for five reps on yearly billing
+- Call notes and deal updates start on Pro at $139, which is $695 a month for five reps on yearly billing. HubSpot, Clarify and Day AI cover call notes for less
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
-- 14-day free trial on every plan, no card needed
+- Email: [$39/seat/month billed annually](/pricing/)
+- Multichannel: $79/seat/month billed annually
+- Pro: $139/seat/month billed annually
+- Enterprise: Custom pricing
+- 14-day free trial of Pro, no card needed
 
 ### 2. HubSpot
 
@@ -573,7 +574,7 @@ Affinity | affinity.co | Not rated | Relationship strength scores | [$2,000/user
 
 This section follows one deal to show how the process works from start to finish. In the example, a buyer emails one of your reps to ask for a quote, then joins a Google Meet call.
 
-Omniscient reads both from the inbox, calendar and meeting notes you connect. Everything goes into [Omniscience](/product/omniscience/), the shared memory that puts each email, meeting, call and note on the right company, person and deal.
+Omniscient reads both from the inbox, calendar and meeting notes you connect. Email and calendar sync are on every plan, and the call steps below are part of Pro. Everything goes into [Omniscience](/product/omniscience/), the shared memory that puts each email, meeting, call and note on the right company, person and deal.
 
 ### The first email is filed
 
@@ -607,7 +608,7 @@ If the buyer asks for more seats on the call, Otto suggests the new amount with 
 
 Some conversations still need a note. If the rep visits the buyer in person the week after, they type a line or two, because there's no recording to read.
 
-After that, anyone on the team can [ask Otto](/product/ask-ai/) about the account and get an answer with the quote and date behind each fact. You can see a full example of a call on the [Meetings page](/product/meetings/).
+After that, anyone with a Pro seat can [ask Otto](/product/ask-ai/) about the account and get an answer with the quote and date behind each fact. You can see a full example of a call on the [Meetings page](/product/meetings/).
 
 ## How to test automatic data entry in a free trial
 
@@ -642,10 +643,10 @@ Step 4 has a large effect on the bill. For five reps, call notes cost:
 
 - **Clarify Starter:** about $40 a month, for up to 166 summaries
 - **HubSpot Starter:** from $100 a month
-- **Omniscient Growth:** $195 a month
 - **Attio Pro:** $416 a month
+- **Omniscient Pro:** $695 a month
 
-All of these are on yearly billing, except HubSpot's.
+All of these are on yearly billing, except HubSpot's. Omniscient Pro costs the most of the four. The price also covers suggested deal updates, meeting briefs, the forecast and 1,500 verified contacts a seat each month, so it makes sense if you want more than the notes.
 
 For more options, read our guides to the [best AI CRM](/blog/best-ai-crm/) and the [best CRM for founders](/blog/best-crm-for-founders/).
 

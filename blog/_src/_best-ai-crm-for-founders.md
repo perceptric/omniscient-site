@@ -50,7 +50,7 @@ And the call itself ends up looking like this:
 
 **It gets wrong:** phone calls. There's no dialer, so a founder who cold calls all morning needs another tool.
 
-**Price for one:** [$69 a month on Pro](/pricing/), or $39 without the call features. No free plan after the 14-day trial.
+**Price for one:** [$139 a month on Pro](/pricing/), or $39 on Email without the call features. Pro is the highest price we list here, and it includes 1,500 verified contacts a month. No free plan after the 14-day trial.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-crm-for-founders&start=crm
@@ -140,7 +140,7 @@ Twenty is open source and connects to Claude or ChatGPT. A technical founder can
 
 ```tools
 Tool | Domain | Chores it takes | Writes up calls | Price for one person
-Omniscient | tryomniscient.com | 5 | Yes, on Pro | [$69/month](/pricing/)
+Omniscient | tryomniscient.com | 5 | Yes, on Pro | [$139/month](/pricing/)
 Clarify | clarify.ai | 4 | Yes | [$0 or $40/month](https://www.clarify.ai/pricing)
 Day AI | day.ai | 4 | Yes | [$60/month](https://day.ai/pricing)
 Lightfield | lightfield.com | 4 | Yes | [Ask for a price](https://lightfield.com/pricing)
@@ -175,7 +175,7 @@ Let the software do the remembering. You do the listening.
 
 ## Our pick
 
-With no budget, start on Clarify's free plan or Attio's. If you can spend about an hour's wages a month, choose [Omniscient](/). It takes the most off you and leaves you the parts only you can do.
+With no budget, start on Clarify's free plan or Attio's. If you can spend $139 a month, choose [Omniscient](/). It costs more than the others here, and it takes the most off you and leaves you the parts only you can do.
 
 The dog groomers will notice you answer faster. They won't know it was because you slept.
 

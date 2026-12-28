@@ -109,7 +109,7 @@ On a deal, this information is collected at the top of the page. The short brief
 
 The steps above are general, so this section follows the same sentence through one product.
 
-In this example, the buyer mentions May on a Google Meet call, and Omniscient handles the rest in three stages.
+In this example, the buyer mentions May on a Google Meet call, and Omniscient handles the rest in three stages. All three are part of the Pro plan.
 
 ### The call lands on the deal
 
@@ -142,7 +142,7 @@ Below is a similar question about another deal. Otto says what the customer agre
 
 ### What else you get, by plan
 
-The same agent also finds new buyers, sends your follow-ups and makes proposals. Those come with every plan. The pipeline board, the forecast and meeting briefs come with Pro, and deal reviews with Enterprise.
+The same agent also finds new buyers and sends your outreach and follow-ups. Those come with every plan, along with the pipeline board. LinkedIn requests and messages start on Multichannel. The forecast, meeting briefs and deal reviews come with Pro.
 
 ## How do AI-native CRMs charge for AI?
 
@@ -152,7 +152,7 @@ There are five pricing models:
 
 ![Five ways AI-native CRMs charge: Omniscient puts AI in the seat, from $39 per seat a month billed yearly; Day AI charges per agent, at $60 a month for the first agent and from $24 for more, with teammates free; Lightfield sells yearly plans through its sales team, with $200 a month for each extra capture seat; Clarify has a free plan and charges for the work its AI does, with Starter at $40 a month billed yearly; Attio and Twenty sell seats that include monthly AI credits](pricing.svg "Five ways to pay for AI")
 
-- **AI in the seat:** Omniscient's Growth plan costs $234 a month for six people, and the AI is part of that number.
+- **AI in the seat:** Omniscient's Email plan costs $234 a month for six people, with AI that finds leads and writes outreach. Pro costs $834 and adds the AI that works from your calls. The AI is part of both numbers.
 - **Per agent:** Day AI lets teammates in free once you pay for a Professional agent at $60 a month.
 - **A yearly plan through sales:** Lightfield gives you a price after a call.
 - **Pay for AI work:** Clarify's seats are free, and the AI uses up credits.
@@ -166,8 +166,9 @@ kind: rows
 {clarify.ai} Clarify Starter | [= $40] | Everyone shares 5,000 credits a month
 {twenty.com} Twenty Pro | [= $54] | 1 AI credit a user, then extra packs
 {day.ai} Day AI | [= $60] | One Professional agent, teammates free
-{tryomniscient.com} Omniscient Growth | [= $234] | AI in every seat, no credits
+{tryomniscient.com} Omniscient Email | [= $234] | AI for leads and outreach, no AI credits
 {attio.com} Attio Pro | [= $495] | Custom objects and monthly AI credits
+{tryomniscient.com} Omniscient Pro | [= $834] | Adds call notes, deal updates and Ask Otto
 {lightfield.com} Lightfield | [~ Ask sales] | Yearly plan, priced on a call
 ```
 
@@ -183,9 +184,9 @@ Prices come from each vendor's own site and were checked in December 2026.
 
 ### 1. Omniscient
 
-Omniscient is an agentic CRM for the whole sales motion, and it was built around its AI agent, Otto. Otto reads your emails, meetings and calls, fills in your records and suggests what to change on each deal. If someone asks where a number in the forecast came from, you can click the amount and see the sentence behind it.
+Omniscient is an agentic CRM for the whole sales motion, and it was built around its AI agent, Otto. On Pro, Otto reads your emails, meetings and calls, fills in your records and suggests what to change on each deal. If someone asks where a number in the forecast came from, you can click the amount and see the sentence behind it.
 
-Otto also works on the parts of the sale that come before and after the record. To find new buyers, you write one sentence about who you sell to, and it brings back people with their work emails:
+Otto also works on the parts of the sale that come before and after the record, and that starts on the first plan. To find new buyers, you write one sentence about who you sell to, and it brings back people with their work emails:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "Six of 48 heads of operations at Midwest logistics companies")
 
@@ -193,7 +194,7 @@ From there, a workflow sends the first email and the follow-ups from your own ma
 
 ![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft written from the thread. You edit it, then send it from Gmail.")
 
-All of this runs on Omniscience, one shared memory of every customer conversation. Your team can ask it questions in Omniscient, or from Claude and ChatGPT, and get answers with the source. You can also teach Otto how your best rep works by writing a skill, which is a set of steps it follows the same way each time.
+All of this runs on Omniscience, one shared memory of every customer conversation. Your team can read it from Claude and ChatGPT on every plan, and on Pro you can ask Otto and get answers with the source. Pro also lets you teach Otto how your best rep works by writing a skill, which is a set of steps it follows the same way each time.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=ai-native-crm&start=crm
@@ -201,26 +202,27 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pros:**
 
-- [Fills in records from your emails, meetings and calls](/product/omniscience/)
+- [Fills in records from your emails, meetings and calls, on Pro](/product/omniscience/)
 - [Builds lead lists from a plain description of your buyer](/product/find-leads/)
 - [Sends follow-ups from your own mailbox until someone replies](/product/workflows/)
-- [Suggests deal updates with the customer's own words](/product/meetings/)
-- [Shows the quote behind every answer](/product/ask-ai/)
-- [Lets you teach the agent your own way of selling](/product/skills/)
+- [Suggests deal updates with the customer's own words, on Pro](/product/meetings/)
+- [Shows the quote behind every answer, on Pro](/product/ask-ai/)
+- [Lets you teach the agent your own way of selling, on Pro](/product/skills/)
 - [Works inside Claude, ChatGPT and Cursor](/product/mcp/)
 - [Includes AI in every seat](/pricing/)
 
 **Cons:**
 
-- The pipeline board and forecast start on Pro at $59, so six people pay $354 a month to get them.
+- Call notes, deal updates and the forecast start on Pro at $139, so six people pay $834 a month to get them. That's the highest price on this list for a team of six.
 - It runs in the cloud only, so a team that wants to host its own CRM should look at Twenty.
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
-- 14-day free trial on every plan, no card needed
+- Email: [$39/seat/month billed annually](/pricing/)
+- Multichannel: $79/seat/month billed annually, with LinkedIn requests and messages
+- Pro: $139/seat/month billed annually
+- Enterprise: Custom pricing
+- 14-day free trial of Pro, no card needed
 
 ### 2. Lightfield
 
@@ -287,7 +289,7 @@ This suits teams where many people talk to customers but only a few jobs need an
 
 Clarify is an AI-native CRM with unlimited seats on every plan. This matters because the shared memory has a gap for every teammate who isn't in it, and teams often leave people out to save on seats. In Clarify, everyone can join at no extra cost, and AI fields fill in from what was said on their calls.
 
-It is also an inexpensive way to test an AI-native CRM. A team of six shares one $40 Starter plan billed annually, compared with $234 on Omniscient Growth.
+It is also an inexpensive way to test an AI-native CRM. A team of six shares one $40 Starter plan billed annually, compared with $234 on Omniscient Email, or $834 on Omniscient Pro, which is the plan with call notes.
 
 Before you commit, check the price of the next plan up, because Growth costs far more than Starter.
 
@@ -406,7 +408,7 @@ An AI-native CRM starts with what your customers say and builds the record from 
 
 The best ones use that memory across the whole sale, show the source behind each change, and charge for AI in a way you can plan for.
 
-If you want one agentic CRM for the whole sales motion, [Omniscient](/) is the strongest option. Its [lead finding](/product/find-leads/) and [skills](/product/skills/) both work from [one shared memory](/product/omniscience/).
+If you want one agentic CRM for the whole sales motion, [Omniscient](/) is the strongest option. Its [lead finding](/product/find-leads/) and [skills](/product/skills/) both work from [one shared memory](/product/omniscience/). Lead finding comes with every plan, and skills come with Pro. If price matters most and you mainly want call notes, start with Clarify.
 
 To test it, connect one inbox, wait a week, then ask when your biggest deal can close.
 
@@ -418,9 +420,9 @@ A: An AI-native CRM collects its data from email, calendar and calls, and its AI
 Q: Which CRMs are AI-native?
 A: Omniscient, Lightfield, Day AI, Clarify, Attio and Twenty are the ones to try in 2027. Omniscient keeps every conversation in one memory. Lightfield records and captures for people with a capture seat, Day AI maps contacts for named agents, and Clarify has a free plan with unlimited seats. Attio and Twenty let you design the data model, and the AI works on it.
 Q: How much does an AI-native CRM cost?
-A: An AI-native CRM costs anywhere from $0 to $1,000 or more a month, depending on how the vendor charges for AI. On yearly billing, Twenty starts at $9 a user, Omniscient at $39 a seat with AI included, and Clarify at $40 for the whole team. Day AI needs at least one agent at $60, and Lightfield shares its prices on a sales call.
+A: An AI-native CRM costs anywhere from $0 to $1,000 or more a month, depending on how the vendor charges for AI. On yearly billing, Twenty starts at $9 a user, Omniscient at $39 a seat with AI for leads and outreach, or $139 with call notes, and Clarify at $40 for the whole team. Day AI needs at least one agent at $60, and Lightfield shares its prices on a sales call.
 Q: Which AI-native CRM is best for teams that want more than AI features?
-A: We'd recommend Omniscient. It is an agentic CRM for the whole sales motion: Otto finds leads, writes up calls and answers questions from one shared memory, and the AI is in every seat. Technical teams that want to host and shape their own CRM may prefer Twenty.
+A: We'd recommend Omniscient. It is an agentic CRM for the whole sales motion: Otto finds leads, writes up calls and answers questions from one shared memory. AI is in every seat, and call notes and answers come with Pro. Technical teams that want to host and shape their own CRM may prefer Twenty.
 ```
 
 ```cta

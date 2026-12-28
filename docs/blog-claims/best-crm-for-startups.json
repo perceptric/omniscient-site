@@ -10,7 +10,7 @@
     },
     {
       "id": "omni",
-      "claim": "Basic $39, Pro $69, Enterprise $339 a seat yearly; leads $0.04, $0.03, $0.02; lead lists and outreach on Basic; call notes with no bot, asking about any customer, skills and free seats for teammates who don't sell on Pro; roles, SSO and audit logs on Enterprise; imports from HubSpot, Salesforce, Attio and Pipedrive; 14-day trial, no card; the page lists no startup program and no free plan",
+      "claim": "Email $39, Multichannel $79, Pro $139 a seat yearly, Enterprise custom price; 750, 1,000 and 1,500 verified contacts a seat a month, extra contacts $0.04, $0.04, $0.03; lead lists, outreach and the pipeline board on Email; LinkedIn on Multichannel; call notes with no bot, asking about any customer, skills and the forecast on Pro; roles, SSO and audit logs on Enterprise; imports from HubSpot, Salesforce, Attio and Pipedrive; 14-day trial of Pro, no card; the page lists no startup program and no free plan",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/"
     },
@@ -178,13 +178,13 @@
     },
     {
       "id": "m-disc",
-      "claim": "Eight people: HubSpot 8 x $100 = $800, so $80, $400, $600; Attio Pro $100 + 7 x $79 = $653, so $131 and $457; Omniscient Pro 8 x $69 = $552",
+      "claim": "Eight people: HubSpot 8 x $100 = $800, so $80, $400, $600; Attio Pro $100 + 7 x $79 = $653, so $131 and $457; Omniscient Pro 8 x $139 = $1,112 (Email 8 x $39 = $312)",
       "status": "math",
       "evidence": "800 x 0.1, 0.5, 0.75; 653 x 0.2 = 130.6, x 0.7 = 457.1"
     },
     {
       "id": "m-table",
-      "claim": "Bills at 3, 8 and 20: Omniscient $207, $552, $1,380; HubSpot $60, $800, $2,000 (Starter for 8 is $160); Attio $0, $285, $1,601; Salesforce $75, $800, $2,000; Close $105, $792, $1,980 (Essentials for 8 is $280); monday $51, $280 (10 seats), $560; Zoho $0, $112, $800; Freshsales $27, $312, $1,180; Salesflare $87, $392, $980 (Growth for 8 is $232); Twenty $27, $152, $380",
+      "claim": "Bills at 3, 8 and 20: Omniscient $117 (Email), $1,112 (Pro), $2,780 (Pro); Email for 8 and 20 is $312 and $780; HubSpot $60, $800, $2,000 (Starter for 8 is $160); Attio $0, $285, $1,601; Salesforce $75, $800, $2,000; Close $105, $792, $1,980 (Essentials for 8 is $280); monday $51, $280 (10 seats), $560; Zoho $0, $112, $800; Freshsales $27, $312, $1,180; Salesflare $87, $392, $980 (Growth for 8 is $232); Twenty $27, $152, $380",
       "status": "math",
       "evidence": "seats x plan price; Attio Plus 40 + 7 x 35 = 285, Pro 100 + 19 x 79 = 1,601"
     },
@@ -196,15 +196,15 @@
     },
     {
       "id": "m-sellers",
-      "claim": "12 sellers: monday $420 (15 seats at $28), Omniscient $828, HubSpot $1,200",
+      "claim": "12 sellers: monday $420 (15 seats at $28), HubSpot $1,200; Omniscient has no free seats, so Pro for all 20 is $2,780",
       "status": "math",
-      "evidence": "12 x 28, 12 x 69, 12 x 100"
+      "evidence": "15 x 28, 12 x 100, 20 x 139"
     },
     {
       "id": "m-sso",
-      "claim": "SSO at 20: Twenty $780, Attio $2,201, Omniscient $6,780",
+      "claim": "SSO at 20: Twenty $780, Attio $2,201, Omniscient custom price",
       "status": "math",
-      "evidence": "20 x 39; 1,601 + 20 x 30; 20 x 339"
+      "evidence": "20 x 39; 1,601 + 20 x 30"
     },
     {
       "id": "m-other",

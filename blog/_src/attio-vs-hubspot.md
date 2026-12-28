@@ -26,7 +26,7 @@ HubSpot | hubspot.com | A customer platform with marketing, sales and service hu
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 ```
 
-The third tool in the table is Omniscient, which is an agentic CRM with a built-in AI agent. Consider it if you want that agent to find leads and write up your calls. It has no phone dialer and no bulk marketing email.
+The third tool in the table is Omniscient, which is an agentic CRM with a built-in AI agent. Consider it if you want that agent to find leads and, on its Pro plan, write up your calls. It has no phone dialer and no bulk marketing email.
 
 ## Attio vs HubSpot: quick comparison
 
@@ -262,21 +262,23 @@ You describe the companies you want, and Otto builds a list with work emails. Yo
 
 ### Otto suggests the deal updates
 
-After a video call, Otto suggests the next step with the buyer's own words beside it, and you accept or skip it. On the right of this deal, there's one suggestion under Close date and another under Next step:
+On Pro, Otto writes up each video call and suggests the next step with the buyer's own words beside it, and you accept or skip it. On the right of this deal, there's one suggestion under Close date and another under Next step:
 
 ![An Omniscient opportunity with Otto's brief, a timeline of meetings and emails, and fields such as amount, close date and next step on the right](/assets/blog/product/deal-record.webp "Everything about one deal on one page")
 
 ### Omniscience keeps every conversation
 
-Emails, calls and notes all go into [Omniscience](/product/omniscience/), the shared memory behind the CRM. When a rep leaves, a teammate can ask what the customer was promised and get the quote with its date. Otto works through [skills](/product/skills/), which are fixed steps for each job, so two reps who ask the same thing get the same kind of answer.
+Emails, calls and notes all go into [Omniscience](/product/omniscience/), the shared memory behind the CRM. When a rep leaves, a teammate on Pro can ask what the customer was promised and get the quote with its date. Otto works through [skills](/product/skills/), which are fixed steps for each job, so two reps who ask the same thing get the same kind of answer.
 
 You can bring companies, contacts, deals and notes over from HubSpot or Attio.
 
 ### Limits and price
 
-Omniscient can't dial a phone or send bulk marketing email. The pipeline board and forecast start on Pro, and deal reviews need Enterprise. It's newer than Attio and HubSpot, with a shorter track record.
+Omniscient can't dial a phone or send bulk marketing email. The pipeline board and automated email follow-ups are on every plan. Call notes, deal updates and the forecast start on Pro. It's newer than Attio and HubSpot, with a shorter track record.
 
-[Omniscient's plans](/pricing/) cost $39 a seat on Growth, $59 on Pro and $129 on Enterprise, billed yearly. For six people, that's $234, $354 or $774 a month. AI is in the seat price, so there are no credits to count. The trial is free for 14 days, with no credit card.
+[Omniscient's plans](/pricing/) cost $39 a seat on Email, $79 on Multichannel with LinkedIn requests and messages, and $139 on Pro, billed yearly. Enterprise has a custom price. For six people, that's $234, $474 or $834 a month. AI is in the seat price, so there are no AI credits to count. The trial of Pro is free for 14 days, with no credit card.
+
+If you only need automated follow-ups, six people pay $234 a month on Omniscient Email, compared with $495 on Attio Pro and $540 to $600 on HubSpot Professional. If you need call notes too, both of those cost less than Omniscient Pro.
 
 HubSpot is still the better fit if campaigns bring in your buyers, and Attio is the better fit if you want to design your own CRM.
 
@@ -289,12 +291,12 @@ The right choice depends on how your team sells:
 How does your team usually sell?
   Forms, ads and email campaigns: HubSpot (hubspot.com) | Marketing and sales on one record
   Email to people you know: Attio (attio.com) | Objects you design, sequences on Pro
-  From finding leads to closing deals in one CRM: Omniscient (tryomniscient.com) | Otto does the busy work at every step
+  From finding leads to closing deals in one CRM: Omniscient (tryomniscient.com) | Lead lists and outreach from the first plan
 ```
 
 - **Choose Attio** if you track more than companies and deals, and you mostly email people you've met. You can start with the Pro trial.
 - **Choose HubSpot** if half your leads come from the website, or your team sells by phone.
-- **Choose Omniscient** if your biggest problem is finding new customers and keeping up with notes. The trial gives you the same two weeks as Attio's.
+- **Choose Omniscient** if your biggest problem is finding new customers and keeping up with notes. The Email plan covers the first, and Pro covers both. The trial gives you the same two weeks as Attio's.
 
 If none of these fits your team, see our lists of [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/) and [Attio alternatives](/blog/attio-alternatives/).
 
@@ -302,7 +304,7 @@ If none of these fits your team, see our lists of [HubSpot CRM alternatives](/bl
 
 Attio adapts to how you work, and HubSpot shows you where each buyer came from. For most teams, one of these matters much more than the other, and that should decide which CRM you choose.
 
-If you'd also like your CRM to help find the next customer and remember what the last one said, look at [Omniscient](/). It puts lead lists, a shared memory of every conversation and skills for each job in one place. For teams that want one agentic CRM for the whole sales motion, it's the strongest option.
+If you'd also like your CRM to help find the next customer and remember what the last one said, look at [Omniscient](/). It has lead lists and email outreach on every plan, and Pro adds answers from every conversation and skills for each job. For teams that want one agentic CRM for the whole sales motion, it's the strongest option.
 
 Before you commit, put five real customers into two of these tools and compare how easily your team works with each one.
 
@@ -316,7 +318,7 @@ A: Yes, both have a free plan. Attio's covers up to 3 users with email and calen
 Q: Is Attio or HubSpot better for startups?
 A: Attio is better if you want to design your own records, and HubSpot is better if your leads come from marketing. Both have startup programs. Attio takes 80% off yearly Pro in the first year and 30% in the second. It's for venture-backed startups with up to 10 seats that apply within 90 days of opening their workspace.
 Q: What should you use if you need more than Attio or HubSpot?
-A: We recommend Omniscient. It's an agentic CRM for the whole sales motion. Otto, its AI agent, finds leads, writes up calls and suggests deal updates, and the AI is in the seat price. Teams that depend on marketing campaigns may still prefer HubSpot.
+A: We recommend Omniscient. It's an agentic CRM for the whole sales motion. Otto, its AI agent, finds leads on every plan, and on Pro it writes up calls and suggests deal updates. The AI is in the seat price. Teams that depend on marketing campaigns may still prefer HubSpot.
 ```
 
 ```cta

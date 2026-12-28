@@ -133,7 +133,7 @@ That's roughly where our own product, [Omniscient](/), comes in. It's an agentic
 
 ![Otto, the assistant in Omniscient, answers which deals need attention this week and offers to update an amount](/assets/blog/product/otto-deals-this-week.webp "Asking Omniscient which deals to look at first")
 
-It costs more: [from $39 a seat a month](/pricing/), billed yearly, and call notes start on the $69 plan. For the cleaning company that's $117 or $207 a month in place of $45, and leads are extra. Dana, with her 40 quotes and no video calls, should keep her $45. A software company with three people doing demos all week would get that money back quickly.
+It costs more: [from $39 a seat a month](/pricing/), billed yearly, and call notes start on Pro, at $139. For the cleaning company that's $117 or $417 a month in place of $45, a big step either way. Dana, with her 40 quotes and no video calls, should keep her $45. A software company with three people doing demos all week could get that money back in saved typing and saved deals.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=less-annoying-crm-review&start=crm

@@ -159,7 +159,7 @@ What do you want most from it?
   A simple deal pipeline: Pipedrive (pipedrive.com)
 ```
 
-**[Omniscient](/)** is ours, so weigh this accordingly. You paste one address into [Claude, ChatGPT or Cursor](/product/mcp/), an owner or admin approves it, and picks read only or read and write. It's on every plan. The tools have plain names: search, open a record, list, update, add a note. Before you ever ask a question, Omniscient has already put your emails and meetings on the right record and suggested the next step after a call. It doesn't have Salesforce's depth, though. If you need quoting, order management or a B2B store, stay where you are.
+**[Omniscient](/)** is ours, so weigh this accordingly. You paste one address into [Claude, ChatGPT or Cursor](/product/mcp/), an owner or admin approves it, and picks read only or read and write. The server is on every plan. The tools have plain names: search, open a record, list, update, add a note. Before you ever ask a question, Omniscient has already put your emails and meetings on the right record, and on Pro it has suggested the next step after a call. It doesn't have Salesforce's depth, though. If you need quoting, order management or a B2B store, stay where you are.
 
 ![Otto in Omniscient answering which deals need attention this week, with three deals, the reason for each, and a change waiting for a click on Confirm](/assets/blog/product/otto-deals-this-week.webp "The same kind of question in Omniscient, asked to Otto, its built-in agent")
 

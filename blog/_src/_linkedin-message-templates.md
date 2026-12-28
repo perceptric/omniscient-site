@@ -233,9 +233,9 @@ The messages are the easy half. The hard half is remembering that Priya said Sep
 
 A calendar reminder handles ten people. After that you'll want a list with dates. If you use a CRM, put the reply and the date on the person's record the moment it comes in.
 
-In [Omniscient](/), which is ours, you can put a LinkedIn message [in a sequence next to your emails](/product/outreach/). On the day, it shows up in your To do with the words you wrote. You copy it, send it on LinkedIn yourself, and mark it sent. When somebody replies to one of the emails, the emails to them stop. It won't write your LinkedIn messages or send them, so the brackets are still your job.
+In [Omniscient](/), which is ours, you can put a LinkedIn message [in a sequence next to your emails](/product/outreach/). On the day, it can show up in your To do with the words you wrote, and you send it on LinkedIn yourself. Or, from the [Multichannel plan](/pricing/) at $79 a seat a month, billed yearly, Omniscient sends the connection request or message from your own LinkedIn account. It starts slow and keeps a steady daily pace, but LinkedIn's rule from earlier applies to it too, so decide with that in mind. When somebody replies, the follow-ups stop. It never writes your LinkedIn messages, so the brackets are still your job.
 
-![A sequence in Omniscient that waits, checks for a reply and then goes on to the next step](/assets/blog/product/workflow.webp "The timing is handled. The words, and the sending on LinkedIn, stay with you")
+![A sequence in Omniscient that waits, checks for a reply and then goes on to the next step](/assets/blog/product/workflow.webp "The timing is handled. The words on LinkedIn stay with you")
 
 ```faq
 Q: How long can a LinkedIn message be?

@@ -126,7 +126,7 @@ The second one is the real test. An AI that can show you the sentence is useful.
 
 A free plan is right when you're small and patient. A trial is better when you want to know what the full thing does, quickly.
 
-[Omniscient](/) has no free plan. It has 14 days of everything in Pro, without a card, with 300 leads. In that time, it can find new customers for you, write up your calls, draft the replies and update your deals. After that, it's [from $39 a seat](/pricing/).
+[Omniscient](/) has no free plan. It has 14 days of everything in Pro, without a card, with 300 verified contacts. In that time, it can find new customers for you, write up your calls, draft the replies and update your deals. After that, it's [from $39 a seat](/pricing/) for finding and emailing customers, or $139 for Pro with the call notes and deal updates.
 
 ![Leads found by Omniscient with a reason for each](/assets/blog/product/otto-find-leads.webp "Finding new customers is the part free plans tend to leave out")
 
@@ -156,5 +156,5 @@ A: Not alone, because it doesn't store your contacts in a reliable way. Connecte
 ```
 
 ```cta
-See what the full thing does. 14 days of Omniscient, free, with 300 leads.
+See what the full thing does. 14 days of Omniscient, free, with 300 verified contacts.
 ```

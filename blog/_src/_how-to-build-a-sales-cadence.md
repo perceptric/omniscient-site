@@ -94,7 +94,7 @@ Write these rules down before you start:
 - They say no: stop, thank them, make a note.
 - They reach the end: rest for three to six months, then maybe try a fresh reason.
 
-Nothing undoes your good work like an automatic "just following up" that lands an hour after they said yes. If you use software, make sure it stops by itself. In [Omniscient](/product/outreach/), you set the steps once, emails go out from your own mailbox, and a prospect's follow-ups end when they reply or book a meeting. LinkedIn steps wait in your to-do list with the text filled in, and you send those by hand.
+Nothing undoes your good work like an automatic "just following up" that lands an hour after they said yes. If you use software, make sure it stops by itself. In [Omniscient](/product/outreach/), you set the steps once, emails go out from your own mailbox, and a prospect's follow-ups end when they reply or book a meeting. LinkedIn steps can wait in your to-do list with the text you wrote, for you to send by hand. From the Multichannel plan, they can also go out from your own LinkedIn account.
 
 ![An Omniscient workflow that starts when a deal moves to Proposal, waits three days, then tells the owner if the buyer replied or sends a reply if they didn't](/assets/blog/product/workflow.webp "A follow-up that knows when to stop")
 

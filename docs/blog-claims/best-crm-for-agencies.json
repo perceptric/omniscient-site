@@ -4,7 +4,7 @@
   "claims": [
     {
       "id": "omniscient",
-      "claim": "Basic $39, Pro $69 and Enterprise $339 a seat a month yearly; leads $0.04, $0.03 and $0.02; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Basic; call notes, briefs, follow-up drafts, deal updates, forecast, skills and free seats for non-sellers on Pro; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 300 leads, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
+      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Email; call notes, briefs, follow-up drafts, deal updates, forecast, and skills on Pro; every person needs a seat; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 300 verified contacts, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing"
     },
@@ -70,7 +70,7 @@
     },
     {
       "id": "bills",
-      "claim": "Three people: Omniscient 3 x 69 + 100 x 0.03 = $210; folk 3 x 48 = $144; Attio 40 + 2 x 35 = $110; HubSpot 3 x 20 = $60; monday 3 x 17 = $51; Capsule 3 x 36 = $108; Copper 3 x 59 = $177; Salesflare 3 x 29 = $87; Streak 3 x 49 = $147; Nimble 3 x 29.90 = $89.70, about $90",
+      "claim": "Three people: Omniscient 3 x 39 = $117, Pro 3 x 139 = $417, 8 x 39 = $312; folk 3 x 48 = $144; Attio 40 + 2 x 35 = $110; HubSpot 3 x 20 = $60; monday 3 x 17 = $51; Capsule 3 x 36 = $108; Copper 3 x 59 = $177; Salesflare 3 x 29 = $87; Streak 3 x 49 = $147; Nimble 3 x 29.90 = $89.70, about $90",
       "status": "math",
       "evidence": "https://attio.com/pricing"
     },

@@ -101,7 +101,7 @@ We've written about the third one in more depth in our [Close review](/blog/clos
 
 If the phone is your main tool, Freshsales. [Omniscient](/) doesn't have a dialer, and I won't suggest you glue one on.
 
-It's a closer call at $39, where Freshsales Pro and Omniscient Basic cost the same. For that money, Freshsales gives you phone, scoring and sequences. Omniscient gives you outreach from your own mailboxes, a list of new companies to write to, workflows and your own record types. On our Pro plan at $69, notes from video calls turn into suggested updates on the deal.
+It's a closer call at $39, where Freshsales Pro and Omniscient Email cost the same. For that money, Freshsales gives you phone, scoring and sequences. Omniscient gives you outreach from your own mailboxes, 750 verified contacts a month to write to, workflows and your own record types. On our Pro plan at $139, notes from video calls turn into suggested updates on the deal.
 
 ![Notes from a customer call in Omniscient with the main points and the next step](/assets/blog/product/call-notes.webp "Call notes in Omniscient, made from the transcript of your video call")
 

@@ -38,7 +38,7 @@ col: Only you can | [= Sorry]
 + Mean it
 ```
 
-And one thing they *mustn't*: click around on LinkedIn for you. LinkedIn doesn't allow tools that send, comment or connect by themselves, and it can close your account for it. So we've left those out.
+And one thing they *mustn't*: click around on LinkedIn for you. LinkedIn doesn't allow tools that send, comment or connect by themselves, and it can close your account for it. So we've left out the ones built for that. Our own CRM can send connection requests and messages for you if you switch it on, and we'd leave it off for this kind of friendship.
 
 ## The 8 best social selling tools
 
@@ -214,9 +214,9 @@ Plan next week's posts on Sunday, and answer everything that comes in from one s
 
 **Best for:** remembering the whole friendship, not just the like
 
-A warning first. We don't post for you, we don't read your LinkedIn feed, and we never click there for you. If someone offers that, be careful.
+A warning first. We don't post for you, we don't read your LinkedIn feed, and we don't like or comment for you. If someone offers that, be careful.
 
-What we do starts the moment you'd like to keep somebody. You're on their profile, you click, and they're saved with their company and work email. You see whether a colleague already knows them. If you want to send a note, it waits in a list and you send it yourself.
+What we do starts the moment you'd like to keep somebody. You're on their profile, you click, and they're saved with their company and work email. You see whether a colleague already knows them. If you want to send a note, it waits in a list and you send it yourself. From our Multichannel plan, at $79, a workflow can send connection requests and messages from your own LinkedIn account, with your words. LinkedIn's rules apply to that as well, so for people you'd like to know for years, we'd press send ourselves.
 
 And from then on Otto remembers. Every email, every meeting. So six months later you can ask, "Who did I promise to send the boiler guy's number to?" It was Leila.
 
@@ -229,21 +229,22 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Pros:**
 
 - [Save someone from the page you're on](/product/chrome-extension/)
-- [Ask what you promised, and to whom](/product/ask-ai/)
+- [Ask what you promised, and to whom](/product/ask-ai/), on Pro
 - Shows if a colleague knows them
 
 **Cons:**
 
 - Doesn't post or plan posts
-- LinkedIn messages are sent by you
+- Automatic LinkedIn messages need Multichannel or an extra $25 a month
 - Instagram brings in ad leads only
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts a month
+- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
+- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
 ## All 8 compared
 

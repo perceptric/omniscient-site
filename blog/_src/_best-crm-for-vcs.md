@@ -60,7 +60,7 @@ The one younger funds love. Companies, founders, funds and rounds can each be a 
 It also finds companies from a description, so you can go out and look and not only wait for decks. It has no portfolio numbers, no cap tables and no investor portal.
 
 **Fits:** funds that go out and look.
-**Five people, one year:** [$4,140 on Pro](/pricing/).
+**Five people, one year:** [$8,340 on Pro](/pricing/).
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-vcs&start=crm
@@ -114,7 +114,7 @@ Open source. You host it, you own it, and an engineer partner can teach it your 
 Tool | Domain | Best for | Fills itself in | Price for 5 people
 Affinity | affinity.co | Introductions | Yes | [$10,000/year](https://www.affinity.co/pricing)
 Attio | attio.com | Your own structure | Yes | [$2,160/year](https://attio.com/pricing)
-Omniscient | tryomniscient.com | Memory and outbound sourcing | Yes | [$4,140/year](/pricing/)
+Omniscient | tryomniscient.com | Memory and outbound sourcing | Yes | [$8,340/year](/pricing/)
 folk | folk.app | Angels and syndicates | Yes | [$2,880/year](https://www.folk.app/pricing)
 Streak | streak.com | Solo investors on Gmail | Emails | [$2,940/year](https://www.streak.com/pricing)
 Copper | copper.com | Google teams | Emails | [$3,540/year](https://www.copper.com/pricing)

@@ -273,7 +273,7 @@ Texts aren't on the list, so if your customers text, choose another.
 
 No phone, no Quo connection, and it only sends texts as a step in your outreach. If you answer calls all day like Rosa does, take one of the eight above. We mean it.
 
-But plenty of companies have Quo for the front door and do the real selling in meetings. There, Omniscient writes the notes, suggests what to change on the deal and follows up by email. If a phone call matters, upload the recording on Pro and Otto reads that one, too.
+But plenty of companies have Quo for the front door and do the real selling in meetings. There, Omniscient's Pro plan writes the notes, suggests what to change on the deal and drafts the follow-up. If a phone call matters, upload the recording and Otto reads that one, too.
 
 ![Notes and next steps on a deal after a meeting in Omniscient](/assets/blog/product/deal-timeline.webp "Meetings, emails and next steps on one deal")
 
@@ -295,12 +295,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts a month
+- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
+- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Three people pay:** $207 a month on Pro, plus leads
+**Three people pay:** $417 a month on Pro, the plan with the meeting notes. It's the highest price we found for this list
 
 ## All of them, briefly
 
@@ -314,7 +315,7 @@ monday CRM | monday.com | Calls and texts | $36 | Jobs after calls
 Zoho CRM | zoho.com | Those plus recordings | $0 | No budget
 Salesforce | salesforce.com | Calls, texts, voicemails | $75 | Head office rules
 Nutshell | nutshell.com | Finished calls | $39 | Quo Starter
-Omniscient | tryomniscient.com | Nothing directly | $207 plus leads | Meetings and email
+Omniscient | tryomniscient.com | Nothing directly | $417 | Meetings and email
 ```
 
 With three people on Quo Business, that's $69 a month for the phones. Here are both bills together:

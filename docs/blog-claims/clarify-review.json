@@ -22,7 +22,7 @@
   },
   {
    "id": "omniscient",
-   "claim": "Omniscient: Basic $39, Pro $69, Enterprise $339 a seat a month billed yearly ($47, $83, $407 monthly), leads from $0.04, 14-day trial with 300 leads and no card; pipeline board, outreach, past and new email sync, custom objects, workflows and MCP on every plan; call notes from Zoom, Meet and Teams transcripts, deal updates with quotes, forecast, asking about deals and free seats for teammates who don't sell on Pro; roles and field permissions and SSO on Enterprise; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn steps wait in To do; no dialer, no bulk newsletters",
+   "claim": "Omniscient: Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price, 14-day trial with 300 verified contacts and no card; pipeline board, outreach, past and new email sync, custom objects, workflows and MCP on every plan; call notes from Zoom, Meet and Teams transcripts, deal updates with quotes, forecast, and asking about deals on Pro; roles and field permissions and SSO on Enterprise; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn steps wait in To do or are sent from Multichannel; no dialer, no bulk newsletters",
    "status": "supported",
    "evidence": "https://tryomniscient.com/pricing/ and the product pages"
   },
@@ -70,9 +70,9 @@
   },
   {
    "id": "math",
-   "claim": "80x30=2,400, 400x1=400, 400x3=1,200, total 4,000 of 5,000, 1,000 left; 83 meetings; $40 for three is $13 each and for ten $4; $480 and $12,000 a year; Omniscient for three $117 and $207",
+   "claim": "80x30=2,400, 400x1=400, 400x3=1,200, total 4,000 of 5,000, 1,000 left; 83 meetings; $40 for three is $13 each and for ten $4; $480 and $12,000 a year; Omniscient for three $117 and $417",
    "status": "math",
-   "evidence": "5,000/2/30=83.3; 40/3; 40/10; 40x12; 1,000x12; 3x39; 3x69"
+   "evidence": "5,000/2/30=83.3; 40/3; 40/10; 40x12; 1,000x12; 3x39; 3x139"
   },
   {
    "id": "example",

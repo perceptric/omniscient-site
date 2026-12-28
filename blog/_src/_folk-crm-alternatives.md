@@ -58,7 +58,7 @@ Be honest with yourself about these before you book any demos.
 
 Here's the agency's monthly bill on the first plan in each tool that has both deals and email that logs itself, which is roughly what you'd be leaving Standard to get.
 
-![Monthly cost for five people: Clarify Starter $40, Twenty Pro $45, HubSpot Starter $100, Salesflare Growth $145, Nimble $149.50, Attio Plus $180, Capsule Growth $180, Omniscient Basic $195 before leads, folk Premium $240, Streak Pro $245, Copper Professional $295 and Affinity Essential $833](five-people-2027.svg "Five people. Billed yearly, except HubSpot's monthly list price")
+![Monthly cost for five people: Clarify Starter $40, Twenty Pro $45, HubSpot Starter $100, Salesflare Growth $145, Nimble $149.50, Attio Plus $180, Capsule Growth $180, Omniscient Email $195, folk Premium $240, Streak Pro $245, Copper Professional $295 and Affinity Essential $833](five-people-2027.svg "Five people. Billed yearly, except HubSpot's monthly list price")
 
 Clarify's free plan has deals too, but its LinkedIn connection starts on Starter, and folk people will want that. Two tools are missing: Pipedrive, whose prices you'll find on its own page, and Dex, which has no deals.
 
@@ -122,15 +122,16 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 #### Cons
 
 - Personal WhatsApp numbers can't connect
-- LinkedIn messages are queued up for you, and you send them by hand
+- Sending LinkedIn requests and messages for you, from your own account, starts on Multichannel
 - Call notes, and asking "what did Dana's boss say about price?", start on Pro
 
 #### Price and plans
 
-- **Basic:** $39 per seat a month billed yearly, plus $0.04 a lead
-- **Pro:** $69, plus $0.03 a lead
-- **Enterprise:** $339, plus $0.02 a lead
-- Two weeks free with 300 leads and no card
+- **Email:** $39 per seat a month billed yearly, with 750 verified contacts
+- **Multichannel:** $79, with 1,000 contacts and LinkedIn steps
+- **Pro:** $139, with 1,500 contacts and call notes
+- **Enterprise:** custom price
+- Two weeks free on Pro with 300 verified contacts and no card
 
 ### 2. Attio
 

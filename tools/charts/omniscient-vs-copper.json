@@ -2,7 +2,7 @@
  {
   "file": "pricing.svg",
   "svgTitle": "Copper and Omniscient prices a month, billed yearly",
-  "desc": "Prices per seat a month, billed yearly. Copper: Basic $23 with up to 2,500 contacts and no sales tracking; Professional $59 with up to 15,000 contacts, sales tracking and bulk email; Business $99 with unlimited contacts, email series and custom reports. Omniscient: Growth $39 with a CRM that fills itself in, email campaigns, 5,000 emails and 100 new leads a month; Pro $59 with 2,000 new leads and 10,000 emails a month, website visitors and the forecast; Enterprise $129 with 10,000 new leads and 50,000 emails a month, deal reviews, SSO and audit logs. From copper.com/pricing and tryomniscient.com/pricing, December 2026.",
+  "desc": "Prices per seat a month, billed yearly. Copper: Basic $23 with up to 2,500 contacts and no sales tracking; Professional $59 with up to 15,000 contacts, sales tracking and bulk email; Business $99 with unlimited contacts, email series and custom reports. Omniscient: Email $39 with 750 verified contacts a month, unlimited emails and the pipeline board; Multichannel $79 with 1,000 verified contacts and LinkedIn automation; Pro $139 with 1,500 verified contacts, call notes, meeting briefs and the forecast; Enterprise at a custom price with roles, SSO and audit logs. From copper.com/pricing and tryomniscient.com/pricing, December 2026.",
   "type": "plans",
   "label": "Pricing",
   "title": "A month, billed yearly",
@@ -34,25 +34,31 @@
     "note": "Unlimited contacts, email series and custom reports"
    },
    {
-    "name": "Growth",
+    "name": "Email",
     "logo": "tryomniscient.com",
     "price": "$39",
     "unit": "/ seat",
-    "note": "Self-filling CRM, email campaigns, 5,000 emails and 100 leads a month"
+    "note": "750 verified contacts a month, unlimited emails and the pipeline board"
+   },
+   {
+    "name": "Multichannel",
+    "logo": "tryomniscient.com",
+    "price": "$79",
+    "unit": "/ seat",
+    "note": "1,000 verified contacts, plus LinkedIn automation and A/B testing"
    },
    {
     "name": "Pro",
     "logo": "tryomniscient.com",
-    "price": "$59",
+    "price": "$139",
     "unit": "/ seat",
-    "note": "2,000 leads and 10,000 emails a month, website visitors and the forecast"
+    "note": "1,500 verified contacts, plus call notes, meeting briefs and the forecast"
    },
    {
     "name": "Enterprise",
     "logo": "tryomniscient.com",
-    "price": "$129",
-    "unit": "/ seat",
-    "note": "10,000 leads, 50,000 emails, deal reviews, SSO and audit logs"
+    "price": "Custom",
+    "note": "Roles, single sign-on and audit logs"
    }
   ],
   "foot": "From copper.com/pricing and tryomniscient.com/pricing, December 2026."
@@ -63,7 +69,7 @@
   "label": "Team of 5",
   "title": "What a team of 5 pays a month",
   "svgTitle": "What a team of 5 pays a month on yearly billing",
-  "desc": "What a team of 5 users pays a month on yearly billing: Copper Basic $115, Professional $295 and Business $495; Omniscient Growth $195, Pro $295 and Enterprise $645. From copper.com/pricing and tryomniscient.com/pricing, December 2026.",
+  "desc": "What a team of 5 users pays a month on yearly billing: Copper Basic $115, Professional $295 and Business $495; Omniscient Email $195, Multichannel $395 and Pro $695. From copper.com/pricing and tryomniscient.com/pricing, December 2026.",
   "rows": [
    {
     "label": "Copper Basic",
@@ -87,24 +93,24 @@
     "group": 1
    },
    {
-    "label": "Omniscient Growth",
+    "label": "Omniscient Email",
     "logo": "tryomniscient.com",
     "value": 195,
     "display": "$195",
     "group": 2
    },
    {
-    "label": "Omniscient Pro",
+    "label": "Omniscient Multichannel",
     "logo": "tryomniscient.com",
-    "value": 295,
-    "display": "$295",
+    "value": 395,
+    "display": "$395",
     "group": 2
    },
    {
-    "label": "Omniscient Enterprise",
+    "label": "Omniscient Pro",
     "logo": "tryomniscient.com",
-    "value": 645,
-    "display": "$645",
+    "value": 695,
+    "display": "$695",
     "group": 2
    }
   ],

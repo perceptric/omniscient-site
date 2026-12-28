@@ -39,13 +39,13 @@ Numbered lists use mono numbers:
 
 | Tool | Starting price | Free plan | Best for | Notes |
 |---|---|---|---|---|
-| Omniscient | $19 per seat a month | Yes, for teammates | Teams that want proposals, contracts and CRM together | AI included |
+| Omniscient | $39 per seat a month | No | Teams that want proposals, contracts and CRM together | AI included |
 | A long tool name that wraps | check | No | Wide tables scroll inside their frame on a phone | Five columns |
 | Another tool | $99 a month | No | Testing alignment | Last row |
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | A CRM that fills itself in, with proposals and contracts | [$19 per seat a month](/pricing/) | Small B2B sales teams
+Omniscient | tryomniscient.com | A CRM that fills itself in, with proposals and contracts | [$39 per seat a month](/pricing/) | Small B2B sales teams
 HubSpot | hubspot.com | A CRM with marketing and service hubs | check | Teams already on HubSpot
 Pipedrive | pipedrive.com | A pipeline-first CRM for small sales teams | check | Visual pipeline management
 Attio | attio.com | A flexible CRM you shape around your own objects | check | Teams that design their own data model

@@ -78,9 +78,9 @@ For the fields only you care about, such as "number of dock doors", [you write a
 
 **You still type:** what happened on a site visit, unless you record it and upload the file. New people are added for you when they turn up in your email, and your sync settings decide who gets in. They also come in from forms, WhatsApp and the Chrome extension.
 
-**Plan:** email, meetings and company details are on Basic. Call notes, deal suggestions and fields filled by rules need Pro.
+**Plan:** email, meetings and company details are on Email, the first plan. Call notes, deal suggestions, fields filled by rules and Ask Omniscient need Pro.
 
-**Price:** [Basic $39 a seat a month, Pro $69, Enterprise $339](/pricing/), billed yearly. Filling in the missing details of someone you already have counts as one lead, from $0.04 on Basic. The trial gives you all of Pro for 14 days, with no card.
+**Price:** [Email $39 a seat a month, Multichannel $79, Pro $139](/pricing/), billed yearly. Enterprise has a custom price. Filling in the missing details of someone you already have uses one verified contact, and each seat includes 750 a month on Email or 1,500 on Pro. The trial gives you all of Pro for 14 days, with no card.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-with-automatic-data-entry&start=crm
@@ -272,11 +272,11 @@ It [makes the people and companies](https://www.affinity.co/product/activity-cap
 
 Contacts and emails are cheap now. The written-up call is what you pay for. This is the monthly bill for our five people, on the first paid plan that covers it:
 
-![Monthly bill for five people on the first paid plan with call notes: Clarify Starter $40, Day AI with one Professional agent $60, HubSpot Starter $100, folk Standard $120 for phone calls, Streak Pro $245, Omniscient Pro $345 before leads, Attio Pro $416, Affinity Scale $958 and Salesforce Core $975](call-notes-bill-2027.svg)
+![Monthly bill for five people on the first paid plan with call notes: Clarify Starter $40, Day AI with one Professional agent $60, HubSpot Starter $100, folk Standard $120 for phone calls, Streak Pro $245, Attio Pro $416, Omniscient Pro $695, Affinity Scale $958 and Salesforce Core $975](call-notes-bill-2027.svg)
 
 Two more to add yourself: Pipedrive has notes on every plan (see [Pipedrive's pricing](https://www.pipedrive.com/en/pricing)), and Lightfield gives you a quote.
 
-Now compare that with the ten hours a week. At $30 an hour, typing costs our dock door company $300 a week, or about $1,300 a month. Even the longest bar is less. The short bars aren't automatically the bargain, though. Clarify's $40 runs out of credits, and HubSpot's $100 buys 25 bot meetings a month from April.
+Now compare that with the ten hours a week. At $30 an hour, typing costs our dock door company $300 a week, or about $1,300 a month. Even the longest bar is less. The short bars aren't automatically the bargain, though. Clarify's $40 runs out of credits, and HubSpot's $100 buys 25 bot meetings a month from April. Ours is one of the longer bars. For that you also get the suggested deal changes, plus 7,500 verified contacts a month for the five of you.
 
 ## All 13 side by side
 

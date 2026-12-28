@@ -52,7 +52,7 @@ It also remembers the beginning. Ask "what did sales promise them about reports?
 
 **It doesn't:** read product usage by itself. You'd send that in through the API. There's no ticket system either.
 
-**Price:** [Basic $39 a seat, Pro $69](/pricing/).
+**Price:** [$139 a seat on Pro](/pricing/), which reads the calls and answers your questions. Email is $39, without those.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-customer-success-crm&start=crm
@@ -142,7 +142,7 @@ Copper works inside your inbox, which is where most account managers live. Proje
 
 ```tools
 Tool | Domain | Notices a quiet account | Health score | Starting price
-Omniscient | tryomniscient.com | Yes, from email and calls | Your own field, with suggestions | [$39/seat/month](/pricing/)
+Omniscient | tryomniscient.com | Yes, from email and calls | Your own field, with suggestions | [$139/seat/month on Pro](/pricing/)
 HubSpot | hubspot.com | With rules you set | Yes, on Professional | [$20/seat/month](https://www.hubspot.com/products/service)
 Attio | attio.com | With a workflow | You build it | [$0 for 3 seats](https://attio.com/pricing)
 Salesforce | salesforce.com | With automation | You build it | [$25/user/month](https://www.salesforce.com/sales/pricing/)

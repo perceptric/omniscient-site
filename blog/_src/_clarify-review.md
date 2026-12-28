@@ -126,11 +126,11 @@ Let's put it plainly. They have the same goal: you sell, the CRM looks after its
 
 Clarify does three things that [Omniscient](/) doesn't. It has a dialer, it records calls by itself, and extra people are free. If one of those is at the top of your list, take Clarify and don't feel bad about it.
 
-I'd point you to Omniscient for two reasons. Workflows and custom objects are on the first plan, at $39 a seat. And it shows its evidence: when it suggests that a deal should move, you see the customer's own sentence next to it, before you say yes.
+I'd point you to Omniscient for two reasons. Workflows and custom objects are on the first plan, at $39 a seat. And on Pro it shows its evidence: when it suggests that a deal should move, you see the customer's own sentence next to it, before you say yes.
 
 ![Facts about a deal in Omniscient, each with the customer's own words beside it](/assets/blog/product/facts-with-quotes.webp "Every fact in Omniscient comes with the sentence it came from")
 
-For three people that's $117 a month on Basic, or $207 on Pro, which is where the call notes are. Clarify is cheaper on paper, no argument. The question is whether you'll need Growth within the year.
+For three people that's $117 a month on Email, or $417 on Pro, which is where the call notes are. Clarify is cheaper on paper, no argument. The question is whether you'll need Growth within the year.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=clarify-review&start=crm

@@ -94,16 +94,17 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - No clips
 - No direct Grain connection
-- Call notes start on Pro
+- Call notes start on Pro, the highest total in our price chart
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn
+- Pro: $139/month, with 1,500 contacts
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Six people pay:** $414 a month on Pro, plus leads. Teammates who don't sell can join Pro free
+**Six people pay:** $834 a month on Pro. If only three of you need the CRM, it's $417
 
 ### 3. Salesforce
 
@@ -276,7 +277,7 @@ One price, one plan, and a phone number where a person answers. Zapier can attac
 ```tools
 Tool | Domain | Where the recording goes | Six people a month | Best for
 HubSpot | hubspot.com | Contact, company and deal | $120 | Most teams
-Omniscient | tryomniscient.com | It takes its own notes | $414 plus leads | Deals that stay current
+Omniscient | tryomniscient.com | It takes its own notes | $834 | Deals that stay current
 Salesforce | salesforce.com | Every related record | $150 | Heavy reporting
 Pipedrive | pipedrive.com | A note, by Zapier | See Pipedrive's site | Simple boards
 Attio | attio.com | Any record, by Zapier | $215 | Custom records
@@ -285,7 +286,7 @@ Close | close.com | The lead, by Zapier | $210 plus calls | Phone sellers
 Less Annoying CRM | lessannoyingcrm.com | The contact, by Zapier | $90 | Keeping it simple
 ```
 
-![Monthly CRM price for six people: Less Annoying CRM $90, HubSpot $120, monday CRM $120, Salesforce $150, Close $210, Attio $215, Omniscient $414](/assets/blog/best-crm-for-grain/six-people.svg)
+![Monthly CRM price for six people: Less Annoying CRM $90, HubSpot $120, monday CRM $120, Salesforce $150, Close $210, Attio $215, Omniscient $834](/assets/blog/best-crm-for-grain/six-people.svg)
 
 Grain comes on top of these. [See Grain's pricing](https://grain.com/pricing) for today's price of the two Full seats.
 

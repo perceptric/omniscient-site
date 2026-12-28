@@ -180,7 +180,7 @@ If you'd send fewer than ten a month, start with a free account. Three connectio
 
 LinkedIn keeps your messages, but it won't remind you that Ana said "after the launch". Write down three things when an answer comes in: what they said, what you promised, and when you'll be back.
 
-If you already use a CRM, put it there. [Omniscient](/), our own, doesn't send InMails or read your LinkedIn inbox. It fits before and after. Before, it can [find the work email](/product/find-leads/) of the person you're about to spend a credit on, which is sometimes the better door. After, once you've moved to email or a call, it keeps the conversation on their record and shows the next step.
+If you already use a CRM, put it there. [Omniscient](/), our own, doesn't send InMails. On the Multichannel plan, $79 a seat, it can send connection requests and messages you've written from your own LinkedIn account, and the replies land in its inbox. The rule above about tools that send counts for ours too, so you can also keep a LinkedIn step in your To do and send it yourself. For InMail, it fits before and after. Before, it can [find the work email](/product/find-leads/) of the person you're about to spend a credit on, which is sometimes the better door. After, once you've moved to email or a call, it keeps the conversation on their record and shows the next step.
 
 ![Asking Omniscient what a buyer agreed to, with the answer taken from emails and calls](/assets/blog/product/otto-what-they-agreed.webp "Once an InMail turns into emails and calls, you can ask what was said")
 

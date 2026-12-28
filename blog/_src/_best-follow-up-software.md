@@ -238,15 +238,17 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Cons:**
 
 - Made for selling to companies
+- Drafts from call notes need Pro, at $139
 - No phone dialer
 - No free plan
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/) with 750 verified contacts
+- Multichannel: $79/month with 1,000 contacts, adds LinkedIn
+- Pro: $139/month with 1,500 contacts, adds call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
 ## All 8 compared
 
@@ -259,7 +261,7 @@ Mixmax | mixmax.com | Writes | $0 | One-tap answers
 Salesflare | salesflare.com | Notices | $29 | Forgetful people
 HubSpot | hubspot.com | Both, on Professional | $0 | Growing companies
 Close | close.com | Lines up calls | $35 | Phone people
-Omniscient | tryomniscient.com | Writes, with a reason | $39 plus leads | Selling to companies
+Omniscient | tryomniscient.com | Writes, with a reason | $39 | Selling to companies
 ```
 
 ## When to follow up

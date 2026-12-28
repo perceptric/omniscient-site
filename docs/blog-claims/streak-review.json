@@ -13,5 +13,5 @@
 {"id":"since","claim":"Building inside Gmail since 2011","status":"supported","evidence":"https://www.streak.com/about"},
 {"id":"copper","claim":"Copper Basic $23, Professional $59 billed yearly; Basic lacks sales tracking; works in Gmail and as its own app","status":"supported","evidence":"https://www.copper.com/pricing and docs/blog-tool-facts.md"},
 {"id":"salesflare","claim":"Salesflare from $29 billed yearly, works in Gmail and Outlook, fills contact details","status":"supported","evidence":"https://salesflare.com/pricing"},
-{"id":"omni","claim":"Omniscient Basic $39, Pro $69 a seat billed yearly; leads extra; free seats for non-sellers, call notes and suggestions on Pro; 14-day trial","status":"supported","evidence":"https://tryomniscient.com/pricing/"},
+{"id":"omni","claim":"Omniscient Email $39, Pro $139 a seat billed yearly; 750 verified contacts a seat a month on Email; call notes and suggestions on Pro; 14-day trial","status":"supported","evidence":"https://tryomniscient.com/pricing/"},
 {"id":"example","claim":"A speakers' bureau with four people; five live deals; a list of 200 event managers; four sell and ten watch","status":"example","evidence":"Sample business"}]}

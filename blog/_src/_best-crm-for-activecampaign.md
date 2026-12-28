@@ -51,7 +51,7 @@ It also fills the gap when the list goes quiet. Describe the buyer, get names wi
 
 There's no ActiveCampaign tile on our integrations page. Contacts come in from a CSV, and a developer can keep the two in step with the API and webhooks. If you want lead scores and clicks flowing into the CRM on their own by Friday, choose Pipedrive.
 
-Only the people who sell need a paid seat on Pro. Your two marketers can join free.
+Everyone who works in it needs a seat. Your two marketers can stay in ActiveCampaign, so two seats are enough to start.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-activecampaign&start=crm
@@ -61,7 +61,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - [Deal updates suggested from real calls](/product/meetings/)
 - [Finds buyers who aren't on your list yet](/product/find-leads/)
-- Free seats for the marketers on Pro
+- 1,500 verified contacts a seat each month on Pro
 
 **Cons:**
 
@@ -71,12 +71,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn steps
+- Pro: $139/month, with 1,500 contacts and call notes
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Four people pay:** $138 a month on Pro, for two sellers and two free teammates, plus leads
+**Four people pay:** $278 a month on Pro for the two sellers, or $556 if the marketers want seats too
 
 ### 2. ActiveCampaign's own CRM
 
@@ -313,7 +314,7 @@ So start with a CSV import for your old contacts, then switch the connection on.
 
 ```tools
 Tool | Domain | Link to ActiveCampaign | Four people a month | Best for
-Omniscient | tryomniscient.com | CSV, API or webhooks | $138 plus leads | Finding buyers and running calls
+Omniscient | tryomniscient.com | CSV, API or webhooks | $278 for two sellers | Finding buyers and running calls
 ActiveCampaign's own CRM | activecampaign.com | Part of it | See their site | Short sales cycles
 Pipedrive | pipedrive.com | Out to deals, contacts in | See Pipedrive's site | Most small teams
 Salesforce | salesforce.com | Two-way, Enterprise only | $50 for two sellers | Companies on Enterprise

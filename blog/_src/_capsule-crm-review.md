@@ -128,7 +128,7 @@ A word on that last row, since it's ours. [Omniscient](/) starts where Capsule d
 
 ![A list of leads found by Omniscient from one sentence, with names, job titles and companies, and a button to save them](/assets/blog/product/otto-find-leads.webp "Omniscient finding people from a plain description")
 
-It costs from $39 a seat a month billed yearly, plus $0.04 for each lead, so for five people it's close to Capsule Growth before you buy any leads. But it's a tool for winning the customer, and it isn't made for running the eleven weeks after the sale. If delivering the work is the hard part of your business, Capsule is the better buy, and I'd say that to your face.
+It costs from $39 a seat a month billed yearly, with 750 verified contacts, so five people pay $195, close to the $180 of Capsule Growth. The Pro plan with the call notes is $139 a seat. But it's a tool for winning the customer, and it isn't made for running the eleven weeks after the sale. If delivering the work is the hard part of your business, Capsule is the better buy, and I'd say that to your face.
 
 For more on the other two, there's our [Copper review](/blog/copper-crm-review/) and our [Close review](/blog/close-crm-review/).
 

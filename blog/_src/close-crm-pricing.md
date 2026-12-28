@@ -234,16 +234,16 @@ There are five ways to pay less for Close:
 
 ## Close pricing vs Omniscient, Copper and Salesflare
 
-On its popular plan, Close costs the most of these four CRMs. It also does the job of a phone system, so if you'd pay for a separate dialer anyway, the gap is smaller than the chart suggests.
+Close's automated follow-ups start on Growth, at $99 a user, while Omniscient has them on its $39 plan. The most expensive plan in the chart is Omniscient Pro, at $139 a seat, which adds call notes, meeting briefs and a forecast. Close also does the job of a phone system, so if you'd pay for a separate dialer anyway, the gap is smaller than the chart suggests.
 
 The prices in the chart are for the plan only:
 
-![What a team of 5 pays a month on yearly billing: Close Essentials $175 and Growth $495, plus calls and texts; Omniscient Growth $195, Pro $295 and Enterprise $645; Copper Basic $115 and Professional $295; Salesflare Growth $145 and Pro $245](compare.svg "A team of 5 users, billed yearly")
+![What a team of 5 pays a month on yearly billing: Close Essentials $175 and Growth $495, plus calls and texts; Omniscient Email $195, Multichannel $395 and Pro $695; Copper Basic $115 and Professional $295; Salesflare Growth $145 and Pro $245](compare.svg "A team of 5 users, billed yearly")
 
-| CRM | First plan for a team, per user a month | Popular plan, per user a month | Free trial |
+| CRM | First plan for a team, per user a month | Next plan up, per user a month | Free trial |
 |---|---|---|---|
 | Close | [Essentials, $35](https://www.close.com/pricing) | [Growth, $99](https://www.close.com/pricing) | 14 days, no credit card |
-| Omniscient | [Growth, $39](/pricing/) | [Pro, $59](/pricing/) | 14 days, no credit card |
+| Omniscient | [Email, $39](/pricing/) | [Multichannel, $79](/pricing/) | 14 days, no credit card |
 | Copper | [Basic, $23](https://www.copper.com/pricing) | [Professional, $59](https://www.copper.com/pricing) | 14 days, no credit card |
 | Salesflare | [Growth, $29](https://salesflare.com/pricing) | [Pro, $49](https://salesflare.com/pricing) | 30 days, no credit card |
 
@@ -256,7 +256,7 @@ Each of these CRMs suits a different kind of team:
 
 ### When Omniscient is the better buy
 
-Omniscient is an agentic CRM for the whole sales motion, from finding the next customer to closing the deal. Otto, its built-in agent, finds leads with work emails, turns meetings into notes and keeps deals current.
+Omniscient is an agentic CRM for the whole sales motion, from finding the next customer to closing the deal. Otto, its built-in agent, finds leads with work emails on every plan. On Pro, it also turns meetings into notes and keeps deals current.
 
 Omniscient has no phone dialer, so if your reps make 40 calls a day, Close is the better choice. If your deals start with an email and close in a meeting, Omniscient is the better fit.
 
@@ -274,11 +274,12 @@ Everything is stored in [Omniscience](/product/omniscience/), which is a shared 
 
 Here's what [Omniscient's plans](/pricing/) cost on yearly billing:
 
-- **Growth:** $39 per seat a month, with 100 new leads and 5,000 emails a month. Five seats cost $195.
-- **Pro:** $59 per seat a month, with 2,000 new leads and 10,000 emails a month, plus the pipeline board and forecast. Five seats cost $295.
-- **Enterprise:** $129 per seat a month, with 10,000 new leads and 50,000 emails a month, plus deal reviews and single sign-on. Five seats cost $645.
+- **Email:** $39 per seat a month, with 750 verified contacts, unlimited outreach emails, the CRM and the pipeline board. Five seats cost $195.
+- **Multichannel:** $79 per seat a month, with 1,000 verified contacts, plus LinkedIn requests and messages sent from your own account. Five seats cost $395.
+- **Pro:** $139 per seat a month, with 1,500 verified contacts, plus call notes, meeting briefs, deal updates and the forecast. Five seats cost $695, which is $200 more than Close Growth before calls and texts.
+- **Enterprise:** custom price, with roles, single sign-on and audit logs.
 
-The CRM's AI is included in the seat price. Omniscient is newer than Close and has a shorter track record, so use the 14-day trial to run a real week of deals before you decide.
+The CRM's AI is included in the seat price. Omniscient is newer than Close and has a shorter track record, so use the 14-day trial of Pro to run a real week of deals before you decide.
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=close-crm-pricing&start=crm)**
 
@@ -288,7 +289,7 @@ The CRM's AI is included in the seat price. Omniscient is newer than Close and h
 
 Close is worth its price for teams that sell by phone. If that's your team, budget for Growth, add the cost of your calls and texts, and raise the $100 limit before your reps start dialing.
 
-For teams that sell in meetings and email, [Omniscient](/) is the strongest option. It's an agentic CRM for the whole sales motion, so it also helps you find new customers and keep deals up to date, with [lead finding](/product/find-leads/), [one shared memory](/product/omniscience/) and [skills](/product/skills/) in one place.
+For teams that sell in meetings and email, [Omniscient](/) is the strongest option. It's an agentic CRM for the whole sales motion, so it also helps you find new customers and keep deals up to date, with [lead finding](/product/find-leads/), [one shared memory](/product/omniscience/) and [skills](/product/skills/) in one place. The Email plan covers leads, outreach and the board, and Pro adds the meeting notes, deal updates and skills.
 
 If you're not sure which kind of team you have, count the calls your reps made last week. The more of their day goes to dialing, the more you'll get from Close.
 
@@ -302,7 +303,7 @@ A: It depends on how much you want to automate. Essentials costs $35 a user, and
 Q: Can users on the same Close account have different plans?
 A: No, a Close organization uses one plan for everyone. If two reps need the Power Dialer, the whole team moves to Growth. Choose the plan for your busiest reps first, then calculate the cost for every user.
 Q: What's a good CRM for teams that sell by email and meetings instead of phone?
-A: We'd recommend Omniscient, which is an agentic CRM for the whole sales motion. Otto finds leads, writes up meetings and keeps deals current, from $39 a seat a month billed yearly. If your reps spend the day dialing, Close is the better choice.
+A: We'd recommend Omniscient, which is an agentic CRM for the whole sales motion. Otto finds leads and writes the outreach emails from $39 a seat a month billed yearly, and Pro adds meeting notes and deal updates at $139. If your reps spend the day dialing, Close is the better choice.
 ```
 
 ```cta

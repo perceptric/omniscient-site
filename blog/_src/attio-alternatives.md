@@ -15,7 +15,7 @@ Attio is a flexible CRM where you design the objects, fields and lists your team
 
 Most teams start looking for one of three reasons. Someone has to maintain what the team builds in Attio, heavy AI use runs through the credits, and email sequences only start on the Pro plan. The best alternative depends on which of these applies to you:
 
-- **Omniscient** is an agentic CRM that also finds leads and writes up calls, so it fits teams that want one tool for the whole sales motion.
+- **Omniscient** is an agentic CRM that also finds leads and, on Pro, writes up calls, so it fits teams that want one tool for the whole sales motion.
 - **Pipedrive** is a sales CRM with a pipeline that's ready on day one.
 - **folk and Salesflare** are CRMs that include sequences for less than Attio Pro.
 - **Twenty** is an open source CRM for teams that want to keep building.
@@ -73,13 +73,13 @@ Some alternatives price AI in a different way. Day AI is a CRM that charges per 
 In Attio, a person on your team designs the objects, adds the fields and keeps them in order. Other CRMs reduce that work in two ways:
 
 - **A ready-made structure:** Pipedrive opens on a visual pipeline, so reps can add deals before anyone designs an object.
-- **Upkeep done for you:** Omniscient keeps every email, call and note with the right deal, so a new hire can ask what a customer was promised and read the quote.
+- **Upkeep done for you:** Omniscient keeps every email, call and note with the right deal. On Pro, a new hire can ask what a customer was promised and read the quote.
 
 ### What each alternative charges per seat
 
-Seat prices run from $9 to $129 a month. The cheapest plan often leaves out the feature you need, so compare the plan that includes it:
+Seat prices run from $9 to $139 a month. The cheapest plan often leaves out the feature you need, so compare the plan that includes it:
 
-![Price per seat a month for each plan, from each vendor in December 2026: Omniscient Growth $39, Pro $59 and Enterprise $129; Twenty Pro $9 and Organization $19; monday CRM Basic $12, Standard $17 and Pro $28, from 3 seats; Copper Basic $23, Professional $59 and Business $99; folk Standard $24, Premium $48 and Enterprise from $80; Salesflare Growth $29, Pro $49 and Enterprise $99; Attio Plus $35 and Pro $79 for each user after the first, whose seat comes with a $40 or $100 workspace fee. All on yearly billing. HubSpot, Close, Pipedrive, Clarify, Affinity, Day AI and Lightfield are priced differently and not shown](pricing.svg "Seat prices on yearly billing, for the tools that price per seat")
+![Price per seat a month for each plan, from each vendor in December 2026: Omniscient Email $39, Multichannel $79 and Pro $139; Twenty Pro $9 and Organization $19; monday CRM Basic $12, Standard $17 and Pro $28, from 3 seats; Copper Basic $23, Professional $59 and Business $99; folk Standard $24, Premium $48 and Enterprise from $80; Salesflare Growth $29, Pro $49 and Enterprise $99; Attio Plus $35 and Pro $79 for each user after the first, whose seat comes with a $40 or $100 workspace fee. All on yearly billing. HubSpot, Close, Pipedrive, Clarify, Affinity, Day AI and Lightfield are priced differently and not shown](pricing.svg "Seat prices on yearly billing, for the tools that price per seat")
 
 ## The 13 best Attio alternatives in 2027
 
@@ -109,17 +109,17 @@ What do you need from your next CRM?
 
 ### 1. Omniscient
 
-Omniscient is an agentic CRM for the whole sales motion, from finding leads to closing deals. You get the flexible records you like in Attio, along with an agent, Otto, that finds buyers, writes up meetings and keeps your deals current. In a small team, that covers much of the upkeep that usually falls on one person.
+Omniscient is an agentic CRM for the whole sales motion, from finding leads to closing deals. You get the flexible records you like in Attio, along with an agent, Otto, that finds buyers and, on Pro, writes up meetings and keeps your deals current. In a small team, that covers much of the upkeep that usually falls on one person.
 
 You can add your own objects, fields and relationships, as you do in Attio. Here, Health, ARR and Plan are custom fields on Companies:
 
 ![The fields on the Companies object in Omniscient, some standard and some custom, such as Relationship, Health, ARR and Plan](/assets/blog/product/data-model.webp "Standard and custom fields on Companies")
 
-The difference is how those fields get filled. After a demo, Otto writes the notes and suggests what to change on the deal. In the screenshot below, a new close date and a new next step are ringed on the right, and each waits for a person to accept or skip it:
+The difference is how those fields get filled. On Pro, after a demo, Otto writes the notes and suggests what to change on the deal. In the screenshot below, a new close date and a new next step are ringed on the right, and each waits for a person to accept or skip it:
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggestions waiting on a deal. You accept or skip each one.")
 
-Every email, meeting, call and note is stored in Omniscience, a shared memory of every customer conversation. Because the whole team reads from it, a colleague can ask what Brightline agreed to and Otto answers from the call:
+Every email, meeting, call and note is stored in Omniscience, a shared memory of every customer conversation. Because the whole team reads from it, a colleague with a Pro seat can ask what Brightline agreed to and Otto answers from the call:
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Asking Otto what a customer agreed to, instead of asking the rep")
 
@@ -134,24 +134,25 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - [Your own custom objects, fields and relationships](/product/data-model/)
 - [Lead lists with work emails, built from one sentence](/product/find-leads/)
 - [Follow-ups that run on their own from your mailbox](/product/workflows/)
-- [Deal updates suggested after every meeting](/product/meetings/)
+- [Deal updates suggested after every meeting, on Pro](/product/meetings/)
 - [Gmail and Outlook sync for email and calendar](/product/email-sync/)
-- [Every answer comes with the quote behind it](/product/ask-ai/)
-- [Skills that keep the team's work consistent](/product/skills/)
+- [Every answer comes with the quote behind it, on Pro](/product/ask-ai/)
+- [Skills that keep the team's work consistent, on Pro](/product/skills/)
 - [An importer that brings your Attio records over](/integrations/)
 - [AI in every seat at no extra cost](/pricing/)
 
 **Cons:**
 
-- The pipeline board and forecast start on Pro at $59 billed annually, so a team that works from an Attio board today needs Pro instead of Growth.
+- Call notes, suggested deal updates and the forecast start on Pro at $139 billed annually. That's $1,251 a month for nine people, more than Attio Pro at $732. The pipeline board and custom objects are on every plan, from $351.
 - The Attio importer doesn't bring custom objects, so you'll need time to rebuild the ones you still use.
 
 **Pricing:**
 
-- Growth: [$39/seat/month billed annually](/pricing/)
-- Pro: $59/seat/month billed annually
-- Enterprise: $129/seat/month billed annually
-- 14-day free trial on every plan, no card needed
+- Email: [$39/seat/month billed annually](/pricing/)
+- Multichannel: $79/seat/month billed annually, with LinkedIn automation
+- Pro: $139/seat/month billed annually
+- Enterprise: Custom pricing
+- 14-day free trial of Pro, no card needed
 
 ### 2. HubSpot
 
@@ -640,7 +641,7 @@ Workflows and sequences | [- Rebuild] | Leave these for last
 
 The best Attio alternative keeps the automatic records you're used to and solves the problem that made you look, whether that's the time spent building or the price of Pro.
 
-If upkeep is the main problem, look for a CRM that also does part of the work: finding the next customer, writing up the meeting and showing where each fact came from. [Omniscient](/) is an agentic CRM that does all three, with lead lists, call notes and a shared memory of every conversation in one place. That makes it the strongest option here for teams that want one CRM for the whole sales motion.
+If upkeep is the main problem, look for a CRM that also does part of the work: finding the next customer, writing up the meeting and showing where each fact came from. [Omniscient](/) is an agentic CRM that does all three on its Pro plan, with lead lists, call notes and a shared memory of every conversation in one place. That makes it the strongest option here for teams that want one CRM for the whole sales motion.
 
 To test it, import your Attio data and open five deals you know well. The latest emails, meetings and call notes should be on one timeline, like this:
 
@@ -650,11 +651,11 @@ To test it, import your Attio data and open five deals you know well. The latest
 Q: What is the best Attio alternative?
 A: It depends on why you're leaving. An Attio alternative should keep your companies, people and deals in one place by syncing your email, calendar and meetings. Teams usually switch because they want sequences or call notes without paying for Attio Pro, or because they'd like a CRM that needs less design work than custom objects do.
 Q: How do Attio alternatives keep customer records up to date?
-A: They connect to Gmail or Outlook and your calendar, then match each email and meeting to the right company, person and deal. Some tools go further. Salesflare reads email signatures for new phone numbers, and in Omniscient, Otto suggests stage, amount and next step updates from your calls. Nothing changes until you accept.
+A: They connect to Gmail or Outlook and your calendar, then match each email and meeting to the right company, person and deal. Some tools go further. Salesflare reads email signatures for new phone numbers, and in Omniscient Pro, Otto suggests stage, amount and next step updates from your calls. Nothing changes until you accept.
 Q: Is there an Attio alternative with cheaper sequences?
 A: Yes. Salesflare has multi-step emails on Pro at $49 a user. If follow-ups aren't your only concern, Clarify gives everyone a login for one workspace price, and Pipedrive has a pipeline ready on day one. The right choice depends on whether you sell by email, by phone or through people you know.
 Q: What features should you look for in an Attio alternative?
-A: Look for email and calendar sync, a pipeline board, enrichment and AI help with follow-ups. We'd add two more: answers that show the quote behind each fact, and playbooks that keep every rep's work consistent. Omniscient has both, built on a shared memory of every email, call and note.
+A: Look for email and calendar sync, a pipeline board, enrichment and AI help with follow-ups. We'd add two more: answers that show the quote behind each fact, and playbooks that keep every rep's work consistent. Omniscient has both on Pro, built on a shared memory of every email, call and note.
 Q: Which CRM should you use if you need more than a flexible data model?
 A: We'd recommend Omniscient, because it's one agentic CRM for the whole sales motion, from finding leads to closing deals. If your team sells mostly by phone, Close may be a better fit. If you want marketing email on the same record, consider HubSpot.
 ```

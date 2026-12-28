@@ -185,12 +185,13 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn steps
+- Pro: $139/month, with 1,500 contacts and call notes
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Six people pay:** $414 a month on Pro, plus leads
+**Six people pay:** $234 a month on Email, or $834 on Pro with notes from calls
 
 ### 6. Zoho CRM
 
@@ -284,13 +285,13 @@ Less Annoying CRM | lessannoyingcrm.com | On every plan | $90 | Small clinics
 Nutshell | nutshell.com | Ask | $150 | Referrals
 HubSpot | hubspot.com | Enterprise | $120 or $900 | New patients
 Salesforce Health Cloud | salesforce.com | Ask | $2,100 | Hospitals
-Omniscient | tryomniscient.com | No patient information | $414 plus leads | Selling to clinics
+Omniscient | tryomniscient.com | No patient information | $234 | Selling to clinics
 Zoho CRM | zoho.com | On request | See Zoho's site | Handy teams
 monday CRM | monday.com | Enterprise | $120 | Projects
 HighLevel | gohighlevel.com | Extra module | $97 or $394 | Texting
 ```
 
-![Monthly price for six people in healthcare: Less Annoying CRM $90, HighLevel $97, monday CRM $120, Nutshell $150, Omniscient $414, HubSpot Enterprise $900, Salesforce Health Cloud $2,100](/assets/blog/best-crm-for-healthcare/six-people.svg)
+![Monthly price for six people in healthcare: Less Annoying CRM $90, HighLevel $97, monday CRM $120, Nutshell $150, Omniscient $234, HubSpot Enterprise $900, Salesforce Health Cloud $2,100](/assets/blog/best-crm-for-healthcare/six-people.svg)
 
 ## Turn the yellow notepad into a system
 
@@ -329,5 +330,5 @@ A: An EHR holds the medical record: visits, results, prescriptions. A CRM holds 
 ```
 
 ```cta
-Sell to clinics? Find the ones that fit and the person who decides. Your first 300 leads are free.
+Sell to clinics? Find the ones that fit and the person who decides. Your first 300 contacts are free with the trial.
 ```

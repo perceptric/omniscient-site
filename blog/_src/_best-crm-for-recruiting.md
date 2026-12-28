@@ -40,7 +40,7 @@ It also finds new companies like your best clients, keeps every email and call w
 
 It isn't an ATS. No CV parsing, no job board posting, no candidate portal.
 
-**Three recruiters pay:** [$117 a month on Basic, $207 on Pro](/pricing/).
+**Three recruiters pay:** [$117 a month on Email, $417 on Pro](/pricing/), where the write-ups of calls are.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-recruiting&start=crm

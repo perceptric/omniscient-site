@@ -94,7 +94,9 @@ You also get 50 InMails a month. Use them slowly.
 
 You're on someone's profile. Click once, and they're saved, with a work email if we can find one. If a colleague already spoke to them in June, the panel says so. That moment alone has a lot of value. Nobody likes being introduced to the same company twice.
 
-Then you can write to them by email, and LinkedIn can be a step in the plan. We don't send that one for you. It waits in a list with your team's text filled in, and you send it yourself. Slower by eight seconds, and nobody gets restricted.
+Then you can write to them by email, and LinkedIn can be a step in the plan. It waits in a list with your team's text filled in, and you send it yourself. Slower by eight seconds, and it's how we'd start.
+
+On Multichannel, at $79, Omniscient can also send requests and messages for you, from your own account and in your own words. It starts slowly and keeps a steady pace. LinkedIn's rules from the top of this page still apply, so think it over first.
 
 You can also skip LinkedIn. Describe who you want and get a list with checked emails.
 
@@ -106,22 +108,23 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pros:**
 
-- [Works only when you click](/product/chrome-extension/)
+- [The extension works only when you click](/product/chrome-extension/)
 - Shows if your team knows them already
 - [Finds people without LinkedIn](/product/find-leads/), too
 
 **Cons:**
 
-- Doesn't read your LinkedIn messages
-- Won't automate LinkedIn, on purpose
+- LinkedIn replies reach the inbox only from Multichannel
+- Sending LinkedIn steps for you takes the $79 plan
 - It's a full CRM
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn steps
+- Pro: $139/month, with 1,500 contacts and call notes
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
 ### 4. folk
 
@@ -249,7 +252,7 @@ Clarify connects to your LinkedIn and shows those chats next to your emails, so 
 Tool | Domain | What it adds | One person a month | Best for
 LinkedIn, the free one | linkedin.com | Search and news | $0 | Starting out
 LinkedIn Sales Navigator | sales.linkedin.com | Filters and alerts | $119.99 | Every week
-Omniscient | tryomniscient.com | Emails and memory | $39 plus leads | The whole conversation
+Omniscient | tryomniscient.com | Emails and memory | $39, or $79 with LinkedIn sending | The whole conversation
 folk | folk.app | Groups | $24 | Collecting people
 Lusha | lusha.com | Phone numbers | $37.45 | Calling
 Apollo | apollo.io | More of the same | $49 | Bigger lists

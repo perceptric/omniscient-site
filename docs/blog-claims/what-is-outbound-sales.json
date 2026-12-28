@@ -23,7 +23,7 @@
     },
     {
       "id": "omniscient-outreach",
-      "claim": "Finds people, drafts emails, follows up from your own mailbox, stops on a reply or booked meeting; LinkedIn steps are done by hand",
+      "claim": "Finds people, drafts emails, follows up from your own mailbox, stops on a reply or booked meeting; LinkedIn steps by hand from To do, or sent from your own account on Multichannel",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/outreach/"
     }

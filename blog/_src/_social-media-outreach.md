@@ -150,7 +150,7 @@ What should you expect? It depends too much on your trade for me to hand you a p
 
 With 25 people a spreadsheet will do. The trouble starts at the third list, when somebody from the first one writes back and you've no idea what you promised.
 
-We make [Omniscient](/), a CRM, and here's what it does for this. The list lives there, the "why now" goes on the person's record, and a [reminder for each LinkedIn step](/product/outreach/) waits in your to-do list until you've sent it. You write and send those yourself, by hand, because that's how LinkedIn wants it. When the talk moves to email, the emails appear on the record without anyone copying them.
+We make [Omniscient](/), a CRM, and here's what it does for this. The list lives there, the "why now" goes on the person's record, and a [reminder for each LinkedIn step](/product/outreach/) waits in your to-do list until you've sent it. You write those yourself. From the Multichannel plan it can also send them from your own account, slowly and a few a day. LinkedIn's rules on automation still apply to you, so with 25 people I'd send them by hand. When the talk moves to email, the emails appear on the record without anyone copying them.
 
 ![A person's list in Omniscient](/assets/blog/product/people-list.webp "Everyone on your list, with their job and company")
 

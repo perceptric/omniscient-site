@@ -47,7 +47,7 @@ Omniscient is an agentic CRM. It takes notes in Google Meet, Zoom and Teams, wit
 
 ![Suggested changes to a deal in Omniscient, each with a quote from the call next to it](/assets/blog/product/suggested-updates.webp "The note turns into changes you can accept")
 
-So here's the awkward part. We have no direct connection for Granola notes, and if you use both you'd have two note takers. If you love Granola for every meeting in your life, keep it and pick HubSpot or Attio. If you mostly want it for sales calls, you could let one tool do both jobs and save the $14.
+So here's the awkward part. We have no direct connection for Granola notes, and if you use both you'd have two note takers. If you love Granola for every meeting in your life, keep it and pick HubSpot or Attio. If you mostly want it for sales calls, you could let one tool do both jobs. Just don't do it to save the $14: our Pro plan costs more than most of these CRMs with Granola on top.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-granola&start=crm
@@ -62,17 +62,18 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Cons:**
 
 - No direct link to Granola
-- Notes start on Pro
+- Notes start on Pro, the highest bill in our chart
 - For sales calls, not every meeting you have
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts a month
+- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
+- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
+- Enterprise: custom price, talk to us
+- 14-day trial of Pro with 300 verified contacts, no card
 
-**Five people pay:** $345 a month on Pro, plus leads
+**Five people pay:** $695 a month on Pro
 
 ### 2. Attio
 
@@ -301,7 +302,7 @@ Why bother? Because folk is the nicest place on this list to keep in touch with 
 
 ```tools
 Tool | Domain | What happens to the note | Five people a month | Best for
-Omniscient | tryomniscient.com | It writes its own | $345 plus leads | Calls that update deals
+Omniscient | tryomniscient.com | It writes its own | $695 | Calls that update deals
 Attio | attio.com | Sent by click or folder | $180 | Startups
 HubSpot | hubspot.com | Sent, can count as a meeting | $100 | Reports
 Salesforce | salesforce.com | Event, note and record | $125 | Bigger companies
@@ -314,7 +315,7 @@ folk | folk.app | Copied by your own Zap | $240 | Staying in touch
 
 And don't forget Granola itself. For five people on Business that's $70 a month on top:
 
-![Monthly cost for five people with the CRM and Granola Business: Clarify $110, HubSpot $170, Salesforce $195, Attio $250, folk $310, and Omniscient $345 with its own notes](/assets/blog/best-crm-for-granola/with-granola.svg)
+![Monthly cost for five people with the CRM and Granola Business: Clarify $110, HubSpot $170, Salesforce $195, Attio $250, folk $310, and Omniscient $695 with its own notes](/assets/blog/best-crm-for-granola/with-granola.svg)
 
 ## Write notes your CRM can use
 
@@ -356,5 +357,5 @@ A: It adds notes and, in Salesforce, meeting records. Changing the stage, amount
 ```
 
 ```cta
-Let your next call update the deal by itself. Try Omniscient free for 14 days with 300 leads.
+Let your next call update the deal by itself. Try Omniscient free for 14 days with 300 contacts.
 ```

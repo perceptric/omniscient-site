@@ -224,7 +224,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Pros:**
 
 - [Build a workflow by describing it](/product/workflows/)
-- Starts from emails and calls, not only buttons
+- On Pro, starts from emails and calls as well as buttons
 - [Connects to about 100 apps](/product/mcp/)
 
 **Cons:**
@@ -235,10 +235,11 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pricing (per seat, billed yearly):**
 
-- Basic: [$39/month](/pricing/), plus $0.04 a lead
-- Pro: $69/month, plus $0.03 a lead
-- Enterprise: $339/month, plus $0.02 a lead
-- 14-day trial of Pro with 300 leads, no card
+- Email: [$39/month](/pricing/), with 750 verified contacts
+- Multichannel: $79/month, with 1,000 contacts and LinkedIn steps
+- Pro: $139/month, with 1,500 contacts and call notes
+- Enterprise: custom price
+- 14-day trial of Pro with 300 verified contacts, no card
 
 ## The 8 compared
 
@@ -251,7 +252,7 @@ n8n | n8n.io | Messenger | $0, on your server | Technical teams
 Slack | slack.com | Messenger | $0 | Small requests
 HubSpot | hubspot.com | Minder | $100 with workflows | Website leads
 Kommo | kommo.com | Minder | $25 | Chats
-Omniscient | tryomniscient.com | Minder | $39 | Business customers
+Omniscient | tryomniscient.com | Minder | $39, or $139 with deal updates | Business customers
 ```
 
 ## Draw it before you buy it
