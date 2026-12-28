@@ -15,14 +15,14 @@ Every sales team has a Friday at 4:50 pm. Someone reminds everyone to update the
 
 That isn't laziness. Typing up a conversation you've already had is the dullest job in sales, so people do it fast and badly. A CRM with automatic data entry takes that job over. How much of it, though, depends on the tool, and quite often on the plan.
 
-So for each of these 13, we read the vendor's own pages with one question in mind: what does it write down by itself, and what is still yours to type? Omniscient is ours. It's first because it covers calls, emails and deal fields together and shows you the sentence behind each change. For a new contact out of every email you send, Attio does more by default, and we'll say so when we get there.
+So for each of these 13, we read the vendor's own pages with one question in mind: what does it write down by itself, and what is still yours to type? Omniscient is ours. It's first because it covers new people, emails, calls and deal fields together, and shows you the sentence behind each change to a deal.
 
 ## The short version
 
 | If this is what you're tired of typing... | Start with |
 |---|---|
 Deal amounts, dates and next steps after a call | Omniscient
-New people you've emailed | Attio
+New people you've emailed | Omniscient, or Attio on its free plan
 Notes from visits, where nobody is on Zoom | Clarify
 Anything, and the budget is one seat | Day AI
 Anything, but the deals already live in HubSpot | HubSpot
@@ -76,7 +76,7 @@ You click the check or the X. We like it this way. When a forecast is wrong, you
 
 For the fields only you care about, such as "number of dock doors", [you write a rule once](/pricing/) and it's filled in from calls and emails. And when you'd rather ask than look, [ask Omniscient](/product/ask-ai/) what Carla said about the frames.
 
-**You still type:** what happened on a site visit, unless you record it and upload the file. New people come in from your forms, from WhatsApp or with a click in the Chrome extension.
+**You still type:** what happened on a site visit, unless you record it and upload the file. New people are added for you when they turn up in your email, and your sync settings decide who gets in. They also come in from forms, WhatsApp and the Chrome extension.
 
 **Plan:** email, meetings and company details are on Basic. Call notes, deal suggestions and fields filled by rules need Pro.
 
@@ -90,7 +90,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 2. Attio
 
-If your complaint is "half the people I email aren't in the CRM", [Attio](https://attio.com) is the best cure on this list. By default, it makes a person and a company for [everyone you've sent an email to or met](https://attio.com/help/reference/email-calendar/email-and-calendar-syncing). People who write to you and never get an answer aren't added, which keeps out most of the spam.
+If your complaint is "half the people I email aren't in the CRM", [Attio](https://attio.com) is a good cure, and it starts at $0. By default, it makes a person and a company for [everyone you've sent an email to or met](https://attio.com/help/reference/email-calendar/email-and-calendar-syncing). People who write to you and never get an answer aren't added, which keeps out most of the spam.
 
 Then it fills in each company's description, industry, location and size, and keeps those current. All of this works on every plan, including the free one.
 
@@ -327,7 +327,7 @@ If it's what customers said, and the deal that didn't get updated afterwards, we
 Q: What is a CRM with automatic data entry?
 A: It's a CRM that reads your email, calendar and calls, and uses them to fill in contacts, activity, notes and sometimes deal fields. You check its work instead of typing everything yourself.
 Q: Which CRM creates contacts from email automatically?
-A: Attio does it by default for people you've emailed or met. HubSpot can do it on every plan once you turn on a setting. Copper and Streak suggest new people and let you choose.
+A: Omniscient does, and your sync settings decide who gets in. Attio does it by default for people you've emailed or met. HubSpot can do it on every plan once you turn on a setting. Copper and Streak suggest new people and let you choose.
 Q: Can a CRM update deals from call notes?
 A: Yes. Omniscient and Pipedrive suggest changes and wait for your approval. HubSpot lets an admin choose, field by field, whether a change waits or saves on its own.
 Q: What can't a CRM fill in by itself?

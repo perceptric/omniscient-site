@@ -147,7 +147,7 @@
   {
     "file": "what-each-fills-2027.svg",
     "svgTitle": "What 13 CRMs fill in by themselves",
-    "desc": "What each CRM fills in. Omniscient: new people forms, WhatsApp, one click, emails and meetings yes, call notes from Pro, deal fields you approve, from Pro. Attio: new people yes, emails and meetings yes, call notes from Pro, deal fields if you build it. Clarify: new people yes, emails and meetings yes, call notes every plan, deal fields yes, uses credits. Day AI: new people yes, emails and meetings yes, call notes every plan, deal fields by your rules, from Professional. HubSpot: new people if you switch it on, emails and meetings known contacts, call notes from Starter, deal fields you choose, from Starter. Pipedrive: new people you add them, emails and meetings from Growth, call notes every plan, deal fields you approve, every plan. Lightfield: new people yes, emails and meetings yes, call notes capture seat, deal fields you approve. Salesflare: new people yes, emails and meetings yes, and phone calls, call notes no, deal fields no. Streak: new people you pick, emails and meetings yes, call notes from recordings, deal fields one click, uses credits. folk: new people from Google contacts, emails and meetings yes, call notes phone calls, deal fields aI fields. Copper: new people you approve, emails and meetings yes, call notes one click, deal fields no. Salesforce: new people yes, emails and meetings yes, call notes from Core, deal fields if you build it. Affinity: new people yes, emails and meetings yes, call notes from Scale, deal fields by rule, on Advanced.",
+    "desc": "What each CRM fills in. Omniscient: new people yes, emails and meetings yes, call notes from Pro, deal fields you approve, from Pro. Attio: new people yes, emails and meetings yes, call notes from Pro, deal fields if you build it. Clarify: new people yes, emails and meetings yes, call notes every plan, deal fields yes, uses credits. Day AI: new people yes, emails and meetings yes, call notes every plan, deal fields by your rules, from Professional. HubSpot: new people if you switch it on, emails and meetings known contacts, call notes from Starter, deal fields you choose, from Starter. Pipedrive: new people you add them, emails and meetings from Growth, call notes every plan, deal fields you approve, every plan. Lightfield: new people yes, emails and meetings yes, call notes capture seat, deal fields you approve. Salesflare: new people yes, emails and meetings yes, and phone calls, call notes no, deal fields no. Streak: new people you pick, emails and meetings yes, call notes from recordings, deal fields one click, uses credits. folk: new people from Google contacts, emails and meetings yes, call notes phone calls, deal fields aI fields. Copper: new people you approve, emails and meetings yes, call notes one click, deal fields no. Salesforce: new people yes, emails and meetings yes, call notes from Core, deal fields if you build it. Affinity: new people yes, emails and meetings yes, call notes from Scale, deal fields by rule, on Advanced.",
     "type": "matrix",
     "label": "Automatic data entry, December 2026",
     "title": "What fills in by itself, and on which plan",
@@ -171,7 +171,7 @@
         "name": "Omniscient",
         "logo": "tryomniscient.com",
         "cells": [
-          "Forms, WhatsApp, one click",
+          true,
           true,
           "From Pro",
           "You approve, from Pro"
