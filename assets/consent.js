@@ -48,7 +48,7 @@
       var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
       card = document.createElement("div");
       card.className = "ck"; card.setAttribute("role", "dialog"); card.setAttribute("aria-label", "Cookie choices");
-      card.innerHTML = "<b>Cookies</b><p>We use cookies to understand how people use this site and to improve it. Storage the site needs to work is always on. <a href=\"/privacy/\">Privacy policy</a></p>"
+      card.innerHTML = "<b>Cookies</b><p>We use cookies to understand how people use this site, to improve it, and to remember who recommended us. Storage the site needs to work is always on. <a href=\"/privacy/\">Privacy policy</a></p>"
         + "<div class=\"ck-row\"><button type=\"button\" class=\"ck-y\">Accept</button><button type=\"button\" class=\"ck-n\">Reject</button></div>";
       card.querySelector(".ck-y").addEventListener("click", function () { choose("accepted"); });
       card.querySelector(".ck-n").addEventListener("click", function () { choose("rejected"); });
@@ -80,4 +80,38 @@
     });
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
+})();
+
+// The affiliate who sent this visitor (?via=anna). Remembered for 60 days only after they accept cookies, and forgotten when
+// they say no. Until then the name only travels along in links to our own pages, so signing up on this visit still counts.
+(function () {
+  var ROOT = "tryomniscient.com", DAYS = 60;
+  var via = (new URLSearchParams(location.search).get("via") || "").toLowerCase();
+  if (!/^[a-z0-9][a-z0-9-]{1,29}$/.test(via)) via = "";
+  // true after a yes, false after a no, null before they answer.
+  function answer() { var c = window.omniConsent && window.omniConsent.get(); return c ? c === "accepted" : null; }
+  function put(name, seconds) {
+    var ours = location.hostname === ROOT || location.hostname.slice(-ROOT.length - 1) === "." + ROOT;
+    document.cookie = "aff_ref=" + name + "; Max-Age=" + seconds + "; Path=/; SameSite=Lax" + (ours ? "; Domain=." + ROOT : "") + (location.protocol === "https:" ? "; Secure" : "");
+  }
+  function kept() { return /(?:^|;\s*)aff_ref=[^;]/.test(document.cookie); }
+  function keep() {
+    var yes = answer();
+    if (yes && via) put(via, DAYS * 86400);
+    if (yes === false && kept()) put("", 0);
+  }
+  keep();
+  function onClick(e) {
+    setTimeout(keep, 0); // this click may be the one on "Accept"
+    var a = via && !kept() && e.target.closest && e.target.closest("a[href]");
+    if (!a || a.getAttribute("href").charAt(0) === "#") return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var ours = u.hostname === location.hostname || u.hostname === ROOT || u.hostname.slice(-ROOT.length - 1) === "." + ROOT;
+    if (!ours || !/^https?:$/.test(u.protocol) || u.searchParams.has("via")) return;
+    u.searchParams.set("via", via);
+    a.href = u.href;
+  }
+  document.addEventListener("click", onClick, true);
+  document.addEventListener("auxclick", onClick, true);
 })();
