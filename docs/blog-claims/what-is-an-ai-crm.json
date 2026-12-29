@@ -655,6 +655,48 @@
       "claim": "The lead-finding agent is on every plan; website visitors, meeting briefs and deal reviews are on Pro; SSO, SCIM and audit logs are on Enterprise; Otto makes demo decks and proposals; the morning digest goes out on weekdays",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/, and the app code read 2026-12-27 (src/lib/plans.ts, src/lib/digest.ts, src/lib/skills/defs/win.ts)"
+    },
+    {
+      "id": "features-omniscient",
+      "claim": "Feature list: Omniscient: Ask Otto and deal updates: ask about any customer, and approve suggested changes to your deals, on Pro; Call notes and meeting briefs: from Zoom, Google Meet, and Teams, on Pro; Lead lists: describe your buyer in a sentence and get a list of people with verified work emails; Email outreach: write a sequence once and it goes out from your own mailbox until someone replies; Email sync: works with Gmail and Outlook, and goes back up to a year; Calendar sync: your meetings get saved to the right person and deal by themselves; Pipeline board: drag deals from the first call to won; Clean data: merges duplicates, fills in missing details, and lets you undo changes; Sales forecast: see what's likely to close, on Pro; LinkedIn automation: connection requests and messages, included from Multichannel; Chrome extension: save people from LinkedIn and Sales Navigator; Custom objects and fields: track whatever your business needs, not just contacts and deals; MCP: use your CRM from Claude, ChatGPT, or Cursor; Skills: write down the steps for a job once and Otto follows them each time, on Pro",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (and docs/blog-tool-facts.md, docs/blog-features.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Salesforce: Automatic sync: emails, events, and contacts, on Starter; Sales, service, marketing, and commerce: all in one app on Starter; Slack: included with Starter at no extra cost; Gmail and Outlook integration: on every plan; Mobile app: from Starter; Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; Deal scoring and call insights: from Core, at $195 a user; Agentforce: AI agents for sales, sold as an add-on for the bigger plans; API access: a paid extra on Pro Suite",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-features.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Zoho CRM: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Workflow automation: on every plan, including Free; Web forms: on every plan; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; Built-in calling: from Standard; AI agents, call transcripts, and writing help: from Professional; Blueprint: guides every deal through the same steps, from Professional; Mass email: 250 a day for the whole company on Standard and 500 on Professional; Territory management: from Enterprise",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-features.md)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Attio: Automatic records: contacts and companies get created from your email and calendar; Automatic enrichment: company and contact details filled in, on every plan; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Workflows: automations that run on monthly credits, on every plan; MCP: connect Claude or ChatGPT to your workspace, on every plan; Call intelligence: recording and notes for your calls, from Pro; Sequences: automated outreach, from Pro; Custom objects: from Pro; SSO and audit logs: an add-on for Pro, and included with Ultra",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-features.md)"
+    },
+    {
+      "id": "features-day-ai",
+      "claim": "Feature list: Day AI: Free teammates: their meetings and emails still get captured, once you have a Professional agent; Pipeline management: the agent looks after your deals, from Professional; Campaign sequences: drafts and sends them, from Professional; Flat price per agent: no seat fees and no usage fees; Automated skill slots: 2 on Turbo, 5 on Professional, and 10 on Executive and Super; Campaigns from your own lists: from Executive; Contact identification: finds the right people at a target account, from Executive; Prospecting: finds brand-new companies, on Super",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing (and docs/blog-tool-facts.md, docs/blog-features.md)"
+    },
+    {
+      "id": "features-lightfield",
+      "claim": "Feature list: Lightfield: Meeting recording: with suggested updates to your records; Email and Slack capture: for everyone with a capture seat; Chat: ask questions about your records, even with a viewer seat; Email and LinkedIn sequences: on Growth; Prospecting and list building: on Growth; Enrichment: fills in missing details, on Growth; Shared credits: pooled across the team, with a hard cap if you want one; Two-way CRM sync and custom integrations: on Enterprise; Custom roles and audit logs: on Enterprise",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing (and docs/blog-tool-facts.md, docs/blog-features.md)"
+    },
+    {
+      "id": "features-clarify",
+      "claim": "Feature list: Clarify: Unlimited seats: invite everyone, on every plan; Call recorder: on every plan, and recording doesn't use credits; Meeting summaries: 30 credits each; Automatic capture: from Gmail or Outlook, your calendar, Google Meet, and Zoom; AI sales agent: on every plan, including Free; Deal and meeting intelligence: keeps your deals up to date from what was said; Enrichment: fills in contact details without using credits; Email campaigns: one at a time on Free; LinkedIn integration: from Starter; Custom objects: up to 2 on Starter; Workflow automation: from Growth",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing (and docs/blog-tool-facts.md, docs/blog-features.md)"
     }
   ]
 }

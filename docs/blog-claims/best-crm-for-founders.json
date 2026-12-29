@@ -199,6 +199,114 @@
       "claim": "13 CRMs written up",
       "status": "math",
       "evidence": "13 numbered headings and 13 rows in the tools table"
+    },
+    {
+      "id": "features-omniscient",
+      "claim": "Feature list: Lead lists: describe your buyer in a sentence and get a list of people with verified work emails; Email outreach: write a sequence once and it goes out from your own mailbox until someone replies; Email sync: works with Gmail and Outlook, and goes back up to a year; Morning digest: your meetings, replies, and deals in one email each weekday; Inbox privacy: share everything, only who and when, or nothing; Calendar sync: your meetings get saved to the right person and deal by themselves; Pipeline board: drag deals from the first call to won; Chrome extension: save people from LinkedIn and Sales Navigator; MCP: use your CRM from Claude, ChatGPT, or Cursor; Clean data: merges duplicates, fills in missing details, and lets you undo changes; LinkedIn automation: connection requests and messages, included from Multichannel; Call notes and meeting briefs: from Zoom, Google Meet, and Teams, on Pro; Ask Otto and deal updates: ask about any customer, and approve suggested changes to your deals, on Pro; Sales forecast: see what's likely to close, on Pro",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (and docs/blog-tool-facts.md), docs/blog-features.md"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Email tracking: get a notification when someone opens your email; Meeting links: let people book a time on your calendar; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Deal pipelines: see your whole sales cycle on a board and assign tasks; Contact management: every contact with their full history of emails, calls, and notes; Email templates: save your best emails and share them with your team; Forms and live chat: leads from your website go straight into the CRM; Reporting dashboard: one place for your sales, marketing, and support numbers; App marketplace: connects to over 2,000 apps; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Automatic records: contacts and companies get created from your email and calendar; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Automatic enrichment: company and contact details filled in, on every plan; Workflows: automations that run on monthly credits, on every plan; MCP: connect Claude or ChatGPT to your workspace, on every plan; Sequences: automated outreach, from Pro; Call intelligence: recording and notes for your calls, from Pro; Custom objects: from Pro; SSO and audit logs: an add-on for Pro, and included with Ultra",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Email sync: from Growth, with one account a user; Unlimited contacts: no cap on any plan; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Automations: 50 per company on Growth and 150 on Premium; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; AI email writing: from Premium; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: Follow-up assistant: reminds you to reply and drafts the message, on every plan; folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Email, calendar, and WhatsApp sync: on every plan; Unlimited contacts: on every plan; Pipeline views: a board of your contacts, on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; Email sequences: automated follow-ups, from Premium; Deals and custom objects: from Premium; Dashboards: from Premium; API, Zapier, and Make: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "features-close",
+      "claim": "Feature list: Built-in calling: on every plan, with calls billed on top; Texting: send texts from the CRM, also billed on top; Chloe and AI Agents: on every plan; Workflows: automated emails, texts, and next steps, from Growth; Zoom recordings: pulls in cloud recordings if you have a paid Zoom plan; Calendar search: finds past and upcoming meetings with your contacts; Power Dialer: calls through a list for you, from Growth; Predictive Dialer: on Scale; Call Assistant: transcripts and summaries, for $50 a month plus $0.02 a minute; MCP: use Close from ChatGPT or Claude, on every plan; Unlimited users and leads: from Essentials; Free data move: from HubSpot, Salesforce, Pipedrive, and others",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (and docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "features-salesflare",
+      "claim": "Feature list: Automatic contact details: pulled from emails, signatures, and social profiles, on every plan; Sidebar: works inside Gmail, Outlook, and LinkedIn, on every plan; Email campaigns: personalized emails to a list, on every plan; Mobile apps: for iPhone and Android; Relationship view: see who on your team knows whom; No hidden limits: on contacts, custom fields, or pipelines; Multi-step email workflows: automatic follow-ups, from Pro; User permissions: choose who can see, edit, or delete things, from Pro; Custom dashboards and reports: from Pro; Lead credits: 5 on Growth and 100 on Pro, for finding new people",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing (and docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "features-lightfield",
+      "claim": "Feature list: Meeting recording: with suggested updates to your records; Chat: ask questions about your records, even with a viewer seat; Email and Slack capture: for everyone with a capture seat; Email and LinkedIn sequences: on Growth; Prospecting and list building: on Growth; Enrichment: fills in missing details, on Growth; Shared credits: pooled across the team, with a hard cap if you want one; Two-way CRM sync and custom integrations: on Enterprise; Custom roles and audit logs: on Enterprise",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing (and docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "features-day-ai",
+      "claim": "Feature list: Pipeline management: the agent looks after your deals, from Professional; Campaign sequences: drafts and sends them, from Professional; Free teammates: their meetings and emails still get captured, once you have a Professional agent; Flat price per agent: no seat fees and no usage fees; Automated skill slots: 2 on Turbo, 5 on Professional, and 10 on Executive and Super; Campaigns from your own lists: from Executive; Contact identification: finds the right people at a target account, from Executive; Prospecting: finds brand-new companies, on Super",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing (and docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "features-clarify",
+      "claim": "Feature list: Call recorder: on every plan, and recording doesn't use credits; Meeting summaries: 30 credits each; Unlimited seats: invite everyone, on every plan; AI sales agent: on every plan, including Free; Automatic capture: from Gmail or Outlook, your calendar, Google Meet, and Zoom; Deal and meeting intelligence: keeps your deals up to date from what was said; Enrichment: fills in contact details without using credits; Email campaigns: one at a time on Free; LinkedIn integration: from Starter; Custom objects: up to 2 on Starter; Workflow automation: from Growth",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing (and docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "features-twenty",
+      "claim": "Feature list: Open source: host it yourself for free, or use the cloud version; MCP: use it from Claude, ChatGPT, or Cursor, on every Cloud plan; Custom objects, fields, and views: as many as you want, on every plan; Email and calendar sync: with Google and Microsoft, from Pro; Workflows: automate steps without code, on shared credits; AI agents: score leads and draft follow-ups, from Pro; Unlimited dashboards: see your pipeline by stage and owner, from Pro; Call recording: 10 free hours per user a month, from Organization; LinkedIn messaging: sync your conversations, from Organization; Detailed permissions and validation rules: from Organization; SSO: on Enterprise in the cloud",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing (and docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "features-streak",
+      "claim": "Feature list: Pipelines inside Gmail: your deals sit right next to your inbox, on every paid plan; Email and link tracking: see who opened and clicked, even on the free plan; Mail merge: 50 sends a day on the free plan, and more when you pay; Unlimited contacts, pipelines, and records: on every paid plan; Snippets: reusable bits of text for emails you write a lot; Contact enrichment: fills in details about your contacts, on every paid plan; AI credits: 20 per user a month on Pro and 150 on Pro+, for things like deal summaries; MCP: find deals and update records from Claude, ChatGPT, or Gemini; Automations and integrations: Zapier, Slack, and Calendly, from Pro+; Setup help: pipeline setup, data import, and team training on every paid plan",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing (and docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "features-dex",
+      "claim": "Feature list: Contact sync: builds your list from LinkedIn, Gmail, your calendar, and WhatsApp; Keep-in-touch reminders: so you don't lose touch with people; Birthday alerts: an easy reason to say hi; LinkedIn sync: up to 2,500 connections on Premium and 9,000 on Professional; AI research: look someone up before a meeting, with 10 credits a month on Premium; Mail merge: on Professional; Outlook: listed on Professional; API and Zapier: on Professional; Shared network: see who on your team knows whom, on Team; Apps everywhere: mobile, web, desktop, and a browser extension",
+      "status": "supported",
+      "evidence": "https://getdex.com/pricing (and docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "capterra-ratings",
+      "claim": "Capterra ratings: HubSpot 4.5, Pipedrive 4.5, folk 4.5, Close 4.7, Salesflare 4.7, Streak 4.5",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md (the Capterra page is linked in each rating)"
+    },
+    {
+      "id": "hubspot-pro-range",
+      "claim": "HubSpot Professional is $90 to $100 a seat a month by how you pay",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md, https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "salesflare-credits",
+      "claim": "Growth has 5 lead credits; 250 more a month cost $39",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "draft-shot",
+      "claim": "The email draft in the screenshot is about 80 more seats",
+      "status": "supported",
+      "evidence": "docs/ product screenshot assets/blog/product/otto-email-draft.webp"
+    },
+    {
+      "id": "two-people",
+      "claim": "Two people a month on yearly billing: Salesflare Growth $58, Omniscient Email $78, Omniscient Pro $278",
+      "status": "math",
+      "evidence": "2 x $29 = $58; 2 x $39 = $78; 2 x $139 = $278"
     }
   ]
 }

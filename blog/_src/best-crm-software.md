@@ -5,38 +5,44 @@ target_keyword: "best crm software"
 meta_description: "We compare the 15 best CRM software tools for 2027 by the team they fit, the plan that includes automation, and what ten people pay for that plan each month."
 type: best-of
 topic: crm
-summary: "15 CRMs sorted by the kind of team they fit, with the plan most teams end up on and what it costs for ten people."
+summary: "The 15 best CRMs, sorted by the kind of team they're for, with the main features of each and what ten people would pay."
 published: 2026-12-28
 updated: 2026-12-28
 ---
 
 # 15 Best CRM Software in 2027
 
-Almost every CRM can store a contact, show a pipeline and send an email. That's why long feature lists don't help much when you're choosing. What helps is knowing which kind of team a CRM was built for, and which plan you'll be on after three months.
+Pretty much every CRM can store a contact, show you a pipeline, and send an email. So if you're comparing them by reading feature lists on their websites, they all start to look the same after about ten minutes.
 
-So we sorted these 15 by team instead of ranking them from 1 to 15 on a score. Each one has a clear "pick it if" and an honest reason to walk away. We also worked out what ten people pay for the plan with automated follow-up, because that's the plan most sales teams end up needing. It's often three or four times the price on the front page.
+What I'd look at instead is who each one was made for. A CRM for a team that's on the phone all day is a bad CRM for a team that gets its leads from a newsletter. And that's true even if both of them are great.
 
-If you only have a minute:
+So that's how I've sorted this list. These are the 15 best CRMs, grouped by the kind of team they fit. I'll go over the main features of each one, the good and the bad, and the plan you'll probably end up on (which is usually not the one on the front page).
 
-- **For a B2B team that wants to find customers and close them in one place:** Omniscient
-- **For marketing and sales together:** HubSpot
-- **For a large company with complex rules:** Salesforce or Dynamics 365
-- **For a small team that wants a clear pipeline:** Pipedrive or Nutshell
-- **For the lowest bill:** Less Annoying CRM, Twenty or Zoho CRM
+If you only have a minute, here you go:
+
+- **You go out and find customers yourself:** Omniscient
+- **You need marketing and sales in one place:** HubSpot
+- **You're a big company with complicated rules:** Salesforce or Dynamics 365
+- **You're a small team that wants a clear pipeline:** Pipedrive or Nutshell
+- **You want to spend as little as possible:** Less Annoying CRM, Twenty, or Zoho CRM
+
+And yes, Omniscient is made by us. There are 14 other tools here, and for a lot of teams one of those is the better choice. I'll point that out when it is.
 
 ## What does CRM software do?
 
-**CRM software keeps every customer, conversation and deal in one shared place, so anyone on the team can see what was said, what was promised and what happens next.**
+A CRM keeps all of your customers, conversations, and deals in one place. So anyone on your team can see what was said, what was promised, and what's supposed to happen next.
 
-A good one does three jobs. It remembers, so a customer isn't asked the same question twice. It reminds, so a quote doesn't sit for three weeks. And it reports, so you know in the second week of the month whether you'll make the number.
+A good one does three things. It remembers, so you don't ask a customer the same question twice. It reminds you, so a quote doesn't sit there for three weeks. And it reports, so you know early in the month whether you're going to hit your number.
 
-The new part is who does the typing. In older CRMs, it's your reps. In newer ones, the software reads the email and the call, then suggests the update. In the example below, Otto in Omniscient has read a call and proposes changes to the deal. The rep accepts or dismisses each one:
+What's changed lately is who does the typing. It used to be you. Now, some CRMs read the email or the call and suggest the update for you. Here's what that looks like in Omniscient:
 
-![Suggested updates in Omniscient, each with the current value, the new value and the customer's words behind it, ready to accept or dismiss](/assets/blog/product/suggested-updates.webp "The CRM proposes, the rep decides")
+![Suggested updates in Omniscient, each with the current value, the new value and the customer's words behind it, ready to accept or dismiss](/assets/blog/product/suggested-updates.webp "The CRM suggests, you decide")
 
-## How to choose: start with how you win customers
+## How to choose a CRM
 
-Forget features for a moment and ask how your last five customers found you. The answer narrows 15 options to two or three.
+Forget about features for a second. How did your last five customers find you?
+
+That one question gets you from 15 options down to two or three:
 
 ```tree
 # Which CRM should you try first?
@@ -55,9 +61,9 @@ How do most of your customers start?
     Smaller, with our own way of working: Attio
 ```
 
-## The 15 best CRM software tools compared
+## 15 best CRM software in 2027
 
-Prices are in US dollars, on yearly billing, and were read on December 27, 2026.
+Here's the full list. Prices are in US dollars, billed yearly, and I got them from each company's site on December 27, 2026:
 
 ```tools
 Tool | Domain | Best feature | Starting price | Best for
@@ -78,19 +84,51 @@ Less Annoying CRM | lessannoyingcrm.com | One plan with everything in it | [$15/
 Twenty | twenty.com | Open source | [$9/user/month](https://twenty.com/pricing) | Teams with a developer
 ```
 
+Now let's go over them one by one.
+
 ## Best for B2B teams that go out and find customers
 
 ### 1. Omniscient
 
-Omniscient is an agentic CRM for the whole sales motion. You describe who you sell to, and its agent, Otto, builds a list of people with work emails. You choose who to contact, a workflow emails them from your own mailbox, and each reply lands on the right record.
+- **Best for:** B2B teams that find and contact new customers
+- **Pricing:** Starts at $39 per seat a month, billed yearly
+- **What I like:** It replaces the lead database, the email tool, and the CRM
 
-After the first meeting, Otto writes the notes and suggests what to change on the deal. Everything your customers say goes into one shared memory, so "What did they say about security?" gets an answer with a quote and a date.
+Normally you'd buy one tool to find people, another one to email them, and a CRM to keep track of it all. Omniscient does the three together.
 
-**Pick it if** you'd otherwise pay for a lead database, a sequencing tool and a CRM, and want one product to do all three.
+You describe who you sell to, and Otto (that's the AI agent) builds you a list with work emails. You pick who to contact, and a workflow emails them from your own mailbox. When someone replies, it's saved to the right person.
 
-**Look elsewhere if** your reps dial all day, because there's no built-in phone. It's also a younger product than most on this list, so spend the trial on real deals.
+After a meeting, Otto writes the notes and suggests what to change on the deal. And if you're wondering "what did they say about security?", you can just ask. You'll get the answer with the quote and the date.
 
-**What you'll pay:** [Email is $39 a seat](/pricing/) and covers finding leads, outreach and the pipeline, with 750 verified contacts a month. Multichannel is $79 and adds LinkedIn. Pro is $139 and adds call notes, suggested deal updates, meeting briefs, the forecast and questions to Otto. The trial is 14 days with 300 verified contacts and no card.
+Here are Omniscient's main features:
+
+- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
+- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
+- **Pipeline board:** drag deals from the first call to won
+- **Email sync:** works with Gmail and Outlook, and goes back up to a year
+- **Calendar sync:** your meetings get saved to the right person and deal by themselves
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
+- **Chrome extension:** save people from LinkedIn and Sales Navigator
+- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
+- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
+- **Sales forecast:** see what's likely to close, on Pro
+
+Here are some things I like about Omniscient:
+
+- 750 verified contacts a month come with the first plan
+- The answers show you exactly what the customer said
+- You can try all of Pro for 14 days, with 300 verified contacts and no card
+
+Here are some cons:
+
+- Call notes, deal updates, and the forecast are only on Pro, at $139
+- LinkedIn outreach costs $25 a month per account, unless you're on Multichannel at $79 or Pro
+- It's a younger product than most of this list, so use the trial on real deals
+
+Overall, if finding the next customer is the hard part of your job, start with this one. You can compare [the plans here](/pricing/).
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-software&start=crm
@@ -98,203 +136,563 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 2. Close
 
-Close was made for people who sell by phone. Calls, texts and emails happen in the same screen as the lead, and there's no phone system to add. On higher plans, it dials through a list so reps spend their time talking.
+- **Best for:** People who sell by phone
+- **Pricing:** $9 a month for one user, or $35 per user on Essentials
+- **What I like:** The phone is already in there
 
-**Pick it if** a normal day is 40 calls or more.
+Close puts calls, texts, and emails on the same screen as the lead. You don't have to buy a phone system and connect it. On Growth, it'll even go through your list and dial for you, so you spend your time talking instead of tapping in numbers.
 
-**Look elsewhere if** you mostly sell in meetings. You'd be paying for a dialer that nobody opens.
+Here are Close's main features:
 
-**What you'll pay:** Essentials is $35 a user, but automated follow-up and the Power Dialer start on Growth at $99. Calls and texts are billed on top. Everyone has to be on the same plan, so one heavy caller moves the whole team up.
+- **Built-in calling:** on every plan, with calls billed on top
+- **Power Dialer:** calls through a list for you, from Growth
+- **Predictive Dialer:** on Scale
+- **Texting:** send texts from the CRM, also billed on top
+- **Workflows:** automated emails, texts, and next steps, from Growth
+- **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
+- **Chloe and AI Agents:** on every plan
+- **MCP:** use Close from ChatGPT or Claude, on every plan
+- **Calendar search:** finds past and upcoming meetings with your contacts
+- **Zoom recordings:** pulls in cloud recordings if you have a paid Zoom plan
+- **Unlimited users and leads:** from Essentials
+- **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
+
+Here are some things I like about Close:
+
+- You can make 40 calls a day without leaving the CRM
+- Moving your data over is free
+- Chloe, the AI agent, is on every plan
+
+Here are some cons:
+
+- Automated follow-up and the Power Dialer need Growth, at $99 a user
+- You pay for calls and texts on top
+- Everyone has to be on the same plan
+
+Overall, nothing else here is this good for calling. If you mostly sell in meetings, though, you'd be paying for a dialer you never open.
 
 ## Best for marketing and sales in one place
 
 ### 3. HubSpot
 
-With HubSpot, the form on your website, the newsletter and the deal are in one database. A rep can see that a lead opened the pricing email twice before picking up the phone. Few CRMs do this part as well.
+- **Best for:** Teams that get most of their leads from marketing
+- **Pricing:** Free for two users, then from $20 per seat a month
+- **What I like:** You can see what a lead did before you call them
 
-The free plan covers two users and 1,000 contacts, and it doesn't end. View-only seats are free on paid plans too, which is handy for managers.
+Your website form, your newsletter, and your deals all live in the same place. So before you pick up the phone, you can see that someone opened your pricing email twice. Not many CRMs do that as well as HubSpot.
 
-**Pick it if** marketing brings in most of your leads.
+And the free plan is really free. It covers two users and 1,000 contacts, and it doesn't expire.
 
-**Look elsewhere if** you only need sales tools. Sequences and the forecast need Professional, and that's a big step up from Starter.
+Here are HubSpot's main features:
 
-**What you'll pay:** Starter is from $20 a seat. Professional is from $100, plus a one-time $1,500 for onboarding.
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Email tracking:** get a notification when someone opens your email
+- **Email templates:** save your best emails and share them with your team
+- **Meeting links:** let people book a time on your calendar
+- **Reporting dashboard:** one place for your sales, marketing, and support numbers
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forecasting:** also on Professional
+- **App marketplace:** connects to over 2,000 apps
+- **Mobile app:** for iPhone and Android
+
+Here are some things I like about HubSpot:
+
+- It's my favorite free plan for getting started
+- Managers can look around with a free view-only seat on paid plans
+- It connects to almost everything
+
+Here are some cons:
+
+- Sequences and the forecast need Professional, from $100 a seat
+- Professional also has a one-time $1,500 onboarding fee
+- That's a really big jump from Starter
+
+Overall, if marketing brings in your leads, just get HubSpot. If you only need sales tools, there are cheaper ways to do it.
 
 ### 4. Freshsales
 
-Freshsales gives a small team phone, chat and email for $9 a user. If visitors ask questions on your site and someone has to answer quickly, it's a low-cost way to start.
+- **Best for:** Websites with live chat
+- **Pricing:** Starts at $9 per user a month
+- **What I like:** You get a phone, chat, and email for $9
 
-**Pick it if** you want the basics today with room to add more.
+If people ask questions on your website and someone needs to answer them fast, Freshsales is a cheap way to do that. The chat, the phone, and your deals are all in the same app from the first plan.
 
-**Look elsewhere if** a forecast matters. Forecasting insights are on Enterprise at $59.
+Here are Freshsales' main features:
 
-**What you'll pay:** Growth is $9. Sales sequences and contact scoring start on Pro at $39, so check which one you're comparing.
+- **Phone, chat, and email:** built in, from Growth
+- **Kanban view:** see your deals on a board, from Growth
+- **Contact lifecycle stages:** know who's a lead and who's a customer, from Growth
+- **Email templates and custom fields:** from Growth
+- **Basic workflows:** from Growth
+- **Sales sequences:** automated follow-ups, from Pro
+- **Contact scoring:** see who to call first, from Pro
+- **Deal insights and territories:** from Pro
+- **Forecasting insights:** on Enterprise
+- **Freddy AI Agent:** a chatbot with 500 sessions included once, then $49 per 100
+
+Here are some things I like about Freshsales:
+
+- The first plan is useful, not just a teaser
+- Pro adds contact scoring, so you know who to call first
+- It has room to grow
+
+Here are some cons:
+
+- Follow-up sequences need Pro, at $39
+- Forecasting insights need Enterprise, at $59
+- The AI chatbot costs extra after your first 500 sessions
+
+Overall, it's a great first CRM on a budget. Just make sure you're looking at the Pro price if you want automation.
 
 ## Best for large or complex companies
 
 ### 5. Salesforce
 
-If you can describe a sales process, someone has built it in Salesforce. Territories, approvals, partner sales and several currencies are all normal here. It's also easy to hire people who already know it.
+- **Best for:** Big companies with an admin
+- **Pricing:** Starts at $25 per user a month
+- **What I like:** If you can describe your process, you can build it
 
-**Pick it if** you have an admin, or a budget for one, and a process that simpler tools can't follow.
+Territories, approvals, partner sales, several currencies. That's a normal Tuesday for Salesforce. And because so many people have used it, it's easy to hire someone who already knows how it works.
 
-**Look elsewhere if** you're under 20 people and your process fits on a whiteboard. You'd spend more time on setup than on selling.
+Here are Salesforce's main features:
 
-**What you'll pay:** Starter Suite is $25 a user. Quotes and forecasting begin on Pro Suite at $100. Deal scoring and pipeline inspection begin on Core at $195. There's a free 30-day trial.
+- **Sales, service, marketing, and commerce:** all in one app on Starter
+- **Gmail and Outlook integration:** on every plan
+- **Automatic sync:** emails, events, and contacts, on Starter
+- **Slack:** included with Starter at no extra cost
+- **Mobile app:** from Starter
+- **Quotes and forecasting:** from Pro Suite
+- **Flow Builder:** for automations, with 5 flows on Pro Suite
+- **API access:** a paid extra on Pro Suite
+- **Deal scoring and call insights:** from Core, at $195 a user
+- **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
+
+Here are some things I like about Salesforce:
+
+- You're not going to outgrow it any time soon
+- Slack is included from Starter
+- There's a free 30-day trial
+
+Here are some cons:
+
+- Quotes and forecasting don't start until Pro Suite, at $100
+- Deal scoring and pipeline inspection start on Core, at $195
+- You need an admin, or the budget for one
+
+Overall, it's the right choice when simpler tools can't keep up with you. If you're under 20 people and your sales process fits on a whiteboard, you'll spend more time setting it up than selling.
 
 ### 6. Microsoft Dynamics 365 Sales
 
-Dynamics makes sense when a company already lives in Microsoft 365. Reps can create records and get email summaries in Outlook, and managers can export to Excel and Power BI.
+- **Best for:** Companies that already run on Microsoft 365
+- **Pricing:** Starts at $65 per user a month
+- **What I like:** You can use it from Outlook and Teams
 
-**Pick it if** IT wants one vendor, one login and one set of security rules.
+If your company lives in Outlook, Teams, and Excel, Dynamics fits right in. You can create records and get a summary of a long email thread without leaving your inbox. And your managers can send everything to Excel or Power BI, which they'll love.
 
-**Look elsewhere if** nobody can own the setup. Like Salesforce, it expects an administrator.
+Here are Microsoft Dynamics 365 Sales' main features:
 
-**What you'll pay:** Professional is $65 a user, Enterprise is $105 and Premium is $150. Copilot and the prebuilt agents are listed from Enterprise.
+- **Copilot in Outlook:** create and edit records, sum up threads, and draft replies from your inbox
+- **Copilot in Teams:** the same help where your team already chats
+- **Copilot chat:** ask for customer updates, meeting prep, and news about your accounts
+- **Accounts and contacts:** with everything from the first lead to the order
+- **Marketing lists and campaigns:** reach a whole group of people at once
+- **Sales accelerator:** tells reps what to do next, with 1,500 records a month on Enterprise
+- **Lead and deal scoring:** 1,500 records a month on Enterprise, and no limit on Premium
+- **Conversation intelligence:** insights from your sales calls, limited on Enterprise
+- **Who knows whom:** shows which coworker can introduce you, from Enterprise
+- **Custom apps:** built with Power Apps, if you have someone technical
+
+Here are some things I like about Dynamics 365:
+
+- One vendor, one login, and one set of security rules
+- Copilot helps you prep for meetings and catch up on accounts
+- You can build your own apps on top of it
+
+Here are some cons:
+
+- Copilot and the ready-made agents are listed from Enterprise, at $105
+- Premium, with unlimited scoring, is $150
+- Like Salesforce, someone has to own the setup
+
+Overall, it makes sense if IT is already all in on Microsoft. I wouldn't pick it for a small team.
 
 ## Best for small teams that want a clear pipeline
 
 ### 7. Pipedrive
 
-Pipedrive opens on a board of deals, and you drag them from left to right. That's the whole idea, and it's why new reps understand it in an afternoon.
+- **Best for:** Teams that gave up on their last CRM
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
+- **What I like:** You'll understand it in an afternoon
 
-**Pick it if** the last CRM failed because nobody used it.
+You open Pipedrive, you see a board of deals, and you drag them from left to right. That's the whole idea. I think that's why it works so well for teams that never used their last CRM.
 
-**Look elsewhere if** you need many automated sequences. Growth has five for the whole company.
+Here are Pipedrive's main features:
 
-**What you'll pay:** We couldn't read Pipedrive's prices this time, so [check its pricing page](https://www.pipedrive.com/en/pricing). Look at Growth first, because email sync and automations aren't on Lite. The trial is 14 days.
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Unlimited contacts:** no cap on any plan
+- **Email sync:** from Growth, with one account a user
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Forecast view:** your expected revenue by stage, from Growth
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
+- **AI email writing:** from Premium
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
+
+Here are some things I like about Pipedrive:
+
+- It turns a deal red when it's been sitting too long
+- There's no limit on contacts
+- Meeting briefs and summaries are on every plan
+
+Here are some cons:
+
+- Email sync and automations aren't on Lite. You need Growth
+- Growth only has five sequences for the whole company
+- Its prices wouldn't load for us, so you'll have to check them yourself
+
+Overall, it's the easiest one here to get a team to use. Skip Lite and look at Growth.
 
 ### 8. Nutshell
 
-Nutshell suits a team that wants help from a person. Live support, onboarding and moving your data are free on every plan, and contacts are unlimited.
+- **Best for:** Teams leaving a spreadsheet
+- **Pricing:** Starts at $13 per user a month
+- **What I like:** Real people help you, for free
 
-**Pick it if** you're leaving a spreadsheet and don't want to do the import alone.
+Going from a spreadsheet to a CRM can feel like a lot. Nutshell makes it easier by giving you live support, onboarding, and data migration for free, on every plan.
 
-**Look elsewhere if** you want automation on a small budget. It starts on Pro.
+Here are Nutshell's main features:
 
-**What you'll pay:** Foundation is $13 a user but holds only 100 open leads. Growth is $25, and Pro is $42.
+- **Free help:** live support, onboarding, and moving your data over
+- **Unlimited contacts and storage:** on every plan
+- **Email sync:** on every plan
+- **Calendar sync:** one-way or two-way, with Google and Office 365
+- **Web chat, forms, and landing pages:** to catch leads from your website, on every plan
+- **AI chatbot:** on every plan
+- **Activity reports and sales quotas:** from Growth
+- **Lead assignment rules:** send new leads to the right rep, from Growth
+- **Sales automation:** from Pro
+- **Meeting scheduler:** from Pro
+- **Email marketing:** an add-on, at $25 a month for 1,000 contacts
+
+Here are some things I like about Nutshell:
+
+- You don't have to do the import alone
+- Contacts and storage are unlimited
+- You get forms and landing pages on the cheapest plan
+
+Here are some cons:
+
+- Foundation only holds 100 open leads, so you may need Growth at $25
+- Automation doesn't start until Pro, at $42
+
+Overall, it's a friendly first CRM. I'd pick it over most of this list if the idea of setting up software makes you tired.
 
 ### 9. monday CRM
 
-monday CRM looks like a colorful spreadsheet, and that's a compliment. When a deal is won, the project can start on the next board, with the same people and files.
+- **Best for:** Agencies and installers
+- **Pricing:** Starts at $12 per seat a month, with at least three seats
+- **What I like:** A won deal goes straight to the project board
 
-**Pick it if** the team that sells also delivers, as in an agency or an installation business.
+monday CRM looks like a really colorful spreadsheet, and I mean that as a compliment. When you win a deal, the project can start on the next board with the same people and files. Nobody has to copy anything over.
 
-**Look elsewhere if** you're on your own. Plans start from three users.
+Here are monday CRM's main features:
 
-**What you'll pay:** Basic is $12 a seat and holds 1,000 contacts and deals together. Email sequences start on Pro at $28.
+- **Unlimited pipelines:** change them yourself, on every plan
+- **Free viewers:** as many read-only users as you want, on every plan
+- **Contacts and deals:** 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro
+- **Two-way email:** with Gmail and Outlook, from Standard
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **Email sequences and mass emails:** from Pro
+- **AI credits:** 6,000 one-time credits to try the AI features
+- **24/7 support:** on every plan
+
+Here are some things I like about monday CRM:
+
+- Sales and delivery are in the same tool
+- You can set it up however you like
+- Read-only viewers are free
+
+Here are some cons:
+
+- You pay for at least three seats, even if it's just you
+- Basic holds 1,000 contacts and deals together
+- Email sequences need Pro, at $28
+
+Overall, go for it if the people who sell also do the work. If you're on your own, pick something else.
 
 ## Best for teams that sell through relationships
 
 ### 10. Copper
 
-Copper sits inside Gmail. You open an email and the customer's details, deals and tasks are next to it. For a team that works in Google Workspace, there's hardly anything new to learn.
+- **Best for:** Google Workspace teams
+- **Pricing:** Starts at $23 per seat a month
+- **What I like:** It lives in your Gmail
 
-**Pick it if** Gmail is open all day and Outlook never is.
+You open an email, and the customer's details, deals, and tasks are right next to it. If your team already works in Google, there's hardly anything new to learn.
 
-**Look elsewhere if** you have a long contact list. Basic stops at 2,500 contacts and Professional at 15,000.
+Here are Copper's main features:
 
-**What you'll pay:** Basic is $23 a seat, but won and lost deals, reports and workflows start on Professional at $59. Automated email series need Business at $99.
+- **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
+- **Google Contacts and Drive sync:** people and files stay connected, on every plan
+- **Task automation:** creates your to-dos for you, on every plan
+- **Email templates:** on every plan
+- **LinkedIn:** add someone as a contact in one click, on every plan
+- **Mobile apps:** on every plan
+- **Pipelines:** basic ones on every plan, with won and lost tracking from Professional
+- **Workflow automation:** from Professional
+- **Bulk email and open tracking:** from Professional
+- **Reports:** activity and pipeline reports from Professional, and custom ones on Business
+- **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
+- **Email series:** automated follow-ups, on Business
+
+Here are some things I like about Copper:
+
+- You don't have to remember to open your CRM
+- It works in Google Calendar too
+- You can add people from LinkedIn in one click
+
+Here are some cons:
+
+- Won and lost deals, reports, and workflows need Professional, at $59
+- Basic stops at 2,500 contacts, and Professional stops at 15,000
+- Automated email series are on Business, at $99
+
+Overall, it's great if Gmail is open all day and nobody on your team uses Outlook.
 
 ### 11. folk
 
-folk is for people whose network is their pipeline: recruiters, investors and partnership managers. Its browser extension saves a contact from LinkedIn in a click, and it brings in WhatsApp chats next to email.
+- **Best for:** Recruiters, investors, and partnership people
+- **Pricing:** Starts at $24 per user a month
+- **What I like:** One click saves someone from LinkedIn
 
-**Pick it if** you think in people more than in deals.
+For some jobs, your network is your pipeline. That's who folk is for. You save people from LinkedIn with the extension, and your WhatsApp chats show up right next to your emails.
 
-**Look elsewhere if** you need deals as their own records on a small budget. Those start on Premium.
+Here are folk's main features:
 
-**What you'll pay:** Standard is $24 a user. Premium, with deals and email sequences, is $48.
+- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan
+- **Unlimited contacts:** on every plan
+- **Pipeline views:** a board of your contacts, on every plan
+- **Call recording:** from the mobile app, with a transcript and summary, on every plan
+- **MCP:** search and update folk from Claude or ChatGPT, on every plan
+- **Email sequences:** automated follow-ups, from Premium
+- **Deals and custom objects:** from Premium
+- **Dashboards:** from Premium
+- **API, Zapier, and Make:** from Premium
+
+Here are some things I like about folk:
+
+- It syncs WhatsApp, not just email
+- Unlimited contacts on every plan
+- It feels like an address book, not a sales machine
+
+Here are some cons:
+
+- Deals and email sequences need Premium, at $48
+- Dashboards need Premium too
+
+Overall, if you think in people more than deals, you'll like folk a lot.
 
 ## Best for teams that want to build their own
 
 ### 12. Attio
 
-Attio starts almost empty and lets you decide what a record is. If you sell to property owners, buildings can be records. If you run a fund, investments can be. It fills in companies and people from your email.
+- **Best for:** Businesses that don't fit into "contact, company, deal"
+- **Pricing:** Free for three seats, then $40 a month for the first seat and $35 for each extra one on Plus
+- **What I like:** You decide what a record is
 
-**Pick it if** your business doesn't fit "contact, company, deal" and someone enjoys designing systems.
+Attio starts out almost empty, and you shape it. Do you sell to property owners? Make buildings a record. Do you run a fund? Make investments a record. Meanwhile, it fills in people and companies from your email.
 
-**Look elsewhere if** you want it ready on day one.
+Here are Attio's main features:
 
-**What you'll pay:** Free for three seats. Custom objects, sequences and call recording start on Pro, at $100 a month with one seat and $79 for each extra one.
+- **Custom objects:** from Pro
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **MCP:** connect Claude or ChatGPT to your workspace, on every plan
+- **Sequences:** automated outreach, from Pro
+- **Call intelligence:** recording and notes for your calls, from Pro
+- **SSO and audit logs:** an add-on for Pro, and included with Ultra
+
+Here are some things I like about Attio:
+
+- The free plan syncs your email and calendar
+- Company details fill themselves in
+- You can connect Claude or ChatGPT on any plan
+
+Here are some cons:
+
+- Custom objects, sequences, and call recording need Pro, at $100 a month with one seat and $79 for each extra one
+- It's not ready on day one. Someone has to design it
+
+Overall, it's my pick for people who enjoy building their own system. You know who you are.
 
 ### 13. Twenty
 
-Twenty is open source. You can use its cloud version or run it on your own server, and developers can change the code. Custom objects and workflows aren't limited by plan.
+- **Best for:** Teams with a developer
+- **Pricing:** $9 per user a month in the cloud, or free if you host it
+- **What I like:** It's open source
 
-**Pick it if** you have a developer, or a rule that customer data stays on your servers.
+You can run Twenty on your own server, change the code, and add as many custom objects and workflows as you want. If you have a rule that customer data has to stay with you, this is a really good option.
 
-**Look elsewhere if** nobody on the team wants to maintain it.
+Here are Twenty's main features:
 
-**What you'll pay:** Pro is $9 a user in the cloud and free if you host it. Record-level permissions start on Organization at $19.
+- **Open source:** host it yourself for free, or use the cloud version
+- **Custom objects, fields, and views:** as many as you want, on every plan
+- **Email and calendar sync:** with Google and Microsoft, from Pro
+- **Workflows:** automate steps without code, on shared credits
+- **AI agents:** score leads and draft follow-ups, from Pro
+- **Unlimited dashboards:** see your pipeline by stage and owner, from Pro
+- **MCP:** use it from Claude, ChatGPT, or Cursor, on every Cloud plan
+- **Call recording:** 10 free hours per user a month, from Organization
+- **LinkedIn messaging:** sync your conversations, from Organization
+- **Detailed permissions and validation rules:** from Organization
+- **SSO:** on Enterprise in the cloud
+
+Here are some things I like about Twenty:
+
+- You can see how all of it works
+- The price is hard to argue with
+- Custom objects aren't locked behind a big plan
+
+Here are some cons:
+
+- Choosing who can see each record starts on Organization, at $19
+- If you host it, someone has to keep it running
+
+Overall, give this one to your developer and see if they smile.
 
 ## Best on a tight budget
 
 ### 14. Zoho CRM
 
-Zoho CRM packs in more than most tools at its level: forecasting, built-in calling and multi-step follow-ups start on its lowest paid plan. If you use Zoho's other apps, such as accounting or help desk, they connect.
+- **Best for:** Getting a lot of features for less
+- **Pricing:** Free for three users, then [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- **What I like:** You get a forecast and calling on the cheapest paid plan
 
-**Pick it if** you'd rather have many features than a simple screen.
+Zoho packs in so much. Forecasting, calling, and automatic follow-ups all start on Standard. And if you already use Zoho for accounting or support, it connects to those too.
 
-**Look elsewhere if** your team gives up on busy software.
+Here are Zoho CRM's main features:
 
-**What you'll pay:** The free plan covers three users and 5,000 records. US prices for paid plans didn't load for us, so [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html).
+- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
+- **Workflow automation:** on every plan, including Free
+- **Web forms:** on every plan
+- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
+- **Sales forecasting:** from Standard
+- **Built-in calling:** from Standard
+- **Mass email:** 250 a day for the whole company on Standard and 500 on Professional
+- **Blueprint:** guides every deal through the same steps, from Professional
+- **AI agents, call transcripts, and writing help:** from Professional
+- **Territory management:** from Enterprise
+
+Here are some things I like about Zoho CRM:
+
+- The free plan covers three users and 5,000 records
+- Workflow automation is on the free plan too
+- Follow-ups can go out over WhatsApp
+
+Here are some cons:
+
+- It's a busy product, and some teams will hate that
+- Blueprint and the AI agents need Professional
+- US prices for the paid plans didn't load for us, so check their page
+
+Overall, if you'd rather have more features than a pretty screen, it's great value.
 
 ### 15. Less Annoying CRM
 
-There's one plan. It costs $15 a user, everything is in it, and a person answers the phone when you're stuck, even during the 30-day trial. It emails you each morning with who to follow up with.
+- **Best for:** People who don't want to think about CRMs
+- **Pricing:** $15 per user a month, plus tax
+- **What I like:** There's one plan, and everything is in it
 
-**Pick it if** you want to stop thinking about CRMs.
+I love how simple this is. You pay $15, you get everything, and a real person picks up the phone when you're stuck. Every morning, it emails you a list of who to follow up with.
 
-**Look elsewhere if** you expect AI to do the work, or plan to grow past about 50,000 contacts and companies. That's the limit it recommends.
+Here are Less Annoying CRM's main features:
 
-**What you'll pay:** $15 a user a month, plus tax.
+- **Contact history:** notes, follow-ups, meetings, and emails on one page
+- **Email sync:** connect your Google or Outlook inbox and emails get logged for you
+- **Calendar sync:** works with Google and Outlook, and saves meetings to the right contact
+- **Tasks and reminders:** each follow-up is linked to a contact
+- **Daily email:** a list every morning of who you need to get back to
+- **Pipelines:** track each lead from start to close
+- **Team sharing:** share your notes and choose who sees what
+- **File storage:** 25GB for each user
+- **Integrations:** Mailchimp and Zapier
+- **Mobile app:** for iPhone and Android
+- **Free phone and email support:** for everyone, even during the trial
 
-## What ten people really pay
+Here are some things I like about Less Annoying CRM:
 
-Front-page prices compare the cheapest plans, and the cheapest plan rarely has automated follow-up. This chart shows the first plan that does, for ten people:
+- You can learn it really quickly
+- Phone support is free, even during the 30-day trial
+- There's nothing to upgrade to
+
+Here are some cons:
+
+- Don't expect AI to do the work for you
+- They recommend staying under 50,000 contacts and companies
+
+Overall, for a small team that just wants to stay on top of things, this could be all you need.
+
+## How much does CRM software cost for ten people?
+
+The price on the front page is for the cheapest plan. And the cheapest plan almost never has automated follow-up, which is the thing most sales teams end up wanting.
+
+So here's what ten people would pay each month for the first plan that has it:
 
 ![Monthly cost for ten people on the first plan with automated follow-up: monday CRM Pro $280, Omniscient Email $390, Freshsales Pro $390, Nutshell Pro $420, folk Premium $480, Attio Pro $811, Copper Business $990, Close Growth $990, HubSpot Professional $1,000 and Salesforce Pro Suite $1,000](/assets/blog/best-crm-software/ten-people.svg)
 
-Some of these gaps are larger than the front page suggests. Freshsales goes from $90 to $390 for ten people. HubSpot goes from $200 to $1,000, before onboarding. Neither is a trick, and both list it clearly. But it's better to know in week one than in month four.
+Freshsales goes from $90 to $390. HubSpot goes from $200 to $1,000, and that's before onboarding. They're not hiding it or anything. It's right there on their pricing pages. But it's better to find out now than in four months.
 
-Then add what the seat price leaves out. For Omniscient, 7,500 verified contacts a month are already in the $390, and extra ones cost $0.04 each. For Close, it's calls. For a CRM without leads, it's the database you buy next to it.
+Also think about what's not in the seat price. With Close, it's your calls. With a CRM that doesn't have leads, it's the database you'll buy next to it. With Omniscient, the $390 includes 7,500 verified contacts a month, and extra ones are $0.04 each.
 
 ## How to test a CRM in one week
 
-Pick two and run the same small test in both. Don't import everything.
+Pick two CRMs and do the same small test in both. Please don't import everything on day one.
 
 ```steps
-1. Add ten live deals: Choose real ones, including two that are stuck.
-2. Connect one mailbox: Wait a day, then check whether past emails appeared on the right people.
-3. Send one follow-up: Time it from opening the deal to pressing send.
-4. Ask a colleague to take over: Give them a deal they've never seen. Can they say what happens next?
-5. Export it all: Make sure your data comes out as easily as it went in.
+1. Add ten live deals: Use real ones, including two that are stuck.
+2. Connect one mailbox: Wait a day, then check if your past emails showed up on the right people.
+3. Send one follow-up: Time it, from opening the deal to pressing send.
+4. Ask a coworker to take over: Give them a deal they've never seen. Do they know what happens next?
+5. Export it all: Your data should come out as easily as it went in.
 ```
 
-The fourth step matters most. If a colleague can pick up a deal without calling you, the CRM is doing its job.
+If you only do one of these, do number four. When a coworker can pick up a deal without calling you, the CRM is doing its job.
 
-**Read more:** [What is an agentic CRM?](/blog/agentic-crm/), [Best CRMs for B2B SaaS](/blog/best-crm-for-b2b-saas/) and [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/).
+## Which should you pick?
 
-## So which CRM is the best?
+The one your team will still open in June.
 
-The one your team still opens in June. For a phone team, that's probably Close. For a marketing team, HubSpot. For someone who just wants a tidy list, Less Annoying CRM.
+If you're on the phone all day, that's probably Close. If marketing runs the show, HubSpot. If you want simple and cheap, Less Annoying CRM. And if you sell to other businesses and need to find your next customer, I'd give [Omniscient](/) a go.
 
-If you sell to other businesses and finding the next customer is the hard part, start with [Omniscient](/). It finds the people, writes to them and remembers what they said, so your team can spend its time on the conversations.
+If you want to keep reading, here are a few related posts:
+
+- [What is an agentic CRM?](/blog/agentic-crm/)
+- [Best CRMs for B2B SaaS](/blog/best-crm-for-b2b-saas/)
+- [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/)
 
 ```faq
 Q: What is the best CRM software in 2027?
-A: It depends on how you win customers. We'd try Omniscient for B2B teams that contact new customers, HubSpot for teams with a lot of marketing leads, Close for phone sales, and Salesforce for large companies with complex processes.
+A: It depends on how you get customers. I'd go with Omniscient (that's ours) if you contact new customers yourself, HubSpot if marketing brings them in, Close if you sell by phone, and Salesforce if you're a big company with a complicated process.
 Q: What is the easiest CRM to use?
-A: Pipedrive and Less Annoying CRM are the easiest to learn on this list. Pipedrive is built around one drag-and-drop board, and Less Annoying CRM has a single plan with few settings.
+A: Pipedrive and Less Annoying CRM. Pipedrive is one drag-and-drop board, and Less Annoying CRM has one plan and very few settings.
 Q: Is there good free CRM software?
-A: Yes. HubSpot is free for two users, Attio for three seats and Zoho CRM for three users. Check what's missing, though. Automated follow-up usually needs a paid plan.
+A: Yes. HubSpot is free for two users, Attio for three seats and Zoho CRM for three users. Just check what's missing, because automated follow-up usually needs a paid plan.
 Q: How much does CRM software cost for ten people?
-A: On the first plan with automated follow-up, ten people pay from about $280 a month for monday CRM to $1,000 for HubSpot or Salesforce, on yearly billing. Omniscient Email is $390, with 7,500 verified contacts a month included.
+A: If you want automated follow-up, it goes from about $280 a month for monday CRM to $1,000 for HubSpot or Salesforce, billed yearly. Omniscient Email is $390, and that includes 7,500 verified contacts a month.
 Q: How long does it take to set up a CRM?
-A: A small team can connect email and add live deals in a day. Salesforce and Dynamics 365 take longer, because someone has to set up fields, permissions and processes first.
+A: A small team can connect email and add its live deals in a day. Salesforce and Dynamics 365 take longer, because someone has to set up the fields, permissions and processes first.
 ```
 
 ```cta
-See your own pipeline in Omniscient, with 300 verified contacts to start. The trial is free for 14 days.
+See your own pipeline in Omniscient, with 300 verified contacts to start. It's free for 14 days.
 ```

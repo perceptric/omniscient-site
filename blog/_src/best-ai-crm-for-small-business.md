@@ -5,60 +5,67 @@ target_keyword: "best ai crm for small business"
 meta_description: "Compare the 11 best AI CRMs for small business in 2027. See what the AI does on each plan, what five people pay a month, and how to set one up in a week."
 type: best-of
 topic: crm
-summary: "We compare 11 AI CRMs for businesses without a sales department, with the AI on each plan and the monthly cost for five people."
+summary: "The 11 best AI CRMs for small business, what the AI does on each plan, and what five people would pay a month."
 published: 2026-12-28
 updated: 2026-12-28
 ---
 
 # 11 Best AI CRMs for Small Business in 2027
 
-In a small business, the person who sells usually does three other jobs too. Quotes go out between site visits, and customer details live in an inbox, a phone and someone's memory. An AI CRM helps because it does the typing: it saves the contact, writes the reply and reminds you who is waiting.
+If you run a small business, you probably don't have a sales team. You have you, maybe a few others, and an inbox that's slowly getting out of hand.
 
-Most guides to AI CRMs are written for companies with a sales team and an admin. This one is for a business of two to ten people, where nobody has time to manage software. For each AI CRM, we answer three questions:
+Quotes go out between jobs. Someone calls while you're driving. And that person who wanted a price last Tuesday? Yeah, still waiting.
 
-- What does the AI do, in plain terms?
-- Which plan is it on?
-- What would five people pay a month?
+This is where an AI CRM can really help. It saves your contacts, writes the replies, and reminds you who you forgot. And you don't need an IT person to set it up.
 
-Here is the short answer:
+The problem is that every CRM says it has AI now, and it's often on a plan that costs a lot more than the one on the homepage. So in this post, I'm going over the 11 best AI CRMs for small business. I'll keep it simple: what the AI does, which plan it's on, and what five people would pay.
 
-- **To find customers and follow up with them:** Omniscient finds the leads, sends the emails and keeps the records current.
-- **To pay nothing at first:** HubSpot has a free CRM with an AI assistant for two people, and Clarify's free plan has no limit on seats.
-- **To replace a spreadsheet:** Bigin by Zoho CRM is a simple pipeline made for small businesses.
+And yes, one of these is ours. That's Omniscient, at number one. I'll tell you when a free tool is the smarter choice.
 
 ## What is an AI CRM for small business?
 
-**An AI CRM for small business is a customer list that updates itself from your email, calendar and calls, then helps you write, plan and follow up without a full-time admin.**
+**An AI CRM is a customer list that updates itself from your email, calendar, and calls, and then helps you write, plan, and follow up.**
 
-A regular CRM waits for you to fill it in. An AI CRM reads the conversations you already have. When a customer emails to move a job to March, the CRM can suggest the new date, and you approve it.
+A normal CRM sits there and waits for you to type. An AI one reads the conversations you're already having. If a customer emails to move a job to March, it can suggest the new date and you just say yes.
 
-The AI usually comes in one of three forms:
+You'll see three kinds of AI in these tools:
 
-- **An assistant** that answers questions and writes emails when you ask.
-- **An agent** that does a whole job, such as finding leads or preparing for a meeting.
-- **A chatbot** on your website that answers visitors after hours.
+- **An assistant** you can ask questions, or ask to write an email.
+- **An agent** that does a whole job for you, like finding leads.
+- **A chatbot** that answers people on your website when you're asleep.
 
-## Why use an AI CRM in a small business?
+## Do you need one?
 
-The benefit is easiest to see in a normal week. In the example below, a five-person business handles 20 new inquiries. If saving each one and writing the first reply takes 10 minutes, that's more than three hours of typing. An AI CRM can take over most of it.
+Let's say you get 20 new inquiries a week, and it takes you 10 minutes to save each one and write back. That's more than three hours of typing. Every week.
 
-It also helps with:
+An AI CRM takes over most of that. It also helps you chase quotes that nobody answered, and it lets someone else step in when you're on vacation.
 
-- **Following up on quotes:** You see which quotes had no reply and get a draft to send.
-- **Covering for each other:** When someone is on holiday, a colleague can read the full history of the customer.
-- **Finding new customers:** Some AI CRMs build a list of people to contact from a description.
-
-The screenshot below shows the kind of question an owner can ask on a Monday. Otto, the agent in Omniscient, lists the deals that close soon and what each one is waiting for:
+My favorite part is that you can just ask it stuff. Here's someone asking Otto, the AI agent in Omniscient, which deals are about to close:
 
 ![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000 with the Confirm button ringed](/assets/blog/product/otto-deals-this-week.webp "One question replaces a look through three inboxes")
 
-If you have a handful of regular customers and no new inquiries, a shared contact list may be enough for now.
+If you have a few regular customers and nobody new coming in, you don't need any of this yet. A shared contact list is fine.
 
-## The 11 best AI CRMs for small business in 2027
+## 11 best AI CRMs for small business in 2027
 
-Prices are in US dollars and were read on each vendor's site on December 27, 2026. Where we give a cost for five people, it's the monthly price on yearly billing, before tax.
+Here are the best AI CRMs for small business. Prices are in US dollars, on yearly billing:
 
-This chart matches common situations to a CRM to try first:
+```tools
+Tool | Domain | Rating | Best for | Starting price
+Omniscient | tryomniscient.com | - | Finding customers and following up | $39/seat/month
+HubSpot | hubspot.com | - | Starting for free | $0 for two users
+Nutshell | nutshell.com | - | Getting help from a real person | $13/user/month
+Bigin by Zoho CRM | zoho.com | - | Replacing a spreadsheet | See Zoho's site
+Salesforce | salesforce.com | - | Room to grow | $25/user/month
+Pipedrive | pipedrive.com | - | Your very first CRM | See Pipedrive's site
+Freshsales | freshsales.io | - | Customers who like to call | $9/user/month
+monday CRM | monday.com | - | Work that starts after the sale | $12/seat/month
+Salesflare | salesflare.com | - | Skipping the data entry | $29/user/month
+Clarify | clarify.ai | - | Giving everyone a login | $0
+Streak | streak.com | - | Staying in Gmail | $49/user/month
+```
+
+Or start with whatever you need the most:
 
 ```tree
 # Which AI CRM should a small business try first?
@@ -80,346 +87,460 @@ What do you need most?
     A team that sells by phone: Freshsales
 ```
 
+Alright, here's each one in more detail.
+
 ### 1. Omniscient
 
-Omniscient is an agentic CRM that covers the whole sale, which suits a small business because there's no need to join several tools together. You describe the customers you want, and Otto, the built-in agent, finds people who match, with their work emails.
+- **Best for:** Small businesses that sell to other businesses and want more customers
+- **Pricing:** Starts at [$39 per seat a month](/pricing/), billed yearly
+- **What I like:** You describe your customer and it finds them
 
-In the example below, someone who sells to logistics companies asks for heads of operations in the Midwest at companies with 200 to 1,000 employees. Otto returns the names, and you pick who to contact:
+You tell Otto who you're looking for, in normal words. Something like "heads of operations at logistics companies in the Midwest". He comes back with names, job titles, and work emails, and you choose who to contact:
 
 ![Otto returning a list of people who match a description, with names, job titles, companies and work emails](/assets/blog/product/otto-find-leads.webp "Describe the customer in one sentence and choose from the list")
 
-From there, a workflow emails them from your own mailbox and follows up until they reply. Replies, contacts and past emails are saved without typing.
+Then it emails them from your own address and follows up until they answer. You don't have to remember a thing.
 
-Two plans make sense for a small business:
+Two plans make sense for a small business. Email has the lead lists, the outreach, and the pipeline, and it's $195 a month for five people. Pro adds the call notes and deal updates, and it's $695 for five. I'd start with Email and only move up if you're on calls a lot.
 
-- **Email** has the lead lists, outreach, email sync and pipeline board. Five people pay $195 a month.
-- **Pro** adds call notes, meeting briefs, follow-up drafts and deal updates. Five people pay $695 a month.
+Here are Omniscient's main features:
 
-Each seat comes with verified contacts to write to: 750 a month on Email and 1,500 on Pro. If you need more, they cost 4 cents each on Email and 3 cents on Pro. Everyone who works in the CRM needs a seat, so count your bookkeeper only if they'll use it.
+- **[Lead lists](/product/find-leads/):** describe your buyer in a sentence and get a list of people with verified work emails
+- **[Email outreach](/product/outreach/):** write a sequence once and it goes out from your own mailbox until someone replies
+- **[Email sync](/product/email-sync/):** works with Gmail and Outlook, and goes back up to a year
+- **Calendar sync:** your meetings get saved to the right person and deal by themselves
+- **Pipeline board:** drag deals from the first call to won
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
+- **Chrome extension:** save people from LinkedIn and Sales Navigator
+- **[Integrations](/integrations/):** about 100 apps
+- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **[Call notes and meeting briefs](/product/meetings/):** from Zoom, Google Meet, and Teams, on Pro
+- **[Ask Otto](/product/ask-ai/) and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
+- **Sales forecast:** see what's likely to close, on Pro
+
+Here are some things I like about Omniscient:
+
+- You don't need a separate lead list and email tool
+- The first plan includes 750 verified contacts per seat every month
+- The AI asks before it changes a deal
+- You can try everything in Pro for 14 days without a card
+
+Here are some cons:
+
+- There's no free plan, and everyone who uses it needs a paid seat
+- Call notes and Ask Otto are only on Pro, at $139
+- It's for selling to other businesses. If you run a salon or a shop, you want a booking tool
+
+Overall, if you need more customers and not just a tidier list, start here. If you have no budget at all, start with HubSpot or Clarify.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-crm-for-small-business&start=crm
 ```
 
-**Pros:**
-
-- [Finds customers from a plain description](/product/find-leads/)
-- [Follows up by email from your own mailbox](/product/outreach/)
-- [Saves contacts and emails without typing](/product/email-sync/)
-- [Writes call notes and suggests deal updates, on Pro](/product/meetings/)
-- [Answers questions with the customer's own words, on Pro](/product/ask-ai/)
-- [Connects to about 100 apps](/integrations/)
-
-**Cons:**
-
-- There is no free plan. After the 14-day trial, one person pays $39 a month on Email, so HubSpot or Clarify is a better start with no budget.
-- It's built for selling to other businesses. A shop or a salon that takes bookings from the public needs a booking tool instead.
-
-**Pricing:**
-
-- Email: [$39/seat/month billed annually](/pricing/) or $47 billed monthly, with 750 verified contacts a month
-- Multichannel: $79/seat/month billed annually or $95 billed monthly, with 1,000 contacts and LinkedIn messages sent for you
-- Pro: $139/seat/month billed annually or $167 billed monthly, with 1,500 contacts
-- Enterprise: custom price, talk to us
-- 14-day free trial of Pro with 300 verified contacts, no card needed
-
 ### 2. HubSpot
 
-HubSpot is a CRM for sales and marketing with a free version that includes AI. Breeze, its assistant, can research a company, prepare you for a call and sum up a record. The free CRM covers two people and 1,000 contacts, and it doesn't expire.
+- **Best for:** Paying nothing while you figure things out
+- **Pricing:** [Free for two users](https://www.hubspot.com/products/sales), then from $20 per seat a month
+- **What I like:** The AI assistant is on the free plan
 
-It works well if customers find you online. Forms, live chat and the contact list are in one place, so a website inquiry becomes a contact with no copying.
+HubSpot's free CRM comes with an AI assistant called Breeze. It can look up a company, get you ready for a call, and sum up a customer's history. For free. That's pretty hard to beat.
 
-Plan for the step after that. Starter costs $100 a month for five at the normal price. Call recording and automated email sequences are on Professional, which is $500 a month for five.
+It's also great if people find you online. Someone fills in the form on your website and they're in your CRM. No copying.
 
-**Pros:**
+But have a think about what comes after free. Starter is $100 a month for five people. If you want follow-ups to go out by themselves, that's Professional, and it's $500 a month.
 
-- Free CRM with an AI assistant
-- Forms and live chat for your website
-- Suits marketing and sales together
-- Large library of free courses
-- Free plan has no end date
+Here are HubSpot's main features:
 
-**Cons:**
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Meeting links:** let people book a time on your calendar
+- **Email tracking:** get a notification when someone opens your email
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Email templates:** save your best emails and share them with your team
+- **Reporting dashboard:** one place for your sales, marketing, and support numbers
+- **App marketplace:** connects to over 2,000 apps
+- **Mobile app:** for iPhone and Android
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forecasting:** also on Professional
 
-- The free CRM stops at two people. A third means paying for seats.
-- Professional costs five times as much as Starter, so check which features you'd need before you build your process on it.
-- Many AI agents use HubSpot Credits, and unused credits expire each month.
+Here are some things I like about HubSpot:
 
-**Pricing:**
+- It's free for as long as you want
+- Your website and your CRM are connected
+- They have loads of free courses
 
-- Free: [$0 for up to two users](https://www.hubspot.com/products/sales)
-- Starter: from $20/seat/month, or from $10 for new customers for a limited time
-- Professional: from $100/seat/month
-- Enterprise: from $150/seat/month
+Here are some cons:
+
+- The free plan covers two people and 1,000 contacts
+- Professional costs five times as much as Starter
+- A lot of the AI agents run on credits, and the ones you don't use expire
+
+Overall, it's the best place to start if you'd like to spend zero dollars.
 
 ### 3. Nutshell
 
-Nutshell is a CRM and email marketing tool with free live support on every plan. That matters in a small business, where the person setting up the CRM is often the owner.
+- **Best for:** People who want a human to help them
+- **Pricing:** Starts at [$13 per user a month](https://www.nutshell.com/pricing)
+- **What I like:** Live support is free on every plan
 
-The AI is split in two. Small helpers are unlimited, while bigger jobs count as "AI outcomes" from a monthly allowance. The allowance starts at 10 on Foundation and reaches 40 on Pro, where AI lead recaps and next steps begin. Every plan also has an AI chatbot for your website.
+When you're the owner and also the person setting up the CRM, being able to ask someone for help is a big deal. Nutshell gives you live support, onboarding, and data migration for free, even on the $13 plan.
 
-Five people pay $65 a month on Foundation and $210 on Pro.
+The AI is a bit confusing, so let me explain. Small stuff is unlimited. Bigger jobs come out of a monthly allowance: 10 on Foundation and 40 on Pro. The really useful things, like lead recaps and next steps, start on Pro. That's $210 a month for five people.
 
-**Pros:**
+Here are Nutshell's main features:
 
-- Free live support on every plan
-- Free onboarding and data migration
-- AI chatbot, forms and landing pages included
-- Unlimited contacts and storage
-- 14-day free trial, no credit card
+- **AI lead recaps and next steps:** from Pro
+- **AI chatbot:** on every plan
+- **Free help:** live support, onboarding, and moving your data over
+- **Unlimited contacts and storage:** on every plan
+- **Email sync:** on every plan
+- **Web chat, forms, and landing pages:** to catch leads from your website, on every plan
+- **Calendar sync:** one-way or two-way, with Google and Office 365
+- **Activity reports and sales quotas:** from Growth
+- **Lead assignment rules:** send new leads to the right rep, from Growth
+- **Sales automation:** from Pro
+- **Meeting scheduler:** from Pro
+- **Email marketing:** an add-on, at $25 a month for 1,000 contacts
 
-**Cons:**
+Here are some things I like about Nutshell:
 
-- AI lead recaps start on Pro at $42, so the $13 plan gives you only a taste of the AI.
-- The AI allowance is monthly. A busy season can use up 10 outcomes in a few days.
-- Two-way texting is an add-on at $16 per user, which raises a Pro seat to $58.
+- You can talk to a real person
+- They'll move your data over for you
+- Unlimited contacts on every plan
 
-**Pricing:**
+Here are some cons:
 
-- Foundation: [$13/user/month billed annually](https://www.nutshell.com/pricing) or $19 billed monthly
-- Growth: $25/user/month billed annually or $32 billed monthly
-- Pro: $42/user/month billed annually or $49 billed monthly
-- Business: $59/user/month billed annually or $67 billed monthly
-- Enterprise: $79/user/month billed annually or $89 billed monthly
+- The $13 plan only gives you a taste of the AI
+- 10 AI jobs a month can be gone in a few days
+- Two-way texting is an extra $16 per user
+
+Overall, it's the friendliest option if software makes you nervous.
 
 ### 4. Bigin by Zoho CRM
 
-Bigin is Zoho's pipeline CRM for small businesses that are moving from spreadsheets. It keeps the parts a small business uses each day: contacts, a pipeline, email, WhatsApp and a booking page.
+- **Best for:** Moving off a spreadsheet
+- **Pricing:** Has a free plan, and paid plans are [on Zoho's site](https://www.zoho.com/crm/zohocrm-pricing.html)
+- **What I like:** It only has the stuff a small business uses
 
-Choose the Premier plan if you want the AI. It drafts emails, suggests replies and sums up a customer's record. It also points out who might buy more and who may be about to leave. Premier comes with 1,000 AI credits a month.
+Bigin is like Zoho CRM, but with most of the buttons... gone. You get contacts, a pipeline, email, WhatsApp, and a booking page. For most small businesses, that's plenty.
 
-Bigin can take payments through Stripe or PayPal links and works with QuickBooks, which few CRMs at this level do. If you outgrow it, you can move to Zoho CRM.
+You can even take payments with a link and connect QuickBooks, which is great if you're also the accounting department.
 
-**Pros:**
+The AI is on Premier, the second paid plan. It writes emails, suggests replies, and sums up a customer. It also points out who might buy more and who might be about to leave.
 
-- Made for small businesses
-- WhatsApp and email in one place
-- Payment links and a booking page
-- Has a free edition
-- Clear path to Zoho CRM
+Here are Bigin's main features:
 
-**Cons:**
+- **AI help:** email writing, suggested replies, and summaries, with 1,000 credits a month on Premier
+- **Pipelines:** one on Free, three on Express, and five on Premier
+- **Booking page:** let clients pick a time, on every plan
+- **Email and WhatsApp:** connect Gmail, Outlook, or WhatsApp Business, from Express
+- **QuickBooks and payment links:** from Express
+- **Built-in phone:** make, receive, and record calls, on every plan
+- **Records:** 500 on Free, 50,000 on Express, and 100,000 on Premier
+- **Web forms:** collect leads from your site without code, on every plan
+- **Business card scanner:** on every plan
+- **Automations:** 3 on Free, 30 on Express, and 50 on Premier
+- **Mobile apps:** for iPhone, iPad, Android, and Mac
+- **Sequences:** automated follow-ups, from Premier
 
-- The AI starts on Premier, the second paid plan. Express has the pipeline without it.
-- Express has three pipelines and 10 custom fields for each type of record, so a business with several services may fill it.
-- Zoho says credits can't be matched to a fixed number of actions. Watch the meter in your first month.
+Here are some things I like about Bigin:
 
-**Pricing:**
+- You can learn it in no time
+- Payment links and QuickBooks are built for small businesses
+- If you outgrow it, you can move to Zoho CRM
 
-- Free, Express, Premier and Bigin 360: [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+Here are some cons:
+
+- There's no AI on Express
+- Express has three pipelines and 10 custom fields per record type
+- It's hard to know how far your AI credits will go
+
+Overall, if you're still in Excel, this is the easiest next step.
 
 ### 5. Salesforce
 
-Salesforce is known for large companies, but it also sells Starter Suite, a simpler version for small ones. It covers sales, service and marketing in one app, with an AI assistant called Employee Agent. Lead scoring, email campaigns and a free Slack workspace come with it.
+- **Best for:** Small businesses that plan to get big
+- **Pricing:** Starts at [$25 per user a month](https://www.salesforce.com/small-business/pricing/)
+- **What I like:** There's AI on the cheapest paid plan
 
-Five people pay $125 a month, and you can pay monthly. Pick it if you expect to grow into a larger team, because your data stays on the same platform.
+You might think Salesforce is only for giant companies. Mostly it is. But Starter Suite is a smaller version that's actually pretty reasonable.
 
-**Pros:**
+It has sales, customer service, and marketing in one app, with an AI assistant and lead scoring. It's $125 a month for five people, and you can pay monthly.
 
-- AI on the entry plan
-- Sales, service and marketing together
-- Guided onboarding
-- Monthly billing on Starter Suite
-- 30-day free trial
+Here are Salesforce's main features:
 
-**Cons:**
+- **Employee Agent:** the AI assistant, on Starter
+- **Lead scoring:** on Starter
+- **Sales, service, marketing, and commerce:** all in one app on Starter
+- **Automatic sync:** emails, events, and contacts, on Starter
+- **Slack:** included with Starter at no extra cost
+- **Mobile app:** from Starter
+- **Gmail and Outlook integration:** on every plan
+- **Quotes and forecasting:** from Pro Suite
+- **Flow Builder:** for automations, with 5 flows on Pro Suite
+- **API access:** a paid extra on Pro Suite
+- **Deal scoring and call insights:** from Core, at $195 a user
+- **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
 
-- Pro Suite costs $100 a user, four times the price of Starter Suite. Growing out of Starter is expensive.
-- Pro Suite needs an annual contract, so test it fully before you upgrade.
-- There is more to learn here than in a tool made only for small businesses, such as Bigin.
+Here are some things I like about Salesforce:
 
-**Pricing:**
+- You won't have to switch when you grow
+- Slack comes with it
+- There's a guided setup and a 30-day trial
 
-- Starter Suite: [$25/user/month](https://www.salesforce.com/small-business/pricing/), billed monthly or annually
-- Pro Suite: $100/user/month billed annually
+Here are some cons:
+
+- The next plan is $100 per user, which is four times as much
+- That one needs a yearly contract
+- You'll spend more time learning it than something like Bigin
+
+Overall, it's a good bet if you know you'll have a bigger team soon. If you're happy being five people, there are easier ones.
 
 ### 6. Pipedrive
 
-Pipedrive is a sales CRM built around a board you drag deals across. Most people understand it in an afternoon, so it suits a small business that has never used a CRM.
+- **Best for:** People who have never used a CRM
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
+- **What I like:** The AI helps you move your spreadsheet in
 
-Its AI is spread over the plans. Every plan has the import assistant, which matches the columns in your spreadsheet to the right fields. You can also type a request and get a report. AI email writing begins on Premium, the third of four plans.
+Pipedrive is a board with your deals on it. You drag them to the right until they're won. That's basically it, and that's why people like it.
 
-**Pros:**
+The AI helps with the annoying part at the beginning, which is matching the columns in your spreadsheet to the right fields. You can also type what you'd like to see and it makes the report.
 
-- Easy to learn visual pipeline
-- AI helps import your spreadsheet
-- Creates reports from a typed request
-- Business card scanner in the mobile app
-- Connects to Claude and ChatGPT on every plan
+Here are Pipedrive's main features:
 
-**Cons:**
+- **AI import:** matches your spreadsheet to the right fields, on every plan
+- **AI reports:** type what you want to know, on every plan
+- **Card scanner:** turns a business card into a contact with the mobile app
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
+- **AI email writing:** from Premium
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Unlimited contacts:** no cap on any plan
+- **Email sync:** from Growth, with one account a user
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Forecast view:** your expected revenue by stage, from Growth
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-- AI email writing starts on Premium. On Lite and Growth, you write your own.
-- Several AI features are in beta, so they may change after you sign up.
-- Someone with access to account settings has to turn the AI on first.
+Here are some things I like about Pipedrive:
 
-**Pricing:**
+- You'll get it in an afternoon
+- The business card scanner is great for trade shows
+- It connects to Claude and ChatGPT
 
-- Lite, Growth, Premium and Ultimate: [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
+Here are some cons:
+
+- AI email writing only starts on Premium, the third plan
+- A few of the AI features are still in beta
+- Email sync isn't on Lite
+
+Overall, it's a really nice first CRM. The AI is more of a bonus.
 
 ### 7. Freshsales
 
-Freshsales is a CRM with phone, chat and email built in, which helps if your customers prefer to call. Growth costs $45 a month for five people.
+- **Best for:** Businesses whose customers like to call
+- **Pricing:** Starts at [$9 per user a month](https://www.freshworks.com/crm/pricing/)
+- **What I like:** Phone, chat, and email come built in
 
-The AI for sellers starts on Pro. It scores contacts, so you know who to call first, and shows insights on deals. Five people pay $195 a month there. The Freddy AI Agent answers visitors on your website. Paid plans include 500 sessions to try it, once per account.
+At $45 a month for five people, Freshsales is one of the cheapest here. You can call, chat, and email from the same place.
 
-**Pros:**
+The AI for selling is on Pro, though. It scores your contacts so you know who to call first, and it's $195 a month for five.
 
-- Phone, chat and email built in
-- Low price on the first plan
-- Contact scoring on Pro
-- AI chatbot for your website
-- 14-day trial of the full CRM
+There's also a chatbot for your website. You get 500 sessions to try it, once. After that it's $49 for every 100, so do the math if your site is busy.
 
-**Cons:**
+Here are Freshsales' main features:
 
-- Contact scoring and deal insights need Pro at $39, more than four times the $9 price.
-- After the free sessions, the chatbot costs $49 for every 100. A busy website can cost more than the CRM.
-- Forecasting is on Enterprise at $59, which few small businesses will need.
+- **Phone, chat, and email:** built in, from Growth
+- **Contact scoring:** see who to call first, from Pro
+- **Freddy AI Agent:** a chatbot with 500 sessions included once, then $49 per 100
+- **Kanban view:** see your deals on a board, from Growth
+- **Contact lifecycle stages:** know who's a lead and who's a customer, from Growth
+- **Email templates and custom fields:** from Growth
+- **Basic workflows:** from Growth
+- **Sales sequences:** automated follow-ups, from Pro
+- **Deal insights and territories:** from Pro
+- **Forecasting insights:** on Enterprise
 
-**Pricing:**
+Here are some things I like about Freshsales:
 
-- Growth: [$9/user/month billed annually](https://www.freshworks.com/crm/pricing/)
-- Pro: $39/user/month billed annually
-- Enterprise: $59/user/month billed annually
+- The first plan costs less than lunch
+- Everything you need to talk to customers is in there
+- You can try the whole thing for 14 days
+
+Here are some cons:
+
+- The useful AI costs more than four times the first price
+- The chatbot could end up costing more than the CRM
+- Forecasting insights are on Enterprise, at $59
+
+Overall, it's a great cheap phone and email CRM. Just don't buy the $9 plan for the AI.
 
 ### 8. monday CRM
 
-monday CRM is a CRM on a visual board, and it suits businesses where the work starts after the sale. A won deal can move to a delivery board, so the person doing the job sees what was promised.
+- **Best for:** Businesses where the real work starts after the sale
+- **Pricing:** Starts at [$12 per seat a month](https://mondaycrm.ai/pricing), with a minimum of three seats
+- **What I like:** The sale and the job are in the same place
 
-AI agents come with Standard. They find leads, prepare you for meetings and take notes. Five people pay $85 a month.
+If you're a contractor or an agency, winning the deal is only the beginning. Someone has to do the work, and they should know what you promised. In monday CRM, the won deal moves to another board and that person can see it all.
 
-**Pros:**
+AI agents start on Standard. They find leads, get you ready for meetings, and take notes. That's $85 a month for five people.
 
-- Tracks the sale and the job
-- AI notetaker and meeting prep on Standard
-- Templates for many industries
-- Lets you build your own agent
-- Free trial, no credit card
+Here are monday CRM's main features:
 
-**Cons:**
+- **AI notetaker, meeting prep, and lead finder:** from Standard
+- **AI credits:** 6,000 one-time credits to try the AI features
+- **Unlimited pipelines:** change them yourself, on every plan
+- **Free viewers:** as many read-only users as you want, on every plan
+- **Two-way email:** with Gmail and Outlook, from Standard
+- **Contacts and deals:** 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **Email sequences and mass emails:** from Pro
+- **24/7 support:** on every plan
 
-- Plans start from three seats, so one person pays for two empty ones.
-- You get 6,000 AI credits once, to try it. Regular use means buying more.
-- Basic holds 1,000 active contacts and deals, and one old customer list can fill that.
+Here are some things I like about monday CRM:
 
-**Pricing:**
+- You can follow a customer from the quote to the finished job
+- There are templates for lots of industries
+- People who only look don't need a paid seat
 
-- Basic: [$12/seat/month billed annually](https://mondaycrm.ai/pricing) or $18 billed monthly
-- Standard: $17/seat/month billed annually or $25 billed monthly
-- Pro: $28/seat/month billed annually or $41 billed monthly
+Here are some cons:
+
+- If it's only you, you still pay for three seats
+- The 6,000 AI credits are a one-time gift, so you'll have to buy more
+- Basic holds 1,000 contacts and deals, and an old customer list can fill that right up
+
+Overall, it's great if you also need to manage the work. If you only need sales, it's more than you want.
 
 ### 9. Salesflare
 
-Salesflare is a CRM for small B2B teams that fills itself in. It collects contact details from emails and signatures, and logs your meetings and calls. Its sidebar works in Gmail, Outlook and LinkedIn, so you rarely open the CRM itself.
+- **Best for:** People who hate typing
+- **Pricing:** Starts at [$29 per user a month](https://salesflare.com/pricing)
+- **What I like:** It takes the phone number out of someone's email signature
 
-All of this is on Growth, which is $145 a month for five people. The AI also suggests what to do next with a customer.
+You know when you have to scroll through old emails to find someone's number? Salesflare already did that. It also logs your meetings and calls, and it suggests what to do next.
 
-**Pros:**
+You can use it from a sidebar in Gmail, Outlook, or LinkedIn, so you'll hardly ever open the CRM. And all of this is on the first plan, at $145 a month for five people.
 
-- Fills in contacts from email signatures
-- Logs meetings and calls
-- Works in Gmail, Outlook and LinkedIn
-- Email campaigns on the first plan
-- Shows who visits your website after an email
+Here are Salesflare's main features:
 
-**Cons:**
+- **Automatic contact details:** pulled from emails, signatures, and social profiles, on every plan
+- **Sidebar:** works inside Gmail, Outlook, and LinkedIn, on every plan
+- **Email campaigns:** personalized emails to a list, on every plan
+- **Multi-step email workflows:** automatic follow-ups, from Pro
+- **Relationship view:** see who on your team knows whom
+- **No hidden limits:** on contacts, custom fields, or pipelines
+- **Mobile apps:** for iPhone and Android
+- **User permissions:** choose who can see, edit, or delete things, from Pro
+- **Custom dashboards and reports:** from Pro
+- **Lead credits:** 5 on Growth and 100 on Pro, for finding new people
 
-- Follow-up emails that send by themselves start on Pro at $49.
-- Growth comes with 5 lead credits. An extra 250 a month cost $39.
-- There is no free plan, so budget from the end of the trial.
+Here are some things I like about Salesflare:
 
-**Pricing:**
+- The AI isn't hidden on an expensive plan
+- It works with Gmail and Outlook
+- You can see who visits your website after your email
 
-- Growth: [$29/user/month billed annually](https://salesflare.com/pricing) or $39 billed monthly
-- Pro: $49/user/month billed annually or $64 billed monthly
-- Enterprise: $99/user/month billed annually or $124 billed monthly
+Here are some cons:
+
+- Follow-ups that send themselves start on Pro, at $49
+- There's no free plan
+- Finding new leads costs extra after the first 5 credits
+
+Overall, it's one of my favorites for a small team that sells by email.
 
 ### 10. Clarify
 
-Clarify is an AI CRM that charges for the work the AI does, with unlimited seats on every plan. For a small business, that means everyone gets a login at no extra cost.
+- **Best for:** Giving everyone a login
+- **Pricing:** [Free](https://www.clarify.ai/pricing), then $40 a month for the whole business
+- **What I like:** It costs the same for five people or ten
 
-The free plan includes the AI sales agent, a call recorder and 1,000 credits a month. A meeting summary uses 30 credits, so that covers about 33 meetings. Starter gives you 5,000 credits for $40 a month in total, for five people or for ten.
+With most CRMs, adding your part-time office manager costs money. Not with this one. Seats are unlimited, and you pay for what the AI does.
 
-**Pros:**
+The free plan has a call recorder, an AI sales agent, and 1,000 credits a month. A meeting summary takes 30, so that's about 33 meetings.
 
-- Free plan with unlimited seats
-- Records and sums up calls
-- One price for the whole business
-- Fills in company details
-- Spending limit you can set
+Here are Clarify's main features:
 
-**Cons:**
+- **Unlimited seats:** invite everyone, on every plan
+- **Call recorder:** on every plan, and recording doesn't use credits
+- **AI sales agent:** on every plan, including Free
+- **Meeting summaries:** 30 credits each
+- **Enrichment:** fills in contact details without using credits
+- **Automatic capture:** from Gmail or Outlook, your calendar, Google Meet, and Zoom
+- **Deal and meeting intelligence:** keeps your deals up to date from what was said
+- **Email campaigns:** one at a time on Free
+- **LinkedIn integration:** from Starter
+- **Custom objects:** up to 2 on Starter
+- **Workflow automation:** from Growth
 
-- The AI pauses when credits run out, unless you turn on extra ones. Plan for your busiest month.
-- Automated workflows start on Growth, from $1,000 a month.
-- The free plan runs one email campaign at a time.
+Here are some things I like about Clarify:
 
-**Pricing:**
+- The free plan has real AI on it
+- $40 for the whole team is a great price
+- You can set a spending limit
 
-- Free: [$0/month with 1,000 credits](https://www.clarify.ai/pricing)
-- Starter: $40/month for the business billed annually, or $50 billed monthly
-- Growth: from $1,000/month billed annually
+Here are some cons:
+
+- The AI pauses when you run out of credits
+- You can only run one email campaign at a time for free
+- Automated workflows start at $1,000 a month
+
+Overall, if you have lots of meetings and not a lot of money, get this one.
 
 ### 11. Streak
 
-Streak is a CRM inside Gmail. Your pipeline sits next to your inbox, so there's no new app to open.
+- **Best for:** Businesses that run on Gmail
+- **Pricing:** The CRM starts at [$49 per user a month](https://www.streak.com/pricing)
+- **What I like:** There's no new app to open
 
-You can ask the AI about a deal, get a summary or have it fill in a column. Each action uses credits, which the team shares. Five people on Pro have 100 a month for $245, and most actions cost one credit.
+Streak puts your pipeline inside Gmail. You can ask the AI about a deal, get a quick summary, or have it fill in a column for you.
 
-**Pros:**
+Most of those take one credit. Five people on Pro share 100 a month, for $245.
 
-- Works inside Gmail
-- Answers questions about a deal
-- Unlimited contacts and pipelines on paid plans
-- Free email tools for Gmail
-- 14-day trial of Pro+
+Here are Streak's main features:
 
-**Cons:**
+- **Pipelines inside Gmail:** your deals sit right next to your inbox, on every paid plan
+- **AI credits:** 20 per user a month on Pro and 150 on Pro+, for things like deal summaries
+- **Mail merge:** 50 sends a day on the free plan, and more when you pay
+- **Email and link tracking:** see who opened and clicked, even on the free plan
+- **Unlimited contacts, pipelines, and records:** on every paid plan
+- **Snippets:** reusable bits of text for emails you write a lot
+- **Contact enrichment:** fills in details about your contacts, on every paid plan
+- **MCP:** find deals and update records from Claude, ChatGPT, or Gemini
+- **Automations and integrations:** Zapier, Slack, and Calendly, from Pro+
+- **Setup help:** pipeline setup, data import, and team training on every paid plan
 
-- It only works with Gmail. A business on Outlook should look at Salesflare.
-- The 20 credits per person on Pro are about one a working day.
-- The free plan has email tools but no pipelines.
+Here are some things I like about Streak:
 
-**Pricing:**
+- You already know how to use Gmail
+- The free tools are handy, even without the CRM
+- They help you set it up on every paid plan
 
-- Free: [$0](https://www.streak.com/pricing) for Gmail email tools
-- Pro: $49/user/month billed annually or $59 billed monthly
-- Pro+: $69/user/month billed annually or $89 billed monthly
-- Enterprise: $129/user/month billed annually or $159 billed monthly
+Here are some cons:
 
-## AI CRMs for small business compared
+- It doesn't work with Outlook
+- 20 AI credits a person is about one per workday
+- The free plan has no pipelines
 
-```tools
-Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | - | Finds customers and follows up | $39/seat/month
-HubSpot | hubspot.com | - | Free CRM with an AI assistant | $0 for two users
-Nutshell | nutshell.com | - | Free live support | $13/user/month
-Bigin by Zoho CRM | zoho.com | - | Pipeline made for small businesses | See Zoho's site
-Salesforce | salesforce.com | - | Sales, service and marketing | $25/user/month
-Pipedrive | pipedrive.com | - | Easy visual pipeline | See Pipedrive's site
-Freshsales | freshsales.io | - | Phone, chat and email built in | $9/user/month
-monday CRM | monday.com | - | Tracks the sale and the job | $12/seat/month
-Salesflare | salesflare.com | - | Fills in contacts by itself | $29/user/month
-Clarify | clarify.ai | - | Unlimited seats | $0
-Streak | streak.com | - | CRM inside Gmail | $49/user/month
-```
+Overall, it's great if you never leave Gmail. If AI is the main thing you're after, you'll get more of it somewhere else.
 
-👉 [Try Omniscient free for 14 days](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-crm-for-small-business&start=crm)
+## How much does an AI CRM cost?
 
-## What does an AI CRM cost for five people?
-
-The first price on a pricing page is often for a plan without the AI. The chart below uses the plan where the AI described above is included:
+The first price you see is often for the plan without the AI. So here's what five people would pay on the plan that has it:
 
 ![Monthly cost for five people on the plan with the AI, billed yearly: Clarify $40, monday CRM $85, Salesforce $125, Salesflare $145, Omniscient $195, Freshsales $195, Nutshell $210 and Streak $245](/assets/blog/best-ai-crm-for-small-business/cost-for-five.svg)
 
-HubSpot, Bigin and Pipedrive aren't in the chart. HubSpot's assistant is in the free version, and the other two show their prices on their own sites.
+HubSpot isn't in there because its assistant is free. Bigin and Pipedrive only show prices on their own sites.
 
-Before you decide, add what you already pay for. A lead list, an email tool and a meeting recorder are often three separate bills, and an AI CRM may replace some of them.
+Also, add up what you're already paying for. If you have a lead list, an email tool, and a meeting recorder, those are three bills, and an AI CRM might replace a couple of them.
 
-## How to set up an AI CRM in one week
+## How to set one up in a week
 
-You don't need a consultant. An hour a day is enough:
+You don't need a consultant for this. An hour a day is enough:
 
 ```steps
 1. Clean your list: Put your customers in one spreadsheet, with a name, email and company in each row. Delete the ones you'd never call again.
@@ -429,39 +550,39 @@ You don't need a consultant. An hour a day is enough:
 5. Give the AI one job: Ask it to draft the follow-up for every quote without a reply, then read each draft before you send it.
 ```
 
-After two weeks, look at how many follow-ups went out compared with before. That number tells you more than any feature list.
+After two weeks, count how many follow-ups went out compared to before. That's the number I'd care about.
 
-### What to keep doing yourself
-
-AI is good at drafts and reminders. Keep prices, promises and complaints for a person. In Omniscient, Otto asks before it changes a deal, as in the screenshot below, and you should look for the same in any AI CRM:
+One tip. Let the AI write drafts and remind you of things, but keep prices, promises, and complaints for yourself. And pick a CRM that asks before it changes something. In Omniscient, it looks like this:
 
 ![Suggested updates to a deal in Omniscient, each with the customer's words behind it and buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "The AI suggests a change and a person accepts it")
 
-**Read more:** our guide to [what an AI CRM is](/blog/what-is-an-ai-crm/) explains the basics. For larger teams, see the [best AI CRMs](/blog/best-ai-crm/), and if you're just starting out, see the [best CRMs for founders](/blog/best-crm-for-founders/).
+## Which should you pick?
 
-## Conclusion
+If you want more customers, go with [Omniscient](/). It finds them, emails them, and saves the replies. You can [try it free for 14 days](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-crm-for-small-business&start=crm).
 
-The best AI CRM for a small business is the one that saves time in the first week. Pick the task you put off most, such as chasing quotes, and choose the CRM that does it on a plan you can afford for all your people.
+If you don't want to pay anything, go with HubSpot, or Clarify if there are more than two of you. If you just need to get out of your spreadsheet, go with Bigin or Pipedrive. And if you'd like someone to hold your hand a little, go with Nutshell.
 
-If your main goal is more customers, start with [Omniscient](/). It finds the people to contact, emails them from your mailbox and keeps every reply in one place. If you only need a tidy pipeline, Bigin or Pipedrive will do the job.
+Don't overthink it. Pick the one thing you keep putting off, like chasing quotes, and get the CRM that does it.
+
+If you want to keep reading, here are a few related posts:
+
+- [What an AI CRM is](/blog/what-is-an-ai-crm/)
+- [Best AI CRMs](/blog/best-ai-crm/)
+- [Best CRMs for founders](/blog/best-crm-for-founders/)
 
 ```faq
 Q: What is the best AI CRM for a small business?
-A: Omniscient is our pick for a small business that sells to other businesses, because it finds leads, follows up and keeps records current in one tool. HubSpot is a good free start for two people, and Bigin by Zoho CRM suits a business moving from a spreadsheet.
-
+A: If you sell to other businesses, I'd go with Omniscient, our own CRM, since it finds customers and follows up with them. HubSpot is the best free start for two people, and Bigin is great if you're coming from a spreadsheet.
 Q: Is there a free AI CRM for small business?
-A: Yes. HubSpot's free CRM includes its AI assistant for up to two users and 1,000 contacts. Clarify's free plan has unlimited seats and 1,000 AI credits a month, which covers about 33 meeting summaries.
-
+A: Yes. HubSpot's free CRM has an AI assistant for up to two users and 1,000 contacts. Clarify's free plan has unlimited seats and 1,000 AI credits a month, which is about 33 meeting summaries.
 Q: How much does an AI CRM cost for a small business?
-A: On the plans that include AI, five people pay from $40 a month with Clarify to $245 with Streak Pro, billed annually. Omniscient costs $195 a month for five on Email, with 3,750 verified contacts included. With call notes and deal updates, on Pro, it's $695.
-
+A: On a plan that includes the AI, five people pay anywhere from $40 a month with Clarify to $245 with Streak. Omniscient is $195 a month for five on Email, or $695 on Pro with call notes and deal updates.
 Q: Do I need technical skills to use an AI CRM?
-A: No. You connect a mailbox, import a spreadsheet and name your stages. Nutshell includes free onboarding and data migration if you'd like help with it.
-
+A: No. You connect your inbox, import a spreadsheet and name your stages. If you'd like help, Nutshell does onboarding and data migration for free.
 Q: Is an AI CRM safe for customer data?
-A: Check three things before you connect a mailbox: who on your team can see the emails, whether the AI asks before it changes a record, and how to export your data if you leave.
+A: Check three things before you connect your inbox: who on your team can see the emails, whether the AI asks before it changes something, and how you can export your data if you leave.
 ```
 
 ```cta
-See who your next customers could be. Describe them to Otto and start with 300 free contacts.
+Tell Otto who your ideal customer is and see who he finds. Start with 300 free contacts.
 ```

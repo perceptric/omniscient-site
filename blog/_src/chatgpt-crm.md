@@ -5,43 +5,45 @@ target_keyword: "chatgpt crm"
 meta_description: "Connect ChatGPT to HubSpot, Attio, Pipedrive, Close, folk or Omniscient. Follow the setup steps for each CRM, then copy 10 prompts for deals, calls and data."
 type: how-to
 topic: crm
-summary: "How to connect ChatGPT to six popular CRMs, 10 prompts to copy, and the settings that keep your customer data safe."
+summary: "How to connect ChatGPT to six popular CRMs, 10 prompts to copy, and the settings to check so your customer data stays safe."
 published: 2026-12-28
 updated: 2026-12-28
 ---
 
 # How to Use ChatGPT With Your CRM? (2027)
 
-You can use ChatGPT with your CRM by connecting the two, so ChatGPT reads your live records and saves updates for you. Most popular CRMs now support this. You find your CRM in ChatGPT's plugin directory, sign in, choose what ChatGPT may do, and start asking questions.
+You can connect ChatGPT to your CRM and just ask it things. "Which of my deals close this month?" "What did we promise this customer?" It reads your real records and answers.
 
-Before these connections existed, people exported a list of deals and pasted it into the chat. The answer was already out of date by the afternoon. With a live connection, you can ask "which of my deals close this month?" on Monday and again on Thursday, and get the current list both times.
+Not that long ago, you had to export your deals, paste them into the chat, and hope nothing changed by the afternoon. Now it's live. You can ask the same question on Monday and Thursday and get the right answer both times.
 
-In this guide, we show you how to connect ChatGPT to HubSpot, Attio, Pipedrive, Close, folk and Omniscient. After that, you'll find 10 prompts to copy and a short list of settings to check first.
+And it's easier to set up than you'd think. You find your CRM in ChatGPT's plugin directory, sign in, pick what ChatGPT can do, and that's about it.
+
+In this post, I'll show you how to connect ChatGPT to HubSpot, Attio, Pipedrive, Close, folk, and Omniscient (that last one is ours). Then I'll give you 10 prompts to copy, and a few settings I'd check before you let your whole team in.
 
 ```callout
-The steps come from each vendor's own help pages, read on December 27, 2026. ChatGPT's menus change often, so you may see "Apps" where a guide says "Plugins".
+These steps come from each company's own help pages, read on December 27, 2026. ChatGPT moves its menus around a lot, so if a guide says "Plugins" you may see "Apps" instead.
 ```
 
 ## What can ChatGPT do with your CRM?
 
-**ChatGPT can look up records, sum up a customer's history, draft messages, and create or update records, as long as your CRM allows it and you have permission.**
+Quite a lot. It can look up records, sum up everything that's happened with a customer, write messages, and create or update records. It can only do what your CRM allows and what you have permission to do.
 
-The connection uses MCP, the Model Context Protocol. MCP is an open standard that lets AI apps use other software. Your CRM offers a set of tools, such as "search deals" or "add a note", and ChatGPT picks the right one for your request.
+It works through something called MCP, which stands for Model Context Protocol. You don't really need to know how it works. The short version is that your CRM gives ChatGPT a set of tools, like "search deals" or "add a note", and ChatGPT picks the right one for what you asked.
 
 ![How ChatGPT works with your CRM in four steps: you ask in plain words; ChatGPT calls your CRM through its plugin or MCP server; the CRM checks your permissions and sends back live records; you approve any change before it saves](how-it-works.svg "One question, four steps")
 
-ChatGPT is most useful for work that needs both your CRM data and some writing or thinking:
+Here's where I think it's the most useful:
 
-- **Before a call:** It reads the notes, emails and open deals for an account and writes a one-page brief.
-- **After a call:** You paste in your rough notes, and it saves a clean version on the right deal.
-- **During a pipeline review:** It finds deals with no next step, or deals that nobody has touched for two weeks.
-- **On a quiet afternoon:** It finds contacts with missing job titles so you can fill them in.
+- **Before a call:** It reads your notes, emails, and open deals, and writes you a one-page brief.
+- **After a call:** You paste in your messy notes, and it saves a clean version to the right deal.
+- **When you're looking at your pipeline:** It finds the deals with no next step, or the ones nobody has touched in two weeks.
+- **On a slow afternoon:** It finds contacts with no job title, so you can fill them in.
 
-Your CRM is still the place where the records live. ChatGPT is a second way to reach them.
+Your CRM is still where everything lives. ChatGPT is just another way to get to it.
 
 ## Which CRMs work with ChatGPT?
 
-The six CRMs in this guide all have an official connection. What differs is how you add it and what it can change:
+All six CRMs in this post have an official connection, on every plan. The difference is in how you add it and what ChatGPT can change:
 
 | CRM | How you connect | What ChatGPT can change | CRM plan you need |
 |---|---|---|---|
@@ -52,17 +54,19 @@ The six CRMs in this guide all have an official connection. What differs is how 
 | folk | Server address | Create and update records | Any plan |
 | Omniscient | Server address | You choose: read only, or read and write | Any plan |
 
-If your CRM isn't in the table, search for its name in ChatGPT's plugin directory. If nothing comes up, search the CRM's help center for "MCP". Many vendors have a server address even when they don't have a plugin.
+Don't see yours? Search for it in ChatGPT's plugin directory. If it's not there, search for "MCP" in your CRM's help center. A lot of them have a server address even if they don't have a plugin.
 
 ## How to connect ChatGPT to your CRM
 
-There are two ways to connect. A plugin takes about three clicks. A server address takes a little longer, because you have to turn on a ChatGPT setting first.
+There are two ways to do this. A plugin takes about three clicks. A server address takes a bit longer, because you have to turn on a setting in ChatGPT first.
 
 ![Two ways to connect ChatGPT to a CRM. A plugin suits HubSpot, Attio and Close: search, connect and sign in. A server address suits folk and Omniscient: turn on developer mode, paste the address, then sign in](ways-to-connect.svg "Start with the plugin directory")
 
+Here's how to do it for each one.
+
 ### HubSpot
 
-HubSpot's connector works on every HubSpot plan. If you're not a Super Admin, one has to approve the connector before you can use it, so send that request first.
+HubSpot's connector works on every plan, including the free one. If you're not a Super Admin, one of them has to approve it first. So send that message now, before you do anything else.
 
 ```steps
 1. Open the directory: In ChatGPT's left sidebar, click Plugins, then search for HubSpot.
@@ -71,19 +75,32 @@ HubSpot's connector works on every HubSpot plan. If you're not a Super Admin, on
 4. Pick permissions: Select what ChatGPT may see and change, then click Connect App.
 ```
 
-Two limits are worth knowing. ChatGPT can create or update 10 HubSpot records at a time, and it can't delete anything. HubSpot also suggests including the word "HubSpot" in your prompts, because this turns the connector on automatically. You can read the full list of supported records in [HubSpot's guide](https://knowledge.hubspot.com/integrations/connect-your-hubspot-account-to-chatgpt).
+A few things to know:
+
+- ChatGPT can create or update 10 records at a time
+- It can't delete anything
+- If you put the word "HubSpot" in your prompt, the connector turns on by itself
+
+You can see everything it has access to in [HubSpot's guide](https://knowledge.hubspot.com/integrations/connect-your-hubspot-account-to-chatgpt).
 
 ### Attio
 
-Open Apps in ChatGPT, search for Attio and click Connect. Sign in with Attio, select your workspace and click Confirm. The connection has the same access you have, so ChatGPT only sees what you can see.
+This one's really quick. Open Apps in ChatGPT, search for Attio, and click Connect. Then sign in, pick your workspace, and click Confirm. ChatGPT gets the same access you have, so it can't see anything you can't.
 
-The [Attio plugin](https://attio.com/apps/chatgpt) also comes with ready-made skills for meeting prep, pipeline reviews and follow-ups. One of them, `/end-of-day`, checks the day's calls and emails against your pipeline and suggests updates.
+The best part of the [Attio plugin](https://attio.com/apps/chatgpt) is that it comes with ready-made skills:
+
+- Meeting prep
+- Pipeline reviews
+- Follow-ups
+- `/end-of-day`, which goes through the day's calls and emails and suggests updates for your pipeline
+
+I'd make that last one a habit.
 
 ### Pipedrive
 
-Pipedrive is listed in ChatGPT's directory, and its [MCP page](https://www.pipedrive.com/en/features/mcp-server) says every plan is included. Usage counts toward the token limit of your Pipedrive plan.
+Pipedrive is in ChatGPT's directory too, and its [MCP page](https://www.pipedrive.com/en/features/mcp-server) says every plan is included. Just know that what you ask counts toward a token limit, and the limit depends on your plan.
 
-If you'd rather add it by address, Pipedrive's [ChatGPT guide](https://support.pipedrive.com/en/article/mcp-chatgpt) explains how. You need a Pro, Business, Enterprise or Edu ChatGPT plan with developer mode turned on:
+You can also add it with an address. [Pipedrive's ChatGPT guide](https://support.pipedrive.com/en/article/mcp-chatgpt) says you need a Pro, Business, Enterprise, or Edu ChatGPT plan for this:
 
 ```steps
 1. Turn on developer mode: In ChatGPT's settings, open Security and login, scroll down and enable Developer mode.
@@ -94,30 +111,36 @@ If you'd rather add it by address, Pipedrive's [ChatGPT guide](https://support.p
 
 ### Close
 
-Search for Close in the plugin directory, where it's listed as Close CRM for ChatGPT, and click Connect. After you sign in, [Close asks how much ChatGPT may do](https://help.close.com/integrations/chatgpt):
+Search for Close in the plugin directory (it's called Close CRM for ChatGPT) and click Connect. After you sign in, [Close asks how much ChatGPT can do](https://help.close.com/integrations/chatgpt):
 
-- **Read** only shows your data.
-- **Write safe** also creates new records, such as notes, tasks and email drafts.
-- **Write destructive** also edits and deletes existing records.
+- **Read:** it can only look at your data
+- **Write safe:** it can also create new things, like notes, tasks, and email drafts
+- **Write destructive:** it can also edit and delete what's already there
 
-Start with Write safe. ChatGPT can then add a note after a call, but it can't overwrite a field by mistake. If you used the older Close CRM GPT, switch to the plugin, which replaces it.
+Go with Write safe. ChatGPT can add a note after your call, but it can't overwrite something by mistake.
+
+And if you've been using the old Close CRM GPT, switch over. The plugin replaces it.
 
 ### folk
 
-folk uses a server address. In ChatGPT, open Settings, then Apps, then Advanced settings, and turn on Developer mode. Select Add Connector, enter `https://mcp.folk.app/mcp` and sign in to folk. The connection is included in [every folk plan](https://www.folk.app/pricing).
+folk doesn't use the directory, so you'll need to paste in an address. In ChatGPT, go to Settings, then Apps, then Advanced settings, and turn on Developer mode. Click Add Connector, enter `https://mcp.folk.app/mcp`, and sign in to folk.
+
+It's included in [every folk plan](https://www.folk.app/pricing), so there's nothing extra to buy.
 
 ### Omniscient
 
-Omniscient is an agentic CRM for the whole sales motion, from finding a lead to closing the deal. Every plan can connect to ChatGPT, and you set it up with one address:
+Omniscient is our own agentic CRM. It works with ChatGPT on every plan, and you connect it with one address:
 
 ```steps
-1. Turn on developer mode: Use the same ChatGPT setting as for Pipedrive and folk.
+1. Turn on developer mode: It's the same ChatGPT setting as for Pipedrive and folk.
 2. Paste the address: Add a new connector and enter https://app.tryomniscient.com/api/mcp.
 3. Sign in: An owner or admin of your workspace signs in and approves the connection.
 4. Choose access: Pick read only, or read and write. You can turn it off at any time.
 ```
 
-ChatGPT can then search your CRM, open a record, update a field and add a note. The record itself looks like the one below. It keeps what customers said in their own words, so ChatGPT has real sentences to work from instead of a short status field:
+After that, ChatGPT can search your CRM, open and list records, update a record, and add a note.
+
+What I like here is what ChatGPT gets to read. Each record keeps what your customers said in their own words, so you're not getting an answer based on one little status field:
 
 ![The Lumen Health record in Omniscient with a brief at the top and three facts, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "A company record in Omniscient")
 
@@ -127,9 +150,9 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ## 10 ChatGPT prompts for your CRM
 
-Replace the words in brackets with your own. Start with the first three, because they only read your data and can't change anything.
+Copy these and swap out the words in brackets. I'd start with the first three, because they only read your data. You can't break anything.
 
-**Check the connection**
+**See if it works**
 
 1. "Which [CRM] workspace am I connected to? Find [company] and tell me what we know about them."
 
@@ -138,7 +161,7 @@ Replace the words in brackets with your own. Start with the first three, because
 2. "In [CRM], show my open deals that close this month, sorted by amount. Mark the ones with no next step."
 3. "Which of my open deals have had no email or meeting in the last 14 days? List the owner and the last thing that happened."
 
-**Prepare and follow up**
+**Get ready and follow up**
 
 4. "I'm meeting [company] at [time]. Read our notes, emails and open deals, then write a one-page brief. End with three questions I should ask."
 5. "Here are my notes from today's call with [company]: [notes]. Add a clean summary to the deal. Show it to me before you save it."
@@ -149,16 +172,18 @@ Replace the words in brackets with your own. Start with the first three, because
 7. "Read the notes on the last 10 deals we lost. What reasons come up more than once? Quote the notes."
 8. "Which objections about price came up this month, and in which deals?"
 
-**Clean up**
+**Clean things up**
 
 9. "Find contacts at [company] with no job title. List them, but don't change anything."
 10. "Show me open deals with a close date in the past. Suggest a new date for each and wait for my OK."
 
-Prompts 5, 9 and 10 all tell ChatGPT to wait. This habit is worth keeping, because a wrong change in a CRM is easy to make and hard to notice later.
+Number 7 is my favorite. Most of us never go back and read the notes on deals we lost, and that's where the good stuff is.
+
+You'll also notice that 5, 9, and 10 tell ChatGPT to wait. Keep doing that. It's really easy to make a wrong change in a CRM and really hard to notice it later.
 
 ### How to write a better CRM prompt
 
-A clear prompt names the record, the field and the action. Compare these two requests:
+Tell it which record, which field, and what to do. Here's the same request, written two ways:
 
 ```graphic
 kind: cols
@@ -173,11 +198,11 @@ col: Clear | [+ Works]
 + "Show me the record before you save it"
 ```
 
-A web address or an email also helps the CRM match the right record. For example, [Attio's guide](https://attio.com/help/reference/how-to-guides/attio-mcp-prompts-and-best-practices) says that adding one lets Attio update an existing record instead of making a second one.
+Adding a website or an email helps too. [Attio's guide](https://attio.com/help/reference/how-to-guides/attio-mcp-prompts-and-best-practices), for example, says it lets Attio update the record you already have instead of making a second one.
 
 ## How to keep your CRM data safe in ChatGPT
 
-Your CRM holds names, emails and private notes, so spend ten minutes on these settings before you connect the whole team.
+Your CRM is full of names, emails, and private notes. So before you tell the whole team about this, take ten minutes and go through these:
 
 ```graphic
 kind: rows
@@ -189,13 +214,15 @@ People | [= Own logins] | Each person signs in, so each sees only their own reco
 Exit | [= Know the off switch] | You can disconnect from ChatGPT or from the CRM
 ```
 
-Training is the one that people miss. According to [HubSpot's connector FAQ](https://knowledge.hubspot.com/integrations/frequently-asked-questions-ai-connectors), data from its connector isn't used for training on ChatGPT Business, Enterprise and Education plans. On the Free, Go, Plus and Pro plans, you have to opt out in ChatGPT's settings. If your team handles customer data every day, a business plan is the simpler choice.
+The one people forget is training. [HubSpot's FAQ](https://knowledge.hubspot.com/integrations/frequently-asked-questions-ai-connectors) says data from its connector isn't used for training on ChatGPT's Business, Enterprise, and Education plans. But on Free, Go, Plus, and Pro, you have to opt out yourself in the settings. If your team works with customer data every day, I'd just get a business plan.
 
-You should also check who already has access. ChatGPT follows each person's CRM permissions. If a new hire can see every deal in the CRM, they can also ask ChatGPT for a list of every deal.
+Also, take a look at who can see what in your CRM. ChatGPT follows each person's permissions. So if your new hire can see every deal in the CRM, they can ask ChatGPT for a list of every deal.
 
 ## When ChatGPT isn't the right tool
 
-ChatGPT answers when you ask. It doesn't watch your inbox or write up a meeting you forgot about, unless you set that up yourself. For work that should happen every time, use the features inside your CRM.
+ChatGPT waits for you to ask. It's not watching your inbox, and it won't write up a meeting you forgot about (unless you set that up yourself).
+
+So for anything that should happen every single time, let your CRM do it:
 
 | Job | Better place to do it |
 |---|---|
@@ -205,37 +232,39 @@ ChatGPT answers when you ask. It doesn't watch your inbox or write up a meeting 
 | A follow-up three days after each demo | A workflow in your CRM |
 | Changing hundreds of records | Your CRM's import or bulk edit |
 
-For example, if you want notes from every call, a CRM that writes them for you saves more time than pasting transcripts into a chat. On Omniscient's Pro plan, the notes are written from your Google Meet, Zoom and Teams transcripts, along with suggested updates to the deal:
+Call notes are a good example. You could paste a transcript into ChatGPT after every call, but you'll stop doing it by week two. A CRM that writes them for you is a lot better. In Omniscient, Pro does this from your Google Meet, Zoom, and Teams transcripts, and suggests updates for the deal too:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes that are ready without a prompt")
 
-Many teams use both: the CRM records what happens, and ChatGPT helps them think about it. Our guide to [AI CRMs](/blog/what-is-an-ai-crm/) explains what to expect from the CRM side.
+I'd use both. Let the CRM keep track of what happened, and use ChatGPT to think about it. If you want to know more about the CRM side, read our post on [AI CRMs](/blog/what-is-an-ai-crm/).
 
 ## Fixes for common problems
 
-- **ChatGPT gives a general answer.** The connector is probably off. Click + in the chat, select your CRM, and include its name in the prompt.
-- **It can't find a record you know exists.** Check whether you can open that record in the CRM with the same login. Then try the company's web address instead of its name.
-- **You can't install the plugin.** An admin may have to allow it first, either in the CRM or in your ChatGPT workspace.
-- **It connected to the wrong workspace.** Disconnect, connect again, and pick the right one when you sign in.
-- **A number looks wrong.** Ask "which records did you use?" and open two of them. If your report counts deals in a different way, trust the report.
+Something not working? It's probably one of these:
 
-## Conclusion
+- **ChatGPT gives you a generic answer:** The connector is probably off. Click + in the chat, pick your CRM, and use its name in your prompt.
+- **It can't find a record you know is there:** See if you can open that record in the CRM with the same login. If you can, try searching for the company's website instead of its name.
+- **You can't install the plugin:** An admin may have to allow it first, in your CRM or in ChatGPT.
+- **It's connected to the wrong workspace:** Disconnect, connect again, and pick the right one when you sign in.
+- **A number looks wrong:** Ask "which records did you use?" and open two of them. If your CRM's report counts things in a different way, trust the report.
 
-Connecting ChatGPT to your CRM takes a few minutes, and the first benefit is simple: you can ask about your deals in plain words and get an answer from live data. Start with read-only questions this week, then let it add notes once you trust the answers.
+## Should you connect ChatGPT to your CRM?
 
-If your CRM is mostly empty, ChatGPT won't have much to read. In that case, start with a CRM that fills itself in. [Omniscient](/) puts your emails and meetings on the right record, and [works inside ChatGPT, Claude and Cursor](/product/mcp/) on every plan, [from $39 a seat a month](/pricing/) billed yearly, with 750 verified contacts included.
+I think so. It takes a few minutes, and it's just nice to ask about your deals in normal words. Stick to read-only questions for the first week. Once you trust the answers, let it start adding notes.
+
+If you try it and ChatGPT doesn't have much to say, your CRM is probably empty. In that case, you need a CRM that fills itself in. [Omniscient](/) saves your emails and meetings to the right customer for you, and it [works inside ChatGPT, Claude, and Cursor](/product/mcp/) on every plan. It [starts at $39 a seat a month](/pricing/), billed yearly, and that comes with 750 verified contacts a month.
 
 ```faq
 Q: Can ChatGPT connect to my CRM?
-A: Yes, if your CRM has a ChatGPT plugin or an MCP server. HubSpot, Attio, Pipedrive, Close, folk and Omniscient all do. You sign in with your CRM account and choose what ChatGPT may see and change.
+A: Yes, if your CRM has a ChatGPT plugin or an MCP server. HubSpot, Attio, Pipedrive, Close, folk and Omniscient all do. You sign in with your CRM account and pick what ChatGPT can see and change.
 Q: Can ChatGPT replace a CRM?
-A: No. ChatGPT can answer questions and draft messages, but it needs a place where your team's contacts, deals and history are kept. The CRM is that shared record. ChatGPT works best as a second way to reach it.
+A: No. ChatGPT is good at answering questions and writing messages, but your team still needs one shared place for contacts, deals and history. That's the CRM.
 Q: Do I need a paid ChatGPT plan to use it with my CRM?
-A: It depends on the connection. To add Pipedrive by its server address, Pipedrive says you need a Pro, Business, Enterprise or Edu plan. For plugins in the directory, open the plugin's page while signed in to see if you can install it on your plan.
+A: It depends on how you connect. To add Pipedrive with its address, Pipedrive says you need a Pro, Business, Enterprise or Edu plan. For plugins, open the plugin's page while you're signed in and see if it lets you install it.
 Q: Can ChatGPT delete records in my CRM?
-A: That depends on the CRM. HubSpot's connector can't delete anything. In Close, ChatGPT can only delete records if you grant the Write destructive permission. If you're unsure, connect with read-only access first.
+A: It depends on the CRM. With HubSpot, it can't. With Close, it can only do that if you give it the Write destructive permission. If you're not sure, start with read only.
 Q: Is my CRM data used to train ChatGPT?
-A: HubSpot says connector data isn't used for training on ChatGPT Business, Enterprise and Education plans. On Free, Go, Plus and Pro, you can opt out in ChatGPT's settings. Check this before you connect real customer records.
+A: HubSpot says connector data isn't used for training on ChatGPT Business, Enterprise and Education plans. On Free, Go, Plus and Pro, you can opt out in ChatGPT's settings. Do that before you connect real customers.
 ```
 
 ```cta

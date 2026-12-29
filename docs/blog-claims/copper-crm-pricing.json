@@ -139,6 +139,18 @@
       "claim": "Sample figures in the example graphics and the Northwind screenshots: 1,800, 48",
       "status": "example",
       "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
+    },
+    {
+      "id": "features-omniscient",
+      "claim": "Feature list: Lead lists: describe your buyer in a sentence and get a list of people with verified work emails; Email outreach: write a sequence once and it goes out from your own mailbox until someone replies; Email sync: works with Gmail and Outlook, and goes back up to a year; Calendar sync: your meetings get saved to the right person and deal by themselves; Pipeline board: drag deals from the first call to won; Clean data: merges duplicates, fills in missing details, and lets you undo changes; Custom objects and fields: track whatever your business needs, not just contacts and deals; Chrome extension: save people from LinkedIn and Sales Navigator; MCP: use your CRM from Claude, ChatGPT, or Cursor; LinkedIn automation: connection requests and messages, included from Multichannel; Call notes and meeting briefs: from Zoom, Google Meet, and Teams, on Pro; Ask Otto and deal updates: ask about any customer, and approve suggested changes to your deals, on Pro; Sales forecast: see what's likely to close, on Pro",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (and docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "five-seat-gap",
+      "claim": "Five Omniscient Email seats cost $100 a month less than five Copper Professional seats, billed yearly",
+      "status": "math",
+      "evidence": "$295 - $195 = $100; https://www.copper.com/pricing and https://tryomniscient.com/pricing"
     }
   ]
 }

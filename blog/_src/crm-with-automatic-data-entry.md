@@ -6,41 +6,28 @@ meta_description: "Which CRM with automatic data entry saves your team the most 
 type: best-of
 topic: crm
 updated: 2026-12-27
-summary: "13 CRMs that fill in contacts, activity and deal fields for you, compared on what they capture, what reps still type, and what they cost."
+summary: "The 13 best CRMs with automatic data entry, what each one fills in for you, what you still have to type, and what they cost."
 ---
 
 # 13 Best CRMs With Automatic Data Entry in 2027
 
-A CRM with automatic data entry fills in its own records by reading your email, calendar and calls, so reps don't have to type everything by hand. How much it fills in depends on the tool. Some only log emails, while others also write call notes and update your deals.
+Nobody has ever gotten into sales because they love typing notes into a CRM.
 
-This guide compares 13 of them. For each one, we answer three questions:
+And yet that's what a lot of reps do every day. Copy the phone number. Paste the email. Write down what was said on the call. Change the close date. Then do it again for the next deal.
 
-- What does it fill in on its own?
-- Where does it get that data?
-- What does a rep still have to type?
+You really don't have to anymore. There are plenty of CRMs that read your email, calendar, and calls, and fill in the boring stuff for you.
 
-If you already know what you need, these are good starting points:
+The tricky part is that "automatic data entry" can mean almost anything. Some of these CRMs just log your emails. Others write your call notes and update the deal too. So for each of the 13 tools below, I'll tell you what it fills in, what you'll still have to type, and what it costs.
 
-- **Everything, from new leads to call notes and deal updates:** Omniscient.
-- **Contacts and emails in Gmail:** Copper.
-- **Contacts and emails in Gmail or Outlook:** Salesflare.
+You should know that Omniscient is our own product. It's first because this is a big part of what we built it for, but there are cheaper options on this list and I'll point them out.
 
 ## What is a CRM with automatic data entry?
 
-**A CRM with automatic data entry is a CRM that reads your email, calendar and calls to fill in its own contacts, activity and deal fields.**
+**A CRM with automatic data entry reads your email, calendar, and calls, and uses them to fill in contacts, activity, and deals for you.**
 
-Many of these CRMs can also look up details that never came up in a conversation, such as job titles or company size. This is called enrichment.
+A lot of them can also look up things nobody mentioned, like someone's job title or how big their company is. That's called enrichment.
 
-Most tools include:
-
-- Email and calendar sync
-- Automatic contact creation
-- Call notes from transcripts
-- Company and contact enrichment
-
-They usually run as a web app connected to Gmail or Outlook. Some add a Chrome extension or a meeting recorder.
-
-The main limit is that software can only file what it can read. If you talk to a buyer in a hallway, there's no email and no recording, so someone still has to write it down. The table below shows what gets typed for you in common situations:
+There's one catch. Software can only save what it can read. If you run into a customer at the airport, there's no email and no recording, so that one's on you:
 
 ```graphic
 kind: table
@@ -52,28 +39,42 @@ A website form comes in | The new lead and their company | [+ Nothing to type]
 You bump into them at an event | Nothing. There's nothing to read | [- Types a note]
 ```
 
-## Why is automatic data entry important for sales?
+## Is it worth it?
 
-Manual data entry takes up a lot of selling time. In a team of five, if each rep spends half an hour a day copying things into the CRM, that's 12.5 hours a week across the team.
+I think so, and the math is pretty simple. If you have five reps and each one spends half an hour a day on the CRM, that's 12.5 hours a week. You're basically paying for a part-time typist.
 
-Automatic data entry gives your team that time back, and it has other benefits as well:
+But time isn't even the best part. Here's what else you get:
 
-- **More time for selling:** Emails, contacts and call notes arrive on their own, so that half hour can go to another buyer.
-- **Complete records:** When a rep is out sick, whoever covers for them can see the last email and what the customer asked for.
-- **Cleaner data:** Duplicates merge and missing company details fill in, so the same company doesn't show up three times under three spellings.
-- **One shared memory:** Your team and its AI agents read the same history of every customer conversation, with the source behind each fact.
+- **Complete records:** Someone calls in sick, and whoever covers for them can see everything.
+- **Clean data:** You don't end up with the same company three times, spelled three ways.
+- **Better AI:** An AI assistant can only answer questions about things that made it into the CRM.
 
-## The 13 best CRMs with automatic data entry
+## 13 best CRMs with automatic data entry in 2027
 
-Some of these CRMs fill in nearly everything, and others do one part of the job very well. Where it helps, we work out the cost for a team of five.
+Here's the full list, with the lowest paid price for each:
 
-Prices were read on each vendor's site in November and December 2026. The chart below shows the lowest paid seat for eight of the 13:
+```tools
+Tool | Domain | Rating | What it's best at | Starting price
+Omniscient | tryomniscient.com | Not rated | Contacts, emails, call notes, and deal updates | [$39/seat/month billed annually](/pricing/)
+HubSpot | hubspot.com | 4.5/5 | Logging email for contacts you already have | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
+Salesforce | salesforce.com | 4.4/5 | Syncing emails and events | [$25/user/month](https://www.salesforce.com/sales/pricing/)
+Attio | attio.com | Not rated | Company details on every plan | [$40/month with the first user, billed annually](https://attio.com/pricing)
+Pipedrive | pipedrive.com | 4.5/5 | Call updates you approve | [See pricing](https://www.pipedrive.com/en/pricing)
+Salesflare | salesflare.com | 4.7/5 | Contacts from email signatures | [$29/user/month billed annually](https://salesflare.com/pricing)
+Copper | copper.com | 4.4/5 | Capture inside Gmail | [$23/seat/month billed annually](https://www.copper.com/pricing)
+folk | folk.app | 4.5/5 | WhatsApp, email and calendar sync | [$24/user/month billed annually](https://www.folk.app/pricing)
+Day AI | day.ai | Not rated | Reading Slack too | [$60/agent/month with a pipeline, billed annually](https://day.ai/pricing)
+Lightfield | lightfield.com | Not rated | Slack captured with email | [Custom pricing, billed annually](https://lightfield.com/pricing)
+Clarify | clarify.ai | Not rated | Free call recorder, unlimited seats | [$40/month for the workspace, billed annually](https://www.clarify.ai/pricing)
+Coffee | coffee.ai | Not rated | Adding data entry to Salesforce or HubSpot | [$50/user/month](https://coffee.ai/pricing)
+Affinity | affinity.co | Not rated | Investment firms | [$2,000/user/year billed annually](https://www.affinity.co/pricing)
+```
+
+Here are eight of those prices next to each other:
 
 ![Bar chart of the lowest paid seat a month: HubSpot from $20, Copper $23, folk $24, Salesforce $25, Salesflare $29, Omniscient $39, Attio $40 with the first user and Coffee $50](starting-prices.svg "Lowest paid seat for eight of the 13 CRMs")
 
-### Which CRM should you start with?
-
-It depends on what you want the CRM to fill in. Follow the question below to get to a shortlist:
+And this will help if you already know what you want filled in:
 
 ```tree
 # Which CRM with automatic data entry fits you
@@ -91,19 +92,25 @@ What should it fill in for you?
     A venture or private equity firm: Affinity
 ```
 
+Okay, let's go through them.
+
 ### 1. Omniscient
 
-Omniscient is an agentic CRM for the whole sales motion, and it takes most of the typing out of keeping records. It fills them in from three places: Gmail or Outlook, your calendar, and calls on Zoom, Google Meet and Teams. It writes contacts, company details and activity on every plan, from $39 a seat. Call notes, suggested deal updates and fields filled by rules come with Pro, at $139.
+- **Best for:** Getting as much as possible filled in without typing
+- **Pricing:** Starts at [$39 per seat a month](/pricing/), billed yearly. Call notes start at $139
+- **What I like:** You can see where every fact came from
 
-**Facts with their source.** On a customer's record, Otto, the built-in agent, writes a short brief and lists what it found. In the example below, it picked up a next step, a deadline and an open question, and you can read the customer's own words under each.
+Omniscient fills itself in from your inbox, your calendar, and your calls. When someone new emails you, they get added with their company. Your meetings land on the right deal. And on Pro, you get call notes from Zoom, Google Meet, and Teams.
+
+What I really like is that you don't have to blindly trust it. Each fact on a customer's page has the customer's own words under it:
 
 ![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Nobody typed any of this. Each fact shows where it came from.")
 
-**Custom fields.** You can add your own fields next to the standard ones. In the list below, Relationship, Health, ARR and Plan are all custom:
+It works with your own fields too. These are the ones on a company, and Relationship, Health, ARR, and Plan were all added by hand:
 
 ![The fields on the Companies object in Omniscient, some standard and some custom, such as Relationship, Health, ARR and Plan](/assets/blog/product/data-model.webp "Standard and custom fields on a company")
 
-On Pro, Otto can fill these fields from a conversation too. For example, if you add a field called Competitor and a buyer names another vendor in an email, Otto suggests a value for it, and your rep accepts it with one click:
+On Pro, Otto (the built-in AI agent) can suggest values for those. If a buyer mentions another tool they're looking at, he picks it up, and you accept it with one click:
 
 ```graphic
 kind: quote
@@ -114,38 +121,42 @@ set: Competitor | - | Pipedrive
 set: Next step | - | Send a comparison by Thursday
 ```
 
-**Records that stay correct.** New people and companies are matched by email and website, so the same one usually isn't added twice. Omniscient fills in company details such as industry and size, tells you when a contact changes jobs and keeps the history of every field, so you can see what it used to say.
+Here are Omniscient's main features:
 
-Because the records fill themselves in, Otto has more to work with. It finds new leads on every plan, and on Pro it can answer questions about any account and draft follow-ups after calls, all from Omniscience, one shared memory of every customer conversation.
+- **[Email sync](/product/email-sync/):** works with Gmail and Outlook, and goes back up to a year
+- **New contacts:** people who email you get added, and you decide who's kept out
+- **Calendar sync:** your meetings get saved to the right person and deal by themselves
+- **[Clean data](/product/clean-data/):** merges duplicates, fills in missing details, and lets you undo changes
+- **[Custom objects and fields](/product/data-model/):** track whatever your business needs, not just contacts and deals
+- **[Chrome extension](/product/chrome-extension/):** save people from LinkedIn and Sales Navigator
+- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
+- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
+- **Pipeline board:** drag deals from the first call to won
+- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **[Call notes and meeting briefs](/product/meetings/):** from Zoom, Google Meet, and Teams, on Pro
+- **[Ask Otto](/product/ask-ai/) and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
+- **[Skills](/product/skills/):** teach Otto how your team does a job, on Pro
+- **Sales forecast:** see what's likely to close, on Pro
+
+Here are some things I like about Omniscient:
+
+- Every fact comes with a quote
+- Nothing changes on your deal until you say so
+- It fills in your own fields, not just the standard ones
+- You're not counting AI credits
+
+Here are some cons:
+
+- Call notes and deal updates are only on Pro, which is $695 a month for five people
+- You'll still type a note after a phone call or an in-person visit
+- HubSpot, Clarify, and Day AI all do call notes for less
+
+Overall, if you want contacts, emails, calls, and deals all taken care of, this is the one I'd pick. If you only need call notes, save your money and look at Clarify.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-with-automatic-data-entry&start=crm
 ```
-
-**Pros:**
-
-- [Files Gmail, Outlook and calendar activity on the right record](/product/email-sync/)
-- [Writes notes from Zoom, Google Meet and Teams calls, on Pro](/product/meetings/)
-- [Suggests values for your own custom fields, on Pro](/product/data-model/)
-- [Merges duplicates and fills in company details](/product/clean-data/)
-- [Tells you when a contact changes jobs](/product/clean-data/)
-- [Saves people from LinkedIn with their work email](/product/chrome-extension/)
-- [Shows the quote behind each fact in its answers, on Pro](/product/ask-ai/)
-- [Uses skills to keep every rep's work consistent, on Pro](/product/skills/)
-- [Has no AI credits to count](/pricing/)
-
-**Cons:**
-
-- It takes notes from Zoom, Google Meet and Teams, so reps still type a note after a phone call or a visit
-- Call notes and deal updates start on Pro at $139, which is $695 a month for five reps on yearly billing. HubSpot, Clarify and Day AI cover call notes for less
-
-**Pricing:**
-
-- Email: [$39/seat/month billed annually](/pricing/)
-- Multichannel: $79/seat/month billed annually
-- Pro: $139/seat/month billed annually
-- Enterprise: Custom pricing
-- 14-day free trial of Pro, no card needed
 
 ### 2. HubSpot
 
@@ -153,38 +164,48 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 4.5 | Capterra | https://www.capterra.com/p/152373/HubSpot-CRM/reviews/
 ```
 
-HubSpot is a CRM platform for marketing and sales that logs email automatically, even on the free plan. You connect your work inbox, and every email with an existing contact goes on their record. You can use a never log list to keep private addresses out.
+- **Best for:** Logging emails for free
+- **Pricing:** Free for two users, then from $20 per seat a month
+- **What I like:** Email logging is on the free plan
 
-Once emails and calls are logged, a manager can count them without asking anyone. The report below shows emails sent and calls made:
+Connect your inbox and HubSpot logs every email with your existing contacts. You can also give it a list of addresses to ignore, so your accountant stays out of it.
+
+Then you can see how much everyone's doing without asking:
 
 ![A HubSpot completed activities report in the Sales analytics suite, with a horizontal bar chart of emails sent to contacts and calls](/assets/blog/hubspot-crm-review/hubspot-reports.webp "Logged emails and calls in a report. Image: HubSpot Knowledge Base")
 
-Automatic logging only covers contacts that already exist. When someone writes to you for the first time, HubSpot doesn't create the contact by default. A rep adds them by hand, or you turn on a beta setting that creates contacts from email.
+But notice the word "existing" up there. When someone writes to you for the first time, HubSpot doesn't add them unless you turn on that setting. Do that on day one, or you'll be adding people by hand and wondering why.
 
-Call notes come from the Notetaker on Sales Hub Starter, which costs from $100 a month for five reps.
+Here are HubSpot's main features:
 
-HubSpot works well when your website forms already bring contacts in. If most of your contacts come from email, you can add Coffee on top of HubSpot to create them for you.
+- **Automatic email logging:** for contacts you already have, on every plan
+- **Notetaker:** call notes from Zoom, Google Meet, and Teams, from Starter
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Reporting dashboard:** one place for your sales, marketing, and support numbers
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Email tracking:** get a notification when someone opens your email
+- **Email templates:** save your best emails and share them with your team
+- **Meeting links:** let people book a time on your calendar
+- **App marketplace:** connects to over 2,000 apps
+- **Mobile app:** for iPhone and Android
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forecasting:** also on Professional
 
-**Pros:**
+Here are some things I like about HubSpot:
 
-- Email with existing contacts is logged by default
-- A never log list covers addresses and domains
-- Sales Hub Starter includes the Notetaker
-- Marketing and sales share one record
-- The CRM is free for up to 2 users
+- You can start without paying
+- Call notes come with Starter, so about $100 a month for five people
+- Website forms create contacts for you
 
-**Cons:**
+Here are some cons:
 
-- Creating contacts from email is a beta setting, so on a standard setup reps type in every first-time sender
-- Sequences start on Professional, so five reps pay at least $1,950 in month one, $1,500 of it for onboarding
-- Seats can't be removed until your renewal date, so you may pay all year for a rep who leaves in March
+- New senders don't become contacts by default
+- Professional has a $1,500 onboarding fee on top of the seats
+- From April 2027, Starter gets 5 transcribed meetings per seat a month, so heavy callers will run out
 
-**Pricing:**
-
-- Free: $0/month for up to 2 users
-- Starter: [from $20/seat/month](https://www.hubspot.com/pricing/sales), with lower prices for new customers
-- Professional: $90 to $100/seat/month by how you pay, plus $1,500 one-time onboarding
-- Enterprise: from $150/seat/month, plus $3,500 one-time onboarding
+Overall, it's a great pick if your contacts mostly come from your website. If they come from your inbox, keep reading.
 
 ### 3. Salesforce
 
@@ -192,68 +213,81 @@ HubSpot works well when your website forms already bring contacts in. If most of
 4.4 | Capterra | https://www.capterra.com/p/61368/Salesforce/reviews/
 ```
 
-Salesforce is an enterprise CRM where even the cheapest paid plan does some of the data entry. Starter Suite uses AI to sync emails, events and contacts into the CRM, and it costs $125 a month for five reps.
+- **Best for:** Companies that need Salesforce anyway
+- **Pricing:** Starts at $25 per user a month
+- **What I like:** The cheapest plan already syncs your emails, events, and contacts
 
-Starter Suite doesn't capture what people say on calls. For that, you need conversation intelligence, which starts on Core at $195 a user. The same five reps would then pay $975 a month, billed annually, while Attio's call intelligence costs them $416.
+Starter does more than I expected here. Your emails, events, and contacts get synced for $25 a person.
 
-For this reason, we wouldn't choose Salesforce for automatic data entry alone. It makes sense if you need a CRM with a lot of room to grow and you have an admin who can shape it.
+Calls are a different story. To capture what's said on them, you need Core, and that's $195. So five reps go from $125 to $975 a month. Ouch.
 
-**Pros:**
+Here are Salesforce's main features:
 
-- AI syncs emails, events and contacts
-- Editions range from a Free Suite to Max
-- Agentforce agents are available for Core and higher
-- Account updates are available inside Slack and Teams
-- There's a Free Suite and a 30-day trial
+- **Automatic sync:** emails, events, and contacts, on Starter
+- **Gmail and Outlook integration:** on every plan
+- **Deal scoring and call insights:** from Core, at $195 a user
+- **Mobile app:** from Starter
+- **Flow Builder:** for automations, with 5 flows on Pro Suite
+- **Sales, service, marketing, and commerce:** all in one app on Starter
+- **Slack:** included with Starter at no extra cost
+- **Quotes and forecasting:** from Pro Suite
+- **API access:** a paid extra on Pro Suite
+- **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
 
-**Cons:**
+Here are some things I like about Salesforce:
 
-- Conversation intelligence starts on Core at $195, so Starter and Pro Suite users write their own call notes
-- Starter Suite has no Flow Builder, so fields that could change by rule are changed by hand
-- Setup works best with an admin or partner, which adds to the price
+- Email and calendar sync is on Starter
+- It can grow with you for as long as you want
+- There's a 30-day trial
 
-**Pricing:**
+Here are some cons:
 
-- Free Suite: [$0/user/month](https://www.salesforce.com/sales/pricing/)
-- Starter Suite: $25/user/month billed monthly or annually
-- Pro Suite: $100/user/month billed annually
-- Core: $195/user/month billed annually, with Advanced at $395 and Max at $550
+- Call insights start on Core
+- Starter can't build automations, so some fields will always be changed by hand
+- It works best when someone on your team runs it
+
+Overall, don't buy Salesforce just for the data entry. But if you already need it, Starter covers the basics.
 
 ### 4. Attio
 
-Attio is a CRM that fills in company details and activity on every plan, including Free. It does this in two ways:
+- **Best for:** Company details that fill themselves in
+- **Pricing:** Free for three seats, then $40 a month for the first seat and $35 for each extra one
+- **What I like:** Enrichment works on the free plan
 
-- **Enrichment:** when you add a company, details such as headcount and funding are filled in.
-- **Sync:** people and activity come from your inbox and calendar.
+Attio does two things here. It pulls people and activity from your inbox and calendar, and it looks up company details by itself.
 
-You can see both in the table below. The descriptions come from enrichment, and the "First email" and "Last calendar" columns come from sync:
+You can see both in this table. The descriptions were looked up, and the "First email" and "Last calendar" dates came from someone's inbox:
 
 ![An Attio Companies table with description, first email interaction, last calendar interaction and estimated ARR columns, and a menu of interaction attributes such as connection strength](/assets/blog/attio-review/attio-interactions.webp "Enrichment and sync side by side. Image: Attio help center")
 
-Calls need a higher plan. Call intelligence, which records and analyzes meetings, starts on Pro. That's $416 a month for five reps on yearly billing, compared with $180 on Plus. If call notes are your main problem, try Clarify first, because it records and summarizes calls on its free plan.
+It adds people you've emailed or met, but not the ones you never answered. So the cold pitches in your inbox mostly stay out. That's a smart detail.
 
-Attio also expects you to set up the records and fields yourself. It suits teams that enjoy this work, and it can be tiring if you'd rather have everything decided for you.
+Here are Attio's main features:
 
-**Pros:**
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **Call intelligence:** recording and notes for your calls, from Pro
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **MCP:** connect Claude or ChatGPT to your workspace, on every plan
+- **Sequences:** automated outreach, from Pro
+- **Custom objects:** from Pro
+- **SSO and audit logs:** an add-on for Pro, and included with Ultra
 
-- Every plan syncs email and calendar
-- Enrichment is automatic, even on Free
-- Pro includes Call Intelligence, which records and analyzes meetings
-- Pro also has custom objects and fields
-- The free plan covers up to 3 users
+Here are some things I like about Attio:
 
-**Cons:**
+- Three people can use it for free
+- It skips the people you never wrote back to
+- Company details stay up to date by themselves
 
-- Call notes and custom objects both start on Pro, which adds $236 a month for five reps
-- On Free, teammates see only the subject line of a synced email, so they can't read what was said
-- AI features use monthly credits, and 5,000 more cost from $70 a month
+Here are some cons:
 
-**Pricing:**
+- Call recording is on Pro. For five people, that's $416 a month instead of $180
+- On Free, your team only sees subject lines
+- You have to set up your own fields and records
 
-- Free: [$0/month for up to 3 users](https://attio.com/pricing)
-- Plus: $40/month for the workspace and first user, then $35/user/month billed annually or $50, then $44/user/month billed monthly
-- Pro: $100/month for the workspace and first user, then $79/user/month billed annually or $125, then $99/user/month billed monthly
-- Ultra: $1,000/month with 5 users, then $189/user/month billed annually
+Overall, it's really good for contacts and companies. For call notes on a budget, look elsewhere.
 
 ### 5. Pipedrive
 
@@ -261,34 +295,46 @@ Attio also expects you to set up the records and fields yourself. It suits teams
 4.5 | Capterra | https://www.capterra.com/p/132666/Pipedrive/reviews/
 ```
 
-Pipedrive is a sales CRM built around a visual pipeline, where reps approve each AI update before it's saved. Nova, its meeting intelligence, records and transcribes calls on every plan and drafts the CRM updates. For example, if the close date moved to next month, the rep reads the change and approves it in one click.
+- **Best for:** Checking every update before it's saved
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
+- **What I like:** You see the old value and the new one side by side
 
-Email depends on your plan. Two-way sync starts on Growth, with one account per user. Synced email shows up in a Sales Inbox, with labels and filters to sort conversations:
+Some people don't want AI touching their pipeline. Fair enough. With Pipedrive, Nova records the call and drafts the update, and then you approve it, edit it, or skip it.
+
+Nova's desktop app can pick up phone calls and in-person meetings as well, which most tools here can't do.
+
+Email depends on your plan. From Growth, your messages show up in the Sales Inbox:
 
 ![The Pipedrive Sales Inbox with folders for Inbox, Drafts, Outbox, Sent and Archive, and a list of email conversations with labels and filters](/assets/blog/pipedrive-review/pipedrive-inbox.webp "Synced email in the Sales Inbox. Image: Pipedrive help center")
 
-On Lite, reps log emails by hand. On any plan, they still need to write notes for visits and for calls Nova didn't hear.
+Here are Pipedrive's main features:
 
-Pipedrive is a good choice if you want to check every update. If you'd rather have deals move along without approval, look at Clarify.
+- **Nova call notes:** records and transcribes your calls, then drafts the CRM updates, on every plan
+- **Email sync:** from Growth, with one account a user
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Unlimited contacts:** no cap on any plan
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Forecast view:** your expected revenue by stage, from Growth
+- **AI email writing:** from Premium
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-**Pros:**
+Here are some things I like about Pipedrive:
 
-- Email syncs both ways from Growth
-- Nova records and transcribes calls
-- Each CRM update takes one click to approve
-- The pipeline is visual and organized by deal stage
-- The 14-day free trial needs no credit card
+- You stay in control of your deals
+- Nova comes with every plan
+- It works for in-person meetings too
 
-**Cons:**
+Here are some cons:
 
-- Email sync starts on Growth, so Lite users log every email themselves
-- Growth syncs 1 email account a user, so a rep who also answers a shared sales inbox needs Premium
-- Every update needs approval, and those can pile up for reps who are on calls all day
+- Lite has no email sync, so you'd log those yourself
+- Growth syncs one account per person, which is a pain if you also answer a shared inbox
+- If you're on calls all day, the approvals pile up
 
-**Pricing:**
-
-- Free trial: 14 days, no credit card
-- Plans: [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
+Overall, it's a good middle ground if you like AI but don't quite trust it yet.
 
 ### 6. Salesflare
 
@@ -296,33 +342,42 @@ Pipedrive is a good choice if you want to check every update. If you'd rather ha
 4.7 | Capterra | https://www.capterra.com/p/149522/Salesflare/reviews/
 ```
 
-Salesflare is a CRM that builds contact records from your emails. It reads the name, job title and phone number in a buyer's email signature and adds them to the contact. Then it fills in more from the company's website and social profiles. Meetings and phone calls go on the timeline too.
+- **Best for:** Contacts that arrive already filled in
+- **Pricing:** Starts at $29 per user a month
+- **What I like:** It reads email signatures (seriously, so useful)
 
-All of this comes with every plan. Growth costs $145 a month for five reps on yearly billing.
+This is the one to look at if contacts are your main headache. Someone emails you, and Salesflare takes their name, job title, and phone number out of the signature. Then it fills in the rest from their website and social profiles.
 
-Reps have two things left to do: confirm the details Salesflare won't save alone, and add a note from the phone app after a visit.
+Meetings and phone calls go on the timeline too. And you get all of this on the cheapest plan.
 
-Copper does a similar job, but only for teams on Google. Salesflare has a sidebar for Gmail, Outlook and LinkedIn, so it's the safer choice if your team uses a mix.
+What's left for you? Confirming the details it isn't sure about, and adding a note after a visit.
 
-**Pros:**
+Here are Salesflare's main features:
 
-- Contacts are filled in from email signatures
-- Meetings and calls are logged for you
-- The sidebar works in Gmail, Outlook and LinkedIn
-- Email campaigns are built in
-- The 30-day free trial needs no credit card
+- **Automatic contact details:** pulled from emails, signatures, and social profiles, on every plan
+- **Sidebar:** works inside Gmail, Outlook, and LinkedIn, on every plan
+- **Relationship view:** see who on your team knows whom
+- **Mobile apps:** for iPhone and Android
+- **Email campaigns:** personalized emails to a list, on every plan
+- **No hidden limits:** on contacts, custom fields, or pipelines
+- **Multi-step email workflows:** automatic follow-ups, from Pro
+- **User permissions:** choose who can see, edit, or delete things, from Pro
+- **Custom dashboards and reports:** from Pro
+- **Lead credits:** 5 on Growth and 100 on Pro, for finding new people
 
-**Cons:**
+Here are some things I like about Salesflare:
 
-- Some captured data needs your confirmation, so contacts stay incomplete until a rep checks them
-- Custom reports start on Pro, which costs $100 more a month for a team of five
-- Growth includes 5 lead credits, so finding new companies costs extra, from $39 a month
+- You don't pay extra for the automatic part
+- It works with Gmail and Outlook
+- The sidebar works on LinkedIn too
 
-**Pricing:**
+Here are some cons:
 
-- Growth: [$29/user/month billed annually](https://salesflare.com/pricing) or $39/user/month billed monthly
-- Pro: $49/user/month billed annually or $64/user/month billed monthly
-- Enterprise: $99/user/month billed annually or $124/user/month billed monthly, minimum 5 users
+- Some details wait for you to confirm them
+- Custom reports are on Pro, at $49
+- There are only 5 lead credits on Growth
+
+Overall, it's probably the best value on this list for a small B2B team.
 
 ### 7. Copper
 
@@ -330,35 +385,47 @@ Copper does a similar job, but only for teams on Google. Salesflare has a sideba
 4.4 | Capterra | https://www.capterra.com/p/141642/Copper/reviews/
 ```
 
-Copper is a CRM for Google Workspace that runs inside Gmail and Google Calendar. When you email a new lead and book a demo, Copper creates the contact, adds details through enrichment, and logs the emails and the meeting. Contact capture and enrichment come with every plan.
+- **Best for:** Teams on Google Workspace
+- **Pricing:** Starts at $23 per seat a month
+- **What I like:** You add someone without leaving the email
 
-You do all of this from a panel beside the email. In the screenshot below, the sender isn't in the CRM yet, but their website, LinkedIn and company details are already listed under the Add To Copper button:
+Copper sits next to your email in Gmail. When someone new writes to you, it has already looked up their website, LinkedIn, and company. You just click the button:
 
 ![An email open in Gmail with the Copper Chrome extension panel on the right, showing an Add To Copper button and the sender's address, website, LinkedIn and company details](/assets/blog/copper-crm-review/copper-gmail.webp "A new sender in Gmail, ready to add to Copper. Image: Copper help center")
 
-Deal tracking is more limited on the lowest plan. Basic pipelines have no Won or Lost and no totals by stage, so you'd have to add up your open deals somewhere else. Sales tracking starts on Professional, at $295 a month for five reps on yearly billing. In folk, deals start on Premium, which costs $240 for the same team.
+After that, their emails and meetings get logged for you.
 
-We'd recommend Copper for service businesses on Google Workspace. If you use Outlook, go with Salesflare.
+Just be careful with Basic. It fills in contacts nicely, but it can't track won and lost deals, so you'd be adding up your pipeline somewhere else.
 
-**Pros:**
+Here are Copper's main features:
 
-- It works inside Gmail and Google Calendar
-- Emails and meetings are logged as you work
-- Every plan includes contact enrichment
-- You can add LinkedIn contacts in one click
-- The 14-day free trial needs no credit card
+- **Contact suggestions and enrichment:** new people show up with their details, on every plan
+- **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
+- **Google Contacts and Drive sync:** people and files stay connected, on every plan
+- **Task automation:** creates your to-dos for you, on every plan
+- **LinkedIn:** add someone as a contact in one click, on every plan
+- **Pipelines:** basic ones on every plan, with won and lost tracking from Professional
+- **Email templates:** on every plan
+- **Mobile apps:** on every plan
+- **Workflow automation:** from Professional
+- **Bulk email and open tracking:** from Professional
+- **Reports:** activity and pipeline reports from Professional, and custom ones on Business
+- **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
+- **Email series:** automated follow-ups, on Business
 
-**Cons:**
+Here are some things I like about Copper:
 
-- Basic has no sales tracking, so contacts fill in automatically but deal values are still added up by hand
-- Basic holds 2,500 contacts, and you'll reach that sooner when the CRM adds people for you
-- Workflow automation starts on Professional at $59, so Basic users handle each next step themselves
+- It feels like it's part of Gmail
+- Contacts are filled in, even on Basic
+- Your calendar is covered as well
 
-**Pricing:**
+Here are some cons:
 
-- Basic: [$23/seat/month billed annually](https://www.copper.com/pricing) or $29/seat/month billed monthly
-- Professional: $59/seat/month billed annually or $69/seat/month billed monthly
-- Business: $99/seat/month billed annually or $134/seat/month billed monthly
+- You need Professional, at $59, to track your sales properly
+- Basic holds 2,500 contacts, and you'll get there faster when the CRM adds them for you
+- It's for Google only
+
+Overall, if you're on Google and mostly want contacts and emails handled, it's a great fit.
 
 ### 8. folk
 
@@ -366,255 +433,258 @@ We'd recommend Copper for service businesses on Google Workspace. If you use Out
 4.5 | Capterra | https://www.capterra.com/p/251534/folk/reviews/
 ```
 
-folk is a CRM that syncs WhatsApp chats alongside email and calendar, so conversations on your phone end up in the CRM too. This makes it a good match if your buyers prefer WhatsApp to email. The screenshot below shows how a chat looks on a contact, message by message:
+- **Best for:** People who talk to customers on WhatsApp
+- **Pricing:** Starts at $24 per user a month
+- **What I like:** WhatsApp chats end up in the CRM
+
+A lot of deals happen on WhatsApp now, and most CRMs just pretend they don't. folk saves the whole chat on the contact:
 
 ![folk's Past interactions panel showing a synced WhatsApp conversation with Maria Acosta, message by message with times](/assets/blog/folk-crm-review/folk-whatsapp.webp "A WhatsApp chat on a contact, with nothing typed in. Image: folk help center")
 
-Agents update the contact after each interaction, and magic fields (folk's AI fields) fill in details you choose, such as team size. The mobile app also records calls and writes a summary, on every plan.
+It also has AI fields that fill in whatever you ask for, and its phone app records calls and writes the summary.
 
-Standard has one limit to know about. Each person can sync only one account, and WhatsApp counts as one. If you connect your email, you still have to type up your WhatsApp chats. Premium allows five.
+There's one annoying limit. Standard only syncs one account per person, and WhatsApp counts as one. So it's either your email or your WhatsApp. You need Premium for both.
 
-**Pros:**
+Here are folk's main features:
 
-- Email, calendar and WhatsApp are synced
-- Agents update contacts after each interaction
-- Standard has 2,000 magic fields a month
-- Follow-up and recap assistants are on every plan
-- The 14-day free trial needs no credit card
+- **AI fields:** fill in details you choose, like team size
+- **Email, calendar, and WhatsApp sync:** on every plan
+- **Call recording:** from the mobile app, with a transcript and summary, on every plan
+- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
+- **Unlimited contacts:** on every plan
+- **Pipeline views:** a board of your contacts, on every plan
+- **MCP:** search and update folk from Claude or ChatGPT, on every plan
+- **Email sequences:** automated follow-ups, from Premium
+- **Deals and custom objects:** from Premium
+- **Dashboards:** from Premium
+- **API, Zapier, and Make:** from Premium
 
-**Cons:**
+Here are some things I like about folk:
 
-- Standard syncs 1 account per person, so reps choose between email and WhatsApp or pay for Premium
-- Deals start on Premium at $48, which takes five reps from $120 to $240 a month
-- Standard shows the last 30 interactions with a contact, so older captured messages are hidden
+- It saves chats that would otherwise stay on your phone
+- Call recording is on every plan
+- The follow-up assistant comes with every plan too
 
-**Pricing:**
+Here are some cons:
 
-- Standard: [$24/user/month billed annually](https://www.folk.app/pricing)
-- Premium: $48/user/month billed annually
-- Enterprise: from $80/user/month billed annually
+- One synced account per person on Standard
+- Deals start on Premium, at $48
+- Standard hides everything older than the last 30 interactions
+
+Overall, if WhatsApp is where your customers are, get folk. And get Premium.
 
 ### 9. Day AI
 
-Day AI is an AI-native CRM that captures Slack as well as email, calendar and meetings, and combines all four into one customer memory. This is useful because a lot of customer information gets shared in Slack and never makes it to the CRM. It also records and writes up meetings on every tier.
+- **Best for:** Teams that do everything in Slack
+- **Pricing:** $60 per agent a month for one that can run your pipeline, billed yearly
+- **What I like:** It reads Slack too
 
-Day AI charges per agent instead of per person. For five reps, you could set it up in two ways:
+Think about how much customer info gets dropped in a Slack channel and never makes it to the CRM. Day AI picks that up, along with your email, calendar, and meetings.
 
-- **One Professional agent:** $60 a month. The other four join free, and their conversations are captured too. They'd keep their own deals up to date by hand, because pipeline management comes with a Professional agent.
-- **Five Professional agents:** $300 a month.
+You pay per agent and not per person. So with one Professional agent for $60 a month, the rest of your team joins for free, and their conversations get saved too.
 
-Every agent run is listed in an audit trail, so you can check what was entered. Lightfield also reads Slack, but you need a sales call to get its price.
+Here are Day AI's main features:
 
-**Pros:**
+- **Free teammates:** their meetings and emails still get captured, once you have a Professional agent
+- **Pipeline management:** the agent looks after your deals, from Professional
+- **Flat price per agent:** no seat fees and no usage fees
+- **Automated skill slots:** 2 on Turbo, 5 on Professional, and 10 on Executive and Super
+- **Campaign sequences:** drafts and sends them, from Professional
+- **Campaigns from your own lists:** from Executive
+- **Contact identification:** finds the right people at a target account, from Executive
+- **Prospecting:** finds brand-new companies, on Super
 
-- Customer Memory covers email, meetings and Slack
-- Meetings are recorded and written up on every tier
-- Every agent run has an audit trail
-- Teammates join free with a Professional agent
-- The price per agent is flat, with no usage fees
+Here are some things I like about Day AI:
 
-**Cons:**
+- Free teammates still get their emails and meetings captured
+- It writes up your meetings
+- There's a log of everything the agent did
 
-- Free seats need a paid Professional agent, so you can't start at $0
-- Prices are for a year paid upfront, so five Professional agents cost $3,600 at the start
-- Contact identification starts on Executive at $200, so on lower tiers reps look up the right person themselves
+Here are some cons:
 
-**Pricing:**
+- You pay for a year upfront
+- Pipeline management starts on Professional. If five reps each want an agent for their own deals, that's $300 a month
+- You'll need Executive, at $200, for it to find the right person at a company
 
-- Free: [$0/month](https://day.ai/pricing) for teammates, once the workspace has a Professional agent or higher
-- Turbo: $24/agent/month billed annually
-- Professional: $60/agent/month billed annually, with Executive at $200/agent/month
-- Super: $800/agent/month, annual plans only
+Overall, it's a smart deal for a small team that lives in Slack.
 
 ### 10. Lightfield
 
-Lightfield is an AI CRM with a built-in call recorder, where the data it captures depends on the type of seat:
+- **Best for:** Funded teams that want a CRM and a call recorder in one
+- **Pricing:** [Custom](https://lightfield.com/pricing), through a sales call
+- **What I like:** You can ask questions across every conversation
 
-- **Capture seat:** The person's email, meetings and Slack flow into the CRM. Calls are recorded and transcribed, and records get suggested updates to review.
-- **Viewer seat:** The person can read everything and ask questions, but nothing from their own inbox is captured.
-
-On either seat, you can ask about what was captured. In the example below, someone asks what the accounts lost last quarter had in common:
+Lightfield saves your email, meetings, and Slack, records your calls, and suggests updates. Then you can ask about all of it at once. Like what your lost deals had in common:
 
 ![The Ask Lightfield chat answering what the accounts lost last quarter had in common, with a short summary of the shared blocker and the open deals it affects](/assets/blog/lightfield-crm-review/lightfield-ask.webp "An answer built from captured conversations. Image: lightfield.com")
 
-This means five reps who all talk to buyers need five capture seats. Ask how many are included in Growth, because each extra one costs $200 a month, billed annually.
+The seats are the part to understand. A capture seat saves someone's conversations. A viewer seat only lets them read. So if five reps talk to customers, you need five capture seats. Ask how many you get, because an extra one is $200 a month.
 
-Lightfield is a good option for a funded team that would otherwise buy a CRM and a call recorder separately. If you only need call notes, HubSpot includes a notetaker on Starter from $20 a seat.
+Here are Lightfield's main features:
 
-**Pros:**
+- **Email and Slack capture:** for everyone with a capture seat
+- **Meeting recording:** with suggested updates to your records
+- **Chat:** ask questions about your records, even with a viewer seat
+- **Enrichment:** fills in missing details, on Growth
+- **Email and LinkedIn sequences:** on Growth
+- **Prospecting and list building:** on Growth
+- **Shared credits:** pooled across the team, with a hard cap if you want one
+- **Two-way CRM sync and custom integrations:** on Enterprise
+- **Custom roles and audit logs:** on Enterprise
 
-- Records update from every interaction
-- Meetings are recorded and transcribed
-- Email, calendar and Slack are synced
-- Teammates who only read can use viewer seats
-- Growth includes email and LinkedIn sequences
+Here are some things I like about Lightfield:
 
-**Cons:**
+- It creates accounts, contacts, and deals from your conversations
+- Slack is covered
+- People who only read don't need the pricey seat
 
-- Growth and Enterprise are sold through sales, so you can't compare the cost until you've had a call
-- An extra capture seat costs $2,400 a year, so adding one more rep is a real expense
-- Growth is billed annually, so you commit to a year before you know how much typing it saves
+Here are some cons:
 
-**Pricing:**
+- You have to talk to sales to get a price
+- It's a yearly commitment before you know how much typing it saves
+- That $200 seat is a lot for one more rep
 
-- Growth: [Custom pricing](https://lightfield.com/pricing), billed annually, up to 20 seats
-- Enterprise: Custom pricing, billed annually, 21 seats or more
-- Extra capture seat: $200/month billed annually
+Overall, it's worth a call if you were about to buy a CRM and a recorder separately.
 
 ### 11. Clarify
 
-Clarify is an AI CRM that records your calls on every plan and doesn't charge for seats. After a call, AI writes the summary, updates the deal and fills in custom fields you've set up, such as "number of users" or "contract end date". Email and calendar sync covers the rest.
+- **Best for:** Free call notes and deal updates
+- **Pricing:** Free, then $40 a month for the whole workspace
+- **What I like:** It moves the deal for you
 
-The free plan is limited by credits. A summary uses 30 credits, so 1,000 credits cover about 33 calls a month, or six or seven each for five reps. Starter covers about 166. Once credits run out, calls are still recorded, but reps write their own notes.
+If you want to try this whole automatic thing without paying, start here. Clarify records your call, writes the summary, and updates the deal. On the free plan!
 
-This makes Clarify an easy way to try automatic data entry for free. For teams that are on calls all day, Day AI's flat price may work out better.
+A summary uses 30 credits and you get 1,000 a month, so that's about 33 calls. Starter gets you to about 166.
 
-**Pros:**
+It has phone and desktop apps as well, so you can record a meeting that happens in an actual room.
 
-- Free includes the call recorder and notetaker
-- Custom AI fields fill themselves in
-- Enrichment fills in missing data
-- Every plan has unlimited seats
-- The free plan has 1,000 credits a month
+Here are Clarify's main features:
 
-**Cons:**
+- **Call recorder:** on every plan, and recording doesn't use credits
+- **Automatic capture:** from Gmail or Outlook, your calendar, Google Meet, and Zoom
+- **Deal and meeting intelligence:** keeps your deals up to date from what was said
+- **Enrichment:** fills in contact details without using credits
+- **Meeting summaries:** 30 credits each
+- **Unlimited seats:** invite everyone, on every plan
+- **AI sales agent:** on every plan, including Free
+- **Email campaigns:** one at a time on Free
+- **LinkedIn integration:** from Starter
+- **Custom objects:** up to 2 on Starter
+- **Workflow automation:** from Growth
 
-- AI features pause when credits run out, so reps may have to take notes again in a busy month
-- The LinkedIn integration starts on Starter, so Free users copy details from profiles by hand
-- Workflow automation starts on Growth at $1,000 a month or more, so small teams set their own reminders and next steps
+Here are some things I like about Clarify:
 
-**Pricing:**
+- You get the good stuff for free
+- There's no limit on seats
+- It can record on-site meetings from your phone
 
-- Free: [$0/month](https://www.clarify.ai/pricing) with unlimited seats and 1,000 credits a month
-- Starter: $40/month for the workspace billed annually or $50/month billed monthly, with 5,000 credits a month
-- Growth: from $1,000/month billed annually
-- Enterprise: Custom pricing, contact sales
+Here are some cons:
+
+- The AI stops when your credits run out, and then you're typing again
+- LinkedIn starts on Starter
+- Automated workflows are on Growth, from $1,000 a month
+
+Overall, it's the best free option here, and it's not even close.
 
 ### 12. Coffee
 
-Coffee is an AI agent that works on top of Salesforce or HubSpot and does the data entry there. It suits teams that want automatic data entry but can't change their CRM. It can also run a CRM of its own.
+- **Best for:** Teams that can't leave Salesforce or HubSpot
+- **Pricing:** Starts at [$50 per user a month](https://coffee.ai/pricing)
+- **What I like:** You keep the CRM you have
 
-After a call, Coffee adds the people who joined, merges duplicates and writes up the notes. Changes to the deal come as suggestions, so a rep decides what to accept.
+Maybe you like the idea of all this, but switching CRMs isn't going to happen. Coffee is an AI agent that works on top of Salesforce or HubSpot and does the typing there.
 
-You pay for it on top of your CRM. Five reps on Grande cost $250 a month, and with HubSpot Starter underneath, the total is about $350. If you're free to switch, Salesflare covers contacts and CRM for $145. Grande comes with a trial, so use it to check that the plan has everything you need.
+After a call, it adds the people who joined, writes the notes, and suggests changes to the deal. You decide what to keep. It can also be a CRM on its own.
 
-**Pros:**
+You're paying twice, though. Five people on Coffee cost $250 a month, and that's on top of your CRM.
 
-- It works on top of Salesforce or HubSpot
-- Contacts and companies come from emails and meetings
-- Duplicates are merged as they appear
-- It writes meeting notes and drafts follow-ups
-- There's a 14-day free trial
+Here are Coffee's main features:
 
-**Cons:**
+- **Works on top of your CRM:** Salesforce or HubSpot
+- **New contacts and companies:** created from your emails and meetings
+- **Duplicates:** merged as they show up
+- **Meeting notes and follow-up drafts:** written after each call
+- **Deal suggestions:** you accept or skip each change
+- **Its own CRM:** if you'd rather not use a separate one
 
-- Grande is $50 a user, so five reps add $250 a month to what you already pay for your CRM
-- Venti costs $1,000 a month for the workspace, so on price alone it only makes sense above 20 people
-- It often runs next to a separate CRM, so when a value looks wrong, you have two tools to check
+Here are some things I like about Coffee:
 
-**Pricing:**
+- There's nothing to migrate
+- It fixes HubSpot's missing contacts
+- You can try it for 14 days
 
-- Grande: [$50/user/month](https://coffee.ai/pricing)
-- Venti: $1,000/month for the workspace
-- Trenta: $2,000/month for the workspace billed annually
+Here are some cons:
+
+- It costs more than a lot of full CRMs do
+- The next plan up is $1,000 a month for the workspace
+- When something looks off, you have two tools to check
+
+Overall, it makes sense if you're stuck with your CRM. If you're free to switch, Salesflare does contacts and the CRM for less.
 
 ### 13. Affinity
 
-Affinity is a CRM for venture capital and private equity firms. It records every email, meeting and calendar event across the firm, on every plan. It then scores how strong each relationship is, so a partner can see who should make an introduction.
+- **Best for:** Venture capital and private equity firms
+- **Pricing:** Starts at $2,000 per user a year
+- **What I like:** It knows who should make the introduction
 
-Meeting notes cost extra. Notetaker starts on Scale, so on Essential the deal team writes its own.
+Affinity isn't for normal sales teams. It's for investors, where a deal often comes down to who knows whom.
 
-Affinity isn't meant for a regular sales team, and the price reflects that. Five people would pay at least $10,000 a year, compared with $1,740 for Salesflare Growth. The difference pays for relationship scores and investor data, which a fund can use every day and most sales teams won't.
+It saves every email and meeting across the firm, then gives each relationship a score. So when you want to reach a founder, you can see which partner has the best shot.
 
-**Pros:**
+Here are Affinity's main features:
 
-- Email and calendar are captured across the firm
-- Each relationship gets a strength score
-- Scale includes a Notetaker for meetings
-- Advanced includes PitchBook, Dealroom and Crunchbase data
-- Each person controls what's shared
+- **Automatic email and calendar capture:** on every plan
+- **Relationship scoring:** shows who can make the warmest introduction, on every plan
+- **Notetaker and AI Chat:** from Scale
+- **Deal pipelines:** on every plan
+- **Onboarding and data import:** included on every plan
+- **Gmail, Outlook, and Chrome add-ins and the mobile app:** from Scale
+- **Workflow automations:** from Advanced
+- **Slack and Salesforce integrations:** from Advanced
+- **PitchBook data:** from Advanced, if you have your own PitchBook subscription
+- **Single sign-on:** on Enterprise
 
-**Cons:**
+Here are some things I like about Affinity:
 
-- Notetaker starts on Scale, which costs $300 more per user a year than Essential
-- Workflow automations start on Advanced at $2,700, so on lower plans deals are moved along by hand
-- PitchBook data needs your own PitchBook subscription, which is a separate bill
+- Capture is on every plan
+- The relationship scores are really clever
+- Setup and data import are included
 
-**Pricing:**
+Here are some cons:
 
-- Essential: [$2,000/user/year billed annually](https://www.affinity.co/pricing)
-- Scale: $2,300/user/year billed annually
-- Advanced: $2,700/user/year billed annually
-- Enterprise: Custom pricing, contact sales
+- Call notes start on Scale, at $2,300 a year
+- Automations start on Advanced, at $2,700
+- PitchBook data needs your own PitchBook subscription
 
-## Comparison of CRMs with automatic data entry
+Overall, it's great for a fund and way too much for anyone else.
 
-The table below summarizes all 13 tools:
+## What automatic data entry looks like in practice
 
-```tools
-Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
-HubSpot | hubspot.com | 4.5/5 | Email logged for existing contacts | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
-Salesforce | salesforce.com | 4.4/5 | AI sync of emails and events | [$25/user/month](https://www.salesforce.com/sales/pricing/)
-Attio | attio.com | Not rated | Enrichment on every plan | [$40/month with the first user, billed annually](https://attio.com/pricing)
-Pipedrive | pipedrive.com | 4.5/5 | Call updates you approve | [See pricing](https://www.pipedrive.com/en/pricing)
-Salesflare | salesflare.com | 4.7/5 | Contacts from email signatures | [$29/user/month billed annually](https://salesflare.com/pricing)
-Copper | copper.com | 4.4/5 | Capture inside Gmail | [$23/seat/month billed annually](https://www.copper.com/pricing)
-folk | folk.app | 4.5/5 | WhatsApp, email and calendar sync | [$24/user/month billed annually](https://www.folk.app/pricing)
-Day AI | day.ai | Not rated | Customer Memory for agents | [$60/month for the first agent, billed annually](https://day.ai/pricing)
-Lightfield | lightfield.com | Not rated | Slack captured with email | [Custom pricing, billed annually](https://lightfield.com/pricing)
-Clarify | clarify.ai | Not rated | Free call recorder, unlimited seats | [$40/month for the workspace, billed annually](https://www.clarify.ai/pricing)
-Coffee | coffee.ai | Not rated | Clean data in your current CRM | [$50/user/month](https://coffee.ai/pricing)
-Affinity | affinity.co | Not rated | Relationship strength scores | [$2,000/user/year billed annually](https://www.affinity.co/pricing)
-```
+Let's follow one deal through Omniscient, since that's the one I know best. The email part is on every plan, and the call part is on Pro.
 
-👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-with-automatic-data-entry&start=crm)**
-
-## How automatic data entry works in Omniscient
-
-This section follows one deal to show how the process works from start to finish. In the example, a buyer emails one of your reps to ask for a quote, then joins a Google Meet call.
-
-Omniscient reads both from the inbox, calendar and meeting notes you connect. Email and calendar sync are on every plan, and the call steps below are part of Pro. Everything goes into [Omniscience](/product/omniscience/), the shared memory that puts each email, meeting, call and note on the right company, person and deal.
-
-### The first email is filed
-
-The email is saved under the company and the person who wrote it. If it needs a reply, it moves to the top of the inbox. In the Emails table, the Last column shows whether you or the customer wrote last:
+**The first email comes in.** It gets saved under the person and their company. In this list, the last column tells you who wrote last, so you can see who's waiting:
 
 ![The Emails table in Omniscient showing the latest threads, whether the last message was sent or received, and the company each belongs to](/assets/blog/product/emails-list.webp "Each thread, with its company and who wrote last")
 
-### Private emails stay private
-
-Each person controls their own inbox privacy settings. In the team below, Marcus shares everything, while Priya only shares who she wrote to and when:
+**Private stuff stays private.** Everyone picks what the team can see from their inbox. Here, one person shares everything and the other only shares who and when:
 
 ![Omniscient's Mail and calendar settings with a connected inbox and two teammates ringed, one sharing everything and one sharing only who and when](/assets/blog/product/inbox-sharing.webp "Two teammates, two different settings")
 
-### The record is cleaned up
-
-If the company was already in the CRM under an old name, the two records merge with their full history. Emails and company details are filled in, and you can undo any of it.
-
-### The call becomes notes
-
-Otto writes notes, action items and key quotes from Zoom, Google Meet and Teams. The notes below, from a Google Meet call, end with a list of who promised to do what:
+**You have a call.** Otto writes the notes, with the next steps for each side at the bottom:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Call notes, with next steps for each side")
 
-### The deal gets a suggested update
-
-If the buyer asks for more seats on the call, Otto suggests the new amount with the buyer's words behind it. The suggestion waits in a Suggestions inbox until the rep accepts it. You can also accept it on the deal itself, as in the screenshot below, where a new close date and next step are waiting:
+**The deal gets updated.** The new close date and next step wait for you as suggestions. Click the check mark to accept them:
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two updates the rep can accept with one click each")
 
-### What the rep still types
+After that, everything's in one shared memory (we call it [Omniscience](/product/omniscience/)), and you can ask about it months later.
 
-Some conversations still need a note. If the rep visits the buyer in person the week after, they type a line or two, because there's no recording to read.
+And if you visit the customer in person? You type a line or two. No CRM is getting you out of that one completely.
 
-After that, anyone with a Pro seat can [ask Otto](/product/ask-ai/) about the account and get an answer with the quote and date behind each fact. You can see a full example of a call on the [Meetings page](/product/meetings/).
+## How to test it
 
-## How to test automatic data entry in a free trial
-
-Test each CRM with your own inbox instead of the vendor's demo data. A real inbox has buyers, newsletters, receipts and family in it, so you'll quickly see how well the CRM tells them apart.
-
-Run these checks in the first week:
+Don't use the vendor's demo data. It always looks perfect. Connect your own messy inbox and do this in the first week:
 
 ```steps
 1. Connect your busiest inbox: Choose one with plenty of newsletters and buyers, then count the new contacts the next morning.
@@ -625,52 +695,49 @@ Run these checks in the first week:
 6. Add a company by domain: Check which details are filled in and whether any of them look like guesses.
 ```
 
-If your team sells in person, add one more check. After a visit, open the CRM on your phone and time how long it takes to add a note. Reps will still do this by hand, so it needs to be quick.
+The newsletter one is my favorite. If your CRM thinks a weekly newsletter is a hot lead, you're going to have a bad time.
 
-You can run these checks for free with most of the CRMs in this guide, since they have a free plan or a free trial.
+Also, if you sell in person, open the app after a visit and see how long it takes to add a note. You'll be doing that a lot.
 
-## How to choose a CRM with automatic data entry
+## How to choose
 
-Start with what your reps dislike typing the most. For many teams, that's call notes. Then go through these five steps:
+Think about what you hate typing the most. For most teams, it's call notes. Here's what those cost for five people:
 
-1. **List what should be filled in.** Open five recent deals and mark every field that's blank or out of date. Those are the fields the CRM should take over.
-2. **Decide how changes are approved.** Pipedrive and Omniscient wait for you to accept each deal change, while Clarify moves deals itself. If this is new to your team, approvals usually feel safer.
-3. **Ask for proof.** You should be able to trace a value back to the email or call it came from.
-4. **Check how AI is priced.** HubSpot, Attio and Clarify run AI on monthly credits. Omniscient includes it in the seat price.
-5. **Test it on your own data.** Use the free trial checks above before you buy.
-
-Step 4 has a large effect on the bill. For five reps, call notes cost:
-
-- **Clarify Starter:** about $40 a month, for up to 166 summaries
-- **HubSpot Starter:** from $100 a month
+- **Clarify Starter:** $40 a month, for up to about 166 summaries
+- **HubSpot Starter:** from $100 a month, for 25 meetings from April
 - **Attio Pro:** $416 a month
 - **Omniscient Pro:** $695 a month
 
-All of these are on yearly billing, except HubSpot's. Omniscient Pro costs the most of the four. The price also covers suggested deal updates, meeting briefs, the forecast and 1,500 verified contacts a seat each month, so it makes sense if you want more than the notes.
+So yes, ours is the most expensive of the four. You also get suggested deal updates, meeting briefs, a forecast, and 1,500 verified contacts per seat each month. If you'd use those, it's worth it. If you wouldn't, it isn't.
 
-For more options, read our guides to the [best AI CRM](/blog/best-ai-crm/) and the [best CRM for founders](/blog/best-crm-for-founders/).
+Two more things to check:
 
-## Conclusion
+- **Who approves changes?** Pipedrive and Omniscient ask you first. Clarify just does it. I'd start with approvals until you trust it.
+- **Can you see the source?** When a field looks wrong, you want to find the email or call it came from.
 
-A CRM with automatic data entry saves your team hours of typing. It also gives you a forecast you can trust, because the forecast is based on what buyers actually wrote and said.
+## Which should you pick?
 
-Ideally, the same CRM also helps you sell. For teams that want one agentic CRM for the whole sales motion, [Omniscient](/) is the strongest option. It finds new customers and answers questions about any account, and it combines [email and call capture](/product/email-sync/), [one shared memory](/product/omniscience/) and [skills](/product/skills/) in one place.
+If you want everything filled in, from new leads to deal updates, go with [Omniscient](/). You can [try it free for 14 days](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-with-automatic-data-entry&start=crm).
 
-To find out if it works for you, connect your busiest inbox today and check the CRM tomorrow morning.
+If you only need contacts and emails, get Salesflare, or Copper if you're on Google. For free call notes, get Clarify. If you're staying on Salesforce or HubSpot, add Coffee. And if you're a fund, get Affinity.
+
+Then connect your busiest inbox and check the CRM the next morning. You'll know pretty quickly if it works.
+
+If you want more options, check out our lists of the [best AI CRMs](/blog/best-ai-crm/) and the [best CRMs for founders](/blog/best-crm-for-founders/).
 
 ```faq
 Q: What does automatic data entry mean in a CRM?
-A: Automatic data entry means the CRM fills in contacts, activity and deal fields by reading your email, calendar and calls, so your team doesn't copy details by hand. Records stay current as conversations happen. Visits and hallway chats still need a short note, because there's nothing for the CRM to read.
+A: The CRM fills in your contacts, activity and deals by reading your email, calendar and calls. You don't have to copy anything over. In-person chats still need a quick note, since there's nothing to read.
 Q: How does a CRM fill in records automatically?
-A: The CRM connects to Gmail or Outlook, your calendar and your meeting tools, then matches each email and call to the right company, person and deal. It can also create new contacts, write call notes from transcripts and enrich company details. The better ones show the source behind each value and don't overwrite what a person typed.
+A: It connects to Gmail or Outlook, your calendar and your meeting tools. Then it matches each email and call to the right person, company and deal. Many can also write call notes and look up company details.
 Q: How much time does automatic data entry save?
-A: It depends on how much your reps log today. If five reps each spend half an hour a day on it, that's 12.5 hours a week. You also get complete records, so managers forecast from real activity and new teammates can read the full history of an account.
+A: It depends on how much you type today. If five reps each spend half an hour a day on it, that's 12.5 hours a week.
 Q: What features should you look for?
-A: Look for email and calendar sync, rules for who becomes a contact, call notes from Zoom, Google Meet and Teams, enrichment and duplicate merging. The CRM should show the quote behind each filled value and wait for you before it changes a deal. Omniscient adds one shared memory that your team and agents can ask anything.
+A: Email and calendar sync, control over who becomes a contact, call notes, enrichment and duplicate merging. I'd also want to see the source behind each value, and approve changes to a deal before they're saved.
 Q: Which CRM is best if you need more than automatic data entry?
-A: We'd recommend Omniscient. It is an agentic CRM for the whole sales motion, with Otto finding leads, capturing every conversation and keeping deals current. If you're staying on Salesforce or HubSpot, consider Coffee. Venture capital and private equity firms may prefer Affinity.
+A: I'd go with Omniscient, our own CRM. It also finds leads, sends your outreach and answers questions about your customers. If you want to keep Salesforce or HubSpot, look at Coffee. If you run a fund, look at Affinity.
 ```
 
 ```cta
-Ready to use Omniscient? Get one agentic CRM for the whole sales motion, with Otto doing the data entry.
+Connect your busiest inbox today and see what's filled in tomorrow morning. Try it free for 14 days.
 ```

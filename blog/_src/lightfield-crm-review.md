@@ -6,40 +6,38 @@ meta_description: "Lightfield CRM review for 2027: how its self-updating records
 type: review
 topic: crm
 updated: 2026-12-26
-summary: "How Lightfield CRM keeps records up to date, what its plans and capture seats include, and what to ask on the sales call."
+summary: "How Lightfield keeps your records up to date, how capture seats and credits work, and what to ask before you sign for a year."
 ---
 
 # Lightfield CRM Review (2027): Is It a Good CRM?
 
-Lightfield CRM is an AI-native CRM that keeps itself up to date from your team's emails, meetings and Slack. For example, when a buyer says on a call that the budget is approved, Lightfield puts that on the deal for you. Its agents then use what they know to run outbound and flag deals at risk.
+Nobody likes updating a CRM. You finish a call, you've got another one in two minutes, and the notes never make it in.
 
-It's a good fit for funded sales teams that want to stop entering data by hand. The harder part is the price, because you only get it on a sales call, and extra seats that record calls cost $200 a month each.
+Lightfield is trying to get rid of that completely. It listens to your calls, reads your emails and Slack, and updates your records for you. It's a really nice idea, and some big investors agree.
 
-In this review, we explain what Lightfield does, how its seats and credits work, and which questions to ask before you sign.
+The problem is that you can't see the price without talking to sales. And one of the few numbers they do publish is $200 a month for an extra seat. So in this review, I'll go over what Lightfield does, how the seats work, and what I'd ask them before signing anything.
 
 ## Is Lightfield a good CRM?
 
-**Lightfield is a good CRM for funded sales teams that want records to fill themselves in from email, meetings and Slack, with agents for outbound and deal reviews in one place.** Founders and revenue teams get the most from it when they want to replace their CRM, call recorder, sequencer and enrichment tools, rather than connect them.
+**Yes, Lightfield is a good CRM for funded sales teams that want their records to update themselves, and that want to replace a few separate tools with one.**
 
-The main drawback is that you can't sign up and test it on your own. Both plans go through a sales call, and both are billed annually.
+I wouldn't pick it if you're two founders with a handful of leads. Both plans go through a sales call and are billed yearly, which is a lot to sign up for when you're still figuring out how you sell.
 
-If a published price and a free trial matter to you, you can compare Lightfield with Omniscient. Omniscient is an agentic CRM for the whole sales motion, with AI in every seat price. Keep in mind that it has no phone dialer, and that it's a newer product with a shorter track record.
+If you want something you can start today, have a look at Omniscient. We make it, so of course I'm going to say that. But it does have public prices and a free trial, and I'll go over the pros and cons of both.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Lightfield | lightfield.com | An AI-native CRM that updates itself from every customer interaction, with agents for outbound and deal risk | [Custom pricing, billed annually](https://lightfield.com/pricing) | Funded sales teams that want one system
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that need to find new customers too
 ```
 
-## What Lightfield does well
+## What is Lightfield?
 
-Lightfield promises two things on its homepage: it updates itself, and it tells everyone what to do next. In practice, that gives a sales team four advantages.
+Lightfield is a CRM that was built around AI from the start. It wants to replace your CRM, your call recorder, your email sequencer, and your enrichment tool.
 
 ![Lightfield homepage](tool:lightfield.com)
 
-### It removes data entry
-
-Lightfield records and transcribes your calls, then updates the account, contact and deal from what the buyer said. This means reps don't have to stop between calls to write things up. Here's how it works for one piece of news:
+Here's what happens when a buyer tells you the budget is approved:
 
 ```graphic
 kind: flow
@@ -49,110 +47,93 @@ spark | Lightfield updates the records | The approved budget goes on the account
 team | Agents work from it | They run outbound and flag deals at risk
 ```
 
-### It replaces several tools
+More than 5,000 companies use it, and it raised a $47 million Series A led by a16z.
 
-Lightfield puts the CRM, call recorder, sequencer and enrichment on one platform, so nobody has to copy a contact from one tool to another. This is especially helpful at a startup where no one is in charge of software.
+## What are Lightfield's main features?
 
-### It's open to developers
+Here are Lightfield's main features:
 
-Your engineers can read and write records in three ways:
+- **Email and Slack capture:** for everyone with a capture seat
+- **Meeting recording:** with suggested updates to your records
+- **Chat:** ask questions about your records, even with a viewer seat
+- **Skills:** ready-made steps for things like account research, call prep, and deal reviews
+- **Workflows:** describe what you want and it builds the steps
+- **Custom objects:** make your own record types and pipelines
+- **Email and LinkedIn sequences:** on Growth
+- **Prospecting and list building:** on Growth
+- **Enrichment:** fills in missing details, on Growth
+- **Dashboards:** for your pipeline and revenue, on Growth
+- **Shared credits:** pooled across the team, with a hard cap if you want one
+- **API, MCP server, and command line tool:** for your developers
+- **Two-way CRM sync and custom integrations:** on Enterprise
+- **Custom roles and audit logs:** on Enterprise
 
-- An API, which is how two apps talk to each other
-- An MCP server, which lets AI tools use the CRM
-- A command line tool
+Now let me explain the ones that stand out.
 
-### It has solid backing
+### Records that update themselves
 
-More than 5,000 companies use Lightfield, and it raised a $47 million Series A led by a16z.
+[Automatic record updates](https://lightfield.com/) are the whole point of Lightfield. It records and transcribes your calls, and then updates the account, the contact, and the deal. You also get a summary with next steps.
 
-## A closer look at Lightfield's features
+But it only works for people with a **capture seat**. If your founder jumps on a sales call without one, that call isn't recorded and the deal doesn't change. Keep that in mind, because it's what drives the price.
 
-Most of the features below come with Growth, the first plan. We point out the parts that need Enterprise.
+### Ask Lightfield
 
-### How records update themselves
+This is a chat where you ask questions about your own customers. You could ask what the deals you lost last quarter had in common, and it'll go and work it out.
 
-[Automatic record updates](https://lightfield.com/) are the core of Lightfield. A CRM is only useful when people trust what's in it, and they stop trusting it once reps stop updating it. Lightfield solves this by doing the updating itself. Growth includes meeting recording and transcription, along with email, calendar and Slack sync, and after each call the account gets a summary with next steps.
-
-This only works for people who have a **capture seat**. If a founder without one takes a sales call, the call isn't recorded and the deal isn't updated.
-
-The data model is flexible too. You can create custom objects (your own record types), relationships and pipelines. For example, if your customers have several locations, you can make locations an object. Growth holds up to 750,000 records.
-
-### Asking questions with Ask Lightfield
-
-Ask Lightfield is a chat that answers questions from your records, such as "What did the deals we lost last quarter have in common?" It can run code and pull data to find the answer, so you don't have to build the analysis in a spreadsheet.
-
-In this example from Lightfield, four of the six lost accounts named the same blocker, and the answer also counts the open deals where it has come up:
+In this example from Lightfield, four of the six lost accounts had the same blocker. It even counts how many open deals have the same problem:
 
 ![The Ask Lightfield chat answering what the accounts lost last quarter had in common, with a short summary of the shared blocker and the open deals it affects](lightfield-ask.webp "Ask Lightfield. Image: lightfield.com")
 
-Ask Lightfield also comes with skills, which are set playbooks for common jobs:
+I think this is the coolest part. Doing the same thing in a spreadsheet would take you all afternoon.
 
-- Account research
-- Call prep
-- Deal review
-- Forecast updates
-- Mutual action plans
+### Workflows in plain English
 
-With these skills, a new rep can prepare for a call the same way your best rep does.
-
-### Building workflows in plain language
-
-A [workflow](https://docs.lightfield.app/help/settings/workflows/) is a set of steps that runs when something happens in the CRM, and workflows are part of Growth. To build one, you describe what you want and Lightfield turns it into steps you can check. For example, you could type "When a new account is added, research the company and leave a note for the rep".
-
-Each workflow starts with a trigger, such as a new record or a deal update. After that, the steps can include agent requests, record updates, delays, HTTP requests and notes. You pick them from the panel on the right:
+You type what you want, like "When a new account is added, research the company and leave a note for the rep". Lightfield turns it into [workflow steps](https://docs.lightfield.app/help/settings/workflows/) that you can check:
 
 ![The Lightfield workflow builder with a manual trigger and an agent request step, and an Add Step panel listing agent, record, utility and note steps](lightfield-workflow.webp "Building a workflow. Image: Lightfield docs")
 
-Every workflow uses workspace credits, which the whole team shares. We suggest starting with the two or three workflows that save the most time, then checking how many credits they use.
+Every workflow uses credits, and your whole team shares them. So I'd start with the two or three that save you the most time.
 
-### Finding and contacting new accounts
+### Finding new accounts
 
-Lightfield's agents can also find new accounts for you. Once you know who your best customers are, the agents look for similar companies and add them to your target list. Each account gets a score, so you can see which ones to start with:
+Lightfield can look for companies that are similar to your best customers. Each one gets a score, so you know who to go after first:
 
 ![The Lightfield app showing a Target accounts list with a score, status and contacts for each account, a sidebar with Up next, For review, Knowledge, Skills and Automations, and a weekly lookalike discovery adding new accounts](lightfield-accounts.webp "Target accounts in Lightfield. Image: lightfield.com")
 
-You can then enroll those accounts in email and LinkedIn sequences, which send each step over time.
+Then you add them to an email and LinkedIn sequence. This is all on Growth, the first plan. It uses the same credits as your workflows, though, so a big month of outreach can burn through them.
 
-Prospecting, list building, enrichment and sequences all come with Growth. However, sequences and advanced enrichment use the same credits as workflows, so a busy month of outbound can empty the pool earlier than planned.
+### Moving over from another CRM
 
-### Dashboards
+Lightfield's team will move your data for you. It connects to Google or Outlook for your email and calendar.
 
-Growth also has dashboards and reporting for pipeline and revenue. Keep in mind that the numbers depend on who has a capture seat. Calls and emails from everyone else don't update records on their own, so a figure can look lower than it should.
+You can also keep Salesforce or HubSpot and run Lightfield next to it. But the two-way sync is on Enterprise, and that starts at 21 seats. If you're a team of 12 and you need it, bring that up on the first call.
 
-### Moving to Lightfield, or running it next to your CRM
+And if security matters to you, Lightfield is SOC 2 Type II, HIPAA, and GDPR compliant.
 
-If you want to switch, Lightfield offers white glove migration, where its team moves your data for you. It connects to Google or Outlook for email and calendar, plus Slack and other systems.
+## How much does Lightfield cost?
 
-If you'd rather keep Salesforce or HubSpot and add Lightfield beside it, you'll need the two-way sync. This is on Enterprise, along with audit logs and permissions by object and record. Enterprise starts at 21 seats, so a team of 12 that needs any of these should bring it up on the first call.
-
-On compliance, Lightfield is SOC 2 Type II, HIPAA and GDPR compliant.
-
-## How does Lightfield pricing work?
-
-Lightfield's pricing is custom, which means you get a quote from its sales team instead of a price on its website. Both [Lightfield plans](https://lightfield.com/pricing) are billed annually, so that quote is for a full year.
+You have to ask. Both of [Lightfield's plans](https://lightfield.com/pricing) are priced by the sales team and billed yearly:
 
 ```callout
 Plan details are from Lightfield's site in December 2026.
 ```
 
-Here's what Lightfield does publish about its plans:
-
 ![How Lightfield charges: Growth is priced through sales, billed annually, for up to 20 seats and up to 750,000 records; Enterprise is priced through sales, billed annually, for 21 seats and up with custom record limits; an extra capture seat costs $200 a month, billed annually](plans.svg "How Lightfield charges")
 
-- **Growth:** custom pricing for up to 20 seats and 750,000 records, with base credits included.
-- **Enterprise:** custom pricing for 21 seats or more, with custom record limits.
-- **Extra capture seat:** $200 a month, billed annually, on top of the plan.
+- **Growth:** custom price for up to 20 seats and 750,000 records, with some credits included
+- **Enterprise:** custom price for 21 seats or more
+- **Extra capture seat:** $200 a month, billed yearly, on top of your plan
 
 ![What each Lightfield plan includes: Growth has email and Slack capture, meeting recording, workflows, email and LinkedIn sequences, enrichment, dashboards and meeting prep; Enterprise adds custom page layouts, permissions by object and record, audit logs and two-way CRM sync](plan-adds.svg "What each Lightfield plan includes")
 
-### Capture seats vs viewer seats
+### Capture seats and viewer seats
 
-Lightfield has two types of seats, and the mix you choose affects your bill more than the size of your team:
+There are two kinds of seats, and this is the part to get right:
 
-- **Capture seats** sync a person's email and meetings, record their calls and update records automatically.
-- **Viewer seats** let people see the records they have access to and ask questions in chat.
+- **Capture seats** sync your email and meetings, record your calls, and update records.
+- **Viewer seats** let you look things up and ask questions in the chat.
 
-For example, in a team of 12 with five sellers, the five need capture seats, since their calls and emails belong in the CRM. The other seven can work from viewer seats.
+So you don't need 12 capture seats for a team of 12. If five of you sell, it might look like this:
 
 ```graphic
 kind: table
@@ -166,55 +147,63 @@ A marketer | Asks chat why deals were lost | [+ Viewer]
 note: Extra capture seats are $200 a month each, billed annually.
 ```
 
-If one of the seven is a founder who joins sales calls, you'd need six capture seats.
+If your founder joins sales calls, count them too. That makes six.
 
-You also pay with **workspace credits**, which cover automations, workflows, sequences and advanced enrichment. The team shares one yearly pool. Credits you don't use don't carry over, and going past the pool costs extra unless you set a hard cap.
+Then there are the **credits**, which pay for workflows, sequences, and some enrichment. You get one pool for the year. Whatever's left at the end is gone, and going over costs extra unless you set a hard cap. I'd set the cap on day one.
 
-### The cost of adding sellers
+### What happens when you hire?
 
-Each seller you hire past the plan's included seats adds to the price. For example, if your plan covers five sellers and you hire three more, three extra capture seats at $200 come to $600 a month. Because they're billed annually, that's $7,200 for the year, on top of the plan price.
+This is where it adds up. Say your plan covers your five sellers and you hire three more. That's three extra capture seats, so $600 a month, or $7,200 for the year:
 
 ![What extra Lightfield capture seats add to the plan price in a year: 1 extra seat $2,400, 3 extra seats $7,200 and 5 extra seats $12,000](seat-cost.svg "What extra capture seats add in a year")
 
-### What to ask on the sales call
+### What should you ask on the sales call?
 
-Two quotes are hard to compare if you don't know what each one includes, so ask these three questions:
+I'd ask these three things:
 
-1. How many capture seats are included in our price?
-2. How many workspace credits do we get a year, and what does it cost to go over?
-3. Do you offer a trial, or a smaller plan for a team our size?
+1. How many capture seats are included?
+2. How many credits do we get a year, and what does it cost to go over?
+3. Is there a trial, or a smaller plan for a team our size?
 
-## Who should choose Lightfield?
+## What I like and don't like about Lightfield
 
-Lightfield is best for teams that have raised money, have a lot of customer conversations, and pay for four tools that don't talk to each other. More specifically:
+Here are some things I like about Lightfield:
 
-- **Funded startups replacing a stack:** Add up what you pay for your call recorder and sequencer now, so you can compare that total with the quote.
-- **Companies where many people only need to look things up:** An engineer can check a customer's request from a viewer seat, so they don't need a $200 capture seat.
-- **Revenue leaders who review deals:** Agents flag the deals at risk, and skills prepare deal reviews and forecasts.
-- **Teams with developers:** The API, MCP server and command line tool give engineers a lot to build on.
+- You really don't have to type much in
+- It can replace three or four tools you're already paying for
+- People who only need to look things up can use a viewer seat
+- The chat answers questions that would normally need a spreadsheet
 
-It's a harder fit for very early teams, such as two founders with a handful of leads. A yearly contract is a big commitment when you're still working out how you sell.
+Here are some cons:
 
-For more CRMs built around AI, see our guide to the [AI-native CRM](/blog/ai-native-crm/) and our roundup of the [best AI CRMs](/blog/best-ai-crm/).
+- You can't see the price or try it without talking to someone
+- An extra capture seat adds $2,400 a year
+- Unused credits don't carry over
+- Syncing with your old CRM needs Enterprise
 
-## Lightfield alternatives to consider
+Overall, Lightfield is a strong pick if you've raised money and you're tired of paying for four tools that don't talk to each other.
 
-When teams look beyond Lightfield, it's usually because of how it's sold:
+## Who should use Lightfield?
 
-- **They want to see the price up front,** or try the product before they talk to anyone.
-- **They hire one seller at a time.** Past the plan's included capture seats, each new seller adds $2,400 a year.
-- **They want the customer's own words** beside every change to a deal.
+I think it fits best if you're one of these:
 
-Depending on which of these applies to you, here are four CRMs to consider:
+- **A funded startup replacing a bunch of tools:** add up what you pay for those now, so you have something to compare the quote with
+- **A company where lots of people look things up but few people sell:** viewer seats are made for that
+- **A sales leader who reviews deals:** the agents flag the ones at risk
+- **A team with developers:** there's an API, an MCP server, and a command line tool to play with
 
-- **Omniscient** is an agentic CRM with an agent that finds leads and suggests deal updates for you to accept, at a seat price you can see.
-- **Attio** is a flexible CRM for teams that enjoy designing their own system. Plus stops at 10 seats, so a team of 12 would need Pro, at $969 a month billed annually.
-- **Day AI** is a CRM where you hire named agents for set roles. You need at least one Professional agent, at $60 a month on annual billing, and then teammates join free.
-- **HubSpot** is a CRM that keeps sales and marketing on one database. Sequences start on Professional, which also has a $1,500 onboarding fee.
+If you want to see more CRMs like this, we have a guide to the [AI-native CRM](/blog/ai-native-crm/) and a list of the [best AI CRMs](/blog/best-ai-crm/).
+
+## What are the best Lightfield alternatives?
+
+- **Omniscient:** if you want to see the price first, and approve changes before they happen.
+- **Attio:** if you like designing your own setup. Plus stops at 10 seats, so 12 people would need Pro, at $969 a month billed yearly.
+- **Day AI:** if you like the idea of hiring AI agents for set jobs. You need at least one Professional agent, at $60 a month billed yearly, and then your teammates are free.
+- **HubSpot:** if you want sales and marketing together. Sequences start on Professional, which has a $1,500 onboarding fee.
 
 ## Lightfield vs Omniscient
 
-Omniscient is an agentic CRM for the whole sales motion, from finding leads to closing deals. Like Lightfield, it captures your conversations and updates deals from them. The two differ in how you buy them, and in what happens before a change reaches the record:
+They're pretty similar on paper. Both save your conversations, and both keep your deals up to date from them. The biggest difference is who gets the last word:
 
 ```graphic
 kind: cards
@@ -223,62 +212,78 @@ lightfield.com | Lightfield | Updates the deal from what the buyer said on the c
 tryomniscient.com | Omniscient | Otto suggests the change and shows the buyer's sentence next to it. | [= You accept or skip]
 ```
 
-### Deal updates wait for your OK
+Here are Omniscient's main features:
 
-Omniscient pulls in Gmail, Outlook, your calendar and call notes from Zoom, Google Meet and Teams, and puts each one on the right person, company and deal. Call notes and deal updates are part of Pro. If a buyer names a number on a call, Otto, the built-in agent, suggests a new amount and next step with the buyer's words beside each. Nothing changes until you accept.
+- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
+- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
+- **Email sync:** works with Gmail and Outlook, and goes back up to a year
+- **Calendar sync:** your meetings get saved to the right person and deal by themselves
+- **Pipeline board:** drag deals from the first call to won
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
+- **Chrome extension:** save people from LinkedIn and Sales Navigator
+- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
+- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
+- **Sales forecast:** see what's likely to close, on Pro
 
-On the deal below, Otto has suggested a new close date and next step.
+### You approve every deal update
+
+On Pro, Otto (the built-in AI agent) looks for things like a new budget or a new date in your call notes and emails. He suggests the change, shows you what the buyer said, and then waits.
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Accept with the check mark, skip with the X")
 
-### Outbound runs on email and LinkedIn
+I prefer it this way. A forecast is only useful if you trust the numbers in it.
 
-To find new buyers in Omniscient, you describe who you sell to, and Otto builds a lead list with work emails. That's on every plan. From Multichannel, workflows can also send connection requests and messages from your own LinkedIn account, in the same sequence as your emails. You write the LinkedIn messages yourself.
+### Outreach by email and LinkedIn
 
-Workflows handle planned follow-ups too. The one below waits three days after a deal reaches Proposal. If the buyer hasn't replied by then, it sends a reply in the same thread:
+You tell Otto who you sell to, and he comes back with a list of people and their work emails. That's on every plan. You can also send LinkedIn connection requests and messages in the same sequence. That's included from Multichannel, or $25 a month per account on Email. You write those messages yourself.
+
+Workflows can handle the boring follow-ups too. This one waits three days after you send a proposal, and replies in the same thread if nobody answered:
 
 ![An Omniscient workflow that starts when an opportunity moves to Proposal, waits three days, then tells the owner if the buyer replied or sends a reply in the same thread if they didn't](/assets/blog/product/workflow.webp "A follow-up for proposals that go quiet")
 
-### Anyone can ask what was agreed
+### A memory you can ask
 
-[Omniscience](/product/omniscience/) is a shared memory that keeps every customer conversation. On Pro, for example, a new hire can ask what was agreed on price months ago and get the quote with its date. Here, a rep asks about the last call and learns what the customer is still waiting for:
+Every conversation goes into [Omniscience](/product/omniscience/), our shared memory. On Pro, you can ask what was agreed on a call, even if you weren't there:
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Asking Otto what a customer agreed to")
 
-Together, these features cover the whole sales motion in one agentic CRM.
+### What it costs
 
-### What Omniscient costs, and its limits
+[Omniscient](/pricing/) is $39 per seat a month on Email, $79 on Multichannel, and $139 on Pro, billed yearly. Enterprise is a custom price. If you're comparing it with Lightfield, look at Pro, because that's the plan with call notes and deal updates.
 
-Omniscient has no phone dialer or bulk marketing email. The pipeline board is on every plan, and the call notes, deal updates, forecast and deal reviews start on Pro.
+For that same team of 12:
 
-[Omniscient's plans](/pricing/) are billed yearly and include the CRM's AI. Email is $39 per seat a month, Multichannel is $79 and Pro is $139. Enterprise has a custom price. Pro is the one to compare with Lightfield, because it updates deals from calls. For the same team of 12, here's how that adds up:
+- **Just the five sellers:** $195 a month on Email, $395 on Multichannel, or $695 on Pro
+- **All 12 people:** $468, $948, or $1,668 a month
 
-- **Seats for the five sellers only:** $195 on Email, $395 on Multichannel or $695 on Pro a month
-- **Seats for all 12 people:** $468, $948 or $1,668 a month
+We don't have viewer seats, so everyone who logs in needs a paid one. There's also no phone dialer or bulk marketing email, and we haven't been around for long.
 
-You can compare those numbers with your Lightfield quote when it arrives. You can also try Omniscient Pro free for 14 days with no credit card, and import your data from HubSpot, Salesforce, Attio and Pipedrive.
+You can try Pro free for 14 days without a card, and import your data from HubSpot, Salesforce, Attio, or Pipedrive.
 
-👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=lightfield-crm-review&start=crm)**
+**[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=lightfield-crm-review&start=crm)**
 
-## Final verdict
+## Final verdict: is Lightfield worth it?
 
-Lightfield is a strong AI-native CRM for funded teams that want calls and emails to take care of data entry. Before you commit to a year, count the people who need a capture seat and find out how many your price includes.
+If you've raised money and you want your CRM to fill itself in, get on the call and see what they quote you. Just count your capture seats first.
 
-If you'd prefer to start this week at a price you can see, go with [Omniscient](/). It's the strongest option for teams that want one agentic CRM for the whole sales motion, with [lead finding](/product/find-leads/), [a shared memory](/product/omniscience/) and the [skills](/product/skills/) Otto works from in one place. During the trial of Pro, you can test it on your next customer call.
+If you'd rather start this week, I'd go with [Omniscient](/). [Lead finding](/product/find-leads/) and [the shared memory](/product/omniscience/) are there from the first plan, and Pro has the [skills](/product/skills/) Otto works from. Try it on your next customer call and see if the notes are any good.
 
 ```faq
 Q: How much does Lightfield CRM cost?
-A: Plan prices aren't public, so you need a quote from Lightfield's sales team. Growth covers up to 20 seats and Enterprise covers 21 seats or more, and both are billed annually. The one price on its site is for extra capture seats: $200 a month each, billed annually, or $2,400 a year per rep.
+A: The plan prices aren't public, so you need a quote. Growth is for up to 20 seats, Enterprise is for 21 or more, and both are billed yearly. The one price on the site is $200 a month for an extra capture seat, which is $2,400 a year.
 Q: Does Lightfield have a free trial?
-A: Lightfield's pricing page doesn't mention one. Both plans start with a conversation with the sales team, so that's the time to ask for a trial. Bring a few real deals to the call. Watching Lightfield update a record you know will tell you more than a sample account.
+A: The pricing page doesn't mention one, so ask on the sales call. And bring a few real deals with you. It's a lot more useful to see it update a record you know.
 Q: What is a capture seat in Lightfield?
-A: It's the seat type that syncs a person's email and meetings, records and transcribes their calls, and updates records automatically. Each one beyond your plan costs $200 a month, billed annually. People who only need to see records and ask questions in chat can use a viewer seat, but their own calls aren't captured.
+A: It's the seat that syncs your email and meetings, records your calls and updates your records. People who only want to look things up can use a viewer seat, but their own calls won't be saved.
 Q: Does Lightfield CRM have AI agents?
-A: Yes. Its agents run outbound, flag deals at risk and show you where to focus next. You can also ask about your records in chat, or run a skill for a set job such as account research or call prep. Workflows can include agent steps as well, and those use your shared credits.
+A: Yes. They run outreach, flag deals at risk and tell you where to focus. You can add them to workflows too, which uses your shared credits.
 Q: What is a good Lightfield alternative with public pricing?
-A: We'd recommend Omniscient, an agentic CRM for the whole sales motion. Its agent, Otto, finds leads from $39 a seat a month billed yearly, and writes up calls and suggests deal updates on Pro, at $139. Both prices are public, and you can start a free trial today. If you want to design your own CRM, Attio may suit you better.
+A: I'd go with Omniscient, which is ours. It finds leads from $39 a seat a month, billed yearly, and Pro at $139 adds call notes and deal updates. If you'd rather design your own CRM, look at Attio.
 ```
 
 ```cta
-Ready to use Omniscient? Try one agentic CRM for the whole sales motion next to Lightfield, on your real deals.
+No sales call needed. Try Omniscient free for 14 days on your next customer call.
 ```

@@ -391,6 +391,18 @@
       "claim": "Sample figures in the example graphics and the Northwind screenshots: 48",
       "status": "example",
       "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
+    },
+    {
+      "id": "features-monaco",
+      "claim": "Feature list: Monaco: Target account list: built for you and ready on day one; Account scores: AI ranks every company and tells you why it fits; Signals: shows which companies to reach out to now; Sequences: automated outreach from the same tool; Automatic capture: emails, calls, meetings, and messages get saved and summed up; Call recording: built in; Pipeline tracking: in the same place as your outreach, with warnings on risky deals; Ask Monaco: a chat that tells you who to talk to next; Unlimited users and agents: no seat fees or platform fee; Spend breakdown: see where your credits go, almost in real time; Hands-on help: an account executive from Monaco helps you build and run it",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing (and docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "features-omniscient",
+      "claim": "Feature list: Omniscient: Lead lists: describe your buyer in a sentence and get a list of people with verified work emails; Email outreach: write a sequence once and it goes out from your own mailbox until someone replies; Email sync: works with Gmail and Outlook, and goes back up to a year; Calendar sync: your meetings get saved to the right person and deal by themselves; Pipeline board: drag deals from the first call to won; Clean data: merges duplicates, fills in missing details, and lets you undo changes; Custom objects and fields: track whatever your business needs, not just contacts and deals; Chrome extension: save people from LinkedIn and Sales Navigator; MCP: use your CRM from Claude, ChatGPT, or Cursor; LinkedIn automation: connection requests and messages, included from Multichannel; Call notes and meeting briefs: from Zoom, Google Meet, and Teams, on Pro; Ask Otto and deal updates: ask about any customer, and approve suggested changes to your deals, on Pro; Sales forecast: see what's likely to close, on Pro",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (and docs/blog-features.md)"
     }
   ]
 }

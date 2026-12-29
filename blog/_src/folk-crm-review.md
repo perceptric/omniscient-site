@@ -6,65 +6,80 @@ meta_description: "Is folk worth it? This folk CRM review for 2027 compares Stan
 type: review
 topic: crm
 updated: 2026-12-26
-summary: "What folk does with LinkedIn, WhatsApp and email contacts, where Standard stops and Premium starts, and who should choose it."
+summary: "What folk is good at, what you only get on Premium, and who should pick something else."
 ---
 
 # folk CRM Review (2027): Is It a Good CRM?
 
-folk is a CRM for relationship-driven sales that saves your contacts from LinkedIn, email and WhatsApp in one place and helps you follow up with them. It's a good choice if your deals come from people you've already met. Most teams should budget for Premium at $48 a user a month billed yearly, because Standard at $24 makes each person choose between syncing their email and their WhatsApp.
+You meet someone at an event, connect on LinkedIn, swap a few WhatsApp messages, and then completely forget to follow up.
 
-This folk CRM review covers what it does well, which features need Premium, what a team of five pays, and when to choose another CRM.
+folk is a CRM made for that exact problem. It saves people from wherever you talk to them, keeps the conversation in one place, and nudges you to write back.
+
+I really like the idea. But there are a couple of catches with the cheaper plan that you should know about before you sign up. So let's go over what folk does, what it costs, and who I'd recommend it to.
 
 ## Is folk a good CRM?
 
-**folk is a good CRM for teams whose deals start from their network, LinkedIn and messaging apps, and who want an easy way to save those contacts and follow up.**
+**Yes, folk is a good CRM if your deals come from people you already know, and you talk to them on LinkedIn, email, and WhatsApp.**
 
-Before you decide on the $24 plan, count the accounts each person needs to connect. Standard syncs one account per member, and WhatsApp counts as one. To sync your inbox and your client chats, you need Premium, at twice the price.
+The catch is that Standard, at $24 a month, only lets each person sync one account. And WhatsApp counts as one. So if you want your inbox and your WhatsApp chats in there, you need Premium at $48.
 
-If you also want help finding buyers, compare folk with Omniscient. Omniscient is an agentic CRM for the whole sales motion, so its AI agent builds lead lists and, on the Pro plan, suggests deal updates after each call. It has no bulk marketing email, though, so folk is the better tool for sending one announcement to 300 people.
+folk also won't bring you a steady flow of strangers to sell to. If that's what you're after, look at Omniscient. That's the CRM we make, so keep that in mind when I recommend it.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
 folk | folk.app | A CRM for relationship-driven sales, with LinkedIn and WhatsApp capture and AI assistants | [$24 per user a month, billed yearly](https://www.folk.app/pricing) | Teams whose deals start from their network
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that need to find new customers too
 ```
 
-## The main reason to choose folk
+## What is folk?
 
-folk makes it very easy to save a person while you still remember why they matter. You open their LinkedIn profile, click folkX (folk's Chrome extension), and they're in the CRM.
+folk is a CRM that's built around people first and deals second. folk says more than 5,000 companies use it.
 
 ![folk homepage](tool:folk.app)
 
-Two other things work in its favor:
+It fits best if you're one of these:
 
-- **Unlimited contacts on every plan.** You can bring ten years of old leads and past clients with you.
-- **An MCP server on every plan.** This is a standard way for AI tools to connect, so Claude and ChatGPT can search and update your folk workspace.
+- **An agency or consultancy:** your chats, emails, and LinkedIn contacts end up under one name
+- **A founder doing your own sales:** save people while you scroll LinkedIn, then write to them from the same list
+- **A partnerships person:** look back over a long relationship (on Premium, since Standard hides older history)
+- **Someone who sells on social media:** you get message templates for LinkedIn
 
-folk says more than 5,000 companies use it.
+## What are folk's main features?
 
-The trade-off is that folk is built around people first and deals second. A deal with its own record starts on Premium, so teams that work deal by deal may find Standard limiting.
+Here are folk's main features:
 
-## folk key features
+- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan
+- **Unlimited contacts:** on every plan
+- **Pipeline views:** a board of your contacts, on every plan
+- **AI assistants:** for research, follow-ups, and recaps, on every plan
+- **Email campaigns:** one email to lots of people, on every plan
+- **Call recording:** from the mobile app, with a transcript and summary, on every plan
+- **MCP:** search and update folk from Claude or ChatGPT, on every plan
+- **Email sequences:** automated follow-ups, from Premium
+- **Deals and custom objects:** from Premium
+- **Dashboards:** from Premium
+- **API, Zapier, and Make:** from Premium
 
-### 1. folkX Chrome extension
+Let me go over the ones that matter most.
 
-[folkX](https://www.folk.app/) is a Chrome extension that comes with every plan. It works on LinkedIn, Sales Navigator, Instagram, X and other sites, and it saves the person along with their profile details.
+### The folkX extension
 
-You can also decide what happens next without leaving the page. If someone is ready to talk, you add them to a pipeline. If they aren't, you can add them to a campaign.
+This is the best reason to pick folk. [folkX](https://www.folk.app/) is a Chrome extension that works on LinkedIn, Sales Navigator, Instagram, X, and other sites. You open a profile, click once, and the person is in your CRM.
 
-The panel opens beside the profile, so you can fill in details while you read it:
+You can also add them to a pipeline or a campaign right there. So you're not saving someone "for later" and then never looking at them again.
 
 ![The folkX side panel open on a LinkedIn profile, showing the saved contact with Enrich, Open in folk, details, interactions and notes](folk-folkx.webp "folkX on a LinkedIn profile. Image: folk help center")
 
-### 2. Email, calendar and WhatsApp sync
+### Email, calendar, and WhatsApp sync
 
-folk syncs Google and Outlook email and calendars. It also connects to WhatsApp, so what a client agreed to in a chat is saved in the CRM as well as on one rep's phone.
+folk connects to Google and Outlook, for both email and calendar. But the WhatsApp part is what makes it different.
 
-Once it's connected, folk logs your direct chats from the last 12 months on each contact. If a rep goes on vacation, whoever covers for them can read the conversation there, message by message:
+Once you connect it, folk saves your direct chats from the last 12 months on each contact. If you go on vacation, whoever covers for you can read the whole conversation:
 
 ![folk's Past interactions panel showing a synced WhatsApp conversation with Maria Acosta, message by message with times](folk-whatsapp.webp "WhatsApp chats logged on a contact. Image: folk help center")
 
-This is where the two plans differ most:
+This is also where the two plans are furthest apart:
 
 ```graphic
 kind: cols
@@ -79,40 +94,35 @@ col: Premium | [+ $48 a month]
 + Full history with each contact
 ```
 
-The 30-interaction limit matters on a busy deal, because an older message, such as the one where the client agreed to the price, can drop out of view.
+### Pipelines and deals
 
-### 3. Pipelines and deals
-
-On Standard, a pipeline tracks people and companies. That's enough if your clients usually buy once. Each card on this board is a contact, with their company, tags and owner:
+On Standard, the cards in your pipeline are people and companies. That's fine if a client usually buys from you once.
 
 ![A folk pipeline board with To contact, Contacted and Book intro call columns, contact cards with company, tags and owner, and Add people, Email all and Enrich all buttons](folk-pipeline.webp "A folk pipeline board. Image: folk help center")
 
-It gets harder when clients come back. If a client signs in spring and asks about a second project in the fall, the two deals are hard to tell apart. Premium solves this with deals and custom objects (your own record types), so each project gets its own record.
+It gets messy when the same client comes back for a second project. You can't really tell the two apart. Premium has proper deals, so each project gets its own record.
 
-### 4. AI assistants
+### AI assistants
 
-Every plan comes with three assistants:
+There are three of them, and they're on every plan:
 
-- **Research Assistant** looks up a company before your call.
-- **Follow-up Assistant** suggests when to write after the call, and drafts the message.
-- **Recap Assistant** sums up the history for a colleague who joins later.
+- **Research:** looks up a company before you talk to them
+- **Follow-up:** tells you when to write back, and drafts the message
+- **Recap:** sums up your history with someone
 
-You turn each one on from the same page:
+You switch each one on from this page:
 
 ![The folk assistants page with the Follow-up assistant, marked Active, and the Research assistant, each with a short description](folk-assistants.webp "folk assistants. Image: folk help center")
 
-You can also tell an assistant how to write. The Recap assistant takes your own instructions, such as listing any objections from recent conversations:
+You can tell them how to write, too. For example, you can ask the Recap assistant to always list any objections that came up:
 
 ![The Recap assistant settings in folk, with a toggle and custom instructions for how recaps are written](folk-recap.webp "Recap assistant settings. Image: folk help center")
 
-Two more AI features have monthly limits:
+There are also AI fields, which fill in a column for you (like what each company sells). You get 2,000 a month on Standard and 5,000 on Premium. And the Workflow Assistant runs automated steps, with 1,500 runs a month on Standard and 10,000 on Premium.
 
-- **AI fields** fill in a column for you, such as what each company sells. You get 2,000 a month on Standard and 5,000 on Premium.
-- **Workflow Assistant** runs automated steps. You get 1,500 runs a month on Standard and 10,000 on Premium.
+### Campaigns and sequences
 
-### 5. Email campaigns and sequences
-
-A campaign is one email sent to many people. A sequence is a set of follow-up emails sent to one person over time. This table shows when to use each one:
+These two sound the same, but they're not. A campaign is one email to a lot of people. A sequence is a few follow-ups to one person.
 
 ```graphic
 kind: table
@@ -122,61 +132,51 @@ Tell 300 people about one event | A campaign | [+ Every plan]
 Follow up with one buyer three times | A sequence | [~ Premium]
 ```
 
-Campaigns come with templates and analytics. On Standard, each member can send up to 2,000 messages a month, which covers six announcements to 300 people. Premium raises the limit to 5,000.
+On Standard, each person can send 2,000 messages a month. That's enough to email 300 people six times. Premium goes up to 5,000.
 
-A sequence sends the second and third message for you. This step waits three days, and the toggle at the bottom stops it when the buyer replies:
+Here's a sequence step. It waits three days, sends the next email, and stops if the person replies:
 
 ![A folk email sequence step with a Wait 3 days delay, a From sender, 3 recipients sent one by one, templates and a Stop if replies toggle](folk-sequence.webp "Building an email sequence. Image: folk help center")
 
-Standard doesn't have sequences, so you'll have to keep track of who hasn't answered yet.
+### Finding emails, calls, and the mobile app
 
-### 6. Enrichment, calls and mobile
+folk can look up work emails for you, up to 500 a month on Standard and 1,000 on Premium.
 
-folk can look up missing work emails for you, with 500 lookups a month on Standard and 1,000 on Premium.
+The mobile app scans business cards, takes voice notes, and records phone calls. The card scanner sounds small, but if you've ever come home from an event with 40 cards in your pocket, you'll get it.
 
-The mobile app comes with every plan. It scans business cards, takes voice notes, and records phone calls with a transcript and summary. The scanner is most useful after an event, when you may have 40 cards to add.
-
-Recorded calls end up in one list, with a summary beside each:
+Your recorded calls show up in one list, each with a summary:
 
 ![The folk Calls view listing recorded phone calls with contact, summary, duration and date](folk-calls.webp "Recorded calls in folk. Image: folk help center")
 
-## folk Standard vs Premium
+## How much does folk cost?
 
-The choice between Standard and Premium affects both the price and how much of folk your team can use. Here's what [folk](https://www.folk.app/pricing) charges on yearly billing:
+There are three [folk plans](https://www.folk.app/pricing), and Premium is exactly double Standard:
 
 ```callout
 Prices are from folk's site in December 2026.
 ```
 
-Premium is exactly double Standard:
-
 ![folk plans per user a month: Standard $24, Premium $48 and Enterprise from $80 on annual billing only, with a 14-day free trial on every plan](plans.svg "folk plans per user a month")
 
-- **Standard:** $24 per user a month, or $30 if you pay monthly. It has pipelines, email campaigns, enrichment and AI assistants.
-- **Premium:** $48 per user a month, or $60 if you pay monthly. It adds deals, sequences, dashboards, workspace roles and API access.
-- **Enterprise:** from $80 per user a month, billed annually only. It adds custom limits and a dedicated account manager.
-
-This chart shows the features each plan adds:
+- **Standard:** $24 per user a month billed yearly, or $30 monthly. You get pipelines, campaigns, email lookups, and the AI assistants.
+- **Premium:** $48 per user a month billed yearly, or $60 monthly. Adds deals, sequences, dashboards, roles, and the API.
+- **Enterprise:** from $80 per user a month, yearly only. Adds custom limits, group permissions, and an account manager.
 
 ![What each folk plan adds: Standard has pipelines, email campaigns, contact enrichment and AI assistants; Premium adds deals and custom objects, email sequences, dashboards, workspace roles and API access; Enterprise adds custom limits, group-level permissions, security controls and a dedicated account manager](plan-adds.svg "What each folk plan adds")
 
-### What does folk cost for a team of five?
-
-On yearly billing, five people pay $120 a month on Standard, $240 on Premium or from $400 on Enterprise. The chart puts those totals next to Omniscient's:
+For five people, that's $120 a month on Standard, $240 on Premium, or from $400 on Enterprise. Here's how that compares with ours:
 
 ![What a team of 5 users pays a month: folk Standard $120, Premium $240 and Enterprise from $400; Omniscient Email $195, Multichannel $395 and Pro $695, billed yearly](team-cost.svg "A team of 5 users")
 
-We'd budget for Premium. For the extra $120 a month, everyone can sync both email and WhatsApp, and you get deals, sequences, dashboards, Zapier and the API. folk's team also imports your old CRM.
+I'd budget for Premium. For an extra $120 a month, all five of you can sync both email and WhatsApp, and you get deals and sequences. folk's team will also import your old CRM for you.
 
-Enterprise is worth pricing if you need to hide one client's contacts from part of the team.
+You can try it free for 14 days without a card. Just know that folk blocks your account when the trial ends, so export your contacts or pay before day 14.
 
-### How the free trial works
+If you want the full breakdown of limits, it's in my [folk pricing guide](/blog/folk-crm-pricing/).
 
-You can try folk for 14 days without a credit card, and the trial has Premium features. When it ends, folk blocks the account until you pick a plan, so export your contacts or pay before day 14.
+## How do you get started with folk?
 
-## How to get started with folk
-
-Most of your contacts are already in your inbox and on LinkedIn, so setting up folk is mainly a matter of connecting them:
+Most of your contacts are already in your inbox and on LinkedIn, so it doesn't take much:
 
 ```steps
 1. Connect your inbox: Sync Gmail or Outlook and your calendar. Past emails and meetings land on each contact.
@@ -186,52 +186,70 @@ Most of your contacts are already in your inbox and on LinkedIn, so setting up f
 5. Invite your team: Add members to the workspace. On Premium, you can give them roles as owners, admins and members.
 ```
 
-During the trial, you can do both step 1 and step 3. On Standard, each person has to pick one.
+During the trial, you can connect your inbox and WhatsApp together. On Standard, you'd have to pick one.
 
-## Who should use folk?
+## What I like and don't like about folk
 
-folk suits teams that win work through relationships:
+Here are some things I like about folk:
 
-- **Agencies and consultancies:** Client chats, emails and LinkedIn contacts are kept under one name.
-- **Founders doing their own sales:** You can save people as you browse LinkedIn, then write to them from the same list.
-- **Partnership and business development teams:** You can look back over a long relationship, as long as you're on Premium for the full history.
-- **Social sellers:** LinkedIn templates help you reply where the conversation is already happening.
+- Saving someone from LinkedIn takes one click
+- WhatsApp chats are saved next to your emails
+- You can have as many contacts as you want on every plan
+- You can use it from Claude and ChatGPT, even on Standard
 
-For more options, see our roundup of the [best CRMs for startups](/blog/best-crm-for-startups/) and our list of [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/), which compares folk with other CRMs.
+Here are some cons:
 
-## Who should look for a folk alternative?
+- Standard makes you choose between email and WhatsApp
+- You only see the last 30 interactions on Standard
+- Deals and automatic follow-ups double the price
+- Your account gets blocked when the trial ends
 
-folk works best when you already know the people you want to work with. It becomes less useful in three situations.
+Overall, folk is one of the nicest CRMs for keeping up with people. It's just not the best one for running a big pipeline.
 
-**You need clients from outside your network.** If your next ten clients have to come from companies you haven't met, look at Omniscient. It finds new clients for you, and it works well when most of your selling happens by email and in meetings.
+## What if folk isn't right for you?
 
-**You're paying for Premium mainly to get deals.** At $48, it's fair to compare other CRMs:
+Here's where I'd look instead:
 
-- **Attio** is a CRM you design yourself, so it's a good choice if someone on your team would enjoy that work. Five people on Plus pay $180 a month billed annually.
-- **Copper** is a CRM that lets you stay inside Gmail. Tracking won and lost deals starts on Professional, at $59 a seat a month billed annually.
-- **HubSpot** is a CRM that puts marketing and deals on one database. Its free plan covers 2 people, so a team of five needs a paid one.
+- **Attio:** if you want to design your own CRM. Five people on Plus pay $180 a month, billed yearly.
+- **Copper:** if you want to stay inside Gmail. You need Professional, at $59 a seat, to track won and lost deals.
+- **HubSpot:** if you do a lot of marketing. It's free for 2 people.
+- **Omniscient:** if you need customers from outside your network.
 
-**You sell in video meetings.** In that case, a deal's amount and next step should come from what the client said on the call. Omniscient suggests both after each call on its Pro plan, with the client's words beside them.
+I also have a list of the [best CRMs for startups](/blog/best-crm-for-startups/) and one of [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/), if you want more to choose from.
 
-### folk vs Omniscient
+## folk vs Omniscient
 
-The first thing to compare is where your clients talk to you. If it's WhatsApp, stay with folk. Omniscient's sync covers Gmail, Outlook, your calendar, and meetings on Zoom, Google Meet and Teams.
+If your customers are on WhatsApp, stop here and go with folk. Omniscient doesn't sync WhatsApp. It works with Gmail, Outlook, your calendar, and meetings on Zoom, Google Meet, and Teams.
 
-Omniscient also has no phone dialer and no bulk marketing email. You'll need Pro for call notes, the forecast and deal reviews. The product is newer than folk, with a shorter track record.
+The big difference is where your customers come from. folk helps you look after the people you know. Omniscient finds new ones, and then helps you look after those.
 
-Its strength is how much of the sale it covers. Omniscient is an agentic CRM for the whole sales motion, from finding leads to closing deals, and Otto, the built-in agent, does much of the work. The sections below cover three of the jobs it helps with.
+Here are Omniscient's main features:
 
-### Finding clients outside your network
+- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
+- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
+- **Email sync:** works with Gmail and Outlook, and goes back up to a year
+- **Calendar sync:** your meetings get saved to the right person and deal by themselves
+- **Pipeline board:** drag deals from the first call to won
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
+- **Chrome extension:** save people from LinkedIn and Sales Navigator
+- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
+- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
+- **Sales forecast:** see what's likely to close, on Pro
 
-You describe your ideal client, and Otto builds a lead list with work emails. It can also find companies that look like your best client. A workflow then emails them for you, and from the Multichannel plan it can send LinkedIn connection requests and messages from your own account too.
+### Finding new customers
 
-On Pro, you can also start with companies that have been on your website. This page lists them, with how many pages they read. The first one has visited four times.
+You tell Otto (the built-in AI agent) who your ideal client is, and it builds a list of people with work emails. Then a workflow emails them for you.
+
+On Pro, you can also see which companies have been on your website. If one keeps coming back, that's a pretty good hint about who to write to first:
 
 ![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "Companies visiting your website, on Pro and up")
 
-### Updating the deal after a call
+### Keeping deals updated
 
-On Pro, Otto writes up the notes after each call. If the buyer names a budget or a date, it suggests the change with their words beside it, and you accept or skip:
+This is also on Pro. After a call, Otto writes the notes. And if the buyer mentions a budget or a date, it suggests the change and shows you what they said:
 
 ```graphic
 kind: quote
@@ -239,44 +257,46 @@ kind: quote
 who: Buyer | Scoping call
 say: We liked the proposal. ==We've set aside $30,000 and want to start in March==, so let's get it signed.
 set: Amount | $22,000 | $30,000
-set: Next step | - | Send paperwork for a March start
+set: Next step | - | Get ready for a March start
 ```
 
-### Remembering what a client wanted
+You accept it or skip it. I like that it never changes a deal behind your back.
 
-Months later, a colleague on Pro can ask what the buyer wanted and get the quote with its date. The answer comes from [Omniscience](/product/omniscience/), a shared memory of every customer conversation. You'll also see those quotes on the client's own page. Here, the three ringed facts each keep the words they came from:
+Everything your customers say goes into [Omniscience](/product/omniscience/), a shared memory for your team. On a company's page, you can see the exact words behind each fact:
 
 ![The Lumen Health record in Omniscient with Otto's brief at the top and three facts ringed, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "A customer record with the words behind each fact")
 
-### What Omniscient costs next to folk
+### What it costs
 
-[Omniscient's plans](/pricing/) are $39 per seat a month on Email, $79 on Multichannel and $139 on Pro. That's on yearly billing, with the CRM's AI in every seat, and Enterprise has a custom price.
+[Omniscient](/pricing/) is $39 per seat a month on Email, $79 on Multichannel, and $139 on Pro, billed yearly. Enterprise is a custom price.
 
-For five people, Email is $195 a month, which is $45 less than folk Premium. It has the pipeline board, automatic email follow-ups and lead finding. If you want notes from your video calls and suggested deal updates, Pro is $695. If you only need phone calls summed up, folk costs much less, because its mobile app does that on every plan. Both CRMs have a 14-day free trial with no credit card.
+For five people, Email is $195 a month, which is $45 less than folk Premium. Pro is $695. So if all you want is a summary of your phone calls, folk is a lot cheaper, because that's on every plan.
 
-👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=folk-crm-review&start=crm)**
+And a few honest cons: there's no phone dialer, no bulk marketing email, and it's newer than folk with a shorter track record. If you want to send one announcement to 300 people, folk is the better tool.
 
-## The final decision
+**[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=folk-crm-review&start=crm)**
 
-Choose folk if you win work through people you know and want an easy CRM for keeping in touch with them. Budget for Premium if your clients write by email and WhatsApp, because Standard makes each person choose one.
+## Final verdict: should you use folk?
 
-Choose [Omniscient](/) if your network no longer brings in enough work. It's the strongest option for teams that want one agentic CRM for the whole sales motion, with [lead finding](/product/find-leads/), [a shared memory](/product/omniscience/) of your conversations and, on Pro, [skills](/product/skills/) for each sales job.
+If your business runs on relationships, yes. Get Premium if you can, because Standard will feel tight pretty quickly once you use both email and WhatsApp.
 
-If you're still not sure, add the last five people you met to both during the free trials, and compare how easy it is to follow up with them.
+If your network has gone quiet and you need new people to talk to, I'd go with [Omniscient](/) instead. You get [lead finding](/product/find-leads/) and [a memory](/product/omniscience/) of every conversation, plus [skills](/product/skills/) for each sales job on Pro.
+
+Both have a 14-day free trial with no card. So add the last five people you met to each one and see which you'd rather open tomorrow.
 
 ```faq
 Q: How much is folk CRM per user?
-A: Standard is $24 per user a month and Premium is $48 when you pay yearly. If you pay monthly, they're $30 and $60. Enterprise starts at $80 per user a month and is billed annually only. A team of five on yearly billing pays $120, $240 or from $400 a month.
+A: Standard is $24 a month and Premium is $48, billed yearly. Paying monthly, they're $30 and $60. Enterprise starts at $80 and is yearly only.
 Q: Is folk CRM free?
-A: No, there's no free plan. There is a 14-day free trial with Premium features, and it doesn't need a credit card. When it ends, folk blocks the account until you choose a plan. The lowest-cost one is Standard, at $24 per user a month billed yearly.
+A: No, there's no free plan. You get a 14-day trial with the Premium features and no credit card. After that, folk blocks the account until you pick a plan.
 Q: Can folk sync LinkedIn and WhatsApp contacts?
-A: Yes. The folkX Chrome extension saves contacts from LinkedIn and Sales Navigator, and every plan can sync your direct WhatsApp chats from the last 12 months. Just remember that WhatsApp counts as a synced account. Standard allows one per member, so you need Premium to sync your email as well.
+A: Yes. The folkX extension saves people from LinkedIn and Sales Navigator, and folk can sync your direct WhatsApp chats from the last 12 months. WhatsApp counts as a synced account though, and Standard only gives you one.
 Q: What AI features does folk CRM include?
-A: Every plan has the Research, Follow-up and Recap assistants, plus a Workflow Assistant and AI fields. Standard includes 2,000 AI fields and 1,500 Workflow Assistant runs a month. Premium includes 5,000 and 10,000. You can also connect Claude or ChatGPT to your workspace.
+A: You get Research, Follow-up and Recap assistants, a Workflow Assistant and AI fields on every plan. Standard has 2,000 AI fields and 1,500 workflow runs a month. Premium has 5,000 and 10,000. You can also connect Claude or ChatGPT.
 Q: What should you use if folk's network tools aren't enough?
-A: Omniscient is an agentic CRM for the whole sales motion, and it's the one we'd recommend. Otto, its agent, finds leads and writes your outreach, and you get a pipeline board, from $39 a seat a month billed yearly. Choose Pro at $139 if you want Otto to write up meetings and suggest deal updates. If you mainly want sales and marketing together, consider HubSpot.
+A: I'd go with Omniscient, which is ours. It finds leads and emails them from $39 a seat a month, billed yearly. Call notes and deal updates are on Pro at $139. If you want sales and marketing together, look at HubSpot.
 ```
 
 ```cta
-Ready to use Omniscient? Try one agentic CRM for the whole sales motion next to folk, on your real deals.
+Need customers from outside your network? Describe who you're looking for and see who comes back. Try Omniscient free for 14 days.
 ```

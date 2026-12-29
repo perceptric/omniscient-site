@@ -6,22 +6,22 @@ meta_description: "The Day AI CRM charges for AI agents instead of seats. This 2
 type: review
 topic: crm
 updated: 2026-12-26
-summary: "How Day AI's agents and customer memory work, what you pay per agent, and which go-to-market teams it makes sense for."
+summary: "How Day AI's agents work, what you pay for each one, and which teams it makes sense for."
 ---
 
 # Day AI Review (2027): Is It a Good CRM?
 
-Day AI is a CRM that gives your team AI agents with set jobs, and it charges for each agent instead of each person. An agent that manages your pipeline costs $60 a month, and teammates who don't need one pay nothing. The Day AI CRM is a good choice if someone on your team is happy to manage those agents.
+Most CRMs charge you for every person who logs in. Day AI charges you for every AI agent you hire.
 
-It works by building one memory from your team's email, calendar, meetings and Slack. You then set up named agents that work from that memory, a bit like hiring for a role.
+I think that's a fun way to do it. You give an agent a name, a job, and a boss on your team. Everyone who doesn't need an agent gets in for free.
 
-In this review, we cover how many agents you need, which tier they should be on, and whether paying per agent works out cheaper than paying per seat.
+But it also makes the price harder to work out, and some of the things you'd expect from an AI CRM only show up on the $200 and $800 agents. So in this review, I'll go over how Day AI works, what each plan really gets you, and who I think should use it.
 
 ## Is Day AI a good CRM?
 
-**Day AI is a good CRM for go-to-market teams that want AI agents with clear jobs, working from one memory of every customer conversation.** (Go-to-market teams are the people who find, win and keep customers.) Revenue leaders and operations people will get the most from it, especially if they like to design how their agents work.
+**Yes, Day AI is a good CRM if you like the idea of AI agents with set jobs, and someone on your team is happy to manage them.**
 
-It can also be a low-cost option for a small team where not everyone sells. For example, here's what a team of three with two sellers would pay:
+It can also be a cheap one when only some of you sell. Here's what a team of three would pay with two sellers:
 
 ```graphic
 kind: table
@@ -33,73 +33,74 @@ Teammate who helps out | None | [+ Free]
 Total | [~ Billed upfront: $1,440] | $120
 ```
 
-Keep the last row in mind when you budget. Day AI bills annually and upfront, so the first invoice is $1,440.
+Look at that last row, though. The listed prices are for a full year, paid upfront. So your first bill would be $1,440, not $120.
 
-If you'd rather pay per person, you can compare Day AI with Omniscient. Omniscient is an agentic CRM for the whole sales motion, and it includes lead finding on every plan. The first plan, Email, has a pipeline board too, at $39 a seat a month billed yearly. It hasn't been around as long, and you need Pro, at $139, to get call notes.
+If you'd rather pay per person, or you mostly need help finding new customers, take a look at Omniscient as well. It's our product, so I'm obviously biased. I'll compare the two further down.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
-Day AI | day.ai | A customer memory with AI agents that each have a name, a job and a person they report to | [$24 per agent a month, billed annually](https://day.ai/pricing) | GTM teams that want to hire agents for set roles
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Day AI | day.ai | A customer memory with AI agents that each have a name, a job and a person they report to | [$60 a month for the first agent, billed annually](https://day.ai/pricing) | GTM teams that want to hire agents for set roles
+Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that need to find new customers too
 ```
 
-## How Day AI works
+## What is Day AI?
 
-Day AI works by giving you agents that do the work around your conversations. There are three ideas to understand before you look at the features.
+Day AI is a CRM that builds one shared memory out of your team's email, calendar, meetings, and Slack. Then you set up AI agents that work from that memory.
 
 ![Day AI homepage](tool:day.ai)
 
-### Agents do the work after a conversation
+Each agent has a manager, who gives it feedback so it gets better at the job. And what one agent finds out, the others can use too. So if your coworker's agent researched a company on Tuesday, yours won't do it all over again on Wednesday.
 
-When a call ends, your agent turns it into a summary and action items, and it can draft the follow-up. This is what Day AI does best. For example, if you promised to send pricing and then went straight into another call, the draft is ready when you get back.
+You also decide what they're allowed to do. Every tool can be set to always allow, needs approval, or off. I'd let them write drafts freely, but keep approval on for anything a customer will see.
 
-### Agents learn, and they share
+## What are Day AI's main features?
 
-Every agent has a name, a job description and a manager on your team, and that person's feedback teaches it how to do the job. What one agent finds out is also available to the others. If a teammate's agent researched an account on Tuesday, yours doesn't have to do it again on Wednesday.
+Here are Day AI's main features:
 
-### You decide what they're allowed to do
+- **Customer Memory:** one record built from your email, calendar, meetings, and Slack
+- **Meeting recording:** for Zoom, Google Meet, and Microsoft Teams, with a summary and action items
+- **Free teammates:** their meetings and emails still get captured, once you have a Professional agent
+- **Flat price per agent:** no seat fees and no usage fees
+- **Follow-up drafts and action items:** from Turbo
+- **Automated skill slots:** 2 on Turbo, 5 on Professional, and 10 on Executive and Super
+- **Pipeline management:** the agent looks after your deals, from Professional
+- **Campaign sequences:** drafts and sends them, from Professional
+- **Campaigns from your own lists:** from Executive
+- **Contact identification:** finds the right people at a target account, from Executive
+- **Prospecting:** finds brand-new companies, on Super
+- **MCP and connectors:** use it from Claude, or next to a CRM you already have
 
-You can set any tool an agent uses to always allow, needs approval or off, and an audit trail shows what ran. For example, a careful team might allow drafts, but approve anything that goes to a customer.
-
-## Day AI key features
+Let's go over the interesting ones.
 
 ### Customer Memory
 
-[Customer Memory](https://day.ai/) is the shared record that all of Day AI's agents work from. It's built from your email, calendar, meeting recordings and the Slack channels you choose, and it places emails and meetings on the right people, companies and deals. When you need to know what a buyer said about budget, you can ask instead of searching your inbox.
+[Customer Memory](https://day.ai/) is what everything else runs on. It takes your emails, meetings, and the Slack channels you choose, and puts them on the right person, company, and deal. So when you want to know what someone said about their budget, you just ask.
 
-Agents don't get to see everything in it. Each one sees only what the person it reports to can see.
+Agents can't see everything in there. Each one only sees what its manager can see, which I think is the right call.
 
-Setup happens in two parts. Everyone on the team connects a Google account and the notetaker, then a workspace owner adds the shared tools once. If you use Outlook, ask Day AI how this would work for you before paying.
+You can bring in old calls from Gong, Granola, and Fireflies too.
 
-The notetaker records your Zoom, Google Meet and Microsoft Teams calls. Every meeting gets a summary, key points, action items and a list of attendees. You can also bring in call history from Gong, Granola and Fireflies.
+One thing to check: everyone connects a Google account during setup. If your team is on Outlook, ask Day AI how that works before you pay.
 
-### Agent templates
+### Agents you don't have to build from scratch
 
-An agent template is a ready-made role, so you don't have to write an agent from scratch. Day AI has [15 agent templates](https://day.ai/ai-agents) across sales, success, marketing and operations. Here are three of them:
+There are [15 agent templates](https://day.ai/ai-agents), and each one is basically a job. Here are three:
 
-- **Account Executive:** preps every call and drafts follow-ups.
-- **Business Development Representative:** builds lists and books meetings.
-- **Revenue Operations Manager:** runs stages, data and reports.
+- **Account Executive:** gets you ready for calls and drafts your follow-ups
+- **Business Development Representative:** builds lists and books meetings
+- **Revenue Operations Manager:** looks after your stages, data, and reports
 
-Higher plans can use any template at or below their tier. For sellers, the Account Executive is the one to start with, so check which tier it needs.
+If you're a seller, start with the first one. Just check which plan it needs.
 
-Teammates who only help out don't need an agent, since Free still captures their meetings and emails.
-
-You set up an agent in four steps. In the last one, you decide what needs your approval:
+Setting one up takes four steps:
 
 ![How a Day AI agent is set up: pick a template, connect the email, calendar, recordings and Slack it may read, add skills that run on a schedule, an event or when you ask, and set each tool to always allow, needs approval or off](how-agents.svg "Setting up a Day AI agent")
 
-### Skills and automated skill slots
+### Skills, and why the slots matter
 
-A skill is one task an agent knows how to do. Examples include a morning briefing, a deal risk flag, inbox triage or a nudge about a stale deal. You can pick skills from the Skills Library or write your own.
+A skill is one thing an agent knows how to do, like a morning briefing or a warning about a quiet deal. You can take them from a library or write your own.
 
-A skill that runs by itself takes up an automated skill slot, and the number of slots depends on the tier:
-
-- **Turbo:** 2 automated skill slots per agent
-- **Professional:** 5
-- **Executive and Super:** 10
-
-Skills can run as often as every 4 hours. Five slots may sound like plenty, but one seller's agent can fill them quickly:
+If you want a skill to run by itself, it takes up a slot. Five slots sounds like a lot. But look how quickly one seller could use them up:
 
 ```graphic
 kind: table
@@ -112,100 +113,110 @@ Stale deals | 1
 Weekly report | [- None]
 ```
 
-### Pipeline, campaigns and prospecting
+They can run as often as every 4 hours.
 
-What an agent can do for your pipeline depends on its tier:
+### Pipeline and prospecting
 
-1. **Turbo** agents don't do pipeline work.
-2. **Professional** agents manage the pipeline and opportunities, build reports, run analytics with code, and draft and send campaign sequences. Anyone who tracks their own deals needs this one, at $60.
-3. **Executive** agents create campaigns from your lists or customer memory, and find the right people at the accounts you target. They cost $200 a month.
-4. **Super** agents prospect for net-new accounts (companies you haven't worked with yet) that look like your best customers, then load them into your campaigns.
+This is where the plan you pick makes a huge difference:
 
-Super is $800 a month and sold on annual plans only, so one agent is $9,600 for the year. In short, Day AI is affordable for working with the customers you already have, and expensive for finding new ones.
+1. **Turbo** agents don't touch your pipeline at all.
+2. **Professional** agents manage deals, build reports, and send campaign sequences. If you own deals, this is the one you need, at $60.
+3. **Executive** agents build campaigns from your lists and find the right people at companies you're targeting. That's $200 a month.
+4. **Super** agents go out and find new companies that look like your best customers. That's $800 a month, sold by the year, so $9,600.
 
-### Connectors, MCP and integrations
+So Day AI is pretty affordable for looking after the customers you have. For finding new ones, it gets expensive fast.
 
-Connectors let you run Day AI next to a CRM you already have. With its [connectors](https://day.ai/integrations), your agent can read and update records in Salesforce, HubSpot, Attio and Affinity from chat. They also work with outreach tools like lemlist, Instantly, Apollo and Clay.
+### Using it with your current CRM
 
-Day AI also has an [MCP server](https://day.ai/mcp), which is a standard way for AI apps to plug into other tools. It's a connector in Claude's directory, and it works with Cursor and Claude Code too. You get the same tools your agent's tier allows.
+You don't have to switch. Day AI's [connectors](https://day.ai/integrations) let your agent read and update records in Salesforce, HubSpot, Attio, and Affinity. They also work with outreach tools like lemlist, Instantly, Apollo, and Clay.
 
-## Day AI pricing
+There's an [MCP server](https://day.ai/mcp) as well, so you can use Day AI from Claude, Claude Code, or Cursor.
 
-Day AI charges a flat price per agent, no matter how busy the month is. There are no seat fees and no usage pricing.
+## How much does Day AI cost?
 
-These are [Day AI's plans](https://day.ai/pricing) on annual billing, paid upfront:
+You pay a flat price per agent, no matter how busy your month is. Here are [Day AI's plans](https://day.ai/pricing):
 
 ```callout
 Prices are from Day AI's site in December 2026.
 ```
 
-Prices run from $24 to $800 an agent. The step between Professional and Executive is a large one, so check it before you plan on moving up:
-
 ![Day AI plans per agent a month, billed annually: Free $0, Turbo $24, Professional $60, Executive $200 and Super $800 on annual plans only](plans.svg "Day AI plans per agent a month")
 
-- **Free:** $0. Teammates can capture their meetings, emails and interactions, then search, view and share them.
-- **Turbo:** $24 per agent a month. Adds action items, follow-up drafts, task management and web search.
-- **Professional:** $60 per agent a month. Adds pipeline management, reports, analytics and campaign sequences. Every workspace needs at least one Professional or Executive agent.
-- **Executive:** $200 per agent a month. Adds campaigns from lists or customer memory, and contact identification.
-- **Super:** $800 per agent a month, on annual plans only. Adds prospecting for net-new accounts and lookalikes of your best customers.
+- **Free:** $0. Teammates can capture their meetings and emails, then search and share them.
+- **Turbo:** $24 per agent a month. Adds action items, follow-up drafts, and web search.
+- **Professional:** $60 per agent a month. Adds pipeline management, reports, and campaign sequences.
+- **Executive:** $200 per agent a month. Adds campaigns from your lists and contact identification.
+- **Super:** $800 per agent a month, yearly only. Adds prospecting.
 
-You can move an agent up or down a tier at any time, and the bill changes right away. For this reason, we suggest starting small. Buy one Professional agent for $720 a year, let everyone else join free, and see how it does.
-
-Here's what each step up adds:
+The Free plan isn't really a free CRM. You need at least one Professional or Executive agent before anyone else can join for free.
 
 ![What each Day AI plan adds: Free has Gmail and calendar capture, meeting recording and search; Turbo adds tasks, email drafts, web search and 2 skill slots; Professional adds pipeline, campaign sequences, analytics and 5 skill slots; Executive adds campaigns from lists or memory, contact identification and 10 skill slots; Super adds net-new prospecting and 20 Custom Smart Properties](plan-adds.svg "What each Day AI plan adds")
 
-### How much does Day AI cost for a team?
+You can move an agent up or down at any time, and the bill changes right away. So I'd buy one Professional agent for $720 a year, let everyone else in for free, and see how it goes.
 
-The cost depends on how many people get an agent and which tier each one is on. Here are three ways to set up a team of 5:
+### What does it cost for a team of 5?
+
+It depends on how you mix the agents:
 
 ![What a team of 5 pays a month: on Day AI, 1 Professional and 4 Turbo agents cost $156, 5 Professional agents $300 and 5 Executive agents $1,000; on Omniscient, Email costs $195, Multichannel $395 and Pro $695](team-cost.svg "A team of 5's monthly bill")
 
-1. **One Professional agent and four Turbo agents:** $156 a month
+1. **One Professional and four Turbo agents:** $156 a month
 2. **Five Professional agents:** $300 a month
 3. **Five Executive agents:** $1,000 a month
 
-You can save money on a smaller team in the same way, because two sellers don't always need two Professional agents. If one of them only does follow-ups, a Turbo agent is enough. That brings the bill down to $84 a month, or $1,008 for the year.
+The mix can save you money on a small team too. If you have two sellers and one of them only does follow-ups, one Professional and one Turbo agent is $84 a month, or $1,008 for the year.
 
-### Are there volume discounts?
+### Is there a discount for bigger teams?
 
-Yes. Volume discounts apply automatically, but only from 21 agents up:
+Yes, and you don't have to ask for it. It starts at 21 agents:
 
-- **21 to 50 agents:** Turbo is $22, Professional $54 and Executive $180.
-- **51 to 100 agents:** Turbo is $19, Professional $48 and Executive $144.
-- **More than 300 agents:** Turbo is $12, Professional $30 and Executive $117.
+- **21 to 50 agents:** Turbo is $22, Professional is $54, and Executive is $180
+- **51 to 100 agents:** Turbo is $19, Professional is $48, and Executive is $144
+- **More than 300 agents:** Turbo is $12, Professional is $30, and Executive is $117
 
-## Which teams should use Day AI?
+## What I like and don't like about Day AI
 
-Day AI works best when someone on the team is happy to manage the agents. That means writing job descriptions, reading the early drafts and correcting them. With that in mind, it's a good fit for:
+Here are some things I like about Day AI:
 
-- **Revenue operations teams:** They can shape every agent's behavior and roll changes out across the team, including from Claude Code.
-- **Sales teams that run campaigns:** Professional agents draft and send sequences, and Executive agents build campaigns from customer memory.
-- **Customer success teams:** Templates like a renewal radar and an onboarding coach watch over accounts after the sale.
-- **Teams where a few people sell and many people help:** Only the sellers need an agent, and everyone else is free.
+- People who only help out don't cost you anything
+- The bill doesn't go up when you have a busy month
+- You decide what each agent can do without asking
+- You can keep the CRM you already have
 
-It's a harder fit if you want a CRM that's ready to use the same morning, since someone has to set up each agent.
+Here are some cons:
 
-To learn more about how these agents work, read our guide to the [agentic CRM](/blog/agentic-crm/). To see Day AI next to more options, go to our roundup of the [best AI CRMs](/blog/best-ai-crm/).
+- Someone has to set up the agents and keep teaching them
+- The prices shown are for a year, paid upfront
+- Finding new companies costs $800 a month
+- I couldn't find a free trial on the pricing page
 
-## Day AI alternatives to consider
+Overall, it's one of the more interesting AI CRMs out there. But you have to want to manage agents, because that's the whole product.
 
-Teams usually look for an alternative to Day AI for one of three reasons:
+## Who should use Day AI?
 
-- **Prospecting is expensive.** An agent that finds new companies costs $800 a month. For a team of three, that's a big jump from $60.
-- **You pay a year upfront.** Every paid plan is billed annually.
-- **Everyone on the team sells.** In that case, there aren't many free teammates to bring the average down.
+I'd look at it if you're one of these:
 
-If one of these applies to you, here are four CRMs to consider:
+- **A revenue operations person:** you get to shape how every agent behaves, even from Claude Code
+- **A sales team that runs campaigns:** Professional agents write and send them
+- **A customer success team:** there are templates for renewals and onboarding
+- **A team where a few people sell and lots of people help:** you only pay for the sellers
 
-- **Omniscient** is an agentic CRM that includes lead finding in its first plan, so it suits teams that need to find new companies.
-- **Lightfield** is an AI-native CRM with records that update themselves, and it can take the place of several sales tools. You'll need a sales call to get the price. Our [Lightfield CRM review](/blog/lightfield-crm-review/) has the details.
-- **Attio** is a flexible CRM where you design your own objects and agents. It's free for up to 3 users, and custom objects start on Pro.
-- **HubSpot** is a CRM that keeps sales and marketing on one database. Its free plan covers up to 2 users, so a team of three needs a paid one.
+If you want a CRM you can switch on in the morning and use by lunch, this isn't it.
 
-### Day AI vs Omniscient
+New to all of this? Read our guide to the [agentic CRM](/blog/agentic-crm/) first, or see how Day AI stacks up in our list of the [best AI CRMs](/blog/best-ai-crm/).
 
-Omniscient is an agentic CRM with one built-in agent that works across the whole sales motion. It has a lot in common with Day AI, since both keep a shared memory of your conversations and both have AI that works from it. They differ in how many agents you manage, what you pay for and where the work begins:
+## What are the best Day AI alternatives?
+
+These are the ones I'd look at, depending on what's bothering you:
+
+- **Omniscient:** if you need to find new companies. That's in the cheapest plan.
+- **Lightfield:** if you want records that update themselves. You'll need a sales call to get the price, and there's more in our [Lightfield CRM review](/blog/lightfield-crm-review/).
+- **Attio:** if you want to design your own setup. It's free for up to 3 people, and custom objects start on Pro.
+- **HubSpot:** if you want sales and marketing in one place. It's free for up to 2 people.
+
+## Day AI vs Omniscient
+
+These two have a lot in common. Both remember your conversations, and both have AI that works from them. Here's where they split:
 
 ```graphic
 kind: table
@@ -217,57 +228,80 @@ Finding new companies | On Super, $800 a month | [+ On every plan]
 Teammates who only help out | [+ Free] | A paid seat
 ```
 
-### You work with one agent, Otto
+Here are Omniscient's main features:
 
-Otto is Omniscient's built-in agent, and it works from a shared memory called [Omniscience](/product/omniscience/). Instead of setting up an agent for each job, on Pro you pick a [skill](/product/skills/). The usual jobs are ready to use, like the three below, and owners can write more.
+- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
+- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
+- **Email sync:** works with Gmail and Outlook, and goes back up to a year
+- **Calendar sync:** your meetings get saved to the right person and deal by themselves
+- **Pipeline board:** drag deals from the first call to won
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
+- **Chrome extension:** save people from LinkedIn and Sales Navigator
+- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
+- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
+- **Sales forecast:** see what's likely to close, on Pro
+
+### One agent instead of several
+
+With Omniscient, you don't set up an agent for each job. There's just one, and his name is Otto. He works from a shared memory called [Omniscience](/product/omniscience/).
+
+On Pro, you pick a [skill](/product/skills/) when you want something done. The common ones are ready to go, and owners can write more:
 
 ![Omniscient's skills library with Find leads, Research an account and Draft an email](/assets/blog/product/skills.webp "Ready-made skills. Type / in Ask to use one.")
 
-### Finding customers comes with every plan
+### Finding customers is on every plan
 
-Every Omniscient plan can find leads, starting with 750 verified contacts a seat each month on Email. An AI agent keeps looking around the clock. You tell Otto who you sell to, such as finance leads at mid-size software companies, and it comes back with a lead list that includes work emails.
+This is the biggest difference if you ask me. You tell Otto who you sell to, like finance leads at mid-size software companies, and you get a list with work emails. Email, the first plan, comes with 750 verified contacts a seat each month.
 
-### Otto asks before it changes a deal
+### Otto asks first
 
-Day AI lets you set approvals tool by tool, while Otto asks each time. Asking about your deals is part of Pro. In the answer below, it lists the deals that need attention, then notices that one customer's email points to a bigger amount. The deal only changes when the rep presses Confirm:
+In Day AI, you set the approvals for each tool. Otto just asks every time he wants to change a deal.
+
+Here he's going through the deals that close soon. He spots that one customer's email points to a bigger amount, and offers to fix it. (Asking about your deals is on Pro.)
 
 ![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000 with the Confirm button ringed](/assets/blog/product/otto-deals-this-week.webp "Otto suggests the new amount and waits")
 
-### Everyone needs a seat
-
-With Omniscient, everyone needs a paid seat, including teammates who only help out. It doesn't have a phone dialer or bulk marketing email, and as a newer product, it has a shorter track record.
-
-The pipeline board is on every plan, and you need Pro for call notes, the forecast and deal reviews. The board shows each deal's amount, close date and owner by stage:
+You still get a normal pipeline board to look at, and that one's on every plan:
 
 ![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on every plan")
 
-[Omniscient's plans](/pricing/) cost $39 per seat a month on Email, $79 on Multichannel and $139 on Pro, billed yearly, and Enterprise has a custom price. For a team of three, that's $117, $237 or $417 a month. To find new companies by email, Omniscient Email costs far less than a Super agent at $800. If you mostly want meeting notes and help with the customers you have, Day AI's $120 is the better price, because our call notes are on Pro at $417. Pro also covers briefs, the forecast and 1,500 verified contacts a seat each month.
+### Which one costs less?
 
-If you're moving from HubSpot, Salesforce, Attio or Pipedrive, Omniscient can import your data.
+[Omniscient](/pricing/) is $39 per seat a month on Email, $79 on Multichannel, and $139 on Pro, billed yearly. Enterprise is a custom price. For three people, that's $117, $237, or $417 a month.
 
-👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=day-ai-review&start=crm)**
+So it depends on what you need:
 
-## Conclusion
+- **If you want to find new companies,** Omniscient Email is a lot cheaper than an $800 Super agent.
+- **If you want meeting notes and help with the customers you have,** Day AI is cheaper. It's $120 for that team of three, and our call notes are on Pro at $417.
 
-Day AI is a strong choice for teams that want AI agents with clear jobs and have someone to manage them. Start with one Professional agent for whoever has the most client meetings, and add another when you trust the first.
+Also, everyone needs a paid seat with us, even people who only help out. There's no phone dialer or bulk marketing email. And we're newer, with a shorter track record.
 
-Before you choose, check what prospecting costs. If you mostly need help finding new clients, [Omniscient](/) is the strongest option for teams that want one agentic CRM for the whole sales motion. [Lead finding](/product/find-leads/) comes with the first plan, on [a memory](/product/omniscience/) the whole team shares, and Pro adds [skills](/product/skills/) for each job.
+If you're moving from HubSpot, Salesforce, Attio, or Pipedrive, you can import your data.
 
-Omniscient is free to try for 14 days, which is enough time to see whether Otto finds companies you'd want to call.
+**[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=day-ai-review&start=crm)**
+
+## Final verdict: is Day AI worth it?
+
+If you have someone who'd enjoy managing a few AI agents, I think it is. Start with one Professional agent for whoever has the most meetings. Add a second when you trust the first.
+
+If finding new customers is the hard part for you, I'd go with [Omniscient](/). You get [lead finding](/product/find-leads/) and [a shared memory](/product/omniscience/) from the first plan, and [skills](/product/skills/) on Pro. It's free for 14 days, so you can see if Otto finds companies you'd actually want to call.
 
 ```faq
 Q: How is Day AI priced?
-A: You pay per agent, billed annually and upfront. Turbo agents cost $24 a month, Professional $60, Executive $200 and Super $800. A single Professional agent comes to $720 for the year. Teammates who only capture meetings and email are free once the workspace has a Professional agent or higher.
+A: You pay per agent, and the listed prices are for a year paid upfront. Turbo is $24 a month, Professional is $60, Executive is $200 and Super is $800. Teammates are free once you have a Professional agent or higher.
 Q: Does Day AI have a free plan?
-A: Yes, but only for teammates. The Free plan lets them capture their meetings, emails and interactions, then search, view and share them. Every workspace still needs at least one paid Professional or Executive agent, so a team's first agent starts at $60 a month, billed annually.
+A: Sort of. Teammates can capture and search their meetings and emails for free, but only if the workspace has at least one Professional or Executive agent. So your team starts at $60 a month.
 Q: Can Day AI replace a CRM?
-A: Yes, it works as a CRM on its own. Its agents create and update people and organizations, and Professional agents manage the pipeline and opportunities with custom properties and views. If you'd rather keep your current CRM, Day AI also connects to Salesforce, HubSpot, Attio and Affinity.
+A: Yes. It keeps your people and companies updated, and Professional agents manage your deals. If you'd rather keep what you have, it also connects to Salesforce, HubSpot, Attio and Affinity.
 Q: What can a Day AI agent do?
-A: A Day AI agent is an AI worker with a name, a job description and a person it reports to. It starts from a template, such as Business Development Representative or Account Executive, and reads the shared customer memory. It then runs skills on a schedule, when something happens or when you ask. You choose which tools need your approval.
+A: It depends on its job. An Account Executive agent gets you ready for calls and drafts follow-ups, for example. Agents run skills on a schedule, when something happens, or when you ask. You choose what needs your approval.
 Q: What's the best option if Day AI's pricing doesn't fit your team?
-A: We'd recommend Omniscient, an agentic CRM for the whole sales motion, from $39 a seat a month billed yearly. Its agent, Otto, finds leads on every plan, and on Pro, at $139, it writes up calls and suggests deal updates. If you mainly want records that update themselves in one system, look at Lightfield as well.
+A: I'd go with Omniscient, which we make. It finds leads from $39 a seat a month, billed yearly, and Pro at $139 adds call notes and deal updates. If you just want records that update themselves, look at Lightfield too.
 ```
 
 ```cta
-Ready to use Omniscient? Try one agentic CRM for the whole sales motion next to Day AI, on your real deals.
+Would you rather have one agent than five? Meet Otto. Omniscient is free to try for 14 days.
 ```

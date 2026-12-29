@@ -6,32 +6,26 @@ meta_description: "HubSpot CRM pricing explained for 2027: the free CRM, Sales H
 type: pricing
 topic: crm
 updated: 2026-12-26
-summary: "HubSpot's CRM is free for 2 users, but the plan most growing teams want has an onboarding fee. Here's what each plan includes and what a team of 5 pays in year one."
+summary: "HubSpot's CRM is free for 2 users, but the plan most growing teams want has a $1,500 onboarding fee. Here's what each plan includes and what a team of 5 pays in year one."
 ---
 
 # HubSpot CRM Pricing: Plans and Costs Explained (2027)
 
-HubSpot is a CRM platform with sales, marketing and service tools on one database. The CRM is free for two people. For five people, it costs from $100 a month on Sales Hub Starter, or from $450 a month on Professional plus a one-time $1,500 onboarding fee.
+HubSpot's CRM is free. HubSpot's CRM also costs a team of five at least $6,900 in the first year.
 
-That brings Professional to at least $6,900 in the first year. The jump from Starter to Professional is the hardest part of HubSpot CRM pricing to decide on, so this guide explains what you get on each side of it.
+Both of those are true, and it all depends on which plan you end up on. The free one is great for two people. The first paid plan is pretty cheap. And then there's Professional, which is where the price takes off.
 
-We focus on Sales Hub, which is the part of HubSpot built for sales teams, and use a team of five for the math.
+So in this post, I'll go over what's in each plan, the extra costs that are easy to miss, and a few ways to pay less. I'm sticking to Sales Hub, since that's the part of HubSpot made for sales teams.
 
 ## How much does HubSpot CRM cost?
 
-**HubSpot's CRM is free for up to 2 users, Sales Hub Starter starts at $20 per seat a month with lower prices for new customers, and Professional costs $90 to $100 per seat a month plus a one-time $1,500 onboarding fee.** Enterprise starts at $150 per seat a month, with a one-time $3,500 onboarding fee.
+**HubSpot's CRM is free for up to 2 users. Sales Hub Starter is from $20 per seat a month, and Professional is $90 to $100 per seat plus a one-time $1,500 onboarding fee. Enterprise is from $150 per seat, plus $3,500 for onboarding.**
 
 ```callout
 Prices are from HubSpot's site in November 2026.
 ```
 
-```tools
-Name | Domain | What it is | Starting price | Best for
-HubSpot | hubspot.com | A CRM platform with sales, marketing, service and website tools on one database | [Free CRM for up to 2 users](https://www.hubspot.com/pricing/sales) | Teams that want sales and marketing on one database
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
-```
-
-Here are all of [HubSpot's Sales Hub plans](https://www.hubspot.com/pricing/sales) in one table:
+Here are all of [HubSpot's Sales Hub plans](https://www.hubspot.com/pricing/sales):
 
 | Plan | Price per seat a month | HubSpot Credits a month | One-time onboarding |
 |---|---|---|---|
@@ -40,49 +34,77 @@ Here are all of [HubSpot's Sales Hub plans](https://www.hubspot.com/pricing/sale
 | Professional | $90 to $100, by how you pay | 3,000 | $1,500 |
 | Enterprise | From $150 | 5,000 | $3,500 |
 
-The chart below puts the onboarding fee next to the seat price:
+And here's the same thing as a chart, so you can see the jump:
 
 ![HubSpot Sales Hub plans per seat a month: Free $0 for up to 2 users; Starter from $20 with 500 HubSpot Credits and a lower price for new customers; Professional $90 to $100 with 3,000 credits and a $1,500 onboarding fee; Enterprise from $150 with 5,000 credits and a $3,500 onboarding fee](plans.svg "Sales Hub plans per seat a month")
 
-You can pay for the paid plans monthly or yearly. Prices are in US dollars before tax, so your total also depends on the exchange rate if you use another currency. If you only want the free CRM, you can sign up from the homepage:
+You can pay monthly or yearly, and new customers often get a lower price on Starter. Prices are in US dollars, before tax.
+
+I also compare HubSpot with Omniscient further down. We make Omniscient, so read that part with that in mind.
+
+```tools
+Name | Domain | What it is | Starting price | Best for
+HubSpot | hubspot.com | A CRM platform with sales, marketing, service and website tools on one database | [Free CRM for up to 2 users](https://www.hubspot.com/pricing/sales) | Teams that want sales and marketing on one database
+Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that need to find new customers too
+```
+
+## What are HubSpot's main features?
+
+HubSpot is a CRM with sales, marketing, support, and website tools that all share the same customer data. You can sign up for the free one from the homepage:
 
 ![HubSpot homepage](tool:hubspot.com)
+
+Here are HubSpot's main features:
+
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Email tracking:** get a notification when someone opens your email
+- **Email templates:** save your best emails and share them with your team
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Meeting links:** let people book a time on your calendar
+- **Reporting dashboard:** one place for your sales, marketing, and support numbers
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **App marketplace:** connects to over 2,000 apps
+- **Mobile app:** for iPhone and Android
+- **Calling:** 500 minutes a month on Starter, 3,000 on Professional, and 12,000 on Enterprise
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forecasting:** also on Professional
 
 ## What do you get on each HubSpot plan?
 
 ### Free
 
-Free is a basic version of the CRM for one or two people. It costs $0, with no credit card and no end date, and it includes:
+It's $0 for one or two people. There's no credit card and no end date. You get:
 
-- Contact, company and deal management
-- Deal pipelines
-- Email tracking, templates and scheduling
-- 1 personal meeting link
-- Up to 10 reporting dashboards
+- Contacts, companies, and deals
+- A deal pipeline
+- Email tracking, templates, and scheduling
+- 1 meeting link
+- Up to 10 dashboards
 - Breeze Assistant, HubSpot's AI helper
 
-The deal pipeline is worth setting up first. A pipeline is the list of stages a deal goes through, and in HubSpot each stage has a name and a chance of winning:
+I'd set up the pipeline first. You name your stages and give each one a chance of winning:
 
 ![HubSpot deal pipeline settings listing stages such as Pilot / Proof of Concept, Procurement & Legal Review, Closed Won and Closed Lost, each with a win probability, while a new Manager Approved stage is added](/assets/blog/hubspot-crm-review/hubspot-pipeline.webp "Setting up deal stages. Image: HubSpot Knowledge Base")
 
-For two people who sell, this can be enough. Once a third person needs access, you have to choose a paid plan.
+For two people who sell, this can honestly be enough. But once a third person needs to get in, you have to pay.
 
-### Sales Hub Starter
+### Starter: from $20 per seat
 
-Starter is the first paid plan, for small teams that want calling and simple automation. Five people pay from $100 a month. It adds:
+Starter is for small teams that want calling and some simple automation. For five people, it's from $100 a month. It adds:
 
 - Up to 15 pipelines
-- Up to 50 workflows, with some limits on triggers and actions
-- 500 calling minutes and 1 HubSpot phone number
-- Up to 30 dashboards, with 50 reports each
+- Up to 50 workflows, with some limits on what they can do
+- 500 calling minutes and 1 phone number
+- Up to 30 dashboards
 - 1,000 meeting links
 - 500 HubSpot Credits a month
 
-The calling minutes are for calls you make inside HubSpot. When a rep clicks a number in the contacts list, the dial pad opens next to it:
+You can call people right from your contacts list:
 
 ![A HubSpot contacts list with a phone number selected and the HubSpot calling window open with a dial pad](/assets/blog/hubspot-crm-review/hubspot-calling.webp "Calling a contact from the contacts list. Image: HubSpot Knowledge Base")
 
-Starter doesn't include sequences or the forecast tool. A sequence is a set of emails that follows up with a buyer on its own, so without one, each rep has to remember who to write to. Here's how the two plans compare when a buyer goes quiet:
+But there are two big things missing: sequences and the forecast. A sequence is a set of follow-up emails that go out by themselves. Without one, you have to remember to chase everyone. Here's what that means when a buyer goes quiet:
 
 ```graphic
 kind: cols
@@ -98,49 +120,49 @@ col: Professional | [+ From $450 a month]
 + The forecast shows what's still likely to close
 ```
 
-### Sales Hub Professional
+### Professional: $90 to $100 per seat
 
-Professional is a plan for teams that want follow-up to run on its own. It costs $90 to $100 per seat a month, depending on how you pay, plus the $1,500 onboarding fee. Since a Professional seat costs more than four times as much as a Starter seat, check that you'll use these features:
+This is the plan most growing sales teams want, and it's more than four times the price of Starter. So make sure you'll use what's in it:
 
-- **Sequences:** emails that follow up with a buyer and stop when they reply or book a meeting. You get 5,000 sequences per account, up to 10 email templates in each, and 500 email sends per user a day.
-- **Forecasting:** default and custom forecasting.
-- **Reporting:** up to 100 custom reports and 75 dashboards.
-- **Automation:** up to 300 workflows and 100 pipelines.
-- **Playbooks and lead scoring:** up to 5 playbooks and 5 lead scores.
-- **Calls:** 3,000 calling minutes, up to 3 phone numbers, and 750 hours of call transcription and coaching a month.
-- **Credits:** 3,000 HubSpot Credits a month.
+- **Sequences:** follow-ups that stop when someone replies or books a meeting. You can have 5,000 per account, with up to 10 email templates in each, and send 500 emails per user a day.
+- **Forecasting:** see what your team expects to sell
+- **Reports:** up to 100 custom reports and 75 dashboards
+- **Automation:** up to 300 workflows and 100 pipelines
+- **Playbooks and lead scoring:** up to 5 of each
+- **Calling:** 3,000 minutes, 3 phone numbers, and 750 hours of call transcripts a month
+- **Credits:** 3,000 a month
 
-The screenshot below shows the first email in a sequence. HubSpot fills in the company and first name for each buyer:
+Here's the first email in a sequence. HubSpot fills in the name and company for you:
 
 ![A HubSpot sequence step, Automated Email Day 1, with company and first name tokens in the email and a menu to edit, replace or clone the email](/assets/blog/hubspot-crm-review/hubspot-sequence.webp "A sequence email step. Image: HubSpot Knowledge Base")
 
-The forecast tool shows what the team expects to sell. Each rep submits the amount they expect to close, with a note:
+And here's the forecast. Everyone sends in what they think they'll close:
 
 ![The HubSpot forecast tool showing goal, closed won, gap and forecast submission for all teams, with a panel to submit a forecast amount and note for Q3 2025](/assets/blog/hubspot-crm-review/hubspot-forecast.webp "The forecast tool. Image: HubSpot Knowledge Base")
 
-### Sales Hub Enterprise
+### Enterprise: from $150 per seat
 
-Enterprise is a plan for large sales teams with several levels of managers. It starts at $150 per seat a month, plus $3,500 for onboarding, and includes:
+Enterprise is for big sales teams with a few layers of managers. It has:
 
 - Up to 1,000 workflows and 350 pipelines
 - Up to 500 custom reports and 100 dashboards
-- Conversation intelligence with tracked terms
-- Forecasting across team levels, and deal journey analytics
-- Up to 1,000 email sends per user a day from sequences
-- 12,000 calling minutes and 1,500 hours of transcription a month
+- Conversation intelligence, which tracks words you choose across calls
+- Forecasting across team levels
+- Up to 1,000 sequence emails per user a day
+- 12,000 calling minutes and 1,500 hours of transcripts a month
 - 5,000 HubSpot Credits a month
 
-Enterprise has more than one type of seat, and a Sales Seat costs twice as much as a Core Seat. You can see the prices on the screen for buying them:
+There's more than one kind of seat here, and a Sales Seat costs twice as much as a Core Seat. So check which ones you're buying:
 
 ![HubSpot's Buy additional seats screen for Enterprise, listing Core Seat at $75, Sales Seat at $150, Commerce Seat at $140 and Service Seat at $150 per month per seat, each with a quantity box](hubspot-seats.webp "Buying Enterprise seats. Image: HubSpot Knowledge Base")
 
-This chart sums up what each plan adds to the one before it:
+Here's a quick summary of what each plan adds:
 
 ![What each HubSpot Sales Hub plan adds: Free has contacts, deal pipelines, email tracking, meetings and Breeze Assistant; Starter adds up to 15 pipelines, 50 workflows and 500 calling minutes; Professional adds sequences, forecasting, playbooks, custom reports and lead scoring; Enterprise adds conversation intelligence, deal journey analytics and up to 1,000 workflows](plan-adds.svg "What each Sales Hub plan adds")
 
 ## What does a team of 5 pay in the first year?
 
-In the first year, a team of five pays from $1,200 on Starter and from $6,900 on Professional. These totals use the lowest seat price on each plan:
+Here's the math, using the lowest seat price on each plan:
 
 | Plan | A month | Onboarding, once | First year |
 |---|---|---|---|
@@ -148,38 +170,28 @@ In the first year, a team of five pays from $1,200 on Starter and from $6,900 on
 | Professional | From $450 | $1,500 | From $6,900 |
 | Enterprise | From $750 | $3,500 | From $12,500 |
 
-The onboarding fee only affects year one. On Professional, it works out to $125 a month over 12 months. From the second year, five seats cost from $5,400.
+The onboarding fee is only in year one. After that, five Professional seats are from $5,400 a year.
 
-### Is HubSpot Professional worth it?
-
-In the first year, Professional costs five people $5,700 more than Starter. Whether that pays off depends on your deals:
-
-- **It's probably worth it** if automatic follow-up and forecasting would win you a few extra deals. At $3,000 a deal, two of them cover the difference.
-- **It can probably wait** if you send around ten quotes a month. A calendar reminder may be enough for now.
+So is Professional worth it? For five people, it's $5,700 more than Starter in the first year. If automatic follow-ups would win you two extra deals at $3,000 each, it's already paid for itself. If you send ten quotes a month, a calendar reminder will probably do for now.
 
 ## HubSpot costs that are easy to miss
 
-### The onboarding fee
+There are four of these:
 
-HubSpot requires the onboarding fee on Professional and Enterprise, so include it in your budget from the start. Free and Starter don't have one.
+- **Onboarding is required.** You can't skip it on Professional or Enterprise. On Professional, it works out to $125 a month over your first year.
+- **You can't drop seats until you renew.** If someone leaves in March, you keep paying for their seat.
+- **Other hubs cost extra.** Marketing Hub, Service Hub, and the quoting tools in Revenue Hub are all sold separately.
+- **AI agents run on credits.** If you use a lot of them, you may need to buy more.
 
-### Seats you no longer use
-
-You can add seats, but you can't reduce them until your next renewal. For example, if a rep leaves in March, you keep paying for their seat until then.
-
-### Other hubs and more credits
-
-Marketing Hub, Service Hub and the quoting tools in Revenue Hub are sold separately, and tax isn't in the prices. Teams that run many AI agents may also need more HubSpot Credits than their plan includes.
-
-Each of these is a separate line on your account. The account below has a Marketing Hub plan, one extra seat and 5,000 extra credits:
+Each one is its own line on your account. This one has a Marketing Hub plan, an extra seat, and 5,000 extra credits:
 
 ![The Products and Add-ons section of HubSpot's Account and Billing page, listing a Marketing Hub Professional plan, 1 additional Core Seat, 5,000 additional HubSpot Credits and a total of 3,000 included plus 5,000 additional credits](hubspot-products.webp "Products and add-ons in Account and Billing. Image: HubSpot Knowledge Base")
 
 ### What are HubSpot Credits?
 
-HubSpot Credits are units that pay for power features and AI agents, including the custom agents you make in Agent Builder. You get 500 a month on Starter, 3,000 on Professional and 5,000 on Enterprise.
+Credits pay for HubSpot's AI agents and some of its fancier features. You get 500 a month on Starter, 3,000 on Professional, and 5,000 on Enterprise.
 
-Credits don't roll over. Whatever is left at the end of the period expires, so credits you don't use in a slow January aren't there for a busy February. Here's an example on Professional:
+The annoying part is that they don't roll over. Whatever you don't use is gone:
 
 ```graphic
 kind: table
@@ -191,17 +203,17 @@ February | 3,000 | 4,000 | [- 1,000 over]
 Both months | 6,000 | 5,200 | [~ Still short in February]
 ```
 
-If AI agents are the main reason you're buying HubSpot, set a monthly limit during setup and check your usage each week. The total, the reset date and a button to add credits are all in Account and Billing:
+If AI agents are the reason you're buying HubSpot, check your usage every week. You'll find it in Account and Billing:
 
 ![The HubSpot Credits card in Account and Billing showing 0 of 8,000 credits used, a reset date and Add credits and Manage usage buttons, next to a Marketing Contacts card](hubspot-credits-overview.webp "HubSpot Credits in Account and Billing. Image: HubSpot Knowledge Base")
 
-The top bar has a quicker view of your usage. It also has a Set monthly limits button, which you should use before you turn on an agent:
+There's also a quick view in the top bar, with a button to set a monthly limit. Do that before you turn on your first agent:
 
 ![The HubSpot Credits usage pop-up in the top bar showing 950 of 20,000 credits used, a reset date and View usage and Set monthly limits buttons](hubspot-credits-usage.webp "The credits meter. Image: HubSpot Knowledge Base")
 
-## 5 ways to pay less for HubSpot
+## How do you pay less for HubSpot?
 
-The first step is to count who needs a paid seat. View-only seats are free, and every paid plan has as many as you like. Here's what changes if two of your five people only check the numbers:
+Start by counting who really needs a paid seat. View-only seats are free on every paid plan, and you can have as many as you want. Here's what happens if two of your five people only look at the numbers:
 
 ```graphic
 kind: table
@@ -214,87 +226,114 @@ Onboarding, once | $1,500 | $1,500
 First year | From $6,900 | [+ From $4,740]
 ```
 
-These are the five ways to lower your bill, starting with seats:
+Here are all the ways I'd try to bring the bill down:
 
-1. **Use view-only seats.** Count who edits records and who only reads them, then buy seats for the first group.
-2. **Apply for the startup discount.** Seed and Series A founders can get 90% off the first year through [HubSpot for Startups](https://www.hubspot.com/startups).
-3. **Ask for new-customer pricing.** HubSpot has lower Starter prices for new customers.
-4. **Start on Starter.** Move to Professional when you're losing quotes because no one followed up.
-5. **Buy seats for the team you have today.** You can add a seat later, but you can't drop one before renewal.
+1. **Use view-only seats.** Only pay for people who edit things.
+2. **Apply for the startup discount.** Seed and Series A founders can get 90% off the first year with [HubSpot for Startups](https://www.hubspot.com/startups).
+3. **Ask about new-customer pricing.** It's lower on Starter.
+4. **Stay on Starter for a while.** Move up when you're losing deals because nobody followed up.
+5. **Buy seats for today's team.** You can always add one later, but you can't take one away.
 
-## HubSpot vs Omniscient, Close and Copper pricing
+## What I like and don't like about HubSpot's pricing
 
-HubSpot Starter is the cheapest first plan in this chart for a team of 5. Professional is close to Close Growth, even before you add onboarding, and most of the other plans fall in between. Omniscient Pro costs the most, because it includes verified contacts, LinkedIn automation and call notes in the seat price.
+Here are some things I like about it:
 
-The chart doesn't include HubSpot's onboarding fee, which comes on top of these bars:
+- The free plan is really useful, and it doesn't run out
+- View-only seats don't cost anything
+- Starter is cheap for a small team
+
+Here are some cons:
+
+- Sequences and forecasting are both locked behind Professional
+- You have to pay for onboarding, whether you want help or not
+- Unused credits disappear
+- You're stuck with your seats until you renew
+
+Overall, HubSpot is a great deal at the bottom and a fair one at the top. It's the bit in the middle that hurts.
+
+## How does HubSpot compare with other CRMs on price?
+
+Starter is the cheapest first plan here for five people. Professional is close to Close Growth, and that's before the onboarding fee, which isn't in the chart:
 
 ![What a team of 5 pays a month from each plan's lowest seat price: HubSpot Starter from $100 and Professional from $450 plus onboarding; Omniscient Email $195, Multichannel $395 and Pro $695; Close Essentials $175 and Growth $495; Copper Basic $115 and Professional $295](compare.svg "A team of 5 users, lowest seat price")
 
-Here's what each CRM is and what it costs per seat a month. The last three are on yearly billing:
+Here's what each one costs per seat a month. The last three are billed yearly:
 
-- **HubSpot** is a CRM platform for teams that want sales and marketing on one database. Starter costs from $20, and Professional costs $90 to $100 plus onboarding.
-- **Omniscient** is an agentic CRM for B2B teams that want help finding buyers as well as tracking them. It costs [$39 on Email, $79 on Multichannel and $139 on Pro](/pricing/), and Enterprise has a custom price.
-- **Close** is a sales CRM for teams that sell mostly by phone. It costs [$35 on Essentials and $99 on Growth](https://www.close.com/pricing), plus calling and SMS usage.
-- **Copper** is a CRM for service businesses that work in Google Workspace. It costs [$23 on Basic and $59 on Professional](https://www.copper.com/pricing).
+- **HubSpot:** from $20 on Starter, and $90 to $100 on Professional plus onboarding. Best if you want sales and marketing together.
+- **Omniscient:** [$39 on Email, $79 on Multichannel, and $139 on Pro](/pricing/). Best if you need help finding buyers.
+- **Close:** [$35 on Essentials and $99 on Growth](https://www.close.com/pricing), plus calling and texting. Best if you sell by phone.
+- **Copper:** [$23 on Basic and $59 on Professional](https://www.copper.com/pricing). Best if you work in Google Workspace.
 
-We cover each one in our reviews of [HubSpot](/blog/hubspot-crm-review/), [Close](/blog/close-crm-review/) and [Copper](/blog/copper-crm-review/).
+There's a full review for each: [HubSpot](/blog/hubspot-crm-review/), [Close](/blog/close-crm-review/), and [Copper](/blog/copper-crm-review/).
 
-### Where Omniscient fits
+### Where does Omniscient fit in?
 
-Omniscient is an agentic CRM for the whole sales motion, from finding buyers to closing deals. Its built-in agent, Otto, works from a shared memory called [Omniscience](/product/omniscience/), which keeps every conversation you have with a customer.
+Let me start with when you shouldn't buy it. If you send a newsletter to your whole contact list, use HubSpot, because we don't do bulk marketing email. We don't have a phone dialer either. And if you mainly want call notes and a forecast, HubSpot Professional costs less per seat than our Pro plan. We're also a newer product with a shorter track record.
 
-HubSpot is the better buy for some teams. Omniscient doesn't send bulk marketing email, so if you want to send a monthly newsletter to your whole contact list, use HubSpot. Omniscient has no phone dialer either, and its forecast and call notes only start on Pro, which costs more per seat than HubSpot Professional. It's also a newer product with a shorter track record.
+Where Omniscient is better is the sales work itself. Here are its main features:
 
-Omniscient suits teams with one of the two problems below.
+- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
+- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
+- **Email sync:** works with Gmail and Outlook, and goes back up to a year
+- **Calendar sync:** your meetings get saved to the right person and deal by themselves
+- **Pipeline board:** drag deals from the first call to won
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
+- **Chrome extension:** save people from LinkedIn and Sales Navigator
+- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
+- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
+- **Sales forecast:** see what's likely to close, on Pro
 
-#### You don't have enough of the right buyers
+If you don't have enough buyers, you describe who you want to reach, and Otto (our AI agent) makes you a list with work emails. That's on every plan.
 
-When you describe who you want to reach, Otto builds a list with work emails, on every plan. On Pro, you also see which companies are already looking at your website. In this example, Brightline Freight has been back four times, so a rep would write to them first:
+On Pro, you can also see which companies are looking at your website:
 
 ![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "Companies visiting your website, on Pro and up")
 
-#### No one trusts the numbers in the CRM
-
-On Pro, after a call, Otto suggests what should change on the deal, such as the amount or close date, with the buyer's words beside it. On the deal below, it suggests an earlier close date and a clearer next step, and the rep accepts or rejects each one with the check mark or the X:
+And if nobody trusts the numbers in your CRM, Pro helps with that too. After a call, Otto suggests what should change on the deal and shows you what the buyer said. You accept it with the check mark or skip it with the X:
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggestions waiting on a deal")
 
-You can also ask Otto which deals need attention this week. It names each one, says what it's waiting for and offers to fix an amount that's out of date:
+You can also just ask which deals need attention this week:
 
 ![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000 with the Confirm button ringed](/assets/blog/product/otto-deals-this-week.webp "Nothing changes until you press Confirm")
 
-[Omniscient's plans](/pricing/) have no onboarding fee, and the CRM's AI is part of the seat price. On yearly billing:
+It all comes from [Omniscience](/product/omniscience/), which is a shared memory of every conversation you've had with a customer.
 
-- **Email:** $39 per seat a month, with unlimited outreach emails, 750 verified contacts and the pipeline board. Five seats cost $195, or $2,340 for the year.
-- **Multichannel:** $79 per seat a month, with 1,000 verified contacts, plus LinkedIn automation from your own account. Five seats cost $395.
-- **Pro:** $139 per seat a month, with 1,500 verified contacts, plus call notes, deal updates, website visitors, deal reviews and the forecast. Five seats cost $695, or $8,340 for the year.
-- **Enterprise:** a custom price, with SSO, SCIM and audit logs.
+[Omniscient's plans](/pricing/) don't have an onboarding fee. Billed yearly, they are:
 
-On monthly billing, Email is $47, Multichannel $95 and Pro $167 per seat. There's a 14-day free trial of Pro with no card.
+- **Email:** $39 per seat a month, with 750 verified contacts and unlimited outreach emails. Five seats are $195 a month, or $2,340 a year.
+- **Multichannel:** $79 per seat a month, with 1,000 verified contacts and LinkedIn automation. Five seats are $395 a month.
+- **Pro:** $139 per seat a month, with 1,500 verified contacts, call notes, deal updates, and the forecast. Five seats are $695 a month, or $8,340 a year.
+- **Enterprise:** a custom price, with SSO, SCIM, and audit logs.
 
-👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=hubspot-crm-pricing&start=crm)**
+If you pay monthly, it's $47, $95, and $167. You can try Pro free for 14 days without a card.
 
-## Conclusion
+**[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=hubspot-crm-pricing&start=crm)**
 
-HubSpot is a good deal for a team of two on the free CRM, and for a larger team that uses everything in Professional. If your team is somewhere in the middle, add up the first year with onboarding before you decide.
+## Which HubSpot plan should you pick?
 
-If what you need is more buyers, you can get them for less than Professional: five people pay $195 a month on Omniscient Email, with lead lists and follow-up emails included. If you also want deals updated from your calls, Omniscient Pro costs more than Professional, at $695. [Omniscient](/) is the strongest option for teams that want one agentic CRM for the whole sales motion, with [lead finding](/product/find-leads/), [one shared memory](/product/omniscience/) and, on Pro, [skills](/product/skills/) in a single CRM.
+If there are two of you, go with the free one. Don't overthink it.
 
-Whichever you choose, start by counting who needs a paid seat and who only needs to view the data.
+If there are three or more and you're okay with following up by hand, get Starter. And if you do a lot of marketing and need sequences and a forecast, Professional is worth it. Just put that $1,500 in your budget first.
+
+If what you really need is more people to sell to, I'd go with [Omniscient](/). Five people pay $195 a month on Email, and that comes with [lead finding](/product/find-leads/), follow-up emails, and [a shared memory](/product/omniscience/). You'd need Pro for [skills](/product/skills/) and deal updates, and that one costs more than HubSpot Professional.
 
 ```faq
 Q: What does HubSpot's CRM cost per user?
-A: HubSpot's CRM is free for up to 2 users. After that, Sales Hub Starter starts at $20 per seat a month, with lower prices for new customers. Professional costs $90 to $100 per seat a month plus a one-time $1,500 onboarding fee, and Enterprise starts at $150 per seat a month plus $3,500 for onboarding.
+A: It's free for up to 2 users. After that, Starter is from $20 per seat a month, Professional is $90 to $100 plus a one-time $1,500, and Enterprise is from $150 plus a one-time $3,500.
 Q: Is HubSpot's CRM really free?
-A: Yes, for up to 2 users, with no credit card and no end date. You get contact and deal management, deal pipelines, email tracking, a meeting link, up to 10 dashboards and Breeze Assistant. When a third person needs to work in it, you'll need a paid Sales Hub plan.
+A: Yes, for 2 users, with no credit card and no end date. You get contacts, deals, a pipeline, email tracking, a meeting link, up to 10 dashboards and Breeze Assistant.
 Q: Is HubSpot's onboarding fee required?
-A: Yes, on Sales Hub Professional ($1,500) and Enterprise ($3,500). It's a one-time fee that helps teams set up the platform. Free and Starter don't have one. For five people on Professional, it adds $125 a month to the first year, so include it when you compare HubSpot with other CRMs.
+A: Yes, on Professional ($1,500) and Enterprise ($3,500). You only pay it once. Free and Starter don't have one.
 Q: Do HubSpot Credits roll over?
-A: No, unused credits expire at the end of each period. Starter includes 500 credits a month, Professional 3,000 and Enterprise 5,000. They pay for power features and AI agents, so if you run many agents, keep an eye on the usage meter.
+A: No, whatever you don't use expires. You get 500 a month on Starter, 3,000 on Professional and 5,000 on Enterprise.
 Q: What's a good alternative if HubSpot costs too much?
-A: We'd recommend Omniscient, which is an agentic CRM for the whole sales motion. It has AI in every seat from $39 a month billed yearly, no onboarding fee and a 14-day free trial. If you mainly want sales and marketing in one place, HubSpot may still be the better fit.
+A: I'd look at Omniscient, which is ours. It starts at $39 a seat a month billed yearly, with lead lists and follow-up emails included and no onboarding fee. If you need marketing tools too, HubSpot may still be the better fit.
 ```
 
 ```cta
-Ready to use Omniscient? Try one agentic CRM for the whole sales motion next to HubSpot, on your real deals.
+No onboarding fee, and no card needed. Try Omniscient free for 14 days.
 ```

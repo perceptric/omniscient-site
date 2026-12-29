@@ -6,159 +6,165 @@ meta_description: "Close CRM puts calling, email and SMS in one tool. This 2027 
 type: review
 topic: crm
 updated: 2026-12-26
-summary: "How Close CRM handles calling, email, SMS and AI, what the plans and phone usage really cost, and which sales teams should use it."
+summary: "How Close handles calls, texts, email and AI, what it really costs with usage, and who should use it."
 ---
 
 # Close CRM Review (2027): Is It a Good CRM?
 
-Close is a sales CRM with calling, email and SMS built in, so a rep can call a lead, text them and send a quote from the same screen. That makes Close CRM a good choice if your team sells by phone, because you don't need a separate phone system. Budget for the Growth plan at $99 a user a month billed yearly, where the Power Dialer starts, and add your phone usage on top.
+Most CRMs treat phone calls like an afterthought. You get a phone number field, and that's about it.
 
-This review explains what Close does, what each plan includes, and how to work out your real monthly bill before you sign up.
+Close is the opposite. Calling is built right in, along with email and texting. So you can call someone, text them, and send them a quote without leaving the page.
+
+If your team sells by phone, that's a really big deal. If it doesn't, you might be paying for a lot of stuff you won't touch.
+
+So in this review, I'll go over what Close does, its main features, what it costs once you add your phone bill, and who should use it. We also make a CRM called Omniscient, which is for a different type of team. I'll tell you where each one makes sense.
 
 ## Is Close a good CRM?
 
-**Close is a good CRM for sales teams that sell by phone, email and SMS and want all three built into one fast tool.** That includes inside sales teams, SDR teams (the reps who make first contact) and small businesses that make a lot of calls.
+**Yes, Close is a good CRM if you sell by phone, email, and text and want all three in one fast tool.** It's one of the easiest ones to recommend for a team that calls all day.
 
-Two things decide whether it's good value for you:
+There are two things to know before you sign up, though:
 
-- **The plan you need.** The Power Dialer, which works through a call list for you, starts on Growth at $99 a user a month billed yearly.
-- **The size of your team.** Everyone shares one plan. A team of five on Growth pays $495 a month before anyone makes a call.
-
-If your deals are won in meetings and by email, you can also consider Omniscient. Omniscient is an agentic CRM for the whole sales motion, which means its AI agent finds leads and, on the Pro plan, writes up meetings and suggests deal updates. It isn't a good fit for phone sales, because it has no dialer.
+- The Power Dialer, which calls through a list for you, starts on Growth. That's $99 a user a month billed yearly.
+- Everyone has to be on the same plan. A team of five on Growth pays $495 a month before anyone makes a call.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Close | close.com | A sales CRM with built-in calling, email, SMS and AI | [$9 a month for 1 user, billed yearly](https://www.close.com/pricing) | Sales teams that sell by phone and email
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them, and keeps your deals up to date | [$39 per seat a month, billed yearly](/pricing/) | B2B teams that sell through email and meetings
 ```
 
-## What does Close do best?
+## What is Close?
 
-Close keeps calls, texts and emails in one place. Each one is saved on the right record without a second app, so a rep can move straight from one conversation to the next.
+Close is a sales CRM where every call, text, and email is saved to the right lead without a second app.
 
 ![Close homepage](tool:close.com)
 
-Three things make that work:
+What I like is that calling is on every plan, even the $9 one. You also get Smart Views, which are lists of leads to work on next. So you could have one for people with an open quote that nobody has called this week. And it connects to more than 100 other tools.
 
-- **Calling on every plan:** You don't have to upgrade to get a phone.
-- **Smart Views:** These are lists of leads to work next, built from your pipeline. For example, you can keep one for buyers with an open quote and no call this week.
-- **Integrations:** Close connects to more than 100 tools. It also has an MCP server, which lets AI apps such as ChatGPT and Claude use your Close data.
+## Who is Close for?
 
-## Close key features
+I think Close makes the most sense for:
 
-Some of these features come with every plan. Others, including the dialers and Workflows, start on Growth or Scale.
+- **Inside sales and SDR teams** that go through long call lists
+- **Small businesses that make a lot of calls** and don't want to buy a separate phone system
+- **Founders selling on their own,** since Solo is only $9 a month billed yearly
+- **Managers who coach,** because on Scale you can listen to a live call and help out
+
+It's not as good for mixed teams. If two people call all day and three almost never do, all five still pay for the same plan.
+
+## Close's main features
+
+Here are Close's main features:
+
+- **Built-in calling:** on every plan, with calls billed on top
+- **Texting:** send texts from the CRM, also billed on top
+- **AI Notetaker:** records and sums up your meetings, on every plan
+- **Chloe and AI Agents:** on every plan
+- **Calendar search:** finds past and upcoming meetings with your contacts
+- **Zoom recordings:** pulls in cloud recordings if you have a paid Zoom plan
+- **MCP:** use Close from ChatGPT or Claude, on every plan
+- **Unlimited users and leads:** from Essentials
+- **Workflows:** automated emails, texts, and next steps, from Growth
+- **Power Dialer:** calls through a list for you, from Growth
+- **Predictive Dialer and live call coaching:** on Scale
+- **Custom objects and custom reports:** on Scale
+- **Call Assistant:** transcripts and summaries of phone calls, for $50 a month plus $0.02 a minute
+- **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
+
+Okay, let's look at the ones that matter most.
 
 ### Calling and dialers
 
-You can call from the CRM on any plan. The higher plans change how the calls get dialed:
+You can call from any plan. What changes is how much of the dialing you do yourself.
 
-1. **Essentials** adds Local Presence, which shows a local number to the person you call.
-2. **Growth** adds the Power Dialer. It calls through a list one lead after another, with voicemail drop.
-3. **Scale** adds the Predictive Dialer, plus live call coaching.
-
-A rep starts the dialer from this screen. The menu on it sets predictive calling, the number to call from and how long it rings:
+On Essentials, you get Local Presence, so the person you're calling sees a local number. On Growth, the Power Dialer goes through your list one lead after another, and you can drop a voicemail in one click. On Scale, there's also the Predictive Dialer.
 
 ![The Close dialer screen showing Calls Made Today and a Start Calling button, with a Dialer Options menu for predictive calling, the outbound number and Reduced Ring Time](close-power-dialer.webp "Dialer options in Close. Image: Close help center")
 
-With live coaching, a manager can join a call in progress. The Listen, Whisper and Barge buttons for this are at the top of the record:
+Scale has live coaching too. A manager can listen in, whisper to the rep, or join the call:
 
 ![A Close lead record during a live call, with Listen, Whisper and Barge buttons at the top and a Call Coaching entry on the call](close-coaching.webp "Live call coaching. Image: Close help center")
 
-### Call recordings
-
-Every plan records calls, but the plans keep the recordings for different lengths of time. Solo and Essentials keep them for 30 days, Growth for 90 days, and Scale has no time limit.
-
-This matters when a deal takes a long time. If a buyer asks you in January to call back in March and you're on Essentials, the recording is gone by then. Write the important details in the CRM as well, so you don't depend on the recording.
+Every plan records your calls, but check how long it keeps them. It's 30 days on Solo and Essentials, 90 days on Growth, and forever on Scale. If a buyer tells you in January to call back in March and you're on Essentials, that recording will be gone. So write down the important stuff.
 
 ### Email and SMS
 
-Every plan sends email and SMS from the CRM, which helps with buyers who don't pick up the phone but do answer a text.
-
-Each user can connect 3 email accounts on Solo and Essentials, and 10 on Growth and Scale. Growth also adds bulk email, text and email scheduling, and Send As.
-
-This is a text being written from a lead's record, with a template picker beside the Send button:
+Some people never pick up the phone but text back in two minutes. With Close, you can text them right from their page:
 
 ![A Close lead record with the SMS composer open, showing a From number, a To contact, a template picker and Send and Schedule buttons](close-sms.webp "Sending an SMS from a lead. Image: Close help center")
 
-### Chloe, AI Agents and the Notetaker
+You can connect 3 email accounts per person on Solo and Essentials, and 10 on Growth and Scale. Growth also adds bulk email, scheduling, and Send As.
 
-Close has several AI features, and each one does a different job.
+### Chloe and the other AI features
 
-**Chloe** is the AI assistant. It answers questions about your pipeline from your own data, such as when a deal went silent. It also preps calls and creates tasks. When you open it, it suggests a few prompts to start from:
+There are a few different AI tools in here, so let me break them down.
+
+**Chloe** is the assistant. You can ask it things like when a deal went quiet, and it answers from your own data. It also gets you ready for calls and creates tasks.
 
 ![The Chloe chat panel in Close with suggested prompts such as summarizing key themes and finding action items across 14 conversations](close-chloe.webp "Chloe, Close's AI assistant. Image: Close help center")
 
-**AI Notetaker** records and summarizes meetings on every plan. You get the summary, the recording and how much each person talked:
+**AI Notetaker** records your meetings and sums them up. It even shows how much each person talked, which can be a little humbling:
 
 ![A meeting in Close with an AI summary in bullet points, a meeting recording player and a talk-time split between two speakers](close-notetaker.webp "A recorded meeting with its summary. Image: Close help center")
 
-The Notetaker doesn't cover phone calls. Those need **Call Assistant**, which is billed separately, even on Scale.
+One thing to watch out for: the Notetaker is for meetings, not phone calls. For phone calls you need **Call Assistant**, and you pay for that separately, even on Scale.
 
-**AI Agents** come with every plan too. **AI Playbooks, Auto Updates, AI email rewrite and Lead Summaries** start on Growth. Auto Updates is the AI that fills in CRM fields after a call.
+**AI Agents** are on every plan. **AI Playbooks, Auto Updates, AI email rewrite, and Lead Summaries** start on Growth. Auto Updates is my favorite of those, because it fills in your CRM fields after a call.
 
-### Monthly AI credits
+The AI runs on credits. You get 500 a month on Solo, then 1,000, 1,500, and 2,000 per user on Essentials, Growth, and Scale. They don't roll over.
 
-Close's AI runs on credits, and each plan comes with a monthly amount. Solo includes 500 a month. Essentials, Growth and Scale include 1,000, 1,500 and 2,000 per user a month. Credits don't roll over, so what you don't use in one month isn't added to the next.
+### Workflows
 
-### Workflows and automation
+A Workflow is a set of emails, texts, and call tasks that runs by itself. You send a quote on Monday, and the check-in goes out on Thursday even if you forget.
 
-A Workflow is a set of emails, texts and call tasks that runs after first contact, even after hours. For example, if you send a quote on Monday and want to check in on Thursday, the Workflow does it.
-
-Workflows start on Growth, along with automatic lead assignment and call and meeting outcomes. On Essentials, follow-up depends on someone remembering it.
-
-The list view shows how each one is doing. The bounced and goal met numbers tell you which ones to fix:
+They start on Growth. On Essentials, following up depends on someone remembering.
 
 ![The Close Workflows list with workflows such as New Lead Outreach and SMS Customer Follow Up, each with active, bounced and goal met numbers](close-workflows.webp "The Workflows list. Image: Close help center")
 
-### Reporting and team controls
+### Reports
 
-Reporting and dashboards are on every plan, and each tier adds to them:
+Every plan has reports and dashboards. Essentials adds team performance reports, and Growth adds a leaderboard. If you want to build your own reports, or you need custom objects, required fields, or advanced permissions, that's Scale.
 
-- **Essentials:** team performance reports
-- **Growth:** a leaderboard
-- **Scale:** custom reports, custom objects, required fields, user groups, and advanced roles and permissions
+## How much does Close cost?
 
-## Close CRM pricing
-
-Close has two kinds of charges: the plan, and what your team spends on the phone. The plan prices below come from [Close's plans](https://www.close.com/pricing) page.
+There are two parts to your bill: the plan, and what your team spends on the phone. Here are [Close's plans](https://www.close.com/pricing):
 
 ```callout
 Prices are from Close's site in December 2026.
 ```
 
-The largest price increase is from Essentials to Growth, as this chart shows:
-
 ![Close plans a month on yearly billing: Solo $9 for 1 user, or $19 billed monthly; Essentials $35 per user, or $49 billed monthly; Growth $99 per user, or $109 billed monthly; Scale $139 per user, or $149 billed monthly](plans.svg "Close plans on yearly billing")
 
-- **Solo:** $9 a month billed yearly, or $19 billed monthly. For 1 user and up to 10,000 leads.
-- **Essentials:** $35 per user a month billed yearly, or $49 billed monthly. Users and leads are unlimited.
-- **Growth:** $99 per user a month billed yearly, or $109 billed monthly. This is the plan Close recommends.
+- **Solo:** $9 a month billed yearly, or $19 billed monthly. One user and up to 10,000 leads.
+- **Essentials:** $35 per user a month billed yearly, or $49 billed monthly. Unlimited users and leads.
+- **Growth:** $99 per user a month billed yearly, or $109 billed monthly. This is the one Close recommends.
 - **Scale:** $139 per user a month billed yearly, or $149 billed monthly.
-- **Enterprise:** priced by Close's sales team.
+- **Enterprise:** you'll need to talk to their sales team.
 
-Every plan has a 14-day free trial with calling credits included and no credit card needed. New customers can also get their first payment back within 30 days.
+All of them have a 14-day free trial with calling credits included, and you don't need a card. New customers can also get their first payment back within 30 days.
 
-And here's what you get for each step up:
+Here's what you get each time you move up:
 
 ![What each Close plan adds: Solo has built-in calling, email and SMS, the AI Notetaker and Chloe; Essentials adds unlimited users, Local Presence calling and team performance reports; Growth adds the Power Dialer, Workflows and AI Playbooks; Scale adds the Predictive Dialer, live call coaching and custom objects](plan-adds.svg "What each Close plan adds")
 
-### Usage fees and add-ons
+### What about calls and texts?
 
-Calls and texts aren't included in any plan. Each one is cheap, but they add up, so include these in your budget:
+They're not included in any plan. Each one is cheap, but it adds up:
 
-- **Calls:** around $0.02 a minute for most outbound destinations. Rates vary by country.
-- **Phone numbers:** from about $1 a month per number.
-- **SMS:** charged per message sent and received, by country.
-- **Call Assistant:** $50 a month per account, plus $0.02 per recorded minute.
-- **Extra organizations:** $50 a month each on Solo and Essentials. Growth and Scale include 1.
+- **Calls:** around $0.02 a minute for most places you'd call
+- **Phone numbers:** from about $1 a month each
+- **SMS:** charged per message, sent and received, depending on the country
+- **Call Assistant:** $50 a month per account, plus $0.02 per recorded minute
+- **Extra organizations:** $50 a month each on Solo and Essentials. Growth and Scale include 1
 
-### How much does Close cost for a team of 5?
+### What would a team of 5 pay?
 
-On yearly billing, a team of 5 pays $175 a month on Essentials, $495 on Growth or $695 on Scale. Calls and texts come on top. Here's how those plan prices compare with Omniscient's:
+Just for the plan, it's $175 a month on Essentials, $495 on Growth, or $695 on Scale. Here's that next to our own prices:
 
 ![What a team of 5 users pays a month on yearly billing: Close Essentials $175, Growth $495 and Scale $695, plus calling and SMS usage; Omniscient Email $195, Multichannel $395 and Pro $695](team-cost.svg "A team of 5 users, billed yearly")
 
-To estimate the phone bill, start with how many calls your team makes. For example, if each of the five reps makes 25 calls a day, up to two minutes each, for 20 days a month, that's 2,500 calls. This is the bill on Growth, using [Close's US rates](https://close.com/rates/united-states):
+Now let's add the phone. Say each person makes 25 calls a day, up to two minutes each, for 20 days a month. That's 2,500 calls. With [Close's US rates](https://close.com/rates/united-states), here's the bill on Growth:
 
 ```graphic
 kind: table
@@ -171,11 +177,11 @@ Phone numbers | 5 numbers | About $6
 Total | | [= About $576]
 ```
 
-Using Call Assistant on every call would cost another $150. For ways to keep the bill down, read our [Close CRM pricing guide](/blog/close-crm-pricing/).
+If you used Call Assistant on every one of those calls, add another $150. I go through all of this in more detail in the [Close CRM pricing guide](/blog/close-crm-pricing/).
 
-### Which Close plan should you choose?
+### Which plan should you get?
 
-It depends on how your reps start conversations. Essentials saves five people $320 a month over Growth, so only pay for the dialer if they'll use it:
+Essentials saves five people $320 a month over Growth. So only pay for the dialer if you'll actually use it:
 
 ```graphic
 kind: rows
@@ -186,89 +192,98 @@ Reps work through a call list | [+ Growth] | The Power Dialer and Workflows star
 A manager coaches live calls | [+ Scale] | Live call coaching starts here
 ```
 
-## Who should use Close?
+## Close pros and cons
 
-Close is a strong fit for:
+Here are some things I like about Close:
 
-- **Inside sales and SDR teams**, who can use the dialer to work through long call lists.
-- **Small businesses that make a lot of calls**, because they won't need a separate phone system.
-- **Founders doing their own sales.** Solo is $9 a month on yearly billing. Once you hire someone, you both move to Essentials.
-- **Sales managers who coach.** On Scale, you can listen to a live call and help while it's happening.
+- Calls, texts, and emails are all in one place
+- You get calling on every plan, so there's no phone system to buy
+- The Power Dialer saves a ton of time if you work through lists
+- They'll move your data over from another CRM for free
+- The AI Notetaker is included on every plan
 
-It's less suited to mixed teams. If two people call all day and three rarely do, all five still need the same plan.
+Here are some cons:
 
-**Read more:** [Best CRMs for founders](/blog/best-crm-for-founders/) covers more options for early teams, and [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/) compares Close with other sales CRMs.
+- Growth is almost three times the price of Essentials
+- Everyone has to be on the same plan
+- Calls and texts are always extra
+- Phone call summaries cost extra too, even on the top plan
+- Recordings disappear after 30 days on the cheaper plans
 
-## When to consider a Close alternative
+## When should you look at something else?
 
-The usual reason to leave Close is that selling has moved off the phone. That happens when deals start closing in video meetings and the dialer isn't used most of the week. It also happens when you've called everyone on your list and need help finding new people.
+Usually it's when your sales have moved off the phone. Your deals close in video meetings now, and the dialer just sits there. Or you've called everyone on your list and need new people.
 
-Here are four CRMs to look at, depending on what you need:
+Here are a few I'd look at:
 
-- **Omniscient** is an agentic CRM that finds new buyers for you, and it suits teams that win deals in meetings and by email.
-- **HubSpot** is a CRM that lets sales and marketing work from one database.
-- **Attio** is a CRM you can shape yourself. Custom objects start on Pro, which costs five people $416 a month, billed yearly.
-- **Salesflare** is a small sales CRM that fills in contact details for you.
+- **Omniscient** (our own CRM) finds new buyers for you. It's for teams that win deals by email and in meetings.
+- **HubSpot** is good if you want sales and marketing in one database.
+- **Attio** lets you shape the CRM yourself. Custom objects start on Pro, which is $416 a month for five people, billed yearly.
+- **Salesflare** is a small, simple sales CRM that fills in contact details for you.
+
+You can also check out this list of the [best CRMs for founders](/blog/best-crm-for-founders/) or these [HubSpot alternatives](/blog/hubspot-crm-alternatives/).
 
 ### Close vs Omniscient
 
-Close and Omniscient help at different points in a sale. Close is a calling CRM, so it's most useful once you have a list of people to call. Omniscient is an agentic CRM for the whole sales motion, so it starts earlier, with finding the people who belong on that list.
+I'd put it like this. Close is great once you have a list of people to call. [Omniscient](/) starts one step earlier and helps you [find those people](/product/find-leads/).
 
-If your team makes calls all day, stay with Close. Omniscient has no dialer and no bulk marketing email. Meeting notes, the forecast and deal reviews start on Pro, and it's a newer product with a shorter track record.
+Here are Omniscient's main features:
 
-Omniscient makes more sense for bigger deals, which often take several meetings. The next three sections show what it does at each stage.
+- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
+- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
+- **Email sync:** works with Gmail and Outlook, and goes back up to a year
+- **Calendar sync:** your meetings get saved to the right person and deal by themselves
+- **Pipeline board:** drag deals from the first call to won
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
+- **Chrome extension:** save people from LinkedIn and Sales Navigator
+- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
+- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
+- **Sales forecast:** see what's likely to close, on Pro
 
-### Before the first meeting: building a lead list
-
-You describe the buyer, and Otto, Omniscient's built-in agent, builds a lead list with work emails. In this example, a rep asked for heads of operations at logistics companies in the Midwest. Otto found 48, and the rep is about to save six.
+Otto is the AI agent inside it. You tell him who you want to reach, like heads of operations at logistics companies in the Midwest, and he finds them:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "One sentence in, 48 leads out. You pick which ones to save.")
 
-### After a video call: notes and deal updates
-
-On Pro, Otto writes up the meeting from the call's transcript. The last section of these notes splits the next steps between the rep and the buyer:
+After a video call, on Pro, he writes your notes and splits up the next steps:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a Google Meet call")
 
-Otto can also suggest a new amount or next step for the deal, each with the buyer's own words beside it. You accept the ones you agree with.
-
-### Months later: finding what was promised
-
-Emails and meetings are kept in [Omniscience](/product/omniscience/), a shared memory that anyone on the team can ask, also on Pro. A new rep can ask, "What did we promise them on price?" and get the quote with its date. Here, a rep asks what a customer agreed to on the last call, and Otto also says what's still in the way of a signature:
+And because every email and meeting goes into one shared memory called [Omniscience](/product/omniscience/), you can ask what a customer agreed to months later. This is the part I'd miss the most:
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Asking Otto what a customer agreed to")
 
-For each of these jobs, Otto on Pro follows [skills](/product/skills/), which are set playbooks that your team can add to.
+He follows [skills](/product/skills/) for each job, which are set steps your team can add to.
 
-### What Omniscient costs
+[Omniscient's plans](/pricing/) are $39 per seat a month on Email, $79 on Multichannel, and $139 on Pro, billed yearly. Enterprise is custom. For five people, that's $195, $395, or $695.
 
-[Omniscient's plans](/pricing/) cost $39 per seat a month on Email, $79 on Multichannel and $139 on Pro, billed yearly, with the CRM's AI included. Enterprise has a custom price. For five seats, that's $195, $395 or $695 a month.
+So if you just want follow-ups that send themselves, Email costs five people $300 a month less than Close Growth. If you want the call notes and deal updates, Pro costs the same as Close Scale.
 
-Which one to compare with Close depends on what you need. Email has lead lists, the pipeline board and follow-ups that send themselves, and it costs five people $300 a month less than Close Growth. Multichannel adds LinkedIn messages sent from your own account. Pro adds the meeting notes and deal updates above, and it costs the same as Close Scale.
+Some cons on our side: it doesn't send bulk marketing email, there's no free plan, and it's newer than Close. And again, if your team is on the phone all day, stay with Close.
 
-👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=close-crm-review&start=crm)**
+**[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=close-crm-review&start=crm)**
 
-## Final verdict
+## Overall, is Close worth it?
 
-Close is a strong, focused CRM for teams that sell by phone. Start the trial on Growth, let your reps use the Power Dialer for a week, and add the phone bill to the plan price before you decide.
+Overall, if you sell by phone, Close is one of the best CRMs you can get. Start the trial on Growth, let your team use the Power Dialer for a week, and add up the phone bill before you commit.
 
-If most of your bigger deals now come from meetings, a dialer won't help you find the next one. In that case, [Omniscient](/) is the strongest option for teams that want one agentic CRM for the whole sales motion. It covers [lead finding](/product/find-leads/), meetings and a [shared memory](/product/omniscience/), with [skills](/product/skills/) for each job on Pro.
-
-If you're not sure which one fits, look at how your last five wins started. If most of them began with a phone call, try Close first. If they began with an email or a meeting, try Omniscient.
+If you're still on the fence, think about your last five customers. Did they start with a phone call? Go with Close. Did they start with an email or a meeting? Then try something built for that, like Omniscient.
 
 ```faq
 Q: What is the price of Close CRM?
-A: Solo costs $9 a month for 1 user billed yearly, or $19 billed monthly. The other plans are priced per user a month on yearly billing: Essentials is $35, Growth is $99 and Scale is $139. Calling and SMS are extra. Most calls cost around $0.02 a minute, and phone numbers start from about $1 a month.
+A: Solo is $9 a month for 1 user billed yearly, or $19 billed monthly. For teams, Essentials is $35 per user a month, Growth is $99 and Scale is $139, billed yearly. Calls and texts are extra. Most calls are around $0.02 a minute, and phone numbers start at about $1 a month.
 Q: Can you use Close CRM for free?
-A: Only during the trial, since Close has no free plan. You can try every plan for 14 days with no credit card, and new customers can get their first payment back within 30 days. After that, the lowest-cost option is Solo, at $9 a month billed yearly for one person.
+A: Only during the trial. You get 14 days on any plan with no credit card, and new customers can get their first payment back within 30 days. After that, the cheapest option is Solo, at $9 a month billed yearly for one person.
 Q: Which Close plan includes the Power Dialer?
-A: Growth. The Power Dialer calls through a list one lead after another, with voicemail drop. Scale adds a Predictive Dialer and live call coaching. On Solo and Essentials, reps can still call from the CRM and record calls, but they dial each lead themselves.
+A: Growth. It calls through your list one lead after another, and you can drop a voicemail. Scale adds the Predictive Dialer and live call coaching. On Solo and Essentials you can still call from the CRM and record your calls, but you dial each lead yourself.
 Q: What AI features does Close CRM have?
-A: Every plan includes Chloe, an AI assistant that answers pipeline questions, preps calls and creates tasks, as well as an AI Notetaker for meetings. Growth adds AI Playbooks, Auto Updates and Lead Summaries. AI runs on monthly credits, from 500 on Solo to 2,000 per user on Scale.
+A: Every plan has Chloe, an assistant that answers questions about your pipeline, preps calls and creates tasks, plus an AI Notetaker for meetings. Growth adds AI Playbooks, Auto Updates and Lead Summaries. It runs on monthly credits, from 500 on Solo to 2,000 per user on Scale.
 Q: What's a good CRM for teams that need more than calling tools?
-A: Omniscient is an agentic CRM for the whole sales motion, and it's the one we'd recommend. Otto, its agent, finds leads and drafts outreach from $39 a seat a month billed yearly. On Pro, at $139, it also writes up meetings and suggests deal updates. If you mainly want sales and marketing together, HubSpot may suit you better.
+A: I'd go with Omniscient, but keep in mind that we make it. Otto finds leads and drafts your outreach from $39 a seat a month billed yearly, and Pro at $139 adds call notes and suggested deal updates. If you mostly want sales and marketing in one place, HubSpot may fit you better.
 ```
 
 ```cta
-Ready to use Omniscient? Try one agentic CRM for the whole sales motion next to Close, on your real deals.
+Run out of people to call? Try Omniscient free for 14 days and let Otto find the next ones.
 ```

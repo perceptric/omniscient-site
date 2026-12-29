@@ -6,22 +6,26 @@ meta_description: "An AI CRM captures customer data, answers questions about it 
 type: how-to
 topic: crm
 updated: 2026-12-27
-summary: "What an AI CRM is, the four levels of AI you'll find inside one, how vendors charge for it, and seven AI CRMs worth trying in 2027."
+summary: "What an AI CRM is, what the AI really does, how much it costs, and seven AI CRMs worth trying in 2027."
 ---
 
 # What Is an AI CRM? Definition, Examples and Best Tools
 
-An AI CRM is a customer relationship management system that uses AI to record customer data, answer questions about it and help with routine sales work. It reads your inbox, calendar and call notes, then saves the important details on the right customer. A traditional CRM stores the same kind of information, but it only knows what someone typed into it.
+A normal CRM only knows what you type into it. And if we're being honest, nobody types that much into it.
 
-This matters most when nobody has time to log a conversation. If a buyer emails on Thursday night to ask for six seats before the end of the quarter, a traditional CRM shows nothing until a rep enters it. An AI CRM reads the email and picks up the request.
+An AI CRM reads your emails, your calendar, and your call notes, and fills itself in. So if a buyer emails you on a Thursday night asking for six seats before the end of the quarter, it's already in there when you open your laptop on Friday.
 
-This guide explains how an AI CRM works, the four levels of AI you'll find inside one and how vendors charge for it. It then compares 7 AI CRMs, including what each one costs for a team of three.
+That's the idea, anyway. Some AI CRMs do a lot more than others, and the pricing can get weird.
+
+In this post, I'll go over what an AI CRM is, the four levels of AI you'll run into, what it costs, and seven you can try. Omniscient is on that list and we make it, so feel free to be a little skeptical when I say nice things about it.
 
 ## What is an AI CRM?
 
-**An AI CRM is a customer relationship manager that uses AI to capture customer data, answer questions about it and do routine sales work for you.**
+**An AI CRM is a customer relationship manager that uses AI to capture customer data, answer questions about it, and do routine sales work for you.**
 
-You connect the CRM to your inbox, calendar and call notes first. A language model, which is the kind of AI that reads and writes text, then works out who each message is about and files it under the right person, company and deal. In the example above, the email would be saved on the buyer's record along with the six seats and the deadline. The graphic below shows what Otto, the AI agent in Omniscient, would suggest from that email on the Pro plan:
+You connect your inbox, calendar, and call notes. The AI figures out who each message is about and saves it on the right person, company, and deal.
+
+So what happens with that Thursday night email? Here's what Otto, the AI agent in Omniscient, would suggest on the Pro plan:
 
 ```graphic
 kind: quote
@@ -33,18 +37,20 @@ set: Close date | - | Mar 31
 set: Next step | - | Send a price for six seats
 ```
 
-Most AI CRMs share the same core features:
+You click accept and you're done. That's three fields you didn't have to fill in.
 
-- **Email and calendar sync:** messages and meetings are saved on the right record.
-- **Meeting notes and call recaps:** each call gets a written summary.
-- **Answers to questions:** you ask about a customer or a deal in plain words.
-- **Suggested updates:** the CRM proposes changes to fields and deal stages.
+Most AI CRMs have these basics:
 
-The main limit is that an AI CRM only knows what it can see. If you agree on a discount over lunch, someone still has to type it in.
+- **Email and calendar sync:** Your messages and meetings get saved to the right customer.
+- **Meeting notes:** You get a summary of each call.
+- **Answers:** You can ask about a customer or a deal like you'd ask a coworker.
+- **Suggested updates:** It tells you what should change on a deal.
+
+It does have one big limit. It only knows what it can see. If you agree on a discount over lunch, you still have to type that in yourself.
 
 ## Do you need an AI CRM?
 
-It depends on how many customers you have and how many people talk to them. With around 20 customers, a shared spreadsheet can do the job for a while. An AI CRM becomes useful when two reps email the same buyer in one week, or when a promise gets lost between them. The table below covers the most common situations:
+Maybe not. If you have around 20 customers, a spreadsheet is fine for a while. But once two people on your team email the same customer in the same week, you're going to want something better.
 
 ```graphic
 kind: rows
@@ -56,37 +62,39 @@ Someone asked what you promised, and nobody knew | [+ AI CRM] | You can ask, and
 Most deals are agreed over lunch | [~ Either] | Someone has to type it in both ways
 ```
 
-Once you reach that point, an AI CRM gives you:
+If you do need one, this is what you get out of it:
 
-- **Less data entry:** Emails and calls are filed without anyone typing.
-- **Faster answers:** You can ask what a customer pays now instead of searching through old emails.
-- **Better meetings:** A short brief is ready before you join the call.
-- **One shared memory:** If a rep is off sick, a teammate can see what was promised.
+- **Less typing.** Your emails and calls get filed for you.
+- **Faster answers.** You can ask what a customer pays, and stop digging through old emails.
+- **Better meetings.** There's a short brief waiting before you join the call.
+- **A backup.** If someone's out sick, you can see what they promised.
 
-Many teams also want to know whether the AI will email customers without asking. This varies by tool, so check the settings before you connect an inbox. In Omniscient, the first tool on our list, the AI writes the draft and you approve it before anything goes out. The screenshot below shows one of these drafts, which stays unsent until the rep opens it in Gmail and sends it.
+One thing people worry about is the AI emailing customers by itself. That's fair. It depends on the tool, so check the settings before you connect your inbox. In Omniscient, a reply like this one is only a draft until you open it in Gmail and send it:
 
 ![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft is only a draft until you send it")
 
 ## The four levels of AI in a CRM
 
-Vendors use "AI" for very different features, from a button that rewrites your email to software that finds your next customer. Sorting those features into four levels makes them easier to compare:
+This is where it gets confusing. One company says "AI" and means a button that rewrites your email. Another one means software that finds your next customer.
+
+I find it easier to think of it in four levels:
 
 ![Four levels of AI in a CRM: writing help that drafts emails and sums up notes when you ask; insights that score leads and flag deals that need attention; automation that fills fields and logs activity from email and calls; and agents that run whole jobs, like lead lists and call recaps](ai-levels.svg "Four levels of AI in a CRM")
 
-1. **Writing help** drafts an email or sums up notes when you ask.
-2. **Insights** point things out, such as a lead worth calling or a customer who might leave.
-3. **Automation** does the filing: it logs emails, fills fields and merges duplicates.
-4. **Agents** do a whole job, such as building a list of companies that look like your best customers.
+1. **Writing help** drafts an email or sums up your notes when you ask.
+2. **Insights** point things out, like a lead you should call or a customer who might leave.
+3. **Automation** does the filing. It logs emails, fills in fields, and merges duplicates.
+4. **Agents** do a whole job, like building a list of companies that look like your best customers.
 
-At level 4, you describe the result you want and the agent does the steps in between. In the example below, someone asks for heads of operations at Midwest logistics companies, and the agent returns 48 people to choose from:
+At level 4, you say what you want and the agent figures out the steps. Here's someone asking for heads of operations at Midwest logistics companies and getting 48 people back:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "A level 4 job: the whole list, from one sentence")
 
-If your team mainly struggles with data entry, look for level 3 first. A CRM built around level 4 is often called an [agentic CRM](/blog/agentic-crm/).
+If your biggest problem is data entry, level 3 is enough. If you want level 4, look for an [agentic CRM](/blog/agentic-crm/).
 
-## AI CRM example: one day for a sales rep
+## What's it like to use one?
 
-In practice, these features cover different parts of a rep's day. Here is what a normal day looks like when the AI handles the reading and typing:
+Here's a normal day for a sales rep with an AI CRM:
 
 ```steps
 1. Morning: A short digest lists the deals that need attention and the replies waiting on you.
@@ -97,32 +105,28 @@ In practice, these features cover different parts of a rep's day. Here is what a
 6. Pipeline review: A manager asks which deals moved this week, and the answer comes with sources.
 ```
 
-The rep still runs the demo and agrees on the price. The AI prepares and records that work, but it doesn't replace it.
+You still run the demo and you still agree on the price. The AI just handles the stuff around it.
 
-### What the morning looks like
-
-The digest in step 1 is an email you can read on your phone. The one below reports two meetings and three replies to write, and lists them by customer:
+The morning digest in step 1 is an email you can read while your coffee's brewing. This one has two meetings and three replies to write:
 
 ![A morning digest email from Omniscient: two meetings today, three emails to answer and two deals that need attention](/assets/blog/product/morning-digest.webp "A daily digest from Omniscient")
 
-### What the deal looks like after the call
-
-By step 3, the call has been added to the deal's timeline. In the screenshot below, it appears at the bottom with a short summary and a button to read the full notes:
+And by step 3, your call is already on the deal, next to the emails and your next meeting:
 
 ![A deal's activity in Omniscient: an upcoming meeting, an email from the customer and a past call with Otto's notes](/assets/blog/product/deal-timeline.webp "A call written up on the deal, next to the emails and the next meeting")
 
-## How do AI CRMs charge for AI?
+## How much does an AI CRM cost?
 
-AI CRM prices vary a lot. A team of three can use one for nothing, or pay $1,035 a month for Salesforce with its sales agents. Most of the difference comes from how the vendor charges for AI, and there are four common pricing models:
+A team of three can pay nothing. Or they can pay $1,035 a month for Salesforce with its sales agents. It mostly comes down to how each company charges for the AI:
 
 ![Four ways AI CRMs charge for AI: Omniscient puts AI in the seat, from $39 per seat a month billed yearly; Attio, Clarify and Salesforce draw AI features from a pool of credits; Day AI charges per agent, at $60 a month for the first agent and from $24 for more, with teammates free; and Zoho CRM and Salesforce put their richest AI on upper plans](pricing-models.svg "Four ways to pay for AI")
 
-- **AI in the seat:** The AI is part of each seat, no matter how much you use it. Check which plan has the AI you need, because call notes on Omniscient come with Pro at $139.
-- **Credits:** AI features spend from a monthly pool, similar to data on a phone plan. When the pool is empty, you wait or pay for more.
-- **Per agent:** You pay for each AI agent, and your teammates may join free.
-- **Higher editions:** The best AI is only on the bigger plans, so compare those plans on price.
+- **In the seat:** The AI is part of each seat, no matter how much you use it. Just check which plan you need. On Omniscient, call notes come with Pro, at $139.
+- **Credits:** You get a monthly pool, kind of like data on a phone plan. When it runs out, you wait or pay more.
+- **Per agent:** You pay for each AI agent, and your teammates might be free.
+- **Bigger plans:** The best AI is only on the expensive plans, so compare those.
 
-The next table applies these models to a team of three on yearly billing:
+Here's what that means for three people on yearly billing:
 
 ```graphic
 kind: rows
@@ -137,17 +141,28 @@ kind: rows
 {salesforce.com} Salesforce with sales agents | [= From $1,035] | Core plus Agentforce for Sales
 ```
 
-If you don't know how many credits you'd need, start with a free plan and check how much of the pool one normal week uses.
+If you have no idea how many credits you'd need, start with a free plan and see how much one normal week uses up.
 
 ## The 7 best AI CRMs in 2027
 
-We compared each AI CRM on two things: how much typing it would save a team of three, and what it would cost them.
+Here are the seven I'd look at. I mostly cared about how much typing they'd save a team of three, and what they'd cost.
+
+```tools
+Tool | Domain | Rating | Best feature | Starting price
+Omniscient | tryomniscient.com | Not rated | Helps from the first lead to the closed deal | [$39/seat/month billed annually](/pricing/)
+Salesforce | salesforce.com | 4.4/5 | Agentforce agents at scale | [$25/user/month](https://www.salesforce.com/sales/pricing/)
+Zoho CRM | zoho.com | 4.3/5 | Zia Agents and Agent Studio | [See pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+Attio | attio.com | Not rated | Custom agents on your own data model | [$40/month billed annually](https://attio.com/pricing)
+Day AI | day.ai | Not rated | Agents on a shared customer memory | [$60/month for the first agent, billed annually](https://day.ai/pricing)
+Lightfield | lightfield.com | Not rated | Recording and outbound in one tool | [Custom pricing, billed annually](https://lightfield.com/pricing)
+Clarify | clarify.ai | Not rated | Unlimited seats, priced by credits | [$40/month for the workspace, billed annually](https://www.clarify.ai/pricing)
+```
 
 ```callout
 All prices come from the vendors' own sites and were checked in December 2026.
 ```
 
-To narrow the list down, start with what matters most to your team:
+If you want to skip ahead, this should help:
 
 ```tree
 # Which AI CRM fits your team
@@ -158,50 +173,60 @@ What matters most to you?
   A newer AI-first CRM: Day AI, Lightfield, Clarify | Clarify has a free plan
 ```
 
+Now let's go over each one.
+
 ### 1. Omniscient
 
-Omniscient is an agentic CRM for the whole sales motion, which means it covers the work from the first lead to the closed deal. Otto, its AI agent, finds new buyers, writes your outreach emails and sends your follow-ups on every plan, from $39 a seat. On Pro, at $139, it also writes up calls and answers questions about your customers. All of this runs on [Omniscience](/product/omniscience/), one shared memory of every customer conversation.
+- **Best for:** B2B teams that want help finding customers and keeping up with them
+- **Pricing:** $39 per seat a month for Email, $79 for Multichannel, and $139 for Pro, billed yearly
+- **What I like:** You can ask it anything about a customer before a call
 
-Because the conversations are in one place, you can prepare for a call on Pro by asking Otto what the buyer agreed to last time. The answer below gives a short summary first. It then lists what the buyer is still waiting for and offers to save it as the next step.
+Omniscient has an AI agent called Otto who helps with the whole sale. On every plan, he [finds people to sell to](/product/find-leads/) and [follows up with them by email](/product/workflows/) until they reply. On Pro, he also writes up your calls and answers questions about your customers.
+
+It all comes from [one shared memory](/product/omniscience/) of your conversations. So if you have a call in five minutes and can't remember where you left off, you just ask:
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "A quick check before the next call")
 
-After the call, the CRM catches up with what was said. On Pro, Otto writes the notes, drafts the follow-up email and suggests what to change on the deal, and you approve it.
-
-On Pro, you manage deals on the pipeline board. Each card shows the company, the amount, the close date and the owner:
+And you get a normal pipeline board too, on every plan:
 
 ![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on every plan")
 
-Otto also brings in new business. You describe your buyer in one sentence, and it finds matching people with their work emails. If you'd like it to handle a job your own way, you can write the steps down as a skill on Pro, and it follows them each time.
+Here are Omniscient's main features:
+
+- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
+- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
+- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
+- **Email sync:** works with Gmail and Outlook, and goes back up to a year
+- **Calendar sync:** your meetings get saved to the right person and deal by themselves
+- **Pipeline board:** drag deals from the first call to won
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **Sales forecast:** see what's likely to close, on Pro
+- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **Chrome extension:** save people from LinkedIn and Sales Navigator
+- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
+- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **Skills:** write down the steps for a job once and Otto follows them each time, on Pro
+
+Here are some things I like about Omniscient:
+
+- [Emails and meetings](/product/email-sync/) get saved without you doing anything
+- You get [a brief before each meeting and notes after it](/product/meetings/), on Pro
+- [Answers come with the customer's quote](/product/ask-ai/), on Pro
+- [Shared skills](/product/skills/) mean everyone works the same way
+- It [merges duplicates and fills in company details](/product/clean-data/)
+- It works from [Claude and ChatGPT](/product/mcp/), and there are [no AI credits](/pricing/)
+
+Here are some cons:
+
+- Three people on Pro pay $417 a month, and that's where the call notes are
+- There's no free plan. You get a 14-day trial, and then it's at least $117 a month for three
+
+Overall, it's my pick if you want one tool for the whole sale. If you only want free call notes, go with Clarify.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=what-is-an-ai-crm&start=crm
 ```
-
-**Pros:**
-
-- [Finds new buyers from a plain description](/product/find-leads/)
-- [Files emails, meetings and call notes on the right record](/product/email-sync/)
-- [Follows up by email until the buyer replies](/product/workflows/)
-- [Prepares a brief before each meeting (on Pro) and a recap after it](/product/meetings/)
-- [Includes the customer's quote with every answer](/product/ask-ai/)
-- [Uses shared skills, so all reps work the same way](/product/skills/)
-- [Fills in company details and merges duplicates](/product/clean-data/)
-- [Works from Claude and ChatGPT](/product/mcp/)
-- [Has no AI credits to count](/pricing/)
-
-**Cons:**
-
-- Call notes, briefs and suggested deal updates start on Pro at $139, which is $417 a month for a team of three.
-- There is no free plan. After the 14-day trial, three people pay at least $117 a month.
-
-**Pricing:**
-
-- Email: [$39/seat/month billed annually](/pricing/)
-- Multichannel: $79/seat/month billed annually
-- Pro: $139/seat/month billed annually
-- Enterprise: Custom pricing
-- 14-day free trial of Pro, no card needed
 
 ### 2. Salesforce
 
@@ -209,32 +234,40 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 4.4 | Capterra | https://www.capterra.com/p/61368/Salesforce/reviews/
 ```
 
-Salesforce is an enterprise CRM platform with AI features that range from basic email sync to a full set of sales agents. The first paid plan, Starter Suite, costs a team of three $75 a month. Its AI syncs emails, events and contacts, so a buyer's last message is on record even if no one logged it.
+- **Best for:** Companies that have an admin to run it
+- **Pricing:** Free Suite, then [$25 per user a month](https://www.salesforce.com/sales/pricing/)
+- **What I like:** Starter is a decent price for what's in it
 
-The more advanced AI is called Agentforce. It is a set of agents that research prospects and flag risky deals, and it's only available with the big plans.
+You've definitely heard of this one. What you might not know is that there's a small version. Starter Suite is $75 a month for three people, and its AI syncs your emails, events, and contacts.
 
-Salesforce works best for companies that have an admin to run it. For a team of three, Zoho CRM is closer to the right size.
+The fancy AI is called Agentforce. Those agents research prospects and flag risky deals, but you can only get them with the big plans.
 
-**Pros:**
+Here are Salesforce's main features:
 
-- Syncs emails, events and contacts with AI
-- Offers Agentforce agents for larger teams
-- Includes Slack with Starter Suite
-- Connects to Gmail or Outlook on every plan
-- Has a Free Suite to start with
+- **Automatic sync:** emails, events, and contacts, on Starter
+- **Sales, service, marketing, and commerce:** all in one app on Starter
+- **Slack:** included with Starter at no extra cost
+- **Gmail and Outlook integration:** on every plan
+- **Mobile app:** from Starter
+- **Quotes and forecasting:** from Pro Suite
+- **Flow Builder:** for automations, with 5 flows on Pro Suite
+- **Deal scoring and call insights:** from Core, at $195 a user
+- **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
+- **API access:** a paid extra on Pro Suite
 
-**Cons:**
+Here are some things I like about Salesforce:
 
-- Agentforce for Sales starts at $150 a user on top of Core, so each person costs at least $345.
-- Free Suite has no mobile app. Reps who work from their phones need the $25 plan.
-- Forecasts start on Pro Suite, which is $300 a month for three people.
+- You can start on the free plan and stay with it as you grow
+- Slack is included with Starter
+- You can pay monthly on Starter
 
-**Pricing:**
+Here are some cons:
 
-- Free Suite: [$0/user/month](https://www.salesforce.com/sales/pricing/)
-- Starter Suite: $25/user/month billed monthly or annually
-- Pro Suite: $100/user/month billed annually
-- Core: $195/user/month billed annually
+- With the sales agents, it's at least $345 per person
+- The free plan doesn't have a mobile app
+- Forecasts start on Pro Suite, which is $300 a month for three people
+
+Overall, it's a lot of CRM for a small team. I'd wait until you have someone who can run it.
 
 ### 3. Zoho CRM
 
@@ -242,194 +275,219 @@ Salesforce works best for companies that have an admin to run it. For a team of 
 4.3 | Capterra | https://www.capterra.com/p/155928/Zoho-CRM/reviews/
 ```
 
-Zoho CRM is a sales CRM that works closely with the other Zoho apps, so it makes the most sense for teams that already use them. Its AI helpers are called Zia Agents. For example, if someone asks for a demo on Saturday, a Zia Agent can follow up on that lead before your team is back on Monday.
+- **Best for:** Teams that already use other Zoho apps
+- **Pricing:** Free for 3 users, then [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- **What I like:** An agent can follow up on a lead over the weekend
 
-The free edition gives a team of three a place to keep a customer list, but the agents only start two editions later. Attio's free plan also covers three people, and it includes some AI.
+Zoho's AI helpers are called Zia Agents. If someone asks for a demo on a Saturday, one of them can follow up before you're back on Monday.
 
-**Pros:**
+The free plan gives three people a place to keep their customers. But the agents only show up two plans later, on Professional.
 
-- Follows up on leads with Zia Agents
-- Predicts which customers might leave
-- Runs follow-up plans that include WhatsApp steps
-- Works well with other Zoho apps
-- Free edition for up to 3 users
+Here are Zoho CRM's main features:
 
-**Cons:**
+- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
+- **Workflow automation:** on every plan, including Free
+- **Web forms:** on every plan
+- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
+- **Sales forecasting:** from Standard
+- **Built-in calling:** from Standard
+- **AI agents, call transcripts, and writing help:** from Professional
+- **Blueprint:** guides every deal through the same steps, from Professional
+- **Mass email:** 250 a day for the whole company on Standard and 500 on Professional
+- **Territory management:** from Enterprise
 
-- AI agents start on Professional. On Free and Standard, your team follows up by hand.
-- Free stops at 3 users and 5,000 records, so your next hire means moving to a paid plan.
-- Standard has 10 custom fields per module, which budgets, renewal dates and contract terms can fill quickly.
+Here are some things I like about Zoho CRM:
 
-**Pricing:**
+- It can predict which customers might leave
+- WhatsApp can be part of your follow-ups
+- It works well with the rest of Zoho
 
-- Free: [$0/month for up to 3 users](https://www.zoho.com/crm/zohocrm-pricing.html)
-- Standard, Professional and Enterprise: [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+Here are some cons:
+
+- On Free and Standard, there are no agents to help you
+- Free stops at 3 users and 5,000 records
+- Standard only gives you 10 custom fields for each type of record
+
+Overall, it's a good choice if you're a Zoho person already. If you just want free AI for three people, look at Attio.
 
 ### 4. Attio
 
-Attio is an AI CRM that you design yourself, starting with the records and fields. Setting it up is similar to building a spreadsheet, except that this one already knows your customers.
+- **Best for:** People who enjoy setting things up
+- **Pricing:** [Free for 3 users](https://attio.com/pricing), then from $40 a month with the first user, billed yearly
+- **What I like:** It fills up with your contacts as soon as you connect your inbox
 
-You can test this on the free plan. After you connect three inboxes, the people you email become contacts, with company details filled in. On a company's page, those details appear on the left, with emails and notes on the right:
+Attio feels a bit like building a spreadsheet, but one that already knows your customers. You connect your inboxes, and the people you email turn into contacts with their company details filled in:
 
 ![An Attio company record for Mailchimp with company details on the left and an Overview tab showing highlights, recent activity, emails and notes](/assets/blog/attio-review/attio-record.webp "A company page with details, emails and notes. Image: Attio help center")
 
-You can then use Ask Attio, its AI assistant, to answer questions such as "Which customers haven't heard from us since May?"
+Then you can ask it things like "Which customers haven't heard from us since May?" That's a pretty scary question to ask, but a good one.
 
-Attio works best when someone on the team enjoys setting things up. If no one does, Clarify is the easier place to start.
+Here are Attio's main features:
 
-**Pros:**
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **Workflows:** automations that run on monthly credits, on every plan
+- **MCP:** connect Claude or ChatGPT to your workspace, on every plan
+- **Call intelligence:** recording and notes for your calls, from Pro
+- **Sequences:** automated outreach, from Pro
+- **Custom objects:** from Pro
+- **SSO and audit logs:** an add-on for Pro, and included with Ultra
 
-- Answers plain-word questions with Ask Attio
-- Fills in company details on every plan
-- Lets you describe custom agents in plain words
-- Includes workflows, even on the free plan
-- Free plan for up to 3 users
+Here are some things I like about Attio:
 
-**Cons:**
+- The free plan has AI, workflows, and email sync
+- You can describe your own agents in plain words
+- You can set it up any way you want
 
-- On Free, teammates only see the subject lines of your emails, so they can't read what you promised.
-- Call notes start on Pro, where three people pay $258 a month billed annually.
-- You design the records and fields yourself, so you need some time for setup before you start.
+Here are some cons:
 
-**Pricing:**
+- On Free, your team only sees the subject lines of your emails
+- Call notes are on Pro, which is $258 a month for three people
+- You have to do some setup before it's useful
 
-- Free: [$0/month for up to 3 users](https://attio.com/pricing)
-- Plus: $40/month for the workspace and first user, then $35/user/month billed annually
-- Pro: $100/month for the workspace and first user, then $79/user/month billed annually
-- Ultra: $1,000/month with 5 users, then $189/user/month billed annually
+Overall, it's one of the best free options for up to three people. If nobody wants to set it up, start with Clarify.
 
 ### 5. Day AI
 
-Day AI is an AI CRM that charges for its AI agents and lets your teammates join for free. A team of three needs one Professional agent, which costs $60 a month billed annually.
+- **Best for:** Teams that are comfortable letting an agent do the work
+- **Pricing:** [$60 a month](https://day.ai/pricing) for the first agent, billed yearly
+- **What I like:** Three people can share one agent
 
-The agent reads your email, meetings and Slack. After a demo, it can prepare the follow-up while you're on your next call, and an approval trail shows you what it did.
+With Day AI, you pay for the AI agents and your team joins for free. So three people can get by with one Professional agent, for $60 a month in total.
 
-This model suits teams that are comfortable handing work over to an agent. For three people, it costs about half as much as Omniscient Email, but the bill grows once each person wants an agent of their own.
+It reads your email, meetings, and Slack. After a demo, it can write your follow-up while you're already on the next call, and you can see and approve what it did.
 
-**Pros:**
+Here are Day AI's main features:
 
-- Remembers email, meetings and Slack in one place
-- Gives each agent set jobs and skills
-- Keeps an approval trail of agent work
-- Records meetings on every tier
-- Free for teammates once you have a Professional agent
+- **Free teammates:** their meetings and emails still get captured, once you have a Professional agent
+- **Pipeline management:** the agent looks after your deals, from Professional
+- **Campaign sequences:** drafts and sends them, from Professional
+- **Flat price per agent:** no seat fees and no usage fees
+- **Automated skill slots:** 2 on Turbo, 5 on Professional, and 10 on Executive and Super
+- **Campaigns from your own lists:** from Executive
+- **Contact identification:** finds the right people at a target account, from Executive
+- **Prospecting:** finds brand-new companies, on Super
 
-**Cons:**
+Here are some things I like about Day AI:
 
-- Turbo agents don't manage deals. For that you need the $60 agent, which every workspace has to have anyway.
-- You pay for the year upfront, so the first bill is $720.
-- Campaigns to an existing list start on Executive, so emailing old customers takes a $200 agent.
+- It's about half the price of Omniscient Email for three people
+- Meetings get recorded on every tier
+- You know what you'll pay each month
 
-**Pricing:**
+Here are some cons:
 
-- Free: [$0/month](https://day.ai/pricing) for teammates, once you have a Professional agent
-- Turbo: $24/agent/month billed annually
-- Professional: $60/agent/month billed annually
-- Executive: $200/agent/month billed annually
+- It adds up once each person wants their own agent
+- You pay for the year upfront, so your first bill is $720
+- To email a list you already have, you need a $200 agent
+
+Overall, it's a smart deal for a small team. Just be ready to trust an agent with real work.
 
 ### 6. Lightfield
 
-Lightfield is an AI CRM that includes a meeting recorder and an email outreach tool. It records your demo, suggests updates to the deal and sends the follow-up emails in order.
+- **Best for:** Growing teams that already pay for a recorder and an email tool
+- **Pricing:** [Custom pricing](https://lightfield.com/pricing), billed yearly
+- **What I like:** It can spot patterns across all of your deals
 
-You can also ask questions about everything it has recorded. In the example below, someone asks why accounts were lost last quarter, and the answer names the blocker that came up most:
+Lightfield records your demo, suggests what to update on the deal, and sends your follow-ups in order.
+
+You can also ask it about everything it's heard. Here someone asks why they lost accounts last quarter, and it names the blocker that came up the most:
 
 ![The Ask Lightfield chat answering what the accounts lost last quarter had in common, with a short summary of the shared blocker and the open deals it affects](/assets/blog/lightfield-crm-review/lightfield-ask.webp "One question, answered from every lost account. Image: lightfield.com")
 
-This setup suits a growing team that already pays for a recorder and an email tool separately. It is a bigger commitment as a first AI CRM, because you buy it through a sales call and pay for the year. Clarify also records calls, and you can sign up for it without talking to anyone.
+Here are Lightfield's main features:
 
-**Pros:**
+- **Meeting recording:** with suggested updates to your records
+- **Email and Slack capture:** for everyone with a capture seat
+- **Chat:** ask questions about your records, even with a viewer seat
+- **Email and LinkedIn sequences:** on Growth
+- **Prospecting and list building:** on Growth
+- **Enrichment:** fills in missing details, on Growth
+- **Shared credits:** pooled across the team, with a hard cap if you want one
+- **Two-way CRM sync and custom integrations:** on Enterprise
+- **Custom roles and audit logs:** on Enterprise
 
-- Suggests updates from emails and meetings
-- Records and transcribes meetings
-- Sends sequences by email and LinkedIn
-- Builds agents from a plain prompt
-- Lets you set a hard cap on credits
+Here are some things I like about Lightfield:
 
-**Cons:**
+- You can replace a couple of tools with it
+- It does LinkedIn as well as email
+- You can build an agent by describing it
 
-- Prices are only shared on a sales call, so you can't check them against your budget first.
-- Each extra person whose calls are captured adds $200 a month billed annually, which makes hiring expensive.
-- Usage past your credits is added to the bill, so ask for a hard cap in the first week.
+Here are some cons:
 
-**Pricing:**
+- You can't see a price without a sales call
+- Each extra person whose calls you want captured is $200 a month
+- You get billed for going over your credits, so ask for a hard cap
 
-- Growth: [Custom pricing](https://lightfield.com/pricing), billed annually, up to 20 seats
-- Enterprise: Custom pricing, billed annually, 21 seats or more
-- Extra capture seat: $200/month billed annually
+Overall, it's a big step for a first AI CRM. I'd come back to it when you're a bit bigger.
 
 ### 7. Clarify
 
-Clarify is an AI CRM with a free plan that covers your whole team. It builds contacts, companies and deals from your inbox, records video calls and prepares you for the next one.
+- **Best for:** A small team trying its first AI CRM
+- **Pricing:** [Free](https://www.clarify.ai/pricing), then $40 a month for the workspace, billed yearly
+- **What I like:** The free plan covers your whole team
 
-The free plan is limited by credits. You get 1,000 a month, and each meeting summary uses 30, so that's about eight summaries a week. A day full of demos would use most of that weekly amount.
+Clarify builds your contacts, companies, and deals from your inbox. It also records your video calls and gets you ready for the next one. And you can add as many people as you want without paying more.
 
-This makes Clarify a good first AI CRM for a small team with a few calls a week. Attio is also free for three people, but its call notes only start on Pro.
+The limit is credits. You get 1,000 a month for free, and each meeting summary uses 30, so that's about eight summaries a week. A few calls a week is fine. A day full of demos would eat up most of it.
 
-**Pros:**
+Here are Clarify's main features:
 
-- Unlimited seats on every plan
-- Records calls with or without a bot
-- Prepares you for each day's meetings
-- Connects to Claude, ChatGPT and Cursor through an MCP server
-- Free plan that includes monthly credits
+- **Unlimited seats:** invite everyone, on every plan
+- **Call recorder:** on every plan, and recording doesn't use credits
+- **Meeting summaries:** 30 credits each
+- **Automatic capture:** from Gmail or Outlook, your calendar, Google Meet, and Zoom
+- **AI sales agent:** on every plan, including Free
+- **Deal and meeting intelligence:** keeps your deals up to date from what was said
+- **Enrichment:** fills in contact details without using credits
+- **Email campaigns:** one at a time on Free
+- **LinkedIn integration:** from Starter
+- **Custom objects:** up to 2 on Starter
+- **Workflow automation:** from Growth
 
-**Cons:**
+Here are some things I like about Clarify:
 
-- The AI pauses when credits run out, so the last calls of a busy month may not get a summary.
-- Automated workflows start on Growth, which takes you from $40 to at least $1,000 a month.
-- Free allows one email campaign. To write to both new leads and old customers, you need Starter.
+- You get call summaries for free
+- It can record with or without a bot
+- It connects to Claude, ChatGPT, and Cursor
 
-**Pricing:**
+Here are some cons:
 
-- Free: [$0/month](https://www.clarify.ai/pricing) with unlimited seats and 1,000 credits a month
-- Starter: $40/month for the workspace billed annually or $50/month billed monthly, with 5,000 credits a month
-- Growth: from $1,000/month billed annually
-- Enterprise: Custom pricing, contact sales
+- When you're out of credits, the AI stops until next month
+- Workflows start on Growth, at $1,000 a month or more
+- You only get one email campaign on Free
 
-## AI CRM comparison table
-
-```tools
-Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
-Salesforce | salesforce.com | 4.4/5 | Agentforce agents at scale | [$25/user/month](https://www.salesforce.com/sales/pricing/)
-Zoho CRM | zoho.com | 4.3/5 | Zia Agents and Agent Studio | [See pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
-Attio | attio.com | Not rated | Custom agents on your own data model | [$40/month billed annually](https://attio.com/pricing)
-Day AI | day.ai | Not rated | Agents on a shared customer memory | [$60/month for the first agent, billed annually](https://day.ai/pricing)
-Lightfield | lightfield.com | Not rated | Recording and outbound in one tool | [Custom pricing, billed annually](https://lightfield.com/pricing)
-Clarify | clarify.ai | Not rated | Unlimited seats, priced by credits | [$40/month for the workspace, billed annually](https://www.clarify.ai/pricing)
-```
+Overall, this is the one I'd try first if you have no budget. There's really nothing to lose.
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=what-is-an-ai-crm&start=crm)**
 
-For more options, our list of the [best AI CRMs](/blog/best-ai-crm/) compares 14 tools. If data entry is your main problem, read our guide to a [CRM with automatic data entry](/blog/crm-with-automatic-data-entry/).
+## So, is an AI CRM worth it?
 
-## Conclusion
+If your team is starting to forget what it promised people, then yes.
 
-An AI CRM reads what your customers send, files it in the right place and helps with the next step. It is worth trying as soon as your team starts losing track of what it promised to customers.
+If you're not ready to pay, start with Clarify or Attio. If you want one agent to find your customers, write up your calls, and keep your deals updated, I'd go with [Omniscient](/) on Pro.
 
-When you compare tools, look for three things:
+And you don't have to take my word for it. Connect one inbox to two of these and see what each one picks up. You'll have a favorite by the end of the week.
 
-- Every conversation is kept in one place.
-- The AI can take on whole jobs, such as meeting prep.
-- You approve what it changes.
+Want to keep reading? Here are two good next steps:
 
-[Omniscient](/) does all three. It brings together lead finding, call capture and deal updates with proof, which makes it the strongest option for teams that want one agentic CRM for the whole sales motion.
-
-To decide, connect one inbox to two of these tools and compare what each one picks up.
+- [The 14 best AI CRMs](/blog/best-ai-crm/)
+- [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/)
 
 ```faq
 Q: What does an AI CRM do?
-A: An AI CRM captures customer data, answers questions about it and does routine sales work. It reads your email, calendar and calls, matches each one to the right customer and suggests what to update. People still talk to customers and make the decisions.
+A: It saves your emails, meetings and calls to the right customer, answers questions about them and does routine sales work. It also suggests what to update. You still talk to your customers and make the decisions.
 Q: How does an AI CRM work?
-A: An AI CRM connects to your inbox, calendar and meeting tools, then goes through them with a language model, the kind of AI that reads and writes text. Each email and call is linked to the right company, person and deal. The AI can then sum up a call, answer a question or suggest a new close date.
+A: It connects to your inbox, calendar and meeting tools, and a language model reads what's in them. That's the same kind of AI that's behind chatbots. Each email and call gets linked to the right person, company and deal, and then the AI can sum it up or suggest a change.
 Q: What are the benefits of an AI CRM for sales teams?
-A: An AI CRM saves reps from typing after every call, so the records stay closer to what's really happening. The team can ask about any deal in plain words, prepare for meetings faster and cover for a teammate without calling them. If you only have a few customers, a spreadsheet may still be enough.
+A: Mostly that nobody has to type up their calls. Your records stay closer to what's really going on, meetings are easier to prepare for, and you can cover for a teammate without calling them. If you only have a few customers, a spreadsheet might still be enough.
 Q: What features should you look for in an AI CRM?
-A: Look for email and calendar sync, meeting notes, plain-word questions with sources, and suggested updates that wait for your approval. Some tools also run whole jobs, such as building a lead list. Omniscient does all of this from one shared memory, so each answer comes with the customer's own words.
+A: Email and calendar sync, meeting notes, answers with sources, and suggested updates that wait for your approval. If you want more help, look for one with agents that can do a whole job, like building a lead list.
 Q: Which AI CRM is best for a team that needs more than AI features?
-A: We'd recommend Omniscient. It is an agentic CRM for the whole sales motion: Otto finds leads on every plan, and on Pro it also writes up calls and suggests deal updates. Large companies with an admin team may prefer Salesforce, and a tiny team with no budget can start with Clarify.
+A: I'd go with Omniscient, which we make. Otto finds leads on every plan, and on Pro he also writes up calls and suggests deal updates. A big company with an admin might prefer Salesforce, and a tiny team with no budget can start with Clarify.
 ```
 
 ```cta
-Want to see how Omniscient works with your own inbox? Try it free for 14 days, next to the CRM you use today.
+Connect your inbox and let Otto do the typing. Try it free for 14 days, next to the CRM you use now.
 ```

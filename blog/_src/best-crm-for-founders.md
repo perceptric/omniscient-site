@@ -6,63 +6,73 @@ meta_description: "Which is the best CRM for founders in 2027? Compare 13 picks 
 type: best-of
 topic: crm
 updated: 2026-12-27
-summary: "13 CRMs for founders who still sell, compared on the price of one seat, with pros, cons, inbox privacy tips and a plan for your first sales hire."
+summary: "The 13 best CRMs for founders, with each one's main features, what a single seat costs, and how to keep investor emails private."
 ---
 
 # 13 Best CRMs for Founders in 2027
 
-The best CRM for founders depends on how you sell and what you can spend on one seat. We'd start with one of these three:
+Being a founder means you're also the sales team. At least for a while.
 
-- **Omniscient** is an agentic CRM for the whole sales motion, and it's our pick if you sell through email and meetings.
-- **HubSpot** is a CRM with a free plan that doesn't expire, so it's the one to try if you can't pay yet.
-- **Close** is a CRM with calling built in, so it's the better choice if you sell by phone.
+You send a quote between two product meetings, promise someone you'll "circle back", and then a fire breaks out somewhere else. Three weeks later you find that email again. Oops.
 
-All three keep a record of each deal, so a buyer who's waiting for an answer doesn't get lost between investors, job candidates and suppliers.
+A CRM fixes most of that. But a lot of them are made for companies with ten salespeople and someone whose whole job is to manage the software. You don't have that, and you probably don't want to pay for it either.
 
-Founders also have two questions that a normal sales team doesn't:
+So I put together a list of the 13 best CRMs for founders. I looked at what one seat costs, how much upkeep each one needs, and what you get for the money. I also added a section on keeping investor emails out of sight, because that's the part founders usually forget about.
 
-- How much does it cost for just one person?
-- How do I keep investor emails private?
-
-This guide answers both. We compare 13 CRMs on price, features and limits, then explain how to share your inbox safely and hand your deals to a first sales hire.
+Full disclosure: Omniscient is our own CRM. It's at the top because I think it's the best fit for founders who sell by email and meetings, but I'll tell you when you should pick something else.
 
 ## What is a CRM for founders?
 
-**A CRM for founders is a sales tool that keeps every deal, contact and conversation in one place by capturing them from the founder's own email, calendar and calls.**
+**A CRM for founders is a sales tool that keeps your deals, contacts, and conversations in one place by pulling them from your own email, calendar, and calls.**
 
-When a buyer replies, the CRM adds the message to their record, next to the notes from your last call. Before the next meeting, you can read everything on one page. Most of these CRMs run as a web app, with a Chrome extension or a phone app for when you're between meetings.
+In other words, it remembers things so you don't have to. When a buyer replies, the message lands on their page, right next to the notes from your last call.
 
-At a minimum, a CRM for founders should have:
+I'd want these four things at a minimum:
 
 - Email and calendar sync
-- A pipeline with deal stages
-- Follow-up reminders
-- A free plan or trial
+- A simple pipeline
+- Reminders to follow up
+- A free plan or a free trial
 
-Privacy also matters more for founders than for most sellers. Your inbox mixes customers with investors, candidates and your lawyer, so a good CRM lets you choose what goes in and who else can see it.
+And then there's privacy. Your inbox has customers in it, but also investors, job candidates, and your lawyer. A good CRM lets you decide what goes in and who sees it.
 
-## Why use a CRM for founder-led sales?
+## Do founders really need a CRM?
 
-Founder-led sales means the founder finds, meets and closes the customers. You can usually remember the details of around ten customers. After that, it gets harder to keep up, because selling is only one of your jobs and it gets whatever time is left.
+Not on day one. You can keep around ten customers in your head just fine.
 
-A CRM helps in four ways:
+After that, it gets messy. Here's what a CRM does for you:
 
-- **It saves time:** Emails and meetings are filed automatically, so you don't have to catch up on data entry at the weekend.
-- **It reminds you to follow up:** You see who you haven't answered before they have to ask again.
-- **It keeps private mail private:** With sharing rules, a cofounder can see customer threads without reading your investor updates.
-- **It remembers the details:** Every email, call and note is on the account, so you can check what you quoted months ago.
+- **Saves you the typing:** Emails and meetings get filed without you.
+- **Shows you who's waiting:** You can answer people before they have to ask again.
+- **Keeps private things private:** Your cofounder can see customer emails without seeing your investor updates.
+- **Remembers what you said:** Like that price you quoted four months ago.
 
-Sharing rules decide how much of your inbox a teammate can see. In Omniscient, there are three of them, and this is what a teammate sees under each one:
+To give you an idea of the privacy part, here's what a teammate sees in Omniscient, depending on what you choose to share:
 
 ![Table of what a teammate sees from your inbox in Omniscient under each sharing rule: full access shows who and when, the subject and preview, Otto's facts and the quotes behind them; who and when only shows who and when plus Otto's facts without quotes; only me shows nothing. People on your do not track list are never synced from your inbox](/assets/blog/best-crm-for-founders/inbox-sharing.svg)
 
 ## 13 best CRMs for founders in 2027
 
-We priced each CRM for one person, since that's what you'd buy first. Prices come from the vendors' own sites in November and December 2026.
+Here's the full list. I added the lowest paid price for each, since you'll most likely start with one seat:
 
-### Which CRM fits the way you sell?
+```tools
+Tool | Domain | Rating | Best for | Starting price
+Omniscient | tryomniscient.com | Not rated | Finding customers and following up by email | [$39/seat/month billed annually](/pricing/)
+HubSpot | hubspot.com | 4.5/5 | Starting for free | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
+Attio | attio.com | Not rated | Fundraising and selling at the same time | [$40/month, then $35/user/month billed annually](https://attio.com/pricing)
+Pipedrive | pipedrive.com | 4.5/5 | Seeing every deal on a board | [See pricing](https://www.pipedrive.com/en/pricing)
+folk | folk.app | 4.5/5 | Selling through introductions | [$24/user/month billed annually](https://www.folk.app/pricing)
+Close | close.com | 4.7/5 | Selling by phone | [$9/month billed annually](https://www.close.com/pricing)
+Salesflare | salesflare.com | 4.7/5 | No data entry | [$29/user/month billed annually](https://salesflare.com/pricing)
+Lightfield | lightfield.com | Not rated | A funded team about to hire | [Custom pricing, billed annually](https://lightfield.com/pricing)
+Day AI | day.ai | Not rated | Handing jobs to an AI agent | [$60/agent/month with a pipeline, billed annually](https://day.ai/pricing)
+Clarify | clarify.ai | Not rated | Free call notes | [$40/month for the workspace, billed annually](https://www.clarify.ai/pricing)
+Twenty | twenty.com | Not rated | Technical founders | [$9/user/month billed annually](https://twenty.com/pricing)
+Streak | streak.com | 4.5/5 | Living in Gmail | [$49/user/month billed annually](https://www.streak.com/pricing)
+Dex | getdex.com | Not rated | Keeping in touch with people | [$12/user/month billed annually](https://getdex.com/pricing)
+```
 
-The right CRM depends on where most of your deals start. Follow the branch in this chart that matches how you sell:
+Not sure where to start? Follow the way you sell:
 
 ```tree
 How do most of your deals start?
@@ -77,50 +87,61 @@ How do most of your deals start?
     Code you own: Twenty
 ```
 
+Alright, let's get into it.
+
 ### 1. Omniscient
 
-Omniscient is an agentic CRM for the whole sales motion, so one founder can find buyers, follow up and prepare for calls without hiring anyone to help. Your day starts with the morning digest. Every weekday, it sends you today's meetings, the emails to answer and the deals that need attention.
+- **Best for:** Founders who sell through email and meetings
+- **Pricing:** Starts at [$39 a month](/pricing/) for one seat, billed yearly
+- **What I like:** The morning email that tells you who to answer first
 
-In the example below, the first email to answer is from Lumen Health, which wants a price for 80 more seats:
+Every weekday, Omniscient sends you one short email with today's meetings, the people waiting for a reply, and the deals that need you. If you only have ten minutes for sales before standup, that's where they should go.
+
+Here's what it looks like:
 
 ![A morning digest email from Omniscient: two meetings today, three emails to answer and two deals that need attention](/assets/blog/product/morning-digest.webp "Your sales day in one email")
 
-To answer it, you ask Otto, the built-in agent, for a reply (Ask Otto is part of Pro). In this example, the draft gives the price and also answers a question their IT director asked. You edit it and send it from your own inbox:
+Omniscient has an AI agent built in, called Otto. On Pro, you can ask him to write the reply too. This draft answers a pricing question and a security question in one go. You fix whatever you don't like and send it from your own inbox:
 
 ![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft from Otto. You edit it and press send.")
 
-Otto helps you find the next customer, too, on every plan. You describe who you sell to, and it brings back people with their work emails. A workflow then emails them from your own mailbox and follows up for you, so outreach keeps going on the days you're building the product.
+But for me, the bigger deal for a founder is new customers. You describe who you want to sell to, you get people with their work emails, and a workflow writes to them from your mailbox and follows up. So outreach keeps going in the weeks when you're heads down on the product.
 
-On Pro, at $139 a month, Otto also writes the notes after each call and suggests what to change on the deal. It can also make the demo deck or the proposal. Every conversation is kept in Omniscience, a shared memory you can ask questions later, and it will be there for your first sales hire to read.
+Here are Omniscient's main features:
+
+- **[Lead lists](/product/find-leads/):** describe your buyer in a sentence and get a list of people with verified work emails
+- **[Email outreach](/product/workflows/):** write a sequence once and it goes out from your own mailbox until someone replies
+- **[Email sync](/product/email-sync/):** works with Gmail and Outlook, and goes back up to a year
+- **Morning digest:** your meetings, replies, and deals in one email each weekday
+- **Inbox privacy:** share everything, only who and when, or nothing
+- **Calendar sync:** your meetings get saved to the right person and deal by themselves
+- **Pipeline board:** drag deals from the first call to won
+- **[Chrome extension](/product/chrome-extension/):** save people from LinkedIn and Sales Navigator
+- **[MCP](/product/mcp/):** use your CRM from Claude, ChatGPT, or Cursor
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **[Call notes and meeting briefs](/product/meetings/):** from Zoom, Google Meet, and Teams, on Pro
+- **[Ask Otto](/product/ask-ai/) and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
+- **Sales forecast:** see what's likely to close, on Pro
+
+Here are some things I like about Omniscient:
+
+- You know what to do first thing in the morning
+- It finds new customers and doesn't just store the ones you have
+- Lead lists and outreach are on the cheapest plan
+- Your first sales hire can read everything that happened before they joined
+
+Here are some cons:
+
+- There's no free plan, so you'll pay at least $39 a month after the 14-day trial
+- Call notes and answers from Otto are on Pro at $139, which is a lot for one person
+- It's probably too much if you only have a couple of deals
+
+Overall, if you want a CRM that also brings in customers, start here. If you can't pay for anything yet, go with HubSpot or Clarify and come back later.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-founders&start=crm
 ```
-
-**Pros:**
-
-- [Tells you each weekday morning who to answer first](/product/email-sync/)
-- [Finds new buyers from a plain description of who you sell to](/product/find-leads/)
-- [Follows up by email while you do other work](/product/workflows/)
-- [Writes your call notes and next steps, on Pro](/product/meetings/)
-- [Answers questions in the customer's own words, on Pro](/product/ask-ai/)
-- [Has skills for account research, demo decks and proposals, on Pro](/product/skills/)
-- [Saves people from LinkedIn in one click](/product/chrome-extension/)
-- [Works from Claude or ChatGPT](/product/mcp/)
-- [A pipeline board and an agent that finds leads on every plan](/pricing/)
-
-**Cons:**
-
-- There's no free plan after the 14-day trial. You'd pay at least $39 a month, billed annually, while you're still finding your first customers.
-- Call notes, meeting briefs and answers from Otto start on Pro at $139, so a founder who wants help with calls pays $100 a month more than for email alone.
-
-**Pricing:**
-
-- Email: [$39/seat/month billed annually](/pricing/)
-- Multichannel: $79/seat/month billed annually
-- Pro: $139/seat/month billed annually
-- Enterprise: Custom pricing
-- 14-day free trial of Pro, no card needed
 
 ### 2. HubSpot
 
@@ -128,74 +149,85 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 4.5 | Capterra | https://www.capterra.com/p/152373/HubSpot-CRM/reviews/
 ```
 
-HubSpot is a CRM for marketing, sales and service with a free plan that covers you and one other person, with no end date. If you're still working out who your buyers are, the free plan may be all you need in the first year.
+- **Best for:** Founders who can't pay for a CRM yet
+- **Pricing:** Free for two users, then from $20 per seat a month
+- **What I like:** The free plan doesn't run out
 
-Two of its features are useful for founders right away:
+If you're still figuring out who your customers are, HubSpot's free plan might be all you need this year. It covers you and one other person.
 
-- **Email tracking:** You see when a buyer opens your email, so you know when to write again.
-- **Meeting links:** Buyers can pick a time themselves, without several emails to agree on one.
-
-The free plan also includes Breeze Assistant. When you ask it for today's priorities, it writes a short day brief and lists the context it used on the side:
+You find out when someone opens your email, and buyers can book a time without the usual five-email back and forth. There's an AI assistant in there too. Ask it what your priorities are today and it writes you a little brief:
 
 ![Breeze Assistant answering a request for today's priorities with a day brief, next to a panel showing the business and user context it used](/assets/blog/hubspot-crm-review/hubspot-breeze.webp "Breeze Assistant and the context it used. Image: HubSpot Knowledge Base")
 
-The free plan doesn't include automation. To have follow-ups sent automatically, you need Professional, at $90 to $100 a seat plus a setup fee. If you sell alone, Salesflare Pro costs less: it sends multi-step email follow-ups for $49, billed annually.
+What you don't get for free is automatic follow-ups. Those are on Professional, at $90 to $100 a seat plus $1,500 for onboarding. For a solo founder, that's just not worth it.
 
-**Pros:**
+Here are HubSpot's main features:
 
-- Tracks emails and gives you meeting links
-- Free plan includes Breeze Assistant, an AI helper
-- One CRM for marketing, sales and service
-- Discount for startups that qualify
-- Free CRM for up to 2 users that doesn't expire
+- **Email tracking:** get a notification when someone opens your email
+- **Meeting links:** let people book a time on your calendar
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Email templates:** save your best emails and share them with your team
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Reporting dashboard:** one place for your sales, marketing, and support numbers
+- **App marketplace:** connects to over 2,000 apps
+- **Mobile app:** for iPhone and Android
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forecasting:** also on Professional
 
-**Cons:**
+Here are some things I like about HubSpot:
 
-- Sequences start on Professional, which has a one-time $1,500 onboarding fee. On Free, you send every follow-up yourself.
-- The free plan covers 2 users. Adding both a cofounder and an advisor takes you over the limit.
-- Unused HubSpot Credits expire each period, so you can lose AI you've paid for in a month when you're busy fundraising.
+- Free, with no end date
+- You can see who opened your email
+- The AI assistant is on the free plan too
 
-**Pricing:**
+Here are some cons:
 
-- Free: $0/month for up to 2 users
-- Starter: [from $20/seat/month](https://www.hubspot.com/pricing/sales), with lower prices for new customers
-- Professional: $90 to $100/seat/month by billing, plus $1,500 one-time onboarding
-- Enterprise: from $150/seat/month, plus $3,500 one-time onboarding
+- It stops at two users, so a cofounder and an advisor won't both fit
+- The jump from free to automatic follow-ups is huge
+- The AI credits you don't use expire
+
+Overall, it's the best way to start for zero dollars.
 
 ### 3. Attio
 
-Attio is a customizable CRM that works well if you're fundraising and selling at the same time. Both jobs need a list of people and a stage for each one. In Attio, you can keep investors in one list and customers in another, all in one workspace.
+- **Best for:** Founders who are fundraising and selling at the same time
+- **Pricing:** Free for three seats, then $40 a month for one seat
+- **What I like:** It builds your contact list from your inbox
 
-You start by connecting your inbox, and Attio builds the contacts from your email and calendar. Then you can ask its assistant questions, such as which investors you haven't written to in the past few months.
+Raising money is basically sales. You have a list of people, everyone's at a different stage, and you have to follow up. Attio lets you keep investors in one list and customers in another, in the same workspace.
 
-The assistant can also prep your next meeting. This answer covers the deal's stage and size, then who's coming:
+Connect your inbox and it fills itself with the people you already talk to. Then you can ask it things, like which investors you haven't emailed in a few months. Or have it prep you for a meeting:
 
 ![An Ask Attio chat where a user asks to prep their next meeting and gets a meeting overview with the prospect, deal stage, deal size and external participants](/assets/blog/attio-review/attio-ask.webp "Ask Attio prepping a meeting. Image: Attio help center")
 
-All of that is on the Free plan, for up to 3 people. Streak can handle fundraising as well, but its free version has no pipelines.
+Here are Attio's main features:
 
-Attio takes some setup, so it suits people who like to arrange things their own way. If you want to start quickly, choose HubSpot.
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Workflows:** automations that run on monthly credits, on every plan
+- **MCP:** connect Claude or ChatGPT to your workspace, on every plan
+- **Sequences:** automated outreach, from Pro
+- **Call intelligence:** recording and notes for your calls, from Pro
+- **Custom objects:** from Pro
+- **SSO and audit logs:** an add-on for Pro, and included with Ultra
 
-**Pros:**
+Here are some things I like about Attio:
 
-- Builds contacts from your email and calendar
-- Free includes Ask Attio, enrichment and workflows
-- Agents for prospecting and drafting follow-ups
-- 80% off Pro in year 1 with the startup program
-- Free plan for up to 3 users
+- One place for investors and customers
+- The free plan has the AI, enrichment, and workflows
+- 80% off yearly Pro in the first year if your startup qualifies
 
-**Cons:**
+Here are some cons:
 
-- Custom objects start on Pro. Giving investors a record type of their own costs $100 a month for one seat, billed annually.
-- Free comes with 200 Ask Attio credits a month. If you use it all day, you may need Plus at $40.
-- Extra workspace credits start at $70 a month billed annually, which is more than Plus itself.
+- To give investors their own type of record, you need Pro at $100 a month
+- You get 200 AI credits a month on Free, and heavy users will burn through those
+- It asks you to make a lot of small setup choices
 
-**Pricing:**
-
-- Free: $0/month for up to 3 users
-- Plus: [$40/month for the workspace and first user, then $35/user/month billed annually](https://attio.com/pricing), or $50, then $44/user/month billed monthly
-- Pro: $100/month for the workspace and first user, then $79/user/month billed annually, or $125, then $99/user/month billed monthly
-- Ultra: $1,000/month with 5 users, then $189/user/month, billed annually
+Overall, it's great if you like arranging things your own way. If that sounds like homework, go with HubSpot.
 
 ### 4. Pipedrive
 
@@ -203,38 +235,44 @@ Attio takes some setup, so it suits people who like to arrange things their own 
 4.5 | Capterra | https://www.capterra.com/p/132666/Pipedrive/reviews/
 ```
 
-Pipedrive is a visual pipeline CRM, with a column for each stage and a card for each deal. If you track your deals on a whiteboard or with sticky notes today, it gives you the same view on a screen:
+- **Best for:** Founders who think in boards and sticky notes
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
+- **What I like:** It writes the meeting brief before and the notes after
+
+If your deals are on a whiteboard right now, Pipedrive will feel very familiar. There's a column for each stage and a card for each deal:
 
 ![The Pipedrive Deals view in pipeline mode, with columns for Qualified, Contact Made, Demo Scheduled, Proposal Made and Negotiations Started, each holding deal cards with a value and owner](/assets/blog/pipedrive-review/pipedrive-pipeline.webp "The pipeline board. Image: Pipedrive help center")
 
-The feature that saves founders the most time is Nova, a meeting assistant. It works in three steps:
+The part I'd use the most is Nova. Before a call, it pulls up the history. It records the call, and then it suggests what to change in the CRM. You just approve it. That's a big help on days when you have four calls in a row.
 
-- **Before a call:** Nova pulls up the deal's history.
-- **During the call:** It records the conversation.
-- **After the call:** It suggests what to change in the CRM, and you approve it.
+Here are Pipedrive's main features:
 
-This helps on days with back-to-back calls, when it's easy to forget to write up the first one.
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Email sync:** from Growth, with one account a user
+- **Unlimited contacts:** no cap on any plan
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Forecast view:** your expected revenue by stage, from Growth
+- **AI email writing:** from Premium
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-Email is more limited on the entry plan. Lite doesn't sync your inbox, so you have to log messages yourself. If you sell mostly in writing, choose Salesflare, which files them for you from its first plan.
+Here are some things I like about Pipedrive:
 
-**Pros:**
+- There's almost nothing to learn
+- Nova is on every plan
+- You can have as many contacts as you want
 
-- Pipeline that shows every deal by stage
-- Nova writes meeting briefs and transcripts
-- You approve CRM updates after each call
-- Unlimited contacts
-- 14-day free trial without a credit card
+Here are some cons:
 
-**Cons:**
+- Lite doesn't sync your email, so you'd be logging messages by hand
+- Growth syncs one email account per person, which is annoying if you use a second address for investors
+- AI email writing doesn't start until Premium
 
-- Email sync starts on Growth. On Lite, you'd spend part of your sales time logging messages by hand.
-- Growth syncs 1 email account per user. If you use a second address for investors or partners, you need Premium.
-- AI email writing starts on Premium, so on Lite and Growth you write each follow-up from scratch.
-
-**Pricing:**
-
-- Lite, Growth, Premium and Ultimate: [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
-- 14-day free trial, no credit card
+Overall, it's a really good pipeline. I'd go straight to Growth, though.
 
 ### 5. folk
 
@@ -242,35 +280,45 @@ Email is more limited on the entry plan. Lite doesn't sync your inbox, so you ha
 4.5 | Capterra | https://www.capterra.com/p/251534/folk/reviews/
 ```
 
-folk is a contact-focused CRM for founders who sell through introductions. This kind of selling depends on following up at the right time, and folk helps you remember to do it.
+- **Best for:** Founders who sell through introductions
+- **Pricing:** Starts at $24 per user a month
+- **What I like:** It tells you how long it's been since you last talked to someone
 
-For example, after you meet someone at an event, you can save their LinkedIn profile with the folkX extension. It opens beside the profile you're reading:
+Some founders get all of their customers from people they know. If that's you, folk makes a lot of sense.
+
+You meet someone at an event, open their LinkedIn, and save them with the folkX extension:
 
 ![The folkX side panel open on a LinkedIn profile, showing the saved contact with Enrich, Open in folk, details, interactions and notes](/assets/blog/folk-crm-review/folk-folkx.webp "folkX on a LinkedIn profile. Image: folk help center")
 
-A few weeks later, folk shows how many days have passed since you last spoke, with a button next to it to follow up.
+A few weeks later, folk shows you how many days it's been, with a button to follow up. Simple, but it works.
 
-Dex also reminds you to stay in touch, and it costs less: $12 a month, compared with $24 for folk, billed annually. folk is worth the extra cost once you want to email a group of contacts or manage them in a pipeline.
+Here are folk's main features:
 
-**Pros:**
+- **Follow-up assistant:** reminds you to reply and drafts the message, on every plan
+- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan
+- **Unlimited contacts:** on every plan
+- **Pipeline views:** a board of your contacts, on every plan
+- **Call recording:** from the mobile app, with a transcript and summary, on every plan
+- **MCP:** search and update folk from Claude or ChatGPT, on every plan
+- **Email sequences:** automated follow-ups, from Premium
+- **Deals and custom objects:** from Premium
+- **Dashboards:** from Premium
+- **API, Zapier, and Make:** from Premium
 
-- Saves LinkedIn profiles with folkX
-- Follow-up reminders for each contact
-- Email campaigns start on Standard
-- Contacts are unlimited on every plan
-- 14-day free trial without a credit card
+Here are some things I like about folk:
 
-**Cons:**
+- Saving someone from LinkedIn takes a second
+- It nudges you before a relationship goes cold
+- Unlimited contacts, even on Standard
 
-- Each person syncs 1 account on Standard, so you have to choose between your company inbox and WhatsApp.
-- Sequences and deals with their own record start on Premium. Automatic follow-ups double your bill to $48.
-- folk locks the account when the trial ends. Export your contacts or pick a plan before day 14.
+Here are some cons:
 
-**Pricing:**
+- Standard syncs one account per person, so it's your work inbox or WhatsApp
+- Automatic follow-ups need Premium, which doubles the price to $48
+- Your account gets locked when the trial ends, so export your contacts before then
 
-- Standard: [$24/user/month billed annually](https://www.folk.app/pricing)
-- Premium: $48/user/month billed annually
-- Enterprise: from $80/user/month billed annually
+Overall, it's my pick for founders with a big network and a short pipeline.
 
 ### 6. Close
 
@@ -278,40 +326,44 @@ Dex also reminds you to stay in touch, and it costs less: $12 a month, compared 
 4.7 | Capterra | https://www.capterra.com/p/132667/Close-io/reviews/
 ```
 
-Close is a CRM with calling, email and SMS built in, and it has a plan for exactly one person. The plan is called Solo, and it gives you the CRM and up to 10,000 leads for $9 a month billed annually, or $19 if you pay monthly.
+- **Best for:** Founders who'd rather call than email
+- **Pricing:** $9 a month for one person, billed yearly
+- **What I like:** There's a plan made for just one person
 
-It's best for founders whose buyers like to talk. When someone asks for a call about the quote, you call from their page in Close, then send a short summary by email from the same place. Chloe, its AI sales agent, can also call leads and book meetings while you work on the product.
+Most CRMs treat a solo founder like a very small team. Close has a plan called Solo that's just for you. It costs $9 a month and holds up to 10,000 leads.
 
-If your buyers prefer video, every plan includes the AI Notetaker. After the call, you get a summary, the recording and how much each person talked:
+Someone wants to talk about the quote? You call them from their page, then send a short recap from the same place. And if you do video calls, the notetaker gives you a summary and shows who did most of the talking (it's usually us founders, sorry):
 
 ![A meeting in Close with an AI summary in bullet points, a meeting recording player and a talk-time split between two speakers](/assets/blog/close-crm-review/close-notetaker.webp "A meeting summary and recording. Image: Close help center")
 
-Close isn't the only low-cost option for one person, so here's how to choose between them:
+Here are Close's main features:
 
-- **Pick Close** if you'll use the phone every week.
-- **Pick HubSpot** if you sell by email, since its free plan covers that.
-- **Pick Twenty** if you'd rather spend the same $9 on a CRM whose code you can change.
+- **Built-in calling:** on every plan, with calls billed on top
+- **Texting:** send texts from the CRM, also billed on top
+- **Chloe and AI Agents:** on every plan
+- **Workflows:** automated emails, texts, and next steps, from Growth
+- **Zoom recordings:** pulls in cloud recordings if you have a paid Zoom plan
+- **Calendar search:** finds past and upcoming meetings with your contacts
+- **Power Dialer:** calls through a list for you, from Growth
+- **Predictive Dialer:** on Scale
+- **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
+- **MCP:** use Close from ChatGPT or Claude, on every plan
+- **Unlimited users and leads:** from Essentials
+- **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
 
-**Pros:**
+Here are some things I like about Close:
 
-- One app for calling, email and SMS
-- Every plan includes Chloe, an AI sales agent
-- Solo holds up to 10,000 leads
-- Low starting price for one seller
-- 14-day free trial without a credit card
+- $9 is a great price for a real sales CRM
+- Calls, texts, and emails are in one spot
+- Chloe, the AI sales agent, comes with every plan
 
-**Cons:**
+Here are some cons:
 
-- Calls, texts and phone numbers are billed separately, so $9 is the minimum you'll pay in a month.
-- Workflows start on Growth at $99. On Solo, you send every follow-up yourself.
-- Phone call transcripts need the Call Assistant, at $50 a month plus $0.02 a minute. That's over five times the price of Solo.
+- Calls, texts, and phone numbers cost extra, so $9 is really the minimum
+- Automatic follow-ups start on Growth, at $99
+- Phone transcripts are $50 a month plus $0.02 a minute, which is way more than Solo itself
 
-**Pricing:**
-
-- Solo: [$9/month billed annually](https://www.close.com/pricing) or $19/month billed monthly, 1 user
-- Essentials: $35/user/month billed annually or $49/user/month billed monthly
-- Growth: $99/user/month billed annually or $109/user/month billed monthly
-- Scale: $139/user/month billed annually or $149/user/month billed monthly
+Overall, if you're going to pick up the phone every week, get this one.
 
 ### 7. Salesflare
 
@@ -319,164 +371,195 @@ Close isn't the only low-cost option for one person, so here's how to choose bet
 4.7 | Capterra | https://www.capterra.com/p/149522/Salesflare/reviews/
 ```
 
-Salesflare is an automated CRM for founders who don't have time to update one. It records your emails and meetings for you, so there's less to type.
+- **Best for:** Founders who will never update a CRM
+- **Pricing:** Starts at $29 per user a month
+- **What I like:** The timeline writes itself
 
-For example, if you have a call on Monday and email a price on Wednesday, both show up on the account's timeline without you logging anything. Next to them are details that Salesflare found in the buyer's signature and on the company's website.
+Be honest. Are you going to log your calls? Me neither.
 
-It costs $29 a month billed annually, $20 more than Close Solo. The extra cost pays for less manual work.
+Salesflare gets that. You have a call on Monday, you email a price on Wednesday, and both show up on the timeline. It even pulls the buyer's details from their email signature.
 
-The trial runs for 30 days, so you can still test it properly if one of those weeks gets busy. Founders who mostly meet people in person, with nothing in the calendar, will get less out of it.
+It's $20 a month more than Close Solo, and what you're paying for is not having to type.
 
-**Pros:**
+Here are Salesflare's main features:
 
-- Captures email and calendar activity automatically
-- Shows the conversation timeline on each account
-- Email campaigns start on Growth
-- Sidebars for LinkedIn and your inbox
-- 30-day free trial without a credit card
+- **Automatic contact details:** pulled from emails, signatures, and social profiles, on every plan
+- **Sidebar:** works inside Gmail, Outlook, and LinkedIn, on every plan
+- **Email campaigns:** personalized emails to a list, on every plan
+- **Mobile apps:** for iPhone and Android
+- **Relationship view:** see who on your team knows whom
+- **No hidden limits:** on contacts, custom fields, or pipelines
+- **Multi-step email workflows:** automatic follow-ups, from Pro
+- **User permissions:** choose who can see, edit, or delete things, from Pro
+- **Custom dashboards and reports:** from Pro
+- **Lead credits:** 5 on Growth and 100 on Pro, for finding new people
 
-**Cons:**
+Here are some things I like about Salesflare:
 
-- Email workflows with more than one step start on Pro at $49. On Growth, you write the second email yourself.
-- Growth includes 5 lead credits, and 250 more cost $39 a month. Finding new buyers can cost more than the plan.
-- Growth is $39 when you pay monthly, $10 more than on yearly billing.
+- It needs very little from you
+- The sidebar works where you already are, in your inbox and on LinkedIn
+- You get 30 days to try it, no card needed
 
-**Pricing:**
+Here are some cons:
 
-- Growth: [$29/user/month billed annually](https://salesflare.com/pricing) or $39/user/month billed monthly
-- Pro: $49/user/month billed annually or $64/user/month billed monthly
-- Enterprise: $99/user/month billed annually or $124/user/month billed monthly, minimum 5 users
+- If you want the second and third email to send themselves, you need Pro at $49
+- Growth has 5 lead credits, and 250 more cost $39 a month
+- It won't know about people you meet in person unless you tell it
+
+Overall, it's the most low-effort CRM for a founder who sells by email.
 
 ### 8. Lightfield
 
-Lightfield is an AI CRM that records your calls and updates your deals, sold to teams rather than to a founder working alone. Both plans start with a sales call and a yearly contract, and there's no public price for one person.
+- **Best for:** Founders who just raised and are about to hire a sales team
+- **Pricing:** [Custom](https://lightfield.com/pricing), through a sales call
+- **What I like:** You can ask it why you lost deals
 
-It covers these three jobs in one tool:
+Lightfield is a CRM, a call recorder, and an outreach tool in one. It records your demo, updates the deal, and tells you when a buyer has gone quiet.
 
-- **Call recording:** Lightfield records your demo, writes the transcript and updates the record from what was said.
-- **Deal alerts:** If a buyer stops answering, one of its agents flags the deal as at risk.
-- **Outreach:** Email sequences are included on Growth, so you don't need a separate tool.
-
-You can also ask Lightfield about past deals. In this example, it finds the problem most of last quarter's lost accounts had in common, then counts the open deals with the same one:
+And you can ask it bigger questions. Here someone wants to know what last quarter's lost accounts had in common, and it also finds the open deals with the same problem. That's super useful:
 
 ![The Ask Lightfield chat answering what the accounts lost last quarter had in common, with a short summary of the shared blocker and the open deals it affects](/assets/blog/lightfield-crm-review/lightfield-ask.webp "Ask Lightfield. Image: lightfield.com")
 
-Lightfield makes the most sense right after a funding round, when you're about to hire a team. If you want to start on your own today, Clarify also records calls and has a free plan.
+I don't think it makes sense for a founder on their own, though. You have to talk to sales first, and you commit to a year.
 
-**Pros:**
+Here are Lightfield's main features:
 
-- Records update on their own
-- Syncs email, calendar and Slack
-- Records and transcribes meetings
-- Growth has email and LinkedIn sequences
-- Agents point out at-risk deals
+- **Meeting recording:** with suggested updates to your records
+- **Chat:** ask questions about your records, even with a viewer seat
+- **Email and Slack capture:** for everyone with a capture seat
+- **Email and LinkedIn sequences:** on Growth
+- **Prospecting and list building:** on Growth
+- **Enrichment:** fills in missing details, on Growth
+- **Shared credits:** pooled across the team, with a hard cap if you want one
+- **Two-way CRM sync and custom integrations:** on Enterprise
+- **Custom roles and audit logs:** on Enterprise
 
-**Cons:**
+Here are some things I like about Lightfield:
 
-- Both plans are sold through sales and billed annually, so you can't compare the cost or sign up on your own.
-- An extra capture seat is $200 a month. Logging a cofounder's mail beyond your included seats adds $2,400 a year.
-- If you go over your credits, you're billed at an agreed rate unless you set a cap. Do that in your first week.
+- It replaces a few separate tools
+- It reads Slack too, not just email
+- Teammates who only want to look can use a viewer seat
 
-**Pricing:**
+Here are some cons:
 
-- Growth: [Custom pricing](https://lightfield.com/pricing), billed annually, up to 20 seats
-- Enterprise: Custom pricing, billed annually, 21 seats or more
-- Extra capture seat: $200/month billed annually
+- There's no public price, so you can't compare it until after a call
+- An extra capture seat is $200 a month
+- You can go over your credits, so set a cap in the first week
+
+Overall, put it on your list once you've raised a round. Before that, look at Clarify.
 
 ### 9. Day AI
 
-Day AI is an AI CRM where you pay for one agent and your teammates can join for free. This works well for a founder with a cofounder, an advisor and a part-time marketer.
+- **Best for:** Founders who want to hand off whole jobs
+- **Pricing:** $60 per agent a month, billed yearly, for the plan you'd start on
+- **What I like:** Your cofounder and your advisor get in for free
 
-The agent learns from your email, calendar, meetings and Slack. After a week of demos, you can ask it to draft the follow-ups, read them through and let it send. An audit trail shows what went out under your name.
+With Day AI you pay for the agent and not for the people. So if you have a cofounder, an advisor, and a part-time marketer, they all join for free once you have one Professional agent.
 
-Your first agent has to be a Professional one, at $60 a month billed annually.
+After a week of demos, you can ask it to draft all of the follow-ups. You read them, then let it send. There's also a log of everything that went out in your name, which I'd definitely want.
 
-If budget comes first, look at Clarify, where everyone gets in for $0. Day AI is the better option when you want to hand over whole jobs.
+Here are Day AI's main features:
 
-**Pros:**
+- **Pipeline management:** the agent looks after your deals, from Professional
+- **Campaign sequences:** drafts and sends them, from Professional
+- **Free teammates:** their meetings and emails still get captured, once you have a Professional agent
+- **Flat price per agent:** no seat fees and no usage fees
+- **Automated skill slots:** 2 on Turbo, 5 on Professional, and 10 on Executive and Super
+- **Campaigns from your own lists:** from Executive
+- **Contact identification:** finds the right people at a target account, from Executive
+- **Prospecting:** finds brand-new companies, on Super
 
-- Remembers your mail, meetings and Slack
-- Agents come with an audit trail
-- Notes and clips from recorded meetings
-- Professional includes a pipeline and sequences
-- Teammates are free once you have a Professional agent
+Here are some things I like about Day AI:
 
-**Cons:**
+- It remembers your emails, meetings, and Slack messages
+- You always know what the bill will be
+- It does the job instead of just reminding you about it
 
-- Prices are for a year paid up front, so one Professional agent costs $720 on the day you start.
-- Turbo costs $24 but has no pipeline management, so you can't start on it if you want to track deals.
-- Finding the right contacts at a target account starts on Executive at $200. On Professional, you look them up yourself.
+Here are some cons:
 
-**Pricing:**
+- You pay for the year upfront, so that's $720 on day one
+- Turbo is $24, but it can't manage your pipeline
+- To have it find the right person at a company, you need Executive at $200
 
-- Free: [$0/month](https://day.ai/pricing) for teammates, once the workspace has a Professional agent
-- Turbo: $24/agent/month billed annually
-- Professional: $60/agent/month billed annually
-- Executive: $200/agent/month billed annually
+Overall, it's a good one if you'd trust an AI with your follow-ups. If you wouldn't, skip it.
 
 ### 10. Clarify
 
-Clarify is an AI CRM with a free plan that suits founders who sell on video calls. It records each call, writes a summary and pulls out the next steps, so you can listen instead of taking notes.
+- **Best for:** Free call notes
+- **Pricing:** Free, then $40 a month for the whole workspace
+- **What I like:** You can actually listen on calls instead of typing
 
-The free plan includes 1,000 credits a month, and each meeting summary uses 30, which works out to about 33 meetings. If you have ten calls a month, you'd still have 700 credits left for other AI work, such as asking Rep, its sales agent, to help with outreach.
+Clarify records your calls, writes the summary, and pulls out the next steps. And you get that on the free plan.
 
-Seats are unlimited, so a cofounder and an advisor can join at no cost. HubSpot's free plan has more tools, but it stops at 2 people.
+You have 1,000 credits a month and a summary uses 30, so that's about 33 calls. Most solo founders will be totally fine with that. Seats are unlimited as well, so your cofounder can join without costing you anything.
 
-Clarify is less useful if you sell by phone or in person.
+Here are Clarify's main features:
 
-**Pros:**
+- **Call recorder:** on every plan, and recording doesn't use credits
+- **Meeting summaries:** 30 credits each
+- **Unlimited seats:** invite everyone, on every plan
+- **AI sales agent:** on every plan, including Free
+- **Automatic capture:** from Gmail or Outlook, your calendar, Google Meet, and Zoom
+- **Deal and meeting intelligence:** keeps your deals up to date from what was said
+- **Enrichment:** fills in contact details without using credits
+- **Email campaigns:** one at a time on Free
+- **LinkedIn integration:** from Starter
+- **Custom objects:** up to 2 on Starter
+- **Workflow automation:** from Growth
 
-- Free includes a call recorder and notetaker
-- Syncs your email and calendar
-- Comes with Rep, a sales agent
-- Free and Starter have unlimited seats
-- Free plan with 1,000 credits a month
+Here are some things I like about Clarify:
 
-**Cons:**
+- You can run your first year on the free plan
+- Nobody has to share a login
+- The recorder doesn't use up credits
 
-- AI features pause when your credits run out, so in a month full of demos, the last few may not get a summary.
-- Free runs 1 campaign at a time. To write to new leads and past customers separately, you need Starter at $40, billed annually.
-- Workflow automation starts on Growth, from $1,000 a month billed annually. That's too much for most solo founders.
+Here are some cons:
 
-**Pricing:**
+- The AI pauses when you run out of credits
+- You can only run one email campaign at a time on Free
+- Automated workflows start on Growth, from $1,000 a month (yes, really)
 
-- Free: [$0/month](https://www.clarify.ai/pricing), unlimited seats, 1,000 credits a month
-- Starter: $40/month for the workspace billed annually or $50/month billed monthly, with 5,000 credits a month
-- Growth: from $1,000/month billed annually
-- Enterprise: Custom pricing, contact sales
+Overall, it's the best free option if you do a lot of video calls.
 
 ### 11. Twenty
 
-Twenty is an open source CRM for technical founders. You can read the code, change it and run it on your own server.
+- **Best for:** Technical founders
+- **Pricing:** Free to host yourself, or $9 per user a month in the cloud
+- **What I like:** It's open source
 
-It also works well with AI tools, because every cloud workspace has an MCP server, which is a standard way for AI tools to connect. For example, you can ask Claude or ChatGPT which buyers haven't replied and get the answer from your CRM without opening it. The picture below shows the main parts of Twenty:
+If you look at other CRMs and think "I could build this better", Twenty is for you. You can read the code, change it, and run it on your own server.
+
+It also works nicely with AI tools. Every cloud workspace has an MCP server, so you can ask Claude who hasn't replied yet and never open the CRM. These are the main parts:
 
 ![Six parts of Twenty side by side: a data model table, a kanban view with Figma and Notion deals, a workflow, a filtered company list, email sync and a dashboard](/assets/blog/vendors/twenty-crm-tools.webp "The main parts of Twenty. Image: Twenty on GitHub")
 
-On Twenty's cloud, you pay $9 a month billed annually. That's roughly a fifth of what Streak costs, although Streak doesn't ask for any technical skill.
+Here are Twenty's main features:
 
-If you don't plan to change the code, another CRM on this list will probably suit you better.
+- **Open source:** host it yourself for free, or use the cloud version
+- **MCP:** use it from Claude, ChatGPT, or Cursor, on every Cloud plan
+- **Custom objects, fields, and views:** as many as you want, on every plan
+- **Email and calendar sync:** with Google and Microsoft, from Pro
+- **Workflows:** automate steps without code, on shared credits
+- **AI agents:** score leads and draft follow-ups, from Pro
+- **Unlimited dashboards:** see your pipeline by stage and owner, from Pro
+- **Call recording:** 10 free hours per user a month, from Organization
+- **LinkedIn messaging:** sync your conversations, from Organization
+- **Detailed permissions and validation rules:** from Organization
+- **SSO:** on Enterprise in the cloud
 
-**Pros:**
+Here are some things I like about Twenty:
 
-- Open source, and you can host it yourself
-- Pro syncs email and calendar
-- No limit on custom objects
-- Every cloud workspace has an MCP server
-- 30-day free cloud trial without a credit card
+- You own it, for real
+- $9 is about as cheap as a proper CRM gets
+- The 30-day cloud trial doesn't need a card
 
-**Cons:**
+Here are some cons:
 
-- If you host it yourself, you also have to run the server, so the $0 version costs you time.
-- Pro has no free call recording hours. If you want calls recorded, price Organization at $19.
-- Pro includes 1 AI credit a month, and extra packs start at $20. Regular AI use costs more than the seat.
+- Hosting it yourself means you're also the IT department
+- Call recording hours start on Organization, at $19
+- Pro includes 1 AI credit a month, and packs start at $20
 
-**Pricing:**
-
-- Self-hosted: $0 for the open source version
-- Pro: [$9/user/month billed annually](https://twenty.com/pricing)
-- Organization: $19/user/month billed annually
-- Enterprise: $39/user/month billed annually
+Overall, it's a lot of fun if you write code. Just be careful that you don't end up building a CRM instead of your product.
 
 ### 12. Streak
 
@@ -484,94 +567,83 @@ If you don't plan to change the code, another CRM on this list will probably sui
 4.5 | Capterra | https://www.capterra.com/p/124465/Streak/reviews/
 ```
 
-Streak is a CRM that works inside Gmail, so founders who spend the day in their inbox don't need to open a second app.
+- **Best for:** Founders who never leave Gmail
+- **Pricing:** The CRM starts at $49 per user a month
+- **What I like:** Investors and customers can each have their own pipeline
 
-It also handles a mixed inbox well. You can file an investor's email in a fundraising pipeline and a buyer's email in a customer pipeline, both in the same Gmail window. Streak tracks the last reply and how long each deal has been in its stage, so you can quickly see who's been waiting the longest.
+Streak lives inside Gmail. There's no other tab to open, which is a big plus when you're already drowning in tabs.
 
-One seat on Pro is $49 a month billed annually, about twice folk's $24. The price makes sense if you know you'd never open a separate CRM. Streak only works with Gmail, so it isn't an option if you use Outlook.
+It also deals well with a mixed inbox. An investor's email goes in the fundraising pipeline, a buyer's goes in the customer one, and you can see how long each person has been waiting.
 
-**Pros:**
+Here are Streak's main features:
 
-- Pipelines live inside Gmail
-- Some fields update on their own
-- Also handles fundraising and hiring
-- Paid plans have unlimited contacts and pipelines
-- Free Gmail tools and a 14-day Pro+ trial
+- **Pipelines inside Gmail:** your deals sit right next to your inbox, on every paid plan
+- **Email and link tracking:** see who opened and clicked, even on the free plan
+- **Mail merge:** 50 sends a day on the free plan, and more when you pay
+- **Unlimited contacts, pipelines, and records:** on every paid plan
+- **Snippets:** reusable bits of text for emails you write a lot
+- **Contact enrichment:** fills in details about your contacts, on every paid plan
+- **AI credits:** 20 per user a month on Pro and 150 on Pro+, for things like deal summaries
+- **MCP:** find deals and update records from Claude, ChatGPT, or Gemini
+- **Automations and integrations:** Zapier, Slack, and Calendly, from Pro+
+- **Setup help:** pipeline setup, data import, and team training on every paid plan
 
-**Cons:**
+Here are some things I like about Streak:
 
-- The free version has no pipelines, so tracking your first deal costs $49 a month.
-- Calendly, Slack and Zapier connect from Pro+ at $69. Linking your booking page costs $20 more a month.
-- Pro includes 20 AI credits a month, and extra ones start at $100. If you use AI often, Pro+ is cheaper.
+- You don't have to learn a new app
+- It works for hiring and fundraising too
+- The Gmail tools, like open tracking, are free forever
 
-**Pricing:**
+Here are some cons:
 
-- Free: $0 for Gmail tools, free forever
-- Pro: [$49/user/month billed annually](https://www.streak.com/pricing) or $59/user/month billed monthly
-- Pro+: $69/user/month billed annually or $89/user/month billed monthly
-- Enterprise: $129/user/month billed annually or $159/user/month billed monthly
+- The free version has no pipelines
+- Calendly, Slack, and Zapier only connect from Pro+, at $69
+- It's Gmail only
+
+Overall, it's pricey for one person. But if you know you'd never open a separate CRM, it's money well spent.
 
 ### 13. Dex
 
-Dex is a personal CRM that helps you keep in touch with the people around your company rather than manage deals.
+- **Best for:** Staying in touch with people who aren't deals
+- **Pricing:** Starts at $12 per user a month
+- **What I like:** It reminds you about birthdays
 
-A sales CRM usually doesn't cover these people. Someone who'd happily recommend you isn't a deal, so nothing reminds you to write to them. Dex adds them from LinkedIn and tells you when it's time to get in touch, or when their birthday is coming up.
+Dex isn't a sales CRM. It's for everyone else. Think of the old coworker who'd happily recommend you, or the founder who's a year ahead of you. They're not in your pipeline, so nothing reminds you to say hi.
 
-You'd still need a sales CRM next to it, which leaves you with two options:
+You'll still need something for your deals. Dex Premium and Close Solo together come to $21 a month, which is less than one seat of folk. Or you could just get folk and keep it all in one tool.
 
-- **Dex Premium and Close Solo** cost $21 a month together, billed annually. That's less than one seat of folk.
-- **folk** costs a little more but keeps your network and pipeline in one tool.
+Here are Dex's main features:
 
-**Pros:**
+- **Contact sync:** builds your list from LinkedIn, Gmail, your calendar, and WhatsApp
+- **Keep-in-touch reminders:** so you don't lose touch with people
+- **Birthday alerts:** an easy reason to say hi
+- **LinkedIn sync:** up to 2,500 connections on Premium and 9,000 on Professional
+- **AI research:** look someone up before a meeting, with 10 credits a month on Premium
+- **Mail merge:** on Professional
+- **Outlook:** listed on Professional
+- **API and Zapier:** on Professional
+- **Shared network:** see who on your team knows whom, on Team
+- **Apps everywhere:** mobile, web, desktop, and a browser extension
 
-- Pulls contacts from Gmail, your calendar and WhatsApp
-- Syncs your LinkedIn connections
-- Reminds you about birthdays and keeping in touch
-- Has mobile, web and desktop apps
-- 7-day free trial
+Here are some things I like about Dex:
 
-**Cons:**
+- It gets your contacts from LinkedIn, Gmail, and WhatsApp
+- Keeping in touch finally becomes a habit
+- There's an app for your phone
 
-- It leaves deal stages and owners to sales CRMs, so you'd run two tools once you have real deals.
-- The 7-day trial of Premium or Professional needs a credit card. Set a reminder before it renews.
-- Premium syncs up to 2,500 LinkedIn connections. For a bigger network, you need Professional at $20.
+Here are some cons:
 
-**Pricing:**
+- There are no deals, so you'll end up with two tools
+- The trial is only 7 days and asks for a credit card
+- Premium stops at 2,500 LinkedIn connections
 
-- Premium: [$12/user/month billed annually](https://getdex.com/pricing) or $20/user/month billed monthly
-- Professional: $20/user/month billed annually or $34/user/month billed monthly
-- Team: $39/seat/month billed annually or $49/seat/month billed monthly, from 2 seats
+Overall, it's a nice extra if your network is your biggest asset.
 
-## CRMs for founders compared
+## How to keep investor emails private
 
-This table sums up all 13 CRMs, with the lowest paid price for each:
+Do this before you connect your inbox and not after. A CRM starts reading from the first sync.
 
-```tools
-Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | One agentic CRM for the whole sales motion | [$39/seat/month billed annually](/pricing/)
-HubSpot | hubspot.com | 4.5/5 | Free CRM with no expiry | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
-Attio | attio.com | Not rated | Objects you design yourself | [$40/month, then $35/user/month billed annually](https://attio.com/pricing)
-Pipedrive | pipedrive.com | 4.5/5 | Nova meeting briefs on every plan | [See pricing](https://www.pipedrive.com/en/pricing)
-folk | folk.app | 4.5/5 | LinkedIn extension and reminders | [$24/user/month billed annually](https://www.folk.app/pricing)
-Close | close.com | 4.7/5 | Built-in calling, email and SMS | [$9/month billed annually](https://www.close.com/pricing)
-Salesflare | salesflare.com | 4.7/5 | Fills itself in from email | [$29/user/month billed annually](https://salesflare.com/pricing)
-Lightfield | lightfield.com | Not rated | Capture and call recording | [Custom pricing, billed annually](https://lightfield.com/pricing)
-Day AI | day.ai | Not rated | Agents with free teammate seats | [$60/month for the first agent, billed annually](https://day.ai/pricing)
-Clarify | clarify.ai | Not rated | Unlimited seats, priced by credits | [$40/month for the workspace, billed annually](https://www.clarify.ai/pricing)
-Twenty | twenty.com | Not rated | Open source and self-hostable | [$9/user/month billed annually](https://twenty.com/pricing)
-Streak | streak.com | 4.5/5 | Pipelines inside Gmail | [$49/user/month billed annually](https://www.streak.com/pricing)
-Dex | getdex.com | Not rated | Personal network in one place | [$12/user/month billed annually](https://getdex.com/pricing)
-```
-
-👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-founders&start=crm)**
-
-## How to share your inbox safely
-
-To share your inbox safely, set the privacy rules before you connect it, because a CRM reads your inbox from the first sync.
-
-### Decide what stays out
-
-Start with the threads you wouldn't want a new teammate to open. For most founders, those are bad news from an investor, a candidate's salary or a note from a lawyer. You can sort the rest of your inbox in the same way:
+First, decide what stays out. I'd split it up like this:
 
 ```graphic
 kind: cols
@@ -587,62 +659,40 @@ col: Keep out | [- On the block list]
 - Family and friends
 ```
 
-### Check for four privacy settings
+Then check that your CRM has these four settings:
 
-- **Per-inbox privacy:** You can choose what teammates see, from the full thread down to who you met and when.
-- **A block list:** You can keep certain addresses or domains, such as investors and family, out of the CRM entirely.
-- **Control over the rule:** Only the person who connected the inbox can open it up.
-- **AI that follows the rule:** The assistant's answers respect the same settings. Otherwise, a private thread can come out through a question.
+- **Privacy for each inbox:** You choose what teammates see, from the full email down to just who and when.
+- **A block list:** Some addresses never get in, like your investors' or your partner's.
+- **You're in charge of it:** Only the person who connected the inbox can open it up.
+- **AI that follows the rules:** Otherwise a private email can slip out in an answer to someone's question.
 
-In Omniscient, you choose what your team sees from each connected inbox before the first sync finishes. In the ringed part of this page, one teammate shares everything and the other shares only who they spoke to and when:
+Here's how that looks in Omniscient. One teammate shares everything, and the other only shares who they talked to and when:
 
 ![Omniscient's Mail and calendar settings with a connected inbox and two teammates ringed, one sharing everything and one sharing only who and when](/assets/blog/product/inbox-sharing.webp "Each person picks what the team sees")
 
-### Test it with a real investor thread
+Whatever you use, test it. Ask your cofounder to search for one of your investors and see what comes up. If it's anything at all, go back to the settings.
 
-Whichever CRM you choose, test the settings before you rely on them. Ask your cofounder to search for an investor's name and see what comes up.
+## How to hand your deals to your first sales hire
 
-## How to hand your deals to a first sales hire
+At some point you'll hire someone to do this for you. It goes so much better when your deals are already in a CRM, because otherwise you'll be sitting in on every call for months.
 
-Handing over deals is much easier when they're already in the CRM. The new rep can read the history, and the handover takes a few conversations. If the details are only in your head, you'll have to join every call. This is worth preparing for now, even if you don't plan to hire for another year.
+Before they start, do these three things:
 
-### Get your open deals ready
+1. **Write down the next step on every open deal.** They shouldn't have to guess.
+2. **Share the customer emails with them.** Keep the investor ones to yourself.
+3. **Stay on the deals where the buyer really knows you.** Bring the new person to the next call instead of disappearing.
 
-Finish these three steps before the rep's first day:
-
-1. **Write down the next step for every open deal,** so the new rep doesn't have to guess.
-2. **Share customer threads with the rep** through your inbox privacy settings, and keep investor mail private.
-3. **Stay on the deals where you hold the relationship.** Bring the rep to the next call, so the buyer gets to know them.
-
-### Have the rep read the deal history
-
-Ask the rep to read five deal timelines and tell you what's missing. From the timeline below, they'd learn that Sofia wants to start in Chicago, and that Tom won't sign until the security questions are answered:
+On their first day, have them read five deals from start to finish and tell you what's missing. This is what they'd be reading:
 
 ![A deal's activity in Omniscient: an upcoming meeting, an email from the customer and a past call with Otto's notes](/assets/blog/product/deal-timeline.webp "What a new rep reads first: the meeting, the email and the call notes")
 
-### Share your playbook
+They'll also need to know how you price things and what you're willing to promise. You can start writing that down now. In Omniscient, it goes in [Knowledge](/product/knowledge/), and Otto uses it when he writes drafts. On Pro, your rep can also run the same [skills](/product/skills/) you use to research an account or prep for a meeting.
 
-The rep needs to know how you price and what you promise, and you can start writing that down today. In Omniscient, your pricing, product facts and playbook go in [Knowledge](/product/knowledge/), and Otto uses them in the replies it drafts for you. Later, on Pro, when your rep asks Otto to research an account or prepare a meeting, it uses the same [skill](/product/skills/) you do.
+If you're planning to hire a few people, check out our list of the [best CRMs for startups](/blog/best-crm-for-startups/). It shows how the bill grows with each person.
 
-If you plan to hire several people, our guide to the [best CRM for startups](/blog/best-crm-for-startups/) shows what each new seat adds.
+## What does a CRM cost for one or two people?
 
-## How to choose a CRM as a founder
-
-The right CRM for a founder is one you'll still open in a busy week. To test this, spend only fifteen minutes on each trial every morning. If you're behind by Friday, that CRM needs more time than you have.
-
-During the trial, go through these five checks:
-
-```steps
-1. Connect your real inbox: Sync your own Gmail or Outlook, then look at which contacts appear.
-2. Check what a teammate sees: Invite a cofounder or advisor and ask what they can see of one investor thread.
-3. Sell with it for a week: Run your calls and follow-ups through the CRM for five working days.
-4. Price your first hire: Look up the plan you'd need with one more seller and one teammate who only views.
-5. Test the way out: Export your contacts and deals, or ask how they'd move to another CRM.
-```
-
-### How much does a CRM cost for one or two people?
-
-For step 4, this table shows the price for you alone, then with one more seller. Close has the biggest increase, because Solo covers 1 user only and the two of you move to Essentials:
+Here's what you'd pay alone, and what happens when you add one salesperson:
 
 ```graphic
 kind: table
@@ -658,27 +708,39 @@ CRM | Just you | You and one seller
 {tryomniscient.com} Omniscient Pro | $139 | $278
 ```
 
-## Conclusion
+Close has the biggest jump. Solo is for one person only, so the two of you have to move to Essentials.
 
-A CRM for founders should take a few minutes a day and make sure no buyer is left waiting. It should also keep the private half of your inbox private, and help you find the next customer as well as remember the last one.
+## Which should you pick?
 
-[Omniscient](/) is the strongest option for teams that want one agentic CRM for the whole sales motion. It gives you a morning digest, lead finding and a shared memory of every conversation in one place.
+If you sell by email and want help finding customers, go with [Omniscient](/). You can [try it free for 14 days](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-founders&start=crm).
 
-If you're not sure where to start, connect your real inbox to one CRM on this list and use it for a week. By Friday, you should know whether it fits.
+If you can't spend anything, go with HubSpot, or Clarify if you're on video calls all day. If you like the phone, get Close. And if your customers come from people you know, get folk.
+
+Here's how I'd test whichever one you choose:
+
+```steps
+1. Connect your real inbox: Sync your own Gmail or Outlook, then look at which contacts appear.
+2. Check what a teammate sees: Invite a cofounder or advisor and ask what they can see of one investor thread.
+3. Sell with it for a week: Run your calls and follow-ups through the CRM for five working days.
+4. Price your first hire: Look up the plan you'd need with one more seller and one teammate who only views.
+5. Test the way out: Export your contacts and deals, or ask how they'd move to another CRM.
+```
+
+Give it 15 minutes a day for a week. The best CRM for a founder is the one you'll still open when everything's on fire. If you're already behind by Friday, try another one.
 
 ```faq
 Q: What is a CRM for founders?
-A: It's a sales tool that keeps every deal, contact and conversation in one place by capturing them from the founder's own email, calendar and calls. Founders usually sell in short bursts between other work, so a good one shows who needs an answer today without asking for hours of typing.
+A: It's a sales tool that keeps your deals, contacts and conversations in one place, and fills itself in from your email, calendar and calls. The good ones also show you who needs an answer today, since you're probably selling in between ten other things.
 Q: How does a CRM capture deals from a founder's inbox?
-A: It connects to Gmail or Outlook and your calendar, then matches each email and meeting to the right company, person and deal. Many CRMs also add call notes from Zoom, Google Meet or Teams. In Omniscient, a do not track list keeps investor and personal domains out of the sync, so fundraising mail stays separate from customer threads.
+A: It connects to Gmail or Outlook and your calendar, then matches each email and meeting to the right person, company and deal. You can keep people out as well. In Omniscient, there's a do not track list for investors and personal contacts.
 Q: Do founders need a CRM, or is an inbox enough?
-A: If you have fewer than ten customers and answer everyone the same day, your inbox may be enough for now. Once you split your week between buyers, investors and product, a CRM helps. It points out the people who are waiting for a reply and keeps your call notes with the deal.
+A: Your inbox is fine if you have fewer than ten customers and you answer everyone the same day. Once you're juggling buyers, investors and a product, a CRM helps you spot the people who are still waiting.
 Q: What features should a CRM for founders have?
-A: Look for email and calendar sync, a pipeline with stages, follow-up reminders, privacy rules for a mixed inbox and a fair price for one seat. The strongest options also run on one shared memory of every conversation, with an agent that finds leads and drafts your follow-ups, as Otto does in Omniscient.
+A: Email and calendar sync, a simple pipeline, follow-up reminders, privacy settings for your inbox and a fair price for one seat. Lead lists and call notes are great to have too.
 Q: Which CRM is best for founders who need more than a pipeline?
-A: We'd recommend Omniscient, an agentic CRM for the whole sales motion. Otto, its built-in agent, does the busy work from finding leads to closing deals. Founders who sell mostly by phone may prefer Close, and those who sell through their network may prefer folk.
+A: I'd pick Omniscient, which is our own CRM, because it also finds leads and follows up for you. If you sell mostly by phone, go with Close. If you sell through your network, go with folk.
 ```
 
 ```cta
-Ready to use Omniscient? Connect the inbox you sell from and run one agentic CRM for the whole sales motion.
+Connect your inbox and get a short email each weekday morning with who to answer first. Try it free for 14 days.
 ```
