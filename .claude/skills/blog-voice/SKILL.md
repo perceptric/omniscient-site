@@ -5,7 +5,8 @@ description: The Omniscient writing doc. Read the sample articles here before yo
 
 # Omniscient writing doc
 
-These two blogs are the writing style. Open a few of their articles right before you write, then write like them. There are no style rules here: be free, and let each article take the shape and length its topic needs.
+These articles are the writing style. Read them right before you write, then write like them. There are no style rules here: just emulate the samples.
 
-- [MagpieReply blog](https://magpiereply.com/blog/)
-- [Saltwater Digital blog](https://www.saltwaterdigital.com/blog/)
+- [16 best AI apps I can't live without](https://www.gumloop.com/blog/best-ai-apps)
+- [8 best open weight AI models](https://www.gumloop.com/blog/open-weight-ai-models)
+- [10 Lindy AI alternatives](https://www.gumloop.com/blog/lindy-ai-alternatives)
