@@ -6,73 +6,79 @@ meta_description: "11 simple CRMs for people who'd rather be doing something els
 type: best-of
 topic: crm
 updated: 2026-12-27
-summary: "11 simple CRMs, sorted by the kind of simple you need: fewer screens, fewer choices or less typing."
+summary: "The 11 best simple CRMs, what they cost and what you'll be giving up with each one."
 ---
 
 # 11 Best Simple CRMs in 2027
 
-Every CRM says it's simple. Then you open it, and it asks you to define your lead statuses.
+Every CRM says it's simple. Then you sign up, and the first thing it asks you to do is define your lead statuses.
 
-The problem is that "simple" means at least three things. For some people it's fewer screens. For others it's fewer decisions, such as one plan and one price. And for a lot of people it means "please stop making me type".
+I think the reason so many people give up on CRMs is that they never needed most of it in the first place. You just want to know who your customers are, what you last talked about, and who you need to get back to.
 
-So we've sorted these 11 simple CRMs by the kind of simple they are. We build one of them, Omniscient, and it's a good example of the third kind and a poor example of the first. We'll say so where it matters.
+So these are the 11 best simple CRMs you can use right now. Some are simple because they have fewer features. Others are simple because they do the work for you. I'll go over both kinds, along with the pricing and what you'll miss.
 
-In the example below, imagine Rosa, who runs a small company that rents out event tents with two colleagues. She has 300 contacts, 25 quotes in the air in May, and no wish to learn software.
-
-## Quick match
-
-| Your kind of simple | Start with |
-|---|---|
-| "Don't make me type" | Omniscient or Salesflare |
-| "Don't make me choose" | Less Annoying CRM or Nimble |
-| "Don't make me open anything new" | Streak or Copper |
-| "Show me one screen" | Pipedrive or Capsule |
-| "It's just me" | Bigin by Zoho CRM |
-| "It should feel like my phone's contacts" | folk |
-| "I don't want to pay per person" | Clarify |
+We make one of them, Omniscient. It's the second kind of simple, so if you want the most basic tool possible, it's probably not for you. I'll point you to a better one.
 
 ## What makes a CRM simple?
 
-You can tell a lot from three questions. How many things do you have to decide before you can add your first customer? How many clicks from an email to the customer's history? And what happens if you ignore it for two weeks?
+There are really two kinds of simple CRMs:
 
-The third is the real one. A CRM that depends on your discipline is only simple while you have some.
+- **It does less:** You can learn the whole thing in an afternoon. There are fewer settings, so there's less to mess up. But you'll be typing everything in yourself.
+- **It does the work:** Your emails and contacts get saved for you, and you can ask a question instead of building a report. There's more going on under the hood, but you have less to do.
 
-```graphic
-kind: cols
-# Two honest kinds of simple
-col: Simple because it does less
-+ You can see all of it in one afternoon
-+ Few settings, so few mistakes
-- You type everything in
-- You may outgrow it
-col: Simple because it does the work
-+ Emails and contacts are saved for you
-+ You ask a question instead of building a report
-- There's more under the hood
-- You have to trust it, and check it
+Neither one is better. If you have a short list of customers, go with the first. If your last CRM failed because nobody updated it, go with the second.
+
+And here's a good test for any CRM. What happens if you ignore it for two weeks? If the answer is "it's useless", you need one that fills itself in.
+
+Okay, let's go over the list.
+
+## 11 best simple CRMs in 2027
+
+Here are the best simple CRMs, with what each one starts at and what you'll be giving up:
+
+```tools
+Tool | Domain | Best for | Starting price | You'll miss
+Omniscient | tryomniscient.com | Asking instead of clicking | [$39/seat/month](/pricing/) | A free plan
+Less Annoying CRM | lessannoyingcrm.com | The easiest setup | [$15/user/month](https://www.lessannoyingcrm.com/pricing) | Automation
+Pipedrive | pipedrive.com | Seeing deals on one board | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Email sync on Lite
+Capsule | capsulecrm.com | A clean, quiet interface | [$0 for 2 users](https://capsulecrm.com/pricing/) | Email logging on Starter
+folk | folk.app | Managing your network | [$24/user/month](https://www.folk.app/pricing) | Deals on Standard
+Bigin by Zoho CRM | zoho.com | People who work alone | [$0 for 1 user](https://www.zoho.com/crm/zohocrm-pricing.html) | A free second user
+Streak | streak.com | Staying inside Gmail | [$49/user/month](https://www.streak.com/pricing) | Outlook support
+Copper | copper.com | Google Workspace teams | [$23/seat/month](https://www.copper.com/pricing) | Won and lost on Basic
+Salesflare | salesflare.com | No data entry | [$29/user/month](https://salesflare.com/pricing) | Multi-step follow-up on Growth
+Nimble | nimble.com | One plan for everything | [$29.90/user/month](https://www.nimble.com/pricing/) | Built-in email marketing
+Clarify | clarify.ai | Not paying per person | [$0 with 1,000 credits](https://www.clarify.ai/pricing) | Automation
 ```
-
-Neither is better. Rosa might love the first. A sales team that never updates anything needs the second.
-
-## The 11 best simple CRMs
 
 ### 1. Omniscient
 
-**Simple because:** you ask, and it does the work
+- **Best for:** People who'd rather ask for something than click around
+- **Pricing:** Starts at $39 per seat a month, billed yearly
+- **What I like:** You can just type what you want
 
-[Omniscient](/) has a chat box where other CRMs have menus. You write "who haven't we answered this week?" and get names. You write "find event planners in Austin" and get a list. Emails save themselves, so there's nothing to log.
+[Omniscient](/) has an AI agent called Otto, and you talk to it like you'd talk to a coworker. Type "find event planners in Austin" and you get a list. Your emails save themselves, so there's nothing to log.
 
-This is a request for a follow-up, written the way you'd ask a colleague:
+You can ask for an email too, and Otto writes the draft for you to edit:
 
 ![A follow-up email drafted by Otto in Omniscient after a short request, ready to edit and send](/assets/blog/product/otto-email-draft.webp "You ask, you read it, you send it")
 
-If you only want a list of names and phone numbers, it's more than you need. Less Annoying CRM is the better choice, and it's cheaper.
+On Pro, you can also ask questions about any customer or deal, like "who haven't we answered this week?".
 
-**What it leaves out:** a free plan, a phone dialer and project boards.
+Here are some things I like about Omniscient:
 
-**Pricing:** [from $39 a seat](/pricing/) on Email, with 750 verified contacts a month for finding customers. Asking questions about any customer or deal is on Pro, at $139. 14-day trial without a card.
+- You ask in plain English instead of learning menus
+- Emails and contacts are saved for you
+- It finds new customers, with 750 verified contacts a month included
+- 14-day trial with no card
 
-**For Rosa:** good if she wants more event planners as customers. Too much if she has enough.
+Here are some cons:
+
+- There's no free plan
+- There's no phone dialer or project boards
+- Asking about customers and deals is on Pro, at $139
+
+Overall, it's simple because it does the work for you, and it's the one I'd pick if you also want more customers. If you only need a place to keep names and phone numbers, go with Less Annoying CRM. It's cheaper, too. You can see [all of the plans here](/pricing/).
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-simple-crm&start=crm
@@ -80,178 +86,260 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 2. Less Annoying CRM
 
-**Simple because:** there's one plan and a person on the phone
+- **Best for:** People who want the easiest CRM to learn
+- **Pricing:** $15 per user a month, plus tax
+- **What I like:** The name is pretty accurate
 
-The name is the product. One price, no upsells, and a daily email with today's calls and tasks. When you're stuck, you ring them. Contacts, calendar and leads fit on a few plain screens.
+Less Annoying CRM has one price and no upsells. You get your contacts, calendar, and leads on a few plain screens, plus a daily email with your calls and tasks. If you get stuck, you can call them.
 
-**What it leaves out:** automatic sequences, AI agents and anything that sounds like a platform.
+Here are some things I like about Less Annoying CRM:
 
-**Pricing:** [$15 a user](https://www.lessannoyingcrm.com/pricing), plus tax. 30-day trial.
+- One plan, so there's nothing to compare
+- Support from real people
+- 30-day trial
 
-**For Rosa:** probably the one. $45 a month for three, and nothing to configure.
+Here are some cons:
+
+- No automatic sequences
+- No AI agents
+- You'll be doing the typing
+
+Overall, this is the simplest CRM on the list, and it's what I'd recommend to most small teams that just want to get organized. Three people [pay $45 a month](https://www.lessannoyingcrm.com/pricing).
 
 ### 3. Pipedrive
 
-**Simple because:** the whole product is one board
+- **Best for:** People who want to see everything on one board
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
+- **What I like:** Cards can turn red when a deal sits too long
 
-Quotes are cards. You drag them to the right until they're won. You can have a card turn red when it sits too long, and that small warning is worth more than most dashboards.
+Pipedrive is basically one big board. Each deal is a card, and you drag it to the right until you win it. That's the whole idea, and it works really well.
 
-**What it leaves out:** on Lite, email sync and automations. You need Growth for both.
+Here are some things I like about Pipedrive:
 
-**Pricing:** its page blocks automated readers, so [check it here](https://www.pipedrive.com/en/pricing).
+- You'll get it within a few minutes
+- You can see which deals need attention right away
+- It's great when you have a lot of open quotes
 
-**For Rosa:** very good for 25 open quotes in May. Less useful in December.
+Here are some cons:
+
+- Lite doesn't have email sync or automations
+- It's less useful when you don't have many open deals
+
+Overall, it's the best simple CRM for tracking deals. Go with Growth so your emails sync.
 
 ### 4. Capsule
 
-**Simple because:** it never shows you more than you need
+- **Best for:** People who like clean software
+- **Pricing:** Free for two users, then $18 per user a month
+- **What I like:** It never shows you more than you need
 
-Capsule has contacts, a pipeline, tasks and a calendar, with a lot of white space between them. When you win a job, project boards help you deliver it, though those come with a higher plan.
+Capsule gives you contacts, a pipeline, tasks, and a calendar, with lots of white space in between. There are project boards too, but you need a higher plan for those.
 
-**What it leaves out:** automatic email logging, until you're on Growth.
+Here are some things I like about Capsule:
 
-**Pricing:** [free for two users and 250 contacts](https://capsulecrm.com/pricing/), then $18 a user.
+- One of the cleanest CRMs you'll find
+- Free for two people
+- You can add project boards later
 
-**For Rosa:** her 300 contacts are just over the free limit. $54 a month for three on Starter.
+Here are some cons:
+
+- The free plan stops at 250 contacts
+- Automatic email logging needs Growth
+
+Overall, it's a really pleasant CRM for a small team. Three people [pay $54 a month](https://capsulecrm.com/pricing/) on Starter.
 
 ### 5. folk
 
-**Simple because:** it works like an address book
+- **Best for:** Managing people instead of deals
+- **Pricing:** Standard is $24 per user a month, Premium is $48
+- **What I like:** It works like your phone's contacts
 
-You keep people in groups, write notes on them and send a message to a group. There's little sales language in it, which many people find a relief. It saves contacts from LinkedIn, Gmail and WhatsApp.
+folk is a CRM that doesn't really feel like one. You put people in groups, write notes about them, and send a message to the whole group. It pulls in contacts from LinkedIn, Gmail, and WhatsApp.
 
-**What it leaves out:** deals and email sequences on the first plan.
+Here are some things I like about folk:
 
-**Pricing:** [Standard $24 a user, Premium $48](https://www.folk.app/pricing).
+- Barely any sales jargon
+- Easy to add people from the apps you already use
+- Groups are really simple to work with
 
-**For Rosa:** nice for venues, planners and suppliers. Quotes need Premium.
+Here are some cons:
+
+- Deals and email sequences need Premium
+- It's not the best fit if you send a lot of quotes
+
+Overall, go with folk if you think in people and not in pipelines. You can see [the plans here](https://www.folk.app/pricing).
 
 ### 6. Bigin by Zoho CRM
 
-**Simple because:** it's Zoho with most of the buttons removed
+- **Best for:** People who work alone
+- **Pricing:** Free for one user and 500 records
+- **What I like:** It's Zoho without all the buttons
 
-Zoho CRM can do almost anything. Bigin is what's left when you ask what a very small company needs. It's free for one person, with a booking page and a built-in phone.
+Zoho CRM can do pretty much anything, which is also why it's not on this list. Bigin is the small version. You get a pipeline, a booking page, and a built-in phone for free if it's just you.
 
-**What it leaves out:** a second user on the free plan, and AI until the second paid plan.
+Here are some things I like about Bigin:
 
-**Pricing:** [free for one user and 500 records](https://www.zoho.com/crm/zohocrm-pricing.html). US prices for paid plans didn't load for us.
+- Free for one person
+- Booking page included
+- Built-in phone
 
-**For Rosa:** she has two colleagues, so she'd be paying from day one.
+Here are some cons:
+
+- The free plan only covers one user
+- You won't get AI until the second paid plan
+- US prices didn't load for us, so [check Zoho's page](https://www.zoho.com/crm/zohocrm-pricing.html)
+
+Overall, it's the best free option for a business of one.
 
 ### 7. Streak
 
-**Simple because:** it's inside Gmail
+- **Best for:** People who live in Gmail
+- **Pricing:** Pro is $49 per user a month
+- **What I like:** There's no new website to visit
 
-There's no new website to visit. Your quotes appear as rows above your inbox, and each row opens the emails behind it. If you can use Gmail and a spreadsheet, you already know it.
+With Streak, your deals show up as rows in your inbox, and each row opens the emails behind it. If you can use Gmail and a spreadsheet, you already know how to use Streak.
 
-**What it leaves out:** pipelines on the free plan, and Outlook completely.
+Here are some things I like about Streak:
 
-**Pricing:** [Pro $49 a user](https://www.streak.com/pricing).
+- It's right inside Gmail
+- There's almost nothing to learn
+- Emails and deals are always together
 
-**For Rosa:** easy to learn, but $147 a month for three is a lot of money for easy.
+Here are some cons:
+
+- The free plan doesn't have pipelines
+- It doesn't work with Outlook
+- Three people pay $147 a month, which is a lot for a simple tool
+
+Overall, it's super easy to use, but you do [pay for it](https://www.streak.com/pricing).
 
 ### 8. Copper
 
-**Simple because:** it comes to your inbox
+- **Best for:** Teams on Google Workspace
+- **Pricing:** Basic is $23 per seat a month, Professional is $59
+- **What I like:** It feels like Google made it
 
-Copper adds a panel next to your Gmail with the customer's details, tasks and history. It's more of a full CRM than Streak, and still feels like Google made it.
+Copper adds a panel next to your Gmail with the customer's details, tasks, and history. It's similar to Streak, but it's more of a full CRM.
 
-**What it leaves out:** won and lost deals on Basic, which is an odd thing to leave out of a sales tool.
+Here are some things I like about Copper:
 
-**Pricing:** [Basic $23 a seat, Professional $59](https://www.copper.com/pricing).
+- Works right next to your email
+- Looks and feels like a Google product
+- More complete than Streak
 
-**For Rosa:** fine if the company is on Google Workspace and she can live with Basic.
+Here are some cons:
+
+- Basic doesn't let you mark deals as won or lost
+- Professional is a big jump in price
+
+Overall, it's a good choice for Google teams that can live with Basic. Three people [pay $69 a month](https://www.copper.com/pricing) on it.
 
 ### 9. Salesflare
 
-**Simple because:** it types for you
+- **Best for:** People who don't want to type anything in
+- **Pricing:** Growth is $29 per user a month
+- **What I like:** It builds your customer history for you
 
-Salesflare reads your email and calendar and fills in people, companies and history. After a week, it knows more about your customers than you'd have written down in a year.
+Salesflare reads your email and calendar, then fills in the people, companies, and history. So even if you ignore it for two weeks, it'll still be up to date.
 
-**What it leaves out:** follow-ups with several steps on the first plan.
+Here are some things I like about Salesflare:
 
-**Pricing:** [Growth $29 a user](https://salesflare.com/pricing), with a 30-day trial.
+- Fills itself in
+- You don't have to remember to update it
+- 30-day trial
 
-**For Rosa:** $87 a month for three, and she never has to update it.
+Here are some cons:
+
+- Follow-ups with several steps aren't on the first plan
+- There's no free plan
+
+Overall, it's a great pick if you've tried a CRM before and stopped updating it. Three people [pay $87 a month](https://salesflare.com/pricing).
 
 ### 10. Nimble
 
-**Simple because:** one plan covers almost everything
+- **Best for:** Small teams on Microsoft 365 or Google
+- **Pricing:** $29.90 per user a month
+- **What I like:** One plan covers almost everything
 
-Nimble puts a contact card beside whatever you're looking at: an email, a website or a social profile. It connects to Microsoft 365 and Google. There's one plan, so there's nothing to compare.
+Nimble puts a contact card next to whatever you're looking at, whether that's an email, a website, or someone's social profile. And with just one plan, you don't have to work out which features you're getting.
 
-**What it leaves out:** email marketing and web forms, which are paid extras.
+Here are some things I like about Nimble:
 
-**Pricing:** [$29.90 a user](https://www.nimble.com/pricing/).
+- There's only one plan
+- The contact card follows you around the web
+- It's good with Outlook
 
-**For Rosa:** a solid choice if the team uses Outlook.
+Here are some cons:
+
+- Email marketing costs extra
+- So do web forms
+
+Overall, if you use Outlook, I'd look at [this one](https://www.nimble.com/pricing/) first.
 
 ### 11. Clarify
 
-**Simple because:** everyone gets a login
+- **Best for:** Teams that don't want to pay per person
+- **Pricing:** Free with 1,000 credits a month, then $40 a month for the whole team
+- **What I like:** Everyone can have a login
 
-Clarify doesn't ask how many people you have. Everyone can come in, and it records meetings, saves emails and writes summaries. You watch one number, the monthly credits.
+Clarify saves your emails, records your meetings, and writes the summaries. You don't have to count seats. The only number to keep an eye on is your monthly credits.
 
-**What it leaves out:** workflow automation, until a plan that costs $1,000 a month.
+Here are some things I like about Clarify:
 
-**Pricing:** [free with 1,000 credits a month](https://www.clarify.ai/pricing), then $40 a month for the whole team.
+- Your whole team can use it for free
+- Meeting summaries are done for you
+- The first paid plan covers everyone
 
-**For Rosa:** free, and it may stay free. Worth an hour of her time.
+Here are some cons:
 
-## Simple CRMs compared
+- The AI stops when you run out of credits
+- Workflow automation starts on a plan that's $1,000 a month
 
-```tools
-Tool | Domain | Kind of simple | Starting price | You'll miss
-Omniscient | tryomniscient.com | You ask, it works | [$39/seat/month](/pricing/) | A free plan
-Less Annoying CRM | lessannoyingcrm.com | One plan, human help | [$15/user/month](https://www.lessannoyingcrm.com/pricing) | Automation
-Pipedrive | pipedrive.com | One board | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Email sync on Lite
-Capsule | capsulecrm.com | Quiet screens | [$0 for 2 users](https://capsulecrm.com/pricing/) | Email logging on Starter
-folk | folk.app | An address book | [$24/user/month](https://www.folk.app/pricing) | Deals on Standard
-Bigin by Zoho CRM | zoho.com | Fewer buttons | [$0 for 1 user](https://www.zoho.com/crm/zohocrm-pricing.html) | A free second user
-Streak | streak.com | Inside Gmail | [$49/user/month](https://www.streak.com/pricing) | Outlook support
-Copper | copper.com | Beside Gmail | [$23/seat/month](https://www.copper.com/pricing) | Won and lost on Basic
-Salesflare | salesflare.com | It types for you | [$29/user/month](https://salesflare.com/pricing) | Multi-step follow-up on Growth
-Nimble | nimble.com | One plan | [$29.90/user/month](https://www.nimble.com/pricing/) | Built-in email marketing
-Clarify | clarify.ai | No seats to count | [$0 with 1,000 credits](https://www.clarify.ai/pricing) | Automation
-```
+Overall, it's free, so it's [worth an hour of your time](https://www.clarify.ai/pricing) to see if you like it.
 
-Here's what three people would pay on the first plan that isn't free:
+## How much does a simple CRM cost?
+
+Simple doesn't always mean cheap. Here's what three people would pay each month on the first paid plan:
 
 ![Monthly cost for three people: Clarify $40, Less Annoying CRM $45, Capsule $54, Copper $69, folk $72, Salesflare $87, Nimble $90, Omniscient $117, Streak $147](/assets/blog/best-simple-crm/three-people.svg)
 
-## The 20-minute test
+## How to test if a CRM is really simple
 
-Don't trust anyone's word for simple, including ours. Open a trial and set a timer:
+Don't take my word for any of this. Start a trial, set a timer for 20 minutes, and try these five things:
 
 ```steps
-1. Add one real customer: Can you do it without reading help? Give it two minutes.
-2. Connect your email: Look for the last message from that customer. Did it arrive by itself?
-3. Create one quote and move it: Can you see what's next, and when?
-4. Find something: Ask for everyone you haven't spoken to this month.
-5. Hand it to a colleague: Say nothing. Watch where they get stuck.
+1. Add a real customer: You should be able to do this without reading any help docs.
+2. Connect your email: Check if the last message from that customer shows up by itself.
+3. Create a quote and move it: See if you can tell what's next and when.
+4. Find something: Look for everyone you haven't talked to this month.
+5. Give it to a coworker: Don't say anything. Just watch where they get stuck.
 ```
 
-If your colleague asks "where do I click?" more than twice, try the next one on the list.
+If your coworker asks "where do I click?" more than twice, move on to the next one.
 
-**Read more:** [What is an AI CRM?](/blog/what-is-an-ai-crm/), [Best CRMs for founders](/blog/best-crm-for-founders/) and [Copper pricing](/blog/copper-crm-pricing/).
+## What is the best simple CRM?
 
-## Our pick
+If you want the simplest CRM, go with Less Annoying CRM. It does the basics well, it's cheap, and you can call someone when you need help.
 
-For Rosa, Less Annoying CRM. It does what she needs, it's cheap, and she can call someone.
+If your problem is that nobody updates the CRM, you need one that fills itself in. Go with Salesflare, or go with [Omniscient](/) if you'd like it to find you customers too.
 
-If your problem is that the CRM is always empty, less software won't fix it. You want the kind that fills itself. Try [Omniscient](/) if you'd also like it to find customers, and Salesflare if you wouldn't.
+Want to keep reading? Here are a few related posts:
+
+- [What is an AI CRM?](/blog/what-is-an-ai-crm/)
+- [Best CRMs for founders](/blog/best-crm-for-founders/)
+- [Copper pricing](/blog/copper-crm-pricing/)
 
 ```faq
 Q: What is the simplest CRM?
-A: Less Annoying CRM is the simplest to learn, because it has one plan and few settings. Streak is the simplest to start if you use Gmail, because it works inside your inbox.
+A: Less Annoying CRM is the easiest to learn, since it has one plan and very few settings. If you use Gmail, Streak is the easiest to start with because it works inside your inbox.
 Q: Is there a simple free CRM?
-A: Yes. Bigin is free for one person, Capsule for two and Clarify for a whole team with 1,000 credits a month.
+A: Yes. Bigin is free for one person, Capsule is free for two and Clarify is free for a whole team with 1,000 credits a month.
 Q: Can a simple CRM still use AI?
-A: Yes, and AI can make a CRM simpler. In Omniscient, you ask for a list or an email in plain words, and the CRM saves your emails and contacts by itself.
+A: Yes, and AI can actually make a CRM simpler. In Omniscient, you ask for a list or an email in plain words, and your emails and contacts are saved for you.
 Q: What is the difference between a simple CRM and a spreadsheet?
-A: A spreadsheet stores what you type. A CRM also keeps the emails, reminds you about the next step and lets several people work on the same customer without overwriting each other.
+A: A spreadsheet only stores what you type. A CRM also keeps your emails, reminds you about the next step and lets several people work on the same customer.
 ```
 
 ```cta
-Try the kind of simple where you just ask. Omniscient is free for 14 days.
+Just type what you need and let Otto do the rest. Try Omniscient free for 14 days.
 ```

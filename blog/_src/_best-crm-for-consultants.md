@@ -6,63 +6,83 @@ meta_description: "9 CRMs for independent consultants and small practices. See w
 type: best-of
 topic: crm
 updated: 2026-12-27
-summary: "9 CRMs for consultants who are also the salesperson, the project team and the accounts department."
+summary: "The 9 best CRMs for consultants, with what each one is best for and what one person pays."
 ---
 
 # 9 Best CRMs for Consultants in 2027
 
-Consultants rarely lose work to a competitor. They lose it to silence. A former client needed exactly your help in September, couldn't remember whether you still did that kind of work, and asked someone on LinkedIn.
+Consultants have a weird problem with sales. When you're busy with client work, you don't have time to look for the next client. And when you finally have the time, it's because you've run out of clients.
 
-You were busy. You always are, because you're the product. That's why a consultant's CRM has a strange job: it should help you sell on the days when you have no time to sell.
+A good CRM helps with that. Not because you need fancy forecasts or lead scores, but because it reminds you to talk to people while you're still busy.
 
-These nine suit people who work alone or in a small practice. In the example below, Ingrid is an independent supply chain consultant. She has two active clients, about 350 people she's worked with over 15 years, and four proposals out. She bills by the day, so an hour of admin has a price.
+The thing is, most CRMs are built for sales teams. If it's just you, or you have a small practice, you'll be paying for a lot of stuff you'll never touch.
 
-We make Omniscient. It's first here, but it isn't the right answer for everyone, and we'll say when.
+So I put together the 9 best CRMs for consultants, with what each one is best for and what one person pays. Some of them are free.
 
-## Quick match
+Before we get into it, you should know that we make Omniscient, the first one here. It's good for one specific problem, which is finding new clients. If you don't have that problem, I'd pick something else on this list.
 
-| If this sounds like you | Start with |
-|---|---|
-| "I need new clients, and I hate looking for them" | Omniscient |
-| "My next client is someone I already know" | folk or Dex |
-| "I work alone and want to pay nothing" | HubSpot or Bigin |
-| "Keep it simple, please" | Less Annoying CRM |
-| "I send proposals, then run the project" | Capsule |
-| "Everything happens in Gmail" | Streak |
-| "I meet people all day" | Clarify |
+## What should a consultant track in a CRM?
 
-## What should a consultant track?
+Honestly, not much. I'd stick to four lists:
 
-Less than you think. Skip lead scores and forecasts. Keep four lists:
+- **Current clients:** What you promised them and when the contract ends.
+- **Open proposals:** Who's deciding, and when you're going to follow up.
+- **People who send you work:** This is usually about five names, and they're worth more than any lead list.
+- **People to stay in touch with:** Past clients and old coworkers, with a date to say hi.
 
-1. **Clients now.** What you promised, and when the contract ends.
-2. **Proposals out.** Who decides, and the date you'll ask.
-3. **People who send you work.** Often five names. Treat them like royalty.
-4. **People you'd like to hear from.** Former clients and colleagues, with a date to say hello.
+If a CRM can handle those four without making you fill in 20 fields, it's good enough.
 
-The third list is the most valuable thing you own, and most consultants keep it in their head.
+A few other things to look for are a price that makes sense for one person, automatic email logging, and a mobile app or inbox you'll actually check.
 
-## The 9 best CRMs for consultants
+Okay, let's go over the list.
+
+## 9 best CRMs for consultants in 2027
+
+Here are the best CRMs for consultants, with the price for one person:
+
+```tools
+Tool | Domain | Best for | One person pays | Watch out for
+Omniscient | tryomniscient.com | Finding new clients | [$39/month](/pricing/) | No free plan
+folk | folk.app | Consultants with a big network | [$24/month](https://www.folk.app/pricing) | Deals need Premium
+HubSpot | hubspot.com | Consultants who publish content | [$0](https://www.hubspot.com/products/sales) | Lots of menus
+Less Annoying CRM | lessannoyingcrm.com | Keeping it simple | [$15/month](https://www.lessannoyingcrm.com/pricing) | Manual entry
+Capsule | capsulecrm.com | Proposals that turn into projects | [$18/month](https://capsulecrm.com/pricing/) | Email logging on Growth
+Bigin by Zoho CRM | zoho.com | A free first CRM | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | 500 records
+Dex | getdex.com | Staying in touch | [$12/month](https://getdex.com/pricing) | No deals
+Streak | streak.com | Working from Gmail | [$49/month](https://www.streak.com/pricing) | Gmail only
+Clarify | clarify.ai | Meeting notes | [$0](https://www.clarify.ai/pricing) | 1,000 credits
+```
 
 ### 1. Omniscient
 
-**Best for:** consultants who need a steady flow of new clients
+- **Best for:** Consultants who need a steady flow of new clients
+- **Pricing:** $39 a month for one person, billed yearly
+- **What I like:** It does the part of the job most consultants avoid
 
-A good consultant with an empty calendar has a sales problem, not a skills problem. [Omniscient](/) takes that part on. Ingrid could ask for "operations directors at food manufacturers with 100 to 500 people in the Midwest", choose 15, and have a short, personal email drafted to each. They're sent from her own address, and she reads the first ones before they go.
+[Omniscient](/) is an agentic CRM that finds clients for you. Say you're a supply chain consultant. You could type "operations directors at food manufacturers with 100 to 500 people in the Midwest" and get a list of people with their work emails.
 
-This is what a list like that looks like before you pick anyone:
+Pick the ones you like, and Otto, the AI agent, drafts a short email to each one. You can read them before they go out, and they're sent from your own address.
 
-![A list of matching people in Omniscient after a request in plain words, with names, titles and companies](/assets/blog/product/otto-find-leads.webp "You choose who's worth a message")
+![A list of matching people in Omniscient after a request in plain words, with names, titles and companies](/assets/blog/product/otto-find-leads.webp "You pick who's worth a message")
 
-On Pro, it also remembers. If a call ends with "ping me after the budget round", that promise is on the record with the words behind it:
+On Pro, it also remembers what your clients tell you. So if someone says "ping me after the budget round", that's saved on their record with their exact words.
 
-![Facts about a customer in Omniscient, each shown with the sentence from the email or call it came from](/assets/blog/product/facts-with-quotes.webp "What the client said, word for word, months later")
+![Facts about a customer in Omniscient, each shown with the sentence from the email or call it came from](/assets/blog/product/facts-with-quotes.webp "What the client said, saved with the quote")
 
-If all your work comes through friends and you like it that way, you don't need this. A lighter tool is enough.
+Here are some things I like about Omniscient:
 
-**Good:** finds and contacts people for you, keeps every promise on Pro. **Less good:** no free plan, no invoices or time tracking.
+- Finds people who match your ideal client
+- Drafts the first email for you
+- Includes 750 verified contacts a month
+- Keeps track of what clients said on Pro
 
-**Ingrid pays:** [$39 a month](/pricing/): one Email seat, with 750 verified contacts a month. Call notes are on Pro, at $139.
+Here are some cons:
+
+- There's no free plan
+- There's no invoicing or time tracking
+- Call notes are on Pro, at $139
+
+Overall, if you need more clients, this is the one I'd go with. If all of your work comes from friends and past clients and you're happy with that, you don't need it. You can see [all of the plans here](/pricing/).
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-consultants&start=crm
@@ -70,132 +90,212 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 2. folk
 
-**Best for:** consultants with a big network
+- **Best for:** Consultants with a big network
+- **Pricing:** Standard is $24 a month, Premium is $48
+- **What I like:** You can message a group and still keep it personal
 
-Put people in groups, such as "sends me work" or "ex-colleagues now in charge of something". Write to a group and each message still starts with the right name. It pulls people in from LinkedIn and WhatsApp, where a lot of consulting really happens.
+folk lets you put people into groups, like "sends me work" or "old coworkers". When you write to a group, each message starts with the right name. It also brings in contacts from LinkedIn and WhatsApp, which is where a lot of consulting work comes from anyway.
 
-**Good:** groups, LinkedIn, WhatsApp. **Less good:** proposals as deals need Premium.
+Here are some things I like about folk:
 
-**Ingrid pays:** [$24 a month](https://www.folk.app/pricing) on Standard, or $48 on Premium.
+- Groups are perfect for staying in touch
+- Works with LinkedIn and WhatsApp
+- It's really nice to use
+
+Here are some cons:
+
+- You need Premium to track proposals as deals
+- Standard only shows the last 30 interactions
+
+Overall, if your next client is probably someone you already know, get folk. You can see [the plans here](https://www.folk.app/pricing).
 
 ### 3. HubSpot
 
-**Best for:** consultants who publish
+- **Best for:** Consultants who write, speak, or run a newsletter
+- **Pricing:** Free for up to two users
+- **What I like:** The free plan includes a booking link
 
-If you write articles, speak or run a newsletter, HubSpot's free plan catches the people who respond. It has forms, a booking link and a pipeline for one or two people.
+If people find you through your content, HubSpot can catch them. You get forms, a booking link, and a pipeline [for free](https://www.hubspot.com/products/sales). Someone reads your article, fills in the form, and they're in your CRM.
 
-**Good:** free, and it doesn't expire. **Less good:** a lot of product for one person.
+Here are some things I like about HubSpot:
 
-**Ingrid pays:** [$0](https://www.hubspot.com/products/sales).
+- The free plan doesn't expire
+- Forms and booking links are included
+- It can grow with you if you hire someone
+
+Here are some cons:
+
+- It's a lot of product for one person
+- It gets expensive if you need automated sequences
+
+Overall, it's the best free CRM for consultants who get inbound leads.
 
 ### 4. Less Annoying CRM
 
-**Best for:** consultants who want it to be over by lunch
+- **Best for:** Consultants who just want something simple
+- **Pricing:** $15 a month
+- **What I like:** You get an email telling you who to call today
 
-Contacts, a calendar, follow-ups and a daily email that tells you who to call. If you get stuck, someone answers. It has the lowest price of the paid tools here, too.
+Less Annoying CRM gives you contacts, a calendar, and follow-ups. There's [one plan](https://www.lessannoyingcrm.com/pricing), and if you get stuck, you can talk to a real person. You can learn the whole thing in a morning.
 
-**Good:** quick to learn, real support. **Less good:** you do the typing.
+Here are some things I like about Less Annoying CRM:
 
-**Ingrid pays:** [$15 a month](https://www.lessannoyingcrm.com/pricing).
+- Very quick to learn
+- Great support
+- Low price
+
+Here are some cons:
+
+- You'll be typing most things in yourself
+- It won't help you find clients
+
+Overall, it's a safe pick if you've been putting off getting a CRM.
 
 ### 5. Capsule
 
-**Best for:** consultants whose proposals turn into projects
+- **Best for:** Consultants whose proposals turn into projects
+- **Pricing:** Starter is $18 a month, Growth is $36
+- **What I like:** It connects to Xero and QuickBooks
 
-Win the work, and it becomes a project board with its own steps. Capsule also connects to Xero and QuickBooks, so an unpaid invoice shows up near the person who should be paying it.
+When you win the work, Capsule can turn it into a project board with its own steps. And since it connects to your accounting software, you can see who still hasn't paid their invoice.
 
-**Good:** sales and delivery together. **Less good:** her 350 contacts don't fit the free plan.
+Here are some things I like about Capsule:
 
-**Ingrid pays:** [$18 a month](https://capsulecrm.com/pricing/), or $36 with email logging and project boards.
+- Sales and client work are in one place
+- Connects to accounting tools
+- Clean and simple
+
+Here are some cons:
+
+- The free plan only holds 250 contacts
+- Email logging and project boards need Growth
+
+Overall, it's great if you want one tool from proposal to final invoice. I'd go [straight to Growth](https://capsulecrm.com/pricing/).
 
 ### 6. Bigin by Zoho CRM
 
-**Best for:** a first CRM that costs nothing
+- **Best for:** Getting your first CRM for free
+- **Pricing:** Free for one user
+- **What I like:** The free plan is made for one person
 
-Bigin's free edition is made for one person. You get a pipeline, a booking page, web forms and a phone. The 500 records include notes and tasks, so be choosy about what goes in.
+A lot of free plans are really just a taste of the paid one. [Bigin's](https://www.zoho.com/crm/zohocrm-pricing.html) is actually made for someone who works alone. You get a pipeline, a booking page, web forms, and a phone.
 
-**Good:** generous for one. **Less good:** fills up.
+Here are some things I like about Bigin:
 
-**Ingrid pays:** [$0](https://www.zoho.com/crm/zohocrm-pricing.html), until record 501.
+- It's free and pretty generous
+- Booking page included
+- Has a built-in phone
+
+Here are some cons:
+
+- You only get 500 records
+- Notes and tasks count toward that limit
+
+Overall, it's a great place to start. Just don't import every person you've ever met.
 
 ### 7. Dex
 
-**Best for:** staying in touch, and nothing else
+- **Best for:** Staying in touch with people
+- **Pricing:** Starts at $12 a month
+- **What I like:** It tells you when it's been too long
 
-Dex isn't a sales tool. It's a memory for people. It pulls in LinkedIn, email, calendar and WhatsApp, and tells you when you haven't spoken to someone for too long. It even knows birthdays.
+Dex isn't really a sales CRM. It's a personal one. It pulls in your contacts from LinkedIn, email, calendar, and WhatsApp, then reminds you when you haven't talked to someone in a while. It even keeps track of birthdays.
 
-**Good:** made for the list you keep in your head. **Less good:** no proposals or amounts, and the trial needs a card.
+Here are some things I like about Dex:
 
-**Ingrid pays:** [$12 a month](https://getdex.com/pricing).
+- Made for keeping up with people
+- Great reminders
+- The [lowest paid price](https://getdex.com/pricing) here
+
+Here are some cons:
+
+- You can't track proposals or amounts
+- You need a card for the trial
+
+Overall, if your business runs on relationships and you don't need a pipeline, Dex is awesome.
 
 ### 8. Streak
 
-**Best for:** consultants who run their life from Gmail
+- **Best for:** Consultants who do everything in Gmail
+- **Pricing:** $49 a month
+- **What I like:** It can write a meeting agenda for you
 
-A proposal becomes a row above your inbox. Click it and the emails are there. Streak can also write a meeting agenda from the history of the deal, which is a kind thing to do for yourself at 8:55.
+With Streak, each proposal is a row in your Gmail inbox. Click on it and you'll see all of the emails behind it. It can also write a meeting agenda from the history of a deal, which is great when you have a call in five minutes.
 
-**Good:** no new app to open. **Less good:** the free plan has no pipelines.
+Here are some things I like about Streak:
 
-**Ingrid pays:** [$49 a month](https://www.streak.com/pricing).
+- No new app to open
+- Your proposals and emails are together
+- Unlimited pipelines on paid plans
+
+Here are some cons:
+
+- The free plan doesn't have pipelines
+- [$49 a month](https://www.streak.com/pricing) is a lot for one person
+- It only works with Gmail
+
+Overall, it's great if you love working from your inbox and don't mind paying for that.
 
 ### 9. Clarify
 
-**Best for:** consultants who are in meetings all day
+- **Best for:** Consultants who are in meetings all day
+- **Pricing:** Free, then $40 a month
+- **What I like:** You get a notetaker and a CRM in one
 
-Clarify records calls and writes summaries, and it saves your emails and contacts by itself. The free plan covers about 33 summaries a month. For one consultant, that may be all you need.
+Clarify records your calls, writes the summaries, and saves your emails and contacts. The [free plan](https://www.clarify.ai/pricing) gives you enough credits for about 33 summaries a month. For one consultant, that might be all you need.
 
-**Good:** a notetaker and a CRM for nothing. **Less good:** the AI stops when your credits run out.
+Here are some things I like about Clarify:
 
-**Ingrid pays:** [$0](https://www.clarify.ai/pricing), or $40 a month.
+- Free call recording and notes
+- Saves your emails and contacts for you
+- You don't pay per seat
 
-## CRMs for consultants compared
+Here are some cons:
 
-```tools
-Tool | Domain | What it does for you | One person pays | Watch out for
-Omniscient | tryomniscient.com | Finds and contacts new clients | [$39/month](/pricing/) | No free plan
-folk | folk.app | Keeps a network warm | [$24/month](https://www.folk.app/pricing) | Deals need Premium
-HubSpot | hubspot.com | Catches people who find you | [$0](https://www.hubspot.com/products/sales) | Many menus
-Less Annoying CRM | lessannoyingcrm.com | Reminds you to follow up | [$15/month](https://www.lessannoyingcrm.com/pricing) | Manual entry
-Capsule | capsulecrm.com | Turns proposals into projects | [$18/month](https://capsulecrm.com/pricing/) | Email logging on Growth
-Bigin by Zoho CRM | zoho.com | Gets you started | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | 500 records
-Dex | getdex.com | Remembers people | [$12/month](https://getdex.com/pricing) | No deals
-Streak | streak.com | Runs inside Gmail | [$49/month](https://www.streak.com/pricing) | Gmail only
-Clarify | clarify.ai | Writes your meeting notes | [$0](https://www.clarify.ai/pricing) | 1,000 credits
-```
+- The AI stops when your credits run out
+- $40 a month is a jump if you go a little over
 
-## One good hour a week
+Overall, if you spend your day on calls, try this one first. It's free.
 
-Here's a routine for people who don't have time for a routine. Put it on Friday at 4, when nobody books meetings anyway.
+## How to get more consulting clients with a CRM
+
+The CRM won't do much if you never open it. So I'd block out one hour a week. Friday afternoon works well, since nobody wants to book a meeting then anyway.
+
+Here's how I'd split it up:
 
 ![A weekly hour for consultants: 10 minutes on proposals, 15 on former clients, 25 on new people and 10 on next week](/assets/blog/best-crm-for-consultants/hour.svg)
 
-The message to a former client is the one people put off. It doesn't need a reason. This is enough:
+The one that people always put off is messaging past clients. But it doesn't have to be a big thing. You can send something like this:
 
-> Hi Tom, I was in a warehouse this week with exactly the problem you solved in 2024, and I told them your trick with the dock schedule. How has it held up?
+> Hi Tom, I was in a warehouse this week with the same problem you solved in 2024, and I told them about your trick with the dock schedule. How has it held up?
 
-No pitch, no attachment. Half the time Tom will tell you what's broken now.
+There's no pitch in there. You're just checking in, and a lot of the time they'll tell you what they need help with now.
 
-And when you do send a proposal, agree on the next conversation before you attach the file: "I'll send this on Tuesday. Could we take 15 minutes on Thursday to go through it?" You've just removed the worst two weeks of consulting.
+One more tip. Before you send a proposal, book the next call. Something like "I'll send this on Tuesday, can we take 15 minutes on Thursday to go through it?" That way you're not sitting there for two weeks wondering if they've read it.
 
-**Read more:** [Best CRMs for founders](/blog/best-crm-for-founders/), [folk CRM pricing](/blog/folk-crm-pricing/) and [What is an AI CRM?](/blog/what-is-an-ai-crm/).
+## Which CRM should a consultant choose?
 
-## Our pick
+If you already have a strong network, go with folk or Dex. If you don't want to spend anything, HubSpot and Bigin are both great. And if you just want to keep things simple, go with Less Annoying CRM.
 
-If Ingrid's network brings enough work, folk is the nicest place to look after it, and Dex the cheapest. If she's starting out and has more time than money, HubSpot's free plan is plenty.
+If your calendar is looking empty and you need new clients, try [Omniscient](/). It can look for your next client while you're working with this one.
 
-If the calendar after March is empty, choose [Omniscient](/). For the price of about half an hour of your day rate, it looks for the next client while you're with this one.
+Here are some other posts to check out:
+
+- [Best CRMs for founders](/blog/best-crm-for-founders/)
+- [folk CRM pricing](/blog/folk-crm-pricing/)
+- [What is an AI CRM?](/blog/what-is-an-ai-crm/)
 
 ```faq
 Q: Do independent consultants need a CRM?
-A: Once you have more than about 50 people worth remembering, yes. Until then, a list with a "next contact" date works well.
+A: Once you have more than about 50 people worth keeping in touch with, yes. Until then, a list with a "next contact" date works fine.
 Q: What is the best free CRM for consultants?
-A: HubSpot for consultants who attract clients online, Bigin for a simple pipeline and Clarify if you want meeting notes as well.
+A: HubSpot if clients find you online, Bigin if you want a simple pipeline and Clarify if you also want meeting notes.
 Q: What is the best CRM for a consulting firm with several partners?
-A: Look for shared history and a clear owner for each client. Omniscient and Attio suit small firms, and we cover larger practices in a separate guide to professional services.
+A: Look for shared history and a clear owner for each client. Omniscient and Attio both work well for small firms.
 Q: Can a CRM help me get consulting clients?
-A: Most CRMs only store the people you know. Omniscient also finds people who match your ideal client and drafts the first email. Referrals still close faster, so do both.
+A: Most CRMs only store the people you already know. Omniscient also finds people who match your ideal client and drafts the first email. Referrals still close faster though, so I'd do both.
 ```
 
 ```cta
-Fill the calendar after March. Find your next consulting client in Omniscient, free for 14 days.
+Find your next consulting client in Omniscient. Try it free for 14 days.
 ```

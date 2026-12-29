@@ -6,157 +6,49 @@ meta_description: "11 CRMs that work with Outlook, from a sidebar in your inbox 
 type: best-of
 topic: crm
 updated: 2026-12-27
-summary: "11 CRMs for teams on Outlook and Microsoft 365, with the setup question that rules out half of them."
+summary: "The 11 best CRMs for Outlook, what they cost and which ones work with your setup."
 ---
 
 # 11 Best CRMs for Outlook Users (2027)
 
-If you use Outlook, you've probably noticed that the CRM world was built by people who use Gmail. The demo video is in Gmail. The browser extension is for Gmail. Somewhere at the bottom of the page it says "Outlook also supported", and you have to find out what "also" means.
+It can feel like every CRM was made for people who use Gmail.
 
-These 11 CRMs do support Outlook. How well depends mostly on one thing, so let's start there.
+The demo is in Gmail. The browser extension is for Gmail. And then, somewhere near the bottom of the page, you'll see "also works with Outlook". Which could mean anything.
 
-## First, which Outlook do you have?
+The good news is that there are some really solid CRMs for Outlook. A few of them work right inside your inbox, and others sync your email and calendar in the background.
 
-Ask your IT person, or look at your account settings. It's one of three:
+So let's go over the 11 best CRMs for Outlook, what they cost, and which ones work with your setup. Because there's one question that can rule out half of this list, and you'll want to answer it first.
 
-```graphic
-kind: rows
-# The same name on three different systems
-Microsoft 365 | [+ Works with all 11] | Your email is hosted by Microsoft, and you sign in with a work account
-Outlook.com | [~ Check first] | A personal account. Some CRMs accept it and some want a work account
-Exchange on your own server | [- Rules some out] | Common in manufacturing, law and the public sector. Attio doesn't support it, HubSpot and Pipedrive do
-```
+Also, we make Omniscient, which is on this list. It doesn't have an Outlook sidebar, so if that's what you're after, I'll point you to the ones that do.
 
-If you're on your own Exchange server, skip to HubSpot, Pipedrive and Dynamics 365. It'll save you an afternoon.
+## Which version of Outlook do you have?
 
-In the example below, a company with six people sells packaging to wineries. They're on Microsoft 365 with a shared address, sales@, and everyone has 9,000 unread newsletters. We make Omniscient, the first tool on the list.
+This matters more than any feature. "Outlook" can be one of three things:
 
-## Quick match
+- **Microsoft 365:** Microsoft hosts your email and you sign in with a work account. All 11 CRMs here work with this.
+- **Outlook.com:** This is a personal account. Some CRMs accept it and others want a work account, so check first.
+- **Exchange on your own server:** You'll see this a lot in manufacturing, law, and government. HubSpot and Pipedrive support it. Attio doesn't.
 
-| If this sounds like you | Start with |
-|---|---|
-| "Read my Outlook, and find us new customers" | Omniscient |
-| "We have an Exchange server" | HubSpot or Pipedrive |
-| "Microsoft everything, and an IT team" | Dynamics 365 Sales |
-| "I want a panel beside my email" | Salesflare or Nimble |
-| "I just want something cheap that syncs" | Less Annoying CRM |
-| "We need help setting it up" | Nutshell |
-| "Our network matters more than our pipeline" | folk |
+Not sure which one you have? Ask whoever set up your email. It'll save you a whole afternoon.
 
-## The 11 best CRMs for Outlook
+## What to look for in a CRM for Outlook
 
-### 1. Omniscient
+Once you know your setup, here's what else to check:
 
-[Omniscient](/) connects to Outlook with a Microsoft sign-in and brings in up to a year of email. People and companies are filled in from it, so nobody types in 400 wineries. You decide how much colleagues can see of your messages, with three privacy levels:
+- **Sidebar or background sync:** Do you want to see customer details next to an email, or is it fine if the CRM just saves everything?
+- **Calendar sync:** Make sure your meetings come over too, and not just your emails.
+- **Shared inboxes:** If your team uses an address like sales@, ask if it'll sync.
+- **Teams:** If you do your calls on Microsoft Teams, some CRMs can write your notes.
+- **The plan:** Email sync isn't always on the cheapest one.
 
-![Inbox sharing settings in Omniscient, where each person chooses how much of their email the team can see](/assets/blog/product/inbox-sharing.webp "Each person decides what the team can read")
+Okay, now for the list.
 
-Then it does the part Outlook can't. Ask for "operations managers at wineries in Oregon" and choose who to write to. Emails leave from your own Outlook address and stop when someone answers. On Pro, it also writes notes from your Teams calls.
+## 11 best CRMs for Outlook in 2027
 
-It lives in its own window, not in a panel inside Outlook. If you want to stay in the inbox all day, look at Salesflare.
-
-**Good:** fills itself in, finds customers, reads Teams calls on Pro. **Less good:** no Outlook sidebar, no free plan.
-
-**Price:** [from $39 a seat](/pricing/), or $139 on Pro with the Teams notes. Six people pay $234 a month on Email, with 4,500 verified contacts included.
-
-```try
-Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-outlook&start=crm
-```
-
-### 2. HubSpot
-
-HubSpot supports more kinds of Outlook than almost anyone: Microsoft 365, Exchange on your own server and other mailboxes through IMAP. An add-in lets you log emails and use templates from Outlook itself.
-
-Calendars are pickier. HubSpot syncs only your main calendar, and you can connect Google or Outlook, not both.
-
-**Good:** works with old and new setups. **Less good:** sequences wait on Professional.
-
-**Price:** [free for two users](https://www.hubspot.com/products/sales), then from $20 a seat. Six people pay $120 a month on Starter.
-
-### 3. Dynamics 365 Sales
-
-This is Microsoft's own CRM, and nothing gets closer to Outlook. Copilot can open, create and edit records from inside the email, sum up a long thread and draft a reply. Teams gets the same treatment.
-
-It's built for companies with an IT team. The wineries' packaging supplier would spend its first month in settings.
-
-**Good:** the deepest Outlook and Teams connection. **Less good:** setup, and Copilot features that depend on the plan.
-
-**Price:** [Professional $65 a user, Enterprise $105](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing). Six people pay $390 a month on Professional.
-
-### 4. Pipedrive
-
-Pipedrive syncs email with Microsoft 365 and Exchange, and its Outlook add-in shows a person's deals next to their email. Calendar sync covers Exchange, Outlook and Google.
-
-Remember that email sync needs the Growth plan. One detail to know: sending from an alias works for Gmail, not for Outlook. If you write as sales@, test that first.
-
-**Good:** Exchange support, clear board. **Less good:** Lite has no email sync.
-
-**Price:** blocked for automated readers, so [check it here](https://www.pipedrive.com/en/pricing).
-
-### 5. Salesflare
-
-Salesflare puts a sidebar in Outlook. Open an email and you see who the person is, their company, the deal and who else on your team knows them. New contacts are filled in from the signature, which is where the useful phone number always is.
-
-**Good:** the best everyday sidebar for a small team. **Less good:** follow-up with several steps needs Pro.
-
-**Price:** [Growth $29 a user](https://salesflare.com/pricing). Six people pay $174 a month.
-
-### 6. Nimble
-
-Nimble has worked with Microsoft 365 for years, and it shows. The add-in gives you a card with a person's background and history, and lets you add a task without leaving the email. There's only one plan to think about.
-
-**Good:** Outlook first, not second. **Less good:** email campaigns cost extra.
-
-**Price:** [$29.90 a user](https://www.nimble.com/pricing/). Six people pay about $179 a month.
-
-### 7. Less Annoying CRM
-
-Connect your Outlook inbox and calendar, and emails and meetings land on the right contact. That's it. There's no panel in Outlook and no AI, and for a lot of companies that's fine.
-
-**Good:** price, support, honesty. **Less good:** little automation.
-
-**Price:** [$15 a user](https://www.lessannoyingcrm.com/pricing). Six people pay $90 a month.
-
-### 8. Nutshell
-
-Nutshell syncs Office 365 email and calendar, and you can keep the calendar one way or make it two-way. It has a browser extension that works with Outlook on the web. The setup help is free, so if IT is "whoever set up the printer", ask them to do it with you.
-
-**Good:** people to help. **Less good:** automation starts on Pro.
-
-**Price:** [Growth $25 a user, Pro $42](https://www.nutshell.com/pricing). Six people pay $150 a month on Growth.
-
-### 9. Attio
-
-Attio looks and feels like it was made last week, and it syncs Outlook email and calendar, including the past. But only if Microsoft hosts your mail. Exchange on your own server isn't supported, and neither are Microsoft 365 shared inboxes.
-
-So sales@ won't sync. For the packaging company, that's a real gap.
-
-**Good:** free for three, builds contacts from history. **Less good:** no shared inboxes on Microsoft 365.
-
-**Price:** [free for 3 seats, Plus $40 with one seat](https://attio.com/pricing), then $35. Six people pay $215 a month.
-
-### 10. folk
-
-folk connects Outlook email and meetings and shows them on each contact. It's a good fit if your sales depend on staying in touch with buyers, growers and distributors rather than on closing 30 deals a month.
-
-**Good:** groups, LinkedIn and WhatsApp. **Less good:** deals need Premium.
-
-**Price:** [Standard $24 a user, Premium $48](https://www.folk.app/pricing). Six people pay $288 a month on Premium.
-
-### 11. Freshsales
-
-Freshsales has an Outlook add-on and a phone and chat of its own. The Growth plan costs less than anything else here for a whole team.
-
-**Good:** price, built-in phone. **Less good:** sequences need Pro, at $39.
-
-**Price:** [Growth $9 a user](https://www.freshworks.com/crm/pricing/). Six people pay $54 a month.
-
-## Outlook CRMs compared
-
-![Monthly price for six Outlook users: Freshsales $54, Less Annoying CRM $90, HubSpot Starter $120, Nutshell $150, Salesflare $174, Nimble $179, Attio Plus $215, Omniscient Email $234, folk Premium $288, Dynamics 365 $390](/assets/blog/best-crm-for-outlook/six-people.svg)
+Here are the best CRMs for Outlook and Microsoft 365:
 
 ```tools
-Tool | Domain | Inside Outlook? | Own Exchange server? | Starting price
+Tool | Domain | Works inside Outlook? | Own Exchange server? | Starting price
 Omniscient | tryomniscient.com | No, its own window | Ask first | [$39/seat/month](/pricing/)
 HubSpot | hubspot.com | Yes, add-in | Yes | [$0 for 2 users](https://www.hubspot.com/products/sales)
 Dynamics 365 Sales | microsoft.com | Yes, with Copilot | Ask first | [$65/user/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
@@ -170,25 +62,284 @@ folk | folk.app | No | Ask first | [$24/user/month](https://www.folk.app/pricing
 Freshsales | freshsales.io | Yes, add-on | Ask first | [$9/user/month](https://www.freshworks.com/crm/pricing/)
 ```
 
-"Ask first" means the vendor's page didn't say. Send them one line before you start a trial: "We run Exchange on our own server. Does sync work?"
+"Ask first" means the company's page didn't say either way. Just send them a quick message before you start a trial.
 
-## Get IT on your side
+### 1. Omniscient
 
-The most common reason an Outlook trial fails has nothing to do with the CRM. You click "Connect", and Microsoft says **"Need admin approval"**.
+- **Best for:** Outlook teams that also need to find new customers
+- **Pricing:** Starts at $39 per seat a month, billed yearly
+- **What I like:** Your inbox turns into a customer list
 
-Send this to your admin before you begin:
+[Omniscient](/) connects to Outlook with your Microsoft sign-in and brings in up to a year of email. It fills in the people and companies for you, so there's no data entry. Each person also decides how much of their email the team can see.
 
-> Hi Dev, we're testing a CRM next week and it needs to connect to our Microsoft 365 mailboxes. Could you approve the app when the request comes in? It asks to read and send mail and to read calendars. I'll start with my own mailbox only and send you their security page.
+![Inbox sharing settings in Omniscient, where each person chooses how much of their email the team can see](/assets/blog/product/inbox-sharing.webp "Each person decides what the team can read")
 
-Then check three things with one mailbox before you invite the rest. Does an email from this morning appear on the right person? Does a reply from your phone appear too? And can your colleague see it, or only you?
+What makes it different from the others is that it finds new customers too. You can ask for "operations managers at wineries in Oregon", pick who you want to contact, and the emails go out from your own Outlook address. They stop when someone answers.
 
-**Read more:** [Attio review](/blog/attio-review/), [Pipedrive alternatives](/blog/pipedrive-alternatives/) and [HubSpot pricing](/blog/hubspot-crm-pricing/).
+And if you're on Pro, it writes the notes from your Teams calls.
 
-## Our pick
+Here are some things I like about Omniscient:
 
-If you want to stay inside Outlook, choose Salesflare or Nimble. If your company has an IT team and already pays Microsoft for everything, look at Dynamics 365.
+- Brings in up to a year of Outlook email
+- Finds new customers and emails them from your address
+- Writes notes from Teams calls on Pro
+- Three privacy levels for your inbox
 
-For a small team on Microsoft 365 that also needs new customers, we'd choose [Omniscient](/). Your inbox becomes the customer list, and the next hundred names come from a sentence.
+Here are some cons:
+
+- There's no Outlook sidebar
+- There's no free plan
+- Teams notes are on Pro, at $139
+
+Overall, it's the one I'd choose for a small team that needs more customers. Six people [pay $234 a month](/pricing/) on Email, with 4,500 verified contacts included. If you want to stay in your inbox all day, get Salesflare instead.
+
+```try
+Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-outlook&start=crm
+```
+
+### 2. HubSpot
+
+- **Best for:** Teams with an older or unusual email setup
+- **Pricing:** Free for two users, then from $20 per seat a month
+- **What I like:** It works with almost any version of Outlook
+
+HubSpot connects to Microsoft 365, Exchange on your own server, and other mailboxes through IMAP. There's an Outlook add-in as well, so you can log emails and use templates without leaving your inbox.
+
+Here are some things I like about HubSpot:
+
+- Supports Exchange servers
+- The add-in works right in Outlook
+- Free for two users
+
+Here are some cons:
+
+- It only syncs your main calendar
+- You can connect a Google or Outlook calendar, but not both
+- Sequences need Professional
+
+Overall, if your IT setup is a bit complicated, start here. Six people [pay $120 a month](https://www.hubspot.com/products/sales) on Starter.
+
+### 3. Dynamics 365 Sales
+
+- **Best for:** Bigger companies that use Microsoft for everything
+- **Pricing:** Professional is $65 per user a month, Enterprise is $105
+- **What I like:** Copilot works right inside your email
+
+This is Microsoft's own CRM, so nothing else gets this close to Outlook. Copilot can open, create, and edit records from inside an email. It can also sum up a long thread and draft a reply. It works in Teams too.
+
+But it's built for companies with an IT team. If that's not you, you'll probably spend your first month in the settings.
+
+Here are some things I like about Dynamics 365:
+
+- The deepest Outlook and Teams integration here
+- Copilot can draft emails and update records
+- It's all from one vendor
+
+Here are some cons:
+
+- Setup is a big project
+- Some Copilot features depend on your plan
+- It's one of the more expensive options
+
+Overall, it's great for large Microsoft companies and overkill for a team of six. That'd be [$390 a month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing) on Professional.
+
+### 4. Pipedrive
+
+- **Best for:** Sales teams on Microsoft 365 or Exchange
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
+- **What I like:** You see someone's deals next to their email
+
+Pipedrive syncs with both Microsoft 365 and Exchange. With the Outlook add-in, you can open an email and see that person's deals right beside it. Calendar sync works with Exchange and Outlook too.
+
+Here are some things I like about Pipedrive:
+
+- Works with Exchange
+- The Outlook add-in shows you the deals
+- The pipeline is super easy to use
+
+Here are some cons:
+
+- Lite doesn't have email sync, so you'll need Growth
+- Sending from an alias works with Gmail but not Outlook
+
+Overall, it's my pick if you want a sales pipeline and you're on Exchange. If your team sends from an address like sales@, test that first.
+
+### 5. Salesflare
+
+- **Best for:** Small teams that want a sidebar in Outlook
+- **Pricing:** Starts at $29 per user a month
+- **What I like:** It pulls phone numbers from email signatures
+
+Open an email in Outlook and Salesflare shows you who the person is, where they work, the deal, and who else on your team knows them. New contacts get filled in from their signature.
+
+Here are some things I like about Salesflare:
+
+- One of the best everyday sidebars for Outlook
+- Contacts fill themselves in
+- You can see who on your team knows someone
+
+Here are some cons:
+
+- Follow-ups with several steps need Pro
+- There's no free plan
+
+Overall, if you want to work from your inbox, this is the one to get. Six people [pay $174 a month](https://salesflare.com/pricing).
+
+### 6. Nimble
+
+- **Best for:** Teams that want Outlook support without the setup
+- **Pricing:** $29.90 per user a month
+- **What I like:** It takes Outlook as seriously as Gmail
+
+Nimble works with Microsoft 365 and has its own Outlook add-in. You get a card with someone's background and history next to their email, and you can add a task without leaving it.
+
+Here are some things I like about Nimble:
+
+- Really good Outlook add-in
+- There's only one plan
+- Includes 25,000 contacts
+
+Here are some cons:
+
+- Email campaigns cost extra
+- Web forms do too
+
+Overall, it's a great all-rounder for Outlook users. Six people [pay about $179 a month](https://www.nimble.com/pricing/).
+
+### 7. Less Annoying CRM
+
+- **Best for:** Teams that want something cheap and simple
+- **Pricing:** $15 per user a month
+- **What I like:** The support is great value for the price
+
+Connect your Outlook inbox and calendar, and your emails and meetings go to the right contact. There's no Outlook panel and no AI. For a lot of small businesses, that's totally fine.
+
+Here are some things I like about Less Annoying CRM:
+
+- Low price
+- Free phone and email support
+- Very easy to learn
+
+Here are some cons:
+
+- Nothing shows up inside Outlook
+- There isn't much automation
+
+Overall, it's the simplest way to get your emails out of Outlook and into one shared place. Six people [pay $90 a month](https://www.lessannoyingcrm.com/pricing).
+
+### 8. Nutshell
+
+- **Best for:** Teams that don't have an IT person
+- **Pricing:** Growth is $25 per user a month, Pro is $42
+- **What I like:** They'll help you set it up for free
+
+Nutshell syncs your Office 365 email and calendar, and you can choose if the calendar goes one way or both ways. There's also a browser extension that works with Outlook on the web.
+
+Here are some things I like about Nutshell:
+
+- Free setup help
+- One-way or two-way calendar sync
+- Works with Outlook on the web
+
+Here are some cons:
+
+- Automation starts on Pro
+- The cheapest plan only holds 100 open leads
+
+Overall, if your "IT department" is whoever set up the printer, go with Nutshell. Six people [pay $150 a month](https://www.nutshell.com/pricing) on Growth.
+
+### 9. Attio
+
+- **Best for:** Startups on Microsoft 365
+- **Pricing:** Free for three seats, then Plus is $40 a month with one seat
+- **What I like:** It builds your CRM from past emails and meetings
+
+Attio is one of the nicest CRMs to look at, and it syncs your Outlook email and calendar, including the past. But Microsoft has to be hosting your email. If you have your own Exchange server, it won't work.
+
+Here are some things I like about Attio:
+
+- Free for three people
+- Creates contacts from your history
+- The interface is really modern
+
+Here are some cons:
+
+- No support for your own Exchange server
+- Shared inboxes on Microsoft 365 don't sync
+
+Overall, it's great if you don't use a shared inbox. Extra seats are $35, so six people [pay $215 a month](https://attio.com/pricing) on Plus.
+
+### 10. folk
+
+- **Best for:** People who sell through relationships
+- **Pricing:** Standard is $24 per user a month, Premium is $48
+- **What I like:** It also brings in LinkedIn and WhatsApp
+
+folk connects your Outlook email and meetings and shows them on each contact. It works best when your job is staying in touch with people, like buyers or distributors, and not closing a ton of deals every month.
+
+Here are some things I like about folk:
+
+- Email and meetings are on each contact
+- LinkedIn and WhatsApp are in there too
+- Groups make it easy to stay in touch
+
+Here are some cons:
+
+- You need Premium for deals
+- There's no Outlook sidebar
+
+Overall, it's a great network CRM. Six people [pay $288 a month](https://www.folk.app/pricing) on Premium.
+
+### 11. Freshsales
+
+- **Best for:** Outlook teams on a tight budget
+- **Pricing:** Starts at $9 per user a month
+- **What I like:** You get a phone and chat for the price of a sandwich
+
+Freshsales has an Outlook add-on, along with its own phone and chat. And it's the cheapest option on this list for a whole team.
+
+Here are some things I like about Freshsales:
+
+- Very low starting price
+- Phone and chat are built in
+- Has an Outlook add-on
+
+Here are some cons:
+
+- Sequences need Pro, at $39
+- Forecasting insights are on Enterprise
+
+Overall, you can't really argue with the price. Six people [pay $54 a month](https://www.freshworks.com/crm/pricing/).
+
+## How much does a CRM for Outlook cost?
+
+Here's what a team of six would pay each month, billed yearly:
+
+![Monthly price for six Outlook users: Freshsales $54, Less Annoying CRM $90, HubSpot Starter $120, Nutshell $150, Salesflare $174, Nimble $179, Attio Plus $215, Omniscient Email $234, folk Premium $288, Dynamics 365 $390](/assets/blog/best-crm-for-outlook/six-people.svg)
+
+## How to connect a CRM to Outlook
+
+Here's something that catches a lot of people. You start a trial, click "Connect", and Microsoft says **"Need admin approval"**. And now you're stuck.
+
+So message your admin before you start. You can copy this:
+
+> Hi Dev, we're testing a CRM next week and it needs to connect to our Microsoft 365 mailboxes. Could you approve the app when the request comes in? It asks to read and send mail and to read calendars. I'll start with only my own mailbox and send you their security page.
+
+Then connect one mailbox and check three things. Did an email from this morning land on the right person? Does a reply from your phone show up too? And can your coworker see it, or just you?
+
+If all of that works, you can invite everyone else.
+
+## Which CRM is best for Outlook?
+
+If you want to stay inside Outlook, go with Salesflare or Nimble. If your company runs on Microsoft and has an IT team, look at Dynamics 365. And if you're on your own Exchange server, go with HubSpot or Pipedrive.
+
+If you're a small team on Microsoft 365 and you need more customers, try [Omniscient](/). It takes care of your inbox and your next batch of leads.
+
+Here are a few more posts you might like:
+
+- [Attio review](/blog/attio-review/)
+- [Pipedrive alternatives](/blog/pipedrive-alternatives/)
+- [HubSpot pricing](/blog/hubspot-crm-pricing/)
 
 ```faq
 Q: Does Outlook have a built-in CRM?
@@ -196,11 +347,11 @@ A: No. Outlook has contacts, categories and tasks, but no pipeline or shared his
 Q: What is the best free CRM for Outlook?
 A: HubSpot is free for two users and works with Microsoft 365 and Exchange. Attio is free for three people if Microsoft hosts your email.
 Q: Can I use Outlook as a CRM?
-A: For a short list, yes: use categories for stages and flags for follow-ups. It stops working when a second person needs to see the same customer.
+A: If your list is short, yes. You can use categories for stages and flags for follow-ups. It stops working once a second person needs to see the same customer.
 Q: Which CRMs work with an on-premise Exchange server?
-A: HubSpot and Pipedrive both document support for Exchange. Attio doesn't support it. For other CRMs, ask before you start a trial.
+A: HubSpot and Pipedrive both document support for Exchange. Attio doesn't support it. For any other CRM, ask before you start a trial.
 ```
 
 ```cta
-Turn a year of Outlook email into a customer list. Try Omniscient free for 14 days.
+Turn your Outlook inbox into a customer list. Try Omniscient free for 14 days.
 ```

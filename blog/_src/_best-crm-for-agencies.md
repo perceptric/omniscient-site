@@ -6,77 +6,90 @@ meta_description: "11 CRMs for agencies that live on pitches, projects and retai
 type: best-of
 topic: crm
 updated: 2026-12-27
-summary: "11 CRMs for agencies, judged on the three things that keep the lights on: referrals, pitches and renewals."
+summary: "The 11 best CRMs for agencies, what each one is best for and what three sellers would pay."
 ---
 
 # 11 Best CRMs for Agencies in 2027
 
-Agencies sell in waves. In March everyone is busy with client work, so nobody looks for new business. In June three projects end in the same week, and suddenly the founder is writing to everyone they've met since 2019.
+If you run an agency, you already know how this goes. You're slammed with client work for three months, so nobody looks for new business. Then a few projects end at the same time and suddenly you're messaging everyone you've ever met.
 
-A CRM won't stop projects ending. It can tell you in April that June looks empty, and give you a list of people to call who already like you.
+A good CRM can't stop projects from ending. But it can show you that June looks empty while it's still April, and give you a list of people to reach out to.
 
-That's the test we used for these 11. In the example below, a branding studio has eight people. Three of them sell: the founder and two account leads. They have 12 clients, half on a monthly retainer, and most new work comes through someone they know. We make Omniscient, so read our own entry with that in mind.
+The tricky part is that most CRMs weren't built for agencies. They're made for software companies where a lead comes in, a deal closes, and you move on. Agencies have retainers, repeat clients, and referrals.
 
-## Quick match
+So in this post, I'm going over the 11 best CRMs for agencies. I'll cover what each one is best for, what it's missing, and what you'd pay if three people on your team do the selling.
 
-| If this sounds like you | Start with |
-|---|---|
-| "Our network has dried up and we need new clients" | Omniscient |
-| "All our work comes from introductions" | folk |
-| "Every client relationship is a bit different" | Attio |
-| "We already run HubSpot for clients" | HubSpot |
-| "A sale turns into a project" | monday CRM or Capsule |
-| "We live in Gmail" | Copper or Streak |
-| "We pitch a lot and lose track" | Pipedrive |
-| "We forget to log everything" | Salesflare |
-| "We want one simple plan" | Nimble |
+We make Omniscient, so yes, it's on the list. Keep that in mind when you read that section.
 
-## What makes an agency CRM different?
+## What to look for in an agency CRM
 
-Most CRMs were built for software companies: a lead arrives, a deal closes, next. An agency's best customer is one it already has, and the second best is a former client who changed jobs.
+Here's what I'd look at if I were picking a CRM for an agency:
 
-```graphic
-kind: cards
-# Three lists every agency should be able to open
-clock | Ending soon | Projects and retainers that finish in the next 90 days, with a next step for each
-mail | Gone quiet | Past clients and warm contacts nobody has written to since spring
-doc | Out for a decision | Every pitch you've sent, who decides and when they said they would
+- **Client history:** When an account lead goes on leave, someone else should be able to jump in and see everything.
+- **Renewals:** You want to see which projects and retainers end in the next 90 days.
+- **Staying in touch:** Past clients are your best source of work. The CRM should make it easy to see who you haven't talked to in a while.
+- **Pitches:** You need to know which ones are out, who decides, and when.
+- **Seats:** Your designers and writers may only want to look up a client. Check whether they need a paid seat for that.
+- **New clients:** If referrals dry up, it helps to have a tool that can find people for you.
+
+Alright, let's get into the list.
+
+## 11 best CRMs for agencies in 2027
+
+Here are the best agency CRMs right now:
+
+```tools
+Tool | Domain | Best for | Starting price | Free seats for people who only look?
+Omniscient | tryomniscient.com | Finding new clients | [$39/seat/month](/pricing/) | No
+folk | folk.app | Referrals and relationships | [$24/user/month](https://www.folk.app/pricing) | No
+Attio | attio.com | Unusual mixes of work | [$0 for 3 seats](https://attio.com/pricing) | No
+HubSpot | hubspot.com | Agencies that set up HubSpot for clients | [$0 for 2 users](https://www.hubspot.com/products/sales) | Yes, on paid plans
+monday CRM | monday.com | Turning sales into projects | [$12/seat/month](https://mondaycrm.ai/pricing) | Yes
+Capsule | capsulecrm.com | Sales, projects and invoices | [$0 for 2 users](https://capsulecrm.com/pricing/) | No
+Copper | copper.com | Google Workspace | [$23/seat/month](https://www.copper.com/pricing) | No
+Pipedrive | pipedrive.com | Tracking pitches | [See Pipedrive](https://www.pipedrive.com/en/pricing) | No
+Salesflare | salesflare.com | No data entry | [$29/user/month](https://salesflare.com/pricing) | No
+Streak | streak.com | Working inside Gmail | [$49/user/month](https://www.streak.com/pricing) | No
+Nimble | nimble.com | One simple plan | [$29.90/user/month](https://www.nimble.com/pricing/) | No
 ```
-
-If a CRM can show you those three without a consultant, it's good enough for most agencies. Watch out for one more thing: does everyone need a paid seat? Designers and writers want to look up a client's address, not manage deals.
-
-## The 11 best CRMs for agencies
 
 ### 1. Omniscient
 
-**Best for:** agencies that want new clients without hiring a salesperson
+- **Best for:** Agencies that want new clients without hiring a salesperson
+- **Pricing:** Starts at $39 per seat a month, billed yearly
+- **What I like:** It looks for clients while you're busy with the ones you have
 
-[Omniscient](/for/agencies/) helps with the part agencies do last, which is looking for work. Describe a good client, such as "marketing directors at outdoor brands with 50 to 300 people", and Otto, its agent, brings back a list. You choose 20, and it drafts a short email to each, sent from your own address.
+[Omniscient](/for/agencies/) is an agentic CRM with a built-in AI agent called Otto. You describe your ideal client, like "marketing directors at outdoor brands with 50 to 300 people", and Otto finds them. Pick the ones you like and it drafts a short email to each one, sent from your own address.
 
-It also keeps the history. Emails with clients are saved, and on Pro your calls become notes, so an account lead who goes on leave doesn't take six months of context with them:
+It also keeps track of your current clients. Emails get saved for you, and on Pro, your calls turn into notes. So if someone on your team goes on leave, all of that history is still there.
 
-![A company record in Omniscient with its people, deals, emails and recent activity in one view](/assets/blog/product/company-record.webp "What a colleague sees when they take over a client")
+![A company record in Omniscient with its people, deals, emails and recent activity in one view](/assets/blog/product/company-record.webp "Everything about a client on one page")
 
-For the studio, the three people who sell need seats. Anyone else who wants to look inside needs one too, and all eight on Email would be $312 a month.
-
-It isn't a project tool. You'll still plan the work somewhere else and send invoices from your accounting software.
-
-**Pros:**
+Here are some things I like about Omniscient:
 
 - [Finds companies like your best clients](/product/find-leads/)
-- [Keeps every email on the client](/product/email-sync/), and call notes on Pro
-- 750 verified contacts a seat each month, included
+- [Saves every email with a client](/product/email-sync/), plus call notes on Pro
+- Includes 750 verified contacts per seat each month
+- Emails go out from your own address
 
-**Cons:**
+Here are some cons:
 
-- No project boards, time tracking or invoices
-- No free plan
-- No free seats for people who only look
+- There are no project boards, time tracking, or invoices
+- There's no free plan
+- Anyone who wants to look inside needs a paid seat
 - Role permissions need Enterprise
 
-**Pricing:** [Email $39 a seat, Multichannel $79 with LinkedIn, Pro $139 with call notes](/pricing/).
+Overall, if you know referrals won't be enough this year, this is the one I'd try. You'll still need a separate tool to manage the actual projects.
 
-**The studio pays:** $117 a month for three Email seats, or $417 on Pro.
+#### Omniscient pricing
+
+Here are [Omniscient's plans](/pricing/):
+
+- **Email:** $39 per seat a month
+- **Multichannel:** $79 per seat a month, with LinkedIn
+- **Pro:** $139 per seat a month, with call notes
+
+Three people pay $117 a month on Email, or $417 on Pro. If you want your whole team of eight in there, that's $312 a month on Email.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-agencies&start=crm
@@ -84,277 +97,272 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 2. folk
 
-**Best for:** agencies that win through people
+- **Best for:** Agencies that get most of their work through people they know
+- **Pricing:** Standard is $24 per user a month, Premium is $48
+- **What I like:** You can group people however you want
 
-folk feels like a shared address book that remembers. You keep groups such as "past clients", "journalists" and "people to have coffee with", and write to a group with each name filled in. LinkedIn contacts come in with a click.
+folk feels like a shared address book, but a really good one. You can make groups like "past clients", "journalists", or "people to grab coffee with", then write to a whole group with everyone's name filled in. You can add people from LinkedIn in one click.
 
-**Pros:**
+Here are some things I like about folk:
 
-- Groups match how agencies think
-- WhatsApp and email in one history
-- Pleasant enough that designers won't complain
+- Groups are a great fit for how agencies work
+- WhatsApp and email are in the same history
+- It's nice enough to look at that your designers won't complain
 
-**Cons:**
+Here are some cons:
 
-- Pitches as deals need Premium
-- Standard shows the last 30 interactions
-- Every user pays
+- You need Premium to track pitches as deals
+- Standard only shows the last 30 interactions
+- Everyone who uses it needs a paid seat
 
-**Pricing:** [Standard $24 a user, Premium $48](https://www.folk.app/pricing).
-
-**The studio pays:** $144 a month for three on Premium.
+Overall, if your agency runs on intros, go with folk. Three people [pay $144 a month](https://www.folk.app/pricing) on Premium.
 
 ### 3. Attio
 
-**Best for:** agencies with an unusual mix of work
+- **Best for:** Agencies with retainers, projects, and everything in between
+- **Pricing:** Free for three seats, then Plus is $40 a month with one seat
+- **What I like:** Each type of work can have its own list and stages
 
-Retainers, one-off projects, a workshop here, a revenue share there. In Attio you can give each its own list with its own stages. Contacts and companies arrive from your inbox, so you start with your real network.
+Not every agency sells the same way. You might have retainers, one-off projects, a workshop here and there, and some weird revenue share deal. Attio lets you set up a list for each one.
 
-**Pros:**
+It also creates your contacts and companies from your inbox, so you're not starting from an empty screen.
+
+Here are some things I like about Attio:
 
 - Free for three people
-- Fills in client details by itself
-- Lists for anything, including suppliers
+- Fills in client details for you
+- You can use lists for anything, including suppliers
 
-**Cons:**
+Here are some cons:
 
-- On the free plan, colleagues see subject lines, not emails
+- On the free plan, your team can see subject lines but not the emails
 - Custom objects start on Pro
-- Someone has to design it, and agencies love to redesign things
+- Someone has to design the setup, and agencies love to redesign things
 
-**Pricing:** [Free for 3 seats, Plus $40 with one seat](https://attio.com/pricing), then $35 a seat.
-
-**The studio pays:** $0, or $110 a month for three on Plus.
+Overall, it's my favorite free option for a small agency. If you need to share emails, three people [pay $110 a month](https://attio.com/pricing) on Plus.
 
 ### 4. HubSpot
 
-**Best for:** agencies that set up HubSpot for clients
+- **Best for:** Agencies that already set up HubSpot for clients
+- **Pricing:** Free for two users, then Starter from $20 per seat a month
+- **What I like:** Your whole team can look for free on paid plans
 
-If your clients use HubSpot, using it yourself keeps you sharp. It also handles your own newsletter, forms and case study downloads. View-only seats are free on paid plans, so the whole studio can look.
+If your clients are on HubSpot, it makes sense to use it yourself. You'll get better at it, and it can run your own newsletter, forms, and case study downloads too.
 
-**Pros:**
+Here are some things I like about HubSpot:
 
-- You'll know it better than your clients do
-- Newsletter and contacts together
-- Free view-only seats on paid plans
+- You learn the tool your clients use
+- Your newsletter and contacts are together
+- View-only seats are free on paid plans
 
-**Cons:**
+Here are some cons:
 
 - Sequences need Professional
-- $1,500 setup fee on Professional
-- Easy to spend a week on settings
+- Professional has a $1,500 setup fee
+- You can lose a week in the settings
 
-**Pricing:** [Free for two users, Starter from $20 a seat](https://www.hubspot.com/products/sales).
-
-**The studio pays:** $60 a month for three on Starter.
+Overall, it's an easy choice for marketing agencies. Three people [pay $60 a month](https://www.hubspot.com/products/sales) on Starter.
 
 ### 5. monday CRM
 
-**Best for:** agencies where the sale becomes a project
+- **Best for:** Agencies where every sale turns into a project
+- **Pricing:** Standard is $17 per seat a month, Pro is $28
+- **What I like:** You can see which projects are about to end
 
-A pitch is won, and the brief, the deadlines and the people appear on a project board. Since clients and projects are in the same place, you can also see which project is about to end. That's the June problem, on a screen.
+You win a pitch, and the brief, the deadlines, and the people are on a project board. Since your clients and projects are in the same place, you can also see what's wrapping up soon. That's huge for an agency.
 
-**Pros:**
+Here are some things I like about monday CRM:
 
-- Sales and projects together
-- Free viewers
+- Sales and projects live together
+- Free viewers for the rest of your team
 - Unlimited pipelines
 
-**Cons:**
+Here are some cons:
 
-- Three seats minimum
-- Basic holds only 1,000 contacts and deals
-- Without rules, boards multiply
+- You need at least three seats
+- Basic only holds 1,000 contacts and deals
+- Without some rules, you'll end up with way too many boards
 
-**Pricing:** [Standard $17 a seat, Pro $28](https://mondaycrm.ai/pricing).
-
-**The studio pays:** $51 a month for three on Standard.
+Overall, it's the best pick if you want one tool for sales and delivery. Three people [pay $51 a month](https://mondaycrm.ai/pricing) on Standard.
 
 ### 6. Capsule
 
-**Best for:** small studios that want sales, projects and invoices to meet
+- **Best for:** Small studios that want sales, projects, and accounting connected
+- **Pricing:** Free for two users, then Starter is $18 per user a month
+- **What I like:** It connects to Xero and QuickBooks
 
-Capsule is quieter than monday. It has a pipeline and project boards, and it connects to Xero and QuickBooks, so you can see whether a client has paid before you agree to "one small extra change".
+Capsule is a calmer version of what monday does. You get a pipeline and project boards, and you can check whether a client has paid before you agree to "one small extra change".
 
-**Pros:**
+Here are some things I like about Capsule:
 
-- Accounting connections agencies use
+- Works with the accounting tools agencies already use
 - Project boards on Growth
-- Calm to look at
+- It's really easy on the eyes
 
-**Cons:**
+Here are some cons:
 
-- Automatic email logging starts on Growth
-- No help finding clients
-- 250 contacts on the free plan
+- Automatic email logging starts on Growth, at $36
+- The free plan stops at 250 contacts
+- It won't help you find clients
 
-**Pricing:** [Free for two, Starter $18 a user, Growth $36](https://capsulecrm.com/pricing/).
-
-**The studio pays:** $108 a month for three on Growth.
+Overall, it's a lovely tool for a small studio. Three people [pay $108 a month](https://capsulecrm.com/pricing/) on Growth.
 
 ### 7. Copper
 
-**Best for:** agencies on Google Workspace
+- **Best for:** Agencies on Google Workspace
+- **Pricing:** Basic is $23 per seat a month, Professional is $59
+- **What I like:** Your client's details are right next to their email
 
-Copper sits beside your Gmail. The client writes, and their projects and notes are next to the email. For people who refuse to open another tab, that's the difference between using a CRM and not.
+If you can't get your team to open another tab, try Copper. It sits next to your Gmail, so when a client writes, you see their projects and notes beside the email.
 
-**Pros:**
+Here are some things I like about Copper:
 
 - Feels like part of Google
-- Handles tasks well on every plan
-- LinkedIn contacts in one click
+- Good task management on every plan
+- Add LinkedIn contacts in one click
 
-**Cons:**
+Here are some cons:
 
-- Won and lost pitches need Professional
+- You need Professional to mark a pitch as won or lost
 - Email series need Business, at $99
-- Nothing for Outlook
+- It doesn't work with Outlook
 
-**Pricing:** [Basic $23 a seat, Professional $59](https://www.copper.com/pricing).
-
-**The studio pays:** $177 a month for three on Professional.
+Overall, it's great for Google teams, but it's not cheap. Three people [pay $177 a month](https://www.copper.com/pricing) on Professional.
 
 ### 8. Pipedrive
 
-**Best for:** agencies that pitch every week
+- **Best for:** Agencies that pitch all the time
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
+- **What I like:** You can see which pitches have gone quiet
 
-If you send ten proposals a month, you need to know which three to chase. Pipedrive shows exactly that and little else. It's good for the pitch and less useful for the years after it.
+If you send ten proposals a month, you need to know which ones to chase. Pipedrive puts them all on a board, and you can have cards turn red when they've been sitting too long.
 
-**Pros:**
+Here are some things I like about Pipedrive:
 
-- Pitches on a clear board
-- Pitches that sit too long can turn red
-- 14-day trial, no card
+- All of your pitches on one clear board
+- Easy for anyone to learn
+- 14-day trial with no card
 
-**Cons:**
+Here are some cons:
 
 - Email sync needs Growth
-- Weak on long client relationships
-- Every user needs a seat
+- It's not as good for long client relationships
+- Every user needs a paid seat
 
-**Pricing:** Its page blocks automated readers, so [check it here](https://www.pipedrive.com/en/pricing).
+Overall, it's great for winning the work and less useful for the years after that.
 
 ### 9. Salesflare
 
-**Best for:** agencies with no patience for data entry
+- **Best for:** Agencies that never log anything
+- **Pricing:** Growth is $29 per user a month, Pro is $49
+- **What I like:** It shows who on your team knows someone at a company
 
-Salesflare builds the client record from emails, meetings and signatures. It also shows who in your team knows someone at a company, which is handy when a dream client appears.
+Salesflare builds each client record from your emails, meetings, and signatures. And when a dream client comes along, you can check whether someone on your team already knows a person there.
 
-**Pros:**
+Here are some things I like about Salesflare:
 
-- Keeps itself current
-- Works in Gmail, Outlook and LinkedIn
+- Keeps itself up to date
+- Works in Gmail, Outlook, and LinkedIn
 - 30-day trial
 
-**Cons:**
+Here are some cons:
 
-- Follow-up with several steps needs Pro
-- No project side
-- No free plan
+- Follow-ups with several steps need Pro
+- There's nothing for managing projects
+- There's no free plan
 
-**Pricing:** [Growth $29 a user, Pro $49](https://salesflare.com/pricing).
-
-**The studio pays:** $87 a month for three on Growth.
+Overall, if you hate admin, this one's for you. Three people [pay $87 a month](https://salesflare.com/pricing) on Growth.
 
 ### 10. Streak
 
-**Best for:** tiny agencies that never leave Gmail
+- **Best for:** Tiny agencies that never leave Gmail
+- **Pricing:** Pro is $49 per user a month, Pro+ is $69
+- **What I like:** You can have a pipeline for anything
 
-Streak turns the inbox into a spreadsheet of pitches, partners or press. It's flexible, and you can have a pipeline for almost anything. Everyone on the team has to be on the same plan, so check who really needs it.
+Streak adds pipelines to your inbox. They kind of look like spreadsheets, and you can use them for pitches, partners, press, or whatever else you're tracking.
 
-**Pros:**
+Here are some things I like about Streak:
 
-- Nothing new to open
+- There's nothing new to open
 - Unlimited pipelines on paid plans
-- Setup help included
+- They'll help you set it up
 
-**Cons:**
+Here are some cons:
 
-- The free plan has no pipelines
-- No price for people who only look
+- The free plan doesn't have pipelines
+- Everyone has to be on the same plan
 - Automations start on Pro+
 
-**Pricing:** [Pro $49 a user, Pro+ $69](https://www.streak.com/pricing).
-
-**The studio pays:** $147 a month for three on Pro.
+Overall, it's a really nice way to work if there are only a few of you. Three people [pay $147 a month](https://www.streak.com/pricing) on Pro.
 
 ### 11. Nimble
 
-**Best for:** agencies on Microsoft 365 that want one plan
+- **Best for:** Agencies on Microsoft 365
+- **Pricing:** $29.90 per user a month
+- **What I like:** There's only one plan
 
-Nimble has a single plan, and it connects to both Microsoft 365 and Google. It builds profiles from email and the web, and you can see a contact without leaving Outlook. Email campaigns to a list cost a little more.
+Nimble works with both Microsoft 365 and Google. It builds contact profiles from email and the web, and you can see them without leaving Outlook.
 
-**Pros:**
+Here are some things I like about Nimble:
 
 - One price with most things included
-- Equally at home in Outlook and Gmail
+- Works well in Outlook and Gmail
 - 25,000 contacts
 
-**Cons:**
+Here are some cons:
 
-- Email marketing is an add-on
-- Web forms are an add-on too
-- Looks a little older than folk or Attio
+- Email marketing costs extra
+- Web forms cost extra too
+- It looks a bit older than folk or Attio
 
-**Pricing:** [$29.90 a user](https://www.nimble.com/pricing/).
+Overall, it's a good pick if your agency isn't on Google. Three people [pay about $90 a month](https://www.nimble.com/pricing/).
 
-**The studio pays:** about $90 a month for three.
+## How much does an agency CRM cost?
 
-## Agency CRMs compared
-
-Three people sell and eight want access. Here's the bill for the three who sell:
+Here's the monthly bill for three people who sell, billed yearly:
 
 ![Monthly bill for three sellers at an agency: monday CRM $51, HubSpot Starter $60, Salesflare $87, Nimble $90, Capsule $108, Attio Plus $110, Omniscient Email $117, folk $144, Streak $147, Copper $177](/assets/blog/best-crm-for-agencies/studio.svg)
 
-```tools
-Tool | Domain | Agency strength | Starting price | Can the creative team look for free?
-Omniscient | tryomniscient.com | Finds clients | [$39/seat/month](/pricing/) | No
-folk | folk.app | Keeps a network warm | [$24/user/month](https://www.folk.app/pricing) | No
-Attio | attio.com | Fits odd deals | [$0 for 3 seats](https://attio.com/pricing) | No
-HubSpot | hubspot.com | Your clients use it | [$0 for 2 users](https://www.hubspot.com/products/sales) | Yes, on paid plans
-monday CRM | monday.com | Sales to project | [$12/seat/month](https://mondaycrm.ai/pricing) | Yes
-Capsule | capsulecrm.com | Ties to accounting | [$0 for 2 users](https://capsulecrm.com/pricing/) | No
-Copper | copper.com | Lives in Gmail | [$23/seat/month](https://www.copper.com/pricing) | No
-Pipedrive | pipedrive.com | Chases proposals | [See Pipedrive](https://www.pipedrive.com/en/pricing) | No
-Salesflare | salesflare.com | Writes itself | [$29/user/month](https://salesflare.com/pricing) | No
-Streak | streak.com | Pipelines in Gmail | [$49/user/month](https://www.streak.com/pricing) | No
-Nimble | nimble.com | One plan | [$29.90/user/month](https://www.nimble.com/pricing/) | No
-```
+If your creative team needs to look things up, monday CRM and HubSpot's paid plans are the only two here with free seats for that.
 
-## A ten-minute habit for a full summer
+## How to keep new clients coming in
 
-The CRM matters less than what you do with it on Friday. Try this for two months:
+Honestly, what you do with the CRM matters more than which one you pick. Try doing this every Friday:
 
-1. **Open "ending soon".** For each project, write one idea for what comes next. Send it before the last invoice, while they're happy.
-2. **Write to one past client.** No pitch. "Saw the new packaging, looks great" is enough.
-3. **Chase one proposal.** Ask what would make it an easy yes, and listen.
-4. **Add two dream clients.** Two a week is a hundred a year.
+1. **Check what's ending soon.** For each project, send the client one idea for what comes next.
+2. **Message one past client.** Don't pitch anything. Just say hi.
+3. **Chase one proposal.** Ask what would make it an easy yes.
+4. **Add two dream clients.** Do that every week and you'll have about a hundred in a year.
 
-An email to a past client can be very short:
+Your message to a past client can be super short. Something like this:
 
-> Hi Maya, I walked past the new store on Pearl Street yesterday. The window works even better than on the drawings. How's the first month going?
+> Hi Maya, I walked past the new store on Pearl Street yesterday. The window looks even better than the drawings. How's the first month going?
 
-You'll get a reply more often than you think, and sometimes there's a project in it.
+You'll be surprised how often that turns into a project.
 
-**Read more:** [folk CRM review](/blog/folk-crm-review/), [Copper CRM review](/blog/copper-crm-review/) and [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/).
+## Which agency CRM is right for you?
 
-## Our pick
+If your work comes from referrals, go with folk. If you want sales and projects in one place, go with monday CRM. And if you want something free, start with Attio.
 
-If your work comes through people you know, choose folk. If sales and delivery need to share a screen, choose monday CRM.
+If you need new clients and nobody has time to look for them, try [Omniscient](/for/agencies/). It'll do the looking for you.
 
-If you know the network alone won't fill the summer, try [Omniscient](/for/agencies/). It looks for clients while you're busy with the ones you have, which is exactly when nobody else will.
+You might also like these posts:
+
+- [folk CRM review](/blog/folk-crm-review/)
+- [Copper CRM review](/blog/copper-crm-review/)
+- [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/)
 
 ```faq
 Q: What is the best CRM for an agency?
-A: We recommend Omniscient for agencies that need new clients, folk for agencies that live on introductions and monday CRM for agencies that want sales and projects together.
+A: I'd go with Omniscient if you need new clients, folk if you get most of your work through introductions and monday CRM if you want sales and projects together.
 Q: Do agencies need a CRM or a project management tool?
-A: Most need both. The CRM holds people, pitches and renewals, and the project tool holds the work. monday CRM and Capsule cover both in a simple way.
+A: Most need both. The CRM is for people, pitches and renewals, and the project tool is for the work itself. monday CRM and Capsule cover both in a simple way.
 Q: How should an agency track retainers?
-A: Give each retainer an end date and a renewal deal that opens 90 days before it. Then the conversation starts while there's still time to change something.
+A: Give each retainer an end date and open a renewal deal 90 days before it. That way you start the conversation while there's still time to change something.
 Q: How much does an agency CRM cost?
-A: For three people who sell, between $51 and $177 a month on the plans we compared. Check whether designers and project managers need a paid seat as well.
+A: For three people who sell, between $51 and $177 a month on the plans we compared. Also check whether your designers and project managers will need a paid seat.
 ```
 
 ```cta
-Fill June while you're busy in March. Find your next clients in Omniscient, free for 14 days.
+Find your next clients in Omniscient. Try it free for 14 days.
 ```

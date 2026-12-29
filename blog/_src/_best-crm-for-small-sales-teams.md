@@ -6,79 +6,95 @@ meta_description: "11 CRMs for sales teams of 3 to 10 people. See what automated
 type: best-of
 topic: crm
 updated: 2026-12-27
-summary: "11 CRMs for teams of 3 to 10 sellers, compared on the bill for five people with automated follow-up switched on."
+summary: "The 11 best CRMs for teams of 3 to 10 sellers, and what automated follow-up costs for five people."
 ---
 
 # 11 Best CRMs for Small Sales Teams in 2027
 
-If you want to know whether a small sales team has the right CRM, sit in on the Monday meeting.
+Picking a CRM for a small sales team is weirdly hard.
 
-In a bad one, five people take turns reading out their deals while the manager types. Someone says "they're still interested" about a customer who went quiet in October. In a good one, everyone has already seen the list, and the half hour goes to the three deals that need help.
+Most of them are either built for one person or for a company with 50 reps. If you have somewhere between 3 and 10 sellers, you're stuck in the middle. You need more than a contact list, but you don't need territories and approval chains.
 
-This guide is for teams of about 3 to 10 sellers, where the manager still has customers too. In the example below, that's a team of five selling safety training to factories. They run about 30 demos a week and they want follow-up emails to go out without anyone remembering.
+And then there's the pricing. You see a low number on the homepage, but the plan with automated follow-up is two levels up and costs five times as much.
 
-That last wish decides the price. Most CRMs show you a low number and put automated follow-up two plans higher. So the prices we compare are for five people with follow-up switched on. We make Omniscient, the first tool here, so you know where we stand.
+So for this list, I looked at what each CRM costs for five sellers with automated follow-up turned on. That's the feature most small teams end up needing, and it's where the prices really start to change.
 
-## Quick match
+One thing to know before we start. Omniscient is our product, and it's the first one on the list. It's not the right pick for every team, and I'll tell you when I'd go with something else.
 
-| If this sounds like you | Start with |
-|---|---|
-| "We need more people to sell to, and less admin" | Omniscient |
-| "I want to see every deal on one screen" | Pipedrive |
-| "We're on the phone all day" | Close |
-| "Marketing sends us the leads" | HubSpot |
-| "Our process isn't like anyone else's" | Attio |
-| "We sell on LinkedIn and WhatsApp" | folk |
-| "Nobody will ever update it" | Salesflare |
-| "We'd like help moving our data" | Nutshell |
-| "Sales hands over to a delivery team" | monday CRM |
-| "We need a low price and a phone" | Freshsales |
-| "The board wants Salesforce" | Salesforce |
+## What does a small sales team need from a CRM?
 
-## What does a small sales team need?
+You can ignore most of the features on those giant comparison pages. For a team of 3 to 10, I'd look for these:
 
-A solo seller needs a memory. A team of 50 needs rules. A team of five needs something in between, and it comes down to four things:
+- **Clear owners:** Everyone should know who owns each account, so two reps don't email the same person.
+- **Automated follow-up:** People get busy, go on vacation, and forget. Your follow-ups shouldn't.
+- **A simple forecast:** You want to know what's closing this month and why.
+- **Shared history:** A new hire should be able to open an account and see what's happened without asking around.
+- **Fair pricing:** Check the plan with sequences on it, not the starting price.
 
-- **One answer to "whose is this?"** Two reps emailing the same factory looks bad and costs you the deal.
-- **Follow-up that happens anyway.** People get sick, go on holiday and have busy weeks.
-- **A forecast you can say out loud.** A number with reasons behind it, not a feeling.
-- **A new hire who can sell in week two.** They should be able to read what happened with an account without asking.
+Basically, you want one screen that the whole team can look at. Here's what that looks like in Omniscient, with the owner and amount on each deal:
 
-In practice, it's one screen that the whole team can read. This is a pipeline in Omniscient, with the owner and the amount on each deal:
+![A pipeline board in Omniscient with deals in columns by stage, each with its amount and owner](/assets/blog/product/pipeline-board.webp "Every deal, with its owner and amount")
 
-![A pipeline board in Omniscient with deals in columns by stage, each with its amount and owner](/assets/blog/product/pipeline-board.webp "One screen that answers 'whose is this?'")
+Okay, let's go over the list.
 
-Notice what's missing: approval chains, territories and 40 required fields. You can add those when you have a reason.
+## 11 best CRMs for small sales teams in 2027
 
-## The 11 best CRMs for small sales teams
+Here are the best CRMs for small sales teams, with the first plan that includes automated follow-up:
+
+```tools
+Tool | Domain | Best for | First plan with follow-up | Five sellers pay
+Omniscient | tryomniscient.com | Finding leads and closing them in one tool | [Email, $39](/pricing/) | $195
+Pipedrive | pipedrive.com | Running your team from a board | [Growth](https://www.pipedrive.com/en/pricing) | Check Growth
+Close | close.com | Phone sales | [Growth, $99](https://www.close.com/pricing) | $495 plus calls
+HubSpot | hubspot.com | Website leads | [Professional, $100](https://www.hubspot.com/products/sales) | $500
+Attio | attio.com | Custom sales processes | [Pro, $100 with 1 seat](https://attio.com/pricing) | $416
+folk | folk.app | Selling through relationships | [Premium, $48](https://www.folk.app/pricing) | $240
+Salesflare | salesflare.com | Teams that hate data entry | [Pro, $49](https://salesflare.com/pricing) | $245
+Nutshell | nutshell.com | Moving from another CRM | [Pro, $42](https://www.nutshell.com/pricing) | $210
+monday CRM | monday.com | Handing sales over to a delivery team | [Pro, $28](https://mondaycrm.ai/pricing) | $140
+Freshsales | freshsales.io | Phone and email on a budget | [Pro, $39](https://www.freshworks.com/crm/pricing/) | $195
+Salesforce | salesforce.com | Teams that will grow a lot | [Ask Salesforce](https://www.salesforce.com/sales/pricing/) | $500 on Pro Suite
+```
 
 ### 1. Omniscient
 
-**Best for:** B2B teams that want one tool from first email to signed deal
+- **Best for:** B2B teams that have to find their own customers
+- **Pricing:** Starts at $39 per seat a month, billed yearly
+- **What I like:** Follow-up sequences are on the first plan
 
-[Omniscient](/) is an agentic CRM for the whole sales motion. For the training company, that starts with a sentence such as "safety managers at food factories in Ohio". Otto, its agent, brings back people with work emails. The rep picks some, and a sequence goes out from the rep's own mailbox. It stops when someone replies.
+[Omniscient](/) is an agentic CRM that covers the whole sales process. You can type something like "safety managers at food factories in Ohio" and Otto, the AI agent, comes back with a list of people and their work emails. Your rep picks some, and a sequence goes out from their own mailbox. It stops when someone replies.
 
-Then the demos start, and this is where Mondays change. On Pro, Otto reads the call, suggests the next step and the new close date, and shows the customer's words behind each suggestion. The manager can ask "which deals went quiet this week?" and get names, not a filter to build:
+On Pro, Otto also goes through your sales calls and suggests the next step and close date, with the customer's own words behind each one.
 
-![Otto answering a question about this week's deals with a list of deals and the reason each one needs attention](/assets/blog/product/otto-deals-this-week.webp "The Monday meeting, answered before Monday")
+The part I'd use the most as a manager is the chat. You can ask "which deals went quiet this week?" and just get the answer.
 
-You should know the gaps. There's no phone dialer, so a team that lives on cold calls needs Close or a separate phone tool. Forecasting and call notes are on Pro, and the first plan leaves them out.
+![Otto answering a question about this week's deals with a list of deals and the reason each one needs attention](/assets/blog/product/otto-deals-this-week.webp "Ask about your deals and get the list")
 
-**Pros:**
+Here are some things I like about Omniscient:
 
-- [Lead lists](/product/find-leads/) and [sequences](/product/outreach/) from the first plan
-- [Call notes and deal updates](/product/meetings/) without typing on Pro
-- Comes with 750 verified contacts a seat each month
+- [Lead lists](/product/find-leads/) and [sequences](/product/outreach/) come with the first plan
+- [Call notes and deal updates](/product/meetings/) without any typing on Pro
+- 750 verified contacts per seat each month
+- You can ask about your deals in plain English on Pro
 
-**Cons:**
+Here are some cons:
 
-- No dialer
-- No free plan
-- Permissions by role need Enterprise
+- There's no phone dialer
+- There's no free plan
+- Forecasting and call notes are only on Pro
+- Role permissions need Enterprise
 
-**Pricing:** [Email $39 a seat, Multichannel $79 with LinkedIn, Pro $139](/pricing/).
+Overall, if your team needs more leads and less admin, I'd start here. If you live on cold calls, go with Close.
 
-**The team of five pays:** $195 a month on Email, with up to 3,750 new contacts included, or $695 on Pro.
+#### Omniscient pricing
+
+Here are [Omniscient's plans](/pricing/):
+
+- **Email:** $39 per seat a month
+- **Multichannel:** $79 per seat a month, with LinkedIn
+- **Pro:** $139 per seat a month
+
+A team of five pays $195 a month on Email, with up to 3,750 new contacts included, or $695 on Pro.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-small-sales-teams&start=crm
@@ -86,288 +102,279 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 2. Pipedrive
 
-**Best for:** managers who run the meeting from a board
+- **Best for:** Managers who like to see every deal on one screen
+- **Pricing:** [Check the Growth plan on Pipedrive's site](https://www.pipedrive.com/en/pricing)
+- **What I like:** Reps don't need much training
 
-Put Pipedrive on the big screen and the meeting runs itself. Each column is a stage, each card a deal, and you can have cards that sit too long turn red. Reps like it because it asks for little.
+Pipedrive is a sales CRM built around a board. Each column is a stage and each card is a deal. You can also have cards turn red when they've been sitting too long, so it's really easy to see what needs attention in your weekly meeting.
 
-The plan for a small team is Growth. Lite has no email sync and no automations. Growth has both, plus a forecast view, but it only has five sequences for the whole company. Five people can use those up in a month.
+For a small team, I'd skip Lite. It doesn't have email sync or automations. Growth has both, plus a forecast view.
 
-**Pros:**
+Here are some things I like about Pipedrive:
 
-- Everyone understands it in an afternoon
-- Forecast view included from Growth
+- Everyone will understand it in an afternoon
+- The forecast view is included from Growth
 - Unlimited contacts
 
-**Cons:**
+Here are some cons:
 
-- Five sequences a company on Growth
-- One synced email account a user on Growth
+- Growth only gives you five sequences for the whole company
+- You can only sync one email account per user on Growth
 - AI email writing starts on Premium
 
-**Pricing:** The page doesn't load for automated readers, so [check Growth here](https://www.pipedrive.com/en/pricing).
+Overall, it's a great CRM if you mostly want your deals organized. Just watch that sequence limit.
 
 ### 3. Close
 
-**Best for:** teams that make their number on the phone
+- **Best for:** Teams that sell over the phone
+- **Pricing:** Essentials is $35 per user a month, Growth is $99
+- **What I like:** The phone is inside the CRM
 
-Close is what you choose when a good day means 60 calls. The phone is inside the CRM, so a rep finishes one call and the next is ready. Texts and emails are in the same list.
+If your reps make 60 calls a day, get Close. They finish one call and the next one is ready to go. Texts and emails are in the same place, and every call is saved to the right lead.
 
-For the training company, factories often answer the phone faster than email, so it's a serious option. It's also a serious bill, because the automated follow-up and the Power Dialer both start on Growth.
+It does get expensive though. Automated follow-up and the Power Dialer both start on Growth, which costs almost three times as much as Essentials.
 
-**Pros:**
+Here are some things I like about Close:
 
-- No separate phone system
-- Every call lands on the right lead
-- They move your data for free
+- You don't need a separate phone system
+- Every call gets logged for you
+- They'll move your data for free
 
-**Cons:**
+Here are some cons:
 
-- Growth costs almost three times as much as Essentials
-- Calls, texts and numbers are billed on top
-- Call summaries are $50 a month, plus $0.02 a minute
+- Calls, texts, and phone numbers are billed on top
+- Call summaries cost $50 a month plus $0.02 a minute
+- Growth is a big jump in price
 
-**Pricing:** [Essentials $35 a user, Growth $99](https://www.close.com/pricing).
-
-**The team of five pays:** $495 a month on Growth, plus calls.
+Overall, it's the best option for phone teams, and I wouldn't use it for anything else. Five people [pay $495 a month](https://www.close.com/pricing) on Growth, plus calls.
 
 ### 4. HubSpot
 
-**Best for:** teams with a steady flow of website leads
+- **Best for:** Teams that get a steady flow of leads from marketing
+- **Pricing:** Starter is from $20 per seat a month, Professional from $100
+- **What I like:** Reps can see what a lead was reading before the call
 
-If a marketer fills your calendar, HubSpot is hard to beat. The rep can see the page a lead was reading before they asked for a demo, which makes a better first question than "so, how did you hear about us?".
+If you have someone in marketing filling your calendar, HubSpot is hard to beat. Website visits, forms, and deals are all on the same contact. So your rep already knows what someone's interested in.
 
-The gap between plans is the catch. Starter looks right for five people, but sequences and the forecast tool are on Professional, with a one-time fee of $1,500.
+The issue is the gap between plans. Starter looks perfect for five people, but sequences and forecasting are on Professional.
 
-**Pros:**
+Here are some things I like about HubSpot:
 
-- Website visits, forms and deals on one contact
-- Sequences stop when someone replies or books
-- Free seats for people who only look
+- Marketing and sales see the same contact
+- Sequences stop when someone replies or books a meeting
+- Free seats for people who only need to look
 
-**Cons:**
+Here are some cons:
 
-- Professional is five times the Starter price
-- You can't drop seats until renewal
-- Needs someone who enjoys settings
+- Professional is five times the price of Starter
+- There's a one-time $1,500 fee on Professional
+- You can't drop seats until your renewal
 
-**Pricing:** [Starter from $20 a seat, Professional from $100](https://www.hubspot.com/products/sales).
-
-**The team of five pays:** $500 a month on Professional.
+Overall, it's worth it if marketing brings in your leads. Five people [pay $500 a month](https://www.hubspot.com/products/sales) on Professional.
 
 ### 5. Attio
 
-**Best for:** teams with their own way of selling
+- **Best for:** Teams with an unusual sales process
+- **Pricing:** Plus is $40 a month with one seat, Pro is $100 with one seat
+- **What I like:** You can build it around the way you already sell
 
-In Attio you build the CRM around your process. The training company could track each factory's sites, the certificates that expire and the month they renew. Contacts and company details fill in from email.
+Attio is super flexible. Say you sell safety training to factories. You could track each factory's sites, the certificates that expire, and the month they renew. Contacts and company details get filled in from your email.
 
-It rewards a team with one curious person who likes building. Without that person, you get a very pretty address book.
+You do need one person on the team who enjoys building this stuff. Without them, you'll end up with a really pretty contact list.
 
-**Pros:**
+Here are some things I like about Attio:
 
-- Shapes itself to unusual sales
-- Good AI answers about your own data
-- Connects to Claude and ChatGPT on every plan
+- It fits almost any sales process
+- The AI gives good answers about your own data
+- It connects to Claude and ChatGPT on every plan
 
-**Cons:**
+Here are some cons:
 
 - Sequences and call recording start on Pro
 - Custom objects start on Pro too
-- Takes some planning before day one
+- You have to plan your setup before you start
 
-**Pricing:** [Plus $40 with one seat, Pro $100 with one seat](https://attio.com/pricing), then $35 or $79 for each extra seat.
-
-**The team of five pays:** $416 a month on Pro.
+Overall, if other CRMs feel too rigid, give Attio a try. Extra seats are $35 on Plus and $79 on Pro, so five people [pay $416 a month](https://attio.com/pricing) on Pro.
 
 ### 6. folk
 
-**Best for:** teams that sell through people they know
+- **Best for:** Teams that sell through people they know
+- **Pricing:** Standard is $24 per user a month, Premium is $48
+- **What I like:** It syncs with WhatsApp
 
-folk is light and social. You find someone on LinkedIn, click, and they're in the CRM with your WhatsApp and email history. For a team that wins through introductions, that's most of the work.
+folk is a lightweight CRM for relationships. You find someone on LinkedIn, click a button, and they're in your CRM along with your WhatsApp and email history.
 
-**Pros:**
+Here are some things I like about folk:
 
 - Saves people from LinkedIn and Gmail in one click
-- WhatsApp sync, which is rare
+- WhatsApp sync, which you don't see very often
 - Unlimited contacts
 
-**Cons:**
+Here are some cons:
 
 - Deals and sequences need Premium
-- Standard shows only the last 30 interactions
-- Not built for heavy forecasting
+- Standard only shows the last 30 interactions
+- It's not made for heavy forecasting
 
-**Pricing:** [Standard $24 a user, Premium $48](https://www.folk.app/pricing).
-
-**The team of five pays:** $240 a month on Premium.
+Overall, it's great if most of your deals start with an intro. Five people [pay $240 a month](https://www.folk.app/pricing) on Premium.
 
 ### 7. Salesflare
 
-**Best for:** teams where the CRM is always out of date
+- **Best for:** Teams where the CRM is always out of date
+- **Pricing:** Growth is $29 per user a month, Pro is $49
+- **What I like:** Your reps don't have to type anything in
 
-Every manager has said "if it isn't in the CRM, it didn't happen". Salesflare takes the opposite view and writes it down for you. It reads emails, meetings and signatures, and builds the timeline.
+Every sales manager has had to beg their team to update the CRM. Salesflare kind of solves that. It reads emails, meetings, and signatures, then builds the timeline for you.
 
-**Pros:**
+Here are some things I like about Salesflare:
 
-- Very little typing
-- Sidebar in Gmail, Outlook and LinkedIn
-- 30-day trial, long enough for a full sales cycle
+- Very little data entry
+- Sidebar for Gmail, Outlook, and LinkedIn
+- The trial is 30 days, so you can really test it
 
-**Cons:**
+Here are some cons:
 
-- Follow-up with several steps starts on Pro
-- Custom dashboards start on Pro
-- Few lead credits included
+- Follow-ups with several steps start on Pro
+- Custom dashboards start on Pro too
+- You only get a few lead credits
 
-**Pricing:** [Growth $29 a user, Pro $49](https://salesflare.com/pricing).
-
-**The team of five pays:** $245 a month on Pro.
+Overall, it's a really good pick for small B2B teams. Five people [pay $245 a month](https://salesflare.com/pricing) on Pro.
 
 ### 8. Nutshell
 
-**Best for:** teams leaving a messy old system
+- **Best for:** Teams leaving a messy old CRM
+- **Pricing:** Growth is $25 per user a month, Pro is $42
+- **What I like:** Migration is free on every plan
 
-Nutshell imports your data and helps you set up, free, on every plan. Support is live. For a manager who has to keep selling during the move, that's the feature that counts.
+Switching CRMs is a pain, and it's worse when the manager also has to sell. Nutshell will import your data and help you set everything up for free. Support is live, too.
 
-**Pros:**
+Here are some things I like about Nutshell:
 
 - Free migration and onboarding
 - Sales quotas and lead rules from Growth
-- Forms and web chat included
+- Forms and web chat are included
 
-**Cons:**
+Here are some cons:
 
 - Sales automation starts on Pro
 - Texting costs extra
-- Fewer AI tasks on the lower plans
+- You get fewer AI tasks on the lower plans
 
-**Pricing:** [Growth $25 a user, Pro $42](https://www.nutshell.com/pricing).
-
-**The team of five pays:** $210 a month on Pro.
+Overall, if the move itself is what's holding you back, go with Nutshell. Five people [pay $210 a month](https://www.nutshell.com/pricing) on Pro.
 
 ### 9. monday CRM
 
-**Best for:** teams that hand each sale to someone else
+- **Best for:** Teams that hand each sale over to someone else
+- **Pricing:** Standard is $17 per seat a month, Pro is $28
+- **What I like:** A won deal can turn into a project
 
-After the training company signs a factory, someone has to book a trainer, a room and a date. On monday, the won deal can become that project, on a board next door.
+If someone has to deliver the thing you just sold, monday CRM makes sense. You win the deal, and the work shows up on a board right next to it. The people doing the work can look for free as viewers.
 
-**Pros:**
+Here are some things I like about monday CRM:
 
-- Sales and delivery side by side
-- Trainers can look for free as viewers
-- Boards you can change yourself
+- Sales and delivery are side by side
+- Free viewers
+- You can change the boards yourself
 
-**Cons:**
+Here are some cons:
 
 - Sequences start on Pro
-- 250 automations a month on Standard run out quickly
-- Reports need setting up
+- Standard only has 250 automations a month
+- You'll have to set up your own reports
 
-**Pricing:** [Standard $17 a seat, Pro $28](https://mondaycrm.ai/pricing).
-
-**The team of five pays:** $140 a month on Pro.
+Overall, it's the lowest price we could confirm for automated follow-up. Five people [pay $140 a month](https://mondaycrm.ai/pricing) on Pro.
 
 ### 10. Freshsales
 
-**Best for:** teams that want phone and email at a low price
+- **Best for:** Teams that want a phone and email for a low price
+- **Pricing:** Growth is $9 per user a month, Pro is $39
+- **What I like:** There's a phone on every plan
 
-Freshsales puts a phone, chat and email into its cheapest plan. Move to Pro and you get sequences and lead scoring, and it still costs less than most.
+Freshsales gives you phone, chat, and email on its cheapest plan. Move up to Pro and you also get sequences and lead scoring, which helps your team decide who to call first.
 
-**Pros:**
+Here are some things I like about Freshsales:
 
 - Phone on every plan
-- Scoring helps five people choose who to call
+- Lead scoring on Pro
 - A clear upgrade path
 
-**Cons:**
+Here are some cons:
 
 - Forecasting insights are on Enterprise
-- The jump from Growth to Pro is large
+- Going from Growth to Pro is a big jump
 - Branded quotes cost extra
 
-**Pricing:** [Growth $9 a user, Pro $39](https://www.freshworks.com/crm/pricing/).
-
-**The team of five pays:** $195 a month on Pro.
+Overall, you get a lot for the money. Five people [pay $195 a month](https://www.freshworks.com/crm/pricing/) on Pro.
 
 ### 11. Salesforce
 
-**Best for:** small teams inside a company that will grow
+- **Best for:** Small teams inside a company that's going to grow
+- **Pricing:** Starter Suite is $25 per user a month, Pro Suite is $100
+- **What I like:** You'll never outgrow it
 
-Sometimes the choice isn't yours. An investor or a parent company wants Salesforce, and there are good reasons: everything connects to it and you'll never outgrow it.
+Sometimes you don't get to choose. An investor or parent company wants Salesforce, so that's what you're using. And there are good reasons for it. It connects to everything, and it's easy to hire people who already know it.
 
-For five people, choose Pro Suite. It has quotes and forecasting without the full weight of the bigger editions. Decide now who will look after it.
+For five people, I'd go with Pro Suite. You get quotes and forecasting without the full weight of the bigger editions.
 
-**Pros:**
+Here are some things I like about Salesforce:
 
 - Works at any size
 - Quotes and forecasts on Pro Suite
-- Easy to hire people who know it
+- Lots of people already know how to use it
 
-**Cons:**
+Here are some cons:
 
-- Pro Suite is four times the Starter price
-- Changes often need an admin
-- More screens than five people need
+- Pro Suite is four times the price of Starter
+- You'll often need an admin to change things
+- There are more screens than five people need
 
-**Pricing:** [Starter Suite $25 a user, Pro Suite $100](https://www.salesforce.com/sales/pricing/).
+Overall, it's a safe long-term choice, but it's a lot for a small team. Five people [pay $500 a month](https://www.salesforce.com/sales/pricing/) on Pro Suite.
 
-**The team of five pays:** $500 a month on Pro Suite.
+## How much does a CRM cost for five sellers?
 
-## What follow-up costs for five sellers
-
-This is the price of the first plan with automated follow-up, for five people on yearly billing:
+Here's what you'd pay each month for the first plan with automated follow-up, billed yearly:
 
 ![Monthly cost of automated follow-up for five sellers: monday CRM $140, Freshsales $195, Omniscient $195, Nutshell $210, folk $240, Salesflare $245, Attio $416, Close $495 plus calls, HubSpot $500](/assets/blog/best-crm-for-small-sales-teams/follow-up.svg)
 
-And here's what each one brings to the team:
+One thing to keep in mind when you compare these. Most of them are just the CRM, so you'd still need to get your leads from somewhere. Omniscient's price includes the contacts.
 
-```tools
-Tool | Domain | Monday meeting superpower | First plan with follow-up | Best for
-Omniscient | tryomniscient.com | Names the deals that need help, on Pro | [Email, $39](/pricing/) | B2B teams that need leads too
-Pipedrive | pipedrive.com | The board on the big screen | [Growth](https://www.pipedrive.com/en/pricing) | Visual managers
-Close | close.com | Every call, counted | [Growth, $99](https://www.close.com/pricing) | Phone teams
-HubSpot | hubspot.com | Where each lead came from | [Professional, $100](https://www.hubspot.com/products/sales) | Website leads
-Attio | attio.com | Any view you can imagine | [Pro, $100 with 1 seat](https://attio.com/pricing) | Unusual processes
-folk | folk.app | Who knows whom | [Premium, $48](https://www.folk.app/pricing) | Relationship sales
-Salesflare | salesflare.com | It's up to date | [Pro, $49](https://salesflare.com/pricing) | Teams that don't type
-Nutshell | nutshell.com | Quotas by rep | [Pro, $42](https://www.nutshell.com/pricing) | Teams moving over
-monday CRM | monday.com | Sales and delivery together | [Pro, $28](https://mondaycrm.ai/pricing) | Handover to projects
-Freshsales | freshsales.io | Scored leads | [Pro, $39](https://www.freshworks.com/crm/pricing/) | Tight budgets
-Salesforce | salesforce.com | Any report, eventually | [Ask Salesforce](https://www.salesforce.com/sales/pricing/) | Fast-growing companies
-```
+## How to run your weekly sales meeting with a CRM
 
-## A Monday meeting that takes 25 minutes
-
-Whichever CRM you choose, the meeting is where it pays off. Here's an agenda you can copy:
+The CRM only helps if you actually use it. And the easiest way to make that happen is to run your weekly meeting from it. Here's an agenda you can steal:
 
 ```steps
-1. Read before you meet: Everyone looks at the list for five minutes. Nobody reads their deals out loud.
-2. Start with what went quiet: Any deal with no reply for 10 days gets a next step or gets closed.
-3. Pick three deals to help: The team works on those together. Who knows someone there? What's really in the way?
-4. Say the number: Each rep gives this month's forecast and the one deal that could break it.
-5. End with this week's new names: If nobody added new companies, next quarter is already in trouble.
+1. Read first: Everyone looks at the pipeline for five minutes. No one reads their deals out loud.
+2. Look at quiet deals: Anything with no reply for 10 days gets a next step or gets closed.
+3. Pick three deals to help with: Work on them together as a team.
+4. Share the forecast: Each rep says their number and the one deal that could break it.
+5. Check for new names: If nobody added new companies this week, that's a problem for next quarter.
 ```
 
-The second step feels brutal the first time. After a month, the forecast is something you can believe.
+That's about 25 minutes, and you'll walk out knowing what's really going on.
 
-**Read more:** [Pipedrive review](/blog/pipedrive-review/), [Close CRM review](/blog/close-crm-review/) and [Best CRMs for B2B SaaS](/blog/best-crm-for-b2b-saas/).
+## Which CRM is best for your sales team?
 
-## Our pick
+If you sell on the phone, go with Close. If marketing sends you leads, go with HubSpot. And if you just want your deals in order, Pipedrive is a great choice.
 
-A team that dials should buy Close. A team fed by marketing should look at HubSpot first, and one that mostly wants order should try Pipedrive.
+But if your team also has to find its own customers, I'd go with [Omniscient](/). You get the CRM, the leads, and the sequences for $195 a month. If you want call notes and forecasting too, that's Pro at $695, which is the highest price on this page. So start with Email and see if you need it.
 
-If your five sellers also have to find their own customers, choose [Omniscient](/). You pay for one tool instead of a CRM, a lead database and a sequencer, at $195 a month. With call notes and the Monday answers it's Pro, at $695. That's the highest price on this page, so start with Email if finding customers is the main job.
+Here are some other posts you can check out:
+
+- [Pipedrive review](/blog/pipedrive-review/)
+- [Close CRM review](/blog/close-crm-review/)
+- [Best CRMs for B2B SaaS](/blog/best-crm-for-b2b-saas/)
 
 ```faq
 Q: What is the best CRM for a small sales team?
-A: We recommend Omniscient for B2B teams that find their own customers, Pipedrive for teams that want a simple board and Close for teams that sell by phone.
+A: I'd pick Omniscient for B2B teams that find their own customers, Pipedrive for teams that want a simple board and Close for teams that sell by phone.
 Q: How much does a CRM cost for five salespeople?
-A: With automated follow-up included, between $140 and $500 a month on yearly billing for the CRMs we compared. Without it, you can pay as little as $45.
+A: With automated follow-up, between $140 and $500 a month on yearly billing for the CRMs we compared. Without it, you can pay as little as $45.
 Q: Do small sales teams need a forecast?
-A: Yes, but a simple one is enough: the deals each rep expects to close this month, the amount and the reason. It helps you decide when to hire and when to worry.
+A: Yes, but keep it simple. You just need the deals each rep expects to close this month, the amount and the reason.
 Q: When does a small team outgrow its CRM?
 A: Usually when you need rules about who sees what, more than one sales process or a full-time person to run the system. For many teams, that's somewhere above 15 people.
 ```
 
 ```cta
-Give next Monday's meeting a better list. Try Omniscient free for 14 days.
+Find leads, follow up and track your deals in one place. Try Omniscient free for 14 days.
 ```

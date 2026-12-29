@@ -190,37 +190,8 @@ It opens each homepage at 1440x900 through Playwright, accepts or hides cookie, 
 unless `--force`, and prints ok or the reason it failed for each domain. A bot wall or blank page fails: try once
 with `--wait 8000`, else leave that tool without a screenshot.
 
-Each numbered tool reads like a review. Under the heading, in this order: the ` ```rating ` block (only when you
-read the rating today), a 2 or 3 sentence intro, the ` ```try ` block for Omniscient only, then four `####`
-headings:
-
-````
-### 3. Salesflare
-
-```rating
-4.8 | G2 | https://www.g2.com/products/salesflare/reviews
-```
-
-[Salesflare](https://salesflare.com/) is a sales CRM built for small and medium B2B teams that ...
-
-#### Key features
-
-- **Automated data entry:** Captures contact and company details and logs meetings and calls.
-
-#### Pros
-
-- **Low CRM admin:** ...
-
-#### Cons
-
-- **No free plan:** ...
-
-#### Price and plans
-
-You can try Salesflare free for 30 days. Paid plans, billed yearly:
-
-- **Growth:** $29 per user, per month.
-````
+A ` ```rating ` block (only when you read the rating today) goes right under the heading. The ` ```try ` block goes
+under Omniscient only. How a tool section reads is up to the samples in `.claude/skills/blog-voice/SKILL.md`.
 
 Inside a numbered tool, `####` headings are plain 16px semibold, their lists sit tight, and the lists under Pros
 and Cons get a small rounded + (black) or − (gray) in place of the bullet. Their ids start with the tool's
@@ -240,7 +211,7 @@ Every image needs alt text, and every SVG a `<title>`.
 - **What the build checks:** missing pictures or alt text, links to pages that don't exist here (the server would
   send them to the app), links to posts with no source yet, the
   `meta_description` length, fewer than 3 pictures, prices left as `check` or empty, a `rating` or `try` line it
-  can't read, a rating away from its tool heading, em dashes, exclamation marks and banned words. It prints each one under the post. A post it can't read is skipped, and the rest still build.
+  can't read, a rating away from its tool heading. It prints each one under the post. A post it can't read is skipped, and the rest still build.
 - **Share images:** `og.png` (1200x630) needs Playwright. Without it, posts use the site's default share image.
 - **Drafts:** a file whose name starts with `_` builds only when named, with `noindex`, and never shows in the index,
   related posts or the sitemap. `_sample.md` uses most blocks: build it with `node tools/blog.mjs _sample` to check
