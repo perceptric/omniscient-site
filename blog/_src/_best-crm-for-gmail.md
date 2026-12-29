@@ -30,7 +30,7 @@ Gmail is great at finding an email you remember. But it can't tell you which ope
 There are three main types:
 
 - **Inside Gmail:** Your pipeline shows up in the inbox itself. Streak and Copper work this way.
-- **A side panel:** An extension or add-on shows the contact next to the email. Pipedrive, Attio, Nutshell, Salesflare, and Nimble do this.
+- **A side panel:** An extension or add-on shows the contact next to the email. Pipedrive, Attio, Nutshell, Salesflare, and Nimble do this, and Omniscient has one too.
 - **Background sync:** The CRM reads new mail and updates your records for you. Omniscient, folk, and Clarify are in this group.
 
 If you do everything from your inbox, go with the first type. If you manage a team and spend more time looking at the pipeline than at email, go with the third.
@@ -53,7 +53,7 @@ Here are the best CRMs for Gmail. Prices are in US dollars, billed yearly, and I
 
 ```tools
 Tool | Domain | How it works with Gmail | Starting price | First plan with email sync
-Omniscient | tryomniscient.com | Background sync, plus drafts and outreach from your mailbox | [$39/seat/month](/pricing/) | Email
+Omniscient | tryomniscient.com | Background sync, a side panel, and outreach from your mailbox | [$39/seat/month](/pricing/) | Email
 Streak | streak.com | Inside Gmail | [$49/user/month for the CRM](https://www.streak.com/pricing) | Pro
 Copper | copper.com | Inside Gmail and Google Calendar | [$23/seat/month](https://www.copper.com/pricing) | Basic
 HubSpot | hubspot.com | Connected inbox | [$0 for two users](https://www.hubspot.com/products/crm/gmail) | Free
@@ -72,52 +72,65 @@ Alright, let's go over each one.
 
 - **Best for:** Finding new customers and keeping your CRM updated while you use Gmail as normal
 - **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** It writes a reply based on what you've already talked about
+- **What I like:** It saves your emails for you, and finds the next people to email
 
-[Omniscient](/product/email-sync/) is an agentic CRM, which means it has a built-in AI agent (his name is Otto) that does a lot of the busy work for you.
+[Omniscient](/product/email-sync/) is an agentic CRM, which means it has a built-in AI agent (called Otto) that does a lot of the busy work for you.
 
-You sign in with Google and choose how far back to go, up to a year. Your past emails get matched to the right people and companies, and new ones get added as they come in. Emails that need an answer move to the top.
+You sign in with Google and choose how far back to go, up to a year. Your past emails and meetings get matched to the right people and companies, and new ones get added as they come in. Emails that need an answer move to the top.
 
-And this is my favorite part. Otto can draft a reply using your past conversations. You edit it, then send it from Gmail.
+You don't have to leave Gmail to use it, either. Open an email, and the Chrome extension lists everyone in it and shows who's already in your CRM. Click a person to see their past emails, meetings, notes, and deals, or save someone new. And when you're writing, your team's templates are one click away.
 
-![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "Otto writes the draft, and you send it from Gmail")
+![The Omniscient side panel next to an open email in Gmail, listing the two people in it, one saved and one new](/assets/blog/product/extension-gmail.webp "Everyone in the email, next to your inbox")
 
-You can also use it to find new people to email. Describe who you want to reach, pick from the list, and a workflow emails them from your own Gmail address until they reply.
+This next one is my favorite part. On Pro, Otto can draft a reply using your past conversations, so you're not digging through old threads to remember a price. You edit it, then send it from Gmail.
 
-If you're worried about privacy, each person decides what the team can see. You can share full threads, just the fact that you were in touch, or nothing at all.
+![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A reply based on what you've already talked about")
+
+It also helps you find new people to email. Describe who you want to reach, and Otto builds a list from 808 million professionals, with verified work emails. Then it writes the campaign, which goes out from your own Gmail address until someone replies, books a meeting, or unsubscribes.
+
+If you spend time on LinkedIn, the same extension works there too. You can save up to 10 people from a search in one click, and it looks up their work emails for you.
+
+And if you're worried about privacy, each person decides what the team can see. You can share full threads, just the fact that you were in touch, or nothing at all.
 
 ![Inbox sharing settings in Omniscient, where each person chooses how much of their email the team can see](/assets/blog/product/inbox-sharing.webp "Everyone connects their own inbox and sets their own privacy")
 
 Here are Omniscient's main features:
 
-- **Gmail sync:** up to a year of past emails, matched to the right people and companies
-- **Chrome extension:** save people from LinkedIn and Sales Navigator
-- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
-- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
-- **Calendar sync:** your meetings get saved to the right person and deal by themselves
-- **Pipeline board:** drag deals from the first call to won
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
-- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **Gmail sync:** up to a year of past emails, matched to the right people and companies, on every plan
+- **Calendar sync:** your meetings get saved to the right person and deal by themselves, on every plan
+- **Chrome extension:** see and save people from Gmail, LinkedIn, Sales Navigator, and company websites, on every plan
+- **Email templates:** your team's own messages, ready to use while you write in Gmail, on every plan
+- **Inbox privacy:** each person picks what the team can see, on every plan
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Email outreach:** unlimited emails from your own mailboxes, with daily limits and bounce protection, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **Custom objects and fields:** track whatever your business needs, not just contacts and deals, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **MCP and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack and Notion, on every plan
 - **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **A/B/C testing, opens, and clicks:** from Multichannel
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
-- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast:** see what's likely to close, on Pro
 
 Here are some things I like about Omniscient:
 
 - Brings in up to a year of past emails
+- Shows you who's in an email without leaving Gmail
 - Finds new customers and emails them from your own address
 - Everyone controls their own inbox privacy
 - Comes with 750 verified contacts a month on the first plan
 
 Here are some cons:
 
-- It has its own app, so your deals won't show up inside the Gmail window
-- The Chrome extension is for LinkedIn and company websites, not Gmail
-- Call notes and follow-up drafts after a call are only on Pro, at $139
+- The pipeline board is in Omniscient's own app, so you won't see it inside the Gmail window
+- Reply drafts, call notes, and the forecast are only on Pro, at $139
+- LinkedIn outreach costs $25 a month per account, unless you're on Multichannel at $79 or Pro
+- The extension isn't in the Chrome Web Store yet, so adding it takes a few extra clicks
 
-Overall, if you want your CRM to update itself and help you find customers, this is the one I'd go with. But if you never want to leave Gmail, look at Streak or Copper instead.
+Overall, if you want your CRM to update itself and help you find customers, this is the one I'd go with. But if you want your whole pipeline inside Gmail, look at Streak or Copper instead.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-gmail&start=crm

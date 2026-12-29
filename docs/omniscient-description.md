@@ -6,7 +6,7 @@ The source for every place a post describes Omniscient. Plans and prices were re
 
 **In one line:** Omniscient is an agentic CRM that finds your next customers, reaches out to them by email and LinkedIn, and keeps every conversation and deal in one place.
 
-Omniscient is an agentic CRM for B2B sales teams. "Agentic" means there's an AI agent inside that does real work for you. Ours is called Otto. You tell Otto who you sell to, and it builds a list of people with verified work emails, writes the first campaign for you to approve, and sorts the replies when they come in.
+Omniscient is an agentic CRM for B2B sales teams. "Agentic" means there's an AI agent inside that does real work for you. Ours is called Otto. You tell Otto who you sell to, and it builds a list of people with verified work emails, writes the first campaign, and sorts the replies when they come in.
 
 The CRM side fills itself in too. Emails and meetings from Gmail or Outlook land on the right person, and on Pro, Otto writes the notes after a call and suggests what to change on the deal, with the buyer's own words next to each change. So your team spends more of the day talking to customers, and a lot less of it typing.
 
@@ -25,7 +25,7 @@ Most teams buy a lead database, an email tool and a CRM, then pay someone to con
 
 **Reach out to them**
 
-- **Campaigns Otto writes and you approve:** Say who you want to reach, look over the emails and follow-ups, and turn it on. They go out from your own mailbox. On every plan.
+- **Campaigns written for you:** Say who you want to reach, and Otto writes the emails and follow-ups. They go out from your own mailbox. On every plan.
 - **Unlimited outreach emails:** Connect as many mailboxes as you like. Each one gets a safe daily limit, domain checks and bounce protection, so more of your emails reach the inbox. On every plan.
 - **LinkedIn in the same workflow:** Send connection requests and messages from your own LinkedIn account, before or after an email. One account is included from Multichannel, and it's $25 a month per account on Email. You can also keep any LinkedIn step for yourself and send it by hand.
 - **Smart stop:** Follow-ups end as soon as someone replies, books a meeting or unsubscribes, so nobody gets a "just checking in" after they've said yes. On every plan.
@@ -46,8 +46,8 @@ Most teams buy a lead database, an email tool and a CRM, then pay someone to con
 
 - **Meeting notes with no bot in the call:** Omniscient reads the transcripts that Google Meet, Zoom and Teams already make. It works with Fireflies, Fathom, Otter, tl;dv and Read.ai too. From Pro.
 - **A brief before every meeting:** One page on who you're meeting, what they said last time and what to ask. From Pro.
-- **Follow-up emails:** They're drafted in your tone after the call, and you press send. From Pro.
-- **Deal updates with proof:** Otto suggests a new amount, close date or next step, and shows you the sentence it came from. The deal changes once you accept. From Pro.
+- **Follow-up emails:** They're drafted in your tone right after the call. From Pro.
+- **Deal updates with proof:** Otto suggests a new amount, close date or next step, and shows you the sentence it came from. From Pro.
 - **Ask Otto anything:** Try "what did Brightline say about pricing?" and you'll get an answer with the email or call behind it. From Pro.
 - **Deal reviews and forecast:** See what each deal needs next, what's likely to close and how each rep is doing against their target. From Pro.
 - **Skills:** These are saved ways of doing a job, such as researching an account or getting ready for a meeting. You can use the ready ones or write your own. From Pro.
@@ -152,9 +152,9 @@ When a workflow has a LinkedIn step for you to send, it waits in the panel. The 
 
 ![Three LinkedIn messages to send, with Start](extension-to-send.webp)
 
-Click Insert and your team's message goes into the chat you have open. You can still change it, and you're the one who presses Send.
+Click Insert and your team's message goes into the chat you have open. Change anything you like, then send it.
 
-![A message put into the open chat, waiting for the person to press Send](extension-insert.webp)
+![A message put into the open chat, ready to send](extension-insert.webp)
 
 Once it's sent, Omniscient saves it to their timeline and shows you who's next. If they've replied, one click stops the follow-ups.
 
@@ -178,9 +178,9 @@ If a person's title or company on LinkedIn is different from your record, the pa
 
 ![A title that changed on LinkedIn, with a button to update it](extension-changed.webp)
 
-### You stay in control
+### Safe for your LinkedIn account
 
-These are good to mention, because people do worry about LinkedIn tools:
+People do worry about LinkedIn tools, so these are good to mention when a post is about LinkedIn:
 
 - It reads the page you have open, only while the panel is open, and it acts when you click
 - It never scrolls, visits profiles or presses Send for you

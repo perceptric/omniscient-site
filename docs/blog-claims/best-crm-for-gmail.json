@@ -4,7 +4,7 @@
   "claims": [
     {
       "id": "omniscient",
-      "claim": "Gmail sync with up to a year of past emails; replies first; drafts; three privacy levels; $39 Email with 750 verified contacts and $139 Pro; extension for LinkedIn and company sites; 14-day trial",
+      "claim": "Gmail sync with up to a year of past emails; replies first; drafts; three privacy levels; $39 Email with 750 verified contacts and $139 Pro; extension for LinkedIn, Gmail and company sites; 14-day trial",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/email-sync and https://tryomniscient.com/pricing and https://tryomniscient.com/product/chrome-extension"
     },
@@ -157,6 +157,18 @@
       "claim": "Feature list: Call recorder: on every plan, and recording doesn't use credits; Automatic capture: from Gmail or Outlook, your calendar, Google Meet, and Zoom; Unlimited seats: invite everyone, on every plan; Meeting summaries: 30 credits each; Deal and meeting intelligence: keeps your deals up to date from what was said; AI sales agent: on every plan, including Free; Enrichment: fills in contact details without using credits; Email campaigns: one at a time on Free; LinkedIn integration: from Starter; Custom objects: up to 2 on Starter; Workflow automation: from Growth",
       "status": "supported",
       "evidence": "https://www.clarify.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "808 million professionals; 750, 1,000 and 1,500 verified contacts a seat a month; 1, 2 and 5 AI agents per seat; unused contacts stay; Email $39, Multichannel $79 with 1 LinkedIn account, Pro $139, LinkedIn $25 a month per account; about 100 apps; A/B/C testing from Multichannel; follow-up drafts, notes, briefs, Ask Otto, forecast, deal reviews and website visitors on Pro; SSO and audit logs on Enterprise; 14-day trial with 300 verified contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "Saves up to 10 people per click; looks up work emails; fit score out of 100; people in an open Gmail email with their record; team templates in Gmail; works on LinkedIn, Sales Navigator, Gmail and company websites; not in the Chrome Web Store yet",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
     }
   ]
 }

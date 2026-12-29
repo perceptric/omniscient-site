@@ -36,7 +36,7 @@ A good one does three things. It remembers, so you don't ask a customer the same
 
 What's changed lately is who does the typing. It used to be you. Now, some CRMs read the email or the call and suggest the update for you. Here's what that looks like in Omniscient:
 
-![Suggested updates in Omniscient, each with the current value, the new value and the customer's words behind it, ready to accept or dismiss](/assets/blog/product/suggested-updates.webp "The CRM suggests, you decide")
+![Suggested updates in Omniscient, each with the current value, the new value and the customer's words behind it, ready to accept or dismiss](/assets/blog/product/suggested-updates.webp "Each update comes with the customer's own words")
 
 ## How to choose a CRM
 
@@ -94,31 +94,48 @@ Now let's go over them one by one.
 - **Pricing:** Starts at $39 per seat a month, billed yearly
 - **What I like:** It replaces the lead database, the email tool, and the CRM
 
-Normally you'd buy one tool to find people, another one to email them, and a CRM to keep track of it all. Omniscient does the three together.
+Omniscient is an agentic CRM, which means there's an AI agent inside it that does real work for you. The agent is called Otto, and it helps from the first list of leads all the way to the closed deal.
 
-You describe who you sell to, and Otto (that's the AI agent) builds you a list with work emails. You pick who to contact, and a workflow emails them from your own mailbox. When someone replies, it's saved to the right person.
+It starts with finding people. You describe who you sell to in a sentence, and Otto searches 808 million professionals and builds a list with verified work emails. It can also keep looking day and night, and show you which companies are hiring for the roles that match what you sell. That last one is a really good reason to reach out this week.
 
-After a meeting, Otto writes the notes and suggests what to change on the deal. And if you're wondering "what did they say about security?", you can just ask. You'll get the answer with the quote and the date.
+Then you contact them. Otto writes the campaign, and it goes out from your own mailbox until someone replies, books a meeting, or unsubscribes. You can put LinkedIn requests and messages in the same workflow. When replies come in, they're already sorted into interested, not interested, and out of office.
+
+The part people tend to miss is the Chrome extension. It opens next to LinkedIn, Sales Navigator, Gmail, or a company's website, and you can save up to 10 people in one click. It looks up their work email, gives each person a fit score out of 100, and shows your team's past emails, meetings, and deals with them.
+
+![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save and one already in the CRM](/assets/blog/product/extension-search-list.webp "Save a page of search results from the side panel")
+
+And once you're talking to someone, the CRM keeps up. Emails and meetings land on the right customer. On Pro, Otto writes the notes after a call, drafts the follow-up, and suggests what to change on the deal, with the customer's own words next to it. If you're wondering "what did they say about security?", you can just ask. You'll get the answer with the quote and the date.
+
+![The Omniscient pipeline board, with deals in columns by stage](/assets/blog/product/pipeline-board.webp "Every deal, from the first call to won")
 
 Here are Omniscient's main features:
 
-- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
-- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
-- **Pipeline board:** drag deals from the first call to won
-- **Email sync:** works with Gmail and Outlook, and goes back up to a year
-- **Calendar sync:** your meetings get saved to the right person and deal by themselves
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
-- **Chrome extension:** save people from LinkedIn and Sales Navigator
-- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **Lead lists:** describe your buyer in a sentence, or filter by title, industry, company size, revenue, and location, on every plan
+- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
+- **Market Signals:** see which companies are hiring for what you sell, on every plan
+- **Chrome extension:** save people and companies, and see their record beside the page, on every plan
+- **Email outreach:** unlimited emails from your own mailboxes, with daily limits and bounce protection, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
 - **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
-- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
-- **Sales forecast:** see what's likely to close, on Pro
+- **A/B/C testing, opens, and clicks:** from Multichannel
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Pipeline board:** drag deals from the first call to won, or switch to a table, spreadsheet, calendar, or list, on every plan
+- **Custom objects and fields:** track whatever your business needs, with formulas and linked records, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack and Stripe, on every plan
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Website visitors:** see which companies are looking at your site, on Pro
+- **Permissions, SSO, and audit logs:** on Enterprise
 
 Here are some things I like about Omniscient:
 
-- 750 verified contacts a month come with the first plan
+- You don't need a separate lead database, because 750 verified contacts a month come with the first plan
+- Contacts you don't use stay with you
+- The Chrome extension is on every plan
 - The answers show you exactly what the customer said
 - You can try all of Pro for 14 days, with 300 verified contacts and no card
 
@@ -126,6 +143,7 @@ Here are some cons:
 
 - Call notes, deal updates, and the forecast are only on Pro, at $139
 - LinkedIn outreach costs $25 a month per account, unless you're on Multichannel at $79 or Pro
+- There's no built-in phone dialer, so look at Close if your team calls all day
 - It's a younger product than most of this list, so use the trial on real deals
 
 Overall, if finding the next customer is the hard part of your job, start with this one. You can compare [the plans here](/pricing/).

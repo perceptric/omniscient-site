@@ -223,6 +223,18 @@
       "claim": "LinkedIn automation: 1 account included on Multichannel and Pro, $25 a month per account on any plan",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "808 million professionals; 750, 1,000 and 1,500 verified contacts a seat a month; 1, 2 and 5 AI agents per seat; unused contacts stay; Email $39, Multichannel $79 with 1 LinkedIn account, Pro $139, LinkedIn $25 a month per account; about 100 apps; A/B/C testing from Multichannel; follow-up drafts, notes, briefs, Ask Otto, forecast, deal reviews and website visitors on Pro; SSO and audit logs on Enterprise; 14-day trial with 300 verified contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "Saves up to 10 people per click; looks up work emails; fit score out of 100; people in an open Gmail email with their record; team templates in Gmail; works on LinkedIn, Sales Navigator, Gmail and company websites; not in the Chrome Web Store yet",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
     }
   ]
 }

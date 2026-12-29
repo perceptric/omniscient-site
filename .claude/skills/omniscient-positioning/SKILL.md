@@ -33,14 +33,14 @@ Never shrink Omniscient to one feature ("answers with quotes", "a CRM that fills
 - **Omniscience:** every email, meeting, call and note lands on the right company, person and deal. Your team and your agents read from one shared memory.
 - **Ask Otto:** plain-word questions, answers with quotes and dates. Also in Slack and by voice.
 - **Skills:** ready skills (find leads, research an account, prep a meeting, wrap up a call, review the pipeline), Workspace skills that owners and admins write, Personal skills. Pick one with /, or Otto picks one. Agent Skills (SKILL.md) format.
-- **Call intelligence:** notes, action items and transcripts from Zoom, Google Meet and Teams. Otto suggests stage, amount and next step changes with the quote behind each. Nothing changes until you accept.
-- **Find leads:** describe the buyer and Otto builds a lead list with work emails, finds people at a company, or finds lookalike companies. Job changes are tracked. Leads save only on your click.
+- **Call intelligence:** notes, action items and transcripts from Zoom, Google Meet and Teams. Otto suggests stage, amount and next step changes with the quote behind each.
+- **Find leads:** describe the buyer and Otto builds a lead list with work emails, finds people at a company, or finds lookalike companies. Job changes are tracked.
 - **Clean data:** duplicates merge with full history, emails and company details fill in, undo any of it.
 - **Email sync:** Gmail and Outlook. Replies waiting on you rise to the top. Otto drafts, you send from your own inbox.
 - **Workflows:** triggers (stage change, new record, meeting booked, email, schedule, webhook) and steps (email from the team's own templates, wait, branch, field update, Slack alert).
 - **Knowledge:** pricing, playbook, product facts and tone that Otto uses in answers and drafts.
 - **Data model:** custom objects and fields (text, number, currency, select, multi-select, date, person, relation, email, phone, URL, checkbox).
-- **Ecosystem:** one-click connections, imports from HubSpot, Salesforce, Attio and Pipedrive, MCP server for Claude, ChatGPT and Cursor, REST API with webhooks, Chrome extension that saves the profile you are on, on your click only.
+- **Ecosystem:** one-click connections, imports from HubSpot, Salesforce, Attio and Pipedrive, MCP server for Claude, ChatGPT and Cursor, REST API with webhooks, Chrome extension that saves people and companies and shows their record beside LinkedIn, Gmail and company websites.
 
 ## Pricing (state exactly)
 
@@ -60,6 +60,8 @@ For a team of 5, seats cost $195 a month on Email, $395 on Multichannel and $695
 No phone dialer (Close fits phone teams). No bulk marketing email (HubSpot fits). Lead finding, email outreach and the pipeline board start on Email; call notes, asking about deals, the forecast and deal reviews start on Pro. LinkedIn costs $25 a month per account on Email. Newer product with a shorter track record.
 
 ## Never say
+
+Reassurance lines such as "nothing changes until you accept", "nothing goes out until you approve it" or "you stay in control". Say what Otto does and stop there.
 
 Deal Room, proposals, the Library, Experiences, Contract Management, contracts, e-signatures, renewal-notice alerts, Scout, tasks. Otto never writes contract text. The Chrome extension never sends anything on LinkedIn; automatic LinkedIn steps are a separate option in workflows, so never write that Omniscient doesn't automate LinkedIn. Never claim Omniscient lacks lead finding.
 

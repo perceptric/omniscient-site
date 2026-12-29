@@ -315,7 +315,7 @@ The full description, pros, cons, prices and extension guide: `docs/omniscient-d
 - **Market Signals:** See which companies are hiring for the roles that match what you sell, so you have a good reason to reach out this week. On every plan.
 - **Chrome extension:** Save people and companies from LinkedIn, Sales Navigator, Gmail and any company website, and see their whole history beside the page. On every plan.
 - **Website visitors:** See which companies are looking at your site, and who to contact there. From Pro.
-- **Campaigns Otto writes and you approve:** Say who you want to reach, look over the emails and follow-ups, and turn it on. They go out from your own mailbox. On every plan.
+- **Campaigns written for you:** Say who you want to reach, and Otto writes the emails and follow-ups. They go out from your own mailbox. On every plan.
 - **Unlimited outreach emails:** Connect as many mailboxes as you like. Each one gets a safe daily limit, domain checks and bounce protection, so more of your emails reach the inbox. On every plan.
 - **LinkedIn in the same workflow:** Send connection requests and messages from your own LinkedIn account, before or after an email. One account is included from Multichannel, and it's $25 a month per account on Email. You can also keep any LinkedIn step for yourself and send it by hand.
 - **Smart stop:** Follow-ups end as soon as someone replies, books a meeting or unsubscribes, so nobody gets a "just checking in" after they've said yes. On every plan.
@@ -330,8 +330,8 @@ The full description, pros, cons, prices and extension guide: `docs/omniscient-d
 - **Easy import:** Bring everything over from HubSpot, Salesforce, Attio, Pipedrive or a spreadsheet. On every plan.
 - **Meeting notes with no bot in the call:** Omniscient reads the transcripts that Google Meet, Zoom and Teams already make. It works with Fireflies, Fathom, Otter, tl;dv and Read.ai too. From Pro.
 - **A brief before every meeting:** One page on who you're meeting, what they said last time and what to ask. From Pro.
-- **Follow-up emails:** They're drafted in your tone after the call, and you press send. From Pro.
-- **Deal updates with proof:** Otto suggests a new amount, close date or next step, and shows you the sentence it came from. The deal changes once you accept. From Pro.
+- **Follow-up emails:** They're drafted in your tone right after the call. From Pro.
+- **Deal updates with proof:** Otto suggests a new amount, close date or next step, and shows you the sentence it came from. From Pro.
 - **Ask Otto anything:** Try "what did Brightline say about pricing?" and you'll get an answer with the email or call behind it. From Pro.
 - **Deal reviews and forecast:** See what each deal needs next, what's likely to close and how each rep is doing against their target. From Pro.
 - **Skills:** These are saved ways of doing a job, such as researching an account or getting ready for a meeting. You can use the ready ones or write your own. From Pro.
