@@ -65,6 +65,22 @@ It also keeps track of your current clients. Emails get saved for you, and on Pr
 
 ![A company record in Omniscient with its people, deals, emails and recent activity in one view](/assets/blog/product/company-record.webp "Everything about a client on one page")
 
+Here are Omniscient's main features:
+
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
+- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
+- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
+- **Email sync:** works with Gmail and Outlook, and goes back up to a year
+- **Calendar sync:** your meetings get saved to the right person and deal by themselves
+- **Pipeline board:** drag deals from the first call to won
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
+- **Chrome extension:** save people from LinkedIn and Sales Navigator
+- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
+- **Sales forecast:** see what's likely to close, on Pro
+
 Here are some things I like about Omniscient:
 
 - [Finds companies like your best clients](/product/find-leads/)
@@ -103,6 +119,19 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 folk feels like a shared address book, but a really good one. You can make groups like "past clients", "journalists", or "people to grab coffee with", then write to a whole group with everyone's name filled in. You can add people from LinkedIn in one click.
 
+Here are folk's main features:
+
+- **Deals and custom objects:** from Premium
+- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan
+- **Unlimited contacts:** on every plan
+- **Pipeline views:** a board of your contacts, on every plan
+- **Call recording:** from the mobile app, with a transcript and summary, on every plan
+- **MCP:** search and update folk from Claude or ChatGPT, on every plan
+- **Email sequences:** automated follow-ups, from Premium
+- **Dashboards:** from Premium
+- **API, Zapier, and Make:** from Premium
+
 Here are some things I like about folk:
 
 - Groups are a great fit for how agencies work
@@ -127,6 +156,19 @@ Not every agency sells the same way. You might have retainers, one-off projects,
 
 It also creates your contacts and companies from your inbox, so you're not starting from an empty screen.
 
+Here are Attio's main features:
+
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **MCP:** connect Claude or ChatGPT to your workspace, on every plan
+- **Sequences:** automated outreach, from Pro
+- **Call intelligence:** recording and notes for your calls, from Pro
+- **Custom objects:** from Pro
+- **SSO and audit logs:** an add-on for Pro, and included with Ultra
+
 Here are some things I like about Attio:
 
 - Free for three people
@@ -148,6 +190,21 @@ Overall, it's my favorite free option for a small agency. If you need to share e
 - **What I like:** Your whole team can look for free on paid plans
 
 If your clients are on HubSpot, it makes sense to use it yourself. You'll get better at it, and it can run your own newsletter, forms, and case study downloads too.
+
+Here are HubSpot's main features:
+
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Email tracking:** get a notification when someone opens your email
+- **Email templates:** save your best emails and share them with your team
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Meeting links:** let people book a time on your calendar
+- **Reporting dashboard:** one place for your sales, marketing, and support numbers
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **App marketplace:** connects to over 2,000 apps
+- **Mobile app:** for iPhone and Android
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forecasting:** also on Professional
 
 Here are some things I like about HubSpot:
 
@@ -171,6 +228,17 @@ Overall, it's an easy choice for marketing agencies. Three people [pay $60 a mon
 
 You win a pitch, and the brief, the deadlines, and the people are on a project board. Since your clients and projects are in the same place, you can also see what's wrapping up soon. That's huge for an agency.
 
+Here are monday CRM's main features:
+
+- **Unlimited pipelines:** change them yourself, on every plan
+- **Free viewers:** as many read-only users as you want, on every plan
+- **Contacts and deals:** 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro
+- **Two-way email:** with Gmail and Outlook, from Standard
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **Email sequences and mass emails:** from Pro
+- **AI credits:** 6,000 one-time credits to try the AI features
+- **24/7 support:** on every plan
+
 Here are some things I like about monday CRM:
 
 - Sales and projects live together
@@ -192,6 +260,20 @@ Overall, it's the best pick if you want one tool for sales and delivery. Three p
 - **What I like:** It connects to Xero and QuickBooks
 
 Capsule is a calmer version of what monday does. You get a pipeline and project boards, and you can check whether a client has paid before you agree to "one small extra change".
+
+Here are Capsule's main features:
+
+- **Project boards:** manage the work after you win it, with five on Growth
+- **Contacts:** 250 on Free, 30,000 on Starter, and 60,000 on Growth
+- **Sales pipelines:** one on Free and five on Growth
+- **Email templates:** from Starter
+- **Shared mailbox:** your whole team can answer from an address like sales@, from Starter
+- **Accounting:** connects to Xero and QuickBooks
+- **Email sync:** logs your Gmail and Outlook emails, from Growth
+- **Workflow automations:** from Growth
+- **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
+- **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
+- **AI connectors:** use Capsule from ChatGPT or Claude, from Growth
 
 Here are some things I like about Capsule:
 
@@ -215,6 +297,21 @@ Overall, it's a lovely tool for a small studio. Three people [pay $108 a month](
 
 If you can't get your team to open another tab, try Copper. It sits next to your Gmail, so when a client writes, you see their projects and notes beside the email.
 
+Here are Copper's main features:
+
+- **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
+- **Google Contacts and Drive sync:** people and files stay connected, on every plan
+- **Task automation:** creates your to-dos for you, on every plan
+- **Email templates:** on every plan
+- **LinkedIn:** add someone as a contact in one click, on every plan
+- **Mobile apps:** on every plan
+- **Pipelines:** basic ones on every plan, with won and lost tracking from Professional
+- **Workflow automation:** from Professional
+- **Bulk email and open tracking:** from Professional
+- **Reports:** activity and pipeline reports from Professional, and custom ones on Business
+- **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
+- **Email series:** automated follow-ups, on Business
+
 Here are some things I like about Copper:
 
 - Feels like part of Google
@@ -236,6 +333,21 @@ Overall, it's great for Google teams, but it's not cheap. Three people [pay $177
 - **What I like:** You can see which pitches have gone quiet
 
 If you send ten proposals a month, you need to know which ones to chase. Pipedrive puts them all on a board, and you can have cards turn red when they've been sitting too long.
+
+Here are Pipedrive's main features:
+
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Unlimited contacts:** no cap on any plan
+- **Email sync:** from Growth, with one account a user
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Forecast view:** your expected revenue by stage, from Growth
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
+- **AI email writing:** from Premium
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
 Here are some things I like about Pipedrive:
 
@@ -259,6 +371,19 @@ Overall, it's great for winning the work and less useful for the years after tha
 
 Salesflare builds each client record from your emails, meetings, and signatures. And when a dream client comes along, you can check whether someone on your team already knows a person there.
 
+Here are Salesflare's main features:
+
+- **Automatic contact details:** pulled from emails, signatures, and social profiles, on every plan
+- **Sidebar:** works inside Gmail, Outlook, and LinkedIn, on every plan
+- **Email campaigns:** personalized emails to a list, on every plan
+- **Relationship view:** see who on your team knows whom
+- **No hidden limits:** on contacts, custom fields, or pipelines
+- **Mobile apps:** for iPhone and Android
+- **Multi-step email workflows:** automatic follow-ups, from Pro
+- **User permissions:** choose who can see, edit, or delete things, from Pro
+- **Custom dashboards and reports:** from Pro
+- **Lead credits:** 5 on Growth and 100 on Pro, for finding new people
+
 Here are some things I like about Salesflare:
 
 - Keeps itself up to date
@@ -281,6 +406,19 @@ Overall, if you hate admin, this one's for you. Three people [pay $87 a month](h
 
 Streak adds pipelines to your inbox. They kind of look like spreadsheets, and you can use them for pitches, partners, press, or whatever else you're tracking.
 
+Here are Streak's main features:
+
+- **Pipelines inside Gmail:** your deals sit right next to your inbox, on every paid plan
+- **Unlimited contacts, pipelines, and records:** on every paid plan
+- **Email and link tracking:** see who opened and clicked, even on the free plan
+- **Mail merge:** 50 sends a day on the free plan, and more when you pay
+- **Snippets:** reusable bits of text for emails you write a lot
+- **Contact enrichment:** fills in details about your contacts, on every paid plan
+- **AI credits:** 20 per user a month on Pro and 150 on Pro+, for things like deal summaries
+- **MCP:** find deals and update records from Claude, ChatGPT, or Gemini
+- **Automations and integrations:** Zapier, Slack, and Calendly, from Pro+
+- **Setup help:** pipeline setup, data import, and team training on every paid plan
+
 Here are some things I like about Streak:
 
 - There's nothing new to open
@@ -302,6 +440,19 @@ Overall, it's a really nice way to work if there are only a few of you. Three pe
 - **What I like:** There's only one plan
 
 Nimble works with both Microsoft 365 and Google. It builds contact profiles from email and the web, and you can see them without leaving Outlook.
+
+Here are Nimble's main features:
+
+- **Prospector:** an extension that brings Nimble into Gmail, Outlook, social sites, and the web
+- **Google Workspace and Microsoft 365 sync:** your emails, calendars, and contacts in one place
+- **25,000 contacts:** plus deals, tasks, and pipelines
+- **AI Sequences:** automated follow-ups that still sound personal
+- **Workflows:** run any repeating process as a board or a list
+- **Stay-in-touch reminders:** weekly, monthly, or whatever you choose
+- **Group messages:** up to 1,000 personalized emails per user a month, with open and click tracking
+- **Tags and saved segments:** group your contacts and find them again fast
+- **MCP:** use Nimble from Claude and ChatGPT
+- **Real people for support:** by chat and email, plus daily live Q&A sessions
 
 Here are some things I like about Nimble:
 

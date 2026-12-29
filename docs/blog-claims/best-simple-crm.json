@@ -97,6 +97,72 @@
       "claim": "Salesflare shows who knows whom in your team",
       "status": "supported",
       "evidence": "https://salesflare.com/"
+    },
+    {
+      "id": "features-omniscient",
+      "claim": "Feature list: Lead lists: describe your buyer in a sentence and get a list of people with verified work emails; Email outreach: write a sequence once and it goes out from your own mailbox until someone replies; Email sync: works with Gmail and Outlook, and goes back up to a year; Calendar sync: your meetings get saved to the right person and deal by themselves; Pipeline board: drag deals from the first call to won; Clean data: merges duplicates, fills in missing details, and lets you undo changes; Custom objects and fields: track whatever your business needs, not just contacts and deals; Chrome extension: save people from LinkedIn and Sales Navigator; MCP: use your CRM from Claude, ChatGPT, or Cursor; LinkedIn automation: connection requests and messages, included from Multichannel; Call notes and meeting briefs: from Zoom, Google Meet, and Teams, on Pro; Ask Otto and deal updates: ask about any customer, and approve suggested changes to your deals, on Pro; Sales forecast: see what's likely to close, on Pro",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-less-annoying-crm",
+      "claim": "Feature list: Contact history: notes, follow-ups, meetings, and emails on one page; Email sync: connect your Google or Outlook inbox and emails get logged for you; Calendar sync: works with Google and Outlook, and saves meetings to the right contact; Tasks and reminders: each follow-up is linked to a contact; Daily email: a list every morning of who you need to get back to; Pipelines: track each lead from start to close; Team sharing: share your notes and choose who sees what; File storage: 25GB for each user; Integrations: Mailchimp and Zapier; Mobile app: for iPhone and Android; Free phone and email support: for everyone, even during the trial",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Unlimited contacts: no cap on any plan; Email sync: from Growth, with one account a user; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Automations: 50 per company on Growth and 150 on Premium; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; AI email writing: from Premium; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-capsule",
+      "claim": "Feature list: Contacts: 250 on Free, 30,000 on Starter, and 60,000 on Growth; Sales pipelines: one on Free and five on Growth; Email templates: from Starter; Shared mailbox: your whole team can answer from an address like sales@, from Starter; Accounting: connects to Xero and QuickBooks; Project boards: manage the work after you win it, with five on Growth; Email sync: logs your Gmail and Outlook emails, from Growth; Workflow automations: from Growth; Reports and dashboards: forecast, conversions, and lost deals, from Growth; AI enrichment and summaries: fills in details and sums up recent activity, from Growth; AI connectors: use Capsule from ChatGPT or Claude, from Growth",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Email, calendar, and WhatsApp sync: on every plan; Unlimited contacts: on every plan; Pipeline views: a board of your contacts, on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; Email sequences: automated follow-ups, from Premium; Deals and custom objects: from Premium; Dashboards: from Premium; API, Zapier, and Make: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-bigin",
+      "claim": "Feature list: Pipelines: one on Free, three on Express, and five on Premier; Records: 500 on Free, 50,000 on Express, and 100,000 on Premier; Built-in phone: make, receive, and record calls, on every plan; Booking page: let clients pick a time, on every plan; Web forms: collect leads from your site without code, on every plan; Business card scanner: on every plan; Automations: 3 on Free, 30 on Express, and 50 on Premier; Mobile apps: for iPhone, iPad, Android, and Mac; Email and WhatsApp: connect Gmail, Outlook, or WhatsApp Business, from Express; QuickBooks and payment links: from Express; Sequences and AI writing: from Premier",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-streak",
+      "claim": "Feature list: Pipelines inside Gmail: your deals sit right next to your inbox, on every paid plan; Unlimited contacts, pipelines, and records: on every paid plan; Email and link tracking: see who opened and clicked, even on the free plan; Mail merge: 50 sends a day on the free plan, and more when you pay; Snippets: reusable bits of text for emails you write a lot; Contact enrichment: fills in details about your contacts, on every paid plan; AI credits: 20 per user a month on Pro and 150 on Pro+, for things like deal summaries; MCP: find deals and update records from Claude, ChatGPT, or Gemini; Automations and integrations: Zapier, Slack, and Calendly, from Pro+; Setup help: pipeline setup, data import, and team training on every paid plan",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-copper",
+      "claim": "Feature list: Gmail and Calendar extension: see and update your CRM without leaving Google, on every plan; Google Contacts and Drive sync: people and files stay connected, on every plan; Task automation: creates your to-dos for you, on every plan; Email templates: on every plan; LinkedIn: add someone as a contact in one click, on every plan; Mobile apps: on every plan; Pipelines: basic ones on every plan, with won and lost tracking from Professional; Workflow automation: from Professional; Bulk email and open tracking: from Professional; Reports: activity and pipeline reports from Professional, and custom ones on Business; Integrations: Slack, QuickBooks, Mailchimp, and DocuSign, from Professional; Email series: automated follow-ups, on Business",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesflare",
+      "claim": "Feature list: Automatic contact details: pulled from emails, signatures, and social profiles, on every plan; Sidebar: works inside Gmail, Outlook, and LinkedIn, on every plan; Email campaigns: personalized emails to a list, on every plan; Relationship view: see who on your team knows whom; No hidden limits: on contacts, custom fields, or pipelines; Mobile apps: for iPhone and Android; Multi-step email workflows: automatic follow-ups, from Pro; User permissions: choose who can see, edit, or delete things, from Pro; Custom dashboards and reports: from Pro; Lead credits: 5 on Growth and 100 on Pro, for finding new people",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nimble",
+      "claim": "Feature list: Prospector: an extension that brings Nimble into Gmail, Outlook, social sites, and the web; Google Workspace and Microsoft 365 sync: your emails, calendars, and contacts in one place; 25,000 contacts: plus deals, tasks, and pipelines; AI Sequences: automated follow-ups that still sound personal; Workflows: run any repeating process as a board or a list; Stay-in-touch reminders: weekly, monthly, or whatever you choose; Group messages: up to 1,000 personalized emails per user a month, with open and click tracking; Tags and saved segments: group your contacts and find them again fast; MCP: use Nimble from Claude and ChatGPT; Real people for support: by chat and email, plus daily live Q&A sessions",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-clarify",
+      "claim": "Feature list: Unlimited seats: invite everyone, on every plan; Automatic capture: from Gmail or Outlook, your calendar, Google Meet, and Zoom; Call recorder: on every plan, and recording doesn't use credits; Meeting summaries: 30 credits each; Deal and meeting intelligence: keeps your deals up to date from what was said; AI sales agent: on every plan, including Free; Enrichment: fills in contact details without using credits; Email campaigns: one at a time on Free; LinkedIn integration: from Starter; Custom objects: up to 2 on Starter; Workflow automation: from Growth",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

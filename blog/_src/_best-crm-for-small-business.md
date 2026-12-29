@@ -83,6 +83,22 @@ Say you sell coffee machines to offices. You can type "office managers at compan
 
 When someone replies, everything is already saved. So you get the lead list, the outreach, and the CRM in one tool.
 
+Here are Omniscient's main features:
+
+- **Pipeline board:** drag deals from the first call to won
+- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
+- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
+- **Email sync:** works with Gmail and Outlook, and goes back up to a year
+- **Calendar sync:** your meetings get saved to the right person and deal by themselves
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
+- **Chrome extension:** save people from LinkedIn and Sales Navigator
+- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
+- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
+- **Sales forecast:** see what's likely to close, on Pro
+
 Here are some things I like about Omniscient:
 
 - [Finds new business customers from one sentence](/product/find-leads/)
@@ -124,6 +140,21 @@ HubSpot is a sales and marketing CRM. When someone fills in a form on your websi
 
 If there are one or two of you, start with the free plan and stay on it for as long as you can. It's really good.
 
+Here are HubSpot's main features:
+
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Email tracking:** get a notification when someone opens your email
+- **Email templates:** save your best emails and share them with your team
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Meeting links:** let people book a time on your calendar
+- **Reporting dashboard:** one place for your sales, marketing, and support numbers
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **App marketplace:** connects to over 2,000 apps
+- **Mobile app:** for iPhone and Android
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forecasting:** also on Professional
+
 Here are some things I like about HubSpot:
 
 - Free for two users and 1,000 contacts
@@ -158,6 +189,20 @@ You have to respect the name. Less Annoying CRM has one plan with everything in 
 
 It's only made for small businesses, so there are no AI agents or lead lists. But you can learn the whole thing by lunch.
 
+Here are Less Annoying CRM's main features:
+
+- **Pipelines:** track each lead from start to close
+- **Contact history:** notes, follow-ups, meetings, and emails on one page
+- **Email sync:** connect your Google or Outlook inbox and emails get logged for you
+- **Calendar sync:** works with Google and Outlook, and saves meetings to the right contact
+- **Tasks and reminders:** each follow-up is linked to a contact
+- **Daily email:** a list every morning of who you need to get back to
+- **Team sharing:** share your notes and choose who sees what
+- **File storage:** 25GB for each user
+- **Integrations:** Mailchimp and Zapier
+- **Mobile app:** for iPhone and Android
+- **Free phone and email support:** for everyone, even during the trial
+
 Here are some things I like about Less Annoying CRM:
 
 - One price, with no plans to compare
@@ -181,6 +226,20 @@ Overall, if you just want something simple that works, this is it. A team of fou
 Bigin is the small version of Zoho CRM. The free plan is for a single user and gives you 500 records, three automations, a booking page, and a phone. That's pretty generous when you're just starting out.
 
 The paid plans add a QuickBooks connection and payment links, so a customer can pay right from your message.
+
+Here are Bigin's main features:
+
+- **Pipelines:** one on Free, three on Express, and five on Premier
+- **Records:** 500 on Free, 50,000 on Express, and 100,000 on Premier
+- **Built-in phone:** make, receive, and record calls, on every plan
+- **Booking page:** let clients pick a time, on every plan
+- **Web forms:** collect leads from your site without code, on every plan
+- **Business card scanner:** on every plan
+- **Automations:** 3 on Free, 30 on Express, and 50 on Premier
+- **Mobile apps:** for iPhone, iPad, Android, and Mac
+- **Email and WhatsApp:** connect Gmail, Outlook, or WhatsApp Business, from Express
+- **QuickBooks and payment links:** from Express
+- **Sequences and AI writing:** from Premier
 
 Here are some things I like about Bigin:
 
@@ -206,6 +265,21 @@ Pipedrive shows your sales as cards in columns. Think new, quoted, waiting, and 
 
 If you've never used a CRM before, this is one of the easiest to get your head around.
 
+Here are Pipedrive's main features:
+
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Unlimited contacts:** no cap on any plan
+- **Email sync:** from Growth, with one account a user
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Forecast view:** your expected revenue by stage, from Growth
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
+- **AI email writing:** from Premium
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
+
 Here are some things I like about Pipedrive:
 
 - The board is clear and nice to use
@@ -227,6 +301,20 @@ Overall, it's a solid sales CRM. Just look at Growth instead of Lite, or you'll 
 - **What I like:** Sales and projects are in the same tool
 
 With Capsule, you get a sales pipeline with project boards next to it. So when you win a deal, it can turn into a project with its own steps, and both stay on the same customer. It also connects to Xero and QuickBooks.
+
+Here are Capsule's main features:
+
+- **Sales pipelines:** one on Free and five on Growth
+- **Contacts:** 250 on Free, 30,000 on Starter, and 60,000 on Growth
+- **Email templates:** from Starter
+- **Shared mailbox:** your whole team can answer from an address like sales@, from Starter
+- **Accounting:** connects to Xero and QuickBooks
+- **Project boards:** manage the work after you win it, with five on Growth
+- **Email sync:** logs your Gmail and Outlook emails, from Growth
+- **Workflow automations:** from Growth
+- **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
+- **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
+- **AI connectors:** use Capsule from ChatGPT or Claude, from Growth
 
 Here are some things I like about Capsule:
 
@@ -260,6 +348,20 @@ A team of four pays $144 a month on Growth, or $72 on Starter if you don't mind 
 
 If your customer list is spread across three spreadsheets that don't match, you'll like Nutshell. Onboarding and data migration are free, and every plan comes with live support.
 
+Here are Nutshell's main features:
+
+- **Unlimited contacts and storage:** on every plan
+- **Email sync:** on every plan
+- **Calendar sync:** one-way or two-way, with Google and Office 365
+- **Web chat, forms, and landing pages:** to catch leads from your website, on every plan
+- **AI chatbot:** on every plan
+- **Activity reports and sales quotas:** from Growth
+- **Lead assignment rules:** send new leads to the right rep, from Growth
+- **Sales automation:** from Pro
+- **Meeting scheduler:** from Pro
+- **Email marketing:** an add-on, at $25 a month for 1,000 contacts
+- **Free help:** live support, onboarding, and moving your data over
+
 Here are some things I like about Nutshell:
 
 - Free onboarding and data migration
@@ -284,6 +386,17 @@ monday CRM is a set of colorful boards you can shape however you want. Need a co
 
 The only downside to all that freedom is that you can also make a mess. I'd have one person own the setup.
 
+Here are monday CRM's main features:
+
+- **Unlimited pipelines:** change them yourself, on every plan
+- **Free viewers:** as many read-only users as you want, on every plan
+- **Contacts and deals:** 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro
+- **Two-way email:** with Gmail and Outlook, from Standard
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **Email sequences and mass emails:** from Pro
+- **AI credits:** 6,000 one-time credits to try the AI features
+- **24/7 support:** on every plan
+
 Here are some things I like about monday CRM:
 
 - Easy to fit around your business
@@ -305,6 +418,19 @@ Overall, it's a good pick if your team likes building their own system. Seats co
 - **What I like:** The phone is built into the cheapest plan
 
 Freshsales has the lowest price per user on this list, and you still get phone, chat, and email. If customers call or message you all day, whoever picks up can see their history.
+
+Here are Freshsales' main features:
+
+- **Phone, chat, and email:** built in, from Growth
+- **Kanban view:** see your deals on a board, from Growth
+- **Contact lifecycle stages:** know who's a lead and who's a customer, from Growth
+- **Email templates and custom fields:** from Growth
+- **Basic workflows:** from Growth
+- **Sales sequences:** automated follow-ups, from Pro
+- **Contact scoring:** see who to call first, from Pro
+- **Deal insights and territories:** from Pro
+- **Forecasting insights:** on Enterprise
+- **Freddy AI Agent:** a chatbot with 500 sessions included once, then $49 per 100
 
 Here are some things I like about Freshsales:
 
@@ -328,6 +454,21 @@ Overall, it's a really good deal. A team of four [pays $36 a month](https://www.
 
 Copper lives inside Gmail. You open an email from a customer, and their details, notes, and tasks are right next to it. It works in Google Calendar too.
 
+Here are Copper's main features:
+
+- **Pipelines:** basic ones on every plan, with won and lost tracking from Professional
+- **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
+- **Google Contacts and Drive sync:** people and files stay connected, on every plan
+- **Task automation:** creates your to-dos for you, on every plan
+- **Email templates:** on every plan
+- **LinkedIn:** add someone as a contact in one click, on every plan
+- **Mobile apps:** on every plan
+- **Workflow automation:** from Professional
+- **Bulk email and open tracking:** from Professional
+- **Reports:** activity and pipeline reports from Professional, and custom ones on Business
+- **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
+- **Email series:** automated follow-ups, on Business
+
 Here are some things I like about Copper:
 
 - Almost nothing to learn if you know Gmail
@@ -349,6 +490,19 @@ Overall, it's a great CRM for Google teams, but you'll want Professional. For fo
 - **What I like:** It fills itself in
 
 Salesflare reads your email and calendar and does the data entry for you. Names, job titles, even the phone numbers in people's signatures. There's also a sidebar for Gmail, Outlook, and LinkedIn.
+
+Here are Salesflare's main features:
+
+- **Automatic contact details:** pulled from emails, signatures, and social profiles, on every plan
+- **Sidebar:** works inside Gmail, Outlook, and LinkedIn, on every plan
+- **Email campaigns:** personalized emails to a list, on every plan
+- **Relationship view:** see who on your team knows whom
+- **No hidden limits:** on contacts, custom fields, or pipelines
+- **Mobile apps:** for iPhone and Android
+- **Multi-step email workflows:** automatic follow-ups, from Pro
+- **User permissions:** choose who can see, edit, or delete things, from Pro
+- **Custom dashboards and reports:** from Pro
+- **Lead credits:** 5 on Growth and 100 on Pro, for finding new people
 
 Here are some things I like about Salesflare:
 
@@ -374,6 +528,19 @@ Starter Suite is Salesforce with most of the hard parts hidden. It covers sales,
 
 If you think you'll have 50 people in two years, starting here can save you a big move. If not, you're paying for a future you may not need.
 
+Here are Salesforce's main features:
+
+- **Sales, service, marketing, and commerce:** all in one app on Starter
+- **Gmail and Outlook integration:** on every plan
+- **Automatic sync:** emails, events, and contacts, on Starter
+- **Slack:** included with Starter at no extra cost
+- **Mobile app:** from Starter
+- **Quotes and forecasting:** from Pro Suite
+- **Flow Builder:** for automations, with 5 flows on Pro Suite
+- **API access:** a paid extra on Pro Suite
+- **Deal scoring and call insights:** from Core, at $195 a user
+- **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
+
 Here are some things I like about Starter Suite:
 
 - You can stay with Salesforce at any size
@@ -395,6 +562,21 @@ Overall, it's a good choice for big plans. A team of four [pays $100 a month](ht
 - **What I like:** Every call logs itself
 
 Close puts calls, texts, and emails in one window. If your team spends the day dialing, it'll save you a ton of time, because nobody has to write down that they made a call.
+
+Here are Close's main features:
+
+- **Built-in calling:** on every plan, with calls billed on top
+- **Texting:** send texts from the CRM, also billed on top
+- **Calendar search:** finds past and upcoming meetings with your contacts
+- **Zoom recordings:** pulls in cloud recordings if you have a paid Zoom plan
+- **Workflows:** automated emails, texts, and next steps, from Growth
+- **Power Dialer:** calls through a list for you, from Growth
+- **Predictive Dialer:** on Scale
+- **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
+- **Chloe and AI Agents:** on every plan
+- **MCP:** use Close from ChatGPT or Claude, on every plan
+- **Unlimited users and leads:** from Essentials
+- **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
 
 Here are some things I like about Close:
 

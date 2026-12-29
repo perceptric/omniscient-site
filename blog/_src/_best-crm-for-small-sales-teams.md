@@ -70,6 +70,22 @@ The part I'd use the most as a manager is the chat. You can ask "which deals wen
 
 ![Otto answering a question about this week's deals with a list of deals and the reason each one needs attention](/assets/blog/product/otto-deals-this-week.webp "Ask about your deals and get the list")
 
+Here are Omniscient's main features:
+
+- **Pipeline board:** drag deals from the first call to won
+- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
+- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
+- **Email sync:** works with Gmail and Outlook, and goes back up to a year
+- **Calendar sync:** your meetings get saved to the right person and deal by themselves
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
+- **Chrome extension:** save people from LinkedIn and Sales Navigator
+- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
+- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
+- **Sales forecast:** see what's likely to close, on Pro
+
 Here are some things I like about Omniscient:
 
 - [Lead lists](/product/find-leads/) and [sequences](/product/outreach/) come with the first plan
@@ -110,6 +126,21 @@ Pipedrive is a sales CRM built around a board. Each column is a stage and each c
 
 For a small team, I'd skip Lite. It doesn't have email sync or automations. Growth has both, plus a forecast view.
 
+Here are Pipedrive's main features:
+
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Unlimited contacts:** no cap on any plan
+- **Email sync:** from Growth, with one account a user
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Forecast view:** your expected revenue by stage, from Growth
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
+- **AI email writing:** from Premium
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
+
 Here are some things I like about Pipedrive:
 
 - Everyone will understand it in an afternoon
@@ -133,6 +164,21 @@ Overall, it's a great CRM if you mostly want your deals organized. Just watch th
 If your reps make 60 calls a day, get Close. They finish one call and the next one is ready to go. Texts and emails are in the same place, and every call is saved to the right lead.
 
 It does get expensive though. Automated follow-up and the Power Dialer both start on Growth, which costs almost three times as much as Essentials.
+
+Here are Close's main features:
+
+- **Built-in calling:** on every plan, with calls billed on top
+- **Texting:** send texts from the CRM, also billed on top
+- **Calendar search:** finds past and upcoming meetings with your contacts
+- **Zoom recordings:** pulls in cloud recordings if you have a paid Zoom plan
+- **Workflows:** automated emails, texts, and next steps, from Growth
+- **Power Dialer:** calls through a list for you, from Growth
+- **Predictive Dialer:** on Scale
+- **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
+- **Chloe and AI Agents:** on every plan
+- **MCP:** use Close from ChatGPT or Claude, on every plan
+- **Unlimited users and leads:** from Essentials
+- **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
 
 Here are some things I like about Close:
 
@@ -158,6 +204,21 @@ If you have someone in marketing filling your calendar, HubSpot is hard to beat.
 
 The issue is the gap between plans. Starter looks perfect for five people, but sequences and forecasting are on Professional.
 
+Here are HubSpot's main features:
+
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Email tracking:** get a notification when someone opens your email
+- **Email templates:** save your best emails and share them with your team
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Meeting links:** let people book a time on your calendar
+- **Reporting dashboard:** one place for your sales, marketing, and support numbers
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **App marketplace:** connects to over 2,000 apps
+- **Mobile app:** for iPhone and Android
+- **Forecasting:** also on Professional
+
 Here are some things I like about HubSpot:
 
 - Marketing and sales see the same contact
@@ -182,6 +243,19 @@ Attio is super flexible. Say you sell safety training to factories. You could tr
 
 You do need one person on the team who enjoys building this stuff. Without them, you'll end up with a really pretty contact list.
 
+Here are Attio's main features:
+
+- **Call intelligence:** recording and notes for your calls, from Pro
+- **Sequences:** automated outreach, from Pro
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **MCP:** connect Claude or ChatGPT to your workspace, on every plan
+- **Custom objects:** from Pro
+- **SSO and audit logs:** an add-on for Pro, and included with Ultra
+
 Here are some things I like about Attio:
 
 - It fits almost any sales process
@@ -203,6 +277,19 @@ Overall, if other CRMs feel too rigid, give Attio a try. Extra seats are $35 on 
 - **What I like:** It syncs with WhatsApp
 
 folk is a lightweight CRM for relationships. You find someone on LinkedIn, click a button, and they're in your CRM along with your WhatsApp and email history.
+
+Here are folk's main features:
+
+- **Pipeline views:** a board of your contacts, on every plan
+- **Email sequences:** automated follow-ups, from Premium
+- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan
+- **Unlimited contacts:** on every plan
+- **Call recording:** from the mobile app, with a transcript and summary, on every plan
+- **MCP:** search and update folk from Claude or ChatGPT, on every plan
+- **Deals and custom objects:** from Premium
+- **Dashboards:** from Premium
+- **API, Zapier, and Make:** from Premium
 
 Here are some things I like about folk:
 
@@ -226,6 +313,19 @@ Overall, it's great if most of your deals start with an intro. Five people [pay 
 
 Every sales manager has had to beg their team to update the CRM. Salesflare kind of solves that. It reads emails, meetings, and signatures, then builds the timeline for you.
 
+Here are Salesflare's main features:
+
+- **Multi-step email workflows:** automatic follow-ups, from Pro
+- **Automatic contact details:** pulled from emails, signatures, and social profiles, on every plan
+- **Sidebar:** works inside Gmail, Outlook, and LinkedIn, on every plan
+- **Email campaigns:** personalized emails to a list, on every plan
+- **Relationship view:** see who on your team knows whom
+- **No hidden limits:** on contacts, custom fields, or pipelines
+- **Mobile apps:** for iPhone and Android
+- **User permissions:** choose who can see, edit, or delete things, from Pro
+- **Custom dashboards and reports:** from Pro
+- **Lead credits:** 5 on Growth and 100 on Pro, for finding new people
+
 Here are some things I like about Salesflare:
 
 - Very little data entry
@@ -247,6 +347,20 @@ Overall, it's a really good pick for small B2B teams. Five people [pay $245 a mo
 - **What I like:** Migration is free on every plan
 
 Switching CRMs is a pain, and it's worse when the manager also has to sell. Nutshell will import your data and help you set everything up for free. Support is live, too.
+
+Here are Nutshell's main features:
+
+- **Unlimited contacts and storage:** on every plan
+- **Email sync:** on every plan
+- **Calendar sync:** one-way or two-way, with Google and Office 365
+- **Web chat, forms, and landing pages:** to catch leads from your website, on every plan
+- **AI chatbot:** on every plan
+- **Activity reports and sales quotas:** from Growth
+- **Lead assignment rules:** send new leads to the right rep, from Growth
+- **Sales automation:** from Pro
+- **Meeting scheduler:** from Pro
+- **Email marketing:** an add-on, at $25 a month for 1,000 contacts
+- **Free help:** live support, onboarding, and moving your data over
 
 Here are some things I like about Nutshell:
 
@@ -270,6 +384,17 @@ Overall, if the move itself is what's holding you back, go with Nutshell. Five p
 
 If someone has to deliver the thing you just sold, monday CRM makes sense. You win the deal, and the work shows up on a board right next to it. The people doing the work can look for free as viewers.
 
+Here are monday CRM's main features:
+
+- **Unlimited pipelines:** change them yourself, on every plan
+- **Email sequences and mass emails:** from Pro
+- **Free viewers:** as many read-only users as you want, on every plan
+- **Contacts and deals:** 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro
+- **Two-way email:** with Gmail and Outlook, from Standard
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **AI credits:** 6,000 one-time credits to try the AI features
+- **24/7 support:** on every plan
+
 Here are some things I like about monday CRM:
 
 - Sales and delivery are side by side
@@ -291,6 +416,19 @@ Overall, it's the lowest price we could confirm for automated follow-up. Five pe
 - **What I like:** There's a phone on every plan
 
 Freshsales gives you phone, chat, and email on its cheapest plan. Move up to Pro and you also get sequences and lead scoring, which helps your team decide who to call first.
+
+Here are Freshsales' main features:
+
+- **Sales sequences:** automated follow-ups, from Pro
+- **Phone, chat, and email:** built in, from Growth
+- **Kanban view:** see your deals on a board, from Growth
+- **Contact lifecycle stages:** know who's a lead and who's a customer, from Growth
+- **Email templates and custom fields:** from Growth
+- **Basic workflows:** from Growth
+- **Contact scoring:** see who to call first, from Pro
+- **Deal insights and territories:** from Pro
+- **Forecasting insights:** on Enterprise
+- **Freddy AI Agent:** a chatbot with 500 sessions included once, then $49 per 100
 
 Here are some things I like about Freshsales:
 
@@ -315,6 +453,19 @@ Overall, you get a lot for the money. Five people [pay $195 a month](https://www
 Sometimes you don't get to choose. An investor or parent company wants Salesforce, so that's what you're using. And there are good reasons for it. It connects to everything, and it's easy to hire people who already know it.
 
 For five people, I'd go with Pro Suite. You get quotes and forecasting without the full weight of the bigger editions.
+
+Here are Salesforce's main features:
+
+- **Sales, service, marketing, and commerce:** all in one app on Starter
+- **Gmail and Outlook integration:** on every plan
+- **Automatic sync:** emails, events, and contacts, on Starter
+- **Slack:** included with Starter at no extra cost
+- **Mobile app:** from Starter
+- **Quotes and forecasting:** from Pro Suite
+- **Flow Builder:** for automations, with 5 flows on Pro Suite
+- **API access:** a paid extra on Pro Suite
+- **Deal scoring and call insights:** from Core, at $195 a user
+- **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
 
 Here are some things I like about Salesforce:
 

@@ -66,6 +66,22 @@ When the call ends, your notes and action items are on the deal. Otto, the AI ag
 
 ![Call notes saved in Omniscient after a meeting, with a summary, action items and the customer's own words](/assets/blog/product/call-notes.webp "Notes after the call, without typing anything")
 
+Here are Omniscient's main features:
+
+- **Calendar sync:** your meetings get saved to the right person and deal by themselves
+- **Email sync:** works with Gmail and Outlook, and goes back up to a year
+- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
+- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
+- **Pipeline board:** drag deals from the first call to won
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
+- **Chrome extension:** save people from LinkedIn and Sales Navigator
+- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
+- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
+- **Sales forecast:** see what's likely to close, on Pro
+
 Here are some things I like about Omniscient:
 
 - Meeting briefs are written for you
@@ -95,6 +111,19 @@ Attio is one of the few CRMs that imports past events as well as future ones. It
 
 On Pro, you also get a call recorder. It asks to join about 30 seconds before the meeting starts, and it leaves if nobody lets it in within 10 minutes.
 
+Here are Attio's main features:
+
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **MCP:** connect Claude or ChatGPT to your workspace, on every plan
+- **Sequences:** automated outreach, from Pro
+- **Call intelligence:** recording and notes for your calls, from Pro
+- **Custom objects:** from Pro
+- **SSO and audit logs:** an add-on for Pro, and included with Ultra
+
 Here are some things I like about Attio:
 
 - Imports your past meetings
@@ -118,6 +147,21 @@ HubSpot gives you a booking link that reads your calendar. When someone books a 
 
 Just read the fine print on the calendar sync. It only covers your primary calendar, starts from the day you connect, and only logs meetings with people who are already contacts.
 
+Here are HubSpot's main features:
+
+- **Meeting links:** let people book a time on your calendar
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Email tracking:** get a notification when someone opens your email
+- **Email templates:** save your best emails and share them with your team
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Reporting dashboard:** one place for your sales, marketing, and support numbers
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **App marketplace:** connects to over 2,000 apps
+- **Mobile app:** for iPhone and Android
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forecasting:** also on Professional
+
 Here are some things I like about HubSpot:
 
 - Booking links and calendar sync are free
@@ -139,6 +183,21 @@ Overall, it's great if leads book calls with you. If you mostly want your old me
 - **What I like:** You click on an event and everything's right there
 
 Copper has a panel in Google Calendar as well as Gmail. Open an event and you'll see the person, their deals, and your last email with them. Your Copper tasks can show up in your calendar too.
+
+Here are Copper's main features:
+
+- **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
+- **Google Contacts and Drive sync:** people and files stay connected, on every plan
+- **Task automation:** creates your to-dos for you, on every plan
+- **Email templates:** on every plan
+- **LinkedIn:** add someone as a contact in one click, on every plan
+- **Mobile apps:** on every plan
+- **Pipelines:** basic ones on every plan, with won and lost tracking from Professional
+- **Workflow automation:** from Professional
+- **Bulk email and open tracking:** from Professional
+- **Reports:** activity and pipeline reports from Professional, and custom ones on Business
+- **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
+- **Email series:** automated follow-ups, on Business
 
 Here are some things I like about Copper:
 
@@ -163,6 +222,20 @@ Add an event in the CRM and it shows up in Google. Add one in Google and it show
 
 You also get an email every morning with your meetings and follow-ups. I'd honestly take that over most dashboards.
 
+Here are Less Annoying CRM's main features:
+
+- **Calendar sync:** works with Google and Outlook, and saves meetings to the right contact
+- **Email sync:** connect your Google or Outlook inbox and emails get logged for you
+- **Contact history:** notes, follow-ups, meetings, and emails on one page
+- **Tasks and reminders:** each follow-up is linked to a contact
+- **Daily email:** a list every morning of who you need to get back to
+- **Pipelines:** track each lead from start to close
+- **Team sharing:** share your notes and choose who sees what
+- **File storage:** 25GB for each user
+- **Integrations:** Mailchimp and Zapier
+- **Mobile app:** for iPhone and Android
+- **Free phone and email support:** for everyone, even during the trial
+
 Here are some things I like about Less Annoying CRM:
 
 - True two-way sync
@@ -183,6 +256,19 @@ Overall, it's the best simple option here.
 - **What I like:** It syncs with several Google Calendars
 
 Say you keep one calendar for clients, one for partners, and one for yourself. Most CRMs will only read one of them. Nimble syncs both ways with several, and it gives you a contact card with background on whoever you're about to meet.
+
+Here are Nimble's main features:
+
+- **Google Workspace and Microsoft 365 sync:** your emails, calendars, and contacts in one place
+- **Prospector:** an extension that brings Nimble into Gmail, Outlook, social sites, and the web
+- **25,000 contacts:** plus deals, tasks, and pipelines
+- **AI Sequences:** automated follow-ups that still sound personal
+- **Workflows:** run any repeating process as a board or a list
+- **Stay-in-touch reminders:** weekly, monthly, or whatever you choose
+- **Group messages:** up to 1,000 personalized emails per user a month, with open and click tracking
+- **Tags and saved segments:** group your contacts and find them again fast
+- **MCP:** use Nimble from Claude and ChatGPT
+- **Real people for support:** by chat and email, plus daily live Q&A sessions
 
 Here are some things I like about Nimble:
 
@@ -207,6 +293,20 @@ Clarify connects to Gmail, Google Calendar, and Meet. It records your calls, wri
 
 The thing to watch is your credits, since each summary uses 30. If you have 18 meetings a week, you'd use about 2,200 credits a month, so the free plan wouldn't cover it.
 
+Here are Clarify's main features:
+
+- **Automatic capture:** from Gmail or Outlook, your calendar, Google Meet, and Zoom
+- **Unlimited seats:** invite everyone, on every plan
+- **Call recorder:** on every plan, and recording doesn't use credits
+- **Meeting summaries:** 30 credits each
+- **Deal and meeting intelligence:** keeps your deals up to date from what was said
+- **AI sales agent:** on every plan, including Free
+- **Enrichment:** fills in contact details without using credits
+- **Email campaigns:** one at a time on Free
+- **LinkedIn integration:** from Starter
+- **Custom objects:** up to 2 on Starter
+- **Workflow automation:** from Growth
+
 Here are some things I like about Clarify:
 
 - Free call recording
@@ -228,6 +328,21 @@ Overall, it's a really good deal if you have a few calls a week. You can see [th
 
 Close finds the meetings with your contacts in Google Calendar and marks them as upcoming, completed, declined, or canceled. So as a manager, you can see how many meetings each rep actually held and not just how many they booked.
 
+Here are Close's main features:
+
+- **Calendar search:** finds past and upcoming meetings with your contacts
+- **Built-in calling:** on every plan, with calls billed on top
+- **Texting:** send texts from the CRM, also billed on top
+- **Zoom recordings:** pulls in cloud recordings if you have a paid Zoom plan
+- **Workflows:** automated emails, texts, and next steps, from Growth
+- **Power Dialer:** calls through a list for you, from Growth
+- **Predictive Dialer:** on Scale
+- **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
+- **Chloe and AI Agents:** on every plan
+- **MCP:** use Close from ChatGPT or Claude, on every plan
+- **Unlimited users and leads:** from Essentials
+- **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
+
 Here are some things I like about Close:
 
 - Clear reporting on meetings
@@ -248,6 +363,21 @@ Overall, it's a solid pick for sales managers. You can see [the plans here](http
 - **What I like:** Meeting summaries are on every plan
 
 Pipedrive syncs with Google Calendar one way or both ways, and it can add a Google Meet link to an activity for you. It also has a tool called Nova that writes a briefing before your meeting and a summary after it.
+
+Here are Pipedrive's main features:
+
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Email sync:** from Growth, with one account a user
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Unlimited contacts:** no cap on any plan
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Forecast view:** your expected revenue by stage, from Growth
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
+- **AI email writing:** from Premium
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
 Here are some things I like about Pipedrive:
 

@@ -10,3 +10,5 @@ These articles are the writing style. Read them right before you write, then wri
 - [16 best AI apps I can't live without](https://www.gumloop.com/blog/best-ai-apps)
 - [8 best open weight AI models](https://www.gumloop.com/blog/open-weight-ai-models)
 - [10 Lindy AI alternatives](https://www.gumloop.com/blog/lindy-ai-alternatives)
+
+One thing to always include in list articles: carefully list the main features of every tool ("Here are Streak's main features:"), with the plan each one starts on. Take them from `docs/blog-tool-facts.md` or the tool's own site, and leave out anything you can't find there.

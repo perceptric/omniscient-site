@@ -69,6 +69,22 @@ On Pro, it also remembers what your clients tell you. So if someone says "ping m
 
 ![Facts about a customer in Omniscient, each shown with the sentence from the email or call it came from](/assets/blog/product/facts-with-quotes.webp "What the client said, saved with the quote")
 
+Here are Omniscient's main features:
+
+- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
+- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
+- **Email sync:** works with Gmail and Outlook, and goes back up to a year
+- **Calendar sync:** your meetings get saved to the right person and deal by themselves
+- **Pipeline board:** drag deals from the first call to won
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
+- **Chrome extension:** save people from LinkedIn and Sales Navigator
+- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
+- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
+- **Sales forecast:** see what's likely to close, on Pro
+
 Here are some things I like about Omniscient:
 
 - Finds people who match your ideal client
@@ -96,6 +112,19 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 folk lets you put people into groups, like "sends me work" or "old coworkers". When you write to a group, each message starts with the right name. It also brings in contacts from LinkedIn and WhatsApp, which is where a lot of consulting work comes from anyway.
 
+Here are folk's main features:
+
+- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan
+- **Unlimited contacts:** on every plan
+- **Pipeline views:** a board of your contacts, on every plan
+- **Call recording:** from the mobile app, with a transcript and summary, on every plan
+- **MCP:** search and update folk from Claude or ChatGPT, on every plan
+- **Email sequences:** automated follow-ups, from Premium
+- **Deals and custom objects:** from Premium
+- **Dashboards:** from Premium
+- **API, Zapier, and Make:** from Premium
+
 Here are some things I like about folk:
 
 - Groups are perfect for staying in touch
@@ -116,6 +145,21 @@ Overall, if your next client is probably someone you already know, get folk. You
 - **What I like:** The free plan includes a booking link
 
 If people find you through your content, HubSpot can catch them. You get forms, a booking link, and a pipeline [for free](https://www.hubspot.com/products/sales). Someone reads your article, fills in the form, and they're in your CRM.
+
+Here are HubSpot's main features:
+
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Email tracking:** get a notification when someone opens your email
+- **Email templates:** save your best emails and share them with your team
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Meeting links:** let people book a time on your calendar
+- **Reporting dashboard:** one place for your sales, marketing, and support numbers
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **App marketplace:** connects to over 2,000 apps
+- **Mobile app:** for iPhone and Android
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forecasting:** also on Professional
 
 Here are some things I like about HubSpot:
 
@@ -138,6 +182,20 @@ Overall, it's the best free CRM for consultants who get inbound leads.
 
 Less Annoying CRM gives you contacts, a calendar, and follow-ups. There's [one plan](https://www.lessannoyingcrm.com/pricing), and if you get stuck, you can talk to a real person. You can learn the whole thing in a morning.
 
+Here are Less Annoying CRM's main features:
+
+- **Contact history:** notes, follow-ups, meetings, and emails on one page
+- **Email sync:** connect your Google or Outlook inbox and emails get logged for you
+- **Calendar sync:** works with Google and Outlook, and saves meetings to the right contact
+- **Tasks and reminders:** each follow-up is linked to a contact
+- **Daily email:** a list every morning of who you need to get back to
+- **Pipelines:** track each lead from start to close
+- **Team sharing:** share your notes and choose who sees what
+- **File storage:** 25GB for each user
+- **Integrations:** Mailchimp and Zapier
+- **Mobile app:** for iPhone and Android
+- **Free phone and email support:** for everyone, even during the trial
+
 Here are some things I like about Less Annoying CRM:
 
 - Very quick to learn
@@ -158,6 +216,20 @@ Overall, it's a safe pick if you've been putting off getting a CRM.
 - **What I like:** It connects to Xero and QuickBooks
 
 When you win the work, Capsule can turn it into a project board with its own steps. And since it connects to your accounting software, you can see who still hasn't paid their invoice.
+
+Here are Capsule's main features:
+
+- **Contacts:** 250 on Free, 30,000 on Starter, and 60,000 on Growth
+- **Sales pipelines:** one on Free and five on Growth
+- **Email templates:** from Starter
+- **Shared mailbox:** your whole team can answer from an address like sales@, from Starter
+- **Accounting:** connects to Xero and QuickBooks
+- **Project boards:** manage the work after you win it, with five on Growth
+- **Email sync:** logs your Gmail and Outlook emails, from Growth
+- **Workflow automations:** from Growth
+- **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
+- **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
+- **AI connectors:** use Capsule from ChatGPT or Claude, from Growth
 
 Here are some things I like about Capsule:
 
@@ -180,6 +252,20 @@ Overall, it's great if you want one tool from proposal to final invoice. I'd go 
 
 A lot of free plans are really just a taste of the paid one. [Bigin's](https://www.zoho.com/crm/zohocrm-pricing.html) is actually made for someone who works alone. You get a pipeline, a booking page, web forms, and a phone.
 
+Here are Bigin's main features:
+
+- **Pipelines:** one on Free, three on Express, and five on Premier
+- **Records:** 500 on Free, 50,000 on Express, and 100,000 on Premier
+- **Built-in phone:** make, receive, and record calls, on every plan
+- **Booking page:** let clients pick a time, on every plan
+- **Web forms:** collect leads from your site without code, on every plan
+- **Business card scanner:** on every plan
+- **Automations:** 3 on Free, 30 on Express, and 50 on Premier
+- **Mobile apps:** for iPhone, iPad, Android, and Mac
+- **Email and WhatsApp:** connect Gmail, Outlook, or WhatsApp Business, from Express
+- **QuickBooks and payment links:** from Express
+- **Sequences and AI writing:** from Premier
+
 Here are some things I like about Bigin:
 
 - It's free and pretty generous
@@ -200,6 +286,19 @@ Overall, it's a great place to start. Just don't import every person you've ever
 - **What I like:** It tells you when it's been too long
 
 Dex isn't really a sales CRM. It's a personal one. It pulls in your contacts from LinkedIn, email, calendar, and WhatsApp, then reminds you when you haven't talked to someone in a while. It even keeps track of birthdays.
+
+Here are Dex's main features:
+
+- **Keep-in-touch reminders:** so you don't lose touch with people
+- **Contact sync:** builds your list from LinkedIn, Gmail, your calendar, and WhatsApp
+- **Birthday alerts:** an easy reason to say hi
+- **LinkedIn sync:** up to 2,500 connections on Premium and 9,000 on Professional
+- **AI research:** look someone up before a meeting, with 10 credits a month on Premium
+- **Mail merge:** on Professional
+- **Outlook:** listed on Professional
+- **API and Zapier:** on Professional
+- **Shared network:** see who on your team knows whom, on Team
+- **Apps everywhere:** mobile, web, desktop, and a browser extension
 
 Here are some things I like about Dex:
 
@@ -222,6 +321,19 @@ Overall, if your business runs on relationships and you don't need a pipeline, D
 
 With Streak, each proposal is a row in your Gmail inbox. Click on it and you'll see all of the emails behind it. It can also write a meeting agenda from the history of a deal, which is great when you have a call in five minutes.
 
+Here are Streak's main features:
+
+- **Pipelines inside Gmail:** your deals sit right next to your inbox, on every paid plan
+- **Unlimited contacts, pipelines, and records:** on every paid plan
+- **Email and link tracking:** see who opened and clicked, even on the free plan
+- **Mail merge:** 50 sends a day on the free plan, and more when you pay
+- **Snippets:** reusable bits of text for emails you write a lot
+- **Contact enrichment:** fills in details about your contacts, on every paid plan
+- **AI credits:** 20 per user a month on Pro and 150 on Pro+, for things like deal summaries
+- **MCP:** find deals and update records from Claude, ChatGPT, or Gemini
+- **Automations and integrations:** Zapier, Slack, and Calendly, from Pro+
+- **Setup help:** pipeline setup, data import, and team training on every paid plan
+
 Here are some things I like about Streak:
 
 - No new app to open
@@ -243,6 +355,20 @@ Overall, it's great if you love working from your inbox and don't mind paying fo
 - **What I like:** You get a notetaker and a CRM in one
 
 Clarify records your calls, writes the summaries, and saves your emails and contacts. The [free plan](https://www.clarify.ai/pricing) gives you enough credits for about 33 summaries a month. For one consultant, that might be all you need.
+
+Here are Clarify's main features:
+
+- **Unlimited seats:** invite everyone, on every plan
+- **Automatic capture:** from Gmail or Outlook, your calendar, Google Meet, and Zoom
+- **Call recorder:** on every plan, and recording doesn't use credits
+- **Meeting summaries:** 30 credits each
+- **Deal and meeting intelligence:** keeps your deals up to date from what was said
+- **AI sales agent:** on every plan, including Free
+- **Enrichment:** fills in contact details without using credits
+- **Email campaigns:** one at a time on Free
+- **LinkedIn integration:** from Starter
+- **Custom objects:** up to 2 on Starter
+- **Workflow automation:** from Growth
 
 Here are some things I like about Clarify:
 

@@ -63,6 +63,20 @@ HubSpot gives you a lot for free. You get contacts, a deal pipeline, email loggi
 
 If there are two of you, I'd start here.
 
+Here are HubSpot's main features:
+
+- **Contact management:** up to 1,000 contacts with their full history
+- **Deal pipeline:** see your sales on a board
+- **Tasks and activities:** keep your to-dos next to your customers
+- **Reporting dashboard:** see how sales are going
+- **Email tracking:** find out when someone opens your email
+- **Email templates:** reuse your best emails
+- **Forms and chatbot builder:** collect leads from your website
+- **Shared inbox and ticketing:** keep customer questions in one place
+- **Breeze:** an AI assistant that researches companies and sums up records
+- **Mobile app:** for iPhone and Android
+- **Over 2,000 app connections:** through the HubSpot marketplace
+
 Here are some things I like about HubSpot's free plan:
 
 - You get a real pipeline and not just a contact list
@@ -85,6 +99,16 @@ Overall, it's the best free CRM for a team of two. When you outgrow it, Starter 
 Not many free plans let you automate anything, but Zoho's does. You also get leads, deals, and web forms. And Zoho says it won't push you to upgrade, so you can stay on it as long as you want.
 
 The big thing that's missing is your inbox. It doesn't connect on the free plan, so customer replies stay in Gmail or Outlook.
+
+Here are Zoho CRM's main features:
+
+- **5,000 records:** shared across everything you store
+- **Three users:** one more than you get with HubSpot
+- **Leads, contacts, and deals:** the basics of a real sales process
+- **Workflow automation:** let the CRM handle simple repeating steps
+- **Web forms:** send leads from your site into the CRM
+- **Individual emails:** up to 50 a day for each user
+- **On Standard:** connect your inbox, get a sales forecast, make calls, and set up automatic follow-ups
 
 Here are some things I like about Zoho CRM's free plan:
 
@@ -110,6 +134,17 @@ Attio connects to your email and calendar for free, then creates your contacts f
 
 There is one odd gap. Your teammates can see that you emailed a customer, and the subject line, but not what you wrote.
 
+Here are Attio's main features:
+
+- **Three seats and 50,000 records:** a lot of room for free
+- **Email and calendar sync:** your team sees subject lines but not the full emails
+- **Automatic records:** contacts and companies get created from your inbox
+- **Automatic enrichment:** company details get filled in for you
+- **Workflows:** with 250 workspace credits a month
+- **Ask Attio:** 200 AI credits per user a month
+- **MCP:** connect Claude or ChatGPT to your CRM
+- **On Pro:** sequences, call intelligence, and custom objects
+
 Here are some things I like about Attio's free plan:
 
 - Email and calendar sync are included
@@ -132,6 +167,19 @@ Overall, this is probably the nicest free CRM to use. Plus is [$40 a month with 
 Most free plans count your users. Clarify doesn't. Ten people can log in and you still pay nothing. It saves your emails and meetings, records your calls, and fills in company details.
 
 What it does count is AI usage. One meeting summary takes 30 credits, so you get about 33 summaries a month if you don't use credits on anything else. When they run out, the AI pauses until next month, but your calls still get recorded.
+
+Here are Clarify's main features:
+
+- **Unlimited seats:** add the whole team for free
+- **1,000 credits a month:** shared by everyone
+- **Call recorder:** recording doesn't use credits
+- **Meeting summaries:** 30 credits each, so about 33 a month
+- **AI sales agent:** included on Free
+- **Deal and meeting intelligence:** keeps your deals up to date
+- **Enrichment:** fills in contact details without using credits
+- **20,000 records:** plenty for a small team
+- **One email campaign:** at a time
+- **On Starter:** LinkedIn, custom objects, and 5,000 credits a month
 
 Here are some things I like about Clarify's free plan:
 
@@ -156,6 +204,20 @@ Bigin is Zoho's smaller CRM. For one person, you get a pipeline, a booking page,
 
 Just know that everything counts toward the 500 records, including your deals, activities, and notes. So 100 customers with a few notes each will fill it up.
 
+Here are Bigin's main features:
+
+- **One pipeline:** with stages you can rename
+- **500 records:** contacts, companies, deals, activities, and notes all count
+- **Built-in phone:** make, receive, and record calls
+- **Booking page:** let clients pick a time
+- **Web forms:** collect leads from your site without code
+- **Three automations:** for simple repeating steps
+- **Dashboard:** ready-made charts of how you're doing
+- **Business card scanner:** turns a card into a contact
+- **Mobile apps:** for iPhone, iPad, Android, and Mac
+- **Zapier and MCP:** connect other apps and AI tools
+- **On Express:** email and WhatsApp, 50,000 records, and QuickBooks
+
 Here are some things I like about Bigin's free plan:
 
 - Booking page and web forms are included
@@ -177,6 +239,16 @@ Overall, it's a great free CRM for freelancers. For the paid plans, [check Zoho'
 
 If you open HubSpot and feel overwhelmed, try Capsule. The free plan gives you one sales pipeline, tasks, and email sending through your Gmail or Outlook account. And that's about it.
 
+Here are Capsule's main features:
+
+- **250 contacts:** for up to two users
+- **One sales pipeline:** with your own stages
+- **Five custom fields:** for the details you care about
+- **Custom task types:** to match how you work
+- **Gmail or Outlook sending:** send emails from your own account
+- **On Starter:** 30,000 contacts, email templates, and a shared mailbox
+- **On Growth:** email sync, automations, project boards, and AI summaries
+
 Here are some things I like about Capsule's free plan:
 
 - It's simple and calm to look at
@@ -197,6 +269,15 @@ Overall, it's lovely for a small list, but you'll outgrow it quickly. Starter is
 - **What I like:** You can look up new people to sell to
 
 Apollo is really a contact database with a light CRM built around it. On the free plan, you can search for people, spend credits to get their details, and email them.
+
+Here are Apollo's main features:
+
+- **Contact database:** search for people and companies to sell to
+- **Monthly credits:** use them to get emails and phone numbers, shared by your team
+- **Email campaigns:** included on the free plan, sent from Gmail
+- **Pipeline tools:** manage deals and see who's engaging
+- **On paid plans:** connect Outlook or another email provider
+- **On Professional:** AI features, call recording, and advanced CRM connections
 
 Here are some things I like about Apollo's free plan:
 
@@ -222,6 +303,16 @@ This one's a little confusing. Freshworks lists a free plan for three users on i
 
 I included it because of what happens next. Growth costs $9 a user, and that comes with phone, chat, and email built in.
 
+Here are Freshsales' main features:
+
+- **Three users:** on the free plan listed on the comparison page
+- **On Growth:** phone, chat, and email in one place
+- **Kanban view:** see your deals on a board, on Growth
+- **Contact lifecycle stages:** know who's a lead and who's a customer, on Growth
+- **Email templates and custom fields:** on Growth
+- **Basic workflows:** on Growth
+- **On Pro:** sequences, contact scoring, and territories
+
 Here are some things I like about Freshsales:
 
 - Free for three people
@@ -245,6 +336,13 @@ Yes, Salesforce has a free plan now. It connects to Gmail or Outlook, and it's a
 
 It's pretty limited though. The pricing page also doesn't say how many users you get, so check that before you invite your whole team.
 
+Here are Salesforce's main features:
+
+- **Gmail and Outlook integration:** included on Free Suite
+- **On Starter:** a mobile app, Slack, and automatic email and calendar sync
+- **On Starter too:** service, marketing, and commerce tools in the same app
+- **On Pro Suite:** quotes, forecasting, and automations
+
 Here are some things I like about Free Suite:
 
 - It's a simple way to learn Salesforce
@@ -265,6 +363,14 @@ Overall, I'd use this to learn and not to run a business. Starter Suite is [$25 
 - **What I like:** Your email campaigns and pipeline use the same contacts
 
 Brevo is an email marketing tool with a sales pipeline attached. You can build a pipeline on the free plan and send campaigns to the same people.
+
+Here are Brevo's main features:
+
+- **Custom sales pipeline:** track your deals at every stage, on the free plan
+- **Email campaigns:** up to 300 emails a day
+- **Transactional emails:** receipts, password resets, and the like, on every plan
+- **More sales tools:** phone calls, meeting booking, a shared inbox, sales reports, and an AI sales assistant, but check which plan you need for each
+- **On Standard:** marketing automation, A/B testing, and landing pages
 
 Here are some things I like about Brevo's free plan:
 
@@ -287,6 +393,18 @@ Overall, if email campaigns are how you sell, it's a great fit. Starter is [from
 Twenty is an open source CRM. If you install it on your own server, the Pro plan is free, with custom objects, workflows, and no fee per user.
 
 But free software still takes work. Someone has to install it, back it up, and update it. If nobody on your team wants that job, skip this one.
+
+Here are Twenty's main features:
+
+- **Self-hosting:** run the Pro version on your own server for free
+- **Custom data model:** create your own objects, fields, and views, with no limit
+- **Email and calendar sync:** with Google and Microsoft
+- **Workflows:** automate steps without code
+- **AI agents:** score leads and draft follow-ups
+- **Unlimited dashboards:** see your pipeline by stage and owner
+- **Table, board, and calendar views:** look at the same data in different ways
+- **App marketplace:** add apps to your workspace
+- **On Organization:** call recording, LinkedIn messages, and detailed permissions
 
 Here are some things I like about Twenty:
 

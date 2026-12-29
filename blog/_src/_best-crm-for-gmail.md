@@ -88,6 +88,22 @@ If you're worried about privacy, each person decides what the team can see. You 
 
 ![Inbox sharing settings in Omniscient, where each person chooses how much of their email the team can see](/assets/blog/product/inbox-sharing.webp "Everyone connects their own inbox and sets their own privacy")
 
+Here are Omniscient's main features:
+
+- **Gmail sync:** up to a year of past emails, matched to the right people and companies
+- **Chrome extension:** save people from LinkedIn and Sales Navigator
+- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
+- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
+- **Calendar sync:** your meetings get saved to the right person and deal by themselves
+- **Pipeline board:** drag deals from the first call to won
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
+- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
+- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
+- **Sales forecast:** see what's likely to close, on Pro
+
 Here are some things I like about Omniscient:
 
 - Brings in up to a year of past emails
@@ -117,6 +133,19 @@ Streak basically turns Gmail into a CRM. Your pipelines show up right in the Gma
 
 It also has some nice touches that only make sense in an inbox. You can split one long thread into separate conversations. And it can warn you that a coworker already emailed someone before you do.
 
+Here are Streak's main features:
+
+- **Pipelines inside Gmail:** your deals sit right next to your inbox, on every paid plan
+- **Unlimited contacts, pipelines, and records:** on every paid plan
+- **Email and link tracking:** see who opened and clicked, even on the free plan
+- **Mail merge:** 50 sends a day on the free plan, and more when you pay
+- **Snippets:** reusable bits of text for emails you write a lot
+- **Contact enrichment:** fills in details about your contacts, on every paid plan
+- **AI credits:** 20 per user a month on Pro and 150 on Pro+, for things like deal summaries
+- **MCP:** find deals and update records from Claude, ChatGPT, or Gemini
+- **Automations and integrations:** Zapier, Slack, and Calendly, from Pro+
+- **Setup help:** pipeline setup, data import, and team training on every paid plan
+
 Here are some things I like about Streak:
 
 - You never have to leave Gmail
@@ -142,6 +171,21 @@ Copper is similar to Streak in that it sits next to your email through a Chrome 
 
 You can hover over a name and see your history with them. Open a calendar event and you'll see who's coming and what you last said to them. It also pulls files from Drive, sends reports to Sheets, and works with Google Contacts. And it's a Recommended for Google Workspace app, if your IT team cares about that kind of thing.
 
+Here are Copper's main features:
+
+- **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
+- **Google Contacts and Drive sync:** people and files stay connected, on every plan
+- **Task automation:** creates your to-dos for you, on every plan
+- **Email templates:** on every plan
+- **LinkedIn:** add someone as a contact in one click, on every plan
+- **Mobile apps:** on every plan
+- **Pipelines:** basic ones on every plan, with won and lost tracking from Professional
+- **Workflow automation:** from Professional
+- **Bulk email and open tracking:** from Professional
+- **Reports:** activity and pipeline reports from Professional, and custom ones on Business
+- **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
+- **Email series:** automated follow-ups, on Business
+
 Here are some things I like about Copper:
 
 - You can add a new lead straight from an email
@@ -165,6 +209,21 @@ Overall, it's a great pick for a Google team. Just budget for Professional and n
 You've probably heard of HubSpot already. It connects to your Gmail inbox for free, logs your emails and replies, and tells you when someone opens one. You can write from Gmail or from HubSpot, whichever one you have open.
 
 The reason to pick it over the other free options is your website. Forms and live chat go into the same contacts as your emails.
+
+Here are HubSpot's main features:
+
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Email tracking:** get a notification when someone opens your email
+- **Email templates:** save your best emails and share them with your team
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Meeting links:** let people book a time on your calendar
+- **Reporting dashboard:** one place for your sales, marketing, and support numbers
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **App marketplace:** connects to over 2,000 apps
+- **Mobile app:** for iPhone and Android
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forecasting:** also on Professional
 
 Here are some things I like about HubSpot:
 
@@ -190,6 +249,21 @@ Install the Pipedrive add-on, open an email, and the panel tells you whether the
 
 And when you don't have an email open, it shows what's planned for today.
 
+Here are Pipedrive's main features:
+
+- **Gmail add-on:** see someone's deals in a side panel, with email sync from Growth
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Unlimited contacts:** no cap on any plan
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Forecast view:** your expected revenue by stage, from Growth
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
+- **AI email writing:** from Premium
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
+
 Here are some things I like about Pipedrive:
 
 - You can update deals without leaving your email
@@ -213,6 +287,19 @@ Overall, it's a solid choice if you think in deals. Skip Lite and go straight to
 When you connect Gmail to Attio, it creates a record for every person you've emailed, plus their companies. It also shows which teammate knows someone best, which is so useful when you need an intro.
 
 There's a Chrome extension too, so you can manage records from Gmail.
+
+Here are Attio's main features:
+
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **MCP:** connect Claude or ChatGPT to your workspace, on every plan
+- **Sequences:** automated outreach, from Pro
+- **Call intelligence:** recording and notes for your calls, from Pro
+- **Custom objects:** from Pro
+- **SSO and audit logs:** an add-on for Pro, and included with Ultra
 
 Here are some things I like about Attio:
 
@@ -238,6 +325,19 @@ I love this feature. When a new person emails you, Salesflare reads their signat
 
 The sidebar works in both Gmail and LinkedIn. And when a lead opens your email or visits your pricing page, it shows up on their timeline.
 
+Here are Salesflare's main features:
+
+- **Sidebar:** works inside Gmail, Outlook, and LinkedIn, on every plan
+- **Automatic contact details:** pulled from emails, signatures, and social profiles, on every plan
+- **Email campaigns:** personalized emails to a list, on every plan
+- **Relationship view:** see who on your team knows whom
+- **No hidden limits:** on contacts, custom fields, or pipelines
+- **Mobile apps:** for iPhone and Android
+- **Multi-step email workflows:** automatic follow-ups, from Pro
+- **User permissions:** choose who can see, edit, or delete things, from Pro
+- **Custom dashboards and reports:** from Pro
+- **Lead credits:** 5 on Growth and 100 on Pro, for finding new people
+
 Here are some things I like about Salesflare:
 
 - New contacts arrive already filled in
@@ -258,6 +358,20 @@ Overall, if your CRM is always out of date because nobody updates it, give Sales
 - **What I like:** Live support and data migration are free
 
 Nutshell's browser extension lets you add contacts and tasks, log emails, and use templates without leaving Gmail. Email and calendar sync is on every plan, including the cheapest one.
+
+Here are Nutshell's main features:
+
+- **Email sync:** on every plan
+- **Unlimited contacts and storage:** on every plan
+- **Calendar sync:** one-way or two-way, with Google and Office 365
+- **Web chat, forms, and landing pages:** to catch leads from your website, on every plan
+- **AI chatbot:** on every plan
+- **Activity reports and sales quotas:** from Growth
+- **Lead assignment rules:** send new leads to the right rep, from Growth
+- **Sales automation:** from Pro
+- **Meeting scheduler:** from Pro
+- **Email marketing:** an add-on, at $25 a month for 1,000 contacts
+- **Free help:** live support, onboarding, and moving your data over
 
 Here are some things I like about Nutshell:
 
@@ -282,6 +396,19 @@ Nimble has a panel called Prospector that opens on top of Gmail, social networks
 
 There's one plan, and it comes with 25,000 contacts, AI follow-up sequences, and support from real people.
 
+Here are Nimble's main features:
+
+- **Prospector:** an extension that brings Nimble into Gmail, Outlook, social sites, and the web
+- **Google Workspace and Microsoft 365 sync:** your emails, calendars, and contacts in one place
+- **25,000 contacts:** plus deals, tasks, and pipelines
+- **AI Sequences:** automated follow-ups that still sound personal
+- **Workflows:** run any repeating process as a board or a list
+- **Stay-in-touch reminders:** weekly, monthly, or whatever you choose
+- **Group messages:** up to 1,000 personalized emails per user a month, with open and click tracking
+- **Tags and saved segments:** group your contacts and find them again fast
+- **MCP:** use Nimble from Claude and ChatGPT
+- **Real people for support:** by chat and email, plus daily live Q&A sessions
+
 Here are some things I like about Nimble:
 
 - One price and one plan
@@ -302,6 +429,19 @@ Overall, it's an easy one to say yes to if you're tired of pricing tables.
 - **What I like:** The folkX extension saves people from Gmail and LinkedIn
 
 folk saves each Gmail thread to the right contact, so your teammates can read it without asking you to forward it. You can also write emails in folk and send them from your Gmail address.
+
+Here are folk's main features:
+
+- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan
+- **Call recording:** from the mobile app, with a transcript and summary, on every plan
+- **Unlimited contacts:** on every plan
+- **Pipeline views:** a board of your contacts, on every plan
+- **MCP:** search and update folk from Claude or ChatGPT, on every plan
+- **Email sequences:** automated follow-ups, from Premium
+- **Deals and custom objects:** from Premium
+- **Dashboards:** from Premium
+- **API, Zapier, and Make:** from Premium
 
 Here are some things I like about folk:
 
@@ -325,6 +465,20 @@ Overall, it's a really nice CRM for people who care about their network. If you 
 Clarify connects to Gmail, Google Calendar, and Google Meet at the same time. Your emails and events go to the right deal, and it joins your Meet calls to write the notes. It can even send you a recap in the late afternoon with unanswered emails and tasks that are due.
 
 Instead of charging for seats, it charges for AI credits. The free plan has unlimited seats and 1,000 credits a month.
+
+Here are Clarify's main features:
+
+- **Call recorder:** on every plan, and recording doesn't use credits
+- **Automatic capture:** from Gmail or Outlook, your calendar, Google Meet, and Zoom
+- **Unlimited seats:** invite everyone, on every plan
+- **Meeting summaries:** 30 credits each
+- **Deal and meeting intelligence:** keeps your deals up to date from what was said
+- **AI sales agent:** on every plan, including Free
+- **Enrichment:** fills in contact details without using credits
+- **Email campaigns:** one at a time on Free
+- **LinkedIn integration:** from Starter
+- **Custom objects:** up to 2 on Starter
+- **Workflow automation:** from Growth
 
 Here are some things I like about Clarify:
 
