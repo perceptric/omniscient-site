@@ -164,7 +164,7 @@ col: CRM | [= Paid, mostly]
 - Costs money every month
 ```
 
-In [Omniscient](/product/agentic-crm/), which we make, emails and meetings land on each deal without being logged. It suggests stage and next step changes from what the customer wrote or said, and you say yes or no. For the questions from step 1 you can just ask, for example "which quotes haven't had an answer in two weeks?" You can bring your companies and contacts along as a CSV file.
+In [Omniscient](/product/agentic-crm/), which we make, emails and meetings land on each deal without being logged. It suggests stage and next step changes from what the customer wrote or said. For the questions from step 1 you can just ask, for example "which quotes haven't had an answer in two weeks?" You can bring your companies and contacts along as a CSV file.
 
 ![A CSV file being imported into Omniscient, with each column matched to a field](/assets/blog/product/import-csv.webp "Columns from a sheet, matched to fields")
 

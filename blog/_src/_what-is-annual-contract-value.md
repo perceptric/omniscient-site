@@ -94,7 +94,7 @@ A higher ACV isn't automatically better. Forty small customers who pay on time a
 
 All you need is a field for the yearly amount next to the total. Then you can sort by it, average it and spot that restaurants pay twice what gyms do.
 
-In [Omniscient](/product/data-model/) you can add your own fields to deals, such as contract length and ACV. When you talk to a customer and the numbers change, the new amount is [suggested from the call](/product/meetings/), and you approve it.
+In [Omniscient](/product/data-model/) you can add your own fields to deals, such as contract length and ACV. When you talk to a customer and the numbers change, the new amount is [suggested from the call](/product/meetings/).
 
 ![A deal record in Omniscient with the amount, stage and details at the side](/assets/blog/product/deal-record.webp "Add contract length and yearly value next to the amount")
 

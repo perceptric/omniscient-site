@@ -226,7 +226,7 @@ But plenty of B2B "marketing" is really this: find the 80 companies that should 
 
 **A safe first job:** invite 80 companies to your trade show stand.
 
-![An email Otto wrote in Omniscient](/assets/blog/product/otto-email-draft.webp "Written for one person, waiting for your yes")
+![An email Otto wrote in Omniscient](/assets/blog/product/otto-email-draft.webp "A draft from Otto, with the answers already in it")
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-marketing-agents&start=crm

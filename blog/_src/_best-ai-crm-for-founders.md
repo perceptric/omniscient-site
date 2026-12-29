@@ -42,7 +42,7 @@ Decide who to give a discount | [- Keep this one] | Really, keep this one
 
 ![Otto drafting a follow-up email from what was said on a call](/assets/blog/product/otto-email-draft.webp "You read it, you change a word, you go to bed")
 
-You approve things before they go out. That's a small job, and for a founder it's the right one, because the customer thinks they're talking to you.
+It writes in your tone, too, which matters for a founder, because the customer thinks they're talking to you.
 
 And the call itself ends up looking like this:
 

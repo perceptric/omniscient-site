@@ -151,7 +151,7 @@ Try this on Friday: open five deals at random and ask the person who owns each o
 
 Sometimes you don't want a dashboard. You want to know which quotes over 5,000 have gone quiet, once, right now. In Attio you can ask Ask Attio, or connect Claude or ChatGPT. On Ultra they can also run SQL over your data, which helps when the answer has to be exact.
 
-We make [Omniscient](/), and it leans that way. You [ask Omniscient](/product/ask-ai/) in a sentence and get the deals, with the email or call each fact came from. It also fills in the next step and the close date from your conversations, with your approval, so there's less of the forgetting that spoils reports in the first place. If your board wants a wall of trend lines with targets on them, though, Attio's Pro plan gives you more to play with there.
+We make [Omniscient](/), and it leans that way. You [ask Omniscient](/product/ask-ai/) in a sentence and get the deals, with the email or call each fact came from. It also fills in the next step and the close date from your conversations, so there's less of the forgetting that spoils reports in the first place. If your board wants a wall of trend lines with targets on them, though, Attio's Pro plan gives you more to play with there.
 
 ![Otto listing the deals that need attention this week](/assets/blog/product/otto-deals-this-week.webp "A question instead of a chart: which deals need me this week?")
 

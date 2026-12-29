@@ -124,22 +124,29 @@ On Pro, he also writes the notes after a video call. What the client needs goes 
 
 ![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact keeps the customer's own words")
 
+Omniscient has a side panel for Gmail too. It comes with the Chrome extension. Open an email, and you'll see everyone in it, with their deals, notes, and past meetings one click away.
+
+![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "A side panel for Gmail, like the one you know from Copper")
+
 Here are Omniscient's main features:
 
-- **Pipeline board:** drag deals from the first call to won
-- **Gmail sync:** up to a year of past emails, matched to the right people and companies
-- **Outlook sync:** up to a year of past emails, matched to the right people and companies
-- **Calendar sync:** your meetings get saved to the right person and deal by themselves
-- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
-- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
-- **Chrome extension:** save people from LinkedIn and Sales Navigator
-- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
 - **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
-- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
-- **Sales forecast:** see what's likely to close, on Pro
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **Custom objects and fields:** track whatever your business needs, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Website visitors:** see which companies are looking at your site, on Pro
 
 Here are some things I like about Omniscient:
 
@@ -152,7 +159,7 @@ Here are some things I like about Omniscient:
 
 Here are some cons:
 
-- It has its own tab. If you love having a panel next to your email, Copper will feel nicer
+- The pipeline board lives in its own app. If you want to work your deals inside Gmail, Copper will feel nicer
 - Call notes, deal updates, and the forecast are only on Pro. That's $973 a month for seven people, more than twice Copper Professional
 - There's no free plan, just a 14-day trial
 
@@ -631,9 +638,9 @@ Run both for about two weeks, and do it in this order:
 
 You might not have to do it alone. Nutshell will move your data for free, Streak helps on every paid plan, and folk's team does it from Premium.
 
-With Omniscient, you attach your Copper export to a chat with Otto, and he matches the columns for you. Nothing gets imported until you press the button. And on Pro, he then starts suggesting updates to your deals, like a new close date:
+With Omniscient, you attach your Copper export to a chat with Otto, and he matches the columns for you. And on Pro, he then starts suggesting updates to your deals, like a new close date:
 
-![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Suggested updates on a deal. You decide what gets saved.")
+![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A new close date and next step, straight from the conversation")
 
 ## Which Copper alternative should you pick?
 

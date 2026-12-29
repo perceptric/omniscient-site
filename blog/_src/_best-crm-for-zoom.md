@@ -36,9 +36,9 @@ The last two sound the same in a demo. On a real call they're not. A dentist who
 
 **One minute after the call:** a summary, action items, the buyer's own words, and suggested changes to the deal.
 
-[Omniscient](/) reads the transcript Zoom creates, so nobody extra joins. Then Otto, its agent, does the four-minute job. The notes go on the deal. If the dentist said "we'd need it live by March", Otto suggests that date and shows you the sentence. You accept or skip:
+[Omniscient](/) reads the transcript Zoom creates, so nobody extra joins. Then Otto, its agent, does the four-minute job. The notes go on the deal. If the dentist said "we'd need it live by March", Otto suggests that date and shows you the sentence:
 
-![Changes Otto suggests to a deal after a call, each with the old value, the new value and the customer's words](/assets/blog/product/suggested-updates.webp "The deal updates itself, once you say yes")
+![Changes Otto suggests to a deal after a call, each with the old value, the new value and the customer's words](/assets/blog/product/suggested-updates.webp "The new date, and the sentence it came from")
 
 The notes themselves are short enough to read in the lift:
 

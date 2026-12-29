@@ -97,7 +97,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 #### Cons
 
-- Not inside Gmail
+- The pipeline isn't inside Gmail, only the people panel is
 - Everyone who looks in needs a paid seat
 - Newer than most names here
 

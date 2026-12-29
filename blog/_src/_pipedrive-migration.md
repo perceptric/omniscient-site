@@ -124,7 +124,7 @@ And don't mix it up with the "start-over" link in the help pages. That one empti
 
 Activities, products and custom fields stay in Pipedrive, so do the export and the hour of promises as described above. Connect your mailbox afterwards, and up to a year of email joins the right people.
 
-What's different then is where next steps come from. Otto reads new emails and call notes, and suggests the step it found, with the sentence it came from: "Could you come by Wednesday to look at the roof?" You accept it or you don't.
+What's different then is where next steps come from. Otto reads new emails and call notes, and suggests the step it found, with the sentence it came from: "Could you come by Wednesday to look at the roof?"
 
 Who shouldn't switch? If your team makes 60 calls a day from inside the CRM, you need a built-in dialer, and we don't have one. Close does. And if Pipedrive works for you and you're only annoyed by one missing feature, a bigger plan is less trouble than a move. We compared more options in [Pipedrive alternatives](/blog/pipedrive-alternatives/).
 

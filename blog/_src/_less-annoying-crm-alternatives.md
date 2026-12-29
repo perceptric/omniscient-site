@@ -111,7 +111,7 @@ Free for 2 users and 250 contacts. Starter $18, Growth $36, Advanced $54 and Ult
 
 ![A lead list in Omniscient built from one sentence, with names, titles and companies and a button to save them](/assets/blog/product/otto-find-leads.webp "One sentence in, a lead list out")
 
-On the Pro plan, it writes the notes after a Zoom, Google Meet or Teams call and suggests what to change on the deal. You accept or skip. It also reads your past emails when you connect, so clients don't start with a blank page the way they did in Less Annoying CRM.
+On the Pro plan, it writes the notes after a Zoom, Google Meet or Teams call and suggests what to change on the deal. It also reads your past emails when you connect, so clients don't start with a blank page the way they did in Less Annoying CRM.
 
 It isn't for everybody leaving. If the sign shop lives on walk-ins and repeat orders, this is more machine than it needs, and Nutshell or Capsule would be a gentler move.
 
@@ -123,7 +123,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - Finds new customers inside the CRM
 - Past and new emails land on the right person without anyone creating them first
-- You approve each change to a deal
+- Each deal update comes with the customer's own words
 
 #### Cons
 

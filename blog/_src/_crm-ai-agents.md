@@ -124,7 +124,7 @@ Omniscient is our CRM, so read this one with that in mind. The agent is called O
 
 ![The skills library in Omniscient, with cards for finding leads, researching an account and drafting an email](/assets/blog/product/skills.webp "Each skill is one job with fixed steps")
 
-There's also a prospecting agent that keeps looking for new leads for you, one for each seat, or two on Pro. Changes to your records wait for your OK, and Otto shows the sentence in the email or call that made it suggest them. Emails are drafts until you send them, apart from the ones in a workflow you've written and turned on yourself.
+There's also a prospecting agent that keeps looking for new leads for you, one for each seat, or two on Pro. When Otto suggests a change to a record, it shows the sentence in the email or call behind it. And a workflow can send your emails and follow-ups on its own.
 
 It won't phone anybody, and it doesn't answer support questions on your website. For calls look at Close, for website chat look at HubSpot.
 

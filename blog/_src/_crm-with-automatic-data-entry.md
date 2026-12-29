@@ -70,7 +70,7 @@ Connect Gmail or Outlook and your calendar, and each email and meeting [goes to 
 
 Calls are the part we care about most. After a call on Zoom, Google Meet or Teams, [the summary, action items and quotes are on the deal](/product/meetings/). Then it suggests changes, like these:
 
-![An Omniscient opportunity for Brightline Freight with two suggestions, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two changes, waiting for a yes or a no")
+![An Omniscient opportunity for Brightline Freight with two suggestions, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "The deal, updated from what the customer said")
 
 You click the check or the X. We like it this way. When a forecast is wrong, you want to be able to ask who said the 18th, and here the answer is a sentence from the customer.
 
@@ -282,7 +282,7 @@ Now compare that with the ten hours a week. At $30 an hour, typing costs our doc
 
 ```tools
 Tool | Domain | Best at filling in | Still yours | Starting price
-Omniscient | tryomniscient.com | Deal changes, with the quote | Site visits, a yes or no | [$39/seat/month](/pricing/)
+Omniscient | tryomniscient.com | Deal changes, with the quote | Notes from site visits | [$39/seat/month](/pricing/)
 Attio | attio.com | People and companies | Deal fields | [Free for 3 people](https://attio.com/pricing)
 Clarify | clarify.ai | Visits, from a phone | Checking its work | [Free with 1,000 credits](https://www.clarify.ai/pricing)
 Day AI | day.ai | Everything, by your rules | Writing the rules | [$60/agent/month](https://day.ai/pricing)
@@ -329,7 +329,7 @@ A: It's a CRM that reads your email, calendar and calls, and uses them to fill i
 Q: Which CRM creates contacts from email automatically?
 A: Omniscient does, and your sync settings decide who gets in. Attio does it by default for people you've emailed or met. HubSpot can do it on every plan once you turn on a setting. Copper and Streak suggest new people and let you choose.
 Q: Can a CRM update deals from call notes?
-A: Yes. Omniscient and Pipedrive suggest changes and wait for your approval. HubSpot lets an admin choose, field by field, whether a change waits or saves on its own.
+A: Yes. Omniscient and Pipedrive suggest changes that you can accept. HubSpot lets an admin choose, field by field, whether a change waits or saves on its own.
 Q: What can't a CRM fill in by itself?
 A: Anything that didn't pass through email, a calendar, a form or a recording. Site visits, chats in a corridor and your own judgment still need a sentence from you.
 Q: Is it safe to let AI change deal fields?

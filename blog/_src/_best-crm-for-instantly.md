@@ -42,7 +42,7 @@ The best tip we can give you is about that second trigger. Use the interest stat
 
 Omniscient finds people, writes to them from your own mailbox, follows up, and keeps the deal when they answer. The reply, the call and the notes are in one place, so there's no handover to set up.
 
-![An email drafted by Otto in Omniscient, ready for a person to read and send](/assets/blog/product/otto-email-draft.webp "Otto drafts, you decide")
+![An email drafted by Otto in Omniscient, ready for a person to read and send](/assets/blog/product/otto-email-draft.webp "A draft from Otto, with the answers already in it")
 
 That makes it an alternative to the pair, more than a partner for Instantly. If you send a few dozen careful emails a day from your real address, you may not need a separate sending tool. If you run many mailboxes and six-figure monthly volumes, you do, and Instantly is made for it. We don't have a ready-made link between the two. A developer could send good replies over through the API.
 

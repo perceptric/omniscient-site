@@ -132,7 +132,7 @@ You need to send in steps | [= Email tool] | {lemlist.com} lemlist and Instantly
 You want it all with the CRM | [+ Omniscient] | {tryomniscient.com} Lists, emails and the deals that follow in one place
 ```
 
-**[Omniscient](/)** is our own CRM. You describe the buyer in a sentence and it [searches 808 million professionals](/product/find-leads/), shows a few samples first so you can adjust, and gives a reason next to each person. Emails get a grade before you send, and people you already know are marked. An agent can also keep looking every day, and either adds people or waits for your OK. It notices job changes and hiring at your accounts, which gives you a reason to write.
+**[Omniscient](/)** is our own CRM. You describe the buyer in a sentence and it [searches 808 million professionals](/product/find-leads/), shows a few samples first so you can adjust, and gives a reason next to each person. Emails get a grade before you send, and people you already know are marked. An agent can also keep looking every day, and add new people as it finds them. It notices job changes and hiring at your accounts, which gives you a reason to write.
 
 ![A lead list in Omniscient built from one sentence, with names, titles and companies and a button to save them](/assets/blog/product/otto-find-leads.webp "The sample comes first, so a wrong description costs you nothing")
 

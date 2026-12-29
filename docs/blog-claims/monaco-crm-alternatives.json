@@ -933,12 +933,6 @@
       "evidence": "3 x 2,000 = 6,000"
     },
     {
-      "id": "features-omniscient",
-      "claim": "Feature list: Lead lists: describe your buyer in a sentence and get a list of people with verified work emails; Daily leads: new ones found every day for you to approve; Email outreach: write a sequence once and it goes out from your own mailbox until someone replies; Replies sorted by interest: so you answer the warm ones first; LinkedIn automation: connection requests and messages, included from Multichannel; Pipeline board: drag deals from the first call to won; Email sync: works with Gmail and Outlook, and goes back up to a year; Calendar sync: your meetings get saved to the right person and deal by themselves; Chrome extension: save people from LinkedIn and Sales Navigator; Clean data: merges duplicates, fills in missing details, and lets you undo changes; Custom objects and fields: track whatever your business needs, not just contacts and deals; MCP: use your CRM from Claude, ChatGPT, or Cursor; Call notes and deal updates: from Zoom, Google Meet, and Teams, on Pro; Ask Otto: ask about any customer and see the quote behind the answer, on Pro; Skills: show Otto how you like things done, on Pro; Sales forecast: see what's likely to close, on Pro",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (and docs/blog-tool-facts.md)"
-    },
-    {
       "id": "features-hubspot",
       "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Forms and live chat: leads from your website go straight into the CRM; Email tracking: get a notification when someone opens your email; Email templates: save your best emails and share them with your team; Meeting links: let people book a time on your calendar; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Reporting dashboard: one place for your sales, marketing, and support numbers; App marketplace: connects to over 2,000 apps; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
       "status": "supported",
@@ -991,6 +985,18 @@
       "claim": "Feature list: Target account list: built for you and ready on day one; Signals: shows which companies to reach out to now; Sequences: automated outreach from the same tool; Hands-on help: an account executive from Monaco helps you build and run it; Automatic capture: emails, calls, meetings, and messages get saved and summed up; Call recording: built in; Pipeline tracking: in the same place as your outreach; Unlimited users and agents: no seat fees or platform fee; Spend breakdown: see where your credits go, almost in real time",
       "status": "supported",
       "evidence": "https://www.monaco.com/pricing (and docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
     }
   ]
 }

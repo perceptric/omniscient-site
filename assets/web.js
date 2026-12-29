@@ -1,4 +1,4 @@
-import FIGS from "/assets/web-figures.js?v=1d5e54e7";
+import FIGS from "/assets/web-figures.js?v=e1e21221";
 import HL from "/assets/web-hairline.js?v=01470e1e";
 
 const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];

@@ -153,7 +153,7 @@ If the numbers creep up, don't send a stern message about data discipline. Find 
 
 The mess has one main cause: people typing things in at the end of the day. So the lasting fix is to have less typing.
 
-That's a big part of why we built [Omniscient](/product/clean-data/). Emails and meetings land on the right person and company by themselves. New records are matched by email and website, so you rarely get the same person twice. Company details fill in with their source, and every field has a history, so you can see what it used to say and undo a change, merges included. After calls, Otto suggests the new stage, amount or next step with the buyer's words, and you accept it or don't.
+That's a big part of why we built [Omniscient](/product/clean-data/). Emails and meetings land on the right person and company by themselves. New records are matched by email and website, so you rarely get the same person twice. Company details fill in with their source, and every field has a history, so you can see what it used to say and undo a change, merges included. After calls, Otto suggests the new stage, amount or next step with the buyer's words.
 
 ![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A deal that asks to be updated is a deal that stays up to date")
 

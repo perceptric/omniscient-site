@@ -129,7 +129,7 @@ No to all four, and Less Annoying CRM will do nicely. One yes, try it anyway, si
 
 ## If You Said Yes Twice
 
-That's roughly where our own product, [Omniscient](/), comes in. It's an agentic CRM, which means there's an assistant inside that does part of the work. It finds leads from a sentence you type, brings in your past emails as well as new ones, and writes up your Zoom, Google Meet and Teams calls. Then it suggests what to change on the deal, and you accept or skip it.
+That's roughly where our own product, [Omniscient](/), comes in. It's an agentic CRM, which means there's an assistant inside that does part of the work. It finds leads from a sentence you type, brings in your past emails as well as new ones, and writes up your Zoom, Google Meet and Teams calls. Then it suggests what to change on the deal.
 
 ![Otto, the assistant in Omniscient, answers which deals need attention this week and offers to update an amount](/assets/blog/product/otto-deals-this-week.webp "Asking Omniscient which deals to look at first")
 

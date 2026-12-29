@@ -143,21 +143,29 @@ say: We like it. ==The budget gets signed off in March==, so I can't do anything
 set: Close date | Jan 31 | Mar 31
 ```
 
+The Chrome extension connects the two. When you find someone on LinkedIn, you can save them, get their work email, and add them to a workflow without leaving the page.
+
+![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "From a LinkedIn profile to a follow-up sequence")
+
 Here are Omniscient's main features:
 
-- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
-- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
 - **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
-- **Email sync:** works with Gmail and Outlook, and goes back up to a year
-- **Calendar sync:** your meetings get saved to the right person and deal by themselves
-- **Pipeline board:** drag deals from the first call to won
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
-- **Chrome extension:** save people from LinkedIn and Sales Navigator
-- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
-- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
-- **Sales forecast:** see what's likely to close, on Pro
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **Custom objects and fields:** track whatever your business needs, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Website visitors:** see which companies are looking at your site, on Pro
 
 Here are some things I like about Omniscient:
 
@@ -645,7 +653,7 @@ Your leads are quick to move. Your phone numbers aren't, because your customers 
 
 Also check your renewal date. If you're on a yearly plan and you cancel, it only ends when the term does. So you could be paying for two CRMs for a while.
 
-If you go with Omniscient, you can drop your Close export into a chat with Otto as a CSV file. He matches each column to a field, and nothing gets imported until you say so:
+If you go with Omniscient, you can drop your Close export into a chat with Otto as a CSV file. He matches each column to a field and shows you the plan:
 
 ![Otto's import plan for a CSV of contacts, with each column of the file matched to a field: Full name, Email, Job title and Company](/assets/blog/product/import-csv.webp "Otto matches each column in a CSV before anything is imported")
 

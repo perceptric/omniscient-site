@@ -33,7 +33,7 @@ The job | {monaco.com} With Monaco | {tryomniscient.com} With Omniscient
 Build the list of companies | [~ Monaco's team] | Otto, each time you ask
 Write the emails | Ready-made sequences | You, with drafts from Otto
 Pick who to email, and when | Autopilot | [= You]
-Update the deal after a call | Its agents | Otto suggests, you accept
+Update the deal after a call | Its agents | Otto, from what the buyer said
 Work out why nobody replied | [~ Your account executive] | [= You]
 ```
 
@@ -83,19 +83,27 @@ You describe your buyer in a sentence, and Otto comes back with a list of people
 
 Here are Omniscient's main features:
 
-- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
-- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
-- **Email sync:** works with Gmail and Outlook, and goes back up to a year
-- **Calendar sync:** your meetings get saved to the right person and deal by themselves
-- **Pipeline board:** drag deals from the first call to won
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
-- **Chrome extension:** save people from LinkedIn and Sales Navigator
-- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
 - **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
-- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
-- **Sales forecast:** see what's likely to close, on Pro
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **Custom objects and fields:** track whatever your business needs, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Website visitors:** see which companies are looking at your site, on Pro
+
+You can add people yourself too. The Chrome extension saves up to 10 from a LinkedIn search in one click, and looks up their work emails.
+
+![People just saved from a LinkedIn search in the Omniscient side panel](/assets/blog/product/extension-saved-list.webp "People saved from LinkedIn, ready to contact")
 
 [Pro](/pricing/) is where it gets really helpful, in my opinion. Before a meeting, you get a page that tells you who's coming, what they asked last time, and what to ask them:
 
@@ -144,9 +152,9 @@ Monaco's agents do things on their own, inside the limits you set. They run your
 
 ![The Chat with Monaco panel answering a request for the top 5 leads to prioritize, with a short table of accounts, scores and statuses](/assets/blog/monaco-crm-review/monaco-chat.webp "Ask Monaco. Image: monaco.com")
 
-Otto doesn't change a deal until you say yes. On Pro, he suggests a new date or next step, and you click the check or the X:
+On Pro, Otto suggests a new date or next step after a call, with what the buyer said beside it:
 
-![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggestions waiting on a deal")
+![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A new close date and next step, straight from the conversation")
 
 It's one more click, sure. But you always know why a deal changed, and I like that.
 

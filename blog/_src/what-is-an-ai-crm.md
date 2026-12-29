@@ -29,7 +29,7 @@ So what happens with that Thursday night email? Here's what Otto, the AI agent i
 
 ```graphic
 kind: quote
-# One late email, three updates ready to accept
+# One late email, three updates to the deal
 who: Buyer | Email, Thursday 9:40 PM
 say: Hi, sorry to write so late. ==Could we get six seats before the end of the quarter?== My manager is asking.
 set: Seats | - | 6
@@ -71,7 +71,7 @@ If you do need one, this is what you get out of it:
 
 One thing people worry about is the AI emailing customers by itself. That's fair. It depends on the tool, so check the settings before you connect your inbox. In Omniscient, a reply like this one is only a draft until you open it in Gmail and send it:
 
-![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft is only a draft until you send it")
+![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft from Otto, with the answers already in it")
 
 ## The four levels of AI in a CRM
 
@@ -191,21 +191,29 @@ And you get a normal pipeline board too, on every plan:
 
 ![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on every plan")
 
+You can also check from your inbox. In Gmail, the Chrome extension shows who's in an email and opens their record next to it. It works on LinkedIn and company websites too.
+
+![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "The people in an email, and what you know about them")
+
 Here are Omniscient's main features:
 
-- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
-- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
-- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
-- **Email sync:** works with Gmail and Outlook, and goes back up to a year
-- **Calendar sync:** your meetings get saved to the right person and deal by themselves
-- **Pipeline board:** drag deals from the first call to won
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Sales forecast:** see what's likely to close, on Pro
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
 - **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Chrome extension:** save people from LinkedIn and Sales Navigator
-- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
-- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **Custom objects and fields:** track whatever your business needs, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Website visitors:** see which companies are looking at your site, on Pro
 - **Skills:** write down the steps for a job once and Otto follows them each time, on Pro
 
 Here are some things I like about Omniscient:
@@ -483,7 +491,7 @@ A: It connects to your inbox, calendar and meeting tools, and a language model r
 Q: What are the benefits of an AI CRM for sales teams?
 A: Mostly that nobody has to type up their calls. Your records stay closer to what's really going on, meetings are easier to prepare for, and you can cover for a teammate without calling them. If you only have a few customers, a spreadsheet might still be enough.
 Q: What features should you look for in an AI CRM?
-A: Email and calendar sync, meeting notes, answers with sources, and suggested updates that wait for your approval. If you want more help, look for one with agents that can do a whole job, like building a lead list.
+A: Email and calendar sync, meeting notes, answers with sources, and suggested updates that show their source. If you want more help, look for one with agents that can do a whole job, like building a lead list.
 Q: Which AI CRM is best for a team that needs more than AI features?
 A: I'd go with Omniscient, which we make. Otto finds leads on every plan, and on Pro he also writes up calls and suggests deal updates. A big company with an admin might prefer Salesforce, and a tiny team with no budget can start with Clarify.
 ```

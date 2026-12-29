@@ -61,7 +61,7 @@ If your four people call as well as write, Close is where the work gets done. Cl
 
 **Apollo:** you may not need it. **Clay:** through the API.
 
-[Omniscient](/) finds the leads itself. Describe your best customer, and it brings companies and people with work emails and a reason why each fits. Only the ones you approve go in. Outreach, replies and deals stay in the same place, so there's no list to move and no "Quick question" to an existing customer.
+[Omniscient](/) finds the leads itself. Describe your best customer, and it brings companies and people with work emails and a reason why each fits. Outreach, replies and deals stay in the same place, so there's no list to move and no "Quick question" to an existing customer.
 
 ![Leads in Omniscient with a reason why each one fits](/assets/blog/product/otto-find-leads.webp "A reason per lead, before you spend an email on it")
 

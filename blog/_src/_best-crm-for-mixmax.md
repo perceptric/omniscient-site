@@ -179,7 +179,7 @@ Omniscient has the CRM, the sequences and the inbox together, and it works with 
 
 ![Emails in Omniscient, each next to the company it belongs to](/assets/blog/product/emails-list.webp "Every email sits with its company")
 
-There's a catch, and it's the reason you chose Mixmax. Omniscient doesn't live inside Gmail. No polls in the message, no sidebar next to it. You'd work in Omniscient and leave Gmail for the family. Some people love that. Others will miss their 39 tabs.
+There's a catch, and it's the reason you chose Mixmax. Omniscient doesn't put polls in your emails. Its Chrome extension shows who's in an email and adds your templates to Gmail, but your deals and campaigns live in Omniscient. Some people love that. Others will miss their 39 tabs.
 
 There's no Mixmax connection, since it does the same work.
 
@@ -195,7 +195,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Cons:**
 
-- Doesn't work inside Gmail
+- No polls or booking links inside a Gmail message
 - No polls or fancy email widgets
 - Opens and clicks start on Multichannel, at $237 a month for three
 - No free plan

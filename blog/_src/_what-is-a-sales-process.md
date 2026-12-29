@@ -119,7 +119,7 @@ Plenty of sales processes live in a beautiful PDF that nobody has opened since t
 - **Leave room.** A process says what has to be true by the end of a step. How a person gets there is up to them.
 - **Take away the typing.** If following the process means 20 minutes of forms after every call, people will stop following the process.
 
-On that last one, [Omniscient](/product/skills/) lets you write your steps down once as a skill, so its AI does things your team's way: which questions to check after a call, what goes into the summary. It reads the call notes and suggests the deal updates for you to accept.
+On that last one, [Omniscient](/product/skills/) lets you write your steps down once as a skill, so its AI does things your team's way: which questions to check after a call, what goes into the summary. It reads the call notes and suggests the deal updates.
 
 ![Omniscient's skills library with Find leads, Research an account and Draft an email](/assets/blog/product/skills.webp "Skills: the way your team does a job, written down once")
 

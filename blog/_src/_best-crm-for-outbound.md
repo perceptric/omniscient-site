@@ -37,7 +37,7 @@ No tool has a perfect row. Decide which job hurts most and begin there.
 
 ### 1. Omniscient
 
-Tell [Omniscient](/) "safety managers at food factories with over 200 staff, in Ohio and Indiana". It finds them, says why each one fits, checks the work email and drafts a first message from what it knows about the company. You approve. Replies turn into deals in the same place.
+Tell [Omniscient](/) "safety managers at food factories with over 200 staff, in Ohio and Indiana". It finds them, says why each one fits, checks the work email and drafts a first message from what it knows about the company. Replies turn into deals in the same place.
 
 ![Leads in Omniscient with the reason each company fits](/assets/blog/product/otto-find-leads.webp "The reason is half the email")
 

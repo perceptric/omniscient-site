@@ -85,13 +85,13 @@ Alright, let's go over each one.
 
 - **Best for:** Finding new customers and keeping your deals up to date without the typing
 - **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** The CRM suggests the deal update, and I just say yes or no
+- **What I like:** Deal updates come from the call, so nobody has to type them
 
 Omniscient is our own product, an agentic CRM. You still get a pipeline board, a lot like the one you're used to. But there's also an AI agent called Otto who does the boring parts.
 
 ![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on every plan")
 
-My favorite part is what happens after a call. If a buyer says they need more seats, Otto suggests the new amount and shows you exactly what they said. You accept it or skip it:
+My favorite part is what happens after a call. If a buyer says they need more seats, Otto suggests the new amount and shows you exactly what they said:
 
 ```graphic
 kind: quote
@@ -104,25 +104,33 @@ set: Amount | $18,000 | $30,000
 
 You can also ask Otto which deals need your attention this week. And if he spots something that's out of date, he'll offer to fix it:
 
-![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000 with the Confirm button ringed](/assets/blog/product/otto-deals-this-week.webp "Nothing changes until you press Confirm")
+![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000 with the Confirm button ringed](/assets/blog/product/otto-deals-this-week.webp "Three deals to look at first, and what each one is waiting on")
 
 When the board is looking empty, describe who you want to sell to. You'll get a list of people with work emails, and a workflow writes to them from your own mailbox until they reply.
 
+You can also update deals from your browser. The Chrome extension shows someone's deals next to their LinkedIn profile or email, and you can change the stage or amount right there.
+
+![A deal being edited in the Omniscient side panel, next to a LinkedIn profile](/assets/blog/product/extension-edit-deal.webp "Change a deal from a LinkedIn profile")
+
 Here are Omniscient's main features:
 
-- **Pipeline board:** drag deals from the first call to won
-- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
-- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
-- **Email sync:** works with Gmail and Outlook, and goes back up to a year
-- **Calendar sync:** your meetings get saved to the right person and deal by themselves
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
-- **Chrome extension:** save people from LinkedIn and Sales Navigator
-- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
 - **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
-- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
-- **Sales forecast:** see what's likely to close, on Pro
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **Custom objects and fields:** track whatever your business needs, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Website visitors:** see which companies are looking at your site, on Pro
 
 Here are some things I like about Omniscient:
 
@@ -685,7 +693,7 @@ Email sync, and the board is fine | [~ Upgrade to Growth] | Less work than chang
 Forms and chat for your website | [~ Upgrade to Premium] | LeadBooster is included
 Calls, texts and email in one place | [+ Close] | They're part of every plan
 Marketing and sales on one database | [+ HubSpot] | Forms and emails show on the deal
-New leads, call notes and deal updates | [+ Omniscient Pro] | Otto does the work, you approve it
+New leads, call notes and deal updates | [+ Omniscient Pro] | Otto does the busy work
 ```
 
 There are also a few things you might miss if you leave. Nova is on every plan, and it writes your meeting recaps. There's a marketplace full of add-ons. Contacts are unlimited. And there's a Sales Assistant that tells you which deals to work on next:

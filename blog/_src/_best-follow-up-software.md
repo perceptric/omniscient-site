@@ -219,7 +219,7 @@ If your best follow-up is a phone call, Close makes the list: "Quoted, not spoke
 
 Most follow-ups are bad because they've got nothing to say. "Just checking in!" On what?
 
-Otto's read the emails and the call notes. So he knows Karen liked the oak but was worried about her neighbor. His draft says: "Did you get a chance to talk to Tom next door? If he's worried about the height, we can go 20 cm lower on his side." You press send. That isn't chasing. That's helping.
+Otto's read the emails and the call notes. So he knows Karen liked the oak but was worried about her neighbor. His draft says: "Did you get a chance to talk to Tom next door? If he's worried about the height, we can go 20 cm lower on his side." A follow-up like that helps the customer.
 
 He keeps going until there's an answer, and if it's "after Easter", he comes back after Easter. In truth, he's better with businesses than with fences. If you sell to companies, though, he's hard to beat.
 

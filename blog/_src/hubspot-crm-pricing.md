@@ -292,13 +292,13 @@ On Pro, you can also see which companies are looking at your website:
 
 ![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "Companies visiting your website, on Pro and up")
 
-And if nobody trusts the numbers in your CRM, Pro helps with that too. After a call, Otto suggests what should change on the deal and shows you what the buyer said. You accept it with the check mark or skip it with the X:
+And if nobody trusts the numbers in your CRM, Pro helps with that too. After a call, Otto suggests what should change on the deal and shows you what the buyer said:
 
-![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggestions waiting on a deal")
+![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "What changed on the call, and who said it")
 
 You can also just ask which deals need attention this week:
 
-![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000 with the Confirm button ringed](/assets/blog/product/otto-deals-this-week.webp "Nothing changes until you press Confirm")
+![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000 with the Confirm button ringed](/assets/blog/product/otto-deals-this-week.webp "Three deals to look at first, and what each one is waiting on")
 
 It all comes from [Omniscience](/product/omniscience/), which is a shared memory of every conversation you've had with a customer.
 

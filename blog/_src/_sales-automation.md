@@ -160,7 +160,7 @@ You may already own what you need. Check your CRM's settings before you shop.
 | [Zapier](https://zapier.com/) | Passing things between apps that don't know each other | The gap is between two tools you're keeping |
 | [Calendly](https://calendly.com/pricing) | Booking, reminders and sharing meetings across a team | Scheduling is the only thing that hurts |
 
-**[Omniscient](/)** is ours. A workflow can start from a new lead, a changed stage, a booked meeting, an incoming email, a schedule or another app. It sends your team's own templates from the rep's mailbox and stops when the buyer replies. After calls it writes the notes and suggests deal updates for you to accept. What it doesn't have is a dialer, so Tariq would still use his phone, and it won't send a newsletter to your whole list. If you call a hundred people a day, look at Close first.
+**[Omniscient](/)** is ours. A workflow can start from a new lead, a changed stage, a booked meeting, an incoming email, a schedule or another app. It sends your team's own templates from the rep's mailbox and stops when the buyer replies. After calls it writes the notes and suggests deal updates. What it doesn't have is a dialer, so Tariq would still use his phone, and it won't send a newsletter to your whole list. If you call a hundred people a day, look at Close first.
 
 One thing to check whichever you pick: which plan the automation is on. Pipedrive's starts on Growth, for example, and HubSpot's sequences need a Professional plan. It's a common surprise in month two.
 

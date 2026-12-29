@@ -37,7 +37,7 @@ For the examples, say you're a tile wholesaler. You sell to builders, bathroom s
 
 You describe your buyer once. Every morning there's a short list of new companies and people that fit. For the tile company: bathroom shops within 150 miles that opened a second location.
 
-**Who does it:** [Apollo's Lead Discovery agent](https://www.apollo.io/ai/assistant) sends you a list to approve. In [Omniscient](/product/prospecting/), which is ours, agents look all day and either add people to the CRM or wait for your OK.
+**Who does it:** [Apollo's Lead Discovery agent](https://www.apollo.io/ai/assistant) sends you a list to approve. In [Omniscient](/product/prospecting/), which is ours, agents look all day and can add the people they find to your CRM.
 
 **Step in when:** you see the first list. Reject the wrong ones and say why, or you'll get more of them tomorrow.
 

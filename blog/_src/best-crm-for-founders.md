@@ -107,22 +107,31 @@ Omniscient has an AI agent built in, called Otto. On Pro, you can ask him to wri
 
 But for me, the bigger deal for a founder is new customers. You describe who you want to sell to, you get people with their work emails, and a workflow writes to them from your mailbox and follows up. So outreach keeps going in the weeks when you're heads down on the product.
 
+If you build in public, you'll like the Chrome extension. It can save the people who comment on a LinkedIn post, up to 10 at a time, and look up their work emails. Those people already know who you are, so they're much easier to write to.
+
+![People who commented on a LinkedIn post, listed in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "Your commenters, saved as leads")
+
 Here are Omniscient's main features:
 
-- **[Lead lists](/product/find-leads/):** describe your buyer in a sentence and get a list of people with verified work emails
-- **[Email outreach](/product/workflows/):** write a sequence once and it goes out from your own mailbox until someone replies
-- **[Email sync](/product/email-sync/):** works with Gmail and Outlook, and goes back up to a year
+- **[Lead lists](/product/find-leads/):** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
+- **[Chrome extension](/product/chrome-extension/):** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **[Email outreach](/product/workflows/):** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
+- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **[Email and calendar sync](/product/email-sync/):** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **Custom objects and fields:** track whatever your business needs, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **[MCP, API, and about 100 apps](/product/mcp/):** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **[Call notes and meeting briefs](/product/meetings/):** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **[Ask Otto and deal updates](/product/ask-ai/):** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Website visitors:** see which companies are looking at your site, on Pro
 - **Morning digest:** your meetings, replies, and deals in one email each weekday
 - **Inbox privacy:** share everything, only who and when, or nothing
-- **Calendar sync:** your meetings get saved to the right person and deal by themselves
-- **Pipeline board:** drag deals from the first call to won
-- **[Chrome extension](/product/chrome-extension/):** save people from LinkedIn and Sales Navigator
-- **[MCP](/product/mcp/):** use your CRM from Claude, ChatGPT, or Cursor
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **[Call notes and meeting briefs](/product/meetings/):** from Zoom, Google Meet, and Teams, on Pro
-- **[Ask Otto](/product/ask-ai/) and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
-- **Sales forecast:** see what's likely to close, on Pro
 
 Here are some things I like about Omniscient:
 

@@ -143,9 +143,9 @@ AI is good at the typing: writing up the call, filling in a field from an email,
 
 It can't fix unclear rules. If your team can't agree on what "quoted" means, an AI will fill in the wrong stage faster than Maureen ever could.
 
-We make [Omniscient](/product/agentic-crm/), an agentic CRM, and tried to build a few of these habits in. Emails and meetings file themselves under the right customer. After a call it suggests a new stage, amount or next step with the customer's words beside it, and nothing changes until you accept. You can also [merge duplicates and undo it](/product/clean-data/) if you got one wrong. It won't run your Monday meeting or tell Dave to stop setting every date to the 31st.
+We make [Omniscient](/product/agentic-crm/), an agentic CRM, and tried to build a few of these habits in. Emails and meetings file themselves under the right customer. After a call it suggests a new stage, amount or next step with the customer's words beside it. You can also [merge duplicates and undo it](/product/clean-data/) if you got one wrong. It won't run your Monday meeting or tell Dave to stop setting every date to the 31st.
 
-![Suggested updates on a deal in Omniscient: a new close date and next step, each with buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "The typing is done, and a person still decides")
+![Suggested updates on a deal in Omniscient: a new close date and next step, each with buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, straight from the conversation")
 
 If logging things by hand is your main headache, our guide to a [CRM with automatic data entry](/blog/crm-with-automatic-data-entry/) compares ways around it.
 

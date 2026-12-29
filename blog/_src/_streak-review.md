@@ -125,7 +125,7 @@ Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motio
 
 **Salesflare** works in Gmail and Outlook and gives you automatic contact details from $29. It's the one I'd look at first for a team with mixed inboxes.
 
-**[Omniscient](/)** is ours. It [syncs Gmail and Outlook](/product/email-sync/), and it also finds leads with work emails and sends the outreach from your own mailbox. On the Pro plan, $139 a seat billed yearly, it writes up your calls and suggests changes to the deal for you to accept. That's more than any Streak plan costs. What it doesn't do is live inside Gmail. It's a separate app, and if a separate app is what killed your last CRM, that matters more than anything on our feature list. Verified contacts are included on every plan, 750 a seat each month on the $39 one.
+**[Omniscient](/)** is ours. It [syncs Gmail and Outlook](/product/email-sync/), and it also finds leads with work emails and sends the outreach from your own mailbox. On the Pro plan, $139 a seat billed yearly, it writes up your calls and suggests changes to the deal. That's more than any Streak plan costs. What it doesn't do is live inside Gmail. It's a separate app, and if a separate app is what killed your last CRM, that matters more than anything on our feature list. Verified contacts are included on every plan, 750 a seat each month on the $39 one.
 
 ![A deal in Omniscient with a short brief, the next meeting and the activity below](/assets/blog/product/deal-brief.webp "A deal in Omniscient, in its own app rather than in the inbox")
 

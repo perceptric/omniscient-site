@@ -129,7 +129,7 @@ Then delete the test records. Everybody forgets, and in June someone calls "Test
 
 A booking gets you a name, a time and a deal. It doesn't tell you what was said once the call starts, and that's the part your next step depends on. Someone still has to write it down.
 
-That's the job we built [Omniscient](/) for, so weigh this accordingly. It's our CRM. It reads your Gmail or Outlook and your calendar, takes notes from Zoom, Google Meet and Teams calls, and [suggests the next step and stage](/product/meetings/) with the customer's words beside it. You accept or skip each change. A [booked meeting can also start a workflow](/product/workflows/), such as an alert in Slack or a first email.
+That's the job we built [Omniscient](/) for, so weigh this accordingly. It's our CRM. It reads your Gmail or Outlook and your calendar, takes notes from Zoom, Google Meet and Teams calls, and [suggests the next step and stage](/product/meetings/) with the customer's words beside it. A [booked meeting can also start a workflow](/product/workflows/), such as an alert in Slack or a first email.
 
 ![A meeting brief in Omniscient, with who is coming and what was said before](/assets/blog/product/meeting-prep.webp "The brief that's waiting before the call")
 

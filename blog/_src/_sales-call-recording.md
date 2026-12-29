@@ -170,7 +170,7 @@ Show it to your team before the first recording. They're on those tapes too. If 
 
 We make [Omniscient](/product/meetings/), and call recording isn't what it's for. There's no phone in it, and it doesn't send a bot to record your meetings. If you live on the phone, Close or another CRM with calling will suit you better.
 
-What it does is the part after. If Zoom, Google Meet or Teams makes a transcript, Omniscient picks it up and turns it into notes on the right deal, with what was agreed and suggested next steps for you to accept or skip. It works with Fireflies, Fathom and Otter as well, and you can upload a recording you've made elsewhere. Months later you can ask "What did Ramon say about the ramp?" and get his sentence, with the date.
+What it does is the part after. If Zoom, Google Meet or Teams makes a transcript, Omniscient picks it up and turns it into notes on the right deal, with what was agreed and suggested next steps. It works with Fireflies, Fathom and Otter as well, and you can upload a recording you've made elsewhere. Months later you can ask "What did Ramon say about the ramp?" and get his sentence, with the date.
 
 ![Meeting notes in Omniscient, made from a transcript, with key points and next steps](/assets/blog/product/call-notes.webp "The note you'd have written, if you'd had the time")
 

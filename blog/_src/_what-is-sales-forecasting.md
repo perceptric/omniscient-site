@@ -121,7 +121,7 @@ Then look at the deals that surprised you. The ones that slipped usually have so
 
 **Seasons.** Nobody signs much in August. Look at your own calendar for the past two years.
 
-The first and third get better when the CRM listens for itself. In [Omniscient](/product/meetings/), after each call it suggests a new amount, stage and next step based on what the customer said, and you approve it. The words stay attached, so when you ask why a deal is at $18,000 you can read the sentence.
+The first and third get better when the CRM listens for itself. In [Omniscient](/product/meetings/), after each call it suggests a new amount, stage and next step based on what the customer said. The words stay attached, so when you ask why a deal is at $18,000 you can read the sentence.
 
 ![Suggested updates to a deal in Omniscient, with the customer's words next to each one](/assets/blog/product/suggested-updates.webp "The amount changes when the customer says so")
 

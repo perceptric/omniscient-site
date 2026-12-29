@@ -34,7 +34,7 @@ Whose address? | [+ Yours] | It should come from you and appear in your sent mai
 
 **Plan:** Email, the first one.
 
-[Omniscient](/) writes each email for the person who'll get it, using what it knows about them. So the first message to a noisy tapas bar isn't the same as the one to a quiet hotel. It finds the restaurants too. You approve before anything goes out, or publish a workflow with emails you've approved.
+[Omniscient](/) writes each email for the person who'll get it, using what it knows about them. So the first message to a noisy tapas bar isn't the same as the one to a quiet hotel. It finds the restaurants too.
 
 ![A workflow in Omniscient with emails, waits and a stop on reply](/assets/blog/product/workflow.webp "Write, wait, check for a reply, go on")
 

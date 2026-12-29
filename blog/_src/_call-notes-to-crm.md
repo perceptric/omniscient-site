@@ -126,7 +126,7 @@ Somebody has to move those facts into the fields. You can do it yourself while y
 
 ![Call notes in Omniscient with what we learned, who signs, and next steps with names](/assets/blog/product/call-notes.webp "The note is on the customer's record, with who does what next")
 
-Then it suggests the stage, amount or next step that changed, with the quote beside it. You accept or skip each one. Nothing moves on its own.
+Then it suggests the stage, amount or next step that changed, with the quote beside it.
 
 Two honest limits. Call notes start on the Pro plan. And Omniscient has no phone dialer, so if your team lives on cold calls to mobile numbers, a calling CRM such as Close suits you better.
 

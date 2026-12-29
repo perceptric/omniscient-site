@@ -98,7 +98,7 @@ monday CRM | monday.com | A CRM made of boards | [$12 per seat a month, billed y
 
 We built [Omniscient](/) for the founder at 11 PM.
 
-You give it your website address, and Otto, its AI agent, sets up a pipeline, fields and wording to match your business. Connect your email and calendar, and the people and meetings go where they belong. After a call with a power company, you get the notes, plus a suggestion: move the close date to May, because their safety team said "not before fire season planning". You accept it or you don't.
+You give it your website address, and Otto, its AI agent, sets up a pipeline, fields and wording to match your business. Connect your email and calendar, and the people and meetings go where they belong. After a call with a power company, you get the notes, plus a suggestion: move the close date to May, because their safety team said "not before fire season planning".
 
 Then Wednesday night looks different. You ask which deals need you, and it answers from your real emails and calls:
 

@@ -139,7 +139,7 @@ A chat app and the prompt above will take you far. The catch is that you have to
 
 **HubSpot** can do this on its Sales Hub and Service Hub Professional and Enterprise subscriptions. [Deal progression](https://knowledge.hubspot.com/records/move-deals-forward-with-deal-progression) reads calls, meetings and emails, takes your sales method into account, and suggests updates to deal properties. It's in public beta, and updates to methodology or custom properties use HubSpot Credits.
 
-**Omniscient** is ours. On the Pro plan, fields like metrics, economic buyer, decision date and champion fill in from your [calls](/product/meetings/) and emails, each with the sentence it came from. If your team uses its own version of MEDDICC, you add your own fields with a clear name and it looks for those too. You approve what gets saved.
+**Omniscient** is ours. On the Pro plan, fields like metrics, economic buyer, decision date and champion fill in from your [calls](/product/meetings/) and emails, each with the sentence it came from. If your team uses its own version of MEDDICC, you add your own fields with a clear name and it looks for those too.
 
 ![Facts on a record in Omniscient, each with the quote it came from: next step, timeline and an open question](/assets/blog/product/facts-with-quotes.webp "Every fact keeps the sentence behind it")
 

@@ -172,7 +172,7 @@ A spreadsheet handles 20 or 30 deals and one seller perfectly well. Give it a co
 
 It creaks when several people share it, because a spreadsheet doesn't know that Tom replied on Friday. That's what a CRM is for.
 
-[Omniscient](/product/agentic-crm/) is ours. For this kind of work, the useful part is that emails and calls land on the deal by themselves, and it suggests the next step or a new close date from what the buyer said. You accept it or you don't. Before the review, you can ask it which deals need attention, or which ones over $10,000 have no next step, and get the list.
+[Omniscient](/product/agentic-crm/) is ours. For this kind of work, the useful part is that emails and calls land on the deal by themselves, and it suggests the next step or a new close date from what the buyer said. Before the review, you can ask it which deals need attention, or which ones over $10,000 have no next step, and get the list.
 
 ![Asking Omniscient which deals need attention this week, with three deals, the reason for each and an update to confirm](/assets/blog/product/otto-deals-this-week.webp "The first ten minutes of the pipeline review, answered before it starts")
 

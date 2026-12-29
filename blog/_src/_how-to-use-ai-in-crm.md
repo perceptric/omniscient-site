@@ -82,7 +82,7 @@ The last bit is worth keeping in every prompt you ever write.
 
 Then you accept or reject. This is how a CRM stays correct without anyone's Friday afternoon being ruined.
 
-![Suggested updates on a deal in Omniscient, each with the current value, the new value and buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "Accept what's right, dismiss what isn't")
+![Suggested updates on a deal in Omniscient, each with the current value, the new value and buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "What changed on the call, and who said it")
 
 **Check:** the close date. When a customer says "ideally by summer", AI hears June 1.
 
@@ -150,7 +150,7 @@ There's also privacy. Find out who can see what before you turn it on for everyb
 
 Most big ones have an assistant now, and the prompts above will work in several of them with small changes. HubSpot has [Breeze Assistant](https://knowledge.hubspot.com/ai/use-breeze-assistant), which summarizes records and prepares you for meetings, and is available on all its plans. Close has [Chloe](https://help.close.com/feature-guide/chloe/chat), which answers questions about your leads and drafts emails and texts. Attio has Ask Attio.
 
-**[Omniscient](/product/ask-ai/)** is ours, and it was made around this kind of question. It reads the team's emails, calls and notes, shows the quote and date behind an answer, and says when it doesn't know. Changes appear on a card, and nothing saves until you approve it. There are ready-made versions of the common jobs too, so you can type "/" and pick "Prep a meeting" when you can't face writing a prompt. If your CRM already has an assistant that can quote its sources, though, try these twelve there first. Moving takes effort, and you might not need to.
+**[Omniscient](/product/ask-ai/)** is ours, and it was made around this kind of question. It reads the team's emails, calls and notes, shows the quote and date behind an answer, and says when it doesn't know. It can also make changes for you, such as moving a deal to the next stage. There are ready-made versions of the common jobs too, so you can type "/" and pick "Prep a meeting" when you can't face writing a prompt. If your CRM already has an assistant that can quote its sources, though, try these twelve there first. Moving takes effort, and you might not need to.
 
 If you use an AI app such as Claude or ChatGPT, check whether your CRM can connect to it. Omniscient does. Then you can ask from there.
 

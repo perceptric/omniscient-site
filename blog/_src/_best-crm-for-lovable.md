@@ -78,7 +78,7 @@ It's free for up to three people. Alone, that's a long time.
 
 Each signup can land in Omniscient through its [API](/developers/), which every plan has. It looks up what the person does and where they work. So you'd know about number 14 on the day, and not in March.
 
-Then it goes looking for people like them. You approve an email, it sends and follows up, and tells you who answered. For a founder who'd rather build than sell (hello), that's the half that never gets done.
+Then it goes looking for people like them. It writes the email, sends it, follows up, and tells you who answered. For a founder who'd rather build than sell (hello), that's the half that never gets done.
 
 ![A person's company page in Omniscient with facts filled in](/assets/blog/product/company-record.webp "What a signup looks like with a bit of homework done")
 

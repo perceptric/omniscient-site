@@ -254,24 +254,33 @@ And one tip: invite your team with the same email addresses before you import. M
 
 ## Is there another option?
 
-If your real problem is finding new customers and keeping up with your notes, there's a third one to look at. We built [Omniscient](/) for exactly that. It's an agentic CRM, which means there's an AI agent inside (his name is Otto) doing a lot of the work.
+If your real problem is finding new customers and keeping up with your notes, there's a third one to look at. We built [Omniscient](/) for exactly that. It's an agentic CRM, which means there's an AI agent inside (called Otto) doing a lot of the work.
 
 ![Omniscient homepage](tool:tryomniscient.com)
 
 Here are Omniscient's main features:
 
-- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
-- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
-- **Email sync:** works with Gmail and Outlook, and goes back up to a year
-- **Calendar sync:** your meetings get saved to the right person and deal by themselves
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** on every plan
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
 - **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
-- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
-- **Sales forecast:** see what's likely to close, on Pro
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **Custom objects and fields:** track whatever your business needs, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Website visitors:** see which companies are looking at your site, on Pro
+
+There's a Chrome extension on every plan too. Open someone's LinkedIn profile and their deals, emails, and notes show up beside it.
+
+![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "What your team knows, next to their profile")
 
 You tell Otto who you're looking for, and he comes back with a list. Then you choose who to save:
 

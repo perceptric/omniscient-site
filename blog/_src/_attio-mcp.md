@@ -152,9 +152,9 @@ Close | close.com | A sales CRM with calling built in | [See pricing](https://ww
 folk | folk.app | A light CRM for contacts and relationships | [See pricing](https://www.folk.app/pricing) | Agencies and small teams
 ```
 
-**[Omniscient](/)** is our product, so take this with the usual pinch of salt. It [connects to Claude, ChatGPT and Cursor](/product/mcp/) on every plan, as read only or as read and write. An owner or admin approves the connection. What it adds is the work before the question: it finds leads on every plan. On Pro, at $139 a seat, it also writes up your Zoom, Google Meet and Teams calls, and suggests the stage and next step with the customer's words next to them. You accept or skip each one. Its MCP tools are fewer and simpler than Attio's, so if you want an AI to redesign your data model from a chat, Attio is the better pick.
+**[Omniscient](/)** is our product, so take this with the usual pinch of salt. It [connects to Claude, ChatGPT and Cursor](/product/mcp/) on every plan, as read only or as read and write. An owner or admin approves the connection. What it adds is the work before the question: it finds leads on every plan. On Pro, at $139 a seat, it also writes up your Zoom, Google Meet and Teams calls, and suggests the stage and next step with the customer's words next to them. Its MCP tools are fewer and simpler than Attio's, so if you want an AI to redesign your data model from a chat, Attio is the better pick.
 
-![Suggested updates on a deal in Omniscient: a new close date and next step, each with buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "Omniscient suggests the change after a call, and you decide")
+![Suggested updates on a deal in Omniscient: a new close date and next step, each with buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "The deal, updated from what the customer said")
 
 **HubSpot** has ready-made connectors for Claude and ChatGPT on every plan, and they can't delete records. Choose it when marketing and sales share one database.
 

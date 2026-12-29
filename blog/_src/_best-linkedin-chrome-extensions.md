@@ -218,7 +218,7 @@ One click to save, and it updates the details when they change. It's a small, ch
 
 Before you save her, ours tells you something: "Jonas emailed her in March." That's worth more than her job title. Then one click, or up to ten people at once, with company and work email.
 
-If you want to message her, you write it, and it can wait in a list until *you* press send on LinkedIn. From the Multichannel plan you can also put it in a workflow, and it goes out from your own account at a slow, steady daily pace. That's automation, so read LinkedIn's page above before you switch it on. The extension itself sits still until you click it. Afterwards the emails and meetings gather on her page, so by autumn you still know about the pallets.
+If you want to message her, you write it, and it can wait in a list until *you* press send on LinkedIn. From the Multichannel plan you can also put it in a workflow, and it goes out from your own account at a slow, steady daily pace. That's automation, so read LinkedIn's page above before you switch it on. Afterwards the emails and meetings gather on her page, so by autumn you still know about the pallets.
 
 ![A list of saved people in Omniscient](/assets/blog/product/people-list.webp "Saved people, and when somebody last spoke to them")
 

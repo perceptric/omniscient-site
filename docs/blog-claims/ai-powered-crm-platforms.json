@@ -957,12 +957,6 @@
       "evidence": "https://tryomniscient.com/pricing/, and the app code read 2026-12-27 (src/lib/plans.ts, src/lib/digest.ts, src/lib/skills/defs/win.ts)"
     },
     {
-      "id": "features-omniscient",
-      "claim": "Feature list: Omniscient: Lead lists: describe your buyer in a sentence and get a list of people with verified work emails; Email outreach: write a sequence once and it goes out from your own mailbox until someone replies; Pipeline board: drag deals from the first call to won; LinkedIn automation: connection requests and messages, included from Multichannel; Call notes and meeting briefs: from Zoom, Google Meet, and Teams, on Pro; Ask Otto and deal updates: ask about any customer, and approve suggested changes to your deals, on Pro; Sales forecast: see what's likely to close, on Pro; Email sync: works with Gmail and Outlook, and goes back up to a year; Calendar sync: your meetings get saved to the right person and deal by themselves; Clean data: merges duplicates, fills in missing details, and lets you undo changes; Custom objects and fields: track whatever your business needs, not just contacts and deals; Chrome extension: save people from LinkedIn and Sales Navigator; MCP: use your CRM from Claude, ChatGPT, or Cursor; Verified contacts: 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro; Website visitors: see which companies visit your site, on Pro",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (and docs/blog-tool-facts.md, docs/blog-features.md)"
-    },
-    {
       "id": "features-salesforce",
       "claim": "Feature list: Salesforce: Agentforce: AI agents for sales, sold as an add-on for the bigger plans; Deal scoring and call insights: from Core, at $195 a user; Quotes and forecasting: from Pro Suite; Automatic sync: emails, events, and contacts, on Starter; Flow Builder: for automations, with 5 flows on Pro Suite; Gmail and Outlook integration: on every plan; Slack: included with Starter at no extra cost; Mobile app: from Starter; Sales, service, marketing, and commerce: all in one app on Starter; API access: a paid extra on Pro Suite",
       "status": "supported",
@@ -1021,6 +1015,18 @@
       "claim": "Feature list: Freshsales: Phone, chat, and email: built in, from Growth; Kanban view: see your deals on a board, from Growth; Contact lifecycle stages: know who's a lead and who's a customer, from Growth; Email templates and custom fields: from Growth; Basic workflows: from Growth; Contact scoring: see who to call first, from Pro; Deal insights and territories: from Pro; Sales sequences: automated follow-ups, from Pro; Forecasting insights: on Enterprise; Freddy AI Agent: a chatbot with 500 sessions included once, then $49 per 100",
       "status": "supported",
       "evidence": "https://www.freshworks.com/crm/pricing/ (and docs/blog-tool-facts.md, docs/blog-features.md)"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
     }
   ]
 }

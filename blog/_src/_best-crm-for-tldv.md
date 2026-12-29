@@ -36,7 +36,7 @@ You want one low price for everything | [~ Zoho CRM] | Summaries and transcripts
 
 **Best for:** answering "how did it go?" before anyone asks
 
-Connect tl;dv, keep recording as you do today, and Otto reads what was said. Then it suggests what should change: the close date moved to March, there's a new person called Ines in procurement, you promised a security document. Each suggestion shows the sentence it came from. You click yes or no.
+Connect tl;dv, keep recording as you do today, and Otto reads what was said. Then it suggests what should change: the close date moved to March, there's a new person called Ines in procurement, you promised a security document. Each suggestion shows the sentence it came from.
 
 ![Facts Otto keeps on a company, each with the sentence it came from](/assets/blog/product/facts-with-quotes.webp "Every fact has a sentence to back it up")
 

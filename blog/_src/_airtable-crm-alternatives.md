@@ -73,7 +73,7 @@ Each one starts with how close it stays to Airtable, going by the vendor's own p
 
 **Feels like Airtable:** somewhat. You get tables, boards, calendars, custom objects and formulas, but the sales parts are already built.
 
-[Omniscient](/) is our CRM, and it's aimed at the typing problem from the top of this post. Connect Gmail or Outlook, and emails and meetings land on the right person and company. After a Zoom, Google Meet or Teams call, Otto, the assistant inside it, writes the notes and suggests what to change on the deal, with the customer's words beside each suggestion. You accept or skip it.
+[Omniscient](/) is our CRM, and it's aimed at the typing problem from the top of this post. Connect Gmail or Outlook, and emails and meetings land on the right person and company. After a Zoom, Google Meet or Teams call, Otto, the assistant inside it, writes the notes and suggests what to change on the deal, with the customer's words beside each suggestion.
 
 It also does something a base can't do on its own: [find people to sell to](/product/find-leads/). Describe the buyer in a sentence and you get a list with work emails, then email them from your own mailbox.
 

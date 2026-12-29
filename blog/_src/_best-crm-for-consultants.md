@@ -61,7 +61,7 @@ Clarify | clarify.ai | Meeting notes | [$0](https://www.clarify.ai/pricing) | 1,
 
 [Omniscient](/) is an agentic CRM that finds clients for you. Say you're a supply chain consultant. You could type "operations directors at food manufacturers with 100 to 500 people in the Midwest" and get a list of people with their work emails.
 
-Pick the ones you like, and Otto, the AI agent, drafts a short email to each one. You can read them before they go out, and they're sent from your own address.
+Pick the ones you like, and Otto, the AI agent, drafts a short email to each one. They're sent from your own address, so replies come straight to you.
 
 ![A list of matching people in Omniscient after a request in plain words, with names, titles and companies](/assets/blog/product/otto-find-leads.webp "You pick who's worth a message")
 
@@ -69,21 +69,29 @@ On Pro, it also remembers what your clients tell you. So if someone says "ping m
 
 ![Facts about a customer in Omniscient, each shown with the sentence from the email or call it came from](/assets/blog/product/facts-with-quotes.webp "What the client said, saved with the quote")
 
+There's a Chrome extension too, and it's great if you post on LinkedIn. When people comment on something you wrote, you can save them right from the post, up to 10 at a time, and Omniscient looks up their work emails.
+
+![People who commented on a LinkedIn post, listed in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "The people who comment could be your next clients")
+
 Here are Omniscient's main features:
 
-- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
-- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
-- **Email sync:** works with Gmail and Outlook, and goes back up to a year
-- **Calendar sync:** your meetings get saved to the right person and deal by themselves
-- **Pipeline board:** drag deals from the first call to won
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
-- **Chrome extension:** save people from LinkedIn and Sales Navigator
-- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
 - **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
-- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
-- **Sales forecast:** see what's likely to close, on Pro
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **Custom objects and fields:** track whatever your business needs, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Website visitors:** see which companies are looking at your site, on Pro
 
 Here are some things I like about Omniscient:
 

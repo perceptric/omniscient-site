@@ -110,13 +110,13 @@ Alright, let's go through them one by one.
 - **Pricing:** [Starts at $39 per seat a month](/pricing/). Multichannel is $79, Pro is $139, and Enterprise is custom
 - **What I like:** You get Attio's flexibility without having to do all the upkeep
 
-[Omniscient](/) is an agentic CRM, which means there's an AI agent built in (his name is Otto) that does a lot of the boring work. You can still make your own objects, fields, and relationships, like you do in Attio. Here, Health, ARR, and Plan are all custom fields:
+[Omniscient](/) is an agentic CRM, which means there's an AI agent built in (called Otto) that does a lot of the boring work. You can still make your own objects, fields, and relationships, like you do in Attio. Here, Health, ARR, and Plan are all custom fields:
 
 ![The fields on the Companies object in Omniscient, some standard and some custom, such as Relationship, Health, ARR and Plan](/assets/blog/product/data-model.webp "Standard and custom fields on Companies")
 
-The difference is who fills them in. On Pro, Otto writes the notes after a call and suggests what should change on the deal. You accept it or skip it, and that's it:
+The difference is who fills them in. On Pro, Otto writes the notes after a call and suggests what should change on the deal, like this:
 
-![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggestions waiting on a deal. You accept or skip each one.")
+![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A new close date and next step, straight from the conversation")
 
 You can also ask what a customer agreed to, and Otto answers from the actual conversation. This is my favorite part, because it saves you from bugging whoever was on the call:
 
@@ -124,21 +124,29 @@ You can also ask what a customer agreed to, and Otto answers from the actual con
 
 It also finds you people to sell to. Describe your buyer in one sentence, pick from the list, and the emails go out from your own mailbox.
 
+And if you spend your day in the browser, the Chrome extension shows a person's record next to LinkedIn, Gmail, or their company's website. You can change a deal or add a note right there.
+
+![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "The record follows you to LinkedIn")
+
 Here are Omniscient's main features:
 
-- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
-- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
-- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
-- **Email sync:** works with Gmail and Outlook, and goes back up to a year
-- **Calendar sync:** your meetings get saved to the right person and deal by themselves
-- **Pipeline board:** drag deals from the first call to won
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Chrome extension:** save people from LinkedIn and Sales Navigator
-- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
 - **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
-- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
-- **Sales forecast:** see what's likely to close, on Pro
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **Custom objects and fields:** track whatever your business needs, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Website visitors:** see which companies are looking at your site, on Pro
 
 Here are some things I like about Omniscient:
 
@@ -742,7 +750,7 @@ If you want to see how ours does, you can [try Omniscient for free](https://app.
 Q: What is the best Attio alternative?
 A: It depends on why you're leaving. I'd go with Omniscient if you want a CRM that finds customers and keeps itself updated, Pipedrive if you want a simple pipeline, and Twenty if you want to keep building for less money.
 Q: How do Attio alternatives keep customer records up to date?
-A: They connect to your email and calendar, then match each email and meeting to the right person and deal. Some do more. Salesflare reads email signatures for new phone numbers, and on Omniscient Pro, Otto suggests changes to your deals after a call. Nothing changes until you accept it.
+A: They connect to your email and calendar, then match each email and meeting to the right person and deal. Some do more. Salesflare reads email signatures for new phone numbers, and on Omniscient Pro, Otto suggests changes to your deals after a call.
 Q: Is there an Attio alternative with cheaper sequences?
 A: Yes. folk has them on Premium at $48 a user and Salesflare has them on Pro at $49. An extra seat on Attio Pro is $79. Omniscient has email outreach on its $39 plan.
 Q: What features should you look for in an Attio alternative?

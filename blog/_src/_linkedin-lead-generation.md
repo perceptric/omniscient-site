@@ -139,7 +139,7 @@ After that, treat it like any other lead. Ask for the call, send the quote, foll
 
 You can [describe your buyer in a sentence](/product/find-leads/) and get a list of people with work emails from a global contact database, which is handy when your best prospects haven't posted since 2019. LinkedIn can be one step in a [workflow](/product/outreach/) next to your emails: the message your team wrote waits in your To do, and you send it yourself. On the Multichannel plan it can also go out for you, from your own LinkedIn account. At this size I'd keep doing it by hand, and LinkedIn's rules above are a good reason to.
 
-![A list of 48 operations leaders at logistics companies in Omniscient, found from one sentence](/assets/blog/product/otto-find-leads.webp "One sentence in, a list out, and nothing is saved until you click")
+![A list of 48 operations leaders at logistics companies in Omniscient, found from one sentence](/assets/blog/product/otto-find-leads.webp "48 leads from one sentence")
 
 If you get three leads a month and remember every one of them, a spreadsheet is fine. Come back when you've forgotten to call somebody.
 

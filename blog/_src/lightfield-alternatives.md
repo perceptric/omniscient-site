@@ -54,7 +54,7 @@ None of these tools will do 100% of the typing. Here's what six of them leave to
 kind: table
 # What still needs typing?
 Tool | Fills in for you | Still yours
-{tryomniscient.com} Omniscient Pro | Meeting notes, plus suggested amounts and next steps | [+ Accept or skip]
+{tryomniscient.com} Omniscient Pro | Meeting notes, plus suggested amounts and next steps | [~ Notes from in-person visits]
 {clarify.ai} Clarify | Meeting summaries, until your credits run out | [~ Notes after that]
 {attio.com} Attio Plus | People and companies from your inbox | [- Meeting notes]
 {close.com} Close | Calls and texts on the lead | [~ Notes, or pay for transcripts]
@@ -103,7 +103,7 @@ Now let's look at each one properly.
 
 - **Best for:** Teams that want their deals updated after a call, and new leads too
 - **Pricing:** Starts at $39 per seat a month, billed yearly. The meeting features are on Pro, at $139
-- **What I like:** Nothing on your deal changes until you say so
+- **What I like:** You see the sentence behind every deal update
 
 [Omniscient](/) is ours, so keep that in mind. It's a CRM with an AI agent named Otto built into it.
 
@@ -122,34 +122,41 @@ set: Amount | $30,000 | $10,000
 set: Next step | - | Send a price for one team
 ```
 
-You press the check to accept it or the X to skip it. That's it:
+And here's how it looks on the deal:
 
-![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggestions waiting on a deal. Nothing changes until you accept.")
+![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "The deal, updated from what the customer said")
 
 And just like Lightfield, it can find new leads and email them for you, so you don't need another tool for that.
 
+For leads you spot yourself, use the Chrome extension. It can save people from a LinkedIn search, a profile, or the comments under a post, and it looks up their work emails.
+
+![People who commented on a LinkedIn post, listed in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "People from the comments under a post, ready to save")
+
 Here are Omniscient's main features:
 
-- **[Call notes and meeting briefs](/product/meetings/):** from Zoom, Google Meet, and Teams, on Pro
-- **[Deal updates](/product/agentic-crm/):** approve suggested changes to your deals, on Pro
-- **[Ask Otto](/product/ask-ai/):** ask about any customer and get the quote behind the answer, on Pro
-- **[Lead lists](/product/find-leads/):** describe your buyer in a sentence and get a list of people with verified work emails
-- **[Email outreach](/product/workflows/):** write a sequence once and it goes out from your own mailbox until someone replies
+- **[Call notes and meeting briefs](/product/meetings/):** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **[Ask Otto and deal updates](/product/ask-ai/):** answers about any customer, and suggested changes to your deals, on Pro
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **[Lead lists](/product/find-leads/):** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **[Email outreach](/product/workflows/):** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
 - **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Email sync:** works with Gmail and Outlook, and goes back up to a year
-- **Calendar sync:** your meetings get saved to the right person and deal by themselves
-- **Pipeline board:** drag deals from the first call to won
-- **[Custom objects and fields](/product/data-model/):** track whatever your business needs, not just contacts and deals
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Chrome extension:** save people from LinkedIn and Sales Navigator
-- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **[Pipeline board](/product/agentic-crm/):** drag deals from the first call to won, on every plan
+- **[Custom objects and fields](/product/data-model/):** track whatever your business needs, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Website visitors:** see which companies are looking at your site, on Pro
 - **[Skills](/product/skills/):** teach Otto the way your team works, on Pro
-- **Sales forecast:** see what's likely to close, on Pro
 
 Here are some things I like about Omniscient:
 
 - [The price is on the website](/pricing/), and AI is included in every seat
-- You approve every change to a deal
+- Every deal update shows what the buyer said
 - The sixth person costs $139 on Pro, compared with $200 for an extra capture seat on Lightfield
 
 Here are some cons:
@@ -158,7 +165,7 @@ Here are some cons:
 - It doesn't record calls. You have to turn on transcription in Zoom, Google Meet, or Teams
 - There's no free plan, only a 14-day trial of Pro (no card needed)
 
-Overall, it's my pick if you like what Lightfield does but want to know the price and stay in control of your deals. If all you need is meeting summaries, Clarify is a lot cheaper.
+Overall, it's my pick if you like what Lightfield does but want to know the price before you sign up. If all you need is meeting summaries, Clarify is a lot cheaper.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=lightfield-alternatives&start=crm

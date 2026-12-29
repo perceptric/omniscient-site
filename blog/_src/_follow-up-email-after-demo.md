@@ -157,7 +157,7 @@ And a small thing about that third touch. Ask what Martin said, never whether he
 
 The slow part is remembering, so fix that part. If your demos are on Zoom, Google Meet or Teams, turn on the transcript and work from it.
 
-[Omniscient](/product/meetings/) is our CRM, and this is one of the things it's for. After the demo, the summary and action items are on the deal, and Otto drafts the follow-up from what was said. It suggests the new stage and next step too, with the quote next to each, and you accept or skip them. You still write the line to Dev yourself. No software noticed his face.
+[Omniscient](/product/meetings/) is our CRM, and this is one of the things it's for. After the demo, the summary and action items are on the deal, and Otto drafts the follow-up from what was said. It suggests the new stage and next step too, with the quote next to each. You still write the line to Dev yourself. No software noticed his face.
 
 ![Call notes in Omniscient: a short summary of the meeting, what was learned and the next steps with an owner for each](/assets/blog/product/call-notes.webp "The promises, written down before you forget them")
 

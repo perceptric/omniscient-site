@@ -66,7 +66,7 @@ Well, look at that. monday is the cheapest bar in the chart. So if someone told 
 
 ### 1. Omniscient
 
-On a monday board, a deal is a row, and a row is as good as the last person who touched it. [Omniscient](/) starts from the conversations instead. Your emails, meetings and call notes land on the right company by themselves, and the deal gets a suggested update that you accept or skip.
+On a monday board, a deal is a row, and a row is as good as the last person who touched it. [Omniscient](/) starts from the conversations instead. Your emails, meetings and call notes land on the right company by themselves, and the deal gets a suggested update.
 
 Back to that email from March. In Omniscient the rep asks "what did the client say about turnaround times?" and gets the answer with the quote and the date.
 

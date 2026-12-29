@@ -82,7 +82,7 @@ You tell it who buys from you: "facilities managers at warehouses in Ohio with m
 
 Then it keeps the card honest. It reads your emails as well as your calls, and when a buyer says something that changes the deal, it suggests the edit with their words next to it. You press the tick or the cross.
 
-![A deal in Omniscient with two suggested changes ringed: a new close date and a clearer next step, each with a tick and a cross](/assets/blog/product/suggested-updates.webp "Two suggestions waiting on a deal. Nothing changes until you accept")
+![A deal in Omniscient with two suggested changes ringed: a new close date and a clearer next step, each with a tick and a cross](/assets/blog/product/suggested-updates.webp "The deal, updated from what the customer said")
 
 Moving over is short work, because there's an [importer for Pipedrive](/integrations/). Organizations, people, pipelines, deals and notes come across. Activities, products and custom fields don't, so export those first.
 

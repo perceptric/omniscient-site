@@ -43,7 +43,7 @@ CRM | Direction | ActiveCampaign plan
 
 **Best for:** giving the two people who sell a full day of conversations
 
-Omniscient is an agentic CRM for the whole sale. Marketing warms people up in ActiveCampaign, and Omniscient handles what comes after: the personal emails, the calls, the deal. Otto, its agent, writes up each call and suggests what to change on the deal, with the buyer's own words beside it. You say yes or no.
+Omniscient is an agentic CRM for the whole sale. Marketing warms people up in ActiveCampaign, and Omniscient handles what comes after: the personal emails, the calls, the deal. Otto, its agent, writes up each call and suggests what to change on the deal, with the buyer's own words beside it.
 
 It also fills the gap when the list goes quiet. Describe the buyer, get names with work emails, and write to them from your own mailbox. ActiveCampaign is for people who signed up. This is for people who haven't yet.
 

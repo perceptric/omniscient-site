@@ -109,7 +109,7 @@ You can fix a lot of this by paying a bit for each step along the way, and by lo
 
 "Where are you against quota?" is a question nobody enjoys, on either side. If the deals in your CRM are right, you don't need to ask it.
 
-In [Omniscient](/product/meetings/), a deal's stage and amount are suggested from what the customer said, and you approve them. So the sum of signed and open deals stays close to the truth, and your weekly talk with Kim can be about the studio that's hesitating.
+In [Omniscient](/product/meetings/), a deal's stage and amount are suggested from what the customer said. So the sum of signed and open deals stays close to the truth, and your weekly talk with Kim can be about the studio that's hesitating.
 
 ![The pipeline board in Omniscient with deals by stage](/assets/blog/product/pipeline-board.webp "What's signed, what's likely, what's left")
 

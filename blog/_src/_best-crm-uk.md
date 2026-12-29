@@ -161,7 +161,7 @@ Your two salespeople know Leeds. They don't know who runs new openings for a pub
 
 Omniscient will. It finds companies by place, size and type, and the person to speak to. It drafts a polite first email, follows up twice, and tells you when someone answers. "Let's pick this up in the new year" becomes a reminder without anyone typing it.
 
-![Suggested changes to a deal in Omniscient after a call](/assets/blog/product/suggested-updates.webp "New dates and next steps after a call, for you to accept or not")
+![Suggested changes to a deal in Omniscient after a call](/assets/blog/product/suggested-updates.webp "The deal, updated from what the customer said")
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-uk&start=crm

@@ -131,7 +131,7 @@ Many tools sold as AI SDRs promise that you won't have to do anything. There's a
 
 That's how [Omniscient](/product/prospecting/) works. You describe who you're looking for, and it finds companies and people with work emails, and marks those that are in your CRM already, cousins included. Your team writes the messages, they [go out from your own mailbox](/product/outreach/), and follow-ups stop when someone replies or books. LinkedIn messages can go out the same way, from your own account, on the Multichannel plan and up. Or keep them in your to-do list and send them yourself. And since it's the CRM as well, everything the person said last year is right there when they answer.
 
-![Otto in Omniscient finding leads that match a description](/assets/blog/product/otto-find-leads.webp "It does the searching. You decide who's worth writing to")
+![Otto in Omniscient finding leads that match a description](/assets/blog/product/otto-find-leads.webp "A list of leads from one sentence")
 
 ## Conclusion
 

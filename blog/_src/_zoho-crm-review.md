@@ -121,9 +121,9 @@ There's more on that second one in our [Pipedrive review](/blog/pipedrive-review
 
 ## Zoho CRM or Omniscient?
 
-They come from opposite ends. Zoho gives you a workshop full of tools and trusts you to build. [Omniscient](/) has fewer switches and does more of the work itself. You connect your email and calendar, and it puts each message on the right customer. On the Pro plan, at $139 a seat, it also suggests after a Zoom or Meet call the new stage, amount and next step, with the customer's own words beside each one, and you click yes or no.
+They come from opposite ends. Zoho gives you a workshop full of tools and trusts you to build. [Omniscient](/) has fewer switches and does more of the work itself. You connect your email and calendar, and it puts each message on the right customer. On the Pro plan, at $139 a seat, it also suggests after a Zoom or Meet call the new stage, amount and next step, with the customer's own words beside each one.
 
-![A deal in Omniscient with a suggested close date and next step, each waiting for a yes or no](/assets/blog/product/suggested-updates.webp "Suggested changes on a deal in Omniscient. Nothing saves until you accept it")
+![A deal in Omniscient with a suggested close date and next step, each waiting for a yes or no](/assets/blog/product/suggested-updates.webp "A new close date and next step, straight from the conversation")
 
 For our wine importer? Honestly, Zoho. They need a forced credit check, purchase orders and regions, and we don't make those. For a nine-person software team with thirty demos a week, I'd turn that around: nobody there wants to draw a Blueprint, and everybody hates typing up calls.
 

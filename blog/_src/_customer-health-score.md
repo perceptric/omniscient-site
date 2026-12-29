@@ -140,7 +140,7 @@ It stops working when filling it in takes longer than the calls it leads to.
 
 ### Omniscient
 
-This one's ours. You add a health field to your companies with the options you want, such as Healthy, Watch and At risk, and Omniscient can suggest a change after a call or an email, for you to accept or skip. It also flags accounts that have gone quiet or lost a key contact, which covers two of the five rows without any typing. And you can ask "which customers haven't replied in a month?" and get a list.
+This one's ours. You add a health field to your companies with the options you want, such as Healthy, Watch and At risk, and Omniscient can suggest a change after a call or an email. It also flags accounts that have gone quiet or lost a key contact, which covers two of the five rows without any typing. And you can ask "which customers haven't replied in a month?" and get a list.
 
 ![The fields on a company in Omniscient, including Health as a select field next to ARR and Plan](/assets/blog/product/data-model.webp "Health is a field you set up yourself, with the words your team uses")
 

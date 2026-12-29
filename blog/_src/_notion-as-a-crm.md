@@ -135,7 +135,7 @@ None of that matters with nine deals. With ninety, it's a part-time job.
 
 You've outgrown it when two of these are true: you keep finding emails that never made it into Notion, a client got contacted twice in a day, or the Friday ten minutes have become an hour.
 
-Then you want a CRM that fills itself in from your inbox and calls. We make one. [Omniscient](/) syncs Gmail or Outlook and your calendar, [writes notes from Zoom, Google Meet and Teams calls](/product/meetings/), and suggests the next step for you to accept. You can bring your list over as a CSV and recreate the fields you like as [custom fields](/product/data-model/).
+Then you want a CRM that fills itself in from your inbox and calls. We make one. [Omniscient](/) syncs Gmail or Outlook and your calendar, [writes notes from Zoom, Google Meet and Teams calls](/product/meetings/), and suggests the next step. You can bring your list over as a CSV and recreate the fields you like as [custom fields](/product/data-model/).
 
 ![A pipeline board in Omniscient](/assets/blog/product/pipeline-board.webp "The same board, filled in from emails and calls")
 

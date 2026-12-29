@@ -113,7 +113,7 @@ Nearly everyone says yes. When somebody says no, turn it off, and take notes wit
 - **Does it include emails?** Half of what a customer tells you isn't said out loud.
 - **Who can see what?** Not everybody needs to hear every call.
 
-In [Omniscient](/product/meetings/), conversation intelligence is part of the CRM and doesn't need a second subscription. It works with Zoom, Google Meet and Teams. After a call the summary, action items and quotes are on the deal, and it suggests changes, such as a new stage or amount, for you to accept or skip. Emails are in there as well, so you can [ask](/product/ask-ai/) "what did the school say about safety?" and get everything, wherever it was said.
+In [Omniscient](/product/meetings/), conversation intelligence is part of the CRM and doesn't need a second subscription. It works with Zoom, Google Meet and Teams. After a call the summary, action items and quotes are on the deal, and it suggests changes, such as a new stage or amount. Emails are in there as well, so you can [ask](/product/ask-ai/) "what did the school say about safety?" and get everything, wherever it was said.
 
 ![Call notes in Omniscient with a summary, action items and quotes from the customer](/assets/blog/product/call-notes.webp "The bit you'd have forgotten by Thursday")
 

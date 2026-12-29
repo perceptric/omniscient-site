@@ -217,7 +217,7 @@ Then there's the other half. Databases can tell you Mike's title. They can't tel
 
 That's enrichment too. We'd say it's the better kind.
 
-![Records kept up to date in Omniscient](/assets/blog/product/suggested-updates.webp "Changes it found, waiting for your okay")
+![Records kept up to date in Omniscient](/assets/blog/product/suggested-updates.webp "The new date comes with the customer's own words")
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-data-enrichment-tools&start=crm

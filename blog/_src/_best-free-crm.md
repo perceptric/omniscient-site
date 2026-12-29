@@ -437,9 +437,9 @@ So count how many hours a week you spend copying emails, updating deals, and loo
 
 That's what we built [Omniscient](/) for. It's $39 a seat a month on yearly billing, and it includes 750 verified contacts a month. You describe who you want to sell to, and Otto, the AI agent, finds them, emails them from your address, and keeps your records updated.
 
-On Pro, at $139, it also goes through your calls and suggests updates to your deals. You accept the ones you want:
+On Pro, at $139, it also goes through your calls and suggests updates to your deals, like this:
 
-![Suggested updates in Omniscient, each with the current value, the new value and the customer's words behind it, ready to accept or dismiss](/assets/blog/product/suggested-updates.webp "Otto suggests the update, and you accept it or not")
+![Suggested updates in Omniscient, each with the current value, the new value and the customer's words behind it, ready to accept or dismiss](/assets/blog/product/suggested-updates.webp "What changed on the call, and who said it")
 
 If you have 30 customers and plenty of work, stay on a free plan. You really don't need us yet. But if you need more business customers, try it for 14 days without a card.
 

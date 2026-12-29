@@ -98,29 +98,37 @@ You type in your website address. Otto, the built-in AI agent, reads your site a
 
 ![Otto's first question in Omniscient, asking for a company website so it can set up the pipeline, fields and words for the business](/assets/blog/product/setup-with-otto.webp "Setup starts with your website address")
 
-After that, your records fill in from your email and calendar. On Pro, they fill in from your calls too. So if a customer says they need security answers by Friday, Otto suggests a new next step and a new close date, and you tap yes or no:
+After that, your records fill in from your email and calendar. On Pro, they fill in from your calls too. So if a customer says they need security answers by Friday, Otto suggests a new next step and a new close date:
 
-![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggestions waiting on a deal")
+![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A new close date and next step, straight from the conversation")
 
 And you don't lose the flexible part of Salesforce. You can still add your own objects, fields, stages, and workflows, just without any code. Here's the board:
 
 ![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on every plan")
 
+Adding people is just as light. Open someone's LinkedIn profile, press save in the Chrome extension, and their details and work email get filled in.
+
+![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Add someone without filling in a form")
+
 Here are Omniscient's main features:
 
-- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
-- **Pipeline board:** drag deals from the first call to won
-- **Email sync:** works with Gmail and Outlook, and goes back up to a year
-- **Calendar sync:** your meetings get saved to the right person and deal by themselves
-- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
-- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
-- **Chrome extension:** save people from LinkedIn and Sales Navigator
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
 - **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
-- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
-- **Sales forecast:** see what's likely to close, on Pro
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **Custom objects and fields:** track whatever your business needs, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Website visitors:** see which companies are looking at your site, on Pro
 
 Here are some things I like about Omniscient:
 
@@ -763,7 +771,7 @@ Q: What is a Salesforce alternative for startups?
 A: It's a CRM that tracks your companies, contacts and deals without all the setup. It syncs with your inbox and calendar, and many of them have an AI agent that fills things in for you, so you don't need an admin.
 
 Q: How do Salesforce alternatives keep CRM data up to date?
-A: They connect to Gmail or Outlook and your calendar, then save each email and meeting to the right customer. Some also read your call notes and suggest a new stage, amount or next step. You decide whether to accept it.
+A: They connect to Gmail or Outlook and your calendar, then save each email and meeting to the right customer. Some also read your call notes and suggest a new stage, amount or next step.
 
 Q: How much can a startup save by leaving Salesforce?
 A: It depends on what you need. Five people pay $500 a month for Pro Suite, billed yearly. If you want a forecast, Freshsales Enterprise is $295 and Zoho CRM has one on its cheapest paid plan. If a board and outreach are enough, Omniscient Email is $195. But Omniscient Pro, with the forecast and call notes, is $695, so that one costs more than Pro Suite.

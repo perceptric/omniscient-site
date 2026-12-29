@@ -53,9 +53,9 @@ kind: rows
 
 **Best for:** teams that want the call to move the deal forward
 
-Omniscient is an agentic CRM for the whole sale, from finding a buyer to closing the deal. It works with the notes from Fireflies, and it carries on from where the note ends. Otto, the agent inside, reads the call and suggests what should change on the deal: a new amount, a later close date, the next step. Each suggestion comes with the customer's own words, and nothing changes until you accept it.
+Omniscient is an agentic CRM for the whole sale, from finding a buyer to closing the deal. It works with the notes from Fireflies, and it carries on from where the note ends. Otto, the agent inside, reads the call and suggests what should change on the deal: a new amount, a later close date, the next step. Each suggestion comes with the customer's own words.
 
-![Suggested updates to a deal in Omniscient, each with the customer's words behind it and buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "The customer said it on the call. You decide whether the deal should change")
+![Suggested updates to a deal in Omniscient, each with the customer's words behind it and buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "The new date comes with the customer's own words")
 
 Before the next meeting you get a one-page brief, and you can ask things like "what did they say about security?" and get the quote. If you ever decide to drop the extra subscription, Omniscient also writes its own notes from Zoom, Google Meet and Teams, with no bot in the call.
 

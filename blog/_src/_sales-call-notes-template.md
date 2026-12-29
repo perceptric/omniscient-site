@@ -180,7 +180,7 @@ Whatever you use, do three small things:
 
 If your calls happen on Zoom, Google Meet or Teams, you may not need to write most of this.
 
-[Omniscient](/product/calls-email-intelligence/), which we make, reads the transcript those apps create and saves a summary, action items and the buyer's key quotes on the deal. It also suggests the next step and any change to the stage or amount, and you accept or skip each one. It works with notetakers such as Fathom and Fireflies too, and you can upload a recording.
+[Omniscient](/product/calls-email-intelligence/), which we make, reads the transcript those apps create and saves a summary, action items and the buyer's key quotes on the deal. It also suggests the next step and any change to the stage or amount. It works with notetakers such as Fathom and Fireflies too, and you can upload a recording.
 
 ![Call notes on a deal in Omniscient: a short summary, what we learned and next steps with names](/assets/blog/product/call-notes.webp "The same five things, written while you make coffee")
 

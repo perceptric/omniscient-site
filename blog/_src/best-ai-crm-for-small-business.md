@@ -103,28 +103,35 @@ Then it emails them from your own address and follows up until they answer. You 
 
 Two plans make sense for a small business. Email has the lead lists, the outreach, and the pipeline, and it's $195 a month for five people. Pro adds the call notes and deal updates, and it's $695 for five. I'd start with Email and only move up if you're on calls a lot.
 
+If you find a company on your own, the Chrome extension helps you take it from there. Open their website, look for the right person, and save them with their work email.
+
+![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "Find the right person from a company's page")
+
 Here are Omniscient's main features:
 
-- **[Lead lists](/product/find-leads/):** describe your buyer in a sentence and get a list of people with verified work emails
-- **[Email outreach](/product/outreach/):** write a sequence once and it goes out from your own mailbox until someone replies
-- **[Email sync](/product/email-sync/):** works with Gmail and Outlook, and goes back up to a year
-- **Calendar sync:** your meetings get saved to the right person and deal by themselves
-- **Pipeline board:** drag deals from the first call to won
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
-- **Chrome extension:** save people from LinkedIn and Sales Navigator
-- **[Integrations](/integrations/):** about 100 apps
-- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **[Lead lists](/product/find-leads/):** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **[Email outreach](/product/workflows/):** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
 - **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **[Call notes and meeting briefs](/product/meetings/):** from Zoom, Google Meet, and Teams, on Pro
-- **[Ask Otto](/product/ask-ai/) and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
-- **Sales forecast:** see what's likely to close, on Pro
+- **[Email and calendar sync](/product/email-sync/):** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **Custom objects and fields:** track whatever your business needs, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **[Call notes and meeting briefs](/product/meetings/):** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **[Ask Otto and deal updates](/product/ask-ai/):** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Website visitors:** see which companies are looking at your site, on Pro
 
 Here are some things I like about Omniscient:
 
 - You don't need a separate lead list and email tool
 - The first plan includes 750 verified contacts per seat every month
-- The AI asks before it changes a deal
+- Your replies come sorted, so you know who to answer first
 - You can try everything in Pro for 14 days without a card
 
 Here are some cons:
@@ -554,7 +561,7 @@ After two weeks, count how many follow-ups went out compared to before. That's t
 
 One tip. Let the AI write drafts and remind you of things, but keep prices, promises, and complaints for yourself. And pick a CRM that asks before it changes something. In Omniscient, it looks like this:
 
-![Suggested updates to a deal in Omniscient, each with the customer's words behind it and buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "The AI suggests a change and a person accepts it")
+![Suggested updates to a deal in Omniscient, each with the customer's words behind it and buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "The new date comes with the customer's own words")
 
 ## Which should you pick?
 

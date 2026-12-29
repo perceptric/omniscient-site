@@ -96,13 +96,13 @@ HubSpot with Claude | hubspot.com | A classic CRM that you talk to from an AI ap
 
 This one is ours. Every email, call and meeting goes into one memory, called [Omniscience](/product/omniscience/), and each fact keeps the sentence it came from and who said it. Otto, the assistant, works from that. It suggests changes to deals, drafts emails, prepares meetings, and answers questions such as "Who asked for Portuguese this year?"
 
-![Suggested updates on a deal in Omniscient, a new close date and a next step, each with buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "Otto goes first, you decide")
+![Suggested updates on a deal in Omniscient, a new close date and a next step, each with buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, straight from the conversation")
 
 Before the first email arrives there's a job, too: finding someone to write to. Describe the customers you want in a sentence, and Otto brings a list with work emails.
 
 **Pros:**
 
-- Suggestions wait for your OK, and changes can be undone
+- Every suggestion shows its source, and changes can be undone
 - Shows the quote behind each fact, and says so when it doesn't know
 - Also works from inside [Claude or ChatGPT](/product/mcp/)
 

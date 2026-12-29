@@ -19,7 +19,7 @@ The good news is that there are some really solid CRMs for Outlook. A few of the
 
 So let's go over the 11 best CRMs for Outlook, what they cost, and which ones work with your setup. Because there's one question that can rule out half of this list, and you'll want to answer it first.
 
-Also, we make Omniscient, which is on this list. It doesn't have an Outlook sidebar, so if that's what you're after, I'll point you to the ones that do.
+Also, we make Omniscient, which is on this list. Its Outlook button only has your email templates, so if that's what you're after, I'll point you to the ones that do.
 
 ## Which version of Outlook do you have?
 
@@ -78,21 +78,29 @@ What makes it different from the others is that it finds new customers too. You 
 
 And if you're on Pro, it writes the notes from your Teams calls.
 
+The Chrome extension helps in two ways. While you're writing in Outlook on the web, your team's templates are one click away. And on LinkedIn, you can save someone and get their work email without copying anything.
+
+![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Save someone from LinkedIn, then email them from Outlook")
+
 Here are Omniscient's main features:
 
-- **Outlook sync:** up to a year of past emails, matched to the right people and companies
-- **Calendar sync:** your meetings get saved to the right person and deal by themselves
-- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
-- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
-- **Pipeline board:** drag deals from the first call to won
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
-- **Chrome extension:** save people from LinkedIn and Sales Navigator
-- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
 - **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
-- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
-- **Sales forecast:** see what's likely to close, on Pro
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **Custom objects and fields:** track whatever your business needs, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Website visitors:** see which companies are looking at your site, on Pro
 
 Here are some things I like about Omniscient:
 
@@ -103,7 +111,7 @@ Here are some things I like about Omniscient:
 
 Here are some cons:
 
-- There's no Outlook sidebar
+- In Outlook, the extension only adds your templates. The panel with people's records is for Gmail
 - There's no free plan
 - Teams notes are on Pro, at $139
 

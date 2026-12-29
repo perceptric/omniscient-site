@@ -84,7 +84,7 @@ What should it fill in for you?
     Gmail and Google Calendar: Copper
     Gmail, Outlook and LinkedIn: Salesflare, folk
   Call notes and deal fields: How should updates land?
-    You approve each one: Omniscient, Pipedrive
+    Suggested with a source: Omniscient, Pipedrive
     Agents keep records current: Day AI, Lightfield, Clarify
   Records in a CRM you keep: Which one?
     Salesforce or HubSpot: Coffee, Salesforce, HubSpot
@@ -110,7 +110,7 @@ It works with your own fields too. These are the ones on a company, and Relation
 
 ![The fields on the Companies object in Omniscient, some standard and some custom, such as Relationship, Health, ARR and Plan](/assets/blog/product/data-model.webp "Standard and custom fields on a company")
 
-On Pro, Otto (the built-in AI agent) can suggest values for those. If a buyer mentions another tool they're looking at, he picks it up, and you accept it with one click:
+On Pro, Otto (the built-in AI agent) can suggest values for those. If a buyer mentions another tool they're looking at, he picks it up, like this:
 
 ```graphic
 kind: quote
@@ -121,28 +121,35 @@ set: Competitor | - | Pipedrive
 set: Next step | - | Send a comparison by Thursday
 ```
 
+New leads work the same way. Save someone from LinkedIn with the Chrome extension, and you won't have to copy a thing. Their title, company, and work email get filled in for you.
+
+![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "No copying between tabs")
+
 Here are Omniscient's main features:
 
-- **[Email sync](/product/email-sync/):** works with Gmail and Outlook, and goes back up to a year
-- **New contacts:** people who email you get added, and you decide who's kept out
-- **Calendar sync:** your meetings get saved to the right person and deal by themselves
-- **[Clean data](/product/clean-data/):** merges duplicates, fills in missing details, and lets you undo changes
-- **[Custom objects and fields](/product/data-model/):** track whatever your business needs, not just contacts and deals
-- **[Chrome extension](/product/chrome-extension/):** save people from LinkedIn and Sales Navigator
-- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
-- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
-- **Pipeline board:** drag deals from the first call to won
-- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **[Email and calendar sync](/product/email-sync/):** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **[Chrome extension](/product/chrome-extension/):** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
 - **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **[Call notes and meeting briefs](/product/meetings/):** from Zoom, Google Meet, and Teams, on Pro
-- **[Ask Otto](/product/ask-ai/) and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **[Custom objects and fields](/product/data-model/):** track whatever your business needs, on every plan
+- **[Clean data](/product/clean-data/):** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **[Call notes and meeting briefs](/product/meetings/):** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **[Ask Otto and deal updates](/product/ask-ai/):** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Website visitors:** see which companies are looking at your site, on Pro
 - **[Skills](/product/skills/):** teach Otto how your team does a job, on Pro
-- **Sales forecast:** see what's likely to close, on Pro
 
 Here are some things I like about Omniscient:
 
 - Every fact comes with a quote
-- Nothing changes on your deal until you say so
+- New leads from LinkedIn come with their details filled in
 - It fills in your own fields, not just the standard ones
 - You're not counting AI credits
 
@@ -676,7 +683,7 @@ Let's follow one deal through Omniscient, since that's the one I know best. The 
 
 **The deal gets updated.** The new close date and next step wait for you as suggestions. Click the check mark to accept them:
 
-![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two updates the rep can accept with one click each")
+![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "The deal, updated from what the customer said")
 
 After that, everything's in one shared memory (we call it [Omniscience](/product/omniscience/)), and you can ask about it months later.
 

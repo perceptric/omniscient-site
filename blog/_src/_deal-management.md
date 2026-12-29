@@ -160,7 +160,7 @@ So the things I'd look for in a tool are quite basic:
 - You can set your own fields, such as payback time or roof type
 - Reasons for winning and losing are recorded
 
-[Omniscient](/product/agentic-crm/) is the CRM we make, and it's built around that page. Emails, calls and meetings land on the deal's timeline. After a call it suggests what to change (a new amount, a new date, the next step) with the sentence it's based on, and you accept or skip. On the Pro plan, a deal review shows what's going well, what's missing and what to do next, based on what was said. "You haven't spoken to Marc since February" is exactly the kind of thing that's easy to miss on your own.
+[Omniscient](/product/agentic-crm/) is the CRM we make, and it's built around that page. Emails, calls and meetings land on the deal's timeline. After a call it suggests what to change (a new amount, a new date, the next step) with the sentence it's based on. On the Pro plan, a deal review shows what's going well, what's missing and what to do next, based on what was said. "You haven't spoken to Marc since February" is exactly the kind of thing that's easy to miss on your own.
 
 ![A deal in Omniscient with its stages, a short summary of where it stands, the next meeting and the activity timeline](/assets/blog/product/deal-brief.webp "The one-page version, kept up to date from emails and calls")
 

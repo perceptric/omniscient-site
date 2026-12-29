@@ -67,7 +67,7 @@ Projects deserve a quick mention. Lots of CRMs stop being useful the second a de
 
 ## What is Omniscient?
 
-[Omniscient](/) is an agentic CRM. That's a fancy way of saying there's an AI agent built in (his name is Otto) who does a lot of the work that usually gets skipped when you're busy.
+[Omniscient](/) is an agentic CRM. That's a fancy way of saying there's an AI agent built in (called Otto) who does a lot of the work that usually gets skipped when you're busy.
 
 ![Omniscient homepage](tool:tryomniscient.com)
 
@@ -79,23 +79,31 @@ From there, a [workflow](/product/workflows/) sends them your email, waits a few
 
 Here are Omniscient's main features:
 
-- **Lead lists:** describe your buyer in a sentence and get a list of people with verified work emails
-- **Email outreach:** write a sequence once and it goes out from your own mailbox until someone replies
-- **Email sync:** works with Gmail and Outlook, and goes back up to a year
-- **Calendar sync:** your meetings get saved to the right person and deal by themselves
-- **Pipeline board:** drag deals from the first call to won
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
-- **Chrome extension:** save people from LinkedIn and Sales Navigator
-- **MCP:** use your CRM from Claude, ChatGPT, or Cursor
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
 - **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
-- **Ask Otto and deal updates:** ask about any customer, and approve suggested changes to your deals, on Pro
-- **Sales forecast:** see what's likely to close, on Pro
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **Custom objects and fields:** track whatever your business needs, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Website visitors:** see which companies are looking at your site, on Pro
+
+If you love Copper's panel in Gmail, you'll feel at home with our Chrome extension. It lists everyone in the email you're reading and opens their record with one click. It works on LinkedIn and company websites too.
+
+![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "The Omniscient side panel, open next to Gmail")
 
 And here's what it's missing, compared to Copper:
 
-- Nothing sits inside Gmail
+- The pipeline board isn't inside Gmail. The Chrome extension shows people and their deals there, but the board is in our own app
 - There's no bulk marketing email
 - Call notes, meeting briefs, and the forecast are only on Pro, at $139 a seat
 - It's a newer product, so it has a shorter track record
@@ -130,7 +138,7 @@ In Copper, a person moves the deal along. It does help you out, though. It can s
 
 ![A Copper pipeline board with Discovery Call Booked, Demo and Negotiation stages, deal cards with company, contact and value, and a Pipeline card flags panel with High Value and Slipping flags turned on](/assets/blog/copper-crm-review/copper-pipeline.webp "A pipeline board with card flags. Image: Copper help center")
 
-In Omniscient, Otto suggests the change and you approve it (this part is on Pro). So if a client mentions their budget on a call, you'd get something like this:
+In Omniscient, Otto suggests the change (this part is on Pro). So if a client mentions their budget on a call, you'd get something like this:
 
 ```graphic
 kind: quote
@@ -141,7 +149,7 @@ set: Amount | $72,000 | $60,000
 set: Next step | Wait for feedback | Send the new price before the 14th
 ```
 
-You accept or skip each one. Every deal also opens with a short brief, so you can see what it's waiting on without reading the whole email thread:
+Every deal also opens with a short brief, so you can see what it's waiting on without reading the whole email thread:
 
 ![An Omniscient opportunity in Negotiation with its stage bar, Otto's brief, the next meeting and the latest activity](/assets/blog/product/deal-brief.webp "The brief at the top says what the deal is waiting on")
 
@@ -195,7 +203,7 @@ col: {tryomniscient.com} Omniscient Email, $39 | [+ For clients you need]
 + 750 verified contacts a month per seat
 + A pipeline board, and custom objects and fields
 + Unlimited outreach emails, drafted by Otto
-- No bulk marketing email, and nothing inside Gmail
+- No bulk marketing email, and no pipeline board inside Gmail
 ```
 
 ```callout

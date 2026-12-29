@@ -112,7 +112,7 @@ A rough rule: if a field is wrong more than one time in ten, don't automate that
 
 **Attio** enriches records [automatically](https://attio.com/help/reference/managing-your-data/enriched-data), with description, location, social profiles and more, and marks those cells in lilac so you can tell them apart. Values you type yourself aren't overwritten. One catch worth knowing about: enriched data can't be exported.
 
-**Omniscient**, our CRM, covers two of the three sources without extra setup. Save a company and its industry, size and location fill in. Save a person and it looks for a work email, graded from A to F. Every value shows its source, and you can undo a fill. On the Pro plan, it also fills [fields you made yourself](/product/data-model/) from your emails and calls: it suggests a value, shows the sentence it came from, and you approve it.
+**Omniscient**, our CRM, covers two of the three sources without extra setup. Save a company and its industry, size and location fill in. Save a person and it looks for a work email, graded from A to F. Every value shows its source, and you can undo a fill. On the Pro plan, it also fills [fields you made yourself](/product/data-model/) from your emails and calls: it suggests a value and shows the sentence it came from.
 
 ![A company record in Omniscient with a short brief and the facts from its emails, each with the sentence it came from](/assets/blog/product/company-record.webp "What the customer said, with the email behind each fact")
 

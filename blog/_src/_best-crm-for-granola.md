@@ -43,9 +43,9 @@ The folder trick deserves a word. Make a folder called "Client calls", connect i
 
 **Best for:** people who want the note to change something
 
-Omniscient is an agentic CRM. It takes notes in Google Meet, Zoom and Teams, without a bot joining, and then does the next bit. Otto suggests a new close date, a new contact, a next step, each with the line from the call that made it think so. You accept or you don't.
+Omniscient is an agentic CRM. It takes notes in Google Meet, Zoom and Teams, without a bot joining, and then does the next bit. Otto suggests a new close date, a new contact, a next step, each with the line from the call that made it think so.
 
-![Suggested changes to a deal in Omniscient, each with a quote from the call next to it](/assets/blog/product/suggested-updates.webp "The note turns into changes you can accept")
+![Suggested changes to a deal in Omniscient, each with a quote from the call next to it](/assets/blog/product/suggested-updates.webp "The deal, updated from what the customer said")
 
 So here's the awkward part. We have no direct connection for Granola notes, and if you use both you'd have two note takers. If you love Granola for every meeting in your life, keep it and pick HubSpot or Attio. If you mostly want it for sales calls, you could let one tool do both jobs. Just don't do it to save the $14: our Pro plan costs more than most of these CRMs with Granola on top.
 

@@ -220,7 +220,7 @@ This one's different. It reads the page, and then it clicks and types, while you
 
 You land on somebody's page. The panel tells you if anyone in your company knows them. "Sara met them in May. There's an open deal. Last email: Tuesday." Suddenly you're not a stranger, and you don't send an awkward "Hello, let me introduce us".
 
-If they're new, one click saves them with their company and a work email, up to ten at once. If you want to message them on LinkedIn, it goes in a list and you send it yourself. Or, from the Multichannel plan, a workflow in Omniscient sends it from your own account. The panel does nothing until you click, by design.
+If they're new, one click saves them with their company and a work email, up to ten at once. If you want to message them on LinkedIn, it goes in a list and you send it yourself. Or, from the Multichannel plan, a workflow in Omniscient sends it from your own account.
 
 It's a window into Omniscient, though. If you don't use the CRM, there's no point in installing it.
 
