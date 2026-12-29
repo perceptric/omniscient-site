@@ -675,5 +675,63 @@ function mount({ stage, svg, read }, value) {
 }
 hairline({ name: "outbox", means: "Envelopes slide off a tray and fly away. The bigger the pack, the more lanes are sending.", rules: [1, 2, 5, 8], range: [0, 1, 4], tour: [], mount });
 }
+{
+/** Capture: a web page with four people on it, beside a slim panel with four empty places. One after another they hop across and are saved. */
+const N = 4, D = 128, PW = 104, X0 = 116, X1 = 166, PITCH = 30, HOP = 1.05, REST = 1.5;
+function mount({ stage, svg, read }, value) {
+  const C = Cam(45, 0.5, 1.72);
+  fit(C, [[0, 0, -4], [X1, D, -4], [X1, 0, 0], [0, D, 0], [0, 0, 40]], 200, 168);
+  const P = proj(C), front = facing(C), g = mk("g", {}, svg);
+  let clock = 0, paused = false, fast = 1, arc = value, aim = -1;
+  const yOf = (i) => 25 + i * PITCH;
+  // the page, its top bar, and the panel standing a little higher beside it
+  put(solid(g), box(P, front, 0, 0, PW, D, -4, 0, 7, 1.8));
+  put(solid(g), box(P, front, 5, 3.4, PW - 5, 10, 0, 1.4, 3, 0.8));
+  put(solid(g), box(P, front, X0, 0, X1, D, -4, 3, 7, 1.8));
+  const rows = Array.from({ length: N }, (_, i) => {
+    const y = yOf(i), lift = spring(0, { k: 170, c: 15, eps: 0.02 }), kept = spring(0, { k: 170, c: 15, eps: 0.004 });
+    const card = solid(g), a = mk("path", { class: "nf" }, g), b = mk("path", { class: "nf lo" }, g), slot = mk("path", { class: "nf dash" }, g), tray = solid(g);
+    return { i, y, lift, kept, card, a, b, slot, tray, was: NaN, had: NaN };
+  });
+  const people = rows.map((r) => { const el = solid(g); return { r, el, head: mk("ellipse", { class: "sil" }, el.g) }; });
+  rows.forEach((r) => r.slot.setAttribute("d", poly(rings(X0 + 6, r.y - 10, X1 - 6, r.y + 10, 5, 1)[0].map((q) => P(q.u, q.v, 3)))));
+  const total = N * HOP + REST;
+  const at = (i) => clamp((clock - i * HOP) / (HOP * 0.72), 0, 1); // how far person i has got
+  const ease = (t) => t * t * (3 - 2 * t);
+  const draw = () => {
+    for (const r of rows) {
+      if (r.lift.x !== r.was) {
+        r.was = r.lift.x; const z = 1.6 + Math.max(0, r.lift.x);
+        put(r.card, box(P, front, 6, r.y - 11, PW - 6, r.y + 11, 0, z, 5, 1.2));
+        r.a.setAttribute("d", seg(P(36, r.y - 3.4, z), P(82, r.y - 3.4, z))); r.b.setAttribute("d", seg(P(36, r.y + 4, z), P(66, r.y + 4, z)));
+      }
+      if (r.kept.x !== r.had) { r.had = r.kept.x; const u = Math.max(0, r.kept.x); r.tray.g.style.display = u < 0.03 ? "none" : ""; if (u >= 0.03) put(r.tray, box(P, front, X0 + 6, r.y - 10, X1 - 6, r.y + 10, 3, 3 + 5 * u, 5, 1.2)); }
+    }
+    for (const p of people) {
+      const t = at(p.r.i), e = ease(t), x = lerp(21, X0 + 18, e), floor = lerp(1.6 + Math.max(0, p.r.lift.x), 3 + 5 * Math.max(0, p.r.kept.x), e), z = floor + arc * 4 * e * (1 - e);
+      put(p.el, disc(P, front, x, p.r.y, 6.2, z, z + 11, 1.6));
+      const c = P(x, p.r.y, z + 15.8), rad2 = r2(4.7 * C.S);
+      p.head.setAttribute("cx", r2(c[0])); p.head.setAttribute("cy", r2(c[1])); p.head.setAttribute("rx", rad2); p.head.setAttribute("ry", rad2);
+      const on = t > 0 && (t < 1 || p.r.i === N - 1 || at(p.r.i + 1) === 0);
+      p.el.sil.classList.toggle("hi", on); p.head.classList.toggle("hi", on); p.r.tray.sil.classList.toggle("hi", on);
+    }
+  };
+  const goals = () => rows.forEach((r) => { r.lift.t = r.i === aim ? 7 : at(r.i) > 0 && at(r.i) < 0.5 ? 4 : 0; r.kept.t = at(r.i) > 0.8 ? 1 : 0; });
+  goals(); draw();
+  const api = live(stage, svg, (dt) => {
+    let m = !paused;
+    if (!paused) { clock += dt * fast; if (clock > total) clock = 0; }
+    goals();
+    for (const r of rows) { if (stepS(r.lift, dt)) m = true; if (stepS(r.kept, dt)) m = true; }
+    draw(); read.textContent = `${rows.filter((r) => r.kept.t).length} saved`;
+    return m;
+  }, (p) => { const [x, y] = unproj(C, p[0], p[1], 0); aim = x < PW && x > 0 ? clamp(Math.round((y - 25) / PITCH), 0, N - 1) : -1; fast = 1.6; }, () => { aim = -1; fast = 1; }, (v) => { arc = v; });
+  // still: two saved, one on the way over, one still on the page
+  api.still = (on) => { paused = on; if (on) clock = 2 * HOP + HOP * 0.36; api.set(arc); };
+  return api;
 }
+hairline({ name: "capture", means: "Four people on a web page hop one by one onto the panel beside it, and each one is saved there.", rules: [1, 3, 5, 8], range: [14, 22, 30], tour: [], mount });
+}
+}
+export { HL };
 export default FIGS;

@@ -44,23 +44,24 @@ Never shrink Omniscient to one feature ("answers with quotes", "a CRM that fills
 
 ## Pricing (state exactly)
 
-Read on /pricing/ on December 27, 2026. 14-day free trial of everything in Pro, no credit card, with 300 leads and unlimited outreach emails from your own mailboxes. No Free plan. Each price is one seat plus the leads you pick, billed yearly. Leads are added 50 at a time and shared by the team, and unused ones stay with you.
+Read on /pricing/ on December 29, 2026. The table and every feature's plan are in `docs/omniscient-description.md`. 14-day free trial of everything in Pro, no credit card, with 300 verified contacts. No Free plan. Your team shares the contacts, and unused ones stay with you.
 
-- **Basic:** $39 a seat a month billed yearly ($47 monthly), plus leads at $0.04 each. Lead lists from one sentence, 1 prospecting AI agent per seat, unlimited outreach emails from your own mailboxes, follow-up workflows, email sync, Chrome extension, pipeline board, custom objects, clean data, MCP for Claude, ChatGPT and Cursor, API and webhooks, about 100 apps.
-- **Pro:** $69 a seat a month billed yearly ($83 monthly), plus leads at $0.03 each. Most popular. Everything in Basic plus 2 prospecting agents per seat, call notes and deal updates from calls and emails, meeting briefs, follow-up drafts, deal reviews, asking about any customer or deal, skills, auto-filled fields, sales forecast, website visits, email opens and clicks, A/B/C testing, free seats for teammates who don't sell.
-- **Enterprise:** $339 a seat a month billed yearly ($407 monthly), plus leads at $0.02 each. Everything in Pro plus 5 prospecting agents per seat, roles and field permissions, SSO and SCIM, audit logs.
-- **Extra mailboxes:** $5 a month each. A mobile number counts as 10 leads.
+- **Email:** $39 a seat a month billed yearly ($47 monthly), 750 verified contacts a month, extra ones $0.04. LinkedIn is $25 a month per account.
+- **Multichannel:** $79 a seat a month billed yearly ($95 monthly), 1,000 verified contacts, extra ones $0.04. One LinkedIn account included, plus email opens and clicks and A/B/C testing.
+- **Pro:** $139 a seat a month billed yearly ($167 monthly), 1,500 verified contacts, extra ones $0.03. Adds call notes, meeting briefs, follow-up drafts, deal updates, deal reviews, forecast, asking Otto about any customer, skills, website visitors and 2 prospecting agents per seat.
+- **Enterprise:** custom price. Adds 5 prospecting agents per seat, roles and field permissions, SSO and SCIM, and audit logs.
+- **Extra mailboxes:** $5 a month each. A mobile number counts as 10 contacts.
 - **Not built, so never list them:** a call recording bot, manager mode, rep scorecards or a coaching view.
 
-For a team of 5, seats cost $195 a month on Basic, $345 on Pro and $1,695 on Enterprise, billed yearly, before leads. Check /pricing/ before each post; if it differs from this, use /pricing/ and log it in docs/blog-checks.md.
+For a team of 5, seats cost $195 a month on Email, $395 on Multichannel and $695 on Pro, billed yearly. Check /pricing/ before each post; if it differs from this, use /pricing/ and log it in docs/blog-checks.md.
 
 ## Honest trade-offs you may use
 
-No phone dialer (Close fits phone teams). No bulk marketing email (HubSpot fits). Lead finding, outreach and the pipeline board start on Basic; call notes, asking about deals, the forecast and deal reviews start on Pro. Leads cost extra on every plan. Newer product with a shorter track record.
+No phone dialer (Close fits phone teams). No bulk marketing email (HubSpot fits). Lead finding, email outreach and the pipeline board start on Email; call notes, asking about deals, the forecast and deal reviews start on Pro. LinkedIn costs $25 a month per account on Email. Newer product with a shorter track record.
 
 ## Never say
 
-Deal Room, proposals, the Library, Experiences, Contract Management, contracts, e-signatures, renewal-notice alerts, Scout, tasks. Otto never writes contract text. Omniscient never automates LinkedIn. Never claim Omniscient lacks lead finding.
+Deal Room, proposals, the Library, Experiences, Contract Management, contracts, e-signatures, renewal-notice alerts, Scout, tasks. Otto never writes contract text. The Chrome extension never sends anything on LinkedIn; automatic LinkedIn steps are a separate option in workflows, so never write that Omniscient doesn't automate LinkedIn. Never claim Omniscient lacks lead finding.
 
 ## Links
 

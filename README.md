@@ -34,6 +34,7 @@ The app itself lives at app.tryomniscient.com. This repo is only the marketing s
 | `assets/brand/` | favicon.ico, icon.svg, apple-icon.png, share image, and `omniscient-brand.css` (the brand stylesheet for embeds, emails and decks). |
 | `tools/layout.mjs` | Copies the partials into every page, stamps the CSS and JS links and rebuilds `sitemap.xml`. |
 | `blog/_src/<slug>.md` | Blog posts in Markdown. `tools/blog.mjs` writes `blog/<slug>/index.html` and `blog/index.html`. A file whose name starts with `_` is a draft (`_sample.md` uses every block). |
+| `assets/blog-banner.js`, `tools/blog/banner.mjs` | The Omniscient banner in posts and its moving line figures. |
 | `assets/blog.css`, `assets/blog.js` | Blog posts and the index: contents that follow the reading position, the topic filter, shots that play once. |
 | `assets/blog/<slug>/` | A post's pictures, plus the `cover.svg` and `og.png` share image the build writes. |
 | `assets/blog/product/` | Screenshots of the real Omniscient app, shared by every post. The company in them is Northwind. |
@@ -130,9 +131,10 @@ code and `---`. These fenced blocks render in the brand:
 |---|---|---|
 | ` ```tools ` | One line per tool: `Name \| domain.com \| what it is \| starting price \| best for`. | A framed comparison table. Each tool gets its logo from `assets/blog/logos/`, else `assets/logos/`, else its site's favicon. |
 | ` ```rating ` | One line: `4.8 \| G2 \| https://www.g2.com/products/<tool>/reviews`. Only a rating read on that site. | Right under a numbered tool heading, above its screenshot: five stars filled to the score, "4.8/5" and the source's name, linked in a new tab with `rel="nofollow noopener"`. No JSON-LD, since Google doesn't allow review markup for ratings gathered from other sites. |
-| ` ```try ` | One line: `Try Omniscient free \| https://app.tryomniscient.com/signup?utm_source=article&utm_medium=<slug>&start=crm`. `start=crm` makes a new workspace start with the CRM (`start=content` or `both` for the others). | A dark gray primary button with the arrow, in the text where you put it (under Omniscient's intro). Links off tryomniscient.com get `rel="nofollow noopener"`. |
+| ` ```try ` | One line: `Try Omniscient free \| https://app.tryomniscient.com/signup?utm_source=article&utm_medium=<slug>&start=crm`. `start=crm` makes a new workspace start with the CRM (`start=content` or `both` for the others). | A dark gray primary button with the arrow, in the text where you put it. Omniscient's own sign-up link renders as the Omniscient banner. Links off tryomniscient.com get `rel="nofollow noopener"`. |
 | ` ```callout ` | One or two sentences. | A note on a white card with a black dot. |
-| ` ```cta ` | One line of text. | That line with the "Start free" button to the app. |
+| ` ```cta ` | One line of text. | The Omniscient banner: that line, the "Start free" button and a moving line figure picked from the post's address. |
+| ` ```banner ` | One line: `figure \| Title \| One line`. The figure is `leads`, `outbox`, `bubbles` or `capture`; alone, it brings its own words (`tools/blog/banner.mjs`). | The same banner anywhere in a post. |
 | ` ```faq ` | `Q:` and `A:` lines. A blank line starts a second paragraph in an answer. No heading above it. | A "FAQs" heading (in the contents list), questions that open and close, plus FAQPage JSON-LD. |
 | ` ```steps ` | `1. Title: text` lines. | A numbered step list on a white card. |
 | ` ```graphic ` | A titled picture made of page text: `kind: table`, `rows`, `cards`, `cols`, `flow` or `quote`, then `# Title`, an optional `> subtitle` and its lines. `[+ green]`, `[- red]`, `[~ yellow]` and `[= gray]` make pills, `{hubspot.com}` a logo, `{otto}` the owl and `==words==` a highlight. Every kind is listed at the top of `tools/blog/graphic.mjs`. | A white card on the starry panel. It stays sharp and stacks on a phone. Use it for worked examples, side by side choices and before and after. |

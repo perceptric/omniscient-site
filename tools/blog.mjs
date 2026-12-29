@@ -17,6 +17,7 @@ import { fileURLToPath } from "node:url";
 import { applyLayout } from "./layout.mjs";
 import { coverArt, toolsOf } from "./covers.mjs";
 import { graphic } from "./blog/graphic.mjs";
+import { banner, FIGURES, figureFor } from "./blog/banner.mjs";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const SRC = join(root, "blog", "_src");
@@ -599,6 +600,7 @@ function special(kind, body, ctx) {
     case "tools": return tools(body, ctx);
     case "callout": return `<aside class="bl-callout">${blocks(body, ctx)}</aside>`;
     case "cta": return cta(body, ctx);
+    case "banner": return bannerBlock(body, ctx);
     case "faq": return faq(body, ctx);
     case "steps": return steps(body, ctx);
     case "shot": return body.filter((l) => l.trim()).map((l) => shot(l.trim(), "", "", ctx)).join("\n");
@@ -688,10 +690,29 @@ ${tr}
 </tbody></table></div>`;
 }
 
+// One Omniscient banner. The build remembers which figures a post has used, so two banners never show the same one.
+function ownBanner(ctx, { figure = "", title = "", line = "", label, href } = {}) {
+  const used = (ctx.figures ||= []);
+  const name = figure || figureFor(ctx.slug, used);
+  used.push(name);
+  const [words, more] = FIGURES[name];
+  return banner({ figure: name, title: title ? inline(title, ctx) : esc(words), line: title ? inline(line, ctx) : esc(more), label, href: href || `${APP}signup?utm_source=article&utm_medium=${ctx.slug}&start=crm` }, esc);
+}
+
 function cta(body, ctx) {
   const text = body.map((l) => l.trim()).filter(Boolean).join(" ");
   if (!text) ctx.warn("a ```cta block is empty");
-  return `<aside class="bl-cta"><p class="bl-cta__text">${inline(text || "Try Omniscient free for 14 days.", ctx)}</p><div class="bl-cta__row"><a class="btn btn--primary btn--lg" href="${APP}signup?utm_source=article&amp;utm_medium=${esc(ctx.slug)}&amp;start=crm">Start free <span class="nudge" aria-hidden="true">→</span></a><span class="bl-mono">14 days free. No credit card required.</span></div></aside>`;
+  // The first sentence is the title, and what's left is the line under it.
+  const [, title, line = ""] = text.match(/^(.+?[.!?])\s+(\S.*)$/) || [, text];
+  return ownBanner(ctx, { title: title.replace(/\.$/, ""), line });
+}
+
+// ```banner: "figure | Title | One line". The figure alone brings its own words.
+function bannerBlock(body, ctx) {
+  const lines = body.map((l) => l.trim()).filter(Boolean);
+  const [figure = "", title = "", line = ""] = lines.length ? cells(lines[0]) : [];
+  if (lines.length !== 1 || !FIGURES[figure]) { ctx.warn(`a banner block needs one line, "figure | Title | One line", with a figure from: ${Object.keys(FIGURES).join(", ")}`); return ""; }
+  return ownBanner(ctx, { figure, title, line });
 }
 
 // Five square-cornered stars in a 14px row: gray outlines, and an emerald copy on top clipped to the score.
@@ -740,6 +761,8 @@ function tryButton(body, ctx) {
   if (lines.length !== 1 || !label || !url) { ctx.warn(`a try block needs one line, "Label | https://...": ${lines.join(" ") || "(empty)"}`); return ""; }
   ctx.links.push(url);
   const own = url.startsWith("/") || /^https:\/\/([\w-]+\.)*tryomniscient\.com(?=[/?#]|$)/i.test(url);
+  // Omniscient's own button is the banner, with the moving figure.
+  if (/^https:\/\/app\.tryomniscient\.com\/signup/i.test(url)) return ownBanner(ctx, { label, href: url });
   return `<div class="bl-try"><a class="btn btn--primary btn--lg" href="${esc(url)}"${own ? "" : ' rel="nofollow noopener"'}>${esc(label)} <span class="nudge" aria-hidden="true">→</span></a></div>`;
 }
 
@@ -1161,6 +1184,7 @@ function postPage(post, r, related) {
     `<link rel="stylesheet" href="/assets/blog.css">`,
     ...ld,
     `<script src="/assets/blog.js" defer></script>`,
+    `<script type="module" src="/assets/blog-banner.js" data-src="/assets/web-figures.js"></script>`,
   ].filter(Boolean).join("\n");
 
   // The desktop contents list the numbered tools under their ## (3 to 15 of them); blog.js shows them while you read
