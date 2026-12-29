@@ -163,6 +163,18 @@
       "claim": "Feature list: Self-hosting: run the Pro version on your own server for free; Custom data model: create your own objects, fields, and views, with no limit; Email and calendar sync: with Google and Microsoft; Workflows: automate steps without code; AI agents: score leads and draft follow-ups; Unlimited dashboards: see your pipeline by stage and owner; Table, board, and calendar views: look at the same data in different ways; App marketplace: add apps to your workspace; On Organization: call recording, LinkedIn messages, and detailed permissions",
       "status": "supported",
       "evidence": "https://twenty.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
     }
   ]
 }

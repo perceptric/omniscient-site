@@ -75,6 +75,30 @@ You describe who you sell to. Otto finds them, explains why each one fits, write
 
 For two people who write emails first, that can replace the pair. If you mostly phone, keep Lusha. Direct phone numbers are its strong side, and Omniscient has no dialer. You can bring a Lusha list in as a CSV.
 
+If you like Lusha's extension, you'll find ours familiar. Save someone from LinkedIn, and it fills in their title, company, and work email.
+
+![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "Saved from LinkedIn, with the details filled in")
+
+Here are Omniscient's main features:
+
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
+- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **Custom objects and fields:** track whatever your business needs, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Website visitors:** see which companies are looking at your site, on Pro
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-lusha&start=crm
 ```

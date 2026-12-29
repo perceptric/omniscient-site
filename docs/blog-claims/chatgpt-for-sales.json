@@ -2,13 +2,65 @@
   "evidence_scope": "OpenAI's help center pages on projects, connected apps, scheduled tasks, deep research and data use; tryomniscient.com. The prompts are ours and the results shown are examples.",
   "checked": "2026-12-27",
   "claims": [
-    {"id": "projects", "claim": "Projects keep chats, files and instructions; Projects, plus; Project settings, Instructions", "status": "supported", "evidence": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt"},
-    {"id": "deep", "claim": "Deep research is under the plus button, shows a plan first, gives a report with citations", "status": "supported", "evidence": "https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt"},
-    {"id": "tasks", "claim": "Scheduled, New task; a task made in a project can't access the project's files; 3 active tasks on Free", "status": "supported", "evidence": "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt"},
-    {"id": "apps", "claim": "Connect apps in Settings, Plugins; voice conversations; what it can do depends on app and access", "status": "supported", "evidence": "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt"},
-    {"id": "data", "claim": "Free, Plus and Pro content may be used to train models unless you turn off Improve the model for everyone in Settings, Data controls", "status": "supported", "evidence": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance"},
-    {"id": "sum", "claim": "3 x 40 = 120, 8 x 10 = 80, 4 x 10 = 40, 10 x 3 = 30, 1 x 0 = 0; total 270 minutes, four and a half hours", "status": "math", "evidence": "120 + 80 + 40 + 30 = 270"},
-    {"id": "omniscient", "claim": "Reads email and call notes, drafts follow-ups, suggests updates to approve, works from ChatGPT", "status": "supported", "evidence": "https://tryomniscient.com/"},
-    {"id": "example", "claim": "A bike shelter company: orders 4,000 to 60,000, 3 to 7 months, 25-year frame warranty, emails under 100 or 90 words, 80 schools, over 800 pupils, scores 1 to 5, 150 more pupils, 18 months, 60 lost deals of which 22 stopped at planning, 20% lower quote, 40-minute call, 10 accounts, Monday 7:30, a source from 2023", "status": "example", "evidence": "Sample business"}
+    {
+      "id": "projects",
+      "claim": "Projects keep chats, files and instructions; Projects, plus; Project settings, Instructions",
+      "status": "supported",
+      "evidence": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt"
+    },
+    {
+      "id": "deep",
+      "claim": "Deep research is under the plus button, shows a plan first, gives a report with citations",
+      "status": "supported",
+      "evidence": "https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt"
+    },
+    {
+      "id": "tasks",
+      "claim": "Scheduled, New task; a task made in a project can't access the project's files; 3 active tasks on Free",
+      "status": "supported",
+      "evidence": "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt"
+    },
+    {
+      "id": "apps",
+      "claim": "Connect apps in Settings, Plugins; voice conversations; what it can do depends on app and access",
+      "status": "supported",
+      "evidence": "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt"
+    },
+    {
+      "id": "data",
+      "claim": "Free, Plus and Pro content may be used to train models unless you turn off Improve the model for everyone in Settings, Data controls",
+      "status": "supported",
+      "evidence": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance"
+    },
+    {
+      "id": "sum",
+      "claim": "3 x 40 = 120, 8 x 10 = 80, 4 x 10 = 40, 10 x 3 = 30, 1 x 0 = 0; total 270 minutes, four and a half hours",
+      "status": "math",
+      "evidence": "120 + 80 + 40 + 30 = 270"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Reads email and call notes, drafts follow-ups, suggests updates to approve, works from ChatGPT",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/"
+    },
+    {
+      "id": "example",
+      "claim": "A bike shelter company: orders 4,000 to 60,000, 3 to 7 months, 25-year frame warranty, emails under 100 or 90 words, 80 schools, over 800 pupils, scores 1 to 5, 150 more pupils, 18 months, 60 lost deals of which 22 stopped at planning, 20% lower quote, 40-minute call, 10 accounts, Monday 7:30, a source from 2023",
+      "status": "example",
+      "evidence": "Sample business"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    }
   ]
 }

@@ -3,14 +3,71 @@
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
-    {"id": "server", "claim": "URL https://mcp.close.com/mcp; three scopes; Claude steps, desktop route on a free plan; Claude Code command; Cursor, VS Code, n8n with read only; cards; completing a task from a card needs write destructive; cards show only what you can see", "status": "supported", "evidence": "https://help.close.com/docs/mcp-server"},
-    {"id": "chatgpt", "claim": "Listed as Close CRM for ChatGPT; replaces the old GPT; write safe creates notes, tasks and drafts; editing a field needs write destructive; drafts are saved to the lead; revoke at Settings, Accounts & Apps, Authorized Apps; asks for leads not contacted in a period", "status": "supported", "evidence": "https://help.close.com/integrations/chatgpt"},
-    {"id": "listing", "claim": "Safe writes such as create a lead, full writes edit and delete; reads based on your Close permissions", "status": "supported", "evidence": "https://claude.com/marketplace/plugins/close"},
-    {"id": "plans", "claim": "MCP and the Chloe assistant on every Close plan", "status": "supported", "evidence": "https://www.close.com/pricing"},
-    {"id": "claude-tools", "claim": "Tools can be blocked or set to ask in Claude; owners add connectors on Team and Enterprise", "status": "supported", "evidence": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"},
-    {"id": "pipedrive", "claim": "Pipedrive MCP on every plan with token limits; actions show in the change log", "status": "supported", "evidence": "https://www.pipedrive.com/en/pricing"},
-    {"id": "hubspot", "claim": "HubSpot's connector works on every HubSpot plan", "status": "supported", "evidence": "https://knowledge.hubspot.com/integrations/frequently-asked-questions-ai-connectors"},
-    {"id": "omniscient", "claim": "Read only or read and write, no delete tool, every plan, no phone dialer", "status": "supported", "evidence": "https://tryomniscient.com/product/mcp/"},
-    {"id": "example", "claim": "Five people selling roof inspections to landlords; 14 days; 22-year-old roof; 80 calls, 8 meetings, 60 emails", "status": "example", "evidence": "Sample team"}
+    {
+      "id": "server",
+      "claim": "URL https://mcp.close.com/mcp; three scopes; Claude steps, desktop route on a free plan; Claude Code command; Cursor, VS Code, n8n with read only; cards; completing a task from a card needs write destructive; cards show only what you can see",
+      "status": "supported",
+      "evidence": "https://help.close.com/docs/mcp-server"
+    },
+    {
+      "id": "chatgpt",
+      "claim": "Listed as Close CRM for ChatGPT; replaces the old GPT; write safe creates notes, tasks and drafts; editing a field needs write destructive; drafts are saved to the lead; revoke at Settings, Accounts & Apps, Authorized Apps; asks for leads not contacted in a period",
+      "status": "supported",
+      "evidence": "https://help.close.com/integrations/chatgpt"
+    },
+    {
+      "id": "listing",
+      "claim": "Safe writes such as create a lead, full writes edit and delete; reads based on your Close permissions",
+      "status": "supported",
+      "evidence": "https://claude.com/marketplace/plugins/close"
+    },
+    {
+      "id": "plans",
+      "claim": "MCP and the Chloe assistant on every Close plan",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "claude-tools",
+      "claim": "Tools can be blocked or set to ask in Claude; owners add connectors on Team and Enterprise",
+      "status": "supported",
+      "evidence": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "Pipedrive MCP on every plan with token limits; actions show in the change log",
+      "status": "supported",
+      "evidence": "https://www.pipedrive.com/en/pricing"
+    },
+    {
+      "id": "hubspot",
+      "claim": "HubSpot's connector works on every HubSpot plan",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/integrations/frequently-asked-questions-ai-connectors"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Read only or read and write, no delete tool, every plan, no phone dialer",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/mcp/"
+    },
+    {
+      "id": "example",
+      "claim": "Five people selling roof inspections to landlords; 14 days; 22-year-old roof; 80 calls, 8 meetings, 60 emails",
+      "status": "example",
+      "evidence": "Sample team"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    }
   ]
 }

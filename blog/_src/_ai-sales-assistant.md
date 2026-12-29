@@ -98,7 +98,7 @@ Claude | claude.ai | Drafts and web research | [Free plan](https://claude.com/pr
 
 [Omniscient](/) is our CRM, and the assistant inside it is called Otto. He reads the emails, meetings and call notes your team connects, so you can [ask about any deal](/product/ask-ai/) and get the answer with the quote and date. He prepares a brief before meetings, writes the notes after, drafts the follow-up in your own Gmail and suggests updates to the deal. You can also ask him for a list of people to contact.
 
-![An email drafted by Otto in Omniscient that answers a buyer's questions, with a button to open it in Gmail](/assets/blog/product/otto-email-draft.webp "He drafts. You read it, fix the title and press send")
+![An email drafted by Otto in Omniscient that answers a buyer's questions, with a button to open it in Gmail](/assets/blog/product/otto-email-draft.webp "A reply that answers both of the buyer's questions")
 
 He doesn't dial the phone or join your calls as a bot, and he doesn't write LinkedIn messages. If your day is 80 cold calls, Close is a better home. Mind the plan, too: finding leads and writing email campaigns are on Email, the $39 plan, while questions about deals, briefs and call notes start on Pro, at $139 a seat a month.
 

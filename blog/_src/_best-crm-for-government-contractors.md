@@ -190,6 +190,30 @@ Omniscient finds those people, checks their emails, drafts a first note about wh
 
 We don't track solicitations or write the answer to them. Pair us with GovWin or with Unanet, or use us alone while you're small and mostly need introductions.
 
+You can also search LinkedIn for partnership managers yourself. The Chrome extension saves up to 10 people per click and looks up their work emails.
+
+![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Pick the people you want and save them together")
+
+Here are Omniscient's main features:
+
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
+- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **Custom objects and fields:** track whatever your business needs, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Website visitors:** see which companies are looking at your site, on Pro
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-government-contractors&start=crm
 ```

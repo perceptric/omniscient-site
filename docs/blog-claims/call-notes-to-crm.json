@@ -1,10 +1,73 @@
-{"evidence_scope":"HubSpot Notetaker help, Google Meet help (transcripts, take notes for me), Attio's Fireflies and Granola app pages, tryomniscient.com/product/meetings and /pricing","checked":"2026-12-27","prices":false,"claims":[
-{"id":"meet","claim":"Meet on a computer: Meeting tools, Transcribe, Start transcription; saved in the organizer's Drive; needs an eligible Workspace edition","status":"supported","evidence":"https://support.google.com/meet/answer/12849897"},
-{"id":"meet-notes","claim":"Calendar: Video call options, Meeting records, box for Gemini notes; needs an eligible plan; admins can set it on","status":"supported","evidence":"https://support.google.com/meet/answer/14754931"},
-{"id":"hubspot","claim":"Notetaker joins Google Meet, Teams and Zoom; Super Admin turns on Conversation recording, Transcription and analysis, Meetings in Settings > Notetaker; you are responsible for consent","status":"supported","evidence":"https://knowledge.hubspot.com/meetings-tool/record-and-take-notes-in-meetings-with-meeting-notetaker"},
-{"id":"fireflies","claim":"Fireflies logs calls, notes and transcripts in Attio under the contact whose email is on the calendar invite","status":"supported","evidence":"https://attio.com/apps/fireflies"},
-{"id":"granola","claim":"Granola suggests a person, company or deal in Attio for the note, or you choose","status":"supported","evidence":"https://attio.com/apps/granola"},
-{"id":"omniscient","claim":"Reads Zoom, Meet and Teams transcripts with no bot; summary, action items and quotes on the deal; suggests stage, amount, next step; works with Fireflies, Fathom, Otter, tl;dv, Read.ai; upload a recording; notes start on Pro; no dialer","status":"supported","evidence":"https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md"},
-{"id":"close","claim":"Close is a CRM with calling built in","status":"supported","evidence":"https://www.close.com/pricing (docs/blog-tool-facts.md)"},
-{"id":"math","claim":"2 sellers x 9 calls = 18; 18 x 12 min = 3.6 hours; 18 x 2 min = 0.6 hours; 3 hours saved","status":"math","evidence":"216 min and 36 min"},
-{"id":"example","claim":"A warehouse solar seller; a 28 minute call; 200 thousand; seven years; $90,000 deal; 20 seconds to update; checked at 4:40","status":"example","evidence":"Sample situation"}]}
+{
+  "evidence_scope": "HubSpot Notetaker help, Google Meet help (transcripts, take notes for me), Attio's Fireflies and Granola app pages, tryomniscient.com/product/meetings and /pricing",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "meet",
+      "claim": "Meet on a computer: Meeting tools, Transcribe, Start transcription; saved in the organizer's Drive; needs an eligible Workspace edition",
+      "status": "supported",
+      "evidence": "https://support.google.com/meet/answer/12849897"
+    },
+    {
+      "id": "meet-notes",
+      "claim": "Calendar: Video call options, Meeting records, box for Gemini notes; needs an eligible plan; admins can set it on",
+      "status": "supported",
+      "evidence": "https://support.google.com/meet/answer/14754931"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Notetaker joins Google Meet, Teams and Zoom; Super Admin turns on Conversation recording, Transcription and analysis, Meetings in Settings > Notetaker; you are responsible for consent",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/meetings-tool/record-and-take-notes-in-meetings-with-meeting-notetaker"
+    },
+    {
+      "id": "fireflies",
+      "claim": "Fireflies logs calls, notes and transcripts in Attio under the contact whose email is on the calendar invite",
+      "status": "supported",
+      "evidence": "https://attio.com/apps/fireflies"
+    },
+    {
+      "id": "granola",
+      "claim": "Granola suggests a person, company or deal in Attio for the note, or you choose",
+      "status": "supported",
+      "evidence": "https://attio.com/apps/granola"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Reads Zoom, Meet and Teams transcripts with no bot; summary, action items and quotes on the deal; suggests stage, amount, next step; works with Fireflies, Fathom, Otter, tl;dv, Read.ai; upload a recording; notes start on Pro; no dialer",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "close",
+      "claim": "Close is a CRM with calling built in",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "math",
+      "claim": "2 sellers x 9 calls = 18; 18 x 12 min = 3.6 hours; 18 x 2 min = 0.6 hours; 3 hours saved",
+      "status": "math",
+      "evidence": "216 min and 36 min"
+    },
+    {
+      "id": "example",
+      "claim": "A warehouse solar seller; a 28 minute call; 200 thousand; seven years; $90,000 deal; 20 seconds to update; checked at 4:40",
+      "status": "example",
+      "evidence": "Sample situation"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    }
+  ]
+}

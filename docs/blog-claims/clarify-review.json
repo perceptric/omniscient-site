@@ -1,84 +1,96 @@
 {
- "evidence_scope": "clarify.ai: home, pricing, platform, Rep, prospecting, dialer, LinkedIn, meeting recording, agents and changelog pages; pricing pages of the tools named; tryomniscient.com",
- "checked": "2026-12-27",
- "claims": [
-  {
-   "id": "clarify",
-   "claim": "Clarify: Free with unlimited seats and 1,000 credits a month, 20,000 records, 1 campaign; Starter $40 a month billed yearly or $50 monthly with 5,000 credits, up to 40,000 credits for $320; Growth from $1,000 a month with workflow automation; 30 credits per meeting summary; AI pauses when credits run out; 2 custom objects on Starter; meeting recording doesn't use credits",
-   "status": "supported",
-   "evidence": "https://www.clarify.ai/pricing"
-  },
-  {
-   "id": "attio",
-   "claim": "Attio: free for 3 seats; Plus $40 a month with 1 seat then $35 a seat, up to 10 seats; Pro $100 with 1 seat then $79 a seat; Ultra $1,000 a month; billed yearly; records built from email and calendar, Ask Attio, enrichment and workflows on Free; sequences, call intelligence and custom objects on Pro; 50,000 records and 3 objects on Free; MCP on every plan; 80% off year one for venture-backed startups",
-   "status": "supported",
-   "evidence": "https://attio.com/pricing"
-  },
-  {
-   "id": "dayai",
-   "claim": "Day AI: Turbo $24, Professional $60, Executive $200, Super $800 an agent a month at annual rates; at least one Professional or Executive agent needed; free teammates whose meetings and emails are captured; pipeline from Professional; prospecting for new accounts on Super; no usage pricing",
-   "status": "supported",
-   "evidence": "https://day.ai/pricing"
-  },
-  {
-   "id": "omniscient",
-   "claim": "Omniscient: Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price, 14-day trial with 300 verified contacts and no card; pipeline board, outreach, past and new email sync, custom objects, workflows and MCP on every plan; call notes from Zoom, Meet and Teams transcripts, deal updates with quotes, forecast, and asking about deals on Pro; roles and field permissions and SSO on Enterprise; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn steps wait in To do or are sent from Multichannel; no dialer, no bulk newsletters",
-   "status": "supported",
-   "evidence": "https://tryomniscient.com/pricing/ and the product pages"
-  },
-  {
-   "id": "home",
-   "claim": "Homepage schedule of a day from 7:30 AM to agents at night",
-   "status": "supported",
-   "evidence": "https://www.clarify.ai/"
-  },
-  {
-   "id": "plans",
-   "claim": "Free is $0 with 20,000 records and 1 campaign; Starter 250,000 records, 5 campaigns, up to 40,000 credits for $320; Growth 750,000 records, 20 campaigns, 100,000+ credits, CRM migration; on-demand credits with a spend cap; no charge for enrichment and recording",
-   "status": "supported",
-   "evidence": "https://www.clarify.ai/pricing"
-  },
-  {
-   "id": "rates",
-   "claim": "1 credit per imported contact and per sent campaign email; database of 100M+ prospects",
-   "status": "supported",
-   "evidence": "https://www.clarify.ai/prospecting"
-  },
-  {
-   "id": "dialer",
-   "claim": "Dialer from a record or a list, calls recorded and logged; own number included, Clarify numbers use credits",
-   "status": "supported",
-   "evidence": "https://www.clarify.ai/dialer"
-  },
-  {
-   "id": "linkedin",
-   "claim": "LinkedIn messages private to the account owner, Rep drafts and the person sends, campaigns send within daily limits and pause if LinkedIn refuses",
-   "status": "supported",
-   "evidence": "https://www.clarify.ai/linkedin"
-  },
-  {
-   "id": "recording",
-   "claim": "Records with or without a bot",
-   "status": "supported",
-   "evidence": "https://www.clarify.ai/meeting-recording"
-  },
-  {
-   "id": "changes",
-   "claim": "November 2026: Signals, LinkedIn connector, iOS app, formula fields; weekly ship notes",
-   "status": "supported",
-   "evidence": "https://www.clarify.ai/changelog"
-  },
-  {
-   "id": "math",
-   "claim": "80x30=2,400, 400x1=400, 400x3=1,200, total 4,000 of 5,000, 1,000 left; 83 meetings; $40 for three is $13 each and for ten $4; $480 and $12,000 a year; Omniscient for three $117 and $417",
-   "status": "math",
-   "evidence": "5,000/2/30=83.3; 40/3; 40/10; 40x12; 1,000x12; 3x39; 3x139"
-  },
-  {
-   "id": "example",
-   "claim": "A lab equipment supplier with two founders and a salesperson, 80 meetings and 400 new contacts; a team of 2 to 15; nine times out of ten",
-   "status": "example",
-   "evidence": "Sample team and rule of thumb"
-  }
- ]
+  "evidence_scope": "clarify.ai: home, pricing, platform, Rep, prospecting, dialer, LinkedIn, meeting recording, agents and changelog pages; pricing pages of the tools named; tryomniscient.com",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "clarify",
+      "claim": "Clarify: Free with unlimited seats and 1,000 credits a month, 20,000 records, 1 campaign; Starter $40 a month billed yearly or $50 monthly with 5,000 credits, up to 40,000 credits for $320; Growth from $1,000 a month with workflow automation; 30 credits per meeting summary; AI pauses when credits run out; 2 custom objects on Starter; meeting recording doesn't use credits",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing"
+    },
+    {
+      "id": "attio",
+      "claim": "Attio: free for 3 seats; Plus $40 a month with 1 seat then $35 a seat, up to 10 seats; Pro $100 with 1 seat then $79 a seat; Ultra $1,000 a month; billed yearly; records built from email and calendar, Ask Attio, enrichment and workflows on Free; sequences, call intelligence and custom objects on Pro; 50,000 records and 3 objects on Free; MCP on every plan; 80% off year one for venture-backed startups",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "dayai",
+      "claim": "Day AI: Turbo $24, Professional $60, Executive $200, Super $800 an agent a month at annual rates; at least one Professional or Executive agent needed; free teammates whose meetings and emails are captured; pipeline from Professional; prospecting for new accounts on Super; no usage pricing",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Omniscient: Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price, 14-day trial with 300 verified contacts and no card; pipeline board, outreach, past and new email sync, custom objects, workflows and MCP on every plan; call notes from Zoom, Meet and Teams transcripts, deal updates with quotes, forecast, and asking about deals on Pro; roles and field permissions and SSO on Enterprise; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn steps wait in To do or are sent from Multichannel; no dialer, no bulk newsletters",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and the product pages"
+    },
+    {
+      "id": "home",
+      "claim": "Homepage schedule of a day from 7:30 AM to agents at night",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/"
+    },
+    {
+      "id": "plans",
+      "claim": "Free is $0 with 20,000 records and 1 campaign; Starter 250,000 records, 5 campaigns, up to 40,000 credits for $320; Growth 750,000 records, 20 campaigns, 100,000+ credits, CRM migration; on-demand credits with a spend cap; no charge for enrichment and recording",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing"
+    },
+    {
+      "id": "rates",
+      "claim": "1 credit per imported contact and per sent campaign email; database of 100M+ prospects",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/prospecting"
+    },
+    {
+      "id": "dialer",
+      "claim": "Dialer from a record or a list, calls recorded and logged; own number included, Clarify numbers use credits",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/dialer"
+    },
+    {
+      "id": "linkedin",
+      "claim": "LinkedIn messages private to the account owner, Rep drafts and the person sends, campaigns send within daily limits and pause if LinkedIn refuses",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/linkedin"
+    },
+    {
+      "id": "recording",
+      "claim": "Records with or without a bot",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/meeting-recording"
+    },
+    {
+      "id": "changes",
+      "claim": "November 2026: Signals, LinkedIn connector, iOS app, formula fields; weekly ship notes",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/changelog"
+    },
+    {
+      "id": "math",
+      "claim": "80x30=2,400, 400x1=400, 400x3=1,200, total 4,000 of 5,000, 1,000 left; 83 meetings; $40 for three is $13 each and for ten $4; $480 and $12,000 a year; Omniscient for three $117 and $417",
+      "status": "math",
+      "evidence": "5,000/2/30=83.3; 40/3; 40/10; 40x12; 1,000x12; 3x39; 3x139"
+    },
+    {
+      "id": "example",
+      "claim": "A lab equipment supplier with two founders and a salesperson, 80 meetings and 400 new contacts; a team of 2 to 15; nine times out of ten",
+      "status": "example",
+      "evidence": "Sample team and rule of thumb"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    }
+  ]
 }

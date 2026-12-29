@@ -116,7 +116,7 @@ It's also a weak forecast for next month. If your cycle is 60 days, most of next
 
 You only need four numbers, but the cycle and the win rate depend on dates and outcomes that nobody enjoys typing. If deals get closed in the CRM three weeks after the customer said no, every number is off.
 
-It helps when the record keeps itself. In [Omniscient](/product/meetings/), emails and calls are added to the deal as they happen, and after a call it suggests the new stage and amount for you to approve. The quiet days are easy to see on the timeline, and that's where your cycle is hiding.
+It helps when the record keeps itself. In [Omniscient](/product/meetings/), emails and calls are added to the deal as they happen, and after a call it suggests the new stage and amount. The quiet days are easy to see on the timeline, and that's where your cycle is hiding.
 
 ![The timeline of a deal in Omniscient with emails, calls and meetings in order](/assets/blog/product/deal-timeline.webp "Look for the gaps between the dots")
 

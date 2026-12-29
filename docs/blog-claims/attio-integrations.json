@@ -3,19 +3,101 @@
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
-    {"id": "count", "claim": "On December 27, 2026: 346 apps in 11 categories, 40 marked By Attio and 306 by others; per category: data 87 (7), automations 81 (6), calling 37 (5), analytics 33 (4), communication 30 (5), product management 18 (2), billing 17 (4), forms 13 (1), support 12 (0), email sequencing 10 (3), storage 8 (3); others 80, 75, 32, 29, 25, 16, 13, 12, 12, 7, 5; includes the 2048 Game Arcade", "status": "supported", "evidence": "https://attio.com/apps"},
-    {"id": "install", "claim": "Admins install from workspace name, Apps; members request; workspace and member connections; removing a connection makes workflow runs fail", "status": "supported", "evidence": "https://attio.com/help/reference/apps/install-and-connect-an-app"},
-    {"id": "slack", "claim": "One Slack workspace per Attio workspace; bot posts only in channels it's invited to; all plans", "status": "supported", "evidence": "https://attio.com/help/reference/apps/communication-apps/slack-app"},
-    {"id": "aircall", "claim": "Aircall on all plans, logging needs a paid plan, needs Aircall Workspace for Desktop open", "status": "supported", "evidence": "https://attio.com/help/reference/apps/communication-apps/aircall-app"},
-    {"id": "apollo", "claim": "Apollo steps use Apollo credits and Attio credits", "status": "supported", "evidence": "https://attio.com/help/reference/apps/data-and-enrichment-apps/apollo-app"},
-    {"id": "clay", "claim": "Clay's Attio integration needs a Clay Growth plan or higher", "status": "supported", "evidence": "https://attio.com/help/reference/apps/data-and-enrichment-apps/clay-app"},
-    {"id": "stripe", "claim": "Stripe triggers on payments, customers and subscriptions", "status": "supported", "evidence": "https://attio.com/help/reference/apps/billing-apps/stripe-app"},
-    {"id": "typeform", "claim": "Typeform and Mailchimp run through workflows and member connections", "status": "supported", "evidence": "https://attio.com/help/reference/apps/forms-and-surveys-apps/typeform-app"},
-    {"id": "sheets", "claim": "Google Sheets steps add, find and update rows", "status": "supported", "evidence": "https://attio.com/help/reference/apps/data-and-enrichment-apps/google-sheets-app"},
-    {"id": "zapier", "claim": "Zapier connects with an Attio API key", "status": "supported", "evidence": "https://attio.com/apps/zapier"},
-    {"id": "plans", "claim": "Apps and integrations on every plan", "status": "supported", "evidence": "https://attio.com/pricing"},
-    {"id": "sum", "claim": "3 + 5 + 4 + 3 + 4 + 7 + 4 + 5 + 5 = 40; 60 inquiries at 5 minutes is 5 hours", "status": "math", "evidence": "60 x 5 = 300 minutes"},
-    {"id": "omniscient", "claim": "Omniscient's integrations", "status": "supported", "evidence": "https://tryomniscient.com/integrations/"},
-    {"id": "example", "claim": "Eight people, 60 inquiries a month, 14 at a class, alerts for groups over 20, forty alerts, 10,000 companies", "status": "example", "evidence": "Sample business"}
+    {
+      "id": "count",
+      "claim": "On December 27, 2026: 346 apps in 11 categories, 40 marked By Attio and 306 by others; per category: data 87 (7), automations 81 (6), calling 37 (5), analytics 33 (4), communication 30 (5), product management 18 (2), billing 17 (4), forms 13 (1), support 12 (0), email sequencing 10 (3), storage 8 (3); others 80, 75, 32, 29, 25, 16, 13, 12, 12, 7, 5; includes the 2048 Game Arcade",
+      "status": "supported",
+      "evidence": "https://attio.com/apps"
+    },
+    {
+      "id": "install",
+      "claim": "Admins install from workspace name, Apps; members request; workspace and member connections; removing a connection makes workflow runs fail",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/apps/install-and-connect-an-app"
+    },
+    {
+      "id": "slack",
+      "claim": "One Slack workspace per Attio workspace; bot posts only in channels it's invited to; all plans",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/apps/communication-apps/slack-app"
+    },
+    {
+      "id": "aircall",
+      "claim": "Aircall on all plans, logging needs a paid plan, needs Aircall Workspace for Desktop open",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/apps/communication-apps/aircall-app"
+    },
+    {
+      "id": "apollo",
+      "claim": "Apollo steps use Apollo credits and Attio credits",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/apps/data-and-enrichment-apps/apollo-app"
+    },
+    {
+      "id": "clay",
+      "claim": "Clay's Attio integration needs a Clay Growth plan or higher",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/apps/data-and-enrichment-apps/clay-app"
+    },
+    {
+      "id": "stripe",
+      "claim": "Stripe triggers on payments, customers and subscriptions",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/apps/billing-apps/stripe-app"
+    },
+    {
+      "id": "typeform",
+      "claim": "Typeform and Mailchimp run through workflows and member connections",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/apps/forms-and-surveys-apps/typeform-app"
+    },
+    {
+      "id": "sheets",
+      "claim": "Google Sheets steps add, find and update rows",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/apps/data-and-enrichment-apps/google-sheets-app"
+    },
+    {
+      "id": "zapier",
+      "claim": "Zapier connects with an Attio API key",
+      "status": "supported",
+      "evidence": "https://attio.com/apps/zapier"
+    },
+    {
+      "id": "plans",
+      "claim": "Apps and integrations on every plan",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "sum",
+      "claim": "3 + 5 + 4 + 3 + 4 + 7 + 4 + 5 + 5 = 40; 60 inquiries at 5 minutes is 5 hours",
+      "status": "math",
+      "evidence": "60 x 5 = 300 minutes"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Omniscient's integrations",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/integrations/"
+    },
+    {
+      "id": "example",
+      "claim": "Eight people, 60 inquiries a month, 14 at a class, alerts for groups over 20, forty alerts, 10,000 companies",
+      "status": "example",
+      "evidence": "Sample business"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    }
   ]
 }

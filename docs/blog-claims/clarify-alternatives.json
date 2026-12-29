@@ -1,114 +1,126 @@
 {
- "evidence_scope": "Clarify's pricing, prospecting, dialer, LinkedIn, meeting recording and changelog pages, and the pricing pages of the 11 tools (Pipedrive and HubSpot from help centers and our dated price sheet)",
- "checked": "2026-12-27",
- "claims": [
-  {
-   "id": "clarify",
-   "claim": "Clarify: Free with unlimited seats and 1,000 credits a month, 20,000 records, 1 campaign; Starter $40 a month billed yearly or $50 monthly with 5,000 credits, up to 40,000 credits for $320; Growth from $1,000 a month with workflow automation; 30 credits per meeting summary; AI pauses when credits run out; 2 custom objects on Starter; meeting recording doesn't use credits",
-   "status": "supported",
-   "evidence": "https://www.clarify.ai/pricing"
-  },
-  {
-   "id": "omniscient",
-   "claim": "Omniscient: Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price, 14-day trial with 300 verified contacts and no card; pipeline board, outreach, past and new email sync, custom objects, workflows and MCP on every plan; call notes from Zoom, Meet and Teams transcripts, deal updates with quotes, forecast, and asking about deals on Pro; roles and field permissions and SSO on Enterprise; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn steps wait in To do or are sent from Multichannel; no dialer, no bulk newsletters",
-   "status": "supported",
-   "evidence": "https://tryomniscient.com/pricing/ and the product pages"
-  },
-  {
-   "id": "attio",
-   "claim": "Attio: free for 3 seats; Plus $40 a month with 1 seat then $35 a seat, up to 10 seats; Pro $100 with 1 seat then $79 a seat; Ultra $1,000 a month; billed yearly; records built from email and calendar, Ask Attio, enrichment and workflows on Free; sequences, call intelligence and custom objects on Pro; 50,000 records and 3 objects on Free; MCP on every plan; 80% off year one for venture-backed startups",
-   "status": "supported",
-   "evidence": "https://attio.com/pricing"
-  },
-  {
-   "id": "dayai",
-   "claim": "Day AI: Turbo $24, Professional $60, Executive $200, Super $800 an agent a month at annual rates; at least one Professional or Executive agent needed; free teammates whose meetings and emails are captured; pipeline from Professional; prospecting for new accounts on Super; no usage pricing",
-   "status": "supported",
-   "evidence": "https://day.ai/pricing"
-  },
-  {
-   "id": "lightfield",
-   "claim": "Lightfield: Growth up to 20 seats and Enterprise from 21, both through sales and billed yearly; extra capture seat $200 a month; email and LinkedIn sequences, prospecting, call recording on Growth; viewer seats included",
-   "status": "supported",
-   "evidence": "https://lightfield.com/pricing"
-  },
-  {
-   "id": "close",
-   "claim": "Close: Solo $9 for 1 user, Essentials $35, Growth $99, Scale $139 a user a month billed yearly ($19, $49, $109, $149 monthly); calling, email and SMS built in on every plan, usage billed on top; Power Dialer and Workflows on Growth; everyone on one plan; free migration from other CRMs; no free plan, 14-day trial",
-   "status": "supported",
-   "evidence": "https://www.close.com/pricing"
-  },
-  {
-   "id": "salesflare",
-   "claim": "Salesflare: Growth $29, Pro $49, Enterprise $99 a user a month billed yearly ($39, $64, $124 monthly), Enterprise from 5 users; fills in contacts from emails and signatures; works in Gmail, Outlook and LinkedIn; multi-step email workflows, permissions and custom dashboards on Pro; no limits on contacts or pipelines; free onboarding; 5 and 100 lead credits; 30-day trial, no card",
-   "status": "supported",
-   "evidence": "https://salesflare.com/pricing"
-  },
-  {
-   "id": "folk",
-   "claim": "folk: Standard $24, Premium $48 a user a month billed yearly ($30 and $60 monthly), Enterprise from $80; unlimited contacts; folkX saves people from LinkedIn and Gmail; WhatsApp sync, recording from the mobile app and MCP on every plan; sequences, deals, dashboards and API on Premium; last 30 interactions on Standard; groups permissions on Enterprise; 14-day trial, no card",
-   "status": "supported",
-   "evidence": "https://www.folk.app/pricing"
-  },
-  {
-   "id": "hubspot",
-   "claim": "HubSpot: free plan for up to 2 users; Starter from $20 a seat; Professional $90 to $100 a seat with $1,500 onboarding; sequences and forecast on Professional; Enterprise from $150 with $3,500 onboarding; free view-only seats on paid plans; seats can't be reduced until renewal; sales and marketing on one database",
-   "status": "supported",
-   "evidence": "https://www.hubspot.com/pricing/sales, docs/blog-prices.md and docs/blog-tool-facts.md (vendor pages read December 26, 2026)"
-  },
-  {
-   "id": "pipedrive",
-   "claim": "Pipedrive: contacts not limited; email sync, 50 automations, 5 sequences and a forecast view on Growth; AI email writing, LeadBooster and Projects on Premium; 2,500 leads and deals a seat on Lite; 14-day trial without a card",
-   "status": "supported",
-   "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans and docs/blog-tool-facts.md (vendor pages read December 26, 2026)"
-  },
-  {
-   "id": "twenty",
-   "claim": "Twenty: open source; Pro $9, Organization $19, Enterprise $39 a user a month billed yearly; self-hosted Pro is free; unlimited custom objects, fields and workflows; Google and Microsoft sync, AI agents and MCP; record permissions, LinkedIn messaging and 10 recording hours on Organization; SSO on Enterprise on Cloud; 30-day trial, no card",
-   "status": "supported",
-   "evidence": "https://twenty.com/pricing"
-  },
-  {
-   "id": "monaco",
-   "claim": "Monaco: $10,000 upfront for 1,000,000 credits, roughly the first three months for most customers; no seat fees; target accounts built for you, forward-deployed account executive; no long-term commitment beyond it",
-   "status": "supported",
-   "evidence": "https://www.monaco.com/pricing and https://www.monaco.com/"
-  },
-  {
-   "id": "credits",
-   "claim": "Clarify emails at 80%, 90% and 100% of credits; 5 campaigns on Starter; 1 credit per campaign email sent; weekly ship notes",
-   "status": "supported",
-   "evidence": "https://www.clarify.ai/pricing, https://www.clarify.ai/prospecting and https://www.clarify.ai/changelog"
-  },
-  {
-   "id": "features",
-   "claim": "Clarify dialer, own call recording with or without a bot, LinkedIn campaign steps",
-   "status": "supported",
-   "evidence": "https://www.clarify.ai/dialer, https://www.clarify.ai/meeting-recording and https://www.clarify.ai/linkedin"
-  },
-  {
-   "id": "attiocredits",
-   "claim": "Attio plans include Ask Attio credits per user and workspace credits, more for sale; workflows on every plan",
-   "status": "supported",
-   "evidence": "https://attio.com/pricing"
-  },
-  {
-   "id": "math",
-   "claim": "4 people x 12 meetings x 52 / 12 = 208 meetings, 6,240 credits, plus 1,500 emails = 7,740. Four seats: Omniscient $156, $316 and $556; Attio Plus $145, Pro $337; Day AI $60 to $240; Close $140 and $396; Salesflare $116 and $196; folk $96 and $192; HubSpot $80 and $360; Twenty $36",
-   "status": "math",
-   "evidence": "208x30=6,240; +1,500; 4x39, 4x79, 4x139; 40+3x35; 100+3x79; 4x60; 4x35, 4x99; 4x29, 4x49; 4x24, 4x48; 4x20, 4x90; 4x9"
-  },
-  {
-   "id": "count",
-   "claim": "11 tools are written up",
-   "status": "math",
-   "evidence": "Count of the numbered sections"
-  },
-  {
-   "id": "example",
-   "claim": "A security training company with four sellers, 12 meetings each a week; eight casual users; a ten-day wait; the 19th of the month; 40 people in two years",
-   "status": "example",
-   "evidence": "Sample team for the math"
-  }
- ]
+  "evidence_scope": "Clarify's pricing, prospecting, dialer, LinkedIn, meeting recording and changelog pages, and the pricing pages of the 11 tools (Pipedrive and HubSpot from help centers and our dated price sheet)",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "clarify",
+      "claim": "Clarify: Free with unlimited seats and 1,000 credits a month, 20,000 records, 1 campaign; Starter $40 a month billed yearly or $50 monthly with 5,000 credits, up to 40,000 credits for $320; Growth from $1,000 a month with workflow automation; 30 credits per meeting summary; AI pauses when credits run out; 2 custom objects on Starter; meeting recording doesn't use credits",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Omniscient: Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price, 14-day trial with 300 verified contacts and no card; pipeline board, outreach, past and new email sync, custom objects, workflows and MCP on every plan; call notes from Zoom, Meet and Teams transcripts, deal updates with quotes, forecast, and asking about deals on Pro; roles and field permissions and SSO on Enterprise; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn steps wait in To do or are sent from Multichannel; no dialer, no bulk newsletters",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and the product pages"
+    },
+    {
+      "id": "attio",
+      "claim": "Attio: free for 3 seats; Plus $40 a month with 1 seat then $35 a seat, up to 10 seats; Pro $100 with 1 seat then $79 a seat; Ultra $1,000 a month; billed yearly; records built from email and calendar, Ask Attio, enrichment and workflows on Free; sequences, call intelligence and custom objects on Pro; 50,000 records and 3 objects on Free; MCP on every plan; 80% off year one for venture-backed startups",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "dayai",
+      "claim": "Day AI: Turbo $24, Professional $60, Executive $200, Super $800 an agent a month at annual rates; at least one Professional or Executive agent needed; free teammates whose meetings and emails are captured; pipeline from Professional; prospecting for new accounts on Super; no usage pricing",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing"
+    },
+    {
+      "id": "lightfield",
+      "claim": "Lightfield: Growth up to 20 seats and Enterprise from 21, both through sales and billed yearly; extra capture seat $200 a month; email and LinkedIn sequences, prospecting, call recording on Growth; viewer seats included",
+      "status": "supported",
+      "evidence": "https://lightfield.com/pricing"
+    },
+    {
+      "id": "close",
+      "claim": "Close: Solo $9 for 1 user, Essentials $35, Growth $99, Scale $139 a user a month billed yearly ($19, $49, $109, $149 monthly); calling, email and SMS built in on every plan, usage billed on top; Power Dialer and Workflows on Growth; everyone on one plan; free migration from other CRMs; no free plan, 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "salesflare",
+      "claim": "Salesflare: Growth $29, Pro $49, Enterprise $99 a user a month billed yearly ($39, $64, $124 monthly), Enterprise from 5 users; fills in contacts from emails and signatures; works in Gmail, Outlook and LinkedIn; multi-step email workflows, permissions and custom dashboards on Pro; no limits on contacts or pipelines; free onboarding; 5 and 100 lead credits; 30-day trial, no card",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "folk",
+      "claim": "folk: Standard $24, Premium $48 a user a month billed yearly ($30 and $60 monthly), Enterprise from $80; unlimited contacts; folkX saves people from LinkedIn and Gmail; WhatsApp sync, recording from the mobile app and MCP on every plan; sequences, deals, dashboards and API on Premium; last 30 interactions on Standard; groups permissions on Enterprise; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "hubspot",
+      "claim": "HubSpot: free plan for up to 2 users; Starter from $20 a seat; Professional $90 to $100 a seat with $1,500 onboarding; sequences and forecast on Professional; Enterprise from $150 with $3,500 onboarding; free view-only seats on paid plans; seats can't be reduced until renewal; sales and marketing on one database",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales, docs/blog-prices.md and docs/blog-tool-facts.md (vendor pages read December 26, 2026)"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "Pipedrive: contacts not limited; email sync, 50 automations, 5 sequences and a forecast view on Growth; AI email writing, LeadBooster and Projects on Premium; 2,500 leads and deals a seat on Lite; 14-day trial without a card",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans and docs/blog-tool-facts.md (vendor pages read December 26, 2026)"
+    },
+    {
+      "id": "twenty",
+      "claim": "Twenty: open source; Pro $9, Organization $19, Enterprise $39 a user a month billed yearly; self-hosted Pro is free; unlimited custom objects, fields and workflows; Google and Microsoft sync, AI agents and MCP; record permissions, LinkedIn messaging and 10 recording hours on Organization; SSO on Enterprise on Cloud; 30-day trial, no card",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
+    },
+    {
+      "id": "monaco",
+      "claim": "Monaco: $10,000 upfront for 1,000,000 credits, roughly the first three months for most customers; no seat fees; target accounts built for you, forward-deployed account executive; no long-term commitment beyond it",
+      "status": "supported",
+      "evidence": "https://www.monaco.com/pricing and https://www.monaco.com/"
+    },
+    {
+      "id": "credits",
+      "claim": "Clarify emails at 80%, 90% and 100% of credits; 5 campaigns on Starter; 1 credit per campaign email sent; weekly ship notes",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing, https://www.clarify.ai/prospecting and https://www.clarify.ai/changelog"
+    },
+    {
+      "id": "features",
+      "claim": "Clarify dialer, own call recording with or without a bot, LinkedIn campaign steps",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/dialer, https://www.clarify.ai/meeting-recording and https://www.clarify.ai/linkedin"
+    },
+    {
+      "id": "attiocredits",
+      "claim": "Attio plans include Ask Attio credits per user and workspace credits, more for sale; workflows on every plan",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "math",
+      "claim": "4 people x 12 meetings x 52 / 12 = 208 meetings, 6,240 credits, plus 1,500 emails = 7,740. Four seats: Omniscient $156, $316 and $556; Attio Plus $145, Pro $337; Day AI $60 to $240; Close $140 and $396; Salesflare $116 and $196; folk $96 and $192; HubSpot $80 and $360; Twenty $36",
+      "status": "math",
+      "evidence": "208x30=6,240; +1,500; 4x39, 4x79, 4x139; 40+3x35; 100+3x79; 4x60; 4x35, 4x99; 4x29, 4x49; 4x24, 4x48; 4x20, 4x90; 4x9"
+    },
+    {
+      "id": "count",
+      "claim": "11 tools are written up",
+      "status": "math",
+      "evidence": "Count of the numbered sections"
+    },
+    {
+      "id": "example",
+      "claim": "A security training company with four sellers, 12 meetings each a week; eight casual users; a ten-day wait; the 19th of the month; 40 people in two years",
+      "status": "example",
+      "evidence": "Sample team for the math"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    }
+  ]
 }

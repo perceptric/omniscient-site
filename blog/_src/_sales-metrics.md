@@ -106,7 +106,7 @@ See how that works. The water cooler company would like $108,000 next quarter in
 
 **Write down why.** "Win rate fell to 30%" is a fact. "Win rate fell to 30%, four of them went with the cheaper refill contract" is something you can act on.
 
-**Let the CRM count.** Anything you have to type in by Friday will be wrong by Friday. When the calls, emails and stage changes are recorded as they happen, the numbers look after themselves. In [Omniscient](/product/meetings/), the calls are saved with notes and the deal's stage and amount are suggested from what was said, for you to approve. Then you can simply [ask](/product/ask-ai/): "how many deals did we lose on price last quarter?"
+**Let the CRM count.** Anything you have to type in by Friday will be wrong by Friday. When the calls, emails and stage changes are recorded as they happen, the numbers look after themselves. In [Omniscient](/product/meetings/), the calls are saved with notes and the deal's stage and amount are suggested from what was said. Then you can simply [ask](/product/ask-ai/): "how many deals did we lose on price last quarter?"
 
 ![The pipeline board in Omniscient with deals in each stage and their values](/assets/blog/product/pipeline-board.webp "Pipeline value and stages, without a Friday spreadsheet")
 

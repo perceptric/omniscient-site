@@ -129,6 +129,22 @@ Attio | attio.com | A CRM you shape yourself | Every plan | Custom data with les
 
 ![A morning view in Omniscient of the deals to look at this week](/assets/blog/product/otto-deals-this-week.webp "The week 1 question, asked inside Omniscient")
 
+Omniscient has a Chrome extension as well, which shows past emails and meetings next to a person's LinkedIn profile.
+
+![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "The history with one person, in one place")
+
+Here are Omniscient's main features:
+
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=zoho-crm-mcp&start=crm
 ```

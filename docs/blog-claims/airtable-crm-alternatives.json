@@ -2,20 +2,107 @@
   "evidence_scope": "Airtable's sales, template, Gmail integration pages; pricing pages of Attio, folk, monday CRM, Notion, Twenty, Streak and Less Annoying CRM; hubspot.com/products/crm and /products/sales; tryomniscient.com/pricing",
   "checked": "2026-12-27",
   "claims": [
-    {"id": "airtable-faq", "claim": "Airtable says it can be an all in one sales system for many teams but most customers use it alongside an existing CRM", "status": "supported", "evidence": "https://www.airtable.com/solutions/sales"},
-    {"id": "airtable-templates", "claim": "Simple sales CRM template with accounts, leads, opportunities, pipeline page", "status": "supported", "evidence": "https://www.airtable.com/templates/simple-sales-crm/expmBuImLpVP9HWwO"},
-    {"id": "airtable-gmail", "claim": "Gmail integration is iPaaS only (Zapier): attach files, archive emails, notify, draft email", "status": "supported", "evidence": "https://www.airtable.com/integrations/gmail"},
-    {"id": "log-math", "claim": "3 sellers x 12 a day = 36 a day, x 20 days = 720 a month, at 1 minute = 12 hours; at $40 an hour = $480", "status": "math", "evidence": "3 x 12 = 36; 36 x 20 = 720; 720 / 60 = 12; 12 x $40 = $480"},
-    {"id": "example", "claim": "A trade show booth builder with three sellers; the ten-deal test with eight or four right; 40 fields; 20 or 2,000 records; three hours to build; five views, not fifty; hundreds of leads; a day or two and two weeks", "status": "example", "evidence": "Sample situation and advice"},
-    {"id": "omniscient", "claim": "Email $39 with 750 verified contacts, Multichannel $79 and Pro $139 a seat a month billed yearly, 14-day trial, no free plan; table, board, calendar views, custom objects, formulas on every plan; call notes and deal updates on Pro; lead lists and outreach from Email; import from a file", "status": "supported", "evidence": "https://tryomniscient.com/pricing/"},
-    {"id": "attio", "claim": "Free ($0) up to 3 seats, 50,000 records, 3 objects; Plus $40 with 1 seat then $35; Pro $100 with 1 seat then $79, billed yearly; custom objects on Pro; records from email and calendar on every plan", "status": "supported", "evidence": "https://attio.com/pricing"},
-    {"id": "folk", "claim": "Standard $24, Premium $48 a user a month billed yearly; 14-day trial, no free plan; email, calendar, WhatsApp sync and phone app call recording on every plan; deal objects on Premium; folkX extension", "status": "supported", "evidence": "https://www.folk.app/pricing"},
-    {"id": "monday", "claim": "Basic $12, Standard $17, Pro $28 a seat a month billed yearly; from 3 seats; 5 columns per board on Basic and 15 on Standard; two-way email from Standard", "status": "supported", "evidence": "https://mondaycrm.ai/pricing"},
-    {"id": "notion", "claim": "Free ($0) for individuals; Plus $10 and Business $20 a seat a month billed yearly; Notion Agent and Notetaker on Business; CRM template category", "status": "supported", "evidence": "https://www.notion.com/pricing and https://www.notion.com/templates/category/crm"},
-    {"id": "twenty", "claim": "Open source, free self-hosting, cloud $9, $19, $39 a user a month billed yearly; unlimited custom objects, fields, views, workflows; email and calendar sync from Pro; for technical teams", "status": "supported", "evidence": "https://twenty.com/pricing and https://twenty.com/"},
-    {"id": "hubspot", "claim": "Free CRM ($0) up to 2 users and 1,000 contacts; Starter from $20 a seat; sequences need Professional", "status": "supported", "evidence": "https://www.hubspot.com/products/crm, https://www.hubspot.com/products/sales, https://knowledge.hubspot.com/sequences/create-and-edit-sequences"},
-    {"id": "streak", "claim": "Pro $49, Pro+ $69 a user a month billed yearly; automations on Pro+; unlimited contacts, pipelines, records on paid plans; free tools have no pipelines; same plan for the team; works in Gmail", "status": "supported", "evidence": "https://www.streak.com/pricing"},
-    {"id": "lacrm", "claim": "One plan, $15 a user a month, 30-day trial, daily follow-up email, Google and Outlook sync, free support by phone and email, homepage line", "status": "supported", "evidence": "https://www.lessannoyingcrm.com/ and https://www.lessannoyingcrm.com/pricing"},
-    {"id": "three-math", "claim": "Three sellers a month: Twenty $27, Notion $30, LACRM $45, monday Standard $51, HubSpot Starter $60, folk $72, Attio Plus $110, Omniscient Email $117, Streak $147", "status": "math", "evidence": "3x9, 3x10, 3x15, 3x17, 3x20, 3x24, 40+2x35, 3x39, 3x49"}
+    {
+      "id": "airtable-faq",
+      "claim": "Airtable says it can be an all in one sales system for many teams but most customers use it alongside an existing CRM",
+      "status": "supported",
+      "evidence": "https://www.airtable.com/solutions/sales"
+    },
+    {
+      "id": "airtable-templates",
+      "claim": "Simple sales CRM template with accounts, leads, opportunities, pipeline page",
+      "status": "supported",
+      "evidence": "https://www.airtable.com/templates/simple-sales-crm/expmBuImLpVP9HWwO"
+    },
+    {
+      "id": "airtable-gmail",
+      "claim": "Gmail integration is iPaaS only (Zapier): attach files, archive emails, notify, draft email",
+      "status": "supported",
+      "evidence": "https://www.airtable.com/integrations/gmail"
+    },
+    {
+      "id": "log-math",
+      "claim": "3 sellers x 12 a day = 36 a day, x 20 days = 720 a month, at 1 minute = 12 hours; at $40 an hour = $480",
+      "status": "math",
+      "evidence": "3 x 12 = 36; 36 x 20 = 720; 720 / 60 = 12; 12 x $40 = $480"
+    },
+    {
+      "id": "example",
+      "claim": "A trade show booth builder with three sellers; the ten-deal test with eight or four right; 40 fields; 20 or 2,000 records; three hours to build; five views, not fifty; hundreds of leads; a day or two and two weeks",
+      "status": "example",
+      "evidence": "Sample situation and advice"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Email $39 with 750 verified contacts, Multichannel $79 and Pro $139 a seat a month billed yearly, 14-day trial, no free plan; table, board, calendar views, custom objects, formulas on every plan; call notes and deal updates on Pro; lead lists and outreach from Email; import from a file",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "attio",
+      "claim": "Free ($0) up to 3 seats, 50,000 records, 3 objects; Plus $40 with 1 seat then $35; Pro $100 with 1 seat then $79, billed yearly; custom objects on Pro; records from email and calendar on every plan",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "folk",
+      "claim": "Standard $24, Premium $48 a user a month billed yearly; 14-day trial, no free plan; email, calendar, WhatsApp sync and phone app call recording on every plan; deal objects on Premium; folkX extension",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing"
+    },
+    {
+      "id": "monday",
+      "claim": "Basic $12, Standard $17, Pro $28 a seat a month billed yearly; from 3 seats; 5 columns per board on Basic and 15 on Standard; two-way email from Standard",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "notion",
+      "claim": "Free ($0) for individuals; Plus $10 and Business $20 a seat a month billed yearly; Notion Agent and Notetaker on Business; CRM template category",
+      "status": "supported",
+      "evidence": "https://www.notion.com/pricing and https://www.notion.com/templates/category/crm"
+    },
+    {
+      "id": "twenty",
+      "claim": "Open source, free self-hosting, cloud $9, $19, $39 a user a month billed yearly; unlimited custom objects, fields, views, workflows; email and calendar sync from Pro; for technical teams",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing and https://twenty.com/"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Free CRM ($0) up to 2 users and 1,000 contacts; Starter from $20 a seat; sequences need Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm, https://www.hubspot.com/products/sales, https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "streak",
+      "claim": "Pro $49, Pro+ $69 a user a month billed yearly; automations on Pro+; unlimited contacts, pipelines, records on paid plans; free tools have no pipelines; same plan for the team; works in Gmail",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    },
+    {
+      "id": "lacrm",
+      "claim": "One plan, $15 a user a month, 30-day trial, daily follow-up email, Google and Outlook sync, free support by phone and email, homepage line",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/ and https://www.lessannoyingcrm.com/pricing"
+    },
+    {
+      "id": "three-math",
+      "claim": "Three sellers a month: Twenty $27, Notion $30, LACRM $45, monday Standard $51, HubSpot Starter $60, folk $72, Attio Plus $110, Omniscient Email $117, Streak $147",
+      "status": "math",
+      "evidence": "3x9, 3x10, 3x15, 3x17, 3x20, 3x24, 40+2x35, 3x39, 3x49"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    }
   ]
 }

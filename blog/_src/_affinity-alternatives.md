@@ -127,6 +127,30 @@ Then look at [Omniscient](/). It logs email and meetings by itself too, then doe
 
 ![Otto in Omniscient listing the deals that need attention this week with the reasons](/assets/blog/product/otto-deals-this-week.webp "What a sales team asks on a Monday")
 
+The Chrome extension works on company websites, too. You'll see your history with a company while you read its page.
+
+![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "A company's record, next to its page")
+
+Here are Omniscient's main features:
+
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
+- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **Custom objects and fields:** track whatever your business needs, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Website visitors:** see which companies are looking at your site, on Pro
+
 **What it lacks next to Affinity:** relationship scores, LPs, funds and PitchBook. If those words mean something to you every day, choose one of the first five.
 
 **For eight:** $13,344 a year on Pro, or $3,744 on Email. Pro has the call notes, deal reviews and forecast. That makes it the most expensive after Affinity on the chart above, so start with Email if lists, outreach and a pipeline are all you need.

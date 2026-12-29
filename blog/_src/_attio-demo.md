@@ -147,9 +147,25 @@ If you're coming from another CRM and want to know the strong and weak spots bef
 
 Some things you can find out without anybody's calendar. If your team lives on the phone all day, look at a CRM built around calling. If you want a marketing suite with landing pages and newsletters in the same box, that's not what Attio is. And if nobody on your team enjoys setting things up, a very flexible CRM is a mixed blessing: it'll be exactly what you build, including on the days when nobody builds anything.
 
-That last one is why we made [Omniscient](/), so of course I'd mention it. It comes with a sales setup ready, reads your email and meetings, and keeps the deals up to date with you approving the changes. For the museum team, that's four people on a deal without anybody adding them. It doesn't record calls, and it bends less than Attio does, so if your business needs seven kinds of record all pointing at each other, Attio is the better bet. You can see the same worst deal in both, in one afternoon.
+That last one is why we made [Omniscient](/), so of course I'd mention it. It comes with a sales setup ready, reads your email and meetings, and keeps the deals up to date from what was said. For the museum team, that's four people on a deal without anybody adding them. It doesn't record calls, and it bends less than Attio does, so if your business needs seven kinds of record all pointing at each other, Attio is the better bet. You can see the same worst deal in both, in one afternoon.
 
 ![Deals by stage on the Omniscient pipeline board](/assets/blog/product/pipeline-board.webp "Put your messiest deal in and see where it lands here")
+
+When you compare the two, try the Chrome extension on a real customer. It shows their full record beside their LinkedIn profile.
+
+![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "The record beside the page you're on")
+
+Here are Omniscient's main features:
+
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=attio-demo&start=crm

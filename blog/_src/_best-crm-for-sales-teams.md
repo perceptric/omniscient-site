@@ -38,7 +38,31 @@ If a tool pleases only one of them, it won't last. Usually it's the manager who'
 **Finance:** gets a forecast built on activity, on Pro.
 **What annoys people:** no dialer, no quotes for complicated products, and the highest bill we found.
 
-![Suggested updates to deals in Omniscient, waiting for the rep to approve](/assets/blog/product/suggested-updates.webp "The rep reads and clicks. Nobody types")
+![Suggested updates to deals in Omniscient](/assets/blog/product/suggested-updates.webp "The deal is updated without any typing")
+
+Reps can also update a deal from the page they're on. The Chrome extension shows it beside a LinkedIn profile, and the stage or amount can be changed there.
+
+![A deal being edited in the Omniscient side panel, next to a LinkedIn profile](/assets/blog/product/extension-edit-deal.webp "A deal, ready to edit in the side panel")
+
+Here are Omniscient's main features:
+
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
+- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **Custom objects and fields:** track whatever your business needs, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Website visitors:** see which companies are looking at your site, on Pro
 
 **12 people pay:** [$1,668 a month on Pro](/pricing/), with 18,000 verified contacts a month included. Email, without call notes or the forecast, is $468.
 

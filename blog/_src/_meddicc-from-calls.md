@@ -145,6 +145,22 @@ A chat app and the prompt above will take you far. The catch is that you have to
 
 It works from the transcripts that Zoom, Google Meet and Teams create. There's no dialer in it, so if most of your selling happens in phone calls, look at a calling CRM first.
 
+When you're working out who else is involved, the Chrome extension shows the people you know at a company, next to its website.
+
+![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "What your team knows about a company")
+
+Here are Omniscient's main features:
+
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=meddicc-from-calls&start=crm
 ```

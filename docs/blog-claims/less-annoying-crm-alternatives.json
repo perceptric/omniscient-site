@@ -1,102 +1,114 @@
 {
- "evidence_scope": "Pricing pages of the 11 tools (Pipedrive and HubSpot from their help centers and our dated price sheet), Less Annoying CRM's site and help center",
- "checked": "2026-12-27",
- "claims": [
-  {
-   "id": "lacrm",
-   "claim": "Less Annoying CRM: $15 a user a month plus tax, everything included, 30-day trial without a card, free phone and email support, unlimited pipelines and custom fields; no built-in AI; bulk email through Mailchimp or Tarvent; emails log going forward for existing contacts",
-   "status": "supported",
-   "evidence": "https://www.lessannoyingcrm.com/pricing and https://www.lessannoyingcrm.com/help/using-ai-with-lacrm"
-  },
-  {
-   "id": "nutshell",
-   "claim": "Nutshell: Foundation $13, Growth $25, Pro $42, Business $59, Enterprise $79 a user a month billed yearly ($19, $32, $49, $67, $89 monthly); 100 open leads on Foundation; unlimited contacts; free live support, onboarding and data migration; forms, landing pages and AI chatbot on every plan; email marketing $5 for 100 contacts, $12 for 500 and $25 for 1,000; sales automation, meeting scheduler, 5 pipelines and AI lead recaps on Pro; activity reports, quotas and lead assignment rules on Growth; 10, 20 and 40 AI outcomes; two-way texting $16 a user; quotes and invoices $79 a month; phone support and SSO on Enterprise; reports in plain English; 14-day trial, no card",
-   "status": "supported",
-   "evidence": "https://www.nutshell.com/pricing"
-  },
-  {
-   "id": "capsule",
-   "claim": "Capsule: free for 2 users and 250 contacts; Starter $18, Growth $36, Advanced $54, Ultimate $72 a user a month billed yearly ($22, $40, $60, $75 monthly); 30,000 contacts and shared mailbox on Starter; automations, email sync, 5 pipelines, 5 project boards, forecast reports, AI summaries and ChatGPT and Claude connectors on Growth; Xero and QuickBooks; Transpond for campaigns; no setup fee, 14-day trial without a card",
-   "status": "supported",
-   "evidence": "https://capsulecrm.com/pricing/"
-  },
-  {
-   "id": "omniscient",
-   "claim": "Omniscient: Email $39, Multichannel $79, Pro $139 a seat a month billed yearly ($47, $95, $167 monthly), Enterprise custom price; 750, 1,000 and 1,500 verified contacts a seat a month included, 14-day trial with 300 verified contacts and no card; pipeline board, outreach, past and new email sync, custom objects, workflows and MCP on every plan; call notes from Zoom, Meet and Teams transcripts, deal updates with quotes, forecast and asking about deals on Pro; roles and field permissions and SSO on Enterprise; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn requests and messages send from your own account from Multichannel, or wait in To do; no dialer, no bulk newsletters",
-   "status": "supported",
-   "evidence": "https://tryomniscient.com/pricing/ and the product pages"
-  },
-  {
-   "id": "pipedrive",
-   "claim": "Pipedrive: contacts not limited; email sync, 50 automations, 5 sequences and a forecast view on Growth; AI email writing, LeadBooster and Projects on Premium; 2,500 leads and deals a seat on Lite; 14-day trial without a card",
-   "status": "supported",
-   "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans and docs/blog-tool-facts.md (vendor pages read December 26, 2026)"
-  },
-  {
-   "id": "hubspot",
-   "claim": "HubSpot: free plan for up to 2 users; Starter from $20 a seat; Professional $90 to $100 a seat with $1,500 onboarding; sequences and forecast on Professional; Enterprise from $150 with $3,500 onboarding; free view-only seats on paid plans; seats can't be reduced until renewal; sales and marketing on one database",
-   "status": "supported",
-   "evidence": "https://www.hubspot.com/pricing/sales, docs/blog-prices.md and docs/blog-tool-facts.md (vendor pages read December 26, 2026)"
-  },
-  {
-   "id": "nimble",
-   "claim": "Nimble: one plan, $29.90 a seat a month billed yearly or $35.90 monthly; 25,000 contacts per account; works in Gmail, Outlook, social sites and the web; AI email sequences, stay-in-touch reminders, workflows, MCP for Claude and ChatGPT; email marketing add-on $15 a month per company, web chat and forms $12 a month, enrichment credits $10 per 100; 2GB storage a user; 1:1 calls; 14-day trial, no card",
-   "status": "supported",
-   "evidence": "https://www.nimble.com/pricing/"
-  },
-  {
-   "id": "salesflare",
-   "claim": "Salesflare: Growth $29, Pro $49, Enterprise $99 a user a month billed yearly ($39, $64, $124 monthly), Enterprise from 5 users; fills in contacts from emails and signatures; works in Gmail, Outlook and LinkedIn; multi-step email workflows, permissions and custom dashboards on Pro; no limits on contacts or pipelines; free onboarding; 5 and 100 lead credits; 30-day trial, no card",
-   "status": "supported",
-   "evidence": "https://salesflare.com/pricing"
-  },
-  {
-   "id": "close",
-   "claim": "Close: Solo $9 for 1 user, Essentials $35, Growth $99, Scale $139 a user a month billed yearly ($19, $49, $109, $149 monthly); calling, email and SMS built in on every plan, usage billed on top; Power Dialer and Workflows on Growth; everyone on one plan; free migration from other CRMs; no free plan, 14-day trial",
-   "status": "supported",
-   "evidence": "https://www.close.com/pricing"
-  },
-  {
-   "id": "freshsales",
-   "claim": "Freshsales: Growth $9, Pro $39, Enterprise $59 a user a month billed yearly; chat, email and phone, kanban view and basic workflows on Growth; sales sequences, contact scoring, deal insights and territory management on Pro; forecasting insights and custom modules on Enterprise; AI agent $49 per 100 sessions, 500 free once; 14-day trial",
-   "status": "supported",
-   "evidence": "https://www.freshworks.com/crm/pricing/"
-  },
-  {
-   "id": "zoho",
-   "claim": "Zoho CRM: free for 3 users and 5,000 records, paid prices linked and not stated; Standard, Professional and Enterprise; monthly or yearly with no contract; 100,000 records, 10 custom fields per module, cadences and forecasting on Standard; Blueprint and AI agents on Professional; 250 mass emails a day on Standard",
-   "status": "supported",
-   "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and https://www.zoho.com/crm/comparison.html"
-  },
-  {
-   "id": "keap",
-   "claim": "Keap: starts at $299 a month, billed at $2,988 a year on the yearly plan; required implementation services; email and text marketing, landing pages, appointments, invoices in one platform; bought by Thryv",
-   "status": "supported",
-   "evidence": "https://keap.com/pricing"
-  },
-  {
-   "id": "export",
-   "claim": "Export everything as spreadsheets at any time; data kept a year after closing; no contract; 25GB per user",
-   "status": "supported",
-   "evidence": "https://www.lessannoyingcrm.com/pricing and https://www.lessannoyingcrm.com/help/data-after-account-cancellation"
-  },
-  {
-   "id": "math",
-   "claim": "Four users a month: $60; Nimble $119.60; Capsule Growth $144; Omniscient Email $156; Freshsales Pro $156; Nutshell Pro $168; Salesflare Pro $196; Close Growth $396; Keap $249 a month. Freshsales Growth $36, $24 less than $60. Two weeks of overlap about $30. $299 is about 5 times $60",
-   "status": "math",
-   "evidence": "4 x 15, 4 x 29.90, 4 x 36, 4 x 39, 4 x 39, 4 x 42, 4 x 49, 4 x 99; 2,988 / 12 = 249; 60 - 36 = 24; 60 / 2 = 30"
-  },
-  {
-   "id": "count",
-   "claim": "11 tools are written up",
-   "status": "math",
-   "evidence": "Count of the numbered sections"
-  },
-  {
-   "id": "example",
-   "claim": "A sign shop with four CRM users; hospitals with more than 200 staff; thirty calls before lunch",
-   "status": "example",
-   "evidence": "Sample business used for the math"
-  }
- ]
+  "evidence_scope": "Pricing pages of the 11 tools (Pipedrive and HubSpot from their help centers and our dated price sheet), Less Annoying CRM's site and help center",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "lacrm",
+      "claim": "Less Annoying CRM: $15 a user a month plus tax, everything included, 30-day trial without a card, free phone and email support, unlimited pipelines and custom fields; no built-in AI; bulk email through Mailchimp or Tarvent; emails log going forward for existing contacts",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/pricing and https://www.lessannoyingcrm.com/help/using-ai-with-lacrm"
+    },
+    {
+      "id": "nutshell",
+      "claim": "Nutshell: Foundation $13, Growth $25, Pro $42, Business $59, Enterprise $79 a user a month billed yearly ($19, $32, $49, $67, $89 monthly); 100 open leads on Foundation; unlimited contacts; free live support, onboarding and data migration; forms, landing pages and AI chatbot on every plan; email marketing $5 for 100 contacts, $12 for 500 and $25 for 1,000; sales automation, meeting scheduler, 5 pipelines and AI lead recaps on Pro; activity reports, quotas and lead assignment rules on Growth; 10, 20 and 40 AI outcomes; two-way texting $16 a user; quotes and invoices $79 a month; phone support and SSO on Enterprise; reports in plain English; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "capsule",
+      "claim": "Capsule: free for 2 users and 250 contacts; Starter $18, Growth $36, Advanced $54, Ultimate $72 a user a month billed yearly ($22, $40, $60, $75 monthly); 30,000 contacts and shared mailbox on Starter; automations, email sync, 5 pipelines, 5 project boards, forecast reports, AI summaries and ChatGPT and Claude connectors on Growth; Xero and QuickBooks; Transpond for campaigns; no setup fee, 14-day trial without a card",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Omniscient: Email $39, Multichannel $79, Pro $139 a seat a month billed yearly ($47, $95, $167 monthly), Enterprise custom price; 750, 1,000 and 1,500 verified contacts a seat a month included, 14-day trial with 300 verified contacts and no card; pipeline board, outreach, past and new email sync, custom objects, workflows and MCP on every plan; call notes from Zoom, Meet and Teams transcripts, deal updates with quotes, forecast and asking about deals on Pro; roles and field permissions and SSO on Enterprise; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn requests and messages send from your own account from Multichannel, or wait in To do; no dialer, no bulk newsletters",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and the product pages"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "Pipedrive: contacts not limited; email sync, 50 automations, 5 sequences and a forecast view on Growth; AI email writing, LeadBooster and Projects on Premium; 2,500 leads and deals a seat on Lite; 14-day trial without a card",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans and docs/blog-tool-facts.md (vendor pages read December 26, 2026)"
+    },
+    {
+      "id": "hubspot",
+      "claim": "HubSpot: free plan for up to 2 users; Starter from $20 a seat; Professional $90 to $100 a seat with $1,500 onboarding; sequences and forecast on Professional; Enterprise from $150 with $3,500 onboarding; free view-only seats on paid plans; seats can't be reduced until renewal; sales and marketing on one database",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales, docs/blog-prices.md and docs/blog-tool-facts.md (vendor pages read December 26, 2026)"
+    },
+    {
+      "id": "nimble",
+      "claim": "Nimble: one plan, $29.90 a seat a month billed yearly or $35.90 monthly; 25,000 contacts per account; works in Gmail, Outlook, social sites and the web; AI email sequences, stay-in-touch reminders, workflows, MCP for Claude and ChatGPT; email marketing add-on $15 a month per company, web chat and forms $12 a month, enrichment credits $10 per 100; 2GB storage a user; 1:1 calls; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/"
+    },
+    {
+      "id": "salesflare",
+      "claim": "Salesflare: Growth $29, Pro $49, Enterprise $99 a user a month billed yearly ($39, $64, $124 monthly), Enterprise from 5 users; fills in contacts from emails and signatures; works in Gmail, Outlook and LinkedIn; multi-step email workflows, permissions and custom dashboards on Pro; no limits on contacts or pipelines; free onboarding; 5 and 100 lead credits; 30-day trial, no card",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing"
+    },
+    {
+      "id": "close",
+      "claim": "Close: Solo $9 for 1 user, Essentials $35, Growth $99, Scale $139 a user a month billed yearly ($19, $49, $109, $149 monthly); calling, email and SMS built in on every plan, usage billed on top; Power Dialer and Workflows on Growth; everyone on one plan; free migration from other CRMs; no free plan, 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "freshsales",
+      "claim": "Freshsales: Growth $9, Pro $39, Enterprise $59 a user a month billed yearly; chat, email and phone, kanban view and basic workflows on Growth; sales sequences, contact scoring, deal insights and territory management on Pro; forecasting insights and custom modules on Enterprise; AI agent $49 per 100 sessions, 500 free once; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/"
+    },
+    {
+      "id": "zoho",
+      "claim": "Zoho CRM: free for 3 users and 5,000 records, paid prices linked and not stated; Standard, Professional and Enterprise; monthly or yearly with no contract; 100,000 records, 10 custom fields per module, cadences and forecasting on Standard; Blueprint and AI agents on Professional; 250 mass emails a day on Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "keap",
+      "claim": "Keap: starts at $299 a month, billed at $2,988 a year on the yearly plan; required implementation services; email and text marketing, landing pages, appointments, invoices in one platform; bought by Thryv",
+      "status": "supported",
+      "evidence": "https://keap.com/pricing"
+    },
+    {
+      "id": "export",
+      "claim": "Export everything as spreadsheets at any time; data kept a year after closing; no contract; 25GB per user",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/pricing and https://www.lessannoyingcrm.com/help/data-after-account-cancellation"
+    },
+    {
+      "id": "math",
+      "claim": "Four users a month: $60; Nimble $119.60; Capsule Growth $144; Omniscient Email $156; Freshsales Pro $156; Nutshell Pro $168; Salesflare Pro $196; Close Growth $396; Keap $249 a month. Freshsales Growth $36, $24 less than $60. Two weeks of overlap about $30. $299 is about 5 times $60",
+      "status": "math",
+      "evidence": "4 x 15, 4 x 29.90, 4 x 36, 4 x 39, 4 x 39, 4 x 42, 4 x 49, 4 x 99; 2,988 / 12 = 249; 60 - 36 = 24; 60 / 2 = 30"
+    },
+    {
+      "id": "count",
+      "claim": "11 tools are written up",
+      "status": "math",
+      "evidence": "Count of the numbered sections"
+    },
+    {
+      "id": "example",
+      "claim": "A sign shop with four CRM users; hospitals with more than 200 staff; thirty calls before lunch",
+      "status": "example",
+      "evidence": "Sample business used for the math"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    }
+  ]
 }

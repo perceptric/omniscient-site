@@ -2,13 +2,65 @@
   "evidence_scope": "Attio's sales form, pricing page FAQ, its article on its own go-to-market system, and help center; tryomniscient.com. No Attio sales call was attended.",
   "checked": "2026-12-27",
   "claims": [
-    {"id": "form", "claim": "The Talk to sales form asks first and last name, company email, region, number of users from 1 to 5 up to 101+, and details", "status": "supported", "evidence": "https://attio.com/contact/sales"},
-    {"id": "trial", "claim": "New workspaces start with 14 days of Pro; any plan after, including Free; Ultra can be bought without sales; sales for migration or security review; Plus is for teams of up to 10; migration help on paid plans", "status": "supported", "evidence": "https://attio.com/pricing"},
-    {"id": "gtm", "claim": "Prospects don't have to speak to sales; leads are scored; sales side has account executives and solutions engineers; onboarding ranges from one-to-one to group workshops based on contract", "status": "supported", "evidence": "https://attio.com/blog/the-system-that-runs-our-gtm"},
-    {"id": "plans", "claim": "Sequences start at Pro; SQL is Ultra only", "status": "supported", "evidence": "https://attio.com/pricing"},
-    {"id": "academy", "claim": "Attio Academy has video courses", "status": "supported", "evidence": "https://attio.com/help/academy"},
-    {"id": "score", "claim": "5 + 3 + 4 + 3 + 2 = 17 out of 25", "status": "math", "evidence": "Five rows of up to 5 points"},
-    {"id": "omniscient", "claim": "Reads email and meetings and suggests updates for approval; no call recording", "status": "supported", "evidence": "https://tryomniscient.com/"},
-    {"id": "example", "claim": "A six-person company selling audio guides to museums: 90 open deals, 9 months, 3 or 4 people, 60 days before a deadline, 20 to 50 rows, three duplicates, a plan by day up to day 12, forty minutes, forty people with eight years of Salesforce", "status": "example", "evidence": "Sample business"}
+    {
+      "id": "form",
+      "claim": "The Talk to sales form asks first and last name, company email, region, number of users from 1 to 5 up to 101+, and details",
+      "status": "supported",
+      "evidence": "https://attio.com/contact/sales"
+    },
+    {
+      "id": "trial",
+      "claim": "New workspaces start with 14 days of Pro; any plan after, including Free; Ultra can be bought without sales; sales for migration or security review; Plus is for teams of up to 10; migration help on paid plans",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "gtm",
+      "claim": "Prospects don't have to speak to sales; leads are scored; sales side has account executives and solutions engineers; onboarding ranges from one-to-one to group workshops based on contract",
+      "status": "supported",
+      "evidence": "https://attio.com/blog/the-system-that-runs-our-gtm"
+    },
+    {
+      "id": "plans",
+      "claim": "Sequences start at Pro; SQL is Ultra only",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "academy",
+      "claim": "Attio Academy has video courses",
+      "status": "supported",
+      "evidence": "https://attio.com/help/academy"
+    },
+    {
+      "id": "score",
+      "claim": "5 + 3 + 4 + 3 + 2 = 17 out of 25",
+      "status": "math",
+      "evidence": "Five rows of up to 5 points"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Reads email and meetings and suggests updates for approval; no call recording",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/"
+    },
+    {
+      "id": "example",
+      "claim": "A six-person company selling audio guides to museums: 90 open deals, 9 months, 3 or 4 people, 60 days before a deadline, 20 to 50 rows, three duplicates, a plan by day up to day 12, forty minutes, forty people with eight years of Salesforce",
+      "status": "example",
+      "evidence": "Sample business"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    }
   ]
 }

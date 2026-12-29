@@ -1,7 +1,55 @@
-{"evidence_scope":"Attio help on workspace backup, view exports, billing and workspace deletion; tryomniscient.com/integrations, /product/data-model, /product/clean-data and /product/email-sync; the import facts in blog/_src/attio-alternatives.md","checked":"2026-12-27","prices":false,"claims":[
-{"id":"backup","claim":"Admins on all plans can export companies, people, deals, notes, tasks, comments, lists, custom objects and files as CSV; emails cannot be exported; meetings and recordings via the API; recordings metadata only; Workspace settings > General > Start new export, 100% then download","status":"supported","evidence":"https://attio.com/help/reference/imports-exports/back-up-your-workspace-data"},
-{"id":"views","claim":"Enriched data blank in exports; Save for everyone before exporting a filtered view; Import / Export > Export view as CSV; admins on larger plans can limit exports","status":"supported","evidence":"https://attio.com/help/reference/imports-exports/exporting-lists-and-views"},
-{"id":"cancel","claim":"Access to the workspace is lost when the billing period ends after cancelling","status":"supported","evidence":"https://attio.com/help/reference/workspace-settings-billing/billing-and-payments"},
-{"id":"delete","claim":"Deleting a workspace removes access and data at once, permanently","status":"supported","evidence":"https://attio.com/help/reference/workspace-settings-billing/delete-a-workspace"},
-{"id":"omni","claim":"Attio importer brings companies, people, deals and notes, merges duplicates, not custom objects; industry, size and location fill in; up to a year of email","status":"supported","evidence":"https://tryomniscient.com/integrations/ and https://tryomniscient.com/product/clean-data/ and https://tryomniscient.com/product/email-sync/ and https://tryomniscient.com/blog/attio-alternatives/"},
-{"id":"example","claim":"A podcast ad agency with six people, 2,000 companies, 180 shows, fourteen lists, a headcount rule above 50","status":"example","evidence":"Sample workspace"}]}
+{
+  "evidence_scope": "Attio help on workspace backup, view exports, billing and workspace deletion; tryomniscient.com/integrations, /product/data-model, /product/clean-data and /product/email-sync; the import facts in blog/_src/attio-alternatives.md",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "backup",
+      "claim": "Admins on all plans can export companies, people, deals, notes, tasks, comments, lists, custom objects and files as CSV; emails cannot be exported; meetings and recordings via the API; recordings metadata only; Workspace settings > General > Start new export, 100% then download",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/imports-exports/back-up-your-workspace-data"
+    },
+    {
+      "id": "views",
+      "claim": "Enriched data blank in exports; Save for everyone before exporting a filtered view; Import / Export > Export view as CSV; admins on larger plans can limit exports",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/imports-exports/exporting-lists-and-views"
+    },
+    {
+      "id": "cancel",
+      "claim": "Access to the workspace is lost when the billing period ends after cancelling",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/workspace-settings-billing/billing-and-payments"
+    },
+    {
+      "id": "delete",
+      "claim": "Deleting a workspace removes access and data at once, permanently",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/workspace-settings-billing/delete-a-workspace"
+    },
+    {
+      "id": "omni",
+      "claim": "Attio importer brings companies, people, deals and notes, merges duplicates, not custom objects; industry, size and location fill in; up to a year of email",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/integrations/ and https://tryomniscient.com/product/clean-data/ and https://tryomniscient.com/product/email-sync/ and https://tryomniscient.com/blog/attio-alternatives/"
+    },
+    {
+      "id": "example",
+      "claim": "A podcast ad agency with six people, 2,000 companies, 180 shows, fourteen lists, a headcount rule above 50",
+      "status": "example",
+      "evidence": "Sample workspace"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    }
+  ]
+}

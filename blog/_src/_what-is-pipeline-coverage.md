@@ -115,7 +115,7 @@ Coverage is only as good as the values and dates in your pipeline. Check these o
 3. Is the amount from a real quote or from a mood?
 4. Is the closing date still possible?
 
-In [Omniscient](/product/ask-ai/) you can ask that directly, for instance "which deals have gone quiet?", and stages and amounts are suggested from your calls and emails for you to approve, so the board doesn't rely on anybody's memory.
+In [Omniscient](/product/ask-ai/) you can ask that directly, for instance "which deals have gone quiet?", and stages and amounts are suggested from your calls and emails, so the board doesn't rely on anybody's memory.
 
 ![The pipeline board in Omniscient with deals in columns and the value of each](/assets/blog/product/pipeline-board.webp "The sum of these columns is the top half of the formula")
 

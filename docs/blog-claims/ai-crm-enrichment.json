@@ -1,8 +1,61 @@
-{"evidence_scope":"HubSpot enrichment and smart property help, Attio enriched data help, tryomniscient.com/product/clean-data and /product/data-model","checked":"2026-12-27","prices":false,"claims":[
-{"id":"hubspot-rules","claim":"Per-property overwrite rules, including fill empty values only","status":"supported","evidence":"https://knowledge.hubspot.com/records/manage-data-enrichment-settings"},
-{"id":"hubspot-how","claim":"Starter and up; off by default; matches on name, work email and company domain; verified name and business email may be added to HubSpot's dataset","status":"supported","evidence":"https://knowledge.hubspot.com/records/how-data-enrichment-works-in-hubspot"},
-{"id":"hubspot-smart","claim":"Smart properties can read activities and transcripts and use HubSpot Credits","status":"supported","evidence":"https://knowledge.hubspot.com/properties/create-smart-properties"},
-{"id":"attio","claim":"Automatic enrichment, lilac cells, manual values not overwritten, enriched data cannot be exported","status":"supported","evidence":"https://attio.com/help/reference/managing-your-data/enriched-data"},
-{"id":"omni","claim":"Industry, size and location fill in; work email graded A to F; source on each value; undo; custom fields suggested from emails and calls with the quote on Pro and Enterprise","status":"supported","evidence":"https://tryomniscient.com/product/clean-data/ and https://tryomniscient.com/product/data-model/"},
-{"id":"math","claim":"8 fields x 25 companies = 200 values; 152 + 34 + 14 = 200; 5 customers x 3 = fifteen","status":"math","evidence":"Simple sums"},
-{"id":"example","claim":"A uniform rental company; a bakery with 85 people, about 60 in uniform; below 20 people no visit; a record with 45 fields; a call on March 4","status":"example","evidence":"Sample company and record"}]}
+{
+  "evidence_scope": "HubSpot enrichment and smart property help, Attio enriched data help, tryomniscient.com/product/clean-data and /product/data-model",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "hubspot-rules",
+      "claim": "Per-property overwrite rules, including fill empty values only",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/records/manage-data-enrichment-settings"
+    },
+    {
+      "id": "hubspot-how",
+      "claim": "Starter and up; off by default; matches on name, work email and company domain; verified name and business email may be added to HubSpot's dataset",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/records/how-data-enrichment-works-in-hubspot"
+    },
+    {
+      "id": "hubspot-smart",
+      "claim": "Smart properties can read activities and transcripts and use HubSpot Credits",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/properties/create-smart-properties"
+    },
+    {
+      "id": "attio",
+      "claim": "Automatic enrichment, lilac cells, manual values not overwritten, enriched data cannot be exported",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/managing-your-data/enriched-data"
+    },
+    {
+      "id": "omni",
+      "claim": "Industry, size and location fill in; work email graded A to F; source on each value; undo; custom fields suggested from emails and calls with the quote on Pro and Enterprise",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/clean-data/ and https://tryomniscient.com/product/data-model/"
+    },
+    {
+      "id": "math",
+      "claim": "8 fields x 25 companies = 200 values; 152 + 34 + 14 = 200; 5 customers x 3 = fifteen",
+      "status": "math",
+      "evidence": "Simple sums"
+    },
+    {
+      "id": "example",
+      "claim": "A uniform rental company; a bakery with 85 people, about 60 in uniform; below 20 people no visit; a record with 45 fields; a call on March 4",
+      "status": "example",
+      "evidence": "Sample company and record"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    }
+  ]
+}

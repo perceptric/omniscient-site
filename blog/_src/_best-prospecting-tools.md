@@ -209,11 +209,35 @@ If you've got visitors and a newsletter, your best prospects aren't strangers. H
 
 **Best for:** saying who you want, then going to make coffee
 
-"Dental practices in Texas with two or more locations that opened a new one this year." Type that. Otto goes off, and comes back with the companies, the right person at each, a checked email, and a line on why they fit. You drink your coffee. You throw out the four that are silly. You say yes to the rest, and it writes to them from your mailbox.
+"Dental practices in Texas with two or more locations that opened a new one this year." Type that. Otto goes off, and comes back with the companies, the right person at each, a checked email, and a line on why they fit. You drink your coffee. You throw out the four that are silly. It writes to the rest from your mailbox.
 
 Then the bit we like. Next Tuesday it already knows who answered, who said no, and who asked you to come back in the fall. So it doesn't send you the same dentist twice.
 
 ![Otto finds a list of companies in Omniscient](/assets/blog/product/otto-find-leads.webp "One sentence in, a list out")
+
+If you'd rather look yourself, search LinkedIn or Sales Navigator, and the Chrome extension saves up to 10 people per click.
+
+![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Pick the people you want and save them together")
+
+Here are Omniscient's main features:
+
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
+- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **Custom objects and fields:** track whatever your business needs, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Website visitors:** see which companies are looking at your site, on Pro
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-prospecting-tools&start=crm

@@ -3,13 +3,65 @@
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
-    {"id": "server", "claim": "More than 60 tools; Amplify add-on with active credits needed; admin path Administration, Organization, Org Info; create on by default, delete off by default; works with Claude, ChatGPT, Copilot, Gemini, Agentforce, VS Code; delete tools ask for confirmation; sequence_enable resumes steps for everyone enrolled; bulk add runs as a batch; throttle defaults to 50 a day; page both lists update tools and says editing isn't possible; needs a licensed user; API limits; not for large data sets; one query can be five or more calls", "status": "supported", "evidence": "https://support.outreach.io/support/solutions/articles/159000425158"},
-    {"id": "claude", "claim": "Customize, Connectors, Add, Browse Connectors; browser account trap; Tool permissions; Outreach recommends Always allow", "status": "supported", "evidence": "https://support.outreach.io/support/solutions/articles/159000435681-use-outreach-mcp-with-claude"},
-    {"id": "chatgpt", "claim": "chatgpt.com/apps, gear, Advanced Settings, Developer Mode; Create app; URL https://api.outreach.io/mcp/; Who am I in Outreach?", "status": "supported", "evidence": "https://support.outreach.io/support/solutions/articles/159000429132"},
-    {"id": "gray", "claim": "Toggle is gray without Amplify", "status": "supported", "evidence": "https://support.outreach.io/support/solutions/articles/159000429906-why-is-the-mcp-toggle-grayed-out-"},
-    {"id": "apollo", "claim": "Finds people, gets emails and phone numbers, loads them into an Apollo sequence", "status": "supported", "evidence": "https://claude.com/marketplace/plugins/apollo"},
-    {"id": "salesloft", "claim": "Listed tools only look up accounts, people, opportunities, conversations and transcripts", "status": "supported", "evidence": "https://claude.com/marketplace/plugins/salesloft"},
-    {"id": "omniscient", "claim": "Finds leads, sends from your own mailbox, stops on a reply, LinkedIn steps automatic from Multichannel or by hand; MCP tools search, open, list, update, add a note", "status": "supported", "evidence": "https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/product/mcp/"},
-    {"id": "example", "claim": "Nine reps selling forklift fleet tracking, 40 sequences, 340 people in 'test', eleven warehouse managers, 60 days, 20 or more forklifts, a 60-person sales floor", "status": "example", "evidence": "Sample team"}
+    {
+      "id": "server",
+      "claim": "More than 60 tools; Amplify add-on with active credits needed; admin path Administration, Organization, Org Info; create on by default, delete off by default; works with Claude, ChatGPT, Copilot, Gemini, Agentforce, VS Code; delete tools ask for confirmation; sequence_enable resumes steps for everyone enrolled; bulk add runs as a batch; throttle defaults to 50 a day; page both lists update tools and says editing isn't possible; needs a licensed user; API limits; not for large data sets; one query can be five or more calls",
+      "status": "supported",
+      "evidence": "https://support.outreach.io/support/solutions/articles/159000425158"
+    },
+    {
+      "id": "claude",
+      "claim": "Customize, Connectors, Add, Browse Connectors; browser account trap; Tool permissions; Outreach recommends Always allow",
+      "status": "supported",
+      "evidence": "https://support.outreach.io/support/solutions/articles/159000435681-use-outreach-mcp-with-claude"
+    },
+    {
+      "id": "chatgpt",
+      "claim": "chatgpt.com/apps, gear, Advanced Settings, Developer Mode; Create app; URL https://api.outreach.io/mcp/; Who am I in Outreach?",
+      "status": "supported",
+      "evidence": "https://support.outreach.io/support/solutions/articles/159000429132"
+    },
+    {
+      "id": "gray",
+      "claim": "Toggle is gray without Amplify",
+      "status": "supported",
+      "evidence": "https://support.outreach.io/support/solutions/articles/159000429906-why-is-the-mcp-toggle-grayed-out-"
+    },
+    {
+      "id": "apollo",
+      "claim": "Finds people, gets emails and phone numbers, loads them into an Apollo sequence",
+      "status": "supported",
+      "evidence": "https://claude.com/marketplace/plugins/apollo"
+    },
+    {
+      "id": "salesloft",
+      "claim": "Listed tools only look up accounts, people, opportunities, conversations and transcripts",
+      "status": "supported",
+      "evidence": "https://claude.com/marketplace/plugins/salesloft"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Finds leads, sends from your own mailbox, stops on a reply, LinkedIn steps automatic from Multichannel or by hand; MCP tools search, open, list, update, add a note",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/product/mcp/"
+    },
+    {
+      "id": "example",
+      "claim": "Nine reps selling forklift fleet tracking, 40 sequences, 340 people in 'test', eleven warehouse managers, 60 days, 20 or more forklifts, a 60-person sales floor",
+      "status": "example",
+      "evidence": "Sample team"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    }
   ]
 }

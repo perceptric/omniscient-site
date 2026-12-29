@@ -115,7 +115,7 @@ Then look at the ones you lost and note *where*. You may find that a lot of them
 
 Deals at the end have many small moving parts. The insurer's email went to Nadia. Oliver asked for two invoices. You promised the certificate by Friday. If one of these falls on the floor, so does May 20.
 
-In [Omniscient](/product/ask-ai/) you can ask "what did they agree to, and what's still open?" before you call, and get the list with the quotes. After a call, the next step is suggested for you to approve. And if a deal has gone quiet, that's easy to [see](/for/founders/) before the date is gone.
+In [Omniscient](/product/ask-ai/) you can ask "what did they agree to, and what's still open?" before you call, and get the list with the quotes. After a call, the next step is suggested for you. And if a deal has gone quiet, that's easy to [see](/for/founders/) before the date is gone.
 
 ![Otto listing what a buyer agreed to on the last call and what is still open](/assets/blog/product/otto-what-they-agreed.webp "What they said yes to, and what's still missing")
 

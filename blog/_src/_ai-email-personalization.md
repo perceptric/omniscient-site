@@ -148,7 +148,7 @@ So roughly four hours back. What you don't get back is the checking, and I'd be 
 
 **Gmail's mail merge.** On the paid Google plans that include it, any column in your Google Sheet can become a tag in the email. So make a column called Opener, and insert @opener where the first line goes. It can't fill in the subject line, and it adds an unsubscribe link at the bottom on its own.
 
-**Your CRM.** The advantage here is the last row of the "look for" table: it knows what people told you. [Omniscient](/product/outreach/) is our product. You describe who you want to reach, Otto drafts the emails, and you read them before the first one leaves. For people you've already talked to, Otto writes from [the history on their record](/product/email-sync/), which beats any review.
+**Your CRM.** The advantage here is the last row of the "look for" table: it knows what people told you. [Omniscient](/product/outreach/) is our product. You describe who you want to reach, and Otto writes the emails. For people you've already talked to, Otto writes from [the history on their record](/product/email-sync/), which beats any review.
 
 ![Otto in Omniscient writing a reply that uses the customer's own request: pricing for more seats and an answer about single sign-on](/assets/blog/product/otto-email-draft.webp "The best material is what they've already told you")
 

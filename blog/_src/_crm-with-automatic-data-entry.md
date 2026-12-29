@@ -321,7 +321,7 @@ Carla gets a clear summary. Your CRM gets the amount, the date, the next step an
 
 Start with where your information gets lost. If it's the people, choose Attio. If it's visits and you want them recorded, choose Clarify. If you already pay for HubSpot, turn on contact creation and the notetaker before you buy anything.
 
-If it's what customers said, and the deal that didn't get updated afterwards, we'd choose [Omniscient](/). You talk to the customer. It writes down what they said, shows you what should change, and you say yes.
+If it's what customers said, and the deal that didn't get updated afterwards, we'd choose [Omniscient](/). You talk to the customer. It writes down what they said and shows you what should change.
 
 ```faq
 Q: What is a CRM with automatic data entry?

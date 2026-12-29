@@ -3,11 +3,53 @@
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
-    {"id": "projects", "claim": "Projects hold instructions for every chat, work on free accounts, up to five", "status": "supported", "evidence": "https://support.claude.com/en/articles/9517075-what-are-projects"},
-    {"id": "prompting", "claim": "Show the prompt to a colleague with little context; three to five examples give the best results", "status": "supported", "evidence": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices.md"},
-    {"id": "training", "claim": "No training on your data by default on Team and Enterprise plans", "status": "supported", "evidence": "https://claude.com/solutions/sales"},
-    {"id": "mail", "claim": "Claude can work with a connected mailbox and asks for approval of each action by default", "status": "supported", "evidence": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors.md"},
-    {"id": "omniscient", "claim": "MCP for Claude; emails and meetings on the record; meeting briefs; follow-up drafts; own skills picked with a slash", "status": "supported", "evidence": "https://tryomniscient.com/product/mcp/, https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/product/skills/"},
-    {"id": "example", "claim": "A nine-person EV charger installer with two sellers, buildings of 60 to 300 apartments, Maple Court with a board on the 14th, 8 chargers and 12 later, 9 days quiet, 80%, word limits of 60 and 80, 10 messages, six months", "status": "example", "evidence": "Sample business and limits inside the prompts"}
+    {
+      "id": "projects",
+      "claim": "Projects hold instructions for every chat, work on free accounts, up to five",
+      "status": "supported",
+      "evidence": "https://support.claude.com/en/articles/9517075-what-are-projects"
+    },
+    {
+      "id": "prompting",
+      "claim": "Show the prompt to a colleague with little context; three to five examples give the best results",
+      "status": "supported",
+      "evidence": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices.md"
+    },
+    {
+      "id": "training",
+      "claim": "No training on your data by default on Team and Enterprise plans",
+      "status": "supported",
+      "evidence": "https://claude.com/solutions/sales"
+    },
+    {
+      "id": "mail",
+      "claim": "Claude can work with a connected mailbox and asks for approval of each action by default",
+      "status": "supported",
+      "evidence": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors.md"
+    },
+    {
+      "id": "omniscient",
+      "claim": "MCP for Claude; emails and meetings on the record; meeting briefs; follow-up drafts; own skills picked with a slash",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/mcp/, https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/product/skills/"
+    },
+    {
+      "id": "example",
+      "claim": "A nine-person EV charger installer with two sellers, buildings of 60 to 300 apartments, Maple Court with a board on the 14th, 8 chargers and 12 later, 9 days quiet, 80%, word limits of 60 and 80, 10 messages, six months",
+      "status": "example",
+      "evidence": "Sample business and limits inside the prompts"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    }
   ]
 }

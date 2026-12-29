@@ -1,7 +1,55 @@
-{"evidence_scope":"HubSpot data quality and merge help, Pipedrive and Attio merge help, Attio delete help, tryomniscient.com/product/clean-data and /product/meetings","checked":"2026-12-27","prices":false,"claims":[
-{"id":"hs","claim":"Data quality page shows duplicates, formatting issues, empty and unused properties, weekly digest email","status":"supported","evidence":"https://knowledge.hubspot.com/data-management/use-data-quality-tools"},
-{"id":"merge","claim":"HubSpot, Pipedrive and Attio have merge screens and flag some pairs; merges can't be undone in HubSpot and Pipedrive","status":"supported","evidence":"https://knowledge.hubspot.com/records/merge-records and https://support.pipedrive.com/en/article/merge-duplicates and https://attio.com/help/reference/managing-your-data/records/merge-and-delete-records"},
-{"id":"omni","claim":"Matches by email and website, fills company details with source, field history, undo merges, emails and meetings on the right record, suggestions with quotes","status":"supported","evidence":"https://tryomniscient.com/product/clean-data/ and https://tryomniscient.com/product/meetings/"},
-{"id":"math-deals","claim":"212 - 71 = 141 open deals; $2.1 million - $830,000 = $1.27 million, 40% less","status":"math","evidence":"830 / 2100 = 39.5%"},
-{"id":"math-contacts","claim":"3,140 - 640 = 2,500; - 290 = 2,210; - 355 = 1,855; 1,285 removed; 38 fields - 5 = 33","status":"math","evidence":"Subtraction"},
-{"id":"example","claim":"An elevator service company, 88 overdue deals, close date of March 31, 30 seconds a deal, 15 minutes a week, fewer than 10 contacts without a company","status":"example","evidence":"Sample situation and rules of thumb"}]}
+{
+  "evidence_scope": "HubSpot data quality and merge help, Pipedrive and Attio merge help, Attio delete help, tryomniscient.com/product/clean-data and /product/meetings",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "hs",
+      "claim": "Data quality page shows duplicates, formatting issues, empty and unused properties, weekly digest email",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/data-management/use-data-quality-tools"
+    },
+    {
+      "id": "merge",
+      "claim": "HubSpot, Pipedrive and Attio have merge screens and flag some pairs; merges can't be undone in HubSpot and Pipedrive",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/records/merge-records and https://support.pipedrive.com/en/article/merge-duplicates and https://attio.com/help/reference/managing-your-data/records/merge-and-delete-records"
+    },
+    {
+      "id": "omni",
+      "claim": "Matches by email and website, fills company details with source, field history, undo merges, emails and meetings on the right record, suggestions with quotes",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/clean-data/ and https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "math-deals",
+      "claim": "212 - 71 = 141 open deals; $2.1 million - $830,000 = $1.27 million, 40% less",
+      "status": "math",
+      "evidence": "830 / 2100 = 39.5%"
+    },
+    {
+      "id": "math-contacts",
+      "claim": "3,140 - 640 = 2,500; - 290 = 2,210; - 355 = 1,855; 1,285 removed; 38 fields - 5 = 33",
+      "status": "math",
+      "evidence": "Subtraction"
+    },
+    {
+      "id": "example",
+      "claim": "An elevator service company, 88 overdue deals, close date of March 31, 30 seconds a deal, 15 minutes a week, fewer than 10 contacts without a company",
+      "status": "example",
+      "evidence": "Sample situation and rules of thumb"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    }
+  ]
+}

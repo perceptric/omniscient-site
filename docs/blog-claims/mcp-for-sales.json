@@ -3,20 +3,107 @@
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
-    {"id": "usb", "claim": "MCP is an open standard; USB-C comparison; Claude and ChatGPT support it", "status": "supported", "evidence": "https://modelcontextprotocol.io/docs/getting-started/intro"},
-    {"id": "origin", "claim": "Introduced by Anthropic in November 2024 (post dated Nov 25, 2024)", "status": "supported", "evidence": "https://www.anthropic.com/news/model-context-protocol"},
-    {"id": "foundation", "claim": "Donated to the Agentic AI Foundation under the Linux Foundation, co-founded by Anthropic, Block and OpenAI; adopted by ChatGPT, Gemini and Microsoft Copilot", "status": "supported", "evidence": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"},
-    {"id": "gong", "claim": "Gong: ask_account, ask_deal, generate_brief", "status": "supported", "evidence": "https://claude.com/marketplace/plugins/gong"},
-    {"id": "gmail", "claim": "Gmail: search, draft, reply, send, forward, trash", "status": "supported", "evidence": "https://claude.com/marketplace/plugins/gmail"},
-    {"id": "notes", "claim": "Fireflies and Granola search transcripts and pull quotes", "status": "supported", "evidence": "https://claude.com/marketplace/plugins/fireflies and https://claude.com/marketplace/plugins/granola"},
-    {"id": "data", "claim": "Apollo, Clay, ZoomInfo and Lusha find people and companies with work emails; Apollo creates sequences for review; lookups use credits", "status": "supported", "evidence": "https://claude.com/marketplace/plugins/apollo-connector, https://claude.com/marketplace/plugins/clay, https://claude.com/marketplace/plugins/zoominfo-connector, https://claude.com/marketplace/plugins/lusha-connector"},
-    {"id": "others", "claim": "Outreach searches sequences; Calendly shares times, books and reschedules; Slack searches and posts; Docusign gets envelopes and sends reminders", "status": "supported", "evidence": "https://claude.com/marketplace/plugins/outreach, https://claude.com/marketplace/plugins/calendly, https://claude.com/marketplace/plugins/slack-connector, https://claude.com/marketplace/plugins/docusign"},
-    {"id": "crms", "claim": "HubSpot, Salesforce, Attio, Pipedrive and Close are in Claude's directory", "status": "supported", "evidence": "docs/blog-claims/connect-claude-to-crm.json and https://claude.com/marketplace/plugins/salesforce-connector"},
-    {"id": "linkedin", "claim": "No LinkedIn listing at claude.com/connectors/linkedin (404) on December 27, 2026", "status": "supported", "evidence": "https://claude.com/marketplace/plugins/linkedin"},
-    {"id": "admin", "claim": "On Team and Enterprise plans an owner enables a connector first; each person signs in; the connection has that person's permissions", "status": "supported", "evidence": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"},
-    {"id": "hubspot", "claim": "HubSpot's connector covers marketing emails and reports", "status": "supported", "evidence": "https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude"},
-    {"id": "omniscient", "claim": "Five tools, every plan, read only or read and write; Otto answers questions and prepares briefs", "status": "supported", "evidence": "https://tryomniscient.com/product/mcp/ and https://tryomniscient.com/product/meetings/"},
-    {"id": "saving", "claim": "4 calls x 12 minutes = 48; 4 x 3 = 12; 36 minutes saved a day; 5 x 36 = 180 minutes, 3 hours", "status": "math", "evidence": "4 x 12 = 48, 4 x 3 = 12, 48 - 12 = 36, 36 x 5 = 180"},
-    {"id": "example", "claim": "Nadia at a translation agency, nine countries, eleven minutes, two weeks, the 20th, nine days", "status": "example", "evidence": "Sample seller"}
+    {
+      "id": "usb",
+      "claim": "MCP is an open standard; USB-C comparison; Claude and ChatGPT support it",
+      "status": "supported",
+      "evidence": "https://modelcontextprotocol.io/docs/getting-started/intro"
+    },
+    {
+      "id": "origin",
+      "claim": "Introduced by Anthropic in November 2024 (post dated Nov 25, 2024)",
+      "status": "supported",
+      "evidence": "https://www.anthropic.com/news/model-context-protocol"
+    },
+    {
+      "id": "foundation",
+      "claim": "Donated to the Agentic AI Foundation under the Linux Foundation, co-founded by Anthropic, Block and OpenAI; adopted by ChatGPT, Gemini and Microsoft Copilot",
+      "status": "supported",
+      "evidence": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    },
+    {
+      "id": "gong",
+      "claim": "Gong: ask_account, ask_deal, generate_brief",
+      "status": "supported",
+      "evidence": "https://claude.com/marketplace/plugins/gong"
+    },
+    {
+      "id": "gmail",
+      "claim": "Gmail: search, draft, reply, send, forward, trash",
+      "status": "supported",
+      "evidence": "https://claude.com/marketplace/plugins/gmail"
+    },
+    {
+      "id": "notes",
+      "claim": "Fireflies and Granola search transcripts and pull quotes",
+      "status": "supported",
+      "evidence": "https://claude.com/marketplace/plugins/fireflies and https://claude.com/marketplace/plugins/granola"
+    },
+    {
+      "id": "data",
+      "claim": "Apollo, Clay, ZoomInfo and Lusha find people and companies with work emails; Apollo creates sequences for review; lookups use credits",
+      "status": "supported",
+      "evidence": "https://claude.com/marketplace/plugins/apollo-connector, https://claude.com/marketplace/plugins/clay, https://claude.com/marketplace/plugins/zoominfo-connector, https://claude.com/marketplace/plugins/lusha-connector"
+    },
+    {
+      "id": "others",
+      "claim": "Outreach searches sequences; Calendly shares times, books and reschedules; Slack searches and posts; Docusign gets envelopes and sends reminders",
+      "status": "supported",
+      "evidence": "https://claude.com/marketplace/plugins/outreach, https://claude.com/marketplace/plugins/calendly, https://claude.com/marketplace/plugins/slack-connector, https://claude.com/marketplace/plugins/docusign"
+    },
+    {
+      "id": "crms",
+      "claim": "HubSpot, Salesforce, Attio, Pipedrive and Close are in Claude's directory",
+      "status": "supported",
+      "evidence": "docs/blog-claims/connect-claude-to-crm.json and https://claude.com/marketplace/plugins/salesforce-connector"
+    },
+    {
+      "id": "linkedin",
+      "claim": "No LinkedIn listing at claude.com/connectors/linkedin (404) on December 27, 2026",
+      "status": "supported",
+      "evidence": "https://claude.com/marketplace/plugins/linkedin"
+    },
+    {
+      "id": "admin",
+      "claim": "On Team and Enterprise plans an owner enables a connector first; each person signs in; the connection has that person's permissions",
+      "status": "supported",
+      "evidence": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"
+    },
+    {
+      "id": "hubspot",
+      "claim": "HubSpot's connector covers marketing emails and reports",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Five tools, every plan, read only or read and write; Otto answers questions and prepares briefs",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/mcp/ and https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "saving",
+      "claim": "4 calls x 12 minutes = 48; 4 x 3 = 12; 36 minutes saved a day; 5 x 36 = 180 minutes, 3 hours",
+      "status": "math",
+      "evidence": "4 x 12 = 48, 4 x 3 = 12, 48 - 12 = 36, 36 x 5 = 180"
+    },
+    {
+      "id": "example",
+      "claim": "Nadia at a translation agency, nine countries, eleven minutes, two weeks, the 20th, nine days",
+      "status": "example",
+      "evidence": "Sample seller"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    }
   ]
 }

@@ -47,11 +47,35 @@ Here you can ask in plain words: "Who opened twice this week and didn't reply?" 
 
 ### 3. Omniscient
 
-[Omniscient](/) starts a step earlier. It finds the clinics, explains why each fits, writes the first email and sends it when you agree. A reply lands on the same record, next to the reason you wrote. There's no second tool to sync, so inbox number six doesn't exist.
+[Omniscient](/) starts a step earlier. It finds the clinics, explains why each fits, writes the first email and sends it. A reply lands on the same record, next to the reason you wrote. There's no second tool to sync, so inbox number six doesn't exist.
 
 ![Otto drafting a personal reply to a prospect](/assets/blog/product/otto-email-draft.webp "The answer to 'send me more', ready before lunch")
 
 A specialist like lemlist reaches people on several channels and from many senders. If you send tens of thousands a month, keep one.
+
+You can feed it from LinkedIn, too. The Chrome extension saves someone, looks up their work email, and adds them to a workflow in a couple of clicks.
+
+![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "From a profile to your first email")
+
+Here are Omniscient's main features:
+
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
+- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **Custom objects and fields:** track whatever your business needs, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Website visitors:** see which companies are looking at your site, on Pro
 
 **Price:** [$39 a seat](/pricing/) on Email, with 750 verified contacts a month. LinkedIn messages in the same workflow start on Multichannel, at $79.
 

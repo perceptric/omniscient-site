@@ -121,7 +121,7 @@ Number three tells you the most about a company. A good one answers in a sentenc
 
 ## Where Omniscient fits
 
-[Omniscient](/) is in the third group. Emails, calls and meetings go on the right customer by themselves, it suggests updates to your deals for you to approve, and you can [ask it questions](/product/ask-ai/) like Wednesday's one about the school and see the quote. It also finds new customers and sends the follow-ups.
+[Omniscient](/) is in the third group. Emails, calls and meetings go on the right customer by themselves, it suggests updates to your deals, and you can [ask it questions](/product/ask-ai/) like Wednesday's one about the school and see the quote. It also finds new customers and sends the follow-ups.
 
 It's a good match if typing and forgetting are high on your list. If you need a complicated setup across several departments with their own administrator, one of the big platforms will suit you better. Test it the same way as the others. Thursday included.
 

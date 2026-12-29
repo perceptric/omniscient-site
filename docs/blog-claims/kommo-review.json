@@ -1,84 +1,96 @@
 {
- "evidence_scope": "Kommo's pricing, product, refund, WhatsApp cost and AI pages; tryomniscient.com",
- "checked": "2026-12-27",
- "claims": [
-  {
-   "id": "prices",
-   "claim": "Base $25, Advanced $35, Pro $45 per user a month; billed $150, $210, $270 per user for 6 months; monthly payment not available; Enterprise custom with SSO",
-   "status": "supported",
-   "evidence": "https://www.kommo.com/buy/tariff/"
-  },
-  {
-   "id": "limits",
-   "claim": "Active leads 2,500 / 5,000 / 10,000 per user; AI credits 750 / 1,250 / 2,250, no rollover; 1, 3 or unlimited WhatsApp numbers; up to 3 or up to 50 AI agents; bots, broadcasting and automation from Advanced; booking page on Pro; same plan for every user; 10 free calendar profiles",
-   "status": "supported",
-   "evidence": "https://www.kommo.com/buy/tariff/"
-  },
-  {
-   "id": "trial",
-   "claim": "Free trial of 14 days, no card",
-   "status": "supported",
-   "evidence": "https://www.kommo.com/buy/tariff/"
-  },
-  {
-   "id": "refund",
-   "claim": "Fees non-refundable; access until the end of the cycle; case-by-case exceptions",
-   "status": "supported",
-   "evidence": "https://www.kommo.com/refund-policy/"
-  },
-  {
-   "id": "inbox",
-   "claim": "WhatsApp, Instagram, Telegram and more in one inbox, assign conversations",
-   "status": "supported",
-   "evidence": "https://www.kommo.com/unified-inbox/"
-  },
-  {
-   "id": "whatsapp",
-   "claim": "One or several numbers, numbers matched to pipelines, private team chat before replying, templates",
-   "status": "supported",
-   "evidence": "https://www.kommo.com/whatsapp/"
-  },
-  {
-   "id": "salesbot",
-   "claim": "Bots collect client info and move clients through the pipeline",
-   "status": "supported",
-   "evidence": "https://www.kommo.com/salesbot/"
-  },
-  {
-   "id": "agent",
-   "claim": "AI agents reply, book appointments, handle voice",
-   "status": "supported",
-   "evidence": "https://www.kommo.com/ai/ai-agent/"
-  },
-  {
-   "id": "meta",
-   "claim": "First 1,000 service messages a month per number free; template and service messages charged by type and country; opt-in needed",
-   "status": "supported",
-   "evidence": "https://www.kommo.com/whatsapp-pricing-calculator/"
-  },
-  {
-   "id": "omniscient",
-   "claim": "Basic $39 a seat a month billed yearly; 5 x $39 = $195; one WhatsApp Business number; no Instagram or TikTok messages",
-   "status": "supported",
-   "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/whatsapp/"
-  },
-  {
-   "id": "math",
-   "claim": "5 x $150 = $750; 5 x $210 = $1,050; 5 x $270 = $1,350; $1,050 / 6 = $175; 5 x $25 = $125; 5 x $35 = $175",
-   "status": "math",
-   "evidence": "Arithmetic"
-  },
-  {
-   "id": "example",
-   "claim": "Driving school with two branches, five office users, sixty chats a week, ten lessons, 9:40 message, day 12, four numbers, ten chats a week",
-   "status": "example",
-   "evidence": "Sample business"
-  },
-  {
-   "id": "omniscient-new-sums",
-   "claim": "Omniscient sums on the new plans: 5 x $139 = $695",
-   "status": "math",
-   "evidence": "5 x $139 = $695. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
-  }
- ]
+  "evidence_scope": "Kommo's pricing, product, refund, WhatsApp cost and AI pages; tryomniscient.com",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "prices",
+      "claim": "Base $25, Advanced $35, Pro $45 per user a month; billed $150, $210, $270 per user for 6 months; monthly payment not available; Enterprise custom with SSO",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/buy/tariff/"
+    },
+    {
+      "id": "limits",
+      "claim": "Active leads 2,500 / 5,000 / 10,000 per user; AI credits 750 / 1,250 / 2,250, no rollover; 1, 3 or unlimited WhatsApp numbers; up to 3 or up to 50 AI agents; bots, broadcasting and automation from Advanced; booking page on Pro; same plan for every user; 10 free calendar profiles",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/buy/tariff/"
+    },
+    {
+      "id": "trial",
+      "claim": "Free trial of 14 days, no card",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/buy/tariff/"
+    },
+    {
+      "id": "refund",
+      "claim": "Fees non-refundable; access until the end of the cycle; case-by-case exceptions",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/refund-policy/"
+    },
+    {
+      "id": "inbox",
+      "claim": "WhatsApp, Instagram, Telegram and more in one inbox, assign conversations",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/unified-inbox/"
+    },
+    {
+      "id": "whatsapp",
+      "claim": "One or several numbers, numbers matched to pipelines, private team chat before replying, templates",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/whatsapp/"
+    },
+    {
+      "id": "salesbot",
+      "claim": "Bots collect client info and move clients through the pipeline",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/salesbot/"
+    },
+    {
+      "id": "agent",
+      "claim": "AI agents reply, book appointments, handle voice",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/ai/ai-agent/"
+    },
+    {
+      "id": "meta",
+      "claim": "First 1,000 service messages a month per number free; template and service messages charged by type and country; opt-in needed",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/whatsapp-pricing-calculator/"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Basic $39 a seat a month billed yearly; 5 x $39 = $195; one WhatsApp Business number; no Instagram or TikTok messages",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/whatsapp/"
+    },
+    {
+      "id": "math",
+      "claim": "5 x $150 = $750; 5 x $210 = $1,050; 5 x $270 = $1,350; $1,050 / 6 = $175; 5 x $25 = $125; 5 x $35 = $175",
+      "status": "math",
+      "evidence": "Arithmetic"
+    },
+    {
+      "id": "example",
+      "claim": "Driving school with two branches, five office users, sixty chats a week, ten lessons, 9:40 message, day 12, four numbers, ten chats a week",
+      "status": "example",
+      "evidence": "Sample business"
+    },
+    {
+      "id": "omniscient-new-sums",
+      "claim": "Omniscient sums on the new plans: 5 x $139 = $695",
+      "status": "math",
+      "evidence": "5 x $139 = $695. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    }
+  ]
 }

@@ -3,19 +3,101 @@
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
-    {"id": "key", "claim": "API keys on all plans, admins only, Workspace settings, Developers, New access token, name, scopes; keys don't expire", "status": "supported", "evidence": "https://attio.com/help/apps/other-apps/generating-an-api-key"},
-    {"id": "rate", "claim": "100 reads and 25 writes a second; 429 with Retry-After; score-based limits on list endpoints", "status": "supported", "evidence": "https://docs.attio.com/rest-api/guides/rate-limiting"},
-    {"id": "upsert", "claim": "PUT /v2/objects/{object}/records with matching_attribute updates or creates; multiselect_values=add; scopes record_permission read-write and object_configuration read", "status": "supported", "evidence": "https://docs.attio.com/rest-api/endpoint-reference/records/upsert-a-record"},
-    {"id": "name", "claim": "A name sent as a string must be Last, First; without a comma it is all taken as the first name", "status": "supported", "evidence": "https://docs.attio.com/docs/attribute-types/attribute-types-personal-name"},
-    {"id": "self", "claim": "GET /v2/self returns the workspace and the token's scopes", "status": "supported", "evidence": "https://docs.attio.com/rest-api/endpoint-reference/meta/identify"},
-    {"id": "link", "claim": "Link a record by matching attribute such as a domain", "status": "supported", "evidence": "https://docs.attio.com/rest-api/guides/linking-referenced-records"},
-    {"id": "deals", "claim": "Deals object is off by default, activated by an admin, has no unique attribute; Attio suggests an ID from your own system", "status": "supported", "evidence": "https://docs.attio.com/docs/standard-objects/standard-objects-deals"},
-    {"id": "enrich", "claim": "Enriched company values can't be overridden through the API", "status": "supported", "evidence": "https://docs.attio.com/docs/standard-objects/standard-objects-companies"},
-    {"id": "webhooks", "claim": "Webhooks in settings or API; https only; 5-second timeout; up to 10 retries over about 3 days; Idempotency-Key; Attio-Signature; filters through the API", "status": "supported", "evidence": "https://docs.attio.com/rest-api/guides/webhooks"},
-    {"id": "sql", "claim": "SQL through the API on Ultra; API, webhooks, MCP and App SDK on the pricing table", "status": "supported", "evidence": "https://attio.com/pricing"},
-    {"id": "oauth", "claim": "API key for one workspace, OAuth for apps used by many", "status": "supported", "evidence": "https://docs.attio.com/rest-api/guides/authentication"},
-    {"id": "sum", "claim": "25 writes a second is 90,000 an hour", "status": "math", "evidence": "25 x 3,600 = 90,000"},
-    {"id": "omniscient", "claim": "API for companies, people, deals, notes and custom records, list, get, create, update, plus webhooks", "status": "supported", "evidence": "https://tryomniscient.com/developers/"},
-    {"id": "example", "claim": "A company renting work pods to hotels, Hotel Marlin, 400 duplicates, 40,000 records, four minutes a form", "status": "example", "evidence": "Sample business"}
+    {
+      "id": "key",
+      "claim": "API keys on all plans, admins only, Workspace settings, Developers, New access token, name, scopes; keys don't expire",
+      "status": "supported",
+      "evidence": "https://attio.com/help/apps/other-apps/generating-an-api-key"
+    },
+    {
+      "id": "rate",
+      "claim": "100 reads and 25 writes a second; 429 with Retry-After; score-based limits on list endpoints",
+      "status": "supported",
+      "evidence": "https://docs.attio.com/rest-api/guides/rate-limiting"
+    },
+    {
+      "id": "upsert",
+      "claim": "PUT /v2/objects/{object}/records with matching_attribute updates or creates; multiselect_values=add; scopes record_permission read-write and object_configuration read",
+      "status": "supported",
+      "evidence": "https://docs.attio.com/rest-api/endpoint-reference/records/upsert-a-record"
+    },
+    {
+      "id": "name",
+      "claim": "A name sent as a string must be Last, First; without a comma it is all taken as the first name",
+      "status": "supported",
+      "evidence": "https://docs.attio.com/docs/attribute-types/attribute-types-personal-name"
+    },
+    {
+      "id": "self",
+      "claim": "GET /v2/self returns the workspace and the token's scopes",
+      "status": "supported",
+      "evidence": "https://docs.attio.com/rest-api/endpoint-reference/meta/identify"
+    },
+    {
+      "id": "link",
+      "claim": "Link a record by matching attribute such as a domain",
+      "status": "supported",
+      "evidence": "https://docs.attio.com/rest-api/guides/linking-referenced-records"
+    },
+    {
+      "id": "deals",
+      "claim": "Deals object is off by default, activated by an admin, has no unique attribute; Attio suggests an ID from your own system",
+      "status": "supported",
+      "evidence": "https://docs.attio.com/docs/standard-objects/standard-objects-deals"
+    },
+    {
+      "id": "enrich",
+      "claim": "Enriched company values can't be overridden through the API",
+      "status": "supported",
+      "evidence": "https://docs.attio.com/docs/standard-objects/standard-objects-companies"
+    },
+    {
+      "id": "webhooks",
+      "claim": "Webhooks in settings or API; https only; 5-second timeout; up to 10 retries over about 3 days; Idempotency-Key; Attio-Signature; filters through the API",
+      "status": "supported",
+      "evidence": "https://docs.attio.com/rest-api/guides/webhooks"
+    },
+    {
+      "id": "sql",
+      "claim": "SQL through the API on Ultra; API, webhooks, MCP and App SDK on the pricing table",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "oauth",
+      "claim": "API key for one workspace, OAuth for apps used by many",
+      "status": "supported",
+      "evidence": "https://docs.attio.com/rest-api/guides/authentication"
+    },
+    {
+      "id": "sum",
+      "claim": "25 writes a second is 90,000 an hour",
+      "status": "math",
+      "evidence": "25 x 3,600 = 90,000"
+    },
+    {
+      "id": "omniscient",
+      "claim": "API for companies, people, deals, notes and custom records, list, get, create, update, plus webhooks",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/developers/"
+    },
+    {
+      "id": "example",
+      "claim": "A company renting work pods to hotels, Hotel Marlin, 400 duplicates, 40,000 records, four minutes a form",
+      "status": "example",
+      "evidence": "Sample business"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    }
   ]
 }

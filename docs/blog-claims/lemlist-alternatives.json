@@ -1,120 +1,132 @@
 {
- "evidence_scope": "Pricing and feature pages of lemlist and the eight tools, LinkedIn help",
- "checked": "2026-12-27",
- "claims": [
-  {
-   "id": "lemlist",
-   "claim": "Email $69 a month, unlimited users, 50,000 emails; Multichannel $109 a user monthly with LinkedIn, SMS, calls, voice messages; 650M+ leads; free trial of 14 days",
-   "status": "supported",
-   "evidence": "https://www.lemlist.com/pricing"
-  },
-  {
-   "id": "instantly",
-   "claim": "Growth $47, 5,000 emails, unlimited accounts and warmup; plan cards don't list LinkedIn",
-   "status": "supported",
-   "evidence": "https://instantly.ai/pricing"
-  },
-  {
-   "id": "instantly-li",
-   "claim": "Site mentions LinkedIn steps",
-   "status": "supported",
-   "evidence": "https://instantly.ai/outreach"
-  },
-  {
-   "id": "mailshake",
-   "claim": "Starter $29 for one user; Sales Engagement $99 with ten addresses, five phone numbers, power dialer; no free trial",
-   "status": "supported",
-   "evidence": "https://mailshake.com/pricing/"
-  },
-  {
-   "id": "mailshake-li",
-   "claim": "LinkedIn automation coming soon",
-   "status": "supported",
-   "evidence": "https://mailshake.com/linkedin-automation/"
-  },
-  {
-   "id": "salesforge",
-   "claim": "Pro $48 for 1 user; Growth $96 with unlimited users and LinkedIn senders",
-   "status": "supported",
-   "evidence": "https://www.salesforge.ai/pricing"
-  },
-  {
-   "id": "salesforge-li",
-   "claim": "LinkedIn and email in one sequence with conditions; pauses on reply; one inbox",
-   "status": "supported",
-   "evidence": "https://www.salesforge.ai/linkedin-automation"
-  },
-  {
-   "id": "nethunt",
-   "claim": "Business $60 a user monthly: sequences combining email and Professional Network messages; in Gmail; VoIP integrations",
-   "status": "supported",
-   "evidence": "https://nethunt.com/pricing"
-  },
-  {
-   "id": "apollo",
-   "claim": "$0 free plan; Basic $49 a seat billed yearly; 240M contacts; credits expire",
-   "status": "supported",
-   "evidence": "https://www.apollo.io/pricing"
-  },
-  {
-   "id": "apollo-seq",
-   "claim": "Call steps and dialer; networking steps",
-   "status": "supported",
-   "evidence": "https://www.apollo.io/product/sales-engagement"
-  },
-  {
-   "id": "close",
-   "claim": "Growth $109 a user monthly, workflows and Power Dialer from Growth",
-   "status": "supported",
-   "evidence": "https://www.close.com/pricing"
-  },
-  {
-   "id": "linkedin",
-   "claim": "Third-party tools that automate activity aren't permitted; accounts may be restricted",
-   "status": "supported",
-   "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
-  },
-  {
-   "id": "hubspot",
-   "claim": "Sequences: up to ten emails, call and LinkedIn tasks, stop on reply or meeting",
-   "status": "supported",
-   "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
-  },
-  {
-   "id": "hubspot-price",
-   "claim": "Sales Hub Professional $100 a seat a month plus $1,500 onboarding",
-   "status": "supported",
-   "evidence": "docs/blog-prices.md (hubspot.com/pricing/sales)"
-  },
-  {
-   "id": "omniscient",
-   "claim": "Basic $47 monthly or $39 yearly a seat; leads $0.04; LinkedIn steps by hand; no dialer; 14 days free",
-   "status": "supported",
-   "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/outreach/"
-  },
-  {
-   "id": "math",
-   "claim": "2 x $109 = $218; 2 x $49 = $98; 2 x $60 = $120; 2 x $47 = $94, 150 x $0.04 = $6, total $100; 2 x $100 = $200; $218 - $69 = $149; $69 - $47 = $22; 150 x 3 = 450 emails",
-   "status": "math",
-   "evidence": "Arithmetic"
-  },
-  {
-   "id": "example",
-   "claim": "Dental chair seller, two reps, 150 clinics, 5,000 people, two weeks, eleven of twelve clinics, ten years of contacts",
-   "status": "example",
-   "evidence": "Sample workload"
-  },
-  {
-   "id": "omniscient-new-plans",
-   "claim": "Omniscient plans: 750: verified contacts a seat each month on Email",
-   "status": "supported",
-   "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
-  },
-  {
-   "id": "omniscient-new-sums",
-   "claim": "Omniscient sums on the new plans: 2 x $95 = $190",
-   "status": "math",
-   "evidence": "2 x $95 = $190. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
-  }
- ]
+  "evidence_scope": "Pricing and feature pages of lemlist and the eight tools, LinkedIn help",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "lemlist",
+      "claim": "Email $69 a month, unlimited users, 50,000 emails; Multichannel $109 a user monthly with LinkedIn, SMS, calls, voice messages; 650M+ leads; free trial of 14 days",
+      "status": "supported",
+      "evidence": "https://www.lemlist.com/pricing"
+    },
+    {
+      "id": "instantly",
+      "claim": "Growth $47, 5,000 emails, unlimited accounts and warmup; plan cards don't list LinkedIn",
+      "status": "supported",
+      "evidence": "https://instantly.ai/pricing"
+    },
+    {
+      "id": "instantly-li",
+      "claim": "Site mentions LinkedIn steps",
+      "status": "supported",
+      "evidence": "https://instantly.ai/outreach"
+    },
+    {
+      "id": "mailshake",
+      "claim": "Starter $29 for one user; Sales Engagement $99 with ten addresses, five phone numbers, power dialer; no free trial",
+      "status": "supported",
+      "evidence": "https://mailshake.com/pricing/"
+    },
+    {
+      "id": "mailshake-li",
+      "claim": "LinkedIn automation coming soon",
+      "status": "supported",
+      "evidence": "https://mailshake.com/linkedin-automation/"
+    },
+    {
+      "id": "salesforge",
+      "claim": "Pro $48 for 1 user; Growth $96 with unlimited users and LinkedIn senders",
+      "status": "supported",
+      "evidence": "https://www.salesforge.ai/pricing"
+    },
+    {
+      "id": "salesforge-li",
+      "claim": "LinkedIn and email in one sequence with conditions; pauses on reply; one inbox",
+      "status": "supported",
+      "evidence": "https://www.salesforge.ai/linkedin-automation"
+    },
+    {
+      "id": "nethunt",
+      "claim": "Business $60 a user monthly: sequences combining email and Professional Network messages; in Gmail; VoIP integrations",
+      "status": "supported",
+      "evidence": "https://nethunt.com/pricing"
+    },
+    {
+      "id": "apollo",
+      "claim": "$0 free plan; Basic $49 a seat billed yearly; 240M contacts; credits expire",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing"
+    },
+    {
+      "id": "apollo-seq",
+      "claim": "Call steps and dialer; networking steps",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/product/sales-engagement"
+    },
+    {
+      "id": "close",
+      "claim": "Growth $109 a user monthly, workflows and Power Dialer from Growth",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "linkedin",
+      "claim": "Third-party tools that automate activity aren't permitted; accounts may be restricted",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Sequences: up to ten emails, call and LinkedIn tasks, stop on reply or meeting",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "hubspot-price",
+      "claim": "Sales Hub Professional $100 a seat a month plus $1,500 onboarding",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md (hubspot.com/pricing/sales)"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Basic $47 monthly or $39 yearly a seat; leads $0.04; LinkedIn steps by hand; no dialer; 14 days free",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/outreach/"
+    },
+    {
+      "id": "math",
+      "claim": "2 x $109 = $218; 2 x $49 = $98; 2 x $60 = $120; 2 x $47 = $94, 150 x $0.04 = $6, total $100; 2 x $100 = $200; $218 - $69 = $149; $69 - $47 = $22; 150 x 3 = 450 emails",
+      "status": "math",
+      "evidence": "Arithmetic"
+    },
+    {
+      "id": "example",
+      "claim": "Dental chair seller, two reps, 150 clinics, 5,000 people, two weeks, eleven of twelve clinics, ten years of contacts",
+      "status": "example",
+      "evidence": "Sample workload"
+    },
+    {
+      "id": "omniscient-new-plans",
+      "claim": "Omniscient plans: 750: verified contacts a seat each month on Email",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
+    },
+    {
+      "id": "omniscient-new-sums",
+      "claim": "Omniscient sums on the new plans: 2 x $95 = $190",
+      "status": "math",
+      "evidence": "2 x $95 = $190. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    }
+  ]
 }

@@ -1,5 +1,43 @@
-{"evidence_scope":"Salesforce's own BANT article for the definition and decade; tryomniscient.com/product/ask-ai and /product/meetings","checked":"2026-12-27","prices":false,"claims":[
-{"id":"definition","claim":"BANT is budget, authority, need, timeline; first developed in the 1950s","status":"supported","evidence":"https://www.salesforce.com/blog/sales/what-is-bant-lead-generation/"},
-{"id":"omni","claim":"Otto answers from calls and emails with the sentence behind each fact and says when it doesn't know","status":"supported","evidence":"https://tryomniscient.com/product/ask-ai/"},
-{"id":"math","claim":"30 desks x $900 = $27,000; $40,000 - $27,000 = $13,000; $13,000 / 30 = $433 a chair","status":"math","evidence":"Arithmetic"},
-{"id":"example","claim":"An office furniture dealer and an accounting firm: keys April 15, eleven people (11) start May 3, a visit on March 9, a $40,000 limit (40000); a product at $20 a month","status":"example","evidence":"Sample call"}]}
+{
+  "evidence_scope": "Salesforce's own BANT article for the definition and decade; tryomniscient.com/product/ask-ai and /product/meetings",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "definition",
+      "claim": "BANT is budget, authority, need, timeline; first developed in the 1950s",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/blog/sales/what-is-bant-lead-generation/"
+    },
+    {
+      "id": "omni",
+      "claim": "Otto answers from calls and emails with the sentence behind each fact and says when it doesn't know",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/"
+    },
+    {
+      "id": "math",
+      "claim": "30 desks x $900 = $27,000; $40,000 - $27,000 = $13,000; $13,000 / 30 = $433 a chair",
+      "status": "math",
+      "evidence": "Arithmetic"
+    },
+    {
+      "id": "example",
+      "claim": "An office furniture dealer and an accounting firm: keys April 15, eleven people (11) start May 3, a visit on March 9, a $40,000 limit (40000); a product at $20 a month",
+      "status": "example",
+      "evidence": "Sample call"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    }
+  ]
+}

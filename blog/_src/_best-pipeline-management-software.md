@@ -231,9 +231,33 @@ Streak draws the pipeline *inside* Gmail, above your emails. Every deal's a row,
 
 Here's the trouble with every tool above. The card moves when *you* move it. On Friday afternoon. From memory.
 
-Omniscient reads the emails and calls and suggests the move. "They asked for the price for 40 people. Move to Quoted?" You say yes. And each deal comes with a short reason: who's keen, who's nervous, and what they said, in their words. So when somebody asks about Harrison, you don't say "good, good". You say, "Nothing for seven weeks, their budget person left, I'm calling the new one at three."
+Omniscient reads the emails and calls and suggests the move. "They asked for the price for 40 people. Move to Quoted?" And each deal comes with a short reason: who's keen, who's nervous, and what they said, in their words. So when somebody asks about Harrison, you don't say "good, good". You say, "Nothing for seven weeks, their budget person left, I'm calling the new one at three."
 
 ![The pipeline board in Omniscient](/assets/blog/product/pipeline-board.webp "Each deal, with what's going on underneath")
+
+You can also change a deal from your browser. The Chrome extension shows it next to a LinkedIn profile, with the stage and amount ready to edit.
+
+![A deal being edited in the Omniscient side panel, next to a LinkedIn profile](/assets/blog/product/extension-edit-deal.webp "Change a deal without leaving the page")
+
+Here are Omniscient's main features:
+
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
+- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **Custom objects and fields:** track whatever your business needs, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Website visitors:** see which companies are looking at your site, on Pro
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-pipeline-management-software&start=crm

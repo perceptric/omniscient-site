@@ -1,5 +1,43 @@
-{"evidence_scope":"Nutshell's MEDDIC guide for the origin and the variants; tryomniscient.com/product/ask-ai","checked":"2026-12-27","prices":false,"claims":[
-{"id":"origin","claim":"MEDDIC created in the 1990s by Jack Napoli and Dick Dunkel at PTC; MEDDICC and MEDDPICC are later versions","status":"supported","evidence":"https://www.nutshell.com/blog/meddic-sales-methodology"},
-{"id":"omni","claim":"Otto answers questions about a deal from emails and calls with the source, and says when it doesn't know","status":"supported","evidence":"https://tryomniscient.com/product/ask-ai/"},
-{"id":"math","claim":"6 x $38,000 = $228,000 and $410,000 / $228,000 = 1.8 years, about 22 months; 5 x $38,000 = $190,000 and $410,000 / $190,000 = 2.16 years, about 26 months; 6 of 7 = 86%","status":"math","evidence":"Arithmetic"},
-{"id":"example","claim":"A warehouse robot seller and a car parts distributor with 60 people; a $50,000 approval limit; a meeting on Aug 4; a board on September 15; a deal called 90% done; a $3,000 sale","status":"example","evidence":"Sample deal"}]}
+{
+  "evidence_scope": "Nutshell's MEDDIC guide for the origin and the variants; tryomniscient.com/product/ask-ai",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "origin",
+      "claim": "MEDDIC created in the 1990s by Jack Napoli and Dick Dunkel at PTC; MEDDICC and MEDDPICC are later versions",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/blog/meddic-sales-methodology"
+    },
+    {
+      "id": "omni",
+      "claim": "Otto answers questions about a deal from emails and calls with the source, and says when it doesn't know",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/"
+    },
+    {
+      "id": "math",
+      "claim": "6 x $38,000 = $228,000 and $410,000 / $228,000 = 1.8 years, about 22 months; 5 x $38,000 = $190,000 and $410,000 / $190,000 = 2.16 years, about 26 months; 6 of 7 = 86%",
+      "status": "math",
+      "evidence": "Arithmetic"
+    },
+    {
+      "id": "example",
+      "claim": "A warehouse robot seller and a car parts distributor with 60 people; a $50,000 approval limit; a meeting on Aug 4; a board on September 15; a deal called 90% done; a $3,000 sale",
+      "status": "example",
+      "evidence": "Sample deal"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    }
+  ]
+}

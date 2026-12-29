@@ -2,14 +2,71 @@
   "evidence_scope": "Attio's help articles on reports and dashboards, and its pricing table; tryomniscient.com. The funnel is a worked example.",
   "checked": "2026-12-27",
   "claims": [
-    {"id": "types", "claim": "Five report types; Insight on all plans, Funnel on Plus and up, Historical values, Time in stage and Stage changed on Pro and up; live data; save to share; CSV of calculated values; no reports on notes or tasks; limited on emails, meetings, sequences; history can't all be migrated; deleted records leave reports", "status": "supported", "evidence": "https://attio.com/help/reference/managing-your-data/dashboard-and-reports/reports"},
-    {"id": "limits", "claim": "3 reports on Free, 15 on Plus, 100 on Pro, unlimited on Ultra; targets and trends from Pro; SQL on Ultra", "status": "supported", "evidence": "https://attio.com/pricing"},
-    {"id": "dash", "claim": "Reports, New dashboard; new dashboards start with no access for the workspace; access control isn't on Free; Share button", "status": "supported", "evidence": "https://attio.com/help/reference/managing-your-data/dashboard-and-reports/dashboards"},
-    {"id": "recipes", "claim": "Settings for deals in stage, funnel, time to close, stage changed and win rate; Lost stage workaround", "status": "supported", "evidence": "https://attio.com/help/reference/managing-your-data/dashboard-and-reports/build-a-sales-reporting-dashboard"},
-    {"id": "image", "claim": "Download as image", "status": "supported", "evidence": "https://attio.com/help/reference/managing-your-data/dashboard-and-reports/manage-reports"},
-    {"id": "weighted", "claim": "Weighted pipeline", "status": "supported", "evidence": "https://attio.com/platform/reporting"},
-    {"id": "math", "claim": "27 of 120 is 22.5%; 36 of 72 is half; 40 wins at 27 per 72 quotes is about 107 quotes, 36 a month over a quarter", "status": "math", "evidence": "40 x 72 / 27 = 106.7; 106.7 / 3 = 35.6"},
-    {"id": "omniscient", "claim": "Ask in a sentence, answers with sources; suggested updates approved by the user", "status": "supported", "evidence": "https://tryomniscient.com/product/ask-ai/"},
-    {"id": "example", "claim": "Safety courses for building firms, five sellers, 120 inquiries, 8 and 31 days in Quoted, quotes over 5,000, 20 deals, 3 or 40 incomplete deals", "status": "example", "evidence": "Sample business"}
+    {
+      "id": "types",
+      "claim": "Five report types; Insight on all plans, Funnel on Plus and up, Historical values, Time in stage and Stage changed on Pro and up; live data; save to share; CSV of calculated values; no reports on notes or tasks; limited on emails, meetings, sequences; history can't all be migrated; deleted records leave reports",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/managing-your-data/dashboard-and-reports/reports"
+    },
+    {
+      "id": "limits",
+      "claim": "3 reports on Free, 15 on Plus, 100 on Pro, unlimited on Ultra; targets and trends from Pro; SQL on Ultra",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "dash",
+      "claim": "Reports, New dashboard; new dashboards start with no access for the workspace; access control isn't on Free; Share button",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/managing-your-data/dashboard-and-reports/dashboards"
+    },
+    {
+      "id": "recipes",
+      "claim": "Settings for deals in stage, funnel, time to close, stage changed and win rate; Lost stage workaround",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/managing-your-data/dashboard-and-reports/build-a-sales-reporting-dashboard"
+    },
+    {
+      "id": "image",
+      "claim": "Download as image",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/managing-your-data/dashboard-and-reports/manage-reports"
+    },
+    {
+      "id": "weighted",
+      "claim": "Weighted pipeline",
+      "status": "supported",
+      "evidence": "https://attio.com/platform/reporting"
+    },
+    {
+      "id": "math",
+      "claim": "27 of 120 is 22.5%; 36 of 72 is half; 40 wins at 27 per 72 quotes is about 107 quotes, 36 a month over a quarter",
+      "status": "math",
+      "evidence": "40 x 72 / 27 = 106.7; 106.7 / 3 = 35.6"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Ask in a sentence, answers with sources; suggested updates approved by the user",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/"
+    },
+    {
+      "id": "example",
+      "claim": "Safety courses for building firms, five sellers, 120 inquiries, 8 and 31 days in Quoted, quotes over 5,000, 20 deals, 3 or 40 incomplete deals",
+      "status": "example",
+      "evidence": "Sample business"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    }
   ]
 }

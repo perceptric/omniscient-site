@@ -1,96 +1,108 @@
 {
- "evidence_scope": "Pricing, product and help pages of Salesforce and the nine vendors",
- "checked": "2026-12-27",
- "claims": [
-  {
-   "id": "agentforce",
-   "claim": "$2 per conversation; Flex Credits $500 per 100,000; an action is 20 credits; add-ons $150 a user a month with unmetered employee usage; Foundations free",
-   "status": "supported",
-   "evidence": "https://www.salesforce.com/agentforce/pricing/"
-  },
-  {
-   "id": "action",
-   "claim": "20 credits x $500 / 100,000 = $0.10 an action, about 10 cents",
-   "status": "math",
-   "evidence": "Arithmetic"
-  },
-  {
-   "id": "math",
-   "claim": "1,000 x $2 = $2,000; 600 x $1.50 = $900; 10 x $49 = $490; 1,000 x 3 = 3,000 actions x $0.10 = $300; 600 x $0.50 = $300; $2,000 / $300 is 6.7; 1,000 - 600 = 400",
-   "status": "math",
-   "evidence": "Arithmetic on listed prices"
-  },
-  {
-   "id": "zendesk",
-   "claim": "Suite Team $55 a seat a month yearly; committed automated resolutions $1.50; 5 resolutions per agent a month included; pays per resolved request",
-   "status": "supported",
-   "evidence": "https://www.zendesk.com/pricing/"
-  },
-  {
-   "id": "freshdesk",
-   "claim": "Growth $19 a seat a month yearly; first 500 sessions included, once per account; $49 per 100 more; email session is a 72-hour window; packs expire with the payment cycle",
-   "status": "supported",
-   "evidence": "https://www.freshworks.com/freshdesk/pricing/"
-  },
-  {
-   "id": "hubspot",
-   "claim": "50 credits per resolution, $0.50; $1 per lead recommended; $10 per 1,000 credits; paid edition required",
-   "status": "supported",
-   "evidence": "https://www.hubspot.com/products/artificial-intelligence/credits and https://www.hubspot.com/products/artificial-intelligence/ai-customer-service-agent"
-  },
-  {
-   "id": "monday",
-   "claim": "Agents on Basic, Standard and Pro from $9 a seat a month, billed yearly; ready-made leads and sales agents",
-   "status": "supported",
-   "evidence": "https://monday.com/w/agents and https://monday.com/pricing"
-  },
-  {
-   "id": "copilot",
-   "claim": "Classic answer 1 credit, generative answer 2; example of [(4x1)+(2x2)] = 8 credits per customer",
-   "status": "supported",
-   "evidence": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management"
-  },
-  {
-   "id": "copilot-buy",
-   "claim": "Pay as you go or prepaid, Azure subscription required; channels such as websites",
-   "status": "supported",
-   "evidence": "https://www.microsoft.com/en-us/copilot/pricing/copilot-studio"
-  },
-  {
-   "id": "zoho",
-   "claim": "Zia Agents are free; Zoho-hosted models free up to 30 million tokens a month; other vendors at their price",
-   "status": "supported",
-   "evidence": "https://www.zoho.com/agents/pricing.html"
-  },
-  {
-   "id": "zoho-store",
-   "claim": "Over 100 pre-built agents",
-   "status": "supported",
-   "evidence": "https://www.zoho.com/agents/"
-  },
-  {
-   "id": "frank",
-   "claim": "Agent Frank from $499 a month billed quarterly; auto-pilot and co-pilot; email and LinkedIn",
-   "status": "supported",
-   "evidence": "https://www.salesforge.ai/pricing"
-  },
-  {
-   "id": "11x",
-   "claim": "Alice and Julian; inbound calls; no public price",
-   "status": "supported",
-   "evidence": "https://www.11x.ai/"
-  },
-  {
-   "id": "omniscient",
-   "claim": "Email $39 a seat a month yearly with 1 prospecting agent and 750 verified contacts a seat; Pro $139 with 2 agents, call notes and deal updates; 14-day trial",
-   "status": "supported",
-   "evidence": "https://tryomniscient.com/pricing/"
-  },
-  {
-   "id": "example",
-   "claim": "Camper van rental: four thousand dog questions, 1,000 chats, 600 solved, 50 messages, 2 a.m., 7 p.m.",
-   "status": "example",
-   "evidence": "Sample workload"
-  }
- ]
+  "evidence_scope": "Pricing, product and help pages of Salesforce and the nine vendors",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "agentforce",
+      "claim": "$2 per conversation; Flex Credits $500 per 100,000; an action is 20 credits; add-ons $150 a user a month with unmetered employee usage; Foundations free",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/agentforce/pricing/"
+    },
+    {
+      "id": "action",
+      "claim": "20 credits x $500 / 100,000 = $0.10 an action, about 10 cents",
+      "status": "math",
+      "evidence": "Arithmetic"
+    },
+    {
+      "id": "math",
+      "claim": "1,000 x $2 = $2,000; 600 x $1.50 = $900; 10 x $49 = $490; 1,000 x 3 = 3,000 actions x $0.10 = $300; 600 x $0.50 = $300; $2,000 / $300 is 6.7; 1,000 - 600 = 400",
+      "status": "math",
+      "evidence": "Arithmetic on listed prices"
+    },
+    {
+      "id": "zendesk",
+      "claim": "Suite Team $55 a seat a month yearly; committed automated resolutions $1.50; 5 resolutions per agent a month included; pays per resolved request",
+      "status": "supported",
+      "evidence": "https://www.zendesk.com/pricing/"
+    },
+    {
+      "id": "freshdesk",
+      "claim": "Growth $19 a seat a month yearly; first 500 sessions included, once per account; $49 per 100 more; email session is a 72-hour window; packs expire with the payment cycle",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/freshdesk/pricing/"
+    },
+    {
+      "id": "hubspot",
+      "claim": "50 credits per resolution, $0.50; $1 per lead recommended; $10 per 1,000 credits; paid edition required",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/artificial-intelligence/credits and https://www.hubspot.com/products/artificial-intelligence/ai-customer-service-agent"
+    },
+    {
+      "id": "monday",
+      "claim": "Agents on Basic, Standard and Pro from $9 a seat a month, billed yearly; ready-made leads and sales agents",
+      "status": "supported",
+      "evidence": "https://monday.com/w/agents and https://monday.com/pricing"
+    },
+    {
+      "id": "copilot",
+      "claim": "Classic answer 1 credit, generative answer 2; example of [(4x1)+(2x2)] = 8 credits per customer",
+      "status": "supported",
+      "evidence": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management"
+    },
+    {
+      "id": "copilot-buy",
+      "claim": "Pay as you go or prepaid, Azure subscription required; channels such as websites",
+      "status": "supported",
+      "evidence": "https://www.microsoft.com/en-us/copilot/pricing/copilot-studio"
+    },
+    {
+      "id": "zoho",
+      "claim": "Zia Agents are free; Zoho-hosted models free up to 30 million tokens a month; other vendors at their price",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/agents/pricing.html"
+    },
+    {
+      "id": "zoho-store",
+      "claim": "Over 100 pre-built agents",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/agents/"
+    },
+    {
+      "id": "frank",
+      "claim": "Agent Frank from $499 a month billed quarterly; auto-pilot and co-pilot; email and LinkedIn",
+      "status": "supported",
+      "evidence": "https://www.salesforge.ai/pricing"
+    },
+    {
+      "id": "11x",
+      "claim": "Alice and Julian; inbound calls; no public price",
+      "status": "supported",
+      "evidence": "https://www.11x.ai/"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Email $39 a seat a month yearly with 1 prospecting agent and 750 verified contacts a seat; Pro $139 with 2 agents, call notes and deal updates; 14-day trial",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "example",
+      "claim": "Camper van rental: four thousand dog questions, 1,000 chats, 600 solved, 50 messages, 2 a.m., 7 p.m.",
+      "status": "example",
+      "evidence": "Sample workload"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    }
+  ]
 }

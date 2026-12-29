@@ -1,84 +1,96 @@
 {
- "evidence_scope": "Zoho CRM's edition comparison page (updated May 12, 2026), pricing page, homepage and free CRM page; pricing pages of the other tools named; tryomniscient.com",
- "checked": "2026-12-27",
- "claims": [
-  {
-   "id": "lacrm",
-   "claim": "Less Annoying CRM: $15 a user a month plus tax, everything included, 30-day trial without a card, free phone and email support, unlimited pipelines and custom fields; no built-in AI; bulk email through Mailchimp or Tarvent; emails log going forward for existing contacts",
-   "status": "supported",
-   "evidence": "https://www.lessannoyingcrm.com/pricing and https://www.lessannoyingcrm.com/help/using-ai-with-lacrm"
-  },
-  {
-   "id": "pipedrive",
-   "claim": "Pipedrive: contacts not limited; email sync, 50 automations, 5 sequences and a forecast view on Growth; AI email writing, LeadBooster and Projects on Premium; 2,500 leads and deals a seat on Lite; 14-day trial without a card",
-   "status": "supported",
-   "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans and docs/blog-tool-facts.md (vendor pages read December 26, 2026)"
-  },
-  {
-   "id": "omniscient",
-   "claim": "Omniscient: Email $39, Multichannel $79, Pro $139 a seat a month billed yearly ($47, $95, $167 monthly), Enterprise custom price; 750, 1,000 and 1,500 verified contacts a seat a month included, 14-day trial with 300 verified contacts and no card; pipeline board, outreach, past and new email sync, custom objects, workflows and MCP on every plan; call notes from Zoom, Meet and Teams transcripts, deal updates with quotes, forecast and asking about deals on Pro; roles and field permissions and SSO on Enterprise; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn requests and messages send from your own account from Multichannel, or wait in To do; no dialer, no bulk newsletters",
-   "status": "supported",
-   "evidence": "https://tryomniscient.com/pricing/ and the product pages"
-  },
-  {
-   "id": "table",
-   "claim": "More than 300 rows; 15 text components per wizard screen; 60 days of import history",
-   "status": "supported",
-   "evidence": "https://www.zoho.com/crm/comparison.html"
-  },
-  {
-   "id": "free",
-   "claim": "Free: 3 users, 5,000 records, 1 pipeline, no email integration, custom fields or custom reports, workflow emails only to CRM users; no card, no time limit",
-   "status": "supported",
-   "evidence": "https://www.zoho.com/crm/comparison.html and https://www.zoho.com/crm/free-crm.html"
-  },
-  {
-   "id": "standard",
-   "claim": "Standard: email integration, cadences with email, task, call and WhatsApp, 5 forecasts, 10 custom fields per module, 5 marketplace extensions",
-   "status": "supported",
-   "evidence": "https://www.zoho.com/crm/comparison.html"
-  },
-  {
-   "id": "pro",
-   "claim": "Professional: Zia features and agents, call transcription and summary, 3 Blueprints, 155 custom fields, field-level security, deduplicate option, QuickBooks",
-   "status": "supported",
-   "evidence": "https://www.zoho.com/crm/comparison.html"
-  },
-  {
-   "id": "ent",
-   "claim": "Enterprise: territory management and forecasts, data sharing rules, sandbox, 50 Blueprints; Ultimate up to 500 modules",
-   "status": "supported",
-   "evidence": "https://www.zoho.com/crm/comparison.html"
-  },
-  {
-   "id": "mass",
-   "claim": "Mass email 250, 500 and 1,000 a day per company; Zoho Campaigns recommended for campaigns",
-   "status": "supported",
-   "evidence": "https://www.zoho.com/crm/comparison.html"
-  },
-  {
-   "id": "suite",
-   "claim": "50+ unified business apps; quotes, invoices, purchase orders, portals, CPQ",
-   "status": "supported",
-   "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and https://www.zoho.com/crm/comparison.html"
-  },
-  {
-   "id": "contract",
-   "claim": "No contract, monthly or yearly; taxes extra; since 2005; AI at its core",
-   "status": "supported",
-   "evidence": "https://www.zoho.com/crm/ and https://www.zoho.com/crm/comparison.html"
-  },
-  {
-   "id": "math",
-   "claim": "1,400 customers at 250, 500 and 1,000 a day take 6, 3 and 2 days",
-   "status": "math",
-   "evidence": "1400/250=5.6, 1400/500=2.8, 1400/1000=1.4, rounded up"
-  },
-  {
-   "id": "example",
-   "claim": "A wine importer with nine reps, 1,400 customers; import 200 first; thirty demos a week",
-   "status": "example",
-   "evidence": "Sample team for choosing an edition"
-  }
- ]
+  "evidence_scope": "Zoho CRM's edition comparison page (updated May 12, 2026), pricing page, homepage and free CRM page; pricing pages of the other tools named; tryomniscient.com",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "lacrm",
+      "claim": "Less Annoying CRM: $15 a user a month plus tax, everything included, 30-day trial without a card, free phone and email support, unlimited pipelines and custom fields; no built-in AI; bulk email through Mailchimp or Tarvent; emails log going forward for existing contacts",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/pricing and https://www.lessannoyingcrm.com/help/using-ai-with-lacrm"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "Pipedrive: contacts not limited; email sync, 50 automations, 5 sequences and a forecast view on Growth; AI email writing, LeadBooster and Projects on Premium; 2,500 leads and deals a seat on Lite; 14-day trial without a card",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans and docs/blog-tool-facts.md (vendor pages read December 26, 2026)"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Omniscient: Email $39, Multichannel $79, Pro $139 a seat a month billed yearly ($47, $95, $167 monthly), Enterprise custom price; 750, 1,000 and 1,500 verified contacts a seat a month included, 14-day trial with 300 verified contacts and no card; pipeline board, outreach, past and new email sync, custom objects, workflows and MCP on every plan; call notes from Zoom, Meet and Teams transcripts, deal updates with quotes, forecast and asking about deals on Pro; roles and field permissions and SSO on Enterprise; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn requests and messages send from your own account from Multichannel, or wait in To do; no dialer, no bulk newsletters",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and the product pages"
+    },
+    {
+      "id": "table",
+      "claim": "More than 300 rows; 15 text components per wizard screen; 60 days of import history",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "free",
+      "claim": "Free: 3 users, 5,000 records, 1 pipeline, no email integration, custom fields or custom reports, workflow emails only to CRM users; no card, no time limit",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html and https://www.zoho.com/crm/free-crm.html"
+    },
+    {
+      "id": "standard",
+      "claim": "Standard: email integration, cadences with email, task, call and WhatsApp, 5 forecasts, 10 custom fields per module, 5 marketplace extensions",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "pro",
+      "claim": "Professional: Zia features and agents, call transcription and summary, 3 Blueprints, 155 custom fields, field-level security, deduplicate option, QuickBooks",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "ent",
+      "claim": "Enterprise: territory management and forecasts, data sharing rules, sandbox, 50 Blueprints; Ultimate up to 500 modules",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "mass",
+      "claim": "Mass email 250, 500 and 1,000 a day per company; Zoho Campaigns recommended for campaigns",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "suite",
+      "claim": "50+ unified business apps; quotes, invoices, purchase orders, portals, CPQ",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "contract",
+      "claim": "No contract, monthly or yearly; taxes extra; since 2005; AI at its core",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/ and https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "math",
+      "claim": "1,400 customers at 250, 500 and 1,000 a day take 6, 3 and 2 days",
+      "status": "math",
+      "evidence": "1400/250=5.6, 1400/500=2.8, 1400/1000=1.4, rounded up"
+    },
+    {
+      "id": "example",
+      "claim": "A wine importer with nine reps, 1,400 customers; import 200 first; thirty demos a week",
+      "status": "example",
+      "evidence": "Sample team for choosing an edition"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    }
+  ]
 }

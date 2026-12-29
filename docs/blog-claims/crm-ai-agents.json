@@ -1,16 +1,108 @@
-{"evidence_scope":"tryomniscient.com/pricing and /product/skills, HubSpot help on prospecting agent, data agent and credits, attio.com/platform/custom-agents and /pricing, day.ai/pricing, close.com/pricing and /chloe, salesforce.com agent, sales pricing and Agentforce pricing pages","checked":"2026-12-27","claims":[
-{"id":"omni-price","claim":"Email $39, Multichannel $79, Pro $139 per seat a month billed yearly, Enterprise custom price, 750 to 1,500 verified contacts a seat a month, 1 prospecting agent per seat and 2 on Pro, call notes, deal updates and skills from Pro","status":"supported","evidence":"https://tryomniscient.com/pricing/"},
-{"id":"omni-skills","claim":"Ready-made skills, own skills in plain words, changes approved, emails sent by you; workflow emails go out on their own","status":"supported","evidence":"https://tryomniscient.com/product/skills/ and https://tryomniscient.com/product/email-sync/"},
-{"id":"hs-prospecting","claim":"Prospecting agent: intent signals, contacts, outreach, plays with guardrails; Starter and up; credits","status":"supported","evidence":"https://knowledge.hubspot.com/prospecting/configure-prospecting-agent"},
-{"id":"hs-data","claim":"Data agent answers questions and fills smart properties; 10 credits per prompt per record","status":"supported","evidence":"https://knowledge.hubspot.com/data-management/use-data-agent"},
-{"id":"hs-credits","claim":"Unused credits expire monthly; usage features pause by default when included credits are used; customer agent exists","status":"supported","evidence":"https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing"},
-{"id":"attio-agents","claim":"Plain language custom agents, Claude, GPT or Gemini, runs as a named person, agent log with cost, examples","status":"supported","evidence":"https://attio.com/platform/custom-agents"},
-{"id":"attio-price","claim":"Plus $40 a month with one seat; Pro $100 with one seat and $79 per extra seat, billed yearly; 1,500 and 10,000 workspace credits","status":"supported","evidence":"https://attio.com/pricing"},
-{"id":"day","claim":"Professional $60, Super $800 annual only; free colleagues with one Professional agent; no usage pricing; each agent has a job description","status":"supported","evidence":"https://day.ai/pricing"},
-{"id":"close-price","claim":"Solo $9 billed yearly with 500 AI credits; Essentials $35 per user billed yearly with 1,000; agents on every plan; calls billed by usage","status":"supported","evidence":"https://www.close.com/pricing"},
-{"id":"close-agents","claim":"Agents call leads after hours, qualify, book meetings, revisit lost deals; currently in beta; Chloe is the assistant","status":"supported","evidence":"https://www.close.com/chloe"},
-{"id":"sf-agents","claim":"Prospect ranking, outreach, website engagement; build your own","status":"supported","evidence":"https://www.salesforce.com/sales/ai-sales-agent/"},
-{"id":"sf-price","claim":"$500 per 100,000 Flex Credits, 20 credits an action, per-conversation pricing, add-ons at $150 per user a month","status":"supported","evidence":"https://www.salesforce.com/agentforce/pricing/"},
-{"id":"sf-crm","claim":"Starter Suite $25 per user a month","status":"supported","evidence":"https://www.salesforce.com/sales/pricing/"},
-{"id":"math","claim":"$500 / 100,000 x 20 = $0.10 (10 cents); five actions = 50 cents; x 300 companies = $150; 2% of 200 emails = four","status":"math","evidence":"Shown in the text"},
-{"id":"example","claim":"A commercial landscaping company; quiet for 14 days; at most 3 deals; 40,000 contacts; five actions to research a company","status":"example","evidence":"Sample company and job description"}]}
+{
+  "evidence_scope": "tryomniscient.com/pricing and /product/skills, HubSpot help on prospecting agent, data agent and credits, attio.com/platform/custom-agents and /pricing, day.ai/pricing, close.com/pricing and /chloe, salesforce.com agent, sales pricing and Agentforce pricing pages",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "omni-price",
+      "claim": "Email $39, Multichannel $79, Pro $139 per seat a month billed yearly, Enterprise custom price, 750 to 1,500 verified contacts a seat a month, 1 prospecting agent per seat and 2 on Pro, call notes, deal updates and skills from Pro",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omni-skills",
+      "claim": "Ready-made skills, own skills in plain words, changes approved, emails sent by you; workflow emails go out on their own",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/skills/ and https://tryomniscient.com/product/email-sync/"
+    },
+    {
+      "id": "hs-prospecting",
+      "claim": "Prospecting agent: intent signals, contacts, outreach, plays with guardrails; Starter and up; credits",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/prospecting/configure-prospecting-agent"
+    },
+    {
+      "id": "hs-data",
+      "claim": "Data agent answers questions and fills smart properties; 10 credits per prompt per record",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/data-management/use-data-agent"
+    },
+    {
+      "id": "hs-credits",
+      "claim": "Unused credits expire monthly; usage features pause by default when included credits are used; customer agent exists",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing"
+    },
+    {
+      "id": "attio-agents",
+      "claim": "Plain language custom agents, Claude, GPT or Gemini, runs as a named person, agent log with cost, examples",
+      "status": "supported",
+      "evidence": "https://attio.com/platform/custom-agents"
+    },
+    {
+      "id": "attio-price",
+      "claim": "Plus $40 a month with one seat; Pro $100 with one seat and $79 per extra seat, billed yearly; 1,500 and 10,000 workspace credits",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "day",
+      "claim": "Professional $60, Super $800 annual only; free colleagues with one Professional agent; no usage pricing; each agent has a job description",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing"
+    },
+    {
+      "id": "close-price",
+      "claim": "Solo $9 billed yearly with 500 AI credits; Essentials $35 per user billed yearly with 1,000; agents on every plan; calls billed by usage",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "close-agents",
+      "claim": "Agents call leads after hours, qualify, book meetings, revisit lost deals; currently in beta; Chloe is the assistant",
+      "status": "supported",
+      "evidence": "https://www.close.com/chloe"
+    },
+    {
+      "id": "sf-agents",
+      "claim": "Prospect ranking, outreach, website engagement; build your own",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/ai-sales-agent/"
+    },
+    {
+      "id": "sf-price",
+      "claim": "$500 per 100,000 Flex Credits, 20 credits an action, per-conversation pricing, add-ons at $150 per user a month",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/agentforce/pricing/"
+    },
+    {
+      "id": "sf-crm",
+      "claim": "Starter Suite $25 per user a month",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "math",
+      "claim": "$500 / 100,000 x 20 = $0.10 (10 cents); five actions = 50 cents; x 300 companies = $150; 2% of 200 emails = four",
+      "status": "math",
+      "evidence": "Shown in the text"
+    },
+    {
+      "id": "example",
+      "claim": "A commercial landscaping company; quiet for 14 days; at most 3 deals; 40,000 contacts; five actions to research a company",
+      "status": "example",
+      "evidence": "Sample company and job description"
+    },
+    {
+      "id": "omniscient-full",
+      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension",
+      "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    }
+  ]
+}

@@ -311,7 +311,7 @@ And don't send all 20 to somebody. A good sale might need six of these. If the p
 
 Gmail has templates built in. On a computer, turn them on in the advanced settings, and they'll show up under the three dots in a new message. Outlook has them too. For one person, that's plenty.
 
-A small team is better off with one shared place, or you'll have three versions of the price increase email going around. In our CRM, [Omniscient](/product/workflows/), templates are shared and a workflow can send one, or leave it as a draft, when a deal changes stage. Otto can also write numbers 10 and 11 for you from what was said in the meeting, so the 74 and the oak table are already in there. You read it and press send.
+A small team is better off with one shared place, or you'll have three versions of the price increase email going around. In our CRM, [Omniscient](/product/workflows/), templates are shared and a workflow can send one, or leave it as a draft, when a deal changes stage. Otto can also write numbers 10 and 11 for you from what was said in the meeting, so the 74 and the oak table are already in there.
 
 ![An email drafted by Otto in Omniscient that answers exactly what the customer asked, ready to open in Gmail](/assets/blog/product/otto-email-draft.webp "A draft that starts from the conversation has the details in it already")
 

@@ -252,11 +252,35 @@ Also: answer fast. If a lead says "send me the price" and it takes you four days
 
 For the price of one rep abroad, you could do quite a lot with one person in your own team who's good on the phone and some software to do the dull half.
 
-That's what we make. You tell Otto who buys from you. It finds companies like that, checks the email addresses, writes a first message to each and follows up. You read them, and you take the calls. It costs [$39 a seat a month](/pricing/) on Email, billed yearly, with 750 verified contacts included. If you'd like LinkedIn messages sent as well, Multichannel is $79.
+That's what we make. You tell Otto who buys from you. It finds companies like that, checks the email addresses, writes a first message to each and follows up. You take the calls. It costs [$39 a seat a month](/pricing/) on Email, billed yearly, with 750 verified contacts included. If you'd like LinkedIn messages sent as well, Multichannel is $79.
 
 ![Otto finds companies in Omniscient](/assets/blog/product/otto-find-leads.webp "Say who you're looking for, and check the list yourself")
 
 What you don't get is a person. Nobody at Omniscient will pick up a phone for you, and there's no dialer in it. If your buyers only answer calls, or if nobody in your team has an hour a day for this, take the agency. We mean it.
+
+You can add people from LinkedIn, too. The Chrome extension saves up to 10 at a time from a search, with their work emails looked up.
+
+![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Save up to 10 people from a search in one click")
+
+Here are Omniscient's main features:
+
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
+- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Sorted replies:** interested, not interested, and out of office, on every plan
+- **LinkedIn automation:** connection requests and messages, included from Multichannel
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **Custom objects and fields:** track whatever your business needs, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+- **Website visitors:** see which companies are looking at your site, on Pro
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-lead-generation-agencies&start=crm

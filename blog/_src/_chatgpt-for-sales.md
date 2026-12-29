@@ -177,9 +177,25 @@ That last one is where people get stuck. Everything above works by copying: note
 
 You can connect ChatGPT to your CRM, if it has an app for that. Go to **Settings, Plugins** and look for its name. Then number 5 can end with "and update the deal".
 
-Or use a CRM that does this part itself. We make one, [Omniscient](/). It reads your emails and call notes, drafts the follow-up from what was really said, and suggests the change to the deal for you to approve. There's nothing to paste, because the history is already there. It also works from inside ChatGPT, so you can keep the chat you like. It won't play Helen for you in the car park, and for one big research report I'd still use ChatGPT.
+Or use a CRM that does this part itself. We make one, [Omniscient](/). It reads your emails and call notes, drafts the follow-up from what was really said, and suggests the change to the deal. There's nothing to paste, because the history is already there. It also works from inside ChatGPT, so you can keep the chat you like. It won't play Helen for you in the car park, and for one big research report I'd still use ChatGPT.
 
 ![Otto drafting a follow-up email from a real conversation in Omniscient](/assets/blog/product/otto-email-draft.webp "The draft starts from the last email, so there's nothing to paste")
+
+There's a Chrome extension too. It saves people from LinkedIn and fills in their company and work email, so you're not copying profiles into a chat.
+
+![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "Saved from LinkedIn, with the details filled in")
+
+Here are Omniscient's main features:
+
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Pipeline board:** drag deals from the first call to won, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=chatgpt-for-sales&start=crm
