@@ -133,6 +133,12 @@
       "claim": "The furniture shop message, 20% off, eleven people, 4,000 contacts, a first offer to 20 people, eight clients, twenty messages a day, 200 by Friday",
       "status": "example",
       "evidence": "made-up examples"
+    },
+    {
+      "id": "zoho-prices",
+      "claim": "Standard $14, Professional $23, Enterprise $40 a user a month billed yearly; 3 x $14 = $42",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser December 30, 2026)"
     }
   ]
 }

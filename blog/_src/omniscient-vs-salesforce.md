@@ -184,7 +184,7 @@ Agentforce for Sales goes further. Its agents can research prospects, follow up 
 
 | Salesforce AI | Starter Suite | Pro Suite | Core | Advanced | Max |
 |---|---|---|---|---|---|
-| Agentforce Coworker assistant | Yes | Yes | See note | See note | Yes |
+| Agentforce Coworker assistant | Yes | Yes | Ask Salesforce | Ask Salesforce | Yes |
 | Deal scoring and call insights | | | Yes | Yes | Yes |
 | Flex Credits per org | | | 500,000 | 1 million | 2.75 million a year |
 | Agentforce for Sales | | | To buy | To buy | Yes |

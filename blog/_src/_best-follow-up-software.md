@@ -11,7 +11,7 @@ summary: "Compare 8 follow-up tools, from a free Gmail feature to a full CRM, wi
 
 # 8 Best Sales Follow-Up Software Tools in 2027
 
-When a customer says they'll think about your quote, they usually mean it. Then other things come up, your email moves down their inbox, and the decision waits. A short, friendly follow-up is often all it takes to start the conversation again.
+When a customer says they'll think about your quote, they often mean it. Then other things come up, your email moves down their inbox, and the decision waits. A short, friendly follow-up is often all it takes to start the conversation again.
 
 Doing that for every quote is hard when you're busy. Follow-up software helps by reminding you who to contact, or by sending the next email for you and stopping when the person replies.
 
@@ -98,7 +98,7 @@ Here are Less Annoying CRM's main features:
 
 - **It relies on your input:** You create each task yourself.
 - **Automatic sequences aren't listed:** Its pricing page only mentions email logging, so ask if you need more.
-- **Basic for larger teams:** With a single plan, there's no higher level to move to when you want more automation.
+- **One plan only:** There's no higher level to move to when you want more automation.
 
 Less Annoying CRM is a good fit for a small business that wants order without much setup. One person pays $15 a month. If you'd like follow-ups sent for you, look at Mixmax or Streak.
 
@@ -164,7 +164,7 @@ Here are Mixmax's main features:
 - **It isn't a CRM:** You'll still need somewhere to keep customer details.
 - **Works in Gmail only:** That includes the sequences.
 
-Mixmax is the most affordable way here to automate follow-ups from Gmail. Many people sending ten quotes a week will fit in the free plan or pay $29 a month.
+Mixmax is the most affordable way here to automate follow-ups from Gmail. At ten quotes a week, you may fit in the free plan, and the first paid plan is $29 a month.
 
 ### 5. Salesflare
 
@@ -333,7 +333,7 @@ Omniscient | tryomniscient.com | Sends, with drafts from calls on Pro | $39 | B2
 
 ## When to follow up on a quote
 
-There's no perfect schedule, but this one is a reasonable starting point for most quotes. Adjust it when you see how your own customers respond.
+There's no perfect schedule, but this one is a reasonable starting point. Adjust it when you see how your own customers respond.
 
 ```graphic
 kind: table
@@ -342,7 +342,7 @@ Day | What to do | Why it helps
 Same day | Send the quote with one question | [+ A question is easier to answer than a price]
 Day 3 | Call, or email something useful | [+ They've probably read it by now]
 Day 10 | Offer a smaller first step | [~ The full price may be too much at once]
-Day 21 | Say you'll close the quote for now | [+ A clear ending often gets a reply]
+Day 21 | Say you'll close the quote for now | [+ A clear ending can prompt a reply]
 On their date | Mention what they told you | [+ It shows you listened]
 ```
 
@@ -362,7 +362,7 @@ Each one gives the customer something to respond to. A message that only says "c
 
 Stop when someone says no, and after about four messages without a reply. Tell them you're closing the quote, as in the last example. It's considerate, and it leaves the door open if their plans change.
 
-If someone gives you a later date, respect it. Set a reminder for that day and leave them in peace until then.
+If someone gives you a later date, respect it. Set a reminder for that day and wait until then to write again.
 
 ## Which follow-up tool should you choose?
 
@@ -370,7 +370,7 @@ Try Gmail Snooze this week, because it's free and may be all you need. If you wa
 
 If you sell to businesses and want each follow-up to reflect the conversation, see how [outreach works in Omniscient](/product/outreach/).
 
-Whichever tool you pick, start with the quotes you've already sent. Choose five that have gone silent and send each one a short, helpful message today. There's a good chance someone has been meaning to get back to you.
+Whichever tool you pick, start with the quotes you've already sent. Choose five that have gone silent and send each one a short, helpful message today. Someone may well have been meaning to get back to you.
 
 **Read more:** [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/) and [HubSpot review](/blog/hubspot-crm-review/).
 
@@ -385,7 +385,7 @@ Q: Can Gmail follow up automatically?
 A: Gmail's Snooze can bring an email back to your inbox as a reminder. To send follow-ups automatically, add a tool such as Mixmax or Streak.
 
 Q: How long should you wait before following up on a quote?
-A: About three days works well for most quotes. It gives the customer time to read it while the conversation is still fresh.
+A: About three days is a good starting point. It gives the customer time to read it while the conversation is still fresh.
 ```
 
 ```cta

@@ -122,7 +122,7 @@ On Pro, a brief before each meeting tells you who's coming, where the deal stand
 - **Lead finding included:** Each seat comes with 750 to 1,500 verified contacts a month, depending on the plan.
 - **Follow-ups on the first plan:** Automated outreach is part of Email, at $39 a seat billed yearly, with no onboarding fee.
 - **Answers you can check:** On Pro, Otto shows the customer's own words behind each fact and each suggested change.
-- **AI outreach from the first plan:** Otto finds leads and writes emails on Email, at $39 a seat billed yearly.
+- **LinkedIn beside email:** From Multichannel, connection requests and messages run in the same workflow as your emails.
 
 ### Cons
 
@@ -141,7 +141,7 @@ This table compares [HubSpot Sales Hub](https://www.hubspot.com/pricing/sales) w
 | Free plan | Yes, for 2 users and 1,000 contacts | No, just a 14-day trial of Pro |
 | Email follow-ups | Sequences from Professional | On every plan, with unlimited outreach emails |
 | Finding leads | An AI prospecting agent, at 100 credits a lead | Lead lists on every plan, with 750 to 1,500 verified contacts a seat each month |
-| Call notes | From Starter | From Pro |
+| Call notes | From Starter, which will include 5 transcribed meetings per seat a month from April 2027 | From Pro |
 | Asking the AI about a customer | Breeze Assistant, even on the free CRM | Ask Otto, on Pro |
 | Pipeline board | On every plan | On every plan |
 | Forecast | From Professional | From Pro |

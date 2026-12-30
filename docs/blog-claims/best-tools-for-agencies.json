@@ -151,6 +151,18 @@
       "claim": "Two-step Zaps and MCP on Free; multi-step and webhooks from Professional; 25 users on Team",
       "status": "supported",
       "evidence": "https://zapier.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "claude-projects",
+      "claim": "Projects are on Free too, up to 5",
+      "status": "supported",
+      "evidence": "https://claude.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "apollo-recording",
+      "claim": "Call recording minutes depend on the plan, and Apollo suggests Professional for teams that need it",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing and its help center (read December 30, 2026)"
     }
   ]
 }

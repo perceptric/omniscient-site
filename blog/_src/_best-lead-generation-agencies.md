@@ -11,7 +11,7 @@ summary: "Compare 6 lead generation agencies by channel, contract and published 
 
 # 6 Best Lead Generation Agencies in 2027
 
-A lead generation agency finds companies that could buy from you, contacts them and books meetings for your sales team. Choosing one is hard because the websites look alike, many hide their prices, and each agency has its own idea of what counts as a lead.
+A lead generation agency finds companies that could buy from you, contacts them and books meetings for your sales team. Choosing one is hard because the websites look alike, three of the six here don't publish prices, and each agency has its own idea of what counts as a lead.
 
 This guide will help you decide whether an agency makes sense for you, and which of these six to call first. For each one, you'll see how it works, what's included, the contract terms and the pros and cons. After that, you can work out what a customer would cost you and take a list of questions into your first call.
 
@@ -218,7 +218,7 @@ Choose Callbox if you're selling abroad or rely on events. If you only sell in o
 - **Best for:** Trying outreach on LinkedIn or email with a small budget
 - **Pricing:** LinkedIn lead generation is [$397 to $997 a month](https://www.cleverly.co/faq). Cold email is charged per meeting-ready lead
 
-Cleverly is the lowest-cost agency in this guide. Its LinkedIn service finds buyers who match your description, sends a connection request and follows up with three messages. For cold email, you pay only for leads who are ready to meet.
+Cleverly has the lowest published price in this guide. Its LinkedIn service finds buyers who match your description, sends a connection request and follows up with three messages. For cold email, you pay only for leads who are ready to meet.
 
 An account manager and a copywriting team prepare the campaign from your questionnaire and a kickoff call. You approve the messages before anything is sent.
 
@@ -299,11 +299,11 @@ If an agency offers a guarantee, check exactly what it covers. A guaranteed numb
 
 ## What to expect in the first 90 days
 
-Results rarely arrive in the first weeks, and that's normal. This is a reasonable pace to plan for:
+The first weeks go to setup, so meetings take a little time to arrive. This is a reasonable pace to plan for:
 
 ```graphic
 kind: rows
-# A typical first 90 days
+# A plan for the first 90 days
 Weeks 1 and 2 | [+ Setup] | The agency asks detailed questions, builds the list and writes the first messages
 Week 4 | [~ First meetings] | A few arrive, and some won't fit. Explain why each time
 Week 8 | [+ Better fit] | More of the meetings match the customers you described
@@ -316,7 +316,7 @@ Reply quickly as well. When a lead asks for a price, try to answer that day, bec
 
 ## Can you do it yourself?
 
-If someone on your team can spend an hour a day on sales, software may cover enough of the work. It usually costs less than an agency, though your team has to write to people, answer them and take the meetings.
+If someone on your team can spend an hour a day on sales, software may cover enough of the work. It can cost much less than an agency, though your team has to write to people, answer them and take the meetings.
 
 [Omniscient](/) is one option for this. It's an agentic CRM for B2B teams, and its AI agent, Otto, builds a lead list from a description of your buyer. Otto finds verified work emails, writes the first message and sends follow-ups until the person replies. This starts at [$39 per seat a month](/pricing/) on Email, billed yearly, with 750 verified contacts included. Multichannel is $79 and includes automatic LinkedIn steps from one account.
 
@@ -369,13 +369,13 @@ Q: What does a lead generation agency do?
 A: It finds companies that might buy from you, contacts them by email, phone or LinkedIn, and books meetings with the ones who are interested. Some, such as Martal, can also run the sales process through to a signed contract.
 
 Q: How much does a lead generation agency cost?
-A: Published prices range from $397 a month for LinkedIn outreach with Cleverly to $11,950 for four weeks with a dedicated SalesRoads rep. Many agencies only give a price after a call.
+A: Published prices range from $397 a month for LinkedIn outreach with Cleverly to $11,950 for four weeks with a dedicated SalesRoads rep. Belkins, Martal and Callbox only give a price by quote.
 
 Q: Are lead generation agencies worth it?
 A: They can be if you already know who buys and one customer is worth much more than the meetings it takes to win them. For small deals, the cost per customer is often too high.
 
 Q: How long until an agency brings results?
-A: Expect a few meetings in the first month and a clearer picture after about three. Setup alone can take one to three weeks, depending on the agency.
+A: Plan for a few meetings in the first month and a decision after about three. Setup alone can take one to three weeks, depending on the agency.
 ```
 
 ```cta

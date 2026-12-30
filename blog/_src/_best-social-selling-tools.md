@@ -19,7 +19,7 @@ The right tool takes care of those parts, so you can put your energy into the co
 
 **Social selling means building relationships with possible customers on social networks, by being helpful and staying in touch, so they think of you when they need what you offer.**
 
-For most B2B sellers, that happens on LinkedIn. For shops, salons and course creators, it's often Instagram.
+If you sell to other businesses, that often happens on LinkedIn. For shops, salons and course creators, it may be Instagram.
 
 ## What tools can help with
 
@@ -75,7 +75,7 @@ Here are Sales Navigator's main features:
 - **Contact details are limited:** You'll only see an email address if the member shared it or your CRM supplies it.
 - **It covers one network:** Conversations elsewhere need another tool.
 
-Sales Navigator is worth it if LinkedIn is your main sales channel and you use it several days a week. Pair it with a CRM, because most people need a place for notes and follow-ups. If you already know who you want to reach, start with a cheaper contact tool.
+Sales Navigator is worth it if LinkedIn is your main sales channel and you use it several days a week. Pair it with a CRM, so you have a place for notes and follow-ups. If you already know who you want to reach, start with a cheaper contact tool.
 
 ### 2. folk
 
@@ -84,7 +84,7 @@ Sales Navigator is worth it if LinkedIn is your main sales channel and you use i
 
 folk is a lightweight CRM that treats contacts as people in groups. While you're on a LinkedIn profile, the folkX extension saves the person with one click, and you can add them to a group such as "Conference contacts" or "Podcast guests".
 
-It also brings in your email, calendar and WhatsApp, so past conversations are on the contact's page when you want to write again.
+It can also bring in your email, calendar or WhatsApp, so past conversations are on the contact's page when you want to write again.
 
 Here are folk's main features:
 
@@ -105,6 +105,7 @@ Here are folk's main features:
 **Cons**
 
 - **Deals and sequences need Premium:** That doubles the price to $48.
+- **One synced account on Standard:** You choose between email and WhatsApp, because each one counts as an account.
 - **Short history on Standard:** You only see the last 30 interactions with each contact.
 - **No free plan:** There's a 14-day trial.
 
@@ -136,7 +137,7 @@ Here are Nimble's main features:
 
 **Cons**
 
-- **Busy screens:** There's a lot of information on each page, so allow time to get used to it.
+- **A monthly limit on group emails:** You can send 1,000 per user, which may be tight for a large list.
 - **Limited for Instagram:** Choose Kommo if your customers message you there.
 - **A short trial:** Fourteen days isn't long to see results from relationship building.
 
@@ -244,7 +245,7 @@ Kommo is the best choice here if customers find you on Instagram. Two people on 
 ### 7. HighLevel
 
 - **Best for:** Local businesses that want to schedule posts and answer messages in one place
-- **Pricing:** [Starter is $97 a month](https://www.gohighlevel.com/pricing) for the whole business, Unlimited $297 and Agency Pro $497
+- **Pricing:** [Starter is $97 a month](https://www.gohighlevel.com/pricing) for the whole business, Unlimited $297 and Agency Pro $497. Check its pricing page for the current rates before you decide
 
 HighLevel covers marketing and sales for local businesses. You can plan social posts, reply to messages from several channels and keep a pipeline of new customers.
 
@@ -267,7 +268,7 @@ Here are HighLevel's main features:
 
 **Cons**
 
-- **Takes time to set up:** Plan about a week before it's running smoothly.
+- **Takes time to set up:** There are pages, calendars, forms and channels to connect before you start.
 - **Costly for one person:** $97 a month is a lot if you only need reminders and notes.
 - **Usage fees:** Phone and email sending are billed on top.
 
@@ -354,7 +355,7 @@ Regular contact matters more than long sessions. Choose about 50 people you'd li
 5. One minute, set the next step: Add a reminder for anyone who's expecting something from you.
 ```
 
-Doing this at the same time each day makes it easier to keep up. If you miss a day, simply continue with the next one.
+Doing this at the same time each day makes it easier to keep up. If you miss a day, pick it up again the next one.
 
 ## How to write a comment that starts a conversation
 
@@ -397,7 +398,7 @@ Q: Can you automate social selling?
 A: Reminders and record keeping are fine to automate. LinkedIn doesn't allow third-party software that automates likes, comments or connection requests, and using it can lead to restrictions on your account.
 
 Q: How long does social selling take to work?
-A: Plan for months. Fifteen minutes on most days with the same 50 people usually works better than one long session a week.
+A: Plan for months. Fifteen minutes on most days with the same 50 people is easier to keep up than one long session a week.
 ```
 
 ```cta

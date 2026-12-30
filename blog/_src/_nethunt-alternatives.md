@@ -59,7 +59,7 @@ Salesflare | salesflare.com | A CRM that fills in contacts from your inbox | [$2
 Copper | copper.com | A CRM for Google Workspace | [$23 per seat a month, billed yearly](https://www.copper.com/pricing) | Selling and then delivering
 Zoho CRM | zoho.com | A full CRM with a low price | [$14 per user a month, billed yearly](https://www.zoho.com/crm/zohocrm-pricing.html) | Follow-ups by email, call and WhatsApp
 Freshsales | freshsales.io | A CRM with chat, email and phone | [$9 per user a month, billed yearly](https://www.freshworks.com/crm/pricing/) | A phone in the CRM for little money
-Close | close.com | A CRM with calling and texting | [$35 per user a month, billed yearly](https://www.close.com/pricing) | Teams that call all day
+Close | close.com | A CRM with calling and texting | [$9 a month for one user, then $35 per user, billed yearly](https://www.close.com/pricing) | Teams that call all day
 ```
 
 This chart narrows the list by what you need most:
@@ -392,7 +392,7 @@ Freshsales suits teams that call more than they write. Four people pay $36 a mon
 ### 9. Close
 
 - **Best for:** Teams that call all day
-- **Pricing:** [$35 per user a month](https://www.close.com/pricing), billed yearly. Growth, with automatic follow-ups, is $99
+- **Pricing:** [$9 a month](https://www.close.com/pricing) for one user, or $35 per user for a team, billed yearly. Growth, with automatic follow-ups, is $99
 
 [Close](https://www.close.com/) is a CRM for outbound sales teams. Calling and texting are part of every plan. On Growth, a Power Dialer calls through your list, and automatic follow-ups can combine emails and texts.
 

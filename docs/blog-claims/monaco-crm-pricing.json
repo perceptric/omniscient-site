@@ -76,9 +76,9 @@
     },
     {
       "id": "omniscient-batch",
-      "claim": "Otto returns leads in batches of up to 50, and you choose who to add",
+      "claim": "Contacts are added 50 at a time",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/find-leads/"
+      "evidence": "https://tryomniscient.com/pricing (as logged in docs/blog-claims/best-contact-management-software.json)"
     }
   ]
 }

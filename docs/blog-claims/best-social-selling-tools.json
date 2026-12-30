@@ -133,6 +133,12 @@
       "claim": "$1,079.88 / 12 = $89.99, about $90; 3 x $29.90 = $89.70; 3 x $29 = $87; 2 x $25 = $50; 2 x $150 = $300; $139 - $39 = $100",
       "status": "math",
       "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "folk-sync",
+      "claim": "Standard syncs one account per person and Premium five; a WhatsApp account counts as one, so email or WhatsApp on Standard",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing and docs/blog-tool-facts.md"
     }
   ]
 }

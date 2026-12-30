@@ -222,7 +222,7 @@ Here are Twenty's main features:
 
 - **A US company:** The cloud version still means signing with a Delaware corporation.
 - **Self-hosting is ongoing work:** Someone has to update it, back it up and be available when it stops.
-- **Permissions cost more:** Limiting who sees each record starts on Organization, at $19 a user.
+- **Permissions cost more:** Limiting who sees each record starts on Organization, at $19 a user, even when you host it yourself.
 - **No marketing suite:** You'd need a separate tool for newsletters and landing pages.
 
 Twenty suits companies with technical help and a customer who wants data kept on their own servers. Without a developer, one of the hosted CRMs here will be easier to live with.
@@ -258,7 +258,7 @@ Here are folk's main features:
 
 - **A US company with US suppliers:** Storage is in the EU, but some processing isn't.
 - **Deals need Premium:** On Standard you get a board of contacts, without deals as their own records.
-- **Short history on Standard:** It shows the last 30 interactions for each contact.
+- **Limits on Standard:** Each person can sync one account, so it's either email or WhatsApp, and you see the last 30 interactions for each contact.
 
 folk is a good choice when your business runs on people you know and EU storage meets the requirement. Five people on Premium pay $240 a month, billed yearly. If your rules cover every supplier, go through the table with your lawyer first. You can read more in the [folk review](/blog/folk-crm-review/).
 

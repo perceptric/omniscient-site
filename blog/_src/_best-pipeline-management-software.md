@@ -71,7 +71,7 @@ Here are Pipedrive's main features:
 - **Email sync isn't on Lite:** You need Growth to see conversations next to a deal.
 - **No free plan:** After 14 days, you'll need a paid seat for everyone.
 
-Pipedrive is the best choice for a team that wants a focused sales board and will keep it current. Five people pay for five seats on the plan they choose, and most will want Growth for email sync. If you also need marketing tools, compare HubSpot.
+Pipedrive is the best choice for a team that wants a focused sales board and will keep it current. Five people pay for five seats on the plan they choose, and you'll want Growth if you need email sync. If you also need marketing tools, compare HubSpot.
 
 ### 2. HubSpot
 
@@ -89,6 +89,7 @@ Here are HubSpot's main features:
 - **Email tracking:** a notification when someone opens your email
 - **Meeting links:** let buyers book a time with you
 - **Breeze:** an AI assistant that sums up records and prepares you for calls
+- **AI Notetaker:** records video calls and writes the notes, from Starter
 - **Forecasting:** on Professional
 - **Sequences:** follow-ups that stop when someone replies, on Professional
 
@@ -104,7 +105,7 @@ Here are HubSpot's main features:
 - **A setup fee on Professional:** Onboarding is $1,500, paid once.
 - **More screens than a small team needs:** Expect to spend time hiding the parts you don't use.
 
-HubSpot is a good fit if you expect marketing to share the CRM. Five people pay $100 a month on Starter. If forecasting is essential from day one, compare Pipedrive, where a forecast view starts on Growth.
+HubSpot is a good fit if you expect marketing to share the CRM. Five people pay $100 a month on Starter. That includes AI call notes, though from April 2027 Starter covers five transcribed meetings per seat a month, and more use HubSpot Credits. If forecasting is essential from day one, compare Pipedrive, where a forecast view starts on Growth.
 
 ### 3. monday CRM
 
@@ -213,7 +214,7 @@ Copper works inside Gmail and Google Calendar. You can add a lead, check a deal 
 
 Its pipelines include AI flags that help you find slipping deals. When you win one, you can turn it into a project with its own tasks.
 
-Check the plan carefully. Basic includes simple pipelines, but Won and Lost statuses, deal totals by stage and win rates start on Professional. Most sales teams will need those.
+Check the plan carefully. Basic includes simple pipelines, but Won and Lost statuses, deal totals by stage and win rates start on Professional. If you want to measure how much you win, you'll need that plan.
 
 Here are Copper's main features:
 
@@ -233,7 +234,7 @@ Here are Copper's main features:
 
 **Cons**
 
-- **Proper deal tracking starts at $59:** Basic is too limited for most pipelines.
+- **Full deal tracking starts at $59:** Basic can't mark a deal as won or lost.
 - **Google only in practice:** Teams on Outlook should choose another tool.
 - **Contact limits:** Professional stops at 15,000 contacts.
 
@@ -315,7 +316,7 @@ Here are Omniscient's main features:
 **Cons**
 
 - **Deal updates need Pro:** On Email and Multichannel, you move the cards yourself.
-- **The highest cost here for five people:** Pro is more than twice the price of Copper Professional.
+- **A higher cost for five people:** Pro is more than twice the price of Copper Professional.
 - **No phone dialer:** Teams that call all day should choose Close.
 - **More than a small pipeline needs:** With about ten deals a year, a simpler tool or a spreadsheet is enough.
 
@@ -356,7 +357,7 @@ Negotiation | The budget owner is involved | [+ You've met them]
 Verbal yes | They gave a start date | [+ It's in the calendar]
 ```
 
-Five stages are enough for most small teams. If you have ten or more, look for two that mean the same thing, or one that really means "waiting", and combine them.
+Five stages are a good starting point for a small team. If you have ten or more, look for two that mean the same thing, or one that really means "waiting", and combine them.
 
 ## A 15-minute weekly pipeline review
 
@@ -378,7 +379,7 @@ Pipedrive is the best starting point if you want a clear board and nothing extra
 
 If the main problem is that nobody has time to update the CRM, see how [Omniscient suggests deal updates](/product/calls-email-intelligence/) from your conversations.
 
-Pick two tools and enter the same ten real deals in each. After a week, you'll know which one your team opens without being asked, and that's usually the right one.
+Pick two tools and enter the same ten real deals in each. After a week, you'll know which one your team opens without being asked, and that's a good sign it's the right one.
 
 **Read more:** [Pipedrive review](/blog/pipedrive-review/) and [Copper alternatives](/blog/copper-crm-alternatives/).
 

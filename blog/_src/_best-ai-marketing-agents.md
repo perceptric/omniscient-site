@@ -21,7 +21,7 @@ In this guide, you'll find eight AI marketing agents, with their main features, 
 
 The difference from a chatbot is what happens after the text is written. Ask a chatbot for a newsletter and you get a draft to copy. An agent can look at past orders, pick 400 people who are likely to be interested, write the email and set it up in your email tool, ready for you to check.
 
-Most of the tools here ask for your approval before a campaign goes out. Keep that step switched on while you learn what the agent gets right.
+Check whether the agent asks for your approval before a campaign goes out, as Klaviyo's does. It helps to keep that step while you learn what the agent gets right.
 
 ## How to narrow the list
 
@@ -145,12 +145,12 @@ Here are Brevo's main features:
 - **Less shopping data than Klaviyo:** Online stores will find it harder to target by purchase.
 - **A steep last step:** The plan after Standard is $499 a month.
 
-Brevo is the best value here for simple email marketing. Most small teams will pay $9 to $18 a month. Move to Klaviyo if you open an online shop, or HubSpot if you need several agents working on content.
+Brevo is a low-cost choice for simple email marketing. A small list can start free or at $9 a month, or at $18 with automation. Move to Klaviyo if you open an online shop, or HubSpot if you need several agents working on content.
 
 ### 4. ActiveCampaign
 
 - **Best for:** Businesses with a long buying process and detailed follow-up
-- **Pricing:** [Depends on your contacts](https://www.activecampaign.com/pricing). For 1,000 contacts, billed yearly, Starter is $15 a month, Plus is $49 and Pro is $79
+- **Pricing:** [Depends on your contacts](https://www.activecampaign.com/pricing). For 1,000 contacts, billed yearly, Starter is $15 a month, Plus is $49 and Pro is $79. Prices change with your list size, so confirm yours on its pricing page
 
 ActiveCampaign is known for email automation: rules such as "wait nine days, then send this to people who read the last one". That's useful when customers take months to decide, as they do for a new kitchen or a training course.
 
@@ -180,7 +180,7 @@ Here are ActiveCampaign's main features:
 - **Starter limits each automation to 5 actions:** Longer sequences need Plus.
 - **The price follows your list:** Expect to pay more as contacts are added.
 
-ActiveCampaign is a good choice if follow-up is what wins you customers. Most people working alone should start with Starter at $15 and move to Plus when five actions aren't enough. If you only send a newsletter, Brevo is simpler.
+ActiveCampaign is a good choice if follow-up is what wins you customers. If you work alone, you can start with Starter at $15 and move to Plus when five actions aren't enough. If you only send a newsletter, Brevo is simpler.
 
 ### 5. Salesforce Agentforce
 
@@ -279,7 +279,7 @@ Here are Zapier's main features:
 - **Tasks add up:** Each action counts, so a busy automation can push you to a bigger plan.
 - **It needs checking:** If a connected app changes, a Zap can stop, so review it regularly.
 
-Zapier is the right pick when your tools are fine but don't talk to each other. Most small teams can start free and pay $19.99 a month when they need longer automations. It isn't a replacement for an email platform.
+Zapier is the right pick when your tools are fine but don't talk to each other. You can start free and pay $19.99 a month when you need longer automations. It isn't a replacement for an email platform.
 
 ### 8. Omniscient
 
@@ -394,7 +394,7 @@ In week 3, judge the emails by replies and sales. Open rates are less reliable, 
 
 ## Which AI marketing agent should you choose?
 
-Klaviyo is the best fit for online shops, and Brevo gives small teams the most for their money. HubSpot suits companies whose customers arrive through the website, while ActiveCampaign is worth a look if people take months to decide. Agentforce is best left to larger teams on Salesforce.
+Klaviyo is the best fit for online shops, and Brevo is a good low-cost choice for newsletters. HubSpot suits companies whose customers arrive through the website, while ActiveCampaign is worth a look if people take months to decide. Agentforce is best left to larger teams on Salesforce.
 
 Notion and Zapier work well as a second tool, once you know where your time goes. And if your main goal is reaching new business customers, see how [prospecting works in Omniscient](/product/prospecting/).
 
@@ -404,10 +404,10 @@ Start with one tool and one small task this week. By the end of the month, you'l
 
 ```faq
 Q: What is an AI marketing agent?
-A: It's software that carries out a marketing task by itself, such as picking an audience, writing the email and setting it up to send. Most ask for your approval before anything goes out.
+A: It's software that carries out a marketing task by itself, such as picking an audience, writing the email and setting it up to send. Some, such as Klaviyo's Composer, ask for your approval before anything goes out.
 
 Q: What's the difference between an AI agent and ChatGPT?
-A: ChatGPT mostly gives you text to use elsewhere. A marketing agent is connected to your customer list and tools, so it can also take the next step.
+A: On its own, ChatGPT gives you text to use elsewhere. A marketing agent works from your customer list and tools, so it can also take the next step. You can connect ChatGPT to some of these tools too, including Brevo and ActiveCampaign.
 
 Q: Which AI marketing agent is best for a small business?
 A: Brevo is a good choice for newsletters on a small budget, and Klaviyo is better for an online shop. Zapier helps if you mainly want to connect tools you already use.

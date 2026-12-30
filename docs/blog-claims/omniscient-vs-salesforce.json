@@ -421,6 +421,24 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "salesforce-starter-ai",
+      "claim": "Starter Suite includes Agentforce Coworker, which answers questions, drafts emails and updates records after you confirm, and AI transcripts and summaries of video calls. Pro Suite includes the capabilities and built-in AI in Starter Suite",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/small-business/starter/ (read December 30, 2026)"
+    },
+    {
+      "id": "salesforce-free-users",
+      "claim": "Free Suite is $0 for up to two users",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/crm/free-crm/ (brief, read December 30, 2026)"
+    },
+    {
+      "id": "salesforce-approvals",
+      "claim": "Approval processes, deal scoring and call insights start on Core",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (brief, read December 30, 2026)"
     }
   ]
 }

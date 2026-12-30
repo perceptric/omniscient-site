@@ -127,6 +127,12 @@
       "claim": "Sequences until reply, polls, scheduling, tracking, templates, AI meeting notes, Salesforce and HubSpot sync, all features on every paid plan",
       "status": "supported",
       "evidence": "https://www.mixmax.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "apollo-recording",
+      "claim": "Call recording minutes depend on the plan, and Apollo suggests Professional for teams that need it",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing and its help center (read December 30, 2026)"
     }
   ]
 }

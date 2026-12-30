@@ -139,7 +139,7 @@ Streak is worth paying for if outreach is a regular part of your work and it all
 
 folk is a CRM organized around people and groups. You might have one group for food journalists and another for last year's sponsors, and the same person can be in both.
 
-You can write to a group with each person's name and details filled in. Because email is synced, your team can see who spoke to someone last, which helps you avoid contacting them twice.
+You can write to a group with each person's name and details filled in. When you sync your email, your team can see who spoke to someone last, which helps you avoid contacting them twice.
 
 Here are folk's main features:
 
@@ -159,6 +159,7 @@ Here are folk's main features:
 **Cons**
 
 - **Automatic follow-ups need Premium:** That's $48 per user.
+- **One synced account on Standard:** Each person chooses between syncing email and WhatsApp.
 - **Limited history on Standard:** You see the last 30 interactions with each contact.
 - **No free plan:** You get 14 days to try it.
 
@@ -167,11 +168,11 @@ Choose folk if several people share the same network. Two people pay $48 a month
 ### 5. Woodpecker
 
 - **Best for:** Sending to a longer list and tracking replies automatically
-- **Pricing:** [From $29 a month](https://woodpecker.co/pricing/), with unlimited team members and a 14-day trial
+- **Pricing:** [From $29 a month](https://woodpecker.co/pricing/), with unlimited team members and a 14-day trial. The price depends on how many emails you send, so confirm yours on its pricing page
 
 Woodpecker is an email outreach tool, so tracking happens as part of the sending. It records which emails were opened, answered or returned, and sends follow-ups to people who haven't replied.
 
-The price depends on how many emails you send. You can add your whole team and as many mailboxes as you like, which helps if several people share the work.
+You can add your whole team and as many mailboxes as you like, which helps if several people share the work.
 
 Here are Woodpecker's main features:
 

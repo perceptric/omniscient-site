@@ -109,6 +109,12 @@
       "claim": "Email and link tracking and 50 mail merge emails a day on Free; last reply and time in stage columns on paid plans; unlimited pipelines on paid plans",
       "status": "supported",
       "evidence": "https://www.streak.com/pricing and docs/blog-features.md"
+    },
+    {
+      "id": "hub-notetaker",
+      "claim": "AI Notetaker records Google Meet, Teams and Zoom calls and writes notes on Starter, Professional and Enterprise; from April 2027 Starter gets 5 transcribed meetings per seat a month, and more need HubSpot Credits",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales/ai-notetaker and its help center (read December 30, 2026)"
     }
   ]
 }

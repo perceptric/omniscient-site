@@ -115,6 +115,12 @@
       "claim": "Nimble works with Google Workspace and Microsoft 365",
       "status": "supported",
       "evidence": "https://www.nimble.com/pricing/ (docs/blog-features.md)"
+    },
+    {
+      "id": "close-solo",
+      "claim": "Close Solo is $9 a month billed yearly, for 1 user; Essentials is $35 per user",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing and docs/blog-tool-facts.md"
     }
   ]
 }

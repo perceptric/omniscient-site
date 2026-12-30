@@ -147,12 +147,6 @@
       "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
     },
     {
-      "id": "hubspot-notetaker",
-      "claim": "HubSpot's AI notetaker works with Google Meet, Microsoft Teams and Zoom, and comes with Sales Hub Starter, Professional and Enterprise",
-      "status": "supported",
-      "evidence": "https://www.hubspot.com/products/sales/ai-notetaker"
-    },
-    {
       "id": "features-hubspot",
       "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board; Email tracking: get a notification when someone opens your email; Email templates: save your best emails and share them with your team; Forms and live chat: leads from your website go straight into the CRM; Meeting links: let people book a time on your calendar; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; [Mobile app](https://www.hubspot.com/products/crm/mobile): for iPhone and Android; [AI notetaker](https://www.hubspot.com/products/sales/ai-notetaker): for Google Meet, Teams, and Zoom, from Starter; Calling: 500 minutes a month on Starter and 3,000 on Professional; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
       "status": "supported",
@@ -181,6 +175,12 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "hubspot-notetaker",
+      "claim": "HubSpot AI notetaker is on Starter and up; from April 2027 Starter accounts get 5 transcribed bot meetings per seat a month, and more use HubSpot Credits",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales/ai-notetaker and https://knowledge.hubspot.com/meetings-tool/record-and-take-notes-in-meetings-with-meeting-notetaker (docs/blog-claims, read December 30, 2026)"
     }
   ]
 }

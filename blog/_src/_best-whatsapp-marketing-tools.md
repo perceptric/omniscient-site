@@ -60,7 +60,7 @@ HighLevel | gohighlevel.com | All in one | $97, plus $10 for WhatsApp | Agencies
 Brevo | brevo.com | Email plus chat | From $18, WhatsApp extra | Tight budgets
 Klaviyo | klaviyo.com | Shop messages | By list size | Online shops
 HubSpot | hubspot.com | Chats on the record | Depends on the Hub | HubSpot users
-Zoho CRM | zoho.com | Reminders | See Zoho's site | Appointments
+Zoho CRM | zoho.com | Reminders | Free, or $42 on Standard | Appointments
 ```
 
 This chart compares the four tools with a clear monthly price for three people, on each one's lowest plan:
@@ -301,7 +301,7 @@ Choose HubSpot if you already pay for a Professional plan, since you can add Wha
 ### 8. Zoho CRM
 
 - **Best for:** Businesses that want reminders and updates sent from their CRM
-- **Pricing:** Free for up to 3 users and 5,000 records. For Standard, Professional and Enterprise, [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- **Pricing:** Free for up to 3 users and 5,000 records. Per user a month, billed yearly, Standard is [$14](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
 Zoho CRM can send a WhatsApp message when something changes in a customer's record. For example, a rule can send "your appointment is tomorrow at ten" when the date in the CRM gets close.
 
@@ -328,7 +328,7 @@ Here are Zoho CRM's main features:
 - **WhatsApp messages need credits:** Zoho lists these separately from the plan.
 - **Setup takes some care:** You'll need clean dates and phone numbers before the rules work well.
 
-Choose Zoho CRM if you want reliable reminders and a CRM in one place. If you plan to send regular offers, choose Wati. Check with Zoho which plan covers the WhatsApp features you need, because the feature page doesn't say.
+Choose Zoho CRM if you want reliable reminders and a CRM in one place. If you plan to send regular offers, choose Wati. Three people pay $42 a month on Standard, plus message credits. Check with Zoho which plan covers the WhatsApp features you need, because the feature page doesn't say.
 
 ## Meta's rules for WhatsApp marketing
 
