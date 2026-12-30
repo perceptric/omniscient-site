@@ -2,86 +2,93 @@
 title: "11 Best Nimble Alternatives in 2027"
 slug: nimble-alternatives
 target_keyword: "nimble alternatives"
-meta_description: "Eleven alternatives to Nimble CRM for people who live on relationships: lighter ones, cheaper ones, ones built for real sales teams, and when to stay put."
+meta_description: "Compare 11 Nimble CRM alternatives for 2027, from personal CRMs to full sales platforms, with main features, pros and cons, and the price for a team of four."
 type: alternatives
 topic: crm
-updated: 2026-12-27
-summary: "Eleven places to go after Nimble, for people whose business runs on who they know."
+updated: 2026-12-30
+summary: "The 11 best Nimble alternatives, what each one does well, and what a team of four would pay."
 ---
 
 # 11 Best Nimble Alternatives in 2027
 
-Nimble's own website says it's built for people who nurture relationships, "not for sales managers". That's an unusually helpful sentence. If you're looking for a way out, there's a fair chance you've become the sales manager.
+Nimble is a contact-focused CRM. Its own website says it's designed for people who build and nurture relationships, "not for sales managers". That makes it a good home for a network, and a tighter fit once you have a sales team to run.
 
-It also goes the other way. Some people buy Nimble to remember birthdays and coffee chats, and find themselves with pipelines, web forms and email sequences they never asked for.
+This guide compares 11 alternatives, so you can find one that matches how you work now. Some are lighter than Nimble, some are similar, and some are full sales platforms. For each one, you'll see the main features, the pros and cons, and what a small team would pay.
 
-So this list runs in both directions. Some of these tools are lighter than Nimble and some are much more of a sales machine.
+Here's the short version:
 
-**My short answer: folk is the closest in spirit, Dex is better if it's only you and your network, Less Annoying CRM is half the price, Copper or Capsule suit client work, and Omniscient is for finding new clients instead of remembering old ones.**
+- **folk** is the closest to Nimble in purpose
+- **Dex** suits one person who wants to keep in touch with a network
+- **Less Annoying CRM** costs about half as much
+- **Copper** and **Capsule** work well for client projects
+- **Omniscient** is a good choice if you need to find new clients
 
-Omniscient is ours, and I've put it first because this is our blog. Read its section with that in mind. For the rest I worked from the vendors' own pages, read in December 2026, and not from using the tools.
+Prices and features come from each company's own pages, read in November and December 2026.
 
 ```tree
-# Which way are you going?
-What are you after?
+# Which kind of Nimble alternative do you need?
+What are you looking for?
   Something lighter: Dex, Less Annoying CRM
   Something similar: folk, Capsule, Salesflare
-  More of a sales machine: Nutshell, HubSpot, Omniscient
+  More sales features: Nutshell, HubSpot, Omniscient
 ```
 
-## Before you leave, check these
+## Is it worth staying with Nimble?
 
-Nimble changed a fair bit lately. It now writes email sequences from a description, and it connects to Claude and ChatGPT, both included in the one plan. If you haven't looked for a year, look again.
+Nimble has added a good deal recently. It can write email sequences from a description, and it connects to Claude and ChatGPT. Both are part of its one plan, so it's worth another look if you haven't opened those features yet.
 
-There's one good reason to stay. Nimble's browser helper works in Gmail, Outlook, LinkedIn and on ordinary websites, and Nimble has add-ins for Outlook on the desktop and the phone. If half your day is spent on other people's websites collecting names, that's hard to replace.
+Its strongest feature is Prospector, a browser extension that works in Gmail, Outlook, LinkedIn and on ordinary websites. There are also Outlook add-ins for desktop and mobile. If you collect contacts from many different sites every day, Nimble may still be the best tool for that.
 
-The usual reasons to go are about money and size. Say you run a fundraising consultancy with four people, two for museums and two for hospitals. Nimble is $29.90 a seat billed yearly, so $119.60 a month. Then you want newsletters, which add $15. And web chat and forms, which add $12.
+Most people leave over cost or team size. Say you run a fundraising consultancy with four people. Nimble is $29.90 a seat billed yearly, so the seats come to $119.60 a month. Email marketing adds $15, and web chat and forms add $12:
 
 ![Nimble for four people: $119.60 for seats, $15 for email marketing, $12 for web chat and forms, $146.60 a month in all](nimble-bill.svg "Nimble's prices in December 2026, seats billed yearly")
 
-That's $146.60, and still a fair price. Just compare it with the real bill of the others, and not with their first plan.
+That total of $146.60 is still reasonable for what you get. To compare fairly, price the plan you'd really need from each alternative, because the entry plan often leaves out something Nimble includes.
+
+This table matches the usual reasons for leaving with the tools that solve them:
 
 | Why you're leaving | Look at |
 |---|---|
-| I only want to keep in touch with people | Dex |
-| Same idea, more modern | folk |
-| I want to pay less | Less Annoying CRM, Capsule |
-| We live in Google | Copper |
-| I'm tired of updating it | Salesflare, Clarify |
-| We've become a sales team | Nutshell, HubSpot |
-| We mostly send newsletters | Brevo |
-| We need new clients | Omniscient |
+| You only want to keep in touch with people | Dex |
+| You like the idea, but want a different design | folk |
+| You want to pay less | Less Annoying CRM, Capsule |
+| Your team works in Google Workspace | Copper |
+| Updating records takes too long | Salesflare, Clarify |
+| You now have a sales team to manage | Nutshell, HubSpot |
+| You mostly send newsletters | Brevo |
+| You need new clients | Omniscient |
 
-## All 11 side by side
+## The 11 best Nimble alternatives compared
 
 ```tools
 Tool | Domain | What it is | Starting price | Best for
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | Finding new clients and following up
-folk | folk.app | A light CRM for contacts and relationships | [$24 per user a month, billed yearly](https://www.folk.app/pricing) | Nimble's idea with a different feel
-Dex | getdex.com | A personal CRM for your network | [$12 a month, billed yearly](https://getdex.com/pricing) | One person with a lot of contacts
+folk | folk.app | A light CRM for contacts and relationships | [$24 per user a month, billed yearly](https://www.folk.app/pricing) | A relationship CRM with WhatsApp
+Dex | getdex.com | A personal CRM for your network | [$12 a month, billed yearly](https://getdex.com/pricing) | One person with many contacts
 Capsule | capsulecrm.com | A simple CRM with project boards | [$0 for 2 users](https://capsulecrm.com/pricing/) | Client work after the sale
-Less Annoying CRM | lessannoyingcrm.com | A very simple CRM with one price | [$15 per user a month](https://www.lessannoyingcrm.com/pricing) | Half the price, still one plan
+Less Annoying CRM | lessannoyingcrm.com | A very simple CRM with one price | [$15 per user a month](https://www.lessannoyingcrm.com/pricing) | A lower price with one plan
 Copper | copper.com | A CRM for Google Workspace | [$23 per seat a month, billed yearly](https://www.copper.com/pricing) | Teams that run on Google
-Salesflare | salesflare.com | A CRM that fills itself in | [$29 per user a month, billed yearly](https://salesflare.com/pricing) | People who won't update a CRM
-Clarify | clarify.ai | An AI CRM priced for the workspace | [$0, unlimited seats](https://www.clarify.ai/pricing) | Teams with many people and few meetings
-Nutshell | nutshell.com | A sales CRM with marketing add-ons | [$13 per user a month, billed yearly](https://www.nutshell.com/pricing) | A first real sales team
-HubSpot | hubspot.com | A CRM with marketing and service tools | [$0 for 2 users](https://www.hubspot.com/pricing/sales) | Growing into something big
+Salesflare | salesflare.com | A CRM that fills in contacts from your email | [$29 per user a month, billed yearly](https://salesflare.com/pricing) | Less manual data entry
+Clarify | clarify.ai | An AI CRM priced for the workspace | [$0, unlimited seats](https://www.clarify.ai/pricing) | Many users and a small budget
+Nutshell | nutshell.com | A sales CRM with marketing add-ons | [$13 per user a month, billed yearly](https://www.nutshell.com/pricing) | A growing sales team
+HubSpot | hubspot.com | A CRM with marketing and service tools | [$0 for 2 users](https://www.hubspot.com/pricing/sales) | Sales and marketing on one platform
 Brevo | brevo.com | An email marketing tool with a pipeline | [$0, up to 300 emails a day](https://www.brevo.com/pricing/) | Newsletters first, deals second
 ```
 
-## The alternatives, one by one
-
 ### 1. Omniscient
 
-Nimble is good at the people you've met. [Omniscient](/) is our CRM, and its strongest side is the people you haven't.
+- **Best for:** B2B teams that need new clients as well as a place to manage them
+- **Pricing:** Email is $39 per seat a month, Multichannel is $79 and Pro is $139, all billed yearly. There's a 14-day trial with no card
 
-For the fundraising consultancy, you'd write "development directors at children's hospitals in Ohio and Michigan". It [finds them](/product/find-leads/), writes each one a first email from what it knows about them, and [sends it from your own mailbox](/product/outreach/) once you're happy with it. If somebody answers, the follow-ups stop. The emails and meetings that come after are filed on the right person without you touching them.
+[Omniscient](/) is an agentic CRM that covers the whole sale, from finding a buyer to closing the deal. Nimble helps you look after people you've already met, while Omniscient starts one step earlier and helps you reach people you haven't.
+
+You describe your buyer in a sentence. The fundraising consultancy could write "development directors at children's hospitals in Ohio and Michigan", and Otto, the built-in AI agent, [returns a list of people](/product/find-leads/) with verified work emails:
 
 ![Otto shows a list of matching people from one sentence](/assets/blog/product/otto-find-leads.webp "Finding people in Omniscient from one sentence")
 
-**Don't buy it for** birthdays and keeping warm with 3,000 acquaintances. Dex and folk do that better. It also doesn't send newsletters.
+Otto can then draft an email to each person and [send it from your own mailbox](/product/outreach/). Follow-ups stop when someone replies, and later emails and meetings are filed on the right record.
 
-If you use Nimble's browser add-on, you'll like our Chrome extension. It shows a person's full record beside LinkedIn, Gmail, or a company website.
+If you rely on Nimble's browser extension, Omniscient has one for Chrome. It shows a person's full record beside LinkedIn, Gmail or a company website:
 
 ![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "Deals, emails, and notes next to a profile")
 
@@ -105,274 +112,363 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+**Pros**
+
+- **New contacts included:** Every plan finds people and emails them, so you don't need a separate lead database.
+- **Automatic filing:** Your emails and meetings are saved to the right person and company.
+- **Works beside LinkedIn:** The [Chrome extension](/product/chrome-extension/) saves people and shows their history on the page you're viewing.
+
+**Cons**
+
+- **No newsletters:** It isn't built for bulk marketing email, which Nimble offers as an add-on.
+- **No phone dialer:** Reps who call all day will need another tool.
+- **Higher seat price:** The Email plan costs $39, against $29.90 for Nimble.
+- **Meeting notes cost more:** Call notes and briefs are on Pro, at $139 a seat.
+
+Omniscient makes sense when finding clients is the harder part of your work. Four seats on Email cost $156 a month. If you mainly want to keep in touch with people you know, Dex or folk will suit you better and cost less.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=nimble-alternatives&start=crm
 ```
 
-#### Pros
-
-- Finds new contacts and writes to them
-- Files your email and meetings by itself
-- Has an [extension](/product/chrome-extension/) for LinkedIn and company websites
-
-#### Cons
-
-- No newsletters and no phone dialer
-- Costs more per seat than Nimble
-
-#### Price and plans
-
-- **Email:** $39 per seat a month billed yearly, with 750 verified contacts a month
-- **Multichannel:** $79, with 1,000 contacts and LinkedIn messages sent for you
-- **Pro:** $139, with 1,500 contacts, call notes and meeting briefs
-- 14-day trial, no card
-
 ### 2. folk
 
-If you like what Nimble is *for* and not how it does it, start with [folk](https://www.folk.app/). It treats people as people. You group them any way you like, as donors, journalists, board members or old colleagues, and one person can be in several groups.
+- **Best for:** Teams whose work comes from relationships, especially if clients use WhatsApp
+- **Pricing:** Standard is $24 per user a month and Premium is $48, both billed yearly. There's a 14-day trial with no card
 
-It pulls in Gmail, Outlook and WhatsApp, and its extension saves people from LinkedIn. For the consultancy, WhatsApp may be the decider. A surprising number of board chairs refuse to answer email.
+[folk](https://www.folk.app/) is a light CRM built around contacts, which makes it the nearest match to Nimble. You sort people into groups such as donors, journalists or board members, and one person can belong to several groups.
 
-**The catch** is the cheaper plan. Standard shows the last 30 interactions with each person, syncs one account, and leaves out deal records and sequences. Nimble includes deals and sequences in its one plan. To match that in folk, you pay $48.
+It syncs Gmail, Outlook and WhatsApp, so conversations from all three appear on the contact. The folkX extension saves people from LinkedIn while you browse. Before you compare prices, look closely at the two plans: deals and email sequences are part of Nimble's one plan, while folk keeps them for Premium.
 
-#### Pros
+Here are folk's main features:
 
-- WhatsApp next to email
-- Flexible groups
-- LinkedIn capture on every plan
+- **folkX extension:** save contacts from LinkedIn, Gmail and any website, on every plan
+- **Email, calendar and WhatsApp sync:** one account per person on Standard
+- **Unlimited contacts:** on every plan
+- **Pipeline views:** a board of your contacts, on every plan
+- **Call recording:** from the mobile app, with a transcript and summary, on every plan
+- **MCP:** search and update folk from Claude or ChatGPT, on every plan
+- **Deals and email sequences:** from Premium
+- **Dashboards, API, Zapier and Make:** from Premium
 
-#### Cons
+**Pros**
 
-- Full version costs more than Nimble
-- Short history on Standard
+- **WhatsApp beside email:** Messages from both show up on the same contact.
+- **No contact limit:** Nimble stops at 25,000 for the account, and folk has no cap.
+- **Flexible groups:** You can organize people by relationship as well as by deal stage.
 
-#### Price and plans
+**Cons**
 
-- **Standard:** $24 per user a month billed yearly
-- **Premium:** $48
-- 14-day trial, no card
+- **Premium costs more than Nimble:** You need the $48 plan for deals and sequences.
+- **Short history on Standard:** It shows only the last 30 interactions with each person.
+- **One synced account on Standard:** WhatsApp counts as an account, so you'd choose between it and email.
 
-There's more in our [folk review](/blog/folk-crm-review/).
+Choose folk if you like Nimble's purpose and want a different way of working. Four people pay $192 a month on Premium. If you need sequences at the lowest price, Nimble is still the better deal. Our [folk review](/blog/folk-crm-review/) covers the plans in more detail.
 
 ### 3. Dex
 
-[Dex](https://getdex.com/) says it's "built for people, not sales pipeline", and it means it. There's no deal board to feel guilty about. It gathers your contacts from LinkedIn, email, calendar and WhatsApp, reminds you to get in touch, and tells you when somebody changes jobs.
+- **Best for:** One person who wants to stay in touch with a large network
+- **Pricing:** Premium is $12 a month and Professional is $20, billed yearly. Team is $39 per seat, with at least 2 seats
 
-For a solo consultant whose work comes from old friends in new positions, "Marta just became head of development at the city museum" is worth more than any pipeline report.
+[Dex](https://getdex.com/) is a personal CRM. It describes itself as "built for people, not sales pipeline", so there are no deals or stages to manage.
 
-**The catch** is that it stops where selling starts. And the plan matters: LinkedIn sync covers 2,500 connections on Premium and 9,000 on Professional, and Outlook is listed under Professional.
+It collects your contacts from LinkedIn, email, calendar and WhatsApp, then reminds you when it's time to get in touch. It also tells you when someone changes jobs. For a consultant whose work comes from past colleagues, a new role is often a natural reason to write.
 
-#### Pros
+Here are Dex's main features:
 
-- Reminders and job changes
-- Cheap for one person
-- Phone, web, desktop and browser
+- **Contact sync:** builds your list from LinkedIn, Gmail, your calendar and WhatsApp
+- **Keep-in-touch reminders:** with birthday alerts
+- **Job changes:** see when a contact moves to a new role
+- **LinkedIn sync:** up to 2,500 connections on Premium and 9,000 on Professional
+- **AI research:** look someone up before a meeting, with 10 credits a month on Premium
+- **Mail merge, Outlook and API:** listed on Professional
+- **Shared network:** see who on your team knows whom, on Team
+- **Apps:** mobile, web, desktop and a browser extension
 
-#### Cons
+**Pros**
 
-- No sales pipeline
-- The personal trial is 7 days and needs a card
+- **Made for keeping in touch:** Reminders and job changes give you a reason to contact people at the right time.
+- **Low cost for one person:** Premium is less than half the price of a Nimble seat.
+- **Available on every device:** You can use it on your phone, on the web, on desktop and in the browser.
 
-#### Price and plans
+**Cons**
 
-- **Premium:** $12 a month billed yearly
-- **Professional:** $20
-- **Team:** $39 per seat, at least 2 seats, with a 14-day trial and no card
+- **No sales pipeline:** You'd need another tool to track deals.
+- **Outlook costs more:** It's listed under Professional, at $20 a month.
+- **Short trial with a card:** The personal plans have a 7-day trial. The Team trial is 14 days and needs no card.
+
+Dex is the right size for a solo consultant with a wide network. A team that tracks proposals or revenue should choose folk or Capsule, because Dex has no place to record a deal.
 
 ### 4. Capsule
 
-A fundraising campaign isn't finished when the hospital signs. That's when it starts. [Capsule](https://capsulecrm.com/) has project boards beside the sales pipeline, so the same record goes from "maybe" to "signed" to "gala dinner is Thursday".
+- **Best for:** Small firms that manage client work after the sale
+- **Pricing:** Free for 2 users, then $18 per user a month on Starter and $36 on Growth, billed yearly. There's a 14-day trial with no card
 
-It can also line up standard steps in what it calls Tracks, on every plan. Win a client, and the six things you always do next show up with dates.
+[Capsule](https://capsulecrm.com/) puts project boards next to the sales pipeline. When a client signs, the same record moves into delivery, so the notes and emails from the sale are there for the person doing the work.
 
-**The catch:** automations and automatic email sync belong to the Growth plan. On the cheaper ones you log an email from the Gmail or Outlook add-on, conversation by conversation.
+A feature called Tracks adds a set list of tasks to a deal or project, with due dates. It's on every plan, and it's useful if each new client goes through the same onboarding steps.
 
-#### Pros
+Here are Capsule's main features:
 
-- Sales and delivery in one place
-- Free for 2 users and 250 contacts
-- More contacts than Nimble, from 30,000 on Starter
+- **Contacts:** 250 on Free, 30,000 on Starter and 60,000 on Growth
+- **Tracks:** ready-made task lists, on every plan
+- **Mail add-ons:** save emails from Gmail or Outlook, on every plan
+- **Shared mailbox and email templates:** from Starter
+- **Accounting:** connects to Xero and QuickBooks
+- **Project boards:** five on Growth
+- **Email sync:** logs Gmail and Outlook emails for you, from Growth
+- **Workflow automations, reports and dashboards:** from Growth
+- **AI summaries and connectors:** including ChatGPT and Claude, from Growth
 
-#### Cons
+**Pros**
 
-- Email sync starts at $36
-- Newsletters need its separate marketing product
+- **Sales and delivery together:** You don't have to re-enter client details in a project tool.
+- **A usable free plan:** Two people can manage 250 contacts at no cost.
+- **Higher contact limits:** Starter allows 30,000, against 25,000 on Nimble.
 
-#### Price and plans
+**Cons**
 
-- **Free:** $0 for 2 users
-- **Starter:** $18 per user a month billed yearly
-- **Growth:** $36
-- 14-day trial, no card
+- **Email sync needs Growth:** On Free and Starter, you save each email from the add-on.
+- **Newsletters are separate:** You'd need Capsule's own marketing product.
+- **Automations need Growth too:** They start at $36 a user.
+
+Capsule Growth costs $144 a month for four people. It's a good choice when delivering the work takes more effort than winning it. If you want follow-up sequences included in the price, Nimble covers more.
 
 ### 5. Less Annoying CRM
 
-You may not want a better Nimble. You may want a smaller bill and fewer buttons. [Less Annoying CRM](https://www.lessannoyingcrm.com/) is $15 a user, with one plan that has everything in it, and people who pick up the phone.
+- **Best for:** Small teams that want simple software at a low price
+- **Pricing:** $15 per user a month, plus tax. There's one plan and a 30-day trial with no card
 
-For four people that's $60 a month, half of Nimble. Your pipelines, calendar, tasks and notes are there, and every morning it can email you a list of what's due.
+[Less Annoying CRM](https://www.lessannoyingcrm.com/) covers contacts, tasks, a calendar and simple pipelines. There are no tiers, so every feature is included and the bill is easy to predict.
 
-**The catch** is what it doesn't look up. Nimble fills in job titles and company details for you. Here you should expect to type more. And email logging starts from the day you connect, without the history.
+Each morning it can email you a list of what's due that day. Support is by phone and email, and it's free during the trial too, which helps if nobody on your team is technical.
 
-#### Pros
+Here are Less Annoying CRM's main features:
 
-- $15, and nothing costs extra per feature
-- Phone support, also in the trial
-- 30-day trial, no card
+- **Contact history:** notes, follow-ups, meetings and emails on one page
+- **Email and calendar sync:** works with Google and Outlook
+- **Daily email:** a list of who you need to contact
+- **Pipelines:** track each lead from start to close
+- **Team sharing:** choose who sees which records
+- **File storage:** 25GB for each user
+- **Integrations:** Mailchimp and Zapier
+- **Mobile app:** for iPhone and Android
 
-#### Cons
+**Pros**
 
-- No old emails brought in
-- Not built for sending outreach
+- **About half the price of Nimble:** Every feature is included for $15.
+- **Phone support for everyone:** You can call for help before you've paid.
+- **A longer trial:** You get 30 days to try it with real contacts.
 
-#### Price and plans
+**Cons**
 
-- **$15** per user a month, plus tax
+- **Older emails aren't imported:** Logging starts from the day you connect your inbox.
+- **More typing:** Nimble looks up job titles and company details, and here you should expect to add them yourself.
+- **No outreach tools:** It isn't built for sending email sequences.
+
+This is the easiest way to lower the bill, at $60 a month for four people. Stay with Nimble if you use Prospector or sequences often, because you'd lose both.
 
 ### 6. Copper
 
-If your team's life is in Google, [Copper](https://www.copper.com/) feels less like a separate tool than Nimble does. It sits beside Gmail and Calendar, attaches files from Drive, and works from the contact cards you already have.
+- **Best for:** Consultancies and agencies that work in Google Workspace
+- **Pricing:** Basic is $23 per seat a month and Professional is $59, billed yearly. There's a 14-day trial with no card
 
-It also does projects, so it suits agencies and consultancies that sell something and then have to go and do it.
+[Copper](https://www.copper.com/) is a CRM built for Google. It opens beside Gmail and Calendar, attaches files from Drive, and syncs with Google Contacts, so your team can update a record without opening another tab.
 
-**The catch** is the contact limit. Nimble gives you 25,000. Copper gives you 2,500 on Basic and 15,000 on Professional, which costs $59. If you collected names for ten years, count them first.
+It includes projects as well as pipelines. An agency can track the pitch and the work that follows in the same system.
 
-#### Pros
+Here are Copper's main features:
 
-- Deep in Google Workspace
-- Projects included
+- **Gmail and Calendar extension:** view and update records inside Google, on every plan
+- **Google Contacts and Drive sync:** on every plan
+- **Task automation and email templates:** on every plan
+- **LinkedIn:** add someone as a contact in one click, on every plan
+- **Won and lost tracking:** from Professional
+- **Workflow automation, bulk email and open tracking:** from Professional
+- **Activity and pipeline reports:** from Professional
+- **Email series:** automated follow-ups, on Business
 
-#### Cons
+**Pros**
 
-- Nothing for people on Outlook
-- Won and lost deals need Professional
+- **Close to Gmail:** Reps can work from their inbox, which makes the CRM easier to keep up.
+- **Projects included:** You can manage client work without buying another tool.
+- **Drive files on the record:** Proposals and contracts stay with the client.
 
-#### Price and plans
+**Cons**
 
-- **Basic:** $23 per seat a month billed yearly
-- **Professional:** $59
-- 14-day trial, no card
+- **Made for Google only:** It isn't a fit for teams on Outlook.
+- **Lower contact limits:** Basic allows 2,500 and Professional 15,000, against 25,000 on Nimble.
+- **Deal results need Professional:** Basic doesn't mark deals as won or lost.
+
+For four people, Professional costs $236 a month, so Copper is worth it mainly for teams that spend the day in Gmail. Count your contacts before you switch, because a large list could push you to a higher plan.
 
 ### 7. Salesflare
 
-Nimble helps you add people quickly. [Salesflare](https://salesflare.com/) tries to make adding them unnecessary. It reads your email and calendar, suggests the contacts, fills in their details from signatures, and keeps the timeline.
+- **Best for:** Small B2B teams that want fewer manual updates
+- **Pricing:** Growth is $29 per user a month and Pro is $49, billed yearly. There's a 30-day trial with no card
 
-It works in Gmail, Outlook and LinkedIn, and it also shows when somebody opens your email or visits your website. The price is almost the same as Nimble's.
+[Salesflare](https://salesflare.com/) reads your email and calendar to suggest new contacts. It fills in their details from email signatures and social profiles, then keeps a timeline of each conversation.
 
-**The catch** is that it thinks in customers and deals. Your old professor and the caterer don't quite belong in it.
+You can work from its sidebar in Gmail, Outlook or LinkedIn. It also shows when someone opens your email or visits your website, which helps you decide who to call first.
 
-#### Pros
+Here are Salesflare's main features:
 
-- Little typing
-- No limit on contacts
-- 30-day trial, no card
+- **Automatic contact details:** on every plan
+- **Sidebar:** works inside Gmail, Outlook and LinkedIn, on every plan
+- **Email campaigns:** personalized emails to a list, on every plan
+- **Relationship view:** see who on your team knows whom
+- **Mobile apps:** for iPhone and Android
+- **Multi-step email workflows:** from Pro
+- **User permissions and custom dashboards:** from Pro
+- **Lead credits:** 5 on Growth and 100 on Pro
 
-#### Cons
+**Pros**
 
-- Emails in several steps need Pro at $49, and Nimble includes them
-- Not made for a personal network
+- **Less data entry:** Contacts and details are filled in from email you already send.
+- **No contact limit:** There's no cap on contacts, custom fields or pipelines.
+- **Similar price to Nimble:** Growth is $29, so switching won't change the budget much.
 
-#### Price and plans
+**Cons**
 
-- **Growth:** $29 per user a month billed yearly
-- **Pro:** $49
+- **Follow-up sequences cost more:** They need Pro, at $49, and Nimble includes them.
+- **Built around deals:** Contacts who'll never be customers don't fit as naturally.
+
+Salesflare is a good swap if Nimble feels like too much typing. Four people pay $116 a month on Growth. If most of your contacts are friends, press or partners, folk organizes them better.
 
 ### 8. Clarify
 
-[Clarify](https://www.clarify.ai/) turns the bill upside down. Everybody gets a seat for nothing, and you pay for the work its AI does. The free plan includes a call recorder and meeting notes, with 20,000 records.
+- **Best for:** Teams with many users and a modest number of meetings
+- **Pricing:** Free with unlimited seats. Starter is $40 a month for the workspace, billed yearly, and Growth starts at $1,000
 
-A meeting summary uses 30 credits, and you get 1,000 a month for free. So that's about 33 summaries. For four consultants with a couple of client calls a week each, that's just about enough.
+[Clarify](https://www.clarify.ai/) is an AI CRM that charges for the workspace instead of each person. Everyone on your team can have a seat, and you pay for AI work through monthly credits.
 
-**The catch** is the step up. Starter is $40 a month for everybody, which is lovely. Workflow automation is on Growth, from $1,000 a month, which is not.
+It captures activity from your inbox, calendar and calls, then updates your deals from what was said. A meeting summary uses 30 credits, so the 1,000 credits on the free plan cover about 33 summaries a month.
 
-#### Pros
+Here are Clarify's main features:
 
-- Unlimited seats, free plan included
-- Records calls and writes the notes
+- **Unlimited seats:** on every plan
+- **Call recorder:** on every plan, and recording doesn't use credits
+- **Automatic capture:** from Gmail or Outlook, your calendar, Google Meet and Zoom
+- **Deal and meeting intelligence:** updates deals from your conversations
+- **Enrichment:** fills in contact details without using credits
+- **20,000 records:** on Free
+- **LinkedIn integration and custom objects:** from Starter
+- **Workflow automation:** from Growth
 
-#### Cons
+**Pros**
 
-- AI pauses when credits run out, unless you pay for more
-- Huge jump to automation
+- **No seat fees:** Adding an assistant or a partner doesn't raise the bill.
+- **Recording on the free plan:** You can try call notes before you pay.
+- **Low team price:** Starter is $40 a month in total.
 
-#### Price and plans
+**Cons**
 
-- **Free:** $0, 1,000 credits a month
-- **Starter:** $40 a month for the workspace, billed yearly
-- **Growth:** from $1,000 a month
+- **AI can pause:** It stops when credits run out, unless you turn on paid extras.
+- **Large step to automation:** Workflows start on Growth, from $1,000 a month.
+
+Clarify is the cheapest paid option here for four people. It's a sensible choice if you want call notes and automatic records. Teams that depend on automated workflows should compare Nutshell Pro or stay with Nimble.
 
 ### 9. Nutshell
 
-This is where to go when you *have* become the sales manager. [Nutshell](https://www.nutshell.com/) has the reports, quotas and rules for who gets which lead that Nimble never set out to offer, from the Growth plan at $25. That's less than Nimble.
+- **Best for:** Teams that now need sales management features
+- **Pricing:** Foundation is $13 per user a month, Growth is $25 and Pro is $42, billed yearly. There's a 14-day trial with no card
 
-You also get email and calendar sync, web chat and forms on every plan, where Nimble charges $12 a month for the last two.
+[Nutshell](https://www.nutshell.com/) is a sales CRM with the management tools Nimble doesn't focus on. From Growth, you get activity reports, sales quotas and rules that assign each new lead to a rep.
 
-**The catch** is automation. In Nimble it's in the one plan, in Nutshell you wait until Pro at $42.
+It also includes email and calendar sync, web chat and forms on every plan. Nimble charges $12 a month extra for web chat and forms, so that's one less add-on to budget for.
 
-#### Pros
+Here are Nutshell's main features:
 
-- Proper sales management at $25
-- Unlimited contacts
-- Free help with moving your data
+- **Unlimited contacts and storage:** on every plan
+- **Email and calendar sync:** on every plan
+- **Web chat, forms and landing pages:** on every plan
+- **AI chatbot:** on every plan
+- **Activity reports, quotas and assignment rules:** from Growth
+- **Sales automation and meeting scheduler:** from Pro
+- **Email marketing:** an add-on, at $25 a month for 1,000 contacts
 
-#### Cons
+**Pros**
 
-- Automation starts on Pro
-- Foundation stops at 100 open leads
+- **Management tools at $25:** Growth costs less than a Nimble seat and adds quotas and rep reports.
+- **No contact limit:** You can keep your whole list.
+- **Free migration help:** Nutshell moves your data and helps you set up at no charge.
 
-#### Price and plans
+**Cons**
 
-- **Foundation:** $13 per user a month billed yearly
-- **Growth:** $25
-- **Pro:** $42
-- 14-day trial, no card
+- **Automation starts on Pro:** You'd pay $42 a user for something Nimble includes.
+- **Foundation is limited:** It stops at 100 open leads, so most teams will need Growth.
+
+Choose Nutshell if you manage reps and want to see their activity. Growth costs $100 a month for four people. For one person looking after a network, it has more sales structure than you'd use.
 
 ### 10. HubSpot
 
-[HubSpot](https://www.hubspot.com/) is for a consultancy that plans to be forty people, with a marketing team and someone whose job title includes "operations". It's free for 2 users, and colleagues who only look can have free seats on a paid plan.
+- **Best for:** Companies that want sales and marketing on one platform
+- **Pricing:** Free for 2 users, then Starter from $20 per seat a month. Professional is $90 to $100 plus $1,500 onboarding
 
-I'd be careful with it at four people. Sequences, which Nimble gives you for $29.90, are on Professional at $90 to $100 a seat plus a $1,500 start fee.
+[HubSpot](https://www.hubspot.com/) combines a CRM with marketing and service software. It suits a business that expects to add a marketing team, because everyone works from the same customer records.
 
-#### Pros
+The free plan covers contacts, a deal pipeline, forms and live chat. On paid plans, colleagues who only need to look things up can have free view-only seats. The main cost to plan for is Professional, where email sequences begin.
 
-- Room for marketing and service later
-- Free for 2 users
+Here are HubSpot's main features:
 
-#### Cons
+- **Contact management:** emails, calls and notes on one record
+- **Deal pipelines:** a board for your sales, with tasks
+- **Email tracking and templates:** see opens and reuse your best emails
+- **Forms and live chat:** website leads go straight into the CRM
+- **Meeting links:** let people book time with you
+- **Breeze:** an AI assistant that researches companies and sums up records
+- **App marketplace:** over 2,000 connections
+- **Sequences and forecasting:** on Professional
 
-- Sequences cost three times a Nimble seat
-- A lot of system for a small team
+**Pros**
 
-#### Price and plans
+- **Room to grow:** You can add marketing and service tools without moving your data.
+- **Free to start:** Two people can use the CRM at no cost.
+- **Free view-only seats:** Managers or finance can look things up on a paid plan without a paid seat.
 
-- **Free:** $0 for 2 users
-- **Starter:** from $20 per seat a month
-- **Professional:** $90 to $100, plus onboarding
+**Cons**
+
+- **Sequences are expensive:** They need Professional, at about three times the price of a Nimble seat.
+- **Onboarding fee:** Professional adds $1,500 once.
+- **More to set up:** A team of four may not use much of the platform.
+
+HubSpot is worth it when marketing will use it as well. If you only want a contact manager with follow-ups, Nimble gives you sequences for $29.90 a seat.
 
 ### 11. Brevo
 
-Some Nimble accounts are really a mailing list with a CRM around it. If yours is, [Brevo](https://www.brevo.com/) comes at it from the right side. It's an email marketing tool first, and you can build a sales pipeline on its free plan.
+- **Best for:** Businesses that mainly send newsletters
+- **Pricing:** Free for up to 300 emails a day. Starter is $9 a month, Standard is $18 and Professional is $499
 
-It charges by how many emails you send, starting at 5,000 a month for $9.
+[Brevo](https://www.brevo.com/) is an email marketing platform that includes a simple sales pipeline. It's a practical choice if your Nimble account is mostly a mailing list and deals come second.
 
-**The catch** is people. Its Starter plan is described as best for single users, and several users with 10 seats come with Professional at $499. For four colleagues sharing contacts, that's a poor fit.
+The price depends on how many emails you send, starting with 5,000 a month on Starter for $9. That's cheaper than paying for a CRM seat and an email add-on, as long as one person does the sending.
 
-#### Pros
+Here are Brevo's main features:
 
-- Strong newsletters at a low price
-- A free plan with a pipeline
+- **Email campaigns:** up to 300 emails a day on Free
+- **Sales pipeline:** track deals at each stage, on the free plan
+- **Transactional emails:** receipts and password resets, on every plan
+- **Marketing automation:** from Standard
+- **A/B testing and landing pages:** from Standard
+- **Sales extras:** phone calls, meeting booking and a shared inbox, so check which plan you need for each
 
-#### Cons
+**Pros**
 
-- Made for sending to many, not remembering one
-- Team seats get expensive
+- **Low-cost newsletters:** You can send 5,000 emails a month for $9.
+- **A pipeline on the free plan:** You can track a few deals beside your campaigns.
+- **Automation at $18:** Standard adds marketing automation for less than one Nimble seat.
 
-#### Price and plans
+**Cons**
 
-- **Free:** $0, up to 300 emails a day
-- **Starter:** $9 a month
-- **Standard:** $18 a month, with marketing automation
+- **Starter is for one person:** Brevo describes it as best for single users.
+- **Team seats cost more:** Ten seats come with Professional, at $499 a month.
+- **Less focus on each contact:** It's designed for sending to a list, so relationship history gets less attention.
 
-## What four people would pay
+Brevo fits one marketer with a growing list. For four people who share contacts and follow up individually, folk or Capsule is a better match.
+
+## What a team of four would pay
+
+This table uses the plan closest to what Nimble includes, so you can see what changes along with the price:
 
 | Tool and plan | Per month | What you'd give up from Nimble |
 |---|---|---|
@@ -388,37 +484,39 @@ It charges by how many emails you send, starting at 5,000 a month for $9.
 
 All prices are billed yearly, except Less Annoying CRM, which has one monthly price.
 
-## How to move your people out of Nimble
+## How to move from Nimble to another CRM
 
-The contacts are the easy part. What you'll miss is the reason you know them.
+Exporting contacts is quick. The context around them, such as how you met and when to follow up, needs a little more care.
 
 ```steps
-1. Tidy your tags first: In Nimble a tag is often the only record of how you met someone. Merge the doubles, delete the mysteries, and make them a column in your file.
-2. Move only the people you'd recognize: If you can't say who someone is, leave them behind.
-3. Write down your reminders: Your list of who to contact every month or quarter may not travel. Note it down before you cancel.
-4. Connect your mailbox to the new tool: Check in the trial whether it brings in old emails, or only new ones.
-5. Let running sequences end: Or you'll email the same person from two systems, and they will notice.
+1. Clean up your tags: In Nimble, a tag is often the only record of how you met someone. Merge duplicates, remove the ones nobody understands, and export the rest as a column.
+2. Choose which contacts to move: Leave out people you no longer recognize, so the new CRM starts with a list you can use.
+3. Save your reminders: Your monthly or quarterly contact reminders may not be exported, so write them down before you cancel.
+4. Test the email sync: During the trial, check whether the new tool imports past emails or only new ones.
+5. Finish active sequences: Let them end before you start new ones, so nobody gets emails from both systems.
 ```
 
-## So which one?
+## Which Nimble alternative should you choose?
 
-For the fundraising consultancy I'd try folk Premium and Capsule Growth side by side, and let the week decide. folk if the work comes from staying close to people. Capsule if the work is the trouble.
+Start with the job you need done. For the fundraising consultancy, folk Premium and Capsule Growth are the two to try side by side. folk is stronger if new work comes from staying close to people, and Capsule is stronger if managing the projects takes most of your time.
 
-And if there's nothing wrong with Nimble except that you stopped opening it, a new CRM will fix that for about a month.
+If you manage a sales team, look at Nutshell first. If your list of prospects is running short, try Omniscient.
+
+Most of these tools have a free trial or a free plan, so you can import a small group of contacts and use it for a real week of work before you decide. We hope this makes the choice easier.
 
 ```faq
 Q: What is the best alternative to Nimble CRM?
-A: folk, if you want the same focus on relationships. Dex suits one person keeping up a network, and Nutshell suits a sales team that needs reports and lead rules.
+A: folk is the closest if you want the same focus on relationships. Dex suits one person keeping up a network, and Nutshell suits a sales team that needs reports and lead assignment rules.
 Q: Is there a free alternative to Nimble?
-A: Capsule is free for 2 users with 250 contacts, HubSpot is free for 2 users, and Clarify has a free plan with unlimited seats and a monthly credit limit.
+A: Yes. Capsule is free for 2 users with 250 contacts, HubSpot is free for 2 users, and Clarify has a free plan with unlimited seats and a monthly credit limit.
 Q: What does Nimble cost?
-A: $29.90 per seat a month billed yearly, or $35.90 billed monthly, with 25,000 contacts for the account. Email marketing adds $15 a month and web chat with forms adds $12.
+A: Nimble costs $29.90 per seat a month billed yearly, or $35.90 billed monthly, with 25,000 contacts for the account. Email marketing adds $15 a month, and web chat with forms adds $12.
 Q: What's cheaper than Nimble?
-A: Less Annoying CRM at $15 a user. Nutshell and Capsule also start lower, though their cheapest plans leave more out.
+A: Less Annoying CRM is $15 a user a month. Nutshell and Capsule also start lower, though their cheapest plans leave out more features.
 Q: Which Nimble alternative works with Outlook?
-A: folk, Salesflare, Capsule, Less Annoying CRM and Omniscient all connect to Outlook. Copper is made for Google.
+A: folk, Salesflare, Capsule, Less Annoying CRM and Omniscient all connect to Outlook. Copper is made for Google Workspace.
 ```
 
 ```cta
-Know everyone already, and need the people you don't? Try Omniscient free for 14 days.
+Find new clients and keep every conversation in one place. Try Omniscient free for 14 days.
 ```

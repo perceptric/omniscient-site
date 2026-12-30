@@ -147,7 +147,7 @@ Here are Nutshell's main features:
 - **Automatic follow-ups cost more:** They need Pro, at $42 a user.
 - **Newsletters are an add-on:** Email marketing starts at $25 a month.
 
-Choose Nutshell if you'd like the connection to work without having to learn how. Two people pay $26 a month on Foundation, which is the lowest paid price here. If you get large batches of leads from events, budget for Growth instead.
+Choose Nutshell if you'd like the connection to work without having to learn how. Two people pay $26 a month on Foundation, which is the lowest paid price in the chart. If you get large batches of leads from events, budget for Growth instead.
 
 ### 3. HubSpot
 
@@ -254,7 +254,7 @@ Here are Pipedrive's main features:
 
 **Cons**
 
-- **Zapier is required for your form:** There's no Squarespace link of its own in the lower plans.
+- **Zapier is required for your form:** The only way around it is Pipedrive's own web forms, which come with Premium.
 - **Lite leaves out two basics:** Email sync and automations start on Growth.
 - **No free plan:** You have 14 days to decide.
 
@@ -289,7 +289,7 @@ Here are Less Annoying CRM's main features:
 
 - **Predictable cost:** Every feature is included, so the price only changes if you add a person.
 - **The daily email does much of the work:** You can follow up on time without logging in first.
-- **Help from a person:** Phone support is free, which is rare at this price.
+- **Help from a person:** You can call the support team for free, even during the trial.
 
 **Cons**
 
@@ -348,7 +348,7 @@ Here are Omniscient's main features:
 
 - **Business contacts only:** It finds people at companies, so it can't help you reach homeowners.
 - **No link to Squarespace's forms:** You'd have to replace your form with Omniscient's.
-- **The highest price in this comparison:** Two people pay $78 a month on Email.
+- **The highest price in the chart:** Two people pay $78 a month on Email.
 
 Omniscient makes sense if you want more business customers and you're ready to contact them first. One seat, at $39 a month, may be enough if only one of you does the outreach. If all your work comes from homeowners, Capsule or HubSpot is a better use of your budget.
 

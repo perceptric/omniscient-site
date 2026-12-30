@@ -17,7 +17,7 @@
     },
     {
       "id": "time",
-      "claim": "One day of five = 20%",
+      "claim": "One day of five = 20%; half of it is half a day a week",
       "status": "math",
       "evidence": "Sample week"
     },
@@ -41,9 +41,15 @@
     },
     {
       "id": "order",
-      "claim": "Way number 11 and the other numbers in the table refer to the list above",
+      "claim": "Numbers 1 to 15 in the overview, the table and the Omniscient list (ways 6 to 11, 12 to 15) refer to the article's own headings",
       "status": "example",
       "evidence": "The article's own list"
+    },
+    {
+      "id": "omniscient-limits",
+      "claim": "Omniscient has no phone dialer and no bulk marketing email; call notes start on Pro",
+      "status": "supported",
+      "evidence": ".claude/skills/omniscient-positioning/SKILL.md and https://tryomniscient.com/pricing (read December 29, 2026)"
     }
   ]
 }

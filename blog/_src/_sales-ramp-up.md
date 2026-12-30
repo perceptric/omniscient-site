@@ -5,39 +5,37 @@ target_keyword: "sales ramp"
 meta_description: "Sales ramp-up is the time a new rep needs to sell at full speed. Work out what yours costs, set a fair ramp quota and follow a 90-day plan you can copy today."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "How long a new rep really needs, what each month costs you, and a 90-day plan with quotas that make sense."
+updated: 2026-12-30
+summary: "How long a new rep needs, what each month costs you, and a 90-day plan with quotas that rise as they learn."
 ---
 
 # Sales Ramp-Up: How to Onboard Reps Faster (2027)
 
-Lena's first day. She gets a laptop, a mug and a folder with 140 slides. She sits next to somebody called Pete, who's supposed to show her the ropes, and Pete has a target to hit this month, so what she learns is how the back of Pete's head looks during a phone call.
+A new sales rep needs time before they sell at full speed, and how much time depends a lot on the plan you give them. When a new hire starts slowly, the cause is often missing preparation, such as no clear order for learning things or a mentor who's too busy to help.
 
-Eight weeks later her manager asks why she hasn't sold anything.
-
-I'd ask what she'd been given to sell with. A lot of slow starts have little to do with the new person. They come from the plan, or from the lack of one, and that's good news, because a plan is something you can fix before the next hire.
+This guide helps you estimate how long your ramp should take and what it costs. You'll also get a 90-day onboarding plan to copy, a fair way to set quotas in the first months, and early signs that tell you whether it's working.
 
 **Sales ramp-up is the time between a rep's first day and the month they first sell at the level you expect from an experienced rep.** As a rule of thumb, it can't be shorter than the time to learn the basics plus one full sales cycle.
 
 ## How long should a sales ramp take?
 
-Do this sum before you promise anybody anything:
+You can estimate it before you hire, using this formula:
 
-**Ramp = time to learn the basics + one sales cycle + a bit of practice**
+**Ramp = time to learn the basics + one sales cycle + time to practice**
 
-Say you sell water filter systems to restaurants and gyms. Your reps need about three weeks before they can hold a decent conversation alone. A sale takes six weeks from first visit to signature. Then give her three or four weeks to do it a few times.
+Say you sell water filter systems to restaurants and gyms. A new rep needs about three weeks before they can hold a good conversation alone. A sale takes six weeks from the first visit to a signature. Then allow three or four weeks to practice.
 
-3 + 6 + 4 = 13 weeks. So three months, and that's if all goes well.
+3 + 6 + 4 = 13 weeks, or about three months if everything goes well.
 
-If your own sales take five months, a new rep can't be at full speed in three. It isn't possible, whatever the hiring plan says. You can judge her on other things in the meantime, and we'll get to those.
+If your own sales cycle is five months, a new rep can't reach full speed in three, because their first deals won't have had time to close. In that case, measure them on earlier steps first. The quota section below shows how.
 
 ## What a slow ramp costs
 
-An experienced rep at the filter company brings in $30,000 a month. Now suppose Lena gets a couple of warm deals to start with, and needs a bit longer than the perfect three months to reach full speed:
+An experienced rep at the filter company brings in $30,000 a month. Suppose the new hire starts with a couple of warm deals and needs a little longer than the ideal three months to reach full speed:
 
 ![A new rep's monthly sales: nothing in month 1, 25% of a full rep's in month 2, 50% in month 3, 75% in month 4 and 100% in month 5](ramp.svg "What a new rep brings in on the way to $30,000 a month")
 
-| Month | Sells | Short of a full rep by |
+| Month | Sells | Below a full rep by |
 |---|---|---|
 | 1 | $0 | $30,000 |
 | 2 | $7,500 | $22,500 |
@@ -46,53 +44,53 @@ An experienced rep at the filter company brings in $30,000 a month. Now suppose 
 | 5 | $30,000 | $0 |
 | **Total gap** | | **$75,000** |
 
-So every new hire comes with a $75,000 hole, on top of her salary. If you could take one month out of that curve, you'd fill somewhere around $15,000 of it, per person.
+In this example, each new hire comes with a $75,000 gap in sales, on top of their salary. Shortening the ramp by one month would recover around $15,000 of it per person.
 
-There are two things to take from this. Good onboarding pays for itself quickly. And if you need more sales in June, you should be hiring in January.
+Two practical points follow. Time spent on good onboarding can pay for itself quickly. And hiring needs to start early: if you want more sales in June, a rep with this ramp should start in January.
 
 ## A 90-day sales onboarding plan
 
-The big idea is to give her things in the order she'll use them. She doesn't need the whole product in week one. She needs to understand the customer.
+The plan below teaches things in the order a rep will use them. Understanding the customer comes first, because it makes the product details easier to learn and remember.
 
 ### Before day one
 
-Decide who's responsible for her, and take some of that person's target away. This is the step I'd fight for. If helping Lena costs Pete his bonus, he'll be kind, and he'll be busy.
+Choose one experienced rep to be the new hire's mentor, and lower that person's target while they help. If mentoring costs them part of their bonus, they'll have to choose between their own deals and the new hire, and the support usually suffers.
 
-Also have her accounts, calendar and phone ready. Nothing says "we weren't expecting you" like two days without a login.
+Have accounts, calendar and phone ready as well. It lets the rep start learning on the first morning, and it shows that you've prepared for them.
 
-### Weeks 1 and 2: the customer
+### Weeks 1 and 2: learn about the customer
 
-- Listen to ten calls: five that led to a sale and five that didn't. Ask her to write down what the *customer* said.
-- Go and see two customers. For the filter company: stand in a restaurant kitchen and ask the chef what the water was like before.
-- Read the notes of the last ten lost deals.
-- Learn the three problems people buy it for, and the words they use.
+- Listen to ten calls: five that led to a sale and five that didn't. Ask the rep to write down what the *customer* said.
+- Visit two customers. For the filter company, that could mean talking to a restaurant's chef about the water before and after the filter.
+- Read the notes from the last ten lost deals.
+- Learn the three main problems people buy it for, and the words they use to describe them.
 
-At the end of the second week, she explains to you, in five minutes, who buys filters and why. If that's clear, everything after it goes faster. If it isn't, stay here a bit longer.
+At the end of week two, ask the rep to explain in five minutes who buys filters and why. If the explanation is clear, they're ready for the next stage. If it isn't, spend a few more days here, since the later weeks depend on it.
 
-### Weeks 3 and 4: the conversation
+### Weeks 3 and 4: practice the conversation
 
-- She sits in on Pete's meetings, and has one job in each, such as asking the questions at the start.
-- You practice the first five minutes of a call together until she's bored of it.
-- She makes her first calls to small places, where a mistake is cheap.
-- She learns prices and the five questions everyone asks.
+- The rep joins the mentor's meetings and takes one part in each, such as asking the opening questions.
+- Practice the first five minutes of a call together until it feels natural.
+- Make the first calls to small accounts, where there's less at stake.
+- Learn the prices and answers to the five most common questions.
 
-### Weeks 5 to 8: her own deals, with company
+### Weeks 5 to 8: run deals with support
 
-- She runs the meetings, and somebody sits next to her in the first few.
-- Once a week you go through one of her calls together, for 20 minutes.
-- By the end of week eight she has ten open deals she found or was given.
+- The rep leads meetings, with somebody beside them for the first few.
+- Once a week, review one of their calls together for 20 minutes.
+- By the end of week eight, aim for ten open deals, whether the rep found them or was given them.
 
-### Weeks 9 to 13: on her own
+### Weeks 9 to 13: work independently
 
-- She runs her deals and brings the hard ones to the weekly review.
-- First signatures should arrive.
-- At the end, you sit down and look at the numbers together, with no surprises for either of you.
+- The rep runs their own deals and brings the difficult ones to the weekly review.
+- The first signatures should arrive in this period.
+- At the end, go through the results together. If you've met every week, neither of you should be surprised.
 
-Here's the short version to print:
+Here's a short version you can copy:
 
 ```
 90-DAY RAMP PLAN            Name:
-Helper:                     (target reduced by   %)
+Mentor:                     (target reduced by   %)
 
 WEEKS 1-2   Knows the customer
   [ ] 10 calls heard, notes on what customers said
@@ -104,12 +102,12 @@ WEEKS 3-4   Can hold the conversation
   [ ] First 5 minutes practiced
   [ ] 40 first calls to small accounts
 
-WEEKS 5-8   Runs it with company
+WEEKS 5-8   Runs deals with support
   [ ] 8 meetings led
   [ ] 1 call reviewed each week
   [ ] 10 open deals
 
-WEEKS 9-13  Runs it alone
+WEEKS 9-13  Works independently
   [ ] First sales
   [ ] Every deal has a next step
   [ ] Review of the 90 days, both ways
@@ -117,13 +115,13 @@ WEEKS 9-13  Runs it alone
 
 ## Set quotas that match the ramp
 
-If Lena gets a full target from month one, she learns to miss it. Miss it for three months and it stops meaning anything, including later, when it should.
+A full target in month one is out of reach for most new reps. Missing it several months in a row can hurt their confidence, and it makes the target feel less important when they could reach it.
 
-Give her a target that climbs with the curve. And in the first weeks, count what she can control:
+Instead, let the target rise with the ramp. In the first weeks, measure activities the rep can control:
 
 ```graphic
 kind: table
-# Lena's targets, month by month
+# Targets for a new rep, month by month
 Month | Main target | Sales target
 1 | [= Learning] Explains the customer, 40 calls | $0
 2 | [= Activity] 8 meetings, 5 open deals | $7,500
@@ -132,54 +130,58 @@ Month | Main target | Sales target
 5 | [+ Full target] | $30,000
 ```
 
-Where does the $30,000 come from in the first place? Not from the number the company needs divided by the number of reps, though that's how it's often done. Take what your experienced people actually sold in the last twelve months, line them up, and use the one in the middle. If your target is higher than what the middle person has ever reached, you've written a wish.
+It's also worth checking how you set the full target. Some companies divide the revenue they need by the number of reps, which can give a figure nobody has reached. A safer way is to list what your experienced reps sold over the last twelve months and use the one in the middle. That gives new hires a goal you know is possible.
 
-Some companies also guarantee part of the bonus while someone's ramping. It's fair, because she can't influence much yet, and it gives good people a reason to stay past week ten.
+Some companies also guarantee part of the bonus during the ramp. New reps have little influence on sales in the first weeks, so this can make the job more secure and help you keep good people.
 
-## How to tell if it's going well
+## How to tell if the ramp is working
 
-Sales come too late to tell you anything in the first two months. These come earlier:
+In the first two months, sales figures arrive too late to guide you. These signs appear earlier:
 
-- **Week 2:** Does she talk about customers, or about the product?
-- **Week 4:** Do people agree to a second conversation with her?
-- **Week 8:** Are her deals moving, or have they all been sitting in the same stage since week five?
-- **Week 13:** Is she asking harder questions than she did in week four?
+- **Week 2:** Can the rep talk about customers and their problems, as well as the product?
+- **Week 4:** Do prospects agree to a second conversation?
+- **Week 8:** Are deals moving forward, or have they stayed in one stage since week five?
+- **Week 13:** Are the rep's questions more advanced than in week four?
 
-If something's off, look for the stage where she gets stuck. Lots of first meetings and no second ones? Practice the end of the meeting. Good meetings and no signatures? Check if she's meeting the person who decides.
+If something isn't working, find the stage where deals stop. Many first meetings with few second ones suggest practicing how to close a meeting with a clear next step. Good meetings without signatures may mean the rep isn't reaching the person who decides.
 
-Then ask yourself an honest question: did we do our part? Did she get the ten calls, the visits, the weekly 20 minutes? If you skipped half of the plan, you don't know yet whether she can sell.
+Check your side of the plan too. If the ten calls, the customer visits or the weekly reviews were skipped, it's too early to judge the rep's ability.
 
-And if you did all of it, and by week 13 nothing's moving, talk about it openly and soon. Waiting till month nine isn't kindness.
+If the plan was followed and nothing has moved by week 13, talk about it openly and soon. An early conversation gives the rep a fair chance to change something, or to find a role that suits them better.
 
 ## Growing from one rep to a small team
 
-The first hire is the hard one, because you're still working out what to teach. So I'd do it in this order:
+The first hire is often the hardest, because you're still learning what to teach. This order can help:
 
-1. **Sell it yourself first.** Until you've sold it 10 or 15 times, you can't explain how it's done.
-2. **Write down what works while you're doing it.** Not a manual. A page: who buys, what they ask, what you answer.
-3. **Hire one, or better two.** With two at once, you find out if a problem is the person or the plan.
-4. **Fix the plan from what they struggled with.** They're the best editors you'll ever have. Ask them in week six what nobody told them.
-5. **Then hire the next ones.** Wait until the first are at full speed, if you can afford to. Otherwise your only good reps spend the whole year teaching.
+1. **Sell it yourself first.** After 10 or 15 sales, you'll have a good idea of what works and can explain it to somebody else.
+2. **Write down what works as you go.** One page is enough: who buys, what they ask and what you answer.
+3. **Hire one rep, or two if you can afford it.** With two at once, it's easier to see whether a problem comes from the person or the plan.
+4. **Improve the plan with their feedback.** Ask them in week six what they wish they'd been told earlier.
+5. **Then hire the next ones.** If you can, wait until the first reps are at full speed, so they have time to mentor.
 
-## What makes the biggest difference
+## Three changes that help the most
 
-If you can only do three things from this page, do these:
+If you can only do part of this plan, begin here:
 
-- **Let her hear real customers in the first week.** An hour of calls beats a day of slides.
-- **Give her helper the time.** Officially, with a lower target.
-- **Keep what you know where she can find it.** Otherwise it lives in Pete, and Pete's on the phone.
+- **Let new reps hear real customers in the first week.** They'll learn the questions, the objections and the wording that buyers use.
+- **Give the mentor official time.** A lower target makes the support reliable.
+- **Keep knowledge where new reps can find it.** That includes past conversations, prices and answers to common questions, so they don't have to wait for a colleague.
 
-That last one is what a CRM can help with. In [Omniscient](/for/sales/), ours, every email and meeting with a customer is on their record, so when Lena takes over an account, she can read what happened. Or she can ask: "Why did Gym Central say no last year?" and get the answer with the quote and the date. You can put your price list and playbook into [Knowledge](/product/knowledge/), so that she can ask how you answer "isn't tap water fine?" without interrupting anyone. And your way of preparing for a meeting can be saved as a [skill](/product/skills/) that everybody uses.
+A CRM can help with the third one. **[Omniscient](/for/sales/)** is an agentic CRM that keeps every email and meeting on the customer's record, so a rep who takes over an account can read what happened before. These features are useful during a ramp:
 
-![The skills library in Omniscient, with ready-made skills such as Find leads, Research an account and Draft an email](/assets/blog/product/skills.webp "How your team does a job, written down once and shared with the next hire")
+- **Ask Otto:** A rep can ask, "Why did Gym Central say no last year?" and get an answer with the quote and the date. It's on the Pro plan.
+- **[Knowledge](/product/knowledge/):** You add your price list and playbook, and Otto uses them to answer questions such as how you respond to "Why not use tap water?"
+- **[Skills](/product/skills/):** You can save your way of preparing for a meeting, so everyone on the team follows the same steps. Skills are on the Pro plan too.
 
-It doesn't have scorecards or a coaching area for managers, and it isn't training software. If you're hiring twenty people at a time, you'll want a tool made for that. For one or two new people, a shared page, a calendar and somebody who has time will take you most of the way.
+![The skills library in Omniscient, with ready-made skills such as Find leads, Research an account and Draft an email](/assets/blog/product/skills.webp "The skills library in Omniscient, with ready-made skills your team can share")
+
+Pro costs $139 a seat a month, billed yearly. Omniscient doesn't have scorecards or a coaching view for managers, and it isn't training software. If you're hiring twenty people at a time, choose a dedicated sales training tool. For one or two new reps, a shared page, a calendar and a mentor with enough time will cover most of what you need.
 
 ## Conclusion
 
-A new rep is quick when she knows the customer, has somebody with time to help, and gets a target she could actually reach. None of that is expensive.
+New reps get up to speed faster when they understand the customer, have a mentor with time to help and work toward a target they can reach. Most of that takes planning more than budget.
 
-If you've got someone starting next month, do one thing today: pick ten calls or ten email threads for her to go through. Five yeses and five noes. That's her first week, and it's better than the slides.
+If someone's starting soon, choose ten calls or email threads for them today, five that led to a sale and five that didn't. That gives them a strong first week. We hope your next hire settles in well.
 
 ```faq
 Q: What is sales ramp-up time?
@@ -187,11 +189,11 @@ A: It's how long a new salesperson takes to reach the level you expect from an e
 Q: How long does it take to ramp up a new sales rep?
 A: Add the weeks it takes to learn the basics to the length of your sales cycle, plus a few weeks of practice. With three weeks of learning and a six-week cycle, that's about three months. Longer sales take longer.
 Q: How do you calculate a ramp quota?
-A: Start from the full target and use a rising share of it, for example 0%, 25%, 50%, 75% and 100% over five months. Match the steps to how your last few hires really developed.
+A: Start from the full target and use a rising share of it, for example 0%, 25%, 50%, 75% and 100% over five months. Match the steps to how your last few hires developed.
 Q: What should a 30-60-90 day sales plan include?
 A: In the first 30 days, learning about customers and practicing conversations. By 60, running meetings with support. By 90, handling deals alone, with a review of what worked at the end.
 Q: How can you shorten sales ramp-up?
-A: Let new reps hear real customer calls in the first week, give their helper a lower target so there's time to help, and review one of their calls every week. Teach things in the order they'll use them.
+A: Let new reps hear real customer calls in the first week, give their mentor a lower target so there's time to help, and review one of their calls every week. Teach things in the order they'll use them.
 ```
 
 ```cta

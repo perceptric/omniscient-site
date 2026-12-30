@@ -11,25 +11,21 @@ summary: "The 7 best CRMs for Wix, picked for small local businesses, with what 
 
 # 7 Best CRMs for Wix Users in 2027
 
-You're lying halfway inside a grand piano when your phone buzzes. It's the Wix app. Somebody has filled in your contact form.
+If you run a local service business, new requests often come in through your Wix site while you're out on a job. By the end of the day, it's easy to forget who wrote, what they needed, and whether anyone called them back.
 
-You've got a tuning lever in one hand and a flashlight in your teeth, so you'll look at it later. And then there's the next house, and the traffic, and dinner.
+A CRM keeps track of that for you. It's one list of everyone who's been in touch, with what they asked for and who's following up.
 
-If you run a small local business, you know how this goes, even if you've never been inside a piano. The website does its part. The trouble is that new customers always write while you're busy with the ones you've got.
+This post compares the 7 best CRMs for Wix, chosen with small local teams in mind. You'll see the main features of each one, its pros and cons, and what three people would pay. It also covers when Wix's built-in tools are enough, so you don't pay for something you don't need.
 
-A CRM helps you catch up. It's one list of everyone who's asked, with what they need and who's calling them back. In this post, I'll go over the 7 best CRMs for Wix, with an eye on small teams that work with their hands.
-
-Let's say there are three of you, and you tune and repair pianos. You've got homes, two music schools, a hotel, and a church with a very old upright that everyone's scared of. I'll use you as the example all the way through.
-
-By the way, we're the people behind Omniscient, the last tool here. It finds business customers, and most home visits don't need it.
+The examples use a team of three that tunes and repairs pianos for homes, music schools and a hotel. The same points apply to plumbers, gardeners, cleaners, and anyone else who visits customers and hopes to be called again.
 
 ## Is Wix's own CRM enough?
 
-Maybe! Wix has more built in than people think, and you should look there first.
+It might be. Wix has more built in than many people realize, so look there first.
 
-When someone fills in a form on your site, Wix adds them to your contact list by itself. You can make tasks with a due date and give them to someone on your team. You can even have Wix create a task each time a form comes in. So "call Mrs. Lindqvist about the sticky F" can be waiting for you without any other tool.
+When someone fills in a form on your site, Wix adds them to your contact list automatically. You can create tasks with a due date and assign them to someone on your team. You can even have Wix create a task each time a form comes in, so a reminder to call that customer is waiting for you.
 
-I'd use that until it gets annoying. Here's how to tell when it has:
+Use that for as long as it works. This chart shows when it makes sense to add another tool:
 
 ```tree
 # Do you need another CRM for your Wix site?
@@ -39,15 +35,15 @@ How many new requests do you get in a month?
     We forget to call back: Less Annoying CRM, Freshsales
     Nobody knows who's doing what: monday CRM
     It all happens in Gmail: Streak
-  I'd like more schools and hotels: Omniscient
+  We want more business customers: Omniscient
 ```
 
 ## What to look for in a CRM for Wix
 
-- **It works on a phone:** You're in a van, or a church. You won't be opening a laptop.
-- **It connects to your Wix form:** All of the first six have a Wix connection on Zapier, a service that passes information from one app to another. "New form in Wix, new contact in the CRM."
-- **You can learn it in an evening:** If it needs a course, it won't get used.
-- **It can remind you a year from now:** Pianos need tuning again. So do boilers, chimneys, and gardens. Your next customer is often your last one.
+- **It works on a phone:** You'll mostly use it between jobs, so the mobile version has to be easy to read and update.
+- **It connects to your Wix form:** The first six all have a Wix connection on Zapier, a service that passes information from one app to another. A rule could say "new form in Wix, new contact in the CRM."
+- **You can learn it in an evening:** Small teams rarely have time for training, and a CRM that's hard to learn stays empty.
+- **It can remind you a year from now:** Pianos need tuning again, and so do boilers, chimneys and gardens. Past customers are often your easiest source of work.
 
 ## 7 best CRMs for Wix in 2027
 
@@ -60,27 +56,24 @@ Freshsales | freshsales.io | Zapier | [$27](https://www.freshworks.com/crm/prici
 Zoho CRM | zoho.com | Zapier | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | No budget
 monday CRM | monday.com | Zapier | [$36](https://mondaycrm.ai/pricing) | Requests and jobs together
 HubSpot | hubspot.com | Zapier | [$60](https://www.hubspot.com/products/sales) | Letting people book a visit
-Streak | streak.com | Gmail | [$147](https://www.streak.com/pricing) | Gmail fans
+Streak | streak.com | Gmail | [$147](https://www.streak.com/pricing) | Teams that work in Gmail
 Omniscient | tryomniscient.com | API | [$39 for one](/pricing/) | Finding schools and hotels
 ```
 
 ![Monthly price for three people: Zoho CRM $0, Freshsales $27, monday CRM $36, Omniscient for one $39, Less Annoying CRM $45, HubSpot $60, Streak $147](/assets/blog/best-crm-for-wix/three-people.svg)
 
-I've counted one seat for Omniscient, since only one of you would need to look for new business.
+Omniscient is counted with one seat, since only one person would need to look for new business.
 
 ### 1. Less Annoying CRM
 
-- **Best for:** Small teams that want to be done with this by tonight
+- **Best for:** Small teams that want something simple they can set up today
 - **Pricing:** $15 per user a month, plus tax
-- **What I like:** You get an email every morning with who to call
 
-The name is a promise, and I think they've kept it. Every customer gets one page. You'd put down the kind of piano, when you last tuned it, and that the dog is friendly but the parrot isn't.
+Less Annoying CRM is a contact manager made for small businesses. Every customer gets one page for notes, tasks, emails and meetings. A piano tuner could record the make of the instrument, the date of the last visit, and how to get into the building.
 
-You can set a reminder on any contact. So when you leave Mrs. Lindqvist's house in May, you add "call about next tuning" for the following spring, and forget about it. When the day comes, she's in your morning email.
+You can set a reminder on any contact, however far ahead it is. After a visit in May, you add "call about the next tuning" for the following spring. When the day comes, that customer appears in the list the CRM emails you every morning.
 
-I love that for your kind of work. A yearly reminder for every customer might bring in more money than your whole website.
-
-If you get stuck, you can phone them. A person helps you, and it's free. Your Wix form comes in through Zapier.
+For repeat work, those yearly reminders can be worth more than any other feature, because they bring back customers who already know you. Your Wix form connects through Zapier.
 
 Here are Less Annoying CRM's main features:
 
@@ -96,33 +89,30 @@ Here are Less Annoying CRM's main features:
 - **File storage:** 25GB for each user
 - **Integrations:** Mailchimp and Zapier
 
-Here are some things I like about Less Annoying CRM:
+**Pros**
 
-- There's one plan, so there's nothing to compare
-- It's great for customers who come back every year
-- It works on iPhone and Android
+- **Well suited to repeat customers:** Long-term reminders arrive by email, so nobody has to check a calendar.
+- **One plan with everything:** You don't need to compare tiers or worry about a feature being locked.
+- **Real phone support:** You can call for help at no extra cost, even in the trial.
 
-Here are some cons:
+**Cons**
 
-- There's no free plan, though you get 30 days to try it
-- You need Zapier for your Wix form
-- It looks a bit old-fashioned
+- **No free plan:** You get 30 days to try it, and then it's $15 a person.
+- **Zapier is needed for your Wix form:** That's a second service to set up.
+- **A dated look:** The interface is clear, but it feels older than the other tools here.
 
-Overall, this is the one I'd pick for the three of you. It costs $45 a month plus tax, and nobody has to become the computer person.
+This is the best match for most small service teams. Three people pay $45 a month plus tax. If you win most jobs by phone and want calling inside the CRM, look at Freshsales.
 
 ### 2. Freshsales
 
-- **Best for:** Teams that would rather call than type
+- **Best for:** Teams that win work over the phone
 - **Pricing:** Growth is $9 per user a month, billed yearly
-- **What I like:** Phone, chat, and email are all in there from the first plan
 
-People who need a tuner usually call or write to more than one. If you ring back first, you've got a good chance, because everybody would like to stop looking.
+Freshsales is a CRM with phone, chat and email built into its first plan. That's useful for local services, because people who need a job done often contact several companies, and a quick call back gives you a better chance.
 
-Freshsales has the phone inside the CRM. The request comes in, you open the contact, and you call from there. The board shows you which requests are new, which have a price, and which are booked.
+When a request arrives, you open the contact and call from there, then add your notes. A board shows which requests are new, which have a price, and which are booked.
 
-At $27 a month for three, you'd have a hard time finding a phone and a CRM for less. (I should say that the price covers the software. Ask them what the calls themselves cost where you live.)
-
-One thing to check when you set it up: the Wix connection on Zapier is called "Freshsales Classic". Try it in the 14-day trial and make sure it finds your account.
+Ask Freshsales what calls cost in your country, because the plan price covers the software. Also check the Zapier connection during the trial. The one for Wix is called "Freshsales Classic", so make sure it finds your account.
 
 Here are Freshsales's main features:
 
@@ -135,33 +125,32 @@ Here are Freshsales's main features:
 - **Contact scoring:** see who to call first, from Pro
 - **Forecasting insights:** on Enterprise
 
-Here are some things I like about Freshsales:
+**Pros**
 
-- It's one of the cheapest paid options here
-- You can write down what someone said right after you hang up
-- There's room to grow if you hire people
+- **Calling on the lowest plan:** You can phone a customer from their record and write down the result right away.
+- **Low cost for a team:** Three people pay less here than on any other paid team plan in this comparison.
+- **Simple automation included:** Basic workflows come with Growth, which helps you assign new requests.
 
-Here are some cons:
+**Cons**
 
-- Automatic follow-ups start on Pro, which is $39 a user
-- You need Zapier for your Wix form
-- It was made for sales teams, so some of it won't mean much to a piano tuner
+- **Automatic follow-ups cost much more:** They start on Pro, at $39 a user.
+- **The Wix connection needs checking:** It goes through Zapier and is listed under an older product name.
+- **Built for sales teams:** Features such as scoring and forecasts won't matter to most local services.
 
-Overall, it's a good one if the phone is how you win work. If you mostly text and email, you'd be paying for the best part and not using it.
+Freshsales is excellent value if you spend a lot of time calling customers. Three people pay $27 a month on Growth, before the cost of calls. If you mostly text and email, Less Annoying CRM will be simpler to use.
 
 ### 3. Zoho CRM
 
 - **Best for:** Three people and no budget
 - **Pricing:** Free for up to three users
-- **What I like:** The free plan has automations in it
 
-Zoho's free plan covers three users. You are three users. Lovely.
+Zoho CRM is a full-size CRM with a free plan that fits a team of three. You get contacts, deals, web forms and up to 5,000 records, which is enough for years of customers in most local businesses.
 
-You get contacts, deals, and 5,000 records, and that's a lot of pianos. You can also set up small automations for free, like creating a follow-up when a new request comes in. A lot of CRMs keep those for the paid plans.
+The free plan also includes automations. For example, you can create a follow-up task whenever a new request comes in, which many CRMs only allow on paid plans.
 
-The price you do pay is time. Zoho can run a company with 500 people, and you'll feel that when you open the settings. I'd turn off everything you don't recognize on the first evening. If you miss something, you can turn it back on.
+In return, you'll need more time to set it up. Zoho is made for companies of many sizes, so there are far more settings than a small team needs. Turning off what you don't use on the first day makes it much easier to work with.
 
-Your Wix form comes in through Zapier. Zoho has web forms too, on every plan, if you'd like to try one of those.
+Your Wix form comes in through Zapier, or you can try one of Zoho's own web forms.
 
 Here are Zoho CRM's main features:
 
@@ -173,31 +162,30 @@ Here are Zoho CRM's main features:
 - **Sales forecasting:** from Standard
 - **Mass email:** 250 a day for the whole company on Standard and 500 on Professional
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- It's $0 for all three of you
-- The automations are free
-- It won't run out of features before you do
+- **Free for the whole team:** All three of you can have a login.
+- **Automation at no cost:** New requests can create their own follow-up tasks.
+- **Plenty of space to grow:** Paid plans add calling, forecasts and automatic follow-ups when you need them.
 
-Here are some cons:
+**Cons**
 
-- It takes a while to set up
-- Connecting your inbox starts on Standard, at $14 a user billed yearly
-- A fourth person means a paid plan
+- **Setup takes a weekend:** You'll need to simplify it before it's comfortable to use.
+- **Inbox connection is a paid feature:** It starts on Standard, at $14 a user billed yearly.
+- **A limit of three users:** A fourth person means everyone moves to a paid plan.
 
-Overall, if $45 a month is too much right now, use this and don't feel bad about it. Give it a proper weekend, though.
+Zoho CRM is the right choice if you can't add a monthly cost yet and someone has time to set it up. Three people pay $0, or $42 a month on Standard. If your time is more limited than your budget, Less Annoying CRM costs $3 more than that and is much quicker to learn.
 
 ### 4. monday CRM
 
 - **Best for:** Seeing new requests and booked jobs on one board
 - **Pricing:** Basic is $12 per seat a month, billed yearly
-- **What I like:** The CRM can be your job schedule too
 
-Your problem might not be forgetting people. It might be that two of you drove to the same church.
+monday CRM is a CRM built from boards you can arrange yourself. It helps most when the difficulty is coordination, such as two people turning up for the same job while another one is missed.
 
-monday CRM is made of colorful boards. A request moves from "asked" to "priced" to "booked", with a name and a date next to it. So anyone can see that Tomas has the hotel on Thursday and nobody has the music school yet.
+A request moves from asked to priced to booked, with a name and a date next to it. Everyone can see who has the hotel on Thursday and that nobody has the music school yet.
 
-You build it the way you like. That's nice if you've got someone who enjoys it, and a chore if you don't. Basic also has five columns per board, so choose them carefully. I'd go for who, what, where, when, and price.
+You design the boards yourself, which takes some thought. Basic allows five columns per board, so choose them carefully. Customer, job, address, date and price would cover most local services.
 
 Here are monday CRM's main features:
 
@@ -209,33 +197,28 @@ Here are monday CRM's main features:
 - **Email sequences and mass emails:** from Pro
 - **24/7 support:** on every plan
 
-Here are some things I like about monday CRM:
+**Pros**
 
-- Everybody sees the same plan for the week
-- You can add people who only look, for free
-- Seats come in packs of three, so it's exactly your size
+- **One plan for the week:** Requests and booked jobs are on the same board, so everyone knows where to be.
+- **Free access for viewers:** A bookkeeper or part-time helper can look without a paid seat.
+- **A pack size that fits:** The smallest pack is three seats, so a team of three doesn't pay for extras.
 
-Here are some cons:
+**Cons**
 
-- A fourth person means paying for five
-- Emails with customers only sync from Standard, at $17 a seat
-- You need Zapier for your Wix form
+- **The next size up is five:** Hiring a fourth person means paying for one empty seat.
+- **Email needs Standard:** Customer emails sync from $17 a seat.
+- **Your Wix form goes through Zapier:** There's no direct link listed.
 
-Overall, get it if "who's going?" is the question you hear most. For remembering customers over the years, Less Annoying CRM does a better job.
+Choose monday CRM if scheduling and handovers cause most of your problems. Three people pay $36 a month on Basic. For staying in touch with customers year after year, Less Annoying CRM does a better job.
 
 ### 5. HubSpot
 
 - **Best for:** Letting people choose a time by themselves
 - **Pricing:** Free for two users, then Starter is from $20 per seat a month
-- **What I like:** The booking link
 
-A tuning visit takes about five messages to arrange. "Tuesday?" "Can't do Tuesday." "Thursday?" "Which Thursday?"
+HubSpot is a larger CRM with a free plan for two people. For a local business, its most useful feature is the meeting link. You save a reply that thanks the customer and includes the link, and they pick a time that's free on your calendar. That replaces the usual string of messages about which day works.
 
-With HubSpot, you save a reply that says thanks and has your meeting link in it. They choose a time that's free on your calendar. You could send it between two jobs, with one thumb.
-
-It's free for two people. With three, everybody moves to Starter, and that's $60 a month. If one of you never touches the office side, two logins may be plenty.
-
-Zapier brings your Wix form in here too. HubSpot also has its own forms and live chat, but be honest about whether you'd answer a chat from inside a piano.
+You also get a page for each customer, email templates, and an app for your phone. Your Wix form connects through Zapier. HubSpot has its own forms and live chat too, though a chat box only helps if someone's free to answer it during the day.
 
 Here are HubSpot's main features:
 
@@ -248,33 +231,30 @@ Here are HubSpot's main features:
 - **Email tracking:** get a notification when someone opens your email
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Far fewer messages about Thursdays
-- Two of you can use it for free
-- The phone app covers iPhone and Android
+- **Customers book their own visits:** You spend less time agreeing on a day, and it works while you're on a job.
+- **Free for two logins:** That can be enough if the third person never handles requests.
+- **Useful on the move:** The app covers iPhone and Android.
 
-Here are some cons:
+**Cons**
 
-- A third login takes you from $0 to $60 a month
-- Automated follow-ups cost $100 a seat, plus $1,500 for onboarding
-- It's a lot of software for three people and a van
+- **A third login costs a lot:** You go from $0 to $60 a month, because everyone moves to Starter.
+- **Automated follow-ups are out of reach for most small teams:** They cost $100 a seat, plus $1,500 for onboarding.
+- **More software than you need:** Much of HubSpot is for marketing and sales departments.
 
-Overall, it's worth trying with two logins. If the booking link alone saves your evenings, you're already ahead.
+HubSpot is worth trying with two logins, since the booking link alone can save you hours of messages. Two people pay $0 and three pay $60 a month. If all three of you need access and price matters, choose Zoho CRM or Freshsales.
 
 ### 6. Streak
 
-- **Best for:** People who do everything in Gmail and like it that way
+- **Best for:** People who do everything in Gmail
 - **Pricing:** Pro is $49 per user a month, billed yearly
-- **What I like:** Your inbox turns into the CRM
 
-Wix emails you when somebody fills in a form. If that goes to Gmail, you're closer to a CRM than you think.
+Streak turns Gmail into a CRM. Wix emails you when somebody fills in a form, so if those emails go to a Gmail address, your requests are already where Streak works.
 
-Streak adds stages to the emails you already get. The message from the music school goes in a box called "Priced", and the one from the lady with the parrot goes in "Booked". You see all of it as a list inside Gmail, and there's no other website to remember.
+You add each email to a pipeline and give it a stage, such as priced or booked. You then see all your open requests as a list inside your inbox, with every message still attached to the job.
 
-It is expensive for three, at $147 a month. If you want Zapier to put your Wix forms in the right box by itself, you'll need Pro+ at $69 a user. On Pro, you'd do that part by hand.
-
-There's a free plan as well. It has handy Gmail tools, like seeing when your email was opened, but no pipelines.
+On Pro, you add new requests to the pipeline by hand. To have Zapier do it from your Wix form, you need Pro+, at $69 a user. The free plan includes handy Gmail tools, such as seeing when your email was opened, but it has no pipelines.
 
 Here are Streak's main features:
 
@@ -286,41 +266,38 @@ Here are Streak's main features:
 - **Automations and integrations:** Zapier, Slack, and Calendly, from Pro+
 - **Setup help:** pipeline setup, data import, and team training on every paid plan
 
-Here are some things I like about Streak:
+**Pros**
 
-- There's hardly anything new to learn
-- Every email stays with the job it's about
-- They help you set up your pipeline on every paid plan
+- **Very little to learn:** If you know Gmail, you already know most of it.
+- **The whole conversation stays with the job:** You don't have to copy messages into another system.
+- **Setup help on every paid plan:** Streak's team can build your pipeline and import your data.
 
-Here are some cons:
+**Cons**
 
-- It only works with Gmail
-- Zapier needs the $69 plan, and everyone has to be on the same one
-- It's the highest price in this list for three people
+- **The highest price here for three people:** Pro comes to $147 a month.
+- **Zapier needs the $69 plan:** Everyone on the team has to be on the same plan, so you'd pay it three times.
+- **Gmail only:** It won't work if anyone uses another email service.
 
-Overall, I'd get it if one person handles all the requests from Gmail. For three of you, the same money buys Less Annoying CRM three times over.
+Streak makes the most sense when one person handles every request from Gmail, at $49 a month. For three people, Less Annoying CRM costs less than a third as much and does the reminders for you.
 
 ### 7. Omniscient
 
 - **Best for:** Getting more schools, hotels, and venues
 - **Pricing:** Email is $39 per seat a month, billed yearly
-- **What I like:** One good customer can be worth twenty small ones
 
-Let's do some sums on the back of a napkin. Mrs. Lindqvist has one piano, and you see her once a year. A music school has fourteen of them, and they get played by children.
+[Omniscient](/) is an agentic CRM for selling to other businesses. For a local service, it's useful when you want larger, regular customers. A home has one piano to tune each year, while a music school might have fourteen.
 
-Schools rarely fill in your form, though. They've got somebody who comes, more or less, and nobody's thought about it since 2019. So you'll have to say hello first.
-
-That's what [Omniscient](/) is good at. You write something like "music schools, theaters, and hotels in Ohio with 10 to 200 people", and Otto, our AI agent, finds them and the person to talk to. Otto drafts the emails as well. Here's a draft for a software customer, so you can see what that looks like:
+Schools and hotels rarely fill in a website form, because they usually have an arrangement already. You'd need to contact them first. You can ask for "music schools, theaters, and hotels in Ohio with 10 to 200 people", and Otto, the AI agent, finds them and the person to talk to. It also drafts the email. This example was written for a software customer:
 
 ![A short outreach email drafted by Otto](/assets/blog/product/otto-email-draft.webp "You ask for an email, and Otto writes it with what it knows about the customer")
 
-If they don't answer, a follow-up goes out a few days later. You're inside a piano at the time, and that's fine.
+If they don't answer, a follow-up goes out a few days later while you're at work.
 
-Sometimes you'll find a place yourself. Say you played a terrible piano in a hotel lobby on vacation. Open the hotel's website, and the Chrome extension helps you find someone there:
+When you come across a place yourself, open its website, and the Chrome extension helps you find someone there:
 
 ![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "The people who work at a company, right next to its website")
 
-You only need one seat for this, and you can keep a cheaper CRM for the home visits. We don't have a ready-made Wix connection. You'd need a developer to link your form to our API, or you can add the business requests by hand, since there won't be many.
+One seat is enough for this, and you can keep a cheaper CRM for home visits. There's no ready-made Wix connection. A developer could link your form to the API, or you can add business requests by hand.
 
 Here are Omniscient's main features:
 
@@ -342,58 +319,60 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- [You can look for the customers you'd love to have](/product/find-leads/)
-- It writes the first email, which is the part everyone puts off
-- One seat is enough to get going
+- **You choose who to approach:** You can [search for the kind of customer you want](/product/find-leads/) by location, type and size.
+- **Help with the first email:** Otto writes a draft, which is useful if you've never contacted businesses before.
+- **Small to start with:** One person can run it on the lowest plan.
 
-Here are some cons:
+**Cons**
 
-- It can't find private homes
-- There's no ready connection to Wix forms
-- It doesn't have a free plan
+- **It can't find private homes:** The search covers people at companies.
+- **No ready link to Wix forms:** You'd need a developer, or you'd type requests in.
+- **No free plan:** There's a 14-day trial, and then it's $39 a month.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-wix&start=crm
 ```
 
-Overall, it's for the day you'd like fourteen pianos in one building. If home visits keep all three of you busy, you can skip it and spend the $39 on lunch.
+Omniscient is a good addition when you want steady work from schools, hotels or offices. One seat costs $39 a month on Email. If home visits already keep your team busy, you don't need it, and Less Annoying CRM will serve you better.
 
 ## How to turn a Wix form into a booked job
 
-The tool matters less than how fast you get back to people. Here's a routine that three busy people can keep up:
+How quickly you reply matters more than which tool you use. This routine is realistic for a small team that's out all day:
 
 ```steps
-1. Make the phone buzz: Get the Wix form into your CRM, and turn on notifications. Send yourself a test.
-2. Reply the same day: If you're on a job, use a saved message, like "Thanks! I'm with a customer until 4 and I'll call you after. What kind of piano is it?"
-3. Give a price range on the call: "Usually between $140 and $180, and I'll tell you for sure when I've seen it" is all they want to know.
+1. Turn on notifications: Get the Wix form into your CRM, and check that your phone alerts you. Send yourself a test.
+2. Reply the same day: If you're on a job, use a saved message, like "Thanks for getting in touch. We're with a customer until 4 and will call you after that. What kind of piano is it?"
+3. Give a price range on the call: "Usually between $140 and $180, and we'll confirm it when we've seen it" gives people enough to decide.
 4. Agree on a day before you hang up: If they need to ask someone, tell them when you'll call back, and put it in the CRM.
-5. Set next year's reminder on the way out: Do it before you start the van.
+5. Set next year's reminder before you leave the job: It takes a few seconds, and it's easy to forget later.
 ```
 
-I'd decide who looks at new requests, too. With three people, take a week each. When it's everybody's job, each of you will be sure that one of the others did it.
+Decide who looks at new requests as well. With three people, taking a week each works well. If it's nobody's job in particular, each of you may assume that someone else has replied.
 
-And after a happy visit, ask one more thing: "Do you know anyone else with a piano that's gone a bit sour?" It feels awkward the first three times. People like being asked, though, and piano people know piano people.
+After a good visit, ask whether the customer knows anyone else who needs the same work. It can feel awkward the first few times, but satisfied customers are often happy to recommend you.
 
 ## What to write down about each customer
 
-Keep it short, so you'll keep doing it:
+Keep it short, so it's easy to keep doing:
 
-- **The job:** The make of the piano, its age, and that one key
-- **Getting in:** Parking, the gate code, the parrot
+- **The job:** For a piano, that's the make, the age, and any keys that cause trouble
+- **Access:** Parking, the gate code, pets
 - **The price:** What you quoted, and what you charged
 - **The next date:** When it should be done again
 
-Next year, you'll call and say, "Hi, it's about your Yamaha. Is the F behaving?" You'll sound like the most organized person they've ever hired.
+When you call next year, you can mention the make of their piano and the repair you did last time. Customers notice that, and it's a good reason for them to stay with you.
 
 ## Which CRM is best for Wix?
 
-I'd get Less Annoying CRM. It's $15 each, the morning email does the remembering, and there's a person on the phone if you need one.
+For most small local teams, it's Less Annoying CRM. It's $15 each, the morning email tells you who to call, and you can phone someone if you need help.
 
-If it has to be free, go for Zoho CRM. If you live on the phone, Freshsales is a bargain. And if you only get a handful of requests, stay with what Wix gives you.
+If it has to be free, choose Zoho CRM. If you win most of your work on the phone, Freshsales is excellent value. And if you only get a handful of requests a month, stay with what Wix gives you.
 
-When you're ready for a building full of pianos, or offices, or boilers, [Omniscient can help you find it](/). The trial comes with 300 verified contacts, and you don't need a card.
+When you'd like more business customers, [Omniscient can help you find them](/). The trial comes with 300 verified contacts, and you don't need a card.
+
+Whichever you choose, start by adding the customers you've visited in the last year and setting a reminder for each one. That could fill a good part of next year's calendar, and we hope it does.
 
 You might also like these posts:
 
@@ -405,9 +384,9 @@ Q: Does Wix have a CRM?
 A: Yes, a basic one. Wix adds people to your contact list when they fill in a form, and you can create tasks and reminders. If you get a lot of requests or want a board that shows every job, connect a separate CRM.
 Q: What is the best free CRM for Wix?
 A: Zoho CRM is free for three people, and HubSpot is free for two. Both connect to Wix with Zapier.
-Q: How do I connect Wix to a CRM?
+Q: How do you connect Wix to a CRM?
 A: You can use Zapier. You tell it to create a contact in your CRM whenever a Wix form comes in. If you use Gmail, you can also work from the notification email with a tool like Streak.
-Q: Do I need a CRM for a small local business?
+Q: Does a small local business need a CRM?
 A: If you've lost a job because nobody called back, it's worth trying one. It also helps if your customers need you again every year, because it can remind you when they're due.
 ```
 

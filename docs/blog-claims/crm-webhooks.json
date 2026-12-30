@@ -5,7 +5,7 @@
   "claims": [
     {
       "id": "hubspot",
-      "claim": "HubSpot webhooks are set in a developer app; retried up to 10 times over 24 hours; five-second timeout; batches of up to 100 events; X-HubSpot-Signature",
+      "claim": "HubSpot webhooks are set in a developer app; retried up to 10 times over 24 hours; five-second timeout; batches of up to 100 events; X-HubSpot-Signature; order of events not guaranteed (re-read 2026-12-30)",
       "status": "supported",
       "evidence": "https://developers.hubspot.com/docs/api-reference/latest/webhooks/guide"
     },
@@ -17,21 +17,21 @@
     },
     {
       "id": "attio",
-      "claim": "Attio: settings or API; up to 10 retries over about 3 days; 5-second timeout; Attio-Signature is a hex SHA256 HMAC of the body; Idempotency-Key; https only",
+      "claim": "Attio: settings or API; up to 10 retries over about 3 days; 5-second timeout; Attio-Signature is a hex SHA256 HMAC of the body; Idempotency-Key; https only; marked as degraded with an email after the last retry",
       "status": "supported",
       "evidence": "https://docs.attio.com/rest-api/guides/webhooks"
     },
     {
       "id": "twenty",
-      "claim": "Twenty: Settings, Developers, Webhooks; non-2xx logged as delivery failures; signature header",
+      "claim": "Twenty: Settings, Developers, Webhooks; non-2xx logged as delivery failures; signature header; all event types are sent to the address; no retries mentioned (re-read 2026-12-30)",
       "status": "supported",
       "evidence": "https://docs.twenty.com/developers/extend/webhooks"
     },
     {
       "id": "pipedrive",
-      "claim": "Pipedrive: Tools and apps, Webhooks",
+      "claim": "Pipedrive: Settings, Tools and apps, Webhooks; 10-second timeout; 3 more tries after 3, 30 and 150 seconds; 30-minute ban after 10 failed first attempts; deleted after 3 days in a row without a success; HTTP basic auth username and password",
       "status": "supported",
-      "evidence": "https://support.pipedrive.com/en/article/webhooks"
+      "evidence": "https://pipedrive.readme.io/docs/guide-for-webhooks-v2 (read 2026-12-30) and https://support.pipedrive.com/en/article/webhooks"
     },
     {
       "id": "code",
@@ -47,7 +47,7 @@
     },
     {
       "id": "example",
-      "claim": "An aquarium company: six people, 15 deals a month, 900 kilos, eleven days, deal 4417, polling at 9:00, 9:05, 9:10, 9:15, won 9:11, eight seconds, three tanks, sample payload, listening on port 3000 and answering 200, dated 2027-02-11T16:42:08Z",
+      "claim": "An aquarium company: six people, 15 deals a month, 900 kilos, deal 4417, polling at 9:00, 9:05, 9:10, 9:15, won 9:11, eight seconds, three aquariums, sample payload, listening on port 3000 and answering 200, dated 2027-02-11T16:42:08Z",
       "status": "example",
       "evidence": "Sample business"
     },
@@ -62,6 +62,12 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-price",
+      "claim": "Webhooks, API and workflows on every plan, from $39 a seat a month billed yearly",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (docs/omniscient-description.md, read December 29, 2026)"
     }
   ]
 }

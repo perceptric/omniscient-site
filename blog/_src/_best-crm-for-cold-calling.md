@@ -66,13 +66,15 @@ Freshsales | freshsales.io | Click to call | $27, and ask about call costs | Sta
 HighLevel | gohighlevel.com | Calls and texts | $97 plus phone use | Calling, then texting
 Pipedrive with Aircall | pipedrive.com | Power dialer, in Aircall | $150 plus Pipedrive | A full phone system
 HubSpot | hubspot.com | Click to call | $60 | Warmer calls
-Zoho CRM | zoho.com | Click to call | [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html) | Phones you already have
+Zoho CRM | zoho.com | Click to call | [$42](https://www.zoho.com/crm/zohocrm-pricing.html) | Phones you already have
 Omniscient | tryomniscient.com | None | $39 for one person | Finding people to call
 ```
 
 Here are the same prices side by side:
 
 ![Monthly price for three callers before call charges: Freshsales $27, Omniscient for one $39, HubSpot $60, HighLevel $97, Aircall $150, Close $297](/assets/blog/best-crm-for-cold-calling/three-callers.svg)
+
+Zoho CRM isn't in the chart. On Standard, it would sit between Omniscient and HubSpot.
 
 ### 1. Close
 
@@ -277,7 +279,7 @@ Choose HubSpot if your calls usually start with a form or an email. For lists of
 ### 6. Zoho CRM
 
 - **Best for:** Teams that already pay for a phone system
-- **Pricing:** Free for three users, with calling from Standard. [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- **Pricing:** Free for three users. Calling starts on Standard, at [$14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), billed yearly
 
 Zoho CRM connects to many phone providers, which helps if your company has a phone contract it wants to keep. You call with one click, see the person's details while you talk, and the call is logged afterward.
 
@@ -310,7 +312,7 @@ Here are Zoho CRM's main features:
 - **Transcripts start on Professional:** Standard doesn't include them.
 - **Many settings to learn:** Allow time for training, especially if nobody has used Zoho before.
 
-Zoho CRM is a sensible choice if your phones are already paid for and you want structured follow-up. If you're starting with no phone system, Freshsales or Close is simpler.
+Zoho CRM is a sensible choice if your phones are already paid for and you want structured follow-up. Three people pay $42 a month on Standard, billed yearly. If you're starting with no phone system, Freshsales or Close is simpler.
 
 ### 7. Omniscient
 

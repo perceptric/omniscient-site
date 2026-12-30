@@ -5,17 +5,15 @@ target_keyword: "sales meeting notes template"
 meta_description: "A sales meeting notes template for meetings with several people: who stands where, what was decided and who does what, plus a filled-in example and recap email."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "How to take notes when six people are in the room, with a template, a filled-in example and the recap email."
 ---
 
 # Sales Meeting Notes Template: Examples and Templates (2027)
 
-Six people walk into a meeting with you. One of them talks for 40 minutes. One asks a single question near the end, writes something down and says thanks.
+A meeting with several people is harder to write up than a call with one. Each person has their own priorities, some of them say very little, and the quietest one may have the final say. If your notes simply list the topics in order, those details are easy to lose.
 
-Guess who decides.
-
-Notes from a meeting like this can't work the way notes from a phone call do. On a call, there's one person and one story. In a room there are six, and they don't agree with each other, and half of what matters is who said nothing. If your notes are a list of points in the order they came up, you'll lose exactly that.
+This guide gives you a template built for group meetings, a filled-in example, a recap email to send afterward and three shorter versions. By the end, you'll be able to leave a meeting knowing who supports the project, what was agreed and what happens next.
 
 **Good sales meeting notes record four things: who was there and where each person stands, what was decided, what's still open, and who does what by when.** The discussion itself can be three lines long.
 
@@ -46,35 +44,35 @@ WHO WASN'T THERE, AND SHOULD HAVE BEEN:
 NEXT MEETING: date, who, and what it's for
 ```
 
-Two lines in there deserve a mention before we fill it in.
+Two of these lines need a short explanation.
 
-**"We wanted to leave with"** gets written *before* the meeting. If you don't know what you want to walk out with, you'll walk out with "a really positive session".
+**"We wanted to leave with"** should be filled in *before* the meeting. A clear aim, such as "agreement to try it on one floor", helps you steer the conversation and judge afterward whether it went well.
 
-**"Who wasn't there"** is the most useful line on the page, and it's the one no transcript will ever give you.
+**"Who wasn't there"** reminds you to ask about people who can still approve or stop the deal. A transcript only covers those who attended, so this line depends on you.
 
 ## A filled-in example
 
-Say you sell room-booking screens: the little panels by the door that say "Free until 2:30". You're meeting a university. They've got 85 rooms, five departments with opinions, and one person called Helen from the library who invited you.
+Say you sell room-booking screens, the small panels beside a door that show when a room is free. You're meeting a university with 85 rooms and several departments involved. Helen from the library invited you.
 
-There are two of you, so one talks and one writes. An hour later, here's what you have:
+Two of you attend, so one can talk while the other writes. After an hour, here's what you know about the people in the room:
 
 ```graphic
 kind: table
 # People in the room, and where they stand
 Who | Cares about | Said | Stance
-Helen, Library | Students circling for a free room | "It's the complaint I get most" | [+ For it]
-Raj, IT | Passwords and one more thing to patch | "What does it talk to?" | [~ Open]
-Moira, Facilities | Holes in listed walls | "We can't drill in the old building" | [- Against]
+Helen, Library | Students searching for a free room | "It's our most common complaint" | [+ For it]
+Raj, IT | Passwords and another system to keep updated | "What does it talk to?" | [~ Open]
+Moira, Facilities | Drilling into listed walls | "We can't drill in the old building" | [- Against]
 Tom, Timetabling | His calendar staying correct | "As long as mine stays the master" | [~ Open]
 Beth, Finance | Starting before the July year end | "Can it be split in two?" | [~ Open]
-Student rep | Seeing free rooms on a phone | "I'd use that today" | [+ For it]
+Student rep | Seeing free rooms on a phone | "Our students would use that today" | [+ For it]
 ```
 
-Look at Beth. She asked one question. But "can it be split in two?" isn't something you ask about a thing you don't plan to buy.
+Beth asked only one question, but it's an important one. Asking whether the invoice can be split suggests she's already thinking about how to pay for it.
 
-And look at Moira. She's the only no, and her reason is about walls. That's a solvable problem, unless you go home with "facilities had some concerns" in your notes. Then it turns into a mystery.
+Moira is the only person against the idea, and her reason is specific: the walls in the old building can't be drilled. That's a problem you may be able to solve. If your notes only said "facilities had some concerns", you wouldn't know where to start.
 
-The rest of the page:
+Here's the rest of the page:
 
 ```
 We wanted: agreement to try it on one floor
@@ -96,68 +94,78 @@ ACTIONS
 - Helen  list the 12 rooms              Wed
 - Tom    export one week of timetable   Jun 4
 
-WHO WASN'T THERE: Raj's boss. IT signs off
-  anything on the network. Raj can't.
+WHO WASN'T THERE: Raj's manager. IT signs off
+  anything on the network, and Raj can't do it
+  alone.
 
 NEXT: Jun 9, 10:00, in the library itself,
-  to stick a screen on the glass
+  to try a screen on the glass
 ```
 
-Nothing in there about the product tour. Everyone was present for the product tour.
+The product tour isn't in the notes, because it doesn't affect what anyone has to do next.
 
 ## How to take notes with several people in the room
 
-### Send two people if you can
+### Bring a second person if you can
 
-Talking and writing at the same time works with one person. With six, whoever's talking will miss Moira's face. If it's only you, ask for a minute halfway through: "Let me check I've got this right." Read back what you have. You get your notes corrected for free, and it's good manners.
+It's hard to lead a conversation with six people and also notice how each of them reacts. A colleague who writes can catch what you miss. If you're on your own, pause halfway through and say, "Let me read back what we have so far." This gives people a chance to correct them.
 
 ### Draw the table
 
-Before anyone starts, sketch the room and write a name by each chair as they introduce themselves. Then put a short tag next to the name when they speak. You'll see at a glance that one chair has eleven tags and another has none. Before the hour is up, turn to the empty chair: "Beth, is there anything you'd need to see?"
+As people introduce themselves, sketch the table and write a name at each seat. Add a short tag beside the name whenever that person speaks. You'll soon see who hasn't said anything, and you can invite them in before the meeting ends: "Beth, is there anything you'd need to see?"
 
-### Write reactions, not topics
+### Write down reactions as well as topics
 
-"Discussed mounting" tells you nothing on Thursday. "Moira put her pen down when we got to drilling" does. A few words on how something landed is worth a paragraph on what was covered.
+"Discussed mounting" won't help you much a week later. "Moira objected as soon as drilling came up" tells you who to speak to and what about. A few words on how a point was received are often more useful than a paragraph on what was covered.
 
 ### Mark decisions as they happen
 
-Put a star in the margin. A decision in a meeting is often one sentence, said quickly, by someone who then changes the subject. If you're not sure it was one, ask: "So we start with the new library?" It takes three seconds and saves two weeks.
+Decisions can be made in a single sentence before the conversation moves on. Put a star next to each one. If you aren't certain, ask: "So we're starting with the new library?" A quick check now can prevent a misunderstanding that takes weeks to put right.
 
 ### Finish five minutes early
 
-Use them to read the actions out loud with names and days. Things that seemed clear turn out not to be. ("Oh, I thought *you* were doing the list.")
+Use the time to read the actions aloud with a name and a day for each. This is when people notice that a task has two owners, or none.
+
+```graphic
+kind: rows
+# When to write each part of your notes
+Before | [= Your aim] | What you want to leave with, and who you expect to be there
+During | [= People and decisions] | Names, reactions, short quotes and a star for each decision
+Last five minutes | [= Actions] | Read them aloud, with a name and a day
+Same day | [+ Recap] | Send decisions, open questions and actions to everyone
+```
 
 ## The recap email
 
-Your notes are for you. The recap is for them, and it's the one that keeps the deal together, because it'll be forwarded to Raj's boss, who has never met you.
+Your full notes stay with your team. The recap goes to the customer, and it may be forwarded to people you haven't met, such as Raj's manager. Write it so it makes sense to someone who wasn't there.
 
-Send it the same day. Leave out stances, obviously.
+Send it on the same day, and leave out your notes on who's for or against.
 
 > **Subject:** Library screens: what we agreed on Tuesday
 >
 > Hi all,
 >
-> Thank you for the hour. Here's what I took away:
+> Thank you for your time today. Here's a summary of what we covered:
 >
-> **Agreed:** we start with 12 rooms in the new library. The old building stays out for now, and Tom's timetable remains the master.
+> **Agreed:** we'll start with 12 rooms in the new library. The old building stays out for now, and Tom's timetable remains the master.
 >
 > **From us by Friday:** the security sheet for Raj, and an answer on fixing screens to glass without drilling.
 >
-> **From you:** Helen sends the list of rooms by Wednesday. Tom exports one week of timetable, and Beth lets us know about one invoice or two, both by June 4.
+> **From you:** Helen sends the list of rooms by Wednesday. Tom exports one week of timetable, and Beth lets us know whether she'd like one invoice or two, both by June 4.
 >
-> **Next:** June 9 at 10:00 in the library. We'll bring a screen and stick it to the window.
+> **Next:** June 9 at 10:00 in the library. We'll bring a screen so we can try it on the glass.
 >
-> Raj, would it help to have your manager there for the first 15 minutes? If I've got anything wrong, please reply to everyone.
+> Raj, would it help to have your manager there for the first 15 minutes? If I've missed anything, please reply to everyone.
 >
 > Sam
 
-That last request is worth stealing. "Reply to everyone if I'm wrong" either gets you a correction or turns your version into the agreed one.
+The request to "reply to everyone" is useful because corrections reach the whole group. If nobody replies, you have a written version that everyone has seen.
 
 ## Three shorter versions
 
-**The first meeting with a new company.** Drop the stance column, since nobody has one yet. Use the space for "how do you decide things like this?" and write the answer down in full.
+**The first meeting with a new company.** Leave out the stance column, since it's too early to know. Use the space to ask "how do you decide things like this?" and write down the full answer.
 
-**The regular check-in.** Start from last time's actions, and only write what changed:
+**The regular check-in.** Start from the last meeting's actions and record only what changed:
 
 ```
 CHECK-IN              Date:
@@ -167,7 +175,7 @@ New:
 Actions (who, what, by when):
 ```
 
-**Your own team's sales meeting.** People search for this one under the same name, and it needs even less. No minutes, just decisions:
+**Your own team's sales meeting.** An internal meeting needs less detail, so keep to the numbers and decisions:
 
 ```
 TEAM MEETING          Date:
@@ -179,26 +187,26 @@ Actions (who, what, by when):
 
 ## What to do with the notes afterward
 
-- **Put them on the company, not only on Helen.** Helen may leave. The university won't.
-- **Add everyone as a contact.** All six, with their job. In four months someone will say "the finance person", and you'll have a name.
-- **Turn "still open" into your agenda.** Your next meeting is already written.
-- **Read the stances again before each step.** A deal moves when a question mark becomes a plus. If nothing changed after two meetings, more meetings won't help. Go and see Moira on her own.
+- **Save them on the company as well as the contact.** If Helen changes jobs, the history stays with the university's record.
+- **Add everyone as a contact.** Include each person's job, so you can find "the finance person" by name months later.
+- **Turn "still open" into your next agenda.** The unanswered questions are what the next meeting needs to cover.
+- **Review the stances before each step.** Progress often shows up as an open question turning into support. If nothing has changed after two meetings, another group meeting may not help, so offer to meet Moira separately.
 
 ## Can AI take the meeting notes?
 
-It's good at the part you're bad at. While you're talking, it catches every "by Friday" and who said it. It's weak at stances, and it'll never notice the pen going down.
+AI is good at catching details while you're talking, such as each deadline and who agreed to it. It's less reliable on how people feel, because much of that doesn't appear in a transcript.
 
-So split the work. [Omniscient](/product/meetings/), our CRM, works from the transcript that Zoom, Google Meet or Teams creates. After the meeting you get the summary, the action items with an owner and a date, and the quotes, saved on the deal. Before the next one, it writes you a brief with who's coming, what they said last time and what's still open. You add who's for, who's against and who was missing.
+It makes sense to share the work. [Omniscient](/product/meetings/), an agentic CRM, works from the transcript that Zoom, Google Meet or Teams creates. After the meeting, it saves a summary, action items with an owner and a date, and key quotes on the deal. Before the next one, it writes a brief on who's coming, what they said last time and what's still open. You then add who's for the project, who's against it and who was missing. Notes and briefs start on the [Pro plan](/pricing/).
 
-![A meeting brief in Omniscient: why this meeting, who's coming and what they care about, open items and questions to ask](/assets/blog/product/meeting-prep.webp "Last meeting's open questions, turned into this meeting's agenda")
+![A meeting brief in Omniscient: why this meeting, who's coming and what they care about, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A meeting brief in Omniscient, with the open items from last time")
 
-For a meeting in a real room, somebody has to record it with everyone's permission, and then you can upload the file. Or do it the old way. A notebook with a drawing of a table in it is a perfectly good tool.
+It doesn't join or record meetings itself. For a meeting in person, someone needs to record it with everyone's permission, and you can then upload the file. If recording isn't suitable, a notebook and the template above will do the job well.
 
 ## Conclusion
 
-Write down the people first, then the decisions, then the jobs. Keep the discussion to a few lines, because you won't read it again anyway.
+Start with the people, then write down the decisions and the actions. You can keep the discussion to a few lines, because those three parts are what your team will come back to.
 
-Before your next group meeting, do one thing: write "we want to leave with..." at the top of the page, and finish the sentence. It changes the meeting, never mind the notes.
+Before your next group meeting, write "we want to leave with..." at the top of the page and finish the sentence. Knowing your aim will help you run the meeting as well as record it. We hope it's a productive one.
 
 ```faq
 Q: What should sales meeting notes include?
@@ -206,9 +214,9 @@ A: Who was there and what each person cares about, what was decided, which quest
 Q: How do you take notes in a meeting with many people?
 A: Sketch the table and write a name at each seat, then tag comments to people as they speak. Bring a colleague to write if you can, and read the actions out loud for the last five minutes.
 Q: How soon should you send a meeting recap?
-A: The same day. People remember what they agreed to, and those who weren't there can catch up before it cools down.
+A: The same day. People still remember what they agreed to, and those who weren't there can catch up quickly.
 Q: Should you share your sales meeting notes with the customer?
-A: Share the recap, meaning decisions, open questions, actions and the next date. Keep your private notes on who's for or against to your own team, and word them kindly even there.
+A: Share the recap, meaning decisions, open questions, actions and the next date. Keep your private notes on who's for or against within your own team, and word them respectfully there too.
 Q: What's the difference between meeting notes and minutes?
 A: Minutes are a formal record of what was said and decided. Sales meeting notes are a working tool, so they can be shorter and should focus on people, decisions and next steps.
 ```

@@ -229,7 +229,7 @@ Here are 11x's main features:
 - **Some callers prefer a person:** Decide early how a lead can reach a human.
 - **Setup takes time:** 11x says it takes about two weeks to get running.
 
-11x is worth a demo if leads arrive at all hours and some wait too long for a reply. Ask for a quote based on your monthly call volume. If you only get a few leads a week, calling them yourself will be cheaper and more personal. Our [11x review](/blog/11x-review/) covers its contract terms.
+11x is worth a demo if leads arrive at all hours and some wait too long for a reply. Ask for a quote based on your monthly call volume. If you only get a few leads a week, calling them yourself will be cheaper and more personal.
 
 ### 5. Salesforce Agentforce
 

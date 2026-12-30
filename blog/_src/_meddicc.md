@@ -92,7 +92,7 @@ Support your champion in return, since she's putting her reputation behind you. 
 
 The economic buyer is the person who can approve the money, even when others object, and who can stop the deal even when others agree. It's often someone other than your first contact.
 
-In this deal, it's Hollis. Bea explains: "I can recommend it, but anything above $50,000 needs his approval."
+In this deal, it's Hollis. Bea can recommend a purchase, but anything above $50,000 needs his approval.
 
 Ask Bea to introduce you. Going around her could cost you her support. You might say, "Hollis will probably have questions about the payback. Could the three of us take twenty minutes to go through it?"
 

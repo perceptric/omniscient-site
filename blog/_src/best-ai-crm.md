@@ -176,7 +176,6 @@ Here are Omniscient's main features:
 - **Answers you can check:** [Answers](/product/ask-ai/) and [deal updates](/product/meetings/) come with the quote they're based on, on Pro.
 - **Repeatable ways of working:** With [Skills](/product/skills/), a newer rep can follow the same steps as an experienced one.
 - **Works where you already are:** You can use it from [Claude and ChatGPT](/product/mcp/), and [save people from LinkedIn](/product/chrome-extension/).
-- **No AI credits:** There are [no AI credits to count](/pricing/) on any plan, which makes the bill easier to predict.
 
 **Cons**
 

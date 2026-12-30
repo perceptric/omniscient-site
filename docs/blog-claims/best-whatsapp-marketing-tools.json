@@ -3,34 +3,10 @@
   "checked": "2026-12-27",
   "claims": [
     {
-      "id": "wati-plans",
-      "claim": "Wati $64 a month with 3 users and 15,000 broadcasts a month, Pro $135 with 5 users and unlimited broadcasts, extra users $39, billed quarterly; template messages charged on top",
-      "status": "supported",
-      "evidence": "https://www.wati.io/pricing/"
-    },
-    {
-      "id": "respond-plans",
-      "claim": "Starter $79 a month billed yearly ($99 monthly) with 5 users, Growth $159 ($199), Advanced $279 ($349). 1,000 active contacts to start from Growth. Extra users $12 to $30. Zapier and Make on Advanced. WhatsApp, Messenger, Instagram, calls",
-      "status": "supported",
-      "evidence": "https://respond.io/pricing"
-    },
-    {
-      "id": "kommo-plans",
-      "claim": "Base $25 a user a month, Advanced $35, Pro $45, billed for 6 months ($150, $210 and $270 a user). Base has 1 WhatsApp number and 1 Instagram account, each extra user adds a channel; Advanced 3 and 3; Pro unlimited. Lead form ads from Meta, TikTok and LinkedIn; Instagram DMs and comments, comment to DM, story replies; one TikTok business account; Facebook pages; Telegram. 14-day trial, no card",
-      "status": "supported",
-      "evidence": "https://www.kommo.com/pricing/"
-    },
-    {
       "id": "brevo-plans",
       "claim": "Free plan with no card; Starter from $9 a month (5,000 emails), Standard from $18 with automation; AI content; MCP for ChatGPT and Claude",
       "status": "supported",
       "evidence": "https://www.brevo.com/pricing/"
-    },
-    {
-      "id": "klaviyo-plans",
-      "claim": "Free up to 250 profiles; email from $20 a month; $25 and up as the list grows",
-      "status": "supported",
-      "evidence": "https://www.klaviyo.com/pricing"
     },
     {
       "id": "highlevel-plans",
@@ -57,28 +33,10 @@
       "evidence": "https://www.brevo.com/pricing/"
     },
     {
-      "id": "klw",
-      "claim": "Abandoned cart messages with product photos, order and shipping updates, two-way chats",
-      "status": "supported",
-      "evidence": "https://www.klaviyo.com/products/whatsapp"
-    },
-    {
       "id": "hiw",
       "claim": "Native WhatsApp, bulk messaging and automations",
       "status": "supported",
       "evidence": "https://www.gohighlevel.com/whatsapp"
-    },
-    {
-      "id": "huw",
-      "claim": "WhatsApp needs Marketing Hub or Service Hub Professional, 1,000 templates a month, business accounts only",
-      "status": "supported",
-      "evidence": "https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox"
-    },
-    {
-      "id": "zow",
-      "claim": "Automated WhatsApp messages from workflow rules, alerts when customers write",
-      "status": "supported",
-      "evidence": "https://www.zoho.com/crm/whatsapp.html"
     },
     {
       "id": "apps",
@@ -99,18 +57,6 @@
       "evidence": "https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox and https://tryomniscient.com/product/whatsapp/"
     },
     {
-      "id": "three",
-      "claim": "3 x $25 = $75",
-      "status": "math",
-      "evidence": "sums from the pricing pages"
-    },
-    {
-      "id": "example",
-      "claim": "The sofa shop, 20% off, Leo and Marta, eleven people, 4,000 people, 20 people, 200 by Friday, 8 p.m., eight local businesses",
-      "status": "example",
-      "evidence": "the example shop"
-    },
-    {
       "id": "omniscient-full",
       "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
       "status": "supported",
@@ -121,6 +67,72 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "wati-plans",
+      "claim": "Growth $64 a month with 3 users, no extra users, 15,000 broadcasts and drip campaigns, inbox for WhatsApp, Instagram, Messenger, TikTok and web chat, 1 AI agent, 1,000 free automation triggers, 2 integrations, email support. Pro $135 with 5 users, extra users $39, unlimited broadcasts, 2 AI agents, 2,000 triggers, 5 integrations including HubSpot, catalogs, smart retries, chat support 24x7. Billed quarterly, 7-day trial, message fees on top",
+      "status": "supported",
+      "evidence": "https://www.wati.io/pricing/ and https://www.wati.io/ (read December 30, 2026)"
+    },
+    {
+      "id": "respond-plans",
+      "claim": "Billed yearly: Starter $79 a month with 5 users, Growth $159, Advanced $279 ($99, $199, $349 monthly). Team inbox, custom inboxes, mobile app and AI Assist on Starter. Broadcasts, workflows, AI agents, Zapier and Make from Growth. Multiple workspaces and SSO from Advanced. 1,000 monthly active contacts to start, overage charged. WhatsApp fees not included",
+      "status": "supported",
+      "evidence": "https://respond.io/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "kommo-plans",
+      "claim": "Base $25 a user a month, Advanced $35, Pro $45, minimum 6 months paid at once. Base: 1 WhatsApp number and 1 Instagram account, one more channel per added user, pipelines, unified inbox, AI reply suggestions and summaries. Advanced: 3 numbers, broadcasting, no-code bots, pipeline automation. Pro: unlimited numbers, booking page. Instagram comments. 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/pricing/ and https://www.kommo.com/whatsapp/ (read December 30, 2026)"
+    },
+    {
+      "id": "brevo-more",
+      "claim": "Free sends up to 300 emails a day and has 1 sales pipeline with 50 open deals; Starter from 5,000 emails a month with drag and drop editor, segmentation and forms; Standard adds automation and A/B testing; SMS sold separately",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/ and the Brevo entries in docs/blog-claims (December 2026)"
+    },
+    {
+      "id": "klw",
+      "claim": "Abandoned cart messages with product photos and link, order and shipping updates, triggered flows across email, SMS, push and WhatsApp, profiles and segments, sign-up forms and keywords, quick replies, AI Customer Agent in several languages, attribution. Meta does not currently support WhatsApp marketing messages to US phone numbers",
+      "status": "supported",
+      "evidence": "https://www.klaviyo.com/products/whatsapp (read December 30, 2026)"
+    },
+    {
+      "id": "klaviyo-plans",
+      "claim": "Free up to 250 profiles with 500 emails a month and $5 of mobile messages; email from $20 a month; priced by active profiles; WhatsApp charged by message type and country; Customer Agent, Helpdesk and Reviews are add-ons",
+      "status": "supported",
+      "evidence": "https://www.klaviyo.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "highlevel-wa",
+      "claim": "WhatsApp costs $10 a month for each enabled sub-account plus usage. Starter has 3 sub-accounts, Unlimited has no limit",
+      "status": "supported",
+      "evidence": "https://help.gohighlevel.com/support/solutions/articles/155000001156-whatsapp-overview (read December 30, 2026) and the HighLevel entries in docs/blog-claims"
+    },
+    {
+      "id": "huw",
+      "claim": "WhatsApp needs Marketing Hub or Service Hub Professional or Enterprise; 1,000 templates a month shared across accounts; business accounts only; up to 25 numbers per WhatsApp Business account; new messages only; contacts matched by phone number; 24-hour sessions; voice notes; switch channel",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox (read December 30, 2026)"
+    },
+    {
+      "id": "zow",
+      "claim": "Automated WhatsApp messages from workflow rules, alerts when customers write with later reminders, templates and saved replies, filters for unanswered messages; WhatsApp messages require credits; the feature page names no plan",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/whatsapp.html and https://www.zoho.com/crm/comparison.html (read December 30, 2026)"
+    },
+    {
+      "id": "three",
+      "claim": "3 x $25 = $75; 3 x $35 = $105; 3 x $150 = $450 for six months; $64 x 3 months = $192; $79 / 5 = about $16",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "example",
+      "claim": "The furniture shop message, 20% off, eleven people, 4,000 contacts, a first offer to 20 people, eight clients, twenty messages a day, 200 by Friday",
+      "status": "example",
+      "evidence": "made-up examples"
     }
   ]
 }

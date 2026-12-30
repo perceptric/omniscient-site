@@ -70,7 +70,7 @@
     },
     {
       "id": "three",
-      "claim": "3 x $15 = $45; 3 x $9 = $27; 3 x $12 = $36; 3 x $20 = $60; 3 x $49 = $147; 1 x $39",
+      "claim": "3 x $15 = $45; 3 x $9 = $27; 3 x $12 = $36; 3 x $20 = $60; 3 x $49 = $147; 1 x $39; 3 x $14 = $42 (Zoho CRM Standard), $45 - $42 = $3",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
@@ -112,7 +112,7 @@
     },
     {
       "id": "example",
-      "claim": "Three people who tune pianos, Mrs. Lindqvist, Tomas, a music school with fourteen pianos, venues with 10 to 200 people, a quote of $140 to $180, somebody who's come since 2019, a company with 500 people",
+      "claim": "Three people who tune and repair pianos, a music school with fourteen pianos, venues with 10 to 200 people, a quote of $140 to $180, with a customer until 4",
       "status": "example",
       "evidence": "the example business"
     },

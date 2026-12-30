@@ -259,7 +259,7 @@ Here are Salesflare's main features:
 
 - **No free plan:** Every user is paid once the trial ends.
 - **Follow-ups need Pro:** Automatic emails with several steps start at $49 a user.
-- **Custom reports are on Pro too:** Growth limits you to the standard ones.
+- **Custom reports are on Pro too:** On Growth, you can't build your own dashboards.
 
 Salesflare is a strong choice for a small B2B team that struggles to keep records up to date. Four people pay $116 a month on Growth. If you want your pipeline inside Gmail as well, Streak and NetHunt offer that.
 
@@ -436,7 +436,7 @@ HubSpot is the easiest free start for two people, and Attio is free for three. I
 
 If your records are in order but you'd like more customers to write to, try [Omniscient](/). It works with your current Gmail account and helps you find new people to contact.
 
-Most of these tools have a free plan or a trial, so connect one mailbox to your favorite and use it for a week. You'll soon see whether it fits the way you work. Good luck!
+Most of these tools have a free plan or a trial, so connect one mailbox to your favorite and use it for a week. A week of real emails will show you whether it fits the way you work.
 
 Here are a few more posts you might like:
 

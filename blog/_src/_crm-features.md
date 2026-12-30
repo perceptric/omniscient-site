@@ -46,7 +46,7 @@ A pipeline shows your open deals by stage. The stages should match the way you s
 
 Emails to and from a customer should land on their record automatically. This may be the most valuable feature on the list, because so much else depends on a complete history. Without it, your team has to log each email by hand, and some will be missed.
 
-**Ask in the demo:** "If I email your test customer from my phone now, where will it show up?"
+**Ask in the demo:** "If we email your test customer from a phone now, where will it show up?"
 
 ### 4. Calendar sync
 
@@ -64,7 +64,7 @@ You won't always remember a full name. If you recall that a hotel with "Bay" in 
 
 Most teams start from a spreadsheet, and it often contains duplicates or phone numbers in the wrong column. A good import shows where each column will go, finds duplicates and lets you undo the result if something looks wrong.
 
-**Ask in the demo:** "Can we try the import with our own file today?"
+**Ask in the demo:** "Can we try the import with our spreadsheet today?"
 
 ![Matching the columns of a spreadsheet to fields during an import in Omniscient](/assets/blog/product/import-csv.webp "Matching spreadsheet columns to CRM fields before an import")
 
@@ -92,7 +92,7 @@ Automation handles routine actions, such as reminding the owner when a deal has 
 
 An inquiry from your website should become a contact with an owner, and the owner should be told right away. Quick replies matter here, because the person may be contacting other suppliers too.
 
-**Ask in the demo:** "If I fill in the form now, who gets told, and how?"
+**Ask in the demo:** "If we fill in the form now, who gets told, and how?"
 
 ### 11. AI meeting notes
 

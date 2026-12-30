@@ -229,7 +229,7 @@ Salesforce is the best match for companies that already pay for ActiveCampaign E
 - **Best for:** Small teams that want phone and chat at a low price
 - **Pricing:** From $9 per user a month, billed yearly
 
-Freshsales is a CRM with calling, chat and email built in from its first plan. Few CRMs offer all three at this price.
+Freshsales is a CRM with calling, chat and email built in from its first plan.
 
 ActiveCampaign names it as one of its standard CRM integrations, which are included with every plan. Its public pages don't explain what gets synced, though.
 

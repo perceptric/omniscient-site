@@ -284,7 +284,7 @@ Salesforce is the right pick for a large sales team with Airtable Enterprise alr
 - **Best for:** Sales teams that call, and that need both tools to match
 - **Pricing:** Essentials is $35 per user a month and Growth is $99, billed yearly. Calls are charged on top
 
-Close is a CRM with calling, texting and email built in. If someone on your team works through a "Phone" column in your base each morning, Close lets them call from the list and logs each conversation.
+Close is a CRM with calling, texting and email built in. If someone on your team works through a "Phone" column in your base each morning, Close lets them call from the CRM and keeps each conversation on the lead.
 
 Its integrations page lists Whalesync, which keeps Close and Airtable matched in both directions. If someone changes a phone number in the base, it changes in Close too. Whalesync is sold by another company and has a 7-day free trial, so add its price to your budget.
 
@@ -442,7 +442,7 @@ Choose Attio if you want to design your own system. Choose Close with Whalesync 
 
 If your base works well but you need more people to sell to, import your CSV into [Omniscient](/) and ask Otto for companies similar to your ten best customers.
 
-And if you're a team of one or two with a base everyone keeps up to date, stay with it. You can come back to this list when the team grows, and the cleanup steps above will still help. Good luck!
+And if you're a team of one or two with a base everyone keeps up to date, stay with it. You can come back to this list when the team grows, and the cleanup steps above will still help.
 
 Here are a few more posts you might like:
 

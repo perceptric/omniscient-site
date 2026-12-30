@@ -81,12 +81,6 @@
       "evidence": "https://tryomniscient.com/product/prospecting/"
     },
     {
-      "id": "example",
-      "claim": "Rita, 66, 31 years, playground slides, 1,900 pages in nine days, three years, 2024, 40 people, six calls, 14 tabs, nine companies, two years, 15 questions, 20 minutes, 20 rows then 200, ten small companies, before 2000, four or four hundred pages, week six",
-      "status": "example",
-      "evidence": "the example deal"
-    },
-    {
       "id": "omniscient-full",
       "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
       "status": "supported",
@@ -157,6 +151,18 @@
       "claim": "Feature list: Relationship scoring: shows who can make the warmest introduction, on every plan; Automatic email and calendar capture: on every plan; Deal pipelines: on every plan; Onboarding and data import: included on every plan; Notetaker and AI Chat: from Scale; Gmail, Outlook, and Chrome add-ins and the mobile app: from Scale; Workflow automations: from Advanced; Slack and Salesforce integrations: from Advanced; PitchBook data: from Advanced, if you have your own PitchBook subscription; Single sign-on: on Enterprise",
       "status": "supported",
       "evidence": "https://www.affinity.co/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "example",
+      "claim": "A playground equipment maker whose owner has run it for 31 years, 1,900 pages in nine days, 40 people, six calls with three mentions of steel, 14 tabs, nine companies, two years, 20 minutes, 20 rows then 200, ten small companies, five states, before 2000, week six",
+      "status": "example",
+      "evidence": "the example deal"
+    },
+    {
+      "id": "clay-providers",
+      "claim": "The pricing page's comparison table says 200+ data providers, and its FAQ says 150+ data partners",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing (read December 30, 2026)"
     }
   ]
 }

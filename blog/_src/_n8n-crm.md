@@ -5,25 +5,23 @@ target_keyword: "n8n crm"
 meta_description: "Connect n8n to your CRM: which CRMs have a ready-made node, what to do if yours doesn't, a first workflow you can paste in, and how to hear when it breaks."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "Which CRMs n8n already knows, how to connect one it doesn't, and a small workflow you can paste in today: website form in, one tidy contact out."
+updated: 2026-12-30
+summary: "Which CRMs n8n already supports, how to connect one it doesn't, and a small workflow you can paste in: website form in, one clean contact out."
 ---
 
 # How to Connect n8n to Your CRM? (2027)
 
-On Sunday evening, a hotel manager in Porto fills in your website form. She'd like two saunas on the roof by spring. The form sends an email to info@, where it sits between a parking fine and an offer for printer ink.
+If someone on your team still copies website inquiries into your CRM, leads can wait for days before anyone calls them. n8n can take over that step, so each new inquiry shows up as a contact right away.
 
-On Tuesday somebody finds it. By then she's been to see a man in Braga, who also sells saunas, and who called her on Monday morning.
-
-n8n is a tool for fixing that kind of thing. It's a canvas where you join boxes with lines: when *this* happens, do *that*. A form arrives, a contact appears in your CRM, your phone buzzes. This guide gets you to your first one.
+n8n is an automation tool. You place steps on a canvas and join them with lines: when *this* happens, do *that*. In this guide, you'll check whether your CRM connects directly, paste in a working first workflow, test it for duplicates, and set up an alert for when something fails.
 
 **To connect n8n to your CRM, look for your CRM's node in n8n first. HubSpot, Salesforce, Pipedrive, Zoho CRM, Copper and others have one: add it, sign in, choose an action. If yours doesn't, use the HTTP Request node with your CRM's API key to send data in, and a Webhook node to get news out.**
 
-## Is Your CRM on the List?
+## Does n8n support your CRM?
 
-In n8n, each box is called a node. A **normal node** does something, such as "create a contact". A **trigger node** waits for something, such as "a deal has changed", and starts the workflow.
+In n8n, each step is called a node. A **normal node** does something, such as "create a contact". A **trigger node** waits for something, such as "a deal has changed", and starts the workflow.
 
-Some CRMs have both. Some have one. Some have none, and that's less of a problem than it sounds.
+Some CRMs have both kinds, and some have only one. If yours has neither, you can still connect it through its API, as long as it has one.
 
 ```graphic
 kind: table
@@ -40,38 +38,45 @@ Close | [~ Use HTTP Request] | [~ Use a webhook]
 Omniscient | [~ Use HTTP Request] | [~ Use a webhook]
 ```
 
-That's from n8n's own documentation in December 2026. There are more, including Freshworks, Microsoft Dynamics, monday.com, Keap and HighLevel. You may also find nodes made by other users. They can be good, but you're handing a stranger's code the key to your customer list, so look at who wrote it.
+This table is based on n8n's documentation in December 2026. n8n also has nodes for Freshworks, Microsoft Dynamics, monday.com, Keap and HighLevel, among others. You may find community nodes made by other users too. Check who wrote one before you install it, because it will have access to your customer data.
 
 ```graphic
 kind: rows
-# Does n8n have a node for your CRM?
-Yes, and it does what I need | [+ Use the node] | Sign in and pick an action
-Yes, but my action is missing | [+ HTTP Request] | With the sign-in you already made
-No, but my CRM has an API | [~ HTTP Request] | Plus a Webhook node to hear back
-No, and there's no API | [- Stuck] | A file once a week, or a different CRM
+# Which connection method should you use?
+There's a node and it does what you need | [+ Use the node] | Sign in and pick an action
+There's a node, but your action is missing | [+ HTTP Request] | With the sign-in you already made
+There's no node, but the CRM has an API | [~ HTTP Request] | Plus a Webhook node to receive updates
+There's no node and no API | [- No direct link] | Import a file once a week, or consider a different CRM
 ```
 
-The second row is a nice trick. If the HubSpot node can't do the one thing you want, the HTTP Request node can borrow the HubSpot sign-in you already made. Under **Authentication**, choose **Predefined Credential Type**, then HubSpot.
+The second row can save you some setup. If the HubSpot node doesn't offer the action you want, the HTTP Request node can reuse the HubSpot sign-in you've already saved. Under **Authentication**, choose **Predefined Credential Type**, then HubSpot.
 
-## Cloud or Your Own Computer?
+## Should you use n8n Cloud or host it yourself?
 
-You can use n8n Cloud, where they run it for you, or put it on your own server.
+n8n Cloud is run for you. With the self-hosted version, you install n8n on your own server and look after it.
 
-The self-hosted Community edition is free, and it has nearly everything. So people say "n8n is free", and it is, in the way a puppy is free. Somebody has to update it, back it up and notice when the server is full.
+| | n8n Cloud | Self-hosted Community edition |
+|---|---|---|
+| Cost | Paid, after a free trial of 14 days | Free, plus your server |
+| Features | Depend on your plan. The trial has the Pro features | Almost the complete feature set |
+| Updates, hosting and scaling | n8n handles them | You handle them |
+| A good fit if | You want to start today, or nobody on the team manages servers | You have technical help and want full control |
 
-My advice: start with Cloud. There's a free trial, and you'll know by the end of it if you like n8n. Download your workflows before it ends, because the trial deletes itself. Move to your own server later if you have someone who enjoys that. There's always one.
+For a first project, Cloud is the easier choice, because you can find out whether n8n suits you without managing a server. The trial includes 1,000 workflow runs. Download your workflows before it ends if you don't plan to upgrade, since n8n deletes the trial workspace afterward.
 
-## Build the First One: Website Form to CRM
+Self-hosting saves the subscription, but somebody has to install updates, make backups and watch the server. Choose it if you already have a person for that.
 
-Say you're six people who build saunas for hotels and gyms. You get about 15 inquiries a week, and Tiago copies each one into the CRM when he's back from a site. It takes him four minutes. That's an hour a week, and the hour isn't the real cost. The real cost is Porto.
+## Build your first workflow: website form to CRM
 
-The first workflow has three boxes.
+Say your team of six builds saunas for hotels and gyms. You get about 15 inquiries a week, and a colleague spends four minutes copying each one into the CRM. That's an hour a week. The bigger cost is the delay, since a buyer who writes on Sunday evening may not be in the CRM until Tuesday.
+
+This workflow closes that gap with three nodes.
 
 ![Three n8n nodes: a webhook receives the form, a small code step tidies the email, and an HTTP request adds the person to the CRM](/assets/blog/n8n-crm/first-workflow.svg)
 
-This one uses Attio, because it has no node of its own, so you see the harder way. If you're on HubSpot, it's easier: keep the first two boxes and replace the third with the HubSpot node, action **Create/Update a contact**. HubSpot keeps first and last names apart, so give it each one from the form.
+The example uses Attio, which doesn't have its own n8n node, so you can see how the API method works. HubSpot is simpler: keep the first two nodes and replace the third with the HubSpot node, using the action **Create/Update a contact**. HubSpot stores first and last names separately, so pass it each one from the form.
 
-Copy this, click on an empty n8n canvas and paste. All three boxes appear, already joined up:
+Copy the code below, click on an empty n8n canvas and paste. All three nodes appear, already connected:
 
 ```
 {
@@ -116,82 +121,88 @@ Copy this, click on an empty n8n canvas and paste. All three boxes appear, alrea
 }
 ```
 
-Then do the parts nobody can paste for you:
+Next, add your own details and test it:
 
 ```steps
-1. Add your key: Open the third box. Under Bearer Auth, create a new credential and paste your CRM's API key. In Attio it needs permission to read and write records, and to read the object configuration.
-2. Listen: Open the first box, select Listen for test event, and copy the Test URL. It stays awake for 120 seconds.
-3. Send one form: Point your form at the Test URL and fill it in as yourself. The fields should be called first_name, last_name and email. If yours have other names, change them in the second box.
-4. Look in the CRM: Are you there, once, with your name the right way round?
-5. Send it again: Same email. You should still be there once. This is the test people skip.
+1. Add your key: Open the third node. Under Bearer Auth, create a new credential and paste your CRM's API key. In Attio it needs permission to read and write records, and to read the object configuration.
+2. Listen: Open the first node, select Listen for test event, and copy the Test URL. It stays active for 120 seconds.
+3. Send one form: Point your form at the Test URL and fill it in with your own details. The fields should be called first_name, last_name and email. If yours have other names, change them in the second node.
+4. Check the CRM: You should appear once, with your first and last name in the right places.
+5. Send it again: Use the same email. You should still appear only once, which shows that duplicates are handled.
 6. Go live: Select Publish, and give your form the Production URL instead of the test one.
 ```
 
-Step 6 catches everybody. There are two addresses. The test one works only while you're looking at it. If your form was fine yesterday and dead today, it's almost certainly still using the test one.
+Step 6 is a common source of problems, because the workflow has two addresses. The test address only works while you're listening for a test event. If your form worked during setup and then stopped, check that it uses the Production URL.
 
-Also, n8n saves your changes by itself, but they don't go live until you publish again. So if you fix something and nothing changes, press the button.
+n8n saves your edits automatically, but they don't go live until you publish again. If you've fixed something and nothing changes, select Publish once more.
 
-### What the Middle Box Is For
+### What the second node does
 
-It takes the spaces off and makes the email small letters, so "Ines@HotelMarlin.com " and "ines@hotelmarlin.com" are one person. It also writes the name as "Duarte, Ines", because that's how Attio wants it. Without the comma, the whole name goes in the first name box.
+The "Tidy up" node removes extra spaces and puts the email in lowercase, so "Ines@HotelMarlin.com " and "ines@hotelmarlin.com" are treated as the same person. It also writes the name as "Duarte, Ines", which is the format Attio expects. Without the comma, Attio would put the full name in the first name field.
 
-It's boring, and it's the difference between a CRM and a pile.
+This cleanup is worth keeping in any workflow that creates contacts, since most duplicates come from small differences like these.
 
-### Why It Says PUT and Not POST
+### Why the request uses PUT instead of POST
 
-`POST` means "make a new one". `PUT`, with `matching_attribute=email_addresses` at the end, means "find this person, or make them if they're not there". When Ines fills in the form three times because she's excited about saunas, you get one Ines.
+`POST` always creates a new record. `PUT`, with `matching_attribute=email_addresses` at the end, looks for a person with that email first. It updates the record if there is one and creates it if there isn't. If the same person fills in your form three times, you still get one contact.
 
-In the ready-made nodes, look for the same idea under names like "Create/Update" or "upsert".
+In ready-made nodes, look for an action called "Create/Update" or "upsert", which does the same thing.
 
-## The Other Direction: From the CRM to Everything Else
+## Send updates from your CRM to other tools
 
-Now the CRM talks and n8n listens. A deal is won, so the workshop gets a message with the size and the date.
+You can also start a workflow from a change in the CRM. For example, when a deal is won, n8n can send the size and delivery date to your workshop.
 
-If your CRM has a trigger node, use it. HubSpot has a surprise here. HubSpot's trigger allows one webhook at a time, so if you publish a second workflow with a HubSpot Trigger, the first one stops. Make one workflow that receives everything, then split it by type inside.
+If your CRM has a trigger node, use that. There's one limit to know about with HubSpot: its trigger allows one webhook at a time, so publishing a second workflow with a HubSpot Trigger stops the first. The solution is to build one workflow that receives every event and then splits them by type.
 
-If there's no trigger node, use a **Webhook** node. Copy its Production URL into the webhook settings of your CRM and choose the events. Turn on **Header Auth** in the node if your CRM can send a secret with each message. Otherwise anybody who learns the address can send you a pretend order for forty saunas.
+If there's no trigger node, use a **Webhook** node. Copy its Production URL into your CRM's webhook settings and choose the events you want. If your CRM can send a secret with each message, turn on **Header Auth** in the node. This stops anyone else who finds the address from sending false data into your workflow.
 
-## Three to Build Next, and One to Leave
+## What to automate next
+
+Once your first workflow is stable, these are useful additions. The order goes from easiest to hardest:
 
 ```graphic
 kind: rows
-# After the first one works
-Deal won, tell the workshop | [+ Easy] | Trigger: deal changes. If stage is Won, post size and date in Slack
-Monday list of quiet quotes | [+ Easy] | Trigger: Monday at 8. Find open deals with no activity for 14 days, send to the owner
-Sort new inquiries with AI | [~ Medium] | An AI step reads the message and picks hotel, gym or home. A person checks the first 30
-Two-way sync with accounts | [- Not yet] | Two systems, both sure they're right. Get help for this one
+# Workflows to build after the first one
+Tell the workshop when a deal is won | [+ Easy] | Trigger: deal changes. If the stage is Won, post the size and date in Slack
+List open quotes with no recent activity | [+ Easy] | Trigger: Monday at 8. Find open deals with no activity for 14 days and send them to the owner
+Sort new inquiries with AI | [~ Medium] | An AI step labels each one as hotel, gym or home. A person checks the first 30
+Two-way sync with accounting | [- Hard] | Both systems can change the same record, so plan for conflicts and get technical help
 ```
 
-The first three tell a person something, or put something in one place. None of them writes to a customer. An automatic message that's wrong goes out just as quickly as one that's right, so keep a person between n8n and Porto until you've watched it for a month.
+The first three send information to your own team, which makes them good places to learn. If something goes wrong, a colleague will notice and no customer is affected. Before you automate messages to customers, run the workflow internally for about a month and check what it would have sent.
 
-## Hear About It When It Breaks
+## Get an alert when a workflow fails
 
-It will break. A key gets deleted, a field gets renamed, a website is redesigned by a cousin. n8n won't knock on your door about it unless you ask it to.
+Every automation can stop working at some point. A key expires, somebody renames a field, or the website form changes. n8n can alert you when that happens, but you have to set it up first.
 
-So build one more workflow, just once:
+You only need to build this once:
 
 ```steps
-1. Make a new workflow: The first box is Error Trigger.
-2. Add a message: Slack or email, with the workflow's name and the error.
-3. Name it: "Error Handler" will do.
+1. Make a new workflow: Use Error Trigger as the first node.
+2. Add a message: Send a Slack message or an email with the workflow's name and the error.
+3. Name it: Something clear, such as "Error Handler".
 4. Connect it: In each of your other workflows, open Settings, find Error workflow, and choose it.
 ```
 
-And leave the old email to info@ switched on. If n8n is asleep, the inquiry still arrives, between the parking fine and the printer ink, and you can add it by hand like it's 2019.
+It's also a good idea to keep the form's original email notification switched on. If n8n is ever down, the inquiry still reaches your inbox and you can add it by hand.
 
-## When You Don't Need n8n
+## When you don't need n8n
 
-If your CRM can already do it, let it. A form that comes with your CRM is one thing to look after. A form, n8n and a CRM is three.
+Check your CRM's own features first. If it has a web form or simple automations, using those means one less tool to maintain.
 
-I'd use n8n when you're joining tools that don't know each other, or when you want a step in the middle that no form builder has. If you've got two simple jobs and no one who likes this sort of thing, Zapier asks less of you.
+n8n makes the most sense when you're connecting tools that have no direct link, or when you need an extra step in the middle, such as cleaning data or checking it against another system. If you only have a couple of simple jobs and nobody on the team enjoys technical setup, [Zapier](https://zapier.com/) is likely to be easier to live with. Its free plan covers two-step automations, up to 100 tasks a month.
 
-[Omniscient](/), our CRM, does some of these jobs without n8n. It saves emails and meetings by itself, and it has [workflows](/product/workflows/) of its own for things like follow-ups. For the rest, there's an [API with webhooks](/developers/), so it works with the HTTP Request and Webhook nodes as above. It doesn't have a ready-made n8n node, so if you want to build everything by clicking, HubSpot or Pipedrive will be quicker to connect.
+### What Omniscient covers without n8n
 
-![A follow-up workflow in Omniscient that waits, checks for a reply and then drafts the next email](/assets/blog/product/workflow.webp "Some of what people build in n8n is already a workflow in the CRM")
+[Omniscient](/) is an agentic CRM that handles some of these jobs itself. It saves emails and meetings to the right record, and its own [workflows](/product/workflows/) can assign new leads, send follow-ups and alert the owner in Slack. A website form can also feed leads straight into the CRM.
 
-For people you find on LinkedIn, there's no scenario to build. Omniscient's Chrome extension saves them and adds them to a workflow.
+For everything else, there's an [API with webhooks](/developers/), which works with the HTTP Request and Webhook nodes as described above. There's no ready-made n8n node for it, so HubSpot or Pipedrive will be quicker to connect if you'd like to build without touching an API.
 
-![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "Add someone to a workflow from their profile")
+![A follow-up workflow in Omniscient that waits, checks for a reply and then drafts the next email](/assets/blog/product/workflow.webp "A follow-up workflow built inside Omniscient")
+
+If you find people on LinkedIn, the Chrome extension can save them and add them to a workflow in the same step.
+
+![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "Adding someone to a workflow from their profile")
 
 Here are Omniscient's main features:
 
@@ -211,21 +222,21 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ## Conclusion
 
-Paste the three boxes, add your key and send yourself through the form twice. If there's one of you in the CRM, publish it. Then make the error workflow before you make anything clever.
+Start with the form workflow above. Paste in the three nodes, add your key and submit the form twice with the same email. If you see a single contact in your CRM, it's ready to publish. Then set up the error alert before you build anything else.
 
-And next Sunday, when somebody wants a sauna on their roof, Tiago can call her on Monday at nine. The man in Braga can have the printer ink.
+From there, add one workflow at a time and give each a week or two to prove itself. We hope your next inquiry gets a call back the same day.
 
 ```faq
 Q: Does n8n have a CRM?
-A: No. n8n moves information between tools. You need a CRM as well, and n8n connects it to your forms, chat, email and accounts.
+A: No. n8n moves information between tools. You need a CRM as well, and n8n connects it to your forms, chat, email and accounting.
 Q: Which CRMs work with n8n?
 A: HubSpot, Salesforce, Pipedrive, Zoho CRM, Copper, Affinity, Freshworks and several more have their own nodes. Any CRM with an API works through the HTTP Request node.
 Q: Is n8n free?
 A: The self-hosted Community edition is free, and you look after the server. n8n Cloud is paid, with a free trial.
-Q: Can I connect n8n to HubSpot?
+Q: Can you connect n8n to HubSpot?
 A: Yes. Use a HubSpot service key or OAuth for the normal node. The HubSpot Trigger needs a developer API key instead.
-Q: Do I need to know how to code?
-A: Not if your CRM has a node. For HTTP Request it helps to be able to read an API page, or to have a friend who can.
+Q: Do you need to know how to code?
+A: Not if your CRM has a node. For the HTTP Request node, it helps if you or a colleague can read API documentation.
 ```
 
 ```cta

@@ -94,9 +94,9 @@
     },
     {
       "id": "math",
-      "claim": "4 people x 12 meetings x 52 / 12 = 208 meetings, 6,240 credits, plus 1,500 emails = 7,740. Four seats: Omniscient $156, $316 and $556; Attio Plus $145, Pro $337; Day AI $60 to $240; Close $140 and $396; Salesflare $116 and $196; folk $96 and $192; HubSpot $80 and $360; Twenty $36",
+      "claim": "4 people x 12 meetings x 52 / 12 = 208 meetings, 6,240 credits, plus 1,500 emails = 7,740. Four seats: Omniscient $156, $316 and $556; Attio Plus $145, Pro $337; Day AI $60 to $240, one agent for a year $720; Close $140 and $396; Salesflare $116 and $196; folk $96 and $192; HubSpot $80 and $360; Twenty $36; a Lightfield capture seat for a year $2,400",
       "status": "math",
-      "evidence": "208x30=6,240; +1,500; 4x39, 4x79, 4x139; 40+3x35; 100+3x79; 4x60; 4x35, 4x99; 4x29, 4x49; 4x24, 4x48; 4x20, 4x90; 4x9"
+      "evidence": "208x30=6,240; +1,500; 4x39, 4x79, 4x139; 40+3x35; 100+3x79; 4x60, 12x60; 4x35, 4x99; 4x29, 4x49; 4x24, 4x48; 4x20, 4x90; 4x9; 12x200"
     },
     {
       "id": "count",
@@ -106,7 +106,7 @@
     },
     {
       "id": "example",
-      "claim": "A security training company with four sellers, 12 meetings each a week; eight casual users; a ten-day wait; the 19th of the month; 40 people in two years",
+      "claim": "A security training company with four sellers, 12 meetings each a week; eight casual users; a ten-day wait",
       "status": "example",
       "evidence": "Sample team for the math"
     },
@@ -121,6 +121,12 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "feature-lists",
+      "claim": "LinkedIn on Omniscient Email is $25 a month per account; Attio Free has 250 workspace credits and 200 Ask Attio credits per user, Plus 1,500 and 1,000; Close Call Assistant is $50 a month plus $0.02 a recorded minute; Salesflare extra lead credits are 250 for $39 a month and data import is on Enterprise; Pipedrive has 50 automations and 5 sequences a company on Growth, 150 and 25 on Premium, Nova on every plan; folk syncs 1 account per member on Standard; Twenty Pro has 1 credit per user a month and packs from $20; Lightfield roles and audit logs on Enterprise from 21 seats",
+      "status": "supported",
+      "evidence": "docs/blog-features.md and docs/blog-tool-facts.md (vendor pages read December 26 to 29, 2026)"
     }
   ]
 }

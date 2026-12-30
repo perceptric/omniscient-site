@@ -242,7 +242,7 @@ Here are Clarify's main features:
 - **Busy months use up credits:** At 30 credits a summary, the free allowance covers about 33 meetings.
 - **One campaign on Free:** You can only run a single email campaign at a time in each free workspace.
 
-Clarify is the best value here for bigger teams and for owners who want their companies fully separate. Seven people in one workspace pay $40 a month. If you rely on automated workflows, look at monday CRM or Pipedrive, where they cost much less.
+Clarify is the best value here for bigger teams and for owners who want their companies fully separate. Seven people in one workspace pay $40 a month. If you rely on automated workflows, monday CRM includes them for far less.
 
 ### 5. monday CRM
 
@@ -327,7 +327,7 @@ HubSpot puts sales, marketing and support on one customer database. Its strength
 
 If a visitor fills in the quote form on your packaging site, you'll have their record and can follow up from there. The free tools also include email tracking, templates and booking links.
 
-There's one question to ask before you pay. HubSpot's product and pricing pages don't explain how each plan handles several brands with different logos and web addresses. Get an answer in writing, so quotes from one company don't go out with another's branding.
+There's one question to ask before you pay. The HubSpot pages read for this guide don't explain how each plan handles several brands with different logos and web addresses. Get an answer in writing, so quotes from one company don't go out with another's branding.
 
 Here are HubSpot's main features:
 
@@ -441,7 +441,7 @@ If the idea is still active on that date, move it to its own account before inve
 
 If you have a partner in one business, or you might sell it one day, give that one its own account from the start. Attio, Clarify and Capsule all have free plans, so a separate account doesn't have to add to your costs.
 
-Then pick one business, set up its pipeline this week, and add the others once it's working well. It gets easier with each one. Good luck!
+Then pick one business, set up its pipeline this week, and add the others once it's working well. Each one after that will be easier, because the structure is already there.
 
 You might also like these:
 

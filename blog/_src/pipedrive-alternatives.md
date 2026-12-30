@@ -5,45 +5,41 @@ target_keyword: "pipedrive alternatives"
 meta_description: "Compare the 13 best Pipedrive alternatives in 2027, from Omniscient to HubSpot and Zoho CRM. See ratings, pros, cons and prices, and how to choose one."
 type: alternatives
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "The 13 best Pipedrive alternatives, what each one is best for, its main features, and what you'll pay."
 ---
 
 # 13 Best Pipedrive Alternatives in 2027
 
-I get why so many people like Pipedrive. You see your deals on a board, you drag them to the right, and that's pretty much it.
+Pipedrive is easy to like. Your deals sit on a board, you drag each one forward as it progresses, and a new rep can understand it in a few minutes.
 
-But the board only works if someone keeps it up to date. On the Lite plan, there's no full email sync and no automations, so you're logging emails and remembering follow-ups yourself. Both of those start on Growth.
+Teams usually start looking around when they need more than the board. Full email sync and automations aren't on the Lite plan, so reps log emails and remember follow-ups themselves until the company moves up to Growth. If those two features are all you're missing, upgrading is much less work than changing CRMs.
 
-If email sync is the only thing you're missing, just upgrade. Seriously, it's way less work than changing CRMs. But if you want more than that (like finding leads, making calls, or notes that write themselves), there are some really good options out there.
-
-In this post, I'll go over 13 of them. I'll tell you what each one is best for, what it costs, and where it falls short.
-
-One thing before we start: Omniscient is on this list, and we make it. So keep that in mind when I say nice things about it.
+If you also want to find new leads, call from the CRM or get your meetings written up, another tool may suit you better. This guide covers 13 of them, with the main features, pros, cons and real cost of each. You'll also find help deciding whether to stay, and a plan for moving your data if you don't.
 
 ## What is a Pipedrive alternative?
 
 A Pipedrive alternative is a sales CRM that tracks your leads and deals through a pipeline, and syncs with your inbox, calendar, and calls.
 
-Most of them give you a drag-and-drop board, email and calendar sync, reminders, workflows, and reports. Some also have an AI agent that writes your call notes and suggests changes to your deals.
+Most of them have a drag-and-drop board, email and calendar sync, reminders, workflows and reports. Some also include an AI agent that writes your call notes and suggests changes to your deals.
 
-And you don't have to start over. Your companies, people, deals, and notes can usually come with you.
+You won't have to start from zero, either. Companies, people, deals and notes can usually be moved across.
 
 ## Why look for a Pipedrive alternative?
 
-It's usually one of two things. Either the feature you want is on a higher plan, or you're tired of typing to keep the board up to date.
+There are two common reasons. The feature you want may be on a higher plan, or your team may be spending too much time keeping the board up to date by hand.
 
-Here's what the board looks like. Each card sits in its column until someone moves it:
+Here's what that board looks like. Each card stays in its column until someone moves it:
 
 ![The Pipedrive Deals view in pipeline mode, with columns for Qualified, Contact Made, Demo Scheduled, Proposal Made and Negotiations Started, each holding deal cards with a value and owner](/assets/blog/pipedrive-review/pipedrive-pipeline.webp "The pipeline board. Image: Pipedrive help center")
 
-[Pipedrive](https://www.pipedrive.com/en) has four plans, and the features are spread out across them:
+[Pipedrive](https://www.pipedrive.com/en) has four plans, and its features are spread across them:
 
 ![Pipedrive's four plans and what each adds: Lite has 2,500 leads and deals per user, with LeadBooster at extra cost; Growth adds sequences and the forecast view, 5,000 leads and deals per user and up to 50 reports; Premium includes LeadBooster and the team inbox, up to 25 sequences and 15,000 leads and deals per user; Ultimate allows up to 500 custom fields and 500 reports per user. LinkedIn isn't part of any plan, and Marketplace apps such as LinkMatch add it.](plans.svg)
 
-For what each plan costs today, check [Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). It wouldn't load for us, so I'd rather send you there than guess.
+Prices can change, so check [Pipedrive's pricing page](https://www.pipedrive.com/en/pricing) for what each plan costs today.
 
-If you're going to leave, you should know what you're replacing. Here are Pipedrive's main features:
+Before you compare other tools, it helps to know what you'd be replacing. Here are Pipedrive's main features:
 
 - **Visual pipelines:** drag and drop your deals, on every plan
 - **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
@@ -60,9 +56,9 @@ If you're going to leave, you should know what you're replacing. Here are Pipedr
 
 ## 13 best Pipedrive alternatives in 2027
 
-Prices are in US dollars, from each company's own site in November and December 2026. Star ratings are from Capterra.
+Prices are in US dollars, from each company's own site in November and December 2026. Star ratings are from Capterra. To make the costs easy to compare, each verdict gives the monthly price for a team of five on yearly billing.
 
-If you don't feel like reading about all 13, start here:
+If you'd like a shorter list first, start with what you want next:
 
 ```tree
 # Which Pipedrive alternative fits you?
@@ -79,19 +75,16 @@ What do you want next?
     Simple follow-ups: Less Annoying CRM
 ```
 
-Alright, let's go over each one.
-
 ### 1. Omniscient
 
-- **Best for:** Finding new customers and keeping your deals up to date without the typing
-- **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** Deal updates come from the call, so nobody has to type them
+- **Best for:** B2B teams that want to find new customers and keep deals up to date with less typing
+- **Pricing:** Starts at $39 per seat a month, billed yearly. Call notes and deal updates are on Pro, at $139
 
-Omniscient is our own product, an agentic CRM. You still get a pipeline board, a lot like the one you're used to. But there's also an AI agent called Otto who does the boring parts.
+[Omniscient](/) is an agentic CRM that covers the whole sale, from building a lead list to closing the deal. You still work from a pipeline board much like Pipedrive's, and an AI agent called Otto handles research, follow-ups and record keeping around it.
 
 ![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on every plan")
 
-My favorite part is what happens after a call. If a buyer says they need more seats, Otto suggests the new amount and shows you exactly what they said:
+On Pro, Otto reads your call notes and suggests what to change on the deal. If a buyer says they need more seats, you see the new amount next to the sentence it came from:
 
 ```graphic
 kind: quote
@@ -102,13 +95,13 @@ set: Seats | 15 | 25
 set: Amount | $18,000 | $30,000
 ```
 
-You can also ask Otto which deals need your attention this week. And if he spots something that's out of date, he'll offer to fix it:
+You can also ask Otto which deals need attention this week. When a detail looks out of date, he offers to correct it:
 
 ![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000 with the Confirm button ringed](/assets/blog/product/otto-deals-this-week.webp "Three deals to look at first, and what each one is waiting on")
 
-When the board is looking empty, describe who you want to sell to. You'll get a list of people with work emails, and a workflow writes to them from your own mailbox until they reply.
+To fill the pipeline, you describe who you want to sell to and get back a list of people with work emails. A workflow then writes to them from your own mailbox until they reply.
 
-You can also update deals from your browser. The Chrome extension shows someone's deals next to their LinkedIn profile or email, and you can change the stage or amount right there.
+The Chrome extension shows a person's deals next to their LinkedIn profile or email, so you can change the stage or amount without opening the CRM:
 
 ![A deal being edited in the Omniscient side panel, next to a LinkedIn profile](/assets/blog/product/extension-edit-deal.webp "Change a deal from a LinkedIn profile")
 
@@ -132,25 +125,23 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- [Finding leads](/product/find-leads/) and [emailing them](/product/workflows/) is part of the first plan
-- [Suggested deal updates](/product/meetings/) come with the customer's own words
-- [Answers from Otto](/product/ask-ai/) show you the quote they came from
-- [Email and calendar sync](/product/email-sync/) works with both Gmail and Outlook
-- You can add [your own fields, record types, and stages](/product/data-model/)
-- [Skills](/product/skills/) keep everyone on your team working the same way, on Pro
-- There's an [importer for your Pipedrive data](/integrations/)
+- **Lead finding on the first plan:** [Finding leads](/product/find-leads/) and [emailing them](/product/workflows/) both start on Email, so you don't need a separate prospecting tool.
+- **Deal updates with evidence:** [Suggested changes](/product/meetings/) and [answers from Otto](/product/ask-ai/) show the customer's own words, which makes them quick to check.
+- **Gmail and Outlook:** [Email and calendar sync](/product/email-sync/) is on every plan, while Pipedrive starts it on Growth.
+- **A structure you can change:** You can add [your own fields, record types and stages](/product/data-model/).
+- **Shared ways of working:** On Pro, [Skills](/product/skills/) let the whole team follow the same steps for jobs like a deal review.
+- **A direct import:** There's an [importer for your Pipedrive data](/integrations/), and your stages come with it.
 
-Here are some cons:
+**Cons**
 
-- Call notes, deal updates, and the forecast are only on Pro, at $139. That's $695 a month for five people, and Pipedrive's Nova writes meeting recaps on every plan
-- It's not made for newsletters or big marketing emails
-- If your team is on the phone all day, Close is a better fit
+- **Meeting features cost much more:** Call notes, deal updates and the forecast are only on Pro. Pipedrive's Nova writes meeting recaps on every plan.
+- **No bulk marketing email:** It isn't made for newsletters or large campaigns to your whole list.
+- **No phone dialer:** Teams that call all day will be better served by Close.
+- **Newer product:** It has a shorter track record than most CRMs here, so try it with a few real deals first.
 
-There are three plans with a set price: Email at $39, Multichannel at $79, and Pro at $139 a seat a month, [billed yearly](/pricing/). Enterprise has a custom price. The trial is 14 days of everything in Pro, with no card.
-
-Overall, if you want to keep the board but stop babysitting it, this is where I'd start.
+Omniscient makes sense if you like working from a board and also need new leads to put on it. A team of five pays $195 a month on Email, $395 on Multichannel at $79 a seat, or $695 on Pro, [billed yearly](/pricing/). Enterprise has a custom price. You can try everything in Pro for 14 days without a card. If all you need is a tidy pipeline with reminders, Less Annoying CRM costs far less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=pipedrive-alternatives&start=crm
@@ -163,14 +154,11 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ```
 
 - **Best for:** Teams where marketing brings in a lot of the leads
-- **Pricing:** Free for two users, then [from $20 per seat a month](https://www.hubspot.com/pricing/sales)
-- **What I like:** Marketing and sales see the same customer
+- **Pricing:** Free for two users, then [from $20 per seat a month](https://www.hubspot.com/pricing/sales). Professional is $90 to $100, depending on how you pay
 
-You probably know HubSpot already. The big difference from Pipedrive is that marketing lives in there too. So you can open a deal and see the form they filled in, the emails they got, and the demo they asked for.
+HubSpot is a CRM with marketing, sales and support tools built on the same database. That's its biggest difference from Pipedrive. When you open a deal, you can see the form the buyer filled in, the emails marketing sent them and the demo they asked for.
 
-The catch is the price once you want automation. Sequences start on Professional, which is $90 to $100 a seat depending on how you pay. That's $450 to $500 a month for a team of five.
-
-Here's what a step in a sequence looks like. You write it once, and it fills in the name and company:
+Free and Starter cover contacts, deals and email tracking. Automated follow-ups, which HubSpot calls sequences, start on Professional. You write each step once, and HubSpot fills in the name and company:
 
 ![A HubSpot sequence step, Automated Email Day 1, with company and first name tokens in the email and a menu to edit, replace or clone the email](/assets/blog/hubspot-crm-review/hubspot-sequence.webp "An automated email step in a sequence. Image: HubSpot Knowledge Base")
 
@@ -189,19 +177,20 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- The free plan doesn't run out
-- Forms, landing pages, and email marketing are in the same place as your deals
-- People who only need to look around get a free seat on paid plans
+- **A free plan with no end date:** Two people can use the basic CRM for as long as they like.
+- **Marketing history on every deal:** Forms, landing pages and email marketing share one record with sales, so reps know what a buyer has already seen.
+- **Free view-only seats:** Managers and finance can look things up on paid plans at no extra cost.
+- **Wide choice of integrations:** With over 2,000 apps in the marketplace, you're likely to find the ones you use.
 
-Here are some cons:
+**Cons**
 
-- Professional comes with a one-time $1,500 onboarding fee, and Enterprise ($150 a seat) comes with a $3,500 one
-- On Starter, you're sending every follow-up by hand
-- You can't drop seats until your renewal date
+- **Follow-ups by hand on Starter:** You need Professional before any sequence can go out for you.
+- **Onboarding fees:** Professional adds a one-time $1,500, and Enterprise, at $150 a seat, adds $3,500.
+- **Seats are fixed until renewal:** If someone leaves during the contract, you keep paying for their seat.
 
-Overall, it's a great pick if marketing is growing as fast as sales. If you only want a sales pipeline, you'd be paying for a lot you won't use.
+HubSpot is a strong choice when marketing and sales are growing together. Five people on Professional pay $450 to $500 a month, plus onboarding. If you only want a sales pipeline, much of that money goes to tools you won't open, and Freshsales or Zoho CRM would cost less.
 
 ### 3. Zoho CRM
 
@@ -209,13 +198,14 @@ Overall, it's a great pick if marketing is growing as fast as sales. If you only
 4.3 | Capterra | https://www.capterra.com/p/155928/Zoho-CRM/reviews/
 ```
 
-- **Best for:** Getting everyone to follow the same sales process
-- **Pricing:** Free for three users, then [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
-- **What I like:** Automatic follow-ups start on the cheapest paid plan
+- **Best for:** Teams that want everyone to follow the same sales process
+- **Pricing:** Free for three users, then [$14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), billed yearly. Professional is $23
 
-Zoho has a feature called Blueprint that I think is really smart. You set the steps once (demo, then budget, then quote), and every deal has to go through them in that order. So a new hire ends up working like your best rep.
+Zoho CRM packs a lot into its lower plans. Standard already includes a sales forecast, built-in calling and Cadences, which are follow-ups by email, task, call or WhatsApp.
 
-There's a lot in Zoho, though. It's not something you sign up for at lunch and sell with by 3pm.
+Its most useful feature for a growing team is Blueprint, on Professional. You set the steps a deal has to go through, such as a demo, then a budget check, then a quote, and every deal follows them in that order. New hires learn your process as they work.
+
+All those options take time to set up. Plan a few days to choose your fields, stages and rules before you bring the whole team in.
 
 Here are Zoho CRM's main features:
 
@@ -230,19 +220,20 @@ Here are Zoho CRM's main features:
 - **AI agents, call transcripts, and writing help:** from Professional
 - **Territory management:** from Enterprise
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- Follow-ups can go out by email, call, or WhatsApp
-- You get a forecast on Standard
-- The free plan fits three people
+- **Automated follow-ups from $14:** Cadences start on Standard, the cheapest paid plan.
+- **More than email:** The same cadence can include calls and WhatsApp messages.
+- **An early forecast:** You get one on Standard, while HubSpot keeps it for Professional.
+- **Room for three on the free plan:** It includes workflow automation, too.
 
-Here are some cons:
+**Cons**
 
-- Standard only allows 10 custom fields per module
-- Blueprint and the AI agents need Professional
-- Mass email on Standard stops at 250 a day for the whole company, not per person
+- **Few custom fields on Standard:** You're limited to 10 per module, which goes quickly if you track industry, source and budget.
+- **Blueprint and AI agents need Professional:** Standard won't be enough if either one is the reason you're choosing Zoho.
+- **A shared email limit:** Standard allows 250 mass emails a day for the whole company, or about 50 each for five reps.
 
-Overall, it's a lot of CRM for the money, if you have the patience to set it up.
+Zoho CRM gives you a lot of features for the money, as long as someone has time to set it up. Five people pay $70 a month on Standard or $115 on Professional. If you want something your team can use the same afternoon, Less Annoying CRM is simpler.
 
 ### 4. monday CRM
 
@@ -251,12 +242,11 @@ Overall, it's a lot of CRM for the money, if you have the patience to set it up.
 ```
 
 - **Best for:** Teams that sell the work and then deliver it
-- **Pricing:** Starts at [$12 per seat a month](https://mondaycrm.ai/pricing), with at least 3 seats
-- **What I like:** You can do a practice run with an AI agent before you switch it on
+- **Pricing:** Starts at [$12 per seat a month](https://mondaycrm.ai/pricing), billed yearly, with at least 3 seats. Sequences need Pro, at $28
 
-If your projects are already on monday.com, this one's kind of a no-brainer. Your sales pipeline is just one more board.
+monday CRM runs on the same boards as monday.com's project tools. If your projects are already there, your pipeline becomes one more board, and the work can start in the same place where the deal was won.
 
-And the practice run thing is great. It's called simulation mode. You tell an agent to go find leads, look at what it would have done, and only then turn it on. After that, there's a log of every step it takes.
+It also has AI agents, including one that looks for new leads. A simulation mode lets you see what an agent would do before you switch it on. Once it's running, a log records each step it takes.
 
 Here are monday CRM's main features:
 
@@ -269,19 +259,20 @@ Here are monday CRM's main features:
 - **AI credits:** 6,000 one-time credits to try the AI features
 - **24/7 support:** on every plan
 
-Here are some things I like about monday CRM:
+**Pros**
 
-- It fills in fields from your calls, emails, and meetings
-- The Lead Sourcing Agent looks for new leads
-- Your boss can look at everything for free
+- **Sales and delivery together:** The people doing the work can see what was sold without asking for a handover.
+- **A safe way to test agents:** Simulation mode shows you the results before anything real happens.
+- **Fields filled in for you:** It can use your calls, emails and meetings to complete a record.
+- **Free viewers:** Anyone who only needs to read the boards costs nothing, on every plan.
 
-Here are some cons:
+**Cons**
 
-- You pay for at least 3 seats, so two people on Basic still pay $36 a month
-- Basic only holds 1,000 contacts and deals combined. One Pipedrive import could fill that
-- Email sequences need Pro, at $28 a seat. Standard, at $17, doesn't have them
+- **Three seats at minimum:** Two people on Basic still pay for three, or $36 a month.
+- **A low limit on Basic:** It holds 1,000 contacts and deals combined, and a single import from Pipedrive could fill that.
+- **Sequences only on Pro:** Standard, at $17 a seat, doesn't have them.
 
-Overall, it's a solid choice for agencies and anyone who runs projects after the sale. If it's just you, skip it.
+monday CRM is a good fit for agencies and other teams that manage projects after the sale. Five people on Pro pay $140 a month. If you work alone or never deliver projects, you'd be paying for seats and boards you don't need.
 
 ### 5. Freshsales
 
@@ -290,12 +281,11 @@ Overall, it's a solid choice for agencies and anyone who runs projects after the
 ```
 
 - **Best for:** Phone, email, and chat on a small budget
-- **Pricing:** Starts at [$9 per user a month](https://www.freshworks.com/crm/pricing/), billed yearly
-- **What I like:** The phone is included on the cheapest plan
+- **Pricing:** Starts at [$9 per user a month](https://www.freshworks.com/crm/pricing/), billed yearly. Pro is $39 and Enterprise is $59
 
-Five people pay $45 a month in total for Growth, and that comes with a phone, email, and live chat. That's kind of wild.
+Freshsales is a sales CRM with a phone, email and live chat built in from the first plan. When someone asks about prices in your website chat and leaves a number, a rep can call back from the same app and then send the details from a template.
 
-So if someone asks about prices in your website chat and leaves a number, you can call them back from the same app and then send the details from a template.
+Growth, the $9 plan, also has a kanban board, custom fields and basic workflows. That makes it one of the closest matches to Pipedrive at a low price. Automated sequences and contact scoring come in on Pro.
 
 Here are Freshsales' main features:
 
@@ -310,19 +300,19 @@ Here are Freshsales' main features:
 - **Forecasting insights:** on Enterprise
 - **Freddy AI Agent:** a chatbot with 500 sessions included once, then $49 per 100
 
-Here are some things I like about Freshsales:
+**Pros**
 
-- One of the lowest prices on this list
-- Phone, chat, and email all live in one app
-- The 14-day trial covers the full CRM
+- **Three channels on the first plan:** You don't need a separate phone or chat tool to get started.
+- **Low starting price:** Growth is one of the cheapest plans on this list and still includes a deal board.
+- **A trial of the full CRM:** For 14 days you can test the higher plans' features before choosing one.
 
-Here are some cons:
+**Cons**
 
-- Sequences start on Pro, at $39. So five people go from $45 to $195
-- Forecasting insights are only on Enterprise, at $59
-- The chatbot costs $49 per 100 sessions once you've used the first 500
+- **A big step up for sequences:** They start on Pro, which costs $30 more per person than Growth.
+- **Forecasting insights are on the top plan:** You need Enterprise, while Pipedrive includes a forecast view on Growth.
+- **The chatbot is billed separately:** After 500 sessions included once, it costs $49 per 100.
 
-Overall, it's the one I'd look at first if you're leaving Pipedrive to save money.
+If saving money is your main reason for leaving Pipedrive, look at Freshsales first. Five people pay $45 a month on Growth, or $195 on Pro once you need sequences. Teams that depend on a detailed forecast should compare the cost of Enterprise with Zoho CRM's Standard plan.
 
 ### 6. Close
 
@@ -331,16 +321,15 @@ Overall, it's the one I'd look at first if you're leaving Pipedrive to save mone
 ```
 
 - **Best for:** Teams that sell by phone
-- **Pricing:** Starts at [$9 a month for one person](https://www.close.com/pricing), then $35 per user
-- **What I like:** The Power Dialer calls your list for you
+- **Pricing:** Starts at [$9 a month for one person](https://www.close.com/pricing), then $35 per user, billed yearly. Growth is $99
 
-If you make calls all day, look at Close before anything else on this list. You load up your leads, and on Growth, the dialer goes through them one after another. If someone says "just text me the details," you can do that from the same screen.
+Close is a CRM built around outbound calling. Reps call, text and email from the lead's page, and on Growth the Power Dialer goes through a list one number after another. If someone asks for the details by text, you can send them from the same screen.
 
-They'll also move your standard Pipedrive data over for free.
-
-The automated follow-ups are called Workflows. You can see how many leads are in each one and how many hit the goal:
+Follow-ups run through Workflows, which can mix emails, texts and next steps. The list shows how many leads are active in each one and how many reached the goal:
 
 ![The Close Workflows list with workflows such as New Lead Outreach and SMS Customer Follow Up, each with active, bounced and goal met numbers](/assets/blog/close-crm-review/close-workflows.webp "Workflows start on Growth. Image: Close help center")
+
+Close will also move your standard Pipedrive data for free.
 
 Here are Close's main features:
 
@@ -357,29 +346,29 @@ Here are Close's main features:
 - **Unlimited users and leads:** from Essentials
 - **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
 
-Here are some things I like about Close:
+**Pros**
 
-- Calls, texts, and emails are in one place on every plan
-- They do the Pipedrive move for you
-- There's an AI sales agent, Chloe, on every plan
+- **Calling and texting on every plan:** Every conversation is logged on the lead, whichever way it happened.
+- **Dialers for busy teams:** The Power Dialer saves reps from entering numbers one at a time.
+- **Free help with the move:** Close brings over your standard Pipedrive data for you.
+- **AI from the first plan:** Its assistant, Chloe, and AI Agents aren't kept for higher plans.
 
-Here are some cons:
+**Cons**
 
-- Calls, texts, and phone numbers cost extra on every plan
-- Workflows and the Power Dialer need Growth, at $99 a user
-- Everyone has to be on the same plan, so one heavy caller moves the whole team up
+- **Usage on top of the seat:** Calls, texts and phone numbers are billed separately on every plan.
+- **The best tools start at $99:** Workflows and the Power Dialer both need Growth.
+- **One plan for everyone:** If one rep needs the dialer, the whole team has to move up.
 
-Overall, it's hard to beat for phone sales. If you mostly email, you'd be paying for a dialer that nobody opens.
+Close is the best pick here for reps who spend their day on calls. Five people on Growth pay $495 a month, plus their calls and texts. If you mostly sell by email, you'd be paying for dialers you won't use, and folk or Salesflare would suit you better.
 
 ### 7. Nutshell
 
-- **Best for:** People who want someone to help them switch
-- **Pricing:** Starts at [$13 per user a month](https://www.nutshell.com/pricing), billed yearly
-- **What I like:** They move your data over for free, even during the trial
+- **Best for:** Teams that want help with the switch
+- **Pricing:** Starts at [$13 per user a month](https://www.nutshell.com/pricing), billed yearly. Growth is $25 and Pro is $42
 
-Moving CRMs is annoying. Nutshell gets that. You can have them bring over your Pipedrive deals during the trial, and look at your own data before you pay for anything.
+Nutshell is a CRM for small teams that comes with a lot of support from real people. Its team will import your Pipedrive deals during the trial, so you can look at your own data in the new system before you pay for anything.
 
-It's also good if the same person does sales and marketing. You get forms, landing pages, and a chatbot on every plan, and you can add a newsletter.
+It also suits companies where the same person handles sales and marketing. Forms, landing pages and a website chatbot are on every plan, and email marketing is available as an add-on.
 
 Here are Nutshell's main features:
 
@@ -395,19 +384,20 @@ Here are Nutshell's main features:
 - **Meeting scheduler:** from Pro
 - **Email marketing:** an add-on, at $25 a month for 1,000 contacts
 
-Here are some things I like about Nutshell:
+**Pros**
 
-- Free onboarding from real people
-- It writes a summary of each call and puts it on the right lead
-- No limit on contacts or storage
+- **Free migration and onboarding:** You get help with the hardest part of changing CRMs, even before you're a customer.
+- **Website tools on every plan:** Leads from your forms and chatbot go straight into the CRM.
+- **Call summaries on the record:** It writes a summary of each call and adds it to the right lead.
+- **No limit on contacts or storage:** A large contact list won't push you onto a higher plan.
 
-Here are some cons:
+**Cons**
 
-- Foundation stops at 100 open leads
-- Custom pipelines and automation start on Pro, at $42
-- The newsletter tool is an extra $25 a month for 1,000 contacts, and it goes up from there
+- **100 open leads on Foundation:** An active team can reach that limit quickly.
+- **Automation starts on Pro:** So do custom pipelines, which Pipedrive users may expect from the start.
+- **Email marketing is extra:** It costs $25 a month for 1,000 contacts and rises with your list.
 
-Overall, if the move itself is what's scaring you, go with Nutshell. Just price Growth ($25) or Pro, because you may outgrow the first plan fast.
+Choose Nutshell if the move itself is what's holding you back. Most teams should price Growth, at $125 a month for five, or Pro, at $210, because Foundation is easy to outgrow. If you have more advanced automation in mind, compare Pro with Zoho CRM before you decide.
 
 ### 8. Salesflare
 
@@ -416,12 +406,11 @@ Overall, if the move itself is what's scaring you, go with Nutshell. Just price 
 ```
 
 - **Best for:** Small B2B teams that forget to log things
-- **Pricing:** Starts at [$29 per user a month](https://salesflare.com/pricing), billed yearly
-- **What I like:** It picks up new phone numbers from email signatures
+- **Pricing:** Starts at [$29 per user a month](https://salesflare.com/pricing), billed yearly. Pro is $49
 
-This is such a simple idea. When a buyer emails you with a new number in their signature, Salesflare adds it to the contact. No typing.
+Salesflare fills in your address book from the emails you already send. When a buyer writes to you with a new phone number in their signature, Salesflare adds it to their contact record.
 
-It works from your inbox, a bit like Copper does. The difference is that Copper is for Google only, and Salesflare works with Outlook too.
+You can work from a sidebar inside Gmail, Outlook or LinkedIn, which means Microsoft teams get the same experience as Google ones. It also tracks email opens and visits to your website, so you can see which buyers are active.
 
 Here are Salesflare's main features:
 
@@ -436,31 +425,31 @@ Here are Salesflare's main features:
 - **Custom dashboards and reports:** from Pro
 - **Lead credits:** 5 on Growth and 100 on Pro, for finding new people
 
-Here are some things I like about Salesflare:
+**Pros**
 
-- It tracks email opens and website visits
-- The LinkedIn sidebar is on every plan
-- You get 30 days to try it, with no card
+- **Contact details collected for you:** Emails, signatures and social profiles all feed the record, on every plan.
+- **Works in both major inboxes:** The sidebar supports Gmail and Outlook, and there's one for LinkedIn as well.
+- **A longer trial:** You get 30 days with no card, which is enough to see how much it logs by itself.
+- **No hidden limits:** Contacts, custom fields and pipelines aren't capped.
 
-Here are some cons:
+**Cons**
 
-- Follow-ups with more than one step start on Pro, at $49
-- So do custom reports
-- Growth only comes with 5 lead credits, and 250 more cost $39 a month
+- **Multi-step follow-ups need Pro:** Growth can send a campaign, but the second and third emails cost $20 more per user.
+- **Custom reports need Pro as well:** Managers who want their own dashboards should budget for it.
+- **Few lead credits:** Growth comes with 5, and 250 more cost $39 a month.
 
-Overall, it's a great fit if your team sells well but never updates the CRM.
+Salesflare works well for a small team that sells steadily but rarely updates the CRM. Five people pay $145 a month on Growth or $245 on Pro. If finding new leads is the bigger problem, its credits run out quickly, so look at a tool with prospecting built in.
 
 ### 9. Attio
 
-- **Best for:** Tracking more than just deals
-- **Pricing:** Free for three users, then [$40 a month for the first user and $35 for each extra one](https://attio.com/pricing)
-- **What I like:** You decide what a record is
+- **Best for:** Teams that need to track more than deals
+- **Pricing:** Free for three users, then [$40 a month for the first user and $35 for each extra one](https://attio.com/pricing), billed yearly
 
-Pipedrive is built around deals. Attio is built around whatever you want. If partners send you customers, you can make "partner" its own type of record and link each one to the customers they sent.
+Pipedrive is built around deals, while Attio lets you decide what a record is. If partners send you customers, you can make "partner" its own type of record and link each one to the customers they sent. Custom record types like that start on Pro.
 
-Then you can ask about it in plain words. Here's Ask Attio getting someone ready for a meeting:
+Contacts and companies are created from your email and calendar, and Ask Attio answers questions about them. Here it's preparing someone for a meeting:
 
-![An Ask Attio chat where a user asks to prep their next meeting and gets a meeting overview with the prospect, deal stage, deal size and external participants](/assets/blog/attio-review/attio-ask.webp "Ask Attio prepping a meeting. Image: Attio help center")
+![An Ask Attio chat where a user asks to prep their next meeting and gets a meeting overview with the prospect, deal stage, deal size and external participants](/assets/blog/attio-review/attio-ask.webp "Ask Attio preparing a rep for a meeting. Image: Attio help center")
 
 Here are Attio's main features:
 
@@ -475,19 +464,20 @@ Here are Attio's main features:
 - **Call intelligence:** recording and notes for your calls, from Pro
 - **SSO and audit logs:** an add-on for Pro, and included with Ultra
 
-Here are some things I like about Attio:
+**Pros**
 
-- Company details get filled in for you, even on the free plan
-- It has an API and webhooks for the technical people
-- Startups can get up to 80% off
+- **A data model you design:** Attio can follow the way your business works, even when it doesn't fit contacts and deals.
+- **Company details filled in on Free:** Enrichment is on every plan, so new records start with useful information.
+- **Good for technical teams:** It has an API and webhooks, and connects to Claude and ChatGPT on every plan.
+- **A startup discount:** Eligible startups can get up to 80% off.
 
-Here are some cons:
+**Cons**
 
-- Custom objects, sequences, and call intelligence start on Pro. That's $416 a month for five people
-- Plus stops at 10 seats
-- Someone has to design the whole thing first
+- **Key sales features need Pro:** Custom objects, sequences and call intelligence all start there.
+- **Plus stops at 10 seats:** An eleventh person means moving the whole team to Pro.
+- **You have to design it:** Someone needs to plan the records and links before the team can start.
 
-Overall, it's awesome if you have someone who enjoys building systems. If nobody on your team does, you'll get going faster with something ready-made.
+Attio is a very good CRM if someone on your team enjoys building systems and has time to do it. Five people pay $180 a month on Plus or $416 on Pro. If nobody wants that job, a ready-made pipeline such as Freshsales will have you selling sooner.
 
 ### 10. Copper
 
@@ -496,12 +486,11 @@ Overall, it's awesome if you have someone who enjoys building systems. If nobody
 ```
 
 - **Best for:** Google Workspace teams that do client work
-- **Pricing:** Starts at [$23 per seat a month](https://www.copper.com/pricing), billed yearly
-- **What I like:** A won deal can turn into a project
+- **Pricing:** Starts at [$23 per seat a month](https://www.copper.com/pricing), billed yearly. Professional is $59 and Business is $99
 
-Copper sits inside Gmail. When a lead emails you, you can save them, read your past emails, and book a meeting without opening another tab.
+Copper works inside Gmail and Google Calendar. When a lead emails you, you can save them, read your past emails and book a meeting from the same window.
 
-What sets it apart from Streak (which also lives in Gmail) is projects. When a deal is won, an automation can kick off the work. Here's the trigger for that:
+It also covers what happens after the sale. When a deal is won, an automation can start the project that follows. This is the trigger for one:
 
 ![A Copper workflow automation trigger set to run when a specific field is updated on an opportunity, with conditions for Status equals Won and Pipeline equals Sales](/assets/blog/copper-crm-review/copper-workflow.webp "A workflow that starts when a deal is won. Image: Copper help center")
 
@@ -520,19 +509,20 @@ Here are Copper's main features:
 - **Email series:** automated follow-ups, on Business
 - **Mobile apps:** on every plan
 
-Here are some things I like about Copper:
+**Pros**
 
-- You barely have to leave Gmail or Google Calendar
-- Sales and client work are in the same tool
-- AI helps you write and rewrite emails, from Professional
+- **Built for Google Workspace:** Contacts, Drive files and calendar events stay connected to your records.
+- **Sales and client work in one place:** The history from the sale is still there when the project begins.
+- **Quick LinkedIn capture:** You can add someone as a contact in one click, on every plan.
+- **Help with writing:** AI can draft and rewrite your emails from Professional.
 
-Here are some cons:
+**Cons**
 
-- On Basic, you can't mark deals as won or lost, or see totals per stage. You need Professional, at $59, for that
-- Basic holds 2,500 contacts and Professional holds 15,000. Pipedrive has no contact limit, so check your list first
-- Automated email series are only on Business, at $99
+- **Basic can't track wins:** Marking deals won or lost and seeing totals per stage both need Professional.
+- **Contact limits:** Basic holds 2,500 and Professional 15,000, while Pipedrive has no cap, so count your list first.
+- **Email series only on Business:** Automated follow-ups cost $99 a seat.
 
-Overall, it's a nice pick for agencies and consultants on Google. If anyone on your team uses Outlook, keep scrolling.
+Copper is a sensible choice for agencies and consultants who run everything on Google. Plan on Professional, at $295 a month for five people, because Basic is missing too much for a sales team. If anyone uses Outlook, choose Salesflare.
 
 ### 11. folk
 
@@ -541,14 +531,15 @@ Overall, it's a nice pick for agencies and consultants on Google. If anyone on y
 ```
 
 - **Best for:** Founders and agencies who get clients through people they know
-- **Pricing:** Starts at [$24 per user a month](https://www.folk.app/pricing), billed yearly
-- **What I like:** Saving people from LinkedIn is so quick
+- **Pricing:** Starts at [$24 per user a month](https://www.folk.app/pricing), billed yearly. Premium is $48
 
-folk feels more like a shared address book than a sales board. You search LinkedIn, save the people you like with the folkX extension, and send them a short email campaign. There's also an AI assistant that reminds you what you last talked about.
+folk is closer to a shared address book than a traditional sales CRM. You save people from LinkedIn with the folkX extension, group them, and send a short email campaign. An AI assistant reminds you what you last talked about.
 
-Look at the board below. Each card is a person, not a deal:
+Its boards track people. In this example, each card is a contact moving toward a first call:
 
 ![A folk pipeline board with To contact, Contacted and Book intro call columns, contact cards with company, tags and owner, and Add people, Email all and Enrich all buttons](/assets/blog/folk-crm-review/folk-pipeline.webp "A folk pipeline board. Image: folk help center")
+
+You can track deals as their own records too, starting on Premium.
 
 Here are folk's main features:
 
@@ -563,19 +554,20 @@ Here are folk's main features:
 - **Dashboards:** from Premium
 - **API, Zapier, and Make:** from Premium
 
-Here are some things I like about folk:
+**Pros**
 
-- The extension works on Sales Navigator too
-- It syncs WhatsApp, not just email
-- Email campaigns are on the first plan
+- **Fast LinkedIn capture:** folkX saves people from LinkedIn and Sales Navigator, on every plan.
+- **WhatsApp history included:** It syncs WhatsApp along with email and calendar, which helps if clients message you there.
+- **Campaigns on Standard:** You can write to a group of contacts without moving up a plan.
+- **Unlimited contacts:** Your network can keep growing at the same price.
 
-Here are some cons:
+**Cons**
 
-- Real deals and email sequences need Premium, which is double the price at $48
-- Standard only shows the last 30 interactions per contact
-- On Standard, each person can sync 1 account. So you're picking between email and WhatsApp
+- **Deals and sequences double the price:** Both need Premium, at $48.
+- **A short history on Standard:** You only see the last 30 interactions per contact.
+- **One synced account on Standard:** Each person has to choose between email and WhatsApp.
 
-Overall, it's lovely for managing relationships. But if you're coming from Pipedrive for deals, budget for Premium.
+folk is a good home for relationships that turn into work over time. If you're leaving Pipedrive and still need deals, budget for Premium, which is $240 a month for five people. Teams with a long, structured sales process will find more pipeline tools in Zoho CRM or HubSpot.
 
 ### 12. Streak
 
@@ -583,13 +575,12 @@ Overall, it's lovely for managing relationships. But if you're coming from Piped
 4.5 | Capterra | https://www.capterra.com/p/124465/Streak/reviews/
 ```
 
-- **Best for:** People who never leave Gmail
-- **Pricing:** The CRM starts at [$49 per user a month](https://www.streak.com/pricing), billed yearly
-- **What I like:** Your pipeline is right there in your inbox
+- **Best for:** People who do all their selling in Gmail
+- **Pricing:** The CRM starts at [$49 per user a month](https://www.streak.com/pricing), billed yearly. Pro+ is $69
 
-With Streak, there's no other app. A buyer replies, and you see the deal, its stage, and your teammate's emails right next to the message.
+Streak puts a pipeline inside your Gmail inbox, so there's no separate app to open. When a buyer replies, you see the deal, its stage and your teammates' emails right next to the message.
 
-If you can't remember what you agreed on, you can ask Streak AI. It shows you where the answer came from, which I appreciate.
+Streak AI can sum up a deal or answer a question about it, and it shows where the answer came from. The free plan only has the Gmail tools, such as email tracking and mail merge, so tracking deals means paying for Pro.
 
 Here are Streak's main features:
 
@@ -604,19 +595,20 @@ Here are Streak's main features:
 - **Automations and integrations:** Zapier, Slack, and Calendly, from Pro+
 - **Setup help:** pipeline setup, data import, and team training on every paid plan
 
-Here are some things I like about Streak:
+**Pros**
 
-- Your whole team sees the emails on a deal
-- People use the same boards for hiring and fundraising too
-- The Gmail tools (like email tracking) are free forever
+- **Nothing new to open:** Reps who already work in Gmail can start using it with very little training.
+- **Shared email history:** Everyone on a deal can read the emails that belong to it.
+- **Flexible boards:** Teams also use them for hiring and fundraising.
+- **Setup help on paid plans:** Streak assists with your pipeline, your import and team training.
 
-Here are some cons:
+**Cons**
 
-- It's Gmail only, so no Outlook
-- There's no cheaper seat for someone who just wants to look
-- Automations and Slack need Pro+, at $69
+- **Gmail only:** There's no Outlook version, so one Microsoft user rules it out.
+- **Every person pays full price:** There's no cheaper seat for someone who only wants to look.
+- **Automations and Slack need Pro+:** That adds $20 a user, and the whole team has to be on the same plan.
 
-Overall, if your inbox is where you sell, Streak will feel natural right away.
+Streak is the most natural choice if your inbox is where you sell. Five people pay $245 a month on Pro or $345 on Pro+. If you want projects and Drive files connected as well, compare it with Copper.
 
 ### 13. Less Annoying CRM
 
@@ -625,12 +617,11 @@ Overall, if your inbox is where you sell, Streak will feel natural right away.
 ```
 
 - **Best for:** Small businesses that find Pipedrive too much
-- **Pricing:** [$15 per user a month](https://www.lessannoyingcrm.com/pricing), and that's the only plan
-- **What I like:** The name is accurate
+- **Pricing:** [$15 per user a month](https://www.lessannoyingcrm.com/pricing) plus tax, and that's the only plan
 
-There's one plan, and it has everything. Five people pay $75 a month before tax. Done.
+Less Annoying CRM covers the basics for small businesses: contacts, a calendar, tasks and simple pipelines. There's one plan, and every feature is in it.
 
-Every morning you get an email with the people you need to contact. You call the first one, write a note, set the next reminder, and move on. If you get stuck, you can call them for free, even during the trial.
+Each morning it emails you a list of the people you need to contact. You call the first one, write a note, set the next reminder and carry on down the list. If you get stuck, you can phone support for free, even during the trial.
 
 Here are Less Annoying CRM's main features:
 
@@ -646,19 +637,20 @@ Here are Less Annoying CRM's main features:
 - **Mobile app:** for iPhone and Android
 - **Free phone and email support:** for everyone, even during the trial
 
-Here are some things I like about Less Annoying CRM:
+**Pros**
 
-- No plans to compare and no upsells
-- You can have as many pipelines and custom fields as you want
-- It has the highest rating on this list
+- **One price for everything:** There are no plans to compare and no features held back for later.
+- **Free phone support:** You can talk to someone before you've paid, which helps if this is your first CRM.
+- **No limit on pipelines or custom fields:** You can track different kinds of work without an upgrade.
+- **The highest rating on this list:** Reviewers on Capterra give it 4.8 out of 5.
 
-Here are some cons:
+**Cons**
 
-- There's no built-in AI
-- Someone who only looks things up now and then still costs $15
-- They suggest staying under 50,000 contacts and companies
+- **No built-in AI:** You'll write your own notes, emails and summaries.
+- **Occasional users pay the same:** Someone who looks up a phone number once a month still costs $15.
+- **Not made for very large lists:** The company suggests staying under 50,000 contacts and companies.
 
-Overall, if you want a tidy list and good reminders, you really don't need more than this.
+Less Annoying CRM is a good answer if you want a tidy list and reliable reminders. Five people pay $75 a month before tax. If you're leaving Pipedrive because you want more automation, this is a step in the other direction, so choose Zoho CRM or Nutshell.
 
 ## Pipedrive alternatives compared
 
@@ -668,7 +660,7 @@ Here are all 13 side by side:
 Tool | Domain | Rating | Best feature | Starting price
 Omniscient | tryomniscient.com | Not rated | Finds leads and keeps deals up to date | [$39/seat/month billed annually](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Free CRM with marketing tools | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
-Zoho CRM | zoho.com | 4.3/5 | Blueprint keeps everyone on the same steps | [See pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+Zoho CRM | zoho.com | 4.3/5 | Blueprint keeps everyone on the same steps | [$14/user/month billed annually](https://www.zoho.com/crm/zohocrm-pricing.html)
 monday CRM | monday.com | 4.7/5 | Agents with simulation mode | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)
 Freshsales | freshsales.io | 4.5/5 | Phone, email and chat | [$9/user/month billed annually](https://www.freshworks.com/crm/pricing/)
 Close | close.com | 4.7/5 | Power and Predictive Dialers | [$9/month billed annually](https://www.close.com/pricing)
@@ -683,7 +675,7 @@ Less Annoying CRM | lessannoyingcrm.com | 4.8/5 | One simple plan | [$15/user/mo
 
 ## When should you stay with Pipedrive?
 
-Honestly, a lot of people should. If you like the board and you're only missing email sync, go from Lite to Growth and get on with your day.
+Many teams should. If you like the board and only miss email sync, moving from Lite to Growth solves the problem without a migration or any retraining.
 
 ```graphic
 kind: rows
@@ -693,32 +685,32 @@ Email sync, and the board is fine | [~ Upgrade to Growth] | Less work than chang
 Forms and chat for your website | [~ Upgrade to Premium] | LeadBooster is included
 Calls, texts and email in one place | [+ Close] | They're part of every plan
 Marketing and sales on one database | [+ HubSpot] | Forms and emails show on the deal
-New leads, call notes and deal updates | [+ Omniscient Pro] | Otto does the busy work
+New leads, call notes and deal updates | [+ Omniscient Pro] | One CRM from the first lead to the closed deal
 ```
 
-There are also a few things you might miss if you leave. Nova is on every plan, and it writes your meeting recaps. There's a marketplace full of add-ons. Contacts are unlimited. And there's a Sales Assistant that tells you which deals to work on next:
+Pipedrive also has a few things you might miss. Nova writes meeting recaps on every plan, contacts are unlimited, and there's a marketplace full of add-ons. The Sales Assistant can also suggest which deals to work on next:
 
 ![The Pipedrive Sales Assistant panel greeting the user, with options to ask about your data or ask about Pipedrive, and an Ask your first question button](/assets/blog/pipedrive-review/pipedrive-assistant.webp "The AI Sales Assistant. Image: Pipedrive help center")
 
 ## How to choose a Pipedrive alternative
 
-Write down the one thing you're missing in Pipedrive. Then pick the two CRMs that do it best, and use both free trials for a real week of work.
+Start by writing down the one thing Pipedrive doesn't do for you today. Pick the two CRMs that do it best, then use both free trials for a week of real work.
 
-Here's what I'd check during that week:
+During that week, check these points:
 
-- **The price of the plan you'll really use:** Freshsales looks like $45 a month for five people. But if you want sequences, it's $195. On monday CRM, it's $140.
-- **How much it fills in for you:** Connect your inbox on Monday and look again on Friday. Are you still typing in phone numbers?
-- **What happens to call notes:** Log one real call and see where the notes and next steps end up.
-- **What it knows about a customer:** Ask it "What did they say about price?" Some CRMs can tell you. Others only know the fields you typed.
-- **What viewers cost:** HubSpot (on paid plans) and monday CRM let people look for free. Streak doesn't.
+- **The price of the plan you'll use:** Freshsales costs $45 a month for five people, but $195 once you add sequences. On monday CRM, the plan with sequences is $140.
+- **How much it fills in for you:** Connect your inbox on Monday, then look at your records on Friday and see which details you still had to type.
+- **What happens to call notes:** Log one real call and check where the notes and next steps end up.
+- **What it knows about a customer:** Ask "What did they say about price?" Some CRMs can answer from your emails and calls, and others only know the fields you filled in.
+- **What viewers cost:** HubSpot (on paid plans) and monday CRM let people look for free. Streak charges for every person.
 
-For the call notes one, here's what you get in Omniscient Pro. It's a short summary, with next steps for each person:
+For call notes, a short summary with next steps for each side is a good standard to look for. Here's an example from Omniscient Pro:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a Google Meet call")
 
 ## How to move from Pipedrive to another CRM
 
-Moving your deals is the easy part. Automations and activity history are what take time, so keep Pipedrive running while you test. Two weeks side by side is usually enough.
+Moving your deals is the easy part. Automations and activity history take longer, so keep Pipedrive running while you test. Two weeks side by side is usually enough.
 
 ```steps
 1. Connect your inbox: Add Gmail or Outlook and your calendar to the new CRM while Pipedrive is still running.
@@ -728,9 +720,9 @@ Moving your deals is the easy part. Automations and activity history are what ta
 5. Rebuild automations: Do this last, so nothing goes out from a half-finished import.
 ```
 
-You can also get help with this. Close and Nutshell will move your data for free, and folk does it from Premium.
+Some vendors will do part of this for you. Close and Nutshell move your data for free, and folk does it from Premium.
 
-If you go with Omniscient, there's a built-in importer. Your stages come with you, so the board starts out how you left it:
+If you choose Omniscient, there's a built-in importer. Your stages come across, so the board starts out looking the way you left it:
 
 ```graphic
 kind: table
@@ -750,13 +742,17 @@ Go to Settings, then Imports, pick Pipedrive, and press Connect:
 
 ## Which should you pick?
 
-It comes down to why you're leaving.
+The right choice depends on why you're leaving:
 
-If you're on the phone all day, go with Close. If you want to spend less, look at Freshsales or Less Annoying CRM. If marketing is a big part of how you sell, go with HubSpot. And if you live in Gmail, it's Streak or Copper.
+- **You sell by phone:** Choose Close.
+- **You want to spend less:** Look at Freshsales or Less Annoying CRM.
+- **Marketing brings in most of your leads:** Choose HubSpot.
+- **Your team lives in Gmail:** Compare Streak and Copper.
+- **You want one CRM for finding leads and managing deals:** Try [Omniscient](/). Bring three real deals over, see how it compares with your current board, and [start your free trial here](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=pipedrive-alternatives&start=crm).
 
-But if you want a CRM that finds new people to sell to and keeps the board up to date for you, give [Omniscient](/) a try. Bring three real deals over and see how it compares to your current board. You can [start for free here](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=pipedrive-alternatives&start=crm).
+If manual entry is your main frustration, our guide to [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/) compares them on that one point. For a closer look at agents and assistants, see the [best AI CRMs](/blog/best-ai-crm/).
 
-If typing is what's driving you crazy, I'd also read our post on [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/). And if you're curious about the AI side, here are the [best AI CRMs](/blog/best-ai-crm/).
+Changing CRMs takes some effort, but a two-week trial with your own deals will tell you most of what you need to know. We hope this makes the choice easier.
 
 ```faq
 Q: What is a Pipedrive alternative?
@@ -766,9 +762,9 @@ A: Yes. Most CRMs can import your companies, people, deals and notes. Omniscient
 Q: Why do growing teams switch from Pipedrive?
 A: Usually because the next feature they want is on a pricier plan. Zoho CRM has automatic follow-ups on its cheapest paid plan, Nutshell has a chatbot and forms on every plan, and Close has calling built in from the start.
 Q: What features should a Pipedrive alternative have?
-A: I'd want a drag-and-drop board, email and calendar sync, workflows, reports and a forecast. An AI agent that writes your call notes and suggests deal updates is a really nice extra.
+A: Look for a drag-and-drop board, email and calendar sync, workflows, reports and a forecast. If your team spends a lot of time in meetings, an AI agent that writes call notes and suggests deal updates is worth paying for too.
 Q: Which one should I choose if I need more than a pipeline board?
-A: I'd go with Omniscient, but we make it, so I'm biased. It finds leads, emails them and keeps your deals up to date. If you mostly sell by phone, go with Close. If you work in Gmail all day, go with Streak.
+A: Omniscient is a good fit for B2B teams that sell by email and meetings, because it finds leads, emails them and, on Pro, suggests deal updates from your calls. If you mostly sell by phone, choose Close. If you work in Gmail all day, choose Streak.
 ```
 
 ```cta

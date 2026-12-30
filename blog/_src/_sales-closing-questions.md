@@ -5,66 +5,66 @@ target_keyword: "sales closing questions"
 meta_description: "50 sales closing questions sorted by the moment you need them, from checking if they're ready to asking for the order, with answers and a follow-up email."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "50 closing questions sorted by moment, with what to say after the answer."
 ---
 
 # 50 Sales Closing Questions: Examples and Templates
 
-There's an old piece of sales advice that says "always be closing". Try it on a friend who's choosing a sofa. You'll be finishing your lunch alone.
+Asking for a decision can feel uncomfortable, especially when you've built a good relationship with the buyer. The right question makes it easier for both of you, because it shows where the deal stands and what still needs to be settled.
 
-Closing questions have a bad name because so many of them are tricks. "Would you prefer the Tuesday or the Thursday delivery?", asked of someone who hasn't said yes to anything. People notice. They also remember.
+Below are 50 closing questions, grouped by the situation you're in. You'll also find advice on what to do with the answers, a sample conversation, an email to send after a yes and a few common questions that are better avoided. You'll probably need only a handful in any one deal.
 
-The ones that work are nearly the opposite. They're plain, a little brave, and either answer is useful to you.
+**A good sales closing question asks the buyer to say where they really stand, and makes it as easy to say no as yes.** Either answer helps you, since a clear no lets you spend your time elsewhere.
 
-**A good sales closing question asks the buyer to say where they really stand, and makes it as easy to say no as yes.** Below are 50 of them, sorted by the moment you're in. You'll use perhaps four in any one deal.
+The examples follow one deal. Say you rent out linen, such as sheets, towels and bathrobes, and you're talking to Karim, who runs a 60-room hotel. He has seen the samples and has your price, and you'd like to know what happens next.
 
-To make them easy to picture, say you rent out linen: sheets, towels and bathrobes, collected dirty and brought back clean. You're talking to Karim, who runs a 60-room hotel. He's seen the samples. He has your price. Now what?
-
-## Which moment are you in?
+## Which situation are you in?
 
 ```tree
 # Where does the deal stand?
-Has Karim said he wants it?
-  Not in so many words: Do you know what's holding him back?
-    No idea: Check if he's ready | Questions 1 to 8
-    Yes, a worry: Get the worry out | Questions 17 to 24
+Has the buyer said they want it?
+  Not clearly: Do you know what's holding them back?
+    No: Check if they're ready | Questions 1 to 8
+    Yes, a concern: Talk about the concern | Questions 17 to 24
   Yes: What's missing?
     Other people: Who else decides | Questions 9 to 16
     Terms or a date: Price and timing | Questions 25 to 38
     Nothing: Ask for the order | Questions 39 to 45
-  He's stopped replying: Wake it up | Questions 46 to 50
+  They've stopped replying: Restart the conversation | Questions 46 to 50
 ```
 
 ## Questions to check if they're ready
 
-You ask these before you ask for anything. The answer tells you if there's a deal to close at all.
+Start here before you ask for a decision. The answers tell you whether the buyer sees enough value to go ahead.
 
 1. "How does this sit with you so far?"
 2. "From what you've seen, would this fix the towel problem?"
-3. "What do you like most about it?" If he has to think for a long time, slow down.
+3. "What do you like most about it?" If they find this hard to answer, go back to the problem they want to solve.
 4. "What's still bothering you?"
 5. "On a scale of 1 to 10, how close are you to doing this?"
-6. "What would make it one point higher?" Always ask this after number 5. The first answer is a mood, and the second is a to-do list.
+6. "What would make it one point higher?" Ask this right after number 5. The score gives you a rough idea, and this answer tells you what to work on.
 7. "If it were only up to you, would you go ahead?"
 8. "Is there anything you expected to see and haven't?"
 
-Say Karim gives you a 7. Resist cheering. "What would make it an 8?" "If I knew what happens when a delivery's late on a Saturday." There it is. That's your next five minutes, and it's the only thing that matters today.
+Say Karim gives you a 7. Ask what would make it an 8, and he might say, "Knowing what happens when a delivery is late on a Saturday." Now you know which concern to deal with first.
 
 ## Questions about who else decides
+
+Many purchases need approval from someone you haven't met. Finding out early gives you time to help your contact prepare.
 
 9. "Who else has to be happy with this before you can say yes?"
 10. "What will the owner ask you first?"
 11. "What did she say about the last supplier you changed?"
-12. "Would it help if I joined that conversation, or is it better without me?" Offer both. Often it's better without you.
-13. "What do you need from me to explain it to her?"
+12. "Would it help if we joined that conversation, or is it better without us?" Offer both options, because your contact knows the owner best.
+13. "What do you need from us to explain it to her?"
 14. "Has anyone said they're against it?"
-15. "How does a decision like this get made here: a meeting, an email, a chat in the corridor?"
+15. "How does a decision like this get made here: in a meeting, by email or in a quick chat?"
 16. "If the owner says yes, is that it, or does someone else sign?"
 
-## Questions that get the worry out
+## Questions that bring out concerns
 
-A worry he tells you about is one you can do something with. A worry he keeps to himself becomes "we've decided to leave it for now".
+You can only help with a concern once you know about it. If a buyer keeps one to themselves, you may simply hear that they've decided to wait.
 
 17. "What's the one thing that could stop this?"
 18. "If you decide not to do it, what will the reason be?"
@@ -72,134 +72,133 @@ A worry he tells you about is one you can do something with. A worry he keeps to
 20. "What went wrong with the last company you used?"
 21. "Is it the price, or is it something about how we'd work together?"
 22. "What would you need to see to stop worrying about late deliveries?"
-23. "Suppose we solved the Saturday thing. Is there something after that?" It finds out whether the worry is the real one or just the polite one.
+23. "Suppose we solved the Saturday deliveries. Is there something after that?" This checks whether the first concern is the only one.
 24. "Would it help to talk to another hotel that uses us?"
 
-Number 18 feels alarming to say out loud. Try it once. People answer it almost cheerfully, because you've asked them to imagine a decision, and that's easier than making one.
+Number 18 can feel risky to ask, because it invites the buyer to picture saying no. It's useful for the same reason. It gives them permission to be honest, and you can respond while the deal is still open.
 
 ## Questions about price and terms
 
 25. "How does the price compare with what you had in mind?"
-26. "What does it cost you to do it yourselves right now?" Ask this before you defend your number.
+26. "What does it cost you to do it yourselves right now?" Ask this before you explain your price, so you have something to compare it with.
 27. "Is it the total that's difficult, or paying it all at once?"
-28. "If the price were the same everywhere, who would you choose?" If he says you, you're talking about money. If he hesitates, it was never about the price.
-29. "Which part could you live without?" The bathrobes, probably. Lower the price by taking something out, and not for free.
-30. "If I can do that, are we agreed on the rest?"
+28. "If the price were the same everywhere, who would you choose?" If they choose you, the price is the main obstacle. If they hesitate, there's another concern to find.
+29. "Which part could you live without?" In this example, it might be the bathrobes. Removing something keeps a lower price fair to both sides.
+30. "If we can do that, are we agreed on the rest?"
 31. "What have you spent on this in the past?"
 32. "Is there anything in the terms you'd like changed?"
 
-Number 30 is the most useful sentence in any negotiation. It turns a string of small requests into one last one.
+Number 30 is especially helpful in a negotiation. It brings all the remaining requests into one conversation, so you aren't agreeing to small changes one at a time.
 
 ## Questions about timing
 
 33. "When would you want the first delivery?"
-34. "What's happening in the hotel around then?" A wedding on the 14th is a reason to start on the 7th, or on the 21st.
+34. "What's happening in the hotel around then?" If there's a wedding on the 14th, it makes sense to start on the 7th or wait until the 21st.
 35. "What has to be done on your side before we could start?"
-36. "Is there a reason to wait?" It sounds blunt on paper. Said gently, it's a real question, and sometimes the answer is a good one.
+36. "Is there a reason to wait?" Ask it gently, because there may be a good one.
 37. "If we're not running by June, what does the summer look like?"
 38. "When does your current contract end, and how much notice do they need?"
 
-Ask 38 early. There's nothing sadder than a yes in March that can't start until November.
+Ask number 38 early. If the current contract runs until November, a yes in March can't turn into a start date for months, and you'll want to plan for that.
 
 ## Questions that ask for the order
 
-This is where most of us go soft. You've done the work, he's nodding, and you hear yourself say "so, have a think and let me know". Ask him instead.
+It's common to reach this point and end with "have a think and let me know". That leaves the next step to the buyer. If they've told you they want it and their concerns are settled, ask directly.
 
 39. "Shall we do it?"
 40. "Would you like to go ahead?"
-41. "I think this is right for you. Do you?"
-42. "Are you happy for me to put the first delivery in the calendar?"
+41. "This looks right for your hotel. Do you agree?"
+42. "Are you happy for us to put the first delivery in the calendar?"
 43. "Should we start with the towels and add the sheets next month?"
-44. "What do you need from me to get this signed this week?"
-45. "Who should I send the agreement to?"
+44. "What do you need from us to get this signed this week?"
+45. "Who should the agreement go to?"
 
-Then stop talking. It'll feel like a very long time, and it's about four seconds. Whoever fills that silence usually fills it with a discount.
+Then give the buyer time to answer. A few seconds of silence can feel long, and it's tempting to fill it by offering a discount they haven't asked for.
 
-If he says no, you've still got a question: "Fair enough. Is that no for now, or no for good?"
+If the answer is no, you can still ask one more question: "Thanks for being clear. Is that no for now, or no for good?"
 
 ## Questions for when they've gone quiet
 
-Use these by email or text. Keep them short enough to answer from a phone, in a corridor.
+Use these by email or text, and send one at a time. They're short enough to answer from a phone.
 
 46. "Has something changed on your side?"
 47. "Is this still something you want to do this season?"
-48. "Shall I check back in September, or should I close it?"
-49. "Did the owner have questions I can help with?"
-50. "Should I stop writing about this?" It's kind, it's honest, and people who'd ignored three cheerful emails do sometimes answer this one.
+48. "Shall we check back in September, or would you like us to close it?"
+49. "Did the owner have questions we can help with?"
+50. "Would you like us to stop writing about this?" This makes it easy to give an honest answer after several messages without one.
 
-Please use number 50 once per person. The second time it's a threat.
+Ask number 50 only once per person, and respect the answer. Repeating it can come across as pressure.
 
-## What a close sounds like
+## A sample closing conversation
 
-Here's the end of the call with Karim. Five questions, and none of them clever.
+Here's how the end of the call with Karim might go, using five simple questions:
 
-> **You:** On a scale of 1 to 10, how close are you?
+> **You:** On a scale of 1 to 10, how close are you to going ahead?
 >
 > **Karim:** Seven, maybe.
 >
 > **You:** What would make it an eight?
 >
-> **Karim:** Saturdays. If the van's late on a Saturday, I've got sixty beds and no sheets.
+> **Karim:** Saturdays. If the van is late on a Saturday, I have sixty beds and no sheets.
 >
-> **You:** We can leave you a spare set for twenty rooms, so a late van doesn't touch you. Would that settle it?
+> **You:** We can leave you a spare set for twenty rooms, so you're covered if a van is late. Would that settle it?
 >
 > **Karim:** Yes, that would do it.
 >
 > **You:** Suppose we do that. Is there anything after it?
 >
-> **Karim:** No. Well, Ingrid has to sign, but she'll sign if I ask her.
+> **Karim:** No. Ingrid has to sign, but she's happy to go with my recommendation.
 >
 > **You:** Then shall we do it?
 
-You got the worry, checked that it was the only one, found the person who signs, and asked. That's the whole craft. Notice you didn't give a discount, because nobody mentioned money.
+The questions brought out the concern, checked that it was the only one, showed who signs and then asked for the decision. No discount was needed, because the price wasn't what held Karim back.
 
 ## The email after the yes
 
-A yes on a call cools fast. Send this within the hour:
+Confirm a yes in writing while the details are fresh. Try to send this within the hour:
 
 ```
 Subject: Linen from May 7
 
 Hi Karim,
 
-Great to talk. Here's what we said:
+Thank you for your time today. Here's what we agreed:
 
 - Sheets and towels for 60 rooms, from May 7
 - A spare set for 20 rooms stays with you
 - Price as in the quote, no change
 
 The agreement is attached. Could Ingrid sign it
-by Thursday, so the first van is booked?
+by Thursday, so we can book the first van?
 
-If I've missed something, tell me and I'll fix it.
+If anything is missing, let me know and we'll
+correct it.
 ```
 
-It has one request, a date and a reason for the date. If Thursday passes, you've got a natural reason to ring.
+The email has one request, a date and a reason for the date. If Thursday passes without a signature, you have a natural reason to call.
 
-## Closing questions I'd leave alone
+## Closing questions to avoid
 
-- **"What would it take to get you into this today?"** He'll name a price. You asked him to.
-- **"Tuesday or Thursday?"** when he hasn't said yes. The famous assumptive close. It works on people who find it hard to say no, and they're the ones likely to cancel later.
-- **"So you don't care about your guests' comfort?"** Any question that makes someone feel stupid.
-- **"Is there any reason you wouldn't sign right now?"** There is now.
+- **"What would it take to get you into this today?"** It invites the buyer to name a lower price, even if price wasn't a concern.
+- **"Tuesday or Thursday?"** when they haven't said yes. This is known as the assumptive close. It puts pressure on people who find it hard to refuse, and they may cancel later.
+- **"So you don't care about your guests' comfort?"** A question that makes someone feel judged damages trust.
+- **"Is there any reason you wouldn't sign right now?"** It puts the buyer on the defensive. Number 17 asks for the same information in a friendlier way.
 
-And if you've asked good questions all along, the close is short. When it feels like you need a technique, something earlier is usually missing: you don't know who signs, or he never told you what the problem costs. Go back for that. It'll do more than question 51.
+If you feel you need a special technique to close, check for a gap earlier in the conversation. You may not know who signs yet, or what the problem costs the buyer. Going back to that will help more than a stronger closing line.
 
-## Keep the answers
+## Keep a record of the answers
 
-What people tell you near the end is worth writing down exactly. "Sixty beds and no sheets" belongs in your agreement email, in your notes for whoever looks after Karim next, and in your next pitch to a hotel.
+Write down what buyers tell you near the end in their own words. Karim's concern about Saturday deliveries belongs in the agreement email and in the notes for whoever looks after his account next.
 
-If you talk on Zoom, Google Meet or Teams, [Omniscient](/product/calls-email-intelligence/) can keep them for you. It's our CRM. It saves the notes and key quotes on the deal, suggests the next step, and drafts the follow-up email in your tone for you to check and send. Later you can ask it "what did Karim say about Saturdays?" and get the line with the date.
+If you hold your calls on Zoom, Google Meet or Teams, [Omniscient](/product/calls-email-intelligence/) can keep that record for you. It's an agentic CRM that saves the notes and key quotes on the deal, suggests the next step and drafts a follow-up email in your tone for you to check and send. Later, you can ask "what did Karim say about Saturdays?" and get the quote with its date. These features start on the [Pro plan](/pricing/). It has no phone dialer, so if you close mostly by phone, a CRM with calling built in may suit you better.
 
-![Asking Omniscient what a customer agreed to on the last call, with the answer and a suggested next step to confirm](/assets/blog/product/otto-what-they-agreed.webp "What they agreed to, without listening to the call again")
-
-It can't tell you when to stop talking. You'll have to count to four yourself.
+![Asking Omniscient what a customer agreed to on the last call, with the answer and a suggested next step to confirm](/assets/blog/product/otto-what-they-agreed.webp "Asking Omniscient what a customer agreed to on the last call")
 
 ## Conclusion
 
-Pick one question from the section you find hardest. For many people that's 39 to 45, the asking part. Say it out loud a few times before your next call, so it doesn't sound like you're reading.
+You don't need to learn all 50 questions. Choose one from the section you find hardest, and practice saying it aloud a few times so it sounds natural on your next call.
 
-"Shall we do it?" It's only four words, and you've earned them.
+If asking for the order is the difficult part, start with "Shall we do it?" It's short and friendly, and it gives the buyer a clear chance to say yes. Good luck with your next close.
 
 ```faq
 Q: What is a closing question in sales?
@@ -207,11 +206,11 @@ A: It's a question that asks the buyer where they stand or invites them to decid
 Q: What is the best closing question?
 A: "Shall we do it?" when you know they want it, and "What would make it one point higher?" when you don't. The first asks for the decision, and the second shows you what's in the way.
 Q: When should you ask closing questions?
-A: Check how they feel after each important step, not only at the end. Ask for the order once you know who decides, what worries them and when they want to start.
+A: Check how they feel after each important step as well as at the end. Ask for the order once you know who decides, what worries them and when they want to start.
 Q: How do you close a sale without being pushy?
-A: Make no an easy answer. Ask openly, be quiet while they think, and believe them when they say it isn't right. Pressure comes from tricks and repeated asking, not from one clear question.
-Q: What do you say when a customer says "I need to think about it"?
-A: "Of course. What will you be thinking about most?" It's friendly, and it tells you whether you're dealing with a worry, another person or a polite no.
+A: Make no an easy answer. Ask openly, give them time to think, and believe them when they say it isn't right. One clear question is rarely pushy, but repeating it can be.
+Q: What do you say when a customer says they need to think about it?
+A: "Of course. What will you be thinking about most?" It's friendly, and it tells you whether you're dealing with a concern, another person or a polite no.
 ```
 
 ```cta

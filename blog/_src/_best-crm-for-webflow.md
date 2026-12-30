@@ -347,7 +347,7 @@ Here are monday CRM's main features:
 
 - **Sell and deliver in one tool:** The notes from the sale stay with the project.
 - **Progress pages for clients:** They can follow the work on your site without an account.
-- **The lowest price for five:** Basic comes to $60 a month.
+- **The lowest price in the chart:** Basic comes to $60 a month for five people.
 
 **Cons**
 
@@ -381,7 +381,7 @@ Here are Salesforce's main features:
 
 **Pros**
 
-- **Handles complex sales teams:** Territories, approvals and custom processes can all be built in.
+- **Room for complex sales teams:** Forecasts, automations, deal scoring and AI agents are there as you move up the plans.
 - **Direct form connection:** Web-to-Lead sends replies straight to Salesforce.
 - **Personalized pages:** On Webflow Enterprise, your CRM data can change what visitors see.
 

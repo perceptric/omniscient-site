@@ -2,7 +2,7 @@
 {"label":"Nearly empty","value":212,"display":"212"},
 {"label":"Filled, never used","value":71,"display":"71"},
 {"label":"In use","value":57,"display":"57","hero":true}],"max":212},
-{"file":"plan.svg","svgTitle":"A twelve-week plan for leaving Salesforce","desc":"Weeks 1 and 2 know what you have, weeks 3 and 4 decide, weeks 5 and 6 build, week 7 rehearse, weeks 8 to 11 run both, week 12 archive.","type":"steps","label":"24 people, twelve weeks","title":"From contract to archive","cols":3,"prefix":"Step","items":[
+{"file":"plan.svg","svgTitle":"A twelve-week plan for leaving Salesforce","desc":"Weeks 1 and 2 know what you have, weeks 3 and 4 decide, weeks 5 and 6 build, week 7 rehearse, weeks 8 to 11 run both, week 12 archive.","type":"steps","label":"24 people, twelve weeks","title":"From contract check to archive","cols":3,"prefix":"Step","items":[
 {"icon":"calendar","name":"Weeks 1 and 2","text":"Contract dates and a list of what you have"},
 {"icon":"filter","name":"Weeks 3 and 4","text":"Decide which fields, leads and objects to keep"},
 {"icon":"database","name":"Weeks 5 and 6","text":"Build pipelines and fields in the new CRM"},

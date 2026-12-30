@@ -359,7 +359,7 @@ kind: rows
 # Check for tickets before you write
 > It takes about ten seconds
 No open tickets | [+ Go ahead] | Send your email or make the call
-Open for a day or two | [~ Mention it] | "I see Luis is helping you with the login"
+Open for a day or two | [~ Mention it] | Say that you know support is helping them
 Open for longer than that | [- Wait] | Talk to support first, then call and ask how you can help
 Solved this week | [+ Good time] | Ask whether everything is working again
 ```

@@ -47,7 +47,7 @@ A company's website tells you what it chooses to share: how many locations it ha
 
 Your conversations hold the details that shape a sale: what the customer uses now, what they'd like to change, what they pay, when they could switch and who has to agree. These details used to get lost, because someone had to type them in after each call. AI can read the call and do that typing.
 
-If you only have time to set up one source this year, choose this one. Any competitor can buy the same headcount. Only your team heard when the contract ends.
+If you only have time to set up one source this year, choose this one. Any competitor can buy the same headcount, while what the customer told you on a call stays with your team.
 
 ## Choose the fields that are worth filling
 

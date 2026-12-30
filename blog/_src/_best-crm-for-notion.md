@@ -380,7 +380,7 @@ Here are Twenty's main features:
 
 - **No cap on structure:** Objects, fields and views are unlimited, even on the lowest plan.
 - **Free to self-host:** You can run the Pro version on your own server at no license cost.
-- **Low cloud price:** At $9 a user, it's the cheapest paid plan here.
+- **Low cloud price:** At $9, it has the lowest per-user price listed here.
 
 **Cons**
 

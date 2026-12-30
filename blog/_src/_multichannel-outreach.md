@@ -178,11 +178,11 @@ Q: What is multichannel outreach?
 A: Contacting the same potential customer through more than one channel, for example email, phone and LinkedIn, in a planned order and as one conversation.
 Q: What's the difference between multichannel and omnichannel?
 A: Multichannel means using several channels. Omnichannel usually means they're connected, so that each one knows what happened on the others. In sales outreach you want the connected kind, whichever name you use.
-Q: How many channels should I use?
+Q: How many channels should you use?
 A: Two or three. Choose them from how your existing customers first talked to you, and add another only when it reaches people the first ones miss.
 Q: Which channel should come first?
 A: For people at desks, usually email, since it can carry the details. For people who work outdoors or on the move, the phone.
-Q: Can I automate LinkedIn outreach?
+Q: Can you automate LinkedIn outreach?
 A: LinkedIn's rules don't allow bots or other unauthorized automation to add contacts or send messages. You can plan the steps in a tool that reminds you, and send them by hand.
 ```
 

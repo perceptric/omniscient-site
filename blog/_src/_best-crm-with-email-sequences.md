@@ -300,7 +300,7 @@ Here are monday CRM's main features:
 
 **Pros**
 
-- **The lowest price for three people here:** Pro comes to $84 a month.
+- **The lowest listed price for three people:** Pro comes to $84 a month.
 - **Sales and project work together:** Both teams can follow a customer on the same boards.
 - **Sequences and mass email on one plan:** You can also send an announcement to a whole list.
 
@@ -448,7 +448,7 @@ When someone answers, reply the same day while they're still interested. On Omni
 
 ## Which CRM is best for email sequences?
 
-Close is the best choice if your team also sells by phone. On a tight budget, monday CRM has the lowest price for a team of three, and Nimble does for one person. If your company already runs on HubSpot, sequences are a good reason to consider Professional.
+Close is the best choice if your team also sells by phone. On a tight budget, monday CRM has the lowest listed price for a team of three, and Nimble does for one person. If your company already runs on HubSpot, sequences are a good reason to consider Professional.
 
 If you'd like help finding people and writing the emails, try [Omniscient](/), which includes both on its first plan.
 

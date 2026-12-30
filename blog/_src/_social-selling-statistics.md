@@ -143,7 +143,7 @@ Some reports use "social selling" for this kind of in-app shopping. It's differe
 
 **Improve your messages.** Numbers 9 and 11 point to two habits: refer to something specific, and write when something has changed for the buyer.
 
-**Support a decision at work.** If your manager asks whether social selling is worth the time, start with number 1 or 2. They're recent, and HubSpot doesn't run a social network of its own.
+**Support a decision at work.** If your manager asks whether social selling is worth the time, start with number 1 or 2. They're recent, and HubSpot doesn't run a social network. It does sell marketing and sales software, so say who published them.
 
 **Measure your own results.** For one month, count the people you contact on social media and by email, how many reply and how many agree to a conversation. If 40 messages bring 10 replies, your response rate is 25%. You can then compare channels using your own buyers.
 

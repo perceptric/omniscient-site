@@ -1,6 +1,6 @@
 {
-  "evidence_scope": "Product and pricing pages of Pipedrive, HubSpot, monday CRM, Close, Salesflare, Copper, Streak and Omniscient, read December 27, 2026",
-  "checked": "2026-12-27",
+  "evidence_scope": "Product and pricing pages of Pipedrive, HubSpot, monday CRM, Close, Salesflare, Copper, Streak and Omniscient, read December 27 and 30, 2026",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "pipedrive-plans",
@@ -52,15 +52,15 @@
     },
     {
       "id": "pip3",
-      "claim": "Stages with next steps, visual pipeline",
+      "claim": "Customizable stages with next steps for each stage, Kanban boards, activity calendar; rotting deals turn red after a set time once switched on; forecast view from Growth; 50 automations a company on Growth and 150 on Premium",
       "status": "supported",
-      "evidence": "https://www.pipedrive.com/en/features/pipeline-management"
+      "evidence": "https://www.pipedrive.com/en/features/pipeline-management (read December 30, 2026) and docs/blog-features.md"
     },
     {
       "id": "mon3",
-      "claim": "Pipeline Monitor Agent; sales and delivery in one",
+      "claim": "Pipeline Monitor Agent looks at pipeline health per rep, flags slowing deals and recommends next steps; two-way email from Standard; unlimited pipelines and free viewers on every plan",
       "status": "supported",
-      "evidence": "https://mondaycrm.ai/"
+      "evidence": "https://mondaycrm.ai/ (read December 30, 2026) and https://mondaycrm.ai/pricing"
     },
     {
       "id": "sfl",
@@ -70,9 +70,9 @@
     },
     {
       "id": "cop3",
-      "claim": "AI flags for slipping deals; closed deals become projects; pipelines from Professional",
+      "claim": "AI flags and alerts help find slipping deals; a closed deal can become a project; Basic has pipelines without Won and Lost statuses, deal totals and win percentages, which start on Professional; 15,000 contacts on Professional",
       "status": "supported",
-      "evidence": "https://www.copper.com/ and https://www.copper.com/pricing"
+      "evidence": "https://www.copper.com/ (read December 30, 2026), https://www.copper.com/pricing and https://support.copper.com/en/articles/9533612-working-with-new-pipelines"
     },
     {
       "id": "own",
@@ -82,13 +82,13 @@
     },
     {
       "id": "five",
-      "claim": "5 x $12 = $60; 5 x $20 = $100; 5 x $29 = $145; 5 x $35 = $175; 5 x $49 = $245; 5 x $59 = $295; 5 x $139 = $695, 5 x $39 = $195",
+      "claim": "5 x $12 = $60; 5 x $17 = $85; 5 x $20 = $100; 5 x $29 = $145; 5 x $35 = $175; 5 x $49 = $245; 5 x $59 = $295; 5 x $139 = $695, 5 x $39 = $195; $295 - $245 = $50; $695 / $295 = 2.4",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "Harrison, $30,000, October, seven weeks, 40 people, five sellers, 14 days",
+      "claim": "A $30,000 deal in negotiation since October, seven weeks without contact, 40 people, five sellers, 14 days, 15 minutes, ten deals",
       "status": "example",
       "evidence": "the example deal"
     },
@@ -103,6 +103,12 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "str4",
+      "claim": "Email and link tracking and 50 mail merge emails a day on Free; last reply and time in stage columns on paid plans; unlimited pipelines on paid plans",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing and docs/blog-features.md"
     }
   ]
 }

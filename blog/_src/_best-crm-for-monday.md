@@ -292,7 +292,7 @@ Salesforce makes sense for a company that's adding sales managers and regions. T
 - **Best for:** Teams of up to three with no budget for a CRM
 - **Pricing:** Free for up to three users. [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html) for the paid plans
 
-Zoho CRM's free plan covers leads, contacts and deals for three people, with up to 5,000 records. It also includes workflow automation, which few free CRMs offer.
+Zoho CRM's free plan covers leads, contacts and deals for three people, with up to 5,000 records. It also includes workflow automation, so you can automate simple steps without paying.
 
 The monday.com link runs through Zapier and works in both directions. An updated record in Zoho can create an item on your board. When a column changes on the board, it can update the record in Zoho.
 

@@ -75,7 +75,7 @@ Before you write to anyone, look for a reason to get in touch, such as a new rol
 
 People often check your profile before they reply, so it supports every other source on this list.
 
-Start with your headline, which appears beside your name in search results and comments. "Managing Partner at Halden Racking Services Ltd" gives your position. "I inspect and repair warehouse racking" tells a buyer when to contact you, so it's more useful here.
+Start with your headline, which appears beside your name in search results and comments. "Managing Partner at Halden Racking Services Ltd" gives your position. "Warehouse racking inspections and repairs" tells a buyer when to contact you, so it's more useful here.
 
 If you sell a service, add a **Service Page** as well. Click **Me**, then **View Profile**, **Add profile section** and **Add services**. You list what you do and where you work, and you can choose whether buyers may message you even if you aren't connected. Potential clients can ask you for a proposal for free. Some extras need a paid plan, such as adding photos and documents, and you can do without them at the start.
 
@@ -121,7 +121,7 @@ The first row took an eighth of the time and brought in three of the seven quote
 
 For month two, the firm would write to more past customers, keep commenting, and give search another four weeks before judging it.
 
-Your numbers will be different, but the same columns will work for you. Hours next to quotes shows you which source deserves more of your time.
+Your numbers will be different, but the same columns will work for you. Comparing hours with quotes shows you which source deserves more of your time.
 
 ## Move each lead into your CRM
 

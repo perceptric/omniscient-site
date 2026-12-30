@@ -307,7 +307,7 @@ Here are folk's main features:
 **Pros**
 
 - **Quick contact capture:** The folkX extension saves people from LinkedIn and other sites as you browse.
-- **WhatsApp is included:** Messages sync along with email and calendar, which few CRMs offer on their lowest plan.
+- **WhatsApp is included:** Messages sync along with email and calendar on every plan.
 - **No contact limit:** A large network doesn't push you to a higher plan.
 
 **Cons**
@@ -432,7 +432,7 @@ HubSpot is the best choice for most small teams. It gets notes on the deal, new 
 
 If you'd like calls to suggest changes to the deal itself, and you also need to find new customers, try [Omniscient](/). Bring your Fireflies transcripts into the free trial and compare its suggestions with what you'd have entered by hand.
 
-Whichever you choose, connect it to one real meeting this week and see what arrives. That will tell you more than any comparison, and it only takes one call. Good luck with it!
+Whichever you choose, connect it to one real meeting this week and see what arrives. One call is enough to show you whether the notes land where your team needs them.
 
 You might also like these posts:
 

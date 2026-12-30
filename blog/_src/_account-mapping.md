@@ -5,117 +5,131 @@ target_keyword: "account mapping"
 meta_description: "Account mapping shows who's who at a customer, who decides and who you've never met. See a finished map, a table to copy and the tools that draw it for you."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "How to draw the people inside a big account on one page, find the gaps and do something about them, with a finished example and a table to copy."
 ---
 
 # What Is Account Mapping? Definition, Example and Tools
 
-There's a special silence that follows the email "Hi all, today is my last day."
+Large customers rarely depend on one person's decision, yet many suppliers only know one person there. If that contact leaves, a big part of your revenue can suddenly rest on people you've never spoken to. An account map shows you that risk early, while you still have time to act on it.
 
-If the sender is the one person you know at your biggest customer, that silence is you working out what 18% of your revenue depends on. You have his cell number. You know his dog's name. You have no idea who his boss is.
+This guide shows you what to put on an account map, a finished example, how to make your own in five steps and what to do about the gaps you find. It also compares three tools that can help.
 
-That's what an account map prevents.
+**Account mapping is drawing out who's who inside a customer or prospect: the people, their roles, who influences whom, how well you know each of them and who you haven't met yet.** It fits on one page, and its most useful result is the list of people you still need to meet.
 
-**Account mapping is drawing out who's who inside a customer or prospect: the people, their roles, who influences whom, how well you know each of them and who you haven't met yet.** It fits on one page. Its main job is to show you the holes.
-
-The phrase has a second meaning, used in partnerships: comparing your customer list with a partner's to see where they overlap. That's [further down](#the-other-account-mapping-comparing-lists-with-a-partner).
+The phrase has a second meaning in partnerships, where it means comparing your customer list with a partner's to see where they overlap. That's covered [further down](#the-other-account-mapping-comparing-lists-with-a-partner).
 
 ## What goes on an account map?
 
-For each person, five things:
+Write down five things for each person:
 
-1. **Name and job.** What they do, in normal words.
-2. **Role in the decision.** Do they decide, pay, use it, check it or block it?
-3. **What they care about.** One line. If you don't know, write "don't know".
-4. **How they feel about you.** For, neutral, against, unknown.
+1. **Name and job:** what they do, in plain words.
+2. **Role in the decision:** whether they decide, pay, use the product, check it or can block it.
+3. **What they care about:** one line. If you don't know, write "don't know".
+4. **How they feel about you:** for, neutral, against or unknown.
 5. **Who on your side knows them, and when they last talked.**
 
-Item five is the one people leave out, and it's the one that would have saved you. An org chart tells you how the customer is arranged. An account map tells you how you're connected to it.
+The fifth item is often missing, and it's the one that shows your risk. An org chart tells you how the customer is arranged. An account map adds how your own team is connected to it.
 
 ## Account mapping example
 
-Say you sell packaging: trays, film, cartons. Your biggest customer is a group that makes ready meals at three sites. They buy $640,000 a year from you, all from one factory. You'd love the other two. Your contact for six years has been Bernard, who runs purchasing at the first site.
+Say you sell packaging, and your biggest customer is a group that makes ready meals at three sites. It buys $640,000 a year from you, about 18% of your revenue, and all of it goes to one factory. You'd like to supply the other two. Your contact for six years has been Bernard, who runs purchasing at the first site.
 
-Here's your map after an hour of honest work:
+After about an hour of work, your map could look like this:
 
 | Person | Job | Role | Cares about | For us? | Who knows them | Last talked |
 |---|---|---|---|---|---|---|
-| Bernard | Purchasing, site 1 | Buys | Price, no surprises | Yes | Joyce | Last week |
+| Bernard | Purchasing, site 1 | Buys | Price, reliable supply | Yes | Joyce | Last week |
 | Agnieszka | Line manager, site 1 | Uses it | Trays that don't jam | Yes | Joyce | March |
 | Colm | Quality, whole group | Can block | Food safety paperwork | Neutral | Nobody | Never |
 | Ritu | Head of purchasing, group | Decides | Fewer suppliers | Don't know | Nobody | Never |
 | Pascal | Site manager, site 2 | Decides for site 2 | Don't know | Don't know | Nobody | Never |
 | ? | Sustainability | Has a say | Less plastic? | Don't know | Nobody | Never |
 
-Read down the last two columns. Six people matter, and you've spoken to two. Both work at the same site, and both know only Joyce. If Joyce gets a better job, you have a problem on your side too.
+Start with the last two columns. Six people matter to this account, and your team has spoken to two of them. Both work at the same site, and both know only Joyce. If Joyce left your company, you'd lose your only connection to this customer.
 
 ![The six people on the account map: Bernard and Agnieszka are known and friendly, while Colm, Ritu, Pascal and an unknown head of sustainability have never been contacted](/assets/blog/account-mapping/people.svg)
 
-Then there's Ritu. She wants fewer suppliers. If you're one of the ones she keeps, you could win all three sites. If you aren't, you lose the one you have. She's making that decision with or without having met you.
+Ritu is the most important gap. She wants fewer suppliers, so her decision could bring you all three sites or cost you the one you have. At the moment she'd be making it without having met you.
 
-It's uncomfortable reading. It's meant to be.
+A first map often shows more gaps than you expected. That's a good result, because each one is something you can now work on.
 
-## How to make one
+## How to make an account map
 
 ```steps
-1. Start with the paperwork: Go through a year of emails, meetings and invoices with that customer. Write down every name, including the people in cc.
-2. Add the boxes you can guess: Somebody signs, somebody uses it, somebody checks quality. If you don't know who, put a question mark in.
-3. Ask your contact: "Who else would want a say if we did this at site 2?" is a normal question, and people like answering it.
-4. Mark who knows whom: Your side as well as theirs. Include the driver and the person in accounts. They know more than you'd expect.
-5. Pick two gaps: Only two. Give each one a name and a date.
+1. Collect the names: Go through a year of emails, meetings and invoices with that customer. Write down every name, including the people in cc.
+2. Add the roles you expect: Somebody signs, somebody uses the product and somebody checks quality. If you don't know who, add a question mark.
+3. Ask your contact: "Who else would want a say if we did this at site 2?" is a normal question, and most people are happy to answer it.
+4. Mark who knows whom: Ask everyone on your side who deals with the customer, including drivers and the accounts team.
+5. Pick two gaps: Give each one a person responsible and a date.
 ```
 
-Step 3 deserves a word. Reps worry about offending Bernard by going around him. Go through him instead. "I'd like to meet Colm before the audit so we don't create work for you" makes Bernard look good, and he'll probably set up the meeting himself.
+Step 3 can feel uncomfortable, because reps often worry about going around their main contact. The way to avoid that is to involve them. You could say, "I'd like to meet Colm before the audit so we don't create extra work for you." It gives Bernard a reason to help, and he may offer to arrange the meeting himself.
 
 ### What to do with the gaps
 
-For the packaging company, the two are:
+For the packaging company, the two to start with are:
 
-- **Ritu.** Joyce's boss asks for 30 minutes to go through the last year: deliveries on time, two complaints, how they were solved. Manager to manager. No pitch.
-- **Colm.** Send him the food safety certificates before he has to ask. He'll be the first quality manager in history to get them early.
+- **Ritu:** Joyce's manager asks for 30 minutes to review the past year, including on-time deliveries and how two complaints were solved. A review between two managers is easier to accept than a sales pitch.
+- **Colm:** Send him the food safety certificates before the audit. It saves him a request and shows that you understand his job.
 
-Pascal can wait until Ritu has met you. Otherwise he'll ask her about you, and she'll say "who?"
+Pascal can wait until Ritu has met you. He's likely to ask her opinion before he changes a supplier, so it helps if she already knows your company.
 
-## The signs a map is lying to you
+## How to keep your map accurate
 
-- **Everyone's green.** If all six people are "for us", you've filled it in with hope.
-- **It has 40 names.** Then it's a phone book. Keep the ones who affect the decision.
-- **It was drawn once.** People leave. Look at it each quarter, or whenever somebody sends one of those last-day emails.
-- **It's in a slide.** The slide was for a meeting in May. Nobody has opened it since.
-- **It says things you wouldn't want read aloud.** Customers can ask to see what you hold about them in many countries. "Prefers email" is fine. "Difficult, avoid before lunch" isn't.
+These signs suggest that a map needs another look:
 
-Do you need one for each customer? No. Make one for accounts where three or more people have a say and losing them would hurt. That's often five to ten. For the rest, a name and a phone number will do.
+- **Everyone is marked as positive:** Check each rating against something the person said or did.
+- **It has 40 names:** Keep the people who affect the decision, and store the rest as ordinary contacts.
+- **It hasn't changed since you made it:** Review it each quarter, and whenever someone joins or leaves.
+- **It lives in a slide from an old meeting:** Move it to a place your team opens every week, such as the CRM.
+- **It has remarks you wouldn't share with the customer:** In many countries people can ask to see what you hold about them. "Prefers email" is fine. Leave out personal opinions.
+
+You don't need a map for every customer. Make one for accounts where three or more people have a say and losing the business would hurt. For many companies that's five to ten accounts. A name and a phone number will do for the rest.
 
 ## The other account mapping: comparing lists with a partner
 
-Say the packaging company knows a firm that makes the machines that seal the trays. Same customers, no competition. The two compare lists:
+Say the packaging company knows a firm that makes the machines that seal the trays. They sell to the same customers and don't compete. When the two compare lists, each overlap suggests a next step:
 
 - **Both sell to them:** talk to each other before the renewal
 - **They do, you don't:** ask for an introduction
 - **You do, they don't:** offer one
 
-You don't need to swap whole customer lists to do it, and you shouldn't. Start with 20 names each that you'd most like to win, and check your privacy rules before sharing anything about people. Special software exists for doing this between larger companies without showing each other everything.
+You don't need to exchange whole customer lists. Start with 20 names each that you'd most like to win, and check your privacy rules before sharing anything about people. Larger companies can use software made for this, which finds the overlaps without showing each side everything.
 
 ## Account mapping tools
 
-A spreadsheet with the seven columns above works, and for your first map I'd use one. You'll outgrow it when the "last talked" column is always wrong. At that point the map should come from somewhere that sees the conversations.
+A spreadsheet with the seven columns above is enough for your first map, and it costs nothing. The hard part is keeping "last talked" up to date by hand. Once that takes too much effort, use a tool that already sees your conversations or your contacts' job changes.
 
 | Tool | How it helps | Good to know |
 |---|---|---|
 | [LinkedIn Sales Navigator](https://www.linkedin.com/help/sales-navigator/answer/a456397) | Relationship Maps let you place people, give them a role such as decision maker or champion, and get an alert when someone has left | You can add blank cards for people you haven't identified. Sharing maps is for its Advanced plans |
 | [HubSpot](https://knowledge.hubspot.com/prospecting/review-stakeholders-with-buying-groups) | Buying groups put an org chart on the company record, from a template, by hand or drafted by AI | Needs Sales Hub or Service Hub Professional, and a paid seat to edit |
-| [Omniscient](/product/omniscience/) | Works out who's who from your team's emails and meetings, including who pushes for you and whether finance is missing | It knows the people you've been in contact with. For strangers, search for leads at the company |
+| [Omniscient](/product/omniscience/) | Works out who's who from your team's emails and meetings, including who pushes for you and whether finance is missing | It knows the people you've been in contact with. For others, search for leads at the company |
 
-![A company record in Omniscient with a brief, key facts and recent activity](/assets/blog/product/company-record.webp "When the record fills itself, 'last talked' is finally true")
+### LinkedIn Sales Navigator
 
-[Omniscient](/) is ours, and it solves the column everyone hates: who talked to whom, and when. It doesn't give you a chart to drag boxes around on, so if you want a picture for a meeting, Sales Navigator or HubSpot will please you more. The three also combine well. One finds people, another draws them, and the CRM remembers what they said.
+Choose it if you're mapping a company you don't know well yet. It draws on LinkedIn profiles, so it's useful for finding people and noticing when they leave. The map doesn't show who on your team emailed them last, so you'll track that elsewhere.
+
+### HubSpot
+
+This is the natural choice if your customer records are already in HubSpot, because the org chart sits on the company record beside your emails and deals. The feature starts on Professional, so check the cost if you're on Free or Starter.
+
+### Omniscient
+
+[Omniscient](/) is an agentic CRM that files your team's emails and meetings on the right people and companies. That keeps "last talked" current without typing. It also points out who's supporting you at the customer and who's missing from the conversation.
+
+![A company record in Omniscient with a brief, key facts and recent activity](/assets/blog/product/company-record.webp "A company record in Omniscient, with recent activity and key facts")
+
+It doesn't have an org chart you can arrange by hand. If you want a diagram for a meeting, Sales Navigator or HubSpot is the better choice.
+
+You can also combine them. Sales Navigator helps you find people, and a CRM keeps the history of what they said.
 
 ## Conclusion
 
-The map won't win you site 2. It'll show you that you've been trying to win it by having lunch with somebody from site 1.
+An account map gives you a clear view of who you know at a customer, who you don't and where to start. It takes about an hour, and it's most useful for the few customers you'd least like to lose.
 
-Take your biggest customer, and write down everyone who could end the relationship. Put a tick next to those you've spoken to this year. If there's one tick, call Bernard, and ask him who else you should know. For chasing a short list of big companies from scratch, our guide to [the best CRM for B2B SaaS](/blog/best-crm-for-b2b-saas/) covers tools that keep all those people in one place.
+Take your biggest one today and list everyone who affects the decision to buy from you. Mark the people your team has spoken to this year. If there's only one, ask that person who else you should know. If you're working on a short list of large companies, our guide to [the best CRM for B2B SaaS](/blog/best-crm-for-b2b-saas/) covers tools that keep all those contacts in one place. One new introduction this month is a very good start.
 
 ```faq
 Q: What is account mapping in sales?

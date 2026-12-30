@@ -26,7 +26,7 @@ kind: table
 # BANT on one page
 Letter | What you want to know | A strong answer | A weak answer
 B, budget | Can they pay what this costs? | "We set aside $40,000" | "What's your cheapest option?"
-A, authority | Who can approve it, and who can stop it? | "Me, then our landlord" | "I was asked to collect quotes"
+A, authority | Who can approve it, and who can stop it? | "Me, then our landlord" | "They asked me to collect quotes"
 N, need | What happens if they do nothing? | "Eleven people start May 3" | "We'd like something newer"
 T, timeline | What makes the date real? | "The lease starts April 15" | "Sometime this year"
 ```

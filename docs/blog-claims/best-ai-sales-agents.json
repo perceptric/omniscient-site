@@ -157,6 +157,12 @@
       "claim": "In outbound, 11x writes the messages and the customer's reps make the calls",
       "status": "supported",
       "evidence": "https://www.11x.ai/outbound"
+    },
+    {
+      "id": "elevenx-database",
+      "claim": "The outbound agent draws on a database of 400 million contacts",
+      "status": "supported",
+      "evidence": "https://www.11x.ai/outbound (read December 30, 2026)"
     }
   ]
 }

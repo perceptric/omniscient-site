@@ -99,7 +99,7 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **Highest price here for 12 people:** At $1,668 a month on Pro, it costs more than every other plan in this comparison.
+- **Highest price here for 12 people:** At $1,668 a month on Pro, it's the most expensive of the eight prices listed above.
 - **No phone dialer:** Reps who call through lists all day will be better served by Close.
 - **The meeting tools are on Pro only:** Email and Multichannel don't include call notes, the forecast or deal updates.
 
@@ -389,7 +389,7 @@ Here are monday CRM's main features:
 
 **Pros**
 
-- **Lowest price for 12 people here:** Even with three spare seats, it's less than Freshsales Pro.
+- **Lowest listed price for 12 people:** Even with three spare seats, it's less than Freshsales Pro.
 - **Smooth handover after the sale:** Deals and delivery work can sit side by side.
 - **Free viewers:** Finance and other teams can follow along without a paid seat.
 

@@ -123,12 +123,6 @@
       "evidence": "https://capsulecrm.com/pricing/"
     },
     {
-      "id": "zoho",
-      "claim": "Free $0 for 3 users and 5,000 records; forecasts and cadences on Standard; 10 custom fields per module on Standard; AI from Professional; no contract, monthly possible",
-      "status": "supported",
-      "evidence": "https://www.zoho.com/crm/comparison.html, https://www.zoho.com/crm/zohocrm-pricing.html"
-    },
-    {
       "id": "lacrm",
       "claim": "$15 a user a month plus tax, one plan, unlimited pipelines, free phone and email support, daily email, no built-in AI, bulk email through Mailchimp or Tarvent, 30-day trial, no card",
       "status": "supported",
@@ -145,30 +139,6 @@
       "claim": "Pro $49, Pro+ $69 with automations and integrations, Enterprise $129 billed yearly; unlimited records; Gmail only; no view-only price; one plan per team; mail merge follow-ups",
       "status": "supported",
       "evidence": "https://www.streak.com/pricing, https://www.streak.com/mail-merge-gmail"
-    },
-    {
-      "id": "eight",
-      "claim": "Eight people a month: Clarify $40, monday $280 (ten seats), Freshsales $312 on Pro and $72 on Growth, Omniscient $312, Nutshell $336, Salesflare $392, Streak $392, Attio $653, Close $792, HubSpot $800, Less Annoying CRM $120",
-      "status": "math",
-      "evidence": "10x28, 8x39, 8x9, 8x39, 8x42, 8x49, 8x49, 100+7x79, 8x99, 8x100, 8x15"
-    },
-    {
-      "id": "limit-math",
-      "claim": "Eight Lite seats hold 20,000; four reps x 17 leads x 50 weeks = 3,400 a year; 20,000 is reached in year six",
-      "status": "math",
-      "evidence": "8 x 2,500; 20,000 / 3,400 = 5.9"
-    },
-    {
-      "id": "sixtytwo",
-      "claim": "62 deals less 24 idle leaves 38",
-      "status": "math",
-      "evidence": "62-24"
-    },
-    {
-      "id": "example",
-      "claim": "A vending machine company with eight people, 62 deals, 24 idle for a month, warehouses with more than 150 people, 60 calls a day; 20 deals as a test slice; two weeks side by side",
-      "status": "example",
-      "evidence": "Sample business"
     },
     {
       "id": "count",
@@ -285,12 +255,6 @@
       "evidence": "docs/blog-prices.md"
     },
     {
-      "id": "five",
-      "claim": "Five people a month: Freshsales Growth $45 and Pro $195, monday CRM Pro $140, Less Annoying CRM $75, Attio Pro $416, Omniscient Pro $695",
-      "status": "math",
-      "evidence": "5x9, 5x39, 5x28, 5x15, 100+4x79, 5x139"
-    },
-    {
       "id": "pd-premium",
       "claim": "Premium has 25 sequences a company and 15,000 leads and deals a seat",
       "status": "supported",
@@ -319,6 +283,24 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "zoho",
+      "claim": "Zoho CRM billed yearly: Standard $14, Professional $23, Enterprise $40; Free $0 for 3 users and 5,000 records; forecasts and cadences on Standard; 10 custom fields per module on Standard; AI from Professional; no contract, monthly possible",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser December 30, 2026), https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "five",
+      "claim": "Five people a month, billed yearly: Omniscient Email $195, Multichannel $395, Pro $695; HubSpot Professional $450 to $500; Zoho CRM Standard $70, Professional $115; monday CRM Pro $140; Freshsales Growth $45, Pro $195; Close Growth $495; Nutshell Growth $125, Pro $210; Salesflare Growth $145, Pro $245; Attio Plus $180, Pro $416; Copper Professional $295; folk Premium $240; Streak Pro $245, Pro+ $345; Less Annoying CRM $75",
+      "status": "math",
+      "evidence": "5x39, 5x79, 5x139, 5x90 to 5x100, 5x14, 5x23, 5x28, 5x9, 5x39, 5x99, 5x25, 5x42, 5x29, 5x49, 40+4x35, 100+4x79, 5x59, 5x48, 5x49, 5x69, 5x15"
+    },
+    {
+      "id": "steps-up",
+      "claim": "Freshsales Pro costs $30 more a person than Growth; Salesflare Pro $20 more than Growth; Streak Pro+ $20 more than Pro; monday Basic for two people is $36; 250 mass emails is about 50 each for five reps",
+      "status": "math",
+      "evidence": "39-9, 49-29, 69-49, 3x12, 250/5"
     }
   ]
 }

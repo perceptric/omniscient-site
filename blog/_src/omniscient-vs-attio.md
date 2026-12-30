@@ -120,7 +120,6 @@ On Pro, you also get a one-page brief before each meeting, with who's coming, wh
 
 - **Lead finding on every plan:** You can search for new buyers without paying for a separate database.
 - **More on the first plan:** Custom objects and automatic follow-ups are included at $39, while Attio puts them on Pro.
-- **No AI credits:** AI use is part of the seat price, so a busy month doesn't raise the bill.
 - **Updates with evidence:** On Pro, each suggested deal change shows what the customer said.
 
 ### Cons
@@ -203,9 +202,9 @@ Omniscient is stronger for emails that follow up on a deal until someone answers
 
 Outreach emails are unlimited, and follow-ups are included on the first plan.
 
-## AI credits vs no credits
+## How each one charges for usage
 
-The two charge for AI differently, and this can change your monthly bill.
+Usage can change your monthly bill, so it helps to know what each tool counts.
 
 Attio has two sets of credits. One is for Ask Attio, and each person gets 200 a month on Free, 1,000 on Plus, 3,000 on Pro, or 5,000 on Ultra. The other is shared by the whole workspace and pays for workflows and AI features. It ranges from 250 on Free to 20,000 on Ultra.
 
@@ -213,9 +212,9 @@ If you run out of the shared ones, 5,000 more cost $70 a month, billed yearly. Y
 
 ![The Attio Credits settings page showing 8,241 of 10,000 credits consumed in the current billing period, a daily bar chart, and usage split into Ask Attio 421, Workflows 4,897 and AI Autofill 2,923](/assets/blog/attio-pricing/attio-credits-page.webp "Workspace credit usage in settings. Image: Attio help center")
 
-Omniscient includes the AI in the price of your seat. What it counts is verified contacts, meaning new people it finds for you. You get 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro. Extra ones are 4 cents each, or 3 cents on Pro.
+With Omniscient, the main thing to plan for is verified contacts, meaning new people it finds for you. You get 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro. Extra ones are 4 cents each, or 3 cents on Pro.
 
-If you expect to use a lot of AI, Omniscient is easier to budget for. If you plan to find a lot of new people, estimate your contacts per month before you choose a plan.
+If you expect to use a lot of AI in Attio, estimate your credits first. If you plan to find a lot of new people in Omniscient, estimate your contacts per month before you choose a plan.
 
 ## Omniscient vs Attio pricing
 
@@ -294,7 +293,7 @@ Following this order keeps your current system available until the new one is re
 
 - You need more leads, with their work emails
 - You want custom objects and follow-ups without paying for a bigger plan
-- You'd like a fixed seat price with no AI credits
+- You'd like the same price for every seat
 
 If you choose [Omniscient](/), you can start on Email and move to Pro when you want help with call notes and deal updates. If neither one feels right, our list of [Attio alternatives](/blog/attio-alternatives/) covers 13 more.
 

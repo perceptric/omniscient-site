@@ -179,7 +179,7 @@ Pick Zoho CRM if customers regularly ask about data location, or if you want mor
 - **Best for:** Bigger companies, and businesses that want to pay in pounds
 - **Pricing:** Starter Suite is £20 per user a month, and Pro Suite is £80, billed yearly
 
-Salesforce is one of the largest CRMs, with room to grow from a small team to a company of hundreds. It's also the only tool in this comparison with published prices in pounds. Starter Suite costs £20 per person whether you pay monthly or yearly, which makes budgeting simple.
+Salesforce is one of the largest CRMs, with room to grow from a small team to a company of hundreds. It's also the only tool here that we found priced in pounds. Starter Suite costs £20 per person whether you pay monthly or yearly, which makes budgeting simple.
 
 Starter covers customers, deals and marketing emails, and it includes Slack. Quotes and forecasts come with Pro Suite, which costs four times as much. Many companies also bring in a consultant to set up the bigger plans, so allow for that in your budget.
 

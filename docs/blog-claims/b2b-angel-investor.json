@@ -1,11 +1,12 @@
 {
-  "evidence_scope": "LinkedIn help pages and tryomniscient.com product pages opened December 27, 2026; the rest is our advice",
+  "evidence_scope": "LinkedIn help pages and tryomniscient.com product pages opened December 27, 2026; the rest is general advice",
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
     {"id": "boolean", "claim": "LinkedIn search takes AND, OR, NOT in capitals, quotation marks and parentheses", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a524335"},
     {"id": "notes", "claim": "Free accounts can personalize up to three (3) connection requests a month, 200 characters each", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a563153"},
     {"id": "omniscient", "claim": "Emails and meetings go onto the person's record; lead search by job and industry", "status": "supported", "evidence": "https://tryomniscient.com/product/email-sync/ and https://tryomniscient.com/product/find-leads/"},
-    {"id": "example", "claim": "Elevator inspection software: 11 firms, 4 from other customers, 20 minutes, Petra, Samir, Louise, Mar 3, Mar 5, Mar 6, the 10th; 30 or 40 people", "status": "example", "evidence": "Sample company, message and list"}
+    {"id": "example", "claim": "Elevator inspection software: 11 firms, 4 from other customers, 20 minutes, Petra, Samir, Louise, Mar 3, Mar 5, Mar 6, the 10th; 30 or 40 people", "status": "example", "evidence": "Sample company, message and list"},
+    {"id": "pricing", "claim": "Omniscient starts at $39 per seat a month billed yearly, 14-day free trial", "status": "supported", "evidence": "https://tryomniscient.com/pricing/"}
   ]
 }

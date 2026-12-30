@@ -410,7 +410,7 @@ If one person handles a few deals, use the CRM inside Brevo. Small teams should 
 
 If you don't have enough new people to talk to, a sync won't change that. In that case, try [Omniscient](/) alongside Brevo for two weeks and see who it finds.
 
-Whichever you pick, start with one rule and one list, and build from there. Once the first price-page click turns into a good conversation, you'll know what to add next. Good luck!
+Whichever you pick, start with one rule and one list, and build from there. Once the first price-page click turns into a good conversation, you'll know what to add next.
 
 Here are a few more posts you might like:
 

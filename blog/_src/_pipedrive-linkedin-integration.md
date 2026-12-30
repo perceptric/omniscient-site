@@ -5,17 +5,15 @@ target_keyword: "pipedrive linkedin"
 meta_description: "What Pipedrive connects to LinkedIn today: Lead Gen Form sync, data enrichment and Marketplace extensions, with setup steps and a safe way to log people."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "Pipedrive syncs LinkedIn's lead forms by itself. Everything else takes a decision. Here's what connects, what LinkedIn allows and how to set it up."
+updated: 2026-12-30
+summary: "Pipedrive can sync leads from LinkedIn's ad forms by itself. See what else connects, what LinkedIn allows and how to set each part up."
 ---
 
 # Pipedrive LinkedIn Integration: How It Works (2027)
 
-"Does Pipedrive integrate with LinkedIn?" has an annoying answer: which part of LinkedIn?
+Pipedrive does connect with LinkedIn, but the answer depends on which part of LinkedIn you use. Leads from your ads can sync automatically. Sales Navigator doesn't, since Pipedrive isn't on LinkedIn's list of partners. Saving people from their profiles takes either a third-party extension or a minute of typing.
 
-If you mean leads from your LinkedIn ads, yes, and it's easy. If you mean Sales Navigator, not officially. And if you mean "I'm looking at a profile and I'd like this person in my CRM without typing", then there are browser extensions that do it, along with a page of LinkedIn's rules you should read before you install one.
-
-Those are three very different setups, and people buy the wrong one all the time. So let's take them one by one.
+This guide covers all three. You'll see how to set up the ad form sync, what LinkedIn's rules say about extensions, and how to log your LinkedIn conversations by hand so you can measure what they bring in.
 
 **Pipedrive can add leads from LinkedIn Lead Gen Forms automatically, through its Marketing sync, on every plan from Lite up. It isn't among the CRMs in LinkedIn's Sales Navigator partner list, so profiles and messages come in by hand or through third-party extensions. LinkedIn doesn't permit unauthorized extensions that copy data from its site, so check that first.**
 
@@ -27,85 +25,97 @@ Those are three very different setups, and people buy the wrong one all the time
 | Company details filled in | Data enrichment, powered by Surfe | Pipedrive and Surfe | Premium and up. Uses credits |
 | Sales Navigator inside the CRM | No official link listed | | LinkedIn lists HubSpot, Salesforce, Dynamics, Zoho and others |
 | Save a profile in one click | Extensions in the Marketplace | Third parties | Read LinkedIn's rules first |
-| Save a profile safely | By hand, about a minute | You | Works on every plan |
+| Save a profile without an extension | By hand, about a minute | You | Works on every plan |
 
-To make this concrete, picture a translation agency with four people. They run one small LinkedIn ad for legal teams, and two of them spend an hour a day talking to buyers on LinkedIn. They need the first row and the last one, and nothing else. Your mix may be different, but most small teams land somewhere near that.
+As an example, say you run a translation agency with four people. You have one small LinkedIn ad aimed at legal teams, and two of you spend an hour a day talking to buyers on LinkedIn. You'd need the first row for the ad and the last row for the conversations. Many small teams can start with those two.
 
 ## Sync LinkedIn Lead Gen Forms to Pipedrive
 
-A Lead Gen Form is the form that opens inside a LinkedIn ad, already filled in with the person's details. Without a sync, those leads sit in LinkedIn's Campaign Manager until you download a CSV. By the time somebody remembers, the buyer has asked three other agencies.
+A Lead Gen Form opens inside a LinkedIn ad with the person's details already filled in. Without a sync, those leads stay in LinkedIn's Campaign Manager until you download them as a CSV file. That delay matters, because the buyer may be contacting other agencies at the same time.
 
-You need three things: a Lead Gen Form that already exists, a role on the LinkedIn ad account, and a role on the company Page that goes with it. If it won't connect, check the second role first.
+Before you start, make sure you have a Lead Gen Form, a role on the LinkedIn ad account, and a role on the company Page that goes with it. If the connection fails, check the Page role first, since it's easy to overlook.
 
 ```steps
 1. Open Marketing sync: In Pipedrive, go to Settings, Tools & apps, Marketing sync. It opens in a new window.
-2. Connect LinkedIn: Choose LinkedIn Lead Forms and sign in with the person who has both roles.
+2. Connect LinkedIn: Choose LinkedIn Lead Forms and sign in as the person who has both roles.
 3. Pick the form: If yours isn't there, click Refresh fields and wait a moment.
 4. Map the fields: Email, first name and last name are required. Match the rest, and create any missing field in Pipedrive first.
 5. Decide what gets created: A contact always comes first. You can add a lead, deal, activity or note.
 6. Send a test: Switch the connection on. Then in Campaign Manager, open the form's menu and choose Send test lead.
 ```
 
-For step 5, I'd create a **lead** and an **activity**, and leave deals out of it. A lead lands in the Leads Inbox, where it can wait without cluttering your pipeline. The activity makes sure somebody calls. For the agency, the activity is "Call today, ask which languages", assigned to whoever's on phones.
+For step 5, a **lead** plus an **activity** works well for most teams. The lead goes to the Leads Inbox, so your pipeline only shows deals you've checked. The activity gives someone a clear task with a date, such as "Call today, ask which languages".
 
-One connection covers one LinkedIn account in your company's shared space. If you run ads from a second one, it has to go in a personal space.
+One connection covers one LinkedIn account in your company's shared space. If you run ads from a second account, it has to go in a personal space. A fair-use cap also applies to the amount of data you sync, which is worth checking if you run large campaigns.
 
 ## Does Pipedrive work with Sales Navigator?
 
-Not as an official integration that I could find. LinkedIn keeps a public list of its Sales Navigator partners, and the CRMs on it are Freshworks, HubSpot, Microsoft Dynamics, Oracle, Pega, Salesforce, SAP, SugarCRM and Zoho. Pipedrive isn't there, and LinkedIn says it's not taking new applications at the moment.
+There's no official integration on LinkedIn's own list. LinkedIn publishes its Sales Navigator partners, and the CRMs on it are Freshworks, HubSpot, Microsoft Dynamics, Oracle, Pega, Salesforce, SAP, SugarCRM and Zoho. LinkedIn also says it isn't accepting new partner applications right now.
 
-What that means day to day:
+You can still use both tools side by side. Notes and messages you write in Sales Navigator will stay there unless you copy them into Pipedrive.
 
-- You can use both, side by side, in two tabs.
-- Notes and messages you write in Sales Navigator stay there unless you copy them over.
-- If you were about to buy Sales Navigator's top plan for its CRM features, check your CRM is on the list first. That's an expensive way to find out.
+If you're thinking about Advanced Plus, Sales Navigator's top plan, for its CRM features, confirm that your CRM is on the partner list before you pay for it.
 
-## What about the Chrome extensions?
+## LinkedIn extensions in the Pipedrive Marketplace
 
-Search the Pipedrive Marketplace for LinkedIn and you'll find several. Going by their own listings, Surfe adds LinkedIn contacts to Pipedrive in one click, LinkMatch imports profiles and syncs messages, and a small one called LinkedIn To Pipedrive saves profiles and says plainly that it isn't made by LinkedIn or Pipedrive.
+Several Chrome extensions connect the two products. These three descriptions come from the vendors' own Marketplace listings, read in December 2026.
 
-They save real typing. They also raise a question that the listings don't answer for you.
+| Extension | What it does | Cost shown on the listing |
+|---|---|---|
+| Surfe | Adds LinkedIn contacts to Pipedrive in one click, syncs messages, finds work emails and exports lead lists from Sales Navigator | Free to start, with limits on some features |
+| LinkMatch | Imports profiles one at a time or in bulk, syncs messages, creates leads and deals, and shows who's already in Pipedrive | See the vendor's site |
+| LinkedIn To Pipedrive | Saves a profile in one click, shows who's already in your CRM and adds messages as notes | Free for 5 new contacts a month, then €3.90 a month |
 
-LinkedIn has a help page called "Prohibited software and extensions". It says LinkedIn doesn't permit unauthorized third-party software, browser extensions included, that copies data, changes how the site looks or automates activity. Using such tools can lead to a restricted account. Tools that connect through LinkedIn's official APIs and approved partners are allowed.
+Surfe has the widest feature set of the three, including email finding. LinkMatch is the one to look at if you import many profiles or use custom fields. LinkedIn To Pipedrive is the simplest and lowest in cost, though it had only one review in December 2026, and its listing says it isn't made by LinkedIn or Pipedrive.
 
-I can't tell you where each extension stands, and being in Pipedrive's Marketplace isn't the same as being approved by LinkedIn. So before you install one, for a team whose LinkedIn accounts bring in work, ask the vendor three questions:
+### What LinkedIn's rules say
 
-1. Do you connect through an official LinkedIn API or partner program? Can you show me?
-2. Does anything run on LinkedIn without my click?
-3. Has a customer's account been restricted, and what happened?
+All of these can save you typing, but there's a risk to weigh first. LinkedIn's help page on prohibited software says it doesn't permit unauthorized third-party software, including browser extensions, that copies data, changes how the site looks or automates activity. Using such tools can lead to a restricted account. Tools that connect through LinkedIn's official APIs and approved partners are allowed.
 
-A good vendor will have answered these before. If the reply is mostly enthusiasm, keep your minute of typing.
+A listing in Pipedrive's Marketplace doesn't mean LinkedIn has approved the extension, and the listings don't settle the question. If your LinkedIn accounts bring in work, ask the vendor these questions before you install anything:
 
-The same goes for every CRM's extension, by the way. Ours can save the person you're looking at when you click, so read LinkedIn's page before you use it there too.
+1. Do you connect through an official LinkedIn API or partner program, and can you show it?
+2. Does anything run on LinkedIn without a click from the user?
+3. Has a customer's account been restricted, and what happened next?
 
-## The by-hand setup that takes a minute
+A vendor with a clear answer to each one is a safer choice. If the replies are vague, logging people by hand is the lower-risk option. The same check applies to the extension of any CRM, including Omniscient's, which saves the person you're viewing when you click.
 
-This is what I'd do for the translation agency's daily conversations. It costs nothing, and it has one advantage over any importer: you only add people worth adding.
+## Log LinkedIn conversations by hand
+
+This method costs nothing and takes about a minute per person. It also keeps your CRM tidy, because you only add people you want to follow up with.
 
 ![Logging a LinkedIn contact in Pipedrive by hand: add the lead, paste the profile link, note their words, set the next activity](/assets/blog/pipedrive-linkedin-integration/by-hand.svg)
 
-**Once, at the start.** Create two custom fields. Open the account menu at the top right, go to **Personal preferences**, then **Data fields**, choose the person, and click **+ Custom field**. Add one called "LinkedIn profile". Then do the same for leads and deals with one called "Came from", with choices such as LinkedIn message, LinkedIn ad, referral and website. Leads and deals share their fields, so it carries over when a lead becomes a deal. You'll need permission to add fields, and your plan sets how many you can have.
+### Set up two custom fields
 
-**Each time somebody replies.** Open **Leads Inbox** and click **+ Lead**. Add the person and the company, paste the link to their profile, and choose where they came from. Then write one note with what they said:
+You only do this once. Open the account menu at the top right, go to **Personal preferences**, then **Data fields**, choose the person, and click **+ Custom field**. Add one called "LinkedIn profile".
+
+Then do the same for leads and deals with a field called "Came from". Give it choices such as LinkedIn message, LinkedIn ad, referral and website. Leads and deals share their fields, so the answer carries over when a lead becomes a deal. You'll need permission to add fields, and your plan sets how many you can have.
+
+### Add each person who replies
+
+Open **Leads Inbox** and click **+ Lead**. Add the person and the company, paste the link to their profile, and choose where they came from. Then write one note with what they told you:
 
 > "We translate contracts into six languages and our current agency loses the numbering every time." Head of legal ops. Has a tender in March.
 
-**Before you close it,** schedule an activity with a date. "Send a sample with numbering kept, Tuesday."
+Before you close the lead, schedule an activity with a date, such as "Send a sample with numbering kept, Tuesday". This keeps the conversation from being forgotten.
 
-At five new people a week, that's five minutes. When one of them is ready to talk about a price, open the lead and convert it to a deal.
+At five new people a week, that's about five minutes of work. When one of them is ready to talk about a price, open the lead and convert it to a deal.
 
-## Fill in the gaps without LinkedIn
+## Fill in missing details with data enrichment
 
-Typing a phone number and company size for every person gets old. That's where Pipedrive's **data enrichment** helps, if you're on Premium, Ultimate or Enterprise. It fills empty fields on a company, such as industry, employee count and address, and it leaves alone anything you've already typed.
+Typing company details for every person takes time. Pipedrive's **data enrichment** can do part of that on Premium, Ultimate or Enterprise. It fills empty fields on a company, such as industry, employee count and address, and it doesn't change anything you've already typed.
 
-It needs a starting point. For a company that's a work email, a website or its LinkedIn link. For a person it's their company or their LinkedIn link, so the one you pasted earlier does a second job. Two things to know:
+It needs something to start from. For a company, that's a work email, a website or its LinkedIn link. For a person, it's their company or their LinkedIn link, so the link you pasted earlier is useful again.
 
-- Finding a person's email or phone needs Ultimate, or an add-on on Premium.
-- It runs on monthly credits: one for a company, two for an email, five for a phone number. Those phone numbers go quickly.
+There are two limits to plan for:
 
-## See what LinkedIn brings in
+- **Contact details cost more.** Finding a person's email or phone needs Ultimate, or an add-on on Premium.
+- **It runs on monthly credits.** A company uses one credit, an email two and a phone number five. If you need many phone numbers, check your allowance first.
 
-Once "Came from" is filled in on every lead, the useful question is easy to answer: which source ends in signed work? After three months, the agency might see this:
+## Measure what LinkedIn brings in
+
+Once every lead has a "Came from" value, you can see which source leads to signed work. After three months, the agency's numbers might look like this:
 
 | Came from | Leads | Became deals | Won |
 |---|---|---|---|
@@ -113,27 +123,46 @@ Once "Came from" is filled in on every lead, the useful question is easy to answ
 | LinkedIn message | 21 | 9 | 4 |
 | Referral | 8 | 6 | 4 |
 
-The ad fills the inbox, and the conversations fill the bank account. With only the first column, they'd have doubled the ad budget. That's why the field matters more than any extension.
+The ad brings the most leads, while messages and referrals bring the most customers. If you only looked at the first column, you might double the ad budget. With all three, it's clear that more time for LinkedIn conversations would be the better investment.
 
-## When another CRM makes more sense
+## When another CRM may suit you better
 
-If you live in Sales Navigator all day, choose a CRM from LinkedIn's partner list and check which plan the link needs. [HubSpot](/blog/hubspot-crm-review/) and [Salesforce](/blog/salesforce-review/) are the usual picks.
+```graphic
+kind: rows
+# Which setup fits how you use LinkedIn?
+Mostly ads | [+ Pipedrive] | {pipedrive.com} The lead form sync covers it on every plan
+A few conversations a week | [+ Pipedrive] | {pipedrive.com} Log people by hand, with a dated activity
+Sales Navigator all day | [= Listed CRM] | {hubspot.com} HubSpot and Salesforce are on LinkedIn's partner list
+Email, LinkedIn and deals together | [= Omniscient] | {tryomniscient.com} LinkedIn steps and emails run in one workflow
+```
 
-If the typing is what bothers you, look at the bigger share of it. For most teams that's emails, calls and deal updates, and LinkedIn is a small slice. We built [Omniscient](/) around that: emails and call notes land on the right record by themselves, and after a call it suggests the new stage and next step. It doesn't read profiles in the background. What it can do is keep [LinkedIn steps in your To do](/product/outreach/), so you send the message yourself on the right day. On the Multichannel plan it can also send requests and messages you wrote, from your own account, and bring the replies into your inbox. LinkedIn's rules on automation apply there too. And if you're happy with Pipedrive's board, stay. There are [good reasons people do](/blog/pipedrive-review/).
+Pipedrive works well if you like its visual pipeline and your LinkedIn needs stop at ad leads and a few conversations a week. Our [Pipedrive review](/blog/pipedrive-review/) covers its strengths and limits in detail.
 
-![A deal timeline in Omniscient with an upcoming meeting, a synced email and the notes from a call](/assets/blog/product/deal-timeline.webp "Emails and meetings arrive on the deal without typing")
+If your team works in Sales Navigator all day, choose a CRM from LinkedIn's partner list and check which plan the link needs. [HubSpot](/blog/hubspot-crm-review/) and [Salesforce](/blog/salesforce-review/) are both on it.
+
+[Omniscient](/) is worth a look if logging takes up too much of your week. It's an agentic CRM that saves emails and meetings to the right record on every plan. On Pro, it adds call notes and suggests the new stage and next step after a call. For LinkedIn, it can put [steps in your To do](/product/outreach/) so you send each message yourself on the right day. From the Multichannel plan, it can also send requests and messages from your own account and bring the replies into your inbox.
+
+It has limits here too. It doesn't read profiles in the background, it isn't on LinkedIn's partner list, and LinkedIn's rules on automation apply to its automatic steps. If you're already happy with Pipedrive, the setup in this guide will probably cover what you need.
+
+![A deal timeline in Omniscient with an upcoming meeting, a synced email and the notes from a call](/assets/blog/product/deal-timeline.webp "A deal timeline in Omniscient, with emails and meetings saved to the deal")
+
+## Conclusion
+
+Start with the lead form sync if you run LinkedIn ads, because it's official, included on every plan and quick to test. For your conversations, add the two custom fields and log people by hand for a month. That gives you enough data to decide whether an extension or a different CRM is worth it.
+
+If you get stuck on the setup, the two LinkedIn roles are the first thing to check. We hope the next lead form reaches you within minutes.
 
 ```faq
-Q: Can I import LinkedIn contacts into Pipedrive?
+Q: Can you import LinkedIn contacts into Pipedrive?
 A: You can add people one at a time by hand, or bring in a spreadsheet you already have. Third-party extensions can copy profiles for you, but LinkedIn doesn't permit unauthorized tools that copy data from its site, so check with the vendor first.
 Q: Is the Pipedrive LinkedIn Lead Gen Forms sync free?
 A: It's available on all Pipedrive plans from Lite upward, with a fair-use cap on how much data syncs. The LinkedIn ads themselves cost money.
 Q: Can Pipedrive send LinkedIn messages?
 A: The official features covered here don't send them. You write and send messages on LinkedIn yourself, and use a Pipedrive activity to remind you when.
 Q: Do LinkedIn messages show up in Pipedrive?
-A: Not through the lead form sync. Some Marketplace extensions say they do this. The simple way is to paste the line that matters into a note on the person.
+A: Not through the lead form sync. Some Marketplace extensions say they do this. The simplest way is to paste the important line into a note on the person.
 ```
 
 ```cta
-Let emails and calls log themselves, and keep your typing for the people worth it. Try Omniscient free.
+Save emails and meetings to the right deal automatically. Try Omniscient free.
 ```

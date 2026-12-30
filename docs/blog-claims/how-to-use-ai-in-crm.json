@@ -1,7 +1,42 @@
-{"evidence_scope":"HubSpot and Close help pages, attio.com/pricing, tryomniscient.com/product/ask-ai, /product/skills, /product/mcp, and a sample elevator maintenance company","checked":"2026-12-27","claims":[
-{"id":"hubspot","claim":"Breeze Assistant summarizes records and prepares meetings and is available on all products and plans","status":"supported","evidence":"https://knowledge.hubspot.com/ai/use-breeze-assistant"},
-{"id":"close","claim":"Chloe answers questions about leads and drafts emails and SMS","status":"supported","evidence":"https://help.close.com/feature-guide/chloe/chat"},
-{"id":"attio","claim":"Attio has Ask Attio","status":"supported","evidence":"https://attio.com/pricing"},
-{"id":"omniscient","claim":"Answers from calls, emails and notes with quote and date, says when it doesn't know, changes on a card to approve, skills with a slash such as Prep a meeting, connects to ChatGPT and Claude","status":"supported","evidence":"https://tryomniscient.com/product/ask-ai/, https://tryomniscient.com/product/skills/, https://tryomniscient.com/product/mcp/"},
-{"id":"count","claim":"12 use cases, in groups 1 to 3, 4 to 6, 7 to 9 and 10 to 12","status":"math","evidence":"Twelve numbered sections in four groups of three"},
-{"id":"example","claim":"Elevator company with 420 buildings, five salespeople; ten minutes; the 14th; 100 words; deals over $5,000 with no reply in 21 days; 90 minutes; 20 longest customers; 1970s buildings; 12 Harbour St.; 30 lost deals, price 22 times, slow quote 9 times; June 1; spring, June and September; four copies; eight months","status":"example","evidence":"Sample company worded as 'say you look after elevators'"}]}
+{
+  "evidence_scope": "HubSpot and Close help pages, attio.com/pricing, tryomniscient.com/product/ask-ai, /product/skills, /product/mcp, and a sample elevator maintenance company",
+  "checked": "2026-12-30",
+  "claims": [
+    {
+      "id": "hubspot",
+      "claim": "Breeze Assistant summarizes records and prepares meetings and is available on all products and plans",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/ai/use-breeze-assistant"
+    },
+    {
+      "id": "close",
+      "claim": "Chloe answers questions about leads and drafts emails and SMS; available on all plans",
+      "status": "supported",
+      "evidence": "https://help.close.com/feature-guide/chloe/chat"
+    },
+    {
+      "id": "attio",
+      "claim": "Attio has Ask Attio on every plan, with monthly credits per user",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Answers from calls, emails and notes with quote and date, says when it doesn't know, can make changes, skills with a slash such as Prep a meeting; from Pro at $139 a seat a month billed yearly; connects to ChatGPT and Claude on every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/, https://tryomniscient.com/product/skills/, https://tryomniscient.com/product/mcp/, https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "count",
+      "claim": "12 use cases, in groups 1 to 3, 4 to 6, 7 to 9 and 10 to 12",
+      "status": "math",
+      "evidence": "Twelve numbered sections in four groups of three"
+    },
+    {
+      "id": "example",
+      "claim": "Elevator company with 420 buildings, five salespeople; ten minutes; the 14th; 100 words; deals over $5,000 with no reply in 21 days; 90 minutes; 20 longest customers; 1970s buildings; 12 Harbour St.; 30 lost deals, price 22 times, slow quote 9 times; June 1; spring, June and September; four copies; eight months",
+      "status": "example",
+      "evidence": "Sample company worded as 'say you look after elevators'"
+    }
+  ]
+}

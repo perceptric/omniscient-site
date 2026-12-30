@@ -11,51 +11,43 @@ summary: "The 9 best CRMs for Instantly, what each one does with a good reply, a
 
 # 9 Best CRMs for Instantly Users (2027)
 
-If you send a lot of cold email, you end up knowing a surprising amount about strangers' vacations. Greg is in Portugal until the 14th. Linda has limited access to email, and for anything urgent you should contact Tom.
+Instantly helps you send cold email and collect the replies. Once someone says they're interested, you need a different kind of tool. The conversation has to be assigned to a person, followed up and tracked until it becomes a sale.
 
-Let's say you sent 5,000 emails this month and forty people wrote back. Twenty-two said no thanks, nine were away, and six wanted to know where you got their address.
+Positive replies are also easy to lose. Say you send 5,000 emails in a month and forty people write back. Most of those are refusals or out-of-office messages, and only three want to know more. A CRM keeps those three from getting buried among the rest.
 
-And three of them said, "Sure, tell me more."
-
-You did all of that work for those three. So where do they go now? If the answer is "they're in Unibox somewhere, between Greg and Linda", you could use a CRM. It gives each good reply an owner, a next step, and a place to live for the two months it takes to become a customer.
-
-I'll go over the 9 best CRMs for Instantly users, what each one does when someone says yes, and what you'd pay for a team of three.
-
-Quick heads-up before we start: Omniscient, the first one here, is our own product. It does some of the same jobs as Instantly, so I'll also tell you when you're better off sticking with what you've got.
+This guide compares the 9 best CRMs for Instantly users. You'll see what each one does when a good reply comes in, its main features, its pros and cons, and the cost for a team of three. It also covers when Instantly's own CRM is enough.
 
 ## How do Instantly and a CRM work together?
 
-Instantly sends the emails and collects the answers. The CRM looks after the people who are interested. In between, you want something like this:
+Instantly sends the emails and sorts the answers. The CRM manages the people who are interested. The connection between them should work like this:
 
 ```graphic
 kind: flow
-# From "tell me more" to a meeting
-> Set it up once, then test it on yourself
+# How an interested reply becomes a meeting
+> Set it up once, then send yourself a test
 from: Instantly | Reply marked interested, Who it was, What they said
 person | A person and a deal | Created in the CRM, with the reply as a note
-phone | A task with a name on it | Somebody calls today
+phone | A task for one person | They call or write back the same day
 ```
 
-You'll build this in Instantly's Automations. You pick a trigger, which is the thing that starts it, and then what should happen in your CRM.
+You build this in Instantly's Automations. You choose a trigger, which is the event that starts the automation, and then what should happen in your CRM.
 
-Two of the triggers sound almost the same. "Lead Replied" goes off for every answer, including Greg's. "Lead Interest Status Changed" goes off when a reply gets marked, for example as interested. Use the second one, or your CRM will be full of people in Portugal.
+Two triggers have similar names. "Lead Replied" runs for every answer, including out-of-office messages. "Lead Interest Status Changed" runs when a reply is marked, for example as interested. The second one keeps your CRM limited to people worth contacting.
 
 ## What to look for in a CRM for Instantly
 
-Before you pick one, I'd check these:
+These points will help you compare the options:
 
-- **What a reply can create:** Some connections make a person, a company, and a deal. Others need a bit of help.
-- **If the message comes along:** "Call me in March, we're moving offices" is worth a lot. A name on its own isn't.
-- **What works the other way:** It's really handy when a change in the CRM can start a campaign.
-- **Duplicate checks:** You'll email two people at the same company sooner or later. You want one company record.
-- **How it charges:** Some CRMs limit your contacts or open leads, so you don't want all 5,000 in there.
-- **How your team follows up:** If you call people, get one with a phone in it. If you write back, you want your inbox close by.
-
-Okay, here's the list.
+- **What a reply can create:** Some connections make a person, a company and a deal. Others need extra steps.
+- **Whether the message comes along:** "Call me in March, we're moving offices" tells your rep what to do. A name alone doesn't.
+- **What works in the other direction:** It's useful when a change in the CRM can start a campaign.
+- **Duplicate checks:** You'll often email two people at the same company, and they should share one company record.
+- **Limits on records:** Some CRMs cap your contacts or open leads, which is another reason to send only interested people.
+- **How your team follows up:** If you call people, look for a CRM with a phone built in. If you write back, choose one that works closely with your inbox.
 
 ## 9 best CRMs for Instantly users in 2027
 
-These are the best CRMs to use with Instantly:
+Prices and features come from each vendor's website, and connection details from Instantly's own pages. All were read in December 2026:
 
 ```tools
 Tool | Domain | After a good reply | Three people a month | Best for
@@ -67,28 +59,29 @@ Pipedrive | pipedrive.com | Synced people and deals | [See Pipedrive](https://ww
 Attio | attio.com | Person, company, and deal | [$0](https://attio.com/pricing) | Several offers
 folk | folk.app | Person and deal | [$144](https://www.folk.app/pricing) | Small agencies
 Nutshell | nutshell.com | Person, lead, and task | [$39](https://www.nutshell.com/pricing) | Tight budgets
-Streak | streak.com | Deal and comment | [$147](https://www.streak.com/pricing) | Gmail people
+Streak | streak.com | Deal and comment | [$147](https://www.streak.com/pricing) | Teams that work in Gmail
 ```
 
 ### 1. Omniscient
 
-- **Best for:** Sending fewer emails to people who fit better
+- **Best for:** B2B teams that prefer fewer emails to better-matched people
 - **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** The reply is already in your CRM
 
-With [Omniscient](/), there's nothing to connect, because the emails and the deals are in the same tool. You describe who you want to reach, and Otto, our AI agent, [finds the people](/product/find-leads/) and [writes the campaign](/product/outreach/). It goes out from your own mailboxes. When someone answers, the replies are sorted for you, and the interested ones are right there next to your pipeline.
+[Omniscient](/) is an agentic CRM with lead finding and email outreach built in. It does some of the same work as Instantly, so for certain teams it could replace both the sending tool and the CRM.
 
-Otto can write the answer too. Here's one it drafted for a customer:
+You describe who you want to reach. Otto, its AI agent, [finds matching people](/product/find-leads/) and [writes the campaign](/product/outreach/), which goes out from your own mailboxes. Replies are sorted for you, and interested people are already in your pipeline with no connection to set up.
 
-![An email drafted by Otto in Omniscient, ready for a person to read and send](/assets/blog/product/otto-email-draft.webp "A draft from Otto, with the answers already in it")
+Otto can also draft your answer to a reply:
 
-You can also pick people by hand. If you spot someone on LinkedIn, the Chrome extension looks up their work email and adds them to a workflow, which is the series of emails they'll get:
+![An email drafted by Otto in Omniscient, ready for a person to read and send](/assets/blog/product/otto-email-draft.webp "A reply drafted by Otto")
 
-![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "From a profile to your first email")
+You can add people one at a time as well. From a LinkedIn profile, the Chrome extension looks up a work email and adds the person to a workflow, which is the series of emails they'll receive:
 
-So this would replace Instantly for some of you, and it depends on how you send. If you run a few mailboxes and care about who's on the list, Omniscient can do the whole job. If you're sending six-figure numbers of emails a month for clients, that's what Instantly is built for, and I'd stay there.
+![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "Adding someone to an email workflow from the side panel")
 
-We don't have a ready-made connection between the two. A developer could send your good replies over with the [API](/developers/), but honestly, if you're happy with Instantly and only need a home for the replies, start with Close or HubSpot.
+Whether it suits you depends on how you send. If you use a few mailboxes and choose your list carefully, Omniscient can do the whole job. If you send six-figure numbers of emails a month for clients, Instantly is built for that volume.
+
+There's no ready-made connection between the two. A developer could send your good replies over through the [API](/developers/). If you're happy with Instantly and only need somewhere to manage replies, Close or HubSpot is a simpler answer.
 
 Here are Omniscient's main features:
 
@@ -110,20 +103,20 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- Your leads, emails, and deals are in one place
-- Verified contacts come with every seat, so there's no separate list to buy
-- Follow-ups stop by themselves when someone writes back
+- **No handover to build:** Leads, emails, replies and deals are in the same system.
+- **Contacts come with the seat:** You get 750 verified contacts a month per person on the first plan, so there may be no separate list to buy.
+- **Replies are sorted on every plan:** Out-of-office messages are kept apart from people who want to talk.
 
-Here are some cons:
+**Cons**
 
-- It isn't made for mass sending
-- There's no ready-made Instantly connection
-- Call notes and questions about your deals need Pro, at $139 a seat
-- There's a 14-day trial, but no free plan
+- **Not made for mass sending:** Agencies that send very high volumes should stay with Instantly.
+- **No ready-made Instantly connection:** Using both together takes developer time.
+- **Call notes and deal questions need Pro:** That's $139 a seat, compared with $39 on Email.
+- **No free plan:** The trial lasts 14 days.
 
-Overall, pick Omniscient if you'd rather write to 300 people who fit than 5,000 who might. If volume is what works for you, keep Instantly and choose one of the next eight.
+Choose Omniscient if you'd rather write to 300 well-matched people than 5,000 possible ones. Three people pay $117 a month on Email, billed yearly. If high volume works for your business, keep Instantly and pair it with one of the other CRMs here.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-instantly&start=crm
@@ -131,15 +124,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 2. Instantly CRM
 
-- **Best for:** Finding out if you need another tool at all
-- **Pricing:** Comes with Hypergrowth, at $107 a month when you pay monthly
-- **What I like:** You can invite your whole team for the same price
+- **Best for:** Finding out whether you need another tool at all
+- **Pricing:** Included with Hypergrowth, at $107 a month billed monthly
 
-Check this one before you spend any money, because you might be paying for it already. Instantly has a CRM of its own, and it's listed on the Hypergrowth plan.
+Instantly has a CRM of its own, and it's listed on the Hypergrowth plan. If you're already on that plan, it's worth trying before you pay for anything else.
 
-Emails, calls, texts, and tasks all land in one inbox. So when somebody says "tell me more", you can ring them from your browser without looking for their number in another tab. And since you pay one price for unlimited seats, the third person on your team doesn't cost extra.
+Emails, calls, texts and tasks arrive in one inbox. When someone asks to hear more, you can call them from your browser without opening another tool. The price covers unlimited seats, so adding a third salesperson costs nothing.
 
-I'd say it's great for the first two weeks of a deal. After that, it depends on what you sell. If one call is usually enough, you're set. If a deal means five people, three meetings, and someone in finance who has questions about the questions, you'll probably want a CRM that was built for that.
+It works best for short sales. If one or two calls are usually enough, you may not need more. When a deal involves several people and meetings over a few months, a dedicated sales CRM will give you a clearer record.
 
 Here are Instantly CRM's main features:
 
@@ -152,31 +144,30 @@ Here are Instantly CRM's main features:
 - **Lead finder:** connects to Instantly's own database of leads
 - **Sending included:** 125,000 emails a month and 25,000 uploaded contacts on Hypergrowth
 
-Here are some things I like about Instantly CRM:
+**Pros**
 
-- There's nothing to connect
-- Unlimited seats are rare, and very welcome
-- You can call and text from the same inbox
+- **No connection needed:** Replies are already in the CRM when they arrive.
+- **Unlimited seats:** Larger teams pay the same as a single user.
+- **Several channels in one inbox:** You can move from email to a call or text with the same person.
 
-Here are some cons:
+**Cons**
 
-- The Growth plan, at $47 a month, doesn't list the CRM
-- It's built around outreach, so long deals with lots of people may outgrow it
-- If you leave Instantly one day, your CRM goes with it
+- **Not on the entry plan:** Growth, at $47 a month, doesn't list the CRM.
+- **Focused on outreach:** Long deals with many people may outgrow it.
+- **Tied to your sending tool:** If you leave Instantly, you'll need to move your CRM data too.
 
-Overall, try this first if you're on Hypergrowth. At worst, you'll find out what's missing, and then you'll know what to look for below.
+Start with Instantly CRM if you're on Hypergrowth and your deals are fairly quick. The team price is $107 a month with sending included. If you're on Growth, moving up costs $60 more a month, so compare that with a separate CRM such as Attio or Nutshell.
 
 ### 3. Close
 
-- **Best for:** Calling people while they still remember your email
-- **Pricing:** Solo is $9 a month for one person, then $35 per user on Essentials, billed yearly
-- **What I like:** The phone is part of the CRM
+- **Best for:** Teams that call people soon after they reply
+- **Pricing:** Essentials is $35 per user a month, billed yearly. Solo is $9 a month for one person. Calls are charged on top
 
-A good reply gets old fast. Someone who's curious on Tuesday morning has forgotten your name by Thursday, and it's nothing personal.
+Close is a CRM with a phone, texting and email built in. It suits cold outreach well, because an interested reply is easiest to act on while the person still remembers your email.
 
-That's why I like Close for this. When a person replies, Instantly can create the lead and the contact, and save what they wrote as a note. If they're marked interested, it can open an opportunity as well. So you see their message, you press call, and you're talking about their problem ten minutes after they mentioned it.
+When someone replies, Instantly can create the lead and contact in Close and save the message as a note. If they're marked interested, it can open an opportunity too. Your rep then reads what the person wrote and calls from the same page.
 
-It works in the other direction too. A new lead in Close can go through Instantly's email check and then into a campaign.
+The connection works in the other direction as well. A new lead in Close can go through Instantly's email check and then into a campaign.
 
 Here are Close's main features:
 
@@ -187,31 +178,30 @@ Here are Close's main features:
 - **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
 - **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
 
-Here are some things I like about Close:
+**Pros**
 
-- Calls, texts, and emails are on the same page as the reply
-- Instantly can create the lead, the contact, and the opportunity
-- New leads in Close can start a campaign
+- **Reply and phone on one page:** Reps have the person's message in front of them when they call.
+- **Thorough Instantly connection:** It can create the lead, the contact, the opportunity and a note.
+- **Works both ways:** Leads you add in Close can start an Instantly campaign.
 
-Here are some cons:
+**Cons**
 
-- Calls and texts are billed on top
-- Workflows and the Power Dialer need Growth, at $99 a user
-- The $9 plan is for one person only
+- **Call costs vary:** Minutes, texts and phone numbers are billed on top of the seats.
+- **Dialing through a list needs Growth:** The Power Dialer and workflows cost $99 a user.
+- **Solo is for one person:** A team of any size starts at $35 a user.
 
-Overall, this is my pick if your next step after a good reply is a phone call. Three people pay $105 a month on Essentials, plus their calls. If nobody on your team enjoys the phone, you'd be paying for the best part and not using it.
+Close is the best choice if your next step after a good reply is a phone call. Three people pay $105 a month on Essentials, plus their calls. If your team prefers to follow up by email, Attio or Streak makes more sense.
 
 ### 4. HubSpot
 
-- **Best for:** Teams with lists of old contacts
+- **Best for:** Teams with existing contact lists
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** Your lists go into a campaign without a spreadsheet
 
-Most companies have a drawer full of people who filled in a form last year and never answered the follow-up. If yours is in HubSpot, Instantly can import those contacts and lists straight into a campaign. It matches up the fields and removes duplicates, so you can finally delete "contacts_final_v3.csv".
+HubSpot is a CRM with marketing tools and website forms, so many companies already have older contacts stored in it. Instantly can import those contacts and lists directly into a campaign. It matches the fields and removes duplicates, so there's no spreadsheet to clean up.
 
-Changes in HubSpot can start things as well. Say a deal moves to "lost, no budget". That could put the person into a friendly campaign for the next budget year.
+Changes in HubSpot can also start an automation. If a deal is lost because of budget, for example, that could add the person to a campaign for the following year.
 
-Replies can be synced back to HubSpot, but read the small print here. Instantly's page mentions its own automations and also outside sync tools for this part. So test it with a friend's email address before you count on it.
+Replies can sync back to HubSpot, but check how. Instantly's page mentions both its own automations and outside sync tools for this step. Run a test with a colleague's email address before you depend on it.
 
 Here are HubSpot's main features:
 
@@ -223,33 +213,32 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Lists import with field mapping and a duplicate check
-- Your website forms and your cold replies end up in one CRM
-- It's free while there are two of you
+- **Direct list import:** Existing contacts reach a campaign with fields matched and duplicates removed.
+- **Website and outbound leads together:** Form fills and cold replies are managed in one place.
+- **Free for two people:** You can test the connection without paying HubSpot.
 
-Here are some cons:
+**Cons**
 
-- Your third person needs a paid plan
-- Its own sequences start on Professional, from $100 a seat plus $1,500 for onboarding
-- Newsletter subscribers and cold contacts can get mixed up, so label them from day one
+- **Third user needs a paid plan:** The free version covers two people.
+- **Expensive follow-up tools:** Sequences start on Professional, from $100 a seat plus $1,500 for onboarding, though Instantly can handle that part.
+- **Audiences can get mixed:** Newsletter subscribers and cold contacts need clear labels from the start, so nobody gets the wrong message.
 
-Overall, it's a great choice if you've already got contacts sitting in HubSpot. For three people, that's $60 a month on Starter, and you can leave the sequences to Instantly.
+HubSpot is a great choice if you already have contacts there that you'd like to reach again. Three people pay $60 a month on Starter. If you're starting with no existing data, Close and Attio have more clearly documented reply handling.
 
 ### 5. Pipedrive
 
 - **Best for:** Keeping deals moving after the first call
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** Outreach can start from a pipeline stage
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-The first call is exciting. It's the three weeks after it where deals go to sleep.
+Pipedrive is a sales CRM that shows every deal on a visual board. Its strength is the period after the first call, when follow-ups are easily missed. A deal can turn red if it stays in one stage too long.
 
-Pipedrive is good at those three weeks. You see every deal on a board, and you can have one turn red when it's been in the same spot too long. Instantly syncs people and deals with it, so you can launch outreach from a pipeline stage and follow it next to the deal.
+Instantly syncs people and deals with it, so you can start outreach from a pipeline stage and follow it beside the deal.
 
-Here's something I'd try. Add a stage called "Not now" and connect it to a gentle campaign with one email a month. Half the people who say no to you are really saying "ask me in the spring".
+One useful setup is a stage called "Not now", connected to a campaign that sends one email a month. It keeps you in touch with people whose timing was wrong, without a rep having to remember them.
 
-Instantly's Pipedrive page is shorter than the others and doesn't spell out how a reply becomes a deal. Try that exact step during the 14-day trial.
+Instantly's page for Pipedrive is shorter than its others and doesn't explain exactly how a reply becomes a deal. Test that step during the trial.
 
 Here are Pipedrive's main features:
 
@@ -261,30 +250,30 @@ Here are Pipedrive's main features:
 - **Email sync:** from Growth, with one account a user
 - **Email sequences:** 5 per company on Growth and 25 on Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- It's really easy to see which deals need you
-- Pipeline stages can kick off outreach
-- There's no limit on contacts
+- **Shows which deals need attention:** Stalled deals are easy to spot on the board.
+- **Stages can start campaigns:** You can follow up with a whole group by moving their deals.
+- **No contact limit:** You can keep past prospects without paying for storage.
 
-Here are some cons:
+**Cons**
 
-- Email sync and automations start on Growth
-- The page about the Instantly connection leaves some questions open
+- **Lite is limited:** Email sync and automations both start on Growth.
+- **Unclear reply handling:** The public page doesn't confirm that a reply can create a deal.
+- **Few sequences on Growth:** The company shares five, so you'd rely on Instantly for most outreach.
 
-Overall, choose Pipedrive if your deals take weeks and you want to see them all at a glance. I couldn't read its prices, so look those up before you promise your boss a number.
+Pipedrive is a good match if your deals take weeks and you want to see all of them at a glance. The pricing page couldn't be read for this guide, so confirm the cost before you set a budget. For a connection with clearer instructions, look at Close or Nutshell.
 
 ### 6. Attio
 
-- **Best for:** Teams that sell different things to different people
-- **Pricing:** Free for three seats, then Plus is $40 a month with one seat
-- **What I like:** It checks for a match before it creates anything
+- **Best for:** Teams that sell different offers to different groups
+- **Pricing:** Free for three seats. Plus is $40 a month with one seat and $35 for each extra one, billed yearly
 
-Let's say you run a small studio, and you sell websites to dentists and booking apps to gyms. You really don't want a dentist to get the gym email.
+Attio is a flexible CRM built around lists you design yourself. That works well with Instantly if you run several campaigns at once.
 
-In Attio, you'd keep one list for each. Add someone to a list, and Instantly can put them into the campaign made for it. When they reply, Instantly can create the person, the company, and the deal, along with a note.
+Say your studio sells websites to dentists and booking apps to gyms. You'd keep a list for each group. Adding someone to a list can place them in the matching Instantly campaign, so each group only gets emails meant for them.
 
-It can check for an existing record first. So when two people from the same dental group answer, you'll have one company with two people, which is how it should be.
+When a person replies, Instantly can create the person, the company and the deal, along with a note. It can check for an existing record first. If two people from the same dental group answer, you'll have one company with both of them attached.
 
 Here are Attio's main features:
 
@@ -296,31 +285,30 @@ Here are Attio's main features:
 - **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
 - **Sequences:** automated outreach, from Pro
 
-Here are some things I like about Attio:
+**Pros**
 
-- A list for each offer, and a campaign for each list
-- A good duplicate check
-- It costs nothing for three people
+- **One list per campaign:** It's simple to keep separate offers and audiences apart.
+- **Avoids duplicate records:** The connection can look for a match before it adds someone.
+- **Free for three people:** The example team pays nothing for the CRM.
 
-Here are some cons:
+**Cons**
 
-- You'll need an afternoon to set it up the way you like
-- Its own sequences and call recording start on Pro
-- The price jumps from $0 when a fourth person joins
+- **Setup is up to you:** Allow an afternoon to design the lists and automations.
+- **Sales extras need Pro:** Attio's own sequences and call recording start at $100 a month with one seat.
+- **A fourth person ends the free plan:** Four people on Plus pay $145 a month, billed yearly.
 
-Overall, it's the best free option here for a team of three. You'll get the most out of it if someone enjoys building things. If that sentence made you tired, look at Nutshell.
+Attio is the best free CRM for a three-person team on Instantly, especially if someone enjoys setting up tools. If you'd like something that needs less design work, Nutshell is a good low-cost option.
 
 ### 7. folk
 
 - **Best for:** Small agencies that win work through relationships
-- **Pricing:** From $24 per user a month, or $48 for Premium, billed yearly
-- **What I like:** It's organized around people
+- **Pricing:** Standard is $24 per user a month and Premium is $48, billed yearly
 
-folk sorts your contacts into groups. So you might have one called "Restaurants, spring", and everyone you add to it can go into the matching Instantly campaign.
+folk is a light CRM that organizes contacts into groups. You might have a group called "Restaurants, spring", and everyone you add to it can enter the matching Instantly campaign.
 
-When somebody's marked interested, Instantly creates or updates the person in folk and opens a deal. It can log the reply too, and leave a task for whoever should answer.
+When someone is marked interested, Instantly creates or updates the person in folk and opens a deal. It can also log the reply and create a task for whoever should answer.
 
-The part I like is how light it feels. If you've tried a CRM before and quit after a week, this is a good one for a second chance.
+Deals are part of Premium. If you want replies to become deals, that's the plan to budget for.
 
 Here are folk's main features:
 
@@ -332,31 +320,30 @@ Here are folk's main features:
 - **Call recording:** from the mobile app, with a transcript and summary, on every plan
 - **Email sequences:** automated follow-ups, from Premium
 
-Here are some things I like about folk:
+**Pros**
 
-- Adding someone to a group can start a campaign
-- Replies get logged on the person
-- Contacts are unlimited on every plan
+- **Groups can start campaigns:** You choose who gets contacted by adding them to a list.
+- **Replies are saved to the person:** The conversation stays with the contact, along with a follow-up task.
+- **Easy to add new people:** The folkX extension saves contacts from LinkedIn and other sites.
 
-Here are some cons:
+**Cons**
 
-- Deals start on Premium, so plan for $48 a user
-- Standard only shows the last 30 interactions with a contact
-- Its pricing page doesn't mention a dialer that works through a list, so it isn't for teams that call all day
+- **Deals double the price:** You'll need Premium, at $48 a user.
+- **Short history on Standard:** It shows only the last 30 interactions with a contact.
+- **No list dialer mentioned:** The pricing page doesn't list one, so it isn't suited to teams that call all day.
 
-Overall, folk is a friendly home for a small agency's contacts. Three people pay $144 a month on Premium, which is more than some bigger CRMs, so make sure it's the feel you're after.
+folk is a good home for a small agency's contacts, particularly if you've found larger CRMs too heavy. Three people pay $144 a month on Premium, which is more than several fuller CRMs here. If price matters more, choose Attio or Nutshell.
 
 ### 8. Nutshell
 
-- **Best for:** A proper sales CRM on a small budget
+- **Best for:** A complete sales CRM on a small budget
 - **Pricing:** Starts at $13 per user a month, billed yearly
-- **What I like:** A reply can turn into a task for a real person
 
-For $39 a month, three people get a full CRM. That's less than one of you spends on lunch in a week, depending on the week.
+Nutshell is a sales CRM for small businesses with free live support on every plan. Its Instantly connection covers what most teams need.
 
-The Instantly connection covers what you need. A reply can create the person and a lead, get logged as an activity, and leave a task so somebody calls that day. And when a lead moves to another stage, that can start a new campaign.
+A reply can create the person and a lead, be logged as an activity, and add a task so someone follows up that day. When a lead moves to another stage, that can start a new campaign.
 
-One number to know is that Foundation, the cheapest plan, holds 100 open leads. That sounds tiny next to 5,000 emails, but three good replies a month would take nearly three years to fill it.
+Foundation, the lowest plan, holds 100 open leads. That's small compared with a list of 5,000, but only interested people should reach the CRM. At three good replies a month, it would take nearly three years to fill, even if you never closed one.
 
 Here are Nutshell's main features:
 
@@ -367,29 +354,28 @@ Here are Nutshell's main features:
 - **Email marketing:** an add-on, at $25 a month for 1,000 contacts
 - **Free help:** live support, onboarding, and moving your data over
 
-Here are some things I like about Nutshell:
+**Pros**
 
-- It's the cheapest paid CRM on this list
-- Replies come in with an activity and a task
-- You get free help from real people
+- **Lowest paid price here:** Three people pay $39 a month in total.
+- **Replies become tasks:** Each one can be given to a rep with an action attached.
+- **Free onboarding and migration:** Its team helps you move in at no extra cost.
 
-Here are some cons:
+**Cons**
 
-- 100 open leads on Foundation
-- Sales automation starts on Pro, at $42 a user
-- Email marketing costs extra
+- **Limit on open leads:** If you send every reply to Nutshell, 100 will fill quickly.
+- **Automation costs more:** It starts on Pro, at $42 a user.
+- **Lead assignment isn't on Foundation:** Sending leads to the right rep automatically needs Growth, at $25 a user.
 
-Overall, it's the one I'd suggest to a team that wants to spend as little as possible and still look organized. Keep the "not interested" crowd in Instantly and you'll be fine.
+Nutshell is a sensible pick for a team that wants a full CRM and a low bill. Keep uninterested contacts in Instantly, and Foundation should last. If you make a lot of calls, Close is worth the higher price.
 
 ### 9. Streak
 
-- **Best for:** People who answer everything from Gmail
+- **Best for:** People who follow up from Gmail
 - **Pricing:** Pro is $49 per user a month, billed yearly
-- **What I like:** Your pipeline sits next to your inbox
 
-Streak puts a pipeline inside Gmail. In Streak, a deal is called a box, which takes a day to get used to.
+Streak adds a sales pipeline inside Gmail. It calls each deal a "box", and the boxes sit next to your inbox.
 
-When someone replies in Instantly, it can create or update a box and add their message as a comment. Move the box to a new stage, and that can start a campaign. So you'd do your follow-up from Gmail, where you already spend the day.
+When someone replies in Instantly, it can create or update a box and add their message as a comment. Moving a box to a new stage can start a campaign. Your reps can do all their follow-up from Gmail, with the reply attached to the deal.
 
 Here are Streak's main features:
 
@@ -400,51 +386,51 @@ Here are Streak's main features:
 - **Mail merge:** 50 sends a day on the free plan, and more when you pay
 - **Contact enrichment:** fills in details about your contacts, on every paid plan
 
-Here are some things I like about Streak:
+**Pros**
 
-- There's no new app to open
-- The reply shows up on the deal as a comment
-- Contacts, pipelines, and records are unlimited on paid plans
+- **No separate app:** Reps manage deals where they already write emails.
+- **The reply is on the deal:** Anyone who opens the box can read what the person said.
+- **Unlimited records:** You won't reach a cap on contacts or pipelines on a paid plan.
 
-Here are some cons:
+**Cons**
 
-- It's for Gmail only
-- The free plan has Gmail tools but no pipelines
-- Its own automations start on Pro+, at $69
+- **Gmail only:** Teams on Outlook can't use it.
+- **No pipelines on Free:** The free version only includes email tools.
+- **Its own automations need Pro+:** They start at $69 a user, for the whole team.
 
-Overall, get Streak if Gmail is your office. Three people pay $147 a month, so I wouldn't choose it just to save money.
+Choose Streak if your team does nearly all its work in Gmail. Three people pay $147 a month on Pro, the highest total in this guide. If you're open to a CRM in its own tab, Attio offers a comparable connection for free.
 
 ## What does a CRM for Instantly cost for three people?
 
-Here's the monthly price for a team of three on the plan that makes sense for each one. Pipedrive isn't in the picture because I couldn't read its prices:
+This chart shows the monthly price for a team of three on the plan that best suits this setup. Pipedrive isn't included because its prices couldn't be read:
 
 ![Monthly price for three people: Attio $0, Nutshell $39, HubSpot $60, Close $105, Instantly CRM $107 with sending, Omniscient $117, folk $144, Streak $147](/assets/blog/best-crm-for-instantly/three-people.svg)
 
-Keep in mind that these don't all cover the same things. Instantly CRM's $107 includes the sending. Omniscient's $117 includes outreach and 2,250 verified contacts a month for the three of you. With the others, you'd still pay for Instantly on top, and that starts at $47 a month.
+These prices don't all cover the same things. Instantly CRM's $107 includes the sending. Omniscient's $117 includes outreach and 2,250 verified contacts a month across the three seats. With the others, you'd still pay for Instantly on top, from $47 a month.
 
-So a "free" CRM plus Instantly is really $47. Still a good deal, just a slightly less magical one.
+That means a free CRM with Instantly costs $47 a month in total, which is still the lowest combination here.
 
 ## How to connect your CRM to Instantly
 
 You can do this in an afternoon:
 
 ```steps
-1. Send over interested people only: Everyone else can stay in Instantly. Your CRM will be faster and a lot nicer to look at.
-2. Bring the reply along: Save what they wrote as a note, so whoever calls knows what to say first.
-3. Give it to one person: A task that belongs to "the team" belongs to nobody. Put a name on it.
+1. Send only interested people: Everyone else can stay in Instantly, which keeps your CRM small and easy to use.
+2. Include the reply: Save what they wrote as a note, so whoever calls knows how to begin.
+3. Assign it to one person: Tasks given to a whole team are easily missed, so choose an owner.
 4. Block your customers: When someone buys, add them to Instantly's blocklist the same day.
-5. Test it with a friend: Email them, have them say yes, and see what turns up in your CRM.
+5. Run a test: Email a colleague, have them reply with interest, and check what appears in your CRM.
 ```
 
-Number four is the one people forget. Picture your happiest customer getting a cold email that says "I noticed you might be struggling with..." from you. You can automate it, by the way. Zapier has ready-made recipes that add Zoho CRM contacts, Close leads, and Attio entries to the blocklist.
+The fourth step protects your existing relationships, because a cold email to a current customer makes it look as if you don't know them. You can automate it. Zapier has ready-made recipes that add Zoho CRM contacts, Close leads and Attio entries to the blocklist.
 
 ## Which CRM is best for Instantly?
 
-If you're on Hypergrowth, open the CRM you already have and give it two weeks. If you call people, get Close. If you've got old contacts in HubSpot, connect it and put them to work. For a small budget, Attio is free for three and Nutshell is $39.
+If you're on Hypergrowth, start with the CRM you already have and give it two weeks. Choose Close if you follow up by phone, and HubSpot if you have older contacts there. On a small budget, Attio is free for three people and Nutshell is $39 a month.
 
-And if you're starting to wonder whether 5,000 emails for three good conversations is the best way to spend a month, give [Omniscient](/) a try. You'd write to fewer people, and you'd know why each one is on the list.
+If you'd like to send fewer emails to people who are a closer match, try [Omniscient](/). It finds the people, writes to them and tracks the deals in one place.
 
-Greg will be back on the 14th, if you'd like to try him again.
+Whichever you choose, set up the "interested" trigger first and test it with a colleague. Once your next good reply is assigned and answered the same day, the CRM is doing its job. Good luck with your campaigns!
 
 Here are a few posts to read next:
 
@@ -456,8 +442,8 @@ Q: Does Instantly have a CRM?
 A: Yes. It's listed on the Hypergrowth outreach plan and covers replies, calls, texts and tasks with unlimited seats.
 Q: Does Instantly connect to HubSpot?
 A: Yes. It imports HubSpot contacts and lists into campaigns, and changes in HubSpot can start an Instantly automation.
-Q: Should every Instantly lead go into my CRM?
-A: I'd only send the people who show interest. A CRM full of cold contacts is hard to use, and some plans limit how many leads or contacts you can keep.
+Q: Should every Instantly lead go into your CRM?
+A: It's better to send only the people who show interest. A CRM full of cold contacts is hard to use, and some plans limit how many leads or contacts you can keep.
 Q: What is the best free CRM for Instantly?
 A: Attio, if there are three of you. It's free for three seats, and Instantly can create the person, the company and the deal from a reply.
 Q: Is Omniscient an Instantly alternative?

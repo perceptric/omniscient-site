@@ -112,7 +112,7 @@
     },
     {
       "id": "example",
-      "claim": "The free setup dispute, a team of five with two meetings a week each, a 38 minute gap, 200 calls in a folder, 4 minutes",
+      "claim": "The free setup question, a team of five with two meetings a week each, five calls recorded in a trial",
       "status": "example",
       "evidence": "the example team"
     },
@@ -211,6 +211,12 @@
       "claim": "Clarify has a power dialer: call from a record or a list, every call recorded and transcribed; calls from your own number are included, Clarify numbers and minutes are paid for in credits. The page doesn't name a plan",
       "status": "supported",
       "evidence": "https://www.clarify.ai/dialer (read December 30, 2026)"
+    },
+    {
+      "id": "zoho-professional",
+      "claim": "Zoho CRM Professional is $23 a user a month billed yearly ($35 monthly); 5 x $23 = $115",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md (read in a browser December 2026)"
     }
   ]
 }

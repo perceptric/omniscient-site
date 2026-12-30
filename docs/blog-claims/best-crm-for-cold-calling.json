@@ -106,7 +106,7 @@
     },
     {
       "id": "example",
-      "claim": "Three callers who sell warehouse shelving, 60 calls each, 180 numbers a day; 9:40, 14 calls, 38 minutes, the 47th call, the 30th voicemail, 20 packers, a warehouse with more than 50 people; a call to Dana, 20 seconds; 10 and 4:50; best 10 a day; 20, 30, 40 and 100 calls a day as a rough guide",
+      "claim": "Three callers who sell warehouse shelving, 60 calls each, 180 numbers a day; 20 packers, a warehouse with more than 50 people; a call to Dana, 20 seconds; 10 and 4:50; best 10 a day; 50 numbers in a trial; 20, 30, 40 and 100 calls a day as a rough guide",
       "status": "example",
       "evidence": "the example team and our own rough guide"
     },
@@ -205,6 +205,12 @@
       "claim": "Make calls from the CRM with a single click, with call logs and recordings; the pricing page lists phone on Growth and gives no call rates",
       "status": "supported",
       "evidence": "https://www.freshworks.com/crm/features/ and https://www.freshworks.com/crm/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "zoho-standard",
+      "claim": "Zoho CRM Standard is $14 a user a month billed yearly; 3 x $14 = $42",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md (read in a browser December 2026) and docs/blog-claims/best-whatsapp-crm.json"
     }
   ]
 }
