@@ -9,3 +9,4 @@
 .af-r input::-webkit-slider-thumb{appearance:none;width:22px;height:22px;margin-top:-9px;border-radius:50%;background:#fff}.af-r input::-moz-range-thumb{width:22px;height:22px;border:0;border-radius:50%;background:#fff}
 .af-n{margin-top:8px;font-size:14px}
 @media(min-width:761px){.af-g{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
+@media(max-width:600px){#how .fd-row .r{flex-direction:column;align-items:flex-end;gap:3px}}

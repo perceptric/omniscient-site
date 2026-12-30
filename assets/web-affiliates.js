@@ -8,7 +8,7 @@ function draw() {
   }
   const price = +plans.find((b) => b.ariaPressed === "true").dataset.p;
   const each = Math.round(price * $("af-s").value * 12 * 30) / 100;
-  $("af-e").textContent = usd(each) + " for each customer";
+  $("af-e").textContent = usd(each) + " per customer";
   $("af-t").textContent = "$" + Math.round(each * $("af-c").value).toLocaleString("en-US");
 }
 plans.forEach((b) => b.addEventListener("click", () => { plans.forEach((x) => x.setAttribute("aria-pressed", x === b)); draw(); }));
