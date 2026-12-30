@@ -312,26 +312,26 @@ If your company lives in Outlook, Teams, and Excel, Dynamics fits right in. You 
 
 Here are Microsoft Dynamics 365 Sales' main features:
 
-- **Copilot in Outlook:** create and edit records, sum up threads, and draft replies from your inbox
-- **Copilot in Teams:** the same help where your team already chats
-- **Copilot chat:** ask for customer updates, meeting prep, and news about your accounts
+- **Copilot in Outlook:** create and edit records, sum up threads, and draft replies from your inbox, from Enterprise
+- **Copilot in Teams:** the same help where your team already chats, from Enterprise
+- **Copilot chat:** ask for customer updates, meeting prep, and news about your accounts, from Enterprise
 - **Accounts and contacts:** with everything from the first lead to the order
 - **Marketing lists and campaigns:** reach a whole group of people at once
 - **Sales accelerator:** tells reps what to do next, with 1,500 records a month on Enterprise
 - **Lead and deal scoring:** 1,500 records a month on Enterprise, and no limit on Premium
 - **Conversation intelligence:** insights from your sales calls, limited on Enterprise
 - **Who knows whom:** shows which coworker can introduce you, from Enterprise
-- **Custom apps:** built with Power Apps, if you have someone technical
+- **Custom apps:** built with Power Apps, from Enterprise, if you have someone technical
 
 Here are some things I like about Dynamics 365:
 
 - One vendor, one login, and one set of security rules
-- Copilot helps you prep for meetings and catch up on accounts
+- On Enterprise, Copilot helps you prep for meetings and catch up on accounts
 - You can build your own apps on top of it
 
 Here are some cons:
 
-- Copilot and the ready-made agents are listed from Enterprise, at $105
+- Copilot starts on Enterprise, at $105
 - Premium, with unlimited scoring, is $150
 - Like Salesforce, someone has to own the setup
 

@@ -51,7 +51,7 @@ Here are the best CRMs for Outlook and Microsoft 365:
 Tool | Domain | Works inside Outlook? | Own Exchange server? | Starting price
 Omniscient | tryomniscient.com | No, its own window | Ask first | [$39/seat/month](/pricing/)
 HubSpot | hubspot.com | Yes, add-in | Yes | [$0 for 2 users](https://www.hubspot.com/products/sales)
-Dynamics 365 Sales | microsoft.com | Yes, with Copilot | Ask first | [$65/user/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
+Dynamics 365 Sales | microsoft.com | Yes, with Copilot from Enterprise | Ask first | [$65/user/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
 Pipedrive | pipedrive.com | Yes, add-in | Yes | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Salesflare | salesflare.com | Yes, sidebar | Ask first | [$29/user/month](https://salesflare.com/pricing)
 Nimble | nimble.com | Yes, add-in | Ask first | [$29.90/user/month](https://www.nimble.com/pricing/)
@@ -161,25 +161,25 @@ Overall, if your IT setup is a bit complicated, start here. Six people [pay $120
 ### 3. Dynamics 365 Sales
 
 - **Best for:** Bigger companies that use Microsoft for everything
-- **Pricing:** Professional is $65 per user a month, Enterprise is $105
+- **Pricing:** Professional is $65 per user a month. Enterprise, which adds Copilot, is $105
 - **What I like:** Copilot works right inside your email
 
-This is Microsoft's own CRM, so nothing else gets this close to Outlook. Copilot can open, create, and edit records from inside an email. It can also sum up a long thread and draft a reply. It works in Teams too.
+This is Microsoft's own CRM, so nothing else gets this close to Outlook. On the Enterprise plan, Copilot, which is Microsoft's AI assistant, can open, create, and edit records from inside an email. It can also sum up a long thread and draft a reply. It works in Teams too.
 
 But it's built for companies with an IT team. If that's not you, you'll probably spend your first month in the settings.
 
 Here are Dynamics 365's main features:
 
-- **Copilot in Outlook:** create and edit records, sum up threads, and draft replies from your inbox
-- **Copilot in Teams:** the same help where your team already chats
-- **Copilot chat:** ask for customer updates, meeting prep, and news about your accounts
+- **Copilot in Outlook:** create and edit records, sum up threads, and draft replies from your inbox, from Enterprise
+- **Copilot in Teams:** the same help where your team already chats, from Enterprise
+- **Copilot chat:** ask for customer updates, meeting prep, and news about your accounts, from Enterprise
 - **Accounts and contacts:** with everything from the first lead to the order
 - **Marketing lists and campaigns:** reach a whole group of people at once
 - **Sales accelerator:** tells reps what to do next, with 1,500 records a month on Enterprise
 - **Lead and deal scoring:** 1,500 records a month on Enterprise, and no limit on Premium
 - **Conversation intelligence:** insights from your sales calls, limited on Enterprise
 - **Who knows whom:** shows which coworker can introduce you, from Enterprise
-- **Custom apps:** built with Power Apps, if you have someone technical
+- **Custom apps:** built with Power Apps, from Enterprise, if you have someone technical
 
 Here are some things I like about Dynamics 365:
 
@@ -190,10 +190,10 @@ Here are some things I like about Dynamics 365:
 Here are some cons:
 
 - Setup is a big project
-- Some Copilot features depend on your plan
+- Copilot isn't on the $65 plan
 - It's one of the more expensive options
 
-Overall, it's great for large Microsoft companies and overkill for a team of six. That'd be [$390 a month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing) on Professional.
+Overall, it's great for large Microsoft companies and overkill for a team of six. That'd be [$390 a month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing) on Professional, and more if you want Copilot.
 
 ### 4. Pipedrive
 

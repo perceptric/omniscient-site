@@ -135,16 +135,16 @@ It's also a proper project. For 12 salespeople, you'd want someone who knows the
 
 Here are the main features of Dynamics 365 Sales:
 
-- **Copilot in Teams:** the same help where your team already chats
-- **Copilot in Outlook:** create and edit records, sum up threads, and draft replies from your inbox
-- **Copilot chat:** ask for customer updates, meeting prep, and news about your accounts
+- **Copilot in Teams:** the same help where your team already chats, from Enterprise
+- **Copilot in Outlook:** create and edit records, sum up threads, and draft replies from your inbox, from Enterprise
+- **Copilot chat:** ask for customer updates, meeting prep, and news about your accounts, from Enterprise
 - **Conversation intelligence:** insights from your sales calls, limited on Enterprise
 - **Accounts and contacts:** with everything from the first lead to the order
 - **Marketing lists and campaigns:** reach a whole group of people at once
 - **Sales accelerator:** tells reps what to do next, with 1,500 records a month on Enterprise
 - **Lead and deal scoring:** 1,500 records a month on Enterprise, and no limit on Premium
 - **Who knows whom:** shows which coworker can introduce you, from Enterprise
-- **Custom apps:** built with Power Apps, if you have someone technical
+- **Custom apps:** built with Power Apps, from Enterprise, if you have someone technical
 
 Here are some things I like about Dynamics 365 Sales:
 

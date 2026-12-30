@@ -75,9 +75,9 @@ monday CRM | monday.com | Basic | Who's working where | [$36/month](https://mond
 
 Let's go back to the finance director. [Omniscient](/) checks for job changes every two weeks. So when someone you've saved starts somewhere new, or one of your companies starts hiring, you hear about it. Then you can call her while she's still working out who she needs.
 
-Here's how that might look in the morning:
+It also sends you a short email each morning, so you know what's on today and who's waiting for an answer:
 
-![A morning digest in Omniscient listing people to contact today and why](/assets/blog/product/morning-digest.webp "Who moved, who's hiring, who's gone quiet")
+![A morning digest email from Omniscient: two meetings today, three emails to answer and two deals that need attention](/assets/blog/product/morning-digest.webp "Your day in one email")
 
 It'll find new clients for you too. You describe the companies you like working with, and you get a list of people there with verified work emails. Then you can email them from your own mailbox.
 

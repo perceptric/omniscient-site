@@ -386,7 +386,8 @@ Here are Apollo's main features:
 - **Deal pipelines:** track deals next to your outreach
 - **CRM connections:** works with Salesforce and HubSpot
 - **Outlook and other email providers:** on paid plans
-- **AI features and call recording:** on Professional
+- **Call recording:** on every plan, with more minutes from Professional
+- **AI notes on your calls:** from Professional
 
 Here are some things I like about Apollo:
 
@@ -398,7 +399,7 @@ Here are some cons:
 
 - Everyone has to be on the same plan
 - Credits expire each month, even the extra ones you bought
-- You need Professional for call recording and the AI features
+- You need Professional for AI notes on your calls
 
 Overall, it's really good at the start of a sale. For what happens after the first meeting, I'd want something else.
 

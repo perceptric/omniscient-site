@@ -305,7 +305,7 @@ Here are Microsoft Dynamics 365 Sales's main features:
 - **Who knows whom:** shows which coworker can introduce you, from Enterprise
 - **Accounts and contacts:** with everything from the first lead to the order
 - **Marketing lists and campaigns:** reach a whole group of people at once
-- **Custom apps:** built with Power Apps, if you have someone technical
+- **Custom apps:** built with Power Apps, from Enterprise, if you have someone technical
 
 Here are some things I like about Dynamics 365:
 
@@ -315,7 +315,7 @@ Here are some things I like about Dynamics 365:
 
 Here are some cons:
 
-- The $65 plan doesn't have Copilot or the agents
+- The $65 plan doesn't have Copilot
 - The agents use Copilot Credits on every plan except Premium
 - You'll want IT people to set it up
 

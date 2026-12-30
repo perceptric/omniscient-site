@@ -217,22 +217,22 @@ Overall, it makes sense when you've got several teams, several funds, and an adm
 
 Plenty of investment firms spend the whole day in Outlook, Teams, and Excel. If that's yours, and IT already trusts Microsoft, Dynamics will be an easier conversation than anything else here.
 
-Copilot, Microsoft's AI assistant, works inside Outlook. It can sum up a long email thread, draft your reply, and update the record. So after a call with an endowment, you could deal with the notes and the follow-up in the same window.
+On Enterprise, Copilot, which is Microsoft's AI assistant, works inside Outlook. It can sum up a long email thread, draft your reply, and update the record. So after a call with an endowment, you could deal with the notes and the follow-up in the same window.
 
 There's a feature called "Who knows whom" that I think is great for fundraising. It shows you which coworker can introduce you to someone. It starts on Enterprise, so for 11 people that would be $1,155 a month.
 
 Here are Dynamics 365's main features:
 
-- **Copilot in Outlook:** create and edit records, sum up threads, and draft replies from your inbox
+- **Copilot in Outlook:** create and edit records, sum up threads, and draft replies from your inbox, from Enterprise
 - **Who knows whom:** shows which coworker can introduce you, from Enterprise
-- **Copilot in Teams:** the same help where your team already chats
-- **Copilot chat:** ask for customer updates, meeting prep, and news about your accounts
+- **Copilot in Teams:** the same help where your team already chats, from Enterprise
+- **Copilot chat:** ask for customer updates, meeting prep, and news about your accounts, from Enterprise
 - **Accounts and contacts:** with everything from the first lead to the order
 - **Marketing lists and campaigns:** reach a whole group of people at once
 - **Sales accelerator:** tells reps what to do next, with 1,500 records a month on Enterprise
 - **Lead and deal scoring:** 1,500 records a month on Enterprise, and no limit on Premium
 - **Conversation intelligence:** insights from your sales calls, limited on Enterprise
-- **Custom apps:** built with Power Apps, if you have someone technical
+- **Custom apps:** built with Power Apps, from Enterprise, if you have someone technical
 
 Here are some things I like about Dynamics 365:
 

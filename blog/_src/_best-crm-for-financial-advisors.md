@@ -261,21 +261,21 @@ Overall, you get a lot for the money. I couldn't load the US prices for the paid
 - **Pricing:** Professional is $65 per user a month, paid yearly
 - **What I like:** Your team can stay in Outlook
 
-If your firm uses Outlook, Teams, and Excel all day and someone looks after your IT, Dynamics is worth a call. You can create and edit client records from Outlook, and Copilot, which is Microsoft's AI, can draft replies for you there. Microsoft lists Copilot with the Enterprise plan, at $105 per user a month, so ask what you'd get on Professional.
+If your firm uses Outlook, Teams, and Excel all day and someone looks after your IT, Dynamics is worth a call. You can create and edit client records from Outlook, and Copilot, which is Microsoft's AI, can draft replies for you there. Microsoft lists Copilot with the Enterprise plan, at $105 per user a month, and it isn't on Professional.
 
 Households and approvals are something a Microsoft partner would build for you. So ask for a quote on the setup as well as the license.
 
 Here are Dynamics 365's main features:
 
-- **Copilot in Outlook:** create and edit records, sum up threads, and draft replies from your inbox
-- **Copilot in Teams:** the same help where your team already chats
+- **Copilot in Outlook:** create and edit records, sum up threads, and draft replies from your inbox, from Enterprise
+- **Copilot in Teams:** the same help where your team already chats, from Enterprise
 - **Accounts and contacts:** with everything from the first lead to the order
 - **Who knows whom:** shows which coworker can introduce you, from Enterprise
-- **Copilot chat:** ask for customer updates, meeting prep, and news about your accounts
+- **Copilot chat:** ask for customer updates, meeting prep, and news about your accounts, from Enterprise
 - **Marketing lists and campaigns:** reach a whole group of people at once
 - **Lead and deal scoring:** 1,500 records a month on Enterprise, and no limit on Premium
 - **Conversation intelligence:** insights from your sales calls, limited on Enterprise
-- **Custom apps:** built with Power Apps, if you have someone technical
+- **Custom apps:** built with Power Apps, from Enterprise, if you have someone technical
 
 Here are some things I like about Dynamics 365:
 
