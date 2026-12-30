@@ -297,7 +297,7 @@ Here are Apollo's main features:
 - **Dialer:** calls are logged for you
 - **Chrome extension:** look up people as you browse
 - **CRM sync:** with Salesforce and HubSpot
-- **Call recording:** listed under Professional
+- **Call recording:** the included minutes depend on your plan, and Apollo suggests Professional for teams that need it
 
 **Pros**
 

@@ -95,11 +95,11 @@ Where do most of your deals start?
 
 Omniscient is an agentic CRM that covers the sale from the first lead to the renewal. You describe your buyer and get a list of people with verified work emails, and a workflow writes to them from your mailbox until they reply.
 
-Its strongest point for SaaS is the shared history. The person who renews an account often isn't the one who sold it. If a customer says "we were promised a lower price", you can open their record and read the exact words, with the date:
+Its strongest point for SaaS is the shared history. The person who renews an account often isn't the one who sold it. If a customer says "we were promised a lower price", on Pro you can ask Otto, the built-in agent, and read the exact words and when they were written. The customer's record shows them too:
 
 ![The Lumen Health record in Omniscient with Otto's brief at the top and three facts ringed, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "A customer record with the words behind each fact")
 
-On Pro, Otto, the built-in agent, also prepares a brief before each call. It lists who's coming, what's still open and what to ask:
+Otto also prepares a brief before each call, on the same plan. It lists who's coming, what's still open and what to ask:
 
 ![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A prep brief for a customer who wants more seats")
 
@@ -132,7 +132,7 @@ Here are Omniscient's main features:
 **Pros**
 
 - **One tool from lead to renewal:** New buyers, open deals and existing customers share the same records.
-- **Promises are easy to check:** The customer's own words are kept with each fact.
+- **Promises are easy to check:** On Pro, each fact comes with the customer's own words.
 - **Contacts included:** The first plan comes with 750 verified contacts a month per seat.
 - **Open to your product data:** Custom fields and the API are on every plan.
 

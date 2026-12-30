@@ -115,7 +115,7 @@ What do you need next?
 ### 1. Omniscient
 
 - **Best for:** B2B teams that need to meet new buyers as well as track deals
-- **Pricing:** Starts at $39 per seat a month, billed yearly. Multichannel is $79 and Pro is $139
+- **Pricing:** Starts at [$39 per seat a month](/pricing/), billed yearly. Multichannel is $79 and Pro is $139
 
 [Omniscient](/) is an agentic CRM, which means it has an AI agent, called Otto, that carries out sales tasks for you. It keeps your contacts and conversations together as folk does, and it can also find people you haven't met.
 

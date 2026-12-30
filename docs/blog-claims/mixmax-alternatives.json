@@ -139,6 +139,12 @@
       "claim": "Email, call and networking steps, AI Assistant, dialer with logging, Chrome extension, Salesforce and HubSpot sync; Free connects Gmail only; call recording under Professional",
       "status": "supported",
       "evidence": "https://www.apollo.io/product/sales-engagement and https://www.apollo.io/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "apollo-call-recording",
+      "claim": "Apollo: included call recording minutes depend on the plan, and Apollo suggests Professional for teams that need it",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing and its help center (read December 30, 2026)"
     }
   ]
 }

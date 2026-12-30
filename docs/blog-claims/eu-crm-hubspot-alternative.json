@@ -199,6 +199,18 @@
       "claim": "$49 - $29 = $20 more a user on Salesflare Pro",
       "status": "math",
       "evidence": "Arithmetic"
+    },
+    {
+      "id": "folk-sync-accounts",
+      "claim": "folk: each person can sync 1 account on Standard and 5 on Premium, and WhatsApp counts as one",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "twenty-self-host-permissions",
+      "claim": "Twenty: detailed permissions need Organization at $19, even when self-hosted",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing"
     }
   ]
 }

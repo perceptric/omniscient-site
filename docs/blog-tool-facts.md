@@ -560,7 +560,7 @@ Limits:
 - Dropping seats or plans mid-cycle gives no refund for unused time. Why it matters: Add seats when people start, because removing one early does not return money.
 - On the Free plan you can only connect Gmail accounts for sending. Why it matters: A team on Microsoft email needs a paid plan to send campaigns.
 - For more advanced or custom integrations, API access is on Custom plans. Why it matters: A team that wants to build its own connection has to talk to sales.
-- Apollo lists AI features, call recording and advanced CRM integrations under Professional. Why it matters: Reps who want recorded calls should price Professional, not Basic.
+- Apollo suggests Professional for teams that need AI features, call recording and advanced CRM integrations; its help center says recording minutes depend on the plan. Why it matters: ask how many minutes a plan includes before you rely on recorded calls.
 
 Strengths:
 - Apollo has a contact database built in.

@@ -163,6 +163,12 @@
       "claim": "Growth $99 yearly; Call Assistant $50 a month plus $0.02 a minute; Predictive Dialer on Scale; 14-day trial; first payment back within 30 days",
       "status": "supported",
       "evidence": "https://www.close.com/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "apollo-call-recording",
+      "claim": "Apollo: included call recording minutes depend on the plan, and Apollo suggests Professional for teams that need it",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing and its help center (read December 30, 2026)"
     }
   ]
 }

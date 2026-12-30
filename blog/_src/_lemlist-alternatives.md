@@ -215,7 +215,7 @@ Here are Apollo's main features:
 - **Call steps and dialer:** calls can be part of a sequence
 - **AI Assistant:** builds sequence steps and drafts emails
 - **LinkedIn tasks:** a reminder to send a connection request yourself
-- **Call recording and AI notes:** listed under Professional
+- **Call recording:** the included minutes depend on your plan, and Apollo suggests Professional for teams that need it
 - **CRM sync:** with Salesforce and HubSpot
 
 **Pros**
