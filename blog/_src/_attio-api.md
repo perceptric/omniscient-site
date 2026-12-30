@@ -170,7 +170,7 @@ Attio's is among the best to work with, and if "we'll model it our way" is your 
 
 We make [Omniscient](/), so weigh this accordingly. Our [API](/developers/) covers less: companies, people, deals, notes and your own record types, with the same four calls for each, plus webhooks. You won't find SQL or an app SDK. What you may find is that you need to build less, because the CRM already files emails and meetings, finds leads and suggests the updates. If your list of six things above was mostly "stop people typing", try that first and code second.
 
-![Companies, people and custom records in the Omniscient data model](/assets/blog/product/data-model.webp "The same record types you see here are the ones the API reads and writes")
+![The Companies object in Omniscient with a list of its fields and their types](/assets/blog/product/data-model.webp "The same record types you see here are the ones the API reads and writes")
 
 If your script only adds new people, you may not need one. Omniscient's Chrome extension saves them from LinkedIn and fills in the company and work email.
 

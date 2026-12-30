@@ -178,7 +178,7 @@ If you'd like some help with that, we make a CRM called [Omniscient](/product/pr
 
 Pro also goes through your calls and emails and suggests updates to the deal, like a new date or a next step. Each one comes with the words behind it, so you can see what they really said.
 
-![Suggested updates to a deal in Omniscient, each with the customer's words behind it and buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, ready to add to the deal")
+![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, ready to add to the deal")
 
 A notebook will do the job too, as long as you open it again on Friday.
 

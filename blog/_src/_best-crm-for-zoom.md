@@ -72,9 +72,9 @@ You get a summary, the action items, and a few quotes from the customer, all sav
 
 ![Call notes in Omniscient with a summary, action items with owners and quotes from the customer](/assets/blog/product/call-notes.webp "Saved on the deal, with nobody typing")
 
-It also looks for things that changed. Say a clinic owner tells you "we'd need it live by March". Otto suggests that date for the deal and shows you the sentence it came from:
+It also looks for things that changed. Say a clinic owner tells you "we'd need it live by March". Otto suggests that date for the deal and shows you the sentence it came from. The suggestions sit right on the deal:
 
-![Changes Otto suggests to a deal after a call, each with the old value, the new value and the customer's words](/assets/blog/product/suggested-updates.webp "The new date, and the sentence it came from")
+![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
 Your follow-up email gets drafted too. With 25 demos a week, that's 25 emails you don't have to start from a blank page.
 

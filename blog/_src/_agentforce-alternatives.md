@@ -147,7 +147,7 @@ Most agents above answer. [Omniscient](/) is our CRM, and its agents go looking.
 
 On Pro, it then does the work that sellers put off. It reads the email and the call notes, keeps the deal up to date, and shows the sentence each fact came from. If a buyer said "after Easter", that's on the deal, with the quote.
 
-![An agent in Omniscient suggesting updates to a deal, each with the sentence it came from](/assets/blog/product/suggested-updates.webp "What changed on the call, and who said it")
+![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
 We've tried to make the price dull: agents are part of the seat, and there's no fee per action.
 

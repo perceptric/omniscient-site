@@ -439,7 +439,7 @@ That's what we built [Omniscient](/) for. It's $39 a seat a month on yearly bill
 
 On Pro, at $139, it also goes through your calls and suggests updates to your deals, like this:
 
-![Suggested updates in Omniscient, each with the current value, the new value and the customer's words behind it, ready to accept or dismiss](/assets/blog/product/suggested-updates.webp "What changed on the call, and who said it")
+![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
 If you have 30 customers and plenty of work, stay on a free plan. You really don't need us yet. But if you need more business customers, try it for 14 days without a card.
 

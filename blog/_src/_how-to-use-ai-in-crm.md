@@ -82,7 +82,7 @@ The last bit is worth keeping in every prompt you ever write.
 
 Then you accept or reject. This is how a CRM stays correct without anyone's Friday afternoon being ruined.
 
-![Suggested updates on a deal in Omniscient, each with the current value, the new value and buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "What changed on the call, and who said it")
+![Suggested updates on a deal in Omniscient, each with the current value, the new value and buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
 **Check:** the close date. When a customer says "ideally by summer", AI hears June 1.
 

@@ -240,7 +240,7 @@ You also get a Chrome extension on every plan. It puts your past emails and meet
 
 On Pro, Otto (the built-in AI agent) looks for things like a new budget or a new date in your call notes and emails. He suggests the change and shows you what the buyer said.
 
-![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "The new date comes with the customer's own words")
+![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
 I prefer it this way. A forecast is only useful if you trust the numbers in it.
 

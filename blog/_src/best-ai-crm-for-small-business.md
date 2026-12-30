@@ -561,7 +561,7 @@ After two weeks, count how many follow-ups went out compared to before. That's t
 
 One tip. Let the AI write drafts and remind you of things, but keep prices, promises, and complaints for yourself. And pick a CRM that asks before it changes something. In Omniscient, it looks like this:
 
-![Suggested updates to a deal in Omniscient, each with the customer's words behind it and buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "The new date comes with the customer's own words")
+![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
 ## Which should you pick?
 

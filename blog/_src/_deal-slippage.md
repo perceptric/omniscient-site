@@ -179,7 +179,7 @@ Any CRM stores a close date. What you want is one that notices when it's in trou
 
 Omniscient is ours, so weigh that as you like. The idea behind it is that slips are usually announced. Somebody says "it might be after the holidays" 25 minutes into a call, the rep is thinking about something else, and the date in the CRM stays put. Omniscient picks up the sentence and offers you the change. You can also ask it things like "which deals closing this month haven't replied in two weeks?"
 
-![A deal in Omniscient with a suggested new close date and next step, each waiting to be accepted or dismissed](/assets/blog/product/suggested-updates.webp "The new date comes with the customer's own words")
+![A deal in Omniscient with a suggested new close date and next step, each waiting to be accepted or dismissed](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
 We don't list a ready-made slippage report like HubSpot's, so if a monthly chart of push rate per rep is what you're after, HubSpot is the more direct route. And a spreadsheet with a snapshot tab on the first of the month will give you the rate for free.
 

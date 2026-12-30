@@ -36,7 +36,7 @@ A good one does three things. It remembers, so you don't ask a customer the same
 
 What's changed lately is who does the typing. It used to be you. Now, some CRMs read the email or the call and suggest the update for you. Here's what that looks like in Omniscient:
 
-![Suggested updates in Omniscient, each with the current value, the new value and the customer's words behind it, ready to accept or dismiss](/assets/blog/product/suggested-updates.webp "Each update comes with the customer's own words")
+![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
 ## How to choose a CRM
 

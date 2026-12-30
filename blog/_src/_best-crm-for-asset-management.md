@@ -124,7 +124,7 @@ On Pro, you can also ask Otto, our AI agent, "What did we tell them about fees?"
 
 It doesn't know what a mandate is when you sign up. You'd add your own tables for funds, mandates, and commitments, and link them to each allocator. That's part of the [data model](/product/data-model/), and it's on every plan.
 
-![The data model in Omniscient with custom objects and the links between them](/assets/blog/product/data-model.webp "Funds, mandates and allocators can each have their own table")
+![The Companies object in Omniscient with a list of its fields and their types](/assets/blog/product/data-model.webp "You choose the fields, such as fund size or mandate")
 
 The Chrome extension is nice for conference prep. When you're on someone's LinkedIn profile, you can see your past emails and meetings with them in the side panel.
 

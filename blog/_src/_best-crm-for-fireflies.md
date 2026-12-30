@@ -65,7 +65,7 @@ Let's say you sell booking software to climbing gyms. Ilse runs three of them, a
 
 In most CRMs, that sentence arrives as part of a long note. In [Omniscient](/), Otto, our AI agent, reads the call and suggests the changes: a March close date, a smaller amount, and a next step. Each one has Ilse's words beside it.
 
-![Suggested updates to a deal in Omniscient, each with the customer's words behind it and buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "Each suggestion comes with the words behind it")
+![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
 You can keep using Fireflies with it. Or let Omniscient write the notes itself from Zoom, Google Meet, and Teams, with nobody extra sitting in the lobby.
 

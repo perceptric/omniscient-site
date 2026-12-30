@@ -217,7 +217,7 @@ Then there's the other half. Databases can tell you Mike's title. They can't tel
 
 That's enrichment too. We'd say it's the better kind.
 
-![Records kept up to date in Omniscient](/assets/blog/product/suggested-updates.webp "The new date comes with the customer's own words")
+![Records kept up to date in Omniscient](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
 You can see it working in the Chrome extension. Save someone from LinkedIn, and their title, company, and work email get filled in.
 
