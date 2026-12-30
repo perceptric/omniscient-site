@@ -34,7 +34,7 @@
     },
     {
       "id": "fireflies",
-      "claim": "Free: unlimited transcription, limited AI summaries, 400 minutes of storage a team, 100+ languages, Zoom, Google Meet and Teams; Pro $10 a seat billed yearly or $18 monthly, unlimited AI summaries, 8,000 minutes a seat; AskFred; five Pro seats $50",
+      "claim": "Free: unlimited transcription, limited AI summaries, 400 minutes of storage a team, 100+ languages, Zoom, Google Meet and Teams; Pro $10 a seat billed yearly or $18 monthly, unlimited AI summaries, 8,000 minutes a seat; AskFred; five Pro seats $50; the free card says 'Unlimited transcription*' while the comparison table lists Free transcripts as Limited",
       "status": "supported",
       "evidence": "https://fireflies.ai/pricing (read December 30, 2026)"
     },
@@ -64,9 +64,9 @@
     },
     {
       "id": "hubspot-price",
-      "claim": "HubSpot free for up to 2 users, Starter from $20 a seat a month, Professional $90 to $100 plus $1,500 one-time onboarding; sequences from Professional",
+      "claim": "HubSpot free for up to 2 users; Starter from $20 a seat a month, with lower prices for new customers; Professional $90 to $100 plus $1,500 one-time onboarding; sequences from Professional",
       "status": "supported",
-      "evidence": "docs/blog-tool-facts.md (https://www.hubspot.com/pricing/sales, read November 20 to 23, 2026)"
+      "evidence": "docs/blog-prices.md (https://www.hubspot.com/pricing/sales, re-read December 30, 2026)"
     }
   ]
 }

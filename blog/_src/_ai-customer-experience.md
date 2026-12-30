@@ -46,7 +46,7 @@ Renewal | [= Behind] | A brief before the call: three repairs, one late, and a q
 
 Only the flat tire puts a customer in direct contact with AI. It's a good choice for automation because the question is common and the answer is clear.
 
-Month seven is where AI can prevent a loss. When the person who chose you leaves, there's often no complaint to warn you. A colleague with 140 accounts can easily miss 60 days of silence, while software can check for it every day.
+Month seven is where AI can prevent a loss. When the person who chose you leaves, there's often no complaint to warn you. With 140 customers to look after, a small team can easily miss 60 days of silence, while software can check for it every day.
 
 The renewal shows the value of a good record. Ines can say, "You asked about cargo bikes in March, and we offer them now." It's a small detail that tells the customer you listened, and it opens a conversation about growing the account.
 
@@ -60,7 +60,7 @@ These problems are common, and each one can be prevented:
 - **A handover without the history:** The customer explains everything to the bot, then has to start again with a person. Pass the conversation along with the request.
 - **A survey sent too early:** The customer is asked for feedback while the tire is still flat. Wait until the problem is solved.
 
-The first one does the most harm, because it leaves people without help. If you're concerned that too many customers would ask for a person, look at which questions send them there. They show you what the bot still can't answer.
+The first one is often the most harmful, because it leaves people without help. If you're concerned that too many customers would ask for a person, look at which questions send them there. They show you what the bot still can't answer.
 
 ## How to start: a first month
 
@@ -93,7 +93,7 @@ These three numbers, read together, give you a fuller picture. The results are f
 | Had to repeat themselves | In a sample of 50, how many explained it twice? | 14 | 5 |
 | Stayed | Of the customers up for renewal, how many renewed? | 31 of 38 | 34 of 38 |
 
-Renewals take the longest to change and matter most to the business. Here, three more companies stayed. At roughly 20 bikes each, that's 60 bikes still on lease.
+Renewals usually take the longest to change, and they show whether the better experience is paying off. Here, three more companies stayed. At roughly 20 bikes each, that's 60 bikes still on lease.
 
 Reply time isn't in the table because it nearly always improves with AI. It's worth tracking, but a fast reply doesn't tell you whether the problem was solved.
 
@@ -123,7 +123,7 @@ Omniscient isn't a help desk, and it doesn't put a chatbot on your website. The 
 
 AI improves the customer experience when it helps people get an answer sooner and saves them from explaining things twice. Start behind the scenes, where your own team can check the results, and automate one simple question once your records are in order.
 
-Your first step can be this week: read 50 conversations and count how many customers had to repeat themselves. If you'd like to see how a shared customer record works, start with [what an AI CRM is](/blog/what-is-an-ai-crm/). Your customers will notice the difference, even if they never see the software.
+Your first step can be this week: read 50 conversations and count how many customers had to repeat themselves. If you'd like to see how a shared customer record works, start with [what an AI CRM is](/blog/what-is-an-ai-crm/). Fewer repeated explanations is a benefit your customers can feel straight away.
 
 ```faq
 Q: What is AI customer experience?

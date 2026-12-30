@@ -150,7 +150,9 @@ Before you spend a credit, check for a free way in. If the candidate is connecte
 
 ## Update your own profile and Page
 
-Candidates often look at your profile before they answer, so make sure it tells them who you hire and how you work. A headline such as "Talent Acquisition Partner" says little. Compare it with this one: "I hire vets and nurses for nine clinics around Bristol. I'll tell you the pay in the first message."
+Candidates often look at your profile before they answer, so make sure it tells them who you hire and how you work. A headline such as "Talent Acquisition Partner" says little. Something like this is more useful:
+
+> I hire vets and nurses for nine clinics around Bristol. I'll tell you the pay in the first message.
 
 Your company Page matters as well. Show what a working day looks like, with photos of the clinic, an example of the rota, or an introduction to the team. Someone who has followed your Page for a while already knows you when a job comes up, and Recruiter can show you people who've shown an interest in your company.
 

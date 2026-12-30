@@ -90,7 +90,7 @@ Here, Otto, the agent in Omniscient, suggests doubling the size of a deal. The b
 kind: quote
 # Did the buyer mean it?
 who: Buyer | Demo call
-say: This would save my team a lot of time. ==Let's do both teams==, and I'll check the budget with finance.
+say: This would save my team a lot of time. ==Let's do both teams==, once finance has checked the budget.
 set: Amount | $18,000 | $36,000
 set: Next step | - | Ask about budget for both teams
 ```
@@ -359,7 +359,7 @@ Lightfield fits a team that spends most of its time on outreach and has the budg
 - **Best for:** Companies whose website and marketing already run on HubSpot
 - **Pricing:** Free for 2 users, then [from $20 per seat a month](https://www.hubspot.com/pricing/sales). Professional is $90 to $100, depending on how you pay
 
-HubSpot keeps marketing, sales and service on one platform, and its agents can use all of that data. When someone fills in your demo form, the form is on their contact record, and the Prospecting Agent can write a first email that takes it into account.
+HubSpot keeps marketing, sales and service on one platform, and its agents can use all of that data. When someone fills in your demo form, the form is on their contact record, and the Prospecting Agent can draft the first email for a rep.
 
 A rep reviews the email before it goes out and can regenerate it if it misses the point:
 

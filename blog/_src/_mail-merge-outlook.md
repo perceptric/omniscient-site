@@ -29,8 +29,6 @@ If you aren't sure, look at the top right corner of the window. New Outlook has 
 
 If you don't see the toggle, classic Outlook may not be installed, or your IT team may decide which version you use. Check with them first, since the steps below depend on it.
 
-This chart shows which method suits your message:
-
 ```graphic
 kind: rows
 # Which method suits your email?
@@ -179,7 +177,7 @@ A CRM makes sense once you're doing this every month and you'd like to track the
 
 It's built for sales follow-ups, so it isn't the right tool for a monthly newsletter. [HubSpot](/blog/hubspot-crm-review/) is a better place to look for that.
 
-![The People list in Omniscient, with each contact's email address, job title and company in columns](/assets/blog/product/people-list.webp "The People list in Omniscient, where contact details are kept for each email")
+![The People list in Omniscient, with each contact's email address, job title and company in columns](/assets/blog/product/people-list.webp "The People list in Omniscient, with the contact details an email can use")
 
 For a single invitation to 140 fitters, Word does the job, and there's nothing more to buy.
 

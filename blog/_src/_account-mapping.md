@@ -11,7 +11,7 @@ summary: "How to draw the people inside a big account on one page, find the gaps
 
 # What Is Account Mapping? Definition, Example and Tools
 
-Large customers rarely depend on one person's decision, yet many suppliers only know one person there. If that contact leaves, a big part of your revenue can suddenly rest on people you've never spoken to. An account map shows you that risk early, while you still have time to act on it.
+At a large customer, several people usually have a say in what gets bought. If you only know one of them and that person leaves, a big part of your revenue can rest on people you've never spoken to. An account map shows you that risk early, while you still have time to act on it.
 
 You'll see what goes on a map, study a finished example and make your own in five steps. Then you can decide what to do about the gaps you find, and whether one of three tools would help.
 
@@ -130,7 +130,7 @@ This is the natural choice if your customer records are already in HubSpot, beca
 
 ### Omniscient
 
-[Omniscient](/) is an agentic CRM that files your team's emails and meetings on the right people and companies. That keeps "last talked" current without typing. It also points out who's supporting you at the customer and who's missing from the conversation.
+[Omniscient](/) is an agentic CRM that files your team's emails and meetings on the right people and companies. That keeps "last talked" current for emails and meetings without typing. It also points out who's supporting you at the customer and who's missing from the conversation.
 
 ![A company record in Omniscient with a brief, key facts and recent activity](/assets/blog/product/company-record.webp "A company record in Omniscient, with recent activity and key facts")
 

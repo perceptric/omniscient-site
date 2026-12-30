@@ -229,6 +229,12 @@
       "claim": "1,000 credits / 30 a summary = about 33 summaries a month; AI features pause when credits run out",
       "status": "math",
       "evidence": "https://www.clarify.ai/pricing"
+    },
+    {
+      "id": "hs-notetaker-plan",
+      "claim": "HubSpot conversation transcripts need Sales Hub or Service Hub Professional or Enterprise; Professional is $90 to $100 a seat depending on how you pay, plus $1,500 onboarding",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/calling/set-up-conversation-recording-and-transcription (read December 30, 2026) and docs/blog-tool-facts.md"
     }
   ]
 }

@@ -355,7 +355,7 @@ Here are HubSpot's main features:
 
 - **A big jump to Professional:** Six seats cost $540 to $600 a month, plus the onboarding fee.
 - **Less freedom in the data model:** You'll adapt your process to HubSpot's structure more than you did in Twenty.
-- **No refunds on seat count mid-term:** You can't lower the number of seats until your renewal date.
+- **Seats are fixed until renewal:** You can't reduce the number of seats before your renewal date.
 
 HubSpot is a good fit once marketing needs a system of its own. If only the sales team will use it, Attio or Freshsales costs less.
 

@@ -199,6 +199,12 @@
       "claim": "5 seats on Attio Plus: 40 + 4 x 35 = $180",
       "status": "math",
       "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "hs-workflow-plan",
+      "claim": "Using DocuSign events in HubSpot workflows needs a Professional or Enterprise plan",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/integrations/use-the-docusign-integration (read December 30, 2026)"
     }
   ]
 }

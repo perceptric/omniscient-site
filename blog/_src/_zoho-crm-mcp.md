@@ -11,9 +11,9 @@ summary: "Zoho CRM gives you five ready MCP servers and lets you build more. Her
 
 # Zoho CRM MCP: Features, Setup and 3 Alternatives
 
-If you'd like Claude or another AI app to work with your Zoho CRM, the first question is which server to connect. Zoho puts five ready-made ones in your account and lets you create your own. It also sells a separate product called Zoho MCP, which has a very similar name.
+If you'd like Claude or another AI app to work with your Zoho CRM, the first question is which server to connect. Zoho puts five ready-made ones in your account and lets you create your own. It also offers a separate product called Zoho MCP, which has a very similar name.
 
-The choice takes some reading, but it gives you unusually fine control. You can connect a server that only reads your records and leave the one that changes your page layouts switched off. This guide explains what each server does, how to connect one, a safe order for your first month, and three other CRMs to consider.
+The choice takes some reading, but it gives you close control over what the AI can do. You can connect a server that only reads your records and leave the one that changes your page layouts switched off. This guide explains what each server does, how to connect one, a safe order for your first month, and three other CRMs to consider.
 
 MCP is a standard way for AI apps to use other tools. A server is the connection point your AI app signs in to.
 
@@ -123,7 +123,7 @@ It's sensible to leave `crm-module-customisation` off until you've decided which
 
 **Cons**
 
-- **You have to choose before you start:** HubSpot, Attio and Omniscient each have one connection, while Zoho asks you to compare several servers.
+- **You have to choose before you start:** Zoho asks you to compare several servers and pick one, which takes more reading than adding a single connector.
 - **Names and menus vary:** Zoho's page for Claude, its page for editors and the menu in your account can use different words for the same thing. If a step looks different, look for anything called MCP in Setup.
 - **Broad profiles give the AI broad access:** The AI can do what your Zoho profile allows. If everyone in your company is an administrator, everyone's AI has those rights too, so review the profiles first.
 - **The plans aren't stated:** Zoho's MCP pages don't say which CRM editions include it. Look for "MCP for AI Agents" in your own Setup menu, and ask Zoho if it isn't there.
@@ -176,7 +176,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
-Omniscient doesn't do invoicing, stock or a help desk. The tile company in our example would still need another tool to track its inventory, and Zoho's range of apps is a real advantage there. Omniscient suits B2B teams that want lead finding, outreach and deals in one CRM with a simple AI connection.
+Omniscient doesn't do invoicing, stock or a help desk. The tile company in our example would still need another tool to track its inventory, and Zoho's range of apps is a real advantage there. It's also a newer product with a shorter track record than Zoho. Omniscient suits B2B teams that want lead finding, outreach and deals in one CRM with a simple AI connection.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=zoho-crm-mcp&start=crm

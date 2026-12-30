@@ -34,7 +34,7 @@
     },
     {
       "id": "bigin",
-      "claim": "Free at $0 for one user with 500 records, 3 automations, booking page, built-in phone, web forms and card scanner; Express 50,000 records with QuickBooks, payment links and WhatsApp; Premier 100,000 records with AI; US prices don't load",
+      "claim": "Free at $0 for one user with 500 records, 3 automations, booking page, built-in phone, web forms and card scanner; Express 50,000 records with QuickBooks, payment links and WhatsApp; Premier 100,000 records with AI",
       "status": "supported",
       "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
     },
@@ -181,6 +181,18 @@
       "claim": "Clarify AI features pause when credits run out until the next cycle, and paid plans can turn on extra credits",
       "status": "supported",
       "evidence": "docs/blog-tool-facts.md (https://www.clarify.ai/pricing)"
+    },
+    {
+      "id": "bigin-prices",
+      "claim": "Bigin billed yearly: Express $7 a user a month, Premier $12 (monthly billing $9 and $15); Express holds 50,000 records",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html (read December 30, 2026)"
+    },
+    {
+      "id": "bigin-sum",
+      "claim": "3 on Bigin Express: 3 x 7 = $21, the lowest bill for three",
+      "status": "math",
+      "evidence": "https://www.bigin.com/pricing.html (read December 30, 2026)"
     }
   ]
 }

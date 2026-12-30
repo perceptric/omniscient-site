@@ -25,6 +25,7 @@ This guide compares the 11 best AI CRMs for small business. For each one, you'll
 ## What is an AI CRM for small business?
 
 **An AI CRM is a customer list that updates itself from your email, calendar, and calls, and then helps you write, plan, and follow up.**
+
 In a traditional CRM, someone has to type in each update. An AI CRM reads the conversations you're already having. If a customer emails to move a job to March, for example, it can suggest the new date for you to accept.
 
 You'll see three kinds of AI in these tools:
@@ -286,7 +287,7 @@ Here are Salesforce's main features:
 
 **Pros**
 
-- **You can stay as you grow:** The plans run from a free suite to very large teams.
+- **You can stay as you grow:** There are several bigger plans, so you can upgrade without switching to another CRM.
 - **Slack is included:** Your team chat comes with Starter at no extra cost.
 - **Help to get started:** There's a guided setup and a 30-day trial.
 
@@ -438,7 +439,7 @@ Here are Salesflare's main features:
 **Pros**
 
 - **Automatic records on the first plan:** You don't have to pay more for the part that saves the most typing.
-- **Works in Gmail and Outlook:** The sidebar is the same in both, which suits a mixed team.
+- **Works in Gmail and Outlook:** It has a sidebar for each, which helps if your team uses both.
 - **Website visits:** You can see who visits your site after your email.
 
 **Cons**
@@ -573,7 +574,7 @@ Q: Is there a free AI CRM for small business?
 A: Yes. HubSpot's free CRM has an AI assistant for up to two users and 1,000 contacts. Clarify's free plan has unlimited seats and 1,000 AI credits a month, which is about 33 meeting summaries.
 Q: How much does an AI CRM cost for a small business?
 A: On a plan that includes the AI, five people pay anywhere from $40 a month with Clarify to $245 with Streak. Omniscient is $195 a month for five on Email, or $695 on Pro with call notes and deal updates.
-Q: Do I need technical skills to use an AI CRM?
+Q: Do you need technical skills to use an AI CRM?
 A: No. You connect your inbox, import a spreadsheet and name your stages. If you'd like help, Nutshell does onboarding and data migration for free.
 Q: Is an AI CRM safe for customer data?
 A: Check three things before you connect your inbox: who on your team can see the emails, whether the AI asks before it changes something, and how you can export your data if you leave.

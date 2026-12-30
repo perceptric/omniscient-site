@@ -3,18 +3,83 @@
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
-    {"id": "notes", "claim": "Free accounts can add a note to three connection requests a month, up to 200 characters", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a563153"},
-    {"id": "limits", "claim": "Too many invitations can pause sending, typically for one week; invite people you know and trust", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a550555"},
-    {"id": "search", "claim": "Free search shows up to 250 results per search", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a520842"},
-    {"id": "natural", "claim": "People search understands plain sentences; People filter", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a525054"},
-    {"id": "boolean", "claim": "AND, OR, NOT in capitals, quotes and parentheses", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a524335"},
-    {"id": "catchup", "claim": "My Network, Catch up tab shows job changes, work anniversaries, birthdays, with filters", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a794280"},
-    {"id": "comments", "claim": "LinkedIn may limit visibility of generic, repetitive or AI-looking comments", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a524166"},
-    {"id": "service", "claim": "Service Page steps, messages regardless of connection, media needs a paid plan, free requests for proposals", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a569554 and https://www.linkedin.com/help/linkedin/answer/a550345"},
-    {"id": "forms", "claim": "Lead Gen Forms prefill profile details, no extra cost beyond the ads, 3 to 4 fields advised, maximum 12, LinkedIn doesn't deliver your content", "status": "supported", "evidence": "https://www.linkedin.com/help/lms/answer/a421181 and https://www.linkedin.com/help/lms/answer/a423447"},
-    {"id": "tools", "claim": "Unauthorized software and extensions that copy data or automate activity aren't permitted; accounts may be restricted; official APIs and approved partners are fine; be wary of tools that ask for credentials", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"},
-    {"id": "salesnav", "claim": "Sales Navigator adds filters, lists and 50 InMail credits a month", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a101030 and https://business.linkedin.com/sell/sales-navigator/compare-plans"},
-    {"id": "omniscient", "claim": "Finds people with work emails from a global database, saves on click, never reads LinkedIn in the background; LinkedIn steps wait in To do, or are sent from your own account on Multichannel; from $39 a seat a month billed yearly; list of 48 in the screenshot", "status": "supported", "evidence": "https://tryomniscient.com/product/find-leads/ and https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/pricing/"},
-    {"id": "example", "claim": "A month with 4,000 impressions; two partners, eight hours a week, 32 hours, 9 messages, 24 comments, 4 posts, 40 followed, 25 invited, 18 conversations, 7 quotes; hours per source in the chart", "status": "example", "evidence": "Sample month: 4+10+12+6=32 hours, 5+6+5+2=18, 3+2+1+1=7; 4 of 32 hours is an eighth"}
+    {
+      "id": "notes",
+      "claim": "Free accounts can add a note to three connection requests a month, up to 200 characters",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a563153"
+    },
+    {
+      "id": "limits",
+      "claim": "Too many invitations can pause sending, typically for one week; invite people you know and trust",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a550555"
+    },
+    {
+      "id": "search",
+      "claim": "Free search shows up to 250 results per search",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a520842"
+    },
+    {
+      "id": "natural",
+      "claim": "People search understands plain sentences; People filter",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a525054"
+    },
+    {
+      "id": "boolean",
+      "claim": "AND, OR, NOT in capitals, quotes and parentheses",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a524335"
+    },
+    {
+      "id": "catchup",
+      "claim": "My Network, Catch up tab shows job changes, work anniversaries, birthdays, with filters",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a794280"
+    },
+    {
+      "id": "comments",
+      "claim": "LinkedIn may limit visibility of generic, repetitive or AI-looking comments",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a524166"
+    },
+    {
+      "id": "service",
+      "claim": "Service Page steps, messages regardless of connection, media needs a paid plan, free requests for proposals",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a569554 and https://www.linkedin.com/help/linkedin/answer/a550345"
+    },
+    {
+      "id": "forms",
+      "claim": "Lead Gen Forms prefill profile details, no extra cost beyond the ads, 3 to 4 fields advised, maximum 12, LinkedIn doesn't deliver your content",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/lms/answer/a421181 and https://www.linkedin.com/help/lms/answer/a423447"
+    },
+    {
+      "id": "tools",
+      "claim": "Unauthorized software and extensions that copy data or automate activity aren't permitted; accounts may be restricted; official APIs and approved partners are fine; be wary of tools that ask for credentials",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "salesnav",
+      "claim": "Sales Navigator adds filters, lists and 50 InMail credits a month",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a101030 and https://business.linkedin.com/sell/sales-navigator/compare-plans"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Finds people with work emails from a global database, saves on click, never reads LinkedIn in the background; LinkedIn steps wait in To do, or are sent from your own account on Multichannel; from $39 a seat a month billed yearly; list of 48 in the screenshot; LinkedIn account included from Multichannel, $25 a month per account on Email",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/find-leads/ and https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "example",
+      "claim": "A month with 4,000 impressions; two partners, eight hours a week, 32 hours, 9 messages, 24 comments, 4 posts, 40 followed, 25 invited, 18 conversations, 7 quotes; hours per source in the chart",
+      "status": "example",
+      "evidence": "Sample month: 4+10+12+6=32 hours, 5+6+5+2=18, 3+2+1+1=7; 4 of 32 hours is an eighth"
+    }
   ]
 }

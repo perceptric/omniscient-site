@@ -41,7 +41,7 @@ Go to **My Network** and open the **Catch up** tab. LinkedIn shows job changes t
 
 > Hi Carla, congratulations on the move to Riverside. If you'd like a second opinion on the racking in your first month, I'm happy to walk the site with you and go through the earlier inspection reports. How is it going so far?
 
-Then go through your own connections list. Look for past customers, people who asked for a quote and didn't decide, and suppliers who visit the same sites as you. A personal message to someone who knows you is much more likely to get an answer than one to a stranger.
+Then go through your own connections list. Look for past customers, people who asked for a quote and didn't decide, and suppliers who visit the same sites as you. A personal message to someone who knows you usually has a better chance of an answer than one to a stranger.
 
 ## 2. Comments on posts your buyers read
 
@@ -114,10 +114,10 @@ Say the racking firm puts in its eight hours a week for four weeks, 32 hours in 
 | People they know | 4 | 9 messages | 5 | 3 |
 | Comments and posts | 10 | 24 comments, 4 posts | 6 | 2 |
 | Search | 12 | 40 people followed, 25 invited | 5 | 1 |
-| Profile and Service Page | 6 | Rewritten once | 2 | 1 |
+| Profile and Service Page | 6 | Two profiles rewritten, Service Page added | 2 | 1 |
 | **Total** | **32** | | **18** | **7** |
 
-The first row took an eighth of the time and brought in three of the seven quotes. Search took the most hours and produced one quote. That's normal for a first month, because people you've followed for three weeks are only starting to recognize your name.
+The first row took an eighth of the time and brought in three of the seven quotes. Search took the most hours and produced one quote. That can be normal for a first month, because people you've followed for three weeks are only starting to recognize your name.
 
 For month two, the firm would write to more past customers, keep commenting, and give search another four weeks before judging it.
 
@@ -135,18 +135,20 @@ From there, handle it like any other lead: arrange the call, send the quote and 
 
 [Omniscient](/) is an agentic CRM for B2B teams. It can help with the steps before and after LinkedIn.
 
-You can [describe your buyer in a sentence](/product/find-leads/) and get a list of people with work emails from a global contact database. That helps you reach good prospects who are rarely active on LinkedIn. LinkedIn can also be one step in a [workflow](/product/outreach/) next to your emails. The message your team wrote waits in your To do list, and you send it yourself. On the Multichannel plan, it can go out automatically from your own LinkedIn account. Given LinkedIn's rules on automated activity, sending by hand is the lower-risk choice, and it's manageable for a small team.
+You can [describe your buyer in a sentence](/product/find-leads/) and get a list of people with work emails from a global contact database. That helps you reach good prospects who are rarely active on LinkedIn. LinkedIn can also be one step in a [workflow](/product/outreach/) next to your emails. The message your team wrote waits in your To do list, and you send it yourself. It can also go out automatically from your own LinkedIn account, which is included from the Multichannel plan and costs $25 a month on the Email plan. Given LinkedIn's rules on automated activity, sending by hand is the lower-risk choice, and it's manageable for a small team.
 
 ![A list of 48 operations leaders at logistics companies in Omniscient, found from one sentence](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from one sentence")
 
-Plans start at $39 per seat a month, billed yearly. If you get three leads a month and can remember each one, a spreadsheet will do. A CRM starts to pay off when follow-ups are being missed.
+The Email plan starts at $39 per seat a month, billed yearly. If you get three leads a month and can remember each one, a spreadsheet will do. A CRM starts to pay off when follow-ups are being missed.
 
 ## What to avoid
 
 - **Pitching in the first message:** Accepting an invitation isn't a request for a demo. Ask a question or refer to their work first.
 - **Counting a list of names as leads:** Until somebody has told you about a need, you have prospects to contact.
-- **Relying on tools that act for you on LinkedIn:** A restricted account would cut you off from all five sources at once.
+- **Relying on tools that act for you on LinkedIn:** A restricted account could cut you off from the leads you already have there.
 - **Starting all five sources together:** Each one needs regular attention, and splitting eight hours five ways makes it hard to see what works.
+
+## Conclusion
 
 Choose two sources, give them a month and write down the hours and the quotes. If you know past customers, begin with one message to someone who has recently changed jobs. It's a friendly way to start, and it may be your next inspection, project or order.
 

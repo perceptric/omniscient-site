@@ -428,7 +428,7 @@ It's worth looking at this before you choose, because moving to a new CRM takes 
 
 ![Monthly bill for four people on the first paid plan: Freshsales $36, Twenty $36, Clarify $40, Capsule $72, HubSpot $80, Salesforce $100, Attio $145 and Apollo $196](/assets/blog/best-free-crm/four-people.svg)
 
-Three CRMs aren't in the chart. Zoho CRM would cost four people $56 a month on Standard, and Bigin would cost $28 on Express. Brevo charges by the number of emails you send, so its price doesn't depend on your team size.
+Three CRMs aren't in the chart. Zoho CRM would cost four people $56 a month on Standard, and Bigin would cost $28 on Express. Brevo charges by the number of emails you send, so a price per person wouldn't be a fair comparison.
 
 Clarify's price stays the same when you hire. With the others, every new person adds a seat.
 

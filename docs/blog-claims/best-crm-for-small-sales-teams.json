@@ -181,6 +181,12 @@
       "claim": "Nutshell AI outcomes: 20 a month on Growth and 40 on Pro; Freshsales branded documents $19 a user a month and Enterprise $59; monday seats in packs, so seven people buy ten",
       "status": "supported",
       "evidence": "docs/blog-tool-facts.md (https://www.nutshell.com/pricing, https://www.freshworks.com/crm/pricing/, https://mondaycrm.ai/pricing)"
+    },
+    {
+      "id": "hubspot-low",
+      "claim": "HubSpot Professional at the low end of its range: 5 x 90 = $450",
+      "status": "math",
+      "evidence": "docs/blog-tool-facts.md (https://www.hubspot.com/pricing/sales)"
     }
   ]
 }

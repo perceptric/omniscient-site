@@ -15,7 +15,7 @@ Many CRMs now come with an AI assistant, but an empty chat box doesn't tell you 
 
 Each one has a prompt to copy and a check to make before you rely on the answer. You can use them with the assistant in your CRM, and several also work in a general AI app if you paste in the information.
 
-**The best uses of AI in a CRM are the ones where it reads what's already there: getting ready for calls, finding what a customer said, writing up meetings, spotting quiet deals and cleaning messy records.** Most take one sentence.
+**The best uses of AI in a CRM are the ones where it reads what's already there: getting ready for calls, finding what a customer said, writing up meetings, spotting quiet deals and cleaning messy records.** Each one needs only a short prompt.
 
 The examples all follow one company. Say you maintain elevators, with 420 buildings on service plans and five salespeople. Replace the names with your own.
 
@@ -166,7 +166,7 @@ If you use an AI app such as Claude or ChatGPT, check whether your CRM can conne
 
 You don't need all twelve at once. Pick number 1 or number 2, use it before every call for a week, and note how often the answer was right and useful.
 
-Number 2 is a good first test of any assistant, because an exact quote with a date is easy to verify. If your current CRM can't give you one, our [list of the best AI CRMs](/blog/best-ai-crm/) compares the ones that can help. Good luck with your first prompt, and keep the ones that work somewhere your whole team can find them.
+Number 2 is a good first test of any assistant, because an exact quote with a date is easy to verify. If your current CRM can't give you one, our [list of the best AI CRMs](/blog/best-ai-crm/) compares the ones that can help. When a prompt works well, save it where your whole team can find it, so everyone benefits from what you've learned.
 
 ```faq
 Q: How is AI used in CRM?

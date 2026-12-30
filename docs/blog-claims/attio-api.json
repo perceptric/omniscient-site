@@ -77,7 +77,7 @@
     },
     {
       "id": "omniscient",
-      "claim": "API for companies, people, deals, notes and custom records, list, get, create, update, plus webhooks",
+      "claim": "API for companies, people, deals, notes and custom records, list, get, create, update, plus webhooks; suggested deal updates on Pro",
       "status": "supported",
       "evidence": "https://tryomniscient.com/developers/"
     },
@@ -98,6 +98,12 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "coverage",
+      "claim": "The API reads and writes records, lists, notes, tasks, meetings and files; emails are metadata only and content is never returned",
+      "status": "supported",
+      "evidence": "https://docs.attio.com/llms.txt and https://docs.attio.com/rest-api/endpoint-reference/emails/list-emails (read December 30, 2026)"
     }
   ]
 }

@@ -61,7 +61,7 @@ You can ask them for a proposal there for free, even if you aren't connected.
 
 ### 6. People who share something with you
 
-The **School** and **Connections of** filters help you find someone who could introduce you. Search for the engineer you'd like as a speaker and check which contacts you share. A message that starts with "Paul Mercier suggested I write" gives the reader a reason to trust you.
+The **School** and **Connections of** filters help you find someone who could introduce you. Search for the engineer you'd like as a speaker and check which contacts you share. If your message starts with the name of someone they know, they have a reason to trust you.
 
 ## The searches at a glance
 

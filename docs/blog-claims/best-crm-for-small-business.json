@@ -100,7 +100,7 @@
     },
     {
       "id": "example",
-      "claim": "The coffee machine example, 15 customers, companies with 50 to 200 people, 50 people within a couple of years and the $15 to $40 range are illustrations or rounded from the bills",
+      "claim": "The coffee machine example, 15 customers, companies with 50 to 200 people, 50 people within a couple of years and the $15 to $40 range for most plans are illustrations or rounded from the bills",
       "status": "example",
       "evidence": "In the text"
     },
@@ -217,6 +217,18 @@
       "claim": "Freshsales 14-day trial of the full CRM, AI agent $49 per 100 sessions; Salesflare Growth has 5 lead credits; Close Solo holds up to 10,000 leads and Close moves data for free; monday 24/7 support on every plan; Less Annoying CRM has no contract and lets you export your data",
       "status": "supported",
       "evidence": "docs/blog-tool-facts.md"
+    },
+    {
+      "id": "bigin-prices",
+      "claim": "Bigin billed yearly: Express $7 a user a month, Premier $12 (monthly billing $9 and $15); Express holds 50,000 records",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html (read December 30, 2026)"
+    },
+    {
+      "id": "bigin-sum",
+      "claim": "4 on Bigin Express: 4 x 7 = $28, the lowest bill for four; the highest is Copper at $236",
+      "status": "math",
+      "evidence": "https://www.bigin.com/pricing.html (read December 30, 2026)"
     }
   ]
 }

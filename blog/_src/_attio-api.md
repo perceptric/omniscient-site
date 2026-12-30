@@ -2,11 +2,11 @@
 title: "Attio API: What You Can Build and How to Start (2027)"
 slug: attio-api
 target_keyword: "attio api"
-meta_description: "The Attio API is on every plan, free included. Get a key, make your first two requests, see six things worth building, and dodge the mistakes that cost a day."
+meta_description: "The Attio API is on every plan, free included. Get a key, make your first two requests, see six things worth building, and avoid the mistakes that cause duplicates."
 type: how-to
 topic: crm
 updated: 2026-12-30
-summary: "Get an Attio key, copy two working requests, choose from six useful builds, and avoid the mistakes that leave you with 400 duplicate companies."
+summary: "Get an Attio key, copy your first two requests, choose from six useful builds, and avoid the mistakes that leave you with 400 duplicate companies."
 ---
 
 # Attio API: What You Can Build and How to Start (2027)
@@ -15,7 +15,7 @@ The Attio API lets you move data between Attio and your other systems without an
 
 Below you can check whether you need the API, then create a key and send your first two requests. After that you'll find six projects worth building, the mistakes that most often cause trouble, and how webhooks work. You'll need to be able to run a command in a terminal, or have a colleague who can.
 
-**The Attio API is a REST API that lets your own code read and write everything in your Attio workspace: companies, people, deals, lists, notes, emails, meetings and more. It's included on every plan, even Free. An admin creates a key under Workspace settings, Developers. You can read up to 100 times and write up to 25 times a second.**
+**The Attio API is a REST API that lets your own code read and write the data in your Attio workspace, including companies, people, deals, lists, notes and meetings. For emails, you can read details such as who wrote and when, but the content is never returned. It's included on every plan, even Free. An admin creates a key under Workspace settings, Developers. You can read up to 100 times and write up to 25 times a second.**
 
 ## Do you need the Attio API?
 
@@ -53,7 +53,7 @@ curl https://api.attio.com/v2/self \
   -H "Authorization: Bearer YOUR_KEY"
 ```
 
-You'll get back your workspace and the list of things the key may do. If a later request fails, run this one again first. It shows you whether the key or one of its scopes is the cause.
+You'll get back your workspace and the list of things the key may do. If a later request fails, run this one again first. It helps you see whether the key or one of its scopes is the cause.
 
 ## Your first two requests
 
@@ -131,7 +131,7 @@ If a manager prefers a spreadsheet, pull the open deals once a week and write th
 
 ### 6. A nightly check
 
-Count the companies with no owner and the deals with no next step, and post the numbers in Slack. This keeps the data complete, and every other report depends on that.
+Count the companies with no owner and the deals with no next step, and post the numbers in Slack. It shows you which records need attention, and your other reports get more accurate as you fix them.
 
 If you have the Ultra plan, 5 and 6 get easier, because you can send the API a SQL query instead of paging through records.
 
@@ -170,15 +170,15 @@ Remember the upkeep too. Forms change, keys get replaced and fields get renamed.
 
 ## Choosing a CRM for its API
 
-Attio's API is among the stronger ones for a team with a developer. It's on every plan, it covers nearly all of the product, and matching on a domain or email makes duplicates easy to prevent. The points to weigh are that SQL needs the Ultra plan, enriched values can't be changed and custom objects start on Pro. Our [Attio review](/blog/attio-review/) covers the rest of the product.
+Attio's API is a good fit for a team with a developer. It's on every plan, it covers records, lists, notes, tasks, meetings and files, and matching on a domain or email helps prevent duplicates. There are limits to weigh too. SQL needs the Ultra plan, custom objects start on Pro, enriched values can't be changed and email content isn't available. Our [Attio review](/blog/attio-review/) covers the rest of the product.
 
 ### Omniscient
 
 [Omniscient](/) is an agentic CRM for B2B teams, and its [API](/developers/) covers less ground than Attio's. It handles companies, people, deals, notes and your own record types, with the same four calls for each, plus webhooks. There's no SQL and no app SDK, so Attio is the better choice if you want to build your own tools on top of a CRM.
 
-Omniscient may leave you with less to build. It files emails and meetings on the right record, finds leads and suggests deal updates. If your list of projects is mostly about removing data entry, see what a CRM does by default before you write code.
+Omniscient may leave you with less to build. It files emails and meetings on the right record, finds leads and, on the Pro plan, suggests deal updates. If your list of projects is mostly about removing data entry, see what a CRM does by default before you write code.
 
-![The Companies object in Omniscient with a list of its fields and their types](/assets/blog/product/data-model.webp "The fields you see here are the ones the Omniscient API reads and writes")
+![The Companies object in Omniscient with a list of its fields and their types](/assets/blog/product/data-model.webp "The Companies object in Omniscient, with its fields and their types")
 
 If your script would only add new people, the Chrome extension may cover it. It saves them from LinkedIn and fills in the company and work email.
 

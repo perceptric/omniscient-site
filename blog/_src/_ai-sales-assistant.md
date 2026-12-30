@@ -68,7 +68,7 @@ If you need more meetings, look at an AI SDR or a lead database. If you have ple
 
 ## What to look for
 
-- **Access to your conversations:** Without your email and calls, an assistant can't tell you anything about your own customers.
+- **Access to your conversations:** Without your email and calls, an assistant misses most of what your customers have told you.
 - **Sources for its answers:** "They have a budget of $60,000" is more useful when you can see who said it and when.
 - **Approval before it acts:** Start with drafts and suggestions. You can allow more once you've seen how accurate it is.
 - **A place in the tools you already use:** An assistant inside your CRM or inbox is easier to use every day than a separate app.
@@ -85,7 +85,7 @@ HubSpot | hubspot.com | Breeze Assistant on every plan | [Free plan](https://kno
 Close | close.com | Chloe, next to a built-in dialer | [$9/month billed annually](https://www.close.com/pricing) | Selling by phone
 Apollo | apollo.io | Builds lists and email sequences | [Free plan](https://www.apollo.io/ai/assistant) | Finding new people
 Attio | attio.com | Works with your own record types | [Free plan](https://attio.com/pricing) | A CRM you shape yourself
-Fireflies | fireflies.ai | Unlimited transcription for free | [Free plan](https://fireflies.ai/pricing) | Call notes only
+Fireflies | fireflies.ai | Meeting transcription on a free plan | [Free plan](https://fireflies.ai/pricing) | Call notes only
 Claude | claude.ai | Drafts and web research | [Free plan](https://claude.com/pricing) | One rep on a small budget
 ```
 
@@ -119,7 +119,7 @@ Choose Omniscient if you want one system from the first lead to the closed deal.
 ### 2. HubSpot: for teams already there
 
 - **Best for:** companies whose customers, sales and marketing are already in HubSpot
-- **Pricing:** free for up to 2 users; paid seats from $20 a month
+- **Pricing:** free for up to 2 users; Starter from $20 per seat a month, with lower prices for new customers
 
 Breeze Assistant is the chat assistant inside HubSpot. It summarizes records, prepares you for meetings, researches companies and drafts content. It can also create records and update their properties, within your user permissions.
 
@@ -217,7 +217,7 @@ Fireflies records and transcribes meetings on Zoom, Google Meet and Teams, and t
 
 **Pros**
 
-- **Transcription is unlimited on the free plan:** You can use it on every call from the start.
+- **The free plan advertises unlimited transcription:** You can try it on your real calls before you pay. Fireflies marks this offer with an asterisk and lists transcripts as limited in its plan comparison, so check the current terms.
 - **It works with over 100 languages:** That helps if you sell in several countries.
 - **The paid plan is inexpensive:** Pro adds unlimited AI summaries and 8,000 minutes of storage per seat.
 
@@ -264,7 +264,7 @@ Pay particular attention to the things you'd have missed. In the example above, 
 
 Choose an AI sales assistant by the task you most often put off. For meeting notes alone, Fireflies is a low-cost start. For calling, look at Close, and for new prospects, Apollo. HubSpot and Attio make sense if you use or want those CRMs, and Omniscient fits if you'd like the assistant, the leads and the deals together.
 
-Then try it for a week on real customers before you pay for the whole team. If you'd like to compare more CRMs that include an assistant, see our guide to the [best AI CRMs](/blog/best-ai-crm/). An hour saved each day soon makes room for more conversations with customers.
+Then try it for a week on real customers before you pay for the whole team. If you'd like to compare more CRMs that include an assistant, see our guide to the [best AI CRMs](/blog/best-ai-crm/). Even a little time saved each day makes room for more conversations with customers.
 
 ```faq
 Q: What does an AI sales assistant do?

@@ -154,7 +154,7 @@ Here are Clarify's main features:
 - **A large jump between plans:** After Starter, the next plan is from $1,000 a month, billed yearly.
 - **Dialer plan isn't stated:** Its page doesn't say which plans include it, so ask before you move your phones over.
 
-Clarify is the easiest way to find out whether recording helps your team, because it costs nothing to try. Many small teams will be comfortable on Starter at $40 a month. If calling is your main activity, Close has a more established phone system.
+Clarify is the easiest way to find out whether recording helps your team, because it costs nothing to try. Many small teams will be comfortable on Starter at $40 a month. If calling is your main activity, Close is clearer about which calling tools come with each plan.
 
 ### 3. Attio
 
@@ -307,7 +307,7 @@ Twenty offers a lot of recording time for the price, and it's a good match for t
 - **Best for:** Teams that want to keep their phone provider
 - **Pricing:** Free for three users. Transcripts start on Professional, at [$23 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), billed yearly
 
-Zoho CRM works with many phone providers. You connect the one you have, call with a click, and the call is logged on the customer's record. The recording itself depends on your provider, so check that it's part of your phone plan.
+Zoho CRM works with many phone providers. You connect the one you have, call with a click, and the call is logged on the customer's record. The recording itself depends on your provider, so ask them what's included.
 
 From Professional, Zoho's AI assistant, Zia, can transcribe your calls. Its feature list also includes call summaries and a tool that detects emotion in a call. Treat that last one as a hint, since tone of voice is easy to misread.
 
@@ -329,7 +329,7 @@ Here are Zoho CRM's main features:
 
 **Cons**
 
-- **Recording depends on your provider:** Zoho can't transcribe calls that weren't recorded.
+- **Recording depends on your provider:** Check that it's part of your phone plan before you choose Zoho for this.
 - **Transcripts need Professional:** Free and Standard don't have them.
 - **Setup takes time:** You'll need to connect the phone system and learn a large product.
 

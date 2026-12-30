@@ -310,7 +310,7 @@ Here are Dex's main features:
 
 - **Built around keeping in touch:** Reminders are the main feature, which suits work that depends on referrals.
 - **Contacts from several places:** Your list fills up from the accounts you already use.
-- **A [low price](https://getdex.com/pricing) for one person:** It costs $12 a month, and only Bigin's Express plan is cheaper here.
+- **A [low price](https://getdex.com/pricing) for one person:** It costs $12 a month, and Bigin's Express is the only cheaper paid plan here.
 
 **Cons**
 

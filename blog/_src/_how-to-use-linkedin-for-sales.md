@@ -6,7 +6,7 @@ meta_description: "LinkedIn helps long after the first message. See what to chec
 type: how-to
 topic: crm
 updated: 2026-12-30
-summary: "Most sellers use LinkedIn to find people and stop there. Here's what it can do for the deals you already have."
+summary: "How LinkedIn helps with the deals you already have, from the first call to the months after signing, with a weekly checklist."
 ---
 
 # How to Use LinkedIn for Sales at Every Stage of a Deal (2027)
@@ -30,7 +30,7 @@ Five minutes is enough. Open the profile of the person you're about to meet and 
 3. **What have they posted or commented on?** Recent posts can show what they're working on now. If there's nothing, move on.
 4. **Who do you both know?** If you share a contact who is your customer, call that customer first and ask what matters to this buyer.
 
-Then use one of these in the conversation. "I saw you worked in hotels. Were elevator waiting times a big topic there?" is friendly and leads to a useful answer. Mentioning small details from years ago can make people uncomfortable, so keep to what's relevant to the call.
+Then use one of these in the conversation. "Were elevator waiting times a big topic in your hotel years?" is friendly and leads to a useful answer. Mentioning small details from years ago can make people uncomfortable, so keep to what's relevant to the call.
 
 ## After the first call: connect the same day
 
@@ -106,7 +106,7 @@ LinkedIn shows job changes under **My Network**, in the **Catch up** tab, for pe
 
 Near the end of a deal, someone who hasn't met you may look you up, and it's often the person who signs. Spend five minutes reading your profile as they would.
 
-- **The first line** should say what you do for customers like them. Rob's reads "I look after elevators in 60 apartment buildings, and I answer the phone."
+- **The first line** should say what you do for customers like them. Rob's reads "Elevator maintenance for 60 apartment buildings, with a person who answers the phone."
 - **A recommendation** from a customer in the same field gives them a reason to trust you.
 
 To get a recommendation, ask a customer you're connected with and have worked with. It helps to suggest a topic, because a blank page is hard to fill: "A line about our response times would be great."
@@ -127,10 +127,10 @@ At about two minutes each, 14 deals take less than half an hour. It works well j
 
 ```
 For each open deal:
-[ ] Is my contact still in the job?
+[ ] Is your contact still in the job?
 [ ] Has the company announced anything?
-[ ] Do I know everyone who decides? Who's missing?
-[ ] Am I connected with everyone I've met?
+[ ] Do you know everyone who decides? Who's missing?
+[ ] Are you connected with everyone you've met?
 [ ] One reason to write this week, or leave it
 ```
 

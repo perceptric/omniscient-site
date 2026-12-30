@@ -384,7 +384,7 @@ Software covers part of this. These three habits cover much of the rest:
 
 Nutshell is the best choice for most small teams. Tickets, updates and replies appear on the customer's page on every plan, and five people pay $65 a month.
 
-Copper is worth the higher price if you work in Gmail and want tickets on companies and deals. HubSpot fits teams that share a database with marketing, Capsule keeps things simple, and Salesforce handles complex approvals. If you're on Zendesk Sell, begin planning your move this year.
+Copper is worth the higher price if you work in Gmail and want tickets on companies and deals. HubSpot fits teams that share a database with marketing, Capsule keeps things simple, and Salesforce handles complex approvals. If you're on Zendesk Sell, begin planning your move now.
 
 If you'd also like to know which customers are ready for more, [Omniscient can answer that from your emails and meetings](/).
 

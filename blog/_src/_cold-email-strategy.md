@@ -57,7 +57,7 @@ Write to those roasters first. You can contact the others when something changes
 
 ## Decision 3: What are you offering?
 
-Your product and your offer are two separate things. "Custom printed coffee bags from 500 pieces" is the product. The offer is what someone gets for answering your email, such as: *"Send me your logo and I'll send back a picture of your Ethiopia bag, printed."*
+Your product and your offer are two separate things. "Custom printed coffee bags from 500 pieces" is the product. The offer is what someone gets for answering your email, such as: *"Send us your logo and we'll send back a picture of your Ethiopia bag, printed."*
 
 A good first offer meets these conditions:
 

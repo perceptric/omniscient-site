@@ -37,13 +37,13 @@ It depends on how your team works today, so it helps to measure it. Say you run 
 
 ![Bar chart of hours saved a week by task: follow-up emails 2.3, notes 2.0, first replies 1.8, booking 1.6, quotes 1.5, weekly report 0.8](/assets/blog/sales-automation/hours-saved.svg)
 
-In this example, one person gets back about ten hours a week. None of the tasks drops to zero, because he still reads each inquiry before he calls, checks the notes and decides on the price. Expect the same in your team, and plan for some time to review what the software does.
+The figures are rounded. In this example, one person gets back about ten hours a week. None of the tasks drops to zero, because he still reads each inquiry before he calls, checks the notes and decides on the price. Expect the same in your team, and plan for some time to review what the software does.
 
-Your own numbers will be different. Ask one rep to keep a tally for five days, with the minutes next to each task. The biggest total shows you where to begin.
+Your own numbers will be different. Ask one rep to keep a tally for five days, with the minutes next to each task. Look first at tasks that take a lot of time and are the same each time, since those are the easiest to hand over.
 
 ## Three levels of sales automation
 
-- **Rules:** *If this happens, do that.* When a form comes in, an email goes out. Rules are predictable and usually the cheapest option, and they cover most of what a small team needs.
+- **Rules:** *If this happens, do that.* When a form comes in, an email goes out. Rules are predictable and usually the cheapest option, and they're often enough for a small team.
 - **AI help:** The software reads something and suggests a next step, such as a draft reply, a summary or a new close date. A person accepts the suggestion or changes it.
 - **AI agents:** You give a goal, and the agent works out the steps, such as building a list of hotels that fit. Agents can take on more work, so their results need closer checking.
 
@@ -77,7 +77,7 @@ This email tells the customer who will help and when. Only promise a time your t
 
 ![A workflow in Omniscient: when an opportunity moves to Proposal, wait 3 days, check for a reply, then either notify the owner or send a follow-up in the same thread](/assets/blog/product/workflow.webp "A quote follow-up in Omniscient that takes a different path when the customer replies")
 
-This is the most useful one for many teams. A customer who's comparing quotes can easily forget to answer, and a short reminder brings yours back to the top of their inbox.
+This is a good one to build early. A customer who's comparing quotes can easily forget to answer, and a short reminder brings yours back to the top of their inbox.
 
 ### 3. Let people pick their own meeting time
 
@@ -135,7 +135,7 @@ A simple test helps with the cases in between. If the customer found out that no
 ## How to roll it out
 
 ```steps
-1. Pick one: Take the task that uses the most minutes in your own table.
+1. Pick one: Take a task from your own table that uses a lot of minutes and is the same each time.
 2. Write it down: Note the trigger, the steps and the safeguard. If it takes more than five lines, simplify the process first.
 3. Test it on yourself: Fill in your own form, and read the email on your phone.
 4. Watch the first ten runs: Check each one to see that the right person got the right message.
