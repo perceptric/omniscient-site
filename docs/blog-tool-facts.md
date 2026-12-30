@@ -285,7 +285,7 @@ Strengths:
 - Built-in calling is listed on Standard.
 - Paid plans come with Zoho's Classic support.
 
-Leave out: US dollar prices load by script and are blank in the saved page. Don't convert the rupee prices: the page doesn't say they match the dollar prices. The comparison page was last updated on May 12, 2026, so newer limits may differ from it. The .txt drops repeated cells in the comparison table. Which plan each limit belongs to was read from zohocmp.html. The trial line is in the page description in zoho.html and isn't in zoho.txt.
+US dollar prices load by script; they were read in a browser and are in docs/blog-prices.md (Standard $14, Professional $23, Enterprise $40, billed yearly). Don't convert the rupee prices: the page doesn't say they match the dollar prices. The comparison page was last updated on May 12, 2026, so newer limits may differ from it. The .txt drops repeated cells in the comparison table. Which plan each limit belongs to was read from zohocmp.html. The trial line is in the page description in zoho.html and isn't in zoho.txt.
 
 Sources: https://www.zoho.com/crm/comparison.html, https://www.zoho.com/crm/zohocrm-pricing.html
 
