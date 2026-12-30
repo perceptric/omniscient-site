@@ -102,7 +102,7 @@ Here are Apollo's main features:
 - **Contact database:** search for people and companies to sell to
 - **Shared credits:** use them for emails and phone numbers, on every plan
 - **Email campaigns:** on every plan, though Free only sends from Gmail
-- **AI agents:** research companies, build lists and draft emails, with AI features listed under Professional
+- **AI agents:** research companies, build lists and draft emails, with a small allowance on Free
 - **Deal pipelines:** track deals next to your outreach
 - **CRM connections:** works with Salesforce and HubSpot
 - **Outlook and other email providers:** on paid plans

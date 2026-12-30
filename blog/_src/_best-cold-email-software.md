@@ -246,7 +246,7 @@ Here are Apollo's main features:
 
 - **Contacts are included:** You can build a list and email it in one tool.
 - **Free to start:** There's no deadline to decide.
-- **More than email:** Deal pipelines come with it, and Professional adds call recording.
+- **More than email:** Deal pipelines are included, so you can track what happens after a reply.
 
 **Cons**
 

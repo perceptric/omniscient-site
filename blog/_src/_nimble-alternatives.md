@@ -366,7 +366,7 @@ Here are Clarify's main features:
 - **AI can pause:** It stops when credits run out, unless you turn on paid extras.
 - **Large step to automation:** Workflows start on Growth, from $1,000 a month.
 
-Clarify is the cheapest paid option here for four people. It's a sensible choice if you want call notes and automatic records. Teams that depend on automated workflows should compare Nutshell Pro or stay with Nimble.
+Clarify is the cheapest paid CRM here for a team of four. It's a sensible choice if you want call notes and automatic records. Teams that depend on automated workflows should compare Nutshell Pro or stay with Nimble.
 
 ### 9. Nutshell
 

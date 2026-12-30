@@ -56,7 +56,7 @@ Here's an example of how privacy can work. This is what a teammate sees in Omnis
 
 ## 13 best CRMs for founders in 2027
 
-This table shows the lowest paid price for each tool, since you'll most likely begin with one seat:
+This table shows what one paid seat costs in each tool, since that's most likely where you'll begin:
 
 ```tools
 Tool | Domain | Rating | Best for | Starting price
@@ -527,7 +527,7 @@ It connects well with AI tools. Every cloud workspace has an MCP server, so you 
 
 Here are Twenty's main features:
 
-- **Open source:** host it yourself for free, or use the cloud version
+- **Open source:** host the Pro version yourself for free, or use the cloud version
 - **MCP:** use it from Claude, ChatGPT, or Cursor, on every Cloud plan
 - **Custom objects, fields, and views:** as many as you want, on every plan
 - **Email and calendar sync:** with Google and Microsoft, from Pro
@@ -606,7 +606,7 @@ Here are Dex's main features:
 
 - **Contact sync:** builds your list from LinkedIn, Gmail, your calendar, and WhatsApp
 - **Keep-in-touch reminders:** so you don't lose touch with people
-- **Birthday alerts:** an easy reason to say hi
+- **Birthday alerts:** a prompt to send a short message
 - **LinkedIn sync:** up to 2,500 connections on Premium and 9,000 on Professional
 - **AI research:** look someone up before a meeting, with 10 credits a month on Premium
 - **Mail merge:** on Professional

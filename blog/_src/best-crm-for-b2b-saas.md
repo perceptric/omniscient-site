@@ -231,6 +231,7 @@ Here are Salesforce's main features:
 **Cons**
 
 - **Quotes and forecasts need Pro Suite:** It costs four times as much as Starter.
+- **Approvals need Core:** Built-in approval processes start at $195 a user.
 - **Limited automation on Pro Suite:** You get 5 flows for the whole company.
 - **Sales agents are an add-on:** They start at $150 a user on top of Core.
 
@@ -328,7 +329,7 @@ Pipedrive is a solid choice if you sell simple subscription plans and have a ste
 ```
 
 - **Best for:** Small teams that need a forecast at a low price
-- **Pricing:** Free for three users. Standard is $14 per user a month and Enterprise is $40, billed yearly. [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- **Pricing:** Free for three users. Standard is $14 per user a month, Professional is $23 and Enterprise is $40, billed yearly. [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
 
 Zoho CRM includes a lot on its lower plans. Standard has a sales forecast and automatic follow-ups by email, task, call or WhatsApp. HubSpot keeps both of those for Professional.
 
@@ -522,7 +523,7 @@ Here are Salesflare's main features:
 **Cons**
 
 - **Multi-step follow-ups need Pro:** They start at $49 a user.
-- **Permissions need Pro too:** Growth gives everyone the same access.
+- **Permissions need Pro too:** Growth doesn't let you control who can see or edit records.
 - **No MRR on deals:** Pipedrive is better for tracking recurring revenue.
 
 Salesflare is a good fit for a small team that sells by email. Four people on Pro pay $196 a month. If you need custom records for workspaces or subscriptions, look at Attio or Twenty.
@@ -614,7 +615,7 @@ For example, they could create a "seats used" field and update it through the AP
 
 Here are Twenty's main features:
 
-- **Open source:** host it yourself for free, or use the cloud version
+- **Open source:** host the Pro version yourself for free, or use the cloud version
 - **Custom objects, fields, and views:** as many as you want, on every plan
 - **MCP:** use it from Claude, ChatGPT, or Cursor, on every Cloud plan
 - **Workflows:** automate steps without code, on shared credits

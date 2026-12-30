@@ -10,7 +10,7 @@
     },
     {
       "id": "apollo-plans",
-      "claim": "Free $0 with no time limit, sending from Gmail only; Basic $49 a seat billed yearly; Professional $79 with AI, call recording and CRM links; everyone on the same plan; unused credits expire; 240M+ (240 million) contacts and 30M+ accounts; agents research, build lists, write outreach, follow up and book meetings, asking at key moments; works inside Claude and ChatGPT",
+      "claim": "Free $0 with no time limit, sending from Gmail only; Basic $49 a seat billed yearly; Professional $79, suggested for teams that need AI features, call recording and advanced CRM links; everyone on the same plan; unused credits expire; 240M+ (240 million) contacts and 30M+ accounts; agents research, build lists, write outreach, follow up and book meetings, asking at key moments; works inside Claude and ChatGPT",
       "status": "supported",
       "evidence": "https://www.apollo.io/pricing, https://www.apollo.io/ and docs/blog-tool-facts.md"
     },
@@ -142,7 +142,7 @@
     },
     {
       "id": "apollo-features",
-      "claim": "Apollo: email campaigns, shared credits and pipelines on every plan; Outlook on paid plans; Salesforce and HubSpot connections; AI features, call recording and advanced CRM integrations listed under Professional",
+      "claim": "Apollo: contact database, email campaigns, shared credits and pipelines on every plan, Free sends from Gmail only; Outlook on paid plans; Salesforce and HubSpot connections; included call recording minutes depend on the plan, and Apollo suggests Professional for teams that need call recording, AI features and advanced CRM integrations; AI notes on calls from Professional",
       "status": "supported",
       "evidence": "https://www.apollo.io/pricing (December 30, 2026)"
     },
@@ -157,6 +157,12 @@
       "claim": "Clay Flex $50 a month, monthly billing, with email campaigns; Free allows up to 200 rows a table; Launch adds more credits and job change signals",
       "status": "supported",
       "evidence": "https://www.clay.com/pricing (December 30, 2026)"
+    },
+    {
+      "id": "apollo-free-ai",
+      "claim": "Apollo Free has an AI Assistant with 5 chats and AI research at 1 credit a run",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing, opened in a browser (December 30, 2026), same reading as docs/blog-claims/best-free-ai-crm.json"
     }
   ]
 }

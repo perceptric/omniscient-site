@@ -109,7 +109,7 @@ Here are Apollo's main features:
 
 - **Enrichment and outreach together:** You don't need to move the list to a second tool.
 - **Free to test:** You can check its accuracy on a small list first.
-- **Useful beyond enrichment:** It also has deal pipelines, and Professional adds call recording.
+- **Useful beyond enrichment:** It also has deal pipelines, so you can track the sales that follow.
 
 **Cons**
 

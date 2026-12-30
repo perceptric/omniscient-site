@@ -169,7 +169,7 @@ Instantly is a sensible way to learn if cold email works for you. Expect to pay 
 
 Apollo combines a contact database with email campaigns and AI agents. The agents research companies, build a list, write the outreach and follow up, and they ask for your input at key moments.
 
-Apollo's pricing page lists AI features under Professional, so check what your plan includes before you count on them.
+Free includes a small amount of AI, with 5 assistant chats and research paid for with credits. Apollo suggests Professional for teams that rely on AI features, so it helps to check the limits on your plan first.
 
 Working this way takes a little more of your time than a fully automatic tool. In the first month it's time well spent, because you'll spot poor matches and weak wording before a buyer does.
 
@@ -192,7 +192,7 @@ Here are Apollo's main features:
 
 **Cons**
 
-- **AI features are listed on Professional:** That's $79 a seat, and everyone on the account needs the same plan.
+- **Heavier AI use points to Professional:** That's $79 a seat, and everyone on the account needs the same plan.
 - **Unused credits expire:** Slow months waste part of what you paid for.
 - **Gmail only on Free:** Outlook users have to start on a paid plan.
 
