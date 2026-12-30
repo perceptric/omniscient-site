@@ -100,6 +100,18 @@ Choose the top 20 by how much they could grow, as well as by what they spent las
 
 With 30 customers, you might remember the details yourself. With 200, you'll need a system. A shared spreadsheet with a notes column and a "next contact" date is a good start.
 
+Whichever you use, these are good moments to set a reminder for, because each one gives you a real reason to call:
+
+```graphic
+kind: rows
+# Moments worth a reminder
+A big event at the hotel | [= 2 days later] | Ask how it went, while the details are fresh
+A renovation planned for May | [= Before May] | Ask what will change in the lobby
+A delivery that will be late | [- Today] | Call with the news and two alternatives
+A customer who rarely calls | [~ This month] | Check whether something is bothering them
+A contact who changes companies | [+ This week] | Congratulate them, and meet whoever takes over
+```
+
 A CRM can take on more of this work. [Omniscient](/product/omniscience/) puts emails and meetings on the right customer's record by itself, so you can read what you last talked about before a visit. It can also [tell you](/product/prospecting/) when a contact moves to another company, which is a natural reason to get in touch. On the Pro plan, you can [ask](/product/ask-ai/) which customers you haven't spoken to for a while.
 
 ![A company record in Omniscient with facts from past conversations and the people who work there](/assets/blog/product/company-record.webp "A company record in Omniscient, with facts from past conversations")

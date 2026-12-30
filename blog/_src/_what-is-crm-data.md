@@ -95,6 +95,18 @@ Pick 20 customers at random and check five things on each:
 
 That's 100 checks. If 68 are fine, your score is 68%. It takes about an hour, and it also shows you which of the five questions fails most often, so you know what to fix first.
 
+Each question that fails points to a different fix:
+
+```graphic
+kind: rows
+# What to fix, by the check that failed
+No working email address | [= Fill in] | Look in recent emails, or ask on the next call
+The person has left | [= Replace] | Ask the company who took over, and add them
+More than one record | [= Merge] | Join them, so the history is in one place
+Nothing from the past six months | [~ Get in touch] | Call and ask how things are going
+No next step | [~ Assign] | Give the record an owner, who decides what happens next
+```
+
 Repeat the check with the same 20 customers in three months to see whether things have improved. You don't need special software to measure this. Fixing it is quicker with a tool that [finds duplicates and fills in what's missing](/product/clean-data/).
 
 ## How to keep your CRM data accurate

@@ -92,6 +92,18 @@ The second message is about Joel's own plans, and saying yes takes him very litt
 
 You can move on to selling when someone mentions a problem you can solve, or asks what you do. Be direct about it, so they know what you're offering: "That's something we make. Would you like to see it?"
 
+This guide sums up when to write and when to hold back:
+
+```graphic
+kind: rows
+# Should you send a message now?
+They just accepted your request | [- Wait] | Give it a few weeks, and comment on their posts first
+They posted about something you know | [= Comment] | Answer in public, with a detail from your own work
+They mentioned a plan or a change | [+ Write] | Offer something small, such as a photo or a tip
+They asked what you do | [+ Be direct] | Tell them, and ask if they'd like to see it
+You need sales this month | [~ Use another way] | Call or email first, and keep this for next season
+```
+
 ## What to measure
 
 Likes show that people saw a post, but they don't tell you whether it's helping sales. Count these once a month instead:

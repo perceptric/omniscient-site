@@ -87,6 +87,21 @@ Decision makers are busy and receive many sales messages, so relevance matters m
 
 It's short, it covers cost and risk, and it refers to something that's really happening at the company.
 
+Tim would need a different email about the same desks. Here's what each of them wants to read:
+
+```graphic
+kind: cols
+# One offer, two readers
+col: Tim, office manager | [= His move]
++ When the desks will arrive
++ How they make the move easier
++ What he can forward to Karen
+col: Karen, head of finance | [= Her budget]
++ A monthly amount, with nothing up front
++ Repairs included if one breaks
++ Desks can go back if the team gets smaller
+```
+
 **Try calling early or late in the day.** Before nine and after five, there may be nobody else to pick up, so a manager might answer their own phone.
 
 **Ask for an introduction.** "Tim suggested we speak" gives Karen a reason to listen. If Tim is happy to help, ask him to introduce you by email.

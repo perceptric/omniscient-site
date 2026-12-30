@@ -13,7 +13,7 @@ summary: "The 9 best CRMs for a business of one, what each costs for a year, and
 
 Freelance work often comes in waves. While you're busy with one project, there's little time to look for the next, and when it ends, your calendar can be empty. By then it's hard to remember who asked you to get in touch in the fall.
 
-A CRM helps you even that out. It stores your clients, your quotes and the date you promised to write to someone again. Most CRMs are built for sales teams, though, so many of them include far more than one person needs.
+A CRM helps you even that out. It stores your clients, your quotes and the date you promised to write to someone again. Many CRMs are built for sales teams, though, so they can include far more than one person needs.
 
 This guide covers the 9 best CRMs for freelancers, with what each does well, where it falls short and what it costs one person for a full year. Four of them are free. It'll also help you work out whether you need a CRM yet.
 
@@ -92,7 +92,7 @@ Here are Bigin's main features on the free plan:
 
 - **Calls included:** You can make and record calls without another app.
 - **Free booking page:** Clients pick a time themselves, which saves a few messages each time.
-- **Affordable upgrade:** Express costs $84 a year, less than any other paid plan in the table.
+- **Affordable upgrade:** Express costs $84 a year, less than any paid price in the table.
 
 **Cons**
 
@@ -100,7 +100,7 @@ Here are Bigin's main features on the free plan:
 - **Email needs Express:** Your inbox isn't connected on the free plan.
 - **One pipeline:** If you sell courses as well as client work, both have to share it.
 
-Bigin is the best starting point for most freelancers. You can set it up in an afternoon and use it for free, then pay $84 a year if you want your email connected. If you'd like contacts to be created from your inbox at no cost, look at Attio.
+Bigin is the best starting point on this list. You can set it up in an afternoon and use it for free, then pay $84 a year if you want your email connected. If you'd like contacts to be created from your inbox at no cost, look at Attio.
 
 ### 2. Capsule
 
@@ -128,7 +128,7 @@ Here are Capsule's main features:
 
 - **Quick to learn:** The free plan has few settings, so you can start with your client list right away.
 - **Two free users:** An assistant or accountant can have access too.
-- **Accounting connections:** It works with the invoicing tools many freelancers already use.
+- **Accounting connections:** It works with Xero and QuickBooks, so client records and invoices stay close.
 
 **Cons**
 
@@ -166,7 +166,7 @@ Here are HubSpot's main features on the free plan:
 
 **Cons**
 
-- **Automatic follow-ups are out of reach:** They need Professional, from about $100 a month plus $1,500 for onboarding.
+- **Automatic follow-ups are out of reach:** They need Professional, at $90 to $100 a month depending on how you pay, plus $1,500 for onboarding.
 - **Complex for one person:** The menus cover marketing, sales and support, and you may only need contacts and forms.
 
 HubSpot is an excellent free choice if your website brings in enquiries. Stay on Free for as long as it covers your needs, because Starter costs from $240 a year and the next plan is far more. If you find work through people you know, Dex will be more useful.
@@ -201,7 +201,7 @@ Here are Attio's main features on the free plan:
 
 **Cons**
 
-- **Setup can take a while:** There are many options, and most freelancers won't need them all.
+- **Setup can take a while:** There are many options, and you may not need them all.
 - **Sequences need Pro:** Automatic follow-ups cost $100 a month, billed yearly.
 - **Limited email sharing on Free:** Partners only see the subject lines of your emails.
 
@@ -318,7 +318,7 @@ folk is a good fit if you send pitches every week, and Standard costs $288 a yea
 - **Best for:** Freelancers who want to choose their next clients
 - **Pricing:** Email is $39 a month billed yearly, or $47 month to month
 
-[Omniscient](/) is an agentic CRM that finds potential clients, helps you contact them and tracks the deals that follow. Most tools on this list only manage the clients you already have.
+[Omniscient](/) is an agentic CRM that finds potential clients, helps you contact them and tracks the deals that follow. Most tools on this list focus on the clients you already have.
 
 You describe who you'd like to work with in plain words. A freelance web designer could ask for "marketing managers at furniture brands with 20 to 100 people". You get a list with names, companies and verified work emails:
 
@@ -406,7 +406,7 @@ Monthly prices can look small, so here's what each one adds up to over a year:
 
 ![Bar chart of yearly prices for one person: Bigin, Capsule, HubSpot and Attio $0, Dex $144, Less Annoying CRM $180, folk $288, Omniscient $468 and Streak $588](/assets/blog/best-crm-for-freelancers/one-year.svg "What one person pays for a year")
 
-To judge whether a paid tool is worth it, compare it with the value of one extra project. If a typical project brings in $1,200, then one more would pay for a $180 CRM for over six years. If a free plan does the same job for you, choose that.
+To judge whether a paid tool is worth it, compare it with the value of one extra project. If a project brings in $1,200, for example, then one more would pay for a $180 CRM for over six years. If a free plan does the same job for you, choose that.
 
 ## Which past clients should you write to first?
 
@@ -427,7 +427,7 @@ Say you have 34 past clients, and nine of them are in the first group. If you ha
 
 ## What to do when a client says "we'll get back to you"
 
-They usually mean it, but other priorities come up. Wait about six working days, then send a message that's easy to answer:
+They may well mean it, but other priorities come up. Wait about six working days, then send a message that's easy to answer:
 
 > Hi Priya! I'd still love to do the new product pages. I've kept March 14 to 25 open for you until this Friday. If it's moved to later in the year, just reply "later" and I'll check back in June.
 
@@ -439,7 +439,7 @@ Then put the June date in your CRM and follow up when it arrives. Keeping that p
 
 ## Which CRM is best for freelancers?
 
-For most freelancers, **Bigin** is the best choice. It's free for one person, and it has a pipeline, a booking page and a phone.
+**Bigin** is the best choice to start with. It's free for one person, and it has a pipeline, a booking page and a phone.
 
 - For something simpler, try **Capsule**.
 - If clients find you through your website, choose **HubSpot**.
@@ -455,7 +455,7 @@ A: Yes, there are a few. Bigin is free for one user, Capsule and HubSpot are fre
 Q: Can a freelancer use a spreadsheet as a CRM?
 A: Yes, if you have fewer than about 30 people to keep track of. Add a column called "write again on" and sort by it once a week. When you start forgetting to open it, it's time for a CRM.
 Q: Do freelancer CRMs include invoicing?
-A: Most don't. Capsule links to Xero and QuickBooks, and Bigin has QuickBooks and payment links from its Express plan. If invoices and contracts take up most of your admin time, look for an all-in-one tool made for freelancers.
+A: Often not. Capsule links to Xero and QuickBooks, and Bigin has QuickBooks and payment links from its Express plan. If invoices and contracts take up most of your admin time, look for an all-in-one tool made for freelancers.
 Q: How often should you contact past clients?
 A: Every three months is a good start for the ones you'd like to work with again. Keep it short, and share something useful or kind.
 ```

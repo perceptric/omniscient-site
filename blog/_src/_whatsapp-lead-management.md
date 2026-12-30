@@ -122,9 +122,9 @@ At that point, connect your number to a shared system. The right choice depends 
 
 **Already in HubSpot or Pipedrive.** Both connect to WhatsApp Business on some of their plans. It makes sense to check what your plan includes before you pay for another tool.
 
-**Selling to companies by email, in meetings and on WhatsApp.** [Omniscient](/) is an agentic CRM made for this. A [new number that writes in](/product/whatsapp/) becomes a new person with their WhatsApp name, and the chat stays on that person's record, beside the emails. You can link them to a company, add a deal with a stage and an owner, and ask in plain words what they said about the roof.
+**Selling to companies by email, in meetings and on WhatsApp.** [Omniscient](/) is an agentic CRM made for this. A [new number that writes in](/product/whatsapp/) becomes a new person with their WhatsApp name, and the chat stays on that person's record, beside the emails. You can link them to a company and add a deal with a stage and an owner. On the Pro plan, you can also ask in plain words what they said about the roof.
 
-Plans start at $39 per seat a month, billed yearly. You need a WhatsApp Business number, and Omniscient doesn't make calls. If you run a shop that gets hundreds of quick questions a day, a chat tool is a better fit.
+Plans start at $39 per seat a month, and Pro is $139, both billed yearly. You need a WhatsApp Business number, and Omniscient doesn't make calls. If you run a shop that gets hundreds of quick questions a day, a chat tool is a better fit.
 
 ![A pipeline in Omniscient with deals in stages](/assets/blog/product/pipeline-board.webp "A pipeline in Omniscient, with a stage and an owner for every deal")
 

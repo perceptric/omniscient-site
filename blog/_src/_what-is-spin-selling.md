@@ -108,6 +108,17 @@ When you show her the product, start with the part that answers what she said. I
 
 SPIN covers the asking, which is one part of a sales conversation. In Rackham's description, you open the conversation, ask your questions, show how you can help with what came up, and then get a commitment to a next step.
 
+Here's how those four stages look in the sale to Ruth:
+
+```graphic
+kind: rows
+# The four stages of Ruth's sale
+Open | [= Start] | Say who you are and ask if she has time for a few questions
+Ask | [= SPIN] | Learn that two people wait up to five hours, three mornings a week
+Show | [= Your product] | Open the screen with the exact arrival time first
+Agree | [+ Next step] | Try it in her store for two weeks in March
+```
+
 That last part matters in larger sales, because the person you're talking to often can't sign on the day. A good close for Ruth's call would be "Shall we try it in your store for two weeks in March?" It gives her something small to agree to and something concrete to take to her manager.
 
 ## How to use SPIN so it feels natural
@@ -121,6 +132,18 @@ That last part matters in larger sales, because the person you're talking to oft
 **Know when to stop on implications.** If someone says "yes, we know it's costing us a lot", they've already seen the problem. Pressing further can feel uncomfortable, so move on to what a solution would be worth.
 
 **Skip steps that are already answered.** If Ruth opens with "we're losing customers on delivery mornings", she has covered the situation, the problem and part of the implication. Go to need-payoff questions.
+
+If you're not sure where to go next in a call, let the customer's last answer guide you:
+
+```graphic
+kind: rows
+# What you hear, and what to ask next
+"They give us a window, seven to noon" | [= Problem] | "How does that work for you?"
+"It's difficult" | [= Implication] | "What do your staff do while they wait?"
+"Yes, we know it's costing us a lot" | [+ Need-payoff] | "What would you do if you knew the time?"
+"We're losing customers on delivery mornings" | [+ Need-payoff] | "What would change if that stopped?"
+"Here's our list of requirements" | [~ Answer first] | Go through their list, then ask your questions
+```
 
 ## When another approach works better
 

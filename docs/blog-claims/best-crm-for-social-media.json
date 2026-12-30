@@ -169,6 +169,18 @@
       "claim": "HighLevel takes in Facebook and Instagram lead ads directly once the page is connected and the form fields are mapped; without proper mapping lead data may not sync correctly",
       "status": "supported",
       "evidence": "https://help.gohighlevel.com/support/solutions/articles/155000003095-workflow-trigger-facebook-lead-form-submitted and https://help.gohighlevel.com/support/solutions/articles/155000005064-getting-started-setup-facebook-and-instagram-lead-ads (read December 30, 2026)"
+    },
+    {
+      "id": "hl-comments",
+      "claim": "Workflows can start from a Facebook or Instagram comment and reply in the comments or by DM",
+      "status": "supported",
+      "evidence": "https://help.gohighlevel.com/support/solutions/articles/155000002055-guide-to-facebook-instagram-comment-automation-ai (read December 30, 2026)"
+    },
+    {
+      "id": "pd-leadads",
+      "claim": "Pipedrive's Outfunnel marketing sync adds Facebook Lead Ads submissions (Facebook and Instagram campaigns) as contacts, leads or deals; on all plans from Lite; no separate account",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/outfunnel-sync-pipedrive-facebook-leads (read December 30, 2026)"
     }
   ]
 }

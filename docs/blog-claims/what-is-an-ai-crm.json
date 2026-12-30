@@ -460,9 +460,15 @@
     },
     {
       "id": "zoho-prices",
-      "claim": "Zoho CRM: Free: $0/month, up to 3 users; Standard, Professional, Enterprise, Ultimate: US prices don't load for our reader, so link \"See Zoho's pricing\"",
+      "claim": "Zoho CRM: Free: $0/month, up to 3 users; Standard $14/user/month billed annually, Professional $23, Enterprise $40",
       "status": "supported",
-      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser December 30, 2026; docs/blog-prices.md)"
+    },
+    {
+      "id": "zoho-team-of-3",
+      "claim": "Three people on Zoho CRM Professional cost $69 a month billed annually",
+      "status": "math",
+      "evidence": "3 x $23"
     },
     {
       "id": "zoho-trial",
@@ -703,6 +709,12 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "day-ai-three-agents",
+      "claim": "Three Day AI Professional agents cost $180 a month; one costs $720 for the year",
+      "status": "math",
+      "evidence": "3 x $60 and 12 x $60"
     }
   ]
 }

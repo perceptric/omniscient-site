@@ -44,6 +44,12 @@
       "claim": "Notes and quotes from calls; ask questions and see quote and date; both from the Pro plan",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/meetings/, https://tryomniscient.com/product/ask-ai/ and docs/omniscient-description.md"
+    },
+    {
+      "id": "years",
+      "claim": "Savings of $10,000 a year against a $14,000 price: $4,000 to go after 1 year; $20,000 saved and $6,000 ahead after 2; $30,000 saved and $16,000 ahead after 3",
+      "status": "math",
+      "evidence": "From the sample payback"
     }
   ]
 }

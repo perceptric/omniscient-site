@@ -147,7 +147,7 @@ If customers have already placed orders and you need money for equipment or stoc
 
 Think about your long-term plan too. Angels earn their return when a company is sold or grows a lot. If you'd like to build a profitable business that stays small, say so early. It's a good plan, but an angel's money probably won't suit it.
 
-This guide can help you choose where to look for money first:
+If you're still deciding, these questions can help you choose where to look for money first:
 
 ```tree
 # Which kind of funding fits your plan?

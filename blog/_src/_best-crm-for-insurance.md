@@ -49,7 +49,7 @@ If you have neither, start with the AMS, because you need an accurate record of 
 
 ## What to look for in an insurance CRM
 
-- **Renewal dates:** It should store the date and remind you well before it. For most offices, this matters more than anything else on the list.
+- **Renewal dates:** It should store the date and remind you well before it. For an office that lives on renewals, put this first.
 - **Custom fields:** You'll need at least the carrier, policy type, premium and renewal month.
 - **Life events:** A new driver, a new roof or a new business can change what a client needs, so there should be a clear place to record it.
 - **Separate pipelines:** Keep new quotes and renewals on different boards. When they share one, renewals are easy to overlook.
@@ -174,7 +174,7 @@ Here are Less Annoying CRM's main features:
 
 **Cons**
 
-- **No automatic renewal emails:** Its pages don't mention them, so expect reminders and send the messages yourself.
+- **Automatic renewal emails aren't listed:** Its pages don't mention them, so expect reminders and send the messages yourself.
 - **No carriers or commissions:** It isn't an agency system, and you'd still need one for policy records.
 
 Choose Less Annoying CRM if your main problem is forgetting to call people back. Four people pay $60 a month before tax, and there's a 30-day trial with no card. Offices that want hands-off email campaigns should look at HubSpot.
@@ -275,9 +275,9 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Offices with someone who enjoys setting up software
 - **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
 
-Zoho CRM can be shaped around insurance more closely than most general CRMs, because you can create a custom module (a new type of record) called Policies. Each policy gets a carrier, a premium and an end date, and links to the client. A family with a house, two cars and a boat would have four policies under one name.
+Zoho CRM can be shaped around insurance, because you can create a custom module (a new type of record) called Policies. Each policy gets a carrier, a premium and an end date, and links to the client. A family with a house, two cars and a boat would have four policies under one name.
 
-Add an automation that reminds you before each end date, and you'll cover the renewal side of an agency system at a much lower price. The work is in the setup, so decide who will build and maintain it.
+Add an automation that reminds you before each end date, and you'll cover the renewal reminders an agency system would give you, at a lower price. The work is in the setup, so decide who will build and maintain it.
 
 Here are Zoho CRM's main features:
 
@@ -298,7 +298,7 @@ Here are Zoho CRM's main features:
 
 **Cons**
 
-- **Setup takes a few days:** Someone has to build the modules, fields and reminders before the office can use them.
+- **Setup takes work:** Someone has to build the modules, fields and reminders before the office can use them.
 - **Free plan stops at three people:** An office of four has to start on Standard.
 - **Limited custom fields:** Standard allows 10 per module, so plan which policy details you need.
 
@@ -329,7 +329,7 @@ Here are Freshsales' main features:
 **Pros**
 
 - **Calling on the lowest plan:** The phone is built in from Growth, with no separate dialer to connect.
-- **Lowest paid price here:** At $9 a user, it's affordable for a new office.
+- **A low starting price:** At $9 a user, it's affordable for a new office.
 - **Scoring for busy days:** On Pro, you can sort a long list and call the best leads first.
 
 **Cons**
@@ -372,13 +372,13 @@ Here are Salesforce's main features:
 
 - **High price:** The insurance edition is $500 per person a month.
 - **Needs an administrator:** Someone has to set it up and maintain it.
-- **Too much for a small office:** Most of what you'd pay for is meant for larger teams.
+- **Too much for a small office:** The insurance edition would cost four people $2,000 a month.
 
 Salesforce is right for a large brokerage, for example one with a hundred people and its own IT team. An office of four will get what it needs from almost any other tool on this list for much less.
 
 ## How much does an insurance CRM cost?
 
-Here's what an office of four would pay each month:
+Here's what an office of four would pay each month with five of these tools:
 
 ![Monthly price for an office of four: Freshsales $36, Less Annoying CRM $60, HubSpot $80, Salesforce Pro Suite $400, Omniscient $556](/assets/blog/best-crm-for-insurance/office-of-four.svg)
 

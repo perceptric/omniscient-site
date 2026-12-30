@@ -40,7 +40,7 @@ Salesforce Health Cloud | [~ Ask] | Its page calls it HIPAA-ready, so ask about 
 Nutshell | [= Not listed] | Its healthcare page doesn't mention a BAA
 ```
 
-There's also a simpler approach that suits many small clinics: keep patients out of the CRM and only track the people who refer them. A note such as "Dr. Osei, three referrals in May" helps you follow up and doesn't identify a patient.
+There's also a simpler approach that can suit a small clinic: keep patients out of the CRM and only track the people who refer them. A note such as "Dr. Osei, three referrals in May" helps you follow up and doesn't identify a patient.
 
 A signed BAA is only one of your duties under HIPAA. Ask whoever handles compliance for you to check your plan before anyone enters health details.
 
@@ -95,16 +95,16 @@ Here are Less Annoying CRM's main features:
 **Pros**
 
 - **BAA on every account:** You don't have to move to a higher plan to get the agreement.
-- **Quick to learn:** With one plan and a simple contact page, new staff can start using it within a morning.
+- **Simple to explain:** Every feature is in one plan, and each contact's history is on one page.
 - **Free phone support:** You can call for help even during the trial.
 
 **Cons**
 
-- **Reminders only:** Its pages don't mention automatic follow-up series, so staff send each message.
+- **Automatic follow-up series aren't listed:** Its pages don't mention them, so plan for staff to send each message.
 - **Limited fields for health data:** Protected information is only allowed in the places the BAA names.
-- **Basic by design:** There's no advanced automation or marketing to grow into.
+- **No view-only price:** Everyone pays $15, including staff who only look something up now and then.
 
-Less Annoying CRM is the best starting point for most small clinics. Six people pay $90 a month before tax, and the 30-day trial doesn't need a card. If you want automatic email series or heavy advertising tools, consider HubSpot.
+Less Annoying CRM is the best starting point for a small clinic. Six people pay $90 a month before tax, and the 30-day trial doesn't need a card. If you want automatic email series or heavy advertising tools, consider HubSpot.
 
 ### 2. Nutshell
 
@@ -274,7 +274,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Clinics on a small budget with someone to handle setup
 - **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
 
-Zoho CRM is a customizable general CRM, and it lists HIPAA support on its Standard plan, which is unusual at this price. You email its legal team for the BAA template, and Zoho says no patient information should be entered until it's signed.
+Zoho CRM is a customizable general CRM, and it lists HIPAA support on its Standard plan. You email its legal team for the BAA template, and Zoho says no patient information should be entered until it's signed.
 
 The rest of the setup is your responsibility. You choose which fields hold health information so they're encrypted, decide who can see them and turn on two-step login. It's worth having one person do this and a second person check it, since the protection only works once it's switched on.
 
@@ -393,7 +393,7 @@ This process works in any of these tools, and it doesn't involve a single patien
 5. Say thank you quickly: Send a note in the same week as the referral, so they know it was appreciated.
 ```
 
-The third step is often the most productive. When a practice stops referring, the usual reason is simple: the person who knew you has moved on, and their replacement hasn't heard of you. A short visit can fix that.
+The third step is often the most productive. When a practice stops referring, it may be that the person who knew you has moved on, and their replacement hasn't heard of you. A short visit can fix that.
 
 If you're not sure how to introduce yourself, you could say something like this:
 

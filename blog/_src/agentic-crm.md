@@ -149,7 +149,7 @@ The two groups are moving closer together, since HubSpot and Salesforce now sell
 
 ## How much does an agentic CRM cost?
 
-A team of five pays anywhere from $60 to $1,725 a month for the tools in this guide with public prices, on yearly billing. The low end is Day AI, with one agent and four free teammates. The high end is Salesforce Core with its sales agents. Omniscient sits between them, at $195 a month on Email or $695 on Pro.
+A team of five might pay anywhere from $60 to $1,725 a month on yearly billing. The low end is Day AI, with one agent and four free teammates. The high end is Salesforce Core with its sales agents. Omniscient sits between them, at $195 a month on Email or $695 on Pro.
 
 The gap is wide because vendors charge for different things:
 

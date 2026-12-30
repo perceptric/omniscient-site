@@ -45,6 +45,16 @@ Challengers share something useful about the customer's business before they tal
 
 The insight stays the same, but each person hears the part that affects their work. An owner will want to know about margin. An operations manager cares about staffing on the busiest day, and a finance lead will ask to see the calculation.
 
+For the laundry, the same insight could be told in three ways:
+
+```graphic
+kind: rows
+# One insight, three listeners
+Owner | [= Margin] | "You pay for machines and vans all week, and need them all on one day"
+Operations manager | [= Staffing] | "Your busiest day means overtime, and later shifts are quiet"
+Finance lead | [= The calculation] | "Here's how much of the week's work lands on one day, and what that costs"
+```
+
 ### Take control
 
 Challengers are comfortable discussing money early, and they'll say when they think a plan won't work. If a buyer asks for a quote straight away, a Challenger might suggest ten minutes on their needs first, and explain that a price sent today would be a guess.

@@ -78,6 +78,18 @@ A short answer written for one person is more helpful than a 40-page brochure se
 
 Your champion has to explain the purchase to several colleagues without you. Give her half a page she can forward, covering the problem, what it costs today, what you propose and what it would take. Then ask which questions she expects and practice the answers together. An hour spent on this can save weeks later.
 
+For the patient lifts, her half page could look like this:
+
+```graphic
+kind: rows
+# Half a page the head nurse can forward
+The problem | [= Why now] | Two people at Elm House are off with back injuries
+What it costs today | [~ Ask finance] | Sick days times the cost per day, in their own figures
+What we propose | [+ Small start] | Two lifts at Elm House for six weeks
+What it would take | [= Their part] | Staff time each transfer and record the sick days
+Who repairs it | [= Attached] | The repair contract, with the number to call on a Sunday
+```
+
 ### 5. Bring everyone together once
 
 If people only share their views at the end, disagreements appear when it's hardest to solve them. Arrange a short meeting about halfway through, with the lift in the room. The night staff can then explain to finance what a difficult transfer is like, which is more convincing than hearing it from a supplier.

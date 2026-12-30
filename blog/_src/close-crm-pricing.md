@@ -274,7 +274,7 @@ The Chrome extension comes with every plan. In Gmail, it shows who's in the emai
 
 ![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "The people in an email, next to your inbox")
 
-Otto can also draft replies from what it knows about the customer. Say a buyer asks for a price in one email, and her IT person asks about single sign-on in another. Otto drafts one reply that answers both:
+On Pro, Otto can also draft replies from what it knows about the customer. Say a buyer asks for a price in one email, and her IT person asks about single sign-on in another. Otto drafts one reply that answers both:
 
 ![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft from Otto. The rep edits it and presses send.")
 
@@ -295,7 +295,7 @@ Everything is saved in [Omniscience](/product/omniscience/), a shared memory of 
 
 Automated follow-ups are the clearest point of comparison. Close includes them from Growth at $99, and Omniscient includes them from Email at $39.
 
-Omniscient has limits to weigh too. It's newer than Close, there's no free plan, and call notes are only on Pro.
+Omniscient has limits to weigh too. It's newer than Close, there's no free plan, it doesn't send bulk marketing email, and call notes start on Pro.
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=close-crm-pricing&start=crm)**
 
@@ -324,7 +324,7 @@ For a team that sells by phone, yes. These are the points that should carry the 
 - **You work through call lists every day:** Growth.
 - **You have a manager who coaches live calls:** Scale.
 
-If your team mostly sells by email and in meetings, much of what you'd pay for in Close is calling you won't use. A CRM with [lead finding](/product/find-leads/) and saved [skills](/product/skills/) for each sales job, like Omniscient, is likely to suit you better.
+If your team mostly sells by email and in meetings, much of what you'd pay for in Close is calling you won't use. A CRM like Omniscient, with [lead finding](/product/find-leads/) on every plan and saved [skills](/product/skills/) for each sales job on Pro, is likely to suit you better.
 
 If you're between two plans, count how many calls your team made last week and compare it with the cost per call shown above. Then try the plan on monthly billing before you commit to a year. With real usage numbers in hand, the choice should feel much easier.
 

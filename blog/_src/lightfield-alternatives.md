@@ -151,7 +151,7 @@ Here are Omniscient's main features:
 - **Public prices with AI included:** [The pricing page](/pricing/) lists each plan, and you can try Pro before you pay.
 - **Proof behind every deal update:** The buyer's own words sit next to each suggested change.
 - **A lower cost for each new hire:** A sixth person costs $139 a month on Pro, compared with $200 for an extra capture seat on Lightfield.
-- **Leads and deals in one place:** The person you emailed last week is already in the pipeline when they reply.
+- **Leads and deals in one place:** The people you email are already in the CRM when they reply, with the full thread on their record.
 
 **Cons**
 

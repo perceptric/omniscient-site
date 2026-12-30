@@ -105,6 +105,17 @@ To earn the same from new business, you'd need more than three new customers at 
 
 **Check what your team is rewarded for.** If salespeople are paid for every extra, customers may end up with things they don't need. Measuring how many customers stay as well keeps the incentives in balance.
 
+Before you make an offer, you can run through these four questions:
+
+```graphic
+kind: cards
+# Is this offer ready to make?
+search | Does it solve a problem they have? | You can name it, such as a long line in a short break
+clock | Is the timing right? | They've used what they bought, and no complaint is open
+doc | Can you explain it in one sentence? | Say what it's for, and leave out words like "premium"
+check | Is it easy to say no? | You've told them what happens if they keep what they have
+```
+
 ## Whose job is it?
 
 In small companies, it can be whoever knows the customer. In larger ones it can fall between two teams, since sales is busy with new customers and customer success may not feel comfortable selling.

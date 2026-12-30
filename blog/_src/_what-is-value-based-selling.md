@@ -80,6 +80,17 @@ Now the price has something to be compared with. The door costs $14,000 and save
 
 The calculation is $14,000 ÷ $10,000 = 1.4 years, and 1.4 × 12 is 16.8 months. If your product lasts much longer than the payback period, tell the customer, since every month after that is a saving.
 
+It can help to show the customer how that adds up over time:
+
+```graphic
+kind: rows
+# The $14,000 door, year by year
+After 1 year | [~ $4,000 to go] | $10,000 saved so far
+After about 17 months | [= Paid back] | The savings have covered the price
+After 2 years | [+ $6,000 ahead] | $20,000 saved so far
+After 3 years | [+ $16,000 ahead] | $30,000 saved so far
+```
+
 ### Step 5: Write it down for the person who wasn't there
 
 The warehouse manager is convinced, but the finance director hasn't seen the ice on the floor. Send half a page that includes:

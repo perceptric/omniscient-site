@@ -13,7 +13,7 @@ summary: "Twelve small changes to how you write, follow up and share WhatsApp ch
 
 WhatsApp can be one of the fastest ways to move a sale forward, because people usually read a chat message soon after it arrives. It's also a personal space for most of them, so how you write matters more than it does in email.
 
-These 12 tips will help you get permission, write messages that are easy to answer, follow up at a good pace and share chats with your team. Each one comes with an example you can adapt, and most take less than a minute.
+These 12 tips will help you get permission, write messages that are easy to answer, follow up at a good pace and share chats with your team. You'll find example messages to adapt along the way, and most of the tips take less than a minute.
 
 **The WhatsApp tips that help sales teams most: write only to people who said yes to it, put your reason in the first message, ask one question at a time, agree on the next step before the chat ends, and save the chat where your colleagues can find it.**
 
@@ -132,7 +132,7 @@ You don't need to change everything at once. Pick the row that's closest to your
 kind: rows
 # Where to begin, by situation
 You work alone | [= Tips 4 and 9] | They cost nothing, and you can use them in your next message
-You're on a team | [= Tips 12 and 2] | Share the chats first, then move everyone to a business number
+You're on a team | [= Tips 2 and 12] | Get a business number, then connect it so everyone can see the chats
 Customers have stopped answering | [= Tips 1 and 10] | Check that they agreed to WhatsApp, and how often you wrote
 ```
 

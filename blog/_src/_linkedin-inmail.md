@@ -102,7 +102,7 @@ Here's how that looks in five common situations.
 
 > **Subject:** Your first packaging order at Lumen
 >
-> Hi Theo, congratulations on the new role. If you're reviewing your box supplier, it's worth asking for the unit price at half the quantity, since it shows how much you'd save by ordering less often. I'm happy to send you our prices to compare. Would that be useful?
+> Hi Theo, congratulations on the new role. If you're reviewing your box supplier, it's worth asking for the unit price at half the quantity, since it shows what smaller, more frequent orders would cost you. I'm happy to send you our prices to compare. Would that be useful?
 
 ### 3. You know a common problem in their trade
 

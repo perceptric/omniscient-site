@@ -76,6 +76,17 @@ Give them time to talk, and don't rush to the next question. Useful details ofte
 
 If one person is worried about language, that may be specific to them. If three out of five mention it, it belongs in the persona. Keep the points that came up only once in a separate note, in case later conversations confirm them.
 
+If you're unsure about a detail, this guide can help you decide:
+
+```graphic
+kind: rows
+# Does this detail belong in the persona?
+Three of five customers mention it | [+ Keep] | It's a pattern, so write it in their words
+Only one customer mentions it | [~ Set aside] | Put it in a separate note until others confirm it
+Your team believes it, but no customer said it | [~ Label it] | Mark it as a guess and ask in the next call
+It wouldn't change what you write or say | [- Leave out] | Age, hobbies and school often fall here
+```
+
 ### 5. Fill one page
 
 Use the seven rows from the example above. Give the persona an ordinary first name, so colleagues can ask "would Rosa understand this?" when they review an email or a web page.

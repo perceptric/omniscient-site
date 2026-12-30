@@ -59,12 +59,12 @@ Omniscient | tryomniscient.com | No | Facebook, Instagram | [$117](/pricing/) | 
 Zoho CRM | zoho.com | Facebook and X | With its free add-on | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | Ads on a small budget
 respond.io | respond.io | DMs | Meta and TikTok ads | [$79](https://respond.io/pricing) | Answering as a team
 folk | folk.app | Not listed | Through Zapier | [$72](https://www.folk.app/pricing) | Working with creators
-Pipedrive | pipedrive.com | Not listed | Through Zapier or Outfunnel | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Slow, bigger sales
+Pipedrive | pipedrive.com | Not listed | Facebook, Instagram | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Slow, bigger sales
 ```
 
 ![Monthly price for a workshop of three: HubSpot $60, folk $72, Kommo $75, respond.io $79, HighLevel $97, Omniscient $117](/assets/blog/best-crm-for-social-media/three-people.svg)
 
-Zapier and Outfunnel, which appear in the table, are separate tools that pass information between apps. They may be an extra bill.
+Zapier, which folk uses for ad forms, is a separate tool that passes information between apps. It may be an extra bill.
 
 ### 1. Kommo
 
@@ -151,7 +151,7 @@ HighLevel brings texts, Messenger, Instagram DMs, WhatsApp and website chat into
 
 If you miss a call, it can text the person to say you'll call back, which gives them a reason to wait for you. You can also schedule social posts, and the price stays the same when you hire someone.
 
-Comments are covered too. A workflow can start when someone comments on your Facebook or Instagram post and answer them by DM. HighLevel's help pages say that DM has to go out within 7 days of the comment.
+Comments are covered too. A workflow can start when someone comments on your Facebook or Instagram post, then reply under the comment or by DM.
 
 It's a broad product that's also sold to marketing agencies, so expect menus and settings that don't apply to a small business.
 
@@ -352,7 +352,7 @@ Pipedrive is a sales CRM built around a visual board. It suits orders with sever
 
 Each order is a card that you move along as things happen. You can schedule the next call, and cards that haven't moved for a while can turn red once you switch that on.
 
-Forms from your Facebook ads can come in through Zapier or Outfunnel, an app that syncs marketing tools with Pipedrive. DMs aren't listed among its features, so you'd copy the important ones over by hand.
+Forms from your Facebook and Instagram ads can come in through its marketing sync, on every plan. Each one can become a contact, a lead or a deal. DMs aren't listed among its features, so you'd copy the important ones over by hand.
 
 Here are Pipedrive's main features:
 
@@ -370,11 +370,11 @@ Here are Pipedrive's main features:
 
 - **Every open order on one board:** You can see what's waiting and what's due next.
 - **Stalled orders stand out:** The rotting setting shows which customers need a call.
-- **Simple to learn:** A small team can start using the board with little training.
+- **Ad forms on every plan:** Facebook lead forms sync to Pipedrive without a separate connector.
 
 **Cons**
 
-- **Ad forms need a connector:** That adds a connection to maintain, and possibly a bill.
+- **No DMs or comments listed:** Conversations have to be copied in by hand.
 - **No free plan:** You'll need to choose a paid plan after the trial.
 - **Email sync isn't on Lite:** It starts on Growth, along with automations.
 

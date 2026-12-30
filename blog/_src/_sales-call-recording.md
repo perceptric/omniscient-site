@@ -98,7 +98,7 @@ In person | [= Notes] | Or ask first. Some people speak less freely with a phone
 
 **Microsoft Teams** records from the meeting controls: select More actions, then Record. Everyone is notified automatically when you start, and you can turn on a live transcript as well ([Microsoft's help page](https://support.microsoft.com/en-us/teams/meetings/start-stop-and-find-meeting-recordings-in-microsoft-teams)).
 
-It's still a good idea to ask in person, because a notification tells people about the recording without giving them a chance to answer.
+It's still a good idea to ask out loud, because a notification tells people about the recording without giving them a chance to answer.
 
 ### Phone calls
 

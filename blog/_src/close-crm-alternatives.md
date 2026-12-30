@@ -5,29 +5,25 @@ target_keyword: "close crm alternatives"
 meta_description: "Compare the 11 best Close CRM alternatives in 2027, with pros, cons and prices for each. See which ones include calling, and what a team of four would pay."
 type: alternatives
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "The 11 best Close CRM alternatives, which ones you can still call from, their main features, and what a team of four would pay."
 ---
 
 # 11 Best Close CRM Alternatives in 2027
 
-How many calls does your team really make in a day?
+The right Close CRM alternative depends mostly on how much your team still uses the phone. Close is built for calling, and it's very good at it. If your reps dial from morning to evening, staying may be the best choice.
 
-I'd answer that before you look at a single alternative. Close is built around the phone, and if your reps dial from morning to evening, it's really good at that. You might not need to leave at all.
+Many teams pay for a dialer and then win most of their deals over email and video calls. If that sounds like yours, another CRM can cover more of your work, and some cost a lot less.
 
-But a lot of teams pay for a dialer and then win most of their deals over email and Zoom. If that's you, there are CRMs that will do more for you, and some of them cost a lot less.
-
-So in this post, I'll go over the 11 best Close CRM alternatives, what happens to your calls on each one, and what a team of four would pay.
-
-Omniscient is on this list and it's our own product, so I'm obviously a bit biased. It also doesn't have a dialer, so I'll tell you right now that it's not for everyone.
+This guide compares the 11 best Close alternatives, with the main features, pros and cons of each. You'll also see which ones include calling and what a team of four would pay.
 
 ## What is a Close CRM alternative?
 
 **A Close CRM alternative is a sales CRM that tracks leads and deals by logging your calls, emails, and meetings on each record.** If you switch, your leads, contacts, opportunities, and notes come with you.
 
-There's one thing that trips people up here. Some CRMs let you make calls. Others just keep a record of calls you made somewhere else. A tool can write you a beautiful call summary and still have no phone in it.
+One difference is easy to miss. Some CRMs let you make calls, and others only keep a record of calls you made somewhere else. A tool can write a detailed call summary and still have no phone in it, so check this first.
 
-Here's who does what:
+Here's how several of them compare:
 
 ```graphic
 kind: cols
@@ -43,11 +39,11 @@ col: Call notes | [~ You talk somewhere else]
 ~ {attio.com} Attio, call intelligence on Pro
 ```
 
-## Why do people leave Close?
+## Why do teams leave Close?
 
-Mostly because everyone has to be on the same plan.
+The most common reason is that everyone has to be on the same plan.
 
-Let's say there are four of you on [Close](https://www.close.com/) Essentials, and one person needs the Power Dialer. That's a Growth feature. So all four of you move up to Growth, even the three who barely pick up the phone:
+Say four people use [Close](https://www.close.com/) Essentials, and one of them needs the Power Dialer. That's a Growth feature, so all four move up to Growth, including the three who rarely call:
 
 ```graphic
 kind: table
@@ -60,28 +56,26 @@ Team of four | $140 | $396
 note: Calls and texts are billed on top of both.
 ```
 
-That's $140 a month turning into $396. And calls and texts are billed on top.
+The monthly price goes from $140 to $396, and calls and texts are billed on top.
 
-Maybe the rest of your team would use what comes with it. Here's what you get each time you go up a plan:
+The upgrade may still be worth it if the rest of your team would use the other features. Here's what each plan adds:
 
 ![What each Close plan adds, with prices a month billed yearly: Solo, $9 a month for 1 user, includes built-in calling, email and SMS, plus Chloe and AI agents. Essentials, $35 per user, adds unlimited users and leads, Local Presence calling and team reporting. Growth, $99 per user, adds the Power Dialer, automated follow-up and AI Playbooks. Scale, $139 per user, adds the Predictive Dialer, live call coaching and unlimited call recording. Calls and texts are billed by use on top.](plan-adds.svg)
 
-The other reason is that you want something Close isn't really about, like a free plan, marketing tools, or help finding new leads.
+Teams also leave because they want something outside Close's focus, such as a free plan, marketing tools, or help finding new leads.
 
-## What to look for in a Close CRM alternative
+## What to look for in a Close alternative
 
-A few things I'd check first:
+These four questions will shorten the list:
 
-- **Can you call from it?** If you still need a phone, this gets rid of half the list right away.
-- **Which plan sends follow-ups for you?** The cheapest plan almost never does.
-- **What does everyone else pay?** Some tools have free seats for people who only look.
-- **Does it write up your calls?** And is it for phone calls, video calls, or both?
+- **Can you call from it?** If you still need a phone, this rules out about half of the options straight away.
+- **Which plan sends follow-ups for you?** It's often a higher plan, so compare that price as well as the first one.
+- **What do other people pay?** Some tools have free seats for people who only need to look.
+- **Does it write up your calls?** Check whether it covers phone calls, video calls, or both.
 
-Okay, on to the tools.
+## The 11 best Close CRM alternatives
 
-## 11 best Close CRM alternatives in 2027
-
-Here are the best Close CRM alternatives. Prices are in US dollars, billed yearly:
+This table compares them side by side. Prices are in US dollars, billed yearly:
 
 ```tools
 Tool | Domain | Best for | Can you call from it? | Starting price
@@ -98,7 +92,7 @@ Copper | copper.com | Teams on Google Workspace | No | [$23/seat/month](https://
 folk | folk.app | Staying in touch with people you know | It records calls in its mobile app | [$24/user/month](https://www.folk.app/pricing)
 ```
 
-Not sure where to start? Follow this:
+If you'd like a shorter list first, this chart matches each tool to a need:
 
 ```tree
 # Where to look first when leaving Close
@@ -115,25 +109,26 @@ What does your team need most?
     Google Workspace: Copper
 ```
 
-Alright, let's take a closer look at each one.
-
 ### 1. Omniscient
 
 - **Best for:** Teams that win deals over email and video calls
-- **Pricing:** [Starts at $39 per seat a month](/pricing/). Multichannel is $79, Pro is $139, and Enterprise is custom
-- **What I like:** It goes and finds the leads for you
+- **Pricing:** [Starts at $39 per seat a month](/pricing/), billed yearly. Multichannel is $79, Pro is $139, and Enterprise is custom
 
-With Close, you bring a list and work through it. [Omniscient](/) starts one step earlier. You tell Otto, its built-in AI agent, who you want to sell to, and he comes back with people and their work emails. You pick who to save:
+In Close, you usually bring a list and work through it. [Omniscient](/) is an agentic CRM that starts one step earlier. You tell Otto, its built-in AI agent, who you want to sell to, and it finds people with their work emails. You choose who to save:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "One sentence in, 48 leads out. The rep picks which ones to save.")
 
-Then a workflow emails them from your own mailbox and keeps following up until they answer. It can send LinkedIn connection requests and messages too. That's included from Multichannel, or $25 a month per account on Email.
+A workflow then emails them from your own mailbox and follows up until they answer. It can send LinkedIn connection requests and messages too. That's included from Multichannel, or $25 a month per account on Email.
 
-When someone says yes to a meeting, you talk on Zoom, Google Meet, or Teams like you normally would. On Pro, Otto writes the notes and splits up who owes what:
+The Chrome extension covers the people you find yourself. From a LinkedIn profile, you can save someone, get their work email, and add them to a workflow without leaving the page:
+
+![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "From a LinkedIn profile to a follow-up sequence")
+
+Your meetings stay on Zoom, Google Meet, or Teams. On Pro, Otto writes the notes and lists the next steps for each side:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a Google Meet call, with next steps for each side")
 
-And if the buyer mentions a date, he suggests changing it on the deal. I really like this one, because close dates are always wrong in every CRM:
+It also suggests updates to the deal based on what was said. In the example below, the buyer mentions a month and Otto suggests a new close date:
 
 ```graphic
 kind: quote
@@ -142,10 +137,6 @@ who: Buyer | Video call
 say: We like it. ==The budget gets signed off in March==, so I can't do anything before then.
 set: Close date | Jan 31 | Mar 31
 ```
-
-The Chrome extension connects the two. When you find someone on LinkedIn, you can save them, get their work email, and add them to a workflow without leaving the page.
-
-![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "From a LinkedIn profile to a follow-up sequence")
 
 Here are Omniscient's main features:
 
@@ -167,22 +158,22 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- [You describe a buyer and get a list](/product/find-leads/), with work emails included
-- [Replies get sorted by interest](/product/outreach/), so you answer the good ones first
-- [Gmail and Outlook both sync](/product/email-sync/)
-- On Pro, [your meetings turn into notes and deal updates](/product/meetings/), and [you can ask about any customer and see the quote behind the answer](/product/ask-ai/)
-- Pro also has [skills](/product/skills/), so your team does things the same way every time
-- [There's no extra charge for the AI](/pricing/)
+- **Finds leads for you:** You can [describe a buyer and get a list](/product/find-leads/), with work emails included.
+- **Replies sorted by interest:** [Interested people are easy to spot](/product/outreach/), so you can answer them first.
+- **Gmail and Outlook support:** [Both sync your email and calendar](/product/email-sync/) on every plan.
+- **Less writing after meetings:** On Pro, [calls turn into notes and deal updates](/product/meetings/). You can also [ask about any customer and see the quote behind the answer](/product/ask-ai/).
+- **Repeatable work:** Pro includes [skills](/product/skills/), so your team can handle a job the same way each time.
+- **AI is part of the price:** There's [no separate AI charge](/pricing/).
 
-Here are some cons:
+**Cons**
 
-- There's no phone dialer. If you have a call list every day, stay with Close or get a separate calling app
-- Call notes and the forecast are only on Pro. For four people that's $556 a month, and Close Growth is $396
-- There's no free plan
+- **No phone dialer:** If you work through a call list every day, stay with Close or budget for a separate calling app.
+- **Call notes and the forecast need Pro:** That's $556 a month for four people, compared with $396 for Close Growth.
+- **No free plan:** You can use the 14-day trial to decide.
 
-Overall, if your team mostly sells by email and video, this is what I'd go with. Four people on the Email plan pay $156 a month.
+Omniscient is a strong choice for teams that sell mostly by email and video and want help finding leads. Four people pay $156 a month on the Email plan. If calling is a large part of your day, look at Freshsales or Zoho CRM below.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=close-crm-alternatives&start=crm
@@ -191,16 +182,15 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ### 2. HubSpot
 
 - **Best for:** Teams that also do marketing
-- **Pricing:** [Free for 2 users](https://www.hubspot.com/pricing/sales), then from $20 a seat. Professional is $90 to $100
-- **What I like:** The leads who say "not now" don't disappear
+- **Pricing:** [Free for 2 users](https://www.hubspot.com/pricing/sales), then from $20 a seat a month. Professional is $90 to $100, depending on how you pay
 
-You can still call from HubSpot. It comes with Sales Hub Starter, and you just click a number in your contacts:
+HubSpot puts sales, marketing, and support in one platform, and you can still call from it. Calling comes with Sales Hub Starter, and you click a phone number in your contacts to start:
 
 ![A HubSpot contacts list with a phone number selected and the HubSpot calling window open with a dial pad](/assets/blog/hubspot-crm-review/hubspot-calling.webp "Calling a contact from the contacts list. Image: HubSpot Knowledge Base")
 
-But the real reason to pick it is everything around the calls. Someone tells you "not this quarter". Your newsletter keeps going out to them. Two months later they fill in a form, and you can see the whole story on one page.
+The bigger reason to choose it is what happens around the call. If a buyer says "not this quarter", your newsletter can keep reaching them. When they fill in a form two months later, the whole history is on one page.
 
-The expensive part is automated follow-up. Sequences are on Professional, so four people would pay $360 to $400 a month.
+Automated follow-up is where the price climbs. Sequences are on Professional, so four people would pay $360 to $400 a month.
 
 Here are HubSpot's main features:
 
@@ -218,33 +208,32 @@ Here are HubSpot's main features:
 - **Forecasting:** also on Professional
 - **Calling:** from Sales Hub Starter
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- You get calling and marketing in the same tool
-- Sequences stop when someone replies
-- People who only need to look get a free seat on any paid plan
+- **Calling and marketing together:** You don't need a second tool for newsletters and forms.
+- **Follow-ups that stop on their own:** A sequence ends when someone replies.
+- **Free seats for viewers:** People who only need to look don't pay on any paid plan.
 
-Here are some cons:
+**Cons**
 
-- Professional has a one-time $1,500 onboarding fee, which would pay for over 10 months of Close Essentials for four people
-- A sequence can only have 10 email templates
-- Credits you don't use expire
+- **A setup fee:** Professional has a one-time $1,500 onboarding charge. That's more than 10 months of Close Essentials for four people.
+- **A limit on sequences:** Each one can have up to 10 email templates.
+- **Credits expire:** Any you don't use are lost.
 
-Overall, it's great if you have someone doing marketing. If it's just a few of you selling, it can feel like a lot.
+HubSpot makes sense if someone on your team runs marketing. For a few people who only sell, it can be more than you need, and Pipedrive would be simpler.
 
 ### 3. Pipedrive
 
 - **Best for:** Seeing all of your deals at a glance
 - **Pricing:** [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing). There's a 14-day free trial with no credit card
-- **What I like:** The board is ready the second you sign up
 
-Close opens on an inbox. Pipedrive opens on a board. Every deal sits in a stage, so you can see right away which ones have been stuck there for too long:
+Close is organized around an inbox, and Pipedrive is organized around a pipeline board. Every deal sits in a stage, so you can see which ones have been there too long:
 
 ![The Pipedrive Deals view in pipeline mode, with columns for Qualified, Contact Made, Demo Scheduled, Proposal Made and Negotiations Started, each holding deal cards with a value and owner](/assets/blog/pipedrive-review/pipedrive-pipeline.webp "The pipeline board. Image: Pipedrive help center")
 
-There's also an assistant called Nova that preps you before a meeting and drafts the updates after it. You just approve them.
+An assistant called Nova prepares you before a meeting and drafts the updates after it for you to approve.
 
-The phone isn't the main event here, though. So make a few real calls during the trial before you decide.
+Calling isn't Pipedrive's main focus. If you still use the phone, make a few real calls during the trial before you decide.
 
 Here are Pipedrive's main features:
 
@@ -261,31 +250,28 @@ Here are Pipedrive's main features:
 - **AI email writing:** from Premium
 - **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- It's really easy to understand
-- Nova comes with every plan
-- You can see your forecast by stage on Growth
+- **Easy to understand:** The board is ready when you sign up, so new reps can start quickly.
+- **AI on every plan:** Nova's meeting briefs and summaries are included from Lite.
+- **A clear forecast:** Growth shows your expected revenue by stage.
 
-Here are some cons:
+**Cons**
 
-- Lite doesn't sync your email, and every Close plan has email built in
-- AI email writing starts on Premium
-- You get 50 automations on Growth, and that's for the whole company
+- **No email sync on Lite:** You'll need Growth for that, while every Close plan has email built in.
+- **AI email writing costs more:** It starts on Premium.
+- **Shared automation limits:** Growth allows 50, and that's for the whole company.
 
-Overall, choose it if you think in stages and not in call lists.
+Pipedrive suits teams that manage work by deal stage. Plan for Growth if you sell by email, since that's where the sync begins. If your day starts with a call list, Close remains the better fit.
 
 ### 4. Zoho CRM
 
 - **Best for:** Mixing calls, emails, and WhatsApp in one follow-up plan
-- **Pricing:** [Free for 3 users, then see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
-- **What I like:** You get calling and automatic follow-up on the cheapest paid plan
+- **Pricing:** [Free for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html), then from $14 a user a month, billed yearly
 
-Zoho calls its follow-up plans cadences. You set one up with emails, calls, WhatsApp messages, and reminders. So if you told someone you'd call on Thursday, the call pops up on Thursday.
+Zoho CRM covers calling, email, and automation at a low price. Its follow-up plans are called cadences, and they can include emails, calls, WhatsApp messages, and reminders. If you promise to call someone on Thursday, the call appears in your list that day.
 
-I think that's pretty generous for the first paid plan. HubSpot makes you go all the way to Professional for sequences.
-
-The annoying part is choosing a plan. There are four paid ones, and you'll spend a while in the comparison table.
+Both calling and cadences are on Standard, the first paid plan. In HubSpot, you'd need Professional for the follow-ups alone.
 
 Here are Zoho CRM's main features:
 
@@ -300,31 +286,30 @@ Here are Zoho CRM's main features:
 - **AI agents, call transcripts, and writing help:** from Professional
 - **Territory management:** from Enterprise
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- You can still call from your CRM
-- Follow-ups can include WhatsApp
-- Three people can use it for free
+- **Calling stays in the CRM:** You can dial from Standard, which costs four people $56 a month.
+- **More ways to follow up:** A cadence can include WhatsApp as well as calls and email.
+- **A useful free plan:** Three people can use it at no cost.
 
-Here are some cons:
+**Cons**
 
-- Call transcripts start on Professional
-- A team of four is one person too many for the free plan
-- You need Enterprise, the third paid plan, to split accounts by region
+- **Transcripts cost more:** They start on Professional.
+- **The free plan is small:** A team of four is one person over the limit.
+- **Territories need Enterprise:** That's the third paid plan, so it's a big step if you split accounts by region.
 
-Overall, it's a lot of CRM for the money, if you don't mind spending some time on the setup.
+Zoho CRM is excellent value if you still make calls and don't mind spending time on setup. There are four paid plans, so list your must-have features before you compare them. Teams that want something ready on day one may prefer Freshsales.
 
 ### 5. Freshsales
 
 - **Best for:** Keeping the phone and paying less
-- **Pricing:** [Growth is $9 per user a month](https://www.freshworks.com/crm/pricing/), Pro is $39, and Enterprise is $59
-- **What I like:** Phone, email, and chat for $9
+- **Pricing:** [Growth is $9 per user a month](https://www.freshworks.com/crm/pricing/), Pro is $39, and Enterprise is $59, billed yearly
 
-This is the first one I'd look at if you want to keep calling. Four people on Growth pay $36 a month. On Close Essentials, it's $140.
+Freshsales is the closest low-cost option for teams that want to keep calling. Four people pay $36 a month on Growth, compared with $140 on Close Essentials.
 
-Everything works together, too. Someone asks a question in the chat on your website, you answer, you call them from the same CRM, and then you send the details with an email template.
+Phone, email, and chat work together. When someone asks a question in your website chat, you can answer, call them from the same CRM, and send the details with an email template.
 
-Close is still better for heavy calling, because its Power Dialer goes through the list for you. So bring a real call list to the trial, and check what calls cost per minute.
+Close is still better for heavy calling, because its Power Dialer works through a list for you. Bring a real call list to the Freshsales trial, and check the cost per minute for the places you call.
 
 Here are Freshsales' main features:
 
@@ -339,29 +324,28 @@ Here are Freshsales' main features:
 - **Forecasting insights:** on Enterprise
 - **Freddy AI Agent:** a chatbot with 500 sessions included once, then $49 per 100
 
-Here are some things I like about Freshsales:
+**Pros**
 
-- You get a phone on the cheapest plan
-- There's a board view of your deals too
-- The 14-day trial has the full CRM in it
+- **A phone on the cheapest plan:** You get calling, chat, and email for $9.
+- **A visual board:** You can follow your deals by stage as well.
+- **A full trial:** You have 14 days to use the complete CRM.
 
-Here are some cons:
+**Cons**
 
-- Automated sequences are on Pro, so four people go from $36 to $156 a month
-- Custom modules are only on Enterprise
-- Branded documents are another $19 per user
+- **Sequences need Pro:** For four people, that takes the price from $36 to $156 a month.
+- **Limited customization:** Custom modules are only on Enterprise.
+- **Branded documents are extra:** They cost another $19 per user.
 
-Overall, if your team calls for part of the day and not all of it, this is probably all the phone you need.
+Choose Freshsales if your team calls for part of the day and wants to spend less. If reps call from morning to evening, Close's dialers will save them more time.
 
 ### 6. monday CRM
 
-- **Best for:** Teams that sell a project and then have to do it
-- **Pricing:** [Basic is $12 per seat a month](https://mondaycrm.ai/pricing), Standard is $17, Pro is $28, and Ultimate is custom
-- **What I like:** Everyone can see what was promised
+- **Best for:** Teams that sell a project and then deliver it
+- **Pricing:** [Basic is $12 per seat a month](https://mondaycrm.ai/pricing), Standard is $17, Pro is $28, and Ultimate is custom. Prices are billed yearly
 
-When you win a deal in monday CRM, the people doing the work can look at the same board. So nobody has to track down the sales rep to ask what was agreed.
+monday CRM keeps sales and client work on connected boards. After a deal is won, the people doing the work can see what was agreed without asking the rep.
 
-It does calls a bit differently. From Standard, there's an AI agent that makes outreach calls for you. I'd be careful with that one. Try it on yourself before you let it loose on your best leads.
+Its approach to calling is different from Close's. From Standard, an AI agent makes outreach calls for you. Try it on your own number first, so you know what your leads will hear.
 
 Here are monday CRM's main features:
 
@@ -375,29 +359,28 @@ Here are monday CRM's main features:
 - **24/7 support:** on every plan
 - **AI Outreach caller:** an agent that calls leads, from Standard
 
-Here are some things I like about monday CRM:
+**Pros**
 
-- Sales and delivery are in one place
-- Read-only viewers are free
-- You can have as many pipelines as you want
+- **Sales and delivery together:** The handover is easier because everyone sees the same deal.
+- **Free viewers:** You can add as many read-only users as you like.
+- **Unlimited pipelines:** You can build a separate one for each type of sale.
 
-Here are some cons:
+**Cons**
 
-- Email sequences need Pro, and seats come in packs, so four people pay for five. That's $140 a month
-- The 6,000 AI credits are only given once
-- You pay for the year upfront, so that's $1,680 on day one
+- **You may pay for an extra seat:** Seats come in packs, so four people pay for five. On Pro, which has email sequences, that's $140 a month.
+- **AI credits are given once:** You get 6,000 to start with, and they don't renew.
+- **The year is paid upfront:** For that team on Pro, it's $1,680.
 
-Overall, it makes sense if you do as much delivering as selling. If you'd like to do the talking yourself, go with Freshsales or Zoho.
+monday CRM fits agencies and service teams that manage as much work as they sell. If you'd like your own reps to make the calls, go with Freshsales or Zoho CRM.
 
 ### 7. Nutshell
 
-- **Best for:** Small businesses where one person does the sales and the newsletter
-- **Pricing:** [Foundation is $13 per user a month](https://www.nutshell.com/pricing), Growth is $25, Pro is $42, and Business is $59
-- **What I like:** Call summaries aren't a separate bill
+- **Best for:** Small businesses that handle sales and marketing together
+- **Pricing:** [Foundation is $13 per user a month](https://www.nutshell.com/pricing), Growth is $25, Pro is $42, and Business is $59, billed yearly
 
-Close charges $50 a month plus $0.02 a minute to transcribe and sum up your phone calls. Nutshell gives every plan a monthly allowance of AI work, and call summaries come out of that.
+Nutshell combines a simple CRM with tools for bringing in leads. Web chat, forms, and landing pages are on every plan, so people can contact you from your website.
 
-You also get web chat, forms, and landing pages on every plan. So people can find you, and you don't have to do all the chasing.
+It also handles call summaries differently. Close charges $50 a month plus $0.02 a minute to transcribe and summarize phone calls. Nutshell gives each plan a monthly allowance of AI work, and summaries come out of that.
 
 Here are Nutshell's main features:
 
@@ -413,31 +396,30 @@ Here are Nutshell's main features:
 - **Email marketing:** an add-on, at $25 a month for 1,000 contacts
 - **Free help:** live support, onboarding, and moving your data over
 
-Here are some things I like about Nutshell:
+**Pros**
 
-- They help you move your data for free
-- The marketing tools are included, not an upgrade
-- There's no limit on contacts
+- **Free data migration:** Their team helps you move everything over.
+- **Website tools included:** You don't need a higher plan for chat, forms, or landing pages.
+- **Unlimited contacts:** Your price stays the same as your list grows.
 
-Here are some cons:
+**Cons**
 
-- Two-way texting is a $16 add-on per user, and every Close plan has it
-- Sales automation starts on Pro, so $168 a month for four people
-- Pro shares 40 AI outcomes a month across the team, which can go fast if you call a lot
+- **Texting is an add-on:** Two-way texts cost $16 per user, and every Close plan includes texting tools.
+- **Automation needs Pro:** That's $168 a month for four people.
+- **The AI allowance is shared:** Pro has 40 outcomes a month for the whole team, which may not cover a busy phone line.
 
-Overall, it's a friendly option if you're a small team. Just count your calls first.
+Nutshell is a friendly choice for a small team that wants sales and marketing help in one place. Count last month's calls before you choose a plan. If you record a lot of them, Close's Call Assistant may work out better.
 
 ### 8. Salesflare
 
-- **Best for:** Teams that write first and call later
-- **Pricing:** [Growth is $29 per user a month](https://salesflare.com/pricing), Pro is $49, and Enterprise is $99 with at least 5 users
-- **What I like:** You can tell who's interested before you call
+- **Best for:** Teams that sell mostly by email
+- **Pricing:** [Growth is $29 per user a month](https://salesflare.com/pricing), Pro is $49, and Enterprise is $99 with at least 5 users, billed yearly
 
-Salesflare doesn't have a dialer, and that's kind of the point. You're not paying for one.
+Salesflare is a CRM for people who work from their inbox. It fills in contacts from your emails and their signatures, so there's less to type.
 
-What it does have is tracking. If someone opens your email and then visits your website, you can see both. So you pick up your own phone and call that person, not the 50 others.
+It has no dialer, but its tracking can tell you who's worth a call. If someone opens your email and then visits your website, you'll see both, and you can phone that person first.
 
-Four people on Pro pay $196 a month and get multi-step follow-ups. On Close Growth, that's $396.
+Four people on Pro pay $196 a month and get multi-step follow-ups. Close Growth is $396 for the same team.
 
 Here are Salesflare's main features:
 
@@ -452,33 +434,32 @@ Here are Salesflare's main features:
 - **Custom dashboards and reports:** from Pro
 - **Lead credits:** 5 on Growth and 100 on Pro, for finding new people
 
-Here are some things I like about Salesflare:
+**Pros**
 
-- You can see email opens and website visits
-- Contacts fill themselves in from email signatures
-- You get 30 days to try it, without a card
+- **Clear signs of interest:** You can see email opens and website visits.
+- **Contacts fill in automatically:** Details come from signatures and social profiles.
+- **A long trial:** You have 30 days, without a card.
 
-Here are some cons:
+**Cons**
 
-- You'd need another app for calls
-- Growth doesn't do follow-ups with more than one step
-- Having their team import your data is listed on Enterprise, so ask about that first
+- **No calling:** You'd need another app for that.
+- **Simple follow-ups on Growth:** Anything with more than one step needs Pro.
+- **Import help may cost more:** Having their team import your data is listed on Enterprise, so ask about it early.
 
-Overall, it's a really good swap if most of your deals start in the inbox.
+Salesflare is a good swap if most of your deals start in the inbox. Go for Pro if you rely on follow-ups. A team that calls every day will miss Close's phone.
 
 ### 9. Attio
 
-- **Best for:** Businesses that don't fit a normal CRM
-- **Pricing:** [Free for 3 users](https://attio.com/pricing), then Plus is $40 a month for the first user and $35 for each extra one. On Pro, it's $100 and $79
-- **What I like:** You can track anything
+- **Best for:** Businesses that need their own record types
+- **Pricing:** [Free for 3 users](https://attio.com/pricing), then Plus is $40 a month for the first user and $35 for each extra one. On Pro, it's $100 and $79. Prices are billed yearly
 
-Let's say your customers have several locations, and each one has its own contract that renews on its own date. Most CRMs don't have a spot for that. In Attio, you can make one on the Pro plan, then ask which contracts renew before summer.
+Attio is a CRM you design around your business. Suppose your customers have several locations, and each one renews on its own date. On Pro, you can create a record for locations, then ask which ones renew before summer.
 
-You ask in a chat called Ask Attio. It can get you ready for a meeting too:
+You ask in a chat called Ask Attio, which can also prepare you for a meeting:
 
 ![An Ask Attio chat where a user asks to prep their next meeting and gets a meeting overview with the prospect, deal stage, deal size and external participants](/assets/blog/attio-review/attio-ask.webp "Ask Attio prepping a meeting. Image: Attio help center")
 
-Four people on Pro pay $337 a month, which is $59 less than Close Growth. But you're getting something totally different for it. Close gives you a dialer, and Attio gives you a CRM you design yourself.
+Four people on Pro pay $337 a month, which is $59 less than Close Growth. The two tools do very different jobs, though. Close gives you a dialer, and Attio gives you a flexible database with call notes.
 
 Here are Attio's main features:
 
@@ -493,31 +474,30 @@ Here are Attio's main features:
 - **Custom objects:** from Pro
 - **SSO and audit logs:** an add-on for Pro, and included with Ultra
 
-Here are some things I like about Attio:
+**Pros**
 
-- Your contact list builds itself from your inbox
-- The free plan is good enough for a small team to try properly
-- It works with ChatGPT and Claude
+- **Builds your contact list:** Records are created from your inbox and calendar.
+- **A useful free plan:** It's enough for a small team to try Attio properly.
+- **Works with other AI apps:** You can connect ChatGPT and Claude.
 
-Here are some cons:
+**Cons**
 
-- Call notes and sequences aren't on Plus, which is $145 a month for four
-- Extra credits for AI start at $70 a month
-- On Free, your team can see that an email was sent but can't read it
+- **Plus leaves out key features:** It's $145 a month for four, without call notes or sequences.
+- **Extra AI credits add up:** They start at $70 a month.
+- **Limited sharing on Free:** Teammates can see that an email was sent, but they can't read it.
 
-Overall, go for it if someone on your team likes setting things up. If nobody does, Pipedrive is a lot quicker.
+Attio is worth the setup if your sales process doesn't fit a standard CRM and someone will look after it. If nobody has the time, Pipedrive is quicker to start with.
 
 ### 10. Copper
 
-- **Best for:** Agencies and service teams that live in Gmail
-- **Pricing:** [Basic is $23 per seat a month](https://www.copper.com/pricing), Professional is $59, and Business is $99
-- **What I like:** Your CRM is right there next to the email
+- **Best for:** Agencies and service teams that work in Gmail
+- **Pricing:** [Basic is $23 per seat a month](https://www.copper.com/pricing), Professional is $59, and Business is $99, billed yearly
 
-Moving from Close to Copper is a big change. You give up the phone completely, and you get a CRM that sits in your inbox:
+Copper is a CRM for Google Workspace that opens beside your email. Coming from Close, it's a big change, because you give up the phone and get a tool that lives in your inbox:
 
 ![An email open in Gmail with the Copper Chrome extension panel on the right, showing an Add To Copper button and the sender's address, website, LinkedIn and company details](/assets/blog/copper-crm-review/copper-gmail.webp "The Copper extension in Gmail. Image: Copper help center")
 
-I'd only do it if you have a small number of customers that you keep for a long time. You can add a reminder to call them on Friday, but you'll be using your own phone.
+It works best with a small number of customers you keep for a long time. You can set a reminder to call someone on Friday, and then make the call from your own phone.
 
 Here are Copper's main features:
 
@@ -534,30 +514,29 @@ Here are Copper's main features:
 - **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
 - **Email series:** automated follow-ups, on Business
 
-Here are some things I like about Copper:
+**Pros**
 
-- You don't have to leave Gmail or Google Calendar
-- You can add people from LinkedIn in one click
-- There's a 14-day trial with no credit card
+- **You stay in Google:** The CRM is there in Gmail and Google Calendar.
+- **Quick to add people:** One click saves a contact from LinkedIn.
+- **A simple trial:** You get 14 days with no credit card.
 
-Here are some cons:
+**Cons**
 
-- There's no built-in calling
-- You can't mark deals as won or lost on Basic
-- Email series are on Business at $99, the same price as Close Growth
-- Basic holds 2,500 contacts, and Close doesn't limit your leads from Essentials
+- **No built-in calling:** You'd use a separate phone or app.
+- **Basic doesn't track sales:** You can't mark a deal as won or lost.
+- **Email series are on Business:** At $99, that's the same price as Close Growth.
+- **A contact limit:** Basic holds 2,500, while Close has no limit on leads from Essentials.
 
-Overall, it's a nice CRM for a Google team with long client relationships. It's the wrong one for a call list.
+Copper is a pleasant CRM for a Google team with long client relationships. Expect to need Professional for real deal tracking. For a call list, it isn't the right tool.
 
 ### 11. folk
 
 - **Best for:** Founders and agencies who make a few careful calls a week
-- **Pricing:** [Standard is $24 per user a month](https://www.folk.app/pricing), Premium is $48, and Enterprise starts at $80
-- **What I like:** It records and sums up your calls on every plan
+- **Pricing:** [Standard is $24 per user a month](https://www.folk.app/pricing), Premium is $48, and Enterprise starts at $80, billed yearly
 
-folk is for keeping up with people you already know. You save someone from LinkedIn, your emails collect on their page, and an AI assistant reminds you where you left off.
+folk helps you keep up with people you already know. You save someone from LinkedIn, their emails collect on their page, and an AI assistant reminds you where the conversation stopped.
 
-It doesn't have a dialer. But its mobile app can record a call and write the transcript and summary, and that's included. They all end up in one list:
+There's no dialer, but the mobile app can record a call and write the transcript and summary. That's included on every plan, and the calls appear in one list:
 
 ![The folk Calls view listing recorded phone calls with contact, summary, duration and date](/assets/blog/folk-crm-review/folk-calls.webp "Recorded calls in folk. Image: folk help center")
 
@@ -574,39 +553,40 @@ Here are folk's main features:
 - **Dashboards:** from Premium
 - **API, Zapier, and Make:** from Premium
 
-Here are some things I like about folk:
+**Pros**
 
-- You don't pay extra for call summaries, like you do in Close
-- Saving people from LinkedIn takes a second
-- Contacts are unlimited
+- **Call summaries at no extra cost:** Close charges for these separately.
+- **Fast to add people:** The extension saves contacts from LinkedIn while you browse.
+- **Unlimited contacts:** Your list can grow without a higher bill.
 
-Here are some cons:
+**Cons**
 
-- It's not made for a long call list
-- Deals and email sequences are on Premium, so $192 a month for four people
-- Your account gets blocked if you don't upgrade after the trial, so export your data before day 14
+- **Not made for long call lists:** There's no dialer to work through one for you.
+- **Deals and sequences need Premium:** That's $192 a month for four people.
+- **The trial ends firmly:** Your account is blocked if you don't upgrade, so export your data before day 14.
 
-Overall, I'd recommend it if you sell through your network. If you track a lot of deals, budget for Premium.
+folk is a lovely fit if you sell through your network. If you track a lot of deals, budget for Premium or look at Pipedrive.
 
 ## How much do Close CRM alternatives cost?
 
-Here's the first paid seat for each one, next to Close Essentials at $35:
+This chart shows the first paid seat for each one, next to Close Essentials at $35:
 
 ![The first paid seat for a team, a month on yearly billing: Close Essentials $35; Omniscient Email $39; Freshsales Growth $9; monday CRM Basic $12; Copper Basic $23; folk Standard $24; Salesflare Growth $29; Attio Plus $35 for each added user, after $40 for the workspace and first user. HubSpot, Pipedrive and Zoho CRM list their paid prices on their own sites, and Nutshell lists $13 per user a month.](seat-prices.svg)
 
-But the first seat usually doesn't include automated follow-up. So here's what four people would pay a month once you add it:
+The first plan often leaves out automated follow-up. With it included, four people would pay this each month, billed yearly:
 
+- **Zoho CRM Standard:** $56, with built-in calling
 - **monday CRM Pro:** $140, because seats come in packs and four people pay for five
 - **Freshsales Pro:** $156, and it has a phone
 - **Omniscient Email:** $156, with 750 verified contacts per seat a month. Pro is $556 and adds call notes and the forecast
 - **Salesflare Pro:** $196, with no dialer
 - **Close Growth:** $396, with the Power Dialer. Calls and texts are extra
 
-If you pick one without a phone and you still make calls, add the price of a calling app.
+If you choose one without a phone and you still make calls, add the price of a calling app to your budget.
 
 ## When should you stay with Close?
 
-If your reps depend on the dialer, stay. I mean it. This is what Close was made for.
+Close is the better choice if your reps depend on the dialer, because that's what it was made for.
 
 Here are Close's main features:
 
@@ -627,47 +607,47 @@ You can call someone, leave a message, and text them the details from the same l
 
 ![A Close lead record with the SMS composer open, showing a From number, a To contact, a template picker and Send and Schedule buttons](/assets/blog/close-crm-review/close-sms.webp "Texting a lead from the CRM, on every plan. Image: Close help center")
 
-On Growth, the Power Dialer goes through your list one by one. On Scale, the Predictive Dialer calls several people at once and connects you to whoever picks up:
+On Growth, the Power Dialer goes through your list one number at a time. On Scale, the Predictive Dialer calls several people at once and connects you to whoever answers:
 
 ![The Close dialer screen showing Calls Made Today and a Start Calling button, with a Dialer Options menu for predictive calling, the outbound number and Reduced Ring Time](/assets/blog/close-crm-review/close-power-dialer.webp "Dialer options in Close. Image: Close help center")
 
-And managers on Scale can listen to a live call, whisper tips to the rep, or jump in:
+Managers on Scale can also listen to a live call, give the rep private advice, or join in:
 
 ![A Close lead record during a live call, with Listen, Whisper and Barge buttons at the top and a Call Coaching entry on the call](/assets/blog/close-crm-review/close-coaching.webp "Live call coaching on Scale. Image: Close help center")
 
-There's also a cheaper fix. If the four of you can live without the Power Dialer, staying on Essentials saves you $256 a month over Growth. And you don't have to move anything.
+There may be a cheaper fix too. If your team of four can work without the Power Dialer, staying on Essentials costs $256 a month less than Growth, and there's nothing to move.
 
-If you want more details, we have a [Close CRM review](/blog/close-crm-review/) and a [Close CRM pricing guide](/blog/close-crm-pricing/) that covers what calls and texts add to the bill.
+For more detail, read the [Close CRM review](/blog/close-crm-review/) and the [Close CRM pricing guide](/blog/close-crm-pricing/), which covers what calls and texts add to the bill.
 
 ## How to move from Close to another CRM
 
-Your leads are quick to move. Your phone numbers aren't, because your customers have them saved. So do those last, and keep Close running for about two weeks.
+Leads are quick to move. Phone numbers take more care, because your customers have them saved. It helps to move those last and keep Close running for about two weeks, so you don't miss a call.
 
 ```steps
-1. Connect your inbox: Link Gmail or Outlook and your calendar to the new CRM.
+1. Connect your inbox: Link Gmail or Outlook and your calendar to the new CRM, so recent emails are there from the start.
 2. Export from Close: Download your leads, contacts, opportunities, and notes as spreadsheets.
-3. Clean it up: Get rid of duplicates, and make sure everyone you're keeping has an email address.
+3. Clean it up: Remove duplicates, and make sure everyone you're keeping has an email address.
 4. Import and check: Bring it all in, then open a few deals and check the stage, amount, and owner.
-5. Move your phone numbers: Do this once your team is really working from the new CRM.
+5. Move your phone numbers: Do this once your team is working from the new CRM every day.
 ```
 
-Also check your renewal date. If you're on a yearly plan and you cancel, it only ends when the term does. So you could be paying for two CRMs for a while.
+Check your renewal date as well. If you cancel a yearly plan, it ends when the term does, so you could pay for two CRMs for a while.
 
-If you go with Omniscient, you can drop your Close export into a chat with Otto as a CSV file. He matches each column to a field and shows you the plan:
+If you choose Omniscient, you can attach your Close export to a chat with Otto as a CSV file. It matches each column to a field and shows you the plan:
 
 ![Otto's import plan for a CSV of contacts, with each column of the file matched to a field: Full name, Email, Job title and Company](/assets/blog/product/import-csv.webp "Otto matches each column in a CSV before anything is imported")
 
-## Which Close alternative should you pick?
+## Which Close alternative should you choose?
 
-Count last week's calls. That's really the whole decision.
+Start by counting last week's calls, because that number narrows the list quickly.
 
-If it's a lot, stay with Close. If it's some, go with Freshsales or Zoho CRM, since you can still call from both. And if it's barely any, you're free to pick a CRM for the other things it does.
+If your team makes a lot of them, stay with Close. If it makes some, Freshsales and Zoho CRM both let you keep calling for less. And if you hardly call at all, you can choose a CRM for its other strengths.
 
-For that last group, I'd go with [Omniscient](/). It finds your leads, sends the follow-ups, and on Pro it writes up your video calls. You can [try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=close-crm-alternatives&start=crm) for 14 days.
+In that last group, [Omniscient](/) is the one to try if you want help finding leads and following up. On Pro, it writes up your video calls too. You can [try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=close-crm-alternatives&start=crm) for 14 days. HubSpot is better for marketing, and Pipedrive is better for a simple board.
 
-Whichever two you like most, connect one messy inbox to each and make one real call. Then see where the notes end up.
+Once you have two favorites, connect one real inbox to each and make a call. Then check where the notes end up. We hope that gives you a clear answer, and a CRM your team enjoys using.
 
-If you want to keep reading, here are two related posts:
+These posts may help too:
 
 - [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/)
 - [Best AI CRMs](/blog/best-ai-crm/)
@@ -680,11 +660,11 @@ A: Freshsales has it on its $9 Growth plan, Zoho CRM has it from Standard, and H
 Q: Is a Close CRM alternative cheaper for a growing sales team?
 A: It can be, if only some of you use the phone. Everyone shares one plan in Close, so one person who needs the Power Dialer moves the whole team to Growth at $99 a user.
 Q: What features should you look for in a Close CRM alternative?
-A: A pipeline, email and calendar sync, call notes, automated follow-up and reports. If your team dials, add calling to that list and test it with a real call list.
+A: Look for a pipeline, email and calendar sync, call notes, automated follow-up and reports. If your team dials, add calling to that list and test it with a real call list.
 Q: Which CRM should you use if you need more than a phone CRM?
-A: I'd go with Omniscient, since it covers finding leads, emailing them and tracking the deals. If you want calling and chat on one cheap plan, go with Freshsales.
+A: Omniscient is a good fit if you want to find leads, email them and track the deals in one place. If you want calling and chat on one low-cost plan, choose Freshsales.
 ```
 
 ```cta
-Tell Otto who you want to sell to and see who he finds. Try Omniscient free for 14 days, no credit card needed.
+Tell Otto who you want to sell to and see who it finds. Try Omniscient free for 14 days, no credit card needed.
 ```

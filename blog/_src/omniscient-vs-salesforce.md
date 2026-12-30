@@ -189,7 +189,7 @@ The agents run on credits. Some are included with your plan, and you buy more wh
 
 ![How Salesforce charges for Agentforce: Salesforce Foundations is free to start; Flex Credits cost $500 per 100,000 credits, paid per action; Conversations cost $2 each for customer-facing agents; Core, Advanced and Max include 500,000, 1 million and 2.75 million Flex Credits per org](/assets/blog/salesforce-review/agentforce.svg "How Salesforce charges for Agentforce")
 
-You can try Agentforce for free with Salesforce Foundations. That's a sensible first step, because it shows how many credits your work uses before you give an agent a large list. Check [the current credit prices](https://www.salesforce.com/agentforce/pricing/) as well.
+You can try Agentforce for free with Salesforce Foundations. That's a sensible first step before you give an agent a large list, because you can see how it handles a small one. Check [the current credit prices](https://www.salesforce.com/agentforce/pricing/) as well.
 
 Omniscient has one agent, Otto, and it's included in the seat price. On Pro, you can ask about any deal. Here, Otto reviews the ones closing soon and offers to correct an amount that's out of date:
 
@@ -220,7 +220,7 @@ Plan | Per person | Five reps, a month
 note: Billed yearly. The Salesforce plans also come with built-in AI, Flex Credits and more.
 ```
 
-The Salesforce plans include much more than leads for that price. You can also use a marketplace app or a separate data provider with a lower Salesforce plan, so compare that cost too.
+The Salesforce plans include much more than leads for that price. You can also use a marketplace app or a separate data provider with Salesforce instead, so compare that cost too.
 
 ## How much do Salesforce and Omniscient cost?
 

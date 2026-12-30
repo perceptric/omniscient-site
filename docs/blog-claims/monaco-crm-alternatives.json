@@ -1,6 +1,6 @@
 {
   "evidence_scope": "Own pages of Apollo, Attio, Clarify, Close, Day AI, folk, HubSpot, Lightfield, Monaco, and tryomniscient.com/pricing",
-  "checked": "2026-12-26",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "apollo-prices",
@@ -909,12 +909,6 @@
       "evidence": "5 x $24, 5 x $35, $40 + 4 x $35, 5 x $49, 5 x $20"
     },
     {
-      "id": "sample-figures",
-      "claim": "Sample figures in the example graphics and the Northwind screenshots: 48",
-      "status": "example",
-      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
-    },
-    {
       "id": "omni-features-2",
       "claim": "Omniscient searches 808M professionals and returns work emails; workflows send from the rep's own mailbox and stop on a reply; replies are sorted by interest; the Chrome extension saves up to 10 people at a time; notes come from Zoom, Google Meet and Teams transcripts with no bot; HubSpot, Salesforce, Attio and Pipedrive import",
       "status": "supported",
@@ -925,12 +919,6 @@
       "claim": "Website visitors, meeting briefs and deal reviews are on Pro, and daily lead searches are on every plan; SSO, SCIM and audit logs are on Enterprise; Otto makes demo decks and proposals; the morning digest goes out on weekdays",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/, and the app code read 2026-12-27 (src/lib/plans.ts, src/lib/digest.ts, src/lib/skills/defs/win.ts)"
-    },
-    {
-      "id": "omni-three-pro-leads",
-      "claim": "Three Pro seats bring 6,000 new leads a month",
-      "status": "math",
-      "evidence": "3 x 2,000 = 6,000"
     },
     {
       "id": "features-hubspot",
@@ -997,6 +985,30 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "status": "example",
+      "id": "sample-figures",
+      "claim": "Sample figures in the product screenshots: 48 leads",
+      "evidence": "Shown in the product screenshot"
+    },
+    {
+      "status": "math",
+      "id": "omni-seventh",
+      "claim": "$1,404 is about a seventh of $10,000",
+      "evidence": "10,000 / 1,404 = 7.1"
+    },
+    {
+      "status": "supported",
+      "id": "monaco-sequences",
+      "claim": "Monaco sequences cover email, LinkedIn and call steps",
+      "evidence": "https://www.monaco.com/product (read December 30, 2026)"
+    },
+    {
+      "status": "supported",
+      "id": "lightfield-ai-fill",
+      "claim": "Each Lightfield field can be set to Off, Suggest or Auto",
+      "evidence": "https://lightfield.com/enterprise (read December 30, 2026)"
     }
   ]
 }

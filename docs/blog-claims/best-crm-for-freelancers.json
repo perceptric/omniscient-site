@@ -139,6 +139,12 @@
       "claim": "HubSpot Starter 12 x 20 = $240 a year; a $1,200 project covers a $180 CRM for 1,200 / 180 = 6.7 years",
       "status": "math",
       "evidence": "docs/blog-prices.md"
+    },
+    {
+      "id": "hubspot-pro",
+      "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, re-read December 30, 2026)"
     }
   ]
 }

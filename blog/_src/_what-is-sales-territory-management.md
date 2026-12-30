@@ -64,6 +64,17 @@ Here, a salesperson can manage about 6 visits a week, allowing for driving and p
 
 The plan needs 720, so it fits with about 10% to spare. That margin covers sick days and visits that take longer than expected. If your numbers don't fit, you can lower the visits for group B or hire someone, and it's much better to know this before you set targets.
 
+You can use the same sums to test a change before you make it. Here's how the example holds up:
+
+```graphic
+kind: rows
+# Does the plan still fit?
+Three people, plan as it is | [+ Fits] | 720 visits needed, 792 possible
+Three people, group B three times a year | [- Too much] | 900 needed, 792 possible
+Two people, plan as it is | [- Too much] | 720 needed, 528 possible
+Two people, group B once a year | [~ Just over] | 540 needed, 528 possible
+```
+
 ### Step 4: Draw it so the *work* is equal
 
 It's tempting to split the map into equal areas. The trouble is that customers aren't spread evenly, so equal areas often mean very unequal workloads. Divide the visits and the customer value first, and accept that the areas will differ in size.

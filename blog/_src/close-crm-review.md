@@ -258,11 +258,11 @@ After a video call, on Pro, Otto writes your notes and lists the next steps for 
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a Google Meet call")
 
-Every email and meeting goes into one shared memory called [Omniscience](/product/omniscience/). That means you can ask what a customer agreed to months later, and see where the answer came from:
+Every email and meeting goes into one shared memory called [Omniscience](/product/omniscience/). On Pro, you can ask what a customer agreed to months later, and see where the answer came from:
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Asking Otto what a customer agreed to")
 
-Otto follows [skills](/product/skills/) for each job, which are set steps your team can add to.
+Also on Pro, Otto follows [skills](/product/skills/) for each job, which are set steps your team can add to.
 
 [Omniscient's plans](/pricing/) are $39 per seat a month on Email, $79 on Multichannel, and $139 on Pro, billed yearly. Enterprise is custom. For five people, that's $195, $395, or $695.
 

@@ -164,4 +164,14 @@ Q: What are the stages of a sales pipeline?
 A: Most teams use lead, qualified, demo, proposal, negotiation, and won or lost. Four to six is plenty. Name each one after something the buyer did, so everyone on your team moves deals the same way.
 Q: What is the difference between a sales pipeline and a sales funnel?
 A: A pipeline shows single deals and what to do next with each one. A funnel shows how many people make it from one step to the next. Use the pipeline to plan your day and the funnel to plan your marketing.
-@@REST@@
+Q: How many deals should be in a sales pipeline?
+A: Work backward from your goal. If you need 5 new customers and you win one deal out of four, you need about 20 active deals. Add a few more if yours tend to slip.
+Q: How often should you update your sales pipeline?
+A: Update a deal whenever something happens, and go through all of them once a week. If a deal hasn't changed in two weeks, call the buyer to find out whether it's still active.
+Q: Do you need a CRM to manage a sales pipeline?
+A: No. A spreadsheet is fine while you have a few deals and one person selling. A CRM starts to help when the emails and calls pile up, or when a second person talks to the same customers.
+```
+
+```cta
+Put your open deals on one board and see what needs attention next.
+```
