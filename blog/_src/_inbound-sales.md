@@ -150,7 +150,7 @@ If you only have time for one, start with the shared inbox. Giving every lead an
 
 ## Do you need a CRM for inbound sales?
 
-If you get about five leads a week, a shared list with a name next to each one works well. You can wait with a CRM until leads start to get missed.
+If you get about five leads a week, a shared list with a name next to each one works well. A CRM can wait until leads start to get missed.
 
 A CRM is software that keeps your contacts, conversations and deals in one place. Once several people answer leads, it can assign them automatically and show which ones still need a reply.
 

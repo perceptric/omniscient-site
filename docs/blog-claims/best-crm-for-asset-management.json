@@ -75,12 +75,6 @@
       "evidence": "docs/blog-prices.md"
     },
     {
-      "id": "example",
-      "claim": "Let's say the firm has 11 people and 400 allocators; the pension fund's fee question, twenty minutes of searching, a consultant with six funds and two vehicles, five meetings in a day, nine opened emails, a 40-page supplier form, 50 million minimum and 100 million strategy, papers three weeks before, the two-week limit and the 90 days rule are illustrations",
-      "status": "example",
-      "evidence": "In the text"
-    },
-    {
       "id": "fifty",
       "claim": "More than 50 people is our own rule of thumb for having a Salesforce admin",
       "status": "example",
@@ -187,6 +181,24 @@
       "claim": "folk sends personalised emails to one contact or a whole group, with templates and variables",
       "status": "supported",
       "evidence": "https://www.folk.app/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "example",
+      "claim": "The firm of 11 people and 400 allocators, a consultant with six funds and two vehicles, 50 million minimum and a 100 million strategy, papers three weeks before, the two-week limit, the 90 days rule and the sample email are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "math-plans",
+      "claim": "11 people: Affinity Scale 11 x $2,300 = $25,300 a year; Attio Pro $890 plus the $30 governance add-on x 11 = $1,220 a month",
+      "status": "math",
+      "evidence": "docs/blog-tool-facts.md, https://attio.com/pricing, https://www.affinity.co/pricing"
+    },
+    {
+      "id": "hs-pro",
+      "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md, https://www.hubspot.com/pricing/sales"
     }
   ]
 }

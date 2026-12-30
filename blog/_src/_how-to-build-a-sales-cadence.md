@@ -156,7 +156,7 @@ Then change one thing and try it with the next 100 people. A single change lets 
 
 The best sales cadence is one you can keep up with during a busy week. Pick one type of person, plan six to eight touches, and give each one a reason.
 
-If you're not sure where to begin, write the last email first. Make it warm and easy to answer, then use the same tone for the messages that come before it. We hope it brings some of those quiet conversations back to life.
+If you're not sure where to begin, write the last email first. Make it warm and easy to answer, then use the same tone for the messages that come before it. Your next follow-up will be easier to send with a plan already in place.
 
 ```faq
 Q: What is a sales cadence?

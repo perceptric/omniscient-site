@@ -167,7 +167,7 @@ Work on one step at a time. It takes longer, but you'll learn what to keep doing
 
 A sales funnel shows you where people drop off, so you can choose your next improvement with evidence. Count five things, work out four percentages, and pick one step to work on this month.
 
-If you have half an hour today, start with two numbers: how many leads you got last month, and how many of them you talked to. A large gap between them is a good first project, because those people have already asked to hear from you. We hope a few of those calls turn into customers.
+If you have half an hour today, start with two numbers: how many leads you got last month, and how many of them you talked to. A large gap between them is a good first project, because those people have already asked to hear from you. A friendly call this week is a good way to begin.
 
 ```faq
 Q: What are the 4 stages of a sales funnel?

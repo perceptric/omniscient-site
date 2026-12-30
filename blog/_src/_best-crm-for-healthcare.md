@@ -362,7 +362,7 @@ Here are HighLevel's main features:
 **Pros**
 
 - **One price for the whole clinic:** Adding a receptionist doesn't raise the plan fee.
-- **Texting at the center:** Missed calls, reminders and replies all use the same inbox.
+- **Texting at the center:** Texts, website chats and social messages share one inbox, so fewer are missed.
 - **HIPAA support on any plan:** You can add it without moving to a higher tier.
 
 **Cons**

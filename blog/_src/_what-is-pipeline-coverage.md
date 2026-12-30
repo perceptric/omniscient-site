@@ -13,7 +13,7 @@ summary: "What pipeline coverage is, how to work it out in a few minutes, and ho
 
 You won't win every deal you're working on, so you need more open deals than your sales target. Pipeline coverage tells you how many more, and whether you have enough today.
 
-This guide shows you how to calculate your coverage and how to find the level that's right for your business, which may differ from the 3x you often hear about. You'll then follow one company through a full quarter, from its first calculation to a dated plan for closing the gap.
+This guide shows you how to calculate your coverage and how to find the level that's right for your business, which may differ from the 3x you often hear about. You'll then see how one company plans its quarter, from the first calculation to a deadline for closing the gap.
 
 ## What is pipeline coverage?
 

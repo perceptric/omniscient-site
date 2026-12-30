@@ -11,27 +11,23 @@ summary: "The 9 best CRMs for asset managers and investor relations teams, with 
 
 # 9 Best CRMs for Asset Management in 2027
 
-A pension fund you haven't heard from since spring sends you a one-line email: "Could you remind us what you said about fees last year?"
+Raising money for a fund is slower than most kinds of sales. A decision can take years, the people involved change along the way, and a detail you mentioned in an early meeting can come up again just before the committee votes.
 
-You know you talked about it. Was it in the second meeting, or on the phone with the analyst who has since left? Twenty minutes later, you're searching your inbox for the word "basis" and regretting some life choices.
+That makes the choice of CRM important. You need one that keeps a long, accurate history of each relationship and can show how investors, consultants and funds are connected. Many CRMs are designed around deals that close within a few weeks, so they need some adjustment first.
 
-This is what makes raising money for a fund so different from other kinds of sales. A decision can take years. The people change, the consultant has opinions, and one small promise from long ago can matter a lot. Most CRMs were made for deals that close this month.
-
-So I'll go over the 9 best CRMs for asset management, who each one suits, and what it costs. To keep the prices easy to compare, let's say your firm has 11 people and talks to about 400 allocators. (An allocator is anyone who decides where a big pot of money goes, like a pension fund, an endowment, or a family office.)
-
-We make Omniscient, which is number two here. It's a good fit for some firms and the wrong one for others, and I'll tell you which.
+This guide compares the 9 best CRMs for asset management. For each one, you'll see how it tracks relationships, its main features, its pros and cons, and the cost for a firm of 11 people that talks to about 400 allocators. (An allocator is anyone who decides where a large pool of money is invested, such as a pension fund, an endowment or a family office.)
 
 ## What to look for in an asset management CRM
 
-Every CRM can store a name and a phone number. Here's what I'd check for a firm like yours:
+These points matter most for an investment firm:
 
-- **A long memory:** You want every email and meeting from the past few years on one page, without anyone copying them in.
-- **Room for your structure:** A consultant might advise six pension funds, and each of those might invest in two of your funds. Can the CRM show that?
-- **Who knows whom:** A warm introduction beats a cold email, so it helps to see which coworker already knows the CIO.
-- **Permissions and records:** Your compliance person will want to know who can see what, and what's been kept.
-- **The real price:** Some of these charge by the year with a minimum contract. Others need someone to set them up.
+- **A long memory:** Several years of emails and meetings should sit on one page, without anyone copying them in.
+- **Room for your structure:** A consultant might advise six pension funds, and each of those might invest in two of your funds. Check that the CRM can show those links.
+- **Who knows whom:** An introduction usually gets further than a cold email, so it helps to see which colleague already knows the CIO.
+- **Permissions and records:** Your compliance team will want to know who can see what, and what has been kept.
+- **The full price:** Some vendors charge by the year with a minimum contract, and others need outside help with setup.
 
-You'll also run into three pretty different kinds of CRM:
+The options fall into three groups, each with a clear trade-off:
 
 ```graphic
 kind: cols
@@ -50,11 +46,11 @@ col: General CRMs
 - You add the fund terms yourself
 ```
 
-A regulated firm with offices in four countries should probably look at the middle column. Eleven people above a bakery probably shouldn't.
+A regulated firm with offices in several countries will usually need the middle group. A smaller firm can do well with either of the others, depending on its budget.
 
 ## 9 best CRMs for asset management in 2027
 
-Here are the best asset management CRMs, with the price for 11 people:
+Prices in this table are for 11 people on the plan that suits a fund best, billed yearly where that's offered:
 
 ```tools
 Tool | Domain | Collects email and meetings | Fund structure | Price for 11 people
@@ -73,15 +69,12 @@ Pipedrive | pipedrive.com | From Growth | Simple | [See Pipedrive](https://www.p
 
 - **Best for:** Firms that raise money through introductions
 - **Pricing:** Starts at $2,000 per user a year, with a contract minimum
-- **What I like:** It shows you who can make the introduction
 
-Affinity is the only CRM on this list that was made for private capital from the start. You don't have to explain what a limited partner is to it.
+Affinity is the only CRM on this list built specifically for private capital, so investors, funds and deals fit into it without much translation.
 
-It captures your emails and calendar by itself, then scores how strong each relationship is. Say you want to meet the CIO of a family office in Zurich. Affinity can show you that your head of operations has been emailing her for years, so you ask him for an introduction and skip the cold email.
+It captures your email and calendar automatically, then scores how strong each relationship is. Say you'd like to meet the CIO of a family office. Affinity can show that your head of operations has been in touch with her for years, so you can ask for an introduction.
 
-For 11 people, you'd pay at least $22,000 a year. That's a big number next to the rest of this list, and a small one next to a single commitment.
-
-Do look closely at the plans, though. The Gmail and Outlook add-ins and the mobile app start on Scale, at $2,300. If your team lives in their inbox, that's the price I'd use in your budget.
+Look closely at which plan includes what. The Gmail and Outlook add-ins and the mobile app start on Scale, at $2,300 per user a year. If your team works from the inbox, use that figure in your budget.
 
 Here are Affinity's main features:
 
@@ -96,41 +89,41 @@ Here are Affinity's main features:
 - **PitchBook data:** from Advanced, if you have your own PitchBook subscription
 - **Single sign-on:** on Enterprise
 
-Here are some things I like about Affinity:
+**Pros**
 
-- Email and calendar capture is on every plan
-- You can see who has the best connection to someone
-- They'll import your data and help you get started
+- **Relationship scores on every plan:** You can see who has the strongest connection before you reach out.
+- **Automatic capture on every plan:** Emails and meetings are recorded without anyone logging them.
+- **Help with the move:** Onboarding and data import are included in the subscription.
+- **Designed for investment firms:** You'll spend less time adapting it than you would with a general CRM.
 
-Here are some cons:
+**Cons**
 
-- It's billed yearly, and there's a minimum that its pricing page doesn't state
-- Inbox add-ins and the notetaker aren't on Essential
-- Single sign-on needs Enterprise, which has a custom price
+- **Yearly billing with an unstated minimum:** The pricing page says a contract minimum applies but doesn't give the amount.
+- **Inbox tools cost more:** The add-ins, notetaker and AI chat aren't on Essential.
+- **Single sign-on needs Enterprise:** That plan has a custom price.
 
-Overall, if introductions bring in most of your money and you've got the budget, I'd start here.
+Affinity is the strongest choice when introductions bring in most of your commitments. Eleven people pay at least $22,000 a year on Essential or $25,300 on Scale. If your budget is well below that, compare it with Dynamics Enterprise, which also shows who can introduce you.
 
 ### 2. Omniscient
 
-- **Best for:** Smaller firms with most of their history stuck in email
+- **Best for:** Smaller firms with most of their history in email
 - **Pricing:** Pro is $139 per seat a month, billed yearly
-- **What I like:** You can ask what someone said and get the email it came from
 
-Remember the pension fund and the fee question? That's a good example of where [Omniscient](/) helps. Your emails and meetings land on the right people and companies, so you open the fund's record and read through what happened:
+[Omniscient](/) is an agentic CRM that builds its records from your email, calendar and calls. For an investment firm, its value is in finding out what was said and when. Each email and meeting is saved to the right person and company, so an investor's record reads as one timeline:
 
-![A timeline of a relationship in Omniscient with emails, calls and changes over time](/assets/blog/product/deal-timeline.webp "Every email, call and change with one investor, in order")
+![A timeline of a relationship in Omniscient with emails, calls and changes over time](/assets/blog/product/deal-timeline.webp "Emails, calls and changes for one relationship, in order")
 
-On Pro, you can also ask Otto, our AI agent, "What did we tell them about fees?" You'll get an answer along with the email or call behind it. Otto writes a one-page brief before each meeting too, which is handy when you've got five of them in one day and they've all got the word "Capital" in their name.
+On Pro, you can ask Otto, its AI agent, a question such as "What did we tell them about fees?" The answer comes with the email or call behind it, so you can check the wording before you reply. Otto also prepares a one-page brief ahead of each meeting.
 
-It doesn't know what a mandate is when you sign up. You'd add your own tables for funds, mandates, and commitments, and link them to each allocator. That's part of the [data model](/product/data-model/), and it's on every plan.
+Omniscient isn't set up for funds when you sign up. You'd add your own objects for funds, mandates and commitments, then link them to each allocator. The [data model](/product/data-model/) allows this on every plan.
 
 ![The Companies object in Omniscient with a list of its fields and their types](/assets/blog/product/data-model.webp "You choose the fields, such as fund size or mandate")
 
-The Chrome extension is nice for conference prep. When you're on someone's LinkedIn profile, you can see your past emails and meetings with them in the side panel.
+The Chrome extension helps with conference preparation. When you open someone's LinkedIn profile, the side panel shows your past emails and meetings with them.
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "What you've already talked about, next to the page you're on")
+![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Past activity with a contact, beside the page you're viewing")
 
-Now for the parts that might rule us out. When you connect an inbox, the sync goes back up to a year, so older history has to come from an import. We don't have relationship scores, fund accounting, or an investor portal. And if every supplier has to hand your firm a SOC 2 report (an outside audit of how a company handles security), our security page doesn't list one.
+Some gaps are important for this industry. The inbox sync goes back up to a year, so older history has to be imported. There are no relationship scores, fund accounting or investor portal. If your suppliers must provide a SOC 2 report (an outside audit of how a company handles security), note that Omniscient's security page doesn't list one.
 
 Here are Omniscient's main features:
 
@@ -152,19 +145,21 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- Answers come with the original email or call
-- You can add tables for funds and mandates on every plan
-- Meeting briefs save you a lot of scrolling
+- **Answers show their source:** Each reply links to the original email or call, which matters when fees or terms are involved.
+- **Your own structure on every plan:** You can add objects for funds and mandates without moving to a higher tier.
+- **Meeting briefs:** A one-page summary replaces the search through old threads before each meeting.
+- **Helps you find allocators:** You can describe the investors you want to meet and get a list of people with work emails.
 
-Here are some cons:
+**Cons**
 
-- It won't tell you who has the warmest connection
-- Roles, single sign-on, and audit logs are only on Enterprise
-- The parts I'd want for investor relations are on Pro, which is $1,529 a month for 11 people
+- **No relationship scoring:** It won't tell you which colleague has the warmest connection.
+- **One year of inbox history:** Fundraising often runs longer than that, so plan an import.
+- **Controls need Enterprise:** Roles, single sign-on and audit logs are only on the top plan.
+- **The most useful parts are on Pro:** Briefs, notes and answers need the $139 seat.
 
-Overall, it's a good choice if you're a small firm that wants to stop losing track of conversations. If you need relationship scores, get Affinity. If your compliance team has a 40-page supplier form, look at Salesforce or Dynamics.
+Omniscient is a good fit for a small firm that wants its conversations organized and easy to search. Eleven people pay $1,529 a month on Pro. If you need relationship scores, choose Affinity. If compliance requires detailed supplier paperwork, look at Salesforce or Dynamics.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-asset-management&start=crm
@@ -172,15 +167,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 3. Salesforce
 
-- **Best for:** Large firms with someone to run it
-- **Pricing:** Pro Suite is $100 per user a month, and Core is $195
-- **What I like:** You can model almost any investor structure
+- **Best for:** Large firms with an admin
+- **Pricing:** Pro Suite is $100 per user a month and Core is $195, billed yearly
 
-If you can draw it on a whiteboard, someone can build it in Salesforce. A consultant who advises six pension funds, each investing through two vehicles? Sure.
+Salesforce is the most adaptable CRM on this list. An admin can model a consultant who advises six pension funds, with each fund investing through two vehicles, and then build the reports and rules around it.
 
-The catch is the "someone". You'd want an admin or a consultant to set it up, and then a person to look after it once they've left. For a firm with more than 50 people, that's usually fine. For 11, it could end up being half of somebody's job.
+That flexibility depends on having someone to build it. You'd normally use an admin or an outside consultant for the setup, then need a person to maintain it. That's reasonable for a firm with more than 50 people. For a firm of 11, it could take up a large part of someone's job.
 
-Salesforce also has a version for finance called Financial Services Cloud, with data models made for the industry. It starts at $325 per user a month, billed yearly. For 11 people, that's $3,575 a month before anyone has set anything up.
+Salesforce also sells Financial Services Cloud, with data models made for the industry. It starts at $325 per user a month, billed yearly, so 11 people would pay $3,575 a month before setup costs.
 
 Here are Salesforce's main features:
 
@@ -195,31 +189,30 @@ Here are Salesforce's main features:
 - **API access:** a paid extra on Pro Suite
 - **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- It can grow with a complicated firm
-- There's a version made for financial services
-- Email integration is on every plan
+- **Handles complex structures:** Consultants, vehicles and funds can all be modeled and linked.
+- **A version for finance:** Financial Services Cloud starts closer to what an investment firm needs.
+- **Inbox integration on every plan:** Gmail and Outlook are supported from the free tier up.
 
-Here are some cons:
+**Cons**
 
-- Setup takes time, and usually outside help
-- Pro Suite only includes 5 automation flows
-- Pro Suite and up are billed yearly
+- **Needs an admin:** Setup and maintenance take skills that small firms rarely have in-house.
+- **Few automations on Pro Suite:** You're limited to 5 flows.
+- **Yearly contracts:** Pro Suite and the plans above it are billed annually.
 
-Overall, it makes sense when you've got several teams, several funds, and an admin. If you don't have an admin, I'd keep reading.
+Salesforce makes sense when you have several teams, several funds and a person to manage it. Eleven people pay $1,100 a month on Pro Suite, with implementation on top. Without an admin, choose a tool that works well with its default setup.
 
 ### 4. Dynamics 365 Sales
 
 - **Best for:** Firms that run on Microsoft
-- **Pricing:** Professional is $65 per user a month, and Enterprise is $105
-- **What I like:** You can do a lot of it from Outlook
+- **Pricing:** Professional is $65 per user a month and Enterprise is $105, paid yearly
 
-Plenty of investment firms spend the whole day in Outlook, Teams, and Excel. If that's yours, and IT already trusts Microsoft, Dynamics will be an easier conversation than anything else here.
+Dynamics 365 Sales is Microsoft's CRM. If your team spends the day in Outlook, Teams and Excel, and IT has already approved Microsoft, it's likely to be the easiest one to get through internal review.
 
-On Enterprise, Copilot, which is Microsoft's AI assistant, works inside Outlook. It can sum up a long email thread, draft your reply, and update the record. So after a call with an endowment, you could deal with the notes and the follow-up in the same window.
+On Enterprise, Microsoft's AI assistant, Copilot, works inside Outlook. It can sum up a long thread, draft a reply and update the CRM record. After a call with an endowment, you can handle the notes and the follow-up in the same window.
 
-There's a feature called "Who knows whom" that I think is great for fundraising. It shows you which coworker can introduce you to someone. It starts on Enterprise, so for 11 people that would be $1,155 a month.
+Enterprise also includes "Who knows whom", which shows which colleague can introduce you to someone. That's valuable in fundraising, where a personal connection often decides whether you get a first meeting.
 
 Here are Dynamics 365's main features:
 
@@ -234,31 +227,30 @@ Here are Dynamics 365's main features:
 - **Conversation intelligence:** insights from your sales calls, limited on Enterprise
 - **Custom apps:** built with Power Apps, from Enterprise, if you have someone technical
 
-Here are some things I like about Dynamics 365:
+**Pros**
 
-- Drafting and updating records happens in Outlook
-- It can find you a warm introduction
-- Your IT team probably knows Microsoft already
+- **Finds introductions:** "Who knows whom" gives you some of what Affinity is known for, at a lower price.
+- **Works from Outlook:** You can read, reply and update records in one place.
+- **Familiar to IT:** A firm that already uses Microsoft has less new software to approve.
 
-Here are some cons:
+**Cons**
 
-- You'll likely need a partner to shape it around funds
-- Introductions and call insights need Enterprise
-- Lead and deal scoring is limited until Premium, at $150
+- **Probably needs a partner:** Shaping it around funds and mandates is specialist work.
+- **The best features are on Enterprise:** Copilot in Outlook and introductions aren't part of the $65 plan.
+- **Scoring has a monthly limit:** Lead and deal scoring covers 1,500 records a month until Premium, at $150.
 
-Overall, it's a sensible pick if your firm is all in on Microsoft. If you're on Google, skip it.
+Dynamics is a sensible choice for a firm that has standardized on Microsoft. Eleven people pay $715 a month on Professional or $1,155 on Enterprise, and Enterprise is the plan to price for investor relations. If your firm uses Google, choose something else.
 
 ### 5. Attio
 
 - **Best for:** Younger firms that want to design their own setup
-- **Pricing:** Pro is $100 a month with one seat, then $79 for each extra seat
-- **What I like:** Funds and mandates can be proper records
+- **Pricing:** Pro is $100 a month with one seat, then $79 for each extra seat, billed yearly
 
-Attio is what I'd show to the person at your firm who loves a well-made spreadsheet. They'd set up allocators, consultants, funds, and mandates as separate objects, and link them all together.
+Attio is a flexible CRM where you choose what the records are. You can set up allocators, consultants, funds and mandates as separate objects and link them together.
 
-Then you could open a consultant and see every fund they advise. That's really useful the week before you visit them, since one meeting might affect four decisions.
+You could then open a consultant and see every fund they advise. That's useful before a visit, since one meeting may affect several decisions.
 
-It builds contacts and companies from your email and calendar as well, so the list won't start out empty. You'll need Pro for the custom objects, which comes to $890 a month for 11 people. The cheaper Plus plan stops at 10 seats anyway.
+It also builds contacts and companies from your email and calendar, so your list has people in it from the start. Custom objects need Pro. The cheaper Plus plan stops at 10 seats, so it wouldn't cover a team of 11 anyway.
 
 Here are Attio's main features:
 
@@ -273,33 +265,30 @@ Here are Attio's main features:
 - **Call intelligence:** recording and notes for your calls, from Pro
 - **SSO and audit logs:** an add-on for Pro, and included with Ultra
 
-Here are some things I like about Attio:
+**Pros**
 
-- Your structure can match how investors really work
-- Records get created from your inbox
-- You can try Pro free for 14 days
+- **Matches how investors are connected:** Custom objects can represent funds, mandates and advisers.
+- **Less manual entry:** Records are created from your inbox and calendar.
+- **A free trial of Pro:** You get 14 days to build your structure and see whether it works.
 
-Here are some cons:
+**Cons**
 
-- Custom objects and call notes start on Pro
-- Single sign-on and audit logs cost extra on Pro
-- Somebody has to enjoy setting it up
+- **Structure needs Pro:** Custom objects and call notes aren't on the lower plans.
+- **Security features cost extra:** Single sign-on and audit logs are an add-on, at $30 per seat a month.
+- **Needs a designer:** Someone on the team has to plan the setup and keep it tidy.
 
-Overall, it's a lovely option if you have a clear idea of what you want to track. If nobody on the team wants to design it, you'll get less out of it.
+Attio is a very good option if you know what you want to track and have someone who enjoys building it. Eleven people pay $890 a month on Pro, or $1,220 with single sign-on and audit logs. If nobody has time to design it, a more fixed tool such as Affinity will give you better results.
 
 ### 6. folk
 
-- **Best for:** Placement agents and tiny investor relations teams
-- **Pricing:** Standard is $24 per user a month, and Premium is $48, billed yearly
-- **What I like:** It makes keeping in touch with lots of people feel manageable
+- **Best for:** Placement agents and very small investor relations teams
+- **Pricing:** Standard is $24 per user a month and Premium is $48, billed yearly
 
-Maybe you don't have a complicated structure at all. You have a few hundred people you'd like to stay on good terms with, and you'd like to write to them without sounding like a newsletter.
+folk is a relationship CRM for people who keep in touch with a few hundred contacts and don't have a complicated structure. You sort people into groups, save new ones from LinkedIn or Gmail, and send emails that are personal to each reader. Before a trip to Amsterdam, for example, you could pull up everyone you know there and write to them in one session.
 
-That's folk. You sort contacts into groups, save new ones from LinkedIn or Gmail, and send personal emails. Let's say you're visiting Amsterdam in March. You'd pull up everyone you know there and send each of them a short note about coffee.
+For fundraising, plan on Premium. It adds deals and shows the full history with each person. Standard only shows the last 30 interactions, which is too few for a conversation that lasts several years.
 
-For fundraising, I'd go straight to Premium. That's where you get deals, and where you can see the full history with someone. Standard only shows the last 30 interactions, which won't get you through a three-year conversation.
-
-folk also lists a SOC 2 audit, so that's one less question from compliance.
+folk also lists a SOC 2 audit, which should help with your compliance review.
 
 Here are folk's main features:
 
@@ -314,31 +303,30 @@ Here are folk's main features:
 - **Dashboards:** from Premium
 - **API, Zapier, and Make:** from Premium
 
-Here are some things I like about folk:
+**Pros**
 
-- Contacts are unlimited on every plan
-- It syncs WhatsApp along with email and calendar
-- It's audited for SOC 2
+- **Unlimited contacts:** Your whole network fits on any plan.
+- **WhatsApp is included:** Messages sync along with email and calendar.
+- **Audited security:** The SOC 2 listing answers a common question from compliance teams.
 
-Here are some cons:
+**Cons**
 
-- Deals and dashboards need Premium
-- Limiting who sees which contacts starts on Enterprise, from $80
-- It's a bit light for a firm with several funds and vehicles
+- **Deals and dashboards need Premium:** Standard works more like a shared address book.
+- **Contact permissions cost more:** Limiting who sees which contacts starts on Enterprise, from $80.
+- **Light on structure:** A firm with several funds and vehicles will outgrow it.
 
-Overall, it's a great address book with a pipeline attached. For two or three people doing introductions, that's often all you need.
+folk is a good match for two or three people who raise money through personal relationships. Eleven people pay $528 a month on Premium. If you need to report across several funds, choose Attio or Affinity.
 
 ### 7. HubSpot
 
 - **Best for:** Firms that publish letters and run webinars
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** You can see who's paying attention
 
-Some managers get noticed because of what they write. If you've got a quarterly letter that people forward to each other, HubSpot can help you turn those readers into conversations.
+HubSpot brings marketing and sales together, which is useful for managers who attract interest through what they publish. Readers sign up through a form on your website and become contacts in the CRM. You can then see who opens your emails.
 
-People sign up through a form on your website and go straight into the CRM. When you email someone, you get a notification when they open it. So if the investment officer at an endowment has opened your last nine emails and never replied, that might be a good person to call. (Maybe don't lead with "I saw you opened my email nine times.")
+That tells you who to call. If an investment officer has opened several of your recent letters without replying, a short, friendly call may be well timed.
 
-At $220 a month for 11 people, Starter is one of the cheapest options here. Automated follow-ups and the forecast need Professional, though. That's from $100 a seat plus a $1,500 onboarding fee.
+Automated follow-ups and the forecast need Professional, which costs $90 to $100 a seat plus a $1,500 onboarding fee.
 
 Here are HubSpot's main features:
 
@@ -355,31 +343,30 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Forms, emails, and contacts are in one place
-- You can start with two people for free
-- View-only seats are free on paid plans, which is nice for partners
+- **Connects your writing to your contacts:** Forms, emails and records are in one place.
+- **Low starting cost:** Starter is $220 a month for 11 people.
+- **Free view-only seats:** On paid plans, partners who only read the records don't add to the bill.
 
-Here are some cons:
+**Cons**
 
-- It's made for faster sales than yours
-- Professional is a big step up in price
-- You can't cut seats until your renewal date
+- **Built for quicker sales:** You'll need to adapt its stages to a decision that takes years.
+- **A large step to Professional:** Automation costs several times as much as Starter.
+- **Seats are fixed until renewal:** You can't reduce the number partway through a contract.
 
-Overall, choose HubSpot if your writing brings investors to you. If you raise money over dinner, you won't use most of it.
+Choose HubSpot if your letters and webinars bring investors to you. If you raise money mainly through meetings and introductions, you'd be paying for marketing tools you won't use, and Affinity or folk will suit you better.
 
 ### 8. Copper
 
 - **Best for:** Small firms on Google Workspace
 - **Pricing:** Professional is $59 per seat a month, billed yearly
-- **What I like:** You barely have to leave Gmail
 
-Copper opens next to your Gmail and shows you the person you're writing to. You can see what's been said, add a note, and move on. There isn't much to learn, which matters if your senior partner still prints his emails.
+Copper is a CRM that opens beside Gmail and shows the person you're writing to. You can read past conversations and add a note without switching apps, so there's little to learn.
 
-Google Drive files stay connected too. So the presentation you sent to an endowment and the emails about it are easy to find together.
+Google Drive files stay connected as well. The presentation you sent to an endowment and the emails about it are easy to find together.
 
-You'd want Professional, at $649 a month for 11 people. Basic doesn't track won and lost deals, and it stops at 2,500 contacts.
+Plan for Professional. Basic doesn't track won and lost deals, and it stops at 2,500 contacts.
 
 Here are Copper's main features:
 
@@ -396,31 +383,30 @@ Here are Copper's main features:
 - **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
 - **Email series:** automated follow-ups, on Business
 
-Here are some things I like about Copper:
+**Pros**
 
-- It works right inside Gmail and Google Calendar
-- Contacts from Google sync by themselves
-- Easy to pick up
+- **Works inside Gmail and Google Calendar:** Your team can update records where they already read email.
+- **Files and contacts are linked:** Drive documents and Google Contacts sync on every plan.
+- **Short learning curve:** It adds a panel to tools your team already knows.
 
-Here are some cons:
+**Cons**
 
-- Reports and automations start on Professional
-- Custom reports need Business, at $99
-- It won't suit you if you're on Outlook
+- **Reports and automation start on Professional:** Basic is too limited for a fundraising team.
+- **Custom reports cost more:** They need Business, at $99.
+- **Google only in practice:** Firms on Outlook should choose another CRM.
 
-Overall, it's a calm, simple choice for a small firm that uses Google for everything.
+Copper is a simple, dependable choice for a small firm that uses Google for everything. Eleven people pay $649 a month on Professional. It has no features made for fund structures, so choose Attio if you need to model those.
 
 ### 9. Pipedrive
 
 - **Best for:** First-time managers raising one fund
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** Everyone can see where the raise stands
 
-If you're raising your first fund, you might only need one clear board. You'd have columns for first meeting, second meeting, due diligence, committee, and committed. Each investor is a card, and you drag it along.
+Pipedrive is a pipeline CRM. For a first fund, one clear board may be all you need, with stages for first meeting, second meeting, due diligence, committee and committed. Each investor is a card that you move along.
 
-It can also turn a card red when it has sat too long in one stage. Just set that limit in months. If you keep it at two weeks, your whole board will be red, because pension funds don't care about your board.
+It can also mark a card in red when it stays in one stage for too long. Set that limit in months, because allocators move slowly and a two-week limit would flag nearly everyone.
 
-You'll want at least the Growth plan, since that's where email sync and the forecast start.
+Email sync and the forecast start on Growth, so treat that as your minimum plan.
 
 Here are Pipedrive's main features:
 
@@ -437,47 +423,47 @@ Here are Pipedrive's main features:
 - **AI email writing:** from Premium
 - **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- The board is really easy to read
-- You get reminders in color when someone's been forgotten
-- No limit on contacts
+- **Clear view of the raise:** Everyone can see how many investors are at each stage.
+- **Highlights inactive conversations:** The red marker reminds you who needs attention.
+- **Unlimited contacts:** You won't pay more as your list of allocators grows.
 
-Here are some cons:
+**Cons**
 
-- Lite doesn't have email sync or automations
-- Growth syncs only one email account per user
-- It's built around deals that close, and investors stick around for years after that
+- **Lite is limited:** It has no email sync or automations.
+- **One synced account per user on Growth:** That's a problem if you use separate addresses for each fund.
+- **Built around closing:** Investors stay with you for years after they commit, and you'd need to set up a second process for that.
 
-Overall, it's good for one raise with a clear start and finish. I couldn't read its prices because the page blocks automated readers, so check them yourself.
+Pipedrive works well for a single raise with a clear start and finish. Its prices aren't listed here, so check the vendor's page for your team size. For long-term investor relations, choose one of the relationship-focused tools above.
 
 ## What about DealCloud, Dynamo, and Backstop?
 
-You'll probably hear these names if you ask around at other firms. They're specialist systems for investment companies. I haven't ranked them because I couldn't check their features or prices well enough to be fair to them.
+Other firms may recommend these names. They're specialist systems for investment companies. They aren't ranked here because their features and prices couldn't be confirmed from their public pages.
 
-If you're a larger manager, get a demo of at least one before you pick a general CRM. Ask how long the setup takes, and what happens when you want to change a field.
+If you're a larger manager, book a demo of at least one before you settle on a general CRM. Ask how long setup takes, and what's involved when you want to change a field later.
 
 ## How to set up a CRM around how allocators decide
 
-A normal sales pipeline asks how likely you are to close this month. For a pension fund, the honest answer is almost always "not very". These five fields will tell you a lot more:
+A standard sales pipeline asks how likely a deal is to close this month, which tells you very little about a pension fund. These five fields are more useful:
 
 ```steps
-1. Who decides, and who advises: Add the consultant too. One consultant might bring you three more investors.
-2. When the committee meets: Work backward from their date. If they need papers three weeks before, that's your real deadline.
-3. What they own now: Your fund would probably replace something. Find out what it is, and what bugs them about it.
-4. How much they could invest: Get the minimum and the maximum. A fund that can't go below 50 million isn't a match for a 100 million strategy.
-5. Last real contact: That's the last time a person replied to you. The newsletter doesn't count.
+1. Who decides, and who advises: Record the consultant too. One consultant might introduce you to three more investors.
+2. When the committee meets: Work backward from that date. If they need papers three weeks before, that's your real deadline.
+3. What they own now: Your fund would probably replace something. Find out what it is and what they'd like to improve.
+4. How much they could invest: Get the minimum and the maximum. A fund that can't go below 50 million isn't a match for a 100 million strategy, because it would own half of it.
+5. Last real contact: Use the last time a person replied to you, and leave out newsletters.
 ```
 
-Once a quarter, sort by that last one. If someone gave you an hour of their time and hasn't heard from a person in 90 days, send them something like this:
+Once a quarter, sort by that last field. If someone gave you their time and hasn't heard from you in 90 days, send a note like this one:
 
-> Hi Henrik, back in May you asked how the strategy would hold up in a rough quarter. Well, we've had one now. Could I walk you through what we did, including the part we got wrong? Twenty minutes is plenty.
+> Hi Henrik, back in May you asked how the strategy would hold up in a rough quarter. We've now had one. Could I walk you through what we did, including the part we'd change? Twenty minutes is plenty.
 
-It works because it's about his question. He can also tell that a human wrote it.
+It works because it answers a question he asked, and it's honest about what could have gone better.
 
 ## What to ask compliance before you start a trial
 
-I know, this isn't the fun part. But a CRM that reads your email will probably need a yes from whoever looks after the rules, and it's much easier to ask first.
+A CRM that reads your email will probably need approval from your compliance team. Asking first can save you from choosing a tool you can't use.
 
 Bring them these three questions:
 
@@ -485,15 +471,17 @@ Bring them these three questions:
 2. Where can we store client data?
 3. Are we allowed to let an AI tool read it?
 
-Then send the answers to every vendor on your shortlist. You might be able to cross off two of them before lunch.
+Then send the answers to every vendor on your shortlist. You may be able to rule some of them out quickly.
 
 ## Which CRM is best for asset management?
 
-If introductions are how you raise money and you can spend $22,000 a year or more, go with Affinity. If you're a large, regulated firm, look at Salesforce or Dynamics, depending on whether your IT team loves Microsoft. And if you have a spreadsheet person who's dying to build something, give them Attio.
+If you raise money through introductions and can spend $22,000 a year or more, choose Affinity. If you're a large, regulated firm, look at Dynamics when you already use Microsoft, and Salesforce when you need a more complex setup. Attio suits a team with someone who enjoys designing the system.
 
-If you're closer to 11 people with 400 allocators and most of what you know is stuck in email, try [Omniscient](/). Connect one inbox, open an investor you know well, and see if the story is right.
+If you're closer to 11 people with 400 allocators, and most of what you know is in email, try [Omniscient](/). Connect one inbox, open an investor you know well, and check whether the history is right.
 
-Here are a few more posts you might like:
+Whichever tools reach your shortlist, test each one with the same three investors. You'll see quickly which gives you the clearest picture. Best wishes with the raise.
+
+These guides cover some of the options in more detail:
 
 - [folk CRM pricing](/blog/folk-crm-pricing/)
 - [Attio review](/blog/attio-review/)
