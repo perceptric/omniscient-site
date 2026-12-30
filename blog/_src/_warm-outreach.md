@@ -149,6 +149,8 @@ A CRM becomes useful when the list grows, or when several people contact the sam
 
 [Omniscient](/product/ask-ai/) is an agentic CRM for B2B teams that can help you find these people. It connects to your email and calls, so you can ask, "Who asked for a price this year and never answered?" It returns the names along with what they said. It also shows you [when a contact changes jobs](/product/prospecting/), which gives you a natural reason to write.
 
+![A job title that changed on LinkedIn, shown in the Omniscient side panel with a button to update the record](/assets/blog/product/extension-changed.webp "The Chrome extension shows when a contact's title has changed")
+
 You can then add a small group to an [outreach workflow](/product/outreach/) that sends from your own mailbox. Follow-ups stop as soon as someone replies.
 
 ![Emails in Omniscient sorted by who is waiting for an answer](/assets/blog/product/emails-list.webp "Customer emails in Omniscient, each with its company")

@@ -130,6 +130,8 @@ Two requirements are worth adding to any list:
 
 ![A company's record in Omniscient with its history and key facts](/assets/blog/product/company-record.webp "A company's record in Omniscient, with its history and key facts")
 
+![A meeting brief in Omniscient with why you're meeting, who's coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A brief to read before a customer meeting, on the Pro plan")
+
 Plans start at $39 per seat a month, billed yearly, which would be $273 for a team of seven. Meeting notes and briefs are on Pro, at $139 a seat. It's a good match for teams that also want to find new customers and contact them from the same system. Two gaps to know about: it doesn't send bulk marketing email, and it has no built-in phone dialer.
 
 ## Common CRM strategy mistakes

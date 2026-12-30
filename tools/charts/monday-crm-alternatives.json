@@ -2,7 +2,7 @@
  {
   "file": "team-of-five.svg",
   "svgTitle": "What five seats cost a month with automated follow-ups",
-  "desc": "Five seats a month, billed yearly, on the plan where email sequences or sales automation start: monday CRM Pro $140, Freshsales Pro $195, Omniscient Basic $195 plus leads, Nutshell Pro $210, Salesflare Pro $245, Attio Pro $416, HubSpot Professional from $450 plus $1,500 onboarding.",
+  "desc": "Five seats a month, billed yearly, on the plan where email sequences or sales automation start: monday CRM Pro $140, Freshsales Pro $195, Omniscient Email $195, Nutshell Pro $210, Salesflare Pro $245, Attio Pro $416, HubSpot Professional from $450 plus $1,500 onboarding.",
   "type": "bars",
   "label": "Five seats, billed yearly",
   "title": "A month, with automated follow-ups",
@@ -20,7 +20,7 @@
     "display": "$195"
    },
    {
-    "label": "Omniscient Basic",
+    "label": "Omniscient Email",
     "logo": "tryomniscient.com",
     "value": 195,
     "display": "$195",
@@ -51,6 +51,6 @@
     "display": "$450"
    }
   ],
-  "foot": "Omniscient's leads and HubSpot's $1,500 onboarding fee are extra. From each vendor's pricing page."
+  "foot": "HubSpot's $1,500 onboarding fee is extra. From each vendor's pricing page."
  }
 ]

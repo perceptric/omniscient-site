@@ -274,7 +274,7 @@ This pair suits offices where customers call you as often as you call them. Expe
 - **Best for:** Teams that prefer open source software
 - **Pricing:** Organization is $19 per user a month, billed yearly
 
-Twenty is an open source CRM. You can run the Pro version on your own server for free, or use the cloud version and leave the updates and backups to Twenty.
+Twenty is an open source CRM. You can run the Pro version on your own server for free, or use the managed cloud version.
 
 The Organization plan includes 10 free hours of call recording per person each month, shared across the workspace. A team of five gets 50 hours, so someone with many meetings can use hours that a colleague doesn't need.
 

@@ -147,12 +147,6 @@
       "evidence": "6x48; 100+4x79; 5x100; 5x2,000; 245-240; HubSpot, Salesflare, Nimble, Attio, Capsule, Omniscient"
     },
     {
-      "id": "example",
-      "claim": "An interpreting agency with five people, 1,900 contacts, eleven hospitals and a contract worth $84,000; twenty contacts in the trial; 52 weeks in a year-long contract; a sixth hire",
-      "status": "example",
-      "evidence": "Sample business"
-    },
-    {
       "id": "count",
       "claim": "13 tools",
       "status": "math",

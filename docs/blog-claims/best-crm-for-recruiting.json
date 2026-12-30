@@ -187,6 +187,12 @@
       "claim": "Three people on monday CRM Standard: 3 x 17 = $51 a month",
       "status": "math",
       "evidence": "docs/blog-prices.md, https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "hubspot-pro",
+      "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, re-read December 30, 2026)"
     }
   ]
 }

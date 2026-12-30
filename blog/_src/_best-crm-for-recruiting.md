@@ -11,7 +11,7 @@ summary: "The 9 best CRMs for recruiting agencies, which ones can hold candidate
 
 # 9 Best CRMs for Recruiting Agencies in 2027
 
-Candidates tend to fill a recruiter's day, so client relationships get whatever time is left. That can be expensive. A finance director you placed two years ago might start a new job and need four hires, and the agency she calls is usually the one she's heard from recently.
+Candidates tend to fill a recruiter's day, so client relationships get whatever time is left. That can be expensive. A finance director you placed two years ago might start a new job and need four hires, and the agency she calls may well be the one she's heard from recently.
 
 A recruiting CRM helps you stay in touch. It records who you've worked with, what they told you and when to contact them again.
 
@@ -299,7 +299,7 @@ Here are HubSpot's main features:
 
 **Cons**
 
-- **Automated follow-ups are expensive:** They need Professional, from $100 a seat plus $1,500 for onboarding.
+- **Automated follow-ups are expensive:** They need Professional, at $90 to $100 a seat depending on how you pay, plus $1,500 for onboarding.
 - **Free plan is too small for three:** It covers two users.
 - **Candidate tracking is basic:** You'd use contact records and lists rather than recruiting tools.
 
@@ -411,7 +411,7 @@ Here are monday CRM's main features:
 - **Few columns:** Basic allows 5 per board, which is tight for names, sites, dates and rates.
 - **Email starts on Standard:** Two-way sync with Gmail and Outlook costs $17 a seat.
 
-monday CRM is a good choice for keeping track of people on assignments. Most teams will outgrow Basic, so compare it with Standard at $51 a month for three. For winning new clients, Omniscient, Close or folk will help more.
+monday CRM is a good choice for keeping track of people on assignments. An active agency can outgrow Basic, so compare it with Standard at $51 a month for three. For winning new clients, Close or folk will help more.
 
 ## How do you know when a company is about to hire?
 

@@ -124,7 +124,11 @@ The answers can only be as good as the data in the CRM. If your team rarely logs
 
 [Omniscient has an MCP connector](/product/mcp/) that works with Claude, ChatGPT, Cursor and other apps that support the standard. You paste in one address, and an owner or admin signs in and approves it. You can choose read only, or read and write, and turn the connection off at any time. After that, you can look up deals and customers, add notes and update deals from the chat.
 
-Emails and meetings are [saved to each customer's record](/product/omniscience/) automatically, and call notes are added on the Pro plan, which gives the AI more to work with. If you'd rather stay inside the CRM, Omniscient's own agent, Otto, answers the same kinds of questions, also on Pro.
+Emails and meetings are [saved to each customer's record](/product/omniscience/) automatically, and call notes are added on the Pro plan, which gives the AI more to work with.
+
+![A company record in Omniscient with a brief, key facts and recent activity](/assets/blog/product/company-record.webp "A company record in Omniscient, with recent activity and key facts")
+
+If you'd rather stay inside the CRM, Omniscient's own agent, Otto, answers the same kinds of questions, also on Pro.
 
 ![Asking Otto in Omniscient about this week's deals and getting an answer with details](/assets/blog/product/otto-deals-this-week.webp "A question about this week's deals, answered by Otto in Omniscient")
 

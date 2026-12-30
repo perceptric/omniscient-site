@@ -141,7 +141,7 @@ Here are Context7's main features:
 
 - **Docs for your version:** Claude is less likely to write code for an old release.
 - **No account to start:** One command is enough to try it.
-- **Public libraries are free:** You only pay if you need private repositories or more calls.
+- **Public libraries are free:** You can look up any of them on the Free plan.
 - **A CLI option:** You can use it without MCP if you prefer.
 
 **Cons**
