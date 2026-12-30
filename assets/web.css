@@ -379,8 +379,8 @@ body.still .dm-spark,body.still .dm-w i{animation-play-state:paused}
 .plans .tip{right:auto;bottom:calc(100% - 4px);width:max-content;max-width:100%;padding:5px 10px;border-radius:8px;background:#fff;color:var(--ink);box-shadow:0 0 0 1px rgba(0,0,0,.1),0 4px 12px rgba(0,0,0,.1);font-size:14px;line-height:1.35}.plans .ld .tip{left:auto;right:0;bottom:calc(100% - 6px);font-variant-numeric:tabular-nums}
 .plans p.inc{margin-top:22px;font-weight:500;color:var(--ink)}.plans .more{margin-top:14px}
 /* the features of a plan, in groups; what a plan adds is bold */
-.plans p.gh{display:flex;align-items:center;gap:9px;margin-top:24px;font-weight:600;color:var(--ink)}.plans p.inc+.gh{margin-top:18px}.plans .gh .i{flex:none;margin:0}.plans .gh+.more{margin-top:12px;gap:10px}
-.plans .more button{font-weight:400;text-decoration:underline dotted 1px rgba(0,0,0,.32);text-underline-offset:5px}.plans .more .new button,.plans .inc b{font-weight:600}.plans p.inc{font-weight:400}
+.plans p.gh{margin-top:20px;padding-top:18px;border-top:1px solid var(--line);font-weight:600;color:var(--ink)}.plans p.inc+.gh{margin-top:16px}.plans .gh+.more{margin-top:14px;gap:12px}
+.plans .more button{font-weight:400}.plans .more .new button,.plans .inc b{font-weight:600}.plans p.inc{font-weight:400}
 .bill+.plans{margin-top:20px}
 .core li>.v,.core li>.st{flex:none}.core li>span:nth-child(2):not(.lgs){flex:1;min-width:0}.core .st button{flex:none}
 @media(max-width:1100px){.core .st{gap:4px}.core .st output{min-width:56px}}
