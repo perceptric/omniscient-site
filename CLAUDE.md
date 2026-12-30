@@ -1,6 +1,6 @@
 # Working in this repo
 
-The writing style for everything people read is in the Omniscient writing doc, `.claude/skills/blog-voice/SKILL.md`: a list of sample articles to read and write like.
+The writing style for everything people read is in the Omniscient writing doc, `.claude/skills/blog-voice/SKILL.md`: professional and warm with no jokes, a real review of every product, and sample articles to read first.
 
 ## Rule: never say something is made up
 

@@ -2,179 +2,222 @@
 title: "11x Review (2027): Is the AI SDR Worth It?"
 slug: 11x-review
 target_keyword: "11x ai"
-meta_description: "11x sells AI agents that write outbound, answer leads by phone and book meetings. What it does, what its terms say and who should spend the money elsewhere."
+meta_description: "An 11x review for 2027: what its AI agents do for outbound and inbound sales, main features, integrations, contract terms, pros and cons, and alternatives."
 type: review
 topic: crm
-updated: 2026-12-27
-summary: "What 11x does, what its own terms say about credits and refunds, and how to work out whether it pays for itself."
+updated: 2026-12-30
+summary: "What 11x does for outbound and inbound sales, its main features, what its terms say about credits and refunds, and who should buy it."
 ---
 
 # 11x Review (2027): Is the AI SDR Worth It?
 
-At 9:40 on a Friday evening, somebody fills in the "talk to sales" form on your website. They've had a bad week with their current supplier and they have a glass of wine in their hand. They will never be more ready to buy.
+If you're looking at 11x, you probably want more sales meetings without hiring more people to book them. This review will help you decide whether it fits your team before you sit through a demo.
 
-Your team sees it on Monday at ten.
+11x sells AI agents that take on the work of a sales development rep (SDR), the person who finds leads, contacts them and books the first meeting. One product covers outbound, and the other answers inbound leads by phone and chat.
 
-11x sells an answer to that gap. Its software agents call the lead back within a minute, ask the first questions, and put a meeting in your rep's calendar. Another part of the product goes out looking for buyers and writes to them. The idea is that the first hours of a sales rep's job can be done by something that doesn't sleep.
+Below, you'll find how each product works, the main features, what the contract terms say, the pros and cons, and the alternatives worth comparing.
 
-**11x is worth a serious look if you get hundreds of inbound leads a month, sell something expensive, and have someone to run the system. For a small team with few leads it's the wrong size: the price isn't public, credits are prepaid and non-refundable, and there are tools with a public price that cover the outbound part.**
+This review is based on 11x's website and published terms, read in December 2026.
 
-Where this comes from: 11x's website and its published terms, read in December 2026. We haven't used the product, its documentation didn't load for us, and we sell something that overlaps with half of it. Our product is called Omniscient, and I'll say where it fits and where it plainly doesn't.
+## Is 11x worth it?
+
+**11x is worth a demo if you get hundreds of inbound leads a month, your deals are large enough to cover a custom contract, and someone on your team can run the system.** Its strongest case is speed: an agent calls new leads back in under a minute, including at night and on weekends.
+
+It's harder to justify for a small team with a few dozen leads a month. The price isn't public, and credits are prepaid and non-refundable, so it's difficult to test on a small budget.
 
 ```tools
 Tool | Domain | What it is | Starting price | Best for
-11x | 11x.ai | AI agents for outbound email and sales calls | [By quote](https://www.11x.ai/demo) | Bigger teams with many leads
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | Small teams that want outbound and a CRM in one
-Close | close.com | A CRM with calling and texting | [$35 per user a month, billed yearly](https://www.close.com/pricing) | Teams whose people make the calls
+11x | 11x.ai | AI agents for outbound sales and inbound calls | [By quote](https://www.11x.ai/demo) | Larger teams with many leads
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | Small B2B teams that want outbound and a CRM in one
+Close | close.com | A CRM with built-in calling and texting | [$35 per user a month, billed yearly](https://www.close.com/pricing) | Teams whose reps make the calls
 ```
 
-## What 11x actually is
+## What is 11x?
 
-You'll meet two names, Alice and Julian. Alice was the outbound writer and Julian the voice on the phone. The website now mostly talks about 11x Outbound and voice agents, but the names still turn up, so it helps to know they're the same family.
+11x is a sales platform built around two AI agents. You may see them called by name: Alice handles outbound, and Julian is the voice agent. The website now mostly calls them 11x Outbound and 11x Inbound.
 
-### The half that answers
+![11x homepage](tool:11x.ai)
 
-Someone fills in a form, calls your number or chats on your site. An agent responds, asks about their needs, timing and budget, and then books a rep or transfers the call live. If they don't pick up, it follows up by email, text or WhatsApp.
+Both work alongside the CRM you already have. They read your customer data, contact people through several channels, and write the results back.
 
-You choose the voice, load in your product material, and set limits such as "never promise a discount". There's a way to run test calls before a real buyer hears it, and a log that points at weak answers afterwards.
+## Who is 11x for?
+
+11x makes the most sense for:
+
+- **Companies with a high volume of inbound leads,** where some wait hours for a first reply
+- **Teams that sell across time zones,** since the agents answer day and night
+- **Sales teams with an operations person** who can set up the playbooks, routing rules and CRM fields
+- **Businesses with a high deal value,** so a few extra customers can cover the contract
+
+It's a weaker fit if you're still working out who your buyers are. An agent sends more messages, so it helps to know which message works before you scale it.
+
+## 11x's main features
+
+Here are 11x's main features. The website doesn't say which ones cost extra, so ask for that in your quote.
+
+**Outbound**
+
+- **Contact database:** 400 million contacts, or bring your own list from your CRM
+- **Buying signals:** funding rounds, hiring, job changes and website visits refresh your lists
+- **Deep Research:** looks into each buyer using web sources and your CRM data
+- **Personalized sequences:** email and social messages, with calls made by your reps
+- **Smart Replies:** answers questions, handles common objections and passes sensitive conversations to a person
+- **Power dialer:** helps your reps work through outbound calls
+- **Deliverability tools:** manages sending domains and mailbox health
+
+**Inbound**
+
+- **Fast callbacks:** a voice agent calls within 60 seconds of a form fill
+- **Lead qualification:** asks about timeline, use case, team size and who's involved in the decision
+- **Routing and booking:** applies your territory and round-robin rules, then books or transfers the call live
+- **Follow-up:** by phone, text, email and WhatsApp
+- **Call records:** a recording, transcript and assessment for each call
+
+### Outbound: finding and contacting buyers
+
+You describe your buyer or import a list. 11x then watches for signals, such as a new round of funding, researches each person, and writes to them by email and social message.
+
+When someone replies, the agent can answer a question or handle a common objection. You can review messages before they go out, or switch to autopilot. It's a good idea to keep the review step on for the first few weeks, because that's when you'll find gaps in the instructions.
+
+11x also manages the sending side. It sets up separate domains and looks after their reputation, which protects your main domain if a campaign gets spam complaints. This work is slow to do by hand, so it's a real advantage for teams that send a lot of email.
+
+One detail is easy to miss: the AI doesn't cold call strangers. In outbound, your reps make the calls with the dialer. The AI voice is for inbound leads and for existing customers who have agreed to be called.
+
+### Inbound: answering leads quickly
+
+When someone fills in your form, the voice agent calls them back, asks your qualifying questions, and either books a meeting or transfers the call to a rep. If nobody picks up, it follows up through other channels.
 
 ```graphic
 kind: flow
-# Friday, 9:40 in the evening
-> What 11x says its inbound agent does
+# What happens after a form fill
+> How 11x describes its inbound agent
 from: A buyer fills in your form | Name, Company, Phone number
-phone | The agent calls and asks | In under a minute: need, timing, budget
+phone | The agent calls back | In under 60 seconds, to ask about needs, timing and team size
 person | Your rep gets a meeting | With the transcript in the CRM
 ```
 
-### The half that goes looking
+You choose the voice, upload your product material, and set limits, such as never offering a discount. You can also run simulated calls before the agent speaks to real buyers. The platform flags weak answers afterwards, so you know what to correct.
 
-You describe your buyer or bring a list from your CRM. 11x has a database of 400 million contacts and watches for signs such as funding, hiring and job changes. It researches each person, writes to them by email and social message, and handles the replies.
+### Integrations
 
-It also takes care of the plumbing. It sets up separate sending domains, warms them and swaps them out when one gets into trouble, so your main domain isn't put at risk. If you've ever tried to do that yourself, you'll know why people pay to forget about it.
+11x connects directly to Salesforce, HubSpot, Pipedrive and Zoho, and it has an API for other systems. You decide which fields it can read and which it can change.
 
-### It doesn't cold call strangers
+It also lists Slack, Gmail, Outlook and Google Calendar, plus phone systems such as Twilio, Five9, Genesys and Talkdesk. If you already route leads with Chili Piper, the inbound agent can work with it.
 
-A lot of people assume it does, so this one is worth a heading. By 11x's own description, the AI voice handles inbound leads and calls to existing customers who have agreed to be called. In outbound, the calls are made by your reps with its power dialer.
+### Security and data
 
-I think that's the right line to draw. But if you pictured a robot phoning five hundred strangers, that's not the product.
+11x says it's SOC 2 Type II and CASA Tier 3 certified. SOC 2 is an independent audit of how a company protects customer data, and you can request the report. Its terms also say that customer data isn't used to train AI models.
 
-## Is it worth it? Do this sum
+## How much does 11x cost?
 
-11x doesn't publish prices. You ask for a demo and get a quote. So nobody can tell you from the outside whether it pays, but you can work out what it has to do.
+11x doesn't publish its prices. You book a demo, and the team prepares a plan and a quote. The demo form asks for your monthly call volume, so have that number ready.
 
-Say you run a company that sells payroll software to trucking firms. You have three people who handle new leads, and 900 forms come in each month. You look at the times, and 300 of them arrive in the evening or at the weekend.
-
-![Of 900 forms a month, 300 come in outside office hours, 60 of those would take a meeting if called at once, and 12 become customers](sum.svg "Swap in your own numbers before the demo")
-
-If a quick call turned one in five of those 300 into a meeting, you'd have 60 more meetings. If one in five meetings buys, that's 12 customers a month. Multiply by what a customer is worth in a year, and you have the most you should pay for the inbound half.
-
-Now do it with 40 forms a month. About 13 come in after hours, and that makes 2 or 3 meetings. At that size, a rota and a phone will do.
-
-That's my whole view of the AI SDR question. **It multiplies the leads you have. It doesn't tell you whether they're any good.**
-
-## What I'd like about it as a buyer
-
-**It does both the phone and the email.** If inbound and outbound both matter to you, having the same memory behind them is worth something. The person who ignored your email in May and calls in July shouldn't have to start from zero.
-
-**It works with the CRM you have.** It connects to Salesforce, HubSpot, Pipedrive and Zoho, writes calls and emails back to the fields you pick, and lets you limit what it can touch.
-
-**You can keep a hand on it.** Messages can wait for approval before they go out. You can switch to autopilot later. I'd leave approval on for longer than the salesperson suggests.
-
-**You're not alone with it.** 11x says it includes onboarding, a named contact and support in Slack for all customers. With software that talks to your buyers, I'd want that in the contract, not only on the website.
-
-Its customer stories are detailed, too. Checkr, for one, reports more than 7,000 automated calls to inbound customers. Read them knowing that a vendor chooses which stories to publish, and look for a customer of *your* size. Checkr is listed with 500 to 1,000 people.
-
-## What to read twice
-
-11x publishes its general terms, and they're short enough to read over coffee. Your own order form can change them, so this is what I'd raise before signing.
+You buy credits in advance, and the agents use them as they work. These are the points in [11x's terms](https://www.11x.ai/legal/terms) to check against your own order form:
 
 | What the terms say | What to ask |
 |---|---|
-| You buy credits in advance, and they're non-refundable | How many credits does one lead use, from first email to meeting? |
-| When credits hit zero, the service stops until you buy more | What happens to a conversation that's in progress? |
-| Payments can't be cancelled, and the length is in your order form | Can we start with a three-month term? |
-| Either side can end it for a serious breach that isn't fixed in 30 days | Can we leave if it doesn't meet a target we both write down? |
-| You're responsible for having consent to contact people | Who checks this for calls and texts in each country? |
-| 11x may show your name on its website | Do we mind? |
+| Credits are prepaid and non-refundable | How many credits does one lead use, from first contact to meeting? |
+| Service stops when your credits reach zero | What happens to conversations already in progress? |
+| Payments can't be cancelled, and the order form sets the length | Can we start with a three-month term? |
+| Either side can end the contract over a serious breach that isn't fixed within 30 days | Can we leave if it misses a target we've agreed in writing? |
+| You're responsible for having consent to contact people | How do you help us check consent for calls and texts in each country? |
 
-None of this is scandalous. It's what a contract with a company looks like. But it's a different thing from a monthly card payment you can stop on a Tuesday.
+Terms like these are common in custom software contracts. They do mean a bigger commitment than a monthly subscription, so it's worth asking for a short pilot first.
 
-```callout
-Ask for a pilot with one kind of lead. The after-hours forms are perfect: nobody's answering them now, so you'll see the difference and nothing gets worse.
-```
+### How to work out what it's worth to you
 
-## Who should buy it, and who shouldn't
+Because the price is a quote, it helps to know your upper limit before the call. Say you get 900 form fills a month, and 300 of them arrive outside office hours.
+
+![Of 900 forms a month, 300 come in outside office hours, 60 of those would take a meeting if called at once, and 12 become customers](sum.svg "An estimate for 900 forms a month. Replace the numbers with your own.")
+
+If calling right away turned one in five of those 300 into a meeting, you'd have 60 more meetings. If one in five meetings led to a sale, that's 12 new customers a month. Multiply 12 by what a customer is worth to you, and you have the most the inbound product could be worth.
+
+At 40 forms a month, the same math gives about 13 after-hours leads and 2 or 3 meetings. At that volume, a shared phone schedule may be enough.
+
+## 11x pros and cons
+
+### Pros
+
+- **Outbound and inbound together:** One platform finds new buyers and answers the leads who come to you.
+- **Fast response at any hour:** New leads get a call within 60 seconds of filling in a form, including nights and weekends.
+- **Sending is managed for you:** 11x looks after domains and mailbox health, which takes real skill to do well in-house.
+- **Connects to common systems:** It has direct connections to four major CRMs, plus phone systems such as Twilio and Five9.
+- **Hands-on support:** 11x says every customer gets onboarding, a dedicated contact and help in Slack.
+
+### Cons
+
+- **No public pricing:** You need a sales call before you can compare the cost with other tools.
+- **Prepaid credits:** They're non-refundable, and the service stops when they run out.
+- **No AI cold calls:** Your reps still make outbound calls, so you'll need people for that part.
+- **A CRM is separate:** 11x works alongside your CRM, so you'll keep paying for both.
+- **Needs volume and an owner:** It pays off with a steady flow of leads and someone to manage it.
+
+## 11x alternatives
+
+The right alternative depends on which half of 11x you need.
 
 ```graphic
-kind: cols
-# 11x fits some companies very well
-col: Good sign
-+ Hundreds of inbound leads a month
-+ Buyers in several time zones or languages
-+ A person who will own it
-+ A sale big enough to pay for the setup
-col: Bad sign
-- You're still finding out who buys
-- A few dozen leads a month
-- No CRM yet, or an empty one
-- You need to know the price today
+kind: rows
+# Which tool fits your situation?
+Hundreds of inbound leads, many after hours | [+ 11x] | An agent answers and books at any time
+Reps who sell by phone | [= Close] | Calling, texting and email in the CRM
+A small team that needs more buyers | [= Omniscient] | Lead lists, outreach and the CRM together
 ```
 
-The first bad sign matters most. If you don't know why people buy, an agent will send your confusion to four thousand inboxes, politely and on time.
+### Close
 
-## What to use instead
+[Close](/blog/close-crm-review/) is a CRM with calling, texting and email on every plan. Team plans start at $35 per user a month, billed yearly, with calls and texts charged on top. Choose it if you have reps who are good on the phone and want a faster way to work. The trade-off is that someone on your team still has to be available to call.
 
-**If your problem is speed on the phone, and you have people:** look at a CRM with a dialer, such as [Close](/blog/close-crm-review/). Calls, texts and email are in every plan, from $35 a user for a team. Your reps still have to be awake.
+### Omniscient
 
-**If your problem is outbound, and you're small:** this is where our own product comes in. [Omniscient](/) is a CRM that [finds buyers](/product/find-leads/) from a sentence, writes to them, and sends from *your* mailbox, with the follow-ups. The price is on the website, from $39 a seat with 750 verified contacts a month, and there's a 14-day trial. When someone replies, the deal is already in the CRM, because it is the CRM.
+[Omniscient](/) is an agentic CRM for B2B teams. You [describe your buyer in a sentence](/product/find-leads/), and Otto, its AI agent, returns people with verified work emails. You can then email them from your own mailbox, with follow-ups that stop when someone replies.
 
-![A list of buyers found from one sentence in Omniscient](/assets/blog/product/otto-find-leads.webp "Finding buyers in Omniscient")
+![A list of buyers found from one sentence in Omniscient](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from a one-sentence description")
 
-What it can't do: it doesn't make or answer phone calls, and it doesn't run a fleet of sending domains for mass email. If you need either of those, 11x is the better fit and I won't pretend otherwise.
+Plans start at $39 per seat a month billed yearly, with 750 verified contacts a month and a 14-day free trial. Because it's also the CRM, replies and deals are kept in the same place.
 
-**If your problem is ten leads a month:** call them. Yourself, today. You'll learn more from those ten calls than from any dashboard.
+It doesn't make or answer phone calls, and it doesn't manage a set of separate sending domains for you. If you need either one, 11x is the better choice.
 
 ```tree
 # Do you need an AI SDR?
-What are you losing today?
-  Leads nobody answers in time: How many a month?
+What do you need most?
+  Faster answers for inbound leads: How many a month?
     Hundreds: 11x
-    A few: Close
-  Not enough leads: Do you have a sales team?
+    A few dozen: Close
+  More buyers to contact: How big is your sales team?
     Three people or fewer: Omniscient
-    A large one: 11x, Omniscient
+    Larger: 11x, Omniscient
 ```
 
-## Questions for the demo
+## What to ask in the 11x demo
 
 ```steps
-1. Call it yourself: Ring the demo agent and be difficult. Mumble, change your mind, ask about a competitor.
-2. Bring twenty real leads: Ask to see the research and the first email for each. Read them as if you were the buyer.
-3. Ask for a wrong answer: What did an agent get wrong last month, and how did they find out?
-4. Get the credit math in writing: Credits per email, per call minute and per contact looked up.
-5. Talk to a customer your size: Preferably one that's past the first renewal.
+1. Test the voice agent yourself: Call it, change your mind and ask about a competitor, so you hear how it handles a difficult conversation.
+2. Bring twenty of your own leads: Ask to see the research and first email for each, because a prepared demo won't show how it handles your market.
+3. Ask how mistakes are found: Have them show you a flagged answer and how a customer corrected it.
+4. Get the credit costs in writing: Ask for credits per email, per call minute and per contact, so you can estimate a full year.
+5. Speak to a customer of your size: One who has already renewed can tell you how results held up.
 ```
 
-## The verdict
+## Final verdict
 
-11x is a serious product for a company that already has demand and drops some of it. The after-hours lead is a real loss, and calling back in a minute is a real fix.
+11x is a strong option for companies that already have plenty of demand and lose some of it to slow follow-up. If that's you, ask for a pilot on after-hours leads only. You'll be able to measure the result clearly, and your current process stays as it is.
 
-For a small team, I'd hold off. Find out who buys from you first, with a simpler tool or just your own evenings. When the forms come in faster than people can answer them, you'll have a good problem, and a much better idea of what the quote should be.
+If you're a smaller team, start with a tool that has a public price and a free trial. Once you know which buyers respond and leads arrive faster than you can answer them, 11x will be much easier to evaluate. Good luck with your search!
 
 ```faq
 Q: What is 11x?
-A: It's a company that sells AI agents for sales. One side finds and contacts buyers by email and social message, and the other answers inbound leads by phone, chat and text and books meetings.
+A: 11x is a company that sells AI agents for sales. Its outbound product finds and contacts buyers by email and social message. Its inbound product answers new leads by phone and chat, qualifies them and books meetings.
 Q: How much does 11x cost?
-A: 11x doesn't show prices on its website. You get a quote after a demo. Its terms say customers buy credits in advance and that credits are non-refundable.
+A: 11x doesn't show prices on its website. You get a quote after a demo. Its terms say that customers buy credits in advance and that credits are non-refundable.
 Q: Who are Alice and Julian?
-A: They're 11x's names for its agents. Alice does outbound messages, and Julian is the voice agent for phone calls.
+A: They're the names of 11x's two agents. Alice handles outbound messages, and Julian is the voice agent for phone calls.
 Q: Does 11x make cold calls?
-A: Its AI voice is for inbound leads and for existing customers who opted in. In outbound, your reps make the calls with its dialer.
+A: Its AI voice is for inbound leads and for existing customers who have agreed to be called. For outbound calls, your reps use the 11x power dialer.
 Q: Which CRMs does 11x work with?
-A: Salesforce, HubSpot, Pipedrive and Zoho have direct connections. For others there's an API.
+A: It has direct connections to Salesforce, HubSpot, Pipedrive and Zoho. For other CRMs, there's an API.
 ```
 
 ```cta
-Want to try outbound this week, with the price on the page? Start Omniscient free for 14 days.
+Find your next buyers and manage every deal in one place. Try Omniscient free for 14 days.
 ```
