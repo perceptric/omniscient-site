@@ -123,12 +123,6 @@
       "evidence": "https://calendly.com/help/calendly-zapier"
     },
     {
-      "id": "example",
-      "claim": "The kitchen designer with 40 bookings, the 30 min intro and the 15 minute test are illustrations",
-      "status": "example",
-      "evidence": "In the text"
-    },
-    {
       "id": "count",
       "claim": "The list covers 9 tools",
       "status": "supported",
@@ -223,6 +217,24 @@
       "claim": "Feature list: Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Visual pipelines: drag and drop your deals, on every plan; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Email sync: from Growth, with one account a user; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Unlimited contacts: no cap on any plan; Automations: 50 per company on Growth and 150 on Premium; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; AI email writing: from Premium; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
       "status": "supported",
       "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "example",
+      "claim": "The commercial kitchen designer with 40 bookings a month and the 15 minute test are illustrations; at 40 a month, 100 open leads fill in 2.5 months and 250 contacts in about six",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "three-people",
+      "claim": "Three users a month: HubSpot Starter $60; Omniscient Email $117, Pro $417; Close Essentials $105; Salesforce Starter $75; Nutshell Foundation $39, Pro $126; Capsule Starter $54, Growth $108; Copper Basic $69, Professional $177",
+      "status": "math",
+      "evidence": "docs/blog-prices.md; 3 x the seat price in each case"
+    },
+    {
+      "id": "hs-pro",
+      "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md, https://www.hubspot.com/pricing/sales"
     }
   ]
 }

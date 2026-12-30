@@ -135,12 +135,6 @@
       "evidence": "sums from https://www.lusha.com/pricing/"
     },
     {
-      "id": "example-2",
-      "claim": "20,000 contacts in Salesforce, Dana's company of 80 people, 11 at night, 40 numbers, ten biggest deals",
-      "status": "example",
-      "evidence": "sample situations"
-    },
-    {
       "id": "features-hubspot",
       "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Meeting links: let people book a time on your calendar; Email tracking: get a notification when someone opens your email; Email templates: save your best emails and share them with your team; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
       "status": "supported",
@@ -193,6 +187,24 @@
       "claim": "Each result in a lead list shows why the person matches; the picture shows 48 people found",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/find-leads (read December 30, 2026)"
+    },
+    {
+      "id": "example-2",
+      "claim": "20,000 contacts in Salesforce, a company of 80 people, a form filled in at 11 at night, ten biggest deals, ten contacts to test",
+      "status": "example",
+      "evidence": "sample situations"
+    },
+    {
+      "id": "two-more",
+      "claim": "2 x $36 = $72 on Capsule Growth; 2 x $99 = $198 on Close Growth; 3 x $12 = $36 on monday CRM Basic",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "pros-cons",
+      "claim": "Everyone in a Close organization is on the same plan; Pipedrive Growth has 5 sequences a company; monday CRM Basic counts contacts and deals together; Salesforce email integration is on every plan including Free Suite; HubSpot email tracking tells you when someone opens an email",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md and docs/blog-features.md (each vendor's own pages, December 26, 2026)"
     }
   ]
 }

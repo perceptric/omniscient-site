@@ -11,13 +11,13 @@
     },
     {
       "id": "intro",
-      "claim": "$500 of ads for five customers, really $900 each, against $3,000 or $700",
+      "claim": "$500 of ads for five customers; a customer who costs $900 against $3,000 or $700 brought in",
       "status": "example",
       "evidence": "Sample numbers"
     },
     {
       "id": "costs",
-      "claim": "$6,000 + $21,000 + $4,500 + $900 + $3,600 = $36,000; / 24 = $1,500; ads only $6,000 / 24 = $250",
+      "claim": "$6,000 + $21,000 + $4,500 + $900 + $3,600 = $36,000; / 24 = $1,500; ads only $6,000 / 24 = $250; $250 / $1,500 = one sixth",
       "status": "math",
       "evidence": "Sample quarter for a kitchen hood company"
     },
@@ -53,7 +53,7 @@
     },
     {
       "id": "example-2",
-      "claim": "A free puppy; two evenings and three days of work; a 2.8 ratio; five seconds to ask; twelve kitchens; one kitchen growing to nine",
+      "claim": "A 2.8 ratio; twelve kitchens; one kitchen growing to nine; a three-day wait",
       "status": "example",
       "evidence": "Worded as examples"
     },

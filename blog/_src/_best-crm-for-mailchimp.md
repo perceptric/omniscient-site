@@ -11,41 +11,35 @@ summary: "The 9 best CRMs for Mailchimp and beehiiv, what syncs in each directio
 
 # 9 Best CRMs for Mailchimp and beehiiv Users (2027)
 
-You hit send on your newsletter, and then you do what everyone does. You refresh the report.
+A newsletter report tells you how many people opened your email. It doesn't tell you which of them are likely to buy this quarter. For that, you need the reading activity next to your customers and deals, which are kept in a CRM.
 
-Let's say 41% of your 4,200 readers opened it. That's great! But if your boss asks which of them might actually buy something this quarter, the report goes a bit quiet.
+Connecting Mailchimp to a CRM can give you that view. Before a call, you could see that the person has read your last three emails. The catch is that many connections only send contacts to Mailchimp and never bring anything back.
 
-That's the job of a CRM, which is the tool where you keep your customers and deals. Connect it to Mailchimp and you can see that the person you're calling tomorrow has read your last three emails.
-
-At least, that's the idea. Plenty of these connections only send contacts to Mailchimp and never bring anything back.
-
-So I'll go over the 9 best CRMs for Mailchimp, what each connection does, and what it costs. If you use beehiiv, there's a section for you too.
-
-Also, we make Omniscient, which is on this list. It doesn't connect to Mailchimp or beehiiv, so I've put it last and I'll explain who it's still good for.
+This guide compares the 9 best CRMs for Mailchimp users: what each connection does, which plan it needs, and where it falls short. It also covers three tools that could replace Mailchimp, and there's a section on beehiiv.
 
 ## What should a Mailchimp CRM integration do?
 
-Every company says it "integrates with Mailchimp". What you want to know is which way the information goes:
+Almost every CRM says it integrates with Mailchimp. What matters is which way the information travels:
 
 ```graphic
 kind: rows
-# Ask this before you connect anything
+# What to ask about a Mailchimp connection
 CRM to newsletter | [= Common] | New contacts join a list or get a tag
 Both ways | [+ Better] | People who unsubscribe or change email are updated in both
 Activity comes back | [+ Best] | You see who opened and clicked, on the customer's page
 Stage decides | [+ Best] | People get sales emails until they talk to sales, then they stop
 ```
 
-That last one saves you from a classic. Your customer signs at noon, and at two o'clock your newsletter tool asks if they've ever considered buying from you.
+The last one prevents a common mistake, where a customer signs in the morning and receives a sales email for the same product that afternoon.
 
 Here are a few more things to check:
 
 - **Who gets subscribed:** Some connections add people to your audience as subscribed. Make sure they've agreed to that first.
 - **Which plan you need:** The Mailchimp connection isn't always on the cheapest one.
-- **How you pay:** Some tools charge for contacts and others for emails. If you have a big list and write twice a month, that makes a real difference.
-- **If you need two tools at all:** Three of the CRMs below can send the newsletter themselves.
+- **How you pay:** Some tools charge for contacts and others for emails. With a large list and two emails a month, the difference can be significant.
+- **Whether you need two tools:** Three of the CRMs below can send the newsletter themselves.
 
-I'll use one example the whole way through. Let's say you sell training for warehouse managers, and you send a newsletter every second Thursday to those 4,200 readers.
+The same example runs through this guide. Say you sell training for warehouse managers, and you send a newsletter every second Thursday to 4,200 readers, 41% of whom open it.
 
 ## 9 best CRMs for Mailchimp in 2027
 
@@ -67,14 +61,13 @@ Omniscient | tryomniscient.com | No, import a file | No | [$39/seat/month](/pric
 ### 1. Copper
 
 - **Best for:** Google Workspace teams that want to keep Mailchimp
-- **Pricing:** Professional is $59 per seat a month, and that's the plan with most of the connections
-- **What I like:** You see what someone opened before you call them
+- **Pricing:** Professional is $59 per seat a month, billed yearly, and that's the plan with most of the connections
 
-Copper keeps your contacts the same in both tools, and it brings the campaign activity back. So when you open a person's page, you can see which of your emails they got and what they did with them.
+Copper keeps contacts matched in both tools and brings campaign activity back into the CRM. When you open a person's page, you can see which of your emails they received and what they did with them.
 
-Think about what that does to a sales call. You could ring 40 warehouse managers in alphabetical order. Or you could start with the one who read all three of your emails about forklift safety.
+That helps you decide who to call first. Instead of working through 40 warehouse managers in alphabetical order, you could start with the one who read all three of your emails on forklift safety.
 
-It works inside Gmail and Google Calendar as well, so your team doesn't need to keep yet another tab open.
+Copper also works inside Gmail and Google Calendar, so your team can check a contact's history without leaving their inbox.
 
 Here are Copper's main features:
 
@@ -91,31 +84,30 @@ Here are Copper's main features:
 - **Reports:** activity and pipeline reports from Professional, and custom ones on Business
 - **Email series:** automated follow-ups, on Business
 
-Here are some things I like about Copper:
+**Pros**
 
-- Contacts stay the same in both tools
-- Campaign activity is on each person's page
-- It lives in Gmail, where you already are
+- **True two-way sync:** Contacts stay the same in Copper and Mailchimp, so a changed address only needs fixing once.
+- **Campaign activity on the contact:** Reps can see what someone read before they call.
+- **Works inside Gmail:** Records and history show up next to your messages.
 
-Here are some cons:
+**Cons**
 
-- Basic is $23, but Mailchimp isn't part of it
-- Professional stops at 15,000 contacts
-- Automated email series need Business, at $99
+- **Not on the cheapest plan:** Basic costs $23, but the Mailchimp connection needs Professional.
+- **Contact limit:** Professional stops at 15,000 contacts.
+- **Automated series cost more:** Copper's own email series need Business, at $99.
 
-Overall, this is my pick if you like Mailchimp and just want your sales team to see what's going on in there. Budget for Professional from the start, though. The $23 price on the page isn't the one you'll pay.
+Copper is the best choice if you're happy with Mailchimp and use Google Workspace. Plan for the Professional price from the start, which is $295 a month for five people. If you don't use Gmail, choose Pipedrive.
 
 ### 2. Nutshell
 
 - **Best for:** Small B2B teams that want simple rules
-- **Pricing:** Starts at $13 per user a month
-- **What I like:** The Mailchimp connection is free on every plan
+- **Pricing:** Starts at $13 per user a month, billed yearly
 
-With Nutshell, your pipeline decides who gets which emails. You could add people to a campaign when they ask for a quote, and take them out once they buy. You set the rule and it runs by itself.
+In Nutshell, your pipeline decides who gets which emails. You can add people to a Mailchimp campaign when they ask for a quote and remove them once they buy. You set the rule once, and it runs for each new deal.
 
-Someone can be in two campaigns at the same time too. A new customer might get your Thursday newsletter plus a few emails that help them get started.
+Someone can be in two campaigns at the same time. A new customer might get your Thursday newsletter along with a few emails that help them get started.
 
-Nutshell also has its own email marketing, so you may not need Mailchimp forever. It's an add-on that starts at $25 a month for 1,000 contacts.
+Nutshell also has its own email marketing, sold as an add-on from $25 a month for 1,000 contacts. That gives you a way to move off Mailchimp later if you'd like one bill.
 
 Here are Nutshell's main features:
 
@@ -131,30 +123,30 @@ Here are Nutshell's main features:
 - **Meeting scheduler:** from Pro
 - **Free help:** live support, onboarding, and moving your data over
 
-Here are some things I like about Nutshell:
+**Pros**
 
-- Mailchimp works on the cheapest plan
-- People leave a campaign when they move to the next stage
-- They'll move your data over for free
+- **Mailchimp on every plan:** The connection is free, even at $13 a user.
+- **Rules based on stages:** People leave a campaign when they move forward, so they don't get the wrong message.
+- **Free data migration:** Nutshell moves your data over and helps you get started.
 
-Here are some cons:
+**Cons**
 
-- Its page doesn't mention opens and clicks coming back from Mailchimp
-- The $13 plan only holds 100 open leads
+- **No mention of activity coming back:** Its page doesn't describe opens and clicks returning from Mailchimp.
+- **Limit on open leads:** The $13 plan holds 100.
+- **Sales automation starts on Pro:** Automating the rest of your pipeline costs $42 a user.
 
-Overall, it's the best value here if your main worry is sending the wrong email to the wrong person. If you want to see who clicked, look at Copper or Pipedrive.
+Nutshell is the best value here if your main goal is to send the right campaign at the right stage. Five people pay $65 a month on the first plan. If your reps need to see who clicked, look at Copper or Pipedrive.
 
 ### 3. Less Annoying CRM
 
-- **Best for:** Tiny teams that don't enjoy software
+- **Best for:** Very small teams that want one simple tool
 - **Pricing:** $15 per user a month, plus tax
-- **What I like:** There's one plan, so you can't pick the wrong one
 
-You put people in a group in the CRM, and that group becomes an audience or a tag in Mailchimp. When you email the group, it gets logged in everyone's history.
+In Less Annoying CRM, you put people in a group, and that group becomes an audience or a tag in Mailchimp. When you email the group, the campaign is logged in each person's history.
 
-So if a warehouse manager calls and says "I got your email about the winter course", you can open her page and see which one she means.
+So if a warehouse manager calls about your email on the winter course, you can open her page and see which message she means.
 
-That's about all there is to it. If you have two people in the office and one newsletter, that's probably all you want.
+The connection doesn't go much further than that. For an office of two people with one newsletter, it's often enough.
 
 Here are Less Annoying CRM's main features:
 
@@ -170,30 +162,30 @@ Here are Less Annoying CRM's main features:
 - **Mobile app:** for iPhone and Android
 - **Free phone and email support:** for everyone, even during the trial
 
-Here are some things I like about Less Annoying CRM:
+**Pros**
 
-- Your campaigns show up in each contact's history
-- Everything is included for one price
-- You can call a real person, even during the trial
+- **Campaigns in the contact history:** You can see what someone was sent before you talk to them.
+- **One plan with everything:** The Mailchimp connection doesn't depend on choosing the right tier.
+- **Free phone support:** You can get help from a person, even during the trial.
 
-Here are some cons:
+**Cons**
 
-- Its page describes groups going to Mailchimp, and doesn't mention a full two-way sync
-- They suggest staying under 50,000 contacts and companies
+- **Limited sync:** Its page describes groups going to Mailchimp, and doesn't mention a full two-way sync.
+- **Size guidance:** The company suggests staying under 50,000 contacts and companies.
+- **No stage rules mentioned:** You manage groups yourself, so check whether that suits your process.
 
-Overall, the name is pretty accurate. It's a nice first CRM if you've been keeping customers in a spreadsheet and the newsletter in Mailchimp.
+Less Annoying CRM is a sensible first CRM if you keep customers in a spreadsheet and send your newsletter with Mailchimp. Two people pay $30 a month before tax. Teams that want campaigns to follow the pipeline should choose Nutshell.
 
 ### 4. Pipedrive
 
-- **Best for:** Sales teams that live in their pipeline
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). You need Growth or higher for this one
-- **What I like:** The new Mailchimp connection goes both ways
+- **Best for:** Sales teams that plan their day around a pipeline
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). You need Growth or higher for the Mailchimp sync
 
-Pipedrive replaced its Mailchimp integration, and the new one is a lot better. The old one could only send contacts over to Mailchimp. The new one syncs both ways and shows opens, clicks, and unsubscribes on the contact.
+Pipedrive has replaced its older Mailchimp integration, which could only send contacts one way. The new one syncs both ways and shows opens, clicks and unsubscribes on the contact.
 
-You can sync everyone or only some people, match up your fields, and choose which tool wins if they disagree about someone's name.
+You can sync everyone or a selected group, match up your fields, and choose which tool wins if the two disagree about a detail.
 
-Please read this next part before you switch it on. During the first sync, people are subscribed to your Mailchimp audience, and that includes people you unsubscribed by hand. Take them out of the group you're syncing first. The help page also suggests starting with a few test contacts, and I'd listen to it.
+Read the setup page before you switch it on. During the first sync, people are subscribed to your Mailchimp audience, including anyone you unsubscribed by hand. Take those people out of the group you're syncing, and start with a few test contacts, as Pipedrive's help page suggests.
 
 Here are Pipedrive's main features:
 
@@ -210,28 +202,28 @@ Here are Pipedrive's main features:
 - **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
 - **AI email writing:** from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- You see opens and clicks beside the deal
-- You decide exactly who gets synced
-- It matches people by email, so you don't end up with duplicates
+- **Opens and clicks beside the deal:** Reps can judge interest without opening Mailchimp.
+- **Control over who syncs:** You choose the group and the fields, so your audience stays tidy.
+- **Matching by email:** It recognizes people already in both tools, which helps prevent duplicates.
 
-Here are some cons:
+**Cons**
 
-- Lite doesn't include the Mailchimp sync
-- The first sync can resubscribe people you removed by hand
+- **Not on Lite:** The sync needs Growth or higher.
+- **First sync needs care:** It can resubscribe people you removed by hand, so prepare the list first.
+- **Shared sequence limit:** Growth includes 5 email sequences for the whole company.
 
-Overall, it's right behind Copper for me, and ahead of it if you don't use Gmail. I couldn't read the current prices because the page blocks automated readers, so have a look yourself.
+Pipedrive is a close second to Copper, and the better choice if your team doesn't use Gmail. Check the Growth price for your currency, and set aside an hour to prepare the first sync. If you only need to add people to a list, Nutshell or Attio is simpler.
 
 ### 5. Attio
 
-- **Best for:** Startups that like building their own automations
-- **Pricing:** Free for three seats, then Plus is $40 a month with one seat
-- **What I like:** You choose the exact moment someone joins a list
+- **Best for:** Startups that like to build their own automations
+- **Pricing:** Free for three seats, then Plus is $40 a month with one seat, billed yearly
 
-In Attio, Mailchimp is a step you can put in a workflow. The step adds someone to an audience, or updates them if they're already there.
+Attio treats Mailchimp as a step in a workflow. The step adds someone to an audience, or updates them if they're already there, and you decide what triggers it.
 
-For example, "when a company becomes a customer, add its contacts to the customer newsletter". It takes a few minutes to set up and it's one less thing to remember.
+For example, you could build "when a company becomes a customer, add its contacts to the customer newsletter". After that, nobody on your team has to remember to do it.
 
 Here are Attio's main features:
 
@@ -246,31 +238,30 @@ Here are Attio's main features:
 - **Custom objects:** from Pro
 - **SSO and audit logs:** an add-on for Pro, and included with Ultra
 
-Here are some things I like about Attio:
+**Pros**
 
-- Free for three people, with workflows included
-- Records get created from your email and calendar
-- Any change in the CRM can put someone on a list
+- **Workflows on the free plan:** Three people can automate Mailchimp sign-ups at no cost.
+- **Flexible triggers:** A change in the CRM can add someone to the right list.
+- **Less manual entry:** Contacts and companies are created from your email and calendar.
 
-Here are some cons:
+**Cons**
 
-- Its Mailchimp page doesn't mention bringing opens and clicks back
-- Workflows use up monthly credits
-- Automated outreach starts on Pro, at $100 a month with one seat
+- **No mention of activity coming back:** Its Mailchimp page doesn't describe opens and clicks returning to Attio.
+- **Workflows use credits:** Free includes 250 workspace credits a month, so frequent automations may need a paid plan.
+- **Sequences need Pro:** Attio's own automated outreach starts at $100 a month with one seat.
 
-Overall, it's great if you want the right people added to the right list, and you're fine with checking the reports in Mailchimp.
+Attio works well if you want precise control over who joins which list and don't mind checking reports in Mailchimp. Three people can use it for free. If your reps need campaign activity on the contact, Copper and Pipedrive both offer it.
 
 ### 6. HubSpot
 
 - **Best for:** Teams that want sales and marketing in one place
 - **Pricing:** Free for two users, then from $20 per seat a month. Marketing Professional starts at $890 a month
-- **What I like:** There's no connection to break
 
-Before you connect two tools, it's worth asking if you need two. HubSpot sends the newsletter and holds the deals. Your reader fills in a form, gets your emails, and turns into a deal, all on the same record.
+HubSpot can replace Mailchimp, so there's no sync to maintain. It sends the newsletter and holds the deals. A reader fills in a form, receives your emails and becomes a deal, all on the same record.
 
-It also means nobody has to figure out why 212 people are in one tool and not in the other.
+This removes a common problem with two tools, where the contact lists slowly drift apart and someone has to work out why.
 
-The catch is the price. Starting out is cheap, and the bigger marketing plan is a very different kind of bill. So look at the plan you'll need in a year, and not only the one you'd start with.
+The cost depends on how far you go. Starter is affordable, and the larger marketing plan is priced for a much bigger budget. Compare the plan you expect to need in a year as well as the one you'd begin with.
 
 Here are HubSpot's main features:
 
@@ -287,28 +278,28 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Marketing and sales look at the same record
-- You can start for free
-- It connects to a huge number of other apps
+- **One record for each person:** Marketing and sales see the same history, with nothing to sync.
+- **Free to start:** Two people can set up forms, contacts and deals before paying.
+- **Large app marketplace:** It connects to over 2,000 apps, so your other tools are probably covered.
 
-Here are some cons:
+**Cons**
 
-- Marketing Professional starts at $890 a month
-- The free plan is for two users and 1,000 contacts, so our 4,200 readers wouldn't fit
+- **Expensive at the higher level:** Marketing Professional starts at $890 a month.
+- **Small free plan:** It covers two users and 1,000 contacts, so a list of 4,200 wouldn't fit.
+- **More than a newsletter needs:** You'd pay for many tools if you only send two emails a month.
 
-Overall, it's the one to get if marketing and sales are growing together and there's money for it. If you only want to send a letter twice a month, you'd be paying for a lot you won't touch.
+HubSpot is worth the cost if marketing and sales are both growing and will share the system. If you mainly want to send a newsletter and track a few deals, Brevo does that for much less.
 
 ### 7. Brevo
 
-- **Best for:** Big lists that don't get many emails
+- **Best for:** Large lists that don't get many emails
 - **Pricing:** Free for up to 300 emails a day, then from $9 a month
-- **What I like:** You pay for the emails you send
 
-Brevo is an email tool with a sales pipeline built in, and you can build that pipeline on the free plan.
+Brevo is an email marketing tool with a sales pipeline built in. You can set up the pipeline on the free plan, so it can hold your newsletter and your deals.
 
-The pricing is what makes it interesting. In our example, 4,200 readers and two newsletters a month comes to about 8,400 emails. The $9 Starter plan begins at 5,000 emails, so you'd need a step above that. But you wouldn't pay more just because your list got longer.
+It charges by the number of emails you send. In this example, 4,200 readers and two newsletters a month come to about 8,400 emails. The $9 Starter plan begins at 5,000 emails, so you'd need the next step up. Your bill wouldn't rise just because your list got longer.
 
 Here are Brevo's main features:
 
@@ -324,31 +315,30 @@ Here are Brevo's main features:
 - **Sales tools:** phone calls, meeting booking, a shared inbox, and sales reports
 - **MCP:** manage campaigns and contacts from ChatGPT or Claude, from Starter
 
-Here are some things I like about Brevo:
+**Pros**
 
-- One bill for the newsletter and the pipeline
-- A long list doesn't cost extra by itself
-- You don't need a credit card to sign up
+- **Newsletter and pipeline together:** You can cancel a second subscription and avoid a sync.
+- **Priced by emails sent:** A long list doesn't cost extra by itself.
+- **Simple to test:** You can sign up without a credit card.
 
-Here are some cons:
+**Cons**
 
-- Automation starts on Standard
-- 300 emails a day means a 4,200-person newsletter would take 14 days on the free plan
-- Check which plan has the sales tools you want, because the page spreads them out
+- **Automation costs more:** It starts on Standard, at $18 a month.
+- **Daily limit on Free:** At 300 emails a day, one newsletter to 4,200 people would take 14 days.
+- **Sales tools vary by plan:** Confirm which plan includes calls, meetings and reports before you buy.
 
-Overall, try this if you're tired of paying for two tools and your sales process is simple.
+Brevo is a good way to replace two tools with one if your sales process is simple. Expect to pay a little above the $9 starting price for a list this size. A team that needs detailed forecasts or deep pipeline features will want a dedicated sales CRM.
 
 ### 8. ActiveCampaign
 
-- **Best for:** People who love automations
+- **Best for:** Marketers who rely on automations
 - **Pricing:** Starts at $15 a month for 1,000 contacts, billed yearly
-- **What I like:** Your emails can react to what each reader does
 
-ActiveCampaign is where you might go once a plain newsletter feels too simple. Someone clicks on the forklift course, so they get the forklift emails. Someone else ignores you for months, so you send them something different.
+ActiveCampaign suits you when one newsletter for everyone is no longer enough. It can respond to what each reader does. Someone who clicks on the forklift course gets more emails on that topic, and someone who hasn't opened anything for months gets a different message.
 
-It's a marketing tool first. If you want a sales pipeline, that's an add-on, and it's available from Plus.
+It's a marketing tool first. A sales pipeline is a paid add-on, available from Plus.
 
-Also, the price goes up with your list. The $15 is for 1,000 contacts, so expect to pay more with 4,200.
+The price rises with your list. The $15 covers 1,000 contacts, so expect to pay more with 4,200.
 
 Here are ActiveCampaign's main features:
 
@@ -364,39 +354,38 @@ Here are ActiveCampaign's main features:
 - **Predictive sending:** picks the best time for each person, from Pro
 - **Salesforce connection and single sign-on:** on Enterprise
 
-Here are some things I like about ActiveCampaign:
+**Pros**
 
-- Automations are on the cheapest plan
-- There are lots of ready-made ones to copy
-- There's a 30-day money-back guarantee
+- **Automation on the first plan:** Starter includes multi-step automations, with up to 5 actions in each.
+- **Many examples to copy:** Over 950 ready-made recipes save you from starting with a blank page.
+- **Money-back guarantee:** You have 30 days to change your mind.
 
-Here are some cons:
+**Cons**
 
-- The sales pipeline costs extra
-- Plus is $49 a month, up from $15
-- Starter only includes one user
+- **The pipeline is extra:** You need Plus and an add-on to track deals.
+- **A large step to Plus:** It costs $49 a month, up from $15.
+- **One user on Starter:** A second person means a higher plan.
 
-Overall, it's a really strong email tool with a CRM on the side. If selling happens mostly by phone and meetings, one of the first four will feel better.
+Choose ActiveCampaign if email is your main sales channel and you want each reader to get relevant messages. If most of your selling happens by phone and in meetings, one of the first four tools will serve you better.
 
 ### 9. Omniscient
 
-- **Best for:** Teams that want to talk to their best readers one by one
+- **Best for:** Teams that want to contact their best readers one by one
 - **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** It helps you find the few people worth a personal email
 
-[Omniscient](/) won't send your newsletter, and it doesn't sync with Mailchimp or beehiiv. If that's what you came for, stop at number one and have a nice day.
+[Omniscient](/) is an agentic CRM that finds buyers, emails them from your own mailbox and tracks the deals that follow. It doesn't send newsletters, and it doesn't sync with Mailchimp or beehiiv, so it's last on this list.
 
-It's for what comes after the newsletter. You download the readers who click the most, import the file, and Omniscient fills in their company and job title. Each person gets a score based on how close they are to your best customers.
+It's useful for the step after the newsletter. You download the readers who click the most and import the file. Omniscient fills in their company and job title, and scores each person on how close they are to your best customers.
 
-So your 4,200 readers turn into a short list of, say, 15 people you should write to yourself:
+That could turn 4,200 readers into a short list of about 15 people worth a personal email:
 
-![Leads in Omniscient with their company, role and the reason each one fits](/assets/blog/product/otto-find-leads.webp "From 4,200 readers to the 15 worth a personal note")
+![Leads in Omniscient with their company, role and the reason each one fits](/assets/blog/product/otto-find-leads.webp "A lead list with each person's company and role")
 
-Otto, the AI agent inside, can draft those emails. They go out from your own mailbox, and the follow-ups stop as soon as someone replies.
+Otto, its AI agent, can draft those emails. They go out from your own mailbox, and the follow-ups stop as soon as someone replies.
 
-You can also find people who've never heard of your newsletter. Say you post about night shifts on LinkedIn and 30 people comment. The Chrome extension can save them, up to 10 at a time, and look up their work emails:
+You can also find people outside your list. Say you post about night shifts on LinkedIn and 30 people comment. The Chrome extension can save them, up to 10 at a time, and look up their work emails:
 
-![People who commented on a LinkedIn post, listed in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "From a comment to a new contact")
+![People who commented on a LinkedIn post, listed in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "People who commented on a post, ready to save as contacts")
 
 Here are Omniscient's main features:
 
@@ -418,19 +407,19 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- Tells you who your readers are and which ones fit
-- You get 750 verified contacts a month with each seat
-- Emails, meetings, and deals are all on one page
+- **Identifies promising readers:** Missing details are filled in and each person gets a fit score, so you know who to write to first.
+- **Contacts included:** Each seat comes with 750 verified contacts a month.
+- **One place for the conversation:** Emails, meetings and deals are on the same page.
 
-Here are some cons:
+**Cons**
 
-- There's no Mailchimp or beehiiv connection
-- It doesn't send newsletters or other bulk emails
-- Call notes and the forecast are on Pro, at $139
+- **No newsletter connection:** You'd export and import a file, because there's no sync with Mailchimp or beehiiv.
+- **No bulk email:** It doesn't send newsletters or other marketing campaigns to a full list.
+- **Call notes and forecast need Pro:** Those start at $139 a seat.
 
-Overall, pick this if people love your newsletter and you still don't have enough sales meetings. Keep Mailchimp for the letter and use Omniscient for the conversations. If you want one tool for both, go with HubSpot or Brevo.
+Consider Omniscient if your newsletter does well but doesn't lead to enough sales meetings. You'd keep Mailchimp for the newsletter and pay $39 a seat for personal outreach. If you want one tool for both, choose HubSpot or Brevo.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-mailchimp&start=crm
@@ -438,54 +427,54 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ## What if you use beehiiv?
 
-You'll probably go through Zapier, which is a tool that passes information from one app to another. Its beehiiv connection can create subscribers, add tags, update fields, and add people to an automation.
+You'll probably connect it through Zapier, a tool that passes information from one app to another. Its beehiiv connection can create subscribers, add tags, update fields and add people to an automation.
 
-beehiiv's own list of integrations also has Salesforce, plus HubSpot through Zapier. So check there first if you use one of those.
+beehiiv's own list of integrations also includes Salesforce, plus HubSpot through Zapier, so check there first if you use one of those.
 
-For everyone else, I'd set up two small automations:
+For other CRMs, two small automations cover most needs:
 
-- **When someone becomes a customer in your CRM:** Tag them as a customer in beehiiv, so you can stop trying to sell them the thing they just bought.
+- **When someone becomes a customer in your CRM:** Tag them as a customer in beehiiv, so you can stop sending them offers for something they already have.
 - **When someone subscribes with a work email:** Add them to your CRM as a contact.
 
-Skip personal email addresses in the second one. Otherwise your sales team will spend Monday morning researching sunflower88.
+Leave personal email addresses out of the second one. They're hard to match to a company, so they'd add research for your sales team with little to show for it.
 
 ## How to find buyers in your newsletter list
 
-You can do this today, without connecting anything:
+You can do this today without connecting anything:
 
 ```steps
-1. Download the readers who clicked in your last three newsletters: Go by clicks. Some mail apps open emails by themselves, so opens can fool you.
-2. Take out personal addresses and competitors: Yes, your competitors read your newsletter. It's a compliment.
+1. Download the readers who clicked in your last three newsletters: Use clicks, because some mail apps open emails automatically and make opens unreliable.
+2. Remove personal addresses and competitors: Neither group is likely to buy, and a shorter list is easier to research.
 3. Add the company size and job title: You can do 40 people by hand, or use a tool that looks it up.
 4. Mark the ones who look like your best customers: You might end up with about 15.
-5. Write to them one at a time: Talk about the topic they clicked on.
+5. Write to them one at a time: Talk about the topic they clicked on, since you know it interests them.
 ```
 
-One small warning. Don't open with "I noticed you clicked on our link". We all know it's possible, but nobody wants to hear it.
-
-Just be helpful about the same topic:
+It's best not to mention that you saw their click, because many people find that uncomfortable. Offer something helpful on the same topic instead:
 
 > Hi Jonas, a lot of warehouse managers are trying to train their night shift without paying for overtime. We put our best answer on one page, and I've attached it. Is that something you're dealing with in Bremen?
 
-He'll know why it's interesting to him.
+The message is relevant to him, and it gives him an easy question to answer.
 
-![Otto drafting a personal email to a contact](/assets/blog/product/otto-email-draft.webp "One reader, one email, about one thing")
+![Otto drafting a personal email to a contact](/assets/blog/product/otto-email-draft.webp "A personal email drafted in Omniscient")
 
 ## Can you sell to your newsletter subscribers?
 
-Sometimes, but be careful. Someone who signed up for a newsletter said yes to a newsletter. That's not automatically a yes to sales emails, and the rules are different from country to country.
+Sometimes, but take care. Someone who signed up for a newsletter agreed to receive a newsletter. That doesn't automatically cover sales emails, and the rules differ from country to country.
 
-The easiest way to stay out of trouble is to keep three fields on every contact: how they joined, when, and what they agreed to. And if someone unsubscribes, update both tools that same day.
+A good habit is to keep three fields on every contact: how they joined, when, and what they agreed to. If someone unsubscribes, update both tools the same day.
 
-It's a bit of admin. But it beats explaining to an angry person why they're back on your list.
+It takes a little time, and it means you can answer clearly if someone asks why they're on your list.
 
 ## Which CRM is best for Mailchimp?
 
-If you want to keep Mailchimp and see what your readers do, go with Copper, or with Pipedrive if you don't use Google. If you want the cheapest connection that still does something clever, go with Nutshell. And if you'd like to get rid of a tool, try Brevo first and HubSpot if you have the budget.
+If you want to keep Mailchimp and see what your readers do, choose Copper, or Pipedrive if you don't use Google. Nutshell has the lowest-cost connection that still follows your pipeline. If you'd like to use one tool for everything, try Brevo first, or HubSpot if you have the budget.
 
-If the newsletter is doing fine and it's the selling that's hard, try [Omniscient](/). Send your letter on Thursday, and spend Friday talking to the 15 people who might buy.
+If the newsletter is doing well and the selling is harder, try [Omniscient](/) alongside it.
 
-Here are a few more posts you might like:
+As a next step, write down which direction you need the information to travel, then connect a few test contacts in your first choice and check what comes back. It's a short test, and it'll show you whether the connection does what you need. We hope your next newsletter starts some good conversations.
+
+You may also find these posts useful:
 
 - [Copper CRM review](/blog/copper-crm-review/)
 - [HubSpot CRM pricing](/blog/hubspot-crm-pricing/)
@@ -498,10 +487,10 @@ Q: Which CRM integrates best with Mailchimp?
 A: Copper and Pipedrive both describe a two-way sync that shows campaign activity on the contact. Copper needs the Professional plan and Pipedrive needs Growth. Nutshell adds and removes people by pipeline stage on every plan.
 Q: Does beehiiv connect to a CRM?
 A: Yes, mostly through Zapier. You can create subscribers, add tags and update fields. beehiiv also lists Salesforce among its integrations, and HubSpot through Zapier.
-Q: Should I put all my subscribers in the CRM?
-A: I wouldn't. Bring in the ones who could become customers. A CRM with thousands of strangers is hard to use, and it can cost more if you pay by contact.
+Q: Should you put all your subscribers in the CRM?
+A: It's better to bring in only the ones who could become customers. A CRM with thousands of unknown contacts is harder to use, and it can cost more if you pay by contact.
 ```
 
 ```cta
-Turn your best readers into customers. Try Omniscient free for 14 days.
+Turn your most interested readers into customers. Try Omniscient free for 14 days.
 ```

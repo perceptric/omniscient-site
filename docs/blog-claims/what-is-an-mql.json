@@ -17,13 +17,13 @@
     },
     {
       "id": "example",
-      "claim": "140 downloads; vet clinic software; Priya with four locations, Tom, Zoe; points of 20, 15, 10, 5 and -10 with a line at 60; 2 to 20 locations; 90 days without a visit; one working day and four tries; a team of three; ten more points",
+      "claim": "140 downloads; vet clinic software; Priya with four locations, Tom, Zoe; points of 20, 15, 10, 5 and -10 with a line at 60; 2 to 20 locations; 90 days without a visit; one working day and four tries; a team of three",
       "status": "example",
       "evidence": "Sample rules and people, worded as 'let's say'"
     },
     {
       "id": "manager",
-      "claim": "Priya: 20 + 15 + 15 + 15 + 10 = 75 (50 for fit, 25 for interest), before the webinar",
+      "claim": "Priya: 20 + 15 + 15 + 15 + 10 = 75 (50 for fit, 25 for interest)",
       "status": "math",
       "evidence": "Fit 50 plus interest 25"
     },
@@ -68,6 +68,12 @@
       "claim": "14 pages in 4 visits, in the picture's first row",
       "status": "example",
       "evidence": "Shown in assets/blog/product/website-visitors.webp"
+    },
+    {
+      "id": "omniscient-no-bulk",
+      "claim": "Omniscient doesn't send newsletters or other bulk marketing emails",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md (honest trade-offs)"
     }
   ]
 }

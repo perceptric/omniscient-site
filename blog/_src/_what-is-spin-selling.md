@@ -134,7 +134,7 @@ Notes from a sales call often look like "14 deliveries, wants tracking". That re
 
 It's hard to write that down word for word while you're listening. A recording or a note-taking tool helps, as long as everyone on the call knows about it. After the call, put the customer's own sentence in your follow-up email, because it's more convincing than your summary of it.
 
-[Omniscient](/product/meetings/), an agentic CRM for B2B teams, can do this step for you. It takes notes from your calls, keeps the quotes, and prepares a brief before the next meeting that reminds you what came up. If you only have a few calls a week, a shared document may be all you need.
+[Omniscient](/product/meetings/), an agentic CRM for B2B teams, can do this step for you. On the Pro plan, it writes notes from your Zoom, Google Meet and Teams transcripts, keeps the quotes, and prepares a brief before the next meeting so you remember what came up. If you only have a few calls a week, a shared document may be all you need.
 
 ![Call notes in Omniscient with what was discussed and the next steps](/assets/blog/product/call-notes.webp "Call notes in Omniscient, with the discussion and next steps")
 
@@ -142,7 +142,7 @@ It's hard to write that down word for word while you're listening. A recording o
 
 SPIN selling puts four kinds of questions in a sensible order: how things work now, what goes wrong, what that leads to, and what a fix would be worth. Implication questions usually deserve most of your preparation, because they show the customer why the problem matters.
 
-For your next call, start by preparing just one. "What happens then?" is short and works in almost any industry. Once that feels comfortable, our list of [sales discovery questions](/blog/sales-discovery-questions/) will give you more to work with. Good luck with the call.
+For your next call, start by preparing just one. "What happens then?" is short and works in almost any industry. Once that feels comfortable, choose a few more from the list above and adapt them to your customers. Good luck with the call.
 
 ```faq
 Q: What does SPIN stand for in SPIN selling?

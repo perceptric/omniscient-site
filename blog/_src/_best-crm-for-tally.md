@@ -11,36 +11,28 @@ summary: "The 8 best CRMs for Tally forms, how each one connects, and what you'd
 
 # 8 Best CRMs for Tally Users (2027)
 
-You've made a contact form in Tally, and it's lovely. You spent four minutes on the questions and twenty minutes choosing the emoji for the thank-you page. (You went with the sunflower. Good choice.)
+A Tally form makes it easy for people to contact you. Keeping track of them afterwards is harder, especially once several people are waiting for a quote, a call or an answer at the same time.
 
-Then somebody fills it in. A real person, with a real project!
+A CRM solves that part. It's software that keeps a record of the people you do business with and what you need to do next for each one. When it's connected to Tally, every form answer can become a contact with a next step.
 
-And now what?
-
-You could answer them right away, and that's great. But what about the next one, and the one after that? Someone wants a quote by Friday, someone else says "maybe in the spring", and a third person has written "hi" and nothing else. After a few weeks, it's hard to remember who's waiting for you.
-
-That's when a CRM helps. It's software that keeps track of the people you do business with, and what you need to do next for each of them. If you connect it to Tally, every form answer turns into a person with a next step.
-
-I'll go over the 8 best CRMs for Tally, how you'd connect each one, and what it costs if you work alone. The good news is that several of them are free for one person.
-
-One is ours. We make Omniscient, and if your form already brings you all the work you can handle, you won't need it. I'll point you to a better one.
+Below, you'll find the 8 best CRMs for Tally, how to connect each one, what it does well and where it falls short. The prices are for one person working alone, since many Tally users start that way, and several of these tools are free for one.
 
 ## What to look for in a CRM for Tally
 
-Let's say you paint murals for cafés, schools, and the occasional very brave dentist. You don't need a big sales system. You need these four things:
+If you run a small business, you probably don't need a large sales system. These four points matter most:
 
-- **An easy connection:** Tally connects directly to one CRM on this list, and that's Attio. For most of the others, there's Zapier, which can take something from one app and put it into another.
-- **Answers in the right boxes:** "Budget: $2,000" should land in a budget field. It's harder to use if it's stuck in the middle of a long note.
-- **A reminder:** The CRM should tell you who to get back to.
-- **A price that makes sense for one person:** Some CRMs make you buy at least three seats, even if two of them would be for your cat and your plants.
+- **An easy connection:** Attio is the only CRM on this list with a direct Tally connection. Most of the others use Zapier, a service that passes information from one app to another.
+- **Answers in their own fields:** "Budget: $2,000" should land in a budget field, where you can sort and filter by it. It's much less useful in the middle of a long note.
+- **Reminders:** The CRM should tell you who's waiting for a reply.
+- **A fair price for one person:** Some CRMs have a minimum of three seats, so you'd pay for two you don't use.
 
 ### Is it free to connect Tally to a CRM?
 
-It can be. Tally doesn't charge for its Attio connection, its Zapier connection, or its webhooks.
+It can be. Tally doesn't charge for its Attio connection, its Zapier connection or its webhooks.
 
-Zapier has a free plan as well, and it's limited to automations with two steps. "Someone fills in the form" is step one, and "add them to the CRM" is step two. So you're fine.
+Zapier has a free plan too, limited to automations with two steps. "Someone fills in the form" is the first step and "add them to the CRM" is the second, so a basic connection fits.
 
-This is really all you need to begin with:
+This simple process is enough to begin with:
 
 ```graphic
 kind: flow
@@ -48,12 +40,12 @@ kind: flow
 > No code needed
 from: Tally form | Name and email, What they need, When they need it
 person | A person in your CRM | With their answers next to their name
-clock | A reminder to reply | Today, while they're still thinking about it
+clock | A reminder to reply | Today, while the request is still fresh
 ```
 
 ## 8 best CRMs for Tally in 2027
 
-Here are the best CRMs for Tally users. The last column is what you'd pay on your own:
+Here are the best CRMs for Tally users. The last column shows what one person would pay:
 
 ```tools
 Tool | Domain | How Tally connects | Starting price | One person a month
@@ -69,17 +61,14 @@ monday CRM | monday.com | Zapier | [$12/seat/month](https://mondaycrm.ai/pricing
 
 ### 1. Attio
 
-- **Best for:** Almost everyone who uses Tally
-- **Pricing:** Free for three seats, then Plus is $40 a month with one seat
-- **What I like:** You don't need anything in between
+- **Best for:** Most Tally users, especially if you want a direct connection
+- **Pricing:** Free for three seats, then Plus is $40 a month with one seat, billed yearly
 
-Attio is the easy one. You install the Tally app in Attio, pick your form, and each new answer starts a workflow. (A workflow is a little list of things that happen by themselves.)
+Attio is a customizable CRM that builds contact and company records from your email and calendar. It also has its own Tally app. You install the app in Attio, choose your form, and each new answer starts a workflow, which is a set of steps that run automatically.
 
-Every question comes in as its own piece of information. So if Bea wants a jungle on the wall of her café, her name, her email, and her budget can each go where they belong. The workflow can create a deal and give you a task to call her, too.
+Every question arrives as a separate piece of information, so a name, an email address and a budget can each go into their own field. The same workflow can create a deal and assign you a task to call the person. You can add conditions too, such as only creating a deal when the budget is over $500.
 
-You can also add a condition. For example, only make a deal if the budget is over $500.
-
-Just remember one thing. If you change your form later, open the Tally block in Attio and pull in the new questions. They won't show up on their own.
+One thing to remember is that later changes to your form don't carry over by themselves. Open the Tally block in Attio and pull in the new questions each time.
 
 Here are Attio's main features:
 
@@ -92,31 +81,31 @@ Here are Attio's main features:
 - **Sequences:** automated outreach, from Pro
 - **Custom objects:** from Pro
 
-Here are some things I like about Attio:
+**Pros**
 
-- It connects directly to Tally
-- Each answer can go into its own field
-- It's free if you work alone, and you could add two more people
+- **Direct Tally connection:** You don't need Zapier or any other service in between.
+- **Clean data from the start:** Each answer can be saved in its own field.
+- **Free for one person:** The free plan has three seats, so two colleagues could join you at no cost.
+- **Follow-up can be automatic:** The workflow can create the deal and the task as soon as the form arrives.
 
-Here are some cons:
+**Cons**
 
-- You have to refresh the connection when you edit the form
-- You can only connect one Tally workspace at a time
-- Workflows use credits, and the free plan comes with 250 a month
+- **Form changes need a manual refresh:** New questions won't appear until you pull them in.
+- **One Tally workspace at a time:** If you run forms from several workspaces, you can only connect one.
+- **Workflows use credits:** The free plan includes 250 a month, so a busy form may need a paid plan.
 
-Overall, this is the one I'd choose. You could set it up this afternoon and pay nothing.
+Attio is the best starting point for most people on this list, and one person can use it for $0. If you'd rather have a simpler, ready-made sales board, Pipedrive will need less setup.
 
 ### 2. HubSpot
 
-- **Best for:** People who want to grow an email list too
+- **Best for:** People who want to build an email list as well
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** The free plan does a lot
 
-There are ready-made Zapier templates for Tally and HubSpot. One creates a contact, and another adds the person to a list. There's also one that saves the answers as a HubSpot form submission.
+HubSpot combines a CRM with marketing tools, so form answers, contacts and email all share one database. It connects to Tally through Zapier, which has several ready-made templates. One creates a contact, another adds the person to a list, and a third saves the answers as a HubSpot form submission.
 
-That last one is useful if you like to see how many people wrote to you each month.
+The third template is a good choice if you want to report on how many inquiries you get each month.
 
-HubSpot has its own free forms as well. If you use those, you can skip the connecting part. But if you picked Tally because of how it looks, I get it. Keep Tally.
+HubSpot also has its own free forms. If you're willing to use those, you can skip the connection altogether. If you prefer the way Tally looks and works, the templates are a reasonable way to keep it.
 
 Here are HubSpot's main features:
 
@@ -129,29 +118,28 @@ Here are HubSpot's main features:
 - **Mobile app:** for iPhone and Android
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- The free plan has room for 1,000 contacts
-- Templates mean there's very little to set up
-- You get an app for your phone
+- **A capable free plan:** It holds 1,000 contacts and includes forms, a pipeline and email tracking.
+- **Little to configure:** The Zapier templates cover the most common setups.
+- **Mobile app included:** You can check new inquiries from an iPhone or Android phone.
 
-Here are some cons:
+**Cons**
 
-- You need Zapier in the middle
-- There's a lot on the screen when you're just one person
-- Automatic follow-ups need Professional, from about $100 a seat plus $1,500 for onboarding
+- **Zapier sits in the middle:** It's another account to look after.
+- **Many menus for one person:** The product is designed for whole companies, so it takes time to find what you need.
+- **Automatic follow-ups are expensive:** They need Professional, from about $100 a seat plus $1,500 for onboarding.
 
-Overall, it's a great second choice. If you'd like to send a newsletter about your murals one day, I'd put it first.
+HubSpot is a strong second choice, and it moves to first place if a newsletter is part of your plan. One person pays nothing on the free plan. If you only need contacts and reminders, Attio is lighter.
 
 ### 3. Pipedrive
 
 - **Best for:** Forms where people ask for a quote
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing), and there's a 14-day trial
-- **What I like:** A form answer can start as a deal
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day trial
 
-If your form says "Tell me about your wall", then every answer could turn into a job. Pipedrive is made for that. Each job is a card, and you drag it along until it's paid.
+Pipedrive is a sales CRM that shows each job as a card on a board. You move the card from stage to stage until the work is won, which makes it easy to see how many quotes are still open.
 
-Zapier has templates that create a lead, a deal, or a note from a new Tally answer. I'd start with leads, because then the person who wrote "hi" doesn't end up next to a $4,000 school project.
+Zapier has templates that create a lead, a deal or a note from a new Tally answer. Starting with leads is usually best, because you can check who's serious before they appear next to your real jobs in the pipeline.
 
 Here are Pipedrive's main features:
 
@@ -163,39 +151,38 @@ Here are Pipedrive's main features:
 - **Email sync:** from Growth, with one account a user
 - **Automations:** 50 per company on Growth and 150 on Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- You can see every job at a glance
-- It's easy to learn
-- People can book a time with you through its scheduler
+- **A clear view of every quote:** The board shows what's new, what's pending and what's almost done.
+- **Leads and deals are separate:** Incomplete inquiries don't clutter your pipeline.
+- **Booking is built in:** People can choose a time with you through the scheduler.
 
-Here are some cons:
+**Cons**
 
-- There's no free plan after the trial
-- Email sync starts on Growth, the second plan
-- I couldn't read its prices, because the page blocks automated readers
+- **No free plan:** You'll need to pay after the 14-day trial.
+- **Email sync costs more:** It starts on Growth, the second plan.
+- **The price needs checking:** The pricing page couldn't be read for this guide, so there's no figure here to compare.
 
-Overall, it's worth it if you send a lot of quotes. If you get two requests a month, start with a free one.
+Pipedrive is worth paying for if you send quotes every week. If you get only one or two requests a month, a free CRM such as Attio or HubSpot will cover you.
 
 ### 4. Omniscient
 
-- **Best for:** People who want more customers than their form brings in
+- **Best for:** People who sell to businesses and want more customers than their form brings in
 - **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** It goes and finds people for you
 
-A form is great for people who've already found you. But there are lots of cafés with a sad white wall that have never heard of you.
+[Omniscient](/) is an agentic CRM that covers the sale from finding buyers to closing the deal. A form only reaches people who already know about you, and this is the tool here that also looks for new ones.
 
-[Omniscient](/) helps with those. You describe who you'd like to work with, for example "owners of independent cafés in Portland that have more than one location". Otto, our AI agent, puts together a list with work emails that have been checked. It writes the first emails too, and they go out from your own mailbox.
+You describe who you'd like to work with, for example "owners of independent cafés in Portland that have more than one location". Otto, its AI agent, builds a list with verified work emails and writes the first messages, which go out from your own mailbox.
 
 On Pro, you can also see which companies looked at your website and left without filling in the form:
 
-![Companies that visited a website, shown in Omniscient](/assets/blog/product/website-visitors.webp "The companies that came by, with how many pages they looked at")
+![Companies that visited a website, shown in Omniscient](/assets/blog/product/website-visitors.webp "Companies that visited, with how many pages they looked at")
 
-And when you save somebody from LinkedIn with the Chrome extension, you get a fit score out of 100. It's based on the kind of customer you said you want, and you can see the reasons:
+The Chrome extension saves people from LinkedIn and gives each one a fit score out of 100. The score is based on the kind of customer you've described, and the reasons are listed below it:
 
 ![A person saved from LinkedIn in the Omniscient side panel, with a fit score and the reasons behind it](/assets/blog/product/extension-fit-score.webp "A fit score, with the reasons listed right below it")
 
-There's no ready-made connection for Tally, though. You'd use a Tally webhook and our API, and for that you need to know a developer (or be one). Omniscient does have website forms of its own on every plan, if you're open to swapping.
+There isn't a ready-made Tally connection. You'd need a Tally webhook and Omniscient's API, which takes some development work. Omniscient has its own website forms on every plan, so switching forms is the simpler route.
 
 Here are Omniscient's main features:
 
@@ -217,19 +204,20 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- [It finds people who don't know you yet](/product/find-leads/)
-- [It writes to them and follows up](/product/outreach/) until they answer
-- Pro shows you which companies visited your site
+- **It finds new customers:** [Lead lists](/product/find-leads/) with verified emails are included from the first plan.
+- **Outreach is handled too:** It [writes and follows up](/product/outreach/) until someone answers.
+- **You can see website visitors:** On Pro, it shows companies that came to your site without getting in touch.
+- **Forms are included:** You can replace Tally if you don't want to maintain a connection.
 
-Here are some cons:
+**Cons**
 
-- Tally doesn't connect without some technical help
-- It's $39 a month, and three others here are free for one person
-- It's made for selling to businesses, so it won't help if your customers are families
+- **Tally takes technical help:** Connecting it means using a webhook and the API.
+- **No free plan:** It's $39 a month for one person, and three other tools here cost nothing.
+- **Built for business customers:** It won't help much if you sell to families or individuals.
 
-Overall, get it when you've decided to go out and find work. If the form is enough for now, stick with Attio.
+Choose Omniscient when you're ready to go out and find work as well as answer inquiries. One seat costs $39 a month on Email. If your form already brings in enough customers, Attio is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-tally&start=crm
@@ -237,15 +225,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 5. Zoho CRM
 
-- **Best for:** People who want lots of features for free
+- **Best for:** People who want a lot of features at no cost
 - **Pricing:** Free for three users, then Standard is $14 per user a month billed yearly
-- **What I like:** The same person won't show up twice
 
-The Zapier template for Zoho CRM can create a new entry or update one that's already there. So when Bea fills in your form again in the spring, because the jungle went down well and now she'd like a jaguar, you still have only one Bea.
+Zoho CRM is a complete sales CRM with a free plan that includes 5,000 records and workflow automation. It connects to Tally through a Zapier template that can either create a new entry or update an existing one.
 
-The free plan is generous for one person. You get 5,000 records, and it even has workflow automation.
+The update option is useful for repeat customers. When someone fills in your form a second time, their record is updated, so you don't end up with two entries for the same person.
 
-The downside is that Zoho CRM was made for whole sales teams. You'll see plenty of buttons that aren't for you. Hide what you can, and ignore the rest.
+It was designed for sales teams, so you'll see modules you don't need. Hiding the unused ones early makes daily work much simpler.
 
 Here are Zoho CRM's main features:
 
@@ -256,31 +243,30 @@ Here are Zoho CRM's main features:
 - **Built-in calling:** from Standard
 - **Sales forecasting:** from Standard
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- It can update people you already have
-- Automation is included for free
-- The first paid plan isn't expensive
+- **It updates existing contacts:** Repeat inquiries don't have to create duplicates.
+- **Free automation:** Workflows are part of the free plan.
+- **An affordable next step:** Standard is $14 a month for one person.
 
-Here are some cons:
+**Cons**
 
-- It takes an evening to set up nicely
-- Inbox connection and automatic follow-ups start on Standard
-- You need Zapier for Tally
+- **Setup takes time:** Expect to spend an evening arranging fields and hiding modules.
+- **Email features cost extra:** The inbox connection and automatic follow-ups start on Standard.
+- **Tally needs Zapier:** There's no direct link.
 
-Overall, it's a good free choice if you like to tinker. If you don't, Attio is calmer.
+Zoho CRM is a good free option if you're comfortable with settings and want room to grow. If you'd like a cleaner screen from day one, choose Attio.
 
 ### 6. Nimble
 
-- **Best for:** Finding out who just wrote to you
+- **Best for:** People who want background on each person who writes to them
 - **Pricing:** $29.90 per seat a month, billed yearly
-- **What I like:** It fills in details about people
 
-Sometimes a form answer is just a first name and "need smth for our office". Who is this? How big is the office? Is it the brave dentist?
+Nimble is a contact-focused CRM that works with both Google Workspace and Microsoft 365. Its strength is context. It can add details to a contact, such as where the person works and their social profiles.
 
-Nimble can add details to a contact, like where they work and their social profiles. So you can have a quick look before you write back.
+That helps when a form answer is only a first name and a short request, because you can learn who you're dealing with before you reply.
 
-Zapier does connect Tally and Nimble, but I didn't see a ready-made template. You'd build it yourself, with a new form answer as the start and a new contact in Nimble as the result.
+Zapier connects Tally and Nimble, though no ready-made template was listed. You'd build the automation yourself, with a new form answer as the trigger and a new Nimble contact as the result.
 
 Here are Nimble's main features:
 
@@ -292,31 +278,30 @@ Here are Nimble's main features:
 - **Workflows:** run any repeating process as a board or a list
 - **Tags and saved segments:** group your contacts and find them again fast
 
-Here are some things I like about Nimble:
+**Pros**
 
-- There's one plan, so you don't have to compare
-- It reminds you to keep in touch with people
-- It works with both Google and Microsoft
+- **More detail on each contact:** You can prepare a better first reply.
+- **Stay-in-touch reminders:** You choose weekly, monthly or another interval for each person.
+- **One plan to understand:** Every feature is included in the same price.
 
-Here are some cons:
+**Cons**
 
-- There's no free plan, only a 14-day trial
-- You have to build the Tally connection yourself
-- $29.90 is a lot if you only get a few answers a month
+- **No free plan:** There's a 14-day trial, and then the subscription starts.
+- **You build the Tally link:** It takes a little longer than using a template.
+- **Expensive for a quiet form:** $29.90 a month is hard to justify for a handful of answers.
 
-Overall, it's nice if your work depends on knowing people well. If all you need is to catch form answers, you can do that for free elsewhere.
+Nimble suits consultants and others whose work depends on knowing people well. If you mainly need to capture form answers, the free tools above already do that.
 
 ### 7. Streak
 
-- **Best for:** People who do everything in Gmail
+- **Best for:** People who run their business from Gmail
 - **Pricing:** Pro is $49 per user a month billed yearly
-- **What I like:** You might not need to connect anything
 
-Streak puts a pipeline inside Gmail. (A pipeline is a list of your jobs, sorted by how far along they are.)
+Streak puts a sales pipeline inside Gmail. A pipeline is a list of your jobs, sorted by how far along they are, and here it sits right beside your messages.
 
-Tally can already email you each new answer. So when Bea's email comes in, you add it to your pipeline in Gmail, and that's the whole setup.
+You may not need to connect anything, because Tally can already email you each new answer. When the email arrives, you add it to your pipeline in Gmail.
 
-You do have to do it by hand each time. For five answers a week, that's no big deal. For fifty, I'd look for something automatic. Streak only works with Zapier from Pro+, at $69.
+You'd do that by hand each time. It's manageable for five answers a week. At fifty, an automatic connection makes more sense, and Streak's Zapier support starts on Pro+, at $69.
 
 Here are Streak's main features:
 
@@ -329,31 +314,30 @@ Here are Streak's main features:
 - **Automations and integrations:** Zapier, Slack, and Calendly, from Pro+
 - **Setup help:** pipeline setup, data import, and team training on every paid plan
 
-Here are some things I like about Streak:
+**Pros**
 
-- You never have to leave your inbox
-- There's nothing to connect
-- They help you set up your pipeline on every paid plan
+- **Everything stays in your inbox:** There's no second app to keep open.
+- **No connection needed at low volume:** Tally's email alerts are enough to get started.
+- **Help with setup:** Pipeline setup, data import and training come with every paid plan.
 
-Here are some cons:
+**Cons**
 
-- The free plan has email tools but no pipelines
-- $49 is the highest price in the chart below for one person
-- It only makes sense if you use Gmail
+- **The free plan has no pipelines:** It only includes email tools.
+- **The highest price for one person here:** Pro costs $49 a month.
+- **Gmail only:** It won't work for you if your email is in Outlook.
 
-Overall, it's great if opening another app sounds awful to you. If you don't mind one more tab, you can save $49 a month.
+Streak is a good fit if you use Gmail all day and find separate apps hard to keep up with. If you're happy to open one more tab, Attio's free plan saves you $49 a month.
 
 ### 8. monday CRM
 
-- **Best for:** Work with lots of steps
-- **Pricing:** Basic is $12 per seat a month billed yearly, from three seats
-- **What I like:** You can follow a job until it's finished
+- **Best for:** Work with many steps after the sale
+- **Pricing:** Basic is $12 per seat a month billed yearly, with a minimum of three seats
 
-Painting a mural isn't only painting. There's the sketch, the visit, the deposit, the paint order, and the day you find out the wall is damp.
+monday CRM uses flexible boards, so you can manage the job itself as well as the sale. That's helpful for project work. A mural painter, for example, might track the sketch, the site visit, the deposit and the paint order for every booking.
 
-If each form answer turns into a job like that, a monday board is a good place for it. Zapier connects it to Tally, and you can add your own steps and dates.
+Zapier connects it to Tally. Each form answer can become an item on your board, and you can add your own stages and dates.
 
-The catch is the price. You have to buy at least three seats, so you'd pay for two people who don't exist.
+The minimum of three seats is the main drawback for one person.
 
 Here are monday CRM's main features:
 
@@ -364,19 +348,19 @@ Here are monday CRM's main features:
 - **Automations:** 250 a month on Standard and 25,000 on Pro
 - **24/7 support:** on every plan
 
-Here are some things I like about monday CRM:
+**Pros**
 
-- It's good for the work as well as the sale
-- There's room when you hire someone
-- A helper can look at your boards as a free viewer
+- **Sales and delivery in one place:** You can follow a job from first inquiry to final payment.
+- **Room for new colleagues:** The three seats are already paid for when you hire.
+- **Free viewers:** A helper or client can see your boards without a paid seat.
 
-Here are some cons:
+**Cons**
 
-- One person pays for three seats, so $36 a month
-- Basic holds 1,000 active contacts and deals
-- Connecting your email starts on Standard
+- **You pay for three seats:** That's $36 a month, even if you work alone.
+- **Basic has a low limit:** It holds 1,000 active contacts and deals.
+- **Email comes later:** Two-way email with Gmail and Outlook starts on Standard.
 
-Overall, it's a good one for small teams with big jobs. If it's only you, wait until it isn't.
+monday CRM works well for small teams that manage multi-step projects. If you're on your own, begin with a free CRM and look at it again when you hire.
 
 ## What will you pay on your own?
 
@@ -384,57 +368,57 @@ Here's the monthly price for one person, billed yearly:
 
 ![Monthly price for one person: Attio, HubSpot and Zoho CRM $0, Nimble $29.90, monday CRM $36, Omniscient $39, Streak $49](/assets/blog/best-crm-for-tally/one-person.svg)
 
-If you want Omniscient to show your website visitors as well, that's on Pro, at $139.
+The Omniscient price is for Email, its first plan. Seeing your website visitors takes Pro, at $139.
 
-I'd start with a free one. It's hard to know what you need before you've had a CRM for a few weeks, and you can always switch later.
+Starting with a free plan is sensible for most people. It's hard to know which features you need until you've used a CRM for a few weeks, and you can move your contacts later.
 
 ## What should you ask in your form?
 
-Every question you add is one more reason to give up halfway. But if you ask too little, you'll need three emails to find out what they want.
+Each extra question gives people another reason to stop halfway. Ask too little, though, and you'll need several emails to understand the request.
 
-I think five questions is about right:
+Five questions is a good balance for a contact form:
 
 ```graphic
 kind: table
 # Five questions for your contact form
-> Only the first three have to be answered
+> Only the first three need to be required
 Question | Why you're asking | Required?
-What's your name? | [+ So you can say hello] | Yes
+What's your name? | [+ So you can greet them properly] | Yes
 What's your email? | [+ So you can write back] | Yes
 What do you need? | [+ In their own words] | Yes
-When do you need it? | [~ So you know who's first] | No
-What's your budget, roughly? | [~ Give them a few ranges to pick from] | No
+When do you need it? | [~ So you know who to answer first] | No
+What's your budget, roughly? | [~ Offer a few ranges to pick from] | No
 ```
 
-Give "What do you need?" a nice big box. People will tell you things you'd never think to ask about. If Bea writes that her café "feels like a waiting room", you've got the first line of your reply:
+Give "What do you need?" a large text box, because the way people describe a problem helps you write a better reply. Say a café owner writes that the room "feels like a waiting room". You could answer like this:
 
-> Hi Bea, thanks for writing! A café that feels like a waiting room sounds like a job for a jungle. Could I come by on Thursday morning to look at the wall?
+> Hi Anna, thanks for getting in touch. You mentioned that the café feels like a waiting room, and I have a few ideas that could make it warmer. Could I come by on Thursday morning to look at the wall?
 
-And while you're in there, have another look at the thank-you page. "Thanks, we'll be in touch" could mean tomorrow or next year. Try "Thanks! I'll write back by tomorrow at noon." People can relax, and you've got a deadline.
-
-Keep the sunflower.
+It's worth improving the thank-you page as well. "Thanks, we'll be in touch" leaves people unsure when they'll hear from you. "Thanks! You'll have a reply by noon tomorrow" sets a clear expectation, and it gives you a deadline to work toward.
 
 ## How to connect Tally to your CRM
 
-It's the same idea in all of them, so here are the steps:
+The process is similar for every tool here:
 
 ```steps
 1. Finish your form first: If you change the questions later, you'll have to update the connection too.
-2. Make the matching fields: If you ask about budget, your CRM needs a place to put it.
+2. Create matching fields: If you ask about budget, your CRM needs a field to store it.
 3. Connect the two: Use the Tally app in Attio, or Zapier for most of the others.
-4. Fill in your own form: Use your own email and see where the answer ends up.
+4. Submit a test answer: Use your own email address and check where each answer ends up.
 5. Add a reminder: In Attio, that can be a task in the same workflow.
 ```
 
-Step four is the one that saves you. It's much better to find out it isn't working from yourself than from a customer.
+Please take the time to do step four. If a field is missing or a step fails, you'll find out before a customer's message is lost.
 
 ## Which CRM is best for Tally?
 
-Go with Attio. It connects directly, each answer goes into its own field, and it's free for one person. If you'd also like to build an email list, HubSpot is a good free choice. And if your form is mostly people asking for a price, give Pipedrive a try.
+For most people, it's Attio. It connects directly, stores each answer in its own field and is free for one person. HubSpot is a good free alternative if you'd like to build an email list, and Pipedrive is the one to try if most of your answers are requests for a quote.
 
-One day, you might want to find customers yourself, and that's a good time to look at [Omniscient](/). The trial comes with 300 verified contacts, so you can see if there are cafés out there with a sad white wall. (There are.)
+If you sell to other businesses and want to find customers yourself, take a look at [Omniscient](/). The trial includes 300 verified contacts, which is enough to see whether there are good matches in your area.
 
-You might also like these posts:
+Pick one, connect your form and send a test answer today. Once the first real inquiry shows up with a reminder next to it, you'll know the setup works.
+
+These posts may help with the next step:
 
 - [Attio review](/blog/attio-review/)
 - [The best CRMs for founders](/blog/best-crm-for-founders/)
@@ -443,16 +427,16 @@ You might also like these posts:
 ```faq
 Q: Does Tally have a CRM?
 A: No. Tally is for making forms and collecting the answers. You can send those answers to a CRM with its Attio connection, Zapier, Make or webhooks.
-Q: Can I connect Tally to a CRM for free?
+Q: Can you connect Tally to a CRM for free?
 A: Yes. Tally's Attio and Zapier connections don't cost anything, and Attio is free for up to three people. Zapier's free plan works for automations with two steps.
 Q: Does Tally work with HubSpot?
 A: Yes, through Zapier. There are templates that create a contact, add someone to a list, or save the answers as a HubSpot form submission.
-Q: What happens to my CRM if I change my Tally form?
+Q: What happens to your CRM if you change your Tally form?
 A: New questions won't appear by themselves in Attio. Open the Tally block in your workflow and pull in the latest version. If you use Zapier, run a test after any change.
-Q: Do I need a CRM if I only get a few form answers?
-A: Not right away. If you can remember everyone who's waiting for a reply, a list is fine. Once you can't, a free CRM is worth an afternoon.
+Q: Do you need a CRM if you only get a few form answers?
+A: Not right away. If you can remember everyone who's waiting for a reply, a simple list is fine. Once that gets difficult, a free CRM is worth setting up.
 ```
 
 ```cta
-Find the customers who haven't seen your form yet. Free for 14 days, with 300 verified contacts.
+Find customers who haven't seen your form yet. Try Omniscient free for 14 days, with 300 verified contacts.
 ```

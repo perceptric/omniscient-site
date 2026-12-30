@@ -87,12 +87,6 @@
       "evidence": "https://www.nutshell.com/pricing"
     },
     {
-      "id": "example",
-      "claim": "The hot sauce brand with 140 shops, 30 samples, 11 orders, 19 without, 60 tasks, a 6 and 10 week gap, order by the 15th and growth to 300 shops are illustrations",
-      "status": "example",
-      "evidence": "In the text"
-    },
-    {
       "id": "count",
       "claim": "The list covers 9 tools",
       "status": "supported",
@@ -130,7 +124,7 @@
     },
     {
       "id": "example-2",
-      "claim": "20% off, an unpaid July invoice, 12 cases against nine in stock, a case of 24 and three bottles for Moira are illustrations",
+      "claim": "20% off, an unpaid July invoice, 12 cases against nine in stock, a case of 24 and three bottles for the sample email are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -181,6 +175,24 @@
       "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Forms and live chat: leads from your website go straight into the CRM; Deal pipelines: see your whole sales cycle on a board and assign tasks; Email templates: save your best emails and share them with your team; Email tracking: get a notification when someone opens your email; Meeting links: let people book a time on your calendar; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
       "status": "supported",
       "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "example",
+      "claim": "The hot sauce brand with 140 shops and two sellers, 30 samples, 11 orders, 19 without, a 6 and 10 week gap, order by the 15th and growth to 300 shops are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "two-people",
+      "claim": "Two people a month: Omniscient Email $78, Pro $278; Capsule Starter $36, Growth $72; monday CRM Standard 3 x $17 = $51; Copper Basic $46, Professional $118; Nutshell Growth $50; HubSpot Starter $40. Omniscient Pro costs $139 - $39 = $100 more a seat than Email",
+      "status": "math",
+      "evidence": "docs/blog-prices.md; 2 x the seat price, or 3 seats for monday CRM"
+    },
+    {
+      "id": "hs-pro",
+      "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md, https://www.hubspot.com/pricing/sales"
     }
   ]
 }

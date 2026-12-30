@@ -10,7 +10,7 @@
     },
     {
       "id": "hubspot",
-      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 with a lower price for new customers; Professional from $100",
+      "claim": "Free at $0 for two users and 1,000 contacts; Starter from $20 with a lower price for new customers; Professional $90 to $100 depending on how you pay",
       "status": "supported",
       "evidence": "https://www.hubspot.com/products/sales"
     },
@@ -100,7 +100,7 @@
     },
     {
       "id": "example",
-      "claim": "The coffee machine company, its 40 calls a day, 15 customers, companies with 50 to 200 people, 50 people in two years and the $15 to $40 range are illustrations or rounded from the bills",
+      "claim": "The coffee machine example, 15 customers, companies with 50 to 200 people, 50 people within a couple of years and the $15 to $40 range are illustrations or rounded from the bills",
       "status": "example",
       "evidence": "In the text"
     },
@@ -205,6 +205,18 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "hubspot-pro-4",
+      "claim": "4 people on HubSpot Professional: 4 x 90 = $360 to 4 x 100 = $400",
+      "status": "math",
+      "evidence": "docs/blog-tool-facts.md (https://www.hubspot.com/pricing/sales)"
+    },
+    {
+      "id": "extra-facts",
+      "claim": "Freshsales 14-day trial of the full CRM, AI agent $49 per 100 sessions; Salesflare Growth has 5 lead credits; Close Solo holds up to 10,000 leads and Close moves data for free; monday 24/7 support on every plan; Less Annoying CRM has no contract and lets you export your data",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md"
     }
   ]
 }

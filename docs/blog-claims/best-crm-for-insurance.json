@@ -76,7 +76,7 @@
     },
     {
       "id": "example",
-      "claim": "Mrs. Alvarez, a client for eleven years; the renewal plan of 90, 75, 45 and 30 days",
+      "claim": "Mrs. Alvarez, a sample client in the call script; the renewal plan of 90, 75, 45 and 30 days",
       "status": "example",
       "evidence": "a sample office of four and our own suggested plan"
     },
@@ -124,7 +124,7 @@
     },
     {
       "id": "example-2",
-      "claim": "A bakery with two ovens and four employees; trucking companies with 10 to 50 people; forty quotes; sixty names; a hundred people; ten years; three months; two new trucks",
+      "claim": "Trucking companies with 10 to 50 people; forty quotes; sixty names; a brokerage of a hundred people; a family worth $300 a year for ten years; three months; two new trucks; a house, two cars and a boat",
       "status": "example",
       "evidence": "worded as examples"
     },

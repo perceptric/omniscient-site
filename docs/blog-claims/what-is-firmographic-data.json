@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "Definition checked against Cognism's firmographic data guide; tryomniscient.com/product/clean-data; the bike part maker and payroll customers are worked examples",
+  "evidence_scope": "Definition checked against Cognism's firmographic data guide; tryomniscient.com/product/clean-data; the tile maker and the coffee machine customers are worked examples",
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
@@ -29,7 +29,7 @@
     },
     {
       "id": "revenue",
-      "claim": "40 x $1,200 = $48,000; 35 x $4,800 = $168,000",
+      "claim": "40 x $1,200 = $48,000; 35 x $4,800 = $168,000, which is 3.5 times as much",
       "status": "math",
       "evidence": "Customers times yearly price"
     },

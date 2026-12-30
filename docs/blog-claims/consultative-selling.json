@@ -26,6 +26,12 @@
       "claim": "Notes and quotes from calls, a brief before the next one",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "omniscient-pro",
+      "claim": "Meeting notes and briefs are on the Pro plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (read December 29, 2026)"
     }
   ]
 }

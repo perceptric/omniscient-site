@@ -11,86 +11,81 @@ summary: "The 8 best CRMs if you run more than one company, how to choose betwee
 
 # 8 Best CRMs for Multiple Businesses in 2027
 
-The phone rings. "Good morning, Harbor Print! Sorry. Bright Boxes. No, wait, who are you calling for?"
+Running two or three businesses usually means two or three customer lists, and some people appear on more than one of them. Most CRMs are designed around a single company, so you'll have to decide how to fit yours in.
 
-If you run more than one business, you've done some version of this. Maybe you sent the food truck's catering menu to a packaging client. Maybe you've got two email signatures and a 50% chance of using the right one.
+By the end of this guide, you'll know whether your businesses should share an account and which CRM suits the setup you choose. For each of the 8 best CRMs for multiple businesses, you'll see how it separates companies, its main features, its pros and cons, and the monthly cost for a team of seven.
 
-Most CRMs assume you've got one company, one team, and one list of customers. You've got three of each, and some of the customers are on two of the lists.
-
-You can still make it work, and it doesn't have to be expensive. I'll go over the 8 best CRMs for multiple businesses and what each one costs for a team of seven. But first, we need to talk about whether your businesses should share an account at all, because getting that wrong is a real headache later.
-
-Omniscient, the third one on the list, is our own product. It suits some owners and not others, so I'll try to be clear about which.
+It's worth settling the account question before you compare tools. Splitting one account into two later is much harder than starting with two.
 
 ## Should your businesses share one CRM account?
 
-For the examples, let's say you own a print shop, a small packaging company, and half of a food truck. (Your cousin owns the other half.) That's seven people in total, and about 60 customers who buy from more than one of you.
+The examples in this guide use one owner with three companies: a print shop, a small packaging company, and a catering business they co-own with a partner. Seven people work across the three, and about 60 customers buy from more than one.
 
-Read down this list and see which ones sound like you:
+Look for the situations below that match yours:
 
 ```graphic
 kind: rows
-# Read down until one fits
-You might sell one of them | [- Separate] | A buyer wants a clean account without your food truck in it
-Partners own a part | [- Separate] | Your cousin shouldn't see the print shop's prices
-Different legal duties | [- Separate] | Health data in one and pizza in the other
-They share customers | [+ Together] | 60 people buy from more than one. You'd like to know
-The same team works on all | [+ Together] | Nobody wants to log in to three systems
-You're testing an idea | [+ Together] | Give it a pipeline first and a company later
+# One account or several?
+You might sell one of them | [- Separate] | A buyer will want an account that holds only that company's data
+Partners own a part | [- Separate] | A partner in one company shouldn't see another's prices
+Different legal duties | [- Separate] | One may handle health data while the others don't
+They share customers | [+ Together] | You can see who already buys from more than one company
+The same team works on all | [+ Together] | People log in once and find everything
+You're testing an idea | [+ Together] | A new pipeline is enough until the idea proves itself
 ```
 
-If you've got a mix, I'd go with separate accounts. Joining two accounts later is a weekend job. Pulling one apart, after three years of shared notes, is the kind of thing that ends up in family stories.
+If you have a mix of both, separate accounts are the safer choice. Merging two accounts later mostly means importing one list into the other. Pulling one apart after three years means going through shared notes, emails and deals to decide who owns what.
 
-In our example, the print shop and the packaging company could share. The food truck gets its own account, because of your cousin.
+In the example, the print shop and the packaging company can share an account because the same owner runs both. The catering business gets its own, because the partner there shouldn't have access to the other two.
 
 ## How do you keep businesses apart in one account?
 
-There are three ways to do it, and you can mix them:
+There are three ways to do it, and they work well together:
 
-1. **A pipeline for each business.** A pipeline is a board with your deals on it. This is easy, and it's enough for most people.
-2. **A field called "Business" on every customer.** If the field allows more than one answer, a customer can belong to two companies.
-3. **Permissions.** These control who can see what. You'll often need a bigger plan for them.
+1. **A pipeline for each business.** A pipeline is a board that shows your deals by stage. Separate boards are quick to set up, and they're enough for most owners.
+2. **A field called "Business" on every customer.** If the field accepts more than one answer, a customer can belong to two companies.
+3. **Permissions.** These control who can see what. You'll often need a higher plan for them.
 
-I'd set up the first two on day one. You can add the third when somebody asks, "Wait, why can I see that?"
+Set up the first two on day one, because adding the field later means going back through every customer. Permissions can wait until someone joins who shouldn't see everything.
 
 ## What to look for in a CRM for multiple businesses
 
-Here's what I'd check:
+These points matter more for you than for a single-company buyer:
 
-- **How many pipelines you get:** Some plans only give you one, and you need at least one per business.
-- **How you pay:** If the price is per person, one account is cheaper than three. If it's per workspace, it could be the other way around.
-- **Shared customers:** Can you open one person and see what they've bought from all of your companies?
-- **Privacy:** If you've got partners, find out which plan lets you hide things.
-- **More than one inbox:** You'll want every business's email to end up in the right place.
+- **How many pipelines you get:** Some plans include only one, and you need at least one per business.
+- **How you pay:** With a price per person, one shared account costs less than three if the same people work in all of them. With a price per workspace, each company you split off adds a full fee.
+- **Shared customers:** Check whether you can open one person and see their history with all of your companies.
+- **Privacy:** If you have partners, find out which plan lets you hide records.
+- **More than one inbox:** Each business has its own email address, so each inbox needs to connect.
 
 ## 8 best CRMs for multiple businesses in 2027
 
-These are the best CRMs if you run more than one company:
+Prices and features come from each company's own website and help pages, read in December 2026. The last column is for seven people sharing one account:
 
 ```tools
 Tool | Domain | How to split your businesses | Good for | Price for 7 people
 Attio | attio.com | A field, or a linked table on Pro | Shared customers | [$250/month](https://attio.com/pricing)
 Pipedrive | pipedrive.com | A pipeline each | Clear sales steps | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Omniscient | tryomniscient.com | A field and a pipeline | One view of a customer | [$273/month](/pricing/)
-Clarify | clarify.ai | A workspace each | Many people, small bill | [$40/month](https://www.clarify.ai/pricing)
+Clarify | clarify.ai | A workspace each | Larger teams on a small budget | [$40/month](https://www.clarify.ai/pricing)
 monday CRM | monday.com | A workspace each, from Standard | Sales plus projects | [$170/month for 10 seats](https://mondaycrm.ai/pricing)
-Capsule | capsulecrm.com | A pipeline each, from Growth | Small, tidy companies | [$252/month](https://capsulecrm.com/pricing/)
+Capsule | capsulecrm.com | A pipeline each, from Growth | Small companies with simple sales | [$252/month](https://capsulecrm.com/pricing/)
 HubSpot | hubspot.com | Ask about your plan | Several websites | [$140/month](https://www.hubspot.com/products/sales)
-Less Annoying CRM | lessannoyingcrm.com | A pipeline each | No fuss | [$105/month](https://www.lessannoyingcrm.com/pricing)
+Less Annoying CRM | lessannoyingcrm.com | A pipeline each | Simple setup and pricing | [$105/month](https://www.lessannoyingcrm.com/pricing)
 ```
-
-All of these are for seven people sharing one account.
 
 ### 1. Attio
 
 - **Best for:** Owners who share customers between companies
-- **Pricing:** Free for three seats, then Plus is $40 a month with one seat and $35 for each extra one
-- **What I like:** A customer can belong to two businesses, and you can see it
+- **Pricing:** Free for three seats. Plus is $40 a month with one seat and $35 for each extra one, billed yearly
 
-With Attio, you can add a field for the business and tick as many as you need. So the bakery that buys your labels and your boxes is one customer, with one page and two ticks.
+Attio is a CRM you can shape around your own data. It creates contacts and companies from your email and calendar, and you decide which fields and lists sit on top.
 
-On Pro, you could go further and make a real table of your businesses, linked to customers and deals. Then you'd open "Bright Boxes" and see everything that belongs to it.
+For several businesses, add a "Business" field that accepts more than one answer. A bakery that buys both labels and boxes stays one customer, with one page and both companies ticked.
 
-It's also a great choice if you decide to split. Each company can have its own free account with up to three seats. If you've got three tiny businesses, you might not pay anything.
+Pro goes further with custom objects, which are record types you create yourself. You could build a table of your businesses and link it to customers and deals, then open the packaging company and see everything connected to it.
+
+Attio also works well if you split. Each company can have its own free account with up to three seats, so three very small businesses could run on it at no cost.
 
 Here are Attio's main features:
 
@@ -98,33 +93,35 @@ Here are Attio's main features:
 - **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
 - **Automatic enrichment:** company and contact details filled in, on every plan
 - **Workflows:** automations that run on monthly credits, on every plan
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
 - **MCP:** connect Claude or ChatGPT to your workspace, on every plan
 - **Call intelligence:** recording and notes for your calls, from Pro
 - **Custom objects:** from Pro
 
-Here are some things I like about Attio:
+**Pros**
 
-- It works for one shared account or several free ones
-- You can change the setup when you buy business number four
-- New contacts get added from your email
+- **One page for a shared customer:** A person can belong to two of your businesses without a duplicate record.
+- **Suits either setup:** You can share one paid account or give each company its own free one.
+- **Less data entry:** New contacts and companies are added from your email, which helps when several inboxes feed the CRM.
 
-Here are some cons:
+**Cons**
 
-- Making your own tables needs Pro, from $100 a month with one seat
-- On Free, your team only sees email subject lines
-- Your cousin will need you to explain it
+- **Linked business records need Pro:** Custom objects start there, from $100 a month with one seat.
+- **Limited email sharing on Free:** Your team can see subject lines but can't read the messages.
+- **Plus stops at 10 seats:** If your combined team grows past that, everyone moves to Pro.
 
-Overall, it's my first pick for most owners. Seven people pay $250 a month on Plus. Pro is $574, and that's where you can link your businesses in their own table and set access by team or person.
+Attio is a good first choice for owners whose companies share customers and who are happy to plan their own setup. Seven people pay $250 a month on Plus. Pro costs $574, and that's where you can link businesses in their own table and set access by team or person. If you'd rather start with a ready-made structure, Pipedrive or Less Annoying CRM will be quicker.
 
 ### 2. Pipedrive
 
 - **Best for:** Businesses with a clear set of sales steps
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** One board per business, and everyone gets it right away
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-You make a pipeline called Print, another called Packaging, and you're pretty much done. Each one has its own stages, so the print shop can have "proof approved" while packaging has "sample sent".
+Pipedrive is a sales CRM built around visual pipelines. Every deal is a card, and you drag it from stage to stage as the sale moves forward.
 
-If you want to hide a pipeline from someone, Pipedrive can do that properly. They won't see any trace of it. You'll need Premium, though, since that's where separate visibility groups start.
+That maps neatly onto several companies, because each one gets a pipeline with its own stages. The print shop can have a "proof approved" stage while the packaging company uses "sample sent".
+
+It can also hide one company's pipeline from another team entirely. This uses visibility groups, and extra groups start on Premium. On Lite and Growth, everyone is in the same default group.
 
 Here are Pipedrive's main features:
 
@@ -138,35 +135,36 @@ Here are Pipedrive's main features:
 - **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
 - **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- A new person can work out what's going on in minutes
-- You can completely hide one business's pipeline from another team
-- There's no limit on contacts, however many companies you add
+- **Separate stages for each business:** Each pipeline follows that company's own sales steps.
+- **Full privacy between teams:** On Premium, people outside a group can't see that a hidden pipeline exists.
+- **No contact limit:** You can bring in every company's list without paying more for storage.
 
-Here are some cons:
+**Cons**
 
-- On Lite and Growth, everyone's in the same group
-- A person can only be in one visibility group, which is awkward if they work for two of your companies
-- On Growth, each person can sync one email account, so two inboxes won't fit
+- **Privacy needs Premium:** Lower plans have a single visibility group for the whole account.
+- **One group per person:** Someone who works for two of your companies can't be placed in both groups.
+- **One inbox on Growth:** Each user syncs a single email account, so a person with two business addresses needs Premium, which allows three.
 
-Overall, it's a good choice if your businesses sell in a similar way. I couldn't read the prices, because the page blocks automated readers, so check those before you decide.
+Choose Pipedrive if your businesses sell in clear steps and you may need to keep teams apart. If the same people move between companies all day, the visibility groups will get in the way. Prices aren't given here because the pricing page couldn't be read, so check the current figures before you decide.
 
 ### 3. Omniscient
 
-- **Best for:** Owners who want to sell more to the customers they've got
+- **Best for:** B2B owners who want to sell more to the customers they already have
 - **Pricing:** Starts at $39 per seat a month, billed yearly. Pro is $139
-- **What I like:** You see everything a customer has said to any of your companies
 
-Let's say you're about to call a packaging client. You open his page in [Omniscient](/), and you see that he emailed the print shop on Tuesday and nobody's answered. That's going to be a much better call now.
+[Omniscient](/) is an agentic CRM for B2B teams. It covers the sale from finding leads to closing deals, and its AI agent, Otto, does much of the routine work.
 
-It can do this because every inbox you connect feeds the same customer page. And you can connect as many mailboxes as you like for sending, so each business writes from its own address. Use a field for the business, and give each one its own pipeline.
+For an owner with several companies, the main benefit is the shared history. Every inbox you connect feeds the same customer page. Before you call a packaging client, you might see that they emailed the print shop on Tuesday and are still waiting for a reply.
 
-On Pro, you can ask it things too. You could try "Which print customers have never bought packaging?" or ask which deals need you this week:
+You separate the companies with a field and a pipeline for each. You can also connect as many mailboxes as you need for sending, so each business writes from its own address. Extra mailboxes are $5 a month each.
+
+On Pro, you can ask questions across all of it, such as "Which print customers have never bought packaging?" You can also ask which deals need attention this week:
 
 ![Otto answering a question about deals across the pipeline](/assets/blog/product/otto-deals-this-week.webp "Three deals that close soon, and what each one is waiting on")
 
-The Chrome extension helps when you meet someone and can't remember which company they know you from. Open their LinkedIn profile, and their record shows up next to it:
+The Chrome extension is useful when you can't place someone. Open their LinkedIn profile, and their record appears beside it with your past emails and deals:
 
 ![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "Your history with someone, beside their profile")
 
@@ -190,19 +188,19 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- One page per customer, whichever company they wrote to
-- It can find new customers for each business
-- Duplicates get merged, and you'll have plenty when you join three lists
+- **One history per customer:** Emails to any of your connected business addresses are on the same page.
+- **New leads for each company:** You can describe a different buyer for each business and build a separate list.
+- **Duplicates are merged:** This saves cleanup when you combine customer lists from several companies.
 
-Here are some cons:
+**Cons**
 
-- Roles and field permissions are on Enterprise, so use separate accounts if partners shouldn't see everything
-- Asking questions needs Pro, which is $973 a month for seven
-- It's for selling to other businesses, so the food truck's lunch crowd doesn't belong in it
+- **Permissions are on Enterprise:** Roles and field permissions start there, so use separate accounts if partners shouldn't see everything.
+- **Questions need Pro:** Asking Otto about customers costs $973 a month for seven people, compared with $273 on Email.
+- **B2B only:** It's designed for selling to other businesses, so it won't suit a company that serves the public.
 
-Overall, it's a good fit if the same people run everything and your customers overlap. Seven people pay $273 a month on Email. If you mostly need a few simple boards, Less Annoying CRM costs a lot less.
+Omniscient fits owners whose companies sell to other businesses, share customers and are run by the same people. Seven people pay $273 a month on Email, billed yearly. If you mainly need a few simple boards, Less Annoying CRM costs far less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-for-multiple-businesses&start=crm
@@ -210,15 +208,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 4. Clarify
 
-- **Best for:** Lots of people and a small budget
+- **Best for:** Larger teams on a small budget
 - **Pricing:** Free, then $40 a month for the whole workspace, billed yearly
-- **What I like:** You don't pay per person
 
-Clarify charges for the work its AI does, and your team can be any size. So seven people cost the same as two.
+Clarify is an AI CRM that charges for the work its AI does, with no fee per person. Seven people cost the same as two.
 
-That changes the math on splitting. You could have a workspace for each company, and even on the paid plan that's $120 a month for three. If a business doesn't have many meetings, its free 1,000 credits a month may be enough.
+This changes the math on splitting. Each company can have its own workspace, and three of them on the paid plan come to $120 a month. A business with few meetings may be fine on the free plan, which includes 1,000 credits a month.
 
-It joins your calls, writes the summary, and updates the deal. That's nice when you've been on the phone for three companies in one day and can't remember which call was which.
+Clarify also records your calls, writes a summary and updates the deal. That's a real help if you speak to customers of several companies in one day, because each conversation is written up while you move on to the next.
 
 Here are Clarify's main features:
 
@@ -226,37 +223,37 @@ Here are Clarify's main features:
 - **Automatic capture:** from Gmail or Outlook, your calendar, Google Meet, and Zoom
 - **Call recorder:** on every plan, and recording doesn't use credits
 - **Meeting summaries:** 30 credits each
+- **Deal and meeting intelligence:** keeps your deals up to date from what was said
 - **Enrichment:** fills in contact details without using credits
 - **Email campaigns:** one at a time on Free
 - **LinkedIn integration:** from Starter
 - **Custom objects:** up to 2 on Starter
 - **Workflow automation:** from Growth
 
-Here are some things I like about Clarify:
+**Pros**
 
-- You can invite everyone without thinking about it
-- Recording calls doesn't use up credits
-- You can start all three businesses for free
+- **No cost per person:** You can invite part-time staff and partners without raising the bill.
+- **Affordable to split:** Every company can start in its own free workspace.
+- **Recording is free of credits:** Calls keep being recorded even when your balance reaches zero.
 
-Here are some cons:
+**Cons**
 
-- Workflow automation is on Growth, which starts at $1,000 a month
-- A busy month of meetings eats through credits, at 30 for each summary
-- Free only gives you one email campaign at a time
+- **Automation is expensive:** Workflow automation is on Growth, which starts at $1,000 a month.
+- **Busy months use up credits:** At 30 credits a summary, the free allowance covers about 33 meetings.
+- **One campaign on Free:** You can only run a single email campaign at a time in each free workspace.
 
-Overall, it's great value if you've got a bigger team or you want to keep the companies apart. Seven people in one workspace pay $40 a month.
+Clarify is the best value here for bigger teams and for owners who want their companies fully separate. Seven people in one workspace pay $40 a month. If you rely on automated workflows, look at monday CRM or Pipedrive, where they cost much less.
 
 ### 5. monday CRM
 
 - **Best for:** Businesses where the work starts after the sale
 - **Pricing:** Starts at $12 per seat a month, billed yearly, with at least three seats
-- **What I like:** Each company can have its own space with its own boards
 
-Print jobs, box orders, and catering all have something in common. Winning the deal is the easy part, and then you've got to make the thing.
+monday CRM combines sales pipelines with the project boards monday.com is known for. It suits companies that have to make or deliver something once the deal is won, such as print jobs, box orders or catered events.
 
-monday CRM is good at that. You can have a sales board and a production board for each company, in whatever colors you like.
+Each company can have a sales board and a production board, with columns you choose. A job then moves from first inquiry to delivery without being typed into a second system.
 
-There's a catch with the cheapest plan, though. Basic comes with one workspace, and Standard comes with three. So if you'd like each business in its own workspace, look at Standard.
+Check the workspace limits before you pick a plan. Basic comes with one workspace, and Standard comes with three. If you'd like each business in its own workspace, Standard is the plan to price.
 
 Here are monday CRM's main features:
 
@@ -269,29 +266,30 @@ Here are monday CRM's main features:
 - **AI credits:** 6,000 one-time credits to try the AI features
 - **24/7 support:** on every plan
 
-Here are some things I like about monday CRM:
+**Pros**
 
-- Three workspaces on Standard, so one for each company in our example
-- People who only need to look don't cost anything
-- You can follow a job from the first call to the delivery
+- **Three workspaces on Standard:** That's one for each company in the example, on a mid-priced plan.
+- **Free read-only access:** Accountants, partners and production staff can look things up without a paid seat.
+- **Sales and delivery together:** You can follow one job from the first call to the finished order.
 
-Here are some cons:
+**Cons**
 
-- Seats come in packs, so seven people have to buy 10
-- Basic only holds 1,000 contacts and deals
-- If you go for separate accounts, each one needs at least three seats
+- **Seats are sold in packs:** Seven people have to buy 10 seats.
+- **Small limit on Basic:** It holds 1,000 contacts and deals combined, which several companies can fill quickly.
+- **Splitting has a minimum:** Each separate account needs at least three seats, even if one person uses it.
 
-Overall, pick this if you want sales and projects in one place. A pack of 10 is $170 a month on Standard, or $120 on Basic if one workspace is enough.
+Choose monday CRM if you want sales and project work in one place. A pack of 10 seats is $170 a month on Standard, or $120 on Basic if one workspace is enough. Owners who only need a contact list and a pipeline can get that for less from Less Annoying CRM.
 
 ### 6. Capsule
 
 - **Best for:** Two to five small companies with simple sales
-- **Pricing:** Free for two users, then Starter is $18 per user a month and Growth is $36, billed yearly
-- **What I like:** Five pipelines and five project boards on one plan
+- **Pricing:** Free for two users. Starter is $18 per user a month and Growth is $36, billed yearly
 
-Capsule is neat, and it doesn't try to do everything. On Growth you get five sales pipelines, so three businesses fit and there's room for the idea you had in the shower this morning.
+Capsule is a straightforward CRM for small companies. It covers contacts, sales pipelines and the project work that follows a sale, without a long setup.
 
-You also get five project boards for the work that comes after, and you can choose what each person is allowed to see and edit.
+On Growth, you get five sales pipelines, enough for three businesses with two to spare. You also get five project boards for delivering the work, and roles that decide what each person can see and edit.
+
+Its accounting connections are helpful here too. If your companies keep their books in Xero or QuickBooks, Capsule can connect to either.
 
 Here are Capsule's main features:
 
@@ -306,29 +304,30 @@ Here are Capsule's main features:
 - **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
 - **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
 
-Here are some things I like about Capsule:
+**Pros**
 
-- It's calm and easy to learn
-- Growth includes roles and permissions
-- It connects to Xero and QuickBooks
+- **Permissions on a mid-priced plan:** Growth includes roles, which cost more or need a top plan in several other tools here.
+- **Covers sales and delivery:** Five pipelines and five project boards come on the same plan.
+- **Accounting connections:** Xero and QuickBooks both link to your customer records.
 
-Here are some cons:
+**Cons**
 
-- You'll want Growth, because the page lists five pipelines there and doesn't say how many Starter has
-- Your sixth business won't fit without moving up a plan
-- Email sync also starts on Growth
+- **Starter's pipeline limit isn't clear:** The pricing page lists five on Growth and gives no number for Starter, so ask before you buy it.
+- **A limit of five businesses:** A sixth pipeline means moving up a plan from Growth.
+- **Email sync costs more:** It starts on Growth, at twice the price of Starter.
 
-Overall, it's a solid middle option for an owner who likes things tidy. Seven people pay $252 a month on Growth.
+Capsule is a sensible middle option for an owner with a handful of small companies and a need for basic privacy. Seven people pay $252 a month on Growth. If you expect to keep adding businesses, Attio or Less Annoying CRM leaves you more room.
 
 ### 7. HubSpot
 
 - **Best for:** Businesses that each have a website bringing in leads
 - **Pricing:** Free for two users, then Starter from $20 per seat a month
-- **What I like:** Every form on every site can end up in the same place
 
-If people find you through Google, HubSpot is handy. Someone fills in the quote form on your packaging site, and they're in your CRM a second later. You can add chat to the website as well.
+HubSpot puts sales, marketing and support on one customer database. Its strength for this use is lead capture, because forms and live chat on your websites send people straight into the CRM.
 
-Before you pay, ask HubSpot how your plan handles several brands with different logos and web addresses. I couldn't find a page that explains it, and you really don't want the food truck's logo on a packaging quote.
+If a visitor fills in the quote form on your packaging site, you'll have their record and can follow up from there. The free tools also include email tracking, templates and booking links.
+
+There's one question to ask before you pay. HubSpot's product and pricing pages don't explain how each plan handles several brands with different logos and web addresses. Get an answer in writing, so quotes from one company don't go out with another's branding.
 
 Here are HubSpot's main features:
 
@@ -342,29 +341,30 @@ Here are HubSpot's main features:
 - **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Leads from your websites save themselves
-- You get a notification when someone opens your email
-- It connects to more than 2,000 apps
+- **Website leads save themselves:** Form fills and chats become contacts with no copying.
+- **Sales and marketing share data:** Both teams work from one record of each customer.
+- **Large app marketplace:** It connects to more than 2,000 apps, which helps if your companies use different tools.
 
-Here are some cons:
+**Cons**
 
-- Automatic follow-ups need Professional, from $100 a seat plus $1,500 for onboarding
-- Free stops at two users
-- You'll need to ask how brands work before you commit
+- **Follow-ups need Professional:** Automated sequences start from $100 a seat, plus $1,500 for onboarding.
+- **Two users on Free:** A team of seven needs a paid plan from the start.
+- **Unclear support for several brands:** You'll need to ask sales what your plan allows.
 
-Overall, it's worth it if websites bring you most of your customers. Seven people pay $140 a month on Starter.
+HubSpot is worth it if websites bring in most of your customers and you want marketing tools as well. Seven people pay $140 a month on Starter. If your customers mostly come from referrals or repeat orders, you'd be paying for tools you may not use.
 
 ### 8. Less Annoying CRM
 
-- **Best for:** Owners who don't want to think about software
+- **Best for:** Owners who want simple software with one price
 - **Pricing:** $15 per user a month, plus tax
-- **What I like:** There's only one plan, so there's nothing to compare
 
-You've already got three of everything. Three bank accounts, three sets of keys, three people asking about holidays. It's nice when one thing is easy.
+Less Annoying CRM is a basic CRM for small businesses. It has one plan, and every feature is included, so you don't have to work out which tier covers several companies.
 
-You can make as many pipelines as you like, so each business gets its own. Every morning, you get an email with who you need to call back. And if you get stuck, a person helps you by phone or email, for free.
+You can create as many pipelines as you like and give each business its own. Notes, meetings and emails are saved on the contact's page. Each morning, you get an email listing who you need to follow up with.
+
+Support is a strong point. Help by phone and email is free, including during the 30-day trial.
 
 Here are Less Annoying CRM's main features:
 
@@ -377,71 +377,71 @@ Here are Less Annoying CRM's main features:
 - **Team sharing:** share your notes and choose who sees what
 - **Free phone and email support:** for everyone, even during the trial
 
-Here are some things I like about Less Annoying CRM:
+**Pros**
 
-- No limit on pipelines
-- You choose who on your team sees what
-- Support is free, even while you're trying it out
+- **Unlimited pipelines at one price:** Adding a fourth business doesn't change the bill.
+- **Permissions are included:** You choose who sees what without buying a higher plan.
+- **Free help from people:** You can phone or email while you set up each company.
 
-Here are some cons:
+**Cons**
 
-- Its pages don't mention a way to find new customers
-- Its page suggests staying under 50,000 contacts and companies
-- There isn't a bigger plan to grow into
+- **No lead finding listed:** Its pages don't mention a way to find new customers, so you'd need another tool for that.
+- **Recommended size limit:** The company suggests staying under 50,000 contacts and companies in total.
+- **No larger plan:** If you outgrow it, you'll have to move to a different CRM.
 
-Overall, it's the one I'd give to a friend with a print shop, a packaging company, and no patience left. Seven people pay $105 a month plus tax.
+Less Annoying CRM is the easiest pick for owners who need contacts, pipelines and reminders in one place. Seven people pay $105 a month plus tax. Teams that want AI call notes or automated outreach should choose another tool from this list.
 
 ## How do you find customers who could buy from two of your companies?
 
-Those 60 shared customers are worth a lot, and most owners couldn't name ten of them. You can find yours in about an hour:
+Customers you already share are a good guide to who else might buy from both. You can find them with a spreadsheet:
 
 ```steps
-1. Export your customers: One file for each business, with a column for the email's domain (the part after the @).
-2. Put them in one sheet: Sort by domain, and the doubles will sit next to each other.
-3. Mark the doubles: "Print and packaging", "Packaging and catering".
-4. Look at everyone else: Who buys labels from you and also ships boxes?
-5. Call five of them: You already know each other, so it's an easy chat.
+1. Export your customers: Make one file for each business, with a column for the email's domain (the part after the @).
+2. Put them in one sheet: Sort by domain, so people from the same company sit next to each other.
+3. Mark the overlaps: Label them "Print and packaging" or "Packaging and catering".
+4. Look at everyone else: Find customers who resemble the overlaps, such as label buyers who also ship boxes.
+5. Contact five of them: They already know you, so a short personal message is enough.
 ```
 
-Here's an email you could send to one of them:
+Here's an email you could adapt:
 
-> Hi Leona, you've been printing your labels with us since 2022. I also own a small packaging company, which I should have mentioned two years ago. Would you like me to quote the boxes too? If you're happy where you are, no problem at all.
+> Hi Leona, you've been printing your labels with us since 2022. I also own a packaging company that makes boxes for food businesses like yours. Would you like a quote for your next order? If you're happy with your current supplier, that's no problem at all.
 
-One thing to check first is whether you're allowed to. Someone who gave their details to one of your companies hasn't always agreed to hear from another, and the rules depend on where you are.
+Before you send it, check that you're allowed to. Someone who gave their details to one of your companies hasn't always agreed to hear from another, and the rules depend on where you are.
 
 ## How do you stop mixing up your businesses?
 
-Most mix-ups happen in the last second before you press send. These help:
+Most mix-ups happen when you're moving quickly between companies. A few habits help:
 
-- **Give each business its own signature color.** You'll spot the wrong one before you've read a word.
-- **Keep one email address per business.** Connect them all to your CRM, and don't forward one into another.
-- **Split your day.** Try print in the morning and packaging after lunch. Your brain will thank you.
-- **Look at one board at a time.** Save a view for each business, so you're never looking at a mix of everything.
+- **Give each business its own signature color.** You'll notice the wrong one before you press send.
+- **Keep one email address per business.** Connect each one to your CRM directly. Forwarding one inbox into another makes it hard to tell which company a customer wrote to.
+- **Group your work by company.** Doing print in the morning and packaging after lunch means less switching.
+- **Look at one board at a time.** Save a view for each business, so you only see the deals that belong to it.
 
-A board like this gets confusing fast with three companies on it, so filter it down to one:
+A board like this one is hard to read with three companies on it, so filter it down to one:
 
 ![Deals on a board in Omniscient, moving through stages](/assets/blog/product/pipeline-board.webp "Deals on a board, from lead to proposal")
 
 ## What if you run a startup studio?
 
-A startup studio builds one new company after another, so the same advice works with one small addition. Give each idea a pipeline and a date.
+A startup studio builds one new company after another, so the same advice applies with one addition. Give each idea a pipeline and a review date.
 
-If the idea's still alive on that date, move it to its own account before an investor asks to see the numbers. If it isn't, keep the contacts. You'll be glad you've got them for the next one.
+If the idea is still active on that date, move it to its own account before investors ask for its numbers. If it isn't, close the pipeline and keep the contacts, since some may suit the next company.
 
 ## Which CRM is best for your businesses?
 
 - **Your companies share customers:** Attio
 - **You need to hide one company's deals from another team:** Pipedrive on Premium
-- **You want everything a customer has said in one place:** Omniscient
-- **You've got a big team and a small budget:** Clarify
+- **You sell to businesses and want each customer's full history in one place:** Omniscient
+- **You have a big team and a small budget:** Clarify
 - **You need to manage the work after the sale:** monday CRM
-- **You run a few small companies and like things tidy:** Capsule
+- **You run a few small companies and need basic permissions:** Capsule
 - **Each business has a website that brings in leads:** HubSpot
-- **You want it to be easy:** Less Annoying CRM
+- **You want one simple plan:** Less Annoying CRM
 
-And if you've got a partner in one of them, or you might sell it one day, give that one its own account today. Attio, Clarify, and Capsule all have free plans, so it won't cost you much to do it right.
+If you have a partner in one business, or you might sell it one day, give that one its own account from the start. Attio, Clarify and Capsule all have free plans, so a separate account doesn't have to add to your costs.
 
-After that, you only have to remember which name to say when the phone rings.
+Then pick one business, set up its pipeline this week, and add the others once it's working well. It gets easier with each one. Good luck!
 
 You might also like these:
 
@@ -450,13 +450,13 @@ You might also like these:
 - [Best CRMs for founders](/blog/best-crm-for-founders/)
 
 ```faq
-Q: Can I use one CRM for multiple businesses?
+Q: Can you use one CRM for multiple businesses?
 A: Yes. Make a pipeline for each business and add a field that says which one a customer belongs to. If you have different partners, or you might sell one, use separate accounts.
 Q: What is the best CRM for two small companies?
-A: Attio or Capsule if you want one shared account. If you'd like two separate ones for little money, Attio is free for up to three seats in each.
-Q: How do I keep teams from seeing each other's customers?
+A: Attio or Capsule if you want one shared account. If you'd like two separate ones at a low cost, Attio is free for up to three seats in each.
+Q: How do you keep teams from seeing each other's customers?
 A: You need permissions. In Pipedrive, separate visibility groups start on the Premium plan, and Attio lets you set access by team or person from Pro. You can also use separate accounts.
-Q: Can I share customers between my companies?
+Q: Can you share customers between your companies?
 A: Your CRM can do it, but check the law first. A customer who gave their details to one company may not have agreed to hear from another.
 ```
 

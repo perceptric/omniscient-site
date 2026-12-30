@@ -2,7 +2,7 @@
 title: "9 Best CRMs for Notion Users (2027)"
 slug: best-crm-for-notion
 target_keyword: "crm for notion"
-meta_description: "9 CRMs for teams that run on Notion. See which ones add pages and rows by themselves, when a Notion database is enough and how to move out without tears."
+meta_description: "9 CRMs for teams that run on Notion. See how each one connects, which can add pages and rows for you, what it costs, and when a Notion database is enough."
 type: best-of
 topic: crm
 updated: 2026-12-30
@@ -11,40 +11,34 @@ summary: "The 9 best CRMs for Notion users, how each one connects, what you'll p
 
 # 9 Best CRMs for Notion Users (2027)
 
-You know you've gone deep with Notion when your CRM has a cover photo.
+Many teams start with a customer database in Notion. It's flexible, it sits next to your other work, and you can shape it exactly how you like.
 
-It starts out innocent. You make a database for your customers, with a column for the stage. Then you add emoji. Then a formula that counts the days since you last spoke to someone. Before long you've written a page called "How to use the CRM", and there's a video in it.
+The limit is that Notion only knows what someone types in. If your formula says you last spoke to a customer 143 days ago and you met them yesterday, the database is wrong until a person updates it. A CRM connected to your email and calendar can keep that record for you.
 
-And it looks great! There's just one thing. The formula says you haven't talked to your biggest customer in 143 days, and you had lunch with her yesterday.
-
-Notion only knows what you type into it, and nobody types after lunch. A CRM can fill in that part by itself, because it's connected to your email and calendar.
-
-So in this post, I'll go over the 9 best CRMs for people who like Notion. You'll see how each one connects to it, what I'd leave in Notion, and what it costs. I'll also tell you when you shouldn't switch at all.
-
-One of the nine is Omniscient, and that's the one we make. I've put it third, and there's a list of cons like everybody else gets.
+This guide will help you decide whether to move, and where to. You'll find the 9 best CRMs for people who like Notion, how each one connects to it, what to leave in Notion, and what you'd pay.
 
 ## Do you need to leave your Notion CRM?
 
-Maybe not! I'd stay in Notion if this sounds like you:
+You may not need to. Notion is still a good choice if:
 
-- You've got fewer than 50 or so customers and leads that matter
+- You have fewer than about 50 customers and leads that matter
 - One person does the selling, and it's the same person who built the database
-- You're good at writing things down right after a call
+- You reliably write notes right after each call
 
-If that's you, save your money. Put ten minutes in your calendar every Friday to update the last contact dates, and come back when it starts to hurt.
+In that case, a weekly routine is enough. Set aside ten minutes every Friday to update the last contact dates, and look at this again when that starts to take longer.
 
-It usually starts to hurt when a second person joins. They don't know that the purple tag means "talk to Finance first", and they're a bit scared to touch the formula.
+The need for a CRM usually shows up when a second person joins. They have to learn what each tag and formula means, and both of you have to log every conversation for the other to see.
 
 ## What to look for in a CRM for Notion
 
-Here's what matters if you're coming from Notion:
+These four points matter most if you're coming from Notion:
 
-- **It fills itself in:** Emails and meetings should land on the right person without anyone typing. That's the whole reason you're moving.
-- **You can shape it:** You're used to adding a column whenever you feel like it. Some CRMs make that easy, and some put it on a bigger plan.
-- **How it connects to Notion:** A few have their own Notion app. Others go through Zapier, which passes information from one app to another when something happens.
-- **An easy import:** Notion exports a database as a CSV file, which is a plain table that any CRM on this list should be able to read.
+- **Automatic capture:** Emails and meetings should be added to the right person without typing, since that's the main thing you gain by moving.
+- **Room to customize:** You're used to adding a column whenever you need one. Some CRMs include that on every plan, and others charge more for it.
+- **How it connects to Notion:** A few have their own Notion app. Others use Zapier, a service that passes information from one app to another when something happens.
+- **A simple import:** Notion exports a database as a CSV file, a plain table that the CRMs on this list should be able to read.
 
-You're probably keeping Notion for everything else, by the way. You should. It's still a lovely place for project pages and meeting notes.
+You can keep using Notion for everything else. It's still an excellent place for project pages, plans and internal guides.
 
 ## 9 best CRMs for Notion in 2027
 
@@ -54,7 +48,7 @@ Here are the best CRMs for Notion users:
 Tool | Domain | Link to Notion | Keep in Notion | Starting price
 Attio | attio.com | Attio's own app | Projects and the wiki | [$0 for 3 seats](https://attio.com/pricing)
 Clarify | clarify.ai | Clarify's own | Plans and research | [$0 with 1,000 credits](https://www.clarify.ai/pricing)
-Omniscient | tryomniscient.com | On our app list, plus MCP | Projects and documents | [$39/seat/month](/pricing/)
+Omniscient | tryomniscient.com | On its app list, plus MCP | Projects and documents | [$39/seat/month](/pricing/)
 folk | folk.app | Zapier, from Premium | Projects and the wiki | [$24/user/month](https://www.folk.app/pricing)
 HubSpot | hubspot.com | Zapier | Content plans | [$0 for 2 users](https://www.hubspot.com/products/sales)
 Nutshell | nutshell.com | Zapier, set up for you | Documents | [$13/user/month](https://www.nutshell.com/pricing)
@@ -65,17 +59,14 @@ Twenty | twenty.com | Zapier or its API | Up to you | [$0 if you host it](https:
 
 ### 1. Attio
 
-- **Best for:** People who enjoyed building the Notion CRM
-- **Pricing:** Free for three seats, then Plus is $40 a month with one seat
-- **What I like:** It can create a Notion page when you win a deal
+- **Best for:** Teams that liked building their CRM in Notion
+- **Pricing:** Free for three seats, then Plus is $40 a month with one seat, billed yearly
 
-If you like Notion, you'll probably like Attio. It's got clean tables, you can add your own fields, and rearranging things is half the fun. The difference is that it reads your email and calendar, so the last contact date is right even if you forget it exists.
+Attio is the closest match to a Notion database on this list. You work in clean tables, add your own fields and arrange views as you like. Unlike Notion, it reads your email and calendar, so contacts are created and last contact dates stay current by themselves.
 
-It also has a proper Notion app. Let's say your team of six designs training programs for hospitals. When a hospital signs, Attio can create the project page in Notion, with the name already filled in. It can add a row to a database too, or add text to a page you already have.
+It also has its own Notion app, which runs from Attio's workflows. Each workflow is a rule for what should happen after an event. Say your team of six designs training programs for hospitals. When a hospital signs, Attio can create the project page in Notion with the name filled in. It can also add a row to a database or add text to a page you already have.
 
-So sales happens in Attio, the project happens in Notion, and nobody has to copy the hospital's address from one to the other.
-
-You set this up in Attio's workflows, which are little "when this happens, do that" recipes.
+That lets sales stay in Attio while the project team works in Notion, and nobody has to copy details between them.
 
 Here are Attio's main features:
 
@@ -87,31 +78,28 @@ Here are Attio's main features:
 - **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
 - **MCP:** connect Claude or ChatGPT to your workspace, on every plan
 
-Here are some things I like about Attio:
+**Pros**
 
-- Pages and rows in Notion get created for you
-- It's flexible in the way Notion people like
-- Three people can use it for free
+- **Creates Notion pages and rows for you:** A won deal can start the project page without anyone copying details.
+- **Familiar to Notion users:** Tables, fields and views can be changed to suit how you work.
+- **Free for three people:** A small team can move over and test it before paying.
 
-Here are some cons:
+**Cons**
 
-- Custom objects need Pro, at $100 a month with one seat
-- On Free, your teammates only see the subject lines of your emails
-- It's easy to spend a whole afternoon tidying your views (you know who you are)
+- **Custom objects need Pro:** It costs $100 a month with one seat, so linked databases beyond people and companies will raise your bill.
+- **Limited email sharing on Free:** Teammates see subject lines but can't read the emails.
+- **Setup can take time:** With so many options, it helps to agree on a few views first and add more later.
 
-Overall, this is the first one I'd try. It's the closest thing to your Notion CRM, minus the typing.
+Attio is the first one to try if you want to keep the flexibility of Notion and stop entering data by hand. Three people can start for free. If you'd prefer a CRM with the structure already decided, look at Nutshell or Pipedrive.
 
 ### 2. Clarify
 
 - **Best for:** Teams with a lot of useful documents in Notion
-- **Pricing:** Free, or Starter at $40 a month for the whole team
-- **What I like:** It can read your Notion pages while you work on a deal
+- **Pricing:** Free, or Starter at $40 a month for the whole team, billed yearly
 
-You know that 20-page plan you wrote for the hospital group? The one everybody praised and nobody has opened since?
+Clarify is an AI CRM that captures your emails and meetings and keeps deals up to date from what was said. Its Notion connection works with the text of your pages, which sets it apart from links that only copy names and numbers.
 
-Clarify can use it. You can link an account plan in Notion to the customer's record, and its AI assistant can search your pages and bring in the parts that matter for a deal. It can also update the page when something changes in your pipeline.
-
-That's different from most connections, which only move names and numbers around.
+You can attach an account plan in Notion to the customer's record. Clarify's AI assistant then searches your pages, brings the relevant parts into a deal, and can update the page when something in your pipeline changes. If you've written a 20-page plan for a customer, this makes it useful during the sale.
 
 Here are Clarify's main features:
 
@@ -124,40 +112,45 @@ Here are Clarify's main features:
 - **Custom objects:** up to 2 on Starter
 - **Workflow automation:** from Growth
 
-Here are some things I like about Clarify:
+**Pros**
 
-- Your documents show up next to the deal
-- Everyone on the team gets a seat, even on Free
-- Recording your calls doesn't use credits
+- **Uses what you've already written:** Plans and research in Notion are available while you work on the deal.
+- **Seats are unlimited:** Everyone on the team can have a login, including on Free.
+- **Recording is free of credits:** Your calls are captured even when you've used up your allowance.
 
-Here are some cons:
+**Cons**
 
-- The rest of the AI does use credits, and Free gives you 1,000 a month
-- You get 2 custom objects on Starter, so there's less to build with
-- Workflow automation starts on Growth, from $1,000 a month
+- **Other AI work uses credits:** Free includes 1,000 a month, and each meeting summary takes 30.
+- **Less room to build:** Starter allows 2 custom objects, which may be too few to copy a detailed Notion setup.
+- **Workflows are expensive:** They start on Growth, from $1,000 a month.
 
-Overall, go with Clarify if your best thinking is already in Notion and you want it to help you sell. If you mostly want tables, go with Attio.
+Clarify is a good choice if your account plans and research live in Notion and you want them to help you sell. If you mainly want flexible tables, Attio is the better fit.
 
 ### 3. Omniscient
 
-- **Best for:** Teams that are tired of keeping the database up to date
+- **Best for:** B2B teams that want records kept up to date for them and also need new customers
 - **Pricing:** Email is $39 per seat a month and Pro is $139, billed yearly
-- **What I like:** You can ask it questions, and it shows you where the answer came from
 
-With [Omniscient](/), you connect Gmail or Outlook, and up to a year of your emails and meetings gets sorted onto the right people and companies. So the "last contact" column is filled in on day one, and you never have to look at that formula again.
+[Omniscient](/) is an agentic CRM for the whole sales motion, from finding leads to closing deals. When you connect Gmail or Outlook, up to a year of past emails and meetings is sorted onto the right people and companies. Owner and last contact are filled in from the start, with no formula to maintain:
 
 ![A list of companies in Omniscient with owner and last contact filled in](/assets/blog/product/companies-list.webp "Owner and last contact, with no formula")
 
-On Pro, it writes your call notes as well. Then you can ask Otto, our AI agent, "What did the hospital say about night shifts?" and get an answer with the email or the call behind it.
+On Pro, it writes your call notes too. You can ask Otto, its AI agent, "What did the hospital say about night shifts?" and get an answer with the email or call behind it.
 
-Notion is one of the roughly 100 apps on our list. You can also connect both Omniscient and Notion to Claude or ChatGPT through MCP, a standard way for AI apps to use your other tools. Then you can ask one question about a customer and their project page together.
+Notion is on its list of about 100 apps. You can also connect both Omniscient and Notion to Claude or ChatGPT through MCP, a standard way for AI apps to use your other tools. That lets you ask one question that draws on a customer's record and their project page together.
 
-And when you're looking at someone on LinkedIn, the Chrome extension lets you write a note on their record right there:
+With the Chrome extension, you can add a note to someone's record while you're looking at their LinkedIn profile:
 
 ![Notes about a person in the Omniscient side panel](/assets/blog/product/extension-notes.webp "Write a note without leaving the page you're on")
 
 Here are Omniscient's main features:
 
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
+- **Custom objects and fields:** track whatever your business needs, on every plan
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
+- **Pipeline board:** drag deals from the first call to won, on every plan
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
 - **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
 - **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
@@ -165,30 +158,24 @@ Here are Omniscient's main features:
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
 - **Sorted replies:** interested, not interested, and out of office, on every plan
 - **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
-- **Pipeline board:** drag deals from the first call to won, on every plan
-- **Custom objects and fields:** track whatever your business needs, on every plan
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- Your history fills in by itself
-- Custom objects and fields are on every plan
-- It finds new customers too, which your Notion database never did
+- **History from day one:** Up to a year of email and meetings is added when you connect your inbox.
+- **Customization on every plan:** Custom objects and fields don't need an upgrade, as they do on Attio and folk.
+- **Finds new customers as well:** Lead lists and outreach are included from the Email plan.
 
-Here are some cons:
+**Cons**
 
-- Call notes and asking questions need Pro, at $139 a seat
-- There's no free plan after the 14-day trial
-- If a page should appear in Notion every time you win a deal, Attio describes that in a lot more detail than we do
+- **AI notes and answers cost more:** Both need Pro, at $139 a seat.
+- **No free plan:** After the 14-day trial, you'll need a paid seat.
+- **Less detail on the Notion link:** If you want a page created in Notion for each won deal, Attio documents that far more clearly.
 
-Overall, pick this one if the typing is what you're trying to get away from, and you also need to find new customers. If you just want a prettier database for free, you'll be happier with Attio.
+Omniscient is worth a trial if manual updates are the reason you're leaving Notion and you also need new leads. A team of six pays $234 a month on Email or $834 on Pro. For a more flexible database at no cost, start with Attio.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-notion&start=crm
@@ -196,15 +183,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 4. folk
 
-- **Best for:** Small teams that work with people more than deals
-- **Pricing:** Standard is $24 per user a month billed yearly, Premium is $48
-- **What I like:** Groups work a lot like tags
+- **Best for:** Small teams that manage relationships more than deals
+- **Pricing:** Standard is $24 per user a month billed yearly, and Premium is $48
 
-folk is light and friendly. You put your contacts in groups, like "Hospitals", "Speakers", and "People to invite in June", and look at each one as a table or a board.
+folk is a light, friendly CRM built around contacts. You organize people into groups, such as "Hospitals", "Speakers" or "Event guests", and view each one as a table or a board. If you use tags in Notion, groups will feel natural.
 
-It syncs your email, calendar, and WhatsApp, and it can tell you when a conversation has gone quiet. You even get a suggested reply.
+It syncs your email, calendar and WhatsApp. Its Follow-up Assistant shows when a conversation has gone quiet and drafts a reply for you.
 
-The Notion part goes through Zapier. For example, a new company in folk can become a new row in Notion. But folk's Zapier connection starts on Premium, so count on $48 for that.
+The Notion connection runs through Zapier. For example, a new company in folk can become a new row in a Notion database. folk includes Zapier from Premium, so plan on $48 per user if you need that link.
 
 Here are folk's main features:
 
@@ -217,31 +203,30 @@ Here are folk's main features:
 - **Dashboards:** from Premium
 - **API, Zapier, and Make:** from Premium
 
-Here are some things I like about folk:
+**Pros**
 
-- It takes very little time to learn
-- No limit on contacts
-- The extension saves people from LinkedIn, Gmail, and any website
+- **Quick to learn:** Groups and simple views mean most people can start without training.
+- **Easy contact capture:** folkX saves people from LinkedIn, Gmail and any website.
+- **WhatsApp included:** Those conversations sync from the first plan.
 
-Here are some cons:
+**Cons**
 
-- Zapier and deals both start on Premium
-- Standard shows the last 30 interactions for each person
-- There's no free plan
+- **The Notion link costs double:** Zapier and deals both start on Premium.
+- **Short history on Standard:** You see the last 30 interactions for each person.
+- **No free plan:** You get a 14-day trial, then pay per user.
 
-Overall, it's a nice fit if you want something simpler than what you have now. If you've got six linked databases and you're proud of them, you'll miss them here.
+folk suits you if you'd like something simpler than your current setup. Six people pay $288 a month on Premium. If your Notion CRM relies on several linked databases, Attio or Twenty will carry that structure over better.
 
 ### 5. HubSpot
 
-- **Best for:** Teams that also need forms, newsletters, and a website
+- **Best for:** Teams that also need forms, newsletters and website chat
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** There are ready-made Zapier templates for Notion
 
-Notion can hold your list of leads. But it won't send them a newsletter, chat with them on your website, or tell you who opened your email. HubSpot does all of that.
+HubSpot covers the marketing work that Notion doesn't do. You can collect leads with a form, chat with visitors on your website, send emails and see who opened them, all tied to the same contact record.
 
-To connect the two, Zapier has templates you can start from. A form on your website can add a row to a Notion database, or a deal that moves to a new stage can show up there. So your content team can keep working in Notion and still see what's going on.
+Zapier has ready-made templates that link HubSpot to Notion. A form submission can add a row to a Notion database, and so can a deal that moves to a new stage. Your content team can keep planning in Notion and still see what's happening in sales.
 
-You'll have less freedom, though. HubSpot has its own idea of what a contact is and where things go.
+Expect less freedom than you're used to. HubSpot has a set structure for contacts, companies and deals, and you'll fit your process to it.
 
 Here are HubSpot's main features:
 
@@ -253,31 +238,30 @@ Here are HubSpot's main features:
 - **Reporting dashboard:** one place for your sales, marketing, and support numbers
 - **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Sales and marketing are in one place
-- You can start with a template instead of a blank page
-- It's free for two people
+- **Sales and marketing together:** Both teams work from the same contact.
+- **Templates for Notion:** You can start from an existing Zapier setup and adjust it.
+- **Free for two people:** The free plan is enough to see whether the structure suits you.
 
-Here are some cons:
+**Cons**
 
-- You'll need Zapier for Notion
-- The jump to Professional is big, at $100 a seat plus $1,500 for onboarding
-- There's a lot in the menu that you may never open
+- **No direct Notion link here:** The connection depends on Zapier, which you'll need to set up and maintain.
+- **Professional is a big jump:** It's $100 a seat, plus $1,500 once for onboarding.
+- **More than a small team may need:** You could end up with many menus and features you don't use.
 
-Overall, get it if marketing is the reason you've outgrown Notion. For a team of six who sell through people they know, it's more than you need.
+HubSpot is a good choice when marketing is the reason you've outgrown Notion. Six people on Starter pay from $120 a month. If you sell mainly through people you know, folk or Attio will be simpler.
 
 ### 6. Nutshell
 
-- **Best for:** People who want someone else to set it up
+- **Best for:** Teams that want someone else to handle the setup
 - **Pricing:** Starts at $13 per user a month, billed yearly
-- **What I like:** Their team can build the Notion connection for you
 
-This one surprised me. Nutshell's Notion connection runs on Zapier, but you can ask their team to build it and look after it. They cover the Zapier fees too, and it's on every plan.
+Nutshell is a sales CRM with an unusual amount of hands-on help. Its Notion connection runs on Zapier, but you can ask Nutshell's team to build and maintain it. They also cover the Zapier fees, and this is available on every plan.
 
-You can sync leads, companies, and contacts in both directions. So a new row in Notion can become a lead in Nutshell.
+Leads, companies and contacts can sync in both directions. A new row in Notion can become a lead in Nutshell, for instance.
 
-They'll also move your data over and help you get started for free. If the thought of matching columns makes you want to lie down, that's worth a lot.
+The team will also move your existing data and help you get started for free. That's valuable if nobody has time to match columns and check an import.
 
 Here are Nutshell's main features:
 
@@ -290,30 +274,29 @@ Here are Nutshell's main features:
 - **Sales automation:** from Pro
 - **Meeting scheduler:** from Pro
 
-Here are some things I like about Nutshell:
+**Pros**
 
-- The Notion connection can be done for you
-- Free help with moving
-- Contacts are unlimited on every plan
+- **The Notion link is built for you:** Setup, upkeep and Zapier fees are covered.
+- **Two-way sync:** Changes can flow from Notion to Nutshell as well as back.
+- **Free migration:** You won't have to prepare and check the move alone.
 
-Here are some cons:
+**Cons**
 
-- Foundation only holds 100 open leads
-- Sales automation needs Pro, at $42
+- **Foundation is small:** It holds 100 open leads, so a busy team will need Growth at $25.
+- **Automation costs more:** Sales automation starts on Pro, at $42.
 
-Overall, it's the best choice here if you're not the tinkering type, and somebody else on your team built the Notion CRM before they left.
+Nutshell is the easiest move on this list if nobody on your team wants to manage the technical side. Six people pay $150 a month on Growth. If you enjoy designing your own system, you'll have more freedom in Attio.
 
 ### 7. Pipedrive
 
-- **Best for:** Sales teams that want fewer choices
+- **Best for:** Sales teams that want a ready-made process
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** The board works on day one
 
-Pipedrive is pretty much the opposite of Notion. It already knows what a pipeline looks like, and it'd like you to use it.
+Pipedrive takes the opposite approach to Notion. The pipeline is already designed, and your main job is to move deals across the board. After maintaining your own system, that can be a relief, because there's little to configure or explain to a new teammate.
 
-After two years of building your own system, that can feel like a vacation. You drag deals from left to right, and they turn red when they've been sitting too long. Nobody needs to write a how-to page.
+You can set deals to turn red when they've stayed in one stage too long, which does the work of a "days since last contact" formula.
 
-Zapier has templates for Notion here as well. You can add a row when a deal is created, or start a deal from a new item in Notion.
+Zapier offers Notion templates here too. You can add a row when a deal is created, or start a deal from a new item in Notion.
 
 Here are Pipedrive's main features:
 
@@ -326,29 +309,27 @@ Here are Pipedrive's main features:
 - **Automations:** 50 per company on Growth and 150 on Premium
 - **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- It's easy to read at a glance
-- Contacts are unlimited
-- Quiet deals stand out
+- **Ready on day one:** The board works before you've customized anything.
+- **Inactive deals are visible:** Color shows you which ones need attention.
+- **Works in both directions with Notion:** Templates can send items to Notion or start deals from it.
 
-Here are some cons:
+**Cons**
 
-- Email sync starts on Growth, so on Lite you're still typing
-- Lite has 30 custom fields for the whole company
-- I couldn't read its prices, because the page blocks automated readers
+- **Lite has no email sync:** On that plan, you'd still be logging conversations by hand.
+- **Limited custom fields on Lite:** The whole company shares 30, which a detailed Notion database may exceed.
 
-Overall, choose it if you've realized that you don't want to design a CRM. You just want to use one.
+Choose Pipedrive if you'd like to stop designing a CRM and start using one. Growth is the plan to price, since that's where email sync begins. Its pricing page couldn't be read for this comparison, so check the current cost there.
 
 ### 8. Copper
 
-- **Best for:** Teams that write in Notion and do everything else in Google
-- **Pricing:** Basic is $23 per seat a month billed yearly, Professional is $59
-- **What I like:** You can use it without leaving Gmail
+- **Best for:** Teams that write in Notion and use Google for everything else
+- **Pricing:** Basic is $23 per seat a month billed yearly, and Professional is $59
 
-Copper sits right next to your inbox. You open an email from the hospital, and you see who they are, what you've talked about, and which files you've shared with them.
+Copper is a CRM that works inside Gmail and Google Calendar. When you open an email from a customer, you can see who they are, what you've discussed and which Drive files are connected to them.
 
-It lists Notion on its site, and the connection goes through Zapier. There's no detail about what syncs, so check that during the trial.
+It lists Notion among its integrations, and the connection goes through Zapier on every plan. The page doesn't say what syncs, so test the exact step you need during the 14-day trial.
 
 Here are Copper's main features:
 
@@ -361,31 +342,30 @@ Here are Copper's main features:
 - **Workflow automation:** from Professional
 - **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
 
-Here are some things I like about Copper:
+**Pros**
 
-- It works inside Gmail and Google Calendar
-- Your Google files and contacts stay connected
-- You don't have to learn a whole new app
+- **Works in your inbox:** You can view and update records without opening another app.
+- **Google files stay connected:** Drive documents and contacts are linked to the right customer.
+- **Notion link on every plan:** You don't have to upgrade to use Zapier.
 
-Here are some cons:
+**Cons**
 
-- Basic doesn't track won and lost deals
-- Basic stops at 2,500 contacts and 25 custom fields
-- It's made for Google Workspace, so skip it if you use Outlook
+- **Basic doesn't track wins:** Won and lost deals start on Professional.
+- **Low limits on Basic:** You get 2,500 contacts and 25 custom fields.
+- **Made for Google Workspace:** Teams on Outlook should choose a different CRM.
 
-Overall, it's great for a Gmail team that wants a CRM they'll hardly notice. Notion builders might find it a bit tight.
+Copper is a natural fit for a Gmail team that wants its CRM close to the inbox. Six people pay $138 a month on Basic or $354 on Professional. If you've built a detailed database in Notion, the field limit on Basic may feel tight.
 
 ### 9. Twenty
 
-- **Best for:** Teams with a developer who likes a project
-- **Pricing:** Free if you host it yourself, or from $9 per user a month in the cloud
-- **What I like:** You can change almost anything
+- **Best for:** Teams with a developer who wants full control
+- **Pricing:** Free if you host it yourself, or from $9 per user a month in the cloud, billed yearly
 
-Twenty is open source, which means that anyone can see the code, run it on their own server, and change it. Custom objects, fields, and views are unlimited on every plan. If Notion has taught you to think in linked databases, you'll get it quickly.
+Twenty is an open source CRM. That means anyone can read the code, run it on their own server and change it. Custom objects, fields and views are unlimited on every plan, so a set of linked Notion databases can be rebuilt without hitting a cap.
 
-For Notion, you can connect it through Zapier, or have your developer use the API.
+To connect Notion, you can use Zapier or have your developer work with the API.
 
-But do be honest with yourself. You're leaving a system you built, to go and build another one. That's fine if you love it! It's just not going to save you any time this month.
+Keep in mind that you'd be building a second system to replace the first one. That's worthwhile if control matters to you, but it won't save you time in the first few weeks.
 
 Here are Twenty's main features:
 
@@ -396,23 +376,23 @@ Here are Twenty's main features:
 - **AI agents:** score leads and draft follow-ups, from Pro
 - **MCP:** use it from Claude, ChatGPT, or Cursor, on every Cloud plan
 
-Here are some things I like about Twenty:
+**Pros**
 
-- There's no limit on objects, fields, or views
-- It's free to host yourself
-- The cloud version starts at $9
+- **No cap on structure:** Objects, fields and views are unlimited, even on the lowest plan.
+- **Free to self-host:** You can run the Pro version on your own server at no license cost.
+- **Low cloud price:** At $9 a user, it's the cheapest paid plan here.
 
-Here are some cons:
+**Cons**
 
-- Hosting it yourself means someone has to look after a server
-- Pro only has the standard Admin and Member roles
-- You'll have to work out the Notion connection yourself
+- **Self-hosting needs upkeep:** Someone has to look after the server, backups and updates.
+- **Basic roles on Pro:** You get the standard Admin and Member roles. Control over who can see each record starts on Organization, at $19.
+- **The Notion link is up to you:** There's no ready-made app, so you'll plan and build the connection.
 
-Overall, it's for people who'd build their own CRM anyway and would like a head start.
+Twenty is right for teams that would otherwise build their own CRM and want a head start. Six people pay $54 a month in the cloud. Without someone technical, Attio offers similar flexibility with far less work.
 
 ## What should you keep in Notion?
 
-You don't have to choose between them. They're good at different things:
+The two tools work well together when each has a clear job:
 
 ```graphic
 kind: cols
@@ -421,7 +401,7 @@ col: Keep in Notion
 + Project pages for each customer
 + How your team works
 + Long notes, plans, and drafts
-+ Ideas you'll get to someday
++ Ideas for later
 col: Move to the CRM
 + People, companies, and deals
 + Emails and calls
@@ -429,43 +409,45 @@ col: Move to the CRM
 + What you promised, and to whom
 ```
 
-The rule I'd follow is that every fact lives in one place. If the head nurse's phone number is in both, one of them will be old by summer, and that's the one you'll call.
+A good rule is to keep every fact in one place. If a customer's phone number is in both tools, one copy will go out of date, and you won't know which one to trust.
 
-Then put a link to the Notion page on the customer's record. It isn't clever, but it works with all nine.
+Then add a link to the Notion page on the customer's record. It's a simple step, and it works with all nine CRMs.
 
 ## How to move your CRM out of Notion
 
-You can do this in an afternoon. Here's how I'd go about it:
+For a small database, you can usually do this in an afternoon:
 
 ```steps
 1. Export the database: Open it in Notion, choose Export from the menu at the top right, and pick CSV.
-2. Clean it up first: Delete people you haven't spoken to in two years and don't miss.
-3. Split up the names: "Femke (St. Anna)" should be a name in one column and a company in another.
-4. Import it, then connect your email: The CRM can now add the history you never typed.
-5. Leave a note on the old page: "We've moved! Please don't add anything here."
+2. Clean it up first: Remove people you haven't spoken to in two years and don't expect to contact again.
+3. Split up combined names: "Femke (St. Anna)" should be a name in one column and a company in another.
+4. Import it, then connect your email: The CRM can now add the history that was never typed in.
+5. Leave a note on the old page: Say that the database has moved, and link to the new one.
 ```
 
-Don't skip the last one. Someone will keep updating the old database for weeks, very carefully, and you'll feel awful when you find out.
+The last step is easy to forget. Without it, a teammate may keep updating the old database, and you'd have to merge those changes later.
 
 Here's what the import looks like in Omniscient:
 
-![Importing a CSV file into Omniscient](/assets/blog/product/import-csv.webp "Your Notion export, on its way in")
+![Importing a CSV file into Omniscient](/assets/blog/product/import-csv.webp "A CSV export from Notion, ready to import")
 
-Once your email is connected, scroll through the list by last contact. You'll almost certainly find someone you forgot about. Write to them that same day:
+Once your email is connected, sort the list by last contact. You'll probably find a few people who are due a message, and you can write to them the same day. Here's an example:
 
 > Hi Femke,
 >
-> I was tidying up my notes and saw that we last talked in the summer, about training the night nurses. You were waiting on next year's budget. Did it come through?
+> We last talked in the summer, about training the night nurses, and you were waiting on next year's budget. Did it come through?
 >
-> I've had an idea since then about splitting it into 15-minute sessions, so nobody has to leave the ward for long. Want me to send you a page on it?
+> Since then, I've been thinking about splitting it into 15-minute sessions, so nobody has to leave the ward for long. Would you like me to send you a page on it?
 
-One reply to an email like that, and the afternoon has paid for itself.
+It mentions what you discussed, offers something new and asks a question that's quick to answer.
 
 ## Which CRM is best for Notion?
 
-If you want something that feels like Notion, get Attio. It's free for three people, and it has the best Notion app of the bunch. If your documents are the important part, try Clarify. And if you'd like someone to set it all up for you, call Nutshell.
+Attio is the best starting point for most Notion users. It feels familiar, it's free for three people, and its Notion app can create pages and rows for you. Choose Clarify if the documents you've written are the important part, and Nutshell if you'd like the connection built for you.
 
-If you're mainly tired of telling a database what you did today, try [Omniscient](/). It'll know about yesterday's lunch from your calendar. You can keep the cover photo.
+If you want your records kept up to date from email and meetings, and you need help finding customers too, try [Omniscient](/).
+
+Before you move everything, export your Notion database and import 20 or so contacts into your first choice. Use it for a week alongside your normal work, and you'll soon see whether it saves you time. Good luck with the move!
 
 You might also like these posts:
 
@@ -474,16 +456,16 @@ You might also like these posts:
 - [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/)
 
 ```faq
-Q: Can I use Notion as a CRM?
-A: Yes, and it works well for one person with a small number of contacts. You'll have to add every email and call by hand, so it gets harder once there are more of you.
+Q: Can you use Notion as a CRM?
+A: Yes, and it works well for one person with a small number of contacts. You'll have to add every email and call by hand, so it gets harder as your team grows.
 Q: Which CRMs integrate with Notion?
 A: Attio and Clarify have their own Notion connections. HubSpot, Pipedrive, Nutshell, Copper and folk connect through Zapier, and Notion is on Omniscient's app list.
 Q: Is Attio like Notion?
-A: It feels similar, with clean tables and fields you can change. The big difference is that Attio is made for customers, so it adds contacts, emails and meetings by itself.
-Q: How do I export my contacts from Notion?
+A: It feels similar, with clean tables and fields you can change. The main difference is that Attio is made for customer records, so it adds contacts, emails and meetings by itself.
+Q: How do you export contacts from Notion?
 A: Open the database, choose Export from the menu at the top right and pick CSV. Most CRMs can import that file, and you match the columns as you go.
 ```
 
 ```cta
-Stop updating the last contact column by hand. Try Omniscient free for 14 days.
+Keep your customer records up to date without the typing. Try Omniscient free for 14 days.
 ```

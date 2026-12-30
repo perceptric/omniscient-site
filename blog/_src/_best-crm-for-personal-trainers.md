@@ -11,38 +11,34 @@ summary: "The 7 best CRMs for personal trainers, from workout apps to simple cli
 
 # 7 Best CRMs for Personal Trainers in 2027
 
-It's Sunday night, and you're planning the week. Tuesday at 7 used to be Jess. Is it still Jess? She had a cold, then a work trip, and then... huh. That was three weeks ago.
+With eight clients, you can remember who's coming in and who hasn't booked. At 25 clients, plus a few new people asking about prices each week, that gets much harder. Clients who miss a session can drift away before anyone notices, and new enquiries can go unanswered.
 
-Jess didn't quit. She didn't find another trainer, and she isn't upset with you. She missed one session, felt a bit guilty about it, and it got easier and easier to not text you.
+A CRM (short for customer relationship management) helps with both. It's one place that shows who your clients are, who you haven't seen lately, and who still needs a reply.
 
-With eight clients, you'd have noticed right away. With 25, plus the four people who asked about your prices on Instagram, it's really hard to keep track. You're also busy counting other people's squats.
+This guide compares the 7 best CRMs for personal trainers. For each one, you'll see what it does, its pros and cons, and what you'd pay as a single trainer. The prices assume you work alone and have about 25 clients.
 
-That's where a CRM comes in. The letters stand for customer relationship management, but for you it's just one place that knows who your clients are, who's gone missing, and who still needs an answer.
-
-Let's go over the 7 best CRMs for personal trainers, what each one is good at, and what you'd pay on your own with 25 clients.
-
-The last one on the list is Omniscient, and we're the people who make it. It's only useful if you'd like to train whole companies, so most trainers can stop at number six with my blessing.
+Most of these tools are for training private clients. The last one, Omniscient, is a sales CRM, and it only makes sense if you want to sell training to companies.
 
 ## What does a personal trainer need from a CRM?
 
-Trainers have four different jobs outside the gym, and no tool is great at all of them. So before you compare prices, work out which one is eating your evenings:
+Trainers usually need help with four jobs outside the gym, and no single tool covers all of them well. Start by working out which one takes most of your time:
 
 ```graphic
 kind: cards
-# What takes up your evenings?
-> Start with the one that bugs you most
+# Which job takes the most time?
+> Start with the tool that handles it
 check | Writing programs | Workouts, meals, and check-ins, in an app your clients open. | [= Trainerize]
-mail | Answering messages | "How much?" on Instagram at ten at night. | [= Kommo, HighLevel]
-clock | Booking and payments | Classes, packs of ten, and no-shows. | [= Mindbody]
-person | Remembering people | Who's gone quiet, and who has a wedding in June. | [= Less Annoying CRM, HubSpot]
+mail | Answering messages | Price questions and trial requests from Instagram. | [= Kommo, HighLevel]
+clock | Booking and payments | Classes, session packs, and no-shows. | [= Mindbody]
+person | Remembering people | Injuries, goals, and who hasn't been in lately. | [= Less Annoying CRM, HubSpot]
 ```
 
-A few other things to check before you sign up:
+These points are also worth checking before you sign up:
 
-- **How the price grows:** Some charge by the number of clients, some by trainer, and some by location. Look at what you'd pay with ten more clients.
-- **How it works on your phone:** You'll be using it between sessions, standing up, with chalk on your hands.
+- **How the price grows:** Some tools charge by the number of clients, some by trainer, and some by location. Work out what you'd pay with ten more clients.
+- **How it works on your phone:** You'll mostly use it between sessions, so the mobile app matters more than the desktop version.
 - **What your clients see:** If they need an app, it should be free for them and easy to open.
-- **What you'll really use:** One app for coaching and one simple list for people is plenty. You don't need four subscriptions.
+- **How many tools you need:** One coaching app and one simple client list are enough for most trainers, which keeps your monthly cost down.
 
 ## 7 best CRMs for personal trainers in 2027
 
@@ -66,14 +62,13 @@ In the chart, Trainerize is shown at its price for 50 clients. With 25 clients, 
 ### 1. ABC Trainerize
 
 - **Best for:** Coaching clients between sessions
-- **Pricing:** Free for one client, then from $10 a month
-- **What I like:** You can see who's stopped opening their program
+- **Pricing:** Free for one client, then from $10 a month. With up to 30 clients, it's $79 a month
 
-You see most clients for an hour or two a week. Trainerize looks after the other 166.
+ABC Trainerize is a coaching app for fitness professionals. You see most clients for an hour or two a week, and Trainerize helps you guide what they do the rest of the time.
 
-You build a program, and your client gets it on their phone. They watch the video, tick off their sets, and take a photo of their lunch. Meanwhile, you can see when they last signed in and how closely they're following the plan.
+You build a program, and your client gets it on their phone. They watch the exercise videos, tick off their sets and log their meals. On your side, you can see when each person last signed in and how closely they're following the plan.
 
-So with Jess, you'd have spotted it on day four. It even tags clients by how active they are, so you know who could use a friendly message.
+It also tags clients by how active they are. That makes it easier to spot someone who has stopped training after a few days, while a friendly message can still bring them back.
 
 Here are Trainerize's main features:
 
@@ -88,31 +83,31 @@ Here are Trainerize's main features:
 - **Payments:** an add-on, at $10 a month
 - **Smart Meal Planner:** part of the nutrition add-on
 
-Here are some things I like about Trainerize:
+**Pros**
 
-- It was made for trainers, so nothing needs explaining
-- Workouts, food, and chat are in one app
-- You can try it with one real client for free
+- **Built for trainers:** Programs, check-ins and exercise videos are ready to use, so you don't have to adapt a sales tool.
+- **Shows who's losing momentum:** The last sign-in date and activity tags tell you who needs a message.
+- **Coaching in one app:** Clients find their workouts, food log and chat in the same place, and it's free for them.
+- **Free with one client:** You can try the whole routine with a real person before you pay.
 
-Here are some cons:
+**Cons**
 
-- The price goes up as you add clients, to $79 a month for up to 30 and $135 for up to 50
-- Taking payments and some of the nutrition tools cost extra
-- It's made for coaching, so people who only asked about your prices need another home
+- **Cost rises with your client list:** You pay $79 a month for up to 30 clients and $135 for up to 50.
+- **Payments cost extra:** Charging clients through the app adds $10 a month, and some nutrition tools are an add-on too.
+- **Limited use for new enquiries:** It's designed for people you already coach, so you'll need another place for those who only asked about prices.
 
-Overall, it's my first pick if you coach people outside the gym. You'd pay $79 a month with 25 clients, and about 10% less if you pay for the year. If you only train in person and your clients do nothing at home (we've all met them), you can skip it.
+Trainerize is the best starting point if you coach people outside the gym. With 25 clients you'd pay $79 a month, or about 10% less with yearly billing. If you only train in person and don't set work for clients to do at home, a simpler client list will cost you much less.
 
 ### 2. Kommo
 
 - **Best for:** Trainers who get clients on Instagram
 - **Pricing:** Base is $25 per user a month, paid at least six months at a time
-- **What I like:** It can answer "how much?" for you
 
-You post a video of a client's first pull-up. It does really well, and by the evening six people want to know what you charge. You answer two of them between sessions, one more from the couch, and then you fall asleep.
+Kommo is a CRM built around chat apps. It puts your Instagram, WhatsApp and TikTok messages in one inbox, and each person who writes gets a card on a pipeline board.
 
-Kommo puts your Instagram, WhatsApp, and TikTok messages in one inbox. Each person also gets a card you can move along a board, like asked, trial booked, came to the trial, and signed up. The next morning, you can see exactly who's still waiting.
+You could set up stages such as asked about prices, trial booked, came to the trial, and signed up. If a post brings in six price questions in an evening and you only have time to answer three, the board shows you who's still waiting the next morning.
 
-It can also watch for a word in your comments and send that person a message with your prices and a link to book.
+Kommo can also watch for a certain word in your Instagram comments, then send that person a direct message with your prices and a booking link.
 
 Here are Kommo's main features:
 
@@ -127,31 +122,30 @@ Here are Kommo's main features:
 - **AI agents:** up to 3 on Advanced and up to 50 on Pro
 - **Booking page:** from Pro
 
-Here are some things I like about Kommo:
+**Pros**
 
-- It works where your new clients already are
-- You can see who booked a trial and didn't show up
-- The AI basics are on the cheapest plan
+- **Works inside social chat:** You can answer Instagram, WhatsApp and TikTok messages without switching apps.
+- **Tracks trials clearly:** The board separates people who booked a trial from people who came to one.
+- **AI on the lowest plan:** Reply suggestions and chat summaries are part of Base.
 
-Here are some cons:
+**Cons**
 
-- You pay for six months at once, which is $150 on Base
-- Bots start on Advanced, at $35, and the booking page needs Pro, at $45
-- It doesn't do workouts or session packs
+- **Six months paid upfront:** The minimum on Base is $150, so use the 14-day trial before you commit.
+- **Automation costs more:** Bots start on Advanced, at $35, and the booking page needs Pro, at $45.
+- **No coaching tools:** There are no workouts or session packs, so you'd use it next to another app.
 
-Overall, it's a great fit if Instagram is where your business comes from. If you get two messages a week, answer them yourself and save the money.
+Kommo is a good fit if Instagram brings in most of your new clients and you're struggling to keep up. You'd pay $25 a month on Base, or $45 if you want the booking page. With only a couple of messages a week, replying by hand is enough and you can save the cost.
 
 ### 3. Less Annoying CRM
 
 - **Best for:** Remembering people
-- **Pricing:** $15 a month, plus tax
-- **What I like:** It tells you every morning who to check on
+- **Pricing:** $15 per user a month, plus tax
 
-Knee surgery in 2024. Wedding in June. Hates burpees. Daughter's called Mia.
+Less Annoying CRM is a simple contact manager for small businesses. Each client has one page with your notes, tasks, meetings and emails, which suits the details that matter in training, such as an old knee injury or a wedding date they're working towards.
 
-That's the stuff that makes someone feel looked after, and this is a great place to keep it. You add a note and a reminder, and you get an email in the morning with who to get back to. "Ask Omar how the first run after the surgery went" takes you ten seconds to write, and he'll tell his friends about it.
+When you write a note, you can add a reminder to it. Each morning, the CRM emails you a list of who to get back to. For example, you could set a reminder to ask a client how their first run after surgery went.
 
-There's one plan and very little to set up. You could do it between two clients.
+There's one plan with everything included, so there's very little to set up or compare.
 
 Here are Less Annoying CRM's main features:
 
@@ -165,31 +159,29 @@ Here are Less Annoying CRM's main features:
 - **Mobile app:** for iPhone and Android
 - **Free phone and email support:** for everyone, even during the trial
 
-Here are some things I like about Less Annoying CRM:
+**Pros**
 
-- It's cheap, and the price is the same for everyone
-- A real person picks up the phone when you need help
-- The trial is 30 days, with no card
+- **One low price:** Every feature is included at $15, so there's no higher plan to move to later.
+- **A daily follow-up list:** The morning email tells you who to contact, even if you don't open the CRM.
+- **Support by phone:** You can call for help during the trial as well as after it.
+- **A long trial:** You get 30 days without entering a card.
 
-Here are some cons:
+**Cons**
 
-- Its page doesn't mention Instagram, class bookings, or taking payments
-- It has very little automation
-- You have to write the notes yourself
+- **No fitness or booking tools listed:** Its site doesn't mention Instagram, class bookings or taking payments.
+- **Few automations:** Follow-ups depend on the reminders you set yourself.
+- **Notes are manual:** Emails and meetings are logged for you, but anything a client tells you in the gym has to be typed in.
 
-Overall, for $15 this is the best little memory you can buy. I'd use it next to Trainerize, or alone if you only train people in person.
+This is the best low-cost way to keep track of people. It works well next to Trainerize, or by itself if you only train clients in person. You'd pay $15 a month plus tax. If you mainly need booking or payments, look at Mindbody.
 
 ### 4. HubSpot
 
 - **Best for:** Starting for free
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** You get a form and a booking link for $0
 
-HubSpot is made for companies, and you'll feel it. There are menus for things you'll never need, and it'll talk about "deals" when you mean "Tom from the 6 am class."
+HubSpot is a CRM made for sales and marketing teams, but its free plan covers several things a trainer needs. You can put a form on your website, share a link where people pick a time for a trial, and follow each person on a board. It holds up to 1,000 contacts.
 
-But the free plan is really generous for one trainer. You can put a form on your website, share a link where people pick a time for a trial, and see everyone on a board. It holds up to 1,000 contacts, too.
-
-So ignore most of it, rename the stages, and enjoy the parts you need.
+Because it's designed for companies, you'll see menus and terms you don't need. A "deal" in HubSpot would be a new client for you. It's a good idea to rename the stages to match your own process, such as asked, trial booked and signed up, and leave the rest alone.
 
 Here are HubSpot's main features:
 
@@ -203,29 +195,28 @@ Here are HubSpot's main features:
 - **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- It costs nothing to start
-- People can book a trial without texting back and forth
-- It'll still work if you hire someone
+- **No cost to start:** One trainer can run on the free plan for as long as 1,000 contacts is enough.
+- **Trials book themselves:** A meeting link saves you the back-and-forth of finding a time by text.
+- **Room for a second person:** The free plan covers two users, so you can add an assistant or another trainer.
 
-Here are some cons:
+**Cons**
 
-- Nothing in it is about fitness
-- Automatic follow-ups need Professional, from $100 a seat plus $1,500 for onboarding
-- It takes a bit of patience to set up
+- **Nothing made for fitness:** There are no workouts, session packs or class timetables.
+- **Automatic follow-ups are expensive:** They need Professional, from $100 a seat plus $1,500 for onboarding.
+- **Setup takes patience:** You'll spend some time renaming stages and hiding what you don't use.
 
-Overall, start here if you've got more time than money. You can always move your list later.
+HubSpot is the right choice if you want a form, a booking link and a client list without a monthly bill. Expect to pay $0 while you work alone. If you'd rather have something ready to use on the first day, Less Annoying CRM is simpler.
 
 ### 5. Mindbody
 
 - **Best for:** Trainers opening a studio
 - **Pricing:** Starts at $79 a month for each location
-- **What I like:** New people can find you in its app
 
-One day you might get your own room. Then there's a timetable, a second trainer, and a lady who'd like to know if she can bring her bike inside. It's a different kind of busy.
+Mindbody is software for running a fitness or wellness studio. It becomes useful once you have your own space, a class timetable and other trainers working with you.
 
-Mindbody is for that stage. People book classes, buy packs, and pay, and your staff can all have their own logins. Your studio also gets listed in the Mindbody app, where people look for classes near them.
+Clients book classes, buy session packs and pay online or at the front desk. Every member of staff can have a login at no extra cost. Your studio is also listed in the Mindbody app, where people search for classes nearby, so it can bring in new clients as well as manage the ones you have.
 
 Here are Mindbody's main features:
 
@@ -240,31 +231,31 @@ Here are Mindbody's main features:
 - **Lead dashboard:** follow new people until they join, on Ultimate
 - **AI Concierge:** answers missed calls, included on Ultimate and an add-on for Accelerate
 
-Here are some things I like about Mindbody:
+**Pros**
 
-- It runs almost everything a studio needs
-- You don't pay for each trainer
-- They help you set up and move your data
+- **Covers the daily running of a studio:** Bookings, payments and your website widgets are on every plan.
+- **No charge per trainer:** You pay by location, so hiring doesn't raise the price.
+- **Can bring in new clients:** The app listing puts your classes in front of people searching nearby.
+- **Help with the move:** Mindbody offers setup training and help moving your data.
 
-Here are some cons:
+**Cons**
 
-- You have to talk to sales to get your price
-- Email and text campaigns are only on the top plan
-- It's too much for one trainer in someone else's gym
+- **You need a sales call:** The site shows a starting price, and you talk to the team for your own quote.
+- **Marketing needs the top plan:** Email and text campaigns and the lead dashboard are only on Ultimate.
+- **More than a solo trainer needs:** If you work in someone else's gym, you'd pay for features you can't use.
 
-Overall, get it when you get the keys. Until then, a booking link does the job.
+Choose Mindbody when you open your own studio and need classes, staff and payments in one system. Budget at least $79 a month for each location. Until then, a free booking link from HubSpot will do.
 
 ### 6. HighLevel
 
 - **Best for:** Trainers who pay for ads
 - **Pricing:** Starter is $97 a month for the whole business
-- **What I like:** New leads hear from you right away
 
-Say you run an ad for a six-week challenge. Someone sees it at lunch and leaves their number. They're excited right now, and by dinner they'll have forgotten your name.
+HighLevel is a marketing platform with a CRM inside. It connects your ad, the page people land on, your calendar and your follow-up messages, so a new lead gets a reply while they're still interested.
 
-HighLevel can text them straight away, send them to your booking page, and remind them about the trial. The ad, the page, the texts, and the calendar can all work together.
+Say you advertise a six-week challenge, and someone leaves their number while you're with a client. HighLevel can text them right away, send them to your booking page, and remind them before the trial.
 
-You'll need a weekend to set it up, and probably a lot of coffee.
+All of this is flexible, and that means more setup. Plan for a weekend to build your first page and follow-up messages.
 
 Here are HighLevel's main features:
 
@@ -277,39 +268,38 @@ Here are HighLevel's main features:
 - **Social planner:** schedule your posts
 - **Price for the whole business:** it isn't charged per person
 
-Here are some things I like about HighLevel:
+**Pros**
 
-- It can answer a new lead while you're with a client
-- Messages from different apps come to one place
-- The price stays the same when you hire someone
+- **Quick replies to ad leads:** New enquiries get a text while you're busy in a session.
+- **Replaces several tools:** Pages, booking, follow-ups and social posts are in the same account.
+- **Flat price:** You still pay $97 after you hire someone.
 
-Here are some cons:
+**Cons**
 
-- $97 is a lot when it's just you
-- It takes a while to learn
-- Texts are charged on top, and WhatsApp is a paid extra
+- **Expensive for one person:** At $97 a month, it's the highest flat price on this list.
+- **Takes time to learn:** You'll build the pages and automations yourself.
+- **Usage is billed on top:** Texts and calls cost extra, and WhatsApp is a paid add-on.
 
-Overall, it's worth it once ads are bringing you steady leads. If you've never run one, spend that money on a photographer first. Good before-and-after pictures go a long way.
+HighLevel pays off once ads bring you a steady flow of leads and you can't answer them all quickly. A trainer or a small team pays $97 a month plus usage. If you haven't run ads yet, begin with a cheaper tool and come back when you do.
 
 ### 7. Omniscient
 
 - **Best for:** Training whole companies
 - **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** One yes can fill your Tuesdays for a year
 
-One client is one client. But an office with 90 people and a sad little gym in the basement could be mobility on Tuesdays, bootcamp on Thursdays, and a talk about bad backs in the spring.
+[Omniscient](/) is an agentic CRM for businesses that sell to other businesses. For a trainer, that means corporate wellness: weekly classes, workshops or mobility sessions for a company's staff. One contract with an office of 90 people can fill the same slot every week.
 
-Those offices won't message you on Instagram. So [Omniscient](/) finds them for you. You describe what you're looking for, like "HR managers at companies with 50 to 200 people in Denver," and Otto, our AI agent, [gives you a list](/product/find-leads/) with verified work emails.
+You describe who you want to reach, such as "HR managers at companies with 50 to 200 people in Denver." Otto, its AI agent, [gives you a list](/product/find-leads/) with verified work emails.
 
-You can also go one at a time. Open the website of an office near you, and the Chrome extension finds the people who work there:
+You can also look up one company at a time. When you open a company's website, the Chrome extension finds people who work there:
 
 ![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "From a company's website to the person to email")
 
-Then Otto writes the email. The one below is about software, but yours could offer ten free minutes of stretching at their next team meeting:
+Otto then drafts the email, and you edit it and send it from your own mailbox. The example below is for a software company. Yours could offer a free ten-minute stretching session at the next team meeting:
 
 ![An email drafted by Otto in Omniscient, before it's sent](/assets/blog/product/otto-email-draft.webp "A draft from Otto, ready for you to change")
 
-If they don't answer, a follow-up goes out while you're training someone else.
+If nobody answers, a follow-up goes out by itself.
 
 Here are Omniscient's main features:
 
@@ -331,19 +321,20 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- It finds companies near you and the person to write to
-- Follow-ups go out by themselves and stop when someone replies
-- On Pro, you can [ask who hasn't answered yet](/product/ask-ai/)
+- **Finds companies and contacts:** You get the name and work email of the person who looks after staff, so you don't have to search for it.
+- **Follow-ups run by themselves:** They stop when someone replies, which helps when you're in sessions all day.
+- **Lead finding on the first plan:** Lists and outreach are part of Email, at $39.
+- **Answers about any company:** On Pro, you can [ask who hasn't answered yet](/product/ask-ai/).
 
-Here are some cons:
+**Cons**
 
-- It won't find private clients
-- It doesn't do workouts, session bookings, or payments
-- There's no Instagram inbox
+- **Not for private clients:** It finds people at companies through their work email, so it won't help you reach individuals.
+- **No gym tools:** There are no workouts, session bookings or client payments.
+- **No Instagram inbox:** Social enquiries would still need Kommo or your phone.
 
-Overall, try this if you'd like to work with offices. It's $39 a month on Email, and you probably won't need Pro. If you only train private people, any of the first six will suit you better.
+Omniscient is worth trying if you want corporate clients and don't have contacts at local companies yet. One trainer pays $39 a month on Email with yearly billing, and that plan is enough for this kind of work. If you only train private clients, the first six tools are better choices.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-personal-trainers&start=crm
@@ -351,49 +342,47 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ## What to text a client who cancels
 
-"No worries!" is the nice thing to say, and I'd say it too. The trouble is that it leaves the next step up to them, and they already feel a bit awkward.
-
-So try something like this instead:
+A reply such as "No worries" is kind, but it leaves the next step to a client who may already feel awkward about missing a session. It's easier for them to come back if you suggest something specific:
 
 ```steps
-1. The same day: "Hope you're okay! Does Thursday at 7 or Friday at 8 work?" It's easier to choose between two times than to look at a whole week.
-2. After three days: "Here are four things you can do at home in ten minutes. Tell me how the knee feels."
-3. After a week: Call them. People will say things on the phone that they won't put in a text.
-4. After three weeks: "I've kept your Tuesday spot until Friday. Would you like it?" Only say this if you'll really give it away.
-5. After two months: Ask how the wedding was. Don't offer anything.
+1. The same day: "Hope you're okay. Does Thursday at 7 or Friday at 8 work?" Choosing between two times is easier than looking at a whole week.
+2. After three days: "Here are four things you can do at home in ten minutes. Tell me how the knee feels." It keeps them moving and gives them a reason to reply.
+3. After a week: Call them. People often explain more on the phone than they would in a text.
+4. After three weeks: "Your Tuesday spot is yours until Friday. Would you like to keep it?" Only say this if you'll really release the spot, so your messages stay believable.
+5. After two months: Ask about something in their life, such as how the wedding went. Leave the offer out, because the aim is to stay in touch.
 ```
 
-I'd also add a tag for anyone who's missed two sessions in a row. Then take five minutes every Sunday to look at who's on it. Jess would've been on it after week two.
+It also helps to add a tag for anyone who's missed two sessions in a row. Five minutes with that list every Sunday will show you who needs a message this week.
 
 ## Do you need a CRM if you only have a few clients?
 
-If you've got eight clients and you see them all every week, no. Your calendar and your phone are fine.
+If you have eight clients and see them all every week, you don't. Your calendar and your phone are enough.
 
-I'd get one when you notice any of these:
+It's time to get one when you notice any of these:
 
 - You've forgotten to answer someone who asked about prices.
 - You had to scroll back through your messages to find out about an injury.
 - You're not sure who still has sessions left in their pack.
-- You found out someone had stopped coming when you saw them at the supermarket.
+- A client stopped coming, and you only realized weeks later.
 
-For a lot of trainers, that starts somewhere around 15 clients. You can begin with a free plan and put in your current clients, then add everyone who asked in the last three months and never started. That second list is worth a few friendly messages this week.
+For a lot of trainers, that starts at around 15 clients. You can begin with a free plan and add your current clients, then everyone who asked in the last three months and never started. The second list is a good place to look for new business, because those people have already shown interest.
 
 ## Which CRM is best for personal trainers?
 
-If you coach people between sessions, get Trainerize. Then add Less Annoying CRM for $15, or HubSpot for nothing, so you've got somewhere to keep the people who haven't signed up yet.
+If you coach people between sessions, start with Trainerize. Add Less Annoying CRM for $15, or HubSpot for free, so you also have a place for people who haven't signed up yet.
 
-If most of your clients come from Instagram, go with Kommo. If you're opening a studio, talk to Mindbody. And if you're already paying for ads, have a look at HighLevel.
+If most of your clients come from Instagram, choose Kommo. Mindbody makes sense when you're opening a studio, and HighLevel when you're already paying for ads. If you'd like to train company teams, try [Omniscient](/).
 
-If you'd like a few offices on your calendar, try [Omniscient](/). And either way, text Jess. She'd love to hear from you.
+Whichever tool you pick, a good first step is to add your current clients and send a short message to anyone you haven't seen in two weeks. We hope a few of them are back in the gym soon.
 
-Here are a couple more posts you might like:
+These guides may also help:
 
 - [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/)
 - [HubSpot CRM review](/blog/hubspot-crm-review/)
 
 ```faq
 Q: Do personal trainers need a CRM?
-A: Once you have more than about 15 clients, it really helps. It can be a simple one. You want to see who's missed a session and who asked about training but never started.
+A: Once you have more than about 15 clients, it really helps. A simple one is enough, as long as it shows who has missed sessions and who asked about training but never started.
 Q: What's the best free CRM for personal trainers?
 A: HubSpot is free for up to two users and 1,000 contacts, with a form and a booking link. Trainerize is also free with one client, if you'd like to try the coaching side.
 Q: Is Trainerize a CRM?
@@ -403,5 +392,5 @@ A: Make a list of offices within 15 minutes of you, find out who looks after the
 ```
 
 ```cta
-There are offices near you full of sore backs. Find the people to write to, with 300 contacts free.
+Find companies near you that could use a trainer, and the right person to email. Your trial includes 300 contacts free.
 ```

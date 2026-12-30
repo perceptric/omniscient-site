@@ -11,37 +11,33 @@ summary: "The 7 best CRMs for travel agencies, which one makes itineraries, and 
 
 # 7 Best CRMs for Travel Agencies in 2027
 
-"Oh, we're easy! Just somewhere warm."
+Clients come back to a travel advisor who remembers what they like: the quiet room, the shellfish allergy, the city they've already seen twice. Once you look after a couple hundred clients, you can't hold all of that in your head.
 
-If you're a travel advisor, you know what comes next. Somewhere warm, but Greg burns. Near the beach, but no sand in the room. Linda gets seasick. And they went to Crete with the other lot in 2019 and they'd rather not talk about it.
+A travel agency CRM keeps it for you. It's one place for your clients, their trips and everything they've told you, and some CRMs made for travel also build the itinerary.
 
-All of that is gold. It's the reason they come to you and don't just book something on their phone at midnight. But you've got a couple hundred Gregs and Lindas, and nobody can keep all of it in their head.
+Below, you'll find the 7 best CRMs for travel agencies, with their main features, pros and cons, and what an agency of three advisors would pay. After the reviews, there's a follow-up plan for the weeks after a trip, which is a good time to start planning the next one.
 
-That's what a travel agency CRM is for. A CRM is one place for your clients, their trips, and everything they've told you. The travel ones can build the itinerary too.
-
-In this post, I'll go over the 7 best CRMs for travel agencies, what each one is good at, and what three advisors would pay. Then I'll give you a simple follow-up plan for the weeks after a trip, because that's when the next one gets sold.
-
-Number seven is Omniscient, which is our own product. It's great for company retreats and pretty useless for Greg and Linda, so you'll find six other options before you get to us.
+One note on the last tool. Omniscient is for agencies that sell retreats and group trips to companies. If you only plan vacations for families and couples, one of the first six will suit you better.
 
 ## What to look for in a travel agency CRM
 
-A normal CRM was made for people who sell software or office furniture. It's fine for names and reminders, but trips are a bit special. Here's what I'd look for:
+A general CRM handles names, notes and reminders well, but it wasn't designed around trips. These are the features to check:
 
 ```graphic
 kind: rows
 # What a travel CRM should do
 > The first three matter most
-Trips on the client's page | [+ Must have] | Open the family and see every trip, the good ones and the other one
-Room for the little things | [+ Must have] | Aisle seat, bad knee, allergic to shellfish
+Trips on the client's page | [+ Must have] | Open a client and see every past and planned trip
+Room for personal details | [+ Must have] | Seat preference, mobility needs, allergies
 Reminders with a date | [+ Must have] | Final payment, passport check, welcome-home call
 Itineraries | [~ Handy] | Built in, or made in the tool you already use
-Commissions | [~ Handy] | Which supplier has paid you, and which one is late
-Chat | [~ Handy] | A traveler at the airport sends a message, they don't write a letter
+Commissions | [~ Handy] | Which suppliers have paid you, and which are late
+Chat | [~ Handy] | Travelers often message while they're on the move
 ```
 
-There's one big decision to make before you compare prices. You can get a **travel tool with a CRM inside**, like Travefy. Or you can get a **regular CRM** and keep making itineraries the way you do now.
+There's one decision to make before you compare prices. You can get a **travel tool with a CRM inside**, like Travefy. Or you can get a **regular CRM** and keep making itineraries the way you do now.
 
-If you hate your current way of making itineraries, get the first kind. If you love it, get the second.
+If building itineraries takes too much of your week, choose the first kind. If you're happy with how you make them, a regular CRM is simpler and often cheaper.
 
 ## 7 best CRMs for travel agencies in 2027
 
@@ -64,13 +60,12 @@ Omniscient | tryomniscient.com | No | [$117](/pricing/) | Company retreats and g
 
 - **Best for:** Advisors who want the whole trip in one tool
 - **Pricing:** $39 a month for the first advisor and $20 for each extra one, billed yearly
-- **What I like:** Clients can compare three trips side by side
 
-Travefy is made for travel agencies, and you can tell. Say Linda can't choose between Madeira, Malta, and "maybe a cruise?" (she gets seasick, Linda). You can send her all three options in one link. She picks one, approves it, and adds her payment details right there.
+Travefy is itinerary and client management software made for travel advisors. If a couple can't decide between Madeira, Malta and a cruise, you can send all three options in one link. They compare them side by side, approve one and add their payment details on the same page.
 
-The itinerary part saves you a lot of typing. You forward the hotel's confirmation, and it builds the day for you. Then you add the things only you know, like which side of the boat to sit on.
+Its Smart Import saves a lot of typing. You forward a hotel or flight confirmation, and the AI builds that part of the itinerary from it. You then add your own advice, such as where to eat or which side of the boat has the better view.
 
-Everything you do for a client lands on one page: trips, bookings, forms, emails, and notes. You can also track your commissions, so you don't need the spreadsheet with 14 tabs.
+Each client has a profile with their trips, bookings, forms, emails and notes. Commissions are tracked there too, so you can see what suppliers still owe you without a separate spreadsheet.
 
 Here are Travefy's main features:
 
@@ -85,31 +80,29 @@ Here are Travefy's main features:
 - **Website builder:** inquiry forms go straight into your contacts
 - **Invoices:** with your own branding
 
-Here are some things I like about Travefy:
+**Pros**
 
-- There's one plan, and it has every tool for advisors in it
-- AI features don't cost extra
-- The second and third advisor are only $20 each
+- **Designed around trips:** Proposals, itineraries, travel forms and commissions are ready to use from the first day.
+- **One plan with every advisor tool:** You don't have to work out which tier includes proposals or the client app.
+- **AI at no extra cost:** Smart Import is part of the price.
+- **Low cost for extra advisors:** Each one adds $20 a month with yearly billing.
 
-Here are some cons:
+**Cons**
 
-- Matching supplier statements to bookings is for agencies with ten advisors or more
-- Marketing campaigns are still listed as coming soon
-- Paying by the month costs more, at $49 for the first advisor and $35 for each extra one
+- **Statement matching is for bigger agencies:** Checking supplier statements against bookings needs ten advisors or more.
+- **No marketing campaigns yet:** They're listed as coming soon, so you'd send newsletters from another tool.
+- **Monthly billing costs more:** It's $49 for the first advisor and $35 for each extra one.
 
-Overall, this is where I'd start if you sell vacations to families and couples. Three advisors pay $79 a month. The trial is 10 days and you don't need a card, so try it with a real trip.
+Travefy is the first one to try if you plan vacations for families and couples. Three advisors pay $79 a month with yearly billing. The trial lasts 10 days and doesn't ask for a card, so have a real trip ready to build. If you're happy with your itinerary software, you can get the client records for less.
 
 ### 2. Less Annoying CRM
 
 - **Best for:** Small agencies with loyal clients
 - **Pricing:** $15 per user a month, plus tax
-- **What I like:** A list in your inbox every morning of who to get back to
 
-Maybe you've already got a way to make itineraries, and it works. You just want to stop forgetting that Greg turns 60 in June.
+Less Annoying CRM is a simple contact manager with one plan and one price. It suits agencies that already have a good way to make itineraries and need a better memory for clients.
 
-Less Annoying CRM gives every family a page. You write down the bad knee and the shellfish, attach the itinerary as a file, and set a reminder for the day after they land. In the morning, you get an email with everybody you should contact that day.
-
-That's most of it, really. There aren't any plans to compare, because there's only one.
+Every client gets a page for notes, files and tasks. You can record allergies and seat preferences, attach the itinerary, and set a reminder to call the day after they get home. Each morning, the CRM emails you a list of everyone you planned to contact that day.
 
 Here are Less Annoying CRM's main features:
 
@@ -124,31 +117,30 @@ Here are Less Annoying CRM's main features:
 - **Mobile app:** for iPhone and Android
 - **Free phone and email support:** for everyone, even during the trial
 
-Here are some things I like about Less Annoying CRM:
+**Pros**
 
-- You can call a real person for help, even in the trial
-- One price with every feature
-- The trial is 30 days, and there's no card
+- **Phone support is included:** You can call for help while you're still on the trial.
+- **Nothing held back for a higher plan:** Every feature comes with the $15 price.
+- **Time to try it properly:** The trial is 30 days, with no card needed.
 
-Here are some cons:
+**Cons**
 
-- Its site doesn't mention itineraries or commissions
-- Everyone pays $15, even the person who only looks things up
-- Data is stored in the United States, which matters if you need it somewhere else
+- **No travel features listed:** Its site doesn't mention itineraries or commissions, so you'd keep separate tools for both.
+- **Every user costs the same:** A bookkeeper who only looks things up still pays $15.
+- **Data stays in the United States:** That's a problem if your agency has to store client data in another country.
 
-Overall, it's lovely for an agency that lives on repeat clients. Three advisors pay $45 a month plus tax.
+This is a very good choice for an agency that lives on repeat clients and personal service. Three advisors pay $45 a month plus tax. If you want itineraries and client notes in the same place, go with Travefy.
 
 ### 3. Kommo
 
 - **Best for:** Agencies whose clients message them all day
 - **Pricing:** Base is $25 per user a month, and you pay for six months at once
-- **What I like:** WhatsApp, Instagram, and Facebook in one inbox
 
-It's 6 AM and somebody's standing in an airport: "Hi, they changed our gate and Greg's gone to find a coffee. Do we have time?"
+Kommo is a CRM for businesses that talk to customers over chat. Messages from WhatsApp, Instagram and Facebook arrive in one inbox that the whole team shares, next to a pipeline of your trips.
 
-That comes in on WhatsApp. If it goes to one advisor's phone and she's asleep, nobody answers. With Kommo, all three of you see the same inbox, so whoever's up can look at the trip and reply. (You have time. Go get Greg.)
+A shared inbox matters when a traveler writes from an airport because a gate or flight has changed. If that message goes to one advisor's personal phone, it can wait for hours. In Kommo, whoever is working can open the chat, see the history and reply.
 
-It's good for the first message too. When someone replies to your Instagram story about Zanzibar with "how much??", that turns into a lead you can follow up on.
+It's useful for new inquiries too. When someone answers your Instagram story to ask what a trip costs, the message becomes a lead you can follow up on.
 
 Here are Kommo's main features:
 
@@ -162,29 +154,28 @@ Here are Kommo's main features:
 - **Booking page:** let clients pick a time to talk, on Pro
 - **Mobile app:** for iPhone and Android
 
-Here are some things I like about Kommo:
+**Pros**
 
-- Anyone on the team can pick up a chat
-- Comments and story replies on Instagram can become leads
-- You can try it for 14 days without a card
+- **Any advisor can answer:** Chats belong to the agency, so a day off doesn't leave a client waiting.
+- **Social replies become leads:** Instagram comments and story replies go into the same pipeline as your other inquiries.
+- **No card for the trial:** You get 14 days to connect your channels and see how it feels.
 
-Here are some cons:
+**Cons**
 
-- You'll make itineraries somewhere else
-- Bots and broadcasts start on Advanced, at $35
-- Six months up front is $450 for three people on Base
+- **No itinerary builder listed:** You'll still plan and share trips in another tool.
+- **Automation starts on Advanced:** Bots and broadcasts cost $35 per user.
+- **Six months in advance:** Three people on Base pay $450 at the start.
 
-Overall, get this one if your clients would rather chat than call. Three advisors pay $75 a month on Base.
+Kommo makes sense if most clients would rather message than call. Three advisors pay $75 a month on Base, billed for six months. Agencies that work mostly by phone and email won't get enough from it to justify the prepayment.
 
 ### 4. Pipedrive
 
-- **Best for:** Honeymoons, safaris, and other trips with six versions
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** Trips turn red when they've been sitting too long
+- **Best for:** Honeymoons, safaris, and other trips with several versions
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). We couldn't confirm the current figures for this guide
 
-A beach week gets booked in two emails. A safari doesn't. There's the first idea, then the version with fewer tents, then the one where her mother is coming.
+Pipedrive is a sales CRM built around a visual board. A beach week may be booked in two emails, but a safari or honeymoon can go through many drafts, and it's easy to lose track of who's waiting for the next one.
 
-Pipedrive puts each of those trips on a board. You could set up columns like "asked", "first idea", "changes", "deposit", and "booked", and drag them along. If a trip hasn't moved for a while, its card can turn red. That's your sign to call before they book it with somebody else.
+Each trip is a card that you drag from stage to stage, such as inquiry, first proposal, changes, deposit and booked. If a card sits in one stage for too long, Pipedrive can turn it red, which tells you to get in touch before the client books elsewhere.
 
 Here are Pipedrive's main features:
 
@@ -199,31 +190,28 @@ Here are Pipedrive's main features:
 - **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
 - **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- You can see every open trip in one look
-- There's no limit on contacts, so past travelers can stay in there
-- Clients can book a call with you from a link
+- **A clear view of open trips:** You can see every proposal and its stage on one board.
+- **Warnings for stalled trips:** The red cards show you which clients need a call first.
+- **Past travelers can stay:** There's no limit on contacts, so you don't have to delete old clients.
 
-Here are some cons:
+**Cons**
 
-- It's made for selling, so the trip itself lives in another tool
-- Email sync and automations need Growth
-- I couldn't read its prices, because the page blocks automated readers
+- **Built for sales only:** The itinerary and bookings will be in another tool.
+- **The first plan is basic:** On Lite, you log emails by hand, because email sync and automations start on Growth.
+- **Few automations to share:** Growth allows 50 for the whole company.
 
-Overall, it's a good match if you plan big trips and lose track of who's waiting for what. For quick package holidays, it's more than you need.
+Choose Pipedrive if you plan complex trips and proposals often go quiet. Plan on Growth, since you'll want email sync, and check the seat price on its site for your three advisors. For simple package vacations, Less Annoying CRM is enough.
 
 ### 5. HubSpot
 
 - **Best for:** Agencies that get clients through a website
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** Website inquiries land straight in the CRM
 
-Say you wrote a post called "Seven quiet beaches in Puglia", and people are reading it. Some of them would love for you to plan the whole thing. HubSpot helps you catch them.
+HubSpot combines a CRM with marketing tools, so it's a natural match if people find you through your website or blog. You add a form to a page, such as a guide to quiet beaches in Puglia, and each reader who fills it in becomes a contact with their message attached.
 
-You add a form to the page. When someone fills it in, they show up in your CRM with a message, and you can send them a link to book a call. You'll also get a notification when they open your email, which is a nice time to pick up the phone.
-
-Two people can use it for free. If there are three of you, someone will have to be very generous, or you'll move to Starter.
+From there, you can send a link to book a call. HubSpot also tells you when someone opens your email, which helps you time a follow-up. The free plan covers two people, so an agency of three needs Starter.
 
 Here are HubSpot's main features:
 
@@ -238,29 +226,28 @@ Here are HubSpot's main features:
 - **Mobile app:** for iPhone and Android
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Forms, chat, and booking links work together
-- It's free for two people and up to 1,000 contacts
-- Breeze can prep you for a call, so you don't mix up Greg and the other Greg
+- **From website visit to booked call:** Forms, live chat and booking links are connected, so inquiries don't get lost in an inbox.
+- **Generous free plan for two:** It includes up to 1,000 contacts.
+- **AI help before calls:** Breeze can sum up a client's history, so you're ready to talk about their last trip.
 
-Here are some cons:
+**Cons**
 
-- Automatic follow-ups need Professional, from $100 a seat plus $1,500 for onboarding
-- You'll build itineraries in another tool
-- There's a lot in there that a small agency won't touch
+- **Automatic follow-ups cost a lot more:** They need Professional, from $100 a seat plus $1,500 for onboarding.
+- **Trips are planned elsewhere:** Its site doesn't list an itinerary builder.
+- **Many features you may not use:** A small agency will only need a part of it, and the menus take some learning.
 
-Overall, it's a good choice if your website brings people in. Three advisors pay $60 a month on Starter.
+HubSpot is a good choice if your website already brings in inquiries or you plan to work on that. Three advisors pay $60 a month on Starter. If most of your business comes from referrals and repeat clients, a simpler contact manager costs less.
 
 ### 6. Zoho CRM
 
 - **Best for:** Three people and no budget
 - **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
-- **What I like:** Free for exactly the size of agency we're talking about
 
-Zoho CRM doesn't know anything about travel, but you can bend it a bit. Make every trip a deal, name it "Greg and Linda, Madeira, May", and use the closing date for the final payment.
+Zoho CRM is a general CRM that you can shape to your business. It has no travel features, but the basics adapt well. You could treat each trip as a deal, name it after the client, destination and month, and use the closing date for the final payment.
 
-It'll cost you an evening or two. There are a lot of menus, and some of them lead to more menus. But three people get contacts, deals, and simple automations for nothing.
+Set aside an evening or two to arrange it, since there are many menus and settings. In return, three people get contacts, deals and simple automations at no cost.
 
 Here are Zoho CRM's main features:
 
@@ -273,35 +260,34 @@ Here are Zoho CRM's main features:
 - **Blueprint:** guides every deal through the same steps, from Professional
 - **AI agents, call transcripts, and writing help:** from Professional
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- Three people pay nothing
-- Automations are included on Free
-- The first paid plan is cheap
+- **Free for a team of three:** The free plan covers three users, while HubSpot's stops at two.
+- **Automation without paying:** You can automate a payment reminder on the free plan.
+- **An affordable next step:** Standard adds automatic follow-ups and calling for $14 a user.
 
-Here are some cons:
+**Cons**
 
-- You set up all the travel parts yourself
-- Free stops at 5,000 records
-- It can feel busy if you only want names and notes
+- **You set up the travel parts yourself:** Fields for passports, preferences and trip dates all have to be added.
+- **A cap on records:** Free holds 5,000, and that covers every type of record together.
+- **More complex than a contact list:** If you only want names, notes and reminders, the interface can feel busy.
 
-Overall, it's the one to try if you've got more time than money. Three advisors pay $0 on Free.
+Zoho CRM is a sensible start if you have more time than budget. Three advisors pay $0 on Free, or $42 a month on Standard. If nobody in the agency enjoys setting up software, Less Annoying CRM will be ready much sooner for about the same price as Standard.
 
 ### 7. Omniscient
 
 - **Best for:** Selling retreats, conferences, and group trips to companies
 - **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** It finds the person who plans the company trip
 
-One retreat for a software company could be 60 people, two coaches, a hotel, and a boat. If it goes well, they'll want another one next year.
+[Omniscient](/) is an agentic CRM for business-to-business sales, so it helps with the corporate side of an agency. A single retreat could be 60 people with a hotel and activities, and a company that enjoyed it may want another one next year.
 
-The hard part is finding them. The person in charge is usually an office manager or a head of people, and they've never heard of you. With [Omniscient](/), you'd type something like "heads of people at software companies in Denver with 50 to 200 employees", and Otto, our AI agent, [builds the list](/product/find-leads/) with verified work emails. It writes the first email and the follow-ups as well, and they go out from your own mailbox.
+The hard part is reaching the person who plans these trips, often an office manager or a head of people. You can ask for "heads of people at software companies in Denver with 50 to 200 employees", and Otto, the AI agent, [builds the list](/product/find-leads/) with verified work emails. It also writes the first email and the follow-ups, which go out from your own mailbox.
 
-Then you talk to them, and they tell you a hundred things. It's 60 people, in June, with good wifi, and nobody wants to do trust falls. On Pro, Otto writes those down after the call and shows you the sentence each one came from:
+On Pro, Otto takes notes from your calls and picks out what the customer needs, such as the group size, the month and the budget. Each fact is shown with the sentence it came from:
 
 ![Facts Otto collected about a customer, each with the sentence it came from](/assets/blog/product/facts-with-quotes.webp "What they need, by when, and what they said about it")
 
-And if you spot the right office manager on LinkedIn, you can save them from the page you're on. The Chrome extension looks up their work email for you.
+If you come across the right person on LinkedIn, the Chrome extension can save them from the page and look up their work email:
 
 ![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Save the person who books the retreat")
 
@@ -325,19 +311,19 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- You can go looking for group trips when it's a quiet month
-- Follow-ups stop by themselves when someone replies
-- On Pro, you can [ask it](/product/ask-ai/) which companies wanted to travel in June
+- **A way to fill slower months:** You can look for group business yourself, where most travel tools wait for inquiries.
+- **Outreach is included:** Follow-ups go out from your mailbox and stop when someone replies, from the first plan.
+- **Remembers what companies said:** On Pro, you can [ask it](/product/ask-ai/) which ones wanted to travel in June.
 
-Here are some cons:
+**Cons**
 
-- It finds people at companies, so it won't find you honeymooners
-- It doesn't make itineraries, take bookings, or track commissions
-- Call notes and asking Otto need Pro, at $139 a seat
+- **Doesn't find leisure travelers:** It looks for people at companies, so it won't bring you honeymooners.
+- **No travel tools:** It doesn't make itineraries, take bookings or track commissions.
+- **Call notes cost more:** They're on Pro, along with asking Otto, at $139 a seat.
 
-Overall, get this if company travel is a real part of your business, or you'd like it to be. Three seats are $117 a month on Email, but one seat for the person who does groups is $39. For families and couples, Travefy is a much better choice.
+Omniscient is worth it if company travel is a real part of your business, or you'd like it to be. Three seats cost $117 a month on Email, though you may only need one, at $39, for the advisor who handles groups. For families and couples, Travefy is a much better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-travel-agencies&start=crm
@@ -345,45 +331,47 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ## What to write down about every client
 
-Whatever you pick, it'll only be as good as what you put in it. You don't need a 40-question form. I'd save these five things for everyone:
+A CRM is only as useful as the notes you put in it. A long questionnaire isn't necessary, because these five things cover most of what you'll need:
 
-- **Who's traveling:** Names as they are in the passport, birthdays, and when the passports run out
-- **What they can't do:** Stairs, boats, small planes, spicy food
-- **What they loved last time:** Be specific. "The cooking class in that lady's kitchen" is a lot more useful than "food"
-- **What went wrong:** So you don't send them back to it
-- **What's coming up:** A big birthday, an anniversary, a kid finishing school
+- **Who's traveling:** Names as they appear in the passport, birthdays, and passport expiry dates
+- **What to avoid:** Stairs, boats, small planes, certain foods
+- **What they loved last time:** Be specific. "The cooking class in Bologna" tells you more than "food"
+- **What went wrong:** So you can avoid the same hotel or supplier
+- **What's coming up:** A big birthday, an anniversary, a child finishing school
 
-That last one is a list of future trips. If Linda mentions that they'll be married 30 years next spring, put a reminder in for September. Nobody books a 30th anniversary in the same week. Well, Greg might.
+The last one is a list of future trips. If a client mentions that they'll be married 30 years next spring, set a reminder for September. A 30th anniversary trip takes time to plan, and you'll reach them before they start looking.
 
 ## How to get clients to book again
 
-A lot of agencies are wonderful right up until the plane takes off, and then they go quiet. I get it, because you've got the next family to look after. But a client who just had a great time is the easiest person to sell a trip to.
+After a trip, it's easy to move straight on to the next booking and lose touch with the client who just got home. That's a missed chance, because someone who had a great time already trusts you.
 
-Here's a plan you can copy:
+Here's a follow-up plan you can copy:
 
 ```steps
-1. Two days before they go: Send a short message with your number and the one thing people forget. Plug adapters are a good bet.
-2. Halfway through: Ask if everything's okay. If the room smells, you'd like to hear it now, while you can still fix it.
+1. Two days before they go: Send a short message with your number and one thing people often forget, such as a plug adapter.
+2. Halfway through: Ask if everything's okay. If there's a problem with the room, you still have time to fix it.
 3. Three days after they're home: Call them. Ask for the best part and the worst part, and write down both.
 4. Three weeks later: Send one idea that fits the best part.
-5. The same week next year: Remind them where they were a year ago.
+5. The same week next year: Remind them where they were a year ago, since many people plan trips around the same time each year.
 ```
 
-The call on day three is the one I'd never skip, since it tells you what to write in week three. It could look like this:
+The call on day three matters most, since it tells you what to suggest in week three. If a client loved a cooking class and gets seasick, your message could look like this:
 
-> Hi Linda, I keep thinking about your cooking class. There's a small farm in Puglia where you pick the vegetables in the morning and cook them for lunch. No boats at all. Shall I check the first week of May?
+> Hi Linda, it was lovely to hear about your cooking class. There's a small farm in Puglia where you pick the vegetables in the morning and cook them for lunch, and you can get there without a boat. Shall I check the first week of May?
 
-It's one idea, it's about her, and it's really easy to answer. A brochure with 48 pages can't do that.
+It offers one idea, it's based on what she told you, and she can answer it in a few words. That usually works better than a general brochure.
 
-In your CRM, make these five reminders the moment a trip is paid for. Then it's done, and you don't have to remember to remember.
+Set up all five reminders in your CRM as soon as a trip is paid for. That way, the follow-up still happens in your busiest weeks.
 
 ## Which CRM is best for travel agencies?
 
-For most small agencies, it's Travefy, because the itineraries and the client notes are in one place. If you've already got itineraries sorted, Less Annoying CRM is cheap and it'll keep your promises for you. If everyone writes to you on WhatsApp, go with Kommo.
+For most small agencies, it's Travefy, because the itineraries and the client notes are in one place. If you're happy with your itinerary tool, Less Annoying CRM is a low-cost way to stay on top of clients. If most of them write to you on WhatsApp, go with Kommo.
 
-And if you'd like to plan more trips for 60 people and a boat, [let Otto find the companies](/).
+And if you'd like to plan more company retreats, [Omniscient can find the companies](/).
 
-You might also like these posts:
+Whichever you choose, try it with one real client and one real trip before you move everyone over. You'll know within a week whether it fits the way you work, and your clients will feel the difference.
+
+You might also find these useful:
 
 - [Pipedrive review](/blog/pipedrive-review/)
 - [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/)
@@ -395,10 +383,10 @@ Q: What CRM do travel agents use?
 A: Some use a travel tool with a CRM inside, such as Travefy. Others use a regular CRM, such as Less Annoying CRM or Pipedrive, next to their itinerary software.
 Q: Is there a free CRM for travel agents?
 A: Zoho CRM is free for three people, and HubSpot is free for two. You'd make your itineraries in another tool.
-Q: How do I get repeat travel clients?
-A: Call them three days after they're home and ask what they loved. Then send one idea that fits it about three weeks later. It's a small thing, and most people are happy you remembered.
+Q: How do travel agencies get repeat clients?
+A: Call them three days after they're home and ask what they loved. Then send one idea that fits it about three weeks later. Most people are pleased that you remembered.
 ```
 
 ```cta
-Find the companies planning their next retreat. Your trial comes with 300 verified contacts.
+Find companies that are planning their next retreat, and the person to talk to. Your trial comes with 300 verified contacts.
 ```

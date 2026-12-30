@@ -35,9 +35,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Ask across calls and emails, with quotes; briefs before meetings",
+      "claim": "Ask across calls and emails, with quotes; briefs before meetings; both from the Pro plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/product/meetings/"
+      "evidence": "https://tryomniscient.com/product/ask-ai/, https://tryomniscient.com/product/meetings/ and docs/omniscient-description.md"
     }
   ]
 }

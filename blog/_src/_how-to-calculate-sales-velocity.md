@@ -11,52 +11,48 @@ summary: "What sales velocity means, how to work it out from four numbers, and w
 
 # What Is Sales Velocity? Formula and Examples
 
-Two business owners meet at a barbecue, and after the second burger they compare pipelines. Both have $120,000 in open deals. Both win about one in four. It's a tie, and they go back to arguing about the grill.
+Two companies can each have $120,000 in open deals and win one in four of them, yet earn money at very different speeds. If the first closes a deal in 30 days and the second needs 180, the first one brings in the same revenue six times faster.
 
-But it isn't a tie. One of them closes a deal in a month, and the other needs half a year. So the first one makes the same money six times faster, and can use it to pay people, buy things, and get a better grill.
-
-Sales velocity is the number that shows you that difference.
-
-In this post, I'll give you the formula, walk through an example you can copy with your own numbers, and show you which part is usually the easiest to improve. You'll need four numbers and the calculator on your phone.
+Sales velocity is the number that shows this difference. This guide gives you the formula, two worked examples to copy with your own figures, and a suggested order for improving your result. You'll need four numbers and a calculator.
 
 ## What is sales velocity?
 
-**Sales velocity is how much money your open deals bring in per day, on average.** You get it from four things: how many deals you have, what they're worth, how many you win, and how long they take.
+**Sales velocity is how much money your open deals bring in per day, on average.** It combines four things: how many deals you have, what they're worth, how many you win and how long they take.
 
-You might also hear it called pipeline velocity. A pipeline is just all of your open deals, lined up by how close they are to a yes.
+You might also hear it called pipeline velocity. A pipeline is all of your open deals, arranged by how close they are to a decision.
 
-On its own, a pipeline number can fool you. "$120,000 in open deals" sounds lovely, but it doesn't say how much of it you'll win or when. Sales velocity adds both.
+The total value of a pipeline says nothing about how much of it you'll win, or when. Sales velocity adds both, so it gives you a more realistic view of what your sales work produces.
 
 ## What is the sales velocity formula?
 
-Here it is:
+The formula multiplies three numbers and divides by the fourth:
 
 > **Sales velocity = (number of deals × average deal value × win rate) ÷ length of your sales cycle in days**
 
-Your win rate is the share of finished deals that you won. Your sales cycle is how many days it takes to get from the first real conversation to a signature.
+Your win rate is the share of finished deals that you won. Your sales cycle is the number of days from the first real conversation to a signature.
 
-The top half of the formula tells you how much money you can expect from the deals you have. The bottom half spreads it over the days it takes to get there.
+The top half tells you how much money you can expect from the deals you have. The bottom half spreads that amount over the days it takes to win them.
 
 ## How do you calculate sales velocity?
 
-Let's say you rent out photo booths for company parties. You know, the ones with the feather boas and the giant sunglasses. Right now you have:
+Say you rent out photo booths for company events. Right now you have:
 
 - 40 open deals
 - $3,000 for an average booking
 - A 25% win rate
-- 30 days from the first chat to a signed booking
+- 30 days from the first conversation to a signed booking
 
-First, work out the top half. 40 deals × $3,000 is $120,000. You'll win about a quarter of that, so 25% of $120,000 is $30,000.
+Start with the top half. 40 deals × $3,000 is $120,000. You win about a quarter of that, so 25% of $120,000 is $30,000.
 
 Then divide by the days. $30,000 ÷ 30 is **$1,000 per day**.
 
-So your sales work brings in around $1,000 a day, or $30,000 over a month. If you need $25,000 a month to pay everyone and keep the sunglasses clean, you're in good shape. If you need $45,000, you now know that something has to change, and you found out before the bank did.
+Your sales work brings in around $1,000 a day, or $30,000 over a month. If your costs are $25,000 a month, you're covering them. If you need $45,000, you can see the shortfall now and plan how to close it.
 
-And the friend from the barbecue, with the same deals and a cycle of 180 days? That's $30,000 ÷ 180, or about $167 a day.
+The second company from the introduction has the same deals and a cycle of 180 days. Its velocity is $30,000 ÷ 180, or about $167 a day.
 
 ## Where do you find your four numbers?
 
-Look at your last three months. If you only close a few deals in that time, use six.
+Use your last three months of sales. If you only close a few deals in that time, use six months so that one unusual deal doesn't distort the result.
 
 ```graphic
 kind: cards
@@ -67,18 +63,18 @@ check | Win rate | Deals won ÷ (deals won + deals lost)
 clock | Sales cycle | Average days from the first real conversation to the signature
 ```
 
-A few tips, because each of them has a little trap:
+A few details make each number more reliable:
 
-- **Number of deals:** Be honest here. If nobody's heard from them since the summer party, I'm sorry, but that deal is a memory now.
-- **Average deal value:** Use deals you've won. The amounts on open deals tend to be a bit hopeful.
-- **Win rate:** Only count deals that are finished. If you won 10 and lost 30, that's 10 ÷ 40, so 25%.
-- **Sales cycle:** Start counting from the first real conversation. If you count from the day you added them to a list, your cycle will look much longer than it is.
+- **Number of deals:** Count only deals where the buyer is still in contact with you. Old deals raise your velocity without bringing in any money.
+- **Average deal value:** Use deals you've won. Amounts on open deals are estimates, and they tend to come down before the signature.
+- **Win rate:** Count only finished deals. If you won 10 and lost 30, that's 10 ÷ 40, or 25%.
+- **Sales cycle:** Start from the first real conversation. If you count from the day someone was added to a list, the cycle will look longer than it is.
 
-There's some room to disagree on all of these. That's fine! Just pick one way to count and stick with it, because you'll mostly be comparing yourself with last month.
+Other teams may define these slightly differently, and that's fine. Choose one method and keep it, since you'll mostly be comparing yourself with your own earlier results.
 
 ## What happens when you improve each number?
 
-This is my favorite part. Take the photo booths and make each number 10% better, one at a time:
+This is where the formula becomes useful for planning. Here's the photo booth company with each number made 10% better, one at a time:
 
 | What you change | The math | Per day |
 |---|---|---|
@@ -89,21 +85,19 @@ This is my favorite part. Take the photo booths and make each number 10% better,
 | 10% shorter cycle | 40 × $3,000 × 0.25 ÷ 27 | $1,111 |
 | All four | 44 × $3,300 × 0.275 ÷ 27 | $1,479 |
 
-One small change gets you about a tenth more. Do all four and you're up by nearly half, and none of your customers would even notice.
+One small change adds about a tenth. All four together add nearly half, because the improvements multiply each other.
 
-They don't take the same amount of work, though. Finding four more companies that want a photo booth means a lot of emails. Cutting three days off a 30-day cycle might just mean sending the quote the day they ask for it.
+The effort behind each change differs, though. Finding four more companies that need a photo booth takes a lot of outreach. Taking three days off a 30-day cycle might only mean sending the quote on the day they ask for it.
 
 ## How do you use it to compare customers?
 
-One number for the whole business is a good start. But it gets a lot more useful when you split it.
+One figure for the whole business is a good start. Splitting it by customer type shows you where your time earns the most.
 
-Your photo booth company has two kinds of customers. There are event agencies, with big bookings and fancy offices. And there are local venues, which book small and pay on time. You've always thought the agencies were the ones keeping you afloat.
-
-Let's check:
+Say the photo booth company serves two groups. Event agencies book rarely but spend more each time. Local venues book smaller events and decide quickly.
 
 ```graphic
 kind: table
-# Which customers pay the rent?
+# Velocity by customer type
 What you have | Event agencies | Local venues
 Open deals | 10 | 30
 Average value | $6,000 | $2,000
@@ -114,77 +108,73 @@ Velocity | $200 a day | [+ $900 a day]
 
 For the agencies, that's 10 × $6,000 × 0.2 ÷ 60, which is $200 a day. For the venues, it's 30 × $2,000 × 0.3 ÷ 20, which is $900.
 
-So the little bookings bring in more than four times as much per day. Who knew?
+The smaller bookings bring in more than four times as much per day. Agencies can still be good customers, but this result suggests answering venues first and looking for more of them.
 
-You don't have to break up with the agencies over this. But when both of them leave you a voicemail, you know who to call back first.
-
-If your deals are very different from each other, always split them like this. Mix them together and you'll get an average that isn't true for anyone.
+Whenever your deals vary a lot in size or speed, split them this way. A single average can hide the group that's doing well and the one that needs attention.
 
 ## How can you increase your sales velocity?
 
-You have four numbers to work on. Here's the order I'd try them in.
+You have four numbers to work on. This order starts with the changes that usually cost the least.
 
 ### 1. Make your sales cycle shorter
 
-Start here, because it's usually free. Open the last five deals you won and look for the longest quiet stretch in each one. There's a good chance it's the same spot every time. Maybe they were waiting for your quote, or for their boss, or nobody had agreed on a next step.
+Open the last five deals you won and look for the longest gap in each one. The delay often happens at the same point, such as waiting for your quote, waiting for a manager's approval or having no agreed next step.
 
-Then fix that spot:
+Then fix that point:
 
-- Send the quote the same day, even if it's a simple one.
-- Ask "Who else needs to see this?" in the first call.
-- Before you hang up, put the next call in both calendars.
+- **Send the quote the same day,** even if it's a simple version, so the buyer can decide while interest is high.
+- **Ask "Who else needs to see this?" on the first call,** so approvals don't surprise you later.
+- **Book the next call before you hang up,** so neither side has to chase the other.
 
 ### 2. Win more of the deals you have
 
-You can get better at selling, which is worth doing and takes a while. Or you can stop chasing deals you were never going to win, and you can start that today.
+Better sales skills will raise your win rate over time. You can also act sooner by spending less effort on deals that were never likely to close.
 
-Look at your last ten losses. If seven of them were companies that wanted a booth for under $500, you've found your problem. Mention your starting price earlier, and those people will thank you and move on.
+Look at your last ten losses. If seven of them wanted a booth for under $500, your starting price is coming up too late. Mention it earlier, and those buyers can look for something that suits their budget.
 
-This one has a funny side effect. When you drop hopeless deals, your number of deals goes down while your win rate goes up, so your velocity may not move much at first. What you get is time, and you can spend it on better deals.
+When you remove poor fits, your number of deals falls as your win rate rises, so your velocity may not move much at first. The benefit is time, which you can spend on deals with a better chance.
 
 ### 3. Make each deal a bit bigger
 
-Offer something larger next to the usual thing. For the photo booths, that could be a second booth, printed photos, or a yearly deal for every office party. Lots of people will say no. Some will say "oh, you do that?"
+Offer a larger option alongside your usual one. For the photo booth company, that could be a second booth, printed photos or a yearly agreement that covers every office event. Some buyers will say no, and others will choose an option they didn't know you had.
 
 ### 4. Find more deals
 
-More outreach, more introductions, more follow-up with the people who said "maybe next year". It works, and it also takes the most hours. That's why it's last on my list.
+You can reach out to more companies, ask for introductions and follow up with people who said "maybe next year". This works, but it also takes the most hours, which is why it comes last here.
 
-If you've already fixed the first three and you just don't have enough people to talk to, move it to the top.
+If the first three are already in good shape and you simply need more buyers to talk to, start with this one.
 
 ## What can't sales velocity tell you?
 
-It's a good number, but it's only one number. It won't tell you:
+It's a helpful summary, and there are a few questions it can't answer:
 
-- **When the money arrives.** It counts signatures, and some customers take their time with invoices.
-- **If customers stay.** You can sell quickly to the wrong people. They'll cancel quickly, too.
-- **Who your best salesperson is.** If Mia gets the agencies and Tom gets the venues, Tom will win every month, and it won't be fair.
-- **What you'll make next month.** With a 60-day cycle, most of next month's money comes from deals that are already halfway there. You'd want a forecast for that.
+- **When the money arrives.** It counts signatures, and some customers take weeks to pay.
+- **Whether customers stay.** Selling quickly to companies that don't fit can lead to early cancellations.
+- **Who your best salesperson is.** Someone who handles venues will show a higher number than someone who handles agencies, whatever their skill. Compare people only when they sell to similar customers.
+- **What you'll sell next month.** With a 60-day cycle, much of next month's revenue comes from deals already in progress. A forecast is the better tool for that.
 
-It also gets jumpy when you don't have many deals. With four of them, one lucky week makes you look like a genius. I'd wait until you have 20 or so.
+It's also less reliable when you have few deals. With four of them, one win changes the result a lot. Waiting until you have about 20 gives you a steadier figure.
 
 ## Common mistakes when you calculate it
 
-These are easy to make, and easy to fix:
+If your result looks surprising, check these first:
 
-- **Leaving dead deals in.** They push your number up, and it feels great until you look at your bank account.
-- **Mixing up days and months.** If your cycle is in days, your answer is per day. Multiply by 30 for a rough month.
-- **Typing 25 for a 25% win rate.** Use 0.25. If your calculator says you make $100,000 a day, this is why.
-- **Closing deals late.** If a customer said no on the 3rd and you mark it on the 24th, your cycle and your win rate are both off.
+- **Old deals still in the count:** They push the number up without adding revenue. Close them before you calculate.
+- **Days mixed with months:** If your cycle is in days, the answer is per day. Multiply by 30 for an approximate month.
+- **Typing 25 for a 25% win rate:** Use 0.25. Otherwise the example above gives $100,000 a day instead of $1,000.
+- **Closing deals late:** If a customer declined on the 3rd and you mark it on the 24th, your sales cycle will be wrong.
 
-That last one is really a typing problem. Nobody loves updating deals after a long day, so it doesn't get done.
+The last one is common because updating records is easy to postpone. A spreadsheet works if you fill it in regularly, and it only needs the name, value, start date and end date of each deal, plus whether you won.
 
-It helps if your CRM keeps track by itself. We make [Omniscient](/product/meetings/), and it puts your synced emails and meetings on the customer's timeline as they happen. On the Pro plan, it can suggest a new stage or amount after a call, too. You can scroll back through a deal and see where it went quiet:
+A CRM can take over part of that work. [Omniscient](/product/meetings/), for example, adds synced emails and meetings to the customer's timeline as they happen. On the Pro plan, it can also suggest a new stage or amount after a call. You can scroll back through a deal to see where contact stopped:
 
-![The timeline of a deal in Omniscient with emails, calls and meetings in order](/assets/blog/product/deal-timeline.webp "Look for the gaps between the dots")
-
-A spreadsheet with four columns will do the job as well, if you're good about filling it in. Name, value, start date, end date. That's all you need.
+![The timeline of a deal in Omniscient with emails, calls and meetings in order](/assets/blog/product/deal-timeline.webp "A deal timeline in Omniscient, which makes long gaps between contacts easy to spot")
 
 ## Final thoughts
 
-Sales velocity squeezes your whole pipeline into one number: what it earns you per day. Work it out once a month, and see if it's going up or down.
+Sales velocity turns your pipeline into one figure: what it earns per day. Work it out once a month and compare it with the month before, and you'll know whether your changes are helping.
 
-If you only do one thing after reading this, open the last deal you won and find the longest gap between two messages. Then ask yourself what everyone was waiting for. If the answer is "me", that's great news, because it's the easiest one to fix.
+For a first step, open the last deal you won and find the longest gap between two messages. Ask what everyone was waiting for. If it was something on your side, such as a quote or an answer, you've found an improvement you can make this week.
 
 ```faq
 Q: What is sales velocity?
@@ -193,12 +183,12 @@ Q: What is the formula for sales velocity?
 A: Multiply your number of deals by your average deal value and your win rate, then divide by the length of your sales cycle in days. For example, 40 deals × $3,000 × 25% ÷ 30 days is $1,000 per day.
 Q: What is a good sales velocity?
 A: One that covers what you need. Multiply it by the days in a month and compare that with your target. After that, compare it with your own number from last quarter.
-Q: How often should I measure sales velocity?
-A: Once a month is plenty for a small team. Use the last three months of deals, so one strange week doesn't change everything.
-Q: How can I increase sales velocity?
+Q: How often should you measure sales velocity?
+A: Once a month is enough for a small team. Use the last three months of deals, so one unusual week doesn't change everything.
+Q: How can you increase sales velocity?
 A: Shorten the wait between steps, spend your time on deals that fit, offer a bigger option, or find more deals. The first one is often the quickest.
 ```
 
 ```cta
-See where your deals go quiet, and get them moving again.
+See where contact stops in each deal, so you know which buyers to follow up with next.
 ```

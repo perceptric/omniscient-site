@@ -128,7 +128,7 @@ For a fund of five, Scale is the most practical starting point. Essential leaves
 Three questions to ask on the sales call:
 
 1. **What's the minimum contract?** Every plan has one, and the page doesn't say how big it is. For a five-person fund, this may matter more than the seat price.
-2. **Do we need our own PitchBook license?** Yes, for that link to work. Its cost comes on top of Advanced.
+2. **What will the PitchBook link cost in total?** You need your own PitchBook subscription for it to work, and that comes on top of Advanced.
 3. **What does moving in cost?** Standard onboarding is included, with data import, and there's no required setup fee. Extra custom work is priced separately, and moving from an older CRM can take longer.
 
 The pricing page doesn't mention a free trial, so plan on a demo.
@@ -212,7 +212,7 @@ Affinity does a difficult job well. For a venture or private equity firm of abou
 
 Very small firms should ask about the contract minimum early, and compare Dex or folk while they're at it. Sales teams will get more from a CRM made for selling.
 
-If you're still unsure, look at your last few investments and note how each one reached you. If several came through someone at the firm, Affinity is well worth an hour of your time. Good luck with the decision!
+If you're still unsure, look at your last few investments and note how each one reached you. If several came through someone at the firm, Affinity is well worth an hour of your time. Whichever way you go, you'll have a clearer picture of where your best deals come from.
 
 ```faq
 Q: What is Affinity CRM used for?

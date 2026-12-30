@@ -11,110 +11,98 @@ summary: "What inbound sales is, how to sort and answer the people who come to y
 
 # What Is Inbound Sales? Process and Examples
 
-Imagine you own a shoe store. A woman walks in, picks up a pair of boots, and says, "Do you have these in a 39?"
+When someone fills in your contact form, they've already noticed a problem and picked you as a company that might solve it. What happens in the next few hours has a big effect on whether they buy from you or from the next company on their list.
 
-You look up, smile, and say, "Great question! Someone will get back to you by Friday."
-
-You'd never do that. But it's what a lot of companies do with their contact form. Someone walks in, more or less, holding the boots. And they get an automatic email and three days of nothing.
-
-It isn't because anyone's lazy. A form just doesn't look like a person standing in front of you.
-
-So in this post, we'll look at how to treat it like one. I'll explain what inbound sales is and go through the four steps, with a real conversation to follow along. Then we'll work out what a slow answer might be costing you.
+This guide helps you set up a simple process for those people. It explains what inbound sales is, walks through four steps with sample emails you can adapt, and shows how to work out what slow replies cost your business.
 
 ## What is inbound sales?
 
-**Inbound sales is selling to people who contacted you first.** They filled in a form, called you, asked for a demo, started a free trial, or replied to something you posted.
+**Inbound sales is selling to people who contacted you first.** They filled in a form, called you, asked for a demo, started a free trial or replied to something you posted.
 
-You didn't have to go and find them. Your job is to answer quickly, find out what they need, and help them decide.
+People who get in touch this way are called inbound leads. You didn't have to search for them, so your job is to answer quickly, find out what they need and help them decide.
 
-People who get in touch like this are called inbound leads. They're lovely to have, because they've already got a problem and they already think you might be able to fix it.
-
-The catch is that you're probably not the only one they wrote to.
+They're often easier to talk to than someone who has never heard of you, because they already have a problem in mind. They may also be writing to several suppliers at once, which is why speed and a useful first conversation matter so much.
 
 ### Is inbound sales the same as inbound marketing?
 
-They're neighbors. **Inbound marketing** is everything that gets people to your door, like articles, videos, search results, and happy customers who talk about you. **Inbound sales** starts when someone knocks.
+They're closely linked, and each covers a different part of the customer's path. **Inbound marketing** is everything that brings people to you, such as articles, videos, search results and recommendations from happy customers. **Inbound sales** starts once someone gets in touch.
 
-It's useful to know which one you're having trouble with:
+Knowing which part needs work saves you from fixing the wrong one:
 
-- **Nobody's getting in touch:** That's a marketing problem.
-- **Lots of people get in touch, but few of them buy:** That's a sales problem, and this post should help.
+- **Few people get in touch:** Look at your marketing first, because sales has nobody to answer yet.
+- **Many people get in touch, but few buy:** Look at your sales process. The steps below will help.
 
-And if you're the one who starts the conversation, by calling or emailing someone who's never heard of you, that's **outbound sales**.
+If you start the conversation yourself, by calling or emailing someone who doesn't know you, that's **outbound sales**.
 
 ## What does the inbound sales process look like?
 
-I like to keep it to four steps: sort, answer, ask, and help them choose.
-
-Let's say Dev works for a company that makes staff uniforms. It's Wednesday, and four messages have come in since lunch.
+The process has four steps: sort, answer, ask, and help them choose. To see how it works in practice, say you sell staff uniforms and four messages arrive in one afternoon.
 
 ### Step 1: Sort out who wrote to you
 
-Not everyone who fills in a form is a customer. Some are students, some want to sell you something, and one is always looking for a different company with a similar name.
+Some of the people who fill in a form will never be customers. They may be students, or suppliers who want to sell something to you. Sorting first means your best leads don't wait behind everyone else.
 
-So Dev asks two quick questions about each one. Are they a good fit? And what did they actually ask for?
+Two questions are enough. Is this company a good fit for what you sell? And what did the person ask for?
 
 ```graphic
 kind: table
-# Dev's four messages
-Who | What they did | What Dev does
-A hotel group with 220 staff | Asked for a price and samples | [+ Call them now]
+# How to sort four new messages
+Who | What they did | What to do
+A hotel group with 220 staff | Asked for a price and samples | [+ Call now]
 A café with 6 staff | Asked for a price | [~ Email today with a link to order]
-A restaurant chain with 90 staff | Downloaded the size guide | [~ Friendly email tomorrow]
-A design student | Asked about fabrics for a project | [= Kind reply, two lines]
+A restaurant chain with 90 staff | Downloaded the size guide | [~ Send a short email tomorrow]
+A design student | Asked about fabrics for a project | [= Reply briefly]
 ```
 
-What someone did tells you a lot. A person who asks for a price is much further along than a person who downloads a guide. If you call the guide person five minutes later, you'll mostly just startle them.
+The request tells you how close someone is to buying. A person who asks for a price is usually much further along than a person who downloads a guide. Calling the second person within minutes can feel pushy, so a helpful email is a better start.
 
-And please do answer the student. It takes a minute, and someday they'll work somewhere that needs uniforms.
+It's still worth answering the student. A two-line reply takes a minute and leaves a good impression of your company.
 
 ### Step 2: Answer fast
 
-People write to you when the problem is right in front of them. An hour later, they're in a meeting. By the next day, they've half forgotten who they wrote to.
+People tend to write to you while they're working on the problem. A few hours later their attention has moved to something else, and another supplier may have called.
 
-So for your best leads, try to answer within an hour during the working day. If they left a number, call. It's a really nice surprise when a person rings five minutes after you've pressed "send".
+For your best leads, aim to answer within an hour during the working day. If they left a phone number, call them, because you'll learn more in five minutes of talking than in several emails.
 
-What if it comes in at 9 p.m.? You don't have to sell uniforms from your couch. A short note is enough:
+You don't need to work evenings to handle a message that arrives at 9 p.m. A short note is enough:
 
-> Hi Chiara, got your message! I'll call you tomorrow at 10. If another time is better, just tell me.
+> Hi Chiara, thanks for your message. I'll call you tomorrow at 10. If another time is better, just let me know.
 
-Now she knows that a real person has it, and she might hold off on writing to the next company.
+Chiara now knows that a real person has her request and when she'll hear more. That gives her a reason to wait for your call.
 
 ### Step 3: Ask before you explain
 
-She asked for information, so it's tempting to send all of it. The catalog, the fabric guide, the price list, the video from the trade show.
+When someone asks for information, it's tempting to send all of it: the catalog, the fabric guide and the full price list. Most of it won't apply to them, and they'll have to find the useful part themselves.
 
-But Dev doesn't know which part she needs yet. So here's what he writes to the hotel group:
+A couple of questions first will help you send the right thing. Here's what you could write to the hotel group:
 
 > Hi Chiara,
 >
-> Thanks for getting in touch! 220 people is a fun order.
+> Thanks for getting in touch about uniforms for your 220 staff.
 >
-> Before I bury you in fabric samples, can I ask two things? Is this for everyone, or mostly the front desk and the restaurant? And is there a date you need them by?
+> So I can send you the right samples, may I ask two things? Is this for everyone, or mostly the front desk and the restaurant? And is there a date you need them by?
 >
 > I'll call you at 11 tomorrow, or you can pick a time that suits you better here: [link]
 >
 > Dev
 
-She can answer that from her phone while she's waiting for the elevator.
+Both questions can be answered in one line, so a busy person is more likely to reply.
 
-Then on the call, there's one question that I'd always ask: "What made you get in touch this week?"
-
-There's nearly always a story. Maybe their old supplier closed. Or the new manager put on the vest, looked in the mirror, and said "absolutely not". That's what this whole sale is about, and it won't be on the form.
+On the call, one question is especially useful: "What made you get in touch this week?" The answer often reveals the real reason behind the purchase, such as a supplier that closed or a new manager who wants a different look. A form rarely captures that, and it tells you what your offer should focus on.
 
 ### Step 4: Help them choose
 
-She's comparing you with two or three others, so make that easy for her.
+Your lead is probably comparing you with two or three other companies. You can make the decision easier by answering the points they care about most.
 
-Chiara told Dev that the uniforms have to survive a hotel laundry, and that they need to be there by May 1. So he sends one page about those two things, and leaves out the history of the company.
+Say the hotel group told you that the uniforms must survive a hotel laundry and arrive by May 1. Send one page that covers those two points: how the fabric holds up to industrial washing, and a delivery schedule that meets the date. Leave the company history for another time.
 
-If there's something you're not the best at, tell her. Dev could say, "We don't do chef's jackets very well, so I'd get those from someone else." It's a strange thing for a salesperson to say, and that's why she'll believe the rest.
+Be open about what you don't do well. You could say, "Chef's jackets aren't our strength, so a specialist would serve you better for those." You may lose a small part of the order, but the buyer has good reason to trust the rest of what you say.
 
-And finish every conversation with a date. "Let me know what you think!" sounds friendly, but it leaves her with homework. "I'll call you Tuesday at 2, once you've had the samples for a few days" is a plan.
+Then finish every conversation with a date. "Let me know what you think" leaves the next step to a busy person. "Let's talk on Tuesday at 2, once you've had the samples for a few days" gives you both something to expect.
 
 ## How fast should you respond to an inbound lead?
 
-Here's a simple guide you could stick on the wall:
+The right speed depends on what the person asked for. Here's a starting point:
 
 ```graphic
 kind: rows
@@ -122,15 +110,15 @@ kind: rows
 Asked for a price or a demo | [+ Within the hour] | Call if you can, or email if you can't
 Started a free trial | [+ Same day] | Ask what they're hoping to get done
 Asked a question | [~ Same day] | Answer it properly, then ask one back
-Downloaded something | [~ Next day] | Send a short email, and don't call
-Wrote at night or on a weekend | [= Next morning] | A short "got it" is enough until then
+Downloaded something | [~ Next day] | Send a short email and skip the call
+Wrote at night or on a weekend | [= Next morning] | A short confirmation is enough until then
 ```
 
-You know your customers better than I do, so change the times if they don't fit. What matters is that you've decided. If nobody has, the answer turns into "whenever someone gets around to it".
+You know your customers best, so adjust the times to fit them. What helps most is writing the times down and agreeing on them, because then everyone on the team knows when a reply is late.
 
 ## What does a slow reply cost you?
 
-Let's put some numbers on it. Say you get 40 good leads a month, and each customer is worth $2,000.
+A small calculation can show whether reply time deserves your attention. Say you get 40 good leads a month, and each customer is worth $2,000.
 
 | | You answer the same day | You answer two days later |
 |---|---|---|
@@ -138,51 +126,53 @@ Let's put some numbers on it. Say you get 40 good leads a month, and each custom
 | You win | 10, or 25% | 6, or 15% |
 | Worth | $20,000 | $12,000 |
 
-That's four customers and $8,000 a month, and you didn't spend a cent more on ads.
+In this example, faster replies bring in four more customers and $8,000 more a month from the same number of leads.
 
-These numbers are only here to show you how the math works, so try it with your own. Take the leads from the last three months, and split them into "answered the same day" and "answered later". Then count how many became customers in each pile.
+These figures only show how the math works, so run it with your own:
 
-It might be a slightly uncomfortable half hour. It's also a great thing to bring to a meeting if you've been asking for help with the inbox.
+1. List your leads from the last three months.
+2. Split them into "answered the same day" and "answered later".
+3. Count how many in each group became customers, and divide by the size of the group.
+
+Keep in mind that your team may already answer the most promising leads first, which makes the fast group look better. Even so, a large gap is a good reason to speed up, and useful evidence if you need more help with the inbox.
 
 ## Where do inbound leads get lost?
 
-It's usually in one of these five places:
+Leads usually slip away at the points where nobody is clearly responsible. Check these five first:
 
-- **The shared inbox.** Everyone saw it, so everyone thought someone else had it. Give each lead to one person, by name.
-- **Friday afternoon.** Decide who's looking after new messages when the usual person is out.
-- **After the first reply.** You answered, they went quiet, and that was it. Write again after two days, and once more a week later.
-- **The handover.** Chiara tells her story to someone in marketing, and then sales calls and asks her everything again. Pass the notes along.
-- **The form itself.** Twelve boxes on a phone screen is a lot to ask. Name, email, and "What do you need?" will do, and you can ask about the rest when you talk.
+- **The shared inbox:** Everyone sees the message and assumes a colleague has it. Assign each lead to one person by name.
+- **Friday afternoons and days off:** Decide who covers new messages when the usual person is away.
+- **After the first reply:** Some people go silent because they got busy. Write again after two days, and once more a week later.
+- **The handover:** If marketing already asked about their needs, pass those notes to sales so the buyer doesn't have to repeat everything.
+- **The form itself:** Twelve fields is a lot to fill in on a phone. Name, email and "What do you need?" are enough to start, and you can ask the rest when you talk.
 
-If you only fix one, I'd start with the first. It's free, and you can do it today.
+If you only have time for one, start with the shared inbox. Giving every lead an owner costs nothing, and you can do it today.
 
 ## Do you need a CRM for inbound sales?
 
-Not on day one. If you get five leads a week, a shared list with a name next to each lead works fine.
+If you get about five leads a week, a shared list with a name next to each one works well. You can wait with a CRM until leads start to get missed.
 
-Once there are more of you, or more of them, it helps to have something that hands out the leads for you. That's one of the things a CRM does. It's software that keeps your contacts, conversations, and deals in one place.
+A CRM is software that keeps your contacts, conversations and deals in one place. Once several people answer leads, it can assign them automatically and show which ones still need a reply.
 
-Ours is called [Omniscient](/solutions/inbound/). When someone fills in your form, a [workflow](/product/workflows/) can pick an owner, tell them in Slack, and send a first email from their mailbox. Your inbox also puts the emails that are waiting for an answer at the top.
+[Omniscient](/solutions/inbound/) is an agentic CRM for B2B teams that covers this part of the process. When someone fills in your form, a [workflow](/product/workflows/) can choose an owner, alert them in Slack and send a first email from their mailbox. The inbox also puts emails that are waiting for an answer at the top, so older messages are harder to miss.
 
-![A workflow in Omniscient with a trigger and the steps that follow it](/assets/blog/product/workflow.webp "Set up the steps once, and they run for every new lead")
+![A workflow in Omniscient with a trigger and the steps that follow it](/assets/blog/product/workflow.webp "A workflow in Omniscient: the steps run each time a new lead arrives")
 
-You still have to make the call, though. No software can be as charming as you about 220 vests.
+It has no built-in phone dialer, so if your team spends most of the day on calls, a CRM designed around calling will suit you better. Whichever tool you choose, the conversation itself is still up to you.
 
 ## Is inbound sales enough on its own?
 
-For some businesses, it is. If you've got more good leads than you can answer, enjoy it.
+It can be, if you regularly get as many good leads as you can handle.
 
-But inbound only brings you the people who happen to be looking. You can't decide that you'd like to work with five hospitals this spring, and then have five hospitals fill in your form.
+The limit is that inbound only brings you people who are already looking. If you've decided that you want to work with five hospitals this spring, you can't count on five hospitals finding your form. You'll need to contact them yourself.
 
-So if you've got a wish list, you'll have to contact those companies yourself. A nice way to combine the two is to answer everyone who wrote to you first thing in the morning, and then spend an hour on the ones you've picked.
+Many teams can do both with a simple routine: answer everyone who wrote to you first thing in the morning, then spend an hour contacting companies you've chosen. Inbound leads come first because their interest fades faster.
 
 ## Final thoughts
 
-Inbound sales is a lot like being a good host. Someone's at the door, so you open it, ask what brought them, and show them the right thing.
+A good inbound sales process is simple: give each lead an owner, answer quickly, ask what they need and always agree on a next step.
 
-If you'd like to know how you're doing, find the last ten people who got in touch and write down how long each one waited for an answer. If a few of those make you wince, that's good news. It's one of the cheapest things you can fix.
-
-And the lady with the boots will be so pleased.
+To see where you stand, look up the last ten people who contacted you and write down how long each one waited for an answer. If some waited longer than you'd like, begin with the shared inbox and the reply times above. Small changes here can make a real difference, and the people who write to you will appreciate it.
 
 ```faq
 Q: What is inbound sales?
@@ -192,9 +182,9 @@ A: A hotel group asks a uniform company for a price. The salesperson calls withi
 Q: What is the difference between inbound and outbound sales?
 A: In inbound sales, the customer gets in touch first. In outbound sales, you do.
 Q: How quickly should you respond to an inbound lead?
-A: Try to answer within the hour if they've asked for a price or a demo, and on the same day for most others. They've probably written to other companies too.
+A: Try to answer within the hour if they've asked for a price or a demo, and on the same day for most others. They may have written to other companies too.
 Q: Is inbound sales easier than outbound sales?
-A: The first conversation usually is, because they already know what you do and they want to talk. It's harder to get enough leads, and to be the one they pick.
+A: The first conversation usually is, because the person already knows what you do and wants to talk. The harder parts are getting enough leads and being the company they choose.
 ```
 
 ```cta

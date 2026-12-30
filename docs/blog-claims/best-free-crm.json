@@ -82,7 +82,7 @@
     },
     {
       "id": "example",
-      "claim": "The plant company with 180 contacts and 20 open quotes, contact 251, 100 customers and 30 customers are illustrations",
+      "claim": "100 customers, ten people on Clarify, 30 customers and two hours a week are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -175,6 +175,12 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "extra-facts",
+      "claim": "Freshsales Pro with sequences $39 a user; Brevo free plan up to 300 emails a day; Bigin email connection from Express; Capsule Starter 30,000 contacts; Omniscient has no phone dialer",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md and docs/blog-features.md (https://www.freshworks.com/crm/pricing/, https://www.brevo.com/products/sales-platform/, https://www.bigin.com/pricing.html, https://capsulecrm.com/pricing/)"
     }
   ]
 }

@@ -11,40 +11,34 @@ summary: "What RevOps means, what the person does all week, one problem fixed fr
 
 # What Is Revenue Operations (RevOps)?
 
-If you've ever shared a house with a cat, you know this one. Everybody thinks somebody else fed it. So on Tuesday the cat gets three dinners, and on Wednesday it gets none.
+As a company grows, customers start to pass between teams. Marketing finds them, sales signs them and customer success looks after them. Each handover is a chance for something to get lost: a lead that nobody calls, or a new customer whose account isn't set up because nobody passed on the news.
 
-Nobody did anything wrong. There just wasn't a note on the fridge.
-
-Companies do this with customers. Marketing thinks sales is calling the new lead. Sales thinks marketing is still "warming them up". Customer success finds out about a big new customer when that customer emails to ask why nobody has set up their account.
-
-Revenue operations is the job of putting the note on the fridge.
-
-In this post, I'll explain what RevOps means, what a RevOps person does all week, and how to do a small version of it yourself. You won't need a new hire for that part, and you won't need to buy anything either.
+Revenue operations is the work of closing those gaps. After reading this guide, you'll know what RevOps covers, how to tell whether you need someone in the role, and how to do a small version yourself in five steps, without hiring anyone or buying new software.
 
 ## What is revenue operations?
 
-**Revenue operations, or RevOps, is the work of getting sales, marketing, and customer success to use the same data, the same steps, and the same tools, from the first hello to the renewal.**
+**Revenue operations, or RevOps, is the work of getting sales, marketing and customer success to use the same data, the same steps and the same tools, from the first contact to the renewal.**
 
-It can be a whole team, one person, or a couple of hours of the founder's week.
+It can be a whole team, one person or a couple of hours of the founder's week.
 
-RevOps people don't usually talk to customers much. They help the people who do. When a salesperson opens a lead and everything they need is already there, somebody in RevOps probably made that happen.
+RevOps people usually spend little time with customers. They support the colleagues who do. When a salesperson opens a new lead and finds the company details, the source and the earlier emails already there, that's the result of good RevOps.
 
 ## What does RevOps do?
 
-If you followed a RevOps manager around for a week, you'd see something like this:
+The work is a mix of analysis, agreements between teams and system upkeep. A typical week might look like this:
 
 ```graphic
 kind: rows
 # A week in RevOps
-> Five days, five small repairs
+> One example task for each day
 Monday | [= Numbers] | Work out why marketing counts 300 leads and sales counts 140
 Tuesday | [= Process] | Agree on what we need to know before a lead goes to sales
 Wednesday | [= Tools] | Connect the website form to the CRM, so nobody copies names
 Thursday | [= Data] | Merge 85 companies that are in there twice
-Friday | [= Planning] | Figure out how many deals next quarter's target needs
+Friday | [= Planning] | Work out how many deals next quarter's target needs
 ```
 
-So there are really four kinds of work in there:
+Most of these tasks belong to one of four areas:
 
 ```graphic
 kind: cards
@@ -52,19 +46,17 @@ kind: cards
 > And the question each one answers
 person | Process | Who does what, and when does a customer move on to the next person?
 check | Data | Is it correct, and does "customer" mean the same thing to everybody?
-gear | Tools | Do your apps talk to each other, or is a person carrying information between them?
+gear | Tools | Do your apps share information, or is a person carrying it between them?
 chart | Reporting | What do the numbers say, and what should we do about it?
 ```
 
-It's not glamorous work. Nobody claps when 85 duplicates disappear. But it's a bit like plumbing, in that you'd notice pretty fast if no one did it.
+Much of this happens in the background, and its value is easiest to see when it's missing. Reports stop matching, and people spend their time checking data instead of helping customers.
 
 ## An example of a problem RevOps can fix
 
-Let's say you work at a company that makes booking software for climbing gyms.
+Say you sell booking software to climbing gyms. Marketing published a free guide called "How to open a climbing gym", and many people downloaded it. Each of them was passed to sales.
 
-Marketing wrote a free guide called "How to open a climbing gym", and it's a hit. Every person who downloads it gets passed to sales. Sales calls them and finds out that most of them don't have a gym. They have a dream, a day job, and a really good pair of climbing shoes.
-
-After a few weeks of this, sales stops calling marketing's leads. Marketing notices and gets annoyed. Everybody's a little grumpy at the holiday party.
+When sales called, most of these people turned out to be exploring an idea, with no gym yet. After a few weeks, sales stopped calling marketing's leads, and the two teams disagreed about whose fault that was.
 
 A RevOps person would start by looking at what happened to last quarter's leads:
 
@@ -72,123 +64,119 @@ A RevOps person would start by looking at what happened to last quarter's leads:
 |---|---|---|---|
 | Downloaded the guide | 200 | 2 | 1% |
 | Asked for a demo | 60 | 12 | 20% |
-| Met us at a trade show | 40 | 4 | 10% |
+| Met at a trade show | 40 | 4 | 10% |
 
-Now it's a lot easier to have a calm conversation. The guide isn't bad, and sales isn't lazy. People who download it just aren't ready yet.
+The table moves the conversation from blame to facts. The guide does its job of attracting people who may need the software later, but they aren't ready for a sales call. Demo requests convert 20 times as often, so they deserve the fastest response.
 
-So you'd get both teams in a room for 30 minutes and agree on a new rule:
+In a 30-minute meeting, both teams could agree on three rules:
 
-1. People who download the guide get a friendly monthly email.
+1. People who download the guide get a helpful monthly email.
 2. When one of them says they've signed a lease, they go to sales.
 3. Anyone who asks for a demo gets a call the same day.
 
-That's it. You didn't buy any software, and nobody had to lose the argument. But somebody had to look at both teams at once to see it, and that's hard to do when you're sitting in one of them.
+This fix needed no new software. It did need someone to look at both teams' numbers together, which is difficult for a person who works in only one of them.
 
 ## What's the difference between RevOps and sales ops?
 
-Sales ops looks after the sales team. RevOps looks after everybody who deals with a customer, and the handovers between them.
+Sales ops looks after the sales team. RevOps looks after every team that deals with customers, along with the handovers between them.
 
-You'll run into a few similar job titles, so here's how they compare:
+Several related job titles overlap, so here's how they compare:
 
 | Job | What they look after | A question they'd ask |
 |---|---|---|
-| Sales operations | The sales team's process, tools, and targets | Are the territories fair? |
-| Marketing operations | Campaign tools, forms, and tracking | Did that ad bring anybody in? |
-| Customer success operations | Onboarding, renewals, and how accounts are doing | Who might leave this month? |
+| Sales operations | The sales team's process, tools and targets | Are the territories fair? |
+| Marketing operations | Campaign tools, forms and tracking | Did that ad bring in any leads? |
+| Customer success operations | Onboarding, renewals and how accounts are doing | Who might leave this month? |
 | Sales enablement | Training and materials for salespeople | Can everyone explain the new plan? |
 | **Revenue operations** | All of it, from the first contact to the renewal | Where do customers get stuck between us? |
 
-In a small company, one person might do three of these. If that's you, I hope they gave you a good chair.
+In a small company, one person might cover three of these. That can work well, as long as they agree with their manager on which one comes first when time is short.
 
 ## When do you need RevOps?
 
-You need to start doing the work when a second person starts selling, because that's when things begin to live in two heads. You need somebody with the job title a good while after that.
+The work begins when a second person starts selling, because information that used to be in one person's head now has to be shared. A dedicated hire usually makes sense much later.
 
-Here are some signs that it's time to give somebody the job:
+These signs suggest it's time to give someone the responsibility:
 
-- You ask "how many customers do we have?" and get two answers
+- You ask how many customers you have and get two different answers
 - A new lead waits a week because nobody knew it was theirs
 - Your best salesperson spends every Friday fixing a spreadsheet
-- New people ask how something works and hear three versions
-- Customers have to explain themselves all over again after they sign
+- New employees ask how something works and hear three versions
+- Customers have to explain their needs again after they sign
 
-If three of those sound familiar, pick a person. They don't need a new title, and it can be two hours a week. But it should have a name next to it. "We all look after it" is how the cat ends up with three dinners.
+If three of these sound familiar, choose one person to look after it. They don't need a new title, and two hours a week can be enough to start. Naming one person matters because shared responsibility often means that everyone assumes a colleague is handling it.
 
 ## How to do RevOps yourself in 5 steps
 
-You can do most of this with a sheet of paper and some coffee.
+You can do the first two steps on paper. The others build on them, so it's worth following the order.
 
 ### 1. Draw how someone becomes a customer
 
-Start with a stranger on the left and a happy customer on the right. Draw every step in between, and put one name under each step.
+Put a new contact on the left and a satisfied customer on the right. Draw every step in between, and write one person's name under each.
 
-You'll slow down at a couple of them. "So after they sign, it goes to... Sam? Or is that Lucy?" Circle those. That's where customers are getting lost.
+You'll probably hesitate at one or two steps because it isn't clear who takes over. Mark those. They're the places where customers are most likely to be forgotten, and they show you what to fix first.
 
 ### 2. Agree on what your words mean
 
-What's a lead? When does a lead turn into a deal? When do you stop calling somebody a customer?
+What counts as a lead? When does a lead become a deal? When do you stop calling someone a customer?
 
-Write one sentence for each and get everyone to agree. For the climbing gym company, it could be: "A deal is a gym with a signed lease that has seen a demo."
+Write one sentence for each and get everyone to agree. For the climbing gym example, it could be: "A deal is a gym with a signed lease that has seen a demo."
 
-It feels a bit silly to spend half an hour on this. But a lot of "your numbers are wrong" arguments are really two people using the same word for different things.
+Set aside half an hour for this. When two teams report different numbers, the cause is often that they use the same word for different things.
 
 ### 3. Pick one home for your customer data
 
-Everybody can keep their favorite tools. But there should be one place where each company and each person exists once, and the other tools should feed into it. For most companies, that's the CRM, which is the software that holds your customers and deals.
+People can keep the tools they like, as long as there's one place where each company and each person exists once and the other tools feed into it. For most companies, that's the CRM, the software that holds your customers and deals.
 
 ### 4. Stop copying things by hand
 
-Look for every spot where someone types something that's already written down somewhere else. The website form into the CRM. The call into the notes. The contract into the invoice.
+Look for places where someone retypes information that already exists. Common ones are website forms copied into the CRM and contract details copied into invoices. Every retyped line takes time and can introduce a mistake.
 
-Pick the one that happens most often and fix that first. Then do the next one next month.
+Fix the one that happens most often first, then take the next one a month later.
 
 ### 5. Choose five numbers and look at them together
 
-I'd go with these:
+These five cover the whole path from first contact to renewal:
 
 - How many new leads you got
 - How many turned into deals
 - How many of those deals you won
-- How long it took
+- How long it took to win them
 - How many customers stayed
 
-Look at the same five every month, with all the teams in the room. And when one of them drops, try to ask "what changed?" before "who did this?" You'll get much more honest answers.
+Review the same five every month with all the teams present. When one drops, start by asking what changed. People share more useful information when the question is about the process than when it's about who made a mistake.
 
 ## What tools do you need for RevOps?
 
-Fewer than you'd think. RevOps teams tend to collect software. There's one tool for emails, one for recording calls, one for finding contacts, and then one more to connect the others. After a while, a big part of the job is keeping them all on speaking terms.
+You may need fewer than you expect. As companies add separate tools for email, call recording and contact data, they also need ways to connect them, and keeping those connections working becomes part of the job. A small company can avoid much of that by starting with one CRM that covers several of these needs.
 
-If you're a small company, you can skip most of that by starting with one CRM that covers more of it.
+[Omniscient](/product/omniscience/) is an agentic CRM built around that idea. It keeps emails, meetings and deals together, so sales and customer success read the same history. It can [merge duplicates and fill in missing details](/product/clean-data/), and [workflows](/product/workflows/) can handle handovers by giving a new lead an owner and alerting the team in Slack.
 
-We make one called [Omniscient](/product/omniscience/). It keeps your emails, meetings, and deals together, so sales and customer success can read the same history. It can [merge duplicates and fill in missing details](/product/clean-data/), which takes care of a good part of that Thursday. And you can build [workflows](/product/workflows/) for the handovers, so a new lead gets an owner and the team hears about it in Slack.
+You can also add your own fields to a company, so every team works from the same facts:
 
-You can also add your own fields to a company, so everybody is looking at the same facts:
+![The Companies object in Omniscient with a list of its fields and their types](/assets/blog/product/data-model.webp "The fields on a company record in Omniscient, with room to add your own")
 
-![The Companies object in Omniscient with a list of its fields and their types](/assets/blog/product/data-model.webp "The fields every team sees on a company, with room for your own")
+There are limits to consider. Call notes and the forecast start on the Pro plan, and field permissions, which larger RevOps teams often need, are only on Enterprise. It's also a newer product with a shorter track record than the big CRMs.
 
-If you'd like to compare a few options, I'd start with our list of [CRMs for B2B software companies](/blog/best-crm-for-b2b-saas/).
+To compare more options, see this list of [CRMs for B2B software companies](/blog/best-crm-for-b2b-saas/).
 
 ## What mistakes should you avoid?
 
-These come up a lot, and they're all easy to fix.
+Most RevOps problems are easier to prevent than to repair. These four are worth watching for.
 
-**Buying a tool to end an argument.** If two teams don't agree on what a lead is, they won't agree inside the new tool either. Do the half hour on words first.
+**Buying a tool to settle a disagreement.** If two teams define a lead differently, they'll bring both definitions into the new tool. Agree on the words first.
 
-**Asking for too much information.** If you make 14 fields required, people will fill in all 14. Several of them will say "asdf". Ask for the few you really use.
+**Asking for too much information.** If you make 14 fields required, people in a hurry will fill some of them with placeholder text. Ask only for the fields you use in a report or a decision.
 
-**Making reports that nobody acts on.** Before you build a new dashboard, ask what you'd do differently if the number went down. If you don't have an answer, you can probably skip it.
+**Making reports that nobody acts on.** Before you build a dashboard, ask what you'd do differently if the number went down. If there's no clear answer, your time is better spent elsewhere.
 
-**Taking sides.** If your RevOps person reports to sales and always agrees with sales, marketing will go back to its own spreadsheet. They need to be fair to everyone, a bit like a referee who also fixes the scoreboard.
+**Favoring one team.** If the RevOps person reports to sales and always sides with sales, marketing may go back to its own spreadsheet. Whoever does this work needs the trust of every team.
 
 ## Final thoughts
 
-RevOps sounds like a big-company word, but it's a pretty simple idea. Customers get lost in the gaps between teams, and somebody should look after the gaps.
+RevOps rests on a simple idea: customers get lost in the gaps between teams, so someone should be responsible for the gaps.
 
-Here's a quick way to see how you're doing. Ask one person in marketing, one in sales, and one in customer success how many customers you have. Ask them separately, so nobody can peek.
-
-If you get the same number three times, that's great, and you should take the afternoon off. If you get three different numbers, you've found your first RevOps project.
-
-And maybe check on the cat.
+Here's a quick way to check where you stand. Ask one person in marketing, one in sales and one in customer success how many customers you have, and ask them separately. If the three numbers match, your basics are in good shape. If they don't, you've found a useful first project, and step 2 above is the place to begin. It takes half an hour, and every team will benefit from it.
 
 ```faq
 Q: What is revenue operations in simple terms?
@@ -200,7 +188,7 @@ A: Sales ops supports the sales team. RevOps covers marketing, sales and custome
 Q: When should a company hire for RevOps?
 A: It's time when teams can't agree on basic numbers, leads wait because nobody owns them, or salespeople lose hours to admin. Until then, one person can look after it for a couple of hours a week.
 Q: Is RevOps only for software companies?
-A: No. You'll hear the word most in software, but any business where one team finds customers and another looks after them can use it.
+A: No. The word is most common in software, but any business where one team finds customers and another looks after them can use it.
 ```
 
 ```cta

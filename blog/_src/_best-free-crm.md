@@ -5,36 +5,34 @@ target_keyword: "free crm"
 meta_description: "11 free CRMs compared by the limit you'll hit first: users, contacts, records or credits. See what each one leaves out and what you pay when you outgrow it."
 type: best-of
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "11 CRMs with a free plan that doesn't expire, the limit you'll hit first and what the next plan costs."
 ---
 
 # 11 Best Free CRMs in 2027
 
-There are a lot of "free" CRMs out there. And a good chunk of them are just free trials with better marketing.
+A free CRM can be enough to run a small sales team, as long as you know where its limits are. Each one stops somewhere, whether that's the number of users, the number of contacts or a feature that's kept for paying customers.
 
-So for this list, I only included CRMs with a free plan that doesn't expire. That's also why our own CRM, Omniscient, isn't one of the 11. It has a 14-day trial and no free plan, so it doesn't count.
+This list covers the 11 best free CRMs, and all of them have a free plan that doesn't expire. Tools that only offer a trial, Omniscient among them, aren't in the ranking.
 
-The thing about free CRMs is that they all have a catch. It might be the number of users, the number of contacts, or a feature you don't notice is missing until you need it.
-
-So for each one, I'll go over what you get, the limit you'll probably hit first, and what you'll pay when you do. That way, you won't get stuck later with all of your customers in the wrong tool.
+For each CRM, you'll see what's included, which limit you're likely to reach first and what the next plan costs. That way, you can choose one you won't have to replace a few months from now.
 
 ## What is a free CRM?
 
-A free CRM is software that stores your contacts, conversations, and deals without charging you. Companies offer them because they hope you'll upgrade as you grow. Which is totally fair, as long as you know when that's going to happen.
+**A free CRM is software that stores your contacts, conversations and deals at no charge.** Companies offer one because some of their users upgrade as they grow.
 
-There are usually four places where a free plan stops:
+A free plan usually stops in one of four places:
 
-- **Users:** You get two or three logins. When you go over, you usually pay for everyone and not just the extra person.
+- **Users:** You get two or three logins. Going over often means paying for everyone on the team.
 - **Records:** There's a cap on your contacts, or on everything you store.
-- **Email:** You can write emails, but they may not get saved for you or sent in a sequence.
-- **AI:** You get a set number of credits each month. When they run out, it pauses.
+- **Email:** You can write emails, but they may not be saved for you or sent as a sequence.
+- **AI:** You get a set number of credits each month, and the AI pauses when they run out.
 
-The user limit is the one to watch. Going from two people to three doesn't mean paying for one seat. It means paying for three.
+The user limit deserves the closest look. When a team of two adds a third person, the bill normally goes from nothing to three seats.
 
 ## 11 best free CRMs in 2027
 
-Here are the best free CRMs, along with the first limit you'll reach and the next plan up, billed yearly:
+This table shows the first limit you'll probably reach on each one, and the price of the next plan, billed yearly:
 
 ```tools
 Tool | Domain | Free for | First limit you'll reach | Next plan
@@ -51,17 +49,14 @@ Brevo | brevo.com | [No end date](https://www.brevo.com/pricing/) | Email sendin
 Twenty | twenty.com | [Self-hosted](https://twenty.com/pricing) | Your own time | $9/user/month in the cloud
 ```
 
-Okay, let's go over them one by one.
-
 ### 1. HubSpot
 
 - **Best for:** Two people with a website
-- **Free plan:** Two users and 1,000 contacts
-- **What I like:** It's the most complete free CRM for two people
+- **Pricing:** Free for two users and 1,000 contacts. Starter is from $20 per seat a month
 
-HubSpot gives you a lot for free. You get contacts, a deal pipeline, email logging, a dashboard, and Breeze, which is their AI assistant. Add a HubSpot form to your website and every new inquiry turns into a contact.
+HubSpot's free plan covers more of the sales process than most. You get contacts, a deal pipeline, email logging, a reporting dashboard and Breeze, its AI assistant. If you add a HubSpot form to your website, every new inquiry becomes a contact.
 
-If there are two of you, I'd start here.
+That makes it a practical way to run sales for two people, with your leads, emails and follow-up tasks all in one account.
 
 Here are HubSpot's main features:
 
@@ -77,28 +72,29 @@ Here are HubSpot's main features:
 - **Mobile app:** for iPhone and Android
 - **Over 2,000 app connections:** through the HubSpot marketplace
 
-Here are some things I like about HubSpot's free plan:
+**Pros**
 
-- You get a real pipeline and not just a contact list
-- Website forms feed straight into your CRM
-- Email logging is included
+- **A full pipeline for free:** You can track deals through each stage, as well as store contacts.
+- **Website leads included:** Forms and a chatbot builder send new inquiries straight to the CRM.
+- **AI at no cost:** Breeze can research a company or sum up a record before you call.
+- **Email logging:** Your conversations are saved on the contact.
 
-Here are some cons:
+**Cons**
 
-- It stops at two users
-- You'll need a paid plan for the third person, and for everyone else too
+- **Two users at most:** A third person means a paid plan, and everyone needs a seat on it.
+- **A 1,000-contact limit:** A large imported list may not fit.
+- **Automated emails cost a lot more:** Sequences aren't included until Professional.
 
-Overall, it's the best free CRM for a team of two. When you outgrow it, Starter is [from $20 a seat](https://www.hubspot.com/products/sales), so three people pay $60 a month. New customers may see a lower price.
+HubSpot is the best free CRM for a team of two. When you outgrow it, Starter is [from $20 a seat](https://www.hubspot.com/products/sales), so three people pay $60 a month, and new customers may see a lower price. If you already have three people, start with Zoho CRM or Attio.
 
 ### 2. Zoho CRM
 
 - **Best for:** Teams of three who want some automation
-- **Free plan:** Three users and 5,000 records
-- **What I like:** Basic workflow automation is free
+- **Pricing:** Free for three users and 5,000 records. See [Zoho's pricing page](https://www.zoho.com/crm/zohocrm-pricing.html) for Standard, the next plan
 
-Not many free plans let you automate anything, but Zoho's does. You also get leads, deals, and web forms. And Zoho says it won't push you to upgrade, so you can stay on it as long as you want.
+Zoho CRM is one of the few free plans here with workflow automation, so it can handle simple repeating steps for you. It also includes leads, contacts, deals and web forms. Zoho says it won't push you to upgrade, so you can stay on the free plan as long as it fits.
 
-The big thing that's missing is your inbox. It doesn't connect on the free plan, so customer replies stay in Gmail or Outlook.
+The main gap is your inbox. It doesn't connect on the free plan, so replies from customers stay in Gmail or Outlook unless you copy them over.
 
 Here are Zoho CRM's main features:
 
@@ -110,29 +106,28 @@ Here are Zoho CRM's main features:
 - **Individual emails:** up to 50 a day for each user
 - **On Standard:** connect your inbox, get a sales forecast, make calls, and set up automatic follow-ups
 
-Here are some things I like about Zoho CRM's free plan:
+**Pros**
 
-- Free for three people
-- Includes basic automation
-- No pressure to upgrade
+- **Three users:** That's one more than HubSpot or Capsule allows.
+- **Free automation:** You can set up basic workflows without paying.
+- **Room for 5,000 records:** It's enough for many small teams, though everything you store counts.
 
-Here are some cons:
+**Cons**
 
-- Your inbox isn't connected
-- You can only send 50 emails a day per person
-- The screens are pretty busy
+- **No inbox connection:** You need Standard to link your email account.
+- **A daily email limit:** Each person can send 50 individual emails a day.
+- **Calls and forecasts are on paid plans:** Both start on Standard.
 
-Overall, it's great value for three people if you don't mind the interface. The next plan is Standard, but US prices didn't load for us, so [check Zoho's pricing page](https://www.zoho.com/crm/zohocrm-pricing.html).
+Zoho CRM is good value for three people who want automation and don't mind keeping email separate. The US price for Standard couldn't be read for this guide, so check Zoho's page. If having your emails in the CRM matters more, choose Attio.
 
 ### 3. Attio
 
-- **Best for:** Teams of three who want something modern
-- **Free plan:** Three seats and 50,000 records
-- **What I like:** It builds your contact list from your inbox
+- **Best for:** Teams of three who want contacts created from their inbox
+- **Pricing:** Free for three seats and 50,000 records. Plus is $40 a month with the first seat and $35 for each extra one
 
-Attio connects to your email and calendar for free, then creates your contacts for you and fills in the company details. You also get some AI credits and workflows. That's a lot for nothing.
+Attio connects to your email and calendar for free, creates contacts from the people you talk to, and fills in company details. The free plan also includes workflows and Ask Attio, an AI assistant that answers questions about your records, each with a monthly credit allowance.
 
-There is one odd gap. Your teammates can see that you emailed a customer, and the subject line, but not what you wrote.
+There's one limit to know about before your team relies on it. Teammates can see that you emailed a customer and what the subject line was, but they can't read the message.
 
 Here are Attio's main features:
 
@@ -145,28 +140,29 @@ Here are Attio's main features:
 - **MCP:** connect Claude or ChatGPT to your CRM
 - **On Pro:** sequences, call intelligence, and custom objects
 
-Here are some things I like about Attio's free plan:
+**Pros**
 
-- Email and calendar sync are included
-- 50,000 records is plenty for a small team
-- Company details get filled in automatically
+- **Inbox and calendar sync:** Both are part of the free plan, which is uncommon.
+- **Generous storage:** 50,000 records will last most small teams for years.
+- **Automatic company details:** You spend less time looking up websites and company sizes.
+- **AI connections:** You can use your CRM from Claude or ChatGPT.
 
-Here are some cons:
+**Cons**
 
-- Your team can't read each other's emails
-- You'll have to pay once you add a fourth person
+- **Email text isn't shared:** Your team needs Plus to read each other's conversations.
+- **Three seats only:** A fourth person means everyone moves to a paid plan.
+- **Outreach is on Pro:** Sequences and call recording aren't part of Free or Plus.
 
-Overall, this is probably the nicest free CRM to use. Plus is [$40 a month with one seat](https://attio.com/pricing) and $35 for each extra one, so three people pay $110.
+Attio is the best free choice for a team of three that lives in its inbox. On Plus, three people pay [$110 a month](https://attio.com/pricing). If you expect to add many people soon, Clarify will cost less.
 
 ### 4. Clarify
 
 - **Best for:** Teams where everyone needs a login
-- **Free plan:** Unlimited seats and 1,000 AI credits a month
-- **What I like:** It doesn't care how many people you have
+- **Pricing:** Free with unlimited seats and 1,000 AI credits a month. Starter is $40 a month for the whole team
 
-Most free plans count your users. Clarify doesn't. Ten people can log in and you still pay nothing. It saves your emails and meetings, records your calls, and fills in company details.
+Clarify doesn't charge by the user, so ten people can log in on the free plan. It saves your emails and meetings, records your calls and fills in company details.
 
-What it does count is AI usage. One meeting summary takes 30 credits, so you get about 33 summaries a month if you don't use credits on anything else. When they run out, the AI pauses until next month, but your calls still get recorded.
+The limit is on AI use. One meeting summary takes 30 credits, so you'd get about 33 a month if you spent them on nothing else. When the credits run out, the AI pauses until the next month, while your calls still get recorded.
 
 Here are Clarify's main features:
 
@@ -181,28 +177,28 @@ Here are Clarify's main features:
 - **One email campaign:** at a time
 - **On Starter:** LinkedIn, custom objects, and 5,000 credits a month
 
-Here are some things I like about Clarify's free plan:
+**Pros**
 
-- Unlimited seats
-- Call recording is included
-- Emails and meetings are saved for you
+- **No seat limit:** You can add support, operations or finance without a cost.
+- **Call recording included:** It doesn't use credits, so every call is captured.
+- **Emails and meetings saved:** Your team can catch up on a customer without asking around.
 
-Here are some cons:
+**Cons**
 
-- 1,000 credits can go fast if you have a lot of calls
-- You're limited to 20,000 records and one email campaign
+- **Credits can run out early:** A team with several calls a day may use up 1,000 before the month ends.
+- **One campaign at a time:** That's tight if you do regular outreach.
+- **A cap of 20,000 records:** It's less than half of what Attio allows for free.
 
-Overall, if you're about to hire, this is the one I'd look at first. Starter is [$40 a month for the whole team](https://www.clarify.ai/pricing), no matter how many people you add.
+Clarify is the one to look at if you're about to hire, because Starter stays at [$40 a month for the whole team](https://www.clarify.ai/pricing). If you hold a lot of meetings, estimate your credits first.
 
 ### 5. Bigin by Zoho CRM
 
 - **Best for:** People who work alone
-- **Free plan:** One user and 500 records
-- **What I like:** It even has a built-in phone
+- **Pricing:** Free for one user and 500 records. See [Zoho's pricing page](https://www.zoho.com/crm/zohocrm-pricing.html) for paid plans
 
-Bigin is Zoho's smaller CRM. For one person, you get a pipeline, a booking page, web forms, three automations, and a phone. You can even scan a business card into it.
+Bigin is Zoho's smaller CRM, made for very small businesses. One person gets a pipeline, a booking page, web forms, three automations and a built-in phone, so you can take a lead from first inquiry to booked meeting without another tool.
 
-Just know that everything counts toward the 500 records, including your deals, activities, and notes. So 100 customers with a few notes each will fill it up.
+Keep an eye on the record limit. Contacts, companies, deals, activities and notes all count toward the 500, so 100 customers with a few notes each will fill it.
 
 Here are Bigin's main features:
 
@@ -218,26 +214,28 @@ Here are Bigin's main features:
 - **Zapier and MCP:** connect other apps and AI tools
 - **On Express:** email and WhatsApp, 50,000 records, and QuickBooks
 
-Here are some things I like about Bigin's free plan:
+**Pros**
 
-- Booking page and web forms are included
-- Three free automations
-- Much simpler than Zoho CRM
+- **A phone included:** You can make, receive and record calls from the free plan.
+- **Easy booking:** Clients can pick a time on your booking page.
+- **Three free automations:** They cover simple jobs, such as creating a follow-up task.
 
-Here are some cons:
+**Cons**
 
-- It's for one user only
-- Notes and activities eat into your 500 records
+- **One user only:** It won't work for even a pair.
+- **Notes use up your records:** The limit arrives sooner than the number suggests.
+- **No email connection on Free:** Linking Gmail or Outlook starts on Express.
 
-Overall, it's a great free CRM for freelancers. For the paid plans, [check Zoho's pricing page](https://www.zoho.com/crm/zohocrm-pricing.html).
+Bigin is an excellent free CRM for freelancers and solo owners. If you'll be adding a second person soon, HubSpot or Capsule will save you from switching.
 
 ### 6. Capsule
 
 - **Best for:** Two people with a short list of customers
-- **Free plan:** Two users and 250 contacts
-- **What I like:** It's super clean
+- **Pricing:** Free for two users and 250 contacts. Starter is $18 per user a month
 
-If you open HubSpot and feel overwhelmed, try Capsule. The free plan gives you one sales pipeline, tasks, and email sending through your Gmail or Outlook account. And that's about it.
+Capsule's free plan keeps things small. You get one sales pipeline, tasks, five custom fields, and the option to send emails from your own Gmail or Outlook account.
+
+Because there's so little to configure, you can be up and running quickly. It's a comfortable option if larger CRMs feel like more than you need.
 
 Here are Capsule's main features:
 
@@ -249,26 +247,28 @@ Here are Capsule's main features:
 - **On Starter:** 30,000 contacts, email templates, and a shared mailbox
 - **On Growth:** email sync, automations, project boards, and AI summaries
 
-Here are some things I like about Capsule's free plan:
+**Pros**
 
-- It's simple and calm to look at
-- You can send from your own Gmail or Outlook
-- Tasks are included
+- **Simple to learn:** With one pipeline and few settings, there isn't much to work through.
+- **Sends from your own address:** Customers see your usual Gmail or Outlook account.
+- **An affordable next step:** Starter raises the limit to 30,000 contacts for $18 a user.
 
-Here are some cons:
+**Cons**
 
-- 250 contacts is the tightest contact limit on this list
-- Automatic email logging needs Growth, at $36
+- **Just 250 contacts:** It's the lowest contact limit on this list.
+- **Email logging needs Growth:** You'd pay $36 a user to have messages saved automatically.
+- **No automation on Free:** Workflows start on Growth too.
 
-Overall, it's lovely for a small list, but you'll outgrow it quickly. Starter is [$18 a user](https://capsulecrm.com/pricing/), so three people pay $54.
+Capsule suits a pair of people with a small, steady customer list. Three people on Starter [pay $54 a month](https://capsulecrm.com/pricing/). If your list is already close to 250, choose HubSpot, which allows 1,000.
 
 ### 7. Apollo
 
-- **Best for:** People who need leads more than a CRM
-- **Free plan:** Monthly credits with no time limit
-- **What I like:** You can look up new people to sell to
+- **Best for:** People who need new leads more than a full CRM
+- **Pricing:** Free with monthly credits. Basic is $49 per seat a month
 
-Apollo is really a contact database with a light CRM built around it. On the free plan, you can search for people, spend credits to get their details, and email them.
+Apollo is a contact database with sales tools around it. On the free plan, you can search for people, use credits to get their email addresses and phone numbers, and send them campaigns.
+
+It includes pipeline tools for managing the deals that follow. Still, its strength is finding people, and the CRM side is secondary.
 
 Here are Apollo's main features:
 
@@ -279,29 +279,28 @@ Here are Apollo's main features:
 - **On paid plans:** connect Outlook or another email provider
 - **On Professional:** AI features, call recording, and advanced CRM connections
 
-Here are some things I like about Apollo's free plan:
+**Pros**
 
-- It helps you find new leads
-- You can email people from the same tool
-- There's no time limit
+- **Finds new people:** Most free CRMs only store the contacts you add yourself.
+- **Outreach in the same place:** You can email the people you find without exporting a list.
+- **No time limit:** You can keep using the free plan as long as you like.
 
-Here are some cons:
+**Cons**
 
-- Credits reset every month and don't carry over
-- You can only connect Gmail for sending
-- It's not great for looking after customers long term
+- **Credits don't carry over:** Any you haven't used are gone at the end of the month.
+- **Gmail only for sending:** Outlook users need a paid plan.
+- **One plan for the team:** If one person needs Professional, everyone pays for it.
 
-Overall, use it to build a list and not to run your whole business. Basic is [$49 a seat](https://www.apollo.io/pricing), and everyone has to be on the same plan.
+Use Apollo to build a list and start conversations, and pair it with a CRM such as HubSpot for customers you'll keep for years. Basic is [$49 a seat](https://www.apollo.io/pricing), which makes it the most expensive next step on this list.
 
 ### 8. Freshsales
 
-- **Best for:** Teams that want a cheap next step
-- **Free plan:** Up to three users
-- **What I like:** The first paid plan is only $9
+- **Best for:** Teams that want a low price when they upgrade
+- **Pricing:** Free for up to three users. Growth is $9 per user a month
 
-This one's a little confusing. Freshworks lists a free plan for three users on its [comparison page](https://www.freshworks.com/crm/pricing-compare/), but the main pricing page only shows paid plans. So look for the free one when you sign up.
+Freshworks lists a free plan for three users on its [comparison page](https://www.freshworks.com/crm/pricing-compare/), while the main pricing page shows only paid plans. If you'd like the free one, look for it when you sign up.
 
-I included it because of what happens next. Growth costs $9 a user, and that comes with phone, chat, and email built in.
+Its place on this list comes from what follows. Growth costs $9 a user and includes phone, chat and email, along with a board view of your deals.
 
 Here are Freshsales' main features:
 
@@ -313,28 +312,28 @@ Here are Freshsales' main features:
 - **Basic workflows:** on Growth
 - **On Pro:** sequences, contact scoring, and territories
 
-Here are some things I like about Freshsales:
+**Pros**
 
-- Free for three people
-- The lowest per-user price here when you upgrade, along with Twenty's cloud version
-- Phone and chat are included on Growth
+- **Three free users:** A small team can start together.
+- **The lowest price to upgrade:** Twenty's cloud version is the only other one here at $9 a user.
+- **Phone and chat on Growth:** You won't need to add separate tools for either.
 
-Here are some cons:
+**Cons**
 
-- The free plan is hard to find
-- You'll have to pay when you add a fourth person
+- **The free plan is hard to find:** It isn't shown on the main pricing page.
+- **Little detail on what's free:** Check the features during sign-up before you move your data.
+- **Sequences need Pro:** Automated follow-ups cost $39 a user.
 
-Overall, it's a safe choice if money is tight. Four people [pay $36 a month](https://www.freshworks.com/crm/pricing/) on Growth.
+Freshsales is a good option if you expect to pay soon and want to keep the bill small. Four people [pay $36 a month](https://www.freshworks.com/crm/pricing/) on Growth. If you'd rather stay free, the limits at Zoho CRM and Attio are easier to check in advance.
 
 ### 9. Salesforce Free Suite
 
 - **Best for:** Learning how Salesforce works
-- **Free plan:** $0, with no mobile app
-- **What I like:** It's a free way to pick up a useful skill
+- **Pricing:** $0. Starter Suite is $25 per user a month
 
-Yes, Salesforce has a free plan now. It connects to Gmail or Outlook, and it's an easy way to see how Salesforce works without paying for it.
+Free Suite is a basic version of Salesforce that connects to Gmail or Outlook. It lets you see how Salesforce organizes accounts, contacts and deals before you spend anything, which also helps if you'd like to learn it for a job.
 
-It's pretty limited though. The pricing page also doesn't say how many users you get, so check that before you invite your whole team.
+As a daily CRM, it's limited. There's no mobile app, and the pricing page doesn't say how many users are included, so ask before you invite your team.
 
 Here are Salesforce's main features:
 
@@ -343,26 +342,28 @@ Here are Salesforce's main features:
 - **On Starter too:** service, marketing, and commerce tools in the same app
 - **On Pro Suite:** quotes, forecasting, and automations
 
-Here are some things I like about Free Suite:
+**Pros**
 
-- It's a simple way to learn Salesforce
-- It connects to Gmail and Outlook
+- **A free look at Salesforce:** You can learn the layout and terms without a trial running out.
+- **Inbox integration:** Gmail and Outlook both connect.
+- **A clear upgrade path:** The paid plans run from small teams to very large ones.
 
-Here are some cons:
+**Cons**
 
-- No mobile app
-- No quotes or automation builder
-- The user limit isn't listed
+- **No mobile app:** You need Starter to work from your phone.
+- **No quotes or automation:** Both begin on Pro Suite.
+- **User limit not stated:** The pricing page leaves it out.
 
-Overall, I'd use this to learn and not to run a business. Starter Suite is [$25 a user](https://www.salesforce.com/sales/pricing/).
+Choose Free Suite if you're evaluating Salesforce or learning it. To run a business on it, plan on Starter Suite at [$25 a user](https://www.salesforce.com/sales/pricing/), or use one of the fuller free plans above.
 
 ### 10. Brevo
 
-- **Best for:** Businesses that send newsletters
-- **Free plan:** No card and no end date
-- **What I like:** Your email campaigns and pipeline use the same contacts
+- **Best for:** Businesses that sell through newsletters and email campaigns
+- **Pricing:** Free with no card and no end date. Starter is from $9 a month
 
-Brevo is an email marketing tool with a sales pipeline attached. You can build a pipeline on the free plan and send campaigns to the same people.
+Brevo is an email marketing tool with a sales pipeline attached. On the free plan, you can build a pipeline and send campaigns to the same contacts, so you don't need to move a list from one tool to another.
+
+It can also send transactional emails, such as receipts and password resets, which is handy for online businesses.
 
 Here are Brevo's main features:
 
@@ -372,27 +373,28 @@ Here are Brevo's main features:
 - **More sales tools:** phone calls, meeting booking, a shared inbox, sales reports, and an AI sales assistant, but check which plan you need for each
 - **On Standard:** marketing automation, A/B testing, and landing pages
 
-Here are some things I like about Brevo's free plan:
+**Pros**
 
-- Email marketing and a pipeline in one tool
-- You don't need a card to start
+- **Campaigns and deals together:** Both use one contact list.
+- **No card to start:** You can test it without giving payment details.
+- **A low first price:** Starter is $9 a month for 5,000 emails.
 
-Here are some cons:
+**Cons**
 
-- There's a limit on how many emails you can send
-- The CRM side is light, so long sales conversations are harder to follow
+- **A daily sending limit:** The free plan stops at 300 emails a day, so a larger list takes several days.
+- **A lighter CRM:** It has less depth for long sales conversations with several people involved.
+- **Automation needs Standard:** Marketing automation and A/B tests aren't on the free plan.
 
-Overall, if email campaigns are how you sell, it's a great fit. Starter is [from $9 a month](https://www.brevo.com/pricing/) for 5,000 emails.
+Brevo is a strong choice if email campaigns bring in most of your sales. The price starts [from $9 a month](https://www.brevo.com/pricing/) as your sending grows. If your sales depend on calls and one-to-one emails, HubSpot or Attio will suit you better.
 
 ### 11. Twenty
 
 - **Best for:** Teams with a developer
-- **Free plan:** Free if you host it yourself
-- **What I like:** You own all of your data
+- **Pricing:** Free if you host it yourself. The cloud version is $9 per user a month, billed yearly
 
-Twenty is an open source CRM. If you install it on your own server, the Pro plan is free, with custom objects, workflows, and no fee per user.
+Twenty is an open source CRM. If you install it on your own server, the Pro version is free, with custom objects, workflows and no fee per user. Your data also stays on a machine you control.
 
-But free software still takes work. Someone has to install it, back it up, and update it. If nobody on your team wants that job, skip this one.
+Running it takes some work. Someone has to install it, back it up and apply updates, so it's best for a team that already manages its own software.
 
 Here are Twenty's main features:
 
@@ -406,44 +408,43 @@ Here are Twenty's main features:
 - **App marketplace:** add apps to your workspace
 - **On Organization:** call recording, LinkedIn messages, and detailed permissions
 
-Here are some things I like about Twenty:
+**Pros**
 
-- No fee per user when you self-host
-- Custom objects and workflows are included
-- Your data stays on your own server
+- **No fee per user:** You can add as many people as you like when you self-host.
+- **Very flexible:** Custom objects, fields and workflows are included.
+- **Control of your data:** It's stored on your own server.
 
-Here are some cons:
+**Cons**
 
-- You need someone technical
-- You're in charge of backups and updates
+- **Technical skills needed:** Setup isn't practical without a developer.
+- **You handle the upkeep:** Backups, updates and security are your responsibility.
+- **Server costs:** The software is free, but you'll still pay to host it.
 
-Overall, it's the most powerful free option if you have a developer. If you don't want to host it, the cloud version is [$9 a user](https://twenty.com/pricing).
+Twenty gives you more for free than any other CRM here if you have someone to run it. If you like the product but don't want to host it, the cloud version is [$9 a user](https://twenty.com/pricing).
 
 ## How much will it cost when you outgrow the free plan?
 
-This is the part most people skip. Here's what a team of four would pay each month on the first paid plan of each CRM:
+It's worth looking at this before you choose, because moving to a new CRM takes time. Here's what a team of four would pay each month on the first paid plan of each one:
 
 ![Monthly bill for four people on the first paid plan: Freshsales $36, Twenty $36, Clarify $40, Capsule $72, HubSpot $80, Salesforce $100, Attio $145 and Apollo $196](/assets/blog/best-free-crm/four-people.svg)
 
-With Clarify, the price stays the same when you hire. With the others, every new person adds a seat.
+Clarify's price stays the same when you hire. With the others, every new person adds a seat.
 
-Before you sign up for any of these, I'd also test the export. Add three contacts and try to download them. If you can't get your data out, you don't want to put it in.
+Before you commit to any of them, test the export as well. Add three contacts and download them. If that works smoothly, you know you can take your data with you later.
 
 ## When is it worth paying for a CRM?
 
-A free CRM is great at storing the customers you already have. What it usually won't do is find you new ones or do the typing for you.
+A free CRM does a good job of storing the customers you already have. It usually won't find new ones for you, or take care of the data entry.
 
-So count how many hours a week you spend copying emails, updating deals, and looking for people to contact. If it's more than two, a paid tool will probably be worth it.
+To decide whether you need more, count the hours you spend each week copying emails, updating deals and looking for people to contact. If it's more than two, a paid tool will probably pay for itself.
 
-That's what we built [Omniscient](/) for. It's $39 a seat a month on yearly billing, and it includes 750 verified contacts a month. You describe who you want to sell to, and Otto, the AI agent, finds them, emails them from your address, and keeps your records updated.
+[Omniscient](/) is one to consider if you need more business customers. It costs $39 a seat a month, billed yearly, and includes 750 verified contacts a month. You describe who you want to sell to, and Otto, its AI agent, finds them, emails them from your address and keeps your records updated.
 
 On Pro, at $139, it also goes through your calls and suggests updates to your deals, like this:
 
 ![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
-If you have 30 customers and plenty of work, stay on a free plan. You really don't need us yet. But if you need more business customers, try it for 14 days without a card.
-
-It also comes with a Chrome extension. Open someone's LinkedIn profile, press save, and their work email gets looked up for you.
+The Chrome extension helps when you find someone yourself. Open their LinkedIn profile, press save, and their work email is looked up for you.
 
 ![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "One click to save the person you're looking at")
 
@@ -467,17 +468,19 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+It does have limits to weigh up. There's no free plan, only a 14-day trial with no card, and it has no phone dialer. If you have 30 customers and plenty of work, one of the free plans above will serve you well.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-free-crm&start=crm
 ```
 
 ## What is the best free CRM?
 
-If I had to pick one, it'd be HubSpot for two people and Attio for three. If your team is growing, go with Clarify, since it doesn't charge per person.
+HubSpot is the best free CRM for two people, and Attio is the best for three. If your team is growing, Clarify makes the most sense, since it doesn't charge per person.
 
-At the end of the day, just think about what's going to change first. If it's your team size, pick the one with the most seats. If it's your customer list, pick the one with the most records.
+To choose between them, think about what will change first in your business. If it's the size of your team, pick the plan with the most seats. If it's your customer list, pick the one with the most records. Then add a few real customers and use it for a week before you import everything.
 
-Here are a few more posts to check out:
+You may find these guides useful next:
 
 - [HubSpot pricing](/blog/hubspot-crm-pricing/)
 - [Best CRMs for startups](/blog/best-crm-for-startups/)
@@ -485,17 +488,17 @@ Here are a few more posts to check out:
 
 ```faq
 Q: What is the best free CRM?
-A: HubSpot is the most complete free CRM for two people. Zoho CRM and Attio cover three, and Clarify has no limit on seats. It depends on which limit you'll reach first.
+A: HubSpot is the most complete free CRM for two people. Zoho CRM and Attio cover three, and Clarify has no limit on seats. The right one depends on which limit you'll reach first.
 Q: Is there a CRM that is 100% free forever?
 A: Yes. HubSpot, Zoho CRM, Bigin, Attio, Clarify and Capsule all have free plans that don't expire. Twenty is open source, so you can run it on your own server without paying for a license.
 Q: Does Google have a free CRM?
-A: No, Google doesn't have its own CRM. You can connect a free one like HubSpot or Attio to Gmail, or use Google Sheets if your customer list is short.
+A: No, Google doesn't have its own CRM. You can connect a free one such as HubSpot or Attio to Gmail, or use Google Sheets if your customer list is short.
 Q: What is the catch with a free CRM?
-A: The limits. Most free CRMs cap your users, contacts or emails, and leave out automated follow-up. And when you go over, you usually pay for every user and not just the new one.
+A: The limits. Most free CRMs cap your users, contacts or emails, and leave out automated follow-up. When you go over the user limit, you usually pay for every person on the team.
 Q: Does Omniscient have a free plan?
-A: No. Omniscient has a 14-day trial with 300 verified contacts and no card. After that, it starts at $39 a seat a month on yearly billing, with 750 verified contacts a month included.
+A: No. Omniscient has a 14-day trial with 300 verified contacts and no card. After that, it starts at $39 a seat a month, billed yearly, with 750 verified contacts a month included.
 ```
 
 ```cta
-Need more customers too? Try Omniscient free for 14 days, with 300 contacts included.
+Looking for new customers too? Try Omniscient free for 14 days, with 300 verified contacts included.
 ```

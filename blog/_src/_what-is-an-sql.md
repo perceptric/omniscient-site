@@ -113,7 +113,7 @@ A short note prevents this. Here's one you can copy:
 >
 > **Next step:** Call on Thursday at 2 PM, already booked. She wants to see what a new receptionist would do on day one.
 
-Now the second call can start with, "I heard you lose a manager for half of every opening. Is that still happening?" Marisol can tell right away that her time was well spent.
+Now the second call can start with, "My colleague told me you lose a manager for half of every opening. Is that still happening?" Marisol can tell right away that her time was well spent.
 
 Two habits make the handover smoother still:
 

@@ -178,7 +178,7 @@
     },
     {
       "id": "example",
-      "claim": "You and a friend with a small cybersecurity firm and 40 conversations a month, 2,000 connections with nine people spoken to, 30 podcast guests, 50 people to save, 50 calls a day, the 20 minute routine, the head of IT and the message with 14 old accounts are illustrations",
+      "claim": "The two-person cybersecurity firm with 40 conversations a month, 2,000 connections, 30 podcast guests, 50 people to save, five saved a day, the 20 minute routine, the head of IT and the message with 14 old accounts are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -247,6 +247,12 @@
       "claim": "Dex connects to LinkedIn and other sources, and new job titles sync automatically",
       "status": "supported",
       "evidence": "https://getdex.com/ (read December 30, 2026)"
+    },
+    {
+      "id": "two-people",
+      "claim": "Two people a month: folk Premium 2 x 48 = $96; Salesflare Growth 2 x 29 = $58; Copper Professional 2 x 59 = $118; HubSpot Professional 2 x 100 = $200; Close Essentials 2 x 35 = $70; Nutshell Foundation 2 x 13 = $26 and Growth 2 x 25 = $50; Nimble 2 x 29.90 = $59.80. Five leads a day for 20 working days is 100",
+      "status": "math",
+      "evidence": "Plan prices from each vendor's pricing page, as logged above"
     }
   ]
 }

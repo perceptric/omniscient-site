@@ -5,21 +5,21 @@ target_keyword: "crm data"
 meta_description: "CRM data is everything you store about customers: who they are, what you said, what they bought. See the four types, what to keep and what to leave out."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "The four types of CRM data, which fields are worth having, and how the data gets in without anyone typing it."
 ---
 
 # What Is CRM Data? Types and Examples
 
-Open any customer in your CRM. What's in there?
+Good CRM data lets anyone on your team open a customer's record and know what to do next. Poor data does the opposite: people stop trusting the CRM, and then they stop using it.
 
-If you're like most companies: a name, an email address, a phone number that may or may not work, a field called "Source" that says "Other", and a note from last spring that reads "spoke to him, very nice, call back".
-
-All of that is CRM data. Some of it's gold. Some of it's the note.
+This guide explains the four types of CRM data, helps you decide which fields to keep, and shows you a one-hour check to find out how accurate your own records are.
 
 **CRM data is all the information you keep about customers and potential customers in your CRM: who they are, how you've been in touch, what they've bought and what they've said.** You use it to know who to call, what to say, and how the business is doing.
 
 ## The four types of CRM data
+
+Say you supply plants and pots to garden centers. Here's what each type looks like for one of your customers:
 
 ```graphic
 kind: table
@@ -31,55 +31,57 @@ Transaction | What have they bought? | $6,200 last year, mostly pots
 Opinion | What do they think and want? | "The blue ones never sell"
 ```
 
-**Identity data** is the address book. It's needed and a bit dull, and it goes out of date.
+**Identity data** covers names, companies and contact details. You need it to reach anyone at all, and it goes out of date as people change jobs, so it needs regular checks.
 
-**Interaction data** is the history: emails, calls, meetings, visits. It tells you whether a customer's active or has been drifting off for months.
+**Interaction data** is the history of emails, calls, meetings and visits. It shows whether a customer is active or hasn't heard from you in months.
 
-**Transaction data** is about money: orders, contracts, deals won and lost.
+**Transaction data** is about money: orders, contracts, and deals won and lost. It tells you what a customer is worth and what they tend to buy.
 
-**Opinion data** is what they told you. What annoys them, what they're planning, why they chose you. It's the most useful type when you're about to pick up the phone, and it's the one most CRMs contain the least of, because somebody would have had to type it.
+**Opinion data** is what customers told you: what they're planning, what bothers them and why they chose you. It's the most useful type right before a conversation. It's also the type many CRMs hold the least of, because somebody has to write it down.
 
-If you call Mia knowing only the first three, you'll offer her more blue pots.
+Green Corner shows why the fourth type matters. The first three tell you that Mia buys a lot of pots. Only the last one tells you to stop offering her the blue ones.
 
 ## What CRM data is good for
 
-- **Knowing who to call.** Who bought last spring and hasn't been in touch?
-- **Not starting from zero.** A colleague's ill, you take the call, you know the story.
-- **Finding similar customers.** Your ten best are garden centers with a café. Interesting.
-- **Seeing what's coming.** Open deals and their values make next month's forecast.
-- **Not annoying people.** She said no emails. It's written down. Nobody emails.
+- **Knowing who to contact:** You can list everyone who bought last spring and hasn't been in touch since.
+- **Covering for each other:** When a colleague is away, you can read the history and help the customer without asking them to repeat it.
+- **Finding similar customers:** If your ten best customers are all garden centers with a café, you know what to look for next.
+- **Forecasting:** Open deals and their values give you an estimate for next month.
+- **Respecting people's wishes:** If a customer asked for no marketing emails, everyone on the team can see it.
 
 ## Which fields should you have?
 
-Fewer than you think. Each field is a small promise that somebody will fill it in and keep it right.
+You probably need fewer than you think. Somebody has to fill in each field and keep it up to date, so every extra one adds work and makes gaps more likely.
 
-Ask one question of each: **what would we do differently if we knew this?** If there's no answer, it goes.
+Ask one question of each field: **what would we do differently if we knew this?** If you can't think of an answer, you can safely remove it.
 
 | Keep | Think about it | Leave out |
 |---|---|---|
 | Name, company, email, phone | Industry, if you sell differently to each | Fax number |
 | Owner, meaning who looks after them | Birthday, if you'd really send a card | "Lead temperature" next to "Lead status" |
-| Last contact and next step | Number of staff | "Notes 2" |
+| Last contact and next step | Number of staff | A second notes field |
 | Deal value and stage | How they found you | Anything only one person understands |
 
-For the garden centers you might add one or two of your own: "Has a café" and "Main season". They'd mean nothing to anyone else, and they tell you when to call and what to bring.
+You can then add one or two fields that are specific to your business. For garden centers, "Has a café" and "Main season" would tell you when to call and what to offer.
 
-And be careful with personal things. Health, family trouble, religion: even if someone told you, it doesn't belong in there. In many places, people can also ask to see what you have stored about them, so check the rules where your customers live. A good rule is to write nothing you'd be embarrassed to read aloud to them.
+Take extra care with personal information. Details about health, family problems or religion don't belong in a CRM, even if a customer shared them with you. In many places, people can also ask to see what you've stored about them, so check the rules where your customers live. A simple guide is to write only what you'd be comfortable reading aloud to that customer.
 
 ## Where does CRM data come from?
 
-1. **People typing.** The classic. Accurate on Monday, sketchy on Thursday, absent in December.
-2. **Forms on your website.** Reliable, as long as you don't ask for too much.
-3. **Imports.** The spreadsheet from before.
-4. **Other systems.** Your accounting tool knows what they paid.
+Most CRMs collect data in six ways, and each has its strengths:
+
+1. **People typing it in.** This is flexible, and it can be very accurate. It's also the first thing to slip in a busy week.
+2. **Forms on your website.** The data arrives in a consistent format. Keep the form short, because long ones put people off.
+3. **Imports.** You can bring in a spreadsheet or the records from your previous CRM. Clean the file first, or the old mistakes come along.
+4. **Other systems.** Your accounting tool, for example, knows what each customer has paid.
 5. **Data providers.** They add company size, industry and phone numbers.
-6. **The conversations themselves.** Emails and calls that are logged automatically, with the important facts picked out.
+6. **The conversations themselves.** Emails and calls are logged automatically, and the important facts are picked out for you.
 
-Number six is fairly new, and it changes which data you have. When people type, you get identity and transactions. When the CRM reads along, you get the blue pots.
+The sixth way is fairly new, and it changes which types of data you end up with. When people type, you mostly get identity and transaction data. When the CRM reads the conversations, you get opinions as well.
 
-That's how [Omniscient](/product/omniscience/) works. Your emails, calls and meetings go on the customer's record without anyone logging them. What people said becomes facts, each with the quote and the date, so you can see where it came from. If you're curious how that works in general, there's more in [CRM with automatic data entry](/blog/crm-with-automatic-data-entry/).
+[Omniscient](/product/omniscience/) works this way. It saves your emails, meetings and call notes on the customer's record. What customers said becomes a list of facts, each with the quote and the date, so you can check where it came from. Email sync is on every plan, and call notes start on Pro. Several other CRMs log conversations too, and our guide to [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/) compares them.
 
-![Facts about a customer in Omniscient, with the quote and date for each one](/assets/blog/product/facts-with-quotes.webp "Opinion data, with the receipt attached")
+![Facts about a customer in Omniscient, with the quote and date for each one](/assets/blog/product/facts-with-quotes.webp "Opinion data in Omniscient, with the quote and date behind each fact")
 
 ## How to tell whether your CRM data is any good
 
@@ -91,27 +93,27 @@ Pick 20 customers at random and check five things on each:
 - Is there anything from the past six months?
 - Does it say what should happen next?
 
-That's 100 checks. If 68 are fine, you're at 68%. It takes about an hour, and you'll know which of the five is worst. Usually it's the last one.
+That's 100 checks. If 68 are fine, your score is 68%. It takes about an hour, and it also shows you which of the five questions fails most often, so you know what to fix first.
 
-Do the same 20 again in three months. You don't need software to measure this, though it helps to have software that [finds duplicates and fills in what's missing](/product/clean-data/).
+Repeat the check with the same 20 customers in three months to see whether things have improved. You don't need special software to measure this. Fixing it is quicker with a tool that [finds duplicates and fills in what's missing](/product/clean-data/).
 
-## Keeping it in shape
+## How to keep your CRM data accurate
 
-**One place.** If half of it's in the CRM and half in somebody's notebook, you've got a CRM with half the truth.
+**Keep everything in one place.** If part of the history is in personal notebooks or inboxes, nobody can rely on the CRM to be complete.
 
-**Lists beat free text for anything you'll count.** "Hospital", "hospitals" and "Hosp." are three industries to a computer.
+**Use lists for anything you'll count.** "Hospital", "hospitals" and "Hosp." show up as three industries in a report. A dropdown prevents that.
 
-**Free text beats lists for anything human.** You can't put "nervous about the move, ask about her mother's shop" in a dropdown.
+**Use free text for context.** A sentence such as "She's nervous about the move to the new location" helps the next person who calls, and no dropdown can hold it.
 
-**An owner for each customer.** Data that belongs to everybody gets updated by nobody.
+**Give each customer an owner.** When one person is responsible for a record, it's clear who should update it.
 
-**A little, often.** Ten minutes on a Friday is better than the great cleanup of November.
+**Clean up a little at a time.** Ten minutes every Friday is easier to keep up than one large cleanup a year, and the data stays useful in between.
 
 ## Conclusion
 
-CRM data is who, what happened, what they bought and what they think. Most companies are fine on the first three. The fourth is what makes the next conversation better.
+CRM data covers who your customers are, what has happened between you, what they've bought and what they think. Most companies have a reasonable amount of the first three, so the fourth is often where you can improve the most.
 
-Open your best customer and look for one sentence that they said themselves. If there isn't one, call them, ask how it's going, and write down what they tell you. Word for word, please.
+Try this with your best customer: open the record and look for one sentence they said themselves. If there isn't one, give them a call, ask how things are going, and save their answer in their own words. The next person who talks to them will be glad to have it.
 
 ```faq
 Q: What is CRM data?

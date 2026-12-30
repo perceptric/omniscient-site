@@ -136,7 +136,7 @@
     },
     {
       "id": "examples-2",
-      "claim": "Two salespeople by June, 80 favors, 2004, two hours and the Marlow Construction note are illustrations; hiring eight more people makes 12",
+      "claim": "The invoice software for construction companies and the Marlow Construction note are illustrations; hiring eight more people makes 12",
       "status": "example",
       "evidence": "In the text"
     },
@@ -205,6 +205,18 @@
       "claim": "HubSpot Academy has free online video lessons and certification courses",
       "status": "supported",
       "evidence": "https://knowledge.hubspot.com/integrations/connect-hubspot-and-microsoft-teams (site menu, read December 30, 2026)"
+    },
+    {
+      "id": "lightfield-seats",
+      "claim": "Three extra capture seats at $200 each add $600 a month; one Day AI Professional agent is 60 x 12 = $720 a year, paid upfront",
+      "status": "math",
+      "evidence": "https://lightfield.com/pricing and https://day.ai/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "plan-limits",
+      "claim": "Close puts everyone in an organization on the same plan; Salesflare onboarding is free and its trial needs no card; Day AI Professional has 5 automated skill slots; Clarify pauses AI features when credits run out",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md, from https://help.close.com/account-management/plans-and-billing, https://salesflare.com/pricing, https://day.ai/pricing and https://www.clarify.ai/pricing"
     }
   ]
 }

@@ -130,9 +130,9 @@
     },
     {
       "id": "example",
-      "claim": "A 47-minute call; Henrik at an aquarium, Ines in finance; five phone calls; three calls in the CRM; fifteen minutes",
+      "claim": "Three calls in the CRM; fifteen minutes for a written handover; a call of up to an hour and a conversation from two months ago",
       "status": "example",
-      "evidence": "a sample team of seven that sells ticketing software"
+      "evidence": "sample figures for a team of seven that hands customers from sales to customer success"
     },
     {
       "id": "features-hubspot",

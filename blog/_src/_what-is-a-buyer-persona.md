@@ -70,7 +70,7 @@ Give them time to talk, and don't rush to the next question. Useful details ofte
 
 ### 3. Write down their exact words
 
-"I'm up and down the stairs all day asking which rooms are free" tells you more than "seeks operational efficiency". It's also language you can use in emails and on your website, because other buyers will recognize their own day in it.
+"My day goes on asking which rooms are free" tells you more than "seeks operational efficiency". It's also language you can use in emails and on your website, because other buyers will recognize their own day in it.
 
 ### 4. Look for what comes up three times
 

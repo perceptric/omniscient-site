@@ -118,13 +118,13 @@
     },
     {
       "id": "five",
-      "claim": "5 x $139 = $695; 5 x $20 = $100; $40 + 4 x $35 = $180; 5 x $25 = $125; 5 x $35 = $175; 5 x $48 = $240; 5 x $14 = $70; 5 x $2,000 = $10,000 a year, $833 a month; Fireflies 5 x $10 = $50",
+      "claim": "5 x $139 = $695; 5 x $20 = $100; $40 + 4 x $35 = $180; 5 x $25 = $125; 5 x $35 = $175; 5 x $48 = $240; 5 x $14 = $70; 5 x $2,000 = $10,000 a year, $833 a month; Fireflies 5 x $10 = $50; Salesforce Pro Suite 5 x $100 = $500, and $100 is four times $25",
       "status": "math",
       "evidence": "Prices in this log"
     },
     {
       "id": "setup",
-      "claim": "Booking software for climbing gyms, Ilse with three gyms who starts with two in March, 5:40, eight founder calls a week, three calls to check, one week with new contacts off",
+      "claim": "Booking software for gyms, a customer with three locations who starts with two in March, eight founder calls a week, three calls to check and one week with new contacts off are illustrations",
       "status": "example",
       "evidence": "In the text"
     },

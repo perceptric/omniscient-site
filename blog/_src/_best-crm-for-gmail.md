@@ -5,51 +5,45 @@ target_keyword: "crm for gmail"
 meta_description: "Compare the 11 best CRMs for Gmail in 2027: which ones live inside your inbox, which add a side panel, which sync in the background, and what each one costs."
 type: best-of
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "The 11 best CRMs for Gmail, what each one is best for, and which plan actually includes email sync."
 ---
 
 # 11 Best CRMs for Gmail Users (2027)
 
-Almost every CRM says it "works with Gmail" now.
+Nearly every CRM connects to Gmail, but they do it in quite different ways. Some put your pipeline inside the inbox. Others add a panel next to each email, or read your mail in the background while you work in a separate app.
 
-The problem is that this can mean totally different things. Some CRMs live right inside your inbox. Some give you a little panel next to each email. And others just read your mail in the background while you work somewhere else.
+The way it connects affects your team's daily routine, so it's worth settling that first. The plan matters too, since a few CRMs leave email sync out of their cheapest one.
 
-I like all three approaches, but you'll probably only like one of them. And if you pick the wrong kind, you'll stop using it after a week.
-
-So in this post, I'm going over the 11 best CRMs for Gmail, what each one is best for, and what you'll pay. I'll also tell you which plan actually includes email sync, because it's not always the cheapest one.
-
-Quick heads up: we make Omniscient, which is one of the tools on this list. I'll be upfront about where it's not the right pick.
+This guide compares the 11 best CRMs for Gmail: how each one works with your inbox, what it does well, where it falls short, and what you'd pay. By the end, you should have two or three to try.
 
 ## What is a Gmail CRM?
 
-A Gmail CRM is a CRM that connects to your Google account and saves your emails to the right contact. Your whole team can then see the conversation without anyone forwarding anything.
+**A Gmail CRM is a CRM that connects to your Google account and saves your emails to the right contact, so your whole team can see the conversation without forwarding anything.**
 
-Gmail is great at finding an email you remember. But it can't tell you which open deals have gone quiet, or what your coworker promised the same customer last week. That's what the CRM is for.
+Gmail is very good at finding an email you remember. It isn't built to tell you which open deals have gone quiet, or what a coworker promised the same customer last week. A CRM keeps track of both.
 
 There are three main types:
 
 - **Inside Gmail:** Your pipeline shows up in the inbox itself. Streak and Copper work this way.
-- **A side panel:** An extension or add-on shows the contact next to the email. Pipedrive, Attio, Nutshell, Salesflare, and Nimble do this, and Omniscient has one too.
-- **Background sync:** The CRM reads new mail and updates your records for you. Omniscient, folk, and Clarify are in this group.
+- **A side panel:** An extension or add-on shows the contact next to the email. Pipedrive, Attio, Nutshell, Salesflare and Nimble do this, and Omniscient has one too.
+- **Background sync:** The CRM reads new mail and updates your records for you. Omniscient, folk and Clarify are in this group.
 
-If you do everything from your inbox, go with the first type. If you manage a team and spend more time looking at the pipeline than at email, go with the third.
+If you handle most of your work from the inbox, start with the first type. If you manage a team and spend more time on the pipeline than on email, background sync will probably suit you better.
 
 ## What to look for in a CRM for Gmail
 
-Here are a few things I'd check before signing up for anything:
+These five points are worth checking before you sign up:
 
-- **Which plan has email sync:** Some tools leave it out of the cheapest plan. Always check this first.
-- **How much history it brings in:** A year of past emails is a lot more useful than starting from zero.
-- **Who can read your emails:** You want a setting for this. Your team doesn't need to see everything.
-- **Which contacts it creates:** Some CRMs make a contact for everyone you've ever emailed. Yes, including your dentist.
-- **Whether anyone on your team uses Outlook:** A couple of these tools are for Google only.
-
-Okay, now let's get into the list.
+- **Which plan has email sync:** Some tools leave it out of the cheapest plan, so the lowest price on the page may not be the one you'd pay.
+- **How much history it brings in:** With a year of past emails, your records are useful from the first day.
+- **Who can read your emails:** Look for a setting each person controls. Your team rarely needs to see everything.
+- **Which contacts it creates:** Some CRMs add everyone you've ever emailed, including personal contacts. Filters help you keep those out.
+- **Whether anyone on your team uses Outlook:** Two of these tools are made for Google only.
 
 ## 11 best CRMs for Gmail in 2027
 
-Here are the best CRMs for Gmail. Prices are in US dollars, billed yearly, and I've added the first plan that comes with email sync:
+Here's how they compare. Prices are in US dollars and billed yearly, and the last column shows the first plan that includes email sync:
 
 ```tools
 Tool | Domain | How it works with Gmail | Starting price | First plan with email sync
@@ -66,31 +60,26 @@ folk | folk.app | Background sync, send from your Gmail address | [$24/user/mont
 Clarify | clarify.ai | Background sync with Gmail, Calendar and Meet | [$0](https://www.clarify.ai/pricing) | Free
 ```
 
-Alright, let's go over each one.
-
 ### 1. Omniscient
 
-- **Best for:** Finding new customers and keeping your CRM updated while you use Gmail as normal
-- **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** It saves your emails for you, and finds the next people to email
+- **Best for:** B2B teams that want to find new customers and keep their CRM up to date while they work in Gmail
+- **Pricing:** Starts at $39 per seat a month, billed yearly. Multichannel is $79 and Pro is $139
 
-[Omniscient](/product/email-sync/) is an agentic CRM, which means it has a built-in AI agent (called Otto) that does a lot of the busy work for you.
+[Omniscient](/product/email-sync/) is an agentic CRM. That means it has a built-in AI agent, called Otto, which finds leads, writes outreach and helps keep your records current.
 
-You sign in with Google and choose how far back to go, up to a year. Your past emails and meetings get matched to the right people and companies, and new ones get added as they come in. Emails that need an answer move to the top.
+You sign in with Google and choose how far back to go, up to a year. Past emails and meetings are matched to the right people and companies, and new ones are added as they arrive. Emails that need an answer move to the top.
 
-You don't have to leave Gmail to use it, either. Open an email, and the Chrome extension lists everyone in it and shows who's already in your CRM. Click a person to see their past emails, meetings, notes, and deals, or save someone new. And when you're writing, your team's templates are one click away.
+The Chrome extension brings those records into Gmail. When you open an email, it lists everyone in it and shows who's already in your CRM. You can open a person to see past emails, meetings, notes and deals, save someone new, or insert one of your team's templates while you write.
 
 ![The Omniscient side panel next to an open email in Gmail, listing the two people in it, one saved and one new](/assets/blog/product/extension-gmail.webp "Everyone in the email, next to your inbox")
 
-This next one is my favorite part. On Pro, Otto can draft a reply using your past conversations, so you're not digging through old threads to remember a price. You edit it, then send it from Gmail.
+On Pro, Otto can also draft a reply from your past conversations, so you don't have to search old threads for a price. You edit the draft, then send it from Gmail.
 
 ![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A reply based on what you've already talked about")
 
-It also helps you find new people to email. Describe who you want to reach, and Otto builds a list from 808 million professionals, with verified work emails. Then it writes the campaign, which goes out from your own Gmail address until someone replies, books a meeting, or unsubscribes.
+Omniscient helps with finding new people to email as well. You describe who you want to reach, and Otto builds a list from 808 million professionals, with verified work emails. It then writes the campaign, which goes out from your own Gmail address until someone replies, books a meeting or unsubscribes. The same extension works on LinkedIn, where you can save up to 10 people from a search in one click.
 
-If you spend time on LinkedIn, the same extension works there too. You can save up to 10 people from a search in one click, and it looks up their work emails for you.
-
-And if you're worried about privacy, each person decides what the team can see. You can share full threads, just the fact that you were in touch, or nothing at all.
+Privacy is set by each person. You can share full threads, only the fact that you were in touch, or nothing at all.
 
 ![Inbox sharing settings in Omniscient, where each person chooses how much of their email the team can see](/assets/blog/product/inbox-sharing.webp "Everyone connects their own inbox and sets their own privacy")
 
@@ -115,22 +104,21 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast:** see what's likely to close, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- Brings in up to a year of past emails
-- Shows you who's in an email without leaving Gmail
-- Finds new customers and emails them from your own address
-- Everyone controls their own inbox privacy
-- Comes with 750 verified contacts a month on the first plan
+- **A full record from the start:** Up to a year of past Gmail messages is matched to the right people, so you aren't starting with an empty CRM.
+- **Customer history beside the email:** The extension shows who's in a thread and what you've discussed, without leaving Gmail.
+- **Lead finding on every plan:** You can build a list and email it from your own address, with 750 verified contacts a month on the first plan.
+- **Personal control over privacy:** Each teammate decides how much of their inbox the others can see.
 
-Here are some cons:
+**Cons**
 
-- The pipeline board is in Omniscient's own app, so you won't see it inside the Gmail window
-- Reply drafts, call notes, and the forecast are only on Pro, at $139
-- LinkedIn outreach costs $25 a month per account, unless you're on Multichannel at $79 or Pro
-- The extension isn't in the Chrome Web Store yet, so adding it takes a few extra clicks
+- **The pipeline is in a separate app:** You can see a person's deals in the Gmail panel, but the board itself opens in Omniscient.
+- **Reply drafts need Pro:** Drafts, call notes and the forecast cost $139 a seat, which is $100 more than Email.
+- **LinkedIn can cost extra:** Outreach there is $25 a month per account on Email, and one account is included from Multichannel.
+- **Manual extension setup:** It isn't in the Chrome Web Store yet, so installing it takes a few extra steps.
 
-Overall, if you want your CRM to update itself and help you find customers, this is the one I'd go with. But if you want your whole pipeline inside Gmail, look at Streak or Copper instead.
+Omniscient suits B2B teams that need new leads as well as a tidy record of the customers they have. Five people pay $195 a month on Email or $695 on Pro. If you'd like the whole pipeline inside Gmail, Streak or Copper will fit you better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-gmail&start=crm
@@ -138,13 +126,12 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 2. Streak
 
-- **Best for:** People who do everything inside Gmail
-- **Pricing:** The CRM starts at $49 per user a month
-- **What I like:** There's no separate app to learn on your computer
+- **Best for:** People who do nearly all their work inside Gmail
+- **Pricing:** The CRM starts at $49 per user a month, billed yearly. There's a free plan with email tools only
 
-Streak basically turns Gmail into a CRM. Your pipelines show up right in the Gmail window. When you open a deal, you see all of its emails, files, and notes in one place, and new emails get added automatically.
+Streak builds the CRM into Gmail. Your pipelines appear in the Gmail window, and opening a deal shows its emails, files and notes together. New emails in a conversation are added to the deal automatically.
 
-It also has some nice touches that only make sense in an inbox. You can split one long thread into separate conversations. And it can warn you that a coworker already emailed someone before you do.
+Because it lives in the inbox, it can also improve how you handle email. You can split one long thread into separate conversations, which helps when a customer raises two topics at once. It can also warn you that a coworker has already contacted someone before you write to them.
 
 Here are Streak's main features:
 
@@ -159,30 +146,30 @@ Here are Streak's main features:
 - **Automations and integrations:** Zapier, Slack, and Calendly, from Pro+
 - **Setup help:** pipeline setup, data import, and team training on every paid plan
 
-Here are some things I like about Streak:
+**Pros**
 
-- You never have to leave Gmail
-- New emails are added to the deal for you
-- The free email tools include tracking and 50 mail merge sends a day
+- **No separate app on your computer:** Deals and email share one window, so there's less to learn and less switching.
+- **Automatic email filing:** New messages join the right deal without anyone copying them over.
+- **Useful free email tools:** Tracking, snippets and 50 mail merge sends a day cost nothing.
+- **Setup help included:** Every paid plan comes with pipeline setup, data import and team training.
 
-Here are some cons:
+**Cons**
 
-- It doesn't work with Outlook at all
-- The free plan doesn't include the CRM
-- Automations start on Pro+, at $69
-- Everyone on your team has to be on the same plan
+- **Gmail only:** It doesn't work with Outlook, so everyone on the team has to use Google.
+- **No pipelines on the free plan:** Tracking deals starts at $49 a user.
+- **Automations cost more:** They start on Pro+, at $69, along with Zapier, Slack and Calendly.
+- **One plan for the whole team:** If one person needs automations, every seat moves to Pro+.
 
-Overall, if your inbox is basically your office, Streak is hard to beat.
+Choose Streak if your sales process runs through your inbox and everyone uses Gmail. A team of five pays $245 a month on Pro or $345 on Pro+. Teams with some Outlook users should look further down this list.
 
 ### 3. Copper
 
 - **Best for:** Teams that run on Google Workspace
-- **Pricing:** Starts at $23 per seat a month
-- **What I like:** It works in Google Calendar too, not just Gmail
+- **Pricing:** Starts at $23 per seat a month, billed yearly. Professional is $59 and Business is $99
 
-Copper is similar to Streak in that it sits next to your email through a Chrome extension. But it goes further into the rest of Google.
+Copper also sits next to your email through a Chrome extension, and it reaches further into Google's other apps. In Gmail, hovering over a name shows your history with that person. In Google Calendar, opening an event shows who's coming and what you last said to them.
 
-You can hover over a name and see your history with them. Open a calendar event and you'll see who's coming and what you last said to them. It also pulls files from Drive, sends reports to Sheets, and works with Google Contacts. And it's a Recommended for Google Workspace app, if your IT team cares about that kind of thing.
+It pulls in files from Drive, sends reports to Sheets and works with Google Contacts. Copper is also a Recommended for Google Workspace app, which may help if your IT team reviews new software.
 
 Here are Copper's main features:
 
@@ -199,29 +186,30 @@ Here are Copper's main features:
 - **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
 - **Email series:** automated follow-ups, on Business
 
-Here are some things I like about Copper:
+**Pros**
 
-- You can add a new lead straight from an email
-- It connects to pretty much all of Google Workspace
-- There's very little to learn if you already know Gmail
+- **Works across Google:** Calendar, Contacts and Drive are connected on every plan, as well as Gmail.
+- **Leads from an email:** You can add a new person from the message they sent you.
+- **Task automation on Basic:** To-dos are created for you even on the lowest price.
+- **Familiar screens:** If your team knows Gmail, there's little new to learn.
 
-Here are some cons:
+**Cons**
 
-- You need Professional, at $59, to mark deals as won or lost and run reports
-- Basic only holds 2,500 contacts
-- Bulk email goes through Gmail, so Gmail's daily limit applies
+- **Won and lost tracking needs Professional:** So do reports, which means $59 a seat for most sales teams.
+- **Contact limits:** Basic holds 2,500 contacts, which a busy inbox can pass fairly quickly.
+- **Gmail's sending limit applies:** Bulk email goes out through Gmail, so a large mailing may take several days.
+- **Follow-up series are on the top plan:** Automated email series start on Business, at $99.
 
-Overall, it's a great pick for a Google team. Just budget for Professional and not Basic.
+Copper is a strong choice for a team that uses Google for everything. Plan on Professional, which is $295 a month for five people. If you mainly want automated follow-ups, several other CRMs here include them for much less than Business.
 
 ### 4. HubSpot
 
-- **Best for:** A free CRM that connects to Gmail and your website
-- **Pricing:** Free for two users
-- **What I like:** The free plan is really useful
+- **Best for:** Small teams that want a free CRM connected to Gmail and their website
+- **Pricing:** Free for two users, then from $20 per seat a month. Professional is $90 to $100, depending on how you pay
 
-You've probably heard of HubSpot already. It connects to your Gmail inbox for free, logs your emails and replies, and tells you when someone opens one. You can write from Gmail or from HubSpot, whichever one you have open.
+HubSpot connects to your Gmail inbox on its free plan. It logs your emails and the replies, and it tells you when someone opens a message. You can write from Gmail or from HubSpot, and the conversation ends up on the same contact.
 
-The reason to pick it over the other free options is your website. Forms and live chat go into the same contacts as your emails.
+Its main advantage over the other free options is the link to your website. Forms and live chat feed the same contact list as your emails, so someone who fills in a form is already in the CRM when you reply.
 
 Here are HubSpot's main features:
 
@@ -238,29 +226,28 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Gmail sync is free
-- You get a notification when someone opens your email
-- Website forms and chat feed the same contact list
+- **Free Gmail sync:** You can log emails and track opens before paying for anything.
+- **Website and inbox together:** Forms, chat and email all add to one contact record.
+- **A wide choice of integrations:** The marketplace has over 2,000 apps, so the tools you already use are probably there.
 
-Here are some cons:
+**Cons**
 
-- The free plan stops at two users
-- Automated sequences need Professional, which starts at $100 a seat
-- It can be a lot of product if you only want sales tools
+- **Two users on the free plan:** A third person means moving to a paid plan.
+- **Sequences need Professional:** Automated follow-ups start at $90 to $100 a seat, plus a one-time $1,500 onboarding fee.
+- **More than some teams need:** HubSpot covers marketing and support too, which adds menus you may not use.
 
-Overall, it's the best free place to start if people find you through your website.
+HubSpot is the best free starting point here if people find you through your website. Five people on Starter pay from $100 a month, and $450 to $500 on Professional. If you only need sales tools with automated follow-ups, folk, Nutshell and Salesflare offer them for less.
 
 ### 5. Pipedrive
 
-- **Best for:** Managing deals from a panel next to your email
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** It takes minutes to learn
+- **Best for:** Teams that manage deals by stage and want them visible next to their email
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). Email sync starts on Growth, the second plan
 
-Install the Pipedrive add-on, open an email, and the panel tells you whether the sender is already a contact. If they are, you can edit the person, add a deal, write a note, or mark an activity as done. If they're not, you can add them.
+Pipedrive is a sales CRM built around a visual pipeline, and its Gmail add-on brings part of that into your inbox. When you open an email, a side panel tells you whether the sender is already a contact. If so, you can edit the person, add a deal, write a note or mark an activity as done. If they're new, you can add them.
 
-And when you don't have an email open, it shows what's planned for today.
+When no email is open, the panel shows what you have planned for the day.
 
 Here are Pipedrive's main features:
 
@@ -277,29 +264,29 @@ Here are Pipedrive's main features:
 - **AI email writing:** from Premium
 - **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- You can update deals without leaving your email
-- It shows your activities for the day
-- It's one of the easier CRMs to pick up
+- **Deal updates from the inbox:** You can add a deal or a note without opening Pipedrive.
+- **Your day in the side panel:** Planned activities show up next to your mail.
+- **Easy to pick up:** The drag-and-drop board makes sense quickly, even for people new to a CRM.
+- **Unlimited contacts:** There's no cap on any plan, although leads and deals do have limits.
 
-Here are some cons:
+**Cons**
 
-- Lite, the cheapest plan, doesn't have full email sync. You need Growth
-- Growth only syncs one email account per user
-- Setup can get messy if you use several Google accounts in one browser. Pipedrive suggests a separate Chrome profile for work
+- **No full email sync on Lite:** You need Growth to have emails saved for you.
+- **One inbox per person on Growth:** A rep with two addresses needs Premium, which syncs 3.
+- **Several Google accounts can clash:** Pipedrive suggests a separate Chrome profile for work if you use more than one in the same browser.
 
-Overall, it's a solid choice if you think in deals. Skip Lite and go straight to Growth.
+Pipedrive is a good fit if your team plans its work around deal stages. Compare the Growth price rather than Lite, because that's where email sync starts. If you'd rather have contacts created from your inbox automatically, look at Attio or Salesflare.
 
 ### 6. Attio
 
-- **Best for:** Building a CRM from the emails you already have
-- **Pricing:** Free for three seats, then Plus is $40 a month for the first seat and $35 for each extra one
-- **What I like:** Your CRM is already full on day one
+- **Best for:** Teams that want a CRM built from the emails they already have
+- **Pricing:** Free for three seats. Plus is $40 a month with the first seat and $35 for each extra one, billed yearly
 
-When you connect Gmail to Attio, it creates a record for every person you've emailed, plus their companies. It also shows which teammate knows someone best, which is so useful when you need an intro.
+When you connect Gmail to Attio, it creates a record for every person you've emailed, along with their companies. You start with a filled-in contact list and can shape the CRM around it.
 
-There's a Chrome extension too, so you can manage records from Gmail.
+It also shows which teammate knows someone best, which is helpful when you want an introduction. A Chrome extension lets you manage records from Gmail.
 
 Here are Attio's main features:
 
@@ -314,29 +301,28 @@ Here are Attio's main features:
 - **Custom objects:** from Pro
 - **SSO and audit logs:** an add-on for Pro, and included with Ultra
 
-Here are some things I like about Attio:
+**Pros**
 
-- Email sync is on the free plan
-- It builds your contact list for you
-- You can see who on your team knows who
+- **Email sync on the free plan:** Up to three people can connect Gmail at no cost.
+- **Contacts created for you:** People and companies come from your inbox, so there's little to import by hand.
+- **Shows who knows whom:** You can see which coworker has the closest relationship with a contact.
 
-Here are some cons:
+**Cons**
 
-- On Free, your teammates only see the subject line and details like the date
-- You need Plus to share the full text of emails
-- You may want to set up filters, or you'll end up with people who shouldn't be in a CRM
+- **Limited sharing on Free:** Teammates see the subject line and details such as the date. Sharing the full text needs Plus.
+- **Needs filters:** Without them, you may end up with records for people who aren't customers.
+- **Sequences need Pro:** Automated outreach starts at $100 a month with the first seat, then $79 for each one after.
 
-Overall, it's one of the best free options for a team of three.
+Attio is one of the best free options for a team of up to three. Five people pay $180 a month on Plus, or $416 on Pro with sequences. If you'd prefer a fixed pipeline with little setup, Pipedrive or Nutshell will be simpler.
 
 ### 7. Salesflare
 
-- **Best for:** Small B2B teams that hate data entry
-- **Pricing:** Starts at $29 per user a month
-- **What I like:** It reads email signatures
+- **Best for:** Small B2B teams that want to spend less time on data entry
+- **Pricing:** Starts at $29 per user a month, billed yearly. Pro is $49
 
-I love this feature. When a new person emails you, Salesflare reads their signature and fills in the phone number and job title. So you don't have to.
+Salesflare fills in contacts from the information already in your email. When someone new writes to you, it reads their signature and adds the phone number and job title to their record.
 
-The sidebar works in both Gmail and LinkedIn. And when a lead opens your email or visits your pricing page, it shows up on their timeline.
+Its sidebar works in both Gmail and LinkedIn, so you can see and save people in either place. When a lead opens your email or visits your pricing page, that shows on their timeline, which helps you decide who to call first.
 
 Here are Salesflare's main features:
 
@@ -351,26 +337,29 @@ Here are Salesflare's main features:
 - **Custom dashboards and reports:** from Pro
 - **Lead credits:** 5 on Growth and 100 on Pro, for finding new people
 
-Here are some things I like about Salesflare:
+**Pros**
 
-- New contacts arrive already filled in
-- The sidebar works in Gmail and LinkedIn
-- Growth includes personalized campaigns
+- **Contacts filled in for you:** Details come from emails, signatures and social profiles on every plan.
+- **One sidebar for two channels:** It works in Gmail and LinkedIn, so you can use it wherever you find people.
+- **Campaigns on the first plan:** Growth includes personalized emails to a list.
+- **A longer trial:** You get 30 days, and no credit card is needed.
 
-Here are some cons:
+**Cons**
 
-- Follow-ups with more than one step start on Pro, at $49
-- Permissions start on Pro too
+- **Multi-step follow-ups need Pro:** Growth sends the first email, and automatic follow-ups cost $20 more per user.
+- **Permissions start on Pro:** On Growth, you can't limit what each person sees or edits.
+- **Few lead credits:** Growth comes with 5, so it isn't a full tool for finding new people.
 
-Overall, if your CRM is always out of date because nobody updates it, give Salesflare a try.
+Salesflare works well for a small team whose CRM is often out of date. Five people pay $145 a month on Growth or $245 on Pro. If finding new leads is your main goal, choose a tool with a larger contact allowance.
 
 ### 8. Nutshell
 
 - **Best for:** Teams using a CRM for the first time
-- **Pricing:** Starts at $13 per user a month
-- **What I like:** Live support and data migration are free
+- **Pricing:** Starts at $13 per user a month, billed yearly. Growth is $25 and Pro is $42
 
-Nutshell's browser extension lets you add contacts and tasks, log emails, and use templates without leaving Gmail. Email and calendar sync is on every plan, including the cheapest one.
+Nutshell is a sales CRM with email and calendar sync on every plan, including the cheapest. Its browser extension lets you add contacts and tasks, log emails and use templates from Gmail.
+
+It also puts effort into getting new customers started. Live support, onboarding and help moving your data are all free, which is useful if nobody on your team has set up a CRM before.
 
 Here are Nutshell's main features:
 
@@ -386,28 +375,29 @@ Here are Nutshell's main features:
 - **Email marketing:** an add-on, at $25 a month for 1,000 contacts
 - **Free help:** live support, onboarding, and moving your data over
 
-Here are some things I like about Nutshell:
+**Pros**
 
-- Email sync starts at $13, the lowest paid price on this list
-- They'll move your data over for free
-- You can talk to a real person for support
+- **The lowest paid price for sync here:** Email sync starts at $13 a user.
+- **Free data migration:** Nutshell's team moves your existing records over for you.
+- **Live support on every plan:** You can get help from a person without paying more.
+- **Website tools included:** Forms, landing pages and web chat come with each plan.
 
-Here are some cons:
+**Cons**
 
-- Foundation only holds 100 open leads, so a busy team will want Growth at $25
-- Saved templates from Gmail are a Business feature, at $59
+- **Room for 100 open leads on Foundation:** A busy team will need Growth, at $25.
+- **Automation starts on Pro:** You pay $42 a user for it, more than three times the entry price.
+- **Gmail templates are on Business:** Using saved templates from the extension costs $59 a user.
 
-Overall, it's a good option if you want some help getting set up.
+Nutshell is a sensible first CRM for a team that would like help with setup. Five people pay $65 a month on Foundation, $125 on Growth and $210 on Pro. If email templates in Gmail matter to you, compare Copper and Streak, which offer them for less.
 
 ### 9. Nimble
 
-- **Best for:** People who just want one simple plan
-- **Pricing:** $29.90 per seat a month
-- **What I like:** There are no plans to compare
+- **Best for:** People who want every feature in one plan
+- **Pricing:** $29.90 per seat a month, billed yearly, or $35.90 billed monthly
 
-Nimble has a panel called Prospector that opens on top of Gmail, social networks, and websites. Open it on a person and it either shows what you already know about them or adds them as a contact.
+Nimble is a contact-focused CRM with a browser panel called Prospector, which opens on top of Gmail, social networks and other websites. When you open it on a person, it shows what you already know about them or adds them as a new contact.
 
-There's one plan, and it comes with 25,000 contacts, AI follow-up sequences, and support from real people.
+There's a single plan. It includes 25,000 contacts, AI follow-up sequences and support by chat and email, so you don't need to work out which tier has the feature you want.
 
 Here are Nimble's main features:
 
@@ -422,26 +412,28 @@ Here are Nimble's main features:
 - **MCP:** use Nimble from Claude and ChatGPT
 - **Real people for support:** by chat and email, plus daily live Q&A sessions
 
-Here are some things I like about Nimble:
+**Pros**
 
-- One price and one plan
-- Prospector works on social networks and websites too
-- AI follow-up sequences are included
+- **One price to compare:** Every feature in the plan is available to every user.
+- **Works beyond Gmail:** Prospector also opens on social networks and company websites.
+- **Sequences included:** Several CRMs here keep automated follow-ups for a higher plan.
 
-Here are some cons:
+**Cons**
 
-- Email marketing is an extra $15 a month for the company
-- There's no cheaper plan if you don't need everything
+- **No cheaper option:** You pay the full price even if you only need contacts and email sync.
+- **Email marketing is extra:** It adds $15 a month for the company.
+- **A cap on group messages:** You can send up to 1,000 a month per user, which may be tight for large lists.
 
-Overall, it's an easy one to say yes to if you're tired of pricing tables.
+Nimble suits small teams that build relationships across email and social networks and prefer simple pricing. Five people pay $149.50 a month. If you only need the basics, Nutshell's first plan costs less than half as much.
 
 ### 10. folk
 
-- **Best for:** Recruiters, partnerships, and anyone who manages relationships more than deals
-- **Pricing:** Starts at $24 per user a month
-- **What I like:** The folkX extension saves people from Gmail and LinkedIn
+- **Best for:** Recruiters, partnership teams and others who manage relationships more than deals
+- **Pricing:** Starts at $24 per user a month, billed yearly. Premium is $48
 
-folk saves each Gmail thread to the right contact, so your teammates can read it without asking you to forward it. You can also write emails in folk and send them from your Gmail address.
+folk is a CRM for keeping track of the people you know. It saves each Gmail thread to the right person, so teammates can read the conversation without asking you to forward it. You can also write emails in folk and send them from your Gmail address.
+
+Its extension, folkX, saves people from Gmail, LinkedIn and other websites, which makes it quick to add someone while you're reading their profile.
 
 Here are folk's main features:
 
@@ -456,28 +448,28 @@ Here are folk's main features:
 - **Dashboards:** from Premium
 - **API, Zapier, and Make:** from Premium
 
-Here are some things I like about folk:
+**Pros**
 
-- You can add people from Gmail and LinkedIn with the extension
-- Your team can see the conversation on each contact
-- You can send from your own Gmail address
+- **Easy to add people:** folkX works in Gmail, on LinkedIn and on any website, on every plan.
+- **Shared conversations:** Your team can see the emails on each contact.
+- **WhatsApp as well as email:** Both can sync from Standard, along with your calendar.
 
-Here are some cons:
+**Cons**
 
-- Standard only shows the last 30 interactions for each contact
-- Deals, email sequences, and full history are on Premium, at $48
+- **Short history on Standard:** It shows the last 30 interactions for each contact, so older emails drop out of view.
+- **Deals need Premium:** Deal records, email sequences and full history cost $48 a user, twice the Standard price.
+- **One synced account on Standard:** WhatsApp counts as an account, so a person has to choose between it and email.
 
-Overall, it's a really nice CRM for people who care about their network. If you run a sales pipeline, plan on Premium.
+folk is a good match for people whose work depends on their network. Five people pay $120 a month on Standard or $240 on Premium. If you run a sales pipeline, plan on Premium, and compare it with Salesflare and Nutshell at that price.
 
 ### 11. Clarify
 
 - **Best for:** Teams where everyone needs a login
-- **Pricing:** Free, then $40 a month for the whole workspace
-- **What I like:** You don't pay per seat
+- **Pricing:** Free, then $40 a month for the whole workspace, billed yearly
 
-Clarify connects to Gmail, Google Calendar, and Google Meet at the same time. Your emails and events go to the right deal, and it joins your Meet calls to write the notes. It can even send you a recap in the late afternoon with unanswered emails and tasks that are due.
+Clarify connects to Gmail, Google Calendar and Google Meet together. Emails and events go to the right deal, and it joins your Meet calls to write the notes. It can also send a recap in the late afternoon with the emails you haven't answered and the tasks that are due.
 
-Instead of charging for seats, it charges for AI credits. The free plan has unlimited seats and 1,000 credits a month.
+It charges for AI credits instead of seats. The free plan has unlimited seats and 1,000 credits a month, and a meeting summary uses 30.
 
 Here are Clarify's main features:
 
@@ -493,36 +485,42 @@ Here are Clarify's main features:
 - **Custom objects:** up to 2 on Starter
 - **Workflow automation:** from Growth
 
-Here are some things I like about Clarify:
+**Pros**
 
-- Unlimited seats on the free plan
-- It takes notes on your Google Meet calls
-- The daily recap tells you who you still need to answer
+- **Unlimited seats for free:** You can add the whole company without changing the bill.
+- **Notes from Google Meet:** Calls are recorded and summed up on every plan.
+- **A daily recap:** It reminds you who's still waiting for a reply.
 
-Here are some cons:
+**Cons**
 
-- You have to keep an eye on your credits
-- Automated workflows start on Growth, from $1,000 a month
+- **Credits need watching:** When they run out, the AI features pause until the next month unless you pay for more.
+- **A big gap between plans:** Automated workflows start on Growth, from $1,000 a month.
+- **Limited campaigns on Free:** You can run one email campaign at a time.
 
-Overall, it's great for a team that wants to try an AI CRM without paying for every person.
+Clarify is a good way for a larger group to try an AI CRM on a small budget, since the price stays at $0 or $40 a month however many people join. If you rely on automated workflows, a CRM priced per seat will cost far less.
 
 ## How much does a Gmail CRM cost for a team?
 
-The cheapest plan isn't always the one you'll end up on. Here's what five people would pay each month for email sync, and what they'd pay once you add automated follow-up:
+The plan with email sync often isn't the one that sends automated follow-ups. This chart shows what five people would pay each month for both:
 
 ![Monthly cost for five Gmail users: Nutshell $65 for sync and $210 with automated follow-up, Copper $115 and $495, folk $120 and $240, Salesflare $145 and $245, Omniscient $195 for both, Attio $180 and $416, Streak $245 and $345](/assets/blog/best-crm-for-gmail/five-people.svg)
 
-For Attio, I used Plus, since that's where your team can read each other's emails. HubSpot and Clarify aren't in the chart because both of them sync Gmail for free. Pipedrive isn't there either, because its pricing page wouldn't load for us.
+The Attio figure uses Plus, since that's the first plan where teammates can read each other's emails. HubSpot and Clarify aren't in the chart because both sync Gmail for free. Pipedrive is left out because its pricing page couldn't be read, so check it directly.
 
-One more thing to know. Gmail has its own sending limit. Google says a personal account can be stopped after more than 500 emails in a day, and work accounts have their own limit. No CRM that sends through Gmail can get around that. So if you want to send big newsletters, use an email marketing tool.
+Gmail also has a sending limit of its own. Google says a personal account can be stopped after more than 500 emails in a day, and work accounts have their own limit. A CRM that sends through Gmail has to stay within it, so use an email marketing tool for large newsletters.
 
 ## Which CRM for Gmail should you pick?
 
-It really depends on how you work. If you never want to leave your inbox, go with Streak or Copper. If you want something free, start with HubSpot for two people or Attio for three.
+Start with where you want to work:
 
-And if you'd rather have a CRM that saves your emails, drafts your replies, and finds the next people to talk to, give [Omniscient](/) a try.
+- **In the inbox:** Choose Streak, or Copper if you use the rest of Google Workspace.
+- **On a free plan:** HubSpot covers two people, Attio covers three, and Clarify has no seat limit.
+- **With less typing:** Salesflare fills in contacts from email signatures.
+- **With new leads coming in too:** [Omniscient](/) saves your emails, finds the next people to contact and, on Pro, drafts your replies.
 
-Whichever one you pick, do this quick test before you pay for it. Connect your work account and look up a customer you've emailed for months. Is the whole history there? Then send them a reply from Gmail and see if it shows up on its own. If both of those work, you're good to go.
+Before you pay, run a short test. Connect your work account and look up a customer you've emailed for months, to see whether the full history is there. Then reply to them from Gmail and check that the message appears in the CRM on its own. If both work, you can be fairly confident it'll hold up in daily use.
+
+These related guides may help with the next step:
 
 If you want to keep reading, here are a few related posts:
 
@@ -532,17 +530,17 @@ If you want to keep reading, here are a few related posts:
 
 ```faq
 Q: What is the best CRM for Gmail?
-A: If you want to work inside Gmail, I'd go with Streak or Copper. If you want a CRM that saves your emails, drafts replies and finds new customers while you use Gmail as normal, I'd go with Omniscient.
+A: Streak and Copper are the best choices if you want to work inside Gmail. If you'd like a CRM that saves your emails in the background and also finds new customers, Omniscient is a strong fit.
 Q: Does Google have its own CRM?
-A: Not a full one. Google Contacts stores names and numbers, but there are no deals or pipeline. Most teams connect a CRM like Copper, Streak or Omniscient.
+A: Not a full one. Google Contacts stores names and numbers, but it has no deals or pipeline. Most teams connect a CRM such as Copper, Streak or Omniscient.
 Q: Is there a free CRM for Gmail?
 A: Yes. HubSpot is free for two users, Attio is free for three seats, and Clarify has unlimited seats on its free plan. All three sync with Gmail. Streak's free plan has email tools but no pipelines.
 Q: Will a CRM read all of my Gmail messages?
 A: It gets the access you approve when you sign in with Google. Most CRMs let you keep some emails private. In Omniscient, each person chooses to share full threads, only that they were in touch, or nothing.
-Q: Can I use a Gmail CRM with Outlook too?
+Q: Do these CRMs work with Outlook too?
 A: Omniscient, HubSpot, Pipedrive, Attio, Salesflare, Nutshell, Nimble, folk and Clarify also connect to Outlook. Streak and Copper are made for Google.
 ```
 
 ```cta
-Connect Gmail and get up to a year of emails on the right customers. Try it free for 14 days.
+Connect Gmail and bring up to a year of emails to the right customers. Try Omniscient free for 14 days.
 ```

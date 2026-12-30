@@ -76,7 +76,7 @@
     },
     {
       "id": "two",
-      "claim": "2 x $18 = $36; 2 x $13 = $26; 2 x $23 = $46; 2 x $15 = $30; 2 x $39 = $78",
+      "claim": "2 x $18 = $36; 2 x $13 = $26; 2 x $23 = $46; 2 x $15 = $30; 2 x $39 = $78; 2 x $59 = $118 (Copper Professional)",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
@@ -106,7 +106,7 @@
     },
     {
       "id": "example",
-      "claim": "Two partners who make stained glass windows, Mrs. Okoro, a stairwell with herons, 25 open windows (six waiting for a sketch, nine with a price, four after the holidays), 200 names from a home show",
+      "claim": "A studio of two partners who make stained glass windows; a stairwell window; 25 open windows (six waiting for a sketch, nine with a price, four after the holidays); 200 names from a home show; about five form questions",
       "status": "example",
       "evidence": "the example studio"
     },

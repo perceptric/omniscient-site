@@ -23,7 +23,7 @@
     },
     {
       "id": "example",
-      "claim": "10x growth and 15 minutes in a bad message; 50 people followed; by the 30th; 3,000 connections",
+      "claim": "15 minutes in a weak message; 50 people followed; 3,000 connections",
       "status": "example",
       "evidence": "Sample messages and routine"
     },
@@ -41,9 +41,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Chrome extension adds people from LinkedIn and shows if they're in the CRM; LinkedIn steps by hand from To do, or sent from your own account on Multichannel",
+      "claim": "Chrome extension adds people from LinkedIn and shows if they're in the CRM; LinkedIn steps by hand, or sent from your own account, included from Multichannel and a paid extra on Email",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/chrome-extension/ and https://tryomniscient.com/product/outreach/"
+      "evidence": "https://tryomniscient.com/product/chrome-extension/, https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/pricing/"
     }
   ]
 }

@@ -5,32 +5,30 @@ target_keyword: "decision maker"
 meta_description: "A decision maker is the person who can say yes to a purchase and sign for it. Find out who that is in small and large companies and how to reach them politely."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "How to work out who can really say yes, what to ask to find out, and how to get past the front desk nicely."
+updated: 2026-12-30
+summary: "How to work out who can approve a purchase, what to ask to find out, and how to reach them politely."
 ---
 
 # What Is a Decision Maker? How to Find and Reach Them
 
-You've had three great calls with Tim. Tim loves it. Tim has told you about his dog. On the fourth call you say, "Shall we get started?" and Tim says, "Oh, I'd have to ask Karen."
+A sale can go well for weeks and then slow down because your contact needs approval from someone you haven't met. You can avoid many of those delays by finding out in the first conversation who makes the final decision.
 
-Who's Karen?
+This guide explains how to identify that person in companies of different sizes, what to ask without causing offense, and how to reach them. It also covers what to do when you can only speak with someone else.
 
-**A decision maker is the person who has the authority to say yes to a purchase and commit the money.** In a small company it's often the owner. In a bigger one it depends on what's being bought and how much it costs, and it's rarely written on anybody's door.
-
-Finding Karen in call one, not call four, is one of the most useful habits in sales.
+**A decision maker is the person who has the authority to say yes to a purchase and commit the money.** In a small company it's often the owner. In a larger one it depends on what's being bought and how much it costs, so you'll usually need to ask.
 
 ## Decision maker, influencer, user, gatekeeper
 
-These get mixed up, so here's who's who. Say you sell adjustable desks to a company with 80 people.
+These four roles are easy to confuse. Say you rent out adjustable desks, and you're talking to a company with 80 people that's about to move office.
 
 | Role | Who it might be | What they can do |
 |---|---|---|
-| Decision maker | Karen, head of finance | Say yes, and pay |
-| Influencer | Tim, office manager | Recommend you, or not |
-| User | Everybody with a sore back | Love it or complain |
-| Gatekeeper | Reception, Karen's assistant | Put you through, or not |
+| Decision maker | Karen, head of finance | Approve the purchase and pay |
+| Influencer | Tim, office manager | Recommend you, or suggest someone else |
+| User | The employees who'll use the desks | Accept the product or complain about it |
+| Gatekeeper | Reception, or Karen's assistant | Decide whether your call gets through |
 
-Tim matters a lot. If Tim says "these are the ones," Karen will probably nod. But if you only ever talk to Tim, you're relying on Tim to do your job in a meeting you won't be at.
+Tim's opinion matters a lot, because Karen will probably follow his recommendation. But if you only ever speak with Tim, he has to present your offer in a meeting you won't attend. It helps to know what Karen needs to hear as well.
 
 ## How to find the decision maker
 
@@ -38,94 +36,96 @@ Tim matters a lot. If Tim says "these are the ones," Karen will probably nod. Bu
 
 As a rough guide:
 
-- **Under 20 people:** the owner, for nearly everything.
-- **20 to 200:** the head of the department for things that fit in their budget, the owner or finance for bigger ones.
-- **Over 200:** several people. There's a budget owner, and there may be purchasing, IT and legal.
+- **Under 20 people:** the owner decides on nearly everything.
+- **20 to 200 people:** the head of a department approves things within their budget. The owner or finance handles larger amounts.
+- **Over 200 people:** several people are involved. There's a budget owner, and there may be purchasing, IT and legal.
 
 ### Look at the price
 
-The same person can decide on $2,000 alone, need a signature at $10,000, and go to the board at $100,000. If your offer sits just above someone's limit, it's good to know. Sometimes starting with one floor means Tim can say yes by himself.
+The same manager might approve $2,000 alone, need a second signature at $10,000, and take $100,000 to the board. If your offer is just above someone's limit, a smaller first order can help. Starting with desks for one floor, for example, may be something Tim can approve himself.
 
 ### Look at who has the problem
 
-Job titles are misleading. "Facilities coordinator" may run everything, and "Chief Happiness Officer" may choose the snacks. Look at what they post, what's in their job description, and who gets the phone calls when it breaks.
+Job titles don't always show who's responsible. A "facilities coordinator" may run the whole office move. Read the person's posts and job description, and find out who gets the call when something breaks.
 
 ### Ask the front desk
 
-"Hi, who looks after office furniture at your company?" Reception knows. They'll often give you a name if you ask as though it's a normal question, which it is.
+"Hi, who looks after office furniture at your company?" is a normal question, and reception will often give you a name. Keep it short and friendly.
 
-### Ask whoever you're talking to
+### Ask the person you're talking to
 
-This is the best way by far, and people avoid it because they worry it'll offend. It depends on how you say it.
+This is the most reliable method. Some people avoid it because they're worried about sounding rude, and the wording makes a big difference.
 
 ```graphic
 kind: rows
-# Four ways to ask
-"Are you the decision maker?" | [- Ouch] | They'll say yes, whether or not it's true
-"Who else should be in on this?" | [+ Good] | Assumes there's someone, so it's easy to answer
-"How did you decide last time you bought something like this?" | [+ Very good] | You get the whole story, with names
+# Four ways to ask who decides
+"Are you the decision maker?" | [- Avoid] | It puts people on the spot, and they may say yes either way
+"Who else should be part of this?" | [+ Good] | Assumes others are involved, so it's easy to answer
+"How did you decide last time you bought something like this?" | [+ Very good] | You learn the whole process, often with names
 "If you like it, what happens next?" | [+ Best] | Shows the steps, the people and the timing
 ```
 
-Ask in the first conversation. It sounds natural there. In the fourth, it sounds like you've just noticed something.
+Ask in the first conversation, when you're both still learning about each other and the question feels natural. If you leave it until the fourth call, it can sound as if you've lost confidence in your contact.
 
 ## How to reach decision makers
 
-They're busy, they get a lot of messages, and they have a talent for deleting. A few things help.
+Decision makers are busy and receive many sales messages, so relevance matters more than volume. These four approaches help.
 
-**Write about their problem, not Tim's.** Tim cares about delivery day. Karen cares about what it costs, whether people will use it, and what happens if it breaks. So, to Karen:
+**Write about what concerns them.** Tim wants to know when the desks will arrive. Karen will think about the cost, whether people will use them and what happens if one breaks. An email to her could look like this:
 
-> **Subject:** desks, before the lease
+> **Subject:** Desks for the move in June
 >
 > Hi Karen,
 >
-> You're moving to Harbor Street in June, so somebody's going to ask you for about 80 new desks.
+> You're moving to Harbor Street in June, and you may be planning for about 80 new desks.
 >
-> We rent them, with repairs included, so it's a monthly amount and nothing up front. When you move again or shrink, we take back what you don't need.
+> We rent them with repairs included, so you'd pay a monthly amount with nothing up front. If your team gets smaller or you move again, we take back what you don't need.
 >
-> Worth ten minutes before you decide? I'm free on Wednesday at eight, if you're an early person.
+> Would ten minutes on Wednesday morning be useful before you decide?
 >
 > Lou
 
-It's short, it's about money and risk, and it mentions something real.
+It's short, it covers cost and risk, and it refers to something that's really happening at the company.
 
-**Call at the edges of the day.** Before nine and after five, managers often pick up their own phone. In between, someone else does.
+**Call early or late in the day.** Before nine and after five, managers are more likely to answer their own phone.
 
-**Go through somebody.** "Tim suggested I talk to you" opens more doors than any subject line. If Tim's happy to, ask him to introduce you.
+**Ask for an introduction.** "Tim suggested we speak" gives Karen a reason to listen. If Tim is happy to help, ask him to introduce you by email.
 
-**Be nice to the gatekeeper.** They aren't in your way. They know Karen's calendar, her mood, and that she's at her desk on Fridays. Tell them honestly what it's about: "It's about the furniture for the move. When's a good time to catch her?"
+**Treat the gatekeeper with respect.** They know Karen's calendar and can tell you when to try. Explain honestly why you're calling: "It's about the furniture for the move. When would be a good time to reach her?"
 
-## What if you can't get to them?
+## What if you can't reach the decision maker?
 
-It happens. Tim says "I'll handle it," and he means it. Don't go around him. He'll find out, and he'll be hurt, and you'll have lost both.
+Sometimes your contact prefers to handle it. If Tim says he'll speak with Karen himself, respect that, because going around him can cost you his support.
 
-Help him instead. Ask: "What will Karen want to know?" Then write half a page that answers just that, with the numbers up front, which he can forward with one click. Or offer: "If she has questions about the contract, I'm happy to join for ten minutes. It saves you having to explain it."
+You can still help him make the case:
 
-And ask him what *he* gets out of it. If the desks make Tim look good, he'll push. If they're one more thing on his list, they'll stay on his list.
+- **Ask what Karen will want to know.** Then write half a page that answers those questions, with the numbers at the top, so he can forward it.
+- **Offer to join for a few minutes.** You could say: "If she has questions about the contract, we're happy to join for ten minutes, so you don't have to explain it."
+- **Find out what matters to Tim.** If the desks also make his move easier, he has a good reason to follow up. Mention that benefit when you talk.
 
 ## Mistakes to avoid
 
-**Aiming too high.** The CEO of a 2,000-person company doesn't pick desks. You'll be passed down, which is all right, or ignored, which isn't.
+**Starting too high.** The CEO of a 2,000-person company is unlikely to choose desks. Begin with the person responsible for the area, and ask who else needs to be involved.
 
-**Forgetting people once you've found the boss.** If Karen says yes and everyone who'll use it hates the desks, you'll hear about it at renewal.
+**Forgetting everyone else.** If Karen approves the desks but the employees don't like them, it'll come up at renewal. Give a few users a chance to try the product.
 
-**Believing it never changes.** Karen leaves in March. The new one has her own favorite desk company. When someone new arrives, get in touch in their first weeks.
+**Assuming the decision maker stays the same.** People change jobs, and a new head of finance may prefer another supplier. When someone new starts, introduce yourself in their first few weeks.
 
-**Keeping it in your head.** You know that Karen signs. Does your colleague, who's covering for you next week?
+**Keeping the information to yourself.** If a colleague covers for you next week, they'll need to know that Karen signs. Write it down where the team can see it.
 
 ## Keep a note of who decides
 
-Put it on the company's record: who signs, who recommends, who needs to be kept happy. If you do it as you go, then after a year you can look up who decides at every company you've ever talked to.
+For each company, record who signs, who recommends and who'll use the product. A few fields in any CRM or a shared spreadsheet are enough, as long as they're updated after each conversation.
 
-[Omniscient](/product/omniscience/) picks this up from the conversations. When Tim says "I'd have to ask Karen", it can note that Karen has the final say, with the quote, and it shows when nobody who signs has been part of the deal yet. And when a contact [changes jobs](/product/prospecting/), you hear about it, which covers both the Karen who leaves and the company she goes to.
+[Omniscient](/product/omniscience/) can fill in some of this from your conversations. When Tim says that Karen has to approve the purchase, it can note her role along with the quote, and it shows when nobody who signs has been part of the deal yet. You'll also hear about it when a contact [changes jobs](/product/prospecting/). Notes from calls start on the Pro plan, so a smaller plan or a simple spreadsheet may suit you if you mostly sell by email.
 
-![A deal record in Omniscient showing the people involved and what's known about the deal](/assets/blog/product/deal-record.webp "Who's in the deal, before you find out on call four")
+![A deal record in Omniscient showing the people involved and what's known about the deal](/assets/blog/product/deal-record.webp "A deal in Omniscient, with the people involved and what's known so far")
 
 ## Conclusion
 
-The decision maker is whoever can say yes and pay. You find them by asking early and kindly, and you reach them by writing about what keeps *them* up.
+The decision maker is the person who can approve the purchase and pay for it. Ask about them early and politely, write to them about cost and risk, and support your contact when you can't reach them directly.
 
-Open your biggest deal right now. Can you name the person who'll sign? If you hesitated, you know what to ask Tim tomorrow.
+As a first step, open your largest deal and check whether you can name the person who'll sign. If you're not sure, ask your contact "If you like it, what happens next?" on your next call. It's a comfortable question to ask, and the answer will help you plan the rest of the sale.
 
 ```faq
 Q: What is a decision maker in sales?
@@ -133,10 +133,10 @@ A: It's the person with the authority to approve a purchase and commit the money
 Q: How do you find the decision maker in a company?
 A: Look at the company size and the price, ask the front desk who looks after the topic, and ask your contact "If you like it, what happens next?"
 Q: How do you politely ask if someone is the decision maker?
-A: Don't ask it directly. Try "Who else should be in on this?" or "How did you decide last time you bought something like this?"
+A: Ask about the process instead. Try "Who else should be part of this?" or "How did you decide last time you bought something like this?"
 Q: Who is the decision maker in a small business?
 A: Usually the owner. As a company grows, heads of departments decide on smaller amounts, and finance or several people together decide on larger ones.
-Q: What if I can only talk to someone who isn't the decision maker?
+Q: What if you can only talk to someone who isn't the decision maker?
 A: Help them make the case. Find out what the decision maker will ask, write a half-page answer they can forward, and offer to join a short call.
 ```
 

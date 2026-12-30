@@ -52,7 +52,7 @@
     },
     {
       "id": "example",
-      "claim": "Twenty-five clients, ninety people in a company, 6:10 a.m., the texts to send and when, fifteen clients or minutes",
+      "claim": "Twenty-five clients, ninety people in a company, the texts to send and when, fifteen clients or minutes",
       "status": "example",
       "evidence": "one trainer used as the example, and our own suggestions"
     },
@@ -87,14 +87,8 @@
       "evidence": "https://www.mindbodyonline.com/business/pricing (read December 30, 2026)"
     },
     {
-      "id": "week-hours",
-      "claim": "168 hours in a week - 2 = 166",
-      "status": "math",
-      "evidence": "7 x 24 = 168"
-    },
-    {
       "id": "trainer-examples",
-      "claim": "Six questions on a post; day four; Tuesday at 7; 6 am class; companies with 50 to 200 people; ten free minutes; five minutes on Sunday; 15 clients; 15 minutes away; ten more clients; three months; ten seconds; six-week challenge",
+      "claim": "Six price questions in an evening and three answered; companies with 50 to 200 people; a free ten-minute session; five minutes on Sunday; 15 clients; 15 minutes away; ten more clients; three months; two weeks; six-week challenge; Thursday at 7 or Friday at 8",
       "status": "example",
       "evidence": "sample situations and our own suggestions"
     },
@@ -118,7 +112,7 @@
     },
     {
       "id": "trainer-numbers",
-      "claim": "One trainer with 25 clients; 8 clients; an office with 90 people; 4 people asking about prices",
+      "claim": "One trainer with 25 clients; 8 clients; an office with 90 people",
       "status": "example",
       "evidence": "the example trainer used in the post"
     }

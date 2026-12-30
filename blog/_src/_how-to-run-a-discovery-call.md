@@ -11,29 +11,21 @@ summary: "How to run a discovery call in 30 minutes, with 15 questions to choose
 
 # How to Run a Discovery Call: Steps and Questions
 
-You hang up, and a coworker leans over. "How'd it go?"
+A sales call can feel friendly and still leave you unsure what the customer needs. That usually happens when the seller does most of the talking. A discovery call gives the time to the customer instead, so you both learn whether there's a problem worth solving together.
 
-"Great! Really nice guy. We talked for half an hour."
-
-"What does he need?"
-
-"Um."
-
-If you've been there, you're in good company. It's really easy to have a lovely chat, show off your product a bit, and come away knowing almost nothing. The call felt good because you did most of the talking.
-
-A discovery call works the other way around. In this post, I'll give you a plan for the 30 minutes, 15 questions to choose from, and an example of how a good one sounds. There's a follow-up email at the end that you can copy too.
+This guide gives you a plan for 30 minutes, 15 questions to choose from, and a sample conversation that shows how a good call sounds. There's also a follow-up email you can copy.
 
 ## What is a discovery call?
 
 **A discovery call is the first real conversation with a possible customer. You find out what's going wrong for them, how much it matters, and if you can help.** It usually takes about 30 minutes, and the other person should do most of the talking.
 
-By the end, you should both know if it's worth meeting again. And "no, it isn't" is a perfectly good result. You just saved yourselves a month.
+By the end, you should both know whether it's worth meeting again. "No, it isn't" is a useful result too, because it saves both sides weeks of meetings that lead nowhere.
 
-People sometimes mix it up with a demo. A demo is about your product, and a discovery call is about them. Do this one first, and your demo gets a lot shorter, because you'll know which two features they care about.
+A discovery call is different from a demo. A demo shows your product, while a discovery call is about the customer's situation. If you do the discovery call first, your demo can be shorter, because you'll know which two features matter to them.
 
 ## How do you prepare for a discovery call?
 
-Give it ten minutes. You're doing this so you don't have to ask anything you could've looked up. Find out:
+Ten minutes is enough. The goal is to avoid spending the call on things you could have looked up. Find out:
 
 - What the company does, and roughly how big it is
 - What this person's job is, and how long they've had it
@@ -41,13 +33,13 @@ Give it ten minutes. You're doing this so you don't have to ask anything you cou
 - Anything new, like an office, a product, or a job ad
 - If anyone on your team has talked to them before
 
-That last one is worth checking twice. It's a bit embarrassing to introduce yourself to someone your boss had lunch with.
+Take extra care with the last point. A customer who already knows someone at your company will expect you to know that too.
 
-Then write down three questions you really want answered. If the call goes off the rails and you spend 15 minutes on their dog, those are the three you come back to.
+Then write down the three questions you most need answered. If the conversation drifts, those are the ones to come back to before time runs out.
 
-If you've got calls all day, you can have the homework done for you. We make a CRM called Omniscient, and on the Pro plan you get a page like this before each meeting:
+On days with several calls, software can do this research for you. Omniscient, an agentic CRM, prepares a page like this before each meeting on its Pro plan:
 
-![A prep brief in Omniscient listing why the meeting is happening, who's coming, where things stand, open items and three questions to ask](/assets/blog/product/meeting-prep.webp "Who's coming, where things stand, and three questions to ask")
+![A prep brief in Omniscient listing why the meeting is happening, who's coming, where things stand, open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A meeting brief in Omniscient: who's coming, where things stand and three questions to ask")
 
 ## What should happen in the 30 minutes?
 
@@ -56,7 +48,7 @@ Here's a plan you can keep next to you:
 ```graphic
 kind: rows
 # A 30-minute discovery call
-Minutes 0 to 3 | [= Hello] | Say hi and agree on what the call is for
+Minutes 0 to 3 | [= Welcome] | Say hello and agree on what the call is for
 Minutes 3 to 10 | [~ Today] | How things work right now
 Minutes 10 to 20 | [+ The problem] | What's going wrong, and what it costs them
 Minutes 20 to 25 | [~ The people] | Who's involved, and when it needs to happen
@@ -64,35 +56,35 @@ Minutes 25 to 28 | [= You] | A short word on how you could help
 Minutes 28 to 30 | [+ Next step] | Agree on what's next, with a date
 ```
 
-Notice how small your part is. It's three minutes, close to the end. If it's minute six and you hear yourself explaining your dashboard, just stop and ask a question. Nobody will mind.
+Your own part is only three minutes, close to the end. If you notice at minute six that you're explaining your product, finish the sentence and ask a question.
 
-You don't have to follow it to the minute, of course. But try to protect those ten in the middle. That's where you find out if there's a real problem.
+You don't need to follow the plan to the minute. Do try to protect the ten minutes in the middle, since that's where you find out whether there's a real problem.
 
-Let's go through the parts that people find hardest.
+Two parts of the call tend to be the hardest, so here's some help with each.
 
 ### How do you open the call?
 
-Tell them what's going to happen. Most people show up expecting a sales pitch, and you can see their shoulders drop when they hear something like this:
+Tell the customer what's going to happen. Many people expect a sales pitch, and a clear opening helps them relax:
 
 > "Thanks for making the time. I'd like to hear how you handle returns at the moment and where it gets stuck. If it sounds like something we can help with, I'll tell you how, and we can decide if we want to talk again. If it doesn't, I'll say so. Does that work?"
 
-My favorite bit is "I'll say so". Now they don't have to keep their guard up for half an hour.
+The promise to say so if you can't help is the most valuable part. It lets the other person speak openly, because they know they won't be pushed.
 
 ### How do you get past the polite answers?
 
-The first answer you get is usually the polite one. "Oh, it's a bit slow sometimes." You need to stay there a little longer than feels comfortable.
+First answers are often mild, such as "it's a bit slow sometimes". Staying on the topic a little longer usually brings out the real issue.
 
-You only need three short phrases for this:
+Three short phrases will do most of the work:
 
 - "Tell me more about that."
 - "What happens then?"
 - "How often?"
 
-And after you've asked one, wait. Count to three in your head if you have to. People fill a silence with the thing they weren't sure they should say.
+After you've asked one, wait. Count to three in your head if it helps. Silence can feel uncomfortable at first, but it gives people room to add the detail they were unsure about sharing.
 
 ## What questions should you ask on a discovery call?
 
-Here are 15. Please don't ask all of them, or it'll feel like a visa interview. Pick six or seven.
+Here are 15 to choose from. Six or seven is plenty for one call, since asking all of them would leave little time to explore the answers.
 
 **How things work today**
 
@@ -110,7 +102,7 @@ Here are 15. Please don't ask all of them, or it'll feel like a visa interview. 
 
 **What they want**
 
-9. What would "sorted" look like for you?
+9. What would a good result look like for you?
 10. Why now, and not last year?
 
 **How they'll decide**
@@ -119,15 +111,15 @@ Here are 15. Please don't ask all of them, or it'll feel like a visa interview. 
 12. Who'd need to say yes?
 13. How did you choose the last tool you bought?
 14. Is there a date this needs to be done by?
-15. What haven't I asked that I should have?
+15. What haven't we covered that we should have?
 
-I'd always keep number 3, even though it sounds backwards. If they love their Friday report, you'd better not take it away from them.
+Number 3 is worth keeping even though it doesn't ask about a problem. It tells you what the customer would hate to lose, such as a weekly report the whole team relies on.
 
-Number 15 is a good one to finish on. You'll be surprised by what comes out in the last two minutes.
+Number 15 makes a good final question. It gives the customer a chance to raise something important that didn't fit anywhere else.
 
 ## What does a good discovery call sound like?
 
-Let's say you sell software for handling product returns. You're talking to Ines, who runs customer service for an online shoe store. You're about 12 minutes in:
+Say you sell software for handling product returns. You're talking to Ines, who runs customer service for an online shoe store. You're about 12 minutes in:
 
 > **You:** Where does it get stuck?
 >
@@ -139,19 +131,17 @@ Let's say you sell software for handling product returns. You're talking to Ines
 >
 > **You:** How often is that?
 >
-> **Ines:** God. Forty a day? More after sales.
+> **Ines:** Around forty a day. More after sales.
 >
 > **You:** And how long does each one take you?
 >
-> **Ines:** Six minutes, seven. *(pause)* That's half of somebody's day, isn't it.
+> **Ines:** Six minutes, seven. *(pause)* That's half of somebody's day, isn't it?
 
-Let's check her math. 40 returns × 6 minutes = 240 minutes, which is four hours. Every single day.
+Her estimate holds up: 40 returns × 6 minutes = 240 minutes, which is four hours every day.
 
-You could've put that number on a slide. It wouldn't have landed the same way, because Ines worked it out herself. From now on, she's comparing your price with half a person's salary.
+You could have shown that number on a slide, but it means more to Ines because she worked it out herself. When she sees your price, she can compare it with half a person's working day.
 
-Also, have another look at your side of the conversation. You asked four short questions, and you didn't say a word about your product.
-
-Here's what you know now, and what you still need to ask about:
+Your side of the conversation was four short questions, with no mention of your product. Here's what you know so far, and what you still need to ask about:
 
 ```graphic
 kind: rows
@@ -170,13 +160,13 @@ Say what you heard, check that you got it right, and suggest one next step. For 
 >
 > I think we can help with that. How about I show you and your warehouse manager how a box gets scanned? Would Thursday at ten work for you both?"
 
-Pick the date while you're both still on the call. "I'll send you some times" sounds harmless, and then it's three weeks later and you're writing "just bumping this up".
+Agree on the date while you're both still on the call. If you offer to send some times later, the exchange can stretch over weeks and the customer's attention moves elsewhere.
 
-What if you can't help? Tell her now, and tell her what you'd do in her place. She'll remember that, and I bet she knows other people who sell shoes.
+If you find you can't help, tell her during the call and suggest what you'd do in her place. She'll have a better experience, and she may recommend you to someone who is a good fit.
 
 ## What should you write in the follow-up email?
 
-Send it within the hour, while you still understand your own handwriting. Keep it to what she told you:
+Send it within the hour, while the details are fresh for both of you. Keep it to what she told you:
 
 > **Subject:** Returns: what I heard
 >
@@ -191,36 +181,34 @@ Send it within the hour, while you still understand your own handwriting. Keep i
 >
 > See you and Hugo on Thursday at ten. I'll bring the scanner.
 
-There's a good chance she'll forward this to her boss, so write it for the boss too. It should make sense to someone who wasn't there.
+Your contact may well forward this to their manager, so write it so that someone who missed the call can follow it.
 
-This is also the part that gets skipped when you've got three calls in a row. [Omniscient](/product/meetings/) can do the typing here. It reads the transcript from Zoom, Google Meet, or Teams, and on Pro you'll have the notes and next steps after the call, plus a draft of the follow-up:
+The follow-up is easy to put off when you have three calls in a row. [Omniscient](/product/meetings/) can prepare it from the Zoom, Google Meet or Teams transcript. On the Pro plan, you get notes and next steps after the call, plus a draft of the email:
 
-![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "A summary, what you learned, and who does what next")
+![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Call notes in Omniscient, with a summary, what was learned and the next steps")
 
 ## Common discovery call mistakes
 
-You'll make some of these. I don't think anyone gets through their first ten calls without them.
+These happen to most people while they're learning, and each one has a simple fix:
 
-- **Asking what you could have googled.** "So, what does your company do?" is a rough way to start.
-- **Reading questions off a list.** If she tells you about the warehouse and you ask about her budget, she'll notice. Let her last answer pick your next question.
-- **Jumping in too early.** She says "warehouse" and you say "oh, we've got a warehouse feature!" Hold on to it. There's more coming.
-- **Talking over the pause.** Ines got to "half of somebody's day" because nobody filled the silence.
-- **Hanging up without a date.** Even a good call goes cold without one.
+- **Asking what you could have looked up.** "What does your company do?" uses up time and suggests you haven't prepared. Start from what you already know.
+- **Reading questions off a list.** If the customer brings up the warehouse and you move on to budget, they'll feel unheard. Let the last answer lead to your next question.
+- **Pitching too early.** When someone mentions a problem you can solve, make a note and keep listening. There's often a bigger one behind it.
+- **Talking over the pause.** Ines worked out the cost of the problem because she was given a moment to think.
+- **Ending without a date.** Interest fades quickly after a good call, so agree on the next meeting before you hang up.
 
 ## Final thoughts
 
-For a good discovery call, you do ten minutes of homework, you're curious about how someone works, and you don't let go of the problem until there's a number on it. Then you agree on a date.
+A good discovery call takes ten minutes of preparation and a real interest in how someone works. Stay with the problem until you can put a number on it, then agree on a date.
 
-Here's something to try. If your next call is recorded, listen back and add up how long you talked. If it's more than half, aim for a bit less next time.
-
-And when your coworker leans over and asks what he needs, you'll have an answer.
+If your next call is recorded, listen back and add up how long you talked. If it's more than half the time, aim for a little less on the one after that. It gets easier with practice, and your customers will notice that you're listening.
 
 ```faq
 Q: What is a discovery call?
 A: It's the first proper conversation with a possible customer. You find out how they work today, what's going wrong, what it costs them and who decides, so you both know if it's worth continuing.
 Q: How long should a discovery call be?
 A: Thirty minutes is enough for most. If your product is small, 15 can do. For something complicated, plan 45 and invite the people who feel the problem.
-Q: What questions should I ask on a discovery call?
+Q: What questions should you ask on a discovery call?
 A: Start with how things work today. Then ask where it gets stuck, how often, what it costs and what they've tried. Finish with who needs to agree and if there's a date.
 Q: What is the difference between a discovery call and a demo?
 A: A discovery call is about them, and a demo is about your product. Do the discovery call first, so you only show what matters to them.

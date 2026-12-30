@@ -11,34 +11,28 @@ summary: "The 9 best CRMs for Granola users, with what happens to a note after t
 
 # 9 Best CRMs for Granola Users (2027)
 
-It's Friday afternoon. From Monday, you're on a beach for two weeks, and Theo is looking after your clients.
+Granola turns the rough notes you type on a call into a clean summary. If that summary stays in Granola, though, a colleague who opens the client's record in your CRM won't see what was agreed.
 
-So you open your notes to explain everything to him. The first one says "2 grps, front desk 1st, ask M abt budget??"
+The right CRM closes that gap, and how well it does so varies. Some save a note when you click a button, others pick notes up from a folder, and one reads the note and updates the deal.
 
-Now, if you use Granola, you're fine. It took your scribbles, added what was said on the call, and turned them into a clean page. Two groups of students, the front desk team goes first, and Marisol still has to confirm the budget.
-
-But that page is in your Granola. Theo is going to look at the client in your CRM, because that's where he looks for everything. If the note isn't there, he'll be calling you at the beach.
-
-I've put together a list of the 9 best CRMs for Granola users. Some take a note with one click, some pick it up from a folder, and one of them reads it and works out what should change on the deal. I'll go over how each one does it, the good and the bad, and the price for a team of five.
-
-A quick heads-up: we make Omniscient, and it's a bit of an odd guest here. It writes its own meeting notes, and it doesn't connect to Granola. You'll see when that's useful and when it isn't.
+This guide compares the 9 best CRMs for Granola users so you can pick the one that fits your team. For each, you'll find how the note gets there, the main features, the pros and cons, and the price for a team of five. One of the nine, Omniscient, doesn't connect to Granola. It's included because it writes its own meeting notes, which suits teams that only take notes on customer calls.
 
 ## What to look for in a CRM for Granola
 
-Here's what I'd check before picking one:
+These are the questions to settle first:
 
-- **How the note gets there:** Clicking a button after each call is fine for four calls a week. For twenty, you want it to happen by itself.
-- **What it gets attached to:** The best place is the deal. The person is good too. A pile of notes with no owner isn't.
-- **Whether anything changes:** Most CRMs only store the note. If you want the close date or the next step to move as well, you'll need one that reads it.
-- **What you already pay for:** A few of these CRMs have a notetaker built in. You don't need two.
+- **How does the note get there?** Clicking a button works for four calls a week. At twenty, you'll want notes sent automatically.
+- **What is it attached to?** The deal is the best place, followed by the contact. A note that isn't linked to anything is hard to find later.
+- **Does anything else change?** Most CRMs only store the note. If you also want the close date or next step updated, you need a CRM that reads it.
+- **Are you already paying for a notetaker?** Several of these CRMs include one, so check before you buy the same feature twice.
 
 ### Which Granola plan do you need?
 
-The free Basic plan doesn't connect to a CRM. You'll want Business, at $14 per user a month, which has both the direct connections and Zapier. (Zapier is a go-between for apps. Something happens in one, and it does something in the other.)
+The free Basic plan doesn't connect to a CRM. You'll need Business, at $14 per user a month, which includes both the direct connections and Zapier. Zapier is a service that links apps, so an event in one can trigger an action in another.
 
-If you run a startup, take a look at Granola's startup program first. Startups that get accepted have Business free for 12 months.
+If you run a startup, check Granola's startup program first. Startups that are accepted get Business free for 12 months.
 
-Granola connects directly to five CRMs: HubSpot, Attio, Affinity, Pipedrive, and Salesforce. Here's how much work each way is:
+Granola connects directly to five CRMs: HubSpot, Attio, Affinity, Pipedrive and Salesforce. This is how much work each route takes:
 
 ```graphic
 kind: rows
@@ -46,15 +40,15 @@ kind: rows
 > The least work is at the top
 The CRM reads the note and updates the deal | [+ Clarify] | It drafts the follow-up email too
 A folder sends it for you | [+ HubSpot, Attio, Salesforce] | Only for notes you add after switching it on
-You click a button after the call | [~ Affinity] | Good if you have a few calls a week
-Zapier carries it over | [= Zoho CRM, folk] | You set it up once and check on it now and then
+You click a button after the call | [~ Affinity] | Works well for a few calls a week
+Zapier carries it over | [= Zoho CRM, folk] | You set it up once and check it from time to time
 ```
 
-I really like the folder idea. You make one called "Client calls", connect it to your CRM, and drop your notes in. Your one-on-one with your manager stays out of it.
+The folder route is a good default. Create one called "Client calls", connect it to your CRM, and add customer notes to it. Internal notes, such as one-on-ones, stay out of the CRM because they're never in that folder.
 
 ## 9 best CRMs for Granola in 2027
 
-Here are the best CRMs for Granola users. The last column is for five people, without Granola itself:
+Here are the best CRMs for Granola users. The last column is the cost for five people, without Granola itself:
 
 ```tools
 Tool | Domain | What happens to the note | Starting price | Five people a month
@@ -71,23 +65,22 @@ folk | folk.app | Copied by Zapier | [$24/user/month](https://www.folk.app/prici
 
 ### 1. Omniscient
 
-- **Best for:** People who mostly take notes on sales calls
-- **Pricing:** Pro, the plan with meeting notes, is $139 per seat a month billed yearly
-- **What I like:** The note and the deal are in the same place from the start
+- **Best for:** B2B teams whose notes are nearly all from customer calls
+- **Pricing:** Starts at $39 per seat a month billed yearly. Meeting notes are on Pro, at $139
 
-Let's say you sell language classes to hotels. On a call, Marisol tells you she'd like to begin on March 14, and that her regional manager signs anything this size.
+[Omniscient](/) is an agentic CRM for the whole sale, from finding leads to closing deals. With Granola and a CRM, you move a note from one app to the other. Here, the note is written inside the CRM, from your Google Meet, Zoom or Teams call, and no bot joins the meeting.
 
-With Granola and a CRM, you get a lovely note about that. With [Omniscient](/), there's no note to move. It writes one from your Google Meet, Zoom, or Teams call, with no bot joining. Then Otto, our AI agent, suggests a new close date and next step on the deal, based on what Marisol said.
+Otto, its AI agent, then suggests changes to the deal. Say you sell language classes to hotels, and a client tells you they'd like to begin on March 14 and that their regional manager has to approve it. Otto would suggest a new close date and next step based on what the client said:
 
 ![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
-And Theo can ask, "What did Marisol say about the budget?" and get the answer along with the call it came from. You can stay on the beach.
+A colleague covering the account can ask what the client said about the budget and get the answer with the call it came from.
 
-So should you give up Granola? If you use it for everything, like team meetings, interviews, and that webinar you half listened to, then no. Keep it, and pick HubSpot or Attio. Omniscient is for conversations with customers, and we don't have a direct connection for Granola notes.
+You can also add your own notes from the Chrome extension while you're on someone's LinkedIn profile:
 
-If you'd like to add a thought of your own, you can type it in the Chrome extension while you're on someone's LinkedIn profile:
+![Notes about a person in the Omniscient side panel](/assets/blog/product/extension-notes.webp "Your notes on a person, next to their LinkedIn profile")
 
-![Notes about a person in the Omniscient side panel](/assets/blog/product/extension-notes.webp "Your notes on someone, right beside their profile")
+Omniscient is for conversations with customers. If you use Granola for team meetings, interviews and webinars as well, you'd still need it for those.
 
 Here are Omniscient's main features:
 
@@ -109,19 +102,21 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- [Your calls lead to suggested deal updates](/product/meetings/)
-- You get a one-page brief before the next meeting
-- [It finds new people to sell to](/product/find-leads/) and emails them from your own mailbox
+- **Nothing to transfer:** Notes are on the deal as soon as they're written, so there's no folder or Zapier rule to maintain.
+- **Suggested deal updates:** [Calls lead to proposed changes](/product/meetings/) in the close date, amount and next step.
+- **Preparation for the next call:** You get a one-page brief that pulls together the history with that client.
+- **Leads and outreach too:** It [finds new buyers](/product/find-leads/) and emails them from your own mailbox.
 
-Here are some cons:
+**Cons**
 
-- It doesn't connect to Granola
-- Meeting notes start on Pro, so it costs more than most of these CRMs with Granola added on top
-- It's made for sales calls, so it won't replace Granola for the rest of your week
+- **No Granola connection:** Notes you've already taken in Granola won't sync across.
+- **Meeting notes need Pro:** At $695 a month for five, it costs more than most of these CRMs with Granola added.
+- **Only for sales conversations:** It doesn't replace Granola for internal meetings.
+- **Newer product:** It has a shorter track record than HubSpot or Salesforce.
 
-Overall, it's worth a try if nearly all your notes are about customers. If you love writing in Granola, one of the next two will make you happier.
+Omniscient fits teams that want call notes, deal updates and outreach in one system. If your team likes writing in Granola or uses it all week, choose Attio or HubSpot and keep both tools.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-granola&start=crm
@@ -129,15 +124,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 2. Attio
 
-- **Best for:** Startups and small teams
-- **Pricing:** Free for three seats, then Plus is $40 a month with one seat
-- **What I like:** Granola guesses who the note is about
+- **Best for:** Startups and teams of up to ten people
+- **Pricing:** Free for three seats. Plus is $40 a month with one seat and $35 for each one after, billed yearly
 
-This is a really natural pair. You press the Attio button on a note, and Granola suggests the people and companies from the meeting. You check that it's right, and you're done.
+Attio is a flexible CRM that builds contact and company records from your email and calendar. It also has one of the smoothest connections to Granola.
 
-Or you connect a folder, and tell it to add new notes to the company, the people, or the deal. After that, you only have to drop notes in.
+When you press the Attio button on a note, Granola suggests the people and companies from the meeting, and you confirm the match. You can also connect a folder and choose whether new notes go to the company, the people or the deal. After that, adding a note to the folder is the only step.
 
-Just keep in mind that the note is all you get. If Marisol moved the start date, you'll still change it on the deal yourself.
+The connection saves the note and stops there. If a client moves their start date, you'll still need to change it on the deal.
 
 Here are Attio's main features:
 
@@ -150,31 +144,31 @@ Here are Attio's main features:
 - **Call intelligence:** recording and notes for your calls, from Pro
 - **Sequences:** automated outreach, from Pro
 
-Here are some things I like about Attio:
+**Pros**
 
-- You can click or use a folder
-- Three people can use it for free
-- One person connects Granola, and it's set up for the whole team
+- **Suggests the right record:** You confirm the person and company, which takes less time than searching for them.
+- **Two ways to send notes:** Use a click for occasional calls or a folder for regular ones.
+- **One connection for the team:** A single person links Granola, and it's ready for everyone.
+- **Free for three people:** The free plan includes email sync, enrichment and workflows.
 
-Here are some cons:
+**Cons**
 
-- Notes from before you connected the folder have to be shared by hand
-- Automatic email follow-ups start on Pro
-- Pro has its own call recording, so you might pay for the same thing twice
+- **Earlier notes need sharing by hand:** The folder only sends notes added after you connect it.
+- **Sequences start on Pro:** Automatic email follow-ups cost $100 a month with one seat, then $79 a seat.
+- **Possible overlap on Pro:** That plan has its own call recording, so you may not need Granola with it.
 
-Overall, it's my favorite match for Granola if there are ten of you or fewer.
+Attio is the best match for Granola if you have ten people or fewer and don't mind updating deals yourself. Five people on Plus pay $180 a month. Teams larger than ten need Pro, so compare that price with HubSpot's.
 
 ### 3. HubSpot
 
-- **Best for:** Teams that want calls to show up in their reports
-- **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** A note can count as a meeting
+- **Best for:** Sales and marketing teams that share clients and want calls in their reports
+- **Pricing:** Free for two users, then from $20 per seat a month. Professional is $90 to $100
 
-In HubSpot, your Granola note can arrive as a plain note or as a meeting. I'd go with meeting, which is also the default. That way, HubSpot knows a call took place, and you can count your calls in a report later.
+HubSpot puts sales, marketing and support on one customer database. A Granola note can arrive as a plain note or as a meeting. Meeting is the default and usually the better choice, because HubSpot then counts the call in your activity reports.
 
-You can send notes one by one, or have a folder do it. They go to the contact, the company, or the deal.
+You can send notes one at a time or from a folder, and attach them to the contact, the company or the deal.
 
-There are two small things to know before you connect them. Granola needs a Google Workspace or Microsoft 365 account for this, so a personal Gmail address won't work. And it matches people by email, so if Marisol isn't in HubSpot yet, nothing gets created. Add her first.
+There are two requirements to check first. Granola needs a Google Workspace or Microsoft 365 account for this connection, so a personal Gmail address won't work. It also matches people by email, and it won't create anyone who's missing. Add new clients to HubSpot before the call, and the note will have somewhere to go.
 
 Here are HubSpot's main features:
 
@@ -187,31 +181,31 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Notes can show up in your activity reports
-- A folder can do the sending
-- It's free for two people
+- **Calls count in reports:** Notes saved as meetings show how many conversations your team is having.
+- **Automatic sending:** A connected folder adds each new note for you.
+- **One database for two teams:** Marketing sees the same notes and history as sales.
+- **Low cost to start:** Two people can use it for free, and Starter is $20 a seat.
 
-Here are some cons:
+**Cons**
 
-- New people don't get added from a Granola note
-- The deal stays as it was until you change it
-- Forecasts and automatic follow-ups are on Professional, from about $100 a seat plus $1,500 for onboarding
+- **No new contacts from notes:** If the email address isn't in HubSpot, nothing is created.
+- **Deals don't update:** You'll change the stage, date and amount by hand.
+- **Big jump to Professional:** Forecasts and automatic follow-ups cost about $100 a seat, plus $1,500 for onboarding.
 
-Overall, it's a safe choice, and a cheap one for five people. It's also the one I'd pick if marketing and sales share your clients.
+HubSpot is a reliable choice for a team of five, at $100 a month on Starter. It's strongest when marketing uses it too. If you need sequences for a sales team only, folk and Zoho CRM include them for less.
 
 ### 4. Salesforce
 
-- **Best for:** Companies that have an admin
-- **Pricing:** Starter Suite is $25 per user a month
-- **What I like:** It keeps the most complete record of a meeting
+- **Best for:** Companies with a Salesforce administrator
+- **Pricing:** Starter Suite is $25 per user a month. Pro Suite is $100, billed yearly
 
-Granola can create three things in Salesforce after a meeting: an event on the timeline, a formatted note, and a Granola Meeting record. You choose which ones you want.
+Salesforce is a CRM built for teams with detailed processes and reporting needs. It keeps the fullest record of a Granola meeting on this list. Granola can create an event on the timeline, a formatted note and a separate Granola Meeting record, and you choose which of them you want.
 
-It finds the right contact by email, the right account by web address, and then the open opportunity that goes with them. So the call about the hotel in Porto ends up with the hotel in Porto.
+It finds the contact by email address and the account by web address, then links the open opportunity that goes with them. That matters when a client has several locations, since the note reaches the right account without anyone filing it.
 
-An admin has to install the Granola package first. On Granola Business, up to 25 people can connect their Salesforce accounts, which is plenty for most small companies.
+An administrator has to install the Granola package first. On Granola Business, up to 25 people can connect their Salesforce accounts.
 
 Here are Salesforce's main features:
 
@@ -223,31 +217,31 @@ Here are Salesforce's main features:
 - **Flow Builder:** for automations, with 5 flows on Pro Suite
 - **API access:** a paid extra on Pro Suite
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- It links the meeting to the person, the account, and the deal
-- New notes can sync from a folder
-- There's room to grow for years
+- **Links the whole deal:** Each meeting is tied to the person, the account and the opportunity.
+- **Your choice of record type:** You can keep simple notes, or a separate meeting record that you can report on.
+- **Folder sync:** New notes can be sent without a click.
+- **Room to grow:** Higher plans add deal scoring, call insights and AI agents.
 
-Here are some cons:
+**Cons**
 
-- You need an admin to get started
-- Starter Suite doesn't include the API, so ask Granola if its package runs on it
-- Quotes and forecasting start on Pro Suite, at $100 a user
+- **Needs an administrator:** You can't connect Granola until the package is installed.
+- **No API on Starter Suite:** Ask Granola whether its package runs on that plan before you sign up.
+- **Forecasts cost more:** Quotes and forecasting start on Pro Suite, at $100 a user.
 
-Overall, get it if you're a bigger team, or you already have it. For five people selling classes to hotels, it's a lot of CRM.
+Choose Salesforce if you already use it or have a larger team with an administrator. Five people pay $125 a month on Starter Suite. For a small team starting fresh, HubSpot and Attio take less work to set up.
 
 ### 5. Clarify
 
-- **Best for:** Small teams that want the note to do something
-- **Pricing:** Free, then Starter is $40 a month for the whole team
-- **What I like:** It reads your Granola notes and updates the deal
+- **Best for:** Small teams that want Granola notes to update their deals
+- **Pricing:** Free with unlimited seats. Starter is $40 a month for the whole team, billed yearly
 
-Clarify built its own connection to Granola, and it goes further than the others. Its AI agent is called Rep. It reads your notes and transcripts, updates the deal, refreshes the contact, and drafts the follow-up email.
+Clarify is an AI CRM that charges for the workspace instead of each person. It built its own Granola connection, which does more than the others here. Its AI agent, Rep, reads your notes and transcripts, updates the deal, refreshes the contact and drafts a follow-up email.
 
-So you write "wants to start Mar 14", and the deal can catch up without you.
+If a note says the client wants to start on March 14, the deal can be updated without anyone retyping the date.
 
-You don't pay per person, either. You pay with credits, which the AI uses up as it works. A meeting summary by Clarify costs 30 credits, and the free plan comes with 1,000 a month. I'd keep an eye on the balance for the first few weeks until you know what's normal for you.
+You pay for AI with credits. One of Clarify's own meeting summaries costs 30 credits, and the free plan includes 1,000 a month. It's a good idea to check your balance during the first few weeks, so you learn what a normal month uses.
 
 Here are Clarify's main features:
 
@@ -261,31 +255,30 @@ Here are Clarify's main features:
 - **LinkedIn integration:** from Starter
 - **Workflow automation:** from Growth
 
-Here are some things I like about Clarify:
+**Pros**
 
-- It changes the deal, and drafts your follow-up
-- The whole team can join for free
-- It has a call recorder too, if you ever want to switch
+- **Acts on the note:** It's the only CRM here that uses Granola notes to update deals and draft follow-ups.
+- **Unlimited seats:** Adding a colleague doesn't change the price, even on the free plan.
+- **Recorder included:** You can record calls in Clarify without using credits if you decide to drop Granola.
 
-Here are some cons:
+**Cons**
 
-- AI features pause when you run out of credits
-- Automations start on Growth, which jumps to $1,000 a month
-- You have to get used to thinking in credits
+- **AI stops when credits run out:** Updates pause until the next billing cycle, unless you turn on extra credits on a paid plan.
+- **Steep price for automation:** Workflows start on Growth, from $1,000 a month.
+- **Harder to budget:** Your use depends on how many calls and AI tasks you run, so allow a little extra at first.
 
-Overall, it's the best one here if you want to keep Granola and have your deals updated. And since it's free, there's not much to lose.
+Clarify is the best option if you want to keep Granola and have your deals updated from it. The whole team can start free, and Starter costs $40 in total. If you need automated workflows on a small budget, Attio includes them on every plan.
 
 ### 6. Affinity
 
-- **Best for:** Investors
-- **Pricing:** Essential is $2,000 per user a year
-- **What I like:** It knows who on your team knows whom
+- **Best for:** Venture capital and private equity firms
+- **Pricing:** Essential is $2,000 per user a year, billed yearly
 
-If you work at a venture capital firm, your notes are pretty much the job. Eighteen months from now, somebody will ask what you thought of a founder after that first coffee, and you'll want to find it.
+Affinity is a CRM for investors. It captures email and calendar activity and scores relationships, so you can see who on your team knows a founder best. Notes have long-term value in this work, because a firm may come back to a company years after the first meeting.
 
-You click the Affinity button on a note, check the people and companies that Granola suggests, and save. Granola only adds notes there. It never edits or deletes what's already in Affinity, so nobody's going to lose five years of history.
+To save a Granola note, you click the Affinity button, check the people and companies it suggests, and confirm. Granola only adds notes. It doesn't edit or delete anything already in Affinity, so your existing records stay as they are.
 
-Everyone connects with their own API key, which is a long password that lets two apps talk to each other. And you have to use the same email address in both tools.
+Each person connects with their own API key, a code that lets two apps exchange data, and has to use the same email address in both tools.
 
 Here are Affinity's main features:
 
@@ -297,29 +290,29 @@ Here are Affinity's main features:
 - **Gmail, Outlook, and Chrome add-ins and the mobile app:** from Scale
 - **Workflow automations:** from Advanced
 
-Here are some things I like about Affinity:
+**Pros**
 
-- It shows who can make the best introduction
-- Your existing records are left alone
-- Emails and meetings are captured on every plan
+- **Finds the best introduction:** Relationship scores show who on your team has the strongest connection.
+- **Protects existing data:** Granola can add notes but can't change your history.
+- **Automatic activity capture:** Emails and meetings are recorded on every plan.
+- **Help moving your data:** Onboarding and import are included with every subscription.
 
-Here are some cons:
+**Cons**
 
-- You save each note yourself
-- It's sold by the year, with a contract minimum
-- Its own notetaker starts on Scale, at $2,300 a user
+- **No folder sync:** Someone has to save each note with a click.
+- **Yearly contract:** It's billed for the year, and there's a contract minimum you'll need to ask about.
+- **Useful extras cost more:** The Gmail and Outlook add-ins and its own notetaker start on Scale, at $2,300 a user.
 
-Overall, it's great for investors, and a strange thing to buy if you sell to hotels.
+Affinity is a strong choice for investment firms, at about $833 a month for five people. Its features are designed around deal sourcing and introductions, so a company selling a product or service will get better value from the other CRMs here.
 
 ### 7. Pipedrive
 
-- **Best for:** Salespeople who want a simple board
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing), and there's a 14-day trial
-- **What I like:** You can turn a note into a deal
+- **Best for:** Sales teams that want a simple, visual pipeline
+- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-Granola lists Pipedrive as a direct connection, so you don't need Zapier for the basics.
+Pipedrive is a sales CRM that shows deals as cards on a board. Granola lists it as a direct connection, so you can send notes to the matching record without Zapier.
 
-But Zapier can do something extra here. There are templates that create a new deal, or a new person, from a Granola note. That's handy after a trade show. You talk to six hotel managers, drop six notes into a folder, and on Monday there are six deals waiting for you.
+Zapier is still useful for one job. It has templates that create a new deal or a new person from a Granola note. After a trade show where you met six hotel managers, for example, you could add six notes to a folder and get six new deals.
 
 Here are Pipedrive's main features:
 
@@ -332,29 +325,29 @@ Here are Pipedrive's main features:
 - **Unlimited contacts:** no cap on any plan
 - **Forecast view:** your expected revenue by stage, from Growth
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- It connects directly
-- The board is easy to read
-- There's no limit on contacts
+- **Direct connection:** Basic note sharing works without a third tool.
+- **Deals from notes:** A Zapier template can create new deals, which saves time after events.
+- **Easy to read:** The board shows where every deal stands, and slow ones can be flagged in red.
+- **Unlimited contacts:** There's no cap on any plan.
 
-Here are some cons:
+**Cons**
 
-- There's no free plan to stay on after the trial
-- Email sync starts on Growth, the second plan
-- I couldn't read its prices, because the page blocks automated readers
+- **No free plan:** You'll need to choose a paid plan after the 14-day trial.
+- **Email sync starts on Growth:** On the first plan, reps have to log emails themselves.
+- **Notes don't change the deal:** You'll move the card and edit the date on your own.
 
-Overall, it's a good fit if you want to see your deals, move your deals, and go home.
+Pipedrive suits teams that want a clear board and a short learning curve. Check its site for the price of Growth, since that's where email sync begins. If you want a free plan to begin with, look at Attio, HubSpot or Zoho CRM.
 
 ### 8. Zoho CRM
 
-- **Best for:** Small budgets
-- **Pricing:** Free for three users, then Standard is $14 per user a month billed yearly
-- **What I like:** You get a lot of features for the money
+- **Best for:** Teams that want a broad set of features on a small budget
+- **Pricing:** Free for three users. Standard is $14 per user a month, billed yearly
 
-Zoho CRM goes through Zapier, and there's a ready-made template for it. Each new Granola note becomes a note in Zoho CRM. Point it at your "Client calls" folder, try it with one note, and leave it running.
+Zoho CRM offers more at a low price than most tools here, including forecasting and follow-ups on its first paid plan. It connects to Granola through Zapier, where a ready-made template turns each new Granola note into a note in Zoho CRM. Point it at your "Client calls" folder and test it with one note before you rely on it.
 
-There will be a few menus you never open. That's okay. I don't think anyone has opened all of them.
+The product covers a lot of ground, so expect to spend some time on setup. Hiding the modules you don't use makes it easier for your team to learn.
 
 Here are Zoho CRM's main features:
 
@@ -366,29 +359,29 @@ Here are Zoho CRM's main features:
 - **Built-in calling:** from Standard
 - **AI agents, call transcripts, and writing help:** from Professional
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- Five people pay $70 a month on Standard
-- Three people pay nothing
-- Forecasting comes with the first paid plan
+- **Low price per user:** Five people pay $70 a month on Standard.
+- **Free for three:** The free plan includes workflow automation and up to 5,000 records.
+- **Follow-ups early on:** Cadences for email, tasks, calls and WhatsApp start on Standard.
+- **Forecasting on the first paid plan:** HubSpot and Salesforce both keep it for more expensive plans.
 
-Here are some cons:
+**Cons**
 
-- You need Zapier in the middle
-- Zoho's own AI starts on Professional
-- It takes a while to find your way around
+- **Zapier in between:** There's no direct Granola connection, so you'll need to maintain a rule.
+- **AI costs extra:** Zoho's AI agents and call transcripts start on Professional.
+- **Few custom fields on Standard:** You get 10 for each type of record, which can run out quickly.
 
-Overall, it's a good deal if you're counting every dollar and you don't mind a bit of setup.
+Zoho CRM is good value if you have a little time to set it up. If you'd prefer something your team can pick up in a day, Pipedrive or Attio will be easier.
 
 ### 9. folk
 
-- **Best for:** People who sell by keeping in touch
-- **Pricing:** You'd need Premium, at $48 per user a month billed yearly
-- **What I like:** It's a nice home for people who aren't deals
+- **Best for:** Agencies and freelancers who win work through their network
+- **Pricing:** Standard is $24 per user a month billed yearly. Zapier needs Premium, at $48
 
-Not everybody you talk to is about to buy something. There's the old client who sends you new ones, and the journalist who's always asking about tourism. folk is good for them.
+folk is a light CRM built around people. It's useful for contacts who aren't active deals, such as past clients who refer new ones or partners you talk to a few times a year.
 
-It's on Zapier with Granola, but I didn't see a ready-made template, so you'd build it yourself. Start with "note added to a folder", and have it add the note to the person in folk. Zapier only works on folk's Premium plan, so don't budget for the $24 one.
+Granola and folk are both on Zapier, but there doesn't seem to be a ready-made template, so you'd build the rule yourself. Start with "note added to a folder", then have Zapier add the note to that person in folk. Zapier only works on folk's Premium plan, so use $48 a user when you compare prices.
 
 Here are folk's main features:
 
@@ -402,60 +395,61 @@ Here are folk's main features:
 - **Email sequences:** automated follow-ups, from Premium
 - **Deals and custom objects:** from Premium
 
-Here are some things I like about folk:
+**Pros**
 
-- It's friendly and light
-- You can save people from LinkedIn with its extension
-- WhatsApp chats sync too
+- **Quick contact capture:** Its Chrome extension saves people from LinkedIn, Gmail and any website.
+- **WhatsApp included:** Chats sync alongside email and calendar on every plan.
+- **Calls on your phone:** The mobile app can record a call and give you a transcript and summary.
+- **No contact limit:** You can keep your full network on any plan.
 
-Here are some cons:
+**Cons**
 
-- You build the connection yourself
-- Zapier needs the $48 plan
-- There's no free plan
+- **You build the connection:** Allow some time to set up and test the Zapier rule.
+- **Zapier doubles the price:** Standard doesn't include it, so you'll pay $48 instead of $24.
+- **Short history on Standard:** It only shows the last 30 interactions with each contact.
 
-Overall, it's lovely for agencies and freelancers with a big network. If you mostly need a sales pipeline, Attio or Pipedrive will suit you better.
+folk is a good fit if your business depends on staying in touch. Five people on Premium pay $240 a month. If you mainly need a sales pipeline, Attio and Pipedrive connect to Granola directly.
 
 ## How much does it cost with Granola?
 
-You'll pay for the CRM and for Granola. Five people on Granola Business cost $70 a month (5 × $14), and here's what it comes to with each CRM:
+Your budget has to cover both the CRM and Granola. Five people on Granola Business cost $70 a month (5 × $14). Here's the total with each CRM:
 
 ![Monthly cost for five people with the CRM and Granola Business: Clarify $110, HubSpot $170, Salesforce $195, Attio $250, folk $310, and Omniscient $695 with its own notes](/assets/blog/best-crm-for-granola/with-granola.svg)
 
-Zoho CRM on Standard would be $140, since that's $70 for the CRM and $70 for Granola.
+Zoho CRM on Standard would be $140, made up of $70 for the CRM and $70 for Granola.
 
-You can see we're at the far end. A Pro seat also comes with 1,500 verified contacts a month and the emails to reach them. If you don't need to find new customers, though, I'd save the money.
+Omniscient is the most expensive option in the chart. A Pro seat also includes 1,500 verified contacts a month and the email outreach to reach them. If you don't need new leads, one of the others will cost you less.
 
-And you may not need five Granola seats. If only three of you talk to clients, start with three.
+You may not need five Granola seats, either. If only three people talk to clients, start with three and add more when someone asks for it.
 
 ## How to write notes that help the next person
 
-Granola fills in what was said. So you only have to type the bits that Theo would look for:
+Granola fills in what was said, so you only need to type what a colleague would look for first. Four kinds of detail are worth the effort:
 
 ```graphic
 kind: table
 # Four things worth typing
 > Granola adds the details from the call
-You type | Theo sees | So he can
+You type | Your colleague sees | So they can
 "her boss signs" | [+ Who decides] | Write to the right person
 "start mar 14" | [+ The date] | Plan backward from it
-"worried abt night shift" | [~ The worry] | Offer an evening class
+"worried abt night shift" | [~ The concern] | Offer an evening class
 "next: send 2 prices" | [= The next step] | Do it while you're away
 ```
 
-It helps to say things out loud on the call as well. You could finish with, "So we'd start on the 14th, and your regional manager signs it?"
+It also helps to confirm the main points aloud before the call ends. You might say, "So we'd start on the 14th, and your regional manager signs it?"
 
-Now it's in the transcript in plain words. And Marisol gets a chance to say, "Oh, no, he left in January." You'd rather hear that today.
+That puts the agreement in the transcript in plain words. It also gives the client a chance to correct you while everyone is still on the call, which is much easier than finding a mistake later.
 
 ## Which CRM is best for Granola?
 
-If you want your notes on the right record without thinking about it, go with Attio or HubSpot. Attio is lighter, and HubSpot is better for reports and for sharing clients with marketing. If you'd like the deal to change too, try Clarify. And if you're an investor, it's Affinity.
+For most teams, Attio or HubSpot is the best CRM for Granola, because both can take notes from a folder and file them on the right record. Attio is lighter and works well for up to ten people. HubSpot is better if you want calls in your reports or share clients with marketing.
 
-If you've noticed that nearly every note you take is about a customer, have a go with [Omniscient](/) for two weeks. Take your next call with it, and see if you still feel like writing.
+Choose Clarify if you want the deal updated from the note, and Affinity if you're an investor. If almost all your notes are about customers, [Omniscient](/) can write them for you and suggest the deal changes. You can test it on real calls during the 14-day trial.
 
-Then enjoy the beach. Theo's got it.
+A simple next step is to connect one Granola folder to your top choice and send it three recent notes. If they land where a colleague would look, you've found a good match.
 
-You might also like these posts:
+These guides may help too:
 
 - [What an AI-native CRM is](/blog/ai-native-crm/)
 - [Attio review](/blog/attio-review/)
@@ -464,16 +458,16 @@ You might also like these posts:
 ```faq
 Q: Which CRMs does Granola integrate with?
 A: HubSpot, Attio, Affinity, Pipedrive and Salesforce directly, on the Business and Enterprise plans. Clarify has its own Granola connection, and others like Zoho CRM and folk work through Zapier.
-Q: Can I send Granola notes to my CRM for free?
+Q: Can you send Granola notes to a CRM for free?
 A: Not with the free Basic plan. The CRM connections and Zapier come with Granola Business, at $14 per user a month.
-Q: Can Granola send notes to my CRM automatically?
+Q: Can Granola send notes to a CRM automatically?
 A: Yes. You connect a folder to HubSpot, Attio or Salesforce, and new notes you add to it are sent for you. Older notes can be shared one by one.
-Q: Will Granola update my deals?
+Q: Will Granola update the deals in a CRM?
 A: It adds your notes, and in Salesforce it can add events and meeting records too. To change the stage, amount or close date, you do it yourself or use a CRM that reads the note, such as Clarify.
 Q: Does Granola add new contacts to HubSpot?
 A: No. It matches people by email address, and if there's no matching contact or company, nothing is created. Add the person to HubSpot first.
 ```
 
 ```cta
-Take your next sales call and see which deal updates Otto suggests. Free for 14 days, no card needed.
+Get notes and suggested deal updates from your next sales call. Try Omniscient free for 14 days, no card needed.
 ```

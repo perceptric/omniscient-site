@@ -52,10 +52,10 @@
       "evidence": "Sample numbers"
     },
     {
-      "id": "barbecue",
-      "claim": "Ten invited, five guests (half), so twenty invitations for ten guests; three wins out of ten is 30%; ten deals in about six weeks is under two a week",
-      "status": "example",
-      "evidence": "A sample barbecue and sums"
+      "id": "counts",
+      "claim": "Three wins out of ten is 30%; ten deals in about six weeks is under two a week",
+      "status": "math",
+      "evidence": "Sample sums"
     },
     {
       "id": "advice",

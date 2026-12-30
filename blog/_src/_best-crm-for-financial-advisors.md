@@ -11,23 +11,17 @@ summary: "The 9 best CRMs for financial advisors, what a practice of five pays, 
 
 # 9 Best CRMs for Financial Advisors in 2027
 
-It's 8:55 and Mr. Okonkwo is here for his nine o'clock review. You know his portfolio inside out. But didn't he say something last time about a wedding? Was it his daughter? His niece?
+Clients often mention the most important things in passing. A daughter's wedding, for example, could mean a large gift, a house deposit and a new household to advise. If that detail stays in a notebook, it may not be there when you need it at the next review.
 
-You search your inbox for "wedding" and get 40 catering newsletters.
+A good CRM keeps your clients, conversations and next steps in one place, so you can prepare for each review with the full picture.
 
-This stuff really matters in your job. A wedding could mean a big gift, a house deposit, and a whole new household to look after. He told you about it, too. It just never made it out of your notebook.
-
-A good CRM fixes that. It keeps your clients, your conversations, and your next steps in one place, so you walk into every review knowing what's going on in someone's life.
-
-In this post, I'll go over the 9 best CRMs for financial advisors, who each one is for, and what a small practice would pay.
-
-Just so you know, we make Omniscient, which is on this list. It's a general CRM and not one built for finance, and there are times when you should pick something else. I'll tell you when.
+This guide will help you decide whether you need a specialist tool or a general CRM, and which general CRM fits your practice. You'll see what each of the 9 does, its main features, its strengths and limits, and what a practice of five would pay.
 
 ## Do you need a CRM made for financial advisors?
 
-Let's sort this out first, because it could save you from reading the rest.
+Start here, because the answer could change your shortlist completely.
 
-Some CRMs are made only for advisors. Others are general CRMs that you can shape to fit your practice. Here's the trade-off:
+Some CRMs are made only for advisors. Others are general CRMs that you can adapt to your practice. Here's how they compare:
 
 ```graphic
 kind: cols
@@ -43,23 +37,23 @@ col: General CRM
 - You add households yourself
 ```
 
-A custodian, by the way, is the company that holds your clients' investments. If you need its data inside your CRM, start with a specialist.
+A custodian is the company that holds your clients' investments. If you need its data inside your CRM, begin with a specialist.
 
-Redtail and Wealthbox are two names you'll hear a lot. Redtail says it connects with over 100 tools, including Schwab, Orion, and eMoney. They're not on this list, because the nine below are general CRMs.
+Redtail and Wealthbox are two well-known names. Redtail says it connects with over 100 tools, including Schwab, Orion and eMoney. Neither is reviewed here, because the nine below are general CRMs.
 
-If you already have that side covered, or you work in lending, insurance, or business finance, a general CRM can be the better pick.
+A general CRM can be the better option if portfolio data is already covered by another system, or if you work in lending, insurance or business finance.
 
 ## What to look for in a CRM as a financial advisor
 
-Here's what I'd check before you start a trial:
+Check these points before you start a trial:
 
-- **Households:** You advise families, and not only individuals. Can you link a couple, their kids, and a trust?
-- **Client history:** Emails and meetings should save themselves. Nobody becomes an advisor because they love data entry.
-- **Reminders:** Annual reviews, birthdays, and "call me when the house is sold".
-- **Privacy:** Who in your office can see what? Does the vendor publish anything about its security?
-- **Getting your data out:** You'll want to know how to leave before you join.
+- **Households:** You advise families as well as individuals. See whether you can link a couple, their children and a trust.
+- **Client history:** Emails and meetings should be saved automatically, because manual notes are easy to miss in a busy week.
+- **Reminders:** You'll need them for annual reviews, birthdays and requests such as "call me when the house is sold".
+- **Privacy:** Find out who in your office can see what, and what the vendor publishes about its security.
+- **Getting your data out:** Ask how you'd export everything before you commit, since client records have to outlast any one tool.
 
-For the prices, let's say your practice has three advisors, two assistants, and 260 households.
+For the prices, say your practice has three advisors, two assistants and 260 households.
 
 ## 9 best CRMs for financial advisors in 2027
 
@@ -78,19 +72,18 @@ Copper | copper.com | As a company | Google firms | [$295/month](https://www.cop
 Pipedrive | pipedrive.com | As an organization | Brokers and lenders | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 ```
 
-"As a company" means you'd make one record called "The Okonkwo family" and put everyone in it. It's a small workaround, and it does the job.
+"As a company" or "as an organization" means you'd create one record for a family, such as "The Okonkwo family", and add each person to it. It's a simple workaround that lets you see a household together.
 
 ### 1. Salesforce
 
-- **Best for:** Bigger firms with someone to look after the CRM
+- **Best for:** Larger firms with someone to manage the CRM
 - **Pricing:** Starter is $25 per user a month, and Pro Suite is $100
-- **What I like:** It has a version made for finance
 
-Salesforce can be shaped into pretty much anything. Households, accounts, approvals, who's allowed to see what. That's why large firms like it, and also why they usually pay someone to set it up.
+Salesforce can be shaped to fit almost any process, including households, accounts, approvals and detailed access rules. That flexibility is why large firms choose it, and it's also why they usually pay a specialist to set it up.
 
-There's a separate product called Financial Services Cloud, which gives you a view of each client and household. It starts at $325 per user a month, billed yearly. For five people that's $1,625 a month, so it's really for bigger firms.
+There's a separate product called Financial Services Cloud, which gives you a view of each client and household. It starts at $325 per user a month, billed yearly. For five people that's $1,625 a month, so it's aimed at bigger firms.
 
-If you're small and curious, you'd start with Starter and add your own fields.
+A smaller practice would begin with Starter and add its own fields.
 
 Here are Salesforce's main features:
 
@@ -105,39 +98,38 @@ Here are Salesforce's main features:
 - **Deal scoring and call insights:** from Core, at $195 a user
 - **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- There's room to grow, from 5 people to thousands
-- You can get a version with households built in
-- Starter syncs your emails and events for you
+- **A version for finance:** Financial Services Cloud has households built in.
+- **Suits firms of any size:** You can begin with five people and add teams, rules and permissions over time.
+- **Automatic sync on Starter:** Emails, events and contacts are captured from $25 a user.
 
-Here are some cons:
+**Cons**
 
-- It takes time and usually some paid help to set up
-- Starter doesn't include quotes, forecasting, or automations
-- The finance version costs 13 times as much as Starter
+- **Setup takes time and often paid help:** Allow for that cost as well as the license.
+- **Starter is basic:** It doesn't include quotes, forecasting or automations.
+- **The finance version is expensive:** It costs 13 times as much as Starter.
 
-Overall, it's the safe choice for a large firm with a compliance team and an IT budget. If you're five people and nobody wants to be "the Salesforce person", keep scrolling.
+Salesforce is a strong option for a large firm with a compliance team and an IT budget. A five-person practice would pay $125 a month on Starter, and would need someone willing to manage it. If nobody has time for that, choose a simpler tool from this list.
 
 ### 2. Omniscient
 
-- **Best for:** Advisors whose business runs on knowing people
+- **Best for:** Advisors whose business depends on personal relationships
 - **Pricing:** Starts at $39 per seat a month, billed yearly. Client call notes are on Pro, at $139
-- **What I like:** It remembers the wedding
 
-[Omniscient](/) reads your emails and calendar and puts them on the right client. On Pro, it also writes the notes from your Zoom, Google Meet, and Teams calls, and keeps what people said in their own words.
+[Omniscient](/) is an agentic CRM that reads your email and calendar and files each conversation under the right client. On Pro, it also writes the notes from your Zoom, Google Meet and Teams calls, and keeps key points in the client's own words.
 
-Then, before the next review, you get a one-page brief. So "my daughter's getting married in the autumn" is right there at 8:55, and you can leave the catering newsletters alone.
+Before the next review, you get a one-page brief. If a client mentioned a wedding in spring, it's there when you prepare for the autumn meeting:
 
-![A brief before a client meeting, with what was said last time and what is still open](/assets/blog/product/meeting-prep.webp "Two minutes before the review")
+![A brief before a client meeting, with what was said last time and what is still open](/assets/blog/product/meeting-prep.webp "A one-page brief to read before a client review")
 
-You can add your own fields for the household, risk profile, and next review date. It also flags clients who've gone quiet, which is good to know before they start talking to another advisor.
+You can add fields for the household, risk profile and next review date. It also flags clients who've gone quiet, so you can get in touch in good time.
 
-And if you meet someone at an event and look them up on LinkedIn, the Chrome extension saves them and keeps your notes next to their profile:
+If you meet someone at an event and look them up on LinkedIn, the Chrome extension saves them and keeps your notes next to their profile:
 
-![Notes about a person in the Omniscient side panel](/assets/blog/product/extension-notes.webp "Add a note without switching tabs")
+![Notes about a person in the Omniscient side panel](/assets/blog/product/extension-notes.webp "Notes on a contact, next to their profile")
 
-Now for what it doesn't do. There's no ready-made custodian connection, and it isn't an archive for regulators, so keep the one your compliance team approved.
+It has no ready-made custodian connection, and it isn't an archive for regulators, so keep the one your compliance team approved.
 
 Here are Omniscient's main features:
 
@@ -159,19 +151,21 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- Your client history builds itself from email and meetings
-- A brief before every review, on Pro
-- Your emails and calls are never used to train AI models
+- **Automatic client history:** Email and meetings are recorded without manual entry.
+- **Review preparation:** On Pro, you get a brief before every meeting, which saves reading through old messages.
+- **Clear data policy:** Your emails and calls are never used to train AI models.
+- **Helps you find new clients:** Lead lists and email outreach are on every plan.
 
-Here are some cons:
+**Cons**
 
-- It doesn't know what a household is until you add the field
-- Roles, permissions, and audit logs are on Enterprise
-- Five people on Pro is $695 a month, the highest price in the table
+- **No built-in households:** You have to add the field and link family members yourself.
+- **Access controls cost more:** Roles, permissions and audit logs are on Enterprise.
+- **No SOC 2 report listed:** Its security page doesn't mention one, so ask if your compliance team requires it.
+- **Highest price in the table:** Five people on Pro pay $695 a month.
 
-Overall, I'd pick it if you win clients because you remember things about them. If only your three advisors use it, Pro comes to $417 a month. If you need portfolio data next to the client, get a specialist CRM.
+Omniscient suits advisors who win and keep clients by knowing them well. If only three advisors use it, Pro comes to $417 a month. If you need portfolio data next to the client, a specialist CRM is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-financial-advisors&start=crm
@@ -179,13 +173,12 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 3. HubSpot
 
-- **Best for:** Advisors who teach
+- **Best for:** Advisors who find clients through talks and newsletters
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** It takes someone from your talk to your calendar
 
-Do you run evening talks about pensions? Or write a monthly letter about markets that people actually read? Then have a look at HubSpot.
+HubSpot is helpful if you run seminars or send a regular letter about markets. You can publish a sign-up form, collect the names, and send people a link to book time with you.
 
-You can put up a form, collect the sign-ups, and send people a link to book a time with you. And when someone's been to three of your talks and still hasn't called, you'll see that too. They might just be shy.
+It also records who has engaged with you. If someone has attended three of your talks and hasn't booked a meeting, you can see that and send a personal note.
 
 Here are HubSpot's main features:
 
@@ -202,31 +195,30 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Forms, emails, and bookings are all connected
-- It's free to start with two people
-- Breeze can get you ready for a call
+- **Forms, email and bookings together:** A sign-up can become a meeting without moving data between tools.
+- **Free for two people:** You can test the full path before paying.
+- **Help before calls:** Breeze, its AI assistant, can prepare you for a meeting.
 
-Here are some cons:
+**Cons**
 
-- Automatic follow-ups need Professional, from $100 a seat plus $1,500 for onboarding
-- The free plan stops at 1,000 contacts
-- Households are something you'd set up yourself
+- **Automated follow-ups are costly:** They need Professional, from $100 a seat plus $1,500 for onboarding.
+- **Contact limit on Free:** It stops at 1,000 contacts.
+- **Households need setup:** You'd create that structure yourself.
 
-Overall, it's a great fit if you find clients by sharing what you know. If all of your new clients come from referrals, you'd be paying for a marketing tool you don't need.
+HubSpot is a good fit if you attract clients by sharing what you know. Five people pay $100 a month on Starter. If nearly all your new clients come from referrals, much of what you'd pay for is marketing software you won't use.
 
 ### 4. Zoho CRM
 
-- **Best for:** Small firms that like a clear process
+- **Best for:** Small firms that want a consistent process
 - **Pricing:** Free for three users. [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html) for the paid plans
-- **What I like:** It can walk every client through the same steps
 
-New clients come with a lot of steps. There's the first meeting, the ID check, the risk questionnaire, the agreement, and the transfer. If you miss one, it's a headache.
+Taking on a new client involves many steps: the first meeting, the ID check, the risk questionnaire, the agreement and the transfer. Missing one can cause delays or a compliance problem.
 
-Zoho has a tool called Blueprint, from Professional, that guides every record through the steps you set. So your newest assistant does it the same way as your most experienced one.
+Zoho CRM has a tool called Blueprint, from Professional, that guides every record through the steps you set. Your newest assistant follows the same path as your most experienced one.
 
-Zoho also publishes its security audits, including SOC 2 Type 2, which is an outside check on how a company handles data. Your compliance person will probably ask about that.
+Zoho also publishes its security audits, including SOC 2 Type 2, which is an outside check on how a company handles data. Your compliance contact will probably ask about that.
 
 Here are Zoho CRM's main features:
 
@@ -241,29 +233,28 @@ Here are Zoho CRM's main features:
 - **AI agents, call transcripts, and writing help:** from Professional
 - **Territory management:** from Enterprise
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- Three people can start for free
-- The steps for a new client are always the same
-- It has EU data centers in Amsterdam and Dublin
+- **Free for three people:** A small practice can begin without a budget.
+- **Guided steps for each client:** Blueprint keeps onboarding consistent across your team.
+- **EU data centers:** Zoho has them in Amsterdam and Dublin, which may matter for your data rules.
 
-Here are some cons:
+**Cons**
 
-- The free plan doesn't connect to your inbox
-- Blueprint and the AI tools need Professional
-- There's a lot of menu to learn
+- **No inbox connection on Free:** Your emails won't be logged until you pay.
+- **Key tools need Professional:** Blueprint and the AI features both start there.
+- **Many settings to learn:** Plan some time for setup and staff training.
 
-Overall, you get a lot for the money. I couldn't load the US prices for the paid plans, so check those yourself before you plan a budget.
+Zoho CRM is a practical option if following the same steps every time is your priority. Check the price of Professional in your currency, because that's the plan you'd want for Blueprint. If you mainly need contacts and reminders, Less Annoying CRM is quicker to learn.
 
 ### 5. Dynamics 365 Sales
 
 - **Best for:** Firms that run on Microsoft
 - **Pricing:** Professional is $65 per user a month, paid yearly
-- **What I like:** Your team can stay in Outlook
 
-If your firm uses Outlook, Teams, and Excel all day and someone looks after your IT, Dynamics is worth a call. You can create and edit client records from Outlook, and Copilot, which is Microsoft's AI, can draft replies for you there. Microsoft lists Copilot with the Enterprise plan, at $105 per user a month, and it isn't on Professional.
+Dynamics 365 Sales works closely with Outlook, Teams and Excel. You can create and edit client records from Outlook, and Copilot, Microsoft's AI, can draft replies there. Microsoft lists Copilot with the Enterprise plan, at $105 per user a month, and it isn't on Professional.
 
-Households and approvals are something a Microsoft partner would build for you. So ask for a quote on the setup as well as the license.
+Households and approvals are something a Microsoft partner would build for you, so ask for a quote on the setup as well as the license.
 
 Here are Dynamics 365's main features:
 
@@ -277,30 +268,30 @@ Here are Dynamics 365's main features:
 - **Conversation intelligence:** insights from your sales calls, limited on Enterprise
 - **Custom apps:** built with Power Apps, from Enterprise, if you have someone technical
 
-Here are some things I like about Dynamics 365:
+**Pros**
 
-- You don't have to leave Outlook
-- It can show which coworker knows a person, from Enterprise
-- It can be built around how your firm works
+- **Works from Outlook:** Your team can update client records where they already read email.
+- **Shows who knows whom:** From Enterprise, you can see which colleague could make an introduction.
+- **Highly adaptable:** With the right help, it can be built around your firm's process.
 
-Here are some cons:
+**Cons**
 
-- You'll need a partner or someone technical
-- Five people pay $325 a month before any setup
+- **Needs technical help:** You'll want a partner or an IT person for setup and changes.
+- **AI isn't on the first plan:** Copilot starts at $105 a user.
+- **Setup adds to the price:** Five people pay $325 a month before any project work.
 
-Overall, it's a sensible option for a mid-sized firm that already pays Microsoft for everything else. For a small practice, it's a lot of project for a client list.
+This is a sensible choice for a mid-sized firm that already uses Microsoft across the business and has IT support. A small practice would take on a large project for what may be a simple client list, so Capsule or Copper would be easier.
 
 ### 6. Less Annoying CRM
 
-- **Best for:** Advisors who want to be done by lunch
+- **Best for:** Solo planners and small offices that want simple reminders
 - **Pricing:** $15 per user a month, plus tax
-- **What I like:** The morning email with everyone you need to call
 
-Remember "call me back in August"? This is the tool for that. You add a follow-up to the client, and in August they show up in your morning email.
+Less Annoying CRM focuses on contacts, notes and follow-ups. If a client asks you to call back in August, you add a follow-up to their record. In August, they appear in your morning email.
 
-There's one plan and it includes everything. When you get stuck, you can call or email a real person, and that's free as well.
+There's one plan with every feature included, and phone and email support is free.
 
-It also says HIPAA compliance is included. That's an American rule about health data, so it won't tick your finance box, but it's nice to see from a small company.
+It also lists HIPAA compliance as included. That's a US rule about health data and doesn't cover financial regulations, so your compliance questions still apply.
 
 Here are Less Annoying CRM's main features:
 
@@ -316,28 +307,29 @@ Here are Less Annoying CRM's main features:
 - **Mobile app:** for iPhone and Android
 - **Free phone and email support:** for everyone, even during the trial
 
-Here are some things I like about Less Annoying CRM:
+**Pros**
 
-- You'll understand it on the first day
-- Five people pay $75 a month, plus tax
-- You can download all of your data whenever you like
+- **Reminders by email:** The daily list helps you keep promises to clients.
+- **Low, predictable price:** Everything is included for $15 a user.
+- **Easy export:** You can download all of your data at any time.
+- **Free phone support:** Helpful for an office without IT staff.
 
-Here are some cons:
+**Cons**
 
-- Data is stored in the United States, which might matter if you're somewhere else
-- It won't write your meeting notes
+- **US data storage only:** That may be a problem if your clients or regulator are elsewhere.
+- **No meeting notes:** You write up each conversation yourself.
+- **Basic household support:** You'd group a family under a company record.
 
-Overall, this is the one I'd suggest to a solo planner who's been getting by with a paper diary. It does the basics, and it's hard to mess up.
+It's a very good first CRM for a planner moving on from a paper diary. Five people pay $75 a month plus tax, the lowest paid price in the table. If you need automation or detailed access rules, consider Zoho CRM.
 
 ### 7. Capsule
 
 - **Best for:** Small practices that grow by referrals
 - **Pricing:** Free for two users, then Starter is $18 per user a month
-- **What I like:** There's a place for the work after someone signs
 
-Capsule is a light CRM with a clean look. You have your contacts, one pipeline or a few of them, and project boards.
+Capsule is a light CRM with contacts, sales pipelines and project boards.
 
-The boards are handy for onboarding. Once someone becomes a client, you'd open a board with every step on it, and anyone in the office can see that you're still waiting for the ID documents.
+The boards are useful for client onboarding, which is where many simple CRMs stop. Once someone signs, you open a board with every step on it. Anyone in the office can see, for example, that you're still waiting for ID documents.
 
 Here are Capsule's main features:
 
@@ -353,28 +345,28 @@ Here are Capsule's main features:
 - **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
 - **AI connectors:** use Capsule from ChatGPT or Claude, from Growth
 
-Here are some things I like about Capsule:
+**Pros**
 
-- It's cheap for a small team
-- You can follow a new client all the way through onboarding
-- Free for two people
+- **Covers onboarding too:** You can follow a new client from first enquiry to completed paperwork.
+- **Affordable for a small team:** Starter costs $90 a month for five people.
+- **Accounting connections:** It works with Xero and QuickBooks.
 
-Here are some cons:
+**Cons**
 
-- Emails only log themselves from Growth, at $36
-- The free plan holds 250 contacts, so 260 households won't fit
+- **Email logging needs Growth:** Automatic sync starts at $36 a user.
+- **Small free plan:** It holds 250 contacts, so 260 households won't fit.
+- **Boards need Growth as well:** The onboarding feature isn't on Starter.
 
-Overall, it's a nice middle ground between a spreadsheet and something like Salesforce. I'd go for Growth if you can, because you don't want to paste client emails by hand.
+Capsule sits between a spreadsheet and a large system such as Salesforce. Growth is the better plan for most advisors, at $180 a month for five, because it includes both email sync and boards. If your firm works in Gmail, compare it with Copper.
 
 ### 8. Copper
 
 - **Best for:** Practices on Google Workspace
 - **Pricing:** Basic is $23 per seat a month, and Professional is $59
-- **What I like:** It sits right inside Gmail
 
-If your office runs on Gmail and Google Calendar, Copper will feel familiar on day one. Your assistants open a client's email and see the client's details beside it.
+Copper adds a CRM to Gmail and Google Calendar. When an assistant opens a client's email, the client's details appear beside it.
 
-It also finds a client's Google Drive files for you. So the signed agreement and last year's review are on the record, and not in a folder called "Final_new_2".
+It also connects a client's Google Drive files to their record. The signed agreement and last year's review are easy to find, without searching through folders.
 
 Here are Copper's main features:
 
@@ -391,31 +383,30 @@ Here are Copper's main features:
 - **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
 - **Email series:** automated follow-ups, on Business
 
-Here are some things I like about Copper:
+**Pros**
 
-- There's very little to learn if you know Gmail
-- Files from Drive stay with the client
-- It has a page just for financial firms, so you're not a strange customer to them
+- **Familiar for Gmail users:** Staff can work from the inbox they already know.
+- **Documents on the record:** Drive files stay connected to each client.
+- **Attention to financial firms:** Copper has a page on how advisors and similar firms use it.
 
-Here are some cons:
+**Cons**
 
-- Reports and automated workflows need Professional
-- Basic stops at 2,500 contacts
-- It's a poor fit if you use Outlook
+- **Reports and workflows cost more:** Both need Professional, at $59 a seat.
+- **Contact cap on Basic:** It stops at 2,500.
+- **Tied to Google:** It's a poor fit if your firm uses Outlook.
 
-Overall, it's an easy yes for a Google office. Five people on Professional pay $295 a month.
+Copper is an easy choice for an office that runs on Google Workspace. Five people on Professional pay $295 a month. Firms on Microsoft should look at Dynamics 365 or Pipedrive instead.
 
 ### 9. Pipedrive
 
-- **Best for:** Mortgage, loan, and insurance brokers
+- **Best for:** Mortgage, loan and insurance brokers
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** You can see every open case at once
 
-Brokers work a bit differently. A mortgage goes from enquiry to documents to offer to completion, and each step has a date. If one gets stuck, someone could lose a house.
+Pipedrive shows every open case on a board, which matches how brokers work. A mortgage moves from enquiry to documents to offer to completion, and each step has a deadline.
 
-Pipedrive puts all of those cases on a board and can turn one red when it's been sitting too long. You drag it along as things move.
+You drag a case along as it moves. Once you switch on rotting deals, a case that has waited too long in one stage turns red, so you can act before a deadline passes.
 
-It also says it follows SOC 2 and ISO 27001, two common security standards, so you've got an answer ready for that question.
+Pipedrive also says it follows SOC 2 and ISO 27001, two common security standards.
 
 Here are Pipedrive's main features:
 
@@ -432,62 +423,63 @@ Here are Pipedrive's main features:
 - **AI email writing:** from Premium
 - **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- Stuck cases are easy to spot
-- There's no limit on contacts
-- New clients can book a time themselves
+- **Delayed cases stand out:** Color shows you which ones need attention first.
+- **No contact limit:** You can import your full client list.
+- **Online booking:** New clients can choose a time themselves.
 
-Here are some cons:
+**Cons**
 
-- Email sync starts on Growth
-- It's built around deals, so a 20-year client relationship isn't really its thing
+- **Email sync isn't on the first plan:** It starts on Growth.
+- **Built around deals:** It's less suited to a client relationship that lasts 20 years.
+- **AI writing needs Premium:** Help with emails isn't on the lower plans.
 
-Overall, it's my pick for brokers. For advisors who see the same families every year, one of the others will fit better. Its pricing page blocks automated readers, so I couldn't confirm the numbers.
+Pipedrive is the best choice here for brokers. Check the current price of Growth, since most teams will want email sync. Advisors who see the same families every year will get more from Omniscient, Capsule or Less Annoying CRM.
 
 ## What to ask your compliance team before you buy a CRM
 
-Do this before the trial. It's a slightly boring half hour that could save you from moving 260 households twice:
+Do this before the trial. It takes about half an hour, and it could save you from moving 260 households twice:
 
 ```steps
-1. Records: Which messages do we have to keep, for how many years, and in what form?
-2. Recording: Can we record or transcribe client calls? What do we need to say first?
-3. AI: Can a tool sum up client conversations? Who checks the summary?
+1. Records: Which messages does the firm have to keep, for how many years, and in what form?
+2. Recording: Can client calls be recorded or transcribed? What has to be said first?
+3. AI: Can a tool summarize client conversations? Who checks the summary?
 4. Location: Which countries can client data be stored in?
-5. Leaving: If we stop using it, how do we get everything back, and does it get deleted?
+5. Leaving: If the firm stops using the tool, how does it get everything back, and is the data deleted?
 ```
 
-The answers depend on your country, your license, and your regulator. A software company can't answer them for you, and that includes us.
+The answers depend on your country, your license and your regulator. A software vendor can't answer them for you, so get them from your own compliance team.
 
 ## Which life events should you track for clients?
 
-Portfolios change slowly, and then someone has twins.
-
-So keep a "what's coming" field on each household, along with a month. These are the ones I'd write down:
+A change in a client's life often calls for new advice sooner than a change in the markets does. Keep a "what's coming" field on each household, along with a month. These events are worth recording:
 
 - A wedding or a divorce
-- A new baby, or the last kid moving out
+- A new baby, or the last child moving out
 - A new job, or a business being sold
 - A parent who needs care
 - Retirement, with the actual date
 
-On the first Monday of each month, look at who has that month on their record and get in touch with them. You could write something like this:
+On the first Monday of each month, look up who has that month on their record and get in touch. You could write something like this:
 
 > Good morning Mr. Okonkwo. You mentioned in spring that your daughter's getting married this autumn. Congratulations! If you're thinking of helping them with a house, there are a couple of things worth doing before the end of the year. Do you have 20 minutes next week?
 
-There's no pitch in there. You listened, you remembered, and you have something useful to say. An app that rebalances portfolios can't do that.
+The message is personal, timely and useful, and it gives him a reason to talk before a deadline.
 
-![Facts about a client in Omniscient, each with the client's own words](/assets/blog/product/facts-with-quotes.webp "Who said it, when, and exactly how")
+![Facts about a client in Omniscient, each with the client's own words](/assets/blog/product/facts-with-quotes.webp "Facts about a client, each with its source and date")
 
-One small thing on privacy. Write every note as if the client could read it, because one day they might ask to.
+Write every note as if the client could read it, because one day they may ask to.
 
 ## Which CRM is best for financial advisors?
 
-If you need custodian or portfolio data in your CRM, start with a specialist like Redtail. If you're a broker, go with Pipedrive. If you're a large firm, talk to Salesforce. And if you just want reminders that work, Less Annoying CRM is lovely.
+If you need custodian or portfolio data in your CRM, start with a specialist such as Redtail. Brokers should look at Pipedrive first, and large firms should talk to Salesforce. If you mainly want dependable reminders, Less Annoying CRM is a very good choice.
 
-If people stay with you because you know their family, try [Omniscient](/). It'll have the wedding ready for you at 8:55, and you can put the kettle on instead.
+If clients stay with you because you know them and their family, try [Omniscient](/).
 
-Here are a few more posts you might like:
+Before you book any demos, take the five compliance questions above to your team. Then test your top choice with ten real households, once you have approval. You'll have a clear answer within a couple of weeks, and your next round of reviews will be easier to prepare. We wish you and your clients well.
+
+You may also find these posts useful:
 
 - [Salesforce pricing](/blog/salesforce-pricing/)
 - [Copper CRM review](/blog/copper-crm-review/)
@@ -497,7 +489,7 @@ Here are a few more posts you might like:
 Q: What is the best CRM for a small financial advice firm?
 A: If you need links to custodians or planning software, look at a specialist first. For client history, reviews and referrals, Omniscient, Capsule and Less Annoying CRM are all good for small firms.
 Q: Can financial advisors use a general CRM?
-A: Yes. You'll add your own fields for households, reviews and risk, and you should check the record-keeping rules with your compliance person first.
+A: Yes. You'll add your own fields for households, reviews and risk, and you should check the record-keeping rules with your compliance team first.
 Q: Is an AI notetaker allowed in client meetings?
 A: It depends on your regulator, your firm's policy and whether the client agrees. Ask compliance first, tell the client, and read every summary before you rely on it.
 Q: How often should an advisor contact clients?
@@ -505,5 +497,5 @@ A: One proper review a year is a common starting point. A short, personal messag
 ```
 
 ```cta
-Remember what every client told you, before every review. Try Omniscient free for 14 days.
+Go into every client review with the full history in front of you. Try Omniscient free for 14 days.
 ```

@@ -213,7 +213,7 @@ Here are Salesforce's main features:
 
 **Pros**
 
-- **Highly adaptable:** It can be shaped around complicated reporting and approval steps.
+- **Highly adaptable:** It can be shaped around complicated reporting and access rules.
 - **Plenty of specialists:** Many consultants and admins do this work full time, so help is easy to find.
 - **Room to grow:** You can add products or move up a plan at any time.
 
@@ -332,7 +332,7 @@ Here are Copper's main features:
 
 **Pros**
 
-- **Closely tied to Google:** Contacts, files and calendar stay in sync without extra setup work.
+- **Closely tied to Google:** Contacts and Drive files sync on every plan, and you can update records from Gmail.
 - **Covers the work after the deal:** Mandates can move from pitch to delivery without a second system.
 - **Simple to try:** The 14-day trial doesn't need a card.
 
@@ -374,7 +374,7 @@ Here are Twenty's main features:
 - **Self-hosting takes technical skill:** Someone has to install it, update it and keep it secure.
 - **Extra AI use is paid:** Pro has 1 workflow credit per user a month, and more start at $20 a month.
 
-**The verdict:** Twenty is a good option for firms with technical help and firm rules about data. Without that help, a hosted CRM with a guided setup is easier. Eight people pay $1,824 a year on the cloud Organization plan, which adds rules about who sees each record.
+**The verdict:** Twenty is a good option for firms with technical help and strict rules about data. Without that help, a hosted CRM with a guided setup is easier. Eight people pay $1,824 a year on the cloud Organization plan, which adds rules about who sees each record.
 
 ### 10. Notion
 
@@ -403,7 +403,7 @@ Here are Notion's main features:
 **Cons**
 
 - **No email capture:** Affinity logs your correspondence, while a Notion database relies on someone typing it in.
-- **You maintain it yourself:** There are no built-in deal reminders or relationship history unless you create them.
+- **You maintain it yourself:** It isn't a CRM, so your team sets up the stages and keeps every entry current.
 - **Limiting access costs more:** Showing people only certain rows needs Business.
 
 **The verdict:** Notion is a sensible first step while your list is short. Plan to move to a proper CRM once updates start slipping. Eight people pay $960 a year on Plus, or $1,920 on Business.
@@ -420,7 +420,7 @@ There's only one plan, so you don't have to compare tiers. A few extras, such as
 Here are Nimble's main features:
 
 - **Prospector extension:** works in Gmail, Outlook, social sites and other web pages
-- **Google Workspace and Microsoft 365 sync:** email, calendars and contacts
+- **Google and Microsoft sync:** email, calendars and contacts
 - **Stay-in-touch reminders:** on the schedule you choose
 - **AI Sequences:** automated follow-up emails
 - **Workflows and pipelines:** for deals and repeated processes
@@ -448,7 +448,7 @@ Take last year's five best deals and write down how each one reached you. The pa
 |---|---|---|
 | Someone at the firm who knew someone | A network view | Affinity or Dex |
 | An email, a banker, an application form | A good pipeline | Attio, Streak or Clarify |
-| Our own research and outreach | A sourcing tool | Clarify, plus your data provider |
+| The firm's own research and outreach | A sourcing tool | Clarify, plus your data provider |
 
 If four of the five came through someone at the firm, Affinity's $21,600 may be money well spent. If none did, you can switch to a less expensive CRM without losing much.
 
@@ -459,7 +459,7 @@ If four of the five came through someone at the firm, Affinity's $21,600 may be 
 3. **Avoid switching during a fundraise.** You'll be talking to LPs often, and it's a bad time for gaps in your records.
 4. **Try two tools with the same ten companies.** You'll quickly see which one your partners are willing to use.
 
-Most of the tools here have a free plan or a trial, so you can test them before you decide. We hope this helps you find one your whole firm is happy to use!
+Most of the tools here have a free plan or a trial, so start with the one that covers what your firm uses most. A CRM your partners are glad to open is worth taking a few weeks to find.
 
 ```faq
 Q: What is the best alternative to Affinity for venture capital?

@@ -5,19 +5,17 @@ target_keyword: "attio mcp"
 meta_description: "Set up Attio MCP in Claude, ChatGPT or Cursor in a few minutes, see what its tools can do, try ten useful prompts and compare four CRMs that offer the same."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "How to connect Attio to Claude, ChatGPT or Cursor, what the AI can do once it's in, and which prompts to try first."
 ---
 
 # Attio MCP: Features, Setup and Best Alternatives
 
-Attio is a flexible CRM, which is a nice way of saying that everyone builds it differently. Your deals might live in a pipeline called "New business", your partners in a list, and your investors in an object somebody added on a quiet Friday.
+Attio MCP connects your Attio workspace to an AI app such as Claude, ChatGPT or Cursor. Once it's set up, you can ask a question like "what did we promise Brightline last month?" and get an answer from your own CRM records. The AI can also add notes and tasks, move deals to a new stage and create views.
 
-That's great until you want a quick answer and have to remember where it is.
+This is useful in Attio because every team sets up its workspace differently. Deals may be in a pipeline, partners in a list and investors in a custom object, and you can ask for any of them without remembering where they are.
 
-Attio MCP lets you ask instead. You connect Attio to Claude, ChatGPT or Cursor once, and from then on you can type "what did we promise Brightline last month?" and get the answer from your own workspace. It can also do the filing: notes, tasks, stage changes, even new views.
-
-This guide shows how to set it up, what it can touch, and the prompts that are worth your time in the first week.
+This guide covers the setup, what the AI can see and change, ten prompts for your first week, and four other CRMs with a similar connection.
 
 **To set up Attio MCP, search for Attio in your AI app's connector list, connect it and sign in with your Attio account. For any other app, add `https://mcp.attio.com/mcp` as a remote MCP server. It works on every Attio plan, and the AI can only see what you can see.**
 
@@ -25,11 +23,11 @@ This guide shows how to set it up, what it can touch, and the prompts that are w
 
 Attio MCP is a server, run by Attio, that gives AI apps a set of tools for your workspace. MCP stands for Model Context Protocol, the open standard that Claude, ChatGPT, Cursor and others use to talk to outside software.
 
-You never deal with the server itself. You type a request, the AI picks the right tool, and Attio checks that you're allowed to do it. Here's the whole trip:
+You don't have to manage the server yourself. You type a request, the AI picks the right tool, and Attio checks that you're allowed to do it. Here's the full path of a request:
 
 ![How Attio MCP works: you ask in plain words, the AI app picks a tool, Attio checks your permissions, and the answer or change comes back](/assets/blog/attio-mcp/how-it-works.svg)
 
-One thing people mix up. Attio also has **Ask Attio**, its own AI chat inside the CRM. That one needs no setup, so if all your questions are about Attio and you're already in Attio, use it. MCP earns its place when you want to combine Attio with something else, like your inbox, Slack or a spreadsheet.
+Attio also has **Ask Attio**, its own AI chat inside the CRM, and the two are easy to confuse. Ask Attio needs no setup, so it's the simpler choice when your question is only about Attio. MCP is more useful when you want to combine Attio with something else, like your inbox, Slack or a spreadsheet.
 
 ## How to Set Up Attio MCP
 
@@ -54,19 +52,19 @@ Add this address as a remote MCP server, then sign in when the app asks:
 
 `https://mcp.attio.com/mcp`
 
-There's no API key to create or store. If you belong to two Attio workspaces, take a second look at the sign-in page, since that's where you choose which one the AI gets.
+There's no API key to create or store. If you belong to two Attio workspaces, check the sign-in page carefully, since that's where you choose which one the AI gets.
 
 ### Check that it worked
 
-Attio suggests starting with a harmless question:
+Attio suggests starting with a question that doesn't change anything:
 
 > Which Attio workspace am I connected to, and what access level do I have?
 
-If the answer names the wrong workspace, disconnect, connect again and pick the other one. Then ask about a company you know well. You'll spot a wrong answer right away.
+If the answer names the wrong workspace, disconnect, connect again and pick the other one. Then ask about a company you know well, so you can judge whether the answer is right.
 
 ## What Can Attio MCP Do?
 
-Quite a lot, and more than most people expect. Attio publishes the full tool list, and it falls into these groups:
+Attio publishes the full tool list. It covers most of what you'd do in the CRM by hand:
 
 | Area | What the AI can do |
 |---|---|
@@ -78,93 +76,101 @@ Quite a lot, and more than most people expect. Attio publishes the full tool lis
 | Data model | Create objects, lists and fields, and link them together |
 | Reports | Count and total records, such as open deals by stage |
 
-The search by topic is the part to try first. A normal CRM search needs the right word. This one finds notes where a customer worried about price even if nobody typed "price".
+The search by topic is a good place to start. A normal CRM search needs the right word, while this one can find notes where a customer worried about price even if nobody typed "price".
 
-Two limits to know about. Attio MCP **doesn't write or send email**. The AI drafts it in your chat, and you copy it over or connect your mailbox to the AI app as well. And the tool for running SQL queries isn't on every Attio plan.
+Some of these depend on your Attio plan. Call recording and custom objects start on Pro, so on Free or Plus there won't be any recordings or custom objects for the AI to use.
+
+## Attio MCP Pros and Cons
+
+### Pros
+
+- **On every plan:** All workspace members can use it, including on Free, which covers up to three seats at $0.
+- **Wide range of tools:** It can work on records, notes, tasks, emails, call transcripts and even the setup of the CRM.
+- **Your permissions apply:** The AI sees only what you can see in Attio, so connecting it doesn't open up private records.
+- **Quick to connect:** You sign in with your Attio account and there's no API key to look after.
+
+### Cons
+
+- **It doesn't write or send email:** Your AI app can draft a message in the chat, but you'll need to copy it over or connect your mailbox to the AI app.
+- **SQL queries need Ultra:** The most detailed reporting tool is on Attio's top plan, which starts at $1,000 a month, billed yearly.
+- **It can change your setup:** Creating fields and deleting views affects the whole team, so agree on who may do that.
+- **Limits on large cleanups:** Attio allows 25 changes a second per workspace, which a big job could reach.
 
 ## 10 Attio MCP Prompts to Start With
 
-Imagine you sell software to logistics companies. You have around 40 open deals, two colleagues and a Monday meeting that always runs long. These are the prompts you'd reach for.
+Say you sell software to logistics companies, with around 40 open deals, two colleagues and a pipeline meeting every Monday. These prompts cover the most common jobs. Replace the words in brackets with your own.
 
-**To look something up**
+**Look something up**
 
 1. "Summarize everything we know about [company]: people, emails, calls and open tasks."
 2. "Find the notes and calls from this quarter where someone worried about moving their old data."
 3. "Who have we spoken to at [company], and who did we speak to last?"
 
-**To keep the pipeline honest**
+**Review the pipeline**
 
 4. "List open deals with no close date or no owner."
 5. "Which deals have been in the same stage for more than a month? Sort them by value."
 6. "Count open deals by stage and give me the total value of each."
 
-**To save typing**
+**Save typing**
 
 7. "Read my last call with [company]. Write a note with their questions and our answers, and show it to me before you save it."
 8. "Create a task for me to call [name] on Thursday about the pilot."
-9. "I met [name] from [company] today. Add both if we don't have them, and note that they're comparing three tools."
+9. "Add [name] from [company] if we don't have them yet, and note that they're comparing three tools."
 
-**To tidy up**
+**Keep the data tidy**
 
 10. "Create a view of companies in Germany that we haven't emailed in 60 days."
 
-Number 5 is the one for your Monday meeting. Read it out loud at the start and the meeting gets shorter by itself.
+Prompt 5 works well just before the Monday meeting. It shows which deals need a decision, so you can spend the time on those.
 
-A small tip: name the deal stage or the list exactly as it's written in Attio. If you're not sure, ask the AI to list the options first. It guesses far less that way.
+Use the exact name of a stage or list as it appears in Attio. If you're not sure, ask the AI to list the options first, because that reduces the chance of a wrong guess.
 
 ## What Should You Let It Change?
 
-By default, your AI app asks you before it uses most of Attio's tools. You can relax that in the app's settings, tool by tool.
+By default, your AI app asks you before it uses most of Attio's tools. You can change that in the app's settings, one tool at a time.
 
-A sensible split looks like this:
+This is a sensible way to divide them:
 
 ```graphic
 kind: rows
 # Which Attio tools to allow without asking
-Search and read | [= Allow] | It only looks, and it asks constantly if you don't
+Search and read | [= Allow] | Nothing changes, and it saves you many confirmations
 Notes and tasks | [= Ask first] | Easy to fix, but your team reads them
 Stages and amounts | [= Ask first] | They feed your forecast
 Merge records | [- Always ask] | Two records become one new record
 Fields, lists and views | [- Always ask] | Your whole team works in them
 ```
 
-That last row deserves a second of thought. When the AI deletes a view, it's gone for everybody in the workspace, although the records in it stay. And "add a field for region" typed by three people on the same day gets you three fields.
+Take extra care with the last row. When the AI deletes a view, it's gone for everybody in the workspace, although the records in it stay. If three people each ask for a "region" field, you could also end up with three of them.
 
-So agree on who may change the setup. Everyone else can ask, search and log to their heart's content.
+It helps to choose one or two people who may change the setup. Everyone else can still search, ask questions and add notes.
 
 ## Common Problems
 
 - **You can't find Attio in the list.** On a company plan for Claude or ChatGPT, an admin usually has to enable it.
-- **It can't see a deal your colleague can see.** The AI has your permissions and nothing more. Check whether you can open the deal in Attio yourself.
-- **You get a rate limit error.** Attio limits calls per workspace, for example 25 changes a second. Normal chats stay far below that. A big cleanup might not, so ask the AI to go slower or work in smaller batches.
-- **The answer is thin.** The AI can only read what's in Attio. If nobody has synced their mailbox, there are no emails to find.
+- **It can't see a deal your colleague can see.** The AI has the same permissions as you. Check whether you can open the deal in Attio yourself.
+- **You get a rate limit error.** Attio limits calls per workspace, for example 25 changes a second. Normal chats stay far below that. For a large cleanup, ask the AI to work in smaller batches.
+- **The answer is missing details.** The AI can only read what's in Attio. If nobody has synced their mailbox, there are no emails to find.
 
 ## 4 Attio MCP Alternatives
 
-If you're happy in Attio, stay there. Its MCP server is one of the most complete we've read about, and it's on the free plan too.
+If your team already works well in Attio, there's little reason to switch for the MCP connection alone. It has a wide set of tools, and it's included in the free plan.
 
 If you're still choosing a CRM, these four connect to AI apps as well:
 
 ```tools
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
-HubSpot | hubspot.com | A CRM with marketing, sales and service tools on one database | [See pricing](https://www.hubspot.com/pricing/sales) | Teams that send a lot of marketing email
-Close | close.com | A sales CRM with calling built in | [See pricing](https://www.close.com/pricing) | Teams that sell by phone
-folk | folk.app | A light CRM for contacts and relationships | [See pricing](https://www.folk.app/pricing) | Agencies and small teams
+HubSpot | hubspot.com | A CRM with marketing, sales and service tools on one database | [Free for two users, then from $20 per seat a month](https://www.hubspot.com/pricing/sales) | Teams that send a lot of marketing email
+Close | close.com | A sales CRM with calling built in | [$35 per user a month, billed yearly](https://www.close.com/pricing) | Teams that sell by phone
+folk | folk.app | A light CRM for contacts and relationships | [$24 per user a month, billed yearly](https://www.folk.app/pricing) | Agencies and small teams
 ```
 
-**[Omniscient](/)** is our product, so take this with the usual pinch of salt. It [connects to Claude, ChatGPT and Cursor](/product/mcp/) on every plan, as read only or as read and write. An owner or admin approves the connection. What it adds is the work before the question: it finds leads on every plan. On Pro, at $139 a seat, it also writes up your Zoom, Google Meet and Teams calls, and suggests the stage and next step with the customer's words next to them. Its MCP tools are fewer and simpler than Attio's, so if you want an AI to redesign your data model from a chat, Attio is the better pick.
+### Omniscient
 
-![Suggested updates on a deal in Omniscient: a new close date and next step, each with buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "The deal, updated from what the customer said")
+**[Omniscient](/)** is an agentic CRM for B2B teams, with lead finding, email outreach and deals in one product. It [connects to Claude, ChatGPT and Cursor](/product/mcp/) on every plan, as read only or as read and write, and an owner or admin approves the connection. From the chat, the AI can search and list records, open one, update it and add a note.
 
-**HubSpot** has ready-made connectors for Claude and ChatGPT on every plan, and they can't delete records. Choose it when marketing and sales share one database.
-
-**Close** lets you pick how much the AI may do when you connect: read, make safe changes, or make destructive ones too. It suits teams that call all day.
-
-**folk** has its own server address and suits people who think in relationships more than in deals.
-
-Omniscient also has a Chrome extension that shows a person's record beside LinkedIn, Gmail, or a company website.
-
-![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "Deals, emails, and notes next to a profile")
+![Suggested updates on a deal in Omniscient: a new close date and next step, each with buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "Suggested deal updates in Omniscient after a call")
 
 Here are Omniscient's main features:
 
@@ -178,15 +184,87 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
+![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "The Omniscient Chrome extension showing a record beside LinkedIn")
+
+**Pros**
+
+- **Choice of access:** You can start with a read-only connection and allow changes later.
+- **Covers the work before a deal:** Lead lists and outreach are on every plan, so you may not need a separate database or email tool.
+- **Deal updates come with evidence:** Each suggested change shows the customer's words from the call.
+
+**Cons**
+
+- **Fewer MCP tools than Attio:** The AI can't create fields, views or objects from a chat.
+- **Call features cost more:** Notes and suggested deal updates start on Pro, at $139 a seat, billed yearly.
+- **No free plan:** There's a 14-day trial, while Attio is free for up to three people.
+
+Choose Omniscient if you want lead finding and your CRM in one place. Stay with Attio if you'd like the AI to help shape your data model, or if a free plan matters most.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=attio-mcp&start=crm
 ```
 
+### HubSpot
+
+HubSpot combines a CRM with marketing and customer service tools. It has ready-made connectors for Claude and ChatGPT on every plan, and they can read marketing emails, landing pages and reports as well as deals.
+
+**Pros**
+
+- **Marketing data included:** You can ask about campaigns and sales in the same chat.
+- **Limited risk of lost data:** The connector can't delete records.
+- **Free to start:** The free plan covers up to two users.
+
+**Cons**
+
+- **Ten records at a time:** Larger cleanups take several rounds.
+- **Approval needed:** Users who can't install apps need a Super Admin to approve the connector first.
+- **Sequences cost much more:** Automated follow-ups start on Professional, at $90 to $100 per seat a month plus $1,500 for onboarding.
+
+HubSpot is a good choice when marketing and sales share one database. If you only need to track deals, you may end up paying for tools you don't use.
+
+### Close
+
+Close is a sales CRM with calling and texting built in. When you connect an AI app, you choose one of three access levels: read, make safe changes, or make destructive changes too.
+
+**Pros**
+
+- **Clear access levels:** You decide at sign-in how much the AI may do, which makes it easy to start with low risk.
+- **Calling on every plan:** There's no separate phone system to connect.
+- **Useful display in the chat:** Claude and ChatGPT can show leads, contacts and tasks as cards.
+
+**Cons**
+
+- **Completing tasks needs the highest level:** You'd have to allow destructive changes to let the AI mark a task as done.
+- **Usage is billed on top:** Calls, texts and phone numbers cost extra on every plan.
+- **Automation starts on Growth:** Workflows and the Power Dialer need the $99 plan, billed yearly.
+
+Close suits teams that spend much of the day on the phone. A team that sells mainly by email would get less from it.
+
+### folk
+
+folk is a lighter CRM built around contacts and relationships. You add it to your AI app with its own server address, and the AI can then search and update your workspace on every plan.
+
+**Pros**
+
+- **Easy contact capture:** The folkX extension saves people from LinkedIn, Gmail and any website.
+- **WhatsApp sync:** It's included with email and calendar sync on every plan.
+- **Unlimited contacts:** You won't pay more as your network grows.
+
+**Cons**
+
+- **Deals need Premium:** Deal records start at $48 per user a month, billed yearly.
+- **Short history on Standard:** It shows the last 30 interactions with each contact, so there's less for the AI to read.
+- **No free plan:** You get a 14-day trial, and folk blocks the account afterward if you don't upgrade.
+
+folk fits agencies and small teams that depend on their network. For a sales process with many stages and reports, compare the price of Premium with the other options here.
+
 ## Conclusion
 
-Attio MCP takes a few minutes to connect, costs nothing extra on Attio's side and does more than look things up. Start with reading only, run the "same stage for more than a month" prompt before your next pipeline meeting, and let it write notes once you trust it.
+Attio MCP is worth connecting if you already use both Attio and an AI app. It takes a few minutes, it's included in every Attio plan, and it covers more than searching. The main things to plan for are email, which it doesn't send, and who may change the setup.
 
-If you're not sold on Attio itself yet, our [Attio review](/blog/attio-review/) covers the rest of the product, and [Attio alternatives](/blog/attio-alternatives/) has more options.
+Begin with read-only questions, and try prompt 5 before your next pipeline meeting. Once the answers look right, let it add notes too. If you're still deciding on the CRM itself, the [Attio review](/blog/attio-review/) covers the rest of the product, and [Attio alternatives](/blog/attio-alternatives/) has more options. We hope it saves you some searching this week.
+
+This guide is based on Attio's MCP documentation and help center, and on each vendor's website and help pages, read in December 2026.
 
 ```faq
 Q: Is Attio MCP free?
@@ -202,5 +280,5 @@ A: No. It can find and read emails that are synced to Attio, and your AI app can
 ```
 
 ```cta
-Want a CRM that writes up the call before you ask about it? Try Omniscient free for 14 days.
+Find leads, write to them and keep your deals up to date in one CRM. Try Omniscient free for 14 days.
 ```

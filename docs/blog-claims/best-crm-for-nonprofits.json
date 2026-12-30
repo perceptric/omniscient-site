@@ -76,13 +76,13 @@
     },
     {
       "id": "math",
-      "claim": "Four people: HubSpot Starter 4 x 20 = $80; Professional $100 less 40% = $60, 4 x 60 = $240; LACRM 4 x 15 = $60; Capsule 4 x 18 = $72, less 30% = $50.40, about $50; Omniscient 4 x 39 = $156; folk 4 x 24 = $96; Attio 40 + 3 x 35 = $145; Mrs. Ferreira 12 x 50 = $600; 1,300 / 300 = 4.3, so five days; 3 x 1,300 = 3,900 of 5,000 emails",
+      "claim": "Four people: HubSpot Starter 4 x 20 = $80; Professional $100 less 40% = $60, 4 x 60 = $240; LACRM 4 x 15 = $60; Capsule 4 x 18 = $72, less 30% = $50.40, about $50; Capsule Growth 4 x 36 = $144, less 30% = $100.80, about $101; Omniscient 4 x 39 = $156, Pro minus Email 139 - 39 = $100; folk 4 x 24 = $96 and 4 x 48 = $192; Attio 40 + 3 x 35 = $145; 12 x 50 = $600; 1,300 / 300 = 4.3, so five days; 3 x 1,300 = 3,900 of 5,000 emails",
       "status": "math",
       "evidence": "docs/blog-prices.md"
     },
     {
       "id": "example",
-      "claim": "The foundation of eleven years, the music program with a nine-year-old and a tuba, 1,300 donors and 40 partners, 20 grants, Mrs. Ferreira's $50 a month for nine years, companies near Pittsburgh with 50 to 200 people, 30 emails, three weeks, two days, eleven months and 14 months are illustrations",
+      "claim": "The foundation of eleven years, the music program, 1,300 donors and 40 partners, 20 grants, the supporter who gives $50 a month for nine years, companies near Pittsburgh with 50 to 200 people, three weeks, two days, eleven months and 14 months are illustrations",
       "status": "example",
       "evidence": "In the text"
     },

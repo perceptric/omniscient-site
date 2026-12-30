@@ -11,188 +11,178 @@ summary: "A calm, four-step way to handle sales objections, with something to sa
 
 # How to Handle Sales Objections: Steps and Examples
 
-If you've ever put a four-year-old to bed, you already know a lot about objections.
+When a customer says "it's too expensive", it's natural to start defending the price. Sometimes price is the issue. In other cases the customer is worried about something else, such as a poor experience with an earlier supplier, and a discount won't settle that.
 
-"I'm thirsty." You bring water. "It's too dark." You turn on the little lamp. "My sock feels weird." You fix the sock. Twenty minutes later, it turns out there's something about a spider.
-
-You could've brought water all night. It was never about the water.
-
-Customers do this too, only with better manners. They say "it's too expensive", and we rush off to fix the price. Then it turns out they had a bad experience with another company, and nobody ever asked.
-
-So in this post, I'll show you how to get to the spider. There are four steps you can use for any objection, and I've written out replies to the eight you'll hear most. We'll also look at when to stop trying, because sometimes people just don't want the thing.
+This guide gives you a four-step method for finding the real concern and answering it. You'll also get suggested replies to eight common objections, along with advice on when to accept a no.
 
 ## What is a sales objection?
 
 **A sales objection is a reason someone gives for not buying, or for not buying yet. Handling it well takes four steps: listen until they've finished, ask what's behind it, answer the real worry, and check that it's settled.**
 
-It can feel like a rejection, but I'd see it as a good sign most of the time. People who don't care at all tend to say "sounds great, send me an email" and vanish. Someone who tells you what bothers them is still in the conversation.
+An objection can feel like a rejection, but it's often a sign of interest. People who don't plan to buy may simply end the conversation politely. Someone who tells you what concerns them is giving you a chance to help.
 
 ## How to handle a sales objection in 4 steps
 
-For the examples, let's say you sell a robot that cleans the floors in supermarkets. You're talking to Marcus, who manages a store, and he says it's too expensive.
+Say you sell a robot that cleans the floors in supermarkets. You're talking to a store manager who tells you it's too expensive.
 
 ```graphic
 kind: rows
 # "It's too expensive," step by step
-1. Listen | [= "Okay."] | Let him finish, then wait two more seconds
-2. Ask | [= "Compared to what?"] | There are several kinds of expensive
-3. Answer | [+ The real worry] | One reason, and something he can check
+1. Listen | [= Let them finish] | Then wait two more seconds
+2. Ask | [= "Compared to what?"] | The words can mean several things
+3. Answer | [+ The real worry] | One reason, and something they can check
 4. Check | [= "Does that help?"] | If it doesn't, there's something else
 ```
 
 ### Step 1: Listen all the way to the end
 
-This is harder than it sounds. You've heard this one many times, you can see where the sentence is going, and you've got a great answer ready.
+This takes practice, especially with an objection you've heard many times. It's tempting to answer as soon as you recognize it.
 
-Hold on to it. The interesting part often comes after a pause: "...and to be honest, the last machine we bought has been sitting in the stockroom since Easter."
-
-There's your spider.
+Wait a moment longer. People often add the most important part after a pause, such as "...and to be honest, the last machine we bought has been sitting in the stockroom since Easter." Now you know that the manager is worried about paying for something the staff won't use.
 
 ### Step 2: Ask a short question
 
-You're trying to find out what they mean. "Too expensive" could mean it's more than Marcus expected, more than another quote, or more than he's allowed to sign for. Each of those needs a different answer.
+Your aim is to find out what they mean. "Too expensive" could mean it's more than the manager expected, more than another quote, or more than they're allowed to approve. Each of those needs a different answer.
 
-Short, curious questions are best:
+Short, open questions work best:
 
 - "How do you mean?"
 - "What happened last time?"
 - "What would it need to look like?"
 
-Watch your tone, though. "Compared to what?" can be a friendly question or the start of a fight, depending on your eyebrows.
+Your tone matters as much as the words. "Compared to what?" sounds curious when you say it gently and defensive when you say it quickly.
 
 ### Step 3: Answer the real worry, briefly
 
 Give one reason and something they can check. That could be a number, a short trial, or a customer they can call.
 
-If you give five reasons, they'll pick the weakest one and talk about that. I think we've all been in that conversation.
+One strong reason is easier to discuss than five. With a long list, the conversation can move to the weakest point and away from the concern you're trying to settle.
 
 ### Step 4: Check that it's settled
 
 Ask "Does that help, or is there something else?"
 
-People skip this because they're afraid of the answer. But if there is something else, you want to hear it now, while you're both on the phone. Otherwise you'll find out next week, in an email that starts with "Unfortunately".
+It's easy to skip this step out of worry about the answer. If there is another concern, though, it's better to hear it while you're still talking. You can respond right away, and the customer doesn't have to raise it later by email.
 
 ## The 8 most common sales objections, and what to say
 
-You don't have to learn these by heart. Read them out loud once or twice and change the words until they sound like you.
+Treat these replies as a starting point. Read them aloud a few times and change the wording until it sounds like you.
 
 ### 1. "It's too expensive"
 
 > "I understand. Is it more than you'd planned, or more than you think it's worth?"
 
-If he hasn't got the budget, you could talk about paying monthly, or starting with one store.
+If the budget is the problem, you could discuss monthly payments or a start in one store.
 
-If he's not sure it's worth it, do the math with him. Let's say someone spends two hours every night on the floors, at $20 an hour. That's $40 a night, and about $1,200 a month. If the robot costs $700 a month, that's a different conversation.
+If the manager isn't sure about the value, work through the math together. Say someone spends two hours every night on the floors, at $20 an hour. That's $40 a night, and about $1,200 a month. If the robot costs $700 a month, the manager can compare the two directly.
 
-Let him give you the numbers, by the way. People believe their own.
+Ask them to supply the numbers. People are more likely to trust a result based on their own figures, and those will be more accurate than your estimate.
 
 ### 2. "We already have someone for that"
 
 > "Good to hear. Are you happy with them? If you could change one thing, what would it be?"
 
-Don't say anything bad about the other company. Marcus chose them, so you'd be telling him he made a mistake.
+Avoid criticizing the current supplier, because it can sound like criticism of the person who chose them.
 
-If he's really happy, be nice about it and ask if you can check in again in the spring. Things change, and you'll be the one who didn't make it weird.
+If they're satisfied, accept it and ask whether you can check in again in the spring. Their needs may change, and a respectful conversation now makes the next one easier.
 
 ### 3. "Now's not a good time"
 
 > "That's fair. Is it just this month, or is it more of a next year thing?"
 
-Sometimes it's completely true. Nobody wants to talk about robots during inventory week.
+This is often true. A store in the middle of an inventory count has little time for a new project.
 
-So agree on a day, and keep it: "I'll call you on the 9th, once inventory's done." If no day ever works for him, that's probably a polite no.
+Agree on a specific day and keep to it: "Let's talk on the 9th, once inventory's done." If no date ever works, they may be saying no politely, and you can move on.
 
 ### 4. "Can you send me some information?"
 
-> "Sure! We've got about forty pages, and I don't want to do that to you. What would you like to know first?"
+> "Of course. We have about forty pages, so I'd like to send only the part that's useful to you. What would you like to know first?"
 
-If he tells you, great, you're having a real conversation. If he says "oh, anything", send one page and don't sit by the phone.
+A specific answer gives you a topic to discuss straight away. If they say anything will do, send one page and follow up once. Their interest may be low for now, so focus your time on other buyers.
 
-### 5. "I need to talk to my boss"
+### 5. "My boss has to approve this"
 
 > "Of course. What do you think they'll ask? I could write you half a page, or join the call if that's easier."
 
-Marcus is about to do your job for you, and he's had no training. Help him out.
+Your contact will have to explain your product without your experience, so give them what they need to do it well.
 
-I'd write down the price, what it replaces, and the answer to the first question his boss will ask. If you just wait and hope, he might say "it's a robot, it's kind of cool", and that'll be the whole presentation.
+Write down the price, what it replaces, and the answer to the first question their boss is likely to ask. Without that, the decision may depend on how much your contact remembers from your conversation.
 
 ### 6. "We tried something like that, and it didn't work"
 
-> "Oh no. What happened?"
+> "I'm sorry to hear that. What happened?"
 
-Then let him talk. He's about to tell you exactly what you need to prove.
+Let them explain in full, because they're telling you what you'd need to prove.
 
-Maybe the last one kept driving into the banana display. Wonderful. (Well, not for the bananas.) Now you know to show him your robot going around a banana display, and you can skip everything else.
+Perhaps the last machine kept running into product displays. In that case, a demonstration of your robot moving around a display will help more than a full tour of its features.
 
-### 7. "I've never heard of you"
+### 7. "We've never heard of you"
 
-> "That makes sense, there are only nine of us. What would you need to see to feel okay about trying it?"
+> "That makes sense, there are only nine of us. What would you need to see to feel comfortable trying it?"
 
-There's no need to pretend you're bigger than you are. You could offer a trial, a short contract, or a chat with someone who already uses it.
+Be open about the size of your company. Then lower the risk with a trial, a short contract, or a conversation with a current customer.
 
-If you're so new that you don't have that someone yet, make the first step really small. One store for one week doesn't take much trust.
+If you don't have a customer who can speak for you yet, make the first step small. One store for one week is an easier decision than a yearly contract.
 
 ### 8. "We don't need it"
 
 > "You might be right. How do you do the floors now?"
 
-If the answer sounds fine, and Marcus sounds happy, thank him and go. Really. Not every store needs a robot.
+If their answer shows that the current method works well, thank them for their time and end the conversation there. The product isn't right for every store.
 
-He might know another manager whose floors are a mess, and people like recommending the person who didn't argue with them.
+They may know another manager who does need it, and people are more willing to recommend someone who respected their answer.
 
 ## Is it an objection, a condition, or a brush-off?
 
-They can sound the same, but you'd deal with them differently:
+These can sound alike, but each calls for a different response:
 
 ```graphic
 kind: table
 # Three things that sound alike
 Type | What it sounds like | What to do
-Objection | "I'm not sure it'll work in our store" | Ask what's behind it, then answer
+Objection | "This might not work in our store" | Ask what's behind it, then answer
 Condition | "Our cleaning contract runs until October" | Plan around it and agree on a date
-Brush-off | "I'm walking into a meeting" | Offer a better time, then let them go
+Brush-off | "We're about to start a meeting" | Offer a better time, then let them go
 ```
 
-A condition is a fact, and you can't charm your way past a fact. If the contract ends in October, the most helpful thing you can say is "Should we talk in August, so you've got time to compare?"
+A condition is a fact that persuasion won't change. If the contract ends in October, a helpful reply is "Should we talk in August, so you've got time to compare?"
 
-With a brush-off, keep it light. "Sorry, bad timing! Is four o'clock better?" gives them a chance to say yes, and it lets you both off the hook if they don't.
+A brush-off means the person wants to end the call. Keep your reply short and polite: "Sorry to catch you at a bad time. Is four o'clock better?" If they agree, you have an appointment. If they don't, you can leave on good terms.
 
 ## How can you prevent objections?
 
-If you hear the same worry on every second call, bring it up before they do:
+When you hear the same concern on every second call, raise it before the customer does:
 
-> "Most store managers ask me what happens if a kid sits on it. It stops. Then usually another kid wants a turn."
+> "Most store managers ask me what happens if a child steps in front of it. It stops and waits until the way is clear."
 
-They relax, because you've clearly done this before. And you get to answer when nobody's feeling defensive yet.
+Bringing it up yourself shows that you know their work and have a clear answer. It also makes the discussion calmer, because the customer hasn't had to challenge you.
 
-Put the answer on your website as well. Plenty of people have the same question and will never ask you. They'll just close the tab.
+Put the answer on your website too. Some visitors will have the same question and leave without asking it.
 
 ## How to get better at handling objections
 
-The first time you hear a new objection, you'll probably say something silly. Everyone does. You'll think of the perfect answer that evening, in the shower.
+It's normal to give a weak answer the first time you hear a new objection, and to think of a better one later. Write the better one down. After a couple of months, you'll have your own list, and it will be more useful than any general one because it comes from your customers.
 
-Write that one down! Keep a page with what people said and what you wish you'd said. After a couple of months, you'll have your own version of the list above, and it'll be better than mine because it's about your customers.
+Next, practice with a colleague for ten minutes. Ask them to play the store manager and raise the objections you find hardest. Saying your answers aloud helps you stay calm when a real customer brings them up.
 
-Then find a coworker and practice for ten minutes. Let them be the grumpy store manager. They'll enjoy it a bit too much, but the next time someone says "too expensive", your voice won't go up at the end.
+Counting helps as well. Say price came up in 18 of the last 30 deals you lost. That's 60%, which suggests a cause beyond how you answer. You might be talking to stores that are too small, or your entry plan might cost too much for them.
 
-It's also worth counting. Let's say price came up in 18 of the last 30 deals you lost. That's 60%, so maybe your answers are fine and something else is off. You could be talking to stores that are too small, or your cheapest plan might not be cheap enough.
-
-The tricky part is that nobody remembers in March what someone said in January. We make a CRM called [Omniscient](/product/ask-ai/), and on the Pro plan it saves what people said on your calls, with their own words next to each fact. So you can ask why people said no this quarter, and get a [brief](/product/meetings/) before the next meeting that reminds you about the bananas.
+To count reliably, you need a record of what people said. [Omniscient](/product/ask-ai/), an agentic CRM for B2B teams, keeps one on its Pro plan. It saves facts from your calls with the customer's own words next to each one. You can ask why people said no this quarter, and get a [brief](/product/meetings/) before the next meeting that covers the concerns they raised last time. If you handle only a few deals a month, a shared page with dates and quotes will give you the same insight.
 
 ![Facts from past conversations in Omniscient, with the customer's own words](/assets/blog/product/facts-with-quotes.webp "What they still want to know, in their own words")
 
 ## Common mistakes when handling objections
 
-- **Saying "Yes, but..."** People only hear the "but". Try "That makes sense" and then ask your question.
-- **Winning the argument.** You can be completely right, and they'll buy from someone who was nicer about it.
-- **Offering a discount right away.** If Marcus is worried about the robot breaking down, ten percent off gives him a cheaper robot to worry about.
-- **Never giving up.** If you've answered it twice and they still say no, it's a no. Leave while everybody still likes each other.
+- **Starting with "Yes, but..."** It sounds as if you're dismissing the concern. Try "That makes sense", then ask your question.
+- **Trying to win the argument.** You may be right on the facts and still lose the customer's goodwill. Aim to understand their view first.
+- **Offering a discount right away.** If the manager is worried about breakdowns, ten percent off doesn't solve that. Find out what the concern is before you change the price.
+- **Continuing after a clear no.** If you've answered the concern twice and the answer is still no, accept it. A polite ending keeps the door open for later.
 
 ## Final thoughts
 
-You don't need a perfect comeback for every objection. You need to stay curious for a few seconds longer than feels comfortable. Listen, ask what's behind it, answer that, and check.
+You don't need a perfect reply to every objection. You need a steady routine: listen, ask what's behind the concern, answer that, and check that it's settled.
 
-So think of the objection you dread the most. Write one question you could ask back, put it on a sticky note, and stick it next to your phone. And if you've got a small child at home, you can practice tonight, around bedtime.
+Choose the objection you find most difficult and write down one question you could ask in response. Keep it where you can see it during calls. After a few conversations it'll feel natural, and you may even begin to welcome that objection, because you'll know how to help.
 
 ```faq
 Q: What is objection handling in sales?
@@ -203,7 +193,7 @@ Q: How do you respond to "it's too expensive"?
 A: Ask if it's more than they'd planned or more than they think it's worth. If it's the budget, talk about payment or a smaller start. If it's the value, do the math together.
 Q: What are the steps of objection handling?
 A: Listen until they've finished, ask a short question to find the real worry, answer it with something they can check, and ask if that helps.
-Q: Should I offer a discount when someone objects to the price?
+Q: Should you offer a discount when someone objects to the price?
 A: Find out what the worry is first, since it might not be the price. If you do go lower, change something in return, such as a longer contract or a smaller package.
 ```
 

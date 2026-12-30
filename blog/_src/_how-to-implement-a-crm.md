@@ -5,154 +5,156 @@ target_keyword: "crm implementation"
 meta_description: "CRM implementation means setting up a CRM, moving your data in and getting people to use it. Follow a four-week plan for small teams, with a full checklist."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "A four-week plan to get a small team onto a new CRM, what to move and what to leave behind, and a checklist to tick off."
 ---
 
 # How to Implement a CRM: Steps and Checklist
 
-You've picked a CRM. There was a small cheer. Now somebody has to move eleven years of customers into it, and everyone's looking at you.
+Once you've chosen a CRM, the next challenge is getting clean data into it and helping your team make the switch. A small team can do both in about four weeks.
 
-Here's what usually happens. Someone exports everything, 14,000 rows, imports it on a Friday evening, and sends an email that says "We're live!" On Monday people open it, find three versions of their best customer, close it, and go back to the spreadsheet.
+This guide gives you a week-by-week plan, a way to decide which records to move, and a checklist you can share with colleagues. The most common mistake is importing everything on day one. People then find duplicates and old entries, lose confidence and return to the spreadsheet. Moving less data, and testing it first, avoids that.
 
-It doesn't have to be like that. It takes about four weeks for a small team, and the trick is to bring in less than you think.
+**CRM implementation is the process of setting up a new CRM, moving your data into it, connecting it to your other tools and getting your team to use it.** The last part usually takes the most care, because it asks people to change how they work.
 
-**CRM implementation is setting up a new CRM, moving your data into it, connecting it to your other tools and getting your team to use it.** The last part is the hard one. The first three are chores.
-
-## The four-week plan
+## The four-week CRM implementation plan
 
 ```graphic
 kind: rows
-# Small team, one CRM, four weeks
-Week 1 | [= Decide] | What it's for, who's in charge, which stages
-Week 2 | [= Clean and move] | Customers you'd really call, and nothing else
-Week 3 | [= Try it] | Two people use it for everything
-Week 4 | [= Everyone] | All in, old spreadsheet locked
+# A four-week plan for a small team
+Week 1 | [= Decide] | The goal, the person in charge and the deal stages
+Week 2 | [= Clean and move] | Only the customers and deals you still work with
+Week 3 | [= Test] | Two people use the CRM for all their work
+Week 4 | [= Launch] | Everyone switches, and the old spreadsheet is locked
 ```
 
-If you've got 200 people and five departments, you'll need months and probably some help. The order stays the same.
+A company with 200 people and five departments will need months, and probably outside help. The order of the steps stays the same.
 
-Let's follow a company with eight people that services dental equipment.
+The examples below follow a company with eight people that services dental equipment. It has 14,000 rows of customer data in a spreadsheet, collected over eleven years.
 
-## Week 1: Decide
+## Week 1: Decide how you'll use the CRM
 
 ### Choose one person in charge
 
-It should be someone who sells or looks after customers, and gets an afternoon a week for it. If it's "all of us", it's no one.
+Pick someone who sells or looks after customers, and give them one afternoon a week for the project. A shared responsibility tends to slip when everyone is busy, so a single name helps.
 
-### Write down why you're doing it
+### Write down the goal
 
-One sentence. "So anybody can answer any customer without asking around." You'll need it in week three, when somebody asks why on earth you're doing this.
+One sentence is enough, such as "Anyone on the team can answer any customer without asking around." It helps you decide which features matter now. It also gives people a clear reason for the change when they're asked to learn something new.
 
-### Agree on the stages
+### Agree on the deal stages
 
-How does a deal move from hello to signed? For the dental people: *Called, Visit booked, Quote sent, Signed, Lost*. Five. For each one, agree on what has to have *happened* to be there. "Quote sent" means the quote's in their inbox. It doesn't mean you're planning to write it.
+List the steps a deal goes through from first contact to signed contract. The dental equipment company uses five: *Called, Visit booked, Quote sent, Signed, Lost*.
 
-### Keep the fields few
+For each stage, define what must have happened before a deal can move there. "Quote sent" should mean that the customer has the quote, for example. Clear rules keep your forecast consistent, because everyone uses the stages in the same way.
 
-Start with what came in the box, and add three of your own at most. For them: "Number of chairs", "Service contract until", "Brand". You can always add more. Taking them away once there's data in them is a family argument.
+### Limit the number of fields
 
-## Week 2: Clean and move
+Start with the fields that come with the CRM and add three of your own at most. This company adds "Number of chairs", "Service contract until" and "Brand". Adding a field later is simple, while removing one that already holds data is much harder.
 
-### Leave most of it behind
+## Week 2: Clean and move your data
 
-This is the part people find painful. You've got 14,000 rows. How many of those would you call this year?
+### Decide which records to bring
 
-| What they had | Rows | Moved? |
+Sort your data into groups and ask which people you're likely to contact this year. Here's how the 14,000 rows divide up:
+
+| Group | Rows | What to do |
 |---|---|---|
-| Customers with a contract | 310 | Yes |
-| Open deals | 45 | Yes |
-| Customers from the past three years | 640 | Yes |
-| People who asked for a price once, long ago | 5,200 | Kept in a file |
-| No name, no email, or both | 3,900 | Deleted |
-| Duplicates | 3,905 | Merged or deleted |
+| Customers with a contract | 310 | Move |
+| Open deals | 45 | Move |
+| Customers from the past three years | 640 | Move |
+| Old price requests | 5,200 | Keep in a file |
+| No name, no email, or both | 3,900 | Delete |
+| Duplicates | 3,905 | Merge or delete |
 | **Total** | **14,000** | **995 moved** |
 
-995 out of 14,000 is about 7%. The other 93% sits in a file called "old", and after a year you'll notice nobody's opened it.
-
-### Clean before you pour
-
-It's much easier to fix things in a spreadsheet than afterwards. Merge duplicates. Make "Dr.", "Dr" and "Doctor" one thing. One company per row, one person per row.
-
-### Do a small test import
-
-20 rows first. Look at them in the CRM. Are the phone numbers in the phone field? Did the accents survive? Then do the rest. An import of 995 rows with the columns swapped is a long evening.
+The company moves 995 rows, or about 7% of the total. Leaving the other 93% out of the CRM may feel uncomfortable, but nothing useful is lost, because the old price requests stay in a file you can search.
 
 ### Make a backup
 
-Save the original file somewhere nobody will touch it. Before, not after.
+Save an untouched copy of the original file before you change anything. If a column gets mixed up later, you can check it against the source.
 
-### Connect the other things
+### Clean the file before you import it
 
-Email and calendar first, since that's where the history comes from. Then calls and meetings. Anything else can wait until May.
+Corrections are quicker in a spreadsheet than in a CRM. Merge the duplicates and choose one way to write common entries, so "Dr.", "Dr" and "Doctor" become the same thing. Aim for one company per row in the company file, and one person per row in the contact file.
 
-## Week 3: Try it with two people
+### Run a small test import
 
-One who's looking forward to it, and one who isn't. They do everything in the new CRM for a week, and nothing in the old place.
+Import 20 rows first and look at them in the CRM. Check that phone numbers are in the phone field and that accented letters display correctly. Once those look right, import the rest. Fixing 20 rows takes minutes, and fixing 995 could take an evening.
 
-Then ask them:
+### Connect your other tools
+
+Begin with email and calendar, since they hold most of your customer history. Add calls and meetings next. Other tools can wait until the team is comfortable.
+
+## Week 3: Test with two people
+
+Ask one colleague who's keen on the new CRM and one who has doubts. For a week, they do all their work in the CRM and nothing in the old spreadsheet. Then ask them:
 
 - What did you look for and not find?
 - What did you have to type twice?
-- What did you do somewhere else after all?
+- What did you end up doing somewhere else?
 
-Fix those. The second person's list is worth more than the first one's. If the grump says "it's all right, I suppose," you're ready.
+Fix these problems before anyone else joins. Pay special attention to the more doubtful colleague, because their concerns are likely to be shared by others on the team.
 
-## Week 4: Everyone
+## Week 4: Move everyone over
 
-### Show them in 30 minutes
+### Run a 30-minute training session
 
-Three things only, with a real customer: how to find somebody, how to see what happened, how to move a deal. No tour of the settings.
+Use a real customer and cover three tasks: finding a person, seeing what has happened with them and moving a deal. People remember more when a session sticks to what they'll do every day. Settings and advanced features can come later.
 
 ### Lock the old spreadsheet
 
-Make it read-only, on a date you announced beforehand. This is the most important sentence in the article. As long as there are two places, people will use the old one, and the new one will be wrong, which proves to them that the old one was better.
+Announce a date in advance and make the spreadsheet read-only on that day. This step matters more than almost any other. While both versions are open, some updates will go into the old one, and the new CRM will look incomplete.
 
-### Use it in the Monday meeting
+### Use the CRM in your weekly meeting
 
-Put it on the screen. "Let's look at the quotes." If a deal isn't in there, you don't talk about it. By the second Monday they'll all be in there.
+Open the pipeline on screen and go through the deals from there. When the CRM is the shared source for the conversation, people have a clear reason to keep it up to date.
 
-### Be around
+### Offer help for the first two weeks
 
-For the first two weeks, whoever's in charge sits nearby and answers questions in person. Most of them take ten seconds and nobody would've written an email about them.
+Let the person in charge set aside time to answer questions in person or by chat. Most will be quick to solve, and people often won't write a formal request about something small.
 
 ## CRM implementation checklist
 
 ```steps
-1. Before: One person in charge, one sentence why, five stages with a rule for each, three extra fields at most.
-2. Data: Backup made, duplicates merged, old rows left behind, 20 rows tested, the rest imported.
-3. Connections: Email, calendar and calls connected, privacy settings checked with the team.
-4. Trial: Two people for one week, their three biggest annoyances fixed.
-5. Launch: 30-minute session, spreadsheet locked on the date you said, Monday meeting run from the CRM.
-6. After: Look at it again after 30 days and after 90. Remove fields nobody fills in.
+1. Before you start: One person in charge, a one-sentence goal, five stages with a rule for each, and three extra fields at most.
+2. Data: Backup made, duplicates merged, old rows left out, 20 rows tested and the rest imported.
+3. Connections: Email, calendar and calls connected, and privacy settings checked with the team.
+4. Trial: Two people used it for one week, and their three biggest problems are fixed.
+5. Launch: A 30-minute session held, the spreadsheet locked on the agreed date, and the weekly meeting run from the CRM.
+6. Follow-up: Review after 30 days and after 90, and remove fields nobody fills in.
 ```
 
 ## How to tell whether it's working
 
 After a month, check three things:
 
-1. **Do all open deals have a next step?** If 36 of 45 do, that's 80%, and a good start.
-2. **Can someone answer a customer they've never met?** Try it. Pick one and time it.
-3. **Has the spreadsheet come back?** Look on people's desktops. It'll be called "my list".
-
-If there *is* a "my list", don't be cross. Ask what it does that the CRM doesn't. That's your next improvement.
+1. **Do open deals have a next step?** If 36 of 45 do, that's 80%, which is a good start.
+2. **Can someone answer a customer they've never met?** Pick a customer and see how long it takes a colleague to find the history.
+3. **Is anyone keeping a separate list?** If so, ask what it does that the CRM doesn't. The answer often points to your next improvement.
 
 ## Why CRM implementations fail
 
-- **It only helps the boss.** People fill it in for reports they never see. It has to give *them* something, like not having to write notes.
-- **Too much at once.** Every feature, every field, day one.
-- **Too much typing.** The more it asks for, the less it gets.
-- **Nobody's in charge after launch.** Three months later it's full of weeds.
+- **The team doesn't benefit.** If the CRM only produces reports for managers, people have little reason to update it. Set up something that saves them time, such as automatic notes.
+- **Too much changes at once.** Turning on every feature and field on day one makes the CRM hard to learn. Add them in stages.
+- **There's too much typing.** Long forms lead to blank or rushed entries. Keep only the fields you'll use.
+- **Nobody is responsible after launch.** Data slowly goes out of date, so keep one owner in place after the four weeks.
 
-The third one depends on which CRM you've got. With an AI CRM such as [Omniscient](/product/email-sync/), you connect the inboxes and calendars, and the history builds itself from emails, calls and meetings. That shortens weeks two and three a lot. You can [import](/integrations/) companies, people, deals and notes from HubSpot, Salesforce, Attio, Pipedrive or a CSV file, and it merges duplicates. You'll still want to leave the 5,200 behind.
+## How your choice of CRM affects the work
 
-![Importing a CSV file into Omniscient, with columns matched to fields](/assets/blog/product/import-csv.webp "Week two: match the columns, test with 20 rows, then bring in the rest")
+The amount of setup depends partly on the CRM. Some need customer history entered or imported by hand. Others build it from your inbox and calendar.
+
+[Omniscient](/product/email-sync/) is an agentic CRM in the second group. You connect Gmail or Outlook and your calendar, and past emails and meetings are saved on the right people and companies. You can also [import](/integrations/) companies, people, deals and notes from HubSpot, Salesforce, Attio, Pipedrive or a CSV file, and it merges duplicates. This can make weeks two and three shorter.
+
+![Importing a CSV file into Omniscient, with columns matched to fields](/assets/blog/product/import-csv.webp "A CSV import in Omniscient, with each column matched to a field")
+
+It suits B2B teams that want to find leads, send outreach and manage deals in one place. It's a newer product with a shorter track record, and it doesn't include a phone dialer or bulk marketing email, so check those needs first. You'll still need to choose which records to move, whichever CRM you use.
 
 ## Conclusion
 
-Implementing a CRM is mostly deciding what to leave out, and then closing the old door. Keep the customers you'd call, five stages, three fields, one date.
+A successful CRM implementation starts small: the customers you still work with, five clear stages, a few extra fields and one date for the switch. Testing with two people first gives you time to fix problems before they affect everyone.
 
-Open your spreadsheet now and sort it by last contact. Draw a line where you stop recognizing names. Everything above the line comes with you.
+A good first step today is to sort your spreadsheet by last contact and mark the customers you'd still call. That list is most of what you need to move. We wish you and your team a smooth launch.
 
 ```faq
 Q: What is CRM implementation?
@@ -163,10 +165,10 @@ Q: What are the steps of CRM implementation?
 A: Decide on goals, stages and a person in charge, clean and import the data, connect email and calendar, try it with two people, then switch everyone over and lock the old spreadsheet.
 Q: Why do CRM implementations fail?
 A: Common reasons are too many fields, importing messy data, no one in charge, keeping the old system open, and a CRM that creates more work than it saves for the people using it.
-Q: What data should I move into a new CRM?
+Q: What data should you move into a new CRM?
 A: Current customers, open deals and people you've dealt with in the past few years. Keep the rest in a backup file in case you need it.
 ```
 
 ```cta
-Connect your inbox and let the history fill itself in.
+Connect your inbox and start with your customer history already in place. Try Omniscient free.
 ```

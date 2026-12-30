@@ -177,12 +177,6 @@
       "evidence": "sums from the pricing pages"
     },
     {
-      "id": "example",
-      "claim": "Theo, Marisol, March 14 and the 14th, 2 groups, six hotel managers, four or twenty calls a week, eighteen months, five years of history",
-      "status": "example",
-      "evidence": "a sample team that sells language classes to hotels"
-    },
-    {
       "id": "features-attio",
       "claim": "Feature list: Automatic records: contacts and companies get created from your email and calendar; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; Automatic enrichment: company and contact details filled in, on every plan; Workflows: automations that run on monthly credits, on every plan; MCP: connect Claude or ChatGPT to your workspace, on every plan; Call intelligence: recording and notes for your calls, from Pro; Sequences: automated outreach, from Pro",
       "status": "supported",
@@ -229,6 +223,18 @@
       "claim": "Feature list: folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Email, calendar, and WhatsApp sync: on every plan; Unlimited contacts: on every plan; Pipeline views: a board of your contacts, on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; API, Zapier, and Make: from Premium; Email sequences: automated follow-ups, from Premium; Deals and custom objects: from Premium",
       "status": "supported",
       "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "example",
+      "claim": "March 14 and the 14th, a regional manager who approves, six hotel managers, four or twenty calls a week",
+      "status": "example",
+      "evidence": "a sample team that sells language classes to hotels"
+    },
+    {
+      "id": "pros-cons",
+      "claim": "Affinity's Gmail and Outlook add-ins and notetaker start on Scale at $2,300 a user a year, and onboarding is included; Zoho CRM Standard allows 10 custom fields per module; Clarify's recording uses no credits, AI pauses until the next billing cycle, and paid plans can turn on extra credits; folk Standard shows the last 30 interactions; Salesforce has scoring, call insights and agents on higher plans",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md and docs/blog-features.md (each vendor's own pages, December 26, 2026)"
     }
   ]
 }

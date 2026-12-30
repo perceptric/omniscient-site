@@ -94,7 +94,7 @@
     },
     {
       "id": "example",
-      "claim": "Dr. Osei who sends 3 a month, twenty referrers, three visits a week, forty doctors",
+      "claim": "Dr. Osei with three referrals in May, twenty referrers, three visits a week, forty doctors",
       "status": "example",
       "evidence": "a sample clinic and our own suggestion"
     },
@@ -166,7 +166,7 @@
     },
     {
       "id": "example-2",
-      "claim": "Three referrals in May; two people from a hospital and nine from a running shop; four people to hire; a call at 8:30; a five-minute visit",
+      "claim": "Two people from a hospital and nine from a running shop",
       "status": "example",
       "evidence": "worded as examples"
     },

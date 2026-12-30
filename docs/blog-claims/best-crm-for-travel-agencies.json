@@ -34,7 +34,7 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts a month; Multichannel $79 or $95 with 1,000 and LinkedIn sending from your own account; Pro $139 or $167 with 1,500; Enterprise custom price. Extra contacts $0.04 each, $0.03 on Pro. LinkedIn on Email $25 a month per account. 14-day trial of Pro with 300 verified contacts, no card. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Email, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. No free seats. Five seats: 5 x 39 = $195, 5 x 79 = $395, 5 x 139 = $695. No phone dialer, no Free plan",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
     },
@@ -52,13 +52,13 @@
     },
     {
       "id": "three",
-      "claim": "$39 + 2 x $20 = $79; 3 x $15 = $45; 3 x $25 = $75; 3 x $20 = $60; 3 x $39 = $117",
+      "claim": "$39 + 2 x $20 = $79; 3 x $15 = $45; 3 x $25 = $75; 3 x $20 = $60; 3 x $39 = $117; 3 x $14 = $42 (Zoho CRM Standard, billed yearly)",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "The Hendersons, a fourteen-day safari, sixty people on a retreat, and the welcome-home calendar",
+      "claim": "Sixty people on a retreat, a couple hundred clients, five things to note and the five-step follow-up plan",
       "status": "example",
       "evidence": "an agency of three used as the example, and our own suggestion"
     },
@@ -106,7 +106,7 @@
     },
     {
       "id": "examples-2",
-      "claim": "Greg turns 60; 14 spreadsheet tabs; 6 AM at the airport; software companies with 50 to 200 employees; 60 people on a retreat; a 40-question form; a brochure with 48 pages; married 30 years, a 30th anniversary; 2019 in Crete",
+      "claim": "Software companies with 50 to 200 employees; 60 people on a retreat; a beach week booked in two emails; married 30 years, a 30th anniversary; first week of May",
       "status": "example",
       "evidence": "sample situations"
     },

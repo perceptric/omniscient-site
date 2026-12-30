@@ -11,27 +11,21 @@ summary: "What an ideal customer profile is, a filled-in example you can copy, a
 
 # What Is an Ideal Customer Profile (ICP)? How to Build One
 
-"So, who's your product for?"
+When thousands of companies could buy from you, choosing who to contact first is hard. An ideal customer profile narrows the choice. You study the customers you already do well with, write down what they have in common, and look for more companies like them.
 
-"Honestly? Anyone with a warehouse."
-
-If you've ever given an answer like that, I get it. You don't want to rule anybody out. But then it's Monday morning, you're ready to find some customers, and there are thousands of warehouses. Which one do you call first?
-
-An ideal customer profile helps you answer that. You look at the customers you love working with, write down what they've got in common, and go find more companies like them.
-
-In this post, I'll explain what an ICP is, show you one that's filled in, and take you through building your own in five steps. You'll need your customer list and about two hours. Snacks help.
+This guide explains what an ICP is and shows you a completed example. It then takes you through building your own in five steps, including what to do if you don't have any customers yet. Set aside about two hours and have your customer list ready.
 
 ## What is an ideal customer profile?
 
 **An ideal customer profile (ICP) is a short description of the type of company that gets the most out of what you sell, and is worth the most to you in return.**
 
-Part of it is stuff you can look up, like the industry, the size, and the location. The other part is what's going on at the company that makes them need you now.
+Part of it is information you can look up, like the industry, the size, and the location. The other part describes what's going on at the company that makes them need you now.
 
-A good one fits on half a page. It should also rule out most companies, which feels wrong the first time you do it. But if your profile says yes to nearly everyone, you're back to "anyone with a warehouse".
+A good profile fits on half a page and rules out most companies. That can feel uncomfortable at first, since every company you exclude looks like a lost sale. But a profile that accepts nearly everyone can't tell you who to call first.
 
 ## What does an ideal customer profile look like?
 
-Let's say you make software that plans delivery routes. You've just hired a salesperson, and you want to hand them something useful on their first day. It could look like this:
+Say you make software that plans delivery routes, and you've just hired a salesperson who needs to know which companies to contact. Your profile could look like this:
 
 ```graphic
 kind: table
@@ -45,13 +39,13 @@ What just happened | Opened a second depot, or hired a transport manager | Someb
 Not for us | Couriers, furniture delivery | Different every day, so routes can't be reused
 ```
 
-The first few rows are what you'd find in most ICPs. They tell you who could buy from you someday.
+The first few rows appear in most ICPs. They tell you who could buy from you at some point.
 
-The last two are my favorites. "What just happened" is often called a trigger, and it tells you who might buy this month. And "not for us" gives your new hire permission to skip a company without feeling bad about it. That can save them days.
+The last two rows are often left out, and they make the profile much more useful. "What just happened" is usually called a trigger, and it points to companies that may buy soon. "Not for us" tells your new salesperson which companies to skip, which can save them days of work.
 
 ## What's the difference between an ICP, a buyer persona, and a target market?
 
-These get mixed up constantly. It helps to think of them as zooming in on a map:
+All three describe who you sell to, at different levels of detail. The target market is the widest and the buyer persona is the narrowest:
 
 | | What it describes | For our route planner |
 |---|---|---|
@@ -59,15 +53,15 @@ These get mixed up constantly. It helps to think of them as zooming in on a map:
 | Ideal customer profile | The companies you do best with | Food wholesalers with 10 to 50 vans |
 | Buyer persona | A person at one of those companies | The transport manager who plans the routes at 5 AM |
 
-You use the ICP to decide which companies go on your list. Then you use the persona to decide who to write to and what to say. And if that person starts work at 5 AM, maybe don't suggest a call at four in the afternoon.
+Use the ICP to decide which companies go on your list. Then use the persona to decide who to write to, what to say, and when. Someone who starts work at 5 AM, for example, is easier to reach in the morning than late in the afternoon.
 
 ## How to build an ideal customer profile in 5 steps
 
-If you've got fewer than ten customers, you can skip to [the section on starting from zero](#what-if-you-don-t-have-any-customers-yet). Everyone else, grab your list.
+These steps work best if you have at least ten customers. If you have fewer, go to [the section on starting from zero](#what-if-you-don-t-have-any-customers-yet).
 
 ### Step 1: Find your ten best customers
 
-Your best customer isn't always your biggest one. To find out who really is, give each customer a score from 1 to 3 on four things:
+Your best customers aren't always your biggest ones. To see who they are, give each customer a score from 1 to 3 on four things:
 
 ```graphic
 kind: cards
@@ -75,119 +69,115 @@ kind: cards
 chart | Money | What they pay you in a year
 check | Ease | How smoothly the sale went
 person | Staying | How long they've been with you, or whether they bought more
-chat | Joy | Whether they get results, and whether your team likes hearing from them
+chat | Results | Whether your product works for them, and how good the working relationship is
 ```
 
-I know "joy" sounds a bit soft for a spreadsheet. But you know exactly which customer makes everyone go silent when their name pops up on the phone. That should count for something.
+The last score takes some judgment, so ask the colleagues who speak to each customer most often. They'll know who's getting results and who is struggling.
 
-Here's how a few customers could score for our route planner:
+Here's how a few customers could score for the route planner:
 
-| Customer | Money | Ease | Staying | Joy | Total |
+| Customer | Money | Ease | Staying | Results | Total |
 |---|---|---|---|---|---|
 | Drinks wholesaler, 22 vans | 2 | 3 | 3 | 3 | 11 |
 | Fish market, 14 vans | 1 | 3 | 3 | 3 | 10 |
 | National courier, 300 vans | 3 | 1 | 1 | 1 | 6 |
 | Furniture store, 8 vans | 1 | 2 | 1 | 1 | 5 |
 
-Take a look at that courier. They pay the most by far, and they only get a 6. Say it took nine months to sign them, they ask for something special every week, and now they're thinking about leaving.
+The courier pays the most and still scores only 6. Say it took nine months to sign them, they ask for custom work every week, and now they're thinking about leaving.
 
-If you'd sorted your list by revenue, they'd be at the top. And you'd be spending next year looking for more customers just like them. Yikes.
+Sorted by revenue alone, the courier would be at the top of your list, and you might spend the next year looking for more customers like them. Scoring all four things gives you a better guide.
 
 ### Step 2: Look for what they have in common
 
-Put your ten best next to each other. Start with the easy things, like industry, size, location, and the tools they were using before you.
+Put your ten best customers side by side. Start with what's easy to compare, such as industry, size, location, and the tools they used before you.
 
-Then ask some questions that won't be in a database:
+Then look at how each sale began, which you won't find in a database:
 
 - Did someone introduce them to you?
 - Had they just hired a new person to run things?
 - Were they still doing it all on paper?
 - Did they come to you, or did you go to them?
 
-You're looking for something that's true for seven or eight of them. It might surprise you. You could think your thing is "food companies" and then realize that what they share is a transport manager in their first three months.
+You're looking for something that's true for seven or eight of them. It may differ from what you expected. For instance, you might think of your customers as "food companies" and then find that what they share is a transport manager in their first three months.
 
 ### Step 3: Ask three of them why they bought
 
-You can guess at this, but it's a lot more fun to ask. Call three of your best customers and ask them two questions:
+Your own records only show part of the story, so call three of your best customers and ask them two questions:
 
 1. What was going on when you started looking for something like this?
 2. What nearly stopped you from buying?
 
-The first answer gives you your trigger. It might be something like "we'd opened the second depot, and I was planning routes until midnight".
+The first answer gives you your trigger. You might hear something like "we'd opened the second depot, and planning the routes took until midnight".
 
-The second one tells you what your next customer is going to worry about. If two of the three say "I thought the drivers would hate it", you know what to talk about on your next call.
+The second answer tells you what future buyers may worry about. If two of the three say "we worried the drivers wouldn't use it", you know which concern to address early in your next call.
 
-If you're not sure how to ask for the call, try this:
+If you're not sure how to ask, you can adapt this message:
 
 > Hi Priyanka, I'm trying to understand why people choose us, and you're one of the customers I'd love to have more of. Could I ask you two questions this week? It'll take ten minutes, and I won't try to sell you anything.
 
-People tend to like being told they're a favorite. Just don't send it to all of them.
+It tells her why she was chosen, how long it will take, and that there's no sales pitch, which makes it easier to say yes.
 
 ### Step 4: Look at the ones that didn't work out
 
-This is the uncomfortable part, so get another snack.
+This step can be uncomfortable, but it will give you some of your most useful answers. Take five customers who left and the five deals you worked hardest on and lost, then look for what they have in common. Those traits belong in your "not for us" row.
 
-Take five customers who left and the five deals you worked hardest on and lost. What do they have in common? Whatever it is, it goes in your "not for us" row.
-
-You may find something awkward here. Maybe the industry you've got in big letters on your homepage is the same one that keeps leaving. That's not a fun afternoon, but it's a lot better to find out now than after another year of chasing them.
+You may find that an industry you feature on your homepage is also the one that leaves most often. It's better to learn that now, while you can still change where you spend your time.
 
 ### Step 5: Write it down and test it
 
-Copy the table from earlier and fill in your own answers. Then test it right away. Take 20 companies you're talking to now, and mark each one as a fit, a maybe, or a no.
+Copy the table from earlier and fill in your own answers. Then test it on 20 companies you're talking to now, and mark each one as a fit, a maybe, or a no.
 
-- **If all 20 fit,** your profile is too loose. Add something that rules a few out.
-- **If only one or two fit,** it might be too strict. Or you've been talking to the wrong companies, which is also good to know.
-- **If you've got a healthy mix,** you're done. Go and call the fits.
+- **If all 20 fit,** your profile is too loose. Add a detail that rules some of them out.
+- **If only one or two fit,** it may be too strict. It could also mean you've been talking to the wrong companies, so check both before you change it.
+- **If you have a healthy mix,** the profile is ready to use. Start by contacting the companies marked as a fit.
 
 ## What if you don't have any customers yet?
 
-Then your ICP is a guess, and that's completely fine. Everyone's first one is.
+In that case, your ICP is an informed guess, and that's a perfectly good starting point.
 
-Start with the problem you solve. Who has it often? Who has it badly enough to pay for a fix? Pick one small group that matches, and talk to 15 of them. You'll notice pretty quickly who leans in and who's checking their email.
+Begin with the problem you solve. Ask yourself who has it often, and who has it badly enough to pay for a fix. Pick one small group that matches and talk to 15 of them. Notice who asks detailed questions and wants to continue the conversation, because that interest shows you where the need is strongest.
 
-I know it's scary to pick a small group when you don't have any customers. It feels like you're closing doors. But if you talk to 15 food wholesalers, you'll know a lot about food wholesalers. If you talk to 15 different types of companies, you'll have 15 stories that don't add up to much.
+Choosing a small group can feel risky when you have no customers. The benefit is that you learn faster. After 15 conversations with food wholesalers, you'll know how they plan, what they pay for, and what worries them. Conversations with 15 different types of companies are much harder to compare.
 
-Put a date on your guess, like six weeks from now, and update the table then. I'd be surprised if you didn't change at least two rows.
+Set a date to review your guess, perhaps six weeks from now, and update the table with what you've learned. Expect to change a few rows.
 
 ## How to use your ideal customer profile
 
-An ICP that lives on slide 14 of a deck won't do much for you. Here's where it helps:
+A profile is only useful if your team refers to it in daily work. Here are four places where it helps:
 
-- **Building your list.** Each company on it should match, and you should be able to say why.
-- **Sorting new leads.** When someone fills in your form, compare them with the profile before you give them an hour of your day.
-- **Deciding what to write.** If your next blog post would be useful to a transport manager with 20 vans, it's a good topic.
-- **Saying no.** If the furniture store gets in touch, send them a nice email and point them to a tool that fits them better. They'll remember it.
+- **Building your list.** Each company on it should match the profile, and you should be able to say why.
+- **Sorting new leads.** When someone fills in your form, compare them with the profile before you book an hour with them.
+- **Deciding what to write.** If a blog post would be useful to a transport manager with 20 vans, it's a good topic.
+- **Declining politely.** If a furniture store gets in touch, send a kind reply and suggest a tool that suits them better. They may recommend you to someone who does fit.
 
-For the list part, you can search by hand or use a tool. We make [Omniscient](/product/find-leads/), a CRM that also finds leads, and you can type your profile in as a normal sentence. For our route planner, that'd be "transport managers at food and drink wholesalers in big cities".
+You can build the list by hand or with a lead finding tool. In [Omniscient](/product/find-leads/), a CRM with lead finding built in, you type your profile as a normal sentence. For the route planner, that could be "transport managers at food and drink wholesalers in big cities".
 
 You'll get a list of people to choose from, like this one for a logistics search:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, listed by name, title and company](/assets/blog/product/otto-find-leads.webp "A profile, written as a sentence, turned into a list")
 
-It can also look for companies similar to one of your best customers. That's handy when you know who you want more of, and you can't quite explain why.
+It can also look for companies similar to one of your best customers. That helps when you know who you'd like more of but find it hard to describe them.
 
 ## How often should you update your ICP?
 
-I'd put 30 minutes in your calendar every six months. Take your ten newest customers, score them the same way, and see if they still match what you wrote.
+Set aside 30 minutes every six months. Take your ten newest customers, score them the same way, and check whether they still match what you wrote.
 
-Do it sooner if something big changes, like a new product or new prices. A company that was too small for you last year might be perfect now.
+Review it sooner after a big change, such as a new product or new prices. A company that was too small for you last year might be a good fit now.
 
-And watch for the ones that don't fit and keep showing up anyway. One furniture store is a coincidence. If you get three in a month, call them and find out what's going on. That could be your next profile.
+Keep an eye on companies that don't match the profile but keep getting in touch. A single furniture store may be chance. If three contact you in a month, call them and find out what they need, because they could become a second profile.
 
 ## Common ICP mistakes
 
-These are easy to make, so don't worry if one of them sounds familiar:
+- **Describing the customer you wish you had.** It's tempting to write down a large, well-known company. If nobody like that has bought from you, base the profile on the customers who have.
+- **Being too vague.** "Growing companies that care about quality" describes almost everyone. Replace it with details you can check, such as the number of vans or a recent hire.
+- **Adding too many rows.** If a detail wouldn't change who you call, leave it out. A shorter profile is easier for your team to remember.
+- **Keeping it to yourself.** Show it to the people who answer support emails. They know which customers are happy, and they can point out what you've missed.
 
-- **Describing the customer you wish you had.** It's tempting to write down a huge famous company. If nobody like that has ever bought from you, it's a wish list.
-- **Being too vague.** "Growing companies that care about quality" describes everybody. Nobody calls themselves a shrinking company that doesn't care.
-- **Adding too many rows.** If a detail wouldn't change who you call, take it out.
-- **Keeping it to yourself.** Show it to whoever answers support emails. They know which customers are happy, and they'll tell you if you got it wrong.
+## Conclusion
 
-## Final thoughts
+You already know most of what goes into an ideal customer profile. It's spread across your inbox, your CRM, and your colleagues' experience. Writing it down on half a page lets your whole team use it.
 
-You already know most of what goes into an ideal customer profile. It's spread out over your inbox, your memory, and that one customer everyone likes. Building an ICP just means getting it onto half a page so your whole team can use it.
-
-If two hours sounds like a lot today, do the scoring table for five customers. It takes about as long as a coffee, and I bet at least one score will surprise you.
+If two hours is too much today, score five customers with the table from step 1. You'll have a clearer picture of who you'd like more of, and you can build the rest of the profile from there. We hope it leads you to many more customers you enjoy working with.
 
 ```faq
 Q: What does ICP stand for in sales?
@@ -197,7 +187,7 @@ A: An ICP describes a company, and a buyer persona describes a person who works 
 Q: What should an ideal customer profile include?
 A: The industry, company size, location, the tools they use now, what tends to happen right before they buy, and who isn't a good fit. If something wouldn't change who you call, you can leave it out.
 Q: Can a company have more than one ICP?
-A: Yes, if you have two groups that buy for different reasons. Give each one its own table. If you're a small team, I'd get one working well before you add a second.
+A: Yes, if you have two groups that buy for different reasons. Give each one its own table. If your team is small, get one working well before you add a second.
 Q: How often should you update your ICP?
 A: Every six months is a good habit. You'll also want to look at it when you launch something new or change your prices.
 ```

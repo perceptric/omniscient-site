@@ -1,6 +1,6 @@
 [{"file":"plan.svg","svgTitle":"An eight-week plan for leaving HubSpot","desc":"Weeks one and two: list what touches HubSpot and turn off auto-renewal. Weeks three and four: export and clean. Week five: connect inboxes and import. Weeks five to seven: run both CRMs. Week seven: swap forms and links. Week eight: final checks before September 1.","type":"steps","label":"Renewal on September 1","title":"Eight weeks, counted back","cols":3,"prefix":"Step","items":[
 {"icon":"list","name":"Weeks 1 and 2","text":"List what touches HubSpot. Turn off auto-renewal"},
-{"icon":"download","name":"Weeks 3 and 4","text":"Export, clean, throw out what's dead"},
+{"icon":"download","name":"Weeks 3 and 4","text":"Export, clean, leave old contacts behind"},
 {"icon":"upload","name":"Week 5","text":"Connect inboxes, import, check the totals"},
 {"icon":"refresh","name":"Weeks 5 to 7","text":"Run both. New things go in the new CRM"},
 {"icon":"globe","name":"Week 7","text":"Swap forms, meeting links and the newsletter"},

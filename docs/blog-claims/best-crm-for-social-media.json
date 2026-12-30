@@ -88,13 +88,13 @@
     },
     {
       "id": "three",
-      "claim": "3 x $25 = $75; 3 x $20 = $60; 3 x $39 = $117; 3 x $24 = $72; HighLevel and respond.io are one price",
+      "claim": "3 x $25 = $75; 3 x $150 = $450 for six months on Kommo Base; 3 x $20 = $60; 3 x $39 = $117; 3 x $24 = $72; 3 x $48 = $144; 3 x $14 = $42; HighLevel and respond.io are one price",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "A 12-second video with 90,000 views, 14 comments and nine DMs; signs at $300, $350 and $400, six feet or 20 feet wide; a bar owner with five bars",
+      "claim": "A sign workshop of three with 14 comments and nine DMs in a day; signs from $350; a 20-foot hotel sign; a bar owner with five locations; ten creators",
       "status": "example",
       "evidence": "a sample neon sign workshop of three"
     },

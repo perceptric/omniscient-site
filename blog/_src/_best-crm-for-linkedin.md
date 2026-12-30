@@ -11,25 +11,17 @@ summary: "The 11 best CRMs for LinkedIn, how each one saves people, what it cost
 
 # 11 Best CRMs for LinkedIn in 2027
 
-Somewhere in your LinkedIn inbox, there's a person who wrote "sounds interesting, let's talk in January".
+LinkedIn is a good place to meet buyers, but its inbox isn't built for keeping track of them. When someone writes "sounds interesting, let's talk in January", you need a reliable way to find that person again and follow up on time.
 
-It's almost January. And you can't remember their name.
+A LinkedIn CRM does that job. It saves the person, their company and what you discussed, then reminds you when it's time to reply.
 
-So you start scrolling. You go past two recruiters, a guy selling a webinar, and someone wishing you a happy work anniversary. Ten minutes later you still haven't found them, and now you're reading a post about somebody's morning routine.
-
-LinkedIn is great for meeting people. It's pretty bad at helping you remember them. That's what a LinkedIn CRM is for. It saves the person, their company, and what you talked about, and it reminds you to write back when you said you would.
-
-In this post, I'll go over the 11 best CRMs for LinkedIn, how each one works with it, and what you'll pay. I'll also cover LinkedIn's own rules, because the wrong tool can get your account restricted.
-
-One more thing before we start. We make Omniscient, and it's on this list. I'll be upfront about when something else suits you better.
+This guide compares the 11 best CRMs for LinkedIn by how they save people, what they cost and who they suit. It starts with LinkedIn's own rules, because some tools can put your account at risk.
 
 ## Is it safe to connect a CRM to LinkedIn?
 
-This is the part most lists leave out, so let's do it first.
+LinkedIn's help page says it [doesn't permit unauthorized software](https://www.linkedin.com/help/linkedin/answer/a1341387) that copies data from its site or automates what you do there. It names bots, browser extensions and AI agents.
 
-LinkedIn's help page says it [doesn't permit unauthorized software](https://www.linkedin.com/help/linkedin/answer/a1341387) that copies data from its site or automates what you do there. It mentions bots, browser extensions, and AI agents by name.
-
-Now, almost every tool on this list has a browser extension. Ours does too. So you can't really sort them into "safe" and "unsafe". It's more of a scale:
+Almost every tool on this list has a browser extension, Omniscient included. That makes a simple split into "safe" and "unsafe" misleading. It's more helpful to think in levels of risk:
 
 ```graphic
 kind: rows
@@ -40,21 +32,19 @@ It syncs by itself | [~ More risk] | A tool copies your connections or messages 
 It acts for you | [- Highest risk] | A tool sends requests and messages while you're doing something else
 ```
 
-I'd read that LinkedIn page yourself, and then pick the row you're comfortable with.
+Read LinkedIn's page yourself, then choose the level you're comfortable with.
 
-And if a tool asks for your LinkedIn password or a "session cookie" (a little file that keeps you logged in), be careful. LinkedIn lists that as a warning sign.
+Be careful with any tool that asks for your LinkedIn password or a "session cookie", the small file that keeps you logged in. LinkedIn lists that as a warning sign.
 
 ## What to look for in a LinkedIn CRM
 
-Pretty much every CRM says it "works with LinkedIn". Here's what I'd check:
+Most CRMs say they work with LinkedIn, so check exactly what that covers:
 
-- **Saving people:** Can you save someone while you're on their profile, or do you have to type everything in?
-- **Work emails:** A LinkedIn profile usually doesn't show one. Some tools will find it for you.
-- **Your history:** If your coworker already talked to this person, you want to know before you write "Great to connect!"
-- **Messages:** Most CRMs don't save your LinkedIn chats. If you need that, your list gets a lot shorter.
-- **What happens next:** Saving a name is the easy part. You also need a reminder, a follow-up, and somewhere to track the deal.
-
-Okay, let's get to the tools.
+- **Saving people:** Can you save someone from their profile, or do you have to type the details yourself?
+- **Work emails:** LinkedIn profiles usually don't show one. Some tools will look it up for you.
+- **Your history:** If a coworker already knows this person, you'll want to see that before you introduce yourself.
+- **Messages:** Most CRMs don't save LinkedIn chats. If you need them, only a few tools here will do.
+- **What happens next:** After you save someone, you'll need a reminder, a follow-up and a place to track the deal.
 
 ## 11 best CRMs for LinkedIn in 2027
 
@@ -75,29 +65,26 @@ Nimble | nimble.com | Hover and save | Not listed | [$29.90/user/month](https://
 Capsule | capsulecrm.com | Pulls details | Not listed | [$0 for 2 users](https://capsulecrm.com/pricing/)
 ```
 
-"Not listed" means I didn't see it on the company's page. If it's a must for you, ask them before you sign up.
+"Not listed" means the company's page doesn't mention it. If that feature is essential for you, ask before you sign up.
 
 ### 1. Omniscient
 
 - **Best for:** Teams that find customers on LinkedIn and close them by email or on a call
 - **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** You see your whole history with someone right next to their profile
 
-With [Omniscient](/), you open someone's profile, click the [Chrome extension](/product/chrome-extension/), and save them. It looks up their work email for you. And if your team already knows them, their record opens beside the page instead.
+[Omniscient](/) is an agentic CRM that covers the whole sale, from the first lead to the closed deal. On LinkedIn, you open a profile, click the [Chrome extension](/product/chrome-extension/) and save the person. It looks up their work email as it does.
 
-That second part has probably saved a few people from embarrassment. It's not a good look to introduce yourself to someone your business partner had lunch with in March.
+If your team already knows them, their record opens beside the page instead. You'll see past emails and meetings before you write, so nobody introduces themselves to an existing contact.
 
-You can save people from a search as well, on LinkedIn or Sales Navigator, up to 10 per click:
+You can also save people from a search on LinkedIn or Sales Navigator, up to 10 per click:
 
 ![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Save up to 10 people from a search in one click")
 
-After that, you've got two ways to write to them. You can keep the LinkedIn messages for yourself, so Omniscient lines them up and you send each one by hand. Or, on Multichannel, it can send connection requests and messages from your LinkedIn account, mixed in with your emails.
+There are two ways to message them. Omniscient can line up the LinkedIn messages for you to send by hand. On Multichannel, it can also send connection requests and messages from your LinkedIn account, combined with your emails. That second option belongs in the "It acts for you" row above, so review LinkedIn's rules before you turn it on.
 
-That second option is in the "It acts for you" row from earlier. So have a look at LinkedIn's rules and choose what you're okay with.
+Everyone you save is kept in one list with their company, job title and last contact:
 
-Everyone you save ends up in one list, with their company, job title, and the last time you talked:
-
-![A list of people in Omniscient with their companies, job titles and last contact](/assets/blog/product/people-list.webp "Everyone you want to remember, in one list")
+![A list of people in Omniscient with their companies, job titles and last contact](/assets/blog/product/people-list.webp "Saved people, with their company and the last time you spoke")
 
 Here are Omniscient's main features:
 
@@ -119,20 +106,20 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- Finds the work email when you save someone
-- Shows what your team already knows about a person
-- You choose who sends the LinkedIn messages, you or Omniscient
-- Leads, outreach, and your pipeline are all in one seat
+- **Work emails included:** You can move a conversation to email without a separate lookup tool.
+- **Shared team history:** The extension shows what your coworkers already know about a person.
+- **A choice about sending:** You decide whether LinkedIn messages go out by hand or automatically.
+- **The full sale in one seat:** Leads, outreach and a pipeline board are on every plan.
 
-Here are some cons:
+**Cons**
 
-- It doesn't copy your whole LinkedIn inbox. You get replies, and that's on Multichannel
-- LinkedIn sending costs $25 a month per account on the Email plan
-- The extension isn't in the Chrome Web Store yet, so adding it takes a few extra clicks
+- **Partial LinkedIn inbox:** It brings in replies, on Multichannel, and doesn't copy your whole message history.
+- **LinkedIn sending costs extra on Email:** It's $25 a month per account.
+- **Manual extension install:** It isn't in the Chrome Web Store yet, so adding it takes a few extra steps.
 
-Overall, it's the one I'd get if LinkedIn is where your customers come from. Two people pay [$78 a month](/pricing/) on Email or $158 on Multichannel. If you just want to stay in touch with your network, Dex is cheaper and made for exactly that.
+Omniscient fits best if LinkedIn is a main source of new customers. Two people pay [$78 a month](/pricing/) on Email or $158 on Multichannel. If you mostly want to stay in touch with people you know, Dex is cheaper and designed for that.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-linkedin&start=crm
@@ -142,13 +129,12 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - **Best for:** People who work from lists of contacts, like agencies and partnership teams
 - **Pricing:** Standard is $24 per user a month billed yearly, Premium is $48
-- **What I like:** Your message templates come with you to LinkedIn
 
-folk has an extension called folkX. You click it on a profile, and it saves the person's name, role, company, and profile link.
+folk is a shared contact book with light CRM features. Its folkX extension saves a person's name, role, company and profile link when you click it on their profile.
 
-You can also open your message templates while you're on LinkedIn. So if you're inviting 30 podcast guests, you don't have to keep a Google Doc open in the other tab.
+Your message templates are available on LinkedIn too. If you're inviting 30 podcast guests, for example, you can start each message from a template without switching tabs.
 
-It feels a lot like a nice address book that you share with your team. Deals are there too, but only on the bigger plan.
+Contact lists are its focus. Deals are available, but only on the higher plan.
 
 Here are folk's main features:
 
@@ -161,31 +147,30 @@ Here are folk's main features:
 - **Email sequences:** automated follow-ups, from Premium
 - **Deals and custom objects:** from Premium
 
-Here are some things I like about folk:
+**Pros**
 
-- Saves a profile in one click
-- Templates you can use right on LinkedIn
-- Unlimited contacts on every plan
+- **One-click saving:** A profile becomes a contact with the key details filled in.
+- **Templates on LinkedIn:** Repeated outreach goes faster while each message can still be edited.
+- **Unlimited contacts:** Every plan lets you save as many people as you like.
 
-Here are some cons:
+**Cons**
 
-- Deals and email sequences need Premium, at $48
-- Standard only shows your last 30 interactions
-- There's no free plan, just a 14-day trial
+- **Deals and sequences need Premium:** That doubles the price to $48 a user.
+- **Limited history on Standard:** You only see the last 30 interactions with a contact.
+- **No free plan:** The trial lasts 14 days.
 
-Overall, it's a great pick if your work is mostly about people and you don't need a serious sales pipeline. If you do, budget for Premium.
+folk is a great pick if your work centers on relationships and you don't need a detailed sales pipeline. Two people on Premium pay $96 a month. For a sales team that forecasts revenue, Copper or HubSpot will offer more.
 
 ### 3. Clarify
 
 - **Best for:** Teams that want their LinkedIn chats inside the CRM
-- **Pricing:** Free, or Starter at $40 a month for the whole team, which you need for LinkedIn
-- **What I like:** LinkedIn messages and emails sit on the same person
+- **Pricing:** Free, or Starter at $40 a month for the whole team, billed yearly. LinkedIn needs Starter
 
-This one does the most with LinkedIn. You connect your account, and your conversations show up next to your emails with that person. No more checking two inboxes to remember what you said.
+Clarify has the most complete LinkedIn connection on this list. You link your account, and your conversations appear next to your emails with the same person.
 
-Its AI can draft a message or a connection request too, and you approve it before it goes. You can also build a follow-up plan that mixes emails and LinkedIn steps, and it stops when the person replies.
+Its AI can draft a message or connection request for you to approve. You can also build a follow-up plan that mixes emails with LinkedIn steps, and the plan stops when the person replies.
 
-The flip side is that it needs the most access to your account. So this is one where I'd really read LinkedIn's rules first.
+In return, it needs the most access to your account. Read LinkedIn's rules closely before you connect it.
 
 Here are Clarify's main features:
 
@@ -199,29 +184,28 @@ Here are Clarify's main features:
 - **Enrichment:** fills in contact details without using credits
 - **Email campaigns:** one at a time on Free
 
-Here are some things I like about Clarify:
+**Pros**
 
-- Your LinkedIn conversations are saved in the CRM
-- One price for the whole team
-- Follow-ups stop when someone answers
+- **Messages are saved:** LinkedIn chats and emails appear together on one record.
+- **A flat team price:** Two people or twenty cost the same $40 on Starter.
+- **Follow-ups that stop:** Once someone answers, no more automatic messages go out.
 
-Here are some cons:
+**Cons**
 
-- The free plan doesn't include LinkedIn
-- Workflow automation starts on Growth, from $1,000 a month
-- You're giving it a lot of access to your account
+- **No LinkedIn on Free:** You can test the CRM at no cost, but not this feature.
+- **Broad account access:** Syncing messages carries more risk under LinkedIn's rules than saving one profile at a time.
+- **Workflow automation is expensive:** It starts on Growth, from $1,000 a month.
 
-Overall, if having your messages in the CRM is the main thing you're after, start here. And with five people, $40 for everyone is hard to complain about.
+Start with Clarify if having your LinkedIn messages in the CRM is your top priority. At $40 a month for everyone, it's also one of the cheapest team options here. If you'd rather give a tool less access, choose an extension that works one click at a time.
 
 ### 4. Salesflare
 
-- **Best for:** Small sales teams that can't stand data entry
+- **Best for:** Small sales teams that want less data entry
 - **Pricing:** Growth is $29 per user a month billed yearly, Pro is $49
-- **What I like:** It fills in contact details from email signatures
 
-Salesflare gives you a sidebar that works on LinkedIn, Gmail, and Outlook. You see the same customer in all three places.
+Salesflare is a CRM for small teams that fills in a lot of the record itself. Its sidebar works on LinkedIn, Gmail and Outlook, so you see the same customer in all three.
 
-Say you save a head of IT from LinkedIn on Monday. On Wednesday she emails you, and her phone number is in her signature. Salesflare picks it up and adds it to her record. You didn't type a thing.
+It also reads email signatures. If you save a head of IT from LinkedIn and she emails you later, the phone number in her signature is added to her record.
 
 Here are Salesflare's main features:
 
@@ -234,30 +218,28 @@ Here are Salesflare's main features:
 - **Multi-step email workflows:** automatic follow-ups, from Pro
 - **Lead credits:** 5 on Growth and 100 on Pro, for finding new people
 
-Here are some things I like about Salesflare:
+**Pros**
 
-- The same sidebar in LinkedIn and your inbox
-- Contact details fill in from emails and signatures
-- You get 30 days to try it
+- **One sidebar for LinkedIn and email:** You can check a customer's record without changing tabs.
+- **Contact details fill in:** Phone numbers and titles come from emails, signatures and social profiles.
+- **A 30-day trial:** That's enough time to run real follow-ups through it.
 
-Here are some cons:
+**Cons**
 
-- Multi-step follow-ups need Pro, at $49
-- Growth only comes with 5 credits for finding new people
+- **Multi-step follow-ups need Pro:** Growth sends campaigns, but longer automatic sequences cost $49 a user.
+- **Few lead credits:** With 5 on Growth, it won't replace a tool for finding new people.
+- **LinkedIn messages aren't mentioned:** Its page doesn't say they're saved, so ask if that matters.
 
-Overall, it's a solid choice for a small team that's always between LinkedIn and email. You'll want to bring your own leads, though.
+Salesflare is a solid choice for a small team that moves between LinkedIn and email all day. Two people on Growth pay $58 a month. You'll need to bring your own leads or budget for extra credits.
 
 ### 5. Copper
 
 - **Best for:** Teams that use Google Workspace all day
 - **Pricing:** Basic is $23 per seat a month billed yearly, Professional is $59
-- **What I like:** You can update a deal without leaving the profile
 
-Copper's extension first checks if the person is already in your CRM, so you don't end up with three copies of the same Dave.
+Copper is a CRM built around Gmail and Google Calendar. On LinkedIn, its extension first checks whether the person is already in your CRM, which prevents duplicate contacts.
 
-From there you can add a note, set a task, or move their deal to the next stage while you're still on LinkedIn. Then you go back to Gmail, and Copper is there too.
-
-It doesn't save your LinkedIn messages. Its page says that's planned.
+You can then add a note, set a task or move a deal to the next stage from the same page. LinkedIn messages aren't saved, though Copper's page says that's planned.
 
 Here are Copper's main features:
 
@@ -272,31 +254,30 @@ Here are Copper's main features:
 - **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
 - **Email series:** automated follow-ups, on Business
 
-Here are some things I like about Copper:
+**Pros**
 
-- Looks for duplicates before it adds someone
-- Notes, tasks, and deal stages, right from LinkedIn
-- It works inside Gmail and Google Calendar
+- **Duplicate check:** It looks for an existing record before adding a new one.
+- **Useful actions on LinkedIn:** Notes, tasks and deal stages can all be updated there.
+- **Works inside Google:** Your team can use the CRM from Gmail and Calendar.
 
-Here are some cons:
+**Cons**
 
-- No LinkedIn messages in the CRM for now
-- You can't mark deals as won or lost on Basic
-- Basic stops at 2,500 contacts
+- **No LinkedIn messages for now:** The feature is planned, with no confirmed date on the page.
+- **Basic doesn't track results:** You can't mark deals as won or lost until Professional.
+- **Contact limit on Basic:** It stops at 2,500.
 
-Overall, if your company lives in Google, this will feel familiar from day one. I'd look at Professional if you plan to track real deals in it.
+Copper will feel familiar to a company that runs on Google Workspace. If you plan to track deals in it, budget for Professional, which costs two people $118 a month. Teams on Outlook should choose Salesflare or Nimble.
 
 ### 6. Dex
 
 - **Best for:** One person who wants to keep up with their network
 - **Pricing:** Premium is $12 a month billed yearly, Professional is $20
-- **What I like:** New job titles sync on their own
 
-Dex isn't a sales CRM, and I think that's why it's so nice. There's no pipeline and nobody asking for your forecast.
+Dex is a personal CRM. There's no sales pipeline or forecast, because it's designed to help you stay in touch with people.
 
-It syncs your LinkedIn connections, keeps their job titles up to date, and reminds you to say hi. If you have 2,000 connections and you've talked to nine of them this year, this is your tool. (No judgment. That's most of us.)
+It syncs your LinkedIn connections, updates their job titles and reminds you to reach out. That's useful if you have around 2,000 connections and only speak to a handful of them each year.
 
-Just keep in mind that it syncs in the background. That puts it in the third row of the graphic from earlier.
+Because it syncs in the background, it belongs in the third row of the risk scale above.
 
 Here are Dex's main features:
 
@@ -309,29 +290,28 @@ Here are Dex's main features:
 - **Shared network:** see who on your team knows whom, on Team
 - **Apps everywhere:** mobile, web, desktop, and a browser extension
 
-Here are some things I like about Dex:
+**Pros**
 
-- Reminds you to stay in touch
-- Job titles stay up to date by themselves
-- Pulls in people from Gmail, your calendar, and WhatsApp
+- **Reminders to reconnect:** You set how often, and Dex tells you who's due.
+- **Current job titles:** Changes on LinkedIn sync by themselves, which gives you a good reason to write.
+- **Many sources:** It also brings in people from Gmail, your calendar and WhatsApp.
 
-Here are some cons:
+**Cons**
 
-- It isn't made for tracking deals
-- Premium covers up to 2,500 connections, and Professional covers 9,000
-- You need a card for the 7-day trial
+- **No deal tracking:** You'd need another tool for a sales pipeline.
+- **Connection limits:** Premium covers 2,500, and Professional covers 9,000.
+- **Short trial:** You get 7 days, and a card is required.
 
-Overall, it's my favorite for consultants, investors, and anyone whose next job or client comes from people they already know.
+Dex is an excellent choice for consultants, investors and anyone whose next client is likely to come from people they already know. At $12 a month, it's one of the least expensive tools here. A sales team should choose a CRM with deals instead.
 
 ### 7. HubSpot
 
 - **Best for:** Larger teams that already pay for Sales Navigator
 - **Pricing:** The LinkedIn connection needs Professional, from $100 per seat a month plus $1,500 for onboarding
-- **What I like:** It uses LinkedIn's official connection
 
-If your legal team has opinions about browser extensions, they'll like this one. HubSpot connects to Sales Navigator, which is LinkedIn's paid tool for salespeople. You then see LinkedIn details right on your contacts.
+HubSpot is a full platform for sales, marketing and support. It connects to Sales Navigator, LinkedIn's paid tool for salespeople, through an official integration. LinkedIn details then appear on your contacts.
 
-There are two catches. You need the Advanced Plus plan of Sales Navigator, as well as a Professional or Enterprise seat in HubSpot. And it only shows you the details. It won't import people into your CRM.
+There are two requirements. You need the Advanced Plus plan of Sales Navigator, and a Professional or Enterprise seat in HubSpot. The connection shows LinkedIn information but doesn't import people into your CRM.
 
 Here are HubSpot's main features:
 
@@ -346,28 +326,28 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- An official LinkedIn connection
-- LinkedIn details next to the rest of the customer's history
-- Sales, marketing, and support can share it
+- **Official connection:** It's the lowest-risk option here, which matters if your legal team reviews new tools.
+- **LinkedIn beside the full history:** You see the profile next to emails, calls and notes.
+- **One system for several teams:** Sales, marketing and support can share the same records.
 
-Here are some cons:
+**Cons**
 
-- You pay for two expensive products to get it
-- You can't save new people from LinkedIn with this connection
+- **Two paid products:** You need higher plans of both HubSpot and Sales Navigator.
+- **No importing:** New people have to be added another way.
+- **Onboarding fee:** Professional adds $1,500 at the start.
 
-Overall, it makes sense if you already have both. I wouldn't buy both just for this. HubSpot does have a free plan for two users, but you won't get the Sales Navigator part with it.
+HubSpot makes sense if you already own both products or need an approved connection. Two Professional seats cost from $200 a month before onboarding and Sales Navigator. HubSpot's free plan covers two users, but it doesn't include this integration.
 
 ### 8. Close
 
-- **Best for:** Salespeople who'd rather call than chat
+- **Best for:** Salespeople who find people on LinkedIn and then call them
 - **Pricing:** Essentials is $35 per user a month billed yearly, and calls cost extra
-- **What I like:** You can go from a profile to a phone call really fast
 
-Some people use LinkedIn to have a conversation. Others use it to find out who to call. Close is for the second group.
+Close is a CRM with a phone built in. Its extension saves someone from their LinkedIn profile as a lead, and you can then call, text or email them from the CRM.
 
-You save someone as a lead from their profile, and then you call, text, or email them from the CRM. If you add a LinkedIn step to your follow-ups, it gets logged in the same history as your calls.
+You can add LinkedIn steps to your follow-ups as well. They're logged in the same history as your calls and emails, so you can see every contact with that lead in order.
 
 Here are Close's main features:
 
@@ -380,28 +360,27 @@ Here are Close's main features:
 - **MCP:** use Close from ChatGPT or Claude, on every plan
 - **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
 
-Here are some things I like about Close:
+**Pros**
 
-- A phone built into the CRM
-- Saves leads from LinkedIn in a click
-- LinkedIn steps, calls, and emails in one history
+- **From profile to phone call:** A lead saved on LinkedIn is ready to dial without another tool.
+- **One history:** LinkedIn steps, calls and emails appear together.
+- **Free migration:** Close moves standard data from several other CRMs.
 
-Here are some cons:
+**Cons**
 
-- Calls and texts are billed on top of your plan
-- Workflows and the Power Dialer need Growth, at $99
+- **Usage charges:** Calls and texts are billed on top of your plan.
+- **Automation needs Growth:** Workflows and the Power Dialer start at $99 a user.
 
-Overall, if your team makes 50 calls a day, get this one. If you do most of your selling in the LinkedIn chat box, you'd be paying for a phone you don't use.
+Choose Close if your team makes dozens of calls a day and uses LinkedIn to find the right people. Two seats on Essentials cost $70 a month plus calls. If most of your selling happens in LinkedIn messages, Clarify is a better match.
 
 ### 9. Nutshell
 
-- **Best for:** Teams that get leads from a few places, and LinkedIn is one of them
+- **Best for:** Teams that get leads from several places, including LinkedIn
 - **Pricing:** Starts at $13 per user a month, billed yearly
-- **What I like:** Real people help you set it up for free
 
-Nutshell's extension saves a profile in one click and helps keep the contact details fresh.
+Nutshell is a full sales CRM at a low starting price. Its LinkedIn extension saves a profile in one click and helps keep the contact details current.
 
-The rest is a friendly, complete CRM. You get web forms and a chat for your website on every plan, so the person who found you on Google ends up in the same list as the one you met on LinkedIn.
+Web forms and chat for your website are included on every plan. Someone who found you through a search ends up in the same list as someone you met on LinkedIn.
 
 Here are Nutshell's main features:
 
@@ -414,28 +393,28 @@ Here are Nutshell's main features:
 - **Email marketing:** an add-on, at $25 a month for 1,000 contacts
 - **Free help:** live support, onboarding, and moving your data over
 
-Here are some things I like about Nutshell:
+**Pros**
 
-- One-click saving from LinkedIn
-- Contact details stay up to date
-- Free onboarding and live support
+- **One-click saving:** Adding a LinkedIn contact doesn't interrupt what you're doing.
+- **Website leads included:** Forms, chat and landing pages come with the $13 plan.
+- **Free onboarding and live support:** This is a real help if it's your first CRM.
 
-Here are some cons:
+**Cons**
 
-- The $13 plan only holds 100 open leads
-- Sales automation needs Pro, at $42
+- **100 open leads on Foundation:** Saving five people a day would fill it in a month.
+- **Automation starts on Pro:** That's $42 a user.
+- **LinkedIn messages aren't mentioned:** Ask Nutshell if you need them saved.
 
-Overall, it's a good all-rounder for a small team that has never used a CRM before. Watch that 100-lead limit if you save a lot of people.
+Nutshell is a good all-round option for a small team using a CRM for the first time. Two people pay $26 a month on Foundation, or $50 on Growth, which is the safer choice if you add a lot of leads.
 
 ### 10. Nimble
 
-- **Best for:** People who find customers all over the web
+- **Best for:** People who find customers on many websites
 - **Pricing:** One plan, at $29.90 per user a month billed yearly
-- **What I like:** It works on other websites too
 
-Nimble has an extension called Prospector. You use it on someone's LinkedIn profile, and it builds a contact for you.
+Nimble is a contact manager that works with both Google Workspace and Microsoft 365. Its Prospector extension builds a contact from a LinkedIn profile.
 
-It does the same on other websites. That's handy when the person you need is on their company's team page but hasn't opened LinkedIn since 2019.
+It does the same on other websites. This helps when the person you need is listed on their company's team page but rarely uses LinkedIn.
 
 Here are Nimble's main features:
 
@@ -448,28 +427,27 @@ Here are Nimble's main features:
 - **Group messages:** up to 1,000 personalized emails per user a month, with open and click tracking
 - **MCP:** use Nimble from Claude and ChatGPT
 
-Here are some things I like about Nimble:
+**Pros**
 
-- Builds contacts from LinkedIn and other sites
-- Reminds you to stay in touch
-- There's just one plan, so nothing is hidden on a bigger one
+- **Works beyond LinkedIn:** You can build contacts from company sites and social pages.
+- **Reminders to stay in touch:** You choose the schedule for each contact.
+- **One plan:** Sequences, pipelines and AI tools don't depend on an upgrade.
 
-Here are some cons:
+**Cons**
 
-- There's no cheaper plan to start on
-- Email marketing and web forms cost extra
+- **No cheaper entry point:** Everyone starts at $29.90.
+- **Some extras cost more:** Email marketing and web forms are paid add-ons.
 
-Overall, it's a good fit if you meet people in lots of places and you want them all in one address book.
+Nimble suits people who meet contacts in many places and want them in one address book. Two users pay $59.80 a month. If LinkedIn is your only source, Salesflare does a similar job for about the same price.
 
 ### 11. Capsule
 
 - **Best for:** One or two people who want to start for free
 - **Pricing:** Free for two users, then from $18 per user a month
-- **What I like:** It's simple, and the free plan doesn't run out
 
-Capsule pulls contact details from LinkedIn into a small, easy CRM. That's about all it does with LinkedIn, and for some people that's plenty.
+Capsule is a small, easy CRM that pulls contact details from LinkedIn into your contacts. Its LinkedIn features stop there, which is enough for many people who are just getting organized.
 
-If you've never used a CRM, this is a nice way to find out if you'll stick with it. You haven't paid for anything, so there's nothing to regret.
+The free plan has no time limit. If you've never used a CRM before, it's a low-pressure way to find out whether the habit works for you.
 
 Here are Capsule's main features:
 
@@ -483,38 +461,35 @@ Here are Capsule's main features:
 - **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
 - **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
 
-Here are some things I like about Capsule:
+**Pros**
 
-- Free for two people
-- Easy to learn
-- Project boards for the work after the sale
+- **Free for two people:** You can use it for as long as you stay within the limits.
+- **Simple to learn:** There are few settings to work through before you start.
+- **Handles work after the sale:** Project boards keep delivery next to the customer.
 
-Here are some cons:
+**Cons**
 
-- The free plan stops at 250 contacts
-- Email sync needs Growth, at $36
+- **Small contact limit:** Free stops at 250.
+- **Email sync needs Growth:** That's $36 a user.
+- **Basic LinkedIn support:** It brings in contact details and little else.
 
-Overall, it's the best place to start if your budget is zero. You'll outgrow it if you save a few people every day, since 250 contacts goes by quickly.
+Capsule is the best starting point if you don't have a budget. If you save several people every day, you'll reach 250 contacts within a few months and should plan for Starter.
 
 ## Can you still export your LinkedIn connections?
 
-Yes, but the file isn't as useful as it used to be.
+Yes, although the file contains less than it used to.
 
-For years, people downloaded their connections and imported them into a CRM. It took five minutes and you had everyone's details.
+[LinkedIn says](https://www.linkedin.com/help/linkedin/answer/a1339364) that from December 20, 2026, the download no longer includes emails, companies or job titles. You get names, profile links and the date you connected.
 
-Then things changed. [LinkedIn says](https://www.linkedin.com/help/linkedin/answer/a1339364) that from December 20, 2026, the file doesn't include emails, companies, or job titles anymore. You get names, profile links, and the date you connected.
+For that reason, importing every connection isn't worth the effort. Choose the 50 people you'd most like to work with and save them properly.
 
-So I wouldn't bother importing all 2,000. Pick the 50 you'd really like to work with and save those properly.
+You can also start from the other direction and have the CRM find people who fit a description. This is how it looks in Omniscient:
 
-You can also start from the other end. Describe who you're looking for, and have the CRM find people who fit. Here's what that looks like in Omniscient:
-
-![Leads found by Otto with their company, role and the reason each one fits](/assets/blog/product/otto-find-leads.webp "Describe who you want, and get people with the reason each one fits")
+![Leads found by Otto with their company, role and the reason each one fits](/assets/blog/product/otto-find-leads.webp "People who match a description, with the reason each one fits")
 
 ## A 20-minute LinkedIn routine
 
-A CRM won't help much if you only open it once a month. So here's a simple routine you can do with your first coffee.
-
-Let's say you and a friend run a small cybersecurity firm, and you start about 40 conversations a month on LinkedIn. Each morning, you'd do this:
+A CRM helps most when you use it a little every day. This example is for a two-person cybersecurity firm that starts about 40 conversations a month on LinkedIn:
 
 ```steps
 1. Answer people first: Reply to everyone who wrote to you, and save anyone who could become a customer.
@@ -524,21 +499,25 @@ Let's say you and a friend run a small cybersecurity firm, and you start about 4
 5. Move it off LinkedIn: Once they're interested, suggest a call or send an email.
 ```
 
-For step three, here's the kind of message I mean:
+For the third step, a good message could look like this:
 
-> Hi Sofia, your post about the audit that found 14 old admin accounts made me laugh, and then it made me check ours. We had 6. How are you keeping track of them now?
+> Hi Sofia, your post about the audit that found 14 old admin accounts was really useful. It prompted me to check ours, and we had 6. How are you keeping track of them now?
 
-You couldn't send that to anyone but Sofia, and that's why it works. You'll also notice it doesn't sell anything. If she answers, you'll have plenty of time for that.
+It works because it could only have been written to Sofia. It also asks a question she can answer easily and leaves the sales talk for later.
 
 ## Which CRM is best for LinkedIn?
 
-It depends on what you use LinkedIn for.
+The right choice depends on how you use LinkedIn:
 
-If you mostly want to keep up with people you know, get Dex. If you want your LinkedIn chats saved in the CRM, get Clarify. If you'd like to spend nothing, start with Capsule.
+- **To keep up with people you know:** Dex
+- **To save LinkedIn chats in the CRM:** Clarify
+- **To use an official LinkedIn connection:** HubSpot with Sales Navigator
+- **To start without a budget:** Capsule
+- **To find customers and close them:** [Omniscient](/), which saves the person, finds their work email and follows up until there's a deal
 
-And if LinkedIn is where you meet your customers, try [Omniscient](/). You save the person, get their work email, and keep following up until there's a deal. So when January comes around, you'll know exactly who you promised to call.
+Try your first choice with the 20-minute routine for two weeks. By then you'll know whether it fits your day, and you'll have a list of people who are expecting to hear from you.
 
-Here are a few more posts you might like:
+For more detail on some of these tools, see:
 
 - [folk CRM review](/blog/folk-crm-review/)
 - [Copper CRM alternatives](/blog/copper-crm-alternatives/)
@@ -549,12 +528,12 @@ Q: Does LinkedIn have a CRM?
 A: No. Sales Navigator helps you find and follow leads, but it isn't made to track your deals, emails and calls together. It can connect to a CRM on its Advanced Plus plan.
 Q: Can a CRM extension get my LinkedIn account restricted?
 A: It can. LinkedIn doesn't permit unauthorized tools that copy data or automate activity. A tool that only acts when you click does less than a bot, but only official APIs and approved partners are allowed under its rules.
-Q: Can I export my LinkedIn connections to a CRM?
+Q: Can you export LinkedIn connections to a CRM?
 A: Partly. You can download a file and import it, but [LinkedIn's help page](https://www.linkedin.com/help/linkedin/answer/a1339364) says that from December 20, 2026 it only has names, profile links and the date you connected. Emails, companies and job titles are gone.
 Q: What is the best free CRM for LinkedIn?
 A: Capsule is free for two users with 250 contacts. Clarify has a free plan too, but its LinkedIn connection starts on Starter. Omniscient has a 14-day free trial with 300 verified contacts and no card.
 ```
 
 ```cta
-Save people from LinkedIn, get their work email and never lose track of who to call back. Try Omniscient free for 14 days.
+Save people from LinkedIn, get their work email and keep every follow-up on time. Try Omniscient free for 14 days.
 ```

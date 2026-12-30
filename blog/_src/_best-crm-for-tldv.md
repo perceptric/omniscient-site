@@ -11,49 +11,41 @@ summary: "The 8 best CRMs for tl;dv users, with what each one saves after a meet
 
 # 8 Best CRMs for tl;dv Users (2027)
 
-You close your laptop after a long call with a big customer. A colleague looks up and asks, "How did it go?"
+tl;dv records your meetings and writes the summary. If you'd like those notes to end up on the right customer record, where your colleagues can find them, the CRM you connect it to makes a big difference.
 
-"Good!" you say. And you go and make a sandwich.
+A CRM is the software where your team keeps its customers and deals. Some CRMs save a tl;dv summary as a note. Others can turn it into a task or use it to update the deal, and a few need another tool in between.
 
-That was 47 minutes of conversation, and the official record is now one word. We've all done it. It's not that you're hiding anything. You're just hungry, and there's a lot to explain.
-
-tl;dv is great for this. It records the call, writes the summary, and lets you share a clip of the best part. But your colleagues still have to know the recording exists and go looking for it.
-
-If the notes land in your CRM instead, they're on the customer's page, where everybody looks anyway. A CRM is the software where your team keeps its customers and deals.
-
-So in this post, I'll go over the 8 best CRMs to use with tl;dv. You'll see what each one saves after a meeting, where you'd need an extra tool, and what it costs for a team of seven with both sales and customer success people in it.
-
-One of them, Omniscient, is our own product. It works with tl;dv, and it's also one of the priciest here for seven people. I'll explain when that makes sense and when it really doesn't.
+This guide compares the 8 best CRMs to use with tl;dv. For each one, you'll see what gets saved after a meeting, how the connection works, the main features, the pros and cons, and the price. The costs are for a team of seven that includes both sales and customer success, because both groups usually need the notes.
 
 ## What to look for in a CRM for tl;dv
 
-Think about your colleague with the question. What would they want to find?
+A useful test is whether someone who missed the meeting could pick up the work from the CRM alone. These four points decide that:
 
-- **The notes, on the right customer:** Ideally on the deal too, so nobody has to guess which conversation they belong to.
-- **What happens next:** "We'll send the export by Thursday" should turn into something with a name and a date on it.
-- **A deal that's up to date:** If the customer said May and the CRM says March, the CRM is wrong. Some tools can fix that from the notes.
-- **A direct connection:** Without one, you'll use Zapier, a service that links apps that don't know each other. It works well, but it's one more thing to set up.
+- **Notes on the right record:** The summary should be saved to the customer, and ideally to the deal too, so nobody has to guess which conversation it belongs to.
+- **Clear next steps:** "We'll send the export by Thursday" should become a task with an owner and a date.
+- **An up-to-date deal:** If the customer said May and the CRM still says March, your forecast is wrong. Some tools can correct that from the notes.
+- **A direct connection:** Without one, you'll use Zapier, a service that links two apps. It works well, but it's one more thing to set up and maintain.
 
-Here's the quick version, if you're about to go into another meeting:
+If one of these matters most to you, this table points to a good starting place:
 
 ```graphic
 kind: rows
 # Where should your tl;dv notes go?
-> Pick the line that sounds most like your team
+> Pick the line that's closest to your team
 We'd like the deal to be updated from the call | [+ Omniscient] | It reads the notes and suggests changes
 Sales, marketing, and support share our customers | [+ HubSpot] | Notes go on one timeline
-We think in deals | [+ Pipedrive] | Notes go under the deal
+Our work is organized by deal | [+ Pipedrive] | Notes go under the deal
 Most of our work starts after the sale | [~ monday CRM] | Notes become tasks
-We want to spend as little as we can | [~ Zoho CRM] | Direct connection, low price
+We need the lowest cost | [~ Zoho CRM] | Direct connection, low price
 ```
 
 ### Which tl;dv plan do you need?
 
-The free plan doesn't include CRM connections. They start on Pro, at $18 per seat a month billed yearly, where each person connects their own. On Business, at $29, you can set up a connection for the whole team. Zapier starts on Pro as well.
+You'll need a paid plan, because the free one doesn't include CRM connections. They start on Pro, at $18 per seat a month billed yearly, where each person connects their own account. On Business, at $29, you can set up one connection for the whole team. Zapier starts on Pro as well.
 
 ## 8 best CRMs for tl;dv in 2027
 
-Here are the best CRMs for tl;dv users. The last column is for seven people:
+Here are the best CRMs for tl;dv users. The last column shows the monthly cost for seven people:
 
 ```tools
 Tool | Domain | tl;dv connection | Starting price | Seven people a month
@@ -69,25 +61,20 @@ Close | close.com | Zapier, notes | [$9/month for one](https://www.close.com/pri
 
 ### 1. Omniscient
 
-- **Best for:** Teams where half the people weren't on the call
+- **Best for:** Teams that want deals updated from the conversation, along with help finding new customers
 - **Pricing:** Pro, the plan that works with tl;dv, is $139 per seat a month billed yearly
-- **What I like:** You can ask how it went and get a real answer
 
-Let's say you sell ticketing software to zoos and aquariums. On the call, Henrik from the aquarium says they'd like to go live before the summer holidays, his finance person is called Ines, and they've had trouble with school groups.
-
-You keep recording with tl;dv, like you do now. [Omniscient](/) works with it on Pro. Otto, our AI agent, reads what was said and picks out the facts that matter, along with the words behind each one:
+[Omniscient](/) is an agentic CRM that covers the sale from finding leads to closing the deal. On Pro, it works with the recordings you already make in tl;dv, so your team can keep its current setup. Otto, its AI agent, reads what was said and picks out the facts that matter, along with the words behind each one:
 
 ![Facts Otto keeps on a company, each with the sentence it came from](/assets/blog/product/facts-with-quotes.webp "A next step, a date and an open question, with the customer's own words")
 
-Then it suggests what to change on the deal, like the close date or the next step.
+It then suggests what to change on the deal, such as the close date or the next step. If a customer says they want to go live before the summer, you'll see a new date with that sentence next to it.
 
-So when your colleague asks how it went, they can ask Otto. "What did Henrik say about school groups?" gets an answer from the call, and you can eat your sandwich in peace.
+Anyone with a seat can also ask Otto a question, such as "What did they say about their reporting needs?", and get an answer from the call. That's useful for a customer success manager who wasn't there.
 
-If they're about to message Henrik on LinkedIn, the Chrome extension shows them your team's meetings and emails with him right there:
+The Chrome extension shows the same history in your browser. When you open someone's LinkedIn profile, your team's meetings and emails with them appear beside it:
 
 ![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "The meetings and emails so far, beside the person's profile")
-
-We don't make video clips, so those stay in tl;dv.
 
 Here are Omniscient's main features:
 
@@ -109,19 +96,22 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- [It works with tl;dv](/pricing/), so you don't need to change how you record
-- [Suggested deal changes come with the reason](/product/meetings/)
-- It can write the notes by itself too, if you'd ever like to have one tool less
+- **Your recording setup stays the same:** [Pro works with tl;dv](/pricing/), so nobody has to learn a new recorder.
+- **Deal changes come with a reason:** Each [suggested update](/product/meetings/) shows the sentence it's based on, which makes it quick to check.
+- **Colleagues can ask about any call:** They get an answer from the conversation without watching the recording.
+- **It can replace a separate notetaker:** Omniscient also writes its own notes from Google Meet, Zoom and Teams, if you'd like to have one tool fewer.
+- **Lead finding is included:** Each Pro seat has 1,500 verified contacts a month.
 
-Here are some cons:
+**Cons**
 
-- tl;dv only works with Pro, at $139 a seat
-- Everyone who wants to look something up needs a seat
-- There's no free plan after the 14-day trial
+- **tl;dv needs the Pro plan:** At $139 a seat, it's the most expensive option here for seven people.
+- **No free seats:** Everyone who wants to look something up needs a paid one.
+- **No free plan:** After the 14-day trial, you'll need a subscription.
+- **No video clips:** Those stay in tl;dv, so you'll keep using it for sharing moments from a call.
 
-Overall, it's a good choice if your deals are always a bit behind your calls, and you need new customers as well. If you only want the notes saved, you'll pay far less with HubSpot or Zoho CRM.
+Choose Omniscient if your deals often fall behind your calls and you also need new customers. Seven seats on Pro cost $973 a month. If you only want the notes saved, HubSpot or Zoho CRM will do that for much less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-tldv&start=crm
@@ -131,13 +121,12 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - **Best for:** Companies where several teams talk to the same customer
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** Everybody reads the same history
 
-With HubSpot, tl;dv puts your meeting notes and transcripts on the customer's timeline. That's one long page with every email, call, and note in order.
+HubSpot keeps sales, marketing and support on one customer database. tl;dv connects to it directly and puts your meeting notes and transcripts on the customer's timeline, which is a single page with every email, call and note in order.
 
-It's really useful when a customer changes hands. Your new support person can read about Henrik's school groups before they've ever spoken to him.
+That shared page is most helpful when a customer changes hands. A new support person can read what was discussed during the sale before the first conversation.
 
-What it gives you is a history. Someone on the team still needs to read the note and move the deal along.
+The connection gives you a history, so someone on your team still has to read the note and move the deal forward.
 
 Here are HubSpot's main features:
 
@@ -150,29 +139,28 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Notes and transcripts are saved for you
-- Sales, marketing, and support can share it
-- People who only want to look can have a free view-only seat on the paid plans
+- **Notes and transcripts are saved for you:** Both go on the timeline through a direct connection.
+- **One history for every team:** Sales, marketing and support all see the same record.
+- **Free view-only seats:** On the paid plans, people who only need to read can do so at no extra cost.
 
-Here are some cons:
+**Cons**
 
-- A busy customer's timeline gets very long
-- The free plan stops at two people
-- Forecasts and automatic follow-ups need Professional, from about $100 a seat plus $1,500 for onboarding
+- **Long timelines:** A busy customer's page collects a lot of entries, so older notes take time to find.
+- **A small free plan:** It covers two people, so a team of seven has to pay.
+- **A large step up for automation:** Forecasts and automatic follow-ups need Professional, from about $100 a seat plus $1,500 for onboarding.
 
-Overall, it's my pick for most teams of this size. Seven people cost $140 a month, and nobody has to ask how the call went.
+HubSpot is the best fit for most mixed teams of this size. Seven people on Starter cost $140 a month, and everyone can read the notes. If you want the CRM to act on them, look at Omniscient or Zoho CRM.
 
 ### 3. Pipedrive
 
-- **Best for:** Teams that care about the deal first
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing), and there's a 14-day trial
-- **What I like:** You pick how a meeting gets saved
+- **Best for:** Sales teams that organize their work by deal
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day trial
 
-tl;dv logs your recordings, summaries, and transcripts under the deal and the contact in Pipedrive. You can have them as an activity or as a note.
+Pipedrive is a sales CRM built around a visual pipeline, where you drag deals from one stage to the next. tl;dv logs recordings, summaries and transcripts under both the deal and the contact.
 
-What's the difference? An activity counts as something you did, so it's good if your team likes to know how many calls everyone had. A note is only there for reading. If nobody's counting, I'd go with notes.
+You can choose how each meeting is saved. An activity counts as work your team did, so it suits managers who report on the number of calls. A note is only there to be read, which is simpler if you don't track activity.
 
 Here are Pipedrive's main features:
 
@@ -185,31 +173,31 @@ Here are Pipedrive's main features:
 - **Automations:** 50 per company on Growth and 150 on Premium
 - **Forecast view:** your expected revenue by stage, from Growth
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- Notes land on the deal itself
-- New people get the hang of it quickly
-- Deals that sit still too long can turn red, so you notice them
+- **Notes on the deal itself:** The summary is right where a rep is working.
+- **A choice of format:** You decide whether a meeting is logged as an activity or a note.
+- **Stalled deals stand out:** Once you switch it on, a deal that stays too long in one stage turns red.
+- **AI on every plan:** Pipedrive Nova prepares a briefing before each meeting and a summary after it.
 
-Here are some cons:
+**Cons**
 
-- It's built around selling, so customer success people get less out of it
-- Email sync starts on Growth, the second plan
-- I couldn't read its prices, because the page blocks automated readers
+- **Built mainly for selling:** Customer success staff will find less that fits their work.
+- **Email sync isn't on the first plan:** It starts on Growth, with one account per user.
+- **The price needs checking:** It isn't listed here because the pricing page couldn't be read, so confirm the current figure before you compare.
 
-Overall, it's a really nice choice for a sales team. If half of your seven people look after existing customers, HubSpot or monday CRM will suit them more.
+Pipedrive is a strong choice for a team made up of salespeople, and the 14-day trial is enough to check the tl;dv connection. If half of your seven people look after existing customers, HubSpot or monday CRM will suit them better.
 
 ### 4. Salesforce
 
-- **Best for:** Bigger teams that go through deals together every week
-- **Pricing:** Starter Suite is $25 per user a month, and Pro Suite is $100
-- **What I like:** The clip is right there when someone asks, "Are you sure?"
+- **Best for:** Larger teams that review deals together every week
+- **Pricing:** Starter Suite is $25 per user a month. Pro Suite is $100, billed yearly
 
-tl;dv sends insights and clips with timestamps to Salesforce. So when you say that Henrik is definitely signing this month, and your manager raises one eyebrow, you can press play.
+Salesforce is a CRM that an administrator can shape around a detailed sales process. tl;dv sends it insights and clips with timestamps, so a manager can open a deal and play the exact moment when the customer talked about timing or budget.
 
-Hopefully the clip agrees with you.
+That's valuable in a weekly deal review, because the group can check what was said without searching through a full recording.
 
-I went with the Pro Suite price for our team of seven, because that's where quotes and forecasting begin. And if you're thinking about the cheaper Starter Suite, ask tl;dv first. Starter doesn't include Salesforce's API, which is what a lot of apps use to connect.
+Quotes and forecasting begin on Pro Suite, so that's the price used here for seven people. If you're considering Starter Suite, ask tl;dv whether it will work first. Starter doesn't include Salesforce's API, which many apps use to connect.
 
 Here are Salesforce's main features:
 
@@ -221,31 +209,28 @@ Here are Salesforce's main features:
 - **API access:** a paid extra on Pro Suite
 - **Deal scoring and call insights:** from Core, at $195 a user
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- You can check what was said while you're looking at the deal
-- It covers sales, service, and marketing
-- It can handle a much bigger team later
+- **Clips next to the deal:** You can check the customer's words while you're looking at the opportunity.
+- **Several departments in one system:** Starter already covers sales, service, marketing and commerce.
+- **Room to grow:** Higher plans add deal scoring and call insights as your team gets larger.
 
-Here are some cons:
+**Cons**
 
-- Pro Suite costs $700 a month for seven people
-- API access is a paid extra on Pro Suite
-- You'll want someone to look after it
+- **Expensive for a small team:** Seven people on Pro Suite pay $700 a month.
+- **API access costs extra:** It's a paid addition on Pro Suite and isn't available on Starter.
+- **Needs an administrator:** Someone has to set it up and keep it in order.
 
-Overall, go for it if you've got a proper sales process and someone to run the system. Seven people who mostly want to find their meeting notes don't need this much.
+Salesforce makes sense if you have a defined sales process and a person to run the system. For seven people who mainly want to find their meeting notes, it's more software and more cost than you need.
 
 ### 5. Zoho CRM
 
-- **Best for:** Getting the most for your money
+- **Best for:** Teams on a tight budget that still want a direct connection
 - **Pricing:** Free for three users, then Standard is $14 per user a month billed yearly
-- **What I like:** tl;dv can update your deals here
 
-This one surprised me. For seven people, Zoho CRM has the lowest price I could find on this list, and it has one of the best tl;dv connections.
+Zoho CRM is a full sales CRM with a low entry price. Its tl;dv connection is also one of the more capable ones on this list. A meeting can be logged as a call, a meeting or a task, and tl;dv says it can update deals in Zoho CRM as well.
 
-Your meeting can be logged as a call, a meeting, or a task. And tl;dv says it can update deals in Zoho CRM as well, so you're not only getting a page of text.
-
-I'd start with one or two fields, like the go-live date. Check them for a week before you trust it with more.
+It's sensible to begin with one or two fields, such as the go-live date. Check them for a week, and add more once you're happy with the results.
 
 Here are Zoho CRM's main features:
 
@@ -257,31 +242,30 @@ Here are Zoho CRM's main features:
 - **Built-in calling:** from Standard
 - **AI agents, call transcripts, and writing help:** from Professional
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- Seven people on Standard cost $98 a month
-- It connects directly
-- Forecasting is on the first paid plan
+- **Low cost:** Seven people on Standard pay $98 a month, the lowest price found for this guide.
+- **It can update deals:** The connection goes further than saving a page of text.
+- **Forecasting on the first paid plan:** Many CRMs keep it for a higher tier.
 
-Here are some cons:
+**Cons**
 
-- Standard only gives you 10 custom fields per module
-- Zoho's own AI starts on Professional
-- You'll get lost in the settings at least once
+- **Few custom fields on Standard:** You get 10 per module, which can be tight if you track a lot of detail.
+- **AI starts higher up:** Zoho's own agents, call transcripts and writing help begin on Professional.
+- **Setup takes patience:** There are many modules and settings, so plan time for one person to configure it.
 
-Overall, if you've got someone patient to set it up, it's a bargain.
+Zoho CRM is the best value here if someone on your team can handle the setup. If you'd like something ready to use with very little configuration, HubSpot will be easier to start with.
 
 ### 6. monday CRM
 
-- **Best for:** Customer success teams that make a lot of promises
+- **Best for:** Customer success teams that need to track follow-up work
 - **Pricing:** Basic is $12 per seat a month billed yearly
-- **What I like:** Meeting notes turn into a to-do list
 
-Every customer call creates work. "We'll send you the export." "We'll fix the logo on the tickets." "Someone will look into the penguin webcam."
+monday CRM is a flexible, board-based CRM from the makers of the monday.com work platform. tl;dv can turn your meetings into tasks and summaries in it.
 
-tl;dv can turn your meetings into tasks and summaries in monday. Then each promise has a name next to it, and the whole team can see if it's been done.
+That suits customer success well, because most customer calls create work: an export to send, a setting to fix or a question to answer. Each item gets an owner, and the whole team can see whether it's done.
 
-It's lighter than the others when it comes to selling. But if your job is keeping customers happy, that might be fine.
+It's lighter than the others on sales features, and email sequences only arrive on Pro. For a team focused on existing customers, that may not matter.
 
 Here are monday CRM's main features:
 
@@ -293,29 +277,28 @@ Here are monday CRM's main features:
 - **Email sequences and mass emails:** from Pro
 - **24/7 support:** on every plan
 
-Here are some things I like about monday CRM:
+**Pros**
 
-- Promises turn into tasks
-- You can add read-only viewers for free
-- Support is there day and night on every plan
+- **Promises become tasks:** Work agreed on a call has a name next to it and is easy to follow up.
+- **Free read-only viewers:** You can add as many as you want on every plan.
+- **Support at any hour:** 24/7 help is included, even on Basic.
 
-Here are some cons:
+**Cons**
 
-- Seats come in packs, so seven people pay for ten
-- Basic only holds 1,000 active contacts and deals
-- Standard has 250 automations a month, which can go quickly
+- **Seats come in packs:** Seven people pay for ten.
+- **Low limits on Basic:** It holds 1,000 active contacts and deals.
+- **Automations can run out:** Standard includes 250 a month, which a busy team may use quickly.
 
-Overall, it's the one I'd choose if most of your calls are with people who are already customers.
+monday CRM is the one to choose if most of your calls are with people who are already customers. Your team of seven would pay $120 a month on Basic. Sales-led teams will get more from Pipedrive or HubSpot.
 
 ### 7. Attio
 
-- **Best for:** Startups that like to build their own setup
-- **Pricing:** Free for three seats, then Plus is $40 a month with one seat
-- **What I like:** You can create a task while you're still on the call
+- **Best for:** Startups that want to design their own setup
+- **Pricing:** Free for three seats, then Plus is $40 a month with one seat and $35 for each extra one, billed yearly
 
-There's no direct connection here, but Zapier has two templates ready to go.
+Attio is a customizable CRM that creates contacts and companies from your email and calendar. It doesn't connect to tl;dv directly, but Zapier has two ready-made templates.
 
-The first one adds a note in Attio when tl;dv has a new recording. The second one creates a task in Attio when you add a note in tl;dv. So you could type "send Ines the prices" during the call, and it'd be waiting for you in Attio afterwards.
+The first adds a note in Attio when tl;dv has a new recording. The second creates a task in Attio when you add a note in tl;dv. That means you could type "send the price list" during a call and find the task waiting in Attio afterwards.
 
 Here are Attio's main features:
 
@@ -327,31 +310,30 @@ Here are Attio's main features:
 - **Call intelligence:** recording and notes for your calls, from Pro
 - **Custom objects:** from Pro
 
-Here are some things I like about Attio:
+**Pros**
 
-- Your notes can become tasks
-- Contacts and companies get created from your email and calendar
-- You can shape it around how you work
+- **Tasks from your own notes:** You can capture a follow-up during the meeting without switching apps.
+- **Less manual entry:** Contacts and companies are created and filled in for you.
+- **A flexible structure:** You can arrange records and views around how your team works.
 
-Here are some cons:
+**Cons**
 
-- It needs Zapier for tl;dv
-- Plus stops at 10 seats, so you'd outgrow it soon
-- Its own call recording is on Pro, so check that you're not paying for two
+- **tl;dv needs Zapier:** You'll have to set up and maintain that link.
+- **Plus stops at 10 seats:** A team of seven could outgrow it within a few hires.
+- **Possible overlap:** Attio has its own call recording on Pro, so check that you aren't paying for two recorders.
 
-Overall, it's a lovely tool if you enjoy setting things up. If you want tl;dv to work five minutes from now, pick one with a direct connection.
+Attio is a very good tool if someone on your team enjoys building systems. Seven people on Plus pay $250 a month. If you'd like tl;dv working today with no extra service, choose a CRM with a direct connection.
 
 ### 8. Close
 
-- **Best for:** Teams that phone first and do video calls later
-- **Pricing:** Essentials is $35 per user a month billed yearly
-- **What I like:** Recordings can go in both directions
+- **Best for:** Teams that sell by phone and use video calls for demos
+- **Pricing:** Essentials is $35 per user a month billed yearly. Calls and texts are extra
 
-Close has a phone built in, so your calls are already on the customer's page. A Zapier template adds a note for each new tl;dv recording. That way, the video demo shows up next to the five phone calls it took to get it.
+Close is a sales CRM with calling and texting built in, so phone conversations are already on the customer's page. A Zapier template adds a note for each new tl;dv recording, which puts your video demos in the same history.
 
-There's a template for the other direction too. It uploads your call recordings from Close to tl;dv, in case you'd rather keep all of your recordings there.
+Another template works in the other direction and uploads call recordings from Close to tl;dv. That's helpful if you want every recording in one library.
 
-Close also has an AI Notetaker for meetings on every plan. If your sales team only wants summaries, try that first, and keep tl;dv for the people who need clips.
+Close also has its own AI Notetaker for meetings on every plan. If your sales team only needs summaries, try that first and keep tl;dv for the people who need clips.
 
 Here are Close's main features:
 
@@ -364,68 +346,65 @@ Here are Close's main features:
 - **Power Dialer:** calls through a list for you, from Growth
 - **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
 
-Here are some things I like about Close:
+**Pros**
 
-- Calls, texts, emails, and demos are in one timeline
-- Calling works on every plan
-- You can add as many leads as you want from Essentials
+- **All sales contact in one timeline:** Calls, texts, emails and demos sit together.
+- **Calling on every plan:** You don't need a separate phone system.
+- **Meeting notes included:** The AI Notetaker may save you some tl;dv seats.
+- **No lead limit from Essentials:** You can import a large list without paying more.
 
-Here are some cons:
+**Cons**
 
-- Calls and texts are billed on top
-- tl;dv needs Zapier
-- It's made for sales, so your customer success people may feel left out
+- **Usage is billed on top:** Calls and texts add to the $245 a month that seven seats cost.
+- **tl;dv needs Zapier:** There's no direct connection.
+- **Made for sales:** Customer success staff will find few features designed for them.
 
-Overall, get it if your team lives on the phone. Otherwise, the direct connections above are easier.
+Close is the right pick if your team spends its day on the phone. If most of your meetings are video calls, one of the direct connections above will be simpler.
 
 ## What will seven people pay?
 
-Here's the CRM on its own, billed yearly where there's a choice:
+This chart shows the cost of the CRM on its own, billed yearly where there's a choice:
 
 ![Monthly CRM price for seven people: monday CRM $120, HubSpot $140, Close $245, Attio $250, Salesforce $700, Omniscient $973](/assets/blog/best-crm-for-tldv/seven-people.svg)
 
-Zoho CRM on Standard isn't in the chart, but it'd be at the bottom, at 7 × $14, or $98.
+Zoho CRM on Standard isn't in the chart, but it would be the lowest, at 7 × $14, or $98.
 
-Then there's tl;dv. If all seven of you have Pro, that's 7 × $18, or $126 a month.
+tl;dv is a separate cost. If all seven people have Pro, that's 7 × $18, or $126 a month.
 
-And yes, we're the tallest bar. If only the four people who sell and manage accounts need a seat, it's $556. Each of those seats includes 1,500 verified contacts a month, so it's a fair price if you're also paying for a lead database today. If you aren't, I'd choose something else.
+Omniscient is the most expensive for seven seats. If only the four people who sell and manage accounts need one, it's $556 a month. Each of those seats includes 1,500 verified contacts a month, so it can be a fair price if you'd also be paying for a lead database. If you don't need new leads, one of the cheaper options is a better use of your budget.
 
 ## How to hand over a customer without another meeting
 
-Here's my favorite thing to do with meeting notes in a CRM.
+Once your notes are in the CRM, you can also use them to make handovers shorter.
 
-When a deal is won, sales usually books a call with customer success to explain everything. It's an hour long, and it relies on somebody's memory of a chat from two months ago.
-
-Try this instead with your next customer:
+When a deal is won, sales often books a call with customer success to explain the account. It takes up to an hour, and it depends on someone remembering a conversation from two months ago. You can replace most of that call with a short written check:
 
 ```graphic
 kind: flow
 # From sold to started
-> About fifteen minutes, and nobody books a call
+> About fifteen minutes, with no internal call
 from: Three calls in the CRM | First call, Demo, Price talk
-search | Read what was promised | Dates, extras, and what they were worried about
+search | Read what was promised | Dates, extras, and the customer's concerns
 mail | Ask sales what's missing | One short message with your questions
 ```
 
-So the person taking over Henrik's account would read the notes first. They'd find the summer deadline, Ines in finance, and the trouble with school groups. Then they might only have to ask, "Did we agree to train their front desk team, or is that extra?"
+Say the notes show a deadline before the summer, a contact in finance and a concern about group bookings. The person taking over might only need to ask, "Did we agree to train their front desk team, or is that extra?"
 
-Now look at it from Henrik's side. The new person already knows about the school groups. He doesn't have to explain it all again, and he feels like he picked the right company.
+It's better for the customer too, because they don't have to explain everything a second time. This is a message you could adapt for the first email:
 
-You can use this message for the first email:
+> Hi Maria, I'm Sam, and I'll be helping you get set up. I've read through your calls with us, so I know you'd like to be live before the summer and that group bookings are your main concern. Could we start with those on Tuesday?
 
-> Hi Henrik, I'm Sam, and I'll be helping you get set up. I've read through your calls with us, so I know you want to be live before the summer holidays and that school groups are the tricky part. Could we start with those on Tuesday?
-
-It takes two minutes to write, and only because the notes were there.
+It's quick to write when the notes are easy to find, and it shows the customer that you listened.
 
 ## Which CRM is best for tl;dv?
 
-For most teams of seven, I'd go with HubSpot. The notes go straight on the timeline, and every team can read them. If money's tight, Zoho CRM is a really good deal, and tl;dv can even update your deals there. For customer success, have a look at monday CRM, and for a pure sales team, Pipedrive.
+For most teams of seven, HubSpot is the best place to start. The notes go straight to the timeline, and every team can read them. If budget is your main concern, Zoho CRM costs less and tl;dv can update your deals there. monday CRM is a better match for customer success, and Pipedrive suits a team that only sells.
 
-If you'd like the call to update the deal, and you want help finding the next Henrik too, connect tl;dv to [Omniscient](/) and try it on this week's calls.
+If you want the call to update the deal and you'd like help finding new customers as well, connect tl;dv to [Omniscient](/) and try it on this week's calls.
 
-And the next time someone asks how it went, you can still say "Good!" The rest is in the CRM.
+Whichever you choose, test it with two or three real meetings during the trial and ask a colleague to find an answer in the notes. If they can do it without your help, you've found a good match.
 
-You might also like these posts:
+You might also find these useful:
 
 - [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/)
 - [What an AI CRM is](/blog/what-is-an-ai-crm/)
@@ -436,7 +415,7 @@ Q: Which CRMs does tl;dv integrate with?
 A: HubSpot, Salesforce, Pipedrive, Zoho CRM and monday.com are all listed on tl;dv's integrations page, and Omniscient works with it on Pro. Attio, Close and many others connect through Zapier.
 Q: Can tl;dv update my deals?
 A: tl;dv says it can update deals in Zoho CRM, and it lists CRM field mapping from its Pro plan. Omniscient reads the notes and suggests changes to the deal. For other CRMs, check what tl;dv can change before you count on it.
-Q: Do I need a paid tl;dv plan to connect a CRM?
+Q: Do you need a paid tl;dv plan to connect a CRM?
 A: Yes. CRM connections and Zapier start on Pro, at $18 per seat a month billed yearly. Team-wide connections start on Business, at $29.
 Q: Does tl;dv need a bot in the meeting?
 A: No. You can record with a bot, or use the desktop app, which records without one.

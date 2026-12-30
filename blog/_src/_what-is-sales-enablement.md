@@ -11,27 +11,23 @@ summary: "What sales enablement means, four examples from one small team, how to
 
 # What Is Sales Enablement? Definition and Examples
 
-You land late, pick up a rental car, and someone hands you the keys and waves you off. Now you're sitting in a dark parking lot, trying to work out how to release the parking brake.
+Even skilled salespeople lose time when they can't find what they need. A customer asks a technical question nobody has prepared them for, or the right document is saved on a colleague's laptop. Sales enablement is the work of closing those gaps.
 
-You're a perfectly good driver. You've been doing this for years. But for the next ten minutes, you're going nowhere, and all you needed was someone to say, "It's the little switch by your left knee."
-
-Salespeople have this moment all the time. They know how to sell. Then a customer asks about something they've never heard of, or the one slide they need is on a coworker's laptop, and they're stuck in the parking lot.
-
-Sales enablement is how you get them moving. I'll explain what the term means, show you what it looks like on a small team, and go through how to start without spending anything.
+This guide explains what the term covers and shows how it looks on a team of six. It also gives you five steps to start without a budget and four ways to check that your effort is paying off.
 
 ## What is sales enablement?
 
 **Sales enablement means giving your salespeople what they need to sell well: training, coaching, information, content, and tools.**
 
-The goal is that when a customer asks a question, your salesperson has a good answer and knows how to use it.
+When it works, a salesperson who gets a hard question has a good answer ready and knows how to use it.
 
-It does sound like something that comes with a lanyard. But if you've ever told a coworker, "Here, use my version of that email," you've done some sales enablement. You just didn't call it that.
+The name can sound formal, but small teams do this all the time. If you've ever shared an email that worked well with a colleague, that was sales enablement.
 
-And there's a real need for it. [Salesforce says](https://www.salesforce.com/sales/enablement/what-is-sales-enablement/) reps spend around 60% of their week on work that isn't selling, like data entry and looking for people to contact. So the hours they do have with customers should go well.
+There's a practical reason to invest in it. [Salesforce says](https://www.salesforce.com/sales/enablement/what-is-sales-enablement/) reps spend around 60% of their week on work that isn't selling, like data entry and looking for people to contact. Good preparation helps them make the most of the hours they do have with customers.
 
 ## What does sales enablement include?
 
-It's a pretty wide word, so here are the six parts, with an example of each:
+The term is broad, so it helps to split it into six parts:
 
 | Part | What it does | Example |
 |---|---|---|
@@ -42,15 +38,15 @@ It's a pretty wide word, so here are the six parts, with an example of each:
 | Information | Tells them who they're talking to | A short summary before each call |
 | Tools | Saves them time | A CRM that fills in customer details by itself |
 
-A CRM is the software where you keep your customers, deals, and conversations, in case that one's new to you.
+A CRM is the software where you keep your customers, deals, and conversations.
 
-Most companies put their energy into content, and I get why. You can count it. "We made 40 slides" sounds like a productive month.
+It's common to put most of the effort into content, because finished documents are easy to count. A report that lists 40 new slides looks productive, but it doesn't tell you whether those slides helped anyone sell.
 
-Coaching is harder to show off, since there's nothing to put in a folder at the end. But if you've got one free hour a week, I'd spend it there. Half an hour on a real call with someone who's done this before will teach a new person things no slide can.
+Coaching is harder to count and often more useful. If you have one free hour a week, consider spending it there. Reviewing a real call for half an hour with an experienced colleague gives a new person feedback on their own conversations, which a slide can't do.
 
 ## What are some examples of sales enablement?
 
-Say your company sells safety flooring. It's the soft, grippy kind that you find in gyms, kindergartens, and hospitals. You've got six salespeople, and you ask each of them what's slowing them down.
+Say your company sells safety flooring to gyms, kindergartens, and hospitals. You have six salespeople, and you ask each of them what's slowing them down.
 
 Here's what four of them say, and what you could do about it:
 
@@ -58,80 +54,74 @@ Here's what four of them say, and what you could do about it:
 kind: table
 # What the team says, and what helps
 The problem | What you make | How long it takes
-"Hospitals ask about bacteria and I freeze" | One page with five answers and the lab report | [+ 2 hours]
-"New people take four months to sell anything" | A list of 10 recorded calls for their first week | [+ 1 hour]
-"I write the same email every day" | Six templates from the person who gets the most replies | [+ An afternoon]
-"I didn't know someone had already called them" | One CRM with everyone's calls in it | [~ Two weeks]
+Hospitals ask about bacteria and there's no clear answer to give | One page with five answers and the lab report | [+ 2 hours]
+New people take four months to make their first sale | A list of 10 recorded calls for their first week | [+ 1 hour]
+The same email gets written from scratch every day | Six templates from the person who gets the most replies | [+ An afternoon]
+Two people call the same customer without knowing it | One CRM with everyone's calls in it | [~ Two weeks]
 ```
 
-Three of the four cost you nothing but an afternoon or less. And nobody had to say "program" or "initiative" at any point.
+Three of the four fixes take an afternoon or less and don't need any new software. Each one starts with a specific problem a salesperson described, which is why it's likely to be used.
 
-That's what I'd like you to take from this whole post. A lot of sales enablement is noticing where someone's stuck and handing them the thing that gets them unstuck.
+You can apply the same approach to your own team: find out where people get stuck, then give them the smallest thing that helps.
 
 ## How do you start with sales enablement?
 
-You don't need a budget or a new job title for this. You need a few short conversations and something to write on.
+You can begin without a budget or a new job title. A few short conversations will show you what to work on first.
 
 ### Step 1: Ask your salespeople one question
 
 Ask each of them, "What did a customer ask this week that you didn't have a good answer to?"
 
-Write down what they say, word for word. After five conversations, you'll have a list, and I'd bet at least two of the answers are the same.
+Write down their answers word for word. After about five conversations, look for questions that come up more than once. Those are good candidates for your first project.
 
 ### Step 2: Find out where deals get stuck
 
-Look at your last 20 lost deals and see how far each one got. If most of them disappear after the quote, a nicer brochure for first meetings isn't going to help. Work on the quote.
+Look at your last 20 lost deals and note how far each one got. If most of them end after the quote, a better brochure for first meetings won't change much. Improving the quote, or the conversation around it, probably will.
 
 ### Step 3: Fix one thing
 
-Pick the problem that comes up the most and make the smallest thing that would help. That might be one page, one example email, or one call to listen to.
+Pick the problem that comes up most and make the smallest thing that would help. That might be one page, one example email, or one call to listen to.
 
-For the flooring team, I'd start with the bacteria question. Hospitals are asking it, a good answer already exists, and it takes two hours to write down.
+For the flooring team, the bacteria question is a strong first choice. Hospitals already ask it, the lab report already exists, and writing the page takes two hours.
 
 ### Step 4: Put it where they'll need it
 
-A great page in a folder called "Sales Resources (New) FINAL" isn't helping anybody.
-
-Put it on the deal, in the email tool, or in the meeting notes. Your salesperson has a customer on the phone and about eight seconds.
+Even a very good page goes unused if it's hard to find. Attach it to the deal, or add it to the email tool or the meeting notes, so it's in view when a customer asks. During a call, a salesperson has only a few seconds to look something up.
 
 ### Step 5: Check if it helped
 
-Give it six weeks. Are more hospital deals getting past that question? Is anyone opening the page?
+Give it six weeks, then look at two things: whether more hospital deals are getting past that question, and whether people are opening the page.
 
-If they aren't, ask why. Maybe it's missing something. Or maybe nobody knew it was there, which happens a lot more than you'd think.
-
-Then go back to step one and pick the next thing.
+If they aren't, ask why. The page may be missing something, or people may not know it's there. Both are quick to fix. Then return to step one and choose the next problem.
 
 ## How do you measure sales enablement?
 
-You want to see a change in how people sell. Here are four numbers that show it:
+You're looking for a change in how people sell. These four measures show it best:
 
 ```graphic
 kind: cards
 # Four signs it's working
 clock | Time to first sale | How long a new person needs to close their first deal, say 11 weeks instead of 16
 chart | Win rate | The share of deals you win, especially the kind you worked on
-team | People on target | One person used to carry the team, and now three do
-search | Use | Someone opens what you made. This one can be humbling
+team | People on target | How many of your salespeople reach their number, say three instead of one
+search | Use | How often people open and share what you made
 ```
 
-Let's go back to the hospitals. Say you had 50 hospital deals last year and won 10 of them. That's a 20% win rate.
+Here's how the win rate might look for the hospital deals. Say you had 50 of them last year and won 10. That's a 20% win rate.
 
-This year you've got the page about bacteria, and you win 13 out of 50. That's 26%, or three more hospitals, for two hours of work.
+This year, with the page about bacteria in use, you win 13 out of 50. That's 26%, or three more hospitals, for two hours of work.
 
-Now, can you prove it was the page? No. You might've also had a better year, or a new person who's great with hospitals. But if people are using it and the number went up, I'd go and write another page.
+Those figures can't prove the page caused the change. The market may have been stronger, or a new hire may know hospitals well. Still, if people are using the page and the win rate is rising, that's a good reason to write the next one.
 
 ## Who is responsible for sales enablement?
 
-In a big company, there might be a sales enablement manager or a whole team. In a smaller one, it's usually whoever runs sales, with some help from marketing.
+Larger companies may have a sales enablement manager or a whole team. In smaller ones, the job usually falls to whoever runs sales, with some help from marketing.
 
-If marketing and sales are doing this together, let a salesperson write the first draft. They know what customers ask and how they ask it. Marketing can fix the spelling and make it look nice afterward.
-
-When it goes the other way around, you tend to get a gorgeous PDF that nobody sends.
+If marketing and sales share the work, ask a salesperson to write the first draft. They know which questions customers ask and the words they use. Marketing can then edit the text and design the page. Working in that order makes it more likely that the finished document matches real conversations and gets sent.
 
 ## What's the difference between sales enablement, training, and operations?
 
-These three get mixed up a lot, partly because one person often does all of them:
+These three are easy to confuse, partly because one person often handles all of them:
 
 | | What it covers | At the flooring company |
 |---|---|---|
@@ -139,36 +129,36 @@ These three get mixed up a lot, partly because one person often does all of them
 | Sales operations | The system: process, territories, targets, and reports | Deciding who covers which hospitals |
 | Sales enablement | Everything that helps people sell, training included | The training, the bacteria page, and the weekly call review |
 
-If you're also wondering about a sales playbook, that's one of the things you can make as part of enablement. It's the written guide to how your company sells.
+A sales playbook is one of the things you can create as part of enablement. It's the written guide to how your company sells.
 
 ## What can software help with?
 
-Coaching needs a person. But two parts of that first table, information and tools, are great jobs for a computer.
+Coaching needs a person. Software is most helpful with two other parts of the first table, information and tools.
 
-Take the summary before a call. Your salesperson should know who they're meeting, what was said last time, and what's still open. Putting that together by hand might take 15 minutes. With five calls in a day, nobody's doing it.
+Take the summary before a call. Your salesperson should know who they're meeting, what was said last time, and what's still open. Collecting that by hand might take 15 minutes. For someone with five calls in a day, that's over an hour, so it often gets skipped.
 
-That's something we built into [Omniscient](/product/meetings/), our CRM. On the Pro plan, it writes a one-page brief before each meeting, and notes with next steps afterward:
+[Omniscient](/product/meetings/) is an agentic CRM that can prepare it for you. On its Pro plan, it writes a one-page brief before each meeting, and notes with next steps afterward:
 
 ![A meeting brief in Omniscient with who's attending, where the deal stands and what to ask](/assets/blog/product/meeting-prep.webp "Who's coming, what's still open, and what to ask")
 
-You can [ask it questions](/product/ask-ai/) too. If a hospital brings up bacteria and you'd like to know what your coworker told the last one, ask, and you'll get the answer with the quote it came from.
+You can [ask it questions](/product/ask-ai/) too. If a hospital brings up bacteria and you'd like to know what a colleague told the last one, you can ask and get the answer with the quote it came from.
 
-You'll still want to sit down with your newer people every week, though. Software can tell them what happened last time. It can't tell them, "You talked for nine minutes straight there, did you notice?"
+It doesn't replace coaching, and it has no rep scorecards or coaching view. Plan to sit down with your newer people every week as well. Someone who listens to the call with them can point out habits, such as talking for too long before asking a question, and suggest what to try next time.
 
 ## Common sales enablement mistakes
 
-A lot of teams run into these:
+Watch for these four as you get started:
 
-- **Making things nobody asked for.** Start with a question that a real customer asked last week.
-- **Doing one huge training day a year.** Most of it will be gone by Monday. Twenty minutes a week sticks better.
-- **Buying a tool to organize the other tools.** Each new login is one more thing between your team and a customer.
-- **Only helping the new people.** Someone with ten years of experience gets questions they can't answer as well. They've just gotten really good at saying "let me check on that for you."
+- **Making things nobody asked for.** Begin with a question a real customer asked recently, so you know there's a use for the answer.
+- **Holding one long training day a year.** People forget a lot of what they hear in a single session. Twenty minutes a week gives them time to practice each idea.
+- **Adding tools too quickly.** Each new login is another place to check. See whether a tool you already have can do the job first.
+- **Supporting only new hires.** Experienced salespeople also get questions they can't answer. Ask them what they need, since they may not bring it up themselves.
 
 ## Final thoughts
 
-Your salespeople already know how to drive. Sales enablement is making sure someone tells them where the parking brake is, before they're alone in the car with a customer.
+Sales enablement comes down to noticing where your salespeople get stuck and giving them something that helps. You don't need a large program to do that well, and small fixes are easier to test.
 
-So ask one of them tomorrow what they couldn't answer last week. If it takes you less than two hours to write a good answer, you've got your first project.
+A good first step is to ask one of your salespeople tomorrow which question they couldn't answer last week. If you can write a clear answer in under two hours, you have your first project, and your team will feel the benefit the next time that question comes up.
 
 ```faq
 Q: What is sales enablement in simple terms?

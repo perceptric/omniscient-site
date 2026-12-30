@@ -5,37 +5,35 @@ target_keyword: "migrate from hubspot"
 meta_description: "Migrate from HubSpot without losing forms, history or months of fees: what the export leaves out, the steps in HubSpot, a week-by-week plan and final checks."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "How to move your CRM out of HubSpot: what the exports leave out, which parts of your website depend on it, and a plan built around your renewal date."
 ---
 
 # HubSpot Migration Guide: How to Move Your CRM (2027)
 
-Picture this. You move your contacts out of HubSpot on a Wednesday. Smooth, quick, everyone's pleased. The following Tuesday somebody asks why there have been no website leads for six days.
+Moving contacts and deals out of HubSpot is usually straightforward. The harder part is everything else that depends on it, such as website forms, newsletters, meeting links and automations. If one of those gets missed, you could lose new leads for days before anyone notices.
 
-The contact form was a HubSpot form. So was the one on the pricing page, the newsletter box in the footer and the pop-up somebody made in 2023.
-
-That's what makes leaving HubSpot different from leaving most CRMs. The contacts are the easy bit. But HubSpot tends to be in your website, your newsletter and your automations as well, and those don't come along in a file.
+This guide will help you plan the whole move. You'll see what HubSpot's exports leave out, how to get your data, how to schedule the work around your renewal date, and what to check before you let the subscription end.
 
 **To migrate from HubSpot, list everything that touches it (forms, newsletters, workflows, meeting links), turn off auto-renewal, and export contacts, companies and deals with all properties and associations. Import them into the new CRM, run both for two weeks, replace the website forms, and only then let the subscription end. Notes and emails need a separate plan, because the normal export doesn't include them.**
 
-## First, Three Questions
+## Three questions to answer first
 
-**When does your contract renew?** HubSpot doesn't allow cancellations in the middle of a commitment. You turn off auto-renewal, keep paying until the end of the term, and drop to the free tools on that date. So your renewal date is your deadline, and nearly everything in this guide counts back from it.
+**When does your contract renew?** HubSpot doesn't allow cancellations in the middle of a commitment. You turn off auto-renewal, keep paying until the end of the term, and move to the free tools on that date. That makes your renewal date the deadline for the whole project.
 
-**Which part are you leaving?** Some people only want a different CRM for sales and are perfectly happy with HubSpot for the newsletter. You can do that. It means keeping two systems in step, though, so be honest about whether anyone will.
+**Which part of HubSpot are you leaving?** Some teams only want a different CRM for sales and are happy with HubSpot for the newsletter. That can work well, as long as someone is responsible for keeping the two systems in step.
 
-**What's plugged into it?** Look at the next section before you answer "nothing".
+**What's connected to it?** The answer is usually longer than people expect, so the next section shows you how to list it.
 
-If you haven't picked the new CRM yet, start with our [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/) and come back.
+If you haven't chosen a new CRM yet, compare the [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/) first and then come back to this plan.
 
-## Make the List
+## Make a list of everything in HubSpot
 
-Our example company makes industrial label printers. Nine people, three in sales, 6,200 contacts, 140 open deals, and four years of HubSpot. They sat down for an hour and wrote out everything with HubSpot in it:
+Say you make industrial label printers. You have nine people, three of them in sales, and four years of data in HubSpot. An hour with the team gives you a list like this:
 
 ```graphic
 kind: table
-# What's really in there
+# What's in the account, and what to do with it
 What | How many | What happens to it
 Contacts, companies, deals | 6,200, 1,900 and 140 open | [+ Export and import]
 Notes and logged emails | 4 years of them | [~ Separate plan]
@@ -47,71 +45,74 @@ Meeting links in signatures | 3 | [- Replace]
 Newsletter | 1, monthly | [- Needs a new home]
 ```
 
-Two things about that table. First, "61, of which 14 are used" is normal. HubSpot makes it easy to add a property, and nobody ever deletes one. Moving is your chance to leave 47 of them behind.
+Two things in this table are worth a closer look.
 
-Second, the red rows. None of them is hard. Each one takes an hour or less. But every one of them fails silently, a week after you've stopped thinking about it.
+**Unused properties are common.** Properties are easy to add and rarely removed, so a long list builds up over the years. A move is a good time to leave the 47 you don't use behind.
 
-## What the Export Leaves Out
+**The red rows need the most attention.** Each item is a small job, but a problem with one of them can go unnoticed. A form that stops working doesn't send a warning, for example. You just stop hearing from new leads.
 
-HubSpot lets you export your records on every plan. [The file](https://knowledge.hubspot.com/import-and-export/export-records) has the property values and which records belong together. It doesn't have your activities: the notes, emails and calls on the timeline.
+## What the HubSpot export leaves out
 
-You'd think the full backup would fix this. It doesn't. HubSpot says the [CRM backup](https://knowledge.hubspot.com/object-settings/back-up-crm-data) covers contacts, companies, deals, tickets, tasks and more, but leaves out associations and activity data. So the backup is a safety net for your fields, and the export is what you'll import from.
+HubSpot lets you export your records on every plan. [The file](https://knowledge.hubspot.com/import-and-export/export-records) has the property values and shows which records belong together. It doesn't include activities, which are the notes, emails and calls on the timeline.
 
-For the history, you have four options:
+The full backup doesn't fill that gap. HubSpot says the [CRM backup](https://knowledge.hubspot.com/object-settings/back-up-crm-data) covers contacts, companies, deals, tickets, tasks and more, but leaves out associations and activity data. Keep a backup as a safety copy of your fields, and use the export for the import itself.
 
-1. **Use the new CRM's HubSpot importer, if it has one.** These connect directly and can bring notes along. Ask which activities they bring. "Everything" is not an answer.
-2. **Connect your mailboxes to the new CRM.** Your emails still live in Gmail or Outlook. A CRM that syncs past emails will rebuild most of the conversation history by itself, which is why this is the step I'd do first.
-3. **Export single contacts.** HubSpot can export one person with all their activities. Too slow for 6,200, fine for your 20 most important customers.
-4. **Ask a developer to use the API.** Worth it if you have years of call notes that exist nowhere else.
+You have four options for bringing over the history:
 
-Most small teams are fine with one and two.
+1. **Use the new CRM's HubSpot importer, if it has one.** An importer connects directly and may bring notes along. Ask the vendor for a list of the activity types it covers, because this varies.
+2. **Connect your mailboxes to the new CRM.** Your emails are still in Gmail or Outlook. A CRM that syncs past emails can rebuild much of the conversation history for you, so it's a good step to do early.
+3. **Export single contacts.** HubSpot can export one person with all their activities. It's too slow for 6,200 people, but manageable for your 20 most important customers.
+4. **Ask a developer to use the API.** This is worth the cost if you have years of call notes that exist nowhere else.
 
-## Get Your Data Out of HubSpot
+For most small teams, the first two options are enough.
 
-You need export permission in HubSpot for this.
+## How to export your data from HubSpot
+
+You'll need export permission in HubSpot for these steps.
 
 ```steps
-1. Open the records: Go to CRM, then Contacts, and open the All contacts view. HubSpot may tuck CRM under More.
+1. Open the records: Go to CRM, then Contacts, and open the All contacts view. CRM may be listed under More.
 2. Open View settings: It's the icon in the upper right. Under Sharing, select Export.
 3. Pick CSV: It has no column limit, and it's the only format that can include all associated records.
 4. Click Customize: Choose all properties and associations on records. Tick the box for all email addresses, or you'll only get each contact's main one.
-5. Export: HubSpot emails you a download link. It stops working after 30 days, so save the file now.
+5. Export: HubSpot emails you a download link. It stops working after 30 days, so save the file right away.
 6. Repeat: Do the same for companies and for deals. Deals are exported one pipeline at a time.
 ```
 
-Then grab the things people forget:
+Three other things are easy to overlook:
 
-- **People who unsubscribed.** They're in the contacts export. Bring that column with you. Emailing someone who opted out because "the new system didn't know" is a bad look and, in many places, illegal.
-- **Your workflows.** HubSpot can export a spreadsheet with a list of them. It tells you which ones exist, not how they work, so take screenshots of the ones you'll rebuild.
-- **Your lost deals.** Import them too. "Not this year" turns into a yes more often than you'd think, and you'll want to know what you quoted.
+- **People who unsubscribed.** They're included in the contacts export, so make sure that column comes with you. Emailing someone who has opted out damages trust, and it's illegal in many places.
+- **Your workflows.** HubSpot can export a spreadsheet that lists them. The list tells you which ones exist but doesn't explain how they work, so take screenshots of the ones you plan to rebuild.
+- **Your lost deals.** Import these as well. A buyer who said "not this year" may come back, and you'll want to know what you quoted.
 
-## Clean Before You Carry
+## Clean your data before you import it
 
-Moving day is the best day to throw things away. Open the contacts file and be a little ruthless.
+It's much easier to clean a spreadsheet than a new CRM that people already use. Start by sorting contacts by last activity.
 
-The label printer people sorted theirs by last activity. Of 6,200 contacts, 2,700 had done nothing in three years and never bought anything. They kept that file in a folder called "old HubSpot" and moved 3,500. Nobody has asked for the folder since.
+In the label printer example, 2,700 of the 6,200 contacts have had no activity in three years and never bought anything. You could save those in a separate file and import the other 3,500. If you ever need one of the older contacts, the file is still there.
 
-While you're in there: fill in missing email addresses for people you care about, since most CRMs match on email and may skip or duplicate anyone without one. And check that owners' addresses in HubSpot are the ones they'll use in the new CRM, so everyone still owns their own deals after the move.
+Two more checks will save time later:
 
-## The Plan, Counted Back From Renewal
+- **Fill in missing email addresses** for the people who matter to you. Most CRMs match records by email, and they may skip or duplicate a contact without one.
+- **Check the owners' email addresses.** They should be the same in HubSpot and in the new CRM, so each deal still belongs to the right person after the move.
+
+## An eight-week plan, counted back from your renewal
 
 Say the contract renews on September 1.
 
 ![An eight-week plan before a September 1 renewal: list and clean in July, import and run both CRMs in early August, swap forms in mid August, then switch off](plan.svg)
 
-A few notes on it.
+**Turn off auto-renewal early.** In HubSpot, click your account name in the top right, then Account & Billing, then Subscriptions, and look for Cancel auto-renewal. Nothing changes until the end of the term, and you can [turn it back on](https://knowledge.hubspot.com/account/how-do-i-cancel-my-hubspot-account) if you need more time. If you're only moving to a smaller plan, HubSpot asks for at least five business days' notice before the renewal.
 
-**Turn off auto-renewal early.** In HubSpot, click your account name in the top right, then Account & Billing, then Subscriptions, and look for Cancel auto-renewal. Nothing changes until the end of the term, and you can [turn it back on](https://knowledge.hubspot.com/account/how-do-i-cancel-my-hubspot-account) if the move goes badly. If you're only stepping down to a smaller plan, HubSpot wants to hear from you at least five business days before the renewal.
+**Import companies first, then contacts, then deals.** Contacts link to companies, and deals link to both, so this order lets each record find the ones it belongs to.
 
-**Import companies first, then contacts, then deals.** Each needs the one before it to hang on to.
+**Run both systems for two weeks, with one clear rule.** New information goes into the new CRM only, and HubSpot is for looking things up. If people enter data in both places, neither system will be complete.
 
-**Run both for two weeks, with one rule.** New things go in the new CRM only. HubSpot is for looking things up. If people type in both, you'll have two half CRMs instead of one full one.
+**Replace your forms one at a time.** Change one form, fill it in yourself, and confirm that the lead arrives in the new CRM with an owner. Then move on to the next. HubSpot warns that forms lose their paid features when the account is deactivated, and that its older call-to-action buttons stop working. Go through your older landing pages too, because those are the easiest to miss.
 
-**Swap forms one at a time.** Change one, fill it in yourself, watch the lead arrive in the new CRM with an owner on it. Then do the next. HubSpot warns that forms lose their paid features when the account is deactivated and that its older call-to-action buttons stop working altogether, so go through your landing pages, too. Especially the ones nobody remembers.
+## How to check that the move worked
 
-## How to Know It Worked
-
-Before you let go, check these. It takes an hour with two people.
+Set aside an hour with a colleague and go through this list before the subscription ends:
 
 - The number of companies, contacts and open deals matches your files
 - The total value of open deals matches HubSpot, to the dollar
@@ -121,19 +122,17 @@ Before you let go, check these. It takes an hour with two people.
 - Every form on the website creates a lead in the new CRM
 - The meeting links in everyone's signature open the right page
 
-The dollar check is the sneaky good one. If the totals differ, something's missing, and you'd never have noticed by scrolling.
+Comparing the total deal value is especially useful. A difference tells you right away that a deal is missing or an amount has changed, which is hard to see by scrolling through a list.
 
-## Moving From HubSpot to Omniscient
+## Moving from HubSpot to Omniscient
 
-[Omniscient](/integrations/) is our CRM, and it has a HubSpot importer. You find it in Settings, under Imports. Pick HubSpot, connect, and it brings companies, people, deals with their stages and owners, and notes on the records they belong to. Duplicates merge on the way in.
+[Omniscient](/integrations/) is an agentic CRM for B2B sales teams, and it has a built-in HubSpot importer. You'll find it in Settings, under Imports. After you connect HubSpot, it brings over companies, people, deals with their stages and owners, and notes on the records they belong to. Duplicates merge along the way.
 
-![The Imports page in Omniscient with HubSpot selected, a Connect HubSpot button and finished imports below](/assets/blog/product/import-hubspot.webp "Connect HubSpot, and the finished import shows what came over")
+![The Imports page in Omniscient with HubSpot selected, a Connect HubSpot button and finished imports below](/assets/blog/product/import-hubspot.webp "The Imports page, with a finished HubSpot import")
 
-What it doesn't bring: custom properties, workflows, sequences, and contacts that have no email address. So the 14 properties you use get recreated as fields, and your workflows get rebuilt, which is a decent moment to ask whether you still want all four. Connect your inbox before the import, and up to a year of past email lands on the right people.
+**What the importer doesn't bring:** custom properties, workflows, sequences, and contacts that have no email address. In the example, you'd recreate the 14 properties as fields and rebuild the four workflows. Connect your inbox before the import, and up to a year of past email will land on the right people.
 
-And here's when you shouldn't move to us: if your marketing team lives in HubSpot. We don't send newsletters or bulk marketing email, and a team that needs that every week should stay, or keep HubSpot for marketing and move only sales.
-
-If your team uses HubSpot's extension today, ours takes over that job. It shows a person's record beside LinkedIn and Gmail, and saves new people with their work email.
+If your team uses HubSpot's browser extension today, Omniscient has a similar one. It shows a person's record beside LinkedIn and Gmail, and saves new people with their work email.
 
 ![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "A person's full record in the side panel")
 
@@ -149,26 +148,38 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
+Plans run from $39 per seat a month on Email to $139 on Pro, billed yearly. For three salespeople, that's between $117 and $417 a month.
+
+**Who it suits:** sales teams that want lead finding, outreach and deals in one CRM, and don't rely on HubSpot's marketing tools.
+
+**Who should stay with HubSpot:** teams whose marketing runs on it. Omniscient doesn't send newsletters or bulk marketing email. If you need those every week, stay with HubSpot, or keep it for marketing and move only your sales team.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=hubspot-migration&start=crm
 ```
 
-## Don't Delete the Account Yet
+## Keep the old account for a few months
 
-When the term ends, you fall back to HubSpot's free tools and the account stays. Leave it there for a few months. It costs nothing, and someone will want to look up one thing from 2024.
+When the term ends, your account moves down to HubSpot's free tools and stays open. It costs nothing to keep, and it's helpful when somebody needs to look up an older detail.
 
-Then, once nobody has opened it for a quarter, delete it. And check the footer newsletter box one last time. It's always the footer.
+Once a quarter has passed without anyone opening it, you can delete it. Before you do, check your website one last time for leftover forms, including the newsletter box in the footer.
+
+## Conclusion
+
+A HubSpot migration goes well when you start from your renewal date and give the forms, workflows and history as much attention as the contacts. The export covers your records, a mailbox sync brings back much of the history, and two weeks with both systems gives you time to catch anything that's missing.
+
+Your first step can be a small one: look up your renewal date today, then book an hour with the team to list everything that touches HubSpot. With that list in hand, the rest of the plan is much easier to manage. We hope the move goes smoothly.
 
 ```faq
 Q: How long does it take to migrate from HubSpot?
 A: The data move itself is often a day. With cleaning, two weeks of running both systems and replacing forms, plan six to eight weeks for a small team. Larger setups with many workflows take longer.
-Q: Can I export everything from HubSpot?
+Q: Can you export everything from HubSpot?
 A: You can export records with their properties and associations on any plan. Notes, emails and calls aren't part of that file. They need an importer that supports them, single-contact exports or HubSpot's API.
-Q: Can I cancel HubSpot in the middle of my contract?
+Q: Can you cancel HubSpot in the middle of a contract?
 A: No. You can turn off auto-renewal at any time, and the subscription ends when the commitment term does. You're charged until then.
-Q: Will I lose my data when I cancel HubSpot?
+Q: Will you lose your data when you cancel HubSpot?
 A: Your account moves down to HubSpot's free tools after the cancellation date. Export everything and check the files before that day anyway, so you never have to depend on it.
-Q: Can I keep HubSpot for marketing and use another CRM for sales?
+Q: Can you keep HubSpot for marketing and use another CRM for sales?
 A: Yes, and it can be the right choice if the newsletter works well. Decide which system owns the contact details, and sync new leads into the sales CRM automatically.
 ```
 

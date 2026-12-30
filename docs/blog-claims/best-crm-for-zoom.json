@@ -184,7 +184,7 @@
     },
     {
       "id": "examples",
-      "claim": "60 webinar sign-ups, 12 licenses by the first of May and five minutes are illustrations",
+      "claim": "60 webinar sign-ups, 12 licenses by the first of May and five minutes for the settings check are illustrations",
       "status": "example",
       "evidence": "In the text, worded as 'let's say' and 'pretend'"
     },
@@ -247,6 +247,12 @@
       "claim": "Pipedrive Nova's notetaker joins Google Meet, Zoom or Teams as a visible participant, or a macOS and Windows desktop app transcribes without a bot joining",
       "status": "supported",
       "evidence": "https://support.pipedrive.com/en/article/nova (read December 30, 2026)"
+    },
+    {
+      "id": "team-cost",
+      "claim": "Three people a month: Close Essentials 3 x 35 = $105; HubSpot Professional 3 x 100 = $300 before the $1,500 onboarding fee. One Day AI Professional agent is 60 x 12 = $720 a year",
+      "status": "math",
+      "evidence": "Plan prices from each vendor's pricing page, as logged above"
     }
   ]
 }

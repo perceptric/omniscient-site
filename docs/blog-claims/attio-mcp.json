@@ -52,13 +52,13 @@
     },
     {
       "id": "omniscient",
-      "claim": "MCP on every plan, read only or read and write, owner or admin approves; five tools; Basic from $39 a seat a month billed yearly; 14-day trial; call write-ups and suggestions from Zoom, Meet and Teams",
+      "claim": "MCP on every plan, read only or read and write, owner or admin approves; five tools: search, get_record, list_records, update_record, add_note; Email plan from $39 a seat a month billed yearly; no Free plan; 14-day trial; call write-ups and suggestions from Zoom, Meet and Teams on Pro",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/mcp/ and https://tryomniscient.com/pricing/"
     },
     {
       "id": "example",
-      "claim": "A seller with around 40 open deals and two colleagues; 10 prompts with more than a month and 60 days",
+      "claim": "A seller with around 40 open deals and two colleagues; 10 prompts with more than a month and 60 days; prompt 5 before the meeting",
       "status": "example",
       "evidence": "Sample situation for the prompts"
     },
@@ -79,6 +79,30 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "attio-plans",
+      "claim": "Free $0 for up to 3 seats; Ultra from $1,000 a month billed annually, and SQL starts on Ultra; call intelligence and custom objects start on Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (docs/blog-tool-facts.md, read December 26, 2026)"
+    },
+    {
+      "id": "hubspot-more",
+      "claim": "Connector reads marketing emails, landing pages and reports; 10 records at a time; Super Admin approval for users who can't install apps; free for up to 2 users, Starter from $20 a seat, Professional $90 to $100 a seat plus $1,500 onboarding; sequences on Professional",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude, https://knowledge.hubspot.com/integrations/frequently-asked-questions-ai-connectors and https://www.hubspot.com/pricing/sales (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "close-more",
+      "claim": "Cards in Claude and ChatGPT; completing a task needs write destructive; Essentials $35 and Growth $99 per user a month billed annually; Workflows and Power Dialer from Growth; calls, texts and numbers billed on top; calling on every plan",
+      "status": "supported",
+      "evidence": "https://help.close.com/docs/mcp-server and https://www.close.com/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "folk-more",
+      "claim": "Standard $24 and Premium $48 per user a month billed yearly; deals from Premium; Standard shows the last 30 interactions; unlimited contacts, folkX and email, calendar and WhatsApp sync on every plan; 14-day trial, after which the account is blocked without an upgrade; MCP on every plan",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (docs/blog-tool-facts.md)"
     }
   ]
 }

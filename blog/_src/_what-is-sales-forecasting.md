@@ -11,39 +11,33 @@ summary: "What sales forecasting is, four ways to do it with the same example co
 
 # What Is Sales Forecasting? Methods and Examples
 
-Imagine you run a bakery, and it's 4 a.m. How many croissants do you make?
+Before you hire someone, order stock or commit to a new office, you need a realistic idea of how much money will come in. A sales forecast gives you that estimate, and you can make a useful one without special software or a background in finance.
 
-If you make too few, you'll be sold out by nine, and people will look at you with sad eyes. If you make too many, you'll be having croissants for dinner. Again.
-
-You can't know the right number. But you're not clueless either. You know what you sold last Saturday, you know there's a big order for the office on the corner, and you can see that it's raining. So you put those together and pick a number.
-
-That's a sales forecast. Businesses of every size do it, just with fewer croissants. If you want to hire someone in April, or order parts, or find out if you can relax a little, you need some idea of what's going to come in.
-
-Below, I'll explain what sales forecasting is and walk you through four ways to do it. We'll use the same company each time, so you can see how the answers compare. Then I'll help you make your first one, which should take about an hour.
+Here you'll find four forecasting methods, all applied to the same example company so you can compare the results. After that comes advice on which ones suit your business and a six-step plan for your first forecast, which should take about an hour.
 
 ## What is sales forecasting?
 
 **Sales forecasting is estimating how much you'll sell in a future period, like next month or next quarter. You base it on what you've sold before and the deals you're working on now.**
 
-A "deal" is a sale that might happen. Somebody's interested, but they haven't signed yet.
+A "deal" is a possible sale: someone is interested but hasn't signed yet.
 
-Your forecast will be wrong. I'm saying that now so you don't feel bad later. Everybody's is. A good forecast is only a little bit wrong, and it gets closer each time you do it.
+No forecast is exactly right, so don't be discouraged when your first one misses. The aim is to get close enough to make good decisions, and to get closer each time by learning from the difference.
 
 ## What's the difference between a forecast, a target, and a budget?
 
-These get mixed up all the time, so here's the short version:
+The three are related, and people often use them interchangeably:
 
 - **Target:** What you'd like to sell.
-- **Forecast:** What you think you'll sell.
+- **Forecast:** What you expect to sell.
 - **Budget:** What you plan to spend.
 
-It's fine if your target is higher than your forecast. That's what makes it a target. But build your budget on the forecast, because the landlord won't accept a target.
+It's fine for your target to be higher than your forecast, because a target is meant to stretch the team. Base your budget on the forecast, though, since your bills have to be paid from money that actually arrives.
 
-And if your forecast is always exactly the same as your target, somebody's being polite.
+If the forecast always matches the target exactly, check how it's being made. People may be reporting the number they think is expected of them.
 
 ## What are the main sales forecasting methods?
 
-There are four that I think are worth knowing:
+These four cover the needs of most small and mid-sized teams:
 
 ```graphic
 kind: cards
@@ -54,23 +48,23 @@ person | 3. Go deal by deal | Good if you have a small team and not many deals
 search | 4. Start from inquiries | Good if you have lots of similar, smaller sales
 ```
 
-Let's try all of them. Say you own a company that looks after elevators in apartment buildings. It's the end of March, and you want to know how much you'll sell from April to June.
+To compare them, say you own a company that maintains elevators in apartment buildings. It's the end of March, and you want to know how much you'll sell from April to June.
 
 ### Method 1: Look at last year
 
-This is the bakery method. You take the same period last year and adjust it.
+Take the same period last year and adjust it for how this year is going.
 
 Last April to June, you sold $150,000. So far this year, you're 10% ahead of last year.
 
 $150,000 × 1.10 = **$165,000**
 
-It takes two minutes, and it already includes your seasons. The problem is that it only looks backward. If you've lost a big customer or added a new service since then, last year doesn't know about it.
+This takes two minutes, and it already reflects your busy and quiet seasons. Its weakness is that it only looks backward. If you've lost a large customer or added a new service since then, you'll need to adjust the result yourself.
 
 ### Method 2: Use your deal stages
 
-A stage is a step in your sale, like "quote sent". The further along a deal is, the more likely you are to win it.
+A stage is a step in your sales process, such as "quote sent". The further along a deal is, the more likely you are to win it.
 
-So you add up the deals in each stage, and multiply by how often deals like that end up signed:
+Add up the deals in each stage, then multiply by how often deals at that stage end up signed:
 
 | Stage | Open deals | Value | You usually win | Forecast |
 |---|---|---|---|---|
@@ -79,34 +73,34 @@ So you add up the deals in each stage, and multiply by how often deals like that
 | Agreeing on terms | 5 | $60,000 | 75% | $45,000 |
 | **Total** | **26** | **$270,000** | | **$105,000** |
 
-This is called a **weighted pipeline**, and you'll come across it a lot.
+This is called a **weighted pipeline**, and many CRMs and sales teams use the term.
 
-Where do the percentages come from? From your own past. Look at the last year, find the deals that got as far as "quote sent", and count how many were signed. If it was four out of ten, that's your 40%.
+The percentages come from your own history. Look at the last year, find the deals that reached "quote sent", and count how many were signed. If it was four out of ten, your rate for that stage is 40%.
 
-You've probably noticed that $105,000 is a lot less than $165,000. That's because this method only knows about deals that exist today. Some of the buildings that will sign in June have an elevator that's still working perfectly.
+The result, $105,000, is much lower than the $165,000 from the first method. That's because this one counts only the deals you have today. Some of the buildings that will sign in June haven't contacted you yet.
 
 ### Method 3: Go deal by deal
 
-For this one, you sit down with your list and put every deal into one of three groups:
+Go through your list and place every deal in one of three groups:
 
 ```graphic
 kind: rows
 # The same 26 deals in three groups
 > Together they add up to $270,000
-Commit | [+ $60,000] | You'd be shocked if these didn't happen
-Likely | [~ $55,000] | Most of these should work out
-Possible | [= $155,000] | They could happen, but don't order the champagne
+Commit | [+ $60,000] | You're confident these will close in the period
+Likely | [~ $55,000] | Most of these should close
+Possible | [= $155,000] | They could close, but don't plan around them
 ```
 
-So you'd say, "We'll sell at least $60,000 from these, and probably around $115,000."
+You could then say, "We expect at least $60,000 from these deals, and probably around $115,000."
 
-The good thing about this method is that you know things a percentage doesn't. The manager of the building on Elm Street has already said yes, and she's only waiting for her board to meet on the 14th.
+The strength of this method is that it uses details a percentage can't include. You may know that a building manager has already agreed and is only waiting for a board meeting on the 14th.
 
-The bad thing is that we all get attached to our deals. Here's a question that helps: "What has the customer done this week?" If they've sent you floor plans, great. If the answer is about what you did, move the deal down a group.
+The risk is optimism, because it's natural to believe in deals you've worked hard on. One question helps you stay objective: "What has the customer done this week?" If they've sent you floor plans, that's real progress. If only your side has been active, move the deal down a group.
 
 ### Method 4: Start from inquiries
 
-If people contact you regularly, you can start there. Let's say you get 30 inquiries a month, you sign 20% of them, and the average contract is $9,000.
+If people contact you regularly, you can estimate sales from the number of inquiries. Say you get 30 a month, sign 20% of them, and the average contract is $9,000.
 
 30 × 20% = 6 new contracts a month
 
@@ -114,71 +108,69 @@ If people contact you regularly, you can start there. Let's say you get 30 inqui
 
 $54,000 × 3 = **$162,000** for the quarter
 
-This works well when you have lots of sales that look alike. If you only sign three huge contracts a year, skip it. You can't really sign 0.25 of a contract.
+This works well when you have many similar sales. It's a poor fit if you sign only three large contracts a year, because the monthly average (0.25 of a contract) tells you nothing about when the next one will arrive.
 
 ## Which sales forecasting method should you use?
 
-I'd use two and compare them.
+Use two and compare them. If they agree, you can be more confident in the result. If they don't, the gap shows you what to look into.
 
-For the elevator company, last year says $165,000 and the inquiries say $162,000. Those are really close, which is a good sign.
+For the elevator company, last year suggests $165,000 and the inquiries suggest $162,000. Two different methods giving nearly the same answer is a good sign.
 
-Your open deals say $105,000. So around $60,000 would have to come from people who haven't called you yet. Does that usually happen between April and June? If it does, I'd write down $160,000 and feel pretty good about it.
+The open deals suggest $105,000, so around $60,000 would have to come from people who haven't called yet. Check whether that usually happens between April and June. If it does, $160,000 is a reasonable forecast.
 
-If your two answers are far apart, don't split the difference. Find out why they disagree. Maybe you had one giant job last spring that won't come back. That's really helpful to know before you hire someone.
+When two results are far apart, look for the reason before you settle on a number. Perhaps you had one very large job last spring that won't repeat. Taking the midpoint would hide that, and you'd want to know it before hiring someone.
 
-And what if you've just started and you don't have a last year? Then go deal by deal, be strict with yourself, and only spend based on the "commit" group.
+If your business is new and you have no earlier year to compare with, go deal by deal. Be strict about what you call "commit", and plan your spending around that group only.
 
 ## How do you make a sales forecast?
 
-Get a coffee and your list of deals. If you have fewer than 30 of them, you can do this in about an hour:
+All you need is your list of deals. With fewer than 30 of them, you can finish in about an hour:
 
 ```steps
 1. Write down every open deal: The name, the value, the stage, when you last talked, and when you think it'll close.
-2. Take out the ones that are over: If there's been no contact for two months and there's no next step, it can go.
+2. Take out the ones that are over: If there's been no contact for two months and there's no next step, remove it.
 3. Check the dates: If a sale usually takes you ten weeks, a deal from last Tuesday won't close this month.
 4. Pick one method: Use your stages, or sort the deals into commit, likely, and possible.
 5. Compare it with last year: If it's very different, see if you can explain why.
 6. Save it with today's date: You'll want to look at it again when the period is over.
 ```
 
-Step two can hurt a bit. You'll feel better afterwards, I promise.
+Step two can be hard, because it often makes the total smaller. It's still worth doing, since the deals that remain are the ones you can plan around.
 
 ## How do you get better at forecasting?
 
-By doing step six. Most people skip it, and it's the one that teaches you the most.
+The most useful habit is going back to the forecast you saved in step six and comparing it with what happened.
 
-Say you forecast $160,000, and you ended up selling $136,000. You were $24,000 too high.
+Say you forecast $160,000 and sold $136,000. You were $24,000 too high.
 
 $24,000 ÷ $160,000 = 15%
 
-If that happens once, it's just a rough quarter. If you're 15% too high again next time, you've learned something about yourself: you're an optimist. That's a nice thing to be, and now you can take 15% off.
+One miss may only reflect an unusual quarter. If you're 15% too high again next time, there's a pattern in how you estimate, and you can lower your next forecast by about the same amount.
 
-Then look at the deals that surprised you. Did you ever talk to the person who signs? Did the customer give you that closing date, or did you pick it because it was the end of the month? You'll probably see the same thing come up a few times.
+Then review the deals that surprised you. Did you ever speak to the person who signs? Did the customer give you the closing date, or did you choose it because it was the end of the month? The same cause will often appear more than once, and that tells you which question to ask earlier.
 
 ## What makes a sales forecast go wrong?
 
-These are the usual suspects:
+Most errors come from the data behind the forecast. Check these four first:
 
-- **Dates that keep moving.** If a deal has been "closing this month" since January, it isn't. Ask the customer when they'd really like to start.
-- **One huge deal.** Do your forecast once with it and once without it. If you can only hire someone when it comes in, wait until it comes in.
-- **Old amounts.** Three weeks ago, the customer said, "Maybe we'll only do two of the elevators." Your list still says five.
-- **Seasons.** In some lines of work, August is very quiet. Look at your last two years and see when yours slows down.
+- **Dates that keep moving:** If a deal has been "closing this month" since January, the date isn't realistic. Ask the customer when they'd like to start.
+- **One very large deal:** Make your forecast twice, once with it and once without it. If you can only afford a new hire when it closes, wait until it does.
+- **Old amounts:** A customer may have cut the project from five elevators to two on a call three weeks ago, while your list still says five.
+- **Seasons:** Some industries slow down in certain months. Look at your last two years to find yours.
 
-The old amounts are easy to fix, but only if somebody remembers to do it. A CRM can help with that. It's software that keeps your customers and deals in one place.
+Outdated amounts are simple to correct, as long as someone remembers to do it. A CRM, which is software that keeps your customers and deals in one place, can help with that part.
 
-We make one called [Omniscient](/product/meetings/). On the Pro plan, it reads the notes from your calls and suggests a new amount, close date, or next step for the deal. If you're not sure where a change came from, you can check what the customer said.
+[Omniscient](/product/meetings/), an agentic CRM for B2B teams, reads the notes from your calls on its Pro plan and suggests a new amount, close date or next step for the deal. Each suggestion shows what the customer said, so you can check where it came from.
 
-![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "The customer gave a new date on a call, so there's a new date for the deal")
+![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A suggested close date in Omniscient, based on what the customer said on a call")
 
-It has a forecast on that plan too. But if you only have ten deals, a spreadsheet will do the job just fine.
+Its forecast is also on the Pro plan, so the two lower plans won't cover this need. Pro makes sense if your team has regular sales calls and many open deals. If you only have about ten deals, a spreadsheet is enough.
 
 ## Final thoughts
 
-A sales forecast is a guess that's done its homework. You look at what happened before, you're honest about the deals you have, and you write down a number.
+A good sales forecast combines what happened before with an honest look at the deals you have now. It won't be perfect, and it will still give you a much better basis for decisions than a guess.
 
-Try a small one today, just for the next 30 days. Put a reminder in your calendar for a month from now, and see how close you were.
-
-If you're way off, that's all right. The baker didn't get the croissants right on the first Saturday either.
+Start small. Forecast the next 30 days, save the number, and set a reminder to compare it with your actual sales. The first comparison will teach you a lot about how you estimate, and each forecast after that gets a little easier.
 
 ```faq
 Q: What is sales forecasting in simple words?
@@ -189,8 +181,8 @@ Q: What is a weighted pipeline?
 A: It's the value of your open deals multiplied by how likely you are to win them. If you have $90,000 in quotes and you usually win 40% of them, they count as $36,000.
 Q: How accurate should a sales forecast be?
 A: There's no single number that's right for every business. Save each forecast, compare it with what you sold, and try to get a little closer every time.
-Q: How often should I update my sales forecast?
-A: Once a month is plenty for most small companies. It also helps to take a quick look every week at the deals that should close soon.
+Q: How often should you update your sales forecast?
+A: Once a month is enough for most small companies. It also helps to look each week at the deals that should close soon.
 ```
 
 ```cta

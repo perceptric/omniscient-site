@@ -11,27 +11,21 @@ summary: "What firmographic data is, seven examples, and how one extra column ca
 
 # What Is Firmographic Data? Examples and Uses
 
-Imagine companies had dating profiles.
+If you sell to other businesses, a few basic facts about a company can tell you whether it's likely to become a good customer. Those facts are called firmographic data, and you can find most of them for free.
 
-"Tile maker, founded in 1998. 120 employees. Lives in Porto, but travels to six countries for work. Recently grew a lot and is running out of parking spaces. Looking for something serious."
-
-You'd know pretty quickly if you two had a future together.
-
-That profile is what people call firmographic data. It's a clunky word for something really simple, and if you sell to other businesses, it's one of the most useful things you can know about them.
-
-I'll go over what it means, which details are worth collecting, and where to find them for free. Then we'll take a list of 90 customers, add one column, and find out something surprising.
+This article covers which details are worth collecting, where to look for them and what they can't tell you. It also works through a list of 90 customers to show how a single extra column can reveal which group is worth the most to your business.
 
 ## What is firmographic data?
 
 **Firmographic data is basic information that describes a company, like its industry, number of employees, revenue, and location.**
 
-You might know the word "demographic", which is the same idea for people. A person has an age and a job. A company has a founding year and an industry. Somebody took "firm" and "demographic", squished them together, and here we are.
+You might know the word "demographic", which is the same idea for people. A person has an age and a job title, while a company has a founding year and an industry. "Firmographic" combines "firm" with "demographic".
 
-Businesses use it to decide which companies to sell to, and to put similar ones in groups.
+Businesses use this data to decide which companies to sell to, and to put similar ones in groups.
 
 ## What are some examples of firmographic data?
 
-Here's our tile maker again, with what each detail tells you if you'd like to sell them something:
+Take a tile maker in Porto that sells in six countries. Here's what each detail tells you if you're thinking of selling to it:
 
 ```graphic
 kind: table
@@ -42,17 +36,17 @@ Employees | 120 | How many people might use your product
 Revenue | $24 million a year | Roughly what they can spend
 Location | Porto, Portugal | Language, time zone, and local rules
 Ownership | Part of a bigger group | Who might have the final say
-Age | Founded in 1998 | They may have some very old systems
-Growth | 120 people, up from 90 last year | Things are changing over there
+Age | Founded in 1998 | They may still use some older systems
+Growth | 120 people, up from 90 last year | They may need new tools, space, and equipment
 ```
 
-If you only have time for two, get the industry and the number of employees. They're the easiest to find, and they'll answer most of your questions.
+If you only have time for two, collect the industry and the number of employees. They're the easiest to find, and they answer the most common question: is this the kind of company you can help?
 
-Growth is the one I'd add next. Picture two companies with 120 people. One has had 120 people for ten years. The other hired 30 of them in the last twelve months, so it needs desks, laptops, and somebody to explain where the good coffee is. On paper they look the same, but only one of them is in a hurry.
+Growth is a good third choice. Picture two companies with 120 people each. One has been that size for ten years. The other hired 30 of them in the last twelve months, so it probably needs desks, laptops and new systems soon. They look the same by size alone, but the second is far more likely to be buying now.
 
 ## Firmographic, demographic, or technographic?
 
-These three get mixed up all the time, so here's a cheat sheet:
+These three terms are easy to confuse. Here's how they differ:
 
 | | What it describes | Examples |
 |---|---|---|
@@ -60,17 +54,17 @@ These three get mixed up all the time, so here's a cheat sheet:
 | Firmographic | A company | Industry, size, revenue, location |
 | Technographic | The tools a company uses | Its CRM, online store, or accounting software |
 
-They work well together. Firmographics help you find the right company. Technographics tell you what software you'd need to work with. And then you still need to know a person, because a company has never answered an email.
+They work well together. Firmographics help you find the right company, and technographics tell you what software your product would need to work with. You'll still need details about a person, since that's who will read your message and make the decision.
 
 ## What is firmographic data used for?
 
-There are four things you'll probably use it for. The first one is the most fun.
+There are four common uses. The first is the best place to start, because it only needs the customers you already have.
 
 ### Finding out who your best customers are
 
-This is called firmographic segmentation. Segmentation is just putting similar things into groups, like sorting laundry.
+This is called firmographic segmentation, which means putting similar companies into groups so you can compare them.
 
-Let's say you rent coffee machines to offices, and you have 90 customers. You add one column to your list, the number of employees. Then you sort by it and look at last year:
+Say you rent coffee machines to offices, and you have 90 customers. You add one column to your list, the number of employees. Then you sort by it and look at last year:
 
 | Employees | Customers | Each pays per year | Left last year |
 |---|---|---|---|
@@ -78,34 +72,34 @@ Let's say you rent coffee machines to offices, and you have 90 customers. You ad
 | 20 to 99 | 35 | $4,800 | 2 |
 | 100 to 500 | 15 | $11,000 | 3 |
 
-If someone asked you who your customers are, you'd say small offices. There are 40 of them, and they call you the most.
+At first glance, small offices look like your core business, because there are 40 of them.
 
-But 12 of those 40 left last year. That's 30%. In the middle group, only 2 out of 35 left, which is about 6%.
+But 12 of those 40 left last year, which is 30%. In the middle group, only 2 out of 35 left, or about 6%.
 
-Now look at the money:
+The revenue tells a similar story:
 
 - The 40 small offices pay you $48,000 a year in total
 - The 35 middle ones pay you $168,000
 
-So your best customers are the ones you hardly think about, because they're happy and they never call. You'd want to find more of those. And all it took was one column.
+The middle group brings in more than three times as much and rarely leaves, so it's the one to find more of. You learned that from one extra column.
 
 ### Building a list of new companies
 
-Once you know which group to look for, you can describe it: "Architecture firms with 20 to 99 employees in Ohio."
+Once you know which group to look for, you can describe it in terms a search tool understands: "Architecture firms with 20 to 99 employees in Ohio."
 
-That's something you can search for. "Nice companies who like coffee" isn't, sadly.
+A specific description like that gives you a list you can use. A vague one, such as "offices that like good coffee", can't be searched for.
 
 ### Sending leads to the right person
 
-Many teams split their leads up. Ana takes companies under 100 people, Ben takes the bigger ones, and Katja takes everyone in Germany.
+Many teams divide their leads by size or region. Ana might take companies under 100 people, Ben the bigger ones, and Katja everyone in Germany.
 
-It only works if you know the size and the country before the lead arrives on somebody's desk. Otherwise everyone waits for everyone else.
+This works when the size and country are known as soon as a lead arrives. If they aren't, the lead waits while people work out who it belongs to, and the customer waits too.
 
 ### Writing something that fits
 
-An office of 15 wants to know if the machine fits next to the sink. An office of 400 wants to know who refills it on the third floor.
+An office of 15 may want to know whether the machine fits in a small kitchen. An office of 400 is more likely to ask who refills it on each floor.
 
-It's the same coffee, but you'd start those two emails very differently.
+The product is the same, but each office will respond to a different opening. Company size helps you choose the right one.
 
 ## Where can you find firmographic data?
 
@@ -113,15 +107,15 @@ You can get most of it for free:
 
 - **Their website:** Try the About page, and look for the address at the bottom.
 - **LinkedIn:** The company page shows the industry, location, and number of employees. That number is based on who says they work there, so it's an estimate.
-- **Public registers:** Many countries publish company records, and some include yearly accounts. It's not exciting reading, but it's often the best source for revenue.
-- **Job ads:** You'll see where they're hiring and how quickly.
+- **Public registers:** Many countries publish company records, and some include yearly accounts. Where accounts are available, they're often the best source for revenue.
+- **Job ads:** These show where a company is hiring and how quickly.
 - **Your CRM or a data tool:** These look it up and fill it in for you. That's called data enrichment.
 
-Be careful with revenue. Private companies often don't share it, so tools have to guess. If one tells you "$10M to $50M", that's a polite way of saying it doesn't know. The number of employees is usually a better thing to sort by.
+Be careful with revenue figures. Private companies often don't share theirs, so tools have to estimate, and a range as wide as "$10M to $50M" tells you very little. The number of employees is usually a better detail to sort by.
 
-If you'd like this filled in for you, that's something our CRM does. When you save a company in [Omniscient](/product/clean-data/), its industry, size, and location get added. You can also create your own fields, like "number of kitchens".
+[Omniscient](/product/clean-data/) is one example of a CRM that fills these details in. When you save a company, its industry, size, and location are added. You can also create your own fields for details that matter in your business, such as the number of kitchens.
 
-![A list of companies in Omniscient with their details in columns](/assets/blog/product/companies-list.webp "Each detail is a column, and you can add your own")
+![A list of companies in Omniscient with their details in columns](/assets/blog/product/companies-list.webp "The companies list in Omniscient, with one column for each detail")
 
 ## How to use firmographic data in five steps
 
@@ -135,13 +129,13 @@ You can do this with a spreadsheet and a free afternoon:
 5. Use it: Compare your new leads and your ads with that sentence.
 ```
 
-For the groups, pick numbers that mean something in your business. In our coffee example, 20 is a good place to split, because that might be when an office stops sharing one sad little machine. A data tool will have its own ranges, and they may not match yours.
+Choose group sizes that mean something in your business. In the coffee example, 20 is a sensible place to split if that's when an office usually outgrows a single small machine. A data tool will have its own ranges, and they may not match yours.
 
 ## What are the limits of firmographic data?
 
-It tells you what a company looks like. It won't tell you what's going on there this week.
+It describes what a company looks like in general. It won't tell you what's happening there this week.
 
-Say there are two tile makers with 120 people. One just had its coffee machine break in front of a big client. The other signed a three-year contract with somebody else last month. Their profiles look identical.
+Say there are two tile makers with 120 people each. At one, the coffee machine has just broken down. The other signed a three-year contract with another supplier last week. Their profiles look identical, but only one is worth calling today.
 
 ```graphic
 kind: cols
@@ -155,17 +149,17 @@ col: What happened last week
 - The other signed with someone else
 ```
 
-To tell them apart, you need something that happened. It could be a job ad, a new office manager, or a visit to your website. Or you could call and ask, which still works surprisingly well.
+To tell them apart, you need a recent event. It could be a job ad, a new office manager, or a visit to your website. A short phone call can tell you as well.
 
-So use firmographics to choose who goes on your list. Then use what's happening to choose who you call today.
+A practical approach is to use firmographics to choose who goes on your list, then use recent events to choose who you contact first.
 
-There's one more thing to keep in mind. A small group of customers can fool you. If you've only got three customers in an industry and all of them are happy, that's nice, but I wouldn't change your whole plan over it.
+Small groups also call for some caution. If you have only three customers in an industry and all of them are happy, that's encouraging, but it isn't enough evidence to change your whole plan. Wait until you have more before you rely on the pattern.
 
 ## Final thoughts
 
-Firmographic data is a company's dating profile. It won't tell you everything, but you'll know if it's worth saying hello.
+Firmographic data gives you a quick way to judge whether a company resembles the customers you serve best. It works best alongside a recent reason to get in touch.
 
-If you do one thing after reading this, add "number of employees" to your customer list and sort by it. Then look at who left last year. You might find out that your favorite customers and your best customers are two different groups.
+A good first step is to add "number of employees" to your customer list, sort by it, and look at who left last year. You may find that your largest group of customers and your most valuable group are different. Knowing that will help you spend your time where it counts.
 
 ```faq
 Q: What is firmographic data?
@@ -176,7 +170,7 @@ Q: What is firmographic segmentation?
 A: It means putting companies into groups by things like size or industry. Then you can see which groups buy the most, stay the longest and leave the soonest.
 Q: What is the difference between firmographic and technographic data?
 A: Firmographic data describes the company itself. Technographic data describes the software and tools it uses.
-Q: Where can I find firmographic data for free?
+Q: Where can you find firmographic data for free?
 A: Try company websites, LinkedIn pages, public business registers and job ads. If your list has fewer than 100 companies, you can do it by hand in an afternoon or two.
 ```
 

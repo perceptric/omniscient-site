@@ -5,57 +5,82 @@ target_keyword: "solution selling"
 meta_description: "Solution selling means finding out what's wrong first, then putting together the fix instead of pitching a product. Follow the six steps with one full example."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "How to sell the fix for a problem instead of a product, step by step, with one example from start to finish."
 ---
 
 # What Is Solution Selling? Process and Examples
 
-Nobody wakes up wanting a dehumidifier. They wake up wanting the bread to stop going moldy in the storeroom.
+Some customers know exactly which product they want. Others know only that something is going wrong. Solution selling is a method for that second group, where your most valuable contribution is finding the cause.
 
-If you walk in and talk about the dehumidifier, with its 40-liter tank and three fan speeds, the baker will nod politely and compare it with the cheaper one online. If you walk in and talk about the bread, you're the first person all year who's understood.
+This guide explains how solution selling differs from selling a product, then follows one sale through all six steps with the numbers included. It also covers when the method is worth the time and when a quick quote serves the customer better.
 
-**Solution selling is a sales approach where you diagnose a customer's problem first and then put together a combination of products and services that solves it.** You're selling the dry storeroom. The dehumidifier is in there somewhere, along with a door seal, someone to install it and a check in the fall.
+**Solution selling is a sales approach where you diagnose a customer's problem first and then put together a combination of products and services that solves it.** For example, a bakery whose bread goes moldy in the storeroom may need a dehumidifier, a new door seal, installation and a yearly check. What the bakery is paying for is a dry storeroom.
 
 ## How is it different from selling a product?
 
 | | Product | Solution |
 |---|---|---|
-| The customer says | "I need a dehumidifier" | "My bread goes moldy" |
-| You offer | Model A, B or C | Whatever makes it stop |
+| The customer says | "We need a dehumidifier" | "Our bread goes moldy" |
+| You offer | Model A, B or C | Whatever combination fixes the cause |
 | They compare you with | Other dehumidifiers | Other ways to fix it, or living with it |
 | Conversation is about | Features and price | What it costs them today |
-| You're responsible for | The machine working | The bread |
+| You're responsible for | The machine working | The bread staying fresh |
 
-That last row is what customers are paying for, and it's what makes this harder. If you sell a solution, "well, the machine works fine" isn't an answer when there's still mold.
+The last row is what customers value most, and it also makes the approach more demanding. If the bread still goes moldy, a working machine isn't enough. You've agreed to solve the problem, so you'd need to go back and find out what else is causing it.
 
 ## The solution selling process, with an example
 
-Say you do climate control for small food producers. A cheese maker with a cellar gets in touch. Let's follow it.
+Say you do climate control for small food producers, and a cheese maker with a cellar gets in touch. Here's how the sale could go.
+
+```graphic
+kind: cards
+# Solution selling in six steps
+search | 1. Know the usual problems | What tends to go wrong in this field?
+person | 2. Diagnose | What's causing it here?
+money | 3. Work out the cost | What does the problem cost each year?
+check | 4. Agree on "fixed" | What result does the customer want?
+gear | 5. Put it together | Which parts are needed, and from whom?
+chart | 6. Agree on proof | How will you both know it worked?
+```
 
 ### Step 1: Know the usual problems
 
-Before you talk to anyone, know what tends to go wrong in their kind of business. For cheese cellars, that's temperature swings when the door opens, humidity in summer, and nobody noticing until morning.
+Before you talk to a customer, learn what tends to go wrong in their kind of business. For a cheese cellar, that could be temperature changes when the door opens, high humidity in summer, or faults that nobody notices until morning.
 
-You're not going to recite it. It means you'll recognize it when you hear it.
+Use this knowledge to ask better questions and to recognize a familiar pattern. Let the customer describe their own situation before you suggest a cause.
 
 ### Step 2: Diagnose
 
-Ask what's happening, then keep going until you've found the cause.
+Ask what's happening, then keep asking until you find the cause:
 
-> "We lose some wheels every summer." *How many?* "Maybe 60 out of 800." *All summer?* "Mostly July. And always the top shelves." *Who's in the cellar in July?* "Oh, that's when we do tours."
+> **Customer:** We lose some wheels every summer.
+>
+> **You:** How many?
+>
+> **Customer:** Maybe 60 out of 800.
+>
+> **You:** Is that spread over the whole summer?
+>
+> **Customer:** Mostly July. And always the top shelves.
+>
+> **You:** Who's in the cellar in July?
+>
+> **Customer:** That's when we run tours.
 
-Tours. Twelve visitors at a time, the door open for five minutes, warm air going straight to the top shelves. If you'd sold them a bigger cooling unit in the first ten minutes, they'd still be losing cheese.
+The tours turn out to be the cause. Twelve visitors come in at a time, the door stays open for five minutes, and warm air reaches the top shelves. A larger cooling unit, suggested in the first ten minutes, would have left that cause in place.
 
 ### Step 3: Work out what it costs
 
-60 wheels at $90 each is $5,400 every summer. Do that sum together, on their paper, with their numbers.
+60 wheels at $90 each is $5,400 every summer. Do this calculation together, using the customer's own figures.
 
-It helps in two ways. They see how big the problem is, and you see how big a solution can sensibly be. Nobody should pay $30,000 to stop losing $5,400.
+It helps both of you. The customer sees the size of the problem, and you see how much a solution can reasonably cost. Spending $30,000 to prevent a yearly loss of $5,400 would be hard to justify.
 
-### Step 4: Picture it fixed
+### Step 4: Agree on what "fixed" means
 
-Ask what "solved" would look like. "I'd like to do more tours and not think about it." So they don't want fewer visitors. Good thing you asked, because the cheapest fix would have been to stop the tours.
+Ask the customer to describe the result they want. In this case, they say, "We'd like to run more tours without worrying about the cheese."
+
+That answer changes the plan. Ending the tours would have been the cheapest fix, but the customer wants the opposite, so your solution has to work with the door opening more often.
 
 ### Step 5: Put the solution together
 
@@ -69,51 +94,47 @@ Two sensors with an alarm | Sends a text at night if something's off | You
 Check-up in June | Before the first tour | You
 ```
 
-Total: $3,800. One of the four isn't even yours. If you leave the door out because you don't sell doors, the whole thing doesn't work, so say so and give them the builder's number.
+The total is $3,800. One of the four parts comes from another company, and the solution won't work without it. Explain that openly and share the builder's contact details. The customer gets a complete fix, and you show that your advice goes beyond what you sell.
 
 ### Step 6: Show that it'll work, then agree how you'll know
 
-"Let's say that by the end of August you've lost fewer than 15 wheels. Would you call that fixed?" 45 wheels saved at $90 is $4,050, so it's paid for itself in one summer.
+Set a clear measure together: "Let's say that by the end of August you've lost fewer than 15 wheels. Would you call that fixed?" That would save at least 45 wheels. At $90 each, that's $4,050, so the $3,800 would be paid back in one summer.
 
-Write that number down. In September, call and ask. If it's 11, you've got a very happy customer and a story to tell the next cheese maker. If it's 40, you've got something to fix, and it's better that you called first.
+Write the target down, then call in September to check the result. If they lost 11, the solution worked, and you have a good example to share with the next cheese maker. If they lost 40, you can start fixing it, and your call shows that you stand behind the work.
 
 ## When solution selling works, and when it doesn't
 
-**It works when** the problem has several causes, the customer isn't sure what they need, a wrong choice would be expensive, and there's more than one part to it.
+**It works well when** the problem has several causes, the customer isn't sure what they need, a wrong choice would be expensive, or the answer has more than one part.
 
-**It doesn't when** they already know. Plenty of buyers have read everything, compared six options and want a price for the B model. Starting a diagnosis with "so, tell me about your challenges" will annoy them. Give them the price, and ask one question: "Mind if I ask what made you pick B?" If it's the right choice, you're done.
+**It's less useful when** the customer has already done their research. Someone who has compared six options and wants a price for model B will find a long diagnosis frustrating. Give them the price, then ask one question: "What made you choose B?" If their reasons are sound, you can go straight to the order.
 
-It's also too much for small purchases. Two hours of diagnosis for a $50 fan isn't kind to anyone.
+It also takes too much time for small purchases. Two hours of questions for a $50 fan costs both of you more than the fan is worth.
 
 ## Common mistakes
 
-**Calling it a solution when it's a product.** "Dehumidification solutions" is a dehumidifier in a suit.
-
-**Diagnosing only what you can sell.** If all you have is fans, everything looks like stale air. Say it when the answer lies elsewhere.
-
-**Stopping at the first answer.** "It's too warm" was true. The tours were the reason.
-
-**Building a palace.** Four parts are fine. If your solution has 14, the customer can't tell what they're paying for, and you can't either.
-
-**Leaving after the invoice.** You promised a result. Go and see if it happened.
+- **Using the word without the work.** Calling a dehumidifier a "dehumidification solution" doesn't change what the customer gets. The diagnosis is what makes it a solution.
+- **Diagnosing only what you can sell.** If you offer fans, it's easy to see airflow as the cause of every problem. Tell the customer when the answer lies with someone else.
+- **Stopping at the first answer.** "It's too warm" was true in the cheese cellar, but the tours were the reason. Keep asking until you know what's behind the symptom.
+- **Making the solution too large.** Four parts are easy to explain. With 14, the customer will struggle to see what each one contributes, and approval gets harder.
+- **Leaving after the invoice.** You agreed on a result, so check that it happened. That follow-up is also a natural time to talk about what else they need.
 
 ## Solution selling or consultative selling?
 
-They're close relatives. **Consultative** describes how you behave: like an advisor, with the customer's interest first. **Solution selling** describes what you deliver: a diagnosed problem and a package that fixes it. If you're doing the second one well, you're almost certainly doing the first.
+The two are closely related, and many salespeople use both. **Consultative selling** describes how you behave: as an advisor who puts the customer's interest first. **Solution selling** describes what you deliver: a diagnosed problem and a package that fixes it. It's hard to do the second well without the first.
 
-## Keep the diagnosis
+## Keep a record of the diagnosis
 
-Everything in this process rests on details someone told you: top shelves, July, tours, 60 wheels. By September you'll have spoken with 30 other people, and the details will have blended into one large cheese.
+This process depends on details the customer told you: the top shelves, July, the tours, 60 wheels. By September you may have spoken with 30 other people, and those details are easy to mix up or forget.
 
-It helps if they're written down where you'll find them. [Omniscient](/product/omniscience/) keeps what was said in calls and emails on the customer's record, with the quote and the date. So when you call in September, you can read "always the top shelves" and ask about exactly that. And if a different cheese maker calls next year, you can [ask](/product/ask-ai/) which customers had the same problem and what you did.
+Write them down where you and your colleagues can find them. [Omniscient](/product/omniscience/), an agentic CRM for B2B teams, keeps what was said in calls and emails on the customer's record, with the quote and the date. When you call in September, you can read the line about the top shelves and ask about exactly that. If another cheese maker calls next year, you can [ask](/product/ask-ai/) which customers had the same problem and what was done about it. Those questions are part of its Pro plan, so for a few projects a year, a well-kept shared document may be the more economical choice.
 
-![A customer record in Omniscient with facts from calls and emails](/assets/blog/product/company-record.webp "The details that make the diagnosis, kept with the customer")
+![A customer record in Omniscient with facts from calls and emails](/assets/blog/product/company-record.webp "The details behind a diagnosis, kept with the customer")
 
 ## Conclusion
 
-Solution selling is finding the tours. Ask past the first answer, work out what the problem costs, bring together whatever fixes it, and check that it did.
+Solution selling asks you to look past the first answer, work out what the problem costs, combine whatever is needed to fix it, and confirm that it worked. It takes more effort than quoting a price, and it's well suited to customers who can't name the cause themselves.
 
-Think of the last customer who asked you for a product by name. Do you know what they needed it for? If not, that's a nice reason to call them.
+To try it, think of the last customer who asked you for a product by name. If you don't know what they needed it for, give them a call and ask. You may be able to help with more than the item they ordered.
 
 ```faq
 Q: What is solution selling?

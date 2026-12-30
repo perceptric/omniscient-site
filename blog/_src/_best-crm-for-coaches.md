@@ -11,75 +11,66 @@ summary: "The 9 best CRMs for coaches who work alone or in a small team, and wha
 
 # 9 Best CRMs for Coaches in 2027
 
-You've just finished your fourth session of the day. You were great. Someone had a breakthrough.
+When your day is full of sessions, new enquiries can easily wait too long for a reply. Someone fills in your contact form on Tuesday, you see it the following week, and by then they may have chosen another coach.
 
-Then you check your phone, and there's a message from a person who filled in your contact form. Last Tuesday. They were finally ready to work with a coach, and they've had a week to find a different one.
+A CRM helps you avoid that. It keeps your enquiries, clients and past clients in one place, and reminds you who to write to next.
 
-It's a little ironic, right? You help people follow through for a living, and your own follow-ups are on the back of an envelope.
-
-A CRM can help with that. It's a tool that keeps your enquiries, clients, and past clients in one place, and reminds you who to write to.
-
-I'll go over the 9 best CRMs for coaches, with what one person would pay for each. Most coaches work alone, so a price for "teams of ten" isn't much use to you.
-
-We also make Omniscient, which is one of the nine. It doesn't do bookings or payments, so I'll point you to other tools if that's what you're missing.
+This guide will help you choose one that suits the way you find clients. It covers 9 CRMs, with their main features, strengths and drawbacks. Since most coaches work alone, the prices are for one person.
 
 ## Do you need a CRM or a coaching platform?
 
-Let's sort this out first, because it could save you from reading the rest.
+It's worth settling this first, because the two solve different problems.
 
-**A coaching platform runs the work you already have.** It's for bookings, packages, payments, and worksheets. Practice, Paperbell, and CoachAccountable are a few well-known names. I haven't reviewed them, but if you spend your evenings chasing invoices, look there first.
+**A coaching platform runs the work you already have.** It handles bookings, packages, payments and worksheets. Practice, Paperbell and CoachAccountable are well-known examples. They aren't covered in this guide, but if invoices and scheduling take up your evenings, start there.
 
-**A CRM helps you get the work.** It keeps track of who asked about coaching, who you've had a first call with, and who hasn't heard from you in a year.
+**A CRM helps you win the work.** It keeps track of who asked about coaching, who has had a first call, and who hasn't heard from you in a year.
 
-Some coaches use both. Here's a quick test: can you name the last ten people who asked about working with you? If you can't, you need a CRM.
+Some coaches use both. As a quick test, try to name the last ten people who asked about working with you. If you can't, a CRM will probably help.
 
 ## What to look for in a CRM for coaches
 
-Let's say you're an executive coach. You work alone, you see 14 clients a week, and about ten new people get in touch every month. Here's where things usually go wrong:
+Say you're an executive coach who works alone. You see 14 clients a week, and about ten new people get in touch every month. These are the four points where a contact is most often lost:
 
 ```graphic
 kind: rows
-# Four things that are easy to drop
+# Four things a coach needs to keep track of
 New enquiries | [+ Answer the same day] | Two lines and a booking link are enough
-The free first call | [+ Follow up in 24 hours] | Tell them what you heard
+The free first call | [+ Follow up in 24 hours] | Repeat the main goal they told you about
 Session notes | [~ Keep them private] | Decide what belongs in a CRM and what doesn't
-Past clients | [~ Easy to forget] | People come back when life changes
+Past clients | [~ Easy to forget] | People often come back when their work changes
 ```
 
-So you'll want a CRM with a simple list of enquiries, reminders, and a way to see your emails with each person. A booking page and a web form are nice extras.
+For that, you'll want a simple list of enquiries, reminders, and a way to see your emails with each person. A booking page and a web form are helpful extras.
 
-Please be careful with the third one. What someone tells you in a session isn't sales information. Keep those notes somewhere private and safe, and use the CRM for things like dates, how you met, and the goals you've both agreed on.
+Session notes need particular care. What someone tells you in a session is confidential, so keep it somewhere private and secure. Use the CRM for dates, how you met, and the goals you've both agreed on.
 
 ## 9 best CRMs for coaches in 2027
 
-Here are the best CRMs for coaches:
+Here are the best CRMs for coaches, with the monthly price for one person:
 
 ```tools
 Tool | Domain | Best for | Booking page | Price for one coach
 Capsule | capsulecrm.com | A free and simple start | Not listed | [$0](https://capsulecrm.com/pricing/)
 Omniscient | tryomniscient.com | Finding clients and following up | No | [$39 or $139/month](/pricing/)
-Bigin | zoho.com | Doing it all on a free plan | Yes | [$0](https://www.bigin.com/pricing.html)
+Bigin | zoho.com | Bookings and forms on a free plan | Yes | [$0](https://www.bigin.com/pricing.html)
 HubSpot | hubspot.com | Coaches who write or speak | Yes | [$0 or $20/month](https://www.hubspot.com/products/sales)
 folk | folk.app | Clients who come by introduction | Not listed | [$24/month](https://www.folk.app/pricing)
 Dex | getdex.com | Staying in touch with people | Not listed | [$12/month](https://getdex.com/pricing)
-Less Annoying CRM | lessannoyingcrm.com | People who avoid software | Not listed | [$15/month](https://www.lessannoyingcrm.com/pricing)
-Streak | streak.com | Coaches who live in Gmail | Not listed | [$49/month](https://www.streak.com/pricing)
+Less Annoying CRM | lessannoyingcrm.com | Coaches who want simple software | Not listed | [$15/month](https://www.lessannoyingcrm.com/pricing)
+Streak | streak.com | Coaches who work in Gmail | Not listed | [$49/month](https://www.streak.com/pricing)
 Copper | copper.com | A small coaching firm on Google | Not listed | [$23/month](https://www.copper.com/pricing)
 ```
 
 ### 1. Capsule
 
-- **Best for:** Coaches who want something simple and free
+- **Best for:** Coaches who want a simple, free first CRM
 - **Pricing:** Free for two users, then from $18 a month
-- **What I like:** The free plan is enough for a lot of coaches
 
-Capsule gives you contacts and one pipeline for free. A pipeline is a board that shows where each person is, like "asked about coaching", "first call booked", and "client".
+Capsule gives you contacts and one sales pipeline at no cost. A pipeline is a board that shows where each person is, with stages such as "asked about coaching", "first call booked" and "client".
 
-You can store up to 250 contacts. For our coach with ten enquiries a month, that's about two years of new people before you'd have to pay.
+The free plan stores up to 250 contacts. At ten enquiries a month, that's about two years of new people before you'd need to pay. It also covers two users, so an assistant can answer messages while you're in sessions.
 
-It's also free for two, so if you have an assistant who answers messages while you're in sessions, they can use it too.
-
-You'll still have to write your own follow-ups. But you'll know who's waiting for one, and that's most of the battle.
+On Free, you write and log your follow-ups yourself. Capsule shows you who's waiting, and automatic email logging comes with the Growth plan.
 
 Here are Capsule's main features:
 
@@ -94,41 +85,38 @@ Here are Capsule's main features:
 - **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
 - **AI connectors:** use Capsule from ChatGPT or Claude, from Growth
 
-Here are some things I like about Capsule:
+**Pros**
 
-- Free for you and an assistant
-- Simple enough to set up between two sessions
-- Connects to QuickBooks and Xero
+- **Free for you and an assistant:** The free plan includes two users, where Bigin's covers one.
+- **Little to set up:** One pipeline and a contact list are enough to start tracking enquiries the same day.
+- **Accounting connections:** It works with QuickBooks and Xero, so client details can sit close to your invoicing.
 
-Here are some cons:
+**Cons**
 
-- Email templates start on Starter, at $18
-- It only saves your emails for you from Growth, at $36
-- The free plan stops at 250 contacts
+- **Templates cost extra:** Saved emails start on Starter, at $18 a month.
+- **Manual email logging:** Capsule only records your emails for you from Growth, at $36.
+- **A cap on Free:** You'll need a paid plan after 250 contacts.
 
-Overall, this is where I'd start if you've never used a CRM. If you outgrow it, that's a nice problem to have.
+Capsule is a good place to begin if you've never used a CRM. Many solo coaches can stay on the free plan for a long time. If you'd like people to book their own calls, choose Bigin.
 
 ### 2. Omniscient
 
 - **Best for:** Business and executive coaches who want more clients
 - **Pricing:** $39 a month billed yearly, or $139 with call notes and follow-up drafts
-- **What I like:** It writes the follow-up after a first call
 
-You know how much it means to people when they feel heard. That's hard to show in a follow-up email when it was your sixth call of the day and they're all blending together.
+[Omniscient](/) is an agentic CRM for people who sell to businesses. It finds potential clients, keeps your emails and meetings on one record per person, and helps you follow up.
 
-On Pro, [Omniscient](/) reads the transcript from your Zoom, Google Meet, or Teams call and writes the notes. You get what they said, what you learned, and what you promised to do:
+On Pro, it reads the transcript from your Zoom, Google Meet or Teams call and writes the notes. They cover what the person said, what you learned and what you promised to do:
 
-![Call notes in Omniscient with a summary, next steps and quotes](/assets/blog/product/call-notes.webp "What was said, what you learned, and who does what next")
+![Call notes in Omniscient with a summary, next steps and quotes](/assets/blog/product/call-notes.webp "Notes from a call, with next steps and quotes")
 
-Then it drafts your follow-up email from that. You add the human part and send it.
+It then drafts a follow-up email from those notes, which you can edit and send.
 
-It can find new clients as well. You could ask for "heads of people at software companies with 100 to 500 employees" and get a list with verified work emails.
+It can also find new clients. You could ask for "heads of people at software companies with 100 to 500 employees" and get a list with verified work emails. If you post on LinkedIn, the Chrome extension can save up to 10 commenters in one click and look up their work emails:
 
-And if you post on LinkedIn, look at who's commenting. The Chrome extension can save up to 10 of them in one click and look up their work emails, so you can write to them properly:
+![People who commented on a LinkedIn post, listed in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "People who commented on a post, ready to save")
 
-![People who commented on a LinkedIn post, listed in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "The people who commented, ready to save")
-
-One tip on privacy. It works from the transcript that your meeting tool makes, so leave transcripts switched off for your real coaching sessions. Use it for first calls and sales calls only.
+One point on privacy: the notes come from the transcript your meeting tool makes, so leave transcripts switched off for coaching sessions. Use this for first calls and sales calls only.
 
 Here are Omniscient's main features:
 
@@ -150,19 +138,20 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- Your follow-ups use what the person told you, on Pro
-- It finds people to coach, which most CRMs here don't do
-- The 14-day trial has everything in Pro, and you don't need a card
+- **Follow-ups based on the call:** On Pro, drafts use what the person told you, which saves writing time after a busy day.
+- **Finds clients for you:** Lead lists with verified emails are on every plan, and most CRMs here don't have them.
+- **Full trial:** The 14 days include everything in Pro, and you don't need a card.
 
-Here are some cons:
+**Cons**
 
-- No booking page, packages, or payments
-- Call notes and follow-up drafts need Pro, at $139
-- It's made for selling to businesses, so it won't find clients for a life coach
+- **No coaching admin:** There's no booking page, packages or payments.
+- **Call notes need Pro:** Notes and follow-up drafts cost $139 a month.
+- **Made for selling to businesses:** The lead search won't help a life coach find private clients.
+- **No free plan:** After the trial, the lowest price is $39 a month.
 
-Overall, it's a strong pick if you coach leaders or teams and want a fuller calendar. If you're a life coach or you're just starting out, go with Capsule or Bigin and save your money.
+Omniscient suits coaches who work with leaders or teams and want a steady flow of new conversations. One person pays $39 a month to find and email prospects, or $139 with call notes. Life coaches, and anyone just starting out, will be better served by Capsule or Bigin.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-coaches&start=crm
@@ -170,17 +159,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 3. Bigin
 
-- **Best for:** Solo coaches who want a booking page for free
+- **Best for:** Solo coaches who want a free booking page
 - **Pricing:** Free for one user, then Express is $7 a month billed yearly
-- **What I like:** You get a form, a booking page, and a CRM without paying
 
-Bigin is Zoho's CRM for tiny businesses, and the free plan fits a coach really well.
+Bigin is Zoho's CRM for very small businesses, and its free plan covers the whole path from enquiry to first call. Someone fills in the form on your website, their details go into the CRM, and you send them your booking page to pick a time.
 
-Someone finds your website and fills in the form. They land in your CRM. You send them your booking page, and they pick a time for a first call. That whole path is on the free plan.
+The free plan holds 500 records. Notes and activities count toward that along with contacts, so it fills up faster than the number suggests.
 
-There are 500 records on Free, and it's good to know that notes and activities count too, together with your contacts. So it fills up faster than it sounds.
-
-If you ever want to connect your inbox, QuickBooks, or take payments with a link, that's on Express.
+Express adds your inbox, QuickBooks and payment links, which is useful once you're taking on clients regularly.
 
 Here are Bigin's main features:
 
@@ -196,31 +182,31 @@ Here are Bigin's main features:
 - **QuickBooks and payment links:** from Express
 - **Sequences and AI writing:** from Premier
 
-Here are some things I like about Bigin:
+**Pros**
 
-- The booking page is free
-- You can make and record calls from it
-- The first paid plan is only $7
+- **Free booking page:** Clients can choose a time without a separate scheduling tool.
+- **Phone included:** You can make and record calls from the CRM, even on Free.
+- **Low-cost upgrade:** Express is $7 a month and raises the limit to 50,000 records.
+- **Payment links:** From Express, you can send a client a link to pay.
 
-Here are some cons:
+**Cons**
 
-- The free plan is for one person, so there's no room for an assistant
-- Connecting your email needs Express
-- You only get 3 automations on Free
+- **One user on Free:** An assistant would need a paid plan.
+- **No inbox connection on Free:** Email sync starts on Express.
+- **Few automations:** The free plan allows 3.
 
-Overall, it's the most complete free option here for a coach who works alone. If you want people to book themselves in, choose this over Capsule.
+Bigin is the most complete free option here for a coach who works alone, and it's the better choice over Capsule if you want online booking. Budget $7 a month for when you want your email connected. If your clients come mostly from introductions, folk or Dex will fit you better.
 
 ### 4. HubSpot
 
-- **Best for:** Coaches who write, speak, or run webinars
+- **Best for:** Coaches who write, speak or run webinars
 - **Pricing:** Free for two users, then from $20 a month
-- **What I like:** People who like your content end up in your CRM
 
-Maybe you gave a talk about difficult conversations, and at the end you offered a free worksheet. HubSpot gives you the form for that page. Each person who fills it in becomes a contact, and you can send them a link to book a call.
+HubSpot connects your content to your client list. Say you give a talk and offer a free worksheet afterwards. HubSpot provides the form for that page, saves each person who fills it in as a contact, and gives you a meeting link to send them.
 
-You'll also get a notification when somebody opens your email. It's a nice way to find out who's still thinking about it.
+It also tells you when someone opens your email. That's a helpful sign of who may still be interested, so you know where a second message is worth sending.
 
-It's a very big tool, and you'll use a small corner of it. That's fine. Nobody's checking.
+The product is built for whole sales and marketing teams, so a solo coach will use a small part of it. Expect to ignore a good number of menus.
 
 Here are HubSpot's main features:
 
@@ -237,31 +223,30 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Free forms and a booking link
-- Room for 1,000 contacts on Free
-- Easy to see who opened your emails
+- **Forms and booking links for free:** You can collect sign-ups and schedule calls without paying.
+- **Generous contact limit:** The free plan holds 1,000 contacts, four times what Capsule allows.
+- **Open notifications:** You can see who read your email and time your follow-up.
 
-Here are some cons:
+**Cons**
 
-- Automated follow-ups need Professional, from $100 plus $1,500 for onboarding
-- There are a lot of menus for one person
-- It's easy to pay for things you won't use
+- **Automated follow-ups are expensive:** They need Professional, from $100 a month plus $1,500 for onboarding.
+- **More than one person needs:** The number of tools and settings can slow you down at first.
+- **Discounts end:** Starter's lower price is for new customers, so check the renewal cost.
 
-Overall, it's a good one if you teach in public and people sign up for things. If your clients come by word of mouth, look at folk or Dex.
+HubSpot is a strong choice if people find you through talks, articles or webinars. Most solo coaches can stay on Free. If your clients come by word of mouth, the forms won't matter much, and folk or Dex will be more useful.
 
 ### 5. folk
 
 - **Best for:** Executive coaches who get clients through introductions
 - **Pricing:** Starts at $24 a month, billed yearly
-- **What I like:** It's made for people who know a lot of people
 
-A lot of executive coaching starts with an introduction. A former client gets a new job, sees that her new team is a mess, and thinks of you.
+folk is a contact-focused CRM, and it fits coaching businesses that grow through people who already know them. A former client moves to a new company, and you want to be easy to remember when they need help again.
 
-folk helps you keep up with those people. You can save someone from LinkedIn or Gmail in one click, and your emails and WhatsApp chats sync too. Then you sort them into groups, like "past clients", "people who refer me", and "HR friends".
+You can save someone from LinkedIn or Gmail in one click, and your emails or WhatsApp chats sync to their record. You then sort people into groups, such as past clients, people who refer you, and HR contacts.
 
-If you have 20 past clients you haven't spoken to in a while, you can write to them as a group and still have each message feel personal. (Please change the first line for each of them, though. They'll notice.)
+Groups make it practical to reconnect. If you have 20 past clients you haven't spoken to in a while, you can write to them together and still personalize each message. Changing the first line for each person is worth the few extra minutes.
 
 Here are folk's main features:
 
@@ -276,31 +261,31 @@ Here are folk's main features:
 - **Dashboards:** from Premium
 - **API, Zapier, and Make:** from Premium
 
-Here are some things I like about folk:
+**Pros**
 
-- WhatsApp is included
-- No limit on contacts
-- Call recording from the mobile app is on every plan
+- **Works with WhatsApp:** You can keep client chats on the same record as everything else.
+- **Unlimited contacts:** Your network can grow without a plan change.
+- **Call recording on every plan:** The mobile app gives you a transcript and a summary.
+- **Quick saving:** The folkX extension captures people from LinkedIn, Gmail and any website.
 
-Here are some cons:
+**Cons**
 
-- Deals and email sequences need Premium, at $48
-- Standard only shows the last 30 interactions with a person
-- On Standard, you can sync one account, so it's your email or your WhatsApp
+- **Deals and sequences need Premium:** That's $48 a month, twice the Standard price.
+- **Short history on Standard:** You only see the last 30 interactions with a person.
+- **One synced account:** On Standard, you choose between your email and your WhatsApp.
 
-Overall, it's a great fit if your network is your marketing. Try the 14-day trial with your real contacts.
+folk is worth its $24 a month if most of your work comes from your network. Use the 14-day trial with your real contacts to see how it handles them. If you want to manage a larger number of enquiries through stages, check whether you'd need Premium first.
 
 ### 6. Dex
 
-- **Best for:** Staying in touch with people you care about
+- **Best for:** Staying in touch with past clients and contacts
 - **Pricing:** Premium is $12 a month, billed yearly
-- **What I like:** It keeps up with job changes for you
 
-Dex is closer to a really smart address book than a CRM. It connects to your LinkedIn, and when somebody has a new job title, it updates that for you. It reminds you to keep in touch, and it remembers birthdays.
+Dex is a personal CRM, which makes it closer to a smart address book than a sales tool. It connects to your LinkedIn and updates a contact when they have a new job title. It also reminds you to keep in touch and tells you about birthdays.
 
-For a coach, a new job is the best reason to write. Someone who's just become a director probably has a few things on their mind.
+Job changes are especially useful for coaches. Someone who has just become a director may well be thinking about support, so it's a natural time to write.
 
-Its pricing page doesn't mention a sales pipeline, so I wouldn't use it to follow an enquiry from first call to client. Think of it as something for the people you already know.
+The pricing page doesn't mention a sales pipeline, so Dex isn't a good way to follow an enquiry from first call to client.
 
 Here are Dex's main features:
 
@@ -315,31 +300,31 @@ Here are Dex's main features:
 - **Shared network:** see who on your team knows whom, on Team
 - **Apps everywhere:** mobile, web, desktop, and a browser extension
 
-Here are some things I like about Dex:
+**Pros**
 
-- Reminders to keep in touch
-- It's built for one person
-- It works on your phone, your computer, and in your browser
+- **Regular reminders:** Dex tells you when it's been too long since you spoke to someone.
+- **Automatic job updates:** New titles come in from LinkedIn, so you hear about changes sooner.
+- **Designed for one person:** You don't pay for team features you won't use.
+- **Available everywhere:** It runs on your phone, on your computer and in your browser.
 
-Here are some cons:
+**Cons**
 
-- It isn't made for tracking sales
-- The trial is 7 days and needs a card
-- AI research is limited to 10 credits a month on Premium
+- **No pipeline listed:** You'd need another way to track new enquiries.
+- **Short trial:** You get 7 days, and it needs a card.
+- **Limited research:** Premium includes 10 AI research credits a month.
 
-Overall, if most of your clients come back or send you their friends, this might be all you need.
+If most of your clients return or refer others, Dex may be all you need, at $144 for the year. Coaches with a steady flow of new enquiries should choose a tool with a pipeline, such as Capsule or Bigin.
 
 ### 7. Less Annoying CRM
 
-- **Best for:** Coaches who don't enjoy software
+- **Best for:** Coaches who want simple software and a person to call
 - **Pricing:** $15 a month, plus tax
-- **What I like:** It emails you your to-do list every morning
 
-The name's a promise, and I think it's a good one.
+Less Annoying CRM has one plan, and every feature is in it. That makes it easy to budget for and quick to understand.
 
-There's one plan and everything's in it. In the morning, before your first session, you get an email with who you need to get back to. So even if you never open the CRM that day, you'll still know that Mei is waiting for an answer.
+Each morning, it emails you a list of who you need to get back to. You'll see it before your first session, even on days when you don't open the CRM.
 
-Your emails and calendar sync from Google or Outlook, so you can see your history with each person. And when you're stuck, you can call somebody. For free. In 2027!
+Your email and calendar sync from Google or Outlook, so your history with each person is on one page. If you get stuck, phone support is free.
 
 Here are Less Annoying CRM's main features:
 
@@ -355,29 +340,29 @@ Here are Less Annoying CRM's main features:
 - **Mobile app:** for iPhone and Android
 - **Free phone and email support:** for everyone, even during the trial
 
-Here are some things I like about Less Annoying CRM:
+**Pros**
 
-- The morning email
-- Real people help you by phone, even during the trial
-- 30 days to try it, without a card
+- **Daily follow-up list:** The morning email puts your next steps where you'll see them.
+- **Free phone support:** You can speak to a person, even during the trial.
+- **Long trial:** You have 30 days to test it, without a card.
+- **One price:** There are no higher plans to compare or grow into.
 
-Here are some cons:
+**Cons**
 
-- There's no free plan
-- Its main page doesn't mention a booking page
-- It won't write your follow-ups
+- **No free plan:** Several tools here cost nothing for one person.
+- **No booking page mentioned:** You may need a separate scheduling tool.
+- **You write the follow-ups:** It reminds you, but it doesn't draft or send them.
 
-Overall, if you're the kind of person who sighs when an app has an update, you'll get along with this one.
+Choose Less Annoying CRM if you value clear software and good support over automation. It costs $180 a year for one person, before tax. If booking matters more to you, start with Bigin's free plan.
 
 ### 8. Streak
 
 - **Best for:** Coaches who do everything in Gmail
 - **Pricing:** Pro is $49 a month, billed yearly
-- **What I like:** Your clients are right there in your inbox
 
-With Streak, your pipeline is inside Gmail. An enquiry comes in, you put it in "first call booked", and you're done. You never have to open another tab.
+Streak adds a pipeline to Gmail. When an enquiry arrives, you assign it to a stage such as "first call booked" without leaving your inbox, so there's no separate app to keep updated.
 
-The free version has some useful email tools, like seeing who opened your message and saving bits of text you write a lot. But the pipeline is only on paid plans.
+The free version includes useful email tools, such as open tracking and snippets for text you send often. It doesn't include pipelines, though, so you'd need a paid plan to manage clients in it.
 
 Here are Streak's main features:
 
@@ -392,31 +377,28 @@ Here are Streak's main features:
 - **Automations and integrations:** Zapier, Slack, and Calendly, from Pro+
 - **Setup help:** pipeline setup, data import, and team training on every paid plan
 
-Here are some things I like about Streak:
+**Pros**
 
-- There's nothing new to open
-- Snippets are great for answers you send every week
-- They'll help you set it up
+- **No new app to learn:** Your pipeline sits in the inbox you already use.
+- **Snippets save typing:** You can reuse answers to common questions, such as how your packages work.
+- **Help with setup:** Paid plans include pipeline setup, data import and training.
 
-Here are some cons:
+**Cons**
 
-- $49 is a lot for one coach
-- No pipelines on the free plan
-- It's only for Gmail
+- **High price for one person:** Pro costs $49 a month, while several tools here are free.
+- **No free pipelines:** The free plan covers email tools only.
+- **Gmail only:** The pipeline sits inside Gmail, so it isn't an option if your practice uses Outlook.
 
-Overall, it's lovely to use, and hard to justify when Capsule and Bigin are free. I'd only get it if you know you won't open a separate app.
+Streak is convenient, but at $588 a year it's hard to justify for a solo coach when Capsule and Bigin are free. Choose it if you know you won't keep a separate app up to date and your work already happens in Gmail.
 
 ### 9. Copper
 
 - **Best for:** Two or three coaches who share clients
 - **Pricing:** Basic is $23 a month, Professional is $59
-- **What I like:** Everyone sees the same history with a client
 
-Once there's more than one of you, new questions come up. Who spoke to this client last? Did anyone send the proposal?
+Copper is a CRM for teams on Google Workspace. When a client emails you, their details and history appear next to the message in Gmail. It connects to Google Calendar and Drive as well.
 
-Copper answers those inside Gmail. When a client emails you, their details and history show up next to the message. It connects to your Google Calendar and Drive as well.
-
-For a coach on their own, it's more than you need. For a small firm on Google Workspace, it makes sense.
+That shared view matters once you have partners. Any of you can check who last spoke to a client and whether the proposal went out.
 
 Here are Copper's main features:
 
@@ -433,23 +415,23 @@ Here are Copper's main features:
 - **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
 - **Email series:** automated follow-ups, on Business
 
-Here are some things I like about Copper:
+**Pros**
 
-- It's in your inbox and calendar
-- Good for sharing clients with a partner
-- Email templates are on every plan
+- **Works inside Google:** You can see and update records from your inbox and calendar.
+- **Shared client history:** A partner can take over a client without asking you for background.
+- **Templates on every plan:** Common replies are ready to use from Basic.
 
-Here are some cons:
+**Cons**
 
-- You can't mark a deal as won or lost on Basic
-- Basic stops at 2,500 contacts
-- There's no free plan
+- **Limited pipelines on Basic:** You can't mark a deal as won or lost until Professional.
+- **Contact cap:** Basic stops at 2,500 contacts.
+- **No free plan:** You get a 14-day trial, and then every user is a paid seat.
 
-Overall, get it when you start hiring other coaches. Until then, something simpler will do.
+Copper makes sense once you start working with other coaches and use Google Workspace. Three people pay $69 a month on Basic or $177 on Professional. A coach working alone will find something simpler, and probably free, higher on this list.
 
 ## How to follow up after a first coaching call
 
-A lot of coaches send their price list after the first call. I'd send the person's own words back to them:
+Many coaches send a price list after the first call. It usually works better to begin with what the person told you, because it shows you were listening:
 
 > Hi Mei, you said this morning that you're "running the team by apology". That line stayed with me.
 >
@@ -457,38 +439,38 @@ A lot of coaches send their price list after the first call. I'd send the person
 >
 > If that sounds right, I'm free on Thursday at 8. If it doesn't, tell me what I missed.
 
-She can tell that you listened, and she knows what the first month would look like. It's like a tiny sample of your coaching.
+The email repeats her own words, describes what the first month would look like and offers a time. It gives her a small sample of how you coach.
 
-If you use AI for your drafts, tell it exactly what you want: "Use one thing they said, suggest one next step, and keep it under 80 words." Then read it and fix whatever doesn't sound like you.
+If you use AI for your drafts, be specific about what you want: "Use one thing they said, suggest one next step, and keep it under 80 words." Then read the draft and change whatever doesn't sound like you.
 
-![Otto drafting a follow-up email that uses the customer's own words](/assets/blog/product/otto-email-draft.webp "Ask for a draft, then make it yours")
+![Otto drafting a follow-up email that uses the customer's own words](/assets/blog/product/otto-email-draft.webp "A follow-up draft in Omniscient, ready to edit")
 
 ## How to stay in touch with past clients
 
-People usually finish coaching when things are going well. Then they get a new boss, or a bigger team, or a week where everything falls apart.
+People usually finish coaching when things are going well. Later, a new boss or a bigger team can bring new challenges, and it helps if they've heard from you recently.
 
-You want to be the person they think of. So on the day you finish with someone, set four reminders:
+On the day you finish with someone, set four reminders:
 
 ```steps
-1. After one month: Ask how that first big conversation went without you.
-2. After three months: Send one article that made you think of them, and say why.
-3. After six months: Ask what's changed. A new job, a new boss, a new problem.
-4. After a year: Suggest a single session to look back on everything.
+1. After one month: Ask how the first big conversation or decision went, so they know you're still interested.
+2. After three months: Send one article that's relevant to their goals, and say why you chose it.
+3. After six months: Ask what's changed, such as a new job, a new boss or a new problem.
+4. After a year: Suggest a single session to look back on their progress.
 ```
 
-Let's say you have 40 past clients. Four short notes each is 160 a year, or about three a week. You could write those while you wait for your coffee.
+With 40 past clients, four short notes each come to 160 a year, or about three a week. That's a manageable amount of writing for most solo coaches.
 
-And if you don't have a CRM yet, your calendar works fine for this. Don't wait for the perfect tool.
+If you don't have a CRM yet, your calendar works well for this. You can move the reminders over later.
 
 ## Which CRM is best for coaches?
 
-If you're starting out, use Capsule or Bigin. They're both free, and Bigin has the booking page. Then answer every new enquiry on the same day, because that will do more for you than any tool on this list.
+If you're starting out, use Capsule or Bigin. Both are free, and Bigin has the booking page. Whichever you pick, try to answer every new enquiry on the same day, because a quick reply often matters more than the tool.
 
-If your clients come through people you know, try folk or Dex.
+If your clients come through people you know, look at folk or Dex. If you coach leaders and want more first calls, with a follow-up drafted after each one, try [Omniscient](/).
 
-And if you coach leaders and want more first calls, with the follow-up written before your next session starts, give [Omniscient](/) a try.
+To get going, add your last ten enquiries to one of the free plans this week and set a reminder for each. You'll know fairly quickly whether it suits you, and a past enquiry or two may still be ready to talk. We wish you a full and happy practice.
 
-Here are a few more posts you might like:
+You may also find these posts useful:
 
 - [folk CRM review](/blog/folk-crm-review/)
 - [Copper CRM alternatives](/blog/copper-crm-alternatives/)
@@ -499,12 +481,12 @@ Q: Do life coaches need a CRM?
 A: If you get more than a few enquiries a month, it helps. It keeps new people, first calls and past clients in one list with dates, so nobody waits a week for an answer.
 Q: What is the best free CRM for coaches?
 A: Bigin is free for one person and includes a booking page. Capsule and HubSpot are free for two users.
-Q: Can I keep coaching session notes in a CRM?
+Q: Can you keep coaching session notes in a CRM?
 A: Keep private notes separate and secure. Use the CRM for contact details, dates, agreed goals and how you met. Check the rules of your professional body as well.
 Q: What is the difference between a coaching platform and a CRM?
 A: A coaching platform runs the work, with sessions, packages, payments and worksheets. A CRM helps you win clients and stay in touch with them.
 ```
 
 ```cta
-You do the listening, and Otto writes the notes. Try Omniscient free for 14 days.
+Find new clients and follow up while the call is still fresh. Try Omniscient free for 14 days.
 ```

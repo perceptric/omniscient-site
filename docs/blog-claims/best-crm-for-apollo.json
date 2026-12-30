@@ -118,7 +118,7 @@
     },
     {
       "id": "example",
-      "claim": "The team of four, 9,400 contacts, page 212, 1,000 names, 600 emails, 25 talks, the best 60 hotels, 40 hotels a month, 14 people and Marco's third hotel are illustrations",
+      "claim": "The team of four, 9,400 contacts, 1,000 names, 600 emails, 25 talks, the best 60 hotels, 40 hotels a month and the third hotel are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -241,6 +241,12 @@
       "claim": "Clay lists syncing records from a CRM from its Growth plan",
       "status": "supported",
       "evidence": "https://www.clay.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "math-teams",
+      "claim": "Four people a month, billed yearly: Close 4 x 35 = $140 and 4 x 99 = $396; Growth minus Essentials 99 - 35 = $64; Omniscient Pro 4 x 139 = $556; HubSpot Professional 4 x 100 = $400; folk 4 x 24 = $96 and 4 x 48 = $192; Nutshell 4 x 13 = $52 and 4 x 42 = $168; Salesforce 4 x 25 = $100 and 4 x 100 = $400",
+      "status": "math",
+      "evidence": "docs/blog-prices.md and docs/blog-tool-facts.md"
     }
   ]
 }

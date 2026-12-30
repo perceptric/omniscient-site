@@ -11,39 +11,33 @@ summary: "What demand generation means, how it's different from lead generation,
 
 # What Is Demand Generation? Definition and Examples
 
-Think about the last thing you bought for work. A chair, some software, a very serious label printer.
+At any given moment, most of the companies that could buy from you aren't looking for what you sell. When they do start looking, they'll often begin with a name they already know. Demand generation is how you become that name.
 
-Did you compare every option on the internet? Probably not. You most likely had one name in your head already. A friend had mentioned it, or you'd been reading someone's posts for a year, or you'd seen one at another company and thought "ooh, that's nice."
-
-So when the old one broke, you didn't search for "best label printer". You searched for *that* label printer.
-
-Somebody put that name in your head. They worked on it for months, and they had no idea you were listening. That's demand generation.
-
-In this guide, I'll explain what it is, how it's different from lead generation, and how to do it if your marketing department is you on a Thursday afternoon. We'll use one example the whole way through, and it's the label printer, because I'm attached to it now.
+This guide explains what demand generation is, how it differs from lead generation and when it's worth your time. You'll also get a weekly plan that a small team can follow, with one example company throughout: a business that sells label printers to warehouses.
 
 ## What is demand generation?
 
 **Demand generation is marketing that helps the right people notice a problem and get interested in how you solve it, before they're ready to buy.** People often shorten it to "demand gen".
 
-It can be articles, videos, talks, podcasts, ads, or good answers in an online group. What they have in common is that people learn something and remember who taught them.
+It can take the form of articles, videos, talks, podcasts, ads or good answers in an online group. In each case, people learn something useful and remember who taught them.
 
-You're not asking anyone to buy today. You're trying to be the first name they think of on the day they need it.
+You aren't asking for a sale yet. The goal is to be one of the first companies people think of when they need what you sell.
 
 ## What's the difference between demand generation and lead generation?
 
-People mix these two up all the time, and it's easy to see why. They work right next to each other:
+The two work side by side, so they're easy to mix up. This table shows how their goals differ:
 
 | | Demand generation | Lead generation |
 |---|---|---|
-| What you want | People like the idea, and think of you | You know who they are and can contact them |
+| Goal | People understand the problem and think of you | You know who they are and can contact them |
 | Who it's for | Everyone who might need it one day | People who are interested now |
 | What you ask for | Usually nothing | An email address |
 | Example | A free video about fixing a jammed printer | A buyer's guide with a form in front of it |
-| How you notice it works | New people already know you | Your list gets longer |
+| Sign that it works | New people already know you | Your contact list grows |
 
-Picture an apple tree. Demand generation is watering it, and lead generation is picking the apples. If you only ever pick, the first basket will be great and the next one a bit sad. If you only ever water, you'll have a beautiful tree and nothing for the pie.
+Most companies need both. If you only collect leads, you can run through the people who already know you and find that fewer new ones arrive. If you only build interest, you may never learn who to follow up with.
 
-So you'll want some of both. And if you're not sure whether to put something behind a form, ask yourself what it does for the reader:
+A common question is whether to put something behind a form. It helps to ask which decision the content supports:
 
 ```graphic
 kind: cols
@@ -58,143 +52,145 @@ col: Ask for an email
 + A price calculator for their warehouse
 ```
 
+Someone who is comparing printers has more reason to share an address than someone who has only just noticed that their labels peel.
+
 ## Why talk to people who aren't buying?
 
-Because that's nearly everybody.
+Because they're usually the largest part of your market. A quick calculation makes this clear.
 
-Let's say you sell label printers to warehouses, and there are 2,000 warehouses that could buy from you. Each one gets a new printer every five years, which is 60 months. So in a normal month, about 33 of them are looking for one.
+Say there are 2,000 warehouses that could buy a label printer from you, and each one replaces its printer every five years, or 60 months. In a normal month, about 33 of them are looking for one.
 
-You could spend all your time chasing those 33. So will everyone else who sells printers, and they'll all be offering a discount.
+You can compete for those 33, along with every other company that sells printers. If that's the only time buyers hear from you, it's harder to stand out, and price can become the main topic.
 
-Or you could also be useful to the other 1,967. They don't need a printer today. But they do have labels falling off boxes, and they'll remember who helped them with that.
+You can also be useful to the other 1,967. They don't need a printer today, but some of them have labels falling off boxes. If you help with that now, they already know you when their printer needs replacing.
+
+Try this with your own market. Divide the number of possible customers by how many months pass between purchases, and you'll have a rough idea of how many are buying now.
 
 ## What are some examples of demand generation?
 
-Here's what our label printer company could do:
+Here are five things the label printer company could do:
 
 ```graphic
 kind: rows
-# Five things a label printer company could do
+# Five ideas for a label printer company
 A 4-minute video | [+ Useful today] | "Why your labels fall off in the cold store"
-A one-page chart | [+ Goes on the wall] | Which glue to use for which box
-A monthly email | [~ Takes a while] | One warehouse problem and how to fix it
-A talk | [~ Small room, right people] | At the local warehouse managers' evening
-A forum answer | [+ Free] | A proper reply when someone asks about scanners
+A one-page chart | [+ Easy to keep] | Which glue to use for which box
+A monthly email | [~ Builds slowly] | One warehouse problem and how to fix it
+A talk | [~ Small, relevant audience] | At a local event for warehouse managers
+A forum answer | [+ Free] | A full reply when someone asks about scanners
 ```
 
-You'll notice that none of them says "buy our printer".
+None of these asks for a sale. Each one solves a problem the audience already has, and that's why people pay attention to it.
 
-My favorite is the glue chart. Somebody prints it and tapes it to a wall in the cold store. It hangs there for three years with your name in the corner, next to a calendar nobody has turned since March. Then one day the old printer dies, and someone looks up.
+The glue chart is a good example of content that lasts. If a warehouse prints it and puts it on the wall, the team sees your company's name for as long as it's useful to them.
 
-You don't need to be very creative to come up with these, either. Your customers do it for you. If you've explained the same thing on the phone five times this month, there's your next video.
+Your customers can supply most of the ideas. If you've explained the same thing on the phone five times this month, other people probably have that question too, and it would make a good video or article.
 
 ## How do you do demand generation with a small team?
 
-You don't need a big budget for this. You need a few hours a week and some patience. Here's how I'd go about it.
+You can start with a few hours a week and no advertising budget. These six steps are in order, because each one makes the next easier.
 
 ### 1. Choose one kind of person
 
-"Businesses that use labels" is too many people. "Warehouse managers in food and drink" is much better. You can picture them, you know what annoys them, and you know their fridge is very big.
+"Businesses that use labels" is too broad to write for. "Warehouse managers in food and drink" is much easier, because you can learn what their work involves and which problems come up again and again.
 
-You're going to help the same people again and again, so pick a group you like.
+You'll be helping the same people for months, so choose a group you know well and can serve well.
 
 ### 2. Write down their questions
 
 Go through your last 20 calls and emails, and write down what people asked before they'd decided to buy anything.
 
-"How much is it?" is a question from someone who's shopping. "Why do my labels keep peeling off?" is a question that all 2,000 of them might have. You want lots of the second kind.
+"How much is it?" comes from someone who's already shopping. "Why do my labels keep peeling off?" is a question that any of the 2,000 warehouses might have. Look for the second kind, because it reaches people earlier.
 
 ### 3. Pick one place
 
-Where do these people already spend time? For warehouse managers, it might be YouTube at 6 AM and a trade magazine in the canteen. If you sell to software founders, it's probably LinkedIn.
+Find out where these people already spend time. For warehouse managers, that might be YouTube or a trade magazine. For software founders, it could be LinkedIn. If you aren't sure, ask a few customers what they read and watch for work.
 
-Choose one and stay there for a year. If you try five places at once, you'll end up with five accounts that all say "Hello world!" and nothing else.
+Choose one place and stay with it for a year. A small team that tries five at once rarely has time to do any of them well, and it takes regular posts for people to start recognizing you.
 
 ### 4. Make one useful thing a week
 
-One video, one post, or one good answer is enough. It doesn't have to be fancy. A phone, a box, and a label that won't stick will do.
+One video, one post or one good answer is enough. It doesn't need to look expensive. A phone, a box and a label that won't stick are all you need to show how to fix the problem.
 
-A small thing every week works better than a huge campaign in March and then silence until Christmas.
+A small piece every week is also easier to keep up than a large campaign once a year, and it teaches you sooner what people respond to.
 
 ### 5. Give it to whoever does sales
 
-This is the step most people forget. Your video is also a really nice email.
+This step is easy to forget. A video that answers a common question is also a helpful follow-up email.
 
-Say Petra from a frozen-food warehouse asked about peeling labels on a call. The next day, you could write:
+Say someone from a frozen-food warehouse asked about peeling labels on a call. The next day, you could write:
 
-> Hi Petra! You mentioned your labels come off in the cold store. Here's a four-minute video about exactly that. The bit about the glue starts at 1:30. If they still fall off after that, send me a photo and I'll have a look.
+> Hi Petra,
+>
+> You mentioned that your labels come off in the cold store. Here's a four-minute video about that problem. The part about the glue starts at 1:30.
+>
+> If they still fall off after that, send me a photo and I'll take a look.
 
-It's a lot friendlier than "just checking in". And even if only 50 people ever watch that video, it's worth making if Petra is one of them.
+This gives the buyer something they can use, which makes it a better reason to write than "just checking in". Even if only 50 people ever watch the video, it's worth making if it helps you win a few of the right customers.
 
-### 6. Make it easy to say hello
+### 6. Make it easy to get in touch
 
-Whatever you make, leave a way for people to get in touch. It can be one line at the end, like the photo offer in that email. Somebody with a real problem will take you up on it, and then you're having a conversation.
+Whatever you make, leave a simple way to contact you. One line at the end is enough, like the photo offer in that email. Someone with an urgent problem can then start a conversation right away.
 
-If you put all of that into one week, it could look like this:
+Here's how the steps could fit into one week:
 
 ```steps
 1. Monday: Pick one question from last week's calls.
 2. Tuesday: Answer it in a short video or post.
-3. Wednesday: Put it in the one place your people hang out.
+3. Wednesday: Publish it in the one place your audience uses.
 4. Thursday: Send it to two customers who asked the same thing.
 5. Friday: Reply to anyone who wrote back, and note down what they asked next.
 ```
 
-And that's your question for Monday.
+The questions you collect on Friday give you a topic for the following week.
 
 ## How do you measure demand generation?
 
-I'll be honest with you. At first, not very well.
+This is the hardest part, because there can be a long gap between the content and the sale. Someone might watch your video in April, tell a coworker in July, and that coworker might call you in November. Your records will only show a phone call.
 
-Somebody watches your video in April. They tell a coworker about it in July. The coworker calls you in November, and in your notes it says "phone call". The video gets no credit at all, poor thing.
+You can still look for signs that it's working:
 
-But there are a few signs you can look for:
+- **More people search for your name:** Google Search Console is free and shows you what people typed before they came to your website.
+- **People tell you how they found you:** Ask everyone "How did you hear about us?" and write down their exact words. An open question gives you better answers than a dropdown, because people can mention things you hadn't listed.
+- **Calls start further along:** Buyers already know the basics, so you spend less time explaining them.
+- **You win more often:** Compare people who knew your content with people who didn't.
+- **More people contact you first,** without any outreach from you.
 
-- **More people search for your name.** Google Search Console is free and shows you what people typed before they came to your website.
-- **People tell you how they found you.** Ask everyone "How did you hear about us?" and write down their exact words. Don't use a dropdown menu, because everyone picks the first thing on it.
-- **Calls start further along.** People already know the basics, and they use your words for things.
-- **You win more often.** Compare the people who knew your videos with the people who didn't.
-- **More people come to you** without you contacting them first.
+Look at these every three months. Weekly numbers move around too much to tell you anything, and checking them often can make you give up too early.
 
-Look at this every three months. If you check every Monday, you'll only make yourself unhappy.
+The "how did you hear about us" answers are most useful when they're all in one place, and a field in your CRM works well for that. A spreadsheet is fine if you only have a few new customers a month.
 
-For the "how did you hear about us" answers to be useful, you need them all in one place. A field in your CRM works well. We make one called [Omniscient](/for/marketing/), and there you can also ask about what people said on their calls. So you could type "which customers mentioned our videos?" and get an answer with their own words in it.
+In [Omniscient](/for/marketing/), an agentic CRM for B2B teams, you can also ask what people said on their calls. You could type "which customers mentioned our videos?" and get an answer with quotes from the conversations. Asking about customers and saving call notes both start on the Pro plan. Omniscient doesn't send bulk marketing email, so you'd need a separate tool for the monthly newsletter.
 
-Here's what it looks like when you ask it something:
-
-![Otto answering a question about which deals need attention this week in Omniscient](/assets/blog/product/otto-deals-this-week.webp "You ask a normal question and get the details back")
+![Otto answering a question about which deals need attention this week in Omniscient](/assets/blog/product/otto-deals-this-week.webp "Asking Otto, Omniscient's built-in agent, a question about open deals")
 
 ## When should you do something else first?
 
-Demand generation takes months before you feel it. So if you have three customers and the rent is due in April, please don't start a podcast.
+Demand generation usually takes months to show results. If you have only a few customers and need sales this quarter, contact people directly instead. You can still give one good answer in a forum each week, then add more time once sales are steady.
 
-Contact people directly instead. Do a bit of this on the side, such as one good answer in a forum each week, and give it more time once the sales are steady.
-
-It's also not a great fit if there are only 40 companies in the world that could buy from you. You don't need a content plan for that. You need 40 lunches, and maybe some stretchy trousers.
+It's also a poor fit if only 40 companies in the world could buy from you. You can reach every one of them personally, and a direct conversation with each will teach you more than a content plan would.
 
 ## What are the most common mistakes?
 
-A few things catch nearly everybody at the start:
+These five come up often, and each has a simple fix:
 
-- **Putting everything behind a form.** If people have to give you their phone number to learn about glue, they'll learn about glue somewhere else.
-- **Talking about yourself.** "We're proud to announce" is a sentence that nobody has ever taped to a wall.
-- **Stopping after six weeks.** It feels like nothing is happening, and then you stop right before something does.
-- **Judging one video by its sales.** Look at what they do together over a few months.
-- **Not telling your sales people.** They're talking to the very people you made it for.
+- **Putting everything behind a form:** People who want a quick answer will find it somewhere else. Keep basic advice open and save the form for buying guides and calculators.
+- **Talking mostly about yourself:** Company news matters to you more than to your audience. Start from a question they've asked.
+- **Stopping after six weeks:** That's too soon to judge something that works over months. Agree on a review date before you begin.
+- **Judging one video by its sales:** Buyers may see several pieces before they contact you, so look at the results together over a few months.
+- **Leaving out your sales team:** They're talking to the people you made it for. Send them each new piece and ask what customers said about it.
 
 ## Final thoughts
 
-Demand generation is really just being helpful where people can see it, and doing it for long enough that they remember you. It's slow, and it's a bit hard to count. But when somebody calls and says "I've been watching your videos for ages," you've already done half of the selling.
+Demand generation comes down to helping the right people in public, regularly, for long enough that they remember you. It's slow and hard to measure exactly, but it means more of your buyers already know you when the first call starts.
 
-So think of the question you've answered the most this month. Write down the answer or film it on your phone, and put it where the next person will find it.
-
-With a bit of luck, it'll end up on a wall.
+A good first step is to think of the question you've answered most often this month. Write down the answer or film it on your phone, and share it where your customers already look. One helpful answer is a great place to begin.
 
 ```faq
 Q: What is demand generation?
 A: It's marketing that helps the right people notice a problem and get interested in your way of solving it, before they're ready to buy. It includes articles, videos, talks, podcasts and ads.
 Q: What is the difference between demand generation and lead generation?
-A: Demand generation gets people interested. Lead generation collects the contact details of people who already are. Most companies need a bit of both.
+A: Demand generation gets people interested. Lead generation collects the contact details of people who already are. Most companies need some of both.
 Q: What are examples of demand generation?
 A: How-to videos, a monthly newsletter, talks at industry events, a useful chart that people print out, podcasts, and good answers in online groups.
 Q: How long does demand generation take?
@@ -204,5 +200,5 @@ A: Usually marketing. In a small company it's often the founder, who knows the c
 ```
 
 ```cta
-Your next video idea is probably in a call you had last week. Ask Omniscient what customers keep bringing up.
+See which questions your customers keep asking on calls, and use them for your next article or video.
 ```

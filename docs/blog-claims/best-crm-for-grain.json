@@ -135,12 +135,6 @@
       "evidence": "sums from the pricing pages"
     },
     {
-      "id": "example",
-      "claim": "A studio of six that designs museum exhibits, Odette, the June opening, ten seconds of a call, the other 40 minutes, Clip 14",
-      "status": "example",
-      "evidence": "a sample studio"
-    },
-    {
       "id": "features-hubspot",
       "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Meeting links: let people book a time on your calendar; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Email tracking: get a notification when someone opens your email; Forms and live chat: leads from your website go straight into the CRM; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
       "status": "supported",
@@ -181,6 +175,24 @@
       "claim": "Feature list: Contact history: notes, follow-ups, meetings, and emails on one page; Email sync: connect your Google or Outlook inbox and emails get logged for you; Calendar sync: works with Google and Outlook, and saves meetings to the right contact; Tasks and reminders: each follow-up is linked to a contact; Daily email: a list every morning of who you need to get back to; Pipelines: track each lead from start to close; Team sharing: share your notes and choose who sees what; Integrations: Mailchimp and Zapier; Free phone and email support: for everyone, even during the trial; Mobile app: for iPhone and Android",
       "status": "supported",
       "evidence": "https://www.lessannoyingcrm.com/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "example",
+      "claim": "A studio of six that designs museum exhibits, the June opening, the board and the lighting plan, Clip 14",
+      "status": "example",
+      "evidence": "a sample studio"
+    },
+    {
+      "id": "six-diff",
+      "claim": "HubSpot Starter $120 less Less Annoying CRM $90 = $30 a month for six",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "pros-cons",
+      "claim": "Close moves standard data from HubSpot, Salesforce and Pipedrive for free; Less Annoying CRM has no contract; Attio's free plan includes Ask Attio, enrichment and email sync; Starter Suite can be billed monthly; Pipedrive's rotting deals has to be switched on",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md and docs/blog-features.md (each vendor's own pages, December 26, 2026)"
     }
   ]
 }

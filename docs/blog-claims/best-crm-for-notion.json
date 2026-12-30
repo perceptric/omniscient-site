@@ -88,7 +88,7 @@
     },
     {
       "id": "example",
-      "claim": "The team of six, 143 days, 50 customers, ten minutes on Friday, the 20-page plan, six linked databases, two years, Femke and the 15-minute sessions",
+      "claim": "The team of six that designs training for hospitals, 143 days, 50 customers, ten minutes on Friday, the 20-page plan, two years, Femke and the 15-minute sessions, and importing 20 contacts first are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -187,6 +187,12 @@
       "claim": "Feature list: Open source: host it yourself for free, or use the cloud version; Custom objects, fields, and views: as many as you want, on every plan; Email and calendar sync: with Google and Microsoft, from Pro; Workflows: automate steps without code, on shared credits; AI agents: score leads and draft follow-ups, from Pro; Unlimited dashboards: see your pipeline by stage and owner, from Pro; MCP: use it from Claude, ChatGPT, or Cursor, on every Cloud plan",
       "status": "supported",
       "evidence": "https://twenty.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "team-of-six",
+      "claim": "Six people, yearly billing: Omniscient Email 6 x $39 = $234 and Pro 6 x $139 = $834; folk Premium 6 x $48 = $288; HubSpot Starter 6 x $20 = $120; Nutshell Growth 6 x $25 = $150; Copper Basic 6 x $23 = $138 and Professional 6 x $59 = $354; Twenty Pro 6 x $9 = $54",
+      "status": "math",
+      "evidence": "Prices from the pages in this log and docs/blog-prices.md"
     }
   ]
 }

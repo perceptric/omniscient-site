@@ -43,7 +43,7 @@ You don't need all seven. Choose two that suit your buyers and use them every we
 
 A cold email goes to someone who doesn't know you yet. It costs little, and you can send it at any time that suits you. The drawback is competition, since your buyer probably gets plenty of similar messages.
 
-To stand out, start with something the reader will recognize about their own business. "Congratulations on the new Austin location" shows you've done some research, while "I hope this finds you well" could have been sent to anyone.
+To stand out, start with something the reader will recognize about their own business. "You're opening in Austin next month" shows you've done some research, while "Hope this finds you well" could have been sent to anyone.
 
 ### 2. Cold calling
 

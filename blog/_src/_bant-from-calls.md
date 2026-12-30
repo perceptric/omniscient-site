@@ -5,42 +5,36 @@ target_keyword: "bant from calls"
 meta_description: "Score deals on BANT straight from sales calls: an eight-point scale, what the buyer has to say for each point, a prompt to copy and when to ignore the score."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "An eight-point BANT score based on what buyers say on calls, how to let AI fill it in, and when to ignore the number."
 ---
 
 # BANT From Sales Calls: How to Score Deals Automatically
 
-Two calls on the same morning.
+After a week of first calls, it can be hard to tell which deals deserve your time. A friendly conversation often feels more promising than it is, while a short, direct one can hide a buyer who's ready to sign.
 
-The first is with a law firm. Lovely people. They ask good questions for 40 minutes, laugh at your jokes and want a proposal by Friday.
-
-The second is with a dental group. The office manager is short with you, eats something during the call, and says: "Our current guy's contract ends April 30, I've got about two grand a month for this, and I need it sorted before he goes."
-
-Guess which one gets the proposal first. In most teams, the law firm. They were nice.
-
-This is what a score is for. It has no feelings. It asks whether anyone said a budget, a decider, a need or a date, and gives out points for sentences instead of for charm.
+A simple score helps you compare them fairly. This guide gives you an eight-point BANT scale, six scored calls as an example, a prompt that lets AI do the scoring, and a rule for what to do with each result. You'll also see when it's better to set the score aside.
 
 **To score deals on BANT from sales calls, give each of the four letters (budget, authority, need, timing) 0, 1 or 2 points: nothing said, hinted at, or said clearly by the buyer. Let AI read the transcript and return the points with the exact quote for each. Six or more goes to the top of your list, three or fewer goes to a slower track, and a person looks at everything in between.**
 
-## The Scale
+## The BANT scoring scale
 
-You could make this complicated, with weights and percentages. Don't. If a rep can't work out the score in his head, he won't trust it.
+Keep the scale simple enough to work out in your head. Reps tend to trust a score they can check for themselves, and weights or percentages make that harder.
 
 | | 0: nothing said | 1: a hint | 2: said clearly |
 |---|---|---|---|
-| **Budget** | No mention of money | "We'd have to find the money" | "I've got about two grand a month" |
-| **Authority** | No idea who decides | "I'd need to check with my partners" | "I decide" or "Me and Tom decide, he's in on Thursday" |
+| **Budget** | No mention of money | "We'd have to find the money" | "We've got about two grand a month" |
+| **Authority** | No idea who decides | "We'd need to check with our partners" | "It's my decision" or "Tom and our director decide, and he's in on Thursday" |
 | **Need** | "Just looking around" | "It could be better" | "We were down for six hours on Monday" |
 | **Timing** | "Someday" | "This year, probably" | "The contract ends April 30" |
 
-The highest score is 8. The words in the last column share something: a number, a name, an event or a date. That's a decent test for a 2. If you can't point at one of those, it's a 1.
+The highest score is 8. Every answer in the last column contains a number, a name, an event or a date, so that's a good test for a 2. If the buyer's answer has none of these, give it a 1.
 
-Look at the authority row again. "I need to check with my partners" gets only 1 point, and that's not a criticism of the person. You get the second point when you know who those partners are and when they'll talk. Someone who isn't the boss can still get you full marks, as long as they tell you how it works.
+Authority often causes questions. "We'd need to check with our partners" earns 1 point, because you don't yet know who the partners are or when they'll talk. Your contact doesn't have to be the decision maker for you to reach 2. You only need them to explain how the decision gets made.
 
-## Six Calls, Scored
+## Six first calls, scored
 
-Say you run an IT support company. Eleven people, monthly contracts, mostly offices with 20 to 80 staff. Last week had six first calls. Here they are after scoring:
+Say you run an IT support company with eleven people. You sell monthly contracts, mostly to offices with 20 to 80 staff, and you had six first calls last week. Here they are after scoring:
 
 ```graphic
 kind: table
@@ -54,15 +48,17 @@ Architects | 0, 2, 2, 0 | [~ 4] | Ask about timing
 Travel agency | 1, 0, 0, 1 | [- 2] | Monthly email
 ```
 
-The law firm and its lovely people: 2 points. A bit of interest, a "we'd have to ask the partners", and no money or date anywhere. They want a proposal because proposals are free.
+**The dental group scores 8.** The office manager was brief, but she said: "Our current guy's contract ends April 30, we've got about two grand a month for this, and we need it sorted before he goes." She also confirmed that the decision is hers. That covers all four letters.
 
-The architects are more interesting. Their server failed twice and the owner was on the call, so need and authority are full. But no money and no date. That isn't a bad lead. It's an unfinished conversation, and you know exactly which two questions are missing.
+**The law firm scores 2.** The call lasted 40 minutes, the questions were good, and they asked for a proposal by Friday. Even so, nobody mentioned money or a date, and the partners still have to be asked. Without a score, this pleasant call could easily have been put ahead of the dental group.
 
-That's my favorite thing about scoring this way. The total tells you where to start. The zeros tell you what to say.
+**The architects score 4.** Their server failed twice and the owner was on the call, so need and authority are both full. Budget and timing never came up. This is a promising lead with two questions left to ask.
 
-## Let AI Do the Scoring
+The architects show how to read the result. The total tells you where to start, and each zero tells you what to ask next.
 
-You need transcripts, which Zoom, Google Meet and Teams can all make. Then you need something that reads them. A chat app will do for a start:
+## How to score calls with AI
+
+You need a transcript, which Zoom, Google Meet and Teams can all create. You also need something to read it, and an AI chat app is enough to begin with:
 
 ```
 Read this sales call transcript. Our side: [names].
@@ -86,25 +82,29 @@ Return: the four scores, the quotes, the total, and one
 question for each score below 2.
 ```
 
-"No quote, no point" is the line that keeps it honest. Without it, AI tends to be generous. It hears a friendly tone, assumes a budget and gives the law firm a 5.
+"No quote, no point" is the most important rule in the prompt. Without it, AI tends to be generous and may read a friendly tone as a sign of budget. The quote also lets you check any score in a few seconds.
 
-Before you rely on it, take ten calls you remember well and compare. If the AI and you are more than two points apart on a call, look at the quotes. Sometimes it misread. Sometimes you did, which is less fun and more useful.
+Before you rely on the results, compare them on ten calls you remember well. If you and the AI are more than two points apart, read the quotes. Sometimes the AI has misread a sentence, and sometimes the quotes show that the call went differently from how you remember it.
 
-### Get it into the CRM
+### Put the score in your CRM
 
-A score in a chat window helps nobody on Thursday. Put it on the deal. Five fields will do: one per letter, and a total. Then make one list, sorted by total, and start there every morning.
+A score is only useful where your team makes decisions, so save it on the deal. Five fields are enough: one for each letter and one for the total. Then create a list sorted by total and use it to plan the day.
 
-How automatic that gets depends on your CRM. In HubSpot, [deal progression](https://knowledge.hubspot.com/records/move-deals-forward-with-deal-progression) can suggest updates to deal properties from call transcripts and can take your sales method into account. It's a public beta on the Professional and Enterprise subscriptions of Sales Hub and Service Hub, and custom properties use credits.
+How much of this happens automatically depends on your CRM.
 
-In Omniscient, our CRM, [budget, decision maker and timing](/product/meetings/) are filled in after a call on the Pro plan, with the buyer's words behind each one. You can add your own fields too, such as a 0 to 2 for each letter, and write down the rule for filling them.
+**HubSpot** can suggest updates to deal properties from call transcripts through [deal progression](https://knowledge.hubspot.com/records/move-deals-forward-with-deal-progression), and it can take your sales method into account. It's a public beta on the Professional and Enterprise subscriptions of Sales Hub and Service Hub, and custom properties use credits. It makes sense if your team already works in one of those plans.
+
+**Omniscient** fills in [budget, decision maker and timing](/product/meetings/) after a call on the Pro plan, with the buyer's words behind each one. You can also add your own fields, such as a 0 to 2 for each letter, and write down the rule for filling them.
 
 ![A deal in Omniscient with a suggested close date and next step, each with accept and dismiss buttons](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
-If you'd rather not add fields at all, ask. "Which deals from last week's calls have a budget and a date?" gets you a list with the quotes.
+If you'd prefer not to add fields, you can ask a question instead. "Which deals from last week's calls have a budget and a date?" returns a list with the quotes.
 
-You can update a deal from your browser, too. The Chrome extension shows it next to a LinkedIn profile, so a new budget takes a few seconds to add.
+### Omniscient in brief
 
-![A deal being edited in the Omniscient side panel, next to a LinkedIn profile](/assets/blog/product/extension-edit-deal.webp "Change a deal without leaving the page")
+Omniscient is an agentic CRM for B2B teams that covers lead finding, outreach and deals in one product. The BANT details above are one part of it. Its Chrome extension also shows the deal beside a LinkedIn profile, so you can update a budget or next step while the conversation is fresh.
+
+![A deal being edited in the Omniscient side panel, next to a LinkedIn profile](/assets/blog/product/extension-edit-deal.webp "Changing a deal from the side panel")
 
 Here are Omniscient's main features:
 
@@ -118,52 +118,58 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
+Everything you need for scoring calls is on Pro, which costs $139 per seat a month, billed yearly. That's a fair price if you'd use the lead lists and outreach as well. If you only want scores, a chat app and five CRM fields cost far less. Teams that sell by phone should also know that it has no built-in dialer.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=bant-from-calls&start=crm
 ```
 
-## What Happens After the Score
+## What to do with each score
 
-Numbers without a rule attached just decorate the CRM. Agree on this once:
+Agree on one rule for each range, so that everyone on the team treats the same score the same way:
 
 | Score | What you do |
 |---|---|
 | 6 to 8 | Quote or demo within two days. Block time for it |
 | 4 or 5 | One short call or email to ask about the zeros. Then score again |
-| 0 to 3 | No proposal. Something useful once a month until they raise their hand |
+| 0 to 3 | No proposal yet. Send something useful once a month until their situation changes |
 
-For the IT company, that's two quotes, two short calls and two people on the monthly email. Compare that with writing six proposals at three hours each. Twelve hours saved, and the dental group gets its quote while the current guy still has a contract.
+For the IT company, that means two quotes, two short calls and two people on the monthly email. Writing all six proposals would take three hours each, so this saves twelve hours, and the dental group gets its quote well before April 30.
 
-The bottom row takes some nerve. When the law firm asks for a proposal by Friday, try: "Happy to. So I don't waste your time, roughly what are you paying now, and is there a date you'd want this to start?" If they answer both, they jump to a 6 and it's worth a proposal. If they don't, you've got your Friday back.
+Turning down a proposal request can feel uncomfortable. You can keep it friendly and give the buyer a chance to raise their score. For the law firm, you might write:
 
-## Four Ways the Score Fools You
+> Happy to put a proposal together. To make it useful for you, could you tell me roughly what you're paying now, and whether there's a date you'd like this to start?
 
-**It gets old.** A 7 from January isn't a 7 in May. If nobody has said anything new for 60 days, take the timing back to 0.
+If they answer both questions, they move up to 6 and a proposal is worth the time. If they don't, you can stay in touch with the monthly email.
 
-**First calls score low, and that's fine.** People don't open with their budget. Look at how the score moves. A deal that goes from 3 to 6 in two calls is healthier than one that sits at 5.
+## When the score can mislead you
 
-**Reps can lead the witness.** "So you'd want this by summer, right?" "Sure." That's a 0, whatever the transcript looks like.
+**The score gets old.** A 7 from January may not be a 7 in May. If nobody has said anything new for 60 days, set timing back to 0 and ask again.
 
-**New ideas have no budget.** If you sell something people don't know they need, nobody has set money aside for it. Then a missing budget means very little, and need deserves most of your attention. BANT works best for things companies already buy, like IT support.
+**First calls often score low.** Many buyers don't mention their budget at the start. Look at how the score changes over time: a deal that goes from 3 to 6 in two calls is healthier than one that stays at 5.
 
-And sometimes you should ignore it. If a hospital group with 400 beds calls and scores a 2, you call them back anyway. The score sorts your ordinary Tuesday. It doesn't overrule your eyes.
+**Leading questions produce weak answers.** If a rep asks, "So you'd want this by summer, right?" and the buyer says "Sure", that's a 0. The date came from the rep.
 
-## Which Four Questions Get You There?
+**New kinds of products rarely have a budget.** If buyers don't yet know they need what you sell, they won't have set money aside. Give more attention to need in that case. BANT works best for things companies already buy, such as IT support.
 
-If your calls end with too many zeros, the scoring isn't the problem. These four questions fit into a normal conversation:
+**Some accounts matter whatever they score.** If a hospital group with 400 beds contacts you and scores a 2, call them back. The score is there to help you order an average week, and you can overrule it when you have a good reason.
 
-- **Budget:** "What are you spending on this today?" Much easier to answer than "What's your budget?"
+## Four questions that fill the gaps
+
+If many of your calls end with zeros, a few small changes to the conversation will help. These questions fit naturally into a first call:
+
+- **Budget:** "What are you spending on this today?" Buyers often find it easier to answer than "What's your budget?"
 - **Authority:** "Who else would want a say in this?"
 - **Need:** "What made you look into this now?"
 - **Timing:** "Is there a date this needs to be running by?"
 
-The third one is the best opener of the lot. It often gets you need and timing in one breath, as in "Our current guy's contract ends April 30".
+Try the question about need early on. It often gives you timing as well, as in "Our current guy's contract ends April 30".
 
-## Start With Last Week
+## Conclusion
 
-Take last week's first calls, however many there were, and score them. By hand is fine, it's four numbers each. Then look at which one you've spent the most time on since.
+BANT scoring gives you a fair way to compare deals, because each point rests on something the buyer said. Use the total to plan your week and the zeros to plan your next conversation.
 
-If it's the one with the highest score, carry on. If it's the one that laughed at your jokes, well, now you know.
+To see how it works for you, score last week's first calls by hand. Each one needs only four numbers. Then compare the scores with the time you've spent on each deal since. If your best-scoring deal hasn't had much attention, you know who to call next, and we hope that call goes well.
 
 ```faq
 Q: Can BANT be scored automatically?
@@ -175,7 +181,7 @@ A: Start that way, because it's easy to understand. After a few months, look at 
 Q: What if the buyer refuses to talk about budget?
 A: Ask what they pay today, or offer a range and watch the reaction: "Companies your size usually spend between this and that. Does that sound right?" If they still won't say, leave it at 0 and carry on with the other three.
 Q: BANT or MEDDICC for call scoring?
-A: BANT for quick deals and first calls. MEDDICC for large ones with several people and months of meetings, where you need to know how the decision gets made.
+A: BANT suits quick deals and first calls. MEDDICC suits large ones with several people and months of meetings, where you need to know how the decision gets made.
 ```
 
 ```cta
