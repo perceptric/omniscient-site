@@ -229,6 +229,21 @@ function mount(root, signal) {
     signal?.addEventListener("abort", stop);
     $$("[data-bill]", root).forEach((b) => b.addEventListener("click", show, { signal })); show();
   });
+  // the one plan: each slider moves through its stops, and the price is a seat plus what's above the plan's own contacts and AI credits
+  $$("[data-one]", root).forEach((card) => {
+    const [y, m, cc, ac] = card.dataset.one.split(",").map(Number), f = (x) => x.toLocaleString("en-US"), sl = $$("[data-sl]", card);
+    const show = () => {
+      const yearly = $('[data-bill="y"]', root)?.getAttribute("aria-pressed") !== "false"; let tot = yearly ? y : m;
+      sl.forEach((s) => {
+        const k = s.dataset.sl, stops = s.dataset.stops.split(",").map(Number), n = stops[+s.value], usd = (n - stops[0]) * (k === "c" ? cc : ac) / 100; tot += usd;
+        s.style.setProperty("--f", (s.value / s.max) * 100 + "%"); s.setAttribute("aria-valuetext", f(n) + (usd ? `, adds $${f(usd)} a month` : ", included"));
+        $(`[data-out="${k}"]`, card).textContent = f(n);
+        $(`[data-hint="${k}"]`, card).innerHTML = `<span>${k === "c" ? "People with a checked work email" : `${f(n)} quick answers or ${f(n / 20)} deep ones`}</span><b>${usd ? `+$${f(usd)}` : "Included"}</b>`;
+      });
+      $("[data-tot]", card).textContent = "$" + f(tot); $("[data-xt]", card).textContent = yearly ? "Billed yearly" : "Billed monthly";
+    };
+    sl.forEach((s) => (s.oninput = show)); $$("[data-bill]", root).forEach((b) => b.addEventListener("click", show, { signal })); show();
+  });
   const fit = () => $$(".fd-sc", root).forEach((s) => { s.style.zoom = 1; const st = s.parentNode; if (!st.offsetHeight || !matchMedia("(min-width: 1000px) and (min-height: 690px)").matches) return; const pad = parseFloat(getComputedStyle(s).paddingTop) * 2, need = [...s.children].reduce((a, c) => a + c.offsetHeight + 10, pad - 10); s.style.zoom = Math.max(.7, Math.min(st.clientWidth > 560 ? 1.18 : 1, st.clientHeight / need)).toFixed(3); });
   fit(); document.fonts.ready.then(fit); addEventListener("resize", fit, { signal });
   $$('[data-scene="inboxes"]', root).forEach((p) => [["less", -3], ["more", 3]].forEach(([k, d]) => ($(`[data-${k}]`, p).onclick = () => { p.finish?.(); undo($("[data-done]", p)); inboxCount(p, +$("[data-num]", p).textContent + d); })));
