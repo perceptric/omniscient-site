@@ -4,6 +4,8 @@
 # Run: python3 tools/site/build.py   then: node tools/layout.mjs
 import hashlib, html, os, re
 
+from wrap import keep_phrases
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 SITE = 'https://tryomniscient.com'
@@ -109,7 +111,7 @@ def page(path, source):
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>{icons}</defs></svg>
 {NAV if not path else nav}
 <main id="main">
-{body.strip()}
+{keep_phrases(body.strip())}
 </main>
 {FOOTER}
 <script type="module" src="/assets/web.js"></script>

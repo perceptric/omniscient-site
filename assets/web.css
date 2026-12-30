@@ -17,7 +17,7 @@ h1,h2{font-weight:400;letter-spacing:-.045em;line-height:1.06;text-wrap:balance}
 h1{font-size:clamp(40px,5.6vw,78px);line-height:1.08}
 h2{font-size:clamp(32px,3.9vw,54px)}
 h3{font-weight:500;font-size:19px;letter-spacing:-.02em;line-height:1.25}
-.lead{font-size:clamp(17px,1.35vw,19px);line-height:1.5;letter-spacing:-.01em;text-wrap:pretty}
+.lead{font-size:clamp(17px,1.35vw,19px);line-height:1.5;letter-spacing:-.01em;text-wrap:pretty}main p,main li,main summary,main th{text-wrap:pretty}
 .head{max-width:900px;margin-bottom:clamp(30px,3.4vw,48px)}.head .lead{margin-top:16px}.mid{text-align:center;margin-inline:auto}
 section{padding-top:var(--gap)}
 .b{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:99px;font-weight:500;font-size:16px;white-space:nowrap;background:var(--ink);color:#fff;transition:background .2s,box-shadow .2s}
