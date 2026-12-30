@@ -406,7 +406,7 @@ Here are Twenty's main features:
 - **AI agents:** score leads and draft follow-ups, from Pro
 - **MCP:** use it from Claude, ChatGPT, or Cursor, on every Cloud plan
 - **Call recording:** 10 free hours per user a month, from Organization
-- **LinkedIn messaging:** sync your conversations, from Organization
+- **LinkedIn messaging:** sync your conversations, with 1 account per member on Organization. For Pro, Twenty's documentation lists it at $7 per account a month, while its pricing table marks it as not included, so confirm this first
 
 **Pros**
 

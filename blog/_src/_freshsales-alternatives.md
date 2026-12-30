@@ -26,7 +26,7 @@ kind: table
 # Where follow-ups and forecasts start
 Tool | Automatic follow-ups | Forecast
 Freshsales | [~ Pro, $39] | [- Enterprise, $59]
-Zoho CRM | [+ First paid plan] | [+ First paid plan]
+Zoho CRM | [+ Standard, $14] | [+ Standard, $14]
 Pipedrive | [+ Second plan] | [+ Second plan]
 Omniscient | [+ Email, $39] | [- Pro, $139]
 Capsule | [- No sequences] | [+ Growth, $36]
@@ -35,7 +35,7 @@ HubSpot | [- From $90] | [- From $90]
 
 A third reason is needing your own type of record, such as a site or a machine. Freshsales offers that on Enterprise. Omniscient has it on Email at $39, Zoho CRM on Standard, and Attio on Pro.
 
-Zoho CRM gives you these features earliest, though it also takes the most setup, as its section explains.
+Zoho CRM gives you these features earliest and at the lowest price in the table, though it also takes the most setup, as its section explains.
 
 ## When to stay with Freshsales
 
@@ -50,7 +50,7 @@ Staying is the better decision for some teams:
 ```tools
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | B2B teams that also need new leads
 Pipedrive | pipedrive.com | A pipeline CRM with forecasting | [See pricing](https://www.pipedrive.com/en/pricing) | A clear visual pipeline
-Zoho CRM | zoho.com | A wide CRM with a setting for everything | [Free for 3, then see pricing](https://www.zoho.com/crm/zohocrm-pricing.html) | Many features early
+Zoho CRM | zoho.com | A wide CRM with a setting for everything | [Free for 3, then from $14 a user a month, billed yearly](https://www.zoho.com/crm/zohocrm-pricing.html) | Many features early
 Nutshell | nutshell.com | A CRM with email marketing and forms | [from $13 a user a month, billed yearly](https://www.nutshell.com/pricing) | Smaller steps between plans
 Close | close.com | A CRM made for calling | [from $9 a month for one user, billed yearly](https://www.close.com/pricing) | Teams that call from lists
 HubSpot | hubspot.com | Sales, marketing and service in one place | [Free for 2, then from $20 a seat a month](https://www.hubspot.com/pricing/sales) | Replacing several Freshworks products
@@ -154,11 +154,11 @@ Choose Pipedrive if a clear pipeline matters most and you don't rely on website 
 ### 3. Zoho CRM
 
 - **Best for:** Teams that want advanced features on a low plan and have time for setup
-- **Pricing:** Free for 3 users, then [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- **Pricing:** Free for 3 users, then from [$14 a user a month](https://www.zoho.com/crm/zohocrm-pricing.html), billed yearly
 
-[Zoho CRM](https://www.zoho.com/crm/) is a large, highly configurable CRM. Its first paid plan, Standard, already has forecasting, custom modules and cadences, which are follow-ups by email, task, call or WhatsApp. On Freshsales, you'd need Enterprise for the same mix.
+[Zoho CRM](https://www.zoho.com/crm/) is a large, highly configurable CRM. Its first paid plan, Standard, already has forecasting, custom modules and cadences, which are follow-ups by email, task, call or WhatsApp. On Freshsales, you'd need Enterprise at $59 for the same mix.
 
-The cost is time. There are many settings, and someone has to decide on fields, layouts and rules before the team can start.
+What it asks for in return is time. There are many settings, and someone has to decide on fields, layouts and rules before the team can start.
 
 Here are Zoho CRM's main features:
 
@@ -174,7 +174,7 @@ Here are Zoho CRM's main features:
 
 **Pros**
 
-- **Features arrive early:** You don't have to climb to a top plan for a forecast or your own record types.
+- **Features arrive early:** A forecast, automatic follow-ups and your own record types are all on the $14 plan.
 - **A free plan with automation:** Three people can use it at no cost and still set up workflow rules.
 - **No contract:** You can pay monthly and change plans when you need to.
 
@@ -184,7 +184,7 @@ Here are Zoho CRM's main features:
 - **Few custom fields on Standard:** The limit is 10 for each module.
 - **Low mass email limits:** Standard allows 250 a day for the whole company, so seven reps would share them.
 
-Zoho CRM is hard to beat if you have an organized person who can run it. Prices load by script and we couldn't read the US figures, so check them on Zoho's page for seven users. Teams that want to be working within a few days will find Freshsales easier.
+Zoho CRM is hard to beat if you have an organized person who can run it. Seven people pay $98 a month on Standard, $161 on Professional or $280 on Enterprise, billed yearly. Standard costs $20 a user if you'd rather pay monthly. Teams that want to be working within a few days will find Freshsales easier.
 
 ### 4. Nutshell
 
@@ -377,7 +377,7 @@ Here are Capsule's main features:
 
 **Pros**
 
-- **A cheaper forecast:** It's on the $36 plan, and Freshsales has it at $59.
+- **A cheaper forecast than Freshsales:** It's on the $36 plan, and Freshsales has it at $59. Zoho CRM's costs less still, at $14.
 - **Easy to learn:** There are few record types, so training is short.
 - **Accounting links:** Teams that invoice through Xero or QuickBooks can connect them.
 
@@ -387,7 +387,7 @@ Here are Capsule's main features:
 - **No built-in phone or chat:** You'd be giving up two features that Freshsales includes at $9.
 - **Marketing is separate:** Campaigns need Transpond, another product from the same company.
 
-Capsule is a good step sideways if a forecast is the only reason you're considering Enterprise. Seven people pay $252 a month on Growth, billed yearly, or $161 less than Freshsales Enterprise. It isn't suited to teams that want outreach to run by itself.
+Capsule is a good step sideways if a forecast is the only reason you're considering Enterprise and Zoho CRM looks like too much setup. Seven people pay $252 a month on Growth, billed yearly, or $161 less than Freshsales Enterprise. It isn't suited to teams that want outreach to run by itself.
 
 ### 10. Attio
 
@@ -461,15 +461,17 @@ Copper is worth paying for if your whole company works in Google and wants a CRM
 
 This chart compares the tools on the plan where follow-up emails become automatic:
 
-![Monthly cost for seven people with automatic follow-up emails: Freshsales Pro $273, Omniscient Email $273, monday CRM Pro $280, Nutshell Pro $294, Salesflare Pro $343, Attio Pro $574, HubSpot Professional from $630 and Close Growth $693](seven-people.svg "Seven people on the first plan with automatic follow-up emails, billed yearly")
+![Monthly cost for seven people with automatic follow-up emails: Zoho CRM Standard $98, Freshsales Pro $273, Omniscient Email $273, monday CRM Pro $280, Nutshell Pro $294, Salesflare Pro $343, Attio Pro $574, HubSpot Professional from $630 and Close Growth $693](seven-people.svg "Seven people on the first plan with automatic follow-up emails, billed yearly")
 
-Freshsales Pro is already at the low end, so price alone isn't a strong reason to leave. A move makes sense when another tool handles something you need and Freshsales doesn't, such as finding leads, dialing through long lists or managing projects.
+Zoho CRM is the clear exception on price, at $175 a month less than Freshsales Pro. The saving comes with more setup and a limit of 250 mass emails a day, so weigh both before you move. Pipedrive isn't on the chart because we couldn't read its prices.
+
+Among the rest, Freshsales Pro is already at the low end. If Zoho CRM doesn't suit you, a move makes sense when another tool handles something you need and Freshsales doesn't, such as finding leads, dialing through long lists or managing projects.
 
 ## Which Freshsales alternative is right for you?
 
 The solar installer sells to homeowners by phone and then has to build something. For that team, the best answer is to stay with Freshsales and upgrade to Pro. If the installation work becomes hard to track, monday CRM is the one to consider.
 
-The answer changes with the type of sale. If the same company sold to property managers, with several decision-makers and months of email, Omniscient or Salesflare would fit better. For a forecast on a small budget, look at Capsule or Zoho CRM.
+The answer changes with the type of sale. If the same company sold to property managers, with several decision-makers and months of email, Omniscient or Salesflare would fit better. For a forecast on a small budget, look at Zoho CRM at $14 a user first, then Capsule at $36.
 
 ## How to move from Freshsales
 
@@ -493,7 +495,7 @@ A: Yes. Zoho CRM and Attio are free for up to 3 people, and HubSpot and Capsule 
 Q: Which Freshsales alternative has a built-in phone?
 A: Close has calling, texting and email on every plan, with usage billed on top. It's the strongest choice for teams that call all day. Zoho CRM lists built-in calling from Standard.
 Q: Is Freshsales cheaper than its alternatives?
-A: Often, yes. Growth costs $9 a user a month billed yearly. On Pro, at $39, it's level with Omniscient Email and close to Nutshell Pro at $42.
+A: Often, yes. Growth costs $9 a user a month billed yearly. Pro, at $39, is level with Omniscient Email and close to Nutshell Pro at $42. Zoho CRM Standard costs less than Pro, at $14, and includes automatic follow-ups.
 ```
 
 ```cta

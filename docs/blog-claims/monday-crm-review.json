@@ -79,6 +79,12 @@
       "claim": "A wedding caterer with a three-week sale and eight months of work; a software company with an eight-month sale and six people on the customer's side; a team of six; trial plan by day, day 11 and so on",
       "status": "example",
       "evidence": "Sample teams"
+    },
+    {
+      "id": "sequence-prices",
+      "claim": "Sequences or workflows start on Attio Pro ($79 to $100 a seat), Close Growth ($99) and HubSpot Professional ($90 to $100), all above monday Pro's $28",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing, https://www.close.com/pricing, https://www.hubspot.com/pricing/sales (docs/blog-tool-facts.md)"
     }
   ]
 }

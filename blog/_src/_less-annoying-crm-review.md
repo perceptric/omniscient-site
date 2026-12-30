@@ -198,6 +198,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
+
 It costs more, [from $39 a seat a month](/pricing/) billed yearly, and call notes start on Pro, at $139. For three people that's $117 or $417 a month, compared with $45 for Less Annoying CRM. It also has no phone dialer and no free plan.
 
 For the cleaning company above, Less Annoying CRM is the better choice. The higher price makes more sense for a B2B team that needs new leads each week or spends its days on video calls.
@@ -205,6 +206,7 @@ For the cleaning company above, Less Annoying CRM is the better choice. The high
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=less-annoying-crm-review&start=crm
 ```
+
 ## How to decide if it fits your team
 
 Think about last month and answer these four questions:

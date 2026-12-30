@@ -520,7 +520,7 @@ The price is a clear advantage. Four people pay $36 a month for custom objects o
 
 Here are Twenty's main features:
 
-- **Open source:** host it yourself for free, or use the cloud version
+- **Open source:** host the Pro version yourself for free, or use the cloud version
 - **Custom objects, fields, and views:** as many as you want, on every plan
 - **Email and calendar sync:** with Google and Microsoft, from Pro
 - **Workflows:** automate steps without code, on shared credits
@@ -541,7 +541,7 @@ Here are Twenty's main features:
 **Cons**
 
 - **LinkedIn messages cost more:** They need Organization, at $19 a user.
-- **Simple roles on Pro:** You only get Admin and Member, so you can't hide individual deals.
+- **Simple roles on Pro:** You only get Admin and Member, so you can't hide individual deals. Detailed permissions need Organization, even if you host it yourself.
 - **More setup than folk:** Plan some time to design your records.
 
 Twenty is the best value here if you have a technical person who can look after it. Without one, Nimble or Less Annoying CRM will be much easier to run.
@@ -640,7 +640,7 @@ Here are Dex's main features:
 
 - **Contact sync:** builds your list from LinkedIn, Gmail, your calendar, and WhatsApp
 - **Keep-in-touch reminders:** so you don't lose touch with people
-- **Birthday alerts:** an easy reason to say hi
+- **Birthday alerts:** a natural reason to get in touch
 - **LinkedIn sync:** up to 2,500 connections on Premium and 9,000 on Professional
 - **AI research:** look someone up before a meeting, with 10 credits a month on Premium
 - **Apps everywhere:** mobile, web, desktop, and a browser extension

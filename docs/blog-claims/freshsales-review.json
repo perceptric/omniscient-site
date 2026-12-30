@@ -10,9 +10,9 @@
     },
     {
       "id": "zoho",
-      "claim": "Zoho CRM: free for 3 users and 5,000 records, paid prices linked and not stated; Standard, Professional and Enterprise; monthly or yearly with no contract; 100,000 records, 10 custom fields per module, cadences and forecasting on Standard; Blueprint and AI agents on Professional; 250 mass emails a day on Standard",
+      "claim": "Zoho CRM: free for 3 users and 5,000 records; Standard $14, Professional $23, Enterprise $40 a user a month billed yearly ($20, $35, $50 monthly); no contract; 100,000 records, 10 custom fields per module, cadences and forecasting on Standard; Blueprint and AI agents on Professional; 250 mass emails a day on Standard",
       "status": "supported",
-      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and https://www.zoho.com/crm/comparison.html"
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (US prices confirmed in a browser, December 2026; see docs/blog-prices.md) and https://www.zoho.com/crm/comparison.html"
     },
     {
       "id": "close",
@@ -73,6 +73,12 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "zoho-math",
+      "claim": "Five people on Zoho CRM Standard: $70 a month",
+      "status": "math",
+      "evidence": "5x14"
     }
   ]
 }

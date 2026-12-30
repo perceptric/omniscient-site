@@ -162,6 +162,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
+
 **Pros**
 
 - **Finds customers for you:** Lead lists and outreach are included from $39, so you don't need a separate contact database.
@@ -180,6 +181,7 @@ Choose Omniscient if you sell to other businesses and need a steady flow of lead
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=less-annoying-crm-alternatives&start=crm
 ```
+
 ### 4. Pipedrive
 
 - **Best for:** Growing teams with a sales manager who plans around the pipeline

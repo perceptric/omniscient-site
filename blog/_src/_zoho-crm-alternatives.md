@@ -90,6 +90,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
+
 **Pros**
 
 - **Little to maintain:** Records are built from email and meetings, so there are fewer forms and rules to look after.
@@ -109,12 +110,13 @@ Choose Omniscient if you sell to businesses through email and meetings and nobod
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=zoho-crm-alternatives&start=crm
 ```
+
 ### 2. Pipedrive
 
 - **Best for:** Sales teams whose reps have stopped using Zoho
 - **Pricing:** Lite, Growth, Premium and Ultimate. [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing). The trial is 14 days
 
-If your reps track their real pipeline in a spreadsheet, ease of use is the problem to solve. [Pipedrive](https://www.pipedrive.com/) shows deals as cards on a board, with the next activity on each one. Most new reps can use it on their first day.
+If your reps track their real pipeline in a spreadsheet, ease of use is the problem to solve. [Pipedrive](https://www.pipedrive.com/) shows deals as cards on a board, with the next activity on each one. That makes it quick to learn for most reps.
 
 Moving also makes you simplify. If you have 40 workflows in Zoho, you'd need to fit the useful ones into the 50 automations a company gets on Growth.
 
@@ -309,7 +311,7 @@ Choose Capsule if you want something calm and simple. If automated follow-ups ar
 
 [Close](https://www.close.com/) brings calls, texts and emails into one timeline for each lead, and reps dial from the record. Because each conversation is logged as it happens, there's less to fill in later.
 
-It's narrower than Zoho and faster for phone sales. There are no quotes, purchase orders or portals to set up, so your team can start with little configuration.
+It's narrower than Zoho and faster for phone sales. It concentrates on conversations with leads, so there's less to configure before your team can start.
 
 Here are Close's main features:
 
@@ -331,7 +333,7 @@ Here are Close's main features:
 
 - **Expensive automation:** Workflows need Growth, at $99 a user.
 - **The bill varies:** Minutes, texts and phone numbers are charged separately.
-- **Few back-office features:** Inventory and invoices would need another tool.
+- **A narrower product:** If you use Zoho for purchase orders or customer portals, plan on another tool for those.
 
 Choose Close if phone sales are the core of your business. If reps mostly visit customers in person, look at Pipedrive. Six people pay $210 a month on Essentials or $594 on Growth, plus usage.
 
@@ -398,7 +400,7 @@ Here are Salesforce's main features:
 - **Key tools start at $100:** Starter has no quotes, forecast or Flow Builder.
 - **Costs rise quickly:** Six people on Core pay $1,170 a month.
 
-Choose Salesforce if you have complex needs and the staff to support it. Smaller teams will be happier with almost anything else on this list. Six people pay $150 a month on Starter Suite or $600 on Pro Suite.
+Choose Salesforce if you have complex needs and the staff to support it. Smaller teams will usually be better served by a simpler CRM. Six people pay $150 a month on Starter Suite or $600 on Pro Suite.
 
 ### 11. Less Annoying CRM
 
@@ -469,7 +471,7 @@ If you're leaving because Zoho takes too much work, try Pipedrive for a sales te
 
 Omniscient fits B2B teams that want records filled in from their emails and meetings, and that need new leads as well. HubSpot is the natural choice when marketing has to share the system, and Close when your team sells by phone.
 
-Give your shortlist one test. Ask someone who has never managed a CRM to add a field and change a stage. If they can do it without help, your team will be able to run that CRM for years to come.
+Give your shortlist one test. Ask someone who has never managed a CRM to add a field and change a stage. If they can do it without help, there's a good chance your team can run that CRM on its own.
 
 ```faq
 Q: What is the best alternative to Zoho CRM?

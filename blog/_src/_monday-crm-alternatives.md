@@ -99,6 +99,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
+
 **Pros**
 
 - **Less updating by hand:** Emails and meetings are logged automatically, so reps don't need a weekly reminder to fill in the board.
@@ -118,6 +119,7 @@ Choose Omniscient if you sell by email and meetings and want help finding custom
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=monday-crm-alternatives&start=crm
 ```
+
 ### 2. Pipedrive
 
 - **Best for:** Teams that like working from a board and want one made for sales

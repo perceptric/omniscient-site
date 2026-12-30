@@ -80,7 +80,7 @@ It helps to put one person in charge of the structure. When anyone can add a col
 
 This is the strongest reason to choose monday CRM. When a deal moves to "Won", an automation can create the project, notify the person who takes over and pass on the files and call summaries.
 
-For the caterer, that means nobody has to retype the date, guest count or budget. Information is often lost at this point in other CRMs, where sales and delivery use separate tools.
+For the caterer, that means nobody has to retype the date, guest count or budget. It's easy to lose information at this point when sales and delivery use separate tools.
 
 ### Automations and email
 
@@ -135,12 +135,12 @@ A yearly plan is one upfront payment. For ten Pro seats, that's $3,360. You can 
 - **Easy to change yourself:** Your team can adjust stages, columns and views in minutes, with no admin course.
 - **Smooth handover to delivery:** Won deals can become projects with their details and files attached.
 - **Free viewers:** People who only need to look things up don't add to the bill.
-- **Follow-ups at a fair price:** Sequences on Pro cost $28 a seat billed yearly, less than on many CRMs.
+- **Follow-ups at a fair price:** Sequences on Pro cost $28 a seat billed yearly, less than Attio, Close or HubSpot charge for them.
 - **Clear AI controls:** Agent actions are logged and reviewed, and agents can't delete records.
 
 ### Cons
 
-- **Seats are sold in packs:** Teams of 1, 2, 4 or 6 to 9 people pay for seats they don't use.
+- **Seats are sold in packs:** Teams of 1, 2, 4 or 6 to 9 people, for example, pay for seats they don't use.
 - **Basic is very limited:** You get 5 columns per board and 1,000 contacts and deals combined.
 - **Sequences need Pro:** Standard has email sync, but follow-ups are sent by hand.
 - **AI isn't fully included:** The credits are a trial amount, so ongoing use is an extra cost.
@@ -197,11 +197,13 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
-It starts at $39 a seat a month billed yearly, and call notes, briefs and the forecast need Pro, at $139. It has no project management, so the caterer above would be much better served by monday CRM. Some companies use both: they sell in Omniscient, then deliver in monday.com.
+
+It starts at $39 a seat a month billed yearly, and call notes, briefs and the forecast need Pro, at $139. It has no project management, so the caterer above would be much better served by monday CRM. You could also use both, selling in Omniscient and delivering in monday.com.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=monday-crm-review&start=crm
 ```
+
 ## How to test monday CRM in 14 days
 
 The trial is long enough to see whether it fits, as long as you use real work.
@@ -217,7 +219,7 @@ The trial is long enough to see whether it fits, as long as you use real work.
 
 ## Final verdict
 
-monday CRM is a good choice when the real work starts after the sale. It's flexible, your team can manage it without a specialist, and the link between deals and projects is better than you'll find in most CRMs.
+monday CRM is a good choice when the real work starts after the sale. It's flexible, your team can manage it without a specialist, and the link between deals and projects is its best feature.
 
 Look elsewhere if you're a team of one or two, or if long email conversations decide your deals. Before you buy, check your headcount against the seat packs and price Pro if you want automated follow-ups.
 

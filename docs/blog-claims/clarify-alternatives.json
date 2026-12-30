@@ -133,6 +133,12 @@
       "claim": "Twenty: 1 credit covers about 10,000 workflow steps; Pro has 1 credit per user a month; packs cost $1 per credit from $20 a month",
       "status": "supported",
       "evidence": "https://twenty.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "twenty-linkedin",
+      "claim": "Twenty LinkedIn messaging: 1 account per member on Organization; on Pro the docs list $7 per account a month and the pricing table marks it not included",
+      "status": "supported",
+      "evidence": "https://docs.twenty.com/user-guide/billing/capabilities/pricing-plans.md and https://twenty.com/pricing (both read December 30, 2026)"
     }
   ]
 }

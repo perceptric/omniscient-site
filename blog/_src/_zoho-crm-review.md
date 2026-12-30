@@ -135,7 +135,7 @@ The cheapest way to choose is to list what you need first, then find the edition
 | Margins hidden from reps | Professional |
 | Each rep sees and forecasts their own region | Enterprise |
 
-Billed yearly, nine reps cost $126 a month on Standard, $207 on Professional and $360 on Enterprise. If the importer had budgeted for Standard, the real cost would be almost three times higher.
+Billed yearly, nine reps cost $126 a month on Standard, $207 on Professional and $360 on Enterprise. If the importer had budgeted for Standard, the real cost would be almost three times that.
 
 You can do the same with your own list and Zoho's [comparison table](https://www.zoho.com/crm/comparison.html). It takes about an hour, and it's the best way to avoid a surprise upgrade.
 
@@ -206,6 +206,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
+
 It costs more than Zoho, there's no free plan, and roles and field permissions are only on Enterprise. It also doesn't handle purchase orders or enforce required steps the way Blueprint does.
 
 For the wine importer, Zoho CRM is the better choice, because it needs a fixed credit check, purchase orders and regions. A nine-person software team with thirty demos a week would get more from Omniscient, since call notes and deal updates take up most of its admin time.
@@ -213,6 +214,7 @@ For the wine importer, Zoho CRM is the better choice, because it needs a fixed c
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=zoho-crm-review&start=crm
 ```
+
 ## How to get a useful Zoho CRM trial
 
 Zoho has a lot to explore, so a clear plan will help you reach a decision.

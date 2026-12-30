@@ -22,9 +22,9 @@
     },
     {
       "id": "zoho",
-      "claim": "Zoho CRM: free for 3 users and 5,000 records, paid prices linked and not stated; Standard, Professional and Enterprise; monthly or yearly with no contract; 100,000 records, 10 custom fields per module, cadences and forecasting on Standard; Blueprint and AI agents on Professional; 250 mass emails a day on Standard",
+      "claim": "Zoho CRM: free for 3 users and 5,000 records; Standard $14, Professional $23, Enterprise $40 a user a month billed yearly ($20, $35, $50 monthly); no contract; 100,000 records, 10 custom fields per module, cadences and forecasting on Standard; Blueprint and AI agents on Professional; 250 mass emails a day on Standard",
       "status": "supported",
-      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and https://www.zoho.com/crm/comparison.html"
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (US prices confirmed in a browser, December 2026; see docs/blog-prices.md) and https://www.zoho.com/crm/comparison.html"
     },
     {
       "id": "nutshell",
@@ -139,6 +139,12 @@
       "claim": "Freshsales goes up $30 from Growth to Pro; Nutshell goes up $12 from Foundation to Growth",
       "status": "math",
       "evidence": "39-9=30; 25-13=12"
+    },
+    {
+      "id": "zoho-math",
+      "claim": "Seven people on Zoho CRM: Standard $98, Professional $161, Enterprise $280; Standard is $175 less than Freshsales Pro",
+      "status": "math",
+      "evidence": "7x14, 7x23, 7x40; 273-98"
     }
   ]
 }
