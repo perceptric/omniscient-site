@@ -75,12 +75,6 @@
       "evidence": "sums from the pricing pages"
     },
     {
-      "id": "example",
-      "claim": "Rosa's team of three, offices of 10 to 50 people within 20 miles, a $120 to $150 quote, 40 desks",
-      "status": "example",
-      "evidence": "the example cleaning company"
-    },
-    {
       "id": "omniscient-full",
       "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
       "status": "supported",
@@ -91,6 +85,72 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "wix-builtin",
+      "claim": "Wix adds people who fill in a form to the contact list automatically; tasks and reminders with due dates and assignees; Wix Automations can create a task when a form is submitted; form submissions send a notification to email and the Wix app",
+      "status": "supported",
+      "evidence": "https://support.wix.com/en/article/about-wix-forms, https://support.wix.com/en/article/wix-contacts-creating-and-managing-tasks-reminders and https://support.wix.com/en/article/om-din-kontaktliste (read December 30, 2026)"
+    },
+    {
+      "id": "zap-wix-names",
+      "claim": "The Zapier pair for Wix is named Freshsales Classic",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/freshsales/integrations/wix (read December 30, 2026)"
+    },
+    {
+      "id": "zoho-standard",
+      "claim": "Zoho CRM Standard is $14 a user a month billed yearly; inbox integration starts on Standard",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md and https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "monday-columns",
+      "claim": "Basic allows 5 columns per board; seats in packs of 3, then 5",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md and https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "example",
+      "claim": "Three people who tune pianos, Mrs. Lindqvist, Tomas, a music school with fourteen pianos, venues with 10 to 200 people, a quote of $140 to $180, somebody who's come since 2019, a company with 500 people",
+      "status": "example",
+      "evidence": "the example business"
+    },
+    {
+      "id": "features-less-annoying-crm",
+      "claim": "Feature list: Tasks and reminders: each follow-up is linked to a contact; Daily email: a list every morning of who you need to get back to; Contact history: notes, follow-ups, meetings, and emails on one page; Mobile app: for iPhone and Android; Calendar sync: works with Google and Outlook, and saves meetings to the right contact; Free phone and email support: for everyone, even during the trial; Email sync: connect your Google or Outlook inbox and emails get logged for you; Pipelines: track each lead from start to close; Team sharing: share your notes and choose who sees what; File storage: 25GB for each user; Integrations: Mailchimp and Zapier",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-freshsales",
+      "claim": "Feature list: Phone, chat, and email: built in, from Growth; Kanban view: see your deals on a board, from Growth; Contact lifecycle stages: know who's a lead and who's a customer, from Growth; Email templates and custom fields: from Growth; Basic workflows: from Growth; Sales sequences: automated follow-ups, from Pro; Contact scoring: see who to call first, from Pro; Forecasting insights: on Enterprise",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Workflow automation: on every plan, including Free; Web forms: on every plan; Built-in calling: from Standard; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; Mass email: 250 a day for the whole company on Standard and 500 on Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-monday-crm",
+      "claim": "Feature list: Unlimited pipelines: change them yourself, on every plan; Free viewers: as many read-only users as you want, on every plan; Contacts and deals: 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro; Two-way email: with Gmail and Outlook, from Standard; Automations: 250 a month on Standard and 25,000 on Pro; Email sequences and mass emails: from Pro; 24/7 support: on every plan",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Meeting links: let people book a time on your calendar; Mobile app: for iPhone and Android; Contact management: every contact with their full history of emails, calls, and notes; Email templates: save your best emails and share them with your team; Forms and live chat: leads from your website go straight into the CRM; Deal pipelines: see your whole sales cycle on a board and assign tasks; Email tracking: get a notification when someone opens your email; Sequences: automated follow-ups that stop when someone replies or books, on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-streak",
+      "claim": "Feature list: Pipelines inside Gmail: your deals sit right next to your inbox, on every paid plan; Unlimited contacts, pipelines, and records: on every paid plan; Email and link tracking: see who opened and clicked, even on the free plan; Snippets: reusable bits of text for emails you write a lot; Contact enrichment: fills in details about your contacts, on every paid plan; Automations and integrations: Zapier, Slack, and Calendly, from Pro+; Setup help: pipeline setup, data import, and team training on every paid plan",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

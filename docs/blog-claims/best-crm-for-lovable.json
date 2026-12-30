@@ -81,12 +81,6 @@
       "evidence": "https://tryomniscient.com/pricing/"
     },
     {
-      "id": "example",
-      "claim": "60 signups, numbers 14, 31 and 40, a 200-person company, 9 people who asked for dark mode, forty more fields",
-      "status": "example",
-      "evidence": "the example app"
-    },
-    {
       "id": "omniscient-full",
       "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
       "status": "supported",
@@ -97,6 +91,60 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "lov-connectors",
+      "claim": "Lovable's connector catalog lists Attio, HubSpot, Twenty CRM, Pipedrive, Salesforce and Zoho CRM under CRM and sales; the Attio connector creates and updates records, notes and tasks and needs an Attio admin; the HubSpot one reads and writes contacts, companies and deals",
+      "status": "supported",
+      "evidence": "https://docs.lovable.dev/integrations/introduction, https://docs.lovable.dev/integrations/attio, https://docs.lovable.dev/integrations/hubspot and https://docs.lovable.dev/integrations/twenty_crm (read December 30, 2026)"
+    },
+    {
+      "id": "lov-secrets",
+      "claim": "Lovable stores an API key as a secret and writes server-side code that reads it; code in the browser can be read by anyone; add the key in the secret form instead of the chat",
+      "status": "supported",
+      "evidence": "https://docs.lovable.dev/integrations/any-api and https://docs.lovable.dev/features/security (read December 30, 2026)"
+    },
+    {
+      "id": "tw-limit",
+      "claim": "Twenty's cloud API allows 100 requests per minute per workspace",
+      "status": "supported",
+      "evidence": "https://docs.twenty.com/developers/extend/api (read December 30, 2026)"
+    },
+    {
+      "id": "example",
+      "claim": "An app for escape room staff shifts, 60 signups, numbers 14 and 31, nine locations, 9 people who asked for dark mode, a scariness field from 1 to 10",
+      "status": "example",
+      "evidence": "the example app"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Automatic enrichment: company and contact details filled in, on every plan; MCP: connect Claude or ChatGPT to your workspace, on every plan; Automatic records: contacts and companies get created from your email and calendar; Workflows: automations that run on monthly credits, on every plan; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Sequences: automated outreach, from Pro; Call intelligence: recording and notes for your calls, from Pro; Custom objects: from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Forms and live chat: leads from your website go straight into the CRM; Meeting links: let people book a time on your calendar; Email templates: save your best emails and share them with your team; Email tracking: get a notification when someone opens your email; App marketplace: connects to over 2,000 apps; Deal pipelines: see your whole sales cycle on a board and assign tasks; Sequences: automated follow-ups that stop when someone replies or books, on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-twenty",
+      "claim": "Feature list: Custom objects, fields, and views: as many as you want, on every plan; Open source: host it yourself for free, or use the cloud version; MCP: use it from Claude, ChatGPT, or Cursor, on every Cloud plan; Workflows: automate steps without code, on shared credits; AI agents: score leads and draft follow-ups, from Pro; Email and calendar sync: with Google and Microsoft, from Pro; Unlimited dashboards: see your pipeline by stage and owner, from Pro; Call recording: 10 free hours per user a month, from Organization; LinkedIn messaging: sync your conversations, from Organization",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Email, calendar, and WhatsApp sync: on every plan; Pipeline views: a board of your contacts, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; API, Zapier, and Make: from Premium; Email sequences: automated follow-ups, from Premium; Unlimited contacts: on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; Deals and custom objects: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-close",
+      "claim": "Feature list: Built-in calling: on every plan, with calls billed on top; Texting: send texts from the CRM, also billed on top; MCP: use Close from ChatGPT or Claude, on every plan; Chloe and AI Agents: on every plan; Workflows: automated emails, texts, and next steps, from Growth; Power Dialer: calls through a list for you, from Growth; Calendar search: finds past and upcoming meetings with your contacts; Call Assistant: transcripts and summaries, for $50 a month plus $0.02 a minute",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

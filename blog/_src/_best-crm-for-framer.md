@@ -5,106 +5,169 @@ target_keyword: "crm for framer"
 meta_description: "Compare 6 CRMs for Framer sites. See which has a plugin, which take a webhook from your own form, and how to turn a launch waitlist into first customers."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "400 people joined your waitlist. What now? We compare 6 CRMs for Framer sites, and how to go from a list of emails to ten paying customers."
+updated: 2026-12-30
+summary: "The 6 best CRMs for Framer, how to connect your form to each one, and what to do with a waitlist of 400 people."
 ---
 
 # 6 Best CRMs for Framer Users in 2027
 
-The launch page looks incredible. There's a glow following the cursor. "Join the waitlist", says the button, and 400 people did.
+Four hundred people have joined your waitlist, and I have a slightly rude question. What are they waiting for?
 
-That was in October. It's now nearly January, and the 400 are in a Google Sheet called "waitlist FINAL".
+You had a plan, I'm sure. You made a landing page in Framer, it had that soft glow behind the headline, and people shared it. The number went up every morning. It was the best part of breakfast.
 
-We'd like to be gentle about this, but a waitlist goes off like milk. People who were excited in October have found something else, or forgotten who you are. The most useful thing you can do this week is talk to twenty of them.
+But an email address in a spreadsheet can't tell you much. Who are these people? Which ten would pay you tomorrow? And has anyone written to them since the day they signed up?
 
-A CRM helps with that. We looked at 6 that get along with Framer, for a team of two launching a product. We make Omniscient, one of the six.
+This is where a CRM comes in. It turns a row in a sheet into a person, with a name, a company, and a note about what you talked about. And because it reminds you to write back, your list stays warm.
 
-## How a Framer form reaches a CRM
+I've picked the 6 best CRMs for Framer. I'll show you how to connect your form to each one, and then we'll go through what I'd do with those 400 people, day by day.
 
-Framer's own forms can send replies to an email address, a Google Sheet or a webhook. The webhook is the interesting one: Framer passes each reply to another tool the second it comes in.
+For the example, let's say there are two of you, and you've built an app that helps florists plan big orders, like weddings and hotel lobbies. (Buckets. It's mostly about buckets.)
+
+Full disclosure: number 3, Omniscient, is made by our team. I put it there for one situation in particular, and you'll see which one.
+
+## How to connect a Framer form to a CRM
+
+Framer's own forms can send replies to three places: an email address, a Google Sheet, or a webhook. A webhook is a little message that one app sends to another the moment something happens. It sounds technical, but in practice you copy a web address from one tool and paste it into the other.
+
+So you've got four routes:
 
 ```graphic
 kind: rows
-# Pick your route
-> You keep your beautiful form in three of the four
-HubSpot plugin | [+ No code] | Adds HubSpot forms, tracking and chat to the site
-Webhook to an automation tool | [+ Best looking] | Your form, any CRM, about 20 minutes
-Google Sheet, then import | [~ Fine for launch] | Do it weekly. Put it in the calendar
-Another tool's form on the page | [- Visible seams] | It works. Your designer will sigh
+# Four ways from Framer to your CRM
+> You keep the form you designed in the first two
+Webhook to a tool like Zapier or Make | [+ My favorite] | Works with almost any CRM, and there's no code
+Google Sheet, then import | [~ Fine to begin with] | Put it in your calendar for every Monday
+Framer's HubSpot plugin | [+ Easiest] | Adds HubSpot's forms, calendar, and chat to your page
+The CRM's own form | [~ Okay] | It works, and it'll look like somebody else's form
 ```
 
-## The 6 best CRMs for Framer
+If you're not sure, send your form to a Google Sheet today. You can add the webhook when you've chosen a CRM, and you won't lose anybody in the meantime.
+
+## What to look for in a CRM for Framer
+
+- **It can take a webhook, or connect to Zapier:** Check which plan that's on. With one tool here, it's only on the bigger one.
+- **It tells you who people are:** "sam@" and a company name isn't much to go on. Some CRMs look up the rest.
+- **It's pleasant to use:** You chose Framer, so I'm guessing that ugly software makes you a bit sad. It's okay to care about that.
+- **It's cheap for two people:** You haven't launched yet. Keep the money for buckets.
+
+## 6 best CRMs for Framer in 2027
+
+Here's the list, and what two founders would pay:
+
+```tools
+Tool | Domain | How it connects to Framer | Two people a month | Best for
+Attio | attio.com | Webhook | [$0](https://attio.com/pricing) | Most startups
+HubSpot | hubspot.com | Plugin by Framer | [$0](https://www.hubspot.com/products/sales) | The quickest setup
+Omniscient | tryomniscient.com | Webhook to our API | [$78](/pricing/) | Finding the right customers
+folk | folk.app | Webhook, on Premium | [$96](https://www.folk.app/pricing) | Personal emails
+Nutshell | nutshell.com | Its own form | [$26](https://www.nutshell.com/pricing) | Demo requests
+Twenty | twenty.com | Webhook to its API | [$18](https://twenty.com/pricing) | People who like to tinker
+```
+
+![Monthly price for two people: Attio $0, HubSpot $0, Twenty $18, Nutshell $26, Omniscient $78, folk $96](/assets/blog/best-crm-for-framer/two-founders.svg)
 
 ### 1. Attio
 
-**Best for:** startups who care about design
+- **Best for:** Most startups with a Framer site
+- **Pricing:** Free for three users, then Plus is $40 a month with one seat, billed yearly
+- **What I like:** An email address turns into a person with a company
 
-It looks like something a Framer person would have made. Send it your form replies with a webhook, and each email address becomes a person with a company and a picture. Sort by company size, and the 400 turn into 15 you should ring.
+If Framer made a CRM, I think it'd feel a lot like this one.
 
-Free for three people.
+You send your form to Zapier or Make with a webhook, and that creates a person in Attio. Then Attio fills in what it can find about them and their company. So you can sort your 400 people and see which ones work somewhere that sells flowers.
 
-**Pros:**
+You can also make your own columns. I'd add "what they use today", "would they pay?", and "bucket problems", because you'll hear about those.
 
-- Fills in who people are
-- Beautiful and fast
-- $0 for two of you
+And it's free for the two of you. There's even a seat left for the first person you hire.
 
-**Cons:**
+Your team shares one view of who's been contacted, but keep in mind that the free plan only shows each other the subject lines of emails. If you want to read the whole message your cofounder sent, that's on Plus.
 
-- No Framer plugin
-- Sequences start on Pro
-- Can turn into a hobby
+Here are Attio's main features:
 
-**Pricing:**
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **MCP:** connect Claude or ChatGPT to your workspace, on every plan
+- **Sequences:** automated outreach, from Pro
+- **Call intelligence:** recording and notes for your calls, from Pro
+- **Custom objects:** from Pro
 
-- Free: [$0 for three users](https://attio.com/pricing)
-- Plus: $40/month with one seat, then $35 a seat
-- Pro: $100/month with one seat, then $79 a seat
+Here are some things I like about Attio:
 
-**Two people pay:** $0
+- You find out who's on your list without looking up 400 people
+- It's $0 until your fourth person joins
+- It's one of the nicest looking CRMs out there
+
+Here are some cons:
+
+- You have to connect Framer yourself, with a webhook
+- Sequences, which send follow-ups for you, start on Pro at $100 a month with one seat
+- It's so easy to change that you can spend a whole week changing it
+
+Overall, start here. It costs nothing, it fits the way startups work, and it won't look out of place next to your landing page.
 
 ### 2. HubSpot
 
-**Best for:** no webhooks, no fuss
+- **Best for:** Getting it done before lunch
+- **Pricing:** Free for two users, then Starter is from $20 per seat a month
+- **What I like:** Framer makes the plugin itself
 
-Framer makes a HubSpot plugin itself. It puts forms, a meeting calendar and a chat box on your page, and turns on tracking with one click. It'll even bring blog posts from HubSpot into Framer.
+This is the only CRM here with a plugin that Framer publishes. You open it in your project and drop in a form, a calendar for booking meetings, or a chat box. One click turns on tracking, so you can see what people looked at. If you write your blog in HubSpot, it can bring your posts into Framer too.
 
-The forms look like HubSpot forms. You can soften them, but you'll know.
+The forms are HubSpot's, though. They'll do the job, but they won't have your glow.
 
-**Pros:**
+If that hurts, there's another way. Keep your Framer form, send it to Zapier with a webhook, and let Zapier add people to HubSpot. You'd still use the plugin for the calendar and the tracking.
 
-- Plugin made by Framer
-- Newsletter tool included
-- Free for two
+I like the booking calendar most for a launch. "Have you got 15 minutes to show me how you plan a big order?" with a link under it is a very easy email to say yes to.
 
-**Cons:**
+Here are HubSpot's main features:
 
-- Forms don't match your design
-- Email series from Professional
-- A lot of menus
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Meeting links:** let people book a time on your calendar
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Email tracking:** get a notification when someone opens your email
+- **Email templates:** save your best emails and share them with your team
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **App marketplace:** connects to over 2,000 apps
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 
-**Pricing (per seat):**
+Here are some things I like about HubSpot:
 
-- Free: [$0 for two users](https://www.hubspot.com/products/sales)
-- Starter: from $20/month
-- Professional: from $100/month
-- Enterprise: from $150/month
+- There's nothing to connect by hand
+- People can book a call right on your page
+- It's free for two of you, with up to 1,000 contacts
 
-**Two people pay:** $0
+Here are some cons:
+
+- HubSpot's forms won't match your design
+- Automated sales follow-ups are on Professional, from $100 a seat plus $1,500 for onboarding
+- You'll see a lot of features you don't need yet
+
+Overall, if your page goes live tomorrow and you haven't got a form, do this. You can always move to something prettier later.
 
 ### 3. Omniscient
 
-**Best for:** when the waitlist is the wrong 400 people
+- **Best for:** When you've got a big waitlist of the wrong people
+- **Pricing:** Email is $39 per seat a month, billed yearly
+- **What I like:** You can go and find your real customers
 
-It happens. The launch did well with other designers, and your product's for dentists.
+This one's a bit awkward, so let me say it gently. Look at who's on the list.
 
-Omniscient finds the dentists. You describe who the product's for, it brings real people with email addresses, writes a first note about their practice, and follows up. The form on your page can feed in through a webhook to our [API](/developers/).
+Your launch did well with designers and other founders. They loved the glow. They wished you luck. And out of 400 people, you've got about six florists.
 
-![Deals in Omniscient sorted by stage](/assets/blog/product/pipeline-board.webp "From waitlist to first customers")
+It happens all the time, and it doesn't mean the product is bad. Florists were at the flower market at five in the morning, so they missed your post.
 
-The Chrome extension helps you check, too. Save someone from LinkedIn, and they get a fit score out of 100, based on who the product is for.
+[Omniscient](/) goes and finds them. You tell Otto, our AI agent, who the app is for, like "owners of flower shops that do weddings and events, with 3 to 30 people". You get a list with work emails. Otto writes a first email and the follow-ups, and you keep track of the replies on a board:
 
-![A person saved from LinkedIn in the Omniscient side panel, with a fit score and the reasons behind it](/assets/blog/product/extension-fit-score.webp "How well someone fits, and why")
+![Deals in Omniscient sorted by stage](/assets/blog/product/pipeline-board.webp "A board like this one could go from first reply to paying customer")
+
+You can check people one at a time as well. Save someone from LinkedIn with the Chrome extension, and they get a fit score out of 100, along with the reasons:
+
+![A person saved from LinkedIn in the Omniscient side panel, with a fit score and the reasons behind it](/assets/blog/product/extension-fit-score.webp "How well this person fits, and what the score is based on")
+
+There's no Framer plugin. Your form's webhook can reach our [API](/developers/), and every plan includes that. You may want a developer for it, or a tool like Make in the middle.
 
 Here are Omniscient's main features:
 
@@ -126,171 +189,199 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+Here are some things I like about Omniscient:
+
+- [You choose who hears about your product](/product/find-leads/)
+- The emails get written, sent, and followed up
+- A fit score helps you decide who to call first
+
+Here are some cons:
+
+- There's no plugin for Framer
+- It doesn't do newsletters, so you'd need another tool for updates to your whole list
+- There's a 14-day trial, but no free plan
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-framer&start=crm
 ```
 
-**Pros:**
-
-- [Finds the people you built it for](/product/find-leads/)
-- Writes and follows up
-- Drafts from what it knows about each one
-
-**Cons:**
-
-- No Framer plugin
-- No newsletters
-- Not free after the trial
-
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/) with 750 verified contacts
-- Multichannel: $79/month with 1,000 contacts, adds LinkedIn
-- Pro: $139/month with 1,500 contacts, adds call notes and Ask Otto
-- Enterprise: custom price, talk to us
-- 14-day trial of Pro with 300 verified contacts, no card
-
-**Two people pay:** $78 a month on Email
+Overall, it's a good choice if you sell to businesses and your list is full of kind people who'll never buy. If your 400 are the right 400, take Attio and start calling.
 
 ### 4. folk
 
-**Best for:** writing to twenty people like you mean it
+- **Best for:** Writing to a small group so it feels personal
+- **Pricing:** Standard is $24 per user a month, and Premium is $48, both billed yearly
+- **What I like:** You can put people in groups that make sense to you
 
-Put your twenty best names in a group. Write one message with a gap for the personal bit, fill in the gaps, send. It comes from your own address and looks like it, because it is.
+Say you've been through your list and found 40 people who really do sell flowers. You don't want to send them a newsletter. You want to write to them like a person.
 
-**Pros:**
+In folk, you put them in a group called "florists, first round", and you write to the group from your own address. Their name and shop go in by themselves, and you add a line of your own where it matters.
 
-- Personal emails to a group
-- Saves people from LinkedIn
-- Hardly any setup
+It's also great if you find people one by one. The folkX extension saves someone from LinkedIn, Gmail, or a website, so when you come across a florist with a beautiful shop, it takes a second.
 
-**Cons:**
+The thing to know is that Zapier, Make, and the API start on Premium. To get your Framer form in there without copying, you'd pay $96 a month for two. On Standard, you could still export your Google Sheet and import it.
 
-- API and Zapier need Premium
-- No free plan
-- Not for big lists
+Here are folk's main features:
 
-**Pricing (per user, billed yearly):**
+- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
+- **Pipeline views:** a board of your contacts, on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email sequences:** automated follow-ups, from Premium
+- **API, Zapier, and Make:** from Premium
+- **Deals and custom objects:** from Premium
+- **Unlimited contacts:** on every plan
+- **MCP:** search and update folk from Claude or ChatGPT, on every plan
+- **Dashboards:** from Premium
 
-- Standard: [$24/month](https://www.folk.app/pricing)
-- Premium: $48/month
-- Enterprise: from $80/month
+Here are some things I like about folk:
 
-**Two people pay:** $96 a month on Premium
+- It feels light, and you'll know your way around in an hour
+- It's built around people more than deals
+- WhatsApp conversations can sync too
+
+Here are some cons:
+
+- Connecting your form needs Premium
+- Standard only shows the last 30 interactions with each person
+- There's no free plan
+
+Overall, it suits founders who win customers by being friendly to a few dozen people. If you've got no budget yet, start with Attio.
 
 ### 5. Nutshell
 
-**Best for:** when the launch is over and it's just business
+- **Best for:** Demo requests once the launch is over
+- **Pricing:** Foundation is $13 per user a month, billed yearly
+- **What I like:** You get forms, landing pages, and real help on the cheapest plan
 
-A form builder, landing pages and simple email marketing come with every plan. It's less pretty and more useful than you'd think. Put its form on a hidden page for the people who book demos, and keep Framer for the show.
+A few months from now, the confetti is gone and you've got a normal business. People ask for a demo, you give one, and you write back on Thursday. That's when you want something steady.
 
-**Pros:**
+Nutshell comes with its own form builder and landing pages on every plan. You could keep Framer for the site everyone sees, and use a Nutshell form for "Book a demo". The replies are in the CRM from the start, so there's nothing to connect.
 
-- Forms come with every plan
-- Real people for support
-- Low price
+It's also got people who'll help you. Setup, moving your data, and live support are free. When there are two of you and neither has used a CRM before, that's nice to have.
 
-**Cons:**
+Here are Nutshell's main features:
 
-- Its forms look like its forms
-- Automation from Pro
-- Extra for bigger email lists
+- **Web chat, forms, and landing pages:** to catch leads from your website, on every plan
+- **Unlimited contacts and storage:** on every plan
+- **Email sync:** on every plan
+- **Free help:** live support, onboarding, and moving your data over
+- **Calendar sync:** one-way or two-way, with Google and Office 365
+- **Sales automation:** from Pro
+- **Meeting scheduler:** from Pro
+- **AI chatbot:** on every plan
+- **Lead assignment rules:** send new leads to the right rep, from Growth
+- **Email marketing:** an add-on, at $25 a month for 1,000 contacts
 
-**Pricing (per user, billed yearly):**
+Here are some things I like about Nutshell:
 
-- Foundation: [$13/month](https://www.nutshell.com/pricing)
-- Growth: $25/month
-- Pro: $42/month
-- Business: $59/month
-- Enterprise: $79/month
+- $26 a month for the two of you
+- Forms are part of the CRM
+- You can ask a person for help
 
-**Two people pay:** $26 a month on Foundation
+Here are some cons:
+
+- Its form won't look like your Framer page
+- Foundation stops at 100 open leads, so don't put your whole waitlist in there as leads
+- Automations start on Pro, at $42 a user
+
+Overall, it's a sensible choice for after the launch. For the waitlist itself, I'd go with Attio or HubSpot.
 
 ### 6. Twenty
 
-**Best for:** founders who read API docs for fun
+- **Best for:** Founders who'd like to build a bit of it themselves
+- **Pricing:** Free if you host it, or $9 per user a month in the cloud, billed yearly
+- **What I like:** You can add anything, and it gets its own API
 
-Open source, with an API on every plan. Add your own fields ("came from Product Hunt", "asked for Figma export") and post to it straight from the webhook. If that sentence made you happy, here you go.
+Twenty is open source, which means the code is public and you can change it. If one of you is a developer, this could be fun.
 
-**Pros:**
+You can make new kinds of records at no extra cost. So next to "Person" and "Company", you'd have "Shop", with the number of weddings a year and how many buckets they own. Each one gets its own API as soon as you create it, so your form's webhook can feed it with a small script in between.
 
-- Any field, any record type
-- API on every plan
-- Free if you host it
+I'd pay the $9 and let them run it. Hosting it yourself is free, and then you're also the person who gets up when it breaks.
 
-**Cons:**
+Here are Twenty's main features:
 
-- You do the plumbing
-- Few ready-made connections
-- Limits on API calls per minute
+- **Open source:** host it yourself for free, or use the cloud version
+- **Custom objects, fields, and views:** as many as you want, on every plan
+- **Workflows:** automate steps without code, on shared credits
+- **Email and calendar sync:** with Google and Microsoft, from Pro
+- **MCP:** use it from Claude, ChatGPT, or Cursor, on every Cloud plan
+- **AI agents:** score leads and draft follow-ups, from Pro
+- **Unlimited dashboards:** see your pipeline by stage and owner, from Pro
+- **Call recording:** 10 free hours per user a month, from Organization
+- **LinkedIn messaging:** sync your conversations, from Organization
 
-**Pricing (per user, billed yearly):**
+Here are some things I like about Twenty:
 
-- Self-hosted: [free](https://twenty.com/pricing)
-- Pro cloud: $9/month
-- Organization: $19/month
-- Enterprise: $39/month
+- $18 a month for two, with custom records included
+- You can see how everything works
+- It has an API on every plan
 
-**Two people pay:** $18 a month in the cloud
+Here are some cons:
 
-## The 6 in one table
+- You'll do more of the setup yourself
+- The API takes 100 requests a minute, so import a big list slowly
+- LinkedIn messages and call recording start on Organization, at $19 a user
 
-```tools
-Tool | Domain | Works with Framer by | Two people a month | Best for
-Attio | attio.com | Webhook | $0 | Startups
-HubSpot | hubspot.com | Framer's plugin | $0 | No setup
-Omniscient | tryomniscient.com | Webhook to the API | $78 | Finding the right people
-folk | folk.app | Webhook, on Premium | $96 | Personal messages
-Nutshell | nutshell.com | Its own form | $26 | Demo requests
-Twenty | twenty.com | Webhook to the API | $18 | Tinkerers
-```
+Overall, get it if building things relaxes you. If you'd rather be talking to florists, choose something that's ready to go.
 
-![Monthly price for two people: Attio $0, HubSpot $0, Twenty $18, Nutshell $26, Omniscient $78, folk $96](/assets/blog/best-crm-for-framer/two-founders.svg)
+## How to turn 400 emails into your first 10 customers
 
-## From 400 emails to 10 customers
-
-This is the part that matters, so here's the week.
+Okay, here's the part I'd do this week, whichever tool you choose:
 
 ```graphic
 kind: cards
-# One week with a waitlist
-> Small numbers, on purpose
-search | Monday | Look up all 400. Mark 40 who fit
-mail | Tuesday | Write to those 40, one by one
-call | Wed to Fri | Talk to whoever answers
-check | Next week | Let 10 in and watch them
+# A week with your waitlist
+> Small numbers are fine
+search | Monday | Look through all 400 and mark the 40 who fit
+mail | Tuesday | Write to those 40, one at a time
+call | Wednesday to Friday | Talk to everyone who answers
+check | Next week | Let 10 people in, and watch them use it
 ```
 
-The email on Tuesday isn't an announcement. Try: "Hi Sam, you joined our waitlist in October. I'm one of the two people making it. What were you hoping it would fix?"
+**Monday is the boring one.** Put on some music. If your CRM looks up companies, sort by that and you'll be done in an hour.
 
-That's all. No link, no picture. It's strange how well it works to ask someone a real question.
+**On Tuesday, ask a question.** Leave out the pictures and the big news. You could write something like this:
 
-For the other 360, one honest update a month: what you've built, what's late, a picture. If someone replies, they move to the 40. If nobody opens it three times in a row, let them go. A smaller list that remembers you is worth more than a bigger one that doesn't.
+> Hi Marisol, you signed up for our waitlist in October. There are two of us making this, and I'm one of them. How do you work out how many stems you need for a big wedding right now?
 
-And next time, put one more field in the form. "What are you using today?" It'll cost you a few signups and save you Monday.
+That's an email a person would answer. It's short, it's about her, and she knows the answer.
 
-## Conclusion
+**On your calls, let them talk.** Ask them to show you how they did their last big order. You'll hear about a notebook, a cousin, and at least one disaster. Write it all down in the CRM, in their words. Those words belong on your landing page.
 
-Attio for most startups on Framer. HubSpot if you'd like it working before lunch. Twenty if you enjoy the pipes.
+**Then let ten people in.** Ten is a good number, because you can still help every one of them yourself. Ask what they'd pay. Their answer is worth more than 400 signups.
 
-If you're reading your waitlist and thinking "these are all other founders", [let Otto look for the real ones](/).
+### What about the other 360?
 
-**Read more:** [The best CRMs for startups](/blog/best-crm-for-startups/) and [our Attio review](/blog/attio-review/).
+Send them a short update once a month. Tell them what's new and what's running late. When somebody replies, move them to your list of 40.
+
+If someone hasn't opened anything in a long time, let them go. A smaller list of people who remember you is much more useful.
+
+And next time, add one question to your form: "What do you do for work?" A few people will give up at that point. You'll have a much nicer Monday, though.
+
+## Which CRM is best for Framer?
+
+For most of you, it's Attio. It's free for three people, it takes your own form, and it shows you who's on your list.
+
+If you want a plugin and no fiddling, use HubSpot. If you like to write to people one by one, try folk. And if you want to build your own, Twenty is waiting for you.
+
+If your list is long but nobody on it owns a flower shop, [Omniscient can find the people who do](/). You get 300 verified contacts in the trial, which is plenty to see if they like your idea.
+
+You might also like these posts:
+
+- [Best CRM for startups](/blog/best-crm-for-startups/)
+- [Attio review](/blog/attio-review/)
 
 ```faq
 Q: Does Framer have a CRM?
-A: No. Framer collects form replies and can send them by email, to Google Sheets or to a webhook. You keep track of people somewhere else.
-
+A: No. Framer's forms can send replies to your email, a Google Sheet, or a webhook. To keep track of people after that, you'd connect a CRM.
 Q: Which CRM has a Framer plugin?
-A: HubSpot. Framer publishes the plugin, and it adds forms, calendars, chat and tracking to your site.
-
+A: HubSpot does, and Framer publishes the plugin. It adds forms, meeting calendars, chat, and tracking to your site.
 Q: How do I connect a Framer form to a CRM without a plugin?
-A: Use the form's webhook. Send it to an automation tool such as Zapier or Make, and create a contact in your CRM from there.
-
-Q: Can I use Google Sheets as my CRM?
-A: For the first weeks, yes. When two of you write to the same person on the same day, it's time.
+A: Use the webhook in your form's settings. Send it to a tool like Zapier or Make, and have that tool create a contact in your CRM.
+Q: Can I use Google Sheets as a CRM for my waitlist?
+A: For the first few weeks, sure. Move to a CRM when you start having conversations, since a sheet won't show you what was said or remind you to write back.
 ```
 
 ```cta
-Built something lovely? Meet the people it's for.
+Your page is ready. Now find the people it was made for, with 300 verified contacts to start.
 ```

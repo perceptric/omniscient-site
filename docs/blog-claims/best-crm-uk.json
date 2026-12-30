@@ -127,6 +127,78 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "zoho-price",
+      "status": "supported",
+      "claim": "Zoho CRM Standard $14 a user a month billed yearly on the US price page; local taxes such as VAT come on top; the data center follows the country chosen at sign-up",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser December 30, 2026) and https://www.zoho.com/know-your-datacenter.html"
+    },
+    {
+      "id": "zoho-six",
+      "status": "math",
+      "claim": "6 x $14 = $84",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
+    },
+    {
+      "id": "two-seats",
+      "status": "math",
+      "claim": "2 x $39 = $78",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "pecr",
+      "status": "supported",
+      "claim": "Consent is needed for unsolicited marketing email to individual subscribers, with an exception for similar products after a sale or negotiation and an easy way to refuse; \"individual\" includes an unincorporated body of individuals, and companies are corporate subscribers",
+      "evidence": "https://www.legislation.gov.uk/uksi/2003/2426/regulation/22 and https://www.legislation.gov.uk/uksi/2003/2426/regulation/2 (read December 30, 2026)"
+    },
+    {
+      "id": "examples-2",
+      "status": "example",
+      "claim": "11:40 at night; pub groups with more than ten sites; a form with 12 fields; 200 people; calling back in two weeks",
+      "evidence": "sample situations"
+    },
+    {
+      "id": "features-capsule",
+      "claim": "Feature list: Contacts: 250 on Free, 30,000 on Starter, and 60,000 on Growth; Accounting: connects to Xero and QuickBooks; Sales pipelines: one on Free and five on Growth; Project boards: manage the work after you win it, with five on Growth; Email templates: from Starter; Shared mailbox: your whole team can answer from an address like sales@, from Starter; Email sync: logs your Gmail and Outlook emails, from Growth; Workflow automations: from Growth; Reports and dashboards: forecast, conversions, and lost deals, from Growth; AI enrichment and summaries: fills in details and sums up recent activity, from Growth",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Forms and live chat: leads from your website go straight into the CRM; Contact management: every contact with their full history of emails, calls, and notes; Meeting links: let people book a time on your calendar; Email tracking: get a notification when someone opens your email; Deal pipelines: see your whole sales cycle on a board and assign tasks; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Built-in calling: from Standard; Sales forecasting: from Standard; Workflow automation: on every plan, including Free; Web forms: on every plan; Mass email: 250 a day for the whole company on Standard and 500 on Professional; Blueprint: guides every deal through the same steps, from Professional; AI agents, call transcripts, and writing help: from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Sales, service, marketing, and commerce: all in one app on Starter; Automatic sync: emails, events, and contacts, on Starter; Gmail and Outlook integration: on every plan; Mobile app: from Starter; Slack: included with Starter at no extra cost; Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; Agentforce: AI agents for sales, sold as an add-on for the bigger plans",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Unlimited contacts: no cap on any plan; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Email sync: from Growth, with one account a user; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Automations: 50 per company on Growth and 150 on Premium; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Automatic records: contacts and companies get created from your email and calendar; Automatic enrichment: company and contact details filled in, on every plan; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Custom objects: from Pro; Workflows: automations that run on monthly credits, on every plan; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; MCP: connect Claude or ChatGPT to your workspace, on every plan; Sequences: automated outreach, from Pro; Call intelligence: recording and notes for your calls, from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-monday-crm",
+      "claim": "Feature list: Unlimited pipelines: change them yourself, on every plan; Free viewers: as many read-only users as you want, on every plan; Automations: 250 a month on Standard and 25,000 on Pro; Two-way email: with Gmail and Outlook, from Standard; Contacts and deals: 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro; Email sequences and mass emails: from Pro; AI credits: 6,000 one-time credits to try the AI features; 24/7 support: on every plan",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

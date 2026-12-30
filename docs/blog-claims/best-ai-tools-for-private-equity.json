@@ -22,9 +22,9 @@
     },
     {
       "id": "clay-plans",
-      "claim": "Free with up to 200 rows a table, Launch from $185 a month, Growth from $495 a month with CRM sync, Enterprise custom; unlimited seats; 150+ data partners; Claygent agents with a reasoning trace; unused credits; Data Credits and Actions",
+      "claim": "Free with 500 actions and 100 data credits a month and up to 200 rows a table; Flex $50 a month; Launch $185 monthly or $167 a month billed yearly; Growth $495 or $446 with CRM sync; Enterprise custom; unlimited seats; 200+ data providers; Claygent agents with a reasoning trace",
       "status": "supported",
-      "evidence": "https://www.clay.com/pricing and https://www.clay.com/claygent"
+      "evidence": "https://www.clay.com/pricing and https://www.clay.com/claygent (read December 30, 2026)"
     },
     {
       "id": "fireflies-plans",
@@ -82,7 +82,7 @@
     },
     {
       "id": "example",
-      "claim": "The hinge man, 63, 34 years, forty letters a year, 1,900 pages in nine days, 300 people, 2023, founded before 2000",
+      "claim": "Rita, 66, 31 years, playground slides, 1,900 pages in nine days, three years, 2024, 40 people, six calls, 14 tabs, nine companies, two years, 15 questions, 20 minutes, 20 rows then 200, ten small companies, before 2000, four or four hundred pages, week six",
       "status": "example",
       "evidence": "the example deal"
     },
@@ -97,6 +97,66 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-claude",
+      "claim": "Claude: chat, connectors, skills and file creation on every plan; projects up to 5 on Free; Research and Microsoft 365 apps on paid plans; Word tracked changes, Excel highlighted cells; usage limits every 5 hours and every week; model training opt-out on personal plans; Team $20 a seat a month billed yearly ($25 monthly), for 2 to 150 people, no model training on content by default, enterprise search, central admin, SSO; audit logs and custom data retention on Enterprise",
+      "status": "supported",
+      "evidence": "https://claude.com/pricing and https://claude.com/claude-for-microsoft-365 (read December 30, 2026)"
+    },
+    {
+      "id": "features-zoominfo",
+      "claim": "ZoomInfo: Starter from $3K ($3,000) a year with AI chat, agents, Chorus conversation intelligence, signals and datasets; Pro from $10K ($10,000) a year with CRM enrichment; Enterprise; emails, direct dials and mobiles, company insights, hierarchy, intent; updates to a record free for 12 months on every package; free trial",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-clay",
+      "claim": "Clay: Free with 500 actions and 100 data credits a month, 2,000 results per 30 days; Flex $50 a month, 50,000 results, phone numbers; Launch $167 a month billed yearly or $185 monthly, job change and company news signals; Growth $446 yearly or $495 monthly with CRM sync; unlimited seats; Claygent and waterfalls on every plan; 200+ data providers; reasoning trace",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing and https://www.clay.com/claygent (read December 30, 2026)"
+    },
+    {
+      "id": "features-fireflies",
+      "claim": "Fireflies: 100+ languages, Zoom, Google Meet and Teams, AskFred and API on every plan; Free 400 minutes of storage a team, limited summaries; Pro unlimited summaries, video recording, downloads; global search across meetings; Chrome extension records Google Meet without a bot; upload audio and video; Enterprise $39 with private storage, custom data retention, SSO and audit logs",
+      "status": "supported",
+      "evidence": "https://fireflies.ai/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-chatgpt",
+      "claim": "ChatGPT: unlimited text chats on Free, limited uploads and deep research; Plus $20 with expanded deep research, projects and scheduled tasks; Excel, Word and PowerPoint extensions; Free, Go and Plus are designed for individuals with training opt-out; Business and Enterprise for businesses",
+      "status": "supported",
+      "evidence": "https://chatgpt.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-zapier",
+      "claim": "Zapier: 10,000+ apps, two-step Zaps, MCP and 100 tasks a month on Free; multi-step Zaps and webhooks from Professional; Team has 25 users, shared Zaps and connections, SSO",
+      "status": "supported",
+      "evidence": "https://zapier.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "affinity-ascend",
+      "claim": "Affinity Ascend sums up CIMs, prepares management briefs, drafts the IC memo and flags quiet portfolio companies; per-deal allow list where others only see that a deal exists; MCP connects to Claude and ChatGPT",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/industries/private-equity (read December 30, 2026)"
+    },
+    {
+      "id": "omniscient-search",
+      "claim": "Search by job title, seniority, industry, company size, revenue and location; custom date fields; facts from calls with quotes on Pro",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and docs/blog-features.md (read December 29, 2026)"
+    },
+    {
+      "id": "team-costs",
+      "claim": "5 x $2,000 = $10,000 a year; 5 x $20 = $100; 5 x $19 = $95; 5 x $39 = $195",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "features-affinity",
+      "claim": "Feature list: Relationship scoring: shows who can make the warmest introduction, on every plan; Automatic email and calendar capture: on every plan; Deal pipelines: on every plan; Onboarding and data import: included on every plan; Notetaker and AI Chat: from Scale; Gmail, Outlook, and Chrome add-ins and the mobile app: from Scale; Workflow automations: from Advanced; Slack and Salesforce integrations: from Advanced; PitchBook data: from Advanced, if you have your own PitchBook subscription; Single sign-on: on Enterprise",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

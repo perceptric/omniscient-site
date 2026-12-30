@@ -11,15 +11,15 @@
     },
     {
       "id": "examples",
-      "claim": "Under 50 people, lunch at 12:15, 15 minutes for ten versions, first 15 seconds of a call",
+      "claim": "Under 50 people, payroll in ten minutes, lunch at 12:15, 15 minutes for ten versions, five customers of whom 4, 3, 2 and 0 said the same thing, a property manager with 40 buildings, two brothers in 1998, another hundred years",
       "status": "example",
       "evidence": "Sample lines and advice"
     },
     {
       "id": "omniscient",
-      "claim": "Calls saved with notes and quotes; ask questions across them",
+      "claim": "Calls written up with notes, facts saved with quotes, questions answered across customers, on Pro",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/product/ask-ai/"
+      "evidence": "https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/product/ask-ai/; Pro plan per https://tryomniscient.com/pricing"
     }
   ]
 }

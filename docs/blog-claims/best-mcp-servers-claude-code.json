@@ -15,96 +15,6 @@
       "evidence": "https://code.claude.com/docs/en/mcp"
     },
     {
-      "id": "cc-gh",
-      "claim": "GitHub's remote server at api.githubcopilot.com/mcp with a fine-grained personal access token",
-      "status": "supported",
-      "evidence": "https://code.claude.com/docs/en/mcp"
-    },
-    {
-      "id": "cc-db",
-      "claim": "DBHub with --dsn and a read-only database user, example port 5432",
-      "status": "supported",
-      "evidence": "https://code.claude.com/docs/en/mcp"
-    },
-    {
-      "id": "cc-sentry",
-      "claim": "Sentry at mcp.sentry.dev/mcp, sign in with /mcp",
-      "status": "supported",
-      "evidence": "https://code.claude.com/docs/en/mcp"
-    },
-    {
-      "id": "cc-notion",
-      "claim": "Notion at mcp.notion.com/mcp",
-      "status": "supported",
-      "evidence": "https://code.claude.com/docs/en/mcp"
-    },
-    {
-      "id": "c7",
-      "claim": "Context7 fetches version-specific docs; works without a key up to a monthly limit; sign-in gives 1,000 free calls per month",
-      "status": "supported",
-      "evidence": "https://www.npmjs.com/package/@upstash/context7-mcp"
-    },
-    {
-      "id": "pw",
-      "claim": "Uses accessibility snapshots; recommends CLI and skills for coding agents as more token-efficient",
-      "status": "supported",
-      "evidence": "https://www.npmjs.com/package/@playwright/mcp"
-    },
-    {
-      "id": "cdt",
-      "claim": "Traces, network, console; exposes browser content; usage statistics with --no-usage-statistics to opt out",
-      "status": "supported",
-      "evidence": "https://www.npmjs.com/package/chrome-devtools-mcp"
-    },
-    {
-      "id": "db",
-      "claim": "Read-only mode adds a guardrail and cannot replace database permissions; several databases",
-      "status": "supported",
-      "evidence": "https://www.npmjs.com/package/@bytebase/dbhub"
-    },
-    {
-      "id": "st",
-      "claim": "@stripe/mcp is deprecated; hosted server at mcp.stripe.com",
-      "status": "supported",
-      "evidence": "https://www.npmjs.com/package/@stripe/mcp"
-    },
-    {
-      "id": "fc",
-      "claim": "Keyless scrape, search and parse with limits; crawl needs a key",
-      "status": "supported",
-      "evidence": "https://www.npmjs.com/package/firecrawl-mcp"
-    },
-    {
-      "id": "ex",
-      "claim": "Hosted at mcp.exa.ai/mcp; web search and fetch by default",
-      "status": "supported",
-      "evidence": "https://www.npmjs.com/package/exa-mcp-server"
-    },
-    {
-      "id": "no",
-      "claim": "The self-hosted Notion package is no longer actively maintained",
-      "status": "supported",
-      "evidence": "https://www.npmjs.com/package/@notionhq/notion-mcp-server"
-    },
-    {
-      "id": "sl",
-      "claim": "Slack MCP server searches messages and files, reads threads and sends messages; set up through partner apps",
-      "status": "supported",
-      "evidence": "https://slack.com/help/articles/48855576908307-Guide-to-MCP-in-Slack"
-    },
-    {
-      "id": "own",
-      "claim": "Omniscient's MCP address, read only or read and write, sign-in",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/product/mcp/"
-    },
-    {
-      "id": "example",
-      "claim": "PR 456, a 4 MB hero image, Dana's audit on the 18th, thirty servers",
-      "status": "example",
-      "evidence": "the example project"
-    },
-    {
       "id": "count",
       "claim": "The article covers 12 servers",
       "status": "math",
@@ -121,6 +31,84 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-github",
+      "claim": "GitHub MCP: repositories, issues, pull requests on by default; Actions toolset; toolsets; read-only mode; remote server at api.githubcopilot.com/mcp/ with a fine-grained token; claude mcp add doesn't validate credentials, check with /mcp",
+      "status": "supported",
+      "evidence": "https://raw.githubusercontent.com/github/github-mcp-server/main/README.md, its docs/installation-guides/install-claude.md and https://code.claude.com/docs/en/mcp (read December 30, 2026)"
+    },
+    {
+      "id": "c7",
+      "claim": "Context7: version-specific docs and code examples; hosted server works without a key up to a monthly anonymous limit; free account 1,000 calls a month, then 20 bonus calls a day; Pro $10 a seat a month; private repositories $1 per 100 pages; npx ctx7 setup --claude; CLI",
+      "status": "supported",
+      "evidence": "https://context7.com/docs/plans-pricing, https://context7.com/plans, https://context7.com/docs/clients/claude-code and https://raw.githubusercontent.com/upstash/context7/master/packages/mcp/README.md (read December 30, 2026)"
+    },
+    {
+      "id": "pw",
+      "claim": "Playwright MCP: accessibility snapshots, no vision model; clicks, forms, uploads, console, network; Chrome, Firefox, WebKit, Edge; device emulation; headless; opt-in network, storage, tracing and PDF tools; login state kept; recommends CLI and skills for coding agents as more token-efficient; claude mcp add playwright npx @playwright/mcp@latest",
+      "status": "supported",
+      "evidence": "https://raw.githubusercontent.com/microsoft/playwright-mcp/main/README.md and https://playwright.dev/docs/getting-started-mcp (read December 30, 2026)"
+    },
+    {
+      "id": "cdt",
+      "claim": "Chrome DevTools MCP: traces, network, console with source-mapped stack traces, screenshots, automation, CLI; exposes browser content; usage statistics on by default, --no-usage-statistics to opt out; claude mcp add chrome-devtools --scope user npx chrome-devtools-mcp@latest",
+      "status": "supported",
+      "evidence": "https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/main/README.md and its docs/client-configurations.md (read December 30, 2026)"
+    },
+    {
+      "id": "cc-sentry",
+      "claim": "Sentry MCP at mcp.sentry.dev/mcp with OAuth; errors, performance, triage, docs, projects; scope to an organization or project, recommended when possible, hides unnecessary tools; Developer plan free for one user with CLI and MCP access; Team $29 a month with unlimited users",
+      "status": "supported",
+      "evidence": "https://mcp.sentry.dev/, https://code.claude.com/docs/en/mcp and https://sentry.io/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "db",
+      "claim": "DBHub (example port 5432): ten native connectors (PostgreSQL, SQL Server, SQLite, MySQL, MariaDB, Oracle, ClickHouse, DuckDB, MongoDB, Redis); schema search, SQL, row limits and timeouts, custom tools, several sources, workbench; with --dsn alone execute_sql can write; read-only mode is a guardrail and cannot replace database permissions; Claude Code plugin is read-only; Node 22.5+",
+      "status": "supported",
+      "evidence": "https://raw.githubusercontent.com/bytebase/dbhub/main/README.md, https://dbhub.ai/docs/installation.md, https://dbhub.ai/docs/config/read-only-mode.md, https://dbhub.ai/docs/supported-databases.md and https://dbhub.ai/quickstart.md (read December 30, 2026)"
+    },
+    {
+      "id": "st",
+      "claim": "Stripe MCP at mcp.stripe.com; OAuth with permissions per live mode account and sandbox; read, write, docs search, implementation planner; admins can disable MCP; OAuth sessions last 14 days; from January 11, 2027 full-access secret keys and non-agent restricted keys are refused; @stripe/mcp is no longer maintained",
+      "status": "supported",
+      "evidence": "https://docs.stripe.com/mcp and https://registry.npmjs.org/@stripe/mcp/latest (read December 30, 2026)"
+    },
+    {
+      "id": "fc",
+      "claim": "Firecrawl MCP: keyless search, scrape and parse at mcp.firecrawl.dev/v2/mcp; map and crawl with an account; sign-in address v2/mcp-oauth; Free 1,000 credits a month with 2 concurrent requests, Hobby $16 a month billed yearly; 1 credit per basic page; pay-as-you-go with a limit; some formats add credits",
+      "status": "supported",
+      "evidence": "https://docs.firecrawl.dev/mcp-server.md, https://docs.firecrawl.dev/mcp-server/keyless.md, https://docs.firecrawl.dev/mcp-server/tools.md and https://www.firecrawl.dev/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "ex",
+      "claim": "Exa MCP at mcp.exa.ai/mcp; web search and fetch by default, keyless with a rate limit; advanced search optional; Exa Agent needs authentication; Starter free with $10 of credits a month and no payment method",
+      "status": "supported",
+      "evidence": "https://docs.exa.ai/reference/exa-mcp.md, https://raw.githubusercontent.com/exa-labs/exa-mcp-server/main/README.md and https://exa.ai/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "no",
+      "claim": "Notion MCP at mcp.notion.com/mcp; semantic search, Markdown reading and editing, existing permissions, Claude Code plugin; Enterprise admins manage clients; self-hosted package no longer maintained; Plus $10 a seat a month",
+      "status": "supported",
+      "evidence": "https://developers.notion.com/guides/mcp/get-started-with-mcp, https://raw.githubusercontent.com/makenotion/notion-mcp-server/main/README.md, https://www.notion.com/help/notion-mcp and https://www.notion.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "sl",
+      "claim": "Slack plugin for Claude Code with claude plugin install slack, OAuth, needs admin approval; search, threads, channels, send, schedule and draft messages, canvases, file upload; Pro $7.25 a user a month paid annually",
+      "status": "supported",
+      "evidence": "https://docs.slack.dev/ai/slack-mcp-server/connect-to-claude, https://docs.slack.dev/ai/slack-mcp-server/ and https://slack.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "own",
+      "claim": "Omniscient's MCP address; search and get records; an owner or admin approves; read only or read and write; every plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/mcp/ (read December 30, 2026)"
+    },
+    {
+      "id": "example",
+      "claim": "A booking app for dog groomers: PR 212, a poodle on Friday at 10, a 4 MB photo, 60 pages of docs, 24 and 48 hours, a wait of three seconds, 20 minutes lost, an audit on the 18th",
+      "status": "example",
+      "evidence": "the example project"
     }
   ]
 }

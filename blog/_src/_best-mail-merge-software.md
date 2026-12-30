@@ -5,27 +5,31 @@ target_keyword: "mail merge software"
 meta_description: "Compare 8 mail merge tools for Gmail, Outlook and your CRM. See how many people you can write to in a day, what's free and how to avoid "Hi FirstName"."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "One email, 200 people, each with their own name in it. We compare 8 ways to do it, from the one you already own to the ones that follow up."
+updated: 2026-12-30
+summary: "8 mail merge tools for Gmail, Outlook and your CRM: how many people you can write to, what's free, and which ones follow up for you."
 ---
 
 # 8 Best Mail Merge Software Tools in 2027
 
-"Hi [FirstName],"
+Your email is ready. It's going to 200 customers of your garden center, the roses are in, and you've checked the spelling twice. Your finger's over the send button.
 
-Everyone's received that email. Some of us have sent it. You remember where you were.
+Then you have a horrible thought. What if it says "Hi FirstName"?
 
-Mail merge is a simple thing. You've got one letter and a list of people, and a tool puts the right name in the right place and sends each person their own copy. Nobody sees who else got it. Your cousin did this for her wedding invitations, with Word, in 2009.
+We've all been sent one of those. It's a shame, because mail merge is a lovely idea. You write one email, you've got a list of people, and a tool fills in the right name for each of them. Everybody gets their own copy, and nobody can see who else got it.
 
-The question is what you're writing to them *about*. A change of address is one email and you're done. An offer is one email, and then a second one to everybody who didn't answer. Those need different tools.
+Good news: it's easy to do well, and you might already own a tool that does it. I'll take you through 8 of the best, from the one that's probably in your inbox to a few that keep following up until people answer. After that, I'll show you how to send all 200 without that horrible feeling.
 
-We compared 8. We've put ours in the list, and for a wedding you definitely don't need it.
+Number eight, Omniscient, is ours. It's for sales emails, so if you're telling people about roses, one of the others will suit you better.
 
-## How many people, and will you follow up?
+## What to look for in mail merge software
+
+I think the biggest question is what happens after you press send. If you're telling people you've moved, you're done. If you're asking for something, plenty of people will mean to reply and then forget, and you'll want to send a second email.
+
+Here's a quick way to find your tool:
 
 ```tree
-# Which mail merge?
-Do you need to follow up?
+# Which mail merge do you need?
+Do you want to follow up?
   No, it's one email: How many people?
     Up to 1,500 a day: Gmail
     Letters or labels too: Word and Outlook
@@ -35,192 +39,301 @@ Do you need to follow up?
     No: Omniscient
 ```
 
-## The 8 best mail merge tools
+A few more things worth checking:
+
+- **Your inbox:** Some of these only work with Gmail, and some with Outlook.
+- **The daily limit:** Every email company caps how many people you can write to in a day.
+- **What you can fill in:** A name is nice. Being able to add "the climbing rose you bought in May" is much nicer.
+- **An easy way out:** If you're writing to a lot of people, they need a way to unsubscribe.
+- **How you pay:** Some charge per person on your team, and some charge by how many people you write to.
+
+## 8 best mail merge software tools in 2027
+
+Here are the best mail merge tools:
+
+```tools
+Tool | Domain | Works with | Follows up? | Best for
+Gmail | gmail.com | Gmail | Not listed | [One message to a few hundred people](https://support.google.com/mail/answer/12921167)
+Word and Outlook | microsoft.com | Outlook | Not listed | [Letters, labels and envelopes](https://support.microsoft.com/en-us/word/use-mail-merge-for-bulk-email-letters-labels-and-envelopes)
+Streak | streak.com | Gmail | Yes | [Seeing who opened it](https://www.streak.com/pricing)
+Mixmax | mixmax.com | Gmail | Yes | [Polls and picking a date](https://www.mixmax.com/pricing)
+Brevo | brevo.com | Its own servers | With automation, on Standard | [Newsletters](https://www.brevo.com/pricing/)
+folk | folk.app | Gmail and Outlook | On Premium | [People you already know](https://www.folk.app/pricing)
+Nimble | nimble.com | Outlook and Gmail | Yes | [Outlook users](https://www.nimble.com/pricing/)
+Omniscient | tryomniscient.com | Gmail and Outlook | Yes | [Sales emails](/pricing/)
+```
 
 ### 1. Gmail
 
-**Best for:** one message to a few hundred people, today
+- **Best for:** One message to a few hundred people, today
+- **Pricing:** Part of Google Workspace, from Business Standard at $14 per user a month on a yearly plan
+- **What I like:** You don't have to install anything
 
-It's already there. Next to the "To:" line there's a small icon, "Use mail merge". Link a Google Sheet, type @ and pick a column. Every column works, so "your table is number @table" is no problem at all.
+Did you know Gmail can do this by itself? Start a new email and look at the right end of the "To:" line. There's a small icon called "Use mail merge". Turn it on, add a Google Sheet, and type @ wherever you want something filled in.
 
-Two catches. You need the right Google Workspace plan, such as Business Standard or Workspace Individual. And you can't put a name in the subject line.
+You can use any column in your sheet. So with a column called "plant", you could write "How's the @plant doing?" and each person gets asked about their own.
 
-**Pros:**
+The catch is that it isn't in free Gmail. You need Business Standard, Business Plus, Workspace Individual, or one of the bigger plans. And it's for one email. If somebody doesn't answer, following up is on you.
 
-- Nothing to install
-- Uses a normal Google Sheet
-- Up to 1,500 people a day
+Here are Gmail's main mail merge features:
 
-**Cons:**
+- **Merge tags:** first name, last name, full name, email, or any column in your sheet
+- **Google Sheets and Google Contacts:** use either one as your list
+- **Up to 1,500 people a day:** your normal emails count toward that too
+- **Separate threads:** each reply comes back as its own conversation
+- **Unsubscribe link:** added to the bottom of every email for you
+- **Default words:** choose what to say when a name is missing, such as "Hi friend"
+- **Attachments:** everyone gets a copy
 
-- Not in free Gmail
-- No names in the subject line
-- No follow-ups
+Here are some things I like about Gmail:
 
-**Pricing:**
+- It warns you when someone's name is missing, before you send
+- Your replies land in the inbox you already use
+- Unsubscribing is taken care of
 
-- Part of [Google Workspace](https://workspace.google.com/pricing), from Business Standard or Workspace Individual
+Here are some cons:
+
+- You can't put a name in the subject line
+- It won't work with "schedule send", so you have to be there
+- Google's guide doesn't mention automatic follow-ups
+
+Overall, if you've got the right Workspace plan, start here. For the roses, it's perfect.
 
 ### 2. Word and Outlook
 
-**Best for:** letters, labels and anything you print
+- **Best for:** Letters, labels and anything on paper
+- **Pricing:** Part of Microsoft 365
+- **What I like:** It can print 200 envelopes
 
-Still going strong. Write in Word, take the names from Excel, send through Outlook. Or print 200 envelopes, which no other tool here can do. It sends from your computer, so keep the lid open.
+This is the grandparent of the whole list, and it's still doing fine. You write in Word, your names come from an Excel sheet or your Outlook contacts, and Word makes one version for each person.
 
-You'll need the classic Outlook for the full version. The new one has a simpler merge, without personal details.
+It also does paper. So if you'd like to post a real invitation to your open day, with a printed envelope, this is how. For email, Word hands the messages to Outlook and they go out from your own address.
 
-**Pros:**
+It has a few quirks. To send personalized emails, you need Word on your computer and the older "classic" Outlook. The new Outlook has a simpler version of mail merge that can't fill in personal details.
 
-- Does paper, too
-- Works with any Excel sheet
-- You probably own it
+Here are Word's main mail merge features:
 
-**Cons:**
+- **Letters:** a personal greeting on each one, each on its own page
+- **Envelopes and labels:** printed straight from your list
+- **Emails:** each person is the only one on the "To" line
+- **Directories:** print your whole list, like a class list or a price list
+- **Excel, Outlook, or a list you type in Word:** use any of them for the names
+- **Windows and Mac:** in the desktop app
 
-- Needs classic Outlook
-- No attachments when merging on Windows
-- No idea who opened it
+Here are some things I like about Word and Outlook:
 
-**Pricing:**
+- You may already be paying for it
+- Any tidy Excel sheet will work
+- It's great for things you want to hold in your hand
 
-- Part of [Microsoft 365](https://support.microsoft.com/en-us/word/use-mail-merge-for-bulk-email-letters-labels-and-envelopes)
+Here are some cons:
+
+- You can't add an attachment when you send emails this way on Windows
+- Word for the web can't run a mail merge, so you need the desktop app
+- It needs classic Outlook
+
+Overall, it's the best choice for anything with a stamp on it. For email, most of the others are easier.
 
 ### 3. Streak
 
-**Best for:** Gmail users who'd like to know what happened next
+- **Best for:** Gmail users who want to know what happened next
+- **Pricing:** Free for 50 emails a day, then Pro is $49 per user a month, billed yearly
+- **What I like:** The free version is really useful
 
-Streak lives in Gmail and shows who opened your email. The free version sends 50 a day, which is enough for a small landlord or a choir. It can send a second email to those who didn't reply.
+Streak lives inside Gmail. It's a CRM, which is a place to keep track of customers, but you can use its email tools for free without the rest.
 
-**Pros:**
+The free plan sends up to 50 merged emails a day and shows you who opened them and who clicked. If you've got 200 people to write to, that's four days, a bit each morning.
 
-- 50 a day for free
-- Follows up by itself
-- See opens and clicks
+Streak can also send a second email to the people who didn't reply, so you're not going through the list with a pen. Check which plan you need for that one.
 
-**Cons:**
+Here are Streak's main features:
 
-- Gmail only
-- $49 for the full version
-- The pipeline part isn't free
+- **Mail merge:** 50 sends a day on the free plan, and more when you pay
+- **Email and link tracking:** see who opened and clicked, even on the free plan
+- **Snippets:** reusable bits of text for emails you write a lot
+- **Pipelines inside Gmail:** your deals sit right next to your inbox, on every paid plan
+- **Unlimited contacts, pipelines, and records:** on every paid plan
+- **Contact enrichment:** fills in details about your contacts, on every paid plan
+- **Automations and integrations:** Zapier, Slack, and Calendly, from Pro+
 
-**Pricing (per user, billed yearly):**
+Here are some things I like about Streak:
 
-- Free: [$0](https://www.streak.com/pricing) for Gmail tools, no pipelines
-- Pro: $49/month
-- Pro+: $69/month
-- Enterprise: $129/month
+- You never leave Gmail
+- You can see opens and clicks without paying
+- Paid plans go up to 1,500 merged emails a day
+
+Here are some cons:
+
+- It only works with Gmail
+- The jump from free to $49 is a big one
+- Zapier and Slack connections need Pro+, at $69
+
+Overall, it's the best free option for a small list. I'd only pay for Pro if you also want to track customers inside Gmail.
 
 ### 4. Mixmax
 
-**Best for:** Gmail, when you want them to *do* something
+- **Best for:** Emails where you need people to choose something
+- **Pricing:** Free for 50 people a month, then from $29 per user a month, billed yearly
+- **What I like:** People can answer right inside the email
 
-Put a poll in the email, or your free times, and people answer with one click. That's lovely for "which of these three dates suits you?" You pay by how many people you write to, so a small list stays cheap.
+Let's say you're planning a pruning workshop, and you want to know which of three Saturdays works. With Mixmax, you put a poll in the email and people click their answer. No "whatever suits everyone else!" replies.
 
-**Pros:**
+You can add your free times in the same way, so somebody can book a slot without writing back. It works in Gmail, and it sends a series of emails that stops when the person replies.
 
-- Polls and calendars inside the email
-- Follow-ups included
-- Free for 50 people a month
+You pay by how many new people you reach in a month. 100 people costs $29, and 1,500 costs $89. So it's fair for a small list you write to often, and pricey for one big announcement.
 
-**Cons:**
+Here are Mixmax's main features:
 
-- Gmail only
-- A one-off big list gets expensive
-- 1,500 people costs $89 a month
+- **Sequences:** a series of emails that runs until someone replies
+- **Polls, templates, and snippets:** on every paid plan
+- **Tracking:** opens, clicks, and replies on each email, on every paid plan
+- **One-click scheduling:** booking pages and free times inside an email
+- **Reminders:** a nudge if you haven't heard back
+- **AI in your inbox:** help with writing and choosing when to send
+- **AI meeting notes:** briefs, notes, and recaps
+- **CRM sync:** logs your emails for you
+- **Claude and ChatGPT:** run your emails from either one
 
-**Pricing (per user, billed yearly):**
+Here are some things I like about Mixmax:
 
-- Free: [$0](https://www.mixmax.com/pricing) for 50 people a month
-- $29/month for 100 people
-- $89/month for 1,500 people
-- 14-day trial
+- Every paid plan includes all the features
+- The 14-day trial doesn't need a card
+- It's made for getting replies
+
+Here are some cons:
+
+- It's for Gmail
+- A big one-time list costs a lot
+- The free plan has limited features
+
+Overall, choose it if your emails end with a question. If they end with "see you there!", you don't need it.
 
 ### 5. Brevo
 
-**Best for:** newsletters and really long lists
+- **Best for:** Newsletters and long lists
+- **Pricing:** Free, then Starter is from $9 a month
+- **What I like:** It's made to send a lot of email
 
-Past a couple of thousand people, stop using your own mailbox. Brevo sends from its own servers, puts the unsubscribe link in, and has nice templates. It looks more like a newsletter than a letter. That's fine. It is one.
+At some point, your list outgrows your inbox. If the garden center has 4,000 people who want to hear about spring, you shouldn't send that from your own mailbox.
 
-**Pros:**
+Brevo is an email marketing tool. It sends from its own servers, and you get templates that you can drag around until they look nice. It feels more like a newsletter than a letter from you, and for a newsletter that's exactly right.
 
-- Made for big lists
-- Free plan
-- Unsubscribes handled for you
+You can still use people's names, of course. And on Standard you can set up automatic emails, like a welcome note when somebody joins the list.
 
-**Cons:**
+Here are Brevo's main features:
 
-- Doesn't feel personal
-- Replies are not the point
-- Needs a bit of setup for your domain
+- **Drag and drop editor:** build an email without any code
+- **300 emails a day:** on the free plan
+- **5,000 emails a month:** where Starter begins
+- **Templates and AI writing:** for subject lines and copy, from Starter
+- **Groups:** sort your contacts by where they live, what they clicked, and more
+- **Signup forms:** let people join your list from your website
+- **Automation:** emails that send themselves, from Standard
+- **A/B testing:** try two subject lines and see which wins, from Standard
+- **Text messages:** available for an extra cost
 
-**Pricing:**
+Here are some things I like about Brevo:
 
-- Free: [$0](https://www.brevo.com/pricing/)
-- Starter: from $9/month
-- Standard: from $18/month
+- You can start free, without a card
+- Starter costs less than most tools here, and it isn't priced per person on your team
+- You can see who opened and clicked
+
+Here are some cons:
+
+- It won't feel like a personal email
+- Removing the Brevo logo costs extra on Starter
+- Automation needs Standard, from $18 a month
+
+Overall, this is where I'd go for more than a thousand people or so. For a note to 40 regulars, use your normal inbox.
 
 ### 6. folk
 
-**Best for:** people you know, from different corners of your life
+- **Best for:** Writing to people you know
+- **Pricing:** Standard is $24 per user a month, billed yearly
+- **What I like:** Your contacts stay in groups you can use again
 
-folk keeps your contacts in groups: clients, press, old colleagues. Pick a group, write once, send it from your own address. Each person gets their name and whatever else you've written down about them. It keeps track of who opened and answered.
+Maybe you don't have one list. You've got customers, suppliers, the local paper, and the people who come to your workshops. folk keeps them in groups. Pick one, write your email, and it goes out from your address with each person's name in it.
 
-**Pros:**
+It's a small CRM, so it also remembers your last conversation with each of them. That helps when you're trying to recall whether you've already told the paper about the open day.
 
-- Groups are easy to keep
-- Up to 5,000 messages a month each
-- Finds duplicates before you write twice
+Here are folk's main features:
 
-**Cons:**
+- **Group emails:** write once and send to a whole group, with 2,000 messages a month per person on Standard and 5,000 on Premium
+- **Templates:** save emails with blanks to fill in, on every plan
 
-- Multi-step emails need Premium
-- $24 a person even for one mailing
+- **Email sequences:** automated follow-ups, from Premium
+- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan
+- **Unlimited contacts:** on every plan
+- **Pipeline views:** a board of your contacts, on every plan
+- **MCP:** search and update folk from Claude or ChatGPT, on every plan
+
+Here are some things I like about folk:
+
+- Groups are easy to keep tidy
+- It merges exact duplicates, so nobody gets the same email twice
+- You can use your templates in Gmail and LinkedIn
+
+Here are some cons:
+
+- Automatic follow-ups need Premium, at $48
+- $24 a month is a lot for one mailing a year
 - You have to bring your contacts in first
 
-**Pricing (per user, billed yearly):**
-
-- Standard: [$24/month](https://www.folk.app/pricing)
-- Premium: $48/month
-- Enterprise: from $80/month
+Overall, it's a good fit if you write to the same groups again and again. For a one-off, Gmail will do.
 
 ### 7. Nimble
 
-**Best for:** Outlook people who want more than Word
+- **Best for:** Outlook users who want more than Word can do
+- **Pricing:** $29.90 per user a month, billed yearly
+- **What I like:** There's only one plan, so there's nothing to compare
 
-Nimble works with Microsoft 365 as well as Google. Pick a group, use any field you've saved, send. A thousand emails a month are included, shared with its automatic follow-ups.
+Most mail merge tools are made for Gmail. If your business runs on Outlook, Nimble is one of the few that treats you as well as everybody else.
 
-**Pros:**
+It's a CRM that works with both Microsoft 365 and Google Workspace. You pick a group of contacts, write an email with whatever you've saved about them, and send it. You'll see who opened it, and you can set up follow-ups for the people who don't answer.
 
-- Good with Outlook
-- 1,000 emails a month included
-- One plan, one price
+Here are Nimble's main features:
 
-**Cons:**
+- **Group messages:** up to 1,000 personalized emails per user a month, with open and click tracking
+- **AI Sequences:** automated follow-ups that still sound personal
+- **Google Workspace and Microsoft 365 sync:** your emails, calendars, and contacts in one place
+- **Tags and saved segments:** group your contacts and find them again fast
+- **Prospector:** an extension that brings Nimble into Gmail, Outlook, social sites, and the web
+- **25,000 contacts:** plus deals, tasks, and pipelines
+- **Stay-in-touch reminders:** weekly, monthly, or whatever you choose
+- **Real people for support:** by chat and email, plus daily live Q&A sessions
 
-- More emails cost extra
-- Screens feel a bit full
-- No free plan
+Here are some things I like about Nimble:
 
-**Pricing (per user, billed yearly):**
+- One price per person, so your bill is easy to guess
+- You can talk to a real person when you're stuck
+- 25,000 contacts is plenty for most small businesses
 
-- One plan: [$29.90/month](https://www.nimble.com/pricing/)
-- 14-day trial
+Here are some cons:
+
+- 1,000 emails a month goes quickly if you write to everyone weekly
+- There's no free plan, only a 14-day trial
+- It's a whole CRM, which is a lot if you only want to send one email
+
+Overall, I'd look at this first if you're on Outlook and you write to customers every week or two.
 
 ### 8. Omniscient
 
-**Best for:** a merge that carries on until somebody answers
+- **Best for:** Sales emails that need a second and third try
+- **Pricing:** Starts at $39 per seat a month, billed yearly
+- **What I like:** Each person can get an email that's really about them
 
-With a normal merge, each email gets a different name. With ours, each email can be about something different. Otto looks at what you know about each person, the last email, what they asked for, and writes from that.
+A normal mail merge changes a few words. That's fine for roses. But let's say the garden center wants to supply plants to 50 office buildings. Each of those emails should be a bit different, because one office has a roof terrace and another has a lobby full of plastic ferns.
 
-They're sent from your own mailbox. If someone doesn't reply, a second one goes out after a few days. As soon as they answer, it stops, and the answer's sorted for you.
+That's what we made [Omniscient](/) for. Otto, our AI agent, looks at what you know about each person and writes the email from that. It goes out from your own mailbox, and if they don't answer, a follow-up goes out a few days later. Once somebody replies, the emails stop.
 
-It's for sales emails. For newsletters, use Brevo. For weddings, Word. Congratulations, by the way.
+![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft that answers what this customer asked")
 
-![An email drafted for one person in Omniscient](/assets/blog/product/otto-email-draft.webp "Written from what the customer asked for, and open in Gmail when you're happy")
-
-If you'd like to write one email yourself, the Chrome extension puts your team's templates inside Gmail.
+If you'd like to write one yourself, the Chrome extension puts your team's templates inside Gmail:
 
 ![A list of the team's email templates open over a message being written in Gmail](/assets/blog/product/extension-gmail-templates.webp "Your team's templates, inside Gmail")
+
+It can find the people as well. You describe who you're looking for, and you get a list with verified work emails.
 
 Here are Omniscient's main features:
 
@@ -242,101 +355,88 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+Here are some things I like about Omniscient:
+
+- It [follows up and stops when they reply](/product/outreach/)
+- There's no limit on outreach emails, and each mailbox gets a safe daily amount
+- Replies are sorted, so you see the interested people first
+
+Here are some cons:
+
+- It isn't made for newsletters
+- There's no free plan
+- You need Multichannel, at $79, to see opens and clicks
+
+Overall, get this if your emails are meant to start a conversation with new customers. For a newsletter, use Brevo. For a single announcement, use Gmail.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-mail-merge-software&start=crm
 ```
 
-**Pros:**
+## How many emails can you send in a day?
 
-- [Follows up and stops when they reply](/product/outreach/)
-- Writes about each person, not just to them
-- Can find the people as well
-
-**Cons:**
-
-- Not for newsletters
-- No free plan
-- Too much for a single mailing
-
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/), with 750 verified contacts
-- Multichannel: $79/month, with 1,000 contacts and LinkedIn steps
-- Pro: $139/month, with 1,500 contacts and call notes
-- Enterprise: custom price
-- 14-day trial of Pro with 300 verified contacts, no card
-
-## The 8 compared
-
-```tools
-Tool | Domain | Works with | Follows up? | Best for
-Gmail | gmail.com | Gmail | No | One quick message
-Word and Outlook | microsoft.com | Outlook | No | Letters and labels
-Streak | streak.com | Gmail | Yes | Seeing opens
-Mixmax | mixmax.com | Gmail | Yes | Polls and dates
-Brevo | brevo.com | Its own servers | With automation | Newsletters
-folk | folk.app | Gmail and Outlook | On Premium | People you know
-Nimble | nimble.com | Outlook and Gmail | Yes | Outlook users
-Omniscient | tryomniscient.com | Gmail and Outlook | Yes | Sales emails
-```
+Your email provider sets the limit, even if you're using another tool on top:
 
 ![Emails a day: free Gmail 500, Gmail mail merge 1,500, Google Workspace 2,000, Exchange Online 10,000](/assets/blog/best-mail-merge-software/daily-limits.svg)
 
-These are ceilings, not targets. Send 10 a day all year, then 1,900 on a Monday, and Google will want a word.
+I wouldn't go anywhere near those numbers on your first try. If you normally send 10 emails a day and suddenly send 1,900 on a Monday, you look a lot like a spammer. Start with a small batch and add more each day.
 
-## How to not send "Hi FirstName"
+## How do you avoid sending "Hi FirstName"?
 
-It takes ten minutes, and you'll sleep better.
+It takes about ten minutes. Here's what I'd do with those 200 emails:
 
 ```steps
-1. Clean the list first: "MARTIN", "martin " and "Dr. Martin" all look silly after "Hi". Fix them in the sheet.
-2. Fill the gaps: No first name? Write "there" in the cell. "Hi there" is fine. "Hi ," isn't.
-3. Send it to yourself three times: As the longest name, the shortest name and the one with an accent.
-4. Send the first ten: Wait an hour. If something's wrong, ten people know instead of 200.
-5. Then the rest: And stay near your inbox. They'll write back.
+1. Clean up the names: "MARTA", "marta " and "Mrs. Marta Diaz" all look odd after "Hi". Fix them in your sheet.
+2. Fill the gaps: If you don't have a first name, put "there" in the cell. "Hi there" is fine. "Hi ," isn't.
+3. Send it to yourself: Try it with your longest name, your shortest name and one with an accent.
+4. Send the first ten: Then wait an hour. If something's wrong, only ten people know.
+5. Send the rest: And keep an eye on your inbox, because people will write back.
 ```
 
-Step four has saved more embarrassment than any software.
+If you only do one of these, make it number four. And if one slips through anyway, don't worry too much. Send a short "Sorry, my computer called you FirstName". I'd write back to that one.
 
-## What to put in the other columns
+## What should you personalize besides the name?
 
-Everybody puts in the name. Names don't fool anyone now. One more column makes the difference, and it's the one you fill in by hand.
+Everyone uses the name, so nobody's impressed by it anymore. Add one more column to your sheet, and fill it in by hand. It makes a big difference:
 
 ```graphic
 kind: rows
-# The same email with one better column
-Name only | [~ Fine] | "Hi Rosa, our spring catalog is out."
-Name and city | [~ Meh] | "Hi Rosa, our spring catalog is out in Porto."
-Name and last order | [+ Good] | "Hi Rosa, the oak you bought in May comes in a darker shade now."
-Name and what they said | [+ Lovely] | "Hi Rosa, you asked if the oak would ever come darker. It does now."
+# The same email, with one better column
+Just the name | [~ Fine] | "Hi Marta, our roses are in."
+Name and town | [~ Meh] | "Hi Marta, our roses are in, near you in Salem."
+Name and last order | [+ Good] | "Hi Marta, how's the climbing rose from May? We've got the white one now."
+Name and what she asked | [+ Great] | "Hi Marta, you asked if we'd ever get the white climbing rose. It's here!"
 ```
 
-If you can't fill in that column, maybe that person doesn't need the email.
+It's slow, I know. 200 of those is an afternoon. But if you can't think of anything to put in the column for someone, maybe they don't need this email.
 
-Write to people who'd expect to hear from you, and always give them an easy way out. The rules on this differ by country, so check yours, especially for people you've never met.
+One more thing: write to people who'd expect to hear from you, and always give them a way to unsubscribe. The rules are different in each country, so look up yours before you write to people you've never met.
 
-## Conclusion
+## Which mail merge software is best?
 
-Gmail if it's one message. Word if it's paper. Streak or Mixmax if you'd like to see what happens. Brevo for thousands.
+For a single email to people you know, use Gmail if your plan has it. For paper, use Word. If you'd like something free that shows you who opened it, get Streak, and if you've got thousands of people on your list, go with Brevo.
 
-And if you're writing to sell something, and the second email matters as much as the first, [see how ours works](/product/outreach/).
+If you're writing to win new customers, [take a look at Omniscient](/product/outreach/). You can try it free for 14 days without a card.
 
-**Read more:** [CRMs for founders](/blog/best-crm-for-founders/) and [HubSpot alternatives](/blog/hubspot-crm-alternatives/).
+And send the first ten before the rest. Your future self will be very relaxed.
+
+Here are a few more things you might like:
+
+- [Best CRMs for founders](/blog/best-crm-for-founders/)
+- [HubSpot alternatives](/blog/hubspot-crm-alternatives/)
+- [Email outreach in Omniscient](/product/outreach/)
 
 ```faq
 Q: What is mail merge software?
-A: A tool that takes one message and a list of people, fills in each person's details, and sends everyone a separate copy.
-
+A: It's a tool that takes one message and a list of people, fills in each person's details, and sends everybody their own copy.
 Q: Is there a free mail merge tool?
-A: Streak sends 50 a day for free, and Mixmax covers 50 people a month. If you have Microsoft 365 or the right Google Workspace plan, it's already included.
-
+A: Yes. Streak sends up to 50 emails a day for free in Gmail, and Mixmax is free for 50 people a month. If you already pay for Microsoft 365 or the right Google Workspace plan, you have one there too.
 Q: Can I do a mail merge in Gmail?
-A: Yes, on plans such as Business Standard and Workspace Individual. Click the icon next to the "To:" line and link a Google Sheet. You can write to 1,500 people a day.
-
+A: Yes, if you're on a plan such as Business Standard, Business Plus or Workspace Individual. Start a new email, click the mail merge icon next to the "To:" line and add a Google Sheet. You can write to up to 1,500 people a day.
 Q: What's the difference between mail merge and email marketing?
-A: A mail merge sends normal emails from your own address, and people reply to you. Email marketing sends designed newsletters from a server, usually to a much longer list.
+A: A mail merge sends normal emails from your own address, and the replies come to you. Email marketing sends designed newsletters from a separate service, usually to a much longer list.
 ```
 
 ```cta
-Write to 200 people, and mean every one.
+Write to 50 people, and say something different to each one.
 ```

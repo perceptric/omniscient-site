@@ -106,13 +106,13 @@
     },
     {
       "id": "five",
-      "claim": "5 x $35 + $50 = $225; $100 + 4 x $79 = $416; 5 x $24 = $120; 5 x $13 + 5 x $30 = $215; 5 x $19 = $95; 5 x $139 = $695",
+      "claim": "5 x $35 = $175, and $175 + $50 = $225; $100 + 4 x $79 = $416; 5 x $24 = $120; 5 x $13 + 5 x $30 = $215; 5 x $19 = $95; 5 x $139 = $695; 5 x 10 = 50 hours; 1,000 credits / 30 = 33 summaries; 5 people x 2 meetings x 4 weeks = 40 meetings",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "The free setup dispute, a team of five",
+      "claim": "The free setup dispute, a team of five with two meetings a week each, a 38 minute gap, 200 calls in a folder, 4 minutes",
       "status": "example",
       "evidence": "the example team"
     },
@@ -127,6 +127,90 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "close-retention",
+      "claim": "Call recording on every plan, kept 30 days on Solo and Essentials, 90 days on Growth and unlimited on Scale; AI Notetaker for meetings on every plan; Live Call Coaching on Scale",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-close",
+      "claim": "Built-in calling and texting billed on top; Power Dialer and Workflows from Growth; Call Assistant $50 a month plus $0.02 a minute; MCP on every plan; free data move",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (and docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "consent",
+      "claim": "US federal law is one-party consent and some states require all parties to consent; when a call crosses states, err on the side of caution and assume the stricter law applies",
+      "status": "supported",
+      "evidence": "https://www.rcfp.org/introduction-to-reporters-recording-guide/ and https://www.law.cornell.edu/uscode/text/18/2511 (read December 30, 2026)"
+    },
+    {
+      "id": "nutshell-ai",
+      "claim": "Shared monthly AI outcomes, used for meeting and call summaries: 10 on Foundation, 20 on Growth, 40 on Pro, 100 on Business, 150 on Enterprise; works with click-to-call and Aircall; calls appear in Nutshell within seconds",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing and https://www.nutshell.com/integrations/aircall (read December 30, 2026)"
+    },
+    {
+      "id": "features-aircall",
+      "claim": "Recordings and AI transcripts, unlimited calls within the US and Canada, IVR, shared inbox on Essentials at $30; AI call summaries, whispering and barge on Professional at $50; 3 users minimum",
+      "status": "supported",
+      "evidence": "https://aircall.io/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "attio-clips",
+      "claim": "Share clips, summaries and takeaways; templates such as SPICED, product demo and customer onboarding",
+      "status": "supported",
+      "evidence": "https://attio.com/platform/call-intelligence (read December 30, 2026)"
+    },
+    {
+      "id": "folk-voice",
+      "claim": "Record a voice note in the mobile app and folk saves it as a written note",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-clarify",
+      "claim": "Feature list: Call recorder: on every plan, and recording doesn't use credits; Meeting summaries: 30 credits each; Deal and meeting intelligence: keeps your deals up to date from what was said; Unlimited seats: invite everyone, on every plan; Automatic capture: from Gmail or Outlook, your calendar, Google Meet, and Zoom; AI sales agent: on every plan, including Free; Enrichment: fills in contact details without using credits; Email campaigns: one at a time on Free; LinkedIn integration: from Starter; Workflow automation: from Growth",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Call intelligence: recording and notes for your calls, from Pro; Automatic records: contacts and companies get created from your email and calendar; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Automatic enrichment: company and contact details filled in, on every plan; Workflows: automations that run on monthly credits, on every plan; MCP: connect Claude or ChatGPT to your workspace, on every plan; Sequences: automated outreach, from Pro; Custom objects: from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: Call recording: from the mobile app, with a transcript and summary, on every plan; folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Email, calendar, and WhatsApp sync: on every plan; Pipeline views: a board of your contacts, on every plan; Unlimited contacts: on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; Email sequences: automated follow-ups, from Premium; Deals and custom objects: from Premium; Dashboards: from Premium; API, Zapier, and Make: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Feature list: Unlimited contacts and storage: on every plan; Email sync: on every plan; Web chat, forms, and landing pages: to catch leads from your website, on every plan; AI chatbot: on every plan; Activity reports and sales quotas: from Growth; Sales automation: from Pro; Meeting scheduler: from Pro; Email marketing: an add-on, at $25 a month for 1,000 contacts; Free help: live support, onboarding, and moving your data over",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-twenty",
+      "claim": "Feature list: Call recording: 10 free hours per user a month, from Organization; Open source: host it yourself for free, or use the cloud version; Email and calendar sync: with Google and Microsoft, from Pro; AI agents: score leads and draft follow-ups, from Pro; Custom objects, fields, and views: as many as you want, on every plan; Workflows: automate steps without code, on shared credits; Unlimited dashboards: see your pipeline by stage and owner, from Pro; MCP: use it from Claude, ChatGPT, or Cursor, on every Cloud plan; LinkedIn messaging: sync your conversations, from Organization",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: AI agents, call transcripts, and writing help: from Professional; Built-in calling: from Standard; Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Workflow automation: on every plan, including Free; Web forms: on every plan; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; Blueprint: guides every deal through the same steps, from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "clarify-dialer",
+      "claim": "Clarify has a power dialer: call from a record or a list, every call recorded and transcribed; calls from your own number are included, Clarify numbers and minutes are paid for in credits. The page doesn't name a plan",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/dialer (read December 30, 2026)"
     }
   ]
 }

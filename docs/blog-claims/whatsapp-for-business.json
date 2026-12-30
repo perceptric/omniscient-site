@@ -3,6 +3,7 @@
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
+    {"id": "whatsapp-service-fees", "claim": "Since October 1, 2026 Meta charges per message for replies in the 24-hour window after the first 1,000 service messages a month for each business phone number", "status": "supported", "evidence": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing (read December 30, 2026)"},
     {"id": "app", "claim": "Business app: profile, catalog, greeting and away messages, quick replies; own number; up to four linked devices; can write first freely", "status": "supported", "evidence": "https://respond.io/blog/whatsapp-business-app"},
     {"id": "window", "claim": "24-hour window; template prices per delivered message by country and category; monthly free allowance per number for service messages; free entry point windows of 72 hours and up to 7 days", "status": "supported", "evidence": "https://respond.io/help/whatsapp/whatsapp-pricing"},
     {"id": "templates", "claim": "Three categories; Meta can recategorize; per-user marketing limits; marketing templates not delivered to United States numbers", "status": "supported", "evidence": "https://respond.io/help/whatsapp/whatsapp-message-templates"},

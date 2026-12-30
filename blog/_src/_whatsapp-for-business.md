@@ -72,7 +72,7 @@ Four rules come with it, and it's better to hear about them from me than from an
 
 ### 1. The 24-hour window
 
-When a customer writes, you can [answer freely for 24 hours](https://respond.io/help/whatsapp/whatsapp-pricing). Each new message from them starts the clock again. After that you need a template.
+When a customer writes, you can [answer freely for 24 hours](https://respond.io/help/whatsapp/whatsapp-pricing). Each new message from them starts the clock again. After that you need a template. On the platform, those answers used to be free of Meta's fees. Since October 2026, [the first 1,000 a month are free](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing) for each phone number, and you pay per message after that.
 
 ### 2. Templates
 

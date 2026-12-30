@@ -108,7 +108,7 @@ This gets messages into the CRM. It isn't a chat, so you'll still answer somewhe
 
 ## Two Rules WhatsApp Has for Everyone
 
-**The 24 hours.** Once a customer writes, you can answer freely for 24 hours. After that you may only send a message that WhatsApp has approved in advance, called a template. The clock starts again whenever they write. This is WhatsApp's rule, so it's the same in every CRM.
+**The 24 hours.** Once a customer writes, you can answer in your own words for 24 hours. [The first 1,000 of those answers a month are free](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing) for each phone number, and Meta charges per message beyond that. Once the 24 hours are up, you may only send a message that WhatsApp has approved in advance, called a template. The clock starts again whenever they write. This is WhatsApp's rule, so it's the same in every CRM.
 
 So write three templates before you need them. For Noor:
 

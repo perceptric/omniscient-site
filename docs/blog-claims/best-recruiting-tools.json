@@ -64,7 +64,7 @@
     },
     {
       "id": "example",
-      "claim": "Ten hires a year, Dana in Dayton at $84,000, 8:40 on a Tuesday, days 1, 3, 6, 8, 10 and 12, fifteen minutes, 50 profiles, six messages a week",
+      "claim": "Animal clinic with 63 replies, Keisha in Dayton at $31 an hour, four years, ten hires a year, 12 open roles, days 1, 3, 6, 8, 10 and 12, 15 minutes, 50 profiles, eight months",
       "status": "example",
       "evidence": "the example hire"
     },
@@ -79,6 +79,66 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-linkedin-recruiter",
+      "claim": "LinkedIn Recruiter: access to all LinkedIn members (1B+), 40+ filters including Open to Work and More likely to respond, up to 150 InMails a month per seat, AI-assisted messages, Projects, team history with candidates, shared profiles for hiring managers or clients, custom reports, ATS, CRM and email connections; Hiring Assistant is a new add-on that searches, reviews and shortlists and learns from feedback; contact sales for a price",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/hire/recruiter and https://business.linkedin.com/hire/recruiter-lite (read December 30, 2026)"
+    },
+    {
+      "id": "features-linkedin-recruiter-lite",
+      "claim": "Recruiter Lite: best for individuals hiring just a few people a year; 20+ filters, 30 InMails a month per license, saved search alerts, daily recommendations, saved templates, 1st to 3rd degree network, limited profile views, standard InMail and Jobs reports; try for $0",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/hire/recruiter-lite (read December 30, 2026)"
+    },
+    {
+      "id": "features-zoho-recruit",
+      "claim": "Standard $25, Professional $50, Enterprise $75 a user a month billed yearly; 100, 250 and 750 active jobs; applicant tracking and resume management from Standard; AI matching, candidate portals, SMS and phone from Professional; generative AI for job descriptions, emails and assessments on Enterprise; client portal add-on $6 a month billed yearly; video interviews $12 per job opening; 75+ free, paid and premium job boards, careers site and social media; 15-day trial, then the Free plan with data kept; 45-day money-back guarantee; for HR teams and staffing agencies",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/recruit/pricing.html and https://www.zoho.com/recruit/ (read December 30, 2026)"
+    },
+    {
+      "id": "features-calendly",
+      "claim": "Free: one event type, one calendar, unlimited one-on-one meetings, booking page, browser extension. From Standard $10: unlimited event types, up to 6 calendars, automatic reminders, multi-person meeting types. From Teams $16: round-robin. Connects with ATS tools; extension works in Greenhouse and LinkedIn Recruiter; invitees need no account",
+      "status": "supported",
+      "evidence": "https://calendly.com/pricing and https://calendly.com/solutions/recruiting (read December 30, 2026)"
+    },
+    {
+      "id": "features-notion",
+      "claim": "Notion: pages and databases, basic forms and published pages on Free; 10 guests on Free; page history 7, 30 and 90 days on Free, Plus and Business; private teamspaces, Notion Agent and Notetaker on Business $20, with an AI trial on Free and Plus",
+      "status": "supported",
+      "evidence": "https://www.notion.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-granola",
+      "claim": "Granola: AI notes, bot-free device audio, any meeting app, desktop, iOS, Android and Apple Watch, templates, chat across meetings, shared folders and Slack on every plan; history 30 days on Basic, unlimited from Business; briefs, follow-up emails and integrations with Notion, Zapier and HubSpot from Business; audio deleted after transcription",
+      "status": "supported",
+      "evidence": "https://www.granola.ai/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "omniscient-extra",
+      "claim": "Market Signals shows which companies are hiring for matching roles, on every plan; LinkedIn is $25 a month per account on Email; one timeline per customer with every email",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing and docs/blog-features.md (read December 29, 2026)"
+    },
+    {
+      "id": "seats",
+      "claim": "6 x $16 = $96 a month",
+      "status": "math",
+      "evidence": "the Calendly Teams price for six interviewers"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Email, calendar, and WhatsApp sync: on every plan; Unlimited contacts: on every plan; Pipeline views: a board of your contacts, on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; Email sequences: automated follow-ups, from Premium; Deals and custom objects: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "picture-leads",
+      "claim": "The picture otto-find-leads.webp shows 48 leads for heads of operations at Midwest logistics companies, six listed, with a Save 6 button",
+      "status": "example",
+      "evidence": "the picture /assets/blog/product/otto-find-leads.webp"
     }
   ]
 }

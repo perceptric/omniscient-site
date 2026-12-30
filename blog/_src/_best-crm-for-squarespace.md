@@ -5,214 +5,339 @@ target_keyword: "crm for squarespace"
 meta_description: "Compare 7 CRMs for Squarespace websites. See which catch your form without Zapier, what happens to each inquiry after that, and what two people would pay."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "Your Squarespace site gets the inquiry. Then it sits in an inbox. We compare 7 CRMs that pick it up, for a wedding venue run by two people."
+updated: 2026-12-30
+summary: "The 7 best CRMs for Squarespace, how each one picks up your form, and what a business of two would pay."
 ---
 
 # 7 Best CRMs for Squarespace Users in 2027
 
-A couple gets engaged on Saturday. On Sunday morning, still in pajamas, they write to five wedding venues.
+You've moved the same photo a tiny bit to the left. Then back. Then you asked someone in the kitchen which one they liked better, and they said, "Is there a difference?"
 
-Yours is one of them. Your Squarespace site did its job: lovely photos, a form at the bottom, "Tell us about your day!" The message lands in your inbox at 9:42, between a flower invoice and something about your printer.
+There is. You know there is.
 
-You answer on Tuesday. The venue that answered on Sunday already has them coming on Thursday.
+If you're on Squarespace, you probably care how things look, and I bet your website is gorgeous. It's the next part that tends to be a bit scruffier. Someone fills in your form, you write back, they say they'll think about it, and three weeks later you're trying to remember if it was the lady with the stairwell or the man with the skylight.
 
-So that's the job for a CRM here. The website is fine. It's the bit after "Submit" that needs help. We compared 7 for a barn venue run by two sisters, one of whom does the books. One of the tools, Omniscient, is ours.
+A CRM keeps track of that for you. It's a place where every person has a page, with what they asked for, what you told them, and when to get in touch again.
 
-## How does a Squarespace form get into a CRM?
+I'll go over the 7 best CRMs for Squarespace, how each one picks up your form, and what it costs for two people. To make it easier to picture, let's say you and your business partner make stained glass windows. Some are for people's homes, and some are for restaurants and hotels.
+
+Omniscient, number 7 below, is our own product. It's useful for the restaurants and hotels, and not much help with the homes, so I'll explain that when we get there.
+
+## Doesn't Squarespace already have contacts?
+
+It does, and it's worth a look before you pay for anything.
+
+Squarespace has a Contacts panel. It lists the people who bought something, signed up for your emails, or filled in a form. You can open someone's profile and see what they wrote. One thing to check is that your form has a required email field, because Squarespace needs that to save the person there.
+
+For a few messages a month, that and a calendar might be all you need.
+
+It starts to feel small when there's a long gap between "hello" and "yes". A stained glass window can take months to agree on. There's a sketch, a visit, a second sketch, and a conversation about blue. You'll want to see where everybody is, and that's when a CRM earns its money.
+
+## How to get a Squarespace form into a CRM
+
+There are three good ways to do it, and one that I'd avoid:
 
 ```graphic
 kind: rows
-# From "Submit" to your CRM
-> Nobody told us this was three different things
-The CRM has a ready link | [+ Easiest] | Nutshell and Capsule list Squarespace themselves
-Zapier in the middle | [~ Fine] | Works for almost everyone, and it's one more bill
-Put the CRM's form on your page | [~ Fine] | HubSpot and Copper. It may not match your fonts
-Copy and paste | [- Please don't] | You'll stop doing it in June
+# From your form to your CRM
+> The first three all work, so pick the one you'll keep up
+The CRM has a Squarespace page | [+ Easiest] | Nutshell and Capsule tell you exactly how to connect it
+You connect them with Zapier | [~ Fine] | Works with most of the tools here
+You put the CRM's own form on your page | [~ Fine] | HubSpot and Copper have one. It may not match your fonts
+You copy and paste | [- Please don't] | You'll stop in your first busy week
 ```
 
-Whichever you pick, make sure the *message* comes along and not just the email address. "Outdoor ceremony, 120 people, my grandfather can't do stairs" is the whole conversation.
+If you haven't come across Zapier, it's a service that passes information from one app to another. "When someone fills in this form, make a new contact over there." You set it up once, and then it runs by itself.
 
-## The 7 best CRMs for Squarespace
+## What to look for in a CRM for Squarespace
+
+- **The whole message comes with it:** "Hi, we've got a north-facing stairwell and my wife loves herons" is the good part. Make sure you get that, and not only a name and an email.
+- **Someone gets told:** A new contact that nobody notices is no better than an email nobody notices.
+- **A place for the next step:** You want to write "send second sketch on Thursday" and be reminded on Thursday.
+- **A price that makes sense for two:** Most of these charge per person, so I've done the math for both of you.
+
+## 7 best CRMs for Squarespace in 2027
+
+Here they are next to each other:
+
+```tools
+Tool | Domain | How it gets your form | Two people a month | Best for
+Capsule | capsulecrm.com | Squarespace link, using Zapier | [$36](https://capsulecrm.com/pricing/) | Keeping things easy
+Nutshell | nutshell.com | Squarespace link, on every plan | [$26](https://www.nutshell.com/pricing) | Help with the setup
+HubSpot | hubspot.com | Its own form or Zapier | [$0](https://www.hubspot.com/products/sales) | Starting for free
+Copper | copper.com | Its own form or Zapier | [$46](https://www.copper.com/pricing) | Gmail
+Pipedrive | pipedrive.com | Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Lots of open quotes
+Less Annoying CRM | lessannoyingcrm.com | Zapier | [$30](https://www.lessannoyingcrm.com/pricing) | People who don't like software
+Omniscient | tryomniscient.com | Its own form | [$78](/pricing/) | Finding business customers
+```
+
+And here's what the two of you would pay each month, with yearly billing where a tool has it:
+
+![Monthly price for two people: HubSpot $0, Nutshell $26, Less Annoying CRM $30, Capsule $36, Copper $46, Omniscient $78](/assets/blog/best-crm-for-squarespace/two-people.svg)
 
 ### 1. Capsule
 
-**Best for:** small teams who want it to just work
+- **Best for:** Small teams that want something tidy and easy
+- **Pricing:** Free for two users and 250 contacts, then Starter is $18 per user a month, billed yearly
+- **What I like:** It saves the whole message from your form
 
-Capsule has a Squarespace page of its own. When a form comes in, it makes the contact, keeps the message in their history and can open a sale right away. If they've written before, it uses the page they already have.
+I'd start here, because Capsule has thought about Squarespace. When someone sends your form, it makes a contact for them and keeps their message in their history. If you've added your own questions to the form, those can come along too.
 
-After that you've got a tidy list and a few tasks. For two sisters and a barn, that's nearly everything. The link runs over Zapier and needs a paid plan.
+It can also open a sales opportunity straight away. That's Capsule's name for a possible job. So the heron stairwell would show up as a person and as a window you might get to make, without any typing from you.
 
-**Pros:**
+The connection uses Zapier, and you'll need the Starter plan for it. That's $36 a month for both of you.
 
-- Keeps the whole message
-- Opens a sale from a form
-- Very easy to use
+I also like the project boards, which come with Growth. Once somebody says yes, you can follow the window itself: drawn, cut, leaded, fitted. A lot of CRMs forget about you the second you've won.
 
-**Cons:**
+Here are Capsule's main features:
 
-- Not on the free plan
-- Zapier behind the scenes
-- Automatic emails start on Growth
+- **Contacts:** 250 on Free, 30,000 on Starter, and 60,000 on Growth
+- **Sales pipelines:** one on Free and five on Growth
+- **Email templates:** from Starter
+- **Shared mailbox:** your whole team can answer from an address like sales@, from Starter
+- **Project boards:** manage the work after you win it, with five on Growth
+- **Email sync:** logs your Gmail and Outlook emails, from Growth
+- **Accounting:** connects to Xero and QuickBooks
+- **Workflow automations:** from Growth
+- **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
+- **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
 
-**Pricing (per user, billed yearly):**
+Here are some things I like about Capsule:
 
-- Free: [$0](https://capsulecrm.com/pricing/) for two users and 250 contacts
-- Starter: $18/month
-- Growth: $36/month
-- Advanced: $54/month
-- Ultimate: $72/month
+- It's calm to look at, and there isn't much to set up
+- New contacts and new jobs come from the same form
+- You can follow the work after the sale as well
 
-**Two people pay:** $36 a month on Starter
+Here are some cons:
+
+- The free plan doesn't include the Squarespace connection
+- Your emails only get logged by themselves from Growth, at $36 a user
+- You depend on Zapier in the middle
+
+Overall, Capsule is my pick for most small businesses on Squarespace. It does what you need, and it won't make you feel like you should've taken a course first.
 
 ### 2. Nutshell
 
-**Best for:** when you want someone else to connect it
+- **Best for:** Having someone else connect it for you
+- **Pricing:** Foundation is $13 per user a month, billed yearly
+- **What I like:** They set up the Zapier connection, look after it, and pay for it
 
-Nutshell turns every form into a lead, on every plan, with no extra charge. It'll even set up the connection for you. If the word "integration" makes you want to lie down, that's a good reason to choose it.
+Some people love connecting apps to each other. Other people would rather clean the grout in the bathroom. If that's you, have a look at Nutshell.
 
-You can then send different forms to different places: weddings to one sister, company parties to the other.
+Its Squarespace connection works on every plan, at no extra cost. A new form becomes a contact and a lead (a person who might buy), with everything they typed in. Zapier does the work behind the scenes, but Nutshell's team sets it up and covers the bill, so you never have to open it.
 
-**Pros:**
+If you've got two forms, say one for homes and one for restaurants, you can send each to its own place. Rules that hand new leads to the right person start on Growth.
 
-- Works on every plan
-- They help you set it up
-- Leads go to the right person
+Do keep an eye on the 100 open leads you get on Foundation. For handmade windows, you're probably okay. If you did a big home show and came back with 200 names, you'd need Growth at $25.
 
-**Cons:**
+Here are Nutshell's main features:
 
-- Automatic series start on Pro
-- 100 open leads on Foundation
-- A little plain
+- **Web chat, forms, and landing pages:** to catch leads from your website, on every plan
+- **Unlimited contacts and storage:** on every plan
+- **Email sync:** on every plan
+- **Calendar sync:** one-way or two-way, with Google and Office 365
+- **Free help:** live support, onboarding, and moving your data over
+- **Lead assignment rules:** send new leads to the right rep, from Growth
+- **AI chatbot:** on every plan
+- **Sales automation:** from Pro
+- **Meeting scheduler:** from Pro
+- **Email marketing:** an add-on, at $25 a month for 1,000 contacts
 
-**Pricing (per user, billed yearly):**
+Here are some things I like about Nutshell:
 
-- Foundation: [$13/month](https://www.nutshell.com/pricing)
-- Growth: $25/month
-- Pro: $42/month
-- Business: $59/month
-- Enterprise: $79/month
+- A real person helps you get started, and it doesn't cost extra
+- $26 a month for two is very reasonable
+- It has its own forms and landing pages, if you ever want them
 
-**Two people pay:** $26 a month on Foundation
+Here are some cons:
+
+- Foundation stops at 100 open leads
+- Automatic follow-ups need Pro, at $42 a user
+- Newsletters are an add-on, from $25 a month
+
+Overall, this is the one to get if "just connect it" sounds like a threat. It's cheap, and the help is good value.
 
 ### 3. HubSpot
 
-**Best for:** answering while you're asleep
+- **Best for:** Trying a CRM without spending anything
+- **Pricing:** Free for two users, then Starter is from $20 per seat a month
+- **What I like:** You can both use it for $0
 
-You can put a HubSpot form on your Squarespace page, or connect the one you have with Zapier. Then a first answer can go out at 9:43 on Sunday, with your prices and a link to book a visit.
+There are two of you, and HubSpot is free for two people. I can stop there, really.
 
-It's free for two people, and you're two people.
+But let me tell you what you get. You can put a HubSpot form on your page, or keep the Squarespace form you spent an evening on and connect it with Zapier. Each person then has a page with their emails, calls, and notes, and each window gets a card on a board.
 
-**Pros:**
+The meeting link is handy too. Put it in your reply, and people choose a time for you to come and measure the stairwell. It saves you that long back-and-forth about Tuesdays.
 
-- $0 for both of you
-- Booking link for visits
-- Shows which page they read
+HubSpot was built for much bigger companies, so you'll come across buttons you'll never press. You're allowed to ignore them.
 
-**Cons:**
+Here are HubSpot's main features:
 
-- HubSpot's look on the free plan
-- Longer series need Professional
-- Grows expensive
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Meeting links:** let people book a time on your calendar
+- **Email templates:** save your best emails and share them with your team
+- **Email tracking:** get a notification when someone opens your email
+- **Mobile app:** for iPhone and Android
+- **App marketplace:** connects to over 2,000 apps
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 
-**Pricing (per seat):**
+Here are some things I like about HubSpot:
 
-- Free: [$0 for two users](https://www.hubspot.com/products/sales)
-- Starter: from $20/month
-- Professional: from $100/month
-- Enterprise: from $150/month
+- It's free for as long as there are two of you
+- People can book a visit by themselves
+- You can keep your own form or use theirs
 
-**Two people pay:** $0
+Here are some cons:
+
+- The free plan stops at 1,000 contacts and two users
+- Automated follow-ups start on Professional, from $100 a seat plus $1,500 for onboarding
+- There's a lot on the screen
+
+Overall, get HubSpot if you want to find out whether you'd use a CRM at all. If you do, great. If you don't, you've lost an afternoon and no money.
 
 ### 4. Copper
 
-**Best for:** people who live in Gmail
+- **Best for:** Businesses that do everything in Gmail
+- **Pricing:** Basic is $23 per seat a month, billed yearly
+- **What I like:** You see the customer's details next to their email
 
-Copper sits next to your inbox. Open the couple's email and there's their date, the size of the party and what you promised about the stairs. You can use Copper's own form on your page, or let Zapier carry yours over.
+If your day is mostly Gmail, you may not want another website to log in to. Copper puts the CRM inside your inbox.
 
-**Pros:**
+So when Mrs. Okoro writes "we've decided against the herons", you open the email and see the rest beside it: which stairwell, what you quoted, and what your partner promised her about the lead lines. Then you can write back like someone who remembers everything.
 
-- Works inside Gmail
-- Own web forms on every plan
-- Nice for long email threads
+Copper has its own forms on every plan, so you can put one on your Squarespace page and skip Zapier. If you want to keep your own form, Zapier connects the two.
 
-**Cons:**
+There's a catch with the cheapest plan, though. Basic has pipelines, which are boards that show how far each job is. But you can't mark a job as won or lost there, or see what they add up to. That starts on Professional at $59.
 
-- Google only
-- Deal boards start on Professional
-- No free plan
+Here are Copper's main features:
 
-**Pricing (per seat, billed yearly):**
+- **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
+- **Google Contacts and Drive sync:** people and files stay connected, on every plan
+- **Task automation:** creates your to-dos for you, on every plan
+- **Email templates:** on every plan
+- **Mobile apps:** on every plan
+- **Pipelines:** basic ones on every plan, with won and lost tracking from Professional
+- **Reports:** activity and pipeline reports from Professional, and custom ones on Business
+- **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
+- **Email series:** automated follow-ups, on Business
 
-- Basic: [$23/month](https://www.copper.com/pricing)
-- Professional: $59/month
-- Business: $99/month
+Here are some things I like about Copper:
 
-**Two people pay:** $46 a month on Basic
+- It lives where you already work
+- Its own form is included on every plan
+- Google contacts and Drive files stay connected to the right people
+
+Here are some cons:
+
+- It's made for Google, so it's no use if you're on Outlook
+- Tracking what you win and lose needs Professional
+- There isn't a free plan
+
+Overall, it's lovely for long email conversations, and custom work has plenty of those. If you want to see all your jobs with their prices on a board, compare the Professional price with the others first.
 
 ### 5. Pipedrive
 
-**Best for:** lots of inquiries, few dates
+- **Best for:** Keeping up with a lot of open quotes
+- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing), with a 14-day free trial
+- **What I like:** You see every job on one board
 
-There are only so many Saturdays in June. Pipedrive puts every couple on a board: asked, visited, holding a date, deposit. You see at once that three couples are "holding" the same Saturday. That's worth knowing.
+Say you've got 25 windows in the air. Six people are waiting for a sketch, nine have a price, and four said "after the holidays" without saying which holidays.
 
-**Pros:**
+Pipedrive puts them all on a board, and you drag each one along as things happen. You can also ask it to turn a card red when it's been in one place too long. Red is a great color for "you still owe this restaurant a sketch".
 
-- See every couple at once
-- Nudges you when it's quiet
-- Good phone app for visits
+Your Squarespace form gets in with Zapier. Pipedrive has web forms too, but those come with the bigger plans, so I'd keep the form you have.
 
-**Cons:**
+Here are Pipedrive's main features:
 
-- Needs Zapier
-- No free plan
-- No calendar of free dates
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Unlimited contacts:** no cap on any plan
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Email sync:** from Growth, with one account a user
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Forecast view:** your expected revenue by stage, from Growth
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-**Pricing:**
+Here are some things I like about Pipedrive:
 
-- Lite, Growth, Premium and Ultimate: [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
-- 14-day trial, no card
+- It's obvious what needs doing next
+- You can have as many contacts as you like
+- People can pick a time for a visit
 
-**Two people pay:** two seats on the plan you pick
+Here are some cons:
+
+- It needs Zapier for your Squarespace form
+- Email sync and automations start on the second plan, Growth
+- There's no free plan
+
+Overall, this is a great one if you're good at making things and bad at chasing quotes. I couldn't read its prices, because the page blocks automated readers, so check them before you get attached.
 
 ### 6. Less Annoying CRM
 
-**Best for:** the sister who hates software
+- **Best for:** The partner who said "I'm not learning another app"
+- **Pricing:** $15 per user a month, plus tax
+- **What I like:** There's one plan, and it has everything in it
 
-One page per couple, one calendar, one price. Each morning there's an email that says who to call. Forms come over with Zapier.
+There's one in every business of two. They cut glass beautifully. They still have the email password on a sticky note.
 
-**Pros:**
+Less Annoying CRM was made for them. Each customer has a page with notes, tasks, emails, and meetings. In the morning, you get an email with the people you need to get back to, so you could go a whole day without opening the CRM and still do the right things.
 
-- $15 each, done
-- Nothing to learn
-- Helpful people on the phone
+If something's confusing, you can call or email them, and it's free. That's true even while you're on the 30-day trial.
 
-**Cons:**
+Your form comes in with Zapier.
 
-- Needs Zapier
-- No automatic answers
-- Looks simple, because it is
+Here are Less Annoying CRM's main features:
 
-**Pricing (per user):**
+- **Contact history:** notes, follow-ups, meetings, and emails on one page
+- **Daily email:** a list every morning of who you need to get back to
+- **Tasks and reminders:** each follow-up is linked to a contact
+- **Pipelines:** track each lead from start to close
+- **Email sync:** connect your Google or Outlook inbox and emails get logged for you
+- **Calendar sync:** works with Google and Outlook, and saves meetings to the right contact
+- **Free phone and email support:** for everyone, even during the trial
+- **Team sharing:** share your notes and choose who sees what
+- **File storage:** 25GB for each user
+- **Integrations:** Mailchimp and Zapier
+- **Mobile app:** for iPhone and Android
 
-- One plan: [$15/month](https://www.lessannoyingcrm.com/pricing), plus tax
-- 30-day trial, no card
+Here are some things I like about Less Annoying CRM:
 
-**Two people pay:** $30 a month
+- You always know what it'll cost: $30 a month for two, plus tax
+- The daily email does half the job
+- You can talk to a person when you're stuck
+
+Here are some cons:
+
+- You need Zapier for your form
+- It's plain, and if you chose Squarespace for its looks, you'll notice
+- There aren't any bigger plans to move up to if you want more advanced tools
+
+Overall, if one of you really doesn't want a CRM, get this one. The best CRM is the one you both open, and this gives you the best chance of that.
 
 ### 7. Omniscient
 
-**Best for:** filling the barn on Wednesdays
+- **Best for:** Finding restaurants, hotels, and architects to work with
+- **Pricing:** Email is $39 per seat a month, billed yearly
+- **What I like:** You describe a customer, and it goes and finds some
 
-Couples want Saturdays. Who wants a barn on a Wednesday in February? Companies do. For off-sites, for training days, for the party they forgot to plan in December.
+Your website is good at one thing: people who are already looking. Someone types "stained glass near me", falls in love with your photos, and fills in the form.
 
-They won't find you while planning a wedding. Omniscient finds companies within an hour of you and the person who plans their events, writes a short first email and follows up. Its own website form can also bring in the ones who do come by, with an alert to whoever owns them.
+A restaurant owner who's redoing the bar isn't typing that. They've never thought about a glass panel behind the bottles. They'd love it, though, if somebody showed them a picture.
 
-![Otto listing people who match a request in Omniscient](/assets/blog/product/otto-find-leads.webp "Ask for companies near you, and who plans things there")
+[Omniscient](/) helps you with those. You tell Otto, our AI agent, who you're after. Something like "owners of independent restaurants and small hotels in Oregon, plus architects who design them." Then you get a list of people with their work emails. In the picture below, someone's done the same for logistics companies:
 
-If a company nearby catches your eye, open its website. The Chrome extension shows whether you've written to them before.
+![Otto listing people who match a request in Omniscient](/assets/blog/product/otto-find-leads.webp "You write one sentence, and Otto comes back with names, job titles, and companies")
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "A company's record, next to its page")
+Otto writes the first email and the follow-ups as well, and they go out from your own address. When somebody answers, the follow-ups stop.
+
+You'll also spot places by yourself. If you walk past a hotel with a sad, empty front window, open its website when you get home. The Chrome extension shows you if you've talked to them before, and who you know there:
+
+![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "The company's details, people, and deals, next to its own website")
+
+We don't have a ready-made connection to Squarespace forms. We do have our own website form, and it tells the person in charge when someone new comes in.
 
 Here are Omniscient's main features:
 
@@ -234,87 +359,84 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+Here are some things I like about Omniscient:
+
+- [You can find customers who weren't looking for you](/product/find-leads/)
+- The emails and follow-ups get written for you
+- You can [ask Otto](/product/ask-ai/) what a customer said last time, on the Pro plan
+
+Here are some cons:
+
+- It can't find homeowners, only people at companies
+- There's no ready link for Squarespace's own forms
+- It costs more than most of the others here, at $78 a month for two
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-squarespace&start=crm
 ```
 
-**Pros:**
+Overall, get it if you'd like more business customers and you're happy to write to them first. If all your work comes from people with a stairwell, Capsule or HubSpot is a better way to spend your money.
 
-- [Finds company bookings](/product/find-leads/)
-- Writes and follows up for you
-- [Ask Otto](/product/ask-ai/) who to chase today, on Pro
+## Make your form a little better first
 
-**Cons:**
+This is free, and it might help more than any CRM.
 
-- Can't find couples
-- No ready link to Squarespace forms
-- No date calendar
+Most forms ask for a name, an email, and a message. So people write, "Hi, how much is a window?" And you have to write back and ask four questions before you can say anything useful.
 
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/), with 750 verified contacts
-- Multichannel: $79/month, with 1,000 contacts and LinkedIn
-- Pro: $139/month, with 1,500 contacts
-- Enterprise: custom price
-- 14-day trial of Pro with 300 verified contacts, no card
-
-**Two people pay:** $78 a month on Email, with 1,500 verified contacts included
-
-## The 7 compared
-
-```tools
-Tool | Domain | Catches the form | Two people a month | Best for
-Capsule | capsulecrm.com | Ready link, over Zapier | $36 | Keeping it easy
-Nutshell | nutshell.com | Ready link, every plan | $26 | Help with setup
-HubSpot | hubspot.com | Own form or Zapier | $0 | Instant answers
-Copper | copper.com | Own form or Zapier | $46 | Gmail
-Pipedrive | pipedrive.com | Zapier | See Pipedrive's site | Many inquiries
-Less Annoying CRM | lessannoyingcrm.com | Zapier | $30 | Hating software
-Omniscient | tryomniscient.com | Own form | $78 | Company events
-```
-
-![Monthly price for two people: HubSpot $0, Nutshell $26, Less Annoying CRM $30, Capsule $36, Copper $46, Omniscient $78](/assets/blog/best-crm-for-squarespace/two-people.svg)
-
-## Fix the form before you buy anything
-
-"Name, email, message" gets you "Hi, how much?" Ask four small questions and the first call is half done.
+Ask those questions in the form:
 
 ```graphic
 kind: table
-# A better form
-Ask this | Not this | Why
-What date are you thinking of? | Message | You can say no in one minute
-About how many people? | Tell us about your vision | It tells you the price
-How did you find us? | Subject | Shows what to spend money on
-What's the best time to call? | Phone number only | They'll pick up
+# A form that starts the conversation
+Ask this | Why it helps
+What's the window for? | A front door and a hotel lobby are very different jobs
+Roughly how big is it? | You can give them a price range on day one
+When would you like it finished? | "By June" tells you who to call first
+Do you have a photo? | You'll see the light, the frame, and the cat
+How did you find us? | You'll learn what to do more of
 ```
 
-Then write the first answer now, while it's quiet. Four lines: thank you, yes or no on the date, roughly what it costs, and two times for a visit. Save it in the CRM. On Sunday at 9:43 it can go out while you're making pancakes.
+Keep it to five or so. I know it's tempting to ask about their whole vision for the space, but they're on their phone, and the pasta's boiling.
 
-And test it yourself, from your phone, once a month. Forms break without telling anyone. You find out from a couple who "wrote twice, actually".
+Then save a reply in your CRM as a template. Thank them, give them a price range, and offer two times to talk. You'll only have to write it once.
 
-## Conclusion
+Finally, test the form yourself from your phone. Use a different email address, and check that the whole message arrives in the CRM. I'd do that again every month or so. If a form breaks, the only sign is a nice peaceful week.
 
-HubSpot costs nothing for two and answers fast. Capsule and Nutshell are the easiest to connect. If your sister refuses to learn anything, Less Annoying CRM.
+## What to write down after the first call
 
-If the weekends are full and the weekdays echo, [let Omniscient find some companies](/).
+You don't need to fill in every field. I'd save these four things:
 
-**Read more:** [CRMs that fill themselves in](/blog/crm-with-automatic-data-entry/) and [our Copper CRM review](/blog/copper-crm-review/).
+- **What they want, in their own words:** "Herons, but not too serious"
+- **Who decides:** It might be them, their partner, or a hotel group three states away
+- **The price you mentioned:** You'll be so glad you wrote this down
+- **The next step, with a date:** "Send sketch by the 14th" beats "follow up"
+
+It takes a minute, and it means your partner can pick up the phone when you've got your hands full of glass.
+
+## Which CRM is best for Squarespace?
+
+I'd go with Capsule. It saves the whole message, it can open a new job from it, and it's pleasant to use every day.
+
+If you want to pay nothing, take HubSpot. If you want someone to set it up for you, take Nutshell. And if one of you hates software, Less Annoying CRM will keep the peace.
+
+When you'd like to work with more restaurants and hotels, [let Otto find you some](/). The trial is 14 days with 300 verified contacts, and we don't ask for a card.
+
+You might also like these posts:
+
+- [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/)
+- [Copper CRM review](/blog/copper-crm-review/)
 
 ```faq
 Q: Does Squarespace have a CRM?
-A: It keeps a list of contacts from your forms and shop. There's no board for sales in progress and no reminder when somebody hasn't answered, which is why people add a CRM.
-
+A: It has a Contacts panel with people from your forms, your shop, and your email list. You can open a profile and see their form replies and activity. If your sales take weeks or months, a separate CRM gives you a board for open jobs and a place for next steps.
 Q: How do I connect a Squarespace form to a CRM?
-A: Pick a CRM with a ready link, such as Nutshell or Capsule, or use Zapier. You can also place the CRM's own form on your page.
-
-Q: What's the best free CRM for Squarespace?
-A: HubSpot, free for two people. You can put its form on your page without paying for Zapier.
-
-Q: Will a CRM slow my Squarespace site down?
-A: A Zapier link won't, because it works after the form is sent. An embedded form or a chat box adds a little, so use one and not five.
+A: Choose a CRM that has a Squarespace connection, like Nutshell or Capsule, or link the two with Zapier. You can also put the CRM's own form on your page, which HubSpot and Copper let you do.
+Q: What is the best free CRM for Squarespace?
+A: HubSpot, which is free for two people. You can put its form on your page, so you don't need Zapier either.
+Q: Will a CRM slow down my Squarespace site?
+A: A Zapier connection works after the form is sent, so your page stays the same. A form or chat box from the CRM adds a bit for the page to load, so I'd only add the ones you need.
 ```
 
 ```cta
-Saturdays sell themselves. Find companies for the Wednesdays, 300 contacts free.
+Your next customer might own a restaurant. Try Omniscient free and get 300 verified contacts.
 ```

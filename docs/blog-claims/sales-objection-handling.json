@@ -22,10 +22,16 @@
       "evidence": "Sample count of lost deals"
     },
     {
+      "id": "example",
+      "claim": "Twenty minutes at bedtime, a call on the 9th, forty pages, a company of nine people, four o'clock, ten percent off",
+      "status": "example",
+      "evidence": "Sample lines"
+    },
+    {
       "id": "omniscient",
-      "claim": "Ask across calls and get quotes; a brief before meetings",
+      "claim": "Facts from calls saved with quotes; ask across calls; a brief before meetings; on Pro",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/product/meetings/"
+      "evidence": "https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/product/meetings/; Pro plan per https://tryomniscient.com/pricing"
     }
   ]
 }

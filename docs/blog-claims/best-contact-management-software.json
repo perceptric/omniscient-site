@@ -46,9 +46,9 @@
     },
     {
       "id": "goog",
-      "claim": "Free; auto-saves people you email to Other contacts; Merge & fix; syncs with Android; labels",
+      "claim": "Free; saves names, emails and phone numbers; auto-saves people you email to Other contacts, which can be turned off; Merge & fix with Merge all; syncs with Android; labels; email a label from Gmail; edit history on a contact",
       "status": "supported",
-      "evidence": "https://support.google.com/contacts/answer/1069522 and https://support.google.com/contacts/answer/7078226"
+      "evidence": "https://support.google.com/contacts/answer/1069522, https://support.google.com/contacts/answer/7078226 and https://support.google.com/contacts/answer/30970 (read December 30, 2026)"
     },
     {
       "id": "dexx",
@@ -82,19 +82,19 @@
     },
     {
       "id": "own",
-      "claim": "Adds people from email and calendar, updates job changes, suggests merges; no mobile app",
+      "claim": "Adds people from email and calendar, updates job changes, merges duplicates",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/clean-data/"
+      "evidence": "https://tryomniscient.com/product/clean-data/ and docs/blog-owner-facts.md"
     },
     {
       "id": "three",
-      "claim": "3 x $15 = $45; 3 x $18 = $54; 3 x $20 = $60; 3 x $24 = $72; 3 x $29.90 = $89.70; 3 x $39 = $117 (Dex Team and Omniscient Email)",
+      "claim": "3 x $15 = $45; 3 x $18 = $54; 3 x $20 = $60; 3 x $24 = $72; 3 x $29.90 = $89.70, about double $45; 3 x $39 = $117 (Dex Team and Omniscient Email)",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "Dave, 1,800 contacts to 600, 1,200 removed, 2,000 people, 22 fields",
+      "claim": "Sam Conference, Marta and April, 1,800 contacts down to 600, 1,200 removed, 2,000 people, 22 fields",
       "status": "example",
       "evidence": "the example list"
     },
@@ -109,6 +109,60 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-google-contacts",
+      "claim": "Contacts saved to a Google account sync to Android devices; Merge & fix; labels; email a group from Gmail; Other contacts; edit history. Someone given access to a work Gmail can manage its contact labels; no shared team list or conversation history is mentioned",
+      "status": "supported",
+      "evidence": "https://support.google.com/contacts/answer/1069522, https://support.google.com/contacts/answer/30970 and https://support.google.com/contacts/answer/7078226 (read December 30, 2026)"
+    },
+    {
+      "id": "dex-jobs",
+      "claim": "New job titles sync from LinkedIn",
+      "status": "supported",
+      "evidence": "https://getdex.com/ (read December 30, 2026)"
+    },
+    {
+      "id": "gdpr",
+      "claim": "Under Article 15 of the GDPR, people can ask what personal data is held about them",
+      "status": "supported",
+      "evidence": "https://gdpr-info.eu/art-15-gdpr/ (read December 30, 2026)"
+    },
+    {
+      "id": "features-dex",
+      "claim": "Feature list: Contact sync: builds your list from LinkedIn, Gmail, your calendar, and WhatsApp; Keep-in-touch reminders: so you don't lose touch with people; Birthday alerts: an easy reason to say hi; LinkedIn sync: up to 2,500 connections on Premium and 9,000 on Professional; AI research: look someone up before a meeting, with 10 credits a month on Premium; Mail merge: on Professional; Outlook: listed on Professional; Shared network: see who on your team knows whom, on Team; Apps everywhere: mobile, web, desktop, and a browser extension",
+      "status": "supported",
+      "evidence": "https://getdex.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-less-annoying-crm",
+      "claim": "Feature list: Contact history: notes, follow-ups, meetings, and emails on one page; Team sharing: share your notes and choose who sees what; Daily email: a list every morning of who you need to get back to; Email sync: connect your Google or Outlook inbox and emails get logged for you; Calendar sync: works with Google and Outlook, and saves meetings to the right contact; Tasks and reminders: each follow-up is linked to a contact; Pipelines: track each lead from start to close; File storage: 25GB for each user; Integrations: Mailchimp and Zapier; Mobile app: for iPhone and Android; Free phone and email support: for everyone, even during the trial",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-capsule",
+      "claim": "Feature list: Contacts: 250 on Free, 30,000 on Starter, and 60,000 on Growth; Shared mailbox: your whole team can answer from an address like sales@, from Starter; Accounting: connects to Xero and QuickBooks; Email sync: logs your Gmail and Outlook emails, from Growth; AI enrichment and summaries: fills in details and sums up recent activity, from Growth; Sales pipelines: one on Free and five on Growth; Email templates: from Starter; Project boards: manage the work after you win it, with five on Growth; Workflow automations: from Growth",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Email, calendar, and WhatsApp sync: on every plan; Unlimited contacts: on every plan; Pipeline views: a board of your contacts, on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; Email sequences: automated follow-ups, from Premium; Deals and custom objects: from Premium; Dashboards: from Premium; API, Zapier, and Make: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Email tracking: get a notification when someone opens your email; Email templates: save your best emails and share them with your team; App marketplace: connects to over 2,000 apps; Mobile app: for iPhone and Android; Deal pipelines: see your whole sales cycle on a board and assign tasks; Forms and live chat: leads from your website go straight into the CRM; Meeting links: let people book a time on your calendar; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nimble",
+      "claim": "Feature list: Prospector: an extension that brings Nimble into Gmail, Outlook, social sites, and the web; Google Workspace and Microsoft 365 sync: your emails, calendars, and contacts in one place; Stay-in-touch reminders: weekly, monthly, or whatever you choose; Tags and saved segments: group your contacts and find them again fast; 25,000 contacts: plus deals, tasks, and pipelines; AI Sequences: automated follow-ups that still sound personal; Workflows: run any repeating process as a board or a list; Group messages: up to 1,000 personalized emails per user a month, with open and click tracking; MCP: use Nimble from Claude and ChatGPT; Real people for support: by chat and email, plus daily live Q&A sessions",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }
