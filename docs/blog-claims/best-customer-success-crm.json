@@ -75,18 +75,6 @@
       "evidence": "https://www.clarify.ai/integrations/slack"
     },
     {
-      "id": "math",
-      "claim": "monday CRM: 3 seats x $12 = $36; 180 customers / 12 = 15 renewals a month",
-      "status": "math",
-      "evidence": "https://monday.com/crm/pricing"
-    },
-    {
-      "id": "example",
-      "claim": "The fleet tracking team with 180 customers, the 90, 75, 60, 45 and 30 day steps, the 30 day check, 60 fields and 60 days are illustrations or suggested practice; 11 weights is a joke",
-      "status": "example",
-      "evidence": "In the text"
-    },
-    {
       "id": "count",
       "claim": "The list covers 9 tools",
       "status": "supported",
@@ -103,6 +91,78 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "HubSpot service tools: contact management, ticketing and team email free; live chat and simple ticket automation on Starter; help desk workspace, customer success workspace with health scores, customer agent and knowledge base on Professional; skill-based routing and customer journey analytics on Enterprise; NPS and CSAT surveys",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/service (read December 30, 2026)"
+    },
+    {
+      "id": "dayai-memory",
+      "claim": "Day AI builds customer memory from the team's email, calendar, meetings and Slack",
+      "status": "supported",
+      "evidence": "https://day.ai/ (read December 30, 2026)"
+    },
+    {
+      "id": "copper-projects",
+      "claim": "Copper lists project management from Basic",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "math",
+      "claim": "monday CRM for 3 seats; 15 renewals a month; three HubSpot Professional seats; 33 Clarify summaries",
+      "status": "math",
+      "evidence": "3 x $12 = $36; 180 customers / 12 = 15; 3 x $100 = $300; 1,000 credits / 30 = about 33"
+    },
+    {
+      "id": "example",
+      "claim": "The three people with 180 customers, the fleet tracking message, the 90, 75, 60, 45 and 30 day steps, the 30 day check, 60 fields, three open tickets, the score of 74 and 11 inputs are illustrations or suggested practice",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Automatic records: contacts and companies get created from your email and calendar; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Workflows: automations that run on monthly credits, on every plan; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; Automatic enrichment: company and contact details filled in, on every plan; MCP: connect Claude or ChatGPT to your workspace, on every plan; Sequences: automated outreach, from Pro; Call intelligence: recording and notes for your calls, from Pro; Custom objects: from Pro; SSO and audit logs: an add-on for Pro, and included with Ultra",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Sales, service, marketing, and commerce: all in one app on Starter; Automatic sync: emails, events, and contacts, on Starter; Flow Builder: for automations, with 5 flows on Pro Suite; Gmail and Outlook integration: on every plan; Slack: included with Starter at no extra cost; Mobile app: from Starter; API access: a paid extra on Pro Suite; Deal scoring and call insights: from Core, at $195 a user; Agentforce: AI agents for sales, sold as an add-on for the bigger plans",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-monday-crm",
+      "claim": "Feature list: Free viewers: as many read-only users as you want, on every plan; Unlimited pipelines: change them yourself, on every plan; Automations: 250 a month on Standard and 25,000 on Pro; Contacts and deals: 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro; Two-way email: with Gmail and Outlook, from Standard; Email sequences and mass emails: from Pro; AI credits: 6,000 one-time credits to try the AI features; 24/7 support: on every plan",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-clarify",
+      "claim": "Feature list: Unlimited seats: invite everyone, on every plan; Call recorder: on every plan, and recording doesn't use credits; Meeting summaries: 30 credits each; Automatic capture: from Gmail or Outlook, your calendar, Google Meet, and Zoom; Deal and meeting intelligence: keeps your deals up to date from what was said; AI sales agent: on every plan, including Free; Enrichment: fills in contact details without using credits; Custom objects: up to 2 on Starter; Workflow automation: from Growth",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-day-ai",
+      "claim": "Feature list: Free teammates: their meetings and emails still get captured, once you have a Professional agent; Flat price per agent: no seat fees and no usage fees; Automated skill slots: 2 on Turbo, 5 on Professional, and 10 on Executive and Super; Pipeline management: the agent looks after your deals, from Professional; Campaign sequences: drafts and sends them, from Professional; Campaigns from your own lists: from Executive; Contact identification: finds the right people at a target account, from Executive; Prospecting: finds brand-new companies, on Super",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-capsule",
+      "claim": "Feature list: Project boards: manage the work after you win it, with five on Growth; Shared mailbox: your whole team can answer from an address like sales@, from Starter; Contacts: 250 on Free, 30,000 on Starter, and 60,000 on Growth; Sales pipelines: one on Free and five on Growth; Email templates: from Starter; Accounting: connects to Xero and QuickBooks; Email sync: logs your Gmail and Outlook emails, from Growth; Workflow automations: from Growth; Reports and dashboards: forecast, conversions, and lost deals, from Growth; AI enrichment and summaries: fills in details and sums up recent activity, from Growth; AI connectors: use Capsule from ChatGPT or Claude, from Growth",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-copper",
+      "claim": "Feature list: Gmail and Calendar extension: see and update your CRM without leaving Google, on every plan; Google Contacts and Drive sync: people and files stay connected, on every plan; Task automation: creates your to-dos for you, on every plan; Email templates: on every plan; Mobile apps: on every plan; Pipelines: basic ones on every plan, with won and lost tracking from Professional; Workflow automation: from Professional; Bulk email and open tracking: from Professional; Reports: activity and pipeline reports from Professional, and custom ones on Business; Integrations: Slack, QuickBooks, Mailchimp, and DocuSign, from Professional; Email series: automated follow-ups, on Business",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

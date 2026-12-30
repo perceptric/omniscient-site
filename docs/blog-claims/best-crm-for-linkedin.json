@@ -141,12 +141,6 @@
       "evidence": "https://getdex.com/pricing"
     },
     {
-      "id": "example",
-      "claim": "The two partners with 40 conversations a month, 2,000 connections, 20 minutes, and the message with 14 old accounts are illustrations",
-      "status": "example",
-      "evidence": "In the text"
-    },
-    {
       "id": "count",
       "claim": "The list covers 11 tools",
       "status": "supported",
@@ -175,6 +169,84 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-extension-install",
+      "claim": "The Chrome extension isn't in the Chrome Web Store yet; you download it in Settings and add it by hand. LinkedIn is $25 a month per account on Email. LinkedIn steps can be sent by hand or automatically",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md (read December 30, 2026)"
+    },
+    {
+      "id": "example",
+      "claim": "You and a friend with a small cybersecurity firm and 40 conversations a month, 2,000 connections with nine people spoken to, 30 podcast guests, 50 people to save, 50 calls a day, the 20 minute routine, the head of IT and the message with 14 old accounts are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Email, calendar, and WhatsApp sync: on every plan; Unlimited contacts: on every plan; Pipeline views: a board of your contacts, on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; Email sequences: automated follow-ups, from Premium; Deals and custom objects: from Premium; Dashboards: from Premium; API, Zapier, and Make: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-clarify",
+      "claim": "Feature list: LinkedIn integration: from Starter; Unlimited seats: invite everyone, on every plan; Automatic capture: from Gmail or Outlook, your calendar, Google Meet, and Zoom; Call recorder: on every plan, and recording doesn't use credits; Meeting summaries: 30 credits each; Deal and meeting intelligence: keeps your deals up to date from what was said; AI sales agent: on every plan, including Free; Enrichment: fills in contact details without using credits; Email campaigns: one at a time on Free; Custom objects: up to 2 on Starter; Workflow automation: from Growth",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-salesflare",
+      "claim": "Feature list: Sidebar: works inside Gmail, Outlook, and LinkedIn, on every plan; Automatic contact details: pulled from emails, signatures, and social profiles, on every plan; Relationship view: see who on your team knows whom; Email campaigns: personalized emails to a list, on every plan; No hidden limits: on contacts, custom fields, or pipelines; Mobile apps: for iPhone and Android; Multi-step email workflows: automatic follow-ups, from Pro; User permissions: choose who can see, edit, or delete things, from Pro; Custom dashboards and reports: from Pro; Lead credits: 5 on Growth and 100 on Pro, for finding new people",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-copper",
+      "claim": "Feature list: LinkedIn: add someone as a contact in one click, on every plan; Gmail and Calendar extension: see and update your CRM without leaving Google, on every plan; Google Contacts and Drive sync: people and files stay connected, on every plan; Task automation: creates your to-dos for you, on every plan; Email templates: on every plan; Mobile apps: on every plan; Pipelines: basic ones on every plan, with won and lost tracking from Professional; Workflow automation: from Professional; Bulk email and open tracking: from Professional; Reports: activity and pipeline reports from Professional, and custom ones on Business; Integrations: Slack, QuickBooks, Mailchimp, and DocuSign, from Professional; Email series: automated follow-ups, on Business",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-dex",
+      "claim": "Feature list: LinkedIn sync: up to 2,500 connections on Premium and 9,000 on Professional; Keep-in-touch reminders: so you don't lose touch with people; Contact sync: builds your list from LinkedIn, Gmail, your calendar, and WhatsApp; Birthday alerts: an easy reason to say hi; AI research: look someone up before a meeting, with 10 credits a month on Premium; Mail merge: on Professional; Outlook: listed on Professional; API and Zapier: on Professional; Shared network: see who on your team knows whom, on Team; Apps everywhere: mobile, web, desktop, and a browser extension",
+      "status": "supported",
+      "evidence": "https://getdex.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Email tracking: get a notification when someone opens your email; Email templates: save your best emails and share them with your team; Forms and live chat: leads from your website go straight into the CRM; Meeting links: let people book a time on your calendar; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-close",
+      "claim": "Feature list: Built-in calling: on every plan, with calls billed on top; Texting: send texts from the CRM, also billed on top; Zoom recordings: pulls in cloud recordings if you have a paid Zoom plan; Workflows: automated emails, texts, and next steps, from Growth; Power Dialer: calls through a list for you, from Growth; Predictive Dialer: on Scale; Call Assistant: transcripts and summaries, for $50 a month plus $0.02 a minute; Chloe and AI Agents: on every plan; MCP: use Close from ChatGPT or Claude, on every plan; Unlimited users and leads: from Essentials; Free data move: from HubSpot, Salesforce, Pipedrive, and others",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Feature list: Web chat, forms, and landing pages: to catch leads from your website, on every plan; Email sync: on every plan; Unlimited contacts and storage: on every plan; Calendar sync: one-way or two-way, with Google and Office 365; AI chatbot: on every plan; Activity reports and sales quotas: from Growth; Lead assignment rules: send new leads to the right rep, from Growth; Sales automation: from Pro; Meeting scheduler: from Pro; Email marketing: an add-on, at $25 a month for 1,000 contacts; Free help: live support, onboarding, and moving your data over",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nimble",
+      "claim": "Feature list: Prospector: an extension that brings Nimble into Gmail, Outlook, social sites, and the web; Stay-in-touch reminders: weekly, monthly, or whatever you choose; Google Workspace and Microsoft 365 sync: your emails, calendars, and contacts in one place; 25,000 contacts: plus deals, tasks, and pipelines; AI Sequences: automated follow-ups that still sound personal; Workflows: run any repeating process as a board or a list; Group messages: up to 1,000 personalized emails per user a month, with open and click tracking; Tags and saved segments: group your contacts and find them again fast; MCP: use Nimble from Claude and ChatGPT; Real people for support: by chat and email, plus daily live Q&A sessions",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-capsule",
+      "claim": "Feature list: Contacts: 250 on Free, 30,000 on Starter, and 60,000 on Growth; Sales pipelines: one on Free and five on Growth; Email templates: from Starter; Shared mailbox: your whole team can answer from an address like sales@, from Starter; Accounting: connects to Xero and QuickBooks; Project boards: manage the work after you win it, with five on Growth; Email sync: logs your Gmail and Outlook emails, from Growth; Workflow automations: from Growth; Reports and dashboards: forecast, conversions, and lost deals, from Growth; AI enrichment and summaries: fills in details and sums up recent activity, from Growth; AI connectors: use Capsule from ChatGPT or Claude, from Growth",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "l-dex-titles",
+      "claim": "Dex connects to LinkedIn and other sources, and new job titles sync automatically",
+      "status": "supported",
+      "evidence": "https://getdex.com/ (read December 30, 2026)"
     }
   ]
 }

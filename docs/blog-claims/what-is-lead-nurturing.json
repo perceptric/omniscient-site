@@ -38,6 +38,12 @@
       "claim": "Ask what a buyer said and get the quote and date",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/ask-ai/"
+    },
+    {
+      "id": "example-2",
+      "claim": "The 60 days' notice, 20% off, five messages, six useful things, nine groups, 5 tips and the fourth floor are illustrations",
+      "status": "example",
+      "evidence": "In the text"
     }
   ]
 }

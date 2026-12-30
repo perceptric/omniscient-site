@@ -121,6 +121,84 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-hubspot-service",
+      "claim": "HubSpot service tools: Free has contact management, ticketing and team email; Starter from $20 a seat adds live chat, simple ticket automation and multiple ticket pipelines; Professional $100 adds help desk workspace, customer success workspace, customer agent over email and live chat, and knowledge base; Enterprise $150 adds skill-based routing; the Starter discount is for new customers",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/service (read December 30, 2026)"
+    },
+    {
+      "id": "features-freshdesk",
+      "claim": "Growth $19, Pro $55 and Enterprise $89 an agent a month billed yearly. Growth: 500 AI agent sessions once per account then $49 per 100, ticketing and shared inbox, customer portal and knowledge base, reports, threads and tasks, roles. Pro: multilingual help desk, custom reports, intelligent routing, multiple SLA policies, external collaborators, Freddy AI Copilot $29 an agent. Enterprise: audit logs, sandbox",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/freshdesk/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "features-zoho-desk",
+      "claim": "Free for 3 users with email ticketing; Express: email, Instagram, Facebook and X, web forms, AI agents, workflows, multi-level escalations; Standard: live chat widget, WhatsApp, knowledge base, happiness ratings; Professional: telephony, round-robin; Enterprise: audit log, custom modules; 15-day trial with no card; the page showed rupee prices",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/desk/pricing.html (read December 30, 2026)"
+    },
+    {
+      "id": "features-monday-service",
+      "claim": "Unlimited tickets; intake by email and forms; Gmail and Outlook; AI triage on 1 board (Standard), 3 (Pro); portal for 10 users (Standard), 100 (Pro); auto-responses from Pro; dashboards from 1 or 20 boards; unlimited free viewers; iOS and Android; 3 seats are $93 a month on Standard and $135 on Pro, billed yearly; 5 seats is offered as a team size",
+      "status": "supported",
+      "evidence": "https://monday.com/service/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "math-monday-service",
+      "claim": "$93 / 3 = $31 and $135 / 3 = $45 a seat; 5 x 31 = $155",
+      "status": "math",
+      "evidence": "https://monday.com/service/pricing"
+    },
+    {
+      "id": "features-brevo",
+      "claim": "Live chat, chatbot, universal inbox for email, WhatsApp, live chat and social, phone with recordings, meetings, AI chat summaries and reply help; Starter is described as best for single users; multi-user access with 10 seats is listed on Professional at $499; 300 emails a day and a sales pipeline on Free; automation on Standard at $18",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/products/conversations/ and https://www.brevo.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "salesforce-service",
+      "claim": "Starter Suite has email-to-case and case management; enhanced, real-time chat is added on Pro Suite",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/service/pricing/ and https://www.salesforce.com/small-business/starter/ (read December 30, 2026)"
+    },
+    {
+      "id": "nutshell-support",
+      "claim": "Phone support starts on Enterprise",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md, https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "math-requests",
+      "claim": "34 + 21 + 17 + 11 = 83 of 100",
+      "status": "math",
+      "evidence": "The graphic in the text"
+    },
+    {
+      "id": "example-2",
+      "claim": "The architect ordering 40 desks, two bolts of eight, 100 customers and four return steps are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "features-salesforce",
+      "claim": "Feature list: Sales, service, marketing, and commerce: all in one app on Starter; Automatic sync: emails, events, and contacts, on Starter; Gmail and Outlook integration: on every plan; Slack: included with Starter at no extra cost; Mobile app: from Starter; Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; API access: a paid extra on Pro Suite; Deal scoring and call insights: from Core, at $195 a user; Agentforce: AI agents for sales, sold as an add-on for the bigger plans",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Feature list: Web chat, forms, and landing pages: to catch leads from your website, on every plan; AI chatbot: on every plan; Unlimited contacts and storage: on every plan; Email sync: on every plan; Calendar sync: one-way or two-way, with Google and Office 365; Activity reports and sales quotas: from Growth; Lead assignment rules: send new leads to the right rep, from Growth; Sales automation: from Pro; Meeting scheduler: from Pro; Email marketing: an add-on, at $25 a month for 1,000 contacts; Free help: live support, onboarding, and moving your data over",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-capsule",
+      "claim": "Feature list: Shared mailbox: your whole team can answer from an address like sales@, from Starter; Project boards: manage the work after you win it, with five on Growth; Contacts: 250 on Free, 30,000 on Starter, and 60,000 on Growth; Email templates: from Starter; Sales pipelines: one on Free and five on Growth; Accounting: connects to Xero and QuickBooks; Email sync: logs your Gmail and Outlook emails, from Growth; Workflow automations: from Growth; Reports and dashboards: forecast, conversions, and lost deals, from Growth; AI enrichment and summaries: fills in details and sums up recent activity, from Growth; AI connectors: use Capsule from ChatGPT or Claude, from Growth",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

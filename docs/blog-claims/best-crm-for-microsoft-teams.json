@@ -151,6 +151,96 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "twelve-people",
+      "claim": "Twelve people a month: Nutshell Foundation 12 x 13 = $156; HubSpot Starter 12 x 20 = $240; Dynamics Enterprise 12 x 105 = $1,260; Attio Pro 100 + 11 x 79 = $969; three on Omniscient Pro 3 x 139 = $417",
+      "status": "math",
+      "evidence": "Plan prices from each vendor's pricing page, as logged above"
+    },
+    {
+      "id": "hs-install",
+      "claim": "The user-level install needs no Microsoft admin and covers notifications, tasks, tickets and meeting links; the admin-level install needs a Global Admin and syncs recordings and transcripts",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/integrations/connect-hubspot-and-microsoft-teams (read December 30, 2026)"
+    },
+    {
+      "id": "at-links",
+      "claim": "Attio's recorder needs the original meeting link; some security tools rewrite links in invites and those won't work",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/productivity-collaborating/call-intelligence/troubleshoot-call-recording-in-attio (read December 30, 2026)"
+    },
+    {
+      "id": "nova-desktop",
+      "claim": "Pipedrive Nova joins Teams meetings as a visible participant, or a desktop app transcribes without a bot joining",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/nova (read December 30, 2026)"
+    },
+    {
+      "id": "clarify-teams",
+      "claim": "Clarify's integrations page names Zoom, Google Meet and Outlook email and calendar, and doesn't mention recording Teams calls",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/integrations and https://www.clarify.ai/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "examples",
+      "claim": "The 14th, deals over $20,000, 300 pallets, three people for two weeks and Priya are illustrations",
+      "status": "example",
+      "evidence": "In the text, worded as 'let's say' and 'you could'"
+    },
+    {
+      "id": "features-dynamics-365",
+      "claim": "Feature list: Copilot in Teams: the same help where your team already chats; Copilot in Outlook: create and edit records, sum up threads, and draft replies from your inbox; Copilot chat: ask for customer updates, meeting prep, and news about your accounts; Conversation intelligence: insights from your sales calls, limited on Enterprise; Accounts and contacts: with everything from the first lead to the order; Marketing lists and campaigns: reach a whole group of people at once; Sales accelerator: tells reps what to do next, with 1,500 records a month on Enterprise; Lead and deal scoring: 1,500 records a month on Enterprise, and no limit on Premium; Who knows whom: shows which coworker can introduce you, from Enterprise; Custom apps: built with Power Apps, if you have someone technical",
+      "status": "supported",
+      "evidence": "https://learn.microsoft.com/en-us/dynamics365/sales/overview (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Deal pipelines: see your whole sales cycle on a board and assign tasks; Contact management: every contact with their full history of emails, calls, and notes; Meeting links: let people book a time on your calendar; App marketplace: connects to over 2,000 apps; Email tracking: get a notification when someone opens your email; Email templates: save your best emails and share them with your team; Forms and live chat: leads from your website go straight into the CRM; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Call intelligence: recording and notes for your calls, from Pro; Automatic records: contacts and companies get created from your email and calendar; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Custom objects: from Pro; Automatic enrichment: company and contact details filled in, on every plan; Workflows: automations that run on monthly credits, on every plan; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; MCP: connect Claude or ChatGPT to your workspace, on every plan; Sequences: automated outreach, from Pro; SSO and audit logs: an add-on for Pro, and included with Ultra",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Feature list: Calendar sync: one-way or two-way, with Google and Office 365; Email sync: on every plan; Unlimited contacts and storage: on every plan; Free help: live support, onboarding, and moving your data over; Web chat, forms, and landing pages: to catch leads from your website, on every plan; AI chatbot: on every plan; Activity reports and sales quotas: from Growth; Lead assignment rules: send new leads to the right rep, from Growth; Sales automation: from Pro; Meeting scheduler: from Pro; Email marketing: an add-on, at $25 a month for 1,000 contacts",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Automations: 50 per company on Growth and 150 on Premium; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; Visual pipelines: drag and drop your deals, on every plan; Outlook and Exchange sync: email sync starts on Growth, with one account a user; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Unlimited contacts: no cap on any plan; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; AI email writing: from Premium; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-capsule",
+      "claim": "Feature list: Sales pipelines: one on Free and five on Growth; Project boards: manage the work after you win it, with five on Growth; Contacts: 250 on Free, 30,000 on Starter, and 60,000 on Growth; Email sync: logs your Gmail and Outlook emails, from Growth; Email templates: from Starter; Shared mailbox: your whole team can answer from an address like sales@, from Starter; Accounting: connects to Xero and QuickBooks; Workflow automations: from Growth; Reports and dashboards: forecast, conversions, and lost deals, from Growth; AI enrichment and summaries: fills in details and sums up recent activity, from Growth; AI connectors: use Capsule from ChatGPT or Claude, from Growth",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-day-ai",
+      "claim": "Feature list: Free teammates: their meetings and emails still get captured, once you have a Professional agent; Pipeline management: the agent looks after your deals, from Professional; Automated skill slots: 2 on Turbo, 5 on Professional, and 10 on Executive and Super; Flat price per agent: no seat fees and no usage fees; Campaign sequences: drafts and sends them, from Professional; Campaigns from your own lists: from Executive; Contact identification: finds the right people at a target account, from Executive; Prospecting: finds brand-new companies, on Super",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-clarify",
+      "claim": "Feature list: Unlimited seats: invite everyone, on every plan; Automatic capture: from Gmail or Outlook, your calendar, Google Meet, and Zoom; Deal and meeting intelligence: keeps your deals up to date from what was said; Call recorder: on every plan, and recording doesn't use credits; Meeting summaries: 30 credits each; AI sales agent: on every plan, including Free; Enrichment: fills in contact details without using credits; Email campaigns: one at a time on Free; LinkedIn integration: from Starter; Custom objects: up to 2 on Starter; Workflow automation: from Growth",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "dyn-included",
+      "claim": "Sales Enterprise and Premium include limited capabilities such as conversation intelligence in Teams",
+      "status": "supported",
+      "evidence": "https://learn.microsoft.com/en-us/dynamics365/sales/overview (read December 30, 2026)"
     }
   ]
 }

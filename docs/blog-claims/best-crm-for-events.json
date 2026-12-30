@@ -58,13 +58,13 @@
     },
     {
       "id": "math",
-      "claim": "monday CRM: 5 seats x $12 = $60, 3 seats = $36; 365 - 1 = 364 days",
+      "claim": "monday CRM: 5 seats x $12 = $60, Standard 5 x $17 = $85, 3 seats = $36, six people pay for a pack of ten; for five people: Omniscient Email 5 x 39 = $195 and Pro 5 x 139 = $695, folk Premium 5 x 48 = $240, Copper Professional 5 x 59 = $295, Nutshell Growth 5 x 25 = $125",
       "status": "math",
-      "evidence": "https://monday.com/crm/pricing"
+      "evidence": "https://monday.com/crm/pricing and the prices in this log"
     },
     {
       "id": "example",
-      "claim": "The event team of five, 26 cards, 30 events, 90 tasks, 1,900 visitors, 11 p.m., 10 minutes and the 48 hours are illustrations",
+      "claim": "Let's say the event team has five people, two festivals and 30 events; 26 cards, 90 tasks, 1,900 visitors, 2,000 guests, a barn for 120 people, 11 p.m., 20 emails, a nine-day-old quote, six tabs, eight months of work, 10 minutes and the follow-up plan are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -85,6 +85,96 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "zoho-backstage",
+      "claim": "Zoho Backstage is event software with agenda, sponsorships, ticketing, badges, check-in and a mobile app, and it can push leads to a CRM; Zoho Survey is a survey app",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/backstage/ and https://www.zoho.com/survey/ (read December 30, 2026)"
+    },
+    {
+      "id": "copper-projects",
+      "claim": "Copper can start a project directly from a closed opportunity",
+      "status": "supported",
+      "evidence": "https://www.copper.com/ (read December 30, 2026)"
+    },
+    {
+      "id": "hubspot-pages",
+      "claim": "HubSpot has a landing page builder with a free version",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/marketing/landing-pages (read December 30, 2026)"
+    },
+    {
+      "id": "capsule-invoices",
+      "claim": "Capsule shows invoices and payments from QuickBooks and Xero next to a contact",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/integrations/quickbooks/ and https://capsulecrm.com/integrations/xero/ (read December 30, 2026)"
+    },
+    {
+      "id": "facts-more",
+      "claim": "monday seats are sold in packs of 3, 5, 10 and more; folk Standard syncs one account a member and WhatsApp counts as one; Pipedrive's LeadBooster (forms and chat) is from Premium; Nutshell lead assignment from Growth and scheduler from Pro",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md, with each vendor's page listed there"
+    },
+    {
+      "id": "omniscient-bulk",
+      "claim": "Omniscient doesn't send newsletters or other bulk marketing emails; follow-up drafts are on Pro",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (docs/omniscient-description.md, read December 29, 2026)"
+    },
+    {
+      "id": "features-monday-crm",
+      "claim": "Feature list: Unlimited pipelines: change them yourself, on every plan; Free viewers: as many read-only users as you want, on every plan; Contacts and deals: 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro; Two-way email: with Gmail and Outlook, from Standard; Automations: 250 a month on Standard and 25,000 on Pro; Email sequences and mass emails: from Pro; AI credits: 6,000 one-time credits to try the AI features; 24/7 support: on every plan",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Forms and live chat: leads from your website go straight into the CRM; Meeting links: let people book a time on your calendar; Email templates: save your best emails and share them with your team; Email tracking: get a notification when someone opens your email; Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: Email, calendar, and WhatsApp sync: on every plan; folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Unlimited contacts: on every plan; Pipeline views: a board of your contacts, on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; Email sequences: automated follow-ups, from Premium; Deals and custom objects: from Premium; Dashboards: from Premium; API, Zapier, and Make: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-capsule",
+      "claim": "Feature list: Sales pipelines: one on Free and five on Growth; Project boards: manage the work after you win it, with five on Growth; Accounting: connects to Xero and QuickBooks; Shared mailbox: your whole team can answer from an address like sales@, from Starter; Email templates: from Starter; Contacts: 250 on Free, 30,000 on Starter, and 60,000 on Growth; Email sync: logs your Gmail and Outlook emails, from Growth; Workflow automations: from Growth; Reports and dashboards: forecast, conversions, and lost deals, from Growth; AI enrichment and summaries: fills in details and sums up recent activity, from Growth; AI connectors: use Capsule from ChatGPT or Claude, from Growth",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-copper",
+      "claim": "Feature list: Gmail and Calendar extension: see and update your CRM without leaving Google, on every plan; Google Contacts and Drive sync: people and files stay connected, on every plan; Pipelines: basic ones on every plan, with won and lost tracking from Professional; Task automation: creates your to-dos for you, on every plan; Email templates: on every plan; LinkedIn: add someone as a contact in one click, on every plan; Mobile apps: on every plan; Workflow automation: from Professional; Bulk email and open tracking: from Professional; Reports: activity and pipeline reports from Professional, and custom ones on Business; Integrations: Slack, QuickBooks, Mailchimp, and DocuSign, from Professional; Email series: automated follow-ups, on Business",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Email sync: from Growth, with one account a user; Automations: 50 per company on Growth and 150 on Premium; Unlimited contacts: no cap on any plan; Calendar sync: one-way or two-way, with Google, Outlook, Office, and Exchange; Email sequences: 5 per company on Growth and 25 on Premium; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; AI email writing: from Premium; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Feature list: Web chat, forms, and landing pages: to catch leads from your website, on every plan; AI chatbot: on every plan; Lead assignment rules: send new leads to the right rep, from Growth; Email sync: on every plan; Free help: live support, onboarding, and moving your data over; Unlimited contacts and storage: on every plan; Calendar sync: one-way or two-way, with Google and Office 365; Activity reports and sales quotas: from Growth; Sales automation: from Pro; Meeting scheduler: from Pro; Email marketing: an add-on, at $25 a month for 1,000 contacts",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-zoho-crm",
+      "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Web forms: on every plan; Workflow automation: on every plan, including Free; Mass email: 250 a day for the whole company on Standard and 500 on Professional; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; Built-in calling: from Standard; Blueprint: guides every deal through the same steps, from Professional; AI agents, call transcripts, and writing help: from Professional; Territory management: from Enterprise",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "folk-messages",
+      "claim": "folk sends personalised emails to one contact or a whole group, with templates and variables",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (read December 30, 2026)"
     }
   ]
 }

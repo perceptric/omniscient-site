@@ -5,137 +5,202 @@ target_keyword: "lead nurturing"
 meta_description: "Lead nurturing is staying useful to people who aren't ready to buy yet, so they think of you first later. See examples, a six-month plan and what to send when."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "What lead nurturing is, what to send and how often, and a six-month plan for the people who said 'not yet'."
+updated: 2026-12-30
+summary: "What lead nurturing is, what to send, how often to send it, and a six-month example you can copy."
 ---
 
 # What Is Lead Nurturing? Definition and Examples
 
-"This looks great. We're locked in with our current supplier until September, though."
+Somewhere on your computer, there's probably a list called "follow up later".
 
-It's February. What do you do with that?
+It has some great people on it. They liked you, they liked your price, and they had a perfectly good reason to wait. And you haven't opened that list since the day you made it.
 
-Most people write "follow up in Sept" somewhere and mean it. September comes, the note is long gone, and the buyer signs with whoever happened to call that week. It could have been you. You were first, and she liked you.
+Don't feel bad, almost everyone has one. Following up with someone who's ready is easy. Following up with someone who said "maybe in September" is hard, because what do you even say in April?
 
-Lead nurturing is everything you do between that February call and September.
+That's what lead nurturing is for. In this post, I'll go over what it means, who to do it with, what to send, and a full six-month example. Then you can go and open that list.
 
-**Lead nurturing means staying in touch with people who might buy later, by sending them things that are useful to them, until they're ready to talk.** It's mostly email, plus the odd call or invitation. Done well, it feels like hearing from somebody who knows their field and remembers yours.
+## What is lead nurturing?
 
-## Who should you nurture?
+**Lead nurturing means staying in touch with people who might buy from you later, by sending them useful things until they're ready to talk.** A lead is just someone who could become a customer.
 
-Not everyone. Nurturing is for people who fit but can't buy right now:
+It's mostly email, with a call or an invitation here and there.
+
+People often mix it up with lead generation, so here's the difference. Lead generation is how you meet new people. Lead nurturing is what you do with the ones you've already met.
+
+When it's done well, it doesn't feel like marketing at all. It feels like hearing from someone who knows their job and remembers yours.
+
+## Why is lead nurturing important?
+
+Because the timing is usually wrong the first time you talk.
+
+Let's say you run a company that cleans offices. You have a lovely call in February with Irene, who looks after three office floors. She says, "This looks great, but we're locked in with our current cleaners until September."
+
+She isn't saying no. She's telling you when to come back.
+
+Now, two things can happen. You write "Irene, Sept" on a note, lose the note, and she signs with whoever calls that week. Or she hears from you a few times over the summer, and when September gets close, you're the one she writes to.
+
+You were the first one she liked. It'd be a shame to lose her over a calendar.
+
+## Which leads should you nurture?
+
+Not all of them. Nurturing is for people who are a good fit but can't buy right now. Here's how I'd sort the things people say to you:
 
 ```graphic
 kind: rows
 # Nurture, sell or let go?
-"We need this by next month" | [+ Sell] | Call today. An email course would only slow them down
+"We need this by next month" | [+ Sell] | Call today. A series of emails would only slow them down
 "Our contract runs until September" | [~ Nurture] | They fit, and there's a date
 "Nice, but there's no budget this year" | [~ Nurture] | Budgets come back
 Read three of your articles, never wrote | [~ Nurture] | Interested, and not ready to talk
 "We're closing that department" | [- Let go] | Be kind about it and move on
 ```
 
-The mistake people make is putting the first group in the same bucket as the rest. If somebody is ready, nurturing gets in their way.
+The one to be careful with is the first row. If someone wants to buy today, don't put them in a six-email series about the benefits of clean carpets. Just call them.
 
-## What do you send?
+## What should you send to nurture a lead?
 
-Here's the test I'd use: would they be glad to get this if they never bought anything from you?
+Before you send anything, ask yourself one question. Would they be glad to get this, even if they never buy from you?
 
-Say you sell cleaning services to offices. Things that pass:
+It's a tough test, and it'll save you from most bad emails. Here's how it looks for the cleaning company:
 
-- A one-page guide to getting carpet stains out, by type of stain
-- "The new rules on chemical labels start in June. Here's what changes for you."
-- A checklist for the week before a landlord inspection
-- An invitation to a short breakfast talk with two other office managers
-
-And things that don't:
-
+```graphic
+kind: cols
+# What Irene would and wouldn't like to get
+col: She'd be glad to get
++ A one-page guide to carpet stains, by type of stain
++ A heads-up about new rules for chemical labels
++ A checklist for the week before a landlord visits
++ An invitation to breakfast with two other office managers
+col: She'd delete
 - "Checking in to see if anything has changed"
-- Your new logo
-- A discount that ends on Friday, sent to someone who told you September
+- A picture of your new logo
+- 20% off until Friday, when she told you September
+- Your company's news from last quarter
+```
 
-The best thing you can send is often the smallest: one article with one line about why you thought of them. "You said the kitchen on the third floor was the problem one. Page two is about exactly that."
+You also don't need to write something long. One link and one line about why you thought of them is often the best email you can send:
 
-## A lead nurturing example: February to September
+> Hi Irene, you said the kitchen on the third floor was the problem one. Page two of this is about exactly that.
 
-Back to the woman from the first call. Her name is Irene, she looks after three office floors, and her cleaning contract ends on September 30. She'll have to give notice before that, so you asked how much. Sixty days. That puts the real decision in July.
+That took a minute to write, and it proves that you were listening. A newsletter can't do that.
 
-That one question moves your whole plan forward by two months. Here it is:
+## Lead nurturing example: a six-month plan
 
-| When | What | Why |
+Okay, let's plan the whole thing for Irene.
+
+Her contract ends on September 30. But there's a detail that most people miss. On the February call, you ask her how much notice she has to give, and she says 60 days.
+
+So she has to decide by August 1. If you show up in September like you planned, you're two months late, and she's already locked in again.
+
+Here's what a plan could look like with that in mind:
+
+| When | What you send | Why |
 |---|---|---|
-| The day after the call | Short thank-you, with the stain guide | She mentioned the carpets |
-| March | Nothing | It's been two weeks. Leave her be |
-| April | Note on the new label rules | It affects her, whoever does the cleaning |
-| May | Breakfast invitation | Meet once, in person |
-| Mid-June | "Notice date is August 1, isn't it? Shall we walk the floors before then?" | This is the moment |
-| July | Site visit and price | Now you're selling |
+| The day after the call | A short thank-you with the stain guide | She mentioned the carpets |
+| March | Nothing | You only just spoke, so give her a break |
+| April | A note about the new label rules | It affects her, whoever does the cleaning |
+| May | The breakfast invitation | You get to meet in person |
+| Mid-June | "Your notice date is August 1, right? Should we walk through the floors before then?" | It's time to ask |
+| July | A site visit and a price | Now you're selling |
 
-Five touches in about five months. Nobody could call that pushy, and by July you know her building.
+That's five messages or meetings in about six months. Nobody would call that pushy.
 
-Did you notice June? A lot of nurturing plans send useful things forever and never ask. When the date comes, ask.
+Take another look at June. A lot of people get this far and never ask. They send helpful things forever and hope the other person brings it up. You've been useful for four months, so it's fine to ask a direct question.
 
-## How to set up lead nurturing
+## How to set up lead nurturing in 5 steps
 
-### 1. Find the date
+### Step 1: Find the real date
 
-When someone says "not now", ask "when would be a good time to look at it again?" and "what happens around then?" The second question gets you the contract date, the budget meeting, the new office. That's what your plan hangs on.
+When someone tells you "not now", ask two questions:
 
-If they don't know, pick three months.
+- When would be a good time to look at this again?
+- What happens around then?
 
-### 2. Sort people into two or three groups
+The second one is where the good stuff is. You'll hear about the contract, the budget meeting, or the move to a new office. Then work backward from it, like we did with the notice period.
 
-By what they care about, or by how far away they are. An office cleaner might have "contract ends this year", "contract ends later" and "we do it ourselves". More groups than that and you'll never write enough to fill them.
+If they really don't know, pick three months from now.
 
-### 3. Write a small set of useful things
+### Step 2: Put people in two or three groups
 
-Six is enough to begin with. You've probably answered these questions a hundred times on the phone, so write down the answers. Short is good.
+Group them by how far away they are, or by what they care about. The cleaning company could use "contract ends this year", "contract ends later", and "they clean it themselves".
 
-### 4. Set a pace
+I'd stop there. If you make nine groups, you have to write for nine groups, and you'll give up by the second week.
 
-Once a month suits most people. More often as their date gets closer, less often if it's far away. If you've got nothing to say this month, say nothing.
+### Step 3: Write six useful things
 
-### 5. Watch for a change
+You don't have to come up with these from nothing. Think about the questions people ask you on the phone every week, and write down what you tell them.
 
-People tell you when they're warming up. They reply after three quiet months. They open your price page. They bring a colleague to the breakfast. When that happens, stop the plan and pick up the phone.
+Half a page is fine. Six of those will last you a good six months.
 
-This is where it helps to have the emails and the history in one spot. In [Omniscient](/product/workflows/), you can set up a workflow that sends your team's own templates with waits in between and stops when someone replies. And when September does come around, you can ask what Irene said in February and get her own words.
+### Step 4: Decide how often to write
 
-## Automated or by hand?
+Once a month works for most people. Write a bit more as their date gets closer, and less if it's a year away.
 
-Both, split by how much a customer is worth and how well you know them.
+And if you don't have anything good to say this month, skip it. No one has ever complained about a missing email from a cleaning company.
 
-If you have 400 people who downloaded a checklist, a simple automated series is right. Nobody expects a personal letter for downloading a PDF.
+### Step 5: Watch for people who are warming up
 
-If you have 15 people like Irene, do it by hand, with a reminder. Fifteen people once a month is less than one email a day. You can write that in the time it takes your coffee to cool, and it'll mention the third-floor kitchen.
+They'll usually give you a hint. Someone replies after three silent months, or asks what it would cost for a fourth floor, or brings a coworker to the breakfast.
 
-## How do you know it's working?
+When that happens, stop the planned emails and call them. The worst thing you can do is send "5 tips for cleaner desks" to a person who asked for a quote this morning.
 
-Look back six months. Of the people who told you "not yet", how many have had a proper conversation with you since?
+## Should you automate lead nurturing?
 
-Say 40 people said "later" in the first half of the year. Without a plan, maybe 4 come back by themselves. With one, 12 do, and 3 of those become customers. At $9,000 a year each, that's $27,000 from a list you already had.
+Some of it. It depends on how many people you have and how well you know them.
 
-Open rates are nice to look at. Conversations are what you're after. And if a lot of people unsubscribe, read your last three emails and be honest about who they were for.
+If 400 people downloaded your checklist, set up an automatic series. They don't expect a personal letter, and you'd never finish writing them anyway.
 
-## Conclusion
+If you have 15 people like Irene, write to them yourself. That's 15 emails a month, so less than one a day. Set a reminder for each, and use the details they gave you.
 
-Lead nurturing is remembering people well. You find out when the timing will be right, you're useful a few times before then, and you ask when the day comes.
+For the automatic part, you want a tool that does two things. It should wait between emails, and it should stop when someone answers. In [Omniscient](/product/workflows/), the CRM we make, you can build that as a workflow. It sends your own templates, waits as long as you tell it to, and checks if they replied:
 
-Go through your last 20 lost deals and pick out everyone who said some version of "not now". For each one, work out the real date. With a bit of luck, one of them is this month.
+![An Omniscient workflow that starts when an opportunity moves to Proposal, waits three days, then tells the owner if the buyer replied or sends a reply in the same thread if they didn't](/assets/blog/product/workflow.webp "This one is for proposals, and the same idea works for people who said 'later'")
+
+On the Pro plan, you can also [ask what someone said](/product/ask-ai/) months ago and get the quote with the date. So before you write to Irene in June, you can check what she told you in February.
+
+A spreadsheet with a date column works too if your list is short. What matters is that you look at it.
+
+## Common lead nurturing mistakes
+
+These are all easy to make, and easy to fix:
+
+- **Only writing about yourself.** Awards, new hires, a new office. Your mom is interested. Irene isn't.
+- **Going from silence to a hard sell.** If the first thing they hear from you in seven months is a price, it feels a little rude.
+- **Sending everyone the same thing.** Someone who cleans their own office doesn't need tips on switching cleaning companies.
+- **Never asking.** When the date comes, say so and offer a next step.
+- **Not letting people leave.** Make it easy to unsubscribe, and take them off the list when they ask.
+
+## How do you know if lead nurturing is working?
+
+Open rates are nice to look at, but I'd count conversations.
+
+Go back six months and find everyone who told you "not yet". How many of them have you had a real conversation with since then?
+
+Let's say 40 people told you "later" in the first half of the year. Without a plan, maybe 4 of them come back on their own. With one, let's say 12 do, and 3 of those become customers. If each one pays you $9,000 a year, that's $27,000 from people you'd already met.
+
+And if a lot of people unsubscribe, read your last three emails again. Were they for the reader, or were they for you?
+
+## Final thoughts
+
+Lead nurturing sounds like a big marketing project, and for most small teams it really isn't. You find out when the timing will be right, you're helpful a few times before that, and you ask when the day comes.
+
+So open your "follow up later" list, or go through the last 20 deals you lost. Pick out everyone who said some version of "not now" and work out the real date for each of them.
+
+There's a decent chance that one of those dates is this month.
 
 ```faq
 Q: What is lead nurturing in simple words?
 A: Keeping in touch with people who might buy later by sending them useful things, so they think of you when they're ready. It's usually a mix of emails, invitations and the occasional call.
 Q: What is an example of lead nurturing?
-A: Someone tells a cleaning company their contract ends in September. The company sends a stain guide in February, a note about new rules in April and an invitation in May, and then offers a site visit in June, before the notice date.
+A: Someone tells a cleaning company that their contract ends in September. The company sends a stain guide in February, a note about new rules in April and an invitation in May. In June, it offers a site visit, before the notice date.
 Q: How often should you email leads you're nurturing?
-A: Once a month is a good start. Go faster when their decision date is near, and slower when it's far away. Skip a month if you have nothing useful to send.
+A: Once a month is a good start. Write more often when their decision date is near and less when it's far away. Skip a month if you have nothing useful to send.
 Q: What is the difference between lead generation and lead nurturing?
 A: Lead generation finds new people. Lead nurturing looks after the ones you've already met until they're ready to buy.
 Q: When should you stop nurturing a lead?
-A: When they ask you to, when they no longer fit, or when they're ready to buy, because then it's time to sell. If someone hasn't opened or answered anything for a year, a short goodbye email is fair.
+A: When they ask you to, when they're no longer a good fit, or when they're ready to buy, because then it's time to sell. If someone hasn't opened or answered anything for a year, a short goodbye email is fair.
 ```
 
 ```cta
-Keep the people who said "later" on a plan that stops when they reply.
+Stay in touch with the people who said "later", on a plan that stops when they reply.
 ```

@@ -32,6 +32,12 @@
       "claim": "Omniscient builds a lead list from a description and finds lookalike companies",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/find-leads/"
+    },
+    {
+      "id": "examples-2",
+      "claim": "A nine-month sale, seven or eight of ten customers, six weeks, slide 14, 20 vans, 5 AM and five customers are illustrations or suggested sizes",
+      "status": "example",
+      "evidence": "Worded as 'say', 'might' or a suggestion"
     }
   ]
 }
