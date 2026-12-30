@@ -146,7 +146,7 @@ Here are Omniscient's main features:
 - **Cleaner records:** It [merges duplicates and fills in company details](/product/clean-data/).
 - **Fits your process:** You can [add your own fields and record types](/product/data-model/) on every plan.
 - **Useful help after meetings:** Pro adds [notes and deal updates](/product/meetings/), [answers with the quote behind them](/product/ask-ai/), and [ready-made skills like account research](/product/skills/).
-- **No separate AI bill:** [AI is in every seat](/pricing/).
+- **AI from the first plan:** Otto [finds new clients on Email](/pricing/) as well as on the higher plans.
 
 **Cons**
 
@@ -484,7 +484,7 @@ Deals need Premium. That's $336 a month for seven people, which is still less th
 Here are folk's main features:
 
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
+- **Email, calendar, and WhatsApp sync:** on every plan
 - **Unlimited contacts:** on every plan
 - **Pipeline views:** a board of your contacts, on every plan
 - **Call recording:** from the mobile app, with a transcript and summary, on every plan

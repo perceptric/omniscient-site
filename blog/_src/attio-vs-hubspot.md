@@ -303,7 +303,7 @@ On Pro, Otto also writes up your video calls and suggests what to change on the 
 
 Emails, calls, and notes go into [Omniscience](/product/omniscience/), a memory the whole team shares. Otto also follows [skills](/product/skills/), which are set steps for each job, so two people who ask the same question get the same kind of answer.
 
-[Omniscient's plans](/pricing/) are $39 a seat on Email, $79 on Multichannel, and $139 on Pro, billed yearly. Enterprise is custom. For six people, that's $234, $474, or $834 a month, and there are no AI credits to count.
+[Omniscient's plans](/pricing/) are $39 a seat on Email, $79 on Multichannel, and $139 on Pro, billed yearly. Enterprise is custom. For six people, that's $234, $474, or $834 a month.
 
 For automated follow-ups, it has the lowest price of the three: $234 for six people, compared with $495 on Attio Pro and $540 to $600 on HubSpot Professional. If you want call notes too, Attio Pro and HubSpot Professional both cost less than Omniscient Pro. Omniscient also has no free plan, no phone dialer and no bulk marketing email, and it's the newest of the three.
 

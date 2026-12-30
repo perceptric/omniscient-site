@@ -165,7 +165,7 @@ Here are Omniscient's main features:
 - **Gmail and Outlook support:** [Both sync your email and calendar](/product/email-sync/) on every plan.
 - **Less writing after meetings:** On Pro, [calls turn into notes and deal updates](/product/meetings/). You can also [ask about any customer and see the quote behind the answer](/product/ask-ai/).
 - **Repeatable work:** Pro includes [skills](/product/skills/), so your team can handle a job the same way each time.
-- **AI is part of the price:** There's [no separate AI charge](/pricing/).
+- **AI on the first plan:** Otto [finds leads on every plan](/pricing/), so you don't have to start on Pro.
 
 **Cons**
 
@@ -544,7 +544,7 @@ Here are folk's main features:
 
 - **Call recording:** from the mobile app, with a transcript and summary, on every plan
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
+- **Email, calendar, and WhatsApp sync:** on every plan
 - **Unlimited contacts:** on every plan
 - **Pipeline views:** a board of your contacts, on every plan
 - **MCP:** search and update folk from Claude or ChatGPT, on every plan

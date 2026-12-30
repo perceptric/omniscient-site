@@ -33,34 +33,10 @@
       "evidence": "https://mondaycrm.ai/pricing"
     },
     {
-      "id": "agents",
-      "claim": "Lead sourcing, calling, meeting prep and pipeline monitor agents; review before action; agents can never delete data",
-      "status": "supported",
-      "evidence": "https://mondaycrm.ai/ai-agents"
-    },
-    {
-      "id": "notetaker",
-      "claim": "Notetaker joins Zoom, Google Meet and Teams and suggests CRM updates",
-      "status": "supported",
-      "evidence": "https://mondaycrm.ai/ai-notetaker"
-    },
-    {
-      "id": "pipeline",
-      "claim": "No-code pipelines, automations by stage, two-way Gmail and Outlook email on the record; kanban, calendar and map views",
-      "status": "supported",
-      "evidence": "https://mondaycrm.ai/use-cases/sales-pipeline, https://mondaycrm.ai/use-cases/email-tracking and https://mondaycrm.ai/pricing"
-    },
-    {
       "id": "math",
       "claim": "Pro at $28: 3 seats $84, 5 seats $140, 10 seats $280 and $3,360 a year; per real person $84, $42, $28, $35, $28, $47, $35, $28 for 1, 2, 3, 4, 5, 6, 8, 10 people; 250 automations at 4 per enquiry is 62 enquiries",
       "status": "math",
       "evidence": "84/1, 84/2, 84/3, 140/4, 140/5, 280/6=46.67, 280/8, 280/10; 280x12=3,360; 250/4=62.5"
-    },
-    {
-      "id": "example",
-      "claim": "A wedding caterer with six people; a software company with an eight-month sale; trial plan by day",
-      "status": "example",
-      "evidence": "Sample teams"
     },
     {
       "id": "omniscient-full",
@@ -73,6 +49,36 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "agents",
+      "claim": "Lead Sourcing, Calling, Meeting Prep and Pipeline Monitor agents; review before each action, activity log, agents can never delete data; the agents page says they are included on Pro and above, while the pricing page lists several on Standard",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/ai-agents and https://mondaycrm.ai/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "notetaker",
+      "claim": "Notetaker joins Zoom, Google Meet and Teams, records and transcribes, finds decisions and action items, drafts a follow-up email, suggests CRM updates to approve or edit; uses AI credits after the trial",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/ai-notetaker (read December 30, 2026)"
+    },
+    {
+      "id": "pipeline",
+      "claim": "No-code pipelines, automations by stage, two-way Gmail and Outlook email on the record; list, pipeline, calendar and map views; Won triggers onboarding items, notifies the owner and passes files and call summaries",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/use-cases/sales-pipeline (read December 30, 2026), https://mondaycrm.ai/use-cases/email-tracking and https://mondaycrm.ai/pricing"
+    },
+    {
+      "id": "quotes",
+      "claim": "Quotes and invoices a month: 20 on Basic, 50 on Standard, 250 on Pro; 24/7 support on every plan",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "example",
+      "claim": "A wedding caterer with a three-week sale and eight months of work; a software company with an eight-month sale and six people on the customer's side; a team of six; trial plan by day",
+      "status": "example",
+      "evidence": "Sample teams"
     }
   ]
 }
