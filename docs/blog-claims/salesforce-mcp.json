@@ -95,7 +95,7 @@
     },
     {
       "id": "salesforce-price",
-      "claim": "Sales Cloud Enterprise $195 per user a month billed annually x 8 = $1,560",
+      "claim": "Core (formerly Enterprise) $195 per user a month billed annually x 8 = $1,560",
       "status": "supported",
       "evidence": "https://www.salesforce.com/sales/pricing/ (docs/blog-prices.md)"
     },

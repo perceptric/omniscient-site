@@ -80,7 +80,7 @@ The right tool depends on how many people you deal with, and how many colleagues
 | Contact app | Keeping in touch with a network | You start tracking deals and revenue |
 | CRM | Customers, deals and a team | Your needs change, or you outgrow the plan |
 
-A spreadsheet is a good place to start, because it's free and familiar. It's probably time for something else when two or more of these apply:
+A spreadsheet is a good place to start, because most people already know how to use one. It's probably time for something else when two or more of these apply:
 
 - Two people edit it, and changes get lost
 - You often need details that are buried in an email
@@ -117,7 +117,7 @@ It's designed for B2B teams that want to find leads and manage deals too. If you
 - **Saving only the basic facts.** You can look up a phone number again. A customer's worries and preferences are much harder to recover, so write them down.
 - **Creating too many tags.** With 31 tags, it's hard to remember whether someone is under "beer", "brewery" or "drinks". A short list is easier to use consistently.
 - **Keeping the list private.** A colleague may be talking to the same company about invoices. A shared record helps you both give the same answer.
-- **Writing unprofessional notes.** In many places, people have the right to see the information you hold about them. Write each note as if the contact might read it.
+- **Writing unprofessional notes.** Keep notes factual and polite, and write each one as if the contact might read it.
 
 ## Conclusion
 

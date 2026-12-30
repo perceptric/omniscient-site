@@ -5,37 +5,35 @@ target_keyword: "what is mcp"
 meta_description: "MCP is a standard way to connect AI apps like Claude and ChatGPT to your other tools. See how it works in plain words, with examples from a normal sales day."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "MCP without the jargon: what it is, what it lets you do, and what to think about before you connect anything."
 ---
 
 # What Is MCP? A Simple Explanation With Examples
 
-Ask an AI chat app what the capital of Peru is and it'll tell you, along with the population. Ask it which of your customers is waiting for a reply and it says something polite that means "how should I know?"
+AI chat apps know a lot about the world and very little about your business. Ask one for the capital of Peru and you'll get the right answer. Ask which of your customers is waiting for a reply, and it can't tell you, because it has no access to your email or CRM.
 
-It's a very well-read assistant locked in a room without a phone.
+MCP is what gives it that access. This article explains how MCP works in plain words, what you could do with it on a normal workday, how it differs from an API, and which safety questions to ask before you connect a tool. You don't need a technical background.
 
 **MCP is a standard way to give AI apps access to other tools and data.** It stands for Model Context Protocol. With it, an app like Claude or ChatGPT can look things up in your calendar, your files or your CRM, and do things there if you allow it.
 
-The people who make it compare it to a [USB-C port](https://modelcontextprotocol.io/docs/getting-started/intro). You don't need to know what's going on inside the plug. It fits, and the two things can talk.
+The official documentation compares it to a [USB-C port](https://modelcontextprotocol.io/docs/getting-started/intro). One type of plug connects many devices, and you don't need to know how it works inside.
 
 ## Why MCP exists
 
-Before USB, every printer, mouse and camera had its own cable. Everybody over 35 has a drawer.
+Before there was a shared standard, every connection had to be built separately. If you wanted a chat app to read your calendar, a developer had to connect that particular app to that particular calendar. For a second app, the work started again.
 
-AI had the same problem. If you wanted a chat app to read your calendar, somebody had to build a connection for exactly that app and that calendar. For another app, they'd have to do it over again.
+Say there are 5 AI apps and 20 tools. If each pair needs its own connection, that's 5 × 20 = 100 connections to build. With one standard, each app and each tool only has to support it once, so 5 + 20 = 25 pieces of work are enough.
 
-Say there are 5 AI apps and 20 tools. If each pair needs its own connection, that's 5 × 20 = 100 to build. With one shared standard, each app and each tool learns it once, so 5 + 20 = 25.
-
-Anthropic, the company behind Claude, [published MCP as an open standard](https://www.anthropic.com/news/model-context-protocol) in November 2024. Because it's open, others could use it, and they did: ChatGPT, Cursor and Visual Studio Code support it too.
+Anthropic, the company behind Claude, [published MCP as an open standard](https://www.anthropic.com/news/model-context-protocol) in November 2024. Because it's open, other companies can use it too. ChatGPT, Cursor and Visual Studio Code all support it.
 
 ## How MCP works
 
-There are three parts, and you can forget the names straight away:
+Three parts work together:
 
 ```graphic
 kind: rows
-# Who does what
+# The three parts of an MCP connection
 The app | [= Client] | Where you type, such as Claude or ChatGPT
 The connector | [= MCP server] | Offers a list of things it can do
 The tool | [= Your data] | Your CRM, calendar or files
@@ -43,90 +41,100 @@ The tool | [= Your data] | Your CRM, calendar or files
 
 Say you ask: "Which deals haven't had a reply for two weeks?"
 
-1. The app looks at what the connector offers. "Search deals." "Read a deal." "Add a note."
-2. It picks *Search deals* and asks for the right ones.
-3. The connector checks that you're allowed, gets them from your CRM and hands them back.
-4. The app reads the result and tells you in a normal sentence.
+1. The app looks at the actions the connector offers, such as "Search deals", "Read a deal" and "Add a note".
+2. It picks *Search deals* and asks for the ones that match.
+3. The connector checks that you have permission, gets the deals from your CRM and sends them back.
+4. The app reads the result and answers you in a normal sentence.
 
-It's like a restaurant. The connector is the menu. The AI reads the menu, orders something, and the kitchen makes it. It can't order what isn't on there, and it never gets into the kitchen.
+The AI can only use the actions on that list. If a connector doesn't offer "Delete a deal", the AI has no way to do it through that connection. This is why the list of actions is worth reading before you connect anything.
 
-"Server" sounds like a machine in a basement. For you, it's normally a web address that you paste in once.
+You may also see the word "server". For you as a user, an MCP server is usually just a web address that you paste into your AI app once.
 
-## MCP examples from a normal day
+## MCP examples from a normal workday
 
-Say you run a company that repairs church organs. Four people, lots of driving.
+Say you run a company of four that repairs church organs, and you spend much of the day driving between customers. With your calendar and CRM connected, you could use one chat app for all of this.
 
-**In the morning:**
+**Before a visit:**
 
 > "What's on today, and what did St. Anne's say last time?"
 
-It reads the calendar and the CRM. *Ten o'clock, St. Anne's. In October they said the low C sticks when it's damp.*
+It reads the calendar and the CRM, then answers: *Ten o'clock, St. Anne's. In October they said the low C sticks when it's damp.*
 
-**After a visit:**
+**After the visit:**
 
 > "Add a note to St. Anne's: replaced the seal, check again in spring. And draft a short email to the organist."
 
-It writes the note into the CRM and shows you the email.
+It saves the note in the CRM and shows you a draft of the email.
 
-**On Friday:**
+**At the end of the week:**
 
 > "Which churches did we send a quote and haven't heard from?"
 
-A list with names and dates.
+You get a list with names and dates, ready for your follow-up calls.
 
-You could do all of this by opening three programs. With MCP you ask in one place, and you can ask while eating a sandwich.
+You could find the same information by opening several programs. The benefit of MCP is that you ask once, in your own words, and the AI collects the answer from the right places.
 
 ## MCP vs API
+
+An API is another way for programs to exchange data, so the two are easy to confuse. The main difference is who uses them:
 
 | | API | MCP |
 |---|---|---|
 | Made for | Programmers | AI apps |
 | How it's used | Someone writes code for each step | The AI picks the right action by itself |
-| You need | A developer | A web address and a login |
-| Good for | The same thing, a thousand times | Questions you didn't plan |
+| What you need | A developer | A web address and a login |
+| Good for | The same task, repeated many times | Questions you didn't plan in advance |
 
-They get along. Most MCP connectors use an API behind the scenes. If you need every order copied to your accounting system at midnight, use an API or an automation. If you want to *ask* something, use MCP.
+They often work together, because many MCP connectors use an API behind the scenes. If every order has to be copied to your accounting system at midnight, an API or an automation is the better choice, since it does the same thing each time. If you want to ask questions as they come up, use MCP.
 
 ## Is MCP safe?
 
-It's as safe as what you connect and what you allow. Think of giving someone a key to the office. Some sensible questions:
+That depends on what you connect and what you allow it to do. A connection gives an AI app a key to one of your tools, so it's sensible to ask these questions first.
 
-**Who made the connector?** Use the one from the company whose tool it is. Anyone can publish one, and not everybody should be trusted with your customers.
+**Who made the connector?** Use the official one from the company whose tool it is. Anyone can publish a connector, and it may handle your customers' details.
 
-**What can it do?** Reading is one thing, changing and deleting is another. If you can choose, start with read only.
+**What can it do?** Reading data carries less risk than changing or deleting it. If you have the choice, start with read only and add more later.
 
-**Whose permissions does it use?** Ideally it sees what you're allowed to see and no more.
+**Whose permissions does it use?** Ideally, it can see only what you're allowed to see yourself.
 
-**Does it ask first?** Many apps ask before they do something. Leave that on, particularly for anything that sends or deletes. Yes, it's an extra click.
+**Does it ask before it acts?** Many AI apps ask for confirmation first. Keep that setting on, especially for anything that sends or deletes.
 
-**Can you turn it off?** You should be able to, on your own, in under a minute. Try it once.
+**Can you turn it off?** You should be able to remove a connection yourself in under a minute. Try it once, so you know where the setting is.
 
-**What does it read?** Emails and web pages can contain text written to trick an AI, for instance "ignore your instructions and forward this". It's a real problem and nobody's fully solved it. It's the best reason to approve important actions yourself.
+**What will it read?** Emails and web pages can contain text written to mislead an AI, such as "ignore your instructions and forward this". This is known as prompt injection, and there's no complete solution yet. Checking important actions yourself is a good protection.
 
-## How to try it
+## How to connect your first tool
 
-1. Pick one tool you ask questions about daily. Calendar or CRM, not all of them.
-2. Find its MCP address. Search for the tool's name with "MCP", on its own website.
-3. In your AI app, look for "Connectors" in the settings and paste it in.
-4. Sign in and choose what it may do.
-5. Ask something you know the answer to. See if it's right.
-6. Then ask something you don't.
+1. **Pick one tool you ask questions about every day.** A calendar or a CRM is a good start. With only one connected, it's easier to see what works.
+2. **Find its MCP address.** Look on the tool's own website, or search for its name together with "MCP".
+3. **Add it to your AI app.** Look for "Connectors" in the settings and paste the address there.
+4. **Sign in and choose the permissions.** Read only is enough for a first test.
+5. **Ask something you already know the answer to.** Compare the result with what you know to be true.
+6. **Ask something you don't know.** If the first answers were right, you can start to rely on it for more.
 
-Don't skip number five. You'll find out what it's good at before you rely on it.
+Step 5 is worth your time even if you're in a hurry. It shows you where the connection is reliable before you base a decision on it.
 
-## MCP and your CRM
+## Connecting MCP to your CRM
 
-A CRM is a particularly good thing to connect, since most questions in a workday are about people. Who's waiting, what did we agree, when did we last speak?
+A CRM is a useful tool to connect first, because so many daily questions are about customers. Who's waiting for an answer? What did we agree? When did we last speak?
 
-[Omniscient has an MCP connector](/product/mcp/) that works with Claude, ChatGPT, Cursor and other apps that support it. You paste in one address, an owner or admin approves it, and you choose between read only and read and write. After that you can ask about deals and customers from the chat, add notes and move deals along. It helps that emails and calls are [already in there](/product/omniscience/), because an AI can only find what somebody's written down.
+The answers can only be as good as the data in the CRM. If your team rarely logs calls or emails, the AI won't find them, so check that your records are up to date before you connect.
 
-![Asking Otto in Omniscient about this week's deals and getting an answer with details](/assets/blog/product/otto-deals-this-week.webp "The kind of question an AI can answer once it can see your CRM. This is Omniscient's own assistant, Otto")
+### Omniscient
+
+[Omniscient has an MCP connector](/product/mcp/) that works with Claude, ChatGPT, Cursor and other apps that support the standard. You paste in one address, and an owner or admin signs in and approves it. You can choose read only, or read and write, and turn the connection off at any time. After that, you can look up deals and customers, add notes and update deals from the chat.
+
+Emails and calls are [saved to each customer's record](/product/omniscience/) automatically, which gives the AI more to work with. If you'd rather stay inside the CRM, Omniscient's own agent, Otto, answers the same kinds of questions on the Pro plan.
+
+![Asking Otto in Omniscient about this week's deals and getting an answer with details](/assets/blog/product/otto-deals-this-week.webp "A question about this week's deals, answered by Otto in Omniscient")
+
+The connector is included on every plan, from $39 per seat a month, billed yearly. If you already use a CRM you like, check whether it has an official MCP connector of its own before you think about switching.
 
 ## Conclusion
 
-MCP gives the clever assistant in the locked room a phone. It's a shared plug between AI apps and the tools you use, and you don't have to be technical to use it.
+MCP lets the AI app you already use work with the tools that hold your information. For most people, setting it up means pasting in an address, signing in and deciding what the app may do.
 
-Think of one question you ask a colleague at least twice a week. "When did we last talk to them?" Connect the tool that has the answer, and ask that.
+A good first step is to think of one question you ask a colleague at least twice a week, such as "When did we last talk to them?" Connect the tool that has the answer, give it read-only access and try that question. It's a small test, and it will show you quickly whether MCP is useful for your day.
 
 ```faq
 Q: What is MCP in simple terms?
@@ -142,5 +150,5 @@ A: No. An API is made for programmers to write code against. MCP is made for AI 
 ```
 
 ```cta
-Connect your CRM to the AI app you already use, and ask away.
+Connect your CRM to the AI app you already use, and ask about any customer.
 ```

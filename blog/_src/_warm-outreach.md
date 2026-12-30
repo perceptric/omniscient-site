@@ -114,7 +114,7 @@ You can build a small connection before you write:
 - **Comment on their posts.** Two thoughtful comments over two weeks are enough for them to recognize your name.
 - **Ask for an introduction** from someone you both know.
 - **Meet them at an event,** even if it's only for three minutes.
-- **Send something useful without asking for anything.** For example: "I saw your new window. Sun can fade red lettering, so ask your supplier about vinyl with UV protection."
+- **Send something useful without asking for anything.** For example: "Your new window looks good. Sun can fade red lettering, so ask your supplier about vinyl with UV protection."
 
 This takes time, so keep it for the companies you'd most like to work with. It's realistic for a list of twenty. For two thousand contacts, you'd need a different approach.
 

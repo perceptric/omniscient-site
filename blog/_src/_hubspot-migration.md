@@ -168,7 +168,7 @@ Once a quarter has passed without anyone opening it, you can delete it. Before y
 
 A HubSpot migration goes well when you start from your renewal date and give the forms, workflows and history as much attention as the contacts. The export covers your records, a mailbox sync brings back much of the history, and two weeks with both systems gives you time to catch anything that's missing.
 
-Your first step can be a small one: look up your renewal date today, then book an hour with the team to list everything that touches HubSpot. With that list in hand, the rest of the plan is much easier to manage. We hope the move goes smoothly.
+Your first step can be a small one: look up your renewal date today, then book an hour with the team to list everything that touches HubSpot. With that list in hand, the rest of the plan is much easier to manage. Your team will be glad of the early start.
 
 ```faq
 Q: How long does it take to migrate from HubSpot?

@@ -32,6 +32,18 @@
       "claim": "Emails and calls kept per person, ask with quotes, finds leads, follow-ups",
       "status": "supported",
       "evidence": "https://tryomniscient.com/for/founders/ and https://tryomniscient.com/product/prospecting/ and https://tryomniscient.com/product/outreach/"
+    },
+    {
+      "id": "omniscient-price",
+      "claim": "Paid plans only, with a 14-day free trial",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+    },
+    {
+      "id": "plan",
+      "claim": "100 people at ten a day = 10 working days, so weeks 3 and 4; 100 + 100 = about two hundred messages for ten customers with 3 introductions",
+      "status": "math",
+      "evidence": "Sample plan"
     }
   ]
 }

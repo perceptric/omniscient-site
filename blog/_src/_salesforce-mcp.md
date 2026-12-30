@@ -146,7 +146,7 @@ The last one takes more than a setting to fix. Agree with the team on what gets 
 
 Salesforce says there's no separate access fee, because some agent use is included with the editions customers already have. The requirements around it are what you pay for:
 
-- **Salesforce Enterprise Edition or higher:** Sales Cloud Enterprise is $195 per user a month, billed annually. For eight reps, that's $1,560 a month.
+- **Salesforce Enterprise Edition or higher:** The Enterprise plan is now sold as Core, at $195 per user a month, billed annually. For eight reps, that's $1,560 a month.
 - **Flex Credits:** Ask your account executive how your team's use will be counted.
 - **A paid AI plan:** For Claude, that means a Team or Enterprise plan.
 

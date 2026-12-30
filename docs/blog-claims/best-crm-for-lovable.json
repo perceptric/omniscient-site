@@ -22,7 +22,7 @@
     },
     {
       "id": "twenty-plans",
-      "claim": "Self-hosting is free; cloud Pro $9 a user billed yearly, Organization $19, Enterprise $39. 30-day trial, no card. API, webhooks and MCP",
+      "claim": "Self-hosting is free; cloud Pro $9 a user billed yearly, Organization $19, Enterprise $39. 30-day trial, no card. API, webhooks and MCP. Pro gets 1 credit per user a month, and extra credit packs start at $20 a month",
       "status": "supported",
       "evidence": "https://twenty.com/pricing"
     },
@@ -112,7 +112,7 @@
     },
     {
       "id": "example",
-      "claim": "An app for escape room staff shifts, 60 signups, numbers 14 and 31, nine locations, 9 people who asked for dark mode, a scariness field from 1 to 10",
+      "claim": "An app for escape room staff shifts, 60 signups, one with nine locations, a tenth employee, 9 people who asked for a feature, five things to track",
       "status": "example",
       "evidence": "the example app"
     },

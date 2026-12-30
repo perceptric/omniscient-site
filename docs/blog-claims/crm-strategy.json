@@ -1,7 +1,7 @@
 {
   "evidence_scope": "Definition checked against Salesforce's CRM strategy guide; tryomniscient.com home, data-model and expansion pages; the coffee machine company is a worked example",
-  "checked": "2026-12-27",
-  "prices": false,
+  "checked": "2026-12-30",
+  "prices": true,
   "claims": [
     {
       "id": "definition",
@@ -26,6 +26,18 @@
       "claim": "Logs emails, calls and meetings; custom fields; renewals coming up with a brief",
       "status": "supported",
       "evidence": "https://tryomniscient.com/ and https://tryomniscient.com/product/data-model/ and https://tryomniscient.com/solutions/expansion/"
+    },
+    {
+      "id": "omni-price",
+      "claim": "From $39 per seat a month billed yearly; call notes and meeting briefs on Pro at $139; no bulk marketing email or phone dialer",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (read December 29, 2026) and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "omni-total",
+      "claim": "7 x $39 = $273 a month",
+      "status": "math",
+      "evidence": "Multiplication"
     }
   ]
 }

@@ -41,15 +41,15 @@
     },
     {
       "id": "hubspot",
-      "claim": "HubSpot's connector works on every HubSpot plan",
+      "claim": "HubSpot's connector works on every HubSpot plan and can't delete records",
       "status": "supported",
       "evidence": "https://knowledge.hubspot.com/integrations/frequently-asked-questions-ai-connectors"
     },
     {
       "id": "attio",
-      "claim": "Attio MCP on every plan, custom objects",
+      "claim": "Attio MCP on every plan, sign-in with no API key, search, create and update records; custom objects from Pro",
       "status": "supported",
-      "evidence": "https://docs.attio.com/mcp/overview"
+      "evidence": "https://docs.attio.com/mcp/overview and https://attio.com/pricing"
     },
     {
       "id": "omniscient",

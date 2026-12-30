@@ -133,7 +133,7 @@ Here are HubSpot's main features:
 
 - **A steep second step:** Professional starts at $100 a seat, plus $1,500 for onboarding.
 - **Follow-ups and forecasts sit on that plan:** On Starter, you'd send each reminder by hand.
-- **Easy to overbuy:** There are many paid extras, so check what you need before you talk to sales.
+- **Easy to overbuy:** The bigger plans include a lot that a small firm won't use, so list what you need before you talk to sales.
 
 HubSpot is worth choosing if people mostly find you online. Six people pay $120 a month on Starter. If your work comes from referrals and repeat orders, Capsule covers what you need with less to learn.
 
@@ -382,7 +382,7 @@ kind: rows
 > What they said, and what to put in the CRM
 "Send me something over" | [~ Too early] | Ask one more question before the call ends
 "It's certainly interesting" | [- Probably no] | Try once more, then close it
-"I'd have to run it past my manager" | [+ Real] | Ask if you can meet the manager
+"Let me run it past my manager" | [+ Real] | Ask if you can meet the manager
 "Let's pick this up in the new year" | [~ Could be] | Set a reminder for 8 January and call them
 "What's the lead time?" | [+ Very real] | Call back today
 ```

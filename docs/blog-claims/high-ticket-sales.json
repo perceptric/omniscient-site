@@ -3,41 +3,12 @@
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
-    {
-      "id": "c1",
-      "claim": "Leadership retreats: $45,000 for twelve people and three days; a $500 workshop seat; a $3,500 first day; an account worth about $300,000; budgets of $15,000 and 35 or 45 thousand; a company of 20; a $10,000 deal and a $2,000 course; $5,000 for a café, $500,000 for a hospital; a 15-minute customer call; don't sell 15 if you can run 12",
-      "status": "example",
-      "evidence": "Sample situation worded as 'say you run'"
-    },
-    {
-      "id": "c2",
-      "claim": "$540,000 / $500 = 1,080 seats; $540,000 / $45,000 = 12; 12 / 40% = 30 talks a year; 365 / 30 = one every 12 days; $15,000 + $20,000 + $10,000 = $45,000",
-      "status": "math",
-      "evidence": "sums"
-    },
-    {
-      "id": "c3",
-      "claim": "Omniscient doesn't write proposals or send contracts",
-      "status": "supported",
-      "evidence": ".claude/skills/omniscient-positioning/SKILL.md (never say: proposals, contracts, e-signatures)"
-    },
-    {
-      "id": "omniscient-timeline",
-      "claim": "Emails, meetings, calls and WhatsApp chats land on the account's timeline",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/product/calls-email-intelligence/"
-    },
-    {
-      "id": "omniscient-ask",
-      "claim": "You can ask Omniscient about any deal or account in plain words, get a list of deals, and see the quote and date behind an answer",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/product/ask-ai/"
-    },
-    {
-      "id": "omniscient-brief",
-      "claim": "Omniscient writes a one-page brief before each customer meeting: who's coming, what they said last time, what's still open",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/product/meetings/"
-    }
+    {"id": "c1", "claim": "Leadership retreats: $45,000 for twelve people and three days; a $500 workshop seat; a $3,500 first day; an account worth about $300,000; budgets of $15,000 and 35 or 45 thousand; a company of 20; $5,000 for a café, $500,000 for a hospital; a 15-minute customer call; don't sell 15 if you can run 12", "status": "example", "evidence": "Sample situation worded as 'say you run'"},
+    {"id": "c2", "claim": "$540,000 / $500 = 1,080 seats; $540,000 / $45,000 = 12; 12 / 40% = 30 talks a year; 365 / 30 = one every 12 days; $15,000 + $20,000 + $10,000 = $45,000", "status": "math", "evidence": "sums"},
+    {"id": "c3", "claim": "Omniscient doesn't write proposals or send contracts", "status": "supported", "evidence": ".claude/skills/omniscient-positioning/SKILL.md (never say: proposals, contracts, e-signatures)"},
+    {"id": "omniscient-timeline", "claim": "Emails, meetings, calls and WhatsApp chats land on the account's timeline", "status": "supported", "evidence": "https://tryomniscient.com/product/calls-email-intelligence/"},
+    {"id": "omniscient-ask", "claim": "You can ask Omniscient about any deal or account in plain words, get a list of deals, and see the quote and date behind an answer", "status": "supported", "evidence": "https://tryomniscient.com/product/ask-ai/"},
+    {"id": "omniscient-brief", "claim": "Omniscient writes a one-page brief before each customer meeting: who's coming, what they said last time, what's still open", "status": "supported", "evidence": "https://tryomniscient.com/product/meetings/"},
+    {"id": "omniscient-price", "claim": "Asking about any customer and meeting briefs are on Pro, $139 a seat a month billed yearly", "status": "supported", "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md"}
   ]
 }

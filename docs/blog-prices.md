@@ -23,7 +23,7 @@ Ratings: only the Capterra scores already in our posts (listed under each tool).
 - 14-day free trial of Pro. Startup program: 80% off yearly Pro and credits in year 1, 30% in year 2, up to 10 users.
 - AI on credits: 200 to 5,000 Ask Attio credits per user a month, 250 to 20,000 workspace credits a month by plan.
 
-## HubSpot Sales Hub (hubspot.com/pricing/sales)
+## HubSpot Sales Hub (hubspot.com/pricing/sales, plan prices re-read December 30, 2026)
 - Free: $0/month, up to 2 users
 - Starter: from $20/seat/month, with lower prices for new customers
 - Professional: $90 to $100/seat/month by how you pay, plus $1,500 one-time onboarding
@@ -31,11 +31,11 @@ Ratings: only the Capterra scores already in our posts (listed under each tool).
 - Credits a month: Starter 500, Professional 3,000, Enterprise 5,000. Sequences and forecasting on Professional.
 - Rating: 4.5/5 on Capterra (https://www.capterra.com/p/152373/HubSpot-CRM/reviews/)
 
-## Salesforce Sales Cloud (salesforce.com/sales/pricing)
+## Salesforce Sales Cloud (salesforce.com/sales/pricing, plan prices re-read December 30, 2026)
 - Free Suite: $0/user/month (in the comparison table)
 - Starter Suite: $25/user/month, billed monthly or annually
 - Pro Suite: $100/user/month billed annually
-- Enterprise (Core): $195/user/month billed annually; Advanced $395; Max $550
+- Core: $195/user/month billed annually; Advanced $395; Max $550
 - Agentforce: start free with Foundations; Flex Credits $500 per 100,000, 20 credits per action
 - Rating: 4.4/5 on Capterra (https://www.capterra.com/p/61368/Salesforce/reviews/)
 

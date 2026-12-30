@@ -1,6 +1,6 @@
-[{"file":"plan.svg","svgTitle":"Five questions, five emails","desc":"The sequence starts when a manager books a free lesson. Five questions get one email each: what happens in the lesson, did they like it, when would they do it, what if somebody drops out, how do we start. It ends when the course starts.","type":"steps","label":"Sequence plan","title":"She books a free lesson, and wonders...","cols":1,"prefix":"Email","items":[
+[{"file":"plan.svg","svgTitle":"Five questions, five emails","desc":"The sequence starts when a manager books a free lesson. Five questions get one email each: what happens in the lesson, did the team find it useful, when would they do it, what if somebody drops out, how do we start. It ends when the course starts.","type":"steps","label":"Sequence plan","title":"What a manager asks after booking","cols":1,"prefix":"Email","items":[
 {"icon":"calendar","name":"What happens in the lesson?","text":"Right after booking"},
-{"icon":"users","name":"Did my people like it?","text":"The evening of the lesson"},
+{"icon":"users","name":"Did my team find it useful?","text":"The evening of the lesson"},
 {"icon":"clock","name":"When would they do this?","text":"2 days later"},
 {"icon":"refresh","name":"What if somebody leaves?","text":"6 days later"},
 {"icon":"check","name":"How do we start?","text":"10 days later. A yes at any point ends it"}]},

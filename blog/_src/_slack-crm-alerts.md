@@ -152,7 +152,7 @@ It's worth repeating that last check once a month for every alert. Count how man
 
 A few well-chosen alerts can do more for your team than a full feed of changes. Start with new leads, closed big deals and quiet quotes, and send each one to the person who can act. When you want to add another later, consider removing one at the same time, so the total stays small enough to read.
 
-The new lead alert is the best place to begin, because it's quick to set up and you'll know within a week whether it's helping. We hope it gets your next good lead an answer within the hour.
+The new lead alert is the best place to begin, because it's quick to set up and you'll know within a week whether it's helping. Your next good lead will appreciate the quick answer.
 
 ```faq
 Q: Can you get CRM alerts in Slack for free?

@@ -5,65 +5,63 @@ target_keyword: "co-selling"
 meta_description: "Co-selling means winning a customer together with a partner. Learn how to choose one, who does what, how to split the money and what to put on one page first."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "How co-selling works between two companies, from choosing the partner to splitting the money, with a one-page agreement you can copy."
 ---
 
 # Partner Selling: A Co-Selling Guide With a One-Page Agreement
 
-Two sales directors have lunch. They sell to the same people and don't compete. By dessert they've agreed to "do something together". There's a handshake, a joint logo, possibly a press release.
+A good partner can introduce you to customers who already trust them. To get that benefit, both companies need to agree on which customers to approach, who does what and how the money works.
 
-A year later the something has produced zero customers, and each of them privately thinks the other one didn't try.
+This guide helps you decide whether co-selling suits your business and how to try it on a small scale. You'll see how to choose a partner, how to pick your first ten accounts and how to run a deal together, with a one-page agreement you can copy.
 
-The idea was good. Nobody wrote down who would do what on Monday.
-
-**Co-selling is when two companies work on the same customer together: they share what they know, join each other's meetings and each sell their own part.** Partner selling is the wider term, and it includes resellers and referrals too. This guide is mostly about co-selling, because it's the one that's easiest to start and easiest to mess up.
+**Co-selling is when two companies work on the same customer together: they share what they know, join each other's meetings and each sell their own part.** Partner selling is the wider term, and it includes resellers and referrals too. This guide is mostly about co-selling, because you can start it with very little setup.
 
 ## Three kinds of partner selling
 
 | | Referral | Co-selling | Reselling |
 |---|---|---|---|
-| What the partner does | Introduces you, then leaves | Works the deal with you | Sells your product as part of theirs |
+| What the partner does | Introduces you, then steps back | Works the deal with you | Sells your product as part of theirs |
 | Who the customer pays | You | Each of you | The partner |
 | What the partner usually gets | A fee | Their own sale, sometimes a fee | A margin |
 | Work for you | Little | A lot per deal | A lot up front |
 | Good for | Trying each other out | Products that belong together | Reaching places you can't |
 
-If you've never worked together, start with referrals. Send each other two customers. You'll find out who answers the phone.
+If you've never worked with this partner before, start with referrals. Send each other two customers and see how quickly the other company follows up and how well it treats them. You'll learn a lot before you commit to more.
 
 ## Does co-selling make sense for you?
 
-Say you sell booking software for gyms. A gym owner who buys it nearly always asks the next question: "And will it open the door?" You don't make doors. There's a company that makes entrance gates, the kind that beep, and its customers always ask them about booking software.
+Say you sell booking software for gyms. Owners who buy it often ask whether it can also open the entrance door. You don't make gates, but another company does, and its customers often ask about booking software.
 
-That's a very good match, for three reasons worth checking in your own case:
+That's a strong match, for three reasons you can check in your own case:
 
-- **Same buyer, same moment.** The gym owner buys both when opening a new location.
+- **You share a buyer and a moment.** The gym owner buys both products when opening a new location.
 - **Each product is better with the other.** Members book on their phone, and the gate lets them in.
-- **Neither of you wants to make the other's product.** You'd be terrible at gates.
+- **Neither of you plans to make the other's product.** That makes it safe to share information about customers.
 
-If only the first is true, it's a referral partner. If the third isn't true, be careful, because you're sharing a customer list with a future competitor.
+If only the first point is true, a referral arrangement is probably enough. If the third isn't true, be careful, because you'd be sharing a customer list with a possible competitor.
 
-One more test is boring and matters most: does the deal size fit? If your sale is $4,000 a year and theirs is a $9,000 gate, both salespeople care. If theirs were $900,000, you'd be a footnote in their week.
+Then compare deal sizes. If your sale is $4,000 a year and theirs is a $9,000 gate, both salespeople have a reason to put time in. If theirs were $900,000, your part would be too small to get much of their attention.
 
 ## Start with ten accounts
 
-Skip the press release. Sit down with the gate company's sales lead for an hour. Each of you brings a list of gyms you're talking to. You're looking for three things:
+A short list gives both teams something specific to work on, so agree on it before you announce anything. Sit down with the partner's sales lead for an hour, each with a list of the gyms you're talking to. Look for three groups:
 
 - gyms you both know,
-- gyms they know and you'd like to,
-- gyms you know and they'd like to.
+- gyms they know and you'd like to meet,
+- gyms you know and they'd like to meet.
 
-Pick ten. For each, write one name from your side, one from theirs, and what happens next. This is what the first ten might turn into over a quarter:
+Pick ten between you. For each one, write down a name from your side, a name from theirs and the next step. This is what the first ten might turn into over a quarter:
 
 ![Of ten gyms the partners chose, seven had a first meeting together, four got a joint offer and three bought from both](/assets/blog/partner-selling/ten-gyms.svg)
 
-Three new customers at $4,000 a year is $12,000 for you, and three gates is $27,000 for them. Neither number changes anyone's life. But seven meetings came from people who wouldn't have replied to a cold email, and now you both know how the other one works.
+Three new customers at $4,000 a year is $12,000 for you, and three gates is $27,000 for them. Those are modest amounts, but you'd also have had seven meetings that began with an introduction, and both teams would know how the other one works. That makes the next ten easier.
 
-Don't share more than you need to. Company names are usually fine. Personal details of people who never heard of your partner are a different matter, and privacy law has opinions about it.
+Share only what the partner needs. Company names are usually fine. Personal details of people who've never heard of your partner are a different matter, so check the privacy rules that apply to you before you pass them on.
 
 ## The one-page agreement
 
-Before the first joint call, fill this in together. A lawyer can turn it into something longer once there's money worth arguing about.
+Fill this in together before the first joint call. It settles the questions that most often cause trouble later, while they're still easy to discuss. Once larger sums are involved, ask a lawyer to turn it into a full contract.
 
 > **What we're doing:** [Company A] and [Company B] work together on the accounts below until [date].
 >
@@ -73,70 +71,74 @@ Before the first joint call, fill this in together. A lawyer can turn it into so
 >
 > **Who does what:** A shows [product]. B shows [product]. [Name] sends the follow-up within one working day, for both.
 >
-> **Prices:** Each of us sets and discounts our own price. Nobody promises anything for the other.
+> **Prices:** Each of us sets and discounts our own price. Neither of us makes promises on behalf of the other.
 >
 > **Money between us:** [None] or [X% of the first year if one of us brings a customer the other didn't know].
 >
-> **When it goes wrong:** The customer calls [name] first, whoever's fault it is.
+> **When something goes wrong:** The customer calls [name] first, whichever product is involved.
 >
 > **How we stop:** Either of us can stop with 30 days' notice. Deals already started get finished.
 
-The line about when it goes wrong is the one people skip. The gate won't open on a Sunday morning, forty people in sneakers are waiting outside, and the software company says it's the gate. The gym owner doesn't care. Decide now who picks up.
+Take particular care with the line about when something goes wrong. If the gate doesn't open on a Sunday morning and members are waiting outside, the gym owner needs one number to call. They can't tell whether the software or the gate is at fault, and they shouldn't have to. Agree now on who answers, and sort out the cause between yourselves.
 
-### A word about the money
+### How to split the money
 
-If you both make a sale, consider paying each other nothing. It's simpler, and everybody is already motivated. Fees make sense when only one of you wins something. Keep the percentage low enough that you'd pay it with a smile, because a commission that hurts gets argued about.
+If you both make a sale, consider paying each other nothing. It keeps the paperwork simple, and each side already has a reason to help.
+
+A fee makes sense when only one of you gains, such as when your partner introduces a customer who has no need for a gate. Choose a percentage you can comfortably afford on every deal, because a fee that takes too much of your margin will be hard to keep paying.
 
 ## Running a deal together
 
 ```steps
-1. Talk before the meeting: Ten minutes, only the two of you. Who opens, who shows what, what you already know.
-2. Show one story: Member books at 7, walks up at 8, the gate opens. Leave the two separate product tours at home.
-3. Send one follow-up: One email, both names, both prices listed separately.
-4. Write it down in both CRMs: Same next step, same date.
-5. Tell each other bad news quickly: If the gym owner says the gate is too expensive, the gate company should hear it today.
+1. Talk before the meeting: Take ten minutes, only the two of you. Agree on who opens, who shows what and what you already know.
+2. Show one story: A member books at 7, walks up at 8 and the gate opens. It's clearer for the customer than two separate product tours.
+3. Send one follow-up: Write one email with both names on it and both prices listed separately.
+4. Write it down in both CRMs: Record the same next step and the same date.
+5. Share bad news quickly: If the gym owner says the gate is too expensive, tell the gate company the same day so they can respond.
 ```
 
-Then have a call every two weeks, 20 minutes, going down the list of accounts. Not a strategy call. Just: what moved, what's stuck, who does what. When those calls start getting canceled, the partnership is over, whatever the website says.
+Between deals, hold a call every two weeks. Twenty minutes is enough to go down the list of accounts and agree on what moved, what's stuck and who acts next. If those calls start getting canceled, ask your partner directly whether they still have time for this.
 
-## Why most co-selling fizzles out
+## Common co-selling problems and how to avoid them
 
-- **Only the bosses are excited.** The salespeople weren't at the lunch. Introduce them to each other, and make sure a shared deal counts toward their target in full.
-- **There are too many partners.** Eleven logos on a page and nobody to call. One active partner beats all eleven.
-- **It's one-way.** You sent five leads and got none back. Say so by month two, kindly.
-- **The customer gets two of everything.** Two calls, two follow-ups, two people asking about budget.
+- **Only the managers are involved.** The salespeople do the work, so introduce them to each other early. Make sure a shared deal counts toward their target in full, or they'll put their own deals first.
+- **There are too many partners.** Each one needs regular calls and someone in charge. One active partner is worth more than eleven logos on a web page.
+- **The leads only go one way.** If you've sent five and received none, bring it up by the second month. There may be a simple reason, such as the wrong contact person.
+- **The customer gets everything twice.** Two calls, two follow-ups and two people asking about budget make buying harder. One lead person per account prevents that.
 
 ## Do you need partner software?
 
-For your first partner, no. A shared list and a calendar invite are enough. You need software when you can't remember which partner brought which deal. There's a category for it called PRM, short for partner relationship management.
+You probably don't for your first partner. A shared list and a regular call are enough. Software becomes useful when you can no longer remember which partner brought which deal, or when partners need to log in and register deals themselves. That category is called PRM, short for partner relationship management.
 
-- **Salesforce** sells [partner relationship management](https://www.salesforce.com/sales/partner-relationship-management/) as part of its CRM, with deal registration, lead routing to partners and a way to share co-selling deals with partners who use another CRM. It's built for companies with a real partner program.
-- **Zoho CRM** has [portals](https://www.zoho.com/crm/customization/portals.html) where partners can log in, see their own leads and keep accounts up to date.
-- **[Omniscient](/product/data-model/)**, which is ours, isn't a PRM. There's no partner login and no commission calculator. What it does well is the simple version: add partners as their own type of record, link them to accounts and deals, and see every email and meeting about that gym in one place.
+Here are three options at different levels:
 
-![A deal in Omniscient with its stage, amount, next step and the recent conversations](/assets/blog/product/deal-record.webp "One deal, one next step, and a field for the partner who's in it with you")
+- **Salesforce** sells [partner relationship management](https://www.salesforce.com/sales/partner-relationship-management/) as part of its CRM. It has deal registration, automatic lead routing to partners and a way to share co-selling deals with partners who use another CRM. It's best for companies with an established partner program and many partners to manage.
+- **Zoho CRM** has [portals](https://www.zoho.com/crm/customization/portals.html) where partners can log in, see their own leads and keep accounts up to date. It's worth a look if partner logins are your main need, especially if you already use Zoho.
+- **[Omniscient](/product/data-model/)** is an agentic CRM without a dedicated partner module, so it has no partner login and no commission calculator. You can add partners as their own type of record, link them to accounts and deals, and see the emails and meetings about each gym in one place. That's enough for a team with a few partners that wants its own side of each deal organized.
 
-If you have thirty resellers who need to log in and register deals, buy a real PRM. If you have two partners and a good relationship, put a "Partner" field on the deal and go and sell something.
+![A deal in Omniscient with its stage, amount, next step and the recent conversations](/assets/blog/product/deal-record.webp "A deal in Omniscient, with its next step and recent conversations")
+
+If you have thirty resellers who need to register deals, choose a full PRM. With two partners, a "Partner" field on the deal in the CRM you already use will usually do.
 
 ## Conclusion
 
-Co-selling works for a very plain reason: a gym owner trusts the gate people already, and some of that trust walks into the room with you.
+Co-selling works because your partner's customers already trust them, and an introduction passes some of that trust on to you. It goes best when you start small and agree on the details early.
 
-So look for one company whose customers always ask about what you make. Bring ten names and the one-page agreement to that lunch. You can still have dessert.
+To begin, think of one company whose customers often ask about what you sell. Suggest a one-hour meeting, bring ten account names and fill in the one-page agreement together.
 
-If your CRM can't show which deals came through a partner, that's worth fixing first. Our guide to [CRMs for startups](/blog/best-crm-for-startups/) has a few that can.
+It also helps if your CRM can show which deals came through a partner. If yours can't, our guide to [CRMs for startups](/blog/best-crm-for-startups/) covers a few that can. We hope your first ten accounts are the start of a long partnership.
 
 ```faq
 Q: What is co-selling?
-A: Two companies working on the same customer together, each selling its own product. They share what they know about the account, join meetings together and coordinate the offer.
+A: It's when two companies work on the same customer together, each selling its own product. They share what they know about the account, join meetings together and coordinate the offer.
 Q: What is the difference between co-selling and reselling?
 A: In co-selling, the customer buys from both companies. In reselling, the customer buys everything from the partner, who bought your product or earns a margin on it.
 Q: Do co-selling partners pay each other?
 A: Not always. If both make a sale, many agree on no fee. A fee makes sense when one partner introduces a customer and gets no sale out of it.
 Q: How do you find a co-selling partner?
-A: Ask your best customers what they bought just before and just after your product. The companies they name have the same buyers, and probably the same questions about yours.
+A: Ask your best customers what they bought just before and just after your product. The companies they name have the same buyers, and probably hear the same questions about products like yours.
 Q: What is a PRM?
-A: Partner relationship management software. It gives partners a login where they can register deals, find sales material and follow their leads. It's useful once you have many partners.
+A: It's partner relationship management software. Partners get a login where they can register deals, find sales material and follow their leads. It's useful once you have many partners.
 ```
 
 ```cta

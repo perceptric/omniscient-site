@@ -33,6 +33,16 @@ Every item in the right-hand column is a prediction based on past behavior, so i
 
 That's why it helps to look at your own history before you compare tools. It affects your results more than the product you choose.
 
+```graphic
+kind: rows
+# Rules or AI?
+> Start from the data you already have
+A few hundred contacts and a handful of emails a year | [= Rules] | There isn't enough history to predict from
+The same message for everyone, such as a receipt | [= Rules] | Nothing needs to be decided
+Years of repeat orders from many customers | [+ AI] | Past orders show who's likely to buy next
+Several products and very different customers | [+ AI] | It can match the message to each person's interest
+```
+
 ## An example from start to finish
 
 Say you sell industrial paint, such as floor coatings, rust primer and line marking for warehouses. You have 3,200 customers, mostly workshops and contractors. They reorder when they run out, and they often buy from whichever supplier is easiest to reach at that moment.

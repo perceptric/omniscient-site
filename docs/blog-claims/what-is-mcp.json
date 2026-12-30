@@ -1,7 +1,7 @@
 {
   "evidence_scope": "modelcontextprotocol.io introduction and Anthropic's announcement, both read; tryomniscient.com MCP page; the organ repair company is a worked example",
-  "checked": "2026-12-27",
-  "prices": false,
+  "checked": "2026-12-30",
+  "prices": true,
   "claims": [
     {
       "id": "definition",
@@ -22,16 +22,16 @@
       "evidence": "Sample count"
     },
     {
-      "id": "drawer",
-      "claim": "Everybody over 35 has a drawer of cables",
-      "status": "example",
-      "evidence": "A joke"
-    },
-    {
       "id": "omniscient",
-      "claim": "Works with Claude, ChatGPT, Cursor and apps that support remote MCP servers; one address; owner or admin approves; read only or read and write; add notes, update deals",
+      "claim": "Works with Claude, ChatGPT, Cursor and apps that support remote MCP servers; one address; owner or admin approves; read only or read and write; add notes, update deals; a connection can be turned off at any time",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/mcp/"
+    },
+    {
+      "id": "omni-price",
+      "claim": "MCP on every plan from $39 per seat a month billed yearly; asking Otto on Pro",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (read December 29, 2026)"
     }
   ]
 }

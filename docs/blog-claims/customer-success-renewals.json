@@ -28,12 +28,6 @@
       "evidence": "https://tryomniscient.com/for/customer-success/"
     },
     {
-      "id": "omniscient-workflow",
-      "claim": "Workflows start on a stage or field change, new record, booked meeting, email, schedule or webhook, and can send template emails, wait, branch on a reply and alert the owner in Slack",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/product/workflows/"
-    },
-    {
       "id": "omniscient-ask",
       "claim": "You can ask Omniscient about any deal or account in plain words, get a list of deals, and see the quote and date behind an answer",
       "status": "supported",
