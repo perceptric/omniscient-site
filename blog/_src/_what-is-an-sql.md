@@ -11,25 +11,19 @@ summary: "What makes a lead sales qualified, five leads to practice on, a handov
 
 # What Is a Sales Qualified Lead (SQL)?
 
-It's 10 AM and your calendar says "Demo, qualified lead". You've ironed a shirt. You've got your slides open.
+A sales team has limited time for calls and demos, so it helps to know which leads are ready for one. The sales qualified lead, or SQL, is the label many teams use for that. It only works when everyone agrees on what it means.
 
-By 10:04, you've learned that the man on the call is lovely, that he doesn't have a company, and that he was hoping you're hiring.
-
-So who decided he was qualified? And qualified for what?
-
-It's a fair question, because every team seems to use the word a little differently. In this post, I'll explain what a sales qualified lead is and how you can tell when you've got one. We'll look at five leads and decide on each of them. Then I'll show you how to pass one to a coworker, and which numbers tell you if it's all working.
-
-(If you came here for the SQL that talks to databases, you're in the wrong place, but you're welcome to stay.)
+This guide gives you a clear definition and four questions for deciding whether a lead qualifies. You'll practice on five example leads, then see how to hand one over to a colleague and which numbers show that your process is working.
 
 ## What is an SQL in sales?
 
 **A sales qualified lead (SQL) is a person or company that someone in sales has talked to and thinks is worth pursuing. They have a problem you can solve, they're able to buy, and they want to do something about it soon.**
 
-The "talked to" part matters most. Before that conversation, you're guessing based on a job title and a few clicks. Afterward, you know what they told you.
+The conversation is what separates an SQL from earlier stages. Before it, you're estimating interest from a job title and a few clicks. Afterward, you can rely on what the person told you.
 
 ## What makes a lead sales qualified?
 
-Every company draws the line somewhere else, but most of them want a yes to these four questions:
+Every company draws the line in a slightly different place, but most want a yes to these four questions:
 
 ```graphic
 kind: cards
@@ -40,44 +34,42 @@ person | Can they buy? | They decide, or they can bring in the person who does
 clock | Is there a reason to act soon? | Something happens if they wait
 ```
 
-If you get four yeses, you've got an SQL.
+If you have four yeses, you have an SQL. With three, the missing answer tells you what to do next:
 
-With three, look at the one that's missing:
-
-- **No reason to act soon:** Ask when it'll matter, and put that date in your calendar.
+- **No reason to act soon:** Ask when it will matter, and put that date in your calendar.
 - **No clear problem:** Go back and ask what made them get in touch.
 - **Can't buy:** Ask who else should join the next call.
-- **Not a good match:** Be honest, and point them to something that suits them better.
+- **Not a good match:** Tell them so, and suggest something that would suit them better.
 
-You don't need to read these out like a form. If you ask "what's going on at the moment?" and let people talk, you'll often hear two or three answers in one go.
+You don't need to ask the four questions word for word. An open question such as "what's going on at the moment?" often brings out two or three of the answers, and it feels more natural for the other person.
 
 ## Is this lead an SQL? 5 examples
 
-Let's practice. Say you sell training software to hotel groups, and these five people came in this week:
+Say you sell training software to hotel groups, and these five leads came in this week:
 
 ```graphic
 kind: rows
 # SQL or not yet?
 "We're opening six hotels by June and we can't train people fast enough." | [+ SQL] | There's a problem, a size, and a date in one sentence
-An HR director books a demo, then says it's "research for next year" | [~ Not yet] | She's the right person, but nothing's pushing her
-A trainer at a group with 90 hotels loves it, but has to ask his boss | [~ Almost] | The need is real, so invite the boss
-Someone who's read your whole blog and never answered an email | [~ Not yet] | Nobody's talked to them, so you don't know
-The owner of a four-room guesthouse who wants to start tomorrow | [- Wrong size] | She's ready, but this is built for groups
+An HR director books a demo, then says it's "research for next year" | [~ Not yet] | She's the right person, but there's no reason to act now
+A trainer at a group with 90 hotels likes it, but has to ask his boss | [~ Almost] | The need is real, so invite the boss
+Someone who has read your whole blog and never answered an email | [~ Not yet] | Nobody has talked to them, so you don't know
+The owner of a four-room guesthouse who wants to start tomorrow | [- Wrong size] | She's ready, but the product is built for groups
 ```
 
-The HR director is the tricky one. She asked for a demo! That feels like a sure thing, and you should always answer a demo request quickly.
+The HR director is the hardest one to judge. A demo request is a strong sign of interest, and it always deserves a quick answer. You only find out whether there's a real project once you're talking, though.
 
-But asking for a demo means she's interested. You only find out if it's a real project once you're talking. In her case, you could say "next year sounds good, what has to happen before then?" and call her back in the fall.
+In her case, you could ask, "What has to happen before next year?" and agree to speak again in the fall. That keeps the relationship going without adding a deal to your forecast too early.
 
-And please be extra nice to the guesthouse owner. She was the most excited person all week.
+The guesthouse owner deserves a helpful reply as well. A short note that explains who the product is for, with a suggestion that fits her size, saves her time and leaves a good impression.
 
 ## What's the difference between a lead, an MQL, an SQL, and an opportunity?
 
-These are steps on the same path. A lead becomes an MQL, then an SQL, and then hopefully a customer.
+These are steps on the same path. A lead becomes an MQL, then an SQL, and some SQLs become customers.
 
-MQL means marketing qualified lead. That's someone who looks like a good match and has shown interest, but sales hasn't talked to them yet.
+MQL means marketing qualified lead. That's someone who looks like a good match and has shown interest, but hasn't spoken with sales yet.
 
-Here's one month at our training software company:
+Here's one month at the training software company from the example:
 
 ![Bars showing one month of leads: 300 leads, 60 marketing qualified, 24 sales qualified and 6 customers](path.svg "One month at a training software company")
 
@@ -86,32 +78,28 @@ Here's one month at our training software company:
 | Lead | Their name, and how to reach them | 300 |
 | MQL | They're a good match and they've shown interest | 60 |
 | SQL | You've talked, and the need is real | 24 |
-| Customer | They signed! | 6 |
+| Customer | They've signed | 6 |
 
-Some teams add "opportunity" after SQL. That's usually when there's a price to talk about. Other teams create the opportunity as soon as a lead becomes an SQL, so ask how yours does it.
+Some teams add "opportunity" after SQL, usually once there's a price to discuss. Others create the opportunity as soon as a lead becomes an SQL, so check how your team does it.
 
-You don't have to use all of these. If your sales team is you and one other person, "new" and "real" would work fine. The labels help once one person finds the leads and another one sells to them.
+You don't have to use every stage. If two people handle all your sales, "new" and "qualified" may be enough. The extra labels start to help when one person finds the leads and another one sells to them.
 
 ## Who decides if a lead is an SQL?
 
-Sales does. In a bigger team, there are usually two people involved:
+Sales makes the decision. In a bigger team, two people are usually involved:
 
 1. **A sales development rep (SDR)** has the first conversation and checks the four questions.
-2. **An account executive (AE)** takes over from there and runs the deal. They can also say "sorry, this one isn't ready" and send it back.
+2. **An account executive (AE)** takes over from there and runs the deal. They can also send the lead back if it isn't ready.
 
-That second step is worth having. Some teams call it a "sales accepted lead", which gives you one more abbreviation to forget. All it means is that the AE looked at it and said yes.
+The second step is worth having, because it gives both people the same standard to work to. Some teams call a lead that has passed it a "sales accepted lead". It means the AE has reviewed the lead and agreed to work on it.
 
-If you're on your own, you're both people. Try waiting until the next morning before you mark something as an SQL. You'd be surprised how different a "great call" looks after breakfast.
+If you do both jobs yourself, try waiting until the next morning before you mark a lead as an SQL. It's easier to judge a call fairly once the first enthusiasm has settled.
 
 ## How do you hand over an SQL?
 
-Say an SDR has a really good chat with Marisol, who runs operations at a group of hotels. She explains everything. She's told that a colleague will be in touch.
+A good handover means the customer never has to explain everything twice. Say an SDR has a detailed call with Marisol, who runs operations at a group of hotels, and tells her a colleague will be in touch. If that colleague calls five days later and asks her to describe her company, she has to start again, and she may wonder whether anyone was listening.
 
-Five days later, the colleague calls and says, "So, tell me a bit about your company!"
-
-Poor Marisol. She already did that, and now she has to do it again for someone who sounds like he's never heard of her.
-
-You can avoid this with a short note. Here's one you can copy:
+A short note prevents this. Here's one you can copy:
 
 > **Marisol Vega, Head of Operations, 14 hotels**
 >
@@ -121,71 +109,69 @@ You can avoid this with a short note. Here's one you can copy:
 >
 > **Who's involved:** Marisol decides. Leo in finance has to approve anything over $15,000.
 >
-> **What they've tried:** Videos in a shared folder. Nobody watched them.
+> **What they've tried:** Videos in a shared folder. Few people watched them.
 >
 > **Next step:** Call on Thursday at 2 PM, already booked. She wants to see what a new receptionist would do on day one.
 
-Now the second call can start with, "I heard you lose a manager for half of every opening. Is that still happening?"
+Now the second call can start with, "I heard you lose a manager for half of every opening. Is that still happening?" Marisol can tell right away that her time was well spent.
 
-I'd be pretty happy to get that call.
+Two habits make the handover smoother still:
 
-Two more things that help:
+- **Book the next call before you hang up.** Finding a time by email later takes longer, and some leads go cold while you wait.
+- **Join for the first five minutes.** You can introduce your colleague and confirm the main points, then leave them to continue.
 
-- **Book the next call before you hang up.** It's much harder to find a time by email later.
-- **Join for the first five minutes.** You introduce your colleague, everyone says hi, and then you can go.
+### What if nobody has time to write the note?
 
-### What if nobody writes the note?
+This is common on days with several calls in a row, and details are easy to lose by the afternoon. Software can help here.
 
-It happens. You finish one call, the next one starts, and by lunch you can't remember which hotel group had the shared folder.
+[Omniscient](/product/meetings/) is a CRM that can write up your calls from the transcript, including the next steps, on its Pro plan. Everything about a customer stays on one page, so whoever takes over can read it first or [ask a question about it](/product/ask-ai/):
 
-That's a good job for software. We make a CRM called [Omniscient](/product/meetings/), and on Pro it can write up your calls from the transcript, including the next steps. Everything about a customer stays on one page, so whoever takes over can read it first or [just ask](/product/ask-ai/):
+![The Lumen Health record in Omniscient with a brief at the top and facts from past conversations, each with the customer's own words](/assets/blog/product/company-record.webp "A company record in Omniscient, with a brief and what the customer said")
 
-![The Lumen Health record in Omniscient with a brief at the top and facts from past conversations, each with the customer's own words](/assets/blog/product/company-record.webp "The brief, and what the customer said, ready for whoever calls next")
-
-A shared document works too, as long as people open it.
+A shared document also works for a small team, as long as everyone gets into the habit of opening it before a call.
 
 ## Which SQL numbers should you track?
 
-You could track dozens of things. I'd start with three.
+Three numbers are enough to start with.
 
 ### 1. How many MQLs become SQLs
 
-In our month, 24 of the 60 MQLs turned out to be real. That's 24 ÷ 60 = 40%.
+In the example month, 24 of the 60 MQLs were qualified. That's 24 ÷ 60 = 40%.
 
-If your number drops, something changed. Maybe marketing is sending people who don't fit, or maybe you're calling them so late that they've forgotten who you are.
+If your number drops, look at two things first. Marketing may be sending leads that don't fit, or sales may be calling so late that people have lost interest.
 
 ### 2. How many SQLs become customers
 
-Here it's 6 out of 24, so 25%.
+Here it's 6 out of 24, or 25%.
 
-If it's really low, people are probably being marked as SQLs too early. And if it's really high, you might be too strict. You could be turning down people who'd have bought with a little help.
+A very low rate usually means leads are being marked as SQLs too early. A very high one can mean you're too strict, and you may be turning down people who would have bought with a little more help.
 
 ### 3. How long it takes you to call
 
-Count the time from when someone raises their hand to when you talk to them. You can improve this one today, and it doesn't cost anything.
+Measure the time between someone getting in touch and your first conversation. This is often the easiest number to improve, since it depends mostly on your own routine.
 
-It's a good idea to look at the first two together. Let's say the team gets a bonus for each SQL. Suddenly there are 48 SQLs a month, and it looks amazing. But if you still have 6 customers at the end, then 6 ÷ 48 is 12.5%, and your AEs just sat through twice as many calls.
+Read the first two numbers together, because one can hide a problem in the other. Say the team starts earning a bonus for each SQL, and the count rises to 48 a month. If you still have 6 customers at the end, then 6 ÷ 48 is 12.5%. Your AEs have taken twice as many calls for the same result.
 
 ## What are some common mistakes with SQLs?
 
-Almost every sales team has done at least one of these:
+Most of these are easy to fix once you've noticed them:
 
-- **Being a bit too hopeful.** You liked them, they liked you, and you marked it as an SQL. Then your forecast is full of nice people who aren't buying.
-- **Keeping the label forever.** If their project got canceled, move them back. You can always change it again.
-- **Asking everything at once.** You need four answers, but you've got a whole call to get them. Nobody enjoys four questions in the first two minutes.
-- **Writing "qualified" and nothing else.** Your colleague will have to start from the beginning, and so will the customer.
+- **Qualifying on a good feeling.** A friendly call isn't proof of a need. If you mark it as an SQL anyway, your forecast fills up with deals that won't close.
+- **Keeping the label forever.** If a project is canceled, move the lead back a stage. You can qualify it again when things change.
+- **Asking everything at once.** You have a whole call to get four answers, so spread the questions out and follow what the person tells you.
+- **Writing "qualified" with no details.** Your colleague then has to start from the beginning, and so does the customer.
 
 ## Final thoughts
 
-An SQL is a lead you've talked to and believe in, and you can explain why.
+An SQL is a lead you've spoken with, and you can explain why it's worth pursuing.
 
-That's a nice little test, too. Take the deal you're most excited about right now and try to fill in the handover note for it. Write down the problem, who's involved, the date, and the next step.
+To put this into practice, take the deal you feel best about and fill in the handover note for it: the problem, who's involved, the date and the next step. If you can complete it, you have an SQL. If something is missing, you know what to ask on your next call.
 
-If you can do it, great, you've got an SQL. If there's a gap, you know exactly what to ask on your next call. And you might get to keep the ironed shirt for someone who's buying.
+We hope this makes it easier to give your time to the people you can help most.
 
 ```faq
 Q: What does SQL stand for in sales?
-A: It stands for sales qualified lead. Someone in sales has talked to them and found out that they have a real need, they're able to buy, and they want to act soon.
+A: It stands for sales qualified lead. Someone in sales has talked to them and found out that they have a real need, they're able to buy, and they want to act soon. It's unrelated to SQL, the language used to query databases.
 Q: What is an example of a sales qualified lead?
 A: Say a hotel group tells you it's opening six hotels by June and can't train new staff fast enough. You're talking to the person who decides, and there's a date. That's an SQL.
 Q: What is the difference between a lead and an SQL?

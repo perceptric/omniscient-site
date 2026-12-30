@@ -11,31 +11,27 @@ summary: "What a sales quota is, the five types, how to set one your team believ
 
 # What Is a Sales Quota? Types and How to Set One
 
-You get a fitness watch as a present, and it tells you to walk 10,000 steps a day.
+Setting a sales quota means finding a number that covers what the company needs and that your team can realistically reach. When people understand where that number came from, it helps them plan their week. When it looks random, they tend to stop paying attention to it.
 
-It's never met you. It doesn't know that you sit in a van for a living, or that your left knee clicks. But every evening it buzzes and lets you know you've failed. After about two weeks, the watch goes in a drawer.
-
-A bad sales quota feels just like that. Somebody picks a nice round number, sends it to the team in January, and by April half of them have stopped looking at it.
-
-A good one is different. People know where the number came from, they think they can reach it, and it helps them plan their week. So that's what we'll do here. I'll explain what a sales quota is and which types there are, and then we'll set one together for a small team, with all the math.
+This guide explains what a sales quota is and compares the five main types. Then you'll set one for a three-person team, with all the math shown, so you can repeat the steps with your own figures.
 
 ## What is a sales quota?
 
 **A sales quota is the amount a salesperson or a team is expected to sell in a set period, such as a month, a quarter, or a year.**
 
-Let's say your quota is $75,000 a quarter. If you sell $60,000, you're at 80% of quota. If you sell $90,000, you're at 120%, and people start asking you for tips.
+Say your quota is $75,000 a quarter. If you sell $60,000, you're at 80% of quota. If you sell $90,000, you're at 120%.
 
-Part of a salesperson's pay often depends on it. That's why this number matters so much to people. It can decide if they're fixing the car this spring or next spring.
+Part of a salesperson's pay often depends on this number, so it affects their household budget as well as the company's. That's a good reason to set it with care.
 
 ### Is a quota the same as a target?
 
-Most people use the two words for the same thing, and nobody will correct you.
+Many people use the two words for the same thing, and that's fine in everyday conversation.
 
-When a company does separate them, the **target** is what the whole business wants to sell. The **quota** is one person's share of it. So the company has a target of $1,200,000, and Rob has a quota of $80,000 a quarter.
+When a company does separate them, the **target** is what the whole business wants to sell, and the **quota** is one person's share of it. For example, the company could have a target of $1,200,000 a year, while one salesperson has a quota of $80,000 a quarter.
 
 ## What are the types of sales quotas?
 
-You can count money, but you can also count other things. These are the five you'll run into:
+Money is the most common thing to count, but it isn't the only one. These are the five types you're most likely to see:
 
 | Type | What you count | Example | Good for |
 |---|---|---|---|
@@ -45,15 +41,15 @@ You can count money, but you can also count other things. These are the five you
 | Activity | Work done | 15 meetings a month | New people, and reps who only book meetings |
 | Combination | Two of these together | $80,000 plus 5 new customers | When you want new customers as well as sales |
 
-If you're not sure, go with revenue. It's easy to understand and it's easy to check.
+If you're not sure which to choose, start with revenue. It's easy to understand and easy to check.
 
-I'd use an activity quota for someone's first few months. A new person can decide how many people they call today. They can't decide how many of them say yes, at least not yet.
+An activity quota works well for someone's first few months. New salespeople can control how many people they call today, but they can't yet control how many of them buy.
 
-And try to stop at two. Once you give people four things to aim for, everyone picks the one they like the most and forgets the rest.
+Try to count two things at most. With four goals at once, people have to guess which one matters, and they'll often favor the one that comes most easily to them.
 
 ## How do you set a sales quota?
 
-There are two directions to come from. You start with what the company needs, and you work down. Then you start with what one person can really do, and you work up. If the two numbers meet, great. If they don't, you've just found out something important.
+You work out the number from two directions. First, start with what the company needs and work down. Then start with what one person can sell and work up. If the two results are close, you have a sound quota. If they aren't, you know how big the gap is while there's time to plan for it.
 
 ```graphic
 kind: cards
@@ -65,39 +61,39 @@ team | 4. Split it | Who gets which share?
 call | 5. Talk about it | Show each person the math
 ```
 
-For the example, say you rent equipment to film crews: lights, cameras, and those enormous fans that make it look windy. You've got three salespeople, Ines, Rob, and Kim. Next year you'd like to sell $1,200,000.
+For the example, say you rent cameras and lights to film crews. You have three salespeople, and next year you'd like to sell $1,200,000.
 
 ### Step 1: Start with what the company needs
 
 $1,200,000 a year is $300,000 a quarter.
 
-But some of that comes in by itself. There's a studio that books the same lights every spring, and nobody has to sell them anything. Let's say that's worth $75,000 a quarter.
+Some of that is repeat business that arrives without much selling, such as a studio that books the same lights every spring. In this example, repeat bookings are worth $75,000 a quarter.
 
-So your team needs to bring in the rest: $300,000 - $75,000 = **$225,000 a quarter**.
+Your team needs to bring in the rest: $300,000 - $75,000 = **$225,000 a quarter**.
 
 ### Step 2: Work out what one person can sell
 
-Now forget about that number for a minute and look at last year. You're looking for three things:
+Now set that number aside and look at last year's results. You need three figures:
 
 - **Opportunities:** How many serious chances to sell did each person get? Say it's 20 a quarter.
-- **Win rate:** How many of those did they win? Say it's 30%, so that's 6 bookings.
-- **Average deal:** How much was a normal booking? Say it's $11,000.
+- **Win rate:** What share of those did they win? Say it's 30%, which makes 6 bookings.
+- **Average deal:** How much was a typical booking worth? Say it's $11,000.
 
-Then you multiply them:
+Then multiply them:
 
 20 opportunities × 30% × $11,000 = **$66,000 per person**
 
 For three people, that's $198,000 a quarter.
 
-If you don't have a year of numbers yet, use what you've got and call it a first guess. You can fix it after a quarter.
+If you don't have a full year of numbers yet, use what you have and treat the result as a first estimate. You can correct it after a quarter.
 
 ### Step 3: Look at the gap
 
-You need $225,000. Your team can sell about $198,000. So you're **$27,000 short**.
+You need $225,000, and your team can sell about $198,000. That leaves you **$27,000 short**.
 
-It's a really useful thing to know in December, while you can still do something about it. If you'd just added 20% to last year and sent an email, you'd have found out in June.
+This is why working from both directions is worth the extra time. If you'd simply added 20% to last year's number, you might not have noticed the shortfall until the middle of the year. In December, you can still act on it.
 
-You've got a few ways to close a gap like this one:
+There are several ways to close a gap like this one:
 
 - Get more opportunities
 - Win more of the ones you have
@@ -105,98 +101,94 @@ You've got a few ways to close a gap like this one:
 - Add another person
 - Lower the target
 
-In our example, say you run some ads and get 8 more good inquiries a quarter. At a 30% win rate, that's about 2.4 more bookings. And 2.4 × $11,000 is $26,400, so you're almost there.
+Say you decide to run ads and expect 8 more good inquiries a quarter. At a 30% win rate, that's about 2.4 more bookings. And 2.4 × $11,000 is $26,400, which closes nearly all of the gap.
 
-Now the number has a plan behind it. If the ads don't happen, you'll also know exactly why the number is in trouble.
+The quota now has a plan behind it. If the ads are delayed, you'll also know which part of the number is at risk and by how much.
 
 ### Step 4: Split it between people
 
-The quick way is to divide $225,000 by three. That's $75,000 each, and it looks very fair on paper.
+The quick way is to divide $225,000 by three, which gives everyone $75,000. That's simple, but it ignores experience. In this team, one person has six years of contacts at the big studios and another started last month.
 
-But Kim started last month. She's still learning which fan is which. And Ines has been there for six years and knows everyone at the big studios.
-
-So I'd do this:
+A split based on each person's situation is more realistic:
 
 ```graphic
 kind: table
 # One team, three different quotas
 Who | Their situation | Quota a quarter
-Ines | Six years here, looks after the big studios | [= $95,000]
-Rob | Two years here, works with small productions | [= $80,000]
-Kim | Started last month | [~ $50,000]
+Senior rep | Six years here, looks after the big studios | [= $95,000]
+Second rep | Two years here, works with small productions | [= $80,000]
+New rep | Started last month | [~ $50,000]
 ```
 
-$95,000 + $80,000 + $50,000 = $225,000. It's the same total, and everybody has a real chance.
+$95,000 + $80,000 + $50,000 = $225,000. The total is the same, and each person has a fair chance of reaching their number.
 
-You might be thinking, "Isn't that unfair to Ines?" It could be, if you don't talk to her about it. She's carrying part of Kim's share while Kim learns, so say that out loud, and make sure her pay reflects it. Then lower her share again when Kim is up to speed.
+The senior rep is covering part of the new rep's share here, so talk about it openly and make sure their pay reflects it. Once the new rep is fully trained, you can even out the split again.
 
 ### Step 5: Talk it through with each person
 
-Please don't send this one by email.
-
-Sit down with Rob for twenty minutes and show him the math. You could say something like:
+A short conversation works better than an email, because people can ask questions and tell you what you've missed. Set aside twenty minutes with each person and show them the math. You could start like this:
 
 > You had 21 opportunities last quarter and you won 7 of them. That's where this number comes from. What would make it hard to do that again?
 
-Then listen. Maybe he'll tell you that two of his regular customers are taking the summer off. It's a lot better to hear that now than in September.
+Then listen to the answer. You might learn that two regular customers have no projects planned for the summer. If you hear that now, you can adjust the quota or the plan before the quarter starts.
 
-People will work really hard for a number they've checked themselves.
+People are also more likely to commit to a number when they've checked the math themselves.
 
 ## Should you add a cushion?
 
-Yes, a small one.
+Yes, a small one is sensible.
 
-Your three quotas add up to exactly $225,000. For that to work, all three people have to hit their number every single quarter. But someone will get the flu, or a big shoot gets canceled because of actual wind.
+The three quotas in the example add up to exactly $225,000. To reach that, all three people have to hit their number every quarter, and it's normal for someone to be ill or for a large booking to be canceled.
 
-So don't spend all of it before it's there. If the quotas add up to $225,000, you could plan your costs around $200,000. Then one bad month is annoying, and that's all it is.
+So leave some room in your budget. If the quotas add up to $225,000, you could plan your costs around $200,000. A weak month is then much easier to absorb.
 
-Tell the team you're doing this. If they find out by accident, they'll wonder what else is padded.
+Let the team know you're doing this and why. If they find out by chance, they may wonder whether you've padded other numbers too.
 
 ## What should you do when someone misses their quota?
 
-It depends on how many people missed it.
+Start by looking at how many people missed it, because that usually points to the cause.
 
-**If it's one person,** find out where it goes wrong. Do they get too few opportunities? Or do they get plenty and lose them all after the price comes up? Those are two very different problems, and "try harder" doesn't fix either of them.
+**If one person missed it,** find out which step is holding them back. They may be getting too few opportunities, or they may be losing deals once the price comes up. The first calls for more leads and the second calls for coaching, so it helps to know which it is.
 
-**If it's nearly everyone,** it's probably the number. Or something changed in the market. Go back to step 2 with fresh figures.
+**If nearly everyone missed it,** the number itself is probably too high, or something in the market has changed. Go back to step 2 with fresh figures.
 
-**If everyone beats it by the middle of February,** the quota was too low. That's okay. Say well done, and set a better one next time. But leave this one alone. If you raise the number because people did well, they'll make sure not to do that again.
+**If everyone passes it by the middle of February,** the quota was too low. Thank the team and set a more accurate one next time, but leave the current one in place. Raising a quota because people did well teaches them to hold back.
 
-Here's how I'd judge it: over a full year, most of the team should get there, and it should take some work.
+As a rule of thumb, most of the team should reach the quota over a full year, and it should take real effort.
 
 ## How can a quota go wrong?
 
-People do what you count. So before you announce anything, think about what your quota is really asking for:
+People focus on whatever you count, so a quota can encourage behavior you didn't intend. Before you announce one, check it against these four common side effects:
 
 ```graphic
 kind: rows
-# What you count is what you get
-> Four quotas and how they can backfire
-Only revenue | [~ Watch discounts] | Someone gives 40% off on the last day of March
-Only calls | [~ Watch quality] | You get a lot of very short calls
-Only new customers | [~ Watch your regulars] | The studio that books every spring stops hearing from you
-Nothing paid below 100% | [~ Watch the last weeks] | Someone at 60% gives up and saves their deals for next quarter
+# What you count shapes how people sell
+> Four quotas and their possible side effects
+Only revenue | [~ Watch discounts] | Someone gives 40% off on the last day of March to reach the number
+Only calls | [~ Watch quality] | People make many short calls that don't lead anywhere
+Only new customers | [~ Watch your regulars] | Existing customers hear from you less often
+Nothing paid below 100% | [~ Watch the last weeks] | Someone at 60% saves their deals for next quarter
 ```
 
-You can fix most of this. Pay something for every step along the way, so 85% is still a lot better than 60%. And have a look at how people sold, as well as how much.
+You can prevent much of this with how you pay. If commission grows at every step, reaching 85% is still worth a lot more than reaching 60%, so people keep going. It also helps to review how deals were won along with how much they brought in.
 
-## How do you track quota without nagging people?
+## How do you track quota progress?
 
-"So, how are we doing against the number?" Nobody likes being asked that, and I don't think anybody enjoys asking it.
+Good tracking depends on up-to-date deals. When every deal shows its current stage and amount, you can see what's been won, what's still open and how far each person has to go, without asking for a separate report.
 
-You won't need to if your deals are up to date. Then you can see what's been won, what's still open, and how far everyone has to go. For three people, a shared spreadsheet is fine, as long as somebody updates it.
+For three people, a shared spreadsheet can do the job as long as someone updates it every week.
 
-If nobody does, a CRM can help. We make one called [Omniscient](/product/meetings/). On the Pro plan, it suggests changes to a deal's stage and amount from what the customer said on the call. So Rob spends less time on updates, and your board looks like real life.
+If those updates keep slipping, a CRM can take over some of the work. [Omniscient](/product/meetings/), for example, is an agentic CRM for B2B teams. On its Pro plan, it suggests changes to a deal's stage and amount based on what the customer said on the call. That means less typing for your team and a board that stays closer to the real state of each deal. If you have only a few deals open at a time, the spreadsheet is likely enough for now.
 
 ![The pipeline board in Omniscient with deals by stage](/assets/blog/product/pipeline-board.webp "Every open deal by stage, so you can see what's left to win")
 
-Then you can use your weekly chat with Kim for something better, like the studio that can't make up its mind.
+With the numbers already in view, you can use your weekly check-ins to talk about specific deals and where people need help.
 
 ## Final thoughts
 
-If you only take one thing from this, make it the little sum from step 2: opportunities × win rate × average deal.
+The most useful part of this process is the calculation in step 2: opportunities × win rate × average deal. It tells you what a person can reasonably sell, and it shows which of the three figures to work on if the answer is too low.
 
-Try it for one person on your team, or for yourself. If the answer is close to the quota, you're in good shape. If it's miles away, you know which three numbers to talk about, and you can do that before anyone puts their watch in a drawer.
+Try it for one person on your team, or for yourself. If the result is close to the current quota, you're in good shape. If it's far off, you now have a clear place to begin the conversation, and we hope it leads to a number your whole team feels good about.
 
 ```faq
 Q: What is a sales quota?

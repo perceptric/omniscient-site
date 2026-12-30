@@ -76,7 +76,7 @@
     },
     {
       "id": "example",
-      "claim": "The branding studio with 12 clients, companies with 50 to 300 people, choosing 20 people, 90 days, the ten minute habit and a hundred a year are illustrations or advice",
+      "claim": "Companies with 50 to 300 people, ten proposals a month, the 90 day renewal window, a hundred companies a year (2 x 52) and the sample message are illustrations or advice",
       "status": "example",
       "evidence": "In the text"
     },
@@ -169,6 +169,24 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "monday-packs",
+      "claim": "monday CRM sells seats in packs of 3, 5, 10 and up, so four people pay for five seats",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (docs/blog-tool-facts.md, read December 27, 2026)"
+    },
+    {
+      "id": "folk-accounts",
+      "claim": "folk Standard syncs 1 account a member and Premium 5, and a WhatsApp account counts as one",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (docs/blog-tool-facts.md, read December 26, 2026)"
+    },
+    {
+      "id": "streak-seats",
+      "claim": "Streak has no view-only price: every user on the team is a paid seat",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing (docs/blog-tool-facts.md, read December 26, 2026)"
     }
   ]
 }

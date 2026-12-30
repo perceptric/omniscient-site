@@ -1,6 +1,6 @@
 {
   "evidence_scope": "Affinity's pricing page, the pricing pages of the 11 tools, Attio's Union Square Ventures story, Clarify's venture capital page and Dex for Teams page. 4Degrees and DealCloud pages could not be opened",
-  "checked": "2026-12-27",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "affinity",
@@ -76,9 +76,9 @@
     },
     {
       "id": "usv",
-      "claim": "Union Square Ventures moved from a legacy CRM to Attio",
+      "claim": "Union Square Ventures moved from legacy CRMs to Attio and built custom objects for events and talent searches",
       "status": "supported",
-      "evidence": "https://attio.com/customers/usv"
+      "evidence": "https://attio.com/customers/union-square-ventures (read December 30, 2026)"
     },
     {
       "id": "clarifyvc",
@@ -106,7 +106,7 @@
     },
     {
       "id": "example",
-      "claim": "A private equity firm of eight; a firm with 80 people; ten mandates a year; a new fund with 60 companies; an advisor with 20 years of contacts",
+      "claim": "A firm of eight; ten mandates a year; a new fund with two partners and 60 companies; an advisor with 20 years of contacts; trying two tools with the same ten companies",
       "status": "example",
       "evidence": "Sample firms"
     },
@@ -127,6 +127,66 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "attio-features",
+      "claim": "Attio: workflows, Ask Attio, enrichment and MCP on every plan; Governance add-on with SSO is $30 a seat a month on Pro; the 80% startup discount is for up to 10 seats",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing, logged in docs/blog-tool-facts.md"
+    },
+    {
+      "id": "dex-teams-features",
+      "claim": "Dex for Teams: shared timeline, private or shared notes, full email or subject lines only, LinkedIn refresh about every two days, MCP; 50 research credits a month on Team",
+      "status": "supported",
+      "evidence": "https://getdex.com/teams/ (read December 30, 2026) and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "clarify-vc-features",
+      "claim": "Clarify: fund and LP are native objects in the venture setup; pass history; assistant answers from the firm records; a dedicated CSM handles migration from Affinity",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/industries/venture-capital (read December 30, 2026)"
+    },
+    {
+      "id": "salesforce-features",
+      "claim": "Salesforce: Slack and automatic sync on Starter; deal scoring and call insights from Core; API access $25 a user a month extra on Pro Suite; products can be added or plans upgraded at any time",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/, logged in docs/blog-tool-facts.md"
+    },
+    {
+      "id": "streak-features",
+      "claim": "Streak: 20 AI credits a user on Pro and 150 on Pro+; setup help, import and training on paid plans; former employee email history kept from Pro+; MCP on paid plans",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing, logged in docs/blog-tool-facts.md"
+    },
+    {
+      "id": "copper-features",
+      "claim": "Copper: Google Contacts and Drive sync, task automation on every plan; won and lost tracking, bulk email, reports, Slack, QuickBooks and DocuSign from Professional; email series on Business",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing, logged in docs/blog-features.md"
+    },
+    {
+      "id": "twenty-features",
+      "claim": "Twenty: 1 workflow credit a user a month on Pro, extra packs from $20 a month; call recording 10 hours and record permissions from Organization",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing, logged in docs/blog-tool-facts.md"
+    },
+    {
+      "id": "notion-billing",
+      "claim": "Notion: the $10 and $20 seat prices are for yearly billing; Notion Agent, Notetaker, single sign-on and row-level access on Business",
+      "status": "supported",
+      "evidence": "https://www.notion.com/pricing, price data in the page: Plus $120 a year, Business $240 a year (read December 30, 2026)"
+    },
+    {
+      "id": "nimble-features",
+      "claim": "Nimble: Prospector extension, Google and Microsoft sync, AI Sequences, workflows, MCP, support by chat and email with daily live Q&A sessions",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/, logged in docs/blog-features.md"
+    },
+    {
+      "id": "affinity-60-days",
+      "claim": "Affinity says most firms are fully live within 60 days",
+      "status": "supported",
+      "evidence": "https://www.affinity.co/pricing (read December 30, 2026)"
     }
   ]
 }

@@ -5,29 +5,27 @@ target_keyword: "sales prospecting"
 meta_description: "Sales prospecting is finding people who might buy from you and starting a conversation. See seven methods, a weekly plan with real sums, and what to say first."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "What sales prospecting is, seven ways to do it, and how many people you really need to contact."
 ---
 
 # What Is Sales Prospecting? Methods and Examples
 
-Most people don't like prospecting. You're reaching out to people who've never heard of you, and most of them won't reply.
+If you'd like a steadier flow of new customers, prospecting is the habit that gets you there. The deals you close in April often started as names on a list in January, so the work you do this month shapes the sales you make next season.
 
-But if you skip it, you'll feel it a few months later. The deals you close in April usually started as a name on a list in January.
+It can feel uncomfortable at first, because you're contacting people who don't know you and most won't reply. A clear plan makes it much more manageable, and an hour a day is enough for many small teams.
 
-The good news is that it doesn't have to take up your whole day. And you definitely don't need to make a hundred cold calls before lunch.
-
-In this post, I'll go over what sales prospecting is, seven ways to do it, and how to work out how many people you really need to contact. I've also added an example email you can borrow.
+This guide covers what sales prospecting is, seven ways to do it, and how to work out how many people you need to contact. You'll also find an example email to adapt and a weekly plan to follow.
 
 ## What is sales prospecting?
 
 **Sales prospecting is finding people who could become customers and starting a conversation with them.** You make a list of companies that would be a good fit, find the right person at each one, and reach out by email, phone, LinkedIn, or in person.
 
-The goal isn't to sell anything yet. You're just trying to get that first conversation.
+At this stage, the goal is a first conversation. Selling comes later, once you both know there's a problem worth solving.
 
 ### Leads vs prospects vs opportunities
 
-People mix these up all the time. Let's say you sell an app that helps restaurants plan their shifts:
+These three words are often used as if they mean the same thing, but they describe different points on the way to a sale. Say you sell an app that helps restaurants plan their shifts:
 
 | Term | What it means | Example |
 |---|---|---|
@@ -35,99 +33,101 @@ People mix these up all the time. Let's say you sell an app that helps restauran
 | Prospect | A lead you've checked, and they're a good fit | She runs four restaurants and plans shifts in Excel |
 | Opportunity | A prospect who's talking to you about buying | She asks how much it costs for 85 staff |
 
-Prospecting is how you get someone from the first row to the last one.
+Prospecting covers the path from the first row to the last one.
 
 ## 7 sales prospecting methods
 
-You don't need to do all seven of these. I'd pick two and do them every week.
+You don't need all seven. Choose two that suit your buyers and use them every week, because steady practice will teach you more than a brief try at each.
 
 ### 1. Cold email
 
-This is probably the most common one. You email someone who doesn't know you. It's cheap and you can do it whenever you want, which is also why everyone's inbox is full of bad ones.
+A cold email goes to someone who doesn't know you yet. It costs little, and you can send it at any time that suits you. The drawback is competition, since your buyer probably gets plenty of similar messages.
 
-To stand out, write about something they'd recognize. "I saw you're opening in Austin" is so much better than "I hope this finds you well".
+To stand out, start with something the reader will recognize about their own business. "Congratulations on the new Austin location" shows you've done some research, while "I hope this finds you well" could have been sent to anyone.
 
 ### 2. Cold calling
 
-A call gets you an answer right away. A lot of the time it's a no or a voicemail. But every now and then, someone says "we were just talking about this".
+A call can get you an answer right away, and you can ask a follow-up question while you have the person's attention. Expect many calls to end in a no or a voicemail, though, and plan your time around that.
 
-It works best with people who are already on the phone for work, like restaurant managers or builders. I probably wouldn't cold call a software engineer.
+Calling tends to suit people who already use the phone a lot for work, such as restaurant managers and builders. For people who spend the day in focused desk work, such as software engineers, email is usually a better first step.
 
 ### 3. LinkedIn
 
-LinkedIn is great for spotting who just changed jobs, who's hiring, and who's complaining about the exact thing you fix.
+LinkedIn helps you see who has changed jobs, who's hiring, and who's talking about a problem you solve. Each of those gives you a relevant reason to get in touch.
 
-Leave a useful comment or two before you message someone. That way they've at least seen your name before.
+Before you message someone, leave a thoughtful comment or two on their posts. Your name will then be familiar when your message arrives.
 
 ### 4. Referrals
 
-Ask a happy customer if they know anyone with the same problem. This is the warmest intro you'll ever get, and most people forget to ask.
+Ask a happy customer whether they know anyone with the same problem. An introduction from someone the buyer trusts gives you a much warmer start than a cold message.
 
-Try to be specific. "Do you know anyone else?" doesn't usually go anywhere. "Do you know another restaurant owner who's opening a second place?" gets you a name.
+A specific question is easier to answer. "Do you know anyone else?" is hard to think about on the spot, but "Do you know another restaurant owner who's opening a second place?" may bring a name to mind.
 
 ### 5. Events and communities
 
-This could be a trade show, a local meetup, or a Slack group for your industry.
+Trade shows, local meetups, and online groups for your industry all put you in the same place as your buyers.
 
-What matters is what you do the next day. Message each person about the one thing you talked about while they still remember you.
+Follow up the next day, while people still remember you. Mention the topic you discussed, so the message continues a real conversation.
 
 ### 6. People who already visited you
 
-Someone who looked at your pricing page twice this week is a much better bet than a stranger. The same goes for old trials, old quotes, and people who told you "not this year" last year.
+Someone who looked at your pricing page twice this week has shown more interest than a stranger, so contact them first. Past trials, old quotes, and people who said "not this year" last year belong on this list too.
 
 ### 7. Customers who changed jobs
 
-This one's my favorite. Someone who loved your product at their old company just started at a new one. They already know you, and they may have a new budget to spend.
+When someone who liked your product moves to a new company, they already know what you do and how you work. They may also have a budget of their own to spend.
 
-It's a short list, but it's a really good one.
+This list will be short, but it's one of the best places to begin because the trust is already there.
 
 ## How to do sales prospecting step by step
 
-Okay, now let's go over how to actually do it.
+Here's how to turn those methods into a routine, using the shift app as the example.
 
 ### Step 1: Decide who you're looking for
 
-Write down one sentence with the industry, the size, and a reason. For our shift app, that'd be "restaurant groups with 3 to 10 locations in Texas that are hiring floor staff".
+Write one sentence with the industry, the size, and a reason they'd need you now. For the shift app, that could be "restaurant groups with 3 to 10 locations in Texas that are hiring floor staff".
 
-The hiring part is important. It tells you they probably have the problem right now.
+The hiring detail matters because it suggests they're dealing with the problem today. That gives you better timing and something to write about.
 
 ### Step 2: Build a small list
 
-You only need about fifty companies to start with. For each one, find the person who has the problem and the person who pays for it. At a small restaurant group, that's usually the operations manager and the owner.
+About fifty companies is enough to start with. For each one, find the person who has the problem and the person who pays for the solution. At a small restaurant group, that's often the operations manager and the owner.
 
-You can do this by hand with LinkedIn and Google Maps, but it takes a while. In [Omniscient](/product/find-leads/), which is our tool, you can type that same sentence and get a list of people with their work emails. Then you pick who to keep.
+You can build the list by hand with LinkedIn and Google Maps, which costs nothing but takes time. A tool with lead finding can shorten the job. In [Omniscient](/product/find-leads/), for example, you type the sentence from step 1 and get a list of people with their work emails, then choose which ones to save.
 
 ![Otto returning a list of people who match a description, with names, job titles, companies and work emails](/assets/blog/product/otto-find-leads.webp "Type one sentence and get a list of people")
 
 ### Step 3: Find one thing about each company
 
-Spend about three minutes on each one. You're looking for a single detail you can mention, like a new location, a job post, or a review that says the service is slow on Fridays.
+Spend about three minutes on each company and look for one detail you can mention. A new location, a job post, or a review that mentions slow service on Fridays would all work.
 
-If you can't find anything in three minutes, just move on to the next one.
+If nothing turns up in three minutes, move on to the next company. The time limit keeps your research from taking over the hour you set aside for outreach.
 
 ### Step 4: Reach out more than once
 
-People are busy and they miss things. I'd plan for four or five messages over two or three weeks, using more than one channel. And try to add something new each time.
+People are busy, and a single message is easy to miss. Plan for four or five messages over two or three weeks, across more than one channel, and add something new each time so that every message is worth reading.
 
 Here's an example of a first email:
 
 > Hi Priya,
 >
-> I saw you're hiring floor staff for both the Austin and Dallas restaurants. When groups get to four sites, we often hear that planning next week's shifts takes up the whole of Sunday night.
+> I saw you're hiring floor staff for both the Austin and Dallas restaurants. When groups get to four sites, planning next week's shifts can take up most of an evening.
 >
 > We make an app that builds the schedule from staff availability. Would it be useful to see it with your Austin team as the example? Fifteen minutes is enough.
 >
 > Tom
 
-It's short, it's about her, and it's an easy thing to say yes to.
+It opens with her situation, explains the offer in one sentence, and ends with a small request that's easy to accept.
 
 ### Step 5: Write down what happened
 
-Note who replied, what they said, and when to try again. Something like "ask again in May, contract ends in June" is worth way more than ten new names. Just put it in your CRM and not on a sticky note.
+Record who replied, what they said, and when to try again. A note such as "ask again in May, contract ends in June" tells you exactly when a second message will be welcome.
+
+Keep these notes in your CRM or one shared spreadsheet, so you and your colleagues can find them months later.
 
 ## How many prospects do you need?
 
-This is where a little math helps. You start with how many customers you want and work backward.
+You can work this out by starting with the number of customers you want and counting backward.
 
 Say you want 2 new customers a month, and these were your numbers last year:
 
@@ -135,7 +135,7 @@ Say you want 2 new customers a month, and these were your numbers last year:
 - 1 in 2 first meetings became an opportunity
 - 1 in 25 people you contacted agreed to a meeting
 
-Here's how that works out:
+Here's the calculation:
 
 ```graphic
 kind: table
@@ -148,13 +148,24 @@ People to contact | 400 | 16 × 25
 People a day | [= 20] | 400 ÷ 20 working days
 ```
 
-So that's 20 new people a day, which is a lot if prospecting isn't your full-time job.
+That comes to 20 new people a day, which is a lot if prospecting is only part of your job.
 
-But look at what happens when you improve one of those numbers. If better research gets you a meeting with 1 in 15 people instead of 1 in 25, you only need 240 people a month. That's 12 a day. So those three minutes per company really do pay off.
+Improving one of those rates changes the picture. Here's what happens if better research gets you more meetings from the people you contact:
+
+```graphic
+kind: rows
+# People to contact for 16 first meetings
+1 in 25 agrees to a meeting | [~ 400 people a month] | About 20 every working day
+1 in 15 agrees to a meeting | [+ 240 people a month] | About 12 every working day
+```
+
+This is why the three minutes spent on each company are a good use of your time.
+
+If you don't have last year's numbers, start with a guess, keep count for a month, and replace the guess with your own rates.
 
 ## A simple weekly prospecting plan
 
-The best plan is one you'll stick with. This one takes about an hour a day:
+This plan takes about an hour a day and gives each day one clear purpose:
 
 | Day | What to do |
 |---|---|
@@ -164,34 +175,34 @@ The best plan is one you'll stick with. This one takes about an hour a day:
 | Thursday | Send second and third messages, comment on LinkedIn |
 | Friday | Answer replies, update your notes, ask for one referral |
 
-Put it in your calendar. Prospecting never feels urgent, so it's always the first thing to get skipped.
+Block the time in your calendar. Prospecting rarely has a deadline, so it's easy to postpone when customer work comes in. If an hour a day isn't realistic yet, halve the list and keep the same rhythm.
 
 ## Common prospecting mistakes
 
-Here are a few things to watch out for:
+These four are easy to fall into, and each has a simple fix:
 
-- **Working on your list forever:** Research feels productive, but at some point you have to message someone.
-- **Talking about yourself first:** Nobody reads past "we're a leading provider of".
-- **Giving up after one message:** No reply usually just means they were busy.
-- **Stopping when you get busy:** This is the big one. You land three deals, stop prospecting to work on them, and then have nothing lined up when they're done.
+- **Working on your list for too long:** Research feels productive, but conversations only begin when you send something. Set a date for the first messages before you start the list.
+- **Talking about yourself first:** The reader wants to know why the message is relevant to them. Move your company description below the detail you found.
+- **Giving up after one message:** No reply often means the person was busy. Schedule the second message when you send the first.
+- **Stopping when you get busy:** If you win three deals and pause prospecting to work on them, you may have nothing lined up when they're done. Keep a smaller version of the plan running, even if it's only a few messages a week.
 
-## Final thoughts
+## Conclusion
 
-Prospecting works best when you do a little bit of it all the time. Pick who you're going after, find one thing about each company, and message a few people every day.
+Prospecting works best in small, regular amounts. Decide who you're looking for, find one relevant detail about each company, and contact a few people every day.
 
-And if you're starting from zero, start with method number seven. Look up five people who used to be your customers and see where they work now. You can do that this afternoon.
+If you're starting from zero, begin with method seven. Look up five people who used to be your customers and see where they work now, then send each of them a short, friendly note. We hope a few of them are glad to hear from you.
 
 ```faq
 Q: What is sales prospecting in simple words?
 A: It's looking for people who might buy from you and starting a conversation with them. You find companies that fit, work out who to talk to, and contact them by email, phone, LinkedIn or in person.
 Q: What is the difference between prospecting and lead generation?
-A: Lead generation brings people to you through things like ads, content and events, and it's usually marketing's job. Prospecting is when you go to them, one person at a time. A lot of small teams do both.
+A: Lead generation brings people to you through things like ads, content and events, and it's usually marketing's job. Prospecting means you go to them, one person at a time. Many small teams do both.
 Q: What is an example of sales prospecting?
 A: A company that sells a shift-planning app looks for restaurant groups that are hiring, finds the operations manager at each one, and sends a short email about the new locations. Anyone who answers gets a call.
-Q: How many prospects should I contact a day?
+Q: How many prospects should you contact a day?
 A: Work backward from your goal. If you need 16 meetings a month and one person in 25 says yes, that's 400 people a month, or about 20 a working day. Better research brings that number down.
 Q: What is the best time to prospect?
-A: Whatever time you can protect. An hour every morning works well for most people, since the rest of the day tends to fill up with customers.
+A: Choose an hour you can protect every day. The morning works well for many people, because customer work tends to fill the rest of the day.
 ```
 
 ```cta

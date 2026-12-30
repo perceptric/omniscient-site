@@ -1,6 +1,6 @@
 {
   "evidence_scope": "Salesforce's own CRM guide for the definition; tryomniscient.com product pages; the coffee machine company is a worked example",
-  "checked": "2026-12-27",
+  "checked": "2026-12-30",
   "prices": false,
   "claims": [
     {
@@ -23,21 +23,27 @@
     },
     {
       "id": "story",
-      "claim": "March 12 email, 30 seats, 40 emails in a cell, three people with about 200 customers, 14 deals, 15 customers, a form with 30 boxes",
+      "claim": "A discount promised in March, six emails, 40 emails from one customer, three people with about 200 customers, 14 deals, 15 customers, 30 fields, one inbox and ten open deals",
       "status": "example",
       "evidence": "Sample sizes in a described week, no real customer claimed"
     },
     {
       "id": "omniscient-email",
-      "claim": "Omniscient files email and meetings on the right record",
+      "claim": "Omniscient syncs Gmail or Outlook and files email and meetings on the right record",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/email-sync/"
     },
     {
       "id": "omniscient-suggest",
-      "claim": "After a call Omniscient suggests deal changes that you accept",
+      "claim": "After a call Omniscient suggests deal updates with the customer's words behind each, on the Pro plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/meetings/"
+      "evidence": "https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omniscient-limits",
+      "claim": "Omniscient has no phone dialer and no bulk marketing email",
+      "status": "supported",
+      "evidence": ".claude/skills/omniscient-positioning/SKILL.md (Honest trade-offs) and https://tryomniscient.com/pricing/"
     }
   ]
 }

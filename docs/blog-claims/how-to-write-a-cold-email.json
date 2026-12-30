@@ -1,11 +1,11 @@
 {
   "evidence_scope": "tryomniscient.com/product/outreach for the product claims; the bakery and OvenCare emails are written examples",
-  "checked": "2026-12-27",
+  "checked": "2026-12-30",
   "prices": false,
   "claims": [
     {
       "id": "advice",
-      "claim": "Keep it under 100 words, 50 to 80 is often enough, a list of 20 rather than 500 people, 60 words before the ask, a 45-minute demo or 30 minutes on Tuesday as too big an ask",
+      "claim": "Keep it under 100 words, 50 to 80 is often enough, a list of 20 rather than 500 people, about three minutes of research, two to five words in the subject, around twenty emails a day, a 45-minute demo or 30 minutes on Tuesday as too big an ask",
       "status": "example",
       "evidence": "Writing advice and sample sizes, not statistics"
     },

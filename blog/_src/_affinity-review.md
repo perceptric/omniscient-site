@@ -5,58 +5,114 @@ target_keyword: "affinity crm review"
 meta_description: "Affinity shows a fund who knows whom, and how well. This review covers what each plan adds, a yearly bill for five people, and which firms shouldn't buy it."
 type: review
 topic: crm
-updated: 2026-12-27
-summary: "Affinity answers one question better than most CRMs: which of us knows this person? Here's what that costs, and who needs it."
+updated: 2026-12-30
+summary: "How Affinity maps and scores your firm's relationships, what each plan adds, what five people would pay, and which firms should buy it."
 ---
 
 # Affinity Review (2027): Is It a Good CRM?
 
-Every investment firm has sent this email. Subject line: "Quick one". It goes to the whole office and says: *does anybody know someone at this company?*
+At an investment firm, a warm introduction often decides who gets the first meeting. The hard part is knowing that a colleague already has the connection you need.
 
-Four people don't answer. One says "I think Paul does". Paul does, it turns out. He had lunch with the founder in 2023 and forgot to mention it. By then you've already written to her cold.
+Affinity is a CRM built to answer that question. It reads your firm's email and calendars, works out who knows whom, and tracks your deals alongside those relationships.
 
-Affinity exists so that nobody sends that email again. It's a CRM for venture capital, private equity and other firms that live on relationships, and it reads the firm's email and calendars to work out who knows whom.
+By the end of this review, you'll know whether your firm would use it enough to justify the price, which plan to ask about, and what to check in a demo.
 
-I've put this review together from Affinity's own pricing and product pages. We make a CRM too, called Omniscient, but we don't build it for funds, so for once I can be relaxed about a competitor.
+It's based on Affinity's pricing, product and data pages, read in December 2026.
 
-**Affinity is a very good CRM for investment firms, and a poor choice for almost everybody else. If your work depends on warm introductions, it's worth a demo. If you sell software, services or machines, you'd be paying from $2,000 a person each year for a talent you don't need.**
+## Is Affinity a good CRM?
 
-## The Clever Bit: Who Knows Her?
+**Affinity is a very good CRM for investment firms, and a poor choice for most other businesses. If your work depends on warm introductions, it's worth a demo. If you sell software, services or machines, you'd be paying from $2,000 a person each year for features you're unlikely to need.**
 
-Connect the firm's inboxes and calendars, and Affinity goes back through the history. It says most firms see their whole network mapped within 24 hours. Nobody imports a contact list, and nobody "logs an activity", which is good because partners don't.
+```tools
+Affinity | affinity.co | A CRM for investment firms that scores relationships | [from $2,000 a user a year](https://www.affinity.co/pricing) | Venture capital and private equity
+Attio | attio.com | A flexible CRM filled in from email and calendar | [Free for 3, then from $40 a month with 1 seat, billed yearly](https://attio.com/pricing) | Small funds that like to build
+folk | folk.app | A contact CRM for networks | [from $24 a user a month, billed yearly](https://www.folk.app/pricing) | People-heavy work on a budget
+Dex | getdex.com | A personal CRM with reminders | [from $12 a month, billed yearly](https://getdex.com/pricing) | One investor
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | B2B sales teams
+```
 
-Then each relationship gets a strength score. It isn't a feeling. Affinity says it looks at how often two people write, how recently, whether replies come back and whether they've met.
+## What is Affinity?
 
-So let's say you run a seed fund with five people, and there's a founder in climate software you want to meet:
+Affinity is a CRM for venture capital, private equity and other firms that find their deals through people. Its language matches that work: funds, portfolio companies, and LPs (limited partners, the investors who put money into a fund).
+
+![Affinity homepage](tool:affinity.co)
+
+The main difference from a general CRM is how it gets its data. You connect the firm's inboxes and calendars, and Affinity creates people and companies from the history that's already there. Your team doesn't import contacts or log meetings by hand, which matters when busy partners are the ones who hold the relationships.
+
+## Who is Affinity for?
+
+- **A venture or private equity firm with 5 people or more:** a strong fit, and worth a demo.
+- **A family office, a fund of funds or a corporate venture team:** probably a good fit. Affinity has pages for each, so ask to speak to a customer like you.
+- **An investment bank or advisory boutique:** worth a look if introductions bring in your mandates.
+- **A solo investor or a pair:** Dex or folk will hold your network for much less.
+- **A recruiter or a consultant:** folk is the closer fit.
+- **A B2B sales team:** a sales CRM will suit you better.
+
+## Affinity's main features
+
+Here are Affinity's main features, with the plan each one starts on:
+
+- **Automatic email and calendar capture:** on every plan
+- **Relationship scoring:** shows who can make the warmest introduction, on every plan
+- **Deal pipelines:** on every plan
+- **Onboarding and data import:** included on every plan
+- **Notetaker and AI Chat:** from Scale
+- **Ascend agents:** meeting briefs, suggested updates, introduction paths and document summaries, from Scale
+- **Gmail, Outlook and Chrome add-ins and the mobile app:** from Scale
+- **MCP server:** use your Affinity data from Claude or ChatGPT, from Scale
+- **Workflow automations:** from Advanced
+- **Slack and Salesforce integrations:** from Advanced
+- **PitchBook data:** from Advanced, if you have your own PitchBook subscription
+- **Single sign-on and fund-level permissions:** on Enterprise
+
+### Relationship intelligence
+
+This is the main reason to buy Affinity. Every relationship in the firm's network gets a strength score, based on how often two people write to each other, how recently, whether replies come back and whether they've met.
+
+When you look up a person, Affinity ranks the colleagues who know them and shows when each was last in touch. Say you run a seed fund with five people and want to meet the founder of a climate software company. The result might look like this:
 
 ```graphic
 kind: rows
 # Who at the fund knows the founder?
-Paul | [+ Strong] | Two-way emails last month, one lunch
-Ines | [~ Fading] | A panel together in spring, two replies
-Tom | [- Cold] | One intro email three years ago
-You | [- None] | You liked her post once. That doesn't count
+Partner A | [+ Strong] | Two-way emails last month, one lunch
+Partner B | [~ Fading] | A panel together in spring, two replies
+Associate | [- Cold] | One intro email three years ago
+You | [- None] | No emails or meetings yet
 ```
 
-Ask Paul. That's the product. It sounds small, but in a business where the first friendly call can decide who gets into the round, small is a lot.
+Partner A is the person to ask. Without the score, you might have written to the founder cold, or sent a message around the office and hoped for an answer.
 
-![Affinity homepage](tool:affinity.co)
+You can also set a trigger for when a score drops below a level you choose, which is a helpful prompt to get back in touch. Affinity says most firms see their whole network mapped within 24 hours of connecting.
 
-## The Rest of It
+### Deal tracking and records
 
-**Lists and pipelines.** You track deals, companies and people in lists, with stages from first contact to close. It's on every plan.
+You track deals, companies and people in lists, with stages from first contact to close. This is on every plan.
 
-**Records that fill themselves.** People and companies are created from email and calendar, then topped up with company data.
+Records are created from email and calendar activity, then filled out with company data. Advanced adds more data from outside sources. One limit to know about is that Affinity marks its Crunchbase data as view only, so ask which data you can export.
 
-**Notes and chat.** From the Scale plan there's a notetaker, and a chat where you can ask about your pipeline.
+### Notes, chat and the Ascend agents
 
-**Agents, called Ascend.** Also from Scale. They prepare a brief before each outside meeting, suggest record updates after it, and summarize the decks that arrive by email. Affinity's own answer on whether agents should change records alone is a flat "No": they propose, a person approves. I think that's exactly right, and I'd like to see more companies write it down.
+Scale adds a notetaker for meetings and an AI Chat where you can ask questions about your pipeline in plain language.
 
-**Use it from Claude or ChatGPT.** Scale includes a server that lets other AI tools read your Affinity data.
+It also includes Affinity's agents, called Ascend, at no extra charge. One prepares a brief before each outside meeting. Another reads the notes afterwards and suggests updates to the record. Others map a path to an introduction and summarize the decks that arrive by email.
 
-## What Does Affinity Cost?
+Affinity is clear that agents shouldn't change records on their own: they propose an update, and a person approves it. That's a sensible approach for a firm whose deal history needs to be accurate.
 
-Affinity prints its prices, where it could have hidden behind a "contact us" button. Credit for that.
+### Claude, ChatGPT and other tools
+
+Scale includes a hosted MCP server, which lets AI apps such as Claude and ChatGPT read and work with your Affinity data. Questions asked this way count toward the plan's 100,000 API calls a month.
+
+Slack, Salesforce and PitchBook connections begin on Advanced, so check which of these your firm relies on before you compare plans.
+
+### Privacy and permissions
+
+Affinity works by reading mailboxes, so it's natural for partners to ask what colleagues will see. There are controls over what gets captured and shared, both for admins and for each person. Enterprise adds permissions for each fund.
+
+It's best to agree on these settings with your partners before anyone connects an inbox. People are more likely to keep sharing when they've had a say in it.
+
+## How much does Affinity cost?
+
+Affinity publishes the price of its first three plans, which makes it easier to budget before you talk to sales. All of them are billed yearly.
 
 | Plan | Per person, per year | What makes people pick it |
 |---|---|---|
@@ -67,64 +123,54 @@ Affinity prints its prices, where it could have hidden behind a "contact us" but
 
 ![Yearly Affinity bill for a five-person fund: Essential $10,000, Scale $11,500 and Advanced $13,500](five-people.svg "Five people for one year, at the prices on Affinity's website")
 
-For our fund of five, I'd ignore Essential. It doesn't include the mail add-ins or the mobile app, and a partner without their phone is not going to use anything. Scale costs $300 more per head, so $1,500 a year for the five of them. A fund can live with that.
+For a fund of five, Scale is the most practical starting point. Essential leaves out the mail add-ins and the mobile app, and partners who work from their phone or inbox are likely to miss them. Scale costs $300 more per person, or $1,500 a year for the five of them.
 
-Three questions for the sales call:
+Three questions to ask on the sales call:
 
 1. **What's the minimum contract?** Every plan has one, and the page doesn't say how big it is. For a five-person fund, this may matter more than the seat price.
-2. **Do we need our own PitchBook license?** Yes, for that link to work. Ask which other data can be exported. Affinity marks its Crunchbase data as view only.
-3. **What does moving in cost?** Standard onboarding is included, with data import. A messy old CRM can mean extra paid work.
+2. **Do we need our own PitchBook license?** Yes, for that link to work. Its cost comes on top of Advanced.
+3. **What does moving in cost?** Standard onboarding is included, with data import, and there's no required setup fee. Extra custom work is priced separately, and moving from an older CRM can take longer.
 
-It's billed yearly. I found no mention of a free trial, so plan on a demo.
+The pricing page doesn't mention a free trial, so plan on a demo.
 
-## What I Like About Affinity
+## Affinity pros and cons
 
-It has a point of view. Many CRMs try to suit a florist and a bank on the same afternoon. Affinity picked its people and used their words: funds, LPs, portfolio companies, theses.
+### Pros
 
-It also doesn't rely on discipline. A CRM for investors that asks investors to type is a CRM with 11 records in it.
+- **Relationship scores on every plan:** You can see who has the strongest link to a person, even on Essential.
+- **Very little typing:** People, companies and activity come from email and calendars, so records don't depend on partners remembering to log them.
+- **Made for investors:** Its lists, agents and data are designed for deals, funds and LPs, so there's less to set up than in a general CRM.
+- **Agents that ask first:** Suggested changes wait for a person's approval, and there's no separate fee for them from Scale up.
+- **A clear onboarding timeline:** Import is included, and Affinity says most firms are fully live within 60 days.
 
-And it's honest about time. Affinity says most firms are fully live within 60 days. That's slower than "in minutes", and much easier to believe.
+### Cons
 
-## What Gives Me Pause
+- **Automation needs the third plan:** Workflow automations and the Slack link start on Advanced, at $2,700 a person a year.
+- **Essential is limited for mobile teams:** The phone app and the Gmail and Outlook add-ins start on Scale.
+- **The score only sees what's connected:** Texts, personal calls and old friendships don't count unless someone records them, so a "cold" score can be wrong.
+- **An unpublished minimum:** Two people would pay $4,600 a year on Scale, and the contract minimum could raise that.
+- **Single sign-on takes a custom quote:** It's only on Enterprise, which could affect firms with strict IT rules.
 
-**The step to Advanced.** Moving a deal along automatically needs the third plan. So does Slack. For $2,300 a year per person, I'd expect a Slack link to come in the box.
+## Affinity alternatives
 
-**Privacy needs a talk first.** Reading everyone's mailbox is how it works. There are controls for what gets shared, both for admins and for each person. Still, have that conversation with the partners before the login emails go out, not after.
+If the price or the investor focus doesn't suit you, these cover different parts of what Affinity does.
 
-**The score only sees what's in the mailbox.** The friend you text, the neighbor who runs a pension fund, the person you've known since school: all invisible unless someone writes it down. Cold on paper isn't always cold.
+- **Attio** suits a small fund that's happy to design its own setup. It fills in records from email and calendar, and custom objects start on Pro.
+- **Dex** is a personal CRM with reminders to keep in touch. Its Team plan also shows which colleagues know a person.
+- **folk** works well for recruiters, consultants and small funds that manage people more than deals.
+- **Omniscient** is for B2B sales teams, and it's covered in more detail below.
 
-**It's a lot of money for a small firm.** Two people pay $4,600 on Scale, before any minimum. If you know everyone in your partner's phone already, a cheaper tool will do for now.
+### Affinity vs Omniscient
 
-## Is Affinity Right for You?
+If you came to Affinity because it logs activity automatically, but you run a sales team, you can get that part without the fund features.
 
-- **A venture or private equity firm with 5 people or more:** yes, book the demo.
-- **A family office, a fund of funds or a corporate venture team:** probably. It has pages for each, so ask to speak to a firm like yours.
-- **An investment bank or advisory boutique:** worth a look if introductions bring in the mandates.
-- **A solo investor or a pair:** wait. Dex or folk will hold your network for much less.
-- **A recruiter or a consultant:** folk is the closer fit.
-- **A B2B sales team:** no. You want a sales CRM.
-
-```tools
-Affinity | affinity.co | A CRM for investment firms that scores relationships | [from $2,000 a user a year](https://www.affinity.co/pricing) | Venture capital and private equity
-Attio | attio.com | A flexible CRM filled in from email and calendar | [Free for 3, then from $40 a month with 1 seat, billed yearly](https://attio.com/pricing) | Small funds that like to build
-folk | folk.app | A contact CRM for networks | [from $24 a user a month, billed yearly](https://www.folk.app/pricing) | People-heavy work on a budget
-Dex | getdex.com | A personal CRM with reminders | [from $12 a month, billed yearly](https://getdex.com/pricing) | One investor
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | B2B sales teams
-```
-
-## What If You're a Sales Team?
-
-You might have landed here because someone said "Affinity logs everything by itself" and you thought, I want that. Fair. You can have it without the fund part.
-
-[Omniscient](/) also builds its records from email, calendar and meetings, and suggests updates that a person accepts. It then does the jobs a sales team has: finding new companies, sending follow-ups and, on Pro, forecasting the quarter. You can keep a record of every person on a deal.
+[Omniscient](/) also builds its records from email, calendar and meetings, and suggests deal updates. It then covers the sales work: finding new companies, sending follow-ups and, on Pro, forecasting the quarter.
 
 ![A company list in Omniscient with owners, last contact and deal value filled in](/assets/blog/product/companies-list.webp "The company list in Omniscient, kept up from email and meetings")
 
-It has no relationship scores, no LP tracking and no PitchBook link. A fund should buy Affinity, or something shaped like it.
+A Chrome extension saves people from LinkedIn and looks up their work emails, so your team can contact them without a separate lookup tool.
 
-It has a Chrome extension too. It saves people from LinkedIn and looks up their work emails, so your team can start writing.
-
-![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "One click to save the person you're looking at")
+![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Saving a person from their LinkedIn profile")
 
 Here are Omniscient's main features:
 
@@ -146,25 +192,27 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+Omniscient has no relationship scores, no LP tracking and no PitchBook link. It's also a newer product. An investment firm should choose Affinity or another tool designed for funds.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=affinity-review&start=crm
 ```
 
-## Three Things to Ask For in the Demo
+## What to ask for in an Affinity demo
 
-Don't let them show you their data. It's always beautiful.
+A demo account always has tidy data, so ask to see these three things with your own:
 
-**Your own network.** Ask to connect two real mailboxes and look up a founder both of you know. Do the scores match what you know to be true?
+1. **Your own network.** Connect two real mailboxes and look up a founder both of you know. Check whether the scores match what you know to be true.
+2. **A deal you passed on.** Ask how you'd find a company you turned down last year, and the reason, in under a minute. A quick answer there will help when the company comes back.
+3. **Someone leaving the firm.** Ask what happens to a partner's relationships and history when they go, and which of it the firm keeps.
 
-**A pass from last year.** Can you find a company you turned down, and the reason, in under a minute? That's half the value of a CRM for a fund.
+## Final verdict
 
-**The leaver.** Ask what happens to a partner's relationships on the day they leave. Better to ask now, while everybody's friends.
+Affinity does a difficult job well. For a venture or private equity firm of about five people or more, the relationship scores and automatic records can justify the cost, especially if introductions regularly lead to deals. Scale is the plan to price first, at $11,500 a year for five people.
 
-## My Verdict
+Very small firms should ask about the contract minimum early, and compare Dex or folk while they're at it. Sales teams will get more from a CRM made for selling.
 
-Affinity does one hard thing well, and it's the thing investors need most. It's pricey, it won't suit a tiny firm, and I'd skip the first plan. But if your fund still sends the "Quick one" email every week, a year of Affinity costs less than one good deal you heard about too late.
-
-Say hello to Paul.
+If you're still unsure, look at your last few investments and note how each one reached you. If several came through someone at the firm, Affinity is well worth an hour of your time. Good luck with the decision!
 
 ```faq
 Q: What is Affinity CRM used for?
@@ -180,5 +228,5 @@ A: Yes, from the Advanced plan, and you need your own PitchBook subscription.
 ```
 
 ```cta
-Not a fund? Get a CRM that fills itself in and sells with you. Try Omniscient free for 14 days.
+Running a sales team? Find buyers, follow up and track every deal in one CRM. Try Omniscient free for 14 days.
 ```

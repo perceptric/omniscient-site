@@ -1228,7 +1228,7 @@
     },
     {
       "id": "example-team",
-      "claim": "Bills and credits are worked out for a team of eight, and the opening pictures five calls by 4:45",
+      "claim": "Bills and credits are worked out for a team of eight",
       "status": "example",
       "evidence": "Sample size for the math"
     },
@@ -1369,6 +1369,18 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "monday-team-of-8",
+      "claim": "Eight people on monday CRM Pro pay $280 a month billed annually, because seats come in packs and the next pack up is 10",
+      "status": "math",
+      "evidence": "10 x $28 = $280; seat packs of 3, 5, 10 and up, https://mondaycrm.ai/pricing (docs/blog-tool-facts.md, December 27, 2026)"
+    },
+    {
+      "id": "close-team-of-8",
+      "claim": "Eight people on Close Growth pay $792 a month billed annually, before calls and texts",
+      "status": "math",
+      "evidence": "8 x $99 = $792, https://www.close.com/pricing"
     }
   ]
 }

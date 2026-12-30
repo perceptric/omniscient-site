@@ -255,12 +255,6 @@
       "evidence": "5 x $39, 5 x $79, 5 x $139"
     },
     {
-      "id": "example-list",
-      "claim": "A price update goes to 40 customers at once, under the bulk send limit of 50",
-      "status": "example",
-      "evidence": "Sample size for the math"
-    },
-    {
       "id": "attio-objects",
       "claim": "Attio: up to 3 objects on Free, 5 on Plus and 12 on Pro; up to 3, 15 or 100 reports; 1 synced account per user on Free and Plus, 2 on Pro; 200, 1,000 or unlimited emails a month per user; bulk send to 10, 50 and 50 people at once",
       "status": "supported",
@@ -301,12 +295,6 @@
       "claim": "Eight people on Attio Pro with the Governance add-on cost $893 a month",
       "status": "math",
       "evidence": "$653 + 8 x $30 = $893"
-    },
-    {
-      "id": "attio-emails-8",
-      "claim": "Eight people on Attio Plus can send 8,000 emails a month",
-      "status": "math",
-      "evidence": "8 x 1,000"
     },
     {
       "id": "attio-team-of-5",

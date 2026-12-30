@@ -142,7 +142,7 @@
     },
     {
       "id": "example",
-      "claim": "The packaging company, 400 wineries, 9,000 newsletters and 30 deals are illustrations; Microsoft 365 is a product name",
+      "claim": "The wineries in Oregon search and the sample message to an admin are illustrations; Microsoft 365 is a product name",
       "status": "example",
       "evidence": "In the text"
     },
@@ -229,6 +229,24 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "pipedrive-mailboxes",
+      "claim": "Pipedrive Growth syncs 1 email account a user and Premium 3",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/email-sync (docs/blog-tool-facts.md, read December 26, 2026)"
+    },
+    {
+      "id": "folk-accounts",
+      "claim": "folk Standard syncs 1 account a member and Premium 5, and a WhatsApp account counts as one",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (docs/blog-tool-facts.md, read December 26, 2026)"
+    },
+    {
+      "id": "lacrm-contract",
+      "claim": "Less Annoying CRM includes every feature in one price, has no contract and can be cancelled at any time",
+      "status": "supported",
+      "evidence": "https://www.lessannoyingcrm.com/pricing (docs/blog-tool-facts.md, read December 26, 2026)"
     }
   ]
 }
