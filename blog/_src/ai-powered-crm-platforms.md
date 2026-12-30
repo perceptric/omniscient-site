@@ -94,7 +94,7 @@ What will decide it for your team?
 
 ### 1. Omniscient
 
-- **Best for:** Teams that want lead finding, outreach and call notes at one price
+- **Best for:** B2B teams that want lead finding, outreach and the CRM in one tool
 - **Pricing:** $39 per seat a month for Email, $79 for Multichannel and $139 for Pro, billed yearly
 
 [Omniscient](/) is an agentic CRM that covers the sale from finding a lead to closing the deal. The AI is [part of the seat](/pricing/), so ten sellers pay $390 a month on Email or $1,390 on Pro.
@@ -224,6 +224,7 @@ Here are HubSpot's main features:
 
 - **AI on the free plan:** The Breeze assistant is included, so you can try it at no cost.
 - **One database for every team:** Sales can see which emails and forms a lead responded to.
+- **Meeting notes from Starter:** The AI notetaker covers Google Meet, Teams and Zoom. From April 2027, Starter includes 5 transcribed meetings per seat a month, and more use credits.
 - **Free view-only seats:** On paid plans, managers and support staff can look things up without a paid seat.
 - **Spending limits:** You can set a monthly cap on credits.
 
