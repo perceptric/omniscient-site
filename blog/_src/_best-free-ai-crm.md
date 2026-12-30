@@ -11,31 +11,23 @@ summary: "The 7 best free CRMs with AI you can use without paying, what the limi
 
 # 7 Best Free AI CRMs in 2027 (and 2 That Charge for the AI)
 
-You find a free CRM with AI. The website has a robot on it and everything. You sign up, import your contacts, and click the button with the little sparkle.
+Many CRMs advertise both a free plan and AI, but the two don't always come together. Often the CRM is free and the AI starts on a paid plan, which you may only find out after you've imported your contacts.
 
-"Upgrade to use this feature."
+This guide looks at nine CRMs that cost nothing to start with and answers one question: what can the AI do for you before you pay?
 
-Ah.
-
-It happens a lot, because "free" and "AI" can both be true about a product without being true at the same time. The CRM is free, and the AI is on the plan next to it.
-
-But some companies do let you use the AI for free. So I went through the plans of nine CRMs that cost nothing to start with and looked for one thing. What can the AI do for you before you've paid a cent?
-
-Seven of them give you something real. I'll go over each one, how far the free limits get you, and when you'd have to start paying. I'll also show you a way to add AI to a free CRM using the ChatGPT or Claude account you might already have.
-
-A quick note on us: we make Omniscient, a CRM with an AI agent inside. It has a free trial and no free plan, so it isn't on this list. I'll tell you when a trial makes more sense further down.
+Seven of them include useful AI for free. For each one, you'll see what it does, how far the free limits go in a normal month, and when you'd need to upgrade. The other two are good free CRMs that keep AI for paid plans. You'll also learn how to add AI to a free CRM with a ChatGPT or Claude account.
 
 ## What to look for in a free AI CRM
 
-AI costs a company money every time you use it, so there's nearly always a limit somewhere. Here's what to check:
+AI costs a vendor money each time it's used, so nearly every free plan has a limit. Check these points:
 
-- **What the AI does:** Writing an email for you is nice. Reading your calls and telling you what the customer wanted is a lot nicer.
-- **How it's counted:** Look for credits, chats, words, or minutes. You'll want to know what one call or one question uses up.
-- **Who shares the limit:** Sometimes it's for each person, and sometimes the whole team eats from the same plate.
-- **How many people can join:** Two of these stop at two users. One doesn't stop at all.
-- **What happens when you run out:** Usually the AI takes a break until next month, and your data stays where it is.
+- **What the AI does:** Drafting an email saves a few minutes. Reading your calls and updating the customer's record saves much more.
+- **How it's counted:** Limits may be in credits, chats, words or minutes, so find out what one call or one question uses.
+- **Who shares the limit:** Some allowances are per person, and others cover the whole team.
+- **How many people can join:** Several free plans stop at one, two or three users. Clarify has no limit.
+- **What happens when you run out:** With Clarify, for example, the AI pauses until the next month and your calls are still recorded.
 
-Let's say you're a company of two that repairs coffee machines for offices. You have 30 calls a month, and you'd ask the AI around 200 questions. Would that fit?
+To make the limits easier to compare, say you run a two-person company that repairs coffee machines for offices. You have 30 calls a month and ask the AI around 200 questions. Here's how that fits each free plan:
 
 ```graphic
 kind: rows
@@ -67,18 +59,15 @@ Twenty | twenty.com | Agents, on your own server | What you pay for | [$9/user/m
 ### 1. Clarify
 
 - **Best for:** Small teams with a lot of calls
-- **Pricing:** Free for any number of people, then $40 a month for the whole team
-- **What I like:** It records your calls and writes the notes, for free
+- **Pricing:** Free for any number of people, then $40 a month for the whole team, billed yearly
 
-Clarify gives away the most AI on this list. It joins your calls, records them, sums them up, and keeps your deals up to date from what people said.
+Clarify includes more AI on its free plan than any other CRM here. It records your calls, summarizes them, and keeps your deals up to date from what was said.
 
-The way it counts is easy to follow, too. You get 1,000 credits a month, shared by everyone. A call summary uses 30. So if you did nothing else, that's 33 calls a month, or about eight a week.
+The limit is easy to understand. The whole team shares 1,000 credits a month, and a call summary uses 30. If you use credits for nothing else, that covers 33 calls a month, or about eight a week. When credits run out, calls are still recorded, but AI features pause until the next month. Filling in contact details never uses credits.
 
-And if you do run out, it still records. You just won't get new AI summaries until the next month. Filling in contact details doesn't use any credits at all.
+In the coffee machine example, a call with a dentist's office could give you notes saying that the machine leaks, the office has 25 staff, and someone called Joan makes the decisions, with no typing on your side.
 
-Back to our coffee machine company. After a call with a dentist's office, you'd have notes that say the machine leaks, they have 25 staff, and somebody named Joan makes the decisions. You didn't type any of it.
-
-Here's what you get on Clarify's free plan:
+Here are the main features of Clarify's free plan:
 
 - **Unlimited seats:** add the whole team for free
 - **1,000 credits a month:** shared by everyone
@@ -91,33 +80,32 @@ Here's what you get on Clarify's free plan:
 - **One email campaign:** at a time
 - **On Starter:** LinkedIn, custom objects, and 5,000 credits a month
 
-Here are some things I like about Clarify:
+**Pros**
 
-- Everyone on your team can join for free
-- Recording never uses up your credits
-- You get a warning email at 80% of your credits
+- **No limit on users:** Everyone who talks to customers can have a login for free.
+- **Recording continues at zero credits:** You keep the call even if the summary has to wait.
+- **Early warnings:** You get an email at 80%, 90% and 100% of your credits.
 
-Here are some cons:
+**Cons**
 
-- Automatic workflows are on Growth, from $1,000 a month
-- LinkedIn needs the Starter plan
-- Your data is stored in the US only for now
+- **Workflows are expensive:** Automations start on Growth, from $1,000 a month.
+- **LinkedIn isn't free:** The integration starts on Starter.
+- **US data storage only:** EU hosting is planned, which may matter if your customers are in Europe.
 
-Overall, this is my top pick if your work happens on calls. Try it for a month and look at how many credits you've used before you think about paying.
+Clarify is the best free option for a team that spends much of its week on calls. After a month, check how many credits you used, and you'll know whether you need the $40 plan. If you make few calls and ask a lot of questions, Attio is a better match.
 
 ### 2. Attio
 
 - **Best for:** Teams of up to three who already use Claude or ChatGPT
-- **Pricing:** Free for three seats, then $40 a month with one seat
-- **What I like:** You can bring your own AI
+- **Pricing:** Free for three seats, then $40 a month with one seat, billed yearly
 
-Attio connects to your email and calendar and builds your customer list from them. Then you can ask it questions. "Which offices haven't we heard from since October?" is a good one to start with.
+Attio builds your customer list from your email and calendar, and then lets you ask questions about it. You could start with "Which offices haven't we heard from since October?"
 
-You each get 200 credits a month for questions. The workspace has another 250 for things like workflows.
+Each person gets 200 credits a month for questions, and the workspace has another 250 for workflows and similar tasks.
 
-But you can also connect Claude or ChatGPT to it on the free plan. Then you ask your questions over there, using an account you may already be paying for. It's a neat way to make a free plan go further.
+You can go further by connecting Claude or ChatGPT, which the free plan allows. Your questions then run in an AI app you may already pay for, so the included credits last longer.
 
-Here's what you get on Attio's free plan:
+Here are the main features of Attio's free plan:
 
 - **Three seats and 50,000 records:** a lot of room for free
 - **Email and calendar sync:** your team sees subject lines but not the full emails
@@ -128,35 +116,32 @@ Here's what you get on Attio's free plan:
 - **MCP:** connect Claude or ChatGPT to your CRM
 - **On Pro:** sequences, call intelligence, and custom objects
 
-Here are some things I like about Attio:
+**Pros**
 
-- Contacts and companies create themselves
-- Room for 50,000 records
-- It works with the AI app you already have
+- **Little data entry:** Contacts and companies are created and filled in automatically.
+- **Plenty of space:** 50,000 records is more than any other free plan here lists, apart from hosting Twenty yourself.
+- **Works with your own AI app:** Claude and ChatGPT can both read and update your records.
 
-Here are some cons:
+**Cons**
 
-- Your teammates only see the subject lines of your emails, not what's inside
-- Call recording and sequences are on Pro, at $100 a month with one seat
-- A fourth person means paying
+- **Limited email sharing:** Teammates see subject lines but can't read the messages.
+- **Call recording is on Pro:** So are sequences, at $100 a month with one seat.
+- **Three seats at most:** A fourth person means moving to a paid plan.
 
-Overall, get this one if you ask more questions than you make calls. It's also the nicest one here to build on if you like setting things up your own way.
+Attio is a good choice if you ask questions more often than you make calls, and it's the most flexible option here that doesn't need a developer. Teams that need call notes for free should start with Clarify.
 
 ### 3. HubSpot
 
-- **Best for:** People who want one free tool for sales, marketing, and support
+- **Best for:** Two people who want sales, marketing and support tools together
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** The AI assistant is part of the free CRM
 
-HubSpot has an AI assistant called Breeze, and its page says clearly that you get it for free. It can research a company, get you ready for a sales call, and sum up a customer's record.
+HubSpot's free CRM includes its AI assistant, Breeze. It can research a company, prepare you for a sales call and summarize a customer's record. Before you visit a new office, you could ask what the company does and what you discussed last time.
 
-So before you drive over to a new office, you could ask who they are, what they do, and what you talked about last time. That's five minutes of reading in the van you don't have to do.
+You can also connect Claude or ChatGPT to the free CRM, as you can with Attio.
 
-You can also connect Claude or ChatGPT to the free CRM, the same way as with Attio.
+The more advanced AI is on paid plans. That includes the customer agent, which answers customers for you.
 
-The more advanced AI costs money. The agent that answers your customers for you, for example, is on the paid plans.
-
-Here's what you get on HubSpot's free plan:
+Here are the main features of HubSpot's free plan:
 
 - **Breeze:** an AI assistant that researches companies and sums up records
 - **Contact management:** up to 1,000 contacts with their full history
@@ -169,33 +154,30 @@ Here's what you get on HubSpot's free plan:
 - **Mobile app:** for iPhone and Android
 - **Over 2,000 app connections:** through the HubSpot marketplace
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- The assistant is included, with no trial that runs out
-- Forms, live chat, and a shared inbox come with it
-- There's no end date on the free plan
+- **The assistant has no end date:** It's part of the free CRM, so it won't stop after a trial.
+- **Website tools included:** Forms, live chat and a shared inbox all work with the same contacts.
+- **Connects to many apps:** The marketplace is open to free accounts as well.
 
-Here are some cons:
+**Cons**
 
-- It stops at two users and 1,000 contacts
-- Automated follow-ups are on Professional, from $100 a seat plus $1,500 for onboarding
-- There's a lot in there, so it takes a while to find your way around
+- **Two users and 1,000 contacts:** A growing company can reach either limit quickly.
+- **Paid plans rise steeply:** Automated follow-ups are on Professional, from $100 a seat plus $1,500 for onboarding.
+- **Takes time to learn:** There are many tools, so expect to spend a few days finding your way around.
 
-Overall, it's a great first CRM for two people. Just keep an eye on the prices of the bigger plans, because that's where it gets expensive.
+HubSpot is an excellent first CRM for two people who get leads through their website. Check the Professional price before you build everything on it, because that's the plan many sales teams eventually need.
 
 ### 4. Salesforce Free Suite
 
-- **Best for:** Two people who expect to become a lot more than two
+- **Best for:** Two people who expect to grow into a larger team
 - **Pricing:** Free for two users, then $25 per user a month
-- **What I like:** The AI works from day one, with nothing to set up
 
-Yes, there's a free Salesforce. I know, it surprised me too.
+Salesforce offers a free plan with AI that works from the first day. One click summarizes a customer's details, and another drafts an email based on their record. Salesforce says none of it needs technical setup.
 
-You click once to get a summary of a customer, and once more to draft an email that fits the situation. Salesforce says you don't need an IT team for any of it, which hasn't always been the first thing people say about Salesforce.
+Sales, support and basic marketing are all included. For the coffee machine company, a broken machine could be logged as a support case and a new office as a deal, both on the same account.
 
-You also get support cases, landing pages, and 100 marketing emails a month. For our two repair people, a broken machine could be a support case and a new office could be a deal, all in the same place.
-
-Here's what you get in Salesforce Free Suite:
+Here are the main features of Salesforce Free Suite:
 
 - **AI summaries:** sum up a customer's details in one click
 - **AI email drafts:** written with what's on the customer's record
@@ -207,33 +189,32 @@ Here's what you get in Salesforce Free Suite:
 - **Slack:** see your CRM data in your team's conversations
 - **On Starter:** a mobile app, plus automatic email and calendar sync
 
-Here are some things I like about Salesforce Free Suite:
+**Pros**
 
-- Sales, support, and a bit of marketing for nothing
-- No limit mentioned for the AI
-- You can grow without changing CRMs
+- **Sales and support together:** Many free CRMs leave out support cases or limit them to paid plans.
+- **No AI limit mentioned:** Its page doesn't give a cap for summaries or email drafts.
+- **Room to grow:** You can move to larger plans without changing systems.
 
-Here are some cons:
+**Cons**
 
-- It stops at two users
-- You have to log in at least once every 60 days to keep it
-- 100 marketing emails go quickly
+- **Two users only:** A third person means paying $25 for each user.
+- **You have to stay active:** Someone needs to log in at least once every 60 days to keep the account.
+- **Emails don't sync on Free:** Automatic sync and the mobile app start on Starter.
 
-Overall, it's a really generous start if you think you'll end up on Salesforce anyway. If you'll always be a team of two, HubSpot has more free tools for your website.
+Salesforce Free Suite is a generous start if you expect to stay with Salesforce as you grow. If you'll remain a team of two, HubSpot offers more free tools for your website and a mobile app.
 
 ### 5. Apollo
 
 - **Best for:** People who need to find new customers
 - **Pricing:** Free with 900 credits, then $49 per seat a month, billed yearly
-- **What I like:** You can look up new companies and research them with AI
 
-The others on this list help you with the customers you have. Apollo is a big database of people and companies, with a place to manage your deals added on.
+Apollo is a database of people and companies with sales tools and deal pipelines added. Most free CRMs help you with customers you already have, and Apollo helps you find new ones.
 
-So you could search for offices with 20 to 100 staff in your city, and have the AI find out a bit about each one. A run of AI research uses one credit. It'll also write emails for you, up to 5,000 words a month.
+You could search for offices with 20 to 100 staff in your city, then have the AI research each one. A run of AI research uses one credit. The AI also writes emails, up to 5,000 words a month.
 
-The AI assistant is more of a taster. You get five chats with ten messages in each, so don't spend one on saying hello.
+The AI assistant is much more limited, with five chats of ten messages each. It's enough to see how it works, but you can't rely on it every day.
 
-Here's what you get on Apollo's free plan:
+Here are the main features of Apollo's free plan:
 
 - **Contact and account data:** search for people and companies, with 900 credits
 - **AI research:** learn about a company or person, at one credit per run
@@ -246,33 +227,32 @@ Here's what you get on Apollo's free plan:
 - **Website visitors:** up to 20 companies a month
 - **On Professional:** AI lead scoring and 4,000 minutes of call recordings
 
-Here are some things I like about Apollo:
+**Pros**
 
-- You can find new customers without paying
-- Two sequences are enough to try it properly
-- The free plan has no time limit
+- **Free prospecting:** You can search for companies and get contact details before paying.
+- **Outreach is included:** Two sequences are enough to run a small campaign.
+- **No time limit:** You can use the free plan for as long as it suits you.
 
-Here are some cons:
+**Cons**
 
-- Five chats will be gone by Tuesday
-- Unused credits don't carry over
-- Everyone on your account has to be on the same plan
+- **The assistant runs out quickly:** Five chats won't last a normal week.
+- **Credits expire:** Unused ones don't carry over to the next cycle.
+- **One plan for the whole account:** If one person upgrades, everyone has to.
 
-Overall, use this one to build your first list of people to contact. For keeping track of customers afterwards, I'd rather have Clarify or HubSpot.
+Apollo is the right choice for building your first list of prospects. For managing customers after the sale, Clarify or HubSpot is a better home for your data.
 
 ### 6. Brevo
 
-- **Best for:** One person with a newsletter
+- **Best for:** One person who sends newsletters
 - **Pricing:** Free for up to 300 emails a day, then from $9 a month
-- **What I like:** The AI email writer is on the free plan
 
-Brevo is an email marketing tool with a simple CRM next to it. Its AI is called Aura. For free, it drafts your subject lines and emails, changes the tone, and sums up website chats in one click.
+Brevo is an email marketing platform with a simple CRM. Its AI, Aura, is available on the free plan. It drafts subject lines and email copy, changes the tone, and summarizes website chats in one click.
 
-So you could write "remind offices to descale their machine before summer" and get a first version of the newsletter. You'd still want to read it, of course. AI gets very excited about limescale.
+For example, you could ask for a newsletter that reminds offices to descale their coffee machine before summer, then edit the first draft. As with any AI writing, check the details before you send it.
 
-You can also manage your campaigns and contacts from ChatGPT or Claude.
+You can also manage campaigns and contacts from ChatGPT or Claude.
 
-Here's what you get on Brevo's free plan:
+Here are the main features of Brevo's free plan:
 
 - **AI content generator:** drafts subject lines and email copy
 - **AI chat help:** sums up live chats and cleans up your replies
@@ -284,31 +264,30 @@ Here's what you get on Brevo's free plan:
 - **Sales reports:** revenue, sales cycle, and a simple forecast
 - **On Standard:** marketing automation and AI that picks the best time to send
 
-Here are some things I like about Brevo:
+**Pros**
 
-- Newsletters and deals in one free account
-- The AI writer isn't kept for paying customers
-- Live chat and a booking page are included
+- **Newsletters and deals in one account:** Small businesses often need two tools for that.
+- **AI writing is free:** You can draft campaigns without moving to a paid plan.
+- **Useful extras:** Live chat and a booking page are included.
 
-Here are some cons:
+**Cons**
 
-- The free plan is for a single user
-- AI summaries of deals and contacts are only in its top sales package
-- 300 emails a day means a list of 1,000 takes four days
+- **One user only:** You can't share the free plan with a colleague.
+- **No AI summaries of deals:** Those are only in the top sales package.
+- **The daily limit slows large sends:** At 300 a day, a list of 1,000 takes four days.
 
-Overall, choose this if you mostly send newsletters and have a few deals on the side. As a CRM on its own, it's the simplest one here.
+Brevo suits someone whose main job is sending newsletters and who also has a few deals to track. As a sales CRM on its own, it's the most basic option in this guide.
 
 ### 7. Twenty
 
 - **Best for:** Teams with a developer
-- **Pricing:** Free on your own server, or $9 per user a month in the cloud
-- **What I like:** There's no limit on people, records, or fields
+- **Pricing:** Free on your own server, or $9 per user a month in the cloud, billed yearly
 
-Twenty is open source, which means anyone can take the software and run it on their own computer or server. You can have it for nothing that way. It has AI agents that score your leads and draft follow-up emails.
+Twenty is open source, so you can download it and run it on your own server at no license cost. It has AI agents that score your leads and draft follow-up emails, and there's no limit on users, records or fields.
 
-"Free" has a small asterisk here, though. You pay for the server and for the AI model. And someone has to look after it, including on the Sunday when it stops working.
+Hosting it yourself still has costs. You pay for the server and the AI model, and someone has to install updates and fix problems.
 
-If that sounds terrible, the cloud version is $9 per user a month. It comes with around 100 AI tasks a week for each person, where a task is one chat request.
+The cloud version avoids that for $9 per user a month. It comes with around 100 AI tasks a week for each person, where a task is one chat request.
 
 Here are Twenty's main features:
 
@@ -322,50 +301,50 @@ Here are Twenty's main features:
 - **Call recording:** 10 free hours per user a month, from Organization
 - **LinkedIn messaging:** sync your conversations, from Organization
 
-Here are some things I like about Twenty:
+**Pros**
 
-- Your data can stay on your own server
-- You can change nearly anything about it
-- The cloud plan is cheap if you change your mind
+- **You control the data:** Customer records can stay on your own server.
+- **Highly adaptable:** Objects, fields and views are unlimited, and a developer can change the code.
+- **A low-cost cloud plan:** If hosting becomes too much, $9 per user is the lowest paid price per person here.
 
-Here are some cons:
+**Cons**
 
-- You'll need someone technical
-- The AI model is a separate bill when you host it yourself
-- Call recording and LinkedIn messages start on Organization, at $19
+- **Technical skills required:** Someone has to set it up and maintain it.
+- **AI is a separate bill:** When you self-host, you pay the model provider directly.
+- **Some features need Organization:** Call recording hours and LinkedIn messages start there, at $19.
 
-Overall, it's brilliant if you have a developer who'd enjoy this. If you had to look up what a server is, go with one of the first four.
+Twenty is a great fit for a team with a developer who has time to run it. Without one, the cloud version is still inexpensive, but Clarify, Attio, HubSpot or Salesforce will be quicker to start with for free.
 
 ## 2 free CRMs that charge for the AI
 
-These are both good free CRMs. I just wouldn't choose them for the AI:
+These are both good free CRMs. They're less suitable if AI is the reason you're looking:
 
 | Free CRM | Free for | Where the AI starts |
 |---|---|---|
 | Zoho CRM | 3 users | Professional, for AI agents, call transcripts, and help with writing |
 | Capsule | 2 users | Growth, at $36 per user a month, for summaries and filling in contact details |
 
-If you like Zoho, its free plan gives you three users and 5,000 records, which is more people than HubSpot or Salesforce. And Capsule is very easy to learn. You'd just be doing the typing yourself.
+Zoho's free plan gives you three users and 5,000 records, which is one more user than HubSpot or Salesforce. Capsule is very easy to learn. With either one, you'll enter most information yourself.
 
 ## How to add AI to a free CRM you already have
 
-If you pay for Claude or ChatGPT, you might not need the CRM's own AI at all. You can connect the two through something called MCP, which is a standard way for AI apps to use your other tools.
+If you pay for Claude or ChatGPT, you may not need the CRM's own AI. You can connect the two through MCP, a standard way for AI apps to use your other tools.
 
-Here's how I'd do it with Attio:
+Here's how that works with Attio:
 
 ```steps
-1. Open a free account: Connect your email and calendar, so there's something to read.
+1. Open a free account: Connect your email and calendar, so there's information to work with.
 2. Connect Claude or ChatGPT to it: Attio includes this on every plan.
-3. Ask an easy question first: "Which customers haven't we written to this month?"
-4. Then ask for a draft: "Write to the two oldest ones. Keep it short and mention the last thing we talked about."
-5. Go slowly with changes: Ask it to show you what it wants to change before it does it.
+3. Ask a simple question first: "Which customers haven't we written to this month?"
+4. Then ask for a draft: "Write to the two we've waited longest to contact. Keep it short and mention the last thing we discussed."
+5. Be careful with changes: Ask it to show you what it wants to change before it does it.
 ```
 
-It's a bit less smooth than having the AI built in. It won't start anything on its own on Monday morning, because you have to ask. But if you already pay for one of them, you're not spending anything extra.
+This setup is less convenient than built-in AI, because it only works when you ask. If you already pay for the AI app, though, it adds no extra cost.
 
 ## How to test the AI in your first week
 
-Connect your email, give it a few days, and then ask these three things:
+Connect your email, wait a few days so there's some history, and then ask questions like these:
 
 > Did I promise anything to a customer this week that I haven't done?
 
@@ -373,21 +352,21 @@ Connect your email, give it a few days, and then ask these three things:
 
 > Write a two-line reply to Joan that answers her question about the filter.
 
-The second one tells you the most. If the AI can show you the actual sentence, you can trust it a little more next time. If it gives you a confident answer with nothing behind it, check everything it says.
+The second one tells you the most. If the AI shows you the exact sentence, you can check it and trust the answer. If it can't, confirm what it says before you act on it.
 
-Here's a question like that in Omniscient. The answer has the people, the dates, and what's still missing:
+Here's a question like that in Omniscient. The answer lists the people, the dates and what's still missing:
 
 ![An answer in Omniscient about what a customer agreed to, with what is still open and an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Ask what they agreed to, and get the details with it")
 
 ## When is a free trial better than a free plan?
 
-A free plan is great when you're small and you've got time. A trial is better when you want to see what the full product can do for you, quickly.
+A free plan is ideal when you're small and can work within its limits. A trial is better when you want to see a complete product in a short time and have the budget to continue.
 
-[Omniscient](/) gives you 14 days of everything in Pro, without a card and with 300 verified contacts. You can describe who you sell to and get a list of people, email them from your own address, and have the notes from your calls written for you.
+[Omniscient](/) is one example. It's an agentic CRM for B2B sales with no free plan, so it isn't ranked above. The 14-day trial includes everything in Pro, with 300 verified contacts and no credit card. In that time, you can describe who you sell to and get a list of people, email them from your own address, and have your call notes written for you.
 
 ![A list of leads that Omniscient found from one sentence, with names, job titles, and companies](/assets/blog/product/otto-find-leads.webp "Describe who you're looking for, and get a list back")
 
-You can try the Chrome extension in those two weeks as well. Open someone's LinkedIn profile, click save, and it looks up their work email for you.
+The Chrome extension is part of the trial too. When you save someone from their LinkedIn profile, it looks up their work email.
 
 ![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Save someone while you're looking at their profile")
 
@@ -411,7 +390,17 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-After the trial, it's [from $39 a seat](/pricing/) for finding and emailing customers. The call notes, questions, and deal updates are on Pro, at $139. So if you need something that stays free, one of the seven above is the better choice.
+**Pros**
+
+- **One trial covers the whole sale:** You can judge lead finding, outreach and call notes together.
+- **No AI credits to count:** Once you subscribe, the AI on your plan isn't metered by question.
+
+**Cons**
+
+- **It isn't free after 14 days:** Plans start [from $39 a seat](/pricing/) a month, billed yearly, for finding and emailing customers.
+- **Most of the AI for deals is on Pro:** Call notes, questions and deal updates cost $139 a seat.
+
+If you need something that stays free, one of the seven CRMs above is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-free-ai-crm&start=crm
@@ -419,9 +408,9 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ## Which CRM is best for free AI?
 
-If you're on calls all week, go with Clarify. If you already use Claude or ChatGPT, try Attio. And if there are two of you and you want a bit of everything, HubSpot is a very good place to start.
+Clarify is the best choice for teams with a lot of calls, because its free plan includes notes and unlimited users. Attio suits people who already work in Claude or ChatGPT. For two people who want sales, marketing and support tools in one place, HubSpot is a very good start.
 
-Pick one and use it for two weeks with real customers. You'll know pretty quickly if the AI is helping or if you just like the sparkle button.
+Pick one and use it with real customers for two weeks. Note how often the AI saved you a task and how close you came to the limit. That will tell you whether the free plan is enough, and we hope it is!
 
 Here are a few more posts you might like:
 
@@ -436,8 +425,8 @@ Q: What is the best free AI CRM?
 A: Clarify gives you the most, with call notes and a sales agent for any number of people. Attio is better if you want to connect Claude or ChatGPT and ask questions there.
 Q: Does HubSpot's free CRM include AI?
 A: Yes. HubSpot says its Breeze assistant is included in the free CRM. It can research companies, prepare you for sales calls and sum up records. The customer agent and other advanced AI are on paid plans.
-Q: Can I use ChatGPT as a free CRM?
-A: I wouldn't use it alone, because it isn't built to keep a customer list. Connect it to a free CRM such as Attio or HubSpot, and it can work with the records you keep there.
+Q: Can you use ChatGPT as a free CRM?
+A: It isn't a good idea to use it alone, because it isn't built to keep a customer list. Connect it to a free CRM such as Attio or HubSpot, and it can work with the records you keep there.
 ```
 
 ```cta

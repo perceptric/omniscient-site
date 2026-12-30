@@ -321,7 +321,7 @@ Here are HubSpot's main features:
 
 - **Follow-ups and forecasts are expensive:** Both need Professional, from $100 a seat plus $1,500 for onboarding.
 - **Aimed at marketing and sales teams:** A firm without either may leave much of it unused.
-- **Doesn't map relationships:** It won't suggest which partner knows a contact.
+- **No relationship mapping listed:** Its main features don't cover which partner knows a contact.
 
 HubSpot is a good fit if your firm writes and speaks often. Ten people pay $200 a month on Starter. If most of your work comes from long-standing relationships, start with Omniscient or Affinity.
 

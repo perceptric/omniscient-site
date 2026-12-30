@@ -70,7 +70,7 @@ DealCloud, from Intapp, is another well-known option for dealmaking firms. It is
 - **Best for:** Banks that win work through relationships
 - **Pricing:** [Starts at $2,000 per user a year](https://www.affinity.co/pricing), with a minimum contract
 
-Affinity is a CRM built for private capital and dealmaking firms. It reads your team's email and calendar, creates the records, and scores how strong each relationship is. The day before a pitch, you can see which colleague has the warmest path to the CFO, even if that person is an analyst who never mentioned it.
+Affinity is a CRM built for private capital and dealmaking firms. It captures activity from your team's email and calendar, then scores how strong each relationship is. The day before a pitch, you can see which colleague has the warmest path to the CFO, even if that person is an analyst who never mentioned it.
 
 It supports the live process as well. Buyer and lender lists sit inside the CRM next to the history of who last spoke to whom, so you don't need a separate spreadsheet for each deal.
 
@@ -215,7 +215,7 @@ Here are Attio's main features:
 
 - **Quick list building:** A new buyer list with your own columns takes very little time to set up.
 - **Private lists from Plus:** You can keep a sensitive mandate out of general view.
-- **Low yearly cost:** Among the tools here with public prices, only HubSpot Starter costs less for six people.
+- **Low yearly cost:** Of the prices in the table above, only HubSpot's is lower for six people.
 
 **Cons**
 

@@ -98,7 +98,7 @@ Here are HubSpot's main features:
 - **An official, free plugin:** It's maintained by HubSpot itself.
 - **Page history on each contact:** You can see what interested someone before you reply.
 - **Several tools from one install:** Chat, forms and contacts work together from the start.
-- **Easy to test:** Two people can use the free plan for as long as they like.
+- **Easy to test:** Two people can start on the free plan.
 
 **Cons**
 

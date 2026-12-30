@@ -11,35 +11,27 @@ summary: "The 9 best CRMs for lemlist and Smartlead, what each one syncs, what y
 
 # 9 Best CRMs for lemlist and Smartlead Users (2027)
 
-On Tuesday, a dental clinic signs up. You're thrilled. You tell everyone.
+lemlist and Smartlead are built to send cold email. Your CRM knows what happens next, such as who took a call, who's negotiating, and who signed this week. If the two don't share that information, a new customer can receive a cold email two days after buying from you.
 
-On Thursday, the same clinic gets a cold email from you: "Hi Dr. Novak, are missed calls costing you patients?"
+A good connection prevents that. It also brings each reply back to the right record, so your team can answer quickly and with the full history in view.
 
-Well, not anymore. She bought the thing that fixes it two days ago. From you.
-
-That's what happens when your sending tool and your CRM don't talk. lemlist and Smartlead are great at getting emails out the door, but they don't know what happened on the phone on Tuesday. The CRM does. So you want the two of them connected, in both directions.
-
-In this post, I'll go over the 9 best CRMs for lemlist and Smartlead, what each connection sends back and forth, and what you'll pay. After that, I'll show you how to sort your replies in about ten minutes a day.
-
-I should mention that Omniscient, number three here, is ours. It's a bit of an odd one out, because it sends cold emails itself. For some of you that means one tool less, and for others it's a reason to skip it.
+This guide covers the 9 best CRMs for lemlist and Smartlead. You'll see exactly what each connection sends in each direction, along with the main features, pros and cons, and prices. At the end, there's a setup checklist and a simple way to sort replies each day.
 
 ## What should a CRM do with lemlist or Smartlead?
 
-"Integrates with lemlist" sounds good on a website, but it's worth asking what that means. These are the things I'd look for:
+The phrase "integrates with lemlist" can describe very different things. These are the points worth asking about:
 
-- **Adding people to a campaign:** You pick 40 clinics in the CRM, and they land in lemlist without a spreadsheet in between.
-- **Skipping duplicates:** If your coworker is already emailing someone, you shouldn't be able to email them too.
-- **Bringing replies back:** The reply should show up on the person's record, next to what you wrote.
-- **Stopping the campaign:** When a deal starts, the emails should stop. This one would've saved us from that Thursday.
+- **Adding people to a campaign:** You should be able to select 40 contacts in the CRM and add them to lemlist without exporting a spreadsheet.
+- **Skipping duplicates:** If a colleague is already emailing someone, the system should stop you from contacting them too.
+- **Bringing replies back:** The reply should appear on the person's record, next to what you wrote.
+- **Stopping the campaign:** When a deal starts, the cold emails should end.
 - **Who built the connection:** Some are made by the CRM or by lemlist. Others go through Zapier, a tool that passes information between apps, and you set those up yourself.
 
 lemlist has its own connections for HubSpot, Salesforce, and Pipedrive, and they're included on every lemlist plan. Smartlead lists HubSpot, Salesforce, Pipedrive, Attio, and Zoho CRM on its integrations page.
 
-Okay, let's look at the CRMs.
-
 ## 9 best CRMs for lemlist and Smartlead in 2027
 
-Here are the best CRMs for cold email teams:
+Here's how each CRM connects to the two tools, with its lowest price:
 
 ```tools
 Tool | Domain | Link to lemlist | Link to Smartlead | Starting price
@@ -54,19 +46,18 @@ Close | close.com | Zapier | Not listed | [$35/user/month](https://www.close.com
 Zoho CRM | zoho.com | Zapier | Yes | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html)
 ```
 
-"Not listed" means Smartlead's integrations page doesn't mention it. Smartlead also has an API and webhooks, so a developer can often build the missing link.
+"Not listed" means Smartlead's integrations page didn't mention it in December 2026. Smartlead also has an API and webhooks, so a developer can often build the missing link.
 
 ### 1. Attio
 
-- **Best for:** Small teams that want to run lemlist from their CRM
-- **Pricing:** Free for three seats, then Plus is $40 a month with one seat
-- **What I like:** It won't add someone who's already in another campaign
+- **Best for:** Small teams that want to manage lemlist from their CRM
+- **Pricing:** Free for three seats, then [Plus is $40 a month with one seat](https://attio.com/pricing) and $35 for each extra one, billed yearly
 
-Let's say you sell booking software to dental clinics. In Attio, you make a list of 40 clinics in Leeds, select them all, and add them to a lemlist campaign in one go.
+Attio is a flexible CRM that creates contacts from your email and calendar, and it has its own lemlist app. Say you sell booking software to dental clinics. You can make a list of 40 clinics in Attio, select them all, and add them to a lemlist campaign in one step.
 
-If Dr. Novak is already in your coworker's campaign, Attio skips her. So she doesn't get two emails from two of you on the same morning, which is a hard one to explain.
+If someone is already in another campaign, Attio skips them, so two colleagues don't email the same person on the same day. It can also look for a missing email address or phone number as it adds people.
 
-It can also look for a missing email address or phone number while it adds people. And you can use what happens in lemlist to start things in Attio, like creating a deal or letting the owner know in Slack when a lead is ready.
+Activity in lemlist can start actions in Attio, too. For example, it can create a deal or alert the owner in Slack when a lead is ready for a call.
 
 Here are Attio's main features:
 
@@ -76,33 +67,30 @@ Here are Attio's main features:
 - **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
 - **Custom objects:** from Pro
 
-Here are some things I like about Attio:
+**Pros**
 
-- Add one person or a whole list to a campaign
-- Duplicates get skipped for you
-- It connects to Smartlead too
+- **Add a whole list at once:** You don't need to export and import files between the two tools.
+- **Duplicate protection:** People already in a campaign are skipped automatically.
+- **Works with Smartlead too:** You could change your sending tool and keep the same CRM.
 
-Here are some cons:
+**Cons**
 
-- Custom objects and Attio's own sequences need Pro, at $100 a month with one seat
-- On the free plan, teammates only see the subject lines of each other's emails
-- Plus stops at 10 seats
+- **Built-in sequences need Pro:** So do custom objects, at $100 a month with one seat.
+- **Limited sharing on Free:** Teammates see only the subject lines of each other's emails.
+- **Seat limit on Plus:** It stops at 10 people.
 
-Overall, this is the one I'd look at first if you're keeping lemlist. A team of three can start for free.
+Attio is the first one to try if you're keeping lemlist. Three people can start for free, or pay $110 a month on Plus with full email sharing. If you'd like a CRM with less to configure, look at Capsule or Pipedrive.
 
 ### 2. Clarify
 
-- **Best for:** People who'd rather ask a question than build a report
-- **Pricing:** Free, or Starter at $40 a month for the whole team
-- **What I like:** It can pause outreach when a deal moves forward
+- **Best for:** Teams that prefer asking questions to building reports
+- **Pricing:** Free, or [Starter at $40 a month](https://www.clarify.ai/pricing) for the whole team, billed yearly
 
-Clarify has an AI assistant called Rep. You build a list of clinics, and you tell Rep to add them to the right lemlist campaign.
+Clarify is a CRM with an AI assistant called Rep. You build a list of clinics, then ask Rep to add them to the right lemlist campaign.
 
-Then opens and replies come back onto each person's record. So on Friday you can ask who opened your emails and never wrote back, and call those people first.
+Opens and replies come back to each person's record. That means you can ask who opened your emails without replying, and use the answer as a call list.
 
-It also describes pausing outreach for a lead once their deal moves forward. That's our Thursday problem, solved.
-
-And you don't pay per person. If your whole team wants to peek at the replies, let them in.
+Clarify also describes pausing outreach for a lead once their deal moves forward. That helps you avoid sending cold emails to people who've already become customers.
 
 Here are Clarify's main features:
 
@@ -113,35 +101,34 @@ Here are Clarify's main features:
 - **LinkedIn integration:** from Starter
 - **Workflow automation:** from Growth
 
-Here are some things I like about Clarify:
+**Pros**
 
-- You can manage lemlist campaigns by asking
-- Opens and replies show up on the record
-- Unlimited seats, even on Free
+- **Campaigns by request:** You can manage lemlist from the CRM in plain language.
+- **Activity on the record:** Opens and replies are visible without switching tools.
+- **Unlimited seats:** The whole team can read replies, even on Free.
 
-Here are some cons:
+**Cons**
 
-- Smartlead's page doesn't mention it
-- The AI uses credits, and Free comes with 1,000 a month
-- Workflow automation starts on Growth, from $1,000 a month
+- **No Smartlead connection listed:** Smartlead's integrations page doesn't mention it.
+- **AI uses credits:** Free includes 1,000 a month, and a meeting summary takes 30.
+- **Costly automation:** Workflow automation starts on Growth, from $1,000 a month.
 
-Overall, it's a great choice for a lemlist team that doesn't want to spend a weekend setting things up. Smartlead users should look at Attio or HubSpot.
+Clarify is a great choice for a lemlist team that wants a quick setup. A team of any size pays $40 a month on Starter. Smartlead users should choose Attio, HubSpot or Pipedrive.
 
 ### 3. Omniscient
 
-- **Best for:** Small teams that want leads, emails, and deals in one tool
-- **Pricing:** Email is $39 per seat a month, billed yearly
-- **What I like:** There's nothing to sync, because the reply is already in the CRM
+- **Best for:** Small B2B teams that want leads, emails, and deals in one tool
+- **Pricing:** [Email is $39 per seat a month](/pricing/), billed yearly. Multichannel is $79 and Pro is $139
 
-[Omniscient](/) does the sending itself. You describe who you're after, like "dental clinics in the north of England with two or more dentists", and it builds a list with verified work emails. Otto, the AI agent inside, writes the first email and the follow-ups.
+[Omniscient](/) is an agentic CRM that sends outreach itself, so it's an alternative to lemlist or Smartlead more than a companion. You describe who you want to reach, such as "dental clinics in the north of England with two or more dentists", and it builds a list with verified work emails. Its AI agent, Otto, writes the first email and the follow-ups.
 
-They go out from your own mailboxes. If you've got eight of them, connect all eight, and each one gets a safe daily limit. When someone replies, their follow-ups stop, and the replies get sorted into interested, not interested, and out of office.
+They go out from your own mailboxes, each with a safe daily limit. When someone replies, their follow-ups stop, and the reply is sorted as interested, not interested or out of office. The conversation is already on the right record, so there's nothing to sync.
 
-So "send me more" lands on the clinic's record, right below the email that caused it. On Pro, Otto can also draft a follow-up after a call:
+On Pro, Otto can also draft a follow-up after a call:
 
-![Otto drafting a personal reply to a prospect](/assets/blog/product/otto-email-draft.webp "A draft to start from, so you're not staring at an empty reply")
+![Otto drafting a personal reply to a prospect](/assets/blog/product/otto-email-draft.webp "A draft to start from, ready for you to edit")
 
-And if you find people on LinkedIn, the Chrome extension saves them, looks up their work email, and adds them to a workflow. You don't have to leave their profile.
+If you find people on LinkedIn, the Chrome extension saves them, looks up their work email, and adds them to a workflow from their profile:
 
 ![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "From a LinkedIn profile to your outreach")
 
@@ -165,19 +152,20 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- The lead list, the emails, and the CRM come in one seat
-- 750 verified contacts a month are included on the first plan
-- You can connect as many mailboxes as you like
+- **One tool in place of several:** The lead list, the emails and the CRM are all part of the seat.
+- **Contacts included:** The first plan has 750 verified contacts per seat a month.
+- **Use your own mailboxes:** You can connect as many as you like, which helps you send more while keeping each one within its limit.
 
-Here are some cons:
+**Cons**
 
-- We don't list a ready-made lemlist or Smartlead connection, so you'd need the API to connect them
-- LinkedIn automation is $25 a month per account on Email, and included from Multichannel at $79
-- There's no free plan after the 14-day trial
+- **No ready-made lemlist or Smartlead connection:** You'd need the API to link either one.
+- **LinkedIn costs extra on Email:** It's $25 a month per account, or included from Multichannel.
+- **No free plan:** After the 14-day trial, you'll need a paid seat.
+- **Shorter track record:** It's newer than the specialist sending tools and most CRMs here.
 
-Overall, try it if you're a small team paying for a lead database, a sending tool, and a CRM. But if you've got lemlist set up the way you love it, or you send tens of thousands of emails a month for clients, keep your specialist and pick another CRM from this list.
+Omniscient is worth trying if you're a small team paying separately for a lead database, a sending tool and a CRM. Three people pay $117 a month on Email. If your lemlist setup already works well, or you send tens of thousands of emails a month for clients, keep the specialist and pick another CRM from this list.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-lemlist&start=crm
@@ -185,17 +173,16 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 4. HubSpot
 
-- **Best for:** Teams that get leads from their website too
-- **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** People leave a sequence when a deal is created
+- **Best for:** Teams that also get leads from their website
+- **Pricing:** Free for two users, then [from $20 per seat a month](https://www.hubspot.com/products/sales)
 
-lemlist made this connection itself, and it does a lot. You can pull people in from a HubSpot list, and emails that were sent, opened, clicked, replied to, or bounced all show up on the contact's timeline.
+HubSpot keeps sales and marketing on one customer database. lemlist built this connection itself, and it's one of the most detailed here. You can import people from a HubSpot list, and emails that were sent, opened, clicked, replied to or bounced all appear on the contact's timeline.
 
-You also get to choose which of those sync. I'd leave opens out. After a month, a contact with 14 lines of "opened email" is no fun to read.
+You choose which of those sync. It's sensible to leave out opens, because they fill the timeline quickly and tell you little about real interest.
 
-The part I'd turn on first is the exit rule. Someone can leave a sequence when a deal is created for them or when their lifecycle stage changes. That's HubSpot's name for how far along they are, like "lead" or "customer".
+Turn on the exit rule first. A lead can leave a sequence when a deal is created for them or when their lifecycle stage changes. The lifecycle stage is HubSpot's label for how far along someone is, such as "lead" or "customer".
 
-Smartlead has its own HubSpot integration as well, and it syncs leads, deals, and activities.
+Smartlead has its own HubSpot integration as well, and it syncs leads, deals and activities.
 
 Here are HubSpot's main features:
 
@@ -203,31 +190,30 @@ Here are HubSpot's main features:
 - **Deal pipelines:** see your whole sales cycle on a board and assign tasks
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- It works with both lemlist and Smartlead
-- You choose which activity gets saved
-- Forms and chat catch the people who visit your site after your email
+- **Works with both sending tools:** Each one has its own HubSpot integration.
+- **Control over the timeline:** You decide which activity is saved.
+- **Captures website visitors:** Forms and chat pick up people who look you up after reading your email.
 
-Here are some cons:
+**Cons**
 
-- HubSpot's own sequences are on Professional, from $100 a seat plus $1,500 for onboarding
-- The free plan stops at two users
-- Working in lemlist from inside your CRM is only on lemlist's Enterprise plan
+- **Built-in sequences are expensive:** They're on Professional, from $100 a seat plus $1,500 for onboarding.
+- **Small free plan:** It covers two users and 1,000 contacts.
+- **Extra cost for in-CRM use:** Working in lemlist from inside your CRM needs lemlist's Enterprise plan.
 
-Overall, it's a safe pick if cold email is only one of the ways people find you. If it's the only way, you'd be paying for a lot of marketing tools you won't open.
+HubSpot is a dependable choice if cold email is one of several ways people find you. Three people pay $60 a month on Starter. If it's your only channel, you'd be paying for marketing tools you may not use.
 
 ### 5. Pipedrive
 
 - **Best for:** Teams that only want real conversations in their pipeline
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** You decide when a deal gets created
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-3,000 cold emails shouldn't turn into 3,000 deals. In lemlist's Pipedrive connection, you choose when people, companies, and deals get made. So you can keep your board for people who've agreed to talk.
+Pipedrive is a visual sales CRM, and its lemlist connection gives you good control over what reaches the board. You choose when people, companies and deals are created. That way, 3,000 cold emails don't become 3,000 deals.
 
-It goes both ways. Every email, LinkedIn step, and call is saved on the person, and replies come in as notes. In the other direction, you can turn a filter in Pipedrive into a campaign. "Clinics that said no last spring" is a good one to start with.
+The sync runs both ways. Emails, LinkedIn steps and calls are saved on the person, and replies come in as notes. In the other direction, you can turn a Pipedrive filter into a campaign. A filter for clinics that said no last spring is a useful one to start with.
 
-Smartlead syncs leads, replies, and campaign activity with Pipedrive too.
+Smartlead syncs leads, replies and campaign activity with Pipedrive too.
 
 Here are Pipedrive's main features:
 
@@ -238,31 +224,30 @@ Here are Pipedrive's main features:
 - **Automations:** 50 per company on Growth and 150 on Premium
 - **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- Replies are saved as notes on the person
-- Filters can become campaigns
-- It works with both sending tools
+- **You set the rules:** Only people who meet your conditions become deals.
+- **Filters become campaigns:** You can re-contact a specific group without building a new list.
+- **Supports both tools:** lemlist and Smartlead each have a connection.
 
-Here are some cons:
+**Cons**
 
-- Email sync and automations start on Growth
-- Leads and deals are limited to 2,500 a seat on Lite, so don't import your whole cold list
-- I couldn't read its prices, because the page blocks automated readers
+- **Lite lacks key features:** Email sync and automations start on Growth.
+- **Lead and deal limit:** Lite allows 2,500 per seat, so avoid importing your whole cold list as leads.
+- **Few sequences of its own on Growth:** The whole company shares five, so you'd likely keep your sending tool.
 
-Overall, go with this one if you like seeing your deals on a board and you want to keep the noise out of it.
+Pipedrive is a strong choice if you like to manage deals on a board and want it kept clear of cold names. Compare its current prices on its own page before you decide. Teams that need detailed reporting on marketing as well as sales should look at HubSpot.
 
 ### 6. Capsule
 
-- **Best for:** Two or three people who want something simple
-- **Pricing:** Free for two users, then from $18 per user a month
-- **What I like:** The lemlist connection is on the free plan
+- **Best for:** Teams of two or three that want something simple
+- **Pricing:** Free for two users, then [from $18 per user a month](https://capsulecrm.com/pricing/)
 
-Capsule's lemlist integration saves outreach activity in the CRM. It can also create new contacts and opportunities when something you've picked happens. An opportunity is Capsule's word for a deal.
+Capsule is a straightforward CRM for small businesses. Its native lemlist integration saves outreach activity on the record, and it's available on every plan, including the free one.
 
-So you might decide that a reply creates a contact. Then the clinic that wrote back is in your CRM, and the 80 that didn't aren't.
+It can also create contacts and opportunities when a trigger you've chosen happens. An opportunity is Capsule's word for a deal. If you set a reply as the trigger, the clinic that wrote back is added to your CRM, and the 80 that didn't stay in lemlist.
 
-That matters more here than anywhere else on this list, because the free plan holds 250 contacts. Please don't connect it and import everybody. You'd fill it before lunch.
+That setting is important on the free plan, which holds 250 contacts. A full import would use them up almost immediately.
 
 Here are Capsule's main features:
 
@@ -272,31 +257,30 @@ Here are Capsule's main features:
 - **Workflow automations:** from Growth
 - **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
 
-Here are some things I like about Capsule:
+**Pros**
 
-- lemlist works on every plan, including Free
-- It can create contacts and deals for you
-- There isn't much to learn
+- **lemlist on the free plan:** You can try the full connection at no cost.
+- **Creates records for you:** Contacts and deals can be added when someone replies.
+- **Easy to learn:** The feature set is small and clearly laid out.
 
-Here are some cons:
+**Cons**
 
-- Smartlead's page doesn't mention it either
-- Email sync and automations need Growth, at $36
-- 250 contacts on Free goes quickly when you do cold email
+- **No Smartlead connection listed:** Smartlead's integrations page doesn't mention it.
+- **Email sync needs Growth:** So do automations, at $36 a user.
+- **Small contact limit on Free:** 250 goes quickly if you do a lot of outreach.
 
-Overall, it's the easiest place to start if you use lemlist and you've never had a CRM before.
+Capsule is the easiest starting point if you use lemlist and have never had a CRM. Three people pay $54 a month on Starter. If you expect to add many people or processes soon, Attio or Pipedrive gives you more room.
 
 ### 7. Salesforce
 
-- **Best for:** Bigger companies where sales already lives in Salesforce
-- **Pricing:** Starter Suite is $25 per user a month, Pro Suite is $100
-- **What I like:** You control how each field syncs
+- **Best for:** Larger companies that already use Salesforce
+- **Pricing:** [Starter Suite is $25 per user a month](https://www.salesforce.com/sales/pricing/), and Pro Suite is $100, billed yearly
 
-Nobody buys Salesforce because of lemlist. You're here because the company runs on it, and your outbound team would like to keep their favorite tool.
+Salesforce is a highly configurable CRM, and few teams would choose it just for cold email. It's on this list because many companies already run on it, and their outbound team wants to keep using a specialist tool.
 
-That works. lemlist can pull leads from a Salesforce view or report, check for duplicates, and log emails, calls, clicks, replies, and bounces on the record. You set which way each field syncs, so a campaign doesn't have to overwrite the phone number someone fixed by hand.
+lemlist supports that well. It can import leads from a Salesforce view or report, check for duplicates, and log emails, calls, clicks, replies and bounces on the record. You set the sync direction for each field, so a campaign doesn't have to overwrite a phone number that someone corrected by hand.
 
-With Smartlead it's a little less clear. Its integrations page describes a native Salesforce sync, and its FAQ points to a partner tool called OutboundSync. Ask them which one you'd be using.
+Smartlead's setup is less clear. Its integrations page describes a native Salesforce sync, while its FAQ points to a partner tool called OutboundSync. Ask Smartlead which one you'd be using.
 
 Here are Salesforce's main features:
 
@@ -305,33 +289,30 @@ Here are Salesforce's main features:
 - **Flow Builder:** for automations, with 5 flows on Pro Suite
 - **API access:** a paid extra on Pro Suite
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- Past Salesforce activity shows up in lemlist
-- You pick what syncs, field by field
-- It'll still fit when you have 200 salespeople
+- **Field-level control:** You decide which system updates each piece of data.
+- **History in both places:** Past Salesforce activity is visible in lemlist.
+- **Suits large teams:** It can support far more reps and rules than the smaller tools here.
 
-Here are some cons:
+**Cons**
 
-- Quotes and forecasting need Pro Suite, at $100
-- API access isn't on Starter, so check your plan before you connect anything
-- You'll want an admin to set this up
+- **Quotes and forecasting cost more:** They need Pro Suite, at $100.
+- **No API access on Starter:** Check that your plan supports the connection before you set it up.
+- **Needs an administrator:** Someone has to configure the fields and permissions.
 
-Overall, connect it if you're already there. If you're three people with a few mailboxes, this is far more CRM than you need.
+Connect lemlist to Salesforce if your company is already there. Three people pay $75 a month on Starter, but a small team starting fresh will find Capsule, Attio or Pipedrive easier to run.
 
 ### 8. Close
 
 - **Best for:** Teams that call people as soon as they reply
-- **Pricing:** Essentials is $35 per user a month billed yearly, Growth is $99
-- **What I like:** The phone is built in
+- **Pricing:** [Essentials is $35 per user a month](https://www.close.com/pricing), billed yearly, and Growth is $99
 
-Dentists read email between patients. So if Dr. Novak writes back at 12:50, the best thing you can do is call her right away, before the next patient sits down.
+Close is a CRM with calling and texting built in. When a lead replies, a rep can call them from the same screen, and the call is logged automatically. That suits buyers who are only free for a few minutes at a time, such as dentists between appointments.
 
-Close is made for that. You see the reply, you click her number, and the call gets logged.
+lemlist connects through Zapier. You'd build a rule yourself, such as creating a lead in Close when someone replies in lemlist. It isn't difficult, but it's one more connection to check when something doesn't arrive.
 
-The catch is that lemlist connects through Zapier. You'd build something like "new reply in lemlist, new lead in Close" yourself. It isn't hard, but it's one more thing to check when a lead doesn't show up.
-
-You might not need both, by the way. From Growth, Close can send automated emails and texts itself.
+You may not need both tools. From Growth, Close can send automated emails and texts itself.
 
 Here are Close's main features:
 
@@ -341,29 +322,28 @@ Here are Close's main features:
 - **Texting:** send texts from the CRM, also billed on top
 - **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
 
-Here are some things I like about Close:
+**Pros**
 
-- Calls, emails, and texts are in one place
-- Workflows could replace your sending tool
-- There's a one-person plan at $9 a month
+- **Quick response by phone:** Calls, emails and texts all happen on the lead's record.
+- **Could replace your sending tool:** Workflows on Growth cover email and text follow-ups.
+- **Low-cost solo plan:** One person can use it for $9 a month.
 
-Here are some cons:
+**Cons**
 
-- You'll need Zapier for lemlist, and Smartlead doesn't list it
-- Calls and texts are billed on top of your plan
-- Everyone has to be on the same plan
+- **No direct connection:** lemlist needs Zapier, and Smartlead doesn't list Close.
+- **Usage is extra:** Calls and texts are billed on top of the plan.
+- **One plan for everyone:** You can't put a single rep on Growth.
 
-Overall, get Close if the phone closes your deals and email just opens the door.
+Close is the right choice if your deals are won on the phone and email is mainly a way to start the conversation. Three people pay $105 a month on Essentials, before usage. If you rarely call, choose a CRM with a direct lemlist connection.
 
 ### 9. Zoho CRM
 
-- **Best for:** Teams on a tight budget
-- **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
-- **What I like:** Smartlead connects to it directly
+- **Best for:** Smartlead teams on a tight budget
+- **Pricing:** Free for three users, then [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), billed yearly
 
-Smartlead can send campaign data, leads, and replies into Zoho, create leads for you, and update contacts. For lemlist, you'd go through Zapier.
+Zoho CRM is a full sales CRM at a low price, and Smartlead connects to it directly. Smartlead can send campaign data, leads and replies into Zoho, create leads for you, and update contacts. For lemlist, you'd go through Zapier.
 
-Zoho has its own follow-up tool too, called Cadences, from the Standard plan. It mixes emails, calls, and WhatsApp messages. So if you send small batches, you could find out if it's enough before you pay for a second tool.
+Zoho also has its own follow-up tool, called Cadences, from the Standard plan. It combines emails, calls and WhatsApp messages. If you send in small batches, try it before you pay for a second tool.
 
 Here are Zoho CRM's main features:
 
@@ -372,23 +352,23 @@ Here are Zoho CRM's main features:
 - **Workflow automation:** on every plan, including Free
 - **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- Three people can use it for free
-- It works with Smartlead
-- Follow-ups are included from the first paid plan
+- **Free for three people:** The free plan includes workflow automation.
+- **Direct Smartlead connection:** Replies and campaign data arrive without Zapier.
+- **Follow-ups on the first paid plan:** Cadences may be enough for light outreach.
 
-Here are some cons:
+**Cons**
 
-- You'll need Zapier for lemlist
-- The free plan holds 5,000 records and doesn't connect to your inbox
-- Mass email stops at 250 a day for the whole company on Standard
+- **lemlist needs Zapier:** You'd have to build and maintain that link.
+- **Limited free plan:** It holds 5,000 records and doesn't connect to your inbox.
+- **Low mass email limit:** Standard allows 250 a day for the whole company.
 
-Overall, it's a lot of CRM for the price, especially if you're on Smartlead.
+Zoho CRM gives you a lot for the price, particularly with Smartlead. Three people pay nothing on Free, or $42 a month on Standard. If you use lemlist and want a direct connection, Attio, Clarify, HubSpot, Pipedrive, Capsule and Salesforce all have one.
 
 ## How much does lemlist plus a CRM cost?
 
-lemlist's Email plan starts at $55 a month billed yearly, with unlimited users. Smartlead starts at $39 a month. Then you add the CRM.
+lemlist's Email plan starts at $55 a month billed yearly, with unlimited users. Smartlead starts at $39 a month. The CRM comes on top of that.
 
 Here's what three people would pay for each CRM, with yearly billing where there's a choice:
 
@@ -403,21 +383,21 @@ Here's what three people would pay for each CRM, with yearly billing where there
 | Close | $105 | Essentials |
 | Omniscient | $117 | Email, with sending and 2,250 verified contacts |
 
-Omniscient looks like the expensive one until you remember it includes the lead list and the sending. On the other hand, if you only need a place to put replies, there's no reason to pay for that.
+Omniscient has the highest price in this table. It includes the lead list and the sending, which you'd otherwise pay for separately. If you only need a place to manage replies, one of the cheaper options is the better value.
 
 ## How to connect your CRM and your cold email tool
 
-If I were setting this up, I'd do it in this order:
+Working in this order helps you avoid the common mistakes:
 
 ```steps
-1. Decide who gets in: Bring in people who reply. Leave the other thousands in the sending tool.
-2. Match by email address: And check that the company isn't in your CRM already.
-3. Bring the conversation too: A name without the email they answered isn't much help.
-4. Give every reply an owner: One person, by name. "The team" never calls anybody back.
+1. Decide who gets in: Bring in people who reply. Leave everyone else in the sending tool.
+2. Match by email address: Also check that the company isn't in your CRM already.
+3. Bring the conversation too: A name is much more useful with the email they answered.
+4. Give every reply an owner: Choose one named person, so it's clear who should respond.
 5. Test the stop: Put your own address in a campaign, create a deal for yourself, and see if the emails end.
 ```
 
-Please don't skip number five. It takes ten minutes, and it's how you find out about the Thursday email before Dr. Novak does.
+The last step takes about ten minutes, and it's the one that protects your customers. Repeat it whenever you change a campaign or a rule.
 
 Once it's running, you should be able to open a list and see who's looking after each person:
 
@@ -425,44 +405,44 @@ Once it's running, you should be able to open a list and see who's looking after
 
 ## How to sort cold email replies
 
-Let's say your team of three sends 3,000 emails a month from eight inboxes, and 90 people write back. That's four or five a day, and most of them won't be a yes.
-
-But almost all of them tell you what to do next:
+Say a team of three sends 3,000 emails a month from eight inboxes, and 90 people write back. That's four or five a day. Most won't be ready to buy, but almost every reply tells you what to do next:
 
 ```graphic
 kind: rows
-# Six replies you'll get, and what to do
+# Six common replies, and what to do
 "Send me more" | [+ Within the hour] | Write three lines and offer two times to talk
 "How much?" | [+ Within the hour] | Give them a number or a range
 "Not now" | [~ Same day] | Ask when, and put the date in your CRM
 "Wrong person" | [~ Same day] | Say thanks, and ask who you should talk to
-"I'm on vacation" | [= After they're back] | Give them two days to dig out first
+"Out on vacation" | [= After they're back] | Wait two days after they return
 "No" or "stop" | [- Right away] | Take them off your list in every tool
 ```
 
-"Not now" is the one people throw away, and it's a shame. If 35 of those 90 said it and you wrote down a date for each, you'd have a nice little list for next spring. They've already heard of you, too.
+"Not now" is the reply teams most often overlook. If 35 of those 90 people say it and you record a date for each, you'll have a list for the coming months of people who already know who you are.
 
 ### What should you write back to "send me more"?
 
-It's tempting to attach the brochure. But then she has to open it, read it, and work out which bits are about her clinic. She'll do it later, and we all know when later is.
+It's common to attach a brochure at this point. The difficulty is that the reader then has to work out which parts apply to them, so the message gets put off until later.
 
-Try something like this:
+A short, specific reply works better:
 
 > Hi Dr. Novak,
 >
-> Happy to! The short version is that patients can book online at night, so your front desk gets fewer calls in the morning. Most clinics start with check-ups only and add the rest later.
+> Happy to. In short, patients can book online at night, so your front desk gets fewer calls in the morning. Most clinics start with check-ups only and add the rest later.
 >
-> I can show you how it'd look for your clinic in 12 minutes. Would Thursday at 12:50 work, between patients? If you'd rather read, tell me and I'll send one page.
+> I can show you how it would look for your clinic in 12 minutes. Would Thursday at 12:50 work, between patients? If you'd rather read, tell me and I'll send one page.
 
-She asked for a bit more, so she gets a bit more. And she can answer with one word.
+It answers the question, gives her a small next step, and lets her reply in one word.
 
 ## Which CRM is best for lemlist and Smartlead?
 
-If you're keeping lemlist, I'd start with Attio. If you'd like to ask questions about your campaigns instead of building views, try Clarify. For Smartlead, Attio, HubSpot, and Pipedrive are all on its list, so pick the one your team will enjoy opening.
+If you're keeping lemlist, start with Attio. Clarify is a good alternative if you'd like to manage campaigns by asking for what you need. For Smartlead, Attio, HubSpot and Pipedrive are all on its integrations list, so choose the one that best matches how your team works.
 
-And if you're a small team that's tired of keeping two or three tools in agreement with each other, give [Omniscient](/) a go. When the emails and the deals live in the same place, nobody sends a cold email to a customer who signed on Tuesday.
+If you're a small team that would like fewer tools to keep in sync, give [Omniscient](/) a try. The emails and the deals are in the same system, so a new customer isn't left in a cold campaign by accident.
 
-You might also like these posts:
+Whichever you choose, connect it with one small campaign first and run the stop test above. Once that works, you can add the rest with confidence, and your new customers will only get the emails meant for them.
+
+For a closer look at three of these CRMs, read:
 
 - [Attio review](/blog/attio-review/)
 - [Close CRM review](/blog/close-crm-review/)
@@ -475,10 +455,10 @@ Q: Which CRMs does lemlist integrate with?
 A: lemlist has its own connections for HubSpot, Salesforce and Pipedrive. Attio, Clarify and Capsule also describe a direct connection, and Close and Zoho CRM work through Zapier.
 Q: Which CRMs does Smartlead integrate with?
 A: Its integrations page lists HubSpot, Salesforce, Pipedrive, Attio and Zoho CRM, among others. It also has an API and webhooks for anything else.
-Q: Should I put every cold email contact in my CRM?
-A: I wouldn't. Add people when they reply, and keep the rest in the sending tool. Share one "do not contact" list between the two.
-Q: Can a CRM replace my cold email tool?
-A: For smaller volumes, often yes. Omniscient sends outreach on every plan, Attio from Pro and Close from Growth. If you send huge volumes or run campaigns for clients, a specialist still makes sense.
+Q: Should you put every cold email contact in your CRM?
+A: It's better to add people when they reply and keep the rest in the sending tool. Share one "do not contact" list between the two.
+Q: Can a CRM replace a cold email tool?
+A: For smaller volumes, often yes. Omniscient sends outreach on every plan, Attio from Pro and Close from Growth. If you send very large volumes or run campaigns for clients, a specialist still makes sense.
 ```
 
 ```cta

@@ -63,12 +63,6 @@
       "evidence": "https://tryomniscient.com/product/find-leads/"
     },
     {
-      "id": "example",
-      "claim": "Animal clinic with 63 replies, Keisha in Dayton at $31 an hour, four years, ten hires a year, 12 open roles, days 1, 3, 6, 8, 10 and 12, 15 minutes, 50 profiles, eight months",
-      "status": "example",
-      "evidence": "the example hire"
-    },
-    {
       "id": "omniscient-full",
       "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
       "status": "supported",
@@ -139,6 +133,24 @@
       "claim": "The picture otto-find-leads.webp shows 48 leads for heads of operations at Midwest logistics companies, six listed, with a Save 6 button",
       "status": "example",
       "evidence": "the picture /assets/blog/product/otto-find-leads.webp"
+    },
+    {
+      "id": "example",
+      "claim": "Animal clinic with 63 replies between Friday and Thursday, a vet nurse in Dayton at $31 an hour, four years, four days a week, ten hires a year, days 1, 3, 6, 8, 10 and 12, 15 minutes, 50 profiles, practice managers in Ohio",
+      "status": "example",
+      "evidence": "the example hire"
+    },
+    {
+      "id": "team-math",
+      "claim": "Zoho Recruit Standard 2 x $25 = $50; Notion Business 5 x $20 = $100; Granola Business 3 x $14 = $42; folk Standard 2 x $24 = $48; Omniscient Email 5 x $39 = $195 a month",
+      "status": "math",
+      "evidence": "the prices above"
+    },
+    {
+      "id": "notion-billing",
+      "claim": "Notion's $10 and $20 prices are for yearly billing",
+      "status": "supported",
+      "evidence": "https://www.notion.com/pricing"
     }
   ]
 }

@@ -20,6 +20,7 @@
     {"id": "zapier", "claim": "11 fields, step 1 of 2, the two automation questions and their options", "status": "supported", "evidence": "https://zapier.com/l/contact-sales"},
     {"id": "zoominfo", "claim": "Menu set to 'I want to talk to sales', name, email, phone, job title (5 fields with the menu), phone number in the first line, Remove my profile link", "status": "supported", "evidence": "https://www.zoominfo.com/about/contact"},
     {"id": "omniscient", "claim": "A form can start a workflow with round robin owner, Slack alert and first email from the owner's mailbox; stops on reply", "status": "supported", "evidence": "https://tryomniscient.com/product/workflows/ and https://tryomniscient.com/product/outreach/"},
-    {"id": "example", "claim": "Booking software for climbing gyms, a 20-minute call with Nadia; 30 seats, 20 people, four requests a month, ten minutes, 2021", "status": "example", "evidence": "Sample business and page text"}
+    {"id": "example", "claim": "Booking software for climbing gyms, a 20-minute call with Nadia; 30 seats, 20 people, four requests a month, ten minutes", "status": "example", "evidence": "Sample business and page text"},
+    {"id": "trial", "claim": "14-day free trial", "status": "supported", "evidence": "https://tryomniscient.com/pricing/"}
   ]
 }

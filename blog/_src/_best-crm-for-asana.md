@@ -165,7 +165,7 @@ Here are HubSpot's main features:
 
 **Pros**
 
-- **Deal details inside Asana:** The amount and owner are visible without a HubSpot login.
+- **Deal details inside Asana:** The amount and owner are visible without opening HubSpot.
 - **Built by Asana:** The connection comes from the company whose tool you already use.
 - **Helpful for marketing too:** Campaign numbers can show up next to the launch plan.
 
@@ -301,7 +301,7 @@ Here are Copper's main features:
 
 **Cons**
 
-- **Zapier needed for Asana:** There's no direct connection.
+- **Zapier needed for Asana:** Copper lists the connection through Zapier, so it's an extra account to manage.
 - **Basic can't mark a deal as won:** The handover depends on that step, so you need Professional.
 - **Best with Google:** It isn't suited to an office that uses Outlook.
 

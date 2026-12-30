@@ -225,7 +225,7 @@ Here are Pipedrive's main features:
 
 - **Candidates count toward a limit:** Each one added as a deal uses part of the 2,500 per seat on Lite.
 - **Email sync isn't on Lite:** Both sync and automations start on Growth.
-- **Made for sales:** It has no CV or job board tools, so you'd be adapting a sales process.
+- **Made for sales:** Its listed features don't include CV or job board tools, so you'd be adapting a sales process.
 
 Pipedrive is a good fit for a small agency with a steady number of roles. Compare the current price of Growth, since that's the plan with email sync. If you process a high number of applicants, use a dedicated ATS.
 

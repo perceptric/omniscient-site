@@ -35,7 +35,7 @@
     },
     {
       "id": "example",
-      "claim": "A packaging supplier with seven people and around 30 quotes a month; deals above $5,000; 14 days; 12 months; 25 quotes without an industry; meeting at nine, 8:50 and 9:20; a report from 2024",
+      "claim": "A packaging supplier with seven people and around 30 quotes a month; deals above $5,000; 14 days; 12 months; 25 of 84 quotes without an industry (30%, almost a third)",
       "status": "example",
       "evidence": "Sample company and prompts"
     },

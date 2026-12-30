@@ -351,7 +351,7 @@ Here are Less Annoying CRM's main features:
 
 - **No free plan:** Several tools here cost nothing for one person.
 - **No booking page mentioned:** You may need a separate scheduling tool.
-- **You write the follow-ups:** It reminds you, but it doesn't draft or send them.
+- **You write the follow-ups:** It reminds you, but it doesn't draft them for you.
 
 Choose Less Annoying CRM if you value clear software and good support over automation. It costs $180 a year for one person, before tax. If booking matters more to you, start with Bigin's free plan.
 

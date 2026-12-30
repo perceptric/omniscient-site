@@ -15,7 +15,7 @@ A sales team of 3 to 10 people needs more from a CRM than a solo seller does. Yo
 
 Pricing is the harder part. Many CRMs show a low starting price and keep automated follow-up for a plan two levels up, which can cost several times as much. Since most small teams end up needing that feature, it's a fair basis for comparing them.
 
-This guide does that for the 11 best CRMs for small sales teams. For each one, you'll see what it's like to run a team on it, the pros and cons, and what five sellers would pay with automated follow-up included.
+This guide does that for the 11 best CRMs for small sales teams. For each one, you'll see how it helps you run a team, the pros and cons, and what five sellers would pay with automated follow-up included.
 
 ## What does a small sales team need from a CRM?
 
@@ -43,7 +43,7 @@ Close | close.com | Phone sales | [Growth, $99](https://www.close.com/pricing) |
 HubSpot | hubspot.com | Website leads | [Professional, $100](https://www.hubspot.com/products/sales) | $500
 Attio | attio.com | Custom sales processes | [Pro, $100 with 1 seat](https://attio.com/pricing) | $416
 folk | folk.app | Selling through relationships | [Premium, $48](https://www.folk.app/pricing) | $240
-Salesflare | salesflare.com | Teams that hate data entry | [Pro, $49](https://salesflare.com/pricing) | $245
+Salesflare | salesflare.com | Teams with little time for data entry | [Pro, $49](https://salesflare.com/pricing) | $245
 Nutshell | nutshell.com | Moving from another CRM | [Pro, $42](https://www.nutshell.com/pricing) | $210
 monday CRM | monday.com | Handing sales over to a delivery team | [Pro, $28](https://mondaycrm.ai/pricing) | $140
 Freshsales | freshsales.io | Phone and email on a budget | [Pro, $39](https://www.freshworks.com/crm/pricing/) | $195

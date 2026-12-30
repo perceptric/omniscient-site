@@ -265,7 +265,7 @@ Here are Pipedrive's main features:
 
 - **Little training needed:** The drag-and-drop board is easy to understand.
 - **Existing contacts are recognized:** The ZoomInfo extension matches them as you browse.
-- **No contact limit:** You can add ZoomInfo records without paying for storage tiers.
+- **No contact limit:** You can add ZoomInfo contacts without reaching a cap.
 
 **Cons**
 
@@ -385,6 +385,8 @@ If your company already likes monday, keep it and use ZoomInfo to complete your 
 This is the CRM cost per month for a team of ten:
 
 ![Monthly CRM price for ten people: monday CRM $120, HubSpot Starter $200, Attio $355, Omniscient $390, Dynamics 365 $650, Salesforce Pro Suite $1,000](/assets/blog/best-crm-for-zoominfo/ten-people.svg)
+
+Zoho CRM on Standard isn't in the chart. It would come second lowest, at $140 a month.
 
 ZoomInfo's Starter packages begin at $3,000 a year, which is $250 a month. Yours may cost more, depending on what you've added.
 

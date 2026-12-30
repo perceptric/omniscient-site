@@ -388,7 +388,7 @@ Nutshell offers excellent value for a venue. Five people pay $65 a month on Foun
 - **Best for:** Teams that want event software and a CRM from one company
 - **Pricing:** Free for three users, then [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
 
-Zoho is the only company on this list with its own event software. Zoho Backstage handles the agenda, tickets, badges and check-in, along with an app for attendees, and it can pass leads to your CRM. There's a survey app too, for feedback after the event.
+Zoho makes event software as well as a CRM. Its event product, Zoho Backstage, handles the agenda, tickets, badges and check-in, along with an app for attendees, and it can pass leads to your CRM. There's a survey app too, for feedback after the event.
 
 Zoho CRM itself covers leads, contacts and deals, with automation on every plan. Each Zoho product has to be learned and set up separately, so allow a quiet month or two before your next big date.
 

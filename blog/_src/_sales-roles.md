@@ -118,8 +118,16 @@ The right order depends on what's holding your sales back. For most small compan
 
 1. **No salesperson yet: the founder sells.** You need to know who buys and why before you can explain it to someone else. Without that, a new hire has to work it out at your expense.
 2. **First hire: a full-cycle AE.** This is someone who finds their own customers and also closes the deals. Ask in the interview how they found their last few customers, because an AE who has always been given leads may struggle here.
-3. **Second hire: whoever removes the biggest limit.** If your AE's calendar is full of good meetings, hire another AE. If it's half empty, an SDR will help more. If customers are leaving, a CSM should come first.
+3. **Second hire: whoever removes the biggest limit.** The table below shows how to tell which role that is.
 4. **From about five people: a sales manager.** Around this size, coaching and forecasting take up a real part of the week. You'll probably also need someone part time to look after the CRM.
+
+```graphic
+kind: rows
+# Choosing your second sales hire
+Your AE's calendar is full of good meetings | [= AE] | More meetings won't help until someone has time to take them
+Your AE has free time most weeks | [= SDR] | There's room to sell, and too few conversations to fill it
+Customers leave in their first year | [= CSM] | Keeping them protects the sales you've already made
+```
 
 Simple math helps you keep the roles balanced. Suppose one AE can handle 12 new meetings a month and one SDR books 15. One SDR is then enough for one AE, with three meetings to spare. A second SDR would bring the total to 30, which is more than two AEs could handle well.
 

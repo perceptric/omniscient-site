@@ -6,28 +6,20 @@ meta_description: "Compare 8 AI sales agents for finding leads, answering websit
 type: best-of
 topic: crm
 updated: 2026-12-30
-summary: "8 AI sales agents, the job I'd give each one, what they cost, and a plan for their first two weeks."
+summary: "8 AI sales agents compared: the job each one does best, what it costs, and a two-week plan for getting started safely."
 ---
 
 # 8 Best AI Sales Agents in 2027
 
-It's your new coworker's first day. You show them the coffee machine, and then you say, "Could you get in touch with the offices downtown?"
+An AI sales agent can research companies, write first emails, answer new leads and flag deals that need attention. It can also contact the wrong people quickly if its instructions are vague. Choosing well means knowing which job you want done and how much you're ready to hand over.
 
-By lunch, they've done it. All of them! That includes your biggest customer, your landlord, and the dentist you've been avoiding since March.
-
-You can't really be mad. They did what you asked, and they did it fast. You just didn't mention the part about the dentist.
-
-That's what working with an AI sales agent is like. It's quick, it's cheerful, and it takes you at your word. When you give it a clear job, it can save you hours every week. When you don't, you'll be writing a few apologies.
-
-So I won't rank these eight by who has the most features. I'll go through them the way you'd go through job applications: what's this one good at, what will it do without asking, and what does it want to be paid? After that, I'll give you a plan for the first two weeks.
-
-I should say that one of the applicants is ours. We make Omniscient, and its agent is called Otto. I'll tell you which jobs I wouldn't give him.
+This guide compares 8 AI sales agents on those two points. For each one, you'll see what it does, what it can do without asking you, its main features, its pros and cons, and how it's priced. After the reviews, there's a two-week plan for starting safely and a simple way to decide which tasks an agent should handle alone.
 
 ## What is an AI sales agent?
 
-An AI sales agent is software that you give a goal, and it works out the steps on its own. Lots of tools use the word "agent" for something smaller, though, so here's how I'd tell them apart.
+**An AI sales agent is software that you give a goal, and it works out the steps on its own.** Vendors also use the word "agent" for simpler features, so it helps to know the difference.
 
-Let's say you run a company that cleans offices at night:
+Say you run a company that cleans offices at night:
 
 ```graphic
 kind: table
@@ -38,29 +30,29 @@ Assistant | "Write a reply to Dana" | One thing, then it waits for you
 Agent | "Find me offices that need a cleaner" | Plans, searches, writes, and comes back with results
 ```
 
-You'll probably end up with all three. If a plain workflow can do the job, use that. It's cheaper, and it never gets creative.
+Most teams end up using all three. When a plain workflow can do the job, choose that, because it costs less and always behaves the same way.
 
 ## What to look for in an AI sales agent
 
-I'd ask the same things you'd ask in an interview:
+These five questions will narrow the list quickly:
 
-- **What's the job?** Some find leads, some answer the phone, and some look after deals you've already got. No agent here is great at all of it.
-- **What can it do on its own?** Good ones let you choose. You might be fine with it updating a phone number, and less fine with it offering 20% off.
-- **What does it know?** An agent that's never seen your emails will write to Dana like you've never met.
-- **Can you see why it did something?** You'll want this the first time it does something odd.
-- **How does it get paid?** Per person, per action, per lead, or "let's talk". Work out a normal month before you start.
+- **Which job does it do?** Some agents find leads, some answer the phone, and some look after open deals. None of the eight is strong at all of them.
+- **What can it do on its own?** The better ones let you choose. You might let it update a phone number but want to approve a 20% discount yourself.
+- **What does it know?** An agent that can't see your past emails may introduce your company to someone who already buys from you.
+- **Can you see why it did something?** A visible reason or source makes mistakes easier to find and correct.
+- **How is it priced?** You'll see charges per person, per action and per lead, as well as custom quotes. Estimate a normal month before you start.
 
 ## 8 best AI sales agents in 2027
 
-These are the best AI sales agents:
+Here are the 8 agents, with the job each one is best at:
 
 ```tools
 Tool | Domain | The job | Starting price | Best for
 Apollo | apollo.io | Finding people and writing to them | [$0](https://www.apollo.io/pricing) | Small outbound teams
-HubSpot's prospecting agent | hubspot.com | Watching companies for good news | [$20 a seat](https://www.hubspot.com/products/sales), plus $1 per lead | Teams on HubSpot
-Omniscient | tryomniscient.com | Finding leads, then helping with the deal | [$39/seat/month](/pricing/) | Small teams without a big CRM
+HubSpot's prospecting agent | hubspot.com | Watching companies for buying signals | [$20 a seat](https://www.hubspot.com/products/sales), plus $1 per lead | Teams on HubSpot
+Omniscient | tryomniscient.com | Finding leads, then helping with the deal | [$39/seat/month](/pricing/) | Small teams that want an agent and a CRM together
 11x | 11x.ai | Answering new leads by voice or chat | [Ask for a price](https://www.11x.ai/) | Lots of inbound leads
-Salesforce Agentforce | salesforce.com | Whatever you set it up to do | [$0 to start](https://www.salesforce.com/agentforce/pricing/) | Teams on Salesforce
+Salesforce Agentforce | salesforce.com | Many sales jobs inside Salesforce | [$0 to start](https://www.salesforce.com/agentforce/pricing/) | Teams on Salesforce
 Clay's Claygent | clay.com | Research | [$0](https://www.clay.com/pricing) | Very specific questions
 Outreach | outreach.io | Helping a whole sales department | [Ask for a quote](https://www.outreach.ai/pricing) | Large teams
 Gong's agents | gong.io | Checking calls and deals | [Ask for a quote](https://www.gong.io/pricing) | Sales managers
@@ -69,14 +61,13 @@ Gong's agents | gong.io | Checking calls and deals | [Ask for a quote](https://w
 ### 1. Apollo
 
 - **Best for:** Small teams that need new people to write to
-- **Pricing:** Free plan, then from $49 per seat a month billed yearly
-- **What I like:** It shows you the list and the emails first
+- **Pricing:** Free plan, then from $49 per seat a month, billed yearly
 
-You tell Apollo who your customers are. Say, office managers at companies with 50 to 200 people in your city. Its lead agent looks through a database of over 240 million contacts and sends you a list to approve.
+Apollo is a contact database and outreach tool with agents built on top. You describe your customers, for example office managers at companies with 50 to 200 people in your city. Its lead agent searches over 240 million contacts and sends you a list to approve.
 
-Once you're happy, another agent writes the emails and puts them in a sequence, which is a series of emails that go out over a few days. You review those drafts too.
+A second agent then writes the emails and places them in a sequence, which is a series of messages sent over several days. You review those drafts as well, so there are two checks before anyone hears from you.
 
-It's a very good setup for the start of a sale. After someone says yes to a meeting, though, most of the work is yours again.
+Its strength is the start of a sale. Once someone agrees to a meeting, most of the work passes back to your team.
 
 Here are Apollo's main features:
 
@@ -89,77 +80,76 @@ Here are Apollo's main features:
 - **Call recording:** on every plan, with more minutes from Professional
 - **AI notes on your calls:** from Professional
 
-Here are some things I like about Apollo:
+**Pros**
 
-- You can start for free
-- You get the contacts and the emails in one place
-- You can check the list before anyone hears from you
+- **Free to start:** The free plan has no time limit, so you can judge the agent on your own market.
+- **Contacts and emails in one tool:** Approved leads move straight into a sequence.
+- **Review at both stages:** You check the list first and the drafts second.
 
-Here are some cons:
+**Cons**
 
-- Everyone has to be on the same plan
-- Unused credits expire
-- The free plan only sends from Gmail
+- **One plan for everybody:** If one rep needs Professional, at $79 a seat, the whole team pays for it.
+- **Credits expire:** Unused ones are lost at the end of each billing cycle.
+- **Gmail only on Free:** Teams on Outlook have to pay before they can send.
 
-Overall, this is a great first agent. The job is small and easy to check, so you'll quickly get a feel for how it works.
+Apollo is a good first agent, because the job is narrow and the results are easy to check. Five people on Basic pay $245 a month, billed yearly. If you already have plenty of leads and need help moving deals along, look at the tools further down.
 
 ### 2. HubSpot's prospecting agent
 
-- **Best for:** Teams that already have their customers in HubSpot
+- **Best for:** Teams that already keep their customers in HubSpot
 - **Pricing:** $1 for each lead it recommends you contact, on top of a paid seat from $20 a month
-- **What I like:** You're paying for suggestions you can use
 
-This one watches companies and waits for something to happen. Maybe one of them raised money, hired a new head of facilities, or came back to your website for a third look at the pricing.
+HubSpot's prospecting agent watches the companies you care about and looks for a reason to contact them. That might be a funding round, a new head of facilities, or a return visit to your pricing page.
 
-Then it tells you, finds the right contact, and drafts an email that sounds like you. You can edit every draft, or let it run fully on its own once you trust it.
+When it finds one, it picks the right contact and drafts an email in the rep's own style. You can edit every draft, or switch to autonomous mode and let it send by itself.
 
-I like the way it's priced. If it recommends 30 leads in a month, that's $30. So it's pretty easy to decide if it was worth it.
+The price follows the results. If it recommends 30 leads in a month, you pay $30, so it's easy to compare the cost with the meetings you get. You can also build your own agents on Starter and up, and those use HubSpot Credits.
 
-You can also build your own agents on the Starter plan and up. Those use HubSpot Credits, so check how many you'd need.
+Here are the main features of the prospecting agent and the HubSpot CRM around it:
 
-Here are the main features you get with HubSpot:
-
+- **Signal monitoring:** watches for funding, leadership changes, and website visits
+- **Contact sourcing:** finds the right person at the company
+- **Drafts in the rep's voice:** edit each one, or let the agent send on its own
 - **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
 - **Contact management:** every contact with their full history of emails, calls, and notes
 - **Deal pipelines:** see your whole sales cycle on a board and assign tasks
-- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Email tracking:** get a notification when someone opens your email
 - **Email templates:** save your best emails and share them with your team
 - **Meeting links:** let people book a time on your calendar
 - **App marketplace:** connects to over 2,000 apps
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot's prospecting agent:
+**Pros**
 
-- $1 per recommended lead is easy to understand
-- It writes in each rep's own style
-- You choose how much it does alone
+- **Clear price per lead:** You're charged when it recommends someone, which makes the monthly cost easy to follow.
+- **A reason for every email:** Drafts are tied to something that happened at the company.
+- **Freedom you can adjust:** Start by approving drafts, then switch to autonomous mode when you trust them.
 
-Here are some cons:
+**Cons**
 
-- It only makes sense if you use HubSpot
-- Agents you build yourself run on credits, which are harder to predict
-- Sequences are on Professional, from $100 a seat plus $1,500 for onboarding
+- **Tied to HubSpot:** It works from HubSpot data, so it's of little use with another CRM.
+- **Custom agents use credits:** Their cost is harder to predict than $1 a lead.
+- **Follow-up sequences cost more:** They're on Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 
-Overall, if you're on HubSpot, try this one before you buy anything else. If you're not, I wouldn't move your whole company there for one agent.
+If your team is on HubSpot, try this agent before you buy a separate tool. Three Starter seats and 30 leads a month come to about $90. Moving a whole company to HubSpot only for this agent would be hard to justify.
 
 ### 3. Omniscient
 
-- **Best for:** Small teams that want help from the first email to the signed deal
-- **Pricing:** From $39 per seat a month billed yearly. Deal help is on Pro, at $139
-- **What I like:** It's read the whole conversation, so it knows what's going on
+- **Best for:** Small B2B teams that want help from the first email to the signed deal
+- **Pricing:** From $39 per seat a month, billed yearly. Deal help is on Pro, at $139
 
-With [Omniscient](/), you get a CRM and an agent called Otto. (He's an owl. Night shifts are fine.)
+[Omniscient](/) is an agentic CRM. Its built-in agent, Otto, works on the same records your team uses, so it can help at every stage of a sale.
 
-You describe who you'd like to meet in one sentence, like "Office managers in Columbus at companies with 50 to 200 people." Otto finds them with verified work emails, and drafts the outreach. When replies come in, they're sorted into interested, not interested, and out of office.
+For new business, you describe who you'd like to meet in one sentence, such as "Office managers in Columbus at companies with 50 to 200 people." Otto finds them with verified work emails and drafts the outreach. Replies are sorted into interested, not interested and out of office.
 
-A lot of agents stop there. On Pro, Otto also helps with the deals you've already got. He goes through your emails and meeting notes, and you can ask him what needs your attention:
+On Pro, Otto also works on your open deals. It reads your emails and meeting notes, and you can ask which deals need attention:
 
 ![A list of deals that need attention this week, from Otto](/assets/blog/product/otto-deals-this-week.webp "Ask which deals need you this week, and get the reason for each one")
 
-You'll see that he also noticed an amount that didn't match the customer's last email, and suggested a new one. When he remembers something about a customer, you can see [the sentence it came from](/product/omniscience/).
+In this example, it also found an amount that didn't match the customer's last email and suggested a new one. When Otto states a fact about a customer, you can see [the sentence it came from](/product/omniscience/).
 
-You can hand people to him from LinkedIn as well. Open someone's profile, pick a workflow in the Chrome extension, and they're in:
+You can add people from LinkedIn too. Open a profile and choose a workflow in the Chrome extension:
 
 ![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "Add someone to a workflow from their profile")
 
@@ -183,19 +173,20 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- The agent and the CRM come in one price
-- It finds new people and helps with your open deals
-- You can ask it about any customer
+- **Agent and CRM in one price:** You don't pay separately for each, and there's no sync to maintain between them.
+- **Covers both ends of the sale:** It finds new people on every plan and helps with open deals on Pro.
+- **Facts come with a source:** You can check an answer against the customer's own words.
 
-Here are some cons:
+**Cons**
 
-- It doesn't make or answer phone calls
-- It's a CRM, so it won't work as an add-on for the one you've got
-- Call notes, answers, and deal updates start on Pro
+- **No phone calls:** It doesn't make or answer them, so phone teams need another tool.
+- **Replaces your CRM:** It isn't an add-on for the one you already use.
+- **Deal help is on Pro:** Call notes, answers and deal updates cost $100 more per seat than Email.
+- **Newer product:** It has a shorter track record than Salesforce or HubSpot, so try it on live deals during the trial.
 
-Overall, pick Omniscient if you're small, you sell mostly by email and video calls, and you don't have a CRM you love. If you need someone to pick up the phone at night, that's a job for 11x.
+Choose Omniscient if you sell mostly by email and video calls and you're ready to pick a new CRM. Five people pay $195 a month on Email or $695 on Pro, billed yearly. If you need leads answered by phone at night, 11x is built for that. Teams that are settled on Salesforce or HubSpot should start with the agents those products offer.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-sales-agents&start=crm
@@ -203,17 +194,16 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 4. 11x
 
-- **Best for:** Companies that get more leads than they can call back
+- **Best for:** Companies that get more inbound leads than they can call back
 - **Pricing:** Ask for a price
-- **What I like:** It can call someone back in under 60 seconds
 
-It's 11 at night. Somebody's office just flooded, and they fill in the form on your website. Your team is asleep, as they should be.
+11x sells two agents, one for inbound leads and one for outbound. The inbound agent is the main reason to consider it. When someone fills in your website form, it can call them back in under 60 seconds, at any hour.
 
-11x calls that person back in under a minute. It asks what happened and how big the office is, then books a time or puts them through to a person. If they'd rather type, it does chat too. And it keeps a recording and a transcript for you.
+On that call, it asks your qualifying questions, then books a meeting or transfers the person to a rep. It can handle the conversation by chat as well. Every call comes with a recording and a transcript.
 
-There's an outbound agent as well, which researches people and writes emails and social messages. But I'd come here for the voice.
+The outbound agent researches people and writes emails and social messages, drawing on a database of 400 million contacts. Your reps still make the outbound calls.
 
-You can try that voice on their website. Please do, and get someone else on your team to try it as well. You'll both know pretty quickly if you'd be happy for your customers to talk to it.
+There's a voice demo on 11x's website. Listen to it with a colleague before you book a sales call, because how it sounds to your customers matters as much as the feature list.
 
 Here are 11x's main features:
 
@@ -227,31 +217,30 @@ Here are 11x's main features:
 - **400M contacts:** a database for outbound
 - **CRM sync:** in both directions
 
-Here are some things I like about 11x:
+**Pros**
 
-- It's awake when your customers are
-- People get an answer while they still care
-- You can hear the voice before you talk to sales
+- **Answers at any hour:** Leads who write at night get a call while they're still interested.
+- **You can hear it first:** The demo on the site lets you judge the voice before talking to sales.
+- **Easy to review:** Recordings and transcripts show how each conversation went.
 
-Here are some cons:
+**Cons**
 
-- No prices on the website
-- Some callers won't want to talk to an AI
-- They say setup takes about two weeks
+- **No public pricing:** You'll need a demo before you can compare costs.
+- **Some callers prefer a person:** Decide early how a lead can reach a human.
+- **Setup takes time:** 11x says it takes about two weeks to get running.
 
-Overall, this is the one to look at when leads come in at all hours. If you get three a week, call them yourself. They'll love it.
+11x is worth a demo if leads arrive at all hours and some wait too long for a reply. Ask for a quote based on your monthly call volume. If you only get a few leads a week, calling them yourself will be cheaper and more personal. Our [11x review](/blog/11x-review/) covers its contract terms.
 
 ### 5. Salesforce Agentforce
 
 - **Best for:** Companies that already run on Salesforce
 - **Pricing:** You can start for $0, then pay per action or per conversation
-- **What I like:** You can pick between "suggest it" and "do it"
 
-Agentforce can do a lot of different jobs. It can greet people on your website, rank your leads, research them, and write to them. It can even play the customer, so your new rep gets to practice a pitch on somebody who won't hang up.
+Agentforce is Salesforce's platform for AI agents, and it covers a wide range of jobs. Agents can greet website visitors, rank leads, research prospects and write to them. There's also a role-play mode, where a new rep can practice a pitch before a real call.
 
-What I really like is how it handles deal updates. In suggestive mode, it proposes a change and you accept it. In autonomous mode, it makes the change itself. I'd start with the first one and switch when you get bored of clicking "yes".
+Deal updates show how much control you have. In suggestive mode, the agent proposes a change to the stage or next step, shows what it's based on, and waits for you to accept. In autonomous mode, it makes the change itself. Starting with the first lets you see how often it's right.
 
-The pricing takes a little math. You buy credits at $500 for 100,000, and a standard action uses 20 of them, so that's 10 cents per action. Or you can pay $2 per conversation. Ask someone to estimate your month for you.
+Pricing needs some math. Credits cost $500 for 100,000, and a standard action uses 20, which works out to 10 cents an action. The other option is $2 per conversation.
 
 Here are Agentforce's main features:
 
@@ -264,31 +253,30 @@ Here are Agentforce's main features:
 - **Quotes:** help with preparing them
 - **Slack:** work with your agents from there
 
-Here are some things I like about Agentforce:
+**Pros**
 
-- One place for a lot of different agents
-- It shows you what a suggested update is based on
-- You can start small at no cost
+- **Many jobs on one platform:** You can add a second or third agent without buying another product.
+- **Suggestions show their source:** You can see what a deal update is based on before you accept it.
+- **No cost to begin:** Salesforce Foundations lets you try it for $0.
 
-Here are some cons:
+**Cons**
 
-- You need to be on Salesforce
-- You'll want someone who knows how to set it up
-- Per-action pricing is hard to guess at the start
+- **Needs Salesforce:** It's built around Salesforce records, so it isn't a fit for other CRMs.
+- **Needs an administrator:** Someone has to set up the agents and look after them.
+- **Usage is hard to forecast:** Until you've run it for a month, it's difficult to know how many actions you'll use.
 
-Overall, it's a strong choice if Salesforce is already home and you have an admin. Without those two things, there are quicker ways to get your first agent.
+Agentforce is a strong choice if you're already on Salesforce and have an admin. A thousand standard actions a month would cost about $100, so ask for an estimate based on your own volume. Smaller teams without Salesforce can get a first agent running with far less setup.
 
 ### 6. Clay's Claygent
 
 - **Best for:** Research that would take a person weeks
 - **Pricing:** Free plan, then $50 a month on Flex or from $185 on Launch
-- **What I like:** It explains every answer
 
-Let's say you'd love to know which of 1,000 companies in your area have their own cleaning staff. You could look for job ads on 1,000 websites. Or you could ask a Claygent.
+Claygent is the research agent inside Clay, a spreadsheet-style tool for building prospect lists. You add a column, write a question in plain language, and it looks up the answer for each company in your table.
 
-It works inside a table. You write the question once, in normal words, and it goes and finds the answer for each company. You can also open its reasoning, so when it says "yes" about a company with four employees, you can see what confused it.
+For the cleaning company, the question might be which of 1,000 local companies employ their own cleaning staff. Claygent can check each website and job page and fill in the answer. If it says yes for a company with four employees, you can open its reasoning and see what it misread.
 
-It's a researcher first. Clay can also send emails, but that's a separate part of the tool that you'd set up yourself.
+Clay can send email campaigns too, but you set those up separately.
 
 Here are Clay's main features:
 
@@ -301,31 +289,30 @@ Here are Clay's main features:
 - **Unlimited seats:** on every plan
 - **CRM sync:** from Growth
 
-Here are some things I like about Claygent:
+**Pros**
 
-- It answers questions that no filter covers
-- You can check its work
-- There's a free plan to try it on
+- **Goes beyond standard filters:** It can answer questions that no contact database lists.
+- **Work you can inspect:** The reasoning trace makes it quick to check a sample of answers.
+- **No seat charges:** The whole team can use it, even on the free plan.
 
-Here are some cons:
+**Cons**
 
-- A big table can use a lot of credits
-- It takes some time to learn
-- CRM sync starts on Growth, at $495 a month
+- **Large tables use many credits:** A question that needs rewording costs you again on every row.
+- **A learning curve:** Good results depend on clear prompts and the right data sources.
+- **CRM sync is on a high plan:** It starts on Growth, at $495 a month.
 
-Overall, hire Claygent for the research and let someone else do the talking. Test your question on ten rows first, since you'll almost always want to reword it.
+Claygent suits teams whose best prospects can only be identified through research. Expect to pay from $185 a month on Launch for regular use. Test each question on ten rows first. If you mainly need names and email addresses, Apollo is simpler.
 
 ### 7. Outreach
 
-- **Best for:** Big sales teams with managers and a process
+- **Best for:** Big sales teams with managers and an established process
 - **Pricing:** Ask for a quote. You pay for seats plus AI credits
-- **What I like:** It can help you during the call
 
-Outreach is made for whole sales departments. It has one agent for research, one for making emails personal, one for deals, and one that gets you ready for meetings.
+Outreach is a sales platform for large departments, with calling, email and deal management in one place. It has separate agents for research, personalizing emails, watching deals and preparing for meetings.
 
-It also has cards that pop up during a live call. So if a building manager asks how you vet your cleaners, your new rep gets a little help on the screen instead of saying "great question" very slowly.
+It also helps during live calls. Coaching cards appear on screen while a rep is talking. If a building manager asks how the cleaners are vetted, a new rep can see guidance and answer with confidence.
 
-The plans come with different amounts of AI credits, from 10,000 on Essentials to 100,000 on Pro. You'll have to ask what they cost.
+Each plan includes a set number of AI credits, from 10,000 on Essentials to 100,000 on Pro. The prices aren't public.
 
 Here are Outreach's main features:
 
@@ -338,31 +325,30 @@ Here are Outreach's main features:
 - **Dialer:** call from the same tool
 - **Forecasting:** on the Pro plan
 
-Here are some things I like about Outreach:
+**Pros**
 
-- There's an agent for each part of the job
-- Coaching happens while the customer is still on the line
-- Emails, calls, and deals are together
+- **Agents across the sales process:** Research, outreach, meetings and deals are each covered.
+- **Coaching at the right moment:** Reps get help while the customer is still on the line.
+- **Calls and emails together:** Managers can see all activity on a deal without switching tools.
 
-Here are some cons:
+**Cons**
 
-- No prices on the website
-- You'll be keeping track of both seats and credits
-- It's far too much for a team of three
+- **Quote only:** You can't compare its cost without speaking to sales.
+- **Two things to budget for:** You'll be tracking seats and AI credits.
+- **Heavy for small teams:** It assumes a department with a set process and someone to run the software.
 
-Overall, look at Outreach if you have a sales department and somebody whose job is running its tools. Everyone else can skip to a smaller one.
+Consider Outreach if you have a full sales department and a person who manages its tools. Ask the sales team what a typical rep uses in credits each month, so the quote reflects real use. A team of three will be better served by a lighter tool.
 
 ### 8. Gong's agents
 
 - **Best for:** Managers who can't join every call
 - **Pricing:** Ask for a quote. It's a price per user, plus a platform fee
-- **What I like:** It works from what people really said
 
-Your rep tells you the hospital deal is "looking great". Gong has listened to the calls, and the hospital has asked about the contract length four times.
+Gong records and analyzes sales conversations, and its agents work from that material. They review your team's calls and emails, then point out deals that look risky and reps who would benefit from coaching.
 
-That's the job here. Gong's agents go through your team's calls and emails, then point out deals that look risky and reps who could use some coaching. You can also describe your own agent in plain English, so you could have one that listens for a certain competitor.
+The value is in the evidence. A rep might describe a hospital deal as going well, while the calls show the customer has asked about contract length four times. A manager who sees that can help before the deal stalls.
 
-It isn't really there to find new customers, although its Engage product can help you send outreach.
+You can also describe your own agent in plain English, for example one that listens for a certain competitor. Finding new customers isn't its main purpose, although its Engage product can send outreach.
 
 Here are Gong's main features:
 
@@ -374,80 +360,80 @@ Here are Gong's main features:
 - **Forecasting:** see what's likely to close
 - **300+ integrations:** including your CRM
 
-Here are some things I like about Gong's agents:
+**Pros**
 
-- They look at evidence, so you don't have to rely on a gut feeling
-- You can build an agent without code
-- Coaching gets a lot more specific
+- **Based on what customers said:** Risks come from the conversation itself, as well as the rep's own view.
+- **No code for custom agents:** A manager can set one up by describing it.
+- **More specific coaching:** Feedback can point to an exact moment in a call.
 
-Here are some cons:
+**Cons**
 
-- No prices on the website
-- The platform fee makes it a big step for a small team
-- You'll still need a CRM
+- **No prices online:** You'll need a quote to know whether it's in budget.
+- **Platform fee:** It's charged on top of the user price, which weighs more on a small team.
+- **Separate from your CRM:** You'll keep paying for one alongside it.
 
-Overall, it's a great helper for a manager with a big team. If you're the one making all the calls, you already know how they went.
+Gong's agents are most useful to a manager with a large team and a high volume of calls. Ask for the platform fee and user price as separate lines. If you make most of the sales calls yourself, a basic notetaker will give you enough of a record.
 
-## Your agent's first two weeks
+## How to start with an AI sales agent
 
-You wouldn't give a new coworker the company card at 9 AM on Monday. Here's a gentler start:
+A new agent needs clear limits and a small first task, much like a new employee. This plan fits into about two weeks:
 
 ```steps
-1. Tell it who to leave alone: Your customers, people you're already talking to, and the dentist.
+1. Tell it who to leave alone: List your customers, open deals, partners and suppliers.
 2. Give it one small job: "Research these 20 offices and tell me who runs the building."
-3. Read every draft for a week: You'll keep fixing the same few things, so write those down as instructions.
-4. Send to 20 people: Then wait and see what they say.
+3. Read every draft for a week: You'll make the same few corrections, so add those to its instructions.
+4. Send to 20 people: Then wait and read the replies.
 5. Make the job a bit bigger: Do this when you've stopped changing its drafts.
 ```
 
-The first step is the easiest one to forget. An agent that doesn't know Dana is already your customer will introduce you to Dana. She'll forward it to you with a question mark.
+The first step is the easiest to forget. If the agent doesn't know that Dana is a customer, it may send her an introduction to your company, which can make a good relationship feel less personal.
 
 ## How much should an agent do on its own?
 
-I'd decide by asking what happens if it gets something wrong:
+Base it on what a mistake would cost you. Looking up a fact is low risk, while an unplanned discount is hard to reverse:
 
 ```graphic
 kind: rows
 # A good place to start
 > You can always give it more freedom later
-Looking things up | [+ On its own] | Worst case, you get a wrong fact
+Looking things up | [+ On its own] | The worst result is a wrong fact
 Updating a record | [+ On its own] | Fine, if you can see why and undo it
-First emails | [~ You check] | It has your name at the bottom
-Replies to customers | [~ You check] | They think they're talking to you
+First emails | [~ You check] | They go out under your name
+Replies to customers | [~ You check] | They expect an answer from you
 Prices and discounts | [- Your job] | An accidental 40% off is hard to take back
 ```
 
-After a month, look at how often you've changed something. If you never touch the first emails anymore, that row can probably turn green.
+After a month, count how often you changed something. If the first emails no longer need edits, you can let the agent send those itself.
 
 ## Will an AI sales agent replace your salespeople?
 
-It'll replace the parts they complain about. That's stuff like looking for email addresses, typing up notes, and remembering to write back to 14 people on a Thursday.
+It's more likely to replace some of their tasks, such as finding email addresses, typing up notes and remembering to write back to 14 people in one afternoon.
 
-What's left is the bit where Dana says, "I'm not sure, we've been with the same cleaners for nine years." Somebody has to understand why she's still on the phone. I'd want a person for that one.
+The harder parts of selling still need a person. When a buyer says they've used the same cleaners for nine years and aren't sure about changing, someone has to understand what's behind that and respond to it well. Agents give your reps more time for those conversations.
 
 ## Which AI sales agent is best for you?
 
-Start with the job you like least:
+Match the agent to the job that takes up the most time today:
 
 - **Finding people to write to:** Apollo
-- **Noticing when a company is ready, on HubSpot:** HubSpot's prospecting agent
-- **Finding leads and looking after the deal:** Omniscient
+- **Spotting when a company is ready to buy, on HubSpot:** HubSpot's prospecting agent
+- **Finding leads and managing the deal in one CRM:** Omniscient
 - **Answering leads at night:** 11x
-- **Lots of jobs inside Salesforce:** Agentforce
+- **Several jobs inside Salesforce:** Agentforce
 - **Researching a thousand companies:** Claygent
-- **Helping a big sales department:** Outreach
-- **Finding out how your deals are really going:** Gong
+- **Supporting a big sales department:** Outreach
+- **Checking the health of your deals:** Gong
 
-Pick one, give it one job, and see how the first two weeks go. You can hire the others later.
+Pick one, give it one job, and review the results after two weeks. Once that's going well, adding a second will be much easier.
 
-You might also like our posts on [what an agentic CRM is](/blog/agentic-crm/) and [the best AI-powered CRMs](/blog/ai-powered-crm-platforms/), or have a look at [how Omniscient remembers your customers](/product/omniscience/).
+For more background, read [what an agentic CRM is](/blog/agentic-crm/), our guide to [the best AI-powered CRMs](/blog/ai-powered-crm-platforms/), or [how Omniscient remembers your customers](/product/omniscience/). We hope your first agent saves you a few hours this month.
 
 ```faq
 Q: What is an AI sales agent?
 A: It's software that you give a goal, like "find offices that need a cleaner". It works out the steps, does the work, and comes back with results or questions. A normal automation only follows fixed rules.
 
 Q: How much does an AI sales agent cost?
-A: You can start for $0 with Apollo, Clay, or Agentforce. HubSpot's prospecting agent costs $1 per lead it recommends, on top of a paid seat. Omniscient starts at $39 a seat. 11x, Outreach, and Gong give you a quote.
+A: You can start for $0 with Apollo, Clay, or Agentforce. HubSpot's prospecting agent costs $1 per lead it recommends, on top of a paid seat. Omniscient starts at $39 a seat a month, billed yearly. 11x, Outreach, and Gong give you a quote.
 
 Q: Can an AI sales agent make phone calls?
 A: Some can. 11x answers new leads by voice and can call them back. Omniscient doesn't make or answer calls, and works with your emails, meetings, and CRM.
@@ -460,5 +446,5 @@ A: An SDR is a salesperson who finds new leads and books meetings. An AI SDR doe
 ```
 
 ```cta
-Meet Otto, the owl who looks after your deals.
+Find new leads and keep every deal moving with Otto. Try Omniscient free for 14 days.
 ```

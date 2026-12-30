@@ -5,45 +5,43 @@ target_keyword: "crm dashboards ai"
 meta_description: "Build AI CRM dashboards by asking in plain words: how to phrase a question that gets a right answer, twelve prompts to copy, and how to check the numbers."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "How to get CRM reports by asking: the four parts of a good question, twelve prompts, a two-minute check, and what belongs on a dashboard at all."
 ---
 
 # AI CRM Dashboards: How to Build Reports by Asking
 
-It's Monday, 8:50. The sales meeting is at nine. Your boss asks how many quotes you sent last month to food companies, and how many of those came back as orders.
+Several CRMs now let you type a question and get a report back. You can ask "How many quotes did we send to food companies in May, and how many became orders?" and see a number or a chart, without working through a report builder.
 
-You know the CRM has this. You also know that finding it means a report builder with nine dropdowns, one of which is called "Object". By 9:20 you have a pie chart of something.
-
-These days you can type the question instead. "How many quotes did we send to food companies in May, and how many became orders?" Ten seconds, a number, a chart. It works surprisingly well, and it's surprisingly easy to get a wrong answer that looks great. So this guide is half about asking, and half about checking.
+The answer is only useful if it's right, and a wrong chart can look just as convincing. This guide covers both halves: how to phrase a question so the AI understands it, and how to check the result before you share it. You'll also find twelve questions to copy and a short list of reports worth keeping on a dashboard.
 
 **To build a CRM dashboard with AI, type a question that names four things: what to count, for which period, split by what, and what counts as a yes. The AI turns it into a report, which you check against a few records you know and then save. Keep a dashboard to five or six reports that someone uses to decide something, and ask for everything else when you need it.**
 
-## The Four Parts of a Good Question
+## The four parts of a good question
 
-Say you sell packaging: boxes, tape, inserts. Seven people, around 30 quotes a month.
+Say you sell packaging, such as boxes, tape and inserts. You have a team of seven and send around 30 quotes a month.
 
-"How are we doing?" gets you a cheerful paragraph. This gets you a report:
+"How are we doing?" is too open for a reliable report, because the AI has to guess what you mean. A question with these four parts leaves much less room for error:
 
 ```graphic
 kind: table
 # One question, four parts
 Part | In the question | Without it
 What to count | "How many **quotes**..." | It might count deals or emails
-Which period | "...sent **in May**..." | All time, or this month so far
-Split by what | "...**by industry**..." | One lonely total
-What counts as yes | "...and became an **order**?" | It picks its own meaning of "won"
+Which period | "...sent **in May**..." | You could get all time, or this month so far
+Split by what | "...**by industry**..." | You get one total with no comparison
+What counts as yes | "...and became an **order**?" | It chooses its own meaning of "won"
 ```
 
-The last one is where things go wrong most. "Active customer" means something to you. Ordered in the last twelve months? Has an open deal? Isn't angry? The AI will choose one, usually without mentioning it. So say it: "customers with at least one order in the last 12 months".
+The last part causes the most mistakes. "Active customer" could mean someone who ordered in the past year or someone with an open deal, and the AI may choose one without telling you. Write the definition into the question: "customers with at least one order in the last 12 months".
 
-Dates are the other trap. A quote has several: when it was created, when it was sent, when it closed. "Quotes in May" could be any of them. Pick one and name it.
+Dates need the same care. A quote has a date when it was created, one when it was sent and one when it closed, so "quotes in May" could mean any of them. Name the one you want.
 
-## Twelve Questions to Copy
+## Twelve questions to copy
 
-Change the words in brackets, and keep the rest.
+Change the words in brackets to match your business, and keep the rest.
 
-**For Monday morning**
+**For your weekly pipeline review**
 
 1. Show open deals by stage, with the number and total value of each.
 2. List deals with a close date before today that are still open.
@@ -57,119 +55,135 @@ Change the words in brackets, and keep the rest.
 7. For deals lost in [May], show the lost reasons with a count for each.
 8. Where did the leads created in [May] come from, and how many of each source became deals?
 
-**For when something smells odd**
+**For finding the cause of a problem**
 
 9. How long do deals spend in each stage on average, this quarter against last quarter?
 10. What share of quotes became orders, by [industry], for quotes sent in the last [6] months?
 11. Which customers ordered in the first half of last year and haven't ordered since?
 12. Which reps have the most open deals without a next step?
 
-The one about lapsed customers is my favorite. It's a list of people who already liked you once.
+Number 11 is a good one to try first. It gives you a list of people who've already bought from you, so you can contact them this week.
 
-## Follow the Thread
+## Ask follow-up questions
 
-The real advantage of asking is the second question. A normal dashboard answers what somebody wanted to know in 2024. Asking lets you go where the answer points.
+A fixed dashboard answers questions that someone chose in advance. When you ask in plain words, each answer can lead to the next question, which makes it easier to find out why a number changed.
 
-The packaging company starts with number 10. For the last quarter, 84 quotes went out and 30 became orders. That's 36%. Fine. Is it always 36%?
+Here's how that might go at the packaging company. The first question is about conversion: last quarter, 84 quotes went out and 30 became orders, which is 36%.
 
-*"Split that by how quickly we sent the quote after the request."*
+The second question looks for a pattern: *"Split that by how quickly we sent the quote after the request."*
 
 ![Share of quotes that became orders by speed: same day 50%, next day 36%, later 19%](speed.svg)
 
-Well. Of the 30 quotes sent the same day, 15 turned into orders. Of the 26 that took longer than the next day, only 5 did.
+Of the 30 quotes sent on the same day, 15 turned into orders. Of the 26 that took longer than the next day, only 5 did.
 
-*"Who sends quotes later than the next day, and for what?"*
+The third question looks for the cause: *"Who sends quotes later than the next day, and for what?"*
 
-Most of the late ones turn out to be for custom printed boxes, because those need a price from the factory. So nobody is lazy. There's just one person at the factory who answers these on Thursdays.
+Most of the late quotes turn out to be for custom printed boxes, which need a price from the factory. The factory answers those requests once a week, on Thursdays. The team now has something specific to improve, and a standard report would have been unlikely to show it.
 
-That took three questions. Nobody would have built a report for "quote speed by box type", since nobody suspected it. And now there's something to fix that isn't "try harder".
+Be careful about reading too much into a result like this. Fast quotes may win more often because they're for simpler orders. The chart shows that speed and orders go together, and it can't show that one causes the other. You'd confirm it by getting factory prices sooner and watching whether the share changes.
 
-One caution, since numbers like these are seductive. Fast quotes might win more because they're the simple ones. The chart says the two go together. It doesn't say which one causes the other. Fix Thursdays, and see if it moves.
+## Check the report in two minutes
 
-## Check It in Two Minutes
+Before you share a number, go through these four checks:
 
-A wrong chart has the same nice colors as a right one. Before you show it to anybody:
+1. **Read the filters it used.** Many tools show them next to the report. Confirm that it used the right date, the right pipeline and the right deal statuses.
+2. **Count a small sample by hand.** Ask for one industry in one month and compare it with the list in your CRM. If the counts differ, find out why before you use the larger number.
+3. **Look for missing values.** If 25 of the 84 quotes have no industry, a chart by industry leaves out almost a third of them.
+4. **Ask for the records behind the number.** "Show me the 30" should give you a list you can open. If you can't see the records, you can't confirm the total.
 
-1. **Read what it did.** Most tools show the filters they used. Is it the right date? The right pipeline? Did it leave out lost deals?
-2. **Count something small by hand.** Ask for one industry in one month, and compare it with the list in your CRM. If four doesn't equal four, stop.
-3. **Look for the missing ones.** Of the 84 quotes, how many have no industry? If it's 25, your chart by industry is a chart of who fills in forms.
-4. **Ask for the list behind the number.** "Show me the 30." If you can't get to the records, don't trust the total.
+The third check is easy to overlook. A report is only as complete as the fields it uses, so if half of your lost reasons say "Other", the chart won't tell you why you lose deals. A [CRM with automatic data entry](/blog/crm-with-automatic-data-entry/) can help you close those gaps.
 
-The third one catches people out all the time. A report can't be better than the fields under it. When half the lost reasons say "Other", AI will make you a beautiful chart of Other. Our guide to a [CRM with automatic data entry](/blog/crm-with-automatic-data-entry/) is about fixing that end of it.
+## What belongs on a dashboard?
 
-## What Deserves a Dashboard?
+Even when you can ask anything at any time, a dashboard is still useful. It brings important numbers to you without a question, and it keeps the whole team looking at the same ones.
 
-If you can ask anything at any time, why have a dashboard? Because some numbers should find you, and because a team needs to look at the same ones.
+For each chart, ask what you'd do differently if the number went up or down. If the answer is nothing, leave it off and ask for it when you're curious.
 
-A test for each chart: what would we do differently if this went up or down? If the answer is "we'd be pleased", take it off.
-
-For a team like this, five are plenty:
+For a team like the packaging company, five reports are enough:
 
 | Report | What you do with it |
 |---|---|
-| Open deals by stage, in dollars | See if next month will be thin |
-| Orders this month against target | Decide whether to push or plan |
-| Quotes older than 14 days with no answer | Call them |
-| Share of quotes that became orders, last 6 months | Notice a slow change |
-| New leads by source | Spend the marketing money there |
+| Open deals by stage, in dollars | See early if next month looks low |
+| Orders this month against target | Decide where to put your effort for the rest of the month |
+| Quotes older than 14 days with no answer | Follow up on each one |
+| Share of quotes that became orders, last 6 months | Notice gradual changes |
+| New leads by source | Decide where to spend your marketing budget |
 
-One screen, no scrolling. If somebody asks for a sixth, let them say which one goes.
+Keep them on one screen. If someone asks for another report, consider which existing one it could replace.
 
-## How It Works in Your CRM
+## How AI reporting works in four CRMs
 
-**HubSpot.** On Professional and Enterprise plans, go to Reporting, then Reports, click Create and choose [Create report with AI](https://knowledge.hubspot.com/reports/create-reports-using-ai). Type your question, adjust it if needed, save it and put it on a dashboard. HubSpot recommends naming the object and the time, as in "What sales person won the most deals last quarter?" These reports look at one type of record at a time, so a question that mixes deals and tickets needs the normal report builder.
+### HubSpot
 
-**Pipedrive.** In Insights, use the [AI report creation](https://support.pipedrive.com/en/article/ai-report-generation) button and enter a prompt or pick a suggestion. If it can't build the report, it asks a follow-up question or tells you why not. It makes single reports. Dashboards you put together yourself, and you choose the chart type by hand.
+On HubSpot's Professional and Enterprise plans, go to Reporting, then Reports, click Create and choose [Create report with AI](https://knowledge.hubspot.com/reports/create-reports-using-ai). Type your question, adjust the result if needed, save it and add it to a dashboard.
 
-**Attio.** Reports are built by hand here: open Reports, choose a dashboard, click Add report and pick [a type](https://attio.com/help/reference/managing-your-data/dashboard-and-reports/reports). Attio's help page has a good table of which type answers which question. How many reports you can make depends on your plan.
+HubSpot recommends naming the object and the time period, as in "What sales person won the most deals last quarter?" Each AI report covers one type of record, so a question that combines deals and tickets needs the standard report builder.
 
-**Omniscient.** In our CRM you ask in the chat. Lists come back as a table that you can save as a view or export. On the [Pro plan](/pricing/) and up, you also get charts and spreadsheets by asking, plus a sales forecast. What's different is that the answers can use what customers wrote and said, so "Which deals need my attention this week?" comes back with reasons:
+It's a good fit if your team is already on one of those plans and mostly asks about one type of record at a time.
 
-![Otto in Omniscient answers which deals need attention this week with three deals, their amounts and what each buyer is waiting for](/assets/blog/product/otto-deals-this-week.webp "Three deals, each with the reason it's on the list")
+### Pipedrive
 
-A report builder can tell you a deal is 14 days old. It can't tell you that the CFO is waiting for a questionnaire.
+In Pipedrive, open Insights and use the [AI report creation](https://support.pipedrive.com/en/article/ai-report-generation) button. You can write a prompt or choose a suggestion. If it can't build the report, it asks a follow-up question or explains why.
 
-It isn't a replacement for a proper reporting tool, though. If your finance team wants to join CRM data with invoices, stock and five years of history, send them to something like Power BI or Looker, and give it an export.
+It creates single reports only. You put dashboards together yourself, and you choose the chart type by hand. That works well if you want help with the filters and don't mind arranging the page.
 
-If a report shows an old number, you can fix the deal from your browser. The Chrome extension opens it next to a LinkedIn profile.
+### Attio
 
-![A deal being edited in the Omniscient side panel, next to a LinkedIn profile](/assets/blog/product/extension-edit-deal.webp "A deal, ready to edit in the side panel")
+Attio reports are built by hand. Open Reports, choose a dashboard, click Add report and pick [a report type](https://attio.com/help/reference/managing-your-data/dashboard-and-reports/reports). The help page includes a clear table showing which type answers which question.
+
+The number of reports you can create depends on your plan. Attio suits teams that like setting up reports themselves and want full control over each one.
+
+### Omniscient
+
+In [Omniscient](/), an agentic CRM for the whole sales motion, you ask Otto, its built-in agent, in a chat. Lists come back as a table that you can save as a view or export. From the [Pro plan](/pricing/), you can also ask for charts and spreadsheets, and you get a sales forecast.
+
+Its answers can draw on what customers wrote and said, as well as on the fields in the CRM. Ask "Which deals need my attention this week?" and each deal comes with a reason:
+
+![Otto in Omniscient answers which deals need attention this week with three deals, their amounts and what each buyer is waiting for](/assets/blog/product/otto-deals-this-week.webp "Otto lists three deals, each with the reason it needs attention")
+
+A standard report can tell you that a deal hasn't moved for 14 days. An answer based on the conversation can also tell you that the CFO is waiting for a completed questionnaire.
+
+When a report shows an outdated figure, you can correct the deal from your browser. The Chrome extension opens it beside a LinkedIn profile.
+
+![A deal being edited in the Omniscient side panel, next to a LinkedIn profile](/assets/blog/product/extension-edit-deal.webp "A deal open for editing in the Omniscient side panel")
 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
+- **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page, on every plan
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
 - **Pipeline board:** drag deals from the first call to won, on every plan
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **MCP, API and about 100 apps:** use your CRM from Claude, ChatGPT or Cursor, and connect tools like Slack, on every plan
+- **Call notes and meeting briefs:** from Zoom, Google Meet and Teams, with no bot in the call, on Pro
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+
+Choose Omniscient if you want the reasons behind your pipeline numbers. It doesn't replace a full reporting tool. If your finance team needs to combine CRM data with invoices, stock and five years of history, a product such as Power BI or Looker is a better fit, and you can give it an export.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=ai-crm-dashboards&start=crm
 ```
 
-## Before Next Monday
+## Where to start
 
-Open the dashboard you have now. For each chart, ask the team when they last did something because of it. Delete the ones that get silence. You'll probably end up with three.
+Open your current dashboard and ask the team when each chart last led to a decision. Remove the ones nobody has used, and you'll have a clearer page straight away.
 
-Then, at 8:50, type your boss's question the way he asked it, plus a date and a definition. You'll have the answer, and ten minutes for coffee.
+Then pick one of the twelve questions above, add your own dates and definitions, and run the two-minute check on the answer. Once you've confirmed a few results against records you know, you'll be able to answer questions in your next sales meeting with confidence.
 
 ```faq
 Q: Can AI build CRM reports?
 A: Yes. Several CRMs let you type a question and get a report or chart back, which you can edit and save. You still need to check the filters and the date it used.
 Q: What should a CRM dashboard include?
 A: Open deals by stage, results against target, quotes waiting for an answer, the share of quotes you win and where leads come from. Five or six reports are enough for most teams.
-Q: Why does my AI report show the wrong number?
+Q: Why does an AI report show the wrong number?
 A: Usually it used a different date, counted a different kind of record or skipped records with an empty field. Ask for the list behind the number and compare a few with your CRM.
-Q: Do I need clean data for AI reports?
+Q: Do you need clean data for AI reports?
 A: You need the few fields in your question to be filled in. Check how many records have the field empty before you trust a chart that's split by it.
 Q: What's the difference between a report and a dashboard?
 A: A report answers one question. A dashboard is a page with several reports that a team looks at regularly.
 ```
 
 ```cta
-Ask your pipeline a question and get the reasons with the numbers. Try Omniscient free.
+Ask about your pipeline and see the reasons behind the numbers. Try Omniscient free.
 ```

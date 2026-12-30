@@ -251,7 +251,7 @@ This is the best simple option here. It suits small teams that want reliable rec
 - **Best for:** People who use more than one calendar
 - **Pricing:** $29.90 per user a month, billed yearly
 
-Nimble syncs both ways with several Google Calendars. If you keep one calendar for clients, another for partners and a third for yourself, you can connect the ones that matter. Most CRMs here read a single calendar.
+Nimble syncs both ways with several Google Calendars. If you keep one calendar for clients, another for partners and a third for yourself, you can connect the ones that matter. Many CRMs read only your main calendar.
 
 It also shows a contact card with background on the person you're about to meet, so you can remind yourself who they are.
 
@@ -260,13 +260,13 @@ Here are Nimble's main features:
 - **Google Workspace and Microsoft 365 sync:** your emails, calendars, and contacts in one place
 - **Prospector:** an extension that brings Nimble into Gmail, Outlook, social sites, and the web
 - **25,000 contacts:** plus deals, tasks, and pipelines
-- **AI Sequences:** automated follow-ups that still sound personal
+- **AI Sequences:** automated follow-ups, personalized for each contact
 - **Workflows:** run any repeating process as a board or a list
 - **Stay-in-touch reminders:** weekly, monthly, or whatever you choose
 - **Group messages:** up to 1,000 personalized emails per user a month, with open and click tracking
 - **Tags and saved segments:** group your contacts and find them again fast
 - **MCP:** use Nimble from Claude and ChatGPT
-- **Real people for support:** by chat and email, plus daily live Q&A sessions
+- **Live support:** from real people by chat and email, plus daily live Q&A sessions
 
 **Pros**
 

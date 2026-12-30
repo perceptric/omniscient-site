@@ -138,10 +138,14 @@ If you do pay, tell both sides openly. Many places have rules about paid recomme
 
 A rough estimate helps you decide how much time to give this. Let's say Kit has 40 clients, and 25 of them are happy enough to ask. At two requests a week, that takes about three months.
 
-- 25 clients are asked
-- 10 give a name (40%)
-- 6 of those names lead to a call
-- 3 become clients
+```graphic
+kind: rows
+# From 25 requests to 3 new clients
+Clients asked | [= 25] | Two a week, for about three months
+Clients who give a name | [= 10] | 40% of the people asked
+Names that lead to a call | [= 6] | The others don't reply or aren't a fit
+New clients | [+ 3] | Half of the calls
+```
 
 Three new clients on top of 40 is growth of 7.5%, with no advertising cost. Your own rates will differ, so replace these numbers after your first ten requests.
 

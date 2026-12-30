@@ -82,7 +82,7 @@
     },
     {
       "id": "example",
-      "claim": "Dr. Novak and the clinic, the team of three with eight inboxes, 3,000 emails, 90 replies (four or five a working day), 35 not-nows, 40 clinics, 80 that didn't answer, 12 minutes and Thursday at 12:50",
+      "claim": "Dr. Novak and the clinic, the team of three with eight inboxes, 3,000 emails, 90 replies (four or five a working day), 35 not-nows, 40 clinics, 80 that didn't answer, two days after buying, ten minutes, 12 minutes and Thursday at 12:50 are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -142,7 +142,7 @@
     },
     {
       "id": "three",
-      "claim": "Three people: Clarify $40 for the team; Capsule 3 x $18 = $54; HubSpot 3 x $20 = $60; Salesforce 3 x $25 = $75; Close 3 x $35 = $105; Omniscient 3 x $39 = $117 and 3 x 750 = 2,250 contacts",
+      "claim": "Three people: Clarify $40 for the team; Capsule 3 x $18 = $54; HubSpot 3 x $20 = $60; Salesforce 3 x $25 = $75; Close 3 x $35 = $105; Omniscient 3 x $39 = $117 and 3 x 750 = 2,250 contacts; Attio Plus 40 + 2 x 35 = $110; Zoho Standard 3 x 14 = $42",
       "status": "math",
       "evidence": "Sums from the plan prices in this log"
     },
@@ -193,6 +193,12 @@
       "claim": "Feature list: Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Mass email: 250 a day for the whole company on Standard and 500 on Professional; Workflow automation: on every plan, including Free; Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Sales forecasting: from Standard; Built-in calling: from Standard; Blueprint: guides every deal through the same steps, from Professional; AI agents, call transcripts, and writing help: from Professional",
       "status": "supported",
       "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "omniscient-mailboxes",
+      "claim": "You can connect an unlimited number of your own mailboxes on every plan, each with a daily limit",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 30, 2026)"
     }
   ]
 }

@@ -15,7 +15,7 @@ Consulting work tends to come in waves. While you're busy with one client, there
 
 A CRM can even that out. It reminds you to follow up on proposals, keep in touch with past clients and talk to new people while you still have work in hand.
 
-Most CRMs are designed for sales teams, though, so one person can easily pay for features they'll never use. This guide compares the 9 best CRMs for consultants, with what each one does well, where it falls short and what one person pays. Three of them can be used for free.
+Most CRMs are designed for sales teams, though, so one person can easily pay for features they'll never use. This guide compares the 9 best CRMs for consultants, with what each one does well, where it falls short and what one person pays. Several have a free plan.
 
 ## What should a consultant track in a CRM?
 
@@ -238,7 +238,7 @@ Here are Capsule's main features:
 **Pros**
 
 - **Proposals and delivery in one tool:** You can see what's been sold and what's left to do.
-- **Accounting connections:** You don't have to enter client details in two places.
+- **Accounting connections:** It works with Xero and QuickBooks, which many consultants already use.
 - **Easy to look at:** The layout is clean, with few settings.
 
 **Cons**
@@ -295,9 +295,9 @@ There are no deals or proposals. The focus is on keeping relationships active ov
 
 Here are Dex's main features:
 
-- **Keep-in-touch reminders:** so you don't lose touch with people
+- **Keep-in-touch reminders:** when it's time to contact someone again
 - **Contact sync:** builds your list from LinkedIn, Gmail, your calendar, and WhatsApp
-- **Birthday alerts:** an easy reason to say hi
+- **Birthday alerts:** a natural reason to write
 - **LinkedIn sync:** up to 2,500 connections on Premium and 9,000 on Professional
 - **AI research:** look someone up before a meeting, with 10 credits a month on Premium
 - **Mail merge:** on Professional
@@ -403,7 +403,7 @@ Writing to past clients is the step people tend to put off, and it's often the m
 
 There's no pitch in that message. It shows you remember their work and opens the door to a conversation, and people will often tell you what they need help with now.
 
-It also helps to book the next call before you send a proposal. You could say, "I'll send this on Tuesday. Could we take 15 minutes on Thursday to go through it?" You'll get an answer sooner, and you can deal with questions while the proposal is fresh.
+It also helps to book the next call before you send a proposal. If you plan to send it on Tuesday, for example, ask for 15 minutes on Thursday to go through it together. You'll get an answer sooner, and you can deal with questions while the proposal is fresh.
 
 ## Which CRM should a consultant choose?
 

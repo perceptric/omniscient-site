@@ -123,12 +123,6 @@
       "evidence": "https://tryomniscient.com/integrations/"
     },
     {
-      "id": "example",
-      "claim": "The coffee machine company of eight, 40 calls a day, ext. 12, the visit on the 9th and 30 seconds are illustrations",
-      "status": "example",
-      "evidence": "In the text"
-    },
-    {
       "id": "count",
       "claim": "The list covers 9 tools",
       "status": "supported",
@@ -183,12 +177,6 @@
       "evidence": "https://www.hubspot.com/products/service (read December 30, 2026)"
     },
     {
-      "id": "example-2",
-      "claim": "Ten seconds, 18 minutes, 9:05, 6 a.m., press 1 and a $20,000 decision are illustrations",
-      "status": "example",
-      "evidence": "In the text"
-    },
-    {
       "id": "features-nutshell",
       "claim": "Feature list: Unlimited contacts and storage: on every plan; Email sync: on every plan; Calendar sync: one-way or two-way, with Google and Office 365; Web chat, forms, and landing pages: to catch leads from your website, on every plan; AI chatbot: on every plan; Activity reports and sales quotas: from Growth; Lead assignment rules: send new leads to the right rep, from Growth; Sales automation: from Pro; Meeting scheduler: from Pro; Email marketing: an add-on, at $25 a month for 1,000 contacts; Free help: live support, onboarding, and moving your data over",
       "status": "supported",
@@ -235,6 +223,24 @@
       "claim": "Feature list: Sales, service, marketing, and commerce: all in one app on Starter; Gmail and Outlook integration: on every plan; Automatic sync: emails, events, and contacts, on Starter; Slack: included with Starter at no extra cost; Mobile app: from Starter; Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; API access: a paid extra on Pro Suite; Deal scoring and call insights: from Core, at $195 a user; Agentforce: AI agents for sales, sold as an add-on for the bigger plans",
       "status": "supported",
       "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "example",
+      "claim": "The coffee machine company of eight with six on the phone, 40 calls a day, ext. 12, the visit on the 9th, an hour of cleanup and 30 seconds are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "math-six",
+      "claim": "Six people a month: Nutshell Foundation $78, Pro $252; Close Essentials $210, Growth $594; Copper Professional $354; Capsule Starter $108, Growth $216; Attio Plus $40 + 5 x $35 = $215, Pro $100 + 5 x $79 = $495; HubSpot Starter $120; Salesforce Starter $150, Pro Suite $600; Omniscient Email $234, Pro $834. Omniscient Pro is $139 - $39 = $100 more a seat than Email",
+      "status": "math",
+      "evidence": "docs/blog-prices.md; 6 x the seat price unless shown"
+    },
+    {
+      "id": "hs-pro",
+      "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md, https://www.hubspot.com/pricing/sales"
     }
   ]
 }

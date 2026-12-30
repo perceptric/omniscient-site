@@ -85,7 +85,7 @@ Next year:    Same plan, 52 people
 Price:        $7,000 (this year $6,800)
 Renews on:    September 1
 
-To go ahead:  reply "yes" and I'll send the form.
+To go ahead:  reply "yes" and we'll send the form.
 ```
 
 It can be tempting to leave out the "Still to fix" line. Keep it in, because the customer already knows about the problem. When you raise it first and show how you'll solve it, the rest of the page is easier to trust.

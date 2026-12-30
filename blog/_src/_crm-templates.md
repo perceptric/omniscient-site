@@ -132,6 +132,8 @@ A tidy sheet makes the move much easier, because most CRMs can import CSV files.
 4. **Connect your email.** New conversations can then be saved without typing.
 5. **Keep the sheet for a month as a backup.** Stop editing it, so there's only one current version.
 
+![A CSV file ready to import into Omniscient, with each column matched to a field](/assets/blog/product/import-csv.webp "Importing a CSV file into Omniscient, with each column matched to a field")
+
 A free plan is a reasonable next step for a small team. Attio's covers up to 3 users, which would fit the sign shop. HubSpot's covers up to 2.
 
 **[Omniscient](/)** is an agentic CRM for B2B teams, and it goes further than storing contacts. It saves emails and meetings on the customer's record automatically, sends follow-ups when a deal stays in "Quoted", and builds lists of new companies to contact. There's no free plan. It starts at $39 per seat a month, billed yearly, after a 14-day trial. That's worthwhile if you want to find customers and manage deals in one place, and more than you need if a shared contact list is enough.
@@ -149,13 +151,13 @@ To get started, download the files, enter the ten deals you're working on now an
 ```faq
 Q: Is there a free CRM template for Google Sheets?
 A: Yes. The three files on this page are free and need no sign-up. Import them into one Google Sheet as People, Deals and Log, then add the two formulas to see what's due today.
-Q: Can I use Excel as a CRM?
+Q: Can you use Excel as a CRM?
 A: Yes, for one or two people and up to a few hundred contacts. Keep people, deals and conversations on separate sheets, and give each deal a next step with a date.
 Q: What should a CRM template include?
 A: Names and contact details, who owns the customer, the deals with their value and stage, a next step with a date, and a short log of what was said. More columns usually means fewer rows get filled in.
-Q: When should I switch from a spreadsheet to a CRM?
+Q: When should you switch from a spreadsheet to a CRM?
 A: When two people contact the same customer by accident, when nobody fills in the log anymore, or when important details are stuck in someone's inbox.
-Q: How do I move a CRM spreadsheet into a real CRM?
+Q: How do you move a CRM spreadsheet into a real CRM?
 A: Clean it up, save each sheet as a CSV file and use the CRM's import. Bring in people first and deals second, then connect your email so new conversations are saved automatically.
 ```
 

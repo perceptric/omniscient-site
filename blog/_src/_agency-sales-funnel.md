@@ -5,25 +5,25 @@ target_keyword: "agency sales funnel"
 meta_description: "Build an agency sales funnel backward from the clients you need. See the numbers for a nine-person web agency, a small first project and the emails to send."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "How an agency can plan its funnel backward from the number of clients it needs, with the math, a small first project and two emails to copy."
 ---
 
 # Agency Sales Funnel: How to Win Clients (2027)
 
-Every agency knows the wave. In spring you have too much work, so nobody does any selling. In summer the work runs out, so everybody does, in a mild panic. By autumn it's paid off, and there's too much work again.
+Many agencies sell only when they're short of work. Selling stops during a busy period, and a few months later there's a gap with nothing booked to fill it.
 
-You can't get rid of the wave completely. You can make it small enough that nobody gets seasick.
+A small, steady funnel helps you avoid that cycle. This guide shows you how to work out how many leads you need, where to find them, how to choose the right ones and how to keep the funnel going in about three hours a week. It follows one example agency throughout, and there are two emails you can adapt.
 
-**An agency sales funnel is the path from someone hearing about you to becoming a paying client: they find you, talk to you, buy something small, then hire you for the big thing.** For most agencies it needs three sources of leads, a quick way to say no, and a paid first project. The numbers are tiny compared with a software company's, and that's good news.
+**An agency sales funnel is the path from someone hearing about you to becoming a paying client: they find you, talk to you, buy something small, then hire you for a larger project.** For most agencies it needs three sources of leads, a quick way to rule out poor matches, and a paid first project. The numbers are small, so a small team can manage them.
 
-## Start at the bottom of the funnel
+## Start with the number of clients you need
 
-Most funnels get built from the top: more visitors, more followers. Start from the other end and ask how many clients you need. The answer is usually calming.
+It's tempting to begin with more visitors and followers. Beginning with clients tells you how much activity is enough, so you can plan realistic work for each week.
 
-Say you run a nine-person web agency that builds websites for private schools. A typical project is $28,000. You'd like twelve new ones a year, which is one a month. Working upward from there:
+Say you run a nine-person web agency that builds websites for private schools. A typical project is $28,000, and you'd like twelve new ones a year, which is one a month. Working backward from there:
 
-| Stage | Per month | How we got there |
+| Stage | Per month | How it's calculated |
 |---|---|---|
 | New client | 1 | The goal |
 | Offers sent | 3 | One in three says yes |
@@ -32,133 +32,139 @@ Say you run a nine-person web agency that builds websites for private schools. A
 
 ![Monthly agency funnel: 10 people show interest, 6 have a first call, 3 get an offer and 1 becomes a client](/assets/blog/agency-sales-funnel/monthly-funnel.svg)
 
-Ten. You need ten interested people a month, from a world with thousands of private schools. You don't need to go viral. You need about two a week.
+This agency needs ten interested people a month, or two to three a week. That's a target a small team can reach through direct contact, without a large audience.
 
-Put your own numbers in. If you don't know your win rate, count your last ten offers.
+Use your own numbers in the table. If you don't know your win rate, count how many of your last ten offers became projects.
 
-## Where the ten come from
+## Where to find ten interested people a month
 
-Three sources, because one will always be having a bad month.
+Plan for three sources, so a slow month in one doesn't leave you without leads.
 
 ### Referrals: about four of the ten
 
-Agencies live on these, and leave them entirely to luck. "They'll mention us if they're happy." They won't. They're busy running a school.
+Referrals are often an agency's best leads, because the trust is already there. Even satisfied clients rarely think to recommend you, though, so it's worth asking them directly.
 
-Ask, once, about three weeks after a site goes live. That's when the compliments are coming in and before everybody's used to it:
+A good moment is about three weeks after a site goes live, when the client has seen early results and the project is still fresh:
 
 > **Subject:** A small favor
 >
 > Hi Meredith,
 >
-> I'm glad the admissions page is doing its job. Two more tours booked this week, I hear.
+> I'm glad the new admissions page is working well, and that you've had two more tours booked this week.
 >
 > We have room for one more school this spring. Is there anyone you'd think of who's unhappy with their site? If so, would you mind putting us in touch? A two-line email is plenty.
 >
 > Thank you,
 > Callum
 
-"One more school this spring" does two things. It's specific, so she can think of a name, and it isn't begging.
+"One more school this spring" makes the request specific, so it's easier for her to think of a name. It also tells her how much help you're asking for.
 
 ### Outreach: about three of the ten
 
-Pick 60 schools a month that you'd really like to work with. Open each one's website. Find one true, useful thing, and write to them about it.
+Choose 60 schools a month that you'd like to work with. Open each one's website, find one true and useful thing, and write to them about it.
 
 > **Subject:** Your open day page
 >
 > Hi Mr. Adeyemi,
 >
-> I was looking at your site on my phone, and the button to book the open day sits below the lunch menu. Parents may not get that far.
+> I was looking at your site on my phone, and the button to book the open day sits below the lunch menu. Some parents may not scroll that far.
 >
 > It's a ten-minute fix for whoever looks after the site. If you'd like, I'll send a screenshot of where I'd put it.
 >
 > Callum
 
-Notice that he's giving the fix away. If they do it themselves, they'll remember who told them. Three replies out of 60 is a normal, decent month, and it takes about six hours.
+This email offers the fix for free, which shows your skill and gives the school a reason to remember you. In this plan, 60 emails bring three replies. At about six minutes a school, that's roughly six hours of work a month.
 
 ### Being found: about three of the ten
 
-This is the slow one, and it keeps working while you're busy. Two things pay off for a small agency:
+Search and case studies take longer to bring in leads, and they keep working while you're busy with projects. Two things pay off for a small agency:
 
-- **One page per kind of client.** "Websites for private schools" beats "We craft digital experiences" every day of the year.
-- **Case studies with a number.** "Tour bookings went from 20 to 34 a month." If you don't have the number, ask your last three clients. They'll be curious too.
+- **One page for each kind of client.** A page called "Websites for private schools" tells a school straight away that you understand its needs, and it matches what people search for.
+- **Case studies with a number.** "Tour bookings went from 20 to 34 a month" gives a buyer a result to picture. If you don't have a number like this, ask your last three clients.
 
-A newsletter, a podcast and four social accounts can wait until this is running.
+Once these are in place, you can consider a newsletter or a podcast. Starting with fewer channels makes it easier to keep each one going.
 
-## The middle: say no earlier
+## Check the fit on the first call
 
-A nine-person agency can lose a week to a project it was never going to get. Six first calls a month is fine. Six full offers isn't.
+Writing a full offer can take days, so it's worth saving that time for projects you have a fair chance of winning. In this example, six first calls lead to three offers.
 
-So use the first call, 25 minutes, to find out four things:
+Use a 25-minute first call to find out four things:
 
-1. **Why now?** "Our enrollment dropped" is a reason. "The board was wondering" isn't yet.
-2. **What happens if you do nothing?** If the answer's "not much", that's the most likely outcome.
-3. **Who decides, and who else are you asking?** If you're number seven of seven, wish them luck.
-4. **What have you set aside?** Say your own range first. "Our school sites are usually between $22,000 and $40,000. Is that the kind of thing you had in mind?" The pause that follows will save you two days.
+1. **Why now?** "Our enrollment dropped" is a clear reason to act. If the board is only curious, the project may be some way off.
+2. **What happens if you do nothing?** If the answer is "not much", the school may well decide to wait.
+3. **Who decides, and who else are you asking?** If you're one of seven agencies, your chances are lower, and you may prefer to spend the time elsewhere.
+4. **What budget have you set aside?** Share your own range first: "Our school sites are usually between $22,000 and $40,000. Is that the kind of thing you had in mind?" It's an easier question to answer, and it shows a mismatch before you've written anything.
 
-Half drop out here. That's the funnel working.
+About half of the calls will end here. That's expected, and it's kinder to both sides than finding out after a full offer.
 
-## Sell something small first
+## Offer a small paid project first
 
-This is the piece most agency funnels lack. A school that has never met you is being asked to hand over $28,000. That's a frightening email to answer, so they don't.
+A school that has never worked with you may find it hard to commit $28,000. A smaller first project lets it see how you work before it makes that decision.
 
-Offer a paid first step. For the web agency it might be a $2,500 review: two weeks, interviews with five parents, a look at the numbers and a plan for the new site. The school owns the plan, and can take it to anyone.
+For the web agency, this could be a $2,500 review. It takes two weeks and includes interviews with five parents, a look at the site's numbers and a plan for the new site. The school owns the plan and can take it to any agency.
 
 ```graphic
 kind: cols
 # Free pitch or paid first step?
-col: Free pitch | [- You pay]
+col: Free pitch | [- You carry the cost]
 - Two days of design, unpaid
-- You guess what they need
-- They compare pretty pictures
-- Silence, then "we went another way"
-col: Paid first step | [+ They pay a little]
+- You have to guess what they need
+- They judge you on looks alone
+- You learn little if they say no
+col: Paid first step | [+ A small shared cost]
 + You learn what the problem is
 + They see how you work
 + A small yes is easier to give
 + The big project is half planned already
 ```
 
-Some won't pay for it. Ask yourself how the rest of the project would have gone.
+Some prospects won't want to pay for a review. That can be a useful early sign about their budget, or about how much they value the planning work.
 
-## The bottom: following up without groveling
+## Follow up after you send an offer
 
-You've sent an offer. Four days of nothing. This is where agencies get shy, because it feels like asking for money, which it is.
+Following up can feel awkward, and it's a normal part of buying a large project. Your contact may be waiting for a colleague, or may have a question they haven't asked. A simple schedule helps:
 
-- **Day 0:** Go through the offer on a call. Don't just send it.
-- **Day 3:** Answer the question they had on the call, with something useful attached.
-- **Day 8:** "Is there anything in it that makes this hard to say yes to?"
-- **Day 15:** "I'll keep the April slot open until Friday, then offer it to someone else. No hard feelings either way."
+- **Day 0:** Go through the offer together on a call, so you can hear questions as they come up.
+- **Day 3:** Answer one question from the call, with something useful attached.
+- **Day 8:** Ask, "Is there anything in the offer that makes this hard to say yes to?"
+- **Day 15:** Write, "We can hold the April start date until Friday, and then we'll offer it to another school. If the timing isn't right, that's no problem."
 
-Then stop, and mean it about the slot. Put a note in the calendar for six months later. Schools change heads, and heads change websites.
+Only mention a deadline you'll keep. If you don't hear back, stop there and add a reminder for six months later, since budgets and staff change.
 
-## Keep it going when you're busy
+## Keep the funnel going when you're busy
 
-Here's the real cure for the wave. The funnel needs about three hours a week, in the good months as well:
+Leads you find today often become projects months from now, so the work has to continue while you're delivering for clients. About three hours a week is enough for this example:
 
 ```steps
-1. Monday, 30 minutes: Look at every open conversation. Each one gets a next step and a date.
+1. Monday, 30 minutes: Look at every open conversation. Give each one a next step and a date.
 2. Tuesday, 90 minutes: Write to 15 schools. That's 60 a month.
 3. Thursday, 30 minutes: Follow up on offers and ask one happy client for a name.
-4. Friday, 30 minutes: Add one thing people can find. A number to a case study, a paragraph to a page.
+4. Friday, 30 minutes: Improve one thing people can find, such as a case study or a page for one kind of client.
 ```
 
-Give it to one person and protect it. The day it gets moved "because of the deadline" is the day next summer goes quiet.
+Give this job to one person and protect the time in their calendar. When it's shared by everyone, it's usually the first thing to move when a deadline comes up.
 
-And if you're full? Keep going, and tell people so. "We can start in June" makes you sound like somebody worth waiting for.
+If you're fully booked, keep the conversations going and be open about it. "We can start in June" gives a client something to plan around, and it fills your calendar for later in the year.
 
 ## What you need to run it
 
-Until you have about 15 open conversations, a sheet with names, next steps and dates works well. After that, things slip, and in an agency they slip because the person who sells is also the person finishing somebody's homepage.
+A spreadsheet with names, next steps and dates works well until you have about 15 open conversations. Beyond that, follow-ups become easier to miss, especially when the person who sells is also working on client projects. That's a good time to look at a CRM.
 
-**[Omniscient](/for/agencies/)** is our CRM, and it helps an agency with three parts of this: building the list of 60 from a description, sending the follow-ups from your own mailbox and stopping them when someone answers, and keeping past clients on record so you know when a contact moves to a new school. It won't run your projects or track hours, so keep whatever you use for that. If you only ever work through referrals and have six clients, you don't need us. You need Callum's first email.
+**[Omniscient](/for/agencies/)** is an agentic CRM for B2B teams, and it can help an agency with three parts of this funnel:
 
-![A list of people in Omniscient with their email, job title and company](/assets/blog/product/people-list.webp "Past clients are part of the funnel. They change jobs and take you with them")
+- **Building the outreach list:** You describe the kind of client you want, and it finds matching people with work emails.
+- **Following up:** Emails go out from your own mailbox, and they stop when someone answers.
+- **Staying in touch with past clients:** It notices when a contact changes jobs, which could be a reason to get back in touch.
+
+List building and email outreach start on the Email plan, at $39 a seat a month, billed yearly. Omniscient doesn't manage projects or track hours, so you'd keep a separate tool for those. If you have a handful of clients and work only through referrals, a spreadsheet and the referral email above will cover what you need.
+
+![A list of people in Omniscient with their email, job title and company](/assets/blog/product/people-list.webp "People in Omniscient, with their email, job title and company")
 
 ## Conclusion
 
-Work out how many clients you need, then how many conversations that takes. For most small agencies it's a couple a week, and a couple a week is a habit you can keep.
+Work out how many clients you need, then how many conversations that takes. For the agency in this example, it's two or three interested people a week, found in about three hours.
 
-This week, send one email to a happy client and ask for a name. It costs nothing, and it's the step in the whole funnel that's most likely to work. If you'd like software for the rest, start with our guide to [CRMs for founders who sell](/blog/best-crm-for-founders/).
+If you'd like to start this week, send one email to a happy client and ask for a name. It takes a few minutes and costs nothing. When you're ready for software, the guide to [CRMs for founders who sell](/blog/best-crm-for-founders/) compares the options for small teams. We hope your calendar stays comfortably full.
 
 ```faq
 Q: What is an agency sales funnel?
@@ -166,13 +172,13 @@ A: The steps from someone hearing about your agency to becoming a client. Usuall
 Q: How do agencies get clients?
 A: Mostly through referrals, direct outreach to companies they'd like to work with, and being found through case studies or search. Using all three keeps you going when one of them has a slow month.
 Q: How many leads does an agency need?
-A: Fewer than you'd expect. If you want one new client a month, win one in three offers and find that half of your first calls fit, about ten interested people a month is enough.
+A: Often fewer than you'd expect. If you want one new client a month, win one in three offers and find that half of your first calls fit, about ten interested people a month is enough.
 Q: What should an agency offer first?
 A: A small paid project, such as a review or a plan. It lets the client see how you work without a big commitment, and you find out what the real problem is.
 Q: How do you keep an agency's pipeline full?
-A: Spend a fixed few hours on it each week, above all when you're busy. Give the job to one person and don't let client deadlines push it out of the calendar.
+A: Spend a fixed few hours on it each week, especially when you're busy. Give the job to one person and keep the time free from client deadlines.
 ```
 
 ```cta
-Build your list of dream clients from one sentence and follow up on time.
+Build a list of your ideal clients from one sentence, and follow up on time.
 ```

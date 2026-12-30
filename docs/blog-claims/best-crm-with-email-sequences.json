@@ -64,7 +64,7 @@
     },
     {
       "id": "example",
-      "claim": "The team of three that sells acoustic panels, 40 people on Monday, restaurants with 50 to 200 staff, the 9th and the 14th, 11 days, 30 people, 50 people, 300 restaurants, 5,000 people, 20 to 200 people, 180 fewer apologies (200 - 20) and the 20-second recording are illustrations",
+      "claim": "The team of three that sells acoustic panels, 40 people on Monday, restaurants with 50 to 200 staff, the 9th, 11 days, 30 people, 50 people, 300 restaurants, 20 to 200 people, the other 180 (200 - 20), Oscar and the 20-second recording are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -181,6 +181,12 @@
       "claim": "Feature list: AI Sequences: automated follow-ups that still sound personal; Google Workspace and Microsoft 365 sync: your emails, calendars, and contacts in one place; Prospector: an extension that brings Nimble into Gmail, Outlook, social sites, and the web; Stay-in-touch reminders: weekly, monthly, or whatever you choose; 25,000 contacts: plus deals, tasks, and pipelines; Workflows: run any repeating process as a board or a list; Group messages: up to 1,000 personalized emails per user a month, with open and click tracking; MCP: use Nimble from Claude and ChatGPT; Real people for support: by chat and email, plus daily live Q&A sessions",
       "status": "supported",
       "evidence": "https://www.nimble.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "hubspot-yearly",
+      "claim": "HubSpot Professional is $90 a seat a month when paid yearly, so three people pay 3 x $90 = $270 a month; the $300 in the table and chart uses the $100 rate",
+      "status": "math",
+      "evidence": "https://www.hubspot.com/pricing/sales, as logged in docs/blog-prices.md ($90 to $100 by how you pay)"
     }
   ]
 }

@@ -3,5 +3,5 @@
 {"icon":"activity","name":"2. Product usage","text":"Last login and seats, every night"},
 {"icon":"dollar","name":"3. Orders","text":"What they bought and when it ends"},
 {"icon":"zap","name":"4. Won deals","text":"A webhook tells the next team"},
-{"icon":"download","name":"5. Friday export","text":"One spreadsheet for the boss"},
+{"icon":"download","name":"5. Friday export","text":"The open deals in one spreadsheet"},
 {"icon":"check","name":"6. Nightly check","text":"Deals with no owner or next step"}]}]

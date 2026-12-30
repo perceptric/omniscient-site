@@ -40,7 +40,7 @@
     },
     {
       "id": "zoho-plans",
-      "claim": "Free ($0) for up to 3 users and 5,000 records. Cadences and forecasting from Standard. Zoho's AI agents and call transcription from Professional. 10 custom fields a module on Standard",
+      "claim": "Free ($0) for up to 3 users and 5,000 records. Cadences and forecasting from Standard. Zoho's AI agents and call transcription from Professional. 10 custom fields a module on Standard; the comparison table marks inbox integration from Standard",
       "status": "supported",
       "evidence": "https://www.zoho.com/crm/comparison.html"
     },
@@ -88,13 +88,13 @@
     },
     {
       "id": "three",
-      "claim": "3 x $39 = $117; 3 x $17 = $51; 3 x $20 = $60; 3 x $35 = $105; 3 x $25 = $75; 3 x $69 = $207",
+      "claim": "3 x $39 = $117; 3 x $17 = $51; 3 x $20 = $60; 3 x $35 = $105; 3 x $25 = $75; 3 x $69 = $207; Attio Plus for four 40 + 3 x 35 = $145; Salesforce Pro Suite $100 is four times $25; 50,000 records are ten times 5,000",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "A company of twelve that builds trade show booths, where three people sell and nine deliver; a client board that grew from five people to 140 rows; pretend dates such as March and May",
+      "claim": "A company of twelve that builds trade show booths, where three people sell and nine deliver; a buyer who goes quiet for six weeks",
       "status": "example",
       "evidence": "a sample team"
     },

@@ -11,7 +11,7 @@ summary: "The 8 best CRMs for iPhone and iPad, which iOS version each one needs,
 
 # 8 Best CRMs for iPhone and iPad in 2027
 
-If you visit customers, your iPhone is where most of your notes begin. A good CRM app lets you save them in seconds, reminds you to follow up and shows them to the rest of your team. The apps vary a lot, though. Some work offline or read business cards, some are missing an iPad version, and one needs the latest iOS.
+If you visit customers, your iPhone is where most of your notes begin. A good CRM app lets you save them in seconds, reminds you to follow up and shows them to the rest of your team. The apps vary a lot, though. Some work offline or read business cards, some are missing an iPad version, and one needs iOS 26.
 
 This comparison of the 8 best CRMs for iPhone and iPad is based on their App Store pages and pricing pages. You'll see what each app can do, which iOS version it needs, its pros and cons, and the price for a team of four. The examples follow a company that sells tiles to interior designers, since its team is out on visits most days.
 

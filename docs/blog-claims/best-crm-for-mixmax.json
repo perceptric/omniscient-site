@@ -135,12 +135,6 @@
       "evidence": "https://www.mixmax.com/pricing"
     },
     {
-      "id": "example",
-      "claim": "Friday at 4:40, 60 emails a day, 80 activities by Tuesday, a vet's trial, a solar installer",
-      "status": "example",
-      "evidence": "a typical day"
-    },
-    {
       "id": "features-hubspot",
       "claim": "Feature list: Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Forms and live chat: leads from your website go straight into the CRM; Mobile app: for iPhone and Android; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional",
       "status": "supported",
@@ -175,6 +169,24 @@
       "claim": "Feature list: Unlimited pipelines: change them yourself, on every plan; Free viewers: as many read-only users as you want, on every plan; Contacts and deals: 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro; Two-way email: with Gmail and Outlook, from Standard; Automations: 250 a month on Standard and 25,000 on Pro; Email sequences and mass emails: from Pro; AI credits: 6,000 one-time credits to try the AI features",
       "status": "supported",
       "evidence": "https://mondaycrm.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "example",
+      "claim": "A vet clinic's trial, a solar installer, one rep's inbox for a week, a history readable in two minutes",
+      "status": "example",
+      "evidence": "sample situations"
+    },
+    {
+      "id": "insightly-three",
+      "claim": "3 x $29 = $87 on Insightly Plus; $87 + Mixmax $87 = $174",
+      "status": "math",
+      "evidence": "sums from https://www.insightly.com/pricing/ and https://www.mixmax.com/pricing"
+    },
+    {
+      "id": "pros-cons",
+      "claim": "Copper: task automation, Drive and contacts sync and LinkedIn on every plan; Attio Free shares only subject lines; monday CRM free viewers on every plan; Omniscient opens and clicks from Multichannel at $79",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md, docs/blog-features.md and https://tryomniscient.com/pricing"
     }
   ]
 }

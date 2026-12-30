@@ -172,7 +172,6 @@ Here are Less Annoying CRM's main features:
 
 - **Limited sync:** Its page describes groups going to Mailchimp, and doesn't mention a full two-way sync.
 - **Size guidance:** The company suggests staying under 50,000 contacts and companies.
-- **No stage rules mentioned:** You manage groups yourself, so check whether that suits your process.
 
 Less Annoying CRM is a sensible first CRM if you keep customers in a spreadsheet and send your newsletter with Mailchimp. Two people pay $30 a month before tax. Teams that want campaigns to follow the pipeline should choose Nutshell.
 

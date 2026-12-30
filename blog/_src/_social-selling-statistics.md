@@ -5,167 +5,171 @@ target_keyword: "social selling statistics"
 meta_description: "21 social selling statistics from LinkedIn, HubSpot and Salesforce, each read on the publisher's own page. See what works, what's old and what to do with them."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "Twenty-one social selling numbers, each with its source, how old it is where we know, and what it means for your week."
+updated: 2026-12-30
+summary: "Twenty-one social selling numbers, each with its source, its date where the publisher gives one, and what it means for your sales routine."
 ---
 
 # Social Selling Statistics: 21 Numbers to Know (2027)
 
-There's a social selling statistic you've definitely seen. It says that people who do it sell a lot more than people who don't. It's in every article, in a big font, and hardly anybody tells you where it's from.
+If you're deciding how much time to spend on social selling, the numbers can help, as long as you know who published them and when. The best-known figures come from LinkedIn, which also sells social selling software, and they're often repeated without either detail.
 
-It's from LinkedIn. Which sells social selling software. That doesn't make it wrong, but you'd want to know, wouldn't you?
+This page gives you the source of every figure, a date where the publisher provides one, and a short explanation of how to use it. You'll also find a simple way to measure your own results, which will tell you more than any industry average.
 
-**These are 21 social selling statistics that we've read on the page of the company that published them: LinkedIn, HubSpot and Salesforce.** We've left out numbers that are passed around without an original. Where it's their own data about their own product, we say so.
+**The 21 social selling statistics below were read on the pages of the companies that published them: LinkedIn, HubSpot and Salesforce.** Popular figures without a traceable original aren't included. Where a company is reporting on its own product, the note says so.
 
-## The short version
+## Four key social selling statistics
 
 ```graphic
 kind: rows
-# Four worth remembering
-42% vs 26% | [+ Social beats email] | Response rates, says HubSpot
-35% | [+ Best leads] | Sales pros whose top source of quality leads is social
-4 connections | [+ 16% better odds] | At one company, for Sales Navigator users
-53% vs 25% | [+ Network grew] | Top sellers against average ones
+# The main numbers at a glance
+42% vs 26% | [+ Social beats email] | Response rates for outreach, according to HubSpot
+35% | [+ Best leads] | Sales pros whose top source of high-quality leads is social media
+4 connections | [+ 16% more likely] | Sales Navigator users closing a deal at a company where they know four or more people
+53% vs 25% | [+ Growing networks] | Top sellers who grew their LinkedIn network, against average ones
 ```
 
 ## Does social selling work?
 
-Numbers 1 to 3 are from [HubSpot's statistics page](https://www.hubspot.com/marketing-statistics), and it's HubSpot's own research from 2025. Numbers 4 to 7 are from LinkedIn's [page on social selling](https://business.linkedin.com/sell/resources/sales-terms/social-selling).
+Numbers 1 to 3 are from [HubSpot's statistics page](https://www.hubspot.com/marketing-statistics) and are HubSpot's own research from 2025. Numbers 4 to 7 are from LinkedIn's [page on social selling](https://business.linkedin.com/sell/resources/sales-terms/social-selling).
 
 ### 1. Social outreach gets a 42% response rate, against 26% for email
 
-A message on LinkedIn has a face next to it. An email has a subject line. If yours are far below both of these, don't worry. Survey numbers like this tend to be on the sunny side.
+People can see who you are when you write to them on a social network, which may be part of the reason. Both rates are high, so don't worry if yours are lower. Use the gap between the two channels as your guide more than the exact figures.
 
 ### 2. 35% of sales pros say social media is their top source of high-quality leads
 
-Turn it around, and for 65% something else comes first. It's one good channel among several.
+It also means that 65% named something else. Social media is a strong channel for many teams, and most still depend on others as well.
 
 ### 3. 45% of sales pros rate social media "very effective" at driving sales
 
-In-person meetings got 44% and video calls 35%. It's surprising that a comment section would do as well as a handshake. We'd still go to the meeting.
+In-person meetings scored 44% and video calls 35%. The three do different jobs, so it makes sense to combine them. You could start a conversation online and then suggest a meeting.
 
 ### 4. Social selling leaders create 45% more opportunities
 
-"Leaders" are people with a high score on LinkedIn's Social Selling Index, and they're being compared with people who have a low one.
+"Leaders" are people with a high score on LinkedIn's Social Selling Index, which rates how someone uses LinkedIn. They're being compared with people who have a low score.
 
 ### 5. Social selling leaders are 51% more likely to reach quota
 
-It's the same group again. Good salespeople may simply be more active on LinkedIn, so the score could be a sign of success and not the reason for it.
+This uses the same groups as number 4. It shows a link, but good salespeople may simply be more active on LinkedIn, so the score could be a result of success as easily as a cause.
 
 ### 6. 78% of social sellers outsell peers who don't use social media
 
-This is the famous one. LinkedIn doesn't say on the page when it was measured, and it's been going around for years. Quote it with care.
+This is probably the most quoted figure in the field. LinkedIn's page doesn't say when it was measured, so mention that if you use it in a presentation.
 
 ### 7. 53% of top sellers grew their LinkedIn network in the past year, against 25% of average ones
 
-From LinkedIn's 2022 State of Sales report. "Top" means they reached 150% of quota or more. It's an easy one to copy: connect with the people you've talked to this week.
+The figure is from LinkedIn's 2022 State of Sales report, where "top" means reaching 150% of quota or more. The habit is easy to adopt: after each call, connect with the people you spoke to.
 
 ## Statistics about messages and connections
 
-All of these are published by LinkedIn. Number 8 is on its [Social Selling Index page](https://business.linkedin.com/sell/resources/SSI), number 9 on the [social selling page](https://business.linkedin.com/sell/resources/sales-terms/social-selling), and 10 and 11 on a page about [whether Sales Navigator is worth it](https://business.linkedin.com/sell/sales-navigator/is-it-worth-it). InMail is LinkedIn's paid message to people you aren't connected with.
+LinkedIn published all four of these. Number 8 is on its [Social Selling Index page](https://business.linkedin.com/sell/resources/SSI), number 9 on the [social selling page](https://business.linkedin.com/sell/resources/sales-terms/social-selling), and 10 and 11 on a page about [whether Sales Navigator is worth it](https://business.linkedin.com/sell/sales-navigator/is-it-worth-it). InMail is LinkedIn's paid message to people you aren't connected with.
 
 ### 8. Sellers with four or more connections at a company are 16% more likely to close a deal there
 
-This is for users of Sales Navigator, LinkedIn's paid tool. And it makes sense without any software: when your one contact leaves, you've got three others.
+This covers users of Sales Navigator, LinkedIn's paid sales tool. The principle applies without it, too. If your only contact leaves the company, the other people you know can keep the conversation going.
 
 ### 9. Personalized InMails can increase acceptance by 40%
 
-"Personalized" means that you mention something they wrote or did. Their first name doesn't count.
+Good personalization refers to something the person wrote, did or is working on. Adding a first name to a standard message is unlikely to have the same effect.
 
 ### 10. InMails are 3 times more likely to be accepted than a cold call, and 6 times more than an email
 
-LinkedIn is comparing its own product with the alternatives here. "Accepted" is also not the same as "bought something".
+LinkedIn is comparing its own paid product with the alternatives, so read this one with care. An accepted message is also an early step, and it doesn't tell you how many of those conversations led to a sale.
 
 ### 11. Contacting buyers when they show intent leads to 71% higher InMail response rates and 22% higher win rates
 
-*When* you write matters as much as what you write. Someone who's just changed jobs or commented on your topic is a better bet than a name on a list.
+Timing makes a clear difference here. Someone who has just changed jobs or commented on a topic you know well is more likely to welcome a message than a name from a general list.
 
 ## Statistics about the people you're selling to
 
 ### 12. More than 1 billion people are on LinkedIn
 
-You need about two hundred of them. From LinkedIn's [Sales Navigator page](https://business.linkedin.com/sell/sales-navigator).
+The figure is from LinkedIn's [Sales Navigator page](https://business.linkedin.com/sell/sales-navigator). It shows that your buyers are probably there, but your own market is far smaller. A well-chosen list of a few hundred people will serve you better than a very broad search.
 
 ### 13. An average sale means dealing with up to 11 people at a company
 
-And most sellers only know a few of them, LinkedIn adds on its [SSI page](https://business.linkedin.com/sell/resources/SSI). It's a very good reason for number 8.
+LinkedIn adds on its [SSI page](https://business.linkedin.com/sell/resources/SSI) that most sellers connect with only a few of them. Together with number 8, it's a good argument for getting to know more than one person at each account.
 
 ### 14. 53% of shoppers discover products on social platforms
 
-That was in 2024, up from 46% in 2023. This and the next one are about consumers. They come from Salesforce's Connected Shoppers Report and are on its [marketing statistics page](https://www.salesforce.com/marketing/marketing-statistics/).
+That was in 2024, up from 46% in 2023. This number and the next one describe consumers. Both come from Salesforce's Connected Shoppers Report and are on its [marketing statistics page](https://www.salesforce.com/marketing/marketing-statistics/).
 
 ### 15. 76% of Gen Z use social platforms to discover products, against 36% of baby boomers
 
-The people of 27 who find their shoes there are beginning to choose software at work.
+The difference between generations is large. Shopping habits don't automatically carry over to business purchases, but it's worth watching as younger buyers take on more purchasing decisions at work.
 
 ## Statistics about what companies are doing
 
-Number 16 is from [Salesforce](https://www.salesforce.com/marketing/marketing-statistics/), the rest from [HubSpot's State of Marketing 2026](https://www.hubspot.com/marketing-statistics).
+Number 16 is from [Salesforce](https://www.salesforce.com/marketing/marketing-statistics/), and the rest are from [HubSpot's State of Marketing 2026](https://www.hubspot.com/marketing-statistics).
 
 ```graphic
 kind: table
-# How many marketers use it or like it
-What | Share | Source
+# How marketers use social media
+Marketers who... | Share | Source
 Use social media at all | 93% | Salesforce
 Use Instagram | 70% | HubSpot
-Call Facebook a top platform for return | 43% | HubSpot
+Rank Facebook among the highest-return platforms | 43% | HubSpot
 Use LinkedIn | 42% | HubSpot
-Plan to sell directly on social in 2026 | 26% | HubSpot
+Plan to explore selling directly on social in 2026 | 26% | HubSpot
 ```
 
 ### 16. 93% of marketers use social media
 
-So your competitor's there as well. Being there isn't an advantage any more. Being useful there might be.
+Since nearly everyone is present, a profile alone won't set you apart. Helpful posts and thoughtful replies to buyers' questions give people a reason to remember you.
 
 ### 17. 42% of marketers use LinkedIn as part of their strategy
 
-An increase of 11% on the year before, says HubSpot. Those are all marketers, including the ones who sell sneakers.
+HubSpot reports an increase of 11% on the year before. The survey covers marketers of all kinds, including those who sell to consumers, so the share among B2B companies may be different.
 
 ### 18. 70% of marketers use Instagram, more than any other platform
 
-If you sell to restaurants, salons, builders or anybody whose work looks good in a photo, that's where they are. LinkedIn isn't the only place to do this.
+LinkedIn isn't the best network for every business. If you sell to restaurants, salons or builders, check where your customers post their work before you choose where to spend your time.
 
 ### 19. 43% of marketers rank Facebook among the platforms with the highest return
 
-Not dead yet. Local business owners are in Facebook groups, asking each other for recommendations. That's a social seller's dream, if you answer and don't pitch.
+Facebook can be useful if you sell to local businesses, because owners may ask for recommendations in local groups. Answer the question first, and mention your product only when it's relevant.
 
 ### 20. 26% of marketers plan to explore selling directly on social media in 2026
 
-This is about shops inside apps, so it's more for consumer products. You won't be selling a $20,000 machine with a "buy now" button.
+This refers to shops inside social apps. It suits consumer products with simple prices better than B2B sales that need a quote or a demo.
 
 ### 21. 23% of marketers list social shopping tools among their biggest drivers of return
 
-Same story. It's called social selling in some reports, and it's a different thing from talking to buyers on LinkedIn. Check which one a statistic is about before you use it.
+Some reports use "social selling" for this kind of in-app shopping. It's different from building relationships with buyers, so check which meaning a statistic uses before you quote it.
 
-## What to do with these numbers
+## How to use these numbers
 
-**For your week.** Numbers 7, 8 and 13 say the same thing: know more people at each company. Pick your five most important ones and connect with two more people at each. That's ten requests, with a sentence each.
+**Plan your week around accounts.** Numbers 7, 8 and 13 all suggest knowing more people at each company. Choose your five most important accounts and connect with two more people at each. That's ten requests, each with a short personal note.
 
-**For your messages.** Numbers 9 and 11: mention something real, and write when something's happened.
+**Improve your messages.** Numbers 9 and 11 point to two habits: refer to something specific, and write when something has changed for the buyer.
 
-**For your boss.** If you're asked whether social selling "works", use number 1 or 2. They're recent, and from a company that doesn't sell LinkedIn.
+**Support a decision at work.** If your manager asks whether social selling is worth the time, start with number 1 or 2. They're recent, and HubSpot doesn't run a social network of its own.
 
-**For your own numbers.** Do this for one month: count the people you contacted on social media and by email, how many answered, and how many talked to you. If 40 messages bring 10 answers, that's 25%. Now you've got a statistic nobody can argue with.
+**Measure your own results.** For one month, count the people you contact on social media and by email, how many reply and how many agree to a conversation. If 40 messages bring 10 replies, your response rate is 25%. You can then compare channels using your own buyers.
 
-If you're new to all of this, begin with what social selling *is*: getting to know buyers online, and being helpful before you sell. The numbers are only there to tell you whether it's worth twenty minutes a day.
+If you're new to this, start with [what social selling is](/blog/what-is-social-selling/): getting to know buyers online and being helpful before you suggest a purchase.
 
-## Making it count
+## Keeping social conversations in your CRM
 
-What happens on LinkedIn tends to stay on LinkedIn. You have a nice exchange with somebody in March, and in June your colleague calls them cold.
+Conversations on LinkedIn are easy to lose, because your colleagues can't see them. A buyer might have a friendly exchange with you in March and then get an introduction call from someone else at your company in June.
 
-The [Omniscient Chrome extension](/product/chrome-extension/) helps with that. On someone's LinkedIn profile you can see whether they're in your CRM already and what you last talked about, and save them with a click if they aren't. LinkedIn steps can be part of [your outreach](/product/outreach/) too. You write the words, since number 9 only works if a person wrote them. Then they wait in a list for you to send, or, from the Multichannel plan, go out from your own account.
+The [Omniscient Chrome extension](/product/chrome-extension/) helps you avoid that. Beside a LinkedIn profile, it shows whether the person is already in your CRM and what you last discussed, and you can save new people with a click.
 
-![A list of people in Omniscient with their job titles and companies](/assets/blog/product/people-list.webp "Four connections at each company are easier to keep up when you can see them")
+LinkedIn steps can also be part of [your outreach](/product/outreach/) in Omniscient. They can wait in a list for you to send by hand or go out from your own account. One LinkedIn account is included from the Multichannel plan. Write those messages yourself where you can, since a message based on something real is what makes personalization work.
 
-## How we picked these statistics
+![A list of people in Omniscient with their job titles and companies](/assets/blog/product/people-list.webp "A people list in Omniscient, with each person's job title and company")
 
-We opened every page in December 2026 and read the number there. We kept only numbers from the publisher's own data or survey, and skipped any that were quoted from someone else. Many popular ones didn't make it for that reason. The title says 21 because that's how many were left.
+If you only want to track a small number of LinkedIn contacts, a spreadsheet with the date and topic of your last exchange is enough to begin with.
+
+## How these statistics were chosen
+
+Each page was opened in December 2026, and the number was read there. Only figures from the publisher's own data or survey are included, and anything quoted from a third party was left out. Several popular statistics are missing for that reason.
 
 ## Conclusion
 
-Social selling seems to work, the people who say so loudest sell the tools, and both can be true. The most useful numbers are the plain ones: know at least four people at a company, and write to them about something real.
+The available numbers suggest that social selling works, though many come from companies that sell the tools for it. The most practical findings are also the simplest. Get to know at least four people at each important account, and write to them about something specific.
 
-Open your biggest customer's page on LinkedIn. How many people there do you know? If it's one, you know what to do before lunch.
+To begin, open your largest customer's page on LinkedIn and count the people you know there. If it's only one or two, choose the next person to meet. We wish you plenty of good conversations.
 
 ```faq
 Q: What percentage of salespeople use social media to find leads?
@@ -173,13 +177,13 @@ A: In HubSpot's 2025 research, 35% of sales professionals said social media is t
 Q: Does social selling really work?
 A: The numbers point that way. HubSpot reports a 42% response rate for social outreach against 26% for email, and LinkedIn says leaders in social selling create 45% more opportunities. Much of the data comes from companies that sell the tools.
 Q: Is social outreach better than email?
-A: HubSpot's figures show higher response rates on social media. Email reaches more people and is easier to follow up, so most teams use both.
+A: HubSpot's figures show higher response rates on social media. Email is still useful for longer messages and follow-ups, so it's worth comparing both with your own buyers.
 Q: What is the 78% social selling statistic?
 A: LinkedIn says that 78% of social sellers outsell peers who don't use social media. Its page doesn't say when it was measured, so be careful when you quote it.
-Q: How many connections should I have at a target company?
+Q: How many connections do you need at a target company?
 A: LinkedIn found that Sales Navigator users with at least four connections at a company were 16% more likely to close a deal there.
 ```
 
 ```cta
-See who you already know at a company, right on their LinkedIn profile.
+See who you already know at a company, right beside their LinkedIn profile.
 ```

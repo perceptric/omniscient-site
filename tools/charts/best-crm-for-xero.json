@@ -1,4 +1,4 @@
-[{"file":"team-of-three.svg","svgTitle":"What three people pay for a CRM next to Xero","desc":"Monthly price for three people: Zoho CRM Free $0, Omniscient Email for one person $39, Capsule Starter $54, HubSpot Starter $60, Nutshell Growth $75, Copper Professional $177. From the vendors' pricing pages, December 2026.","type":"bars","label":"Three people, a month","title":"One late invoice would cover it","rows":[
+[{"file":"team-of-three.svg","svgTitle":"What three people pay for a CRM next to Xero","desc":"Monthly price for three people: Zoho CRM Free $0, Omniscient Email for one person $39, Capsule Starter $54, HubSpot Starter $60, Nutshell Growth $75, Copper Professional $177. From the vendors' pricing pages, December 2026.","type":"bars","label":"Three people, a month","title":"Monthly price for a team of three","rows":[
 {"label":"Zoho CRM","logo":"zoho.com","value":0,"display":"$0"},
 {"label":"Omniscient","logo":"tryomniscient.com","value":39,"display":"$39","hero":true},
 {"label":"Capsule","logo":"capsulecrm.com","value":54,"display":"$54"},

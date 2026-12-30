@@ -106,19 +106,19 @@
     },
     {
       "id": "four",
-      "claim": "4 x US$20 = US$80; 4 x US$18 = US$72; 4 x A$35 = A$140; 2 x US$39 = US$78; monday CRM five-seat pack: 5 x US$12 = US$60; US$40 + 3 x US$35 = US$145",
+      "claim": "4 x US$20 = US$80; 4 x US$18 = US$72; 4 x US$36 = US$144; 4 x A$35 = A$140; 4 x A$140 = A$560; 2 x US$39 = US$78; 4 x US$39 = US$156; 4 x US$139 = US$556; monday CRM five-seat pack: 5 x US$12 = US$60, 5 x US$17 = US$85; US$40 + 3 x US$35 = US$145",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "usd",
-      "claim": "The same totals without the prefix: $80, $72, $78, $60, $145",
+      "claim": "The same totals without the prefix: $80, $72, $78, $60, $145; HubSpot Professional US$90 to US$100 a seat by how you pay ($90 to $100)",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "9:15 in Geelong, 13 hours until support is back; a pool builder with four people; ten calls a day",
+      "claim": "A pool builder with four people; ten calls a day",
       "status": "example",
       "evidence": "the example business and our own suggestion"
     },
@@ -171,14 +171,8 @@
       "evidence": "https://www.salesforce.com/au/blog/salesforce-to-launch-data-cloud-and-marketing-cloud-on-hyperforce-in-australia/ (read December 30, 2026)"
     },
     {
-      "id": "demo-time",
-      "claim": "9 am Thursday in San Francisco (UTC-8) is 5 pm UTC, which is 4 am Friday in Sydney (UTC+11)",
-      "status": "math",
-      "evidence": "time zones in December and January"
-    },
-    {
       "id": "au-examples",
-      "claim": "40 old quotes, three pools; ten calls a day; 10 in the morning; 50 people in a few years; three weeks late",
+      "claim": "40 old quotes, three jobs; ten calls a day; 10 in the morning; around 50 people in a few years",
       "status": "example",
       "evidence": "sample situations and our own suggestions"
     },

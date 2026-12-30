@@ -131,7 +131,7 @@ There's one limit to know about before your team relies on it. Teammates can see
 
 Here are Attio's main features:
 
-- **Three seats and 50,000 records:** a lot of room for free
+- **Three seats and 50,000 records:** enough for most small teams
 - **Email and calendar sync:** your team sees subject lines but not the full emails
 - **Automatic records:** contacts and companies get created from your inbox
 - **Automatic enrichment:** company details get filled in for you
@@ -142,7 +142,7 @@ Here are Attio's main features:
 
 **Pros**
 
-- **Inbox and calendar sync:** Both are part of the free plan, which is uncommon.
+- **Inbox and calendar sync:** Both are part of the free plan, while Zoho CRM and Bigin keep email for paid ones.
 - **Generous storage:** 50,000 records will last most small teams for years.
 - **Automatic company details:** You spend less time looking up websites and company sizes.
 - **AI connections:** You can use your CRM from Claude or ChatGPT.
@@ -218,7 +218,7 @@ Here are Bigin's main features:
 
 - **A phone included:** You can make, receive and record calls from the free plan.
 - **Easy booking:** Clients can pick a time on your booking page.
-- **Three free automations:** They cover simple jobs, such as creating a follow-up task.
+- **Three free automations:** They handle simple repeating steps for you.
 
 **Cons**
 

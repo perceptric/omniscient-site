@@ -133,6 +133,12 @@
       "claim": "Feature list: Pipelines inside Gmail: your deals sit right next to your inbox, on every paid plan; Email and link tracking: see who opened and clicked, even on the free plan; Snippets: reusable bits of text for emails you write a lot; Unlimited contacts, pipelines, and records: on every paid plan; Mail merge: 50 sends a day on the free plan, and more when you pay; Contact enrichment: fills in details about your contacts, on every paid plan; AI credits: 20 per user a month on Pro and 150 on Pro+, for things like deal summaries; MCP: find deals and update records from Claude, ChatGPT, or Gemini; Automations and integrations: Zapier, Slack, and Calendly, from Pro+",
       "status": "supported",
       "evidence": "https://www.streak.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "math-more",
+      "claim": "HubSpot Starter 12 x 20 = $240 a year; a $1,200 project covers a $180 CRM for 1,200 / 180 = 6.7 years",
+      "status": "math",
+      "evidence": "docs/blog-prices.md"
     }
   ]
 }

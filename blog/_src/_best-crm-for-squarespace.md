@@ -174,7 +174,7 @@ Here are HubSpot's main features:
 
 **Pros**
 
-- **Free for a team of two:** You get up to 1,000 contacts without a time limit on the plan.
+- **Free for a team of two:** The plan includes up to 1,000 contacts, which is plenty for custom work.
 - **No Zapier needed:** HubSpot's own form sends inquiries straight into the CRM.
 - **Customers book their own visits:** The meeting link works on the free plan.
 

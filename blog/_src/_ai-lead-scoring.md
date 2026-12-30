@@ -5,43 +5,43 @@ target_keyword: "ai lead scoring"
 meta_description: "AI lead scoring ranks your leads by how likely they are to buy. See how it works, how to test a score on old leads before you trust it, and 7 tools that do it."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "How AI lead scoring works, a one-afternoon test that tells you if yours is any good, a prompt to copy, and seven tools that do it."
+updated: 2026-12-30
+summary: "How AI lead scoring works, a simple test on your old leads, a prompt to copy, and seven tools compared."
 ---
 
 # AI Lead Scoring: Definition and Best Tools (2027)
 
-Every sales team already scores its leads. Somebody opens the list on Monday, scrolls, says "ooh, a hotel chain", and calls that one first.
+When you have more leads than your team can call, someone has to decide who comes first. Lead scoring makes that decision the same way every time, and AI can help by spotting patterns or reading details a simple points system would miss.
 
-It isn't a bad system. It works right up until there are 300 names on the list and the hotel chain turns out to be a student writing a thesis about hotel chains.
+This guide explains the three kinds of lead scoring, how to set one up and how to check that it works before your team relies on it. You'll also find a prompt you can try today and a comparison of seven tools.
 
 **AI lead scoring is software that ranks your leads by how likely they are to buy. It compares each new lead with the ones that became customers before, or with a description of your ideal customer, and gives it a number, a grade or a short verdict.** Your team then starts at the top of the list and works down.
 
-- With hundreds of past wins, let a model learn from them.
-- With only a handful, describe your best customer and score against that.
-- Either way, test it on old leads before anyone reorganizes their Monday around it.
+- If you have hundreds of past wins, a model can learn from them.
+- If you only have a handful, describe your best customer and score against that description.
+- In both cases, test the score on old leads before you change how your team works.
 
 ## How does AI lead scoring work?
 
-Three quite different things get sold under this name, and it helps to know which one you're looking at.
+Three different methods are sold under this name. Knowing which one a tool uses tells you what it needs from you and where it may go wrong.
 
 | Type | Who decides what counts | What it needs | Where it goes wrong |
 |---|---|---|---|
-| Rules | You: "+10 for hotels, −20 for a Gmail address" | An afternoon and some opinions | Your opinions were wrong, and nobody checks |
+| Rules | You: "+10 for hotels, −20 for a Gmail address" | An afternoon and a clear view of your buyers | The rules rest on opinions that nobody has checked |
 | Predictive | A model that studied your past leads | A lot of leads with a known ending | Too little history, or a market that changed |
-| Language model | AI that reads the lead and compares it with a description | A clear ideal customer profile | Confident answers about thin information |
+| Language model | AI that reads the lead and compares it with a description | A clear ideal customer profile | Confident answers based on thin information |
 
-The first one isn't AI at all, and plenty of products with "AI" on the homepage are mostly this. That's fine. Rules are easy to understand, and when a lead has a silly score you can see why.
+**Rules** aren't AI, though many tools offer them next to their AI features. They're a sensible choice for a small team, because when a lead gets an odd score you can see why.
 
-Predictive scoring is the classic kind. Salesforce describes its version, Einstein Lead Scoring, as analyzing your past sales data to find what makes a lead convert. It might notice that VPs in one industry who watch a demo tend to buy, which is the sort of pattern no one writes a rule for.
+**Predictive scoring** looks for patterns in your history. Salesforce describes its version, Einstein Lead Scoring, as analyzing your past sales data to find what makes a lead convert. It might notice that VPs in one industry who watch a demo tend to buy, which is a pattern you may not think to write a rule for.
 
-The third is newer. You hand over your ideal customer in plain words and the AI reads each lead against it. It can handle things that don't fit in a dropdown, like "their website says they're opening two more locations". It needs no history, which makes it the one for young companies.
+**Language model scoring** is newer. You describe your ideal customer in plain words, and the AI reads each lead against that description. It can use details that don't fit in a dropdown field, such as "their website says they're opening two more locations". It needs no sales history, so it suits young companies.
 
 ## What should a lead score look at?
 
-Two questions, kept apart: *are they the right kind of company*, and *are they interested right now*?
+A useful score answers two separate questions: *is this the right kind of company*, and *are they interested right now*?
 
-Say you install solar panels on warehouse roofs. You get about 300 leads a month from your website and trade shows, and two salespeople who can properly call around 135 of them.
+Say you install solar panels on warehouse roofs. You get about 300 leads a month from your website and trade shows, and your two salespeople have time to call around 135 of them properly.
 
 ```graphic
 kind: cols
@@ -60,40 +60,40 @@ col: Interest | [= What they do]
 - Unsubscribed
 ```
 
-A warehouse owner who has never heard of you is a good fit with no interest. A curious homeowner is the reverse. Add the two together and they can land on the same number, and they need completely different treatment. So show both, or your team will spend Tuesday being very nice to homeowners.
+A warehouse owner who has never heard of you is a good fit with no interest yet. A homeowner who visits your site every day is interested but a poor fit. If you add both into one number, they can end up with the same score even though they need different treatment. Show fit and interest separately so your team can tell them apart.
 
-One more thing from that list. "Sent a photo of an electricity bill" is worth more than every page view put together. Look for your version of it. There's nearly always one small, slightly annoying thing that only serious buyers bother to do.
+Look closely at "Sent a photo of an electricity bill". It takes some effort, so it says more about intent than a page view does. Your business probably has something similar, such as sending a drawing or filling in a long form. Give that action plenty of weight.
 
 ## How to set up AI lead scoring
 
 ### 1. Agree on what "good" means
 
-Pick one ending the model should predict. "Became a customer" is best. If that takes nine months, use something earlier that still means something, like "agreed to a site visit".
+Pick one outcome the score should predict. "Became a customer" is best. If that takes nine months, choose an earlier step that still shows real intent, such as "agreed to a site visit".
 
-Don't use "replied to an email". People reply to say no.
+Avoid "replied to an email" as your outcome, because many replies are a no.
 
-### 2. Clean up the endings
+### 2. Clean up your past results
 
-The score learns from how old leads turned out. If your team marks lost deals as "no contact" because it's the first option in the menu, that's the lesson it'll learn. Spend an hour on last year's closed leads before you spend a dollar on software.
+A predictive score learns from how your old leads turned out. If your team marks most lost deals as "no contact" because it's the first option in the menu, the model learns from the wrong reasons. An hour spent correcting last year's closed leads will improve any tool you choose later.
 
 ### 3. Pick rules, a model or a description
 
 ```graphic
 kind: rows
 # Which kind of lead scoring to start with
-A few dozen leads with a known ending | [+ Language model] | You can describe your best customer, but there's nothing to learn from yet
+A few dozen leads with a known ending | [+ Language model] | You can describe your best customer, and there's too little history for a model
 A few dozen, and you can't describe that customer | [= Rules] | Start with three rules and write the description this month
-Hundreds or more, steady market | [+ Predictive] | This is what it was made for
-Hundreds or more, but you've changed what you sell | [~ Rules] | Or a language model. Old wins would teach a model old habits
+Hundreds or more, steady market | [+ Predictive] | You have enough history for a model to learn from
+Hundreds or more, but you've changed what you sell | [~ Rules] | Or a language model. Old wins would teach a model outdated patterns
 ```
 
-There's no magic number of leads. Vendors set their own minimums, so ask for it before you buy, and ask what the tool does if you fall short.
+The number of leads you need depends on the vendor. HubSpot's AI score, for instance, needs at least 50 contacts to learn from: 25 that converted and 25 that didn't. Ask each vendor for its minimum before you buy, and ask what the tool does if you fall short.
 
 ### 4. Test it on leads you already know
 
-This is the step that everyone skips, and it's the only one that tells you whether any of this works.
+It's tempting to skip this step, but it shows whether the score is any good while mistakes are still cheap.
 
-Take six months of old leads. Score them as if they'd just arrived, using only what you knew on day one. Then look at who bought. For the solar company, that's 1,800 leads and 90 customers:
+Take six months of old leads and score them as if they'd just arrived, using only what you knew on day one. Then look at who bought. For the solar company, that's 1,800 leads and 90 customers:
 
 | Score | Leads | Became customers | Rate |
 |---|---|---|---|
@@ -102,29 +102,29 @@ Take six months of old leads. Score them as if they'd just arrived, using only w
 | C | 990 | 9 | 0.9% |
 | All | 1,800 | 90 | 5% |
 
-That's a score worth using. An A is four times as likely to buy as the average lead. And A and B together are 45% of the leads and 90% of the customers, which comes to 135 leads a month. Exactly what two people can call.
+This score is worth using. An A lead is four times as likely to buy as the average one. Together, A and B make up 45% of the leads and 90% of the customers. That comes to 135 leads a month, which matches the number two salespeople can call.
 
 ![Bar chart of the share of leads that became customers by score: A 20%, B 5%, C 0.9%, and 5% for all leads](/assets/blog/ai-lead-scoring/score-test.svg)
 
-If your A, B and C all buy at about the same rate, you've built a random number generator with a nice color scheme. Go back to step 2.
+If your A, B and C leads all buy at about the same rate, the score isn't telling you anything yet. Go back to step 2, check your past results, and try again.
 
 ### 5. Decide what each score does
 
-A number alone changes nothing. Write next to it what happens:
+A score only helps when it changes what your team does next, so write the action beside each grade:
 
 - **A:** a call within the hour, from a person
 - **B:** a call this week, with an email first
 - **C:** useful emails, and a call only if they ask for something
 
-Then look at the nine customers hiding in C. Read all nine. If they have something in common, you've found a rule that's missing. If they don't, that's the price of having two salespeople.
+Then read the nine customers who scored a C. If they have something in common, you've found a signal your score is missing. If they don't, missing a few is a fair trade for calling the best leads first.
 
 ### 6. Check again every quarter
 
-Run the same table. Scores go stale quietly: you launch a smaller product, a new kind of customer turns up, and the model keeps recommending last year's.
+Run the same table every three months. Scores go out of date when you launch a new product or start attracting a different kind of customer, and a fresh test will show it.
 
 ## A prompt for scoring leads with ChatGPT or Claude
 
-You can try the language model version today, without buying anything. Take 20 old leads, remove names and email addresses, and paste them in with this:
+You can try the language model method today without buying a scoring tool. Take 20 old leads, remove the names and email addresses, and paste them in with this prompt:
 
 > You score sales leads for a company that installs solar panels on commercial roofs.
 >
@@ -136,57 +136,165 @@ You can try the language model version today, without buying anything. Take 20 o
 >
 > [paste leads]
 
-Parts 2 and 3 are the useful ones. A score with a reason next to it gets used. A score without one gets argued with.
+Parts 2 and 3 matter most. Salespeople are more likely to trust a score when they can see the reason, and the missing information gives them a good question for the first call.
 
-Compare the answers with what happened to those 20 leads. You'll know in ten minutes whether your description of a good customer is any good, and that's worth knowing even if you never score another lead.
+Compare the answers with what happened to those 20 leads. If the strong fits are mostly customers, your description works. If they aren't, improve the description before you spend money on a tool.
 
 ## 7 AI lead scoring tools
 
-We read each vendor's own pages in December 2026. Omniscient is ours, so weigh that one accordingly.
+Here's a quick comparison, followed by a closer look at each tool.
 
 | Tool | How it scores | Pick it if... |
 |---|---|---|
 | [Omniscient](/) | Fit scores that show who resembles your best customers | You want finding, scoring and contacting leads in one CRM |
 | [HubSpot](https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool) | Rules for fit and engagement, plus AI-built scores | Marketing and sales already share HubSpot |
 | [Salesforce](https://www.salesforce.com/sales/pricing/) | A predictive model built on your past leads | You have a big sales team and years of data |
-| [Apollo](https://www.apollo.io/product/scores) | AI models or your own, right in the search results | You're picking strangers from a database |
-| [ActiveCampaign](https://www.activecampaign.com/platform/lead-scoring) | Points for opens, clicks, visits and deals | Email is how you warm people up |
+| [Apollo](https://www.apollo.io/product/scores) | AI models or your own, right in the search results | You're choosing new prospects from a database |
+| [ActiveCampaign](https://www.activecampaign.com/platform/lead-scoring) | Points for opens, clicks, visits and deals | You nurture leads mostly by email |
 | [Zoho CRM](https://www.zoho.com/crm/lead-scoring.html) | Your own rules, or let Zia score | You run on Zoho apps |
 | [Freshsales](https://www.freshworks.com/crm/sales/) | Intent scores from Freddy AI | You want a simple CRM with scoring inside |
 
-**Omniscient** gives people and companies a fit score, so the ones that look like your best customers come first. You can also [describe a buyer in a sentence](/product/find-leads/) and get a list where each person has a reason next to their name. What it doesn't do is the classic points system for email clicks and page views. If that's how you've always worked, HubSpot or ActiveCampaign will feel like home.
+### Omniscient
 
-**HubSpot** keeps fit and engagement separate or combines them, and lets you cap each group of points, so twelve newsletter opens can't outweigh one meeting. Its AI score builder looks at contacts that moved from one stage to another in a period you choose, then suggests criteria for you to edit. That builder is only in Marketing Hub Enterprise.
+- **Best for:** B2B teams that want to find, score and contact leads in one CRM
+- **Pricing:** fit scores are on every plan, from [$39 a seat a month, billed yearly](/pricing/)
 
-**Salesforce** shows the factors behind each score on the lead itself, which is the part I'd want most. Lead scoring is a paid extra on the Core edition, so ask for it to be in the quote.
+Omniscient is an agentic CRM that covers the whole sales motion, from finding leads to closing deals. It gives each person a fit score based on how closely they match your best customers, so your list starts with the most promising names. You can also [describe a buyer in a sentence](/product/find-leads/) and get a list with a reason next to each person.
 
-**Apollo** scores people before they're your leads. You filter a search by score, and you can see which criteria each person met. Good for outbound. Less useful if your leads come to you.
+**Pros**
 
-**ActiveCampaign** is honest about what it does. It's rules, not prediction, and you can make points expire after a month or three. That small setting fixes the "downloaded a guide in March" problem. For prediction it has a separate win chance on deals.
+- **Scoring on every plan:** You don't need a higher plan or an add-on to see who fits best.
+- **Reasons included:** Each person in a new lead list comes with the reason they were chosen.
 
-**Zoho CRM** lets you score by engagement and by who they are, or hand it to Zia, its AI. It can also assign leads to people in turn.
+**Cons**
 
-**Freshsales** keeps it light: Freddy AI highlights the leads worth your time. Contact scoring isn't on the cheapest plan, so check which one you're looking at.
+- **No points for clicks and page views:** If your scoring depends on email engagement, HubSpot or ActiveCampaign is a better match.
+- **Shorter track record:** It's a newer product than most of the CRMs here, so test it on real leads during the trial.
 
-![A lead list in Omniscient: heads of operations at Midwest logistics companies, each with a title and company](/assets/blog/product/otto-find-leads.webp "Describing the buyer first means the list starts with people who fit")
+![A lead list in Omniscient: heads of operations at Midwest logistics companies, each with a title and company](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from a description of the buyer")
+
+### HubSpot
+
+- **Best for:** companies where marketing and sales already work in HubSpot
+- **Pricing:** lead scoring needs Marketing Hub or Sales Hub on Professional or Enterprise. Sales Hub Professional is $90 to $100 a seat a month, depending on how you pay, plus $1,500 for onboarding
+
+HubSpot lets you build a fit score, an engagement score or one that combines the two. You choose the criteria and the points. Its AI score builder studies contacts that moved from one stage to another in a period you pick, then suggests criteria you can edit.
+
+**Pros**
+
+- **Fit and engagement stay visible:** A combined score also keeps a separate number for each, so your team can see what's behind the total.
+- **Limits for each group of points:** A cap stops a dozen newsletter opens from outweighing one meeting.
+- **Points can fade:** Engagement points can shrink over 1, 3, 6 or 12 months, so old activity counts for less.
+
+**Cons**
+
+- **AI scoring costs more:** The AI builder needs Marketing Hub Enterprise.
+- **Not on Starter:** Smaller plans don't include the lead scoring tool.
+
+### Salesforce
+
+- **Best for:** larger sales teams with years of lead data
+- **Pricing:** a paid extra on Core ($195 a user a month, billed yearly) and included from Advanced ($395 a user a month, billed yearly)
+
+Einstein Lead Scoring studies your past leads and finds what the converted ones had in common. New leads are then scored against that pattern, which saves you from writing the rules yourself.
+
+**Pros**
+
+- **Learns from your own history:** The score reflects what has worked for your company.
+- **Reasons on the lead:** Each lead record shows the factors behind its score, so a rep can judge whether it makes sense.
+
+**Cons**
+
+- **High starting price:** Even on Core, scoring is an extra cost, so ask for it to be included in the quote.
+- **Depends on past data:** A young company, or one that has changed its market, has less for the model to learn from.
+
+### Apollo
+
+- **Best for:** outbound teams that choose prospects from a database
+- **Pricing:** there's a free plan, and paid plans start at $49 a seat a month, billed yearly. The scoring page doesn't say which plans include scores, so confirm that before you buy
+
+Apollo scores people before they become your leads. You can use an AI model built from your past results or create your own with the criteria and weights you choose, then filter a search by score.
+
+**Pros**
+
+- **Scores in the search results:** You can sort out weaker matches before you spend time on them.
+- **Visible criteria:** You can see which criteria each person met.
+
+**Cons**
+
+- **Less helpful for inbound:** Much of the value comes from ranking a database search, so you'll use less of it if your leads come to you.
+- **One plan for the whole team:** Every seat on an account has to be on the same plan, so one person's upgrade applies to everyone.
+
+### ActiveCampaign
+
+- **Best for:** teams that nurture leads through email
+- **Pricing:** the pricing page lists scoring with the Pipelines add-on for Plus, Pro and Enterprise. Prices depend on your number of contacts, so see [ActiveCampaign's pricing](https://www.activecampaign.com/pricing)
+
+ActiveCampaign uses rules. You add or take away points for email opens, clicks, site visits and other actions, and a score can start an automation when it reaches a level you set. For prediction, it has a separate win probability on deals.
+
+**Pros**
+
+- **Points can expire:** You can remove points after a month or three, so a guide downloaded in March doesn't still count in summer.
+- **Scores trigger actions:** Reaching 75 points, for example, can create a deal and assign it to someone.
+
+**Cons**
+
+- **You write the rules:** Contact scores don't learn from past customers, so you'll need to test and adjust the points yourself.
+- **Extra costs to check:** Scoring comes with one add-on and win probability with another, so ask for a price with both.
+
+### Zoho CRM
+
+- **Best for:** companies already using Zoho apps
+- **Pricing:** scoring rules start on Standard and Zia scores on Professional. For current rates in your currency, see [Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+
+Zoho CRM can score leads by engagement and by who they are, using rules you write. You can also let Zia, its AI, do the scoring. Assignment rules can then share leads out between your salespeople.
+
+**Pros**
+
+- **Rules on the lowest paid plan:** You can start with a simple score on Standard and add AI later.
+- **Scoring and assignment together:** Leads can go to people in turn, so nobody has to hand them out.
+
+**Cons**
+
+- **Limited rules on lower plans:** Standard and Professional allow one scoring rule per layout, and Enterprise allows five.
+- **Narrower scoring on Standard:** That plan covers only field-based and call-based scoring, so scoring by other activity needs Professional.
+
+### Freshsales
+
+- **Best for:** small teams that want a simple CRM with scoring included
+- **Pricing:** contact scoring starts on Pro, at $39 a user a month, billed yearly
+
+Freshsales uses its AI, Freddy, to highlight the leads that show the most intent. The score sits inside the CRM, so your team can work from it without another tool.
+
+**Pros**
+
+- **Affordable for a CRM with scoring:** A team of 5 pays $195 a month on Pro, billed yearly.
+- **Sequences on the same plan:** Pro also includes automated follow-ups, so you can act on a score straight away.
+
+**Cons**
+
+- **Not on the cheapest plan:** Growth is $9 a user a month, billed yearly, and doesn't include contact scoring.
+- **Forecasting insights cost more:** They start on Enterprise, at $59 a user a month, billed yearly.
+
+This comparison is based on each vendor's own product, help and pricing pages, read in November and December 2026.
 
 ## When you don't need lead scoring
 
-If you get 40 leads a month, call all 40. Truly. Scoring helps when there are more leads than hours, and if there aren't, it's a clever way to avoid picking up the phone.
+If you get 40 leads a month and have time to call them all, call them all. Scoring helps when you have more leads than hours, and setting it up takes time you could spend talking to buyers.
 
-It also won't fix bad leads. If your A leads buy at 2%, the trouble is upstream: where the leads come from, or what you promised to get them.
+Scoring also can't improve the leads themselves. If even your A leads buy at 2%, look at where your leads come from and what your ads or website promise.
 
 ## Conclusion
 
-Good lead scoring is dull. It puts a call list in the right order and shows its reasons, and after a while nobody talks about it.
+A good lead score puts your call list in a sensible order and shows its reasons. The method matters less than whether it holds up on your own leads.
 
-Start with the test. Pull six months of old leads, grade them A, B or C by hand if you must, and count who bought. That table will tell you whether you need a model, a rule or just a second pair of hands. For the CRMs that do this and a lot more, see our list of the [best AI CRMs](/blog/best-ai-crm/).
+Start with the test. Take six months of old leads, grade them A, B or C by hand if you need to, and count who bought. That table will tell you whether to write a few rules, buy a predictive tool or stay with what you have. For a wider look at the CRMs that offer scoring, see our list of the [best AI CRMs](/blog/best-ai-crm/). We hope your next call list starts with the right people.
 
 ```faq
 Q: What is the difference between AI lead scoring and traditional lead scoring?
 A: In traditional scoring, you decide what earns points. In AI lead scoring, a model works it out from your past leads, or a language model compares each lead with your description of a good customer. Many tools let you combine both.
 Q: How much data do you need for AI lead scoring?
-A: A predictive model needs hundreds of leads with a known ending, and each vendor sets its own minimum. If you have fewer, score against a written ideal customer profile, which needs no history at all.
+A: A predictive model works best with hundreds of leads with a known ending, and each vendor sets its own minimum. HubSpot's AI score needs at least 50 contacts, half of them converted. If you have fewer, score against a written ideal customer profile, which needs no history at all.
 Q: How accurate is AI lead scoring?
 A: It depends on your data, so test it. Score six months of old leads with only what you knew on day one, then compare how often each grade became a customer. If top grades don't buy far more often than average, the score isn't working.
 Q: Can ChatGPT score leads?

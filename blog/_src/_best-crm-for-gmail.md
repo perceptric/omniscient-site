@@ -404,13 +404,13 @@ Here are Nimble's main features:
 - **Prospector:** an extension that brings Nimble into Gmail, Outlook, social sites, and the web
 - **Google Workspace and Microsoft 365 sync:** your emails, calendars, and contacts in one place
 - **25,000 contacts:** plus deals, tasks, and pipelines
-- **AI Sequences:** automated follow-ups that still sound personal
+- **AI Sequences:** automated follow-ups, personalized for each contact
 - **Workflows:** run any repeating process as a board or a list
 - **Stay-in-touch reminders:** weekly, monthly, or whatever you choose
 - **Group messages:** up to 1,000 personalized emails per user a month, with open and click tracking
 - **Tags and saved segments:** group your contacts and find them again fast
 - **MCP:** use Nimble from Claude and ChatGPT
-- **Real people for support:** by chat and email, plus daily live Q&A sessions
+- **Live support:** from real people by chat and email, plus daily live Q&A sessions
 
 **Pros**
 

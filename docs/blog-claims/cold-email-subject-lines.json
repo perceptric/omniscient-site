@@ -11,7 +11,7 @@
     },
     {
       "id": "omniscient",
-      "claim": "Omniscient can run up to three versions of an email and show which gets replies",
+      "claim": "Omniscient can run up to three versions of an email and show which gets replies, from the Multichannel plan",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/ (A/B/C testing: Try up to three versions of an email and see which gets replies)"
     },

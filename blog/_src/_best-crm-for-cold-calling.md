@@ -374,17 +374,23 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ## How to start a cold call
 
-Once someone answers, you have about 20 seconds to give them a reason to stay on the line. A clear, honest opening works well. In this example, Leo is calling Dana, who runs a warehouse:
+Once someone answers, you have about 20 seconds to give them a reason to stay on the line. A clear, honest opening works well, and it has five parts:
 
 ```steps
-1. Say who you are: "Hi Dana, this is Leo from Northside Racking. We haven't spoken before."
-2. Tell her it's a cold call: "I'm calling out of the blue. Could I have 20 seconds, and then you can decide if it's worth talking?" Being open about it lowers the pressure for both of you.
-3. Say why you picked her: "I saw you're opening a second warehouse in March."
-4. Ask one question: "Who's sorting out the shelving for that?" Then give her time to answer.
-5. Agree on something small: "Could I call you Thursday at 9?" Add it to the CRM before you hang up.
+1. Say who you are: Give your name and company, and mention that you haven't spoken before.
+2. Be open that it's a cold call: Ask for 20 seconds, which lowers the pressure for both of you.
+3. Say why you picked them: Name one specific detail about their business.
+4. Ask one question: Then give them time to answer.
+5. Agree on something small: A follow-up call is enough. Add it to the CRM before you hang up.
 ```
 
-Step 3 matters most, because it shows Dana that you chose her for a reason. You won't have time to research all 180 people, so start with your best 10 each day and compare how those calls go.
+Put together, it might sound like this:
+
+> Hi Dana, this is Leo from Northside Racking. We haven't spoken before, so this is a cold call. Could I have 20 seconds, and then you can decide if it's worth talking? I saw you're opening a second warehouse in March. Who's sorting out the shelving for that?
+
+If she's open to it, suggest a specific time, such as Thursday at 9.
+
+Step 3 matters most, because it shows the person that you chose them for a reason. You won't have time to research all 180 people, so start with your best 10 each day and compare how those calls go.
 
 ## How to get more people to pick up
 

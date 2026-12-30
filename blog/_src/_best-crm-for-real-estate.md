@@ -293,7 +293,7 @@ Here are Less Annoying CRM's main features:
 
 - **No calling or texting listed:** Its pricing page doesn't mention either one.
 - **Better for small teams:** A large brokerage will need more control over who sees what.
-- **No lead capture tools listed:** Website forms and landing pages aren't on its feature list, so you'd add new leads another way.
+- **Every login costs the same:** An assistant who needs occasional access is another $15 a month.
 
 Less Annoying CRM is the best option for an agent whose main goal is repeat and referral business. Five people pay $75 a month plus tax. If you handle many new online leads each week, choose HubSpot, Nutshell or a tool made for agents.
 
@@ -302,7 +302,7 @@ Less Annoying CRM is the best option for an agent whose main goal is repeat and 
 - **Best for:** People who spend the day driving between properties
 - **Pricing:** Free for three users, then [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), billed yearly
 
-Zoho CRM is a full sales CRM at a low price, and it has an optional route planner that few others offer. If you manage buildings across several towns, that can save a good deal of driving.
+Zoho CRM is a full sales CRM at a low price, and you can add a route planner to it. If you manage buildings across several towns, that can save a good deal of driving.
 
 The planner is called RouteIQ. It puts your contacts and deals on a map and works out an efficient order for your visits. When someone cancels, you can change the route during the day.
 
@@ -363,7 +363,7 @@ Here are Copper's main features:
 - **Contact limit:** Professional stops at 15,000.
 - **Made for Google:** An office that uses Outlook would lose the main benefit.
 
-Copper is a comfortable choice for a team on Google Workspace. Five people pay $295 a month on Professional, which is the highest total in this comparison. If you don't need the Gmail integration, Pipedrive or Nutshell will cover similar ground.
+Copper is a comfortable choice for a team on Google Workspace. Five people pay $295 a month on Professional, which is the highest of the prices listed here. If you don't need the Gmail integration, Pipedrive or Nutshell will cover similar ground.
 
 ### 9. Salesforce
 
@@ -441,7 +441,7 @@ Call them first. If they don't pick up, send a text like this:
 
 > Hi, it's Dina about 14 Juniper Lane. You can see it tomorrow at 5 or Saturday at 10. Which one's better for you?
 
-It says who you are and gives them a simple choice, which is easier to answer than an open question such as "How can I help you?"
+It says who you are and gives them a simple choice, which is easier to answer than an open question about what they need.
 
 Once you're talking, find out three things and put them in the CRM:
 

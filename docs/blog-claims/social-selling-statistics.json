@@ -65,7 +65,7 @@
     },
     {
       "id": "order",
-      "claim": "Statistic numbers in the list: 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21; a person of 27; a $20,000 machine",
+      "claim": "Statistic numbers in the list: 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21",
       "status": "example",
       "evidence": "Numbering and illustrations"
     },

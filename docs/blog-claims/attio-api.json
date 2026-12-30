@@ -59,7 +59,7 @@
     },
     {
       "id": "sql",
-      "claim": "SQL through the API on Ultra; API, webhooks, MCP and App SDK on the pricing table",
+      "claim": "SQL through the API on Ultra; API, webhooks, MCP and App SDK on the pricing table; custom objects from Pro",
       "status": "supported",
       "evidence": "https://attio.com/pricing"
     },
@@ -83,7 +83,7 @@
     },
     {
       "id": "example",
-      "claim": "A company renting work pods to hotels, Hotel Marlin, 400 duplicates, 40,000 records, four minutes a form",
+      "claim": "A company renting work pods to hotels, Hotel Marlin, 400 duplicates, 40,000 records, half a day to build the form",
       "status": "example",
       "evidence": "Sample business"
     },

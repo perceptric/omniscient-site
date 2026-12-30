@@ -64,7 +64,7 @@ New founders often add an apology or a discount straight away. That can make a c
 
 ### 3. Agree on the next step before the call ends
 
-"I'll send you something" leaves the timing open. A specific suggestion works better: "Shall we look at it together on Thursday at ten, with your business partner?" You'll both know what happens next, and everyone involved in the decision will be there.
+A promise to send something over leaves the timing open. A specific suggestion works better: "Shall we look at it together on Thursday at ten, with your business partner?" You'll both know what happens next, and everyone involved in the decision will be there.
 
 ### 4. Follow up more often than feels natural
 

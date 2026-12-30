@@ -46,9 +46,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Ask in a sentence, answers with sources; suggested updates approved by the user",
+      "claim": "Ask in a sentence, answers with the email or call behind them; Otto suggests stage, amount, close date and next step updates",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/ask-ai/"
+      "evidence": "https://tryomniscient.com/product/ask-ai/ and docs/omniscient-description.md"
     },
     {
       "id": "example",

@@ -115,7 +115,7 @@ It's sensible to leave `crm-module-customisation` off until you've decided which
 
 **Pros**
 
-- **A read-only server is ready to use:** You can let people ask questions without any risk to your records.
+- **A read-only server is ready to use:** You can let people ask questions without changing any records.
 - **Access is set for each server:** Admins choose which tools a server has and who can connect to it.
 - **There's an activity log:** You can look back at what happened through each server.
 - **It can build workflow rules:** The automation server creates and edits rules from a plain request.
@@ -193,11 +193,11 @@ Q: Does Zoho CRM have an MCP server?
 A: Yes, several. Each organization gets a global server and four ready-made ones for reading, records, automation and customizing. You can also create your own.
 Q: What's the difference between Zoho CRM MCP and Zoho MCP?
 A: Zoho CRM MCP is a set of ready servers for the CRM. Zoho MCP is a separate product for building servers that reach many Zoho apps and outside tools.
-Q: Can I connect Zoho CRM to Claude?
+Q: Can you connect Zoho CRM to Claude?
 A: Yes. Add Zoho CRM from Claude's directory, or copy a server's URL from your Zoho Setup and add it as a custom connector.
-Q: Can the AI delete my Zoho records?
+Q: Can the AI delete Zoho records?
 A: Only if the server has the tool and your profile allows it. Deleted records go to the recycle bin first. The crm-data-insights server can't delete anything.
-Q: Do I need a developer to set it up?
+Q: Do you need a developer to set it up?
 A: No. For Claude it's a matter of copying an address and signing in. An admin should decide which servers are on and who can use them.
 ```
 

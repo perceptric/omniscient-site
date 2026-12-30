@@ -323,7 +323,7 @@ If your CRM has a connector, set that up first. If it doesn't, get an API key fr
 Then paste this, and change the parts you need:
 
 ```callout
-When someone signs up, send their name, email, and signup date to my CRM. Do this on the server, and keep the API key as a secret. If that email is already in the CRM, update the person and don't create a second one. If the CRM doesn't answer, let the person finish signing up and try again later.
+When someone signs up, send their name, email, and signup date to the CRM. Do this on the server, and keep the API key as a secret. If that email is already in the CRM, update the person and don't create a second one. If the CRM doesn't answer, let the person finish signing up and try again later.
 ```
 
 Each part of the prompt is there for a reason:

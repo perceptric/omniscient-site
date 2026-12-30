@@ -100,7 +100,7 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Leads in the seat price:** Four seats include up to 3,000 verified contacts a month, and unused ones stay with you.
-- **One system for the whole process:** Leads, emails and deals share the same records, so a reply is never missed between tools.
+- **One system for the whole process:** Leads, emails and deals share the same records, so there's no sync to maintain between them.
 - **Outreach on the first plan:** Email sequences don't require an upgrade.
 
 **Cons**

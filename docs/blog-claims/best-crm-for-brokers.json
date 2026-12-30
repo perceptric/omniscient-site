@@ -142,7 +142,7 @@
     },
     {
       "id": "example-2",
-      "claim": "A campground with forty pitches, a buyer with a small dog, eleven buyers shown, forty form entries, $2 million, twelve buyers for a company, ten listings, three to ten campgrounds",
+      "claim": "A campground with forty pitches and a buyer who wants sixty, forty form entries, under $2 million, about a dozen buyers for a company, ten listings, three to ten campgrounds, thirty buyers for one listing, twenty calls",
       "status": "example",
       "evidence": "worded as examples"
     },
@@ -190,7 +190,7 @@
     },
     {
       "id": "example-3",
-      "claim": "Buyers filtered above $1 million",
+      "claim": "Buyers filtered for a listing above $1 million",
       "status": "example",
       "evidence": "worded as an example"
     }

@@ -1,4 +1,4 @@
-[{"file":"funnel.svg","svgTitle":"From inquiry to paid course in one quarter","desc":"120 inquiries, 72 quoted, 36 dates agreed, 27 paid.","type":"bars","label":"One quarter","title":"Half of the quotes go nowhere","rows":[
+[{"file":"funnel.svg","svgTitle":"From inquiry to paid course in one quarter","desc":"120 inquiries, 72 quoted, 36 dates agreed, 27 paid.","type":"bars","label":"One quarter","title":"Half of the quotes lead to an agreed date","rows":[
 {"label":"Inquiries","value":120,"display":"120"},
 {"label":"Quoted","value":72,"display":"72"},
 {"label":"Date agreed","value":36,"display":"36","hero":true},

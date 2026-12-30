@@ -248,7 +248,7 @@ Granola is an AI notetaker that writes up your meetings. It records the audio fr
 
 Your first 20 customer calls will shape the product, so accurate notes are worth having. After ten or so, you can ask a question across all of them, such as "What did teachers complain about most?"
 
-Always tell people you're using it. A simple "I'm using a notetaker so I can listen properly, is that okay?" is enough.
+Always tell people you're using it. A simple "Is it okay if a notetaker writes this up, so we can focus on talking?" is enough.
 
 Here are Granola's main features:
 

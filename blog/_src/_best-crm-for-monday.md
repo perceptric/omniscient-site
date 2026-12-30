@@ -11,43 +11,39 @@ summary: "The 9 best CRMs for monday.com users, how each one gets a won deal ont
 
 # 9 Best CRMs for monday.com Users (2027)
 
-Somewhere on your monday.com account, there's probably a board that was never meant to be a CRM.
+Many teams that run projects in monday.com also track their clients on one of its boards. A simple board works for a while, but sales follow a different pattern from projects. A buyer can go quiet for six weeks and then want to start within days, and a task board has no natural place for that history.
 
-It started as a list of five people to call back. Then somebody added a status column. Now it has 140 rows, a color for "warm", another color for "warm-ish", and one person who understands how it works. She's on vacation.
+You have two main options. You can add monday CRM, which runs on the same platform, or connect a separate sales tool and keep your boards for delivery.
 
-It's a really common way to end up with a CRM, and it holds up for longer than you'd expect. But selling isn't a project with a due date. A buyer can disappear for six weeks and then want to start on Thursday, and a board made for tasks doesn't have a great place to put that.
-
-So I'll go over the 9 best CRMs for people who already use monday.com. I'll tell you how each one hands a won deal to your boards, what it costs for a team of three, and when the one made by monday.com itself is all you need.
-
-You should know that we make Omniscient, the first tool on the list. It doesn't have a ready-made monday.com connection, so there are a few tools below that I'd pick over ours if that's your main goal.
+This guide will help you choose between them. It reviews the 9 best CRMs for monday.com users, with the main features and trade-offs of each, how a won deal reaches your board, and what a sales team of three would pay.
 
 ## What to look for in a CRM for monday.com
 
-A few terms first, since they'll come up a lot. An "item" is monday.com's word for a row on a board. And Zapier is a separate tool that passes information between apps. A single "when this happens, do that" rule in Zapier is called a Zap, and Zapier's website has ready-made ones you can copy.
+Two terms come up often in this guide. An "item" is monday.com's word for a row on a board. A "Zap" is a rule in Zapier, a separate tool that passes information between apps. Zapier's website has ready-made Zaps you can copy.
 
-Here's what I'd check:
+These are the points to compare:
 
-- **The handover:** When you win a deal, does an item show up on the right board with the client's name on it?
-- **The way back:** Can a seller see how the work is going without asking the delivery team? This one's nice to have, so it can wait a month or two.
-- **Who needs a seat:** If three people sell and nine people deliver, you don't want to pay for twelve CRM seats.
-- **Who looks after the connection:** Every Zap needs an owner. Otherwise it breaks in March and you find out in May.
+- **The handover:** When you win a deal, an item should appear on the right board with the client's name on it.
+- **Updates in the other direction:** It helps if sellers can see how a job is going without asking the delivery team. You can add this later, once the handover works.
+- **Who needs a seat:** If three people sell and nine deliver, look for a CRM where only the sellers need to pay.
+- **Who looks after the connection:** Give every Zap an owner, because a failed one can go unnoticed for weeks.
 
-For most teams, this is the part that matters:
+For most teams, the handover matters most:
 
 ```graphic
 kind: flow
-# The handover that matters most
-> Get this one working first
+# How a won deal reaches your board
+> Set up this connection first
 from: Your CRM | Client name, What they bought, Start date
 check | Deal marked won | The CRM sends the details once
 doc | New item on the board | The delivery team picks it up
 ```
 
-To keep the prices easy to compare, let's say you run a company that builds trade show booths. Twelve people work there, three of them sell, and everybody lives in monday.com. I'll show what those three sellers would pay.
+To keep prices easy to compare, the examples use a company of twelve that builds trade show booths. Three people sell, and everyone uses monday.com. The prices are for those three sellers.
 
 ## 9 best CRMs for monday.com in 2027
 
-Here are the best CRMs for monday.com users:
+Prices and features come from each vendor's website, and connection details from monday.com and Zapier. All were read in December 2026:
 
 ```tools
 Tool | Domain | Link to monday.com | Three people a month | Best for
@@ -62,25 +58,22 @@ Attio | attio.com | Zapier, into Attio | [$0](https://attio.com/pricing) | Flexi
 Streak | streak.com | Zapier, into Streak | [$207](https://www.streak.com/pricing) | Gmail teams
 ```
 
-Okay, let's go over what each one is best for.
-
 ### 1. Omniscient
 
-- **Best for:** Teams with plenty of boards and not enough new clients
+- **Best for:** B2B teams that deliver well but need more new clients
 - **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** It works on the part that comes before the board
 
-[Omniscient](/) is an agentic CRM, which means there's an AI agent inside that does some of the work. Ours is called Otto. You describe who you'd like to sell to, and Otto finds them and writes the first emails.
+[Omniscient](/) is an agentic CRM, which means an AI agent does some of the sales work for you. The agent is called Otto. You describe who you'd like to sell to, and Otto finds matching people and writes the first emails.
 
-For our booth builders, that could be "marketing managers at medical device companies in the Midwest". You'd get a list of people with verified work emails, and the outreach goes out from your own mailbox. On Pro, Otto also writes up the call and suggests what to change on the deal.
+The booth company could ask for "marketing managers at medical device companies in the Midwest". It would get a list of people with verified work emails, and the outreach would go out from the seller's own mailbox. On Pro, Otto also writes up calls and suggests what to change on the deal.
 
-Now, the monday.com part. We don't have a ready-made connection. You can build workflows inside Omniscient, and a developer can use the [API and webhooks](/developers/) to create a board item when a deal is won. (A webhook is an automatic message one app sends another.) If nobody on your team enjoys that kind of thing, Pipedrive or Close will be easier.
+There's no ready-made monday.com connection. Omniscient has its own workflows, and a developer can use the [API and webhooks](/developers/) to create a board item when a deal is won. (A webhook is an automatic message one app sends another.) If you don't have anyone to set that up, Pipedrive or Close will be easier.
 
-![A workflow in Omniscient with a trigger and the steps that follow it](/assets/blog/product/workflow.webp "A deal moves to Proposal, and the follow-up takes care of itself")
+![A workflow in Omniscient with a trigger and the steps that follow it](/assets/blog/product/workflow.webp "A workflow that starts when a deal moves to Proposal")
 
-There's also a Chrome extension that opens next to whatever page you're on. So when somebody says "should we call these people?", you open their website and check if anyone on your team already did.
+The Chrome extension opens beside the page you're on. When you visit a company's website, you can check whether anyone on your team has already been in touch:
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "See your history with a company while you're on its website")
+![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "Your team's history with a company, beside its website")
 
 Here are Omniscient's main features:
 
@@ -102,19 +95,19 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- Finds [new clients](/product/find-leads/) and writes to them
-- 750 verified contacts per seat each month, on the first plan
-- [Workflows](/product/workflows/) on every plan
+- **Starts before the first conversation:** It [finds new clients](/product/find-leads/) and contacts them, which none of your boards can do.
+- **Contacts are included:** Each seat comes with 750 verified contacts a month on the first plan.
+- **Automation from the first plan:** [Workflows](/product/workflows/) are on every plan, so follow-ups don't require an upgrade.
 
-Here are some cons:
+**Cons**
 
-- There's no ready-made monday.com connection
-- Everyone who logs in needs a paid seat, so your delivery team would stay in monday.com
-- Call notes and deal suggestions are on Pro, at $139
+- **The monday.com link needs a developer:** There's no app or ready-made Zap to switch on.
+- **No free viewers:** Everyone who logs in needs a paid seat, so your delivery team would stay in monday.com.
+- **Call notes cost more:** Notes and deal suggestions are on Pro, at $139 a seat.
 
-Overall, pick this one if your delivery team keeps asking what's next and you don't have an answer. If you've got enough clients and only the handover hurts, monday CRM will fix it for less.
+Choose Omniscient if your delivery team has capacity and your sellers need more people to contact. Three people pay $117 a month on Email, billed yearly. If you have enough clients and only want an easier handover, monday CRM does that for less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-monday&start=crm
@@ -124,13 +117,12 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - **Best for:** Teams that want sales and projects in the same place
 - **Pricing:** Starts at $12 per seat a month, billed yearly, from three seats
-- **What I like:** Your team already knows where the buttons are
 
-This is the first one I'd look at. monday CRM is a separate product on the same platform as your boards, with contacts, deals, quotes, and invoices. Nobody has to learn a new app, and you don't need Zapier in the middle.
+monday CRM is a separate product on the same platform as your boards. It adds contacts, deals, quotes and invoices, and your team already knows how the platform works. Sales and delivery share one system, so the handover doesn't depend on Zapier.
 
-It also has unlimited free viewers. So the people who build the booths can look at a deal without paying for a seat, as long as they don't need to change anything.
+It also includes unlimited free viewers. People who build the booths can look up a deal without a paid seat, as long as they don't need to change anything.
 
-You do want to pick your plan carefully, though. Basic doesn't list any automations and only allows five columns per board. That's company, contact, stage, value, close date, and you're done. Standard gives you 250 automations a month and an AI meeting notetaker, so that's where I'd start.
+Choose the plan carefully. Basic lists no automations and allows only five columns per board, which you'd fill with company, contact, stage, value and close date. Standard adds 250 automations a month and an AI meeting notetaker, so it's the better starting point for most teams.
 
 Here are monday CRM's main features:
 
@@ -143,31 +135,30 @@ Here are monday CRM's main features:
 - **AI credits:** 6,000 one-time credits to try the AI features
 - **24/7 support:** on every plan
 
-Here are some things I like about monday CRM:
+**Pros**
 
-- The same platform your team uses today
-- Seats start at three, which happens to fit our example perfectly
-- A notetaker and a meeting prep agent on Standard
+- **No new platform to learn:** Your team keeps the same layout and login it uses today.
+- **Free access for delivery:** Nine people could follow the deals without adding to the bill.
+- **AI for meetings on Standard:** The notetaker and meeting prep agent come with a $17 seat.
 
-Here are some cons:
+**Cons**
 
-- Basic stops at 1,000 active contacts and deals combined
-- Email sequences need Pro, at $28 a seat
-- Seats come in packs, so a fourth seller means paying for five
+- **Basic is limited:** It holds 1,000 active contacts and deals combined, with no automations listed.
+- **Sequences need Pro:** Automated email follow-ups start at $28 a seat.
+- **Seats come in packs:** A fourth seller means paying for five.
 
-Overall, go with this one if clients mostly come to you and you want the handover to be painless. Three people would pay $51 a month on Standard.
+monday CRM is the best option when clients mostly come to you and you want an easy handover. Three people pay $51 a month on Standard, billed yearly. If your sellers spend their day on outreach, a dedicated sales tool such as Pipedrive or Close gives them more to work with.
 
 ### 3. Pipedrive
 
-- **Best for:** Sellers who like boards, but want one that's only about deals
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** The ready-made Zaps go in both directions
+- **Best for:** Sellers who like boards and want one built for deals
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-If you enjoy dragging cards around in monday.com, you'll feel at home here. Each column is a stage and each card is a deal. The difference is that Pipedrive is built around getting the card to move. It can even turn a deal red when it's been sitting in one spot for too long.
+Pipedrive will feel familiar if you use monday.com. Each column is a sales stage, and each card is a deal. The difference is its focus on moving deals forward. It can turn a deal red when it has stayed in one stage too long, for example, so stalled sales are easy to see.
 
-Zapier has several ready-made recipes for the pair. A new deal in a certain stage can add an item to your board, and so can an updated deal. A new board item can also become a deal in Pipedrive.
+Zapier has several ready-made Zaps for the pair. A new or updated deal can add an item to your board, and a new board item can become a deal in Pipedrive.
 
-For the booth company, I'd set up just one: a won deal lands on the "Booths to build" board.
+The booth company would only need one to begin with: when a deal is won, create an item on the "Booths to build" board.
 
 Here are Pipedrive's main features:
 
@@ -180,28 +171,28 @@ Here are Pipedrive's main features:
 - **Forecast view:** your expected revenue by stage, from Growth
 - **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- It's easy to pick up if you already think in boards
-- Recipes for monday.com are ready to copy
-- No cap on contacts
+- **Short learning curve for board users:** Dragging deals between stages works much like your current boards.
+- **Ready-made Zaps in both directions:** You can copy the handover and adjust the fields.
+- **Highlights stalled deals:** Sellers can see which clients need attention without checking dates.
 
-Here are some cons:
+**Cons**
 
-- You'll have Zapier to pay for and look after
-- Lite doesn't have email sync or automations
+- **Needs Zapier for the link:** That's another service to pay for and maintain.
+- **Lite is basic:** Email sync and automations both start on Growth.
+- **Deals per seat are limited:** Lite allows 2,500 leads and deals per seat, including closed ones.
 
-Overall, it's my pick for a team that sells actively and wants to keep monday.com for the work. I couldn't confirm its current prices because the page blocks automated readers, so check them before you set a budget.
+Pipedrive is the best fit for a team that sells actively and wants to keep monday.com for delivery. Its prices aren't listed here because the pricing page couldn't be read, so check them before you set a budget.
 
 ### 4. HubSpot
 
 - **Best for:** Companies that get leads from their website and newsletters
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** Marketing and sales look at the same contact
 
-monday.com names HubSpot on its own integrations page as one of the tools you can connect for sales. Zapier adds more: a deal that changes stage can create an item, and a new form submission can create one too.
+HubSpot connects marketing and sales on one contact record. monday.com names it on its own integrations page, and Zapier adds more options. A deal that changes stage can create an item, and so can a new form submission.
 
-Say a trade show organizer fills in a form on your website on Sunday night. They're in HubSpot right away, your seller follows up, and the delivery team only hears about it once there's a booth to build.
+This suits companies whose sales begin online. Say a trade show organizer fills in your website form over the weekend. They're saved in HubSpot straight away, and your seller follows up on Monday. The delivery team gets an item only once the deal is won.
 
 Here are HubSpot's main features:
 
@@ -213,31 +204,30 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- It's on monday.com's own list of integrations
-- Two people can use it for free
-- Forms and chat are part of the free tools
+- **Listed by monday.com:** You can start from an official integration before adding any Zaps.
+- **Captures website leads:** Forms and chat are part of the free tools.
+- **Free for two people:** A small team can test it properly before paying.
 
-Here are some cons:
+**Cons**
 
-- Your third seller needs a paid plan
-- Sequences and forecasting start on Professional, from $100 a seat plus $1,500 for onboarding
-- That's two big platforms for somebody to look after
+- **Third seller needs a paid plan:** The free version stops at two users.
+- **Large step to Professional:** Sequences and forecasting cost from $100 a seat, plus $1,500 for onboarding.
+- **Two large platforms:** Someone has to manage settings, users and fields in both HubSpot and monday.com.
 
-Overall, choose HubSpot if marketing brings in most of your leads. Three people on Starter would pay $60 a month.
+HubSpot is a good choice if marketing brings in most of your leads. Three people pay $60 a month on Starter. If your clients come through referrals or direct outreach, you'd use little of what makes it different.
 
 ### 5. Close
 
 - **Best for:** Teams that sell over the phone
-- **Pricing:** Starts at $35 per user a month for a team, billed yearly
-- **What I like:** A move on your board can become a note in Close
+- **Pricing:** Starts at $35 per user a month for a team, billed yearly. Calls are charged on top
 
-Close puts calls, texts, and emails on one screen. If your sellers spend the morning on the phone, they'll like it a lot more than any board.
+Close is a sales CRM that puts calls, texts and emails on one screen. It's designed for sellers who contact many people each day.
 
-There's an app in its directory called Monday by StargateApps, which syncs your sales work between Close and monday.com. It's made by another company, so have a look at what it does and what it costs before you count on it.
+There are two ways to link it to monday.com. Close's directory lists Monday by StargateApps, which syncs sales work between the two. Another company makes it, so check its price and what it covers.
 
-My favorite recipe is on Zapier, though. When an item moves to another group on your board, Close gets a note. So your seller can call a client and say "it's being painted today" without interrupting the person holding the paintbrush.
+Zapier offers a useful option too. When an item moves to another group on your board, Close can add a note. A seller calling a client then knows that their booth has moved to painting without asking the delivery team.
 
 Here are Close's main features:
 
@@ -248,29 +238,30 @@ Here are Close's main features:
 - **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
 - **Chloe and AI Agents:** on every plan
 
-Here are some things I like about Close:
+**Pros**
 
-- Calling is on every plan
-- There's an app made for monday.com
-- Sellers can see progress without asking around
+- **Calling on every plan:** You don't need a separate phone system for your sellers.
+- **Project progress in the CRM:** Board changes can appear as notes beside the client's calls.
+- **A dedicated monday.com app:** You have a second option if Zapier doesn't cover what you need.
 
-Here are some cons:
+**Cons**
 
-- Calls, texts, and phone numbers are billed on top
-- Workflows need Growth, at $99 a user
-- The monday.com app comes from a third party
+- **Usage is billed separately:** Calls, texts and phone numbers add to the seat price.
+- **Workflows need Growth:** Automated follow-ups cost $99 a user.
+- **The app isn't made by Close:** For help with the sync, you'd contact StargateApps.
 
-Overall, it's a great choice if the phone is how you win work. Three people on Essentials would pay $105 a month, plus their calls.
+Close is a strong choice if most of your deals are won by phone. Three people pay $105 a month on Essentials, plus their calls. Teams that sell mainly by email will find Pipedrive a simpler fit.
 
 ### 6. Salesforce
 
 - **Best for:** Bigger companies with a separate sales department
-- **Pricing:** Starter is $25 per user a month, Pro Suite is $100
-- **What I like:** Sales and delivery can each keep their own tool
+- **Pricing:** Starter is $25 per user a month. Pro Suite is $100, billed yearly
 
-Salesforce is the other big CRM on monday.com's integrations page. The Zapier recipes go both ways too. A new Salesforce record can create an item, and a changed column on your board can update the record in Salesforce.
+Salesforce is built for complex sales teams, with several regions, managers and approval steps. It's also named on monday.com's integrations page, so sales and delivery can each keep the tool that suits them.
 
-One thing to ask about first: Salesforce's comparison table marks API access as not included on Starter, and it's a paid extra on Pro Suite. The API is how outside tools usually connect, so check that your plan can talk to monday.com before you sign anything.
+Zapier works in both directions. A new Salesforce record can create an item, and a changed column on your board can update the record in Salesforce.
+
+Confirm API access before you buy. The API is how outside tools usually connect. Salesforce's comparison table marks it as not included on Starter, and it's a paid extra on Pro Suite. Ask whether your plan can connect to monday.com.
 
 Here are Salesforce's main features:
 
@@ -282,29 +273,28 @@ Here are Salesforce's main features:
 - **API access:** a paid extra on Pro Suite
 - **Deal scoring and call insights:** from Core, at $195 a user
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- It can handle a really complicated sales team
-- Records and board items can update each other
-- Starter can be paid monthly
+- **Handles complex sales structures:** It can support several teams, regions and processes in one system.
+- **Two-way updates:** Records and board items can keep each other current.
+- **Flexible billing on Starter:** You can pay monthly while you decide whether it suits you.
 
-Here are some cons:
+**Cons**
 
-- Quotes and forecasting need Pro Suite
-- API access costs extra or isn't included on the smaller plans
-- You'll want someone whose job it is to look after it
+- **Quotes and forecasts need Pro Suite:** That's four times the price of Starter.
+- **API limits on lower plans:** The connection you want may cost extra or not be available.
+- **Ongoing administration:** Someone needs time each month to maintain it.
 
-Overall, it makes sense if you're growing into regions, managers, and approvals. For three people who build booths, it's like renting a stadium for a birthday party.
+Salesforce makes sense for a company that's adding sales managers and regions. Three people pay $75 a month on Starter. For a small team like the booth company, it brings more setup than benefit, and monday CRM or Pipedrive would be easier.
 
 ### 7. Zoho CRM
 
-- **Best for:** Three sellers and no budget
-- **Pricing:** Free for up to three users
-- **What I like:** The free plan includes workflow automation
+- **Best for:** Teams of up to three with no budget for a CRM
+- **Pricing:** Free for up to three users. [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html) for the paid plans
 
-Zoho gives you leads, contacts, and deals for free, for up to three people and 5,000 records. That's our whole sales team covered, with money left over for snacks.
+Zoho CRM's free plan covers leads, contacts and deals for three people, with up to 5,000 records. It also includes workflow automation, which few free CRMs offer.
 
-The monday.com link runs through Zapier and works in both directions. An updated record in Zoho can create an item on your board. And when a column changes on the board, it can update the record in Zoho.
+The monday.com link runs through Zapier and works in both directions. An updated record in Zoho can create an item on your board. When a column changes on the board, it can update the record in Zoho.
 
 Here are Zoho CRM's main features:
 
@@ -315,29 +305,28 @@ Here are Zoho CRM's main features:
 - **Sales forecasting:** from Standard
 - **AI agents, call transcripts, and writing help:** from Professional
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- Free for exactly three people
-- Zaps in both directions
-- Forecasting starts on the lowest paid plan
+- **Free for the whole sales team:** All three sellers in the example fit on the free plan.
+- **Two-way Zaps:** Sellers can see changes from the board as well as send deals to it.
+- **Forecasting on the first paid plan:** You won't need a top tier to estimate next quarter's sales.
 
-Here are some cons:
+**Cons**
 
-- There's a lot on the screen
-- The AI agents and call transcripts start on Professional
-- Standard only allows 10 custom fields per module, which is Zoho's word for a type of record
+- **No inbox connection on Free:** The comparison table lists it from Standard, so check this if your sellers work by email.
+- **AI starts on Professional:** Agents and call transcripts aren't on Free or Standard.
+- **Few custom fields on Standard:** You get 10 per module, Zoho's word for a type of record.
 
-Overall, start here if you want a real CRM for nothing and you don't mind an afternoon of setup.
+Zoho CRM is the best place to start if you want a proper CRM without paying for one, and you can spare an afternoon for setup. If a simpler layout matters more to you, compare it with Attio, which is also free for three people.
 
 ### 8. Attio
 
-- **Best for:** People who love how flexible monday.com is
-- **Pricing:** Free for three seats, then Plus is $40 a month with one seat
-- **What I like:** It builds your contact list from your inbox
+- **Best for:** People who value monday.com's flexibility
+- **Pricing:** Free for three seats. Plus is $40 a month with one seat and $35 for each extra one, billed yearly
 
-If you're the person who made all the boards at your company, you're going to enjoy Attio. You connect your email, and your people and companies show up on their own. Then you arrange them into lists and views however you like.
+Attio lets you arrange your data in lists and views of your own design, as you do with boards. Once you connect your email, it creates people and companies automatically, so you don't have to build the contact list yourself.
 
-The ready-made recipe on Zapier's page goes from monday.com to Attio: a new or changed item creates or updates a record. For the direction we care about, you'd make your own Zap. Attio has a trigger for updated records, so you'd start from there and add "create item" as the next step.
+The ready-made Zap goes from monday.com into Attio, where a new or changed item creates or updates a record. For the handover in the other direction, you'd build your own Zap. Attio has a trigger for updated records, so you'd start there and add "create item" as the next step.
 
 Here are Attio's main features:
 
@@ -349,31 +338,30 @@ Here are Attio's main features:
 - **Call intelligence:** recording and notes for your calls, from Pro
 - **Custom objects:** from Pro
 
-Here are some things I like about Attio:
+**Pros**
 
-- Free for three people, with 50,000 records
-- Contacts come in from your email
-- You can shape it a lot
+- **Large free plan:** Three people get 50,000 records, ten times as many as Zoho's free plan.
+- **Contacts added from email:** Your client list is started for you when you connect your inbox.
+- **Easy to reshape:** You can change lists and fields as your sales process develops.
 
-Here are some cons:
+**Cons**
 
-- You'd build the won-deal Zap yourself
-- Sequences and call notes need Pro, at $100 a month with one seat
-- It's very easy to spend a whole Friday rearranging it
+- **No ready-made handover:** You'll have to build and test the won-deal Zap yourself.
+- **Outreach and call notes need Pro:** They start at $100 a month with one seat.
+- **Partial email sharing on Free:** Teammates only see the subject lines of each other's emails.
 
-Overall, it's a lovely free option if somebody on your team likes setting things up. And if you already run on monday.com, I'm guessing somebody does.
+Attio is an excellent free option if someone on your team enjoys setting up tools. A fourth person would move you to Plus, at $145 a month for four, billed yearly. If you'd rather copy a finished connection, choose Pipedrive or Zoho CRM.
 
 ### 9. Streak
 
-- **Best for:** Sellers who never leave Gmail
-- **Pricing:** Pro+ is $69 per user a month, billed yearly
-- **What I like:** Progress on your board shows up in the seller's inbox
+- **Best for:** Sellers who work in Gmail all day
+- **Pricing:** Pro is $49 per user a month and Pro+ is $69, billed yearly. The Zapier link needs Pro+
 
-Streak puts your pipeline inside Gmail. The deals sit next to your emails, so there isn't a second tab for anyone to forget about.
+Streak adds a sales pipeline inside Gmail. Deals are shown next to your emails, so sellers can update them without opening another app.
 
-With Zapier, a changed column in monday.com can update a "box" in Streak, which is its word for a deal. So a client emails to ask where their booth is, and your seller sees "shipped" right there.
+With Zapier, a changed column in monday.com can update a "box" in Streak, which is its word for a deal. When a client emails to ask about their booth, your seller can see "shipped" beside the message and answer right away.
 
-That recipe only goes one way. If you'd like a won deal to create a board item too, test it during the 14-day trial.
+That Zap only goes one way. If you'd like a won deal to create a board item too, test it during the 14-day trial.
 
 Here are Streak's main features:
 
@@ -385,42 +373,42 @@ Here are Streak's main features:
 - **Contact enrichment:** fills in details about your contacts, on every paid plan
 - **AI credits:** 20 per user a month on Pro and 150 on Pro+, for things like deal summaries
 
-Here are some things I like about Streak:
+**Pros**
 
-- There's hardly anything new to learn
-- Board updates can reach the deal
-- Contacts and pipelines are unlimited on every paid plan
+- **Works where sellers already are:** The pipeline and the inbox share one screen.
+- **Project status beside the email:** Board updates can reach the deal through Zapier.
+- **No limits on records:** Contacts and pipelines are unlimited on every paid plan.
 
-Here are some cons:
+**Cons**
 
-- Zapier needs Pro+, so the $49 plan won't do it
-- Everybody on the team has to be on the same plan
-- The free plan has no pipelines
+- **Zapier needs Pro+:** The $49 plan doesn't include the connection.
+- **One plan for the whole team:** Everyone has to be on the same tier, so you can't upgrade only one person.
+- **No pipelines on Free:** The free version only includes email tools.
 
-Overall, it's a comfortable setup for a Gmail team that gets a lot of "how's it going?" emails. It's also the highest total here, at $207 a month for three people on Pro+.
+Streak is a comfortable choice for a Gmail team that answers many client questions about work in progress. It's also the highest total here, at $207 a month for three people on Pro+. Teams on Outlook should look elsewhere, since it's built for Gmail.
 
 ## How much does a CRM for monday.com cost?
 
-Here's what our three sellers would pay each month:
+This is what three sellers would pay each month:
 
 ![Monthly price for three sellers: Zoho CRM $0, Attio $0, monday CRM $51, HubSpot $60, Salesforce $75, Close $105, Omniscient $117, Streak $207](/assets/blog/best-crm-for-monday/three-people.svg)
 
-These are for the plan I'd look at first in each case: Standard for monday CRM, Starter for HubSpot and Salesforce, Essentials for Close, Email for Omniscient, and Pro+ for Streak. Pipedrive isn't in the chart because I couldn't confirm its prices.
+The chart uses the plan that best fits this setup in each case: Standard for monday CRM, Starter for HubSpot and Salesforce, Essentials for Close, Email for Omniscient, and Pro+ for Streak. Pipedrive isn't included because its prices couldn't be confirmed.
 
-Two costs don't show up here: Zapier, if your CRM needs it, and whatever you pay for monday.com today.
+Two costs aren't shown: Zapier, if your CRM needs it, and what you already pay for monday.com.
 
 ## How to send a won deal to a monday.com board
 
-You can set this up in an afternoon. I'd do it in this order:
+You can set this up in an afternoon. This order avoids most problems:
 
-1. **Ask the delivery team what they need.** It's usually a short list: client, what was sold, the start date, and who to call.
-2. **Add those as fields on your deal.** If the start date only exists in an email, the board will never see it.
-3. **Pick one trigger.** "Deal marked won" is a good one. If you start with "deal updated", you'll get a new item every time someone fixes a typo.
-4. **Match each field to a column.** Do this slowly. Swapping "budget" and "phone number" makes for a strange kickoff call.
-5. **Run a practice deal.** Win a pretend booth for your own company, and watch it land.
-6. **Write down who owns it.** Someone should notice if it stops working.
+1. **Ask the delivery team what they need.** It's usually a short list, such as the client, what was sold, the start date and who to call.
+2. **Add those as fields on your deal.** If the start date only exists in an email, it can't be sent to the board.
+3. **Pick one trigger.** "Deal marked won" works well. "Deal updated" would create a new item every time someone edits a detail.
+4. **Match each field to a column.** Check these carefully, because a budget sent to the wrong column can confuse the whole project.
+5. **Run a practice deal.** Mark a test deal as won, and confirm that every detail arrives.
+6. **Write down who owns it.** That person should check it regularly and fix it if it stops.
 
-If sellers keep asking how a job is going after a couple of weeks, that's when you set up the way back.
+If sellers still ask how jobs are going after a couple of weeks, add the connection in the other direction.
 
 ## Which CRM is best for monday.com?
 
@@ -428,16 +416,18 @@ It mostly depends on how you get your clients:
 
 ```graphic
 kind: rows
-# Which one sounds like you?
+# Which one fits your team?
 > Pick the row that's closest
-Clients come to you | [+ monday CRM] | You need a tidy list and an easy handover
+Clients come to you | [+ monday CRM] | You need organized records and an easy handover
 You email and call every day | [~ Pipedrive or Close] | You need a sales tool that can also create a board item
 You need more leads | [= Omniscient] | You need new people to talk to first
 ```
 
-If your boards already work and clients find you, get monday CRM and enjoy having one login. If you're chasing deals all day, Pipedrive is the better sales tool, and Close is better still if you do it by phone. Zoho CRM and Attio are both good ways to start for free.
+If your boards work well and clients find you, monday CRM keeps everything in one place. If you're pursuing deals every day, Pipedrive is the stronger sales tool, and Close is better if you do it by phone. Zoho CRM and Attio both let three people start for free.
 
-And if the "Booths to build" board is looking a little empty, try [Omniscient](/). It'll find you some companies that need one.
+If your sellers need more people to contact, try [Omniscient](/). It finds companies that match your best clients and helps you write to them.
+
+Start with the handover, since it's the part your whole team will notice. Once the first won deal appears on the right board by itself, you can build on it. Good luck with the setup!
 
 Here are a few more posts you might like:
 
@@ -448,13 +438,13 @@ Here are a few more posts you might like:
 Q: Is monday.com a CRM?
 A: monday.com is a work platform, and the company sells a separate product called monday CRM. You can make a simple client list on a normal board, but a CRM gives you deals, email, and sales tools as well.
 Q: Can monday.com integrate with HubSpot or Salesforce?
-A: Yes. monday.com names both on its integrations page. Zapier also has ready-made recipes for creating items from deals and records.
-Q: How do I send a won deal to a monday.com board?
+A: Yes. monday.com names both on its integrations page. Zapier also has ready-made Zaps for creating items from deals and records.
+Q: How do you send a won deal to a monday.com board?
 A: Use the deal stage as the trigger and "create item" as the action, in Zapier or in your CRM's own automation. Send the client's name, what they bought and the start date.
 Q: How much does monday CRM cost?
 A: It starts at $12 a seat each month when you pay yearly, with at least three seats. Automations start on Standard, at $17.
 Q: Is there a free CRM that works with monday.com?
-A: Zoho CRM and Attio are both free for three people, and HubSpot is free for two. All three have ready-made recipes for monday.com on Zapier.
+A: Zoho CRM and Attio are both free for three people, and HubSpot is free for two. All three have ready-made Zaps for monday.com on Zapier.
 ```
 
 ```cta
