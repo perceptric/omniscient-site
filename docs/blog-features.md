@@ -445,7 +445,7 @@ Source: https://www.apollo.io/pricing
 - **Email campaigns:** included on the free plan, sent from Gmail
 - **Pipeline tools:** manage deals and see who's engaging
 - **On paid plans:** connect Outlook or another email provider
-- **On Professional:** AI features, call recording, and advanced CRM connections
+- **On Professional:** AI features, advanced CRM connections, and the plan Apollo suggests for call recording
 
 ## Attio (free plan)
 

@@ -256,7 +256,7 @@ These are the most likely options:
 
 If the first option does everything you need, choose Day AI. If you also want new contacts, compare the $200 option with Omniscient at $156, because that's the point where Omniscient becomes the cheaper one.
 
-Before you add Turbo agents to save money, check what you want them to do. They can't look after your deals, which starts on Professional.
+Before you add Turbo agents to save money, check what you want them to do. They can't look after your deals, because pipeline work starts on Professional.
 
 Here's the same comparison for five people:
 

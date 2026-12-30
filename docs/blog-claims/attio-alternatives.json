@@ -1452,7 +1452,7 @@
       "id": "monday-team-of-9",
       "claim": "Nine people on monday CRM Standard pay $153 a month billed annually",
       "status": "supported",
-      "evidence": "9 x $17 = $153"
+      "evidence": "9 x $17 = $153, https://mondaycrm.ai/pricing"
     },
     {
       "id": "twenty-self-host-permissions",
