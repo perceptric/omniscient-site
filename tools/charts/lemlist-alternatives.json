@@ -1,9 +1,1 @@
-[{"file":"two-reps.svg","svgTitle":"What two reps pay a month","desc":"Monthly price for two reps: Instantly Growth $47, Salesforge Growth $96, Apollo Basic $98, Mailshake Sales Engagement $99, Omniscient Basic $100 with leads, NetHunt Business $120, Close Growth $218, lemlist Multichannel $218.","type":"bars","label":"2 reps, 150 new clinics, per month","title":"What two reps pay a month","rows":[
-{"label":"Instantly Growth","logo":"instantly.ai","value":47,"display":"$47"},
-{"label":"Salesforge Growth","logo":"salesforge.ai","value":96,"display":"$96"},
-{"label":"Apollo Basic","logo":"apollo.io","value":98,"display":"$98"},
-{"label":"Mailshake Sales","logo":"mailshake.com","value":99,"display":"$99"},
-{"label":"Omniscient Basic","logo":"tryomniscient.com","value":100,"display":"$100","hero":true},
-{"label":"NetHunt Business","logo":"nethunt.com","value":120,"display":"$120"},
-{"label":"Close Growth","logo":"close.com","value":218,"display":"$218"},
-{"label":"lemlist Multichannel","logo":"lemlist.com","value":218,"display":"$218"}]}]
+[{"file":"two-reps.svg","svgTitle":"What two reps pay a month","desc":"Monthly price for two reps: Instantly Growth $47, Omniscient Email $94, Salesforge Growth $96, Apollo Basic $98, Mailshake Sales Engagement $99, NetHunt Business $120, Close Growth $218, lemlist Multichannel $218.","type":"bars","label":"2 reps, 150 new clinics, per month","title":"What two reps pay a month","rows":[{"label":"Instantly Growth","logo":"instantly.ai","value":47,"display":"$47"},{"label":"Omniscient Email","logo":"tryomniscient.com","value":94,"display":"$94","hero":true},{"label":"Salesforge Growth","logo":"salesforge.ai","value":96,"display":"$96"},{"label":"Apollo Basic","logo":"apollo.io","value":98,"display":"$98"},{"label":"Mailshake Sales","logo":"mailshake.com","value":99,"display":"$99"},{"label":"NetHunt Business","logo":"nethunt.com","value":120,"display":"$120"},{"label":"Close Growth","logo":"close.com","value":218,"display":"$218"},{"label":"lemlist Multichannel","logo":"lemlist.com","value":218,"display":"$218"}]}]
