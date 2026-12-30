@@ -2,7 +2,7 @@
 title: "Attio API: What You Can Build and How to Start (2027)"
 slug: attio-api
 target_keyword: "attio api"
-meta_description: "The Attio API is on every plan, free included. Get a key, make your first two requests, see six things worth building, and avoid the mistakes that cause duplicates."
+meta_description: "The Attio API is on every plan, free included. Get a key, make your first two requests, see six things worth building, and avoid creating duplicate records."
 type: how-to
 topic: crm
 updated: 2026-12-30
@@ -15,7 +15,7 @@ The Attio API lets you move data between Attio and your other systems without an
 
 Below you can check whether you need the API, then create a key and send your first two requests. After that you'll find six projects worth building, the mistakes that most often cause trouble, and how webhooks work. You'll need to be able to run a command in a terminal, or have a colleague who can.
 
-**The Attio API is a REST API that lets your own code read and write the data in your Attio workspace, including companies, people, deals, lists, notes and meetings. For emails, you can read details such as who wrote and when, but the content is never returned. It's included on every plan, even Free. An admin creates a key under Workspace settings, Developers. You can read up to 100 times and write up to 25 times a second.**
+**The Attio API is a REST API that lets your own code read and write the data in your Attio workspace, including companies, people, deals, lists, notes and meetings. For emails, it only returns metadata (details about each message), without the content. It's included on every plan, even Free. An admin creates a key under Workspace settings, Developers. You can read up to 100 times and write up to 25 times a second.**
 
 ## Do you need the Attio API?
 

@@ -430,7 +430,7 @@ It's worth looking at this before you choose, because moving to a new CRM takes 
 
 Three CRMs aren't in the chart. Zoho CRM would cost four people $56 a month on Standard, and Bigin would cost $28 on Express. Brevo charges by the number of emails you send, so a price per person wouldn't be a fair comparison.
 
-Clarify's price stays the same when you hire. With the others, every new person adds a seat.
+Clarify's price stays the same when you hire. With the others in the chart, every new person adds a seat.
 
 Before you commit to any of them, test the export as well. Add three contacts and download them. If that works smoothly, you know you can take your data with you later.
 

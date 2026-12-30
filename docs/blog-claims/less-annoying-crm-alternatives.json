@@ -106,7 +106,7 @@
     },
     {
       "id": "features-sheet",
-      "claim": "Feature lists and limits for Nutshell, Capsule (60,000 contacts on Growth), Pipedrive (rotting deals, Nova), HubSpot (over 2,000 apps), Nimble (1,000 group emails per user a month, daily Q&A), Freshsales and Zoho CRM",
+      "claim": "Feature lists and limits for Nutshell, Capsule (60,000 contacts on Growth), Pipedrive (rotting deals, Nova), HubSpot (over 2,000 apps), Nutshell calendar sync with Google and Office 365, Nimble (1,000 group emails per user a month, daily Q&A), Freshsales and Zoho CRM",
       "status": "supported",
       "evidence": "docs/blog-features.md and docs/blog-tool-facts.md (vendor pages read December 26 to 29, 2026)"
     },

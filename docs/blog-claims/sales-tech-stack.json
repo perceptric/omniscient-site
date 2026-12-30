@@ -1,1 +1,72 @@
-{"evidence_scope": "Pricing pages of Salesforce, PandaDoc, lemlist, Fireflies, Calendly, Slack, Zapier and Omniscient, and a sample 24-person sales team", "checked": "2026-12-27", "claims": [{"id": "salesforce", "claim": "Salesforce Core is $195 per user a month billed annually and lists Slack Business+ as included", "status": "supported", "evidence": "https://www.salesforce.com/sales/pricing/"}, {"id": "pandadoc", "claim": "PandaDoc Business $49 per seat a month billed annually", "status": "supported", "evidence": "https://www.pandadoc.com/pricing"}, {"id": "lemlist", "claim": "lemlist Multichannel $87 per user a month billed yearly, with calling minutes and a dialer", "status": "supported", "evidence": "https://www.lemlist.com/pricing"}, {"id": "fireflies", "claim": "Fireflies Business $19 per seat a month billed annually", "status": "supported", "evidence": "https://fireflies.ai/pricing"}, {"id": "calendly", "claim": "Calendly Teams $16 per seat a month billed yearly", "status": "supported", "evidence": "https://calendly.com/pricing"}, {"id": "slack", "claim": "Slack Pro $7.25 per user a month billed annually", "status": "supported", "evidence": "https://slack.com/pricing"}, {"id": "zapier", "claim": "Zapier Team from $69 a month billed annually", "status": "supported", "evidence": "https://zapier.com/pricing"}, {"id": "omniscient", "claim": "Omniscient Pro $139 per seat a month billed yearly, 1,500 verified contacts a seat a month included; notes, briefs, forecasts and reports on Pro", "status": "supported", "evidence": "https://tryomniscient.com/pricing/"}, {"id": "math", "claim": "$4,680 + $686 + $522 + $456 + $384 + $174 + $69 = $6,971; about $290 per person; just under $84,000 a year; $174 + $64 + $76 + $245 = $559 a month, $6,708 a year; $6,412 after the audit; $3,336 + $441 + $320 + $174 = $4,271, close to $180 per person; $6,412 - $4,271 = $2,141", "status": "math", "evidence": "6,971/24 = 290.46; 6,971 x 12 = 83,652; 6,971 - 559 = 6,412; 5 x 49 = 245; 4 x 19 = 76; 4 x 16 = 64; 24 x 139 = 3,336; 4,271/24 = 177.96"}, {"id": "example", "claim": "Team of 24: 14 closers, six prospectors, three managers, one in operations; nine people send documents, 20 book meetings; nineteen rows; teams of 15 to 50; an hour becomes 15 minutes by March 1; minute 14; feature bought in 2024", "status": "example", "evidence": "Sample team worded as 'say you sell tracking devices'"}, {"id": "omniscient-new-sums", "claim": "Omniscient sums on the new plans: $6,412 - $4,271 = $2,141, about $2,100", "status": "math", "evidence": "$6,412 - $4,271 = $2,141, about $2,100. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"}]}
+{
+  "evidence_scope": "Pricing pages of Salesforce, PandaDoc, lemlist, Fireflies, Calendly, Slack, Zapier and Omniscient, and a sample 24-person sales team",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "salesforce",
+      "claim": "Salesforce Core is $195 per user a month billed annually and lists Slack Business+ as included; advanced forecasting, pipeline management and conversation intelligence on Core; lead scoring a paid extra",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (read December 30, 2026) and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "pandadoc",
+      "claim": "PandaDoc Business $49 per seat a month billed annually; quotes, approvals, content library; CRM integrations need usage credits or a paid add-on",
+      "status": "supported",
+      "evidence": "https://www.pandadoc.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "lemlist",
+      "claim": "lemlist Multichannel $87 per user a month billed yearly; 650M+ leads; LinkedIn and SMS automation; power and parallel dialers as add-ons; lead data enrichment sold as an add-on with credits",
+      "status": "supported",
+      "evidence": "https://www.lemlist.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "fireflies",
+      "claim": "Fireflies Business $19 per seat a month billed annually, unlimited storage, conversation intelligence",
+      "status": "supported",
+      "evidence": "https://fireflies.ai/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "calendly",
+      "claim": "Calendly Teams $16 per seat a month billed yearly; seats needed to host meetings; round robin",
+      "status": "supported",
+      "evidence": "https://calendly.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "slack",
+      "claim": "Slack Pro $7.25 per user a month billed annually",
+      "status": "supported",
+      "evidence": "https://slack.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "zapier",
+      "claim": "Zapier Team from $69 a month billed annually, with 2,000 tasks a month",
+      "status": "supported",
+      "evidence": "https://zapier.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Omniscient Pro $139 per seat a month billed yearly, 1,500 verified contacts a seat a month included; notes, briefs, forecasts and reports on Pro",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "math",
+      "claim": "$4,680 + $686 + $522 + $456 + $384 + $174 + $69 = $6,971; about $290 per person; just under $84,000 a year; $174 + $64 + $76 + $245 = $559 a month, $6,708 a year; $6,412 after the audit; $3,336 + $441 + $320 + $174 = $4,271, close to $180 per person; $6,412 - $4,271 = $2,141",
+      "status": "math",
+      "evidence": "6,971/24 = 290.46; 6,971 x 12 = 83,652; 6,971 - 559 = 6,412; 5 x 49 = 245; 4 x 19 = 76; 4 x 16 = 64; 24 x 139 = 3,336; 4,271/24 = 177.96"
+    },
+    {
+      "id": "example",
+      "claim": "Team of 24: 14 closers, six prospectors, three managers, one in operations; nine people send documents, 20 book meetings; teams of 15 to 50; an hour becomes 15 minutes by March 1; feature bought in 2024",
+      "status": "example",
+      "evidence": "Sample team worded as 'say you sell tracking devices'"
+    },
+    {
+      "id": "omniscient-new-sums",
+      "claim": "Omniscient sums on the new plans: $6,412 - $4,271 = $2,141, about $2,100",
+      "status": "math",
+      "evidence": "$6,412 - $4,271 = $2,141, about $2,100. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
+    }
+  ]
+}

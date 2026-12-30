@@ -6,6 +6,7 @@ RULES = [
     ("says we make Omniscient", r"\bwe (also )?(make|made|built|build|sell)\b.{0,60}(omniscient|CRM|one of these|product|tool)|\b(our|my) (own )?(CRM|product|tool|app|AI agent|own)\b|comes from us\b|we're the (maker|team)|\bon our side\b|\b(I'm|we're|I am|we are) .{0,20}biased|keep in mind that we make|(take|read) .{0,30}grain of salt"),
     ("claims independence or testing", r"\b(unbiased|impartial|independent review|no stake)\b|\b(we|I)('ve)? (personally )?(tested|tried|used) (it|this|them|every|each|all)\b"),
     ("first person", r"(?<![\w'])I('m|'d|'ve|'ll)?(?= (?!/O\b)[a-z])"),
+    ("says Omniscient has no AI credits", r"\bno AI credits\b|AI (in the price )?without credits|(no|n't have AI) credits to (count|track|think|keep)|not counting AI credits"),
     ("banned word", r"\b(quietly|delve|unlock|leverage|seamless(ly)?|robust|game-changer|supercharge|furthermore|moreover|obviously|let's dive)\b"),
     ("casual filler", r"\b(omg|lol|ka-ching|yikes|ugh|spoiler alert|believe me|trust me|congratulations|a ton of|super easy|okay, |please don't)\b"),
 ]
@@ -25,7 +26,8 @@ def check(path):
             m = re.search(pattern, line, re.I if name != "first person" else 0)
             if m:
                 out.append(f"  line {n}: {name}: ...{line[max(0, m.start() - 40):m.end() + 40]}...")
-    if sum(l.count("!") - len(re.findall(r"!\[", l)) for l in lines) > 1:
+    # Pictures (![...]) and spreadsheet references (Deals!F:F) aren't exclamation points.
+    if sum(len(re.findall(r"!(?!\[|\$?[A-Z]+\$?\d*[:,)]|\$?[A-Z]+\$?\d)", l)) for l in lines) > 1:
         out.append("  more than one exclamation point")
     joined = "\n".join(lines)
     if kind in ("best-of", "alternatives"):

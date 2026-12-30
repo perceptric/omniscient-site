@@ -369,12 +369,6 @@
       "evidence": "Sample size for the math"
     },
     {
-      "id": "emails-a-day",
-      "claim": "5,000 emails a month is more than 160 a day",
-      "status": "math",
-      "evidence": "5,000 / 31 = 161"
-    },
-    {
       "id": "features-lightfield",
       "claim": "Feature list: Email and Slack capture: for everyone with a capture seat; Meeting recording: with suggested updates to your records; Chat: ask questions about your records, even with a viewer seat; Email and LinkedIn sequences: on Growth; Prospecting and list building: on Growth; Enrichment: fills in missing details, on Growth; Account scores and buying signals: so you know who to contact first; Data migration: its team and an AI agent move your old CRM over for you; Shared credits: pooled across the team, with a hard cap if you want one; Two-way CRM sync and custom integrations: on Enterprise; Custom roles and audit logs: on Enterprise",
       "status": "supported",

@@ -5,110 +5,118 @@ target_keyword: "sales tech stack"
 meta_description: "What belongs in a sales tech stack, what a 24-person team pays for one, and a one-page audit that finds overlaps. With real list prices and a plan for changes."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "The six layers of a sales tech stack, the monthly bill for a 24-person team line by line, and an audit to run before you buy anything else."
 ---
 
 # Sales Tech Stack: The Complete Guide (2027)
 
-Ask a sales manager how many tools the team uses and you'll hear "six or seven". Ask the finance department and you'll get a spreadsheet with nineteen rows, one of which nobody can explain. It renews in March.
+A sales team's software tends to grow one purchase at a time. Each tool solves a real problem, but after a few years it's hard to say what everything costs, who uses it, or which tools do the same job.
 
-Nobody decided on nineteen. They arrived one at a time, each with a good reason and a free trial.
+This guide gives you a clear way to sort that out. You'll see the six layers a stack needs, what a 24-person team pays for one at list prices, and an audit you can finish in an afternoon. You'll also find advice on combining tools and changing your CRM.
 
-**A sales tech stack is all the software a sales team uses to find customers, talk to them, close deals and see how it's going. The CRM sits in the middle, and everything else should read from it or write to it.** A team of 20 or more usually needs six layers. It rarely needs more than one tool in each.
+**A sales tech stack is all the software a sales team uses to find customers, talk to them, close deals and see how it's going. The CRM sits in the middle, and everything else should read from it or write to it.** A team of 20 or more usually needs six layers, and one good tool in each is normally enough.
 
-This guide is for teams of about 15 to 50 salespeople. If you're smaller, a CRM, a calendar and some restraint will do.
+The guide is written for teams of about 15 to 50 salespeople. A smaller team can often manage with a CRM and a scheduling tool.
 
 ## The six layers
 
 ```graphic
 kind: cards
 # What each layer is for
-team | Customer record | Who we know and where each deal stands. The CRM
+team | Customer record | Who you know and where each deal stands. The CRM
 search | Finding | Companies and people who fit, with contact details
 mail | Reaching out | Emails and calls in a planned order
 call | Meeting | Booking, video, notes afterward
 doc | Closing | Quotes and signatures
-chart | Seeing | Forecast, reports and where deals get stuck
+chart | Reporting | Forecast, reports and where deals get stuck
 ```
 
-There's a seventh that isn't really a layer: the glue. Chat, and something that moves data between tools. If the glue is getting expensive, it's often a sign that there are too many things to stick together.
+You'll probably also pay for tools that connect the others, such as team chat and an app that moves data between products. If this connecting work is getting expensive, it may be a sign that you have more separate tools than you need.
 
-Here's a quick test for each layer. Ask three reps where they'd look for the last thing a customer said. If you get three answers, you've got a stack problem, however good the tools are.
+To check how well your layers work together, ask three reps where they'd look for the last thing a customer said. If you get three different answers, your customer history is split across too many places.
 
-## What a real-size stack costs
+## What a sales tech stack costs
 
-Say you sell tracking devices for van and truck fleets. There are 24 people in sales: 14 who close deals, six who find new ones, three managers and one person in operations who keeps the software alive.
+Say you sell tracking devices for van and truck fleets. You have 24 people in sales: 14 who close deals, six who find new ones, three managers and one person in operations who looks after the software.
 
-This is what you pay a month, at the list prices on each maker's site with yearly billing:
+Here's a typical stack at list prices with yearly billing, taken from each company's pricing page:
 
 | Tool | Layer | Seats | Price per seat | Per month |
 |---|---|---|---|---|
-| [Salesforce Core](https://www.salesforce.com/sales/pricing/) | Customer record, seeing | 24 | $195 | $4,680 |
+| [Salesforce Core](https://www.salesforce.com/sales/pricing/) | Customer record, reporting | 24 | $195 | $4,680 |
 | [PandaDoc Business](https://www.pandadoc.com/pricing) | Closing | 14 | $49 | $686 |
 | [lemlist Multichannel](https://www.lemlist.com/pricing) | Finding, reaching out | 6 | $87 | $522 |
 | [Fireflies Business](https://fireflies.ai/pricing) | Meeting | 24 | $19 | $456 |
 | [Calendly Teams](https://calendly.com/pricing) | Meeting | 24 | $16 | $384 |
-| [Slack Pro](https://slack.com/pricing) | Glue | 24 | $7.25 | $174 |
-| [Zapier Team](https://zapier.com/pricing) | Glue | One plan | $69 | $69 |
+| [Slack Pro](https://slack.com/pricing) | Team chat | 24 | $7.25 | $174 |
+| [Zapier Team](https://zapier.com/pricing) | Connecting tools | One plan | $69 | $69 |
 | **Total** | | | | **$6,971** |
 
-That's about $290 per person each month, or just under $84,000 a year.
+That's about $290 per person each month, or just under $84,000 a year. It may be good value if the tools help each closer win even one more deal a year. Still, it's worth knowing the total, because the cost is spread over seven invoices and few teams add them up.
 
-It isn't outrageous. If those tools help each of the 14 win one extra deal a year, they've probably paid for themselves. But no one in the company has seen that number, and that's the usual situation.
+### What each tool does, and where to be careful
 
-## The one-page audit
+- **Salesforce Core** is the CRM and the largest cost by far. It includes advanced forecasting, pipeline management and conversation intelligence, and it can be adapted to complex processes. You'll want someone on the team who can manage it, and lead scoring costs extra on this plan.
+- **PandaDoc Business** creates quotes and sales agreements, with approval steps and a content library. CRM integrations need usage credits or a paid add-on, so ask about that before you budget.
+- **lemlist Multichannel** combines a database of over 650 million leads with email, LinkedIn and SMS sequences. Its power and parallel dialers are paid add-ons, and lead enrichment uses credits that are sold separately.
+- **Fireflies Business** records, transcribes and summarizes meetings, with unlimited storage and conversation intelligence. Compare it with what your CRM plan already includes.
+- **Calendly Teams** lets buyers book time and shares meetings between reps. Everyone who hosts meetings through it needs a seat, but people who never host don't.
+- **Slack Pro** is team chat. Some CRM plans include Slack, so check for overlap.
+- **Zapier Team** moves data between apps. The $69 price covers 2,000 tasks a month, and the cost goes up as you run more.
 
-Do this once a year, about two months before your biggest renewal. It takes an afternoon.
+## A one-page audit of your stack
 
-For every tool, fill in one line:
+Plan to do this once a year, about two months before your largest renewal. That leaves time to change seat numbers or give notice. It should take an afternoon.
 
-| Question | Why you're asking |
+For each tool, answer these questions:
+
+| Question | Why it helps |
 |---|---|
-| Who owns it? | No name means no one will notice when it breaks |
-| How many people opened it last month? | Compare with how many you pay for |
-| Does something else we have do this? | Plans grow. The feature you bought in 2024 may be included now |
-| Does it write to the CRM? | If not, it's making a second truth |
-| When does it renew, and how much notice? | Put both in the calendar today |
-| What would break if it stopped tomorrow? | "Nothing" is a wonderful answer |
+| Who owns it? | Without an owner, problems can go unnoticed |
+| How many people opened it last month? | You can compare that with the seats you pay for |
+| Does something else we have do this? | Plans change, and a feature you bought in 2024 may now be included elsewhere |
+| Does it write to the CRM? | If it doesn't, customer data ends up in two places |
+| When does it renew, and how much notice is needed? | You can add both dates to your calendar |
+| What would stop working without it? | If the answer is "nothing", you can probably cancel |
 
-Run it on the fleet tracking team and four things come up:
+For the fleet tracking team, the audit finds four savings:
 
-1. **Slack is paid for twice.** Salesforce's page lists Slack Business+ as part of the Core plan. Ask your account manager to confirm, then stop paying for Pro. That's $174.
-2. **Calendly has 24 seats, and 20 people book meetings.** The managers and operations don't. That's $64.
-3. **Fireflies is the same story.** Four people never record anything. That's $76.
-4. **PandaDoc has 14 seats, and nine people send documents.** The other five ask someone else to do it. That's $245.
+1. **Slack is paid for twice.** Salesforce's pricing page lists Slack Business+ as part of the Core plan. Once the account manager confirms it, the team can cancel Slack Pro and save $174.
+2. **Calendly has more seats than hosts.** There are 24 seats, but only 20 people book meetings with buyers. Removing four saves $64.
+3. **Fireflies has unused seats.** Four people never record a meeting, which costs $76.
+4. **PandaDoc has unused seats too.** Of the 14 people with a seat, nine send documents. The other five cost $245.
 
 ![Bar chart of monthly savings: $245 from PandaDoc seats, $174 from Slack, $76 from Fireflies seats and $64 from Calendly seats](/assets/blog/sales-tech-stack/audit-savings.svg)
 
-Together that's $559 a month, or $6,708 a year, and no one had to change how they work. You'll nearly always find something like this. Start here before you talk about replacing anything.
+Together that's $559 a month, or $6,708 a year, and nobody has to change how they work. Start with savings like these before you consider replacing a tool, since they carry very little risk.
 
-## One tool per layer, or one for everything?
+## Separate tools or one platform?
 
-There are two honest answers.
+Both approaches can work, and each has a cost:
 
 ```graphic
 kind: cols
 # Separate tools or one platform?
-col: Best tool in each layer | [~ More to run]
-+ Each one is excellent at its job
+col: Best tool in each layer | [~ More to manage]
++ Each tool is strong at its own job
 + You can replace one at a time
 - Somebody has to connect them
-- Customer history is in five places
-col: One platform for most of it | [~ Less choice]
-+ One place to look and one bill
-+ AI can see the whole story
-- Some parts will be merely good
+- Customer history is spread over several tools
+col: One platform for most layers | [~ Less choice]
++ One place to look and one main bill
++ AI can use the full customer history
+- Some features will be less advanced
 - Leaving is a bigger decision
 ```
 
-I lean toward fewer tools, and AI is the reason. An assistant that can see the emails, the calls and the deal can tell you why the deal is stuck. One that only sees the calls can tell you that someone laughed at minute 14.
+For many teams, fewer tools is the better starting point, and AI is a growing reason for that. An assistant that can read the emails, calls and deal details can explain why a deal has stalled. One that only has access to call recordings will miss what was agreed by email.
 
-The exception is the layer you win with. If your six prospectors are the engine of the company, let them have the best tool there is, and make it write to the CRM.
+There's a good case for a specialist tool in the layer that matters most to your results. If your six prospectors bring in most of the new business, choose the best outreach tool for them and make sure it writes to the CRM.
 
-### What it looks like with fewer tools
+### The same team on a combined platform
 
-**[Omniscient](/)** is ours, and it covers most of the six layers: the customer record, finding, reaching out by email and LinkedIn, notes and briefs around meetings, and forecasts and reports. Pro is $139 per seat. The same team would pay:
+**[Omniscient](/)** is an agentic CRM that covers several of these layers: the customer record, lead finding, outreach by email and LinkedIn, meeting notes and briefs, and forecasts and reports. Those meeting and forecast features are on Pro, at $139 per seat a month billed yearly. After the audit, the team would pay:
 
 | Tool | Seats | Per month |
 |---|---|---|
@@ -118,49 +126,62 @@ The exception is the layer you win with. If your six prospectors are the engine 
 | Slack Pro | 24 | $174 |
 | **Total** | | **$4,271** |
 
-That includes 1,500 verified contacts per seat each month. Slack is back on the bill, since it no longer comes with the CRM.
+This includes 1,500 verified contacts per seat each month. Slack is listed again because it no longer comes with the CRM.
 
-![An answer from Otto in Omniscient about which deals need attention this week](/assets/blog/product/otto-deals-this-week.webp "When emails, calls and deals share one place, you can ask about all of them at once")
+![An answer from Otto in Omniscient about which deals need attention this week](/assets/blog/product/otto-deals-this-week.webp "Otto in Omniscient, answering a question about which deals need attention")
 
-After the audit, the first stack costs $6,412, so the difference is about $2,100 a month. It isn't the whole story. We don't have a phone dialer, and lemlist does. And Salesforce does things we don't: complicated approval chains, custom apps, a very deep app store. If you have an administrator, processes built over ten years and other departments working in it, stay. Do the audit and keep the savings. Moving makes sense if you use it as an address book with a forecast, and many teams do.
+After the audit, the original stack costs $6,412, so the difference is about $2,100 a month. Price is only part of the decision, though.
 
-## How to add a tool without regretting it
+**Reasons to choose the combined stack**
 
-Most stacks go wrong at the moment of buying. So here's a rule I'd put on the wall: **every new tool needs an owner, a number and an end date.**
+- **One customer history:** Emails, meetings and deals are saved to the same record, and reps can ask questions across all of them.
+- **Fewer connections to maintain:** Lead finding, outreach and the CRM don't need syncing.
+
+**Reasons to stay with Salesforce and separate tools**
+
+- **Complex processes:** Salesforce suits companies with detailed approval steps, custom apps and several departments working in one system.
+- **Phone sales:** Omniscient has no phone dialer. lemlist offers one as an add-on.
+- **Track record:** Omniscient is a newer product, and moving a team of 24 takes time and training.
+
+If you have an administrator and processes built up over years, keep Salesforce and take the audit savings. A move makes more sense if your team mainly uses it to store contacts and view a forecast.
+
+## How to add a new tool
+
+A little preparation helps you avoid tools that nobody uses a year later. Give every new tool **an owner, a target and a decision date**, then follow these steps:
 
 ```steps
-1. Write down the problem in one sentence: "Reps spend an hour a day writing up calls." Not "we need conversation intelligence".
-2. Check what you already have: Look at the plan you're on and the one above it. It's the cheapest tool you'll ever buy.
-3. Pick a number and a date: "An hour becomes 15 minutes by March 1."
-4. Try it with four people for a month: Two who love new things and two who don't. The second pair is your real test.
-5. Decide on the date: Did the number move? Roll it out and switch off whatever it replaces, in the same week.
+1. Describe the problem in one sentence: For example, "Reps spend an hour a day writing up calls." A specific problem makes tools easier to compare.
+2. Check what you already have: Look at your current plan and the one above it. An upgrade can cost less than a new tool.
+3. Set a target and a date: For example, "An hour becomes 15 minutes by March 1."
+4. Try it with four people for a month: Include two who enjoy new software and two who don't, so you see how the whole team is likely to react.
+5. Decide on the date: If you reached the target, roll it out and cancel the tool it replaces in the same week.
 ```
 
-People skip the last part of step 5. The old tool stays on "just in case", and that's how you get to nineteen.
+The end of step 5 is easy to miss. If the old tool stays active, you pay for both and your data is split between them.
 
-## Changing the CRM itself
+## How to change your CRM safely
 
-It's the only layer where a change hurts. A few things that make it hurt less:
+Replacing the CRM affects everyone, so it needs more planning than any other layer. These steps reduce the disruption:
 
-- **Never in the last month of a quarter.** Everybody will remember, for years.
-- **Clean before you move.** Leave behind anyone you haven't spoken to in three years.
-- **Move one team first.** The six prospectors, say, for four weeks.
-- **Set a switch-off date for the old one** and mean it. Two CRMs is worse than either.
-- **Keep an export** of the old data somewhere safe. You'll need it once, for something odd.
+- **Avoid the last month of a quarter.** Your team will be busy closing deals and won't have time to learn a new system.
+- **Clean your data first.** Consider leaving out contacts you haven't spoken to in three years.
+- **Move one team at a time.** You could start with the six prospectors for four weeks and fix any problems before the rest follow.
+- **Set an end date for the old CRM.** Running two for long means neither has the full picture.
+- **Keep an export of the old data.** You may need to look something up later.
 
-## Signs your stack is too big
+## Signs that your stack is too large
 
-- New hires need more than two days to get all their logins.
-- There's a document called "Which tool for what".
-- Two reports of the same number disagree, and the meeting is about which is right.
-- The operations person says "it should sync overnight" a lot.
-- Reps keep a private spreadsheet. That's the big one. They've built the tool they needed, and you're not paying for it, but you are paying for all the others.
+- New hires need more than two days to get access to everything.
+- You keep a document that explains which tool to use for what.
+- Two reports show different figures for the same thing.
+- People often have to wait for data to sync between tools.
+- Reps keep their own spreadsheets. Ask them what's in there, because it shows what the official tools are missing.
 
 ## Conclusion
 
-The best sales tech stack is one that your reps could draw on a napkin. Six boxes, a CRM in the middle, a name next to each.
+A good sales tech stack covers the six layers with as few tools as possible, and everyone knows where to find a customer's history. The best next step is the audit: list your tools, note who uses each one, and check for overlaps before the next renewal.
 
-Before your next demo, spend an afternoon on the audit. You'll almost certainly find a tool you're paying for twice, and possibly the row that no one can explain. If the CRM turns out to be the weak spot, start with [the best AI CRMs](/blog/best-ai-crm/) or, if you sell software, [the best CRMs for B2B SaaS](/blog/best-crm-for-b2b-saas/).
+If you find that the CRM is the weak point, compare [the best AI CRMs](/blog/best-ai-crm/) or, if you sell software, [the best CRMs for B2B SaaS](/blog/best-crm-for-b2b-saas/). We hope the audit saves you some money and your team some time.
 
 ```faq
 Q: What is a sales tech stack?
@@ -168,11 +189,11 @@ A: All the software a sales team uses together: usually a CRM in the middle, plu
 Q: What should a sales tech stack include?
 A: Six things: a customer record, a way to find leads, outreach, meeting tools, quotes and signatures, and reporting. One product can cover several of these.
 Q: How much does a sales tech stack cost?
-A: It depends on the CRM more than anything. A 24-person team with a large CRM and six other tools comes to about $290 per person a month at list prices. With one platform for most of it, the same team can be closer to $180.
+A: It depends mostly on the CRM. A 24-person team with a large CRM and six other tools comes to about $290 per person a month at list prices. With one platform for most of it, the same team can be closer to $180.
 Q: How many tools should a sales team use?
-A: As few as cover the job. For most teams that's between four and seven. If no one can say who owns a tool, it's one too many.
+A: As few as cover the job. For most teams that's between four and seven. If no one can say who owns a tool, check whether you still need it.
 Q: How often should you review your sales tech stack?
-A: Once a year, about two months before your largest renewal. Check who uses each tool, what overlaps and what would break without it.
+A: Once a year, about two months before your largest renewal. Check who uses each tool, what overlaps and what would stop working without it.
 ```
 
 ```cta

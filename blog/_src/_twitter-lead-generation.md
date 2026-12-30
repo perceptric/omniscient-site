@@ -86,7 +86,7 @@ Say a studio owner posts, "Does anybody understand tax on Steam income?" Here ar
 
 | Weak reply | Better reply |
 |---|---|
-| "Hi! I'm a bookkeeper for game studios. Check my profile!" | "Start with your sales report: does it show the amount before or after Valve's share? It's easy to record the wrong one. If you tell me your country, I can say which form comes next." |
+| "Bookkeeper for game studios here. Check my profile!" | "Start with your sales report: does it show the amount before or after Valve's share? It's easy to record the wrong one. If you tell me your country, I can say which form comes next." |
 
 The better reply gives the person something they can use, then asks for one detail that keeps the conversation going. Other people with the same question can read it too, so a single good answer may bring in more than one lead.
 
@@ -106,7 +106,7 @@ Then update your profile, because people will visit it after they read a good re
 
 New funding, a new job, a first employee or a launch often leads a company to look for new tools or outside help. A post about one of these gives you a reason to get in touch.
 
-Lead with something helpful. When a studio announces its launch date, Lena could write: "Congratulations on the date! One tip for launch month: download the sales report in the first week, while it's easy to check the numbers." Her advice is useful right away, and it shows what she does without a pitch.
+Lead with something helpful. When a studio announces its launch date, Lena could write: "Great to see a date for the launch. One tip for launch month: download the sales report in the first week, while it's easy to check the numbers." Her advice is useful right away, and it shows what she does without a pitch.
 
 ## When to send a private message
 

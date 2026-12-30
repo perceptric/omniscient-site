@@ -74,7 +74,7 @@ Chiara now knows that a real person has her request and when she'll hear more. T
 
 When someone asks for information, it's tempting to send all of it: the catalog, the fabric guide and the full price list. Most of it won't apply to them, and they'll have to find the useful part themselves.
 
-A couple of questions first will help you send the right thing. Here's what you could write to the hotel group:
+A couple of questions first will help you send the right thing. If the hotel group doesn't pick up when you call, here's what you could write:
 
 > Hi Chiara,
 >
