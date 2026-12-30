@@ -85,6 +85,72 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-11x",
+      "claim": "Inbound answers by voice or chat in under a minute and calls back a form in under 60 seconds, 24/7; qualifies, books, routes or transfers live; recordings and transcripts; follow-up by SMS, email and WhatsApp; Outbound with a 400M contact database, research, email and social messages; two-way CRM sync; runs in 2 weeks; a voice demo on the site; no prices",
+      "status": "supported",
+      "evidence": "https://www.11x.ai/inbound and https://www.11x.ai/outbound (read December 30, 2026)"
+    },
+    {
+      "id": "features-agentforce",
+      "claim": "Ranks prospects, researches and writes outreach; greets website visitors and creates leads; updates Stage and Next Steps in suggestive or autonomous mode with source context; role-play; quotes; Slack; Foundations $0; $500 per 100,000 (100k) Flex Credits; a standard action is 20 credits; or $2 per conversation",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/agentforce/pricing/ and https://www.salesforce.com/sales/ai-sales-agent/ (read December 30, 2026)"
+    },
+    {
+      "id": "agentforce-action",
+      "claim": "$500 / 100,000 x 20 = $0.10, 10 cents an action",
+      "status": "math",
+      "evidence": "https://www.salesforce.com/agentforce/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "features-clay",
+      "claim": "Claygent with a reasoning trace, natural-language prompts and scheduled runs; 150+ data providers; unlimited seats; Flex $50 a month; Launch from $185; native email campaigns on paid plans; CRM sync from Growth at $495",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing and https://www.clay.com/claygent (read December 30, 2026)"
+    },
+    {
+      "id": "features-outreach",
+      "claim": "Research, Revenue, Personalization, Deal and Meeting Prep agents; live coaching cards; dialer; forecasting on Pro; seats plus AI credits, from 10,000 on Essentials to 100,000 on Pro; no prices",
+      "status": "supported",
+      "evidence": "https://www.outreach.ai/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "features-gong",
+      "claim": "Captures and analyzes calls and emails; agents for deal risk, pipeline review and coaching; forecasting; Engage; custom agents in plain English; 300+ integrations; per-user licenses plus a platform fee",
+      "status": "supported",
+      "evidence": "https://www.gong.io/pricing and https://www.gong.io/platform (read December 30, 2026)"
+    },
+    {
+      "id": "hs-price",
+      "claim": "The prospecting agent costs $1 for each lead it recommends outreach for, on Starter, Professional and Enterprise; signals include funding, leadership changes and site visits; drafts in each rep's voice; custom agents use HubSpot Credits",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales/ai-prospecting-agent (read December 30, 2026)"
+    },
+    {
+      "id": "hs-month",
+      "claim": "30 leads x $1 = $30",
+      "status": "math",
+      "evidence": "the price above"
+    },
+    {
+      "id": "example-cleaning",
+      "claim": "An office cleaning company, Dana, offices with 50 to 200 people, 1,000 companies, 20 offices, 14 people on a Thursday, nine years, 20% and 40% off, a hospital deal",
+      "status": "example",
+      "evidence": "examples in the post"
+    },
+    {
+      "id": "features-apollo",
+      "claim": "Feature list: Contact database: search for people and companies to sell to; Email campaigns: on every plan, though Free only sends from Gmail; Shared credits: use them for emails and phone numbers, on every plan; Deal pipelines: track deals next to your outreach; CRM connections: works with Salesforce and HubSpot; Outlook and other email providers: on paid plans; Call recording: on every plan, with more minutes from Professional; AI notes on your calls: from Professional",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Email tracking: get a notification when someone opens your email; Email templates: save your best emails and share them with your team; Meeting links: let people book a time on your calendar; App marketplace: connects to over 2,000 apps; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

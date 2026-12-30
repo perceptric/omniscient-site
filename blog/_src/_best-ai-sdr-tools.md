@@ -5,171 +5,262 @@ target_keyword: "ai sdr tools"
 meta_description: "Compare 8 AI SDR tools that find leads, write first emails and book meetings. See how much freedom each takes, what it costs and what it does to your name."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "An AI SDR can write to 1,000 strangers by lunch. The question is whether you'd like it to. We compare 8, and do the sums on a meeting."
+updated: 2026-12-30
+summary: "8 AI SDR tools compared, plus the math on what one meeting costs and how to keep people happy to hear from you."
 ---
 
 # 8 Best AI SDR Tools in 2027
 
-An SDR is the person who writes to people who've never heard of you. All day. They get ignored, they get "please remove me", and once a week someone says, "Actually, tell me more." It's a hard job, and most people do it for about a year before they ask for a different one.
+Imagine you had to knock on 1,000 doors.
 
-So of course everybody wants a machine to do it.
+You'd need better shoes, for a start. You'd get through maybe 40 a day, and by the second week you'd have a system. You'd skip the house with the angry goose. You'd notice that people are friendlier after lunch. And you'd stop opening with that joke, because it hasn't worked once.
 
-The machines can. An AI SDR finds the people, reads their website, writes each one a decent email, follows up twice and puts the interested ones in your calendar. It doesn't get sad.
+An AI SDR knocks on all 1,000 doors before lunch. It doesn't need shoes, and it isn't scared of the goose.
 
-It also doesn't get embarrassed. And that's the part to think about, because it's your name at the bottom.
+But every one of those doors hears your name. So the big question with these tools is what happens when they're wrong, because a person learns something at door number 12, and a robot may carry on with the joke.
 
-We compared 8 for a company with one or two salespeople. Ours is one of them.
+SDR is short for "sales development representative". It's the person who writes to people who've never heard of you, gets ignored a lot, and books a meeting when somebody finally says yes. An AI SDR is software that does that job, or some of it.
 
-## Do you even need one?
+In this post, I'll go over the 8 best AI SDR tools for a small company, and how much each one does by itself. We'll also work out what one meeting costs, which is a fun bit of math.
 
-Three questions. Be strict with yourself.
+One quick note before we start: we make Omniscient, one of the eight. It's sixth on the list, and I'll tell you who it's not for.
+
+## Do you need an AI SDR?
+
+Say you make delivery software for bakeries. Before you send a robot to every bakery in the country, I'd ask yourself three things:
 
 ```graphic
 kind: rows
-# Before you hire a robot
-Have strangers ever bought from you? | [+ Yes: go on] | If not, no robot will fix that. Call twenty people yourself
-Can you say who buys in one sentence? | [+ Yes: go on] | "Bakeries with 3+ shops." Not "anyone who needs growth"
-Can you handle ten calls a week? | [+ Yes: go on] | Meetings you turn up late to are worse than none
+# Are you ready for one?
+> Three quick questions
+Has a stranger ever bought from you? | [+ Yes, go on] | If not, call 20 bakeries yourself first. You'll learn what to say
+Can you describe your buyer in one sentence? | [+ Yes, go on] | "Bakeries with three or more shops" works. "Food businesses" is too wide
+Do you have time for the meetings? | [+ Yes, go on] | It's no fun to book ten calls and miss four
 ```
 
-Three times yes? Lovely. Read on.
+If you said yes three times, you're ready. If you got stuck on the first one, that's completely normal, and it's cheaper to find out now.
 
-## The 8 best AI SDR tools
+## What to look for in an AI SDR tool
+
+Here's what I'd check:
+
+- **How much it does alone:** Some tools show you every list and every draft. Others can run by themselves. Decide which one lets you sleep.
+- **Where the people come from:** Most have their own database, and you pay for contacts with credits.
+- **How it sends:** New email addresses need to start slowly, or your emails land in spam. This is called warm-up, and good tools help with it.
+- **Who it leaves alone:** It should be able to skip your customers and the people you're already talking to.
+- **What happens after "yes":** And after "maybe". Lots of people will say maybe.
+
+## 8 best AI SDR tools in 2027
+
+These are the best AI SDR tools:
+
+```tools
+Tool | Domain | How much it does alone | Starting price | Best for
+Salesforge's Agent Frank | salesforge.ai | All of it, or with you | [$48/month](https://www.salesforge.ai/pricing), plus Frank | Handing over the whole job
+11x | 11x.ai | Research and writing. Your reps call | [Ask for a price](https://www.11x.ai/) | Larger teams
+Instantly | instantly.ai | Finds people and drafts | [$47/month](https://instantly.ai/pricing) | Trying the idea
+Apollo | apollo.io | Shows you lists and drafts | [$0](https://www.apollo.io/pricing) | Checking each step
+lemlist | lemlist.com | Suggests who and when | [$55/month](https://www.lemlist.com/pricing) | Good timing
+Omniscient | tryomniscient.com | Finds, writes, and sorts replies | [$39/seat/month](/pricing/) | Remembering the maybes
+Salesforce Agentforce | salesforce.com | You choose | [$0 to start](https://www.salesforce.com/agentforce/pricing/) | Teams on Salesforce
+Clay | clay.com | Whatever you build | [$0](https://www.clay.com/pricing) | People who like building
+```
 
 ### 1. Salesforge's Agent Frank
 
-**Best for:** handing over the whole job
+- **Best for:** Companies that want to hand over the whole job
+- **Pricing:** Salesforge starts at $48 a month. Agent Frank costs extra, and you'll need a demo to get him
+- **What I like:** You can keep him on a short lead and let go later
 
-Frank has a name, a mailbox and an account manager. You upload what you sell, he finds people, writes, follows up and books. He works on autopilot, or in co-pilot mode, where you approve each message. Start with co-pilot. You'll learn what he thinks you do for a living.
+I do enjoy that he's called Frank. It sounds like someone who's been in sales for thirty years and has a favorite diner.
 
-You can only get Frank after a demo.
+Frank finds people, writes to them, follows up, and books meetings. He has two settings. In co-pilot, he works with you. In auto-pilot, he gets on with it.
 
-**Pros:**
+Salesforge says he suits deals worth $5,000 to $100,000. So if your bakery software costs $50 a month, he may be more robot than you need.
 
-- Does everything up to the meeting
-- Autopilot or you approve
-- Brings his own mailboxes and warm-up
+He's billed every three months, and you pay $0.25 for each contact above 2,000 a month. You also get an account manager, who's a real person.
 
-**Cons:**
+Here are the main features you get with Salesforge and Agent Frank:
 
-- Demo first
-- Billed for three months at a time
-- Best for sales worth $5,000 or more
+- **Co-pilot and auto-pilot:** choose how much he does alone
+- **Finding and contacting leads:** he does the search and the writing
+- **Meeting booking:** interested people go to your calendar
+- **Unlimited senders:** connect as many email addresses as you like
+- **Account manager:** someone to help you with Frank
 
-**Pricing (Salesforge itself, billed monthly):**
+Here are some things I like about Agent Frank:
 
-- Pro: [$48/month](https://www.salesforge.ai/pricing)
-- Growth: $96/month
-- [Agent Frank](https://www.salesforge.ai/pricing) is priced by contacts, on top
+- It's the closest thing here to hiring somebody
+- You can start in co-pilot
+- You get a person to call
+
+Here are some cons:
+
+- You can't try him without a demo
+- You pay for three months at a time
+- He's made for bigger deals
+
+Overall, look at Frank if one new customer is worth thousands to you and nobody on your team has time to prospect. If you'd like to try the idea first, Instantly or Apollo is a gentler start.
 
 ### 2. 11x
 
-**Best for:** larger teams, and anyone with a phone to answer
+- **Best for:** Larger teams that also make calls
+- **Pricing:** Ask for a price
+- **What I like:** Your reps get the research before they dial
 
-11x finds companies that look ready, writes to each contact by hand, so to speak, and hands your team a research page before they dial. It can also call people back who fill in your form, in under a minute.
+11x splits the job in two. Its outbound agent finds companies, researches each person, and writes the emails and social messages. Then your reps make the calls, with a page of research in front of them. They'll know the bakery opened a fourth shop before they say hello.
 
-**Pros:**
+There's also an inbound agent that answers new leads by voice or chat, in under a minute. If somebody fills in your form at 5 AM (bakers do that), they get an answer.
 
-- Email, social and phone in one plan
-- Spots who's on your website
-- Running in about two weeks
+Here are 11x's main features:
 
-**Cons:**
+- **Outbound agent:** research, emails, and social messages
+- **400M contacts:** its own database
+- **Research for calls:** on the screen before you dial
+- **Website visitors:** see who's been looking
+- **Inbound agent:** answers by voice or chat, and books meetings
+- **Objection handling:** help with the "we already have something" replies
+- **CRM sync:** in both directions
 
-- No prices on the site
-- More than a two-person team needs
-- You'll need plenty of leads
+Here are some things I like about 11x:
 
-**Pricing:**
+- People still make the calls
+- It covers leads that come to you as well
+- They say it's running in about two weeks
 
-- [You ask for a price](https://www.11x.ai/)
+Here are some cons:
+
+- No prices on the website
+- You need enough leads to keep it busy
+- It's a lot for a team of two
+
+Overall, it's a good choice if you've got a few reps and you'd like them to spend their day talking. For one founder with a list of 200 bakeries, it's too much.
 
 ### 3. Instantly
 
-**Best for:** the cheapest way to try the idea
+- **Best for:** Trying an AI SDR without a sales call
+- **Pricing:** $47 a month for 5,000 emails, and leads cost extra
+- **What I like:** It works out what you sell from your website
 
-Paste in your website address. Its agent works out what you sell, finds people and starts drafting. It takes about 30 seconds, and then you should spend an hour checking what it understood. Instantly's real strength is sending: many mailboxes, warmed up slowly, so you don't end up in spam.
+You give Instantly your website address. About 30 seconds later, its sales agent has an idea of what you sell and who might want it, and it can start on the emails.
 
-**Pros:**
+I'd spend a good hour checking that idea. If your homepage says "fresh routes every morning", you don't want it writing to hiking clubs.
 
-- Quick start
-- 450 million leads to search
-- As many mailboxes as you like
+Sending is where Instantly is strongest. You can connect as many email accounts as you like, and it warms them up for you. The higher plans go up to 500,000 emails a month. That's more bakeries than there are bakers, so please don't.
 
-**Cons:**
+Here are Instantly's main features:
 
-- The clever reply agent is on a higher plan
-- Leads are paid for with credits
-- Very easy to send too much
+- **AI Sales Agent:** learns about your business from your website
+- **Unlimited email accounts:** with warm-up, on every plan
+- **450M+ leads:** paid for with separate credits, from $47 a month
+- **A/Z testing:** try different versions of an email
+- **AI Reply Agent:** answers replies, on a bigger bundle
+- **Built-in CRM:** from Hypergrowth, at $107 a month
 
-**Pricing:**
+Here are some things I like about Instantly:
 
-- Growth: [$47/month](https://instantly.ai/pricing), 5,000 emails
-- Hypergrowth: $107/month, 125,000 emails
-- Light Speed: $358/month
+- You can start today
+- The price is on the website
+- Warm-up is included
+
+Here are some cons:
+
+- With leads, you're looking at $94 a month or more
+- The Reply Agent comes with a $194 bundle
+- It makes it very easy to send too many emails
+
+Overall, this is a good way to find out if cold email works for you. Start small, even though the plan says you don't have to.
 
 ### 4. Apollo
 
-**Best for:** staying in charge
+- **Best for:** People who like to check things first
+- **Pricing:** Free plan, then from $49 per seat a month billed yearly
+- **What I like:** The free plan doesn't run out
 
-Apollo's agent works more like a good junior. It suggests this week's list and waits. It writes drafts and waits. You say yes. It's slower than Frank, and your name stays cleaner.
+Apollo's agent is like a careful new coworker. It finds bakeries that fit, then sends you the list. You say yes, no, or "not that one, that's my cousin". Then another agent drafts the emails for you to review.
 
-**Pros:**
+It takes a bit more of your time than the others. But you'll see every mistake before a baker does, and in the first month that's worth a lot.
 
-- You approve at each big step
-- Its own database
-- Free plan
+Here are Apollo's main features:
 
-**Cons:**
+- **Contact database:** search for people and companies to sell to
+- **Email campaigns:** on every plan, though Free only sends from Gmail
+- **Shared credits:** use them for emails and phone numbers, on every plan
+- **Outlook and other email providers:** on paid plans
+- **Deal pipelines:** track deals next to your outreach
+- **CRM connections:** works with Salesforce and HubSpot
+- **Call recording:** on every plan, with more minutes from Professional
+- **AI notes on your calls:** from Professional
 
-- AI starts on Professional
-- One plan for everyone
-- Unused credits vanish
+Here are some things I like about Apollo:
 
-**Pricing (per seat, billed yearly):**
+- You see the list and the drafts first
+- It has its own database of over 240 million contacts
+- You can start for $0
 
-- Free: [$0](https://www.apollo.io/pricing), sending from Gmail
-- Basic: $49/month
-- Professional: $79/month
+Here are some cons:
+
+- Everyone on your team needs the same plan
+- Unused credits expire
+- On the free plan, you can only send from Gmail
+
+Overall, I'd start here if this is your first one. You'll learn what a good list looks like, and you can always hand over more later.
 
 ### 5. lemlist
 
-**Best for:** waiting until there's a reason
+- **Best for:** Writing to people when something has just happened
+- **Pricing:** $55 a month billed yearly for the email plan
+- **What I like:** It gives you a reason to write
 
-lemlist's agents look out for a reason to write, such as a new hire or a new office, and then suggest the message that fits. Fewer emails, better timing. It adds calls, texts and WhatsApp if you'd like those.
+"Hi, congratulations on the new shop!" is a much better first line than "Hi, I hope you're well." lemlist has agents that watch for moments like that, and then suggest a message that fits.
 
-**Pros:**
+You'll probably send fewer emails this way, and that's a good thing.
 
-- Writes when something's happened
-- Many ways to reach people
-- 650 million leads to search
+The Multichannel plan adds texts, calls, and LinkedIn. Be careful with that last one. LinkedIn [doesn't allow unauthorized tools](https://www.linkedin.com/help/linkedin/answer/a1341387) that automate activity on its website, and it can restrict your account.
 
-**Cons:**
+Here are lemlist's main features:
 
-- $87 each for anything beyond email
-- You still run the campaigns
-- LinkedIn steps are at your own risk
+- **Intent signal agents:** spot a reason to get in touch
+- **650M+ contacts:** find people in its database
+- **Email campaigns:** up to 50,000 emails a month on the Email plan
+- **Warm-up:** gets your email addresses ready
+- **Unified inbox:** all your replies together
+- **LinkedIn and texts:** on Multichannel
+- **CRM connections and API:** including HubSpot, Pipedrive, and Salesforce
 
-**Pricing (billed yearly):**
+Here are some things I like about lemlist:
 
-- Email: [$55/month](https://www.lemlist.com/pricing) for the whole team
-- Multichannel: $87/user/month
-- Enterprise: ask
+- The timing makes your emails feel less random
+- The email plan has unlimited users
+- Unused credits roll over
+
+Here are some cons:
+
+- Multichannel is $87 per person a month
+- You're still the one running the campaigns
+- No free plan, only a 14-day trial
+
+Overall, it's great if you'd like to write to 50 bakeries at the right moment instead of 1,000 at a random one.
 
 ### 6. Omniscient
 
-**Best for:** when you can't afford to forget the "maybe in spring" people
+- **Best for:** Small teams that don't want to lose the people who say "maybe"
+- **Pricing:** From $39 per seat a month billed yearly, with 750 verified contacts
+- **What I like:** The replies stay with the customer's record
 
-Say you write to 1,000 bakeries. Maybe 30 answer. Four want a call. And the other 26 say something in between: "We've just signed with someone, ask me in a year." Most AI SDRs drop those on the floor. They're for the calendar, not the memory.
+Let's say you write to 1,000 bakeries and 30 write back. Four of them want a call, which is great. The other 26 say things like "We just signed with someone, try me next year."
 
-Otto finds the people, writes the emails from your own mailbox, and stops when somebody answers. Then it reads the answer and keeps it. In a year, on the right day, it says: "Ana told us to come back now. Here's what she said." That's the cheapest meeting you'll book all month.
+Those 26 people are really interesting! They read your email, they answered, and they told you when to come back. If your AI SDR only cares about booked meetings, you may never think of them again.
 
-![Otto finds a list of people to contact](/assets/blog/product/otto-find-leads.webp "Describe who you want, get the names")
+[Omniscient](/) is a CRM with outreach built in, so those answers get saved with everything else you know. You start by describing who you want, and Otto, our AI, finds them:
 
-If you add people by hand, the Chrome extension tells you how well they fit. Everyone you save from LinkedIn gets a score out of 100, with the reasons.
+![Otto finds a list of people to contact](/assets/blog/product/otto-find-leads.webp "Describe who you want in a sentence, and get a list")
 
-![A person saved from LinkedIn in the Omniscient side panel, with a fit score and the reasons behind it](/assets/blog/product/extension-fit-score.webp "Who to write to first")
+Then you [send emails](/product/outreach/) from your own mailbox, and the follow-ups stop when someone answers. On Pro, you can ask Otto things like "Which bakeries told us to come back in spring?"
+
+If you come across somebody on LinkedIn, the Chrome extension gives them a fit score out of 100 and shows you why:
+
+![A person saved from LinkedIn in the Omniscient side panel, with a fit score and the reasons behind it](/assets/blog/product/extension-fit-score.webp "A score, and the reasons behind it")
 
 Here are Omniscient's main features:
 
@@ -191,168 +282,185 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+Here are some things I like about Omniscient:
+
+- You get the leads, the emails, and the CRM together
+- [Email addresses are verified](/product/find-leads/)
+- Replies are sorted into interested, not interested, and out of office
+
+Here are some cons:
+
+- It doesn't call anyone
+- Asking Otto about your customers needs Pro, at $139
+- It isn't made for sending 100,000 emails a month
+
+Overall, choose Omniscient if you want to write to a sensible number of people and remember all of them. If you want huge volume, Instantly is made for that. And if you want to hand over everything, talk to Frank.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-sdr-tools&start=crm
 ```
 
-**Pros:**
-
-- [Remembers every "not now"](/product/omniscience/)
-- [Checks addresses before you send](/product/find-leads/)
-- It's the CRM as well
-
-**Cons:**
-
-- Doesn't phone anyone
-- LinkedIn messages need Multichannel, at $79
-- Not for sending 100,000 emails a month
-
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/) with 750 verified contacts
-- Multichannel: $79/month with 1,000 contacts, adds LinkedIn
-- Pro: $139/month with 1,500 contacts, adds call notes and Ask Otto
-- Enterprise: custom price, talk to us
-- 14-day trial of Pro with 300 verified contacts, no card
-
 ### 7. Salesforce Agentforce
 
-**Best for:** companies already on Salesforce
+- **Best for:** Companies that already have everything in Salesforce
+- **Pricing:** $0 to start, then $500 for 100,000 credits or $2 per conversation
+- **What I like:** It already knows who your customers are
 
-If all your customers live in Salesforce, its agent already knows who not to write to, which matters a lot. It answers new leads, handles the first objections and offers times from your real calendar.
+The most awkward thing an AI SDR can do is introduce you to somebody who's been your customer for six years. Agentforce works inside Salesforce, so it can see who's who.
 
-**Pros:**
+It ranks your prospects, researches them, and writes to them. It can also answer visitors on your website and pass them on to your team.
 
-- Knows your customers already
-- You set how free it is
-- Free to start
+A standard action costs 20 credits, which comes to 10 cents. That sounds tiny, and it adds up, so ask for an estimate for your own numbers.
 
-**Cons:**
+Here are Agentforce's main features:
 
-- Salesforce only
-- Needs someone to set it up properly
-- You pay for each thing it does
+- **Prospect ranking:** see who to write to first
+- **Research and outreach:** learns about people and writes to them
+- **Website agent:** greets visitors and creates leads
+- **Meeting booking:** hands interested people to your reps
+- **Deal updates:** suggested or automatic
+- **Slack:** talk to your agents there
 
-**Pricing:**
+Here are some things I like about Agentforce:
 
-- Free to start in [Salesforce Foundations](https://www.salesforce.com/agentforce/pricing/)
-- Then you pay for what the agents do
+- Your customer data is already there
+- You decide if it suggests or acts
+- You can start for free
+
+Here are some cons:
+
+- You need Salesforce
+- Somebody has to set it up well
+- The cost depends on how much it does
+
+Overall, if you're on Salesforce, ask your admin about this before you add another tool. If you're not, it isn't a reason to move.
 
 ### 8. Clay
 
-**Best for:** building your own, if you enjoy that
+- **Best for:** People who'd enjoy building their own
+- **Pricing:** Free plan, then $50 a month on Flex or from $185 on Launch
+- **What I like:** You can write about something very specific
 
-Clay isn't an SDR in a box. It's the parts. Find companies, let its agent answer a question about each one, write a line from the answer, send. If you've got a colleague who loves this, they can build something nobody else has. If you don't, you'll have a very expensive spreadsheet.
+Clay gives you the parts, and you put them together. You could make a table of bakeries, have its agent check which ones deliver to restaurants, and use the answer in the first line of your email. Then you send the campaign from Clay too.
 
-**Pros:**
+If you've got a coworker who hears that and gets a bit excited, they could build you something nobody else has. If you hear that and feel tired, pick another one from this list. I won't judge.
 
-- Does exactly what you want
-- The best research here
-- Free to play with
+Here are Clay's main features:
 
-**Cons:**
+- **Claygent:** an AI agent that researches each company
+- **150+ data providers:** emails and company details from many sources
+- **Reasoning trace:** check how it found something
+- **Email campaigns:** on paid plans, with up to 1,000 active leads on Flex
+- **Job change signals:** from Launch
+- **Unlimited seats:** on every plan
+- **CRM sync:** from Growth
 
-- You have to build it
-- CRM sync from $495 a month
-- Someone has to look after it
+Here are some things I like about Clay:
 
-**Pricing:**
+- The research is excellent for personal first lines
+- You can build it just the way you want
+- The free plan is enough to learn on
 
-- Free: [$0](https://www.clay.com/pricing), up to 200 rows a table
-- Launch: from $185/month
-- Growth: from $495/month
-- Enterprise: ask
+Here are some cons:
 
-## The 8 compared
+- You have to build it, and then look after it
+- CRM sync starts on Growth, at $495 a month
+- Mistakes in a big table cost credits
 
-```tools
-Tool | Domain | Works alone? | Starts at | Best for
-Salesforge's Agent Frank | salesforge.ai | If you let it | $48 plus Frank | The whole job
-11x | 11x.ai | Yes, reps call | Ask | Larger teams
-Instantly | instantly.ai | Yes | $47 | Trying it cheaply
-Apollo | apollo.io | It asks first | $79 with AI | Staying in charge
-lemlist | lemlist.com | It suggests | $55 | Good timing
-Omniscient | tryomniscient.com | You choose | $39 | Remembering the maybes
-Salesforce Agentforce | salesforce.com | You choose | $0 | Salesforce users
-Clay | clay.com | You build it | $0 | Tinkerers
-```
+Overall, it's the most flexible tool here, and it asks the most of you.
 
 ## What does one meeting cost?
 
-This is the sum nobody shows you on the demo. Here's an example with friendly numbers. Put in your own.
+Let's do the math with our bakery software. These are example numbers, so swap in your own:
 
 ```graphic
 kind: table
-# 1,000 emails, one month
-Step | How many | Your number
+# 1,000 emails in one month
+> Fill in the last column with your numbers
+Step | Example | Yours
 People you write to | 1,000 | ...
 They answer | 30 | ...
 They want a call | 4 | ...
-They turn up | 3 | ...
+They show up | 3 | ...
 They buy | [+ 1] | ...
 ```
 
-With Omniscient, the $39 seat includes 750 verified contacts, and the other 250 cost $10. So that's $49 for three meetings, or about $16 each. If a customer is worth $5,000 to you, wonderful. If a customer is worth $60, please stop reading and go and put up a poster.
+On Omniscient's $39 plan, 750 verified contacts are included. The other 250 cost $0.04 each, so that's $10. You've spent $49 and had three meetings, which is about $16 per meeting.
 
-Notice that the tool isn't the expensive part. The expensive part is the 970 people who didn't answer and now have an opinion about you.
+That's a nice number, if a customer is worth a few thousand dollars to you. If a customer is worth $60, one sale barely pays for the month. In that case, I'd put up a really good poster near the flour wholesaler instead.
 
-## How to keep your good name
+There's also a cost that isn't in the table. 970 people got an email and didn't answer. If it was polite and relevant, they've forgotten it already. If it wasn't, they might remember your name for the wrong reason.
+
+## How to keep people happy to hear from you
+
+You can send cold emails and still be someone people like. Here's what I'd do:
 
 ```steps
-1. Use a second address: Something like "ana@try-yourcompany.com". If it goes wrong, your invoices still arrive.
-2. Tell it who to skip: Customers, partners, anyone your team is talking to, and Mum.
-3. Start with 20 a day: New mailboxes that shout get put in spam. Add a few each week.
-4. Read the first fifty: All of them. Out loud. If you'd be ashamed to say it at a party, don't send it.
-5. Answer replies yourself: They said something to a person. Be one.
+1. Use a second domain: Something like try-yourcompany.com. If anything goes wrong, your normal email still works.
+2. Make a "do not contact" list: Add your customers, your partners, and anyone your team is talking to.
+3. Start with 20 emails a day: Then add a few more each week, so the new address builds up trust.
+4. Read the first 50 out loud: If you wouldn't say it to a baker's face, change it.
+5. Answer the replies yourself: Somebody took the time to write back. They should get a person.
 ```
 
-And check the rules where your buyers live. Some countries are relaxed about cold emails to companies, and some really aren't.
+Rules about cold email are different from country to country, so check the ones where your buyers live. In some places, writing to a company is fine if you make it easy to opt out. In others, you need permission first.
 
-## AI SDR or a real one?
+## AI SDR or a real SDR?
 
-We get why people ask. Have a look at who does what better.
+They're good at different things, so I wouldn't think of it as one or the other:
 
 ```graphic
 kind: cols
-# Who's better at what?
-col: The AI | [= Tireless]
+# Who should do what?
+col: The AI | [= Doesn't get tired]
 + Reading 1,000 websites
 + Following up on day four
-+ Not minding "no"
-+ Working on Sunday
-col: The person | [= Human]
-+ Hearing "hmm, maybe"
++ Hearing "no" all day
++ Working on a Sunday
+col: The person | [= Gets the hint]
++ Hearing the "maybe" in a "no"
 + Making somebody laugh
 + Knowing when to stop
-+ Telling you the offer's wrong
++ Telling you the offer needs work
 ```
 
-That last one is worth a salary. A good SDR comes back in week three and says, "Nobody cares about the thing we lead with. They all ask about delivery." An AI will send the wrong message, politely, forever.
+The last one on the right is the big one. After two weeks, a good SDR comes to you and says, "Nobody cares about the route planning. They all ask about the driver app." An AI SDR might keep writing about route planning until you tell it to stop.
 
-So give the machine the reading and the reminding. Keep a person on the replies.
+So let the AI read and remind, and let a person talk.
 
-## Conclusion
+## Which AI SDR tool is best for you?
 
-Instantly to try it cheaply. Apollo to keep your hand on the wheel. Agent Frank or 11x to hand over the lot.
+It comes down to how much you'd like to hand over:
 
-And if it hurts to think of all those "maybe in spring" emails nobody ever went back to, [Otto's got a good memory](/product/outreach/).
+- **As much as possible:** Agent Frank, or 11x if you've got a bigger team
+- **Just enough to try it:** Instantly
+- **The search and the first draft:** Apollo
+- **The timing:** lemlist
+- **Everything around the "maybes":** Omniscient
+- **It should all stay in Salesforce:** Agentforce
+- **You'd like to build it yourself:** Clay
 
-**Read more:** [What an agentic CRM is](/blog/agentic-crm/) and [the best AI CRMs](/blog/best-ai-crm/).
+Whichever one you choose, start with 20 doors. You'll know a lot more after that, and you'll have met the goose.
+
+If you'd like to keep reading, here's [what an agentic CRM is](/blog/agentic-crm/), [the best AI CRMs](/blog/best-ai-crm/), and how [outreach works in Omniscient](/product/outreach/).
 
 ```faq
 Q: What is an AI SDR?
-A: Software that does the first part of selling. It finds people, writes to them, follows up and books meetings, so your team can start at the conversation.
+A: It's software that does the first part of selling. It finds people, writes to them, follows up, and books meetings, so your team can start with the conversation.
 
 Q: How much does an AI SDR cost?
-A: Tools you steer yourself start at about $39 to $79 a month. Look at how many contacts that includes. Agents that do the whole job, like Agent Frank and 11x, are priced by volume or after a demo.
+A: Tools you run yourself start at about $39 to $55 a month. Check how many contacts that includes. Agents that do more of the job, like Agent Frank and 11x, need a demo or a quote.
 
 Q: Will AI replace SDRs?
-A: It takes over research, first drafts and follow-ups. People are still better at replies, phone calls and noticing that the offer is wrong.
+A: It can take over research, first drafts, and follow-ups. People are still better at replies, phone calls, and noticing that the offer isn't working.
 
-Q: Will an AI SDR land me in spam?
-A: It can, if it sends too much from a new address. Use a separate domain, start with about 20 emails a day, and only write to people with a reason to care.
+Q: Will an AI SDR get my emails marked as spam?
+A: It can, if it sends too many from a new address. Use a separate domain, start with about 20 emails a day, and write to people who have a reason to care.
+
+Q: Can an AI SDR send LinkedIn messages?
+A: Several tools offer it, including lemlist and Omniscient from its Multichannel plan. LinkedIn's rules don't allow unauthorized software that automates activity on its website, and it can restrict accounts, so read them before you decide.
 ```
 
 ```cta
-1,000 bakeries. 26 maybes. None forgotten.
+Remember the 26 people who said "maybe next year".
 ```
