@@ -133,6 +133,12 @@
       "claim": "Nutshell and Nimble work with Office 365 or Microsoft 365; Copper is made for Google",
       "status": "supported",
       "evidence": "docs/blog-features.md (Nutshell, Nimble and Copper, read December 29, 2026)"
+    },
+    {
+      "id": "zoho-prices",
+      "claim": "Zoho CRM Standard $14, Professional $23, Enterprise $40 a user a month billed yearly; team on Standard $70 a month",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser in December 2026, docs/blog-prices.md); 5x14=70"
     }
   ]
 }

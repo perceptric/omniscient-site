@@ -371,7 +371,7 @@ HubSpot is a good investment if marketing brings in a large share of your custom
 ### 9. Zoho CRM
 
 - **Best for:** Small companies that want many features and have time for setup
-- **Pricing:** Free for 3 users and 5,000 records. For the paid plans, [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- **Pricing:** Free for 3 users and 5,000 records. Standard is $14 per user a month, Professional is $23 and Enterprise is $40, billed yearly. [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
 
 [Zoho CRM](https://www.zoho.com/crm/) offers a wide set of tools on its lower plans. Standard, the first paid plan, includes forecasts, follow-up cadences and 10 types of custom record.
 
@@ -399,7 +399,7 @@ Here are Zoho CRM's main features:
 - **Few custom fields on Standard:** You get 10 per module.
 - **Email limits:** The daily mass email allowance is shared by the whole company.
 
-Pick Zoho CRM if someone on your team enjoys setting up software and you want a lot for your money. If Capsule's simplicity is what you like most, Nutshell will feel more familiar.
+Five people pay $70 a month on Standard. Pick Zoho CRM if someone on your team enjoys setting up software and you want a lot for your money. If Capsule's simplicity is what you like most, Nutshell will feel more familiar.
 
 ## If you want less manual work
 

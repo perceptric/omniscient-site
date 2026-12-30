@@ -11,7 +11,7 @@ summary: "The 11 best Twenty alternatives, with features, pros and cons, and the
 
 # 11 Best Twenty Alternatives in 2027
 
-Twenty is an open-source CRM that you can shape to fit your business. You can host it yourself for free or use its cloud version, which starts at $9 a user a month billed yearly.
+Twenty is an open-source CRM that you can shape to fit your business. You can host its Pro version yourself for free or use the cloud version, which starts at $9 a user a month billed yearly.
 
 Teams usually look for an alternative for one of two reasons. Either the setup and upkeep take more time than they expected, or they need something Twenty doesn't focus on, such as finding customers or calling them.
 
@@ -58,7 +58,7 @@ Salesflare | salesflare.com | A CRM that fills in contacts from your email | [$2
 monday CRM | monday.com | A CRM built on boards | [$12 per seat a month, billed yearly](https://mondaycrm.ai/pricing) | Sales next to project work
 HubSpot | hubspot.com | A CRM with marketing and service tools | [$0 for 2 users](https://www.hubspot.com/pricing/sales) | Sales, marketing and service together
 Freshsales | freshsales.io | A CRM with chat, email and phone | [$9 per user a month, billed yearly](https://www.freshworks.com/crm/pricing/) | A similar price, with a phone
-Close | close.com | A CRM with calling and texting | [$35 per user a month, billed yearly](https://www.close.com/pricing) | Phone sales
+Close | close.com | A CRM with calling and texting | [$9 a month for one user, billed yearly](https://www.close.com/pricing) | Phone sales
 Less Annoying CRM | lessannoyingcrm.com | A very simple CRM with one price | [$15 per user a month](https://www.lessannoyingcrm.com/pricing) | The simplest setup
 ```
 
@@ -162,7 +162,7 @@ Attio is the first tool to try if you enjoy Twenty and want to stop maintaining 
 ### 3. Zoho CRM
 
 - **Best for:** Small teams that need custom record types at a low price
-- **Pricing:** Free for 3 users and 5,000 records. For the paid plans, [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- **Pricing:** Free for 3 users and 5,000 records. Standard is $14 per user a month, Professional is $23 and Enterprise is $40, billed yearly. [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
 
 [Zoho CRM](https://www.zoho.com/crm/) covers a lot of ground for a small budget. Its first paid plan, Standard, lets you create 10 custom modules, which is Zoho's name for record types. Professional raises that to 25.
 
@@ -191,7 +191,7 @@ Here are Zoho CRM's main features:
 - **AI starts on Professional:** Standard doesn't include the agents or transcripts.
 - **Many limits to check:** They change from plan to plan, so read the comparison page before you buy.
 
-Choose Zoho CRM if price matters most and someone on your team can manage the settings. If you want a cleaner tool that needs less configuration, Attio is easier to work with.
+Six people pay $84 a month on Standard. Choose Zoho CRM if price matters most and someone on your team can manage the settings. If you want a cleaner tool that needs less configuration, Attio is easier to work with.
 
 ### 4. folk
 
@@ -394,7 +394,7 @@ Freshsales is a fair swap if you don't need your own record types. The turbine c
 ### 10. Close
 
 - **Best for:** Teams that sell by phone
-- **Pricing:** Essentials is $35 per user a month, Growth is $99 and Scale is $139, billed yearly. Calls and texts are extra
+- **Pricing:** Solo is $9 a month for one person. For teams, Essentials is $35 per user, Growth is $99 and Scale is $139, billed yearly. Calls and texts are extra
 
 [Close](https://www.close.com/) puts calls, texts and email in one place, and logs each one on the lead. Reps work through a list of people to contact, so it's clear what to do next each day.
 
@@ -485,7 +485,7 @@ If your team has stopped updating the CRM, choose a tool that captures email and
 Q: What is the best alternative to Twenty CRM?
 A: Attio is the best fit for most people who like Twenty's flexibility and don't want to run it. Zoho CRM is a budget choice with custom record types, and Close is better for phone sales.
 Q: Is there anything cheaper than Twenty?
-A: Clarify can be, because its $40 Starter plan covers unlimited seats. Freshsales also starts at $9 per user a month billed yearly. If you host Twenty yourself, the software is free.
+A: Clarify can be, because its $40 Starter plan covers unlimited seats. Freshsales also starts at $9 per user a month billed yearly. If you host Twenty's Pro version yourself, the software is free.
 Q: Which alternatives include custom objects?
 A: Omniscient has them on every plan, Zoho CRM from Standard, folk from Premium, Attio from Pro, Freshsales on Enterprise and Close on Scale. Clarify Starter allows two.
 Q: Can you export everything from Twenty?

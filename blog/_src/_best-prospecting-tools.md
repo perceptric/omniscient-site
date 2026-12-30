@@ -60,7 +60,7 @@ Omniscient | tryomniscient.com | Finding, checking, writing | $39/seat/month bil
 
 Sales Navigator is LinkedIn's paid tool for salespeople. It has more than 50 filters, so you can search for something as exact as heads of facilities at hospitals in Ohio who started in the last 90 days.
 
-Recent job changes are a useful filter. Someone new in a role is often reviewing suppliers, while a person who's been there for years may already be settled with one.
+Recent job changes are a useful filter. Someone new in a role may be reviewing suppliers, while a person who's been there for years may already be settled with one.
 
 It doesn't give you email addresses or phone numbers. You contact people through LinkedIn or find their details elsewhere.
 
@@ -76,7 +76,7 @@ Here are Sales Navigator's main features:
 
 **Pros**
 
-- **Current job titles:** Members keep their own profiles up to date.
+- **Job titles from the source:** They come from the profiles members write themselves.
 - **Good timing signals:** You find out when someone changes jobs.
 - **Shared connections:** You can see who might introduce you.
 
@@ -102,7 +102,7 @@ Here are Apollo's main features:
 - **Contact database:** search for people and companies to sell to
 - **Shared credits:** use them for emails and phone numbers, on every plan
 - **Email campaigns:** on every plan, though Free only sends from Gmail
-- **AI agents:** research companies, build lists and draft emails
+- **AI agents:** research companies, build lists and draft emails, with AI features listed under Professional
 - **Deal pipelines:** track deals next to your outreach
 - **CRM connections:** works with Salesforce and HubSpot
 - **Outlook and other email providers:** on paid plans
@@ -120,7 +120,7 @@ Here are Apollo's main features:
 - **Popular data:** Other sellers use the same database, so buyers may already get similar emails.
 - **One plan for the team:** Everyone has to be on the same one.
 
-Apollo is the best first prospecting tool for most people. A solo seller can start free and pay $49 a month on Basic, billed yearly, when credits run short. If your buyers are mostly in Europe and you call them, compare it with Cognism.
+Apollo is a strong first prospecting tool. A solo seller can start free and pay $49 a month on Basic, billed yearly, when credits run short. If your buyers are mostly in Europe and you call them, compare it with Cognism.
 
 ### 3. Lusha
 
@@ -194,7 +194,7 @@ lemlist is a strong option if you already know who to contact and struggle to do
 
 Cognism is a contact database that focuses on Europe and on mobile numbers verified by phone. If you call buyers in Germany or France, that checking saves time you'd otherwise lose on wrong numbers.
 
-It also shows signals such as hiring, funding and new jobs. A company that has just raised money or opened several roles is more likely to be buying.
+It also shows signals such as hiring, funding and new jobs. A company that has just raised money or opened several roles may be ready to buy.
 
 Here are Cognism's main features:
 
@@ -207,8 +207,8 @@ Here are Cognism's main features:
 
 **Pros**
 
-- **Numbers that have been checked:** Reps reach more people per hour of calling.
-- **Strong European focus:** Many databases are built around the United States.
+- **Numbers that have been checked:** Reps should lose less time to wrong numbers.
+- **Strong European focus:** That matters more than the total number of contacts if your buyers are there.
 - **Credits last:** Viewing a contact again is free, and you only pay again after a job change.
 
 **Cons**
@@ -222,7 +222,7 @@ Cognism is worth a quote if several people on your team call European buyers eve
 ### 6. Clay
 
 - **Best for:** Finding a specific reason to write
-- **Pricing:** Free is [$0](https://www.clay.com/pricing), with up to 200 rows a table. Launch is from $185 a month and Growth from $495, billed monthly. Enterprise is by quote
+- **Pricing:** Free is [$0](https://www.clay.com/pricing), with up to 200 rows a table. Flex is $50 a month, Launch is from $185 a month and Growth from $495, billed monthly. Enterprise is by quote
 
 Clay is a research table with an AI agent. You can ask questions that no filter covers, and the agent looks up the answer for every company on your list.
 
@@ -248,9 +248,9 @@ Here are Clay's main features:
 
 - **Takes practice:** Plan a few sessions to learn how tables and columns work.
 - **Two things to track:** It counts data credits and actions separately.
-- **A big step from free:** Launch starts at $185 a month.
+- **Job change alerts cost more:** They start on Launch, from $185 a month.
 
-Clay is best for people who'd rather send eleven precise emails than 500 general ones. If you want a list with no setup, Apollo or Omniscient will get you there sooner.
+Clay is best for people who'd rather send eleven precise emails than 500 general ones. You can start on Free and pay $50 a month on Flex to send campaigns. If you want a list with no setup, Apollo or Omniscient will get you there sooner.
 
 ### 7. HubSpot
 
@@ -272,7 +272,7 @@ Here are HubSpot's main features for prospecting:
 
 **Pros**
 
-- **Starts with people who know you:** They're more likely to answer than strangers.
+- **Starts with people who know you:** You're building on contact they've already had with your company.
 - **Pay per recommendation:** You aren't charged for research that leads nowhere.
 - **Review or automatic mode:** You can begin with checks and loosen them later.
 
@@ -322,7 +322,7 @@ Here are Omniscient's main features:
 **Pros**
 
 - **[A list from one sentence](/product/prospecting/):** You don't have to learn a set of filters.
-- **Verified emails included:** 750 a month on the first plan covers most small teams.
+- **Verified emails included:** The first plan includes 750 people a month for each seat.
 - **[A shared memory of every conversation](/product/omniscience/):** You're less likely to contact the same person twice by mistake.
 
 **Cons**
@@ -347,7 +347,7 @@ kind: table
 # 500 people, one month
 Tool | You'd buy | It costs
 Omniscient | Email, with 750 contacts a month | [+ $39]
-Clay | Launch, or your own data accounts | [~ From $185]
+Clay | Flex, or Launch if you need more credits | [~ $50 to $185]
 Sales Navigator | Core, and you find the emails yourself | [~ $119.99]
 ```
 

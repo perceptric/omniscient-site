@@ -75,7 +75,7 @@ The full [Salesforce review](/blog/salesforce-review/) covers each of these in m
 ### Cons
 
 - **It needs an owner:** Many teams rely on an admin or a partner to set it up and maintain it.
-- **A large jump after Starter:** Quotes, forecasting and automations start on Pro Suite, at $100 a user, billed yearly.
+- **A large jump after Starter:** Quotes, forecasting and Flow Builder start on Pro Suite, at $100 a user, billed yearly.
 - **Only five flows on Pro Suite:** That limit covers the whole company.
 - **Advanced AI costs more:** Deal scoring and call insights need Core, at $195 a user, and the sales agents are a paid extra until Max.
 
@@ -142,7 +142,7 @@ Many Salesforce features depend on the plan, so choose one plan on each side bef
 | Email | Gmail and Outlook on every plan, with automatic sync on Starter | Gmail, Outlook, and your calendar on every plan |
 | Call notes | Video call transcripts and summaries from Starter, with deeper call insights from Core | On Pro, with suggested deal updates |
 | Finding leads | Agentforce for Sales, from $150 a user on top of Core or Advanced, or included in Max | Lead lists on every plan |
-| Automations | From Pro Suite, with 5 flows | Workflows on every plan |
+| Automations | Built-in sales flows on Starter, and 5 flows of your own on Pro Suite | Workflows on every plan |
 | AI | An assistant from Starter, and agents that use credits from Core | Otto finds leads and writes emails on every plan, with Ask Otto on Pro |
 | Service and marketing | Yes | No |
 | Connects to AI tools | Works from Slack, Teams, ChatGPT, and Claude, plus a big API | MCP for Claude, ChatGPT, and Cursor, plus a REST API with webhooks |
@@ -157,7 +157,7 @@ These three areas have the most effect on daily work and on your bill: keeping d
 
 Salesforce follows the process you design. Emails sync, your team fills in the fields you ask for, and flows handle steps in the background, such as telling a manager when a deal passes a certain size.
 
-The limits depend on your plan. Free Suite and Starter Suite don't include Flow Builder, and Pro Suite allows five flows for the whole company, so it's worth deciding early which ones matter most.
+The limits depend on your plan. Starter Suite has some built-in sales flows, but Flow Builder, which lets you create your own, starts on Pro Suite. That plan allows five flows for the whole company, so it's worth deciding early which ones matter most.
 
 Omniscient starts from your conversations. On Pro, Otto writes up each call and suggests what should change on the deal:
 

@@ -175,6 +175,12 @@
       "claim": "Agent Frank from $499 a month billed quarterly; 3 x $499 = $1,497",
       "status": "supported",
       "evidence": "https://www.salesforge.ai/pricing (read December 2026; same price in the claim logs of agentforce-alternatives and mailshake-alternatives)"
+    },
+    {
+      "id": "apollo-pro-math",
+      "claim": "3 x $79 = $237 (Apollo Professional)",
+      "status": "math",
+      "evidence": "math"
     }
   ]
 }

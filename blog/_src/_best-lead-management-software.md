@@ -51,7 +51,7 @@ HubSpot | hubspot.com | Catching | $80 | Lots of website leads
 Close | close.com | Speed | $140 plus calls | Phone sales
 Omniscient | tryomniscient.com | Keeping | $156 | Selling to companies
 Pipedrive | pipedrive.com | Chasing | See Pipedrive's site | Clear next steps
-Zoho CRM | zoho.com | Sharing | See Zoho's site | Detailed rules
+Zoho CRM | zoho.com | Sharing | $56 | Detailed rules
 ```
 
 ![Four people a month: Freshsales $36, Nutshell $52, monday CRM $60, HubSpot $80, Close $140, Omniscient $156](/assets/blog/best-lead-management-software/four-people.svg)
@@ -72,6 +72,7 @@ Here are HubSpot's main features:
 - **Email tracking:** see when someone opens your message
 - **Deal pipelines:** a board with tasks for each stage
 - **Meeting links:** let leads book a time with you
+- **AI Notetaker:** records Google Meet, Teams and Zoom calls and writes the notes, from Starter, which is limited to 5 meetings a month per seat from April 2027
 - **Breeze:** an AI assistant that researches companies and sums up records
 - **2,000+ apps:** in its marketplace
 - **Sequences and forecasting:** on Professional
@@ -114,20 +115,21 @@ Here are Pipedrive's main features:
 
 - **The next step is always visible:** Reps can see which deals have nothing planned.
 - **A clean forecast:** Unqualified leads don't inflate the pipeline.
-- **Unlimited contacts:** Old leads can stay in the system at no extra cost.
+- **Unlimited contacts:** You can keep everyone you've spoken to at no extra cost.
 
 **Cons**
 
 - **Lead capture costs more:** Forms and chat come with Premium or as an add-on.
 - **Little automation on Lite:** Email sync and automations start on Growth.
+- **Leads and deals are capped:** Lite holds 2,500 per seat and Growth holds 5,000, and closed deals count too.
 - **No free plan:** You'll need to choose a plan after the trial.
 
-Choose Pipedrive if leads reach you without trouble but follow-up is weak. A team of four pays for four seats, and most will want at least Growth. If you need website forms on a low budget, Nutshell includes them.
+Choose Pipedrive if leads reach you without trouble but follow-up is weak. A team of four pays for four seats, and you'll want at least Growth for email sync and automations. If you need website forms on a low budget, Nutshell includes them.
 
 ### 3. Zoho CRM
 
 - **Best for:** Teams with detailed rules for who gets which lead
-- **Pricing:** Free for up to 3 users and 5,000 records. Standard, Professional and Enterprise are paid. [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- **Pricing:** Free for up to 3 users and 5,000 records. Per user and billed yearly, Standard is [$14 a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
 Zoho CRM is a flexible CRM with strong rules for sharing out leads. You can send leads from one region to one rep and leads over $10,000 to another, then add workflows that act when something changes.
 
@@ -147,16 +149,16 @@ Here are Zoho CRM's main features:
 **Pros**
 
 - **Detailed assignment:** You can match leads to reps by region, size or almost any field.
-- **Automation on the free plan:** Most CRMs charge for it.
-- **Follow-ups on the first paid plan:** Cadences start on Standard, where many tools ask for a higher plan.
+- **Automation on the free plan:** Pipedrive, by comparison, starts it on Growth.
+- **Follow-ups on the first paid plan:** Cadences start on Standard, while Freshsales and monday CRM put sequences on Pro.
 
 **Cons**
 
-- **Setup takes time:** Many options mean many decisions at the start.
+- **Setup takes time:** You'll have a lot of options to decide on at the start.
 - **Few custom fields on Standard:** You get 10 per module, which can run out quickly.
 - **Free stops at three users:** A team of four needs a paid plan.
 
-Zoho CRM is a strong option if your rules are complex and someone is willing to look after them. If you want your team working in it the same day, Pipedrive or Nutshell will be easier.
+Zoho CRM is a strong option if your rules are complex and someone is willing to look after them. Four people pay $56 a month on Standard or $92 on Professional. If you want your team working in it the same day, Pipedrive or Nutshell will be easier.
 
 ### 4. Freshsales
 
@@ -181,7 +183,7 @@ Here are Freshsales' main features:
 
 **Pros**
 
-- **The lowest price here:** Four people pay $36 a month on Growth.
+- **The lowest listed price here:** Four people pay $36 a month on Growth.
 - **Calling from the lead's record:** Reps can respond without opening another app.
 - **Scoring at a moderate price:** $39 a user is less than half of HubSpot Professional.
 
@@ -191,7 +193,7 @@ Here are Freshsales' main features:
 - **Chatbot sessions run out:** After the first 500, each 100 costs $49.
 - **Forecasting insights are on Enterprise:** Managers who rely on them pay $59 a user.
 
-Freshsales is the best value for a small team that calls and emails its leads. Budget $36 a month for the basics or $156 for four people on Pro. If you call from morning to evening, Close has better dialing tools.
+Freshsales is good value for a small team that calls and emails its leads. Budget $36 a month for the basics or $156 for four people on Pro. If you call from morning to evening, Close has better dialing tools.
 
 ### 5. Close
 
@@ -249,7 +251,7 @@ Here are Nutshell's main features:
 
 **Pros**
 
-- **Lead capture on the first plan:** Pipedrive and others charge extra for forms and chat.
+- **Lead capture on the first plan:** Pipedrive, by comparison, includes forms and chat from Premium.
 - **Free setup help:** Onboarding, data transfer and live support are included.
 - **Affordable for four:** Foundation comes to $52 a month.
 
@@ -258,6 +260,7 @@ Here are Nutshell's main features:
 - **100 open leads on Foundation:** A busy month could fill that.
 - **Assignment rules start on Growth:** On Foundation, someone shares out leads by hand.
 - **Automation starts on Pro:** At $42, it costs more than three times the entry price.
+- **AI tasks are limited:** The team shares 10 a month on Foundation and 40 on Pro.
 
 Nutshell is a practical pick for a local business with a modest number of leads. If you get more than 100 at a time, plan on Growth, at $100 a month for four people. For heavy calling, choose Close or Freshsales.
 
@@ -289,7 +292,7 @@ Here are monday CRM's main features:
 **Cons**
 
 - **Seats are sold in packs:** A team of four pays for five.
-- **Basic is limited:** It has no two-way email and holds 1,000 contacts and deals.
+- **Basic is limited:** It has no two-way email, allows 5 columns a board and holds 1,000 contacts and deals.
 - **Sequences need Pro:** Automatic follow-ups cost $28 a seat.
 
 monday CRM suits teams that manage projects as well as sales. You'd pay $60 a month on Basic for five seats, or $85 on Standard to get email sync. If you only need lead follow-up, Freshsales costs less.

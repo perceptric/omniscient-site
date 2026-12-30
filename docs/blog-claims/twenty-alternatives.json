@@ -121,6 +121,18 @@
       "claim": "Six people: Salesflare Growth $174, monday CRM Standard with 10 seats $170, HubSpot Professional $540 to $600, Freshsales Growth $54, Close Essentials $210, Less Annoying CRM $90",
       "status": "math",
       "evidence": "6x29, 10x17, 6x90, 6x100, 6x9, 6x35, 6x15"
+    },
+    {
+      "id": "zoho-prices",
+      "claim": "Zoho CRM Standard $14, Professional $23, Enterprise $40 a user a month billed yearly; team on Standard $84 a month",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser in December 2026, docs/blog-prices.md); 6x14=84"
+    },
+    {
+      "id": "close-solo",
+      "claim": "Close Solo is $9 a month for one user, billed yearly",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (docs/blog-prices.md)"
     }
   ]
 }

@@ -259,6 +259,7 @@ Here are HubSpot's main features:
 - **Email tracking:** get a notification when someone opens your email
 - **Email templates:** save your best emails and share them with your team
 - **App marketplace:** connects to over 2,000 apps
+- **AI Notetaker:** records Google Meet, Teams and Zoom calls and writes the notes, from Starter, which is limited to 5 meetings a month per seat from April 2027
 - **Mobile app:** for iPhone and Android
 - **Deal pipelines:** see your whole sales cycle on a board and assign tasks
 - **Forms and live chat:** leads from your website go straight into the CRM

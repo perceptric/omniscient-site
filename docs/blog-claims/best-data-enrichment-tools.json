@@ -166,15 +166,21 @@
     },
     {
       "id": "apollo-features",
-      "claim": "Apollo: shared credits and email campaigns on every plan, Salesforce and HubSpot connections, pipelines, call recording",
+      "claim": "Apollo: email campaigns, shared credits and pipelines on every plan; Outlook on paid plans; Salesforce and HubSpot connections; AI features, call recording and advanced CRM integrations listed under Professional",
       "status": "supported",
-      "evidence": "https://www.apollo.io/pricing (and docs/blog-features.md)"
+      "evidence": "https://www.apollo.io/pricing (December 30, 2026)"
     },
     {
       "id": "team-math",
       "claim": "3 x $49 = $147 (Apollo); 400 / 5 = 80 numbers (Lusha); $40 + 3 x $35 = $145 (Attio Plus, four people); 3 x $39 = $117 and 3 x $139 = $417 (Omniscient)",
       "status": "math",
       "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "clay-flex",
+      "claim": "Clay Flex $50 a month, monthly billing, with email campaigns; Free allows up to 200 rows a table; Launch adds more credits and job change signals",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing (December 30, 2026)"
     }
   ]
 }

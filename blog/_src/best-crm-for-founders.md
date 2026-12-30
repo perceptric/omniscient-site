@@ -718,7 +718,7 @@ Once you've picked one, test it in this order:
 5. Test the way out: Export your contacts and deals, or ask how they'd move to another CRM.
 ```
 
-Set aside 15 minutes a day for that week. If you're still opening it by Friday without having to remind yourself, you've found a good match. If not, try the next one on your list. Selling and building at the same time is hard, and the right tool should make it a little easier.
+Set aside a few minutes a day for that week. If you're still opening it by Friday without having to remind yourself, you've found a good match. If not, try the next one on your list. Selling and building at the same time is hard, and the right tool should make it a little easier.
 
 ```faq
 Q: What is a CRM for founders?

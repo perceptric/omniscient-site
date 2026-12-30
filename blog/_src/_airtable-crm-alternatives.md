@@ -40,14 +40,14 @@ Start with what you'd most like to change about your base:
 
 ```tree
 # Where to go from an Airtable CRM
-What's wrong with the base?
-  Too much typing: Do you want help finding buyers too?
+What would you like to change?
+  Less typing: Do you want help finding buyers too?
     Yes: Omniscient, HubSpot
     No, only clean records: Attio, folk
-  Too much building: How simple should it get?
+  Less building: How simple should it get?
     Very simple: Less Annoying CRM
     Simple, inside Gmail: Streak
-  Nothing, I like building: What do you want to build with?
+  A new place to build: What do you want to build with?
     Boards: monday CRM
     Docs: Notion
     Code: Twenty
@@ -345,7 +345,7 @@ Here are HubSpot's main features:
 - **Sequences need Professional:** That costs $90 to $100 a seat, depending on how you pay, plus $1,500 for onboarding.
 - **Less freedom to shape it:** People who enjoyed building their base may miss that.
 
-HubSpot is a good choice for a small company that relies on its website for inquiries. Three people pay about $60 a month on Starter. If your sales come from outreach and you need automatic follow-ups, Omniscient or folk Premium costs less than Professional.
+HubSpot is a good choice for a small company that relies on its website for inquiries. Three people pay about $60 a month on Starter. If your sales come from outreach and you need automatic follow-ups, folk Premium costs about half as much as Professional.
 
 ### 8. Streak
 

@@ -165,11 +165,13 @@ Instantly is a sensible way to learn if cold email works for you. Expect to pay 
 ### 4. Apollo
 
 - **Best for:** People who like to check each step
-- **Pricing:** Free plan, then from $49 per seat a month, billed yearly
+- **Pricing:** Free plan, then Basic at $49 per seat a month and Professional at $79, both billed yearly
 
 Apollo combines a contact database with email campaigns and AI agents. The agents research companies, build a list, write the outreach and follow up, and they ask for your input at key moments.
 
-That takes a little more of your time than a fully automatic tool. In the first month it's time well spent, because you'll spot poor matches and weak wording before a buyer does.
+Apollo's pricing page lists AI features under Professional, so check what your plan includes before you count on them.
+
+Working this way takes a little more of your time than a fully automatic tool. In the first month it's time well spent, because you'll spot poor matches and weak wording before a buyer does.
 
 Here are Apollo's main features:
 
@@ -190,11 +192,11 @@ Here are Apollo's main features:
 
 **Cons**
 
-- **Everyone needs the same plan:** One person can't upgrade alone.
+- **AI features are listed on Professional:** That's $79 a seat, and everyone on the account needs the same plan.
 - **Unused credits expire:** Slow months waste part of what you paid for.
 - **Gmail only on Free:** Outlook users have to start on a paid plan.
 
-For a first AI SDR, Apollo is one of the safest picks here. Three people on Basic pay $147 a month, billed yearly. Teams that want the job taken over completely will find it too hands-on.
+Apollo is a low-risk way to start, because you can learn the database and the campaigns on Free. For three people, Basic costs $147 a month and Professional costs $237, both billed yearly. Teams that want the job taken over completely will find it too hands-on.
 
 ### 5. lemlist
 
@@ -203,7 +205,7 @@ For a first AI SDR, Apollo is one of the safest picks here. Three people on Basi
 
 lemlist is an outreach platform with agents that watch for buying signals, such as a company that's growing. When they find one, they suggest who to contact and a sequence to send. A message about something recent gives the reader a clear reason to answer.
 
-This approach usually means fewer emails, sent at a better moment. The Email plan covers unlimited users and up to 50,000 emails a month.
+The aim is to send fewer emails, each at a better moment. The Email plan covers unlimited users and up to 50,000 emails a month.
 
 Multichannel adds texts, calls and LinkedIn. Be careful with the last one: LinkedIn [doesn't allow unauthorized tools](https://www.linkedin.com/help/linkedin/answer/a1341387) that automate activity on its website, and it can restrict your account.
 
@@ -373,7 +375,7 @@ They buy | [+ 1] | ...
 
 On Omniscient's $39 plan, 750 verified contacts are included. The other 250 cost $0.04 each, which adds $10. That's $49 for three meetings, or about $16 each, before you count your own time.
 
-Compare that with what a customer is worth. At a few thousand dollars, the return is excellent. At $60, one sale barely covers the month, and you'd do better with a cheaper way to reach people.
+Compare that with what a customer is worth. At a few thousand dollars, the return is strong. At $60, one sale barely covers the month, and you'd do better with a cheaper way to reach people.
 
 There's another cost to keep in mind. In this example, 970 people got an email and didn't answer. A short, relevant message does no harm, but a careless one can affect how they see your company later.
 
@@ -393,7 +395,7 @@ Rules about cold email differ between countries, so check the ones that apply wh
 
 ## AI SDR or a real SDR?
 
-They're good at different parts of the job, and many teams will get the best results from using both:
+They're good at different parts of the job, so it often helps to use both:
 
 ```graphic
 kind: cols
@@ -433,7 +435,7 @@ Q: What is an AI SDR?
 A: It's software that does the first part of selling. It finds people, writes to them, follows up, and books meetings, so your team can start with the conversation.
 
 Q: How much does an AI SDR cost?
-A: Tools you run yourself start at about $39 to $55 a month. Check how many contacts that includes. Agents that do more of the job, like Agent Frank and 11x, start at $499 a month or need a quote.
+A: Apollo and Clay have free plans, and the other tools you run yourself start at about $39 to $55 a month. Check how many contacts that includes. Agents that do more of the job, like Agent Frank and 11x, start at $499 a month or need a quote.
 
 Q: Will AI replace SDRs?
 A: It can take over research, first drafts, and follow-ups. People are still better at replies, phone calls, and noticing that the offer isn't working.

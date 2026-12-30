@@ -51,13 +51,13 @@ Cognism | cognism.com | Contacts, checked mobiles | By quote | Europe
 Lusha | lusha.com | Contacts | $0 | Small lists
 Attio | attio.com | Companies and people | $0 | Automatic enrichment
 Clarify | clarify.ai | Contacts and companies | $0 | Startups
-Omniscient | tryomniscient.com | Contacts, and facts from your calls | $39/seat/month billed yearly | Your own conversations
+Omniscient | tryomniscient.com | Contacts, plus facts from your calls on Pro | $39/seat/month billed yearly | Your own conversations
 ```
 
 ### 1. Clay
 
 - **Best for:** Details that a single database can't find
-- **Pricing:** Free is [$0](https://www.clay.com/pricing), with up to 200 rows a table. Launch is from $185 a month and Growth from $495, billed monthly. Enterprise is a custom price
+- **Pricing:** Free is [$0](https://www.clay.com/pricing), with up to 200 rows a table. Flex is $50 a month, Launch is from $185 a month and Growth from $495, billed monthly. Enterprise is a custom price
 
 Clay is a table where each column can look something up. If the first database doesn't have a person's email, it asks a second and then a third, and stops when one finds it. It can draw on more than 150 data providers.
 
@@ -85,7 +85,7 @@ Here are Clay's main features:
 - **CRM sync is expensive:** Growth starts at $495 a month, billed monthly.
 - **Costs need watching:** Credits and actions are counted separately, and a large table uses both.
 
-Clay is the best choice for hard cases and unusual questions, as long as someone enjoys building in tables. A small team might spend $185 a month on Launch. If you only need emails for a hundred people, Lusha is faster.
+Clay is the best choice for hard cases and unusual questions, as long as someone enjoys building in tables. Flex at $50 a month is enough for a first project, and Launch at $185 adds more credits and job change signals. If you only need emails for a hundred people, Lusha is simpler.
 
 ### 2. Apollo
 
@@ -109,7 +109,7 @@ Here are Apollo's main features:
 
 - **Enrichment and outreach together:** You don't need to move the list to a second tool.
 - **Free to test:** You can check its accuracy on a small list first.
-- **Useful beyond enrichment:** It also has pipelines and call recording.
+- **Useful beyond enrichment:** It also has deal pipelines, and Professional adds call recording.
 
 **Cons**
 
@@ -245,7 +245,7 @@ Here are Attio's main features:
 
 **Cons**
 
-- **Better for company facts than phone numbers:** Reps who call will need another source.
+- **Not a phone number source:** Its feature list doesn't mention verified mobile numbers, so reps who call will probably need another tool.
 - **It's a full CRM:** To use the enrichment, you'd move your data into it.
 - **Price grows with the team:** Each new person adds $35 to $79 a month.
 
@@ -272,7 +272,7 @@ Here are Clarify's main features:
 
 **Pros**
 
-- **Multi-source enrichment for free:** Most tools charge for this.
+- **Multi-source enrichment for free:** Lusha, by comparison, starts waterfall enrichment on a paid plan.
 - **One price for any team size:** Ten people pay the same as two.
 - **Meetings are covered too:** Notes and contact details are in the same record.
 
@@ -368,9 +368,9 @@ Tool A finds more, but Tool B is the better buy because more of its answers are 
 
 Fill in only what you'll use. Every field has to be kept up to date, and extra ones make records harder to read.
 
-A good test is to ask what you'd do differently if you knew the answer. Company size might decide which rep gets the lead, so it's worth having. The year a company was founded rarely changes anything.
+A good test is to ask what you'd do differently if you knew the answer. Company size might decide which rep gets the lead, so it's worth having. The year a company was founded probably won't change what you do.
 
-For most teams, five fields are enough: name, title, company, email and company size. Then add a line in your own words about why you're talking to them.
+Five fields are a good start: name, title, company, email and company size. Then add a line in your own words about why you're talking to them.
 
 This is information about real people, so handle it with care. Know where the tool gets its data, tell people if they ask, and delete their details on request. The rules are strict in some regions, so check the ones that apply to you.
 

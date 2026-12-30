@@ -197,7 +197,7 @@ Usage is limited each month, so check these numbers before you plan a big projec
 | Premium | 1,000 | 5,000 | 10,000 | 5,000 |
 | Enterprise | Custom | Custom | Custom | Custom |
 
-Say you want AI to fill in one field for 3,000 contacts. Whether Standard covers that depends on whether the limit is shared by the team, so ask folk before you start. Our [folk review](/blog/folk-crm-review/) covers the assistants in more detail.
+Say you want AI to fill in one field for 3,000 contacts. Whether Standard covers that depends on whether the limit is shared by the team, so ask folk before you start. The [folk review](/blog/folk-crm-review/) covers the assistants in more detail.
 
 Omniscient has a single agent, and three things shape its answers:
 
@@ -321,7 +321,7 @@ The Email plan, at $39, covers all of that. If you also want call notes and sugg
 
 If you're still unsure, write down your ten best clients and how you met each one. If most came through introductions, start with folk. If most came from outreach, try Omniscient and ask Otto to find ten similar companies.
 
-You can also compare 13 other options in our list of [folk alternatives](/blog/folk-crm-alternatives/). Both products have a 14-day trial with no credit card, so you can take your time and see which one your team enjoys using.
+You can also compare 13 other options in this list of [folk alternatives](/blog/folk-crm-alternatives/). Both products have a 14-day trial with no credit card, so you can take your time and see which one your team enjoys using.
 
 ```faq
 Q: What is the main difference between Omniscient and folk?

@@ -53,7 +53,7 @@ Here are folk's main features:
 
 - **folkX extension:** save people from LinkedIn, Gmail and any website
 - **Groups and pipeline views:** sort contacts and move them through stages
-- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
+- **Email, calendar and WhatsApp sync:** on every plan
 - **Unlimited contacts:** on every plan
 - **Email sequences:** automated follow-ups, from Premium
 - **Deals and dashboards:** from Premium

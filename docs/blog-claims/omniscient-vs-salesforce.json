@@ -439,6 +439,12 @@
       "claim": "Approval processes, deal scoring and call insights start on Core",
       "status": "supported",
       "evidence": "https://www.salesforce.com/sales/pricing/ (brief, read December 30, 2026)"
+    },
+    {
+      "id": "salesforce-starter-flows",
+      "claim": "Starter Suite includes built-in sales flows and lead routing",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/small-business/starter/ (read December 30, 2026)"
     }
   ]
 }

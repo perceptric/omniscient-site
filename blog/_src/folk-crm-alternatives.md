@@ -508,7 +508,7 @@ Clarify offers very good value for a growing team with many calls. Choose Starte
 ### 10. Twenty
 
 - **Best for:** Technical teams that want to own their data
-- **Pricing:** [Free if you host it yourself](https://twenty.com/pricing), or from $9 per user a month in the cloud, billed yearly
+- **Pricing:** [Free if you host the Pro version yourself](https://twenty.com/pricing), or from $9 per user a month in the cloud, billed yearly
 
 Twenty is an open-source CRM. You can run it on your own server, which keeps your contacts under your control, or use the hosted version.
 
@@ -534,7 +534,7 @@ Here are Twenty's main features:
 
 **Pros**
 
-- **Control over code and data:** Hosting it yourself is free.
+- **Control over code and data:** You can host the Pro version yourself at no cost.
 - **Unlimited dashboards from Pro:** folk includes dashboards only on Premium.
 - **A 30-day cloud trial:** You don't need a card to start.
 

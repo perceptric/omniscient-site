@@ -47,15 +47,15 @@ Here are all eight, with the monthly price for three people:
 Tool | Domain | Leads included? | Three people a month | Best for
 Woodpecker | woodpecker.co | 100 credits | From $29 | Small budgets
 Instantly | instantly.ai | For credits | $47 | High volume
-Salesforge | salesforge.ai | Separate product | $96, or $48 for one user | Several languages
 Mailshake | mailshake.com | 50 credits | $49 | Email and phone
 lemlist | lemlist.com | Yes, with credits | $55 | Personalized emails
 Mixmax | mixmax.com | No | $87 | Short lists in Gmail
+Salesforge | salesforge.ai | Separate product | $96 | Several languages
 Omniscient | tryomniscient.com | 750 a person | $117 | Replies kept in a CRM
 Apollo | apollo.io | Yes, with credits | $147 | Finding contacts
 ```
 
-![Three people a month: Woodpecker $29, Instantly $47, Salesforge $48, Mailshake $49, lemlist $55, Mixmax $87, Omniscient $117, Apollo $147. Salesforge's $48 plan is for one user](/assets/blog/best-cold-email-software/three-people.svg)
+![Three people a month: Woodpecker $29, Instantly $47, Mailshake $49, lemlist $55, Mixmax $87, Salesforge $96, Omniscient $117, Apollo $147](/assets/blog/best-cold-email-software/three-people.svg)
 
 ### 1. Instantly
 
@@ -221,7 +221,7 @@ Here are Salesforge's main features:
 - **Extras are separate products:** Lead data and mailboxes from the same company come with their own bills.
 - **Translations need a check:** Ask a native speaker to read the first few emails.
 
-Salesforge is worth paying for if you sell across languages. Three people pay $96 a month on Growth. If everyone you write to speaks English, Instantly offers a larger range for less.
+Salesforge is worth paying for if you sell across languages. Three people pay $96 a month on Growth. If everyone you write to speaks English, Instantly covers the whole team for $47 a month.
 
 ### 6. Apollo
 
@@ -246,11 +246,11 @@ Here are Apollo's main features:
 
 - **Contacts are included:** You can build a list and email it in one tool.
 - **Free to start:** There's no deadline to decide.
-- **More than email:** Pipelines and call recording may replace a second tool.
+- **More than email:** Deal pipelines come with it, and Professional adds call recording.
 
 **Cons**
 
-- **Every seat is charged:** Three people on Basic pay more than on any other tool here.
+- **Every seat is charged:** At $147 a month for three, Basic is the highest price in the table above.
 - **One plan for everyone:** If one rep needs Professional, the whole team moves up.
 - **Credits expire:** Anything you don't use in a billing cycle is lost.
 

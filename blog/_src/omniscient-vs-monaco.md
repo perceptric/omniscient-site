@@ -122,7 +122,7 @@ You can add people yourself as well. The Chrome extension saves up to 10 people 
 ### Pros
 
 - **A small first cost:** You can start with one seat at $39 a month, billed yearly, or $47 paid monthly.
-- **A predictable bill:** The price is set per seat, and outreach emails are unlimited.
+- **Public prices per seat:** You can see what each plan costs before you sign up, and outreach emails are unlimited.
 - **Try it on real deals:** The 14-day trial has everything in Pro, with no card and no sales call.
 - **Reasons behind each change:** On Pro, suggested deal updates come with what the buyer said.
 
@@ -210,7 +210,7 @@ Prices are from each vendor's site in December 2026.
 | | Monaco | Omniscient |
 |---|---|---|
 | To start | $10,000 upfront, for 1,000,000 credits at one cent each | Email $39, Multichannel $79, or Pro $139 per seat a month, billed yearly |
-| After that | A monthly bill for what you use | The same price per seat |
+| After that | A monthly bill for what you use | Your plan's price per seat |
 | Users | Unlimited | One seat for each person |
 | Extras | The account executive is included | Extra verified contacts at 4 cents each, or 3 cents on Pro, and extra LinkedIn accounts at $25 a month |
 | Trial | Starts with a demo | 14 days free, no credit card |
@@ -280,7 +280,7 @@ You can read more in the full [Monaco review](/blog/monaco-crm-review/), the lis
 
 ```faq
 Q: What is the difference between Omniscient and Monaco?
-A: Monaco builds your target list and outreach for you, and one of its account executives helps you run it. You pay with credits. Omniscient is a CRM you run yourself for a set price per seat. Its AI agent, Otto, finds leads and drafts emails, and on Pro it also gets you ready for meetings and writes up your calls.
+A: Monaco builds your target list and outreach for you, and one of its account executives helps you run it. You pay with credits. Omniscient is a CRM you run yourself and pay for per seat. Its AI agent, Otto, finds leads and drafts emails, and on Pro it also gets you ready for meetings and writes up your calls.
 Q: How much does Monaco cost?
 A: It starts with a $10,000 payment for 1,000,000 credits, which lasts most customers about three months. After that, you pay each month for what you use. For comparison, three people on Omniscient Pro pay $5,004 for a full year.
 Q: Is there a free trial of Omniscient or Monaco?

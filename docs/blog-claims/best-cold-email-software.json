@@ -148,9 +148,9 @@
     },
     {
       "id": "apollo-features",
-      "claim": "Apollo: email campaigns, shared credits, pipelines, CRM connections and call recording on every plan; Outlook on paid plans",
+      "claim": "Apollo: email campaigns, shared credits and pipelines on every plan; Outlook on paid plans; Salesforce and HubSpot connections; AI features, call recording and advanced CRM integrations listed under Professional",
       "status": "supported",
-      "evidence": "https://www.apollo.io/pricing (and docs/blog-features.md)"
+      "evidence": "https://www.apollo.io/pricing (December 30, 2026)"
     }
   ]
 }

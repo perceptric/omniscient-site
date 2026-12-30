@@ -191,7 +191,7 @@ Here are Nutshell's main features:
 
 **Pros**
 
-- **Targets are easy to follow:** Each person can see their own progress as well as the manager.
+- **Built around targets:** Quotas are part of the CRM, so you don't need a separate spreadsheet to follow them.
 - **Free onboarding and data migration:** The team helps you move over, which lowers the cost of switching.
 - **Live support on every plan:** You can get help without paying for a higher tier.
 

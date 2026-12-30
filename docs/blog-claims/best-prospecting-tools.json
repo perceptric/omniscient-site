@@ -142,15 +142,21 @@
     },
     {
       "id": "apollo-features",
-      "claim": "Apollo: shared credits, email campaigns, pipelines and call recording on every plan; Outlook on paid plans; Salesforce and HubSpot",
+      "claim": "Apollo: email campaigns, shared credits and pipelines on every plan; Outlook on paid plans; Salesforce and HubSpot connections; AI features, call recording and advanced CRM integrations listed under Professional",
       "status": "supported",
-      "evidence": "https://www.apollo.io/pricing (and docs/blog-features.md)"
+      "evidence": "https://www.apollo.io/pricing (December 30, 2026)"
     },
     {
       "id": "credit-math",
       "claim": "40 / 5 = 8 and 400 / 5 = 80 phone numbers (Lusha); 200 x $1 = $200 (HubSpot agent)",
       "status": "math",
       "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "clay-flex",
+      "claim": "Clay Flex $50 a month, monthly billing, with email campaigns; Free allows up to 200 rows a table; Launch adds more credits and job change signals",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing (December 30, 2026)"
     }
   ]
 }

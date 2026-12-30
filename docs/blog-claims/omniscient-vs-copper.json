@@ -1,6 +1,6 @@
 {
   "evidence_scope": "copper.com/pricing (cards and the check and cross marks in its table), support.copper.com articles on pipelines and the AI email tools, tryomniscient.com/pricing",
-  "checked": "2026-12-26",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "plans",
@@ -105,12 +105,6 @@
       "evidence": "https://www.copper.com/ (docs/blog-tool-facts.md, December 26, 2026)"
     },
     {
-      "id": "sample-figures",
-      "claim": "Sample figures in the example graphics and the Northwind screenshots: 48, $72,000",
-      "status": "example",
-      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
-    },
-    {
       "id": "features-copper",
       "claim": "Feature list: Gmail and Calendar extension: see and update your CRM without leaving Google, on every plan; Google Contacts and Drive sync: people and files stay connected, on every plan; Projects: manage the work after a client signs, on every plan; Task automation: creates your to-dos for you, on every plan; Email templates: on every plan; LinkedIn: add someone as a contact in one click, on every plan; Mobile apps: on every plan; Pipelines: basic ones on every plan, with won and lost tracking from Professional; Workflow automation: from Professional; Bulk email and open tracking: from Professional; Reports: activity and pipeline reports from Professional, and custom ones on Business; Integrations: Slack, QuickBooks, Mailchimp, and DocuSign, from Professional; Email series: automated follow-ups, on Business",
       "status": "supported",
@@ -133,6 +127,18 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "status": "example",
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics and product screenshots: 48 leads, $72,000 to $60,000, the 14th",
+      "evidence": "Shown in the product screenshots and the quote graphic"
+    },
+    {
+      "status": "supported",
+      "id": "copper-reread",
+      "claim": "Copper's recommendations suggest next steps from upcoming meetings, tasks and overdue email responses; Email series is on Business; Google Contact Sync captures the people you email; plan prices unchanged",
+      "evidence": "https://www.copper.com/pricing (read December 30, 2026)"
     }
   ]
 }

@@ -341,7 +341,7 @@ Here are Dialpad Sell's main features:
 
 **Cons**
 
-- **The highest price for six on this list:** Essentials costs $234 a month.
+- **A high starting price:** $39 a user is the most expensive first plan here among tools that publish prices.
 - **Live Coach needs Advanced:** That's $59 a user.
 - **Prompts can distract:** Try them with a few reps before you turn them on for all.
 
@@ -396,7 +396,7 @@ kind: rows
 # Four moments worth reviewing
 Right after the price | [+ Very useful] | Did the rep wait, or start to offer a discount?
 "How do you do this today?" | [+ Very useful] | Did the rep ask, and then listen?
-A new name comes up | [~ Useful] | "I'd need to check with Martin." What is Martin's role?
+A new name comes up | [~ Useful] | "We'd need to check with Martin." What is Martin's role?
 The last two minutes | [+ Very useful] | Is there a date and time for the next step?
 ```
 

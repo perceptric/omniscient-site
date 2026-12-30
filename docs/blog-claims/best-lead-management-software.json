@@ -151,6 +151,30 @@
       "claim": "monday CRM: unlimited pipelines, free viewers and 24/7 support on every plan; two-way email from Standard; 100,000 contacts and deals on Pro",
       "status": "supported",
       "evidence": "https://mondaycrm.ai/pricing (and docs/blog-features.md, docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "hubspot-notetaker",
+      "claim": "HubSpot AI Notetaker records Google Meet, Teams and Zoom calls and writes notes; on Starter, Professional and Enterprise. From April 2027, Starter gets 5 transcribed meetings a seat a month",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales/ai-notetaker (December 30, 2026)"
+    },
+    {
+      "id": "zoho-prices",
+      "claim": "Zoho CRM billed yearly: Standard $14 a user a month, Professional $23, Enterprise $40",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md, https://www.zoho.com/crm/zohocrm-pricing.html"
+    },
+    {
+      "id": "zoho-math",
+      "claim": "4 x $14 = $56 and 4 x $23 = $92 (Zoho CRM)",
+      "status": "math",
+      "evidence": "math"
+    },
+    {
+      "id": "limits-more",
+      "claim": "Pipedrive leads and deals a seat: 2,500 on Lite and 5,000 on Growth, closed deals count; Nutshell AI outcomes 10 a month on Foundation and 40 on Pro, shared; monday CRM Basic allows 5 columns per board",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md"
     }
   ]
 }

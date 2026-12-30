@@ -15,7 +15,7 @@ In a small business, the same few people serve customers, answer the phone, writ
 
 This guide sorts 13 AI tools by the job they do, so you can start with the one that costs you the most time. For each tool, you'll find what it does, the main features, the pros and cons, and what you'd pay.
 
-You won't need all 13. Many shops with four people can cover their needs with two or three. A bike shop is the example throughout, but the advice applies just as well to a salon, a clinic or a building company.
+You won't need all 13. A shop with four people may only need two or three. A bike shop is the example throughout, but the advice applies just as well to a salon, a clinic or a building company.
 
 ## Which job should you hand over first?
 
@@ -138,7 +138,7 @@ Kommo is a strong choice if your customers prefer to message. Two people on Adva
 - **Best for:** People who are new to AI at work
 - **Pricing:** Free, then $8 a month for Go or $20 for Plus
 
-ChatGPT is a general AI assistant. You describe what you need in normal words, and it writes a draft you can edit. Small businesses often use it for job ads, product descriptions, replies to reviews and signs.
+ChatGPT is a general AI assistant. You describe what you need in normal words, and it writes a draft you can edit. It's useful for job ads, product descriptions, replies to reviews and signs.
 
 Good results depend on the details you give it. It doesn't know your prices, your opening hours or what happened with a customer, so include those in your request.
 
@@ -261,7 +261,7 @@ Here are Brevo's main features:
 - **The daily limit slows bigger lists:** With 900 contacts, one newsletter takes three days on Free.
 - **Free is for one user:** You'll share a login or upgrade if two people write emails.
 
-Brevo suits a local business that sends a newsletter once or twice a month. Many will pay $9 to $18. If you sell online and want emails based on past orders, Klaviyo is the better option.
+Brevo suits a local business that sends a newsletter once or twice a month. Expect to pay from $9 a month, or from $18 with automation. If you sell online and want emails based on past orders, Klaviyo is the better option.
 
 ### 7. Klaviyo
 
@@ -302,7 +302,7 @@ Choose Klaviyo if most of your sales happen online. You'd pay $20 a month for 50
 
 [Omniscient](/) is an agentic CRM, which means it keeps track of your customers and sales and has an AI agent, Otto, that does part of the work. It's for sales that take several conversations.
 
-Suppose a hotel asks you to supply 20 bikes for its guests and service them every month. That involves emails, a visit, a quote and a few weeks of waiting. Omniscient keeps the whole history in one place, and Otto can draft your next email:
+Suppose a hotel asks you to supply 20 bikes for its guests and service them every month. That involves emails, a visit, a quote and a few weeks of waiting. Omniscient keeps the whole history in one place, and on the Pro plan, Otto can draft your next email:
 
 ![A draft reply to a customer, ready to check](/assets/blog/product/otto-email-draft.webp "Ask for a reply, and get a draft that answers their questions")
 
@@ -340,7 +340,7 @@ Here are Omniscient's main features:
 
 - **Not for walk-in trade:** It won't help a shop whose customers come through the door, and it doesn't send newsletters.
 - **No free plan:** There's a 14-day trial, then you pay from $39 a seat.
-- **Call notes and Ask Otto are on Pro:** That plan costs $139 a seat a month, billed yearly.
+- **Drafts, call notes and Ask Otto are on Pro:** That plan costs $139 a seat a month, billed yearly.
 
 Omniscient is worth a look if a few business customers could make a real difference to your year. One seat is often enough at first, at $39 a month. If you want a free CRM to begin with, HubSpot is the better starting point.
 
@@ -389,7 +389,7 @@ This is the best free CRM here for one or two people. Three people pay $60 a mon
 
 Calendly lets customers book a time from a link. You set the hours you're available, such as Tuesday and Thursday afternoons for bike fittings, and add the link to your website. The booking then appears in your calendar.
 
-Free covers one type of appointment, which is enough for many small businesses. Reminders, which help people remember to come, start on Standard.
+Free covers one type of appointment, which may be all you need. Reminders, which help people remember to come, start on Standard.
 
 Here are Calendly's main features:
 
@@ -429,12 +429,12 @@ Here are Otter's main features:
 - **iPhone and Android apps:** record from anywhere
 - **AI chat:** ask what was said, with 20 questions a month on Free
 - **Speaker names:** know who said what
-- **17 languages:** including English, Spanish, French and German
+- **17 languages:** for transcripts in more than English
 - **Longer conversations:** up to 90 minutes on Pro
 
 **Pros**
 
-- **Works in person:** Many notetakers are designed only for video calls.
+- **Works in person:** You can record a conversation at the counter with your phone.
 - **Plenty of free time:** 300 minutes a month covers ten conversations of half an hour.
 - **Searchable records:** You can check an exact measurement or request weeks later.
 
@@ -507,7 +507,7 @@ Here are Zapier's main features:
 
 - **Setup takes focus:** Allow an hour for your first one, including testing.
 - **Costs rise with orders:** Each completed step uses a task, so busy months use more.
-- **Two steps on Free:** Many real jobs need three.
+- **Two steps on Free:** The order example above needs three, so it takes a paid plan.
 
 Leave Zapier until you know which tools you're keeping, because each change means editing your Zaps. If you still copy the same details daily at that point, $19.99 a month is reasonable.
 
@@ -531,7 +531,7 @@ This works well because you're judging the tool on your own work, and your cost 
 
 **Protect private information.** Keep card numbers, health details and staff matters out of a tool until you've checked how it handles your data.
 
-**Tell people when they're talking to an AI.** Most customers accept it when they know, and finding out later can cost you their trust.
+**Tell people when they're talking to an AI.** Customers deserve to know, and finding out later can cost you their trust.
 
 ## Is it worth $20 a month?
 
