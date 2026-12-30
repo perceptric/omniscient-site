@@ -1,12 +1,12 @@
 {
-  "evidence_scope": "Vendors' pricing and product pages, read December 27, 2026",
-  "checked": "2026-12-27",
+  "evidence_scope": "Vendors' pricing, product and help pages, reread December 30, 2026",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "omniscient",
-      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Email; call notes, briefs, follow-up drafts, deal updates, forecast, and skills on Pro; every person needs a seat; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 300 verified contacts, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
+      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Email; call notes, briefs, follow-up drafts, deal updates, forecast, and skills on Pro; every person needs a seat; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 300 verified contacts, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot; LinkedIn is $25 a month per account on Email and one account is included from Multichannel; A/B/C testing from Multichannel; follow-ups stop on a reply, a booked meeting or an unsubscribe",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing"
+      "evidence": "https://tryomniscient.com/pricing (reread December 30, 2026) and docs/omniscient-description.md"
     },
     {
       "id": "close",
@@ -64,7 +64,7 @@
     },
     {
       "id": "example",
-      "claim": "The team of three, 11 days, the 9th, 30 people, 50 people, 20 to 200 people and the 20-second recording are illustrations",
+      "claim": "The team of three that sells acoustic panels, 40 people on Monday, restaurants with 50 to 200 staff, the 9th and the 14th, 11 days, 30 people, 50 people, 300 restaurants, 5,000 people, 20 to 200 people, 180 fewer apologies (200 - 20) and the 20-second recording are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -91,6 +91,96 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "close-workflows",
+      "claim": "Close Workflows can send email and SMS and create call tasks; incoming email, SMS, call and meeting booked goals are on by default when there is a recipient and pause the run; delays from 1 minute up to 365 days; a communication window sets days and times",
+      "status": "supported",
+      "evidence": "https://help.close.com/docs/workflows (read December 30, 2026)"
+    },
+    {
+      "id": "hubspot-sequences",
+      "claim": "HubSpot sequences need Professional or Enterprise; automated emails, manual email, call and general tasks, Sales Navigator InMail and connection request tasks; follow-up is handled when a contact responds or books a meeting; sent from the connected individual address; 10 email templates in each; Breeze can build one; example with a call task three business days later",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences (read December 30, 2026)"
+    },
+    {
+      "id": "hubspot-limit",
+      "claim": "HubSpot Professional has 5,000 sequences per account and up to 500 sequence sends a user a day; onboarding costs $1,500 once",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026)"
+    },
+    {
+      "id": "pipedrive-sequences",
+      "claim": "Pipedrive sequences are for deals or leads, with activities and draft or automatic emails, up to 15 steps and up to 500 items each, from Growth; 5 per company on Growth, 25 on Premium; the page describes marking a sequence as completed by hand and doesn't mention stopping on a reply",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/sequences and https://support.pipedrive.com/en/article/usage-limits-in-pipedrive (read December 30, 2026)"
+    },
+    {
+      "id": "attio-sequences",
+      "claim": "Attio sequences always exit on Reply received, with Meeting booked optional; the reply must come from the same address on the same thread; unsubscribe link required; business days; delegated sending; up to 1,000 recipients enrolled at once; a workflow can enroll people",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/automations/sequences/create-a-sequence and https://attio.com/platform/sequences (read December 30, 2026)"
+    },
+    {
+      "id": "folk-more",
+      "claim": "folk Premium allows 5,000 messages a member a month; campaign analytics tracks opens, clicks, replies and bounces with a custom sender; the Follow-up Assistant flags quiet conversations and drafts a reply",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "nimble-more",
+      "claim": "Nimble has one plan; sequences are built by hand or with AI and sent from your own address; 25,000 contacts for the account; email marketing add-on $15 a month; web chat and forms $12 a month per team; 1,000 group messages a user a month",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "features-close",
+      "claim": "Feature list: Workflows: automated emails, texts, and next steps, from Growth; Built-in calling: on every plan, with calls billed on top; Texting: send texts from the CRM, also billed on top; Power Dialer: calls through a list for you, from Growth; Predictive Dialer: on Scale; Call Assistant: transcripts and summaries, for $50 a month plus $0.02 a minute; Chloe and AI Agents: on every plan; MCP: use Close from ChatGPT or Claude, on every plan; Unlimited users and leads: from Essentials; Free data move: from HubSpot, Salesforce, Pipedrive, and others",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "Feature list: Sequences: automated follow-ups that stop when someone replies or books, on Professional; Email templates: save your best emails and share them with your team; Email tracking: get a notification when someone opens your email; Meeting links: let people book a time on your calendar; Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Mobile app: for iPhone and Android; Forecasting: also on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Feature list: Email sequences: 5 per company on Growth and 25 on Premium; Email sync: from Growth, with one account a user; Automations: 50 per company on Growth and 150 on Premium; AI email writing: from Premium; Visual pipelines: drag and drop your deals, on every plan; Rotting deals: turns a deal red when it sits too long in one stage, once you switch it on; Unlimited contacts: no cap on any plan; Scheduler: let people book you, with Google Meet or Zoom links added to the invite; Forecast view: your expected revenue by stage, from Growth; Pipedrive Nova: AI briefings before meetings and summaries after, on every plan; LeadBooster: a chatbot, live chat, web forms, and a prospecting tool, from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-attio",
+      "claim": "Feature list: Sequences: automated outreach, from Pro; Workflows: automations that run on monthly credits, on every plan; Automatic records: contacts and companies get created from your email and calendar; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Automatic enrichment: company and contact details filled in, on every plan; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; MCP: connect Claude or ChatGPT to your workspace, on every plan; Call intelligence: recording and notes for your calls, from Pro; Custom objects: from Pro; SSO and audit logs: an add-on for Pro, and included with Ultra",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: Email sequences: automated follow-ups, from Premium; folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Email, calendar, and WhatsApp sync: on every plan; Pipeline views: a board of your contacts, on every plan; Unlimited contacts: on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; Deals and custom objects: from Premium; Dashboards: from Premium; API, Zapier, and Make: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-monday-crm",
+      "claim": "Feature list: Email sequences and mass emails: from Pro; Two-way email: with Gmail and Outlook, from Standard; Automations: 250 a month on Standard and 25,000 on Pro; Unlimited pipelines: change them yourself, on every plan; Free viewers: as many read-only users as you want, on every plan; Contacts and deals: 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro; AI credits: 6,000 one-time credits to try the AI features; 24/7 support: on every plan",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-freshsales",
+      "claim": "Feature list: Sales sequences: automated follow-ups, from Pro; Contact scoring: see who to call first, from Pro; Email templates and custom fields: from Growth; Phone, chat, and email: built in, from Growth; Kanban view: see your deals on a board, from Growth; Contact lifecycle stages: know who's a lead and who's a customer, from Growth; Basic workflows: from Growth; Deal insights and territories: from Pro; Forecasting insights: on Enterprise; Freddy AI Agent: a chatbot with 500 sessions included once, then $49 per 100",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nimble",
+      "claim": "Feature list: AI Sequences: automated follow-ups that still sound personal; Google Workspace and Microsoft 365 sync: your emails, calendars, and contacts in one place; Prospector: an extension that brings Nimble into Gmail, Outlook, social sites, and the web; Stay-in-touch reminders: weekly, monthly, or whatever you choose; 25,000 contacts: plus deals, tasks, and pipelines; Workflows: run any repeating process as a board or a list; Group messages: up to 1,000 personalized emails per user a month, with open and click tracking; MCP: use Nimble from Claude and ChatGPT; Real people for support: by chat and email, plus daily live Q&A sessions",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }

@@ -5,9 +5,9 @@
   "claims": [
     {
       "id": "definition",
-      "claim": "Demand generation creates awareness and interest in a company's products; lead generation turns attention into leads",
+      "claim": "Demand generation creates awareness, educates the market and builds trust before someone is ready to buy, with ungated content, podcasts, videos and paid media; lead generation turns interest into leads; brand search and inbound growth are among its measures",
       "status": "supported",
-      "evidence": "https://www.cognism.com/blog/demand-generation-vs-lead-generation"
+      "evidence": "https://www.cognism.com/blog/demand-generation-vs-lead-generation (read December 30, 2026)"
     },
     {
       "id": "market",
@@ -17,9 +17,9 @@
     },
     {
       "id": "example",
-      "claim": "Going through your last 20 calls; only 40 possible customers and 40 lunches",
+      "claim": "Going through your last 20 calls; only 40 possible customers and 40 lunches; Petra's cold-store email with a video section at 1:30 and 50 viewers are illustrations",
       "status": "example",
-      "evidence": "Advice and a sample case"
+      "evidence": "Advice and sample cases in the text"
     },
     {
       "id": "omniscient-ask",
