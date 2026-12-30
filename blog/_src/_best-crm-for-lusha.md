@@ -183,7 +183,7 @@ Here are Pipedrive's main features:
 - **Updates existing contacts:** One setting lets an export correct old job titles, emails and numbers.
 - **Shows slow deals:** Once it's switched on, a deal turns red when it stays in one stage too long.
 - **No contact limit:** You can add as many people as your credits allow, on any plan.
-- **Sequences below the top plans:** Growth includes 5 email sequences for the company.
+- **Email sequences on Growth:** You get 5 for the company, so you can follow up with new contacts automatically.
 
 **Cons**
 
@@ -220,7 +220,7 @@ Here are Salesforce's main features:
 - **Bulk updates:** Lusha can refresh records you already have, in addition to adding new ones.
 - **Flexible imports:** You choose whether each person becomes a lead, a contact or an account.
 - **Safe testing:** A sandbox lets you find mistakes before they reach your real data.
-- **Email integration on every plan:** Gmail and Outlook are covered, including on Free Suite.
+- **Email integration on every plan:** Gmail and Outlook are covered, even on Salesforce's free plan.
 
 **Cons**
 
@@ -233,7 +233,7 @@ Salesforce is worth choosing if you already run on it and your data needs repair
 ### 5. Zoho CRM
 
 - **Best for:** Teams that get most of their leads through a website form
-- **Pricing:** Free for three users, then [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- **Pricing:** Free for three users. [Standard](https://www.zoho.com/crm/zohocrm-pricing.html) is $14 per user a month, billed yearly
 
 Zoho CRM is a low-cost CRM with a wide range of features, including web forms and automation on its free plan. Its Lusha connection is particularly helpful for inbound leads.
 
@@ -264,7 +264,7 @@ Here are Zoho CRM's main features:
 - **5,000 records on Free:** The limit covers all your records together, so a large import will use it up.
 - **Longer setup:** There are many settings, and you'll want to configure them before your team starts.
 
-Zoho CRM is a strong choice when leads come to you. Two people can start free, and paid plans add cadences and calling. If you find buyers one at a time on LinkedIn, Capsule is quicker to use.
+Zoho CRM is a strong choice when leads come to you. Two people can start free, and Standard adds cadences and calling for $28 a month. If you find buyers one at a time on LinkedIn, Capsule is quicker to use.
 
 ### 6. Capsule
 

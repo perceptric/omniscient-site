@@ -32,7 +32,7 @@ The last row matters most. Everything in a Notion CRM is entered by hand unless 
 
 ### What it costs
 
-You can build everything in the steps below on Notion's free plan. Database automations, which come up in step 6, need a paid plan. Plus is $10 per member a month billed yearly, or $12 billed monthly. For a team of two, that's $20 a month on the yearly plan.
+You can build the tables, views and formula below on Notion's free plan. It has a limit on how much content you can add before you have to upgrade, so check it if you're moving a long list. Database automations, which come up in step 6, need a paid plan. Plus is $10 per member a month billed yearly, or $12 billed monthly. For a team of two, that's $20 a month on the yearly plan.
 
 ## What you'll build
 
@@ -130,7 +130,7 @@ Notion can also take over some of the typing:
 
 **Pros**
 
-- **Low cost:** You can run the whole setup on the free plan, or pay $10 per member a month, billed yearly, to add automations.
+- **Low cost:** You can start on the free plan. Plus adds automations and lifts the content limit, at $10 per member a month billed yearly.
 - **Flexible structure:** You choose every field, stage and view, and you can change them at any time.
 - **Work and sales together:** Project notes and briefs can sit in the same workspace as the deal they belong to.
 

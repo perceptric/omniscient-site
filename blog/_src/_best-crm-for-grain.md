@@ -23,7 +23,7 @@ Four points make the biggest difference:
 
 - **Where the recording goes:** A link on the contact is useful. A link on the deal is better, because that's the page you'll open before the next call.
 - **Whether Grain can fill in fields:** A field is one box on a record, such as "deadline" or "budget". With HubSpot and Salesforce, Grain can write the answer into the box for you.
-- **Whether it needs Zapier:** Zapier passes information from one app to another. It's dependable for simple jobs, but someone on your team has to set it up and look after it.
+- **Whether it needs Zapier:** Zapier passes information from one app to another. You don't need to write code, but someone on your team has to set it up and look after it.
 - **Who has to pay:** Some people record calls and others only watch them. Look for a CRM that doesn't charge both groups the same.
 
 ### Which Grain plan do you need?
@@ -99,7 +99,7 @@ Here are HubSpot's main features:
 - **Two users on the free plan:** A third person who edits records means paying for Starter.
 - **Costly step up:** Forecasting and automatic follow-ups need Professional, at about $100 a seat plus $1,500 for onboarding.
 
-HubSpot is the best starting point for most Grain users. Six people on Starter pay $120 a month, or less if some only need to view. If you'd need sequences or a forecast from the first day, compare the Professional price with the other options here first.
+HubSpot is the best starting point for most Grain users. Six people on Starter pay $120 a month, or less if some only need to view. If you'd need automatic follow-ups or a forecast from the first day, compare the Professional price with the other options here first.
 
 ### 2. Omniscient
 
@@ -305,7 +305,7 @@ Choose monday CRM if you build or deliver something after the sale and want both
 ### 7. Close
 
 - **Best for:** Teams that sell mostly by phone
-- **Pricing:** Essentials is $35 per user a month billed yearly, with calls and texts charged on top
+- **Pricing:** Solo is $9 a month for one person. Essentials, for teams, is $35 per user a month billed yearly, with calls and texts charged on top
 
 Close is a sales CRM with a phone built in. You call from the lead's page, and the call is saved there along with emails and texts, so reps don't have to log their activity.
 
@@ -371,7 +371,7 @@ Here are Less Annoying CRM's main features:
 
 - **No view-only price:** Someone who only looks things up costs the same as a daily user.
 - **Zapier is required for Grain:** Recordings arrive as notes, so your team updates the lead by hand.
-- **No AI features listed:** Its product page doesn't mention any, so expect to write updates by hand.
+- **No AI features listed:** Its product page doesn't mention any, so you'd still rely on Grain for call summaries.
 
 Less Annoying CRM is a sensible choice for a small team that values simplicity and good support. If you want call details to flow into fields, HubSpot is worth the extra $30 a month for six.
 

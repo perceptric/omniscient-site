@@ -176,7 +176,7 @@ Omniscient tracks deals with other businesses, so it isn't made for counting dai
 
 A simple system works well when it's kept up to date: one list, ten columns, a next step on every row and a short check each Friday.
 
-You can set up the sheet today with only the deals that are open right now. By next Friday, you'll already have a clearer view of what next month could bring. Good luck with it, and enjoy seeing the numbers come together.
+You can set up the sheet today with only the deals that are open right now. By next Friday, you'll already have a clearer view of what next month could bring. We hope it makes your month easier to plan.
 
 ```faq
 Q: What is the best way to track sales?

@@ -1,20 +1,97 @@
 {
-  "evidence_scope": "HubSpot help pages, salesloft.com, apollo.io, streak.com, Pipedrive and LinkedIn help, tryomniscient.com, opened December 27, 2026. Salesloft's help center needs a login, so no Salesloft steps are given.",
-  "checked": "2026-12-27",
-  "prices": false,
+  "evidence_scope": "HubSpot help pages, salesloft.com, apollo.io, streak.com, Pipedrive and LinkedIn help, tryomniscient.com, opened December 27, 2026. Apollo, Streak and Pipedrive add-on pages read again December 30, 2026. Salesloft's help center needs a login, so no Salesloft steps are given.",
+  "checked": "2026-12-30",
+  "prices": true,
   "claims": [
-    {"id": "hs-install", "claim": "Gmail in Chrome, all plans, install steps, admin install, Outlook add-in needs Microsoft 365 and a connected inbox", "status": "supported", "evidence": "https://knowledge.hubspot.com/connected-email/how-to-install-hubspot-sales"},
-    {"id": "hs-track", "claim": "Track and Log boxes, choose records, create contacts, old emails not logged, click tracking needs Sales Hub plan and seat, sender address must belong to the user", "status": "supported", "evidence": "https://knowledge.hubspot.com/connected-email/track-and-log-emails-with-the-hubspot-sales-chrome-extension"},
-    {"id": "hs-opens", "claim": "Opens use an invisible image, can be affected by settings and forwards; France and Italy need consent", "status": "supported", "evidence": "https://knowledge.hubspot.com/connected-email/understand-hubspot-sales-email-open-and-click-tracking"},
-    {"id": "hs-replies", "claim": "Logging replies needs a connected inbox", "status": "supported", "evidence": "https://knowledge.hubspot.com/connected-email/what-features-are-supported-by-my-email-provider-and-require-a-connected-inbox"},
-    {"id": "hs-remove", "claim": "Extensions > Manage Extensions > Remove, clear cache; inbox stays connected", "status": "supported", "evidence": "https://knowledge.hubspot.com/connected-email/uninstall-the-hubspot-sales-email-extension"},
-    {"id": "salesloft", "claim": "Salesloft Connect: Salesloft features directly from Gmail or Outlook", "status": "supported", "evidence": "https://www.salesloft.com/platform/integrations"},
-    {"id": "apollo", "claim": "Works on websites, in the CRM and in Gmail; finds emails; lists and sequences; free to download, works with the free plan", "status": "supported", "evidence": "https://www.apollo.io/product/chrome-extension"},
-    {"id": "streak", "claim": "CRM inside Gmail; Chrome, Safari and Edge", "status": "supported", "evidence": "https://www.streak.com/"},
-    {"id": "pipedrive", "claim": "Gmail add-on from Google Workspace Marketplace, side panel with person, deals, activities, notes; add new people", "status": "supported", "evidence": "https://support.pipedrive.com/en/article/pipedrive-gmail-add-on"},
-    {"id": "linkedin", "claim": "LinkedIn doesn't permit unauthorized extensions that copy data or automate activity; accounts can be restricted", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"},
-    {"id": "omniscient", "claim": "Extension saves people and companies, side panel with owner, deal stage and emails, LinkedIn steps by hand from To do, or sent from your own account on Multichannel, Chrome, Edge, Arc, Brave, only when you click", "status": "supported", "evidence": "https://tryomniscient.com/product/chrome-extension/"},
-    {"id": "date", "claim": "Pages read on December 27, 2026", "status": "supported", "evidence": "https://knowledge.hubspot.com/connected-email/how-to-install-hubspot-sales and the pages above, opened December 27, 2026"},
-    {"id": "aside", "claim": "Free PDF converter from 2023", "status": "example", "evidence": "Aside"}
+    {
+      "id": "hs-install",
+      "claim": "Gmail in Chrome, all plans, install steps, admin install, Outlook add-in needs Microsoft 365 and a connected inbox",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/connected-email/how-to-install-hubspot-sales"
+    },
+    {
+      "id": "hs-track",
+      "claim": "Track and Log boxes, choose records, create contacts, old emails not logged, click tracking needs Sales Hub plan and seat, sender address must belong to the user",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/connected-email/track-and-log-emails-with-the-hubspot-sales-chrome-extension"
+    },
+    {
+      "id": "hs-opens",
+      "claim": "Opens use an invisible image, can be affected by settings and forwards; France and Italy need consent",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/connected-email/understand-hubspot-sales-email-open-and-click-tracking"
+    },
+    {
+      "id": "hs-replies",
+      "claim": "Logging replies needs a connected inbox",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/connected-email/what-features-are-supported-by-my-email-provider-and-require-a-connected-inbox"
+    },
+    {
+      "id": "hs-remove",
+      "claim": "Extensions > Manage Extensions > Remove, clear cache; inbox stays connected",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/connected-email/uninstall-the-hubspot-sales-email-extension"
+    },
+    {
+      "id": "salesloft",
+      "claim": "Salesloft Connect: Salesloft features directly from Gmail or Outlook",
+      "status": "supported",
+      "evidence": "https://www.salesloft.com/platform/integrations"
+    },
+    {
+      "id": "apollo",
+      "claim": "Works on websites, in the CRM and in Gmail; finds emails; lists and sequences; free to download, works with the free plan",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/product/chrome-extension"
+    },
+    {
+      "id": "streak",
+      "claim": "CRM inside Gmail; Chrome, Safari and Edge; teammates' emails logged on deal timelines, tags show pipeline and stage, iOS and Android app",
+      "status": "supported",
+      "evidence": "https://www.streak.com/"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "Gmail add-on from Google Workspace Marketplace, side panel with person, deals, activities, notes; add new people; today's activities with no email open, notes sync, scheduler link from Growth, install asks for full access to the Google account",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/pipedrive-gmail-add-on"
+    },
+    {
+      "id": "linkedin",
+      "claim": "LinkedIn doesn't permit unauthorized extensions that copy data or automate activity; accounts can be restricted",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Extension saves people and companies from LinkedIn, Gmail and company websites, side panel with owner, deal stage and emails, LinkedIn steps by hand in the panel, or sent from your own account from Multichannel, Chrome, Edge, Arc, Brave, on every plan, not in the Chrome Web Store yet (docs/omniscient-description.md)",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension/"
+    },
+    {
+      "id": "date",
+      "claim": "Pages read in December 2026",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/connected-email/how-to-install-hubspot-sales and the pages above, opened December 27, 2026"
+    },
+    {
+      "id": "omni-price",
+      "claim": "Omniscient from $39 a seat a month billed yearly, 14-day trial",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "apollo-price",
+      "claim": "Apollo free plan with no time limit, Basic $49, Professional $79 per seat a month billed yearly, unused credits expire, one plan per account",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing"
+    },
+    {
+      "id": "streak-price",
+      "claim": "Streak Free has email tools only (tracking, snippets, 50 mail merge sends a day), Pro $49 yearly or $59 monthly, Pro+ $69 yearly with automations, one plan per team",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing"
+    }
   ]
 }

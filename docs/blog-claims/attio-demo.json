@@ -40,13 +40,13 @@
     },
     {
       "id": "omniscient",
-      "claim": "Reads email and meetings and suggests updates for approval; no call recording",
+      "claim": "Files emails and meetings on the right record; suggests deal updates on Pro; no call recording, works from Zoom, Google Meet and Teams transcripts",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/"
+      "evidence": "https://tryomniscient.com/, https://tryomniscient.com/pricing/ and docs/omniscient-description.md"
     },
     {
       "id": "example",
-      "claim": "A six-person company selling audio guides to museums: 90 open deals, 9 months, 3 or 4 people, 60 days before a deadline, 20 to 50 rows, three duplicates, a plan by day up to day 12, forty minutes, forty people with eight years of Salesforce",
+      "claim": "A six-person company selling audio guides to museums: 90 open deals, 9 months, 3 or 4 people, 60 days before a deadline, 20 to 50 rows, three duplicates, a plan by day up to day 12, forty people with eight years of Salesforce",
       "status": "example",
       "evidence": "Sample business"
     },
@@ -61,6 +61,12 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "close",
+      "claim": "Close is a CRM with calling built in on every plan",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
     }
   ]
 }

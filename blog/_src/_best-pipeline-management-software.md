@@ -54,7 +54,7 @@ Here are Pipedrive's main features:
 - **Visual pipelines:** drag and drop deals, on every plan
 - **Rotting deals:** highlights deals that have been in a stage too long
 - **Activities:** calls, meetings and follow-ups tied to each deal
-- **Forecast view:** expected revenue by period, from Growth
+- **Forecast view:** expected revenue by pipeline stage, from Growth
 - **Email sync:** one account per user, from Growth
 - **Automations:** 50 per company on Growth and 150 on Premium
 - **AI email writing:** from Premium
@@ -104,14 +104,14 @@ Here are HubSpot's main features:
 - **A setup fee on Professional:** Onboarding is $1,500, paid once.
 - **More screens than a small team needs:** Expect to spend time hiding the parts you don't use.
 
-HubSpot is a good fit if you expect marketing to share the CRM. Five people pay $100 a month on Starter. If forecasting is essential from day one, Pipedrive offers it for a smaller step up.
+HubSpot is a good fit if you expect marketing to share the CRM. Five people pay $100 a month on Starter. If forecasting is essential from day one, compare Pipedrive, where a forecast view starts on Growth.
 
 ### 3. monday CRM
 
 - **Best for:** Teams with project work after the sale
 - **Pricing:** [From $12 per seat a month](https://mondaycrm.ai/pricing) on Basic, then Standard at $17 and Pro at $28, billed yearly. Seats come in packs of 3, 5, 10, 15 and up
 
-monday CRM is part of monday.com, a platform for managing work. That makes it useful for businesses where winning a deal starts the real job, such as an installation or a website build. Sales and delivery can use linked boards, so the details agreed with the customer carry over.
+monday CRM is part of monday.com, a platform for managing work. That makes it useful for businesses where winning a deal starts the real job, such as an installation or a website build. Sales and delivery can work on the same platform, so the details agreed with the customer are easy to find.
 
 It also has AI agents. The Pipeline Monitor Agent looks at each rep's pipeline, flags deals that are slowing down and recommends a next step.
 

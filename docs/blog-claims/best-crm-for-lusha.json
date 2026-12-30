@@ -205,6 +205,18 @@
       "claim": "Everyone in a Close organization is on the same plan; Pipedrive Growth has 5 sequences a company; monday CRM Basic counts contacts and deals together; Salesforce email integration is on every plan including Free Suite; HubSpot email tracking tells you when someone opens an email",
       "status": "supported",
       "evidence": "docs/blog-tool-facts.md and docs/blog-features.md (each vendor's own pages, December 26, 2026)"
+    },
+    {
+      "id": "zoho-standard",
+      "claim": "Zoho CRM Standard is $14 a user a month billed yearly",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md, read in a browser from https://www.zoho.com/crm/zohocrm-pricing.html in December 2026"
+    },
+    {
+      "id": "zoho-two",
+      "claim": "2 x $14 = $28 a month on Zoho CRM Standard",
+      "status": "math",
+      "evidence": "2 x $14 = $28, from the price in docs/blog-prices.md"
     }
   ]
 }

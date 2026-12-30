@@ -11,50 +11,46 @@ summary: "8 AI tools for venture funds and angels: sort pitch decks, remember fo
 
 # 8 Best AI Tools for Investment Teams (2027)
 
-You're on the train, reading the news, and there's a photo of someone you know. Her name's Noor. She makes software for oyster farms, and she's just raised a big round.
+If you invest in startups, you meet hundreds of founders a year and back only a few. The rest can still matter. A company you passed on may be raising again two years later, and your notes should tell you what you learned the first time and why you said no.
 
-You met her two years ago! You had a nice call, you passed, and you promised to keep in touch. You're fairly sure there was a good reason for passing. You check your notes, and they say "oysters??"
+AI tools can help you keep that knowledge. They sort incoming decks, take notes on founder calls, research unfamiliar markets, and show who on your team already knows someone. Your team gets more time for the companies themselves.
 
-I think anyone who invests in startups has a story like this. You see hundreds of companies a year and back a few of them. The rest turn into half-remembered names, along with everything you learned from meeting them.
+This guide compares 8 AI tools for venture funds and angel groups. For each one, you'll see how it works, its main features, its pros and cons, and the price. At the end, there's a small starter set for a team of three and a simple way to record why you passed.
 
-That's the part AI tools are really good at. They can sort what comes in, take notes on your calls, and remember who said what. So let's look at 8 of them, with prices, and I'll suggest a small set to start with at the end.
-
-Before you ask: no, none of these will pick winners for you, and nothing in this post is investment advice. It's about having better notes and fewer lost founders.
-
-I also have a stake in one of them. We make Omniscient, which is number eight. It's a sales CRM, so it suits a particular kind of investor, and I'll be clear about which.
+These tools support your process. They can't tell you which companies will succeed, and nothing here is investment advice.
 
 ## Where does AI help an investment team?
 
-This list is for venture funds and angel groups with two to eight people. If you buy whole companies, that's private equity, and it needs different tools.
+The list is aimed at teams of two to eight people. Firms that buy whole companies need different software, since that's private equity.
 
-Let's say your team hears about 1,000 startups this year. Here's roughly where they might go:
+Say your team hears about 1,000 startups this year. This is roughly how they might break down:
 
 ```graphic
 kind: table
 # One year, 1,000 startups
 What happens | How many | Where AI can help
-A deck lands in your inbox | 1,000 | [+ Sort it, sum it up, check if you've met]
+A deck arrives in your inbox | 1,000 | [+ Sort it, sum it up, check if you've met]
 You have a first call | 200 | [+ Take notes while you listen]
 You take a closer look | 40 | [+ Research, questions, a first memo]
 You invest | 6 | [~ That decision is yours]
 You pass, but want to keep watching | 300 | [+ Remember why, and when to look again]
 ```
 
-Look at that last row. 300 founders who might be worth another conversation, and most teams keep track of them in somebody's head.
+The last row is easy to neglect. It holds 300 founders worth another conversation, and at many firms the details are only in one partner's memory.
 
 ## What to look for in AI tools for investors
 
-Some questions I'd ask before signing up:
+These questions will help you compare them:
 
-- **Does it fill itself in?** You won't type notes into a form after your eighth call of the day. Nobody does.
-- **Can the whole team search it?** Your partner's conversation with Noor should count as your firm's conversation with Noor.
-- **What happens to the decks?** Founders send those in confidence. Check if the tool trains its AI on what you upload, and how to switch that off.
-- **Will it still make sense with two people?** Some tools are priced for a big fund. An angel with a day job needs something that takes ten minutes a week.
-- **Can you leave?** You're building up years of notes. Make sure you can export them.
+- **Does it capture information by itself?** After eight calls in a day, few people will type notes into a form.
+- **Can the whole team search it?** What one partner learned from a founder should be available to everyone at the firm.
+- **What happens to the decks?** Founders share them in confidence. Check whether the tool trains its AI on uploads, and how to turn that off.
+- **Does it fit your size?** Some tools are priced for a large fund. An angel with a day job needs something that takes a few minutes a week.
+- **Can you export your data?** You'll build up years of notes, so make sure you can take them with you.
 
 ## 8 best AI tools for investment teams in 2027
 
-Here are the best AI tools for investors:
+Here's what each of the 8 tools does and where its price starts:
 
 ```tools
 Tool | Domain | The job it does | Starts at | Best for
@@ -62,23 +58,22 @@ Attio | attio.com | Tracks your deals | [$0](https://attio.com/pricing) | Funds 
 Affinity | affinity.co | Finds introductions | [$2,000 per user a year](https://www.affinity.co/pricing) | Established funds
 Granola | granola.ai | Takes notes | [$0](https://www.granola.ai/pricing) | Founder calls
 Notion | notion.com | Stores memos | [$0](https://www.notion.com/pricing) | Remembering why you passed
-ChatGPT | chatgpt.com | Explains markets | [$0](https://chatgpt.com/pricing) | Homework before a call
-folk | folk.app | Organizes people | [$24 per user a month](https://www.folk.app/pricing) | Investors who know everyone
-Dex | getdex.com | Reminds you to say hi | [$12 a month](https://getdex.com/pricing) | Angels
-Omniscient | tryomniscient.com | Goes looking for startups | [$39 per seat a month](/pricing/) | Teams with a clear idea of what they want
+ChatGPT | chatgpt.com | Explains markets | [$0](https://chatgpt.com/pricing) | Research before a call
+folk | folk.app | Organizes people | [$24 per user a month](https://www.folk.app/pricing) | Investors with a wide network
+Dex | getdex.com | Reminds you to keep in touch | [$12 a month](https://getdex.com/pricing) | Angels
+Omniscient | tryomniscient.com | Finds startups to contact | [$39 per seat a month](/pricing/) | Teams with a clear investment focus
 ```
 
 ### 1. Attio
 
 - **Best for:** Small funds that want to shape their own deal tracker
-- **Pricing:** Free for three seats, then Plus is $40 a month with one seat
-- **What I like:** Founders show up in it without you typing anything
+- **Pricing:** Free for three seats, then Plus is $40 a month with one seat, billed yearly
 
-Attio is a CRM that starts from your inbox. You connect your email and calendar, and it creates a record for the people and companies you've been talking to. So on your first day, a lot of your founders are already there.
+Attio is a flexible CRM that builds itself from your inbox. Once you connect your email and calendar, it creates records for the people and companies you've been in touch with, so many of your founders are there on the first day.
 
-Then you make it yours. You might have one list for this year's deals, one for LPs (the people who put money into your fund), and one for investors you like to work with. You can add your own fields for things like sector and stage, and Attio looks up company details for you.
+From there, you design it around your fund. You might keep one list for this year's deals, one for LPs (the people who put money into your fund), and one for co-investors. You can add fields for sector and stage, and Attio fills in company details for you.
 
-For Noor, you'd open her company and see the call from two years ago, the emails, and who on your team talked to her. "Oysters??" would at least have some company.
+When a founder comes back after two years, her company's record shows the earlier emails, the call, and who on your team spoke to her.
 
 Here are Attio's main features:
 
@@ -91,31 +86,30 @@ Here are Attio's main features:
 - **Call intelligence:** recording and notes for your calls, from Pro
 - **Custom objects:** from Pro
 
-Here are some things I like about Attio:
+**Pros**
 
-- Three people can use it for free
-- You can change almost everything about how it looks
-- You can ask questions about your deals from Claude or ChatGPT
+- **Free for three people:** A new fund can run its pipeline without paying.
+- **Adapts to your process:** You choose the lists, fields and views.
+- **Questions from your AI assistant:** You can ask about your deals in Claude or ChatGPT on any plan.
 
-Here are some cons:
+**Cons**
 
-- On Free, your teammates see an email's subject line but not what it says
-- There's nothing fund-shaped in it at the start, so someone has to set it up
-- Recording and notes for calls start on Pro, from $100 a month with one seat
+- **Limited sharing on Free:** Teammates see an email's subject line, but not its contents.
+- **Nothing set up for funds:** Someone has to build the deal stages and fields.
+- **Call notes need Pro:** Recording starts at $100 a month with one seat, billed yearly.
 
-Overall, it's where I'd start with a new fund of two or three people. If the person setting it up enjoys that sort of thing, you'll end up with something lovely.
+Attio is a very good starting point for a new fund of two or three people, especially if one of them enjoys setting up systems. Three people on Plus pay $110 a month, billed yearly. A larger fund that wants deal software ready on day one should compare it with Affinity.
 
 ### 2. Affinity
 
 - **Best for:** Funds with several partners and a big network
-- **Pricing:** Starts at $2,000 per user a year
-- **What I like:** It can tell you who should make the introduction
+- **Pricing:** Starts at $2,000 per user a year, billed yearly
 
-Say you've read about a founder you'd love to meet. You could email her out of nowhere, or you could find out that your colleague Sam had lunch with her old boss in June.
+Affinity is a CRM made for private capital, including venture funds. It looks at your whole firm's emails and meetings and scores how strong each relationship is.
 
-Affinity finds Sam. It looks at your whole firm's emails and meetings and scores how strong each relationship is. It's made for private capital, and venture funds are a big part of that.
+That helps most when you want to meet a founder. Before you send a cold email, you can check whether a colleague already knows someone close to her and ask for an introduction.
 
-Its AI agents help with the rest. They put together a brief before you meet a founder, draft a memo from your notes, and keep a record of why you passed. When Noor's name comes up again, you'd have an actual reason to read.
+Its AI agents cover some of the writing. They prepare a brief before a founder meeting, draft a memo from your notes, and record why you passed. If someone leaves the firm, their relationship history stays with it.
 
 Here are Affinity's main features:
 
@@ -128,31 +122,30 @@ Here are Affinity's main features:
 - **Slack and Salesforce integrations:** from Advanced
 - **PitchBook data:** from Advanced, if you have your own PitchBook subscription
 
-Here are some things I like about Affinity:
+**Pros**
 
-- It's designed around how venture firms work
-- When someone leaves the firm, what they knew about a founder stays
-- It can point out founders you haven't talked to in a while
+- **Designed for venture work:** Deals, founders and introductions are part of the product from the start.
+- **Knowledge stays with the firm:** A departing partner's conversations remain on record.
+- **Shows who's gone quiet:** It can point out founders you haven't spoken to in a while.
 
-Here are some cons:
+**Cons**
 
-- You pay for the year, and there's a contract minimum
-- The notetaker, AI chat and agents need Scale, at $2,300
-- The mobile app also starts on Scale
+- **Yearly contract with a minimum:** The pricing page doesn't say how large the minimum is.
+- **AI needs Scale:** The notetaker, chat and agents cost $2,300 per user a year.
+- **No mobile app on Essential:** That also starts on Scale.
 
-Overall, this is the most complete choice here for a fund. For two angels sharing a spreadsheet, it's far more than you need. Three partners on Scale would be $6,900 a year, before you ask about the minimum.
+Affinity is the most complete option here for a fund with partners, a network and a budget. Three partners on Scale would pay $6,900 a year, before any contract minimum. Two angels who share a spreadsheet won't need this much, and Attio or Dex would cost them far less.
 
 ### 3. Granola
 
-- **Best for:** Days with too many founder calls
+- **Best for:** Days with several founder calls
 - **Pricing:** Free, then Business is $14 per user a month
-- **What I like:** You add your own thoughts, and it does the rest
 
-By your sixth call of the day, every startup is "a platform for something". Granola helps you keep them apart.
+Granola is an AI notetaker that listens through your computer or phone, so no bot joins the call. You type a few points that matter to you, such as "knew every customer by name", and it turns the conversation into full notes around them.
 
-It listens through your computer or phone, so no bot joins the call. You type the odd thing that matters to you, such as "knew every customer by name", and afterwards it turns the whole call into tidy notes around that. Later, you can ask across your meetings, like "Which founders mentioned regulation this month?"
+It becomes more useful as calls add up. You can ask a question across your meetings, such as which founders mentioned regulation this month.
 
-Tell founders you're using it. They're pitching you their life's work, so it's only fair that they know who's listening.
+Tell founders you're using it before you begin. They're sharing private details about their company, and they should know how the conversation is being recorded.
 
 Here are Granola's main features:
 
@@ -166,29 +159,28 @@ Here are Granola's main features:
 - **Attio, Affinity, and Notion connections:** from Business
 - **Training opt-out:** each user can switch it off, on every plan
 
-Here are some things I like about Granola:
+**Pros**
 
-- You can look at the founder instead of your keyboard
-- It works well next to the two CRMs above
-- The audio is deleted once it's been written up
+- **More attention for the founder:** You can listen and ask questions while the notes are handled.
+- **Connects to investor tools:** Notes can go to Attio, Affinity or Notion on Business.
+- **Audio is deleted:** The recording is removed once it's been transcribed.
 
-Here are some cons:
+**Cons**
 
-- 30 days of history on Free is short, since a deal can take months
-- Your team only sees notes you've shared
-- You need to ask first, and some people will say no
+- **Short history on Free:** Thirty days won't cover a deal that takes months.
+- **Sharing is manual:** Your team only sees the notes you've put in a shared folder.
+- **Some founders will decline:** You need permission, so have another way to take notes ready.
 
-Overall, it's an easy yes at $14. If you only try one tool from this list this week, make it this one.
+Granola is a low-risk choice for any investor with a full calendar. A team of three pays $42 a month on Business. If you already pay for Affinity Scale or Attio Pro, try their built-in call notes first.
 
 ### 4. Notion
 
-- **Best for:** Memos, and an honest record of your decisions
+- **Best for:** Memos and a clear record of your decisions
 - **Pricing:** Free, then Plus is $10 per seat a month, billed yearly
-- **What I like:** You can ask your own notes a question
 
-Notion is a place to write things down together. For a fund, that means one page per startup with the memo, the open questions and the decision.
+Notion is a shared workspace for documents and databases. A fund might keep one page per startup, with the memo, the open questions and the final decision.
 
-It gets good after a year or so. On Business, Notion's AI can answer from your own pages, so you could ask, "What did we say about oyster farming?" and find out what you were worried about. If you wrote "too early", you won't learn much. If you wrote "we weren't sure farmers would pay every month", you'll know exactly what to ask Noor when she comes back.
+The record gains value over time. On Business, Notion's AI answers from your own pages, so you could ask what the team thought about farm software two years ago. The quality depends on what you wrote. "Too early" won't help much, while "we weren't sure farmers would pay every month" tells you what to ask next time.
 
 Here are Notion's main features:
 
@@ -201,31 +193,30 @@ Here are Notion's main features:
 - **Guests:** up to 10 on Free
 - **Page history:** 7 days on Free, 30 on Plus, and 90 on Business
 
-Here are some things I like about Notion:
+**Pros**
 
-- Every memo can follow the same outline, so they're easy to compare
-- Notion says its AI partners can't train on your data
-- It's free to begin with
+- **Consistent memos:** One template makes companies easier to compare.
+- **Clear terms on AI training:** Notion says its AI partners can't train on your data.
+- **Free to begin:** A small team can write its first year of memos without paying.
 
-Here are some cons:
+**Cons**
 
-- The AI needs Business, at $20 a seat. The smaller plans get a trial
-- It won't notice that a founder emailed you
-- It's only as good as what you write
+- **AI needs Business:** It costs $20 a seat a month, billed yearly, and smaller plans only get a trial.
+- **Doesn't watch your inbox:** It won't record that a founder emailed you.
+- **Relies on good habits:** If partners skip the notes, there's nothing for the AI to find.
 
-Overall, it's a great memory for a team that likes writing. Pair it with something that watches your inbox, like Attio.
+Notion suits teams that already write memos and want to learn from them. Three seats on Business cost $60 a month, billed yearly. Pair it with a CRM such as Attio that captures emails. If your team prefers to talk through decisions, start with a notetaker.
 
 ### 5. ChatGPT
 
-- **Best for:** Getting up to speed on a market you know nothing about
+- **Best for:** Learning about an unfamiliar market
 - **Pricing:** Free, then Plus is $20 a month
-- **What I like:** It'll play the grumpy expert if you ask
 
-It's 2 PM, and at 3 you're meeting someone who makes enzymes. You know enzymes are in washing powder. That's about it.
+ChatGPT is OpenAI's general assistant, and it's a quick way to prepare for a founder call in a field you don't know. If you're meeting a company that makes enzymes, you could ask who buys them, what's been tried before, and what a skeptical expert would want to know. An hour of that leads to much better questions.
 
-So you ask ChatGPT who buys enzymes, what's been tried before, and what a skeptical person in the industry would want to know. An hour later you've got better questions, and the founder gets a better call.
+It can also argue against an idea you like, which helps you see the weak points before your partners do.
 
-What you don't have yet is facts. AI can give you a market size that sounds perfect and came from nowhere. Follow every number back to where it started, or leave it out.
+Check every fact, though. AI can produce a market size that sounds right and has no real source. Trace each number to where it was first published, or leave it out of the memo.
 
 Here are ChatGPT's main features:
 
@@ -236,29 +227,28 @@ Here are ChatGPT's main features:
 - **Projects:** keep one topic together
 - **Scheduled tasks:** ask for a regular update, expanded on Plus
 
-Here are some things I like about ChatGPT:
+**Pros**
 
-- It's a quick way into any topic
-- You can ask for the case against an idea you like
-- Free is enough for most homework
+- **Fast background on any field:** You can go from no knowledge to useful questions in an hour.
+- **Good at the opposing view:** Ask for the case against a deal to test your thinking.
+- **Free covers most preparation:** You only need Plus for heavier research.
 
-Here are some cons:
+**Cons**
 
-- Its facts need checking
-- On Free, Go and Plus, your chats can be used for training unless you opt out
-- Every other investor can ask it the same thing
+- **Unreliable figures:** Statistics need checking at the source.
+- **Training is on by default:** On Free, Go and Plus, your chats can be used for training unless you opt out.
+- **No memory of your deals:** It doesn't know your pipeline unless you give it the details.
 
-Overall, use it for homework and keep founders' decks out of your personal account. If you prefer Claude, that works just as well for this.
+ChatGPT is worth using at the free level by every member of the team. Plus costs $20 a month for whoever does the most research. Keep founders' decks out of personal accounts. If you prefer Claude, it does this job just as well.
 
 ### 6. folk
 
-- **Best for:** Investors whose whole job is knowing people
+- **Best for:** Investors whose deals come through a wide network
 - **Pricing:** Standard is $24 per user a month, billed yearly
-- **What I like:** It brings in WhatsApp
 
-You came back from a conference in Lisbon with 40 new contacts. Some are founders, some are other investors, one's a journalist, and one sold you a very good custard tart.
+folk is a contact-focused CRM. It works well for people who don't belong in a deal pipeline, such as other investors, journalists and former founders.
 
-folk is a friendly CRM for that kind of network. You save people from LinkedIn in a click, sort them into groups, and it syncs your email, calendar and WhatsApp chats. When it's time for the quarterly update, you can write to a group and each person gets their own name on it.
+Suppose you come back from a conference with 40 new contacts. You can save each person from LinkedIn in a click and sort them into groups. folk then syncs your email, calendar and WhatsApp chats with them. When you send a quarterly update, you can write to a whole group and have each message addressed by name.
 
 Here are folk's main features:
 
@@ -271,35 +261,34 @@ Here are folk's main features:
 - **Email sequences:** automated follow-ups, from Premium
 - **Deals and custom objects:** from Premium
 
-Here are some things I like about folk:
+**Pros**
 
-- It holds people who don't fit in any pipeline
-- WhatsApp conversations sit next to emails
-- It connects to Claude and ChatGPT on every plan
+- **Room for every kind of contact:** Groups are flexible, and there's no limit on how many people you save.
+- **WhatsApp next to email:** That helps if founders and investors message you there.
+- **AI access on every plan:** You can search your network from Claude or ChatGPT on Standard.
 
-Here are some cons:
+**Cons**
 
-- Tracking deals as their own records needs Premium, at $48
-- Standard shows the last 30 interactions with each person
-- There's no free plan
+- **Deals need Premium:** Tracking them as separate records costs $48 per user a month, billed yearly.
+- **Limited history on Standard:** You see the last 30 interactions with each person.
+- **No free plan:** There's a 14-day trial.
 
-Overall, choose this if your best deals come from friends of friends. If you want a strict deal process, Attio or Affinity will suit you better.
+Choose folk if introductions from friends and co-investors bring you most of your deals. Three people on Standard pay $72 a month, billed yearly. Funds with a formal process, from first call to investment committee, will be better served by Attio or Affinity.
 
 ### 7. Dex
 
 - **Best for:** Angels who invest on their own
 - **Pricing:** Starts at $12 a month, billed yearly
-- **What I like:** It reminds you to talk to people you like
 
-Maybe you've got a day job, 14 small investments, and a few hundred people you'd like to stay in touch with. A fund's CRM would be silly. Dex is closer to an address book with a good memory.
+Dex is a personal CRM, closer to an address book with reminders than a deal tracker. It suits someone with a day job, a few investments and several hundred people to keep up with.
 
-It builds your list from LinkedIn, Gmail, your calendar and WhatsApp. Then it nudges you: you haven't spoken to Amir since spring, and it's his birthday on Friday. It also tells you when someone changes jobs, which for an angel can be the start of a good conversation. Somebody who's just left a job may be about to build something.
+It builds your contact list from LinkedIn, Gmail, your calendar and WhatsApp, then reminds you when you haven't spoken to someone for a while. You'll also hear about birthdays and job changes. For an angel, a job change can be an early sign, since someone who has just left a company may be about to start one.
 
 Here are Dex's main features:
 
 - **Contact sync:** builds your list from LinkedIn, Gmail, your calendar, and WhatsApp
 - **Keep-in-touch reminders:** so you don't lose touch with people
-- **Birthday alerts:** an easy reason to say hi
+- **Birthday alerts:** an easy reason to write
 - **LinkedIn sync:** up to 2,500 connections on Premium and 9,000 on Professional
 - **AI research:** look someone up before a meeting, with 10 credits a month on Premium
 - **Mail merge:** on Professional
@@ -308,39 +297,38 @@ Here are Dex's main features:
 - **Shared network:** see who on your team knows whom, on Team
 - **Apps everywhere:** mobile, web, desktop, and a browser extension
 
-Here are some things I like about Dex:
+**Pros**
 
-- $12 is easy to justify, even for a hobby
-- It only needs a few minutes a week
-- You can use it on your phone, in your browser, or on your computer
+- **Affordable for one person:** $12 a month is reasonable even if you only make a few investments.
+- **Little upkeep:** A few minutes a week is enough to follow its reminders.
+- **Available on every device:** You can check a contact on your phone just before a meeting.
 
-Here are some cons:
+**Cons**
 
-- It's made for relationships, so you'd track deals somewhere else
-- Outlook, mail merge and Zapier are listed on Professional, at $20
-- The trial on Premium lasts 7 days and needs a card
+- **No deal tracking:** You'll need a separate place for companies and decisions.
+- **Several features need Professional:** Outlook, mail merge and Zapier are listed there, at $20 a month billed yearly.
+- **Short trial:** Premium gives you 7 days and asks for a card.
 
-Overall, this is the one for angels. If two or more of you want to share a network, there's a Team plan at $39 a seat, with at least two seats.
+Dex is the best fit here for a solo angel, at $144 a year for Premium. Two or more people who want to share a network can use the Team plan, at $39 a seat billed yearly, with at least two seats. A fund that needs a shared pipeline should choose a full CRM.
 
 ### 8. Omniscient
 
-- **Best for:** Teams that go looking for startups instead of waiting for decks
+- **Best for:** Teams that actively search for startups in a specific area
 - **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** You describe who you want to meet, and you get a list
 
-Most tools on this list help with founders who've already found you. [Omniscient](/) helps you find the ones who haven't.
+[Omniscient](/) is an agentic CRM for B2B sales. Investors can use it for outbound sourcing, which means finding founders who haven't contacted you yet and starting the conversation.
 
-Say your team cares about software for farms. You could ask Otto, our AI agent, for "founders of agriculture software companies with fewer than 20 people". You get a list with work emails, you pick who looks interesting, and Otto helps you write to them from your own mailbox. When a founder says, "We're not raising until autumn", the email stays on her page for whoever picks it up in September.
+If your team invests in farm software, you could ask its agent, Otto, for "founders of agriculture software companies with fewer than 20 people". You get a list with work emails, choose who looks interesting, and Otto helps you write to them from your own mailbox. If a founder says she isn't raising until autumn, that email stays on her record for whoever follows up.
 
-On Pro, you can also ask about anyone you've talked to. It works like this one, where somebody's asking what a customer agreed to on a call:
+On Pro, you can ask about anyone you've talked to. This example shows a question about what a customer agreed to on a call:
 
-![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "You could ask the same about a founder")
+![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "You can ask the same kind of question about a founder")
 
-And when you come across a founder on LinkedIn, the Chrome extension saves them and looks up their work email:
+When you find a founder on LinkedIn, the Chrome extension saves them and looks up their work email:
 
 ![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Saving someone from their LinkedIn profile")
 
-I should be upfront here: we built this for people who sell. It doesn't do cap tables or LP reports, and some of the words in it will say "customer" when you mean "founder".
+It was designed for sales teams, so some labels will say "customer" where you'd say "founder". It also has no cap tables or LP reports.
 
 Here are Omniscient's main features:
 
@@ -362,19 +350,20 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- It [finds companies from a sentence](/product/find-leads/)
-- It [answers questions](/product/ask-ai/) with the email or call behind them
-- Follow-ups stop as soon as a founder replies
+- **Finds founders for you:** It [builds a list from one sentence](/product/find-leads/), on every plan.
+- **Answers with sources:** [Ask Otto](/product/ask-ai/) shows the email or call behind each answer, on Pro.
+- **Considerate follow-ups:** Messages stop as soon as a founder replies.
 
-Here are some cons:
+**Cons**
 
-- It's a sales tool, so you'd be bending it a little
-- Call notes and asking Otto need Pro, at $139
-- There's no free plan, just a 14-day trial
+- **Built for sales:** You'd be adapting it to investing, without fund reporting or cap tables.
+- **Call notes need Pro:** Notes and Ask Otto cost $139 a seat a month, billed yearly.
+- **No free plan:** There's a 14-day trial, while Attio is free for three people.
+- **Newer product:** It has less of a track record than Affinity, so test it on one sector first.
 
-Overall, it's a good fit if you know what you'd like to back and nobody's sending it to you. If introductions are how you work, Affinity will feel more like home.
+Omniscient is a good match for a team that knows what it wants to back and isn't seeing enough of those companies. Three people pay $117 a month on Email, billed yearly. If you rely on introductions, or need software built for funds, Affinity is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-tools-for-investing&start=crm
@@ -382,11 +371,11 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ## Should AI score founders?
 
-I can see why you'd want it to. 1,000 decks, a number on each one, and you only read the top 50. Please don't, though.
+It's tempting to have AI score 1,000 decks and only read the top 50. It's also risky, and it's better to avoid it.
 
-AI learned from companies that already exist, so it tends to like things that look like them. An oyster startup would probably sit near the bottom. It can also be unfair to certain kinds of founders without anyone noticing, and it'd be your firm that turned them away.
+AI learns from companies that already exist, so it tends to favor ones that look similar. An unusual startup could end up near the bottom for that reason alone. Scores can also be unfair to certain groups of founders without anyone noticing, and your firm would be responsible for the result.
 
-There's plenty you can safely hand over:
+There's still a lot you can hand over:
 
 ```graphic
 kind: cols
@@ -397,17 +386,17 @@ col: Give it to AI | [+ Yes]
 + A neutral summary of the deck
 + Questions for the first call
 col: Keep it yourself | [- No]
-+ "Is this founder any good?"
++ "Is this founder strong?"
 + "Will this work?"
 + Turning someone down without a look
-+ Writing the no
++ Writing the rejection
 ```
 
-Sorting by fit is fine. "We only do climate, and this is a dating app" is a reason you could say out loud to the founder. That's a good test for any rule you give to AI.
+Sorting by fit is reasonable. "We only invest in climate, and this is a dating app" is a rule you could explain to the founder. If you'd be uncomfortable explaining a rule, don't give it to an AI.
 
 ## How do you remember why you passed?
 
-This costs nothing, and it's the most useful habit in this post. Each time you say no, write three lines while it's fresh:
+Write three lines each time you say no, while the reasons are fresh. It costs nothing, and it makes every tool on this list more useful:
 
 ```steps
 1. The real reason: "We weren't sure small farms would pay every month."
@@ -415,44 +404,44 @@ This costs nothing, and it's the most useful habit in this post. Each time you s
 3. When to look again: Pick an actual month, and put it in your calendar or CRM.
 ```
 
-Then send the founder the first two, kindly. Something like this:
+Then share the first two with the founder. Here's an example:
 
-> Hi Noor, thanks for showing us around. We're going to pass for now, and I'd like to tell you why. We weren't sure that small farms would pay every month. If you get to 20 of them on a paid plan, I'd love to talk again, and I mean that. Good luck with the spring season!
+> Hi Noor, thanks for showing us around the product. We're going to pass for now, and I'd like to tell you why. We weren't sure that small farms would pay every month. If you get to 20 of them on a paid plan, I'd love to talk again. I wish you and the team a good season.
 
-Founders hear "you're a bit early for us" all the time. A real reason is rare, and she'll remember who gave it to her.
+Founders often get vague answers. A specific reason gives them something to work on, and it makes them more likely to come back to you when they've done it.
 
 ## What would a small set cost?
 
-For a team of three that's starting from nothing, I'd go with these:
+A team of three starting from scratch could begin with these:
 
 | Tool | What for | Price for three |
 |---|---|---|
 | Attio, Free | The list of startups | $0 |
 | Granola, Business | Notes on founder calls | $42 a month |
 | Notion, Free | Memos and those three lines | $0 |
-| ChatGPT, Plus for one person | Market homework | $20 a month |
+| ChatGPT, Plus for one person | Market research | $20 a month |
 
-That's $62 a month. It'll cover you for quite a while, and you can add something bigger when you feel the lack of it.
+That comes to $62 a month. It should cover you for some time, and you can add a larger tool once you know what's missing.
 
 ## Which AI tool is best for investors?
 
-If you're an angel, get Dex. If your network is your whole strategy, try folk. For a small fund that likes to tinker, Attio is a great free start, and for a bigger one with several partners, I'd look at Affinity first.
+Dex is the best choice for most angels. If your network brings in your deals, try folk. A small fund can start with Attio for free, while a larger one with several partners should look at Affinity first.
 
-If you know exactly what kind of startup you want to meet, [let Otto find them](/product/prospecting/). Omniscient is free to try for 14 days without a card.
+If you know exactly what kind of startup you want to meet, [Otto can help you find them](/product/prospecting/). Omniscient is free to try for 14 days without a card.
 
-And whichever you pick, write down why you passed. One day you'll be on a train, and you'll be glad you did.
-
-Here are a few more things you might like:
+Whichever you choose, begin with the three lines above for the next founder you turn down. These guides may help as well:
 
 - [Attio review](/blog/attio-review/)
 - [folk alternatives](/blog/folk-crm-alternatives/)
 - [Ask Otto about anyone you've talked to](/product/ask-ai/)
 
+We hope you meet some remarkable founders this year.
+
 ```faq
 Q: What AI tools do venture capital firms use?
-A: Usually a CRM that fills itself in, such as Affinity or Attio, a notetaker for founder calls, and an assistant like ChatGPT or Claude for research and first drafts of memos.
+A: Usually a CRM that captures emails and meetings, such as Affinity or Attio, a notetaker for founder calls, and an assistant like ChatGPT or Claude for research and first drafts of memos.
 Q: Can AI pick good investments?
-A: I wouldn't rely on it for that. It's helpful for sorting, notes and research. The decision should stay with you, and it's worth getting professional advice when you need it.
+A: It isn't reliable enough for that. It's helpful for sorting, notes and research. The decision should stay with you, and it's worth getting professional advice when you need it.
 Q: What is the best CRM for angel investors?
 A: Dex, if you mostly want to stay in touch with people. If you'd also like to track deals, Attio has a free plan for up to three seats.
 Q: Is it okay to upload a pitch deck to AI?
@@ -460,5 +449,5 @@ A: Founders share decks in confidence, so use a business account whose terms you
 ```
 
 ```cta
-Know what you'd love to back? Go and meet those founders.
+Find the founders you'd like to back and keep every conversation in one place. Try Omniscient free for 14 days.
 ```

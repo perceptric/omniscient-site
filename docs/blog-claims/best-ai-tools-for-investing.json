@@ -87,12 +87,6 @@
       "evidence": "sums from the pricing pages"
     },
     {
-      "id": "example",
-      "claim": "Noor and oyster farms two years ago, 1,000 startups, 200 calls, 40 looks, 6 investments, 300 to watch, top 50, 40 contacts in Lisbon, 14 investments, 20 farms for six months, 2 PM and 3 PM, fewer than 20 people, ten minutes a week",
-      "status": "example",
-      "evidence": "the example fund"
-    },
-    {
       "id": "omniscient-full",
       "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
       "status": "supported",
@@ -157,6 +151,24 @@
       "claim": "Feature list: Contact sync: builds your list from LinkedIn, Gmail, your calendar, and WhatsApp; Keep-in-touch reminders: so you don't lose touch with people; Birthday alerts: an easy reason to say hi; LinkedIn sync: up to 2,500 connections on Premium and 9,000 on Professional; AI research: look someone up before a meeting, with 10 credits a month on Premium; Mail merge: on Professional; Outlook: listed on Professional; API and Zapier: on Professional; Shared network: see who on your team knows whom, on Team; Apps everywhere: mobile, web, desktop, and a browser extension",
       "status": "supported",
       "evidence": "https://getdex.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "example",
+      "claim": "Noor and farm software two years ago, 1,000 startups, 200 calls, 40 looks, 6 investments, 300 to watch, top 50, eight calls in a day, 40 contacts from a conference, 20 farms for six months, an hour of preparation, fewer than 20 people, teams of two to eight",
+      "status": "example",
+      "evidence": "the example fund"
+    },
+    {
+      "id": "team-math",
+      "claim": "Attio Plus for three: $40 + 2 x $35 = $110; Notion Business 3 x $20 = $60; folk Standard 3 x $24 = $72; Dex Premium 12 x $12 = $144 a year; Omniscient Email 3 x $39 = $117",
+      "status": "math",
+      "evidence": "the prices above"
+    },
+    {
+      "id": "notion-billing",
+      "claim": "Notion's $10 and $20 prices are for yearly billing",
+      "status": "supported",
+      "evidence": "https://www.notion.com/pricing"
     }
   ]
 }

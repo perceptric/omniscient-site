@@ -235,6 +235,18 @@
       "claim": "Affinity's Gmail and Outlook add-ins and notetaker start on Scale at $2,300 a user a year, and onboarding is included; Zoho CRM Standard allows 10 custom fields per module; Clarify's recording uses no credits, AI pauses until the next billing cycle, and paid plans can turn on extra credits; folk Standard shows the last 30 interactions; Salesforce has scoring, call insights and agents on higher plans",
       "status": "supported",
       "evidence": "docs/blog-tool-facts.md and docs/blog-features.md (each vendor's own pages, December 26, 2026)"
+    },
+    {
+      "id": "six-direct",
+      "claim": "Six CRMs in the list need no Zapier for Granola: HubSpot, Attio, Affinity, Pipedrive, Salesforce and Clarify",
+      "status": "math",
+      "evidence": "5 native connections on Granola plus Clarify's own, from the claims above"
+    },
+    {
+      "id": "salesforce-core",
+      "claim": "Deal scoring and call insights start on Salesforce Core",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md"
     }
   ]
 }

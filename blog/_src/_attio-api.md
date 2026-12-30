@@ -13,7 +13,7 @@ summary: "Get an Attio key, copy two working requests, choose from six useful bu
 
 The Attio API lets you move data between Attio and your other systems without anyone retyping it. A common first project is a website form: someone asks for a quote, and their company and contact details appear in Attio a moment later.
 
-This guide helps you decide whether you need the API, then takes you through creating a key and sending your first two requests. After that you'll find six projects worth building, the mistakes that most often cause trouble, and how webhooks work. You'll need to be able to run a command in a terminal, or have a colleague who can.
+Below you can check whether you need the API, then create a key and send your first two requests. After that you'll find six projects worth building, the mistakes that most often cause trouble, and how webhooks work. You'll need to be able to run a command in a terminal, or have a colleague who can.
 
 **The Attio API is a REST API that lets your own code read and write everything in your Attio workspace: companies, people, deals, lists, notes, emails, meetings and more. It's included on every plan, even Free. An admin creates a key under Workspace settings, Developers. You can read up to 100 times and write up to 25 times a second.**
 
@@ -204,7 +204,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 The Attio API is approachable for a first project, and you can find out today whether it suits yours. Create a key and send the `self` request, which takes about five minutes.
 
-Then build the website form with `PUT` and a matching domain, and let it run for a week. If the records arrive complete and without duplicates, you have a pattern you can reuse for the other five projects. We hope your first request works on the first try.
+Then build the website form with `PUT` and a matching domain, and let it run for a week. If the records arrive complete and without duplicates, you have a pattern you can reuse for the other five projects. It's a satisfying moment when the first record shows up on its own.
 
 ```faq
 Q: Is the Attio API free?

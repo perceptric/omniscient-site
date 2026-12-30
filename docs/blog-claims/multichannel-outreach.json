@@ -1,7 +1,7 @@
 {
   "evidence_scope": "LinkedIn Help on invitations and automation; tryomniscient.com product pages; the plans are worked examples",
   "checked": "2026-12-27",
-  "prices": false,
+  "prices": true,
   "claims": [
     {
       "id": "linkedin-notes",

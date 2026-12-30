@@ -58,7 +58,7 @@ Pipedrive | pipedrive.com | Sequences and logging, by Zapier | [See Pipedrive](h
 Attio | attio.com | Deal changes start sequences | [$0](https://attio.com/pricing) | Startups
 Omniscient | tryomniscient.com | Does both jobs itself | [$117](/pricing/) | One tool for both
 monday CRM | monday.com | Sequences and logging, by Zapier | [$36](https://mondaycrm.ai/pricing) | Projects
-Insightly | insightly.com | Sequences and logging, by Zapier | [From $29 a user](https://www.insightly.com/pricing/) | Service companies
+Insightly | insightly.com | Sequences and logging, by Zapier | [$87](https://www.insightly.com/pricing/) | Service companies
 ```
 
 ### 1. HubSpot
@@ -104,7 +104,7 @@ HubSpot is the best choice for most Mixmax users because the connection is direc
 - **Best for:** Companies that already use Salesforce and want reps to update it from Gmail
 - **Pricing:** Starter Suite is $25 per user a month. Pro Suite is $100, billed yearly
 
-Salesforce is a powerful CRM for larger teams, and its main weakness is that reps often find updating it slow. Mixmax helps with that. The Salesforce record appears next to the email, and you can change fields and statuses from there. When someone new writes to you, Mixmax can create a lead or a contact.
+Salesforce is a CRM for larger teams that can be adapted to detailed sales processes. Those processes depend on reps keeping records up to date, and Mixmax makes that easier from the inbox. The Salesforce record appears next to the email, and you can change fields and statuses from there. When someone new writes to you, Mixmax can create a lead or a contact.
 
 You can also set up rules. When a prospect replies, for example, a rule could change their status and notify the account manager. For managers, there are more than 30 ready-made reports.
 
@@ -244,7 +244,7 @@ Here are Attio's main features:
 
 **Cons**
 
-- **Depends on one Mixmax account:** If that account closes, the sequences stop being available.
+- **Depends on one Mixmax account:** The app uses one person's API key, so you'll need a plan for when that person leaves.
 - **Limited email sharing on Free:** Teammates only see subject lines of synced emails.
 - **Setup takes thought:** You'll need to design your stages and workflows first.
 
@@ -386,6 +386,8 @@ Mixmax's price depends on how many people you add to sequences each month. It's 
 This is the total for three people who each write to about 100 new people a month:
 
 ![Mixmax and the CRM for three people: Attio $87, Omniscient alone $117, monday CRM $123, HubSpot $147, Copper $264, Salesforce $387](/assets/blog/best-crm-for-mixmax/with-mixmax.svg)
+
+Insightly on Plus would bring the total to $174. Pipedrive isn't in the chart, so check its site for the price.
 
 If you need Zapier, check whether its free plan covers your volume, or add its cost to the total.
 

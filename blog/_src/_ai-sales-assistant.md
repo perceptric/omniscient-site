@@ -13,7 +13,7 @@ summary: "What an AI sales assistant does in a normal working day, how it differ
 
 An AI sales assistant takes care of the work around your calls, so you can give more attention to the customer. It can brief you before a meeting, write up the notes, draft the follow-up and remind you who's still waiting for an answer.
 
-This guide explains what these assistants do, how much time one could save you and how they differ from an AI SDR. It then reviews seven tools by the job they do best, with prices, pros and cons, so you can choose one to try.
+Start here if you'd like to know what these assistants do, how much time one could save you and how they differ from an AI SDR. The second half reviews seven tools by the job they do best, with prices, pros and cons, so you can choose one to try.
 
 **An AI sales assistant is software that does supporting work for a salesperson: it looks things up, prepares for calls, writes notes, drafts emails and keeps the CRM up to date.** The rep still does the selling. You ask for things in plain words, and a good assistant shows you where its answers came from.
 
@@ -264,7 +264,7 @@ Pay particular attention to the things you'd have missed. In the example above, 
 
 Choose an AI sales assistant by the task you most often put off. For meeting notes alone, Fireflies is a low-cost start. For calling, look at Close, and for new prospects, Apollo. HubSpot and Attio make sense if you use or want those CRMs, and Omniscient fits if you'd like the assistant, the leads and the deals together.
 
-Then try it for a week on real customers before you pay for the whole team. If you'd like to compare more CRMs that include an assistant, see our guide to the [best AI CRMs](/blog/best-ai-crm/). We hope it gives you some of your evenings back.
+Then try it for a week on real customers before you pay for the whole team. If you'd like to compare more CRMs that include an assistant, see our guide to the [best AI CRMs](/blog/best-ai-crm/). An hour saved each day soon makes room for more conversations with customers.
 
 ```faq
 Q: What does an AI sales assistant do?

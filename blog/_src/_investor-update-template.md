@@ -5,30 +5,28 @@ target_keyword: "investor update template"
 meta_description: "Copy an investor update template that takes 45 minutes a month, with filled-in examples for a good month, a bad month and a fundraise, and asks that get answers."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "One template, three filled-in examples (good month, bad month, raising soon) and how to write an ask people can answer."
 ---
 
 # Investor Update Template: 3 Examples for Founders (2027)
 
-The first investor update is fun to write. The second one is fine. The third is due in a month when a big customer left, so you decide to wait until there's better news.
+A regular investor update keeps the people who back you informed, and it makes it easier to ask for help when you need it. It can be hard to keep going after a difficult month, though, and a long silence often makes the next message harder to write.
 
-Four months later you need an introduction, and you're writing to people who've heard nothing since spring.
-
-That's how most investor updates die. It's rarely laziness. Founders stop because they think an update is an announcement, and there's nothing to announce. It helps to think of it as a routine instead, like a bank statement with a personality. It goes out in good months and bad ones, looks the same each time, and takes less than an hour.
+This guide gives you a template that takes about 45 minutes a month. You'll also see three filled-in examples, for a good month, a bad month and a planned fundraise, and learn how to choose your numbers and write requests that people can act on.
 
 **A good investor update fits on one screen and has six parts: a two-sentence summary, the same few numbers each month, what went well, what didn't, what you'll do next, and one to three specific asks. Send it monthly while you're small, on the same day each month, by plain email.**
 
-## The Template
+## The investor update template
 
-Copy this, fill in the brackets, delete what you don't need.
+Copy this, fill in the brackets and delete anything you don't need.
 
 ```
 Subject: [Company], [month]: [the one thing to know]
 
 Hi all,
 
-[Two sentences. How the month went, in the words you'd use on the phone.]
+[Two sentences. How the month went, in plain words.]
 
 NUMBERS
 Monthly revenue: [amount] ([+/- % on last month])
@@ -45,7 +43,7 @@ DIDN'T GO WELL
 - [Thing, what we think caused it, what we changed]
 
 NEXT MONTH
-- [Two or three things you'll be judged on in the next update]
+- [Two or three goals you'll report on in the next update]
 
 CAN YOU HELP?
 1. [Very specific ask]
@@ -57,19 +55,19 @@ CAN YOU HELP?
 [Phone number]
 ```
 
-"Burn" is how much more you spend than you take in each month. "Runway" is your cash divided by your burn. If you have 600,000 in the bank and lose 50,000 a month, you have 12 months.
+Two terms may be new to you. "Burn" is how much more you spend than you take in each month. "Runway" is your cash divided by your burn. If you have 600,000 in the bank and lose 50,000 a month, you have 12 months.
 
-That's the whole format. The rest of this page is about filling it in without lying to anyone, yourself included.
+Keep the order the same every month. Your readers will learn where to look, and you'll be able to fill it in faster.
 
-## Example 1: A Good Month
+## Example 1: A good month
 
-Say you make scheduling software for veterinary clinics. Four people, six angel investors, one small fund.
+Say you make scheduling software for veterinary clinics. You have four people on the team, six angel investors and one small fund. Here's an update for a strong month:
 
 > **Subject: PawPlan, November: first clinic group signed**
 >
 > Hi all,
 >
-> Best month so far. We signed our first group with more than one clinic, and it came from a customer's recommendation, which we hadn't seen before.
+> This was our best month so far. We signed our first group with more than one clinic, and it came from a customer's recommendation, which is new for us.
 >
 > **Numbers**
 >
@@ -82,11 +80,11 @@ Say you make scheduling software for veterinary clinics. Four people, six angel 
 > **Went well**
 >
 > - A group of five clinics in Ohio signed for a year. They'd seen us at another clinic, and it took 19 days from first call to signature.
-> - The new reminder texts are live. Clinics that use them say fewer people forget appointments. We'll have real numbers in January.
+> - The new reminder texts are live. Clinics that use them say fewer people forget appointments. We'll have figures in January.
 >
 > **Didn't go well**
 >
-> - We lost two single-vet clinics, both over price. We don't think we should chase clinics that small, and we've stopped advertising to them.
+> - We lost two single-vet clinics, both over price. We don't think clinics that small are the right customers for us, so we've stopped advertising to them.
 > - Hiring a support person is three weeks behind.
 >
 > **Next month**
@@ -94,24 +92,24 @@ Say you make scheduling software for veterinary clinics. Four people, six angel 
 > Hire the support person. Sign one more group. Finish the import from paper calendars.
 >
 > **Can you help?**
-> 1. Does anyone know someone who runs operations at a group of 5 to 20 clinics? I'd like to ask three questions about how they buy software. No pitch.
+> 1. Does anyone know someone who runs operations at a group of 5 to 20 clinics? I'd like to ask three questions about how they buy software. It isn't a sales call.
 > 2. Our support job is here: [link]. A share on LinkedIn would help.
 >
 > Thank you to Miriam, whose introduction led to the Ohio group.
 >
 > Dana
 
-Check the numbers, because somebody will: 31,200 to 34,800 is 11.5% more. 58 customers plus 7 minus 2 is 63. And 612,000 divided by 51,000 is 12. One figure that doesn't add up costs you more trust than a bad month does.
+Every number here can be checked. Going from 31,200 to 34,800 is 11.5% more. 58 customers plus 7 minus 2 is 63, and 612,000 divided by 51,000 is 12. Do the same check on your own update before you send it, because a figure that doesn't add up can make readers doubt the rest.
 
-## Example 2: A Bad Month
+## Example 2: A bad month
 
-This is the one to practice. Same company, in February.
+This update is harder to write, and it's often the one that builds the most trust. Here's the same company in February:
 
 > **Subject: PawPlan, February: revenue down, and what we're doing**
 >
 > Hi all,
 >
-> A hard month. Our largest customer left and took 6% of our revenue with them. We know why, and part of it was our fault.
+> This was a hard month. Our largest customer left and took 6% of our revenue with them. We know why, and part of it was our fault.
 >
 > **Numbers**
 >
@@ -123,7 +121,7 @@ This is the one to practice. Same company, in February.
 >
 > **What happened**
 >
-> The Ohio group was bought by a chain that uses its own system. We couldn't have stopped that. But we heard about the sale from them three weeks late, because nobody had spoken to them since December. We now have a monthly call with every customer that pays us more than $1,000.
+> The Ohio group was bought by a chain that uses its own system. We couldn't have stopped that. But we heard about the sale three weeks late, because nobody had spoken to them since December. We now have a monthly call with every customer that pays us more than $1,000.
 >
 > **Went well**
 >
@@ -131,34 +129,38 @@ This is the one to practice. Same company, in February.
 >
 > **Next month**
 >
-> We're stopping trade magazine ads and giving up the office. That takes burn to about $44,000 from April and gives us 10 months instead of 9. We'll talk to the other three clinic groups in our pipeline before we do anything else.
+> We're stopping trade magazine ads and giving up the office. That takes burn to about $44,000 from April and gives us 10 months instead of 9. We'll also talk to the other three clinic groups in our pipeline.
 >
 > **Can you help?**
-> 1. Has anybody lost a customer to an acquisition and won them back later? I'd love 15 minutes.
+> 1. Has anybody lost a customer to an acquisition and won them back later? I'd be grateful for 15 minutes of your time.
 >
 > Dana
 
-Notice what it does. The bad news is in the subject line. There's a cause, a share of the blame, a change, and a number that shows the change. Nobody has to write back "what are you doing about it?"
+This update works for several reasons:
 
-And there's no apology tour. One paragraph is enough.
+- **The bad news is in the subject line,** so nobody feels it was hidden.
+- **It explains the cause** and says which part the company is responsible for.
+- **It describes what has changed,** with the effect on burn and runway in numbers.
 
-## Example 3: You're About to Raise
+One clear paragraph about the problem is enough. Readers can reply if they want more detail.
 
-Two or three months before you raise money, add a short section. Don't surprise people who already believe in you.
+## Example 3: You're about to raise money
 
-> **Heads-up on fundraising**
+Two or three months before you start raising, add a short section to your normal update. It gives your current investors time to decide whether they want to take part and who they could introduce you to.
+
+> **Our fundraising plans**
 >
 > We plan to start raising in May. We're looking for around $1.5 million to go from 80 to 250 clinics and to build the version for groups. I'm not asking for a decision now. Two things would help:
-> 1. If you'd like to take part, tell me, so I can plan.
+> 1. If you'd like to take part, let me know, so I can plan.
 > 2. Who are the two investors you'd introduce us to first, and why them?
 >
 > I'll send a short text you can forward.
 
-The last line matters more than it looks. When someone offers an introduction, they want something they can forward in ten seconds. Write it for them.
+The last line makes the introduction easier. When someone offers to connect you, they'll need a few sentences to pass on. If you write them, the introduction is quicker to send and describes your company accurately.
 
-## Which Numbers Should You Include?
+## Which numbers should you include?
 
-Pick four or five and never change them. If you swap a number out in a bad month, everybody notices, and they'll wonder about the one that went missing.
+Pick four or five and report the same ones every month. If a number disappears in a weak month, readers are likely to notice and ask about it.
 
 | Your company | Numbers to report |
 |---|---|
@@ -167,71 +169,71 @@ Pick four or five and never change them. If you swap a number out in a bad month
 | Sells projects or services | Revenue, signed work not yet billed, margin, cash |
 | Runs a marketplace | Value of orders, your share of it, repeat buyers, cash, burn |
 
-Cash and runway go in every version. They're the first thing people look for, and leaving them out reads like an answer.
+Include cash and runway in every version, since they show how much time you have to reach your goals. If you leave them out, investors may assume the news is bad.
 
-## How to Write an Ask People Can Answer
+## How to write an ask people can answer
 
-Most asks fail because they're too big. "Let us know if you know any potential customers" makes the reader do all the thinking, so they do none.
+A broad request, such as "Let us know if you know any potential customers", leaves the reader to work out who you mean. A specific one can often be answered in a minute:
 
 ```graphic
 kind: table
-# The same ask, twice
+# The same ask, written two ways
 Too vague | Easy to answer
 Any intros to customers welcome | Do you know someone who runs operations at a group of 5 to 20 vet clinics?
 We're hiring | We need one support person in Ohio, part-time is fine. Here's the link to forward
-Any feedback? | Should we stop selling to single-vet clinics? I think yes. Tell me if you disagree
-We could use help with marketing | Has anybody run ads in a trade magazine? I want to know what it cost and if it worked
+Any feedback? | Should we stop selling to single-vet clinics? We think yes. Tell us if you disagree
+We could use help with marketing | Has anybody run ads in a trade magazine? We'd like to know what it cost and if it worked
 ```
 
-A good ask names the kind of person, and says what you'll do with the answer. One to three per update. If there are eight, people will do none of them and feel slightly guilty, which is worse for you than being ignored.
+Name the kind of person you're looking for, and say what you'll do with the answer. Keep it to one to three asks per update, so each one gets attention.
 
-## How Often, When and to Whom
+## How often to send it, when and to whom
 
-**Monthly** while you're early, or whenever you have less than a year of runway. **Quarterly** once things are steady. Your investment documents may also require certain reports, so check those, because a friendly email doesn't replace them.
+**How often:** Monthly suits most early companies, and any company with less than a year of runway. Quarterly works once things are steady. Your investment documents may also require certain reports, so check them, because an email update may not meet those terms.
 
-Pick a date. "The fifth of the month" works, since your numbers for the last month are ready by then. If you wait for a good moment, see the top of this page.
+**When:** Choose a fixed date. The fifth of the month works well, since last month's numbers are usually ready by then. A fixed date also removes the temptation to wait for better news.
 
-Send it to your investors, your advisors, and those few people who said "not yet, keep me posted". I'd keep a second, shorter version for that last group: no cash, no runway, no names of customers. An update gets forwarded, always, so write it as if it will be.
+**To whom:** Send it to your investors, your advisors, and the investors who said "not yet, keep me posted". For that last group, consider a shorter version without cash, runway or customer names. Updates do get forwarded, so write each one with that in mind.
 
-Plain email beats a beautiful PDF. People read it on a phone between two meetings.
+**In what format:** Plain email is easier to read on a phone than a PDF attachment, and it takes you less time to prepare.
 
-## The 45-Minute Routine
+## A 45-minute routine for each month
 
 ```steps
 1. Ten minutes, numbers: Copy last month's update and change the figures first.
-2. Fifteen minutes, facts: Look through your calendar, your deals and your inbox. Write down what happened without adjectives.
-3. Ten minutes, asks: What are you stuck on? Who would know?
+2. Fifteen minutes, facts: Look through your calendar, your deals and your inbox. Write down what happened in plain words.
+3. Ten minutes, asks: List what you're stuck on, and who might know the answer.
 4. Five minutes, the summary: Write the two sentences at the top last.
 5. Five minutes, a second reader: Let a co-founder check the numbers and the tone. Then send it.
 ```
 
-Step two is where people lose an hour, because the month is scattered over five tools.
+Step 2 tends to take the longest, because the month's events are spread across several tools. It helps to keep a note open all month and add a line whenever something happens. By the fifth, most of the update will be written.
 
-A small habit fixes that: keep a note open all month and add a line when something happens. You'll be amazed how much took place in the first week.
+If much of your update is about customers, your CRM can supply the facts. **[Omniscient](/for/founders/)** is an agentic CRM where you can ask [in plain words](/product/ask-ai/) which deals moved this month, who's gone quiet or why a customer said no. The answers come with the emails and calls behind them, so you can check each one before you share it. This is part of the Pro plan, at $139 a seat a month, billed yearly.
 
-If customers are most of your story, your CRM should be able to tell it. In [Omniscient](/for/founders/), which is ours, you can ask [in plain words](/product/ask-ai/) which deals moved this month, who's gone quiet or why a customer said no, and the answers come with the emails and calls they're from. You still write the update yourself. It doesn't know your burn, and I wouldn't let any tool write the "didn't go well" part.
+![Asking about this week's deals in Omniscient](/assets/blog/product/otto-deals-this-week.webp "Asking Omniscient which deals moved, for step 2 of the routine")
 
-![Asking about this week's deals in Omniscient](/assets/blog/product/otto-deals-this-week.webp "The facts for step two, without digging through the inbox")
+It doesn't know your cash, burn or runway, so those still come from your accounts. If you only have a few customers, your calendar and a running note are enough for this step.
 
 ## Conclusion
 
-Send one this month, even if you've been silent for five. Skip the long apology and start with: "It's been a while. Here's where we are."
+A useful investor update is short, honest and sent on the same day each month. The bad months matter as much as the good ones, because they show investors how you handle problems.
 
-Then put the fifth of next month in your calendar. The update after a bad month is the one your investors will remember you for, and it's good practice for all the others.
+If it's been a while since your last one, you can simply begin with "It's been a few months, and here's where we are." Then add the fifth of next month to your calendar. We hope your next update brings some helpful replies.
 
 ```faq
 Q: How long should an investor update be?
 A: One screen on a laptop, or about 300 words. If something needs more, write it separately and link to it, or offer a call.
 Q: How often should you send investor updates?
 A: Monthly for most early startups. Quarterly is fine once the company is steady and you have plenty of runway.
-Q: Should I send an update when there's bad news?
+Q: Should you send an update when there's bad news?
 A: Yes, and on the normal date. Say what happened, why, and what you changed. If it's serious, call your main investors first so they don't learn it from a group email.
 Q: Should all investors go in one email?
-A: Use BCC or send it one by one, so people don't see each other's addresses and nobody presses reply all. A simple list in your email tool is enough.
+A: Use BCC or send it one by one, so people don't see each other's addresses and replies come only to you. A simple list in your email tool is enough.
 Q: Is an investor update confidential?
-A: Assume it will be forwarded. Leave out salaries, customer names you haven't cleared, and anything about individual employees.
+A: Assume it may be forwarded. Leave out salaries, customer names you don't have permission to share, and anything about individual employees.
 ```
 
 ```cta
-See what moved this month in one question. Try Omniscient free.
+See which deals moved this month with one question. Try Omniscient free.
 ```

@@ -1,7 +1,7 @@
 {
   "evidence_scope": "LinkedIn Help pages opened on Dec 27, 2026; tryomniscient.com product pages",
   "checked": "2026-12-27",
-  "prices": false,
+  "prices": true,
   "claims": [
     {
       "id": "analytics",

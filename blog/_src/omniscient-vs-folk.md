@@ -330,9 +330,9 @@ Q: Is Omniscient cheaper than folk?
 A: It depends on the plan. For five people paying yearly, folk Standard is cheapest at $120 a month, but it has no deals or email sequences. folk Premium has both for $240, and Omniscient Email has both for $195. Omniscient Pro, which adds call notes, is $695.
 Q: Does folk have a free plan?
 A: No, it has a 14-day trial with the premium features and no credit card. You can ask for one more week. After that, folk blocks your account unless you upgrade, so export your contacts before then. Omniscient has a 14-day trial and no free plan either.
-Q: Can I move my data from folk to Omniscient?
+Q: Can you move your data from folk to Omniscient?
 A: Yes, with a CSV file. Export a view from folk, attach it to a chat with Otto, and check that the columns were matched correctly. People are matched by email address, so fill in any missing ones first.
-Q: Which one is better if I sell through LinkedIn?
+Q: Which one is better if you sell through LinkedIn?
 A: It depends on how you use it. folk is great for saving people you come across and keeping in touch on WhatsApp too. If you want connection requests and messages to go out automatically, Omniscient includes that from the Multichannel plan, at $79 a seat a month, billed yearly.
 ```
 

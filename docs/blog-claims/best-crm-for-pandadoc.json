@@ -229,6 +229,18 @@
       "claim": "Nutshell onboarding and data migration are free; Attio enriches records on every plan; Zoho CRM forecasting from Standard; Freshsales forecasting insights on Enterprise at $59 and kanban on Growth; folk sequences on Premium",
       "status": "supported",
       "evidence": "docs/blog-tool-facts.md and docs/blog-features.md (each vendor's own pages, December 26, 2026)"
+    },
+    {
+      "id": "zoho-standard",
+      "claim": "Zoho CRM Standard is $14 a user a month billed yearly",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md, read in a browser from https://www.zoho.com/crm/zohocrm-pricing.html in December 2026"
+    },
+    {
+      "id": "zoho-four",
+      "claim": "4 x $14 = $56 a month on Zoho CRM Standard",
+      "status": "math",
+      "evidence": "4 x $14 = $56, from the price in docs/blog-prices.md"
     }
   ]
 }

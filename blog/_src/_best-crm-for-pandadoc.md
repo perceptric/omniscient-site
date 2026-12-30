@@ -11,7 +11,7 @@ summary: "The 9 best CRMs for PandaDoc, what each connection fills in and tells 
 
 # 9 Best CRMs for PandaDoc Users (2027)
 
-When PandaDoc isn't connected to your CRM, someone types each price twice: once on the deal and again in the quote. That takes time, and it's how an $18,500 quote gets sent to a client as $1,850.
+When PandaDoc isn't connected to your CRM, someone types each price twice: once on the deal and again in the quote. That takes time, and it's easy to type $1,850 when the price is $18,500.
 
 A good connection removes the second step. The client's name, the products and the price come from the deal, and once the document is sent, the CRM shows you whether it's been opened or signed.
 
@@ -56,7 +56,7 @@ Omniscient | tryomniscient.com | None, you save the link | [$556](/pricing/) | T
 Attio | attio.com | Editor and status on the deal | [$145](https://attio.com/pricing) | Startups
 Nutshell | nutshell.com | Built in, signing updates the lead | [$52](https://www.nutshell.com/pricing) | Help with the setup
 Salesforce | salesforce.com | Inside Salesforce, paid add-on | [$400](https://www.salesforce.com/sales/pricing/) | Approvals
-Zoho CRM | zoho.com | Inside Zoho, with statuses | [See Zoho](https://www.zoho.com/crm/zohocrm-pricing.html) | Companies on Zoho
+Zoho CRM | zoho.com | Inside Zoho, with statuses | [$56](https://www.zoho.com/crm/zohocrm-pricing.html) | Companies on Zoho
 Freshsales | freshsales.io | Inside Freshsales, with statuses | [$36](https://www.freshworks.com/crm/pricing/) | Following up by phone
 folk | folk.app | Create from a contact | [$192](https://www.folk.app/pricing) | Small studios
 ```
@@ -292,7 +292,7 @@ Here are Salesforce's main features:
 - **Suited to strict approvals:** Pricing and sign-off steps can be automated with PandaDoc's CPQ product.
 - **Two-way sync:** Changes made in either tool appear in the other.
 - **Clear document activity:** You can see who is viewing a document and when.
-- **Forecasting from Pro Suite:** Open quotes can feed a forecast for your managers.
+- **Forecasting from Pro Suite:** Managers can see expected sales in the same system as the quotes.
 
 **Cons**
 
@@ -300,12 +300,12 @@ Here are Salesforce's main features:
 - **Native quotes need Pro Suite:** Salesforce's own quoting isn't on Starter.
 - **Needs an administrator:** Someone has to maintain the fields, rules and users.
 
-Salesforce is worth it if you already use it or need formal approvals. Four people on Pro Suite pay $400 a month before PandaDoc. Smaller teams will get a similar quoting process from HubSpot or Pipedrive with less work.
+Salesforce is worth it if you already use it or need formal approvals. Four people on Pro Suite pay $400 a month before PandaDoc. If you don't need approval rules, HubSpot and Pipedrive let you create and track PandaDoc quotes with less setup.
 
 ### 7. Zoho CRM
 
 - **Best for:** Companies that already use other Zoho apps
-- **Pricing:** Free for up to three users, and [see Zoho's page](https://www.zoho.com/crm/zohocrm-pricing.html) for the paid plans
+- **Pricing:** Free for up to three users. [Standard](https://www.zoho.com/crm/zohocrm-pricing.html) is $14 per user a month, billed yearly
 
 Zoho CRM is part of a large family of business apps, and PandaDoc has its own connection for it. You create a document from a deal or an account, and the customer, product and price details are filled in, including from your custom fields. Contacts on the deal are added as signers.
 
@@ -334,7 +334,7 @@ Here are Zoho CRM's main features:
 - **AI starts on Professional:** Agents, transcripts and writing help aren't on Standard.
 - **More to configure:** Expect to spend time on modules and fields at the start.
 
-Zoho CRM is a solid choice if your company already works in Zoho. If it doesn't, HubSpot and Pipedrive are easier to start with. Check Zoho's page for the current cost of four seats.
+Zoho CRM is a solid choice if your company already works in Zoho. Four people pay $56 a month on Standard. If you don't use Zoho yet, HubSpot and Pipedrive are easier to start with.
 
 ### 8. Freshsales
 
@@ -416,7 +416,7 @@ This is the monthly CRM cost for a company of four:
 
 ![Monthly CRM price for four people: Freshsales $36, Nutshell $52, HubSpot $80, Attio $145, folk $192, Salesforce Pro Suite $400, Omniscient $556](/assets/blog/best-crm-for-pandadoc/four-people.svg)
 
-The chart uses Growth for Freshsales, Foundation for Nutshell, Starter for HubSpot, Plus for Attio and Premium for folk. Omniscient is shown on Pro, because that plan includes call notes. Its Email plan would be $156.
+The chart uses Growth for Freshsales, Foundation for Nutshell, Starter for HubSpot, Plus for Attio and Premium for folk. Omniscient is shown on Pro, because that plan includes call notes. Its Email plan would be $156. Zoho CRM isn't in the chart, and Standard would be $56.
 
 Then add PandaDoc Business, at $49 for each person who creates documents. For two people, that's $98.
 

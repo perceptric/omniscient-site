@@ -12,6 +12,6 @@
     {"id": "zapier", "claim": "WhatsApp Business trigger when a customer sends a message; can send within 24 hours; API doesn't expose message history", "status": "supported", "evidence": "https://zapier.com/apps/whatsapp-business/integrations"},
     {"id": "export", "claim": "WhatsApp help center page titled How to export your chat history", "status": "supported", "evidence": "https://faq.whatsapp.com/1180414079177245"},
     {"id": "date", "claim": "Read on December 27, 2026", "status": "supported", "evidence": "https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox and the pages above, opened December 27, 2026"},
-    {"id": "example", "claim": "Noor's flower import, 06 1234 5678 and +31 6 1234 5678, left in 2022, ten or fifty chats", "status": "example", "evidence": "Sample business"}
+    {"id": "example", "claim": "Wholesaler templates, 06 1234 5678 and +31 6 1234 5678, ten or fifty chats a week", "status": "example", "evidence": "Sample business"}
   ]
 }

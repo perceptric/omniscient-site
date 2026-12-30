@@ -141,7 +141,7 @@ Here are Pipedrive's main features:
 - **Email sync starts on Growth:** The first plan doesn't log your emails for you.
 - **No free plan:** After the trial you'll pay for the CRM and Quo.
 
-Pipedrive is a strong choice if you spend as much time chasing quotes as answering calls. Its prices are on its own site, and Growth is the plan to compare if you also want email. If most calls are simple bookings, HubSpot or monday CRM will suit you better.
+Pipedrive is a strong choice if you spend as much time following up on quotes as answering calls. Its prices are on its own site, and Growth is the plan to compare if you also want email. If most calls are simple bookings, HubSpot or monday CRM will suit you better.
 
 ### 3. Attio
 
@@ -176,7 +176,7 @@ Here are Attio's main features:
 - **More decisions at the start:** Its flexibility means you'll spend time choosing how to organize it.
 - **A fourth person changes the price:** The whole team moves to Plus, which would be $145 a month for four.
 
-Attio is the best free option for exactly three people, as long as someone enjoys setting it up. If you'd like something ready to use on the first day, HubSpot is easier.
+Attio is the best free option for up to three people, as long as someone enjoys setting it up. If you'd like something ready to use on the first day, HubSpot is easier.
 
 ### 4. HighLevel
 
@@ -318,7 +318,7 @@ Here are Salesforce's main features:
 **Cons**
 
 - **One-way contacts:** Updates have to be made in Salesforce.
-- **You may need a higher plan:** Without API access on Starter, the connection might require Pro Suite.
+- **You may need a higher plan:** Starter doesn't include API access, so ask Quo whether the connection works there before you subscribe.
 - **Needs someone to run it:** Fields, users and reports all have to be maintained.
 
 Choose Salesforce if the rest of your company already works in it. Three people pay $75 a month on Starter. A small business choosing its first CRM will be better served by HubSpot or Attio.
@@ -351,7 +351,7 @@ Here are Nutshell's main features:
 - **Very little setup:** Connecting the two accounts takes a few minutes.
 - **On every plan:** You don't have to upgrade to use Quo with it.
 - **Free support and onboarding:** You can get help moving your contacts across.
-- **Low price:** It's among the cheapest paid options here.
+- **Low price:** Three people pay $39 a month on Foundation, billed yearly.
 
 **Cons**
 
@@ -359,7 +359,7 @@ Here are Nutshell's main features:
 - **100 open leads on Foundation:** A busy service company could reach that quickly.
 - **Scheduling costs more:** The meeting scheduler starts on Pro, at $42 a user.
 
-Nutshell is a good low-cost option if you talk to customers more than you text them. Three people pay $39 a month. If texts are part of every job, HubSpot or monday CRM will give you a fuller record.
+Nutshell is a good low-cost option if you talk to customers more than you text them. If texts are part of every job, HubSpot or monday CRM will give you a fuller record.
 
 ### 9. Omniscient
 

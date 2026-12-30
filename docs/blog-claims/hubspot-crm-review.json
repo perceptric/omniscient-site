@@ -1,6 +1,6 @@
 {
   "evidence_scope": "Own pages of Attio, Close, folk, HubSpot, Pipedrive, and tryomniscient.com/pricing",
-  "checked": "2026-12-26",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "attio-prices",
@@ -507,12 +507,6 @@
       "evidence": "4 x 100 x 12 = 4,800"
     },
     {
-      "id": "sample-figures",
-      "claim": "Sample figures in the example graphics and the Northwind screenshots: 80",
-      "status": "example",
-      "evidence": "Made-up data. The graphics carry an Example data note and the posts say Northwind is made up."
-    },
-    {
       "id": "features-hubspot",
       "claim": "Feature list: HubSpot: Contact management: every contact with their full history of emails, calls, and notes; Deal pipelines: see your whole sales cycle on a board and assign tasks; Email tracking: get a notification when someone opens your email; Email templates: save your best emails and share them with your team; Forms and live chat: leads from your website go straight into the CRM; Meeting links: let people book a time on your calendar; Reporting dashboard: one place for your sales, marketing, and support numbers; Breeze: an AI assistant that researches companies, preps you for calls, and sums up records; App marketplace: connects to over 2,000 apps; Mobile app: for iPhone and Android; Workflows: up to 50 on Starter, 300 on Professional, and 1,000 on Enterprise; Sequences: automated follow-ups that stop when someone replies or books, on Professional; Forecasting: also on Professional; Conversation intelligence: tracks words you choose across calls, on Enterprise",
       "status": "supported",
@@ -529,6 +523,36 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "status": "supported",
+      "id": "hubspot-credit-pause",
+      "claim": "Usage-based features pause when included credits run out, unless extra credits were bought; after that, overages are billed or the pack upgrades, by setting; you can set a maximum monthly credit limit",
+      "evidence": "https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing (read December 30, 2026)"
+    },
+    {
+      "status": "supported",
+      "id": "hubspot-calling-reset",
+      "claim": "When calling minutes run out you can't make new calls until the first day of the next month",
+      "evidence": "https://knowledge.hubspot.com/calling/use-the-calling-tool (read December 30, 2026)"
+    },
+    {
+      "status": "supported",
+      "id": "hubspot-sequence-steps",
+      "claim": "Sequences can include call tasks and LinkedIn InMail and connection request task reminders done by hand",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences (read December 30, 2026)"
+    },
+    {
+      "status": "math",
+      "id": "hubspot-starter-year",
+      "claim": "Four Starter seats cost from $960 a year",
+      "evidence": "4 x $20 x 12"
+    },
+    {
+      "status": "example",
+      "id": "sample-figures",
+      "claim": "Sample figures in the example graphics and the Northwind screenshots: 80",
+      "evidence": "Shown in the product screenshots"
     }
   ]
 }

@@ -13,7 +13,7 @@ summary: "Leads come from five places on LinkedIn. Here's what each one takes, a
 
 LinkedIn gives you several ways to find new customers, and most small teams only have time for one or two. The right choice depends on who you already know, what you sell and how many hours you can spare.
 
-This guide compares five sources of leads, with the time or money each one takes and the exact steps to use it. You'll also see a sample month with results by source, so you can decide where to begin and what to expect.
+Here are five sources of leads, with the time or money each one takes and the exact steps to use it. You'll also find a sample month with results by source, so you can decide where to begin and what to expect.
 
 **To generate leads on LinkedIn, make your profile say who you help, then pick two sources: people you already know, comments on posts your buyers read, search, a Service Page, or paid ads with a lead form. Give each one a few hours a week for a month, and judge it by the conversations it starts.**
 

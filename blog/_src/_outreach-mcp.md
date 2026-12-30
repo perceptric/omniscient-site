@@ -66,7 +66,9 @@ ChatGPT needs Developer Mode, which you'll find under the gear icon at chatgpt.c
 
 `https://api.outreach.io/mcp/`
 
-To check the connection, ask "Who am I in Outreach?" It should answer with your name.
+To check the connection, ask this question. It should answer with your name:
+
+> Who am I in Outreach?
 
 Copilot, Gemini, Agentforce and VS Code work too, and Outreach's [overview page](https://support.outreach.io/support/solutions/articles/159000425158) links to the steps for each.
 

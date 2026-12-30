@@ -2,7 +2,7 @@
 title: "9 Best CRMs for Granola Users (2027)"
 slug: best-crm-for-granola
 target_keyword: "crm for granola"
-meta_description: "Compare 9 CRMs for Granola users. See where your notes land, which five need no Zapier, which update the deal for you, and what five people would pay."
+meta_description: "Compare 9 CRMs for Granola users. See where your notes land, which six need no Zapier, which update the deal for you, and what five people would pay."
 type: best-of
 topic: crm
 updated: 2026-12-30
@@ -13,7 +13,7 @@ summary: "The 9 best CRMs for Granola users, with what happens to a note after t
 
 Granola turns the rough notes you type on a call into a clean summary. If that summary stays in Granola, though, a colleague who opens the client's record in your CRM won't see what was agreed.
 
-The right CRM closes that gap, and how well it does so varies. Some save a note when you click a button, others pick notes up from a folder, and one reads the note and updates the deal.
+CRMs close that gap in different ways. Some save a note when you click a button, others pick notes up from a folder, and one reads the note and updates the deal.
 
 This guide compares the 9 best CRMs for Granola users so you can pick the one that fits your team. For each, you'll find how the note gets there, the main features, the pros and cons, and the price for a team of five. One of the nine, Omniscient, doesn't connect to Granola. It's included because it writes its own meeting notes, which suits teams that only take notes on customer calls.
 
@@ -43,6 +43,8 @@ A folder sends it for you | [+ HubSpot, Attio, Salesforce] | Only for notes you 
 You click a button after the call | [~ Affinity] | Works well for a few calls a week
 Zapier carries it over | [= Zoho CRM, folk] | You set it up once and check it from time to time
 ```
+
+Pipedrive connects directly as well. Check in Granola whether it offers the folder option for Pipedrive before you plan around it.
 
 The folder route is a good default. Create one called "Client calls", connect it to your CRM, and add customer notes to it. Internal notes, such as one-on-ones, stay out of the CRM because they're never in that folder.
 
@@ -222,7 +224,7 @@ Here are Salesforce's main features:
 - **Links the whole deal:** Each meeting is tied to the person, the account and the opportunity.
 - **Your choice of record type:** You can keep simple notes, or a separate meeting record that you can report on.
 - **Folder sync:** New notes can be sent without a click.
-- **Room to grow:** Higher plans add deal scoring, call insights and AI agents.
+- **Room to grow:** Deal scoring and call insights are available on Core, a higher plan.
 
 **Cons**
 

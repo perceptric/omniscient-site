@@ -138,7 +138,7 @@ It starts on Pro, so a team on Plus will need a separate note-taking tool.
 
 ### 5. Sequences and email sending
 
-[Sequences](https://attio.com/platform/sequences) are emails sent in steps, so the second and third follow-ups go out on schedule. You can add people by hand or enroll them on a signal, such as a filled-in form. Attio then tracks who replied, who booked a meeting and where each person is.
+[Sequences](https://attio.com/platform/sequences) are emails sent in steps, so the second and third follow-ups go out on schedule. You can enroll people on a signal, such as a filled-in form. Attio then tracks who replied, who booked a meeting and where each person is.
 
 An AI block can write a different introduction for each person:
 
@@ -246,7 +246,7 @@ The 90 days start when you create the workspace, even if you're only looking aro
 
 ### Pros
 
-- **Records you design yourself:** On Pro, you can add up to 12 objects, so partners, contracts or portfolio companies get proper records.
+- **Records you design yourself:** Pro covers up to 12 objects, including your own, so partners, contracts or portfolio companies get proper records.
 - **Less typing from the first day:** Contacts, companies and their details are filled in from your email and calendar, even on Free.
 - **A useful free plan:** Three people get sync, enrichment, workflows and Ask Attio for $0.
 - **Open to developers on every plan:** The API, webhooks, MCP server and App SDK don't need an upgrade.

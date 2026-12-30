@@ -145,7 +145,7 @@ Attio is the best match for teams with changing lists, and two people can use it
 
 Salesforce is a CRM that larger teams adapt to their own process. It treats new people as leads, and each lead has a status. With this connection, a label in Salesforge updates that status. You might decide that "Positive" means "Working" and "Not interested" means "Unqualified".
 
-Because the connection uses fields your team already has, existing reports keep working. Managers see the results of email campaigns in the same place as everything else.
+The connection uses a field your team already has, so managers can follow the results of email campaigns in Salesforce with the rest of their leads.
 
 A label won't open an opportunity, the Salesforce word for a deal. A rep does that after speaking with the lead.
 
@@ -183,7 +183,7 @@ Salesforce is a sensible choice if your company already uses it. Two people star
 
 folk is a light CRM for managing relationships. While Salesforge is mostly used for cold email, folk is helpful when you want to contact people who already know you.
 
-Say you return from a trade fair with 40 new contacts. You add them to a folk group and note where you met each one. You can then import the group into Salesforge, match the fields and send a sequence by email and LinkedIn. A message that mentions your conversation usually gets a warmer response than one that starts from a profile.
+Say you return from a trade fair with 40 new contacts. You add them to a folk group and note where you met each one. You can then import the group into Salesforge, match the fields and send a sequence by email and LinkedIn. Because you noted where you met, each message can mention it, so the person knows why you're writing.
 
 The connection goes one way. folk's page describes importing a group into Salesforge, so turning replies into deals takes a Zap.
 
@@ -379,9 +379,11 @@ Streak is a reasonable choice if working in Gmail is a firm requirement and the 
 
 ## What will you pay for Salesforge and a CRM?
 
-This is the monthly cost of each CRM for two people, on the plan that works with Salesforge:
+This is the monthly cost of each CRM for two people, on the plan you'd likely need next to Salesforge:
 
 ![Monthly CRM price for two people: Attio $0, HubSpot $0, Salesflare $58, Omniscient $78, folk $96, Streak $138, Salesforce $200](/assets/blog/best-crm-for-salesforge/two-people.svg)
+
+Salesforce is shown on Pro Suite, because Starter Suite doesn't include API access. Pipedrive isn't in the chart, so check its site for the price.
 
 Salesforge is a separate cost. It starts at $48 a month, and the Growth plan with 50,000 emails is $96. Growth with HubSpot comes to $96 in total, and Growth with folk is $192.
 

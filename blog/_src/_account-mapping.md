@@ -13,7 +13,7 @@ summary: "How to draw the people inside a big account on one page, find the gaps
 
 Large customers rarely depend on one person's decision, yet many suppliers only know one person there. If that contact leaves, a big part of your revenue can suddenly rest on people you've never spoken to. An account map shows you that risk early, while you still have time to act on it.
 
-This guide shows you what to put on an account map, a finished example, how to make your own in five steps and what to do about the gaps you find. It also compares three tools that can help.
+You'll see what goes on a map, study a finished example and make your own in five steps. Then you can decide what to do about the gaps you find, and whether one of three tools would help.
 
 **Account mapping is drawing out who's who inside a customer or prospect: the people, their roles, who influences whom, how well you know each of them and who you haven't met yet.** It fits on one page, and its most useful result is the list of people you still need to meet.
 
@@ -64,7 +64,11 @@ A first map often shows more gaps than you expected. That's a good result, becau
 5. Pick two gaps: Give each one a person responsible and a date.
 ```
 
-Step 3 can feel uncomfortable, because reps often worry about going around their main contact. The way to avoid that is to involve them. You could say, "I'd like to meet Colm before the audit so we don't create extra work for you." It gives Bernard a reason to help, and he may offer to arrange the meeting himself.
+Step 3 can feel uncomfortable, because reps often worry about going around their main contact. The way to avoid that is to involve them. You could write:
+
+> I'd like to meet Colm before the audit so we don't create extra work for you. Could you introduce us?
+
+It gives Bernard a reason to help, and he may offer to arrange the meeting himself.
 
 ### What to do with the gaps
 
@@ -107,9 +111,18 @@ A spreadsheet with the seven columns above is enough for your first map, and it 
 | [HubSpot](https://knowledge.hubspot.com/prospecting/review-stakeholders-with-buying-groups) | Buying groups put an org chart on the company record, from a template, by hand or drafted by AI | Needs Sales Hub or Service Hub Professional, and a paid seat to edit |
 | [Omniscient](/product/omniscience/) | Works out who's who from your team's emails and meetings, including who pushes for you and whether finance is missing | It knows the people you've been in contact with. For others, search for leads at the company |
 
+```graphic
+kind: rows
+# Which tool fits your situation?
+You're making your first map | [= Spreadsheet] | The seven columns above are enough
+You need to find people you haven't met | [= Sales Navigator] | {linkedin.com} Place them on a map and get an alert when someone leaves
+You use HubSpot Professional | [= HubSpot] | {hubspot.com} The org chart sits on the company record
+"Last talked" is always out of date | [= Omniscient] | {tryomniscient.com} Emails and meetings are filed on the right person
+```
+
 ### LinkedIn Sales Navigator
 
-Choose it if you're mapping a company you don't know well yet. It draws on LinkedIn profiles, so it's useful for finding people and noticing when they leave. The map doesn't show who on your team emailed them last, so you'll track that elsewhere.
+Choose it if you're mapping a company you don't know well yet. You can place people you haven't met, leave blank cards for the ones you still need to identify and get an alert when someone leaves. Check the plan first if several colleagues need the same map, because sharing requires an Advanced plan.
 
 ### HubSpot
 

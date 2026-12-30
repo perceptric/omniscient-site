@@ -85,7 +85,7 @@ This shows how much possible business is open and which stage it's in. It's a us
 
 For the training company, one quarter looks like this:
 
-![A funnel of 120 inquiries, 72 quoted, 36 dates agreed and 27 paid, with half of all quotes going nowhere](/assets/blog/attio-reporting/funnel.svg)
+![A funnel of 120 inquiries, 72 quoted, 36 dates agreed and 27 paid, with half of the quotes leading to an agreed date](/assets/blog/attio-reporting/funnel.svg)
 
 The overall win rate is 27 out of 120, or 22.5%. The more useful finding is between the second and third bars, where only half of the quotes lead to an agreed date. That tells the team where to look first: what happens after a quote goes out.
 

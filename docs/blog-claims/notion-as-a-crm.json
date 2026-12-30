@@ -1,7 +1,7 @@
 {
   "evidence_scope": "Notion help center and template gallery, tryomniscient.com product pages",
   "checked": "2026-12-27",
-  "prices": false,
+  "prices": true,
   "claims": [
     {
       "id": "templates",
@@ -71,7 +71,7 @@
     },
     {
       "id": "notion-price",
-      "claim": "Notion Plus is $10 per member a month billed yearly, $12 billed monthly; two members on yearly billing is $20 a month; custom database automations start on Plus",
+      "claim": "Notion Plus is $10 per member a month billed yearly, $12 billed monthly; two members on yearly billing is $20 a month; custom database automations start on Plus; the Free plan has a limit on blocks, after which you can't add new content",
       "status": "supported",
       "evidence": "https://www.notion.com/pricing (read December 30, 2026)"
     }
