@@ -886,7 +886,7 @@
     },
     {
       "id": "zoho-prices",
-      "claim": "Zoho CRM: Free: $0/month, up to 3 users; Standard, Professional, Enterprise, Ultimate: US prices don't load for our reader, so link \"See Zoho's pricing\"",
+      "claim": "Zoho CRM: Free: $0/month, up to 3 users; paid prices are in zoho-paid-plans",
       "status": "supported",
       "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
     },
@@ -1183,6 +1183,12 @@
       "claim": "Zoho CRM Standard is $14 a user a month billed annually, so $56 a month for four; it includes calling and cadences",
       "status": "supported",
       "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser in December 2026, docs/blog-prices.md); 4 x $14"
+    },
+    {
+      "id": "zoho-paid-plans",
+      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
     }
   ]
 }

@@ -645,7 +645,7 @@ A: It's a sales CRM you can use in place of Copper. People often look for one wh
 Q: How do Copper CRM alternatives work with Gmail?
 A: Streak runs completely inside Gmail. Salesflare, HubSpot and Zoho CRM add a sidebar or an extension. Others, like Omniscient and Attio, sync your email in the background and have their own tab.
 Q: Is there a cheaper alternative to Copper Professional?
-A: Yes. Zoho CRM Standard is $14 a user a month and Salesflare tracks deals from $29, both billed yearly, and Omniscient has a pipeline board and lead lists from $39 a seat. Copper Professional is $59.
+A: Yes. Zoho CRM starts at $14 a user a month on Standard, and Salesflare tracks deals from $29. Omniscient has a pipeline board and lead lists from $39 a seat. Copper Professional is $59. All four prices are for yearly billing.
 Q: What features should you look for in a Copper CRM alternative?
 A: Look for a pipeline with deal values and totals, email and calendar sync, templates, automated follow-up and reports. If you use Copper's projects, check that there's a place for those too.
 Q: Which CRM should you use if you need more than a Gmail CRM?

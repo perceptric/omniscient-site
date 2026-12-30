@@ -976,7 +976,7 @@
     },
     {
       "id": "zoho-prices",
-      "claim": "Zoho CRM: Free: $0/month, up to 3 users; Standard, Professional, Enterprise, Ultimate: US prices don't load for our reader, so link \"See Zoho's pricing\"",
+      "claim": "Zoho CRM: Free: $0/month, up to 3 users; paid prices are in zoho-paid-plans",
       "status": "supported",
       "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
     },
@@ -1393,6 +1393,18 @@
       "claim": "monday CRM: Lead Sourcing Agent finds and scores new leads, agents can be checked in simulation mode; Salesforce: account insights inside Slack and Teams; Attio: Scoring Agent assigns fit to leads; Zoho: ready agents in the Agent Store and custom ones in Agent Studio; Close: Voice Agent qualifies a lead and books a demo",
       "status": "supported",
       "evidence": "https://mondaycrm.ai/, https://www.salesforce.com/sales/, https://attio.com/platform/automations, https://www.zoho.com/zia/agents/ and https://www.close.com/ (read December 30, 2026)"
+    },
+    {
+      "id": "zoho-paid-plans",
+      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
+    },
+    {
+      "id": "zoho-paid-math",
+      "claim": "Zoho CRM team totals on yearly billing",
+      "status": "math",
+      "evidence": "8 x $23 = $184"
     }
   ]
 }

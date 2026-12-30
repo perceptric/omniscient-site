@@ -892,7 +892,7 @@
     },
     {
       "id": "zoho-prices",
-      "claim": "Zoho CRM: Free: $0/month, up to 3 users; Standard, Professional, Enterprise, Ultimate: US prices don't load for our reader, so link \"See Zoho's pricing\"",
+      "claim": "Zoho CRM: Free: $0/month, up to 3 users; paid prices are in zoho-paid-plans",
       "status": "supported",
       "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
     },
@@ -1183,6 +1183,18 @@
       "claim": "monday CRM sells seats in packs of 3, 5, 10 and up, so seven people buy ten seats: Standard $170 a month, Pro $280, billed yearly",
       "status": "math",
       "evidence": "docs/blog-tool-facts.md (https://mondaycrm.ai/pricing); 10 x $17 = $170; 10 x $28 = $280"
+    },
+    {
+      "id": "zoho-paid-plans",
+      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
+    },
+    {
+      "id": "zoho-paid-math",
+      "claim": "Zoho CRM team totals on yearly billing",
+      "status": "math",
+      "evidence": "7 x $23 = $161"
     }
   ]
 }

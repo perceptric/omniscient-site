@@ -181,6 +181,18 @@
       "claim": "Pipedrive's Outfunnel marketing sync adds Facebook Lead Ads submissions (Facebook and Instagram campaigns) as contacts, leads or deals; on all plans from Lite; no separate account",
       "status": "supported",
       "evidence": "https://support.pipedrive.com/en/article/outfunnel-sync-pipedrive-facebook-leads (read December 30, 2026)"
+    },
+    {
+      "id": "zoho-paid-plans",
+      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
+    },
+    {
+      "id": "zoho-paid-math",
+      "claim": "Zoho CRM team totals on yearly billing",
+      "status": "math",
+      "evidence": "3 x $14 = $42"
     }
   ]
 }

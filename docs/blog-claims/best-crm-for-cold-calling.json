@@ -211,6 +211,12 @@
       "claim": "Zoho CRM Standard is $14 a user a month billed yearly; 3 x $14 = $42",
       "status": "supported",
       "evidence": "docs/blog-prices.md (read in a browser December 2026) and docs/blog-claims/best-whatsapp-crm.json"
+    },
+    {
+      "id": "zoho-paid-plans",
+      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
     }
   ]
 }

@@ -271,6 +271,18 @@
       "claim": "Zoho CRM: Standard $14, Professional $23 a user a month billed annually; ten seats $140 and $230",
       "status": "supported",
       "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser in December 2026, docs/blog-prices.md); 10 x $14, 10 x $23"
+    },
+    {
+      "id": "zoho-paid-plans",
+      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
+    },
+    {
+      "id": "hubspot-pro-math",
+      "claim": "HubSpot Professional totals at the $90 and $100 rates",
+      "status": "math",
+      "evidence": "10 x $90 = $900; 10 x $100 = $1,000"
     }
   ]
 }

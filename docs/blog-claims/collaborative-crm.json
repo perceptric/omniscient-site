@@ -79,6 +79,18 @@
    "claim": "Salesforce has a Free Suite at $0; Streak's free plan has Gmail email tools and no pipelines; Salesforce's Slack page doesn't name plans for each connection",
    "status": "supported",
    "evidence": "docs/blog-tool-facts.md (https://www.salesforce.com/sales/pricing/, https://www.streak.com/pricing) and https://www.salesforce.com/slack/, read 2026-12-30"
+  },
+  {
+   "id": "zoho-paid-plans",
+   "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+   "status": "supported",
+   "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
+  },
+  {
+   "id": "zoho-paid-math",
+   "claim": "Zoho CRM team totals on yearly billing",
+   "status": "math",
+   "evidence": "24 x $14 = $336; 24 x $23 = $552"
   }
  ]
 }

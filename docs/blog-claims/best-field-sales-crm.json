@@ -229,6 +229,12 @@
       "claim": "Nutshell AI outcomes come from a shared monthly allowance: 10 on Foundation, 20 on Growth, 40 on Pro; the page does not say whether voice logging counts",
       "status": "supported",
       "evidence": "https://www.nutshell.com/pricing (docs/blog-tool-facts.md, Nutshell)"
+    },
+    {
+      "id": "zoho-paid-plans",
+      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
     }
   ]
 }

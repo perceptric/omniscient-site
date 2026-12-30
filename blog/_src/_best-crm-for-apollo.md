@@ -268,7 +268,7 @@ Here are HubSpot's main features:
 
 **Cons**
 
-- **Sequences need Professional:** They start on Professional, at $90 to $100 a seat, so a Starter team would keep sending from Apollo.
+- **Sequences need Professional:** They cost $90 to $100 a seat, so a Starter team would keep sending from Apollo.
 - **Onboarding fee:** Professional adds $1,500 once.
 - **Small contact limit on Free:** Imported lists fill the 1,000 places quickly.
 

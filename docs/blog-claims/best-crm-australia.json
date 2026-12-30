@@ -235,6 +235,12 @@
       "claim": "Customers can be added to Xero from Capsule",
       "status": "supported",
       "evidence": "https://capsulecrm.com/integrations/xero-crm/ (read December 30, 2026)"
+    },
+    {
+      "id": "zoho-paid-plans",
+      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
     }
   ]
 }
