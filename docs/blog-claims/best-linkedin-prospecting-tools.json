@@ -10,7 +10,7 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price. 14-day trial of Pro with 300 verified contacts, no card. Contacts added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price. 14-day trial of Pro with 300 verified contacts, no card. Contacts added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Email, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. No phone dialer, no Free plan",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
     },
@@ -127,6 +127,78 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "rules-quote",
+      "claim": "LinkedIn does not permit unauthorized third party software, including crawlers, bots, browser plug-ins/extensions, or AI agents that copy data, modify the appearance of, or automate activity on its website; signs include performing actions automatically or via your interaction with the tool, and asking for login credentials; risks are a degraded experience, restricted functionality or account restriction, and tools may stop working without notice; approved software through official APIs and authorized paths is permitted; User Agreement section 8.2 prohibits bots that add contacts or send messages",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 and https://www.linkedin.com/legal/user-agreement (read December 30, 2026)"
+    },
+    {
+      "id": "rules-omniscient",
+      "claim": "Omniscient's extension saves people from LinkedIn pages, and Multichannel sends connection requests and messages from the user's own account, so LinkedIn's rules on extensions and automation apply; no source says LinkedIn has authorized Omniscient",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/chrome-extension, https://tryomniscient.com/pricing and https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "features-linkedin-free",
+      "claim": "People search in normal words; monthly search limit that resets on the 1st; Catch up tab with job changes, birthdays and hiring; up to three invitations a month with a note of 200 characters; generic comments may get less visibility",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a525054, a564226, a794280, a563153 and a524166 (read December 30, 2026)"
+    },
+    {
+      "id": "features-salesnav",
+      "claim": "50+ filters; lead lists and alerts; 50 InMails a month, up to 150 saved; Account IQ and Lead IQ; Message Assist; Relationship Explorer; TeamLink from Advanced; CRM sync on Advanced Plus",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (read December 30, 2026)"
+    },
+    {
+      "id": "features-lusha",
+      "claim": "515M+ (515 million) contacts; browser extension; confidence scores and last-updated dates; signals; lookalikes, AI Assistant and email sequences on every plan; CRM export; Free and Starter credits do not roll over",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/pricing/ and https://www.lusha.com/ (read December 30, 2026)"
+    },
+    {
+      "id": "lusha-credits",
+      "claim": "An email is 1 credit and a phone number is 5: 40 / 5 = 8 numbers on Free",
+      "status": "math",
+      "evidence": "https://www.lusha.com/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "plan-sum",
+      "claim": "20 + 20 = 40 minutes a week; 10 people x 4 weeks = 40 people a month",
+      "status": "math",
+      "evidence": "the weekly plan"
+    },
+    {
+      "id": "example-vans",
+      "claim": "Route planning for vans in Rotterdam, Joris and Femke, 9:50, 200 invitations, companies with 50 to 200 people, first hundred people",
+      "status": "example",
+      "evidence": "examples in the post"
+    },
+    {
+      "id": "features-folk",
+      "claim": "Feature list: folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Pipeline views: a board of your contacts, on every plan; Email, calendar, and WhatsApp sync: on every plan; Email sequences: automated follow-ups, from Premium; Unlimited contacts: on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; Deals and custom objects: from Premium; API, Zapier, and Make: from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-apollo",
+      "claim": "Feature list: Contact database: search for people and companies to sell to; Shared credits: use them for emails and phone numbers, on every plan; Email campaigns: on every plan, though Free only sends from Gmail; Deal pipelines: track deals next to your outreach; CRM connections: works with Salesforce and HubSpot; Outlook and other email providers: on paid plans; Call recording: on every plan, with more minutes from Professional",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-nimble",
+      "claim": "Feature list: Prospector: an extension that brings Nimble into Gmail, Outlook, social sites, and the web; Stay-in-touch reminders: weekly, monthly, or whatever you choose; Google Workspace and Microsoft 365 sync: your emails, calendars, and contacts in one place; AI Sequences: automated follow-ups that still sound personal; 25,000 contacts: plus deals, tasks, and pipelines; Group messages: up to 1,000 personalized emails per user a month, with open and click tracking; Tags and saved segments: group your contacts and find them again fast; MCP: use Nimble from Claude and ChatGPT",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "features-clarify",
+      "claim": "Feature list: LinkedIn integration: from Starter; Automatic capture: from Gmail or Outlook, your calendar, Google Meet, and Zoom; Enrichment: fills in contact details without using credits; Email campaigns: one at a time on Free; Unlimited seats: invite everyone, on every plan; Call recorder: on every plan, and recording doesn't use credits; Meeting summaries: 30 credits each; Deal and meeting intelligence: keeps your deals up to date from what was said; AI sales agent: on every plan, including Free",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     }
   ]
 }
