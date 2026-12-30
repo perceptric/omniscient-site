@@ -322,7 +322,7 @@ Here are HubSpot's main features:
 **Cons**
 
 - **Depends on content:** It takes time to write useful guides and attract readers.
-- **Sequences are expensive:** They need Professional, at $100 a seat plus $1,500 for onboarding.
+- **Sequences are expensive:** They need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 
 HubSpot is a good option if someone at your firm likes to write and you're willing to publish regularly. Eight people pay $1,920 a year on Starter. If your deals come from bankers or direct outreach, one of the tools above will be more useful.
 

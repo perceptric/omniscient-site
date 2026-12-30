@@ -53,7 +53,7 @@ HubSpot | hubspot.com | Direct | [$0](https://www.hubspot.com/products/sales) | 
 Omniscient | tryomniscient.com | Finds people itself | [$78](/pricing/) | Leads, email and CRM in one
 Pipedrive | pipedrive.com | Direct, can update old records | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Refreshing old deals
 Salesforce | salesforce.com | Direct, updates in bulk | [$50](https://www.salesforce.com/sales/pricing/) | Large databases
-Zoho CRM | zoho.com | Direct, fills in new leads | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | Website leads
+Zoho CRM | zoho.com | Direct, fills in new leads | [$0, or $28 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Website leads
 Capsule | capsulecrm.com | Direct, one click | [$0 or $36](https://capsulecrm.com/pricing/) | A simple setup
 Close | close.com | Zapier or a file | [$70 plus calls](https://www.close.com/pricing) | Selling by phone
 monday CRM | monday.com | Zapier | [$36, three seats](https://mondaycrm.ai/pricing) | monday.com users
@@ -94,7 +94,7 @@ Here are HubSpot's main features:
 
 - **Admin rights needed:** You have to be an administrator in both tools to connect them.
 - **Limit of 1,000 contacts on Free:** A team adding many leads will outgrow it.
-- **Sequences are expensive:** They start on Professional, from about $100 a seat plus $1,500 for onboarding.
+- **Sequences are expensive:** They start on Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 
 HubSpot is the best place for most two-person teams to start, because it's free and the connection is direct. If automated follow-ups are central to how you sell, Salesflare Pro does multi-step email for $49 a user.
 
@@ -233,7 +233,7 @@ Salesforce is worth choosing if you already run on it and your data needs repair
 ### 5. Zoho CRM
 
 - **Best for:** Teams that get most of their leads through a website form
-- **Pricing:** Free for three users. [Standard](https://www.zoho.com/crm/zohocrm-pricing.html) is $14 per user a month, billed yearly
+- **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
 Zoho CRM is a low-cost CRM with a wide range of features, including web forms and automation on its free plan. Its Lusha connection is particularly helpful for inbound leads.
 

@@ -93,7 +93,7 @@ Attio | attio.com | Agents that score new leads | [$40/month with the first user
 Day AI | day.ai | Customer Memory for agents | [$60/month for the first agent, billed annually](https://day.ai/pricing)
 Lightfield | lightfield.com | Agents from a plain prompt | [Custom pricing, billed annually](https://lightfield.com/pricing)
 Clarify | clarify.ai | Unlimited seats on every plan | [$40/month for the workspace, billed annually](https://www.clarify.ai/pricing)
-Zoho CRM | zoho.com | Zia Agents | [See pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+Zoho CRM | zoho.com | Zia Agents | [Free, then $14/user/month billed annually](https://www.zoho.com/crm/zohocrm-pricing.html)
 monday CRM | monday.com | Lead Sourcing Agent | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)
 Pipedrive | pipedrive.com | Nova meeting briefs | [See pricing](https://www.pipedrive.com/en/pricing)
 Freshsales | freshsales.io | Freddy AI intent scores | [$9/user/month billed annually](https://www.freshworks.com/crm/pricing/)
@@ -464,7 +464,7 @@ For a small team on a limited budget, Clarify is one of the most affordable ways
 ### 9. Zoho CRM
 
 - **Best for:** Companies that already use other Zoho apps
-- **Pricing:** Free for 3 users, then [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- **Pricing:** Free for 3 users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
 Zoho CRM is part of a wide family of business apps. Its AI, Zia, focuses on predictions. It flags unusual changes in your numbers and shows which customers might leave, which gives you time to contact them.
 
@@ -496,7 +496,7 @@ Here are Zoho CRM's main features:
 - **Predictions vary by plan:** Some Zia features are only on Enterprise, so ask which ones you'd get.
 - **Many plans to compare:** With several editions and bundles, choosing one takes some reading.
 
-Zoho CRM is a sensible choice if you already use Zoho for other work. Budget for Professional if AI is your reason for buying, and check the current price for your country on Zoho's site. If you don't use other Zoho apps, compare it with Freshsales first.
+Zoho CRM is a sensible choice if you already use Zoho for other work. Budget for Professional if AI is your reason for buying. Eight people would pay $184 a month, billed yearly. If you don't use other Zoho apps, compare it with Freshsales first.
 
 ### 10. monday CRM
 
@@ -713,6 +713,7 @@ kind: rows
 # What eight reps pay a month
 > Lowest to highest, before any extra credits
 {clarify.ai} Clarify Starter | [= $40] | Unlimited seats. The AI pauses when credits run out
+{zoho.com} Zoho CRM Professional | [= $184] | AI agents, call transcripts and writing help
 {freshsales.io} Freshsales Pro | [= $312] | Contact scoring and deal insights
 {tryomniscient.com} Omniscient Email | [= $312] | Lead agent, AI emails and a pipeline board
 {folk.app} folk Premium | [= $384] | Deals and sequences

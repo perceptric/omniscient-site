@@ -97,7 +97,7 @@ Here are HubSpot's main features:
 
 - **Needs Grain Business:** The connection isn't part of Grain's smaller plans.
 - **Two users on the free plan:** A third person who edits records means paying for Starter.
-- **Costly step up:** Forecasting and automatic follow-ups need Professional, at about $100 a seat plus $1,500 for onboarding.
+- **Costly step up:** Forecasting and automatic follow-ups need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 
 HubSpot is the best starting point for most Grain users. Six people on Starter pay $120 a month, or less if some only need to view. If you'd need automatic follow-ups or a forecast from the first day, compare the Professional price with the other options here first.
 

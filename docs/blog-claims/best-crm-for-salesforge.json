@@ -181,6 +181,12 @@
       "claim": "Everyone on a Streak team has to be on the same plan; Salesflare Enterprise has a minimum of 5 users and a relationship view of who knows whom; folk's Chrome extension saves people from LinkedIn, Gmail and any website",
       "status": "supported",
       "evidence": "docs/blog-tool-facts.md and docs/blog-features.md (each vendor's own pages, December 26, 2026)"
+    },
+    {
+      "id": "hubspot-pro-range",
+      "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
     }
   ]
 }

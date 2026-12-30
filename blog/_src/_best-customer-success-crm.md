@@ -123,7 +123,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ### 2. HubSpot
 
 - **Best for:** Teams that do support and customer success together
-- **Pricing:** Starter is $20 per seat a month, Professional is $100, and Enterprise is $150
+- **Pricing:** Starter is $20 per seat a month, Professional is $90 to $100 depending on how you pay, and Enterprise is $150. Professional also has a one-time $1,500 onboarding fee
 
 HubSpot's service tools include a workspace made for customer success managers. You can see your accounts, build your own health scores and decide who to contact next.
 
@@ -154,7 +154,7 @@ Here are HubSpot's main features for customer success:
 - **More than some teams need:** If you only track renewals, most of the features will go unused.
 - **Advanced routing is on Enterprise:** Skill-based routing and journey analytics cost $150 a seat.
 
-HubSpot is the best starting point if support and customer success are one team at your company. Three people on Professional pay $300 a month. If you don't handle tickets, a simpler CRM will cost less.
+HubSpot is the best starting point if support and customer success are one team at your company. Three people on Professional pay $270 to $300 a month, plus the onboarding fee. If you don't handle tickets, a simpler CRM will cost less.
 
 ### 3. Attio
 
@@ -225,7 +225,7 @@ Here are Salesforce's main features:
 - **Needs an administrator:** Changes to pages, fields and reminders take some expertise.
 - **Health scores aren't ready-made:** Your admin would have to build one.
 
-If your company already runs on Salesforce, stay with it and ask for a page designed for customer success. A team of three starting from zero would pay $300 a month on Pro Suite, and HubSpot offers more for customer success at the same price.
+If your company already runs on Salesforce, stay with it and ask for a page designed for customer success. A team of three starting from zero would pay $300 a month on Pro Suite, and HubSpot Professional offers more for customer success at $270 to $300 plus onboarding.
 
 ### 5. monday CRM
 

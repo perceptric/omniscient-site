@@ -205,6 +205,12 @@
       "claim": "Feature list: Automatic sync: emails, events, and contacts, on Starter; Sales, service, marketing, and commerce: all in one app on Starter; Mobile app: from Starter; Gmail and Outlook integration: on every plan; Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; API access: a paid extra on Pro Suite; Deal scoring and call insights: from Core, at $195 a user",
       "status": "supported",
       "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "zoho-paid-plans",
+      "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
     }
   ]
 }

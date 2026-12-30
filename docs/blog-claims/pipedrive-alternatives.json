@@ -301,6 +301,12 @@
       "claim": "Freshsales Pro costs $30 more a person than Growth; Salesflare Pro $20 more than Growth; Streak Pro+ $20 more than Pro; monday Basic for two people is $36; 250 mass emails is about 50 each for five reps",
       "status": "math",
       "evidence": "39-9, 49-29, 69-49, 3x12, 250/5"
+    },
+    {
+      "id": "nutshell-ai",
+      "claim": "Nutshell call and AI summaries share a monthly allowance: 10 AI tasks on Foundation and 40 on Pro",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (docs/blog-tool-facts.md)"
     }
   ]
 }

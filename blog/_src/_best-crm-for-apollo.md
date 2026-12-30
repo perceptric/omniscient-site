@@ -242,7 +242,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ### 5. HubSpot
 
 - **Best for:** Companies where marketing uses the same contacts
-- **Pricing:** Free for two users, then [from $20 a seat a month](https://www.hubspot.com/products/sales). Professional starts at $100 with a one-time $1,500 onboarding fee
+- **Pricing:** Free for two users, then [from $20 a seat a month](https://www.hubspot.com/products/sales). Professional is $90 to $100, depending on how you pay, with a one-time $1,500 onboarding fee
 
 HubSpot keeps sales and marketing on one database, and it's one of the two CRMs that Apollo names on its integrations page. Apollo includes CRM integrations with its paid plans, so you'd need at least Basic to connect them.
 
@@ -268,11 +268,11 @@ Here are HubSpot's main features:
 
 **Cons**
 
-- **Sequences need Professional:** They start at $100 a seat, so a Starter team would keep sending from Apollo.
+- **Sequences need Professional:** They start on Professional, at $90 to $100 a seat, so a Starter team would keep sending from Apollo.
 - **Onboarding fee:** Professional adds $1,500 once.
 - **Small contact limit on Free:** Imported lists fill the 1,000 places quickly.
 
-HubSpot is a dependable choice when marketing is part of the plan. Four seats on Professional cost from $400 a month plus the onboarding fee, which is a lot for a team that only does outbound.
+HubSpot is a dependable choice when marketing is part of the plan. Four seats on Professional cost $360 to $400 a month plus the onboarding fee, which is a lot for a team that only does outbound.
 
 ### 6. folk
 

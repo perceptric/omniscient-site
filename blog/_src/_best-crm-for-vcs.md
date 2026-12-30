@@ -362,7 +362,7 @@ Here are HubSpot's main features:
 
 **Cons**
 
-- **Automatic follow-ups are expensive:** They need Professional, at $100 a seat plus $1,500 for onboarding.
+- **Automatic follow-ups are expensive:** They need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 - **No warm introduction feature listed:** You'd need to ask your team who knows a founder.
 
 Choose HubSpot if applications, events or a newsletter bring you founders. Five people pay $1,200 a year on Starter. A small fund that works through referrals won't use most of it, and Attio would suit it better.

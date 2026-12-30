@@ -53,7 +53,7 @@ Pipedrive | pipedrive.com | Zapier, both ways | [See Pipedrive](https://www.pipe
 HubSpot | hubspot.com | Listed by monday.com, plus Zapier | [$60](https://www.hubspot.com/products/sales) | Leads from marketing
 Close | close.com | Partner app or Zapier | [$105 plus calls](https://www.close.com/pricing) | Selling by phone
 Salesforce | salesforce.com | Listed by monday.com, plus Zapier | [$75](https://www.salesforce.com/sales/pricing/) | Big sales departments
-Zoho CRM | zoho.com | Zapier, both ways | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | Small budgets
+Zoho CRM | zoho.com | Zapier, both ways | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Small budgets
 Attio | attio.com | Zapier, into Attio | [$0](https://attio.com/pricing) | Flexible setups
 Streak | streak.com | Zapier, into Streak | [$207](https://www.streak.com/pricing) | Gmail teams
 ```
@@ -213,7 +213,7 @@ Here are HubSpot's main features:
 **Cons**
 
 - **Third seller needs a paid plan:** The free version stops at two users.
-- **Large step to Professional:** Sequences and forecasting cost from $100 a seat, plus $1,500 for onboarding.
+- **Large step to Professional:** Sequences and forecasting cost $90 to $100 a seat, plus $1,500 for onboarding.
 - **Two large platforms:** Someone has to manage settings, users and fields in both HubSpot and monday.com.
 
 HubSpot is a good choice if marketing brings in most of your leads. Three people pay $60 a month on Starter. If your clients come through referrals or direct outreach, you'd use little of what makes it different.
@@ -290,7 +290,7 @@ Salesforce makes sense for a company that's adding sales managers and regions. T
 ### 7. Zoho CRM
 
 - **Best for:** Teams of up to three with no budget for a CRM
-- **Pricing:** Free for up to three users. [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html) for the paid plans
+- **Pricing:** Free for up to three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
 Zoho CRM's free plan covers leads, contacts and deals for three people, with up to 5,000 records. It also includes workflow automation, so you can automate simple steps without paying.
 
@@ -317,7 +317,7 @@ Here are Zoho CRM's main features:
 - **AI starts on Professional:** Agents and call transcripts aren't on Free or Standard.
 - **Few custom fields on Standard:** You get 10 per module, Zoho's word for a type of record.
 
-Zoho CRM is the best place to start if you want a proper CRM without paying for one, and you can spare an afternoon for setup. If a simpler layout matters more to you, compare it with Attio, which is also free for three people.
+Zoho CRM is the best place to start if you want a proper CRM without paying for one, and you can spare an afternoon for setup. If your sellers need their inboxes connected, Standard is $42 a month for three. If a simpler layout matters more to you, compare it with Attio, which is also free for three people.
 
 ### 8. Attio
 

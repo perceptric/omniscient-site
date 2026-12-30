@@ -177,12 +177,6 @@
       "evidence": "https://www.mixmax.com/pricing (docs/blog-claims/best-cold-email-software.json)"
     },
     {
-      "id": "outreach-more",
-      "claim": "Outreach: agents for research, personalization and meeting prep, live coaching cards, dialer, forecasting on Pro, seats plus AI credits by quote",
-      "status": "supported",
-      "evidence": "https://www.outreach.io/ (docs/blog-claims/best-ai-sales-agents.json)"
-    },
-    {
       "id": "features",
       "claim": "Apollo, Close and HubSpot feature lists. Close Call Assistant is $50 a month plus $0.02 a minute; Apollo yearly plans are paid upfront for 12 months; HubSpot Professional $90 to $100",
       "status": "supported",
@@ -195,8 +189,14 @@
       "evidence": "https://tryomniscient.com/pricing/"
     },
     {
+      "id": "outreach-more",
+      "claim": "Outreach: dialer and Research Agent on Essentials, Core, Plus and Pro; Personalization Agent on all but Essentials; Meeting Prep Agent and live content cards on all but Core; forecasting on Pro; AI credits per plan; price by quote",
+      "status": "supported",
+      "evidence": "https://www.outreach.ai/pricing (read December 30, 2026; outreach.io redirects there)"
+    },
+    {
       "id": "math-more",
-      "claim": "$96 - $61 = $35; $69 - $61 = $8; Mixmax 3 x $29 = $87 and 3 x $89 = $267; $327 / $69 is more than four times",
+      "claim": "$96 - $61 = $35; $69 - $61 = $8; Mixmax 3 x $29 = $87 and 3 x $89 = $267; $327 / $69 is more than four times; HubSpot 3 x $90 = $270 to 3 x $100 = $300",
       "status": "math",
       "evidence": "Sums of the prices above"
     }

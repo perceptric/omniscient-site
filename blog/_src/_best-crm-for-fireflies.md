@@ -45,7 +45,7 @@ Attio | attio.com | Person and company | [$0 for 3 seats](https://attio.com/pric
 Salesforce | salesforce.com | Lead, contact, or opportunity | [$25/user/month](https://www.salesforce.com/sales/pricing/) | $125
 Close | close.com | Contact | [$9/month for one](https://www.close.com/pricing) | $175 plus calls
 folk | folk.app | Person and company | [$24/user/month](https://www.folk.app/pricing) | $240
-Zoho CRM | zoho.com | Lead, contact, or deal | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html) | $70
+Zoho CRM | zoho.com | Lead, contact, or deal | [$0 for 3 users, then $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html) | $70
 Affinity | affinity.co | Person and organization | [$2,000/user/year](https://www.affinity.co/pricing) | About $833
 ```
 
@@ -135,7 +135,7 @@ Here are HubSpot's main features:
 **Cons**
 
 - **Deal fields don't update from the note:** It arrives as text, so you'll change the amount or close date yourself.
-- **Follow-ups cost more:** Automated sequences need Professional, at $100 a seat plus $1,500 for onboarding.
+- **Follow-ups cost more:** Automated sequences need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 - **More than some teams need:** If you only want a place for meeting notes, there's a lot of extra product to set up.
 
 HubSpot is the best starting point for most Fireflies users, especially a team of one or two. Five people pay $100 a month on Starter, and new customers are sometimes offered a lower price. If you want the lowest price for a bigger team, compare it with Zoho CRM.
@@ -321,7 +321,7 @@ folk is a good match when your work depends more on people than on sales stages.
 ### 8. Zoho CRM
 
 - **Best for:** Teams that want a full CRM at a low price
-- **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
+- **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
 Zoho CRM offers a wide set of sales tools at one of the lowest prices in this guide. Forecasting and built-in calling, for example, start on Standard.
 

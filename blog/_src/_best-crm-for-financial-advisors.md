@@ -64,7 +64,7 @@ Tool | Domain | Households | Good at | Price for 5 people
 Salesforce | salesforce.com | With setup | Large, regulated firms | [$125/month on Starter](https://www.salesforce.com/sales/pricing/)
 Omniscient | tryomniscient.com | You add a field | Client memory and briefs | [$695/month on Pro](/pricing/)
 HubSpot | hubspot.com | You add a field | Talks, letters, sign-ups | [$100/month](https://www.hubspot.com/products/sales)
-Zoho CRM | zoho.com | You add a field | Clear steps on a budget | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html)
+Zoho CRM | zoho.com | You add a field | Clear steps on a budget | [$70/month on Standard](https://www.zoho.com/crm/zohocrm-pricing.html)
 Dynamics 365 Sales | microsoft.com | With a partner | Microsoft firms | [$325/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
 Less Annoying CRM | lessannoyingcrm.com | As a company | Simplicity | [$75/month](https://www.lessannoyingcrm.com/pricing)
 Capsule | capsulecrm.com | As an organization | Referral practices | [$90/month](https://capsulecrm.com/pricing/)
@@ -212,7 +212,7 @@ HubSpot is a good fit if you attract clients by sharing what you know. Five peop
 ### 4. Zoho CRM
 
 - **Best for:** Small firms that want a consistent process
-- **Pricing:** Free for three users. [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html) for the paid plans
+- **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
 Taking on a new client involves many steps: the first meeting, the ID check, the risk questionnaire, the agreement and the transfer. Missing one can cause delays or a compliance problem.
 
@@ -245,7 +245,7 @@ Here are Zoho CRM's main features:
 - **Key tools need Professional:** Blueprint and the AI features both start there.
 - **Many settings to learn:** Plan some time for setup and staff training.
 
-Zoho CRM is a practical option if following the same steps every time is your priority. Check the price of Professional in your currency, because that's the plan you'd want for Blueprint. If you mainly need contacts and reminders, Less Annoying CRM is quicker to learn.
+Zoho CRM is a practical option if following the same steps every time is your priority. You'd want Professional for Blueprint, and it costs five people $115 a month. Standard is $70. If you mainly need contacts and reminders, Less Annoying CRM is quicker to learn.
 
 ### 5. Dynamics 365 Sales
 
@@ -320,7 +320,7 @@ Here are Less Annoying CRM's main features:
 - **No automatic call notes listed:** Its site doesn't mention them, so plan to write up each conversation yourself.
 - **Basic household support:** You'd group a family under a company record.
 
-It's a very good first CRM for a planner moving on from a paper diary. Five people pay $75 a month plus tax, the lowest paid price shown in the table. If you need automation or detailed access rules, consider Zoho CRM.
+It's a very good first CRM for a planner moving on from a paper diary. Five people pay $75 a month plus tax, which is only $5 more than the lowest paid price in the table, Zoho CRM Standard. If you need automation or detailed access rules, consider Zoho CRM.
 
 ### 7. Capsule
 

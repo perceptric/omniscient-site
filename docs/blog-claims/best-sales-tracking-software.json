@@ -4,7 +4,7 @@
   "claims": [
     {
       "id": "lacrm-plans",
-      "claim": "One plan: $15 a user a month plus tax. 30-day trial, no card. Free phone and email support. HIPAA-compliant with a BAA",
+      "claim": "One plan: $15 a user a month plus tax. 30-day trial, no card. Free phone and email support. Unlimited pipelines and custom fields. The page lists no sales forecast or quotas. HIPAA-compliant with a BAA",
       "status": "supported",
       "evidence": "https://www.lessannoyingcrm.com/pricing"
     },
@@ -76,7 +76,7 @@
     },
     {
       "id": "six",
-      "claim": "6 x $15 = $90; 6 x $20 = $120; 6 x $100 = $600; 10 x $12 = $120; 6 x $25 = $150",
+      "claim": "6 x $15 = $90; 6 x $20 = $120; 6 x $100 = $600; 10 x $12 = $120; 6 x $25 = $150; 6 x $14 = $84",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
@@ -121,6 +121,12 @@
       "claim": "Pipedrive: forecast view and email sync from Growth, rotting deals, unlimited contacts. Zoho: workflow automation on every plan, cadences, calling and forecasts from Standard, Blueprint from Professional, 10 custom fields a module on Standard. Nutshell: 100 open leads on Foundation, phone support on Enterprise, free onboarding. Less Annoying CRM: one price, daily email, free phone support. monday: 1,000, 10,000 and 100,000 contacts and deals, free viewers. HubSpot: free view-only seats on paid plans",
       "status": "supported",
       "evidence": "docs/blog-features.md and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "zoho-prices",
+      "claim": "Standard $14 a user a month billed yearly or $20 monthly; Professional $23 or $35; Enterprise $40 or $50",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md and docs/blog-checks.md)"
     }
   ]
 }

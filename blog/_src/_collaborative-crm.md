@@ -82,7 +82,7 @@ Omniscient | tryomniscient.com | Emails and meetings saved on one timeline autom
 HubSpot | hubspot.com | Mentions on any record, every plan | [Free plan](https://www.hubspot.com/pricing/sales) | Marketing, sales and service together
 Salesforce | salesforce.com | Slack working with the CRM | [$25/user/month](https://www.salesforce.com/sales/pricing/) | Large companies on Slack
 Streak | streak.com | Shared pipelines inside Gmail | [$49/user/month billed annually](https://www.streak.com/pricing) | Teams that work in Gmail
-Zoho CRM | zoho.com | Portals for outside people | [Free plan](https://www.zoho.com/crm/zohocrm-pricing.html) | Companies whose customers or vendors need a login
+Zoho CRM | zoho.com | Portals for outside people | [Free, then $14/user/month billed annually](https://www.zoho.com/crm/zohocrm-pricing.html) | Companies whose customers or vendors need a login
 ```
 
 ### 1. Omniscient
@@ -179,7 +179,7 @@ Streak adds pipelines to Gmail and logs the whole team's emails to each deal. Be
 ### 5. Zoho CRM
 
 - **Best for:** Businesses whose customers, partners or vendors need to see their own information
-- **Pricing:** Free for up to 3 users. [See Zoho's current prices](https://www.zoho.com/crm/zohocrm-pricing.html) for the paid plans
+- **Pricing:** Free for up to 3 users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
 Zoho CRM extends sharing beyond your company. With its portals, customers, partners or vendors log in and see the records you allow. A freight customer could look up her own shipments, which means fewer calls for your service team and quicker answers for her.
 
@@ -195,7 +195,7 @@ Zoho CRM extends sharing beyond your company. With its portals, customers, partn
 - **Guided processes start later:** Blueprint, which takes every record through the same steps, begins on Professional.
 - **Portal access to confirm:** Zoho's portal page doesn't say which plans include it, so ask before you buy.
 
-**Verdict:** It's worth a close look if many of your calls are status questions that customers could answer themselves. If you only need to share inside your company, compare it with the other four first, since the portals are its main advantage here.
+**Verdict:** It's worth a close look if many of your calls are status questions that customers could answer themselves. For 24 people, Standard comes to $336 a month and Professional to $552. If you only need to share inside your company, compare it with the other four first, since the portals are its main advantage here.
 
 ## Common problems and how to avoid them
 

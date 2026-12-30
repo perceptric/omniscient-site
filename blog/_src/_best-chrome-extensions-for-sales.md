@@ -19,7 +19,7 @@ This guide compares 8 options by what they do, what they cost and where they wor
 
 ## Where can an extension save you time?
 
-Here's a typical sales day, with the points where an extension can help:
+Here's an example of a sales day, with the points where an extension can help:
 
 ```graphic
 kind: table
@@ -167,7 +167,7 @@ Here are Apollo's main features:
 
 - **Contact lookup:** emails and phone numbers on company websites
 - **Sequences:** add someone to a campaign from the page
-- **Calling:** dial from the extension
+- **Calling:** dial from the extension, with recording minutes that depend on your plan
 - **CRM connections:** works with Salesforce and HubSpot
 - **Deal pipelines:** track opportunities next to your outreach
 - **AI notes on calls:** from Professional
@@ -386,7 +386,7 @@ Omniscient | tryomniscient.com | Customer history | $39 | Teams selling to compa
 
 ## How many sales extensions do you need?
 
-Four is enough for most people, with no more than one of each type. Two email trackers in Gmail will each add a tracking image to your message, which can make it look like spam.
+Four is plenty for many people, with no more than one of each type. Two email trackers in Gmail will each add a tracking image to your message, which can make it look like spam.
 
 ```graphic
 kind: cards
@@ -431,7 +431,7 @@ Q: Do sales extensions work in other browsers?
 A: Many Chrome extensions also work in Edge, Brave and Arc, because those browsers are built on the same base. Safari and Firefox usually need their own version.
 
 Q: Are Chrome extensions safe?
-A: Most are, if they come from a company you can identify. Limit each one to the sites it needs, and remove those you've stopped using.
+A: They can be, if they come from a company you can identify. Limit each one to the sites it needs, and remove those you've stopped using.
 
 Q: Do extensions slow down Chrome?
 A: They can, especially those that run on every page. Setting them to work only when clicked helps.

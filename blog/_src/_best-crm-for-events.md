@@ -55,7 +55,7 @@ Capsule | capsulecrm.com | Pipeline and projects | Invoices through Xero or Quic
 Copper | copper.com | Work from Gmail | Projects after a win | [$23/seat/month](https://www.copper.com/pricing)
 Pipedrive | pipedrive.com | Inquiry to deposit | Shows who's been waiting | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Nutshell | nutshell.com | Forms and web chat | Email, as an extra | [$13/user/month](https://www.nutshell.com/pricing)
-Zoho CRM | zoho.com | Its own event app | Its own survey app | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html)
+Zoho CRM | zoho.com | Its own event app | Its own survey app | [$0 for 3 users, then $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html)
 ```
 
 ### 1. Omniscient

@@ -261,6 +261,8 @@ This chart shows what a team of 5 pays a month. Depending on the edition, Salesf
 
 ![What a team of 5 pays a month on yearly billing: Salesforce Starter Suite $125, Pro Suite $500 and Core $975; HubSpot Sales Hub Professional $450 plus a $1,500 onboarding fee; Attio Pro $416; Omniscient Email $195, Multichannel $395 and Pro $695](compare.svg "A team of 5 users, billed yearly")
 
+The HubSpot bar uses its $90 rate. At $100 a seat, five people would pay $500 a month.
+
 - **HubSpot** suits companies that want sales and marketing on one database. [Sales Hub Professional is $90 to $100 per seat a month](https://www.hubspot.com/pricing/sales), depending on how you pay, plus a one-time $1,500 onboarding fee. Starter begins at $20
 - **Attio** suits teams that want to design their own setup without an admin. [Pro is $100 a month](https://attio.com/pricing) with the first seat, then $79 per seat, billed yearly
 - **Omniscient** suits B2B teams that want help finding customers. It's [$39 on Email, $79 on Multichannel, and $139 on Pro](/pricing/) per seat a month, billed yearly. Enterprise has a custom price

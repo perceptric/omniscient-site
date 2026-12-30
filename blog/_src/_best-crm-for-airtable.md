@@ -237,7 +237,7 @@ Here are HubSpot's main features:
 
 **Cons**
 
-- **Sequences need Professional:** That's around $100 a seat, plus a $1,500 onboarding fee.
+- **Sequences need Professional:** That's $90 to $100 a seat, plus a $1,500 onboarding fee.
 - **Custom record types are on Enterprise:** Tables such as samples or stock would have to stay in Airtable.
 - **Zapier is a separate service:** The link depends on it, and heavy use has its own cost.
 

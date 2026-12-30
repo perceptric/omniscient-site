@@ -49,7 +49,7 @@ Tool | Domain | Best for | Starting price | Team of four pays
 Omniscient | tryomniscient.com | Finding new business customers | [$39/seat/month](/pricing/) | $156
 HubSpot | hubspot.com | Getting leads from your website | [$0 for two users](https://www.hubspot.com/products/sales) | $80
 Less Annoying CRM | lessannoyingcrm.com | Keeping things simple | [$15/user/month](https://www.lessannoyingcrm.com/pricing) | $60
-Bigin by Zoho CRM | zoho.com | Solo business owners | [$0 for one user](https://www.zoho.com/crm/zohocrm-pricing.html) | $28 on Express
+Bigin by Zoho CRM | zoho.com | Solo business owners | [$0 for one user](https://www.bigin.com/pricing.html) | $28 on Express
 Pipedrive | pipedrive.com | Seeing deals on a board | [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing) | Check Growth
 Capsule | capsulecrm.com | Sales and projects together | [$0 for two users](https://capsulecrm.com/pricing/) | $144
 Nutshell | nutshell.com | Help with setup | [$13/user/month](https://www.nutshell.com/pricing) | $100

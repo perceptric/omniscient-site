@@ -59,7 +59,7 @@ Pipedrive | pipedrive.com | Those plus recordings | [See Pipedrive](https://www.
 Attio | attio.com | Calls, texts, voicemails, summaries | [$0](https://attio.com/pricing) | Startups
 HighLevel | gohighlevel.com | Those plus recordings | [$97 in total](https://www.gohighlevel.com/pricing) | Agencies
 monday CRM | monday.com | Calls, texts, summaries, recording links | [$36](https://mondaycrm.ai/pricing) | Jobs that start with a call
-Zoho CRM | zoho.com | Calls, texts, voicemails, summaries, recordings | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | Very small budgets
+Zoho CRM | zoho.com | Calls, texts, voicemails, summaries, recordings | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Very small budgets
 Salesforce | salesforce.com | Calls, texts, voicemails, summaries | [$75](https://www.salesforce.com/sales/pricing/) | Larger companies
 Nutshell | nutshell.com | Finished calls | [$39](https://www.nutshell.com/pricing) | Help with the setup
 Omniscient | tryomniscient.com | Nothing directly | [$417](/pricing/) | Selling by video and email
@@ -100,7 +100,7 @@ Here are HubSpot's main features:
 
 - **Third person needs a paid plan:** The free plan covers two users.
 - **Recordings aren't mentioned:** Quo's page for this connection lists summaries, so ask if you need the audio in HubSpot.
-- **Automated follow-ups cost more:** They need Professional, from about $100 a seat plus $1,500 for onboarding.
+- **Automated follow-ups cost more:** They need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 
 HubSpot is the best starting point for most Quo users. Three people on Starter pay $60 a month, plus Quo. If call recordings on the customer's record matter most to you, choose Pipedrive or Zoho CRM.
 
@@ -255,7 +255,7 @@ monday CRM is the best fit for the pool cleaning company in this example. Three 
 ### 6. Zoho CRM
 
 - **Best for:** Teams of three that want full call records without paying for a CRM
-- **Pricing:** Free for up to three users and 5,000 records
+- **Pricing:** Free for up to three users and 5,000 records. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
 Zoho CRM is a full-featured CRM with a useful free plan. Quo makes its own connection for it, which saves calls, texts, voicemails, recordings and summaries on the right record. That's the most complete set of activity on this list, along with Pipedrive and HighLevel.
 
@@ -283,7 +283,7 @@ Here are Zoho CRM's main features:
 - **A lot of settings:** You'll need to choose what to use and what to hide.
 - **Follow-up tools are paid:** Email cadences start on Standard.
 
-Zoho CRM is excellent value if you have time to configure it. Three people may pay nothing beyond Quo. If you'd prefer a shorter setup, Attio is also free for three.
+Zoho CRM is excellent value if you have time to configure it. Three people may pay nothing beyond Quo, or $42 a month if they need Standard. If you'd prefer a shorter setup, Attio is also free for three.
 
 ### 7. Salesforce
 

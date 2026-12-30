@@ -65,10 +65,12 @@ Omniscient | tryomniscient.com | No app | [$195](/pricing/) | Finding people to 
 
 ![Monthly price for five people: Freshsales $45, Nutshell $65, Capsule $90, HubSpot $100, Salesflare $145, Omniscient $195](/assets/blog/best-crm-for-android/five-people.svg)
 
+Zoho CRM and Bigin aren't in the chart. Five people pay $70 a month on Zoho CRM Standard, or $35 on Bigin Express.
+
 ### 1. Zoho CRM
 
 - **Best for:** Teams that visit customers all day
-- **Pricing:** Free for three users, then Standard is $14 per user a month billed yearly
+- **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
 Zoho CRM is a full sales CRM, and its Android app covers a wide range of field work. You can open a customer's record without a signal, see what was agreed and save your notes. Everything syncs once you're connected again.
 

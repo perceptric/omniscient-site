@@ -113,7 +113,7 @@ Here are Dialpad's main features:
 - Connect Pro: $25/month
 - Sell: from $39/month
 
-Dialpad is the best value here if text is all you need. A team of 5 pays $75 a month on Connect Standard, or $195 on Sell with recordings. If your team shares one inbox of customer texts, Quo is easier to live with.
+Dialpad is the best value here if text is all you need. A team of 5 pays $75 a month on Connect Standard, or $195 on Sell with recordings. If your team shares one inbox of customer texts, Quo is the better match.
 
 ### 3. Aircall
 
@@ -267,7 +267,7 @@ Here are Otter's main features:
 - Pro: $16.99/month billed monthly, with 1,200 minutes
 - Business: $30/month billed monthly
 
-Otter is the one to pick for researchers, journalists and anyone who meets customers in person. Five people on Business pay $150 a month, or less with yearly billing. For mostly online meetings, Fireflies gives you more languages and longer free recordings.
+Otter is the one to pick for researchers, journalists and anyone who meets customers in person. Five people on Business pay $150 a month, or less with yearly billing. For mostly online meetings, Fireflies gives you more languages.
 
 ### 7. Granola
 
@@ -352,7 +352,7 @@ Tool | Domain | Phone or video? | Starts at | Best for
 Quo | quo.com | Phone | $23 with transcripts | Small businesses
 Dialpad | dialpad.com | Phone | $15 | Reading along live
 Aircall | aircall.io | Phone | $30, three people | Shared numbers
-Close | close.com | Phone | $35 plus $50 a month | Calling from a CRM
+Close | close.com | Phone | $9 for one person, plus $50 a month | Calling from a CRM
 Fireflies | fireflies.ai | Video and files | $0 | Many languages
 Otter | otter.ai | Video and in person | $0 | Interviews
 Granola | granola.ai | Your device's sound | $0 | Meetings without a bot
@@ -389,7 +389,7 @@ The customer can correct you on the spot, and the transcript now holds one clear
 
 In some places, one person's consent is enough. Others require everyone on the call to agree, and the rules can depend on where the other person is. Check the law for both locations before you start.
 
-A simple question works well: "Is it okay to record this, so the details are right?" Most people agree. If someone would rather you didn't, take notes by hand for that call.
+A simple question works well: "Is it okay to record this, so the details are right?" Many people are happy to agree. If someone would rather you didn't, take notes by hand for that call.
 
 ## What to do with the transcript afterwards
 

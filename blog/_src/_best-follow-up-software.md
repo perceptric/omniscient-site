@@ -201,7 +201,7 @@ Salesflare is a good choice if quotes slip by because you're busy. One person pa
 ### 6. HubSpot
 
 - **Best for:** Free follow-up tasks, with room for a larger team later
-- **Pricing:** [Free for two users](https://www.hubspot.com/products/sales), then Starter from $20 per seat a month, Professional from $100 and Enterprise from $150
+- **Pricing:** [Free for two users](https://www.hubspot.com/products/sales), then Starter from $20 per seat a month, Professional $90 to $100 and Enterprise from $150
 
 HubSpot's free CRM gives you contacts, deals and tasks. You can add a follow-up task to each quote and see when someone opens your email.
 

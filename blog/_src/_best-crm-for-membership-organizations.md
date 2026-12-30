@@ -63,7 +63,7 @@ WildApricot | wildapricot.com | Yes, both | [$154/month](https://www.wildapricot
 Glue Up | glueup.com | Yes, both | [From $250/month](https://www.glueup.com/pricing) | Chambers with staff
 HubSpot | hubspot.com | You build it | [$60/month](https://www.hubspot.com/products/sales) | Recruiting online
 Less Annoying CRM | lessannoyingcrm.com | Not listed | [$45/month](https://www.lessannoyingcrm.com/pricing) | Small offices
-Zoho CRM | zoho.com | You build it | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | Tight budgets
+Zoho CRM | zoho.com | You build it | [$0, or $42/month on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Tight budgets
 Omniscient | tryomniscient.com | No | [$39/month for one person](/pricing/) | Finding sponsors
 Salesforce | salesforce.com | With extra setup | [$75/month](https://www.salesforce.com/sales/pricing/) | National associations
 ```
@@ -226,7 +226,7 @@ Less Annoying CRM suits a small office where staff know most members by name. Th
 ### 5. Zoho CRM
 
 - **Best for:** Building your own system on a small budget
-- **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
+- **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
 Zoho CRM is a flexible general CRM that you can shape into a basic membership system. You can track members and renewal dates, automate follow-ups and collect applications through a web form. Zoho's other apps cover needs such as invoices and newsletters.
 

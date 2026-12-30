@@ -61,7 +61,7 @@ Salesforce | salesforce.com | Saved as an event, a note, and a record | [$25/use
 Clarify | clarify.ai | Read, then the deal is updated | [$0](https://www.clarify.ai/pricing) | $0 or $40 in total
 Affinity | affinity.co | Saved with a click | [$2,000/user/year](https://www.affinity.co/pricing) | About $833
 Pipedrive | pipedrive.com | Sent to the matching record | [See Pipedrive](https://www.pipedrive.com/en/pricing) | See their site
-Zoho CRM | zoho.com | Copied by Zapier | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html) | $70
+Zoho CRM | zoho.com | Copied by Zapier | [$0 for 3 users, then $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html) | $70
 folk | folk.app | Copied by Zapier | [$24/user/month](https://www.folk.app/pricing) | $240 on Premium
 ```
 
@@ -194,7 +194,7 @@ Here are HubSpot's main features:
 
 - **No new contacts from notes:** If the email address isn't in HubSpot, nothing is created.
 - **Deals don't update:** You'll change the stage, date and amount by hand.
-- **Big jump to Professional:** Forecasts and automatic follow-ups cost about $100 a seat, plus $1,500 for onboarding.
+- **Big jump to Professional:** Forecasts and automatic follow-ups cost $90 to $100 a seat, plus $1,500 for onboarding.
 
 HubSpot is a reliable choice for a team of five, at $100 a month on Starter. It's strongest when marketing uses it too. If you need sequences for a sales team only, folk and Zoho CRM include them for less.
 
@@ -345,7 +345,7 @@ Pipedrive suits teams that want a clear board and a short learning curve. Check 
 ### 8. Zoho CRM
 
 - **Best for:** Teams that want a broad set of features on a small budget
-- **Pricing:** Free for three users. Standard is $14 per user a month, billed yearly
+- **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
 Zoho CRM offers more at a low price than most tools here, including forecasting and follow-ups on its first paid plan. It connects to Granola through Zapier, where a ready-made template turns each new Granola note into a note in Zoho CRM. Point it at your "Client calls" folder and test it with one note before you rely on it.
 

@@ -241,7 +241,7 @@ Here are Salesforce's main features:
 **Cons**
 
 - **Deeper call insights are expensive:** They need the $195 plan.
-- **No automation on Starter:** Some fields will always be changed by hand.
+- **No automation rules on Starter:** You'll still confirm or make many field changes yourself.
 - **Better with an admin:** Without one, it's hard to get the full benefit.
 
 Salesforce makes sense if you expect to need its deeper setup later, such as custom objects or approval steps. Starter covers five people for $125 a month. If you'd like contacts filled in from email signatures and nothing to administer, Salesflare is easier to live with at a similar price.
@@ -687,10 +687,11 @@ Start with the task that takes the most time. For many teams, it's call notes. H
 
 - **Clarify Starter:** $40 a month, for up to about 166 summaries
 - **HubSpot Starter:** from $100 a month, for 25 meetings from April
+- **Salesforce Starter:** $125 a month, with summaries of video calls
 - **Attio Pro:** $416 a month
 - **Omniscient Pro:** $695 a month
 
-Omniscient is the most expensive of the four. Its price also covers suggested deal updates, meeting briefs, a forecast, and 1,500 verified contacts per seat each month, so it's better value if you'd use those and poor value if you wouldn't.
+Omniscient is the most expensive of the five. Its price also covers suggested deal updates, meeting briefs, a forecast, and 1,500 verified contacts per seat each month, so it's better value if you'd use those and poor value if you wouldn't.
 
 There are two more things to check:
 

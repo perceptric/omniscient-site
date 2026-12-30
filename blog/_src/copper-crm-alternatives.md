@@ -70,7 +70,7 @@ Tool | Domain | Best for | How it works with Gmail | Starting price
 Omniscient | tryomniscient.com | Finding clients and tracking deals | Syncs in the background | [$39/seat/month](/pricing/)
 HubSpot | hubspot.com | Getting clients from your website | Gmail extension | [Free, then from $20/seat/month](https://www.hubspot.com/pricing/sales)
 Pipedrive | pipedrive.com | A clear pipeline with totals | Separate app, sync from Growth | [See pricing](https://www.pipedrive.com/en/pricing)
-Zoho CRM | zoho.com | Making every deal follow the same steps | Gmail extension | [Free, then see pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+Zoho CRM | zoho.com | Making every deal follow the same steps | Gmail extension | [Free, then $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html)
 Salesflare | salesflare.com | Staying in Gmail for less | Sidebar in Gmail | [$29/user/month](https://salesflare.com/pricing)
 Close | close.com | Calling all day | Has its own inbox | [$9/month for one user](https://www.close.com/pricing)
 monday CRM | monday.com | Projects next to deals | Two-way sync from Standard | [$12/seat/month](https://mondaycrm.ai/pricing)
@@ -246,7 +246,7 @@ Pipedrive is a solid choice if the pipeline is your main reason for leaving Copp
 ### 4. Zoho CRM
 
 - **Best for:** Teams that need every deal to follow the same steps
-- **Pricing:** [Free for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html), then from $14 a user a month, billed yearly
+- **Pricing:** [Free for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html). Billed yearly, Standard is $14 a user a month, Professional is $23 and Enterprise is $40
 
 Zoho CRM gives you a lot of control over your sales process. Its Blueprint tool sets the steps a deal has to follow. For example, a quote can wait until someone has asked about the budget. It's on the Professional plan.
 
@@ -277,7 +277,7 @@ Here are Zoho CRM's main features:
 - **Few blueprints on Professional:** It includes 3.
 - **More setup than Copper:** Someone will need to choose the settings and explain them to the team.
 
-Choose Zoho CRM if you like clear rules and want a low price. If you'd prefer something you can start using the same day, Streak or Salesflare will suit you better.
+Choose Zoho CRM if you like clear rules and want a low price. With Blueprint, seven people pay $161 a month on Professional. If you'd prefer something you can start using the same day, Streak or Salesflare will suit you better.
 
 ### 5. Salesflare
 
@@ -551,6 +551,8 @@ This chart shows the first paid seat on each one, next to Copper Basic at $23:
 
 ![The first paid seat for a team, a month on yearly billing: Copper Basic $23; Omniscient Email $39; monday CRM Basic $12; folk Standard $24; Salesflare Growth $29; Attio Plus $35 for each added user, after $40 for the workspace and first user; Close Essentials $35; Streak Pro $49. HubSpot, Pipedrive and Zoho CRM list their paid prices on their own sites, and Nutshell lists $13 per user a month.](seat-prices.svg)
 
+The chart doesn't give a figure for Zoho CRM, which starts at $14 on Standard.
+
 The first seat price doesn't always include deal tracking, as Copper Basic shows. A better comparison is what seven people pay once they can track deals properly:
 
 ```graphic
@@ -643,7 +645,7 @@ A: It's a sales CRM you can use in place of Copper. People often look for one wh
 Q: How do Copper CRM alternatives work with Gmail?
 A: Streak runs completely inside Gmail. Salesflare, HubSpot and Zoho CRM add a sidebar or an extension. Others, like Omniscient and Attio, sync your email in the background and have their own tab.
 Q: Is there a cheaper alternative to Copper Professional?
-A: Yes. Salesflare tracks deals from $29 a user a month, billed yearly, and Omniscient has a pipeline board and lead lists from $39 a seat. Copper Professional is $59.
+A: Yes. Zoho CRM Standard is $14 a user a month and Salesflare tracks deals from $29, both billed yearly, and Omniscient has a pipeline board and lead lists from $39 a seat. Copper Professional is $59.
 Q: What features should you look for in a Copper CRM alternative?
 A: Look for a pipeline with deal values and totals, email and calendar sync, templates, automated follow-up and reports. If you use Copper's projects, check that there's a place for those too.
 Q: Which CRM should you use if you need more than a Gmail CRM?

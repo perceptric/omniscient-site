@@ -115,6 +115,12 @@
       "claim": "AI Notetaker records Google Meet, Teams and Zoom calls and writes notes on Starter, Professional and Enterprise; from April 2027 Starter gets 5 transcribed meetings per seat a month, and more need HubSpot Credits",
       "status": "supported",
       "evidence": "https://www.hubspot.com/products/sales/ai-notetaker and its help center (read December 30, 2026)"
+    },
+    {
+      "id": "hubspot-pro-range",
+      "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
     }
   ]
 }

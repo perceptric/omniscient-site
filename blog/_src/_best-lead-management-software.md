@@ -56,10 +56,12 @@ Zoho CRM | zoho.com | Sharing | $56 | Detailed rules
 
 ![Four people a month: Freshsales $36, Nutshell $52, monday CRM $60, HubSpot $80, Close $140, Omniscient $156](/assets/blog/best-lead-management-software/four-people.svg)
 
+Zoho CRM isn't in the chart. At $56 a month on Standard, it sits between Nutshell and monday CRM.
+
 ### 1. HubSpot
 
 - **Best for:** Teams that get most of their leads from a website
-- **Pricing:** Free is [$0 for two users](https://www.hubspot.com/products/sales). Starter is from $20 per seat a month, Professional from $100 and Enterprise from $150
+- **Pricing:** Free is [$0 for two users](https://www.hubspot.com/products/sales). Starter is from $20 per seat a month, Professional $90 to $100 and Enterprise from $150
 
 HubSpot is a CRM with sales, marketing and support tools on one database. It's strongest at collecting leads: forms, live chat and booking links feed the same contact list, and most of that is free for two people.
 
@@ -85,7 +87,7 @@ Here are HubSpot's main features:
 
 **Cons**
 
-- **Automatic follow-ups are expensive:** Professional costs about $100 a seat, plus $1,500 for onboarding.
+- **Automatic follow-ups are expensive:** Professional costs $90 to $100 a seat, plus $1,500 for onboarding.
 - **Two users on Free:** A team of four starts on a paid plan.
 - **More screens than some teams need:** A simple sales process may only use a small part of it.
 

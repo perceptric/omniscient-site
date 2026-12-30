@@ -96,7 +96,7 @@ Here are HubSpot's main features:
 
 **Cons**
 
-- **Automated follow-ups are expensive:** They're on Professional, from $90 to $100 a seat plus $1,500 for onboarding.
+- **Automated follow-ups are expensive:** They're on Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 - **Contact limit on Free:** It stops at 1,000 contacts, which an established agent may already have.
 
 HubSpot is the best place to start if you work alone or with one partner. Five people pay $100 a month on Starter. The step up to Professional is large, so check whether you'd need its automation before you build everything around it.
@@ -300,7 +300,7 @@ Less Annoying CRM is the best option for an agent whose main goal is repeat and 
 ### 7. Zoho CRM
 
 - **Best for:** People who spend the day driving between properties
-- **Pricing:** Free for three users, then [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), billed yearly
+- **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
 Zoho CRM is a full sales CRM at a low price, and you can add a route planner to it. If you manage buildings across several towns, that can save a good deal of driving.
 

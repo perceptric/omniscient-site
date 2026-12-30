@@ -53,7 +53,7 @@ Attio | attio.com | Directly | [$0 for 3 seats](https://attio.com/pricing) | $0
 HubSpot | hubspot.com | Zapier, with templates | [$0 for 2 users](https://www.hubspot.com/products/sales) | $0
 Pipedrive | pipedrive.com | Zapier, with templates | [See Pipedrive](https://www.pipedrive.com/en/pricing) | See their site
 Omniscient | tryomniscient.com | Webhook and API | [$39/seat/month](/pricing/) | $39
-Zoho CRM | zoho.com | Zapier, with a template | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html) | $0
+Zoho CRM | zoho.com | Zapier, with a template | [$0 for 3 users, then $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html) | $0
 Nimble | nimble.com | Zapier, you build it | [$29.90/seat/month](https://www.nimble.com/pricing/) | $29.90
 Streak | streak.com | Through your Gmail | [$49/user/month](https://www.streak.com/pricing) | $49
 monday CRM | monday.com | Zapier | [$12/seat/month](https://mondaycrm.ai/pricing) | $36 for 3 seats
@@ -226,7 +226,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ### 5. Zoho CRM
 
 - **Best for:** People who want a lot of features at no cost
-- **Pricing:** Free for three users, then Standard is $14 per user a month billed yearly
+- **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
 Zoho CRM is a complete sales CRM with a free plan that includes 5,000 records and workflow automation. It connects to Tally through a Zapier template that can either create a new entry or update an existing one.
 

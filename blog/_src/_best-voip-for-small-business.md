@@ -70,7 +70,7 @@ Here are Quo's main features:
 - Scale: $35/month
 - 7-day trial
 
-Quo is the first one to try for most small teams in the US and Canada, especially if customers text you. Offices with desk phones on every table should look at RingCentral.
+Quo is a good first one to try for small teams in the US and Canada, especially if customers text you. Offices with desk phones on every table should look at RingCentral.
 
 **Four people pay:** $60 a month on Starter
 
@@ -94,7 +94,7 @@ Here are Google Voice's main features:
 
 **Pros**
 
-- **The lowest price here:** $10 a person is hard to beat if you already pay for Workspace.
+- **The lowest published price here:** $10 a person is hard to beat if you already pay for Workspace.
 - **Nothing new to manage:** Users and billing sit in your existing Google admin.
 - **Respects your hours:** Calls stop at closing time without anyone changing a setting.
 
@@ -160,7 +160,7 @@ RingCentral is a sound choice for a clinic, a law office or any business with a 
 - **Best for:** Owners who want written notes from every call
 - **Pricing:** [From $15 per user a month](https://www.dialpad.com/pricing/), billed yearly
 
-Dialpad transcribes your calls as they happen. When you hang up, there's a short summary with the actions you agreed, which is useful if you take calls while driving between jobs or serving someone else.
+Dialpad transcribes your calls as they happen. When you hang up, there's a short summary with the actions you agreed, which is useful if you take calls between jobs and can't write anything down.
 
 Transcripts are part of the cheapest plan. You can use Dialpad on a mobile, a computer or a desk phone.
 
@@ -175,7 +175,7 @@ Here are Dialpad's main features:
 
 **Pros**
 
-- **Notes without extra cost:** Most rivals keep AI summaries for a higher plan.
+- **Notes without extra cost:** Quo and Aircall keep AI summaries for a higher plan.
 - **Less to remember:** You can look up an address or a price after the call.
 - **Choice of device:** Each person can use the phone they're comfortable with.
 
@@ -356,7 +356,7 @@ Close is good value when it replaces both a phone and a CRM. If customers mostly
 ```tools
 Tool | Domain | Main use | Four people a month | Best for
 Google Voice | workspace.google.com | Basic business number | $40 | Google Workspace users
-Quo | quo.com | Sharing a number | $60 | Most small businesses
+Quo | quo.com | Sharing a number | $60 | Shared calls and texts
 Dialpad | dialpad.com | Notes from calls | $60 | Written call records
 RingCentral | ringcentral.com | The whole office | $80 | Front desks
 JustCall | justcall.io | Calls and texts | $116 | Texting customers
@@ -371,7 +371,7 @@ This chart shows the same totals, on each tool's first plan for a team:
 
 ## How to move your existing number
 
-You can usually keep your number when you switch. This is called porting, and your new provider handles most of it. The most common mistake is canceling the old service too early, which can cost you the number. This order keeps it safe:
+You can usually keep your number when you switch. This is called porting, and your new provider handles most of it. A common slip is canceling the old service too early, which can cost you the number. This order keeps it safe:
 
 ```steps
 1. Try the system with a new number: Use it for a week and ask friends to call in.
@@ -436,7 +436,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ## Which VoIP system should you choose?
 
-Quo is a good starting point for most small businesses, because it makes one number easy to share. Google Voice costs less if you already pay for Workspace. RingCentral is the better fit for an office with a reception, and Dialpad is the one for automatic call notes.
+Quo is a good starting point for many small businesses, because it makes one number easy to share. Google Voice costs less if you already pay for Workspace. RingCentral is the better fit for an office with a reception, and Dialpad is the one for automatic call notes.
 
 If calls are how you win or serve customers, compare Aircall for routing, JustCall for texts, Kixie for calling lists and Close for a phone and CRM together.
 
@@ -449,7 +449,7 @@ Q: What is VoIP?
 A: It's phone calls over the internet. You get a normal phone number that works in an app on your mobile or computer, and on desk phones with some systems.
 
 Q: What is the best VoIP for a small business?
-A: Quo suits most small teams that share a number. Google Voice is the cheapest if you already use Google Workspace, and RingCentral is better for an office with desk phones.
+A: Quo suits small teams that share a number. Google Voice has the lowest published price here if you already use Google Workspace, and RingCentral is better for an office with desk phones.
 
 Q: Can you keep your existing number?
 A: Usually, yes. Your new provider moves it for you. Don't cancel the old service until calls arrive at the new one.

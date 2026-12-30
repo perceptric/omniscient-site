@@ -4,7 +4,7 @@
   "claims": [
     {
       "id": "folk-plans",
-      "claim": "Standard $24 a user billed yearly or $30 monthly, Premium $48 or $60, Enterprise from $80. 14-day trial, no card. Sequences, deals, API and Zapier start on Premium. Standard shows the last 30 interactions per contact",
+      "claim": "Standard $24 a user billed yearly or $30 monthly, Premium $48 or $60, Enterprise from $80. 14-day trial, no card. Sequences, deals, API and Zapier start on Premium. Each person can sync 1 account on Standard and 5 on Premium, and WhatsApp counts as one. Standard shows the last 30 interactions per contact",
       "status": "supported",
       "evidence": "https://www.folk.app/pricing"
     },

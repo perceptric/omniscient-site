@@ -386,7 +386,7 @@ Here are HubSpot's main features:
 
 **Cons**
 
-- **Automatic follow-ups are expensive:** Sequences need Professional, from $100 a seat plus $1,500 for onboarding.
+- **Automatic follow-ups are expensive:** Sequences need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 - **Built for sales and marketing:** You'd have to build coverage lists and buyer tracking yourself.
 
 HubSpot is a good addition for firms with something worth publishing. Six people pay $1,440 a year on Starter. If all of your work comes from personal relationships, much of it would go unused, and Affinity or Omniscient would suit you better.

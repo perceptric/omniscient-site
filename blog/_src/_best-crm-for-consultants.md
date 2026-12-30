@@ -39,7 +39,7 @@ folk | folk.app | Consultants with a big network | [$24/month](https://www.folk.
 HubSpot | hubspot.com | Consultants who publish content | [$0](https://www.hubspot.com/products/sales) | Many features to navigate
 Less Annoying CRM | lessannoyingcrm.com | Keeping it simple | [$15/month](https://www.lessannoyingcrm.com/pricing) | No lead finding
 Capsule | capsulecrm.com | Proposals that turn into projects | [$18/month](https://capsulecrm.com/pricing/) | Email logging on Growth
-Bigin by Zoho CRM | zoho.com | A free first CRM | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | 500 records
+Bigin by Zoho CRM | zoho.com | A free first CRM | [$0](https://www.bigin.com/pricing.html) | 500 records
 Dex | getdex.com | Staying in touch | [$12/month](https://getdex.com/pricing) | No deals
 Streak | streak.com | Working from Gmail | [$49/month](https://www.streak.com/pricing) | Gmail only
 Clarify | clarify.ai | Meeting notes | [$0](https://www.clarify.ai/pricing) | 1,000 credits

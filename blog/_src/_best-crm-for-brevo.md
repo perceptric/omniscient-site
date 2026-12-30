@@ -62,7 +62,7 @@ HubSpot | hubspot.com | Keeping both in sync | Two-way sync | [$60](https://www.
 Pipedrive | pipedrive.com | Emails when a deal moves | Zapier, Make or n8n | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Salesforce | salesforce.com | Brevo Professional users | Two-way sync | [$75](https://www.salesforce.com/sales/pricing/)
 Attio | attio.com | A free CRM for three people | Zapier | [$0](https://attio.com/pricing)
-Zoho CRM | zoho.com | Teams already on Zoho | Zapier or ApiX-Drive | [$0 to start](https://www.zoho.com/crm/zohocrm-pricing.html)
+Zoho CRM | zoho.com | Teams already on Zoho | Zapier or ApiX-Drive | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html)
 Salesflare | salesflare.com | Less manual data entry | Zapier | [$87](https://salesflare.com/pricing)
 ```
 
@@ -193,7 +193,7 @@ Here are HubSpot's main features:
 
 - **Small free plan:** It holds 1,000 contacts, so a list of 4,000 won't fit.
 - **Two newsletter tools:** You'd need to decide which one sends, so people don't receive the same news twice.
-- **Follow-ups start on Professional:** That's from $100 a seat, compared with $20 on Starter.
+- **Follow-ups start on Professional:** That's $90 to $100 a seat, compared with $20 on Starter.
 
 HubSpot suits companies on a large Brevo plan that want sales and marketing data to match closely. Three people pay $60 a month on Starter. On a smaller Brevo plan, Pipedrive gives you a two-way link that you can set up yourself.
 
@@ -309,7 +309,7 @@ Attio is the best free option here for a team that wants its CRM separate from B
 ### 7. Zoho CRM
 
 - **Best for:** Teams that already use other Zoho apps
-- **Pricing:** Free for three users. [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html) for the paid plans
+- **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
 Zoho CRM is a full sales CRM with a long feature list for its price. If you already use Zoho for invoices or support, your customer data can stay within one family of apps.
 
@@ -340,7 +340,7 @@ Here are Zoho CRM's main features:
 - **Tight record limit on Free:** A full newsletter list leaves little space for deals.
 - **AI starts on Professional:** Free and Standard don't include Zoho's agents or call transcripts.
 
-Zoho CRM makes sense if your company already runs on Zoho, or if you want forecasting at a low price. If you're choosing from scratch and three people is your limit, Attio's free plan holds ten times as many records.
+Zoho CRM makes sense if your company already runs on Zoho, or if you want forecasting at a low price. Three people pay nothing on Free, or $42 a month on Standard. If you're choosing from scratch and three people is your limit, Attio's free plan holds ten times as many records.
 
 ### 8. Salesflare
 
@@ -383,6 +383,8 @@ Salesflare is a good fit for a small team that sells by email and doesn't always
 The CRM's price is only part of the cost, because the connection can decide which Brevo plan you need. This chart adds the two together for a team of three. It uses Brevo Standard at $18 a month, and Professional for Salesforce:
 
 ![Monthly cost for three people with the CRM and Brevo together: Attio $18, Salesflare $105, Omniscient $135, Salesforce $574](/assets/blog/best-crm-for-brevo/with-brevo.svg)
+
+Zoho CRM isn't in the chart. With Brevo Standard, three people would pay $18 a month on Zoho's free plan, or $60 with Zoho CRM Standard.
 
 Brevo's price goes up with the number of emails you send, so check the figure for your own volume. Zapier also has its own pricing if you use it heavily.
 

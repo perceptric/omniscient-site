@@ -289,7 +289,7 @@ Here are HubSpot's main features:
 
 - **Two marketing tools:** On a paid plan, you'd be paying twice for similar features.
 - **Free plan limit:** It holds 1,000 contacts, so be selective about who you send across.
-- **Sales sequences cost more:** They start on Professional, from $100 a seat plus $1,500 for onboarding.
+- **Sales sequences cost more:** They start on Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 
 HubSpot is a sensible choice if you want to find out whether to leave ActiveCampaign. All four people pay $80 a month on Starter. If you're happy with ActiveCampaign, pick a CRM that focuses on sales so you aren't paying for the same features twice.
 

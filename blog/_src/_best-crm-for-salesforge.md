@@ -97,7 +97,7 @@ Here are HubSpot's main features:
 
 - **Limit of 1,000 contacts on Free:** Send only people who reply, because a full cold list won't fit.
 - **Third person needs a paid plan:** The free plan covers two users.
-- **Forecasts are expensive:** They start on Professional, from about $100 a seat plus $1,500 for onboarding.
+- **Forecasts are expensive:** They start on Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 
 HubSpot is the right first choice for most Salesforge users. It costs a team of two nothing to begin, and Starter is $20 a seat when you outgrow the free plan. If your target lists change every week, compare it with Attio.
 

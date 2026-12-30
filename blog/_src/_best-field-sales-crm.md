@@ -134,7 +134,7 @@ Pipedrive is the safest choice for a team that covers a large area with patchy s
 ### 3. Zoho CRM
 
 - **Best for:** Teams that plan long routes
-- **Pricing:** Standard is $14 per user a month billed yearly, and RouteIQ starts at $9 more
+- **Pricing:** Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40. RouteIQ starts at $9 more
 
 Zoho offers a dedicated route planner, RouteIQ, that works with its CRM. It puts your leads and customers on a map and builds an optimized route around your appointments. If you have eight shops to visit and one can only see you between 11 and 12, it works out the order for you.
 

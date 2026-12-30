@@ -137,7 +137,7 @@ Here are HubSpot's main features:
 
 **Cons**
 
-- **Automation is a big step up:** Going from Starter to Professional takes four people from $80 to $400 a month, plus $1,500 for onboarding.
+- **Automation is a big step up:** Going from Starter to Professional takes four people from $80 a month to between $360 and $400, plus $1,500 for onboarding.
 - **No insurance records:** You'll need to add your own fields for policies and carriers.
 
 HubSpot suits an office that plans to automate renewals and gets quote requests online. Four people pay $80 a month on Starter, which is a sensible place to begin until the manual emails take too long. If you never plan to automate, Less Annoying CRM costs less.
@@ -273,7 +273,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ### 6. Zoho CRM
 
 - **Best for:** Offices with someone who enjoys setting up software
-- **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
+- **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
 Zoho CRM can be shaped around insurance, because you can create a custom module (a new type of record) called Policies. Each policy gets a carrier, a premium and an end date, and links to the client. A family with a house, two cars and a boat would have four policies under one name.
 
@@ -348,7 +348,7 @@ Salesforce has an edition made for insurance brokerages, as part of Financial Se
 
 It comes with the Advanced edition, at $500 per user a month. For an office of four, that's $2,000 a month before the cost of setting it up.
 
-The standard Salesforce CRM is another route. On Pro Suite, you'd add your own policy fields and pay $400 a month for four people. HubSpot Professional costs about the same and includes sequences, so compare the two first.
+The standard Salesforce CRM is another route. On Pro Suite, you'd add your own policy fields and pay $400 a month for four people. HubSpot Professional costs $360 to $400 and includes sequences, so compare the two first.
 
 Here are Salesforce's main features:
 
@@ -382,7 +382,7 @@ Here's what an office of four would pay each month with five of these tools:
 
 ![Monthly price for an office of four: Freshsales $36, Less Annoying CRM $60, HubSpot $80, Salesforce Pro Suite $400, Omniscient $556](/assets/blog/best-crm-for-insurance/office-of-four.svg)
 
-Freshsales and HubSpot are shown on their lowest paid plan, and Omniscient is on Pro. On Omniscient's Email plan, the figure is $156.
+Freshsales and HubSpot are shown on their lowest paid plan, and Omniscient is on Pro. On Omniscient's Email plan, the figure is $156. Zoho CRM isn't in the chart, and Standard would be $56.
 
 To judge whether that's worthwhile, compare it with what a client brings in. Say a family is worth $300 a year in commission and stays for ten years. A CRM at $60 a month costs $720 a year, so keeping three families who would've left brings in $900 and covers it in the first year.
 

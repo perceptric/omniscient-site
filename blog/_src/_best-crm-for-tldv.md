@@ -53,7 +53,7 @@ Omniscient | tryomniscient.com | Direct, suggests deal changes | [$39/seat/month
 HubSpot | hubspot.com | Direct, on the timeline | [$0 for 2 users](https://www.hubspot.com/products/sales) | $140
 Pipedrive | pipedrive.com | Direct, as an activity or a note | [See Pipedrive](https://www.pipedrive.com/en/pricing) | See their site
 Salesforce | salesforce.com | Direct, with clips | [$25/user/month](https://www.salesforce.com/sales/pricing/) | $700 on Pro Suite
-Zoho CRM | zoho.com | Direct, and can update deals | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html) | $98
+Zoho CRM | zoho.com | Direct, and can update deals | [$0 for 3 users, then $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html) | $98
 monday CRM | monday.com | Direct, as tasks and summaries | [$12/seat/month](https://mondaycrm.ai/pricing) | $120 for 10 seats
 Attio | attio.com | Zapier, notes and tasks | [$0 for 3 seats](https://attio.com/pricing) | $250
 Close | close.com | Zapier, notes | [$9/month for one](https://www.close.com/pricing) | $245 plus calls
@@ -226,7 +226,7 @@ Salesforce makes sense if you have a defined sales process and a person to run t
 ### 5. Zoho CRM
 
 - **Best for:** Teams on a tight budget that still want a direct connection
-- **Pricing:** Free for three users, then Standard is $14 per user a month billed yearly
+- **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
 Zoho CRM is a full sales CRM with a low entry price. Its tl;dv connection is also one of the more capable ones on this list. A meeting can be logged as a call, a meeting or a task, and tl;dv says it can update deals in Zoho CRM as well.
 

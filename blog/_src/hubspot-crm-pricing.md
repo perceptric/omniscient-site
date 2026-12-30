@@ -258,7 +258,7 @@ HubSpot offers good value on Free and Starter, and Enterprise can make sense for
 
 ## How does HubSpot compare with other CRMs on price?
 
-HubSpot Starter has the lowest price in this chart for five people. Professional costs about as much as Close Growth, but the chart doesn't include HubSpot's onboarding fee:
+HubSpot Starter has the lowest price in this chart for five people. Professional costs about as much as Close Growth, but the chart doesn't include HubSpot's onboarding fee. It uses the $90 rate for Professional, and at $100 a seat the total would be $500:
 
 ![What a team of 5 pays a month from each plan's lowest seat price: HubSpot Starter from $100 and Professional from $450 plus onboarding; Omniscient Email $195, Multichannel $395 and Pro $695; Close Essentials $175 and Growth $495; Copper Basic $115 and Professional $295](compare.svg "A team of 5 users, lowest seat price")
 

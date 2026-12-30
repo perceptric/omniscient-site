@@ -68,7 +68,7 @@ HubSpot | hubspot.com | Sales and marketing on one database | [$0 for two users]
 Salesforce | salesforce.com | Can be shaped to almost any process | [$25/user/month](https://www.salesforce.com/sales/pricing/) | Large companies with an admin
 Microsoft Dynamics 365 Sales | dynamics.microsoft.com | Works inside Outlook, Teams and Excel | [$65/user/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing) | Companies on Microsoft 365
 Pipedrive | pipedrive.com | A pipeline anyone can read | [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing) | Small teams new to a CRM
-Zoho CRM | zoho.com | A lot of features, and a free plan for three | [$0 for three users](https://www.zoho.com/crm/zohocrm-pricing.html) | Teams that want many features for less
+Zoho CRM | zoho.com | A lot of features, and a free plan for three | [$0 for three users, then $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html) | Teams that want many features for less
 monday CRM | monday.com | Sales and delivery on the same boards | [$12/seat/month, from three users](https://mondaycrm.ai/pricing) | Agencies and installers
 Close | close.com | Phone, text and email in one screen | [$9/month for one user](https://www.close.com/pricing) | Phone sales
 Attio | attio.com | You design the records | [$0 for three seats](https://attio.com/pricing) | Teams with their own record types
@@ -578,7 +578,7 @@ Twenty is worth a trial if you have a developer who can look after it. Ten peopl
 ### 14. Zoho CRM
 
 - **Best for:** Getting many features for less
-- **Pricing:** Free for three users, then [$14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html) on Standard, billed yearly. Professional is $23
+- **Pricing:** Free for three users, then [$14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html) on Standard, billed yearly. Professional is $23 and Enterprise is $40
 
 Zoho CRM includes features on its first paid plan that many rivals keep for higher ones. Forecasting, calling, and automatic follow-ups all start on Standard. It also connects to Zoho's other apps, such as accounting and support.
 
@@ -691,7 +691,7 @@ A: Pipedrive and Less Annoying CRM. Pipedrive is one drag-and-drop board, and Le
 Q: Is there good free CRM software?
 A: Yes. HubSpot is free for two users, Attio for three seats and Zoho CRM for three users. Check what each free plan leaves out, because automated follow-up usually needs a paid one.
 Q: How much does CRM software cost for ten people?
-A: If you want automated follow-up, it goes from about $140 a month for Zoho CRM Standard to $1,000 for HubSpot or Salesforce. Omniscient Email is $390, billed yearly, and that includes 7,500 verified contacts a month.
+A: If you want automated follow-up, it goes from about $140 a month for Zoho CRM Standard to as much as $1,000 for HubSpot or Salesforce. Omniscient Email is $390, billed yearly, and that includes 7,500 verified contacts a month.
 Q: How long does it take to set up a CRM?
 A: A small team can connect email and add its live deals in a day. Salesforce and Dynamics 365 take longer, because someone has to set up the fields, permissions and processes first.
 ```

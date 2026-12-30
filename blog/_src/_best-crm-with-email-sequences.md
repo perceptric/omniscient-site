@@ -44,7 +44,7 @@ Here are the best CRMs that can send your follow-ups for you:
 Tool | Domain | Plan you need | Stops on a reply | Price for 3 people
 Omniscient | tryomniscient.com | Email, the first one | Yes | [$117/month](/pricing/)
 Close | close.com | Growth | Yes | [$297/month plus calls](https://www.close.com/pricing)
-HubSpot | hubspot.com | Professional | Yes | [$300/month](https://www.hubspot.com/products/sales)
+HubSpot | hubspot.com | Professional | Yes | [$270 to $300/month](https://www.hubspot.com/products/sales)
 Pipedrive | pipedrive.com | Growth | Not listed | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Attio | attio.com | Pro | Yes | [$258/month](https://attio.com/pricing)
 folk | folk.app | Premium | Not listed | [$144/month](https://www.folk.app/pricing)
@@ -175,7 +175,7 @@ Here are HubSpot's main features:
 - **An onboarding fee as well:** The $1,500 makes the first month expensive for a small team.
 - **Ten templates per sequence:** Longer campaigns need a second one.
 
-HubSpot is a strong option if your company already works in it. Three people pay $300 a month, plus the onboarding fee in the first month. If sequences are the only reason you're considering it, you can get them elsewhere for much less.
+HubSpot is a strong option if your company already works in it. Three people pay $270 to $300 a month, plus the onboarding fee in the first month. If sequences are the only reason you're considering it, you can get them elsewhere for much less.
 
 ### 4. Pipedrive
 

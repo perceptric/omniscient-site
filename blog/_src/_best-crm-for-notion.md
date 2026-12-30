@@ -247,7 +247,7 @@ Here are HubSpot's main features:
 **Cons**
 
 - **The Notion link depends on Zapier:** You'll need to set it up and keep it running yourself.
-- **Professional is a big jump:** It's $100 a seat, plus $1,500 once for onboarding.
+- **Professional is a big jump:** It's $90 to $100 a seat, depending on how you pay, plus $1,500 once for onboarding.
 - **More than a small team may need:** You could end up with many menus and features you don't use.
 
 HubSpot is a good choice when marketing is the reason you've outgrown Notion. Six people on Starter pay from $120 a month. If you sell mainly through people you know, folk or Attio will be simpler.

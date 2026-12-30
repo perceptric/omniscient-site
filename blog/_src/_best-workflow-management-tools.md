@@ -280,7 +280,7 @@ Here are Kommo's main features:
 **Pros**
 
 - **Made for messaging:** Chats and deals are connected from the start, with no extra app between them.
-- **Replies outside working hours:** Customers get an answer at night, when many of them write.
+- **Replies outside working hours:** Customers get a first answer in the evening or at the weekend, when your team is away.
 - **A visual bot builder:** You can change the conversation yourself as your prices or offers change.
 
 **Cons**
@@ -380,8 +380,8 @@ Plan it on paper before you buy anything. Automating a process that's unclear on
 ```steps
 1. Write how it starts: For example, "A customer says yes."
 2. Write how it ends: For example, "The customer has had a good first day with us."
-3. Fill in the middle: Give each step one task and one owner. About seven steps is typical.
-4. Circle the waits: Mark where work sits still. It's usually between two people.
+3. Fill in the middle: Give each step one task and one owner. Around seven steps is plenty to start with.
+4. Circle the waits: Mark where work sits still. It's often between two people.
 5. Fix one of them: Choose the longest wait, use a tool for that step, and leave the rest as they are for now.
 ```
 

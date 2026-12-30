@@ -76,7 +76,7 @@ Nutshell | nutshell.com | Type 2 | Encryption and backups | [$13/user/month](htt
 Clarify | clarify.ai | Type 2 | HIPAA, GDPR | [$0 with 1,000 credits](https://www.clarify.ai/pricing)
 Day AI | day.ai | Type II, under NDA | Encryption details | [$60/agent/month](https://day.ai/pricing)
 Lightfield | lightfield.com | Type II | HIPAA | [Ask for a price](https://lightfield.com/pricing)
-Zoho CRM | zoho.com | Type 2 | SOC 1, ISO 27017 | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html)
+Zoho CRM | zoho.com | Type 2 | SOC 1, ISO 27017 | [$0 for 3 users, then $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html)
 folk | folk.app | SOC 2, type not stated | GDPR | [$24/user/month](https://www.folk.app/pricing)
 ```
 
@@ -350,7 +350,7 @@ Lightfield is worth a call if you want one tool to replace a CRM, a call recorde
 ### 8. Zoho CRM
 
 - **Best for:** Companies that want many tools from one vendor
-- **Pricing:** Free for three users. [See Zoho's page](https://www.zoho.com/crm/zohocrm-pricing.html) for the paid plans
+- **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
 Zoho CRM is one part of a large set of business apps that includes email, accounting and invoicing. Its [compliance page](https://www.zoho.com/compliance.html) says SOC 2 covers all of its cloud services. If you use several Zoho apps, you may be able to answer for all of them at once.
 
@@ -383,7 +383,7 @@ Here are Zoho CRM's main features:
 - **Limits on Free:** It holds 5,000 records and doesn't connect to your inbox.
 - **AI starts on Professional:** Agents, call transcripts and writing help aren't on Standard.
 
-Zoho CRM makes sense if you want to keep your vendor list short. If you only need a CRM, Nutshell's security information is quicker to work through.
+Zoho CRM makes sense if you want to keep your vendor list short. Five people pay $70 a month on Standard, or $115 on Professional with the AI features. If you only need a CRM, Nutshell's security information is quicker to work through.
 
 ### 9. folk
 
@@ -504,7 +504,7 @@ A: No. It's something customers ask for in their contracts, mostly in the US. GD
 Q: Can you see a CRM's SOC 2 report before you buy?
 A: Often, yes. You may have to sign an NDA first. Day AI, for example, shares its report with people who are still deciding. If a vendor says it has one but won't let you see it, ask why.
 Q: What is the cheapest CRM with SOC 2?
-A: Among the prices listed here, Clarify has a free plan, and Zoho CRM is free for three users. If you want a paid plan, Close has one for a single person at $9 a month, and Nutshell starts at $13 per user.
+A: Among the prices listed here, Clarify has a free plan, and Zoho CRM is free for three users. If you want a paid plan, Close has one for a single person at $9 a month, Nutshell starts at $13 per user, and Zoho CRM Standard is $14. All three prices are for yearly billing.
 Q: Does Omniscient have a SOC 2 report?
 A: Its security page doesn't list one. It covers encryption, email privacy for each person, and the history of every change. If your customer needs a SOC 2 report, choose one of the nine CRMs above.
 ```

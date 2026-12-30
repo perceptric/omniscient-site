@@ -193,6 +193,12 @@
       "claim": "Close moves standard data from HubSpot, Salesforce and Pipedrive for free; Less Annoying CRM has no contract; Attio's free plan includes Ask Attio, enrichment and email sync; Starter Suite can be billed monthly; Pipedrive's rotting deals has to be switched on",
       "status": "supported",
       "evidence": "docs/blog-tool-facts.md and docs/blog-features.md (each vendor's own pages, December 26, 2026)"
+    },
+    {
+      "id": "hubspot-pro-range",
+      "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
     }
   ]
 }

@@ -388,12 +388,13 @@ Here are Nutshell's main features:
 
 - **Free migration and onboarding:** You get help with the hardest part of changing CRMs, even before you're a customer.
 - **Website tools on every plan:** Leads from your forms and chatbot go straight into the CRM.
-- **Call summaries on the record:** It writes a summary of each call and adds it to the right lead.
+- **Call summaries on the record:** It can write up a call and add the summary to the right lead, within a monthly limit.
 - **No limit on contacts or storage:** A large contact list won't push you onto a higher plan.
 
 **Cons**
 
 - **100 open leads on Foundation:** An active team can reach that limit quickly.
+- **A small AI allowance:** Summaries draw on 10 AI tasks a month on Foundation and 40 on Pro, so a busy team can't summarize every call.
 - **Automation starts on Pro:** So do custom pipelines, which Pipedrive users may expect from the start.
 - **Email marketing is extra:** It costs $25 a month for 1,000 contacts and rises with your list.
 

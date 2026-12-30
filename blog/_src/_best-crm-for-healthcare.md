@@ -272,7 +272,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ### 6. Zoho CRM
 
 - **Best for:** Clinics on a small budget with someone to handle setup
-- **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
+- **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
 Zoho CRM is a customizable general CRM, and it lists HIPAA support on its Standard plan. You email its legal team for the BAA template, and Zoho says no patient information should be entered until it's signed.
 
@@ -379,7 +379,7 @@ Here's what a team of six would pay each month:
 
 ![Monthly price for six people in healthcare: Less Annoying CRM $90, HighLevel $97, monday CRM $120, Nutshell $150, Omniscient $234, HubSpot Enterprise $900, Salesforce Health Cloud $2,100](/assets/blog/best-crm-for-healthcare/six-people.svg)
 
-If you need a BAA, read the chart with care. The $97 for HighLevel and the $120 for monday CRM don't include HIPAA support, while the $90 for Less Annoying CRM does.
+If you need a BAA, read the chart with care. The $97 for HighLevel and the $120 for monday CRM don't include HIPAA support, while the $90 for Less Annoying CRM does. Zoho CRM isn't in the chart. Its Standard plan lists HIPAA support and comes to $84.
 
 ## How to get more referrals from doctors
 

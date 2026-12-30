@@ -43,7 +43,7 @@ Pipedrive | pipedrive.com | lemlist's own, both ways | Yes | [See Pipedrive](htt
 Capsule | capsulecrm.com | Native, on every plan | Not listed | [$0 for 2 users](https://capsulecrm.com/pricing/)
 Salesforce | salesforce.com | lemlist's own, both ways | Yes | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 Close | close.com | Zapier | Not listed | [$35/user/month](https://www.close.com/pricing)
-Zoho CRM | zoho.com | Zapier | Yes | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html)
+Zoho CRM | zoho.com | Zapier | Yes | [$0 for 3 users, then $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html)
 ```
 
 "Not listed" means Smartlead's integrations page didn't mention it in December 2026. Smartlead also has an API and webhooks, so a developer can often build the missing link.
@@ -198,7 +198,7 @@ Here are HubSpot's main features:
 
 **Cons**
 
-- **Built-in sequences are expensive:** They're on Professional, from $100 a seat plus $1,500 for onboarding.
+- **Built-in sequences are expensive:** They're on Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 - **Small free plan:** It covers two users and 1,000 contacts.
 - **Extra cost for in-CRM use:** Working in lemlist from inside your CRM needs lemlist's Enterprise plan.
 
@@ -339,7 +339,7 @@ Close is the right choice if your deals are won on the phone and email is mainly
 ### 9. Zoho CRM
 
 - **Best for:** Smartlead teams on a tight budget
-- **Pricing:** Free for three users, then [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), billed yearly
+- **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
 Zoho CRM is a full sales CRM at a low price, and Smartlead connects to it directly. Smartlead can send campaign data, leads and replies into Zoho, create leads for you, and update contacts. For lemlist, you'd go through Zapier.
 

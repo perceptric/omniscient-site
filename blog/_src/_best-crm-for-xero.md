@@ -63,7 +63,7 @@ Capsule | capsulecrm.com | Yes | [$54](https://capsulecrm.com/pricing/) | Small 
 Nutshell | nutshell.com | Order details | [$75](https://www.nutshell.com/pricing) | Turning a yes into an invoice
 Pipedrive | pipedrive.com | With an add-on | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Lots of open quotes
 Copper | copper.com | Yes | [$177](https://www.copper.com/pricing) | Teams that work in Gmail
-Zoho CRM | zoho.com | Not listed | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | No budget
+Zoho CRM | zoho.com | Not listed | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | No budget
 Omniscient | tryomniscient.com | No | [$39 for one person](/pricing/) | Finding more customers
 ```
 
@@ -264,7 +264,7 @@ Copper is a strong choice for teams that work in Gmail all day and have the budg
 ### 6. Zoho CRM
 
 - **Best for:** Three people with no budget
-- **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
+- **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
 Zoho CRM has a free plan that fits a team of exactly three. It includes contacts, deals, web forms and simple automations.
 

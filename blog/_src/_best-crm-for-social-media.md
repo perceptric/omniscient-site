@@ -56,13 +56,15 @@ Kommo | kommo.com | Both | Meta, TikTok, LinkedIn | [$75](https://www.kommo.com/
 HubSpot | hubspot.com | With its marketing plan | Facebook | [$60](https://www.hubspot.com/products/sales) | Seeing which posts sell
 HighLevel | gohighlevel.com | Both | Facebook, Instagram | [$97](https://www.gohighlevel.com/pricing) | Local businesses
 Omniscient | tryomniscient.com | No | Facebook, Instagram | [$117](/pricing/) | Finding business buyers
-Zoho CRM | zoho.com | Facebook and X | With its free add-on | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | Ads on a small budget
+Zoho CRM | zoho.com | Facebook and X | With its free add-on | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Ads on a small budget
 respond.io | respond.io | DMs | Meta and TikTok ads | [$79](https://respond.io/pricing) | Answering as a team
 folk | folk.app | Not listed | Through Zapier | [$72](https://www.folk.app/pricing) | Working with creators
 Pipedrive | pipedrive.com | Not listed | Facebook, Instagram | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Slow, bigger sales
 ```
 
 ![Monthly price for a workshop of three: HubSpot $60, folk $72, Kommo $75, respond.io $79, HighLevel $97, Omniscient $117](/assets/blog/best-crm-for-social-media/three-people.svg)
+
+Zoho CRM isn't in the chart. It's free for three people, or $42 a month on Standard.
 
 Zapier, which folk uses for ad forms, is a separate tool that passes information between apps. It may be an extra bill.
 
@@ -239,7 +241,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ### 5. Zoho CRM
 
 - **Best for:** Running ads on a small budget
-- **Pricing:** Free for three users, then Standard is $14 per user a month billed yearly
+- **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
 Zoho CRM is an affordable general CRM, and its LeadChain add-on makes it a good match for paid social ads. When someone fills in a form inside your ad, LeadChain copies their details into the CRM, so you don't have to download a file.
 

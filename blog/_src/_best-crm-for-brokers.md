@@ -269,7 +269,7 @@ HubSpot is a great fit if you get more inquiries than you can sort by hand. Six 
 ### 6. Zoho CRM
 
 - **Best for:** Freight and loan brokers with many small deals
-- **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
+- **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
 Zoho CRM is a full sales CRM with a low price per person. That matters if you handle a high volume of small transactions, where every extra cost per seat reduces your margin.
 
@@ -383,7 +383,7 @@ Here's what an office of six pays each month:
 
 ![Monthly price for six brokers: HubSpot $120, Copper $138, Omniscient $234, Attio $495, Salesforce $600, Affinity $1,000](/assets/blog/best-crm-for-brokers/six-brokers.svg)
 
-HubSpot, Copper, Omniscient and Affinity are shown on their first paid plans. Attio is on Pro, because that's where listing records start, and Salesforce is on Pro Suite.
+HubSpot, Copper, Omniscient and Affinity are shown on their first paid plans. Attio is on Pro, because that's where listing records start, and Salesforce is on Pro Suite. Zoho CRM isn't in the chart, and at $84 a month on Standard it costs less than any total shown.
 
 It helps to compare the price with what one deal earns you. If your average fee is $20,000, a full year of Attio Pro costs $5,940. One extra match would more than cover it, so the lowest price isn't always the best value.
 

@@ -225,7 +225,7 @@ Here are HubSpot's main features:
 **Cons**
 
 - **Two users on Free:** The third person moves you to a paid plan.
-- **Follow-up emails cost much more:** Sequences need Professional, from $100 a seat plus $1,500 for onboarding.
+- **Follow-up emails cost much more:** Sequences need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 - **A large product for a small team:** Four people may find much of the menu isn't relevant to them.
 
 HubSpot is a safe free start, especially if marketing is an important part of how you grow. Four people pay $80 a month on Starter. If your clients come through referrals and email, Salesflare or Less Annoying CRM will be simpler.

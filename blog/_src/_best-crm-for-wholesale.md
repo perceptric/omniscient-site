@@ -67,7 +67,7 @@ Tool | Domain | Finds new shops | Best part for wholesale | Starting price
 Omniscient | tryomniscient.com | Yes, with buyer emails | Finds shops and spots the quiet ones | [$39/seat/month](/pricing/)
 Pipedrive | pipedrive.com | As an extra | Clear stages | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Capsule | capsulecrm.com | Not listed | Xero and QuickBooks | [$0 for 2 users](https://capsulecrm.com/pricing/)
-Zoho CRM | zoho.com | Not listed | Stock and accounting from the same company | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html)
+Zoho CRM | zoho.com | Not listed | Stock and accounting from the same company | [$0 for 3 users, then $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html)
 Brevo | brevo.com | Not listed | News to every stockist | [$0 for 300 emails a day](https://www.brevo.com/pricing/)
 monday CRM | monday.com | Not listed | Trade shows and launches | [$36/month for 3 seats](https://monday.com/crm/pricing)
 Copper | copper.com | Not listed | Inside Gmail | [$23/seat/month](https://www.copper.com/pricing)

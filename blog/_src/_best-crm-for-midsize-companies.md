@@ -402,7 +402,7 @@ Here's how most of them compare:
 
 ![Bar chart of monthly prices for 35 seats: monday CRM $1,120, Freshsales $1,365, Nutshell $1,470, Dynamics $2,275, Attio $2,786, HubSpot $3,500, Salesforce $3,500 and Omniscient $4,865](/assets/blog/best-crm-for-midsize-companies/seats.svg "Software only. Setup, training, and your own time come on top")
 
-Zoho CRM isn't in the chart, but it would be the lowest, at $805 on Professional.
+Zoho CRM isn't in the chart, but it would be the lowest, at $805 on Professional. HubSpot is shown at its $100 rate, and at $90 a seat it would be $3,150.
 
 The software is only part of the first-year cost. Plan for these as well:
 

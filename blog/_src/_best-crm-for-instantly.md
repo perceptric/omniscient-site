@@ -222,7 +222,7 @@ Here are HubSpot's main features:
 **Cons**
 
 - **Third user needs a paid plan:** The free version covers two people.
-- **Expensive follow-up tools:** Sequences start on Professional, from $100 a seat plus $1,500 for onboarding, though Instantly can handle that part.
+- **Expensive follow-up tools:** Sequences start on Professional, at $90 to $100 a seat plus $1,500 for onboarding, though Instantly can handle that part.
 - **Audiences can get mixed:** Newsletter subscribers and cold contacts need clear labels from the start, so nobody gets the wrong message.
 
 HubSpot is a great choice if you already have contacts there that you'd like to reach again. Three people pay $60 a month on Starter. If you're starting with no existing data, Close and Attio have more clearly documented reply handling.

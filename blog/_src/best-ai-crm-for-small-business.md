@@ -226,7 +226,7 @@ Nutshell is a reassuring choice if setting up software feels difficult and you'd
 ### 4. Bigin by Zoho CRM
 
 - **Best for:** Moving off a spreadsheet
-- **Pricing:** Free for one person, then [$7 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html) on Express, billed yearly. The AI is on Premier, at $12
+- **Pricing:** Free for one person, then [$7 per user a month](https://www.bigin.com/pricing.html) on Express, billed yearly. The AI is on Premier, at $12
 
 Bigin is a smaller, simpler version of Zoho CRM. You get contacts, a pipeline, email, WhatsApp, and a booking page, which covers what most small businesses need each day. You can also take payments with a link and connect QuickBooks, so sales and accounts stay in step.
 

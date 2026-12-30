@@ -503,6 +503,8 @@ Prices change a lot between 4 people and 12. Here's what a seat for everyone wou
 
 ![Monthly cost for 12 people: Clarify $40, Twenty $108, HubSpot Starter $240, Salesflare $348, Close $420, folk Premium $576, Attio Pro $969, HubSpot Professional $1,200 and Omniscient Pro $1,668](/assets/blog/best-crm-for-seed-startups/cost.svg)
 
+HubSpot Professional is shown at $100 a seat. On its $90 rate, 12 people pay $1,080. Onboarding is extra.
+
 Omniscient Pro is the most expensive in this chart, at $1,668 a month for 12 seats. You may not need that many, because engineers and designers can often do without a sales seat.
 
 Two sellers on Pro pay $278 a month. All 12 people on the Email plan, without call notes, would pay $468.

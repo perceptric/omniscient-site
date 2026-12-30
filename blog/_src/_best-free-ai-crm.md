@@ -163,7 +163,7 @@ Here are the main features of HubSpot's free plan:
 **Cons**
 
 - **Two users and 1,000 contacts:** A growing company can reach either limit quickly.
-- **Paid plans rise steeply:** Automated follow-ups are on Professional, from $100 a seat plus $1,500 for onboarding.
+- **Paid plans rise steeply:** Automated follow-ups are on Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 - **Takes time to learn:** There are many tools, so expect to spend a few days finding your way around.
 
 HubSpot is an excellent first CRM for two people who get leads through their website. Check the Professional price before you build everything on it, because that's where automated follow-ups start.

@@ -251,7 +251,7 @@ HubSpot is a full CRM, and its free plan gives you far more than an address book
 
 It connects to more than 2,000 apps, so it's likely to work with the software your office already uses.
 
-Look at the paid plans before you commit. Two people pay nothing and three pay $60 a month on Starter, but Professional is about $100 for each seat, plus $1,500 for onboarding.
+Look at the paid plans before you commit. Two people pay nothing and three pay $60 a month on Starter, but Professional is $90 to $100 for each seat, plus $1,500 for onboarding.
 
 Here are HubSpot's main features:
 
@@ -276,7 +276,7 @@ Here are HubSpot's main features:
 **Cons**
 
 - **Free stops at two users:** A third person moves the whole team to a paid plan.
-- **Professional is a big step:** At about $100 a seat plus onboarding, it's five times the Starter price.
+- **Professional is a big step:** At $90 to $100 a seat plus onboarding, it's more than four times the Starter price.
 - **More than a contact list needs:** You'll see sales and marketing tools you may never use.
 
 HubSpot is the best free choice for two people who plan to sell. If you only want a shared address book, Less Annoying CRM is simpler and costs less for a team of three.

@@ -62,7 +62,7 @@ Nutshell | nutshell.com | New CRM contacts join a list | [$39](https://www.nutsh
 Omniscient | tryomniscient.com | Nothing directly | [$117](/pricing/) | Finding new stockists
 Attio | attio.com | New profiles become records | [$0](https://attio.com/pricing) | Many kinds of contacts
 Capsule | capsulecrm.com | New profiles become contacts | [$54](https://capsulecrm.com/pricing/) | A simple setup
-Zoho CRM | zoho.com | Leads, both ways | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | A tight budget
+Zoho CRM | zoho.com | Leads, both ways | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | A tight budget
 ```
 
 ![Monthly CRM price for three people: Attio $0, Zoho CRM $0, Nutshell $39, Capsule $54, HubSpot $60, Omniscient $117](/assets/blog/best-crm-for-klaviyo/three-people.svg)
@@ -143,7 +143,7 @@ Here are HubSpot's main features:
 
 - **Third person needs Starter:** The free plan stops at two users.
 - **Overlaps with Klaviyo:** Both send marketing emails, so you'll need a clear rule for each.
-- **Large step to Professional:** Automated follow-ups cost about $100 a seat plus $1,500 for onboarding.
+- **Large step to Professional:** Automated follow-ups cost $90 to $100 a seat plus $1,500 for onboarding.
 
 HubSpot is the best choice if you expect wholesale to become a major part of your business. Three people pay $60 a month on Starter. With only a handful of stockists, Nutshell or Attio will do the job for less.
 
@@ -344,7 +344,7 @@ Capsule is a good fit if ease of use is your priority. Three people pay $54 a mo
 ### 8. Zoho CRM
 
 - **Best for:** Teams of three with a very small budget
-- **Pricing:** Free for three users, then Standard is $14 per user a month billed yearly
+- **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
 Zoho CRM is a broad CRM with a free plan that includes workflow automation. Zapier can create a Zoho lead from an event in Klaviyo and add new Zoho leads to a Klaviyo list, so both directions are possible.
 

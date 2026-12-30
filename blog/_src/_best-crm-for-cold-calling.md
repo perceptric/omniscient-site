@@ -279,7 +279,7 @@ Choose HubSpot if your calls usually start with a form or an email. For lists of
 ### 6. Zoho CRM
 
 - **Best for:** Teams that already pay for a phone system
-- **Pricing:** Free for three users. Calling starts on Standard, at [$14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), billed yearly
+- **Pricing:** Free for three users. Calling starts on Standard, at [$14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html). Professional is $23 and Enterprise is $40, all billed yearly
 
 Zoho CRM connects to many phone providers, which helps if your company has a phone contract it wants to keep. You call with one click, see the person's details while you talk, and the call is logged afterward.
 

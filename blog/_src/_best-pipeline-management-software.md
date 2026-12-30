@@ -76,7 +76,7 @@ Pipedrive is the best choice for a team that wants a focused sales board and wil
 ### 2. HubSpot
 
 - **Best for:** Starting free and adding marketing later
-- **Pricing:** [Free for two users](https://www.hubspot.com/products/sales), then Starter from $20 per seat a month, Professional from $100 and Enterprise from $150
+- **Pricing:** [Free for two users](https://www.hubspot.com/products/sales), then Starter from $20 per seat a month, Professional $90 to $100 and Enterprise from $150
 
 HubSpot's CRM includes a deal board, contact records and tasks on the free plan. Marketing and sales work from the same database, so you can see which campaign a deal came from.
 
@@ -101,7 +101,7 @@ Here are HubSpot's main features:
 
 **Cons**
 
-- **Forecasting costs much more:** It takes you from $20 to about $100 a seat.
+- **Forecasting costs much more:** It takes you from $20 to between $90 and $100 a seat.
 - **A setup fee on Professional:** Onboarding is $1,500, paid once.
 - **More screens than a small team needs:** Expect to spend time hiding the parts you don't use.
 

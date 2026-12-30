@@ -54,7 +54,7 @@ Omniscient | tryomniscient.com | API and webhooks | If you build it | [$39/seat/
 Nutshell | nutshell.com | Zapier | With Zapier | [$13/user/month](https://www.nutshell.com/pricing)
 Copper | copper.com | Zapier | With Zapier | [$59/seat/month](https://www.copper.com/pricing)
 Salesforce | salesforce.com | Asana's own app | Not listed | [$25/user/month](https://www.salesforce.com/sales/pricing/)
-Zoho CRM | zoho.com | Zapier | With Zapier | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html)
+Zoho CRM | zoho.com | Zapier | With Zapier | [$0 for 3 users, then $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html)
 monday CRM | monday.com | Replaces Asana | Has its own boards | [$36/month for 3 seats](https://mondaycrm.ai/pricing)
 ```
 
@@ -348,7 +348,7 @@ Salesforce makes sense if your company already runs on it. Three seats cost $75 
 ### 8. Zoho CRM
 
 - **Best for:** Teams on a budget that may change their project tool
-- **Pricing:** Free for three users. [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html) for the paid plans
+- **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
 Zoho CRM covers leads, deals and basic automation at a low cost. It connects to Asana through Zapier, so the setup is more involved than with the tools at the top of this list.
 
@@ -379,7 +379,7 @@ Here are Zoho CRM's main features:
 - **No inbox connection on Free:** Customer emails won't be logged.
 - **Takes time to learn:** There are many settings and plans to work through.
 
-Choose Zoho CRM if cost is your main concern, or if you'd consider using Zoho for projects as well. Check the paid price for your country before you plan a budget. If you're committed to Asana, Attio also starts free for three people and connects directly.
+Choose Zoho CRM if cost is your main concern, or if you'd consider using Zoho for projects as well. Three people pay nothing on Free, or $42 a month on Standard. If you're committed to Asana, Attio also starts free for three people and connects directly.
 
 ### 9. monday CRM
 

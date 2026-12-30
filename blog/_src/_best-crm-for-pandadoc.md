@@ -96,7 +96,7 @@ Here are HubSpot's main features:
 
 - **Free plan is too small for four:** It stops at two users, so you'll need paid seats.
 - **CPQ is sold separately:** Pricing rules aren't part of the standard connection.
-- **Sequences cost more:** Automated follow-ups are on Professional, from about $100 a seat plus $1,500 for onboarding.
+- **Sequences cost more:** Automated follow-ups are on Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 
 HubSpot is the best choice for most PandaDoc users, particularly if your quotes have a lot of line items. Four people on Starter pay $80 a month, plus PandaDoc. If you want automated follow-ups for a small team, folk or Freshsales will cost less than HubSpot Professional.
 
@@ -305,7 +305,7 @@ Salesforce is worth it if you already use it or need formal approvals. Four peop
 ### 7. Zoho CRM
 
 - **Best for:** Companies that already use other Zoho apps
-- **Pricing:** Free for up to three users. [Standard](https://www.zoho.com/crm/zohocrm-pricing.html) is $14 per user a month, billed yearly
+- **Pricing:** Free for up to three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
 Zoho CRM is part of a large family of business apps, and PandaDoc has its own connection for it. You create a document from a deal or an account, and the customer, product and price details are filled in, including from your custom fields. Contacts on the deal are added as signers.
 

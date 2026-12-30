@@ -44,7 +44,7 @@ Here are the best CRMs for sales teams, with the monthly price for 12 people:
 ```tools
 Tool | Domain | Strongest for | Check first | Price for 12 people
 Omniscient | tryomniscient.com | Teams that sell by email and meetings | No phone dialer | [$1,668/month](/pricing/)
-HubSpot | hubspot.com | Sales and marketing together | Onboarding fee | [$1,200/month](https://www.hubspot.com/products/sales)
+HubSpot | hubspot.com | Sales and marketing together | Onboarding fee | [$1,080 to $1,200/month](https://www.hubspot.com/products/sales)
 Pipedrive | pipedrive.com | Getting reps to use it | Limits per plan | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Salesforce | salesforce.com | Complex sales processes | Needs an admin | [$1,200/month](https://www.salesforce.com/sales/pricing/)
 Close | close.com | Phone sales | Calls cost extra | [$1,188/month plus calls](https://www.close.com/pricing)
@@ -283,7 +283,7 @@ Here are Attio's main features:
 
 - **Fits an uncommon process:** Custom objects let you model what you sell instead of forcing it into deal fields.
 - **Plain-language questions:** With Ask Attio, a manager can ask about the pipeline without building a report.
-- **Lower cost than HubSpot Professional:** Twelve people pay $969 a month, compared with $1,200.
+- **Lower cost than HubSpot Professional:** Twelve people pay $969 a month, compared with $1,080 to $1,200.
 
 **Cons**
 

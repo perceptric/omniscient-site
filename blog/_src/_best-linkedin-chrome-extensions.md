@@ -15,7 +15,7 @@ Copying a LinkedIn profile into a CRM by hand takes about two minutes. You type 
 
 A LinkedIn extension reduces that to a click. It adds a button or a side panel to the page, saves the person to your CRM, and may show whether your team already knows them.
 
-This guide compares 8 extensions, most of which come with a CRM. You'll see what each one saves, what the CRM costs and who it suits. Before the reviews, there's a short section on LinkedIn's rules, because choosing the wrong type of tool can put your account at risk.
+This guide compares 8 extensions, each of which works with a CRM. You'll see what each one saves, what the CRM costs and who it suits. Before the reviews, there's a short section on LinkedIn's rules, because choosing the wrong type of tool can put your account at risk.
 
 ## Does LinkedIn allow Chrome extensions?
 
@@ -62,12 +62,12 @@ Here are folk's main features:
 
 - **Fast and tidy capture:** You save and sort a person in the same step.
 - **Works across sites:** The same button is there in Gmail and on company pages.
-- **WhatsApp included:** Chats can sit on the contact next to emails.
+- **WhatsApp is supported:** On Premium, a person can connect it as well as their email, so both sit on the same contact.
 
 **Cons**
 
 - **Deals cost twice as much:** They start on Premium, at $48.
-- **Limited history on Standard:** You see only the last 30 interactions for each contact.
+- **Limits on Standard:** You choose between syncing email or WhatsApp, and see only the last 30 interactions for each contact.
 - **No free plan:** There's a 14-day trial, after which you need to pay.
 
 **Pricing (per user, billed yearly):**
@@ -76,7 +76,7 @@ Here are folk's main features:
 - Premium: $48/month
 - Enterprise: from $80/month
 
-folk is an excellent choice for networking, partnerships and hiring. For a sales team that tracks deals, the real price is $48, and Salesflare gives you more for that money.
+folk is an excellent choice for networking, partnerships and hiring. For a sales team that tracks deals, the price to compare is $48, and Salesflare includes deals from $29.
 
 ### 2. Dex
 
@@ -137,7 +137,7 @@ Here are Nimble's main features:
 **Pros**
 
 - **Useful beyond LinkedIn:** You can collect people wherever you find them.
-- **Strong Outlook support:** Many extensions here work best with Gmail.
+- **Strong Outlook support:** An add-in brings the same contact details into Outlook, next to your email.
 - **No plan to choose:** All features come at one price.
 
 **Cons**
@@ -181,7 +181,7 @@ Here are Salesflare's main features:
 
 - **Few email lookups on Growth:** Five credits won't last long if you prospect every day.
 - **Follow-up sequences need Pro:** That's $49 a user.
-- **Aimed at small teams:** Enterprise starts at 5 users, and larger teams may want deeper controls.
+- **A minimum on Enterprise:** The $99 plan starts at 5 users.
 
 **Pricing (per user, billed yearly):**
 
@@ -256,7 +256,7 @@ Here are Close's main features:
 **Cons**
 
 - **No LinkedIn extension of its own:** You depend on a second company for that part.
-- **You still need a phone number:** LinkedIn profiles rarely show one.
+- **You still need a phone number:** LinkedIn profiles often don't show one.
 - **Minutes are extra:** The monthly bill depends on how much you call.
 
 **Pricing (per user, billed yearly):**
@@ -380,12 +380,12 @@ Dex | getdex.com | In the background | $12 | Personal networks
 Nimble (Prospector) | nimble.com | When you click | $29.90 | Outlook users
 Salesflare | salesflare.com | When you click | $29 | Small sales teams
 Copper | copper.com | When you click | $23 | Google Workspace
-Close | close.com | When you click, via a partner | $35 | Teams that call
+Close | close.com | When you click, via a partner | $9 for one, $35 for teams | Teams that call
 Nutshell | nutshell.com | When you click | $13 | Small budgets
 Omniscient | tryomniscient.com | When you click | $39 | Teams that share contacts
 ```
 
-The extensions are usually free, so what you're really paying for is the CRM behind them:
+What you're paying for is mainly the CRM behind the extension. Close is shown at its team price, because its $9 plan covers one person only:
 
 ![Starting price per person: Dex $12, Nutshell $13, Copper $23, folk $24, Salesflare $29, Nimble $29.90, Close $35, Omniscient $39](/assets/blog/best-linkedin-chrome-extensions/start.svg)
 
@@ -435,7 +435,7 @@ Q: Are LinkedIn Chrome extensions allowed?
 A: LinkedIn doesn't permit unauthorized software that copies data, changes the site or automates activity, and it names browser extensions. Avoid anything automatic, and read LinkedIn's help page before you use one.
 
 Q: What is the best LinkedIn extension for a CRM?
-A: Usually the one that comes with your CRM. folkX is good for organizing groups of people, Salesflare for small sales teams, and Omniscient for teams that share contacts.
+A: Often the one that comes with your CRM. folkX is good for organizing groups of people, Salesflare for small sales teams, and Omniscient for teams that share contacts.
 
 Q: Can LinkedIn see which extensions you use?
 A: It can notice unusual activity, and it says it takes action against tools that break its rules. Keep to a normal pace, and don't let a tool click for you.

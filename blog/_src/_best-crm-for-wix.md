@@ -53,7 +53,7 @@ Here's the list, with the price for three people:
 Tool | Domain | How your form gets in | Three people a month | Best for
 Less Annoying CRM | lessannoyingcrm.com | Zapier | [$45](https://www.lessannoyingcrm.com/pricing) | Keeping it easy
 Freshsales | freshsales.io | Zapier | [$27](https://www.freshworks.com/crm/pricing/) | Calling people back
-Zoho CRM | zoho.com | Zapier | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | No budget
+Zoho CRM | zoho.com | Zapier | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | No budget
 monday CRM | monday.com | Zapier | [$36](https://mondaycrm.ai/pricing) | Requests and jobs together
 HubSpot | hubspot.com | Zapier | [$60](https://www.hubspot.com/products/sales) | Letting people book a visit
 Streak | streak.com | Gmail | [$147](https://www.streak.com/pricing) | Teams that work in Gmail
@@ -142,7 +142,7 @@ Freshsales is excellent value if you spend a lot of time calling customers. Thre
 ### 3. Zoho CRM
 
 - **Best for:** Three people and no budget
-- **Pricing:** Free for up to three users
+- **Pricing:** Free for up to three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
 Zoho CRM is a full-size CRM with a free plan that fits a team of three. You get contacts, deals, web forms and up to 5,000 records, which is enough for years of customers in most local businesses.
 

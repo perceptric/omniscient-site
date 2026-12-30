@@ -233,7 +233,7 @@ monday CRM suits a team with a deadline and several kinds of work. Three people 
 ### 7. HubSpot
 
 - **Best for:** A free tracker that records your emails
-- **Pricing:** [Free for two users](https://www.hubspot.com/products/sales), then Starter from $20 per seat a month, Professional from $100 and Enterprise from $150
+- **Pricing:** [Free for two users](https://www.hubspot.com/products/sales), then Starter from $20 per seat a month, Professional $90 to $100 and Enterprise from $150
 
 HubSpot's free CRM holds up to 1,000 contacts for two users. When you connect your inbox, you can log your emails on each contact and get a notification when someone opens one.
 
@@ -256,7 +256,7 @@ Here are HubSpot's main features for outreach:
 
 **Cons**
 
-- **Automatic follow-ups are expensive:** They need Professional, from $100 a seat.
+- **Automatic follow-ups are expensive:** They need Professional, at $90 to $100 a seat.
 - **Sales language:** It takes some setup for press or charity work.
 - **1,000 contacts on Free:** Larger lists need a paid plan.
 

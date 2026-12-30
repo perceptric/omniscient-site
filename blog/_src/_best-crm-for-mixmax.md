@@ -95,7 +95,7 @@ Here are HubSpot's main features:
 
 - **Third person needs a paid plan:** Free covers two users.
 - **Duplicate open tracking:** Both tools can track opens, so turn one off to keep the numbers clear.
-- **Forecasting costs more:** It's on Professional, from about $100 a seat plus $1,500 for onboarding.
+- **Forecasting costs more:** It's on Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 
 HubSpot is the best choice for most Mixmax users because the connection is direct and asks very little of reps. With Mixmax, three people pay $147 a month. If you're a team of three with no budget for a CRM, look at Attio.
 

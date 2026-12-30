@@ -378,7 +378,7 @@ Here are the main features on HubSpot's free plan:
 
 - **Two users only:** A third person means a paid plan.
 - **A 1,000-contact limit:** An established business may already have more.
-- **The higher plan is expensive:** Professional starts at $100 a seat, plus $1,500 for onboarding.
+- **The higher plan is expensive:** Professional is $90 to $100 a seat, depending on how you pay, plus $1,500 for onboarding.
 
 This is the best free CRM here for one or two people. Three people pay $60 a month on Starter. Look at the Professional price before you move everything in, so an upgrade doesn't surprise you later.
 

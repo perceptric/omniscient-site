@@ -32,7 +32,7 @@ Days from first contact to signed deal | If something's stuck | [= Monthly]
 Deals with no next step | Who needs help | [+ Every Monday]
 ```
 
-"Sold this month" usually gets the most attention, though it's already too late to change. "Quotes sent" gives you an earlier warning. If very few went out in February, you'll know March could be slow while there's still time to act.
+"Sold this month" often gets the most attention, though it's already too late to change. "Quotes sent" gives you an earlier warning. If very few went out in February, you'll know March could be slow while there's still time to act.
 
 ## The 8 best sales tracking tools
 
@@ -74,7 +74,7 @@ Use Google Sheets for your first year, or until a second or third person needs t
 - **Best for:** Small businesses that want simple tracking and helpful support
 - **Pricing:** [One plan at $15 per user a month](https://www.lessannoyingcrm.com/pricing), plus tax. The trial lasts 30 days, with no card needed
 
-Less Annoying CRM covers the basics of contacts, tasks and pipelines. Each lead has a stage and an amount, and a report adds them up. There are few settings to learn, which makes it a good first CRM for a family business or a local service company.
+Less Annoying CRM covers the basics of contacts, tasks and pipelines. Each lead moves through stages you can see, and you can add your own fields for details such as the amount. There's one plan with everything in it, which makes it a good first CRM for a family business or a local service company.
 
 It also emails each person a list every morning of who they need to follow up with, so deals are less likely to be forgotten.
 
@@ -89,17 +89,17 @@ Here are Less Annoying CRM's main features:
 
 **Pros**
 
-- **One clear price:** Every feature is included, so you won't need to upgrade for a report.
+- **One clear price:** Every feature is included, so you won't need to upgrade later.
 - **Personal support:** You can call someone for help at no extra charge.
 - **No contract:** You pay by the month and can cancel anytime.
 
 **Cons**
 
-- **Basic reports:** A manager who wants detailed charts or a proper forecast will find it limited.
+- **No forecast listed:** Its pricing page doesn't mention a sales forecast or personal targets, so check with support if a manager needs either.
 - **Manual deal updates:** Someone has to change the stage and amount after each conversation.
 - **Everyone pays the same:** The manager who only looks at the numbers still needs a $15 seat.
 
-Less Annoying CRM is a good choice if you want a clear list of deals and a daily reminder. Sales managers who need forecasts should look at Nutshell or Zoho CRM.
+Less Annoying CRM is a good choice if you want a clear list of deals and a daily reminder. Sales managers who need a forecast should look at Zoho CRM, and Nutshell is the better match for personal targets.
 
 **Six people pay:** $90 a month, plus tax
 
@@ -140,7 +140,7 @@ Pick Pipedrive if your team thinks in stages and will keep the board current. Co
 ### 4. Zoho CRM
 
 - **Best for:** Teams that want detailed reports on a modest budget
-- **Pricing:** Free for up to 3 users and 5,000 records. [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html) for Standard, Professional and Enterprise
+- **Pricing:** Free for up to 3 users and 5,000 records. [Paid plans start at $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html) on Standard, billed yearly, or $20 billed monthly
 
 Zoho CRM is one of the more configurable options here. You can report by region, product, source or almost any field you add. It also includes forecasting on Standard, its first paid plan, where several competitors ask you to buy a higher one.
 
@@ -164,12 +164,19 @@ Here are Zoho CRM's main features:
 **Cons**
 
 - **The free plan is too small:** It stops at 3 users, so a team of six has to pay.
-- **Takes time to learn:** New users often need help finding their way around the menus.
+- **Takes time to set up:** There are a lot of options to work through before the reports match your business.
 - **Few custom fields on Standard:** You get 10 per module, which limits what you can report on.
 
-Zoho CRM fits a team with someone who enjoys setting up software. Set aside about a week to do it well. If nobody has that time, Pipedrive or Nutshell will be running sooner.
+**Pricing (per user, billed yearly):**
 
-**Six people pay:** six seats, priced on Zoho's site
+- Free: $0 for up to 3 users
+- Standard: $14/month
+- Professional: $23/month
+- Enterprise: $40/month
+
+Zoho CRM fits a team with someone who enjoys setting up software, and Standard already includes a forecast at $14 a user. Set aside about a week to do it well. If nobody has that time, Pipedrive or Nutshell will be running sooner.
+
+**Six people pay:** $84 a month on Standard
 
 ### 5. Nutshell
 
@@ -343,7 +350,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Cons**
 
-- **The highest price for six here:** Tracking by conversation needs Pro, at $139 a seat.
+- **A high price for six:** Tracking by conversation needs Pro, at $139 a seat, which costs far more than the simpler tools here.
 - **Not made for retail:** It doesn't track till sales or web shop orders.
 - **No phone dialer:** Teams that sell by phone all day should look at a CRM with calling built in.
 
@@ -364,16 +371,16 @@ Omniscient is worth the higher price if you sell larger deals to businesses and 
 ```tools
 Tool | Domain | Where numbers come from | Six people a month | Best for
 Google Sheets | workspace.google.com | Typing | $0 | Your first year
+Zoho CRM | zoho.com | Typing | $84 | Detailed reports
 Less Annoying CRM | lessannoyingcrm.com | Typing | $90 | Small, simple teams
 HubSpot | hubspot.com | Website activity and typing | $120 | Tracing lead sources
 monday CRM | monday.com | Typing | $120, ten seats | Sales plus delivery
 Nutshell | nutshell.com | Typing | $150 | Personal targets
 Omniscient | tryomniscient.com | Emails, calls and typing | $834 | Forecasts with evidence
 Pipedrive | pipedrive.com | Moving deal cards | See Pipedrive's site | Visual dashboards
-Zoho CRM | zoho.com | Typing | See Zoho's site | Detailed reports
 ```
 
-Prices alone don't show the plan behind them, so here are the five with a published total, on the plan named in each review:
+Each total is for the plan named in that tool's review. Here's how five of them compare side by side:
 
 ![Six people a month: Less Annoying CRM $90, HubSpot $120, monday CRM $120, Nutshell $150, Omniscient $834](/assets/blog/best-sales-tracking-software/six-people.svg)
 

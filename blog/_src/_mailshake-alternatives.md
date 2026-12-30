@@ -58,7 +58,7 @@ Apollo | apollo.io | A contact database with sequences on top | $0, or $49 per s
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | B2B teams that want outreach and the CRM in one place
 Mixmax | mixmax.com | Sequences, tracking and scheduling inside Gmail | $29 per user a month, billed yearly | Reps who work from Gmail
 Close | close.com | A sales CRM with calling, texting and email built in | $109 per user a month for workflows | Phone-heavy teams
-HubSpot | hubspot.com | A CRM with marketing and sales tools | $100 per seat a month for sequences | Companies already on HubSpot
+HubSpot | hubspot.com | A CRM with marketing and sales tools | $90 to $100 per seat a month for sequences | Companies already on HubSpot
 Outreach | outreach.io | Sales engagement software for larger teams | Custom | Big teams with an admin
 ```
 
@@ -250,6 +250,7 @@ Here are Omniscient's main features:
 
 - **Higher cost for a team:** Three people pay $141 a month on Email, billed monthly, compared with $61 at Mailshake.
 - **LinkedIn costs extra on Email:** It's $25 a month per account there, or included from Multichannel.
+- **LinkedIn risk:** Automatic sending carries the same account risk as it does with Salesforge and lemlist.
 - **No phone dialer:** Mailshake's Sales Engagement plan and Close both have one.
 
 Omniscient is worth the extra money if your team also needs a CRM and a source of leads, since you'd otherwise pay for those separately. If you have both already and only want to send emails, Instantly or Mailshake will do the job for less.
@@ -365,7 +366,7 @@ Here are HubSpot's main features:
 - **An onboarding fee:** The $1,500 is due once, on top of the seats.
 - **Not built for cold email volume:** A dedicated sender handles large lists better.
 
-HubSpot makes sense if your team is on it already and mostly follows up with leads who know you. Three Professional seats cost about $300 a month before onboarding. Buying it only to replace Mailshake would be hard to justify.
+HubSpot makes sense if your team is on it already and mostly follows up with leads who know you. Three Professional seats cost $270 to $300 a month before onboarding. Buying it only to replace Mailshake would be hard to justify.
 
 ### 9. Outreach
 
@@ -381,8 +382,10 @@ Here are Outreach's main features:
 - **Sequences:** automatic and manual emails, calls and LinkedIn tasks
 - **Permissions:** control who can activate a sequence
 - **Rulesets, schedules and A/B tests:** shared standards for the whole team
-- **AI agents:** for research, personalizing emails and preparing for meetings
-- **Dialer and live coaching cards:** guidance while a rep is talking
+- **Research agent:** learns about accounts for you, on every plan
+- **Personalization and meeting prep agents:** included on some plans, so check which one you're quoted
+- **Dialer:** call from the same tool, on every plan
+- **Live coaching cards:** guidance while a rep is talking, on most plans
 - **Salesforce connection:** works with your Salesforce views
 - **Forecasting:** on the Pro plan
 

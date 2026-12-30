@@ -113,7 +113,7 @@ HubSpot is the best starting point if customers find you through your website. F
 ### 2. Zoho CRM
 
 - **Best for:** Keeping your data here on a small budget
-- **Pricing:** Free for three users, then Standard is US$14 per user a month, billed yearly
+- **Pricing:** Free for three users, then Standard is US$14 per user a month, Professional is US$23 and Enterprise is US$40, all billed yearly
 
 Zoho CRM is a customizable CRM with a low starting price. Its first paid plan already includes automatic follow-ups, sales forecasts and built-in calling.
 

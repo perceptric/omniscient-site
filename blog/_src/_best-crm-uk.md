@@ -63,6 +63,8 @@ monday CRM | monday.com | Sale and job together | [$120](https://mondaycrm.ai/pr
 
 ![Monthly price in US dollars for a UK team of six: Capsule $108, HubSpot $120, monday CRM $120, Attio $215, Omniscient $234](/assets/blog/best-crm-uk/team-of-six.svg)
 
+Zoho CRM isn't in the chart. Six people pay $84 a month on Standard, which is less than any total shown.
+
 ### 1. Capsule
 
 - **Best for:** Small British firms that want something simple
@@ -140,7 +142,7 @@ HubSpot is worth choosing if people mostly find you online. Six people pay $120 
 ### 3. Zoho CRM
 
 - **Best for:** Keeping your data in Britain
-- **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
+- **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
 Zoho CRM is a broad CRM that covers calling, forecasts, forms and automated follow-ups. For UK buyers, it stands out because it publishes a page listing its data centers, with London as the main one and Manchester as the second.
 

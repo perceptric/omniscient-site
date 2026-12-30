@@ -231,7 +231,7 @@ Pipedrive is a good replacement for HubSpot's sales tools if you don't need the 
 ### 3. Zoho CRM
 
 - **Best for:** Sequences and a forecast on a small budget
-- **Pricing:** [Free for three users](https://www.zoho.com/crm/zohocrm-pricing.html), then from $14 per user a month, billed yearly
+- **Pricing:** [Free for three users](https://www.zoho.com/crm/zohocrm-pricing.html). Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
 Zoho CRM is a full sales CRM with an unusually complete first paid plan. Standard includes sequences, which Zoho calls cadences, as well as sales forecasting. Both need Professional on HubSpot. For six people, that's $84 a month, compared with $540 or more.
 
@@ -505,7 +505,7 @@ Workflows come with every plan, including Free. This one adds new records to a l
 
 ![An Attio workflow run that starts when a record is created, passes through a Switch step and adds the record to a list, with the run history showing 1 credit used](/assets/blog/attio-pricing/attio-workflow.webp "A workflow run and its credit cost. Image: Attio help center")
 
-Price isn't the reason to choose it. Custom record types and sequences are on Pro, where six people pay $495 a month. That's $45 less than HubSpot Professional, and there's no $1,500 onboarding fee to add.
+Price isn't the reason to choose it. Custom record types and sequences are on Pro, where six people pay $495 a month. That's at least $45 less than HubSpot Professional, and there's no $1,500 onboarding fee to add.
 
 Here are Attio's main features:
 

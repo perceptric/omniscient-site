@@ -40,13 +40,13 @@ Check these five things before you compare prices:
 
 ## 9 best CRMs for nonprofits in 2027
 
-Here's a side-by-side look. The last column shows the monthly price for four people, on the plan named or the lowest paid one. Two entries work differently: Zoho CRM's is its free plan, which stops at three users, and Brevo charges by emails sent:
+Here's a side-by-side look. The last column shows the monthly price for four people, on the plan named or the lowest paid one. Brevo works differently, because it charges by emails sent:
 
 ```tools
 Tool | Domain | Best for | Nonprofit offer | Price for 4 people
 Salesforce | salesforce.com | Nonprofits with someone technical | 10 free licenses | [$0, plus setup](https://www.salesforce.com/nonprofit/)
 HubSpot | hubspot.com | Stories and newsletters | 40% off the bigger plans | [$80/month on Starter](https://www.hubspot.com/nonprofits)
-Zoho CRM | zoho.com | Doing everything in one place | $5,000 in credits | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html)
+Zoho CRM | zoho.com | Doing everything in one place | $5,000 in credits | [$56/month on Standard](https://www.zoho.com/crm/zohocrm-pricing.html)
 Less Annoying CRM | lessannoyingcrm.com | Teams that change a lot | Not listed | [$60/month](https://www.lessannoyingcrm.com/pricing)
 Capsule | capsulecrm.com | Grants with deadlines | 30% off | [$72/month before the discount](https://capsulecrm.com/pricing/)
 Omniscient | tryomniscient.com | Partners and major donors | Not listed | [$156/month](/pricing/)
@@ -96,7 +96,7 @@ Salesforce is a good choice if you have a technical person who plans to stay. Fo
 ### 2. HubSpot
 
 - **Best for:** Nonprofits that find supporters online
-- **Pricing:** Free for two users. Starter is from $20 per seat a month, and Professional is from $100. Eligible nonprofits get [40% off Professional and Enterprise](https://www.hubspot.com/nonprofits)
+- **Pricing:** Free for two users. Starter is from $20 per seat a month, and Professional is $90 to $100, depending on how you pay. Eligible nonprofits get [40% off Professional and Enterprise](https://www.hubspot.com/nonprofits)
 
 HubSpot brings your website forms, newsletters and contacts together. Say you run a music program that lends instruments to children. You can publish a landing page with their stories, collect sign-ups, send updates, and see which supporters are reading them.
 
@@ -128,12 +128,12 @@ Here are HubSpot's main features on the free plan:
 - **New customers only:** You can't add the discount to a subscription you already have, so apply before you buy.
 - **Onboarding fee:** Professional adds $1,500 once. Ask whether it's reduced for nonprofits.
 
-HubSpot fits nonprofits that grow through content and email. Four people on Starter pay $80 a month. On Professional, the discount takes a seat from $100 to $60, or $240 for four. If most of your income comes from a few grants, you'd be paying for marketing tools you don't need.
+HubSpot fits nonprofits that grow through content and email. Four people on Starter pay $80 a month. On Professional, the discount brings a seat down to between $54 and $60, or $216 to $240 for four. If most of your income comes from a few grants, you'd be paying for marketing tools you don't need.
 
 ### 3. Zoho CRM
 
 - **Best for:** Small offices that want most of their tools from one company
-- **Pricing:** [Free for three users](https://www.zoho.com/crm/zohocrm-pricing.html), and nonprofits can apply for $5,000 in credits
+- **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40. Nonprofits can apply for $5,000 in credits
 
 Zoho sells a wide range of business apps, and Zoho CRM connects to its forms, surveys, accounting and email tools. For a small nonprofit, that can mean one login and one bill.
 
@@ -162,7 +162,7 @@ Here are Zoho CRM's main features:
 - **No inbox connection on Free:** Emails to donors have to be logged by hand.
 - **Many settings to learn:** It takes longer to set up than Capsule or Less Annoying CRM.
 
-Zoho CRM offers very good value to a small team that's willing to spend a few afternoons on setup. Paid prices vary by region, so check its pricing page for yours. If volunteers will use the CRM only occasionally, a simpler screen will suit them better.
+Zoho CRM offers very good value to a small team that's willing to spend a few afternoons on setup. Four people pay $56 a month on Standard before any credits. If volunteers will use the CRM only occasionally, a simpler screen will suit them better.
 
 ### 4. Less Annoying CRM
 

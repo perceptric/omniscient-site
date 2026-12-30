@@ -57,7 +57,7 @@ Pipedrive | pipedrive.com | Good | One pipeline per role | [See Pipedrive](https
 Close | close.com | By phone | No | [$105/month plus calls](https://www.close.com/pricing)
 HubSpot | hubspot.com | Content and forms | Basic | [$60/month](https://www.hubspot.com/products/sales)
 Copper | copper.com | From Gmail | Basic | [$177/month](https://www.copper.com/pricing)
-Zoho CRM | zoho.com | Good | With Zoho Recruit | [$0](https://www.zoho.com/crm/zohocrm-pricing.html)
+Zoho CRM | zoho.com | Good | With Zoho Recruit | [$0, or $42/month on Standard](https://www.zoho.com/crm/zohocrm-pricing.html)
 monday CRM | monday.com | Basic | Who's working where | [$36/month](https://mondaycrm.ai/pricing)
 ```
 
@@ -346,7 +346,7 @@ Copper is a comfortable option for an agency on Google Workspace. Choose Profess
 ### 8. Zoho CRM
 
 - **Best for:** Agencies that want client and candidate tools from one company
-- **Pricing:** Free for three users. [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html) for the paid plans
+- **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
 Zoho CRM covers the client side, with leads, deals and automatic follow-ups. The same company makes Zoho Recruit, an ATS for staffing agencies. Recruit posts your jobs to over 75 job boards, tracks applicants, and matches candidates with AI on its Professional plan.
 
@@ -377,7 +377,7 @@ Here are Zoho CRM's main features:
 - **Record limit on Free:** 5,000 records will fill quickly if you add candidates.
 - **Two separate prices:** Using both products means two subscriptions to budget for.
 
-Zoho CRM makes sense if you need both sides and want to keep costs down. Check the price of Zoho CRM and Zoho Recruit together before you decide. If you only need client relationships, folk or Attio is easier to set up.
+Zoho CRM makes sense if you need both sides and want to keep costs down. Three people can use the CRM free, or pay $42 a month on Standard to connect their inboxes. Zoho Recruit is a separate bill, so check its price too. If you only need client relationships, folk or Attio is easier to set up.
 
 ### 9. monday CRM
 

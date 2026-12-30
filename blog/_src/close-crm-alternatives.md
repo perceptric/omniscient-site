@@ -82,7 +82,7 @@ Tool | Domain | Best for | Can you call from it? | Starting price
 Omniscient | tryomniscient.com | Selling over email and video calls | No, but it writes notes from video calls on Pro | [$39/seat/month](/pricing/)
 HubSpot | hubspot.com | Sales and marketing together | Yes, from Starter | [Free, then from $20/seat/month](https://www.hubspot.com/pricing/sales)
 Pipedrive | pipedrive.com | A clear pipeline board | Not the main focus | [See pricing](https://www.pipedrive.com/en/pricing)
-Zoho CRM | zoho.com | Calls and emails in one routine | Yes, from Standard | [Free, then see pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+Zoho CRM | zoho.com | Calls and emails in one routine | Yes, from Standard | [Free, then $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html)
 Freshsales | freshsales.io | Keeping the phone for less money | Yes, from Growth | [$9/user/month](https://www.freshworks.com/crm/pricing/)
 monday CRM | monday.com | Sales and projects together | It has an AI caller agent, from Standard | [$12/seat/month](https://mondaycrm.ai/pricing)
 Nutshell | nutshell.com | Small teams that do their own marketing | It sums up calls | [$13/user/month](https://www.nutshell.com/pricing)
@@ -267,7 +267,7 @@ Pipedrive suits teams that manage work by deal stage. Plan for Growth if you sel
 ### 4. Zoho CRM
 
 - **Best for:** Mixing calls, emails, and WhatsApp in one follow-up plan
-- **Pricing:** [Free for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html), then from $14 a user a month, billed yearly
+- **Pricing:** [Free for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html). Billed yearly, Standard is $14 a user a month, Professional is $23 and Enterprise is $40
 
 Zoho CRM covers calling, email, and automation at a low price. Its follow-up plans are called cadences, and they can include emails, calls, WhatsApp messages, and reminders. If you promise to call someone on Thursday, the call appears in your list that day.
 
@@ -572,6 +572,8 @@ folk is a lovely fit if you sell through your network. If you track a lot of dea
 This chart shows the first paid seat for each one, next to Close Essentials at $35:
 
 ![The first paid seat for a team, a month on yearly billing: Close Essentials $35; Omniscient Email $39; Freshsales Growth $9; monday CRM Basic $12; Copper Basic $23; folk Standard $24; Salesflare Growth $29; Attio Plus $35 for each added user, after $40 for the workspace and first user. HubSpot, Pipedrive and Zoho CRM list their paid prices on their own sites, and Nutshell lists $13 per user a month.](seat-prices.svg)
+
+The chart doesn't give a figure for Zoho CRM, which starts at $14 on Standard.
 
 The first plan often leaves out automated follow-up. With it included, four people would pay this each month, billed yearly:
 

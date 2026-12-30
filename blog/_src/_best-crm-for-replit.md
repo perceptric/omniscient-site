@@ -252,7 +252,7 @@ Omniscient is a good fit if your apps depend on complete customer data and your 
 ### 5. Zoho CRM
 
 - **Best for:** Teams of ten or so on a tight budget
-- **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
+- **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
 Zoho CRM is a full sales CRM with forecasting, workflows and calling at a low price. It measures API use in credits. Most requests cost one, and larger ones cost more: converting a lead costs five, and sending an email costs 20.
 

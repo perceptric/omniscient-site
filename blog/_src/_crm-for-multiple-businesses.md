@@ -349,7 +349,7 @@ Here are HubSpot's main features:
 
 **Cons**
 
-- **Follow-ups need Professional:** Automated sequences start from $100 a seat, plus $1,500 for onboarding.
+- **Follow-ups need Professional:** Automated sequences cost $90 to $100 a seat, plus $1,500 for onboarding.
 - **Two users on Free:** A team of seven needs a paid plan from the start.
 - **Unclear support for several brands:** You'll need to ask sales what your plan allows.
 

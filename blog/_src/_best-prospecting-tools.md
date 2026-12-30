@@ -255,7 +255,7 @@ Clay is best for people who'd rather send eleven precise emails than 500 general
 ### 7. HubSpot
 
 - **Best for:** Companies that already have many contacts
-- **Pricing:** Free is [$0 for two users](https://www.hubspot.com/products/sales). Starter is from $20 per seat a month, Professional from $100 and Enterprise from $150
+- **Pricing:** Free is [$0 for two users](https://www.hubspot.com/products/sales). Starter is from $20 per seat a month, Professional $90 to $100 and Enterprise from $150
 
 HubSpot is a CRM, and its prospecting agent works with the contacts you already have. It watches for signals such as website visits and funding, scores accounts, researches them and drafts an email for each.
 
@@ -279,7 +279,7 @@ Here are HubSpot's main features for prospecting:
 **Cons**
 
 - **Needs an active database:** It has less to work with if your CRM is nearly empty.
-- **Sequences are on Professional:** That's about $100 a seat, plus $1,500 for onboarding.
+- **Sequences are on Professional:** That's $90 to $100 a seat, plus $1,500 for onboarding.
 - **The total can grow:** 200 recommended leads cost $200 on top of your seats.
 
 HubSpot makes sense if you have website visitors, newsletter readers or old leads you haven't contacted. If you're starting from nothing, choose Apollo or Omniscient and build a list first.

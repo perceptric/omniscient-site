@@ -50,7 +50,7 @@ Less Annoying CRM | lessannoyingcrm.com | Not listed | [$45](https://www.lessann
 Kommo | kommo.com | Not listed | [$75](https://www.kommo.com/pricing/) | WhatsApp and Instagram
 Pipedrive | pipedrive.com | Not listed | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Big trips with many versions
 HubSpot | hubspot.com | Not listed | [$60](https://www.hubspot.com/products/sales) | Getting inquiries online
-Zoho CRM | zoho.com | Not listed | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | Starting for free
+Zoho CRM | zoho.com | Not listed | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Starting for free
 Omniscient | tryomniscient.com | No | [$117](/pricing/) | Company retreats and groups
 ```
 
@@ -243,7 +243,7 @@ HubSpot is a good choice if your website already brings in inquiries or you plan
 ### 6. Zoho CRM
 
 - **Best for:** Three people and no budget
-- **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
+- **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
 Zoho CRM is a general CRM that you can shape to your business. It has no travel features, but the basics adapt well. You could treat each trip as a deal, name it after the client, destination and month, and use the closing date for the final payment.
 

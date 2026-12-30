@@ -57,7 +57,7 @@ HubSpot | hubspot.com | Its own plugin | [$60](https://www.hubspot.com/products/
 Jetpack CRM | jetpackcrm.com | It is a plugin | [$0 to start](https://jetpackcrm.com/pricing/) | Quotes and invoices
 FluentCRM | fluentcrm.com | It is a plugin | [$0 to start](https://wordpress.org/plugins/fluent-crm/) | Newsletters
 Pipedrive | pipedrive.com | Form plugin or Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Following up on quotes
-Zoho CRM | zoho.com | Its own plugin | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | A tight budget
+Zoho CRM | zoho.com | Its own plugin | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | A tight budget
 Omniscient | tryomniscient.com | Webhook | [$117](/pricing/) | Finding business customers
 Nutshell | nutshell.com | Zapier, included | [$39](https://www.nutshell.com/pricing) | Help with the setup
 Attio | attio.com | Zapier | [$0](https://attio.com/pricing) | Making it your own
@@ -211,7 +211,7 @@ If you send a lot of quotes, Pipedrive is the strongest tool here for following 
 ### 5. Zoho CRM
 
 - **Best for:** Teams of three that need a free CRM
-- **Pricing:** Free for three users, then Standard is $14 per user a month billed yearly
+- **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
 
 Zoho CRM is a full sales CRM with a free plan for three people. It also has a free WordPress plugin that puts forms on your site and turns the answers into leads. The plugin works with Contact Form 7, so you may be able to keep the form you have.
 
