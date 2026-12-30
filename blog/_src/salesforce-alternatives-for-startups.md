@@ -152,7 +152,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Startups that get their leads from marketing
 - **Pricing:** Free for two users, then [from $20 per seat a month](https://www.hubspot.com/pricing/sales). Professional is $90 to $100, depending on how you pay
 
-HubSpot combines marketing, sales and support in one system. When someone fills in a form on your website and a rep calls them, both events appear on the same contact. In Salesforce, you'd often set up more than one product to get there.
+HubSpot combines marketing, sales and support in one system. When someone fills in a form on your website and a rep calls them, both events appear on the same contact, so you can see which marketing leads to real conversations.
 
 Its AI assistant, Breeze, can research a company, suggest questions for a call or plan your day. It also shows what information it used, which makes the answer easier to judge:
 
@@ -575,7 +575,7 @@ The folkX extension sits next to a person's LinkedIn profile, showing what you a
 Here are folk's main features:
 
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Unlimited contacts:** on every plan
 - **Pipeline views:** a board of your contacts, on every plan
 - **MCP:** search and update folk from Claude or ChatGPT, on every plan
@@ -667,7 +667,7 @@ And here's how some of the first paid plans look next to Salesforce:
 
 Staying is sometimes the better choice. If you're fairly sure you'll need Salesforce again in three years, moving away and back will cost more than the setup work does now.
 
-The lower plans are also more capable than their reputation suggests. Free Suite costs $0 and connects to Gmail or Outlook. Starter Suite covers sales, service, marketing and commerce for $25, with Slack included. There are many consultants and apps to help you, too.
+The lower plans are also more capable than their reputation suggests. Free Suite costs $0 and connects to Gmail or Outlook. Starter Suite covers sales, service, marketing and commerce for $25, with Slack included. It also has an AI assistant, plus written summaries of video calls. There are many consultants and apps to help you, too.
 
 This table can help you decide:
 

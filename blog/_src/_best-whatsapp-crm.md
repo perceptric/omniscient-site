@@ -379,7 +379,7 @@ You keep replying from your phone as usual. Before you call a builder, you can o
 
 Here are folk's main features:
 
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Unlimited contacts:** on every plan
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
 - **Pipeline views:** a board of your contacts, on every plan

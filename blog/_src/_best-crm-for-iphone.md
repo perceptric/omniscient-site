@@ -66,6 +66,8 @@ Omniscient | tryomniscient.com | In the browser | A browser | [$156](/pricing/) 
 
 ![Monthly price for four people: Nutshell $52, HubSpot $80, Copper $92, folk $96, Attio $145, Omniscient $156](/assets/blog/best-crm-for-iphone/four-people.svg)
 
+The chart leaves out Pipedrive and Zoho CRM. Four people pay $56 a month for Zoho CRM's Standard plan.
+
 ### 1. Pipedrive
 
 - **Best for:** People who go from one visit to the next
@@ -173,7 +175,7 @@ Here are Nutshell's main features:
 
 - **Automation starts on Pro:** Call summaries and sales automation cost $42 a user.
 - **Lead limit on Foundation:** It holds 100 open leads.
-- **Short track record:** The app is only a few months old, so test your most common tasks before you commit.
+- **Short track record:** The rebuilt app is only a few months old, so test your most common tasks before you commit.
 
 Nutshell is the best value here for iPad users. Four people pay $52 a month on Foundation, or $100 on Growth if you need more open leads. Teams that often work without a signal should choose Pipedrive or Zoho CRM, which both list offline use.
 
@@ -191,7 +193,7 @@ The app was released in June 2026 and is only for iPhone. On an iPad, you'd use 
 Here are folk's main features:
 
 - **Call recording:** from the mobile app, with a transcript and summary, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Unlimited contacts:** on every plan
 - **Pipeline views:** a board of your contacts, on every plan
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
@@ -246,7 +248,7 @@ Here are Zoho CRM's main features:
 - **Free plan stops at three users:** A team of four has to pay.
 - **No card scanner listed:** The App Store page doesn't mention one.
 
-Zoho CRM offers much of what Pipedrive's app does and supports older phones. Four people pay $56 a month on Standard. Choose it if budget matters and someone can spend an afternoon on settings. If you collect a lot of business cards, look at folk or Copper.
+Zoho CRM offers much of what Pipedrive's app does and supports older phones. Four people pay $56 a month on Standard. Choose it if budget matters and someone can spend time on the settings. If you collect a lot of business cards, look at folk or Copper.
 
 ### 6. Copper
 

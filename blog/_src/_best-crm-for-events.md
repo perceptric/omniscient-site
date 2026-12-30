@@ -202,7 +202,7 @@ The folkX extension saves new people from LinkedIn, Gmail or any website. WhatsA
 
 Here are folk's main features:
 
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
 - **Unlimited contacts:** on every plan
 - **Pipeline views:** a board of your contacts, on every plan

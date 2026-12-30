@@ -43,7 +43,7 @@ col: CRM | [= HubSpot, Less Annoying CRM]
 - You set up renewals yourself
 ```
 
-If you still track dues in a spreadsheet, start with membership software, because it'll save your team the most time. If dues already run smoothly and you need more members or sponsors, a CRM is the better investment.
+If you still track dues in a spreadsheet, start with membership software, because it takes over the routine work of payments and reminders. If dues already run smoothly and you need more members or sponsors, a CRM is the better investment.
 
 ## What to look for in a membership CRM
 
@@ -70,7 +70,7 @@ Salesforce | salesforce.com | With extra setup | [$75/month](https://www.salesfo
 
 ![Monthly price for an association office: Zoho CRM $0, Omniscient for one person $39, Less Annoying CRM $45, HubSpot $60, Salesforce $75, Glue Up from $250](/assets/blog/best-crm-for-membership-organizations/office.svg)
 
-WildApricot and Glue Up cost more, and they also do much more of the administration. With a general CRM, you'll still need a way to take payments.
+WildApricot isn't in the chart, and it's $154 a month for 500 contacts. It and Glue Up cost more, and they also do much more of the administration. With a general CRM, you'll still need a way to take payments.
 
 ### 1. WildApricot
 
@@ -109,7 +109,7 @@ Here are WildApricot's main features:
 - **Large gap between sizes:** After 500 contacts, the next step is 2,000.
 - **Limited for sponsorship sales:** It's designed around members, so a CRM will do more for winning sponsors.
 
-WildApricot is the best place to start for most clubs and small associations. With 400 members, you'd need the 500-contact size, at $154 a month, or $138.60 if you pay for a year. Chambers with staff and several chapters should compare Glue Up.
+WildApricot is the best place to start for clubs and small associations run by volunteers. With 400 members, you'd need the 500-contact size, at $154 a month, or $138.60 if you pay for a year. Chambers with staff and several chapters should compare Glue Up.
 
 ### 2. Glue Up
 
@@ -191,9 +191,9 @@ Choose HubSpot if growing your membership is the main goal and dues are already 
 - **Best for:** Offices that keep in touch with members personally
 - **Pricing:** $15 per user a month, plus tax
 
-Less Annoying CRM is a simple contact manager that you can adapt for members in a short time. Add one field for the renewal month and another for the last event they attended. You can then list everyone who renews in March and hasn't come to anything recently, and start calling.
+Less Annoying CRM is a simple contact manager that you can adapt for members. Add one field for the renewal month and another for the last event they attended. You can then list everyone who renews in March and hasn't come to anything recently, and start calling.
 
-A daily email reminds you who's due a follow-up. There's little automation, which suits an office that prefers to call people itself.
+A daily email reminds you who's due a follow-up. Its feature page doesn't list automatic emails, so it suits an office that prefers to call people itself.
 
 Here are Less Annoying CRM's main features:
 
@@ -211,14 +211,14 @@ Here are Less Annoying CRM's main features:
 
 **Pros**
 
-- **Easy for volunteers:** Most people can learn the basics in an evening.
+- **One page per member:** Notes, emails and follow-ups sit together, so a new volunteer can catch up before a call.
 - **Everything in one plan:** You don't need to compare tiers or budget for upgrades.
 - **Free phone support:** Helpful when a new committee takes over.
 
 **Cons**
 
 - **No payments or events:** Its feature page doesn't mention either, so you'd use another tool.
-- **Renewal letters are manual:** You'd write and send them yourself.
+- **Automatic renewal letters aren't listed:** Plan to write and send them yourself.
 - **Per-user pricing:** Ten volunteers would cost $150 a month, about the same as WildApricot's 500-contact size.
 
 Less Annoying CRM suits a small office where staff know most members by name. Three people pay $45 a month before tax. If renewals already take up too much of your week, WildApricot will help you more.
@@ -322,7 +322,7 @@ Salesforce is a large, customizable CRM that can bring policy, events, training 
 
 Its Power of Us program gives approved nonprofits 10 licenses at no cost. In the US, applicants need a 501(c)(3) or 501(c)(4) letter. Many chambers and trade associations are 501(c)(6), so read the eligibility rules before you rely on it.
 
-Even with free licenses, plan a budget for setup. Configuring the system and training people is usually the larger expense.
+Even with free licenses, plan a budget for setup. Configuring the system and training people can cost more than the licenses.
 
 Here are Salesforce's main features:
 
@@ -351,7 +351,7 @@ Salesforce is worth evaluating if you have several departments and a budget for 
 
 ## How to notice members who are drifting away
 
-Members often stop taking part well before they decide not to renew. A 20-minute check each month helps you find them early, and you can do it in any of these tools or on paper:
+Members may stop taking part well before they decide not to renew. A 20-minute check each month helps you find them early, and you can do it in any of these tools or on paper:
 
 ```graphic
 kind: rows
@@ -364,7 +364,7 @@ Joined in the last 90 days | [~ New] | Introduce them to two people
 Their contact person left | [- Urgent] | Find the new person this week
 ```
 
-The last row is easy to miss. A company may hold the membership, but one person usually attends the events and reads your emails. When they change jobs, your invitations go unanswered, and nobody left at the company knows what the membership is for.
+The last row is easy to miss. A company may hold the membership, while just one person attends the events and reads your emails. When they change jobs, your invitations go unanswered, and the people still at the company may not know what the membership is for.
 
 When you call someone who's become inactive, you could begin like this:
 
@@ -403,7 +403,7 @@ A: It's software that keeps your members, renewals, events and conversations tog
 Q: What's the best free CRM for a membership organization?
 A: Zoho CRM is free for three people and HubSpot is free for two. You'd need to set up renewals yourself and find a way to collect dues.
 Q: How much does membership software cost?
-A: WildApricot starts at $66 a month for 100 contacts and is $154 for 500. Glue Up starts at $3,000 a year. General CRMs on this list go from free to about $25 a person on their first paid plan, and more for bigger plans.
+A: WildApricot starts at $66 a month for 100 contacts and is $154 for 500. Glue Up starts at $3,000 a year. General CRMs on this list go from free to $39 a person on their first paid plan, and more for bigger plans.
 Q: Do nonprofits get a discount on CRMs?
 A: Some do. HubSpot takes 40% off Professional and Enterprise for registered nonprofits that are new customers. Salesforce gives approved nonprofits 10 licenses at no cost. Check the eligibility rules, because not every association qualifies.
 Q: How do you keep members from leaving?

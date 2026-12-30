@@ -295,6 +295,12 @@
       "claim": "Five people a month: Zoho CRM Standard $70 and Professional $115, Salesflare Growth $145 and Pro $245, monday CRM Pro $140",
       "status": "math",
       "evidence": "5x14, 5x23, 5x29, 5x49, 5x28"
+    },
+    {
+      "id": "sf-starter-ai",
+      "claim": "Salesforce Starter Suite ($25) includes the Agentforce Coworker assistant and AI that transcribes and summarizes video calls",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/small-business/starter/ (read December 30, 2026)"
     }
   ]
 }

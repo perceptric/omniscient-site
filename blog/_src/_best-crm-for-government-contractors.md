@@ -249,7 +249,7 @@ Here are HubSpot's main features:
 **Pros**
 
 - **Free for two people:** You can put the budget toward certifications and travel first.
-- **Quick to start:** Basic stages and tasks can be set up in an afternoon.
+- **Easy to adapt:** You can rename the stages and add your own fields, such as the agency.
 - **Complete email history:** Past messages with a contact are saved on their page.
 
 **Cons**
@@ -351,7 +351,7 @@ monday CRM is an affordable way to organize your next bid, at $60 a month for fi
 
 ## How to decide whether to bid
 
-A losing proposal takes as much work as a winning one. Before anyone starts writing, spend ten minutes on these questions:
+A losing proposal can take as much work as a winning one. Before anyone starts writing, spend ten minutes on these questions:
 
 ```graphic
 kind: rows

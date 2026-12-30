@@ -383,7 +383,7 @@ Here are folk's main features:
 
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
 - **Email sequences:** automated follow-ups, from Premium
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Deals and custom objects:** from Premium
 - **Call recording:** from the mobile app, with a transcript and summary, on every plan
 - **Unlimited contacts:** on every plan

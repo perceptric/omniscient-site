@@ -171,7 +171,7 @@ That works well for recruiters, scouts and angel investors who look after a wide
 Here are folk's main features:
 
 - **folkX extension:** saves people from LinkedIn, Gmail and other websites, on every plan
-- **Email, calendar and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Unlimited contacts:** on every plan
 - **Call recording:** from the mobile app, with a summary, on every plan
 - **Deals and custom objects:** from Premium

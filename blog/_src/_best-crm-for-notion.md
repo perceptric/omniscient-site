@@ -194,7 +194,7 @@ The Notion connection runs through Zapier. For example, a new company in folk ca
 
 Here are folk's main features:
 
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Unlimited contacts:** on every plan
 - **Pipeline views:** a board of your contacts, on every plan
 - **Deals and custom objects:** from Premium

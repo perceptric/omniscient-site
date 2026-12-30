@@ -271,7 +271,7 @@ Here are Apollo.io's main features:
 - **Deal pipelines:** track deals next to your outreach
 - **CRM connections:** works with Salesforce and HubSpot
 - **Outlook and other email providers:** on paid plans
-- **Call recording:** on every plan, with more minutes from Professional
+- **Call recording:** the included minutes depend on your plan, and Apollo suggests Professional for teams that need it
 - **AI notes on your calls:** from Professional
 
 **Pros**
@@ -461,7 +461,7 @@ Here are folk's main features:
 
 - **folkX extension:** save contacts from LinkedIn, Gmail and any website, on every plan
 - **Unlimited contacts:** on every plan
-- **Email, calendar and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Pipeline views:** a board of your contacts, on every plan
 - **Call recording:** from the mobile app, with a transcript and summary, on every plan
 - **MCP:** search and update folk from Claude or ChatGPT, on every plan

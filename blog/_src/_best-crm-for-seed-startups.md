@@ -285,7 +285,7 @@ You can group people however you like. The browser extension saves contacts from
 Here are folk's main features:
 
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Deals and custom objects:** from Premium
 - **Email sequences:** automated follow-ups, from Premium
 - **Unlimited contacts:** on every plan

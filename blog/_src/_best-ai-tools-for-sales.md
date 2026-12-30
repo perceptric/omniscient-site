@@ -148,7 +148,7 @@ Here are Apollo's main features:
 - **Contact database:** search for people and companies to sell to
 - **Email campaigns:** on every plan, though Free only sends from Gmail
 - **Shared credits:** use them for emails and phone numbers, on every plan
-- **Call recording:** from Professional
+- **Call recording:** the included minutes depend on your plan, and Apollo suggests Professional for teams that need it
 - **Outlook and other email providers:** on paid plans
 - **AI notes on your calls:** from Professional
 

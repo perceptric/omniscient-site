@@ -37,14 +37,14 @@ What changes | {salesforce.com} Salesforce | {tryomniscient.com} Omniscient
 The team needs a new field | [~ Your admin] adds it, with its page layout | A manager adds it in settings
 A buyer adds seats on a call | Your rep updates the field | [+ Otto suggests it on Pro], and your rep accepts
 A manager wants a Slack alert | [~ A flow], from Pro Suite up | A workflow, on every plan
-Each region needs its own approvals | [+ Your admin builds them] | [- Fewer ways to do this]
+Each region needs its own approvals | [+ Your admin builds them], from Core up | [- Fewer ways to do this]
 ```
 
 ## What is Salesforce?
 
 Salesforce is a large CRM platform for sales, customer service, marketing and commerce. Nearly every part of it can be customized, which is the main reason bigger companies choose it.
 
-Say your company opens in three new regions, and each one has its own rules for approving large discounts. An admin can build that process in Salesforce, so each quote goes to the right manager automatically. If your work involves rules like these, the extra depth is worth paying for.
+Say your company opens in three new regions, and each one has its own rules for approving large discounts. From the Core plan up, an admin can build that process in Salesforce, so each quote goes to the right manager automatically. If your work involves rules like these, the extra depth is worth paying for.
 
 Here are Salesforce's main features:
 
@@ -52,6 +52,8 @@ Here are Salesforce's main features:
 - **Gmail and Outlook integration:** on every plan
 - **Automatic sync:** emails, events, and contacts, on Starter
 - **Slack:** included with Starter at no extra cost
+- **Agentforce Coworker:** an AI assistant that drafts emails and updates records, from Starter
+- **Video call summaries:** AI transcripts and summaries, on Starter
 - **Mobile app:** from Starter
 - **Quotes and forecasting:** from Pro Suite
 - **Flow Builder:** for automations, with 5 flows on Pro Suite
@@ -66,7 +68,7 @@ The full [Salesforce review](/blog/salesforce-review/) covers each of these in m
 ### Pros
 
 - **Adapts to complex processes:** An admin can build approvals, rules and page layouts around the way your company works.
-- **Good value at the entry level:** Starter Suite covers sales, service, marketing and commerce, plus Slack, for $25 a user. You can pay monthly.
+- **Good value at the entry level:** Starter Suite covers sales, service, marketing and commerce, plus Slack, an AI assistant and video call summaries, for $25 a user. You can pay monthly.
 - **Room to grow:** Commissions, territory maps and sales planning are available on Max.
 - **A large marketplace:** AgentExchange has thousands of apps and agents to add.
 
@@ -75,7 +77,7 @@ The full [Salesforce review](/blog/salesforce-review/) covers each of these in m
 - **It needs an owner:** Many teams rely on an admin or a partner to set it up and maintain it.
 - **A large jump after Starter:** Quotes, forecasting and automations start on Pro Suite, at $100 a user, billed yearly.
 - **Only five flows on Pro Suite:** That limit covers the whole company.
-- **AI starts on Core:** Most built-in AI needs the $195 plan, and the sales agents cost extra until Max.
+- **Advanced AI costs more:** Deal scoring and call insights need Core, at $195 a user, and the sales agents are a paid extra until Max.
 
 ## What is Omniscient?
 
@@ -120,7 +122,7 @@ You can adjust the CRM to fit your business as well. If you need to track someth
 - **Works without an admin:** Otto prepares the first setup, and a manager can change fields and workflows later.
 - **Leads and outreach included:** The $39 plan, billed yearly, has lead lists, unlimited outreach emails and automatic follow-ups.
 - **Workflows on every plan:** Automations don't require a move to a higher tier.
-- **Suggested deal updates:** On Pro, Otto proposes changes after a call and shows what the buyer said.
+- **Suggested deal updates:** On Pro, Otto proposes changes from your calls and emails and shows what the buyer said.
 
 ### Cons
 
@@ -138,10 +140,10 @@ Many Salesforce features depend on the plan, so choose one plan on each side bef
 | Setup | Made to be shaped by an admin or partner | Ready on day one, no admin needed |
 | Pipeline | On every plan, with a forecast from Pro Suite | On every plan, with a forecast on Pro |
 | Email | Gmail and Outlook on every plan, with automatic sync on Starter | Gmail, Outlook, and your calendar on every plan |
-| Call notes | From Core | On Pro |
+| Call notes | Video call transcripts and summaries from Starter, with deeper call insights from Core | On Pro, with suggested deal updates |
 | Finding leads | Agentforce for Sales, from $150 a user on top of Core or Advanced, or included in Max | Lead lists on every plan |
 | Automations | From Pro Suite, with 5 flows | Workflows on every plan |
-| AI | From Core, and agents use credits | Included in the seat price, with Ask Otto on Pro |
+| AI | An assistant from Starter, and agents that use credits from Core | Otto finds leads and writes emails on every plan, with Ask Otto on Pro |
 | Service and marketing | Yes | No |
 | Connects to AI tools | Works from Slack, Teams, ChatGPT, and Claude, plus a big API | MCP for Claude, ChatGPT, and Cursor, plus a REST API with webhooks |
 
@@ -176,22 +178,26 @@ You also get a brief before each meeting. In this one, Otto noticed that the cus
 
 ### Agentforce vs Otto
 
-Salesforce has the broader set of AI features. Agentforce can research prospects, follow up with leads, prepare deals and flag risks. Nearly all of it starts on Core, at $195 a user:
+Salesforce has the broader set of AI features. On Starter Suite, [Agentforce Coworker](https://www.salesforce.com/small-business/starter/) answers questions from your records, drafts emails and updates a record once you confirm. Starter can also transcribe and summarize your video calls. Pro Suite includes the same AI.
+
+Agentforce for Sales goes further. Its agents can research prospects, follow up with leads, prepare deals and flag risks, and they're sold for Core and up. Here's how the AI is split across the plans:
 
 | Salesforce AI | Starter Suite | Pro Suite | Core | Advanced | Max |
 |---|---|---|---|---|---|
-| Built-in AI and Agentforce skills | | | Yes | Yes | Yes |
+| Agentforce Coworker assistant | Yes | Yes | See note | See note | Yes |
+| Deal scoring and call insights | | | Yes | Yes | Yes |
 | Flex Credits per org | | | 500,000 | 1 million | 2.75 million a year |
 | Agentforce for Sales | | | To buy | To buy | Yes |
-| Agentforce Coworker | | | | | Yes |
 
-The agents run on credits. Some are included with your plan, and you buy more when they run out:
+Salesforce lists Coworker as part of Starter Suite, Pro Suite and Max. For Core and Advanced, ask whether it's included in your quote.
+
+The agents run on credits. Core and the plans above it include some, and you buy more when they run out:
 
 ![How Salesforce charges for Agentforce: Salesforce Foundations is free to start; Flex Credits cost $500 per 100,000 credits, paid per action; Conversations cost $2 each for customer-facing agents; Core, Advanced and Max include 500,000, 1 million and 2.75 million Flex Credits per org](/assets/blog/salesforce-review/agentforce.svg "How Salesforce charges for Agentforce")
 
 You can try Agentforce for free with Salesforce Foundations. That's a sensible first step before you give an agent a large list, because you can see how it handles a small one. Check [the current credit prices](https://www.salesforce.com/agentforce/pricing/) as well.
 
-Omniscient has one agent, Otto, and it's included in the seat price. On Pro, you can ask about any deal. Here, Otto reviews the ones closing soon and offers to correct an amount that's out of date:
+Omniscient has one agent, Otto. It works on lead lists and emails on every plan, and on Pro you can ask it about any deal. Here, Otto reviews the ones closing soon and offers to correct an amount that's out of date:
 
 ![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000 with the Confirm button ringed](/assets/blog/product/otto-deals-this-week.webp "This week's deals, and what each one is waiting on")
 
@@ -232,7 +238,7 @@ Plan details are from each vendor's site in December 2026.
 
 These are Salesforce's prices, per user a month:
 
-- **Free Suite:** $0
+- **Free Suite:** $0, for up to two users
 - **Starter Suite:** $25, billed monthly or yearly
 - **Pro Suite:** $100, billed yearly
 - **Core:** $195, billed yearly
@@ -252,8 +258,8 @@ And these are Omniscient's, per seat a month:
 The better price depends on what your team needs:
 
 - **A basic CRM:** Salesforce costs less. Starter saves five people $70 a month over Omniscient Email, although Email also comes with 3,750 verified contacts a month between them.
-- **A forecast:** Salesforce costs less again. Pro Suite is $500 a month and Omniscient Pro is $695, a difference of $2,340 over a year.
-- **A forecast and AI call notes:** Omniscient costs less. Salesforce needs Core for that, at $975 a month, so Omniscient Pro saves $280.
+- **A forecast and call summaries:** Salesforce costs less again. Pro Suite is $500 a month and Omniscient Pro is $695, a difference of $2,340 over a year.
+- **A forecast, deal reviews and insights from calls:** Omniscient costs less. Salesforce needs Core for that, at $975 a month, so Omniscient Pro saves $280.
 
 For twelve people, Starter is $300 a month, Omniscient Email is $468, Pro Suite is $1,200, Omniscient Pro is $1,668, and Core is $2,340.
 
@@ -306,7 +312,7 @@ Think about the next time you'll need a new field or rule in your CRM, and who o
 **If you don't, pick Omniscient.** It's a good fit if:
 
 - Your team has little time for updating the CRM
-- You want leads, call notes, and a forecast in one plan
+- You want leads, suggested deal updates, and a forecast in one plan
 - Your deals happen over email and calls, and people need to look back at them
 
 If your priority is the lowest bill and you only need the basics, Starter Suite at $25 is a good first CRM. Keep in mind that a forecast means moving to $100 a user.
@@ -317,9 +323,9 @@ Salesforce is a great choice for companies that have the people to run it. For f
 Q: What is the difference between Omniscient and Salesforce?
 A: Salesforce is a large platform that an admin or partner sets up for your company, and it covers service and marketing too. Omniscient is a smaller CRM for sales that works without an admin. Its AI agent, Otto, finds leads on every plan, and on Pro it writes up calls and suggests deal updates.
 Q: Is Omniscient cheaper than Salesforce?
-A: It depends on what you need. For five people, Salesforce Starter is $125 a month, and Omniscient Email is $195 with lead lists included. For a forecast, Salesforce Pro Suite is $500 and Omniscient Pro is $695. If you want AI call notes too, Omniscient Pro is cheaper, because Salesforce needs Core at $975.
+A: It depends on what you need. For five people, Salesforce Starter is $125 a month, and Omniscient Email is $195 with lead lists included. For a forecast and call summaries, Salesforce Pro Suite is $500 and Omniscient Pro is $695. If you want deal reviews and insights from calls as well, Omniscient Pro is cheaper, because Salesforce needs Core at $975.
 Q: Is there a free version of Salesforce?
-A: Yes. Free Suite is $0 and covers leads, accounts, contacts and opportunities. The mobile app isn't included. You can also try Salesforce free for 30 days. Omniscient doesn't have a free plan, but there's a 14-day trial of Pro with no credit card.
+A: Yes. Free Suite is $0 for up to two users, and it covers leads, accounts, contacts and opportunities. The mobile app isn't included. You can also try Salesforce free for 30 days. Omniscient doesn't have a free plan, but there's a 14-day trial of Pro with no credit card.
 Q: What data can you move from Salesforce to Omniscient?
 A: Accounts, contacts, leads, opportunities with their stages and owners, and classic notes. Files, tasks, events and custom objects don't come over, so export those first. You can run both until your Salesforce contract ends.
 Q: Which CRM is best for small and mid-sized sales teams?

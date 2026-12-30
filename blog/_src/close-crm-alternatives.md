@@ -134,7 +134,7 @@ It also suggests updates to the deal based on what was said. In the example belo
 kind: quote
 # The buyer names a month, the close date follows
 who: Buyer | Video call
-say: We like it. ==The budget gets signed off in March==, so I can't do anything before then.
+say: We like it. ==The budget gets signed off in March==, so we can't do anything before then.
 set: Close date | Jan 31 | Mar 31
 ```
 
@@ -544,7 +544,7 @@ Here are folk's main features:
 
 - **Call recording:** from the mobile app, with a transcript and summary, on every plan
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Unlimited contacts:** on every plan
 - **Pipeline views:** a board of your contacts, on every plan
 - **MCP:** search and update folk from Claude or ChatGPT, on every plan

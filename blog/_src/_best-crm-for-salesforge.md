@@ -190,7 +190,7 @@ The connection goes one way. folk's page describes importing a group into Salesf
 Here are folk's main features:
 
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Pipeline views:** a board of your contacts, on every plan
 - **Deals and custom objects:** from Premium
 - **Unlimited contacts:** on every plan

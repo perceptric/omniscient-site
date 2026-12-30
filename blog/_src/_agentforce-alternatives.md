@@ -299,7 +299,7 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **No fee per action:** Agents are part of the seat, so a busy month doesn't raise the bill.
+- **AI comes with the seat:** Every agent is part of the plan, so you don't buy them one by one.
 - **Nothing to build:** The agents already know their jobs, and you describe the buyer in plain words.
 - **CRM included:** Leads, replies and deals are kept on the same records.
 

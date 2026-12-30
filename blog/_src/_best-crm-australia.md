@@ -11,11 +11,11 @@ summary: "The 8 best CRMs for small businesses in Australia, with where your dat
 
 # 8 Best CRMs for Small Business in Australia (2027)
 
-Most CRMs are made overseas, so an Australian business has a few extra questions to answer before it signs up. Is the price in US dollars? Can the data stay here? Does it work with Xero? The answers aren't always easy to find on a vendor's website.
+Many CRMs are made overseas, so an Australian business has a few extra questions to answer before it signs up. Is the price in US dollars? Can the data stay here? Does it work with Xero? The answers aren't always easy to find on a vendor's website.
 
 This guide brings them together for 8 CRMs that suit small businesses in Australia. For each one, you'll find its data location, how it connects to Xero, the main features, the pros and cons, and the monthly price for a team of four.
 
-The strongest options for most small businesses are:
+Three good places to start:
 
 - **HubSpot** for online inquiries, with a Sydney data center and a Xero connection
 - **Capsule** for a simple CRM that shows Xero invoices beside each customer
@@ -70,6 +70,8 @@ Attio | attio.com | Free for three seats | [US$145](https://attio.com/pricing) |
 
 ![Monthly price in US dollars for a team of four: monday CRM $60, Capsule $72, HubSpot $80, Attio $145, Omniscient $156](/assets/blog/best-crm-australia/four-people.svg)
 
+The chart covers the tools with a US dollar price for this team, apart from Zoho CRM, which is US$56 on Standard.
+
 ### 1. HubSpot
 
 - **Best for:** Small businesses that get inquiries online
@@ -104,7 +106,7 @@ Here are HubSpot's main features:
 
 - **US dollar pricing:** The prices on the pages we read weren't in Australian dollars, so your cost will move with the exchange rate.
 - **Expensive next step:** Professional is US$90 to US$100 a seat, plus US$1,500 for onboarding.
-- **More features than most small teams need:** Finding your way around takes longer than it does in Capsule.
+- **More than a small team may need:** It covers marketing and support as well as sales, so there's more to find your way around than in Capsule.
 
 HubSpot is the best starting point if customers find you through your website. Four people pay US$80 a month on Starter. If your work comes mostly from repeat customers and referrals, Capsule is simpler for a similar price.
 
@@ -113,11 +115,11 @@ HubSpot is the best starting point if customers find you through your website. F
 - **Best for:** Keeping your data here on a small budget
 - **Pricing:** Free for three users, then Standard is US$14 per user a month, billed yearly
 
-Zoho CRM is a customizable CRM with one of the lowest prices on this list. Its first paid plan already includes automatic follow-ups, sales forecasts and built-in calling.
+Zoho CRM is a customizable CRM with a low starting price. Its first paid plan already includes automatic follow-ups, sales forecasts and built-in calling.
 
 It also gives the clearest answer on data. Zoho lists its main Australian data center in Sydney and a second one in Melbourne. Your account's location depends on the country you choose at sign-up, so check that field carefully.
 
-There are a lot of settings, so expect to spend a weekend on setup before your team starts.
+There are a lot of settings, so set aside time for setup before your team starts.
 
 Here are Zoho CRM's main features:
 
@@ -171,7 +173,7 @@ Here are Capsule's main features:
 **Pros**
 
 - **Payment details in view:** Anyone who speaks to a customer can see whether an invoice is outstanding.
-- **Quick to learn:** The small set of features means most people can use it after a short introduction.
+- **Built around the basics:** Contacts, sales and tasks are the core, so there's less to set up than in Zoho CRM.
 - **Follows the job:** Project boards are included, so you may not need separate software.
 
 **Cons**
@@ -187,7 +189,7 @@ Capsule is the easiest match for a small business that runs on Xero. Four people
 - **Best for:** Companies that plan to grow a lot
 - **Pricing:** Starter Suite is A$35 per user a month, and Pro Suite is A$140, billed yearly
 
-Salesforce is the largest and most customizable CRM on this list. It also publishes Australian prices, which makes budgeting simpler. Starter Suite is A$35 whether you pay monthly or yearly.
+Salesforce is a large, customizable CRM that can grow with a company. It also publishes Australian prices, which makes budgeting simpler. Starter Suite is A$35 whether you pay monthly or yearly.
 
 Starter covers leads, customers and marketing emails. Quotes and forecasts need Pro Suite, at four times the price, and you'll probably want someone to manage the system by then.
 
@@ -213,7 +215,7 @@ Here are Salesforce's main features:
 **Cons**
 
 - **Quotes aren't on Starter:** A business that quotes every job will need Pro Suite.
-- **Help is usually needed:** Larger setups tend to involve a consultant.
+- **You may need help:** A larger setup can call for an administrator or a consultant.
 - **Xero goes through Zapier:** We didn't find a direct connection.
 
 Salesforce is worth considering if you expect to have around 50 people in a few years. Four people pay A$140 a month on Starter Suite, or A$560 on Pro Suite. A business that plans to stay small will be better off with Capsule or HubSpot.
@@ -334,7 +336,7 @@ Here are monday CRM's main features:
 
 - **Sales and delivery together:** The job keeps the customer's details from quote to completion.
 - **Free viewers:** Contractors or staff who only need to check progress don't need a seat.
-- **Low entry price:** Only Zoho CRM costs less per month for this team of four.
+- **Low entry price:** Of the US dollar totals in the table, only Zoho CRM's is lower for this team.
 
 **Cons**
 
@@ -351,7 +353,7 @@ Choose monday CRM if coordinating the work is your biggest challenge. Five seats
 
 Attio is a modern CRM that suits software and service startups. You connect your email, and it creates your contacts and companies from your messages. From there, you can shape the fields, lists and views around the way you sell.
 
-It isn't designed for trades. There are no job sheets or scheduling tools for work on site.
+It isn't aimed at trades. Its pricing page doesn't list job sheets or scheduling tools for work on site.
 
 Here are Attio's main features:
 
@@ -391,7 +393,7 @@ The weeks before June 30 can be busy, because some customers prefer to spend thi
 5. July: Mark who to call in spring, and set the reminders straight away.
 ```
 
-Week three often brings the best return. If you find 40 old quotes and three of them become jobs, that's new work without any advertising.
+Week three can bring a good return. If you find 40 old quotes and three of them become jobs, that's new work without any advertising.
 
 A short, friendly call is all you need:
 
@@ -411,7 +413,7 @@ Your CRM can help with both. Add a field for marketing consent with the date it 
 
 ## Which CRM is best for a small business in Australia?
 
-HubSpot suits most small businesses. It's free for two people, your data can stay in Sydney, and it connects to Xero. Capsule is the better choice if you want something simpler, and Zoho CRM has the lowest price with an Australian data center.
+HubSpot is the best choice if customers find you online. It's free for two people, your data can stay in Sydney, and it connects to Xero. Capsule is the better choice if you want something simpler, and Zoho CRM has the lowest price with an Australian data center.
 
 For quoting on the road, look at Pipedrive. For managing the job afterwards, choose monday CRM.
 
@@ -432,7 +434,7 @@ A: Zoho lists data centers in Sydney and Melbourne, and HubSpot lists Sydney. mo
 Q: Which CRM works best with Xero?
 A: Capsule and HubSpot each have their own Xero connection. Pipedrive has an add-on from another company in its marketplace. Salesforce, Attio, Zoho CRM and monday CRM can connect through Zapier.
 Q: Do CRMs charge GST in Australia?
-A: Many overseas companies add it at the end, and Zoho's pricing page says local taxes such as GST are extra. Look at the last step of the checkout before you pay for a year.
+A: Some overseas companies add it at the end, and Zoho's pricing page says local taxes such as GST are extra. Look at the last step of the checkout before you pay for a year.
 ```
 
 ```cta

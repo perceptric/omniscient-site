@@ -213,7 +213,7 @@ Here are folk's main features:
 
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
 - **Pipeline views:** a board of your contacts, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Email sequences:** automated follow-ups, from Premium
 - **API, Zapier, and Make:** from Premium
 - **Deals and custom objects:** from Premium

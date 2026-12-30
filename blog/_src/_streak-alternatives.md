@@ -275,7 +275,7 @@ It syncs Gmail, Outlook and WhatsApp. With the folkX extension, you can save som
 Here are folk's main features:
 
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Unlimited contacts:** on every plan
 - **Pipeline views:** a board of your contacts, on every plan
 - **Call recording:** from the mobile app, with a transcript and summary, on every plan
@@ -378,7 +378,7 @@ Here are Nutshell's main features:
 
 - **Unlimited contacts and storage:** on every plan
 - **Email sync:** on every plan
-- **Calendar sync:** one-way or two-way, with Google and Office 365
+- **Calendar sync:** one-way or two-way, with Google and Microsoft
 - **Web chat, forms, and landing pages:** on every plan
 - **AI chatbot:** on every plan
 - **Activity reports and lead assignment rules:** from Growth
@@ -422,7 +422,7 @@ Here are Less Annoying CRM's main features:
 **Pros**
 
 - **One clear price:** There's no higher plan to be moved to later.
-- **Help by phone for everyone:** That's rare at $15 a user.
+- **Help by phone for everyone:** Support is included in the $15, so you can ask a person when you get stuck.
 - **A useful daily reminder:** Follow-ups arrive in your inbox, which suits people used to working there.
 
 **Cons**
@@ -431,7 +431,7 @@ Here are Less Annoying CRM's main features:
 - **Limited for complex sales:** It's kept simple on purpose, so look elsewhere if you need detailed automation.
 - **Every user pays the same:** People who only look in are charged the full $15.
 
-Less Annoying CRM is a good replacement if you used one Streak pipeline and a few reminders. Six people pay $90 a month plus tax, the second-lowest cost here after Nutshell Foundation. A team with several processes will find it too basic.
+Less Annoying CRM is a good replacement if you used one Streak pipeline and a few reminders. Six people pay $90 a month plus tax, which is less than a third of Streak Pro. A team with several processes will find it too basic.
 
 ### 11. Close
 

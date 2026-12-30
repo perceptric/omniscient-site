@@ -297,7 +297,7 @@ You connect the two with an API key, a long code that lets one tool talk to anot
 Here are folk's main features:
 
 - **API, Zapier, and Make:** from Premium
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Unlimited contacts:** on every plan
 - **Pipeline views:** a board of your contacts, on every plan
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan

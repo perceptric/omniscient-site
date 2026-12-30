@@ -43,7 +43,7 @@ Much of its appeal is the Chrome extension, folkX. When you're looking at someon
 Here are folk's main features:
 
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Unlimited contacts:** on every plan
 - **Pipeline views:** a board of your contacts, on every plan
 - **Group emails:** write to a whole list and see who opened, clicked, or replied, on every plan
@@ -128,7 +128,7 @@ If folkX is part of your routine, Omniscient's Chrome extension covers similar g
 
 - **Finds new buyers for you:** Lead lists and verified work emails are part of every plan, so you don't need a separate database.
 - **Deals on the first plan:** The pipeline board, custom objects and automatic follow-ups are included at $39 a seat, billed yearly.
-- **No AI credits to track:** The CRM's AI comes with the seat, and the monthly allowance applies to verified contacts.
+- **AI help from the first plan:** Otto builds lead lists and writes outreach emails on every plan, including Email.
 - **Works from your calls:** On Pro, Otto suggests deal updates and shows the sentence each one came from.
 
 ### Cons
@@ -151,7 +151,7 @@ The deals row matters most here, because it often decides which folk plan you ne
 | Email | Group emails on every plan, sequences from Premium | Outreach and automated follow-ups on every plan |
 | Deals and custom objects | From Premium | On every plan |
 | Reports | Dashboards from Premium | Reports and forecast on Pro |
-| AI | Assistants and AI fields, with monthly limits | Otto is included in the seat price |
+| AI | Assistants and AI fields, with monthly limits | Otto finds leads and writes emails on every plan, with Ask Otto on Pro |
 | Connects to AI tools | MCP on every plan, API from Premium | MCP and a REST API with webhooks |
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=omniscient-vs-folk&start=crm)**
@@ -236,7 +236,7 @@ Prices are from each vendor's site in December 2026.
 | Second paid plan | Premium, $48 per user a month billed yearly | Multichannel, $79 per seat a month billed yearly, with LinkedIn automation |
 | Third paid plan | Enterprise, from $80 per user a month, yearly billing only | Pro, $139 per seat a month billed yearly |
 | Above that | None | Enterprise, custom price |
-| Extras | Enrichment, AI fields and messages have monthly limits by plan | The CRM's AI is in the seat price |
+| Extras | Enrichment, AI fields and messages have monthly limits by plan | Extra verified contacts are 4 cents each, or 3 cents on Pro |
 | Trial | 14 days, no credit card | 14 days of Pro, no credit card |
 
 If you pay monthly, folk is $30 on Standard and $60 on Premium. Omniscient is $47 on Email, $95 on Multichannel, and $167 on Pro.

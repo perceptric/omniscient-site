@@ -122,7 +122,7 @@ On Pro, a brief before each meeting tells you who's coming, where the deal stand
 - **Lead finding included:** Each seat comes with 750 to 1,500 verified contacts a month, depending on the plan.
 - **Follow-ups on the first plan:** Automated outreach is part of Email, at $39 a seat billed yearly, with no onboarding fee.
 - **Answers you can check:** On Pro, Otto shows the customer's own words behind each fact and each suggested change.
-- **AI in the seat price:** There's no credit balance to manage when you use Otto.
+- **AI outreach from the first plan:** Otto finds leads and writes emails on Email, at $39 a seat billed yearly.
 
 ### Cons
 
@@ -147,7 +147,7 @@ This table compares [HubSpot Sales Hub](https://www.hubspot.com/pricing/sales) w
 | Forecast | From Professional | From Pro |
 | Calling | 500 minutes on Starter, 3,000 on Professional | Not included |
 | Marketing email | Yes, in Marketing Hub | No |
-| Paying for AI | Credits, with some included on each paid plan | Included in the seat price. Extra verified contacts are 3 to 4 cents each |
+| Paying for leads | Credits, with some included on each paid plan | A monthly allowance of verified contacts. Extra ones are 3 to 4 cents each |
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=omniscient-vs-hubspot&start=crm)**
 
@@ -242,7 +242,7 @@ The prospecting agent does more than find a name. It also writes an outreach ema
 
 ![HubSpot's sales workspace showing an AI-written outreach email for a contact, with an associated play, a regenerate button and a Start outreach button](/assets/blog/hubspot-crm-review/hubspot-prospecting.webp "An AI-written outreach email in the sales workspace. Image: HubSpot Knowledge Base")
 
-Omniscient includes the AI in the seat price and counts verified contacts instead. You get 750 a seat each month on Email, 1,000 on Multichannel, and 1,500 on Pro. After that, they're 4 cents each, or 3 cents on Pro.
+For leads, Omniscient counts verified contacts instead. You get 750 a seat each month on Email, 1,000 on Multichannel, and 1,500 on Pro. After that, they're 4 cents each, or 3 cents on Pro.
 
 ## How much do HubSpot and Omniscient cost?
 
@@ -264,7 +264,7 @@ Prices are from each vendor's site in December 2026.
 | Plan with a forecast | Professional, $90 to $100 per seat a month, depending on how you pay | Pro, $139 per seat a month billed yearly |
 | Top plan | Enterprise, from $150 per seat a month | Enterprise, custom price |
 | Onboarding | $1,500 once on Professional, $3,500 once on Enterprise | None |
-| AI | 500, 3,000 or 5,000 HubSpot Credits a month by plan | In the seat price |
+| AI and leads | 500, 3,000 or 5,000 HubSpot Credits a month by plan | 750, 1,000 or 1,500 verified contacts a seat each month by plan |
 | Trial | Free plan instead | 14 days of Pro, no credit card |
 
 ![HubSpot Sales Hub and Omniscient starting prices per seat a month. HubSpot: Free $0 for up to 2 users and 1,000 contacts, Starter from $20 with lower prices for new customers, Professional $90 to $100 by how you pay plus $1,500 onboarding once, Enterprise from $150 plus $3,500 onboarding once. Omniscient, billed yearly: Email $39 with outreach and the pipeline board, Multichannel $79 with LinkedIn, Pro $139 with call notes and the forecast, and Enterprise at a custom price](/assets/blog/omniscient-vs-hubspot/pricing.svg)
@@ -344,7 +344,7 @@ A: HubSpot covers sales, marketing and customer service on one database. Omnisci
 Q: Is Omniscient cheaper than HubSpot?
 A: For automated email follow-ups, yes. They're on the $39 plan, while HubSpot needs Professional at $90 to $100 a seat plus $1,500 for onboarding. For a forecast, HubSpot is cheaper, since Omniscient Pro is $139 a seat. HubSpot is also cheaper for a basic CRM, because it's free for two users and Starter is from $20.
 Q: What makes Ask Otto different from HubSpot's AI?
-A: HubSpot's agents run on credits that expire if you don't use them, while Otto is included in the seat price, with Ask Otto on Pro. Otto also shows you the quote and date behind each fact, so you can check it. HubSpot's Breeze Assistant has an advantage of its own, which is that it's on the free CRM.
+A: HubSpot's agents run on credits that expire if you don't use them. Otto finds leads and writes emails on every plan, with Ask Otto on Pro, and it shows you the quote and date behind each fact, so you can check it. HubSpot's Breeze Assistant has an advantage of its own, which is that it's on the free CRM.
 Q: Can you import HubSpot data into Omniscient?
 A: Yes. You can bring over companies, contacts, pipelines, deals and notes. Omniscient only reads your HubSpot data, so you can use both while you decide. Custom properties, workflows and sequences don't come over.
 Q: Which CRM should you move to when you outgrow a free CRM?

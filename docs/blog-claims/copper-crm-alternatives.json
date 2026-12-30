@@ -1059,12 +1059,6 @@
       "evidence": "7 x $99 = $693 for both"
     },
     {
-      "id": "monday-team-of-7",
-      "claim": "monday CRM for seven seats, billed yearly: Standard $119, Pro $196",
-      "status": "math",
-      "evidence": "7 x $17 = $119; 7 x $28 = $196"
-    },
-    {
       "id": "nutshell-team-of-7",
       "claim": "Nutshell Growth for seven users: $175 a month billed yearly",
       "status": "math",
@@ -1177,6 +1171,18 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "zoho-usd",
+      "claim": "Zoho CRM Standard is $14 a user a month billed annually, so $98 a month for seven; it includes sales forecasting",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser in December 2026, docs/blog-prices.md); 7 x $14"
+    },
+    {
+      "id": "monday-pack-of-7",
+      "claim": "monday CRM sells seats in packs of 3, 5, 10 and up, so seven people buy ten seats: Standard $170 a month, Pro $280, billed yearly",
+      "status": "math",
+      "evidence": "docs/blog-tool-facts.md (https://mondaycrm.ai/pricing); 10 x $17 = $170; 10 x $28 = $280"
     }
   ]
 }

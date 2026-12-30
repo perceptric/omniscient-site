@@ -292,7 +292,7 @@ folk also lists a SOC 2 audit, which should help with your compliance review.
 
 Here are folk's main features:
 
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
 - **Deals and custom objects:** from Premium
 - **Unlimited contacts:** on every plan

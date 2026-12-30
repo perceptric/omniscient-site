@@ -375,7 +375,7 @@ Here are Apollo's main features:
 - **Deal pipelines:** track deals next to your outreach
 - **CRM connections:** works with Salesforce and HubSpot
 - **Outlook and other email providers:** on paid plans
-- **Call recording:** on every plan, with more minutes from Professional
+- **Call recording:** the included minutes depend on your plan, and Apollo suggests Professional for teams that need it
 - **AI notes on your calls:** from Professional
 
 **Pros**
@@ -451,7 +451,7 @@ Two people on Standard pay $48 a month, which is less than one Professional agen
 
 Here are folk's main features:
 
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
 - **Unlimited contacts:** on every plan
 - **Pipeline views:** a board of your contacts, on every plan

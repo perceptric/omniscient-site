@@ -257,7 +257,7 @@ For a Lovable app, the plan matters. Sending signups to folk automatically needs
 Here are folk's main features:
 
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Pipeline views:** a board of your contacts, on every plan
 - **MCP:** search and update folk from Claude or ChatGPT, on every plan
 - **API, Zapier, and Make:** from Premium

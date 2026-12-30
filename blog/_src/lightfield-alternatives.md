@@ -367,7 +367,7 @@ Monaco makes sense if you have funding and few contacts. If your team already ha
 
 Apollo.io helps at an earlier stage than Lightfield. It's a contact database with email campaigns, so its strength is finding buyers and getting the first meeting.
 
-You search for the job titles and companies you sell to, save the right people, and add them to a sequence. After that first meeting, it does less for you. Some call recording is on every plan, but AI notes start on Professional, where six seats cost $474 a month.
+You search for the job titles and companies you sell to, save the right people, and add them to a sequence. After that first meeting, it does less for you. How much call recording you get depends on the plan, and AI notes start on Professional, where six seats cost $474 a month.
 
 Here are Apollo.io's main features:
 
@@ -377,7 +377,7 @@ Here are Apollo.io's main features:
 - **Deal pipelines:** track deals next to your outreach
 - **CRM connections:** works with Salesforce and HubSpot
 - **Outlook and other email providers:** on paid plans
-- **Call recording:** on every plan, with more minutes from Professional
+- **Call recording:** the included minutes depend on your plan, and Apollo suggests Professional for teams that need it
 - **AI notes on your calls:** from Professional
 
 **Pros**
@@ -450,7 +450,7 @@ Six people pay $144 a month on Standard. Deals and email sequences start on Prem
 Here are folk's main features:
 
 - **Call recording:** from the mobile app, with a transcript and summary, on every plan
-- **Email, calendar and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **folkX extension:** save contacts from LinkedIn, Gmail and any website, on every plan
 - **Unlimited contacts:** on every plan
 - **Pipeline views:** a board of your contacts, on every plan
