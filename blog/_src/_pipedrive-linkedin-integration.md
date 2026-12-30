@@ -127,6 +127,8 @@ The ad brings the most leads, while messages and referrals bring the most custom
 
 ## When another CRM may suit you better
 
+The best setup depends on which part of LinkedIn your team uses most:
+
 ```graphic
 kind: rows
 # Which setup fits how you use LinkedIn?

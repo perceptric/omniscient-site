@@ -11,7 +11,7 @@ summary: "The 9 best CRMs for engineering firms, which ones help with proposals 
 
 # 9 Best CRMs for Engineering Firms in 2027
 
-Engineering work is often won long before the tender is published. The firm that gets the job has usually known the client for months, and it has been selective about where it spends its proposal hours.
+Engineering work is often won long before the tender is published. The firm that gets the job has often known the client for months, and it has been selective about where it spends its proposal hours.
 
 A good CRM supports both. It shows who your firm already knows, reminds you to stay in touch before a job becomes public, and keeps a record of what you bid on and why you won or lost.
 
@@ -43,11 +43,11 @@ col: Made for anyone | [= The other seven]
 - Proposals are kept somewhere else
 ```
 
-As a rule of thumb, firms with fewer than 30 people can start with a general CRM. With more than 100, speak to Unanet and Deltek first. In between, look at your proposals. Two a month can be managed in a shared folder, while two a week usually need a proper system.
+As a rule of thumb, firms with fewer than 30 people can start with a general CRM. With more than 100, speak to Unanet and Deltek first. In between, look at your proposals. Two a month can be managed in a shared folder, while two a week call for a proper system.
 
 ## What to look for in a CRM for engineering
 
-In most firms, the people who win the work also deliver it, so they have little time for software. These points matter most:
+In many firms, the people who win the work also deliver it, so they have little time for software. These points matter most:
 
 - **Very little typing:** If an engineer has to fill in a form after every client meeting, most meetings won't be recorded. Look for emails and meetings that are saved automatically.
 - **A record of who knows whom:** One of your specialists may have worked with the client's new director before. It's helpful to learn that before the interview.
@@ -77,7 +77,7 @@ Salesforce | salesforce.com | Whatever you build | Many offices | [$400/month](h
 - **Best for:** Firms that write proposals every week
 - **Pricing:** [Ask Unanet](https://unanet.com/crm-aec/crm-overview), since there's no price on the page
 
-Unanet CRM, which many firms know as Cosential, is built only for architecture, engineering and construction. Pursuits, go/no-go criteria and proposals are part of the product, so you don't need to adapt a general sales tool.
+Unanet CRM, also known as Unanet CRM by Cosential, is built only for architecture, engineering and construction. Pursuits, go/no-go criteria and proposals are part of the product, so you don't need to adapt a general sales tool.
 
 Its proposal features are the main reason to choose it. The system stores your team's qualifications and your past projects in one place. When you need a resume that mentions water treatment, you can find it and add it to a template.
 
@@ -267,12 +267,12 @@ Here are HubSpot's main features:
 
 - **Good forms and booking links:** Inquiries reach your CRM without manual work.
 - **Free view-only seats:** On paid plans, the other eight people can look things up at no cost.
-- **Easy to learn:** Most people can use the basics within a day or two.
+- **Free to start:** Two people can try it at no cost before you add the other sellers.
 
 **Cons**
 
 - **No proposal support:** Resumes and project sheets have to be kept in another tool.
-- **Follow-ups need a higher plan:** Automatic sequences are on Professional, from $100 a seat plus $1,500 for onboarding.
+- **Follow-ups need a higher plan:** Automatic sequences are on Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 
 HubSpot is a great fit for smaller jobs that come in online. Four seats on Starter cost $80 a month, and that plan is enough until you have more requests than you can answer by hand. For long pursuits, Pipedrive or Insightly is more natural.
 
@@ -305,7 +305,7 @@ Here are Copper's main features:
 
 **Cons**
 
-- **Won and lost tracking costs more:** It needs Professional, and most bidding firms will want it.
+- **Won and lost tracking costs more:** It needs Professional, and you'll want it if you track your win rate.
 - **A contact limit on Basic:** You can store 2,500.
 - **Proposals are separate:** You'll write them in another tool.
 
@@ -316,7 +316,7 @@ Copper is a comfortable choice for a small firm on Google Workspace. Four seller
 - **Best for:** Seeing every pursuit on one board
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day trial
 
-Pipedrive is a visual sales CRM. For an engineering firm, six stages are usually enough: Heard about it, Met them, Asked to bid, Submitted, Interview and Won. Each pursuit is a card you drag along as things move.
+Pipedrive is a visual sales CRM. For an engineering firm, six stages are a good start: Heard about it, Met them, Asked to bid, Submitted, Interview and Won. Each pursuit is a card you drag along as things move.
 
 The board makes gaps easy to notice. If nine jobs are waiting in "Submitted" and nothing new is coming in, you'll see it at once.
 
@@ -408,7 +408,7 @@ Here are Salesforce's main features:
 **Cons**
 
 - **Forecasts and automations cost more:** They need Pro Suite, at $100.
-- **Setup takes time:** Many firms bring in outside help.
+- **Setup takes time:** You may need outside help if nobody in the firm has run Salesforce before.
 - **Too much for one small office:** The cost and upkeep are hard to justify.
 
 Salesforce makes sense once you have several offices and a person to run the system. Four people on Pro Suite pay $400 a month. Smaller firms will get results sooner with Insightly or Copper.
@@ -419,7 +419,7 @@ Here's what four sellers pay each month with some of the tools that publish thei
 
 ![Monthly price for four sellers: monday CRM $60, HubSpot $80, Copper $92, Salesforce $400, Omniscient $556](/assets/blog/best-crm-for-engineering-firms/four-sellers.svg)
 
-The plans in the chart aren't equal, so compare them with care. monday CRM, HubSpot and Copper are shown on their cheapest paid plans, and Salesforce is on Pro Suite. Omniscient is on Pro, with call notes and meeting briefs. It costs $156 if you only need the lead lists and outreach on Email.
+The plans in the chart aren't equal, so compare them with care. monday CRM, HubSpot and Copper are shown on their first paid plans, and Salesforce is on Pro Suite. Omniscient is on Pro, with call notes and meeting briefs. It costs $156 if you only need the lead lists and outreach on Email.
 
 It's also worth comparing the price with the cost of your proposals. If an hour of an engineer's time is worth $120, a sixty-hour proposal costs $7,200. A CRM that helps you avoid one unlikely bid a year could pay for itself.
 
@@ -469,7 +469,7 @@ A: Many large ones use systems made for the industry, such as Deltek Vantagepoin
 Q: What is the difference between a CRM and an ERP for engineers?
 A: The CRM helps you win work, so it holds people, pursuits and proposals. The ERP helps you do the work, so it holds staffing, time, costs and invoices. Deltek Vantagepoint has both in one system.
 Q: Do all your engineers need a seat in the CRM?
-A: Usually only the ones who talk to clients about new work. HubSpot's paid plans and monday CRM both have free view-only access, so everyone else can still look things up.
+A: No. The ones who talk to clients about new work need one. HubSpot's paid plans and monday CRM both have free view-only access, so everyone else can still look things up.
 Q: What stages should an engineering pipeline have?
 A: Try Heard about it, Met them, Asked to bid, Submitted, Interview and Won. Add Lost too, and write down the reason each time.
 ```

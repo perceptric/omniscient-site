@@ -93,7 +93,7 @@ Here are HubSpot's main features for customer service:
 - **Self-service costs more:** The knowledge base and AI agent are only on Professional.
 - **Starter prices can change:** The $20 plan is often discounted for new customers, so check what you'll pay later.
 
-HubSpot is the best choice for most teams that want support and sales on the same system. Start on Free or Starter at $100 a month for five, and move up once you need a knowledge base or a proper help desk view. If you don't need the sales side, Freshdesk gives you more help desk for less.
+HubSpot is the best choice here for teams that want support and sales on the same system. Start on Free or Starter at $100 a month for five, and move up once you need a knowledge base or a proper help desk view. If you don't need the sales side, Freshdesk gives you more help desk for less.
 
 ### 2. Freshdesk
 
@@ -337,7 +337,7 @@ Capsule is a simple CRM with a shared mailbox, so your whole team can answer fro
 
 On Growth, you can use project boards for requests that take several steps. A return, for instance, could move through received, checked, refunded and done.
 
-This approach has a limit. Past about 20 requests a day, moving cards by hand takes more time than it saves.
+This approach has a limit. Past about 20 requests a day, moving cards by hand can take more time than it saves.
 
 Here are Capsule's main features:
 
@@ -417,7 +417,7 @@ Here are Omniscient's main features:
 
 - **No help desk tools:** There are no tickets, live chat or knowledge base.
 - **Service features need Pro:** Briefs, call notes and questions to Otto aren't on the $39 plan.
-- **Higher price for a team:** At $695 a month for five, it costs more than the simpler tools here.
+- **Higher price for a team:** At $695 a month for five, it's the highest price in the table above.
 
 Consider Omniscient if you manage long relationships with business customers and want new ones as well. For an online shop, or any team that handles a high number of short requests, choose one of the help desks at the top of this list.
 
@@ -466,7 +466,7 @@ Then save it as a template and change the details each time. Read each reply bef
 
 ## Which CRM is best for customer service?
 
-For most teams, HubSpot is the best place to start, because support and sales see the same customer. If you only want tickets at a good price, choose Freshdesk. A team of three or fewer can begin with Zoho Desk for free.
+If support and sales look after the same customers, HubSpot is the best place to start, because both teams see one record. If you only want tickets at a good price, choose Freshdesk. A team of three or fewer can begin with Zoho Desk for free.
 
 If you have fewer customers and each one expects you to know their whole history, take a look at [Omniscient](/).
 

@@ -299,7 +299,7 @@ Here are HubSpot's main features:
 
 - **Few field features listed:** Its page doesn't mention offline work, card scanning or caller ID.
 - **Paid from the third person:** Five people cost $100 a month on Starter.
-- **Expensive to move up:** Professional starts at about $100 a seat plus $1,500 for onboarding.
+- **Expensive to move up:** Professional is $90 to $100 a seat plus $1,500 for onboarding.
 
 HubSpot is the natural choice if your company already uses it. If you're starting fresh and spend your days outside, Zoho CRM gives you more tools for the road at a lower price.
 

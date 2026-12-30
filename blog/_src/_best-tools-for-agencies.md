@@ -102,7 +102,7 @@ Here are Apollo's main features:
 - **Email campaigns:** on every plan, though Free only sends from Gmail
 - **Shared credits:** for contact details, on every plan
 - **Deal pipelines:** track replies that turn into opportunities
-- **Call recording:** with more minutes from Professional
+- **Call recording:** from Professional
 - **AI notes for calls:** from Professional
 
 **Pros**

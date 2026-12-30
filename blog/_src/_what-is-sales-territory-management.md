@@ -19,7 +19,7 @@ This guide helps you decide whether you need territories yet, which way of divid
 
 ## Do you need sales territories?
 
-If you have one salesperson, you don't. With two or more, you need at least a simple rule. These are the usual signs that it's missing:
+If you have one salesperson, you don't. With two or more, you need at least a simple rule. These signs suggest that it's missing:
 
 - Two of you call the same company in the same week
 - Everybody contacts the big names, and the mid-sized companies hear from nobody
@@ -37,7 +37,7 @@ A team of three that sells by phone can do well for quite a while with "whoever 
 | Size | Under 50 staff, over 50 | Small and large buy differently | Everyone wanting the large ones |
 | Named accounts | A list of 40 companies each | There are few, big customers | Lists that never change |
 
-You can combine two of these. A common mix is to assign the large customers by name and divide the rest by area. Combining three makes it hard for people to tell who owns a new lead, so it's rarely worth it for a small team.
+You can combine two of these. One option is to assign the large customers by name and divide the rest by area. Combining three makes it hard for people to tell who owns a new lead, so it's rarely worth it for a small team.
 
 ## How to plan sales territories in six steps
 
@@ -87,7 +87,7 @@ Try to leave customers with a salesperson they're happy with, even if it makes t
 
 ### Step 6: Write the rules down
 
-Most disagreements come from a few situations you can predict. Agree on the answers before they come up:
+Many disagreements come from situations you can predict. Agree on the answers before they come up:
 
 1. **A company has offices in two areas. Whose is it?** One option is whoever covers the place where the decision is made.
 2. **A lead from Bea's area comes in through Carl, who met them at a trade fair. Who takes it?** You could give it to Bea and credit Carl for the introduction.

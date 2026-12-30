@@ -92,7 +92,7 @@ A score is only useful where your team makes decisions, so save it on the deal. 
 
 How much of this happens automatically depends on your CRM.
 
-**HubSpot** can suggest updates to deal properties from call transcripts through [deal progression](https://knowledge.hubspot.com/records/move-deals-forward-with-deal-progression), and it can take your sales method into account. It's a public beta on the Professional and Enterprise subscriptions of Sales Hub and Service Hub, and custom properties use credits. It makes sense if your team already works in one of those plans.
+**HubSpot** can suggest updates to deal properties from call transcripts through [deal progression](https://knowledge.hubspot.com/records/move-deals-forward-with-deal-progression), and it can take your sales method into account. It's a public beta on the Professional and Enterprise subscriptions of Sales Hub and Service Hub, and custom properties use credits. Sales Hub Professional costs $90 to $100 a seat a month, depending on how you pay, plus $1,500 once for onboarding. It makes sense if your team already works in one of those plans.
 
 **Omniscient** fills in [budget, decision maker and timing](/product/meetings/) after a call on the Pro plan, with the buyer's words behind each one. You can also add your own fields, such as a 0 to 2 for each letter, and write down the rule for filling them.
 

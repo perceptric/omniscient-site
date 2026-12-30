@@ -15,7 +15,7 @@ Almost every CRM will open on a Mac, but few are made for one. If you'd like you
 
 Attio and folk have a desktop app for macOS. Some others let you install their iPad app on a Mac with an Apple chip, and the rest run in a browser. You can turn most of those into a Dock app yourself in about a minute, and the steps are included below.
 
-This guide covers the 8 best CRMs for Mac. For each one, you'll see how it runs on your computer, what it does well, where it falls short and what it costs. The prices are for two people, because a lot of Mac-based businesses are small studios and partnerships.
+This guide covers the 8 best CRMs for Mac. For each one, you'll see how it runs on your computer, what it does well, where it falls short and what it costs. The prices are for two people, such as a small studio or a partnership.
 
 ## Three ways to run a CRM on a Mac
 
@@ -91,7 +91,7 @@ Here are Attio's main features:
 **Pros**
 
 - **A real Mac app:** It supports Apple and Intel chips.
-- **Contacts are created for you:** Your email and calendar fill in most of the list.
+- **Contacts are created for you:** The people you email and meet are added from your inbox and calendar.
 - **Free for a small team:** Three people can use it before you pay anything.
 - **AI on the free plan:** Ask Attio can answer questions about your records.
 
@@ -101,7 +101,7 @@ Here are Attio's main features:
 - **Limited email sharing on Free:** Your partner only sees the subject lines of your emails.
 - **Follow-ups cost more:** Automated email sequences start on Pro, at $100 a month with one seat.
 
-Attio is the best CRM for most Mac users, and two people can use it for $0. If you'd like a ready-made sales board with nothing to design, Pipedrive will suit you better.
+Attio is the best overall CRM for a Mac, and two people can use it for $0. If you'd like a ready-made sales board with nothing to design, Pipedrive will suit you better.
 
 ### 2. folk
 
@@ -181,7 +181,7 @@ Copper makes sense if you have Gmail open all day. Two people pay $46 a month on
 
 HubSpot is a CRM with marketing tools built in, and its free plan includes forms and a booking page for your site. Someone who finds your portfolio late in the evening can leave their details or choose a time for a call, and the contact is there when you start work.
 
-HubSpot doesn't list a Mac app. Its iPad app can be installed on a Mac with an Apple chip and macOS 14 or later. The full website offers more, so adding it to your Dock from Safari is usually the better option.
+HubSpot doesn't list a Mac app. Its iPad app can be installed on a Mac with an Apple chip and macOS 14 or later. The full website offers more, so adding it to your Dock from Safari is the better option.
 
 Here are HubSpot's main features:
 
@@ -204,7 +204,7 @@ Here are HubSpot's main features:
 
 - **No dedicated Mac app:** You'll use the website or the iPad app.
 - **A lot of menus:** Many of the features are meant for larger teams.
-- **A big step to Professional:** It costs about $100 a seat plus $1,500 for onboarding.
+- **A big step to Professional:** It costs $90 to $100 a seat plus $1,500 for onboarding.
 
 HubSpot is a very good free option if your website brings in work. If most of your clients come through referrals, folk or Attio will be simpler to use.
 
@@ -287,7 +287,7 @@ Here are Pipedrive's main features:
 **Pros**
 
 - **All your jobs on one screen:** It's easy to see what needs attention.
-- **Quick to learn:** Two people can be using it properly within a day.
+- **Unlimited contacts:** You can keep every past client, whichever plan you're on.
 - **Meeting help from AI:** Pipedrive Nova prepares briefings and summaries on every plan.
 
 **Cons**
@@ -296,7 +296,7 @@ Here are Pipedrive's main features:
 - **Email sync is on the second plan:** It starts on Growth.
 - **The price needs checking:** The pricing page couldn't be read for this guide.
 
-Choose Pipedrive if you usually have many quotes open at the same time. If you handle three or four jobs a month, a free CRM such as Attio or Capsule is enough.
+Choose Pipedrive if you have many quotes open at the same time. If you handle three or four jobs a month, a free CRM such as Attio or Capsule is enough.
 
 ### 7. Streak
 
@@ -328,7 +328,7 @@ Here are Streak's main features:
 
 **Cons**
 
-- **The highest price here for two:** Pro costs $98 a month.
+- **A high price for two:** Pro costs $98 a month, while three tools here have free plans that cover two people.
 - **Gmail and Chrome only:** Other mailboxes and Safari aren't supported.
 - **Automations cost more:** They start on Pro+, at $69 a user.
 
@@ -357,7 +357,7 @@ Here are Capsule's main features:
 **Pros**
 
 - **Free for two people:** The limits are reasonable for a small client list.
-- **Very little setup:** Most people can understand it in one sitting.
+- **Very little setup:** The free plan has one pipeline, so you can add your clients and begin.
 - **Useful after the sale:** Project boards help you manage the work itself.
 
 **Cons**
@@ -402,9 +402,9 @@ Moving is easier than it sounds, because you don't have to type everyone in agai
 
 ## Which CRM is best for Mac?
 
-Attio is the best choice for most people. It has a real Mac app, a careful design, and a free plan that covers two people.
+Attio is the best overall choice. It has a real Mac app, a careful design, and a free plan that covers two people.
 
-If your work comes from people you know, folk is worth the $48 a month. For a business that runs on Gmail, look at Copper first, since it costs about half as much as Streak for two on the cheapest paid plans. If you only need the basics, add Capsule to your Dock.
+If your work comes from people you know, folk is worth the $48 a month. For a business that runs on Gmail, look at Copper first, since it costs about half as much as Streak for two on their first paid plans. If you only need the basics, add Capsule to your Dock.
 
 If your main goal is to find more business clients, [Omniscient can help with that](/).
 

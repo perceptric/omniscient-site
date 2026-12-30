@@ -149,7 +149,7 @@ Here are HubSpot's main features:
 
 - **Long timelines:** A busy customer's page collects a lot of entries, so older notes take time to find.
 - **A small free plan:** It covers two people, so a team of seven has to pay.
-- **A large step up for automation:** Forecasts and automatic follow-ups need Professional, from about $100 a seat plus $1,500 for onboarding.
+- **A large step up for automation:** Forecasts and automatic follow-ups need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 
 HubSpot is a strong fit for a mixed team of this size. Seven people on Starter cost $140 a month, and everyone can read the notes. If you want the CRM to act on them, look at Omniscient or Zoho CRM.
 

@@ -129,7 +129,7 @@ Choose it if you're looking for a CRM and want inbound leads, outreach and deals
 
 ### Pipedrive
 
-Pipedrive has an automatic assignment tool for leads and deals. Each rule has conditions, and the lead goes to a single user, a team in turn, or the person who already owns the contact or company. Rules run in the order you set and stop at the first match, so you could build the five-rule example above almost directly. A history tab shows which rule assigned each lead.
+Pipedrive has an automatic assignment tool for leads and deals. Each rule has conditions, and the lead goes to a single user, a team in turn, or the person who already owns the contact or company. Rules run in the order you set and stop at the first match, so you could build the five-rule example above almost directly. A history tab shows who each lead was assigned to, and when.
 
 **Pros**
 

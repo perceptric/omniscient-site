@@ -37,7 +37,7 @@ Opinion | What do they think and want? | "The blue ones never sell"
 
 **Transaction data** is about money: orders, contracts, and deals won and lost. It tells you what a customer is worth and what they tend to buy.
 
-**Opinion data** is what customers told you: what they're planning, what bothers them and why they chose you. It's the most useful type right before a conversation. It's also the type many CRMs hold the least of, because somebody has to write it down.
+**Opinion data** is what customers told you: what they're planning, what bothers them and why they chose you. It's the most useful type right before a conversation. It's also the easiest type to miss, because somebody has to write it down.
 
 Green Corner shows why the fourth type matters. The first three tell you that Mia buys a lot of pots. Only the last one tells you to stop offering her the blue ones.
 
@@ -68,7 +68,7 @@ Take extra care with personal information. Details about health, family problems
 
 ## Where does CRM data come from?
 
-Most CRMs collect data in six ways, and each has its strengths:
+Data can reach a CRM in six ways, and each has its strengths:
 
 1. **People typing it in.** This is flexible, and it can be very accurate. It's also the first thing to slip in a busy week.
 2. **Forms on your website.** The data arrives in a consistent format. Keep the form short, because long ones put people off.
@@ -111,7 +111,7 @@ Repeat the check with the same 20 customers in three months to see whether thing
 
 ## Conclusion
 
-CRM data covers who your customers are, what has happened between you, what they've bought and what they think. Most companies have a reasonable amount of the first three, so the fourth is often where you can improve the most.
+CRM data covers who your customers are, what has happened between you, what they've bought and what they think. If you already have a reasonable amount of the first three, the fourth is a good place to improve next.
 
 Try this with your best customer: open the record and look for one sentence they said themselves. If there isn't one, give them a call, ask how things are going, and save their answer in their own words. The next person who talks to them will be glad to have it.
 

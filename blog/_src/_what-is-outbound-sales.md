@@ -37,7 +37,7 @@ The difference is who makes contact first. In outbound, you do. In inbound, the 
 
 The second row explains why companies use outbound even when plenty of customers come to them. If you'd like to work with the ten biggest hotels in town, you can contact all ten directly instead of hoping each one finds your form.
 
-Many teams end up doing both. If your company is new and few people know it, outbound is usually the quicker way to start conversations this month.
+Many teams end up doing both. If your company is new and few people know it, outbound is often the quicker way to start conversations this month.
 
 ## What does the outbound sales process look like?
 
@@ -87,7 +87,7 @@ There's a sample call and a sample email in the next section.
 
 ### 4. Follow up
 
-Most people won't answer the first time, often because they were busy when your message arrived.
+Many people won't answer the first time, often because they were busy when your message arrived.
 
 Plan about five tries over three weeks, and add something useful each time. It could be a photo of a similar room, a short tip, or a question. A message that only asks whether they saw your last one gives them no new reason to reply.
 
@@ -156,7 +156,7 @@ With 20 working days in a month, that's 18 new people a day, plus the follow-ups
 
 A better list changes the result a lot. If 1 in 5 people talks to her instead of 1 in 10, she only needs to contact 180 a month. That's 9 a day, or half the work.
 
-This is why the first two steps deserve most of your time. Improving who you contact, and why, will usually help more than rewriting your subject line.
+This is why the first two steps deserve most of your time. Improving who you contact, and why, will often help more than rewriting your subject line.
 
 If you're just starting, you won't have figures like these yet. Begin with a guess, track your results for a month, and then replace the guess with real numbers.
 
@@ -199,14 +199,14 @@ These are common in the first few weeks, and all of them can be fixed:
 - **Talking about yourself first.** An opening like "We're a leading provider of" gives the reader no reason to continue. Start with something about them.
 - **Asking for too much.** Thirty minutes is a big request from someone who's never heard of you. Try one question first.
 - **Giving up after one message.** No answer often means the person was busy, so a polite second message is worth sending.
-- **Following up for too long.** After five or six tries, more messages are likely to annoy people and hurt your reputation.
-- **Doing it all in one day.** Contacting 15 people a day works better than 100 on Monday and none for the rest of the week, because you'll have time to answer the replies.
+- **Following up for too long.** After about five tries, more messages are likely to annoy people and hurt your reputation.
+- **Doing it all in one day.** Contacting 15 people a day is easier to manage than 100 on Monday and none for the rest of the week, because you'll have time to answer the replies.
 
 ## Final thoughts
 
 Outbound sales works when you contact people who fit, for a reason that matters to them, and treat them well whatever they answer.
 
-Put your effort into the list first, then the follow-up, and then the wording. To get started, choose five companies today and write down one reason to contact each. Call the first one tomorrow morning, before you open your inbox. The first few calls are usually the hardest, and they do get easier.
+Put your effort into the list first, then the follow-up, and then the wording. To get started, choose five companies today and write down one reason to contact each. Call the first one tomorrow morning, before you open your inbox. The first few calls can feel hard, and they do get easier with practice.
 
 ```faq
 Q: What is outbound sales?

@@ -26,6 +26,12 @@
       "claim": "Omniscience links people, companies and deals, shows champions and decision makers and when a finance contact is missing",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/omniscience/"
+    },
+    {
+      "id": "omniscient-calls-pro",
+      "claim": "Call notes start on the Pro plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing"
     }
   ]
 }

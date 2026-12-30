@@ -198,7 +198,7 @@ If you're unsure, start on Starter Suite with monthly billing. You can move up a
 
 ### Pros
 
-- **Fits unusual processes:** Custom objects, page layouts and approval rules let you model steps that most CRMs have no place for.
+- **Fits unusual processes:** Custom objects, page layouts and approval rules let you model steps that a standard CRM setup doesn't include.
 - **Room to grow:** You can start on the free edition and move up as far as Max without changing CRMs.
 - **A generous entry plan:** Starter Suite covers sales, service, marketing and Slack for $25 a user, with an AI assistant and monthly billing.
 - **A large ecosystem:** Thousands of ready-made apps, along with certified partners, mean you can usually buy what you don't want to build.
@@ -227,7 +227,7 @@ For more choices, see the [Salesforce alternatives for startups](/blog/salesforc
 
 Salesforce gives you a platform to build on. [Omniscient](/) is an agentic CRM that covers the whole sale in one product, with an AI agent called Otto that finds leads and handles much of the record keeping.
 
-Choose Salesforce if you need territories, commission plans or approval steps, since Omniscient doesn't go that far. For a small B2B team without an admin, Omniscient is the simpler choice.
+Choose Salesforce if you need territories, commission plans or a heavily customized setup, since Omniscient can't be shaped that far. For a small B2B team without an admin, Omniscient is the simpler choice.
 
 Here are Omniscient's main features:
 

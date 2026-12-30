@@ -35,7 +35,7 @@ Here's how they compare, including whether each one writes notes after a Google 
 Tool | Domain | Best for | Starting price | Notes after a Meet call
 Omniscient | tryomniscient.com | Meeting briefs and follow-ups | [$39/seat/month](/pricing/) | Yes, on Pro, no bot
 Attio | attio.com | Importing your past meetings | [$0 for 3 seats](https://attio.com/pricing) | Yes, on Pro
-HubSpot | hubspot.com | Free booking links | [$0 for 2 users](https://www.hubspot.com/products/sales) | Yes, on Professional
+HubSpot | hubspot.com | Free booking links | [$0 for 2 users](https://www.hubspot.com/products/sales) | Yes, from Starter
 Copper | copper.com | Working inside Google Calendar | [$23/seat/month](https://www.copper.com/pricing) | Not listed
 Less Annoying CRM | lessannoyingcrm.com | A simple two-way sync | [$15/user/month](https://www.lessannoyingcrm.com/pricing) | No
 Nimble | nimble.com | Several calendars at once | [$29.90/user/month](https://www.nimble.com/pricing/) | Not listed
@@ -164,14 +164,14 @@ Here are HubSpot's main features:
 
 - **Free booking links:** You can share your availability without another scheduling tool.
 - **Bookings become contacts:** New leads are saved as soon as they pick a time.
-- **Call transcripts on Professional:** Its notetaker can record Google Meet calls and add the transcript to the record.
+- **Call notes from Starter:** Its AI notetaker joins Google Meet calls, then writes the transcript and a summary for you.
 
 **Cons**
 
 - **Past meetings aren't imported:** Your history begins on the day you connect.
 - **One calendar only:** Events on a second calendar won't sync.
 - **New people can be missed:** A meeting isn't logged if the guest isn't a contact yet.
-- **Meeting transcripts cost more:** The [notetaker's transcripts](https://knowledge.hubspot.com/calling/set-up-conversation-recording-and-transcription) need Sales Hub Professional, at $90 to $100 a seat plus $1,500 for onboarding.
+- **No call notes on Free:** The notetaker needs a paid seat, from $20 a month. Starting in April 2027, Starter will be [limited to 5 transcribed meetings](https://knowledge.hubspot.com/meetings-tool/record-and-take-notes-in-meetings-with-meeting-notetaker) per seat each month.
 
 HubSpot works very well if leads book calls with you through your website. You can check [its plans here](https://www.hubspot.com/products/sales). If you want your older meetings in the CRM, choose Attio.
 
@@ -431,7 +431,7 @@ A: No, but you can connect one. Copper and Clarify show customer records inside 
 Q: Which free CRM syncs with Google Calendar?
 A: Attio, HubSpot and Clarify all sync with Google Calendar on their free plans. Attio brings in past events, while HubSpot starts from the day you connect.
 Q: Can a CRM take notes in Google Meet?
-A: Yes. Omniscient reads the transcript that Google Meet creates, so there's no bot. Attio, Clarify and HubSpot can record the call themselves, though Attio and HubSpot need a Pro or Professional plan for it.
+A: Yes. Omniscient reads the transcript that Google Meet creates, so there's no bot. Attio, Clarify and HubSpot can record the call themselves. Clarify does this on its free plan, HubSpot from Starter and Attio on Pro.
 Q: Why are Google Calendar meetings missing from a CRM?
 A: Usually because the event has no guest email, it's on a second calendar, it's private, or the person isn't a contact yet. Check those four first.
 ```

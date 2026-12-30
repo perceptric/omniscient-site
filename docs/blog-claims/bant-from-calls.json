@@ -44,6 +44,7 @@
       "claim": "Pro is $139 per seat a month billed yearly; no built-in phone dialer",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/ (read December 29, 2026) and .claude/skills/omniscient-positioning/SKILL.md"
-    }
-  ]
+    },
+{"id":"hubspot-price","claim":"Sales Hub Professional $90 to $100 a seat a month depending on how you pay, plus $1,500 one-time onboarding","status":"supported","evidence":"https://www.hubspot.com/pricing/sales (read December 30, 2026)"}
+]
 }

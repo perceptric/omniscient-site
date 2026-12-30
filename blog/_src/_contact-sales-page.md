@@ -11,7 +11,7 @@ summary: "What 15 real contact sales pages ask, promise and leave out, and a pag
 
 # Contact Sales Page: 15 Examples and What to Copy (2027)
 
-Few visitors ever reach your contact sales page, but the ones who do are often close to buying. If the form is long or the next step is unclear, some of them will leave before you know they were there.
+People who open your contact sales page are often close to buying. If the form is long or the next step is unclear, some of them will leave before you know they were there.
 
 This guide helps you decide what your page should ask, what it should promise and where it should send people who don't need sales. You'll see how 15 software companies handle it, based on their pages as they appeared on December 27, 2026. After that comes a layout with form fields and thank-you text you can adapt.
 

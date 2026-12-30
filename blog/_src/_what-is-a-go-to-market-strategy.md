@@ -49,7 +49,7 @@ Here's what your page could look like:
 | Question | Your answer |
 |---|---|
 | Who is it for? | Property managers in Chicago with 100 to 500 apartments |
-| What's the problem? | Repair calls take up half their day, and tenants are frustrated because they don't get updates |
+| What's the problem? | Repair calls take up about three hours of their day, and tenants are frustrated because they don't get updates |
 | What will you say? | "Your tenants send a photo, and your phone stops ringing." |
 | What does it cost? | $1.50 per apartment a month, with no setup fee |
 | How will you reach them? | Phone calls, and a talk at the local landlord association |
@@ -159,7 +159,7 @@ Look out for these as you plan:
 
 - **Aiming at everyone.** If your page says "any business that wants to save time", readers won't recognize themselves in it. Name one kind of customer.
 - **Trying five channels at once.** Your effort is spread thin, and you can't tell which one worked. Start with one or two.
-- **Stopping at launch day.** Most of your customers will come from the other 89 days, so plan your outreach for those too.
+- **Stopping at launch day.** Many of your customers may come from the other 89 days, so plan your outreach for those too.
 - **Leaving out the number.** It's hard to say whether you've "gained some traction". You'll know for certain whether you have ten customers.
 - **Forgetting what people tell you.** The first month brings a lot of useful feedback, and much of it is lost by the third month if nobody writes it down.
 
@@ -171,7 +171,7 @@ In month three, for example, you could ask what a customer agreed to and see whe
 
 ## Final thoughts
 
-A go-to-market strategy is six answers on one page, plus a date to check whether you were right. Choosing one kind of customer is usually the hardest part, because it can feel as if you're turning people away. You can always reach the others once the first group is going well.
+A go-to-market strategy is six answers on one page, plus a date to check whether you were right. Choosing one kind of customer is often the hardest part, because it can feel as if you're turning people away. You can always reach the others once the first group is going well.
 
 Copy the table and fill it in with your best guesses. Then call one person who has the problem and ask about it. Some of your guesses will change, and that's a sign the process is working. We wish you a strong first 90 days.
 
@@ -185,7 +185,7 @@ A: The customer, the problem, the message, the price, the channels and the goal.
 Q: When do you need a go-to-market strategy?
 A: When you launch a product, go into a new country or start selling to a new kind of customer. If you're selling the same thing to the same people, a marketing plan is probably enough.
 Q: Who is responsible for go-to-market strategy?
-A: In a startup, it's usually the founder. In a bigger company, product, marketing and sales work on it together, and one person should own the plan.
+A: In a startup, it's often the founder. In a bigger company, product, marketing and sales work on it together, and one person should own the plan.
 ```
 
 ```cta

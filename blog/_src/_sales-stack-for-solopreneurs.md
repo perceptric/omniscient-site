@@ -149,6 +149,8 @@ As a general rule, cancel any tool that hasn't saved you an hour by the end of i
 
 ## When to move beyond a one-person setup
 
+You don't need to plan every upgrade in advance. These signs will tell you when a change is worth it:
+
 ```graphic
 kind: rows
 # Signs that it's time for the next step

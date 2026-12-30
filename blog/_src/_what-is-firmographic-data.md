@@ -111,7 +111,7 @@ You can get most of it for free:
 - **Job ads:** These show where a company is hiring and how quickly.
 - **Your CRM or a data tool:** These look it up and fill it in for you. That's called data enrichment.
 
-Be careful with revenue figures. Private companies often don't share theirs, so tools have to estimate, and a range as wide as "$10M to $50M" tells you very little. The number of employees is usually a better detail to sort by.
+Be careful with revenue figures. Private companies often don't share theirs, so tools have to estimate, and a range as wide as "$10M to $50M" tells you very little. The number of employees is often a better detail to sort by.
 
 [Omniscient](/product/clean-data/) is one example of a CRM that fills these details in. When you save a company, its industry, size, and location are added. You can also create your own fields for details that matter in your business, such as the number of kitchens.
 
@@ -119,7 +119,7 @@ Be careful with revenue figures. Private companies often don't share theirs, so 
 
 ## How to use firmographic data in five steps
 
-You can do this with a spreadsheet and a free afternoon:
+You can do this with a spreadsheet and a free afternoon or two:
 
 ```steps
 1. List your customers: One row each, with what they pay and whether they stayed.

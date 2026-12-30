@@ -50,7 +50,7 @@ Attio | attio.com | Recording and transcript | Yes | [Pro, from $100/month](http
 Clarify | clarify.ai | Summary and tasks | Yes | [Free, 1,000 credits](https://www.clarify.ai/pricing)
 Capsule | capsulecrm.com | Zoom's summary and tasks | No | [Check your plan](https://capsulecrm.com/pricing/)
 Close | close.com | Cloud recording or notes | Only with its notetaker | [Essentials, $35/user](https://www.close.com/pricing)
-HubSpot | hubspot.com | Transcript and summary | Yes, its notetaker | [Depends on the plan](https://www.hubspot.com/products/sales)
+HubSpot | hubspot.com | Transcript and summary | Yes, its notetaker | [Starter, from $20/seat](https://www.hubspot.com/products/sales)
 Nutshell | nutshell.com | Log, then summary | No, uses cloud recording | [Business, $59/user](https://www.nutshell.com/pricing)
 Pipedrive | pipedrive.com | Summary and updates | Optional | [All plans](https://www.pipedrive.com/en/pricing)
 Day AI | day.ai | Summary and action items | Yes | [Professional, $60/agent](https://day.ai/pricing)
@@ -279,7 +279,7 @@ HubSpot keeps sales, marketing and support on one customer database. Its notetak
 
 It helps with booking too. You share a meeting link, and the customer picks a free time on your calendar.
 
-What you get varies by plan, so ask HubSpot to show you the notetaker on the exact plan you intend to buy. Transcription also has to be turned on in the settings.
+The notetaker is [included from Starter](https://knowledge.hubspot.com/meetings-tool/record-and-take-notes-in-meetings-with-meeting-notetaker). Starting in April 2027, though, Starter will cover only 5 transcribed meetings per seat each month, so three seats would get 15. A team with 25 demos a week should plan on Professional. Transcription also has to be turned on in the settings.
 
 Here are HubSpot's main features:
 
@@ -304,11 +304,12 @@ Here are HubSpot's main features:
 
 **Cons**
 
+- **A small transcript limit on Starter:** From April 2027, extra transcripts will use paid HubSpot Credits.
 - **Transcription is off at first:** Someone has to switch it on before your first recorded call.
 - **Automated follow-ups cost more:** Sequences and forecasting need Professional, at $90 to $100 a seat depending on how you pay, plus $1,500 for onboarding.
 - **Larger than some teams need:** If you only want call notes, most of the platform will go unused.
 
-HubSpot is a safe long-term choice if marketing or support will share the CRM. Three people on Professional pay $270 to $300 a month, plus the onboarding fee. A sales team that only wants its demos written up can do that for less with Clarify.
+HubSpot is a safe long-term choice if marketing or support will share the CRM. Three people pay from $60 a month on Starter, or $270 to $300 on Professional plus the onboarding fee. A sales team that only wants its demos written up can do that for less with Clarify.
 
 ### 7. Nutshell
 

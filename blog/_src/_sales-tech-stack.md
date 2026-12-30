@@ -53,7 +53,7 @@ Here's a typical stack at list prices with yearly billing, taken from each compa
 | [Zapier Team](https://zapier.com/pricing) | Connecting tools | One plan | $69 | $69 |
 | **Total** | | | | **$6,971** |
 
-That's about $290 per person each month, or just under $84,000 a year. It may be good value if the tools help each closer win even one more deal a year. Still, it's worth knowing the total, because the cost is spread over seven invoices and few teams add them up.
+That's about $290 per person each month, or just under $84,000 a year. It may be good value if the tools help each closer win even one more deal a year. Still, it's worth knowing the total, because a cost spread over seven invoices is easy to miss.
 
 ### What each tool does, and where to be careful
 
@@ -61,7 +61,7 @@ That's about $290 per person each month, or just under $84,000 a year. It may be
 - **PandaDoc Business** creates quotes and sales agreements, with approval steps and a content library. CRM integrations need usage credits or a paid add-on, so ask about that before you budget.
 - **lemlist Multichannel** combines a database of over 650 million leads with email, LinkedIn and SMS sequences. Its power and parallel dialers are paid add-ons, and lead enrichment uses credits that are sold separately.
 - **Fireflies Business** records, transcribes and summarizes meetings, with unlimited storage and conversation intelligence. Compare it with what your CRM plan already includes.
-- **Calendly Teams** lets buyers book time and shares meetings between reps. Everyone who hosts meetings through it needs a seat, but people who never host don't.
+- **Calendly Teams** lets buyers book a time and can distribute meetings among your reps. Everyone who hosts meetings through it needs a seat, but people who never host don't.
 - **Slack Pro** is team chat. Some CRM plans include Slack, so check for overlap.
 - **Zapier Team** moves data between apps. The $69 price covers 2,000 tasks a month, and the cost goes up as you run more.
 

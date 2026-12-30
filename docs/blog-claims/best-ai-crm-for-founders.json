@@ -193,6 +193,12 @@
       "claim": "Day AI: own lists from Executive at $200. folk Standard syncs 1 account per member and WhatsApp counts as one. Twenty extra credit packs from $20 a month. Clarify keeps recording at a zero balance",
       "status": "supported",
       "evidence": "docs/blog-tool-facts.md"
+    },
+    {
+      "id": "hs-notetaker-plan",
+      "claim": "HubSpot's AI notetaker is on Sales Hub and Service Hub Starter, Professional and Enterprise and needs an assigned seat (Starter from $20). It works with Google Meet, Zoom and Teams and writes transcripts and notes. From April 2027, Starter accounts are limited to 5 transcribed bot meetings per seat a month, and more use HubSpot Credits",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales/ai-notetaker and https://knowledge.hubspot.com/meetings-tool/record-and-take-notes-in-meetings-with-meeting-notetaker (read December 30, 2026)"
     }
   ]
 }

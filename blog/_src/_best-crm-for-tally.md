@@ -128,7 +128,7 @@ Here are HubSpot's main features:
 
 - **Zapier sits in the middle:** It's another account to look after.
 - **Many menus for one person:** The product is designed for whole companies, so it takes time to find what you need.
-- **Automatic follow-ups are expensive:** They need Professional, from about $100 a seat plus $1,500 for onboarding.
+- **Automatic follow-ups are expensive:** They need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 
 HubSpot is a strong second choice, and it moves to first place if a newsletter is part of your plan. One person pays nothing on the free plan. If you only need contacts and reminders, Attio is lighter.
 

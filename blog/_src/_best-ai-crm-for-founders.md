@@ -56,7 +56,7 @@ Clarify | clarify.ai | Call notes on a free plan | Yes | [$0 or $40/month](https
 Day AI | day.ai | Working through an AI assistant | Yes | [$60/month](https://day.ai/pricing)
 Lightfield | lightfield.com | Saving email, calls and Slack | Yes | [Ask for a price](https://lightfield.com/pricing)
 Attio | attio.com | Building it your way | On Pro | [$0, or $100/month for Pro](https://attio.com/pricing)
-HubSpot | hubspot.com | Not having to move later | With its notetaker | [$0 or $20/month](https://www.hubspot.com/products/sales)
+HubSpot | hubspot.com | Not having to move later | From Starter | [$0 or $20/month](https://www.hubspot.com/products/sales)
 folk | folk.app | Selling to people you know | From its mobile app | [$24 or $48/month](https://www.folk.app/pricing)
 Salesflare | salesflare.com | Contacts that fill in themselves | Not listed | [$29/month](https://salesflare.com/pricing)
 Twenty | twenty.com | Technical founders | From Organization | [$9 or $19/month](https://twenty.com/pricing)
@@ -276,7 +276,7 @@ Attio is one of the best free options for a founder who sells mostly by email. O
 
 HubSpot keeps sales, marketing and support on one customer database. Its free plan covers contacts, deals and website forms, and the AI assistant, Breeze, can research a company before a call or sum up a contact's history.
 
-HubSpot also has a notetaker for meetings on Zoom, Google Meet and Teams. Confirm which plan includes it before you rely on it.
+HubSpot also has an AI notetaker for meetings on Zoom, Google Meet and Teams. It's [included from Starter](https://knowledge.hubspot.com/meetings-tool/record-and-take-notes-in-meetings-with-meeting-notetaker), so the free plan doesn't have it. Starting in April 2027, Starter will cover 5 transcribed meetings per seat each month.
 
 Because HubSpot serves much larger companies too, you'll see many settings and tools you don't need yet. Contacts, deals and tasks are enough for the first year, and you can leave the rest alone.
 

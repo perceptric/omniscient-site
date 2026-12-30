@@ -39,12 +39,6 @@
       "evidence": "https://www.clarify.ai/pricing"
     },
     {
-      "id": "clarify-math",
-      "claim": "5,000 credits are 166 summaries",
-      "status": "math",
-      "evidence": "5,000 / 30 = 166.7"
-    },
-    {
       "id": "salesflare",
       "claim": "Growth $29, Pro $49, Enterprise $99 from 5 users with data migration done for you; email series, permissions and custom dashboards on Pro; who knows whom; 30-day trial, no card",
       "status": "supported",
@@ -117,12 +111,6 @@
       "evidence": "https://knowledge.hubspot.com/account-management/manage-seats, https://www.hubspot.com/pricing/sales as read in docs/blog-prices.md and docs/blog-tool-facts.md"
     },
     {
-      "id": "zoho",
-      "claim": "Free $0 for 3 users and 5,000 records; forecasts and custom modules on Standard; AI from Professional; no contract, monthly or yearly",
-      "status": "supported",
-      "evidence": "https://www.zoho.com/crm/comparison.html, https://www.zoho.com/crm/zohocrm-pricing.html"
-    },
-    {
       "id": "zoho-start",
       "claim": "Zoho for Startups gives credits to startups registered with a partner enabler",
       "status": "supported",
@@ -133,24 +121,6 @@
       "claim": "Basic $12, Standard $17, Pro $28 billed yearly, Ultimate by quote; seats in packs of 3, 5, 10 and up, so four people buy 5, $140 a month on Pro (5 x $28); Basic holds 1,000 active contacts and deals; two-way email on Standard; sequences on Pro; unlimited free viewers",
       "status": "supported",
       "evidence": "https://mondaycrm.ai/pricing"
-    },
-    {
-      "id": "year",
-      "claim": "Six months at four people and six at ten: Freshsales $4,956, Attio $6,888, Salesforce $8,400, HubSpot $9,900 with $1,500 onboarding, Omniscient Pro $11,676, or $3,276 on Email; Salesforce less Freshsales is $3,444; Attio after 80% off is about $1,378",
-      "status": "math",
-      "evidence": "6x(4+10)x59; 6x14x139 and 6x14x39; 6x(337+811); 6x14x100; 8,400+1,500; 8,400-4,956; 6,888x0.2 = 1,377.60"
-    },
-    {
-      "id": "teams",
-      "claim": "Four on Starter $100 a month and on Pro Suite $400; ten on Attio Pro $811; ten on Twenty Pro $90 and on Freshsales Growth $90; ten on Pro Suite $1,000; twelve months; six more seats",
-      "status": "math",
-      "evidence": "4x25; 4x100; 100+9x79; 10x9; 10x100"
-    },
-    {
-      "id": "example",
-      "claim": "A startup selling wildfire smoke sensors to power companies: four sellers growing to ten in July, nine pilots of 40 sensors, a few hundred contacts, five western states, 11 PM; 200 people and an admin one day",
-      "status": "example",
-      "evidence": "Sample business"
     },
     {
       "id": "count",
@@ -313,6 +283,18 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "zoho",
+      "claim": "Free $0 for 3 users and 5,000 records; Standard $14 and Professional $23 billed yearly; forecasts on Standard; Blueprint and AI from Professional; no contract, monthly or yearly; local taxes extra",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser December 30, 2026), https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "five-more",
+      "claim": "Five people a month: Zoho CRM Standard $70 and Professional $115, Salesflare Growth $145 and Pro $245, monday CRM Pro $140",
+      "status": "math",
+      "evidence": "5x14, 5x23, 5x29, 5x49, 5x28"
     }
   ]
 }

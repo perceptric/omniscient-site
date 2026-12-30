@@ -26,7 +26,7 @@ You'll come across two names for it, and they're two layers of the same thing:
 - **The server** is the connection itself. It has a web address, and it passes records back and forth.
 - **Salesforce in Claude** and **the Salesforce plugin in ChatGPT** are the finished packages. They use the connection and add ready-made skills for tasks such as call prep and pipeline review.
 
-Sales teams will usually want the package. The server address is mainly for companies that manage their AI apps centrally or build their own agents.
+For a sales team, the package is the better starting point. The server address is mainly for companies that manage their AI apps centrally or build their own agents.
 
 ## What Can It Do?
 
@@ -41,7 +41,7 @@ Say you sell commercial kitchen equipment, with eight reps and a few hundred res
 | 11:50 | "Here are my notes. Draft the follow-up and update the deal" | An email to check, and field changes to approve |
 | Friday | "Review my pipeline" | A dashboard by stage, with the deals most likely to slip |
 
-The third request may save the most time. Updating the deal after a call is the task reps are most likely to postpone, and here it's done in the same step as the follow-up email.
+The third request may save the most time. Updating the deal after a call is easy to postpone, and here it's done in the same step as the follow-up email.
 
 ## Who Does What
 
@@ -118,13 +118,13 @@ dispatch | [~ Changes records] | Turn it on for people who may edit from the cha
 
 For a careful first month, keep `dispatch_readonly` on and `dispatch` off. In ChatGPT, a workspace admin does this in Admin Console, under Plugins, Salesforce, Tools. On the same screen, open New tools and choose "Only enable new read tools", so a later update doesn't turn writing back on.
 
-In Claude, each person is asked before a change and can pick Allow once, Always allow or Deny. Think carefully before you choose Always allow for `dispatch`. That one tool makes every kind of change, so you can't approve notes in advance while still being asked about amounts. For most teams, Allow once is the safer habit.
+In Claude, each person is asked before a change and can pick Allow once, Always allow or Deny. Think carefully before you choose Always allow for `dispatch`. That one tool makes every kind of change, so you can't approve notes in advance while still being asked about amounts. Allow once is the safer habit.
 
 ## How to Roll It Out Over Three Weeks
 
 Here's a plan for the eight reps in our example. Starting small gives you time to fix problems before they affect everyone.
 
-**Week one: two reps, reading only.** Ask them about accounts they know well. When an answer is wrong, check the record in Salesforce first, since outdated data is a common cause.
+**Week one: two reps, reading only.** Ask them about accounts they know well. When an answer is wrong, check the record in Salesforce first, since outdated data could be the cause.
 
 **Week two: the same two reps, with changes.** Have them choose Allow once every time. On Friday, open ten changed records together and check whether each update is what the rep would have written.
 

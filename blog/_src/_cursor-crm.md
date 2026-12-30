@@ -89,7 +89,7 @@ These prompts work well in Cursor because the answer depends on both your code a
 
 > We're fixing appointments that shift by an hour when a clinic and a patient are in different timezones. Search the CRM notes and emails for anyone who described this, even if they called it something else. List the clinic, the date and the sentence.
 
-The phrase "even if they called it something else" matters most here. Customers rarely use the technical term. They're more likely to write "Our patient arrived at nine, but the calendar said ten", and a search for "timezone" wouldn't find that.
+The phrase "even if they called it something else" matters most here. Customers may not use the technical term. They might write "Our patient arrived at nine, but the calendar said ten", and a search for "timezone" wouldn't find that.
 
 ### 2. Is this feature worth building?
 
@@ -107,7 +107,7 @@ The agent has read the change itself, so the draft can describe exactly what's d
 
 > I'm on the Oakfield import script. What did we agree with them about the old appointment data? Quote the note.
 
-Custom work often goes wrong because the person writing the script wasn't on the call. Asking for the quote lets you read the original wording and check any detail the summary might have changed.
+Custom work can go wrong when the person writing the script wasn't on the call. Asking for the quote lets you read the original wording and check any detail the summary might have changed.
 
 ### 5. Which fields should the integration use?
 
@@ -145,7 +145,7 @@ There's also a security reason to be careful. Cursor's agent can run commands an
 
 - **Managing your pipeline:** You can move a deal from Cursor, but it's easier in the CRM, where you see the whole board.
 - **Anything on a schedule:** A task such as "Email me quiet deals each Monday" belongs in a CRM workflow. The whole team can see it there, and a colleague can change it when you're away.
-- **Finding what was never saved:** If a call wasn't written down, the agent has nothing to search. This is the most likely reason for thin answers, so check that your emails and calls reach the CRM.
+- **Finding what was never saved:** If a call wasn't written down, the agent has nothing to search. That leads to thin answers, so check that your emails and calls reach the CRM.
 
 ## Which CRM Works Best With Cursor?
 

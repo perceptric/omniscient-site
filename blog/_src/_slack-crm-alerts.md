@@ -120,7 +120,9 @@ In [Omniscient](/integrations/), click Add to Slack in Settings, under Apps. The
 
 ![A workflow in Omniscient: an opportunity moves to Proposal, waits 3 days, then either notifies the owner or sends a follow-up](/assets/blog/product/workflow.webp "A workflow that waits three days, checks for a reply, then tells the owner")
 
-The team also receives a digest each weekday morning, which suits updates that can wait a day. On the Pro plan, you can ask questions in the channel too. Type "@Omniscient who signs off on this one?" under an alert, and it answers with the email the name came from.
+The team also receives a digest each weekday morning, which suits updates that can wait a day.
+
+![A morning digest email from Omniscient with today's meetings, the emails to answer and the deals that need attention](/assets/blog/product/morning-digest.webp "The weekday digest, with meetings, emails to answer and deals that need attention") On the Pro plan, you can ask questions in the channel too. Type "@Omniscient who signs off on this one?" under an alert, and it answers with the email the name came from.
 
 Plans start at $39 per seat a month, billed yearly, and Pro is $139. If you're happy with your current CRM, there's no need to switch for alerts alone, since the other tools here handle the basic ones well.
 

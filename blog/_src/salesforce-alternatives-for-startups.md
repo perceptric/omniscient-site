@@ -2,43 +2,41 @@
 title: "13 Best Salesforce Alternatives for Startups in 2027"
 slug: salesforce-alternatives-for-startups
 target_keyword: "salesforce alternatives for startups"
-meta_description: "We compare the 13 best Salesforce alternatives for startups in 2027 by setup work, pricing for a team of five, pros and cons, and help with data migration."
+meta_description: "Compare the 13 best Salesforce alternatives for startups in 2027 by setup work, pricing for a team of five, pros and cons, and help with moving your data."
 type: alternatives
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "The 13 best Salesforce alternatives for startups, with each one's main features, what five people would pay, and how to move your data."
 ---
 
 # 13 Best Salesforce Alternatives for Startups in 2027
 
-Salesforce can do pretty much anything. The problem is that someone has to set it up to do that thing, and at a startup, that someone is usually the founder at 11pm.
+Salesforce can be shaped around almost any sales process, but someone has to do the shaping. In a startup with no admin, that job usually falls to a founder who has plenty of other work.
 
-It also gets expensive faster than you'd think. The forecast (you know, the thing investors keep asking about) doesn't show up until Pro Suite, at $100 per user a month.
+Cost is the second concern. A sales forecast, which investors often ask for, only starts on Pro Suite at $100 per user a month.
 
-The good news is that there are a lot of CRMs a small team can run without hiring an admin. In this post, I'll go over 13 of them. I'll share the main features of each one, what I like, what I don't, and what a team of five would pay.
-
-Full disclosure, number one on the list is ours. I'll tell you when I'd pick something else over it.
+This guide covers 13 CRMs a small team can run on its own. For each one, you'll find the main features, the pros and cons, and what five people would pay. You'll also learn when it makes sense to stay on Salesforce, and how to move your data without losing anything important.
 
 ## What is a Salesforce alternative?
 
-It's a CRM that keeps track of your companies, contacts, and deals, without the big setup project. It connects to your inbox and calendar, and puts each conversation on the right customer.
+It's a CRM that keeps track of your companies, contacts and deals with much less setup. It connects to your inbox and calendar, and puts each conversation on the right customer.
 
-I'd split them into two groups:
+They fall into two groups:
 
-- **Ready to go:** The pipeline and fields are there when you sign up. Most of this list works like that.
-- **Build your own:** You decide how your data is organized. Attio and Twenty are the main two.
+- **Ready to use:** The pipeline and fields are there when you sign up. Most of this list works that way.
+- **Build your own:** You decide how your data is organized. Attio and Twenty are the main two here.
 
-A lot of them also come with an AI agent now, which fills in fields and drafts your follow-ups. If your whole sales team is two people, that helps a lot.
+Many now include an AI agent that fills in fields and drafts follow-ups, which helps a lot when the whole sales team is one or two people.
 
 ## Why do startups leave Salesforce?
 
-Mostly because of price and setup.
+Price and setup are the usual reasons.
 
-Let's say there are five of you. Starter Suite costs $125 a month, which isn't bad. But it has no quotes, no forecast, and no Flow Builder (that's the automation tool). For those you need Pro Suite, and now you're at $500 a month, billed yearly. You also get 5 flows for the whole company, and guess who has to build them.
+Take a team of five. Starter Suite costs $125 a month, which is reasonable, but it has no quotes, no forecast and no Flow Builder, Salesforce's automation tool. Those start on Pro Suite, at $500 a month billed yearly. You also get only 5 flows for the whole company, and someone on your team has to build them.
 
 ![Price per user a month for each Salesforce Sales Cloud edition. Free Suite: $0. Starter Suite: $25, billed monthly or yearly. Pro Suite: $100, billed yearly, and the first edition with quoting and forecasting. Core: $195, Advanced: $395 and Max: $550, each billed yearly. Agentforce starts free with Foundations, and more AI actions use Flex Credits at $500 per 100,000.](salesforce-editions.svg)
 
-To be fair, you do get a lot for that. Here are Salesforce's main features:
+You do get a lot for the money. Here are Salesforce's main features:
 
 - **Sales, service, marketing, and commerce:** all in one app on Starter
 - **Gmail and Outlook integration:** on every plan
@@ -51,32 +49,31 @@ To be fair, you do get a lot for that. Here are Salesforce's main features:
 - **Deal scoring and call insights:** from Core, at $195 a user
 - **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
 
-If the forecast is the reason you're leaving, make sure you compare the plan that has it. The entry price won't tell you much:
+If the forecast is your reason for leaving, compare the plan that includes it, because entry prices won't tell you much:
 
 ```graphic
 kind: rows
 # What a forecast costs a team of five
 > A month. HubSpot depends on how you pay, the rest is yearly billing.
+{zoho.com} Zoho CRM Standard | [+ $70] | On the first paid plan
 {freshsales.io} Freshsales Enterprise | [+ $295] | Forecasting insights are on the top plan
 {hubspot.com} HubSpot Professional | [~ $450 to $500] | Plus $1,500 once for onboarding
 {salesforce.com} Salesforce Pro Suite | [~ $500] | Quotes and 5 flows come with it
 {tryomniscient.com} Omniscient Pro | [~ $695] | Call notes, briefs and 1,500 verified contacts a seat come with it
 ```
 
-Zoho CRM has a forecast on its cheapest paid plan too. It's not in there because its prices are on its own site.
-
 ## 13 best Salesforce alternatives for startups in 2027
 
-I looked at these as if nobody on the team is an admin. So what works on day one, and what do you have to build yourself?
+The reviews below assume that nobody on your team is a CRM admin. They focus on what works on the first day and what you'd have to build yourself.
 
 Prices are in US dollars, from each company's site in November and December 2026. The star ratings come from Capterra.
 
-In a hurry? Pick what you need and go from there:
+To find a shorter list, start with what your startup needs next:
 
 ```tree
 # Find your Salesforce alternative
 What does your startup want next?
-  To find customers and close them in one CRM: Omniscient | Otto does the busy work
+  To find customers and close them in one CRM: Omniscient
   Marketing and sales together: HubSpot, Zoho CRM
   A pipeline for the first hire: How does your team sell?
     Mostly by phone: Close
@@ -84,29 +81,24 @@ What does your startup want next?
   A data model you own: Attio, Twenty, folk
 ```
 
-Okay, here's the list.
-
 ### 1. Omniscient
 
-- **Best for:** Founders who don't want to be the CRM admin
-- **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** It sets itself up from your website
+- **Best for:** B2B founders who want a flexible CRM without running it as a second job
+- **Pricing:** Starts at $39 per seat a month, billed yearly. The forecast and call notes are on Pro, at $139
 
-[Omniscient](/product/agentic-crm/) is our agentic CRM, so of course I'm a fan. But the setup is the part I'd show anyone coming from Salesforce.
-
-You type in your website address. Otto, the built-in AI agent, reads your site and sets up the pipeline, the fields, and even the words your business uses:
+[Omniscient](/product/agentic-crm/) is an agentic CRM that finds leads, emails them and tracks the deals that follow. Setup is where it differs most from Salesforce. You enter your website address, and Otto, the built-in AI agent, reads the site and sets up your pipeline, your fields and the words your business uses:
 
 ![Otto's first question in Omniscient, asking for a company website so it can set up the pipeline, fields and words for the business](/assets/blog/product/setup-with-otto.webp "Setup starts with your website address")
 
-After that, your records fill in from your email and calendar. On Pro, they fill in from your calls too. So if a customer says they need security answers by Friday, Otto suggests a new next step and a new close date:
+After that, records fill in from your email and calendar. On Pro, they also fill in from calls. If a customer says they need security answers by Friday, Otto suggests a new next step and a new close date:
 
-![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A new close date and next step, straight from the conversation")
+![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A suggested close date and next step, taken from the conversation")
 
-And you don't lose the flexible part of Salesforce. You can still add your own objects, fields, stages, and workflows, just without any code. Here's the board:
+You keep some of the flexibility you had in Salesforce, because you can add objects, fields, stages and workflows without code. The board looks like this:
 
 ![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, on every plan")
 
-Adding people is just as light. Open someone's LinkedIn profile, press save in the Chrome extension, and their details and work email get filled in.
+Adding a person takes very little typing. Open their LinkedIn profile, press save in the Chrome extension, and their details and work email are filled in:
 
 ![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Add someone without filling in a form")
 
@@ -130,23 +122,22 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- You can [build your own objects and fields](/product/data-model/) without an admin
-- [Finding leads](/product/find-leads/) and [emailing them](/product/workflows/) is on every plan
-- [Call notes and deal updates](/product/meetings/) get written for you, on Pro
-- [Every answer from Otto](/product/ask-ai/) shows the quote it came from
-- [Skills](/product/skills/) get every rep to follow the same playbook, on Pro
-- It [imports from Salesforce](/integrations/), HubSpot, Attio, and Pipedrive
+- **Setup without an admin:** You can add [objects and fields](/product/data-model/) yourself after Otto creates the first version.
+- **Outreach on every plan:** [Finding leads](/product/find-leads/) and [emailing them](/product/workflows/) are included from Email.
+- **Records that show their source:** On Pro, [deal updates](/product/meetings/) and [answers](/product/ask-ai/) come with the quote behind them.
+- **A shared playbook:** [Skills](/product/skills/) help new reps handle common jobs the same way as everyone else, on Pro.
+- **A Salesforce importer:** It brings in [accounts, people, opportunities and notes](/integrations/), and also imports from HubSpot, Attio and Pipedrive.
 
-Here are some cons:
+**Cons**
 
-- The forecast and call notes are on Pro, at $139. If all you need is a forecast, Freshsales and Zoho CRM are cheaper
-- SSO, SCIM, and audit logs are only on Enterprise, which has a custom price
+- **An expensive forecast:** It's only on Pro, so Zoho CRM and Freshsales cost much less if that's all you need.
+- **Security controls are on Enterprise:** SSO, SCIM and audit logs come with a custom price.
+- **No phone dialer:** A calling team should choose Close.
+- **Some Salesforce data stays behind:** Files, tasks and custom objects aren't imported.
 
-For five people, that's $195 a month on Email or $695 on Pro. Multichannel is in the middle, at $79 a seat, and adds LinkedIn. You can see [all the plans here](/pricing/), and the trial gives you everything in Pro for 14 days, no card needed.
-
-Overall, if you want something flexible that doesn't need a babysitter, I'd start here.
+Omniscient is a good fit if you want to run prospecting and deals from one place and have nobody to manage a CRM. Five people pay $195 a month on Email or $695 on Pro. Multichannel, at $79 a seat, adds LinkedIn. All [three plans are listed here](/pricing/), and the 14-day trial includes everything in Pro with no card. If you're leaving Salesforce purely to cut costs and don't need lead finding, start with Zoho CRM.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=salesforce-alternatives-for-startups&start=crm
@@ -159,12 +150,11 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ```
 
 - **Best for:** Startups that get their leads from marketing
-- **Pricing:** Free for two users, then [from $20 per seat a month](https://www.hubspot.com/pricing/sales)
-- **What I like:** Two founders can use it for free until they hire someone
+- **Pricing:** Free for two users, then [from $20 per seat a month](https://www.hubspot.com/pricing/sales). Professional is $90 to $100, depending on how you pay
 
-HubSpot puts marketing, sales, and support in one place. Someone fills in a form on your website, you call them, and both of those show up on the same contact.
+HubSpot combines marketing, sales and support in one system. When someone fills in a form on your website and a rep calls them, both events appear on the same contact. In Salesforce, you'd often set up more than one product to get there.
 
-It also has an AI assistant called Breeze. You can ask it to look into a company, come up with questions for a call, or plan your day. I like that it shows you what it knew when it answered:
+Its AI assistant, Breeze, can research a company, suggest questions for a call or plan your day. It also shows what information it used, which makes the answer easier to judge:
 
 ![Breeze Assistant answering a request for today's priorities with a day brief, next to a panel showing the business and user context it used](/assets/blog/hubspot-crm-review/hubspot-breeze.webp "Breeze Assistant and the context it used. Image: HubSpot Knowledge Base")
 
@@ -183,19 +173,20 @@ Here are HubSpot's main features:
 - **App marketplace:** connects to over 2,000 apps
 - **Mobile app:** for iPhone and Android
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- The free plan has no end date
-- Sequences stop by themselves when someone replies
-- View-only seats are free on paid plans
+- **A free start for founders:** Two people can use it until they hire, with no end date.
+- **Ready-made marketing tools:** Forms, chat and email are there from the beginning.
+- **Follow-ups that stop on a reply:** Sequences end automatically when a buyer answers or books a meeting.
+- **No charge for viewers:** On paid plans, people who only read records get a free seat.
 
-Here are some cons:
+**Cons**
 
-- Sequences and forecasting need Professional. For five people, that's $450 to $500 a month, so about the same as Salesforce Pro Suite
-- There's a $1,500 onboarding fee on Professional, and $3,500 on Enterprise (which starts at $150 a seat)
-- If your team shrinks, you keep paying for the empty seats until you renew
+- **Little saving at the forecast level:** Five Professional seats cost about the same as Salesforce Pro Suite.
+- **Onboarding fees:** Professional adds $1,500 once, and Enterprise, from $150 a seat, adds $3,500.
+- **Seats are locked until renewal:** If your team shrinks, the bill doesn't.
 
-Overall, it's the best free start if marketing matters to you. But if you're leaving Salesforce to save money on a forecast, this isn't the one.
+HubSpot is an excellent place to start if marketing brings in your leads. Five people on Professional pay $450 to $500 a month, so it's the wrong move if you're leaving Salesforce to get a cheaper forecast. Seed and Series A startups should apply for its startup discount first.
 
 ### 3. Pipedrive
 
@@ -204,12 +195,11 @@ Overall, it's the best free start if marketing matters to you. But if you're lea
 ```
 
 - **Best for:** Your first sales hire
-- **Pricing:** [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
-- **What I like:** Nobody needs training to use it
+- **Pricing:** [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing). There's a 14-day trial with no card
 
-Pipedrive opens on a board with all of your deals. That's it. A new rep can look at it and know what to do next, which is not something people say about Salesforce.
+Pipedrive opens on a board with all of your deals, so a new rep can see at once what's in progress and what needs attention. After Salesforce, most people will find it much simpler.
 
-There's also an AI Sales Assistant that points out which deals you'll probably win or lose. You can ask it about your own data, or about how Pipedrive works:
+An AI Sales Assistant points out which deals you're likely to win or lose. You can ask it about your own data or about how Pipedrive works:
 
 ![The Pipedrive Sales Assistant panel greeting the user, with options to ask about your data or ask about Pipedrive, and an Ask your first question button](/assets/blog/pipedrive-review/pipedrive-assistant.webp "The AI Sales Assistant. Image: Pipedrive help center")
 
@@ -228,33 +218,32 @@ Here are Pipedrive's main features:
 - **AI email writing:** from Premium
 - **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- The board is on every plan
-- Nova preps you before a meeting and drafts the updates after
-- You can have as many contacts as you want
+- **Quick to learn:** The board is on every plan, and most people understand it without training.
+- **Meeting help included:** Nova prepares you before a call and drafts the updates afterward.
+- **No contact limit:** You can bring over your full Salesforce list.
 
-Here are some cons:
+**Cons**
 
-- Lite holds 2,500 leads and deals per seat, and closed ones count too. So you may have to leave some old Salesforce deals behind
-- Lite has no automations at all
-- You can't customize it anywhere near as much as Salesforce
+- **A limit on deals:** Lite holds 2,500 leads and deals per seat, and closed ones count, so you may need to leave older records behind.
+- **No automations on Lite:** Email sync isn't there either, and both start on Growth.
+- **Less customization:** You can add fields and pipelines, but it won't bend as far as Salesforce does.
 
-Overall, it's perfect if you just want a clear pipeline. Look at Growth first, because that's where email sync starts.
+Pipedrive is a very good choice if a clear pipeline is what you're missing. Look at Growth first, because it adds email sync, sequences and a forecast view. If your process relies on custom objects, Attio is a closer replacement.
 
 ### 4. Attio
 
-- **Best for:** Startups that like custom objects but not consultants
-- **Pricing:** Free for three users, then [$40 a month for the first user and $35 for each extra one](https://attio.com/pricing)
-- **What I like:** It's the closest thing to Salesforce's flexibility on this list
+- **Best for:** Startups that rely on custom objects
+- **Pricing:** Free for three users, then [$40 a month for the first user and $35 for each extra one](https://attio.com/pricing), billed yearly. Pro starts at $100
 
-If custom objects are the one thing you'd miss about Salesforce, look at Attio. An object is just a type of record, like a company or a contract. So you could make one for contracts, add the end dates, and suddenly you have a list of renewals to call.
+Attio comes closest to Salesforce's flexibility on this list. An object is a type of record, such as a company or a contract. You could create one for contracts, add the end dates and get a list of renewals to call.
 
-It also builds your contacts and companies from your email and calendar. Here's what a company looks like:
+Contacts and companies are created from your email and calendar, so a record like this one fills in largely without your help:
 
 ![An Attio company record for Mailchimp with company details on the left and an Overview tab showing highlights, recent activity, emails and notes](/assets/blog/attio-review/attio-record.webp "A company record page. Image: Attio help center")
 
-The startup discount is really good, too. Venture-backed startups with up to 10 seats can get 80% off a year of Pro. That takes five people from $416 a month to about $83.
+Venture-backed startups with up to 10 seats can get 80% off a year of Pro. For five people, that lowers the cost from $416 a month to about $83.
 
 Here are Attio's main features:
 
@@ -269,19 +258,20 @@ Here are Attio's main features:
 - **Call intelligence:** recording and notes for your calls, from Pro
 - **SSO and audit logs:** an add-on for Pro, and included with Ultra
 
-Here are some things I like about Attio:
+**Pros**
 
-- You decide what the objects and fields are
-- There's a guide for moving over from Salesforce
-- The startup discount makes Pro really affordable in year one
+- **Custom objects you can build yourself:** You don't need a consultant to change the structure.
+- **Help with the move:** Attio has a guide for coming over from Salesforce.
+- **A large startup discount:** Pro is very affordable in the first year if you qualify.
+- **AI from the free plan:** Three people can use Ask Attio, enrichment and workflows at no cost.
 
-Here are some cons:
+**Cons**
 
-- Custom objects are only on Pro, at $100 a month with one seat and $79 for each extra one
-- You have to apply for the discount within 90 days of opening your workspace, and it drops to 30% in year two
-- Single sign-on is $30 more per seat on Pro
+- **Custom objects need Pro:** It costs $100 a month with one seat and $79 for each extra one.
+- **The discount is time-limited:** You have to apply within 90 days of opening your workspace, and it falls to 30% in year two.
+- **Single sign-on is extra:** It adds $30 per seat on Pro.
 
-Overall, it's a great pick if someone on your team likes designing systems. And if you've raised money, apply for that discount right away.
+Attio is a great replacement if someone on your team understands your data and enjoys organizing it. Apply for the discount early if you've raised money. If you'd like the structure decided for you, Salesflare or Pipedrive will be easier.
 
 ### 5. Zoho CRM
 
@@ -289,13 +279,12 @@ Overall, it's a great pick if someone on your team likes designing systems. And 
 4.3 | Capterra | https://www.capterra.com/p/155928/Zoho-CRM/reviews/
 ```
 
-- **Best for:** Getting a forecast without the Salesforce price
-- **Pricing:** Free for three users, then [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
-- **What I like:** The forecast is on the cheapest paid plan
+- **Best for:** Getting a forecast at a much lower price
+- **Pricing:** Free for three users, then [$14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), billed yearly. Professional is $23
 
-With Salesforce, you need Pro Suite to get a forecast. With Zoho, you need Standard, the cheapest plan you can buy. It adds up the deals in your pipeline, and that's your number for the next investor update.
+Zoho CRM is a broad CRM with many of the same building blocks as Salesforce. Its forecast is on Standard, the cheapest paid plan, and adds up the deals in your pipeline so you have a number for the next investor update.
 
-You can also pay monthly with no contract. That's nice when you have no idea how big your team will be in six months.
+Standard also includes calling and automatic follow-ups by email, task, call or WhatsApp. You can pay monthly with no contract, which is helpful when you can't predict how many people you'll have in six months.
 
 Here are Zoho CRM's main features:
 
@@ -310,19 +299,20 @@ Here are Zoho CRM's main features:
 - **AI agents, call transcripts, and writing help:** from Professional
 - **Territory management:** from Enterprise
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- Calling is built in from Standard
-- No contract if you don't want one
-- The free plan fits three people, not two
+- **A low-cost forecast:** Standard has one for $14 a user, compared with $100 on Pro Suite.
+- **Calling built in:** You can phone leads without connecting another service.
+- **Flexible terms:** There's no yearly commitment unless you choose one.
+- **Three free users:** You can explore it with your cofounders before paying.
 
-Here are some cons:
+**Cons**
 
-- The free plan stops at 5,000 records, and one Salesforce import could use that up
-- Blueprint (which walks reps through your process) needs Professional
-- There are four paid plans with very long feature lists, so give yourself time to compare
+- **5,000 records on the free plan:** A single Salesforce import could fill it.
+- **Guided sales steps need Professional:** Blueprint isn't on Standard.
+- **Many plans and options:** Set aside time to compare the feature lists before you choose.
 
-Overall, it gives you a lot of what Salesforce does for less. You just have to be okay with a busier product. And if you're in the UK, remember to add VAT to the prices.
+Zoho CRM offers the best value here for a team that wants to keep a Salesforce-style system. Five people pay $70 a month on Standard or $115 on Professional, before local taxes such as VAT. If a busy interface would put your team off, choose Pipedrive.
 
 ### 6. Close
 
@@ -331,12 +321,11 @@ Overall, it gives you a lot of what Salesforce does for less. You just have to b
 ```
 
 - **Best for:** Startups that sell by phone
-- **Pricing:** Starts at [$9 a month for one user](https://www.close.com/pricing), then $35 per user
-- **What I like:** They'll move your Salesforce data over for free
+- **Pricing:** Starts at [$9 a month for one user](https://www.close.com/pricing), then $35 per user, billed yearly. Growth is $99
 
-With Close, you call, text, and email people from the same screen. No phone system to buy, nothing to connect.
+Close is a CRM for outbound teams, with calling, texting and email on one screen. There's no separate phone system to buy or connect.
 
-And since all of those conversations are saved, you can ask Chloe (their AI assistant) about them. Things like "what objections came up?" or "who asked for a call back?"
+Your conversations are saved with each lead, and you can ask Chloe, the AI assistant, about them. For example, it can list the objections that came up or the people who asked for a call back:
 
 ![The Chloe chat panel in Close with suggested prompts such as summarizing key themes and finding action items across 14 conversations](/assets/blog/close-crm-review/close-chloe.webp "Chloe, Close's AI assistant. Image: Close help center")
 
@@ -355,19 +344,19 @@ Here are Close's main features:
 - **Calendar search:** finds past and upcoming meetings with your contacts
 - **Unlimited users and leads:** from Essentials
 
-Here are some things I like about Close:
+**Pros**
 
-- Calling and texting are on every plan
-- Free help with the move
-- Five people on Essentials pay $175 a month
+- **Free migration from Salesforce:** Close moves your standard data for you.
+- **Calls and texts from the first plan:** Even a solo founder can use both.
+- **Useful answers from past calls:** Chloe is on every plan, so you don't need to upgrade to search conversations.
 
-Here are some cons:
+**Cons**
 
-- If one rep needs the Power Dialer, everyone moves to Growth. That's $495 a month for five, basically the same as Pro Suite
-- Calls, texts, and numbers cost extra
-- On a yearly plan, you can't downgrade until the term is over
+- **The Power Dialer lifts everyone's price:** If one rep needs it, the whole team moves to Growth.
+- **Usage costs extra:** Calls, texts and numbers are added to the bill.
+- **Yearly plans can't be reduced early:** You have to wait for the term to end.
 
-Overall, go with Close if the phone is how you sell. If you only make a few calls a week, Freshsales has a phone too and costs way less.
+Close is the best choice if most of your sales happen on the phone. Five people pay $175 a month on Essentials or $495 on Growth, which is almost the price of Pro Suite. If you only make a few calls a week, Freshsales has a phone too and costs much less.
 
 ### 7. Salesflare
 
@@ -376,12 +365,11 @@ Overall, go with Close if the phone is how you sell. If you only make a few call
 ```
 
 - **Best for:** Founders who sell over email
-- **Pricing:** Starts at [$29 per user a month](https://salesflare.com/pricing), billed yearly
-- **What I like:** The CRM fills itself in
+- **Pricing:** Starts at [$29 per user a month](https://salesflare.com/pricing), billed yearly. Pro is $49
 
-Imagine you get back from a trade show and email everyone you met. With Salesflare, that's all you have to do. It adds the people and their companies, and grabs the details from their email signatures.
+Salesflare builds your contact list from the emails you send and receive. If you write to everyone you met at a trade show, it adds the people and their companies, then takes the details from their signatures.
 
-That's a big change if you're used to filling in Salesforce by hand.
+For a team used to filling in Salesforce by hand, that removes a lot of work. It's also simple to set up, because it's designed around one kind of B2B sale.
 
 Here are Salesflare's main features:
 
@@ -396,19 +384,19 @@ Here are Salesflare's main features:
 - **Custom dashboards and reports:** from Pro
 - **Lead credits:** 5 on Growth and 100 on Pro, for finding new people
 
-Here are some things I like about Salesflare:
+**Pros**
 
-- New contacts and companies create themselves
-- You can send email campaigns from the first plan
-- The trial is 30 days, which is enough to see it work
+- **Records that create themselves:** New contacts and companies appear as you email people.
+- **Campaigns from Growth:** You can write to a list without another tool.
+- **Plenty of time to test:** The trial lasts 30 days.
 
-Here are some cons:
+**Cons**
 
-- Help with moving your data is listed on Enterprise, which starts at $495 a month for five
-- Custom reports need Pro, at $49
-- You pay more if you go monthly. For five people on Pro, it's $75 a month more
+- **Import help is on Enterprise:** That plan costs $495 a month for five people, so you'll probably move the data yourself.
+- **Custom reports need Pro:** Growth may feel limited if you build a lot of reports in Salesforce.
+- **Monthly billing costs more:** Five people on Pro pay $75 extra a month without the yearly plan.
 
-Overall, it's a really good fit for a small team that lives in email. Just know that you'll probably do the Salesforce import yourself.
+Salesflare is a good match for a small team that does most of its selling by email. Five people pay $145 a month on Growth or $245 on Pro. If you have several sales processes or complex rules, Zoho CRM gives you more control.
 
 ### 8. Freshsales
 
@@ -416,13 +404,12 @@ Overall, it's a really good fit for a small team that lives in email. Just know 
 4.5 | Capterra | https://www.capterra.com/p/155563/Freshsales/reviews/
 ```
 
-- **Best for:** Teams that like how Salesforce works but not what it costs
-- **Pricing:** Starts at [$9 per user a month](https://www.freshworks.com/crm/pricing/), billed yearly
-- **What I like:** Five people can start for $45 a month
+- **Best for:** Teams that want familiar sales features at a lower price
+- **Pricing:** Starts at [$9 per user a month](https://www.freshworks.com/crm/pricing/), billed yearly. Pro is $39 and Enterprise is $59
 
-This one will feel familiar. Leads get a score, reps get territories, and deals move across a board. It's just a lot cheaper.
+Freshsales has many of the ideas you'll know from Salesforce. Leads get a score, reps get territories, and deals move across a board. The first plan, Growth, includes phone, email and chat.
 
-Growth gets you phone, email, and chat. Pro costs five people $195 a month and adds territories, so two reps don't end up emailing the same person.
+Pro adds territories, sequences and contact scoring. That's the plan to look at once you have more than one rep, because territories stop two people from contacting the same lead.
 
 Here are Freshsales' main features:
 
@@ -437,19 +424,19 @@ Here are Freshsales' main features:
 - **Forecasting insights:** on Enterprise
 - **Freddy AI Agent:** a chatbot with 500 sessions included once, then $49 per 100
 
-Here are some things I like about Freshsales:
+**Pros**
 
-- The AI scores how interested a lead looks
-- It's one of the cheapest ways to get started
-- You can try the full CRM for 14 days
+- **Inexpensive to start:** Five people pay $45 a month on Growth.
+- **AI lead scoring:** Reps can see which leads look most interested.
+- **A complete trial:** You can test the full CRM for 14 days.
 
-Here are some cons:
+**Cons**
 
-- Custom modules are only on Enterprise, at $59. So your custom objects from Salesforce won't fit on Growth or Pro
-- Forecasting insights are on Enterprise too, which is $295 a month for five
-- Branded documents cost $19 more per user
+- **Custom modules only on Enterprise:** Your Salesforce custom objects won't fit on Growth or Pro.
+- **A forecast costs more here than on Zoho CRM:** Forecasting insights are on Enterprise too, at $295 a month for five.
+- **Documents are an add-on:** Branded ones cost $19 more per user.
 
-Overall, think of it as a simpler, cheaper Salesforce. If you use a lot of custom objects, look at Attio or Twenty first.
+Freshsales is a practical way to keep a familiar setup and pay less. Expect to pay $195 a month for five people on Pro. If your team depends on custom objects, compare Attio and Twenty before you decide.
 
 ### 9. monday CRM
 
@@ -458,12 +445,11 @@ Overall, think of it as a simpler, cheaper Salesforce. If you use a lot of custo
 ```
 
 - **Best for:** Startups that already plan their work on monday.com
-- **Pricing:** Starts at [$12 per seat a month](https://mondaycrm.ai/pricing), with at least 3 seats
-- **What I like:** Your team already knows how to use it
+- **Pricing:** Starts at [$12 per seat a month](https://mondaycrm.ai/pricing), billed yearly, with at least 3 seats
 
-When a CRM feels like extra homework, people stop filling it in. If you already use monday.com, your pipeline is one more board in a tool you have open anyway.
+monday CRM is built on monday.com's boards. If your team already plans its work there, the pipeline becomes another board in a tool people open every day, which makes it more likely to stay up to date.
 
-AI fills in the fields after a call, and another agent gets your notes ready for the next meeting. Need a new deal stage? You just add it. No developer.
+AI fills in fields after a call, and an agent prepares your notes for the next meeting. You can add a deal stage or a column yourself, with no developer.
 
 Here are monday CRM's main features:
 
@@ -476,29 +462,28 @@ Here are monday CRM's main features:
 - **AI credits:** 6,000 one-time credits to try the AI features
 - **24/7 support:** on every plan
 
-Here are some things I like about monday CRM:
+**Pros**
 
-- You can change everything yourself
-- Standard costs five people $85 a month, less than Salesforce Starter Suite
-- You can invite as many read-only viewers as you like, for free
+- **Easy to change:** You can adjust pipelines and boards as your process develops.
+- **Free access for the rest of the company:** Read-only viewers don't need a seat.
+- **Less than Salesforce Starter:** Standard costs five people $85 a month, compared with $125.
 
-Here are some cons:
+**Cons**
 
-- Yearly plans are paid up front. Five Pro seats are $1,680 on day one
-- Basic only gives you 5 columns per board, and you'll use those up with the basics
-- Sequences and mass emails need Pro, at $28 a seat
+- **Yearly plans are paid upfront:** Five Pro seats come to $1,680 on the first day.
+- **Few columns on Basic:** You get 5 per board, which owner, stage, value, date and next step would use up.
+- **Outreach needs Pro:** Sequences and mass emails start there, at $28 a seat.
 
-Overall, it's an easy yes if monday.com is already part of your week. If it isn't, I don't think I'd switch to it just for the CRM.
+monday CRM is an easy choice if monday.com is already part of your week. Five people pay $140 a month on Pro. If you don't use it for anything else, a dedicated sales CRM such as Pipedrive will take less shaping.
 
 ### 10. Nutshell
 
-- **Best for:** Teams that want a real person to help them move
-- **Pricing:** Starts at [$13 per user a month](https://www.nutshell.com/pricing), billed yearly
-- **What I like:** Onboarding and data migration are free
+- **Best for:** Teams that want a person to help them move
+- **Pricing:** Starts at [$13 per user a month](https://www.nutshell.com/pricing), billed yearly. Growth is $25
 
-Leaving Salesforce is the hard part, and Nutshell helps you with that for free. No setup fees either.
+Leaving Salesforce is often the hardest step, and Nutshell helps with it at no charge. Onboarding and data migration are free, and there are no setup fees.
 
-Once you're in, it writes up your calls and puts the summary on the right lead. On Growth, you can also have new leads sent to the right rep automatically, so nobody has to ask "is anyone on this?"
+Once you're running, it writes up your calls and saves the summary on the right lead. On Growth, rules can send each new lead to the right rep, so it's always clear who should follow up.
 
 Here are Nutshell's main features:
 
@@ -514,19 +499,19 @@ Here are Nutshell's main features:
 - **Meeting scheduler:** from Pro
 - **Email marketing:** an add-on, at $25 a month for 1,000 contacts
 
-Here are some things I like about Nutshell:
+**Pros**
 
-- They move your data and get you set up
-- Contacts are unlimited on every plan
-- Five people on Growth pay $125 a month, the same as Starter Suite
+- **Free hands-on help:** Its team moves your data and gets you set up.
+- **Unlimited contacts:** You can bring your whole Salesforce database on any plan.
+- **Lead capture included:** Web chat, forms and landing pages are on every plan.
 
-Here are some cons:
+**Cons**
 
-- Foundation only holds 100 open leads, so plan on Growth at $25
-- Growth shares 20 AI outcomes a month across the team, so you could run out
-- Phone support is only on Enterprise, at $79
+- **Foundation is small:** It holds 100 open leads, so most teams should plan on Growth.
+- **Shared AI limits:** Growth has 20 AI outcomes a month for the whole team.
+- **Phone support is on the top plan:** It's listed on Enterprise, at $79 a user.
 
-Overall, it's a safe choice if nobody on your team wants to own the move.
+Nutshell is a safe pick when nobody on your team wants to own the migration. Growth costs five people $125 a month, the same as Starter Suite. If you need a fully custom data model, it won't replace what you had in Salesforce.
 
 ### 11. Copper
 
@@ -535,12 +520,11 @@ Overall, it's a safe choice if nobody on your team wants to own the move.
 ```
 
 - **Best for:** Service startups on Google Workspace
-- **Pricing:** Starts at [$23 per seat a month](https://www.copper.com/pricing), billed yearly
-- **What I like:** You don't have to open the CRM to use it
+- **Pricing:** Starts at [$23 per seat a month](https://www.copper.com/pricing), billed yearly. Professional is $59
 
-Copper lives inside Gmail and Google Calendar. You're reading an email, and the customer's whole history is right there. You reply, and it gets saved.
+Copper brings the CRM into Gmail and Google Calendar. When you open an email, the customer's history is beside it, and your reply is saved without any extra steps.
 
-On Professional, you can see what each deal is worth, and flag the ones that are slipping:
+On Professional, you can see what each deal is worth and flag the ones that are slipping:
 
 ![A Copper pipeline board with Discovery Call Booked, Demo and Negotiation stages, deal cards with company, contact and value, and a Pipeline card flags panel with High Value and Slipping flags turned on](/assets/blog/copper-crm-review/copper-pipeline.webp "A sales pipeline with deal values. Image: Copper help center")
 
@@ -559,19 +543,19 @@ Here are Copper's main features:
 - **LinkedIn:** add someone as a contact in one click, on every plan
 - **Mobile apps:** on every plan
 
-Here are some things I like about Copper:
+**Pros**
 
-- Emails and meetings get logged while you work
-- There's almost nothing to learn if you know Gmail
-- Task automation is on every plan
+- **Logging happens as you work:** Emails and meetings are saved without a separate update.
+- **Very short learning curve:** If your team knows Gmail, they'll know most of Copper.
+- **Automatic to-dos:** Task automation comes with every plan.
 
-Here are some cons:
+**Cons**
 
-- Basic doesn't track won or lost deals, so it can't replace your Salesforce opportunities. You need Professional, at $295 a month for five
-- Basic stops at 2,500 contacts
-- Personal onboarding is only for some yearly plans, from Professional up
+- **Basic can't replace Salesforce opportunities:** It doesn't track won or lost deals.
+- **A contact cap:** Basic stops at 2,500.
+- **Onboarding is limited:** Personal help is only for some yearly plans, from Professional up.
 
-Overall, it's a great fit if your team is in Gmail all day. If not, get Pipedrive.
+Copper is a great fit for a team that spends the day in Gmail. Five people pay $295 a month on Professional, which is the plan to budget for. If your company uses Outlook, choose Pipedrive or Salesflare.
 
 ### 12. folk
 
@@ -579,13 +563,12 @@ Overall, it's a great fit if your team is in Gmail all day. If not, get Pipedriv
 4.5 | Capterra | https://www.capterra.com/p/251534/folk/reviews/
 ```
 
-- **Best for:** Founders who have a list of people, not a pipeline yet
-- **Pricing:** Starts at [$24 per user a month](https://www.folk.app/pricing), billed yearly
-- **What I like:** The Chrome extension for LinkedIn
+- **Best for:** Founders who are building relationships before they have a pipeline
+- **Pricing:** Starts at [$24 per user a month](https://www.folk.app/pricing), billed yearly. Premium is $48
 
-Before you need stages and forecasts, you mostly need to keep track of who you're talking to. That's what folk is for.
+folk is a contact-first CRM for the stage when you mostly need to remember who you're talking to. You can search Sales Navigator, save the people you like, and have AI score them against your ideal customer.
 
-You search Sales Navigator, save the people you like, and the AI scores them against your ideal customer. The extension sits right next to their LinkedIn profile:
+The folkX extension sits next to a person's LinkedIn profile, showing what you already know about them:
 
 ![The folkX side panel open on a LinkedIn profile, showing the saved contact with Enrich, Open in folk, details, interactions and notes](/assets/blog/folk-crm-review/folk-folkx.webp "folkX on a LinkedIn profile. Image: folk help center")
 
@@ -602,29 +585,28 @@ Here are folk's main features:
 - **Dashboards:** from Premium
 - **API, Zapier, and Make:** from Premium
 
-Here are some things I like about folk:
+**Pros**
 
-- Saving people from LinkedIn takes a second
-- You can send email campaigns on the first plan
-- Their team will import your old CRM for you, on Premium
+- **Easy to add people:** Saving someone from LinkedIn takes a click.
+- **Email campaigns on Standard:** You can start outreach on the first plan.
+- **Import help on Premium:** folk's team will bring in the data from your current CRM.
 
-Here are some cons:
+**Cons**
 
-- Deals and dashboards need Premium, at $48. That's $240 a month for five
-- On Standard, you sync 1 account per person, and WhatsApp counts as one
-- If you don't upgrade when the trial ends, your account gets blocked. So export your data before day 14
+- **Deals and dashboards need Premium:** Without them, it isn't a full replacement for Salesforce.
+- **One synced account on Standard:** WhatsApp counts as one, so you may have to choose.
+- **Access stops after the trial:** Your account is blocked if you don't upgrade, so export your data before day 14.
 
-Overall, it's great for the early days when it's all about people. It's not a like-for-like swap for Salesforce unless you go Premium.
+folk works very well in the early days, when sales is mostly conversations. Moving from Salesforce with real deals means Premium, at $240 a month for five people. If you already have a structured pipeline, Pipedrive will feel more complete.
 
 ### 13. Twenty
 
-- **Best for:** Startups with an engineer to spare
-- **Pricing:** Free if you host it, or [$9 per user a month](https://twenty.com/pricing) in the cloud
-- **What I like:** It's open source, so you can change anything
+- **Best for:** Startups with an engineer who can run the CRM
+- **Pricing:** Free if you host it, or [$9 per user a month](https://twenty.com/pricing) in the cloud, billed yearly
 
-Twenty is an open source CRM. You can run it on your own server for free and change the code if you want to. Most small teams will probably just want the cloud version, which is $45 a month for five people.
+Twenty is an open source CRM. You can run it on your own server and change the code, or use the cloud version if you'd rather not manage hosting. Most small teams will find the cloud version enough.
 
-You get custom objects, workflows, and dashboards without having to go up a plan. Here are the main parts:
+Custom objects, workflows and dashboards are all available without moving up a plan. These are the main parts:
 
 ![Six parts of Twenty side by side: a data model table, a kanban view with Figma and Notion deals, a workflow, a filtered company list, email sync and a dashboard](/assets/blog/vendors/twenty-crm-tools.webp "The main parts of Twenty. Image: Twenty on GitHub")
 
@@ -642,23 +624,23 @@ Here are Twenty's main features:
 - **Detailed permissions and validation rules:** from Organization
 - **SSO:** on Enterprise in the cloud
 
-Here are some things I like about Twenty:
+**Pros**
 
-- Unlimited custom objects for $9 a user, which is wild next to Attio Pro
-- You can import from Salesforce with a CSV or the API
-- The trial is 30 days with no card
+- **Custom objects at a low price:** They're unlimited at $9 a user, while Attio starts them on Pro.
+- **Two ways to import:** You can bring Salesforce data in with a CSV or through the API.
+- **A 30-day trial:** It doesn't need a card.
 
-Here are some cons:
+**Cons**
 
-- Free hosting isn't really free. Your engineers pay for it with their time
-- Pro only comes with 1 AI and workflow credit per user a month. Extra packs start at $20 a month
-- Single sign-on in the cloud needs Enterprise, at $39
+- **Self-hosting takes time:** The software is free, but your engineers have to install, update and secure it.
+- **Little AI on Pro:** You get 1 credit per user a month, and extra packs start at $20.
+- **Single sign-on needs Enterprise:** That's $39 a user in the cloud.
 
-Overall, if you have a developer who's into it, this is a lot of CRM for very little money. If you don't, you might end up with the same setup project you left Salesforce to get away from.
+Twenty gives a technical team a lot of CRM for $45 a month for five people. Without a developer, you could end up with the same kind of setup project you're trying to leave, so choose Pipedrive or Nutshell in that case.
 
 ## Salesforce alternatives for startups compared
 
-Here's everything in one table, with the lowest paid price for each:
+This table shows the lowest paid price for each:
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
@@ -666,9 +648,9 @@ Omniscient | tryomniscient.com | Not rated | Sets itself up and finds leads | [$
 HubSpot | hubspot.com | 4.5/5 | Marketing and sales on one CRM | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Pipedrive | pipedrive.com | 4.5/5 | A pipeline anyone can read | [See pricing](https://www.pipedrive.com/en/pricing)
 Attio | attio.com | Not rated | Objects you shape yourself | [$40/month for the workspace and first user](https://attio.com/pricing)
-Zoho CRM | zoho.com | 4.3/5 | Forecasts on the lowest paid plan | [See pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+Zoho CRM | zoho.com | 4.3/5 | Forecasts on the lowest paid plan | [$14/user/month billed annually](https://www.zoho.com/crm/zohocrm-pricing.html)
 Close | close.com | 4.7/5 | Calling and SMS built in | [$9/month billed annually](https://www.close.com/pricing)
-Salesflare | salesflare.com | 4.7/5 | Contacts that fill themselves in | [$29/user/month billed annually](https://salesflare.com/pricing)
+Salesflare | salesflare.com | 4.7/5 | Contacts added from your inbox | [$29/user/month billed annually](https://salesflare.com/pricing)
 Freshsales | freshsales.io | 4.5/5 | Low starting seat price | [$9/user/month billed annually](https://www.freshworks.com/crm/pricing/)
 monday CRM | monday.com | 4.7/5 | Sales on project boards | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)
 Nutshell | nutshell.com | Not rated | Free migration during the trial | [$13/user/month billed annually](https://www.nutshell.com/pricing)
@@ -677,17 +659,17 @@ folk | folk.app | 4.5/5 | LinkedIn capture for founders | [$24/user/month billed
 Twenty | twenty.com | Not rated | Open source, free to self-host | [$9/user/month billed annually](https://twenty.com/pricing)
 ```
 
-And here's how the first paid plans look next to Salesforce:
+And here's how some of the first paid plans look next to Salesforce:
 
 ![Price per seat a month on yearly billing, on each alternative's first paid plan: Freshsales Growth $9, Twenty Pro $9, monday CRM Basic $12 from 3 seats, Copper Basic $23, Salesflare Growth $29, Attio Plus $35 for each user after the first and Omniscient Email $39. Outlined for comparison: Salesforce Starter Suite at $25 and Salesforce Pro Suite at $100. Not shown: HubSpot, Close, folk and Nutshell, which price their first plan in other ways, and Pipedrive and Zoho CRM.](seat-prices.svg)
 
 ## When should a startup stay on Salesforce?
 
-Sometimes staying is the right call. If you're pretty sure you'll need Salesforce again in three years, switching twice is going to hurt more.
+Staying is sometimes the better choice. If you're fairly sure you'll need Salesforce again in three years, moving away and back will cost more than the setup work does now.
 
-It's also not as bad as people say. The Free Suite costs $0 and connects to Gmail or Outlook. Starter Suite covers sales, service, marketing, and commerce for $25, and comes with Slack. And if you ever need help, there are tons of consultants and apps for it.
+The lower plans are also more capable than their reputation suggests. Free Suite costs $0 and connects to Gmail or Outlook. Starter Suite covers sales, service, marketing and commerce for $25, with Slack included. There are many consultants and apps to help you, too.
 
-Here's how I'd think about it:
+This table can help you decide:
 
 ```graphic
 kind: rows
@@ -695,29 +677,29 @@ kind: rows
 You need several sales processes, territories or approval steps | [~ Stay] | Large companies buy this way
 Someone on your team already runs Salesforce well | [~ Stay] | The setup work is covered
 Your team uses your custom objects and automations every day | [~ Stay] | You'd have to rebuild them
-A founder does the admin work at night | [+ Switch] | A simpler CRM needs less setup
+A founder does the admin work after hours | [+ Switch] | A simpler CRM needs less setup
 You'd buy Pro Suite only for the forecast | [+ Switch] | Other CRMs have one for less
 ```
 
-If the first three don't sound like you, something simpler will do the job.
+If none of the first three describe you, a simpler CRM will probably do the job.
 
 ## How to choose a Salesforce alternative
 
-Before you look at any features, ask who's going to set it up and when. If nobody has a free week, cross off the build-your-own ones.
+Before you compare features, decide who will set the CRM up and when. If nobody can spare a week, remove the build-your-own options from your list.
 
-Then I'd go through these:
+Then work through these questions:
 
-- **What's the one thing it has to do well?** Finding leads? Logging calls? Pick one.
-- **What will it cost in a year?** Price it for the team you'll have, not the one you have now. Going from five to seven people takes Omniscient Email from $195 to $273 a month, Omniscient Pro from $695 to $973, and Salesforce Pro Suite from $500 to $700.
-- **How is AI priced?** With some CRMs, it's part of the seat. With others, it's credits that can run out mid-month.
-- **Who moves your data?** Close and Nutshell do it for free. With the rest, check that accounts, contacts, leads, and opportunities all come over.
-- **Can your newest person use it?** Ask them to add a deal and find last week's emails. If they can do it without asking you, you don't need an admin.
+- **What does it need to do best?** It might be finding leads, logging calls or forecasting. Choose the CRM that's strongest at that one job.
+- **What will it cost in a year?** Price it for the team you expect to have. Going from five to seven people takes Omniscient Email from $195 to $273 a month, Omniscient Pro from $695 to $973, and Salesforce Pro Suite from $500 to $700.
+- **How is AI priced?** Some CRMs include it in the seat. Others use credits that can run out before the month ends.
+- **Who moves your data?** Close and Nutshell do it for free. With the rest, check that accounts, contacts, leads and opportunities all come over.
+- **Can your newest person use it?** Ask them to add a deal and find last week's emails. If they manage without help, you won't need an admin.
 
 ## How to move from Salesforce to another CRM
 
-For a small startup, the import itself often takes an afternoon. It's the checking that takes time.
+For a small startup, the import itself often takes an afternoon. Allow more time for checking the results.
 
-There are a few Salesforce things that trip people up:
+A few parts of Salesforce need extra care:
 
 - **Leads and contacts are separate:** Make sure the leads you never turned into contacts come over too.
 - **Records without an email:** Some importers skip them, so export those first.
@@ -733,12 +715,12 @@ Then do it in this order:
 3. Connect your inbox and calendar: Do this first, so new emails and meetings go to the new CRM.
 4. Invite your team: Use their Salesforce email addresses, so the owners match.
 5. Run the import: Then check the stage, amount and owner of five opportunities by hand.
-6. Rebuild automations last: You don't want anything to run on a half-imported record.
+6. Rebuild automations last: This stops them from running on records that are only half imported.
 ```
 
-And don't cancel Salesforce until the totals match in both. If a deal is missing, you want to find it while you can still log in.
+Keep Salesforce active until the totals match in both systems. If a deal is missing, you'll want to find it while you can still log in.
 
-If you're moving to Omniscient, here's where everything goes. The main difference is that leads and contacts become one list of people:
+If you're moving to Omniscient, this table shows where everything goes. The main difference is that leads and contacts become one list of people:
 
 ```graphic
 kind: table
@@ -752,35 +734,40 @@ Classic notes | Notes | Kept on the same record
 Files, tasks and custom objects | [- Stay in Salesforce] | Export these first
 ```
 
-You'll find it in Settings, under Imports:
+You'll find the importer in Settings, under Imports:
 
 ![Omniscient's Imports page with Salesforce picked, a Connect Salesforce button and two finished imports from other CRMs below it](/assets/blog/product/import-salesforce.webp "One click to connect Salesforce")
 
 ## Which should you pick?
 
-If you only remember one thing, pick the CRM your team can run without an admin.
+The best alternative is one your team can run without an admin. These are good places to start:
 
-For a simple pipeline, that's Pipedrive. For phone sales, Close. For the cheapest start, Freshsales or Twenty (if you have a developer). And if custom objects are what you loved about Salesforce, Attio.
+- **A simple pipeline:** Pipedrive
+- **Phone sales:** Close
+- **The lowest starting price:** Freshsales, or Twenty if you have a developer
+- **An affordable forecast:** Zoho CRM
+- **Custom objects:** Attio
+- **Finding leads and managing deals in one place:** [Omniscient](/), which you can [try for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=salesforce-alternatives-for-startups&start=crm) with a few of your real deals
 
-If you want something that sets itself up, finds you new customers, and writes down what the last one said, I'd go with [Omniscient](/). [Try it for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=salesforce-alternatives-for-startups&start=crm) with a few of your real deals and see if you miss Salesforce.
+For more options at this stage, see our list of the [best CRMs for startups](/blog/best-crm-for-startups/).
 
-Want more options? Here's our list of the [best CRMs for startups](/blog/best-crm-for-startups/).
+Moving away from Salesforce can feel like a big step, but a small team can usually do it with some planning. Test your top two with real deals, and the better fit should be clear within a week or two.
 
 ```faq
 Q: What is a Salesforce alternative for startups?
-A: It's a CRM that tracks your companies, contacts and deals without all the setup. It syncs with your inbox and calendar, and many of them have an AI agent that fills things in for you, so you don't need an admin.
+A: It's a CRM that tracks your companies, contacts and deals with less setup. It syncs with your inbox and calendar, and many have an AI agent that fills in records for you, so you don't need an admin.
 
 Q: How do Salesforce alternatives keep CRM data up to date?
 A: They connect to Gmail or Outlook and your calendar, then save each email and meeting to the right customer. Some also read your call notes and suggest a new stage, amount or next step.
 
 Q: How much can a startup save by leaving Salesforce?
-A: It depends on what you need. Five people pay $500 a month for Pro Suite, billed yearly. If you want a forecast, Freshsales Enterprise is $295 and Zoho CRM has one on its cheapest paid plan. If a board and outreach are enough, Omniscient Email is $195. But Omniscient Pro, with the forecast and call notes, is $695, so that one costs more than Pro Suite.
+A: It depends on what you need. Five people pay $500 a month for Pro Suite, billed yearly. For a forecast, Zoho CRM Standard is $70 and Freshsales Enterprise is $295. If a board and outreach are enough, Omniscient Email is $195. Omniscient Pro, with the forecast and call notes, is $695, which is more than Pro Suite.
 
 Q: What features should a Salesforce alternative have?
-A: Email and calendar sync, a visual pipeline, custom fields and objects, a Salesforce import and a forecast. Finding leads and taking call notes are great to have too, because a small team never has time for either.
+A: Email and calendar sync, a visual pipeline, custom fields and objects, a Salesforce import and a forecast. Lead finding and call notes are also worth having, because they take up a lot of time in a small team.
 
 Q: Which Salesforce alternative is best for startups?
-A: I'd say Omniscient, but it's our product, so try a couple. It finds leads, contacts them and keeps your deals up to date. If you sell mostly by phone, go with Close. If you send a lot of marketing emails, go with HubSpot.
+A: Omniscient suits B2B startups that want to find leads, contact them and track the deals in one CRM. If you sell mostly by phone, choose Close. If you send a lot of marketing emails, choose HubSpot. For the cheapest forecast, choose Zoho CRM.
 ```
 
 ```cta

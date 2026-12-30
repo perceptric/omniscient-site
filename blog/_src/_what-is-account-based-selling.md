@@ -25,7 +25,7 @@ You may also hear about **account-based marketing**, or ABM. It's the marketing 
 
 ## How is it different from regular selling?
 
-Most teams start with leads, which are people who've shown some interest. Here's how the two approaches compare:
+Many teams start with leads, which are people who've shown some interest. Here's how the two approaches compare:
 
 | | Lead-based | Account-based |
 |---|---|---|
@@ -113,7 +113,7 @@ Start with the person who has the most to gain from talking to you. That's often
 
 At the frozen food company, it's the plant manager. When a freezer fails at 3 AM, she's the one who gets the call, so she has a clear reason to listen. The COO is further from the problem and will be easier to reach once you have results to show.
 
-Look for shared contacts too. Someone on your team may have worked there, or one of your customers may supply them. An introduction from a person they trust will usually get a better response than a cold email.
+Look for shared contacts too. Someone on your team may have worked there, or one of your customers may supply them. An introduction from a person they trust will often get a better response than a cold email.
 
 ### Step 5: Give each person something made for them
 
@@ -151,7 +151,7 @@ Five people at each of ten companies is too much for one person to remember, esp
 
 Keep everything about a company in one place, and agree that everyone checks it before they write. A shared document is fine for three companies or so. Beyond that, a CRM will save you time.
 
-[Omniscient](/product/omniscience/) is one option. It collects your team's emails, calls, and meetings on the company's page. You can see who supports you, who signs, and who's missing, for example when nobody from finance has joined a conversation yet. Here's a company's page:
+[Omniscient](/product/omniscience/) is one option. It collects your team's emails, calls, and meetings on the company's page. You can see who supports you, who signs, and who's missing, for example when nobody from finance has joined a conversation yet. Call notes start on the Pro plan. Here's a company's page:
 
 ![The Lumen Health record in Omniscient with a brief at the top and facts from past conversations](/assets/blog/product/company-record.webp "A company page in Omniscient, with a brief and what people there have said")
 
@@ -162,7 +162,7 @@ These are worth checking for in your first few months:
 - **Choosing companies because they're well known.** A famous customer looks good on your website, but if the company doesn't need what you sell, the hours are hard to earn back.
 - **Changing only the greeting.** Adding a company's name to a template doesn't make it personal. Mention something specific to their situation.
 - **Relying on one contact.** If the plant manager is the only person you know and she changes jobs, you'll have to start again. Get to know a second person early.
-- **Giving up after a quarter.** Larger deals take longer to close, so judge your early progress by the monthly questions above.
+- **Giving up because there's no sale after a quarter.** Larger deals take longer to close, so judge your early progress by the monthly questions above.
 
 ## Final thoughts
 

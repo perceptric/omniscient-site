@@ -11,7 +11,7 @@ summary: "How LinkedIn helps with the deals you already have, from the first cal
 
 # How to Use LinkedIn for Sales at Every Stage of a Deal (2027)
 
-LinkedIn is well known as a place to find new prospects. It can be just as useful for the deals you already have, because the people in them share job changes, company news and plans there every week.
+LinkedIn is well known as a place to find new prospects. It can be just as useful for the deals you already have, because the people in them often share job changes, company news and plans there.
 
 This guide goes through a deal from the first call to the months after signing. For each stage you'll see what to look for on LinkedIn, what to write and what to leave alone. There's also a weekly checklist at the end that takes less than half an hour.
 
@@ -88,7 +88,7 @@ If nothing has changed, it's fine to wait. A message with something useful in it
 
 ## When your contact leaves the company
 
-This is one of the most common ways to lose a deal, and LinkedIn is often where you'll see it first. There are two things to do, in this order.
+A deal can stall when the person behind it changes jobs, and you may see the news on LinkedIn first. There are two things to do, in this order.
 
 **First, keep the deal moving.** Call the company, ask who has taken over and offer a short introduction:
 
@@ -115,7 +115,7 @@ To get a recommendation, ask a customer you're connected with and have worked wi
 
 It's easy to move on to the next deal once a contract is signed. If the customer only hears from you again at renewal, though, you'll have missed eleven months of questions and changes.
 
-Stay connected, answer questions in the comments and mark the news that matters to them. Once or twice a year, you can also ask a happy customer for an introduction:
+Stay connected, answer questions in the comments and congratulate people on news that matters to them. Once or twice a year, you can also ask a happy customer for an introduction:
 
 > You mentioned that your brother-in-law manages the building on Quay Street. Would he be open to a short call about his elevator contract?
 

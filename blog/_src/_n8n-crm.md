@@ -140,7 +140,7 @@ n8n saves your edits automatically, but they don't go live until you publish aga
 
 The "Tidy up" node removes extra spaces and puts the email in lowercase, so "Ines@HotelMarlin.com " and "ines@hotelmarlin.com" are treated as the same person. It also writes the name as "Duarte, Ines", which is the format Attio expects. Without the comma, Attio would put the full name in the first name field.
 
-This cleanup is worth keeping in any workflow that creates contacts, since most duplicates come from small differences like these.
+This cleanup is worth keeping in any workflow that creates contacts, since small differences like these can lead to duplicate records.
 
 ### Why the request uses PUT instead of POST
 

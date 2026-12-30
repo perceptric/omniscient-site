@@ -135,7 +135,7 @@ Core is built for managers who need a clearer view of the pipeline. It adds:
 
 Lead scoring isn't part of Core. It's a paid extra here and comes with Advanced.
 
-Eight people pay $760 a month more than on Pro Suite. The extra cost is easiest to justify if a manager will review the scores every week, or if you need approvals and territories to run your process. Take the API add-on into account as well: Pro Suite with API access is already $125 a user, so the real gap is $70.
+Eight people pay $760 a month more than on Pro Suite. The extra cost is easiest to justify if a manager will review the scores every week, or if you need approvals and territories to run your process. Take API access into account as well. Pro Suite with that add-on is already $125 a user, so the step up to Core would be $70.
 
 ### 5. Advanced: $395 per user a month
 

@@ -30,9 +30,9 @@ Most small teams do best with one of these four goals:
 | Help sales | Prospects who've seen you before the first call | Deals are large and take a long time |
 | Hire | Good applicants | You have roles that are hard to fill |
 
-Nadia chooses inquiries and sets a number: **six quote requests from university labs by the end of March.** Six is a realistic target for an expensive product, because a single freezer order can pay for the whole effort.
+Nadia chooses inquiries and sets a number: **six quote requests from university labs by the end of March.** Six can be enough for an expensive product, because a single freezer order can pay for the whole effort.
 
-Write your number down and agree it with your manager in the first week. That way, you'll both judge the results by the same measure in week 12.
+Write your number down and agree on it with your manager in the first week. That way, you'll both judge the results by the same measure in week 12.
 
 ## Step 2: Define a narrow audience
 
@@ -111,7 +111,7 @@ Check the size of your audience before you set a budget. A LinkedIn audience nee
 kind: table
 # Nadia's plan, about six hours a week
 When | Do | Done when
-Week 1 | Goal, audience sentence, Insight Tag | [+ Manager has agreed the number]
+Week 1 | Goal, audience sentence, Insight Tag | [+ Manager has agreed on the number]
 Week 2 | Finish the Page, invite people who know you | [+ Three posts are up]
 Weeks 3 to 6 | Two posts a week. Answer every comment | [+ Eight posts, 20 useful comments]
 Week 7 | Review. Keep one subject, drop one | [~ You can say why]

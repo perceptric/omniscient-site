@@ -34,7 +34,7 @@ col: Type I
 - Doesn't show whether the controls keep working
 col: Type II
 + Checks the controls over several months
-+ The one most customers ask for
++ The one larger customers often ask for
 + Shows how the controls work over time
 ```
 
@@ -204,7 +204,7 @@ Nutshell is a sales CRM for small businesses that has passed a [SOC 2 Type 2 aud
 
 The security page is clear and answers many common questions. It says data is encrypted, backups run daily, weekly and monthly, and Nutshell's staff can't see your password.
 
-That suits a small company with one demanding customer. A four-person cleaning company, for example, could show an office building how its contacts are stored without paying for enterprise software.
+That suits a small company with one customer that needs security details. A four-person cleaning company, for example, could show an office building how its contacts are stored without paying for enterprise software.
 
 Here are Nutshell's main features:
 
@@ -230,7 +230,7 @@ Here are Nutshell's main features:
 **Cons**
 
 - **Single sign-on needs Enterprise:** That's $79 a user, so check whether your customer requires it.
-- **100 open leads on Foundation:** Many teams will need Growth, at $25.
+- **100 open leads on Foundation:** A team with more than that needs Growth, at $25.
 - **Sales automation starts on Pro:** It costs $42 a user.
 
 Nutshell is the first one to look at if you're a small company with a limited budget. Five people pay $65 a month on Foundation. If your customer also requires ISO or HIPAA documents, monday CRM covers more.
@@ -281,7 +281,7 @@ Clarify is a great place to start if your customers are in the US and you want A
 
 Day AI builds customer records from your meetings and emails, and its AI agent looks after your deals. Its [SOC 2 Type II report](https://day.ai/trust) is available under an NDA, including to people who are still deciding whether to buy. You enter your email, and the security team replies.
 
-The same page lists the companies it shares data with and how long it keeps information. Security teams usually ask for both.
+The same page lists the companies it shares data with and how long it keeps information. Security teams often ask for both.
 
 The NDA is between you and Day AI. If your customer wants the file itself, ask whether you may share it or whether they should request their own copy.
 
@@ -394,7 +394,7 @@ folk is a light CRM for managing relationships. You save people from LinkedIn or
 
 It lists [SOC 2](https://www.folk.app/pricing) with audited controls for security, availability and confidentiality, along with GDPR. Naming those areas is more helpful than a badge alone.
 
-The page doesn't say which type of report it is, and that's why folk is ninth. If the company confirms it's Type II, it could move well up your own list.
+The page doesn't say which type of report it is, so ask before you rely on it. If the company confirms it's Type II, it could move well up your own list.
 
 Here are folk's main features:
 
@@ -441,7 +441,7 @@ Vendors receive this request often, so a short email is enough:
 >
 > Thank you!
 
-Asking for the vendor list in the same email saves a second round, because security teams usually want it next.
+Asking for the vendor list in the same email saves a second round, because security teams often want it next.
 
 If the report's period ended a few months ago, ask for a bridge letter too. It's a short note from the vendor that covers the time between the end of the report and today.
 
@@ -498,13 +498,13 @@ These reviews can help you look closer:
 
 ```faq
 Q: What does SOC 2 compliant mean for a CRM?
-A: It means an independent auditor has checked how the company protects customer data and written a report about it. A Type II report covers several months, and it's the one most bigger customers ask for.
+A: It means an independent auditor has checked how the company protects customer data and written a report about it. A Type II report covers several months, and it's the one bigger customers often ask for.
 Q: Is SOC 2 required by law?
 A: No. It's something customers ask for in their contracts, mostly in the US. GDPR and HIPAA are laws, and a SOC 2 report doesn't replace them.
 Q: Can you see a CRM's SOC 2 report before you buy?
-A: Usually, yes. You'll probably have to sign an NDA first. Day AI, for example, shares its report with people who are still deciding. If a vendor says it has one but won't let you see it, ask why.
+A: Often, yes. You may have to sign an NDA first. Day AI, for example, shares its report with people who are still deciding. If a vendor says it has one but won't let you see it, ask why.
 Q: What is the cheapest CRM with SOC 2?
-A: Clarify has a free plan, and Zoho CRM is free for three users. If you want a paid plan, Close has one for a single person at $9 a month, and Nutshell starts at $13 per user.
+A: Among the prices listed here, Clarify has a free plan, and Zoho CRM is free for three users. If you want a paid plan, Close has one for a single person at $9 a month, and Nutshell starts at $13 per user.
 Q: Does Omniscient have a SOC 2 report?
 A: Its security page doesn't list one. It covers encryption, email privacy for each person, and the history of every change. If your customer needs a SOC 2 report, choose one of the nine CRMs above.
 ```

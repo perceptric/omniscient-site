@@ -44,7 +44,7 @@ You have 200 characters, including spaces, so keep the text in the brackets shor
 
 > Hi Tom, we spoke at the facilities fair about the queue at your third-floor machine. I said I'd send you a layout that could help. Shall I send it here?
 
-This works because it reminds them who you are and offers something they already asked for. Try to send it within two days, while they still remember the conversation.
+This works because it reminds them who you are and keeps a promise you made. Try to send it within two days, while they still remember the conversation.
 
 ### 2. You know the same person
 

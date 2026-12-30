@@ -11,7 +11,7 @@ summary: "How to move your CRM out of HubSpot: what the exports leave out, which
 
 # HubSpot Migration Guide: How to Move Your CRM (2027)
 
-Moving contacts and deals out of HubSpot is usually straightforward. The harder part is everything else that depends on it, such as website forms, newsletters, meeting links and automations. If one of those gets missed, you could lose new leads for days before anyone notices.
+Moving contacts and deals out of HubSpot is fairly straightforward. The harder part is everything else that depends on it, such as website forms, newsletters, meeting links and automations. If one of those gets missed, you could lose new leads for days before anyone notices.
 
 This guide will help you plan the whole move. You'll see what HubSpot's exports leave out, how to get your data, how to schedule the work around your renewal date, and what to check before you let the subscription end.
 
@@ -23,7 +23,7 @@ This guide will help you plan the whole move. You'll see what HubSpot's exports 
 
 **Which part of HubSpot are you leaving?** Some teams only want a different CRM for sales and are happy with HubSpot for the newsletter. That can work well, as long as someone is responsible for keeping the two systems in step.
 
-**What's connected to it?** The answer is usually longer than people expect, so the next section shows you how to list it.
+**What's connected to it?** The answer can be longer than you expect, so the next section shows you how to list it.
 
 If you haven't chosen a new CRM yet, compare the [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/) first and then come back to this plan.
 
@@ -64,7 +64,7 @@ You have four options for bringing over the history:
 3. **Export single contacts.** HubSpot can export one person with all their activities. It's too slow for 6,200 people, but manageable for your 20 most important customers.
 4. **Ask a developer to use the API.** This is worth the cost if you have years of call notes that exist nowhere else.
 
-For most small teams, the first two options are enough.
+If you're a small team, start with the first two options, since they take the least work.
 
 ## How to export your data from HubSpot
 
@@ -93,7 +93,7 @@ In the label printer example, 2,700 of the 6,200 contacts have had no activity i
 
 Two more checks will save time later:
 
-- **Fill in missing email addresses** for the people who matter to you. Most CRMs match records by email, and they may skip or duplicate a contact without one.
+- **Fill in missing email addresses** for the people who matter to you. Many CRMs match records by email, and they may skip or duplicate a contact without one.
 - **Check the owners' email addresses.** They should be the same in HubSpot and in the new CRM, so each deal still belongs to the right person after the move.
 
 ## An eight-week plan, counted back from your renewal

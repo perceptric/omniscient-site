@@ -62,7 +62,7 @@ Next, estimate how much time each step takes in a normal month. The shredding co
 | First reply | 90 | 6 | 9 |
 | Phone call | 60 | 15 | 15 |
 | Write the quote | 40 | 18 | 12 |
-| Chase the quote | 40 | 12 | 8 |
+| Follow up on the quote | 40 | 12 | 8 |
 | Hand over to route planning | 15 | 16 | 4 |
 | **Total** | | | **54** |
 

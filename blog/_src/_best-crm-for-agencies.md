@@ -33,7 +33,7 @@ These six points matter more for agencies than for most other businesses:
 Here's how they compare:
 
 ```tools
-Tool | Domain | Best for | Starting price | Free seats for people who only look?
+Tool | Domain | Best for | Starting price | Free view-only seats listed?
 Omniscient | tryomniscient.com | Finding new clients | [$39/seat/month](/pricing/) | No
 folk | folk.app | Referrals and relationships | [$24/user/month](https://www.folk.app/pricing) | No
 Attio | attio.com | Unusual mixes of work | [$0 for 3 seats](https://attio.com/pricing) | No
@@ -151,7 +151,7 @@ folk is a sensible choice for an agency that grows through introductions. Plan f
 ### 3. Attio
 
 - **Best for:** Agencies that sell several kinds of work, such as retainers, projects and workshops
-- **Pricing:** Free for three seats, then Plus is $40 a month with one seat, billed yearly
+- **Pricing:** Free for three seats, then Plus is $40 a month with one seat and $35 for each one after, billed yearly
 
 Attio is a flexible CRM where you decide how your data is organized. A retainer, a one-off project and a training workshop each move through different steps, so you can give each its own list and stages.
 
@@ -216,7 +216,7 @@ Here are HubSpot's main features:
 
 **Cons**
 
-- **A big jump to Professional:** Sequences and forecasting start there, from $100 per seat a month.
+- **A big jump to Professional:** Sequences and forecasting start there, from $90 per seat a month.
 - **A setup fee:** Professional also has a one-time $1,500 onboarding charge.
 - **Many settings to learn:** The product covers a lot of ground, so give someone time to configure it properly.
 
@@ -281,15 +281,15 @@ Here are Capsule's main features:
 
 **Pros**
 
-- **Accounting connections:** Xero and QuickBooks are common in small agencies, and both are supported.
+- **Accounting connections:** It links to both Xero and QuickBooks, so sales and billing don't have to live apart.
 - **Project boards included:** Growth gives you five, so a small team can follow client work without a second tool.
 - **A free plan for two:** Founders can try the pipeline with real clients before paying.
 
 **Cons**
 
 - **Email logging needs Growth:** On Starter, your emails with clients aren't saved automatically.
-- **A small free plan:** It holds 250 contacts, which an established agency will already have passed.
-- **No lead finding:** You'll need another way to build a list of new prospects.
+- **A small free plan:** It holds 250 contacts, which an established agency may already have passed.
+- **No lead finder listed:** Its pricing page doesn't mention one, so plan another way to build a list of new prospects.
 
 Capsule works well for a studio of a few people with a steady set of clients. Go straight to Growth if several of you email the same clients: three users [pay $108 a month](https://capsulecrm.com/pricing/). A larger agency juggling many projects is likely to need a dedicated project tool.
 
@@ -329,7 +329,7 @@ Here are Copper's main features:
 - **Automated email series are expensive:** They're only on Business, at $99 per seat a month.
 - **Google only:** Agencies on Outlook should choose Nimble or Salesflare.
 
-Copper is worth its higher price if your agency runs on Google and adoption has been the problem with past CRMs. Most agencies that pitch will need Professional, so three people [pay $177 a month](https://www.copper.com/pricing). For a lower-cost option inside Gmail, compare Salesflare.
+Copper is worth its higher price if your agency runs on Google and adoption has been the problem with past CRMs. You'll need Professional to track won and lost pitches, and three people [pay $177 a month](https://www.copper.com/pricing). For a lower-cost option inside Gmail, compare Salesflare.
 
 ### 8. Pipedrive
 
@@ -363,9 +363,9 @@ Here are Pipedrive's main features:
 
 **Cons**
 
-- **Email sync starts on Growth:** On the cheapest plan, you'd have to log client emails yourself.
+- **Email sync starts on Growth:** On Lite, you'd have to log client emails yourself.
 - **Built around deals:** It's strongest up to the moment you win, and offers less for managing a client over several years.
-- **Paid seats for everyone:** There's no free access for colleagues who only need to look.
+- **No free viewer seats listed:** Its plan pages don't mention any, so ask what a colleague who only needs to look would cost.
 
 Pick Pipedrive if pitching is a large part of your week and you want a clear process for it. Agencies that live on long retainers will get more from folk or monday CRM. The price page couldn't be read for this guide, so confirm the cost of Growth for three people before you compare it with the others.
 
@@ -484,7 +484,7 @@ Here's the monthly bill for three people who sell, billed yearly:
 
 ![Monthly bill for three sellers at an agency: monday CRM $51, HubSpot Starter $60, Salesflare $87, Nimble $90, Capsule $108, Attio Plus $110, Omniscient Email $117, folk $144, Streak $147, Copper $177](/assets/blog/best-crm-for-agencies/studio.svg)
 
-If your creative team also needs to look things up, count those people before you compare prices. monday CRM and HubSpot's paid plans are the only two on this list with free seats for viewing.
+If your creative team also needs to look things up, count those people before you compare prices. monday CRM and HubSpot's paid plans are the only two on this list whose pages offer free seats for viewing. Pipedrive isn't in the chart because its price page couldn't be read.
 
 ## How to keep new clients coming in
 
@@ -524,7 +524,7 @@ We hope this helps you find a CRM that keeps the next project in view.
 Q: What is the best CRM for an agency?
 A: It depends on where your work comes from. Omniscient suits agencies that need new clients, folk suits those that grow through introductions, and monday CRM is a good fit if you want sales and projects together.
 Q: Do agencies need a CRM or a project management tool?
-A: Most need both. The CRM is for people, pitches and renewals, and the project tool is for the work itself. monday CRM and Capsule cover both in a simple way.
+A: Many agencies will want both. The CRM is for people, pitches and renewals, and the project tool is for the work itself. monday CRM and Capsule cover both in a simple way.
 Q: How should an agency track retainers?
 A: Give each retainer an end date and open a renewal deal 90 days before it. That way you start the conversation while there's still time to change something.
 Q: How much does an agency CRM cost?

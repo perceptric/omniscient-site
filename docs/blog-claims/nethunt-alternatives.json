@@ -109,6 +109,12 @@
       "claim": "Feature lists for Nimble, Streak, folk, Salesflare, Copper, Zoho CRM, Freshsales and Close, including 25,000 contacts and 1,000 group emails on Nimble; 50 mail merges a day free, 20 and 150 AI credits on Streak; 5 and 100 lead credits on Salesflare; 5,000 and 100,000 records, 250 and 500 mass emails on Zoho CRM; 500 sessions then $49 per 100 on Freshsales; $50 a month plus $0.02 a minute for Close Call Assistant",
       "status": "supported",
       "evidence": "docs/blog-features.md (each vendor's pricing page)"
+    },
+    {
+      "id": "nimble-365",
+      "claim": "Nimble works with Google Workspace and Microsoft 365",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/ (docs/blog-features.md)"
     }
   ]
 }
