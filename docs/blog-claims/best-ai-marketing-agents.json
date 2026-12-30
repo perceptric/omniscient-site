@@ -1,6 +1,6 @@
 {
-  "evidence_scope": "Product and pricing pages of HubSpot, Klaviyo, Brevo, ActiveCampaign, Salesforce Agentforce, Notion, Zapier and Omniscient, read December 27, 2026",
-  "checked": "2026-12-27",
+  "evidence_scope": "Product and pricing pages of HubSpot, Klaviyo, Brevo, ActiveCampaign, Salesforce Agentforce, Notion, Zapier and Omniscient, read December 27 and 30, 2026",
+  "checked": "2026-12-30",
   "claims": [
     {
       "id": "hubspot-plans",
@@ -10,27 +10,27 @@
     },
     {
       "id": "klaviyo-plans",
-      "claim": "Free up to 250 profiles; email from $20 a month; $25 and up as the list grows",
+      "claim": "Free up to 250 active profiles; Email from $20 and Marketing from $25 a month at 500 profiles; Free includes $10 of Composer usage, $5 of mobile messages and 10 Customer Agent resolutions a month; Composer and Customer Agent add-ons; texts priced per message; 400+ integrations",
       "status": "supported",
-      "evidence": "https://www.klaviyo.com/pricing"
+      "evidence": "https://www.klaviyo.com/pricing (read December 30, 2026)"
     },
     {
       "id": "brevo-plans",
-      "claim": "Free plan with no card; Starter from $9 a month (5,000 emails), Standard from $18 with automation; AI content; MCP for ChatGPT and Claude",
+      "claim": "Free with 300 emails a day; Starter from $9 a month with editor, templates, forms, segments and ChatGPT and Claude connections; Standard from $18 with automation, A/B testing and AI send time; Professional $499 with WhatsApp; SMS credits sold separately; AI content generator on every plan; priced by emails sent",
       "status": "supported",
-      "evidence": "https://www.brevo.com/pricing/"
+      "evidence": "https://www.brevo.com/pricing/ and https://www.brevo.com/pricing/see-all-features/ (read December 30, 2026)"
     },
     {
       "id": "agentforce-plans",
-      "claim": "Free start with Salesforce Foundations; Flex Credits; editions with Agentforce from $550 a user a month; ranks prospects, writes outreach, answers website visitors, hands over to reps, books meetings, updates opportunities, suggestive or autonomous mode",
+      "claim": "Free start with Salesforce Foundations; $500 per 100,000 Flex Credits; a standard action uses 20 credits; or $2 per conversation; suggestive or autonomous mode",
       "status": "supported",
       "evidence": "https://www.salesforce.com/agentforce/pricing/ and https://www.salesforce.com/sales/ai-sales-agent/"
     },
     {
       "id": "notion-plans",
-      "claim": "Free $0; Plus $10 a seat; Business $20 a seat with Notion Agent and 1,500 credits, meeting notes; Custom Agents",
+      "claim": "Free $0; Plus $10 and Business $20 a seat a month, billed yearly; Business has Notion Agent, Custom Agents on a trigger or schedule, meeting notes, 1,500 Standard and 500 Select credits a member a month; AI trial below Business",
       "status": "supported",
-      "evidence": "https://www.notion.com/pricing and https://www.notion.com/product/ai"
+      "evidence": "https://www.notion.com/pricing and https://www.notion.com/product/ai (read December 30, 2026)"
     },
     {
       "id": "zapier-plans",
@@ -46,15 +46,15 @@
     },
     {
       "id": "hubm",
-      "claim": "Campaign agent plans from a goal, content agent writes, nurture agent converts; custom agents",
+      "claim": "Campaign Agent plans a multi-channel campaign from one goal; Content Agent writes blog posts, social and landing pages in the brand voice; Nurture Agent emails each lead by stage; Customer Agent answers questions; Agent Hub in Starter, Professional and Enterprise; many agents and custom agents run on HubSpot Credits",
       "status": "supported",
-      "evidence": "https://www.hubspot.com/products/artificial-intelligence"
+      "evidence": "https://www.hubspot.com/products/artificial-intelligence (read December 30, 2026)"
     },
     {
       "id": "klm",
-      "claim": "Composer plans and builds email and SMS, checks broken links, you approve every step; Customer Agent for service",
+      "claim": "Composer reviews and audits campaigns, flows and customer data, creates campaigns, flows, messages and segments, and customer-facing work needs approval; checks broken links; Customer Agent answers, recommends products and escalates",
       "status": "supported",
-      "evidence": "https://www.klaviyo.com/ and https://www.klaviyo.com/composer"
+      "evidence": "https://www.klaviyo.com/composer and https://www.klaviyo.com/pricing (read December 30, 2026) and https://www.klaviyo.com/"
     },
     {
       "id": "brm",
@@ -70,9 +70,9 @@
     },
     {
       "id": "agm",
-      "claim": "Campaign Agent works toward goals and assembles content per customer",
+      "claim": "Campaign Agent takes goals and guardrails, creates content and makes send decisions; two-way conversations in email, SMS and web; AI SDR agent for inbound buyers",
       "status": "supported",
-      "evidence": "https://www.salesforce.com/marketing/"
+      "evidence": "https://www.salesforce.com/marketing/ (read December 30, 2026)"
     },
     {
       "id": "own",
@@ -82,7 +82,7 @@
     },
     {
       "id": "example",
-      "claim": "400 people, 80 companies, 20,000 people on a list, a trade show in March, 200 miles, nine days, one marketer",
+      "claim": "400 people, 80 companies, a trade show in March, 200 miles, nine days, one marketer",
       "status": "example",
       "evidence": "the example team"
     },
@@ -97,6 +97,30 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "hub-mkt",
+      "claim": "Marketing Hub Professional is listed at $800 and $890 a month with 3 core seats, plus a required $3,000 one-time onboarding fee",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/marketing (read December 30, 2026)"
+    },
+    {
+      "id": "ac-plans",
+      "claim": "For 1,000 contacts billed yearly: Starter $15, Plus $49, Pro $79 a month. 1 user on Starter and Plus, 3 on Pro; 5 actions per automation on Starter; 950+ automation recipes, AI automation and campaign builders and suggested actions on every plan; AI text and images from Plus; SMS and WhatsApp add-ons from Plus; predictive sending from Pro",
+      "status": "supported",
+      "evidence": "https://www.activecampaign.com/pricing (features read December 30, 2026; prices from the read logged in docs/blog-claims/best-crm-for-marketing-teams.json)"
+    },
+    {
+      "id": "sums",
+      "claim": "$500 / 100,000 x 20 = $0.10; 3 x $20 = $60",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "zap-agents",
+      "claim": "Zapier Agents work across 10,000+ apps with company knowledge; templates for lead research, support replies and content; two-step Zaps and MCP on Free, multi-step from Professional, shared Zaps for 25 users on Team",
+      "status": "supported",
+      "evidence": "https://zapier.com/agents and https://zapier.com/pricing (read December 30, 2026)"
     }
   ]
 }

@@ -148,7 +148,7 @@
     },
     {
       "id": "example",
-      "claim": "The customer in Munich, Marieke's request, the 28th and ten random notes are illustrations",
+      "claim": "Signing up in Lisbon or New York, a CRM in Frankfurt with an app in Texas, Marieke's request, the 28th, three years and ten random notes are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -217,6 +217,12 @@
       "claim": "Capsule's GDPR page says data runs on AWS and is transferred only to countries the European Commission finds adequate or to providers under standard contractual clauses",
       "status": "supported",
       "evidence": "https://capsulecrm.com/gdpr/ (read December 30, 2026)"
+    },
+    {
+      "id": "team-math",
+      "claim": "HubSpot Starter for five: 5 x $20 = $100; Dynamics Sales Professional for four: 4 x $65 = $260",
+      "status": "math",
+      "evidence": "https://www.hubspot.com/pricing/sales and https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing"
     }
   ]
 }

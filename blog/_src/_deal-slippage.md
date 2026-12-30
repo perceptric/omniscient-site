@@ -111,7 +111,7 @@ Subject: Dates for the racking
 
 Hi Marta,
 
-Here's the plan as I understood it from our call.
+Here's the plan we discussed on our call.
 Please correct anything that isn't right.
 
 Oct 2    We send the floor drawing      (Ed)
@@ -140,7 +140,7 @@ The last question shows how firm the date is. "We'd have to rent extra space" me
 
 ### Start the paperwork before the decision
 
-Send the terms and the supplier form while the buyer is still deciding, and explain why: "This usually takes a finance team a while, so I wanted you to have it early." It saves time later, and it may show you who else needs to be involved.
+Send the terms and the supplier form while the buyer is still deciding, and explain why: "This usually takes a finance team a while, so here it is early." It saves time later, and it may show you who else needs to be involved.
 
 ### Ask for a reason with every date
 

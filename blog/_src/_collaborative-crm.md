@@ -94,6 +94,8 @@ A shared CRM only helps if people add to it, and that's difficult for teams such
 
 It's an agentic CRM, which means it includes an AI agent, Otto. On the Pro plan, you can ask Otto what a customer said and see the email or call behind the answer.
 
+![A company record in Omniscient with a short brief, facts quoted from emails, the next meeting and the activity timeline](/assets/blog/product/company-record.webp "A shared company record in Omniscient, with a brief and the emails each fact came from")
+
 **Pros**
 
 - **Less manual logging:** The timeline builds up from email and calendar sync on every plan.

@@ -5,21 +5,17 @@ target_keyword: "sales call notes template"
 meta_description: "Copy a sales call notes template that fits on one screen, see it filled in for one conversation, and pick from four versions, from cold call to price call."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "A one-screen call notes template, a filled-in example and three more versions for different kinds of calls."
 ---
 
 # Sales Call Notes Template: Examples and Templates (2027)
 
-Here's a note I'd bet is somewhere in your CRM:
+Good call notes let you, or a colleague, pick up a conversation weeks later without asking the buyer to repeat themselves. A note such as "Good call, interested, send info" can't do that. It doesn't say what interested them, which information they wanted or when they need it.
 
-> "Good call w/ Dev. V interested. Send info."
+Your notes don't have to be longer to be useful. They need a few specific details, kept in the same place each time and written down soon after the call. This guide gives you a template to copy, a filled-in example and three other versions for cold calls, demos and price calls.
 
-Three weeks later you're about to ring Dev again and that's all you've got. Interested in what? Which info? Did he say something about a contract ending, or was that the other guy?
-
-You don't need longer notes. You need five specific things, in the same place each time, written while you can still hear his voice.
-
-**A good sales call note answers five questions: why they talked to you, what's true today, what they said word for word, what could stop it, and who does what by when.** Here's the template. It fits on one screen on purpose.
+**A good sales call note answers five questions: why they talked to you, what's true today, what they said word for word, what could stop it, and who does what by when.** This template covers all five and fits on one screen, so it's quick to read before the next call.
 
 ```
 CALL NOTE
@@ -35,11 +31,9 @@ NEXT:  [who] does [what] by [day]
 ASK NEXT TIME:
 ```
 
-Take it. The rest of this page is about filling it in well, plus three other versions for calls where this one doesn't fit.
-
 ## The template, filled in
 
-Say you sell van tracking to trades companies. You've just had 22 minutes on the phone with Dev, who owns a plumbing firm with 14 vans. This is what your note looks like:
+Say you sell van tracking to trades companies. You've just had a 22-minute call with Dev, who owns a plumbing firm with 14 vans. Your note might look like this:
 
 ```
 CALL NOTE
@@ -50,11 +44,11 @@ Why now: insurer put the premium up. They'll
   Renewal is May 1.
 Today they: ring drivers to ask where they are.
   Sally in the office does it, 15 calls a day.
-In their words: "I'm not trying to spy on
-  anyone, I just want Sally to stop shouting
-  down the phone."
-Could stop it: two older drivers hate the idea.
-  He's worried they'll leave.
+In their words: "The drivers shouldn't feel
+  watched. Sally just needs to stop spending
+  her day on the phone."
+Could stop it: two older drivers dislike the
+  idea. He's worried they'll leave.
 Money and timing: no number yet. Wants it in
   before the May 1 renewal.
 
@@ -64,46 +58,55 @@ NEXT:  Me: send insurer letter example by Thu
 ASK NEXT TIME: how would you tell the drivers?
 ```
 
-It took three minutes to write. Now read it again and imagine you're a colleague covering for you next week. You could pick up the phone to Dev right now, know what he cares about, and not say anything stupid about spying.
+A note like this takes a few minutes to write. If a colleague had to cover for you next week, they could call Dev knowing what he needs, when he needs it and why the drivers are a sensitive subject.
 
-![What each line of a call note is for: why now sets the deadline, their words go in the next email, what could stop it is the next call's topic, next keeps the deal alive](note-map.svg "Every line has a job later on")
+![What each line of a call note is for: why now sets the deadline, their words go in the next email, what could stop it is the next call's topic, next keeps the deal alive](note-map.svg "How each line of the note helps later")
 
-## Why these lines and no others
+## What each line is for
 
-**Why now** is the line that decides how fast this goes. Dev has an insurance renewal. Without it, he's a friendly man with vans.
+**Why now** tells you how quickly the deal is likely to move. Dev has an insurance renewal on May 1. Without a date like that, he might like the product and still put it off.
 
-**Today they** tells you what you're replacing. It's a phone, a shouting colleague and 15 calls a day. That's what your price gets compared with.
+**Today they** describes what you'd be replacing. For Dev, it's a colleague making 15 calls a day, so that's the cost he'll compare with your price.
 
-**In their words** is the one people skip and then miss. Write one sentence exactly as they said it. "Wants visibility over fleet" is a translation, and it's worse. When you write to Dev on Thursday and mention giving Sally's voice a rest, he'll know that you listened.
+**In their words** holds one sentence exactly as the buyer said it. A summary such as "wants visibility over fleet" loses what matters to Dev. When your next email mentions giving Sally her time back, he'll see that you listened.
 
-**Could stop it** keeps you honest. If you can't think of anything that could stop the deal, you didn't ask.
+**Could stop it** records the main risk. If you can't think of one, there's probably a question you haven't asked yet.
 
-**Next** has a person, a thing and a day. If it only has you in it, be a little suspicious. Buyers who mean it usually take on a small job of their own.
+**Next** names a person, a task and a day. Try to include a small task for the buyer too, because taking one on is a good sign that they're serious.
 
-**Ask next time** is the question you thought of ten seconds after hanging up. There's always one.
+**Ask next time** is for the question you thought of just after the call ended. It gives you a natural way to open the next one.
 
-What's missing? The weather. The history of the company. The features you explained. You were there for those.
+You can leave out the company's history and the features you explained. Your notes are there to record what you learned.
 
-## How to take notes without sounding like you're taking notes
+## How to take notes during the call
 
-You can't type a transcript and hold a conversation, so don't try. During the call, write down only four kinds of thing:
+It's hard to type everything and hold a good conversation at the same time. During the call, write down only these four things:
 
 - Numbers ("14", "May 1")
 - Names ("Sally")
 - One or two full sentences in their words
 - Anything you promised
 
-That's maybe 20 words. Then block five minutes straight after the call, and turn the scribble into the template. Do it before the next call, before coffee, before email. The difference between five minutes later and five hours later is enormous, as anyone knows who has tried to decode "D. - ins. / 2 old guys??" at six in the evening.
+That's around 20 words. Then keep five minutes free after the call to turn them into a full note. Do it before your next task, while you still remember what each short phrase meant. By the end of the day, "ins. / 2 drivers" may not mean much to you.
 
-If you're on the phone and need a moment, just say so: "Give me a second, I want to write that down." People rarely mind. It's rather flattering.
+If you need a moment during the call, ask for it: "Give me a second, that's worth writing down." Most people won't mind, and it shows you're taking them seriously.
 
 ## Four call note templates
 
-One template won't suit every call. The first is the one above. Here are the other three.
+The template above suits most first conversations. These three versions cover the calls where you need to record something different.
+
+```graphic
+kind: rows
+# Which template to use
+First real conversation | [= Main template] | Why now, today, their words, what could stop it
+Cold call | [= Short version] | Whether they answered, their mood and who else to ask for
+Demo or walkthrough | [= Reactions] | Where they leaned in, and every question they asked
+Price or closing call | [= Decision] | First reaction, what's still open and who signs
+```
 
 ### After a first cold call
 
-You had four minutes. All you need is enough to make the second call better.
+A cold call may only last a few minutes. Write down enough to make the second call better.
 
 ```
 COLD CALL NOTE
@@ -115,11 +118,11 @@ Better person to talk to:
 NEXT:
 ```
 
-"Picked up at" looks silly until you notice that plumbers answer at 7:45 and never at 11.
+"Picked up at" is useful once you have a few dozen notes. You might find that plumbers answer at 7:45, before their first job, and rarely at 11.
 
 ### After a demo or walkthrough
 
-Here you're writing down reactions, because you already know what you showed.
+You already know what you showed, so record how people reacted.
 
 ```
 DEMO NOTE
@@ -135,7 +138,7 @@ Who else has to see it:
 NEXT:  [who] does [what] by [day]
 ```
 
-Write every question down. "Can the drivers switch it off?" sounds like a small thing. It's the whole deal.
+Write down every question, including the small ones. "Can the drivers switch it off?" could be about a setting, or it could point to the concern that decides the whole deal.
 
 ### After a price or closing call
 
@@ -152,47 +155,47 @@ Who signs, and what they need:
 NEXT:  [who] does [what] by [day]
 ```
 
-"First reaction, in their words" matters because it fades. An hour later, "hm, right, OK" becomes "he was fine with it".
+Record the first reaction straight away and word for word. It's easy to remember a hesitant "right, OK" as agreement an hour later, and that can make your forecast too hopeful.
 
-## Bad notes and better ones
+## Vague notes and better ones
 
-| What people write | What helps later |
+| Vague | More useful |
 |---|---|
 | "Good call, very interested" | "Asked twice whether it could be in before May 1" |
 | "Price sensitive" | "Said $30 a van 'adds up with 14 of them'" |
-| "Has concerns about adoption" | "Two older drivers hate the idea. He thinks they'd leave" |
-| "Will follow up" | "I send the letter Thursday, we talk Tuesday at 8:30" |
-| "Decision maker" | "Owns it, but won't do it without Sally" |
+| "Has concerns about adoption" | "Two older drivers dislike the idea. He thinks they'd leave" |
+| "Will follow up" | "Insurer letter goes out Thursday, call booked for Tuesday at 8:30" |
+| "Decision maker" | "Owns the company, but won't do it without Sally" |
 
-On the left you have opinions. On the right you have things that happened. A colleague can argue with an opinion, but there's nothing to argue about with "asked twice".
+The notes on the left are opinions, and a colleague can't tell what they're based on. The ones on the right record what happened or what was said, so anyone can read them and decide what to do next.
 
-## Where to keep them
+## Where to keep your notes
 
-On the deal or the contact, wherever your team looks before calling. That sounds obvious, and yet plenty of beautiful notes live in one person's notebook, where they help that person until the day they're on holiday.
+Keep them on the deal or the contact, wherever your team looks before a call. Notes in a personal notebook only help one person, and they aren't available when that person is away.
 
-Whatever you use, do three small things:
+Three habits make them easier to use:
 
 1. Put the next step in its own field with a date, so you can sort by it.
-2. Start each note with the date, so the story reads in order.
-3. Keep private thoughts out. Write every note as if Dev might read it one day.
+2. Start each note with the date, so the history reads in order.
+3. Keep the wording respectful. Write each note as if the buyer may read it one day.
 
-## Letting software write the note
+## Software that writes the note
 
-If your calls happen on Zoom, Google Meet or Teams, you may not need to write most of this.
+If your calls happen on Zoom, Google Meet or Teams, software can write most of the note for you.
 
-[Omniscient](/product/calls-email-intelligence/), which we make, reads the transcript those apps create and saves a summary, action items and the buyer's key quotes on the deal. It also suggests the next step and any change to the stage or amount. It works with notetakers such as Fathom and Fireflies too, and you can upload a recording.
+[Omniscient](/product/calls-email-intelligence/) is an agentic CRM for the whole sales motion. For calls, it reads the transcript those apps create and saves a summary, action items and the buyer's key quotes on the deal. It also suggests the next step and any change to the stage or amount. It works with notetakers such as Fathom and Fireflies, and you can upload a recording. Call notes start on the [Pro plan](/pricing/).
 
-![Call notes on a deal in Omniscient: a short summary, what we learned and next steps with names](/assets/blog/product/call-notes.webp "The same five things, written while you make coffee")
+![Call notes on a deal in Omniscient: a short summary, what we learned and next steps with names](/assets/blog/product/call-notes.webp "Call notes saved on the deal in Omniscient")
 
-What it won't do is listen to an ordinary phone call. There's no dialer in it. If you spend your days ringing plumbers' mobiles, a CRM with calling built in, such as Close, suits you better, or use the template and a pen.
+It doesn't have a phone dialer, so it won't capture an ordinary phone call by itself. If you spend most of your day calling mobile numbers, a CRM with calling built in, such as Close, is a better fit. The template on this page works for phone calls too.
 
-Even with automatic notes, I'd still add two lines by hand: "could stop it" and "ask next time". A summary tells you what was said. Those two are about what wasn't.
+Even with automatic notes, add "could stop it" and "ask next time" yourself. A summary covers what was said, and those two lines depend on your own judgment about what wasn't.
 
 ## Conclusion
 
-Next time you hang up, stay in the chair for five minutes and fill in the box. Why now, today, their words, what could stop it, who does what by when.
+After your next call, take five minutes to fill in the template: why now, what they do today, their words, what could stop it, and who does what by when.
 
-And if you find "V interested. Send info" in your CRM this afternoon, ring them. "I wrote down that you were interested, and then I forgot to write down why" is a more charming opening line than you'd think.
+If you have older notes that say little more than "interested", start with the most promising one. Call and ask what has changed since you last spoke, then save the answer in the new format. It's a small habit, and your next conversation will be easier for it.
 
 ```faq
 Q: What should be included in sales call notes?

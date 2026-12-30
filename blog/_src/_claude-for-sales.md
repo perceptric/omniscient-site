@@ -53,7 +53,7 @@ The sample emails are especially valuable. It's hard to describe your own tone a
 
 Start with email and calendar, then add your CRM. Anthropic lists connectors for Salesforce, HubSpot, Gong, Clay, Apollo, Outreach, Docusign and others. If yours isn't listed, you may be able to add it by its address.
 
-Next, ask a question you already know the answer to, such as "When did I last write to Red Kettle Sauces, and what about?" If the answer is right, continue. If it's wrong, find the cause now, before you rely on Claude for something you can't check from memory.
+Next, ask a question you already know the answer to, such as "When did we last write to Red Kettle Sauces, and what about?" If the answer is right, continue. If it's wrong, find the cause now, before you rely on Claude for something you can't check from memory.
 
 At this stage, give it permission to read only. You can allow changes once you've seen how it handles your data.
 
@@ -74,7 +74,7 @@ You can teach it with a *skill*, which is a short set of instructions that Claud
 ```
 ---
 name: Packaging quote check
-description: Use when someone asks for a quote, or when I say
+description: Use when someone asks for a quote, or says
   "check this inquiry". Checks we have what we need to quote.
 ---
 Look for these four things in the email or notes:

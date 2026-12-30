@@ -16,7 +16,7 @@
     },
     {
       "id": "streak-plans",
-      "claim": "Free plan is $0. Free Gmail tools with no pipelines, Pro $49 a user billed yearly or $59 monthly, Pro+ $69 or $89, Enterprise $129 or $159. Automations and Zapier from Pro+. 20 AI credits a user on Pro, 150 on Pro+. 14-day trial of Pro+",
+      "claim": "Free plan is $0. Free Gmail tools with no pipelines, Pro $49 a user billed yearly or $59 monthly, Pro+ $69 or $89, Enterprise $129 or $159. Automations and Zapier from Pro+. 20 AI credits a user on Pro, 150 on Pro+. 14-day trial of Pro+; pipeline setup, data import help and team training on every paid plan",
       "status": "supported",
       "evidence": "https://www.streak.com/pricing"
     },
@@ -112,7 +112,7 @@
     },
     {
       "id": "four",
-      "claim": "4 x $39 = $156; 4 x $23 = $92; 4 x $59 = $236; 4 x $49 = $196; 4 x $20 = $80; 4 x $29 = $116; 4 x $24 = $96; $40 + 3 x $35 = $145; 4 x $18 = $72; 4 x $15 = $60",
+      "claim": "4 x $39 = $156; 4 x $23 = $92; 4 x $59 = $236; 4 x $49 = $196; 4 x $20 = $80; 4 x $29 = $116; 4 x $24 = $96; $40 + 3 x $35 = $145; 4 x $18 = $72; 4 x $15 = $60; NetHunt Basic $24 is about half of Streak Pro $49; Copper Professional $59 is more than twice $23",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
@@ -148,7 +148,7 @@
     },
     {
       "id": "example",
-      "claim": "A translation agency with four people; twenty minutes of preparation; old folder names such as Misc 2024",
+      "claim": "A translation agency with four people and twenty minutes of preparation are illustrations",
       "status": "example",
       "evidence": "a sample team"
     },

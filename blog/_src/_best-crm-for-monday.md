@@ -97,7 +97,7 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Starts before the first conversation:** It [finds new clients](/product/find-leads/) and contacts them, which none of your boards can do.
+- **Starts before the first conversation:** It [finds new clients](/product/find-leads/) and helps you write to them, so sales can grow without waiting for inquiries.
 - **Contacts are included:** Each seat comes with 750 verified contacts a month on the first plan.
 - **Automation from the first plan:** [Workflows](/product/workflows/) are on every plan, so follow-ups don't require an upgrade.
 

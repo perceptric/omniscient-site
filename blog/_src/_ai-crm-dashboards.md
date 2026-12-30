@@ -62,7 +62,7 @@ Change the words in brackets to match your business, and keep the rest.
 11. Which customers ordered in the first half of last year and haven't ordered since?
 12. Which reps have the most open deals without a next step?
 
-Number 11 is a good one to try first. It gives you a list of people who've already bought from you, so you can contact them this week.
+The question about lapsed customers is a good one to try first. It gives you a list of people who've already bought from you, so you can contact them this week.
 
 ## Ask follow-up questions
 

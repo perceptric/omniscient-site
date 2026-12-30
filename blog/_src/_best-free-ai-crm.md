@@ -119,8 +119,8 @@ Here are the main features of Attio's free plan:
 **Pros**
 
 - **Little data entry:** Contacts and companies are created and filled in automatically.
-- **Plenty of space:** 50,000 records is more than any other free plan here lists, apart from hosting Twenty yourself.
-- **Works with your own AI app:** Claude and ChatGPT can both read and update your records.
+- **Plenty of space:** 50,000 records is more than twice what Clarify's free plan holds.
+- **Works with your own AI app:** Both Claude and ChatGPT can connect to your records on the free plan.
 
 **Cons**
 
@@ -191,7 +191,7 @@ Here are the main features of Salesforce Free Suite:
 
 **Pros**
 
-- **Sales and support together:** Many free CRMs leave out support cases or limit them to paid plans.
+- **Sales and support together:** You can track a customer's problems and their deals on the same account.
 - **No AI limit mentioned:** Its page doesn't give a cap for summaries or email drafts.
 - **Room to grow:** You can move to larger plans without changing systems.
 
@@ -305,7 +305,7 @@ Here are Twenty's main features:
 
 - **You control the data:** Customer records can stay on your own server.
 - **Highly adaptable:** Objects, fields and views are unlimited, and a developer can change the code.
-- **A low-cost cloud plan:** If hosting becomes too much, $9 per user is the lowest paid price per person here.
+- **A low-cost cloud plan:** If hosting becomes too much work, you can switch to the managed version for $9 per user.
 
 **Cons**
 
@@ -393,7 +393,7 @@ Here are Omniscient's main features:
 **Pros**
 
 - **One trial covers the whole sale:** You can judge lead finding, outreach and call notes together.
-- **No AI credits to count:** Once you subscribe, the AI on your plan isn't metered by question.
+- **No credit card to start:** The trial is easy to leave if it doesn't suit you.
 
 **Cons**
 

@@ -99,7 +99,7 @@ Reply time isn't in the table because it nearly always improves with AI. It's wo
 
 ## Should you tell customers it's AI?
 
-Yes. Say so in the first message, in plain words: "I'm an automated assistant. I can help with repairs and bookings, and I can get you a person." Being open helps customers phrase their question and know what to expect, and it avoids the disappointment of finding out later.
+Yes. Say so in the first message, in plain words: "This is an automated assistant. It can help with repairs and bookings, or connect you with a person." Being open helps customers phrase their question and know what to expect, and it avoids the disappointment of finding out later.
 
 In some places it's also a legal requirement, so check the rules where your customers are.
 
@@ -112,6 +112,8 @@ Use a support tool made for it. HubSpot has a customer agent that answers from y
 ### For AI that helps your team
 
 Here you need one shared record of each customer. [Omniscient](/for/customer-success/) is a CRM that keeps emails, meetings and WhatsApp Business chats on the right customer. It writes a brief before each call, and it shows renewals coming up with a flag on accounts that have gone quiet. You can also ask what someone said about cargo bikes and get the quote with its date. Briefs and questions about customers start on the Pro plan, at $139 per seat a month billed yearly.
+
+![A customer brief in Omniscient with facts underneath: next step, timeline and an open question, each with the exact words the customer used](/assets/blog/product/facts-with-quotes.webp "Facts about a customer in Omniscient, each with the sentence it came from")
 
 Omniscient isn't a help desk, and it doesn't put a chatbot on your website. The bike company would still need one of the support tools above for repair questions.
 

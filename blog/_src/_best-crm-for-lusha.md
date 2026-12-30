@@ -96,7 +96,7 @@ Here are HubSpot's main features:
 - **Limit of 1,000 contacts on Free:** A team adding many leads will outgrow it.
 - **Sequences are expensive:** They start on Professional, from about $100 a seat plus $1,500 for onboarding.
 
-HubSpot is the best place for most two-person teams to start, because it's free and the connection is direct. If automated follow-ups are central to how you sell, Omniscient or Salesflare will cost much less than HubSpot Professional.
+HubSpot is the best place for most two-person teams to start, because it's free and the connection is direct. If automated follow-ups are central to how you sell, Salesflare Pro does multi-step email for $49 a user.
 
 ### 2. Omniscient
 
@@ -138,7 +138,7 @@ Here are Omniscient's main features:
 **Pros**
 
 - **One tool for three jobs:** Finding people, emailing them and tracking the deal happen in the same place.
-- **Generous contact allowance:** The first plan includes 750 verified contacts per seat each month.
+- **Contacts included in the seat:** The first plan includes 750 verified contacts per seat each month.
 - **Unverified emails aren't charged:** If an address can't be verified, it doesn't count against your contacts.
 - **A reason for each match:** You can see why someone is on the list before you write to them.
 

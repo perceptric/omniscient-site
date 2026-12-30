@@ -5,17 +5,15 @@ target_keyword: "sales email template"
 meta_description: "20 sales email templates for the whole sale: first contact, answering an inquiry, sending a price, discount requests, closing and asking for a referral."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "Twenty emails for one sale from start to finish, written so you can hear a person in them, with notes on when to use each."
+updated: 2026-12-30
+summary: "Twenty emails that take one sale from start to finish, with notes on when to use each one and what to change before you send it."
 ---
 
 # Sales Email Templates: 20 Examples (2027)
 
-Everybody has a folder called "templates", and inside it there's a file from 2019 that begins with "I hope this email finds you well".
+A good template saves you from starting with an empty page. It works best when it covers one clear moment in the sale and leaves room for details about the person you're writing to.
 
-Nobody opens that folder. When something needs answering, people search their sent mail for the last time they said it nicely, copy that, and forget to change the name. That's how a man called Greg gets an email that starts "Hi Susan".
-
-So these 20 are written the way good sent mail reads. They cover a whole sale, from "you don't know me" to "who else should I talk to?", and they come from one small business: a studio that photographs furniture for brands and shops. Your trade is different, but the moments are the same.
+These 20 templates take you from the first contact to asking a happy customer for a referral. Each one comes with a short note on when to use it and why it's written that way. The examples come from a studio that photographs furniture for brands and shops, so you can see real details in place. Swap them for your own.
 
 **A good sales email does one job, says something specific to the reader, and ends with one easy next step. These 20 templates cover first contact, inquiries, meetings, prices, objections, closing and existing customers. Change the details in every one before you send it, starting with the first line.**
 
@@ -25,317 +23,405 @@ So these 20 are written the way good sent mail reads. They cover a whole sale, f
 | They wrote to you | 5 to 7 |
 | Around a meeting | 8 to 10 |
 | Talking about price | 11 to 14 |
-| Getting to yes, or no | 15 to 17 |
+| Getting a decision | 15 to 17 |
 | They're a customer | 18 to 20 |
 
 ## They don't know you yet
 
-### 1. You saw something you could fix
+### 1. You noticed something you could fix
 
-> **Subject:** the green sofa
+Use this when you've found a small, real problem on their website or in their product. Pointing it out politely, with an offer to help, shows your skill before you ask for anything.
+
+> **Subject:** The green sofa on your homepage
 >
 > Hi Astrid,
 >
-> The green sofa on your homepage is olive in the first photo and nearly teal in the third. I had to check it was the same one.
+> The green sofa on your homepage looks olive in the first photo and closer to teal in the third. Customers may not be sure which color they'll receive.
 >
-> Customers do the same, and some of them order it to find out.
+> I photograph furniture, and accurate color is a large part of the work. If you'd like, I can correct those three pictures so you can compare. There's no charge, and it takes me about an hour.
 >
-> I photograph furniture, and color is most of the job. If you like, I'll correct those three pictures so you can see the difference. No charge, it takes me an hour.
+> Would that be useful?
 >
 > Jonah
 
 ### 2. Somebody introduced you by name
 
-> **Subject:** Bram said to write
+Put the shared contact in the first sentence, because it's the reason they'll keep reading. Check with that person before you use their name.
+
+> **Subject:** Bram suggested I write
 >
-> Hi Astrid, Bram from Kastelein told me you're redoing the whole catalog, and that you said a rude word when he asked how it was going.
+> Hi Astrid,
 >
-> We did his in the fall: 90 pieces in eight days. He's happy to tell you what went wrong as well as what didn't.
+> Bram from Kastelein told me you're redoing your whole catalog, and he thought we might be able to help.
 >
-> Shall I send you his pictures?
+> We photographed his last fall: 90 pieces in eight days. He's happy to tell you how it went, including what we'd plan differently next time.
+>
+> Shall I send you a few of his pictures?
+>
+> Jonah
 
 ### 3. They've just announced something
 
-> **Subject:** 12 outdoor chairs
+Connect their news to a practical question. Here, the launch date creates a deadline the reader may still be planning for.
+
+> **Subject:** Photos for your 12 outdoor chairs
 >
 > Hello Mr. Osei,
 >
-> Congratulations on the outdoor range. I saw that it launches in April and that the page has drawings so far.
+> Congratulations on the new outdoor range. I saw that it launches in April and that the page shows drawings for now.
 >
-> If the samples arrive in February, there are about five weeks to photograph them. It's enough if someone books the space now. We have the week of February 15 free.
+> If the samples arrive in February, you'd have about five weeks to photograph them. That's enough time if the studio is booked early. We have the week of February 15 free.
 >
 > Is somebody already doing this for you?
+>
+> Jonah
 
-### 4. You met them for four minutes
+### 4. You met them briefly at an event
 
-> **Subject:** the man with the folding table
+Remind them where you met and what they told you. Repeating their own problem shows you listened, and it helps them place you among everyone else they met.
+
+> **Subject:** Following up from Friday's fair
 >
 > Hi Lotte,
 >
-> We talked at the fair on Friday, next to the coffee queue. You told me your returns are mostly "looked bigger online", and I've been thinking about that since.
+> It was good to meet you at the fair on Friday. You mentioned that many of your returns are because a piece "looked bigger online".
 >
-> Here's one picture of a table with a person next to it, and one without. I think it'd fix half of it.
+> I've attached two pictures of the same table, one with a person next to it and one without. Showing the scale this way could help with that.
 >
-> Worth a longer talk than we had?
+> Would you like to talk it through next week?
+>
+> Jonah
 
 ## They wrote to you
 
 ### 5. They asked what you cost
 
-> **Subject:** Re: price for product photos
+Give a range in your first reply. The reader asked a direct question, and an answer helps them decide whether to keep talking to you or look elsewhere.
+
+> **Subject:** Re: Price for product photos
 >
 > Hi Dev,
 >
-> Thanks for asking. For furniture we charge per piece, and most brands your size pay between [low] and [high] each. Big sofas cost more because three people have to turn them around.
+> Thanks for asking. For furniture we charge per piece, and most brands your size pay between [low] and [high] each. Large sofas cost more because it takes three people to move them.
 >
-> To give you a real number I need to know two things: how many pieces, and do you want them on white or in a room?
+> To give you an exact price, I need to know two things: how many pieces do you have, and would you like them on white or in a room?
 >
-> A reply with both and you'll have a price tomorrow.
+> If you reply with both, I'll send the price tomorrow.
+>
+> Jonah
 
-Give a range. If you dodge the question, they'll ask the next studio, and that one will answer.
+### 6. They filled in your form with very little detail
 
-### 6. They filled in the form and said almost nothing
+Keep your questions few and easy, and offer a way to answer without much typing. A long questionnaire at this stage may put them off.
 
-> **Subject:** you wrote "photos"
+> **Subject:** Your message about photos
 >
 > Hi there,
 >
-> You left us a message that says "photos", which is a good start.
+> Thanks for getting in touch about photos. I'd like to point you to the right option.
 >
-> Is it furniture? And is it a handful of pieces or a warehouse? If typing is a pain, send me a link to your shop, and I'll work it out from there.
+> Is it for furniture, and roughly how many pieces do you have? If it's easier, send me a link to your shop and I'll work it out from there.
+>
+> Jonah
 
-### 7. You're not the right one for them
+### 7. You're not the right fit for them
 
-> **Subject:** Re: wedding in June
+Tell them quickly and suggest somebody who can help. It saves them time, and people often remember a helpful referral.
+
+> **Subject:** Re: Wedding in June
 >
 > Hi Carmen,
 >
-> We photograph chairs, mostly. They hold still, and nobody cries.
+> Thank you for thinking of us. We only photograph furniture, so we wouldn't be the best choice for your wedding.
 >
-> For a wedding you want someone who's good with people. Nadia Brandt is, and I've copied her site below. Tell her I sent you.
+> I'd recommend Nadia Brandt, who specializes in weddings. Her website is below, and you're welcome to mention my name.
 >
-> Have a lovely day in June.
+> I hope you have a lovely day in June.
+>
+> Jonah
 
 ## Around a meeting
 
 ### 8. Suggesting a time
 
-> **Subject:** Tuesday or Thursday
+Offer two times, say how long it will take and explain what the reader will have at the end. That makes it easier to say yes.
+
+> **Subject:** Tuesday or Thursday for the catalog?
 >
-> Hi Astrid, let's look at the catalog together. It'll take 25 minutes, and at the end you'll know how many days it would need.
+> Hi Astrid,
 >
-> Tuesday at 10 or Thursday at 3?
+> Let's look at the catalog together. It'll take about 25 minutes, and by the end you'll know how many studio days it would need.
 >
-> If you can, have the list of pieces open. Even an ugly one.
+> Would Tuesday at 10 or Thursday at 3 work for you?
+>
+> If you can, have your list of pieces ready. A rough one is fine.
+>
+> Jonah
 
 ### 9. The day before
 
-> **Subject:** tomorrow at 10
+A short agenda lets the reader prepare and correct anything you have wrong. It also makes the meeting harder to forget.
+
+> **Subject:** Our call tomorrow at 10
 >
 > Hi Astrid,
 >
-> Looking forward to tomorrow. I've gone through the shop and counted 74 pieces, so correct me if that's off.
+> I'm looking forward to tomorrow. I've been through your shop and counted 74 pieces, so please correct me if that's off.
 >
-> I'd like to talk about three things: which pieces come first, white background or rooms, and who has to approve the pictures. Anything you'd add?
+> I'd like to cover three things: which pieces come first, white background or rooms, and who approves the pictures. Is there anything you'd like to add?
+>
+> Jonah
 
-### 10. Thanks, and here's what we said
+### 10. A summary after the meeting
 
-> **Subject:** what we agreed
+Send this the same day if you can. Written notes catch misunderstandings early, and your contact can forward them to people who weren't there.
+
+> **Subject:** What we agreed today
 >
 > Hi Astrid,
 >
-> Good to meet you and Per. My notes:
+> It was good to meet you and Per. Here are my notes:
 >
-> - 74 pieces, white background, plus 10 of them in a room
+> - 74 pieces on a white background, plus 10 pictures in a room
 > - Everything online before the fair on May 20
-> - Per approves the color, you approve the rest
+> - Per approves the color, and you approve the rest
 >
-> I'll send a price by Thursday. You're going to check if the oak table can leave the showroom for two days.
+> I'll send a price by Thursday. You're going to check whether the oak table can leave the showroom for two days.
 >
-> Did I get anything wrong?
+> Have I missed anything?
+>
+> Jonah
 
 ## Talking about price
 
 ### 11. Sending the quote
 
-> **Subject:** quote for 84 pictures
+Summarize the quote in the email, so the reader knows what they're getting before they open the file. Suggest a time to talk it through, because questions about price are easier to settle on a call.
+
+> **Subject:** Your quote for 84 pictures
 >
 > Hi Astrid,
 >
-> The quote's attached. In short: 74 pieces on white and 10 in a room, eight days in the studio, everything delivered by May 6. That's two weeks before the fair, in case something goes sideways.
+> The quote is attached. In short, it covers 74 pieces on white and 10 pictures in a room, with eight days in the studio and everything delivered by May 6. That leaves two weeks before the fair for any changes.
 >
-> The biggest cost is moving things. If your team brings them over in one go, the transport line disappears.
+> Transport is the largest cost. If your team can bring the pieces over in one trip, we can take that line out.
 >
-> Have a look with Per. Shall I call on Monday, so you can both ask me things?
+> Shall I call on Monday, so you and Per can ask any questions?
+>
+> Jonah
 
-### 12. They want a discount
+### 12. They ask for a discount
 
-> **Subject:** Re: quote for 84 pictures
+If the price goes down, take something out of the work as well. Lowering it for the same work can make the buyer wonder whether the first price was fair.
+
+> **Subject:** Re: Your quote for 84 pictures
 >
 > Hi Astrid,
 >
-> I can't do the same job for 15% less, but I can do a smaller one.
+> Thanks for being open about the budget. I can't take 15% off for the same work, but I can suggest a smaller version.
 >
-> If we leave out the room pictures and do two angles each, where the quote has four, it comes to about what you had in mind. We can add the rooms after the summer, when you know which pieces sell.
+> If we leave out the room pictures and take two angles of each piece, where the quote has four, it comes close to the figure you had in mind. We could add the rooms after the summer, once you know which pieces sell best.
 >
-> Which would you rather have?
+> Which option would suit you better?
+>
+> Jonah
 
-A price that drops because someone asked makes them wonder what it was made of. If the price goes down, something should come out.
+### 13. It's more than they expected
 
-### 13. "It's more than we expected"
+Find out what they're comparing you with before you defend the price. Their answer tells you whether the difference is about scope, budget or another supplier.
 
-> **Subject:** Re: a bit of a shock
->
-> Hi Dev, fair enough, and thanks for saying it.
->
-> Can I ask what you were comparing it with? If it's another studio, I'm glad to look at both side by side and tell you where the difference is. And if they're offering the same thing for less, you should take it.
->
-> If it's doing it yourselves, that can work well for the small pieces. I'd keep the sofas for us.
-
-### 14. The price goes up next year
-
-> **Subject:** prices from January
->
-> Hi Bram,
->
-> From January, our price per piece goes up by 6%. It's the first change in three years, and it's mostly the rent.
->
-> Anything you book before the end of December stays at the old price, even if we shoot it in March. You've still got the lamps to do, so I wanted you to hear it from me first.
-
-Say it in the first line. People forgive a price increase faster than a long introduction to one.
-
-## Getting to yes, or no
-
-### 15. Asking for the decision
-
-> **Subject:** the week of April 12
->
-> Hi Astrid,
->
-> You've had the quote, Per's happy with the color test, and the fair is on May 20. So I think there's only one question left: shall I book the studio for the week of April 12?
->
-> If yes, reply with "yes", and I'll send the paperwork today.
-
-### 16. They said yes
-
-> **Subject:** great, here's what happens now
->
-> Hi Astrid,
->
-> Wonderful. We'll take good care of the oak table.
->
-> 1. Today: you'll get the invoice for the first half
-> 2. By March 30: you send me the final list
-> 3. April 12: the van comes at 8. Someone needs to let us in
->
-> From here on, Mei runs the shoot and she's copied in. You can still call me when something annoys you.
-
-The email after a yes is the one everybody forgets to write. It's also the moment people begin to wonder if they've made a mistake, so make it calm and practical.
-
-### 17. They chose somebody else
-
-> **Subject:** Re: our decision
+> **Subject:** Re: More than we expected
 >
 > Hi Dev,
 >
-> Thank you for telling me. Plenty of people just go quiet.
+> That's fair, and thank you for telling me.
 >
-> If you have a minute, was it the price, the timing or something I did? I'd really like to know, and I won't argue.
+> May I ask what you were comparing it with? If it's another studio, I'm glad to go through both quotes with you and show where they differ.
 >
-> Good luck with the launch. I hope the chairs look fantastic.
+> If you're thinking of taking the photos yourselves, that can work well for the smaller pieces. You could then leave only the sofas to us.
+>
+> Jonah
+
+### 14. Your price is going up
+
+Put the change in the first sentence, along with the date and the reason. Customers can plan for an increase more easily when it's stated plainly and early.
+
+> **Subject:** Our prices from January
+>
+> Hi Bram,
+>
+> From January, our price per piece goes up by 6%. It's our first change in three years, and it mainly covers higher rent.
+>
+> Anything you book before the end of December stays at the current price, even if we photograph it in March. I know you still have the lamps to do, so I wanted to let you know in good time.
+>
+> Would you like me to reserve a date for them?
+>
+> Jonah
+
+## Getting a decision
+
+### 15. Asking for the decision
+
+Use this once their questions are answered. List what's settled, then ask one question they can answer with a single word.
+
+> **Subject:** The week of April 12
+>
+> Hi Astrid,
+>
+> You've had the quote, Per is happy with the color test, and the fair is on May 20. I think there's one decision left: shall I book the studio for the week of April 12?
+>
+> If so, reply with "yes" and I'll send the paperwork today.
+>
+> Jonah
+
+### 16. They said yes
+
+Send this on the day they agree. New customers often wonder whether they've made the right choice, and a clear list of what happens next is reassuring.
+
+> **Subject:** Thank you, and what happens next
+>
+> Hi Astrid,
+>
+> Thank you, we're looking forward to working with you and Per. Here are the next steps:
+>
+> 1. Today: you'll receive the invoice for the first half
+> 2. By March 30: you send me the final list of pieces
+> 3. April 12: our van arrives at 8, so someone will need to let us in
+>
+> Mei will run the shoot, and she's copied in here. You can still contact me at any time.
+>
+> Jonah
+
+### 17. They chose somebody else
+
+Thank them, ask one question and leave the door open. Their answer can improve your next offer, and some buyers come back later.
+
+> **Subject:** Re: Our decision
+>
+> Hi Dev,
+>
+> Thank you for letting me know.
+>
+> If you have a minute, could you tell me whether it came down to price, timing or something else? It would help us do better next time.
+>
+> Good luck with the launch. I hope it goes well.
+>
+> Jonah
 
 ## They're a customer
 
 ### 18. Checking in after delivery
 
-> **Subject:** how are the pictures doing?
+Ask about the result they wanted, and offer to put right anything that isn't. A problem found now is easier to fix than one that comes up at renewal or reorder time.
+
+> **Subject:** How are the new pictures working?
 >
 > Hi Astrid,
 >
-> The new pictures have been up for a month. Are people still writing to ask what color the sofa is?
+> The new pictures have been online for a month. Are you getting fewer questions about the color of the sofa?
 >
-> If one or two of the photos bother you, tell me which. It's easier to fix while the lights are still set up the same way.
+> If any of the photos aren't quite right, tell me which ones. It's easier to correct them while we still have the same lighting set up.
+>
+> Jonah
 
-### 19. Offering the next thing
+### 19. Offering the next project
 
-> **Subject:** the ten you left out
+Link the offer to something you already know about them. A specific, small next step is easier to approve than a general "let us know if you need anything".
+
+> **Subject:** The ten lamps from your catalog
 >
 > Hi Bram,
 >
-> When we did the catalog, you left out ten lamps because they weren't ready. I saw them in the shop window on Saturday, so I'm guessing they are now.
+> When we photographed your catalog, you left out ten lamps because they weren't ready. I saw them in your shop window on Saturday, so I'm guessing they are now.
 >
-> It's one day in the studio. If you do it this month, they'll match the rest, and nobody will ever know they came later.
+> It would take one day in the studio, and if we do it this month they'll match the rest of the catalog.
 >
-> Want me to look for a day?
+> Would you like me to look for a date?
+>
+> Jonah
 
 ### 20. Asking for a referral
 
-> **Subject:** a small favor
+Ask about one named person if you can. "Do you know anyone who might need us?" is hard to answer, while a name gives your customer something to act on. A few lines they can forward make it easier still.
+
+> **Subject:** A small favor
 >
 > Hi Astrid,
 >
-> You mentioned that your brother-in-law sells beds. If his pictures are as bad as you said, would you introduce us?
+> You mentioned that your brother-in-law sells beds and is thinking about new photos. Would you be willing to introduce us?
 >
-> Here's something you could forward, so you don't have to write it:
+> Here's something you could forward:
 >
-> *"This is Jonah, who did our catalog. He's fussy about color, in a good way. You two should talk."*
+> *"This is Jonah, who photographed our catalog. He was very careful about color, and the pictures arrived on time. I thought you two should talk."*
 >
-> And if it's awkward, forget I asked.
+> If you'd prefer not to, that's completely fine.
+>
+> Jonah
 
-Ask for one named person. "Do you know anyone who might need us?" gets a friendly "I'll have a think", and nobody ever has the think.
+## How to make these templates your own
 
-## How to make them yours
+Three changes make the biggest difference:
 
-Three changes turn a template into an email:
-
-1. **The first line.** Replace it completely, every time. It should have something in it that only this person would recognize.
-2. **The numbers.** 74 pieces, May 20, the oak table. If you've got no details like that, you may not be ready to write yet.
-3. **The way you talk.** Read it aloud. If you'd never say "wonderful", take it out.
+1. **Rewrite the first line every time.** Include something only this person would recognize, so it's clear the email was written for them.
+2. **Add real numbers and details.** In these examples, that's the 74 pieces, May 20 and the oak table. If you don't have details like these yet, learn a little more about the company before you write.
+3. **Match the way you speak.** Read the email aloud and change any phrase you wouldn't say on a call.
 
 ```graphic
 kind: cols
-# Same template, two results
-col: Sent as it was | [- Template]
+# The same template, before and after editing
+col: Sent without changes | [- Template]
 - Hi [Name], thanks for your time today
 - We discussed your photography needs
-- I'll send over some information shortly
-col: Two minutes later | [+ Email]
+- More information will follow shortly
+col: After two minutes of editing | [+ Email]
 + Hi Astrid, good to meet you and Per
 + 74 pieces, all online before May 20
 + You'll have a price on Thursday
 ```
 
-And don't send all 20 to somebody. A good sale might need six of these. If the phone's quicker, use the phone.
+Most sales will only need a few of these, so choose the ones that fit the moment. If a question would take three emails to settle, a phone call is often quicker.
 
-## Where to keep them
+Always check the name and company before you send, especially if you copied the text from an earlier email.
 
-Gmail has templates built in. On a computer, turn them on in the advanced settings, and they'll show up under the three dots in a new message. Outlook has them too. For one person, that's plenty.
+## Where to keep your templates
 
-A small team is better off with one shared place, or you'll have three versions of the price increase email going around. In our CRM, [Omniscient](/product/workflows/), templates are shared and a workflow can send one, or leave it as a draft, when a deal changes stage. Otto can also write numbers 10 and 11 for you from what was said in the meeting, so the 74 and the oak table are already in there.
+The right place depends on how many people send these emails:
 
-![An email drafted by Otto in Omniscient that answers exactly what the customer asked, ready to open in Gmail](/assets/blog/product/otto-email-draft.webp "A draft that starts from the conversation has the details in it already")
+```graphic
+kind: rows
+# Where to keep your sales email templates
+Gmail or Outlook | [= One person] | Both have templates built in, so there's nothing extra to set up
+A shared document | [= A small team] | Everyone uses the same wording, and you copy and paste each email
+A CRM | [+ A team with a pipeline] | Shared templates that are linked to the deal and the customer
+```
 
-If you're only sending the same newsletter to everyone, you'd be better served by an email marketing tool.
+In Gmail, turn templates on from a computer in the advanced settings, and they'll appear under the three dots in a new message.
+
+**[Omniscient](/product/workflows/)** is an agentic CRM with templates the whole team shares. A workflow can send one, or leave it as a draft, when a deal changes stage. On the Pro plan, its AI agent Otto can also write emails such as 10 and 11 from what was said in the meeting, so details like the 74 pieces are already included. Pro costs $139 a seat a month, billed yearly.
+
+![An email drafted by Otto in Omniscient that answers exactly what the customer asked, ready to open in Gmail](/assets/blog/product/otto-email-draft.webp "An email drafted by Otto in Omniscient, based on the conversation")
+
+Omniscient isn't made for newsletters. If you want to send the same message to a large list, choose an email marketing tool.
 
 ## Conclusion
 
-Start with the three you send most often. For most people that's the price answer (5), the notes after a meeting (10) and the quote (11). Rewrite them in your own voice, save them somewhere you'll find them, and delete the file from 2019.
+You don't need to set up all 20 at once. Start with the three you're likely to send most often: the price answer (5), the summary after a meeting (10) and the quote (11).
 
-And check the name. Always check the name.
+Rewrite them in your own words, save them where you'll find them and update them as you learn which ones get replies. We hope they save you some time this week.
 
 ```faq
 Q: What should a sales email include?
-A: Something specific about the reader, one reason to care, and one clear next step. Most good ones fit on a phone screen without scrolling.
+A: Something specific about the reader, one reason to care, and one clear next step. Aim for an email that fits on a phone screen without scrolling.
 Q: How long should a sales email be?
 A: As short as the job allows. A first email or a check-in can be 50 to 80 words. A summary after a meeting or a quote needs more, and lists help.
 Q: Are sales email templates a bad idea?
-A: Only when they're sent unchanged. A template saves you from staring at an empty page. The first line, the numbers and the details have to be new each time.
-Q: Should I put prices in an email?
+A: They're useful as a starting point. Problems come from sending them unchanged, so write a new first line and add fresh details each time.
+Q: Should you put prices in an email?
 A: Yes, at least a range. If someone asks what it costs, answer in the same email and say what the number depends on.
-Q: How do I save email templates in Gmail?
+Q: How do you save email templates in Gmail?
 A: On a computer, go to Settings, then See all settings, then Advanced, and enable Templates. Write a message, open More options in the compose window, choose Templates and save the draft as a template.
 ```
 
 ```cta
-Send emails that already know what was said, from a CRM that wrote it down.
+Send emails that start from what your customer said. Try Omniscient free.
 ```

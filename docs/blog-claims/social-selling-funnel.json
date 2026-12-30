@@ -3,12 +3,53 @@
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
-    {"id": "analytics", "claim": "Post analytics show members reached and viewers' job titles, companies, industries and seniority", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a516971"},
-    {"id": "tools", "claim": "Tools that copy profiles or act on the site break LinkedIn's rules and accounts can be restricted", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"},
-    {"id": "audiences", "claim": "Ads can retarget people who engaged with a lead form or visited your website", "status": "supported", "evidence": "https://www.linkedin.com/help/lms/answer/a423447 and https://business.linkedin.com/advertise/ads/insight-tag"},
-    {"id": "omniscient", "claim": "Emails and calls land on the record, suggested stage and next step after a call, doesn't read LinkedIn, LinkedIn steps wait in To do", "status": "supported", "evidence": "https://tryomniscient.com/product/meetings/ , https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/product/find-leads/"},
-    {"id": "funnel", "claim": "1,200 to 60 to 24 to 10 to 5 to 2, with 5%, 40%, 42%, 50% and 40%; 100 a week over 12 weeks", "status": "math", "evidence": "60/1200=5%, 24/60=40%, 10/24=41.7%, 5/10=50%, 2/5=40%, 1200/12=100"},
-    {"id": "fix", "claim": "36 conversations become 15 calls, 7 or 8 proposals and about 3 customers; the same by reach needs half as many people again", "status": "math", "evidence": "36 x 41.7% = 15, x 50% = 7.5, x 40% = 3; 36/24 = 1.5"},
-    {"id": "example", "claim": "An energy auditor selling to schools; sixty comments, three weeks, 20 and 30 minutes, ten minutes, three hours, schools built before 1980", "status": "example", "evidence": "Sample business and plan"}
+    {
+      "id": "analytics",
+      "claim": "Post analytics show members reached and viewers' job titles, companies, industries and seniority",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a516971"
+    },
+    {
+      "id": "tools",
+      "claim": "Tools that copy profiles or act on the site break LinkedIn's rules and accounts can be restricted",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "audiences",
+      "claim": "Ads can retarget people who engaged with a lead form or visited your website",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/lms/answer/a423447 and https://business.linkedin.com/advertise/ads/insight-tag"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Emails and meetings land on the record, pipeline board; call notes and suggested stage and next step on Pro; LinkedIn steps wait in To do, or go out from your own account from Multichannel; doesn't read LinkedIn",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/ , https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/product/find-leads/"
+    },
+    {
+      "id": "funnel",
+      "claim": "1,200 to 60 to 24 to 10 to 5 to 2, with 5%, 40%, 42%, 50% and 40%; 100 a week over 12 weeks",
+      "status": "math",
+      "evidence": "60/1200=5%, 24/60=40%, 10/24=41.7%, 5/10=50%, 2/5=40%, 1200/12=100"
+    },
+    {
+      "id": "fix",
+      "claim": "36 conversations become 15 calls, 7 or 8 proposals and about 3 customers; the same by reach needs half as many people again",
+      "status": "math",
+      "evidence": "36 x 41.7% = 15, x 50% = 7.5, x 40% = 3; 36/24 = 1.5"
+    },
+    {
+      "id": "example",
+      "claim": "An energy auditor selling to schools; sixty comments, three weeks, 20 and 30 minutes, ten minutes, three hours, around five names a week, schools built before 1980",
+      "status": "example",
+      "evidence": "Sample business and plan"
+    },
+    {
+      "id": "omniscient-price",
+      "claim": "Omniscient plans start at $39 per seat a month, billed yearly",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (read December 30, 2026)"
+    }
   ]
 }

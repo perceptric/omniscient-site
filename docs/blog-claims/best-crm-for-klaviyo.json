@@ -99,12 +99,6 @@
       "evidence": "sums from the pricing pages"
     },
     {
-      "id": "example",
-      "claim": "A soap brand with 4,000 shoppers and 40 stockists; Ingrid's six hotels and 900 bars every three months; 30 shops from a fair; a creator with 80,000 followers; 10% off; a cart email at 3 AM",
-      "status": "example",
-      "evidence": "a sample soap brand"
-    },
-    {
       "id": "omniscient-full",
       "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
       "status": "supported",
@@ -163,6 +157,18 @@
       "claim": "Feature list: Leads, contacts, and deals: on every plan, with 5,000 records on Free and 100,000 on Standard; Workflow automation: on every plan, including Free; Web forms: on every plan; Cadences: automatic follow-ups by email, task, call, or WhatsApp, from Standard; Sales forecasting: from Standard; Built-in calling: from Standard; Mass email: 250 a day for the whole company on Standard and 500 on Professional; AI agents, call transcripts, and writing help: from Professional",
       "status": "supported",
       "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "example",
+      "claim": "A soap brand with 4,000 shoppers and 40 stockists; a buyer with six hotels and 900 bars every three months; 30 shops from a fair; 10% off a first order",
+      "status": "example",
+      "evidence": "a sample soap brand"
+    },
+    {
+      "id": "pros-cons",
+      "claim": "Nutshell has email sync on every plan and free onboarding; Capsule project boards on Growth; Zoho CRM's free plan includes workflow automation, and Standard adds forecasting and cadences; Attio syncs email and enriches companies on every plan",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md, docs/blog-features.md and https://capsulecrm.com/pricing/"
     }
   ]
 }

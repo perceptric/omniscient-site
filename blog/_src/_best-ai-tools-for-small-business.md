@@ -6,47 +6,41 @@ meta_description: "Compare 13 AI tools for a small business: one to answer the p
 type: best-of
 topic: crm
 updated: 2026-12-30
-summary: "13 AI tools for a small business, sorted by the job they take off your hands, with prices and a gentle first week."
+summary: "13 AI tools for a small business, sorted by the job each one does, with prices, pros and cons, and a plan for your first week."
 ---
 
 # 13 Best AI Tools for Small Business in 2027
 
-You run a bike shop, and right now you're lying under a bike.
+In a small business, the same few people serve customers, answer the phone, write the emails and send the invoices. AI tools can take some of that work off you, and many of them have a free plan.
 
-Your hands are black with grease. The phone is ringing on the counter. Through the window you can see a customer trying to open the door the wrong way. And somewhere behind you, your laptop goes *ping*, which is either an order or another email telling you to "embrace AI before it's too late".
+This guide sorts 13 AI tools by the job they do, so you can start with the one that costs you the most time. For each tool, you'll find what it does, the main features, the pros and cons, and what you'd pay.
 
-What you'd really like is for someone to get the phone.
+You won't need all 13. Many shops with four people can cover their needs with two or three. A bike shop is the example throughout, but the advice applies just as well to a salon, a clinic or a building company.
 
-So let's start there. This is a list of 13 AI tools for small businesses, and I've picked them by the job they'd take off your hands. One answers calls, one helps you write, one reminds old customers that you exist, and so on. I'll tell you what each one costs, which ones are free, and what might bug you about them.
+## Which job should you hand over first?
 
-You won't need 13. A shop with four people and a cargo bike can get a long way with two or three.
-
-By the way, we make one of these, Omniscient. It's for a pretty specific job, and there's a good chance you don't need it. I'll explain when we get there.
-
-## Which job do you want to get rid of?
-
-Read this list and notice which one makes you sigh:
+Think about which of these takes up the most of your week:
 
 ```graphic
 kind: cards
-# Start with the one that made you sigh
+# Match the job to a tool
 phone | The phone rings while you're busy | Quo or Kommo
-doc | Writing things takes all evening | ChatGPT or Claude
-mail | Old customers never hear from you | Brevo or Klaviyo
-person | People ask for a price and disappear | Omniscient or HubSpot
-clock | Booking a time takes nine messages | Calendly
-gear | You copy the same thing every day | Zapier
+doc | Writing takes up your evenings | ChatGPT or Claude
+mail | Past customers never hear from you | Brevo or Klaviyo
+person | People ask for a price and go silent | Omniscient or HubSpot
+clock | Booking a time takes many messages | Calendly
+gear | You copy the same details every day | Zapier
 ```
 
-That's your first tool. You can ignore everything else on this page for now, and I won't be offended.
+Start with that tool and leave the rest for later. It's easier to judge whether something helps when you add one at a time.
 
 ## What to look for in an AI tool for a small business
 
-- **A free plan or a trial:** You want to see it work in your shop before you pay.
-- **You can set it up yourself:** If it needs a consultant, it's for a bigger company.
-- **It works on your phone:** You're not at a desk all day.
-- **The price is clear:** Look for limits on minutes, contacts, or tasks. That's where a cheap tool can get expensive.
-- **It does one job you have today:** "It could be useful one day" is how you end up with 19 subscriptions.
+- **A free plan or a trial:** You'll want to see it work in your own business before you pay.
+- **Simple setup:** If a tool needs a consultant, it was probably designed for a larger company.
+- **A good phone app:** This matters if you're rarely at a desk.
+- **Clear limits:** Check the number of minutes, contacts or tasks included, because going over them is what makes a low price climb.
+- **A job you have today:** Tools bought for a possible future need often go unused while you keep paying.
 
 ## 13 best AI tools for small business in 2027
 
@@ -54,14 +48,14 @@ These are the best AI tools for small businesses:
 
 ```tools
 Tool | Domain | The job | Starting price | Best for
-Quo | quo.com | Answering calls | [$15/user/month](https://www.quo.com/pricing) | Busy hands
+Quo | quo.com | Answering calls | [$15/user/month billed yearly](https://www.quo.com/pricing) | Teams that miss calls
 Kommo | kommo.com | Answering chats | [$25/user/month](https://www.kommo.com/pricing/) | WhatsApp and Instagram
 ChatGPT | chatgpt.com | Writing | [$0](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq) | Your first AI tool
 Claude | claude.ai | Careful writing | [$0](https://claude.com/pricing) | Long documents
 Notion | notion.com | Writing things down | [$0](https://www.notion.com/pricing) | Training new people
 Brevo | brevo.com | Newsletters | [$0](https://www.brevo.com/pricing/) | Local shops
 Klaviyo | klaviyo.com | Newsletters | [$0](https://www.klaviyo.com/pricing) | Online shops
-Omniscient | tryomniscient.com | Finding and following up | [$39/seat/month](/pricing/) | Selling to other companies
+Omniscient | tryomniscient.com | Finding and following up | [$39/seat/month billed yearly](/pricing/) | Selling to other companies
 HubSpot | hubspot.com | Customers and deals | [$0](https://www.hubspot.com/products/sales) | Teams of two
 Calendly | calendly.com | Booking | [$0](https://calendly.com/pricing) | Appointments
 Otter | otter.ai | Notes in person | [$0](https://otter.ai/pricing) | Talking to customers
@@ -71,228 +65,248 @@ Zapier | zapier.com | Copying things | [$0](https://zapier.com/pricing) | Repeat
 
 ### 1. Quo
 
-- **Best for:** Answering the phone when you can't
+- **Best for:** Businesses that miss calls while they're with customers
 - **Pricing:** Starts at $15 per user a month, billed yearly
-- **What I like:** Its AI picks up, so the caller gets a real answer
 
-Quo (it used to be called OpenPhone) gives your shop a phone number that works on everyone's own phone. If nobody can answer, its AI, Sona, does.
+Quo, which used to be called OpenPhone, is a business phone system that works on your team's own phones. Everyone can answer the same number, and calls, texts and notes stay together.
 
-So while you're under the bike, Sona says yes, you do repairs, and no, you're not open on Sunday. Then it takes the caller's name and tells you, "Mark called about a broken chain, he'd like to come by tomorrow."
+When nobody can pick up, its AI agent Sona answers instead. For a bike shop, it could tell a caller you do repairs, take down their name and what's wrong, and leave you a summary to follow up on.
 
-Every plan comes with 1,000 free credits for Sona, which is about 10 calls. After that, extra calls start at $25 a month for 40.
+Each plan includes 1,000 free credits for Sona, which is about 10 calls. After that, extra calls start at $25 a month for 40.
 
 Here are Quo's main features:
 
-- **Sona:** an AI that answers calls and takes the details
-- **Shared numbers:** the whole team can answer calls and texts
-- **Call summaries:** for all your calls, from Business at $23
-- **Calls and texts:** to the US and Canada
-- **ChatGPT and Claude:** ask questions about your calls
+- **Sona:** an AI that answers calls at any hour and takes the details, on every plan
+- **Shared numbers:** the whole team can answer calls and texts, with up to 10 users on Starter
+- **Calls and texts:** to the US and Canada, on every plan
+- **ChatGPT and Claude:** ask questions about your calls, on every plan
+- **Slack and Zapier:** on every plan
+- **Call summaries and transcripts:** for all your calls, from Business at $23 billed yearly
+- **Phone menus and call transfers:** from Business
+- **HubSpot and Salesforce:** from Business
 
-Here are some things I like about Quo:
+**Pros**
 
-- You'll miss fewer calls
-- You don't have to give out your personal number
+- **Callers get an answer:** Sona works around the clock, so fewer calls end in voicemail.
+- **Your personal number stays private:** Customers see the business number, even when you answer on your own phone.
+- **Low entry price:** AI answering is included from the first plan.
 
-Here are some cons:
+**Cons**
 
-- It's best if your customers are in the US or Canada
-- Texting US numbers means paying a registration fee
-- A few callers won't want to talk to an AI
+- **Made for the US and Canada:** Calls to other countries cost extra.
+- **Sona's free calls run out quickly:** Ten won't last a busy shop long, so budget for a credit package.
+- **Texting has fees:** Messaging US numbers takes a one-time $19.50 review fee and a small monthly charge.
 
-Overall, if you miss calls every day, get this one first.
+Choose Quo if you miss calls most days and your customers are in North America. A team of four pays $60 a month on Starter, billed yearly, before extra Sona calls. If customers mostly message you, look at Kommo.
 
 ### 2. Kommo
 
 - **Best for:** Shops that get most of their questions on WhatsApp and Instagram
 - **Pricing:** Starts at $25 per user a month, and you pay for six months at once
-- **What I like:** All your messages are on one screen
 
-"Do you have this helmet in blue?" That's an Instagram message, at 10:40 at night. The next one is on WhatsApp, and there's a third on Facebook that you'll find in April.
+Kommo is a CRM centered on messaging apps. It brings WhatsApp, Instagram, Messenger and Telegram chats into one inbox, then links each conversation to a customer and a sales pipeline.
 
-Kommo puts them together. On the Base plan, the AI suggests replies and sums up long chats. If you want a bot to answer the simple questions for you, that starts on Advanced, at $35.
+On the Base plan, AI suggests replies and sums up long chats. If you want a bot to answer simple questions, such as whether a helmet comes in blue, that starts on Advanced, at $35.
 
 Here are Kommo's main features:
 
 - **One inbox:** WhatsApp, Instagram, Messenger, and more
-- **Reply suggestions:** AI help with your answers
+- **Reply suggestions and summaries:** AI help with your answers, on every plan
 - **Pipelines:** see who's asking and who's ready to buy
+- **100+ integrations:** in its marketplace
 - **No-code bots:** from Advanced
+- **Broadcasts:** send a message to many contacts, from Advanced
 - **AI agents:** up to 3 on Advanced and 50 on Pro
+- **Booking page:** on Pro
 
-Here are some things I like about Kommo:
+**Pros**
 
-- You can answer everything from one place
-- There's a 14-day trial, with no card needed
+- **All your chats together:** You can answer every channel without switching apps.
+- **Leads don't get lost:** Each chat has a place in the pipeline, so you can see who still needs an answer.
+- **Easy trial:** You get 14 days with full access and no card.
 
-Here are some cons:
+**Cons**
 
-- You pay for six months up front
-- The bots aren't on the cheapest plan
+- **Six months up front:** There's no monthly billing, so one user on Base pays $150 at the start.
+- **Bots cost more:** You'll need Advanced for automatic answers.
+- **One WhatsApp number on Base:** You get one more with each extra user.
 
-Overall, it's great if your customers would rather message than call.
+Kommo is a strong choice if your customers prefer to message. Two people on Advanced pay $70 a month, or $420 for the first six months. If your questions come by phone or email, it's not the right tool.
 
 ### 3. ChatGPT
 
-- **Best for:** People who've never used AI at work
+- **Best for:** People who are new to AI at work
 - **Pricing:** Free, then $8 a month for Go or $20 for Plus
-- **What I like:** You can start in one minute
 
-Somebody left you a two-star review because their bike "still feels sad". You could write back tonight, while you're annoyed. Or you could ask ChatGPT for a kind, short reply, change a few words, and go home.
+ChatGPT is a general AI assistant. You describe what you need in normal words, and it writes a draft you can edit. Small businesses often use it for job ads, product descriptions, replies to reviews and signs.
 
-It's also good for job ads, product descriptions, and signs for the door. Give it the details, because it doesn't know your prices or your opening hours.
+Good results depend on the details you give it. It doesn't know your prices, your opening hours or what happened with a customer, so include those in your request.
 
 Here are ChatGPT's main features:
 
-- **Everyday writing:** as many normal text messages as you like on Free
-- **Web search:** look something up
-- **File uploads:** ask questions about a document
+- **Everyday writing:** unlimited normal text messages on Free
+- **Web search:** look up current information, on Free
+- **File uploads:** ask questions about a document, with limits on Free
+- **Data analysis:** upload a spreadsheet and ask about it, with limits on Free
 - **Images:** make pictures, with limits on Free
+- **Higher limits:** on Plus
 
-Here are some things I like about ChatGPT:
+**Pros**
 
-- The free plan is generous
-- You talk to it in normal words
+- **A generous free plan:** Everyday text messages aren't capped, which is enough for most writing.
+- **Nothing to learn:** You type a request the way you'd write to a coworker.
+- **Works for many tasks:** The same tool can draft a post, check a spreadsheet and make an image.
 
-Here are some cons:
+**Cons**
 
-- It can be wrong and sound very sure of itself
-- The free plan shows ads in some countries
+- **It can be wrong:** Answers sound confident either way, so check facts and prices.
+- **Ads on Free:** They appear in some countries.
+- **It starts without context:** You'll need to explain your business each time you want something specific.
 
-Overall, start here if AI is new to you. The worst that can happen is a slightly cheesy review reply.
+Begin here if AI is new to you. One person can go a long way on Free, and $20 a month for Plus makes sense when you keep reaching the limits on files or images.
 
 ### 4. Claude
 
 - **Best for:** Longer documents and careful writing
 - **Pricing:** Free, then $17 a month if you pay for a year, or $20 monthly
-- **What I like:** It explains long, boring papers in normal words
 
-Give Claude the lease for your shop and ask, "What happens if I want to leave early?" You'll get an answer you can understand, and you'll know what to ask a lawyer. (Do still ask the lawyer.)
+Claude is an AI assistant that's well suited to reading long material. You could upload your shop lease and ask what happens if you leave early, then use the answer to prepare questions for a lawyer.
 
-You could also upload last year's sales and ask which month you should hire someone for the summer.
+It works with spreadsheets too. Give it last year's sales, and it can help you see which months need extra staff.
 
 Here are Claude's main features:
 
-- **Files:** read documents and spreadsheets, or create new ones
-- **Web search:** find current information
-- **App connections:** connect the tools you use
-- **Memory:** it can remember things about your business
-- **Projects:** keep one topic together, on Pro
+- **Files:** read documents and spreadsheets, or create new ones, on every plan
+- **Web search:** find current information, on every plan
+- **App connections:** connect the tools you use, on every plan
+- **Memory:** it can remember things about your business, on every plan
+- **Projects:** keep the files and chats on one topic together, up to 5 on Free
+- **Research and Claude Code:** on Pro
+- **Chrome and Microsoft 365:** use Claude inside them, on Pro
 
-Here are some things I like about Claude:
+**Pros**
 
-- It's good with long documents
-- The free plan does a lot
+- **Helpful with long documents:** Contracts, leases and policies become easier to understand.
+- **A full free plan:** Files, web search, memory and app connections are all included.
+- **It can keep context:** Projects and memory save you from repeating the same background.
 
-Here are some cons:
+**Cons**
 
-- There are usage limits on Free
-- Check numbers before you make a big decision with them
+- **Usage limits on Free:** Long files use up your allowance faster.
+- **Numbers need checking:** Review its sums before you base a decision on them.
+- **It can't replace a professional:** Have a lawyer or an accountant confirm anything important.
 
-Overall, try the same question in Claude and ChatGPT, then keep the one you like talking to.
+Claude and ChatGPT overlap a lot. Ask both the same question from your own work, then keep the one whose answers you prefer. You rarely need to pay for two.
 
 ### 5. Notion
 
-- **Best for:** Writing down how things work in your shop
-- **Pricing:** Free, but the AI is on Business at $20 per seat a month
-- **What I like:** New people can ask Notion instead of asking you
+- **Best for:** Writing down how things work in your business
+- **Pricing:** Free, but the AI is on Business at $20 per seat a month, billed yearly
 
-How do you close the till? Which supplier has the good tires? What's the trick with the back door? All of that's in your head, and you'd like to go on vacation one day.
+Notion is a workspace for notes, guides, plans and lists. It's a good place to record what only you know, such as how to close the till, which supplier to call and how to handle a return.
 
-Put it in Notion, one page at a time. On the Business plan, your team can ask Notion's AI and get the answer from your own pages.
+On the Business plan, staff can ask Notion's AI a question and get an answer from your own pages. That's most useful once you've written enough for it to draw on.
 
 Here are Notion's main features:
 
-- **Pages and lists:** for instructions, plans, and stock
+- **Pages and lists:** for instructions, plans, and stock, on every plan
+- **Forms and calendar:** included on Free
+- **Guests:** invite up to 10 outside people on Free
+- **Bigger uploads:** 5 GB per file from Plus, up from 5 MB on Free
 - **Notion Agent:** answers from your pages, on Business
 - **Meeting notes:** also on Business
-- **Forms and calendar:** included on Free
 
-Here are some things I like about Notion:
+**Pros**
 
-- It's free to write everything down
-- You only have to explain the back door once
+- **Free to get started:** You can write a full staff guide without paying.
+- **Fewer repeated questions:** New people can look up a process when you're not there.
+- **Flexible:** The same tool holds instructions, stock lists and plans.
 
-Here are some cons:
+**Cons**
 
-- Below Business, you only get a trial of the AI
-- You have to do the writing first
+- **The AI is expensive for a small team:** Four seats on Business cost $80 a month, billed yearly.
+- **Only a trial below Business:** Free and Plus let you try the AI, then it stops.
+- **Someone has to write it all down:** The answers are only as good as your pages.
 
-Overall, start with the free plan and add the AI when you have enough pages to ask about.
+Use the free plan to write your guides, starting with the five questions you hear most. Pay for the AI only if your team would use it often. If everyone works side by side, a shared document may be enough.
 
 ### 6. Brevo
 
 - **Best for:** Local shops that want to send a newsletter
 - **Pricing:** Free for up to 300 emails a day, then from $9 a month
-- **What I like:** You can keep it cheap
 
-Every spring, hundreds of people pull a bike out of the shed and discover it has flat tires. They bought it from you! They'd come back if you reminded them.
+Brevo is an email marketing tool that charges by the number of emails you send. You collect addresses with a sign-up form, design a newsletter, and let its AI write a first draft if you'd like a starting point.
 
-Brevo helps you send that email. Its AI can write the first version, and you make it sound like you. Later, you could have a reminder go out by itself a year after someone's last repair. You'd need the Standard plan for that, at $18.
+A bike shop could use it to remind people about a spring tune-up. On the Standard plan, which starts at $18 a month, that reminder can go out automatically a year after someone's last repair.
 
 Here are Brevo's main features:
 
-- **Email campaigns:** design and send newsletters
-- **AI content generator:** help with writing, from Starter
-- **Sign-up forms:** grow your list
+- **Email campaigns:** design and send newsletters, on every plan
+- **AI content generator:** help with writing, on every plan
+- **Sales pipeline:** one is included on Free
+- **Templates and sign-up forms:** from Starter
 - **Automation:** emails that send themselves, from Standard
+- **A/B testing:** compare two versions of an email, from Standard
 - **Text messages:** paid for separately
 
-Here are some things I like about Brevo:
+**Pros**
 
-- The free plan is enough for a small list
-- Prices go by emails, and they start low
+- **Affordable at low volume:** Paid plans start at $9 a month for 5,000 emails.
+- **A useful free plan:** 300 emails a day is enough for a small list.
+- **AI writing without an upgrade:** You can use the content generator on Free.
 
-Here are some cons:
+**Cons**
 
-- Automation isn't on the cheapest plan
-- You can only send 300 emails a day for free
+- **Automation costs more:** Timed reminders need Standard.
+- **The daily limit slows bigger lists:** With 900 contacts, one newsletter takes three days on Free.
+- **Free is for one user:** You'll share a login or upgrade if two people write emails.
 
-Overall, it's a great first newsletter tool for a shop with a door.
+Brevo suits a local business that sends a newsletter once or twice a month. Many will pay $9 to $18. If you sell online and want emails based on past orders, Klaviyo is the better option.
 
 ### 7. Klaviyo
 
 - **Best for:** Online shops
 - **Pricing:** Free for up to 250 people, then from $20 a month
-- **What I like:** It knows what people bought
 
-If you sell parts online, Klaviyo can use your order history. So you can write to everyone who bought a kid's bike two years ago. Those kids have grown, and they're about to need a bigger one.
+Klaviyo is email marketing for online stores. It connects to shop systems such as Shopify and uses each customer's order history, so you can choose who gets a message by what they've bought.
+
+For example, you could write to everyone who bought a child's bike two years ago, since those children may need a larger one now. An AI agent called Composer helps you put the campaign together.
 
 Here are Klaviyo's main features:
 
 - **Segments:** groups based on what people bought or did
 - **Flows:** emails that send themselves, like a reminder about a cart
 - **Composer:** an AI agent that helps you make campaigns
-- **Customer Agent:** AI that answers shoppers
+- **Customer Agent:** AI that answers shoppers, with 10 resolved questions a month on Free
+- **Text messages:** billed per message, with $5 included each month
 - **400+ connections:** including Shopify
 
-Here are some things I like about Klaviyo:
+**Pros**
 
-- You can be very specific about who gets what
-- You can try it for free with a small list
+- **Precise targeting:** You can base each message on real orders, which keeps it relevant.
+- **Automatic emails for common moments:** Cart reminders and follow-ups run without you.
+- **Free to try:** 250 people and 500 emails a month let you test it with a small list.
 
-Here are some cons:
+**Cons**
 
-- It costs more as your list grows
-- It's more than you need if you don't sell online
+- **The price follows your list:** Every group of new contacts can move you up a level.
+- **AI has its own limits:** Heavy use of Composer or Customer Agent costs extra.
+- **Too much for a shop with no website:** Most of its value comes from online order data.
 
-Overall, choose Klaviyo if you have an online shop, and Brevo if you don't.
+Choose Klaviyo if most of your sales happen online. You'd pay $20 a month for 500 contacts and more as you grow. For a shop that mainly sells in person, Brevo does the job for less.
 
 ### 8. Omniscient
 
 - **Best for:** Small businesses that sell to other businesses
-- **Pricing:** From $39 per seat a month billed yearly
-- **What I like:** It finds new customers and helps you follow up with them
+- **Pricing:** From $39 per seat a month, billed yearly
 
-If everyone who buys from you walks in through the door, skip this one. Really, go ahead, Calendly's coming up in a minute.
+[Omniscient](/) is an agentic CRM, which means it keeps track of your customers and sales and has an AI agent, Otto, that does part of the work. It's for sales that take several conversations.
 
-But let's say a hotel asks if you could supply 20 bikes for their guests and service them every month. That's a very different sale. It takes emails, a visit, a price, and then three weeks of silence while someone talks to someone else.
-
-[Omniscient](/) is a CRM, which is a place to keep track of customers and sales like that one. It reads your synced emails, and its AI, Otto, can write the next one for you:
+Suppose a hotel asks you to supply 20 bikes for its guests and service them every month. That involves emails, a visit, a quote and a few weeks of waiting. Omniscient keeps the whole history in one place, and Otto can draft your next email:
 
 ![A draft reply to a customer, ready to check](/assets/blog/product/otto-email-draft.webp "Ask for a reply, and get a draft that answers their questions")
 
-It also helps you find more hotels. You describe them in a sentence, and it [looks for the people to contact](/product/find-leads/). Or you open a hotel's website, and the Chrome extension shows you who works there:
+It also helps you find similar customers. You describe them in a sentence, and it [looks for the people to contact](/product/find-leads/). If you're already on a hotel's website, the Chrome extension shows you who works there:
 
 ![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "From a company's website to the person you should email")
 
@@ -316,19 +330,19 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- You can find customers and [write to them](/product/outreach/) in one place
-- You don't have to type everything in yourself
-- Follow-ups stop when somebody answers
+- **Finding and contacting customers together:** You can build a list and [write to them](/product/outreach/) without a second tool.
+- **Less data entry:** Emails and meetings are added to the right customer from your inbox and calendar.
+- **Follow-ups that know when to stop:** They end as soon as someone replies.
 
-Here are some cons:
+**Cons**
 
-- It isn't made for walk-in customers or newsletters
-- There's no free plan, only a 14-day trial
-- Call notes and Ask Otto are on Pro, at $139
+- **Not for walk-in trade:** It won't help a shop whose customers come through the door, and it doesn't send newsletters.
+- **No free plan:** There's a 14-day trial, then you pay from $39 a seat.
+- **Call notes and Ask Otto are on Pro:** That plan costs $139 a seat a month, billed yearly.
 
-Overall, it's a good fit if a few bigger customers could change your year. If you want something free to begin with, look at HubSpot next.
+Omniscient is worth a look if a few business customers could make a real difference to your year. One seat is often enough at first, at $39 a month. If you want a free CRM to begin with, HubSpot is the better starting point.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-tools-for-small-business&start=crm
@@ -338,11 +352,10 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - **Best for:** Two people who want a free CRM
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** The free plan includes a bit of everything
 
-HubSpot gives you a list of customers, a board for your sales, forms for your website, and a chat box. Its AI, Breeze, can look up a company and sum up what you know about them.
+HubSpot is a CRM with sales, marketing and support tools in one place. The free plan includes a customer list, a board for your sales, website forms and a chat box, so enquiries from your site go straight to the right record.
 
-It's a lot for $0. The free plan stops at two users and 1,000 contacts, though, and the bigger plans get expensive quickly.
+Its AI, Breeze, can research a company and sum up what you know about a contact. That saves some reading before you call someone back.
 
 Here are the main features on HubSpot's free plan:
 
@@ -355,186 +368,205 @@ Here are the main features on HubSpot's free plan:
 - **Shared inbox and ticketing:** keep customer questions in one place
 - **Mobile app:** for iPhone and Android
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- You can use it for free for as long as you like
-- Your website form and your customer list are connected
+- **Free without a time limit:** You can stay on it for as long as it fits.
+- **Your website feeds your CRM:** Form entries become contacts without copying.
+- **Wide coverage:** Sales, support questions and email tools share the same records.
 
-Here are some cons:
+**Cons**
 
-- Only two people can use the free plan
-- Professional starts at $100 a seat, plus $1,500 to get started
+- **Two users only:** A third person means a paid plan.
+- **A 1,000-contact limit:** An established business may already have more.
+- **The higher plan is expensive:** Professional starts at $100 a seat, plus $1,500 for onboarding.
 
-Overall, it's a very good free start. Just look at the price of the next plans before you move everything in.
+This is the best free CRM here for one or two people. Three people pay $60 a month on Starter. Look at the Professional price before you move everything in, so an upgrade doesn't surprise you later.
 
 ### 10. Calendly
 
 - **Best for:** Booking appointments without the back and forth
-- **Pricing:** Free, then from $10 per seat a month billed yearly
-- **What I like:** It's the quickest thing on this list to set up
+- **Pricing:** Free, then from $10 per seat a month, billed yearly
 
-Say you do bike fittings on Tuesday and Thursday afternoons. You tell Calendly that, put the link on your website, and people pick a time. You find out when it's in your calendar.
+Calendly lets customers book a time from a link. You set the hours you're available, such as Tuesday and Thursday afternoons for bike fittings, and add the link to your website. The booking then appears in your calendar.
+
+Free covers one type of appointment, which is enough for many small businesses. Reminders, which help people remember to come, start on Standard.
 
 Here are Calendly's main features:
 
 - **Booking page:** one type of appointment on Free
+- **Unlimited bookings:** one-on-one meetings, on every plan
 - **More appointment types:** as many as you like from Standard
 - **Reminders:** so people show up, from Standard
 - **Payments:** through Stripe or PayPal, from Standard
 - **Notetaker:** AI meeting notes, as an add-on
 
-Here are some things I like about Calendly:
+**Pros**
 
-- Customers can book while you're asleep
-- Free is enough if you offer one kind of appointment
+- **Bookings outside opening hours:** Customers can choose a time in the evening without calling you.
+- **Quick to set up:** You need your calendar, your hours and a link.
+- **Deposits or prepayment:** Standard can take payment when someone books.
 
-Here are some cons:
+**Cons**
 
-- Repairs and fittings would be two types, so that's $10
-- It only works if your own calendar is up to date
+- **One appointment type on Free:** Offering both repairs and fittings means paying for Standard.
+- **No reminders on Free:** Missed appointments are more likely without them.
+- **Your calendar has to be accurate:** It offers any time you haven't marked as busy.
 
-Overall, add it to your website this week. You'll forget it's there, in a good way.
+Add it if you take appointments and spend time arranging them. One seat on Standard costs $10 a month. If customers simply drop in, you don't need it.
 
 ### 11. Otter
 
 - **Best for:** Taking notes when you're talking to someone in person
 - **Pricing:** Free with 300 minutes a month, then $16.99 monthly, or less if you pay yearly
-- **What I like:** It works from the phone in your pocket
 
-A customer wants a custom bike, and she has 25 opinions about handlebars. Ask if she minds, put your phone on the counter, and let Otter write it all down. You can look at her instead of a notepad.
+Otter turns speech into text while people talk. With the phone app, you can record a face-to-face conversation, such as a customer describing the custom bike they want, and search the transcript afterwards.
+
+It can also join Zoom, Google Meet and Teams calls. Ask for permission before you record anyone, in person or online.
 
 Here are Otter's main features:
 
 - **Live transcripts:** see the words while you talk
 - **iPhone and Android apps:** record from anywhere
-- **AI chat:** ask what was said
+- **AI chat:** ask what was said, with 20 questions a month on Free
 - **Speaker names:** know who said what
+- **17 languages:** including English, Spanish, French and German
 - **Longer conversations:** up to 90 minutes on Pro
 
-Here are some things I like about Otter:
+**Pros**
 
-- 300 free minutes go a long way
-- You can search for the handlebars later
+- **Works in person:** Many notetakers are designed only for video calls.
+- **Plenty of free time:** 300 minutes a month covers ten conversations of half an hour.
+- **Searchable records:** You can check an exact measurement or request weeks later.
 
-Here are some cons:
+**Cons**
 
-- Free recordings stop after 30 minutes
-- On Free, you can only get to your 25 most recent conversations
+- **Free recordings stop at 30 minutes:** Longer consultations need Pro.
+- **A short history on Free:** You can only open your 25 most recent conversations.
+- **Few AI questions on Free:** The limit is 20 a month.
 
-Overall, it's lovely for long chats with customers. Always ask first.
+Otter is a good fit for businesses that take detailed orders or hold consultations. Start on Free, and pay $16.99 a month if your conversations run past half an hour. For video calls at a desk, Granola feels simpler.
 
 ### 12. Granola
 
 - **Best for:** Video calls at your desk
 - **Pricing:** Free with 30 days of history, then $14 per user a month
-- **What I like:** No bot joins your call
 
-If you talk to suppliers or your accountant on video, Granola listens through your computer and turns your few scribbled words into real notes. Tell the other person that you're using it.
+Granola is a notetaker for calls on your computer. You type a few words during the meeting, and it uses the audio to turn them into full notes afterwards. No bot joins the call, and it works with any meeting app.
+
+It's useful for calls with suppliers, your accountant or larger customers. Since the other person won't see a recorder, tell them you're using one.
 
 Here are Granola's main features:
 
 - **AI notes:** built on what you typed
 - **Any meeting app:** Zoom, Google Meet, Teams, and others
-- **Chat:** ask what was agreed
+- **Chat:** ask what was agreed, on every plan
 - **Templates:** for the kinds of meetings you have often
+- **Phone apps:** for iPhone and Android
+- **Slack:** send notes to a channel, on every plan
+- **Follow-up emails:** drafted after a call, from Business
 
-Here are some things I like about Granola:
+**Pros**
 
-- Your accountant won't be greeted by a robot
-- The notes are short and easy to read back
+- **No extra participant:** Your guests see only the people in the meeting.
+- **Notes follow your lead:** What you typed shapes the summary, so it covers the points you care about.
+- **Free for light use:** All the core note features are on the free plan.
 
-Here are some cons:
+**Cons**
 
-- The free plan keeps 30 days of notes
-- You have to remember to start it
+- **30 days of history on Free:** Copy out anything you'll need later.
+- **Telling people is your job:** Nothing on screen shows that notes are being taken.
+- **Less useful away from a desk:** Otter is the better match for conversations on the shop floor.
 
-Overall, choose Granola for calls on your computer and Otter for talking in the shop.
+Pick Granola if you have several video calls a week and want tidy notes. One user pays $14 a month on Business. With only one or two calls a month, Free is enough.
 
 ### 13. Zapier
 
 - **Best for:** Jobs where you copy something from one place to another
-- **Pricing:** Free with 100 tasks a month, then from $19.99 a month billed yearly
-- **What I like:** It connects over 10,000 apps
+- **Pricing:** Free with 100 tasks a month, then from $19.99 a month, billed yearly
 
-An order comes in on your website. You add it to a spreadsheet, then text whoever's on the cargo bike that day. Zapier can do both, every time, while you're under a bike.
+Zapier connects apps so information moves between them without you. When an order arrives on your website, for instance, it can add a row to a spreadsheet and send a message to whoever does deliveries.
 
-The free plan does simple jobs with two steps. For anything longer, you'll need Professional.
+The free plan handles simple automations with two steps. For anything longer, such as that order example, you'll need Professional.
 
 Here are Zapier's main features:
 
-- **Zaps:** when this happens, do that
+- **Zaps:** automations that start when something happens in an app
 - **10,000+ apps:** including many on this list
+- **Two-step Zaps:** on Free
 - **Longer automations:** from Professional
 - **750 tasks a month:** on Professional
+- **Zapier MCP:** lets ChatGPT or Claude use your other apps, on every plan
 
-Here are some things I like about Zapier:
+**Pros**
 
-- There's no code to write
-- One good Zap can save you a job every day
+- **A very wide choice of apps:** It can often link two tools that have no direct connection.
+- **No code:** You choose the apps and the steps from menus.
+- **Saves the same minutes every day:** One well-chosen automation can remove a daily copying job.
 
-Here are some cons:
+**Cons**
 
-- You'll want a calm hour to set it up
-- Tasks add up when you're busy
+- **Setup takes focus:** Allow an hour for your first one, including testing.
+- **Costs rise with orders:** Each completed step uses a task, so busy months use more.
+- **Two steps on Free:** Many real jobs need three.
 
-Overall, leave this one for last. It works best once you know which tools you're keeping.
+Leave Zapier until you know which tools you're keeping, because each change means editing your Zaps. If you still copy the same details daily at that point, $19.99 a month is reasonable.
 
 ## Your first week with AI
 
-You don't have to fix everything on Monday. Here's an easy way to begin:
+You can test one tool in a week without spending anything:
 
 ```steps
-1. Monday: Make a mark on a piece of paper each time you think "not this again", and write down what it was.
-2. Tuesday: Look at the paper. Pick the job with the most marks, and one tool for it.
-3. Wednesday: Try the free version on something real, like that review about the sad bike.
-4. Thursday: Show it to someone you work with. See if they'd use it.
-5. Friday: Did it save you half an hour? Keep it. If it didn't, delete it.
+1. Monday: Note each repeated task as it comes up, so you choose from what really happened.
+2. Tuesday: Pick the task that came up most often, and one tool that handles it.
+3. Wednesday: Try the free version on real work, such as a reply to a customer review.
+4. Thursday: Show it to a coworker and ask if they'd use it too.
+5. Friday: Estimate the time it saved. Keep it if that's half an hour or more, and cancel it if not.
 ```
 
-I like doing it this way because you decide with your own week, and you've spent $0 so far.
+This works well because you're judging the tool on your own work, and your cost so far is $0.
 
 ## Three rules for using AI in a small business
 
-**Read it before you send it.** At least in the first month. AI can promise a customer a free repair in a really charming way.
+**Read everything before you send it.** This is most important in the first month. AI can promise a customer something you don't offer, such as a free repair.
 
-**Keep private things private.** Card numbers, health details, and problems with staff shouldn't go into a tool until you've checked how it handles your data.
+**Protect private information.** Keep card numbers, health details and staff matters out of a tool until you've checked how it handles your data.
 
-**Tell people when they're talking to an AI.** Most people are fine with it when you say so. They're a lot less fine when they find out later.
+**Tell people when they're talking to an AI.** Most customers accept it when they know, and finding out later can cost you their trust.
 
 ## Is it worth $20 a month?
 
-Work out how much time it saves you, then think about what an hour of your time costs. Let's use $30 an hour:
+Estimate how much time the tool saves you, then multiply it by what an hour of your time is worth. This example uses $30 an hour:
 
 ```graphic
 kind: table
 # Is a $20 tool worth it?
 > With your time at $30 an hour
 Time saved each week | Worth in a month | Keep it?
-None, but it's fun | $0 | [- No]
+None | $0 | [- No]
 10 minutes | About $20 | [~ Maybe]
 30 minutes | About $60 | [+ Yes]
-1 hour | About $120 | [+ Yes, and tell a friend]
+1 hour | About $120 | [+ Yes]
 ```
 
-If you can't tell whether it's saving you any time, cancel it. You can always come back.
+If you can't tell whether it's saving time after a month, cancel it. You can always sign up again.
 
 ## Which AI tool is best for your small business?
 
-Here's the short version:
+Here's the short version, by problem:
 
 - **You miss calls:** Quo
 - **You miss messages:** Kommo
-- **You hate writing:** ChatGPT, or Claude for the long stuff
-- **Everything's in your head:** Notion
-- **Old customers have forgotten you:** Brevo, or Klaviyo if you sell online
+- **Writing takes too long:** ChatGPT, or Claude for long documents
+- **Only you know how things work:** Notion
+- **Past customers don't come back:** Brevo, or Klaviyo if you sell online
 - **You sell to other companies:** Omniscient, or HubSpot's free plan
-- **You're always planning times:** Calendly
+- **You spend time arranging appointments:** Calendly
 - **You need better notes:** Otter in person, and Granola on video
-- **You copy and paste all day:** Zapier
+- **You copy the same details every day:** Zapier
 
-For the bike shop, I'd get Quo and ChatGPT, and add Brevo before spring. And maybe a sign on the door that says "pull".
+For the example bike shop, Quo and ChatGPT would be a sensible start, with Brevo added before spring. Choose the one problem that costs you the most time this week and try a single tool for it. A small improvement you keep is worth more than a long list of trials, and we hope this saves you a few evenings.
 
-If you'd like to read more, here's [what an AI CRM is](/blog/what-is-an-ai-crm/), some [HubSpot alternatives](/blog/hubspot-crm-alternatives/), and [how follow-ups work in Omniscient](/product/outreach/).
+For more on the sales side, see [what an AI CRM is](/blog/what-is-an-ai-crm/), some [HubSpot alternatives](/blog/hubspot-crm-alternatives/), and [how follow-ups work in Omniscient](/product/outreach/).
 
 ```faq
 Q: What is the best AI tool for a small business?
@@ -546,13 +578,13 @@ A: ChatGPT, Claude, Notion, Brevo, Klaviyo, HubSpot, Calendly, Otter, Granola, a
 Q: Can AI answer my business phone?
 A: Yes. Quo has an AI called Sona that answers when your team can't and takes down the details. Every plan includes about 10 AI calls to start with.
 
-Q: Do I need technical skills to use AI tools?
-A: No. If you can write a text message, you can use most of these. Zapier takes the most patience.
+Q: Do you need technical skills to use AI tools?
+A: No. If you can write a text message, you can use most of these. Zapier takes the most time to learn.
 
 Q: How much should a small business spend on AI?
 A: Start with free plans. When a tool saves you more than half an hour a week, paying about $20 a month for it is usually easy to justify.
 ```
 
 ```cta
-Find your next business customers, and follow up with all of them.
+Find your next business customers, and follow up with all of them. Try Omniscient free for 14 days.
 ```

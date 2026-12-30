@@ -106,7 +106,7 @@ HubSpot is the best choice for most Mixmax users because the connection is direc
 
 Salesforce is a powerful CRM for larger teams, and its main weakness is that reps often find updating it slow. Mixmax helps with that. The Salesforce record appears next to the email, and you can change fields and statuses from there. When someone new writes to you, Mixmax can create a lead or a contact.
 
-You can also set up rules. When a prospect replies, for example, a rule could change their status and notify the account manager. For managers, there are more than 30 ready-made reports on email activity.
+You can also set up rules. When a prospect replies, for example, a rule could change their status and notify the account manager. For managers, there are more than 30 ready-made reports.
 
 Here are Salesforce's main features:
 

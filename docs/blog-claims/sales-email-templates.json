@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "Gmail and Outlook help on templates; tryomniscient.com product pages; the emails are our own",
+  "evidence_scope": "Gmail and Outlook help on templates; tryomniscient.com product pages; the emails are sample emails",
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
@@ -8,6 +8,7 @@
     {"id": "omniscient", "claim": "Shared templates; a workflow can send one or leave a draft when a deal changes stage; Otto drafts emails from the meeting", "status": "supported", "evidence": "https://tryomniscient.com/product/workflows/ and https://tryomniscient.com/product/meetings/"},
     {"id": "count", "claim": "20 templates: 1 to 4, 5 to 7, 8 to 10, 11 to 14, 15 to 17, 18 to 20", "status": "math", "evidence": "4 + 3 + 3 + 4 + 3 + 3 = 20"},
     {"id": "example", "claim": "A furniture photography studio: 90 pieces in eight days; 12 outdoor chairs and the week of February 15; 74 pieces plus 10 room pictures make 84; fair on May 20, delivery May 6, studio from April 12, final list by March 30; a 25 minute meeting; 15% discount request; 6% price increase", "status": "example", "evidence": "Sample business. 74 + 10 = 84; May 6 is two weeks before May 20"},
-    {"id": "length", "claim": "Short emails of 50 to 80 words; a template file from 2019", "status": "example", "evidence": "Our own advice; most first emails above are in or near that range"}
+    {"id": "length", "claim": "Short emails of 50 to 80 words", "status": "example", "evidence": "General advice; most first emails in the post are in or near that range"},
+    {"id": "omniscient-price", "claim": "Follow-up emails drafted from the meeting are on Pro, $139 a seat a month billed yearly; no bulk marketing email", "status": "supported", "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md"}
   ]
 }

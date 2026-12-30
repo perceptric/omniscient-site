@@ -76,7 +76,7 @@
     },
     {
       "id": "example",
-      "claim": "Karen, ten more seats, a ticket open nine days, deals above $50,000, the ten biggest customers",
+      "claim": "A ticket open nine days, a customer of eight years, the ten biggest customers",
       "status": "example",
       "evidence": "the example company"
     },
@@ -137,7 +137,7 @@
     {
       "id": "examples-2",
       "status": "example",
-      "claim": "34 messages; a gym chain with 80 locations; 50 salespeople; Luis, Dana; three calls on a Friday; $65 is about a tenth of $695",
+      "claim": "a gym chain with 80 locations; 50 salespeople; Luis, Dana, three customers to look up; $65 is about a tenth of $695",
       "evidence": "sample situations; $65 / $695 = 9%"
     },
     {

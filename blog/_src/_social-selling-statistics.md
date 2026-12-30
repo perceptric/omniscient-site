@@ -147,7 +147,7 @@ Some reports use "social selling" for this kind of in-app shopping. It's differe
 
 **Measure your own results.** For one month, count the people you contact on social media and by email, how many reply and how many agree to a conversation. If 40 messages bring 10 replies, your response rate is 25%. You can then compare channels using your own buyers.
 
-If you're new to this, start with [what social selling is](/blog/what-is-social-selling/): getting to know buyers online and being helpful before you suggest a purchase.
+If you're new to this, start with what social selling is: getting to know buyers online and being helpful before you suggest a purchase.
 
 ## Keeping social conversations in your CRM
 
