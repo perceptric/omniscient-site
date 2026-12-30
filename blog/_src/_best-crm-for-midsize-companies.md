@@ -146,7 +146,7 @@ If a customer says on a call that they need the doors by December 18, the new da
 
 ![Suggested updates to deals in Omniscient, waiting for approval](/assets/blog/product/suggested-updates.webp "A new close date and a new next step, suggested on the deal")
 
-For a manager with 35 people, that means fewer reminders to update deals before the forecast.
+For a manager with 35 people, that can mean fewer reminders to update deals before the forecast.
 
 Reps can also edit a deal from the Chrome extension while they're looking at someone's LinkedIn profile:
 
@@ -182,7 +182,7 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **Highest price here for 35 seats:** Email brings it down to $1,365, but it has no call notes or deal updates.
+- **Highest price in the table:** Pro costs more for 35 seats than any other plan listed there. Email brings it down to $1,365, but it has no call notes or deal updates.
 - **Company-wide controls need Enterprise:** Single sign-on, roles, field permissions and audit logs are on that plan, at a custom price.
 - **No service desk:** If support tickets need to sit beside deals, HubSpot is a better fit.
 - **Shorter track record:** It's a newer product, so run it with one team before you move 35 people.

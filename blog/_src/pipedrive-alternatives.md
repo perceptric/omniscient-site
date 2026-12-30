@@ -205,7 +205,7 @@ Zoho CRM packs a lot into its lower plans. Standard already includes a sales for
 
 Its most useful feature for a growing team is Blueprint, on Professional. You set the steps a deal has to go through, such as a demo, then a budget check, then a quote, and every deal follows them in that order. New hires learn your process as they work.
 
-All those options take time to set up. Plan a few days to choose your fields, stages and rules before you bring the whole team in.
+All those options take time to set up, so choose your fields, stages and rules before you bring the whole team in.
 
 Here are Zoho CRM's main features:
 
@@ -757,13 +757,13 @@ Changing CRMs takes some effort, but a two-week trial with your own deals will t
 ```faq
 Q: What is a Pipedrive alternative?
 A: It's a sales CRM that does the same main job, which is tracking your leads and deals through a pipeline. People usually look for one when they want lead finding, calling, sequences or call notes on a plan that makes sense for them.
-Q: Can I move my Pipedrive data to another CRM?
+Q: Can you move Pipedrive data to another CRM?
 A: Yes. Most CRMs can import your companies, people, deals and notes. Omniscient's importer also keeps your stages and their win probability. Save your activities and custom fields as spreadsheets first, because those don't come over.
 Q: Why do growing teams switch from Pipedrive?
 A: Usually because the next feature they want is on a pricier plan. Zoho CRM has automatic follow-ups on its cheapest paid plan, Nutshell has a chatbot and forms on every plan, and Close has calling built in from the start.
 Q: What features should a Pipedrive alternative have?
 A: Look for a drag-and-drop board, email and calendar sync, workflows, reports and a forecast. If your team spends a lot of time in meetings, an AI agent that writes call notes and suggests deal updates is worth paying for too.
-Q: Which one should I choose if I need more than a pipeline board?
+Q: Which one should you choose if you need more than a pipeline board?
 A: Omniscient is a good fit for B2B teams that sell by email and meetings, because it finds leads, emails them and, on Pro, suggests deal updates from your calls. If you mostly sell by phone, choose Close. If you work in Gmail all day, choose Streak.
 ```
 

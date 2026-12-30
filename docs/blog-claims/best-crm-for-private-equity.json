@@ -157,6 +157,12 @@
       "claim": "Feature list: Gmail and Calendar extension: see and update your CRM without leaving Google, on every plan; Google Contacts and Drive sync: people and files stay connected, on every plan; Reports: activity and pipeline reports from Professional, and custom ones on Business; Task automation: creates your to-dos for you, on every plan; LinkedIn: add someone as a contact in one click, on every plan; Mobile apps: on every plan; Pipelines: basic ones on every plan, with won and lost tracking from Professional; Workflow automation: from Professional",
       "status": "supported",
       "evidence": "https://www.copper.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "so-omni",
+      "claim": "Omniscient's security page covers encryption, per-person sharing rules, change history and no training on customer data, and does not list a SOC 2 report",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/security/ (read December 30, 2026)"
     }
   ]
 }

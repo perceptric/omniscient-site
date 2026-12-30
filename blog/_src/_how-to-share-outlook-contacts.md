@@ -139,15 +139,15 @@ Check which Outlook you have, then choose the method that fits. A shared folder 
 If Share Contacts shows an error, use the Permissions tab until Microsoft's fix reaches you. Once your coworker has access, ask them to look up one or two people, so you both know it worked. We hope the handover goes smoothly.
 
 ```faq
-Q: Can I share contacts in new Outlook?
+Q: Can you share contacts in new Outlook?
 A: Microsoft's guide for sharing a contacts folder is written for classic Outlook. In new Outlook, you can export your contacts to a CSV file and send that, or open classic Outlook to share the folder.
-Q: Why can't my coworker see the contacts I shared?
+Q: Why can't your coworker see the contacts you shared?
 A: They may be using Outlook on the web, which doesn't support shared contacts folders. Ask them to open classic Outlook and look under Shared Contacts.
-Q: Do I need Exchange to share Outlook contacts?
+Q: Do you need Exchange to share Outlook contacts?
 A: Yes, both people need a Microsoft Exchange account to share a contacts folder. If you don't have one, export a CSV file or send contact cards.
-Q: How do I export Outlook contacts to Gmail?
+Q: How do you export Outlook contacts to Gmail?
 A: Export a CSV file from Outlook, then open Google Contacts and click Import. Check a few people afterwards, because some details may end up in the notes.
-Q: Can I export only one contact?
+Q: Can you export only one contact?
 A: The export wizard in classic Outlook works on whole folders. For a single person, use Forward Contact and send them as a business card.
 ```
 

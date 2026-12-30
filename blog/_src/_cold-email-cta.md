@@ -26,7 +26,7 @@ kind: rows
 # What each request asks of the reader
 Yes or no | [+ 5 seconds] | They can answer from a phone without looking anything up
 A fact they know | [+ 15 seconds] | It's easy to answer, and it gets them thinking about the topic
-"Shall I send it?" | [+ 5 seconds] | They get something useful without committing to anything
+"Shall we send it?" | [+ 5 seconds] | They get something useful without committing to anything
 Pass it on | [~ 1 minute] | They have to think of a name and share it
 Look at something | [~ 5 minutes] | They may save it for later and forget
 A meeting | [- 30 minutes] | They also have to check a calendar and prepare for the call
@@ -139,7 +139,7 @@ Then check your line against these points:
 
 - **It asks one question.** With two, readers may answer only the easier one, or put both off.
 - **It has its own line at the end.** People often scan an email, and this makes the request easy to find.
-- **It doesn't apologize.** A long opening such as "I know you're incredibly busy, but if you might have a moment" makes a small request feel bigger than it is.
+- **It doesn't apologize.** A long opening such as "You must be incredibly busy, but if you might have a moment" makes a small request feel bigger than it is.
 - **It doesn't push for a yes.** "Does it make sense to save money?" has only one possible answer, and most people notice that.
 - **It can be answered with an honest no.** That makes people more comfortable replying, and it saves you time on buyers who don't have the need.
 

@@ -122,7 +122,7 @@ Clarify is a great choice for a lemlist team that wants a quick setup. A team of
 
 [Omniscient](/) is an agentic CRM that sends outreach itself, so it's an alternative to lemlist or Smartlead more than a companion. You describe who you want to reach, such as "dental clinics in the north of England with two or more dentists", and it builds a list with verified work emails. Its AI agent, Otto, writes the first email and the follow-ups.
 
-They go out from your own mailboxes, each with a safe daily limit. When someone replies, their follow-ups stop, and the reply is sorted as interested, not interested or out of office. The conversation is already on the right record, so there's nothing to sync.
+They go out from your own mailboxes, each with its own daily limit. When someone replies, their follow-ups stop, and the reply is sorted as interested, not interested or out of office. The conversation is already on the right record, so there's nothing to sync.
 
 On Pro, Otto can also draft a follow-up after a call:
 
@@ -245,7 +245,7 @@ Pipedrive is a strong choice if you like to manage deals on a board and want it 
 
 Capsule is a straightforward CRM for small businesses. Its native lemlist integration saves outreach activity on the record, and it's available on every plan, including the free one.
 
-It can also create contacts and opportunities when a trigger you've chosen happens. An opportunity is Capsule's word for a deal. If you set a reply as the trigger, the clinic that wrote back is added to your CRM, and the 80 that didn't stay in lemlist.
+It can also create contacts and opportunities when a trigger you've chosen happens. An opportunity is Capsule's word for a deal. If you set a reply as the trigger, the clinic that wrote back is added to your CRM, and everyone else stays in lemlist.
 
 That setting is important on the free plan, which holds 250 contacts. A full import would use them up almost immediately.
 
@@ -370,7 +370,7 @@ Zoho CRM gives you a lot for the price, particularly with Smartlead. Three peopl
 
 lemlist's Email plan starts at $55 a month billed yearly, with unlimited users. Smartlead starts at $39 a month. The CRM comes on top of that.
 
-Here's what three people would pay for each CRM, with yearly billing where there's a choice:
+Here's what three people would pay, with yearly billing where there's a choice. Pipedrive isn't included, because its prices vary by plan and region:
 
 | CRM | Three people, per month | Plan |
 |---|---|---|
@@ -438,7 +438,7 @@ It answers the question, gives her a small next step, and lets her reply in one 
 
 If you're keeping lemlist, start with Attio. Clarify is a good alternative if you'd like to manage campaigns by asking for what you need. For Smartlead, Attio, HubSpot and Pipedrive are all on its integrations list, so choose the one that best matches how your team works.
 
-If you're a small team that would like fewer tools to keep in sync, give [Omniscient](/) a try. The emails and the deals are in the same system, so a new customer isn't left in a cold campaign by accident.
+If you're a small team that would like fewer tools to keep in sync, give [Omniscient](/) a try. The emails and the deals are in the same system, so you don't have a sync to maintain between them.
 
 Whichever you choose, connect it with one small campaign first and run the stop test above. Once that works, you can add the rest with confidence, and your new customers will only get the emails meant for them.
 

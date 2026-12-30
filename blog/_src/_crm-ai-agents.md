@@ -5,54 +5,52 @@ target_keyword: "crm ai agents"
 meta_description: "What CRM AI agents are, the five jobs they do well, how to write one a job description, what they cost per action, and six CRMs with agents worth a look."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "CRM AI agents explained as if you were hiring one: the five jobs, a job description to copy, the real cost, and six tools compared."
+updated: 2026-12-30
+summary: "What CRM AI agents do, five jobs to give them, a job description to copy, how pricing works, and six CRMs with agents compared."
 ---
 
 # CRM AI Agents: Definition and Best Tools (2027)
 
-Imagine a new colleague. She works nights, reads every email the company has ever received, and never sighs when you ask for the same report twice. She also takes everything literally, has no feeling for when a customer is annoyed, and once wrote "Hi {first_name}" to a hospital.
+An AI agent can take a whole job off your sales team, such as researching new leads or finding the deals that have gone quiet. How well it works depends on two choices: which job you give it, and how clearly you describe that job.
 
-That's an AI agent in a CRM. A very good junior.
+This guide covers both. You'll learn what a CRM AI agent is, which jobs suit one, how to write its instructions and how to estimate the cost. Then you'll find six CRMs with agents, with the features, prices, pros and cons of each.
 
-I find it helps to think about them that way, because most of the disappointment comes from hiring one without a job. You wouldn't say to a new person "just help with sales" and leave the room. People say exactly that to agents.
+**A CRM AI agent is software inside your CRM that does a whole job by itself, such as finding leads, updating deals or preparing meetings. You give it a goal and rules, it reads your customer data, takes several steps, and brings back a result or asks for approval.**
 
-So this guide treats it like hiring: which jobs to give them, how to write the job description, what they cost, and where to find one.
+## AI agent, automation or chatbot?
 
-**A CRM AI agent is software inside your CRM that does a whole job by itself, such as finding leads, updating deals or preparing meetings. You give it a goal and rules, it reads your customer data, takes several steps, and brings back a result or asks for approval. A chatbot answers when you ask. An automation repeats fixed steps. An agent decides which steps the job needs.**
+Vendors use the word "agent" for all three, so it helps to know the difference before you pay for one.
 
-## Agent, Automation or Chatbot?
-
-You need all three, and vendors call all of them agents. Here's one situation, three ways. A landscaping company looks after office parks and hospitals. An email comes in: "We're adding a second building in May, same service please."
+Say you run a landscaping company that looks after office parks and hospitals. A customer emails: "We're adding a second building in May, same service please." Here's what each kind of tool would do with it:
 
 ```graphic
 kind: table
 # One email, three kinds of help
 What | What it does | Good at
-Automation | Sees the word "building", alerts the owner | [+ Same thing every time]
-Chatbot | Tells you about the email if you ask | [~ Questions]
-Agent | Finds the account, drafts a reply, suggests a new deal for May | [+ Jobs with judgment]
+Automation | Sees the word "building" and alerts the account owner | [+ Steps that never change]
+Chatbot | Tells you about the email when you ask | [~ Answering questions]
+Agent | Finds the account, drafts a reply and suggests a new deal for May | [+ Jobs that need judgment]
 ```
 
-If the steps are always the same, use an automation. It's cheaper and it never has ideas. If you want an answer, ask. The agent earns its keep when each case is a little different.
+If the steps are always the same, choose an automation, because it's cheaper and more predictable. If you only need information, a chatbot is enough. An agent is worth paying for when each case is a little different and someone has to decide what to do next.
 
-## Five Jobs They Do Well
+## Five jobs CRM AI agents do well
 
-**1. The researcher.** Reads up on a company before you call. Website, news, everything you've ever written to each other. It comes back with half a page. This is the safest first job there is, because nothing it writes leaves the building.
+**1. Research.** The agent reads a company's website, recent news and your past emails, then gives you a short summary before a call. This is a good first job, because the result only goes to your own team and a mistake is easy to correct.
 
-**2. The scribe.** Reads your calls and emails and keeps the CRM up to date: notes, next steps, amounts, dates. Nobody has ever fought to keep this job.
+**2. Record keeping.** It reads your calls and emails and picks out notes, next steps, amounts and dates. Reps get time back, and the forecast rests on more recent information.
 
-**3. The scout.** Looks for new customers who resemble your good ones. For the landscapers: property managers with three or more sites within an hour's drive. It runs every day and brings a short list.
+**3. Prospecting.** It looks for new companies that resemble your best customers. The landscaping company might ask for property managers with three or more sites within an hour's drive, and get a short list every day.
 
-**4. The watcher.** Goes through all open deals each morning and points at the ones that went quiet. People could do this. They don't, because it's dull and slightly embarrassing.
+**4. Deal checks.** It goes through every open deal each morning and points out the ones nobody has touched. This is easy to skip by hand when the week gets busy.
 
-**5. The writer.** Drafts follow-ups based on what was said. Drafts. More on that word below.
+**5. Drafting.** It writes follow-up emails based on what was said on the call. A rep then edits and sends them, which is quicker than starting from a blank page.
 
-And three I'd keep for people: agreeing on a price, handling an angry customer, and deciding to give up on a deal.
+Some work is still better done by a person: agreeing on a price, helping an upset customer, and deciding when to give up on a deal. These depend on context that often isn't written down anywhere.
 
-## Write the Job Description
+## How to write a job description for an AI agent
 
-Most agents take some kind of written instruction, and the more you can write, the better. Here's one you can adapt:
+Most agents take written instructions, and clear ones make a big difference. You can adapt this example:
 
 ```
 Job title: Quiet deal watcher
@@ -78,59 +76,64 @@ What you never do: write to a customer.
 If nothing needs attention, say "Nothing today".
 ```
 
-Look at the last four lines. "May do alone", "needs approval", "never". If you write nothing else, write those. And "Nothing today" is there because without it an agent will find something. It wants to be helpful, bless it.
+Three parts of this do most of the work:
 
-"At most 3" matters too. Ten warnings a morning is a mailing list.
+- **The permissions:** "May do alone", "needs approval" and "never do" set the limits. If you're short on time, write these first.
+- **The cap:** With at most 3 deals per rep, people will read the list. A list of ten is easy to ignore.
+- **The empty answer:** "Nothing today" tells the agent that no result is fine. Without it, an agent may point out deals that don't need any help.
 
-## How Much Freedom?
+## How much should an AI agent do alone?
 
-Give it the way you'd give it to a junior, in steps:
+Start small and add freedom as the results earn it. These three stages work well:
 
-![Three stages of trust for an AI agent: week one it only reads and reports, month one it suggests and you approve, later it acts alone on small reversible things](trust.svg)
+![Three stages of trust for an AI agent: week one it only reads and reports, month one it suggests and you approve, later it acts alone on small reversible things](trust.svg "Move to the next stage once the results are reliable")
 
-Most teams should stay on the second step for customer data, and forever on the second step for anything a customer will read. The reason is simple arithmetic. If an agent writes 200 emails a month and gets 2% wrong, that's four customers with a strange message from you. If it drafts 200 and you read them, it's zero, and you've still saved most of the typing.
+For messages that customers will read, staying at the second stage is usually worth the time. Say an agent writes 200 emails a month and gets 2% of them wrong. That's four customers who receive a mistake from you. If a rep reads the drafts first, most of those can be caught, and you've still saved much of the typing.
 
-The third step is fine for things you can undo. Filling in an industry. Adding a tag. Sending you a list.
+The third stage suits work that's easy to undo, such as filling in an industry, adding a tag or sending you a list.
 
-## What Do They Cost?
+## How much do CRM AI agents cost?
 
-This is where it gets muddy, because there are three ways to charge.
+Vendors charge in three main ways:
 
-- **Included in the seat.** You pay per person and the agent comes along.
-- **Credits.** Each thing the agent does uses some. It's cheap until somebody lets it loose on 40,000 contacts.
-- **Per agent.** You pay for each one like a tiny salary.
+- **Included in the seat:** You pay per person, and the agent comes with the plan. This is the easiest to budget.
+- **Credits:** Each action uses some. It's cheap for small jobs, but the cost climbs if you run an agent on 40,000 contacts.
+- **Per agent:** You pay a flat monthly price for each one, however much it does.
 
-An example with a public price. Salesforce sells what it calls Flex Credits at $500 for 100,000, and an action uses 20. So one action costs 10 cents. Researching a company might take five actions, which makes 50 cents, and doing that for 300 companies a month comes to $150. Perfectly reasonable, as long as somebody did the sum first.
+Salesforce publishes enough detail for a worked example. Its Flex Credits cost [$500 for 100,000](https://www.salesforce.com/agentforce/pricing/), and a standard action uses 20, so one action costs 10 cents. If researching a company takes five actions, that's 50 cents. For 300 companies a month, you'd pay $150.
 
-So ask every vendor two questions. What does one run of this job cost? And what happens when the credits run out: does it stop, or does it bill me?
+Before you buy, ask each vendor two questions: what does one run of this job cost, and what happens when the credits run out? Some tools pause, and others keep going and add it to your bill.
 
-## Six CRMs With AI Agents
+## Six CRMs with AI agents
 
-I've sorted these by the kind of team they suit. Prices are from each vendor's site in December 2026.
+Here are six CRMs with agents, and the kind of team each one suits. Prices are from each vendor's site in December 2026.
 
 ```tools
 Tool | Domain | What it is | Price | Best for
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
-HubSpot | hubspot.com | A CRM and marketing platform with agents for prospecting, data and customer questions | [See pricing](https://www.hubspot.com/pricing/sales) | Teams already running marketing on HubSpot
+HubSpot | hubspot.com | A CRM and marketing platform with agents for prospecting, data and customer questions | [from $20 per seat a month](https://www.hubspot.com/pricing/sales) | Teams already running marketing on HubSpot
 Attio | attio.com | A flexible CRM where you build custom agents in plain words | [from $40 a month with one seat, billed yearly](https://attio.com/pricing) | Teams that like designing their own
-Day AI | day.ai | A CRM sold by the agent instead of by the seat | [from $60 a month for the first agent, billed yearly](https://day.ai/pricing) | Few jobs, many people looking on
+Day AI | day.ai | A CRM sold by the agent instead of by the seat | [from $60 a month for the first agent, billed yearly](https://day.ai/pricing) | A few clear jobs and many people who need the results
 Close | close.com | A calling CRM with agents that phone, qualify and follow up | [from $9 a month for one user, billed yearly](https://www.close.com/pricing) | Teams that sell by phone
 Salesforce | salesforce.com | A large CRM with Agentforce agents for every department | [from $25 per user a month, agents extra](https://www.salesforce.com/sales/pricing/) | Big companies with an admin
 ```
 
 ### 1. Omniscient
 
-Omniscient is our CRM, so read this one with that in mind. The agent is called Otto, and instead of buying several agents you give one agent several skills. Type a slash and pick a job: find leads, research an account, prep a meeting, wrap up a call, review the pipeline. You can also [write your own skill](/product/skills/) in plain words, like the job description above, and share it with the team.
+- **Best for:** B2B teams that want one agent to help at every step of the sale
+- **Pricing:** Per seat a month, billed yearly, Email is [$39](/pricing/), Multichannel is $79 and Pro is $139. Enterprise has a custom price
+
+[Omniscient](/) is an agentic CRM with one built-in agent, Otto. Instead of buying a separate agent for each job, you choose a skill: find leads, research an account, prep a meeting, wrap up a call or review the pipeline.
+
+You can also [write your own skill](/product/skills/) in plain words, much like the job description above, and share it with your team. That keeps a job consistent whoever runs it.
 
 ![The skills library in Omniscient, with cards for finding leads, researching an account and drafting an email](/assets/blog/product/skills.webp "Each skill is one job with fixed steps")
 
-There's also a prospecting agent that keeps looking for new leads for you, one for each seat, or two on Pro. When Otto suggests a change to a record, it shows the sentence in the email or call behind it. And a workflow can send your emails and follow-ups on its own.
+Prospecting agents work separately, looking for new leads that match your description. You get one per seat, or two on Pro. Workflows can then send emails and follow-ups on their own.
 
-It won't phone anybody, and it doesn't answer support questions on your website. For calls look at Close, for website chat look at HubSpot.
+On Pro, Otto also reads your calls and emails and suggests changes to a deal. Each suggestion shows the sentence it came from, so a rep can check it quickly.
 
-Pricing: Email is $39 a seat a month, billed yearly, Multichannel $79 and Pro $139. Enterprise has a custom price. Each seat includes verified contacts every month, from 750 on Email to 1,500 on Pro. Skills, asking Otto about a customer and the work after a call (notes, deal updates) start on Pro.
-
-You can send Otto new people from LinkedIn, too. The Chrome extension saves someone, looks up their work email, and adds them to a workflow.
+You can add people from LinkedIn as well. The Chrome extension saves someone, looks up their work email and adds them to a workflow:
 
 ![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "Add someone to a workflow from their profile")
 
@@ -154,69 +157,223 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+**Pros**
+
+- **One agent for many jobs:** Skills, answers and deal updates all come from Otto, so there's one place to set the rules.
+- **Suggestions show their source:** You see the quote behind a new amount or date, which makes a wrong one easy to spot.
+- **Prospecting on every plan:** Lead lists and an agent that keeps looking for new people start at $39 a seat.
+- **Your own skills:** You can write down how your best rep does a job, and the whole team can use it.
+
+**Cons**
+
+- **The deal and call agents are on Pro:** Skills, asking Otto and deal updates start at $139 a seat, $100 more than Email.
+- **No phone calls:** It doesn't dial or answer, so phone teams will want Close.
+- **No website support agent:** For chat with visitors and support questions, HubSpot is the better choice.
+- **Shorter track record:** It's newer than HubSpot and Salesforce, so use the 14-day trial on real deals.
+
+Choose Omniscient if you sell to other businesses by email and meetings, and you want agents for both prospecting and deals. Five people pay $195 a month on Email, or $695 on Pro.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-ai-agents&start=crm
 ```
 
 ### 2. HubSpot
 
-HubSpot has several agents, each with its own job. The [prospecting agent](https://knowledge.hubspot.com/prospecting/configure-prospecting-agent) watches for signals, such as a company getting funding, finds contacts there and writes the outreach. You guide it with "plays", which are job descriptions by another name, down to a section called guardrails. The [data agent](https://knowledge.hubspot.com/data-management/use-data-agent) answers questions about your records and fills in properties. There's a customer agent for support questions, too.
+- **Best for:** Teams that already run marketing and sales on HubSpot
+- **Pricing:** Sales Hub Starter is [from $20 a seat a month](https://www.hubspot.com/pricing/sales), and Professional is $90 to $100 plus $1,500 for onboarding. Agents run on HubSpot Credits
 
-They're available from the Starter plans up and run on HubSpot Credits. The data agent, for instance, uses 10 credits for one answer on one record. Credits you don't use [expire each month](https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing), and by default things pause when the included ones are gone, which is the kinder of the two options.
+HubSpot has several agents, each with a set job. The [prospecting agent](https://knowledge.hubspot.com/prospecting/configure-prospecting-agent) watches companies for signals, such as new funding, finds contacts there and writes personalized emails. You guide it with "plays", where you set the audience, the message and the limits.
 
-It makes most sense if your forms, newsletter and contacts are in HubSpot already, because then the agents have something to read.
+You decide whether a rep reviews each email or the agent sends without review. You can also cap how many emails it sends and how many days it waits between them.
+
+The [data agent](https://knowledge.hubspot.com/data-management/use-data-agent) answers questions about your records and saves the answers as properties, using the web, the company's site, call transcripts or your own data. A customer agent handles support questions.
+
+Here are HubSpot's main features for AI agents:
+
+- **Prospecting agent:** finds contacts from buying signals and writes to them, from Starter
+- **Plays:** set the audience, sender, timing and guardrails for each campaign
+- **Review or automatic sending:** choose how much the agent does alone
+- **Data agent:** fills in properties and researches records, from Starter
+- **Customer agent:** answers customer questions
+- **Agent steps in workflows:** add research to your existing automations
+- **HubSpot Credits:** 500 a month on Starter, 3,000 on Professional and 5,000 on Enterprise
+
+**Pros**
+
+- **Works from data you already have:** Form fills, page views, calls and email opens all help the agent write a relevant message.
+- **Agents from Starter:** You can try them before paying for Professional.
+- **Spending is limited by default:** Agents pause when the included credits are used up, so there's no surprise bill.
+
+**Cons**
+
+- **Credits go quickly:** The data agent uses 10 for one answer on one record, so Starter's 500 cover about 50 answers.
+- **No rollover:** Credits you don't use [expire each month](https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing).
+- **Several agents to set up:** Each one has its own settings and permissions, which takes an admin some time.
+
+Choose HubSpot if your forms, emails and contacts are already there, because the agents will have plenty to read. If you're starting with an empty CRM, you'll see less benefit at first. Five people pay from $100 a month on Starter, with extra credits on top if you need them.
 
 ### 3. Attio
 
-In Attio you build the agent yourself. You [describe the job in plain language](https://attio.com/platform/custom-agents), choose between models from Claude, GPT and Gemini, and it runs on every record you point it at. Attio's examples include scoring leads, preparing meetings and spotting deals at risk. Each agent runs with the permissions of a person you name, and a log shows what it did and what that cost.
+- **Best for:** Teams that want to design their own agents
+- **Pricing:** The workspace with one seat is [$40 a month](https://attio.com/pricing) on Plus and $100 on Pro, billed yearly. More seats are $35 and $79
 
-That log is a very good idea. Read it often in the first month.
+Attio is a flexible CRM where you [describe an agent's job in plain language](https://attio.com/platform/custom-agents), choose a model from Claude, GPT or Gemini, and run it on every record you select. Its examples include scoring leads, preparing meetings, spotting deals at risk and grading calls.
 
-The other side of the coin is that you have to design things. If someone on your team enjoys that, wonderful. If you're hoping to switch something on and go to lunch, look elsewhere. Agents use workspace credits: 1,500 a month on Plus and 10,000 on Pro, where the workspace costs $100 a month with one seat and $79 for each further one, billed yearly.
+The agent returns structured fields, so the next step in a workflow can use them. A lead scorer might fill in a score, and a second step then sends the best leads to a rep.
+
+It's also open about what happened. Each agent has the permissions of a person you name, and a log shows what it considered, which tools it used and what it cost.
+
+Here are Attio's main features for AI agents:
+
+- **Custom agents:** written in plain language, with a choice of model
+- **Ready examples:** lead scoring, meeting prep, competitor changes, win and loss notes
+- **Structured results:** fields you can use to score, route or draft
+- **Agent log:** shows each step and its cost
+- **Pause and replay:** stop an agent, or run it again after a change
+- **Named permissions:** the agent can only see what that person can see
+- **Workspace credits:** 1,500 a month on Plus and 10,000 on Pro
+
+**Pros**
+
+- **You can build for your own process:** The job, the rules and the fields are all yours to set.
+- **A clear record:** The log makes it easier to improve instructions and find expensive jobs.
+- **Sensible access:** An agent never sees more than the person it runs as.
+
+**Cons**
+
+- **You do the design work:** Someone has to write, test and adjust each agent.
+- **The credit cost varies:** You'll need a few test runs before you can estimate a month.
+- **Call recording needs Pro:** On Plus, agents have less conversation data to work with.
+
+Choose Attio if someone on your team enjoys building processes. If you'd like agents that are ready on day one, HubSpot or Omniscient will need less setup. Five people pay $180 a month on Plus or $416 on Pro, billed yearly.
 
 ### 4. Day AI
 
-Day AI takes the hiring idea literally. You pay per agent, and each has its own job description, skills and price. A Professional agent runs your pipeline, writes reports and works on a schedule for $60 a month, billed yearly. Finding brand new companies is the job of a Super agent, at $800 a month on a yearly plan.
+- **Best for:** Small teams with one or two clear jobs and several people who need the results
+- **Pricing:** Per agent, billed yearly: Professional is [$60 a month](https://day.ai/pricing), Executive is $200 and Super is $800
 
-Colleagues who only want to look things up are free once you have one Professional agent. There are no usage fees, so you always know the bill. For a small team with one or two clear jobs, that's refreshing. For prospecting, the jump from $60 to $800 is a cliff.
+Day AI prices by the agent instead of by the person. Each agent has its own job description and skills, and works on a schedule you set. Teammates can join for free once the workspace has a Professional agent, and their meetings and emails are still captured.
+
+A Professional agent looks after your pipeline, writes reports and drafts and sends campaign emails. Finding brand new companies is a separate level: that's the job of a Super agent.
+
+Here are Day AI's main features:
+
+- **Meeting recording and notes:** on every plan, including Free
+- **Shared customer memory:** search what's been said across your team
+- **Pipeline management and reports:** from Professional
+- **Campaign emails:** drafted and sent, from Professional
+- **Scheduled skills:** 2 on Turbo, 5 on Professional and 10 on Executive and Super
+- **Contact identification:** finds people at your target accounts, from Executive
+- **Prospecting:** finds new and lookalike companies, on Super
+
+**Pros**
+
+- **Predictable cost:** There are no seat fees or usage fees, so the bill stays the same in a busy month.
+- **Free teammates:** People who only need to look things up don't add to the price.
+- **Easy to change:** You can move an agent up or down a tier at any time.
+
+**Cons**
+
+- **Prospecting is expensive:** The step from $60 to $800 a month is large, and Super is only sold by the year.
+- **Limited skill slots:** Five scheduled jobs on Professional can fill up quickly.
+- **Paid upfront:** The listed prices are for a year in advance, so one Professional agent is $720.
+
+Choose Day AI if you want an agent to run the pipeline and share results with the whole company. If finding new customers is the main goal, other tools cost less. A team of any size can start with one agent at $60 a month.
 
 ### 5. Close
 
-Close is the one whose agents pick up the phone. Its [AI agents](https://www.close.com/chloe) can call a new lead in the evening, ask your qualifying questions and book a meeting. They can also go back to deals you lost on timing. Close says they're in beta right now, so start with something small. Chloe, its assistant, is the one you talk to yourself.
+- **Best for:** Sales teams that work mostly by phone
+- **Pricing:** Solo is [$9 a month](https://www.close.com/pricing) for one user, and Essentials is $35 per user, both billed yearly. Calls and texts are extra
 
-Agents are on every plan and run on AI credits, with 500 a month on Solo and 1,000 for each user on Essentials, which is $35 a user a month billed yearly. Calls cost extra.
+Close is a CRM with calling built in, and its [AI agents](https://www.close.com/chloe) can use the phone too. One of its examples calls new leads between 6 p.m. and 8 a.m., asks your qualifying questions, books a demo and leaves the notes for a rep.
 
-Before you let software phone people, check the rules on automated and AI-voice calls where they live. And listen to the first twenty calls. All of them.
+Another goes back to deals you lost over budget or timing and drafts a check-in. Chloe is the assistant you talk to directly. She answers questions about your pipeline, builds reports and can create an agent from your request.
+
+Here are Close's main features for AI agents:
+
+- **Lead qualifying by phone:** calls new leads after hours and books meetings
+- **Lost deal follow-up:** drafts a check-in or sets a reminder
+- **Chloe:** answers questions, builds reports and updates workflows, on every plan
+- **Action log:** shows what each agent did
+- **Handoff rules:** decide when a person takes over
+- **AI credits:** 500 a month on Solo, and 1,000 for each user on Essentials
+
+**Pros**
+
+- **Agents that can call:** This is useful if leads arrive in the evening and nobody is there to answer.
+- **Available on every plan:** You don't need a higher tier to try an agent.
+- **Calling is already there:** Reps and agents work from the same lead history.
+
+**Cons**
+
+- **Agents are in beta:** Close says so on its site, so begin with a small, low-risk job.
+- **Several charges on top:** Calls, texts and extra AI credits are billed separately.
+- **Automated workflows start at $99:** They're on Growth, which costs $64 more per user than Essentials.
+
+Choose Close if your team sells by phone and wants help outside office hours. Before you start, check the rules for automated and AI-voice calls where your leads live, and listen to the first twenty calls yourself. Five people pay $175 a month on Essentials, plus calls.
 
 ### 6. Salesforce
 
-Salesforce calls its agents Agentforce. The [sales ones](https://www.salesforce.com/sales/ai-sales-agent/) rank prospects, write outreach and talk to visitors on your website, and there's a builder for making your own. It has the most options of anything here, and the most ways to pay: by credit, by conversation, or as a flat add-on, which its price list shows at $150 a user a month.
+- **Best for:** Large companies with an admin and established processes
+- **Pricing:** Starter Suite is [$25 per user a month](https://www.salesforce.com/sales/pricing/). Agentforce is charged by credits, by conversation at $2 each, or as an add-on from $150 per user a month
 
-If you have an admin, clean data and a few hundred users, it's the serious choice. If you're six people who mow lawns, it's a combine harvester.
+Salesforce calls its agents Agentforce. The [sales agents](https://www.salesforce.com/sales/ai-sales-agent/) rank prospects by intent, write outreach, talk to visitors on your website and book meetings. Others update deals, prepare quotes and run practice calls for reps.
 
-## Hire One, Not Five
+You can choose whether deal updates wait for approval or happen automatically, and each one shows where the information came from. A builder lets your admin create agents for other jobs.
 
-Here's how I'd start. Pick the job your team skips most. For the landscapers, that's the quiet deals. Write the description. Let it run for two weeks, only reading and reporting.
+Here are Salesforce's main features for AI agents:
 
-Then have its first performance review. How often was it right? Did anyone act on it? Did it say "Nothing today" when there was nothing? If two out of three suggestions led to someone doing something, keep it and hire the next one. If not, rewrite the description before you blame the agent. It's usually the description.
+- **Prospect ranking and research:** a daily list based on buying signals
+- **Website agent:** answers questions, creates leads and books meetings
+- **Deal updates:** from calls, emails and notes, with or without approval
+- **Quotes:** created and changed from a plain request
+- **Coaching:** role-plays and feedback for reps
+- **Agentforce Builder:** create your own agents
+- **Slack:** lists, briefs and alerts where your team works
 
-And tell the team what it does and what it doesn't. New colleagues who appear without an introduction make everyone nervous, even the ones without a chair.
+**Pros**
 
-For more on how these CRMs work underneath, read our guide to the [agentic CRM](/blog/agentic-crm/).
+- **The widest range of jobs:** It covers prospecting, deals, quotes, coaching and service.
+- **Free way to start:** Salesforce Foundations includes the builder at $0, so an admin can try it first.
+- **Suits complex companies:** Agents work with the permissions and products you've already set up.
+
+**Cons**
+
+- **Pricing takes work:** With credits, conversations and add-ons, you'll need to model your own use.
+- **The sales add-on is costly:** It's sold for the Core and Advanced plans, so Core with the add-on is $345 per user a month.
+- **Needs an admin:** Results depend on clean data and careful setup.
+
+Choose Salesforce if you have hundreds of users and someone to manage the system. A small team will get started faster with any of the others here. Five people on Core with the sales add-on would pay $1,725 a month.
+
+## How to start with your first AI agent
+
+Begin with one agent and one job, so you can see clearly what it changes.
+
+```steps
+1. Pick the job your team skips most: For many teams that's checking quiet deals, and even a simple agent helps there.
+2. Write the job description: Use the example above, and spend the most time on what it may never do.
+3. Let it read and report for two weeks: Nothing changes in your CRM, so you can judge the quality safely.
+4. Review the results: Check how often it was right, and whether anyone acted on what it found.
+5. Decide what's next: If two out of three suggestions led to action, keep it and add a second job. If not, make the instructions clearer and try again.
+```
+
+It also helps to tell your team what the agent does and where its limits are. People are more willing to use its work when they know how it got there.
+
+For more on how these CRMs work, read our guide to the [agentic CRM](/blog/agentic-crm/). We hope your first agent gives your team a few good hours back each week.
 
 ```faq
 Q: What is an AI agent in a CRM?
-A: Software in your CRM that handles a complete job, like researching an account or keeping deals up to date. It reads your data, works through several steps and gives you a result or a suggestion to approve.
+A: It's software in your CRM that handles a complete job, like researching an account or keeping deals up to date. It reads your data, works through several steps and gives you a result or a suggestion to approve.
 Q: What's the difference between an AI agent and an automation?
 A: An automation follows the same fixed steps each time. An agent decides what to do based on what it reads, so it can handle cases that differ from each other.
 Q: Will AI agents replace salespeople?
-A: They replace some of the typing, searching and remembering. Negotiating, building trust and reading a room still need a person, and customers notice the difference.
+A: They take over some of the typing, searching and reminders. Negotiating, building trust and handling a difficult conversation still need a person.
 Q: How much do CRM AI agents cost?
 A: Some are included in the seat price, some use credits and some are sold one by one. Work out the cost of a single run first, then multiply it by how often the job will run in a month.
 Q: Are AI agents safe to use with customer data?
-A: They can be, with limits. Give an agent access only to what its job needs, keep approval on for changes and messages, and choose a tool that shows a log of what was done.
+A: They can be, with limits. Give an agent access only to what its job needs, ask for approval on messages and important changes, and choose a tool that shows a log of what was done.
 ```
 
 ```cta
-Give Otto one job this week and see what comes back. Try Omniscient free.
+Find leads, prepare meetings and keep deals up to date with one agent. Try Omniscient free for 14 days.
 ```

@@ -416,7 +416,7 @@ Here are Twenty's main features:
 
 **Cons**
 
-- **Few credits on Pro:** You get 1 credit per user a month, and extra packs start at $20.
+- **AI runs on shared credits:** Hosted Pro includes 1 credit per user a month, which Twenty says covers about 10,000 workflow steps. Extra packs start at $20 if your agents need more.
 - **Recording and permissions cost more:** Free recording hours and record-level access start on Organization, at $19 a user.
 - **Self-hosting takes work:** Updates, backups and outages become your team's job.
 

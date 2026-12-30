@@ -369,7 +369,7 @@ Here are Nutshell's main features:
 **Pros**
 
 - **Connection handled for you:** If the Zapier link breaks, their team fixes it.
-- **Low starting price:** At $13 a user, it has the cheapest paid seat on this list.
+- **Low starting price:** At $13 a user, it has the lowest per-user price in the table above.
 - **Free onboarding and support:** You also get help moving your existing data.
 
 **Cons**

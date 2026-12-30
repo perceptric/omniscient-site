@@ -3,47 +3,13 @@
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
-    {
-      "id": "c1",
-      "claim": "Workwear company with two people, $1,800 average order, $9,000 a month goal; 72 contacts, 18 conversations, 9 quotes, 4 orders; Green Thumb $2,100, Mar 3 and Mar 19, number 555 0142; 7 of 14 referral quotes, 1 of 12 trade fair quotes; 200 contacts; 11 late steps; update at 4:45; about 40 open rows; 30 seconds and 15 minutes",
-      "status": "example",
-      "evidence": "Sample situation and advice"
-    },
-    {
-      "id": "c2",
-      "claim": "4 x $1,800 = $7,200; $9,000 / $1,800 = 5; 5 / (4/9) = 11.25, so 12 quotes; 12 x 2 = 24; 24 x 4 = 96; 96 / 21 = 4.6, about five a day",
-      "status": "math",
-      "evidence": "sums"
-    },
-    {
-      "id": "c3",
-      "claim": "5 + 5 + 3 + 2 = 15 minutes",
-      "status": "math",
-      "evidence": "sum"
-    },
-    {
-      "id": "c4",
-      "claim": "Import from a CSV file",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/product/agentic-crm/"
-    },
-    {
-      "id": "omniscient-timeline",
-      "claim": "Emails, meetings, calls and WhatsApp chats land on the account's timeline",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/product/calls-email-intelligence/"
-    },
-    {
-      "id": "omniscient-suggest",
-      "claim": "Omniscient suggests stage, amount and next step changes after a call or email with the buyer's words beside each one, and you accept or skip",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/product/meetings/"
-    },
-    {
-      "id": "omniscient-ask",
-      "claim": "You can ask Omniscient about any deal or account in plain words, get a list of deals, and see the quote and date behind an answer",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/product/ask-ai/"
-    }
+    {"id": "c1", "claim": "Workwear company with two people, $1,800 average order, $9,000 a month goal; 72 contacts, 18 conversations, 9 quotes, 4 orders; Green Thumb $2,100, Mar 3 and Mar 19, number 555 0142; 7 of 14 referral quotes, 1 of 12 trade fair quotes; 200 contacts; 11 late steps; update at 4:45; about 40 open rows; 30 seconds and 15 minutes", "status": "example", "evidence": "Sample situation and advice"},
+    {"id": "c2", "claim": "4 x $1,800 = $7,200; $9,000 / $1,800 = 5; 5 / (4/9) = 11.25, so 12 quotes; 12 x 2 = 24; 24 x 4 = 96; 96 / 21 = 4.6, about five a day", "status": "math", "evidence": "sums"},
+    {"id": "c3", "claim": "5 + 5 + 3 + 2 = 15 minutes", "status": "math", "evidence": "sum"},
+    {"id": "c4", "claim": "Import from a CSV file", "status": "supported", "evidence": "https://tryomniscient.com/product/agentic-crm/"},
+    {"id": "omniscient-timeline", "claim": "Emails, meetings, calls and WhatsApp chats land on the account's timeline", "status": "supported", "evidence": "https://tryomniscient.com/product/calls-email-intelligence/"},
+    {"id": "omniscient-suggest", "claim": "Omniscient suggests stage, amount and next step changes after a call or email with the buyer's words beside each one, and you accept or skip", "status": "supported", "evidence": "https://tryomniscient.com/product/meetings/"},
+    {"id": "omniscient-ask", "claim": "You can ask Omniscient about any deal or account in plain words, get a list of deals, and see the quote and date behind an answer", "status": "supported", "evidence": "https://tryomniscient.com/product/ask-ai/"},
+    {"id": "omniscient-price", "claim": "Plans start at $39 a seat a month billed yearly and include email and calendar sync and CSV import; Pro is $139, with deal updates and asking Otto", "status": "supported", "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md"}
   ]
 }

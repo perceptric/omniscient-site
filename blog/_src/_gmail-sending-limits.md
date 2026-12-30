@@ -105,7 +105,7 @@ The daily cap only tells you when Google will stop you. Gmail also decides wheth
 
 Google asks senders to increase volume slowly and to avoid bursts. An account that has sent 10 emails a day for a year and then sends 1,900 in one day stands out. For people who don't know you yet, a good rule is to stay at a few dozen a day from one mailbox.
 
-If your sending grows, there's one more number to know: **5,000 a day to personal Gmail addresses.** From about that level, Google treats you as a bulk sender permanently, with stricter rules about authentication and one-click unsubscribe. A single Gmail mailbox can't reach it, so this only applies once you use a separate sending service. Our guide on how to [avoid the spam folder](/blog/avoid-spam-folder/) explains those rules.
+If your sending grows, there's one more number to know: **5,000 a day to personal Gmail addresses.** From about that level, Google treats you as a bulk sender permanently, with stricter rules about authentication and one-click unsubscribe. A single Gmail mailbox can't reach it, so this only applies once you use a separate sending service.
 
 ## Sending from a CRM
 
@@ -120,15 +120,15 @@ You can send to 500 recipients a day on free Gmail and 2,000 on paid Workspace, 
 If you're over the limit now, check who already received your email and plan the rest over the next few days. Leave some room each day for replies, so you can answer the people who write back. We hope your next mailing goes out without interruption.
 
 ```faq
-Q: How many emails can I send per day with Gmail?
+Q: How many emails can you send per day with Gmail?
 A: You can send to 500 recipients on a free account and 2,000 on a paid Google Workspace account. During a Workspace trial, the limit is 500.
 Q: When does the Gmail sending limit reset?
 A: There's no fixed reset time. Google counts the last 24 hours, so your allowance comes back bit by bit, 24 hours after each email. If you've hit the limit, you can send again within 1 to 24 hours.
 Q: Do Cc and Bcc count toward the Gmail limit?
 A: Yes. Every recipient counts, so one email to 50 people in Bcc uses 50 of your daily number.
-Q: Can I increase my Gmail sending limit?
+Q: Can you increase the Gmail sending limit?
 A: Moving from a free account to a paid Google Workspace plan takes you from 500 to 2,000 a day. Beyond that, use a sending service or a newsletter tool.
-Q: Will Google close my account if I hit the limit?
+Q: Will Google close your account if you hit the limit?
 A: The usual result is a pause of up to 24 hours. Sending mail that people often report as spam is more serious, because it can affect how your future emails are delivered.
 ```
 

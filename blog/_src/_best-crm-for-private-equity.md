@@ -151,6 +151,7 @@ Here are Omniscient's main features:
 
 - **No fund tools:** It has no fund accounting and no investor portal, so you'd keep separate software for those.
 - **Limited deal privacy:** Roles and field permissions are on Enterprise, and there's no formal wall between deal teams.
+- **No SOC 2 report listed:** SOC 2 is an outside auditor's report on how a company protects customer data. Omniscient's [security page](/security/) doesn't mention one, so ask about it if your investors or compliance team expect to see one.
 - **Meeting features need Pro:** Call notes and briefs aren't on the $39 plan.
 - **Shorter track record:** It's newer than Affinity and Salesforce, and it isn't built only for private capital.
 

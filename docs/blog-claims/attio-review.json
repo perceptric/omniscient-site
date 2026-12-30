@@ -577,6 +577,36 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "platform-enrichment",
+      "claim": "Attio enrichment fills in a company's location, employee range, funding raised and estimated ARR, and a person's job title, location and social profiles; details update when the underlying information changes",
+      "status": "supported",
+      "evidence": "https://attio.com/platform/enrichment (read December 30, 2026)"
+    },
+    {
+      "id": "platform-agents",
+      "claim": "Attio custom agents are described in plain language, use the model and context you choose, run with a named user's permissions, and log what they did and what it cost; examples include lead scoring and lead routing",
+      "status": "supported",
+      "evidence": "https://attio.com/platform/custom-agents (read December 30, 2026)"
+    },
+    {
+      "id": "platform-calls",
+      "claim": "Call Intelligence works with Zoom, Google Meet and Microsoft Teams, has transcripts in 100+ languages, templates such as product demo and customer onboarding, search and shareable clips",
+      "status": "supported",
+      "evidence": "https://attio.com/platform/call-intelligence (read December 30, 2026)"
+    },
+    {
+      "id": "platform-sequences",
+      "claim": "Attio sequences can enroll people on signals such as a filled-in form, and track replies, meetings and each person's status",
+      "status": "supported",
+      "evidence": "https://attio.com/platform/sequences (read December 30, 2026)"
+    },
+    {
+      "id": "platform-workflows",
+      "claim": "Attio workflows start from record changes, schedules, webhooks or a manual run, have branches, loops and agent steps, and each block can be tested",
+      "status": "supported",
+      "evidence": "https://attio.com/platform/workflows (read December 30, 2026)"
     }
   ]
 }

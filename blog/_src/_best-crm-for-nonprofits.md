@@ -40,7 +40,7 @@ Check these five things before you compare prices:
 
 ## 9 best CRMs for nonprofits in 2027
 
-Here's a side-by-side look. The last column shows the monthly price for four people, on the plan named or the lowest paid one:
+Here's a side-by-side look. The last column shows the monthly price for four people, on the plan named or the lowest paid one. Two entries work differently: Zoho CRM's is its free plan, which stops at three users, and Brevo charges by emails sent:
 
 ```tools
 Tool | Domain | Best for | Nonprofit offer | Price for 4 people
@@ -303,7 +303,7 @@ The pipeline is available on the free plan, and it's enough to keep track of a f
 
 Here are Brevo's main features:
 
-- **Email campaigns:** up to 300 emails a day
+- **Email campaigns:** up to 300 emails a day on the free plan
 - **Custom sales pipeline:** track your deals at every stage, on the free plan
 - **More sales tools:** phone calls, meeting booking, a shared inbox, sales reports, and an AI sales assistant, but check which plan you need for each
 - **On Standard:** marketing automation, A/B testing, and landing pages
@@ -387,7 +387,7 @@ Here are Attio's main features:
 - **Limited email sharing on Free:** Teammates see only the subject lines of each other's emails.
 - **No nonprofit discount listed:** Its pricing page mentions an offer for startups but none for nonprofits.
 
-Attio is a strong option if someone on your team likes this kind of project and will be around to maintain it. If nobody comes to mind, Capsule gives you a working pipeline with far less setup.
+Attio is a strong option if someone on your team likes this kind of project and will be around to maintain it. If you need your own record types, budget for Pro, which costs four people $337 a month. If nobody comes to mind, Capsule gives you a working pipeline with far less setup.
 
 ## How do you track a grant in a CRM?
 

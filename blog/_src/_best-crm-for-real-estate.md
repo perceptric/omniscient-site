@@ -292,7 +292,7 @@ Here are Less Annoying CRM's main features:
 **Cons**
 
 - **No calling or texting listed:** Its pricing page doesn't mention either one.
-- **Better for small teams:** A large brokerage will need more control over who sees what.
+- **Better for small teams:** There's a single plan with no larger one above it, so a growing brokerage has nothing to upgrade to.
 - **Every login costs the same:** An assistant who needs occasional access is another $15 a month.
 
 Less Annoying CRM is the best option for an agent whose main goal is repeat and referral business. Five people pay $75 a month plus tax. If you handle many new online leads each week, choose HubSpot, Nutshell or a tool made for agents.

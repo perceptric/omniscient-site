@@ -32,7 +32,7 @@ Day 10 | [= Template 12] | A friendly last note
 Special cases | [= Templates 7 to 11] | They apologized, it happened twice, the decision maker was missing, it was you, or they're a customer
 ```
 
-All 12 emails follow the same few rules, so you can also use them to write your own:
+Most of these emails follow the same few rules, so you can also use them to write your own:
 
 ```graphic
 kind: cols

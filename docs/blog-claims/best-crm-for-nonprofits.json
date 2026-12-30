@@ -163,6 +163,12 @@
       "claim": "Feature list: Automatic records: contacts and companies get created from your email and calendar; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Custom objects: from Pro; Automatic enrichment: company and contact details filled in, on every plan; Workflows: automations that run on monthly credits, on every plan; Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; MCP: connect Claude or ChatGPT to your workspace, on every plan; Call intelligence: recording and notes for your calls, from Pro",
       "status": "supported",
       "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "math-attio-pro",
+      "claim": "Attio Pro for four people: 100 + 3 x 79 = $337 a month",
+      "status": "math",
+      "evidence": "docs/blog-prices.md"
     }
   ]
 }

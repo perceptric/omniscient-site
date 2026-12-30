@@ -118,7 +118,7 @@ All the steps above search your own contacts and email. If a coworker dealt with
 
 For contractors and suppliers, a shared spreadsheet with one row per person is usually enough. For customers, a CRM connected to everyone's email lets you search once and find a person no matter who wrote to them.
 
-[Omniscient](/) is an agentic CRM that does this for B2B sales teams. It connects to Gmail or Outlook and puts people and companies on [one shared record](/product/omniscience/). You can [ask in plain words](/product/ask-ai/), for example "who did we talk to about the Leipzig site last year?", and the answer links to the email it came from.
+[Omniscient](/) is an agentic CRM that does this for B2B sales teams. It connects to Gmail or Outlook and puts people and companies on [one shared record](/product/omniscience/). You can [ask in plain words](/product/ask-ai/), for example "who did we talk to about the Leipzig site last year?", and the answer comes with the email it's from, so you can check it.
 
 ![An answer from Omniscient with the source it came from](/assets/blog/product/otto-what-they-agreed.webp "Ask a question, and get the answer with its source")
 
@@ -131,15 +131,15 @@ Start with Other contacts on a computer, then check your other Google accounts. 
 Once you've found them, save the contact with a short note about how you know them. We hope your next search is a quick one.
 
 ```faq
-Q: Where are my Google contacts stored?
+Q: Where are your Google contacts stored?
 A: They're in your Google account. You can see them at contacts.google.com on a computer and in the Contacts app on Android. Contacts saved only on a phone or SIM card aren't in your account until you copy them over.
-Q: How do I find my contacts in Gmail?
+Q: How do you find your contacts in Gmail?
 A: Open Google Contacts while you're signed in to the same account. You can also click To in a new email to pick from your contacts.
-Q: Why can't I see Other contacts on my phone?
+Q: Why can't you see Other contacts on a phone?
 A: Google shows that list on computers only. Open contacts.google.com on a computer and click Other contacts on the left.
-Q: Can I get back a deleted Google contact?
+Q: Can you get back a deleted Google contact?
 A: Yes, for 30 days. Open Trash in Google Contacts, tick the person and click Recover. For people deleted from Other contacts, use Undo changes in the settings.
-Q: Why does someone show up when I type but not in my contacts?
+Q: Why does someone show up when you type but not in your contacts?
 A: They're probably in Other contacts. Google saves the address when you email someone, so it can suggest them later.
 ```
 

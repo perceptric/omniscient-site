@@ -5,43 +5,43 @@ target_keyword: "sales win rate"
 meta_description: "Work out your sales win rate, split it so it tells you something, and raise it by choosing better deals. With a full example, a loss review sheet and formulas."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "How to calculate win rate, why one number isn't enough, and what to change once you've split it."
 ---
 
 # Sales Win Rate: How to Track and Improve It (2027)
 
-I can raise your win rate this afternoon. Stop chasing anything you aren't already sure of. By Friday you'll be winning nine out of ten, and by next month you'll be out of business.
+Your win rate shows how many of your sales opportunities turn into customers. Used well, it helps you forecast more accurately and decide which deals deserve your team's time.
 
-That's the odd thing about win rate. It's one of the most useful numbers in sales and one of the easiest to fool, including by accident. So this guide covers how to work it out, and then what to look at so it tells you something true.
+It can also mislead you. A team can raise its win rate just by working on fewer deals, even as its sales fall. This guide shows you how to calculate the number, how to split it so it's useful, and how to improve it in a way that brings in more business. One worked example runs from start to finish, and there's a loss review sheet to copy.
 
 **Sales win rate is the share of finished deals that you won: deals won, divided by deals won plus deals lost.** If 80 deals finished last year and you won 20, your win rate is 25%.
 
-- Leave open deals out of it.
-- Split it by where the deals came from. That's where the surprises are.
-- The quickest honest way to raise it is to stop working on deals you nearly always lose.
+- Leave open deals out of the calculation.
+- Split the number by where the deals came from, because the differences can be large.
+- Look first at the deals you nearly always lose. Spending less time on them frees up hours for better ones.
 
 ## How to calculate your win rate
 
 **Win rate = won ÷ (won + lost)**
 
-Say you sell fire alarm maintenance to apartment buildings. Your people visit twice a year, test everything and sign the book. Last year 80 deals finished: 20 signed and 60 didn't.
+Say you sell fire alarm maintenance to apartment buildings. Your engineers visit twice a year, test the system and sign the logbook. Last year 80 deals finished, of which 20 signed and 60 didn't.
 
 20 ÷ 80 = **25%**
 
-Three decisions to make once and then stick to:
+Before you rely on the result, agree on three definitions with your team:
 
-**What counts as a deal?** Start counting when there's been a real conversation and a real building. If one colleague opens a deal for every business card and another waits until the quote, their win rates can't be compared.
+**What counts as a deal?** Start counting after a real conversation about a specific building. If one person opens a deal for every business card and another waits until the quote, you can't compare their win rates.
 
-**What counts as lost?** Anything you've stopped working on. If quiet deals stay "open" for ever, your win rate looks wonderful, because half your losses are hiding.
+**What counts as lost?** Include every deal you've stopped working on. If quiet deals stay open indefinitely, your win rate looks higher than it really is.
 
-**Which period?** Use the date the deal finished. For a small team, look at the last twelve months, updated every quarter. With 10 deals a quarter, one extra win moves the number by 10 points, and you'll be celebrating noise.
+**Which period?** Use the date each deal finished. A small team should look at the last twelve months and update the number every quarter. With only 10 deals in a quarter, one extra win moves the rate by 10 points, so a short period can be misleading.
 
-You can also do it in money: value won divided by value finished. If the two are far apart, you've learned something. Winning 25% of deals and 12% of the value means you're losing the big ones.
+You can also calculate it by value: the value won divided by the value finished. Compare the two results. If you win 25% of your deals and only 12% of the value, you're losing the larger ones.
 
 ### In a spreadsheet
 
-Put the status in column C and the amount in column D. Then:
+Put the status in column C and the amount in column D, then use these formulas:
 
 ```
 By count:  =COUNTIF(C:C,"Won") /
@@ -53,13 +53,13 @@ By value:  =SUMIF(C:C,"Won",D:D) /
 
 ## What's a good win rate?
 
-You'll see averages quoted all over the place. I wouldn't use them. A company that answers public tenders and one that lives off referrals can be equally good and have win rates that look like different sports.
+Published averages are of limited use, because they mix companies that sell in very different ways. A business that answers public tenders and one that grows through referrals can both be healthy and have very different win rates.
 
-The comparison that helps is you against you: this year and last year, this kind of deal and that kind. Which brings us to the interesting part.
+Your own history is a better guide. Compare this year with last year, and one type of deal with another.
 
-## Split it before you try to fix it
+## Split your win rate by source
 
-25% is an average of very different things. Here are the same 80 deals by where they came from:
+The 25% in our example is an average of four quite different results. Here are the same 80 deals by where they came from:
 
 | Source | Finished | Won | Win rate |
 |---|---|---|---|
@@ -69,46 +69,50 @@ The comparison that helps is you against you: this year and last year, this kind
 | Tender lists | 34 | 3 | 9% |
 | **Total** | **80** | **20** | **25%** |
 
-![Win rate by source: referrals 56%, website 33%, cold outreach 17% and tenders 9%](by-source.svg "The same company, four different win rates")
+![Win rate by source: referrals 56%, website 33%, cold outreach 17% and tenders 9%](by-source.svg "One company's win rate for each source of deals")
 
-Nobody in this company has a "25% win rate". They're brilliant at referrals and dreadful at tenders, and they spend most of their time on tenders.
+The company does very well with referrals and wins few tenders, yet tenders are its largest group of deals.
 
-Now add hours. Say a tender takes 9 hours to fill in, and a referral takes about 5 hours from first call to signature:
+Adding the time spent makes the difference clearer. Say a tender takes 9 hours to complete, and a referral takes about 5 hours from the first call to the signature:
 
 - Tenders: 34 × 9 = 306 hours for 3 wins, or **102 hours a win**
 - Referrals: 16 × 5 = 80 hours for 9 wins, or about **9 hours a win**
 
-That's the number I'd put on the wall.
+Hours per win is worth tracking next to your win rate, because it shows where an extra hour of work is most likely to pay off.
 
-Other splits worth trying: by size of deal, by type of customer, by who you lost to, and by whether the person who signs was ever in a meeting. Do one at a time. If a pile has fewer than ten deals in it, treat it as a hint and nothing more.
+You can also split by deal size, customer type, the competitor you lost to, or whether the person who signs joined a meeting. Try one split at a time. If a group has fewer than ten deals, treat the result as a hint until you have more.
 
-## Look at how you lose
+## Look at why you lose
 
-There are three ways to lose, and they need different medicine. The fire alarm company's 60 losses:
+Lost deals fall into three broad groups, and each one needs a different response. Here are the fire alarm company's 60 losses:
 
 ```graphic
 kind: rows
-# 60 lost deals, three kinds of losing
-26 did nothing | [~ No decision] | They kept the old arrangement. You hadn't given them a reason to change now
-22 went elsewhere | [- Competitor] | Somebody else suited them better, or got there first
-12 were never right | [= Not a fit] | Too far away, too small, or already tied into a contract
+# 60 lost deals in three groups
+26 made no change | [~ No decision] | They kept their current arrangement and didn't see a strong reason to change now
+22 chose someone else | [- Competitor] | Another company suited them better or replied sooner
+12 weren't a match | [= Not a fit] | Too far away, too small, or already tied into a contract
 ```
 
-The biggest pile isn't the competitor. It rarely gets a meeting of its own, because "they decided not to do anything" doesn't feel like a defeat. It is, though, and it's a different problem from price.
+The largest group didn't choose a competitor. They decided to change nothing. This kind of loss is easy to overlook, because there's no rival to discuss, and a lower price may not fix it.
 
-Which means you need honest loss reasons. "Price" is what people say when they're being polite. A better way to find out is to ask, a week or two later, when nothing's at stake:
+To see patterns like this, you need accurate loss reasons. Buyers may say "price" because it's a simple and polite answer. You can learn more by asking a week or two later, once the decision is behind them:
 
-> Hi Joan, no need to change your mind, I promise. We're trying to get better at this. What made you go the way you did, and was there a moment when we lost you?
+> Hi Joan,
+>
+> Thank you again for considering us. I'm not writing to change your mind, but I'd value your view so we can improve.
+>
+> What decided it for you, and was there a point when we became less of a fit?
 
-Not everyone answers. The ones who do are worth more than a sales course. Write their words down exactly, next to the reason you'd assumed.
+Some people won't reply, but the answers you do get can be very useful. Record them in the buyer's own words, next to the reason you had assumed.
 
 ## How to improve your win rate
 
-### 1. Say no sooner
+### 1. Turn down poor-fit deals sooner
 
-The company goes through its 34 tenders and notices that all three wins had something in common: they knew someone in the building before the paperwork arrived. So they make a rule. No contact inside, no tender.
+When the company reviews its 34 tenders, it finds that all three wins had something in common. The team already knew someone at the building before the tender arrived. So it sets a rule to answer a tender only when it has a contact there.
 
-That leaves 12 tenders a year instead of 34. Suppose they still win the same 3:
+That leaves 12 tenders a year instead of 34. Suppose it still wins the same 3:
 
 | | Before | After |
 |---|---|---|
@@ -117,37 +121,37 @@ That leaves 12 tenders a year instead of 34. Suppose they still win the same 3:
 | **Win rate** | **25%** | **34%** |
 | Hours on tenders | 306 | 108 |
 
-Win rate up nine points. And look carefully: they haven't sold one more contract. If they stop there, it's a vanity project. The gain is the **198 hours**, roughly five working weeks, that they can now spend on referrals and website inquiries, where they win.
+The win rate rises by nine points, but the number of new contracts is the same. The real gain is **198 hours**, about five working weeks, that the team can now spend on referrals and website inquiries.
 
-So whenever you see your win rate go up, ask what you did with the time.
+Whenever your win rate goes up, check that your total sales are holding steady or growing as well.
 
-### 2. Spend the time where you win
+### 2. Spend more time where you win
 
-Nine of 16 referrals said yes. So, how do you get to 30 referrals? Ask. After every good annual test, the engineer says: "Do you know anyone else managing a building like this?" Put it in the visit checklist, because nobody remembers it otherwise.
+Nine of the 16 referrals became customers, so the next question is how to get to 30 referrals. A simple way is to ask. After a good annual test, the engineer can say, "Do you know anyone else who manages a building like this?" Add the question to the visit checklist so it happens every time.
 
-You'd expect the win rate on referrals to drop a bit as you get more of them. That's fine. Even at 40%, 14 more would bring five or six new contracts.
+The win rate on referrals may drop a little as you get more of them. That's fine. Even at 40%, 14 more referrals would bring in five or six new contracts.
 
-### 3. Give "do nothing" a price
+### 3. Show the cost of making no change
 
-For those 26, the competitor was Tuesday carrying on as normal. Help them see what normal costs. What happens at the next inspection if the book isn't signed? Who gets the call at 3 in the morning when it goes off for no reason? How often was that last year?
+For the 26 buyers who stayed as they were, help them work out what their current setup costs. You could ask what happens at the next inspection if the logbook isn't signed, or who gets the call when there's a false alarm at night, and how often that happened last year.
 
-Ask, and let them do the adding up. If it turns out that doing nothing really is fine for them, you've just saved yourself a quote.
+Let the buyer answer in their own numbers. If staying as they are turns out to be fine for them, you've both saved the time a quote would take.
 
-### 4. Get to the person who signs
+### 4. Meet the person who signs
 
-Go back through ten wins and ten losses and mark whether the decision maker was ever in the conversation. Don't take my word for what you'll find. It's a 20-minute job, and it may be the clearest pattern you find.
+Look back at ten wins and ten losses, and mark whether the decision maker took part in the conversation. It takes about 20 minutes. If the wins mostly involved that person and the losses didn't, make an early introduction part of your process.
 
-### 5. Fix the stage where they leave
+### 5. Fix the stage where buyers leave
 
-If you lose people right after the quote, work on the quote. If you lose them after the site visit, go along on one. Better "closing" won't help with a leak three steps earlier.
+If deals stop after the quote, review the quote. If they stop after the site visit, join a few visits and see what happens. Work on the stage where you lose people before you spend time on closing skills, because those buyers never get that far.
 
-### 6. Answer first
+### 6. Reply quickly
 
-When two companies are equally good, the one that rang back on the same day has an advantage. It's not clever, but it's the cheapest item on this list.
+When two companies look equally good, the one that replies on the same day has an advantage. A fast first answer costs little and shows the buyer what working with you will be like.
 
-## A loss review you'll keep doing
+## A monthly loss review
 
-Once a month, 30 minutes, three lost deals. Pick them at random, or everyone brings the ones they can explain.
+Set aside 30 minutes a month to go through three lost deals. Choose them at random, so you see a fair sample instead of only the ones that are easy to explain.
 
 ```
 LOSS REVIEW                 Date:
@@ -162,25 +166,23 @@ Did we meet the person who signs?  yes / no
 One thing to do differently next time:
 ```
 
-Nobody's on trial. If the same line turns up three months in a row, you've found your project for the quarter.
+Keep the review about the process, so people feel comfortable sharing what went wrong. If the same point comes up three months in a row, make it your project for the next quarter.
 
-## Tracking it without a monthly export
+## Tools for tracking your win rate
 
-Any CRM can give you won divided by finished, as long as people close their lost deals and pick a reason. That "as long as" is the hard part.
+Most CRMs (customer relationship management software) can work out your win rate if your team closes its lost deals and records a reason. Two habits help with that. Keep the list of loss reasons to five or six, with a line for what the buyer said. Close deals that have gone quiet, so each loss is counted in the right period.
 
-Two habits help. Make the loss reason a short list of five or six, plus a line for what they said. And when a deal goes quiet, close it, so the loss gets counted in the month it happened.
+[Omniscient](/product/ask-ai/) is an agentic CRM that helps with the reasons behind the number. It keeps emails and calls on the deal, so when you review a loss you can ask what the buyer said about price or switching and get the quote with its date. You can also [ask for a report in a sentence](/pricing/), such as win rate by source for the last twelve months. Asking about deals starts on the Pro plan, and a report by source depends on your team filling in the source for each deal.
 
-[Omniscient](/product/ask-ai/), our own CRM, takes some of the digging out of it. It keeps every email and call on the deal, so when you review a loss you can ask what the buyer said about price, or about switching, and get the quote with the date. You can also [ask for a report in a sentence](/pricing/), such as win rate by source for the last twelve months. That needs the source filled in on each deal, and no software can guess it if nobody ever wrote it down.
+![A table of companies in Omniscient with owner, relationship and yearly value](/assets/blog/product/companies-list.webp "Company records in Omniscient, with fields you can sort and split by")
 
-![A table of companies in Omniscient with owner, relationship and yearly value](/assets/blog/product/companies-list.webp "Fields you can split by are only useful if they're filled in")
-
-And if you've got fewer than 50 finished deals a year, print the list and use a highlighter. It's surprisingly good.
+If you have fewer than 50 finished deals a year, a spreadsheet with the formulas above will give you everything you need at no extra cost.
 
 ## Conclusion
 
-Work out the one number, then immediately stop looking at it and split it by source. Find the row with lots of work and few wins, and decide what you'll stop doing.
+Start by calculating your overall win rate, then split it by source and add the hours you spend. Look for the group that takes a lot of work and brings in few wins, and decide what you could stop doing or do differently.
 
-For the fire alarm company it was tenders. I'd guess you already have a feeling about yours. Go and count it.
+In our example, that group was tenders. Yours may be a type of customer, a deal size or a lead source. An hour with last year's deals should be enough to find it, and we hope it leads to a stronger year.
 
 ```faq
 Q: How do you calculate sales win rate?
@@ -190,8 +192,8 @@ A: One that's higher than your own last year without fewer sales. It varies too 
 Q: What's the difference between win rate and close rate?
 A: People often use them for the same thing. Some use close rate for sales divided by all leads, and win rate for sales divided by finished deals. Ask which one is meant before comparing.
 Q: Why did my win rate go down?
-A: You may have closed a lot of old deals as lost, added a new source of leads, or started going after bigger customers. Split it by source and size before you worry.
-Q: How can I improve my win rate quickly?
+A: You may have closed a lot of old deals as lost, added a new source of leads, or started going after bigger customers. Split it by source and size to find out which.
+Q: How can you improve your win rate quickly?
 A: Look at the source where you lose most often, and stop taking on those deals unless something makes them different. Then put the time you saved into the source where you win most.
 ```
 

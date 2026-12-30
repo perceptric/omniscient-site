@@ -5,51 +5,51 @@ target_keyword: "close crm mcp"
 meta_description: "Close CRM MCP connects your leads, calls and deals to Claude, ChatGPT and Cursor. Which of the three access levels to pick, how to set it up, and what to ask."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "Close asks one question when you connect an AI app: read, write safe or write destructive? This guide answers it for each person on a small phone team."
+updated: 2026-12-30
+summary: "Close offers three access levels when you connect an AI app: read, write safe and write destructive. This guide helps you choose one for each person on a small phone team."
 ---
 
 # Close MCP: Features, Setup and 3 Alternatives
 
-Connect most CRMs to Claude and you get a polite pop-up: "Allow access?" Yes or no. Close gives you three choices, and one of them is called **write destructive**.
+Close keeps your calls, texts, emails and deals in one CRM. With its MCP server, you can ask Claude or ChatGPT about them, have a note written after a call, or find the leads nobody has contacted lately.
 
-I admire that. Somebody at Close could have named it "full access" or "power mode", and instead they named it after what happens on a bad day.
-
-It also stops people cold. You came here to ask your CRM a question, and now you're choosing how destructive you'd like to be. So most of this guide is about that one choice, because once you've made it, the rest takes two minutes.
+When you connect, Close asks you to choose one of three access levels. That choice decides what the AI can change, so this guide explains each level and suggests one for every role on a small team. You'll also find the setup steps, prompts to copy and three alternatives.
 
 **Close MCP is Close's own server for connecting your CRM to Claude, ChatGPT, Cursor and other AI apps. It's on every Close plan. In Claude or ChatGPT, search for Close in the directory, sign in and pick an access level. For most people the right first level is Read, and Write safe a week later. The address, if you need it, is `https://mcp.close.com/mcp`.**
 
-## The Three Levels, in Plain Words
+MCP is short for Model Context Protocol, a standard way for AI apps to work with other software.
+
+## The three access levels
 
 ![The three access levels of Close MCP: read looks, write safe adds, write destructive edits and deletes](/assets/blog/close-mcp/levels.svg)
 
-**Read** looks at your leads, contacts, deals, emails, calls and texts. The worst it can do is tell you something you'd rather not know.
+**Read** lets the AI look at your leads, contacts, deals, emails, calls and texts. It can't change anything.
 
-**Write safe** also adds things: a note, a new lead, a draft email. It can't touch what's already there.
+**Write safe** also lets it add things, such as a note, a new lead or a draft email. It can't change what's already there.
 
-**Write destructive** also edits and deletes. The surprise is how ordinary some of this is. Correcting a lead's website needs it. So does ticking off a task on a card in the chat.
+**Write destructive** also lets it edit and delete. Some everyday jobs need this level, including correcting a lead's website and completing a task from a card in the chat.
 
-That's my one complaint. Editing a phone number and deleting a lead are very different things, and Close puts them on the same level. Luckily you can split them again in Claude: open the connector's settings and set the delete tools to "blocked" while leaving the update tools on "ask".
+The clear labels are a strength, since you know what you're agreeing to. **The drawback** is that editing a phone number and deleting a lead share the same level. In Claude, you can separate them again: open the connector's settings, set the delete tools to "blocked" and leave the update tools on "ask".
 
-## Which Level for Whom?
+## Which level should each person get?
 
-Say you run a team of five that sells roof inspections to landlords. Four people phone all day. One of them is also the person who "does the CRM", because there's always one.
+Say you run a team of five that sells roof inspections to landlords. Three people call all day, one manages the CRM, and you own the business. Here's a sensible setup:
 
 ```graphic
 kind: table
-# A sensible setup for five people
+# Access levels for a team of five
 Person | Level | Why
-Three callers | Write safe | They want notes and drafts, and they're in a hurry
-You, the owner | Read | You ask questions. You've no business editing leads
-The one who does the CRM | Write destructive | Someone has to fix things, with deletes blocked in Claude
-A script or a dashboard | Read | No one's watching it at night
+Three callers | Write safe | They need to add notes and drafts quickly between calls
+You, the owner | Read | You mostly ask questions and don't need to edit leads
+The person who manages the CRM | Write destructive | They correct records, with deletes blocked in Claude
+A script or a dashboard | Read | It runs without anyone checking each step
 ```
 
-Each person signs in with their own Close login, so the AI also stays inside what that person can see in Close.
+Each person signs in with their own Close login, so the AI only sees what that person can see in Close.
 
-Start everyone on Read for a week anyway. To change the level later you disconnect and connect again, which takes a minute.
+Put everyone on Read for the first week. People learn how to ask good questions, and there's no risk to your data. To change the level later, disconnect and connect again.
 
-## How to Set It Up
+## How to set up Close MCP
 
 ### In Claude
 
@@ -64,7 +64,7 @@ On a free Claude plan, Close says to do this in the desktop app. On Team and Ent
 
 ### In ChatGPT
 
-Search the plugin directory for Close. It's listed as **Close CRM for ChatGPT**. Click Connect, sign in, choose the organization and the level. If you used the old Close GPT, this has replaced it.
+Search the plugin directory for Close. It's listed as **Close CRM for ChatGPT**. Click Connect, sign in, then choose the organization and the level. If you used the old Close GPT, this has replaced it.
 
 ### In Cursor, VS Code or Claude Code
 
@@ -80,17 +80,17 @@ Swap `mcp.read` for `mcp.write_safe` when you're ready. An API key works like a 
 
 ### In n8n
 
-You can also give an n8n chatbot access to Close. Close says n8n only works with the Read level for now.
+You can also give an n8n chatbot access to Close. Close says n8n only supports the Read level for now.
 
-## What to Ask It
+## What to ask it
 
-Close holds something other CRMs often don't: what was said on the phone. These make use of that.
+Phone conversations are where Close has more to offer than many CRMs, so start with questions that use them.
 
 **Before the first call of the day:**
 
 > Which leads did I talk to last week and promise to call back? Check the call notes, not only the tasks. Give me the promise in their words and the date.
 
-**When a landlord goes quiet:**
+**To find leads that have gone quiet:**
 
 > Show me the leads with an active opportunity that nobody has called, emailed or texted in 14 days. Sort by deal value.
 
@@ -98,49 +98,68 @@ Close holds something other CRMs often don't: what was said on the phone. These 
 
 > Add a note to this lead: roof is 22 years old, two leaks last winter, he needs his brother to agree. Then draft an email with the three things I promised. Save it as a draft.
 
-The draft lands on the lead in Close, where you read it and press send.
+The draft is saved on the lead in Close, where you can read it and send it yourself.
 
-**On Friday, for you:**
+**For a weekly review:**
 
 > Read this week's calls and meetings. What are the three reasons people gave for not booking? Quote one person for each.
 
-"The roof looks fine from the street" was probably said nine times. Now you know what the first line of your next email should be about.
+If the same objection keeps coming up, answer it early in your next email or call script.
 
-**For the person who does the CRM** (needs Write destructive):
+**To clean up duplicates** (needs Write destructive once you make the changes):
 
 > Find leads that look like the same landlord twice. Show me the pairs with the phone numbers and addresses. Don't change anything until I've been through the list.
 
-When you ask to see a lead, a deal or a task, Claude and ChatGPT can show it as a small card with a link to open it in Close. If you get a wall of text instead, say "show me the card".
+When you ask to see a lead, a deal or a task, Claude and ChatGPT can show it as a small card with a link to open it in Close. If you get a text answer, ask for the record directly.
 
-## When You Don't Need It
+## When you don't need MCP
 
-Close has its own assistant, Chloe, on every plan. She answers questions about your pipeline and prepares calls without any of this. If everything you want to know is in Close, start with her.
+Close has its own assistant, Chloe, on every plan. She can answer questions about your pipeline and help you prepare for calls. If everything you want to know is already in Close, she may be all you need.
 
-MCP is worth it when the question crosses a border. "Compare this lead's emails with the price list in Drive." "Look up the building, then write the note." Claude can hold both sides in one chat.
+MCP is more helpful when a question involves other tools. For example, you could ask Claude to compare a lead's emails with a price list in Google Drive, or to look up a building online and then write a note in Close.
 
-It also won't dial for you. The AI can prepare the call, and then somebody has to pick up the phone and be charming.
+The server won't place calls for you. It can help you prepare, and you still make the call from Close.
 
-## 3 Close MCP Alternatives
+## 3 Close MCP alternatives
 
-If you're choosing a CRM and the MCP server matters to you, these are the three I'd put next to Close.
+Close is a strong CRM for teams that sell by phone, and it costs $35 per user a month billed annually on Essentials. Calls and texts are billed on top. If you do most of your selling another way, compare these three.
 
 ```tools
 Tool | Domain | What it is | Plans with MCP | Best for
-Omniscient | tryomniscient.com | A CRM that fills itself in | Every plan | Teams that sell by email and meetings
+Omniscient | tryomniscient.com | An agentic CRM for the whole sales motion | Every plan | Teams that sell by email and meetings
 Close | close.com | A CRM with a phone inside | Every plan | Teams on the phone all day
 Pipedrive | pipedrive.com | A visual sales pipeline | Every plan | A clear board and a record of every change
 HubSpot | hubspot.com | Sales, marketing and service | Every plan | One system for the whole company
 ```
 
-**Pipedrive** writes what the AI did into the deal's change log. If you're the sort who asks "who moved this?", you'll sleep better. Its plans come with limits on AI use, so check those first.
+### Pipedrive
 
-**HubSpot** covers more than sales. If the landlords also fill in forms, get newsletters and open tickets, it keeps all of that together. For five people with phones it's a lot of furniture. Our [HubSpot CRM review](/blog/hubspot-crm-review/) goes through it.
+- **Best for:** teams that want a simple board and a record of every change
+- **Pricing:** [see Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
 
-**[Omniscient](/)** is our own CRM. Its [MCP server](/product/mcp/) has two levels, read only or read and write, and no delete tool at all. The bigger difference is upkeep: emails and meetings are filed for you, and it suggests the updates to a deal. But we don't have a phone dialer. If your day is 80 calls, stay with Close. If it's 8 meetings and 60 emails, look at us.
+Pipedrive is built around a visual pipeline. Its MCP server is on every plan, and what the AI does shows up in the change log. That makes it easy to see who or what moved a deal.
 
-![Omniscient answers a question about what a customer agreed to, with the source of each answer](/assets/blog/product/otto-what-they-agreed.webp "The same kind of question, asked inside Omniscient")
+**The drawback** is that plans come with limits on AI use. Check the limit on the plan you're considering before you rely on it every day.
 
-If you want to see a customer without opening an AI app, Omniscient's Chrome extension shows their record beside LinkedIn or Gmail.
+### HubSpot
+
+- **Best for:** companies that also need marketing and support tools
+- **Pricing:** free for up to 2 users, and Sales Hub Starter from $20 a seat a month
+
+HubSpot covers sales, marketing and customer service, and its AI connector works on every plan. If your customers also fill in forms, get newsletters and open support tickets, it keeps that history together.
+
+**The drawback** for a five-person phone team is that much of it may go unused, and the free plan only covers two users. Our [HubSpot CRM review](/blog/hubspot-crm-review/) goes through the plans.
+
+### Omniscient
+
+- **Best for:** B2B teams that sell mainly by email and meetings
+- **Pricing:** from $39 a seat a month, billed yearly
+
+[Omniscient](/) is an agentic CRM that covers lead lists, outreach and deals. Emails and meetings are filed on the right customer, and on the Pro plan it suggests updates to your deals after a call. Its [MCP server](/product/mcp/) has two levels, read only or read and write, and there's no delete tool.
+
+![Omniscient answers a question about what a customer agreed to, with the source of each answer](/assets/blog/product/otto-what-they-agreed.webp "An answer inside Omniscient, with its source")
+
+Its Chrome extension shows a customer's record beside LinkedIn or Gmail, so you can check their history without opening an AI app.
 
 ![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "A person's full record in the side panel")
 
@@ -156,29 +175,31 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
+**The drawback** is that Omniscient has no phone dialer. If your team makes 80 calls a day, stay with Close. If a typical day is closer to 8 meetings and 60 emails, Omniscient is worth a look.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=close-mcp&start=crm
 ```
 
 ## Conclusion
 
-Pick Read, connect it now, and ask who you promised to call back. That one answer usually pays for the two minutes.
+Close's MCP server is included on every plan, and the three access levels make it easy to start carefully. If your team already works in Close, connect it with Read access and ask which leads are waiting for a call back.
 
-Move the callers to Write safe next week. Give Write destructive to one careful person, with deletes blocked. And if Close ever renames that button, I'll be a little sad.
+After a week, move your callers to Write safe so they can add notes and drafts. Give Write destructive to the one person who looks after your data, with the delete tools blocked. Happy calling, and we hope it saves your team some time between conversations.
 
 ```faq
 Q: Does Close CRM have an MCP server?
 A: Yes. Close runs it, and it works with Claude, ChatGPT, Cursor, VS Code, Claude Code and n8n.
 Q: What is the Close MCP server URL?
 A: It's https://mcp.close.com/mcp. In Claude and ChatGPT you can find Close in the directory instead.
-Q: Which Close plan do I need for MCP?
+Q: Which Close plan do you need for MCP?
 A: Any of them. The server is on every Close plan. Your AI app may have its own rules about which plan can connect to other tools.
 Q: Can Claude edit leads in Close?
 A: Yes, if you chose Write destructive when you connected. With Write safe it can add notes, leads and drafts, but it can't change what's already there.
-Q: How do I disconnect an AI app from Close?
+Q: How do you disconnect an AI app from Close?
 A: In Close, go to Settings, then Accounts & Apps, then Authorized Apps, and revoke it. You can also disconnect it in the AI app.
 ```
 
 ```cta
-More meetings than phone calls? See how Omniscient keeps up with them for you.
+Do you sell mostly by email and meetings? See how Omniscient keeps every conversation up to date.
 ```

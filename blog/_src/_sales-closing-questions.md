@@ -151,7 +151,18 @@ Here's how the end of the call with Karim might go, using five simple questions:
 >
 > **You:** Then shall we do it?
 
-The questions brought out the concern, checked that it was the only one, showed who signs and then asked for the decision. No discount was needed, because the price wasn't what held Karim back.
+Each question had its own purpose:
+
+```graphic
+kind: rows
+# What each step of the conversation did
+Score and follow-up | [= Find the concern] | Late deliveries on Saturdays
+"Would that settle it?" | [= Test the answer] | A spare set for twenty rooms solves it
+"Is there anything after it?" | [= Check for more] | No other concerns, and Ingrid signs
+"Shall we do it?" | [+ Ask] | A clear request for the decision
+```
+
+No discount was needed, because the price wasn't what held Karim back.
 
 ## The email after the yes
 

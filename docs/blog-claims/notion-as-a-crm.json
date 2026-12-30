@@ -3,16 +3,77 @@
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
-    {"id": "templates", "claim": "More than 2,500 CRM templates (the page shows 2,544), free and paid, by Notion and creators", "status": "supported", "evidence": "https://www.notion.com/templates/category/crm"},
-    {"id": "relations", "claim": "Relation property, show on the related database, limit to 1 page, rollup with Sum", "status": "supported", "evidence": "https://www.notion.com/help/relations-and-rollups"},
-    {"id": "board", "claim": "+ next to the view name, Board, grouped by status, drag cards", "status": "supported", "evidence": "https://www.notion.com/help/boards"},
-    {"id": "views", "claim": "Views with filters and sorts on one database; each item is a page; create a table", "status": "supported", "evidence": "https://www.notion.com/help/views-filters-and-sorts and https://www.notion.com/help/intro-to-databases"},
-    {"id": "import", "claim": "CSV import through Settings > Import or a slash command", "status": "supported", "evidence": "https://www.notion.com/help/import-data-into-notion"},
-    {"id": "formula", "claim": "dateBetween(now(), date, \"days\") returns the days between", "status": "supported", "evidence": "https://www.notion.com/help/formula-syntax"},
-    {"id": "automations", "claim": "Database automations on paid plans, lightning icon, edit property, notify people, send mail from Gmail", "status": "supported", "evidence": "https://www.notion.com/help/database-automations"},
-    {"id": "forms", "claim": "Forms on all plans, answers go into the database", "status": "supported", "evidence": "https://www.notion.com/help/forms"},
-    {"id": "agents", "claim": "Custom Agents connect to Gmail or Outlook, act on new email, on plans with Custom Agents; people with access to the agent can view the inbox's emails", "status": "supported", "evidence": "https://www.notion.com/help/connect-mail-to-custom-agents"},
-    {"id": "omniscient", "claim": "Gmail, Outlook and calendar sync, call notes from Zoom, Google Meet and Teams, suggested next steps, custom objects and fields, CSV import, no LinkedIn or email automation claims made", "status": "supported", "evidence": "https://tryomniscient.com/product/meetings/, https://tryomniscient.com/product/data-model/ and https://tryomniscient.com/integrations/"},
-    {"id": "example", "claim": "A two-person video studio with about forty companies and nine open deals; eleven clients; thirty seconds; ten minutes on Friday; five people; dozens and hundreds as rough guides", "status": "example", "evidence": "Sample business and working advice"}
+    {
+      "id": "templates",
+      "claim": "More than 2,400 CRM templates (the page showed 2,453 on December 30, 2026), free and paid, by Notion and creators",
+      "status": "supported",
+      "evidence": "https://www.notion.com/templates/category/crm"
+    },
+    {
+      "id": "relations",
+      "claim": "Relation property, show on the related database, limit to 1 page, rollup with Sum",
+      "status": "supported",
+      "evidence": "https://www.notion.com/help/relations-and-rollups"
+    },
+    {
+      "id": "board",
+      "claim": "+ next to the view name, Board, grouped by status, drag cards",
+      "status": "supported",
+      "evidence": "https://www.notion.com/help/boards"
+    },
+    {
+      "id": "views",
+      "claim": "Views with filters and sorts on one database; each item is a page; create a table",
+      "status": "supported",
+      "evidence": "https://www.notion.com/help/views-filters-and-sorts and https://www.notion.com/help/intro-to-databases"
+    },
+    {
+      "id": "import",
+      "claim": "CSV import through Settings > Import or a slash command",
+      "status": "supported",
+      "evidence": "https://www.notion.com/help/import-data-into-notion"
+    },
+    {
+      "id": "formula",
+      "claim": "dateBetween(now(), date, \"days\") returns the days between",
+      "status": "supported",
+      "evidence": "https://www.notion.com/help/formula-syntax"
+    },
+    {
+      "id": "automations",
+      "claim": "Database automations on paid plans, lightning icon, edit property, notify people, send mail from Gmail",
+      "status": "supported",
+      "evidence": "https://www.notion.com/help/database-automations"
+    },
+    {
+      "id": "forms",
+      "claim": "Forms on all plans, answers go into the database",
+      "status": "supported",
+      "evidence": "https://www.notion.com/help/forms"
+    },
+    {
+      "id": "agents",
+      "claim": "Custom Agents connect to Gmail or Outlook, act on new email, on plans with Custom Agents; people with access to the agent can view the inbox's emails",
+      "status": "supported",
+      "evidence": "https://www.notion.com/help/connect-mail-to-custom-agents"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Gmail, Outlook and calendar sync on every plan; call notes from Zoom, Google Meet and Teams and suggested next steps on Pro; custom objects and fields, CSV import; from $39 per seat a month billed yearly, Pro $139",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/, https://tryomniscient.com/product/meetings/, https://tryomniscient.com/product/data-model/ and https://tryomniscient.com/integrations/"
+    },
+    {
+      "id": "example",
+      "claim": "A two-person video studio with about forty companies and nine open deals; thirty seconds; ten minutes on Friday; two weeks; five people; dozens and hundreds as rough guides",
+      "status": "example",
+      "evidence": "Sample business and working advice"
+    },
+    {
+      "id": "notion-price",
+      "claim": "Notion Plus is $10 per member a month billed yearly, $12 billed monthly; two members on yearly billing is $20 a month; custom database automations start on Plus",
+      "status": "supported",
+      "evidence": "https://www.notion.com/pricing (read December 30, 2026)"
+    }
   ]
 }

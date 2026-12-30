@@ -1,7 +1,7 @@
 {
-  "evidence_scope": "Close's help pages on its MCP server and ChatGPT plugin, its Claude marketplace page, the live Close review for plan facts; HubSpot and Pipedrive facts from the best-mcp-crm log; tryomniscient.com. developer.close.com is blocked on our network, so the full tool list wasn't read there.",
-  "checked": "2026-12-27",
-  "prices": false,
+  "evidence_scope": "Close's help pages on its MCP server and ChatGPT plugin, its Claude marketplace page, the live Close review for plan facts; HubSpot and Pipedrive facts from the best-mcp-crm log; tryomniscient.com. developer.close.com is blocked on our network, so the full tool list wasn't read there. Close's MCP help page and pricing page were read again on December 30, 2026.",
+  "checked": "2026-12-30",
+  "prices": true,
   "claims": [
     {
       "id": "server",
@@ -50,6 +50,24 @@
       "claim": "Read only or read and write, no delete tool, every plan, no phone dialer",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/mcp/"
+    },
+    {
+      "id": "close-prices",
+      "claim": "Close Essentials $35 per user a month billed annually; calls and texts billed on top",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "hubspot-prices",
+      "claim": "HubSpot Free for up to 2 users; Sales Hub Starter from $20 a seat a month",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales, in docs/blog-prices.md (re-read December 30, 2026)"
+    },
+    {
+      "id": "omniscient-prices",
+      "claim": "Omniscient Email $39 a seat a month, billed yearly; deal updates on Pro",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
     },
     {
       "id": "example",

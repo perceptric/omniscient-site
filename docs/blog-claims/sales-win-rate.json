@@ -44,6 +44,12 @@
       "claim": "Reports and charts from a question",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omniscient-plans",
+      "claim": "Asking about deals starts on Omniscient's Pro plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (docs/omniscient-description.md, read 2026-12-29)"
     }
   ]
 }

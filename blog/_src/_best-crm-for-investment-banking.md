@@ -48,7 +48,7 @@ The prices below are for a boutique of six people that covers about 700 owners a
 
 ## 9 best CRMs for investment banking in 2027
 
-This table shows how the nine compare on access controls and yearly cost:
+This table shows how the nine compare on access controls and yearly cost. The price is for the plan a boutique would most likely start on, which isn't always the one with the access controls:
 
 ```tools
 Tool | Domain | Best for | Walls between deal teams | Price for 6 people
@@ -108,7 +108,7 @@ Affinity is the first one to consider if your bank has the budget. Six people pa
 
 [Omniscient](/) is an agentic CRM for B2B teams, and it's strongest in the years before a mandate. Your team connects Gmail or Outlook, and up to a year of emails and meetings is added to the right owner's record. New ones are added as they happen, so a banker can check who last spoke to an owner before getting in touch.
 
-On Pro, it writes up your video calls and keeps the details. If an owner mentions that his daughter might take over the business, that's on his record before your next call. You can also ask its AI agent, Otto, about anyone you cover. This example from another customer record shows the format:
+On Pro, it writes up your video calls and keeps the details. If an owner mentions that his daughter might take over the business, that's on his record before your next call. You can also ask its AI agent, Otto, about anyone you cover. Here's what one of its briefs looks like:
 
 ![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact comes with the words behind it")
 
@@ -148,6 +148,7 @@ Here are Omniscient's main features:
 
 - **Key features need Pro:** Call notes, meeting briefs and asking questions all start at $139 a seat.
 - **No formal deal walls:** Roles, field permissions and audit logs are on Enterprise, and it isn't designed around information barriers.
+- **No SOC 2 report listed:** SOC 2 is an outside auditor's report on how a company protects customer data. Omniscient's [security page](/security/) doesn't mention one, so ask about it before your compliance team starts its review.
 - **Not made for banking:** You'd set up the mandate and buyer records yourself.
 - **Shorter track record:** It's newer than most tools here, so test it with real owners first.
 

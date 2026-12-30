@@ -1,5 +1,5 @@
 {
-  "evidence_scope": "clarify.ai: home, pricing, platform, Rep, prospecting, dialer, LinkedIn, meeting recording, agents and changelog pages; pricing pages of the tools named; tryomniscient.com",
+  "evidence_scope": "clarify.ai: pricing, platform, Rep, prospecting, dialer, LinkedIn, meeting recording and changelog pages; pricing pages of the tools named; tryomniscient.com",
   "checked": "2026-12-27",
   "claims": [
     {
@@ -27,28 +27,22 @@
       "evidence": "https://tryomniscient.com/pricing/ and the product pages"
     },
     {
-      "id": "home",
-      "claim": "Homepage schedule of a day from 7:30 AM to agents at night",
-      "status": "supported",
-      "evidence": "https://www.clarify.ai/"
-    },
-    {
       "id": "plans",
-      "claim": "Free is $0 with 20,000 records and 1 campaign; Starter 250,000 records, 5 campaigns, up to 40,000 credits for $320; Growth 750,000 records, 20 campaigns, 100,000+ credits, CRM migration; on-demand credits with a spend cap; no charge for enrichment and recording",
+      "claim": "Free is $0 with 20,000 records and 1 campaign; Starter 250,000 records, 5 campaigns, up to 40,000 credits for $320, no credit rollover, chat and email support; Growth 750,000 records, 20 campaigns, 100,000+ credits, workspace agents, advanced permissions, dedicated CSM; Lead Finder, Rep, recorder and enrichment on every plan; Google, Microsoft, HubSpot and Zapier on every plan; on-demand credits with a spend cap; no charge for enrichment and recording",
       "status": "supported",
-      "evidence": "https://www.clarify.ai/pricing"
+      "evidence": "https://www.clarify.ai/pricing (re-read December 30, 2026)"
     },
     {
       "id": "rates",
-      "claim": "1 credit per imported contact and per sent campaign email; database of 100M+ prospects",
+      "claim": "1 credit per imported contact and per sent campaign email; database of 100M+ prospects in the headline (the FAQ says 175M+ people); emails go from your own Gmail or Outlook; unsubscribes apply to the whole workspace",
       "status": "supported",
-      "evidence": "https://www.clarify.ai/prospecting"
+      "evidence": "https://www.clarify.ai/prospecting (re-read December 30, 2026)"
     },
     {
       "id": "dialer",
-      "claim": "Dialer from a record or a list, calls recorded and logged; own number included, Clarify numbers use credits",
+      "claim": "Dialer from a record or a list, on web, desktop and iPhone; calls recorded, transcribed and saved with an outcome; do-not-call, calling hours and attempt limits; own number included, Clarify numbers and minutes use credits",
       "status": "supported",
-      "evidence": "https://www.clarify.ai/dialer"
+      "evidence": "https://www.clarify.ai/dialer (re-read December 30, 2026)"
     },
     {
       "id": "linkedin",
@@ -58,9 +52,9 @@
     },
     {
       "id": "recording",
-      "claim": "Records with or without a bot",
+      "claim": "Records with a bot, or without one from the Mac and Windows apps; iPhone app for in-person meetings; imports transcripts from Granola and others; Rep answers across the call library",
       "status": "supported",
-      "evidence": "https://www.clarify.ai/meeting-recording"
+      "evidence": "https://www.clarify.ai/meeting-recording (re-read December 30, 2026)"
     },
     {
       "id": "changes",
@@ -76,7 +70,7 @@
     },
     {
       "id": "example",
-      "claim": "A lab equipment supplier with two founders and a salesperson, 80 meetings and 400 new contacts; a team of 2 to 15; nine times out of ten",
+      "claim": "A lab equipment supplier with a team of three, 80 meetings and 400 new contacts; teams of about 2 to 15; double the meeting credits to allow for other work",
       "status": "example",
       "evidence": "Sample team and rule of thumb"
     },
@@ -91,6 +85,12 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "platform",
+      "claim": "Two-way sync with HubSpot and Salesforce; REST API, webhooks and MCP; changes kept in record history and can be undone",
+      "status": "supported",
+      "evidence": "https://www.clarify.ai/platform (read December 30, 2026)"
     }
   ]
 }

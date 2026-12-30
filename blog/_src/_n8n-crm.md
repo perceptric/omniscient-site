@@ -62,7 +62,7 @@ n8n Cloud is run for you. With the self-hosted version, you install n8n on your 
 | Updates, hosting and scaling | n8n handles them | You handle them |
 | A good fit if | You want to start today, or nobody on the team manages servers | You have technical help and want full control |
 
-For a first project, Cloud is the easier choice, because you can find out whether n8n suits you without managing a server. The trial includes 1,000 workflow runs. Download your workflows before it ends if you don't plan to upgrade, since n8n deletes the trial workspace afterward.
+For a first project, Cloud is the easier choice, because you can find out whether n8n suits you without managing a server. The trial includes 1,000 workflow runs. If you don't plan to upgrade, download your workflows before it ends, because n8n deletes the trial instance afterward.
 
 Self-hosting saves the subscription, but somebody has to install updates, make backups and watch the server. Choose it if you already have a person for that.
 
