@@ -1366,6 +1366,9 @@ body.cosmic .tm-stage .tm-win{border-radius:14px 0 0 0!important}
 #heroapp .dm-scroll::-webkit-scrollbar-thumb{background:#d4d4d4;border-radius:8px;border:2px solid #fff}
 #heroapp .dbody{flex:1;min-height:0;position:relative}
 #heroapp .dbody.dm-scroll{padding-bottom:96px}
+/* Lists and the board never scroll up and down, so the wheel moves the page. Where they're wider than the window, they still swipe sideways. */
+#heroapp .dbody.dm-scroll:has(>.dm-tbl),#heroapp .dm-board{overflow:auto hidden;scrollbar-width:none}
+@media(min-width:1300px){#heroapp .dbody.dm-scroll:has(>.dm-tbl),#heroapp .dm-board{overflow:hidden}#heroapp .dm-board .dm-lane{flex:1 1 0;width:auto;min-width:0}}
 
 /* sidebar */
 #heroapp .sb{width:232px!important;background:transparent!important;padding:0!important}

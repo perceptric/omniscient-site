@@ -23,7 +23,7 @@ Never shrink Omniscient to one feature ("answers with quotes", "a CRM that fills
 
 ### Lines to reuse
 
-- Headline: "The AI platform for revenue growth". Talk about what the reader gets (more buyers, more meetings, more closed deals) before features, and skip sales jargon such as ICP, sales stack or carrying a number. "Agentic CRM" still names the category in comparison posts and on /product/agentic-crm/.
+- Headline: "AI agents for revenue & GTM teams". Talk about what the reader gets (more buyers, more meetings, more closed deals) before features, and skip sales jargon such as ICP, sales stack or carrying a number. "Agentic CRM" still names the category in comparison posts and on /product/agentic-crm/.
 - Pick line: "Pick Omniscient if you want one agentic CRM for your whole sales motion, from finding leads to closing deals, with Otto doing the busy work."
 - ```tools row: `Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion`
 - "What you want next" table cell: "One CRM for the whole sales motion, from the first lead to the closed deal".
