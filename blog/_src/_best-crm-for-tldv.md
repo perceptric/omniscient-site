@@ -106,7 +106,7 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **tl;dv needs the Pro plan:** At $139 a seat, it's the most expensive option here for seven people.
+- **tl;dv needs the Pro plan:** At $139 a seat, seven people pay $973 a month, the highest total listed in this guide.
 - **No free seats:** Everyone who wants to look something up needs a paid one.
 - **No free plan:** After the 14-day trial, you'll need a subscription.
 - **No video clips:** Those stay in tl;dv, so you'll keep using it for sharing moments from a call.
@@ -151,7 +151,7 @@ Here are HubSpot's main features:
 - **A small free plan:** It covers two people, so a team of seven has to pay.
 - **A large step up for automation:** Forecasts and automatic follow-ups need Professional, from about $100 a seat plus $1,500 for onboarding.
 
-HubSpot is the best fit for most mixed teams of this size. Seven people on Starter cost $140 a month, and everyone can read the notes. If you want the CRM to act on them, look at Omniscient or Zoho CRM.
+HubSpot is a strong fit for a mixed team of this size. Seven people on Starter cost $140 a month, and everyone can read the notes. If you want the CRM to act on them, look at Omniscient or Zoho CRM.
 
 ### 3. Pipedrive
 
@@ -265,7 +265,7 @@ monday CRM is a flexible, board-based CRM from the makers of the monday.com work
 
 That suits customer success well, because most customer calls create work: an export to send, a setting to fix or a question to answer. Each item gets an owner, and the whole team can see whether it's done.
 
-It's lighter than the others on sales features, and email sequences only arrive on Pro. For a team focused on existing customers, that may not matter.
+The sales features need higher plans: two-way email starts on Standard, and email sequences on Pro. For a team focused on existing customers, that may not matter.
 
 Here are monday CRM's main features:
 
@@ -367,11 +367,11 @@ This chart shows the cost of the CRM on its own, billed yearly where there's a c
 
 ![Monthly CRM price for seven people: monday CRM $120, HubSpot $140, Close $245, Attio $250, Salesforce $700, Omniscient $973](/assets/blog/best-crm-for-tldv/seven-people.svg)
 
-Zoho CRM on Standard isn't in the chart, but it would be the lowest, at 7 × $14, or $98.
+Zoho CRM on Standard isn't in the chart, but it costs less than all of these, at 7 × $14, or $98. Pipedrive is left out because its prices couldn't be read.
 
 tl;dv is a separate cost. If all seven people have Pro, that's 7 × $18, or $126 a month.
 
-Omniscient is the most expensive for seven seats. If only the four people who sell and manage accounts need one, it's $556 a month. Each of those seats includes 1,500 verified contacts a month, so it can be a fair price if you'd also be paying for a lead database. If you don't need new leads, one of the cheaper options is a better use of your budget.
+Omniscient has the highest total in the chart. If only the four people who sell and manage accounts need one, it's $556 a month. Each of those seats includes 1,500 verified contacts a month, so it can be a fair price if you'd also be paying for a lead database. If you don't need new leads, one of the cheaper options is a better use of your budget.
 
 ## How to hand over a customer without another meeting
 
@@ -398,7 +398,7 @@ It's quick to write when the notes are easy to find, and it shows the customer t
 
 ## Which CRM is best for tl;dv?
 
-For most teams of seven, HubSpot is the best place to start. The notes go straight to the timeline, and every team can read them. If budget is your main concern, Zoho CRM costs less and tl;dv can update your deals there. monday CRM is a better match for customer success, and Pipedrive suits a team that only sells.
+For a team of seven that mixes sales and customer success, HubSpot is a good place to start. The notes go straight to the timeline, and every team can read them. If budget is your main concern, Zoho CRM costs less and tl;dv can update your deals there. monday CRM is a better match for customer success, and Pipedrive suits a team that only sells.
 
 If you want the call to update the deal and you'd like help finding new customers as well, connect tl;dv to [Omniscient](/) and try it on this week's calls.
 

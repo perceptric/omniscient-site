@@ -53,7 +53,7 @@ Taking control is different from being pushy. The aim is to guide the customer t
 
 ## A Challenger pitch, step by step
 
-Say you sell scheduling software to commercial laundries that wash for hotels. A typical pitch would start with the app. A Challenger pitch leaves the product until the end.
+Say you sell scheduling software to commercial laundries that wash for hotels. A standard pitch would start with the app. A Challenger pitch leaves the product until the end.
 
 **1. Show that you know their world.** Name the problems they already recognize, so they can see you've prepared.
 

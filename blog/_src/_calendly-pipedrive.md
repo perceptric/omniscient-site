@@ -13,7 +13,7 @@ summary: "Zapier, a Marketplace app or Pipedrive's own scheduler: how to get eve
 
 When someone books a call through Calendly, the meeting appears in your calendar, but Pipedrive won't know about it until the two are connected. Until then, someone has to add the person, the company and the meeting by hand.
 
-You can set up the connection in under an hour. This guide compares three ways to do it, gives you the setup steps for each, and includes a field map and five test bookings. It starts with the decision that affects your data most, which is what each booking should create in Pipedrive.
+You can usually set up the connection in under an hour. This guide compares three ways to do it, gives you the setup steps for each, and includes a field map and five test bookings. It starts with the decision that affects your data most, which is what each booking should create in Pipedrive.
 
 **There are three ways to connect Calendly to Pipedrive. Build a Zap in Zapier if you want to control what gets created. Install an app from the Pipedrive Marketplace, such as Outfunnel's Calendly Sync, if you'd rather map fields on one screen. Or skip Calendly and use Pipedrive's own meeting scheduler, which puts bookings on your activity calendar by itself.**
 
@@ -29,7 +29,7 @@ It helps to write this down before you open any settings. Say you install ventil
 
 If all three follow the same rule, every service check opens a new deal that was never a sales opportunity. Those deals end up marked as lost, which lowers your win rate and makes your reports harder to trust.
 
-Plan one rule for each event. Most small teams will need two or three.
+Plan one rule for each event. Two or three rules is a manageable number for a small team.
 
 ## Which way should you pick?
 
@@ -70,7 +70,7 @@ You can also connect Zapier to Claude or ChatGPT and describe the Zap in a sente
 
 A canceled meeting can leave an open deal behind, which makes your pipeline look fuller than it is. Calendly has separate triggers for a canceled invitee and for a no-show, so you can handle both.
 
-Build a second small Zap: when an invitee cancels, add a note or a "Call to rebook" activity in Pipedrive. Avoid marking the deal as lost automatically, because many people who cancel still want to talk and only need another day.
+Build a second small Zap: when an invitee cancels, add a note or a "Call to rebook" activity in Pipedrive. Avoid marking the deal as lost automatically, because someone who cancels may still want to talk and only need another day.
 
 ## Option 2: Use an app from the Pipedrive Marketplace
 
@@ -145,9 +145,9 @@ When you've finished, delete the test records so that nobody contacts them later
 
 A booking gives you a name, a time and a deal. What was said in the meeting still has to be written down, and your next step depends on it.
 
-**[Omniscient](/)** is an agentic CRM that covers that part as well. It reads your Gmail or Outlook and your calendar, and on the Pro plan it takes notes from Zoom, Google Meet and Teams calls. It then [suggests the next step and stage](/product/meetings/) with the customer's words beside each suggestion. A [booked meeting can also start a workflow](/product/workflows/), such as an alert in Slack or a first email. Pro costs $139 a seat a month, billed yearly.
+**[Omniscient](/)** is an agentic CRM that covers that part as well. It reads your Gmail or Outlook and your calendar, and on the Pro plan it takes notes from Zoom, Google Meet and Teams calls. Pro also [suggests the next step and stage](/product/meetings/) with the customer's words beside each suggestion. A [booked meeting can also start a workflow](/product/workflows/), such as an alert in Slack or a first email. Pro costs $139 a seat a month, billed yearly.
 
-![A meeting brief in Omniscient, with who is coming and what was said before](/assets/blog/product/meeting-prep.webp "A meeting brief in Omniscient, ready before the call")
+![A meeting brief in Omniscient, with who is coming and what was said before](/assets/blog/product/meeting-prep.webp "A meeting brief in Omniscient, on the Pro plan")
 
 Omniscient has no booking page, so you'd keep Calendly for that, and moving to it means changing your CRM. If Pipedrive suits you and bookings are the only gap, a Zap is a much smaller change. For a closer look at what Pipedrive does well, read the [Pipedrive review](/blog/pipedrive-review/).
 

@@ -256,7 +256,7 @@ ChatGPT is OpenAI's general AI assistant. For a deal team, it's most helpful ear
 
 You could ask how playground equipment is made, what its buyers care about, and what tends to go wrong in that kind of company. In about 20 minutes, you'd have enough background to ask better questions.
 
-Treat it as a starting point rather than a source. If it says a market is growing, find the original figure before it goes into a memo. Keep the seller's numbers out of personal accounts.
+Treat its answers as a starting point for your own research. If it says a market is growing, find the original figure before it goes into a memo. Keep the seller's numbers out of personal accounts.
 
 Here are ChatGPT's main features:
 

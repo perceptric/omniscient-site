@@ -17,7 +17,7 @@ This guide takes you through a high-ticket sale from choosing the right customer
 
 **High-ticket sales means selling something expensive enough that a wrong decision would hurt the buyer.** There's no official price where it starts. For a café it might be $5,000, and for a hospital $500,000. At that level, wanting the product isn't enough. Buyers also ask what happens if it goes badly and they were the one who recommended it.
 
-Most of the steps below help you answer that second question.
+Most of the steps below help you answer that worry.
 
 ## What changes when the price goes up
 
@@ -32,7 +32,7 @@ Say you run leadership retreats. You offer three days for a company's top twelve
 | What wins it | A clear page and a date | Trust that you've done this before |
 | Sales you need for $540,000 | 1,080 seats | 12 retreats |
 
-The last row explains the appeal: 12 sales can bring in as much as 1,080. It also shows the risk, because losing two in the same month has a real effect on your year.
+The last row explains the appeal: 12 retreats bring in as much as 1,080 workshop seats. It also shows the risk, because losing two in the same month has a real effect on your year.
 
 You need fewer conversations, and each one deserves more preparation. If you win four in ten serious talks, 12 retreats take 30 of them a year. That's about one new conversation every 12 days, which leaves you time to research each company properly.
 
@@ -77,7 +77,7 @@ kind: rows
 
 The small first step is especially useful. A paid day at $3,500 lets both sides see how they work together before the larger commitment. Charging for it matters, because people are more likely to protect the date and prepare for something they've paid for. If they go on to book the retreat, you can take the amount off the price.
 
-Be exact with your proof, and only share stories you have permission to tell. If you've run four retreats, say four. Buyers at this price usually check, and "we've run four, and here's what we changed after the second" gives them something they can believe.
+Be exact with your proof, and only share stories you have permission to tell. If you've run four retreats, say four. Buyers at this price may well check, and "we've run four, and here's what we changed after the second" gives them something they can believe.
 
 ## 4. Say the price clearly
 
@@ -127,7 +127,7 @@ PROPOSAL, 2 PAGES
    next morning.
 ```
 
-Section 5 is the one most proposals leave out. It's worth including because the CEO is likely to have the same questions, and a written answer shows you've planned for problems.
+Section 5 is easy to leave out. It's worth including because the CEO is likely to have the same questions, and a written answer shows you've planned for problems.
 
 One price is easier to approve than three packages in most cases. If you want to give a choice, offer two options and say which one you recommend and why.
 
@@ -160,7 +160,7 @@ A document for each company is enough at first. The main challenge is rememberin
 
 A CRM starts to help when you have around ten sales open at once, or when a colleague joins you and needs the same history.
 
-**[Omniscient](/product/omniscience/)** is an agentic CRM for B2B teams. Emails, meetings and calls are saved on the company's record, and on the Pro plan you can ask a question such as "What did he say about the directors?" and get his words back with the date. Before a meeting, it prepares a page on who's coming, what was said last time and what's still open. Pro costs $139 a seat a month, billed yearly.
+**[Omniscient](/product/omniscience/)** is an agentic CRM for B2B teams. Emails and meetings are saved on the company's record. On the Pro plan, it also adds call notes and prepares a page before each meeting on who's coming, what was said last time and what's still open. You can ask a question there too, such as "What did he say about the directors?", and get his words back with the date. Pro costs $139 a seat a month, billed yearly.
 
 ![A short brief on a customer in Omniscient, with the next step, the timeline and an open question, each with the customer's own sentence below it](/assets/blog/product/facts-with-quotes.webp "A customer brief in Omniscient, with the customer's own words under each point")
 

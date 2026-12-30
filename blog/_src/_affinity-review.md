@@ -164,9 +164,9 @@ If the price or the investor focus doesn't suit you, these cover different parts
 
 If you came to Affinity because it logs activity automatically, but you run a sales team, you can get that part without the fund features.
 
-[Omniscient](/) also builds its records from email, calendar and meetings, and suggests deal updates. It then covers the sales work: finding new companies, sending follow-ups and, on Pro, forecasting the quarter.
+[Omniscient](/) also builds its records from email and calendar. It then covers the sales work: finding new companies and sending follow-ups on every plan, with call notes, suggested deal updates and a forecast on Pro. Plans cost $39, $79 or $139 a seat a month, billed yearly.
 
-![A company list in Omniscient with owners, last contact and deal value filled in](/assets/blog/product/companies-list.webp "The company list in Omniscient, kept up from email and meetings")
+![A company list in Omniscient with owners, last contact and deal value filled in](/assets/blog/product/companies-list.webp "The company list in Omniscient, with owners, last contact and deal value")
 
 A Chrome extension saves people from LinkedIn and looks up their work emails, so your team can contact them without a separate lookup tool.
 

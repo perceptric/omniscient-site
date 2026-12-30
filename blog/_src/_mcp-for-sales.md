@@ -27,7 +27,7 @@ Three terms cover most of what you'll read about it:
 - **The server** is the connection on the tool's side. HubSpot, Gong and Gmail each have one.
 - **The tools** are the actions available through that connection, such as "search contacts" or "create draft".
 
-Product names vary. In Claude, the connection is called a *connector*, or a *plugin* when it comes with ready-made instructions. In ChatGPT, you'll see *plugin* and *app*. When a vendor uses one of these words about AI, it's very likely based on MCP.
+Product names vary. In Claude, the connection is called a *connector*, or a *plugin* when it comes with ready-made instructions. In ChatGPT, you'll see *plugin* and *app*. When a vendor uses one of these words about AI, there's a good chance it's based on MCP.
 
 Anthropic introduced MCP in November 2024. It has since donated the standard to a foundation under the Linux Foundation, which it set up with Block and OpenAI. That gives software companies a good reason to support it, because it isn't controlled by a single AI vendor.
 
@@ -68,7 +68,7 @@ LinkedIn wasn't in the directory on that date. If another product offers to read
 
 ## What to connect first
 
-Start with one or two tools. Each connection gives the AI more actions to choose from, and more places where a mistake is possible. This order works well for most salespeople:
+Start with one or two tools. Each connection gives the AI more actions to choose from, and more places where a mistake is possible. A sensible order looks like this:
 
 ```steps
 1. Your CRM: It holds your customers and open deals, so most questions start there.
@@ -141,6 +141,8 @@ Here are Omniscient's main features:
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
+
+Plans start at $39 a seat a month billed yearly, and Pro is $139.
 
 Omniscient makes sense if you're choosing a CRM and want lead finding, outreach and deals in one system. If you already have a CRM that works well for you, connect it to your AI app first, since that takes far less effort than switching.
 

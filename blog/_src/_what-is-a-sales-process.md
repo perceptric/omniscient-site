@@ -37,7 +37,7 @@ Start with the first two, because every team needs to know its steps and where i
 
 ## What are the 7 steps of a sales process?
 
-Most companies that sell to other companies go through something like this:
+Many companies that sell to other companies go through something like this:
 
 1. **Prospect:** You find companies that fit and the right people to talk to.
 2. **Connect:** You get a reply or a short first call.
@@ -147,7 +147,7 @@ The early steps look healthy. After the price goes out, 18 of the 24 firms drop 
 
 It would be natural to conclude that the price is too high. Before you offer a discount, read through those 18 deals. You might find that in most of them, the partner first heard about the software when the price arrived. He hadn't seen the demo or heard about the missing hours, so he had no reason to say yes.
 
-In that case, you'd change one rule: the partner has to be in the demo. It costs nothing, and next quarter's numbers will show you whether it helped.
+In that case, the rule from the table above, that the partner has seen the demo, isn't being followed. You'd ask everyone to hold the price until he has. It costs nothing, and next quarter's numbers will show you whether it helped.
 
 Keep in mind that with counts this small, a couple of deals can move the percentages a lot. Use them to decide where to look, then read the conversations to find out why.
 
@@ -180,7 +180,7 @@ A: The process is what your team does at each step. The pipeline shows which ste
 Q: Why is a sales process important?
 A: New people learn faster, important questions don't get missed, and you can see where you're losing deals. It also means that your team's knowledge stays with you when someone changes jobs.
 Q: How long should a sales process be?
-A: Four to seven steps is plenty for most teams, and it should fit on one page. If people have to search through it to find an answer, try cutting it down.
+A: Four to seven steps is a good range to aim for, and it should fit on one page. If people have to search through it to find an answer, try cutting it down.
 Q: How often should you change your sales process?
 A: Take a look every quarter and change one thing at a time, so you can tell what helped. It's also worth checking when you launch something new or start selling to a different kind of customer.
 ```

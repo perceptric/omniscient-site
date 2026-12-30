@@ -11,7 +11,7 @@ summary: "What demand generation means, how it's different from lead generation,
 
 # What Is Demand Generation? Definition and Examples
 
-At any given moment, most of the companies that could buy from you aren't looking for what you sell. When they do start looking, they'll often begin with a name they already know. Demand generation is how you become that name.
+Many of the companies that could buy from you aren't looking for what you sell right now. When they do start looking, it helps if they already know your name. Demand generation is how you become that name.
 
 This guide explains what demand generation is, how it differs from lead generation and when it's worth your time. You'll also get a weekly plan that a small team can follow, with one example company throughout: a business that sells label printers to warehouses.
 
@@ -35,7 +35,7 @@ The two work side by side, so they're easy to mix up. This table shows how their
 | Example | A free video about fixing a jammed printer | A buyer's guide with a form in front of it |
 | Sign that it works | New people already know you | Your contact list grows |
 
-Most companies need both. If you only collect leads, you can run through the people who already know you and find that fewer new ones arrive. If you only build interest, you may never learn who to follow up with.
+It helps to do both. If you only collect leads, you can run through the people who already know you and find that fewer new ones arrive. If you only build interest, you may never learn who to follow up with.
 
 A common question is whether to put something behind a form. It helps to ask which decision the content supports:
 
@@ -56,7 +56,7 @@ Someone who is comparing printers has more reason to share an address than someo
 
 ## Why talk to people who aren't buying?
 
-Because they're usually the largest part of your market. A quick calculation makes this clear.
+Because they can be a much larger group than the people who are. A quick calculation shows how that happens.
 
 Say there are 2,000 warehouses that could buy a label printer from you, and each one replaces its printer every five years, or 60 months. In a normal month, about 33 of them are looking for one.
 
@@ -166,7 +166,7 @@ In [Omniscient](/for/marketing/), an agentic CRM for B2B teams, you can also ask
 
 ## When should you do something else first?
 
-Demand generation usually takes months to show results. If you have only a few customers and need sales this quarter, contact people directly instead. You can still give one good answer in a forum each week, then add more time once sales are steady.
+Demand generation can take months to show results. If you have only a few customers and need sales this quarter, contact people directly instead. You can still give one good answer in a forum each week, then add more time once sales are steady.
 
 It's also a poor fit if only 40 companies in the world could buy from you. You can reach every one of them personally, and a direct conversation with each will teach you more than a content plan would.
 
@@ -190,11 +190,11 @@ A good first step is to think of the question you've answered most often this mo
 Q: What is demand generation?
 A: It's marketing that helps the right people notice a problem and get interested in your way of solving it, before they're ready to buy. It includes articles, videos, talks, podcasts and ads.
 Q: What is the difference between demand generation and lead generation?
-A: Demand generation gets people interested. Lead generation collects the contact details of people who already are. Most companies need some of both.
+A: Demand generation gets people interested. Lead generation collects the contact details of people who already are. The two work best together.
 Q: What are examples of demand generation?
 A: How-to videos, a monthly newsletter, talks at industry events, a useful chart that people print out, podcasts, and good answers in online groups.
 Q: How long does demand generation take?
-A: Usually several months, because you're reaching people long before they buy. Compare one quarter with the next to see if it's working.
+A: Plan for several months, because you're reaching people long before they buy. Compare one quarter with the next to see if it's working.
 Q: Who is responsible for demand generation?
 A: Usually marketing. In a small company it's often the founder, who knows the customers' questions best. Sales can help by sharing the material and passing on what people ask.
 ```

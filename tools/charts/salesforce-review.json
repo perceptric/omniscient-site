@@ -55,7 +55,7 @@
   "type": "adds",
   "label": "By edition",
   "title": "What each edition adds",
-  "desc": "What each Salesforce Sales Cloud edition adds: Free Suite has lead, account, contact and opportunity tracking; Starter Suite adds sales, service, marketing and commerce in one suite with Slack and email marketing; Pro Suite adds more customization and automation, quoting and forecasting; Core adds built-in AI, Agentforce skills, Tableau and 500,000 Flex Credits; Advanced adds enhanced security, more AI, more data capacity and 1 million Flex Credits; Max adds Agentforce for Sales, Sales Planning, Spiff, Maps and 2.75 million Flex Credits.",
+  "desc": "What each Salesforce Sales Cloud edition adds: Free Suite has lead, account, contact and opportunity tracking; Starter Suite adds sales, service, marketing and commerce in one suite with Slack and email marketing; Pro Suite adds more customization and automation, quoting and forecasting; Core adds deal and call insights, Agentforce skills, Tableau and 500,000 Flex Credits; Advanced adds enhanced security, more AI, more data capacity and 1 million Flex Credits; Max adds Agentforce for Sales, Sales Planning, Spiff, Maps and 2.75 million Flex Credits.",
   "rows": [
    {
     "name": "Free Suite",
@@ -88,7 +88,7 @@
     "name": "Core",
     "logo": "salesforce.com",
     "items": [
-     "Built-in AI",
+     "Deal and call insights",
      "Agentforce skills",
      "Tableau",
      "500K Flex Credits"

@@ -68,6 +68,12 @@
       "claim": "Emails and meetings are saved on every plan and call notes start on Pro; 14-day trial",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing and docs/omniscient-description.md (read December 29, 2026)"
+    },
+    {
+      "id": "ltv-ratio",
+      "claim": "A lifetime value to CAC ratio of at least 3:1 is often described as healthy",
+      "status": "supported",
+      "evidence": "https://www.zendesk.com/blog/customer-acquisition-cost/ (read December 30, 2026)"
     }
   ]
 }

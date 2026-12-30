@@ -21,7 +21,7 @@ Revenue operations is the work of closing those gaps. After reading this guide, 
 
 It can be a whole team, one person or a couple of hours of the founder's week.
 
-RevOps people usually spend little time with customers. They support the colleagues who do. When a salesperson opens a new lead and finds the company details, the source and the earlier emails already there, that's the result of good RevOps.
+Much of the work happens behind the scenes, in support of the colleagues who talk to customers. When a salesperson opens a new lead and finds the company details, the source and the earlier emails already there, that's the result of good RevOps.
 
 ## What does RevOps do?
 
@@ -94,7 +94,7 @@ In a small company, one person might cover three of these. That can work well, a
 
 ## When do you need RevOps?
 
-The work begins when a second person starts selling, because information that used to be in one person's head now has to be shared. A dedicated hire usually makes sense much later.
+The work begins when a second person starts selling, because information that used to be in one person's head now has to be shared. A dedicated hire can wait until the work fills most of someone's week.
 
 These signs suggest it's time to give someone the responsibility:
 
@@ -126,7 +126,7 @@ Set aside half an hour for this. When two teams report different numbers, the ca
 
 ### 3. Pick one home for your customer data
 
-People can keep the tools they like, as long as there's one place where each company and each person exists once and the other tools feed into it. For most companies, that's the CRM, the software that holds your customers and deals.
+People can keep the tools they like, as long as there's one place where each company and each person exists once and the other tools feed into it. The natural choice is the CRM, the software that holds your customers and deals.
 
 ### 4. Stop copying things by hand
 
@@ -156,7 +156,7 @@ You can also add your own fields to a company, so every team works from the same
 
 ![The Companies object in Omniscient with a list of its fields and their types](/assets/blog/product/data-model.webp "The fields on a company record in Omniscient, with room to add your own")
 
-There are limits to consider. Call notes and the forecast start on the Pro plan, and field permissions, which larger RevOps teams often need, are only on Enterprise. It's also a newer product with a shorter track record than the big CRMs.
+There are limits to consider. Call notes and the forecast start on the Pro plan, and field permissions, which can matter once many people share the same records, are only on Enterprise. It's also a newer product with a shorter track record than the big CRMs.
 
 To compare more options, see this list of [CRMs for B2B software companies](/blog/best-crm-for-b2b-saas/).
 
@@ -188,7 +188,7 @@ A: Sales ops supports the sales team. RevOps covers marketing, sales and custome
 Q: When should a company hire for RevOps?
 A: It's time when teams can't agree on basic numbers, leads wait because nobody owns them, or salespeople lose hours to admin. Until then, one person can look after it for a couple of hours a week.
 Q: Is RevOps only for software companies?
-A: No. The word is most common in software, but any business where one team finds customers and another looks after them can use it.
+A: No. The word is common in software, but any business where one team finds customers and another looks after them can use it.
 ```
 
 ```cta

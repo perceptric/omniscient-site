@@ -99,7 +99,7 @@ With that in mind, you could plan the months like this:
 | Mid-June | "Your notice date is August 1, right? Should we walk through the floors before then?" | It's time to ask |
 | July | A site visit and a price | The decision is close, so now you're selling |
 
-That's five messages or meetings in about six months, which is a comfortable pace for most people.
+That's five messages or meetings in about six months, which leaves plenty of room between them.
 
 The June message is the one to remember. It's common to keep sending helpful material and wait for the other person to raise the subject. After four months of useful messages, a direct question is reasonable, and it helps Irene avoid missing her own deadline.
 
@@ -130,7 +130,7 @@ Half a page each is fine. At one a month, six of them will last six months.
 
 ### Step 4: Decide how often to write
 
-Once a month suits most people. Write a little more often as their date gets closer, and less if it's a year away.
+Once a month is a good starting point. Write a little more often as their date gets closer, and less if it's a year away.
 
 If you have nothing useful to send one month, skip it. A gap does less harm than an email that wastes the reader's time.
 
@@ -176,7 +176,7 @@ If many people unsubscribe, read your last three emails again and check whether 
 
 ## Conclusion
 
-For most small teams, lead nurturing is a modest routine. Find out when the timing will be right, be helpful a few times before then, and ask when the day comes.
+For a small team, lead nurturing can be a modest routine. Find out when the timing will be right, be helpful a few times before then, and ask when the day comes.
 
 To begin, go through the last 20 deals you lost and pick out everyone who said some version of "not now". Work out the real date for each of them and add it to your calendar. One of those dates may be closer than you expect, and a kind, well-timed message is a lovely way to pick up the conversation.
 

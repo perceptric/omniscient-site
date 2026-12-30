@@ -19,7 +19,7 @@ This guide compares the 11 best CRMs for seed startups. For each one, you'll see
 
 ## What changes after a seed round?
 
-Before the round, the founder usually makes every sale. Afterward, someone who never met the first ten customers has to win the next hundred.
+Before the round, the founder often makes every sale. Afterward, someone who never met the first ten customers has to win the next hundred.
 
 ```graphic
 kind: rows
@@ -27,7 +27,7 @@ kind: rows
 Who sells | [= The founder] | Now it's the founder and someone who wasn't there for the first ten customers
 What you need to know | [~ Will anyone buy?] | Now it's who buys, how long it takes and why the rest say no
 Who's asking | [= Mostly you] | Now there's a board meeting every quarter with a pipeline slide
-What a mistake costs | [- An afternoon] | Now a wrong CRM costs a month of your new hire's ramp
+What a mistake costs | [- An afternoon] | Now a wrong CRM can slow down your new hire's first weeks
 ```
 
 If you haven't raised yet and only have a few customers, a spreadsheet or a free plan is enough. Our list of [CRMs for startups](/blog/best-crm-for-startups/) starts from that point.
@@ -50,7 +50,7 @@ Here are the best CRMs for seed-stage startups, with prices billed yearly:
 
 ```tools
 Tool | Domain | Best at | Free option | Price for 4 people
-Omniscient | tryomniscient.com | Handing over the founder's knowledge | 14-day trial | [$556/month, or $278 with 2 sellers](/pricing/)
+Omniscient | tryomniscient.com | Handing over the founder's knowledge | 14-day trial | [$556/month on Pro, or $278 for 2 sellers](/pricing/)
 Attio | attio.com | Your own data model | 3 seats | [$145/month](https://attio.com/pricing)
 HubSpot | hubspot.com | Familiar to every hire | 2 users | [About $80/month](https://www.hubspot.com/products/sales)
 Clarify | clarify.ai | One price for everyone | 1,000 credits | [$40/month](https://www.clarify.ai/pricing)
@@ -109,7 +109,7 @@ Here are Omniscient's main features:
 **Cons**
 
 - **No free plan:** You need a paid seat after the 14-day trial.
-- **Pro is expensive for a small team:** Four seats cost $556 a month, the highest price in the table above.
+- **Pro is expensive for a small team:** Four seats cost $556 a month, the highest of the prices shown in the table above.
 - **No phone dialer:** Startups that sell by phone should look at Close.
 
 Omniscient is a strong fit if your customer knowledge is stuck in your inbox and you need more customers soon. To control the cost, buy Pro seats only for the people who sell. Two of those are $278 a month. You could also put all four people on Email for $156, without call notes or deal updates.
@@ -166,7 +166,7 @@ HubSpot combines sales, marketing and support in one system. It's widely used, s
 
 Seed companies qualify for its startup program. [HubSpot for Startups](https://www.hubspot.com/startups) gives seed and Series A founders 90% off the first year, and you should apply before you buy.
 
-Plan for the full price at the same time. Sequences and forecasting are on Professional, from $100 a seat plus $1,500 for onboarding. For 12 people, that's $1,200 a month once the discount ends.
+Plan for the full price at the same time. Sequences and forecasting are on Professional, at $90 to $100 a seat depending on how you pay, plus $1,500 for onboarding. For 12 people, that's $1,080 to $1,200 a month once the discount ends.
 
 Here are HubSpot's main features:
 
@@ -195,7 +195,7 @@ Here are HubSpot's main features:
 - **Sales automation is on Professional:** Starter users send each follow-up by hand.
 - **Small free plan:** It covers two users and 1,000 contacts.
 
-HubSpot makes sense if you expect marketing and sales to share one system for years. Put the year-two price in your budget before you accept the discount. If you only need a pipeline for a few sellers, Salesflare or Pipedrive will cost less to keep.
+HubSpot makes sense if you expect marketing and sales to share one system for years. Put the year-two price in your budget before you accept the discount. If you only need a pipeline and follow-ups for a few sellers, Salesflare costs far less than Professional.
 
 ### 4. Clarify
 
@@ -304,7 +304,7 @@ Here are folk's main features:
 
 **Cons**
 
-- **Deals start on Premium:** Most sales teams will therefore pay $48 a user.
+- **Deals start on Premium:** A team that wants to track deals as their own records pays $48 a user.
 - **Short history on Standard:** It only shows the last 30 interactions with each person.
 - **No free plan:** You have a 14-day trial to decide.
 
@@ -315,7 +315,7 @@ folk is a good choice while most customers come through people you know. Four pe
 - **Best for:** First-time founders who want a clear list of deals
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-Pipedrive shows your deals as cards on a board, and you move them along as they get closer to signing. That simplicity is its main strength, because most people understand it at first glance.
+Pipedrive shows your deals as cards on a board, and you move them along as they get closer to signing. That simplicity is its main strength, because one look at the board tells you where every deal stands.
 
 You can also set deals to turn red when they've been in one stage for too long. That's a helpful reminder when you're hiring and selling at the same time.
 
@@ -346,7 +346,7 @@ Here are Pipedrive's main features:
 - **Shared automation limits:** Growth has 50 automations and 5 sequences for the whole company.
 - **AI writing costs more:** It starts on Premium.
 
-Pipedrive is a dependable option for a straightforward sales process. Compare prices on the Growth plan, since a sales team will need email sync. If you also want to find leads in the same tool, look at Omniscient or Lightfield.
+Pipedrive is a dependable option for a straightforward sales process. Compare prices on the Growth plan, since a sales team will need email sync. If you also want to find leads in the same tool, its prospecting tool comes with LeadBooster, from Premium.
 
 ### 8. Lightfield
 
@@ -467,7 +467,7 @@ Twenty is an open source CRM, which means the code is public. Your engineers can
 
 Hosting is optional. The cloud version costs $36 a month for four people and includes email sync and custom objects.
 
-Before you customize it heavily, think about engineering time. Hours spent on the CRM come out of the time for your product, and that's usually what the round was raised for.
+Before you customize it heavily, think about engineering time. Hours spent on the CRM come out of the time for your product, so it helps to agree on a limit first.
 
 Here are Twenty's main features:
 
@@ -503,7 +503,7 @@ Prices change a lot between 4 people and 12. Here's what a seat for everyone wou
 
 ![Monthly cost for 12 people: Clarify $40, Twenty $108, HubSpot Starter $240, Salesflare $348, Close $420, folk Premium $576, Attio Pro $969, HubSpot Professional $1,200 and Omniscient Pro $1,668](/assets/blog/best-crm-for-seed-startups/cost.svg)
 
-Omniscient Pro is the most expensive at this size, at $1,668 a month for 12 seats. Most startups wouldn't need that many, because engineers and designers rarely use a sales seat.
+Omniscient Pro is the most expensive in this chart, at $1,668 a month for 12 seats. You may not need that many, because engineers and designers can often do without a sales seat.
 
 Two sellers on Pro pay $278 a month. All 12 people on the Email plan, without call notes, would pay $468.
 
@@ -542,7 +542,7 @@ Check that your CRM can answer all four. If you have to put them together by han
 
 ## Which CRM is best for seed startups?
 
-Match the tool to how you sell. Close is best for phone sales, and folk suits introductions. Attio is a good choice for unusual data, especially with its startup discount. HubSpot makes sense if you plan to stay on it after the first year, while Clarify and Twenty are the most affordable.
+Match the tool to how you sell. Close is best for phone sales, and folk suits introductions. Attio is a good choice for unusual data, especially with its startup discount. HubSpot makes sense if you plan to stay on it after the first year, while Clarify and Twenty have the lowest prices for four people among the ones listed here.
 
 If you're handing sales over and want your inbox and calls to become history the whole team can read, consider [Omniscient](/). Begin with seats for the people who sell, and add more as you need them.
 

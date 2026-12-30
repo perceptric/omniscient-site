@@ -217,6 +217,12 @@
       "claim": "Close puts everyone in an organization on the same plan; Salesflare onboarding is free and its trial needs no card; Day AI Professional has 5 automated skill slots; Clarify pauses AI features when credits run out",
       "status": "supported",
       "evidence": "docs/blog-tool-facts.md, from https://help.close.com/account-management/plans-and-billing, https://salesflare.com/pricing, https://day.ai/pricing and https://www.clarify.ai/pricing"
+    },
+    {
+      "id": "hubspot-pro",
+      "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding; 12 seats are $1,080 to $1,200 a month",
+      "status": "math",
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, re-read December 30, 2026); 12 x 90 = 1,080, 12 x 100 = 1,200"
     }
   ]
 }

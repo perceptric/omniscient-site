@@ -253,6 +253,12 @@
       "claim": "Two people a month: folk Premium 2 x 48 = $96; Salesflare Growth 2 x 29 = $58; Copper Professional 2 x 59 = $118; HubSpot Professional 2 x 100 = $200; Close Essentials 2 x 35 = $70; Nutshell Foundation 2 x 13 = $26 and Growth 2 x 25 = $50; Nimble 2 x 29.90 = $59.80. Five leads a day for 20 working days is 100",
       "status": "math",
       "evidence": "Plan prices from each vendor's pricing page, as logged above"
+    },
+    {
+      "id": "hubspot-pro",
+      "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding; two seats are $180 to $200 a month",
+      "status": "math",
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, re-read December 30, 2026); 2 x 90 = 180, 2 x 100 = 200"
     }
   ]
 }

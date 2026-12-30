@@ -13,9 +13,9 @@ summary: "A four-week plan to get a small team onto a new CRM, what to move and 
 
 Once you've chosen a CRM, the next challenge is getting clean data into it and helping your team make the switch. A small team can do both in about four weeks.
 
-This guide gives you a week-by-week plan, a way to decide which records to move, and a checklist you can share with colleagues. The most common mistake is importing everything on day one. People then find duplicates and old entries, lose confidence and return to the spreadsheet. Moving less data, and testing it first, avoids that.
+This guide gives you a week-by-week plan, a way to decide which records to move, and a checklist you can share with colleagues. A common mistake is importing everything on day one. People then find duplicates and old entries, lose confidence and return to the spreadsheet. Moving less data, and testing it first, avoids that.
 
-**CRM implementation is the process of setting up a new CRM, moving your data into it, connecting it to your other tools and getting your team to use it.** The last part usually takes the most care, because it asks people to change how they work.
+**CRM implementation is the process of setting up a new CRM, moving your data into it, connecting it to your other tools and getting your team to use it.** The last part deserves the most care, because it asks people to change how they work.
 
 ## The four-week CRM implementation plan
 
@@ -146,11 +146,11 @@ After a month, check three things:
 
 The amount of setup depends partly on the CRM. Some need customer history entered or imported by hand. Others build it from your inbox and calendar.
 
-[Omniscient](/product/email-sync/) is an agentic CRM in the second group. You connect Gmail or Outlook and your calendar, and past emails and meetings are saved on the right people and companies. You can also [import](/integrations/) companies, people, deals and notes from HubSpot, Salesforce, Attio, Pipedrive or a CSV file, and it merges duplicates. This can make weeks two and three shorter.
+[Omniscient](/product/email-sync/) is an agentic CRM in the second group. You connect Gmail or Outlook and your calendar, and past emails and meetings are saved on the right people and companies. You can also [import](/integrations/) companies, people, deals and notes from HubSpot, Salesforce, Attio, Pipedrive or a CSV file, and it matches them with the records you already have. This can make weeks two and three shorter.
 
 ![Importing a CSV file into Omniscient, with columns matched to fields](/assets/blog/product/import-csv.webp "A CSV import in Omniscient, with each column matched to a field")
 
-It suits B2B teams that want to find leads, send outreach and manage deals in one place. It's a newer product with a shorter track record, and it doesn't include a phone dialer or bulk marketing email, so check those needs first. You'll still need to choose which records to move, whichever CRM you use.
+It suits B2B teams that want to find leads, send outreach and manage deals in one place. It's a newer product with a shorter track record, and it doesn't include a phone dialer or bulk marketing email, so check those needs first. Plans start at $39 a seat a month billed yearly, while call notes and the forecast are on Pro, at $139. You'll still need to choose which records to move, whichever CRM you use.
 
 ## Conclusion
 

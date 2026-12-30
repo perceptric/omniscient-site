@@ -5,51 +5,113 @@ target_keyword: "nimble crm review"
 meta_description: "Nimble has one plan at $29.90 a seat and a clear idea of who it's for. What's included, which extras cost more, and who's better off with another CRM."
 type: review
 topic: crm
-updated: 2026-12-27
-summary: "A review of Nimble for people whose work depends on who they know."
+updated: 2026-12-30
+summary: "What Nimble includes in its one plan, what the extras cost, its pros and cons, and who it suits."
 ---
 
 # Nimble Review (2027): Is It a Good CRM?
 
-There's a type of person who remembers that your daughter plays the cello. You met once, at a conference, eight months ago. You'd buy anything from them.
+Some businesses win work mainly through people they already know. If yours is one of them, a contact manager may be more useful to you than a sales CRM full of stages and targets. Nimble is one of the best-known tools of that kind.
 
-I'm not that person. Most of us aren't. Nimble is software for borrowing the talent: it collects your contacts from everywhere, fills in who they are, and nudges you before a good relationship turns into "we really should catch up".
+This review covers what Nimble does, its main features, the full price with extras, and the pros and cons. By the end, you should know whether to start a trial or look at something else.
 
-**Nimble is a good CRM for a small team whose work comes through people: consultants, agents, recruiters, fundraisers. There's one plan at $29.90 a seat and almost everything is in it. It's a weaker choice if you run a sales team that needs strict stages, targets and a manager's view, or if you need to find strangers in bulk.**
+It's based on Nimble's public website, read in December 2026. Its help center wasn't available to us, so a few details are marked as things to check in the trial.
 
-Two things you should know. We make a CRM called Omniscient, so we compete with Nimble. And this review is based on Nimble's public website as of December 2026, not on using it. Its help center didn't load for us, so where I couldn't check a detail, I tell you to check it in the trial.
+## Is Nimble worth it?
+
+**Yes, if you're a small team whose work comes through relationships, such as consultants, agents, recruiters or fundraisers.** There's one plan at $29.90 a seat a month billed yearly, and it includes nearly every feature.
+
+It's a weaker choice if you manage a larger sales team and need targets and detailed activity reports. It also won't build long lists of new prospects for you.
 
 ```tools
 Tool | Domain | What it is | Starting price | Best for
 Nimble | nimble.com | A contact manager for Google and Microsoft | [$29.90 per seat a month, billed yearly](https://www.nimble.com/pricing/) | Work that comes through relationships
-folk | folk.app | A light CRM for contacts and groups | [$24 per user a month, billed yearly](https://www.folk.app/pricing) | The same, with WhatsApp
+folk | folk.app | A light CRM for contacts and groups | [$24 per user a month, billed yearly](https://www.folk.app/pricing) | Relationship work with WhatsApp
 Dex | getdex.com | A personal CRM for your network | [$12 a month, billed yearly](https://getdex.com/pricing) | One person keeping in touch
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$39 per seat a month, billed yearly](/pricing/) | Finding new buyers
 ```
 
-## A week with the right customer
+## What is Nimble?
 
-Say you run a literary agency with three people. You represent forty writers. Your business is knowing which editor at which publishing house likes sea stories, who just moved from London to New York, and who still owes you an answer on the cookbook.
-
-That's a good way to look at Nimble, because each part of it lines up with a real moment.
-
-**Monday, an editor writes from a new address.** Nimble sits in your Gmail or Outlook as an add-on. You open the message and her record is there beside it, with the past emails and the notes from your colleagues.
-
-**Tuesday, you read a trade website** and see the name of a new children's editor. Nimble's browser extension, Prospector, can build a contact from the page you're on, with the company, the job and often an email address. It's made for Chrome, Safari, Edge and Firefox, and it's the feature I'd judge Nimble by.
-
-**Wednesday, you send the new novel to eleven editors.** You can do that as a group message, where each gets their own copy, or as a sequence, where a polite follow-up goes out a week later unless they've answered. Sequences used to be the sort of thing you paid double for. Here they're in the plan, and Nimble can write a first draft of one from your description.
-
-**Thursday, nothing.** That's when Nimble reminds you about the editor you marked "stay in touch, every quarter".
-
-**Friday, you ask Claude,** "who have we not spoken to about the cookbook?" Nimble connects to Claude and ChatGPT at no extra charge, and they can read your contacts and write notes back.
+Nimble is a CRM built around contacts. It gathers people from your email, calendar and the web into one shared list, fills in who they are, and reminds you to stay in touch.
 
 ![Nimble homepage](tool:nimble.com)
 
-## What speaks for it
+It connects to both Google Workspace and Microsoft 365. Deals, email sequences and workflow boards are included as well, so a small team can also use it to manage sales.
 
-### There's one plan
+## Who is Nimble for?
 
-After reading a few dozen CRM price pages, this one is like a glass of water. There's no plan where the calendar works and the email doesn't. Contacts, deals, workflows, sequences, the mobile app, the extension and the AI connection are all in.
+Nimble is a good match for:
+
+- **Small teams that rely on relationships,** where a well-timed message matters more than a high volume of outreach
+- **People who find contacts online,** on LinkedIn, trade websites or company pages
+- **Offices on Microsoft 365,** which many small CRMs support less fully than Gmail
+- **Teams that want one price,** with no plans to compare
+
+Take a literary agency with three people and forty writers. Its work depends on knowing which editor wants which kind of book, and when someone last spoke to them. That's the sort of information Nimble keeps well.
+
+## Nimble's main features
+
+These are Nimble's main features, and they're all part of the one plan:
+
+- **Prospector:** a browser extension that brings Nimble into Gmail, Outlook, social sites and the web
+- **Google Workspace and Microsoft 365 sync:** emails, calendars and contacts in one place
+- **25,000 contacts:** for the account, plus deals, tasks and pipelines
+- **AI Sequences:** automated follow-ups that Nimble can draft for you
+- **Group messages:** up to 1,000 personalized emails per user a month, with open and click tracking
+- **Workflows:** boards for any repeating process
+- **Stay-in-touch reminders:** weekly, monthly or on your own schedule
+- **Tags and saved segments:** group contacts and find them again
+- **MCP:** use Nimble from Claude and ChatGPT
+- **Support:** chat and email, plus daily live Q&A sessions
+
+### Prospector: saving contacts from the web
+
+Prospector is the feature that sets Nimble apart. When you find someone on a website, it builds a contact from the page, with their company, job and often an email address. It works in Chrome, Safari, Edge and Firefox.
+
+It also opens beside your inbox. When an editor writes to the agency, their record appears next to the message, with past emails and notes from colleagues. That saves you from searching for the history before you reply.
+
+Finding email addresses and phone numbers uses credits, so test it on the websites you use most.
+
+### Sequences and group messages
+
+You have two ways to contact several people at once. A group message sends each person their own copy of an email. A sequence sends a series and stops when someone replies.
+
+For example, the agency could send a new novel to eleven editors, with a polite follow-up a week later for those who haven't answered. Nimble can write a first draft of the sequence from a short description. Many CRMs keep sequences for a more expensive plan, so having them included is real value.
+
+### Reminders to stay in touch
+
+You can set how often you want to speak to someone, such as every month or every quarter. Nimble then reminds you when the time comes. It's a simple feature, and for relationship work it may be the one you use most.
+
+### Workflows for more than sales
+
+Nimble keeps deals and workflows separate. A workflow is a board of contacts moving through stages. The agency might have one that takes a new writer from "manuscript received" to "signed", with no sale involved.
+
+When you move someone to the next stage, Nimble can send an email, create a follow-up or start a sequence. That's helpful for onboarding, hiring or any other process you repeat.
+
+### Outlook and Teams support
+
+Nimble has an Outlook add-in for desktop and mobile, and it connects to Microsoft Teams. If your office runs on Microsoft 365, that puts it ahead of tools designed mainly for Gmail.
+
+### Claude and ChatGPT
+
+Nimble connects to both AI assistants at no extra charge. They can read your contacts and add notes, so you could ask which editors haven't been contacted about a certain book.
+
+## How much does Nimble cost?
+
+Nimble has one plan:
+
+| | Billed yearly | Billed monthly |
+|---|---|---|
+| Per seat a month | $29.90 | $35.90 |
+| Three people | $89.70 | $107.70 |
+| Trial | 14 days, no card, up to 5 people | The same |
+
+Paying yearly saves about 17%. It's sensible to pay monthly for the first two or three months, until you know the whole team will use it.
+
+### What costs extra
+
+The seat price covers the main features, and a few extras are charged separately:
 
 ```graphic
 kind: cols
@@ -66,103 +128,99 @@ col: Costs extra
 - More than 25,000 contacts
 ```
 
-It means the trial tells you the truth. What you see for 14 days is what you'd be paying for.
+- **Email marketing:** $15 a month for the company
+- **Web forms and web chat:** free for 30 days, then $12 a month
+- **Contact credits:** 25 per person a month are included, and another 100 cost $10 a month
+- **More contacts:** another 10,000 are $10 a month
+- **More storage:** 2GB per person is included, and another 10GB is $10 a month
 
-### It treats Microsoft people as equals
-
-A lot of small CRMs are built for Gmail and then polite about Outlook. Nimble has an Outlook add-in for desktop and phone, and it connects to Teams as well. If your office runs on Microsoft 365, that shortens your list of candidates, and Nimble stays on it.
-
-### Workflows aren't only for sales
-
-Nimble keeps deals and workflows apart. A workflow is a board of *people* moving through stages: a new writer from "sent us a manuscript" to "signed", or an intern from "applied" to "started". When you move someone along, Nimble can send an email, create a follow-up or start a sequence.
-
-That fits a business where half the processes don't end with an invoice.
-
-## What to watch
-
-### The one plan has little friends
-
-The seat price is simple. Around it are extras, and they add up quickly for a small team.
+For the three-person agency, newsletters, web forms and one pack of credits would bring the bill to $126.70 a month:
 
 ![Nimble for three people a month: seats $89.70, email marketing $15, web forms and chat $12, 100 extra credits $10, $126.70 in all](nimble-three.svg "Nimble's prices in December 2026, seats billed yearly")
 
-- **Newsletters** are an add-on at $15 a month for the company.
-- **Web forms and web chat** are free for 30 days, then $12 a month.
-- **Looking up emails and phone numbers** uses credits. You get 25 per person a month, so 75 for our three agents. Another 100 cost $10 a month.
-- **Contacts** stop at 25,000 for the whole account. Another 10,000 are $10 a month.
-- **Storage** is 2GB per person. Another 10GB is $10 a month. If you send manuscripts around all day, look at this one first.
+That's still a fair price for what's included. If you send large attachments every day, check the storage limit first. The included credits come to 75 a month for three people, so heavy use of Prospector may also need an extra pack.
 
-Even with the first three extras on top, that's $126.70 for three people. I wouldn't call it expensive. I'd call it a different number from the one you had in your head.
+## Nimble pros and cons
 
-### It isn't a sales manager's tool
+### Pros
 
-Nimble says so itself: it's for people who build relationships, "not for sales managers". You do get several deal pipelines, a forecast widget and reports. But if you have six salespeople and want to know on Monday who did what, look at a CRM that was built for that question, such as [Close](/blog/close-crm-review/) or [Pipedrive](/blog/pipedrive-review/).
+- **Nearly everything in one plan:** Sequences, workflows, the mobile app and the extension are included, and the trial shows you exactly what you'd be paying for.
+- **Strong contact capture:** Prospector works on almost any website, which saves a lot of typing.
+- **Full Outlook support:** There are add-ins for desktop and mobile, along with a Teams connection.
+- **Flexible workflows:** You can manage writers, partners or job applicants in the same system as your deals.
+- **AI assistants at no extra charge:** You can use your contacts from Claude or ChatGPT.
 
-### No phone of its own
+### Cons
 
-You can log calls in Nimble. For a power dialer, Nimble points to an integration with PhoneBurner, which is another company and another bill.
+- **Limited tools for sales managers:** Nimble has several pipelines, a forecast widget and reports, but it says itself that it isn't designed for sales managers.
+- **Extras add up:** Newsletters, web forms, credits, contacts and storage are all charged separately.
+- **No built-in dialer:** You can log calls, but power dialing needs PhoneBurner, which is a separate product.
+- **No cheaper seat for viewers:** The pricing page doesn't mention one, so someone who only looks up addresses pays the full $29.90.
+- **Few included lookups:** You get 25 credits per person a month, which won't go far if you prospect every day.
 
-### Everyone pays the same
+## Nimble alternatives
 
-One plan means one price. The bookkeeper who looks up an address pays $29.90 like the agent who lives in it, and Nimble's price page doesn't mention a cheaper seat for viewers.
-
-## Nimble pricing
-
-| | Billed yearly | Billed monthly |
-|---|---|---|
-| Per seat a month | $29.90 | $35.90 |
-| Three people | $89.70 | $107.70 |
-| Trial | 14 days, no card, up to 5 people | The same |
-
-Pay monthly for the first two or three months. The yearly discount is about 17%, and that's a poor reason to be stuck with a tool your colleague refuses to open.
-
-## Four things to try in the trial
-
-```steps
-1. Connect your real mailbox: See how far back the emails go on five people you've known for years.
-2. Save ten people from the web: Use the websites you really read. Count how many come with a correct email.
-3. Set three "stay in touch" reminders: Then see if you act on them. If you don't, no CRM of this kind will help.
-4. Import a messy list: A hundred contacts with doubles in them. Check how you'd merge them.
-```
-
-## Nimble or something else?
+The right alternative depends on where your next customer comes from:
 
 ```tree
 # Which one fits you?
 Where does your next customer come from?
-  People I know: How many of you are there?
-    Only me: Dex
-    A small team: Do your contacts text?
+  People you know: How many people will use it?
+    Just one: Dex
+    A small team: Do your contacts use WhatsApp?
       Yes: folk
       No: Nimble
-  People I've never met: Omniscient
+  People you haven't met: Omniscient
 ```
 
-**[folk](/blog/folk-crm-review/)** is the nearest relative. It adds WhatsApp, which matters if your editors text. Its full version, with sequences and deals, costs $48 a user, so Nimble gives you more for less on paper.
+### folk
 
-**Dex** is for one person. It's $12 a month, it reminds you and tells you about job changes, and it has no pipeline. An agent working alone may need nothing more.
+[folk](/blog/folk-crm-review/) is the most similar tool. It adds WhatsApp sync, which helps if clients prefer to text. Standard starts at $24 per user a month billed yearly, while deals and sequences need Premium, at $48. Nimble costs less if you need both.
 
-**Omniscient, our own CRM,** solves a different problem. It [finds companies and people](/product/find-leads/) that match a sentence you write, contacts them from your mailbox, and keeps the deals updated from your emails and calls. It starts at $39 a seat, with 750 verified contacts a month. If you sell to businesses you've never met, that's worth the difference. If you're a literary agency, there are only so many editors, and you already know where they have lunch. Take Nimble.
+### Dex
 
-## So, is Nimble good?
+Dex is a personal CRM for one person. It's $12 a month billed yearly, and it reminds you to keep in touch and tells you when a contact changes jobs. It has no sales pipeline, so it suits someone who works alone and doesn't need to track deals.
 
-Yes, for the person it says it's for. It has a clear idea of its customer, it puts nearly everything in one plan, and the browser extension does work that you'd otherwise do by hand.
+### Omniscient
 
-The thing I'd be honest with myself about is the habit. Nimble can tell you that it's been three months since you spoke to the editor with the cello-playing daughter. It can't make you call.
+Omniscient is an agentic CRM for B2B teams that need new buyers. You describe who you want to reach, and it [finds matching people](/product/find-leads/), emails them from your own mailbox and stops when they reply. Plans start at $39 a seat a month billed yearly, with 750 verified contacts included.
+
+It costs more than Nimble, and it doesn't send newsletters. For a literary agency with a limited number of editors to know, Nimble is the better choice.
+
+If you manage a team of salespeople, [Close](/blog/close-crm-review/) and [Pipedrive](/blog/pipedrive-review/) have more of the reports and tools you'd need.
+
+## What to check in the trial
+
+The trial lasts 14 days, so it helps to test the parts that matter most early on:
+
+```steps
+1. Connect your real mailbox: Look at five people you've known for years, and see how far back the emails go.
+2. Save ten people from the web: Use the websites you visit for work, and count how many come with a correct email.
+3. Set three stay-in-touch reminders: See whether they lead you to get in touch, because that habit is where Nimble pays off.
+4. Import a small list with duplicates: Check how easy it is to merge them before you bring in everything.
+```
+
+## Final verdict
+
+Nimble is a good CRM for the people it's designed for. It has a clear purpose, one fair price and an extension that takes care of work you'd otherwise do by hand.
+
+Choose it if your business depends on staying in touch with a few hundred or a few thousand people, especially if you use Outlook. Budget for the extras you need, which could add $37 a month for a team of three.
+
+Look elsewhere if you manage sales reps by activity, make a lot of calls or need a steady supply of new prospects. If you're still unsure, the trial is free and doesn't need a card, so try it with your own contacts and see how it feels after a week.
 
 ```faq
 Q: How much does Nimble cost?
-A: $29.90 per seat a month billed yearly, or $35.90 billed monthly. Newsletters, web forms, extra credits, contacts and storage cost more.
+A: Nimble costs $29.90 per seat a month billed yearly, or $35.90 billed monthly. Newsletters, web forms, and extra credits, contacts and storage cost more.
 Q: Does Nimble have a free plan?
 A: Its pricing page shows one paid plan and a 14-day trial, without a card, for up to 5 people.
 Q: Does Nimble work with Outlook and Gmail?
 A: Yes, both. It has an add-in for Outlook, an extension for Gmail, and it connects to Microsoft 365 and Google Workspace.
 Q: Does Nimble include email sequences?
-A: Yes, in every paid seat. Nimble can also draft a sequence from a description, and nothing is sent until you publish it.
+A: Yes, in every paid seat. Nimble can also draft a sequence from a description, and you publish it when you're ready to send.
 Q: Who should not use Nimble?
 A: Larger sales teams that need manager reports and calling, and teams that need long lists of new prospects.
 ```
 
 ```cta
-Need people you haven't met yet? Try Omniscient free for 14 days.
+Reach buyers you haven't met yet, and follow up from one CRM. Try Omniscient free for 14 days.
 ```

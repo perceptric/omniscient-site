@@ -112,8 +112,8 @@ Each message starts with something about the other person and ends with one clea
 
 A missing reply often means the person was busy, so a reminder is reasonable. Two reminders are enough for someone who doesn't know you yet.
 
-- **After four or five days:** Add something useful, such as "I have a list of common label mistakes that might help. Would you like it?"
-- **Two weeks later:** End politely with "I'll leave it here for now. If Italy becomes urgent, I'm happy to help."
+- **After four or five days:** Add something useful, such as "We keep a list of common label mistakes. Would it help if we sent it over?"
+- **Two weeks later:** End politely with "This is my last note for now. If Italy becomes urgent, we're happy to help."
 
 The second reminder doesn't ask for anything, so it leaves a good impression and makes it easy for the person to return later.
 

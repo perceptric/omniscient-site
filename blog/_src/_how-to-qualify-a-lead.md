@@ -21,7 +21,7 @@ This guide shows you which questions to ask, what a good call sounds like, and h
 
 A lead is anyone who might buy from you. Qualifying them means finding out how likely that is before you invest a lot of time.
 
-**To qualify a lead, check five things: if they're a good fit, if they have a problem you can solve, if there's money for it, who decides, and when they need it.** You can usually do it in a 15-minute call.
+**To qualify a lead, check five things: if they're a good fit, if they have a problem you can solve, if there's money for it, who decides, and when they need it.** A 15-minute call is often enough.
 
 You'll finish with a yes, a no, or a "not yet", and all three help you plan. The answer to avoid is an open-ended "maybe", because it stays in your pipeline and makes your forecast harder to trust.
 
@@ -150,7 +150,7 @@ The right choice depends on the size of the sale. For Ravi's two clinics, BANT c
 
 If you're selling to a hospital group with a purchasing department, MEDDIC is the better choice. With many people and formal steps involved, all six items help you see where the deal stands.
 
-Whichever you pick, use it as a list of what you'd like to know by the end of the call, in any order. Opening with the B in BANT, for instance, means asking about money before you've asked about the problem, and most buyers find the reverse more comfortable.
+Whichever you pick, use it as a list of what you'd like to know by the end of the call, in any order. Opening with the B in BANT, for instance, means asking about money before you've asked about the problem, and the reverse order tends to feel more comfortable.
 
 ## How do you say no to a lead?
 
@@ -176,9 +176,9 @@ Add it to the lead's record in your CRM right after the call, while the details 
 
 Use their own words where you can. "Second clinic opens in March, partner handles the money, receptionist has to like it" will tell you much more in three weeks than "9/10, hot".
 
-Some CRMs can take the notes for you. [Omniscient](/product/meetings/) writes notes from Zoom, Google Meet, and Teams calls on its Pro plan. It also fills in the budget, the decision maker, and the timing, and shows you the quote each one came from:
+Some CRMs can take the notes for you. [Omniscient](/product/meetings/) writes notes from Zoom, Google Meet, and Teams calls on its Pro plan. It also picks out the budget, the decision maker, and the timing, and shows you the quote each one came from:
 
-![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "What you learned on the call, written down while you were listening")
+![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Call notes with a summary, what was learned and the next steps")
 
 If you only have a few calls a week, a notebook works too. Set a reminder for each follow-up, since the notebook won't prompt you.
 

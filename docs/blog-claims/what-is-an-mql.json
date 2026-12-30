@@ -64,12 +64,6 @@
       "evidence": "10 + 5 = 15; 15 - 10 = 5"
     },
     {
-      "id": "visitors-picture",
-      "claim": "14 pages in 4 visits, in the picture's first row",
-      "status": "example",
-      "evidence": "Shown in assets/blog/product/website-visitors.webp"
-    },
-    {
       "id": "omniscient-no-bulk",
       "claim": "Omniscient doesn't send newsletters or other bulk marketing emails",
       "status": "supported",

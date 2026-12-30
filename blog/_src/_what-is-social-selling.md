@@ -15,7 +15,7 @@ Social selling helps you get to know future customers before you ask for a meeti
 
 This guide gives you a daily routine, sample LinkedIn messages to adapt, and a simple way to check whether the time is paying off.
 
-**Social selling is using social networks, mostly LinkedIn in B2B, to find the right people, get to know them, and be helpful in public, so that a sales conversation comes naturally later.** It's different from sending a sales pitch as soon as someone accepts your connection request, which many buyers have learned to ignore.
+**Social selling is using social networks, such as LinkedIn in B2B, to find the right people, get to know them, and be helpful in public, so that a sales conversation comes naturally later.** It's different from sending a sales pitch as soon as someone accepts your connection request, which many buyers have learned to ignore.
 
 ## Why does social selling work?
 
@@ -23,7 +23,7 @@ People are more comfortable buying from someone they know a little. If you've le
 
 It also helps when a buyer looks you up. They'll find a profile that explains what you do, and a few posts that show you understand their field.
 
-The drawback is speed, since it usually takes a few months to bring in customers. If you need sales by the end of this month, put your time into calls and emails first, and use social selling to build next season's pipeline.
+The drawback is speed, since it can take a few months to bring in customers. If you need sales by the end of this month, put your time into calls and emails first, and use social selling to build next season's pipeline.
 
 ## The four parts of social selling
 
@@ -90,7 +90,7 @@ Offer something small and useful first:
 
 The second message is about Joel's own plans, and saying yes takes him very little effort. If the photo helps, it's natural to suggest a short call next.
 
-You can move on to selling when someone mentions a problem you can solve, or asks what you do. Be direct about it: "That's something we make. Would you like to see it?" Most people appreciate a clear answer.
+You can move on to selling when someone mentions a problem you can solve, or asks what you do. Be direct about it, so they know what you're offering: "That's something we make. Would you like to see it?"
 
 ## What to measure
 
@@ -124,7 +124,7 @@ They support each other. When your company publishes something helpful, share it
 
 Once someone becomes a real prospect, add them to the place where your team keeps customers, with a line about what you discussed. You can do this by hand in any CRM.
 
-The [Omniscient Chrome extension](/product/chrome-extension/) lets you save someone while you're on their LinkedIn profile, and it shows whether they're in your CRM already. If you're planning a comment, a message and then an email, its [outreach](/product/outreach/) feature sends the emails and lists the LinkedIn steps for you to do yourself. It can also send connection requests and messages from your own account. One LinkedIn account is included from the Multichannel plan, and it's a paid extra on the Email plan.
+The [Omniscient Chrome extension](/product/chrome-extension/) lets you save someone while you're on their LinkedIn profile, and it shows whether they're in your CRM already. If you're planning a comment, a message and then an email, its [outreach](/product/outreach/) feature sends the emails and lists the LinkedIn steps for you to do yourself. It can also send connection requests and messages automatically from your own account, though LinkedIn's rule on automation is a good reason to think that through first. One LinkedIn account is included from the Multichannel plan, and it's a paid extra on the Email plan.
 
 For social selling, it's better to write the LinkedIn messages yourself. The approach relies on a personal connection, and you'll notice details that a prepared message would miss.
 
@@ -142,11 +142,11 @@ A: It's using social networks such as LinkedIn to find potential customers, get 
 Q: What is an example of social selling?
 A: A packaging seller comments on a jam maker's posts for a few weeks, then offers a photo that shows a common problem with the pouches the jam maker is planning to use.
 Q: Is social selling only for LinkedIn?
-A: No. LinkedIn is the usual place for B2B, but it works wherever your customers talk, such as Instagram for restaurants or a forum for engineers.
+A: No. LinkedIn is a common place to start in B2B, but it works wherever your customers talk, such as Instagram for restaurants or a forum for engineers.
 Q: How long does social selling take to work?
-A: Usually a few months, because you're building familiarity. Use it next to calls and emails, which bring faster results.
+A: Plan for a few months, because you're building familiarity. Use it next to calls and emails, which bring faster results.
 Q: How much time should you spend on social selling?
-A: About 20 minutes a day is enough. Doing a little each day works better than an afternoon once a month.
+A: About 20 minutes a day is enough. A little each day keeps your name familiar, which is harder to do with one afternoon a month.
 ```
 
 ```cta

@@ -19,7 +19,7 @@ This guide gives you that order, along with spreadsheet formulas you can copy an
 
 ## What counts as dirty CRM data?
 
-Six problems cover most of it, and some cost you more than others:
+Look for these six problems first, since some cost you more than others:
 
 | Problem | What it looks like | What it costs you |
 |---|---|---|
@@ -76,7 +76,7 @@ Do this before you correct any contact details, because it cuts the number of re
 
 Filter for contacts who had no activity in three years and were never customers. Look through the first page for anyone important, then archive the group. Do the same for contacts whose email has bounced and who have no phone number.
 
-Archiving is safer than deleting. In most CRMs, deleting a contact also removes the notes and emails attached to it. If your CRM has no archive, create a status called "Inactive" and hide it from your views.
+Archiving is safer than deleting. In many CRMs, deleting a contact also removes the notes and emails attached to it. If your CRM has no archive, create a status called "Inactive" and hide it from your views.
 
 ![3,140 contacts become 1,855 after archiving 640 with no activity for three years and 290 with dead email addresses, and merging 355 duplicates](contacts.svg)
 
@@ -88,7 +88,7 @@ Start with companies and move on to people. When two company records become one,
 
 For each pair, keep the record with the longest history and the right email address. Match by email whenever you can, because two different people may share a name.
 
-Take extra care with pairs that match only by name, since a merge can't be undone in most CRMs. HubSpot, Pipedrive and Attio each have their own merge screens, and they'll suggest some of the pairs for you.
+Take extra care with pairs that match only by name, since a merge can't be undone in HubSpot, Pipedrive or Attio. All three have their own merge screens, and they'll suggest some of the pairs for you.
 
 ## 4. Fix the fields you use
 
@@ -178,6 +178,8 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
+Plans start at $39 a seat a month billed yearly, and Pro is $139.
+
 It's a good fit for B2B teams that want one system for finding leads and managing deals. It's a newer product with a shorter track record, and it has no phone dialer. If you like your current CRM and only need cleaner records, its own data tools or a separate enrichment tool will take less effort than switching. You'll also still need someone to decide which old deals to close.
 
 ```try
@@ -198,11 +200,11 @@ If you can't spare a full day, set aside one hour this week for your overdue dea
 
 ```faq
 Q: How often should you clean a CRM?
-A: A full cleanup once or twice a year is enough for most small teams, with 15 minutes of checks each week. Add a short review after every large import, since imports often bring in duplicates and blanks.
+A: For a small team, plan a full cleanup once or twice a year, with 15 minutes of checks each week. Add a short review after every large import, since imports often bring in duplicates and blanks.
 Q: What should you clean first?
-A: Open deals with a close date in the past. There are usually few of them, they affect your forecast, and you'll see the difference the same day.
+A: Open deals with a close date in the past. There are fewer of them than contacts, they affect your forecast, and you'll see the difference the same day.
 Q: Should you delete old contacts?
-A: Archive them if you can, because deleting usually removes the notes and emails too. Keep a record of anyone who asked not to be contacted. If someone asks you to erase their personal data, treat it as a legal request and handle it separately.
+A: Archive them if you can, because deleting can remove the notes and emails too. Keep a record of anyone who asked not to be contacted. If someone asks you to erase their personal data, treat it as a legal request and handle it separately.
 Q: Can AI clean a CRM?
 A: It can do parts of the work, such as spotting likely duplicates, tidying formats and finding missing details in old emails. A person should decide which deals are over, and whether to merge records that match only by name.
 Q: Who should be responsible for CRM data?

@@ -86,7 +86,7 @@ Say a studio owner posts, "Does anybody understand tax on Steam income?" Here ar
 
 | Weak reply | Better reply |
 |---|---|
-| "Bookkeeper for game studios here. Check my profile!" | "Start with your sales report: does it show the amount before or after Valve's share? It's easy to record the wrong one. If you tell me your country, I can say which form comes next." |
+| "Bookkeeper for game studios here. Check my profile!" | "Start with your sales report: does it show the amount before or after Valve's share? It's easy to record the wrong one. Which country are you in? The next form depends on that." |
 
 The better reply gives the person something they can use, then asks for one detail that keeps the conversation going. Other people with the same question can read it too, so a single good answer may bring in more than one lead.
 

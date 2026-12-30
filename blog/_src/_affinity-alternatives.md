@@ -264,7 +264,7 @@ Here are Omniscient's main features:
 
 - **Finds new customers too:** Lead lists with verified work emails are on every plan, so you may not need a separate contact database.
 - **Outreach and pipeline together:** Emails, replies and deals stay on one record from the first message.
-- **Low starting price:** Email covers lists, outreach and the pipeline board for $39 a seat a month.
+- **Outreach on the first plan:** The Email plan covers lists, outreach and the pipeline board for $39 a seat a month.
 
 **Cons**
 

@@ -19,7 +19,7 @@ This guide explains why that happens and what it costs. You'll also learn how to
 
 ## How fast does data decay?
 
-The figure you'll see most often comes from [HubSpot](https://www.hubspot.com/database-decay). It says email marketing databases degrade by about 22.5% a year, based on MarketingSherpa research that found 2.1% a month. That research is more than ten years old, and your industry may be faster or slower, so treat it as a rough guide.
+One widely quoted figure comes from [HubSpot](https://www.hubspot.com/database-decay). It says email marketing databases degrade by about 22.5% a year, based on MarketingSherpa research that found 2.1% a month. That research is older, and your industry may be faster or slower, so treat it as a rough guide.
 
 Here's what 2.1% a month would do to a list of 1,000 contacts that nobody updates:
 
@@ -36,7 +36,7 @@ Outdated records are hard to spot because they look the same as accurate ones. T
 
 ## What causes data decay?
 
-Most of it comes from ordinary changes at the companies you sell to:
+Much of it comes from ordinary changes at the companies you sell to:
 
 | What changes | What it does to your records |
 |---|---|
@@ -110,7 +110,7 @@ A note such as "Checked on January 14" shows your team how far to trust a record
 
 Checking a few hundred contacts by hand twice a year is a lot of work, and it's often the first task to slip in a busy month. Beyond that size, a tool that looks contacts up again and flags changes is usually worth paying for.
 
-In [Omniscient](/product/clean-data/), missing details get filled in and duplicates are merged, with an undo option if a merge was wrong. It also shows you [when a contact changes jobs](/product/prospecting/). Synced emails and meetings are saved on the right person's record, so a message about someone leaving is easy to find later. If you're happy with your current CRM, look for a data enrichment tool that connects to it instead of switching.
+In [Omniscient](/product/clean-data/), missing details get filled in, and you can merge duplicates, with an undo option if a merge was wrong. It also shows you [when a contact changes jobs](/product/prospecting/). Synced emails and meetings are saved on the right person's record, so a message about someone leaving is easy to find later. If you're happy with your current CRM, look for a data enrichment tool that connects to it instead of switching.
 
 ![A list of people in Omniscient with job titles, companies and contact details](/assets/blog/product/people-list.webp "A list of people in Omniscient with their titles, companies and contact details")
 

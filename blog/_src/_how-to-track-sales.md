@@ -15,7 +15,7 @@ Your bank balance shows the sales you've already made. To see what's likely to c
 
 This guide helps you set that up in one spreadsheet. You'll get the columns to use, four formulas to copy, a way to work out how much activity you need, and a short weekly routine. It also covers when it makes sense to move to a CRM.
 
-**To track sales, keep one list with a row for every possible order, note the stage, the value and the next step, and check it once a week. Count a few activities as well, such as first contacts and quotes, because they tell you what next month looks like.** A spreadsheet is a good place to start, and it's free.
+**To track sales, keep one list with a row for every possible order, note the stage, the value and the next step, and check it once a week. Count a few activities as well, such as first contacts and quotes, because they tell you what next month looks like.** A spreadsheet is a good place to start, because it's quick to set up and costs little or nothing.
 
 - Ten columns are enough.
 - Four numbers tell you if you're on course.
@@ -106,7 +106,7 @@ Look at the quality of the activity as well as the amount. If contacts are the o
 
 ## Step 5: Update the sheet at the same moment each day
 
-A tracker is only useful when it's current, and keeping it up to date is the hard part for most teams. Linking it to something you already do makes it easier.
+A tracker is only useful when it's current, and keeping it up to date is often the hard part. Linking it to something you already do makes it easier.
 
 The best moment is right after each call. Change the stage, write the next step and add a date, which takes about 30 seconds. If that doesn't suit your day, choose a fixed time, such as 4:45 every afternoon, and update everything at once.
 
@@ -152,7 +152,7 @@ At that point, a CRM can do the same job with less typing. Your stages, next ste
 ```graphic
 kind: cols
 # What changes when you move
-col: Spreadsheet | [= Free]
+col: Spreadsheet | [= Free or low cost]
 + Set up in half an hour
 + You can change anything
 - Knows only what you type in
@@ -164,11 +164,11 @@ col: CRM | [= Paid, mostly]
 - Costs money every month
 ```
 
-**[Omniscient](/product/agentic-crm/)** is an agentic CRM for teams that sell to other businesses. Emails and meetings land on each customer's record without being logged by hand, and you can bring your companies and contacts over as a CSV file. On the Pro plan, it suggests stage and next step changes from what the customer wrote or said. You can also ask it a question from step 1 directly, such as "Which quotes haven't had an answer in two weeks?"
+**[Omniscient](/product/agentic-crm/)** is an agentic CRM for teams that sell to other businesses. Emails and meetings land on each customer's record without being logged by hand, and you can bring your companies and contacts over as a CSV file. On the Pro plan, it suggests stage and next step changes from what the customer wrote or said, and you can ask it a question from step 1 directly, such as "Which quotes haven't had an answer in two weeks?"
 
 ![A CSV file being imported into Omniscient, with each column matched to a field](/assets/blog/product/import-csv.webp "Importing a CSV file into Omniscient, with each column matched to a field")
 
-Plans start at $39 a seat a month, billed yearly, and Pro is $139. For two people with a handful of open deals, the spreadsheet above costs nothing and does the job well.
+Plans start at $39 a seat a month, billed yearly, and Pro is $139. For two people with a handful of open deals, the spreadsheet above costs little or nothing and does the job well.
 
 Omniscient tracks deals with other businesses, so it isn't made for counting daily shop sales. A point-of-sale system or your online shop's own reports will suit that better. To compare more options, see the guide to [CRMs for startups](/blog/best-crm-for-startups/).
 

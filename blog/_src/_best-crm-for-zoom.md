@@ -228,7 +228,7 @@ Here are Capsule's main features:
 - **Small free plan:** It stops at 250 contacts and one pipeline.
 - **Email sync costs more:** It starts on Growth, at $36 per user.
 
-Capsule is a sensible pick if AI Companion is already part of your Zoom account and you want an uncomplicated CRM. Before you pay, ask which Capsule plan includes the Zoom connection. If you want deal fields updated from the call, look at Omniscient or Pipedrive.
+Capsule is a sensible pick if AI Companion is already part of your Zoom account and you want an uncomplicated CRM. Before you pay, ask which Capsule plan includes the Zoom connection. If you also want deal fields updated from the call, choose a tool that suggests those changes for you.
 
 ### 5. Close
 
@@ -305,10 +305,10 @@ Here are HubSpot's main features:
 **Cons**
 
 - **Transcription is off at first:** Someone has to switch it on before your first recorded call.
-- **Automated follow-ups cost more:** Sequences and forecasting need Professional, from $100 a seat plus $1,500 for onboarding.
+- **Automated follow-ups cost more:** Sequences and forecasting need Professional, at $90 to $100 a seat depending on how you pay, plus $1,500 for onboarding.
 - **Larger than some teams need:** If you only want call notes, most of the platform will go unused.
 
-HubSpot is a safe long-term choice if marketing or support will share the CRM. Three people on Professional pay from $300 a month, plus the onboarding fee. A sales team that only wants its demos written up can do that for less with Clarify.
+HubSpot is a safe long-term choice if marketing or support will share the CRM. Three people on Professional pay $270 to $300 a month, plus the onboarding fee. A sales team that only wants its demos written up can do that for less with Clarify.
 
 ### 7. Nutshell
 
@@ -386,7 +386,7 @@ Here are Pipedrive's main features:
 - **Automations also start on Growth:** Lite users have to set each reminder themselves.
 - **Sequences are shared:** Growth allows 5 for the whole company.
 
-Pipedrive is a good fit for a team that wants a clear list of deals and practical help with meetings. Use the trial to run Nova on a few real demos. If you need the CRM to find new leads for you too, compare it with Omniscient.
+Pipedrive is a good fit for a team that wants a clear list of deals and practical help with meetings. Use the trial to run Nova on a few real demos. Teams that depend on email sync or automations should price Growth, because Lite has neither.
 
 ### 9. Day AI
 

@@ -40,7 +40,7 @@ The term is broad, so it helps to split it into six parts:
 
 A CRM is the software where you keep your customers, deals, and conversations.
 
-It's common to put most of the effort into content, because finished documents are easy to count. A report that lists 40 new slides looks productive, but it doesn't tell you whether those slides helped anyone sell.
+It's easy to put most of the effort into content, because finished documents are easy to count. A report that lists 40 new slides looks productive, but it doesn't tell you whether those slides helped anyone sell.
 
 Coaching is harder to count and often more useful. If you have one free hour a week, consider spending it there. Reviewing a real call for half an hour with an experienced colleague gives a new person feedback on their own conversations, which a slide can't do.
 
@@ -115,7 +115,7 @@ Those figures can't prove the page caused the change. The market may have been s
 
 ## Who is responsible for sales enablement?
 
-Larger companies may have a sales enablement manager or a whole team. In smaller ones, the job usually falls to whoever runs sales, with some help from marketing.
+Larger companies may have a sales enablement manager or a whole team. In smaller ones, the job often falls to whoever runs sales, with some help from marketing.
 
 If marketing and sales share the work, ask a salesperson to write the first draft. They know which questions customers ask and the words they use. Marketing can then edit the text and design the page. Working in that order makes it more likely that the finished document matches real conversations and gets sent.
 
@@ -141,7 +141,7 @@ Take the summary before a call. Your salesperson should know who they're meeting
 
 ![A meeting brief in Omniscient with who's attending, where the deal stands and what to ask](/assets/blog/product/meeting-prep.webp "Who's coming, what's still open, and what to ask")
 
-You can [ask it questions](/product/ask-ai/) too. If a hospital brings up bacteria and you'd like to know what a colleague told the last one, you can ask and get the answer with the quote it came from.
+Pro also lets you [ask it questions](/product/ask-ai/). If a hospital brings up bacteria and you'd like to know what a colleague told the last one, you can ask and get the answer with the quote it came from.
 
 It doesn't replace coaching, and it has no rep scorecards or coaching view. Plan to sit down with your newer people every week as well. Someone who listens to the call with them can point out habits, such as talking for too long before asking a question, and suggest what to try next time.
 
@@ -166,7 +166,7 @@ A: It's helping salespeople sell better by giving them training, coaching, usefu
 Q: What are examples of sales enablement?
 A: A 30-day plan for new hires, a one-page answer to a common question, shared email templates, weekly call reviews, and a CRM that shows what happened with each customer.
 Q: Who owns sales enablement?
-A: In larger companies, a dedicated manager or team. In smaller ones, it's usually the sales manager or founder, with help from marketing and the most experienced salespeople.
+A: In larger companies, a dedicated manager or team. In smaller ones, it's often the sales manager or founder, with help from marketing and the most experienced salespeople.
 Q: What is the difference between sales enablement and sales training?
 A: Training is one part of enablement. Enablement also includes coaching, content, information about customers and the tools salespeople use.
 Q: How do you measure sales enablement?

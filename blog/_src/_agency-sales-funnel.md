@@ -42,7 +42,7 @@ Plan for three sources, so a slow month in one doesn't leave you without leads.
 
 ### Referrals: about four of the ten
 
-Referrals are often an agency's best leads, because the trust is already there. Even satisfied clients rarely think to recommend you, though, so it's worth asking them directly.
+Referrals are often an agency's best leads, because the trust is already there. Even satisfied clients may not think to recommend you, though, so it's worth asking them directly.
 
 A good moment is about three weeks after a site goes live, when the client has seen early results and the project is still fresh:
 

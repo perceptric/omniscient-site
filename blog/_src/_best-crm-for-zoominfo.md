@@ -130,9 +130,9 @@ Here are HubSpot's main features:
 
 **Pros**
 
-- **Enrichment and duplicate handling:** You get the clean-up features that most smaller CRMs lack.
+- **Enrichment and duplicate handling:** You get the clean-up features that ZoomInfo doesn't list for the smaller CRMs here.
 - **One set of records:** Marketing and sales work from the same data.
-- **Manageable without a full-time admin:** A sales manager can usually look after it alongside other work.
+- **Manageable without a full-time admin:** A sales manager can look after a simple setup alongside other work.
 - **A low starting price:** Ten people on Starter pay $200 a month.
 
 **Cons**
@@ -141,7 +141,7 @@ Here are HubSpot's main features:
 - **An onboarding fee:** Professional adds $1,500, paid once.
 - **No built-in ZoomInfo app:** Reps work from an extension in a side panel.
 
-HubSpot is the best match for most teams of ten. Start on Starter at $200 a month, and move to Professional when you need automatic follow-ups. Companies with complex approval rules may outgrow it and prefer Salesforce.
+HubSpot is a strong match for a team of ten. Start on Starter at $200 a month, and move to Professional when you need automatic follow-ups. Companies with complex approval rules may outgrow it and prefer Salesforce.
 
 ### 3. Omniscient
 
@@ -234,7 +234,7 @@ Here are Dynamics 365's main features:
 
 - **The entry plan is limited:** Copilot and forecasting aren't on the $65 plan.
 - **Annual payment:** You commit for a year.
-- **Setup often needs outside help:** Many teams will want a Microsoft partner for the first few weeks.
+- **Setup takes planning:** If nobody on your team knows Microsoft's business apps, budget for a partner's help.
 
 Dynamics 365 is the best choice for a Microsoft company that relies on ZoomInfo. Ten people pay $650 a month on Sales Professional or $1,050 on Sales Enterprise. If your team uses Google Workspace, HubSpot is an easier match.
 
@@ -317,7 +317,7 @@ Zoho CRM suits a team with a tight budget and someone who can spend time on setu
 
 Attio is a customizable CRM that creates and fills in records from your email and calendar. Reps can send people to it from ZoomInfo, and so can ZoomInfo's own AI agents.
 
-The connection is newer than the others. The browser extension doesn't match people in Attio yet, and ZoomInfo's page invites customers to request it.
+The connection does less than most of the others. The browser extension doesn't match people in Attio yet, and ZoomInfo's page invites customers to request it.
 
 Attio also fills in company and contact details on every plan, which could reduce how much data you need to buy. Before your renewal, take 20 companies and compare what Attio finds with what ZoomInfo gives you.
 
@@ -386,7 +386,7 @@ This is the CRM cost per month for a team of ten:
 
 ![Monthly CRM price for ten people: monday CRM $120, HubSpot Starter $200, Attio $355, Omniscient $390, Dynamics 365 $650, Salesforce Pro Suite $1,000](/assets/blog/best-crm-for-zoominfo/ten-people.svg)
 
-Zoho CRM on Standard isn't in the chart. It would come second lowest, at $140 a month.
+Zoho CRM on Standard isn't in the chart. It costs $140 a month, just above monday CRM. Pipedrive is left out too, because its prices couldn't be read.
 
 ZoomInfo's Starter packages begin at $3,000 a year, which is $250 a month. Yours may cost more, depending on what you've added.
 
@@ -412,7 +412,7 @@ Step five is the one that protects your team's work. Without it, an automatic up
 
 If ZoomInfo is at the center of how you sell, choose Salesforce, or Dynamics 365 if your company runs on Microsoft. Both have the app, the enrichment and the clean-up.
 
-For most teams of ten, HubSpot is the better balance. It handles duplicates and doesn't need a dedicated administrator. Pipedrive and Zoho CRM cost less in time or money, as long as you're ready to manage duplicates yourself.
+If nobody on your team runs the CRM full time, HubSpot is the better balance. It gets the enrichment and the duplicate handling, and it asks for less upkeep. Pipedrive and Zoho CRM cost less in time or money, as long as you're ready to manage duplicates yourself.
 
 If only one or two people use ZoomInfo, compare it with [Omniscient](/) before you renew. The 14-day trial includes 300 verified contacts, so you can search for the same people in both and see which results you prefer.
 

@@ -167,7 +167,7 @@ Once a week, take ten minutes and ask these four questions about your deals:
 3. Does the amount come from a real quote?
 4. Could they still sign by the date we wrote down?
 
-With five deals, a spreadsheet is fine for this. With fifty, a CRM will save you time. It's software that keeps your customers and deals in one place, and most show a pipeline board with one column for each stage. Here's how that looks in [Omniscient](/product/ask-ai/), where the total value sits at the top of each column:
+With five deals, a spreadsheet is fine for this. With fifty, a CRM will save you time. It's software that keeps your customers and deals in one place, and many show a pipeline board with one column for each stage. Here's how that looks in [Omniscient](/product/ask-ai/), where the total value sits at the top of each column:
 
 ![The pipeline board in Omniscient with deals in columns and the value of each](/assets/blog/product/pipeline-board.webp "Add up the column totals in the pipeline board, and you have the top half of the formula")
 

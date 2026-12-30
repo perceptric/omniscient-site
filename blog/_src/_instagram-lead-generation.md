@@ -5,161 +5,163 @@ target_keyword: "instagram lead generation"
 meta_description: "How to get leads from Instagram: fix your profile, post what buyers ask about, start conversations in messages, run lead ads and follow up before they forget."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "Turn Instagram followers into inquiries: profile, posts, messages, lead ads, and a follow-up that happens the same day."
 ---
 
 # Instagram Lead Generation: A Practical Guide (2027)
 
-Inês makes plates. Thick, slightly wonky, sea-green plates that make a tomato salad look expensive. She has 9,400 followers, and most of them are other people who make plates.
+A large following on Instagram doesn't always bring in customers. To get leads, your profile and posts need to speak to people who buy, and there has to be an easy way for them to start a conversation with you.
 
-What she needs is restaurants. One restaurant orders 120 plates, breaks some, and orders again. Nine thousand potters order nothing, although they're very nice in the comments.
+This guide shows you how to set that up in four steps, with sample messages you can adapt. It also covers when lead ads are worth paying for, how to work out what a new customer costs, and a weekly routine that takes two hours.
 
-That's the trouble with Instagram for business. It's easy to be liked and quite hard to be hired, and the two need different things.
+**Instagram lead generation works in four steps: a profile that says who you help and how to reach you, posts that answer what buyers ask, a real conversation in messages, and moving that conversation to a place where you can follow up. Add lead ads once you know which offer people respond to, and measure success by inquiries.**
 
-**Instagram lead generation works in four steps: a profile that says who you help and how to reach you, posts that answer what buyers ask, a real conversation in messages, and moving that conversation to a place where you can follow up. Add lead ads once you know which offer people respond to. Count inquiries, not followers.**
+The examples follow Inês, a potter who makes plates for restaurants. She has 9,400 followers, but most of them are other potters. A single restaurant orders 120 plates and comes back for replacements, so a few of the right followers would be worth more to her than thousands of others.
 
-## Is Instagram the Right Place for You?
+## Is Instagram the right place for you?
 
-It is if your work can be seen, or if your buyers spend their evenings there. Restaurants, shops, hotels, salons, wedding planners, architects, gyms: yes. Buyers of payroll software for hospitals: they're on Instagram too, looking at dogs, and they'd like to be left alone.
+Instagram suits businesses whose work can be shown in a picture, and those whose buyers use the app for ideas. Restaurants, shops, hotels, salons, wedding planners, architects and gyms are good examples. If you sell something like payroll software to hospitals, LinkedIn or email is usually a better place to start.
 
-A simple test: ask your last ten customers whether they'd looked at your Instagram before they called. If six say yes, it's working for you already and you should do more. If nobody has, spend your week elsewhere.
+You can test this with your last ten customers. Ask each one whether they looked at your Instagram before they contacted you. If six say yes, it's already helping and deserves more of your time. If none did, another channel is probably a better use of your week.
 
-## Step 1: Make the Profile Do Its Job
+## Step 1: Make your profile clear to buyers
 
-Somebody sees one of your posts, taps your name, and gives you about three seconds.
+A visitor decides within seconds whether your profile is relevant to them. Say who you help, what you offer and how to take the next step.
 
 ```graphic
 kind: table
-# The same potter, twice
+# One potter's profile, before and after
 Part | Before | After
-Name | inês.ceramica | Inês · Plates for restaurants
-Text | Handmade with love. Porto. Dreamer | Tableware for restaurants and small hotels. From 40 pieces, 5 weeks. Free sample plate
+Name | inês.ceramica | Inês, plates for restaurants
+Text | Handmade ceramics from Porto | Tableware for restaurants and small hotels. From 40 pieces, 5 weeks. Free sample plate
 Link | Homepage | "Ask for a sample plate"
-Pinned posts | A sunset, a kiln, a cat | A restaurant table, how ordering works, what happens when one breaks
+Pinned posts | Three recent photos | A restaurant table, how ordering works, how to replace broken pieces
 ```
 
-The second one costs her some charm and gets her restaurants. The cat can stay in the stories.
+The second version tells a restaurant owner the minimum order, the delivery time and how to try a plate. That answers the first questions before anyone has to ask.
 
-Use a business account too, since that's the kind Instagram [made for companies](https://help.instagram.com/502981923235522) with business tools and controls. If you still run your company from a personal profile, change that first.
+Use a business account as well, since it's the kind Instagram [made for companies](https://help.instagram.com/502981923235522), with business tools and controls. If you still run your company from a personal profile, change that first.
 
-## Step 2: Post What Buyers Ask
+## Step 2: Post answers to buyers' questions
 
-Potters want to see glaze. Restaurant owners want to know if the plates survive the dishwasher.
+Other potters like to see glazing techniques. Restaurant owners want to know whether the plates stack and what happens when one breaks.
 
-Write down the last ten questions customers asked you by phone. Each one is a post:
+Write down the last ten questions customers asked you by phone or email. Each one can become a post:
 
-- "Do they stack?" A video of 30 plates stacked, with a hand giving them a push.
-- "What if we break five?" How reordering works, and how long the color stays available.
-- "What do they cost?" At least a range. If you hide it, people assume it's worse than it is.
-- "Who else uses them?" A customer's table on a Friday night. Ask permission and name them. They'll share it.
+- **"Do they stack?"** Show a video of 30 plates in a stack, so people can see how stable they are.
+- **"What if we break five?"** Explain how reordering works and how long you keep a color available.
+- **"What do they cost?"** Give at least a price range. Without one, some buyers will assume it's over their budget and leave.
+- **"Who else uses them?"** Show a customer's table during service. Ask for permission and name the restaurant, because they may share the post too.
 
-That last kind is worth the most, because a restaurant's followers include other restaurant people.
+The last kind is especially valuable, since other people who work in restaurants may follow that customer.
 
-Two or three posts like that a week is plenty. And end them with something a person can do: "Send me a photo of your table and I'll tell you which size fits." Hardly anyone takes up "contact us for more information". Lots of people like sending a photo.
+Two or three posts like these a week is enough. End each one with a small request that's easy to act on, such as "Send me a photo of your table and I'll tell you which size fits." It gives people a clearer first step than "contact us for more information".
 
-## Step 3: Start Conversations
+## Step 3: Start conversations
 
-This is where most of the leads come from, and where most businesses are waiting politely for others to go first.
+Many leads begin with a message, and it helps to write first when someone looks like a good fit.
 
-**When someone reacts, look at who it is.** A new follower with "chef" in the bio is a better use of five minutes than another post. Go and see their restaurant. If it fits, write.
+**When someone new follows you, see who they are.** If their bio says "chef", look at their restaurant. If your product would suit it, send a personal message:
 
-> Hi Duarte, thanks for following. I looked at your menu and now I'm hungry. What do you serve the octopus on at the moment? I have a wide, flat plate I think would suit it, and I can send you one to try.
+> Hi Duarte, thank you for following. I looked at your menu, and the octopus sounds wonderful. What do you serve it on at the moment? I make a wide, flat plate that could suit it, and I'd be glad to send you one to try.
 
-**When someone asks for the price in a comment, answer there and then write to them.** A public "it depends, sent you a message" tells everyone else that you're expensive and shy about it.
+**When someone asks for a price in a comment, answer there first.** Other readers may have the same question, so give the range in public and then offer the details in a message.
 
-**When you find a place you'd love to supply, be seen first.** React to a story, say something real about a dish. After a week or so your name rings a bell.
+**When you find a business you'd like to supply, get to know it first.** Reply to a story or comment on a dish you like. After a week or so, your name will be familiar when you write.
 
-Please don't use a tool that sends the same message to everyone who follows a competitor. People can tell, and you'll have used up your one first impression with 300 restaurants in an afternoon.
+It's best to avoid tools that send the same message to everyone who follows a competitor. Most people recognize a mass message, and you'd use up your first impression with hundreds of possible customers at once.
 
-## Step 4: Get Them Out of the Inbox
+## Step 4: Move the conversation out of the inbox
 
-Messages are good for hello. They're a poor place to keep an order. Three weeks later you'll be scrolling past heart emojis to find out if Duarte said 80 plates or 60.
+Instagram messages are good for a first contact, but it's hard to find an order in them three weeks later. Once someone is interested, ask one question that gets you an email address, a postal address or a date:
 
-So once somebody is interested, ask one question that moves things along:
-
-| They said | You say |
+| They said | You could reply |
 |---|---|
-| "How much for 80?" | "Around this much, depending on the size. Shall I send a proper quote by email?" |
+| "How much for 80?" | "It's around this much, depending on the size. Shall I send a proper quote by email?" |
 | "Do you do samples?" | "Yes. What address should it go to?" |
-| "Nice, maybe in spring" | "Good. I'll write in the first week of March. Is email best?" |
+| "Nice, maybe in spring" | "Good, I'll write in the first week of March. Is email best?" |
 
-Every one of those ends with an email address, an address or a date. That's a lead. Before that, it's a nice chat.
+With one of those details, you have a lead you can follow up. Record it the same day, along with what they asked for.
 
-## Lead Ads: When and How
+## Lead ads: when and how to use them
 
-A lead ad is an ad with a short form inside the app. People tap it, their details are often filled in, and they press send. No website needed.
+A lead ad has a short form inside the app. People tap the ad, check their details, which are often filled in already, and send the form. You don't need a website for it.
 
-It's the fastest way to get names and the easiest way to get useless ones. A form that takes two taps gets filled in by people who'd forgotten it by the time they put the phone down. That's fixable:
+Lead ads can bring in names quickly. The risk is that a form this easy also attracts people who aren't serious buyers. These steps improve the quality:
 
 ```steps
-1. Wait until something works for free: Which post got you real inquiries? Use that offer.
-2. Offer something small and specific: "Get a sample plate for your restaurant" beats "Learn more".
-3. Add one question that takes a second: "What's your restaurant called?" People who don't have one will stop there. Good.
+1. Start with an offer that already works: Look for the post that brought real inquiries, and use the same offer.
+2. Offer something small and specific: "Get a sample plate for your restaurant" tells people more than "Learn more".
+3. Add one quick question: "What's your restaurant called?" helps you see who's a real buyer.
 4. Say what happens next: "Inês will write to you today or tomorrow, from her own email."
-5. Start small: Run one ad for two weeks. Count samples sent and orders, not form entries.
+5. Start small: Run one ad for two weeks. Count samples sent and orders as well as forms.
 ```
 
-You make these in Meta's ad tools. Some CRMs can do it too. HubSpot, for example, lets you [create a lead ad with a form](https://knowledge.hubspot.com/ads/create-facebook-and-linkedin-lead-ads-in-hubspot) from its own ads page, and the ad can show on Instagram as well as Facebook. One thing from its guide that saves an evening: you can't edit the form once it's made, so check the spelling before you click Create.
+You create these ads in Meta's ad tools, and some CRMs can do it too. HubSpot lets you [create a lead ad with a form](https://knowledge.hubspot.com/ads/create-facebook-and-linkedin-lead-ads-in-hubspot) from its own ads page, and the ad can show on Instagram as well as Facebook. HubSpot's guide notes that you can't edit the form once it's made, so check the wording before you click Create.
 
-### Count it properly
+### Work out the cost per customer
 
-Say Inês spends 200 on an ad and gets 40 forms.
+Say Inês spends $200 on an ad and gets 40 forms:
 
-- 40 forms: 5 each. Looks lovely.
-- 22 of them have a restaurant.
-- 9 want a sample.
-- 2 order.
+| Stage | Number | Cost for each |
+|---|---|---|
+| Forms sent in | 40 | $5 |
+| People with a restaurant | 22 | About $9 |
+| People who want a sample | 9 | About $22 |
+| Orders | 2 | $100 |
 
-So a new customer cost her 100. If a first order brings in 1,800, that's fine. If she sold single mugs, it would be a disaster. The number that made the ad look good was the first one, and it's the one the ad tool shows you in the biggest letters.
+Her cost per customer is $100. If a first order brings in $1,800, the ad is worth repeating. If she sold single mugs, it wouldn't be. The cost per form looks good in both cases, so always follow the numbers through to orders before you raise the budget.
 
-## Follow Up the Same Day
+## Follow up the same day
 
-Somebody who fills in a form on Instagram is between two videos. An hour later they remember it a little. Next Tuesday they don't remember it at all, and your email looks like spam.
+People often fill in a form on Instagram between other things, and they can forget it quickly. If you write the same day, they'll still remember what they asked for.
 
-So the follow-up has to be quick, and it has to sound like the ad:
+Keep the message short and mention the offer from the ad:
 
 > **Subject: Your sample plate**
 >
-> Hi Duarte, you asked for a sample plate on Instagram just now. I'm Inês, I make them.
+> Hi Duarte, you asked for a sample plate on Instagram today. I'm Inês, and I make them.
 >
-> Which do you use more: 24 cm or 28 cm? I'll post one tomorrow morning.
+> Which size do you use more, 24 cm or 28 cm? I can post one tomorrow morning.
 
-No brochure. One question they can answer with a number.
+It asks one question, and the answer is a single number. Save your brochure for later in the conversation.
 
-If you're alone and get five a week, your phone and good habits will do. With 20 a week, or more than one person answering, set it up so that nobody has to remember. In [Omniscient](/), our CRM, Instagram lead ads [come in as new leads](/integrations/), and a [workflow](/product/workflows/) can give each one an owner, tell them in Slack and send the first email from their own mailbox. It doesn't manage your Instagram messages or comments, though. If the chats are where your business happens, a tool built around chats, such as [Kommo](https://www.kommo.com/unified-inbox/), is a better fit.
+If you work alone and get about five leads a week, your phone and a daily routine are enough. With 20 a week, or several people answering, it's safer to automate the first steps.
 
-![An email draft in Omniscient](/assets/blog/product/otto-email-draft.webp "A first answer that mentions what they asked for")
+[Omniscient](/) is an agentic CRM for B2B teams. Leads from Instagram lead ads [come in as new records](/integrations/), and a [workflow](/product/workflows/) can give each one an owner, send a Slack alert and send the first email from the owner's mailbox. It doesn't manage Instagram messages or comments. If most of your sales happen in chat, [Kommo](https://www.kommo.com/unified-inbox/) is a better fit, because its shared inbox includes Instagram chats.
 
-## A Week of Instagram for One Busy Person
+![An email draft in Omniscient](/assets/blog/product/otto-email-draft.webp "An email draft that picks up what the customer asked for")
 
-| Day | Do this | Minutes |
+## A weekly routine that takes two hours
+
+| Day | Task | Minutes |
 |---|---|---|
 | Monday | Post one answer to a customer question | 30 |
-| Tuesday | Look at new followers, write to two or three | 20 |
-| Wednesday | React to five places you'd like to supply | 10 |
+| Tuesday | Look at new followers and write to two or three | 20 |
+| Wednesday | Respond to posts from five businesses you'd like to supply | 10 |
 | Thursday | Post a customer's table | 30 |
-| Friday | Go through all open chats. Everyone gets an answer or a date | 30 |
+| Friday | Go through all open chats, and give everyone an answer or a date | 30 |
 
-That's two hours. On Friday, write down three numbers: new conversations, addresses you got, orders. After six weeks you'll know which kind of post brings customers and which kind brings potters.
+Each Friday, write down three numbers: new conversations, addresses you received and orders. After six weeks, you'll be able to see which posts bring in customers.
 
 ## Conclusion
 
-Change your profile text tonight so that a buyer understands it in three seconds. Then look at your last 20 followers and write to the two who could really become customers.
+Start with your profile text, because every post and ad sends people there. Say who you help, what you offer and what to do next.
 
-The follower count may even stop growing. Inês could live with that. She'd be busy making plates.
+Then look at your last 20 followers and write to the two who could become customers. It's a small start, and it may teach you more about your buyers than another post would. We wish you some good first conversations.
 
 ```faq
-Q: How do I get leads from Instagram for free?
-A: Say who you help in your profile, post answers to questions buyers ask you, and write personally to new followers who fit. All of that costs time and no money.
+Q: How do you get leads from Instagram for free?
+A: Say who you help in your profile, post answers to questions buyers ask you, and write personally to new followers who fit. This costs time, but there's nothing to pay.
 Q: Do Instagram lead ads work for B2B?
-A: They can when the buyers are people like restaurant owners, shop owners or designers, who use Instagram for work. Add a question that only a real business can answer, and count orders, not forms.
-Q: How many followers do I need to get leads?
-A: There's no minimum. A profile with 500 followers from the right trade can bring more business than one with 10,000 from everywhere.
-Q: Should I buy followers?
-A: No. They won't buy anything, and they make it harder for you to see who's really interested.
-Q: How fast should I answer an Instagram lead?
-A: The same day, and within the hour if you can. They filled in the form between two videos, so every hour helps them forget it.
+A: They can when the buyers are people like restaurant owners, shop owners or designers, who use Instagram for work. Add a question that only a real business can answer, and compare the cost with the orders you get.
+Q: How many followers do you need to get leads?
+A: There's no minimum. A profile with 500 followers from the right industry can bring in more business than one with 10,000 from everywhere.
+Q: Should you buy followers?
+A: It's better not to. Bought followers won't become customers, and they make it harder to see who's really interested.
+Q: How fast should you answer an Instagram lead?
+A: Answer the same day, and within the hour if you can. People are most interested right after they send the form.
 ```
 
 ```cta

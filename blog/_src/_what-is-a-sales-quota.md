@@ -35,7 +35,7 @@ Money is the most common thing to count, but it isn't the only one. These are th
 
 | Type | What you count | Example | Good for |
 |---|---|---|---|
-| Revenue | Money sold | $100,000 a quarter | Most salespeople |
+| Revenue | Money sold | $100,000 a quarter | Reps whose deals vary in size |
 | Volume | Units or contracts | 12 new contracts a quarter | Products that all cost about the same |
 | Profit | What's left after costs | $40,000 a quarter | Teams that can give discounts |
 | Activity | Work done | 15 meetings a month | New people, and reps who only book meetings |

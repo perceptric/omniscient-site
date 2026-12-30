@@ -253,6 +253,12 @@
       "claim": "Three people a month: Close Essentials 3 x 35 = $105; HubSpot Professional 3 x 100 = $300 before the $1,500 onboarding fee. One Day AI Professional agent is 60 x 12 = $720 a year",
       "status": "math",
       "evidence": "Plan prices from each vendor's pricing page, as logged above"
+    },
+    {
+      "id": "hubspot-pro",
+      "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding; three seats are $270 to $300 a month",
+      "status": "math",
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, re-read December 30, 2026); 3 x 90 = 270, 3 x 100 = 300"
     }
   ]
 }

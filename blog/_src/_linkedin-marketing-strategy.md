@@ -5,109 +5,105 @@ target_keyword: "linkedin marketing strategy"
 meta_description: "A LinkedIn marketing strategy one person can run: pick a goal, fix the Page, get three colleagues posting, add ads last, and know after 90 days what worked."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "A 90-day LinkedIn marketing plan for a small team: one goal, a tidy Page, a few real people, and ads only when something already works."
 ---
 
 # LinkedIn Marketing Strategy: A 90-Day Plan (2027)
 
-"We should do more on LinkedIn." Somebody says it in a January meeting, everyone nods, and it's given to the person who happens to be holding a pen.
+You don't need a large team to get business results from LinkedIn. One person with about six hours a week can run a useful program, as long as there's a clear goal and a plan for what to leave out.
 
-That person posts the office dog, a trade show banner and "We're hiring". Fourteen likes, eleven from colleagues. By April the Page is quiet again, and the lesson everybody takes away is that LinkedIn doesn't work in our industry.
-
-It might. They never found out, because "do more" isn't a strategy. A strategy is choosing one thing you want, and then leaving out most of the rest.
+This guide gives you that plan for 90 days. You'll choose a goal and an audience, complete your company Page, get two or three colleagues posting, and add ads once you know which message works. At the end, you'll have numbers that show whether to continue.
 
 **A good LinkedIn marketing strategy has five parts: one goal you can count, a narrow audience, a complete company Page, two or three real people who post, and ads added once a post has already done well by itself. Give it 90 days, and judge it by inquiries and sales conversations, with likes as a hint.**
 
-I'll use one company all the way through. Nadia is the only marketer at a firm that makes ultra-cold freezers for research labs. Forty people, long sales cycles, and buyers who read footnotes. She has about six hours a week for LinkedIn. If your week looks more like that than like a team of nine and an agency, this plan is for you.
+One example runs through the whole plan. Nadia is the only marketer at a company of forty people that makes ultra-cold freezers for research labs. Sales take a long time, and buyers read the technical details closely.
 
 ## Step 1: Choose one goal
 
-There are only four worth having:
+Most small teams do best with one of these four goals:
 
-| Goal | Count this | Good first choice if... |
+| Goal | Count this | A good first choice if... |
 |---|---|---|
-| Get inquiries | Quote requests and demos that mention LinkedIn | You already sell well once people call |
-| Get known in one trade | People from that trade who follow and visit | Buyers have never heard of you |
-| Help sales | Prospects who've seen you before the first call | Deals are big and slow |
-| Hire | Good applicants | You can't fill roles |
+| Get inquiries | Quote requests and demos that mention LinkedIn | You already sell well once people contact you |
+| Get known in one industry | People from that industry who follow and visit | Buyers don't know your company yet |
+| Help sales | Prospects who've seen you before the first call | Deals are large and take a long time |
+| Hire | Good applicants | You have roles that are hard to fill |
 
-Nadia picks inquiries, and puts a number on it: **six quote requests from university labs by the end of March.** Six doesn't sound like much. One freezer order pays for a lot of LinkedIn.
+Nadia chooses inquiries and sets a number: **six quote requests from university labs by the end of March.** Six is a realistic target for an expensive product, because a single freezer order can pay for the whole effort.
 
-Write the number down and show it to your boss now. It's a much better talk in week one than in week twelve.
+Write your number down and agree it with your manager in the first week. That way, you'll both judge the results by the same measure in week 12.
 
-## Step 2: Decide who it's for, smaller than feels comfortable
+## Step 2: Define a narrow audience
 
-"Life sciences" is 40 different jobs. Nadia's buyers are lab managers at universities in the UK and Ireland. The scientists use the freezer, but the lab manager gets the call at 3 AM when it fails.
+"Life sciences" covers many different jobs, and each one worries about different things. Nadia's buyers are lab managers at universities in the UK and Ireland. Scientists use the freezers, but the lab manager is responsible when one stops working.
 
-One sentence is enough:
+You can describe your audience in one sentence:
 
 > We help **[one job]** at **[one kind of organization]** who are dealing with **[one problem]**.
 
-> We help **lab managers** at **universities** who are dealing with **old freezers and a room full of samples nobody can replace.**
+> We help **lab managers** at **universities** who are dealing with **old freezers that hold samples nobody can replace.**
 
-Every post gets measured against that sentence. The office dog doesn't make it. Sorry, Biscuit.
+Check each post idea against that sentence. If your buyer wouldn't find it useful, leave it out.
 
-## Step 3: Fix the Page in one afternoon
+## Step 3: Complete your company Page
 
-Your Page is where people go after they've seen something good from you. It has one job, which is to not let them down.
+When someone likes one of your posts, they may visit your Page to find out who you are. A complete Page answers that question and gives them a way to contact you.
 
-LinkedIn says complete Pages get 30% more weekly views than incomplete ones. So fill it in once and stop thinking about it:
+It also helps people find you. LinkedIn says complete Pages get 30% more weekly views than incomplete ones. You can finish yours in an afternoon:
 
-- **Tagline:** who you help and with what. "Freezers for university labs that can't afford a warm one."
-- **About:** three short paragraphs. The problem, what you make, how to reach a person.
-- **Button:** one call to action, matching your goal. For Nadia it's a link to the quote form.
-- **Logo, banner, website, contact info:** all of them. A photo of the real thing beats an abstract blue wave.
-- **Three posts** worth reading, before you invite anyone.
+- **Tagline:** Say who you help and with what, such as "Reliable freezers for university research labs."
+- **About:** Write three short paragraphs on the problem, what you make and how to reach a person.
+- **Button:** Choose one call to action that matches your goal. For Nadia, it's a link to the quote form.
+- **Logo, banner, website and contact details:** Fill in all of them. A photo of your actual product tells visitors more than an abstract image.
+- **Three posts:** Publish them before you invite anyone, so new visitors have something to read.
 
-Then invite people who know you: customers, suppliers, partners. Ask colleagues to do the same. If you don't have a Page yet, click **For Business** at the top right of LinkedIn and choose **Create a Company Page**. It's free.
+Then invite people who know you, such as customers, suppliers and partners, and ask colleagues to do the same. If you don't have a Page yet, click **For Business** at the top right of LinkedIn and choose **Create a Company Page**. It's free.
 
-## Step 4: Get real people posting
+## Step 4: Ask two or three colleagues to post
 
-Here's the part most plans leave out, and it's the one I'd fight for.
+People usually prefer to talk to a person. A lab manager is more likely to ask a service engineer a question than to write to a company Page. That's why the Page works best as a source of facts, with your colleagues starting the conversations.
 
-People talk to people. A lab manager won't have a conversation with a logo, but she'll argue with a service engineer about door seals for an hour. So the Page is home base, and the people are the reason anyone visits.
+![Who does what: the Page keeps the facts, people start the conversations, and ads show the best posts to more buyers](/assets/blog/linkedin-marketing-strategy/roles.svg)
 
-![Who does what: the Page keeps the facts, people start the talking, and ads carry the winners further](/assets/blog/linkedin-marketing-strategy/roles.svg)
+Choose people with different kinds of knowledge. Nadia asks:
 
-You need two or three, and they shouldn't all be the CEO. Nadia picks:
+- **Owen, a service engineer,** who knows why freezers fail
+- **Dr. Amara Bell, the product lead,** who used to run a lab
+- **Herself,** for customer stories and news
 
-- **Owen, service engineer.** Has seen every way a freezer can die.
-- **Dr. Amara Bell, product lead.** Used to run a lab herself.
-- **Herself,** for customer stories and news.
+Owen doesn't enjoy writing, so Nadia calls him every other Monday and asks what he worked on that week. She types up his answer, he checks and corrects it, and then he posts it from his own profile. It takes him about fifteen minutes.
 
-Owen says he can't write. That's fine, because he can talk. She rings him every other Monday, asks "what went wrong this week?", and types up what he says. He reads it, fixes it, and posts it from his own profile. Fifteen minutes of his time.
+It's best to keep this voluntary. Three people who want to take part will write better posts than forty who were told to share the same one.
 
-**Don't make everyone take part.** Forty forced shares of a company post look exactly like forty forced shares. Three willing people are plenty.
+## Step 5: Post twice a week about what buyers ask
 
-## Step 5: Post twice a week, about what buyers ask
-
-LinkedIn says companies that post weekly get twice the engagement. Nadia aims for two a week across everyone: one from a person, one from the Page.
+LinkedIn says companies that post weekly get twice the engagement. Nadia aims for two posts a week in total, one from a person and one from the Page.
 
 She keeps to three subjects:
 
-1. **What goes wrong, and how to spot it early.** Owen's subject. Frost on a hinge, a fan that clicks.
-2. **How other labs run things.** A customer's sample room, with permission, and a photo.
-3. **The numbers people have to defend.** Running costs, lifetimes, what to put in a funding request.
+1. **Common faults and how to notice them early.** Owen covers this, with examples such as frost on a hinge or a fan that clicks.
+2. **How other labs work.** These posts show a customer's sample room, with permission and a photo.
+3. **Numbers that help with a budget request.** Running costs and the expected life of a freezer both belong here.
 
-No subject called "us". News about the company is allowed when a buyer would care, so a new service depot in Dublin counts and an award from a trade magazine doesn't.
+Company news is fine when it affects the buyer. A new service depot in Dublin means faster repairs for Irish labs, so it's worth a post. An award probably isn't.
 
-Use pictures when you've got them. LinkedIn's figures say posts with images get twice the comments, and video gets five times the engagement. A phone video of Owen pointing at a seal is video.
+Use pictures when you have them. According to LinkedIn, posts with images get twice the comments, and video gets five times the engagement. A short phone video of Owen pointing out a worn seal is enough.
 
-If you want a full calendar and post ideas, that's a subject of its own. Here it's enough to know you need a little over 20 posts in 90 days, and Owen has at least that many disasters.
+You'll need a little over 20 posts for the 90 days. To plan them, start with the questions customers ask most often, because you already know the answers.
 
-## Step 6: Add ads when you've got a winner
+## Step 6: Add ads once a post has done well
 
-LinkedIn ads are sold by auction. You bid against everyone else who wants the same people, and what you pay for depends on the goal you choose, such as clicks to your site. Senior people in a narrow field are wanted by many advertisers, so I'd come to it with something that works already.
+LinkedIn sells ads by auction. You bid against other advertisers who want to reach the same people, and what you pay for depends on the goal you choose, such as clicks to your website. Testing your message for free first means you spend that money on something that already works.
 
-So wait. In week seven, look at your posts and find the one that lab managers saved, sent to a colleague or argued under. Then pay to show **that one** to more lab managers.
+In week seven, look through your posts and find the one that lab managers saved, shared or discussed most. Then pay to show that post to more lab managers.
 
-The simplest way is **boosting**. You turn a post from your Page into a paid promotion and choose who sees it. If you want more control, set up a campaign in Campaign Manager:
+The simplest way is **boosting**, which turns a post from your Page into a paid promotion for an audience you choose. For more control, you can set up a campaign in Campaign Manager:
 
-- **Lead Gen Form ads** open a short form that's already filled in. Good for a guide or a quote. Ask three or four things.
-- **Website retargeting** shows ads to people who've visited your site. You need LinkedIn's Insight Tag on the site first, so install it in week one even if you don't plan to advertise until March.
+- **Lead Gen Form ads** open a short form that's already filled in with the person's details. They work well for a guide or a quote. Keep the form to three or four fields, as LinkedIn suggests.
+- **Website retargeting** shows ads to people who have visited your site. It needs LinkedIn's Insight Tag, a small piece of code, on your site first. Install it in week one even if you don't plan to advertise until later.
 
-One warning about size. A LinkedIn audience needs at least 300 members, and LinkedIn suggests 50,000 or more for image ads. Lab managers at British and Irish universities almost certainly won't come near that. A small audience can be right for a small trade. Just keep the budget small as well, and watch how often the same people see the ad.
+Check the size of your audience before you set a budget. A LinkedIn audience needs at least 300 members, and LinkedIn suggests 50,000 or more for image ads. Nadia's audience will be much smaller than that. A small audience can still be right for a narrow market, but keep the budget small as well and watch how often the same people see the ad.
 
 ## The 90 days on one page
 
@@ -115,66 +111,73 @@ One warning about size. A LinkedIn audience needs at least 300 members, and Link
 kind: table
 # Nadia's plan, about six hours a week
 When | Do | Done when
-Week 1 | Goal, audience sentence, Insight Tag | [+ Boss has agreed the number]
+Week 1 | Goal, audience sentence, Insight Tag | [+ Manager has agreed the number]
 Week 2 | Finish the Page, invite people who know you | [+ Three posts are up]
-Weeks 3 to 6 | Two posts a week. Answer every comment | [+ Eight posts, 20 real comments]
-Week 7 | Look back. Keep one subject, drop one | [~ You can say why]
+Weeks 3 to 6 | Two posts a week. Answer every comment | [+ Eight posts, 20 useful comments]
+Week 7 | Review. Keep one subject, drop one | [~ You can say why]
 Weeks 8 to 11 | Two posts a week. Boost the best one | [+ Ad runs four weeks]
-Week 12 | Count inquiries. Decide what's next | [~ A yes, a change or a stop]
+Week 12 | Count inquiries. Decide what's next | [~ Continue, change or stop]
 ```
 
-Six hours splits up like this: two for writing, one for photos and Owen, one and a half for comments and messages, half for the numbers, and one for whatever went sideways.
+Here's one way to divide the six hours: two for writing, one for photos and the call with Owen, one and a half for comments and messages, half an hour for the numbers, and one hour kept free for anything unexpected.
 
-Comments are in there on purpose. When a lab manager asks a question under a post, that's the closest thing to a shop door opening that LinkedIn has. Answer the same day.
+Comments get their own time because a question under a post can be the start of a sale. Try to answer the same day, while the person is still interested.
 
-## How to know if it's working
+## How to measure your results
 
-LinkedIn gives Page admins a lot of charts. Go to your Page and click **Analytics** and you'll see Content, Visitors, Followers and more. Most weeks you need two of them.
+Open your Page and click **Analytics** to see reports on Content, Visitors, Followers and more. Two of them are enough for most weeks:
 
-**Followers** shows who's following you by job function, seniority, industry, company size and location. If it's filling up with recruiters and people selling ads, your posts are drifting. **Content** shows which posts people reacted to, saved and clicked.
+- **Followers** shows who follows you by job function, seniority, industry, company size and location. Check whether the share of people in your audience is growing.
+- **Content** shows which posts people reacted to, saved and clicked.
 
-But LinkedIn can't tell you who became a customer. That part happens in your inbox. So put one more question on your quote form: "How did you hear about us?" Make it a blank box, because people write things like "Owen's thing about the hinges", and no tracking tool will ever give you that.
+LinkedIn can't tell you who became a customer, so add a question to your quote form: "How did you hear about us?" Leave it as an open text box. An answer such as "Owen's post about the hinges" tells you exactly which subject worked.
 
-After 90 days, Nadia's page looks like this:
+After 90 days, Nadia's results look like this:
 
 | | Start | Day 90 |
 |---|---|---|
 | Followers | 410 | 690 |
 | Followers in research and universities | 95 | 260 |
 | Quote requests that mention LinkedIn | 0 | 7 |
-| Turned into real deals | 0 | 3 |
+| Turned into deals | 0 | 3 |
 | Orders | 0 | 1 |
 
-The follower number is the one people will ask about, and it's the least interesting row. Seven requests and one order is the answer. She hit her number, just.
+The quote requests matter most here, because they're the goal she set in week one. She aimed for six and received seven, and one has already become an order.
 
-If you got zero requests but plenty of the right followers, keep going for another 90 days, since slow trades are slow. If you got neither, change the audience or the subject before you spend more.
+If you have no requests but plenty of the right followers, it's reasonable to continue for another 90 days, since long sales cycles take time. If you have neither, change the audience or the subject before you spend more.
 
-## Hand the inquiries over properly
+## Hand inquiries over to sales
 
-The saddest way for this to fail is when it works. The marketer brings in seven good inquiries, they land in a shared inbox, and two get an answer on Friday.
+Good inquiries can still be lost if they wait in a shared inbox. Before week eight, agree with your sales team who answers, how quickly, and where each inquiry is recorded. Note the source as well, so you can see months later which deals started on LinkedIn.
 
-Before week eight, agree on three things with whoever sells: who answers, how fast, and where it's written down. "Owen's hinge post" should be on the deal, so that in July you can still see that LinkedIn started it.
+Any CRM can do this with one extra field. [Omniscient](/) is an agentic CRM for B2B teams. Emails and call notes from those inquiries are added to the deal, and once the source is filled in, you can [ask in plain words](/product/ask-ai/) which open deals came from LinkedIn. Asking about any deal and call notes both come with the Pro plan.
 
-Any CRM can do that with one extra field. In ours, [Omniscient](/), the emails and calls from those inquiries land on the deal by themselves, and you can [ask in plain words](/product/ask-ai/) which open deals came from LinkedIn once the source is filled in. We don't run ads, schedule posts or measure your Page. For that, LinkedIn's own tools do fine at this size.
+![Deals in Omniscient laid out by stage, with amounts and owners](/assets/blog/product/pipeline-board.webp "Each inquiry has an owner and a stage")
 
-![Deals in Omniscient laid out by stage, with amounts and owners](/assets/blog/product/pipeline-board.webp "Seven inquiries only count once somebody's name is on each one")
+Omniscient doesn't run ads, schedule posts or measure your Page. LinkedIn's own tools cover those jobs well at this size.
 
-## Four ways this goes wrong
+## Common mistakes to avoid
 
-- **Starting with ads.** You'll pay to find out that your message doesn't work. Posts tell you for free.
-- **Posting for colleagues.** They're the ones who click like, so it feels as if it's going well.
-- **Changing course every two weeks.** Eight posts is the least you need to see a pattern.
-- **One goal per department.** Sales wants leads, HR wants applicants, the founder wants fame. Pick one for this quarter, and write the others on a list for the next.
+- **Starting with ads.** You could pay to learn that a message doesn't work, while a post would show you for free.
+- **Writing for colleagues.** They often react first, which can hide the fact that buyers aren't seeing the post. Check job titles as well as likes.
+- **Changing direction every two weeks.** You'll need at least eight posts before a pattern shows.
+- **Giving each department its own goal.** Sales, hiring and brand awareness need different posts. Choose one for this quarter and keep the others for the next.
+
+## Conclusion
+
+A small LinkedIn program works when it's focused. Choose one goal and one audience, let a few knowledgeable colleagues do the talking, and pay for ads only after a post has proved itself.
+
+You could write your goal and audience sentence today, since that takes less than an hour and shapes everything after it. We hope the next 90 days bring you some good conversations with buyers.
 
 ```faq
-Q: How do I create a LinkedIn marketing strategy?
+Q: How do you create a LinkedIn marketing strategy?
 A: Choose one goal you can count, describe one kind of buyer, complete your Page, get two or three colleagues to post, and publish twice a week for 90 days. Add ads once you know which post works, then compare inquiries with your goal.
 Q: Is a company Page or a personal profile better for marketing?
-A: You want both. The Page holds the facts and is needed for most ads. Personal profiles start conversations, because people would rather talk to a person.
+A: It's best to use both. The Page holds the facts about your company, and you need one to boost its posts. Personal profiles are better at starting conversations, because people tend to respond to a person.
 Q: How much should a small company spend on LinkedIn ads?
 A: Start with nothing for seven weeks. Then put a small, fixed amount behind the one post that did best, and compare the cost of each real inquiry with what a customer is worth to you.
 Q: How long does LinkedIn marketing take to work?
-A: Expect useful comments within a few weeks and inquiries within a quarter, if the audience is narrow. For products with a long sales cycle, orders come later than that.
+A: Expect useful comments within a few weeks and inquiries within a quarter, if the audience is narrow. For products with a long sales cycle, orders usually come later than that.
 ```
 
 ```cta

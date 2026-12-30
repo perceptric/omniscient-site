@@ -37,7 +37,7 @@ If you already have a list of your sales steps, you've made a good start. The pl
 
 ## What should a sales playbook include?
 
-Most teams need seven topics. For a small team, one page on each is plenty:
+These seven topics cover the essentials. For a small team, one page on each is plenty:
 
 ```graphic
 kind: cards
@@ -160,7 +160,7 @@ It also helps to check your pages against what customers are saying now. If your
 
 If your CRM reads your calls and emails, you can ask it as well. [Omniscient](/product/ask-ai/), an agentic CRM for B2B teams, does this on its Pro plan. You can type a question like "what did customers say about price this month?" and get an answer with quotes and dates, which gives you real wording for your next update.
 
-You can also save your way of doing a job as a [skill](/product/skills/). A skill is a set of written instructions that Otto, Omniscient's built-in AI agent, follows when you ask for that job. If your playbook has a page on how a first email should sound, Otto can write from it too. If you only want a place to store the pages, a shared document will do that at no extra cost.
+On the same plan, you can save your way of doing a job as a [skill](/product/skills/). A skill is a set of written instructions that Otto, Omniscient's built-in AI agent, follows when you ask for that job. If your playbook has a page on how a first email should sound, Otto can write from it too. If you only want a place to store the pages, a shared document will do that at no extra cost.
 
 ![The skills page in Omniscient, with skills to find leads, research an account and draft an email](/assets/blog/product/skills.webp "Ready skills for common sales jobs, next to the ones you write yourself")
 

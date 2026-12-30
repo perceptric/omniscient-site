@@ -50,6 +50,12 @@
       "claim": "Training is one piece of enablement, focused on one skill; sales operations owns the systems, territories and reporting; larger companies often have an enablement manager or team",
       "status": "supported",
       "evidence": "https://www.salesforce.com/sales/enablement/what-is-sales-enablement/ (read December 30, 2026)"
+    },
+    {
+      "id": "omniscient-pro",
+      "claim": "Meeting briefs, call notes and asking Otto start on Pro",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/blog-prices.md"
     }
   ]
 }

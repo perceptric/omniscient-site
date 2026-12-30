@@ -2,7 +2,7 @@
 title: "What Is B2B Sales? Definition, Process and Examples"
 slug: what-is-b2b-sales
 target_keyword: "b2b sales"
-meta_description: "B2B sales is one business selling to another. See how it differs from selling to consumers, who's involved, and what one real-life deal looks like week by week."
+meta_description: "B2B sales is one business selling to another. See how it differs from selling to consumers, who's involved, and what an example deal looks like week by week."
 type: how-to
 topic: crm
 updated: 2026-12-30
@@ -125,7 +125,7 @@ Six months later, you call to ask how the chairs are working out. The team is ha
 
 ## Who's involved in a B2B sale?
 
-Even this fairly simple sale involved Nadia, Paul, and three people with back pain. Job titles vary, but you'll usually meet these roles:
+Even this fairly simple sale involved Nadia, Paul, and three people with back pain. Job titles vary, but these roles come up often:
 
 ```graphic
 kind: rows
@@ -155,7 +155,7 @@ You don't need to be outgoing to do well. Careful listeners who take good notes 
 
 The third skill gets harder once you have 20 deals open at the same time. A CRM helps with that. It's software that keeps your customers, conversations, and deals in one place.
 
-[Omniscient](/product/omniscience/) is one example. It saves your emails and call notes on the right deal, so before you call Paul, you can ask what he was worried about and read the answer in his own words:
+[Omniscient](/product/omniscience/) is one example. It saves your emails and call notes on the right deal, so before you call Paul, you can ask what he was worried about and read the answer in his own words. Call notes and asking questions about a deal start on the Pro plan. Here's an example answer:
 
 ![Otto answering what a buyer agreed to on the last call, with what is still open and an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Look up what they agreed to before you call them again")
 
@@ -163,7 +163,7 @@ If you only have a few deals, a notebook or a spreadsheet works well too, as lon
 
 ## Is B2B sales hard?
 
-Parts of it are. Most of the people you contact won't reply, and a promising deal can fall through because someone you've never met has frozen the budget. This happens to experienced salespeople too, so try not to take it personally.
+Parts of it are. Many of the people you contact won't reply, and a promising deal can fall through because someone you've never met has frozen the budget. This happens to experienced salespeople too, so try not to take it personally.
 
 There's a lot to enjoy as well. You see how many different businesses work, you meet people you wouldn't otherwise come across, and a good sale solves a problem someone was dealing with every day.
 

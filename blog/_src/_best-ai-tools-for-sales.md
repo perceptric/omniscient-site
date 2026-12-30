@@ -292,7 +292,7 @@ Fireflies is good value for a team that talks to customers all day. Five seats o
 - **Best for:** Big teams with a manager who coaches
 - **Pricing:** Ask for a quote. It's per user, plus a platform fee
 
-Gong records and analyzes a whole team's calls and emails. It's bought by the company rather than by a rep, but reps benefit from it directly through coaching.
+Gong records and analyzes a whole team's calls and emails. Companies usually buy it for the whole team, and reps benefit directly through the coaching.
 
 After a call, you and your manager can go back to a specific moment, such as the point where the price came up, and talk about how it went. You can also listen to how colleagues handle the same question. For managers, it shows which deals look risky and what's likely to close.
 

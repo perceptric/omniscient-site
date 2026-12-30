@@ -95,7 +95,7 @@ Say you make scheduling software for veterinary clinics. You have four people on
 > 1. Does anyone know someone who runs operations at a group of 5 to 20 clinics? I'd like to ask three questions about how they buy software. It isn't a sales call.
 > 2. Our support job is here: [link]. A share on LinkedIn would help.
 >
-> Thank you to Miriam, whose introduction led to the Ohio group.
+> Thank you to Miriam, who helped us work out the pricing for the Ohio group.
 >
 > Dana
 
@@ -103,13 +103,13 @@ Every number here can be checked. Going from 31,200 to 34,800 is 11.5% more. 58 
 
 ## Example 2: A bad month
 
-This update is harder to write, and it's often the one that builds the most trust. Here's the same company in February:
+This update is harder to write, and it can build a lot of trust. Here's the same company in February:
 
 > **Subject: PawPlan, February: revenue down, and what we're doing**
 >
 > Hi all,
 >
-> This was a hard month. Our largest customer left and took 6% of our revenue with them. We know why, and part of it was our fault.
+> This was a hard month, because our largest customer left and took 6% of our revenue with them. We know why, and part of it was our fault.
 >
 > **Numbers**
 >
@@ -166,10 +166,10 @@ Pick four or five and report the same ones every month. If a number disappears i
 |---|---|
 | Sells subscriptions | Monthly revenue, customers won and lost, cash, burn, runway |
 | Has no revenue yet | Active users or pilots, the one thing you're testing, cash, burn, runway |
-| Sells projects or services | Revenue, signed work not yet billed, margin, cash |
-| Runs a marketplace | Value of orders, your share of it, repeat buyers, cash, burn |
+| Sells projects or services | Revenue, signed work not yet billed, margin, cash, runway |
+| Runs a marketplace | Value of orders, your share of it, repeat buyers, cash, runway |
 
-Include cash and runway in every version, since they show how much time you have to reach your goals. If you leave them out, investors may assume the news is bad.
+Include cash and runway in every update to your investors, since they show how much time you have to reach your goals. If you leave them out, investors may assume the news is bad.
 
 ## How to write an ask people can answer
 

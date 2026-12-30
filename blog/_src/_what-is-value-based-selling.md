@@ -25,7 +25,7 @@ These three words are easy to mix up:
 - **Price** is what the customer pays.
 - **Value** is what the product is worth to them.
 
-A sale makes sense for both sides when value is clearly higher than price, and price is higher than cost. Long negotiations over a discount often start because value never came up, so the customer only has the price to look at.
+A sale makes sense for both sides when value is clearly higher than price, and price is higher than cost. If value never comes up, the customer only has the price to look at, and the talk can turn into a long negotiation over a discount.
 
 ## The four kinds of value
 
@@ -78,7 +78,7 @@ $16,950 × 0.6 = $10,170, which you've rounded down. Rounding down is a good hab
 
 Now the price has something to be compared with. The door costs $14,000 and saves about $10,000 a year, so it's paid back in about 17 months.
 
-The calculation is $14,000 ÷ $10,000 = 1.4 years, and 1.4 × 12 is 16.8 months. If your product usually lasts much longer than the payback period, tell the customer, since every month after that is a saving.
+The calculation is $14,000 ÷ $10,000 = 1.4 years, and 1.4 × 12 is 16.8 months. If your product lasts much longer than the payback period, tell the customer, since every month after that is a saving.
 
 ### Step 5: Write it down for the person who wasn't there
 

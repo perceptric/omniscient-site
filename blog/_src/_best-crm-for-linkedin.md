@@ -41,9 +41,9 @@ Be careful with any tool that asks for your LinkedIn password or a "session cook
 Most CRMs say they work with LinkedIn, so check exactly what that covers:
 
 - **Saving people:** Can you save someone from their profile, or do you have to type the details yourself?
-- **Work emails:** LinkedIn profiles usually don't show one. Some tools will look it up for you.
+- **Work emails:** Many LinkedIn profiles don't show one. Some tools will look it up for you.
 - **Your history:** If a coworker already knows this person, you'll want to see that before you introduce yourself.
-- **Messages:** Most CRMs don't save LinkedIn chats. If you need them, only a few tools here will do.
+- **Messages:** Few of the tools here say they save LinkedIn chats, so check this first if you need them.
 - **What happens next:** After you save someone, you'll need a reminder, a follow-up and a place to track the deal.
 
 ## 11 best CRMs for LinkedIn in 2027
@@ -58,7 +58,7 @@ Clarify | clarify.ai | Through your account | Yes | [$40/month for the team](htt
 Salesflare | salesflare.com | Sidebar | Not listed | [$29/user/month](https://salesflare.com/pricing)
 Copper | copper.com | One click | Planned | [$23/seat/month](https://www.copper.com/pricing)
 Dex | getdex.com | Syncs connections | Not listed | [$12/month](https://getdex.com/pricing)
-HubSpot | hubspot.com | Shows, doesn't import | No | [$100/seat/month](https://www.hubspot.com/products/sales)
+HubSpot | hubspot.com | Shows, doesn't import | No | [$90 to $100/seat/month](https://www.hubspot.com/products/sales)
 Close | close.com | One click | Steps are logged | [$35/user/month](https://www.close.com/pricing)
 Nutshell | nutshell.com | One click | Not listed | [$13/user/month](https://www.nutshell.com/pricing)
 Nimble | nimble.com | Hover and save | Not listed | [$29.90/user/month](https://www.nimble.com/pricing/)
@@ -166,11 +166,11 @@ folk is a great pick if your work centers on relationships and you don't need a 
 - **Best for:** Teams that want their LinkedIn chats inside the CRM
 - **Pricing:** Free, or Starter at $40 a month for the whole team, billed yearly. LinkedIn needs Starter
 
-Clarify has the most complete LinkedIn connection on this list. You link your account, and your conversations appear next to your emails with the same person.
+Clarify has one of the most complete LinkedIn connections on this list. You link your account, and your conversations appear next to your emails with the same person.
 
 Its AI can draft a message or connection request for you to approve. You can also build a follow-up plan that mixes emails with LinkedIn steps, and the plan stops when the person replies.
 
-In return, it needs the most access to your account. Read LinkedIn's rules closely before you connect it.
+In return, it needs broad access to your account. Read LinkedIn's rules closely before you connect it.
 
 Here are Clarify's main features:
 
@@ -307,7 +307,7 @@ Dex is an excellent choice for consultants, investors and anyone whose next clie
 ### 7. HubSpot
 
 - **Best for:** Larger teams that already pay for Sales Navigator
-- **Pricing:** The LinkedIn connection needs Professional, from $100 per seat a month plus $1,500 for onboarding
+- **Pricing:** The LinkedIn connection needs Professional, at $90 to $100 per seat a month depending on how you pay, plus $1,500 for onboarding
 
 HubSpot is a full platform for sales, marketing and support. It connects to Sales Navigator, LinkedIn's paid tool for salespeople, through an official integration. LinkedIn details then appear on your contacts.
 
@@ -338,7 +338,7 @@ Here are HubSpot's main features:
 - **No importing:** New people have to be added another way.
 - **Onboarding fee:** Professional adds $1,500 at the start.
 
-HubSpot makes sense if you already own both products or need an approved connection. Two Professional seats cost from $200 a month before onboarding and Sales Navigator. HubSpot's free plan covers two users, but it doesn't include this integration.
+HubSpot makes sense if you already own both products or need an approved connection. Two Professional seats cost $180 to $200 a month before onboarding and Sales Navigator. HubSpot's free plan covers two users, but it doesn't include this integration.
 
 ### 8. Close
 

@@ -2,229 +2,291 @@
 title: "8 Best Social Selling Tools in 2027"
 slug: best-social-selling-tools
 target_keyword: "social selling tools"
-meta_description: "Compare 8 social selling tools for people who'd rather be liked than loud. Find the right people, remember them, and answer when they write, with prices."
+meta_description: "Compare 8 social selling tools that help you find the right people, remember what you talked about and reply on time, with features, prices, pros and cons."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "Social selling is being useful in public until someone writes to you in private. We compare 8 tools that help, and a routine of fifteen minutes a day."
+updated: 2026-12-30
+summary: "Compare 8 social selling tools for LinkedIn, Instagram and beyond, with prices, pros and cons, and a routine that takes fifteen minutes a day."
 ---
 
 # 8 Best Social Selling Tools in 2027
 
-Picture a party.
+Social selling works slowly, one helpful comment or conversation at a time. The hard part is keeping it going. You need to know who's worth your time, notice when something changes for them and remember what you talked about three months ago.
 
-One person walks in, claps their hands and shouts, "Who here needs payroll software?" Another stands by the snacks, asks people about their week, and says something helpful about someone's broken boiler. A month later, when somebody needs payroll software, who do they ring?
+The right tool takes care of those parts, so you can put your energy into the conversations. This guide compares eight social selling tools by what they do, what they cost and who they suit. You'll also find a daily routine that takes fifteen minutes, and an example of a comment that starts a real conversation.
 
-That's social selling. It's being the one by the snacks, on LinkedIn or Instagram.
+## What is social selling?
 
-It works. It's also slow, and it falls apart for one boring reason: you forget. You had a lovely chat with someone in March. You meant to write in April. What was her name? Something with an L.
+**Social selling means building relationships with possible customers on social networks, by being helpful and staying in touch, so they think of you when they need what you offer.**
 
-Tools can't make you likeable. But they can find you the right party, remember L, and tell you when it's been too long. We compared 8. One of them's ours, and we'll be straight about what it can't do.
+For most B2B sellers, that happens on LinkedIn. For shops, salons and course creators, it's often Instagram.
 
-## What tools can and can't do here
+## What tools can help with
+
+Software is good at finding, tracking and reminding. The conversation itself works best when it comes from you.
 
 ```graphic
 kind: cols
-# At the party
-col: A tool can | [+ Useful]
-+ Find the right people
+# How to split the work
+col: Let a tool do this | [+ Good fit]
++ Find people who match your customers
 + Remember what you talked about
-+ Tell you they've changed jobs
-+ Collect all the messages in one place
-col: Only you can | [= Sorry]
-+ Be interesting
-+ Leave a comment that isn't "Great post!"
-+ Know when to shut up
-+ Mean it
++ Tell you when someone changes jobs
++ Collect messages in one inbox
+col: Do this yourself | [= Your part]
++ Share your own experience
++ Write comments that add something
++ Decide when to bring up business
++ Reply personally
 ```
 
-And one thing they *mustn't*: click around on LinkedIn for you. LinkedIn doesn't allow tools that send, comment or connect by themselves, and it can close your account for it. So we've left out the ones built for that. Our own CRM can send connection requests and messages for you if you switch it on, and we'd leave it off for this kind of friendship.
+One rule matters before you choose. [LinkedIn doesn't allow](https://www.linkedin.com/help/linkedin/answer/a1341387) third-party software that automates activity on its site, and it can restrict accounts that use it. For that reason, this list leaves out tools whose main purpose is automatic likes, comments or connection requests. One CRM here, Omniscient, offers LinkedIn automation as an option, and its review explains how that works.
 
 ## The 8 best social selling tools
 
 ### 1. LinkedIn Sales Navigator
 
-**Best for:** finding the right party
+- **Best for:** Finding and following the right people on LinkedIn
+- **Pricing:** [Core from $119.99 a month](https://business.linkedin.com/sell/sales-navigator/compare-plans) or $1,079.88 a year. Advanced is $159.99 a month or $1,799.88 a year, and Advanced Plus is by quote
 
-Save 200 people you'd like to know. Sales Navigator then tells you when one of them changes jobs, posts something, or gets a mention. That's your list of reasons to say hello, fresh every morning. Without it, you're scrolling past everyone's holidays.
+Sales Navigator is LinkedIn's own tool for sales. It adds detailed search filters and lets you save the people and companies you care about.
 
-**Pros:**
+The alerts are what make it valuable for social selling. If you save 200 people, Sales Navigator tells you when one of them changes jobs or shares something new. That gives you a natural reason to get in touch.
 
-- Alerts about the people you choose
-- More than 50 filters
-- See who could introduce you
+Here are Sales Navigator's main features:
 
-**Cons:**
+- **50+ search filters:** including job changes in the last 90 days and recent posts
+- **Lead lists and alerts:** follow the people you've saved
+- **InMail:** 50 messages a month to people you're not connected with
+- **Relationship Explorer:** helps you find the right contacts at a company
+- **Message Assist:** AI drafts for your messages
+- **TeamLink:** shows who in your company can introduce you, from Advanced
+- **CRM sync:** on Advanced Plus
 
-- $119.99 a month, or cheaper by the year
-- Only LinkedIn
-- It doesn't write your comments, thankfully
+**Pros**
 
-**Pricing:**
+- **Data from LinkedIn itself:** Members update their own profiles, so job titles are usually current.
+- **Timely reasons to write:** Alerts point you to people with real news.
+- **Safe for your account:** It's LinkedIn's own product, so there's no conflict with its rules.
 
-- Core: [$119.99/month](https://business.linkedin.com/sell/sales-navigator/compare-plans), or $1,079.88 a year
-- Advanced: $159.99/month, or $1,799.88 a year
-- Advanced Plus: ask
+**Cons**
+
+- **Expensive for occasional use:** Core works out to about $90 a month even when you pay for the year.
+- **Contact details are limited:** You'll only see an email address if the member shared it or your CRM supplies it.
+- **It covers one network:** Conversations elsewhere need another tool.
+
+Sales Navigator is worth it if LinkedIn is your main sales channel and you use it several days a week. Pair it with a CRM, because most people need a place for notes and follow-ups. If you already know who you want to reach, start with a cheaper contact tool.
 
 ### 2. folk
 
-**Best for:** remembering who everyone is
+- **Best for:** People with a large professional network to keep organized
+- **Pricing:** [From $24 per user a month](https://www.folk.app/pricing) on Standard, then Premium at $48 and Enterprise from $80, billed yearly
 
-You're reading someone's profile. One click, they're in folk, in a group: "Met in Lisbon", "Podcast people", "Would be a dream customer". Messages from LinkedIn and WhatsApp can come along too. Then it tells you who you haven't written to in a while.
+folk is a lightweight CRM that treats contacts as people in groups. While you're on a LinkedIn profile, the folkX extension saves the person with one click, and you can add them to a group such as "Conference contacts" or "Podcast guests".
 
-**Pros:**
+It also brings in your email, calendar and WhatsApp, so past conversations are on the contact's page when you want to write again.
 
-- One click from the profile
-- Groups that match how you think
-- Good for people who know lots of people
+Here are folk's main features:
 
-**Cons:**
+- **folkX extension:** saves contacts from LinkedIn, Gmail and any website, on every plan
+- **Groups:** sort people by how you know them
+- **Email, calendar and WhatsApp sync:** on every plan
+- **Unlimited contacts:** on every plan
+- **Group messages:** personalized with each person's details
+- **Email sequences:** from Premium
+- **Deals and dashboards:** from Premium
 
-- Deals and sequences on Premium
-- Only the last 30 messages on Standard
-- No free plan
+**Pros**
 
-**Pricing (per user, billed yearly):**
+- **Quick to capture people:** Saving someone takes one click, so you're more likely to do it every time.
+- **Flexible groups:** One person can belong to several, which suits real networks.
+- **No limit on contacts:** Your list can grow without a higher bill.
 
-- Standard: [$24/month](https://www.folk.app/pricing)
-- Premium: $48/month
-- Enterprise: from $80/month
+**Cons**
+
+- **Deals and sequences need Premium:** That doubles the price to $48.
+- **Short history on Standard:** You only see the last 30 interactions with each contact.
+- **No free plan:** There's a 14-day trial.
+
+folk is a strong choice for consultants, founders and partnership teams. One person pays $24 a month. If you want to manage a sales pipeline from the start, compare the price of Premium with Salesflare.
 
 ### 3. Nimble
 
-**Best for:** a small company on Microsoft or Google
+- **Best for:** Small companies on Microsoft 365 or Google Workspace
+- **Pricing:** [One plan at $29.90 per user a month](https://www.nimble.com/pricing/), billed yearly, with a 14-day trial
 
-Hover over somebody and Nimble shows who they are, where they work and when you last spoke. One plan, everything's in it. If you live in Outlook, it's one of few in this list that's really at home there.
+Nimble brings contacts, calendars and email into one relationship CRM. Its Prospector extension shows someone's details, their company and your past contact with them while you're on a social profile, in your inbox or on a website.
 
-**Pros:**
+It's one of the more natural options in this list for Outlook users, since it works with Microsoft 365 as well as Google.
 
-- Works on almost any web page
-- One simple price
-- Emails in steps when you need them
+Here are Nimble's main features:
 
-**Cons:**
+- **Prospector extension:** works in Gmail, Outlook, social sites and on the web
+- **Stay-in-touch reminders:** weekly, monthly or on your own schedule
+- **Group messages:** up to 1,000 personalized emails per user a month, with tracking
+- **AI Sequences:** automated follow-ups
+- **25,000 contacts:** with deals, tasks and pipelines
+- **Tags and segments:** to group and find people
 
-- Screens feel busy
-- 14 days to try
-- Not much for Instagram
+**Pros**
 
-**Pricing (per user, billed yearly):**
+- **One plan with every feature:** You don't have to work out which level you need.
+- **Works in Outlook and Gmail:** Mixed teams can use the same tool.
+- **Reminders built for relationships:** You choose how often to contact each person.
 
-- One plan: [$29.90/month](https://www.nimble.com/pricing/)
-- 14-day trial
+**Cons**
+
+- **Busy screens:** There's a lot of information on each page, so allow time to get used to it.
+- **Limited for Instagram:** Choose Kommo if your customers message you there.
+- **A short trial:** Fourteen days isn't long to see results from relationship building.
+
+Nimble is a sensible choice for a small team that wants contact management with everything included. Three people pay $89.70 a month. Sellers who work alone and don't need a pipeline can pay less with Dex.
 
 ### 4. Dex
 
-**Best for:** one person and their many people
+- **Best for:** One person who wants to stay in touch with their network
+- **Pricing:** [Premium is $12 a month](https://getdex.com/pricing), Professional $20 and Team $39 a seat from two seats, billed yearly
 
-Dex isn't about deals at all. It's about not losing touch. It brings in your LinkedIn connections, notices new jobs and birthdays, and gives you a gentle push: "It's been three months since Leila." There, L. Leila.
+Dex is a personal CRM. It isn't built around sales. It collects your contacts from LinkedIn, Gmail, your calendar and WhatsApp, and reminds you to reach out before too much time has passed.
 
-**Pros:**
+You set how often you'd like to be in touch with each person. When someone changes jobs or has a birthday, Dex lets you know.
 
-- Reminds you kindly
-- Picks up job changes
-- $12 a month
+Here are Dex's main features:
 
-**Cons:**
+- **Contact sync:** from LinkedIn, Gmail, calendar and WhatsApp
+- **Keep-in-touch reminders:** at the interval you choose
+- **Job change and birthday alerts:** for easy reasons to write
+- **LinkedIn sync:** up to 2,500 connections on Premium and 9,000 on Professional
+- **AI research:** background on a person before a meeting
+- **Mail merge and Zapier:** on Professional
+- **Apps:** for phone, web and desktop, plus a browser extension
 
-- No pipeline
-- No free plan
-- For people, not for companies
+**Pros**
 
-**Pricing (billed yearly):**
+- **Low price:** $12 a month is the least in this list.
+- **Focused on relationships:** The reminders fit the pace of social selling.
+- **Works on every device:** You can add a note right after a conversation.
 
-- Premium: [$12/month](https://getdex.com/pricing)
-- Professional: $20/month
-- Team: $39/month a seat, from two seats
+**Cons**
+
+- **No sales pipeline:** You'll need another tool once deals start.
+- **A short trial that needs a card:** On Premium and Professional, you get seven days, so set a reminder if you may cancel.
+- **Built around individuals:** It isn't suited to tracking whole companies.
+
+Dex is ideal if you work alone and your business comes from people you know. When several colleagues share the same contacts, folk is a better fit.
 
 ### 5. Salesflare
 
-**Best for:** when a chat turns into a deal
+- **Best for:** Small B2B teams that turn conversations into deals
+- **Pricing:** [From $29 per user a month](https://salesflare.com/pricing) on Growth, then Pro at $49 and Enterprise at $99 from five users, billed yearly
 
-You've commented, they've commented, and now they'd like a price. Salesflare sits in a side panel on LinkedIn, saves them, finds their work email, and takes it from there with reminders.
+Salesflare is a sales CRM that works in a sidebar on LinkedIn, Gmail and Outlook. When a chat on LinkedIn becomes serious, you can save the person, find their work email and create a deal without leaving the page.
 
-**Pros:**
+From there, it fills in details from your emails and reminds you to follow up.
 
-- Beside LinkedIn and beside your inbox
-- Finds the email address
-- Hardly any typing
+Here are Salesflare's main features:
 
-**Cons:**
+- **Sidebar for LinkedIn, Gmail and Outlook:** on every plan
+- **Work email finder:** uses lead credits, with 5 on Growth and 100 on Pro
+- **Automatic contact details:** from emails and signatures
+- **Visual pipelines:** no hidden limits
+- **Relationship view:** shows who on your team knows whom
+- **Email campaigns:** on every plan
+- **Multi-step email workflows:** from Pro
 
-- A sales tool more than a people tool
-- Email steps on Pro
-- Nothing for Instagram
+**Pros**
 
-**Pricing (per user, billed yearly):**
+- **From profile to deal in one place:** Nothing gets lost between LinkedIn and your CRM.
+- **Little data entry:** Most fields fill in from your conversations.
+- **A 30-day trial:** You have time to try it on real contacts, with no card.
 
-- Growth: [$29/month](https://salesflare.com/pricing)
-- Pro: $49/month
-- Enterprise: $99/month, from 5 users
+**Cons**
+
+- **Focused on sales:** It's less suited to contacts who aren't potential customers.
+- **Few lead credits on Growth:** Finding many new email addresses costs extra.
+- **Nothing for Instagram:** Messages there won't appear on the record.
+
+Choose Salesflare if you already get leads from LinkedIn and lose track of them later. Three people pay $87 a month on Growth. For lighter networking, folk or Dex is easier.
 
 ### 6. Kommo
 
-**Best for:** selling in comments and DMs
+- **Best for:** Selling through Instagram comments and direct messages
+- **Pricing:** [Base is $25 per user a month](https://www.kommo.com/pricing/), Advanced $35 and Pro $45. You pay for at least six months at a time
 
-If your party's on Instagram, you know the comment: "price?" Under every photo. Kommo answers it in private, moves the chat along, and keeps the person as a lead. It's for salons, shops and course makers, and it's good at it.
+Kommo is a CRM for businesses that sell through chat. Messages from Instagram, WhatsApp, Messenger and other channels arrive in one inbox, and each conversation is a card on your sales pipeline.
 
-**Pros:**
+If someone comments "price?" under a photo, Kommo can send them a private message and continue from there. That saves a lot of time for a shop, salon or course creator with an active page.
 
-- Instagram, WhatsApp and Messenger in one inbox
-- Turns comments into chats
-- A bot for the night
+Here are Kommo's main features:
 
-**Cons:**
+- **One inbox:** Instagram, WhatsApp, Messenger, TikTok and Telegram
+- **Comment to message:** starts a private chat from a comment
+- **Sales pipeline:** every chat is linked to a lead
+- **AI reply suggestions:** and summaries, on every plan
+- **Bots without code:** from Advanced
+- **AI agents:** up to three on Advanced and 50 on Pro
+- **Lead ads:** from Meta, TikTok and LinkedIn
 
-- Six months at a time
-- Less useful on LinkedIn
-- Quick answers can sound quick
+**Pros**
 
-**Pricing (per user):**
+- **Handles comments as well as messages:** You can answer interest while it's fresh.
+- **Chats connect to sales:** You can see how many conversations become orders.
+- **Works outside opening hours:** On Advanced, a bot can give a first answer at night.
 
-- Base: [$25/month](https://www.kommo.com/pricing/)
-- Advanced: $35/month
-- Pro: $45/month
-- You pay for at least six months at once
+**Cons**
+
+- **Six months up front:** One person pays $150 to begin on Base.
+- **Little use for LinkedIn networking:** It connects LinkedIn lead forms, but it's built around chat apps.
+- **One Instagram account on Base:** Check the channel limits if you run several pages.
+
+Kommo is the best choice here if customers find you on Instagram. Two people on Base pay $50 a month, or $300 for the first six months. If you sell to businesses on LinkedIn, look at the other tools in this guide.
 
 ### 7. HighLevel
 
-**Best for:** posting and answering for a local business
+- **Best for:** Local businesses that want to schedule posts and answer messages in one place
+- **Pricing:** [Starter is $97 a month](https://www.gohighlevel.com/pricing) for the whole business, Unlimited $297 and Agency Pro $497
 
-Plan next week's posts on Sunday, and answer everything that comes in from one screen. One price for the whole business. If you run three gyms, or do marketing for six dentists, it's worth the size of it.
+HighLevel covers marketing and sales for local businesses. You can plan social posts, reply to messages from several channels and keep a pipeline of new customers.
 
-**Pros:**
+The price is the same however many people use it. That makes it interesting if you run three gyms, or if you're an agency that looks after social media for several clients.
 
-- A planner for posts
-- All chats together
-- Not priced per person
+Here are HighLevel's main features:
 
-**Cons:**
+- **Social planner:** write and schedule posts
+- **One conversation stream:** texts, Messenger, Instagram messages, WhatsApp and live chat
+- **CRM and pipelines:** follow each lead
+- **Missed call text-back:** replies when you can't pick up
+- **Calendars and forms:** for bookings and enquiries
+- **14-day trial:** to test the setup
 
-- Too much for one person
-- $97 to begin
-- A week to set up
+**Pros**
 
-**Pricing:**
+- **Posts and replies together:** You don't need a separate scheduling tool.
+- **A flat price:** Adding staff doesn't raise the monthly fee.
+- **Covers local marketing broadly:** Bookings, texts and follow-ups are included.
 
-- Starter: [$97/month](https://www.gohighlevel.com/pricing) for the whole business
-- Unlimited: $297/month
-- Agency Pro: $497/month
+**Cons**
+
+- **Takes time to set up:** Plan about a week before it's running smoothly.
+- **Costly for one person:** $97 a month is a lot if you only need reminders and notes.
+- **Usage fees:** Phone and email sending are billed on top.
+
+HighLevel is good value for a local business with several staff and channels. For one Instagram page, Kommo costs less. For LinkedIn relationships, neither is the right tool.
 
 ### 8. Omniscient
 
-**Best for:** remembering the whole friendship, not just the like
+- **Best for:** B2B sellers who want social contacts and sales history in one CRM
+- **Pricing:** [From $39 per seat a month](/pricing/), billed yearly, with 750 verified contacts a month. Multichannel is $79, Pro is $139 and Enterprise is a custom price
 
-A warning first. We don't post for you, we don't read your LinkedIn feed, and we don't like or comment for you. If someone offers that, be careful.
-
-What we do starts the moment you'd like to keep somebody. You're on their profile, you click, and they're saved with their company and work email. You see whether a colleague already knows them. If you want to send a note, it waits in a list and you send it yourself. From our Multichannel plan, at $79, a workflow can send connection requests and messages from your own LinkedIn account, with your words. LinkedIn's rules apply to that as well, so for people you'd like to know for years, we'd press send ourselves.
-
-And from then on Otto remembers. Every email, every meeting. So six months later you can ask, "Who did I promise to send the boiler guy's number to?" It was Leila.
-
-![A person in Omniscient, with everything that's been said](/assets/blog/product/facts-with-quotes.webp "What you know about somebody, and when they said it")
-
-Here's how it looks next to a profile:
+[Omniscient](/) is an agentic CRM for the whole B2B sale. For social selling, the main part is its Chrome extension. When you're on a LinkedIn profile, you can save the person and their company, look up a work email and see whether a colleague already knows them.
 
 ![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "One click to save the person you're looking at")
+
+From then on, their emails and meetings are kept on the same record. On Pro, you can ask Otto, its AI agent, questions such as "What did we promise to send her?" and get an answer with the original quote.
+
+![A person in Omniscient, with everything that's been said](/assets/blog/product/facts-with-quotes.webp "What you know about someone, and when they said it")
+
+There are two ways to send LinkedIn messages. The first puts them on a list with the text ready, and you send each one yourself. The second is an optional workflow step that sends connection requests and messages from your own account. LinkedIn's rules on automation apply to the second option, so sending by hand is the safer choice for relationships you care about.
 
 Here are Omniscient's main features:
 
@@ -246,98 +308,98 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+**Pros**
+
+- **Saves people where you find them:** [The extension](/product/chrome-extension/) works beside LinkedIn, Gmail and company websites, on every plan.
+- **Remembers what was agreed:** You can [ask about past promises](/product/ask-ai/) and see the source, on Pro.
+- **Shows team connections:** You'll know if a colleague has spoken with someone before you write.
+- **Continues into outreach and deals:** You don't need to move people to another tool when they're ready to buy.
+
+**Cons**
+
+- **No posting tools:** It doesn't publish, schedule, like or comment for you.
+- **Automatic LinkedIn steps cost extra on Email:** They're $25 a month per account, or included from Multichannel.
+- **Limited for Instagram:** It brings in leads from ads, but not direct messages.
+- **Asking questions needs Pro:** That's $100 more per seat than Email.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-social-selling-tools&start=crm
 ```
 
-**Pros:**
-
-- [Save someone from the page you're on](/product/chrome-extension/)
-- [Ask what you promised, and to whom](/product/ask-ai/), on Pro
-- Shows if a colleague knows them
-
-**Cons:**
-
-- Doesn't post or plan posts
-- Automatic LinkedIn messages need Multichannel or an extra $25 a month
-- Instagram brings in ad leads only
-
-**Pricing (per seat, billed yearly):**
-
-- Email: [$39/month](/pricing/), with 750 verified contacts a month
-- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
-- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
-- Enterprise: custom price, talk to us
-- 14-day trial of Pro with 300 verified contacts, no card
+Choose Omniscient if social selling is one part of a longer B2B sale. One person pays $39 a month on Email, $79 on Multichannel with 1,000 contacts, or $139 on Pro with 1,500 contacts and call notes. The 14-day trial covers Pro, with 300 verified contacts and no card. If you only want reminders to stay in touch, Dex does that for much less.
 
 ## All 8 compared
 
 ```tools
 Tool | Domain | Helps you | Starts at | Best for
-LinkedIn Sales Navigator | sales.linkedin.com | Find people | $119.99 | LinkedIn, seriously
-folk | folk.app | Remember people | $24 | Big networks
-Nimble | nimble.com | See who they are | $29.90 | Outlook users
-Dex | getdex.com | Stay in touch | $12 | Just you
+LinkedIn Sales Navigator | sales.linkedin.com | Find people | $119.99 | Frequent LinkedIn sellers
+folk | folk.app | Organize your network | $24 | Large networks
+Nimble | nimble.com | See who people are | $29.90 | Outlook and Google users
+Dex | getdex.com | Stay in touch | $12 | People working alone
 Salesflare | salesflare.com | Turn chats into deals | $29 | Small B2B teams
-Kommo | kommo.com | Answer DMs | $25 | Instagram sellers
-HighLevel | gohighlevel.com | Post and answer | $97 | Local businesses
-Omniscient | tryomniscient.com | Keep the whole story | $39 | B2B, long friendships
+Kommo | kommo.com | Answer messages and comments | $25 | Instagram sellers
+HighLevel | gohighlevel.com | Post and reply | $97 | Local businesses
+Omniscient | tryomniscient.com | Keep contacts and deals together | $39 | Longer B2B sales
 ```
 
-## Fifteen minutes a day
+## A 15-minute daily routine
 
-More than that and you're just scrolling. We've all been there. It was about a dog.
+Regular contact matters more than long sessions. Choose about 50 people you'd like to know better, and spend a few minutes with their news each day.
 
 ```steps
-1. Three minutes, look: What have your 50 people been up to? Skip everyone else.
-2. Five minutes, three comments: Say something only you could say. A number, a story, a friendly "I disagree".
-3. Four minutes, two messages: "Congratulations on the new job. Is it as mad as the last one?" Don't sell.
-4. Two minutes, save: Anyone new? Keep them, and note where you met.
-5. One minute, close the tab: This is the hard one.
+1. Three minutes, check for news: Look at what your 50 people have posted or changed.
+2. Five minutes, write three comments: Add something specific, such as a number, an experience or a polite question.
+3. Four minutes, send two messages: Congratulate someone on a new job or share something useful, without a sales pitch.
+4. Two minutes, save new people: Note where you met and what you talked about.
+5. One minute, set the next step: Add a reminder for anyone who's expecting something from you.
 ```
 
-## A comment that opens doors
+Doing this at the same time each day makes it easier to keep up. If you miss a day, simply continue with the next one.
 
-Somebody posts that they've just hired their tenth person. Here are three ways to answer.
+## How to write a comment that starts a conversation
+
+Say someone posts that they've just hired their tenth employee, and you sell payroll software. Here are three ways to respond:
 
 ```graphic
 kind: rows
-# Three comments
-"Great post! 🔥" | [- Nothing] | Fourteen others wrote it
-"Congrats! We help companies like yours with payroll" | [- Ouch] | That's the person clapping at the party
-"Ten was when our lunch table stopped working. Have you got a second one yet?" | [+ They'll answer] | It's true, it's odd, and it's a question
+# Three comments compared
+"Great post" | [- Easy to miss] | Many other people will write the same
+"Congrats. We help companies like yours with payroll" | [- Too early] | It turns their news into a sales pitch
+"Ten was when we had to write down who approves time off. Have you reached that point yet?" | [+ Invites a reply] | It shares a real experience and asks a simple question
 ```
 
-The third doesn't mention payroll. In March, when payroll goes wrong, they'll remember the lunch table person.
+The third comment doesn't mention a product, and it doesn't need to. It shows that you understand their situation, which is what they'll remember when payroll becomes a problem.
 
-## When do you move to business?
+## When to talk about business
 
-When they do. You'll notice it: "How do you handle that?" "What does something like that cost?" Then answer, briefly, and offer twenty minutes. If they never ask, that's fine too. You've got a friend in payroll.
+It's often best to wait for a sign of interest, such as "How do you handle that?" or "What does something like that cost?" Answer the question briefly, then offer a short call.
 
-If you do want to go first, be plain about it. "I think we could help with this. Would you like me to show you, or shall I leave it?" People like being asked. They don't like being sneaked up on.
+You can also raise it yourself, as long as you're open about it. For example: "This is something we help with. Would it be useful to see how it works?" People appreciate a clear question that's easy to say no to.
 
-## Conclusion
+## Which social selling tool should you choose?
 
-Dex if it's just you. folk or Nimble for a small team that knows everyone. Sales Navigator if LinkedIn's your main street. Kommo if yours is Instagram.
+Sales Navigator is the best way to find and follow people on LinkedIn. To stay in touch with them, Dex suits one person, while folk and Nimble work well for small teams. Kommo is the clear choice for Instagram, and HighLevel makes sense for local businesses with several channels.
 
-If you sell to companies and hate forgetting what people told you, [ours has a very long memory](/product/omniscience/).
+If your conversations lead to B2B deals, compare Salesflare with Omniscient, which keeps [every conversation in one shared memory](/product/omniscience/).
+
+You can begin today without buying anything. Pick your first 50 people, follow the routine for two weeks, and see who writes back. Good relationships take time, and a steady start is the best thing you can give them.
 
 **Read more:** [folk alternatives](/blog/folk-crm-alternatives/) and [folk review](/blog/folk-crm-review/).
 
 ```faq
 Q: What is social selling?
-A: Getting to know possible customers on social networks by being useful and friendly, so they think of you when they need something.
+A: It's getting to know possible customers on social networks by being helpful and staying in touch, so they think of you when they need something.
 
 Q: What is the best tool for social selling on LinkedIn?
-A: Sales Navigator to find and follow the right people, plus a CRM such as folk or Omniscient to remember them.
+A: Sales Navigator is the strongest tool for finding and following people. Add a CRM such as folk, Salesflare or Omniscient to keep notes and follow-ups.
 
-Q: Can I automate social selling?
-A: Reminders and saving contacts, yes. Automatic likes, comments and connection requests break LinkedIn's rules and can cost you your account.
+Q: Can you automate social selling?
+A: Reminders and record keeping are fine to automate. LinkedIn doesn't allow third-party software that automates likes, comments or connection requests, and using it can lead to restrictions on your account.
 
 Q: How long does social selling take to work?
-A: Think in months. Fifteen minutes on most days with the same 50 people beats an hour once a week with strangers.
+A: Plan for months. Fifteen minutes on most days with the same 50 people usually works better than one long session a week.
 ```
 
 ```cta
-Her name was Leila. We'd have remembered.
+Save the people you meet on LinkedIn and keep every conversation. Try Omniscient free for 14 days.
 ```

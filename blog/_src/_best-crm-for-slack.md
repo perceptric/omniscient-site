@@ -63,7 +63,7 @@ Nutshell | nutshell.com | Not listed | Yes | [$13/user/month](https://www.nutshe
 Salesforce | salesforce.com | Depends on the plan | Depends on the plan | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 Clarify | clarify.ai | Sends summaries | Not listed | [$0 with 1,000 credits](https://www.clarify.ai/pricing)
 Pipedrive | pipedrive.com | Not listed | Not listed | [See Pipedrive](https://www.pipedrive.com/en/pricing)
-Copper | copper.com | Not listed | Not listed | [$23/seat/month](https://www.copper.com/pricing)
+Copper | copper.com | Not listed | Not listed | [$59/seat/month on Professional](https://www.copper.com/pricing)
 Capsule | capsulecrm.com | Not listed | Not listed | [$0 for 2 users](https://capsulecrm.com/pricing/)
 ```
 
@@ -118,7 +118,7 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **Questions need Pro:** At $139 a seat, this is the most expensive starting point on the list.
+- **Questions need Pro:** At $139 a seat, this is the highest price shown in the table above.
 - **No deal changes from Slack:** You update the deal in the app.
 - **Answers are visible to the channel:** Think about who's in it before you ask about price or terms.
 
@@ -201,7 +201,7 @@ Here are HubSpot's main features:
 
 - **Admin install:** You may have to wait for approval before you can test it.
 - **One workspace only:** This is a real limit for agencies with a Slack workspace per client.
-- **Automated follow-ups cost more:** Sequences are on Professional, from $100 a seat plus $1,500 for onboarding.
+- **Automated follow-ups cost more:** Sequences are on Professional, at $90 to $100 a seat depending on how you pay, plus $1,500 for onboarding.
 
 If your company already uses HubSpot, the Slack app is well worth turning on. Five seats on Starter cost $100 a month. If you're choosing a new CRM mainly for Slack, Attio lets you ask questions as well as update records.
 
@@ -240,7 +240,7 @@ Here are Nutshell's main features:
 - **No question answering listed:** Its Slack page doesn't mention an assistant you can ask.
 - **Sales automation needs Pro:** That starts at $42.
 
-Nutshell is the best value here for everyday updates. Five people pay $65 a month on Foundation. If your team wants to ask questions in plain language, look at Attio or Omniscient.
+Nutshell is the best value here for everyday updates. Five people pay $65 a month on Foundation. If your team wants to ask questions in plain language, look for a tool with an assistant in Slack, such as Attio.
 
 ### 5. Salesforce
 
@@ -251,7 +251,7 @@ Salesforce owns Slack, and even its Starter Suite includes Slack at no extra cos
 
 What you can do from Slack depends on your plan. Ask to see the exact features on the plan you're considering.
 
-Company size matters here. With 80 salespeople and a full-time administrator, the depth is useful. A team of 15 without one will spend more time on setup than it saves.
+Company size matters here. With 80 salespeople and a full-time administrator, the depth is useful. A team of 15 without one may find the setup takes more time than it can spare.
 
 Here are Salesforce's main features:
 
@@ -468,7 +468,7 @@ These posts go deeper on some of the options:
 
 ```faq
 Q: Can you use Slack as a CRM?
-A: If you only have a handful of customers, a channel for each one can work for a while. But you can't see a pipeline, add up your deals or track next steps, so most teams connect a CRM once things get busy.
+A: If you only have a handful of customers, a channel for each one can work for a while. But you can't see a pipeline, add up your deals or track next steps, so it helps to connect a CRM before things get busy.
 Q: What is the best free CRM for Slack?
 A: Attio is free for three seats and HubSpot is free for two users. Clarify is free for any number of people, with 1,000 credits a month.
 Q: Does Salesforce own Slack?

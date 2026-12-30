@@ -122,7 +122,7 @@ You buy credits in advance, and the agents use them as they work. These are the 
 | Either side can end the contract over a serious breach that isn't fixed within 30 days | Can we leave if it misses a target we've agreed in writing? |
 | You're responsible for having consent to contact people | How do you help us check consent for calls and texts in each country? |
 
-Terms like these are common in custom software contracts. They do mean a bigger commitment than a monthly subscription, so it's worth asking for a short pilot first.
+These terms ask for a bigger commitment than a monthly subscription, so it's worth asking for a short pilot first.
 
 ### How to work out what it's worth to you
 

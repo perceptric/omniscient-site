@@ -203,7 +203,7 @@ Q: Does Capsule sync with Gmail and Outlook?
 A: Yes, on Growth and above. Each user connects a mailbox and turns on Email Sync for each contact. On Free and Starter you save a conversation with the Gmail or Outlook add-on, or by copying in a private Capsule address.
 Q: Does Capsule have project management?
 A: Yes. You get project boards with stages, tasks and emails linked to the client. Growth includes five boards, and automations can create a project when a deal is won.
-Q: Can I use Capsule with ChatGPT or Claude?
+Q: Does Capsule work with ChatGPT and Claude?
 A: Yes, on Growth and above. The connectors can look things up, add notes and tasks, create records and move deals between stages.
 Q: Who is Capsule CRM best for?
 A: Small businesses that sell a service and then deliver it, such as consultants, design studios, accountants and installers. It's less suited to teams that need to find new leads or call all day.

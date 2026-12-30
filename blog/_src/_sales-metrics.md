@@ -147,7 +147,7 @@ A simple list is enough to begin. These habits will keep it accurate and useful.
 
 **Record deals as they happen.** Numbers filled in from memory at the end of the week tend to have gaps. If updates keep slipping, a CRM can take over part of the work. A CRM is software that keeps your customers and deals in one place.
 
-[Omniscient](/) is one option, an agentic CRM for B2B teams. Emails and [meetings](/product/meetings/) land on the right deal, and the pipeline board shows the total value of each stage. On the Pro plan, it suggests a new stage or amount based on what the customer said on a call. You can also [ask it questions](/product/ask-ai/) such as "which deals did we lose on price last quarter?"
+[Omniscient](/) is one option, an agentic CRM for B2B teams. Emails and [meetings](/product/meetings/) land on the right deal, and the pipeline board shows the total value of each stage. The Pro plan adds two more things: it suggests a new stage or amount based on what the customer said on a call, and you can [ask it questions](/product/ask-ai/) such as "which deals did we lose on price last quarter?"
 
 ![The pipeline board in Omniscient with deals in each stage and their values](/assets/blog/product/pipeline-board.webp "The pipeline board in Omniscient, with the total value above each stage")
 

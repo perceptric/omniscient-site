@@ -38,11 +38,11 @@ Say you supply cut flowers to hotels, and two customers start with the same orde
 
 For Customer B, four years at $400 a month is 48 × $400 = $19,200. Three years of restaurant flowers is 36 × $250 = $9,000. That comes to $28,200, before you count the hotel they recommended.
 
-Both customers cost the same to win. The difference came from paying attention to a small problem and offering a fix.
+Both customers started with the same order. The difference came from paying attention to a small problem and offering a fix.
 
 ## Ten small habits that build trust
 
-Small, regular habits are easier to keep up than big gestures, and customers notice them more often. Here are ten to try:
+Small, regular habits are easier to keep up than big gestures. Here are ten to try:
 
 1. **Do what you said, on the day you said it.** Start with this one, because the others won't help much if people can't rely on you.
 2. **Share bad news early.** If the peonies won't arrive for Friday, call as soon as you know and bring two alternatives.
@@ -88,7 +88,7 @@ Choose the top 20 by how much they could grow, as well as by what they spent las
 
 ## Where relationship selling goes wrong
 
-**You never bring up the sale.** It's possible to spend two years on friendly calls without asking about the restaurant's flowers. If you can help, say so. A customer who trusts you will usually be glad to hear it.
+**You never bring up the sale.** It's possible to spend two years on friendly calls without asking about the restaurant's flowers. If you can help, say so. A customer who trusts you may well be glad to hear it.
 
 **You're friendly without being useful.** Pleasant conversation is easy to find elsewhere. Solving a problem, like the lilies, gives customers a reason to stay with you.
 

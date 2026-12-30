@@ -39,7 +39,7 @@ col: Outside WordPress | [= All the others]
 - You may need something to connect your forms
 ```
 
-If customers buy on your site, look at the plugins first, because they can see each person's orders. If your site only brings in the first message and you sell by phone, email or a visit, an outside CRM is usually more comfortable to work in.
+If customers buy on your site, look at the plugins first, because they can see each person's orders. If your site only brings in the first message and you sell by phone, email or a visit, an outside CRM is often more comfortable to work in.
 
 ## What to look for in a CRM for WordPress
 
@@ -103,9 +103,9 @@ Here are HubSpot's main features:
 **Cons**
 
 - **The third person changes the price:** Your team moves to Starter, at $60 a month for three.
-- **Automatic follow-ups are expensive:** They need Professional, from $100 a seat plus $1,500 for onboarding.
+- **Automatic follow-ups are expensive:** They need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 
-HubSpot is the best starting point for most WordPress owners, because it takes the least work to link a form entry to a real contact record. If you mainly need quotes and invoices, look at Jetpack CRM first.
+HubSpot is the best starting point for a WordPress owner who's new to CRMs, because it takes the least work to link a form entry to a real contact record. If you mainly need quotes and invoices, look at Jetpack CRM first.
 
 ### 2. Jetpack CRM
 
@@ -148,7 +148,7 @@ Choose Jetpack CRM if quotes and invoices take up most of your admin time. If yo
 
 FluentCRM is an email marketing tool and contact database that lives in WordPress. It can send a series of emails when somebody signs up, and a different series after they buy something in WooCommerce. A sauna builder might use it to send care instructions a month after each installation.
 
-There's no limit on contacts or emails, which is rare for this kind of tool. You do need a way to deliver the messages. Your own hosting can do it, but a dedicated mail service is safer. If you send 2,000 newsletters from a low-cost hosting plan, many of them could end up in spam.
+There's no limit on contacts or emails. You do need a way to deliver the messages. Your own hosting can do it, but a dedicated mail service is safer. If you send 2,000 newsletters from a low-cost hosting plan, many of them could end up in spam.
 
 Here are FluentCRM's main features:
 
@@ -371,7 +371,7 @@ Salesforce is a CRM that can be adapted to almost any business. It's a fit once 
 
 Form entries reach it through plugins from other makers. The one by CRM Perks works with Contact Form 7, WPForms, Elementor and several more.
 
-Check the plans before you buy. These plugins usually communicate through Salesforce's API, which Starter doesn't include. On Pro Suite it costs an extra $25. The CRM Perks plugin can also use a simpler method called Web2Lead, so ask its makers which one works with your plan.
+Check the plans before you buy. A form plugin may need Salesforce's API, which Starter doesn't include. On Pro Suite it costs an extra $25 a user each month. The CRM Perks plugin can also use a simpler method called Web2Lead, so ask its makers which one works with your plan.
 
 Here are Salesforce's main features:
 
@@ -420,11 +420,11 @@ A few simple habits will turn more of those entries into customers:
 - **The same day:** Reply, even if it's short. "Thanks for getting in touch! Expect a call tomorrow about the size" is enough to show that someone has read the message.
 - **After the call:** Write down what they want, and add a date for the next step.
 - **A few days after the quote:** Call them. Many people have a small question they haven't asked yet.
-- **If they say "next year":** Set a reminder for next year. Few companies remember, so you'll stand out.
+- **If they say "next year":** Set a reminder for next year. It's a small gesture that customers remember.
 
 ## Which CRM is best for WordPress?
 
-HubSpot is the best choice for most people. Its plugin is easy to install, and two people can try it for free. If you need $0 for three people, choose Zoho CRM or Attio.
+HubSpot is the best first choice. Its plugin is easy to install, and two people can try it for free. If you need $0 for three people, choose Zoho CRM or Attio.
 
 To keep everything inside WordPress, pick Jetpack CRM for quotes and invoices or FluentCRM for newsletters. If you'd like help with the setup, Nutshell is the one to call.
 

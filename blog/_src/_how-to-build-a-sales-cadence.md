@@ -41,7 +41,7 @@ Say you sell a tool that helps hotels keep track of their laundry, and you're wr
 
 Three choices make this plan work well.
 
-First, there's always at least one day between contacts, which gives the person time to respond. Second, it alternates between email and phone, because some people rarely answer one of the two.
+First, there's always at least one free day between contact days, which gives the person time to respond. Second, it alternates between email and phone, because some people rarely answer one of the two.
 
 Third, each message makes sense on its own. It may be the only one they read, so a line like "as mentioned in my last three emails" wouldn't help them.
 
@@ -114,7 +114,7 @@ They get to the end | [~ Take a break] | Wait three to six months, then try with
 
 These rules matter most when your emails are automated. If someone agrees to talk and receives a scheduled "just following up" an hour later, it looks as though nobody read their reply.
 
-If you use software for follow-ups, check that it stops by itself. In [Omniscient](/product/outreach/), a CRM with outreach built in, emails go out from your own mailbox and the follow-ups end when someone replies or books a meeting. LinkedIn steps can wait on your to-do list with the text ready, or go out from your own account, which is included from the Multichannel plan. It doesn't have a phone dialer, so a team that sells mainly by phone would need a separate calling tool or a CRM with calling built in.
+If you use software for follow-ups, check that it stops by itself. In [Omniscient](/product/outreach/), a CRM with outreach built in, emails go out from your own mailbox and the follow-ups end when someone replies or books a meeting. LinkedIn steps can wait on your to-do list with the text ready, or go out from your own account. One LinkedIn account is included from the Multichannel plan, and it's $25 a month per account on the Email plan. It doesn't have a phone dialer, so a team that sells mainly by phone would need a separate calling tool or a CRM with calling built in.
 
 ![An Omniscient workflow that starts when a deal moves to Proposal, waits three days, then tells the owner if the buyer replied or sends a reply if they didn't](/assets/blog/product/workflow.webp "A follow-up that checks for a reply before it does anything")
 
@@ -149,7 +149,7 @@ Then change one thing and try it with the next 100 people. A single change lets 
 - **Everything happens in week one.** Three emails in three days can feel like pressure. Leave more room between them so people have time to answer.
 - **Every message asks for a meeting.** Send something helpful in at least two of them without asking for anything back. It shows the reader that your emails are worth opening.
 - **You always call at the same time.** If they have a team meeting at 9 today, they may well have one tomorrow too. Try the afternoon for the second call.
-- **There's no closing email.** A clear, polite last message tells people where things stand, and it often prompts a reply from someone who meant to answer.
+- **There's no closing email.** A clear, polite last message tells people where things stand, and it may prompt a reply from someone who meant to answer.
 - **The plan is too complicated.** A cadence with 14 steps and three different paths takes a lot of upkeep. Begin with a simple one and add steps only when your results call for them.
 
 ## Conclusion
@@ -166,7 +166,7 @@ A: Six to eight over two or three weeks is a good start for people who don't kno
 Q: What is the difference between a sales cadence and a sales sequence?
 A: In everyday use, they mean the same thing. Some tools say cadence and others say sequence. Both describe when and how you contact someone.
 Q: How many days should there be between touches?
-A: Two or three days works well for most people. The example in this post uses days 1, 3, 6, 9, 12 and 15. You can leave more time for busy executives, and less for people who came to you.
+A: Two or three days is a good starting point. The example in this post uses days 1, 3, 6, 9, 12 and 15. You can leave more time for busy executives, and less for people who came to you.
 Q: Can you automate a sales cadence?
 A: You can automate the emails and the reminders. It's better to make the calls yourself and to write to your most important prospects by hand. Whatever you automate, check that it stops as soon as someone answers.
 ```

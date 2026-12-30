@@ -55,7 +55,7 @@ Delete old service providers, one-time contacts and anyone you no longer recogni
 
 ### 3. Choose your columns
 
-Nine columns are enough for most people: name, company, role, phone, email, group, last contact, next step and notes. Each extra column is one more thing to fill in, so add others only when you have a clear use for them.
+Nine columns are a good start: name, company, role, phone, email, group, last contact, next step and notes. Each extra column is one more thing to fill in, so add others only when you have a clear use for them.
 
 ### 4. Create groups you'll use
 
@@ -80,7 +80,7 @@ The right tool depends on how many people you deal with, and how many colleagues
 | Contact app | Keeping in touch with a network | You start tracking deals and revenue |
 | CRM | Customers, deals and a team | Your needs change, or you outgrow the plan |
 
-A spreadsheet is a good place to start, because most people already know how to use one. It's probably time for something else when two or more of these apply:
+A spreadsheet is a good place to start, because many people already know how to use one. It's probably time for something else when two or more of these apply:
 
 - Two people edit it, and changes get lost
 - You often need details that are buried in an email
@@ -101,15 +101,15 @@ People change jobs and phone numbers, so even a careful list needs some attentio
 - **Set aside ten minutes a week.** Look at whom you spoke to, and check that each person has a note.
 - **Automate what you can.** Manual updates often stop during busy periods, so it helps to have software record emails and meetings for you.
 
-[Omniscient](/product/email-sync/) is an agentic CRM that handles much of the last point. Connect your inbox and calendar, and the people you write to and meet are added with their conversation history. It can [merge duplicates](/product/clean-data/) and fill in missing details as well.
+[Omniscient](/product/email-sync/) is an agentic CRM that handles much of the last point. Connect your inbox and calendar, and the people you write to and meet are added with their conversation history. You can [merge duplicates](/product/clean-data/) in it, and it fills in missing details as well.
 
-On the Pro plan, you also get notes after calls, and you can ask a question such as "Who's Anne from the brewery?" and [get an answer](/product/ask-ai/) from past emails and meetings.
+Plans start at $39 a seat a month billed yearly. On Pro, at $139, you also get notes after calls, and you can ask a question such as "Who's Anne from the brewery?" and [get an answer](/product/ask-ai/) from past emails and meetings.
 
 ![A list of people in Omniscient with their company, job title and contact details](/assets/blog/product/people-list.webp "Contacts in Omniscient, with each person's company, title and details")
 
 ![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Earlier emails and meetings with one contact")
 
-It's designed for B2B teams that want to find leads and manage deals too. If you only need an organized address book, it's more than you need, and a contact app or a spreadsheet will be simpler.
+It's designed for B2B teams that want to find leads and manage deals too. If all you want is an organized address book, a contact app or a spreadsheet will be simpler.
 
 ## Common contact management mistakes
 

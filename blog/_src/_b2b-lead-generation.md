@@ -13,7 +13,7 @@ summary: "What B2B lead generation is, eight strategies compared with examples, 
 
 Many companies win their first few customers through people they already know. The next stage is harder, because you need a dependable way to meet buyers you haven't met yet, and there's plenty of conflicting advice on how to do it.
 
-You don't need to follow all of it. One or two methods that suit your buyers, done steadily, will usually serve you better than trying everything.
+You don't need to follow all of it. One or two methods that suit your buyers, done steadily, will often serve you better than trying everything.
 
 This guide explains what B2B lead generation is and compares eight strategies, with an example of each. It then helps you choose two and work out whether they're worth the money.
 
@@ -83,11 +83,11 @@ Ask soon after something has gone well, and be specific. "You mentioned your sis
 
 You post about the problems your buyers have and talk to the people who respond. Short, practical posts that answer a real question are enough. You don't need a large following.
 
-A payroll consultant, for example, could explain one confusing rule every week. After a few months, readers will think of her when they have a payroll problem. Check first that your buyers use LinkedIn for work, because restaurant owners may spend very little time there.
+A payroll consultant, for example, could explain one confusing rule every week. After a few weeks, readers may start to think of her when they have a payroll problem. Check first that your buyers use LinkedIn for work, because restaurant owners may spend very little time there.
 
 ### 4. Events
 
-An event could be a trade show, a local breakfast, or a table at a conference. Meeting in person builds trust faster than most other methods, which is especially helpful if you sell something expensive.
+An event could be a trade show, a local breakfast, or a table at a conference. Meeting in person can build trust quickly, which is especially helpful if you sell something expensive.
 
 Events cost money and travel time, so prepare for them. Write down ten people you'd like to meet and message them beforehand, so you arrive with a few conversations already arranged.
 
@@ -121,7 +121,7 @@ Pick two. One should be quick, so you get some conversations soon, and the other
 
 Ask yourself these questions about each one:
 
-1. **Are your buyers there?** Many software buyers use LinkedIn, while fewer farmers do. Go where your customers already spend their time.
+1. **Are your buyers there?** A software buyer may be on LinkedIn every day, while a farmer may rarely open it. Go where your customers already spend their time.
 2. **Will you still want to do this in two months?** If you don't enjoy writing, a blog will be hard to keep up. A method you like is one you'll continue.
 
 The pest control company might choose calls to new restaurants and a partnership with the kitchen installer. The two work well together, because both lead to the same person at the same moment.
@@ -183,7 +183,7 @@ Software won't replace the personal side of events, referrals, and partnerships,
 ## What are the most common lead generation mistakes?
 
 - **Counting leads and forgetting about customers.** Eighty leads is encouraging, but check how many of them bought something before you repeat the strategy.
-- **Buying a very large list.** A list of 10,000 contacts may have been sold to many other companies as well. Fifty people you chose yourself will usually get you further.
+- **Buying a very large list.** A list of 10,000 contacts may have been sold to many other companies as well. Fifty people you chose yourself can get you further.
 - **Trying six things at once.** Your time gets spread so thin that none of them gets a fair test. Two at a time is easier to judge.
 - **Never going back to old leads.** If someone said "maybe next year", put a date in your calendar. A well-timed message shows that you listened.
 

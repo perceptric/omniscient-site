@@ -19,7 +19,7 @@ In this guide, you'll find a 15-minute routine, a one-page brief you can copy an
 
 ## How long should sales meeting prep take?
 
-Fifteen minutes is enough for most meetings. A quick check-in needs about five, and a very large deal may deserve an hour. Beyond that, extra research rarely changes how you run the conversation.
+Fifteen minutes is a good target. A quick check-in needs about five, and a very large deal may deserve an hour. Beyond that, extra research is less likely to change how you run the conversation.
 
 Here's a simple way to divide the time:
 
@@ -143,7 +143,7 @@ Check any quote before you repeat it, too. Open the original email or note and c
 
 ## How to prep for meetings in Omniscient
 
-[Omniscient](/product/meetings/) is an agentic CRM that prepares a brief before each customer meeting. It shows who's coming, what they said last time, where the deal stands and which questions are still open. The brief is built from your synced emails and past calls. For someone you've never met, it uses what's known about their company. Meeting briefs are part of the Pro plan.
+[Omniscient](/product/meetings/) is an agentic CRM that prepares a brief before each customer meeting. It shows who's coming, what they said last time, where the deal stands and which questions are still open. The brief is built from your synced emails and past calls. For someone you've never met, it uses what's known about their company. Meeting briefs are part of the Pro plan, at $139 a seat a month billed yearly.
 
 ![A prep brief in Omniscient with why you're meeting, who's coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A meeting brief in Omniscient, with open items and questions to ask")
 

@@ -46,7 +46,7 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Basic $39 a seat billed yearly or $47 monthly plus $0.04 a lead; Pro $69 or $83 plus $0.03; Enterprise $339 or $407 plus $0.02. 14-day trial of Pro with 300 leads, no card. Leads added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Basic. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts a month; Multichannel $79 or $95 with 1,000 and LinkedIn sending from your own account; Pro $139 or $167 with 1,500; Enterprise custom price. Extra contacts $0.04 each, $0.03 on Pro. LinkedIn on Email $25 a month per account. 14-day trial of Pro with 300 verified contacts, no card. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Email, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. No free seats. Five seats: 5 x 39 = $195, 5 x 79 = $395, 5 x 139 = $695. No phone dialer, no Free plan",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
     },
@@ -82,13 +82,13 @@
     },
     {
       "id": "four",
-      "claim": "4 x $9 = $36; 4 x $13 = $52; 5 x $12 = $60 (seats in packs of 5); 4 x $20 = $80; 4 x $35 = $140; 4 x $39 = $156",
+      "claim": "4 x $9 = $36; 4 x $13 = $52; 5 x $12 = $60 (seats in packs of 5); 4 x $20 = $80; 4 x $35 = $140; 4 x $39 = $156; 4 x $39 = $156 (Freshsales Pro); $39 - $9 = $30; 4 x $99 = $396 (Close Growth); 4 x $25 = $100 (Nutshell Growth); 5 x $17 = $85 (monday Standard)",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "example",
-      "claim": "Saturday 9:14, Sam and Jo, leads over $10,000, the points table, 50 leads, six tries over three weeks",
+      "claim": "A team of four that installs kitchens, leads over $10,000, the points table, 50 leads, six tries over three weeks, ten minutes, last ten lost leads",
       "status": "example",
       "evidence": "the example company"
     },
@@ -109,6 +109,48 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-hubspot",
+      "claim": "HubSpot: forms, live chat, email tracking, pipelines, meeting links, Breeze, over 2,000 apps; sequences and forecasting on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (and docs/blog-features.md, docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "features-pipedrive",
+      "claim": "Pipedrive: automations 50 per company on Growth and 150 on Premium; sequences 5 on Growth and 25 on Premium; email sync from Growth; LeadBooster from Premium; rotting deals; Nova briefings and unlimited contacts on every plan",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive and https://support.pipedrive.com/en/article/new-pipedrive-plans (and docs/blog-features.md, docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "features-zoho",
+      "claim": "Zoho CRM: workflows and web forms on every plan; cadences, forecasting and calling from Standard; 10 custom fields a module on Standard; Blueprint, AI agents and call transcripts from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (and docs/blog-features.md, docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "features-freshsales",
+      "claim": "Freshsales: 500 Freddy AI Agent sessions once, then $49 per 100; scoring, sequences, territories and deal insights from Pro; forecasting insights on Enterprise",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/ (and docs/blog-features.md, docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "features-close",
+      "claim": "Close: calling and texting on every plan billed on top; workflows and Power Dialer from Growth; Predictive Dialer on Scale; MCP on every plan; free data move",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (and docs/blog-features.md, docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "features-nutshell",
+      "claim": "Nutshell: chatbot, unlimited contacts and email sync on every plan; assignment rules, activity reports and quotas from Growth; automation and scheduler from Pro; free onboarding and data migration",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (and docs/blog-features.md, docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "features-monday",
+      "claim": "monday CRM: unlimited pipelines, free viewers and 24/7 support on every plan; two-way email from Standard; 100,000 contacts and deals on Pro",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (and docs/blog-features.md, docs/blog-tool-facts.md)"
     }
   ]
 }

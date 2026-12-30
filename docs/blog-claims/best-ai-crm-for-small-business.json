@@ -265,6 +265,12 @@
       "claim": "Salesforce Flow Builder isn't on Starter Suite; Pro Suite allows 5 flows",
       "status": "supported",
       "evidence": "https://www.salesforce.com/sales/pricing/ (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "bigin-usd",
+      "claim": "Bigin: Free for 1 user, Express $7 and Premier $12 a user a month billed annually; five Premier seats $60",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html (read December 30, 2026, docs/blog-prices.md); 5 x $12"
     }
   ]
 }

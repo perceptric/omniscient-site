@@ -11,7 +11,7 @@ summary: "The difference between upselling and cross-selling, when to bring it u
 
 # What Is Upselling and Cross-Selling? Examples
 
-Your current customers already know your work, so they're often the easiest place to find new revenue. Upselling and cross-selling are the two ways to grow those accounts, and both work best when the offer solves a problem the customer already has.
+Your current customers already know your work, so they're a good place to look for new revenue. Upselling and cross-selling are the two ways to grow those accounts, and both work best when the offer solves a problem the customer already has.
 
 Read on for how the two differ, what to say in each case, and when to raise the subject. You'll also learn how to spot opportunities in your customer list and estimate what they're worth.
 
@@ -95,7 +95,7 @@ To earn the same from new business, you'd need more than three new customers at 
 
 ## How to upsell without putting people off
 
-**Make one suggestion at a time.** A long list of extras is hard to consider, and customers often turn all of it down.
+**Make one suggestion at a time.** A long list of extras is hard to consider, and it's easier to turn all of it down.
 
 **Explain what it's for.** "So your guests don't have to wait in line" gives them a reason to say yes. "It's our premium option" doesn't tell them much.
 
@@ -107,7 +107,7 @@ To earn the same from new business, you'd need more than three new customers at 
 
 ## Whose job is it?
 
-In small companies, it's usually whoever knows the customer. In larger ones it can fall between two teams, since sales is busy with new customers and customer success may not feel comfortable selling.
+In small companies, it can be whoever knows the customer. In larger ones it can fall between two teams, since sales is busy with new customers and customer success may not feel comfortable selling.
 
 A simple split helps. The person who looks after the customer notices the need and asks the first question. If there's interest, someone from sales handles the offer.
 
@@ -133,7 +133,7 @@ A: Suggesting that a bakery delivers breakfast along with the coffee cart, so th
 Q: When is the best time to upsell?
 A: After a success, when the customer reaches a limit, or when something changes for them, such as a new office. Avoid it when they have an open complaint.
 Q: Why are upselling and cross-selling important?
-A: They bring in more revenue from people who already trust you, which is usually quicker and cheaper than winning new customers.
+A: They bring in more revenue from people who already trust you, so you don't have to find them and earn that trust from the start.
 ```
 
 ```cta

@@ -76,7 +76,7 @@ Use this when your CRM has an MCP server but isn't in the directory. You need it
 1. Open Connectors: Click Customize, then Connectors, then + Add.
 2. Choose custom: Select Add custom connector.
 3. Paste the address: Enter it exactly as the vendor writes it, including everything after the slash.
-4. Check the sign-in method: Claude fills this in. For most CRMs it's OAuth, which means you log in as usual.
+4. Check the sign-in method: Claude fills this in. It's often OAuth, which means you log in as usual.
 5. Add and connect: Click Add, sign in to your CRM and approve the access.
 ```
 
@@ -115,7 +115,7 @@ If you're not an owner, open the CRM's page in the directory and click Request. 
 
 ## What should Claude be allowed to change?
 
-Start with little access and add more as you see that the answers are right. This order works for most teams:
+Start with little access and add more as you see that the answers are right. Here's a careful order to follow:
 
 ```graphic
 kind: rows

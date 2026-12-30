@@ -135,7 +135,7 @@ Set aside an hour together and agree on these three points in writing:
 
 The third point is the easiest to forget, and it's the one that improves your list over time.
 
-Here's an example. Say marketing sends over 50 MQLs in March. Sales marks 30 as good, 12 as too early, and 8 as the wrong fit. So 30 out of 50 were good, which is 60%.
+Here's an example. Say marketing passes 50 MQLs to sales in March. Sales marks 30 as good, 12 as too early, and 8 as the wrong fit. So 30 out of 50 were good, which is 60%.
 
 You then look at the 8 wrong fits and find that they're all one-person practices like Tom's. That tells you what to change: clinics with one location should lose a few points, and April's list will be more accurate.
 
@@ -159,7 +159,7 @@ It becomes harder to manage when your emails are in one tool, your webinar list 
 
 In [Omniscient](/solutions/inbound/), for example, each person gets a fit score based on your best customers. You can also set up a workflow that gives a new lead to the right salesperson and alerts them in Slack. On the Pro plan, you can see which companies have been looking at your website:
 
-![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "14 pages in 4 visits is a pretty good sign of interest")
+![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "Companies that visited your website, with pages and visits for each")
 
 That covers part of the "interest" side, especially for companies that read a lot and never fill in a form. If you mainly need bulk marketing email with scoring attached, look at a marketing tool instead, because Omniscient doesn't send newsletters.
 

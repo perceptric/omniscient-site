@@ -118,7 +118,7 @@ Emails sent | [= Not much] | It shows your own activity, but nothing about the b
 
 ## What is a sales engagement platform?
 
-A sales engagement platform is software that helps you contact many people without losing track of anyone. Most of them work roughly like this:
+A sales engagement platform is software that helps you contact many people without losing track of anyone. Here's roughly how one works:
 
 1. You build a sequence, which is a series of emails and calls spread over a couple of weeks
 2. It sends each email at the right time and stops when someone answers

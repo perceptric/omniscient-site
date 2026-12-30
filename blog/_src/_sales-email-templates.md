@@ -220,7 +220,7 @@ If the price goes down, take something out of the work as well. Lowering it for 
 >
 > Thanks for being open about the budget. I can't take 15% off for the same work, but I can suggest a smaller version.
 >
-> If we leave out the room pictures and take two angles of each piece, where the quote has four, it comes close to the figure you had in mind. We could add the rooms after the summer, once you know which pieces sell best.
+> If we leave out the 10 room pictures and your team brings the pieces to the studio, it comes close to the figure you had in mind. We could add the rooms after the summer, once you know which pieces sell best.
 >
 > Which option would suit you better?
 >
@@ -264,11 +264,11 @@ Put the change in the first sentence, along with the date and the reason. Custom
 
 Use this once their questions are answered. List what's settled, then ask one question they can answer with a single word.
 
-> **Subject:** The week of April 12
+> **Subject:** Booking the studio from April 12
 >
 > Hi Astrid,
 >
-> You've had the quote, Per is happy with the color test, and the fair is on May 20. I think there's one decision left: shall I book the studio for the week of April 12?
+> You've had the quote, Per is happy with the color test, and the fair is on May 20. I think there's one decision left: shall I book the studio for eight days from April 12?
 >
 > If so, reply with "yes" and I'll send the paperwork today.
 >
@@ -390,14 +390,14 @@ The right place depends on how many people send these emails:
 ```graphic
 kind: rows
 # Where to keep your sales email templates
-Gmail or Outlook | [= One person] | Both have templates built in, so there's nothing extra to set up
+Gmail or Outlook | [= One person] | Both have templates built in, so there's nothing extra to buy
 A shared document | [= A small team] | Everyone uses the same wording, and you copy and paste each email
 A CRM | [+ A team with a pipeline] | Shared templates that are linked to the deal and the customer
 ```
 
 In Gmail, turn templates on from a computer in the advanced settings, and they'll appear under the three dots in a new message.
 
-**[Omniscient](/product/workflows/)** is an agentic CRM with templates the whole team shares. A workflow can send one, or leave it as a draft, when a deal changes stage. On the Pro plan, its AI agent Otto can also write emails such as 10 and 11 from what was said in the meeting, so details like the 74 pieces are already included. Pro costs $139 a seat a month, billed yearly.
+**[Omniscient](/product/workflows/)** is an agentic CRM with templates the whole team shares. A workflow can send one, or leave it as a draft, when a deal changes stage. On the Pro plan, its AI agent Otto can also draft follow-up emails such as number 10 from what was said in the meeting, so details like the 74 pieces can be in the draft already. Pro costs $139 a seat a month, billed yearly.
 
 ![An email drafted by Otto in Omniscient that answers exactly what the customer asked, ready to open in Gmail](/assets/blog/product/otto-email-draft.webp "An email drafted by Otto in Omniscient, based on the conversation")
 

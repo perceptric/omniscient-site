@@ -86,6 +86,9 @@ Ratings: only the Capterra scores already in our posts (listed under each tool).
 - Standard: $14/user/month billed annually or $20 billed monthly; Professional: $23 or $35; Enterprise: $40 or $50 (read in a browser in December, see docs/blog-checks.md). A plain request sees no US prices, so re-read them in a browser, or link "See Zoho's pricing".
 - Rating: 4.3/5 on Capterra (https://www.capterra.com/p/155928/Zoho-CRM/reviews/)
 
+## Bigin by Zoho CRM (bigin.com/pricing.html), read December 30, 2026
+- Free: $0, 1 user and 500 records. Express: $7/user/month billed annually or $9 billed monthly, 50,000 records; Premier: $12 or $15, 100,000 records; Bigin 360: $18 or $21, 1 million records.
+
 ## Twenty (twenty.com/pricing, re-read December 26, 2026)
 - Self-hosting the open-source version is free. 30-day free trial, no credit card.
 - Pro: $9/user/month billed annually

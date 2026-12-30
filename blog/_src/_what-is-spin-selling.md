@@ -114,7 +114,7 @@ That last part matters in larger sales, because the person you're talking to oft
 
 **Prepare problems before you prepare questions.** Write down three problems a store like Ruth's is likely to have. The questions will come more easily in the call, and they'll sound like your own words.
 
-**Follow the answer.** When Ruth says "it's difficult", ask about that, even if your list says something else comes next. It shows you're listening, and it usually leads to better information.
+**Follow the answer.** When Ruth says "it's difficult", ask about that, even if your list says something else comes next. It shows you're listening, and it often leads to better information.
 
 **Limit the situation questions to two or three.** More than that and the call can start to feel like a form, with little in it for the customer.
 
@@ -140,9 +140,9 @@ It's hard to write that down word for word while you're listening. A recording o
 
 ## Conclusion
 
-SPIN selling puts four kinds of questions in a sensible order: how things work now, what goes wrong, what that leads to, and what a fix would be worth. Implication questions usually deserve most of your preparation, because they show the customer why the problem matters.
+SPIN selling puts four kinds of questions in a sensible order: how things work now, what goes wrong, what that leads to, and what a fix would be worth. Implication questions deserve most of your preparation, because they show the customer why the problem matters.
 
-For your next call, start by preparing just one. "What happens then?" is short and works in almost any industry. Once that feels comfortable, choose a few more from the list above and adapt them to your customers. Good luck with the call.
+For your next call, start by preparing just one. "What happens then?" is short, and you can use it whatever you sell. Once that feels comfortable, choose a few more from the list above and adapt them to your customers. Good luck with the call.
 
 ```faq
 Q: What does SPIN stand for in SPIN selling?

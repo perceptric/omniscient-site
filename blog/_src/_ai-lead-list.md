@@ -158,7 +158,9 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
-Omniscient is a good choice if you want to find leads, email them and manage the deals in one place. It's less helpful for very small local businesses, such as a two-person shop with only a Facebook page, because they rarely appear in databases of professionals. For those, a map search and a phone call work better. If you're happy with your CRM and only need contact data, a separate lead database will be simpler.
+Omniscient is a good choice if you want to find leads, email them and manage the deals in one place. It's less helpful for very small local businesses, such as a two-person shop with only a Facebook page, because they may not appear in a database of professionals. For those, a map search and a phone call work better. If you're happy with your CRM and only need contact data, a separate lead database will be simpler.
+
+Plans start at $39 a seat a month billed yearly, with 750 verified contacts included. Budget $139 a seat if you also want the features on Pro.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=ai-lead-list&start=crm
@@ -180,13 +182,13 @@ Start by writing your sentence with a role, a type of company, a size, a place a
 Q: Can ChatGPT build a lead list?
 A: It can help you describe the buyer, find companies on the web and score them. Don't rely on names and email addresses it gives you from memory, because it can make them up. Use a tool with a real people database for those.
 Q: How many leads should be on the list?
-A: As many as you can write to properly in about a month. For one person, that's often 100 to 200. With a list of 5,000, it's hard to send anything more than a generic message.
+A: As many as you can write to properly in about a month. For one person, 100 to 200 is a good range to start with. With a list of 5,000, it's hard to send anything more than a generic message.
 Q: How accurate are AI lead lists?
 A: It depends on the database behind it and how you describe the buyer. Check 10 names by hand before you run the full list. If fewer than eight fit, improve the description first.
 Q: How often should you refresh a lead list?
 A: People change jobs often, so check a list again before you reuse it if it's more than about three months old. Building a small new list each month also works well.
 Q: Is it better to buy a list?
-A: Usually not. A bought list is often sold to several companies, so your competitors may have it too, and it can be hard to tell when the details were last checked.
+A: Building your own is the safer choice. A bought list may be sold to several companies, so your competitors could have it too, and it can be hard to tell when the details were last checked.
 ```
 
 ```cta

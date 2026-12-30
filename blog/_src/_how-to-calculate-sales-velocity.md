@@ -66,7 +66,7 @@ clock | Sales cycle | Average days from the first real conversation to the signa
 A few details make each number more reliable:
 
 - **Number of deals:** Count only deals where the buyer is still in contact with you. Old deals raise your velocity without bringing in any money.
-- **Average deal value:** Use deals you've won. Amounts on open deals are estimates, and they tend to come down before the signature.
+- **Average deal value:** Use deals you've won. Amounts on open deals are estimates, and they can come down before the signature.
 - **Win rate:** Count only finished deals. If you won 10 and lost 30, that's 10 ÷ 40, or 25%.
 - **Sales cycle:** Start from the first real conversation. If you count from the day someone was added to a list, the cycle will look longer than it is.
 
@@ -114,7 +114,7 @@ Whenever your deals vary a lot in size or speed, split them this way. A single a
 
 ## How can you increase your sales velocity?
 
-You have four numbers to work on. This order starts with the changes that usually cost the least.
+You have four numbers to work on. This order starts with the changes that need the least extra work.
 
 ### 1. Make your sales cycle shorter
 

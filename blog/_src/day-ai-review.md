@@ -293,7 +293,7 @@ Day AI is worth it if you have someone who can manage a few agents and only part
 
 Choose something else if finding new customers is your main problem, or if you'd like to test the product for free first. [Omniscient](/) includes [lead finding](/product/find-leads/) on its first plan, adds [skills](/product/skills/) on Pro, and has a 14-day free trial, so you can see whether it finds companies you'd want to contact.
 
-Whichever you choose, try it with a real deal or two before you commit to a year. It'll tell you more than any demo.
+If Day AI is on your shortlist, ask to see an agent work on one of your own deals before you pay for a year. We hope this helps you choose with confidence.
 
 ```faq
 Q: How is Day AI priced?

@@ -112,9 +112,9 @@
     },
     {
       "id": "calls",
-      "claim": "40 calls a day, 20 people and over 100 people are rules of thumb we suggest",
+      "claim": "40 calls a day, 20 people and over 100 people are rules of thumb used as examples",
       "status": "example",
-      "evidence": "Our suggestion for choosing"
+      "evidence": "Suggestion for choosing"
     },
     {
       "id": "count",
@@ -235,6 +235,42 @@
       "claim": "Saves up to 10 people per click; looks up work emails; fit score out of 100; people in an open Gmail email with their record; team templates in Gmail; works on LinkedIn, Sales Navigator, Gmail and company websites; not in the Chrome Web Store yet",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "hubspot-pro-range",
+      "claim": "HubSpot Professional is $90 to $100 a seat a month depending on how you pay; ten seats are $900 to $1,000",
+      "status": "math",
+      "evidence": "10 x $90 = $900; 10 x $100 = $1,000. Prices from https://www.hubspot.com/pricing/sales (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "ten-more",
+      "claim": "Ten seats: Dynamics 365 Enterprise $1,050, Copper Professional $590, Twenty Pro cloud $90, Less Annoying CRM $150 plus tax",
+      "status": "math",
+      "evidence": "10 x $105, 10 x $59, 10 x $9, 10 x $15; prices from docs/blog-tool-facts.md and https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing"
+    },
+    {
+      "id": "salesforce-max",
+      "claim": "Salesforce Max is $550 a user a month billed annually",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "freshsales-bot",
+      "claim": "Freddy AI Agent costs $49 per 100 sessions after 500 one-time sessions",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/ (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "zoho-mass",
+      "claim": "Zoho CRM Standard sends 250 mass emails a day for the whole company; Blueprint and AI agents start on Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "zoho-usd",
+      "claim": "Zoho CRM: Standard $14, Professional $23 a user a month billed annually; ten seats $140 and $230",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser in December 2026, docs/blog-prices.md); 10 x $14, 10 x $23"
     }
   ]
 }

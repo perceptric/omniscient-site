@@ -3,22 +3,10 @@
   "checked": "2026-12-27",
   "claims": [
     {
-      "id": "nethunt",
-      "claim": "Basic $24 or $30, Basic Plus $34 or $42 with mass email and WhatsApp, Business $60 monthly with automation, sequences and VoIP integrations, yearly on request; 75% off Business in the first year for startups under 3 years; 14-day trial; email logging on every plan",
-      "status": "supported",
-      "evidence": "https://nethunt.com/pricing"
-    },
-    {
       "id": "four",
       "claim": "Four people: Nimble $119.60, Freshsales Pro $156, Omniscient $156, folk Premium $192, Salesflare Pro $196, Streak Pro $196, NetHunt Business $240, Copper Business $396, Close Growth $396; 75% off $240 is $60",
       "status": "math",
       "evidence": "4x29.90, 4x39, 4x48, 4x49, 4x60, 4x99, 240x0.25"
-    },
-    {
-      "id": "omni",
-      "claim": "Basic $39 plus $0.04 with outreach, Pro $69 plus $0.03, 14-day trial; WhatsApp Business number connects, personal number doesn't",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/whatsapp/"
     },
     {
       "id": "nimble",
@@ -51,12 +39,6 @@
       "evidence": "https://www.copper.com/pricing"
     },
     {
-      "id": "zoho",
-      "claim": "Free $0 for 3 users; cadences with email, task, call and WhatsApp from Standard; 250 mass emails a day on Standard",
-      "status": "supported",
-      "evidence": "https://www.zoho.com/crm/comparison.html"
-    },
-    {
       "id": "fresh",
       "claim": "Growth $9 with phone, email, chat; Pro $39 with sequences; Enterprise $59 with custom modules; $30 between the first two",
       "status": "supported",
@@ -67,12 +49,6 @@
       "claim": "Essentials $35, Growth $99 with power dialer and workflows; calling and texts on every plan, usage extra; 14-day trial",
       "status": "supported",
       "evidence": "https://www.close.com/pricing"
-    },
-    {
-      "id": "example",
-      "claim": "A wine importer with four people selling to restaurants",
-      "status": "example",
-      "evidence": "Sample business"
     },
     {
       "id": "count",
@@ -97,6 +73,42 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "nethunt",
+      "claim": "Basic $24 yearly or $30 monthly with Gmail add-on, email logging, multiple pipelines, 1 messenger account, API and MCP; Basic Plus $34 or $42 with mass email and WhatsApp; Business $60 monthly with automation, multi-channel sequences, VoIP integrations, 50 workflows and 2,000 actions a month; Business Plus $84 monthly; yearly on request for the last two; 75% off Business in the first year for startups under 3 years; 14-day trial",
+      "status": "supported",
+      "evidence": "https://nethunt.com/pricing (read in a browser December 30, 2026)"
+    },
+    {
+      "id": "omni",
+      "claim": "Email $39 with outreach and follow-ups, 14-day trial; WhatsApp Business number connects, personal number doesn't; follow-up drafts on Pro",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/whatsapp/"
+    },
+    {
+      "id": "zoho",
+      "claim": "Free $0 for 3 users; Standard $14 billed yearly; cadences with email, task, call and WhatsApp from Standard; 250 mass emails a day and 10 custom fields per module on Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read December 30, 2026), https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "four-more",
+      "claim": "Four people: Zoho CRM Standard $56, Streak Pro+ $276, Freshsales Growth $36; Salesflare Pro $20 more than Growth; Close Growth $39 more a user than NetHunt Business",
+      "status": "math",
+      "evidence": "4x14, 4x69, 4x9, 49-29, 99-60"
+    },
+    {
+      "id": "copper-more",
+      "claim": "Copper Professional has 15,000 contacts and won and lost tracking",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md, docs/blog-tool-facts.md (copper.com/pricing)"
+    },
+    {
+      "id": "features",
+      "claim": "Feature lists for Nimble, Streak, folk, Salesflare, Copper, Zoho CRM, Freshsales and Close, including 25,000 contacts and 1,000 group emails on Nimble; 50 mail merges a day free, 20 and 150 AI credits on Streak; 5 and 100 lead credits on Salesflare; 5,000 and 100,000 records, 250 and 500 mass emails on Zoho CRM; 500 sessions then $49 per 100 on Freshsales; $50 a month plus $0.02 a minute for Close Call Assistant",
+      "status": "supported",
+      "evidence": "docs/blog-features.md (each vendor's pricing page)"
     }
   ]
 }

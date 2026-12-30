@@ -145,7 +145,7 @@ So aim for an ACV that matches how you sell and how much risk you're comfortable
 
 With ten customers, a spreadsheet works well. Add a column each for the total, the one-time fees, the number of years and the ACV. It takes about 15 minutes to set up.
 
-As your list grows, it helps to store the figure on the deal itself so you can sort and compare without copying. Most CRMs, which are tools for keeping track of customers, let you add a field for it.
+As your list grows, it helps to store the figure on the deal itself so you can sort and compare without copying. Many CRMs, which are tools for keeping track of customers, let you add a field for it.
 
 In Omniscient, for example, you can [add your own fields](/product/data-model/) on any plan, such as contract length and yearly value. On the Pro plan, it also reads your call transcripts. If a customer says they'd like a second wall, you get [a suggested new amount](/product/meetings/) with the sentence it came from. If you only want a place to store the yearly value, a basic CRM or the spreadsheet above is enough.
 

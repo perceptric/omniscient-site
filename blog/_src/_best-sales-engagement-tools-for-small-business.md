@@ -229,7 +229,7 @@ Here are JustCall's main features:
 
 - **At least two users:** A person working alone pays for two seats.
 - **Text limits:** Large campaigns need a bundle or a higher plan.
-- **Business texting may need registration:** Some countries, including the US, ask for it before you can send.
+- **Business texting may need registration:** Some countries ask for it before you can send, so allow time for the setup.
 
 JustCall is a practical add-on if your CRM works well but doesn't handle texts. Three people pay $87 a month on Team. If you don't have a CRM yet, Close covers calls, texts and records together.
 
@@ -346,8 +346,8 @@ A long sequence is hard to keep up when sales is only part of your job. These fo
 ```steps
 1. Same day, send the quote: Thank them, include the price and end with one question, such as "Would mornings or afternoons suit you?"
 2. Three days later, call: If they don't answer, leave your name, your number and one helpful detail.
-3. A week later, text or email: Ask something easy to answer, such as "Shall I keep the June date for you?"
-4. Three weeks after the quote, close the loop: "I'll close this for now. If you'd like to pick it up later, just reply to this message."
+3. A week later, text or email: Ask something easy to answer, such as "Would you like to keep the June date?"
+4. Three weeks after the quote, close the loop: "We'll close this for now. If you'd like to pick it up later, just reply to this message."
 ```
 
 It's common to feel pushy after the first message. Most customers don't mind a follow-up when it's useful, and you can always stop if they ask you to. The last message is worth sending too, because a clear ending often prompts an answer.

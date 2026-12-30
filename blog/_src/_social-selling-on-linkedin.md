@@ -11,7 +11,7 @@ summary: "Social selling is being known and useful before anyone needs you. Here
 
 # Social Selling on LinkedIn: The Complete Guide (2027)
 
-Many of the people who'll buy from you this year aren't ready to talk to a salesperson yet. Social selling is a way to become familiar and helpful to them now, so you're one of the first people they contact when the need comes up.
+Some of the people who could buy from you this year aren't ready to talk to a salesperson yet. Social selling is a way to become familiar and helpful to them now, so you're one of the first people they contact when the need comes up.
 
 This guide shows you how to do that on LinkedIn in about 25 minutes a day. It covers your profile, a daily routine, what to post, when to send a message and which numbers tell you it's working. You'll also follow one sale from the first comment to the signed deal.
 
@@ -50,7 +50,7 @@ LinkedIn's **Social Selling Index**, or SSI, is a score from 0 to 100. It rates 
 
 You can check it, but it isn't a good goal. LinkedIn itself says a high score doesn't always match real sales results, and that chasing it can take time away from closing deals.
 
-The four areas behind the score are still a sensible checklist, and the routine below covers all of them.
+The four areas behind the score are still a sensible checklist, and the rest of this guide covers all of them.
 
 ## Set up your profile first
 
@@ -126,7 +126,7 @@ Knowing when to write is one of the harder parts. These four signs are a good gu
 
 When you write, keep the message to that one subject:
 
-> Hi Tom, 14 pages is a lot of form for a brewery your size. I've filled in a few of those, and pages 6 to 9 usually don't apply to you. Would you like to go through it on the phone? It takes about twenty minutes, and you're free to keep your current broker.
+> Hi Tom, 14 pages is a lot of form for a brewery your size. I've filled in a few of those, and pages 6 to 9 usually don't apply to you. Would you like to go through it on the phone? It takes about half an hour, and you're free to keep your current broker.
 
 The message offers something specific and useful, says how long it takes and doesn't ask for a commitment. That makes it easy to accept.
 
@@ -153,13 +153,13 @@ After two months you may have open conversations with a dozen people across Link
 
 A spreadsheet with four columns works well at first: name, last thing they said, next date and source. Set a weekly reminder to read through it.
 
-When that becomes hard to keep up to date, a CRM can help. **[Omniscient](/)** is an agentic CRM that's useful once a conversation moves beyond LinkedIn comments. Emails and meetings land on the person's record without being logged by hand. On the Pro plan, notes from Zoom, Google Meet and Teams calls are added too, and before a call you can read a [short brief](/product/meetings/) with what was said last time.
+When that becomes hard to keep up to date, a CRM can help. **[Omniscient](/)** is an agentic CRM that's useful once a conversation moves beyond LinkedIn comments. Emails and meetings land on the person's record without being logged by hand. On the Pro plan, notes from Zoom, Google Meet and Teams calls are added too, and before a call you can read a [short brief](/product/meetings/) with what was said last time. Pro costs $139 a seat a month, billed yearly.
 
 ![A meeting brief in Omniscient with who is coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A meeting brief in Omniscient, with what was said and what's still open")
 
-LinkedIn steps can also wait as reminders in your [To do](/product/outreach/) for you to send by hand. They can also go out from your own LinkedIn account, and one account is included from the Multichannel plan, at $79 a seat a month billed yearly. For 30 people you want to know well, sending them yourself is the better choice, because each message can reflect what the person said.
+LinkedIn steps can also wait as reminders in your [To do](/product/outreach/) for you to send by hand. If you prefer, Omniscient can send them from your own LinkedIn account. One account is included from the Multichannel plan, at $79 a seat a month billed yearly, and on the Email plan it's $25 a month per account. For 30 people you want to know well, sending them yourself is the better choice, because each message can reflect what the person said.
 
-Omniscient doesn't write your LinkedIn comments or messages, so the daily routine is still yours to do. Pro costs $139 a seat a month, billed yearly. If LinkedIn is your only channel and you have a handful of conversations, the spreadsheet is enough.
+Omniscient doesn't write your LinkedIn comments or messages, so the daily routine is still yours to do. If LinkedIn is your only channel and you have a handful of conversations, the spreadsheet is enough.
 
 ## When social selling isn't the right choice
 

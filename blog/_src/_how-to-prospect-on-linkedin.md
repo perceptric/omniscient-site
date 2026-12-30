@@ -19,7 +19,7 @@ One example runs through all seven steps. Say you've just joined a small company
 
 **To prospect on LinkedIn, list about 20 companies that fit, find the one or two people at each who own the problem, and look for a reason to write now. Follow them and join a conversation first, then send a short invitation or message by hand. Follow up once with something useful, and move to email or phone if you don't hear back.**
 
-![Prospecting on LinkedIn in five steps over two weeks, from 20 companies to first calls](/assets/blog/how-to-prospect-on-linkedin/two-weeks.svg)
+![Prospecting on LinkedIn in five steps over two weeks, from 20 companies to first calls](/assets/blog/how-to-prospect-on-linkedin/two-weeks.svg "The two weeks at a glance. The guide below splits these five stages into seven smaller steps")
 
 ## Step 1: List 20 companies before you look at people
 
@@ -153,7 +153,7 @@ A spreadsheet is fine for one list of 20 companies. If you plan to repeat this e
 
 ![A workflow in Omniscient that waits three days, checks for a reply and then sends a follow-up in the same thread](/assets/blog/product/workflow.webp "A workflow in Omniscient that follows up by email and stops when somebody answers")
 
-On the Multichannel plan, at $79 a seat a month billed yearly, Omniscient can also send the request and the message from your own account. LinkedIn's rules on automation apply to any tool, Omniscient included, so sending by hand is the safer choice for a short list. It doesn't comment on posts for you, so step 4 stays manual.
+Omniscient can also send the request and the message from your own LinkedIn account. One account is included on the Multichannel plan, at $79 a seat a month billed yearly, and on the Email plan it's $25 a month per account. LinkedIn's rules on automation apply to any tool, Omniscient included, so sending by hand is the safer choice for a short list. It doesn't comment on posts for you, so step 4 stays manual.
 
 ## Common mistakes to avoid
 
@@ -170,11 +170,11 @@ To get started, set aside an hour this week and list your first 20 companies. On
 
 ```faq
 Q: How many people should you prospect on LinkedIn a day?
-A: Five researched properly is a good day. That's five profiles read, a reason found for some of them, and a comment or message to the ones who have it.
+A: Around ten is manageable while you're building a list. At three minutes each, that's half an hour. On the other days, spend the time on comments, messages and follow-ups for the people you've already chosen.
 Q: What is LinkedIn's commercial use limit?
 A: It's a monthly cap on searching and viewing profiles for free accounts that look like they're used for hiring or selling. LinkedIn doesn't publish the number. It resets on the 1st of each month, and searching for someone by name doesn't count toward it.
 Q: Can you prospect on LinkedIn without Premium?
-A: Yes. You can search, follow, comment, connect and message your connections for free. You're limited to three connection notes a month and a set amount of searching, which is enough for one careful list at a time.
+A: Yes. You can search, follow, comment, connect and message your connections for free. You're limited to three connection notes a month and a set amount of searching, which can be enough for one short list, especially if you look people up by name.
 Q: Should you add a note to every connection request?
 A: Add one when you have something true and specific to say. On a free account you can only do it three times a month, so save it for people with a clear reason to hear from you.
 ```

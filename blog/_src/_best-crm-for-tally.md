@@ -15,7 +15,7 @@ A Tally form makes it easy for people to contact you. Keeping track of them afte
 
 A CRM solves that part. It's software that keeps a record of the people you do business with and what you need to do next for each one. When it's connected to Tally, every form answer can become a contact with a next step.
 
-Below, you'll find the 8 best CRMs for Tally, how to connect each one, what it does well and where it falls short. The prices are for one person working alone, since many Tally users start that way, and several of these tools are free for one.
+Below, you'll find the 8 best CRMs for Tally, how to connect each one, what it does well and where it falls short. The prices are for one person working alone, and several of these tools are free for one.
 
 ## What to look for in a CRM for Tally
 
@@ -61,7 +61,7 @@ monday CRM | monday.com | Zapier | [$12/seat/month](https://mondaycrm.ai/pricing
 
 ### 1. Attio
 
-- **Best for:** Most Tally users, especially if you want a direct connection
+- **Best for:** People who want Tally connected directly, with no service in between
 - **Pricing:** Free for three seats, then Plus is $40 a month with one seat, billed yearly
 
 Attio is a customizable CRM that builds contact and company records from your email and calendar. It also has its own Tally app. You install the app in Attio, choose your form, and each new answer starts a workflow, which is a set of steps that run automatically.
@@ -170,7 +170,7 @@ Pipedrive is worth paying for if you send quotes every week. If you get only one
 - **Best for:** People who sell to businesses and want more customers than their form brings in
 - **Pricing:** Starts at $39 per seat a month, billed yearly
 
-[Omniscient](/) is an agentic CRM that covers the sale from finding buyers to closing the deal. A form only reaches people who already know about you, and this is the tool here that also looks for new ones.
+[Omniscient](/) is an agentic CRM that covers the sale from finding buyers to closing the deal. A form only reaches people who already know about you, so Omniscient also looks for new ones.
 
 You describe who you'd like to work with, for example "owners of independent cafés in Portland that have more than one location". Otto, its AI agent, builds a list with verified work emails and writes the first messages, which go out from your own mailbox.
 
@@ -251,7 +251,7 @@ Here are Zoho CRM's main features:
 
 **Cons**
 
-- **Setup takes time:** Expect to spend an evening arranging fields and hiding modules.
+- **Setup takes time:** You'll want to arrange the fields and hide the modules you don't need before you start.
 - **Email features cost extra:** The inbox connection and automatic follow-ups start on Standard.
 - **Tally needs Zapier:** There's no direct link.
 
@@ -323,7 +323,7 @@ Here are Streak's main features:
 **Cons**
 
 - **The free plan has no pipelines:** It only includes email tools.
-- **The highest price for one person here:** Pro costs $49 a month.
+- **A high price for one person:** Pro costs $49 a month, while several tools here are free for one.
 - **Gmail only:** It won't work for you if your email is in Outlook.
 
 Streak is a good fit if you use Gmail all day and find separate apps hard to keep up with. If you're happy to open one more tab, Attio's free plan saves you $49 a month.
@@ -412,7 +412,7 @@ Please take the time to do step four. If a field is missing or a step fails, you
 
 ## Which CRM is best for Tally?
 
-For most people, it's Attio. It connects directly, stores each answer in its own field and is free for one person. HubSpot is a good free alternative if you'd like to build an email list, and Pipedrive is the one to try if most of your answers are requests for a quote.
+Attio is the best place to start. It connects directly, stores each answer in its own field and is free for one person. HubSpot is a good free alternative if you'd like to build an email list, and Pipedrive is the one to try if most of your answers are requests for a quote.
 
 If you sell to other businesses and want to find customers yourself, take a look at [Omniscient](/). The trial includes 300 verified contacts, which is enough to see whether there are good matches in your area.
 

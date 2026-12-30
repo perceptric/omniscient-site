@@ -255,7 +255,7 @@ There's no sales expert to help you, no phone dialer and no bulk marketing email
 
 ## Final verdict: is Monaco worth $10,000?
 
-It can be, if you've raised a round, you know who you sell to, and nobody on the team has run sales before. In that situation, the setup and the sales expert could save you months. Take the demo, and ask what month four is likely to cost.
+It can be, if you've raised a round, you know who you sell to, and nobody on the team has run sales before. In that situation, the setup and the sales expert could save you a lot of early work. Take the demo, and ask what month four is likely to cost.
 
 If you don't have $10,000 to commit before your first ten customers, start smaller. [Omniscient](/) has [lead finding](/product/find-leads/) and [a shared memory](/product/omniscience/) on every plan, and [skills](/product/skills/) for each sales job on Pro.
 

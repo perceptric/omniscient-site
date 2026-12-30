@@ -37,7 +37,7 @@ If the forecast always matches the target exactly, check how it's being made. Pe
 
 ## What are the main sales forecasting methods?
 
-These four cover the needs of most small and mid-sized teams:
+Each of these four suits a different kind of business:
 
 ```graphic
 kind: cards
@@ -182,7 +182,7 @@ A: It's the value of your open deals multiplied by how likely you are to win the
 Q: How accurate should a sales forecast be?
 A: There's no single number that's right for every business. Save each forecast, compare it with what you sold, and try to get a little closer every time.
 Q: How often should you update your sales forecast?
-A: Once a month is enough for most small companies. It also helps to look each week at the deals that should close soon.
+A: Once a month is a good rhythm for a small company. It also helps to look each week at the deals that should close soon.
 ```
 
 ```cta

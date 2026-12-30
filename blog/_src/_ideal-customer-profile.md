@@ -41,13 +41,13 @@ Not for us | Couriers, furniture delivery | Different every day, so routes can't
 
 The first few rows appear in most ICPs. They tell you who could buy from you at some point.
 
-The last two rows are often left out, and they make the profile much more useful. "What just happened" is usually called a trigger, and it points to companies that may buy soon. "Not for us" tells your new salesperson which companies to skip, which can save them days of work.
+The last two rows are often left out, and they make the profile much more useful. "What just happened" is often called a trigger, and it points to companies that may buy soon. "Not for us" tells your new salesperson which companies to skip, which can save them days of work.
 
 ## What's the difference between an ICP, a buyer persona, and a target market?
 
 All three describe who you sell to, at different levels of detail. The target market is the widest and the buyer persona is the narrowest:
 
-| | What it describes | For our route planner |
+| | What it describes | For the route planner |
 |---|---|---|
 | Target market | Everyone you could sell to | Companies that deliver things |
 | Ideal customer profile | The companies you do best with | Food wholesalers with 10 to 50 vans |

@@ -89,7 +89,7 @@ Here are LinkedIn Recruiter's main features:
 
 - **No published price:** You'll need a sales conversation to find out whether it fits your budget.
 - **Crowded inboxes:** Good candidates hear from many recruiters, so your message has to be specific to get a reply.
-- **Weak for some jobs:** It's less useful where people don't keep a LinkedIn profile, as in many hourly roles.
+- **Weak for some jobs:** It's less useful in fields where people don't keep a LinkedIn profile.
 
 LinkedIn Recruiter is the strongest search on this list, and it suits companies where finding people is someone's full-time job. Ask whether Hiring Assistant is included in your quote. If you only hire a few times a year, the Lite version below is likely enough.
 
@@ -151,7 +151,7 @@ Here are Zoho Recruit's main features:
 
 **Pros**
 
-- **One post, many job boards:** Publishing a role everywhere at once saves an hour of copying.
+- **One post, many job boards:** Publishing a role everywhere at once saves you from copying the ad into each site.
 - **Works for companies and agencies:** Most tools here only suit one of them.
 - **Low-risk trial:** After 15 days you move to a free plan and keep your data, and paid plans have a 45-day money-back guarantee.
 
@@ -261,7 +261,7 @@ Here are Granola's main features:
 **Pros**
 
 - **You can listen properly:** With notes handled, you're free to ask better follow-up questions.
-- **Works in person too:** It runs on a phone, so it isn't limited to video calls.
+- **On your phone as well:** The iPhone and Android apps mean you aren't tied to a laptop.
 - **Audio isn't kept:** The recording is deleted once it's been transcribed.
 
 **Cons**
@@ -311,7 +311,7 @@ folk earns its $24 if you work in executive search, or if you hire for the same 
 - **Best for:** Recruitment agencies that want more clients
 - **Pricing:** Starts at $39 per seat a month, billed yearly
 
-[Omniscient](/) is an agentic CRM for B2B sales. For an agency, it covers the client side of the business, from finding companies that need people to closing the contract and keeping the account.
+[Omniscient](/) is an agentic CRM for B2B sales. For an agency, it covers the client side of the business, from finding companies that need people to closing the deal and keeping the account.
 
 You start by describing the client you want. An agency that places vet nurses might ask for "practice managers at animal hospitals in Ohio" and get a list of people with verified work emails. Market Signals shows which companies are hiring for the roles you fill, so you can contact the ones with an open position first. The example below is a search for heads of operations:
 

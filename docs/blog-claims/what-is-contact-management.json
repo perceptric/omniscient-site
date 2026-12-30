@@ -20,6 +20,7 @@
       "claim": "People and conversations are added from inbox and calendar; duplicates merged; ask questions in plain words",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/email-sync/ and https://tryomniscient.com/product/clean-data/ and https://tryomniscient.com/product/ask-ai/"
-    }
-  ]
+    },
+{"id":"omniscient-price","claim":"Email plan $39 a seat a month billed yearly; Pro, with call notes and Ask Otto, $139 a seat a month billed yearly","status":"supported","evidence":"https://tryomniscient.com/pricing (read December 29, 2026)"}
+]
 }

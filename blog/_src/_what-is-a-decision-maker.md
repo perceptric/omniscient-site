@@ -15,7 +15,7 @@ A sale can go well for weeks and then slow down because your contact needs appro
 
 This guide explains how to identify that person in companies of different sizes, what to ask without causing offense, and how to reach them. It also covers what to do when you can only speak with someone else.
 
-**A decision maker is the person who has the authority to say yes to a purchase and commit the money.** In a small company it's often the owner. In a larger one it depends on what's being bought and how much it costs, so you'll usually need to ask.
+**A decision maker is the person who has the authority to say yes to a purchase and commit the money.** In a small company it's often the owner. In a larger one it depends on what's being bought and how much it costs, so it's best to ask.
 
 ## Decision maker, influencer, user, gatekeeper
 
@@ -87,7 +87,7 @@ Decision makers are busy and receive many sales messages, so relevance matters m
 
 It's short, it covers cost and risk, and it refers to something that's really happening at the company.
 
-**Call early or late in the day.** Before nine and after five, managers are more likely to answer their own phone.
+**Try calling early or late in the day.** Before nine and after five, there may be nobody else to pick up, so a manager might answer their own phone.
 
 **Ask for an introduction.** "Tim suggested we speak" gives Karen a reason to listen. If Tim is happy to help, ask him to introduce you by email.
 
@@ -117,7 +117,7 @@ You can still help him make the case:
 
 For each company, record who signs, who recommends and who'll use the product. A few fields in any CRM or a shared spreadsheet are enough, as long as they're updated after each conversation.
 
-[Omniscient](/product/omniscience/) can fill in some of this from your conversations. When Tim says that Karen has to approve the purchase, it can note her role along with the quote, and it shows when nobody who signs has been part of the deal yet. You'll also hear about it when a contact [changes jobs](/product/prospecting/). Notes from calls start on the Pro plan, so a smaller plan or a simple spreadsheet may suit you if you mostly sell by email.
+[Omniscient](/product/omniscience/) can fill in some of this from your conversations. When Tim says that Karen has to approve the purchase, it can note her role along with the quote, and it shows when nobody who signs has been part of the deal yet. You'll also hear about it when a contact [changes jobs](/product/prospecting/). Call notes and suggested deal updates start on the Pro plan, so a smaller plan or a simple spreadsheet may suit you if you mostly sell by email.
 
 ![A deal record in Omniscient showing the people involved and what's known about the deal](/assets/blog/product/deal-record.webp "A deal in Omniscient, with the people involved and what's known so far")
 
@@ -135,7 +135,7 @@ A: Look at the company size and the price, ask the front desk who looks after th
 Q: How do you politely ask if someone is the decision maker?
 A: Ask about the process instead. Try "Who else should be part of this?" or "How did you decide last time you bought something like this?"
 Q: Who is the decision maker in a small business?
-A: Usually the owner. As a company grows, heads of departments decide on smaller amounts, and finance or several people together decide on larger ones.
+A: Often it's the owner. As a company grows, heads of departments decide on smaller amounts, and finance or several people together decide on larger ones.
 Q: What if you can only talk to someone who isn't the decision maker?
 A: Help them make the case. Find out what the decision maker will ask, write a half-page answer they can forward, and offer to join a short call.
 ```

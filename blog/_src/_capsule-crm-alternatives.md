@@ -185,7 +185,7 @@ Here are Less Annoying CRM's main features:
 
 - **One price for everything:** Five people pay $75 a month plus tax, and there's no upgrade to plan for.
 - **Phone support:** It's free for every customer and during the trial.
-- **A full month to try it:** You can test it through a complete sales cycle of follow-ups.
+- **A full month to try it:** That's enough time to see whether your team keeps using it.
 
 **Cons**
 

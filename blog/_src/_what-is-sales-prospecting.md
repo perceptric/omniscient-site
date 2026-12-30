@@ -13,7 +13,7 @@ summary: "What sales prospecting is, seven ways to do it, and how many people yo
 
 If you'd like a steadier flow of new customers, prospecting is the habit that gets you there. The deals you close in April often started as names on a list in January, so the work you do this month shapes the sales you make next season.
 
-It can feel uncomfortable at first, because you're contacting people who don't know you and most won't reply. A clear plan makes it much more manageable, and an hour a day is enough for many small teams.
+It can feel uncomfortable at first, because you're contacting people who don't know you and many won't reply. A clear plan makes it much more manageable, and you can start with about an hour a day.
 
 This guide covers what sales prospecting is, seven ways to do it, and how to work out how many people you need to contact. You'll also find an example email to adapt and a weekly plan to follow.
 
@@ -49,7 +49,7 @@ To stand out, start with something the reader will recognize about their own bus
 
 A call can get you an answer right away, and you can ask a follow-up question while you have the person's attention. Expect many calls to end in a no or a voicemail, though, and plan your time around that.
 
-Calling tends to suit people who already use the phone a lot for work, such as restaurant managers and builders. For people who spend the day in focused desk work, such as software engineers, email is usually a better first step.
+Calling tends to suit people who already use the phone a lot for work, such as restaurant managers and builders. For people who spend the day in focused desk work, such as software engineers, email may be a better first step.
 
 ### 3. LinkedIn
 
@@ -169,11 +169,13 @@ This plan takes about an hour a day and gives each day one clear purpose:
 
 | Day | What to do |
 |---|---|
-| Monday | Pick 25 companies and find the right people |
+| Monday | Pick 15 companies and find the right people |
 | Tuesday | Do your research and send the first emails |
 | Wednesday | Call the people who opened or clicked, plus last week's |
 | Thursday | Send second and third messages, comment on LinkedIn |
 | Friday | Answer replies, update your notes, ask for one referral |
+
+Fifteen companies is a starting size, and it leaves room for the three minutes of research on each one. Compare it with your own number from the last section, then add time or a lead finding tool if you need to reach more people.
 
 Block the time in your calendar. Prospecting rarely has a deadline, so it's easy to postpone when customer work comes in. If an hour a day isn't realistic yet, halve the list and keep the same rhythm.
 

@@ -13,9 +13,9 @@ summary: "Which record to keep, how to merge it in four CRMs, and what a merge c
 
 When one customer has several records in your CRM, nobody sees the full history. A rep can open the empty record and send an introduction to someone who has been buying from you for months.
 
-This guide will help you decide which record to keep, merge it in HubSpot, Pipedrive, Attio or Omniscient, and stop most new duplicates before they start. Merging a pair takes about a minute. Allow a second minute to check it first, because in most CRMs you can't undo a merge.
+This guide will help you decide which record to keep, merge it in HubSpot, Pipedrive, Attio or Omniscient, and stop most new duplicates before they start. Merging a pair takes about a minute. Allow a second minute to check it first, because you can't undo a merge in HubSpot, Pipedrive or Attio.
 
-**To merge duplicate contacts, open the record you want to keep, choose Merge, pick the duplicate and check which value wins in each field. Keep the record with the most history, usually the one with the emails on it. Before you confirm, copy anything that only exists on the other record, because most CRMs can't split two contacts again.**
+**To merge duplicate contacts, open the record you want to keep, choose Merge, pick the duplicate and check which value wins in each field. Keep the record with the most history, such as the one with the emails on it. Before you confirm, copy anything that only exists on the other record, because many CRMs can't split two contacts again.**
 
 ## Check that both records are the same person
 
@@ -122,8 +122,8 @@ With 400 possible duplicates, merging everything at once is risky. Some of those
 
 ```steps
 1. Same email address: Merge these in bulk if your CRM can. They're almost certainly the same person.
-2. Same name and same company: Review these ten at a time. At that pace you can get through 100 in about half an hour.
-3. Same name and no other match: Leave them alone for now, since most are different people. You can merge one later if an email or call confirms it.
+2. Same name and same company: Review these ten at a time, so each pair gets a proper look. At two minutes a pair, 100 of them take a little over three hours.
+3. Same name and no other match: Leave them alone for now, since a shared name isn't enough to go on. You can merge one later if an email or call confirms it.
 ```
 
 Clean up companies before people. If "Harborview Hotels" and "Harborview Hotels LLC" are both in your CRM, their contacts are split between two records. Once the companies are merged, it's much easier to see which contacts match.
@@ -132,7 +132,7 @@ If you also have dead email addresses, empty fields and very old deals, plan a f
 
 ## How to prevent new duplicates
 
-Most duplicates come from a few sources:
+Duplicates tend to come from a few sources:
 
 - **Imports without an email column.** The CRM has nothing to match on, so each row can become a new person. HubSpot's help pages warn about this for its own imports.
 - **Private email addresses.** A customer who signs up for your newsletter with a personal address looks like someone new.
@@ -158,7 +158,7 @@ A: Usually because it had no email address to match on, or because the person us
 Q: Should you delete duplicates or merge them?
 A: Merge them in nearly every case, because deleting a record also removes its history. Deleting is fine when the record has no emails, notes or deals.
 Q: How often should you check for duplicates?
-A: Once a month is enough for most small teams. Check again after every import, since that's when large batches appear.
+A: Once a month is a good pace for a small team. Check again after every import, since that's when large batches appear.
 ```
 
 ```cta

@@ -127,6 +127,12 @@
       "claim": "Five people: Copper Professional $295, Freshsales Growth $45 and Pro $195; Nutshell's $65 is about a third of $180",
       "status": "math",
       "evidence": "5x59, 5x9, 5x39, 65/180=0.36"
+    },
+    {
+      "id": "ms365",
+      "claim": "Nutshell and Nimble work with Office 365 or Microsoft 365; Copper is made for Google",
+      "status": "supported",
+      "evidence": "docs/blog-features.md (Nutshell, Nimble and Copper, read December 29, 2026)"
     }
   ]
 }

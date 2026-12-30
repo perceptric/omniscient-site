@@ -193,6 +193,12 @@
       "claim": "Five people a month: Omniscient Email 5 x 39 = $195 and Pro 5 x 139 = $695; Attio Plus 40 + 4 x 35 = $180; HubSpot Starter 5 x 20 = $100; Nutshell Foundation 5 x 13 = $65; Salesforce Starter 5 x 25 = $125 and Pro Suite 5 x 100 = $500; Copper Professional 5 x 59 = $295; Capsule Starter 5 x 18 = $90 and Growth 5 x 36 = $180",
       "status": "math",
       "evidence": "Plan prices from each vendor's pricing page, as logged above"
+    },
+    {
+      "id": "hubspot-pro",
+      "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, re-read December 30, 2026)"
     }
   ]
 }

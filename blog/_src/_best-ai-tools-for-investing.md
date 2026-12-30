@@ -237,7 +237,7 @@ Here are ChatGPT's main features:
 
 - **Unreliable figures:** Statistics need checking at the source.
 - **Training is on by default:** On Free, Go and Plus, your chats can be used for training unless you opt out.
-- **No memory of your deals:** It doesn't know your pipeline unless you give it the details.
+- **No built-in deal data:** It doesn't know your pipeline unless you give it the details.
 
 ChatGPT is worth using at the free level by every member of the team. Plus costs $20 a month for whoever does the most research. Keep founders' decks out of personal accounts. If you prefer Claude, it does this job just as well.
 

@@ -148,9 +148,9 @@ It helps to choose one or two people who may change the setup. Everyone else can
 
 ## Common Problems
 
-- **You can't find Attio in the list.** On a company plan for Claude or ChatGPT, an admin usually has to enable it.
+- **You can't find Attio in the list.** On a company plan for Claude or ChatGPT, an admin may have to enable it.
 - **It can't see a deal your colleague can see.** The AI has the same permissions as you. Check whether you can open the deal in Attio yourself.
-- **You get a rate limit error.** Attio limits calls per workspace, for example 25 changes a second. Normal chats stay far below that. For a large cleanup, ask the AI to work in smaller batches.
+- **You get a rate limit error.** Attio limits calls per workspace, for example 25 changes a second. A single question won't come close to that. For a large cleanup, ask the AI to work in smaller batches.
 - **The answer is missing details.** The AI can only read what's in Attio. If nobody has synced their mailbox, there are no emails to find.
 
 ## 4 Attio MCP Alternatives
@@ -162,8 +162,8 @@ If you're still choosing a CRM, these four connect to AI apps as well:
 ```tools
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [from $39 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
 HubSpot | hubspot.com | A CRM with marketing, sales and service tools on one database | [Free for two users, then from $20 per seat a month](https://www.hubspot.com/pricing/sales) | Teams that send a lot of marketing email
-Close | close.com | A sales CRM with calling built in | [$35 per user a month, billed yearly](https://www.close.com/pricing) | Teams that sell by phone
-folk | folk.app | A light CRM for contacts and relationships | [$24 per user a month, billed yearly](https://www.folk.app/pricing) | Agencies and small teams
+Close | close.com | A sales CRM with calling built in | [Essentials is $35 per user a month, billed yearly](https://www.close.com/pricing) | Teams that sell by phone
+folk | folk.app | A light CRM for contacts and relationships | [From $24 per user a month, billed yearly](https://www.folk.app/pricing) | Agencies and small teams
 ```
 
 ### Omniscient

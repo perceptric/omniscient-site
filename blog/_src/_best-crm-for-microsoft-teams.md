@@ -31,7 +31,7 @@ doc | Work | You open and change CRM records without leaving Teams
 
 Then check the practical details:
 
-- **Who has to approve it:** IT usually manages Teams. Some connections can be set up by any user, while others need a Microsoft admin.
+- **Who has to approve it:** Ask who manages Teams at your company. Some connections can be set up by any user, while others need a Microsoft admin.
 - **Whether it uses a bot:** Some CRMs send a recorder into your meeting as a guest. If your company blocks outside guests, it won't get past the lobby.
 - **Outlook sync:** Teams users often have their email in Outlook. If the CRM doesn't sync it, half of each customer's history will be missing.
 - **The plan:** Alerts and call notes are often on a higher plan than the advertised one.
@@ -188,7 +188,7 @@ Here are HubSpot's main features:
 **Cons**
 
 - **Transcripts need an admin:** Without the full install, your calls aren't synced.
-- **Automated follow-ups cost more:** Sequences and forecasting are on Professional, from $100 a seat plus $1,500 for onboarding.
+- **Automated follow-ups cost more:** Sequences and forecasting are on Professional, at $90 to $100 a seat depending on how you pay, plus $1,500 for onboarding.
 
 HubSpot is the best choice here for alerts and quick tasks, and it doesn't need a large project to get going. Twelve seats on Starter cost $240 a month. If your reps need automated sequences, compare the Professional price with Pipedrive first.
 
@@ -414,7 +414,7 @@ Here are Clarify's main features:
 - **A big jump for automation:** Workflows start on Growth, from $1,000 a month.
 - **Limited summaries on Free:** At 30 credits each, 1,000 credits cover about 33.
 
-Clarify is a strong free CRM for people who use Outlook, and Starter costs the same $40 for 12 people as for three. For Teams calls in particular, choose a tool that lists them, such as Omniscient, Attio or Pipedrive.
+Clarify is a strong free CRM for people who use Outlook, and Starter costs the same $40 for 12 people as for three. For Teams calls in particular, choose a tool that lists them, such as Attio or Pipedrive.
 
 ## What does a CRM for Teams cost?
 
@@ -459,7 +459,7 @@ If alerts are what you want, begin with two:
 - **A deal was won.** Include the name of the person who closed it, so the team can congratulate them.
 - **A big deal has been silent for two weeks.** Someone may know the reason or offer to call.
 
-It's best to leave out "a new contact was created". That alert fires so often that people mute the channel, and then they miss the important ones.
+It's best to leave out "a new contact was created". That alert can fire so often that people mute the channel, and then they miss the important ones.
 
 ## Which CRM is best for Microsoft Teams?
 
@@ -493,7 +493,7 @@ A: Yes. Omniscient reads the transcript that Teams makes. HubSpot can sync your 
 Q: What is the best free CRM for Microsoft Teams?
 A: HubSpot, if you want alerts and tasks for up to two users. You can set up the basic version without a Microsoft admin.
 Q: Do you need an admin to connect a CRM to Teams?
-A: Often, yes. One person can sometimes add basic alerts on their own. Access to recordings and transcripts usually needs a Microsoft 365 admin.
+A: Often, yes. One person can sometimes add basic alerts on their own. Access to recordings and transcripts can take more: HubSpot, for example, needs a Global Admin for that part.
 ```
 
 ```cta

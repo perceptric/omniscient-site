@@ -55,7 +55,7 @@ Tool | Domain | Rating | Best for | Starting price
 Omniscient | tryomniscient.com | - | Finding customers and following up | $39/seat/month
 HubSpot | hubspot.com | - | Starting for free | $0 for two users
 Nutshell | nutshell.com | - | Getting help from a real person | $13/user/month
-Bigin by Zoho CRM | zoho.com | - | Replacing a spreadsheet | See Zoho's site
+Bigin by Zoho CRM | zoho.com | - | Replacing a spreadsheet | $0, then $7/user/month
 Salesforce | salesforce.com | - | Room to grow | $25/user/month
 Pipedrive | pipedrive.com | - | Your very first CRM | See Pipedrive's site
 Freshsales | freshsales.io | - | Customers who like to call | $9/user/month
@@ -226,7 +226,7 @@ Nutshell is a reassuring choice if setting up software feels difficult and you'd
 ### 4. Bigin by Zoho CRM
 
 - **Best for:** Moving off a spreadsheet
-- **Pricing:** Has a free plan, and paid plans are [on Zoho's site](https://www.zoho.com/crm/zohocrm-pricing.html)
+- **Pricing:** Free for one person, then [$7 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html) on Express, billed yearly. The AI is on Premier, at $12
 
 Bigin is a smaller, simpler version of Zoho CRM. You get contacts, a pipeline, email, WhatsApp, and a booking page, which covers what most small businesses need each day. You can also take payments with a link and connect QuickBooks, so sales and accounts stay in step.
 
@@ -259,7 +259,7 @@ Here are Bigin's main features:
 - **Limits on Express:** It has three pipelines and 10 custom fields per record type.
 - **AI use is hard to predict:** Premier includes 1,000 credits a month, so watch how quickly your team uses them.
 
-Bigin is the easiest next step if your customers are in Excel today. Check Premier's current price on Zoho's site if AI is your reason for buying. A business that needs to find new customers will want a tool with lead lists.
+Bigin is the easiest next step if your customers are in Excel today. With the AI, five people pay $60 a month on Premier. A business that needs to find new customers will want a tool with lead lists.
 
 ### 5. Salesforce
 
@@ -529,7 +529,7 @@ The lowest price on the page is often for the plan without the AI. This chart sh
 
 ![Monthly cost for five people on the plan with the AI, billed yearly: Clarify $40, monday CRM $85, Salesforce $125, Salesflare $145, Omniscient $195, Freshsales $195, Nutshell $210 and Streak $245](/assets/blog/best-ai-crm-for-small-business/cost-for-five.svg)
 
-HubSpot isn't in the chart because its assistant is on the free plan. Bigin and Pipedrive only show prices on their own sites.
+HubSpot isn't in the chart because its assistant is on the free plan. Bigin's Premier plan would be $60 a month for five people. For Pipedrive, check the price in your currency on its own site.
 
 It's worth adding up what you already pay as well. If you have a lead list, an email tool, and a meeting recorder, an AI CRM might replace two of those three bills.
 

@@ -73,6 +73,24 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "features-dec30",
+      "claim": "Feature lists for Lightfield, Attio (200 Ask Attio credits per user on Free) and Day AI (2, 5 and 10 skill slots)",
+      "status": "supported",
+      "evidence": "docs/blog-features.md and docs/blog-tool-facts.md, read on the vendors' pages December 26 and 29, 2026"
+    },
+    {
+      "id": "eight",
+      "claim": "Eight people: Omniscient Pro $1,112 and Email $312, Attio Pro $653",
+      "status": "math",
+      "evidence": "8x139, 8x39, 100+7x79"
+    },
+    {
+      "id": "trial",
+      "claim": "14-day free trial",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
     }
   ]
 }

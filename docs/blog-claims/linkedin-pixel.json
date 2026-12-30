@@ -2,18 +2,89 @@
   "evidence_scope": "LinkedIn Marketing Solutions Help and business.linkedin.com pages opened on Dec 27, 2026; tryomniscient.com product pages",
   "checked": "2026-12-27",
   "claims": [
-    {"id": "install", "claim": "Measure, Signals manager, Insight Tag; install yourself, developer or tag manager; before the end of the body tag; straight quotation marks; not on pages with sensitive data; validation takes minutes to 24 hours", "status": "supported", "evidence": "https://www.linkedin.com/help/lms/answer/a418880"},
-    {"id": "create", "claim": "Sources catalog, create the tag; partner ID; Manage Insight Tag, Settings", "status": "supported", "evidence": "https://www.linkedin.com/help/lms/answer/a415868"},
-    {"id": "faq", "claim": "Loads asynchronously, shouldn't slow the site; LinkedIn doesn't share members' personal data with site owners", "status": "supported", "evidence": "https://www.linkedin.com/help/lms/answer/a427660"},
-    {"id": "tagpage", "claim": "Free visitor demographics such as job titles, companies and industries; matching relies on cookies; older menu name Analyze; GDPR may apply", "status": "supported", "evidence": "https://business.linkedin.com/advertise/ads/insight-tag"},
-    {"id": "data", "claim": "Another page says Data, Signals manager", "status": "supported", "evidence": "https://www.linkedin.com/help/lms/answer/a7477706"},
-    {"id": "status", "claim": "Active in the past seven days, No recent activity for more, Unverified never", "status": "supported", "evidence": "https://www.linkedin.com/help/lms/answer/a488323"},
-    {"id": "tms", "claim": "Google, Tealium, Adobe, Ensighten and Floodlight; partner ID; common reasons for Unverified", "status": "supported", "evidence": "https://www.linkedin.com/help/lms/answer/a422760"},
-    {"id": "conversion", "claim": "Measure, Conversion tracking, Create conversion, Website conversion; category, value, time frame; no value isn't recommended", "status": "supported", "evidence": "https://www.linkedin.com/help/lms/answer/a9667156"},
-    {"id": "methods", "claim": "Website actions, page load", "status": "supported", "evidence": "https://www.linkedin.com/help/lms/answer/a425606"},
-    {"id": "enhanced", "claim": "Enhanced conversion tracking uses first-party cookies; conversions may be lost without it", "status": "supported", "evidence": "https://www.linkedin.com/help/lms/answer/a423304"},
-    {"id": "retarget", "claim": "Plan, Audiences, Create audience, Matched Audience, Website; at least 300 matched accounts; starts on the day you create it", "status": "supported", "evidence": "https://www.linkedin.com/help/lms/answer/a420433"},
-    {"id": "omniscient", "claim": "Website visits matched to companies on Pro and Enterprise; emails and calls on the deal", "status": "supported", "evidence": "https://tryomniscient.com/product/prospecting/ and https://tryomniscient.com/pricing/"},
-    {"id": "example", "claim": "Tilda: 3,000 visits a month, one in five demos becomes a customer worth $2,000, so $400 a demo; ads with 310 and 140 clicks, 2 and 7 demos, 0 and 2 customers; 30 and 90 day audiences; 20 minutes; four visits in a week", "status": "example", "evidence": "Sample marketer and arithmetic"}
+    {
+      "id": "install",
+      "claim": "Measure, Signals manager, Insight Tag; install yourself, developer or tag manager; before the end of the body tag; straight quotation marks; not on pages with sensitive data; validation takes minutes to 24 hours",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/lms/answer/a418880"
+    },
+    {
+      "id": "create",
+      "claim": "Sources catalog, create the tag; partner ID; Manage Insight Tag, Settings",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/lms/answer/a415868"
+    },
+    {
+      "id": "faq",
+      "claim": "Loads asynchronously, shouldn't slow the site; LinkedIn doesn't share members' personal data with site owners",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/lms/answer/a427660"
+    },
+    {
+      "id": "tagpage",
+      "claim": "Free visitor demographics such as job titles, companies and industries; matching relies on cookies; older menu name Analyze; GDPR may apply",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/advertise/ads/insight-tag"
+    },
+    {
+      "id": "data",
+      "claim": "Another page says Data, Signals manager",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/lms/answer/a7477706"
+    },
+    {
+      "id": "status",
+      "claim": "Active in the past seven days, No recent activity for more, Unverified never",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/lms/answer/a488323"
+    },
+    {
+      "id": "tms",
+      "claim": "Google, Tealium, Adobe, Ensighten and Floodlight; partner ID; common reasons for Unverified",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/lms/answer/a422760"
+    },
+    {
+      "id": "conversion",
+      "claim": "Measure, Conversion tracking, Create conversion, Website conversion; category, value, time frame; no value isn't recommended",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/lms/answer/a9667156"
+    },
+    {
+      "id": "methods",
+      "claim": "Website actions, page load",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/lms/answer/a425606"
+    },
+    {
+      "id": "enhanced",
+      "claim": "Enhanced conversion tracking uses first-party cookies; conversions may be lost without it",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/lms/answer/a423304"
+    },
+    {
+      "id": "retarget",
+      "claim": "Plan, Audiences, Create audience, Matched Audience, Website; at least 300 matched accounts; starts on the day you create it",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/lms/answer/a420433"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Website visits matched to companies on Pro and Enterprise; emails and calls on the deal",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/prospecting/ and https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omni-price",
+      "claim": "Omniscient Pro $139 a seat a month billed yearly",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "example",
+      "claim": "Handbook software company: 3,000 visits a month, one in five demos becomes a customer worth $2,000, so $400 a demo; ads with 310 and 140 clicks, 2 and 7 demos, 0 and 2 customers; 30 and 90 day audiences; 20 minutes; four visits in a week",
+      "status": "example",
+      "evidence": "Sample company and arithmetic"
+    }
   ]
 }

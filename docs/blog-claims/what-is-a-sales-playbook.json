@@ -26,6 +26,12 @@
       "claim": "Skills are written instructions that Otto follows",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/skills/"
+    },
+    {
+      "id": "omniscient-pro",
+      "claim": "Asking Otto about customers and skills both start on Pro",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/blog-prices.md"
     }
   ]
 }

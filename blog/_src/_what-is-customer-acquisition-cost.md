@@ -25,7 +25,7 @@ It tells you whether growth is making you money. If a customer costs $900 to win
 
 **CAC = sales and marketing costs ÷ new customers**
 
-Use the same period for both. A quarter works well for most small companies, because it smooths out unusual weeks.
+Use the same period for both. A quarter works well for a small company, because it smooths out unusual weeks.
 
 Say you clean and repair kitchen hoods for restaurants. Here's what you spent last quarter:
 
@@ -99,7 +99,7 @@ Say your restaurants stay for four years on average. That's 48 months × $150 = 
 
 Then compare the two: $7,200 ÷ $1,500 = 4.8. For every dollar you spend on winning a customer, you get back almost five.
 
-A ratio of 3 or more is often described as healthy. Treat that as a rule of thumb, so there's no need for concern at 2.8. Below 1, customers cost more to win than they ever bring in, and that needs attention soon.
+A ratio of [at least 3](https://www.zendesk.com/blog/customer-acquisition-cost/) is often described as healthy. Treat that as a rule of thumb, so there's no need for concern at 2.8. Below 1, customers cost more to win than they ever bring in, and that needs attention soon.
 
 ## What does CAC look like for each channel?
 
@@ -143,7 +143,7 @@ It also keeps your first conversation with each customer, which helps if you nee
 
 A high number can be reasonable in these situations.
 
-**You've just started.** Early customers usually cost more, because you're still learning what to say and who to approach. Check that the number comes down over time.
+**You've just started.** Early customers can cost more, because you're still learning what to say and who to approach. Check that the number comes down over time.
 
 **You're trying something new.** A first trade show may be expensive for what it brings in. Set a budget and an end date before you begin, and judge the result then.
 
@@ -172,7 +172,7 @@ A: It's what it costs you to win one new customer. You add up what you spent on 
 Q: How do you calculate CAC?
 A: Add up your ads, salaries, tools, events and other sales and marketing costs, then divide by new customers. If you spent $36,000 and won 24 customers, your CAC is $1,500.
 Q: What is a good customer acquisition cost?
-A: One that your customers pay back long before they leave. Many companies aim for a lifetime value of at least three times their CAC. For a small business, how fast you get the money back matters just as much.
+A: One that your customers pay back long before they leave. A common rule of thumb is a lifetime value of at least three times your CAC. For a small business, how fast you get the money back matters just as much.
 Q: Should salaries be included in CAC?
 A: Yes, for everyone who sells or does marketing. If you're the founder and you do the selling, include a fair amount for your own time too.
 Q: What is the difference between CAC and cost per lead?

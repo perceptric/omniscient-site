@@ -22,12 +22,6 @@
       "evidence": "Later number divided by earlier number"
     },
     {
-      "id": "visits33",
-      "claim": "4,000 visits are 33 times the 120 leads",
-      "status": "math",
-      "evidence": "4,000 / 120 = 33.3"
-    },
-    {
       "id": "double",
       "claim": "8,000 visits gives 240 leads, 96 conversations, 48 offers, 12 customers",
       "status": "math",

@@ -19,7 +19,7 @@ This guide covers six ways to find a company's size, explains why the numbers di
 
 **To find a company's employee count, open its LinkedIn page and look at the company size range, which the company sets itself. For a public company, search its latest annual report for the word "employed". For a small private firm, check its team page and job ads, then estimate. The number behind "View all employees" on LinkedIn counts profiles, so it often runs high.**
 
-## Where to look, from most to least reliable
+## Where to look, and what each source is best for
 
 | Source | What it gives you | Best for |
 |---|---|---|
@@ -38,7 +38,7 @@ Search for the company on LinkedIn, open its page and go to **About**. You'll se
 
 **Company size** is a range, such as 51-200, that the company picks. It's approximate and may be out of date, but it's meant to describe the whole company.
 
-**View all employees** is a live count of LinkedIn members who say they work there. LinkedIn adds people automatically when they choose that company in their work experience, and the company can't add them by hand.
+**View all employees** is a count of LinkedIn members who say they work there. LinkedIn adds people automatically when they choose that company in their work experience, and the company can't add them by hand.
 
 Because the two are measured differently, they can be far apart:
 
@@ -138,7 +138,7 @@ At a minute or more each, checking 80 companies by hand takes a good part of an 
 
 ### LinkedIn Sales Navigator
 
-Sales Navigator is LinkedIn's paid search tool for sellers. It can filter companies by headcount and by headcount growth over the past 12 months, which helps if you sell to companies that are expanding. It's a good fit if your team already finds its customers on LinkedIn. Keep in mind that the filters help you search, and you'd still need a CRM to manage the companies you choose.
+Sales Navigator is LinkedIn's paid search tool for sellers. It can filter companies by headcount and by headcount growth over the past 12 months, which helps if you sell to companies that are expanding. It's a good fit if your team already finds its customers on LinkedIn. Keep in mind that the filters help you search, and you may still want a CRM to manage the companies you choose.
 
 ### Omniscient
 

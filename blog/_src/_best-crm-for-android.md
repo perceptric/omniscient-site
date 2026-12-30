@@ -43,7 +43,7 @@ App | No signal | Scan a card | Who's calling | Voice notes
 - **Offline mode:** Put this first if you work on farms, in basements or on building sites. Check whether you can add information offline or only read it.
 - **Less typing:** Long notes are hard to write on a phone, so voice notes and card scanners help your team record more.
 - **Recent updates:** Android changes often. An app updated in the last few weeks is more likely to work well on new phones.
-- **Support for older phones:** Test the app on the oldest phone your team uses, because that's where problems usually appear.
+- **Support for older phones:** Test the app on the oldest phone your team uses, because that's where problems tend to appear first.
 - **A good desktop version:** You'll still do the setup and reporting on a computer, so look at both.
 
 ## 9 best CRMs for Android in 2027
@@ -70,7 +70,7 @@ Omniscient | tryomniscient.com | No app | [$195](/pricing/) | Finding people to 
 - **Best for:** Teams that visit customers all day
 - **Pricing:** Free for three users, then Standard is $14 per user a month billed yearly
 
-Zoho CRM is a full sales CRM, and its Android app covers more field work than any other here. You can open a customer's record without a signal, see what was agreed and save your notes. Everything syncs once you're connected again.
+Zoho CRM is a full sales CRM, and its Android app covers a wide range of field work. You can open a customer's record without a signal, see what was agreed and save your notes. Everything syncs once you're connected again.
 
 It's also useful for planning a route. If a visit is cancelled, the app shows other customers nearby. You can check in when you arrive, so the office knows where you are.
 
@@ -126,7 +126,7 @@ Here are Pipedrive's main features:
 
 - **Card scanning in the app:** You can save a contact seconds after meeting them.
 - **Customers on a map:** It's easier to plan a day of visits.
-- **Simple board:** People who are new to CRMs usually understand it quickly.
+- **Simple board:** Deals are cards that move from left to right, so it's easy to explain to someone new to CRMs.
 
 **Cons**
 
@@ -414,7 +414,7 @@ Choose someone who isn't especially keen on new software. If they're comfortable
 
 It's a common problem, and the CRM often isn't the cause. Many Android phones put apps to sleep to save battery. A reminder set for 2 PM might only appear at 4:30, when you next open the app.
 
-You can usually fix this in a minute. Open your phone's settings, find the CRM in the list of apps and look for the battery option. Allow the app to run in the background. The exact wording differs between brands, so you may have to look around a little.
+A quick change in your settings often fixes this. Open your phone's settings, find the CRM in the list of apps and look for the battery option. Allow the app to run in the background. The exact wording differs between brands, so you may have to look around a little.
 
 While you're there, check that the app has permission to use your microphone, camera and phone. Voice notes, card scanning and caller ID each depend on one of them.
 

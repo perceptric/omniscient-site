@@ -86,7 +86,7 @@ Its full name is **net negative churn**. It's a strong position to be in, becaus
 
 ## What is a good churn rate?
 
-It depends on what you sell and to whom, so a general benchmark may mislead you. A gym, a phone plan and accounting software for banks all lose customers at different speeds. Large companies on yearly contracts also tend to leave less often than small ones who pay by the month.
+It depends on what you sell and to whom, so a general benchmark may mislead you. A gym, a phone plan and accounting software for banks all lose customers at different speeds. A large company on a yearly contract also has fewer chances to leave than a small one that pays by the month.
 
 A more useful comparison is with your own past. Check whether this quarter is better than the last one.
 
@@ -127,7 +127,7 @@ You don't need all seven of these at once. Start with the one that matches what 
 
 ### 1. Make the first month great
 
-Many customers decide early whether they'll stay. Call them after the first delivery and ask how it went. If something was wrong, fix it the same day, while their opinion is still forming.
+The first few weeks shape what customers think of you. Call them after the first delivery and ask how it went. If something was wrong, fix it the same day, while their opinion is still forming.
 
 ### 2. Get to know two people
 
@@ -196,7 +196,7 @@ A: Customer churn counts how many customers left. Revenue churn counts how much 
 Q: What is negative churn?
 A: It means your existing customers added more income, through upgrades or extra orders, than you lost from the ones who left or cut back.
 Q: How can you reduce churn quickly?
-A: Call the customers you haven't heard from in two months and fix what they tell you. After that, work on the first month for new customers, because many people decide early whether they'll stay.
+A: Call the customers you haven't heard from in two months and fix what they tell you. After that, work on the first month for new customers, because that's when they form their opinion of you.
 ```
 
 ```cta

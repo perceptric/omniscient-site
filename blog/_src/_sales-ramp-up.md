@@ -83,7 +83,7 @@ At the end of week two, ask the rep to explain in five minutes who buys filters 
 ### Weeks 9 to 13: work independently
 
 - The rep runs their own deals and brings the difficult ones to the weekly review.
-- The first signatures should arrive in this period.
+- The first sales from deals the rep started should arrive in this period. Earlier ones usually come from warm deals they were given.
 - At the end, go through the results together. If you've met every week, neither of you should be surprised.
 
 Here's a short version you can copy:
@@ -108,7 +108,7 @@ WEEKS 5-8   Runs deals with support
   [ ] 10 open deals
 
 WEEKS 9-13  Works independently
-  [ ] First sales
+  [ ] First sales from their own deals
   [ ] Every deal has a next step
   [ ] Review of the 90 days, both ways
 ```
@@ -124,8 +124,8 @@ kind: table
 # Targets for a new rep, month by month
 Month | Main target | Sales target
 1 | [= Learning] Explains the customer, 40 calls | $0
-2 | [= Activity] 8 meetings, 5 open deals | $7,500
-3 | [~ Pipeline] 10 open deals, each with a next step | $15,000
+2 | [= Activity] 8 meetings, 10 open deals | $7,500
+3 | [~ Pipeline] Every open deal has a next step | $15,000
 4 | [~ Sales] | $22,500
 5 | [+ Full target] | $30,000
 ```
@@ -167,11 +167,11 @@ If you can only do part of this plan, begin here:
 - **Give the mentor official time.** A lower target makes the support reliable.
 - **Keep knowledge where new reps can find it.** That includes past conversations, prices and answers to common questions, so they don't have to wait for a colleague.
 
-A CRM can help with the third one. **[Omniscient](/for/sales/)** is an agentic CRM that keeps every email and meeting on the customer's record, so a rep who takes over an account can read what happened before. These features are useful during a ramp:
+A CRM can help with the third one. **[Omniscient](/for/sales/)** is an agentic CRM that keeps every email and meeting on the customer's record, so a rep who takes over an account can read what happened before. These features are useful during a ramp, and they need the Pro plan:
 
-- **Ask Otto:** A rep can ask, "Why did Gym Central say no last year?" and get an answer with the quote and the date. It's on the Pro plan.
+- **Ask Otto:** A rep can ask, "Why did Gym Central say no last year?" and get an answer with the quote and the date.
 - **[Knowledge](/product/knowledge/):** You add your price list and playbook, and Otto uses them to answer questions such as how you respond to "Why not use tap water?"
-- **[Skills](/product/skills/):** You can save your way of preparing for a meeting, so everyone on the team follows the same steps. Skills are on the Pro plan too.
+- **[Skills](/product/skills/):** You can save your way of preparing for a meeting, so everyone on the team follows the same steps.
 
 ![The skills library in Omniscient, with ready-made skills such as Find leads, Research an account and Draft an email](/assets/blog/product/skills.webp "The skills library in Omniscient, with ready-made skills your team can share")
 
