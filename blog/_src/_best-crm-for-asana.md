@@ -36,7 +36,7 @@ These are the points to check:
 - **What starts the project:** It should happen when a deal is won, or when it reaches a stage you choose.
 - **Task or project:** Some connections only create a task. If every job has 20 steps, you'll want a full project.
 - **Templates:** If you already have a good project template in Asana, see whether the CRM can use it.
-- **What comes along:** Names and prices usually transfer. Check notes and files too.
+- **What comes along:** Names and prices are the simple part. Check notes and files too.
 - **Which plan you need, on both sides:** Some connections need a certain Asana plan as well as a certain CRM plan.
 
 For the examples, say you run a company of 14 that installs meeting room equipment. Three people sell, eight install, and every job is in Asana.
@@ -99,7 +99,7 @@ Here are Pipedrive's main features:
 - **Files don't go into projects:** You'd attach quotes and drawings yourself.
 - **Email sync starts on Growth:** The first plan doesn't include it.
 
-Pipedrive is the best first choice for most Asana teams, because the handover is simple and needs little upkeep. Check the current price for three sales seats on Growth. If your work depends on detailed Asana templates, Attio is the better match.
+Pipedrive is the best first choice here if you want won deals to open projects, because the handover is simple and needs little upkeep. Check the current price for three sales seats on Growth. If your work depends on detailed Asana templates, Attio is the better match.
 
 ### 2. Attio
 
@@ -172,7 +172,7 @@ Here are HubSpot's main features:
 **Cons**
 
 - **Tasks rather than projects:** Asana's page describes creating tasks and doesn't mention whole projects.
-- **Sequences are expensive:** They need HubSpot Professional, from $100 a seat plus $1,500 for onboarding.
+- **Sequences are expensive:** They need HubSpot Professional, at $90 to $100 a seat depending on how you pay, plus $1,500 for onboarding.
 - **Your Asana plan matters:** The rules run on Asana's side, so confirm that your plan includes the app.
 
 If you already use HubSpot, connect the app, since it needs no new software. Three sales seats on Starter cost $60 a month. If you want a full project for each won deal, Pipedrive or Attio will do more.
@@ -417,7 +417,7 @@ Three seats cost $36 a month on Basic. That price only covers sales, so add your
 
 ## What should you send from your CRM to Asana?
 
-It's tempting to send everything. A project that opens with 60 fields is hard to read, though, and the important details get missed. These six are enough for most jobs:
+It's tempting to send everything. A project that opens with 60 fields is hard to read, though, and the important details get missed. These six cover what the team needs to begin:
 
 ```graphic
 kind: rows
@@ -434,7 +434,7 @@ If you only make one of them a required field, choose the special conditions. Th
 
 ## How to connect your CRM to Asana
 
-You can usually do this in an afternoon:
+Set aside an afternoon and work through these steps:
 
 ```steps
 1. Make the template first: In Asana, build the ideal project for your most common job.
@@ -454,7 +454,7 @@ You could send something like this:
 
 ## Which CRM is best for Asana?
 
-For most teams, Pipedrive is the best choice. A won deal creates a project, and there isn't much to maintain. If you've put a lot of work into your Asana templates, choose Attio. If you're already on HubSpot or Salesforce, use Asana's own app.
+For a simple handover, Pipedrive is the best choice. A won deal creates a project, and there isn't much to maintain. If you've put a lot of work into your Asana templates, choose Attio. If you're already on HubSpot or Salesforce, use Asana's own app.
 
 If projects start on time but the team isn't sure what was promised, try [Omniscient](/) next to Asana.
 

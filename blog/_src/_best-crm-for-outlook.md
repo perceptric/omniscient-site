@@ -35,7 +35,7 @@ Once you know your setup, compare these five points:
 - **Calendar sync:** Make sure meetings come across as well as emails, so the customer history is complete.
 - **Shared inboxes:** If your team uses an address like sales@, ask whether it will sync. Some CRMs only connect individual mailboxes.
 - **Teams:** If you hold calls on Microsoft Teams, check whether the CRM can write notes from them.
-- **The plan:** Email sync isn't always on the cheapest one, which can change the real price.
+- **The plan:** Email sync isn't always on the first one, which can change the real price.
 
 ## 11 best CRMs for Outlook in 2027
 
@@ -49,14 +49,14 @@ Dynamics 365 Sales | microsoft.com | Yes, with Copilot from Enterprise | Ask fir
 Pipedrive | pipedrive.com | Yes, add-in | Yes | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Salesflare | salesflare.com | Yes, sidebar | Ask first | [$29/user/month](https://salesflare.com/pricing)
 Nimble | nimble.com | Yes, add-in | Ask first | [$29.90/user/month](https://www.nimble.com/pricing/)
-Less Annoying CRM | lessannoyingcrm.com | No | Ask first | [$15/user/month](https://www.lessannoyingcrm.com/pricing)
-Nutshell | nutshell.com | Yes, extension | Ask first | [$13/user/month](https://www.nutshell.com/pricing)
-Attio | attio.com | No | No | [$0 for 3 seats](https://attio.com/pricing)
-folk | folk.app | No | Ask first | [$24/user/month](https://www.folk.app/pricing)
-Freshsales | freshsales.io | Yes, add-on | Ask first | [$9/user/month](https://www.freshworks.com/crm/pricing/)
+Less Annoying CRM | lessannoyingcrm.com | None listed | Ask first | [$15/user/month](https://www.lessannoyingcrm.com/pricing)
+Nutshell | nutshell.com | Yes, add-in | Ask first | [$13/user/month](https://www.nutshell.com/pricing)
+Attio | attio.com | None listed | No | [$0 for 3 seats](https://attio.com/pricing)
+folk | folk.app | None listed | Ask first | [$24/user/month](https://www.folk.app/pricing)
+Freshsales | freshsales.io | Yes, add-in | Ask first | [$9/user/month](https://www.freshworks.com/crm/pricing/)
 ```
 
-"Ask first" means the vendor's pages didn't say either way. Send their support team a short message before you start a trial.
+"Ask first" and "None listed" mean the vendor's pages didn't say either way. Send their support team a short message before you start a trial.
 
 ### 1. Omniscient
 
@@ -146,7 +146,7 @@ Here are HubSpot's main features:
 
 - **Only your main calendar syncs:** Meetings on a second or shared calendar won't appear.
 - **One calendar provider at a time:** You can connect Google or Outlook, so a person who uses both has to choose.
-- **Sequences need Professional:** That plan is from $100 a seat, with a $1,500 setup fee.
+- **Sequences need Professional:** That plan is from $90 a seat, with a $1,500 setup fee.
 
 HubSpot is the first one to try if your email setup is older or mixed. Six people [pay $120 a month](https://www.hubspot.com/products/sales) on Starter. If your team lives by several calendars, test that part carefully before you commit.
 
@@ -155,7 +155,7 @@ HubSpot is the first one to try if your email setup is older or mixed. Six peopl
 - **Best for:** Larger companies that use Microsoft throughout
 - **Pricing:** Professional is $65 per user a month and Enterprise, which adds Copilot, is $105, billed yearly
 
-Dynamics 365 Sales is Microsoft's own CRM, and it has the closest connection to Outlook on this list. On Enterprise, Copilot, Microsoft's AI assistant, can open, create and edit customer records from inside an email. It can also summarize a long thread and draft a reply, and it brings similar help to Teams.
+Dynamics 365 Sales is Microsoft's own CRM, and it's closely connected to Outlook. On Enterprise, Copilot, Microsoft's AI assistant, can open, create and edit customer records from inside an email. It can also summarize a long thread and draft a reply, and it brings similar help to Teams.
 
 The product is designed for organizations with IT support. It can be adapted to detailed processes, and that takes time and technical knowledge to set up.
 
@@ -304,7 +304,7 @@ Nimble is a well-rounded option for Microsoft 365 teams that care more about rel
 
 Less Annoying CRM keeps contacts, tasks, calendars and pipelines in one place. Connect your Outlook inbox and calendar, and emails and meetings are saved to the right contact.
 
-Each morning, it sends you an email with the people you need to follow up with. You'll use the CRM in its own window, as there's no Outlook panel.
+Each morning, it sends you an email with the people you need to follow up with. Plan to use the CRM in its own window, since its site doesn't list an Outlook panel.
 
 Here are Less Annoying CRM's main features:
 
@@ -324,15 +324,16 @@ Here are Less Annoying CRM's main features:
 
 - **One low price:** Every feature is included, so the cost is easy to predict.
 - **Support from people:** Phone and email help is free for all users, even during the trial.
-- **Quick to learn:** The basics are easy to pick up for someone who's new to CRMs.
+- **Time to try it:** The trial lasts 30 days and doesn't need a card.
 - **No contract:** You can cancel at any time.
 
 **Cons**
 
-- **Nothing inside Outlook:** You'll switch windows to see a customer's record.
-- **Limited automation:** It isn't designed for sequences or complex workflows.
+- **No Outlook panel listed:** Expect to switch windows to see a customer's record.
+- **Every seat costs the same:** There's no lower price for someone who only looks things up now and then.
+- **Best for smaller lists:** Its FAQ recommends staying below 50,000 contacts and companies in total.
 
-This is a sensible first CRM for a small team moving away from shared inboxes and spreadsheets. Six people [pay $90 a month](https://www.lessannoyingcrm.com/pricing). If you expect to automate follow-ups within the year, start with Nimble or Nutshell.
+This is a sensible first CRM for a small team moving away from shared inboxes and spreadsheets. Six people [pay $90 a month](https://www.lessannoyingcrm.com/pricing). If you expect to automate follow-ups within the year, Nimble includes sequences, and Nutshell adds sales automation on Pro.
 
 ### 8. Nutshell
 
@@ -341,7 +342,7 @@ This is a sensible first CRM for a small team moving away from shared inboxes an
 
 Nutshell is a sales CRM with email sync, web forms and reporting. It connects to Office 365 email and calendars, and you can choose whether events sync one way or both ways.
 
-A browser extension brings it into Outlook on the web. If your team uses the desktop version of Outlook, ask Nutshell what's supported there.
+Its Outlook add-in is on every plan. Reps can use it to view contact details, create tasks and check scheduled activities next to their email.
 
 Here are Nutshell's main features:
 
@@ -366,10 +367,10 @@ Here are Nutshell's main features:
 **Cons**
 
 - **Automation starts on Pro:** At $42 a user, it costs a good deal more than the entry plan.
-- **Foundation is limited:** The $13 plan holds 100 open leads, so most active teams will need Growth.
+- **Foundation is limited:** The $13 plan holds 100 open leads, which a busy team can outgrow quickly.
 - **Marketing email is separate:** It's $25 a month for 1,000 contacts.
 
-Nutshell suits a small sales team that would like someone to guide the setup. Six people [pay $150 a month](https://www.nutshell.com/pricing) on Growth. If a sidebar in desktop Outlook is a must, ask Nimble or Salesflare how theirs works there.
+Nutshell suits a small sales team that would like someone to guide the setup. Six people [pay $150 a month](https://www.nutshell.com/pricing) on Growth. If you want email templates inside the Outlook add-in, those need the Business plan, so compare that price first.
 
 ### 9. Attio
 
@@ -437,7 +438,7 @@ Here are folk's main features:
 
 **Cons**
 
-- **No Outlook sidebar:** You'll open folk itself to see someone's history.
+- **No Outlook sidebar listed:** Expect to open folk itself to see someone's history.
 - **Deals start on Premium:** That doubles the price per user compared with Standard.
 - **One account per person on Standard:** You can sync Outlook or WhatsApp, and Premium raises the limit to 5.
 
@@ -448,7 +449,7 @@ folk is worth a trial if relationships drive your sales and you don't need to wo
 - **Best for:** Outlook teams on a tight budget
 - **Pricing:** Growth is $9 per user a month and Pro is $39, billed yearly
 
-Freshsales is a sales CRM from Freshworks with phone, chat and email built in. It has an Outlook add-on, so your email connects to the same system your team uses to call and chat with customers.
+Freshsales is a sales CRM from Freshworks with phone, chat and email built in. Its Outlook add-in shows the lead or contact behind the email you have open, and you can add notes and activities from there.
 
 Growth covers the essentials: a deal board, contact stages, email templates and basic workflows. More advanced sales features are on Pro and Enterprise.
 
@@ -469,7 +470,7 @@ Here are Freshsales' main features:
 
 - **The lowest listed price here:** Growth is $9 a user, below every other paid plan in the table with a public price.
 - **Phone and chat are included:** You can talk to customers from the CRM without choosing a separate tool.
-- **An Outlook add-on:** You don't have to switch email systems to use it.
+- **An Outlook add-in:** You can create a lead or add a note without leaving the email.
 
 **Cons**
 
@@ -485,7 +486,7 @@ Here's what a team of six would pay each month, billed yearly:
 
 ![Monthly price for six Outlook users: Freshsales $54, Less Annoying CRM $90, HubSpot Starter $120, Nutshell $150, Salesflare $174, Nimble $179, Attio Plus $215, Omniscient Email $234, folk Premium $288, Dynamics 365 $390](/assets/blog/best-crm-for-outlook/six-people.svg)
 
-These totals use the plan that makes sense for most teams of this size, so the cheapest plan isn't always the one shown. Pipedrive is missing because its price page couldn't be read.
+These totals use the plan named at the end of each review, which isn't always the vendor's lowest-priced one. Pipedrive is missing because its price page couldn't be read.
 
 ## How to connect a CRM to Outlook
 

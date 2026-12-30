@@ -63,12 +63,6 @@
       "evidence": "https://www.freshworks.com/crm/pricing/"
     },
     {
-      "id": "zoho",
-      "claim": "Zoho CRM: free for 3 users and 5,000 records, paid prices linked and not stated; Standard, Professional and Enterprise; monthly or yearly with no contract; 100,000 records, 10 custom fields per module, cadences and forecasting on Standard; Blueprint and AI agents on Professional; 250 mass emails a day on Standard",
-      "status": "supported",
-      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and https://www.zoho.com/crm/comparison.html"
-    },
-    {
       "id": "export",
       "claim": "Export everything as spreadsheets at any time; data kept a year after closing; no contract; 25GB per user",
       "status": "supported",
@@ -115,6 +109,18 @@
       "claim": "A sign shop with four CRM users; hospitals with more than 200 staff; thirty calls in a morning; three emails read before a quote",
       "status": "example",
       "evidence": "Sample business used for the math"
+    },
+    {
+      "id": "zoho",
+      "claim": "Zoho CRM: free for 3 users and 5,000 records; Standard $14, Professional $23, Enterprise $40 a user a month billed yearly; monthly or yearly with no contract; 100,000 records, 10 custom fields per module, cadences, calling and forecasting on Standard; Blueprint and AI agents on Professional; 250 mass emails a day on Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser December 30, 2026) and https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "zoho-math",
+      "claim": "4 x $14 = $56",
+      "status": "math",
+      "evidence": "Zoho's pricing page"
     }
   ]
 }

@@ -42,7 +42,7 @@ The connection helps support as well. When a ticket arrives, it's useful to know
 
 - **Where tickets appear:** They may show on the person, the company or the deal. If they only show on the person, you could miss a problem that a colleague at the same company has reported.
 - **Which plan includes it:** The connection may need a higher plan in the CRM, in Zendesk or in both.
-- **Who maintains it:** An integration from the CRM company or from Zendesk usually needs less attention than one you build in Zapier.
+- **Who maintains it:** An integration from the CRM company or from Zendesk should need less attention than one you build in Zapier.
 - **What support can see:** Some integrations also show customer details inside Zendesk, which gives your support team context.
 - **How people are matched:** Most use the email address. If a customer writes in from a personal account, there may be no match.
 
@@ -364,7 +364,7 @@ Open for longer than that | [- Wait] | Talk to support first, then call and ask 
 Solved this week | [+ Good time] | Ask whether everything is working again
 ```
 
-A recently solved ticket is often a good moment to get in touch, because the customer has just had a helpful experience with your team.
+A recently solved ticket can be a good moment to get in touch, because the customer has just had a helpful experience with your team.
 
 When a ticket has been open for several days, hold the sales message and help first. You could write something like this:
 
@@ -374,7 +374,7 @@ The message doesn't try to sell anything. It shows that your teams talk to each 
 
 ## How to get sales and support to talk to each other
 
-Software covers part of this. These three habits cover much of the rest:
+Software covers part of this. These three habits help with the rest:
 
 1. **Give support an easy way to pass on interest.** A Zendesk tag such as "wants-more" is enough. Sales can then check it each morning.
 2. **Review your ten biggest customers together once a month.** Support knows who's having trouble, and sales knows who's renewing.

@@ -99,7 +99,7 @@ Here are Dex's main features:
 **Pros**
 
 - **Your network arrives by itself:** You start with your existing connections.
-- **A low price for one person:** $12 a month is the cheapest plan here.
+- **A low price for one person:** $12 a month covers the whole personal CRM.
 - **Available everywhere:** It has mobile, web and desktop apps.
 
 **Cons**

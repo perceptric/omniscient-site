@@ -50,7 +50,7 @@ Nimble | nimble.com | A contact-first CRM that works in your inbox | [$29.90 a s
 Salesflare | salesflare.com | A CRM that fills in contacts from your email | [from $29 a user a month, billed yearly](https://salesflare.com/pricing) | Less manual data entry
 Close | close.com | A CRM with calling, email and SMS built in | [from $9 a month for one user, billed yearly](https://www.close.com/pricing) | Selling by phone
 Freshsales | freshsales.io | A CRM with chat, email and phone | [from $9 a user a month, billed yearly](https://www.freshworks.com/crm/pricing/) | A low starting price
-Zoho CRM | zoho.com | A wide CRM with a free edition | [Free for 3, then see pricing](https://www.zoho.com/crm/zohocrm-pricing.html) | Teams that want many settings
+Zoho CRM | zoho.com | A wide CRM with a free edition | [Free for 3, then from $14 a user a month, billed yearly](https://www.zoho.com/crm/zohocrm-pricing.html) | Teams that want many settings
 Keap | keap.com | Automation, email, texts and invoices together | [from $299 a month](https://keap.com/pricing) | Service businesses automating their admin
 ```
 
@@ -60,7 +60,7 @@ The lowest price on a pricing page often leaves out the feature you're moving fo
 
 ![Monthly cost for four users on the plan with automated follow-ups: Less Annoying CRM $60 without them, Nimble $119.60, Omniscient $156, Freshsales $156, Nutshell $168, Salesflare $196, Keap $249 and Close $396](team-of-four.svg "Four users, billed yearly, December 2026. Keap's $249 includes two users, and two more bring it to about $327.")
 
-All of them cost more than your current bill, so weigh the price against the time you'd save. If automated follow-ups would save each person less than an hour a month, staying is reasonable.
+The others in the chart cost more than your current bill, so weigh the price against the time you'd save. Zoho CRM isn't in the chart, but its follow-ups start on Standard, at $56 a month for four. If automated follow-ups would save each person less than an hour a month, staying is reasonable.
 
 ### 1. Nutshell
 
@@ -267,7 +267,7 @@ Here are Nimble's main features:
 
 **Pros**
 
-- **The least expensive follow-ups here:** Sequences are included at $29.90, with no higher plan to buy.
+- **Follow-ups on the only plan:** Sequences are included at $29.90, with no upgrade to plan for.
 - **Works where you read email:** You don't have to switch windows to see who someone is.
 - **Real support:** You can reach people by chat and email, and join daily Q&A sessions.
 
@@ -380,7 +380,7 @@ Choose Freshsales if you want built-in calling on a small budget. If you need se
 ### 10. Zoho CRM
 
 - **Best for:** Teams with someone who enjoys setting up software
-- **Pricing:** Free for 3 users, then Standard, Professional and Enterprise, paid monthly or yearly. [See Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
+- **Pricing:** Free for 3 users. Per user a month, billed yearly: Standard [$14](https://www.zoho.com/crm/zohocrm-pricing.html), Professional $23 and Enterprise $40
 
 [Zoho CRM](https://www.zoho.com/crm/) covers most of what the other tools here do, and it lets you adjust nearly all of it. Follow-up cadences and a sales forecast both come with Standard, the first paid plan, which is earlier than on most CRMs.
 
@@ -408,7 +408,7 @@ Here are Zoho CRM's main features:
 - **More to set up:** Plan a few days before your team can use it well.
 - **Email limits:** Standard sends up to 250 mass emails a day for the whole company.
 
-Choose Zoho CRM if you want a lot of features and have time to arrange them. If you liked how little setup Less Annoying CRM needed, Nutshell will suit you better.
+Choose Zoho CRM if you want a lot of features and have time to arrange them. If you liked how little setup Less Annoying CRM needed, Nutshell will suit you better. Four people pay $56 a month on Standard.
 
 ### 11. Keap
 
@@ -468,7 +468,7 @@ A: For most small businesses it's Nutshell, because it keeps the free live suppo
 Q: Is there a free alternative to Less Annoying CRM?
 A: Yes. Zoho CRM is free for 3 users, and HubSpot and Capsule are free for 2. Capsule's free plan stops at 250 contacts.
 Q: What's cheaper than Less Annoying CRM?
-A: Freshsales Growth is $9 a user a month and Nutshell Foundation is $13, both billed yearly. Check what's missing on those plans first, such as email sequences.
+A: Freshsales Growth is $9 a user a month, Nutshell Foundation is $13 and Zoho CRM Standard is $14, all billed yearly. Check what's missing on those plans first, such as email sequences.
 Q: Can you export your data from Less Annoying CRM?
 A: Yes, at any time. It comes out as spreadsheets, which is the format most CRMs ask for when you import.
 ```

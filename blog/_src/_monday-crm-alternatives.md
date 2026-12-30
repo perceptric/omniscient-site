@@ -340,7 +340,7 @@ Here are Nutshell's main features:
 **Cons**
 
 - **100 open leads on Foundation:** The cheapest plan is too small for a busy team.
-- **AI has a monthly allowance:** Pro includes 40 AI tasks, such as call summaries, for the whole team.
+- **AI has a monthly allowance:** Pro includes a shared monthly allowance of 40 AI tasks, such as call summaries.
 - **Fewer ways to customize:** You can't reshape it as freely as a monday board.
 
 Choose Nutshell if you want a standard sales CRM and guidance along the way. Teams that want to design every detail will prefer Attio. Five people pay $210 a month on Pro.

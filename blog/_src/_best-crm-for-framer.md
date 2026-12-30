@@ -278,7 +278,7 @@ Nutshell is a sensible choice when people are asking for demos and you want a si
 ### 6. Twenty
 
 - **Best for:** Founders with a developer who want to shape the CRM themselves
-- **Pricing:** Free if you host it, or $9 per user a month in the cloud, billed yearly
+- **Pricing:** Pro is free if you host it, or $9 per user a month in the cloud, billed yearly
 
 Twenty is an open source CRM, which means the code is public and you can change it. You can also create new record types at no extra cost. Next to "Person" and "Company", you could add "Shop", with fields for the number of weddings a year and the tools each shop uses today.
 
@@ -335,7 +335,7 @@ check | Next week | Let 10 people in, and watch them use it
 
 It works because it's about her work, it explains who's writing, and she already knows the answer.
 
-**Wednesday to Friday: listen.** Ask each person to show you how they handled their last big order. Record what they say in the CRM in their own words. Those phrases tell you what to build next, and they often make better landing page copy than anything you'd write yourself.
+**Wednesday to Friday: listen.** Ask each person to show you how they handled their last big order. Record what they say in the CRM in their own words. Those phrases tell you what to build next, and they can improve your landing page too, because they're words your customers already use.
 
 **Next week: let 10 people in.** With 10 users, you can still help each one personally. Ask what they'd pay as well, since that tells you more about demand than the number of signups does.
 

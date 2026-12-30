@@ -156,7 +156,6 @@ Here are Omniscient's main features:
 
 - **Deals, sequences and lead lists on the first plan:** folk keeps the first two for Premium and doesn't have the third.
 - **Lower cost than folk Premium:** Four people pay $156 a month on the Email plan, against $192.
-- **No AI credits to track:** [AI is included in every seat](/pricing/), which makes the bill easier to plan.
 - **Room for your own structure:** Custom objects and fields are on every plan.
 
 **Cons**

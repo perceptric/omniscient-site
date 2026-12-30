@@ -165,7 +165,7 @@ HighLevel is a sales and marketing platform with a phone system included. It's a
 
 When you miss a call, HighLevel can send a text automatically to ask for a better time. Calls, texts and other messages with that person stay in one conversation, so anyone on the team can see where things stand.
 
-The price covers the business, so three callers pay $97 and a fourth wouldn't change it. The platform also includes websites, funnels, calendars and a social media planner. Many agencies use it to run marketing for their own clients, and the number of tools reflects that.
+The price covers the business, so three callers pay $97 and a fourth wouldn't change it. The platform also includes websites, funnels, calendars and a social media planner. That's a lot to learn if you only need a phone.
 
 Here are HighLevel's main features:
 
@@ -427,7 +427,7 @@ A: Close, for most teams that call all day. It has calling, texting and email bu
 Q: What's a power dialer?
 A: It calls the next person on your list as soon as you're done with the last one. A predictive dialer rings several people at once and connects you to whoever answers first.
 Q: Can you cold call with a free CRM?
-A: You can keep your list in one. HubSpot is free for two people and Zoho CRM for three. You'll usually need a paid plan or a phone provider once you start making a lot of calls.
+A: You can keep your list in one. HubSpot is free for two people and Zoho CRM for three. Expect to need a paid plan or a phone provider once you start making a lot of calls.
 Q: How many cold calls can you make in a day?
 A: It depends on how you dial and how long you talk. As a rough guide, clicking each number yourself works up to about 30 calls a day, and a power dialer makes sense from about 40.
 Q: Does Omniscient have a dialer?

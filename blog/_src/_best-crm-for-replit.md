@@ -160,7 +160,7 @@ In the coffee machine example, you'd add a "Coffee machine" record with a serial
 
 Plan around the request limit. The cloud version accepts 100 requests a minute for the whole workspace. If ten reps open an app that makes 30 requests each, some will have to wait. Saving recent results in your app reduces that.
 
-You can also host Twenty yourself for free, but you'd then be responsible for updates, backups and downtime.
+You can also host the Pro version yourself for free, but you'd then be responsible for updates, backups and downtime.
 
 Here are Twenty's main features:
 
