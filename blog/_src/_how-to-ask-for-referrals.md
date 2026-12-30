@@ -5,177 +5,185 @@ target_keyword: "how to ask for referrals"
 meta_description: "Ask for referrals right after something went well, name one kind of person and do the writing for them. Use these six templates for email, phone and LinkedIn."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "When to ask a customer for a referral, what to say, and six templates you can use today."
 ---
 
 # How to Ask for Referrals: Steps and Templates
 
-"If you know anyone who might need us, we'd be grateful!"
+A referral is one of the warmest introductions you can get, because the new buyer already trusts the person who sent them. Asking for one can still feel uncomfortable, and many companies settle for a line at the bottom of an invoice: "If you know anyone who might need us, let us know."
 
-You've got that line somewhere. At the bottom of your invoices, perhaps. It's been there for four years. It has brought you nobody.
+That line rarely works, because "anyone" is too broad to bring a face to mind. A narrower question does. "Is there another clinic owner you know who still does the books on weekends?" gives your customer something specific to search their memory for.
 
-It isn't that your customers don't like you. It's that "anyone who might need us" makes them think of everyone they've ever met, which is the same as thinking of no one. Try it. *Do you know anyone who might need a haircut?*
+This guide covers the best moments to ask, a five-step method, and six templates for email, phone and LinkedIn. You'll also find help with rewards and a simple way to estimate how many new customers to expect.
 
-Now try this: *Is there anyone at your gym who's moving house this spring?* You've already got a face in mind.
-
-**To ask for a referral, wait until something has gone well, ask for one specific kind of person, and make it so easy that all your customer has to do is press send.** That's the entire method. Here are the details, and the words.
+**To ask for a referral, wait until something has gone well for the customer, ask for one specific kind of person, and offer to write the introduction so that they only have to forward it.**
 
 ## When to ask
 
+The best time is shortly after your customer has noticed a good result. The value is fresh in their mind, so recommending you feels natural.
+
 ```graphic
 kind: rows
-# Good moments
-They just thanked you | [+ Best] | "I'm so glad. Can I ask you something?"
-You fixed a problem fast | [+ Very good] | Relief is a generous mood
+# How good is the moment?
+They just thanked you | [+ Best] | They've put the value into words, so your question follows on easily
+You fixed a problem fast | [+ Very good] | They've just seen how you treat customers
 They see a result | [+ Very good] | "We saved a day this week"
-They renew or reorder | [+ Good] | They've just decided you're worth it
-Right after they signed | [~ Early] | Nothing's happened yet, so be careful
-While something's broken | [- No] | Obviously
-On a random Tuesday | [~ Weak] | It works, but why today?
+They renew or reorder | [+ Good] | They've just decided again that you're worth paying for
+Right after they signed | [~ Early] | They have no results to talk about yet
+No particular occasion | [~ Weak] | It can work, but give a reason for asking now
+A problem is still open | [- No] | Fix it first, then wait for a better moment
 ```
 
-People often wait a year, for a "good time", and then it's awkward. The good time was three days after the thing went well.
+Try to ask within a few days of the good news. If you wait months for a perfect opening, the request feels less connected to anything you did.
 
 ## How to ask in five steps
 
-Say you do bookkeeping for veterinary clinics. Your customer is Dr. Osei, who's just told you she's had her first free weekend in months.
+Say you do bookkeeping for veterinary clinics. One of your customers, Dr. Osei, has just told you she had her first free weekend in months because the books were done.
 
-### 1. Pick the person you want to meet
+### 1. Decide who you want to meet
 
-Before you call. "Another independent vet with two to five staff, who does the books on a Sunday." The narrower, the better.
+Do this before you contact her. A useful description covers the type of business, its size and the problem it has. In this example, it's "an independent vet with two to five staff who still does the books on Sundays". The more precise you are, the easier it is for her to think of someone.
 
 ### 2. Say why you're asking her
 
-"You know how it was before, so you'd recognize someone who's in the same spot." It's true, and it's a compliment as well.
+Give an honest reason: "You know what it was like before, so you'd recognize someone in the same position." This shows her that you value her judgment and that you aren't sending the same request to everyone.
 
 ### 3. Ask for one name
 
 > "Is there another vet you know who's still doing the books on Sundays?"
 
-Not "do you know people". One vet. Sundays.
+One name is a small request that she can answer on the spot. "Do you know any people who might be interested?" takes more effort, so it's easier to put off.
 
-### 4. Do the work for her
+### 4. Offer to write the introduction
 
-"Would it be OK if I sent you two sentences you could forward? You can change them any way you like." If you leave the writing to her, she'll mean to do it for three weeks.
+Writing an introduction is the part customers tend to postpone, even when they're glad to help. Take it off their hands:
 
-### 5. Tell her how it went
+> "Would it be OK if I sent you two sentences you could forward? Change them any way you like."
 
-Whether or not it turned into anything. "I talked to Dr. Lam. She's all set for now, but we had a nice chat. Thank you." People who hear back refer again. People who don't, wonder.
+### 5. Tell her what happened
+
+Let her know the outcome, whether or not it led to a sale:
+
+> "I talked to Dr. Lam. She's happy with her current setup, but we had a good conversation. Thank you for introducing us."
+
+She put her name behind you, so it's considerate to close the loop. It also shows her that you treated her contact well, which makes a second introduction easier to give.
 
 ## Six referral templates
 
-### Email, after a success
+Change the details to match your own customer. Keep each message short enough to answer from a phone.
 
-> **Subject:** your free weekend
+### 1. Email after a success
+
+> **Subject:** Your free weekend
 >
 > Hi Ama,
 >
-> I'm still smiling about your free weekend.
+> I was so pleased to hear you got your weekend back.
 >
-> You probably know other vets who spend their Sundays on receipts. Is there one you'd like to do a favor? If you give me a name, I'll send you two lines you can forward, and I promise not to be a nuisance.
+> You probably know other vets who spend their Sundays on receipts. Is there one you think we could help? If you give me a name, I'll send you two lines you can forward.
 >
-> And if nobody comes to mind, no problem at all. Enjoy the next one.
+> If nobody comes to mind, that's completely fine.
 >
 > Kit
 
-### The two lines to forward
+This works because it opens with her result and describes one kind of person. The last line lets her say no comfortably.
 
-> Hi Joanna, this is Kit, who does our books. I haven't touched a receipt since May. If you're still doing yours on Sundays, have a chat with them, it takes ten minutes. Kit's copied in.
+### 2. The two lines to forward
 
-Write it in *her* voice and not in yours. No "leading provider of".
+> Hi Joanna, I'd like you to meet Kit, who does our books. I haven't had to sort receipts since May. If you're still doing yours on Sundays, a ten-minute call with Kit could be useful. I've copied Kit in.
 
-### On the phone
+Write this in your customer's voice and use a result they've mentioned themselves. Company language such as "leading provider of" would sound unnatural coming from a colleague.
 
-> "That's so good to hear. Can I ask you something? Who's the vet you'd call if your scanner broke on a Saturday? ... And how do they do their books?"
+### 3. On the phone
 
-It's a lovely question, because everybody has one.
+> "I'm really glad to hear that. Can I ask you something? Which other vet do you talk to most about running the clinic? ... Do you know how they handle their books?"
 
-### LinkedIn, when you've seen a connection
+Starting with a person your customer already talks to is easier than asking who might need a bookkeeper. The second question then tells you whether there's a fit.
 
-> Hi Ama, I saw you're connected to Dr. Lam at Riverside. We'd like to work with them. Do you know them well enough to introduce me, or is it more of a "we met at a conference" thing? Either's fine, I'd rather know.
+### 4. LinkedIn, when you've seen a connection
 
-Giving her an easy way out makes a yes worth more.
+> Hi Ama, I noticed you're connected to Dr. Lam at Riverside, and we'd like to work with them. Do you know them well enough to introduce me? If you've only met once or twice, that's no problem. I'd just like to know.
 
-### Someone who said no to you
+People connect on LinkedIn with others they barely know. Asking how strong the relationship is saves your customer from an awkward introduction.
 
-> Hi Paul, thanks for being straight with me. The timing's not right, I get it. Is there someone you know who's in the middle of it right now?
+### 5. A buyer who said no to you
 
-It feels cheeky. It works more often than you'd think, since people like to help after they've said no.
+> Hi Paul, thank you for being direct with me. I understand the timing isn't right. Is there someone you know who's dealing with this at the moment?
 
-### A follow-up
+Only send this if the conversation ended on good terms. A buyer who liked you but couldn't go ahead may still know someone with the problem you solve.
 
-> Hi Ama, you mentioned Dr. Lam last week. I've put the two lines below again, in case they've disappeared under a pile of cats. If you'd rather not, just say so. No hard feelings.
+### 6. A follow-up
 
-Once. Not twice.
+> Hi Ama, you mentioned Dr. Lam last week, so I've put the two lines below again to save you looking for them. If you'd rather not pass them on, just say so. That's completely fine.
+
+Send one reminder and then leave it. Your relationship with this customer is worth more than any single introduction.
 
 ## Should you offer a reward?
 
-It depends on who you sell to.
+It depends on who you sell to and on the rules in your industry.
 
-| | Good idea | Careful |
+| Reward | Where it fits | What to check |
 |---|---|---|
-| A thank-you note or small gift, afterwards | Nearly always | Some industries and public offices don't allow gifts |
-| A month free for both | Subscriptions, small businesses | Make sure it's for both |
-| Cash for a name | Consumer products | Among professionals it can feel cheap |
-| Nothing but a heartfelt thanks | Underrated | |
+| A thank-you note or small gift afterwards | Most situations | Some industries and public offices don't allow gifts |
+| A month free for both sides | Subscriptions and small businesses | Make sure the new customer benefits too |
+| Cash for a name | Consumer products | Professionals may feel it puts a price on their advice |
+| A personal thank-you only | B2B relationships built on trust | Be specific about what the introduction led to |
 
-In B2B most people refer because it makes *them* look good. They've helped a friend with a problem. Put money on it and you turn a favor into a small job with bad pay.
+In B2B, a referral is often a favor between colleagues: your customer gets to help someone with a problem they recognize. A payment can change how that feels to both of them, so a sincere thank-you is a sensible place to start.
 
-If you do pay, say so openly to both sides. Rules about paid recommendations exist in many places, so check yours.
+If you do pay, tell both sides openly. Many places have rules about paid recommendations, so check the ones that apply to you.
 
-## How many can you expect?
+## How many referrals can you expect?
 
-Let's say Kit has 40 clients. 25 are happy enough to ask. Kit asks two a week, so it takes about three months.
+A rough estimate helps you decide how much time to give this. Let's say Kit has 40 clients, and 25 of them are happy enough to ask. At two requests a week, that takes about three months.
 
-- 25 asked
+- 25 clients are asked
 - 10 give a name (40%)
-- 6 of those lead to a call
+- 6 of those names lead to a call
 - 3 become clients
 
-Three new clients on top of 40 is 7.5% more, without a single ad. And each of those three knows a vet, too.
+Three new clients on top of 40 is growth of 7.5%, with no advertising cost. Your own rates will differ, so replace these numbers after your first ten requests.
 
-The biggest number in there is one that you control: how many you *asked*. For most companies it's zero.
+The number you control most directly is the first one, how many customers you ask. If you want more referrals, start there before you change the wording.
 
 ## Make it a habit
 
-Asking once is an event. It works when it happens every week. A simple way: keep a list of moments. Whenever a customer says something nice, write down who, what and when. Every Friday, choose two and ask.
+A small weekly routine works better than a once-a-year campaign, because you can reach each customer while their good news is recent. Keep a list of positive moments. When a customer says something encouraging, write down who said it, what they said and the date. Every Friday, choose two people from the list and ask.
 
-If you've got a CRM that reads along, it can keep the list. In [Omniscient](/product/ask-ai/) you can type "which customers said something positive this month?" and get names with the quote and the date. Then you can start your email with what they said, and that's a much better opening than "I hope you're well". When their friend answers, put "introduced by Ama" on the record. In a year you'll know who your quiet sales team is.
+Your CRM can help you keep that list. In [Omniscient](/product/ask-ai/), an agentic CRM, you can ask "which customers said something positive this month?" and get names with the quote and the date. You can then open your email with the customer's own words. When their contact replies, note who introduced them on the record, so you can see over time where your referrals come from.
 
-![Facts in Omniscient with the customer's quote and the date](/assets/blog/product/facts-with-quotes.webp "Somebody said something nice. That's your cue")
+![Facts in Omniscient with the customer's quote and the date](/assets/blog/product/facts-with-quotes.webp "Facts on a customer record in Omniscient, each with the quote and date behind it")
+
+Asking about your customers is part of Omniscient's Pro plan. If you have a few dozen customers and one person who talks to all of them, a spreadsheet with three columns will do the job well.
 
 ## Mistakes to avoid
 
-**Asking everyone at once.** A newsletter with "refer a friend" isn't asking. It's hoping.
-
-**Asking unhappy customers.** Check for open problems first. It takes 20 seconds.
-
-**Making it sound like a favor to you.** "It'd really help us hit our target." It's a favor to their friend.
-
-**Being slow with the introduction.** If she introduces you at ten, answer by eleven. She's put her name on it.
-
-**Forgetting to say thank you when it doesn't work out.** That's when it counts.
+- **Asking everyone at once.** A "refer a friend" line in a newsletter is easy to ignore, because it isn't addressed to anyone in particular. Personal requests take longer, and they're much easier to answer.
+- **Asking while a problem is open.** Look for unresolved support requests before you write. Your customer will notice if you ask for a favor while they're still waiting for help.
+- **Making it about your target.** "It would help us reach our goal" gives the customer little reason to act. Talk about the person they could help.
+- **Replying slowly to an introduction.** Your customer has put their name on it, so aim to answer the same day.
+- **Saying thank you only when you win the deal.** The introduction itself was the favor, so thank them for it whatever happens next.
 
 ## Conclusion
 
-People like to recommend good things. They just need the right moment, one clear question and nothing to write.
+Good referral requests have three parts: a recent success, one clear description of the person you'd like to meet, and an introduction that's already written. With those in place, saying yes takes your customer a minute or two.
 
-Who thanked you last week? Write to them now. One sentence about what they said, one about who you'd like to meet. Then go home early.
+To start, think of a customer who thanked you in the last week or so. Send them the first template, with one sentence about what they told you and one about who you'd like to meet. We hope it leads to a good introduction.
 
 ```faq
 Q: How do you politely ask for a referral?
-A: Thank them for something specific, then ask for one kind of person: "Is there another vet you know who still does the books on Sundays?" Make it easy to say no.
+A: Thank the customer for something specific, then ask for one kind of person: "Is there another vet you know who still does the books on Sundays?" Add a line that makes it easy to say no.
 Q: When is the best time to ask for a referral?
 A: Right after something has gone well, for example when a customer thanks you, sees a result, renews or has had a problem fixed quickly.
 Q: How do you ask for a referral in an email?
 A: Keep it to a few lines. Mention the good result, describe the person you'd like to meet and offer to write two sentences they can forward.
-Q: Should I pay for referrals?
-A: In B2B a sincere thank-you or a small gift often works better than cash. If you do pay, be open about it and check the rules in your industry and country.
+Q: Should you pay for referrals?
+A: In B2B, a sincere thank-you or a small gift is a good starting point. If you do pay, be open about it with both sides and check the rules in your industry and country.
 Q: What if a customer doesn't want to give a referral?
 A: Thank them and move on. Many people prefer not to, and it says little about how happy they are with you.
 ```
 
 ```cta
-Find out which customers said something nice this month.
+Find out which customers shared good news this month, with the quote and the date.
 ```

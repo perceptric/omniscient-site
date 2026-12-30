@@ -48,6 +48,8 @@ List the steps a deal goes through from first contact to signed contract. The de
 
 For each stage, define what must have happened before a deal can move there. "Quote sent" should mean that the customer has the quote, for example. Clear rules keep your forecast consistent, because everyone uses the stages in the same way.
 
+![A pipeline board in Omniscient with deals sorted into columns by stage](/assets/blog/product/pipeline-board.webp "A pipeline board shows how many deals are at each stage")
+
 ### Limit the number of fields
 
 Start with the fields that come with the CRM and add three of your own at most. This company adds "Number of chairs", "Service contract until" and "Brand". Adding a field later is simple, while removing one that already holds data is much harder.

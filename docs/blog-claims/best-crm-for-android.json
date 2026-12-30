@@ -136,9 +136,9 @@
     },
     {
       "id": "example",
-      "claim": "A team selling irrigation equipment, Mr. Hollis, a phone at 11%, a call at 2 that shows at 4:30, a phone from 2019, 5 PM, ten seconds",
+      "claim": "A reminder set for 2 PM that shows at 4:30; a battery check at 5 PM; finding a customer in ten seconds; two pumps before May",
       "status": "example",
-      "evidence": "a sample team of five on the road"
+      "evidence": "a sample team of five on the road that sells irrigation equipment"
     },
     {
       "id": "features-zoho-crm",

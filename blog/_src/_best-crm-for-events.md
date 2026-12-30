@@ -11,21 +11,15 @@ summary: "The 9 best CRMs for event planners, venues and festival teams, with wh
 
 # 9 Best CRMs for Event Management in 2027
 
-You call last year's biggest sponsor to talk about this summer. She's lovely about it. She also tells you that their budget was decided in January, and it went to another festival. "We figured you'd get in touch," she says.
+Events bring you into contact with a lot of people in a short time: clients, sponsors, suppliers, speakers and guests. Repeat business depends on staying in touch with them afterwards, just when your attention moves to the next event.
 
-Ouch. And you were going to! It was on a list. The list was in a notebook, and the notebook is probably still in a van.
+Timing matters too. A sponsor may set next year's budget months before you'd normally call, so a late follow-up can cost you a booking even when they were happy with the last one. A CRM keeps those dates, conversations and promises where the whole team can see them.
 
-People who run events can handle a power cut, a missing caterer, and 2,000 guests in the rain. The part that slips is everything around the event, like following up, renewing sponsors, and remembering who asked for a quote in March. That's the part a CRM can help you with.
-
-Below you'll find nine CRMs that work well for events, along with what each one is good at and what you'd pay. I'll use the same example throughout: let's say you've got a team of five that runs two food festivals and about 30 company events a year.
-
-One of the nine is Omniscient, which we make. It won't sell your tickets or plan your seating, so I'll be clear about who should pick something else.
+This guide compares the 9 best CRMs for event management, with their main features, pros and cons, and prices. The costs are based on a team of five that runs two food festivals and about 30 company events a year. At the end, you'll find a follow-up plan for the first week after an event.
 
 ## Do you need a CRM if you have event software?
 
-Probably, if you sell to companies or sponsors. Event software takes care of the people who come to your event. A CRM takes care of the people who pay for it.
-
-Here's who does what:
+You probably do if companies or sponsors pay you. Event software looks after the people who attend, and a CRM looks after the people who buy from you. Here's how the work is usually divided:
 
 | Job | Event software | CRM |
 |---|---|---|
@@ -35,21 +29,21 @@ Here's who does what:
 | What you promised a sponsor | Rarely | Yes |
 | Which lighting company was late | No | Yes |
 
-That last one sounds small until you hire them again.
+Supplier notes like that last one are easy to overlook, and they're very useful when you're hiring for the next event.
 
 ## What to look for in an event management CRM
 
-There are a few things I'd check before you sign up for anything:
+Check these points before you start a trial:
 
-- **Different kinds of people:** You've got clients, sponsors, suppliers, speakers, and press. You should be able to keep them apart, and still see that one person is two of those things.
-- **Dates that are far away:** You need to be reminded in October about something that happens in June.
-- **Fast follow-ups:** The week after an event is worth a lot, and you're exhausted. Anything that helps you write 20 good emails is a win.
-- **What happens after a yes:** For you, a signed client is where the work begins. See if the CRM can turn a deal into a project.
-- **Price for the whole crew:** Some tools charge for at least three people, and some keep the good parts for the higher plans.
+- **Different kinds of people:** You should be able to separate clients, sponsors, suppliers, speakers and press, and still see when one person belongs to two groups.
+- **Reminders far in advance:** You may need a prompt in October for something that happens in June.
+- **Quick follow-ups:** The week after an event is valuable, and your team will be tired. Templates and email drafts make it realistic to write 20 good messages.
+- **What happens after a yes:** A signed client is the start of your work, so see whether a deal can become a project.
+- **Price for the whole team:** Some tools have a minimum number of seats, and others keep important features for higher plans.
 
 ## 9 best CRMs for events in 2027
 
-Here are the best CRMs for event teams:
+This table shows how each CRM helps before and after an event, with the starting price:
 
 ```tools
 Tool | Domain | Before the event | After the event | Starting price
@@ -67,20 +61,19 @@ Zoho CRM | zoho.com | Its own event app | Its own survey app | [$0 for 3 users](
 ### 1. Omniscient
 
 - **Best for:** Teams that depend on sponsors and repeat clients
-- **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** It remembers what you promised people
+- **Pricing:** Starts at $39 per seat a month, billed yearly. Call notes and follow-up drafts are on Pro, at $139
 
-Sponsors hear a lot of nice things from you on the phone. "We'll put you by the main stage." "Sure, we can do a tasting." Six months later, somebody has to know about all of that.
+[Omniscient](/) is an agentic CRM that finds potential buyers, contacts them and keeps the full history with each company. For event teams, that history is important, because sponsors agree to many small details by phone and email long before the day.
 
-[Omniscient](/) saves your emails and meetings on the right company, so the whole conversation with each sponsor is in one place. On Pro, it also writes notes from your Zoom, Google Meet, and Teams calls. Then you can ask Otto, our AI agent, "What did we promise the brewery?" You'll get the answer along with the call or email it came from.
+Your emails and meetings are saved to the right company on every plan. On Pro, Omniscient also writes notes from Zoom, Google Meet and Teams calls. You can then ask Otto, its AI agent, "What did we promise the brewery?" and get the answer with the call or email it came from.
 
-After the event, Otto can draft your follow-ups using what you talked about. That's on Pro as well. You read it, fix anything that doesn't sound like you, and send it.
+After the event, Otto can draft follow-ups based on what you discussed. You can edit each one before you send it.
 
-![Otto drafting a follow-up email that uses what was said in a conversation](/assets/blog/product/otto-email-draft.webp "A follow-up that mentions what you talked about")
+![Otto drafting a follow-up email that uses what was said in a conversation](/assets/blog/product/otto-email-draft.webp "A follow-up draft that refers to the conversation")
 
-It's also good at finding new people to talk to. You can describe the sponsors you'd like, such as marketing managers at drinks brands in your region, and get a list with verified work emails. And if you met a bunch of people at a trade show, you can look them up on LinkedIn and save them with the Chrome extension. It takes up to 10 people from a search in one go.
+It also helps you find new sponsors. Describe who you'd like to reach, such as marketing managers at drinks brands in your region, and you'll get a list with verified work emails. If you met people at a trade show, the Chrome extension can save up to 10 at a time from a LinkedIn search.
 
-![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Pick the people you want, then save them together")
+![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Saving several people from one search")
 
 Here are Omniscient's main features:
 
@@ -102,19 +95,21 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- Each sponsor's emails and calls are in one place
-- It can find new sponsors and help you write to them
-- Follow-ups stop when someone replies
+- **One record per sponsor:** Emails and meetings are collected for you, so a colleague can take over a relationship without a long handover.
+- **Finds new sponsors:** Lead lists and email outreach are included from $39 a seat.
+- **Promises are easy to check:** On Pro, answers point to the call or email where something was agreed.
+- **Follow-ups stop on a reply:** You can contact many sponsors at once without sending an awkward reminder.
 
-Here are some cons:
+**Cons**
 
-- There's no ticketing, floor plan, or run sheet
-- Call notes, drafts, and asking what you promised are on Pro, at $139 a seat
-- It doesn't send newsletters to your attendees
+- **No event planning tools:** Ticketing, floor plans and run sheets need separate software.
+- **The after-event help is on Pro:** Drafts, call notes and answers cost $100 more per seat than Email.
+- **No newsletters:** It doesn't send bulk marketing email to attendees.
+- **No free plan:** You can try Pro for 14 days before paying.
 
-Overall, it's the one I'd pick if most of your income comes from companies that could book you again. For a team of five, that's $195 a month on Email or $695 on Pro. If planning the event itself is what's stressing you out, look at monday CRM next.
+Omniscient is a strong choice if most of your income comes from companies that could book you again. Five people pay $195 a month on Email or $695 on Pro. If organizing the event is the harder part of your work, look at monday CRM first.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-events&start=crm
@@ -122,17 +117,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 2. monday CRM
 
-- **Best for:** Planners who want clients and to-dos in one tool
+- **Best for:** Planners who want clients and tasks in one tool
 - **Pricing:** Basic is $12 per seat a month, billed yearly, with at least three seats
-- **What I like:** The event board can live next to the sales board
 
-A client says yes to a summer party. Great! Now you've got a deal and about 90 things to do.
+monday CRM lets you build your own boards, so sales and event planning can sit side by side. You could keep one board for new business and another for each event, with columns for suppliers, dates and status. No developer is needed to change them.
 
-monday CRM is good for that moment, because you can shape the boards however you want. You could have one for sales, and another for each event with suppliers, dates, and a color for "someone should really look at this". You don't need a developer to change it, either.
+That's helpful when a client signs, since the deal immediately turns into dozens of tasks. Freelancers can have free read-only access on the day, so they can check the plan without a paid seat.
 
-Free viewers are handy too. You can give your freelancers read-only access on the day without paying for more seats.
-
-For your team of five, Basic is $60 a month. I'd go for Standard at $85 if you can, since that's where two-way email and automations start.
+Standard is the plan to consider for most event teams, because two-way email and automations start there.
 
 Here are monday CRM's main features:
 
@@ -145,31 +137,30 @@ Here are monday CRM's main features:
 - **AI credits:** 6,000 one-time credits to try the AI features
 - **24/7 support:** on every plan
 
-Here are some things I like about monday CRM:
+**Pros**
 
-- You can plan events and track sales in the same place
-- As many free viewers as you like
-- Support around the clock, which suits event people
+- **Planning and sales together:** The team can follow a client from first inquiry to event day.
+- **Free access for helpers:** Viewer seats are unlimited on every plan.
+- **Support at any hour:** 24/7 help is included, which suits evening and weekend work.
 
-Here are some cons:
+**Cons**
 
-- You pay for three seats even if there are two of you
-- Seats come in packs, so six people would pay for ten
-- Email sequences need Pro, at $28 a seat
+- **Three seats minimum:** A two-person business pays for one it doesn't use.
+- **Seat packs:** Seats are sold in groups, so six people would pay for ten.
+- **Email sequences need Pro:** Automatic follow-ups cost $28 a seat.
 
-Overall, it's my pick if the planning is harder than the selling. Set up one event board, get it right, and copy it for the next one.
+Choose monday CRM if planning takes more of your time than selling. Five people pay $60 a month on Basic or $85 on Standard. Build one event board carefully, then copy it for each new event.
 
 ### 3. HubSpot
 
 - **Best for:** Teams that promote their own events
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** It catches people as soon as they're interested
 
-If you have to fill a room yourself, HubSpot is really good at the part before the event.
+HubSpot combines a CRM with marketing tools, and it's strongest in the weeks before an event. You can create a landing page for a festival's trade day, add a form, and have each registration arrive in the CRM as a contact.
 
-You can make a landing page for your food festival's trade day, add a form, and each person who fills it in goes straight into your CRM. They can book a call with you from a meeting link as well. So when a cheese maker wants to know about stands, she can grab a time on Thursday while she's still excited about it.
+Interested people can also book a call from a meeting link. A food producer asking about stands could choose a time right away, while the event is still on their mind.
 
-Then you'd save a good follow-up email as a template, send it, and see who opens it.
+Afterwards, you can save a follow-up email as a template and see who opens it. Automated sequences are only on the higher plans.
 
 Here are HubSpot's main features:
 
@@ -186,31 +177,28 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- You can build a page and a form for each event
-- Your first two people are free
-- It connects to a huge number of other apps
+- **Pages and forms for each event:** Registrations and inquiries become contacts without any copying.
+- **Free for two people:** A small team can test it on one event before paying.
+- **Many connections:** With over 2,000 apps in its marketplace, your ticketing tool may already be supported.
 
-Here are some cons:
+**Cons**
 
-- Automated follow-ups need Professional, from $100 a seat plus $1,500 for onboarding
-- The free plan stops at 1,000 contacts, and one festival can fill that up
-- It still won't replace your ticketing tool
+- **Automatic follow-ups are costly:** They need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
+- **Contacts fill up quickly:** The free plan holds 1,000, which one festival could use.
+- **No ticketing:** You'll still need separate event software.
 
-Overall, it's a great choice for conferences and festivals that sell to lots of people. If you do 30 private company events a year, you'd be paying for things you won't use.
+HubSpot is a great choice for conferences and festivals that sell to large audiences. Five people pay about $100 a month on Starter. If you mainly run private company events, you'd be paying for marketing tools you rarely use, and Capsule or Pipedrive will be simpler.
 
 ### 4. folk
 
-- **Best for:** Events that run on lots of small relationships
-- **Pricing:** Standard is $24 per user a month, and Premium is $48, billed yearly
-- **What I like:** You can write to a whole group and still sound like yourself
+- **Best for:** Events that depend on many small relationships
+- **Pricing:** Standard is $24 per user a month and Premium is $48, billed yearly
 
-Take away the tents, and a food festival is really a bunch of lists. There are chefs, bands, sponsors, food bloggers, and that one guy who knows how to fix the generator.
+folk organizes contacts into groups. For a food festival, those could be chefs, musicians, sponsors, food writers and technicians. You choose a group, write one message, and send it with each person's name and details filled in.
 
-In folk, each of those can be a group. You'd open the chefs, write one message, and send it to each of them with their own name and details. You can also save new people from LinkedIn, Gmail, or any website with its extension.
-
-It syncs WhatsApp too, which is a big plus. A lot of suppliers would rather send you a voice note than an email.
+The folkX extension saves new people from LinkedIn, Gmail or any website. WhatsApp also syncs with the CRM, which is a real advantage if your suppliers prefer messages to email.
 
 Here are folk's main features:
 
@@ -225,31 +213,30 @@ Here are folk's main features:
 - **Dashboards:** from Premium
 - **API, Zapier, and Make:** from Premium
 
-Here are some things I like about folk:
+**Pros**
 
-- It's easy to keep different groups of people apart
-- Your WhatsApp chats can be in there
-- No limit on contacts
+- **Groups fit event contacts well:** You can write to one type of person without building a complicated filter.
+- **WhatsApp history is included:** Supplier conversations are kept with the contact.
+- **Unlimited contacts:** Your list can grow with every event.
 
-Here are some cons:
+**Cons**
 
-- Deals and email sequences need Premium
-- Standard only shows the last 30 interactions with someone
-- On Standard, you'd have to choose between syncing your email and your WhatsApp
+- **Deals and sequences need Premium:** You can't track sponsor amounts properly on Standard.
+- **Short history on Standard:** Only the last 30 interactions with each person are shown.
+- **One synced account on Standard:** Each person has to choose between email and WhatsApp.
 
-Overall, it's lovely for people-heavy events. If you're tracking money from sponsors, plan for Premium, which is $240 a month for five.
+folk suits festivals and community events where relationships matter more than reports. Five people pay $120 a month on Standard or $240 on Premium, and you'll want Premium if sponsors are part of your income. For task planning, you'd still need another tool.
 
 ### 5. Capsule
 
-- **Best for:** Wedding planners, party planners, and small agencies
-- **Pricing:** Free for two users, then from $18 per user a month
-- **What I like:** You get sales, projects, and invoices without much fuss
+- **Best for:** Wedding planners, party planners and small agencies
+- **Pricing:** Free for two users, then from $18 per user a month, billed yearly
 
-Say there are two of you, and you plan weddings. A couple gets in touch, you meet them, they pick a date, and you've got eight months of work ahead of you.
+Capsule covers the main steps of a small planning business in one place. A couple planning a wedding would start in your sales pipeline. Once they've booked, you follow the work on a project board.
 
-Capsule covers that nicely. The couple starts in your sales pipeline. Once they've booked, you follow the work on a project board. And because it connects to QuickBooks and Xero, you can see if the deposit has been paid without asking whoever does the books.
+It connects to QuickBooks and Xero too, so you can see whether the deposit has been paid without asking your bookkeeper.
 
-Project boards need a bit of thought, since Growth gives you five of them. I'd make one board for all weddings, and then move each couple through it.
+Growth includes five project boards. To stay within that limit, use one board for all weddings and move each couple through its stages.
 
 Here are Capsule's main features:
 
@@ -265,31 +252,30 @@ Here are Capsule's main features:
 - **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
 - **AI connectors:** use Capsule from ChatGPT or Claude, from Growth
 
-Here are some things I like about Capsule:
+**Pros**
 
-- Two people can use it for free
-- It connects to QuickBooks and Xero
-- A shared mailbox works well for new inquiries
+- **Sales, projects and invoices together:** You can follow a client from inquiry to payment.
+- **Free for two people:** A new business can start without any cost.
+- **Shared mailbox from Starter:** New inquiries go to an address the whole team can answer.
 
-Here are some cons:
+**Cons**
 
-- The free plan stops at 250 contacts
-- Email sync and automations need Growth, at $36
-- It could feel small if you've got lots of sponsors
+- **Small free plan:** It holds 250 contacts and one pipeline.
+- **Email sync needs Growth:** That's also where automations start, at $36 a user.
+- **Limited for complex sponsorship:** Teams with many sponsors may want more detailed records.
 
-Overall, it's my favorite here for a tiny planning business. You can start for free and pay once you're busy.
+Capsule is the best option here for a very small planning business. Two people can start for free and pay $36 a month on Starter when they need more space. For a team of five, Growth comes to $180 a month, so compare it with monday CRM at that point.
 
 ### 6. Copper
 
-- **Best for:** Teams that use Google Workspace
-- **Pricing:** Basic is $23 per seat a month, and Professional is $59, billed yearly
-- **What I like:** A won deal can turn into a project
+- **Best for:** Agencies that use Google Workspace
+- **Pricing:** Basic is $23 per seat a month and Professional is $59, billed yearly
 
-Event planning creates a scary number of Google Docs. There's the budget, the guest list, the menu, and the menu after the client's boss saw the menu.
+Copper works inside Gmail and keeps your emails, contacts and Drive files connected. That helps with events, which produce many versions of budgets, menus and guest lists.
 
-Copper keeps your Drive files, emails, and contacts connected, and you can use it right beside your Gmail. When a client signs, you can start a project straight from the deal. So everything you talked about while selling is still there when you're planning.
+When a client signs, you can start a project directly from the deal. The planning team then has the conversations from the sales stage in front of them.
 
-You'll want Professional, because Basic doesn't track won deals. For your team of five, that's $295 a month.
+Professional is the realistic starting point, because Basic doesn't track won deals.
 
 Here are Copper's main features:
 
@@ -306,31 +292,30 @@ Here are Copper's main features:
 - **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
 - **Email series:** automated follow-ups, on Business
 
-Here are some things I like about Copper:
+**Pros**
 
-- You can go from a deal to a project
-- Drive files stay with the client
-- There's not much to learn if you know Gmail
+- **Deals become projects:** Details from the sale carry over into the planning.
+- **Drive files stay with the client:** You can find the latest document from their record.
+- **Familiar workspace:** Teams that already use Gmail have little to learn.
 
-Here are some cons:
+**Cons**
 
-- You need Professional for won deals and automations
-- Email series need Business, at $99
-- It's only a good idea if you're on Google
+- **Professional is needed for won deals:** Automations start there as well.
+- **Email series cost more:** They're only on Business, at $99.
+- **Made for Google:** It isn't a good match for Outlook users.
 
-Overall, it's a nice fit for a Google-based agency that plans events for clients.
+Copper is a good fit for an agency that plans client events and works in Google. Five people pay $295 a month on Professional. If the price is hard to justify, Capsule offers a similar move from deal to project for less.
 
 ### 7. Pipedrive
 
 - **Best for:** Venues with a steady flow of inquiries
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** You can spot a forgotten quote right away
 
-If you run a venue, most bookings go the same way. Someone asks about a date, they come for a visit, you send a quote, they sign, and they pay a deposit.
+Venue bookings tend to follow the same steps: an inquiry, a visit, a quote, a contract and a deposit. Pipedrive shows those steps as a board, with each booking on a card that you move along.
 
-Pipedrive puts that on a board, and each booking is a card that you drag along. If you switch it on, a card turns red when it's been stuck for too long. So you'll notice that the law firm's Christmas party has been waiting on a quote for nine days, before they notice and book somewhere else.
+You can have a card turn red when it's been in one stage for too long. If a company is still waiting for its Christmas party quote after nine days, your team will see it while there's time to respond.
 
-People can book a visit with its scheduler too, which saves you a few rounds of "does Tuesday work?"
+The scheduler lets people book a visit online, which saves several emails about dates.
 
 Here are Pipedrive's main features:
 
@@ -347,31 +332,28 @@ Here are Pipedrive's main features:
 - **AI email writing:** from Premium
 - **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- You can see every booking on one board
-- It shows you which quotes are going cold
-- No cap on contacts
+- **Every booking on one board:** The whole team can see what stage each inquiry has reached.
+- **Slow quotes stand out:** Red cards show which clients have been waiting.
+- **No contact limit:** Past clients can stay on file for next year.
 
-Here are some cons:
+**Cons**
 
-- Email sync and automations start on Growth
-- Web forms and chat are part of LeadBooster, from Premium
-- It's about winning the booking more than planning the event
+- **Email sync starts on Growth:** Automations do too, so Lite is too limited for most venues.
+- **Web forms need LeadBooster:** That's included from Premium.
+- **Focused on the sale:** You'll need another tool to plan the event itself.
 
-Overall, it's great for a venue that needs to answer faster. Its pricing page blocks automated readers, so I couldn't confirm the prices.
+Pipedrive is a strong option for a venue that wants to answer inquiries faster. Its prices aren't listed here, so check the Growth plan for your team size. If most inquiries come through your website, Nutshell includes forms and chat from its first plan.
 
 ### 8. Nutshell
 
 - **Best for:** Venues that get inquiries through their website
 - **Pricing:** Starts at $13 per user a month, billed yearly
-- **What I like:** Web chat and forms are on the cheapest plan
 
-A lot of people look for a venue late at night, with six tabs open. The first place that answers has a pretty big advantage.
+Nutshell gives you forms, landing pages, web chat and an AI chatbot on every plan. Many people compare several venues in the evening, and a quick reply gives you a better chance of being chosen. A visitor could ask about space for 120 people and leave their details, and you'd have a new lead in the morning.
 
-Nutshell gives you forms, landing pages, web chat, and an AI chatbot on every plan. So someone could ask if your barn fits 120 people at 11 p.m. and leave their details, and you'd have a new lead waiting in the morning.
-
-From Growth, it can pass each lead to the right person, too. Weddings could go to one coworker and company events to another. That's $25 a user, or $125 a month for five.
+From Growth, new leads can go to the right person automatically. Weddings might go to one colleague and company events to another.
 
 Here are Nutshell's main features:
 
@@ -387,31 +369,28 @@ Here are Nutshell's main features:
 - **Meeting scheduler:** from Pro
 - **Email marketing:** an add-on, at $25 a month for 1,000 contacts
 
-Here are some things I like about Nutshell:
+**Pros**
 
-- Lots of ways for people to reach you, on every plan
-- Free setup, support, and data import
-- Unlimited contacts
+- **Forms and chat from $13:** Website inquiries reach you without extra software.
+- **Free setup, support and data import:** You can get started without hiring help.
+- **Unlimited contacts:** Your list of past clients can grow without a higher plan.
 
-Here are some cons:
+**Cons**
 
-- The first plan only holds 100 open leads
-- The meeting scheduler starts on Pro, at $42
-- Email marketing is an add-on
+- **Low lead limit at first:** Foundation holds 100 open leads, which may not cover wedding season.
+- **The meeting scheduler starts on Pro:** Online booking for visits costs $42 a user.
+- **Email marketing is an add-on:** Newsletters start at $25 a month.
 
-Overall, it's excellent value for a venue. Before you pay, think about how many open inquiries you usually have, since 100 can go fast in wedding season.
+Nutshell offers excellent value for a venue. Five people pay $65 a month on Foundation or $125 on Growth, and Growth is the better choice if you have more than 100 open inquiries. It has no tools for planning the event after the booking.
 
 ### 9. Zoho CRM
 
-- **Best for:** Teams that want their event software and CRM from one company
+- **Best for:** Teams that want event software and a CRM from one company
 - **Pricing:** Free for three users, then [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
-- **What I like:** Zoho makes an event tool too
 
-Zoho has its own event software, called Zoho Backstage. It handles the agenda, tickets, badges, check-in, and even an app for your attendees. It can pass leads on to your CRM.
+Zoho is the only company on this list with its own event software. Zoho Backstage handles the agenda, tickets, badges and check-in, along with an app for attendees, and it can pass leads to your CRM. There's a survey app too, for feedback after the event.
 
-There's a survey app as well, so you could ask people what they thought and find out that everyone loved the tacos.
-
-The trade-off is that you'd have a few Zoho products to learn and set up. I wouldn't start on that two weeks before a festival.
+Zoho CRM itself covers leads, contacts and deals, with automation on every plan. Each Zoho product has to be learned and set up separately, so allow a quiet month or two before your next big date.
 
 Here are Zoho CRM's main features:
 
@@ -426,63 +405,63 @@ Here are Zoho CRM's main features:
 - **AI agents, call transcripts, and writing help:** from Professional
 - **Territory management:** from Enterprise
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- Event software, surveys, and a CRM from one company
-- Free for three people
-- Automations are included on the free plan
+- **Event tools, surveys and CRM from one vendor:** Attendee and client information can be connected.
+- **Free for three people:** A small team can test the CRM without paying.
+- **Automation on the free plan:** You can set up simple reminders early on.
 
-Here are some cons:
+**Cons**
 
-- Backstage is a separate product, so check its price as well
-- The free plan doesn't connect to your inbox
-- It takes a while to set up the way you like it
+- **Backstage is a separate product:** Include its price when you compare costs.
+- **No inbox connection on Free:** Your emails won't appear until you upgrade.
+- **Longer setup:** Several apps take more time to configure than one.
 
-Overall, it's worth a look if you're replacing everything at once. The US prices didn't load for me, so you'll have to check those on its site.
+Zoho CRM is worth considering if you're replacing your event software and your CRM together. A team of five needs a paid plan, and the US prices aren't listed in this guide, so check both products on Zoho's site. If you're happy with your ticketing tool, one of the simpler CRMs above will be quicker to adopt.
 
 ## How to follow up after an event
 
-You're tired, your feet hurt, and there are 26 business cards in your jacket. I know. But people forget a conversation really quickly, so a little effort now goes a long way.
-
-Here's a plan you can do half asleep:
+People forget conversations quickly, so a small effort in the first few days makes a big difference. This plan is short enough to manage when the team is tired:
 
 ```graphic
 kind: rows
 # Your first week after an event
-That evening | [+ 10 minutes] | Record a voice memo. One sentence for each person you met
+That evening | [+ 10 minutes] | Record a voice memo with one sentence for each person you met
 The next morning | [+ 1 hour] | Write to the five people who matter most
 Day two | [+ 1 hour] | Thank your sponsors and send each one a good photo
 The week after | [~ Easy to skip] | Call anyone who said "next year" and agree on a month
 ```
 
-The photo is my favorite part. Your contact at the sponsor has to explain to her boss why they spent the money. A picture of their logo with a crowd in front of it does most of that for her.
+The photo is especially useful. Your contact at the sponsor often has to show colleagues what the money achieved, and a picture of their stand with visitors in front of it helps them do that.
 
 Here's an example:
 
-> Hi Dana, about 1,900 people walked past your stand on Saturday, and it looked like you ran out of cheese by two! I've attached a photo for your team. Would you like me to hold the same spot for next June before we open it up to others?
+> Hi Dana, about 1,900 people walked past your stand on Saturday, and it looked like you'd sold out by two! I've attached a photo for your team. Would you like me to hold the same spot for next June before we open it up to others?
 
-It's short, it's useful to her, and she can say yes in one word.
+The message gives her something she can use, and it ends with a question she can answer in one word.
 
 ## How to keep sponsors coming back
 
-Think back to the sponsor from the beginning, who gave her budget to someone else. All she needed was a call before January. To make sure you know that kind of thing, keep these four notes on every sponsor's record:
+Sponsors often decide well before you'd think to call. To reach them in time, keep these four notes on every sponsor's record:
 
-- **What they paid for,** in normal words
-- **What you promised on top of that,** like the spot by the stage
+- **What they paid for,** in plain words
+- **What you promised in addition,** such as a place by the main stage
 - **Who decides about next year,** and when they set the budget
-- **One number they'd like to show off,** such as visitors to their stand
+- **One result they'd like to share,** such as the number of visitors to their stand
 
-![A company record in Omniscient with contacts, past conversations and deals](/assets/blog/product/company-record.webp "One page per sponsor, from the first call to the next booking")
+![A company record in Omniscient with contacts, past conversations and deals](/assets/blog/product/company-record.webp "One page per sponsor, with contacts, conversations and deals")
 
-About two weeks after the event, send them a short summary with that number in it. Then set a reminder for a month before their budget gets decided, and call them. You could do this with any CRM on this list, or even a calendar. The important thing is that it isn't in a notebook in a van.
+About two weeks after the event, send a short summary that includes that result. Then set a reminder for a month before their budget is decided, and call them. Any CRM on this list can do this, so the habit matters more than the tool.
 
 ## Which CRM is best for events?
 
-If planning the event is the hard part, go with monday CRM. If you promote your own events, HubSpot will help you fill them. Venues should look at Nutshell or Pipedrive, and if there are only two of you, start with Capsule for free.
+Choose monday CRM if planning the event is your biggest challenge. HubSpot is the best fit when you promote your own events to a large audience. Venues should compare Nutshell and Pipedrive, and a two-person business can start with Capsule for free.
 
-If your business depends on sponsors and clients who come back, try [Omniscient](/). Connect your inbox, look up last year's sponsors, and see who you haven't talked to in a while. You might still be in time for their budget.
+If you depend on sponsors and clients who return each year, try [Omniscient](/). Connect your inbox, look up last year's sponsors, and see who you haven't spoken to recently.
 
-Here are a few more posts you might like:
+Before you decide, add your five most important sponsors or clients to the CRM and note when each one sets a budget. Even that short list can bring in your next booking. Here's to a well-attended season!
+
+You might also like these guides:
 
 - [folk CRM review](/blog/folk-crm-review/)
 - [Pipedrive review](/blog/pipedrive-review/)
@@ -491,12 +470,12 @@ Here are a few more posts you might like:
 ```faq
 Q: What is an event management CRM?
 A: It's a CRM that an event team uses to keep track of clients, sponsors, speakers and suppliers. You'd use it next to your event software, which looks after things like tickets, agendas and check-in.
-Q: Do I need a CRM if I have ticketing software?
-A: If companies or sponsors pay you, I'd say yes. Your ticketing tool knows who came. It can't tell you who might book you, sponsor you or come back as a client next year.
+Q: Is a CRM necessary if you have ticketing software?
+A: If companies or sponsors pay you, it's a good idea. Your ticketing tool knows who came. A CRM helps you see who might book you, sponsor you or come back as a client next year.
 Q: What is the best free CRM for event planners?
-A: Capsule and HubSpot are both free for two users, and Zoho CRM is free for three. For a small planning business, I'd start with Capsule.
-Q: How soon should I follow up after an event?
-A: Try to write to your most important contacts within two days. They'll still remember what you talked about, and so will you.
+A: Capsule and HubSpot are both free for two users, and Zoho CRM is free for three. For a small planning business, Capsule is the easiest one to start with.
+Q: How soon should you follow up after an event?
+A: Try to write to your most important contacts within two days, while the conversation is still fresh for both of you.
 ```
 
 ```cta

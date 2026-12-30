@@ -5,145 +5,161 @@ target_keyword: "warm outreach"
 meta_description: "Warm outreach is contacting people who already know you a little. See where to find them, five messages you can copy and how to warm up someone who's cold."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "How to contact people who already know you, with five messages to copy and a way to warm up strangers."
 ---
 
 # What Is Warm Outreach? Steps and Examples
 
-Picture two phone calls.
+When you need new business soon, the people who already know you are the best place to start. A past customer or someone who once asked for a quote is more likely to open your message, because they recognize your name.
 
-In the first: "Hi, my name's Gus from Brightside, do you have a minute?" You don't have a minute. You've never had a minute for a Gus.
+By the end of this guide, you'll know who belongs on your warm list, how to contact them in five steps and what to write. There are five messages to adapt, an example with numbers, and advice for turning a cold contact into a warm one.
 
-In the second: "Hi, it's Gus. We sat next to each other at Priya's wedding. You told me about your warehouse." And now you're having a chat.
+**Warm outreach is contacting people who already have some connection with you or your business, such as past customers, people who've visited your site, or someone a mutual friend introduced.** It usually gets more answers than writing to strangers, since you don't have to explain who you are first.
 
-It's the same Gus. The second one's warm.
-
-**Warm outreach is contacting people who already have some connection with you or your business, such as past customers, people who've visited your site, or someone a mutual friend introduced.** It gets more answers than writing to strangers, since you skip the part where they wonder who you are.
-
-Most businesses have far more warm contacts than they realize. They're just spread over inboxes and years.
+Most businesses have more warm contacts than they realize. The names are just spread over several inboxes and a few years of email.
 
 ## Warm vs cold outreach
 
 | | Cold | Warm |
 |---|---|---|
 | They know you | No | A little, or quite well |
-| First line | Has to earn attention | Reminds them where you met |
-| How many | Nearly endless | Limited |
+| First line | Has to earn attention | Reminds them how you're connected |
+| How many people | Nearly endless | Limited |
 | Replies | Fewer | More |
-| Best for | Reaching new markets | Quick, good conversations |
+| Best for | Reaching new markets | Good conversations, quickly |
 
-You need both in the long run. But if you've got one free afternoon and need customers, start with warm. Every time.
+Over time, you'll probably need both. If you have one free afternoon and want customers, begin with your warm contacts, since the same hour of work tends to bring more conversations.
 
-## Who's warm?
+## Who counts as a warm contact?
 
-Here's a rough thermometer. Say you make signs for shops and offices.
+Some connections are stronger than others. Say you make signs for shops and offices. Here's how you might rank the people you could write to:
 
 ```graphic
 kind: rows
-# How warm are they?
-A customer from last year | [+ Hot] | They've paid you and it went well
-Somebody a customer sent | [+ Hot] | "Talk to Gus" is half the sale
-Asked for a quote, never bought | [+ Warm] | They wanted a sign. Maybe they still do
-Changed jobs, used to be a customer | [+ Warm] | Same person, new building, new sign
-Looked at your prices twice this week | [~ Warmish] | Interested, may not know you noticed
-Liked your post | [~ Lukewarm] | They know your name
-Same school, same town | [- Barely] | A nice first line, and not much more
+# How warm is each contact?
+A customer from last year | [+ Hot] | They've paid you, and the work went well
+Somebody a customer sent | [+ Hot] | The recommendation has already built trust
+Asked for a quote, never bought | [+ Warm] | They wanted a sign, and may still need one
+Changed jobs, used to be a customer | [+ Warm] | They know your work and may need a sign at the new company
+Looked at your prices twice this week | [~ Fairly warm] | Interested, though they haven't contacted you
+Liked your post | [~ Slightly warm] | They know your name
+Same school, same town | [- Barely warm] | Useful for a first line, and little more
 ```
 
-Start at the top and work your way down. People tend to do it the other way around, because it's scary to call someone who might remember you.
+Start at the top and work down. Writing to a past customer can feel more personal, and so a little harder, than writing to a stranger. It's also where you're most likely to get a friendly answer.
 
 ## How to do warm outreach in five steps
 
 ### 1. Make the list
 
-Go through three places: your sent mail from the past two years, your old quotes, and your phone. Write down everybody who'd recognize your name. An hour of this usually gives you more than you'd expect.
+Look in three places: your sent mail from the past two years, your old quotes and your phone contacts. Write down everybody who'd recognize your name. An hour is usually enough for a good first list.
 
 ### 2. Write down the connection
 
-Next to each name, one line. "Quoted for the bakery sign in May, went quiet." "Priya's wedding, warehouse." If you can't fill in that line, they aren't warm. Put them somewhere else.
+Add one line beside each name, such as "Quoted for the bakery sign in May, no answer since" or "Met at the retail fair, talked about her warehouse". If you can't think of anything to write, that person isn't warm yet, so move them to a separate list.
 
-### 3. Find a reason for today
+### 3. Find a reason to write now
 
-Being warm gets you read. A reason gets you an answer. Their lease is up, they're hiring, they've opened a second shop, the sign you made is five years old.
+The connection gets your message opened, and a good reason gets it answered. Look for something that has changed: a lease that's ending, a second shop, a new hire, or a sign that's now five years old.
 
-### 4. Write like you know them
+### 4. Write the way you'd speak to them
 
-Because you do. No "I hope this finds you well". You wouldn't say that at a wedding.
+These people know you, so a formal opening such as "Hope this email finds you well" can feel distant. Mention how you know each other, give your reason and ask one question.
 
-### 5. Follow up, twice
+### 5. Follow up twice
 
-They like you, and they're busy. A week later, then two weeks after that, with something new each time. Then leave it until there's another reason.
+People may like you and still be too busy to reply. Write again after a week, and once more two weeks later. Add something new each time, such as a photo or an idea. After that, wait until you have another good reason.
 
 ## Five warm outreach examples
 
-**The old customer:**
+These come from the sign maker, and you can adapt them to your own work.
 
-> Hi Rob, I drove past the shop on Saturday. The sign still looks good, though I'm not sure about the "K". It's three years old, so I'd be happy to come by and check the lights. No charge, I'm there on Thursday anyway. Gus
+**The past customer:**
 
-**The quote that went nowhere:**
+> Hi Rob, I drove past the shop on Saturday and the sign still looks good. It's three years old now, so I'd be happy to come by and check the lights. There's no charge, and I'm in the area on Thursday. Would that suit you? Gus
 
-> Hi Lena, in May I sent you a price for the bakery sign, and then I suppose summer happened. Did you find someone, or is it still a banner and good intentions? Either's fine, I'd just like to close the file or build you a sign.
+This offers something useful before it asks for anything, and it's easy to say yes to.
 
-**The one who changed jobs:**
+**The quote that didn't get an answer:**
 
-> Hi Marcus, I saw you've moved to Fenwick's. Congratulations. You once told me you'd never again work somewhere customers can't find the door. How's the door?
+> Hi Lena, in May I sent you a price for the bakery sign. Did you find someone, or is it still open? Either answer is fine. If you'd still like one, I can update the price this week. Gus
+
+Lena can answer in one line, and she won't feel awkward if she chose someone else.
+
+**The customer who changed jobs:**
+
+> Hi Marcus, I saw that you've moved to Fenwick's. Congratulations on the new role. At your last company, you told me customers had trouble finding the entrance. Is that something you're looking at there as well? Gus
+
+It mentions a real conversation, so Marcus knows the message was written for him.
 
 **The introduction:**
 
-> Hi Yasmin, Rob from the hardware store said I should write to you. He says you're opening on Mill Street in March and that you've got a view from two sides. I did his sign. Shall I come and have a look at the corner?
+> Hi Yasmin, Rob from the hardware store suggested I write to you. He says you're opening on Mill Street in March, and that the shop can be seen from two sides. I made his sign. Could I come and have a look at the corner with you? Gus
 
-**The visitor:**
+The mutual contact appears in the first sentence, because that's the reason Yasmin will keep reading.
 
-> Hi Tom, you downloaded our guide to shop signs last week. Are you planning one, or did you just like the pictures? If you've got a photo of the front, send it over and I'll tell you what I'd do.
+**The website visitor:**
 
-Notice how short they are. And each one could only have been sent to that person. If you could swap the name and send it to someone else, it's gone cold again.
+> Hi Tom, thanks for downloading our guide to shop signs last week. Are you planning a new one? If you send me a photo of the front, I'll tell you what I'd suggest. Gus
 
-## How to warm up someone who's cold
+It refers to something Tom chose to do himself, and it offers help straight away.
 
-You can move people up the thermometer before you write:
+All five are short, and each could only have been sent to that one person. That's a useful test for your own messages. If you could change the name and send the same text to somebody else, add a detail that belongs to this person.
 
-- Comment on something they posted. Sensibly, twice, over two weeks.
-- Ask someone you both know to introduce you.
-- Meet them at an event, even for three minutes.
-- Send something useful with nothing attached. "Saw your new window. The sun will bleach red in about a year, go for vinyl with UV protection."
+## How to warm up a cold contact
 
-It's slower. For the twenty companies you'd love to have, it's worth it. For two thousand, it isn't.
+You can build a small connection before you write:
+
+- **Comment on their posts.** Two thoughtful comments over two weeks are enough for them to recognize your name.
+- **Ask for an introduction** from someone you both know.
+- **Meet them at an event,** even if it's only for three minutes.
+- **Send something useful without asking for anything.** For example: "I saw your new window. Sun can fade red lettering, so ask your supplier about vinyl with UV protection."
+
+This takes time, so keep it for the companies you'd most like to work with. It's realistic for a list of twenty. For two thousand contacts, you'd need a different approach.
 
 ## An example with numbers
 
-Gus has an afternoon a week. Say the list has 60 names and he writes to 15 a week, so it takes four weeks.
+Say you have one free afternoon a week and a list of 60 names. You write to 15 people a week, so the list takes four weeks.
 
-- 60 written to
+- 60 people contacted
 - 24 answer (40%)
 - 9 talk about a project (15%)
 - 4 order a sign
 
-At $1,800 a sign, that's $7,200 from four afternoons and people he already knew. Your numbers will differ. Count them for one month and you'll know what an afternoon's worth.
+At $1,800 a sign, that's $7,200 from four afternoons. These figures are only an illustration, and yours will differ. Keep count for one month, and you'll know what an afternoon of warm outreach is worth to your business.
 
 ## Mistakes to avoid
 
-**Pretending to be warm.** "Following up on our conversation" when there wasn't one. They remember that there wasn't. Now you're cold *and* a liar.
+**Claiming a connection you don't have.** An email that says "Following up on our conversation" when there wasn't one will cost you the person's trust. If you haven't spoken, say how you found them.
 
-**Being creepy.** "I noticed you looked at our prices at 11:42 last night." You may know it. Don't say it. "Are you thinking about a new sign this year?" does the same job.
+**Sharing too much of what you know.** Your website tools may show that someone looked at your prices last night. Mentioning the exact time can make people uncomfortable. "Are you thinking about a new sign this year?" starts the same conversation.
 
-**Only turning up when you want something.** If every message is a pitch, you'll use up the warmth. Now and then, write about nothing.
+**Writing only when you want to sell.** People lose interest if every message is an offer. Now and then, send a photo of finished work or a helpful tip.
 
-**Running out and stopping.** Warm lists get used up. Keep adding: every quote, every event, every customer who's happy.
+**Letting the list run out.** A warm list gets shorter as you use it. Add every new quote, event contact and happy customer, so you have people to write to next quarter.
 
-## Finding your warm contacts
+## How to keep track of your warm contacts
 
-The hard part is remembering them all. Who asked for a quote and went quiet? Who's changed jobs? It's all in your inbox somewhere, spread over three years.
+For a list of 60, a spreadsheet works well. Use four columns: name, connection, reason to write and the date of your last message. It costs nothing, and you can set it up in a few minutes.
 
-This is a good use of a CRM. [Omniscient](/product/ask-ai/) reads your emails and calls, so you can ask "who asked for a price this year and never answered?" and get names, along with what they said. It tells you [when a contact changes jobs](/product/prospecting/), so you can write to Marcus in his first week. And you can put a small group into an [outreach workflow](/product/outreach/) from your own mailbox, where follow-ups stop as soon as they reply.
+A CRM becomes useful when the list grows, or when several people contact the same customers. It keeps the history in one place, so two colleagues don't write to Lena in the same week.
 
-![Emails in Omniscient sorted by who is waiting for an answer](/assets/blog/product/emails-list.webp "Your warm list is hiding in here")
+### Omniscient
+
+[Omniscient](/product/ask-ai/) is an agentic CRM for B2B teams that can help you find these people. It connects to your email and calls, so you can ask, "Who asked for a price this year and never answered?" It returns the names along with what they said. It also shows you [when a contact changes jobs](/product/prospecting/), which gives you a natural reason to write.
+
+You can then add a small group to an [outreach workflow](/product/outreach/) that sends from your own mailbox. Follow-ups stop as soon as someone replies.
+
+![Emails in Omniscient sorted by who is waiting for an answer](/assets/blog/product/emails-list.webp "Customer emails in Omniscient, each with its company")
+
+Email outreach starts at $39 per seat a month, billed yearly. Asking questions about your customers is on the Pro plan, at $139. It suits teams that sell to other businesses and want outreach and deals in one place. If you write to a few people a month, the spreadsheet is enough.
 
 ## Conclusion
 
-Warm outreach is writing to people who'd recognize your name, with a reason that's about them. It's the shortest way to a good conversation, and you've been building the list for years without noticing.
+Warm outreach works because the hardest part, earning someone's attention, is already done. Choose people who'd recognize your name, find a reason that matters to them, and keep the message short.
 
-Search your sent mail for "quote" or "proposal" from this spring. Pick three who never answered. Write each of them two lines before you go home.
+You can start this afternoon. Search your sent mail for "quote" or "proposal" from this spring, pick three people who never answered and write each of them two friendly lines. We hope one of them turns into a project you enjoy.
 
 ```faq
 Q: What is warm outreach?
@@ -151,7 +167,7 @@ A: It's contacting people who already have a connection with you, such as past c
 Q: What is the difference between warm and cold outreach?
 A: In cold outreach, the person has never heard of you. In warm outreach, they know you or your business a little, so they're more likely to read and answer.
 Q: What is an example of warm outreach?
-A: "Hi Lena, in May I sent you a price for the bakery sign. Did you find someone, or is it still open?"
+A: "Hi Lena, in May we sent you a price for the bakery sign. Did you find someone, or is it still open?"
 Q: Does warm outreach work better than cold outreach?
 A: It usually gets more replies per message because there's some trust already. The number of warm contacts is limited, so most businesses use both.
 Q: How do you turn a cold lead into a warm one?
@@ -159,5 +175,5 @@ A: Comment on what they post, get introduced by someone you both know, meet them
 ```
 
 ```cta
-Find the people who asked for a price and never heard from you again.
+Find the people who asked for a price, and pick up the conversation again.
 ```

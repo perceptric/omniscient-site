@@ -162,7 +162,7 @@ If your result looks surprising, check these first:
 - **Old deals still in the count:** They push the number up without adding revenue. Close them before you calculate.
 - **Days mixed with months:** If your cycle is in days, the answer is per day. Multiply by 30 for an approximate month.
 - **Typing 25 for a 25% win rate:** Use 0.25. Otherwise the example above gives $100,000 a day instead of $1,000.
-- **Closing deals late:** If a customer declined on the 3rd and you mark it on the 24th, your sales cycle will be wrong.
+- **Closing deals late:** If a customer declined on the 3rd and you mark it on the 24th, it counts as an open deal for three weeks too long, and your win rate is out of date.
 
 The last one is common because updating records is easy to postpone. A spreadsheet works if you fill it in regularly, and it only needs the name, value, start date and end date of each deal, plus whether you won.
 

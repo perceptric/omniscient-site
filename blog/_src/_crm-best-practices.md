@@ -2,50 +2,48 @@
 title: "CRM Best Practices: The Complete Guide (2027)"
 slug: crm-best-practices
 target_keyword: "crm best practices"
-meta_description: "CRM best practices that hold up after the first month: fewer fields, clear stages, a next step on every deal, and a five-number health check for Fridays."
+meta_description: "CRM best practices that hold up after the first month: fewer fields, clear stages, a next step on every deal, and a five-number monthly health check to copy."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "Twelve habits that keep a CRM useful after the first month, with a field audit, clear stage rules and a five-number health check."
 ---
 
 # CRM Best Practices: The Complete Guide (2027)
 
-There's a scaffolding company somewhere with the same builder in its CRM four times. Once with "Ltd", once without, once with a typo, and once as "DO NOT USE". Three of the four have open quotes attached. Nobody knows which one is right, so everybody asks Maureen, who has been there for eleven years and doesn't use the CRM.
+A CRM is only as useful as the information in it, and keeping that information accurate is mostly a matter of habit. When a CRM falls out of use, there are usually a few causes: too many fields, deal stages that mean different things to different people, or managers who collect updates somewhere else.
 
-If you've got a Maureen, this guide is for you.
+This guide covers twelve habits that prevent those problems. You'll also get a way to audit your fields, a table for defining your deal stages, a monthly health check and a four-week plan for fixing a CRM that's already messy.
 
-Most CRM advice is about software. The software is rarely what's wrong. What goes wrong is small and human: too many fields, stages that mean different things to different people, and a manager who asks for the numbers by text message instead of opening the thing.
-
-**The CRM best practices that matter most: ask for few fields, define each deal stage by something the customer did, put a dated next step on every open deal, let email and meetings log themselves, and run your weekly sales meeting from the CRM. Everything else is polish.**
+**The CRM best practices that matter most: ask for few fields, define each deal stage by something the customer did, put a dated next step on every open deal, let email and meetings log themselves, and run your weekly sales meeting from the CRM.**
 
 ## Keep what you ask for small
 
 ### 1. Audit your fields
 
-Open a deal and count the boxes. Then check how many are filled in across your last 100 deals.
+Open a deal and count the fields. Then check how many are filled in across your last 100 deals.
 
-The scaffolding company did this and found 34 fields on every quote. Here's a taste:
+Say you run a scaffolding company, and your audit finds 34 fields on every quote. Here's how often eight of them are filled in:
 
 ![Bar chart of how often fields are filled in across 100 deals: customer 100%, amount 96%, close date 91%, next step 58%, site access notes 41%, lead source 22%, project type 11%, competitor 4%](/assets/blog/crm-best-practices/field-audit.svg)
 
-For each field, ask one question: *what do we do differently because of this?* If the answer is a shrug, hide it.
+For each field, ask one question: what do we do differently because of this? If nobody has an answer, hide the field.
 
-Nine survived. "Competitor" went, because 4 answers out of 100 tell you nothing. "Site access notes" stayed, even at 41%, since a missing one means a truck turning around in a narrow street. A field nobody fills in and a field nobody needs are two different problems, and the audit shows you both.
+In this example, nine fields stay. "Competitor" goes, because 4 answers out of 100 are too few to learn from. "Site access notes" stays even at 41%, since a missing note can send a truck to a street it can't enter. That's the value of an audit: it separates fields nobody needs from useful fields that people forget to fill in.
 
 ### 2. Use menus instead of text boxes
 
-If you ever want to count something, make it a list to pick from. Free text gives you "roofing", "Roof work", "roofs" and "see email". Keep free text for the one thing it's good at, which is notes.
+If you want to count or filter by something, make it a list to pick from. Free text gives you "roofing", "Roof work" and "roofs" for the same type of job, and a report will treat them as three. Keep free text for notes, where the detail matters.
 
 ### 3. Require a field only when it's needed
 
-Making everything required on day one gets you a CRM full of dots and "asdf". Ask for a name, a company and an amount at the start. Ask for the reason only when a deal is lost, and make it a menu with six options, none of which is "other".
+When every field is required from the start, people type anything to get past the form. Ask for a name, a company and an amount when a deal is created. Ask for the loss reason only when a deal is lost, and offer a menu of six specific options. Leave out "other", because it tends to become the default answer.
 
 ## Agree on what words mean
 
 ### 4. Define stages by what the customer did
 
-"Negotiation" is a mood. "They asked us to change the price or the dates" is a fact. Write your stages as facts:
+A stage such as "Negotiation" is open to interpretation. "They asked us to change the price or the dates" can be checked. Write each stage as something you can confirm:
 
 | Stage | It's in this stage when... | It's not enough that... |
 |---|---|---|
@@ -53,59 +51,57 @@ Making everything required on day one gets you a CRM full of dots and "asdf". As
 | Site visit | We've measured the building | We offered to come by |
 | Quoted | They have the quote and confirmed they got it | We sent it |
 | Verbal yes | They gave us a start date | They said it looks good |
-| Won | Signed | "Maureen says it's fine" |
+| Won | They signed | They told us they plan to sign |
 
-The right-hand column does most of the work. Print it if you have to. When two people disagree about a deal, the table settles it, and your forecast stops depending on who's feeling cheerful.
+The right-hand column is worth the extra effort, because it covers the cases people disagree about. With these rules written down, two reps will put the same deal in the same stage, and your forecast becomes more reliable.
 
-### 5. One owner for each deal
+### 5. Give each deal one owner
 
-Shared deals get forgotten politely. Each person assumes the other one called. If two people truly work a deal together, one owns it and the other is named in a second field.
+When two people share a deal, each can assume the other has followed up. If two people do work on it together, make one the owner and name the other in a second field.
 
 ### 6. Settle the naming rule once
 
-Pick how company names are written and put it in one line: the name on their website, no "Ltd", no capitals. Use their web domain to spot duplicates, because people misspell names and rarely misspell websites.
+Decide how company names are written and put the rule in one line. For example, use the name on their website, without "Ltd" and without all capitals. To find duplicates, compare web domains, since they're less likely to be misspelled than company names.
 
 ## Make it save time for the person typing
 
-This is the part that decides whether any of the rest survives. If the CRM only helps the manager, the team will feed it just enough to be left alone.
+People keep a CRM up to date when it helps them do their own job. If it only produces reports for managers, the team will enter as little as they can, so these three habits deserve early attention.
 
 ### 7. Let email and calendar log themselves
 
-Nobody should ever paste an email into a CRM. Connect the inboxes on day one and the history builds itself. Agree up front on what's private, too, or somebody will quietly disconnect theirs in week two. Most tools let each person choose what the team can see.
+Connect everyone's inbox on day one, and the history builds itself without copying and pasting. Agree up front on what stays private, too, because people who are worried about privacy may disconnect their accounts. Many tools let each person choose what the team can see.
 
-### 8. Write the note while you're still in the van
+### 8. Write the note right after the meeting
 
-A note written five minutes after a site visit says "wants it up before the school holidays, worried about the neighbor's hedge". Written on Friday it says "good meeting". Phone dictation is fine. So is AI that writes it from the call, as long as a person reads it before it's saved.
+A note written five minutes after a site visit might say, "Wants it up before the school holidays, worried about the neighbor's hedge." By Friday, most of that detail is gone. Dictating it on your phone works well. So does AI that writes the note from the call, as long as someone reads it for mistakes.
 
 ### 9. Put a next step and a date on every open deal
 
-If I could keep a single habit from this list, it's this one. A deal without a next step is a wish.
+If you adopt only one habit from this list, choose this one. A deal with no next step has nobody working on it, so it tends to go quiet.
 
-"Follow up" doesn't count. "Call Dave on Thursday about the hedge" does.
+Be specific. "Follow up" doesn't say what to do or when. "Call Dave on Thursday about the hedge" does.
 
-## Use it in public
+## Use it as a team
 
 ### 10. Run the weekly meeting from the CRM
 
-Put it on the screen. Go through the deals that have no next step, then the ones whose close date has passed. If something isn't in there, it doesn't get discussed.
+Share the pipeline on a screen. Start with the deals that have no next step, then look at the ones whose close date has passed. Discuss only what's in the CRM, so there's a clear reason to update it beforehand.
 
-It feels strict for two weeks. Then people start updating their deals on Monday morning, because it's embarrassing not to.
-
-And if you're the boss: stop asking for the numbers by text. The moment you do, everyone learns that the CRM is optional.
+This may feel strict at first, but it usually makes meetings shorter, since nobody has to read out updates. Managers can help by asking for numbers in the CRM too. If you collect them by text message, people learn that the CRM is optional.
 
 ### 11. Name one person who may change the setup
 
-Not a committee. One person who can add a field, and who says no most of the time. Without that, you'll be back at 34 fields by summer.
+Choose one person who can add fields and change stages, and ask them to question every request. Without a clear owner, each team adds what it needs and you can end up back at 34 fields within a year.
 
-### 12. Decide who sees what, and who leaves with what
+### 12. Decide who sees what, and plan for people leaving
 
-Give people access to what they need. When someone leaves, move their deals to a named person the same day and turn off their login. Do it before the goodbye cake.
+Give people access to what they need for their work. When someone leaves, move their deals to a named person the same day and turn off their login. That way no customer is left waiting for a reply.
 
-If you sell to people in Europe or California, check what the law says about keeping personal data and about deleting it when someone asks. A CRM with twelve years of strangers in it is a risk as well as a mess.
+If you sell to people in Europe or California, check what the law says about keeping personal data and about deleting it when someone asks. Contacts you no longer need are a legal risk as well as extra clutter.
 
 ## A five-number health check
 
-Do this on the last Friday of each month. It takes ten minutes.
+Do this on the last Friday of each month. It takes about ten minutes.
 
 ```graphic
 kind: table
@@ -118,42 +114,42 @@ Duplicate companies found | 2 | Under 5 | [+ Fine]
 People who logged in this week | 5 of 6 | Everyone | [- Talk to them]
 ```
 
-The targets are mine, so adjust them. What matters is that they're written down and that somebody looks.
+These targets are starting points, so adjust them to your team. A team with long sales cycles might allow more than 30 days between touches, for example.
 
-Fourteen close dates in the past isn't fourteen lost deals, by the way. It's usually one person who sets every date to the end of the month. That's a five-minute conversation, and your forecast gets better the same day.
+Look for the cause behind a bad number before you react to it. Fourteen close dates in the past doesn't mean fourteen lost deals. It may be one person who sets every date to the end of the month, and a short conversation can fix that.
 
 ## How to rescue a CRM that's already a mess
 
-You don't need to start over. You need about four weeks and a bit of nerve.
+You don't need to start over. Four weeks is enough for most small teams if you do the work in this order:
 
 ```steps
-1. Week one, stop the bleeding: Hide every field that failed the audit. Hide, don't delete, so nobody panics.
-2. Week two, close the dead: Mark every deal untouched for six months as lost, with the reason "went quiet". If one comes back, you can reopen it.
-3. Week three, merge: Sort companies by website and merge the duplicates, starting with the ones that have open deals.
+1. Week one, hide unused fields: Hide every field that failed the audit. Don't delete them yet, in case someone needs one back.
+2. Week two, close old deals: Mark every deal untouched for six months as lost, with the reason "went quiet". If one comes back, you can reopen it.
+3. Week three, merge duplicates: Sort companies by website and merge the duplicates, starting with the ones that have open deals.
 4. Week four, start the meeting: Go through the open deals on a screen, every week, at the same time.
 ```
 
-Week two hurts. Half your pipeline may vanish. It was never there, and now you can plan with what is.
+Week two can be uncomfortable, because your pipeline may shrink a lot. Those deals weren't likely to close, and you'll be planning with numbers you can rely on.
 
-Do it in that order. People often start with the merging because it feels productive, and then spend a day tidying records that should have been closed.
+The order saves time. If you merge duplicates first, you'll spend part of the day tidying records that week two would have closed.
 
 ## Where AI helps, and where it doesn't
 
-AI is good at the typing: writing up the call, filling in a field from an email, spotting that two companies share a website. It's also good at asking awkward questions, like which deals have no next step.
+AI is good at data entry: writing up a call, filling in a field from an email or spotting that two companies share a website. It can also answer questions such as which deals have no next step.
 
-It can't fix unclear rules. If your team can't agree on what "quoted" means, an AI will fill in the wrong stage faster than Maureen ever could.
+It can't replace clear rules. If your team doesn't agree on what "Quoted" means, AI will apply that confusion to every deal. Write your stage definitions first, then automate.
 
-We make [Omniscient](/product/agentic-crm/), an agentic CRM, and tried to build a few of these habits in. Emails and meetings file themselves under the right customer. After a call it suggests a new stage, amount or next step with the customer's words beside it. You can also [merge duplicates and undo it](/product/clean-data/) if you got one wrong. It won't run your Monday meeting or tell Dave to stop setting every date to the 31st.
+[Omniscient](/product/agentic-crm/) is an agentic CRM that covers several of these habits. Emails and meetings are filed under the right customer. After a call, Otto, its built-in agent, suggests a new stage, amount or next step with the customer's words beside it. You can also [merge duplicates and undo it](/product/clean-data/) if a merge was wrong. Naming rules, stage definitions and the weekly meeting are still up to your team, and the call features start on the Pro plan.
 
-![Suggested updates on a deal in Omniscient: a new close date and next step, each with buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, straight from the conversation")
+![Suggested updates on a deal in Omniscient: a new close date and next step, each with buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, taken from the conversation")
 
-If logging things by hand is your main headache, our guide to a [CRM with automatic data entry](/blog/crm-with-automatic-data-entry/) compares ways around it.
+If logging things by hand is your main problem, our guide to a [CRM with automatic data entry](/blog/crm-with-automatic-data-entry/) compares your options.
 
 ## Conclusion
 
-A good CRM is a bit boring. Few fields, clear words, a next step everywhere, and one meeting a week where people look at it together.
+A CRM stays useful when it asks for little, uses clear definitions and is part of the team's weekly routine. You don't need all twelve habits at once.
 
-Start with the field audit, because it's the one thing on this list that gives your team something back. Take away 25 boxes before you ask for anything new. They'll listen to the rest after that. Even Maureen might.
+Start with the field audit, because it gives your team something back right away. In the example, that's 25 fewer fields on every deal. Next, add a dated next step to each open deal and look at them together once a week. Your team will notice the difference, and the rest gets easier from there.
 
 ```faq
 Q: What are the most important CRM best practices?
@@ -161,7 +157,7 @@ A: Ask for few fields, define stages by what the customer did, keep a dated next
 Q: How do you get a sales team to use the CRM?
 A: Make it save them time first. Remove fields, connect their email so nothing is logged twice, and use it in the weekly meeting. If managers keep asking for updates by text or spreadsheet, the team will treat the CRM as optional.
 Q: How often should you clean CRM data?
-A: A ten-minute check once a month beats a big cleanup once a year. Look at deals with no next step, close dates in the past, deals nobody has touched for 30 days and duplicate companies.
+A: A ten-minute check once a month is easier than a big cleanup once a year. Look at deals with no next step, close dates in the past, deals nobody has touched for 30 days and duplicate companies.
 Q: How many fields should a CRM have?
 A: As few as you act on. For a small sales team, around ten fields on a deal is plenty. If nobody would do anything differently because of a field, hide it.
 Q: Who should own the CRM in a small company?
@@ -169,5 +165,5 @@ A: One person, usually whoever runs sales. They decide on new fields, keep the s
 ```
 
 ```cta
-Connect your inbox and let the emails and meetings file themselves.
+Connect your inbox and let emails and meetings file themselves under the right customer.
 ```

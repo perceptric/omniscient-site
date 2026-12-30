@@ -5,33 +5,29 @@ target_keyword: "claude prompts for sales"
 meta_description: "12 Claude prompts for sales to copy: account research, first emails, call prep, notes, objections, proposals and lost deals, each with what to paste in and why."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "Twelve sales prompts to copy into Claude, with a real situation for each, what to paste alongside it, and the line that makes it work."
+updated: 2026-12-30
+summary: "Twelve sales prompts to copy into Claude, with an example for each, what to paste alongside it, and the line that makes it work."
 ---
 
 # 12 Claude Prompts for Sales: Examples and Templates (2027)
 
-"Write me a cold email to a property manager."
+Claude can save you time at almost every stage of a sale, from checking a new lead to reviewing the deals you lost. How useful the answer is depends on what you give it. A request such as "Write me a cold email to a property manager" leaves out who you are and why you're writing, so the reply will be generic.
 
-Everyone's first sales prompt looks like that, and what comes back is always the same person. He hopes this finds you well. He noticed your impressive portfolio. He'd love to pick your brain for fifteen minutes. You've met him in your own inbox, and you deleted him.
-
-Claude didn't fail there. It had nine words to go on, so it wrote for nobody. The prompts below give it something to hold: who you sell to, what happened so far, and what you never want to see again. They're longer than nine words, though none takes more than two minutes to fill in.
-
-Copy any of them, swap the brackets, and paste your notes underneath. You don't need any setup, a paid tool or a connected CRM for these.
+The 12 prompts below ask for that missing information. Each one comes with what to paste in, an example and the reason it works. Copy the ones you need, replace the brackets and add your notes underneath. You don't need any setup, a paid tool or a connected CRM.
 
 **The best Claude prompts for sales share four parts: the situation, the material to work from, the shape of the answer, and what to do when a fact is missing. That last part matters most, because it stops Claude from filling a gap with something that sounds right.**
 
 ![Twelve sales prompts in three groups: find and reach, talk, and close and learn](/assets/blog/claude-prompts-for-sales/twelve-prompts.svg)
 
-## First, Write Your Context Card
+## Start With a Context Card
 
-Do this once. It's the part that makes the other twelve work.
+A context card tells Claude who you are, who you sell to and how you write. You write it once, and it improves every prompt that follows. Here's an example for a company that installs electric car chargers:
 
 > **About us:** We install and run electric car chargers in apartment buildings. We're nine people, two of us sell.
 >
 > **Who buys:** Property managers and owner boards of buildings with 60 to 300 apartments.
 >
-> **Why they buy:** Tenants keep asking, and somebody has started running an extension cord out of a window.
+> **Why they buy:** Tenants keep asking for a safe place to charge at home.
 >
 > **Why they don't:** They think the building's power can't take it, and nobody wants to raise it at the board meeting.
 >
@@ -39,15 +35,15 @@ Do this once. It's the part that makes the other twelve work.
 >
 > **Rule:** If a fact isn't in what I gave you, write [CHECK] instead of guessing.
 
-That's the business we'll use all the way through. Yours will be different, but keep the six lines.
+The examples in the rest of this guide use the same company. Replace the details with your own, and keep all six lines.
 
-Put it in a [Claude project](https://support.claude.com/en/articles/9517075-what-are-projects) as the instructions, and every chat in that project starts with it. Projects work on the free plan too, up to five of them.
+Save the card in a [Claude project](https://support.claude.com/en/articles/9517075-what-are-projects) as the instructions, so every chat in that project starts with it. Projects work on the free plan too, up to five of them.
 
-Anthropic's own advice for its models is a good test here: show your prompt to a colleague who knows nothing about the job. If they'd be confused, Claude will be too.
+Anthropic suggests a helpful test for any prompt: show it to a colleague who knows little about the task. If they'd be confused, Claude probably will be too.
 
 ## Find and Reach
 
-### 1. Decide if a lead is worth your time
+### 1. Decide whether a lead is worth your time
 
 > Here's what I know about a building: [paste the website text, the listing, your notes].
 >
@@ -55,7 +51,7 @@ Anthropic's own advice for its models is a good test here: show your prompt to a
 >
 > Tell me: fits, doesn't fit, or can't tell. Then the two strongest reasons, and the one question I'd need to ask to be sure.
 
-"Can't tell" has to be on the menu. Give Claude only yes and no, and it will pick one with great confidence.
+Keep "can't tell" as an option. If Claude may only answer yes or no, it has to choose one even when the information isn't there. The question at the end then shows you what to find out.
 
 ### 2. Research an account before the first contact
 
@@ -65,7 +61,7 @@ Anthropic's own advice for its models is a good test here: show your prompt to a
 >
 > Link every fact. Leave out anything you can't link. Half a page.
 
-Click two of the links before you use it. It takes a minute, and it's the difference between "I saw you took over the Birch Street buildings in May" and saying that to someone who didn't.
+Open at least two of the links before you use the research. It takes a minute, and it confirms that a detail such as "you took over the Birch Street buildings in May" is true before you mention it to a buyer.
 
 ### 3. Write a first email that sounds like you
 
@@ -79,15 +75,15 @@ Click two of the links before you use it. It takes a minute, and it's the differ
 >
 > Give me two versions that start differently.
 
-The three old emails do more than any description of your tone. Anthropic suggests three to five examples for steady results, and "friendly but professional" isn't an example of anything.
+Your three past emails show Claude your tone better than a description such as "friendly but professional" can. Anthropic recommends three to five examples for the best results.
 
-For our charger company, one version might open like this:
+For the charger company, one version might open like this:
 
 > Hi Dana, three of the reviews for Maple Court mention charging a car. Has it come up with your board yet?
 
-Nobody would mistake that for a mass email.
+It works because it starts with something specific to Dana's building, and she can answer in one line.
 
-### 4. Follow up without "just checking in"
+### 4. Follow up with something new
 
 > Here's the thread so far: [paste]. They went quiet [number] days ago.
 >
@@ -95,11 +91,11 @@ Nobody would mistake that for a mass email.
 >
 > Under 60 words.
 
-The middle sentence is a safety catch. Sometimes you have nothing new to say, and it's better to hear that from Claude than from Dana.
+A follow-up is more likely to get a reply when it gives the buyer something useful. The middle sentence also lets Claude tell you when you have nothing new to offer yet, so you can find something before you write again.
 
 ## Before, During and After the Call
 
-### 5. Get ready for a call in five minutes
+### 5. Prepare for a call in five minutes
 
 > I'm talking to [name] at [time]. Here are our emails and notes: [paste].
 >
@@ -107,9 +103,9 @@ The middle sentence is a safety catch. Sometimes you have nothing new to say, an
 >
 > Order the questions so the one I'd avoid comes first.
 
-You know which question you'd avoid. So does Claude, once it has read the emails. For Maple Court, it's "has the board agreed to spend anything at all?"
+The last line helps you deal with the most important open point. For Maple Court, that question might be "Has the board agreed to a budget for this?" It can feel uncomfortable to ask, and the answer decides what happens next.
 
-### 6. Turn messy notes into something useful
+### 6. Sort your call notes
 
 > Here are my notes from the call, typos included: [paste].
 >
@@ -117,18 +113,18 @@ You know which question you'd avoid. So does Claude, once it has read the emails
 >
 > Keep their exact words where I wrote them down. Don't tidy up numbers.
 
-The fourth group is the clever one. We write "budget is fine" in our notes when what they said was "that shouldn't be a problem". Seen side by side, those are two different deals.
+The fourth group is especially valuable. It's easy to write "budget is fine" when the buyer said "that shouldn't be a problem", and those two can mean different things. Separating what you assumed shows you what to confirm.
 
 ```graphic
 kind: rows
 # The same notes, sorted
 They said | [= Quote] | "The board meets on the 14th. They'll ask about the power."
 They asked for | [+ To send] | A letter from an electrician about the building's supply
-I promised | [~ By Friday] | A plan for 8 chargers, with room for 12 more later
-I assumed | [- Check] | Dana can put it on the agenda herself
+We promised | [~ By Friday] | A plan for 8 chargers, with room for 12 more later
+We assumed | [- Check] | Dana can put it on the agenda herself
 ```
 
-### 7. Practice the hard part
+### 7. Practice a difficult conversation
 
 > Play [name], a [role] who [their main worry]. You're polite, busy and not convinced.
 >
@@ -136,9 +132,9 @@ I assumed | [- Check] | Dana can put it on the agenda herself
 >
 > After ten messages, stop and tell me where I lost you.
 
-Do this out loud if nobody's around. The first run is embarrassing, which is exactly why you'd rather have it with Claude.
+Say your answers out loud before you type them, because it's closer to a real call. Your first attempt may feel awkward, and that's a good reason to practice before you speak with the buyer.
 
-### 8. Answer an objection properly
+### 8. Answer an objection
 
 > They said: "[their exact words]".
 >
@@ -146,7 +142,7 @@ Do this out loud if nobody's around. The first run is embarrassing, which is exa
 >
 > For each, one question that would tell me if that's the real reason. Then a short answer for the likeliest one, using only these facts: [paste your proof].
 
-Most objection prompts jump straight to the comeback. "Our building can't handle it" may be about the wiring. It may also be about the last contractor, who drilled through a pipe. Same words, very different answer.
+The same objection can have several causes. "Our building can't handle it" may be about the electrical supply, or about a bad experience with an earlier contractor. Each needs a different answer, so it's worth asking a question before you respond.
 
 ## Close and Learn
 
@@ -160,7 +156,7 @@ Most objection prompts jump straight to the comeback. "Our building can't handle
 >
 > Don't add benefits I haven't mentioned. End with the one decision we need and by when.
 
-Write for the person in the room you've never met. At Maple Court that's a retired accountant on the board who will read the first paragraph and the number.
+Your proposal will often be read by someone who wasn't on the call. At Maple Court, that's the owner board, and some members may only read the first paragraph and the price. Starting with their problem helps those readers follow the rest.
 
 ### 10. Find out why a deal is stuck
 
@@ -170,7 +166,7 @@ Write for the person in the room you've never met. At Maple Court that's a retir
 >
 > What's the smallest thing I could ask for this week that would turn an "unknown" into a "confirmed"?
 
-This one stings a little. A deal you'd put at 80% often turns out to have five assumptions and one confirmation, and the confirmation is that they like you.
+This prompt gives you a more accurate view of a deal. You might have it at 80% in your forecast, then see that five of its conditions are assumptions and only one is confirmed. The final question turns that into a clear next step.
 
 ### 11. Learn from the deals you lost
 
@@ -180,9 +176,9 @@ This one stings a little. A deal you'd put at 80% often turns out to have five a
 >
 > Then: what's one thing we could have asked in the first call to find out sooner?
 
-Give it at least ten. With four, you'll get a pattern whether there is one or not.
+Use at least ten deals if you can. With only four, a pattern may just be a coincidence. Asking for quotes lets you check that the pattern is really in your notes.
 
-### 12. Send your week to your boss
+### 12. Write your weekly update
 
 > Here's what happened this week: [paste your notes or calendar].
 >
@@ -190,50 +186,52 @@ Give it at least ten. With four, you'll get a pattern whether there is one or no
 >
 > Say "slipped", not "shifted". If I left out a bad deal, ask me about it.
 
-## Why These Work
+A short update with the problems included is more useful to a manager than a long one with only good news. The last line prompts Claude to ask about anything your notes mention and your summary doesn't.
 
-Look back over them and you'll see the same four parts each time. This is the pattern, if you'd rather build your own:
+## Why These Prompts Work
+
+All twelve use the same four parts. You can follow the pattern to write your own:
 
 ```graphic
 kind: cols
 # Same request, with and without the four parts
-col: What most people type | [- Sounds like everyone]
+col: A short request | [- Generic answer]
 - "Write a follow-up email to Dana"
 - No idea what was said before
 - No limit, so you get three paragraphs
-- Fills gaps with friendly guesses
-col: What works | [+ Sounds like you]
+- Fills gaps with guesses
+col: With the four parts | [+ Specific answer]
 + Situation: Dana, board meets on the 14th, quiet for nine days
 + Material: the thread and the electrician's letter
 + Shape: under 60 words, one question
 + Gaps: write [CHECK] if a fact is missing
 ```
 
-And three habits that help:
+Three habits will improve your results further:
 
-- **Ask for two versions.** You'll dislike one of them, and knowing why tells you what to write next.
-- **Correct it in the same chat.** "Too eager. Dana is dry, match that" works better than starting again.
-- **Save the winners.** When a prompt works three times, add it to your project. By spring you'll have your own twelve.
+- **Ask for two versions.** Comparing them makes it easier to say what you want changed.
+- **Correct it in the same chat.** A comment such as "Too eager. Dana is more formal, match that" keeps everything Claude already knows about the task.
+- **Save what works.** When a prompt has helped you several times, add it to your project so you can find it again.
 
-## What Not to Hand Over
+## What to Do Yourself
 
-Claude can't tell you what a customer meant when the pause went on too long. It wasn't there. Keep prices, promises and anything you'd have to apologize for in your own hands, and read every email before it goes, even the short ones. The short ones are where "Hi [CHECK]" lives.
+Claude only knows what you paste in. It can't tell you how the buyer sounded or what a long pause meant, so add those impressions to your notes. Decide on prices and promises yourself, and read every email before it goes out. Look for any [CHECK] that's still in the text.
 
-Think about what you paste as well. Customer notes contain names and private matters. Claude doesn't train on your data by default on its Team and Enterprise plans. On a personal plan, look at your privacy settings first.
+Think about privacy too, because customer notes contain names and personal details. Claude doesn't train on your data by default on its Team and Enterprise plans. On a personal plan, look at your privacy settings first.
 
-## When Pasting Gets Old
+## How to Avoid Pasting Your Notes Every Time
 
-These twelve have one thing in common that will start to annoy you: they all say "paste". By the third week you're spending longer collecting notes than reading answers.
+Most of these prompts ask you to paste emails or notes, and collecting them takes time once you use them daily. There are two ways to reduce that work.
 
-There are two ways out. You can [connect your CRM to Claude](/product/mcp/), so it fetches the history itself. Or you can use a CRM that does the everyday ones without being asked. That's what we build. [Omniscient](/) keeps your emails and meetings on the right record, so the brief from prompt 5 is waiting before the call, and the follow-up from prompt 4 is drafted from what was said:
+The first is to [connect your CRM to Claude](/product/mcp/), if your CRM has an MCP server. Claude can then look up the history itself, and you can keep using the same prompts.
 
-![A meeting brief in Omniscient with who is coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "Prompt 5, done before you ask for it")
+The second is a CRM that prepares some of this for you. [Omniscient](/) is an agentic CRM for B2B teams that keeps your emails and meetings on the right record. On the Pro plan, it writes a brief before each call, similar to prompt 5, and drafts follow-ups from what was said, similar to prompt 4:
 
-You can save your own versions too, as [skills](/product/skills/) the whole team picks with a slash. For practicing objections or thinking through a lost deal, though, I'd still open Claude. It's better company for that than any CRM, ours included.
+![A meeting brief in Omniscient with who is coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A meeting brief in Omniscient, ready before the call")
 
-There's also a Chrome extension that shows your past emails and meetings next to someone's LinkedIn profile, so there's less to paste.
+You can save your own prompts as [skills](/product/skills/), which the whole team can pick by typing a slash. The Chrome extension shows past emails and meetings next to someone's LinkedIn profile, so you have the history when you write to them.
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "What you've talked about so far")
+![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Your past emails and meetings, next to their profile")
 
 Here are Omniscient's main features:
 
@@ -247,26 +245,40 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
+**Pros**
+
+- **Less to collect:** Emails and meetings are already on the record when you need them.
+- **Shared skills:** A prompt that works for one person can be used by the whole team.
+- **Works with Claude:** The MCP server is on every plan, so you can use both together.
+
+**Cons**
+
+- **Briefs, drafts and skills need Pro:** That's $139 per seat a month, billed yearly.
+- **Less suited to open-ended work:** Claude is a better choice for practicing objections or writing a proposal from scratch.
+- **You'd be moving your CRM:** If yours already connects to Claude, that's the simpler first step.
+
+Choose Omniscient if you repeat prompts 4, 5 and 6 every day and want them handled inside your CRM. If you only use a few prompts a week, Claude by itself is enough. Two salespeople on Pro pay $278 a month, billed yearly.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=claude-prompts-for-sales&start=crm
 ```
 
 ## Conclusion
 
-Write the context card today. Then use number 6 after your next call, because it takes the least effort and pays off by Friday, when you have to remember what you promised.
+Start with the context card, because it makes every other prompt better. Then try number 6 after your next call. It takes little effort, and you'll have a clear list of what you promised and what you still need to confirm.
 
-Leave the lost deals for a rainy afternoon and a strong coffee.
+Once those two feel familiar, add the prompt for the part of your week that takes the most time. You'll spend less time preparing and have more of it for the conversations themselves.
 
 ```faq
 Q: What is the best Claude prompt for sales?
-A: The one people keep using is the call notes prompt: sort my notes into what they said, what they asked for, what I promised and what I assumed. It works on anything you paste in and takes a few seconds.
+A: The call notes prompt is a good one to begin with: sort my notes into what they said, what they asked for, what we promised and what we assumed. It works on anything you paste in and takes a few seconds.
 Q: Do these prompts work in ChatGPT too?
 A: Yes. They're plain English, so any good AI chat can use them. Put the context card in a project or in custom instructions, depending on the app.
-Q: How do I stop Claude from inventing facts?
+Q: How do you stop Claude from inventing facts?
 A: Tell it what to write when something is missing, such as [CHECK], and ask it to link or quote its sources. Then check the ones you plan to say to a customer.
 Q: How long should a sales prompt be?
 A: As long as it takes to give the situation and the material. The instructions themselves are usually three to five lines. The notes you paste underneath can be as long as you like.
-Q: Can Claude send the emails for me?
+Q: Can Claude send the emails for you?
 A: It can work with your mailbox if you connect it, and it asks before each action unless you let it run in Auto mode. For first emails and follow-ups, keep a person reading before anything goes out.
 ```
 

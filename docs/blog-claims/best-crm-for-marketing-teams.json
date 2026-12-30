@@ -130,7 +130,7 @@
     },
     {
       "id": "example",
-      "claim": "The school air monitor company, three marketers and five salespeople, 212 sign-ups, the best ten leads, 14 schools, 1950s buildings, nine names and three customers, forty small jobs, nine branches and nine tabs are illustrations",
+      "claim": "The school air monitor company, three marketers and five salespeople, 212 sign-ups, the best ten leads, 14 schools, 1950s buildings, nine names and three customers are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -169,6 +169,18 @@
       "claim": "Feature list: Sales, service, marketing, and commerce: all in one app on Starter; Gmail and Outlook integration: on every plan; Automatic sync: emails, events, and contacts, on Starter; Slack: included with Starter at no extra cost; Mobile app: from Starter; Quotes and forecasting: from Pro Suite; Flow Builder: for automations, with 5 flows on Pro Suite; Deal scoring and call insights: from Core, at $195 a user; Agentforce: AI agents for sales, sold as an add-on for the bigger plans",
       "status": "supported",
       "evidence": "https://www.salesforce.com/sales/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "team-sums",
+      "claim": "A month: Omniscient Pro 3 x 139 = $417; Nutshell Growth 8 x 25 + 25 = $225; Freshsales Pro 5 x 39 = $195; monday CRM Pro 3 x 28 = $84; Salesforce Starter 3 x 25 = $75",
+      "status": "math",
+      "evidence": "Plan prices from each vendor's pricing page, as logged above"
+    },
+    {
+      "id": "salesforce-flows",
+      "claim": "Flow Builder isn't included on Starter Suite, and Pro Suite allows 5 flows per org",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (docs/blog-tool-facts.md)"
     }
   ]
 }

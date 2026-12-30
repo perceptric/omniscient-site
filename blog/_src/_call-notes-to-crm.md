@@ -174,7 +174,7 @@ Duplicate notes are common after you switch tools, because the old notetaker is 
 
 Three things get call notes into your CRM reliably: a transcript, the buyer's email on the invite and one tool that files the note. You can usually set this up in an afternoon.
 
-Start with next week's calls. Add each buyer's email to the invite today, turn on transcripts, and check the notes on Friday. If you'd like more of your CRM to fill in on its own, our guide to [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/) compares the options. We hope it gives you back a few hours each week to spend with customers.
+Start with next week's calls. Add each buyer's email to the invite today, turn on transcripts, and check the notes on Friday. If you'd like more of your CRM to fill in on its own, our guide to [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/) compares the options. Enjoy the extra hours with your customers.
 
 ```faq
 Q: Can call notes go to a CRM without a bot joining the call?

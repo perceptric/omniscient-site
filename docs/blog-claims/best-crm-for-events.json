@@ -63,12 +63,6 @@
       "evidence": "https://monday.com/crm/pricing and the prices in this log"
     },
     {
-      "id": "example",
-      "claim": "Let's say the event team has five people, two festivals and 30 events; 26 cards, 90 tasks, 1,900 visitors, 2,000 guests, a barn for 120 people, 11 p.m., 20 emails, a nine-day-old quote, six tabs, eight months of work, 10 minutes and the follow-up plan are illustrations",
-      "status": "example",
-      "evidence": "In the text"
-    },
-    {
       "id": "count",
       "claim": "The list covers 9 tools",
       "status": "supported",
@@ -175,6 +169,24 @@
       "claim": "folk sends personalised emails to one contact or a whole group, with templates and variables",
       "status": "supported",
       "evidence": "https://www.folk.app/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "example",
+      "claim": "The team of five with two festivals and 30 company events, 1,900 visitors, space for 120 people, 20 emails, a nine-day-old quote, 10 minutes and the follow-up plan are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "math-plans",
+      "claim": "Five people a month: HubSpot Starter $100, folk Standard $120, Capsule Growth $180, Nutshell Foundation $65; two people on Capsule Starter $36; Omniscient Pro $139 - $39 = $100 more a seat than Email",
+      "status": "math",
+      "evidence": "docs/blog-prices.md; seats x the seat price"
+    },
+    {
+      "id": "hs-pro",
+      "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md, https://www.hubspot.com/pricing/sales"
     }
   ]
 }

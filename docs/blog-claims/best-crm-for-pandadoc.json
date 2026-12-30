@@ -111,12 +111,6 @@
       "evidence": "sums from the pricing pages"
     },
     {
-      "id": "example",
-      "claim": "A quote of $1,850 that should have been $18,500; 30 quotes a week or three; a company with four people that builds playgrounds for schools; quotes with 20 lines",
-      "status": "example",
-      "evidence": "a sample team"
-    },
-    {
       "id": "omniscient-full",
       "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
       "status": "supported",
@@ -217,6 +211,24 @@
       "claim": "Feature list: folkX extension: save contacts from LinkedIn, Gmail, and any website, on every plan; Email, calendar, and WhatsApp sync: on every plan; Unlimited contacts: on every plan; Pipeline views: a board of your contacts, on every plan; Call recording: from the mobile app, with a transcript and summary, on every plan; MCP: search and update folk from Claude or ChatGPT, on every plan; Email sequences: automated follow-ups, from Premium; Deals and custom objects: from Premium; Dashboards: from Premium; API, Zapier, and Make: from Premium",
       "status": "supported",
       "evidence": "https://www.folk.app/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "example",
+      "claim": "A quote of $1,850 that should have been $18,500; 30 quotes a week or three; a company of four that builds school playgrounds; quotes with 20 lines; one proposal a week",
+      "status": "example",
+      "evidence": "a sample team"
+    },
+    {
+      "id": "two-starter",
+      "claim": "4 x $9 = $36 for four on Freshsales Growth, less than 2 x $20 = $40 for two HubSpot Starter seats",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "pros-cons",
+      "claim": "Nutshell onboarding and data migration are free; Attio enriches records on every plan; Zoho CRM forecasting from Standard; Freshsales forecasting insights on Enterprise at $59 and kanban on Growth; folk sequences on Premium",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md and docs/blog-features.md (each vendor's own pages, December 26, 2026)"
     }
   ]
 }

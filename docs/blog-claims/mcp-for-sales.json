@@ -89,9 +89,9 @@
     },
     {
       "id": "example",
-      "claim": "Nadia at a translation agency, nine countries, eleven minutes, two weeks, the 20th, nine days",
+      "claim": "A seller of translation services with four calls a day; an email from two weeks ago, a close date moved to the 20th, nine days without a reply",
       "status": "example",
-      "evidence": "Sample seller"
+      "evidence": "Sample situation"
     },
     {
       "id": "omniscient-full",

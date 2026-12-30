@@ -11,19 +11,15 @@ summary: "The 9 best CRMs for accounting and bookkeeping firms, how each one wor
 
 # 9 Best CRMs for Accountants and Bookkeepers (2027)
 
-It's tax season, and a client has just emailed you a photo of a receipt. It was taken in a dark car, half of it is a thumb, and the subject line is "Re: Re: Re: hi".
+Accounting firms run on client conversations. A request for a missing document, a fee that was agreed by email and a new inquiry can all arrive in the same hour, and during tax season it's easy for one of them to be missed.
 
-You reply, you ask for a better photo, and you move on to the next one. What you don't see is the email right below it, from a dentist with two practices who wants a quote. She's exactly the kind of client you've been hoping for. By the time you find her message, she's hired someone else.
+A CRM keeps those conversations organized. It shows who's waiting for a reply, what you last discussed with each client, and which inquiries need a quote. It won't prepare a return, so it works alongside your accounting and tax software.
 
-That's what a CRM is for. It won't do anyone's taxes, sadly. But it'll show you who's waiting for an answer, what you last said to each client, and who you should call this week.
-
-This list has nine good options for accountants and bookkeepers, and I'll tell you how each one gets along with your accounting software. For the prices, let's say your firm has six people and 80 clients.
-
-We make Omniscient, so you'll see it on the list. It's great for some firms, but it isn't a client portal, and I'll point you to other options where they make more sense.
+This guide compares the 9 best CRMs for accountants and bookkeepers. You'll see how each one connects to your accounting software, its main features, its pros and cons, and what it costs for a firm of six people with 80 clients.
 
 ## CRM vs. practice management software: what's the difference?
 
-If you've looked at software for accounting firms before, you've seen both of these. They sound alike, and they do pretty different jobs:
+These two types of software are often sold to the same firms, but they do different jobs:
 
 ```graphic
 kind: cols
@@ -40,28 +36,30 @@ col: CRM
 - Doesn't know when a return is due
 ```
 
-If missed deadlines keep you up at night, look at practice management first. Karbon, TaxDome, and Canopy are a few you could look up. I haven't ranked them here since they do a different job.
+If missed deadlines are your main worry, look at practice management first. Karbon, TaxDome and Canopy are three to research. They aren't ranked here because they do a different job.
 
-If you're losing track of people, you want a CRM. And if it's both, plenty of firms could use one of each.
+If you're losing track of people and inquiries, a CRM is the right place to start. Some firms need one of each.
 
 ## What to look for in a CRM for your firm
 
-- **Your accounting software:** Can you see a client's unpaid invoices next to their emails? For QuickBooks and Xero users, this one's huge.
-- **Shared email history:** When a coworker is off sick, you should be able to see what she promised a client about their payroll.
-- **Easy enough for everyone:** If only one person in the office understands the CRM, it's going to be a very long vacation for the rest of you.
-- **A way to catch inquiries:** A form on your website or a rule in your inbox, so that good leads don't end up under the receipts.
-- **Privacy:** You handle some very personal details. Check who can see what, and keep tax documents in a proper portal.
+These are the points to check before you start a trial:
+
+- **Your accounting software:** If you use QuickBooks or Xero, see whether the CRM can show a client's unpaid invoices next to their emails.
+- **Shared email history:** When a colleague is away, you should be able to see what they promised a client.
+- **Easy enough for everyone:** The records are only complete if the whole office uses the CRM, so a simple tool often beats a powerful one.
+- **A way to catch inquiries:** A website form or an inbox that highlights unanswered emails helps you reply before a prospect chooses another firm.
+- **Privacy:** You handle very personal details. Check who can see what, and keep tax documents in a secure portal.
 
 ## 9 best CRMs for accountants in 2027
 
-Here are the best CRMs for accounting and bookkeeping firms:
+This table shows how each CRM links to accounting software, along with the price for six people on yearly billing where it's offered:
 
 ```tools
 Tool | Domain | Accounting link | Best for | Price for 6 people
-Capsule | capsulecrm.com | QuickBooks and Xero | A small, tidy firm | [$108/month](https://capsulecrm.com/pricing/)
+Capsule | capsulecrm.com | QuickBooks and Xero | A small firm that wants invoices beside contacts | [$108/month](https://capsulecrm.com/pricing/)
 Omniscient | tryomniscient.com | QuickBooks, as a connected app | Email history and new clients | [$234/month](/pricing/)
 Zoho CRM | zoho.com | Zoho Books | Getting everything from one company | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html)
-Less Annoying CRM | lessannoyingcrm.com | Lists a QuickBooks sync | People who don't like software | [$90/month](https://www.lessannoyingcrm.com/pricing)
+Less Annoying CRM | lessannoyingcrm.com | Lists a QuickBooks sync | Teams that want very simple software | [$90/month](https://www.lessannoyingcrm.com/pricing)
 HubSpot | hubspot.com | QuickBooks Online, US accounts | Being found online | [$120/month](https://www.hubspot.com/products/sales)
 monday CRM | monday.com | Mentions QuickBooks | Seeing all 80 clients at once | [$120/month for 10 seats](https://monday.com/crm/pricing)
 Nimble | nimble.com | Not listed on its pricing page | Microsoft 365 firms | [$179.40/month](https://www.nimble.com/pricing/)
@@ -72,16 +70,13 @@ Nutshell | nutshell.com | QuickBooks | Help with setup | [$78/month](https://www
 ### 1. Capsule
 
 - **Best for:** Small firms that use QuickBooks or Xero
-- **Pricing:** Free for two users, then from $18 per user a month
-- **What I like:** You can see overdue invoices next to the client's emails
+- **Pricing:** Free for two users, then from $18 per user a month, billed yearly
 
-If I had to pick one for a typical small firm, it'd be this one.
+Capsule is a light CRM with contacts, a pipeline and project boards, and it's the best match here for a typical small firm. It connects to both QuickBooks and Xero, so a client's invoices and overdue amounts appear beside your notes. Before you agree to extra work, you can check whether the last invoice was paid.
 
-Capsule connects to both QuickBooks and Xero. You open a client and see their invoices and anything overdue, right beside your notes. So when someone calls to ask for "a quick favor", you can check if they've paid for the last three quick favors.
+The project boards suit client onboarding. You can set up the steps you always follow, such as the engagement letter, the ID check and access to the books, and anyone in the firm can see where a new client has got to.
 
-It also has project boards, which are nice for new clients. You could make one with the steps you always go through, like the engagement letter, the ID check, and getting access to their books. Then anyone can see where a new client is stuck.
-
-For six people, Starter is $108 a month. Growth is $216, and that's where you get automations and email sync.
+Starter covers the basics for six people. Growth adds automations and email sync, which most firms will want eventually.
 
 Here are Capsule's main features:
 
@@ -97,39 +92,36 @@ Here are Capsule's main features:
 - **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
 - **AI connectors:** use Capsule from ChatGPT or Claude, from Growth
 
-Here are some things I like about Capsule:
+**Pros**
 
-- It works with QuickBooks and Xero
-- Project boards help you get new clients started
-- Two people can use it for free
+- **Works with both main accounting tools:** QuickBooks and Xero are supported, so you won't need to switch either.
+- **Useful for onboarding:** Project boards keep the work after the sale in the same place as the contact.
+- **Free for two people:** Partners can try it with real clients before they pay.
 
-Here are some cons:
+**Cons**
 
-- Your Gmail and Outlook emails only sync from Growth
-- The free plan stops at 250 contacts
-- It won't track tax deadlines for you
+- **Email sync starts on Growth:** On Starter, your Gmail and Outlook emails aren't logged automatically.
+- **Limited free plan:** It holds 250 contacts and one pipeline.
+- **No tax deadlines:** You'll still need a separate system for due dates.
 
-Overall, it's my top pick for most small firms. It does the useful things and stays out of your way for the rest.
+Choose Capsule if you want an affordable CRM that shows invoices and client history together. Six people pay $108 a month on Starter or $216 on Growth. If shared email history is your main need, compare the Growth price with Omniscient's.
 
 ### 2. Omniscient
 
-- **Best for:** Firms with years of client emails, and firms that want to grow
-- **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** It turns your inbox into client records
+- **Best for:** Firms whose client history is in email, and firms that want to grow
+- **Pricing:** Starts at $39 per seat a month, billed yearly. Asking questions about clients needs Pro, at $139
 
-A lot of what an accounting firm knows is stuck in email. Who agreed to the higher fee? What did we tell the bakery about their VAT? It's all in there somewhere, probably in the inbox of whoever's on a beach right now.
+[Omniscient](/) is an agentic CRM that builds client records from your inbox. It connects to Gmail or Outlook and places up to a year of past emails and meetings with the right clients. When a colleague is away, someone else can open the record and see what was agreed. Emails that still need an answer rise to the top, which helps you catch new inquiries in a busy week.
 
-[Omniscient](/) connects to Gmail or Outlook and puts up to a year of past emails and meetings on the right clients. Emails that still need an answer go to the top, so our dentist would've had a better chance.
+![An email list in Omniscient showing conversations saved to the right companies](/assets/blog/product/emails-list.webp "Conversations saved to the client they belong to")
 
-![An email list in Omniscient showing conversations saved to the right companies](/assets/blog/product/emails-list.webp "Each email is saved to the client it belongs to")
+If you use Gmail, the Chrome extension lists the people in the email you're reading. Clicking a name opens their full record.
 
-If you use Gmail, there's a Chrome extension that shows you who's in the email you're reading. Click on someone, and you get their whole record.
+![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "Client details beside an open email")
 
-![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "See who you're talking to without leaving the email")
+It can also help you find new clients. You could ask for "owners of dental practices in Ohio with 10 to 50 employees", get a list with verified work emails, and write to them from your own mailbox. The follow-ups stop when someone replies.
 
-It can also help you find new clients. You could ask for "owners of dental practices in Ohio with 10 to 50 employees", get a list with verified work emails, and write to them from your own mailbox. If one of them replies, the follow-ups stop.
-
-For six people, that's $234 a month on the Email plan. If you want to ask questions like "What did we agree with the bakery?", you'd need Pro. That's $139 a seat, or $834 a month for all six.
+On Pro, you can ask a question such as "What did we agree with the bakery about fees?" and get an answer from past emails and calls.
 
 Here are Omniscient's main features:
 
@@ -151,19 +143,20 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- Your team can see a client's history when someone's away
-- It can find more clients like your best ones
-- Connects to QuickBooks and about 100 other apps
+- **Shared history across six inboxes:** Your team can see past conversations without forwarding emails to each other.
+- **Finds new clients:** Lead lists are on every plan, which helps if you want to specialize in one field.
+- **Works with your other apps:** It connects to QuickBooks and about 100 other tools.
 
-Here are some cons:
+**Cons**
 
-- There's no client portal for sharing documents
-- It doesn't track when returns are due
-- Meeting notes and asking about clients are only on Pro
+- **No client portal:** You'll need a separate, secure place to exchange documents.
+- **No return deadlines:** It doesn't track when each filing is due.
+- **Questions and meeting notes need Pro:** For six people, that raises the bill from $234 to $834 a month.
+- **No free plan:** There's a 14-day trial, and after that every seat is paid.
 
-Overall, go with this one if your client history is spread across six inboxes, or you want more clients in a certain field. If you mostly want invoices next to contacts, Capsule is cheaper and a better match.
+Omniscient is a good fit if your client history is spread over several inboxes or you want more clients in a certain field. Six people pay $234 a month on Email. If you mainly want invoices beside contacts, Capsule does that for less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-accountants&start=crm
@@ -171,15 +164,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 3. Zoho CRM
 
-- **Best for:** New firms that want everything from one company
+- **Best for:** New firms that want most of their software from one company
 - **Pricing:** Free for three users, then [see Zoho's pricing](https://www.zoho.com/crm/zohocrm-pricing.html)
-- **What I like:** There's an accounting app in the same family
 
-Zoho makes a whole lot of software. There's the CRM, there's Zoho Books for accounting, and there are dozens of other apps that connect to them.
+Zoho CRM is part of a large group of business apps that also includes Zoho Books for accounting. If you're starting a firm from scratch, using one vendor for both can keep things simple.
 
-If you're starting a firm from scratch, that's kind of great. You can use one company for most of what you need and get one bill. But if all of your clients are on QuickBooks and you already have tools you like, you'd get a lot less out of it.
+The benefit is smaller if your clients are on QuickBooks and you already have tools you like. In that case, you'd be using Zoho as a standalone CRM.
 
-One feature I'd look at is Blueprint. It guides everyone through the same steps, so you could make sure nobody starts work before the engagement letter is signed. It starts on Professional.
+Blueprint is worth a look for accounting work. It guides everyone through the same steps, so you could require a signed engagement letter before a client moves to the next stage. It starts on Professional.
 
 Here are Zoho CRM's main features:
 
@@ -194,31 +186,30 @@ Here are Zoho CRM's main features:
 - **AI agents, call transcripts, and writing help:** from Professional
 - **Territory management:** from Enterprise
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- The free plan includes automations
-- It works with lots of other Zoho apps
-- You can pay by the month without a contract
+- **Accounting in the same product group:** Zoho Books can sit alongside the CRM.
+- **Automation at no cost:** The free plan includes workflows for three users.
+- **Monthly billing without a contract:** You can change plans as the firm grows.
 
-Here are some cons:
+**Cons**
 
-- The free plan doesn't connect to your inbox
-- You'd have to move to a paid plan for a firm of six
-- There's a lot to click through before it feels like yours
+- **Free doesn't connect to your inbox:** Client emails won't appear until you upgrade.
+- **Six people need a paid plan:** The free plan stops at three users.
+- **Setup takes effort:** There are many options to work through before it matches your process.
 
-Overall, it's a good way to start a firm on a small budget. I couldn't read the US prices since they didn't load for me, so check those before you decide.
+Zoho CRM is a good low-cost start for a new firm. Its US prices aren't listed in this guide, so check them for six users before you commit. An established QuickBooks firm will get more from Capsule or HubSpot.
 
 ### 4. Less Annoying CRM
 
-- **Best for:** Firms where people would rather not learn new software
+- **Best for:** Firms that want simple software with friendly support
 - **Pricing:** $15 per user a month, plus tax
-- **What I like:** The name is honest, and so is the price
 
-There's one plan and it has everything. No tiers, no "contact sales", and no feature that turns out to cost extra. If you look at complicated invoices all day, you might find that relaxing.
+Less Annoying CRM has one plan with every feature included. It covers contacts, tasks, pipelines, and email and calendar sync, without the advanced tools that make larger CRMs harder to learn.
 
-Every morning it emails you a list of the people you need to get back to. That could be all the system a small firm needs. Say you promise a client on Tuesday that you'll check something about her pension by Friday. You add a reminder, and on Friday morning she's in your email.
+Its daily email is the feature small firms are most likely to use. Each morning, it lists the people you need to get back to. If you promise a client on Tuesday that you'll check something by Friday, you add a reminder and it appears on Friday's list.
 
-For six people, it's $90 a month plus tax. You also get free phone support, so you can just call someone. Its integrations page lists a QuickBooks sync too, though I'd ask them what it covers.
+Phone support is free, including during the trial. The integrations page lists a QuickBooks sync, so ask the team what information it covers.
 
 Here are Less Annoying CRM's main features:
 
@@ -234,31 +225,28 @@ Here are Less Annoying CRM's main features:
 - **Mobile app:** for iPhone and Android
 - **Free phone and email support:** for everyone, even during the trial
 
-Here are some things I like about Less Annoying CRM:
+**Pros**
 
-- One simple price
-- A daily list of who to get back to
-- You get 30 days to try it, with no card
+- **One price for everything:** You won't find a feature you need on a higher plan.
+- **Daily follow-up list:** Promises to clients appear in your inbox on the right day.
+- **Generous trial:** You get 30 days with no card, plus phone support.
 
-Here are some cons:
+**Cons**
 
-- Everyone pays the same, even if they only look something up once a week
-- Data is hosted in the US, which might not work for firms elsewhere
-- Its pricing page doesn't say much about automation, so ask before you sign up
+- **Every user costs the same:** People who only look something up occasionally still need a full seat.
+- **Data is hosted in the US:** That may not suit firms elsewhere.
+- **Little information on automation:** The pricing page doesn't say much about it, so ask before you sign up.
 
-Overall, it's perfect if you've tried a CRM before and hated it.
+Choose Less Annoying CRM if your team has found other CRMs too complicated. Six people pay $90 a month plus tax. If you want automatic workflows or help finding clients, it will feel limited, and Capsule Growth or Omniscient is a better match.
 
 ### 5. HubSpot
 
 - **Best for:** Firms that want clients to find them online
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** It turns website visitors into booked calls
 
-Think about how people look for a new accountant. They're usually annoyed with their old one, it's late, and they're searching on their phone.
+HubSpot combines a CRM with marketing tools, so it works well for firms that win clients through their website. You could publish a page explaining how to switch accountants, with a short form and a booking link. A visitor fills it in, chooses a time and becomes a contact in the CRM.
 
-With HubSpot, you could have a page that explains how switching works, with a short form and a link to book a call. The person fills it in, picks a time, and lands in your CRM. You didn't have to do anything, which is a nice change in February.
-
-It connects to QuickBooks Online on every plan as well, and keeps customers, invoices, and payments up to date in both. HubSpot's help page says it only works with US QuickBooks accounts for now, so firms in other countries should look elsewhere.
+It also connects to QuickBooks Online on every plan, and keeps customers, invoices and payments up to date in both systems. HubSpot's help page says only US QuickBooks accounts are supported for now.
 
 Here are HubSpot's main features:
 
@@ -275,31 +263,30 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Forms and booking links are easy to add to your site
-- The QuickBooks connection is on every plan
-- Free for two people
+- **Built-in lead capture:** Forms, live chat and booking links come with the CRM.
+- **QuickBooks Online on every plan:** The free version can sync invoices and payments.
+- **Free for two people:** You can test it with your partners first.
 
-Here are some cons:
+**Cons**
 
-- Automated follow-ups need Professional, from $100 a seat plus $1,500 for onboarding
-- QuickBooks accounts outside the US aren't supported yet
-- You can't remove seats until your plan renews
+- **Follow-ups are expensive:** Automated sequences need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
+- **US QuickBooks accounts only:** Firms in other countries can't use that connection yet.
+- **Seats are fixed until renewal:** You can't remove one when a seasonal worker leaves.
 
-Overall, it's the best one here for bringing in new clients through your website. For six people, Starter is $120 a month. Just stay on the lower plans for as long as you can.
+HubSpot is the best option here for turning website visitors into clients. Six people pay $120 a month on Starter, which is enough for most firms. If your new work comes from referrals, you won't need its marketing side, and Capsule or Nimble will suit you better.
 
 ### 6. monday CRM
 
 - **Best for:** Firms that want to see every client on one board
 - **Pricing:** Basic is $12 per seat a month, billed yearly
-- **What I like:** You can tell who's late from across the room
 
-Picture a big board with all 80 of your clients. There's a column for documents, and each client is green, yellow, or a rather worrying red. In January, that's a very useful screen. In April, you might want to turn it off.
+monday CRM organizes work on visual boards. You could list all 80 clients with a column for documents, then use colors to show who has sent everything and who hasn't. During tax season, that gives the whole office a quick view of progress.
 
-You can build that yourself in monday CRM without a developer. You can also give the rest of the office free view-only access.
+You can build this yourself without a developer, and colleagues who only need to look can use free view-only access.
 
-Seats are the odd part. They're sold in packs, and after five comes ten. So your firm of six would pay for 10 seats, which is $120 a month on Basic. I'd get Standard at $170, since Basic doesn't have two-way email.
+Check how seats are sold. They come in packs, and the pack after five is ten, so a firm of six pays for 10 seats. Standard is the better plan for most firms, because Basic doesn't include two-way email.
 
 Here are monday CRM's main features:
 
@@ -312,31 +299,28 @@ Here are monday CRM's main features:
 - **AI credits:** 6,000 one-time credits to try the AI features
 - **24/7 support:** on every plan
 
-Here are some things I like about monday CRM:
+**Pros**
 
-- You can shape it around the way you work
-- As many free viewers as you want
-- Support is open 24/7 on every plan
+- **Clear overview:** One board can show the status of every client.
+- **Free viewers on every plan:** Staff who don't update records don't need a paid seat.
+- **Support around the clock:** 24/7 help is included, which is useful in busy months.
 
-Here are some cons:
+**Cons**
 
-- Six people pay for ten seats
-- Basic only allows five columns per board
-- It doesn't know anything about tax until you teach it
+- **Seat packs raise the cost:** Six people pay for ten seats.
+- **Few columns on Basic:** Each board is limited to five.
+- **Nothing specific to accounting:** You'll build the stages, columns and reminders yourself.
 
-Overall, it's a good fit if you think in lists and colors. If your firm has exactly five people, the price looks a lot better.
+monday CRM is a good fit for firms that like to manage work visually. Six people pay $120 a month on Basic or $170 on Standard. With exactly five people, there are no unused seats and the price is easier to justify.
 
 ### 7. Nimble
 
-- **Best for:** Firms that use Microsoft 365
+- **Best for:** Firms that use Microsoft 365 and grow through relationships
 - **Pricing:** $29.90 per user a month, billed yearly
-- **What I like:** It reminds you to stay in touch
 
-Most of your clients only hear from you when something's due. Nimble has reminders for that. You could set one for every quarter, and it'll tell you when it's been too long since you talked to someone.
+Nimble brings your email, calendar and contacts together, and works in both Outlook and Gmail. Its most relevant feature for accountants is the stay-in-touch reminder, which tells you when it's been too long since you spoke to someone.
 
-So you'd call the owner of a furniture store in September just to ask how things are going. She mentions she's thinking about buying the building. That's a whole new piece of work, and you wouldn't have heard about it until the return was due.
-
-It works in Outlook and Gmail, and brings your emails, calendar, and contacts together. For six people, it's $179.40 a month.
+Many clients only hear from their accountant when something is due. A call each quarter can change that. A client might mention that she's thinking of buying her building, and you'd have the chance to advise her before the decision is made.
 
 Here are Nimble's main features:
 
@@ -351,29 +335,28 @@ Here are Nimble's main features:
 - **MCP:** use Nimble from Claude and ChatGPT
 - **Real people for support:** by chat and email, plus daily live Q&A sessions
 
-Here are some things I like about Nimble:
+**Pros**
 
-- Stay-in-touch reminders are great for quiet clients
-- There's just one plan to understand
-- Works with both Microsoft and Google
+- **Reminders to stay in touch:** You can set a schedule for each client, such as once a quarter.
+- **One plan:** Sequences, workflows and 25,000 contacts are included in the price.
+- **Supports Microsoft and Google:** You can keep your current email system.
 
-Here are some cons:
+**Cons**
 
-- Its pricing page doesn't mention QuickBooks or Xero
-- Web forms and chat cost extra
-- It's more per person than most of the smaller CRMs here
+- **No accounting link listed:** The pricing page doesn't mention QuickBooks or Xero.
+- **Forms cost extra:** Web forms and chat are a paid add-on.
+- **Higher seat price than similar tools:** It costs more per person than Capsule Starter, Nutshell or Less Annoying CRM.
 
-Overall, it's a lovely choice if your firm grows through relationships and word of mouth.
+Nimble suits a firm that relies on relationships and word of mouth. Six people pay $179.40 a month. If you need to see unpaid invoices beside each client, choose Capsule.
 
 ### 8. Copper
 
 - **Best for:** Firms that use Google Workspace
-- **Pricing:** Professional is $59 per seat a month, billed yearly
-- **What I like:** Client history sits next to your Gmail
+- **Pricing:** Basic is $23 per seat a month and Professional is $59, billed yearly
 
-If you've got Gmail open all day, you'll like how Copper works. You click on an email, and the client's details and past conversations show up beside it. Files in Google Drive stay connected too.
+Copper is a CRM that works inside Gmail. When you click on an email, the client's details and past conversations appear beside it, and files in Google Drive stay linked to the record.
 
-It connects to QuickBooks, but only from Professional. That's also the plan that tracks which quotes you've won and lost. So even though Basic is only $138 a month for six people, most firms will want Professional, which is $354.
+The QuickBooks connection starts on Professional. That's also the plan that tracks which quotes you've won and lost, so most firms should budget for it even though Basic is cheaper.
 
 Here are Copper's main features:
 
@@ -390,31 +373,28 @@ Here are Copper's main features:
 - **Reports:** activity and pipeline reports from Professional, and custom ones on Business
 - **Email series:** automated follow-ups, on Business
 
-Here are some things I like about Copper:
+**Pros**
 
-- You don't have to leave Gmail
-- Drive files and contacts sync
-- It's quick to learn
+- **Client history in Gmail:** You can check past conversations while you write a reply.
+- **Drive files and contacts sync:** Documents and people stay connected on every plan.
+- **Easy to learn:** It adds to a tool your team already uses.
 
-Here are some cons:
+**Cons**
 
-- QuickBooks needs the Professional plan
-- Basic doesn't track won and lost quotes
-- It's the most expensive option in the chart below
+- **QuickBooks needs Professional:** The link to your accounts costs $59 a seat.
+- **Basic can't track quotes:** Won and lost deals also start on Professional.
+- **Highest price in the chart below:** Six people pay more here than for any other tool on the list.
 
-Overall, it's worth the money if your whole firm is on Google and hates switching tabs. If you're on Outlook, try Nimble.
+Copper is worth the cost if your whole firm works in Google and wants client records in the inbox. Six people pay $138 a month on Basic or $354 on Professional. If you use Outlook, choose Nimble.
 
 ### 9. Nutshell
 
-- **Best for:** Firms where nobody has time to set up a CRM
+- **Best for:** Firms that want help setting up a CRM
 - **Pricing:** Starts at $13 per user a month, billed yearly
-- **What I like:** They'll move your data for free
 
-Every firm has a spreadsheet of clients that one person made in 2016 and nobody dares to touch. Nutshell will help you move it over, and the onboarding is free as well.
+Nutshell is a sales CRM that includes free onboarding, live support and data migration. If your client list is in an old spreadsheet that only one person understands, its team will help you move it.
 
-You also get forms and web chat for your website on every plan. So someone who's comparing three bookkeepers on a Sunday night can leave you a message.
-
-For six people, it's $78 a month, which makes it the cheapest one here. It connects to QuickBooks too. The first plan only holds 100 open leads, so if you get a lot of inquiries, look at Growth for $150.
+Every plan also includes web forms and chat for your website, so someone comparing bookkeepers in the evening can leave you a message. It connects to QuickBooks too.
 
 Here are Nutshell's main features:
 
@@ -430,19 +410,19 @@ Here are Nutshell's main features:
 - **Meeting scheduler:** from Pro
 - **Email marketing:** an add-on, at $25 a month for 1,000 contacts
 
-Here are some things I like about Nutshell:
+**Pros**
 
-- Free setup help and data import
-- Lowest price for six people
-- Forms and chat are included
+- **Free setup and migration:** You get help from a person at no extra cost.
+- **Lowest price for six people:** The first plan is $78 a month in total.
+- **Inquiries from your website:** Forms and chat are included on every plan.
 
-Here are some cons:
+**Cons**
 
-- Automations and the meeting scheduler start on Pro, at $42
-- Newsletters cost extra, from $25 a month
-- Only 100 open leads on the first plan
+- **Automation starts on Pro:** Automatic sales steps and the meeting scheduler cost $42 a user.
+- **Newsletters are extra:** Email marketing starts at $25 a month.
+- **Limit on open leads:** Foundation allows 100 at a time.
 
-Overall, it's a really good deal for a small firm that wants someone to hold its hand for the first week.
+Nutshell is excellent value for a small firm that wants support during the move. Six people pay $78 a month on Foundation, or $150 on Growth if you handle many inquiries. If you want automated reminders at a low price, compare it with Capsule Growth.
 
 ## How much does a CRM cost for an accounting firm?
 
@@ -450,45 +430,47 @@ Here's what each one costs a month for six people:
 
 ![Monthly cost for six people: Nutshell $78, Less Annoying CRM $90, Capsule $108, HubSpot Starter $120, monday CRM $120, Nimble $179, Omniscient Email $234 and Copper Professional $354](/assets/blog/best-crm-for-accountants/six.svg)
 
-You might not need a seat for everyone, though. If only two partners talk to new clients, start with two and see how it goes. Capsule and HubSpot are free for two people, so you could test the whole idea without spending anything.
+You may not need a seat for everyone. If only two partners talk to new clients, start with two and add people later. Capsule and HubSpot are free for two users, so you can test the idea without spending anything.
 
 ## How to get documents from clients on time
 
-A CRM can remind you to ask. What you write is what gets you the documents. Let's say you need everything by January 20. Here's how I'd space it out:
+A CRM can remind you to ask, and a clear request makes it easier for the client to respond. Say you need everything by January 20. This schedule spreads out the reminders:
 
 ```steps
-1. Early December: Send each client their own short list. "Three bank statements and the van lease" is a list. "Your documents" isn't.
+1. Early December: Send each client their own short list. "Three bank statements and the van lease" is easier to act on than "your documents".
 2. Three weeks before: Tell them what's still missing, item by item.
-3. Two weeks before: Explain what happens if it's late, like filing for an extension. Keep it friendly.
-4. One week before: Call them. It's harder to ignore a nice person on the phone.
+3. Two weeks before: Explain what happens if it's late, such as filing for an extension. Keep the tone friendly.
+4. One week before: Call them. A short conversation often clears up whatever is holding them back.
 ```
 
-Your first message matters the most, because people put off things they don't understand. Try something like this:
+The first message matters most, because people put off requests they don't understand. Here's an example:
 
 > Hi Paul, I just need three things from you by January 20: your November bank statement, the invoice for the new oven, and your mileage log. I have everything else already. You can upload them to the portal whenever it suits you.
 
-Paul knows what you need, and he knows it'll only take him five minutes. And please do send people to your portal for this. Bank statements shouldn't be sitting in email.
+Paul knows exactly what to find and where to send it. Asking him to use the portal also keeps his bank statements out of email, which is safer for both of you.
 
 ## How to find more clients like your best ones
 
-Block an hour for this one when things calm down. Open your client list and give each client a check mark for every one of these:
+Set aside an hour for this when your workload eases. Open your client list and mark each client who meets these points:
 
 - They pay on time
-- They send you things on time
+- They send you information on time
 - The fee is worth the hours
-- You're happy when they call
+- You enjoy working with them
 
-Now look at the ones with four check marks. There's a good chance they have something in common. Maybe they're all dentists, or they've all got about 20 employees, or they all came from the same lawyer.
+Then look at the clients with all four. They may have something in common, such as the same profession, around 20 employees or the same lawyer who referred them.
 
-That's who you want more of. Ask those clients who else they know, write to a few similar businesses, and put them first when they get in touch. As for the clients with zero check marks, well, that's what a price increase is for.
+That's the type of client to focus on. Ask your best ones for an introduction, write to similar businesses, and answer them first when they get in touch. For clients who meet none of the points, it may be time to review the fee.
 
 ## Which CRM is best for accountants?
 
-For most small firms, I'd go with Capsule. It works with QuickBooks and Xero, it's affordable, and you'll figure it out in an afternoon. If you want the lowest price and free help, get Nutshell. And if everyone on your team groans when you say "software", get Less Annoying CRM.
+Capsule is the best choice for most small firms. It works with QuickBooks and Xero, it's affordable, and it's quick to learn. Nutshell has the lowest price for six people and includes free setup help. Less Annoying CRM is the simplest of the nine.
 
-If your client history is buried in email or you'd like to grow in one field, try [Omniscient](/). You can start with one inbox and check if there are any dentists in there waiting for a reply.
+If your client history is buried in email, or you'd like to grow in one field, try [Omniscient](/). Start with one inbox and check whether any inquiries are still waiting for a reply.
 
-Here are a few more posts you might like:
+Pick two from this list and enter the same five clients in each. After a week, ask your team which one they'd rather keep open, because that's the one that will stay up to date. Wishing you a smooth tax season!
+
+These guides may help with your decision:
 
 - [HubSpot CRM review](/blog/hubspot-crm-review/)
 - [Copper CRM pricing](/blog/copper-crm-pricing/)
@@ -498,11 +480,11 @@ Here are a few more posts you might like:
 Q: What is the best CRM for a small accounting firm?
 A: Capsule is a great place to start. It connects to QuickBooks and Xero, and it's $18 a user. If most of your client history is in email, or you want help finding new clients, take a look at Omniscient.
 Q: Do accountants need a CRM and practice management software?
-A: It depends on what's going wrong. Practice management looks after deadlines, documents and billing. A CRM looks after inquiries, conversations and follow-ups. If you struggle with both, you may want one of each.
+A: It depends on the problem you're solving. Practice management looks after deadlines, documents and billing. A CRM looks after inquiries, conversations and follow-ups. If you struggle with both, you may want one of each.
 Q: Is there a free CRM for bookkeepers?
 A: Yes. Capsule and HubSpot are free for two users, and Zoho CRM is free for three. That's enough for a solo bookkeeper to get going.
-Q: Can I keep client tax documents in a CRM?
-A: I wouldn't. Use a secure client portal for the documents, and keep your notes, dates and conversations in the CRM.
+Q: Is it safe to keep client tax documents in a CRM?
+A: A secure client portal is a safer place for the documents. Keep your notes, dates and conversations in the CRM.
 ```
 
 ```cta

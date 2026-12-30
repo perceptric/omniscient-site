@@ -208,7 +208,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 A CRM MCP server can be a safe and useful way to bring your CRM into an AI app when three things are true: the vendor runs it, each person signs in, and changes wait for approval. Start with read-only access for a small group, go through the checklist, and open it up from there.
 
-The answers will only be as good as the records behind them, so check that emails and calls reach your CRM before you invite the whole team. If you're also considering AI that works inside the CRM, read [what an agentic CRM is](/blog/agentic-crm/). We hope the ten-minute test gives you a confident answer.
+The answers will only be as good as the records behind them, so check that emails and calls reach your CRM before you invite the whole team. If you're also considering AI that works inside the CRM, read [what an agentic CRM is](/blog/agentic-crm/). And if you're still unsure, the ten-minute test is a friendly place to start.
 
 ```faq
 Q: What does MCP mean in CRM?

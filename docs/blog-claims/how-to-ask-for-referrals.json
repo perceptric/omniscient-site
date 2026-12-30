@@ -23,7 +23,7 @@
     },
     {
       "id": "omniscient",
-      "claim": "Ask across customers and get names with quote and date",
+      "claim": "Ask across customers and get names with quote and date; asking about any customer is on the Pro plan",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/ask-ai/"
     }

@@ -88,7 +88,7 @@
     },
     {
       "id": "example",
-      "claim": "The company of 14, 9:15 and 9:40, 30 deals, 22 steps, 60 fields, 40 sellers and 200 installers are illustrations",
+      "claim": "The company of 14, 30 deals, 22 steps, 60 fields, 40 sellers and 200 installers are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -148,7 +148,7 @@
     },
     {
       "id": "example-2",
-      "claim": "Twenty minutes, 20 steps, 50 steps, 5 steps, twelve emojis and three weeks are illustrations",
+      "claim": "20 steps, 50 steps, 5 steps and three weeks are illustrations",
       "status": "example",
       "evidence": "In the text"
     },
@@ -199,6 +199,12 @@
       "claim": "Feature list: Unlimited pipelines: change them yourself, on every plan; Free viewers: as many read-only users as you want, on every plan; Automations: 250 a month on Standard and 25,000 on Pro; Contacts and deals: 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro; Two-way email: with Gmail and Outlook, from Standard; Email sequences and mass emails: from Pro; AI credits: 6,000 one-time credits to try the AI features; 24/7 support: on every plan",
       "status": "supported",
       "evidence": "https://mondaycrm.ai/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "math-three",
+      "claim": "Three sales seats: Attio Plus 40 + 2 x 35 = $110; HubSpot 3 x 20 = $60; Omniscient 3 x 39 = $117, 3 x 139 = $417; Nutshell 3 x 13 = $39; Copper 3 x 59 = $177; Salesforce 3 x 25 = $75, 3 x 100 = $300",
+      "status": "math",
+      "evidence": "docs/blog-prices.md"
     }
   ]
 }

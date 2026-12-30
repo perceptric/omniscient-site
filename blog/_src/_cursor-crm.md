@@ -124,7 +124,7 @@ You may find yourself adding the same instructions to every prompt. You can save
 ```graphic
 kind: rows
 # CRM rules for the agent
-Reading | [+ Allowed] | Search notes and emails when I mention a customer
+Reading | [+ Allowed] | Search notes and emails when a prompt mentions a customer
 Quoting | [= Always] | Give the date and the exact sentence, with the record's name
 Writing | [~ Show me first] | Print the note or change and wait for "yes"
 Emails | [- Draft only] | Never send, and never add anyone to a list
@@ -187,31 +187,32 @@ Here are Omniscient's main features:
 
 It's a good fit for founders who want customer history to collect itself and who also need to find new leads. Two people pay $78 a month on Email or $278 on Pro, billed yearly.
 
+```try
+Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=cursor-crm&start=crm
+```
+
 ### Twenty
 
-Twenty is an open source CRM. You can host it yourself for free or use the cloud version, and you can add as many custom objects and fields as you like. Its MCP server can change the data model as well as the records, so you could ask Cursor to add a field.
+Twenty is an open source CRM. You can host its Pro plan yourself for free or use the cloud version, and you can add as many custom objects and fields as you like. Its MCP server can change the data model as well as the records, so you could ask Cursor to add a field.
 
 **Pros**
 
 - **You control the code:** Developers can adapt the CRM to their own product.
-- **Free to self-host:** You pay for your own server and the time to run it.
+- **Low cost:** Pro is free to self-host, and the cloud version starts at $9 per user a month, billed yearly.
 
 **Cons**
 
 - **Self-hosting takes work:** Updates, backups and security become your job.
+- **Detailed permissions cost more:** Control over who sees each record starts on Organization, at $19 per user a month, billed yearly.
 - **Broad access needs care:** Because the server can change the data model, review each action before you approve it.
 
-Choose Twenty if you want to own and shape your CRM. If you'd rather not maintain another system, a hosted CRM is the easier option.
-
-```try
-Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=cursor-crm&start=crm
-```
+Choose Twenty if you want to own and shape your CRM. If you'd rather not maintain another system, use its cloud version or another hosted CRM. Two people pay $18 a month on the cloud Pro plan, billed yearly.
 
 ## Conclusion
 
 Add your CRM to `mcp.json` in your home folder, sign in with read access, and ask one question before your next bug fix: who told us about this?
 
-When the fix ships, send that person a short email. It takes a minute, and it shows them that their feedback made a difference. We hope it leads to a few happy replies.
+When the fix ships, send that person a short email. It takes a minute, and it's a kind way to show them that their feedback made a difference.
 
 ```faq
 Q: Can Cursor connect to a CRM?

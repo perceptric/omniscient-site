@@ -11,23 +11,15 @@ summary: "The 9 best CRMs for Android phones, which ones work without a signal, 
 
 # 9 Best CRMs for Android in 2027
 
-You're standing in a muddy field, wearing gloves, and your phone is at 11%.
+If you use an Android phone for work and spend your day with customers, a good CRM app lets you check a promise, save a note or look up an address without waiting until you're back at a desk.
 
-A farmer is walking toward you with a very determined look on his face. Let's say you sell irrigation equipment, and this is Mr. Hollis. Last spring your colleague promised him something. Was it a discount on the pump? Free delivery? You open your CRM to check, and it shows you a little spinning circle.
+Many CRMs have an Android app, but the apps differ a lot. Some only show your contacts, while others keep working without a signal, read business cards or tell you which customer is calling.
 
-There's no signal out here. There never is.
-
-You nod a lot and say you'll look into it.
-
-If this feels familiar, you need a CRM that was made for a phone, by somebody who's been outside with one. Plenty of CRMs have an Android app. Fewer have one that still works in a field.
-
-So I went through the Google Play page of every app on this list. I looked for the things that help when you're on your feet: working offline, scanning a business card, showing who's calling, and taking a voice note. I'll go over the 9 best CRMs for Android and tell you what each one costs for a team of five.
-
-Number 9 is our own product, Omniscient, and it doesn't have an Android app. I put it last for that reason, and I'll explain what it's still good for.
+This guide compares the 9 best CRMs for Android, using each app's Google Play page and the vendor's published prices from December 2026. You'll see what each app can do on the road, its main features, the pros and cons, and the cost for a team of five.
 
 ## What can these Android apps do?
 
-Here's what each company says on its Google Play page:
+Four features make the biggest difference away from a desk. Here's what each company says on its Google Play page:
 
 ```graphic
 kind: table
@@ -44,19 +36,19 @@ App | No signal | Scan a card | Who's calling | Voice notes
 {salesflare.com} Salesflare | [= Not listed] | [+ Yes] | [= Not listed] | [= Not listed]
 ```
 
-"Not listed" only means that the page doesn't mention it. HubSpot's page is three sentences long, for example, and Bigin lists a card scanner on its pricing page instead. If something matters to you, try it during the free trial.
+"Not listed" only means the page doesn't mention the feature. HubSpot's page is three sentences long, for example, and Bigin lists a card scanner on its pricing page instead. If one of these matters to you, check it during the free trial.
 
 ## What to look for in a CRM for Android
 
-- **Offline mode:** If you work on farms, in basements, or on building sites, put this first. Check whether you can add things offline or only read them.
-- **How much you have to type:** Nobody writes good notes with their thumbs in the rain. Voice notes and card scanners save you a lot of trouble.
-- **Recent updates:** Android phones change all the time. An app that was updated this month is a good sign.
-- **Your oldest phone:** Somebody on the team has a phone from 2019 and is proud of it. Test the app on that one.
-- **What it's like at a desk:** You'll still set things up on a computer, so both sides need to be nice to use.
+- **Offline mode:** Put this first if you work on farms, in basements or on building sites. Check whether you can add information offline or only read it.
+- **Less typing:** Long notes are hard to write on a phone, so voice notes and card scanners help your team record more.
+- **Recent updates:** Android changes often. An app updated in the last few weeks is more likely to work well on new phones.
+- **Support for older phones:** Test the app on the oldest phone your team uses, because that's where problems usually appear.
+- **A good desktop version:** You'll still do the setup and reporting on a computer, so look at both.
 
 ## 9 best CRMs for Android in 2027
 
-These are the best CRMs for Android, and the last time each app was updated:
+These are the best CRMs for Android, with the month each app was last updated:
 
 ```tools
 Tool | Domain | Last updated | Five people a month | Best for
@@ -77,13 +69,12 @@ Omniscient | tryomniscient.com | No app | [$195](/pricing/) | Finding people to 
 
 - **Best for:** Teams that visit customers all day
 - **Pricing:** Free for three users, then Standard is $14 per user a month billed yearly
-- **What I like:** It works offline, and it knows which customers are nearby
 
-Let's go back to the field. You could look up Mr. Hollis without a signal, see that he was promised free delivery, and save your notes. When you're back in range, everything syncs.
+Zoho CRM is a full sales CRM, and its Android app covers more field work than any other here. You can open a customer's record without a signal, see what was agreed and save your notes. Everything syncs once you're connected again.
 
-It also helps with the rest of the day. If a visit gets cancelled, you can see which other customers are close by and drive there. You check in when you arrive, so the office knows. And when a customer calls, you see who it is before you pick up, which gives you a second to remember their dog's name.
+It's also useful for planning a route. If a visit is cancelled, the app shows other customers nearby. You can check in when you arrive, so the office knows where you are.
 
-You can attach a voice note to a call as well. Thumbs saved!
+When a customer calls, their name appears before you answer. You can attach a voice note to a call as well, which is faster than typing.
 
 Here are Zoho CRM's main features:
 
@@ -94,31 +85,30 @@ Here are Zoho CRM's main features:
 - **Web forms:** on every plan
 - **AI agents, call transcripts, and writing help:** from Professional
 
-Here are some things I like about Zoho CRM:
+**Pros**
 
-- Offline access, check-ins, and caller ID in one app
-- Three people can use it for free
-- The app gets updated often
+- **Works offline:** You can look up customers and save notes where there's no signal.
+- **Built for visits:** Nearby customers and check-ins are part of the app.
+- **Caller ID and voice notes:** You know who's calling and can record the result by speaking.
+- **Free for three people:** A small team can test it properly before paying.
+- **Frequently updated:** The latest version came out in December 2026.
 
-Here are some cons:
+**Cons**
 
-- Setting it up takes a while, and you'll want a computer for it
-- Its page doesn't mention a card scanner
-- Five people need a paid plan
+- **Setup needs a computer:** Expect to spend some time choosing fields and hiding modules.
+- **No card scanner listed:** Its Google Play page doesn't mention one.
+- **Five people need a paid plan:** The free plan stops at three users.
 
-Overall, this is the one I'd try first for a team on the road. Have one patient person set it up and hide the buttons you don't need, and everyone else will have an easy time.
+Zoho CRM is the best first choice for a team on the road, at $70 a month for five people on Standard. If you want something that's ready with almost no setup, Bigin or Pipedrive will be easier.
 
 ### 2. Pipedrive
 
 - **Best for:** Trade fairs and first meetings
-- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing), with a 14-day free trial
-- **What I like:** Point your camera at a card and you've got a contact
+- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-Farm shows are wonderful. There are tractors, there are sausages, and you go home with a pocket full of business cards that have been through both.
+Pipedrive is a sales CRM organized around a visual board of deals. Its Android app can scan a business card with your camera and create the contact for you. At a trade fair, that means your new contacts are saved before you leave the stand.
 
-With Pipedrive, you scan each card with your camera right there at the stand. The app reads it and makes the contact for you. When you get back to your hotel, there's nothing left to type.
-
-You can also see who's calling, put your customers on a map, and record a note after a meeting. It shows up on the web version right away, so the office can start on that quote before you're back in the car.
+The app also shows who's calling, puts customers on a map and lets you record a note after a meeting. The note appears in the web version, so a colleague in the office can start on the quote right away.
 
 Here are Pipedrive's main features:
 
@@ -132,33 +122,28 @@ Here are Pipedrive's main features:
 - **Automations:** 50 per company on Growth and 150 on Premium
 - **Email sequences:** 5 per company on Growth and 25 on Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- The card scanner is right in the app
-- You can see your customers on a map
-- The board makes sense even if you've never used a CRM
+- **Card scanning in the app:** You can save a contact seconds after meeting them.
+- **Customers on a map:** It's easier to plan a day of visits.
+- **Simple board:** People who are new to CRMs usually understand it quickly.
 
-Here are some cons:
+**Cons**
 
-- Its Google Play page doesn't mention working offline
-- There's no free plan
-- Email sync starts on Growth
+- **Offline use isn't mentioned:** Test it in airplane mode if you often lose signal.
+- **No free plan:** You'll need to pay after the trial.
+- **Email sync costs more:** It starts on Growth, the second plan.
 
-Overall, it's my pick if most of your work starts with a handshake. If you're often out of range, test it in airplane mode first, or go with Zoho CRM.
+Choose Pipedrive if most of your sales begin with a meeting in person. The pricing page couldn't be read for this guide, so check the cost for five people first. If you're regularly out of range, Zoho CRM or Capsule is a safer choice.
 
 ### 3. Bigin by Zoho CRM
 
-- **Best for:** People who really like their Android phone
+- **Best for:** Small teams that want widgets, tablet and watch support
 - **Pricing:** Free for one user, then Express is $7 per user a month billed yearly
-- **What I like:** There's an app for your watch
 
-You know who you are. You've got three home screens, a custom keyboard, and a strong opinion about icon shapes.
+Bigin is Zoho's smaller CRM for simple sales processes. Its Android app makes good use of the platform. Home screen widgets show what's next without opening the app, and there's a layout for tablets.
 
-Bigin is Zoho's smaller, simpler CRM, and its Android app has all the little extras. There are widgets for your home screen, so you can see what's next without opening anything. There's a layout for tablets. And there's a Wear OS app, which means you can tick off a task on your wrist while you're holding a pipe wrench.
-
-Your watch can also show a QR code with your contact details. That beats giving Mr. Hollis a soggy business card.
-
-It's very affordable too, at $35 a month for five people.
+There's also a Wear OS app. You can mark a task as done on your watch, which helps when your hands are full, or show a QR code with your contact details.
 
 Here are Bigin's main features:
 
@@ -171,31 +156,29 @@ Here are Bigin's main features:
 - **Email and WhatsApp:** connect Gmail, Outlook, or WhatsApp Business, from Express
 - **Sequences and AI writing:** from Premier
 
-Here are some things I like about Bigin:
+**Pros**
 
-- Widgets, a tablet layout, and a watch app
-- It shows you which customer is calling
-- It's one of the cheapest options here
+- **Strong Android support:** Widgets, a tablet layout and a watch app are all available.
+- **Caller ID:** You can see which customer is calling.
+- **Low price:** Five people pay $35 a month on Express.
+- **Built-in phone on every plan:** You can make, receive and record calls.
 
-Here are some cons:
+**Cons**
 
-- You get three pipelines on Express, so it's for simpler sales
-- Email starts on Express too
-- Working offline isn't mentioned on its Google Play page
+- **Few pipelines:** Express includes three, so it suits simpler sales.
+- **Email starts on Express:** The free plan doesn't connect your inbox.
+- **Offline use isn't listed:** Its Google Play page doesn't mention it.
 
-Overall, it's a really nice app for a small team that finds normal CRMs a bit much. If you outgrow it, Zoho CRM is the bigger version.
+Bigin is a very good match for a small team that finds full CRMs too complex. If you later need more pipelines, automation or forecasting, Zoho CRM is the larger product from the same company.
 
 ### 4. Nutshell
 
-- **Best for:** Writing things down by saying them out loud
+- **Best for:** Teams that prefer speaking to typing
 - **Pricing:** Foundation is $13 per user a month, billed yearly
-- **What I like:** Your voice note ends up on the right customer
 
-You've just finished a visit and you're back in the car. You press record and say, "Saw Mr. Hollis. He wants two pumps before May, he's worried about the slope by the barn, and I owe him a quote."
+Nutshell is a sales CRM with a rebuilt mobile app, released in September 2026. Its most useful feature on the road is voice logging. After a visit you might say, "They want two pumps before May, they're worried about the slope, and they need a quote by Friday." Nutshell's AI picks out the details and logs the visit on the right record.
 
-Nutshell's AI picks out the details and logs the visit on the right record. You can drive off with a clear head. I think this is the best way to get notes from people who hate writing notes.
-
-The whole app was rebuilt in September, so it's quite new. You can scan business cards, see your leads on a map, and send emails from it. If you make calls from the app, it can write the summary for you, but that needs the Pro plan.
+You can also scan business cards, see your leads on a map and send emails from the app. Summaries of calls made in the app are available too, though they need the Pro plan.
 
 Here are Nutshell's main features:
 
@@ -206,31 +189,28 @@ Here are Nutshell's main features:
 - **Sales automation:** from Pro
 - **Free help:** live support, onboarding, and moving your data over
 
-Here are some things I like about Nutshell:
+**Pros**
 
-- You can log a meeting by talking
-- Card scanning is built in
-- There's friendly support on every plan
+- **Meetings logged by voice:** Notes are more likely to be written, and they end up on the right customer.
+- **Card scanning included:** You don't need a separate app.
+- **Support on every plan:** Live help and onboarding are free.
 
-Here are some cons:
+**Cons**
 
-- Call summaries need Pro, at $42 a user
-- Foundation has room for 100 open leads
-- It has 3.8 stars on Google Play, so give it a proper try first
+- **Call summaries cost more:** They're on Pro, at $42 a user.
+- **A limit on open leads:** Foundation stops at 100.
+- **A middling rating:** The app has 3.8 stars on Google Play, so test it well first.
 
-Overall, get Nutshell if your notes currently say things like "nice guy, call back". At $65 a month for five people, it's easy to give it a chance.
+Nutshell suits teams whose visit notes are short or often missing. At $65 a month for five people, it's affordable to try. If you work without a signal, choose an app that lists offline use.
 
 ### 5. Capsule
 
-- **Best for:** Working where there's no signal at all
+- **Best for:** Working in places without a signal
 - **Pricing:** Free for two users, then Starter is $18 per user a month billed yearly
-- **What I like:** You can add and change things offline
 
-Some apps let you look at your data offline, but you can't touch it. Capsule says you can read, add, and update things without a connection.
+Capsule is a simple CRM for contacts, sales and follow-up projects. According to its Google Play page, you can read, add and update information offline. Some apps only let you view data without a connection, so this matters if you need to record a serial number or set a task on site.
 
-So you can stand next to a pump in the middle of nowhere, write down the serial number, and set a task for Thursday. The app sorts it out later.
-
-Apart from that, it's a simple app. You can see a customer's emails and notes, find their address on a map, and start a call from their profile. It won't scan cards or listen to you, at least as far as its page says.
+Otherwise, the app is straightforward. You can see a customer's emails and notes, find their address on a map, and start a call or email from their profile. Its page doesn't list card scanning or voice notes.
 
 Here are Capsule's main features:
 
@@ -241,30 +221,30 @@ Here are Capsule's main features:
 - **Workflow automations:** from Growth
 - **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
 
-Here are some things I like about Capsule:
+**Pros**
 
-- You can keep working offline
-- There's very little to learn
-- Project boards help you plan the work after the sale
+- **Full offline use:** You can add and change records, and they sync later.
+- **Easy to learn:** There are few screens, so it suits less technical colleagues.
+- **Helps after the sale:** Project boards let you plan the work you've won.
 
-Here are some cons:
+**Cons**
 
-- The free plan is for two people and 250 contacts
-- Email sync starts on Growth, at $36 a user
+- **A small free plan:** It covers two people and 250 contacts.
+- **Email sync is on the second paid plan:** Growth costs $36 a user.
+- **Fewer phone shortcuts:** There's no card scanner or caller ID listed.
 
-Overall, it's a good, honest tool for people who work far from the nearest phone mast. Your least technical colleague will be fine with it.
+Capsule is the right pick if reliable offline work matters more to you than extra features. Five people pay $90 a month on Starter. Teams that need caller ID or check-ins should compare it with Zoho CRM.
 
 ### 6. Freshsales
 
 - **Best for:** Offline work on a small budget
 - **Pricing:** Growth is $9 per user a month, billed yearly
-- **What I like:** You can scan paperwork with your camera
 
-Freshsales has an offline mode too, so you can check a customer's details when the bars disappear.
+Freshsales is a CRM with phone, chat and email built in. Its Android app has an offline mode, so you can check a customer's details without a connection.
 
-And it can scan documents. If Mr. Hollis signs a delivery note, you take a photo and it goes straight on his record. The paper can then get as muddy as it likes.
+It can also scan documents with the camera. If a customer signs a delivery note, you can photograph it and keep it with their record.
 
-The one thing that makes me pause is the date. The app was last updated in July, and all the others here have had an update since October. It may be perfectly fine. I'd just check it on your own phones before you buy it for everyone.
+The app was last updated in July 2026, while every other app here has been updated since October. That isn't necessarily a problem, but do test it on your team's phones before you buy.
 
 Here are Freshsales' main features:
 
@@ -276,30 +256,30 @@ Here are Freshsales' main features:
 - **Sales sequences:** automated follow-ups, from Pro
 - **Contact scoring:** see who to call first, from Pro
 
-Here are some things I like about Freshsales:
+**Pros**
 
-- $45 a month covers five people
-- It has an offline mode
-- Phone, chat, and email are built in
+- **Low price for a team:** Five people pay $45 a month.
+- **Offline mode:** Customer details stay available without a signal.
+- **Document scanning:** Signed paperwork can be saved on the spot.
+- **Phone, chat and email included:** You need fewer separate tools.
 
-Here are some cons:
+**Cons**
 
-- The Android app hasn't been updated since July
-- Automatic follow-ups need Pro, at $39 a user
+- **Less recent updates:** July is the oldest date on this list.
+- **Automatic follow-ups cost more:** Sequences are on Pro, at $39 a user.
 
-Overall, it's a lot for $9, and the offline mode is a real plus. Use the 14-day trial on your oldest phone.
+Freshsales offers a lot for $9 a user, and it's a good option if offline access and price are your main concerns. Use the 14-day trial on your oldest phone to make sure it runs well.
 
 ### 7. HubSpot
 
 - **Best for:** Teams whose office already uses HubSpot
 - **Pricing:** Free for two users, then Starter is from $20 per seat a month
-- **What I like:** New leads reach your phone right away
 
-If the people in your office use HubSpot, don't make things complicated. Get the app and join them.
+HubSpot keeps sales, marketing and support on one customer database, and the Android app gives field staff access to the same records. New leads from your website form reach your phone as they come in, along with the contact, the deal and the emails so far.
 
-Somebody fills in the form on your website, and you can act on it from the field. Their contact, their deal, and their emails are all there. Everyone sees the same thing, so nobody promises Mr. Hollis two different prices.
+Because everyone sees the same information, a rep on site and a colleague in the office are less likely to quote different prices.
 
-It's popular too, with more than a million downloads and 4.5 stars.
+The app has more than a million downloads and 4.5 stars on Google Play.
 
 Here are HubSpot's main features:
 
@@ -309,28 +289,28 @@ Here are HubSpot's main features:
 - **Meeting links:** let people book a time on your calendar
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Office and field share the same data
-- You can start for free with two people
+- **One record for office and field:** Changes made in either place are visible to both.
+- **Quick access to new leads:** You can follow up from wherever you are.
+- **Popular and well rated:** It has 4.5 stars from a large user base.
 
-Here are some cons:
+**Cons**
 
-- Its page doesn't mention offline work, card scanning, or caller ID
-- Five people cost $100 a month on Starter
-- The bigger plans start at $100 a seat plus a $1,500 setup fee
+- **Few field features listed:** Its page doesn't mention offline work, card scanning or caller ID.
+- **Paid from the third person:** Five people cost $100 a month on Starter.
+- **Expensive to move up:** Professional starts at about $100 a seat plus $1,500 for onboarding.
 
-Overall, it's the right app if HubSpot is already part of your company. If you're starting from zero and you spend your days outside, I'd look at Zoho CRM first.
+HubSpot is the natural choice if your company already uses it. If you're starting fresh and spend your days outside, Zoho CRM gives you more tools for the road at a lower price.
 
 ### 8. Salesflare
 
 - **Best for:** Small teams that sell to other companies
 - **Pricing:** Growth is $29 per user a month, billed yearly
-- **What I like:** It does a lot of the typing for you
 
-The easiest note to write on a phone is the one you don't have to write. Salesflare gets a lot of its information from your emails, your calendar, and people's email signatures, so there's less left for you to do.
+Salesflare is a CRM that fills itself in from your emails, calendar and people's email signatures. That saves a lot of typing, which is especially helpful on a phone.
 
-Before a meeting, the app can sum up everything that's happened with a customer. You read it in the parking lot and walk in sounding like you've been thinking about them all week. It can scan business cards and remind you when somebody needs a follow-up, too.
+Before a meeting, the app can give you an AI summary of everything that's happened with the customer. It also scans business cards and reminds you when someone needs a follow-up.
 
 Here are Salesflare's main features:
 
@@ -342,35 +322,34 @@ Here are Salesflare's main features:
 - **No hidden limits:** on contacts, custom fields, or pipelines
 - **Multi-step email workflows:** automatic follow-ups, from Pro
 
-Here are some things I like about Salesflare:
+**Pros**
 
-- You type a lot less
-- You get a quick summary before a meeting
-- The trial can last up to 30 days
+- **Very little data entry:** Most contact details are added for you.
+- **Summaries before meetings:** You can prepare in a minute or two.
+- **A long trial:** You get up to 30 days, with no credit card.
 
-Here are some cons:
+**Cons**
 
-- It's $145 a month for five people
-- It's made for selling to businesses, so it's a strange fit for homeowners
-- Working offline isn't on its Google Play page
+- **Costs more than most here:** Five people pay $145 a month.
+- **Designed for business customers:** It's a weaker fit if you sell to homeowners.
+- **Offline use isn't listed:** Its Google Play page doesn't mention it.
 
-Overall, it's great if your customers are companies that send you a lot of email. If yours mostly communicate by waving at you from a tractor, go with Zoho or Capsule.
+Salesflare works best when your customers are companies and most of your contact with them is by email. If you mainly deal with people by phone or in person, Zoho CRM or Capsule will fit better.
 
 ### 9. Omniscient
 
-- **Best for:** Deciding who to visit next week
+- **Best for:** Finding new businesses to visit
 - **Pricing:** Email is $39 per seat a month, billed yearly
-- **What I like:** It fills the empty days in your calendar
 
-[Omniscient](/) doesn't have an Android app. You can open it in your phone's browser, but it won't work in a field without signal, and it won't scan anything. For the day itself, please get one of the other eight.
+[Omniscient](/) is an agentic CRM that covers the sale from finding buyers to closing the deal. It doesn't have an Android app, which is why it's last on this list. You can open it in your phone's browser, but it needs a connection and can't scan cards.
 
-It helps you the evening before, when you look at next week and see that Wednesday is empty. You could ask Otto, our AI agent, for "vineyards and large farms near Fresno, and the person who runs them". You'll get a list with their work emails, and it can write the first message for you.
+It's useful for planning the week before you leave. You can ask Otto, its AI agent, for "vineyards and large farms near Fresno, and the person who runs them". You'll get a list with verified work emails, and it can write the first message for you.
 
-There's also a short daily summary, so you know what's coming up:
+A short daily summary shows what's coming up:
 
 ![A morning note from Omniscient with two meetings, three emails to answer and two things that need attention](/assets/blog/product/morning-digest.webp "Today's meetings, the emails to answer, and the deals that need attention")
 
-And if you're already looking at a company's website, the Chrome extension on your computer helps you find who to talk to:
+On a computer, the Chrome extension helps you find the right person while you're looking at a company's website:
 
 ![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "Pick a department, and see who works there")
 
@@ -394,77 +373,77 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- [It finds new people to visit](/product/find-leads/)
-- [You get a one-page brief before each meeting](/product/meetings/), on Pro
-- It writes the emails that get you the visit
+- **Finds new customers to visit:** [Lead lists](/product/find-leads/) with work emails are included from the first plan.
+- **Writes the introduction:** It drafts the emails and follow-ups that lead to a meeting.
+- **Prepares you for each visit:** On Pro, you get [a one-page brief](/product/meetings/) before a meeting.
 
-Here are some cons:
+**Cons**
 
-- There's no Android app
-- You need a connection to use it
-- Meeting briefs and notes start on Pro, at $139 a seat
+- **No Android app:** Field staff will need another tool for the day itself.
+- **Needs a connection:** It doesn't work offline.
+- **Meeting features are on Pro:** Briefs and notes start at $139 a seat.
+
+Omniscient fits the person who plans the visits and looks for new business customers. One seat for them is $39 a month, and the rest of the team can keep a phone app from this list. If your calendar is already full, you don't need it.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-android&start=crm
 ```
 
-Overall, it's for the person who plans the week. One seat for them is $39, and the rest of the team can keep the phone app they like. If your calendar is full already, you can skip us.
-
 ## How to test a CRM app on your phone
 
-Every app looks great on office Wi-Fi with a coffee in your hand. So before you pay for five people, give the free trial to the one who complains the most, and send them out for a day.
+Any app works well on office Wi-Fi, so the best test is a normal working day. Before you pay for five people, ask one colleague who's often on the road to use the free trial for a day.
 
-Here's what I'd ask them to try:
+These five tasks will show you most of what you need to know:
 
 ```graphic
 kind: rows
 # One day outside
 > Five small jobs for the free trial
 Find a customer in ten seconds | [+ Must] | With one hand, and gloves if you wear them
-Add a note in airplane mode | [+ Must] | Turn it off again and see if the note is there
-Save a visit without typing | [+ Must] | Voice notes, or it won't happen
+Add a note in airplane mode | [+ Must] | Then reconnect and check that it was saved
+Save a visit without typing | [+ Must] | Voice notes make it more likely to get done
 Call someone and see if it's logged | [~ Nice] | It saves a small job every time
 Check the battery at 5 PM | [~ Nice] | Maps and caller ID can use a lot of it
 ```
 
-If they come back and say "it's fine", buy it. From that person, it's the highest praise you'll get.
+Choose someone who isn't especially keen on new software. If they're comfortable with the app after a day, the rest of the team will probably be too.
 
-## Why are my CRM reminders late on Android?
+## Why are CRM reminders late on Android?
 
-This one drives people crazy, and it's often not the CRM's fault.
+It's a common problem, and the CRM often isn't the cause. Many Android phones put apps to sleep to save battery. A reminder set for 2 PM might only appear at 4:30, when you next open the app.
 
-A lot of Android phones put apps to sleep to save battery. So your reminder to call Mr. Hollis at 2 shows up at 4:30, when you happen to open the app.
+You can usually fix this in a minute. Open your phone's settings, find the CRM in the list of apps and look for the battery option. Allow the app to run in the background. The exact wording differs between brands, so you may have to look around a little.
 
-You can usually fix it in a minute. Open your phone's settings, find the CRM in your list of apps, and look for the battery option. Set it so that the app can run in the background. The exact words are different on each brand of phone, so you may have to look around a little.
-
-While you're in there, check that the app is allowed to use your microphone, camera, and phone. Voice notes, card scanning, and caller ID all need a yes from you first.
+While you're there, check that the app has permission to use your microphone, camera and phone. Voice notes, card scanning and caller ID each depend on one of them.
 
 ## Which CRM is best for Android?
 
-For a team that's out all day, I'd go with Zoho CRM. It works offline, it knows who's nearby, and it's $70 a month for five people.
+For a team that's out all day, Zoho CRM is the strongest choice. It works offline, shows which customers are nearby and costs $70 a month for five people.
 
-Get Pipedrive if you collect a lot of business cards, Nutshell if you'd rather talk than type, and Capsule if you spend your days without a signal. And if you'd like your to-do list on your wrist, it has to be Bigin.
+Pipedrive is better if you collect a lot of business cards, and Nutshell suits people who'd rather speak their notes. Capsule is a reliable option for places without a signal. If widgets or a watch app would help you, choose Bigin.
 
-When next week still has a few gaps in it, [ask Omniscient who you should visit](/).
+If you also need more businesses to visit, [Omniscient can help you find them](/).
 
-You might also like these posts:
+Pick the two apps that fit your working day best, and try both for a day on the road. You'll soon know which one feels easier to use.
+
+For more detail, you might like:
 
 - [Pipedrive review](/blog/pipedrive-review/)
 - [Best CRM for founders](/blog/best-crm-for-founders/)
 
 ```faq
 Q: What is the best free CRM for Android?
-A: Zoho CRM is free for three people and HubSpot is free for two. If it's only you, Bigin has a free plan for one person.
+A: Zoho CRM is free for three people and HubSpot is free for two. If you work alone, Bigin has a free plan for one person.
 Q: Which Android CRM works offline?
 A: Zoho CRM, Capsule, and Freshsales all say so on their Google Play pages. Try it in airplane mode before you rely on it.
 Q: Is there a CRM that shows who's calling on Android?
 A: Yes, Pipedrive, Zoho CRM, and Bigin list caller ID. You'll need to give the app permission to see your calls.
-Q: Can I use Omniscient on an Android phone?
+Q: Can you use Omniscient on an Android phone?
 A: You can open it in your browser, but there's no app to install. If you work on the road, use one of the CRMs with an Android app for that part.
 ```
 
 ```cta
-Got an empty day next week? Find people to visit, with 300 free contacts to start.
+Find new businesses to visit next week. Try Omniscient free for 14 days, with 300 verified contacts.
 ```

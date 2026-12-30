@@ -5,37 +5,31 @@ target_keyword: "crm google calendar"
 meta_description: "9 CRMs that work with Google Calendar and Google Meet. See which ones sync past meetings, which need the contact first, and which write your notes after a call."
 type: best-of
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "The 9 best CRMs for Google Calendar and Meet, and what each one really does with your meetings."
 ---
 
 # 9 Best CRMs for Google Calendar and Meet (2027)
 
-If your days are full of meetings, your Google Calendar probably knows more about your customers than your CRM does.
+If most of your selling happens in meetings, your calendar already holds a record of who you met and when. Connecting it to a CRM puts that history next to your emails and deals, so your team can see it too.
 
-It knows who you met, when you met them, and who keeps rescheduling. But it has no idea what anyone said.
+The connections vary more than you might expect. Nearly every CRM says it "syncs with Google Calendar". Some bring in years of past events, others only log a meeting when the person is already a contact, and a few write your notes after a Google Meet call.
 
-So you connect a CRM to it. And pretty much every CRM will tell you that it "syncs with Google Calendar". The problem is that this can mean a full two-way sync, or it can mean that it copied over your event title.
-
-For this list, we went through the help docs to see what each CRM really does with your meetings. Some of them bring in years of past events. Some only log a meeting if the person is already a contact. And a few will write your notes for you after a Google Meet call.
-
-Here are the 9 best CRMs for Google Calendar and Meet. We make Omniscient, the first one, so I'll be clear about what it doesn't do as well.
+This guide looks at what the 9 best CRMs for Google Calendar and Meet do with your meetings, based on each company's help and pricing pages. You'll also find the pros and cons, the cost, and a short setup that helps any of them work better.
 
 ## What to look for in a CRM for Google Calendar
 
-There are a few things that people usually find out way too late. Check these before you sign up:
+These details are easy to miss during a trial, so check them before you sign up:
 
-- **Past meetings:** Some CRMs only sync meetings from the day you connect. Everything before that stays in Google.
-- **New contacts:** If a CRM only logs meetings with people it already knows, then every new person you meet will be missing.
-- **Which calendars it reads:** A lot of them only read your main one. If client calls are on a second calendar, they won't show up.
-- **Private events:** You don't want your dentist appointment on a customer's timeline.
-- **Meeting notes:** Some CRMs record or summarize your Google Meet calls. For others, you'd need a separate tool.
-
-Okay, let's jump into the list.
+- **Past meetings:** Some CRMs only sync meetings from the day you connect, and everything earlier stays in Google.
+- **New contacts:** If a CRM only logs meetings with people it already knows, first calls with new leads can be left out.
+- **Which calendars it reads:** Many read only your main one. Client calls on a second calendar wouldn't show up.
+- **Private events:** Personal appointments should stay off customer records.
+- **Meeting notes:** Some CRMs record or sum up your Google Meet calls. With others, you'd need a separate tool.
 
 ## 9 best CRMs for Google Calendar and Meet in 2027
 
-Here are the best CRMs for Google Calendar:
+Here's how they compare, including whether each one writes notes after a Google Meet call. Prices are billed yearly where there's a choice:
 
 ```tools
 Tool | Domain | Best for | Starting price | Notes after a Meet call
@@ -52,21 +46,18 @@ Pipedrive | pipedrive.com | Meetings and deals on one board | [See Pipedrive](ht
 
 ### 1. Omniscient
 
-- **Best for:** Getting ready for meetings and following up after them
-- **Pricing:** Starts at $39 per seat a month, but you'll want Pro at $139 for the meeting features
-- **What I like:** You get a brief before every customer meeting
+- **Best for:** B2B teams that want help before and after every customer meeting
+- **Pricing:** Starts at $39 per seat a month, billed yearly. The meeting features are on Pro, at $139
 
-[Omniscient](/) is an agentic CRM that helps with both sides of a meeting. Before the call, you get one page with who's coming, what they said last time, and what's still open. It's made from your emails and past calls, so you don't have to go digging.
+[Omniscient](/) is an agentic CRM that connects your calendar, emails and calls. Calendar sync is on every plan and goes back up to a year. On Pro, you also get a one-page brief before each call, with who's coming, what they said last time and what's still open.
 
 ![A meeting brief in Omniscient showing who's coming, what they said last time and the open questions](/assets/blog/product/meeting-prep.webp "What you'd read right before the call")
 
-For Google Meet, it uses the transcript that Meet already creates. So there's no bot in the call, and nobody has to ask "wait, who's that?".
-
-When the call ends, your notes and action items are on the deal. Otto, the AI agent, also drafts your follow-up email and suggests updates to the deal.
+For notes, it uses the transcript that Google Meet already creates, so no bot joins the call. When the meeting ends, the summary and action items are saved to the deal. Otto, its AI agent, also drafts your follow-up email and suggests updates to the deal.
 
 ![Call notes saved in Omniscient after a meeting, with a summary, action items and the customer's own words](/assets/blog/product/call-notes.webp "Notes after the call, without typing anything")
 
-Five minutes before a call, you'll probably open the person's LinkedIn. The Chrome extension puts your history right next to it, so you'll see your past emails and meetings without opening another tab.
+The Chrome extension is useful if you check someone's LinkedIn profile before a call. It shows your past emails and meetings with them next to the page:
 
 ![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Your last conversations, next to their profile")
 
@@ -90,20 +81,20 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- Meeting briefs are written for you
-- There's no bot in your Google Meet calls
-- It drafts the follow-up email
-- It works with Zoom and Teams too
+- **Briefs written for you:** You can prepare for a call in a minute or two, without searching old threads.
+- **No bot in the meeting:** Customers don't see an extra participant join.
+- **Follow-ups drafted right away:** The email is ready while the conversation is still fresh.
+- **Works beyond Google Meet:** Notes also come from Zoom and Teams calls.
 
-Here are some cons:
+**Cons**
 
-- Briefs, call notes, and follow-up drafts are only on Pro
-- Your Google Workspace plan needs to have Meet transcripts
-- There's no free plan
+- **Meeting features need Pro:** Briefs, notes and follow-up drafts cost $100 more per seat than Email.
+- **Depends on Meet transcripts:** Your Google Workspace plan has to include them.
+- **No free plan:** There's a 14-day trial with no card.
 
-Overall, if you have back-to-back calls and the follow-ups keep piling up, this is the one I'd go with. You can see [all of the plans here](/pricing/).
+Omniscient suits teams with several customer calls a day, where writing notes and follow-ups takes up real time. Two people on Pro would pay $278 a month, and you can compare [all of its plans here](/pricing/). If you only want your events copied to a contact, Less Annoying CRM does that for far less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-google-calendar&start=crm
@@ -112,12 +103,11 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ### 2. Attio
 
 - **Best for:** Bringing in the meetings you've already had
-- **Pricing:** Free for three seats, then Pro from $100 a month with one seat if you want recording
-- **What I like:** Your CRM is full of real history on day one
+- **Pricing:** Free for three seats. Call recording needs Pro, from $100 a month with one seat, billed yearly
 
-Attio is one of the few CRMs that imports past events as well as future ones. It creates a record for the people you've met and links them to their company. Private events stay hidden.
+Attio imports past events as well as future ones. It creates a record for each person you've met and links them to their company, so your CRM has useful history from the first day. Private events stay hidden.
 
-On Pro, you also get a call recorder. It asks to join about 30 seconds before the meeting starts, and it leaves if nobody lets it in within 10 minutes.
+Pro adds a call recorder. It asks to join about 30 seconds before the meeting starts, and it leaves if nobody lets it in within 10 minutes.
 
 Here are Attio's main features:
 
@@ -132,28 +122,28 @@ Here are Attio's main features:
 - **Custom objects:** from Pro
 - **SSO and audit logs:** an add-on for Pro, and included with Ultra
 
-Here are some things I like about Attio:
+**Pros**
 
-- Imports your past meetings
-- Creates contacts from the people you've met
-- Calendar sync is on the free plan
+- **Past meetings included:** You don't lose the history from before you signed up.
+- **Contacts from your calendar:** People you've met are added for you.
+- **Sync on the free plan:** Up to three people can connect their calendars at no cost.
 
-Here are some cons:
+**Cons**
 
-- Call recording is only on Pro
-- The recorder joins as a participant, which not everyone likes
+- **Recording is on Pro:** Free and Plus don't include call notes.
+- **The recorder joins as a participant:** Some customers may prefer not to have one in the call.
+- **Limited email sharing on Free:** Teammates see subject lines only.
 
-Overall, it's the best [free option](https://attio.com/pricing) here if you have years of meetings in your calendar.
+Attio is the best [free option](https://attio.com/pricing) here if you have years of meetings in your calendar. If you want call notes without paying for Pro, Clarify includes a recorder on its free plan.
 
 ### 3. HubSpot
 
 - **Best for:** Letting people book time with you
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** The booking link is free
 
-HubSpot gives you a booking link that reads your calendar. When someone books a call, they become a contact, and you can see which pages they looked at on your site.
+HubSpot gives you a booking link that reads your calendar and shows your free times. When someone books a call, they become a contact, and you can see which pages they looked at on your website.
 
-Just read the fine print on the calendar sync. It only covers your primary calendar, starts from the day you connect, and only logs meetings with people who are already contacts.
+The calendar sync has some limits to know about. It covers only your primary calendar, starts from the day you connect, and logs only meetings with people who are already contacts.
 
 Here are HubSpot's main features:
 
@@ -170,27 +160,26 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- Booking links and calendar sync are free
-- New bookings turn into contacts
-- Its notetaker can record Google Meet calls
+- **Free booking links:** You can share your availability without another scheduling tool.
+- **Bookings become contacts:** New leads are saved as soon as they pick a time.
+- **Records Google Meet calls:** Its notetaker can join and add the transcript to the record.
 
-Here are some cons:
+**Cons**
 
-- It won't import your past meetings
-- It only syncs your main calendar
-- Meetings with new people can get missed
+- **Past meetings aren't imported:** Your history begins on the day you connect.
+- **One calendar only:** Events on a second calendar won't sync.
+- **New people can be missed:** A meeting isn't logged if the guest isn't a contact yet.
 
-Overall, it's great if leads book calls with you. If you mostly want your old meetings imported, go with Attio. You can check [HubSpot's plans here](https://www.hubspot.com/products/sales).
+HubSpot works very well if leads book calls with you through your website. You can check [its plans here](https://www.hubspot.com/products/sales). If you want your older meetings in the CRM, choose Attio.
 
 ### 4. Copper
 
 - **Best for:** People who want their CRM inside Google Calendar
-- **Pricing:** Starts at $23 per seat a month
-- **What I like:** You click on an event and everything's right there
+- **Pricing:** Starts at $23 per seat a month, billed yearly
 
-Copper has a panel in Google Calendar as well as Gmail. Open an event and you'll see the person, their deals, and your last email with them. Your Copper tasks can show up in your calendar too.
+Copper opens a panel in Google Calendar as well as Gmail. When you click an event, you see the person, their deals and your last email with them. Your Copper tasks can appear in your calendar too, so your day is planned in one view.
 
 Here are Copper's main features:
 
@@ -207,28 +196,28 @@ Here are Copper's main features:
 - **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
 - **Email series:** automated follow-ups, on Business
 
-Here are some things I like about Copper:
+**Pros**
 
-- You don't need another tab open
-- Works in both Calendar and Gmail
-- Tasks sync to your calendar
+- **Customer details beside the event:** You can prepare without opening another tab.
+- **Works in two Google apps:** The same panel is in Calendar and Gmail.
+- **Tasks on your calendar:** Follow-ups appear next to your meetings.
 
-Here are some cons:
+**Cons**
 
-- You need Professional, at $59, to mark deals as won
-- AI meeting notes aren't listed on its site
+- **Marking deals as won needs Professional:** That's $59 a seat.
+- **No meeting notes listed:** Its site doesn't mention AI notes, so you may need another tool.
+- **Contact limit on Basic:** It holds 2,500.
 
-Overall, it's the closest thing to a CRM made by Google. You can see [the plans here](https://www.copper.com/pricing).
+Copper comes closest to feeling like part of Google Calendar itself, and you can see [the plans here](https://www.copper.com/pricing). It's a good match for a Google Workspace team. If call notes are a priority, look at Clarify or Omniscient.
 
 ### 5. Less Annoying CRM
 
-- **Best for:** A simple sync that just works
+- **Best for:** A simple two-way sync at a low price
 - **Pricing:** $15 per user a month for everything
-- **What I like:** The daily agenda email
 
-Add an event in the CRM and it shows up in Google. Add one in Google and it shows up in the CRM. That's it, and for a lot of people that's all they need.
+With Less Annoying CRM, an event you add in the CRM shows up in Google, and an event you add in Google shows up in the CRM. Each meeting is saved on the right contact.
 
-You also get an email every morning with your meetings and follow-ups. I'd honestly take that over most dashboards.
+You also get an email every morning with that day's meetings and follow-ups, which gives you a plan before you open the CRM.
 
 Here are Less Annoying CRM's main features:
 
@@ -244,26 +233,27 @@ Here are Less Annoying CRM's main features:
 - **Mobile app:** for iPhone and Android
 - **Free phone and email support:** for everyone, even during the trial
 
-Here are some things I like about Less Annoying CRM:
+**Pros**
 
-- True two-way sync
-- Meetings are saved on the contact
-- [One low price](https://www.lessannoyingcrm.com/pricing)
+- **A true two-way sync:** You can work from either calendar.
+- **A daily agenda by email:** Meetings and tasks arrive together.
+- **[One low price](https://www.lessannoyingcrm.com/pricing):** Calendar sync isn't kept for a higher plan.
 
-Here are some cons:
+**Cons**
 
-- It doesn't take notes on your calls
-- It's pretty basic by design
+- **No call notes:** You write up meetings yourself.
+- **Basic by design:** There are no AI features or automated follow-ups.
 
-Overall, it's the best simple option here.
+This is the best simple option here. It suits small teams that want reliable records and don't need help writing them. If you hold many calls each week, a CRM with notes will save you more time than the lower price does.
 
 ### 6. Nimble
 
 - **Best for:** People who use more than one calendar
-- **Pricing:** $29.90 per user a month
-- **What I like:** It syncs with several Google Calendars
+- **Pricing:** $29.90 per user a month, billed yearly
 
-Say you keep one calendar for clients, one for partners, and one for yourself. Most CRMs will only read one of them. Nimble syncs both ways with several, and it gives you a contact card with background on whoever you're about to meet.
+Nimble syncs both ways with several Google Calendars. If you keep one calendar for clients, another for partners and a third for yourself, you can connect the ones that matter. Most CRMs here read a single calendar.
+
+It also shows a contact card with background on the person you're about to meet, so you can remind yourself who they are.
 
 Here are Nimble's main features:
 
@@ -278,28 +268,27 @@ Here are Nimble's main features:
 - **MCP:** use Nimble from Claude and ChatGPT
 - **Real people for support:** by chat and email, plus daily live Q&A sessions
 
-Here are some things I like about Nimble:
+**Pros**
 
-- Supports more than one Google Calendar
-- Two-way sync
-- [One plan](https://www.nimble.com/pricing/) with almost everything in it
+- **Several calendars:** Meetings are captured wherever you schedule them.
+- **Two-way sync:** Changes in either place are kept up to date.
+- **[One plan](https://www.nimble.com/pricing/):** Calendar sync, pipelines and follow-up sequences come together.
 
-Here are some cons:
+**Cons**
 
-- Meeting notes aren't listed as a feature
-- Email marketing costs extra
+- **No meeting notes listed:** You'd need another tool to record or sum up calls.
+- **Email marketing costs extra:** It starts at $15 a month.
 
-Overall, if your meetings are spread across calendars, this is the one to try.
+Choose Nimble if your meetings are spread across calendars. If you have one calendar and want the lowest price, Less Annoying CRM costs about half as much per user.
 
 ### 7. Clarify
 
-- **Best for:** Getting your calls recorded for free
-- **Pricing:** Free with 1,000 credits a month, then $40 a month for the whole team
-- **What I like:** The recorder is on the free plan
+- **Best for:** Recording calls for free
+- **Pricing:** Free with 1,000 credits a month, then $40 a month for the whole team, billed yearly
 
-Clarify connects to Gmail, Google Calendar, and Meet. It records your calls, writes a summary, and drafts a follow-up. There's also a Chrome extension that lets you edit a record without leaving your calendar.
+Clarify connects to Gmail, Google Calendar and Meet. It records your calls, writes a summary and drafts a follow-up. A Chrome extension also lets you edit a record without leaving your calendar.
 
-The thing to watch is your credits, since each summary uses 30. If you have 18 meetings a week, you'd use about 2,200 credits a month, so the free plan wouldn't cover it.
+Credits decide how far the free plan goes, because each summary uses 30. With 18 meetings a week, you'd use about 2,200 credits a month, so you'd need a paid plan.
 
 Here are Clarify's main features:
 
@@ -315,26 +304,28 @@ Here are Clarify's main features:
 - **Custom objects:** up to 2 on Starter
 - **Workflow automation:** from Growth
 
-Here are some things I like about Clarify:
+**Pros**
 
-- Free call recording
-- Edit records from Google Calendar
-- You don't pay per person
+- **A free recorder:** Recording doesn't use credits, on any plan.
+- **Editing from Google Calendar:** You can update a deal right beside the event.
+- **No price per person:** Everyone who joins calls can have a seat.
 
-Here are some cons:
+**Cons**
 
-- The free credits won't last if you have lots of calls
-- Workflow automation is on a much more expensive plan
+- **Summaries use up credits:** The free amount covers about 33 a month.
+- **Automation is on Growth:** It starts at $1,000 a month.
+- **The AI can pause:** Summaries stop if your credits run out before the month ends.
 
-Overall, it's a really good deal if you have a few calls a week. You can see [the plans here](https://www.clarify.ai/pricing).
+Clarify is very good value for a team with a few calls a week, and you can see [the plans here](https://www.clarify.ai/pricing). For a heavier schedule, count your monthly meetings and compare the cost of Starter with a price per seat.
 
 ### 8. Close
 
-- **Best for:** Managers who want to see how many meetings really happened
-- **Pricing:** From $35 per user a month for teams
-- **What I like:** It labels each meeting for you
+- **Best for:** Managers who want to see how many meetings took place
+- **Pricing:** From $35 per user a month for teams, billed yearly
 
-Close finds the meetings with your contacts in Google Calendar and marks them as upcoming, completed, declined, or canceled. So as a manager, you can see how many meetings each rep actually held and not just how many they booked.
+Close finds the meetings with your contacts in Google Calendar and marks each one as upcoming, completed, declined or canceled. A manager can compare the meetings each rep held with the ones they booked, which gives a clearer picture of activity.
+
+It's also a phone-based CRM, so calls, texts and emails appear on the same lead as the meetings.
 
 Here are Close's main features:
 
@@ -351,26 +342,28 @@ Here are Close's main features:
 - **Unlimited users and leads:** from Essentials
 - **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
 
-Here are some things I like about Close:
+**Pros**
 
-- Clear reporting on meetings
-- Calls, emails, and meetings are all on the lead
-- It's great for phone sales too
+- **Clear meeting reports:** You can see completed and canceled meetings by person.
+- **One record for every channel:** Calls, emails and meetings are all on the lead.
+- **Built-in calling:** Reps can phone someone who missed a meeting straight away.
 
-Here are some cons:
+**Cons**
 
-- The notetaker is an extra $50 a month plus $0.02 a minute
-- It's more than you need if you don't sell by phone
+- **Notes cost extra:** Call Assistant is $50 a month plus $0.02 a minute.
+- **Built around the phone:** Teams that rarely call would pay for features they don't use.
+- **Calls are billed on top:** Usage adds to the seat price.
 
-Overall, it's a solid pick for sales managers. You can see [the plans here](https://www.close.com/pricing).
+Close is a solid pick for sales managers whose teams both call and meet. You can see [the plans here](https://www.close.com/pricing). If your meetings are mostly booked online with little phone work, HubSpot or Pipedrive will be a closer fit.
 
 ### 9. Pipedrive
 
 - **Best for:** Keeping your meetings and deals together
 - **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** Meeting summaries are on every plan
 
-Pipedrive syncs with Google Calendar one way or both ways, and it can add a Google Meet link to an activity for you. It also has a tool called Nova that writes a briefing before your meeting and a summary after it.
+Pipedrive syncs with Google Calendar one way or both ways, and it can add a Google Meet link to an activity for you. Meetings are linked to deals, so you can see what's planned next for each one.
+
+Its AI tool, Nova, writes a briefing before your meeting and a summary after it. It's included on all plans.
 
 Here are Pipedrive's main features:
 
@@ -387,40 +380,45 @@ Here are Pipedrive's main features:
 - **AI email writing:** from Premium
 - **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- Nova is included in all plans
-- You can choose a one-way or two-way sync
-- Meet links get added for you
+- **AI briefings and summaries on every plan:** Several CRMs here keep these for a higher price.
+- **A choice of sync:** You can send events one way or keep both calendars matched.
+- **Meet links added for you:** There's one less thing to do when you schedule a call.
 
-Here are some cons:
+**Cons**
 
-- You'll need Growth if you also want email sync
-- It's built around deals, so it's not ideal if you don't have a sales pipeline
+- **Email sync needs Growth:** On Lite, you'd have your meetings without the emails around them.
+- **Built around deals:** It's less useful if you don't run a sales pipeline.
 
-Overall, if you want meeting notes and a sales board, it's a great combo.
+Pipedrive is a good combination of meeting notes and a sales board. It suits teams with a clear sales process. If you meet people mainly to build relationships, Nimble or Attio will be more comfortable.
 
 ## How to set up your calendar so your CRM can read it
 
-Whichever CRM you go with, spend ten minutes on this first. It'll work a lot better:
+Ten minutes of setup makes any of these CRMs more accurate, because most of them match meetings by email address:
 
 ```steps
 1. Invite people by email: If an event has no guest, your CRM can't match it to anyone.
 2. Use one calendar for customers: Make it your main one, since that's the one most CRMs read.
-3. Mark personal events as private: Then check that your CRM actually leaves them out.
-4. Be careful with event names: Your customer can see them too, so skip "Prospect call, tier 2".
-5. Turn on transcripts in Meet: Your admin may have to allow it. And always tell people when a call is being transcribed.
+3. Mark personal events as private: Then check that your CRM leaves them out.
+4. Choose event names with care: Your customer can see them too, so leave out internal labels.
+5. Turn on transcripts in Meet: Your admin may have to allow it. Always tell people when a call is being transcribed.
 ```
 
-And if you want to test the sync, don't use a real customer. Just create an event for tomorrow with a friend as the guest and see what shows up.
+To test the sync, create an event for tomorrow with a friend or coworker as the guest, and see what appears in the CRM. That way, no customer gets a test invitation.
 
 ## Which CRM should you use with Google Calendar?
 
-If you only want your meetings to show up in both places, get Less Annoying CRM. If you want your past meetings imported for free, get Attio.
+The right choice depends on what you want to happen around your meetings:
 
-But if you're like most people, the calendar isn't the hard part. It's all the follow-ups after the call. For that, I'd go with [Omniscient](/). It gets you ready, takes the notes, and drafts the email.
+- **Events in both places:** Less Annoying CRM keeps it simple.
+- **Past meetings imported for free:** Attio brings in your history.
+- **A booking link for new leads:** HubSpot includes one at no cost.
+- **Preparation, notes and follow-ups:** [Omniscient](/) covers all three on Pro.
 
-Here are some related posts:
+Connect one calendar to your top choice and look back at last week's meetings. If the right people and dates are there, you've found a CRM you can rely on.
+
+You can read more in these posts:
 
 - [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/)
 - [Attio review](/blog/attio-review/)
@@ -433,10 +431,10 @@ Q: Which free CRM syncs with Google Calendar?
 A: Attio, HubSpot and Clarify all sync with Google Calendar on their free plans. Attio brings in past events, while HubSpot starts from the day you connect.
 Q: Can a CRM take notes in Google Meet?
 A: Yes. Omniscient reads the transcript that Google Meet creates, so there's no bot. Attio, Clarify and HubSpot can record the call themselves.
-Q: Why don't my Google Calendar meetings show up in my CRM?
-A: It's usually because the event has no guest email, it's on a second calendar, it's private, or the person isn't a contact yet. Check those four first.
+Q: Why are Google Calendar meetings missing from a CRM?
+A: Usually because the event has no guest email, it's on a second calendar, it's private, or the person isn't a contact yet. Check those four first.
 ```
 
 ```cta
-Get a brief before every call and a draft after it. Try Omniscient free for 14 days.
+Get a brief before every call and a follow-up draft after it. Try Omniscient free for 14 days.
 ```

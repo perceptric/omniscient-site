@@ -71,7 +71,7 @@
     },
     {
       "id": "twenty-more",
-      "claim": "Open source, free to self-host or a managed cloud; unlimited custom objects, fields and views",
+      "claim": "Open source; self-hosted Pro is free; cloud Pro $9 per user a month billed yearly (2 users $18); Organization $19 with control over who sees each record; unlimited custom objects, fields and views",
       "status": "supported",
       "evidence": "https://twenty.com/pricing (docs/blog-features.md)"
     }

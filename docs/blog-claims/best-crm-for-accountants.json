@@ -69,12 +69,6 @@
       "evidence": "https://www.nutshell.com/integrations/calendly"
     },
     {
-      "id": "example",
-      "claim": "Let's say the firm has six people and 80 clients; the dentist with two practices, dental practices with 10 to 50 employees, a spreadsheet from 2016, January 20, about 20 employees and the document timeline are illustrations",
-      "status": "example",
-      "evidence": "In the text"
-    },
-    {
       "id": "count",
       "claim": "The list covers 9 tools",
       "status": "supported",
@@ -199,6 +193,18 @@
       "claim": "Feature list: Free help: live support, onboarding, and moving your data over; Unlimited contacts and storage: on every plan; Web chat, forms, and landing pages: to catch leads from your website, on every plan; Email sync: on every plan; Calendar sync: one-way or two-way, with Google and Office 365; AI chatbot: on every plan; Activity reports and sales quotas: from Growth; Lead assignment rules: send new leads to the right rep, from Growth; Sales automation: from Pro; Meeting scheduler: from Pro; Email marketing: an add-on, at $25 a month for 1,000 contacts",
       "status": "supported",
       "evidence": "https://www.nutshell.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "example",
+      "claim": "The firm of six people with 80 clients, dental practices with 10 to 50 employees, January 20, about 20 employees and the document timeline are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "hs-pro",
+      "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding",
+      "status": "supported",
+      "evidence": "docs/blog-prices.md, https://www.hubspot.com/pricing/sales"
     }
   ]
 }

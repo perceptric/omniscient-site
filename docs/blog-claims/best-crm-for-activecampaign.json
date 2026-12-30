@@ -100,13 +100,13 @@
     },
     {
       "id": "sums",
-      "claim": "2 x $139 = $278, 4 x $139 = $556; 2 x $25 = $50; 4 x $9 = $36; 4 x $20 = $80; 2 x $35 = $70; $40 + 3 x $35 = $145; 4 x $18 = $72",
+      "claim": "2 x $139 = $278, 4 x $139 = $556; 2 x $25 = $50; 4 x $9 = $36; 4 x $20 = $80; 2 x $35 = $70; $40 + 3 x $35 = $145; 4 x $18 = $72; Omniscient Email 2 x $39 = $78, and Pro is $139 - $39 = $100 more a seat; Freshsales Pro $39 / $9 = 4.3 times",
       "status": "math",
       "evidence": "sums from the prices above"
     },
     {
       "id": "example",
-      "claim": "A playground equipment company with two marketers and two sellers, a form at 9:02, a price request at 10:15 and a call at 10:20, 14 automations, a score of 60 and an email twenty minutes later are sample situations",
+      "claim": "A playground equipment company with two marketers and two sellers, a price request at 10:15 and a call at 10:20, and a score of 60 are sample situations",
       "status": "example",
       "evidence": "In the text"
     },

@@ -522,8 +522,6 @@ Before you pay, run a short test. Connect your work account and look up a custom
 
 These related guides may help with the next step:
 
-If you want to keep reading, here are a few related posts:
-
 - [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/)
 - [Copper CRM review](/blog/copper-crm-review/)
 - [folk CRM review](/blog/folk-crm-review/)

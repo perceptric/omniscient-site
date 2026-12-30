@@ -1,7 +1,7 @@
 {
-  "evidence_scope": "Definition checked against Cognism's warm calling guide; tryomniscient.com ask-ai, prospecting and outreach pages; Gus the sign maker is a worked example",
-  "checked": "2026-12-27",
-  "prices": false,
+  "evidence_scope": "Definition checked against Cognism's warm calling guide; tryomniscient.com ask-ai, prospecting, outreach and pricing pages; the sign maker is a worked example",
+  "checked": "2026-12-30",
+  "prices": true,
   "claims": [
     {
       "id": "definition",
@@ -16,16 +16,16 @@
       "evidence": "Sample month"
     },
     {
-      "id": "creepy",
-      "claim": "A visit at 11:42 last night",
-      "status": "example",
-      "evidence": "Illustration"
-    },
-    {
       "id": "omniscient",
       "claim": "Ask who asked for a price; job changes shown; workflows from your own mailbox stop on a reply",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/product/prospecting/ and https://tryomniscient.com/product/outreach/"
+    },
+    {
+      "id": "omni-price",
+      "claim": "Email outreach from $39 per seat a month billed yearly; asking about customers on Pro at $139",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (read December 29, 2026)"
     }
   ]
 }

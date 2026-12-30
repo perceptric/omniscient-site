@@ -76,9 +76,9 @@
     },
     {
       "id": "example",
-      "claim": "Sixty hours on a proposal; Proposals 2026 FINAL; firms under thirty or over a hundred people",
+      "claim": "Sixty hours on a proposal; firms under thirty or over a hundred people",
       "status": "example",
-      "evidence": "a sample firm of twelve and our own rule of thumb"
+      "evidence": "a sample firm of twelve and a rule of thumb"
     },
     {
       "id": "omniscient-full",
@@ -136,9 +136,9 @@
     },
     {
       "id": "example-2",
-      "claim": "Heads of facilities in Ohio, Dana in Dayton, a pumping station, Denver and Chicago offices, 30 people, 30 and 100 staff rules of thumb",
+      "claim": "Heads of facilities in Ohio, Dana in Dayton, Denver and Chicago offices, a list of 30 people, 30 and 100 staff rules of thumb",
       "status": "example",
-      "evidence": "worded as examples and our own advice"
+      "evidence": "worded as examples and general advice"
     },
     {
       "id": "features-hubspot",

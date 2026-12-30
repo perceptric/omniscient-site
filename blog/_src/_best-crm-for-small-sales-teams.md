@@ -516,9 +516,9 @@ Most of these tools have a free trial of 14 days or more. Load ten real deals in
 
 You might also find these helpful:
 
-Here are some other posts you can check out:
-
 - [Pipedrive review](/blog/pipedrive-review/)
+- [Close CRM review](/blog/close-crm-review/)
+- [Best CRMs for B2B SaaS](/blog/best-crm-for-b2b-saas/)
 
 ```faq
 Q: What is the best CRM for a small sales team?

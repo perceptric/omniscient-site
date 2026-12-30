@@ -5,101 +5,91 @@ target_keyword: "sales meeting prep"
 meta_description: "Sales meeting prep in 15 minutes: what to look up, a one-page brief to copy, how prep changes with the type of meeting, and which part you can hand to AI."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "A 15-minute routine and a one-page brief for any sales meeting, plus what to look up for a first call, a demo or a price talk."
 ---
 
 # Sales Meeting Prep: The Complete Guide (2027)
 
-"So, tell me a bit about your company."
+Good preparation lets you skip the basics and spend the meeting on what the buyer cares about. It also saves them from repeating what they've already told you or a colleague.
 
-If you've ever been the buyer, you know the feeling. You filled in the form. You answered three questions by email. You explained the whole thing to someone called Tyler last Thursday. And here's a new person, smiling, with a blank notepad.
+In this guide, you'll find a 15-minute routine, a one-page brief you can copy and advice for six types of meeting. You'll also see which parts AI can do for you, and which ones need your own judgment.
 
-The meeting isn't lost at that point. It just got 15 minutes shorter.
+**To prep for a sales meeting, spend about 15 minutes on five things: why this meeting is happening, who's coming, what they've already told you, what's still open, and the one thing you want agreed before the meeting ends. Write it on one page. For a first call, look at the company. For later ones, start with your own emails and notes, because that's where most of the answers are.**
 
-Good prep isn't about impressing anyone with what you found on their website. It's about not making people say things twice, and about arriving with one question that only someone who did the reading would ask.
+## How long should sales meeting prep take?
 
-**To prep for a sales meeting, spend about 15 minutes on five things: why this meeting is happening, who's coming, what they've already told you, what's still open, and the one thing you want agreed before you hang up. Write it on one page. For a first call, look at the company. For later ones, look at your own emails and notes, because that's where the answers are.**
+Fifteen minutes is enough for most meetings. A quick check-in needs about five, and a very large deal may deserve an hour. Beyond that, extra research rarely changes how you run the conversation.
 
-## How Long Should It Take?
-
-Fifteen minutes for a normal meeting. Five for a quick check-in. An hour only when the deal is big enough that you'd be upset to lose it.
-
-More doesn't help much. After 15 minutes you're reading the buyer's 2019 podcast interview, which feels like work and mostly isn't.
-
-Here's how I'd split it:
+Here's a simple way to divide the time:
 
 ![Fifteen minutes of prep: 5 on your own history, 3 on the people, 3 on the company, 4 on the plan for the call](minutes.svg)
 
-Your own history gets the biggest slice. People love to start with Google, but if you've spoken before, the best source on this buyer is the email they wrote you in October.
+Your own history gets the most time. If you've spoken before, the buyer's emails and your call notes will tell you more about their needs than a web search.
 
-## A Meeting, Start to Finish
+## How to prepare for a sales meeting, step by step
 
-Say you sell commercial flooring. Rubber tiles, the kind gyms use so that a dropped barbell doesn't end up in the basement. On Wednesday at 2 PM you're meeting Priya Nair, who runs facilities for a chain of 14 gyms. It's your second call.
+Say you sell commercial flooring, and on Wednesday at 2 PM you're meeting Priya Nair, who runs facilities for a chain of 14 gyms. It's your second call.
 
-### 1. Read what they already told you
+### 1. Review what they've already told you
 
-Open the deal, or your inbox if that's where the deal lives. Read the last few emails and the notes from the first call. You're looking for four things: numbers, dates, names and worries.
+Open the deal in your CRM, or search your inbox. Read the last few emails and the notes from the first call, and look for numbers, dates, names and concerns. In this example, you find that:
 
-You find:
-
-- She wants to redo three gyms first and the other 11 if it goes well.
+- Priya wants to renovate three gyms first, and the other 11 if that goes well.
 - The gyms can't close for more than two days.
-- Someone called Aaron "has opinions about the color".
-- You promised samples. Did anyone send them?
+- A colleague named Aaron will have a say in the color.
+- You promised to send samples, and there's no record that they went out.
 
-That last one is why you do this the day before and not at 1:55.
+Try to do this step the day before. You'd still have time to send the samples, or to tell Priya when they'll arrive.
 
-### 2. Look at who's coming
+### 2. Check who's attending
 
-Open the invite and count. Priya, and someone new: Marcus Bell. No introduction, no title.
+Look at the invite. Priya is there, along with someone new named Marcus Bell. LinkedIn or the company website shows that he's the finance director.
 
-Two minutes on LinkedIn or the company website says he's the finance director. So this isn't a talk about rubber anymore. Somebody told him a number, and he's coming to look at it.
+That changes the meeting, because he'll probably want to discuss cost and return as well as the product. If you only have time to check one thing before a call, check for new names on the invite.
 
-One new name on an invite can change the whole meeting. If you check nothing else, check that.
+### 3. Look for useful company news
 
-### 3. Glance at the company
+Search for something that affects your conversation, such as a new location, a change of owner, a hiring round or a review that mentions the problem you solve.
 
-You want news you can use. A new location, a new owner, a big hiring round, a bad review about the thing you fix.
+Here, the gym chain has announced two new locations for the summer. That's relevant, because floors can go in before a gym opens, with no closing time to plan around. General information, such as a mission statement, is less likely to help.
 
-The gym chain announced two new locations for summer. That's useful: new floors with no closing time to worry about. Their mission statement isn't useful. Skip it.
+### 4. Set one goal
 
-### 4. Decide what you want
+Complete this sentence: "This meeting went well if they agree to ___." A specific goal helps you guide the conversation, and it makes the next step clear.
 
-This is the step that gets skipped, and it's the one that makes the meeting go somewhere. Finish this sentence: "This meeting went well if they agree to ___."
+"Move things forward" is too vague. For Wednesday, a better goal is: *Priya and Marcus agree on which gym goes first and give us a date to measure it.*
 
-"Move things forward" doesn't count. For Wednesday: *Priya and Marcus agree on which gym goes first and give us a date to measure it.*
+Have a smaller goal ready in case the first one isn't possible yet, such as: *They tell us what Marcus needs to see before he can decide.*
 
-Then think of the smaller yes, in case you can't get the big one. *They tell us what Marcus needs to see before he can decide.*
+### 5. Prepare three questions
 
-### 5. Write three questions
+Three is a realistic number for one meeting, and it leaves room for the buyer's own questions. These would work well here:
 
-Not ten. You won't get to ten, and it turns the call into a survey.
-
-- "Marcus, what would you need to see to feel OK about doing the first three?"
+- "Marcus, what would you need to see to feel comfortable with the first three gyms?"
 - "Priya, you said two days was the limit for closing. Is that the same for the new locations?"
 - "Is Aaron someone we should have on the next call?"
 
-Each one shows you were listening. None of them can be answered with "yeah, sounds good".
+Each question builds on something you already know, which shows the buyer that you listened. The answers will also tell you what has to happen next.
 
-## The One-Page Brief
+## A one-page sales meeting brief
 
-Everything above fits on one page. If it doesn't, you've written a report, and you won't read a report at 1:58.
+Put your notes on a single page, so you can reread them in a minute or two before the call. Here's the finished brief for this example:
 
 ```graphic
 kind: table
 # Priya Nair, gym flooring, Wednesday 2 PM
 Line | What it says
 Why we're meeting | Second call. She wants to pick the first gym
-Who's coming | Priya (facilities, on our side). Marcus Bell (finance director, new)
+Who's coming | Priya (facilities, supports the project). Marcus Bell (finance director, new)
 Where it stands | 3 gyms first, about $64,000. 11 more later
 What they said | "We can't close for more than two days"
-Still open | Samples: sent? Who is Aaron? What does Marcus need?
+Still open | Samples: sent? What's Aaron's role? What does Marcus need?
 Good to know | Two new gyms open this summer
 We want | Pick the first gym and a date to measure it
 ```
 
-And the empty one, to copy into a note, a doc or your CRM:
+You can copy this blank version into a note, a document or your CRM:
 
 ```
 WHY WE'RE MEETING:
@@ -113,32 +103,32 @@ IF NOT, THEN (the smaller yes):
 THREE QUESTIONS:
 ```
 
-## Prep Changes With the Meeting
+## How prep changes with the type of meeting
 
-The page stays the same. What deserves the time doesn't.
+You can use the same page every time, but the most important part depends on the meeting:
 
-| Meeting | Spend your time on | The mistake |
+| Meeting | Focus your time on | Mistake to avoid |
 |---|---|---|
-| First call | What the company does, why they got in touch | Prepping your pitch when you should prep questions |
-| Demo | The two things they said hurt most | Showing all of it |
-| Price talk | What it's worth to them, in their numbers | Having no answer to "can you do better?" |
-| New person joins | Who they are and what they'll ask | Starting from zero for them while the others wait |
-| Quiet deal, picked up again | What stopped it last time | Pretending it didn't stop |
-| Existing customer | Open problems, before anything you want to sell | Finding out in the meeting that they're angry |
+| First call | What the company does and why they got in touch | Preparing a pitch before you have questions |
+| Demo | The two problems they care about most | Showing every feature |
+| Price talk | What the result is worth, in their numbers | Having no answer when they ask for a discount |
+| New person joins | Their role and what they'll want to know | Repeating the full introduction while others wait |
+| Quiet deal, picked up again | What stopped it last time | Leaving that reason unmentioned |
+| Existing customer | Open problems, before anything new you want to sell | Learning about a complaint during the meeting |
 
-That last row has ruined more afternoons than any competitor. If there's a support ticket from Monday, you want to be the one who brings it up.
+For an existing customer, check for recent support tickets. If something went wrong this week, raise it yourself at the start. It shows that you're paying attention, and it clears the way for the rest of the agenda.
 
-## What You Can Leave to AI
+## What AI can do in meeting prep
 
-The gathering, mostly. Finding the emails, listing who's on the invite, pulling out what was promised. It's dull work, a machine does it well, and it's precisely the part people skip when the day gets busy.
+AI is well suited to gathering information. It can find the relevant emails, list who's on the invite and pull out what was promised.
 
-If you do six meetings a week, 15 minutes each comes to an hour and a half. Reading a brief someone else wrote and adding your goal takes maybe 5 minutes. That's one hour back.
+If you have six meetings a week, 15 minutes of prep for each adds up to an hour and a half. Reading a finished brief and adding your goal might take 5 minutes per meeting, which saves you about an hour a week.
 
-If your AI app can see your inbox and calendar, try this:
+If your AI app can read your inbox and calendar, try this prompt:
 
 ```
-I'm meeting [name] from [company] on [day].
-Read our emails and notes with them and give me one page:
+Prepare a brief for my meeting with [name] from [company]
+on [day]. Read our emails and notes with them and give me one page:
 - why we're meeting
 - who's on the invite, with their role. Mark anyone new
 - the numbers, dates and worries they mentioned, quoted, with the date
@@ -147,23 +137,21 @@ Read our emails and notes with them and give me one page:
 If something isn't in the emails or notes, say so. Don't guess.
 ```
 
-What I wouldn't hand over is the goal and the three questions. An AI will give you "What are your biggest challenges?", and Priya has heard that one.
+Write the goal and the three questions yourself. AI tends to suggest general questions, such as "What are your biggest challenges?", while yours can draw on what you know about the deal.
 
-And read the quotes. If the brief claims she said something, look at the sentence it came from. You don't want to open with "You mentioned budget was tight" when that was a different Priya.
+Check any quote before you repeat it, too. Open the original email or note and confirm who said it, because an AI can link a comment to the wrong person.
 
-## How It Works in Omniscient
+## How to prep for meetings in Omniscient
 
-In [Omniscient](/product/meetings/), which we make, there's a brief on the meeting before it starts: who's coming, what they said last time, where the deal stands, and which questions are still open. It's built from your synced emails and past calls. For someone you've never met, it works from what's known about their company.
+[Omniscient](/product/meetings/) is an agentic CRM that prepares a brief before each customer meeting. It shows who's coming, what they said last time, where the deal stands and which questions are still open. The brief is built from your synced emails and past calls. For someone you've never met, it uses what's known about their company. Meeting briefs are part of the Pro plan.
 
-![A prep brief in Omniscient with why you're meeting, who's coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "The brief sits on the meeting itself")
+![A prep brief in Omniscient with why you're meeting, who's coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A meeting brief in Omniscient, with open items and questions to ask")
 
-You can also change how it's done. "Prep a meeting" is one of the ready-made [skills](/product/skills/), and you can write your own version in plain words, say, "always tell me if there's an open complaint". After the call, the notes land in the same place, so the next brief starts where this one ended.
+You can adjust how the brief is made. "Prep a meeting" is one of the ready-made [skills](/product/skills/), and you can write your own version in plain words, such as "always tell me if there's an open complaint". Notes from the call are saved to the same record, so they feed into the next brief.
 
-It needs something to read, though. If your emails live in an inbox that isn't connected, the brief will be thin, and no AI can fix that.
+For a quick check, open the person's LinkedIn profile. The Chrome extension shows your last emails and meetings beside it.
 
-If you only have two minutes, open the person's LinkedIn profile. The Chrome extension shows your last emails and meetings right beside it.
-
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "The history with one person, in one place")
+![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Past emails and meetings with one person in the side panel")
 
 Here are Omniscient's main features:
 
@@ -177,40 +165,40 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
+It's a good fit for B2B teams that have regular customer meetings and want briefs, notes and deals in one CRM. The briefs depend on connected data, so they'll be short if your emails are in an inbox that isn't synced. If you only have a couple of meetings a week, the template and prompt above may be all you need.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=sales-meeting-prep&start=crm
 ```
 
-## Five Minutes Before
+## What to do five minutes before the call
 
-You've got the page. Now the small stuff:
+- **Close other tabs and documents,** especially anything about another customer, in case you share your screen.
+- **Practice any names you're unsure of,** so you can greet everyone correctly.
+- **Test your camera and microphone,** so the meeting starts on time.
+- **Read your goal once more,** because it's the line to keep in mind throughout the call.
 
-- Close the other tabs. Especially the pricing sheet for a different customer.
-- Say the names out loud once, so you don't trip over the first word of the meeting.
-- Check your camera isn't pointed at the laundry.
-- Read the "we want" line again. That's the only one you need to know by heart.
-
-Then put the page away. If you spend the call reading from it, you'll miss the moment Marcus frowns.
+During the meeting, keep the brief to one side and focus on the people. You'll notice more from their reactions than from your notes.
 
 ## Conclusion
 
-Prep is a favor to the other person. They get to skip the part where they explain themselves, and you get to spend 30 minutes on the thing that matters.
+Fifteen minutes of prep helps you ask better questions and leave with a clear next step. Your own emails and notes are the best place to start, followed by the invite and one relevant piece of company news.
 
-Pick one meeting tomorrow. Check who's on the invite, read the last three emails, and write down the one thing you want them to agree to. Seven minutes, and you'll already be ahead of Tyler.
+For your next meeting, check who's attending, read the last three emails and write down one thing you'd like them to agree to. That takes under ten minutes, and the buyer will notice that you remembered the details. Good luck with the call.
 
 ```faq
 Q: How do you prepare for a sales meeting quickly?
 A: If you only have five minutes, check who's on the invite, read the last email thread, and decide on one thing you want agreed. Those three give you most of the value.
 Q: What should a sales meeting brief include?
 A: Why you're meeting, who's coming and their role, where the deal stands, what the buyer said last time in their own words, what's still open, and your goal for the call. Keep it to one page.
-Q: What should I research before a first sales call?
-A: What the company sells, roughly how big it is, the role of the person you're meeting, and what made them get in touch. One recent piece of news is a bonus. Everything else you can ask.
-Q: Can AI prepare my sales meetings?
-A: It can collect the history, the names and the open questions, which is most of the time. You still choose the goal and the questions, and you should check any quote before you use it.
-Q: When should I prep, the day before or right before?
-A: Do it the day before if you can, so there's time to send the samples you forgot. Then reread the page five minutes before you join.
+Q: What should you research before a first sales call?
+A: What the company sells, roughly how big it is, the role of the person you're meeting, and what made them get in touch. One recent piece of news is helpful too. You can ask about the rest on the call.
+Q: Can AI prepare sales meetings?
+A: It can collect the history, the names and the open questions, which take most of the time. You still choose the goal and the questions, and you should check any quote before you use it.
+Q: When should you prep, the day before or right before?
+A: Do it the day before if you can, so there's time to send anything you promised. Then reread the page five minutes before you join.
 ```
 
 ```cta
-Walk into your next meeting with the brief already written. Try Omniscient free.
+Go into your next meeting with a brief already prepared. Try Omniscient free.
 ```

@@ -13,7 +13,7 @@ summary: "What HubSpot's MCP server can read and change in each AI app, how a Su
 
 HubSpot MCP lets AI apps read and update your HubSpot data. You use it through a ready-made connector for Claude, ChatGPT or Gemini, an agent for Microsoft Copilot, or by connecting another AI app to HubSpot's MCP server. It's included in every HubSpot plan.
 
-The connectors differ in what they can do. Gemini can only read, while Claude and ChatGPT can also change up to 10 records at a time. None of them can delete. This guide shows you what each one covers, how to set it up and eight prompts to try. It also reviews four alternatives, in case HubSpot isn't the right CRM for you.
+The connectors differ in what they can do. Gemini can only read, while Claude, ChatGPT and Copilot can also change up to 10 records at a time. None of them can delete. This guide shows you what each one covers, how to set it up and eight prompts to try. It also reviews four alternatives, in case HubSpot isn't the right CRM for you.
 
 ```callout
 The HubSpot details in this guide come from its own help center and website, read on December 27, 2026.
@@ -237,7 +237,7 @@ You mainly need leads and outreach | [= Compare] | Omniscient has both in the CR
 Your reps call all day | [= Compare] | Close has calling built in
 ```
 
-Remember that the connector can only find what's in HubSpot. If answers are often incomplete, check whether calls and emails are being logged before you look at other tools. When you're ready to compare, see our [HubSpot alternatives](/blog/hubspot-crm-alternatives/) and [Omniscient vs HubSpot](/blog/omniscient-vs-hubspot/). We hope the first prompt saves you some time before your next meeting.
+Remember that the connector can only find what's in HubSpot. If answers are often incomplete, check whether calls and emails are being logged before you look at other tools. When you're ready to compare, see our [HubSpot alternatives](/blog/hubspot-crm-alternatives/) and [Omniscient vs HubSpot](/blog/omniscient-vs-hubspot/). Whichever you choose, try one prompt before your next meeting and see how much preparation it saves you.
 
 ```faq
 Q: Does HubSpot have an MCP server?

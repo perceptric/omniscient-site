@@ -148,7 +148,7 @@
     },
     {
       "id": "example",
-      "claim": "The recruiter with 18 meetings a week and the setup steps are an illustration and advice",
+      "claim": "18 meetings a week and the ten-minute setup steps are an illustration and advice",
       "status": "example",
       "evidence": "In the text"
     },
@@ -217,6 +217,18 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-pro-sums",
+      "claim": "Omniscient Pro is $100 more a seat than Email (139 - 39), and two people on Pro pay 2 x 139 = $278",
+      "status": "math",
+      "evidence": "https://tryomniscient.com/pricing"
+    },
+    {
+      "id": "clarify-summaries",
+      "claim": "1,000 credits / 30 a summary = about 33 summaries a month; AI features pause when credits run out",
+      "status": "math",
+      "evidence": "https://www.clarify.ai/pricing"
     }
   ]
 }

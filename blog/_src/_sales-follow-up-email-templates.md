@@ -5,23 +5,19 @@ target_keyword: "sales follow up email"
 meta_description: "15 sales follow-up emails for real situations: after a first call, a quote, a price objection, a month of silence or a lost deal. Copy, change a line and send."
 type: how-to
 topic: crm
-updated: 2026-12-27
-summary: "Fifteen follow-ups for the moments you actually get stuck, from the unanswered quote to the deal you lost."
+updated: 2026-12-30
+summary: "Fifteen follow-up emails for common sales situations, from the unanswered quote to the deal you lost."
 ---
 
 # 15 Sales Follow-Up Email Templates (2027)
 
-There's a quote in your sent folder from nine days ago. You know which one.
+It's hard to know what to write when a buyer has gone quiet. "Just checking in" is the usual choice, but it gives the buyer nothing new and no clear question to answer.
 
-You've opened it twice this week. You've started an email that says "Hi Rob, just checking in on the below" and closed it again, because you could hear how it sounded.
+These 15 templates cover the situations salespeople meet most often, from the first call to a lost deal. Each one comes with a short note on why it works, so you can adapt it with confidence. Find the one that matches your situation, change the details, and remove anything that isn't true for you.
 
-The reason it's hard to write is that "checking in" is about you. You want to know. Rob, meanwhile, has a broken door, two people off sick and a budget meeting. An email gets answered when there's something in it for him, or when it's so easy to reply to that it takes less effort than feeling guilty.
+**A good sales follow-up email reminds the buyer of one thing they said, adds something new, and asks a question they can answer in a line.** If you have nothing new to add yet, look for something useful before you write.
 
-These 15 are built on that. Take the one that matches your situation, change the details, and cut anything that isn't true for you.
-
-**A good sales follow-up email reminds them of one thing they said, adds something new, and asks a question they can answer in a line.** If you can't think of anything new, wait a day until you can.
-
-The examples all come from one desk: Rowan, who supplies coffee machines and beans to offices. Swap the coffee for whatever you sell.
+All the examples come from one seller, Rowan, who supplies coffee machines and beans to offices. The structure works for other products too.
 
 ```graphic
 kind: rows
@@ -35,170 +31,194 @@ Time has passed | [= 11 to 15] | End of a trial, a month of silence, "next quart
 
 ### 1. After a first call
 
-Send it within a few hours. Its job is to prove you were listening.
+Send this within a few hours, while the call is fresh. A short summary shows you listened and lets the buyer correct anything you misunderstood.
 
-> **Subject:** Coffee for 60 on two floors
+> **Subject:** Coffee for 60 people on two floors
 >
 > Hi Rob,
 >
-> What I took from our call: the machine on the second floor breaks about once a month, and everyone then queues on the first. You'd like one supplier for both floors, and you'd rather not be the person who orders the milk.
+> Thank you for your time today. Here's what I took from our call: the machine on the second floor breaks about once a month, so everyone uses the one on the first. You'd like one supplier for both floors, with milk included in the order.
 >
-> I'll send a plan for two machines by Thursday, with milk included. One question so I get it right: is there a water line on the second floor, or does someone fill the tank?
+> I'll send a plan for two machines by Thursday. One question so I get it right: is there a water line on the second floor, or does someone fill the tank by hand?
 >
 > Rowan
 
 ### 2. After a trade show
 
-They met 40 people that day. Help them remember which one you were.
+Your contact may have met 40 people that day. Mention where you met and what you discussed, so they can place you quickly.
 
-> **Subject:** the oat milk conversation
+> **Subject:** Our conversation about oat milk machines
 >
-> Hi Nadia, we met on Tuesday by the side entrance, where you told me your team goes through nine liters of oat milk a week and nobody admits it.
+> Hi Nadia,
 >
-> You asked if a machine can handle it without someone cleaning the pipe every night. Ours rinses itself. Here's a one-minute video of it doing that, which is more exciting than it has any right to be.
+> We met on Tuesday by the side entrance, and you mentioned that your team goes through nine liters of oat milk a week.
 >
-> Want me to work out what nine liters a week would cost you?
+> You asked whether a machine can handle that without someone cleaning the milk pipe every night. Ours rinses itself, and this one-minute video shows how.
+>
+> Would you like me to work out what nine liters a week would cost?
 
 ### 3. They filled in your form
 
-Fast and short. They're probably on somebody else's website right now.
+Reply quickly and keep it short, because they may be contacting other suppliers at the same time. One simple question gets the conversation started.
 
-> Hi James, thanks for getting in touch about a machine for your new office.
+> Hi James,
 >
-> For 25 people I'd normally suggest one of two models, and the difference is mostly whether you want real milk. Do you?
+> Thanks for getting in touch about a machine for your new office.
 >
-> If it's easier to talk, I'm on 555 0142 until six.
+> For 25 people, I'd normally suggest one of two models. The main difference is whether you'd like fresh milk. Would you?
+>
+> If it's easier to talk, you can reach me on 555 0142 until six.
 
 ### 4. They said "just send me something"
 
-Often a polite goodbye. Occasionally it's real. This finds out which.
+Sometimes this is real interest, and sometimes it's a polite way to end a call. Send one useful page, and ask for a small reply that tells you which it is.
 
 > Hi Claire,
 >
-> You asked for some information, and I have 34 pages of it, so I'll spare you. This is the page people in offices like yours usually want: what it costs per cup, all in.
+> You asked for some information. Our full brochure is 34 pages, so here's the one page that offices like yours usually find most helpful. It shows the full cost per cup.
 >
-> If that number looks interesting, reply "yes" and I'll do it for your headcount. If it doesn't, no hard feelings.
+> If the number looks interesting, reply "yes" and I'll work it out for your headcount. If it isn't a fit, that's fine too, and thank you for taking a look.
 
 ### 5. After you left a voicemail
 
-Don't repeat the voicemail. Give them a way to answer without calling.
+Many people would rather answer an email than return a call. Give the reason for your call in one or two lines so they can reply without phoning you.
 
-> **Subject:** my voicemail, but shorter
+> **Subject:** Your coffee machine lease ends in April
 >
-> Hi Omar, I just called about the lease on your current machines. Isla at reception mentioned it runs out in April.
+> Hi Omar,
 >
-> You'd need to tell them in January if you don't want it to renew. Is that already on someone's list?
+> I just left you a voicemail about the lease on your current machines. Isla at reception mentioned that it runs out in April.
+>
+> She thought you'd need to give notice in January if you don't want it to renew. Is someone already looking after that?
 
 ## They have your price
 
 ### 6. Two days after the quote
 
-Write before the silence starts. Make sure they can read the thing.
+A quick note after the quote answers common questions before they slow the decision down. Point to the parts of the quote that buyers tend to ask about.
 
-> Hi Rob, the plan went over on Thursday. Two bits people usually ask about:
+> Hi Rob,
 >
-> - Page 2, the service visits. They're included, including the ones when nothing is wrong.
-> - The beans. You can change them any month. Nobody has to commit to a bean.
+> I sent the plan over on Thursday. There are two parts people usually ask about:
 >
-> Is anything in there not what you expected?
+> - Service visits, on page 2. These are included, and so are the routine checks.
+> - The beans. You can change them any month, so you aren't tied to one choice.
+>
+> Is there anything in the plan you didn't expect?
 
 ### 7. The quote has gone quiet
 
-This is the one for the sent folder. One line about him, one easy question, done.
+Keep this one very short. Ask about something the buyer told you, then offer an easy way to say that plans have changed.
 
-> **Subject:** second floor machine
+> **Subject:** Second floor machine
 >
-> Hi Rob, did the second floor make it through last week?
+> Hi Rob,
 >
-> I've still got two machines set aside for you. Shall I keep them, or has this moved down the list? Either is fine. I'd just like to plan the van.
+> Did the second floor machine hold up last week?
+>
+> I still have two machines set aside for you. Shall I keep them, or has this moved down the list? Either answer is fine, and it helps me plan our deliveries.
 
-Giving him permission to say "it's moved down the list" is what makes it answerable. You'll get more honest replies, and some of them will be no. A no is worth having, because you can stop opening that email.
+"Has this moved down the list?" makes it comfortable to say no. Some replies will be a no, and that's useful too, because you can close the deal and spend the time on another buyer.
 
 ### 8. "It's more than we wanted to spend"
 
-Don't discount in writing before you know what they're comparing it with.
+Find out what they're comparing your price with before you offer a discount. The difference may come from something the other number leaves out.
 
 > Hi Claire,
 >
-> Fair enough, and thank you for telling me instead of going quiet.
+> Thank you for being open about the price.
 >
-> Can I ask what you're comparing it to? If it's what you pay now, the repairs are usually missing from that number. If it's another quote, have a look at whether milk and service are in theirs.
+> May I ask what you're comparing it with? If it's what you pay today, check whether that figure includes repairs. If it's another quote, check whether milk and service are part of it.
 >
-> And if it's simply too much, there's a version with one machine and a proper filter jug upstairs. It's less glamorous, it costs a good deal less, and I'd happily sell it to you.
+> If the total is simply too high, there's a smaller option with one machine for both floors. It costs a good deal less, and I'd be happy to send you the details.
 
 ### 9. They're also talking to someone else
 
-> Hi Nadia, you mentioned you're seeing another supplier on Friday. Good, it's worth doing.
+Comparing suppliers is a normal part of buying. Help them do it well, and answer the same questions yourself.
+
+> Hi Nadia,
 >
-> Three things I'd ask them, whoever they are: how long until someone comes out when it breaks, who pays for that visit, and what happens if your headcount drops. Those are where the quotes really differ.
+> You mentioned that you're seeing another supplier on Friday. Here are three questions worth asking any supplier, including us:
 >
-> Our answers are next working day, we do, and you can swap to a smaller machine after a year. Tell me what they say. I'm curious, and I may have to improve one of mine.
+> - How long does it take for someone to come out when a machine breaks?
+> - Who pays for that visit?
+> - What happens if your headcount drops?
+>
+> Our answers: the next working day, we pay, and you can swap to a smaller machine after a year. Would it help to go through both offers together after Friday?
 
 ### 10. It's waiting for the boss
 
-Your contact now has to sell it for you. Give them the paragraph.
+Your contact now has to explain the purchase to someone you haven't met. Give them a short paragraph they can forward.
 
 > Hi James,
 >
-> You said Helen decides these things on Mondays. In case it saves you writing it up, here's something you can paste:
+> You said Helen looks at these decisions on Mondays. In case it saves you some time, here's a summary you can paste:
 >
 > *"Two people a day currently go out for coffee, around 15 minutes each. A machine for 25 would cost less than that time does. There's a free month to test it, and we can send it back."*
 >
-> Change it so it's true for you. If Helen has a question you can't answer, forward it and I'll reply within the hour on Monday.
+> Please change anything that isn't right for you. If Helen has a question, forward it to me and I'll reply within the hour on Monday.
 
 ## Time has passed
 
 ### 11. The free trial is ending
 
-> Hi Tanya, your test month finishes on the 28th.
+Share what happened during the trial, then set out the choices and the date. A clear list makes it easier to decide.
+
+> Hi Tanya,
 >
-> The counter on the machine says 1,140 cups, so either people like it or somebody has a problem.
+> Your test month finishes on the 28th. The machine has made 1,140 cups so far, so your team is putting it to good use.
 >
-> Three choices: keep it, swap it for the quieter one, or I pick it up on the 29th and you owe me nothing. Which one?
+> You have three options: keep it, swap it for the quieter model, or have me pick it up on the 29th at no cost. Which would you prefer?
 
 ### 12. A month without an answer
 
-Assume the best. Something happened, and it probably wasn't about you.
+Start from the assumption that they've been busy. Mention what was going on when you last spoke, and ask how it went.
 
-> **Subject:** did the move happen?
+> **Subject:** How did the office move go?
 >
-> Hi Omar, when we last wrote you were in the middle of moving 80 people and a server room, so I left you in peace.
+> Hi Omar,
 >
-> Has it settled down? If coffee is still on the list, I can look at the new kitchen next week. If you've sorted it already, tell me what you went with and I'll stop writing.
+> When we last wrote, you were in the middle of moving 80 people and a server room, so I waited before getting in touch again. I hope it went well.
+>
+> If coffee is still on your list, I can visit the new kitchen next week. If you've already chosen a supplier, let me know and I'll close this on my side.
 
 ### 13. They said "next quarter", and it is
 
+Remind them what they asked for and when. You're keeping a promise, so there's no need to apologize for writing.
+
 > Hi Claire,
 >
-> In October you said to come back once the new budget was in. So, happy new budget.
+> In October, you asked me to come back once your new budget was in place.
 >
-> Same office, same 45 people? If that's still right, the plan from October stands and I'd only need a start date. If things have changed, give me the new number and I'll redo it today.
+> Are you still planning for the same office and 45 people? If so, the October plan still works and I'd only need a start date. If the number has changed, send me the new one and I'll update the plan today.
 
-This one depends on writing down what they said and on what day. More on that at the end.
+This email depends on having written down what they said and when they said it. The section on keeping track, further down, covers that.
 
-### 14. You dropped the ball
+### 14. You missed a deadline
 
-Say it once, fix it, don't grovel.
+Apologize once, send what you promised, and offer something that makes up for the delay.
 
 > Hi Nadia,
 >
-> I told you Wednesday and it's Friday. That's on me.
+> I promised you this plan on Wednesday and it's now Friday. I'm sorry for the delay.
 >
-> Here's the plan, with the oat milk worked out properly. Because I'm late, I've kept the Tuesday delivery slot open for you until noon on Monday.
+> It's attached, with the oat milk costs worked out in full. Because I was late, I've held the Tuesday delivery slot for you until noon on Monday.
 
 ### 15. You lost the deal
 
-The most skipped email in sales, and one of the kindest to your future self.
+It's easy to skip this one, and it's worth sending. You learn why you lost, and you leave on good terms for the next time they're choosing.
 
-> Hi James, thanks for letting me know. They're a decent choice, and their machine does make a better flat white than ours. I've had one.
+> Hi James,
 >
-> Would you tell me what decided it? One line is plenty. I'll use it to get better, and I won't use it to argue.
+> Thanks for letting me know. They're a good supplier, and I hope it goes well.
 >
-> I've made a note of when your contract runs out, and I'll say hello a couple of months before that. Enjoy the coffee.
+> Would you mind telling me what decided it? One line is plenty. I'd like to learn from it, and I won't try to change your mind.
+>
+> I've made a note of when your contract ends, and I'll get in touch a couple of months before then. Thank you for considering us.
 
 ## How to choose, and what to change
 
-Every one of these has a detail in it that couldn't be sent to anyone else: the oat milk, the server room, the lease in April. That detail is the email. If you strip it out and keep the rest, you're back to "just checking in" with better grammar.
+Each of these emails has a detail that only fits one buyer, such as the oat milk, the server room or the lease that ends in April. That detail shows the buyer you remember them. Without it, the message reads like any other check-in.
 
 ```graphic
 kind: cols
@@ -207,49 +227,49 @@ col: Checking in | [- About you]
 - Just wanted to follow up on my quote below
 - Have you had a chance to review it?
 - Let me know if you have any questions
-col: Number 7 | [+ About him]
-+ Did the second floor make it through last week?
-+ I've still got two machines set aside for you
-+ Shall I keep them, or has this moved down the list?
+col: Number 7 | [+ About the buyer]
++ Did the second floor machine hold up last week?
++ Two machines are still set aside for you
++ Shall we keep them, or has this moved down the list?
 ```
 
-So before you copy one, find your detail. It's in the call notes, the last email, or something the receptionist told you.
+Before you copy a template, find your own detail. Look in your call notes, the last email or anything a colleague of theirs told you.
 
-Then give it a quick read for these:
+Then check the draft against these questions:
 
-- **Is there exactly one question?** Two questions get no answers.
-- **Would you say it out loud?** "I wanted to touch base regarding" has never been said at a coffee machine.
-- **Is anything untrue?** If you haven't got two machines set aside, don't say you do.
-- **Can it be shorter?** Number 7 is under 50 words. It's allowed to be.
+- **Is there one main question?** When you ask several, the buyer has more to work out before replying, and the email is easier to put off.
+- **Would you say it out loud?** Phrases such as "just wanted to touch base regarding" sound stiff. Read the draft aloud and change anything you wouldn't say in person.
+- **Is everything true?** If you haven't set two machines aside, leave that line out.
+- **Can it be shorter?** Number 7 has fewer than 50 words, and that's enough for a reminder.
 
-## Keeping track of who's owed what
+## Keeping track of your follow-ups
 
-Templates are the easy half. The hard half is remembering on January 6 that Claire said "new budget" in October.
+A template helps you write the email. You also need a way to remember in January that Claire mentioned a new budget in October.
 
-Any system works if you use it: a calendar entry, a spreadsheet, a sticky note you respect. What matters is that every open deal has a next date on it before you close the tab.
+A calendar or a spreadsheet can do this well. Before you finish work on any open deal, give it a next date and a short note on what to say.
 
-If you'd like software to do the remembering, our own CRM, [Omniscient](/product/email-sync/), puts emails waiting for your answer at the top and has Otto draft a follow-up from the history you have with that customer. You edit it and send it from your own inbox. Your team can also save its [own templates](/product/workflows/), and have a follow-up go out if a quote gets no reply in, say, three days.
+If you'd like software to help, [Omniscient](/product/email-sync/) is an agentic CRM that brings the emails waiting for your answer to the top. Its agent, Otto, drafts a follow-up from the history you have with that customer, and you edit it and send it from your own inbox. Your team can also save its [own templates](/product/workflows/) and set a follow-up to go out if a quote gets no reply in, say, three days. The follow-up drafts start on the [Pro plan](/pricing/), so a calendar reminder may be all you need if you only have a few open deals.
 
-![An Omniscient workflow that starts when a deal moves to Proposal, waits three days, then alerts the owner if they replied or sends a reply in the same thread if they did not](/assets/blog/product/workflow.webp "Number 6, for the week you forget")
+![An Omniscient workflow that starts when a deal moves to Proposal, waits three days, then alerts the owner if they replied or sends a reply in the same thread if they did not](/assets/blog/product/workflow.webp "A workflow that follows up on a proposal after three days without a reply")
 
-For numbers 14 and 15, though, write them yourself. They only work because a person did.
+Write numbers 14 and 15 yourself, though. An apology or a thank-you means more when it's clearly personal.
 
 ## Conclusion
 
-Start with the quote in your sent folder. Number 7, a few short lines, today.
+The best follow-ups are short and specific. Mention something the buyer told you, add something useful, and ask one question that's easy to answer.
 
-Whatever comes back, you'll know more than you did this morning, and you can stop opening that email.
+If you have a quote waiting for a reply, start with number 7 today. Whatever the answer is, you'll know what to do next. We hope it's good news.
 
 ```faq
-Q: How long should I wait before following up on a quote?
+Q: How long should you wait before following up on a quote?
 A: Two or three working days for the first one, since it's mainly to help them read it. After that, leave about a week between messages unless they gave you a date.
-Q: How do I follow up without sounding pushy?
-A: Bring something new, ask one easy question and make "no" an acceptable answer. Pushy usually means the same message again, a bit louder.
-Q: What can I say instead of "just checking in"?
-A: Name something specific they told you and ask about it: "Did the second floor machine make it through last week?" It shows you remember, and it's easier to answer.
+Q: How do you follow up without sounding pushy?
+A: Bring something new, ask one easy question and make it comfortable to say no. Repeating the same message is what tends to feel pushy.
+Q: What can you say instead of "just checking in"?
+A: Name something specific they told you and ask about it, such as "Did the second floor machine hold up last week?" It shows you remember, and it's easier to answer.
 Q: How many follow-up emails are too many?
-A: After three or four with no reply, send a friendly last one that offers to stop. If they've told you no, stop at one thank-you.
-Q: Should I reply in the same thread or start a new email?
+A: After three or four with no reply, send a friendly last one that offers to stop. If they've told you no, send one thank-you and leave it there.
+Q: Should you reply in the same thread or start a new email?
 A: Stay in the thread while the topic is the same, so they can scroll down to the quote. Start a new one when you have a new reason to write.
 ```
 

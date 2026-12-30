@@ -150,7 +150,7 @@ Here are folk's main features:
 **Pros**
 
 - **One-click saving:** A profile becomes a contact with the key details filled in.
-- **Templates on LinkedIn:** Repeated outreach goes faster while each message can still be edited.
+- **Templates on LinkedIn:** You can start a message from a saved template while you're on a profile.
 - **Unlimited contacts:** Every plan lets you save as many people as you like.
 
 **Cons**
@@ -292,7 +292,7 @@ Here are Dex's main features:
 
 **Pros**
 
-- **Reminders to reconnect:** You set how often, and Dex tells you who's due.
+- **Reminders to reconnect:** Dex prompts you to get in touch, so relationships don't fade by accident.
 - **Current job titles:** Changes on LinkedIn sync by themselves, which gives you a good reason to write.
 - **Many sources:** It also brings in people from Gmail, your calendar and WhatsApp.
 
@@ -464,7 +464,7 @@ Here are Capsule's main features:
 **Pros**
 
 - **Free for two people:** You can use it for as long as you stay within the limits.
-- **Simple to learn:** There are few settings to work through before you start.
+- **Simple to learn:** It keeps to contacts, pipelines and projects, so there's less to set up.
 - **Handles work after the sale:** Project boards keep delivery next to the customer.
 
 **Cons**

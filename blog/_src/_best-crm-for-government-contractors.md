@@ -11,25 +11,23 @@ summary: "The 7 best CRMs for government contractors, which ones find bids or tr
 
 # 7 Best CRMs for Government Contractors in 2027
 
-You're at an agency's industry day, wearing a lanyard and holding a coffee you don't really want. The program manager is standing by the door. You're working up the nerve to introduce yourself.
+Government contracts can take a year or two to win, and relationships with the agency often start long before the request for proposals (RFP) is published. Over that time, people change jobs, dates move and useful details get lost. A CRM set up for government work, often called a govcon CRM, keeps the full history of each opportunity in one place.
 
-Then someone from another company walks over and asks her how her daughter's soccer final went.
+This guide will help you choose one. It compares 7 tools for government contractors, with their main features, pros and cons, prices and what each vendor says about FedRAMP. You'll also find a set of pipeline stages to copy and five questions to answer before you decide to bid.
 
-That company has a head start, and it has nothing to do with their proposal. They met her a year ago, remembered what she told them, and kept in touch. By the time the RFP comes out (that's the request for proposals, the document you bid on), they already understand what she needs.
+Where to begin:
 
-You can do this too. But when a contract takes two years to land and five people are chasing it, nobody can keep it all in their head. That's what a govcon CRM is for.
-
-In this post, I'll go over the 7 best CRMs for government contractors, what each one does, and what it costs. I'll also share the questions I'd ask before you spend a month writing a proposal.
-
-You'll see Omniscient in sixth place. That's our own product. It helps you meet primes and partners, and it isn't built for the proposal side, so I've put the specialists first.
+- **Unanet** if government contracting is your whole business
+- **Deltek GovWin IQ** if you need earlier notice of upcoming programs
+- **HubSpot** if you're working toward your first contracts
 
 ## What makes a govcon CRM different?
 
-Most CRMs are built for a sale that takes a couple of months and ends with a signature. Government work starts with a rumor, runs for a year or two, and ends with an award or a debrief, which is the meeting where they tell you why you didn't win.
+Most CRMs are designed for sales that take a couple of months and end with a signature. Government work can run for years, and it ends with an award or a debrief, which is the meeting where the agency explains its decision.
 
-You also have a few words that regular salespeople don't use. A **pursuit** is a contract you're going after. **Capture** is all the work you do to win it before the RFP is out. A **prime** holds the main contract, and a **sub** does a piece of it for them.
+It also has its own vocabulary. A **pursuit** is a contract you're trying to win. **Capture** is the work you do to win it before the RFP is out. A **prime** holds the main contract, and a **sub** does part of the work for them.
 
-The good news is that you can turn nearly any CRM into a govcon one by renaming the stages. Here's how I'd do it:
+You can adapt almost any CRM by renaming its stages. Here's a set to start from:
 
 ```graphic
 kind: table
@@ -45,25 +43,25 @@ Closed | Award or debrief | We know why, either way
 
 ## What to look for in a govcon CRM
 
-- **Long memory:** You'll want to see what a contracting officer said 14 months ago, even if the person who heard it has left.
-- **Partners as well as customers:** You should be able to link one pursuit to an agency, a prime, and three subs.
-- **Early notice:** Some tools tell you about programs long before they're posted. Most regular CRMs don't.
-- **A clear go or no-go step:** Saying no early is worth a lot of weekends.
-- **Security that fits your contracts:** More on this below, because it matters.
+- **Long history:** You should be able to see what a contracting officer said 14 months ago, even if the person who heard it has left.
+- **Partners as well as customers:** One pursuit may need links to an agency, a prime and several subs.
+- **Early notice:** Some tools report programs long before they're posted. Most general CRMs don't.
+- **A go or no-go step:** Deciding early against a weak bid saves your team weeks of proposal work.
+- **Security that fits your contracts:** This can rule out some tools completely, so it's covered next.
 
 ### What about FedRAMP and CUI?
 
-FedRAMP is the US government's program for checking the security of cloud services. CUI stands for controlled unclassified information. It isn't secret, but there are rules about where it can live.
+FedRAMP is the US government's program for checking the security of cloud services. CUI stands for controlled unclassified information. It isn't secret, but there are rules about where it can be stored.
 
-If a CRM will hold CUI, its regular version may not be allowed. Two companies on this list, Salesforce and Microsoft, describe separate government versions, and I'll tell you exactly what their pages say.
+If your CRM will hold CUI, its regular version may not be allowed. Salesforce and Microsoft both describe separate government versions, and their reviews below explain what the vendors' pages say.
 
-For everything else here, I'd stick to names, meetings, dates, and your own notes about who's who. Before you pick a tool, ask your security officer what can go in it. It's a five-minute question, and it beats asking it afterwards.
+With the other tools, it's safest to store only names, meetings, dates and general notes. Ask your security officer what's allowed before you choose, because that answer may shorten your list.
 
-For the prices, let's say you work at a company of 60 people, and five of you are on the growth team.
+Prices below are for a company of 60 people with a growth team of five.
 
 ## 7 best CRMs for government contractors in 2027
 
-Here are the best CRMs for government contractors:
+Here are the best CRMs for government contractors, including which ones help you find bids:
 
 ```tools
 Tool | Domain | Finds bids | Tracks pursuits | Five people a month | Best for
@@ -78,19 +76,18 @@ monday CRM | monday.com | Not listed | On boards | [$60](https://mondaycrm.ai/pr
 
 ![Monthly price for a growth team of five: monday CRM $60, HubSpot $100, Dynamics 365 $325, Salesforce $500, Omniscient $695](/assets/blog/best-crm-for-government-contractors/growth-team.svg)
 
-The chart uses Omniscient's Pro plan, which has the call notes. The Email plan is $195 for five.
+The chart uses Omniscient's Pro plan, which includes call notes. The Email plan is $195 for five.
 
 ### 1. Unanet
 
 - **Best for:** Contractors who want growth and accounting connected
-- **Pricing:** You have to [ask for a quote](https://unanet.com/crm-for-government-contracting)
-- **What I like:** The go or no-go step is already in there
+- **Pricing:** [Quote only](https://unanet.com/crm-for-government-contracting)
 
-Unanet's CRM is made for government contractors, so you won't have to explain to it what a pursuit is.
+Unanet CRM is made for government contractors, so pursuits, go or no-go reviews and past performance are part of the product. If an IT support contract is due for renewal next fall, you'd add it to your pipeline, log meetings from Outlook and send a go or no-go form for approval. Past performance write-ups and résumés are stored in the same place for the proposal.
 
-Let's say an IT support contract comes up for renewal next fall. You'd add it to your pipeline, log your meetings from Outlook, and fill in a go or no-go form that your boss approves. If it's a go, your past performance write-ups and résumés are stored right there for the proposal.
+After an award, the details can carry over to Unanet's ERP, the system finance uses for timekeeping, project costs and invoices. That gives growth and finance the same figures to work from.
 
-Then, if you win, the details can carry on into Unanet's ERP. That's the system finance uses for timekeeping, project costs, and invoices. So the growth team and the finance team get to look at the same numbers. They'll still argue about them, but it's a start.
+Unanet's site says its GovCon ERP has reached FedRAMP Moderate Equivalency. The statement covers the ERP, so ask what applies to the CRM.
 
 Here are Unanet's main features:
 
@@ -105,33 +102,30 @@ Here are Unanet's main features:
 - **ERP connection:** carry a win over to projects and finance
 - **ProposalAI:** reads a solicitation, checks compliance, and drafts text
 
-Here are some things I like about Unanet:
+**Pros**
 
-- It's built around the way you already work
-- Go or no-go decisions get written down
-- The work continues in the same family of tools after an award
+- **Made for capture work:** You start with government stages and forms, so there's less to configure than in a general CRM.
+- **Recorded decisions:** Go or no-go approvals are saved, which helps you learn from past bids.
+- **Continues after the award:** Project and finance teams can pick up the same record.
 
-Here are some cons:
+**Cons**
 
-- There are no prices on the site
-- You'll get the most from it if finance uses Unanet as well
-- It's probably more than a ten-person company needs
+- **No public prices:** You need a sales conversation to find out whether it fits your budget.
+- **Best with Unanet's ERP:** You'll get less from it if finance uses another system.
+- **May be too much for a small firm:** A ten-person company is unlikely to need this level of process.
 
-Overall, this is the first demo I'd book if government contracts are your whole business. On security, Unanet's site says its GovCon ERP has reached FedRAMP Moderate Equivalency. That sentence is about the ERP, so ask what applies to the CRM.
+Unanet should be the first demo you book if government contracts are your main business and you manage several bids at a time. Companies chasing their first contract can start with HubSpot and revisit it later.
 
 ### 2. Deltek GovWin IQ
 
 - **Best for:** Hearing about programs before they're posted
-- **Pricing:** Its page says small business options start at less than $400 a month, and you ask for your own quote
-- **What I like:** Real analysts are behind it
+- **Pricing:** Small business options start at less than $400 a month, and you'll need a quote for your own price
 
-GovWin isn't really a CRM. I've included it because it answers the question that comes before the CRM: what should we be chasing?
+GovWin IQ is a market intelligence service. It isn't a CRM, but it answers an earlier question: which contracts should you pursue?
 
-Deltek has over 150 analysts who talk to government buyers and follow budgets. So you might read about a program while the agency is still deciding what it wants. That's the best time to say hello, because you can still be useful.
+Deltek has more than 150 analysts who talk to government buyers and follow budgets. You may learn about a program while the agency is still working out what it needs, which is a good time to introduce your company.
 
-It'll also suggest possible teaming partners. If a job needs cleared network engineers and you've only got two, that's a very good list to have.
-
-I'd run it next to one of the CRMs here. GovWin says what's coming, and your CRM says who you know there.
+It also suggests teaming partners. If a contract calls for cleared network engineers and you only have two, that helps you find a company to bid with. Most teams would use it beside a CRM, with GovWin tracking what's coming and the CRM recording who you know there.
 
 Here are GovWin IQ's main features:
 
@@ -145,31 +139,30 @@ Here are GovWin IQ's main features:
 - **Dela AI:** finds opportunities and sums up documents
 - **Proposals and task order alerts:** both are add-ons
 
-Here are some things I like about GovWin IQ:
+**Pros**
 
-- You hear about work early enough to do something about it
-- It covers state and local work too
-- There's a free, limited-time trial
+- **Earlier warning:** Coverage starts with budget signals, so you have time to shape your approach.
+- **Wide coverage:** It follows federal, state, local, education and Canadian opportunities.
+- **Free trial available:** You can check how well it covers your agencies before you buy.
 
-Here are some cons:
+**Cons**
 
-- You'll still want a CRM beside it
-- You need to talk to sales to get your price
-- It's very easy to follow 80 programs and chase none of them properly
+- **You still need a CRM:** It doesn't replace a record of your own meetings and decisions.
+- **Pricing takes a sales call:** The page only gives a starting figure for small businesses.
+- **Easy to track too much:** Following 80 programs leaves little time to pursue any of them well, so set limits.
 
-Overall, it's a strong choice once you know which agencies you want to work with. If you're brand new, spend some time with the free listings on SAM.gov first.
+GovWin IQ is worth the cost once you know which agencies you want to work with. If you're new to government contracting, start with the free listings on SAM.gov and add it when you're ready to plan further ahead.
 
 ### 3. Salesforce
 
 - **Best for:** Larger contractors with strict security needs
-- **Pricing:** Starter is $25 per user a month, Pro Suite is $100, billed yearly
-- **What I like:** There's a government version
+- **Pricing:** Starter is $25 per user a month, Pro Suite is $100, billed yearly. Government Cloud is quoted separately
 
-You can shape Salesforce into pretty much any capture process you can draw on a whiteboard. Agencies, primes, subs, vehicles, and task orders can all have their own records, linked however you want.
+Salesforce is a highly customizable CRM that can model almost any capture process. Agencies, primes, subs, contract vehicles and task orders can each have their own records, linked the way you need.
 
-The bigger reason to look at it is Government Cloud, a separate environment for the public sector and its contractors. Salesforce's page says Government Cloud Plus has a FedRAMP Class D authorization, which used to be called FedRAMP High. The page also says it can help customers meet CMMC requirements for CUI. CMMC is the Defense Department's cybersecurity standard for contractors.
+Its government version is the main reason to consider it. Government Cloud is a separate environment for the public sector and its contractors. Salesforce's page says Government Cloud Plus has a FedRAMP Class D authorization, formerly called FedRAMP High, and that it can help customers meet CMMC requirements for CUI. CMMC is the Defense Department's cybersecurity standard for contractors.
 
-There's a Defense version as well. Contractors can use it when they're directly supporting a Defense Department customer, but the page says they can't buy it for their own internal use.
+There's also a Defense version. Contractors can use it when they directly support a Defense Department customer, but the page says they can't buy it for their own internal use.
 
 Here are Salesforce's main features:
 
@@ -182,31 +175,30 @@ Here are Salesforce's main features:
 - **API access:** a paid extra on Pro Suite
 - **Deal scoring and call insights:** from Core, at $195 a user
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- There's a clear path if you'll handle sensitive data
-- You can model any structure, however odd
-- It has room for a growth team of 50
+- **A route for sensitive data:** Government Cloud is documented for contractors who handle CUI.
+- **Flexible records:** You can represent complex teaming arrangements and contract vehicles.
+- **Scales with your team:** It can support a growth team of 50 as well as five.
 
-Here are some cons:
+**Cons**
 
-- You'll need an administrator, and that person costs more than the licenses
-- The prices above are for the regular version, so ask for a Government Cloud quote
-- It takes months to get right
+- **Needs an administrator:** Plan for that person's time as well as the licenses.
+- **Government pricing isn't shown:** The figures above are for the regular version.
+- **Long setup:** Building a capture process and training people can take months.
 
-Overall, it makes sense if you're past a hundred people or your contracts demand it. Five people on Pro Suite pay $500 a month before any of the setup.
+Salesforce makes sense if you have more than a hundred people or your contracts call for a government environment. Five people on Pro Suite pay $500 a month before setup. For a small contractor without CUI, HubSpot or monday CRM will be quicker and cheaper.
 
 ### 4. Microsoft Dynamics 365
 
 - **Best for:** Companies that already run on Microsoft
 - **Pricing:** Sales Professional is $65 per user a month, Enterprise is $105, both paid yearly
-- **What I like:** Your IT team already knows the login screen
 
-If your company uses Outlook, Teams, and SharePoint, someone in IT has already spent a long year getting all of that approved. Dynamics comes from the same family, which makes for a much shorter meeting.
+Dynamics 365 Sales is Microsoft's CRM. If your company uses Outlook, Teams and SharePoint, it fits with accounts and security policies your IT team already manages.
 
-Microsoft has government versions too. Its documentation lists Dynamics 365 Sales, both Enterprise and Professional, in three government environments called GCC, GCC High, and DoD. It says the government service was granted a FedRAMP High provisional authorization in 2018, and that customer content is stored in the US. Private companies can qualify if they're serving a government customer or hold data that falls under those rules.
+Its government versions are documented in detail. Microsoft lists Dynamics 365 Sales, both Enterprise and Professional, in three government environments: GCC, GCC High and DoD. It says the service was granted a FedRAMP High provisional authorization in 2018, and that customer content is stored in the US. Private companies can qualify if they serve a government customer or hold data covered by those rules.
 
-As a CRM, it's a bit stiff on the first day. I'd have a partner set up the six stages from earlier, and then I'd leave it alone.
+The product takes some learning. A Microsoft partner can set up the stages from the table above, and it's best to keep the first version simple.
 
 Here are Dynamics 365's main features:
 
@@ -219,31 +211,28 @@ Here are Dynamics 365's main features:
 - **Lead and deal scoring:** 1,500 records a month on Enterprise, and no limit on Premium
 - **Conversation intelligence:** insights from your sales calls, limited on Enterprise
 
-Here are some things I like about Dynamics 365:
+**Pros**
 
-- It fits with the Microsoft tools you already have
-- "Who knows whom" can show which coworker has met the contracting officer, on Enterprise
-- The government versions are documented in detail
+- **Fits Microsoft offices:** Reps can use it beside Outlook and Teams.
+- **Shows existing connections:** On Enterprise, "Who knows whom" can reveal which coworker has met a contracting officer.
+- **Clear government documentation:** You can check eligibility and coverage before you speak to sales.
 
-Here are some cons:
+**Cons**
 
-- Copilot and forecasting start on Enterprise
-- You'll probably need a partner to set it up
-- Government versions are bought through Microsoft's licensing channels, so ask for that price
+- **Enterprise for the useful extras:** Copilot and forecasting start there, at $105 a user.
+- **Setup usually needs a partner:** Include that fee in your budget.
+- **Separate government purchase:** Those versions are sold through Microsoft's licensing channels at a price you have to request.
 
-Overall, pick this if IT has the final say and you're a Microsoft company. That's $325 a month for five people on Professional, or $525 on Enterprise.
+Dynamics 365 is the natural option for a Microsoft company where IT leads the decision. Five people pay $325 a month on Professional or $525 on Enterprise. If you use Google Workspace, you'd lose much of its advantage.
 
 ### 5. HubSpot
 
 - **Best for:** Small companies going after their first contracts
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** You can start this afternoon
 
-Maybe you've just got your small business certification. You have one good subcontract, a capability statement you're proud of, and a stack of cards from matchmaking events.
+HubSpot is a general CRM with a capable free version. For a newly certified small business with one subcontract and a few agency contacts, that may be enough for the first year.
 
-You don't need capture software yet. You need to remember the small business liaison at every agency you've met, and to write to them again before they forget you.
-
-HubSpot's free plan does that. Rename the stages, add a field for the agency, and make a task to check in every three months. That's it.
+Rename the deal stages, add a field for the agency, and create a task to contact each small business liaison every three months. That gives you a simple system for staying in touch while you build past performance.
 
 Here are HubSpot's main features:
 
@@ -257,39 +246,36 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- It's free for two people
-- You can learn it without a training day
-- Your whole email history with someone is on their page
+- **Free for two people:** You can put the budget toward certifications and travel first.
+- **Quick to start:** Basic stages and tasks can be set up in an afternoon.
+- **Complete email history:** Past messages with a contact are saved on their page.
 
-Here are some cons:
+**Cons**
 
-- You'll be adding all the government parts yourself
-- Automatic follow-ups need Professional, from $100 a seat plus $1,500 for onboarding
-- I'd keep sensitive information out of it
+- **No government features:** You'll add stages, fields and go or no-go steps yourself.
+- **Automation costs more:** Sequences need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
+- **Not the place for CUI:** Keep it to names, dates and general notes unless your security officer says otherwise.
 
-Overall, it's a great first CRM for a small contractor. If you outgrow it in three years, that means you've won some work.
+HubSpot is the best starting point for a small contractor. Five people pay $100 a month on Starter. When you have more than about ten bids open at once, or finance needs the same data, compare it with Unanet.
 
 ### 6. Omniscient
 
 - **Best for:** Meeting primes and teaming partners
-- **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** It finds the right person at a prime for you
+- **Pricing:** Starts at $39 per seat a month, billed yearly. Call notes are on Pro, at $139
 
-A lot of small companies get into government work through a prime. Primes often need small businesses on their team, but first they have to know you exist. So who runs partnerships at the 30 primes in your field?
+[Omniscient](/) is an agentic CRM that finds companies and people to sell to. For a contractor, that means introductions to primes. Many need small businesses on their teams, and the hard part is finding out who manages those partnerships.
 
-That's where [Omniscient](/) can help. You describe who you're after, like "people who manage small business partnerships at defense contractors in Virginia," and Otto, our AI agent, [finds people who match](/product/find-leads/) and their verified work emails. It writes a first note about what you do and follows up until they answer.
+You describe who you're looking for, such as "people who manage small business partnerships at defense contractors in Virginia". Otto, its AI agent, [finds people who match](/product/find-leads/) with verified work emails, writes a short introduction and follows up until they answer.
 
 You can also search LinkedIn yourself and save people from the results, up to 10 in one click:
 
-![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Pick the people you want and save them together")
+![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Choose the people you want and save them together")
 
-Then there's the remembering part. On Pro, Omniscient [writes up your calls](/product/meetings/), with the next steps at the bottom:
+On Pro, Omniscient [writes up your calls](/product/meetings/) and lists the next steps. If a prime needs a second supplier nine months from now, you can [ask Otto](/product/ask-ai/) what they told you in the spring.
 
-![Notes and next steps after a call, in Omniscient](/assets/blog/product/call-notes.webp "What you learned, and who's doing what next")
-
-So nine months from now, when Karen's program needs a second supplier for cabling, you can ask Otto what she told you in the spring.
+![Notes and next steps after a call, in Omniscient](/assets/blog/product/call-notes.webp "What was learned on the call, and who does what next")
 
 Here are Omniscient's main features:
 
@@ -311,19 +297,20 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- It gives you a list of people to meet at primes
-- Follow-ups go out by themselves, so nobody has to remember them
-- You can [ask what someone said](/product/ask-ai/) and see the source, on Pro
+- **Finds partnership contacts:** You can list the right people at 30 primes without researching each one.
+- **Consistent follow-up:** Messages go out on schedule, which helps when your team is busy with a proposal.
+- **Useful long-term memory:** On Pro, answers about past conversations show the email or call they came from.
 
-Here are some cons:
+**Cons**
 
-- It doesn't find bids or read solicitations
-- It has no compliance features for government work, so keep CUI out of it
-- Call notes are on Pro, at $139 a seat
+- **No bid search:** It doesn't find opportunities or read solicitations.
+- **No government compliance features:** Keep CUI out of it.
+- **Call notes need Pro:** That's $100 more per seat than Email.
+- **General sales stages:** You'll rename them for capture work, as with HubSpot.
 
-Overall, use this if your way in is through partners. It's $195 a month for five on Email, and $695 on Pro. If you're writing big proposals every month, get Unanet first and think about us later.
+Omniscient fits small contractors who win work through partners. Five people pay $195 a month on Email or $695 on Pro. If you write large proposals every month, Unanet should come first.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-government-contractors&start=crm
@@ -331,15 +318,12 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 7. monday CRM
 
-- **Best for:** The 30 days after the RFP comes out
+- **Best for:** Managing the proposal once the RFP is out
 - **Pricing:** Basic is $12 per seat a month, billed yearly
-- **What I like:** Everyone can see what's due and who has it
 
-The RFP is out. Priya has the technical section, Dan is collecting past performance, and pricing is due on the 14th. Someone needs to get a signature from a partner who's on vacation.
+monday CRM is built on flexible boards, which makes it especially good for proposal deadlines. You can keep one board for all your pursuits and create another for each live proposal, with a row for every section, an owner and a due date.
 
-monday is really good at that kind of month. I'd keep one board for all your pursuits, and make a new one for each live proposal with a row for every section, an owner, and a date.
-
-After the first proposal, copy the board. You'll already have the steps you forgot last time.
+Everyone can see that the technical section is under way, pricing is due on the 14th and a partner still needs to sign. When the bid is submitted, copy the board as a starting point for the next one.
 
 Here are monday CRM's main features:
 
@@ -351,64 +335,64 @@ Here are monday CRM's main features:
 - **Email sequences and mass emails:** from Pro
 - **24/7 support:** on every plan
 
-Here are some things I like about monday CRM:
+**Pros**
 
-- It handles the pursuit and the proposal work
-- People outside the growth team can view it for free
-- Seats come in packs, and five is one of them
+- **Pursuits and proposals together:** You can move from the pipeline to the task list without changing tools.
+- **Free viewers:** Subject experts outside the growth team can check progress at no cost.
+- **Seats available in fives:** A growth team of five doesn't pay for unused seats.
 
-Here are some cons:
+**Cons**
 
-- Basic is limited to 1,000 active contacts and deals
-- Two-way email starts on Standard, at $17 a seat
-- You'll be building the government parts yourself
+- **Limits on Basic:** It holds 1,000 active contacts and deals.
+- **Email needs Standard:** Two-way sync starts at $17 a seat.
+- **No ready-made govcon setup:** You'll build the stages, fields and templates.
 
-Overall, five people pay $60 a month, so it's an easy thing to try on your next bid. It's better at deadlines than at relationships.
+monday CRM is an affordable way to organize your next bid, at $60 a month for five people. It's stronger on deadlines than on long relationships, so a team focused on agency contacts may prefer HubSpot.
 
 ## How to decide whether to bid
 
-A losing proposal takes as much work as a winning one. So before anyone opens a template, sit down for ten minutes and go through this:
+A losing proposal takes as much work as a winning one. Before anyone starts writing, spend ten minutes on these questions:
 
 ```graphic
 kind: rows
-# Five questions, ten minutes
-> Three weak answers, and you skip this one
-Did we know about it before the notice? | [+ Good sign] | If you didn't, somebody else probably did
-Has the customer met us? | [+ Good sign] | Being on the same webinar doesn't count
-Can we name the company to beat? | [~ Find out] | There's nearly always one
-Do we have past work like this? | [- No? Team up] | You could be somebody's sub this time
-Would we be happy to win it? | [- Be honest] | Staffing it starts the next day
+# Five questions to answer before you bid
+> With three weak answers, pass on this one
+Did we know about it before the notice? | [+ Good sign] | If you didn't, a competitor may have a head start
+Has the customer met us? | [+ Good sign] | Count real conversations, rather than webinars
+Can we name the company to beat? | [~ Find out] | There's often one doing the work today
+Do we have past work like this? | [- No? Team up] | You could be a sub on this one
+Would we be happy to win it? | [- Be honest] | Check that you could staff it
 ```
 
-Let's try it on an example. Say a county wants a help desk for 400 employees, and you heard about it this morning.
+Here's how it works in practice. Say a county wants a help desk for 400 employees, and you heard about it this morning. Nobody there has met you, and you don't know who runs the help desk today. On the positive side, you've done similar work and would like to win it.
 
-You didn't know about it, nobody there has met you, and you've no idea who runs the help desk today. You've done similar work, though, and you'd love to win it.
+That's three weak answers, so passing on the prime bid is sensible. You could still find out who holds the contract now and ask whether they need a sub. It takes one 20-minute call, and it could lead to the same work with far less writing.
 
-That's three weak answers, so I'd pass on bidding as a prime. But I'd find out who has the contract now, and ask if they need a sub. That's a 20-minute call, and it could turn into the same work with a lot less typing.
-
-Whatever you decide, write the answers on the deal. After ten bids, compare them with what you won. You'll find out which question matters most at your company.
+Record the answers on the deal either way. After ten bids, compare them with your results, and you'll learn which question matters most for your company.
 
 ## What to write down after every meeting
 
-This is the habit that gets you to "how was the soccer final?" It takes about two minutes in the parking lot:
+A two-minute note right after a meeting gives the next person what they need, even a year later:
 
 - **Who was there, and what they care about.** "Worried the current contractor is slow to answer tickets."
 - **Dates.** "Budget decided in June. Wants a draft out by fall."
 - **Who else to meet.** "Said to talk to Luis in operations."
-- **One human thing.** "Training for a half marathon."
+- **Something personal they mentioned.** "Training for a half marathon."
 - **When you'll be in touch again, and why.** "Send the ticket report example by Friday."
 
-Keep it to things you'd be comfortable with them reading. And leave out anything controlled or anything you weren't supposed to hear.
+Only write what you'd be comfortable with them reading, and leave out anything controlled or anything you weren't meant to hear.
 
 ## Which CRM is best for government contractors?
 
-If government work is all you do, book a demo with Unanet and look at GovWin to find programs early. If you're a Microsoft company, start with Dynamics 365. If your contracts involve sensitive data, compare the government versions from Salesforce and Microsoft with your security officer in the room.
+If government work is your whole business, book a demo with Unanet and consider GovWin IQ for early notice of programs. Microsoft companies should start with Dynamics 365. If your contracts involve sensitive data, compare the government versions from Salesforce and Microsoft together with your security officer.
 
-If you're going after your first contract, get HubSpot's free plan and spend the money on travel instead. For getting proposals out the door, monday CRM is cheap and clear.
+For a first contract, HubSpot's free plan is enough. monday CRM is a low-cost way to manage proposals.
 
-And if you mostly need introductions to primes, try [Omniscient](/). The program manager by the door is up to you, but we can help with the 30 people you'd like to meet next.
+If you mostly need introductions to primes, try [Omniscient](/) and build a list of the 30 you'd like to meet.
 
-Here are a couple more posts you might like:
+Start by adding every agency contact you already have, along with the date you last spoke. That list alone will show you which relationships to renew this month.
+
+For more detail on one of these options, read:
 
 - [Salesforce pricing](/blog/salesforce-pricing/)
 - [Salesforce review](/blog/salesforce-review/)

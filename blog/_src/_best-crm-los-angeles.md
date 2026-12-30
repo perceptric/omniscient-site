@@ -11,39 +11,41 @@ summary: "The 8 best CRMs for Los Angeles businesses, matched to the kind of wor
 
 # 8 Best CRMs for Los Angeles Businesses in 2027
 
-Ask anyone in LA how far away something is, and they won't tell you in miles. They'll say, "Forty minutes. Well, now? Ninety."
+A trailer editor in Burbank and a solar company in Van Nuys both need a CRM, and they need very different ones. The best choice for your Los Angeles business depends on how customers reach you, how your work comes in and how many people will use it.
 
-Choosing a CRM here works about the same way. The honest answer to "which one's best?" is "depends where you're coming from." A trailer editor in Burbank and a solar company in Van Nuys are both LA businesses, and they need completely different things from the same kind of software.
+This guide matches 8 CRMs to the kinds of businesses you'll find across LA. Each review covers the main features, the pros and cons, and the monthly price for a team of five. At the end, there's a simple way to plan sales visits by area so you spend less time in traffic.
 
-A CRM, by the way, is just the place where you keep your customers, your conversations with them, and the jobs you're hoping to win.
+For a quick answer:
 
-Below, I'll go over the 8 best CRMs for LA businesses, who each one suits, and what five people would pay. At the end there's also a free trick for planning your sales visits so you spend less of your life on the 405.
+- **Copper** if your team works in Gmail and Google Drive
+- **Kommo** if customers message you on Instagram or WhatsApp
+- **Close** if you win jobs by phone
 
-One thing before we start: number three on this list, Omniscient, is made by us. It's a good fit for some LA companies and a poor one for others, and I'll say which is which.
+New to these tools? A CRM is where you keep your customers, your conversations with them and the jobs you hope to win.
 
 ## What to look for in a CRM for an LA business
 
-No CRM is built just for Los Angeles, and I'd be a little suspicious of one that said it was. But a few things do matter more here than in most places:
+None of these products is made only for Los Angeles, and you don't need one that is. A few things do matter more here than in many other cities:
 
-- **Where your customers talk to you:** Is it email, the phone, or Instagram at 11 at night? This one question rules out half the list.
-- **Keeping track of who knows whom:** So much work here comes from someone who met someone on a job. You want those connections written down.
-- **A decent phone app:** You'll be updating this from a parking garage.
-- **What happens in the quiet months:** Lots of LA work comes in waves. Some CRMs only store the clients you have, and some help you find the next ones.
-- **The price for everybody:** Five seats on the plan you need can cost a lot more than the number on the homepage.
+- **Where customers contact you:** Email, phone and Instagram call for different tools. Answering this one question will remove about half the list.
+- **Referrals and connections:** In production, design and construction, a lot of work comes through people you've met on past jobs. You'll want those links recorded.
+- **A good phone app:** You'll often update records between visits and away from your desk.
+- **Quiet months:** Much LA work comes in waves. Some CRMs only store your existing clients, and others help you find new ones.
+- **The price for everyone:** Five seats on the plan you need can cost far more than the lowest price on the website.
 
-If you'd rather skip straight to your own trade, here's my quick version:
+If you'd like to begin with your own trade, use this table:
 
 ```graphic
 kind: rows
-# Find your people
-> The first tool I'd look at, and why
+# A CRM for each kind of LA business
+> The first tool to look at, and why
 Production and post, Burbank | [= Copper] | Your work is in Gmail and Google Drive
 Brands and shops, Fairfax | [= Kommo] | Customers send you messages
-Agencies and studios, Culver City | [= Omniscient] | You need the next client lined up
-Startups, Santa Monica | [= Attio] | How you sell keeps changing
+Agencies and studios, Culver City | [= Omniscient] | You need a steady flow of new clients
+Startups, Santa Monica | [= Attio] | The way you sell is still changing
 Solar and remodeling, the Valley | [= Close] | You win jobs on the phone
 Import and wholesale, Vernon | [= Pipedrive] | Every order goes through the same stages
-Family businesses, anywhere | [= Less Annoying CRM] | It has to work for everybody
+Family businesses, anywhere | [= Less Annoying CRM] | It's simple enough for everyone to use
 Clinics, gyms and schools | [= HubSpot] | You pay for ads and want to know what they bring in
 ```
 
@@ -65,19 +67,18 @@ HubSpot | hubspot.com | Clinics, gyms | [$100](https://www.hubspot.com/products/
 
 ![Monthly price for a team of five in Los Angeles: Less Annoying CRM $75, HubSpot $100, Copper $115, Kommo $125, Close $175, Attio $180, Omniscient $195](/assets/blog/best-crm-los-angeles/team-of-five.svg)
 
-Those are the cheapest plans that hold five people, billed yearly wherever that's an option. A few of these get pricier once you want the good parts, so I'll point that out as we go.
+These are the lowest plans that hold five people, billed yearly wherever that's an option. Several tools keep important features for a higher plan, and each review says where that applies.
 
 ### 1. Copper
 
 - **Best for:** Production companies and post houses that use Google Workspace
 - **Pricing:** Basic is $23 per seat a month, Professional is $59, billed yearly
-- **What I like:** It feels like part of Gmail
 
-Say you cut a trailer for a producer in 2024. She has a new show now, and she writes to ask if you're free in May. The editor who worked with her has moved to Atlanta, so who remembers what she was like to work with?
+Copper is a CRM that works inside Gmail. When a client emails, you can see their history beside the message, including past jobs, notes and files from Google Drive.
 
-With Copper, you'd open her email and see the history right beside it. Her earlier job, the files in Google Drive, and the notes about how she likes three options and picks the first one.
+That's valuable when people move between projects. If a producer you worked with in 2024 writes about a new show, anyone on your team can see what you did for her and how she likes to work, even if the person who ran that job has left.
 
-You can also keep a second board for the work itself once a job is sold. Rough cut, notes, more notes, final, final_v2. (We've all met final_v2.)
+Once a job is sold, you can track the work on a second board, with stages such as rough cut, client notes and final delivery.
 
 Here are Copper's main features:
 
@@ -93,31 +94,30 @@ Here are Copper's main features:
 - **Reports:** activity and pipeline reports from Professional, and custom ones on Business
 - **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
 
-Here are some things I like about Copper:
+**Pros**
 
-- You stay in Gmail, so there's very little to learn
-- Emails, files, and people are in one place
-- You can track the project after you've won it
+- **Little to learn:** Your team keeps working in Gmail, with the CRM alongside.
+- **Files and people linked:** Drive documents stay connected to the client they belong to.
+- **Covers delivery too:** You can follow a project after it's won, without a second tool.
 
-Here are some cons:
+**Cons**
 
-- It's made for Google, so it's a poor match for an Outlook office
-- Marking jobs as won or lost starts on Professional
-- Basic stops at 2,500 contacts
+- **Needs Google Workspace:** An office on Outlook won't benefit from it.
+- **Sales tracking costs more:** Marking jobs as won or lost starts on Professional.
+- **Contact limit on Basic:** It stops at 2,500, which an established studio may already exceed.
 
-Overall, this is my pick for a small production company that already does everything in Google. I'd plan on Professional, which comes to $295 a month for five people. Knowing which jobs you won is kind of the point.
+Copper is a strong fit for a small production company that runs on Google. Budget for Professional, at $295 a month for five people, so you can see which jobs you win. Basic is $115 and works if you mainly want shared contact history.
 
 ### 2. Kommo
 
 - **Best for:** Brands and shops that sell through messages
 - **Pricing:** Base is $25 per user a month, paid at least six months at a time
-- **What I like:** Instagram, TikTok, and WhatsApp land in one inbox
 
-You post a new hoodie on a Thursday night. By midnight there are 40 comments, and 31 of them say "size L??"
+Kommo is a CRM for businesses that sell in chat. Messages from Instagram, TikTok, WhatsApp and Messenger arrive in one inbox, and each conversation can become a sale you track.
 
-Kommo is made for that night. It can spot a word in a comment and send that person a private message by itself, so someone who asks about a size gets an answer while you're asleep. In the morning, your whole team works from the same inbox, and each chat can turn into a sale you're tracking.
+It's especially helpful after a product launch. If a post gets 40 comments overnight and 31 of them ask about sizes, Kommo can recognize the word and send each person a private message automatically.
 
-A shared inbox is handy in this city for another reason. If a customer writes in Spanish or Korean, whoever speaks it can pick up the chat, and nobody has to pass a phone around.
+The shared inbox also helps in a multilingual city. When a customer writes in Spanish or Korean, whoever speaks the language can take the conversation.
 
 Here are Kommo's main features:
 
@@ -132,37 +132,36 @@ Here are Kommo's main features:
 - **Booking page:** from Pro
 - **Ad audiences and campaign results:** from Pro
 
-Here are some things I like about Kommo:
+**Pros**
 
-- It's built around the way shoppers already contact you
-- The whole team can answer from one place
-- The AI basics come with the cheapest plan
+- **Works where shoppers write to you:** Comments, story mentions and direct messages are all covered.
+- **Shared team inbox:** Anyone can pick up a chat and see what's been said.
+- **AI help on every plan:** Suggested replies and summaries are included from Base.
 
-Here are some cons:
+**Cons**
 
-- You can't pay month by month, so five people on Base is $750 up front
-- Bots need Advanced, at $35 per user
-- If your deals happen over long email threads, it's an odd fit
+- **Six-month minimum:** Five people on Base pay $750 up front.
+- **Bots need Advanced:** Building your own costs $35 per user.
+- **Weak fit for email sales:** Businesses that close deals over long email threads should look elsewhere.
 
-Overall, go with Kommo if your store is basically your Instagram. If you only get two or three messages a day, the regular Instagram app is fine for now.
+Kommo is the best option here if most of your sales begin on Instagram or WhatsApp. Five people pay the equivalent of $125 a month. If you only receive a few messages a day, the standard Instagram app will do until the volume grows.
 
 ### 3. Omniscient
 
-- **Best for:** Agencies and studios that need their next client
-- **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** It looks for clients while you're busy with the ones you have
+- **Best for:** Agencies and studios that need a steady flow of clients
+- **Pricing:** Starts at $39 per seat a month, billed yearly. Call notes and Ask Otto are on Pro, at $139
 
-If you run a creative agency, you probably know this pattern. A big job comes in, all five of you work on it for two months, and it turns out great. Then you deliver it, look up, and there's nothing on the calendar for March.
+[Omniscient](/) is an agentic CRM for businesses that sell to other businesses. It addresses a common agency problem: when a big project takes everyone's time, nobody looks for the next one, and the following months are empty.
 
-[Omniscient](/) is our CRM, and filling that gap is what it does best. You [describe who you'd like to work with](/product/find-leads/), something like "marketing leads at beverage brands in California with 20 to 200 people." Otto, the AI agent inside it, comes back with a list of people and their verified work emails. In the example below, someone's looking for logistics companies:
+You [describe who you'd like to work with](/product/find-leads/), for example "marketing leads at beverage brands in California with 20 to 200 people". Otto, its AI agent, returns a list of people with verified work emails. This example shows a search for logistics companies:
 
-![Otto finding companies that match a description in Omniscient](/assets/blog/product/otto-find-leads.webp "One sentence in, a list of people out")
+![Otto finding companies that match a description in Omniscient](/assets/blog/product/otto-find-leads.webp "A list of people from one sentence")
 
-Then it writes the first email and the follow-ups. They go out from your own mailbox, and they stop when someone answers. So the search keeps going while you're on set.
+Otto then writes the first email and the follow-ups. They're sent from your own mailbox and stop when someone answers, so the search continues while you're working on a project.
 
-There's a nice trick for creative work, too. When a post about your kind of work gets comments on LinkedIn, our Chrome extension lets you save the people who wrote them, up to 10 in one click:
+LinkedIn is another source of leads for creative work. When a post in your field gets comments, the Chrome extension can save the people who wrote them, up to 10 in one click:
 
-![People who commented on a LinkedIn post, listed in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "Everyone who commented, ready to save")
+![People who commented on a LinkedIn post, listed in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "Commenters on a LinkedIn post, ready to save")
 
 Here are Omniscient's main features:
 
@@ -184,19 +183,20 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- One seat covers finding people, emailing them, and tracking the deal
-- 750 verified contacts a month come with the first plan
-- On Pro, you can [ask Otto](/product/ask-ai/) what a client said and see the email or call it came from
+- **Search, outreach and deals in one seat:** You don't need a separate lead database or email tool.
+- **Contacts on the first plan:** Email includes 750 verified contacts a month per seat.
+- **Answers with a source:** On Pro, you can [ask Otto](/product/ask-ai/) what a client said and open the email or call it came from.
 
-Here are some cons:
+**Cons**
 
-- There's no Instagram inbox, so Kommo is better for shops
-- There's no built-in phone dialer, so Close is better for calling homeowners
-- Call notes and asking Otto start on Pro, at $139
+- **No Instagram inbox:** Kommo is better for shops that sell through messages.
+- **No phone dialer:** Close is better for calling homeowners.
+- **Meeting features need Pro:** Call notes and Ask Otto cost $139 a seat.
+- **Business contacts only:** It finds people at companies, so it won't reach shoppers or homeowners.
 
-Overall, choose this if you sell to other businesses and want fewer empty months. Five people pay $195 a month on Email or $695 on Pro. If your customers are shoppers or homeowners, pick another one from this list, because we find people at companies.
+Omniscient is a good investment for an agency or studio with uneven months. Five people pay $195 a month on Email or $695 on Pro. If your customers are consumers, one of the other seven will serve you better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-los-angeles&start=crm
@@ -204,15 +204,12 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 4. Attio
 
-- **Best for:** Startups between Santa Monica and Playa Vista
-- **Pricing:** Free for three seats, then Plus is $40 a month with one seat and $35 for each extra one
-- **What I like:** You can rebuild it when your plans change
+- **Best for:** Startups that are still working out who they sell to
+- **Pricing:** Free for three seats, then Plus is $40 a month with one seat and $35 for each extra one, billed yearly
 
-Say you sold your app to gyms in the spring. By fall you're selling to hotels, and "membership size" has become "number of rooms." That's a normal year for a startup.
+Attio is a flexible CRM that you can restructure yourself. Say you sold to gyms in the spring and hotels by the fall. You'd change "membership size" to "number of rooms", adjust your stages and carry on, usually without a consultant or a dedicated administrator.
 
-In Attio, you change the fields and stages yourself in an afternoon. You don't need a consultant, and you don't need to hire someone whose whole job is the CRM.
-
-It also happens to be a very good-looking piece of software. I know that shouldn't matter. But this is LA, so it's going in the review.
+It also saves typing. Contacts and companies are created from your email and calendar, and basic company details are filled in for you.
 
 Here are Attio's main features:
 
@@ -226,31 +223,28 @@ Here are Attio's main features:
 - **Sequences:** automated outreach, from Pro
 - **Call intelligence:** recording and notes for your calls, from Pro
 
-Here are some things I like about Attio:
+**Pros**
 
-- Contacts show up from your email by themselves
-- It's free for the first three people
-- It's easy to change later
+- **Adapts as you change:** Fields and stages can be edited at any time by your own team.
+- **Less data entry:** New contacts appear from your inbox with company details attached.
+- **Free for three seats:** Founders can use it before they have a budget.
 
-Here are some cons:
+**Cons**
 
-- Making your own types of records starts on Pro, at $100 a month with one seat
-- You start with a pretty blank page
-- The free plan only shows your teammates the subject lines of your emails
+- **Custom objects need Pro:** Creating your own record types starts at $100 a month with one seat.
+- **An empty start:** You have to decide on a structure before it's useful.
+- **Limited sharing on Free:** Teammates only see the subject lines of your emails.
 
-Overall, it's a great choice for a startup that's still working out who it sells to. Five people pay $180 a month on Plus, and three founders can start for nothing.
+Attio is an excellent match for an early startup with someone who enjoys setting up tools. Five people pay $180 a month on Plus. If your process is already settled, Pipedrive takes less planning.
 
 ### 5. Close
 
-- **Best for:** Solar, roofing, and remodeling teams in the Valley
+- **Best for:** Solar, roofing, and remodeling teams that sell by phone
 - **Pricing:** Essentials is $35 per user a month, billed yearly, with calls on top
-- **What I like:** The phone is part of the CRM
 
-When a homeowner fills in three quote forms on a Sunday, the job often goes to whoever calls back first and sounds like a normal person.
+Close is a CRM with calling and texting built in. The customer's details, past conversations and quote are on the screen you dial from, so anyone on the team can answer when that person rings back.
 
-Close lets you call and text from the same screen where the customer's details are. The next time that homeowner rings, anyone on the team can see what was said and what you quoted for the roof.
-
-Calling also makes a lot of sense here. In the time it takes to drive from Van Nuys to Long Beach and find parking, you could talk to a dozen people.
+This suits home services well. Homeowners often ask several companies for a quote on the same day, and a fast, informed call improves your chances. Phone sales also save long drives across the city for jobs that won't go ahead.
 
 Here are Close's main features:
 
@@ -264,31 +258,30 @@ Here are Close's main features:
 - **Unlimited users and leads:** from Essentials
 - **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
 
-Here are some things I like about Close:
+**Pros**
 
-- Calls, texts, and notes are on one page
-- The Power Dialer goes through your list so you don't have to dial
-- They'll move your data over for free
+- **Everything on one page:** Calls, texts and notes sit together in time order.
+- **Faster calling:** The Power Dialer works through a list, so reps don't dial by hand.
+- **Free migration:** Close will move your data from HubSpot, Salesforce or Pipedrive.
 
-Here are some cons:
+**Cons**
 
-- Minutes, texts, and phone numbers are billed on top of the seat
-- The Power Dialer and automatic follow-ups need Growth, at $99
-- You'd be paying for a phone system you don't use if your team mostly emails
+- **Usage is extra:** Minutes, texts and phone numbers are billed on top of each seat.
+- **Growth is a big step:** The Power Dialer and automatic follow-ups cost $99 a user.
+- **Poor value for email teams:** You'd pay for a phone system that goes unused.
 
-Overall, this is the one for a team that sells by phone. Start with Essentials, which is $175 a month for five plus calls, and move up when the list gets too long to dial by hand.
+Close is the right choice for a team that spends its day on calls. Five people start at $175 a month on Essentials, plus call charges, or $495 on Growth. If most of your customers prefer to message you, compare Kommo.
 
 ### 6. Pipedrive
 
 - **Best for:** Importers and wholesalers
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** You can see which orders are stuck
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-If you import ceramics through the port, every order goes on the same little trip. Sample sent, price agreed, deposit paid, container on the water, container somewhere, container found.
+Pipedrive is a visual sales CRM, and it works well when every order follows the same route. An importer might use stages such as sample sent, price agreed, deposit paid, in transit and delivered.
 
-Pipedrive turns that into a board with a column for each step. You drag the order along as things happen. If one has been sitting in the same column too long, it can turn red, and you know who to call before the restaurant calls you.
+You drag each order along the board as it progresses. If one stays in a stage too long, it can turn red, which prompts you to call before the customer does.
 
-I'd also add a date for when each customer will probably run out. Calling a café the week before it needs plates makes you look like a genius.
+For repeat business, add a date for when each customer is likely to run out, and contact them a week or two ahead.
 
 Here are Pipedrive's main features:
 
@@ -303,29 +296,28 @@ Here are Pipedrive's main features:
 - **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
 - **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- The board makes sense the first time you see it
-- Slow orders stand out
-- The phone app works offline, which is useful in a warehouse
+- **Clear from the first day:** The board shows each order's stage without any training material.
+- **Delays are visible:** Orders that haven't moved are highlighted once you turn the setting on.
+- **Offline mobile app:** You can update an order in a warehouse with no signal.
 
-Here are some cons:
+**Cons**
 
-- There's no free plan, only a 14-day trial
-- Email sync and automations start on Growth
-- It isn't inventory software, so stock and shipping stay somewhere else
+- **No free plan:** After the trial, you need to pay for every seat.
+- **Growth is the practical minimum:** Email sync and automations start there.
+- **No inventory tools:** Stock and shipping need separate software.
 
-Overall, it's a solid pick when your sales go through clear steps. I couldn't confirm the prices because its page blocks automated readers, so have a look before you do the math.
+Pipedrive is a dependable option for sales with clear, repeated steps. Check the price of five seats on Growth, since most teams will want email sync. Shops that sell one item at a time through chat should look at Kommo.
 
 ### 7. Less Annoying CRM
 
 - **Best for:** Family businesses
 - **Pricing:** $15 per user a month, plus tax
-- **What I like:** There's one plan, and everything is in it
 
-Think of a print shop in Boyle Heights, or a caterer in Torrance where three people take orders and one of them is your aunt. You don't need "a platform." You need to know who to call back today.
+Less Annoying CRM is made for small teams that want something simple. It has one plan and one page for each customer, with notes, emails and meetings together. Every morning, you get an email listing who to call back.
 
-Less Annoying CRM sends you an email every morning with that list. Each customer has one page with your notes, emails, and meetings. And if your aunt gets stuck, she can call them. A person helps her, for free.
+It suits a print shop, caterer or similar business where several people take orders and not everyone is comfortable with software. If someone gets stuck, phone support is free.
 
 Here are Less Annoying CRM's main features:
 
@@ -340,29 +332,27 @@ Here are Less Annoying CRM's main features:
 - **Integrations:** Mailchimp and Zapier
 - **Mobile app:** for iPhone and Android
 
-Here are some things I like about Less Annoying CRM:
+**Pros**
 
-- The bill is easy to guess: people times $15
-- You get phone support even during the trial
-- You can cancel whenever you like
+- **Predictable cost:** You multiply the number of people by $15, and nothing is held back for a higher plan.
+- **Help by phone:** Support is available to everyone, including during the trial.
+- **Easy to leave:** You can cancel at any time.
 
-Here are some cons:
+**Cons**
 
-- Its feature page doesn't mention Instagram or WhatsApp
-- It's light on automatic follow-ups
-- It won't win any design awards
+- **No social messaging listed:** Its feature page doesn't mention Instagram or WhatsApp.
+- **Little automation:** Follow-ups mostly rely on reminders and a person to send them.
 
-Overall, five people pay $75 a month, the lowest price here for a team that size. If you've been running things from a notebook, this is the smallest and friendliest step up.
+Less Annoying CRM is the easiest step up from a notebook or spreadsheet. Five people pay $75 a month before tax, the lowest price here for a team that size. A business that depends on ads or automated emails will outgrow it, and should start with HubSpot.
 
 ### 8. HubSpot
 
 - **Best for:** Clinics, gyms, and schools that advertise
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** Your website and your CRM are connected
 
-Let's say you run a language school in Koreatown and spend $1,500 a month on ads. People click and fill in a form, and some of them sign up. Which ad was worth it?
+HubSpot connects your website to your CRM, which helps you see what your advertising brings in. Say you run a language school and spend $1,500 a month on ads. When someone fills in a form, they're added to the CRM, and you can follow them from that first inquiry to enrollment.
 
-HubSpot is good at this. The form on your site goes straight into the CRM, so you can follow a student from the first click to the first class. It also has live chat and links for booking a time.
+It also includes live chat, booking links and a reporting dashboard, so a small team can handle inquiries and results in one place.
 
 Here are HubSpot's main features:
 
@@ -377,63 +367,63 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- You can start free with two people
-- Forms, chat, and your customer list work together
-- You can add marketing tools later without moving
+- **Free to begin:** Two people can use it without a time limit.
+- **Website tools included:** Forms, chat and customer records work together from the start.
+- **Room to add marketing:** You can buy its marketing tools later and keep the same data.
 
-Here are some cons:
+**Cons**
 
-- Automatic follow-ups need Professional, from $100 a seat plus $1,500 for onboarding
-- There's a lot in there that a small clinic will never open
-- You can't drop seats until your plan renews
+- **Large jump to Professional:** Automatic follow-ups cost $90 to $100 a seat, plus $1,500 for onboarding.
+- **Seats are fixed until renewal:** You can't remove any partway through your term.
+- **Complex for a small office:** Many menus are aimed at larger teams.
 
-Overall, it's the best choice here if your customers find you online. Five people pay $100 a month on Starter. Just know that the next step up is a big one.
+HubSpot is the best choice here if customers find you online. Five people pay $100 a month on Starter. Before you commit, decide whether you'll need automated follow-ups, because Professional would cost at least $450 a month for the same team.
 
-## How to plan your sales visits by freeway
+## How to plan your sales visits by area
 
-You can do this one in any CRM on the list, and it costs nothing.
-
-Add a field to each customer called "Side of town." Give it five choices, and then give each side its own day:
+This method works in every CRM on the list and costs nothing. Add a field to each customer called "Side of town", give it five choices, and assign each one a day:
 
 ```graphic
 kind: table
-# One side of town a day
-Day | Side | Where
-Monday | Stay in | Calls, quotes, follow-ups
+# One area of LA per day
+Day | Area | Where
+Monday | Office day | Calls, quotes, follow-ups
 Tuesday | Westside | Santa Monica, Culver City, Venice
 Wednesday | Valley | Burbank, Studio City, Van Nuys
 Thursday | East | Pasadena, Glendale, Downtown
 Friday | South Bay | Torrance, Long Beach
 ```
 
-Now when someone in Burbank says, "Come by sometime," you can say, "I'm in the Valley on Wednesday. Does 11 work?" You sound organized, and you've saved yourself a second trip.
+When someone in Burbank invites you to stop by, you can offer Wednesday at 11 and combine it with other visits nearby.
 
-Before you leave, filter your customers by that side of town. If you've got one meeting in Venice, look for two people nearby you haven't seen in a while and send them something like this:
+Before you leave, filter your customers by that day's area. If you have one meeting in Venice, look for two people close by whom you haven't seen in a while, and send them a short note:
 
 > Hey Marisol, I'm around the corner from you on Tuesday afternoon. Can I drop off the new samples and say hi? I'll be ten minutes, and I'll bring coffee.
 
-That's a much easier yes than "let's find a time to connect." And at least one of us gets coffee.
+A specific day and a short visit are easy to agree to, so you'll usually get a quicker answer than you would with an open invitation.
 
 ## How to get your team to use it
 
-The best CRM is the one people open. A few things that help in the first month:
+A CRM only helps if people keep it up to date. These four steps make that more likely in the first month:
 
-1. **Start with your current customers.** Put in the people you've worked with this year. The box of business cards from 2019 can wait.
-2. **Write down who sent them.** Add a "came from" field. After six months, you'll see that three people are behind half your work, and you should probably take them to lunch.
-3. **Keep it to five or six stages.** If you can't explain a stage in one sentence, drop it.
-4. **Agree on one rule.** Mine would be: every open job has a next step with a date on it.
+1. **Start with your current customers.** Add the people you've worked with this year. Older contacts can wait until the team is comfortable.
+2. **Record who referred them.** Add a "came from" field. After six months, you'll see which few people send you the most work, and you can thank them properly.
+3. **Use five or six stages.** If you can't explain a stage in one sentence, remove it.
+4. **Agree on one rule.** A good one is that every open job has a next step with a date.
 
 ## Which CRM is best for Los Angeles businesses?
 
-It comes down to where your customers are. If they're in your Gmail, get Copper. If they're in your DMs, get Kommo. If they pick up the phone, get Close.
+Follow your customers. If they email you and your team uses Google, choose Copper. Kommo is best when they send messages, and Close is best when they pick up the phone.
 
-For a family business, I'd go with Less Annoying CRM and not think about it again. For a startup, try Attio. For orders with lots of steps, look at Pipedrive, and if you're paying for ads, start with HubSpot's free plan.
+Family businesses will be comfortable with Less Annoying CRM, and startups should try Attio. Pipedrive handles orders with many steps. If you pay for ads, start with HubSpot's free plan.
 
-And if you do great work but never know where the next client is coming from, try [Omniscient](/). You could have a list of people to write to before you've made it home.
+For an agency or studio that needs more clients, [Omniscient](/) can build your first list during its free trial.
 
-Here are a few more posts you might like:
+Try your top choice with this month's customers before you import the rest. If your team is still updating it after two weeks, you've found a good match.
+
+These posts go into more detail:
 
 - [The best CRMs for startups](/blog/best-crm-for-startups/)
 - [Copper CRM review](/blog/copper-crm-review/)
@@ -441,7 +431,7 @@ Here are a few more posts you might like:
 ```faq
 Q: What's the best CRM for a small business in Los Angeles?
 A: Less Annoying CRM is a great fit for a family business, Copper suits teams on Google, and Kommo is best if customers write to you on Instagram or WhatsApp. Pick by how your customers contact you.
-Q: Do I need a local CRM consultant?
+Q: Do you need a local CRM consultant?
 A: Probably not for the tools on this list. A small team can usually set up Pipedrive, Copper or Less Annoying CRM on its own. Consider getting help with Salesforce or a large HubSpot setup.
 Q: What CRM do production companies use?
 A: Copper is a natural fit if you work in Gmail and Google Drive. If the production itself is the hard part to track, look at a project tool such as monday or Airtable as well.
@@ -450,5 +440,5 @@ A: Yes, it's called the California Consumer Privacy Act. Whether it covers your 
 ```
 
 ```cta
-Describe your dream client and get a list of people to write to. Your first 300 contacts are free.
+Describe the clients you'd like and get a list of people to contact. Your first 300 contacts are free.
 ```

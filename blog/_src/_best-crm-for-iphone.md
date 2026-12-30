@@ -131,7 +131,7 @@ Here are HubSpot's main features:
 
 - **Well-tested app:** Thousands of ratings support its high score.
 - **Fast response to new leads:** Website inquiries reach your phone while the customer is still interested.
-- **Free for two people:** The trial period can last as long as you need.
+- **Free for two people:** There's no trial deadline, so you can test it over a few weeks of visits.
 
 **Cons**
 
@@ -290,7 +290,7 @@ Copper is an easy choice for a Gmail team that wants a polished app. Four people
 - **Best for:** Asking questions about a customer by voice
 - **Pricing:** Free for three users, then Plus is $40 a month with one seat and $35 for each one after, billed yearly
 
-Attio is a flexible CRM you can structure around your own business. Its AI, Ask Attio, came to the iPhone app in November 2026. On the way to a meeting, you can ask, "What did we last send Studio Amaro?" and hear back from your own records.
+Attio is a flexible CRM you can structure around your own business. Its AI, Ask Attio, came to the iPhone app in November 2026. On the way to a meeting, you can ask, "What did we last send Studio Amaro?" and get an answer from your own records.
 
 You can also ask it to update a record or draft a follow-up when you leave.
 
@@ -398,7 +398,7 @@ An iPad works well on a table, because everyone can see the same thing. Your CRM
 - **Open the right page first:** You won't have to scroll past other customers' deals.
 - **Keep notes factual and polite:** "Prefers plain tiles" is useful and safe if the customer happens to see it.
 
-The last point is a good rule for any CRM, since customers in some places can ask to see what you've stored about them.
+The last point is a good rule for any CRM, since everyone on your team can read them.
 
 ## Which CRM is best for iPhone?
 

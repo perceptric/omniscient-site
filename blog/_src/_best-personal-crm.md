@@ -60,7 +60,7 @@ Dex is the only tool in this guide designed specifically for personal relationsh
 
 You connect your LinkedIn, Gmail, calendar and WhatsApp, and Dex builds your list of people from them. It then reminds you about birthdays, prompts you to keep in touch and shows where you left off with each person.
 
-Dex also lets you know when a LinkedIn connection changes their job title. That gives you a natural reason to send a short message of congratulations.
+Dex also lets you know when a LinkedIn connection changes their job title. That gives you a natural reason to send a short, friendly message.
 
 Because it runs on mobile, web and desktop and in the browser, you can add a note soon after you've met someone.
 

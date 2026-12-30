@@ -5,23 +5,21 @@ target_keyword: "attio integrations"
 meta_description: "All 40 integrations Attio builds itself, the best of the other 306 in its marketplace, sorted by job, plus the plan limits and which five to connect first."
 type: how-to
 topic: crm
-updated: 2026-12-27
+updated: 2026-12-30
 summary: "All 40 apps Attio makes itself, the useful ones made by others, and the five a small team should connect first."
 ---
 
 # Attio Integrations: The Complete List by Job (2027)
 
-There are 346 apps in Attio's marketplace. One of them is a games arcade. You can play 2048 inside your CRM, and I respect whoever got that through review.
+Before you move to Attio, it helps to know whether it connects to the tools your team already uses. Its marketplace lists 346 apps, and a small team usually needs only about five of them.
 
-You need about five. The hard part is finding them, because a page with 346 tiles treats Gmail and the games arcade as equals.
-
-So I went through the whole directory and sorted it by the job you're trying to do. First comes everything Attio builds itself, all 40, since those are the ones Attio looks after. Then the good ones from other companies.
+This guide sorts the marketplace by job. You'll find all 40 apps that Attio builds and looks after itself, a shortlist of useful apps from other companies, and a suggested order for connecting your first five. It also covers the limits that are easy to miss, such as steps that use credits.
 
 **Attio connects natively to Gmail, Outlook, Slack, Zoom, Google Meet, Teams, Stripe, Docusign, PandaDoc, Google Sheets, Notion, Airtable, Apollo, Aircall, Typeform, Linear, Asana, ClickUp, Zapier, Claude and ChatGPT, among others. Attio makes 40 of the apps in its marketplace itself and other companies make another 306. An admin installs them, and most work on every plan.**
 
-## The Whole Marketplace at a Glance
+## The whole marketplace at a glance
 
-I counted on December 27, 2026. New ones turn up all the time, so take this as a snapshot.
+These counts were taken from Attio's marketplace on December 27, 2026. New apps are added often, so expect the totals to have moved a little.
 
 | Category | Made by Attio | Made by others | Total |
 |---|---|---|---|
@@ -38,11 +36,11 @@ I counted on December 27, 2026. New ones turn up all the time, so take this as a
 | Storage | 3 | 5 | 8 |
 | **Total** | **40** | **306** | **346** |
 
-One number stands out. Attio makes nothing for customer support itself. If you need your help desk in there, you'll be using somebody else's app, and you should check that it does what you need before you sign.
+Customer support is the one category where Attio has no app of its own. If you want help desk tickets on your customer records, you'll rely on an app from another company, so check that it does what you need before you choose Attio.
 
-## All 40 Apps Made by Attio
+## All 40 apps made by Attio
 
-### Email, Calendar and Browser
+### Email, calendar and browser
 
 | App | What it does |
 |---|---|
@@ -50,9 +48,9 @@ One number stands out. Attio makes nothing for customer support itself. If you n
 | Outlook | Syncs your email and calendar |
 | Google Chrome | Lets you use Attio from Gmail and other websites |
 
-These come first for a reason. Without a mailbox connected, any CRM is a very tidy empty room.
+Connect a mailbox before anything else. Attio builds contact and company records from your email and calendar, so this one connection fills in much of the CRM.
 
-### Calls and Meetings
+### Calls and meetings
 
 | App | What it does |
 |---|---|
@@ -62,9 +60,9 @@ These come first for a reason. Without a mailbox connected, any CRM is a very ti
 | Aircall | Calls people from Attio and logs the calls |
 | RingCentral | Calls people from Attio |
 
-Aircall works on every plan, but logging the calls in Attio needs a paid one. You also need Aircall's desktop app open, or the Call button has nobody to talk to.
+Check your plan if calls matter to you. Attio's call intelligence, which covers recording and notes, starts on Pro. The Aircall app works on every plan, but logging calls in Attio needs a paid one, and Aircall's desktop app has to be open for the Call button to work.
 
-### Chat and Messages
+### Chat and messages
 
 | App | What it does |
 |---|---|
@@ -73,7 +71,7 @@ Aircall works on every plan, but logging the calls in Attio needs a paid one. Yo
 | Resend | Sends emails and adds contacts to segments |
 | &Open | Sends gifts to people |
 
-### AI Assistants
+### AI assistants
 
 | App | What it does |
 |---|---|
@@ -81,7 +79,9 @@ Aircall works on every plan, but logging the calls in Attio needs a paid one. Yo
 | ChatGPT | Does the same from ChatGPT |
 | MCP | Connects other AI tools that support the standard |
 
-### Money and Documents
+MCP is a shared standard that lets AI apps use other software. Attio includes its MCP server on every plan.
+
+### Money and documents
 
 | App | What it does |
 |---|---|
@@ -90,7 +90,7 @@ Aircall works on every plan, but logging the calls in Attio needs a paid one. Yo
 | Docusign | Sends documents to sign and logs what happened |
 | Rillet | Manages customers, contracts and billing in Rillet |
 
-### Data and Enrichment
+### Data and enrichment
 
 | App | What it does |
 |---|---|
@@ -102,7 +102,7 @@ Aircall works on every plan, but logging the calls in Attio needs a paid one. Yo
 | Hightouch | Brings in data from your warehouse |
 | Segment | Brings in what people do in your product |
 
-Apollo's steps use Apollo credits and Attio credits. It's worth knowing before you point it at 10,000 companies.
+Apollo's steps use both Apollo credits and Attio credits. Try a small batch and see what it uses before you run it on a list of 10,000 companies.
 
 ### Outreach
 
@@ -113,7 +113,9 @@ Apollo's steps use Apollo credits and Attio credits. It's worth knowing before y
 | Mailchimp | Adds people to an audience |
 | Mixmax | Runs Mixmax sequences from Attio |
 
-### Forms, Work and Product
+Attio also has sequences of its own, starting on Pro. If you're on Free or Plus, one of these apps lets you keep outreach in a separate tool that still connects to your CRM.
+
+### Forms, work and product
 
 | App | What it does |
 |---|---|
@@ -123,7 +125,7 @@ Apollo's steps use Apollo credits and Attio credits. It's worth knowing before y
 | Linear | Creates customer requests |
 | Productboard | Sends customer feedback over |
 
-### Files, Logins and Everything Else
+### Files, logins and automation
 
 | App | What it does |
 |---|---|
@@ -133,11 +135,9 @@ Apollo's steps use Apollo credits and Attio credits. It's worth knowing before y
 | Okta | Adds and removes users for you |
 | Zapier | Joins Attio to thousands of other apps |
 
-Three, five, four, three, four, seven, four, five and five. That's 40.
+## Useful apps made by other companies
 
-## The Good Ones Made by Other Companies
-
-There are 306 of these and I won't pretend each one deserves your evening. Here's where I'd look first, by job. The descriptions come from the makers' own listings, so try before you trust.
+The other 306 apps come from outside companies and vary in size and support. This shortlist gives you a starting point for the jobs small teams ask about most. It's based on what each maker says in its marketplace listing, so run a short trial with your own data before you depend on one.
 
 ```graphic
 kind: rows
@@ -153,56 +153,52 @@ Duplicates | [= Data] | Dedupe, Deduptio
 Backups | [= Storage] | ProBackup, Backuptio
 ```
 
-Two warnings. Clay's link with Attio needs Clay's Growth plan or higher, so look at that before you plan around it. And a small app can be one person's side project. Look at who built it, look for a support address, and ask yourself what happens on the day they get a proper job.
+There are two things to check first. Clay's connection with Attio needs Clay's Growth plan or higher, so include that in your budget. And with a lesser-known app, find out who builds it and whether there's a support address, because you'll need someone to contact if it stops working.
 
-## The Five to Connect First
+## The five to connect first
 
-Say you run cooking classes for office teams. Eight people, a big kitchen, around 60 inquiries a month. Somebody fills in a form, you call them, you agree a date, they pay a deposit, and 14 people make ravioli badly.
+Say you run cooking classes for office teams, with eight people on staff and around 60 inquiries a month. Someone fills in a form, you call them, you agree on a date and they pay a deposit. The class itself is usually about 14 people. Here's the order that would suit you.
 
 ![The five connections a small events business needs in Attio, in order: Gmail, Typeform, Slack, Stripe and Google Sheets](/assets/blog/attio-integrations/first-five.svg)
 
-**Gmail first.** Everyone's, not only the boss's. Half of what you want to know about a customer is already in there.
+1. **Gmail.** Connect everyone's inbox, because each person holds part of the customer history. Records are much more complete when the whole team is in.
+2. **Typeform.** Let each new inquiry create a person, a company and a deal. At 60 inquiries a month and about 5 minutes each, that saves five hours of copying.
+3. **Slack.** Start with one channel and two alerts: "new inquiry over 20 people" and "deal won". If you send forty alerts a day, people tend to stop reading them.
+4. **Stripe.** When a deposit is paid, the deal moves to the next stage. When a payment fails, someone gets a task to follow up.
+5. **Google Sheets.** Not everyone needs a CRM login. When a deal is won, a workflow can add a row with the date, the number of people and any allergies, so the kitchen has what it needs.
 
-**Then the form.** A new inquiry makes a person, a company and a deal. At 60 a month and about 5 minutes each, that's five hours of copying gone.
+Use those five for a month before you add more. By then you'll know which manual job is still taking time, and you can choose the sixth app to fix it.
 
-**Then Slack.** One channel, two alerts: "new inquiry over 20 people" and "deal won". No more than that. The team that gets forty alerts a day reads none of them.
+## How to install an Attio integration
 
-**Then Stripe.** Deposit paid, deal moves on. Payment failed, somebody gets a task.
-
-**Then Google Sheets,** because the chef will never open a CRM, and that's fine. A won deal adds a row: date, number of people, allergies.
-
-That's all of it. No Zapier, no enrichment, no AI phone agent. Live with those five for a month, and the sixth will tell you its name.
-
-## How to Install One
-
-You have to be an admin.
+You need to be an admin of the workspace.
 
 ```steps
 1. Open the marketplace: Click your workspace name, then Apps.
-2. Install it: Search for the app, open it, click Install.
+2. Install it: Search for the app, open it and click Install.
 3. Connect the account: Some apps need one shared workspace connection. Others need each person to connect their own. A few need both.
-4. Build the workflow: Many of these apps do nothing until you use their block in a workflow. Installed isn't the same as working.
+4. Build the workflow: Many apps only start working once you add their block to a workflow.
 ```
 
-If you're not an admin, you'll see **Request to install** instead, and your admins get a message.
+If you aren't an admin, you'll see **Request to install** instead, and your admins get a message.
 
-Step 4 is where people get stuck. You install Typeform, fill in a test form, and nothing happens. It isn't broken. It's waiting for you to say what a new answer should do.
+The fourth step is the one people most often miss. If you install Typeform, send a test answer and see nothing in Attio, the connection is probably fine. You still need a workflow that says what a new answer should create.
 
-## What Trips People Up
+## Limits and common problems
 
-**A person leaves and three workflows stop.** Many of Attio's newer workflows run on one member's own connection. Remove that connection and the runs start to fail. Pick someone who's staying, or a shared account, and write down which is which.
+**Workflows can stop when someone leaves.** Many of Attio's newer workflow blocks run on one member's own connection. If that connection is removed, the runs start to fail. Use the account of someone who'll be around, or a shared account, and keep a note of which workflow uses which connection.
 
-**One Slack workspace each.** An Attio workspace connects to one Slack workspace. If your company has two, choose.
+**Each workspace connects to one Slack workspace.** If your company has two, decide which one should get the alerts.
 
-**Slack's bot has to be invited.** It can only post in channels it's been added to. That's the answer to "why didn't we get the alert?" most of the time.
+**Slack's bot has to be invited.** It can only post in channels it's been added to, so check this first if an alert doesn't arrive.
 
-**Two apps doing one job.** Stripe is Attio's own app. Stripe Invoicing, Stripe Subscriptions and Stripe Payment Workflow are made by others and each does something different. Read the "By" line under the name.
+**Some apps have similar names.** Stripe is Attio's own app. Stripe Invoicing, Stripe Subscriptions and Stripe Payment Workflow come from other companies, and each does something different. The "By" line under the name tells you who made it.
 
-**The credits.** Some steps cost credits on Attio's side, on the other tool's side, or both. Our page on [Attio's pricing](/blog/attio-pricing/) explains how those add up.
+**Some steps use credits.** The cost can be on Attio's side, on the other tool's side, or both. Our page on [Attio's pricing](/blog/attio-pricing/) explains how Attio's credits add up.
 
-## If It Isn't on the List
+## What to do if your tool isn't listed
 
-You have three ways out, from easy to less easy.
+You still have three options, depending on the kind of tool.
 
 ```tree
 What kind of tool is missing?
@@ -211,19 +207,19 @@ What kind of tool is missing?
   It's your own system: Attio's API and webhooks (attio.com)
 ```
 
-Zapier charges for its own plans on top, so for one busy connection it's worth asking a developer for an afternoon with the API instead.
+Zapier has its own paid plans, so include them when you compare costs. If you only need one busy connection, it's worth asking a developer what it would take to build it with Attio's API.
 
-## Do You Want 346 Apps?
+## Is Attio's marketplace the right fit for you?
 
-A big marketplace is a good sign. It means people build there. It's also a sign that the CRM expects you to assemble things, and some teams love that while others just want the ravioli booked.
+Attio suits teams that like to choose their own tools and build workflows around them. The marketplace is large, the main apps are built by Attio, and apps are available on every plan, including Free. The trade-off is setup time, since you decide how the pieces work together and keep them running.
 
-We make [Omniscient](/), and our [list of integrations](/integrations/) is short on purpose: Gmail, Outlook, Google Calendar, Zoom, Google Meet, Teams, Slack, WhatsApp Business, lead ads from Facebook and Instagram, Claude and ChatGPT. More of the work happens inside instead. Finding leads, filling in the company, writing the follow-up and updating the deal don't need a second tool or a workflow you built. But if your business runs on Stripe triggers, Notion pages or Linear tickets, go with Attio. It has a ready-made app for all three.
+If you'd like fewer tools to connect, [Omniscient](/) is an alternative to compare. It's an agentic CRM that covers lead finding, email outreach, follow-ups and deal updates in one product, so those jobs don't need a separate app. Its [main connections](/integrations/) are Gmail, Outlook, Google Calendar, Zoom, Google Meet, Teams, Slack, WhatsApp Business, lead ads from Facebook and Instagram, Claude and ChatGPT.
 
-![Otto finding new companies and people from a plain request in Omniscient](/assets/blog/product/otto-find-leads.webp "Finding leads happens inside the CRM, so there's one less thing to connect")
+![Otto finding new companies and people from a plain request in Omniscient](/assets/blog/product/otto-find-leads.webp "Otto, Omniscient's built-in agent, finds leads from a plain request")
 
 Omniscient also has a Chrome extension for Gmail and LinkedIn. It shows who's in an email and opens their record beside it.
 
-![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "Who's in this email, and who you already know")
+![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "The people in an email, with the ones already in your CRM marked")
 
 Here are Omniscient's main features:
 
@@ -237,29 +233,31 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
+There are trade-offs here too. Omniscient has about 100 apps against Attio's 346, it has no phone dialer, and it's a newer product with a shorter track record. Choose Attio if you depend on a specialist app from its marketplace, or if your process is built on its own Stripe, Notion and Linear apps. Omniscient makes more sense if prospecting and deals are the parts you want in one place.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=attio-integrations&start=crm
 ```
 
 ## Conclusion
 
-Connect everyone's email, then your form, then one Slack channel. Stop there for a month.
+Attio covers most of the tools a small team uses, and its own 40 apps are the natural place to begin. Connect everyone's email, then your form, then one Slack channel, and give the team a month to get used to them.
 
-After that, write down each time somebody copies something from one tool to another. Do it on paper, by the coffee machine. Whatever has the most marks is your next integration, and it's probably not the games arcade.
+During that month, keep a short list of each time somebody copies something from one tool to another. Whatever comes up most often is your best candidate for the next integration. We hope this list helps you get there with less searching.
 
 ```faq
 Q: How many integrations does Attio have?
-A: 346 in its marketplace on December 27, 2026. Attio makes 40 of them, and other companies make the rest.
+A: It had 346 in its marketplace on December 27, 2026. Attio makes 40 of them, and other companies make the rest.
 Q: Are Attio's integrations free?
 A: Apps are part of every Attio plan, including Free. Some features need a paid plan, such as logging Aircall calls, and the other tool may charge you too.
 Q: Does Attio integrate with HubSpot or Salesforce?
 A: It has importers for moving over from both. If you want to run two CRMs side by side and keep them in sync, look at a sync tool such as Polytomic or Hightouch.
 Q: Does Attio work with WhatsApp?
-A: Not with an app of its own. Other companies in the marketplace offer it, such as TimelinesAI.
+A: Yes, through apps made by other companies, such as TimelinesAI. Attio doesn't have a WhatsApp app of its own.
 Q: Does Attio integrate with Zapier?
 A: Yes. You connect it from Zapier's side with an Attio API key.
 ```
 
 ```cta
-Tired of joining tools together? See what one CRM does on its own.
+See how much of your sales process one CRM can cover, with fewer tools to connect.
 ```

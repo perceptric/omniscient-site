@@ -94,13 +94,13 @@
     },
     {
       "id": "math",
-      "claim": "Five people: HubSpot 5 x 20 = $100; Omniscient 5 x 39 = $195; Close 5 x 35 = $175; Nutshell 5 x 13 = $65; LACRM 5 x 15 = $75; Zoho Standard 5 x 14 = $70, RouteIQ 5 x 9 = $45; Copper 5 x 59 = $295; Salesforce 5 x 25 = $125",
+      "claim": "Five people: HubSpot 5 x 20 = $100; Omniscient 5 x 39 = $195; Close 5 x 35 = $175; Nutshell 5 x 13 = $65; LACRM 5 x 15 = $75; Zoho Standard 5 x 14 = $70, RouteIQ 5 x 9 = $45, together $115; Copper 5 x 59 = $295; Salesforce 5 x 25 = $125; Omniscient Pro minus Email 139 - 39 = $100",
       "status": "math",
       "evidence": "Prices in this log"
     },
     {
       "id": "example",
-      "claim": "The team of five, 40 minutes, 3 o'clock, 30 people, 10 p.m., 600 past clients, 200 agents in eight offices, food companies with more than 200 people, 14 Juniper Lane, tomorrow at 5 or Saturday at 10, eight and ten years, the blue house in 2023 and all the people are illustrations",
+      "claim": "The team of five, 40 minutes, 30 people, 10 p.m., 600 past clients, the last 20 clients, 200 agents in eight offices, food companies with more than 200 people, 14 Juniper Lane, tomorrow at 5 or Saturday at 10, ten years and all the people are illustrations",
       "status": "example",
       "evidence": "In the text"
     },

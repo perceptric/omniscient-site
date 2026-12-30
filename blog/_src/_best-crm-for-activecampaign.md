@@ -11,31 +11,25 @@ summary: "The 9 best CRMs to use with ActiveCampaign, how each one connects, and
 
 # 9 Best CRMs for ActiveCampaign Users (2027)
 
-Somebody just answered one of your automated emails. "Hi! This looks great. Could we talk on Tuesday?"
+ActiveCampaign is good at warming people up. Once someone replies and asks for a call, a salesperson needs somewhere to keep the notes, the quote and the date of the next conversation. A CRM gives them that.
 
-That's exactly what you wanted. It's the whole reason you spent a weekend building that automation.
+ActiveCampaign's app directory lists many CRMs as integrations, and the details differ a lot. One connection only sends contacts in one direction. Another only works on the most expensive plan.
 
-But ActiveCampaign doesn't do Tuesday. It does day three, day six, and day nine. From here on, a real person has to call, take notes, send a quote, and remember to ask about it next week.
-
-That's when you'll want a CRM. And if you look through ActiveCampaign's list of apps, you'll find lots of them, all with a friendly "integration" label. What the label doesn't tell you right away is that one of them only sends contacts in one direction, and another only works on the most expensive plan.
-
-So I read the small print for you. Below are the 9 best CRMs for ActiveCampaign users, how each one connects, and which one I'd pick for different teams.
-
-The first one is Omniscient, and we make it. It's good at some of this and not at all of it, so please read my cons too.
+This guide covers the 9 best CRMs for ActiveCampaign users. You'll learn how each one connects, which plan you need, what it does well and where it falls short, so you can choose one before you spend time on setup.
 
 ## What to look for in a CRM for ActiveCampaign
 
-Each app has its own page on ActiveCampaign's website, with little labels at the top. These three are the important ones:
+Each app has its own page on ActiveCampaign's website, with labels at the top. Three of them tell you most of what you need:
 
-- **The direction:** "Outbound" means ActiveCampaign sends things to the CRM. "Inbound" means the CRM sends things to ActiveCampaign. "Bi-directional" means both, which is what most people think they're getting.
-- **Who built it:** Some were made by ActiveCampaign itself. Others say "Middleware App", which means there's a third service in between.
-- **Included with:** This tells you the plan you need. For Salesforce, it's Enterprise.
+- **The direction:** "Outbound" means ActiveCampaign sends data to the CRM. "Inbound" means the CRM sends data to ActiveCampaign. "Bi-directional" means both.
+- **Who built it:** Some connections were made by ActiveCampaign. Others say "Middleware App", which means a third service sits in between.
+- **Included with:** This is the ActiveCampaign plan you need. For Salesforce, it's Enterprise.
 
-Here's what I found:
+Here's how the main options compare:
 
 ```graphic
 kind: table
-# What the labels say
+# How each CRM connects to ActiveCampaign
 > From ActiveCampaign's app and pricing pages, December 2026
 CRM | Direction | ActiveCampaign plan
 {pipedrive.com} Pipedrive | [~ Out, plus contact import] | [+ Any plan]
@@ -47,11 +41,11 @@ CRM | Direction | ActiveCampaign plan
 {attio.com} Attio | [= Zapier] | You choose the steps
 ```
 
-Zapier is a service that connects apps to each other. You build small rules with it, such as "when someone gets this tag, create a deal over there."
+Zapier is a service that connects apps to each other. You build small rules with it, such as "when someone gets this tag, create a deal in the CRM."
 
 ## 9 best CRMs for ActiveCampaign users in 2027
 
-For the prices, let's say you sell playground equipment to schools. There are four of you. Two do the marketing in ActiveCampaign, and two talk to head teachers all day:
+The prices below are for a company of four that sells playground equipment to schools. Two people run marketing in ActiveCampaign, and two speak to schools. Where only the sellers need a seat, the table says so:
 
 ```tools
 Tool | Domain | Best for | Link to ActiveCampaign | Your team a month
@@ -63,28 +57,27 @@ Freshsales | freshsales.io | Phone and chat on a budget | Standard integration |
 HubSpot | hubspot.com | Teams thinking of moving | Zapier | [$80 for all four](https://www.hubspot.com/products/sales)
 Close | close.com | Calling people quickly | Two-way, via another service | [$70 for two sellers](https://www.close.com/pricing)
 Attio | attio.com | Building your own setup | Zapier | [$145 for all four](https://attio.com/pricing)
-Capsule | capsulecrm.com | A tidy address book | New contacts, one way | [$72 for all four](https://capsulecrm.com/pricing/)
+Capsule | capsulecrm.com | Simple contact management | New contacts, one way | [$72 for all four](https://capsulecrm.com/pricing/)
 ```
 
 ### 1. Omniscient
 
-- **Best for:** Giving the two people who sell a full week of conversations
-- **Pricing:** From $39 per seat a month, billed yearly
-- **What I like:** It finds people who've never signed up for anything
+- **Best for:** B2B teams whose sellers need more conversations and help with call notes
+- **Pricing:** From $39 per seat a month, billed yearly. Call notes are on Pro, at $139
 
-ActiveCampaign is for people who are already on your list. Omniscient, which we make, helps you with everyone else, and with what happens after someone says "let's talk".
+[Omniscient](/) is an agentic CRM that handles the sales side of the work, from finding buyers to tracking deals. ActiveCampaign reaches the people on your list, and Omniscient helps you find and contact those who aren't on it.
 
-You could ask for heads of primary schools in Oregon, and you'd get names with their work emails. Then you write to them from your own mailbox. When you have a call, Otto, our AI agent, writes the notes and suggests what to change on the deal, with the customer's own words next to it.
+For example, you could ask for heads of primary schools in Oregon and get names with work emails. Your sellers then write to them from their own mailboxes. On Pro, Otto, the AI agent, writes up each call and suggests changes to the deal, with the customer's own words beside them.
 
-So when you open a deal, you see this:
+An open deal brings that history together on one page:
 
-![An Omniscient opportunity with Otto's brief, a timeline of meetings and emails, and fields such as amount, close date and next step on the right](/assets/blog/product/deal-record.webp "The story so far, and what you should do next")
+![An Omniscient opportunity with Otto's brief, a timeline of meetings and emails, and fields such as amount, close date and next step on the right](/assets/blog/product/deal-record.webp "One deal, with its history and suggested next step")
 
-We don't have a ready-made ActiveCampaign connection. You can bring your contacts over in a file, and a developer can link the two with our API. If you want clicks and lead scores in your CRM by Friday, go with Pipedrive.
+There's no ready-made ActiveCampaign connection. You can import contacts from a file, or have a developer link the two through the API. If you need clicks and lead scores to reach the CRM automatically, choose Pipedrive.
 
-You can also save people from a LinkedIn search with our Chrome extension, up to 10 at a time:
+The Chrome extension helps with prospecting on LinkedIn. You can save up to 10 people at a time from a search:
 
-![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Pick who you want from the search, and save them together")
+![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Choose people from a search and save them together")
 
 Here are Omniscient's main features:
 
@@ -106,35 +99,34 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
+**Pros**
+
+- **Reaches people outside your list:** [Lead search](/product/find-leads/) gives sellers new buyers to contact when sign-ups are slow.
+- **Less writing after calls:** [Call notes and next steps](/product/meetings/) are drafted from the transcript on Pro.
+- **Seats for sellers only:** Your marketing team can stay in ActiveCampaign, so you pay for two people in this example.
+
+**Cons**
+
+- **No ready-made ActiveCampaign link:** Without a developer, you'll move contacts by file.
+- **No newsletters:** It doesn't replace ActiveCampaign for bulk email.
+- **Call notes cost more:** They're on Pro, which is $100 a seat above the first plan.
+
+Omniscient suits teams whose automations work well but whose sellers have too few people to speak to. Two sellers pay $278 a month on Pro, or $78 on Email if you only need lead finding and outreach. For an automatic link to ActiveCampaign, Pipedrive is the better choice.
+
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-activecampaign&start=crm
 ```
-
-Here are some things I like about Omniscient:
-
-- [Your call notes are written for you](/product/meetings/)
-- [You can find buyers who aren't on your list](/product/find-leads/)
-- Only the people who sell need a seat
-
-Here are some cons:
-
-- There's no ready-made ActiveCampaign connection
-- It won't send your newsletters
-- Call notes are on Pro, at $139 a seat
-
-Overall, it's a good partner for ActiveCampaign if the automations work fine and your sellers still have empty afternoons.
 
 ### 2. ActiveCampaign's own CRM
 
 - **Best for:** Small deals that close quickly
 - **Pricing:** [An add-on to your plan](https://www.activecampaign.com/pricing), priced by how many contacts you have
-- **What I like:** There's nothing to connect
 
-Before you buy another tool, check the one you have. ActiveCampaign sells two CRM add-ons. Pipelines gives you deals, accounts, and lead scoring. Sales Engagement adds personal emails that send themselves, plus an AI guess at how likely you are to win.
+ActiveCampaign sells its CRM as two add-ons. Pipelines gives you deals, accounts and lead scoring. Sales Engagement adds automated one-to-one emails and an estimate of how likely you are to win each deal.
 
-The nice part is that your automations and your deals live together. A head teacher watches your video about slides, and the deal moves to the next stage without anyone touching it.
+The main benefit is that automations and deals are in the same system. If a school watches your product video, an automation can move its deal to the next stage without a sync.
 
-You can't add it to the Starter plan, though. You'll need Plus or higher.
+You can't add it to the Starter plan. You'll need Plus or higher, so include any plan upgrade when you compare the cost with a separate CRM.
 
 Here are the main features of ActiveCampaign's CRM:
 
@@ -146,31 +138,30 @@ Here are the main features of ActiveCampaign's CRM:
 - **Site tracking:** see who visits your website, on every plan
 - **Marketing automation:** on every plan
 
-Here are some things I like about ActiveCampaign's CRM:
+**Pros**
 
-- Automations can move your deals
-- Your team already knows the app
-- No syncing means nothing gets out of sync
+- **Automations can move deals:** Email clicks and site visits can update the pipeline directly.
+- **Nothing to connect:** Contacts, scores and deals share one database.
+- **A familiar tool:** Your marketing team already knows how it works, which shortens training.
 
-Here are some cons:
+**Cons**
 
-- It's not available on Starter
-- You pay for the add-on on top of your plan
-- Plus only comes with one user seat, and Pro with three
+- **Not on Starter:** You'll need at least Plus before you can buy the add-on.
+- **Two charges:** The add-on is paid on top of your plan, and its price rises with your contacts.
+- **Few user seats:** Plus includes one and Pro includes three, so check the cost of adding your sellers.
 
-Overall, try this first if your sales are short and mostly happen by email. If you call people all day, you'll probably want something made for that.
+Try ActiveCampaign's CRM first if your sales are short and happen mostly by email. Teams that spend the day on calls, or that need more than a few users, will get more from a dedicated CRM such as Close or Pipedrive.
 
 ### 3. Pipedrive
 
-- **Best for:** Most small teams, to be honest
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** ActiveCampaign built the connection, and every plan includes it
+- **Best for:** Most small sales teams on ActiveCampaign
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
 
-Pipedrive is a CRM where you see all your deals on a board. And it gets along with ActiveCampaign better than most.
+Pipedrive is a sales CRM that shows your deals on a visual board. ActiveCampaign built the connection itself, and it's included with every ActiveCampaign plan.
 
-There are two parts to the connection. The first creates and updates deals in Pipedrive when someone does something in ActiveCampaign. So a school that fills in your form at 9:02 can be a deal with a name on it before your tea is ready. The second one brings your Pipedrive contacts into ActiveCampaign, old and new.
+The connection has two parts. One creates and updates Pipedrive deals based on what people do in ActiveCampaign, so a school that fills in your form becomes a deal your sellers can see. The other brings your Pipedrive contacts into ActiveCampaign, including the ones you already have.
 
-It doesn't sync everything both ways. If you win a deal in Pipedrive, don't expect ActiveCampaign to know and stop your emails. You'd have to set that up separately.
+It isn't a full two-way sync. If you win a deal in Pipedrive, ActiveCampaign's emails won't stop on their own. You'd need to set up that step separately.
 
 Here are Pipedrive's main features:
 
@@ -183,31 +174,32 @@ Here are Pipedrive's main features:
 - **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
 - **AI email writing:** from Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- What people do in ActiveCampaign can create a deal
-- It works on ActiveCampaign Starter as well
-- You can learn it in an afternoon
+- **Marketing activity creates deals:** A form fill or a click can go straight into the pipeline for a seller to pick up.
+- **Works on ActiveCampaign Starter:** You don't have to upgrade your marketing plan to connect it.
+- **Existing contacts come across:** The import covers old Pipedrive contacts as well as new ones.
 
-Here are some cons:
+**Cons**
 
-- Deals mostly go one way
-- Email sync starts on the Growth plan
-- I couldn't read its prices, since the page blocks automated readers
+- **Deals mostly go one way:** Results in Pipedrive don't flow back automatically, so won customers may keep getting sales emails.
+- **Email sync starts on Growth:** On Lite, sellers log their emails by hand.
+- **Shared automation limit:** Growth allows 50 for the whole company.
 
-Overall, this is the one I'd try first for the playground company. The connection is simple, and it does the most important part, which is telling a human that it's time to call.
+Pipedrive is the strongest option for the playground company and for most teams of its size. It covers the most useful step, which is telling a seller when it's time to call. This guide doesn't list prices because the pricing page couldn't be read, so check them before you decide.
 
 ### 4. Salesforce
 
-- **Best for:** Companies that are on ActiveCampaign Enterprise
+- **Best for:** Companies on ActiveCampaign Enterprise
 - **Pricing:** From $25 per user a month
-- **What I like:** It has the deepest connection on this list
 
-Salesforce and ActiveCampaign share leads and contacts in both directions, and you choose which fields match. When a deal changes in Salesforce, it can start an automation. Your salespeople also see campaign activity on the contact, and they can add someone to an automation from right there.
+Salesforce is a CRM for larger or more complex sales teams, and it has the deepest ActiveCampaign connection in this guide.
 
-It even has a page that tells you when something didn't sync. If you've ever lost a day to a sync that failed without a word, you'll know why I'm excited about that.
+Leads and contacts sync in both directions, and you choose which fields match. A change to a Salesforce opportunity can start an automation. Sellers see campaign activity on the contact, and they can add someone to an automation from the same page.
 
-But you need the Enterprise plan. Check what that would cost before you book a demo with anybody.
+There's also a log of sync errors. This is worth having, because a failed sync is hard to notice until a customer is missed.
+
+The connection requires ActiveCampaign Enterprise, so get a quote for that plan before you book a Salesforce demo.
 
 Here are Salesforce's main features:
 
@@ -218,29 +210,30 @@ Here are Salesforce's main features:
 - **Flow Builder:** for automations, with 5 flows on Pro Suite
 - **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- Your custom fields can sync too
-- Changes to a deal can start an automation
-- It works if you sell to people as well as companies
+- **Custom fields can sync:** Details specific to your business stay matched in both tools.
+- **Deal changes can start automations:** A new stage can trigger the right follow-up from marketing.
+- **Supports individual customers too:** It works with Person Accounts, for companies that sell to people as well as organizations.
 
-Here are some cons:
+**Cons**
 
-- It only works with ActiveCampaign Enterprise
-- Deals come into ActiveCampaign, and don't go back
-- You'll want an admin to set it up
+- **Enterprise only:** No other ActiveCampaign plan includes the connection.
+- **Opportunities sync one way:** They come into ActiveCampaign, and changes there don't go back.
+- **Needs an admin:** Someone with Salesforce admin access has to install and maintain it.
 
-Overall, it's the best link if you've already paid for Enterprise. For four people and a truck full of swings, it's too much.
+Salesforce is the best match for companies that already pay for ActiveCampaign Enterprise. Two sellers on Starter Suite cost $50 a month, before the ActiveCampaign plan. For a team of four on a smaller plan, Pipedrive gives you the essentials with far less setup.
 
 ### 5. Freshsales
 
-- **Best for:** Teams who want a phone and a chat box without spending much
+- **Best for:** Small teams that want phone and chat at a low price
 - **Pricing:** From $9 per user a month, billed yearly
-- **What I like:** Four people pay $36
 
-Freshsales is a CRM that comes with calling, chat, and email. It's one of the cheapest ones on this list.
+Freshsales is a CRM with calling, chat and email built in from its first plan. Few CRMs offer all three at this price.
 
-ActiveCampaign names it as one of its standard CRM integrations, which come with every plan. But I couldn't find a page that says what gets synced. So ask their support one question before you move everybody: "If someone fills in a form, will they show up in Freshsales, and with which details?"
+ActiveCampaign names it as one of its standard CRM integrations, which are included with every plan. Its public pages don't explain what gets synced, though.
+
+Ask ActiveCampaign's support a specific question before you switch: "If someone fills in a form, will they appear in Freshsales, and with which details?" The answer will tell you whether the connection covers what your sellers need.
 
 Here are Freshsales' main features:
 
@@ -251,29 +244,28 @@ Here are Freshsales' main features:
 - **Sales sequences:** automated follow-ups, from Pro
 - **Contact scoring:** see who to call first, from Pro
 
-Here are some things I like about Freshsales:
+**Pros**
 
-- You can call people from the CRM
-- It's listed for every ActiveCampaign plan
-- The first plan includes simple automations
+- **Low price for the whole team:** All four people cost $36 a month on Growth.
+- **Calling is built in:** Sellers can phone schools from the CRM without buying a separate phone tool.
+- **Works with any ActiveCampaign plan:** It's listed as a standard integration.
 
-Here are some cons:
+**Cons**
 
-- It's hard to find out how the connection works
-- Scoring your contacts starts on Pro, at $39
-- So do automated follow-ups, although ActiveCampaign has those
+- **Little detail on the sync:** You'll need to contact support to learn which data moves and in which direction.
+- **Scoring needs Pro:** It costs $39 a user, over four times the Growth price.
+- **Sequences need Pro too:** On Growth, your automated follow-ups would have to come from ActiveCampaign.
 
-Overall, it's great value if the connection does what you need. Get that answer in writing first.
+Freshsales is great value if the sync does what you need. Get that confirmed in writing before you move your data. If you'd rather have a connection with clear documentation, Pipedrive is a safer choice.
 
 ### 6. HubSpot
 
-- **Best for:** Teams who are thinking about leaving ActiveCampaign
+- **Best for:** Teams that may move away from ActiveCampaign
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** Your two sellers could use it for free
 
-These two are a bit of an odd couple. HubSpot does marketing emails and automations as well, so you'd have two tools for the same job. I didn't find a HubSpot connection made by ActiveCampaign, but you can link them with Zapier.
+HubSpot is a CRM with its own marketing emails and automation, so it overlaps with ActiveCampaign more than any other tool here. ActiveCampaign's app directory doesn't appear to have a HubSpot connection of its own, but you can link the two with Zapier.
 
-There's one situation where I'd do it. You want a free CRM for your two sellers today, and you're not ready to rebuild 14 automations somewhere else. Fair enough! Just send over the people who are ready to talk, and leave the rest where they are.
+One situation makes this pair worthwhile. If you want a free CRM for two sellers now and aren't ready to rebuild your automations, you can run both for a while. Send only the people who are ready to talk to HubSpot, and leave everyone else in ActiveCampaign.
 
 Here are HubSpot's main features:
 
@@ -287,31 +279,30 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- It's free for two people
-- The free CRM has an AI assistant
-- You could move your marketing there later
+- **Free for two sellers:** The example team could give its salespeople a CRM at no cost.
+- **AI on the free plan:** Breeze can sum up a record or help you prepare for a call.
+- **A route to one tool:** If you like it, your marketing can move there later.
 
-Here are some cons:
+**Cons**
 
-- You'd be paying for two marketing tools
-- The free plan holds 1,000 contacts
-- Automated sales emails start on Professional, from $100 a seat
+- **Two marketing tools:** On a paid plan, you'd be paying twice for similar features.
+- **Free plan limit:** It holds 1,000 contacts, so be selective about who you send across.
+- **Sales sequences cost more:** They start on Professional, from $100 a seat plus $1,500 for onboarding.
 
-Overall, it's a nice way to find out if you'd like to switch. If you're happy with ActiveCampaign, choose something that doesn't compete with it.
+HubSpot is a sensible choice if you want to find out whether to leave ActiveCampaign. All four people pay $80 a month on Starter. If you're happy with ActiveCampaign, pick a CRM that focuses on sales so you aren't paying for the same features twice.
 
 ### 7. Close
 
-- **Best for:** Calling people the minute they're interested
-- **Pricing:** From $35 per user a month for a team, billed yearly
-- **What I like:** You can call and text from the CRM
+- **Best for:** Teams that call people as soon as they show interest
+- **Pricing:** From $35 per user a month for a team, billed yearly. Calls are charged on top
 
-Say a school asks for a price at 10:15. If you call at 10:20, they've still got your website open. If you call on Thursday, they've got three other quotes and a favorite.
+Close is a CRM with a phone, texting and email built in. It's made for teams that win deals by responding quickly.
 
-Close is made for that first kind of call. The phone is in the CRM, so you click and talk. And ActiveCampaign lists the connection as two-way on every plan.
+If a school asks for a price at 10:15 and you call at 10:20, you're still fresh in their mind. Wait a few days, and they may already be comparing other quotes. With Close, your seller can click the number and start talking without opening another app.
 
-A third service sits between the two. That's fine, but find out what it costs, and who you'd write to if it stops.
+ActiveCampaign lists the connection as two-way and available on every plan. A third service sits between the two, so find out what it costs and who provides support if it stops working.
 
 Here are Close's main features:
 
@@ -324,29 +315,30 @@ Here are Close's main features:
 - **MCP:** use Close from ChatGPT or Claude, on every plan
 - **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
 
-Here are some things I like about Close:
+**Pros**
 
-- Calls, texts, and emails are all in one place
-- The link works on any ActiveCampaign plan
-- You can try it for 14 days without a card
+- **Two-way on any plan:** You get data moving in both directions without ActiveCampaign Enterprise.
+- **All sales contact in one place:** Calls, texts and emails are saved to the same lead.
+- **Easy to test:** The trial lasts 14 days and doesn't need a card.
 
-Here are some cons:
+**Cons**
 
-- You pay for calls on top
-- Automated workflows are on Growth, at $99 a user
-- There's another service in the middle
+- **Usage costs extra:** Calls, texts and phone numbers are billed on top of each seat.
+- **Workflows start on Growth:** Automated follow-ups cost $99 a user, compared with $35 on Essentials.
+- **Another company in the middle:** The connection relies on a third service, which may have its own price.
 
-Overall, get this one if being fast is how you win. If your customers hate phone calls, and some teachers really do, you'd be paying for the wrong thing.
+Choose Close if speed and phone calls decide your sales. Two sellers pay $70 a month on Essentials, plus their calls. If your customers prefer email, you'd be paying for a phone system you rarely use, and Pipedrive would suit you better.
 
 ### 8. Attio
 
-- **Best for:** Teams who like to set things up their own way
-- **Pricing:** Free for three users, then $40 a month with one seat
-- **What I like:** It shows you companies, and not just people
+- **Best for:** Teams that like to design their own setup
+- **Pricing:** Free for three users, then $40 a month with one seat and $35 for each extra one, billed yearly
 
-Attio builds your customer list from your email and calendar, and you can shape it however you like. It connects to ActiveCampaign through Zapier.
+Attio builds your customer list from your email and calendar, and groups people by the company they work for. You connect it to ActiveCampaign through Zapier.
 
-Here's a setup I like. Let ActiveCampaign keep all the people, and let Attio keep the schools. When a teacher, a caretaker, and someone from the parents' group all sign up in the same month, you'd want to see one school with three names. That school is buying a playground.
+That grouping is useful when several people influence a purchase. Say a teacher, a facilities manager and a member of the parents' group all sign up in one month. ActiveCampaign shows three contacts, while Attio can show one school with three interested people, which is a much stronger sign.
+
+A simple way to divide the work is to keep every subscriber in ActiveCampaign and send only the organizations you want to sell to into Attio.
 
 Here are Attio's main features:
 
@@ -359,31 +351,30 @@ Here are Attio's main features:
 - **Call intelligence:** recording and notes for your calls, from Pro
 - **Custom objects:** from Pro
 
-Here are some things I like about Attio:
+**Pros**
 
-- People are grouped by where they work
-- You can ask it questions in plain words
-- Up to three people can use it for free
+- **Clear view of each organization:** You can see everyone involved at a school on one page.
+- **AI on every plan:** Ask Attio answers plain-word questions about your customers.
+- **Free for small teams:** Up to three people can use it, which would cover the two sellers here.
 
-Here are some cons:
+**Cons**
 
-- You have to build the ActiveCampaign link yourself
-- Call recording and sequences start on Pro
-- A team of four needs a paid plan
+- **You build the connection:** Someone has to set up the Zapier rules and check them.
+- **Sales features start on Pro:** Sequences and call recording need the plan that starts at $100 a month with one seat.
+- **Four people need a paid plan:** The whole team would cost $145 a month on Plus.
 
-Overall, it's a lovely CRM if somebody on your team enjoys setting things up. If nobody does, take Pipedrive.
+Attio is a strong CRM if someone on your team enjoys setting up tools and will look after it. If nobody has the time, Pipedrive's ready-made connection will get you working sooner.
 
 ### 9. Capsule
 
-- **Best for:** Small service companies who want a tidy address book
+- **Best for:** Small service companies that want simple contact management
 - **Pricing:** Free for two users, then from $18 per user a month, billed yearly
-- **What I like:** Everyone on your team will understand it
 
-Capsule keeps your contacts, your sales, and the projects you do afterwards. That last part is handy when "we won" means you now have to go and build a climbing frame.
+Capsule keeps your contacts, your sales and the projects that follow in one simple CRM. The project boards are useful when winning a deal means you then have to deliver and install something.
 
-It has an ActiveCampaign app, and new contacts you add in Capsule show up in ActiveCampaign. It doesn't do it for the ones you already had, so bring those over in a file first.
+Its ActiveCampaign app sends new Capsule contacts to ActiveCampaign. It doesn't include contacts you already had, so import those from a file first.
 
-And notice the direction. It helps you send emails to people from your CRM. It won't tell your sellers that someone from your email list is ready to talk, which is the part you came here for.
+The direction matters here. The app helps you email people your sellers have added. It won't tell a seller when someone on your email list is ready to talk, which is what most ActiveCampaign users want from a CRM.
 
 Here are Capsule's main features:
 
@@ -395,37 +386,37 @@ Here are Capsule's main features:
 - **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
 - **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
 
-Here are some things I like about Capsule:
+**Pros**
 
-- It's really easy to learn
-- Starter has room for 30,000 contacts
-- You can manage the work after the sale
+- **Covers the work after the sale:** Project boards let you track an order through to installation.
+- **Plenty of contacts on Starter:** 30,000 is enough for most small companies.
+- **Works with every ActiveCampaign plan:** You can use the app without upgrading.
 
-Here are some cons:
+**Cons**
 
-- Contacts only go from Capsule to ActiveCampaign
-- Automations and email sync start on Growth, at $36
-- The free plan stops at 250 contacts
+- **One direction only:** ActiveCampaign activity doesn't reach Capsule.
+- **Email sync and automations cost more:** They start on Growth, at $36 a user.
+- **Small free plan:** It stops at 250 contacts, so you'd outgrow it quickly.
 
-Overall, it's a friendly little CRM. I'd only pick it for ActiveCampaign if your new contacts usually start with a salesperson.
+Capsule makes sense when your new contacts usually start with a salesperson and then go to marketing. All four people pay $72 a month on Starter, billed yearly. If leads start in ActiveCampaign, choose Pipedrive or Close.
 
 ## When should marketing hand someone over to sales?
 
-You can connect the tools in an hour. Agreeing on when to use the connection takes most teams a lot longer.
+Connecting the tools is the easy part. Agreeing on when to use the connection takes more thought, because marketing and sales often have different ideas about who is ready.
 
-So get the four of you in a room and finish this sentence together: "We call someone when they..."
+It helps to finish one sentence together: "We call someone when they..."
 
-Pick one thing. It should be something you could mention on the phone. "Hi, you asked for a price" works very well. "Hi, you've reached a score of 60" is a strange way to start a conversation.
+Choose a single trigger to begin with, and make it something you could mention on the call. "You asked us for a price" gives the seller a natural way to start. A lead score of 60 doesn't.
 
 ```graphic
 kind: cols
 # We call someone when they...
-> A good reason is something you'd say on the call
+> A good trigger is something you could mention on the call
 col: Good reasons | [+ Clear]
 + Asked for a price
 + Booked a demo and didn't show up
 + Replied to an email with a question
-col: Not yet | [- Fuzzy]
+col: Not yet | [- Unclear]
 - Scored over 60
 - Opened three newsletters
 - Downloaded a guide last spring
@@ -435,20 +426,20 @@ Then set it up like this:
 
 ```steps
 1. Someone asks for a price: ActiveCampaign gives them a tag, and your automated emails stop.
-2. Your CRM creates a deal: Put one person's name on it. If it belongs to "the team", nobody will call.
+2. Your CRM creates a deal: Assign it to one person, because shared leads are easily missed.
 3. That person replies within a day: From their own address, about the thing the school asked.
-4. Nothing happens for two weeks: Close the deal, take the tag off, and let marketing look after them again.
+4. Nothing happens for two weeks: Close the deal, take the tag off, and return them to marketing.
 ```
 
-Please don't skip the first step. Imagine you write a lovely personal email to a head teacher, and twenty minutes later "Hey FIRSTNAME, still thinking about swings?" lands right on top of it.
+The first step matters most. If your automated emails keep running, a school could get a generic reminder minutes after a personal reply from your seller, and that makes both messages less convincing.
 
 ## Which CRM is best for ActiveCampaign?
 
-For most small teams, I'd go with Pipedrive. ActiveCampaign built the connection, it's on every plan, and it creates the deal for you. If your sales are short, try ActiveCampaign's own CRM first. If you're on Enterprise, Salesforce gives you the most.
+Pipedrive is the best choice for most small teams. ActiveCampaign built the connection, it's on every plan, and it creates deals from marketing activity. If your sales are short, try ActiveCampaign's own CRM first. If you're on Enterprise, Salesforce gives you the most complete sync.
 
-And if your sellers don't have enough people to talk to, look at [Omniscient](/). It finds new customers for you and writes down what they said when you call them.
+If your sellers need more people to talk to, look at [Omniscient](/). It finds new buyers and writes up the calls you have with them.
 
-Then go and answer that person who wanted to talk on Tuesday.
+Before you sign up for anything, agree on your handover trigger with the team. It takes one meeting, and it'll make whichever CRM you choose far more useful. Good luck with the setup!
 
 Here are a few more posts you might like:
 
@@ -459,11 +450,11 @@ Here are a few more posts you might like:
 Q: Is ActiveCampaign a CRM?
 A: It's mainly a marketing automation tool, and you can add a CRM to it. Deals, accounts and lead scoring come with a paid add-on for the Plus, Pro and Enterprise plans.
 Q: Does ActiveCampaign integrate with HubSpot?
-A: You can connect them with Zapier. I didn't find a HubSpot connection made by ActiveCampaign itself.
-Q: Which ActiveCampaign plan do I need for Salesforce?
+A: You can connect them with Zapier. ActiveCampaign's app directory doesn't appear to list a HubSpot connection of its own.
+Q: Which ActiveCampaign plan do you need for Salesforce?
 A: You need Enterprise. Microsoft Dynamics 365 and Zendesk Sell are also on Enterprise only. Pipedrive, Close and Capsule work with every plan.
 Q: Should marketing and sales use the same tool?
-A: If one person does both, yes. When somebody starts selling full time, a separate CRM is usually nicer, because their emails, calls and deals are all in front of them.
+A: If one person does both, yes. When somebody starts selling full time, a separate CRM is usually easier, because their emails, calls and deals are all in front of them.
 ```
 
 ```cta

@@ -263,7 +263,7 @@ Setting up Salesforce MCP goes smoothly when each person knows their part. The S
 
 For a useful first question, ask for every deal whose close date has already passed. It's quick to check, and it cleans up your forecast at the same time.
 
-If you're also wondering whether Salesforce is still the right size for your team, our [Salesforce review](/blog/salesforce-review/) looks at who it suits, and we've collected [Salesforce alternatives for startups](/blog/salesforce-alternatives-for-startups/) too. We hope your setup goes well.
+If you're also wondering whether Salesforce is still the right size for your team, our [Salesforce review](/blog/salesforce-review/) looks at who it suits, and we've collected [Salesforce alternatives for startups](/blog/salesforce-alternatives-for-startups/) too. Good luck with the setup. The first well-prepared call will make it feel worthwhile.
 
 ```faq
 Q: Does Salesforce have an MCP server?

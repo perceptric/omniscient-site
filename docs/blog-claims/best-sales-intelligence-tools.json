@@ -57,12 +57,6 @@
       "evidence": "https://www.linkedin.com/help/sales-navigator/answer/a106049"
     },
     {
-      "id": "example",
-      "claim": "Ingrid and the warehouses, 400 bakeries, 40 salespeople, the 12th",
-      "status": "example",
-      "evidence": "the example calls"
-    },
-    {
       "id": "omniscient-full",
       "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
       "status": "supported",
@@ -117,16 +111,22 @@
       "evidence": "https://www.lusha.com/pricing/ (read December 30, 2026)"
     },
     {
-      "id": "example-peas",
-      "claim": "Ingrid and the frozen pea company, a second factory in Leeds, 400 food companies, 40 salespeople with six joined calls, nine of ten right in the UK and three of ten in Spain, an hour for the test",
-      "status": "example",
-      "evidence": "examples in the post"
-    },
-    {
       "id": "features-apollo",
       "claim": "Feature list: Contact database: search for people and companies to sell to; Shared credits: use them for emails and phone numbers, on every plan; Email campaigns: on every plan, though Free only sends from Gmail; CRM connections: works with Salesforce and HubSpot; Deal pipelines: track deals next to your outreach; Outlook and other email providers: on paid plans; Call recording: on every plan, with more minutes from Professional; AI notes on your calls: from Professional",
       "status": "supported",
       "evidence": "https://www.apollo.io/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "example-cold-storage",
+      "claim": "A cold storage business calling frozen food companies: a second factory in Leeds, 400 food companies, 40 salespeople with six joined calls, nine of ten right in the UK and three of ten in Spain, an hour for the test",
+      "status": "example",
+      "evidence": "examples in the post"
+    },
+    {
+      "id": "team-math",
+      "claim": "Five seats: Apollo Basic 5 x $49 = $245 a month billed yearly; Sales Navigator Core 5 x $119.99 = $599.95 a month; Omniscient Pro is $139 - $39 = $100 more per seat than Email",
+      "status": "math",
+      "evidence": "the prices above"
     }
   ]
 }

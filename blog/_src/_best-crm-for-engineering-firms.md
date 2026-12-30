@@ -11,23 +11,19 @@ summary: "The 9 best CRMs for engineering firms, which ones help with proposals 
 
 # 9 Best CRMs for Engineering Firms in 2027
 
-"We were really impressed by your team."
+Engineering work is often won long before the tender is published. The firm that gets the job has usually known the client for months, and it has been selective about where it spends its proposal hours.
 
-If you've ever bid on a footbridge, you know how the rest of that email goes. They loved the drawings. They loved the approach. They went with somebody else.
+A good CRM supports both. It shows who your firm already knows, reminds you to stay in touch before a job becomes public, and keeps a record of what you bid on and why you won or lost.
 
-You spent sixty hours on that proposal. And the firm that won had been having coffee with the client's head of works since last autumn, long before there was a tender to answer.
-
-I can't promise a CRM would've won you the bridge. But it can tell you who you know there, remind you to say hello before the job is public, and help you skip the bids you were never going to win. That's a lot of evenings back.
-
-So here are the 9 best CRMs for engineering firms, with what each one is good at and what it costs. Two are made just for your industry, and the other seven are for any kind of business.
-
-One of those seven is Omniscient, which is ours. It's good at the coffee part and it can't build a proposal, so I'll send you elsewhere if proposals are what's hurting.
+This guide compares the 9 best CRMs for engineering firms. Two are built for the industry, and seven are general CRMs that engineers can adapt. For each one, you'll find what it does best, how it handles proposals and the move from bid to project, its pros and cons, and the price. The costs assume a firm of twelve where four people bring in the work.
 
 ## Do you need a CRM made for engineers?
 
-Maybe. It mostly depends on how big you are and how many proposals you write.
+It depends mostly on the size of your firm and how many proposals you write. Three terms will help as you compare:
 
-A few words you'll run into first. A **pursuit** is a job you're trying to win. A **go/no-go** is the meeting where you decide if you'll bid at all. And an **ERP** is the big system that runs projects, staff, time, and invoices.
+- A **pursuit** is a job you're trying to win.
+- A **go/no-go** is the decision about whether to bid at all.
+- An **ERP** is the larger system that runs projects, staff, time and invoices.
 
 ```graphic
 kind: cols
@@ -38,32 +34,30 @@ col: Made for engineers | [= Deltek, Unanet]
 + Built around go/no-go decisions
 + Connects to projects and accounting
 - You have to ask for a price
-- A bigger thing to set up
+- A larger system to set up
 col: Made for anyone | [= The other seven]
 + You can start this week
 + Most show their prices
-+ Easier if selling is your side job
++ Easier if selling is only part of your job
 - You name the stages yourself
-- Proposals live somewhere else
+- Proposals are kept somewhere else
 ```
 
-If you've got fewer than 30 people, I'd start with a general one. If you've got more than 100, talk to Unanet and Deltek first. In between, it comes down to proposals. Two a month is fine in a shared folder. Two a week isn't.
+As a rule of thumb, firms with fewer than 30 people can start with a general CRM. With more than 100, speak to Unanet and Deltek first. In between, look at your proposals. Two a month can be managed in a shared folder, while two a week usually need a proper system.
 
 ## What to look for in a CRM for engineering
 
-Most of the people who bring in work at your firm are also doing the work. They've got a site visit at two and a beam to check by five. So keep these in mind:
+In most firms, the people who win the work also deliver it, so they have little time for software. These points matter most:
 
-- **Very little typing:** If an engineer has to fill in a form after every coffee, there won't be any forms. Look for emails and meetings that save themselves.
-- **Who knows whom:** Your drainage specialist may have worked with the client's new director for six years. It'd be nice to find that out before the interview.
-- **Patience:** A bridge can take three years from the first chat to the contract. Your CRM shouldn't panic after two weeks.
-- **A good handover:** Whatever the client told you while you were bidding needs to reach the person who runs the project.
-- **Seats you can live with:** Check if all twelve people need to pay, or only the four who talk to clients.
-
-I'll use that same firm for the prices below. Let's say you're twelve people, and four of you bring in the work.
+- **Very little typing:** If an engineer has to fill in a form after every client meeting, most meetings won't be recorded. Look for emails and meetings that are saved automatically.
+- **A record of who knows whom:** One of your specialists may have worked with the client's new director before. It's helpful to learn that before the interview.
+- **Room for long sales cycles:** A project can take three years to go from first conversation to contract, so reminders should be easy to adjust.
+- **A good handover:** Everything the client told you during the bid should reach the person who runs the project.
+- **Sensible seat costs:** Check whether all twelve people need to pay or only the four who talk to clients.
 
 ## 9 best CRMs for engineering firms in 2027
 
-Here are the best CRMs for engineers:
+Here are the best CRMs for engineers, with the price for four people who sell:
 
 ```tools
 Tool | Domain | After you win | Best for | Price for 4 people
@@ -82,13 +76,12 @@ Salesforce | salesforce.com | Whatever you build | Many offices | [$400/month](h
 
 - **Best for:** Firms that write proposals every week
 - **Pricing:** [Ask Unanet](https://unanet.com/crm-aec/crm-overview), since there's no price on the page
-- **What I like:** Your resumes and past projects are ready to go
 
-You might know this one as Cosential. It's made only for architecture, engineering, and construction, so nobody has to explain to it what a pursuit is.
+Unanet CRM, which many firms know as Cosential, is built only for architecture, engineering and construction. Pursuits, go/no-go criteria and proposals are part of the product, so you don't need to adapt a general sales tool.
 
-Its best trick is the boring part of a proposal. You know the bit. It's late, and you're looking for the version of Amir's resume that mentions water treatment. Unanet keeps your people's qualifications and your past projects in one place, so you can find them and drop them into a template.
+Its proposal features are the main reason to choose it. The system stores your team's qualifications and your past projects in one place. When you need a resume that mentions water treatment, you can find it and add it to a template.
 
-It shows your firm's connections inside Outlook as well. So if a coworker already knows the person you're writing to, you can ask them to put in a good word.
+It also shows your firm's connections inside Outlook. If a colleague already knows the person you're writing to, you can ask for an introduction.
 
 Here are Unanet CRM's main features:
 
@@ -100,30 +93,30 @@ Here are Unanet CRM's main features:
 - **Champ Agents:** AI help for business development and marketing teams
 - **Integrations:** Unanet's ERP, Deltek, Procore, Sage, and Trimble
 
-Here are some things I like about Unanet CRM:
+**Pros**
 
-- Made for your industry from the start
-- Proposals stop being a treasure hunt
-- It connects to the accounting tools firms like yours use
+- **Designed for the industry:** The terms and stages already match how engineering firms work.
+- **Faster proposals:** Resumes, project sheets and templates are kept together.
+- **Relationships are visible:** Outlook shows who at your firm knows a contact.
+- **Connects to accounting:** It links to Unanet's ERP and other systems that firms use.
 
-Here are some cons:
+**Cons**
 
-- You have to talk to sales to get a price
-- Somebody needs to keep the resumes and project sheets up to date
+- **No public price:** You'll need a sales call to compare it.
+- **Content needs an owner:** Someone has to keep resumes and project sheets current, or the templates lose their value.
 
-Overall, this is my pick if proposals take up your evenings. Before the demo, count how many you wrote last year and how many hours each one took. You'll need that number to decide if the price is worth it.
+Unanet CRM is the best choice if proposals take up a large part of your week. Before the demo, count how many you wrote last year and the hours each one took, so you can judge the quote. If you write only a few a year, Insightly or Copper will cost less to run.
 
 ### 2. Deltek Vantagepoint
 
 - **Best for:** Firms that want one system for the entire job
 - **Pricing:** [Ask Deltek](https://www.deltek.com/products/erp/vantagepoint/), since there's no price on the page
-- **What I like:** It scores each pursuit against the ones you've won before
 
-Vantagepoint is an ERP with a CRM inside it. You track a client from the first conversation, and once you win, the same system plans the staff, the hours, and the invoices.
+Deltek Vantagepoint is an ERP with a CRM inside it. You track a client from the first conversation, and once you win, the same system plans the staff, the hours and the invoices.
 
-Deltek's AI is called Dela. It looks at your past wins, gives each pursuit a score, and flags the go/no-go decision for you. It's a lot harder to say "let's just go for it" when your own history is telling you not to.
+Deltek's AI, called Dela, helps you choose what to bid on. It scores each pursuit against your past wins and flags the go/no-go decision. That gives a partner meeting something firmer to discuss than optimism about a job.
 
-Just make sure you want the project and money side too. Buying Vantagepoint to keep track of contacts is like renting a crane to hang a picture.
+It only makes sense if you want the project and finance side too. Moving to a new ERP is a large project, and it isn't necessary if you're only looking for better client records.
 
 Here are Deltek Vantagepoint's main features:
 
@@ -136,31 +129,31 @@ Here are Deltek Vantagepoint's main features:
 - **Project planning:** Gantt charts and a dashboard for each project
 - **Billing and accounting:** in the same application
 
-Here are some things I like about Deltek Vantagepoint:
+**Pros**
 
-- One system from the first coffee to the last invoice
-- You can check staffing before you promise a start date
-- It works with Outlook and Gmail
+- **One system from first contact to invoice:** Nothing has to be re-entered after a win.
+- **Scores based on your own history:** You can see which pursuits resemble the ones you've won.
+- **Staffing is visible early:** You can check capacity before you promise a start date.
+- **Works with your inbox:** There's an add-in for Outlook and Gmail.
 
-Here are some cons:
+**Cons**
 
-- No price on the page
-- Moving your projects and accounting is a big job
-- It's more than you need if you only want a CRM
+- **No public price:** You have to contact sales.
+- **A demanding move:** Transferring projects and accounting takes planning and time.
+- **More than a CRM:** Firms that only need contacts and pursuits won't use most of it.
 
-Overall, it's a strong choice if your project software is due for a change anyway. If you're happy with how you run projects today, get a smaller CRM and leave the rest alone.
+Vantagepoint is a strong option if your project software is due for replacement anyway. If you're happy with how you run projects today, choose a smaller CRM and leave the rest in place.
 
 ### 3. Insightly
 
 - **Best for:** Smooth handovers from sales to the project team
 - **Pricing:** Plus is $29 per user a month, billed yearly, and onboarding is $1,500
-- **What I like:** A won deal turns into a project
 
-Say you win a small pumping station. Now somebody has to tell the project engineer about the narrow access road, the neighbor who hates noise, and the one date that can't move.
+Insightly is a general CRM with project management built in. When you win a job, you convert the opportunity into a project, and the emails, files and notes can move with it.
 
-In Insightly, you convert the opportunity into a project. The emails, files, and notes can come along, so your project engineer can read what the client said. That beats a five-minute briefing in the parking lot.
+That's valuable in engineering, because small details matter. If the client mentioned a narrow access road or a date that can't move, the project engineer can read it in the client's own words.
 
-One tip before you start: if you add your own fields to a deal, add the same ones to projects and match them up. They only copy over if you do.
+One detail needs attention during setup. If you add your own fields to opportunities, create the same ones on projects and map them to each other, because their values only copy over once that's done.
 
 Here are Insightly's main features:
 
@@ -176,39 +169,39 @@ Here are Insightly's main features:
 - **AI Copilot:** from Professional
 - **Quotes and price books:** on Enterprise
 
-Here are some things I like about Insightly:
+**Pros**
 
-- The project team starts with the full story
-- Deals and projects are in one tool
-- There's a 14-day trial with no card
+- **Deals become projects:** The project team starts with the full history.
+- **Two tools in one:** You may not need separate project software for smaller jobs.
+- **Clear pricing:** You can work out the cost without a sales call.
+- **A free trial:** You have 14 days on Plus or Professional, with no card needed.
 
-Here are some cons:
+**Cons**
 
-- Guided onboarding costs $1,500, and the pricing page lists it as required
-- Resumes and past projects for your proposals would live somewhere else
-- Lead routing starts on Professional, at $49
+- **An onboarding fee:** Guided onboarding is $1,500, and the pricing page lists it as required.
+- **No proposal library:** Resumes and past project sheets need another home.
+- **Lead routing costs more:** It starts on Professional, at $49.
 
-Overall, I'd put this at the top of the list for a firm of twelve. Four people pay $116 a month on Plus, plus that one-time onboarding.
+Insightly is the best overall fit for a firm of twelve. Four people pay $116 a month on Plus, plus the one-time onboarding. If you write proposals every week, compare that with a quote from Unanet.
 
 ### 4. Omniscient
 
 - **Best for:** Meeting clients before there's a tender
 - **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** It finds the people you should be having coffee with
 
-By the time a job is public, someone has usually been talking to the client for months. [Omniscient](/) helps that someone be you.
+[Omniscient](/) is an agentic CRM that covers the sale from finding clients to closing the deal. For an engineering firm, its strongest part is the beginning, when you're trying to meet the right people early.
 
-You describe who you'd like to work for, such as "heads of facilities at food factories in Ohio". You get a [list of people](/product/find-leads/) with verified work emails, and Otto, the AI agent inside, writes a first email and the follow-ups. They go out from your own mailbox and stop when the person answers.
+You describe who you'd like to work for, such as "heads of facilities at food factories in Ohio". You get a [list of people](/product/find-leads/) with verified work emails, and Otto, its AI agent, writes a first email and the follow-ups. They go out from your own mailbox and stop when the person answers.
 
-A good first email to a facilities manager isn't a sales pitch, by the way. Try something like this:
+A useful, specific message works better here than a sales pitch. For example:
 
-> Hi Dana, I read that you're adding a second line in Dayton. We did the floor loading for a plant about that size last year, and the drains were the tricky part. Happy to share what we'd do differently, if it helps.
+> Hi Dana, I read that you're adding a second line in Dayton. We did the floor loading for a plant about that size last year, and the drains needed the most attention. Happy to share what we learned, if it helps.
 
-Once you're talking, your emails and meetings save themselves on the right company. And on Pro, you get a one-page brief before each meeting, which is lovely when you've come straight from a site visit:
+Once you're in contact, your emails and meetings are saved to the right company automatically. On Pro, you also get a one-page brief before each meeting, which helps when you're coming straight from a site visit:
 
-![A brief for the next meeting in Omniscient, with who is coming, open items and questions to ask](/assets/blog/product/meeting-prep.webp "Two minutes of reading before you ring the bell")
+![A brief for the next meeting in Omniscient, with who is coming, open items and questions to ask](/assets/blog/product/meeting-prep.webp "Who's coming, what's open and what to ask, on one page")
 
-The Chrome extension helps while you're doing your homework, too. Open a company's website and you'll see who your firm already knows there and which deals are open:
+The Chrome extension supports your research. When you open a company's website, it shows who your firm already knows there and which deals are open:
 
 ![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "Your history with a company, next to its website")
 
@@ -229,19 +222,20 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals, on Pro
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- You can reach owners and facility managers before they write a tender
-- Nobody has to type up their emails and meetings
-- Your own fields can hold things like service, region, and expected bid date
+- **You can reach clients early:** Lead lists help you contact owners and facility managers before a tender is written.
+- **Little manual entry:** Emails and meetings are recorded for you.
+- **Fields you can define:** You can track service, region and expected bid date.
+- **Prepared for each meeting:** On Pro, the brief covers who's coming and what's still open.
 
-Here are some cons:
+**Cons**
 
-- It doesn't store resumes or build proposals
-- There's no project or time tracking
-- Meeting briefs and call notes need Pro, at $139
+- **No proposal tools:** It doesn't store resumes or build proposals.
+- **No project management:** Time and project tracking need another system.
+- **Meeting features cost more:** Briefs and call notes are on Pro, at $139.
 
-Overall, get this if you keep coming second to people who got there first. Your four sellers pay $156 a month on Email or $556 on Pro. If you're losing evenings to proposals, go with Unanet.
+Choose Omniscient if you often hear about jobs too late. Four sellers pay $156 a month on Email or $556 on Pro. If proposals are the harder problem, Unanet is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-engineering-firms&start=crm
@@ -249,15 +243,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ### 5. HubSpot
 
-- **Best for:** Firms that get work from their website
+- **Best for:** Firms that get inquiries from their website
 - **Pricing:** Free for two users, then from $20 per seat a month
-- **What I like:** Someone fills in a form and you're already following up
 
-Maybe you do structural surveys, energy reports, or small jobs for builders. People find you online in the evening and write to three firms at once.
+HubSpot is a CRM with strong marketing tools. It suits firms that offer structural surveys, energy reports or small jobs for builders, where clients search online and contact several firms at once.
 
-With HubSpot, they fill in a form or book a time on your calendar, and they show up as a contact. You can send a reply from a template and see when it's been opened.
+Visitors can fill in a form or book a time on your calendar, and they appear as contacts right away. You can answer from a template and see when your email has been opened, so it's easier to be the first to respond.
 
-It's a different story if you do four big bridges a year. HubSpot will hold those just fine, but you'd be using a small corner of it.
+For a firm that wins a few large projects a year, HubSpot works, but you'd use only a small part of it.
 
 Here are HubSpot's main features:
 
@@ -270,30 +263,29 @@ Here are HubSpot's main features:
 - **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
 - **Forecasting:** also on Professional
 
-Here are some things I like about HubSpot:
+**Pros**
 
-- The forms and booking links are really good
-- View-only seats are free on paid plans, so the other eight can look things up
-- It's easy to learn
+- **Good forms and booking links:** Inquiries reach your CRM without manual work.
+- **Free view-only seats:** On paid plans, the other eight people can look things up at no cost.
+- **Easy to learn:** Most people can use the basics within a day or two.
 
-Here are some cons:
+**Cons**
 
-- Proposals and resumes have to live in another tool
-- Automatic follow-ups need Professional, from $100 a seat plus $1,500 for onboarding
+- **No proposal support:** Resumes and project sheets have to be kept in another tool.
+- **Follow-ups need a higher plan:** Automatic sequences are on Professional, from $100 a seat plus $1,500 for onboarding.
 
-Overall, it's a great fit for smaller jobs that come in online. Four seats on Starter are $80 a month, and I'd stay there until you're getting more requests than you can answer by hand.
+HubSpot is a great fit for smaller jobs that come in online. Four seats on Starter cost $80 a month, and that plan is enough until you have more requests than you can answer by hand. For long pursuits, Pipedrive or Insightly is more natural.
 
 ### 6. Copper
 
 - **Best for:** Small firms that use Google Workspace
-- **Pricing:** Basic is $23 per seat a month, Professional is $59, billed yearly
-- **What I like:** Engineers don't have to open another program
+- **Pricing:** Basic is $23 per seat a month and Professional is $59, billed yearly
 
-Every firm has someone who says, "I'll put it in the system later." Copper is for that person. It sits inside Gmail and Google Calendar, so the client's record is right there while you're answering their email.
+Copper is a CRM that works inside Gmail and Google Calendar. The client's record appears beside the email you're answering, so engineers can update it without opening another program.
 
-When you win a job, you can duplicate the deal into a project and track the work from there. It's simple, and for a small team simple might be all you want.
+When you win a job, you can duplicate the deal into a project and track the work from there. It's a simple approach that's often enough for a small team.
 
-If your firm is on Outlook, though, skip this one. Copper is built around Google.
+Copper is built around Google, so it isn't a good option for firms on Outlook.
 
 Here are Copper's main features:
 
@@ -305,31 +297,30 @@ Here are Copper's main features:
 - **Reports:** activity and pipeline reports from Professional, and custom ones on Business
 - **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
 
-Here are some things I like about Copper:
+**Pros**
 
-- It's in the inbox you've already got open
-- A won deal can turn into a project
-- Files in Google Drive stay connected to the client
+- **Works in the inbox:** People are more likely to keep records up to date.
+- **Deals can become projects:** You can follow the work after you win it.
+- **Google Drive stays connected:** Drawings and documents are linked to the client.
 
-Here are some cons:
+**Cons**
 
-- Marking a deal as won or lost needs Professional
-- Basic stops at 2,500 contacts
-- You'll write your proposals somewhere else
+- **Won and lost tracking costs more:** It needs Professional, and most bidding firms will want it.
+- **A contact limit on Basic:** You can store 2,500.
+- **Proposals are separate:** You'll write them in another tool.
 
-Overall, it's a really comfortable choice for a small Google office. Basic is $92 a month for your four sellers. But a firm that bids on things should know what it won, so I'd plan for Professional at $236.
+Copper is a comfortable choice for a small firm on Google Workspace. Four sellers pay $92 a month on Basic, though Professional, at $236, is the realistic plan if you want to know your win rate. Firms on Microsoft should look at Insightly or Pipedrive.
 
 ### 7. Pipedrive
 
-- **Best for:** Seeing every pursuit at once
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-- **What I like:** Your Monday meeting gets a lot shorter
+- **Best for:** Seeing every pursuit on one board
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day trial
 
-Heard about it. Met them. Asked to bid. Submitted. Interview. Won.
+Pipedrive is a visual sales CRM. For an engineering firm, six stages are usually enough: Heard about it, Met them, Asked to bid, Submitted, Interview and Won. Each pursuit is a card you drag along as things move.
 
-Put those six stages in Pipedrive and you've got a board everyone understands in about ten seconds. You drag a card along as things move, and you can see right away that you've got nine jobs in "submitted" and nothing new coming in.
+The board makes gaps easy to notice. If nine jobs are waiting in "Submitted" and nothing new is coming in, you'll see it at once.
 
-There's a setting that turns a card red when it's been sitting still for too long. It's helpful, but give it lots of time. If your clients take six months to pick an engineer, a warning after two weeks will just turn the whole board red.
+You can also have a card turn red when it hasn't moved for a while. Set a long period for this. If your clients take six months to choose an engineer, a two-week warning would mark almost every job as late.
 
 Here are Pipedrive's main features:
 
@@ -340,30 +331,30 @@ Here are Pipedrive's main features:
 - **Email sync:** from Growth, with one account a user
 - **Automations:** 50 per company on Growth and 150 on Premium
 
-Here are some things I like about Pipedrive:
+**Pros**
 
-- You can set up the six stages in one sitting
-- Slow pursuits are easy to spot
-- There's no limit on contacts
+- **Quick to set up:** The six stages take one short session.
+- **Slow pursuits stand out:** The color change prompts you to check in.
+- **Unlimited contacts:** You can keep every client you've ever worked with.
 
-Here are some cons:
+**Cons**
 
-- Email sync and automations start on Growth
-- Reusable resumes and project sheets need another home
+- **Automatic records start on Growth:** The first plan has no email sync or automations.
+- **No proposal storage:** Resumes and project sheets need another system.
+- **The price needs checking:** The pricing page couldn't be read for this guide.
 
-Overall, it's the one I'd pick for a firm that has tried a CRM before and hated it. You'd need four seats. Its pricing page blocks automated readers, so check the current price before you decide.
+Pipedrive is a good second attempt for a firm that has found other CRMs too complicated. You'd need four seats, so check the current price first. If the handover to the project team matters more, choose Insightly.
 
 ### 8. monday CRM
 
 - **Best for:** Firms that already plan projects in monday
-- **Pricing:** From $12 per seat a month, billed yearly, with at least three seats
-- **What I like:** Pursuits and projects are side by side
+- **Pricing:** From $12 per seat a month, billed yearly, with a minimum of three seats
 
-If your project boards are in monday.com already, you can put your pursuits right next to them. Nobody has to learn a new tool, and the project team can see what's coming in three months.
+monday CRM uses the same boards as the monday.com work platform. If your projects are already planned there, you can keep your pursuits beside them, and the project team can see what may be coming in the next few months.
 
-You also get free viewers on every plan. So the eight engineers who don't sell can still check what the client asked for.
+Every plan includes free viewers. The eight engineers who don't sell can still check what a client asked for.
 
-It isn't as strong at remembering relationships. A row on a board tells you a job's status, and it won't tell you much about six years of friendly lunches unless somebody writes that down.
+It's less suited to tracking relationships. A board shows the status of a job clearly, but the history with a client depends on someone writing it down.
 
 Here are monday CRM's main features:
 
@@ -374,31 +365,30 @@ Here are monday CRM's main features:
 - **Automations:** 250 a month on Standard and 25,000 on Pro
 - **Email sequences and mass emails:** from Pro
 
-Here are some things I like about monday CRM:
+**Pros**
 
-- One place for work you want and work you've won
-- Free viewers for the rest of the firm
-- You can change a board yourself in a minute
+- **Pursuits and projects together:** Your team works in one familiar tool.
+- **Free viewers:** The rest of the firm can follow along at no cost.
+- **Easy to change:** You can edit a board yourself without technical help.
 
-Here are some cons:
+**Cons**
 
-- Seats come in packs of 3, 5, 10, and 15, so four people pay for five
-- Two-way email needs Standard
-- Basic holds 1,000 contacts and deals together
+- **Seats come in packs:** They're sold in 3, 5, 10 and 15, so four people pay for five.
+- **Email costs more:** Two-way sync starts on Standard.
+- **A low limit on Basic:** It holds 1,000 contacts and deals combined.
 
-Overall, it's an easy yes if you're using monday anyway. Five seats on Basic are $60 a month, and I'd look at Standard, at $85, so your emails sync too.
+monday CRM is an easy decision if your firm already uses monday. Five seats cost $60 a month on Basic or $85 on Standard, which is the better plan because it syncs your email. If you're new to monday, Insightly gives you a stronger handover.
 
 ### 9. Salesforce
 
 - **Best for:** Firms with offices in several cities
-- **Pricing:** Starter is $25 per user a month, Pro Suite is $100
-- **What I like:** One view of a client for every office
+- **Pricing:** Starter is $25 per user a month. Pro Suite is $100, billed yearly
 
-Picture this. Your Denver office is trying to win over a developer that Chicago has worked with for eight years. Nobody mentions it until both offices turn up in the same meeting. Awkward!
+Salesforce is a highly adaptable CRM for larger organizations. Its value for an engineering group is a shared view of each client. If your Denver office is pursuing a developer that Chicago has worked with for eight years, both offices can see that before the first meeting.
 
-Salesforce is good at sorting that out. Every office sees the same client, and you can decide who's allowed to see and change what.
+You can also decide who may view or change each type of record, which matters more as a firm grows.
 
-It does need someone to look after it. In a firm of twelve, that's going to be an engineer who had other plans for the weekend.
+It needs someone to manage it. In a firm of twelve, that work would probably fall to an engineer, and it takes time away from projects.
 
 Here are Salesforce's main features:
 
@@ -409,65 +399,66 @@ Here are Salesforce's main features:
 - **Flow Builder:** for automations, with 5 flows on Pro Suite
 - **Sales, service, marketing, and commerce:** all in one app on Starter
 
-Here are some things I like about Salesforce:
+**Pros**
 
-- It has room for as many offices as you open
-- Starter is a cheap way to see if you like it
+- **One client record for every office:** Teams can coordinate before they contact the same person.
+- **Room to grow:** You can add offices, departments and plans over time.
+- **A low first step:** Starter lets you try it for $25 a user.
 
-Here are some cons:
+**Cons**
 
-- Forecasts and automations need Pro Suite, at $100
-- Setting it up takes time, and often some outside help
-- It's too much for one small office
+- **Forecasts and automations cost more:** They need Pro Suite, at $100.
+- **Setup takes time:** Many firms bring in outside help.
+- **Too much for one small office:** The cost and upkeep are hard to justify.
 
-Overall, it makes sense once you've got several offices and someone to run it. Four people on Pro Suite pay $400 a month.
+Salesforce makes sense once you have several offices and a person to run the system. Four people on Pro Suite pay $400 a month. Smaller firms will get results sooner with Insightly or Copper.
 
 ## How much does a CRM for engineers cost?
 
-Here's what four sellers pay each month with the tools whose prices are easy to compare:
+Here's what four sellers pay each month with some of the tools that publish their prices:
 
 ![Monthly price for four sellers: monday CRM $60, HubSpot $80, Copper $92, Salesforce $400, Omniscient $556](/assets/blog/best-crm-for-engineering-firms/four-sellers.svg)
 
-The plans aren't equal, so read this with care. monday CRM, HubSpot, and Copper are on their cheapest paid plans. Salesforce is on Pro Suite. Omniscient is on Pro, with call notes and meeting briefs, and it's $156 if you only want the lead lists and outreach on Email.
+The plans in the chart aren't equal, so compare them with care. monday CRM, HubSpot and Copper are shown on their cheapest paid plans, and Salesforce is on Pro Suite. Omniscient is on Pro, with call notes and meeting briefs. It costs $156 if you only need the lead lists and outreach on Email.
 
-Also, compare it with your proposals. Let's say an hour of an engineer's time is worth $120. A sixty-hour proposal then costs you $7,200. If a CRM talks you out of one hopeless bid a year, it's paid for itself.
+It's also worth comparing the price with the cost of your proposals. If an hour of an engineer's time is worth $120, a sixty-hour proposal costs $7,200. A CRM that helps you avoid one unlikely bid a year could pay for itself.
 
 ## How to decide if you should bid
 
-You don't need software for this one. Get the people who'd do the work into a room for ten minutes and ask these five questions:
+You can improve this decision without any software. Bring together the people who'd do the work for ten minutes, and go through five questions:
 
 ```graphic
 kind: rows
 # The ten-minute bid meeting
-> If you can't get three good answers, let this one go
-Did we talk to them before it was public? | [+ Yes is a great sign] | If the first you heard was the tender, somebody else is probably ahead
-Have we built this exact thing? | [+ Show the project] | "Something similar" only counts for half
-Do we know who decides? | [+ By name] | "The city" isn't a name
-Do we have people free in those months? | [~ Check first] | Winning a job you can't staff is its own kind of trouble
-Why would they pick us? | [- One sentence] | If nobody at the table can finish it, you've got your answer
+> If you can't give three good answers, consider passing on this one
+Did we talk to them before it was public? | [+ Yes is a great sign] | If you first heard of it from the tender, another firm is probably ahead
+Have we built this exact thing? | [+ Show the project] | A similar project helps, but less than a direct match
+Do we know who decides? | [+ By name] | "The city" is too general, so find the person
+Do we have people free in those months? | [~ Check first] | A job you can't staff puts the client relationship at risk
+Why would they pick us? | [- One sentence] | If nobody can finish the sentence, the client may not see a reason either
 ```
 
-Then save the answers on the deal, along with whether you won. It'll feel pointless the first few times. After a year or two, you'll be able to look back and see that you win half of your water jobs and almost none of your schools. That's worth more than any feature in this post.
+Save the answers on the deal, along with whether you won. It may not seem useful at first, but after a year or two you'll be able to see patterns, such as winning half of your water projects and very few schools. That tells you where your proposal hours are best spent.
 
 ## How to get your engineers to use it
 
-You buy the CRM, you send one excited email about it, and three months later there are eleven contacts in there. Nine of them are yours.
+New software often starts well and then fades once people get busy. These three steps make it more likely to last:
 
-Here's what I'd try:
+1. **Start with your own contacts.** List the 30 people you'd most like to work for, with the last time you spoke to each of them. The CRM is useful from the first day, and colleagues can see how it's meant to work.
+2. **Connect the calendars and inboxes.** Do it for the four people who sell, right at the start. Records then build up without extra effort from anyone.
+3. **Use it in your weekly meeting.** Open the board and discuss the jobs on it. If a pursuit isn't there, ask its owner to add it before you talk about it.
 
-1. **Start with your own coffees.** List the 30 people you'd most like to work for, with the last time you spoke to each of them.
-2. **Connect the calendars and inboxes.** Do it for the four people who sell, on day one. Then it fills up without anyone feeling watched.
-3. **Use it in the Monday meeting.** Open the board and talk about what's on it. If a job isn't there, it doesn't get discussed.
-
-Number three is the one that works. People update things pretty quickly when it's the only way to get their job talked about.
+The third step has the most effect, because it gives people a clear reason to keep their pursuits up to date.
 
 ## Which CRM is best for engineering firms?
 
-If you write a lot of proposals, talk to Unanet. If you want one system for clients, projects, and invoices, talk to Deltek. For a firm of around twelve, I'd try Insightly for the handover, or Copper if everybody's in Gmail all day.
+If you write a lot of proposals, talk to Unanet. If you want clients, projects and invoices in one system, talk to Deltek. For a firm of around twelve, Insightly is the best place to start because of its handover, and Copper is a good alternative if everyone works in Gmail.
 
-And if you're tired of hearing about jobs when they're already public, try [Omniscient](/). You can build your first list of clients this afternoon and have a coffee in the calendar by next week.
+If you'd like to meet clients before jobs are public, try [Omniscient](/). You can build a first list of target clients during the free trial.
 
-Here are a few more posts you might like:
+Whichever you choose, begin with the four people who sell and your current pursuits. Once those are up to date, the next bid decision should be easier to make. Best of luck with it!
+
+For further reading:
 
 - [CRMs that enter the data for you](/blog/crm-with-automatic-data-entry/)
 - [Copper CRM review](/blog/copper-crm-review/)
@@ -477,7 +468,7 @@ Q: What CRM do engineering firms use?
 A: Many large ones use systems made for the industry, such as Deltek Vantagepoint or Unanet CRM. Smaller firms often do well with a general CRM like Insightly, Copper, Pipedrive or HubSpot.
 Q: What is the difference between a CRM and an ERP for engineers?
 A: The CRM helps you win work, so it holds people, pursuits and proposals. The ERP helps you do the work, so it holds staffing, time, costs and invoices. Deltek Vantagepoint has both in one system.
-Q: Do all our engineers need a seat in the CRM?
+Q: Do all your engineers need a seat in the CRM?
 A: Usually only the ones who talk to clients about new work. HubSpot's paid plans and monday CRM both have free view-only access, so everyone else can still look things up.
 Q: What stages should an engineering pipeline have?
 A: Try Heard about it, Met them, Asked to bid, Submitted, Interview and Won. Add Lost too, and write down the reason each time.

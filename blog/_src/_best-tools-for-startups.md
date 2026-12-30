@@ -11,25 +11,23 @@ summary: "9 tools that cover work, building and selling for a startup of four, w
 
 # 9 Best Tools for Startups in 2027
 
-There are four of you, one good idea, and a dining table that belongs to somebody's aunt. You haven't built anything yet. But Tim has already shared a spreadsheet called "Our stack", and it's got 26 tools in it.
+A new company can run on about nine tools, and most of them are free for the first few months. The hard part is knowing which ones to get first, and when a paid plan is worth the money.
 
-Tim means well. Picking tools feels like progress, and it's a lot more fun than calling strangers.
+This guide covers the best tools for startups in the order you're likely to need them. For each one, you'll see what it does, its main features, the pros and cons, and the point where it makes sense to start paying. Prices are worked out for a team of four.
 
-Here's the thing, though. You can run a young company on about nine tools, and most of them are free for the first few months. So this is the list I'd give four friends who are starting something tomorrow. I'll go through what each tool does, what it costs, and the day it's worth paying for.
-
-One of the nine is ours. Omniscient helps you find customers and keep track of them, and you won't need it in week one. When we get to it, I'll tell you how to know it's time.
+To keep the advice concrete, many of the examples use the same small company: four founders building an app that helps school bands track their instruments.
 
 ## What to look for in startup tools
 
-You'll change your mind a lot in the first year, so I'd pick tools that let you:
+Your plans will probably change a lot in the first year, so it helps to pick tools that are easy to start and easy to leave. Check these points before you sign up:
 
-- **Start for free:** And check what the free plan leaves out. It's often old messages, older notes or extra people.
-- **Leave without a fight:** Can you export your work? If you can't, think twice.
-- **Pay by the month at first:** Yearly prices are lower, but a year is a long time when you're three weeks old.
-- **Connect it to the rest:** Your tools should talk to each other so you don't have to copy things around.
-- **Skip the training:** If it takes a week to learn, it's for a bigger company.
+- **What the free plan leaves out:** The usual limits are old messages, older notes or extra people. Knowing the limit tells you when you'll have to pay.
+- **How you get your work out:** Look for an export option before you put anything important in.
+- **Monthly billing:** Yearly prices are lower, but a year is a long commitment when your needs are still changing.
+- **Connections to your other tools:** You'll save time if you don't have to copy information between them.
+- **Time to learn:** A tool that takes a week of training was probably designed for a larger company.
 
-And if a tool doesn't fit one of these three jobs, it can probably wait:
+It also helps to ask which job a tool does. A young startup has three main ones, and anything outside them can usually wait:
 
 ```graphic
 kind: cols
@@ -58,7 +56,7 @@ Tool | Domain | Free plan | Four people, when you pay | Best for
 Google Workspace | workspace.google.com | 14-day trial | [$28 a month](https://workspace.google.com/pricing) | Email and files
 Slack | slack.com | Yes | [$29 a month](https://slack.com/pricing) | Quick chats
 Notion | notion.com | Yes | [$40 a month](https://www.notion.com/pricing) | Writing things down
-Claude | claude.ai | Yes | [$68 a month](https://claude.com/pricing) | Jobs you can't hire for yet
+Claude | claude.ai | Yes | [$68 a month](https://claude.com/pricing) | Writing, research and code
 Lovable | lovable.dev | Yes | [$25 a month](https://lovable.dev/pricing) | Your first version
 Granola | granola.ai | Yes | [$56 a month, or a free year](https://www.granola.ai/pricing) | Customer calls
 Calendly | calendly.com | Yes | [$40 a month](https://calendly.com/pricing) | Booking meetings
@@ -68,15 +66,12 @@ Zapier | zapier.com | Yes | [$19.99 a month](https://zapier.com/pricing) | Conne
 
 ### 1. Google Workspace
 
-- **Best for:** Email, calendar and files with your own company name
+- **Best for:** Email, calendar and files under your own company name
 - **Pricing:** Starter is $7 per user a month on a yearly plan
-- **What I like:** Everybody already knows how to use it
 
-Let's say your idea is an app that helps school bands keep track of their instruments. You write to a band teacher from a free Gmail address with two dots and a year in it. She's got 90 teenagers and a trombone missing. She's not opening that.
+Google Workspace gives you business email on your own domain, along with a shared calendar, documents, file storage and video calls. If your team already uses Gmail and Google Docs, it will feel familiar from the start.
 
-Now try it from "ana@" your own domain. It looks like a company, because it is one. That's really the reason to get this first. The shared calendar, documents and video calls come with it.
-
-This is the one tool I'd pay for on day one. It gets harder to move your email later.
+The email address is the main reason to get it first. A school is more likely to open a message from "ana@" your company's domain than one from a free Gmail address. It's also the one tool here worth paying for on day one, because moving your email later is slow work.
 
 Here are Google Workspace's main features:
 
@@ -89,31 +84,30 @@ Here are Google Workspace's main features:
 - **Appointment booking pages:** from Standard
 - **Mail merge:** one email to many people, with their names in it, from Standard
 
-Here are some things I like about Google Workspace:
+**Pros**
 
-- Most of the other tools here connect to it
-- You can try it for 14 days first
-- Files belong to the company, so they stay when somebody leaves
+- **Most of a small office in one plan:** Email, calendar, files and video calls come together at $7 a user.
+- **Works with other tools:** Many of the products on this list connect to your Google email or calendar.
+- **A trial before you pay:** You get 14 days to set it up and see if it suits the team.
 
-Here are some cons:
+**Cons**
 
-- There's no free plan with your own domain
-- You pay for each person
-- The shared folders will be a mess by month three (they always are)
+- **No free plan with your own domain:** You'll pay once the trial ends.
+- **Useful extras start on Standard:** Meeting recording, booking pages and Gemini in Docs cost $14 a user a month.
+- **A yearly commitment for the lowest price:** The $7 rate is for a one-year plan.
 
-Overall, get Starter. Four people pay $28 a month, and you'll have a proper email address for every conversation that follows.
+Starter is enough for almost any new company, and four people pay $28 a month. Consider Standard only if you need to record meetings or want booking pages built in.
 
 ### 2. Slack
 
 - **Best for:** Quick questions that don't need an email
 - **Pricing:** Free, then Pro is $7.25 per user a month, billed yearly
-- **What I like:** Your other tools can post updates in it
 
-When you're all at the aunt's dining table, you can talk. Once Priya's at a school in Ohio and Joe's working nights, you need a place to say "the login page is broken again".
+Slack is a team chat app organized into channels, which are group chats that each cover one topic. It's most helpful when you work in different places or at different hours, since everyone can catch up in the same thread.
 
-Slack gives you channels, which are group chats with a topic. Make four of them: one for the product, one for customers, one for things that are on fire, and one for lunch. You'll be tempted to make 20. Four's plenty.
+Your other tools can post there too, so a new signup or a booked meeting can show up as a message. Four channels are plenty at first. For example, you might have one each for the product, customers, urgent problems and general chat.
 
-The free plan is fine at first. The day to pay is when you search for something a customer said in the spring and it's gone, because Free only goes back 90 days.
+The free plan only shows the last 90 days of messages. That's the limit to watch, because at some point you'll want to look up what a customer said last spring.
 
 Here are Slack's main features:
 
@@ -126,31 +120,28 @@ Here are Slack's main features:
 - **AI search and daily recaps:** from Business+
 - **Slackbot:** an AI helper that answers questions, from Business+
 
-Here are some things I like about Slack:
+**Pros**
 
-- Quick answers, and fewer internal emails
-- It connects to more than 2,600 apps
-- New teams can get 50% off for the first three months
+- **A large app directory:** It connects to more than 2,600 apps, so alerts from other tools can reach the whole team.
+- **Room to start free:** You get channels, 10 apps and one-on-one calls without paying.
+- **A discount for new teams:** New customers can get 50% off for the first three months.
 
-Here are some cons:
+**Cons**
 
-- Older messages disappear from view on Free
-- It can eat your whole afternoon
-- Decisions get lost in the chat, so write the big ones down somewhere else
+- **Free history is short:** Messages older than 90 days are hidden unless you upgrade.
+- **Group calls need Pro:** On Free, huddles are for two people only.
+- **Decisions are easy to lose in chat:** You'll want to write the important ones down somewhere permanent, such as Notion.
 
-Overall, start on Free and see how long it lasts. When you pay, Pro is enough for a small team.
+Start on Free, and move to Pro when the 90-day limit gets in your way. Four people pay $29 a month. If you all sit in the same room most days, you may not need it for a while.
 
 ### 3. Notion
 
-- **Best for:** Writing something down once so nobody asks again
+- **Best for:** Plans, decisions and notes the whole team can find
 - **Pricing:** Free, then Plus is $10 per seat a month, billed yearly
-- **What I like:** Your notes, plans and to-do list can live together
 
-How do we handle refunds? Which shade of blue did we pick? What did we promise that school in Dayton? If the answers are in four different heads, you'll spend all day asking each other.
+Notion combines documents with simple databases, so notes, project plans and to-do lists can sit side by side. It's a good home for answers people ask for repeatedly, such as how you handle refunds or what you promised a customer.
 
-Put them in Notion. It's a mix between a document and a simple database, so it's good for almost anything you'd write down. Start with five pages: what you're building, what you've decided, what's next, how things work, and who your customers are.
-
-There are some gorgeous templates out there with 60 pages in them. Resist! You'd be tidying it by Wednesday.
+Five pages will cover most early needs: what you're building, what you've decided, what's next, how things work and who your customers are. Large templates look tempting, but they take effort to maintain, and a small team rarely uses all of one.
 
 Here are Notion's main features:
 
@@ -163,31 +154,30 @@ Here are Notion's main features:
 - **Notetaker:** writes up your meetings, on Business
 - **Search across apps:** including Slack and Google Drive, on Business
 
-Here are some things I like about Notion:
+**Pros**
 
-- New people can read up on everything in an afternoon
-- You can share a page with someone outside the team
-- You can export your whole workspace if you leave
+- **One place to get up to speed:** A new teammate can read your plans and decisions without asking for each one.
+- **Easy to share outside the team:** Free includes 10 guests, so an advisor or a contractor can see a page.
+- **You can take your work with you:** Notion lets you export the whole workspace.
 
-Here are some cons:
+**Cons**
 
-- The full AI is on Business, at $20 a seat
-- It's easy to spend more time decorating it than using it
-- It's not a great place to track customers once you have a lot of them
+- **The full AI is on Business:** That's $20 a seat a month, billed yearly, which is double the price of Plus.
+- **Small uploads on Free:** Each file can be up to 5 MB, so longer videos won't fit.
+- **It isn't a CRM:** You can list customers in a database, but their emails and meetings won't be recorded for you.
 
-Overall, it's the best home for the things you'd forget. Stay on Free until you hit a limit.
+Notion suits any team that wants its knowledge written down. Stay on Free until you hit the upload or history limit, then expect to pay $40 a month for four people on Plus. If Google Docs already covers your notes, you can wait.
 
 ### 4. Claude
 
-- **Best for:** The jobs you can't hire anyone for yet
+- **Best for:** Help with writing, research, spreadsheets and code
 - **Pricing:** Free, then Pro is $17 a month if you pay for a year
-- **What I like:** It's good at writing, code and spreadsheets
 
-A four-person startup needs a lawyer, a designer, a marketer and a bookkeeper. You've got Joe.
+Claude is an AI assistant. You can ask it to explain a contract in plain words, rewrite a pricing page, find a mistake in a spreadsheet or help you write code. For a small team without a marketer or an analyst, that covers a lot of everyday work.
 
-Claude is an AI assistant that can help with a bit of everything. It can explain a contract in normal words, rewrite your pricing page, find out why a spreadsheet is adding up wrong, and help you write code. You can also show it your plan and ask what's wrong with it. It'll tell you, kindly.
+It can also review your thinking. Share your plan and ask what's weak about it, and you'll get a useful list of questions to answer.
 
-Be careful with anything that really matters. It can be wrong and sound very certain, so get a real lawyer to look at the contract before you sign.
+Like any AI assistant, it can be wrong while sounding certain. Check important answers, and have a lawyer read a contract before you sign it.
 
 Here are Claude's main features:
 
@@ -199,31 +189,30 @@ Here are Claude's main features:
 - **Excel, Word, PowerPoint, and Outlook:** use it inside each one, on paid plans
 - **Team plan:** shared billing and single sign-on, from $20 a seat a month, billed yearly
 
-Here are some things I like about Claude:
+**Pros**
 
-- One tool covers a lot of small jobs
-- The free plan is good enough to find out if you like it
-- You can connect it to other tools on this list
+- **Covers many small jobs:** The same subscription helps with copy, research, spreadsheets and code.
+- **Free plan includes real features:** Web search, file creation and connectors are there before you pay.
+- **Coding help in Pro:** Claude Code is part of the paid plans, which matters if you're building software.
 
-Here are some cons:
+**Cons**
 
-- Free has usage limits, and you'll run into them on a busy day
-- You have to check important answers
-- Everyone needs their own account
+- **Usage limits:** Free has a cap that you're likely to reach on a busy day.
+- **Answers need checking:** Someone has to review anything legal, financial or public.
+- **Priced per person:** Each teammate needs an account, so four Pro seats come to $68 a month.
 
-Overall, I'd start paying when you hit the limit twice in one week. Maybe only two of you need Pro at first. ChatGPT is a good choice too, if you already like it.
+It's worth paying when you reach the free limit twice in one week. You may only need Pro for one or two people at first. If your team already likes ChatGPT, there's no pressing reason to switch.
 
 ### 5. Lovable
 
 - **Best for:** A first version you can show to someone
 - **Pricing:** Free, then Pro is $25 a month for the whole team
-- **What I like:** You don't pay more when you add people
 
-You could spend four months building the perfect instrument tracker. Or you could show a teacher something clumsy on Thursday and find out she only cares about one thing: who's got the tuba.
+Lovable builds websites and web apps from a written description. You might type "a page where students sign an instrument out with their name", see a working page, and then ask for changes in the same chat.
 
-Lovable lets you describe an app in plain words, and it builds one you can click on. You type "a page where students sign an instrument out with their name", and you get something close. Then you keep asking for changes.
+This is useful before you've written any code, because you can put something in front of customers and learn what they care about. A rough version shown this week usually teaches you more than a polished one in four months.
 
-It charges with credits. A small change, like a new button color, takes about half a credit. A simple landing page with pictures takes about 1.7. So think about what you want before you type, because changing your mind costs a little each time.
+Building uses credits. A small change, such as a new button color, takes about half a credit, and a simple landing page with pictures takes about 1.7. It pays to plan your request first, since every round of changes uses a little more.
 
 Here are Lovable's main features:
 
@@ -236,31 +225,30 @@ Here are Lovable's main features:
 - **Your code is yours:** you own everything you make
 - **Security center and design templates:** on Business, at $50 a month
 
-Here are some things I like about Lovable:
+**Pros**
 
-- You can have something to show in a day
-- One price covers all four of you
-- It can make your website as well
+- **One price for the team:** Adding a fourth person doesn't raise the bill.
+- **No coding needed to start:** A founder without a technical background can build a first version.
+- **You own the code:** A developer can continue from what you made.
 
-Here are some cons:
+**Cons**
 
-- You may want a developer once real customers depend on it
-- Credits go faster than you'd think while you're experimenting
-- It's so easy to build things that you might forget to ask if anyone wants them
+- **Credits are hard to predict:** Experimenting uses them up faster than making planned changes.
+- **Free is small:** With 30 credits a month, you can test an idea but not do much more.
+- **Your own domain needs Pro:** The free plan also keeps the Lovable badge on your site.
 
-Overall, stay on Free until you've shown it to five people. If two of them ask when they can use it, pay the $25.
+Choose Lovable if nobody on the team codes or you want to test an idea quickly. Show the free version to five people first, and pay the $25 if at least two ask when they can use it. Plan on involving a developer once customers depend on the product.
 
 ### 6. Granola
 
 - **Best for:** Remembering what your first customers said
 - **Pricing:** Free, then Business is $14 per user a month
-- **What I like:** Startups can get a year of Business for free
 
-Your first 20 customer calls will teach you more than anything else you do this year. And you'll be too excited to take notes.
+Granola is an AI notetaker that writes up your meetings. It records the audio from your computer or phone, so no bot joins the call, and it works with any meeting app.
 
-Granola writes them for you. It listens through your computer or phone, so no bot joins the call, and gives you clean notes when you hang up. After ten calls, you can ask, "What did teachers complain about most?"
+Your first 20 customer calls will shape the product, so accurate notes are worth having. After ten or so, you can ask a question across all of them, such as "What did teachers complain about most?"
 
-Always tell people you're using it. "I'm using a notetaker so I can listen properly, is that okay?" works well, and most people will like that you asked.
+Always tell people you're using it. A simple "I'm using a notetaker so I can listen properly, is that okay?" is enough.
 
 Here are Granola's main features:
 
@@ -273,31 +261,30 @@ Here are Granola's main features:
 - **Notion, HubSpot, and Zapier:** from Business
 - **Follow-up emails:** drafted after a call, from Business
 
-Here are some things I like about Granola:
+**Pros**
 
-- You can look at the person you're talking to
-- There's no robot in the meeting
-- Accepted startups get 12 months of Business free
+- **No bot in the meeting:** Guests won't see an extra participant join the call.
+- **Questions across calls:** You can look for patterns in customer feedback, even on the free plan.
+- **A free year for startups:** Companies accepted into its startup offer get 12 months of Business free.
 
-Here are some cons:
+**Cons**
 
-- On Free, you only get the last 30 days
-- You need to remember to start it
-- You have to ask for permission each time
+- **Short history on Basic:** You can only look back 30 days, which is less than most research projects take.
+- **Consent is up to you:** Because no bot appears, you have to tell people yourself.
+- **Notion and HubSpot need Business:** On Basic, Slack is the only one of these connections you get.
 
-Overall, apply for the free year before you do anything else. It's the best deal on this list.
+If you're talking to customers every week, apply for the free year before you pay for anything. Without it, Business costs $56 a month for four people. Teams that rarely take calls will be fine on Basic.
 
 ### 7. Calendly
 
-- **Best for:** Booking a call without five emails
+- **Best for:** Booking calls without a long email thread
 - **Pricing:** Free, then Standard is $10 per seat a month, billed yearly
-- **What I like:** It takes about five minutes to set up
 
-Teachers are free at odd times. 7:10 in the morning, say, or during the lunch break on Thursdays. Going back and forth about that by email could take a week.
+Calendly gives you a booking link that shows when you're free. The other person picks a time, and the meeting is added to both calendars. You can put the link in your email signature or on your website.
 
-With Calendly, you send a link, they pick a time that's open in your calendar, and it shows up for both of you. Put it in your email signature and on your website, and you're done.
+It helps most when your customers keep unusual hours. A teacher, for example, may only be free before school or over lunch, and a link lets them choose without going back and forth.
 
-The free plan gives you one type of meeting, and for one founder that's often all you need.
+Free includes one type of meeting, which is often enough while a single founder takes the calls.
 
 Here are Calendly's main features:
 
@@ -309,37 +296,34 @@ Here are Calendly's main features:
 - **Round-robin:** shares calls between teammates, from Teams
 - **Browser extension:** on every plan
 
-Here are some things I like about Calendly:
+**Pros**
 
-- The person booking doesn't need an account
-- It checks your calendar, so you won't get double-booked
-- Free lasts a long time
+- **Simple for the other person:** They can book without creating an account.
+- **No limit on bookings:** Free allows as many one-on-one meetings as you like.
+- **Payments at booking:** From Standard, you can charge for a session through Stripe or PayPal.
 
-Here are some cons:
+**Cons**
 
-- Reminders aren't on the free plan
-- Sharing calls between you costs $16 a seat, on Teams
-- A link on its own can feel cold, so write a friendly line with it
+- **Reminders cost extra:** They start on Standard, and they're the main defense against missed calls.
+- **Sharing calls costs more:** Round-robin needs Teams, at $16 a seat a month, billed yearly.
+- **One calendar on Free:** If you also keep a personal calendar, you'll have to block that time yourself.
 
-Overall, use the free plan until you need a second meeting type or people start forgetting to turn up. If you go for Google Workspace Standard, it comes with its own booking pages, so you may not need this.
+Free is a good fit until you need a second meeting type or people start missing calls. Four seats on Standard cost $40 a month, though you may only need one or two. If you choose Google Workspace Standard, it includes booking pages, so check those first.
 
 ### 8. Omniscient
 
-- **Best for:** Finding your customers and keeping track of them
+- **Best for:** Finding customers and keeping track of them
 - **Pricing:** Starts at $39 per seat a month, billed yearly
-- **What I like:** It keeps itself up to date from your email
 
-With three customers, you can keep everything in your head. With ten, Ana says, "I thought you were calling them back," and Tim says, "I thought you were."
+[Omniscient](/) is an agentic CRM. A CRM is one shared place for every customer and every conversation, and this one also helps you find new customers and contact them. You connect your email and calendar, and it adds up to a year of past messages to the right people.
 
-That's when you want a CRM, which is one shared place for every customer and every conversation. With [Omniscient](/), you connect your email and calendar, and it adds up to a year of past messages to the right people. So you can see who's waiting for an answer, even if they wrote to somebody else.
+To find new buyers, you describe who you're looking for, such as "band directors at high schools in Ohio". You get a list of people with verified work emails, and you can write to them from your own mailbox. Follow-ups stop when someone replies.
 
-It's also good at finding the next ten. You describe who you're looking for, such as "band directors at high schools in Ohio", and you get a list of people with verified work emails. Then you can write to them from your own mailbox, and the follow-ups stop when they reply.
-
-Each deal gets a card on a board, so you can all see what's happening:
+Each deal is a card on a board, so everyone can see its stage, amount and owner:
 
 ![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "Every open deal, and who's looking after it")
 
-And if you find someone on LinkedIn, the Chrome extension saves them for you:
+When you find someone on LinkedIn, the Chrome extension saves them to your CRM:
 
 ![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Save someone without leaving their profile")
 
@@ -363,19 +347,20 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
 - **Website visitors:** see which companies are looking at your site, on Pro
 
-Here are some things I like about Omniscient:
+**Pros**
 
-- It [finds people who might buy](/product/find-leads/), which is the hard part early on
-- It [cleans up duplicates and fills in details](/product/clean-data/) for you
-- All four of you see the same history
+- **Helps with the first step of selling:** It [finds people who might buy](/product/find-leads/) as well as storing the ones you know.
+- **Less upkeep:** It [merges duplicates and fills in missing details](/product/clean-data/), so nobody has to tidy the records.
+- **Shared history:** Anyone on the team can see what was said to a customer, whoever they wrote to.
 
-Here are some cons:
+**Cons**
 
-- There's no free plan, only a 14-day trial
-- It's too early if you have three customers
-- Call notes and asking Otto questions need Pro, at $139
+- **No free plan:** You get a 14-day trial, then pay from $39 a seat.
+- **Too early for some teams:** With three customers, a spreadsheet does the job.
+- **Call notes and Otto's answers need Pro:** That plan is $139 a seat a month, billed yearly.
+- **No phone dialer:** If you'll sell mainly by calling people, a CRM such as Close is a better fit.
 
-Overall, wait until you can't say from memory where every conversation stands. Until then, a spreadsheet is honestly fine. If only one or two of you sell, you only need one or two seats.
+Omniscient makes sense once you need more customers or can't remember where every conversation stands. Four seats on Email cost $156 a month, but if only one or two of you sell, you only need one or two seats. Before that point, a spreadsheet will do.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-tools-for-startups&start=crm
@@ -385,13 +370,12 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - **Best for:** Making your other tools work together
 - **Pricing:** Free, then Professional starts at $19.99 a month, billed yearly
-- **What I like:** It connects to more than 10,000 apps
 
-Say someone signs up on your website. You'd like a message in Slack, a new row in a spreadsheet, and maybe a small dance. Zapier can do the first two.
+Zapier moves information between apps without code. You choose something that happens in one app and what should happen next in another. For example, a new signup on your website can send a Slack message and add a row to a spreadsheet.
 
-You pick something that happens in one app, and what should happen next in another. That's called a Zap. Free gives you two steps and 100 tasks a month, which is enough for a few simple ones.
+Each of these automations is called a Zap, and each action it completes counts as a task. The free plan allows Zaps with two steps and 100 tasks a month.
 
-Before you build one, check whether your two tools already connect by themselves. A lot of them do, and that's one less thing to look after.
+Before you build one, check whether your two tools already connect directly. Many do, and a built-in connection is one less thing to maintain.
 
 Here are Zapier's main features:
 
@@ -403,19 +387,19 @@ Here are Zapier's main features:
 - **Zapier MCP:** lets Claude or ChatGPT use your other apps, on every plan
 - **Shared Zaps:** for up to 25 people, on Team, from $69 a month
 
-Here are some things I like about Zapier:
+**Pros**
 
-- You don't need to know how to code
-- One account can look after all your small jobs
-- You can test your idea on Free
+- **Very wide coverage:** With more than 10,000 apps, there's a good chance yours are included.
+- **No code required:** Anyone on the team can set up a simple Zap.
+- **Enough on Free to test an idea:** You can see if an automation saves time before you pay.
 
-Here are some cons:
+**Cons**
 
-- The more it does, the more it costs
-- It can stop working when somebody renames a column
-- If only one of you understands it, write down what it does
+- **Cost grows with use:** You pay for tasks, so a busy Zap can push you to a higher tier.
+- **Longer automations need Professional:** Free stops at two steps.
+- **Zaps need looking after:** Renaming a spreadsheet column can break one, so write down what each does.
 
-Overall, it's handy once you've got a few customers and a few tools. Pay when 100 tasks a month isn't enough.
+Zapier becomes useful once you have a few customers and repeat the same copying every week. Pay the $19.99 when 100 tasks a month isn't enough. If your tools already connect to each other, you can skip it.
 
 ## How much do these tools cost for four people?
 
@@ -423,44 +407,42 @@ Here's what each one comes to per month once you start paying. Google Workspace 
 
 ![Monthly cost for four people once you pay: Zapier $19.99, Lovable $25, Slack $29, Notion $40, Calendly $40, Granola $56, Claude $68, Omniscient $156](/assets/blog/best-tools-for-startups/four-people.svg)
 
-If you paid for every single one, you'd spend about $462 a month. Please don't do that yet! In your first few months, you could get by with Google Workspace and two seats of Claude Pro. That's $62.
+Paying for all nine would cost about $462 a month, and you won't need that at the start. In the first few months, you could manage with Google Workspace and two seats of Claude Pro, which comes to $62.
 
-## Which tools can a startup skip?
+## Which tools can a startup wait on?
 
-Tim's spreadsheet had 26 tools. Here's what I'd gently cross out for now:
+Some tools solve problems you don't have yet. Here's a rough guide to when the common ones start to pay off:
 
 ```graphic
 kind: rows
 # These can wait
-A project management tool | [~ Around ten people] | You sit next to each other
-A tool that tracks every click | [~ Around 100 users] | You can still ask all of them
-A help desk | [~ Around 20 questions a day] | Answer from your inbox and learn a lot
-An HR system | [~ When you hire] | You have four people and one aunt
-Anything nobody opened last month | [- Cancel it] | You won't miss it
+A project management tool | [~ Around ten people] | A shared Notion page is enough before that
+A tool that tracks every click | [~ Around 100 users] | You can still ask each user directly
+A help desk | [~ Around 20 questions a day] | Answering from your inbox teaches you a lot
+An HR system | [~ When you hire] | Four founders can manage without one
+Anything nobody opened last month | [- Cancel it] | You're paying for something you don't use
 ```
 
-## How do you keep the list short?
+## How do you keep software costs under control?
 
-Tools pile up when nobody's looking. So once a month, spend ten minutes on this together:
+Subscriptions add up when nobody reviews them. Once a month, spend ten minutes on this together:
 
 ```steps
-1. Open your card statement: Read each tool out loud.
-2. Ask who used it this month: If the room goes quiet, cancel it.
-3. Check the seats: Are you paying for someone who's never logged in?
-4. Write down who owns each account: You don't want the only password to be on a honeymoon.
+1. Read your card statement: List every tool you were charged for, so nothing renews without you noticing.
+2. Ask who used each one this month: If nobody did, cancel it.
+3. Check the seats: Remove anyone who has left or has never logged in.
+4. Write down who owns each account: If the owner is away, someone else should still be able to get in.
 ```
-
-It's oddly satisfying, and it might pay for lunch.
 
 ## Which startup tools should you get first?
 
-On day one, get Google Workspace, and use Slack and Notion for free. In the first weeks, add Claude to help with everything and Lovable to build something you can show. Before your first customer call, ask Granola for the free year and set up a Calendly link.
+On day one, get Google Workspace, and use Slack and Notion for free. In the first weeks, add Claude for everyday work and Lovable to build something you can show. Before your first customer call, apply for Granola's free year and set up a Calendly link.
 
-Then, around your tenth customer, when somebody says "I thought you were calling them back," [try Omniscient](/product/ask-ai/). It's free for 14 days and you don't need a card.
+Around your tenth customer, or when a second person starts selling, it's time for a CRM. You can [try Omniscient](/product/ask-ai/) free for 14 days without a card.
 
-Now close the spreadsheet and go call a band teacher.
+If you're starting today, set up your company email and book one conversation with a possible customer this week. That will tell you more about what you need than any list can. We wish you the best with it!
 
-Here are a few more things you might like:
+These guides may help with the next step:
 
 - [Best CRMs for startups](/blog/best-crm-for-startups/)
 - [Best CRMs for founders](/blog/best-crm-for-founders/)
@@ -472,11 +454,11 @@ A: Start with email, chat, a place to write things down and an AI assistant. The
 Q: What free tools are best for startups?
 A: Slack, Notion, Claude, Lovable, Granola, Calendly and Zapier all have free plans. Granola also gives accepted startups 12 months of its Business plan for free.
 Q: How much should a startup spend on software?
-A: As little as you can until a free plan gets in your way. If four people paid for every tool on this list, it would come to about $462 a month.
+A: Spend as little as you can until a free plan gets in your way. If four people paid for every tool on this list, it would come to about $462 a month.
 Q: When does a startup need a CRM?
-A: When you can't say from memory where every customer conversation stands. For a lot of teams that's around ten customers, or when a second person starts selling.
+A: You need one when you can't say from memory where every customer conversation stands. For a lot of teams that's around ten customers, or when a second person starts selling.
 ```
 
 ```cta
-Find your next ten customers, and keep track of every one.
+Find your next ten customers, and keep track of every one. Try Omniscient free for 14 days.
 ```

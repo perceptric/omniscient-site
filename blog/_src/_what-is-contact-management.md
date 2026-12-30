@@ -107,6 +107,8 @@ On the Pro plan, you also get notes after calls, and you can ask a question such
 
 ![A list of people in Omniscient with their company, job title and contact details](/assets/blog/product/people-list.webp "Contacts in Omniscient, with each person's company, title and details")
 
+![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Earlier emails and meetings with one contact")
+
 It's designed for B2B teams that want to find leads and manage deals too. If you only need an organized address book, it's more than you need, and a contact app or a spreadsheet will be simpler.
 
 ## Common contact management mistakes

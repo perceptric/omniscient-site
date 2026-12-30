@@ -20,6 +20,12 @@
       "claim": "Deals, outreach, workflows, answers with quotes, shared history logged automatically",
       "status": "supported",
       "evidence": "https://tryomniscient.com/ and https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/product/workflows/ and https://tryomniscient.com/product/ask-ai/"
+    },
+    {
+      "id": "omniscient-no-dialer",
+      "claim": "Omniscient has no phone dialer",
+      "status": "supported",
+      "evidence": ".claude/skills/omniscient-positioning/SKILL.md (honest trade-offs)"
     }
   ]
 }
