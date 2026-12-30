@@ -193,7 +193,7 @@ Add up the ones that can close in time, and divide by what's left to sell. Then 
 
 Try it now with your own deals, even if you have to guess a little. If it turns out you're short, you've found out early, and that's the whole point.
 
-And please invite more than ten people to your next barbecue.
+And please invite more than ten people to your next picnic.
 
 ```faq
 Q: What is pipeline coverage?
