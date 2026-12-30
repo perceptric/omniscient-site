@@ -1,4 +1,4 @@
-// The earnings calculator on /affiliates/: 30% of a year of seats at the yearly price.
+// The earnings calculator on /affiliates/: 20% of a year of seats at the yearly price.
 const $ = (id) => document.getElementById(id), box = $("aff"), plans = [...box.querySelectorAll("[data-p]")];
 const usd = (n) => "$" + n.toLocaleString("en-US", { minimumFractionDigits: Number.isInteger(n) ? 0 : 2 });
 function draw() {
@@ -7,7 +7,7 @@ function draw() {
     el.style.setProperty("--p", ((el.value - el.min) / (el.max - el.min)) * 100 + "%");
   }
   const price = +plans.find((b) => b.ariaPressed === "true").dataset.p;
-  const each = Math.round(price * $("af-s").value * 12 * 30) / 100;
+  const each = Math.round(price * $("af-s").value * 12 * 20) / 100;
   $("af-e").textContent = usd(each) + " per customer";
   $("af-t").textContent = "$" + Math.round(each * $("af-c").value).toLocaleString("en-US");
 }
