@@ -151,6 +151,12 @@
       "claim": "Feature list: Open source: host it yourself for free, or use the cloud version; Custom objects, fields, and views: as many as you want, on every plan; Email and calendar sync: with Google and Microsoft, from Pro; Workflows: automate steps without code, on shared credits; AI agents: score leads and draft follow-ups, from Pro; Unlimited dashboards: see your pipeline by stage and owner, from Pro; MCP: use it from Claude, ChatGPT, or Cursor, on every Cloud plan; Call recording: 10 free hours per user a month, from Organization; Detailed permissions and validation rules: from Organization",
       "status": "supported",
       "evidence": "https://twenty.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "twenty-self-org",
+      "claim": "Self-hosted Pro is free; self-hosted Organization, which has detailed permissions, is $19 a user a month billed yearly",
+      "status": "supported",
+      "evidence": "https://twenty.com/pricing (docs/blog-tool-facts.md, Twenty)"
     }
   ]
 }

@@ -94,7 +94,7 @@
     },
     {
       "id": "five",
-      "claim": "5 x $20 = $100; $40 + 4 x $35 = $180; 5 x $139 = $695, 5 x $39 = $195; 5 x $23 = $115; 5 x $12 = $60; 5 x $25 = $125; 5 x $100 = $500 (HubSpot Professional); 5 x $59 = $295 (Copper Professional)",
+      "claim": "5 x $20 = $100; $40 + 4 x $35 = $180; 5 x $139 = $695, 5 x $39 = $195; 5 x $23 = $115; 5 x $12 = $60; 5 x $25 = $125; 5 x $90 = $450 and 5 x $100 = $500 (HubSpot Professional); 5 x $59 = $295 (Copper Professional)",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },

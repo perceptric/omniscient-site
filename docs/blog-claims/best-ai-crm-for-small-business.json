@@ -235,6 +235,36 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "hubspot-pro-five",
+      "claim": "HubSpot Professional is $90 to $100 a seat a month depending on how you pay, plus $1,500 onboarding; five seats are $450 to $500",
+      "status": "math",
+      "evidence": "5 x $90 = $450; 5 x $100 = $500. Prices from https://www.hubspot.com/pricing/sales (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "nutshell-open-leads",
+      "claim": "Nutshell Foundation is limited to 100 open leads",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "pipedrive-trial",
+      "claim": "Pipedrive has a 14-day free trial, and email sync starts on Growth",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "salesflare-trial",
+      "claim": "Salesflare has a 30-day free trial",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "salesforce-flow",
+      "claim": "Salesforce Flow Builder isn't on Starter Suite; Pro Suite allows 5 flows",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (docs/blog-tool-facts.md)"
     }
   ]
 }

@@ -106,9 +106,15 @@
     },
     {
       "id": "example",
-      "claim": "A booking app for dog groomers: PR 212, a poodle on Friday at 10, a 4 MB photo, 60 pages of docs, 24 and 48 hours, a wait of three seconds, 20 minutes lost, an audit on the 18th",
+      "claim": "A booking app for pet groomers: PR 212, an appointment on Friday at 10, a 4 MB photo, 60 pages of docs, a 24 hour cancellation rule, a wait of three seconds, an audit on the 18th",
       "status": "example",
       "evidence": "the example project"
+    },
+    {
+      "id": "crm-mcp",
+      "claim": "HubSpot, Attio, Close and Pipedrive have MCP servers",
+      "status": "supported",
+      "evidence": "docs/blog-claims/best-mcp-servers.json (vendor pages read December 30, 2026)"
     }
   ]
 }

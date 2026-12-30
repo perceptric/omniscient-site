@@ -5,7 +5,7 @@
   "claims": [
     {
       "id": "server",
-      "claim": "More than 60 tools; Amplify add-on with active credits needed; admin path Administration, Organization, Org Info; create on by default, delete off by default; works with Claude, ChatGPT, Copilot, Gemini, Agentforce, VS Code; delete tools ask for confirmation; sequence_enable resumes steps for everyone enrolled; bulk add runs as a batch; throttle defaults to 50 a day; page both lists update tools and says editing isn't possible; needs a licensed user; API limits; not for large data sets; one query can be five or more calls",
+      "claim": "More than 60 tools; Amplify add-on with active credits needed; admin path Administration, Organization, Org Info; create on by default, delete off by default; works with Claude, ChatGPT, Copilot, Gemini, Agentforce, VS Code; delete tools ask for confirmation; sequence_enable resumes steps for everyone enrolled; bulk add runs as a batch; throttle defaults to 50 a day; page both lists update tools and says editing isn't possible; needs a licensed user; API limits; not for large data sets; number of API calls per query can't be predicted; the page doesn't say whether the create switch covers adding prospects or enabling sequences",
       "status": "supported",
       "evidence": "https://support.outreach.io/support/solutions/articles/159000425158"
     },
@@ -47,7 +47,7 @@
     },
     {
       "id": "apollo-prices",
-      "claim": "Apollo has a free plan; Basic $49 a seat a month billed annually; unused credits expire at the end of each billing cycle",
+      "claim": "Apollo has a free plan; Basic about $49 (dollar amount not shown when re-read December 30, 2026, so the post sends readers to Apollo's page) a seat a month billed annually; unused credits expire at the end of each billing cycle",
       "status": "supported",
       "evidence": "https://www.apollo.io/pricing, in docs/blog-tool-facts.md"
     },

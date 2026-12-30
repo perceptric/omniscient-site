@@ -34,7 +34,7 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price. 14-day trial of Pro with 300 verified contacts, no card. Contacts added 50 at a time. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Basic, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Free seats for teammates who don't sell on Pro. Five seats: 5 x 39 = $195, 5 x 69 = $345. No phone dialer, no Free plan",
+      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts a month; Multichannel $79 or $95 with 1,000 and LinkedIn sending from your own account; Pro $139 or $167 with 1,500; Enterprise custom price. Extra contacts $0.04 each, $0.03 on Pro. LinkedIn on Email $25 a month per account. 14-day trial of Pro with 300 verified contacts, no card. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Email, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. No free seats. Five seats: 5 x 39 = $195, 5 x 79 = $395, 5 x 139 = $695. No phone dialer, no Free plan",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
     },
@@ -163,6 +163,12 @@
       "claim": "Feature list: Group messages: up to 1,000 personalized emails per user a month, with open and click tracking; AI Sequences: automated follow-ups that still sound personal; Google Workspace and Microsoft 365 sync: your emails, calendars, and contacts in one place; Tags and saved segments: group your contacts and find them again fast; Prospector: an extension that brings Nimble into Gmail, Outlook, social sites, and the web; 25,000 contacts: plus deals, tasks, and pipelines; Stay-in-touch reminders: weekly, monthly, or whatever you choose; Real people for support: by chat and email, plus daily live Q&A sessions",
       "status": "supported",
       "evidence": "https://www.nimble.com/pricing/ (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "team-math",
+      "claim": "Three users: Gmail Business Standard 3 x $14 = $42; Streak Pro 3 x $49 = $147; folk Standard 3 x $24 = $72; Nimble 3 x $29.90 = $89.70; Omniscient Email 3 x $39 = $117. Nimble: 250 people x 4 weeks = 1,000 emails",
+      "status": "math",
+      "evidence": "the prices above"
     }
   ]
 }

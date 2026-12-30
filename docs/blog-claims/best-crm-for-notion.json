@@ -190,7 +190,7 @@
     },
     {
       "id": "team-of-six",
-      "claim": "Six people, yearly billing: Omniscient Email 6 x $39 = $234 and Pro 6 x $139 = $834; folk Premium 6 x $48 = $288; HubSpot Starter 6 x $20 = $120; Nutshell Growth 6 x $25 = $150; Copper Basic 6 x $23 = $138 and Professional 6 x $59 = $354; Twenty Pro 6 x $9 = $54",
+      "claim": "Six people, yearly billing: Attio Plus $40 + 5 x $35 = $215; Clarify Starter $40 for the whole workspace; Omniscient Email 6 x $39 = $234 and Pro 6 x $139 = $834; folk Premium 6 x $48 = $288; HubSpot Starter 6 x $20 = $120; Nutshell Growth 6 x $25 = $150; Copper Basic 6 x $23 = $138 and Professional 6 x $59 = $354; Twenty Pro 6 x $9 = $54",
       "status": "math",
       "evidence": "Prices from the pages in this log and docs/blog-prices.md"
     }

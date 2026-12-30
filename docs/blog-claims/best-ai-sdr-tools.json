@@ -169,6 +169,12 @@
       "claim": "3 x $49 = $147 (Apollo Basic); 3 x $39 = $117 (Omniscient Email); 1,000 x $0.25 = $250 (Agent Frank)",
       "status": "math",
       "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "frank-price",
+      "claim": "Agent Frank from $499 a month billed quarterly; 3 x $499 = $1,497",
+      "status": "supported",
+      "evidence": "https://www.salesforge.ai/pricing (read December 2026; same price in the claim logs of agentforce-alternatives and mailshake-alternatives)"
     }
   ]
 }

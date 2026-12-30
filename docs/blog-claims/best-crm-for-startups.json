@@ -117,12 +117,6 @@
       "evidence": "https://www.zoho.com/startups/"
     },
     {
-      "id": "zoho-price",
-      "claim": "Free for 3 users; Standard $14, Professional $23, Enterprise $40 a user yearly; tax extra; no contract",
-      "status": "supported",
-      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (US figures from docs/blog-prices.md, read in a browser in December; blank for our reader today)"
-    },
-    {
       "id": "zoho-limits",
       "claim": "Forecasting from Standard; 10 custom fields a module on Standard and 155 on Professional; Blueprint and AI agents from Professional; territories from Enterprise; workflow automation on Free",
       "status": "supported",
@@ -177,52 +171,16 @@
       "evidence": "https://twenty.com/pricing"
     },
     {
-      "id": "m-disc",
-      "claim": "Eight people: HubSpot 8 x $100 = $800, so $80, $400, $600; Attio Pro $100 + 7 x $79 = $653, so $131 and $457; Omniscient Pro 8 x $139 = $1,112 (Email 8 x $39 = $312)",
-      "status": "math",
-      "evidence": "800 x 0.1, 0.5, 0.75; 653 x 0.2 = 130.6, x 0.7 = 457.1"
-    },
-    {
-      "id": "m-table",
-      "claim": "Bills at 3, 8 and 20: Omniscient $117 (Email), $1,112 (Pro), $2,780 (Pro); Email for 8 and 20 is $312 and $780; HubSpot $60, $800, $2,000 (Starter for 8 is $160); Attio $0, $285, $1,601; Salesforce $75, $800, $2,000; Close $105, $792, $1,980 (Essentials for 8 is $280); monday $51, $280 (10 seats), $560; Zoho $0, $112, $800; Freshsales $27, $312, $1,180; Salesflare $87, $392, $980 (Growth for 8 is $232); Twenty $27, $152, $380",
-      "status": "math",
-      "evidence": "seats x plan price; Attio Plus 40 + 7 x 35 = 285, Pro 100 + 19 x 79 = 1,601"
-    },
-    {
       "id": "m-attio",
       "claim": "Ten on Attio Plus $355, eleven on Pro $890",
       "status": "math",
       "evidence": "40 + 9 x 35 = 355; 100 + 10 x 79 = 890"
     },
     {
-      "id": "m-sellers",
-      "claim": "12 sellers: monday $420 (15 seats at $28), HubSpot $1,200; Omniscient has no free seats, so Pro for all 20 is $2,780",
-      "status": "math",
-      "evidence": "15 x 28, 12 x 100, 20 x 139"
-    },
-    {
-      "id": "m-sso",
-      "claim": "SSO at 20: Twenty $780, Attio $2,201, Omniscient custom price",
-      "status": "math",
-      "evidence": "20 x 39; 1,601 + 20 x 30"
-    },
-    {
-      "id": "m-other",
-      "claim": "monday ten Pro seats a year $3,360; seats sold in packs of 3, 5, 10, 15, 20 (team size menu on https://monday.com/crm/pricing); Lightfield capture seat $2,400 a year; Pro Suite is $75 over Starter; Clarify Starter covers about 166 summaries and five sellers with ten calls a week need about 217",
-      "status": "math",
-      "evidence": "8 x 28 x 12; 200 x 12; 100 - 25; 5,000 / 30; 5 x 10 x 52 / 12"
-    },
-    {
       "id": "count",
       "claim": "13 CRMs written up",
       "status": "math",
       "evidence": "13 numbered headings, 13 table rows"
-    },
-    {
-      "id": "ex",
-      "claim": "A startup selling to driving schools with 3, 8 (5 sellers) and 20 (12 sellers) people, forty customers, one owner with six branches, a questionnaire of 140 questions, four hours a month of engineering, a 40-person team, budget range of $150 to $800, opinion on size about ten",
-      "status": "example",
-      "evidence": "Worked example, introduced as 'The example is'"
     },
     {
       "id": "features-hubspot",
@@ -355,6 +313,30 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "zoho-price",
+      "claim": "Free for 3 users; Standard $14, Professional $23, Enterprise $40 a user billed yearly; tax extra; no contract",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser December 30, 2026)"
+    },
+    {
+      "id": "m-verdicts",
+      "claim": "Monthly totals on yearly billing: Zoho CRM Standard $70 for five and $154 for eleven; Salesforce Starter $125 and Pro Suite $500 for five; folk Standard $120 and Premium $240 for five; Streak Pro $245 for five; Twenty Pro for eleven is under $100",
+      "status": "math",
+      "evidence": "5x14, 11x14, 5x25, 5x100, 5x24, 5x48, 5x49, 11x9=99"
+    },
+    {
+      "id": "ex-team",
+      "claim": "A team of eleven where five people sell and six only view",
+      "status": "example",
+      "evidence": "Sample team used to explain free viewers"
+    },
+    {
+      "id": "hs-pro",
+      "claim": "HubSpot Professional $90 to $100 a seat, depending on how you pay",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md)"
     }
   ]
 }

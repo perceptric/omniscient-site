@@ -3,19 +3,89 @@
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
-    {"id": "tabs", "claim": "Search tabs People, Companies, Groups, Schools, Services; guests may be asked to sign in", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a523136"},
-    {"id": "people", "claim": "Plain-language search without quotation marks; filters for past company, school, connections of, service categories, locations, industry", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a525054"},
-    {"id": "boolean", "claim": "AND, OR, NOT in capitals and quotation marks", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a524335"},
-    {"id": "limit", "claim": "250 results or 25 pages on a free account", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a520842"},
-    {"id": "commercial", "claim": "Monthly limit, warning, resets on the 1st, name searches don't count", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a564226"},
-    {"id": "saved", "claim": "Up to three saved searches with weekly alerts", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a545596"},
-    {"id": "contact", "claim": "Contact details are visible to 1st-degree connections; signed-in members can generally see the full profile", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a545600"},
-    {"id": "services", "claim": "Service Pages, free requests for proposals regardless of connection, reviews", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a550345"},
-    {"id": "public", "claim": "Me, profile card, edit next to Public profile & URL, toggles; search engines take weeks or months", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a528138"},
-    {"id": "url", "claim": "Custom URL, first come first served", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a542685"},
-    {"id": "notes", "claim": "Three notes a month on free accounts", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a563153"},
-    {"id": "tools", "claim": "Unauthorized tools that copy data aren't permitted", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"},
-    {"id": "omniscient", "claim": "Describe who you want, get names with graded work emails", "status": "supported", "evidence": "https://tryomniscient.com/product/find-leads/"},
-    {"id": "example", "claim": "Two organizers, four speakers, two sponsors, eleven names, nineteen namesakes, a company of 60, a profile untouched since 2021, 'Director' of 400 people", "status": "example", "evidence": "Sample event and illustrations"}
+    {
+      "id": "tabs",
+      "claim": "Search tabs People, Companies, Groups, Schools, Services; guests may be asked to sign in",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a523136"
+    },
+    {
+      "id": "people",
+      "claim": "Plain-language search without quotation marks; filters for past company, school, connections of, service categories, locations, industry",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a525054"
+    },
+    {
+      "id": "boolean",
+      "claim": "AND, OR, NOT in capitals and quotation marks",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a524335"
+    },
+    {
+      "id": "limit",
+      "claim": "250 results or 25 pages on a free account",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a520842"
+    },
+    {
+      "id": "commercial",
+      "claim": "Monthly limit, warning, resets on the 1st, name searches don't count",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a564226"
+    },
+    {
+      "id": "saved",
+      "claim": "Up to three saved searches with weekly alerts",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a545596"
+    },
+    {
+      "id": "contact",
+      "claim": "Contact details are visible to 1st-degree connections; signed-in members can generally see the full profile",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a545600"
+    },
+    {
+      "id": "services",
+      "claim": "Service Pages, free requests for proposals regardless of connection, reviews",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a550345"
+    },
+    {
+      "id": "public",
+      "claim": "Me, profile card, edit next to Public profile & URL, toggles; search engines take weeks or months",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a528138"
+    },
+    {
+      "id": "url",
+      "claim": "Custom URL, first come first served",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a542685"
+    },
+    {
+      "id": "notes",
+      "claim": "Three notes a month on free accounts",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a563153"
+    },
+    {
+      "id": "tools",
+      "claim": "Unauthorized tools that copy data aren't permitted",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Describe who you want, get names with graded work emails",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/find-leads/"
+    },
+    {
+      "id": "example",
+      "claim": "Two organizers, four speakers, two sponsors, eleven names, a company of 60, a profile unchanged since 2021, 'Director' of 400 people",
+      "status": "example",
+      "evidence": "Sample event and illustrations"
+    }
   ]
 }

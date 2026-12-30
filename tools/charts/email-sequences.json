@@ -2,11 +2,11 @@
 {"icon":"calendar","name":"What happens in the lesson?","text":"Right after booking"},
 {"icon":"users","name":"Did my team find it useful?","text":"The evening of the lesson"},
 {"icon":"clock","name":"When would they do this?","text":"2 days later"},
-{"icon":"refresh","name":"What if somebody leaves?","text":"6 days later"},
+{"icon":"refresh","name":"What if somebody drops out?","text":"6 days later"},
 {"icon":"check","name":"How do we start?","text":"10 days later. A yes at any point ends it"}]},
 {"file":"starts.svg","svgTitle":"Course starts after each email","desc":"Out of 300 people: 19 started after email 1, 9 after email 2, 24 after email 3, 4 after email 4 and 13 after email 5.","type":"bars","label":"300 people","title":"Course starts after each email","max":24,"rows":[
-{"label":"1. What to expect","value":19,"display":"19"},
+{"label":"1. What happens","value":19,"display":"19"},
 {"label":"2. How did it go","value":9,"display":"9"},
-{"label":"3. The shift problem","value":24,"display":"24","hero":true},
-{"label":"4. When somebody leaves","value":4,"display":"4"},
-{"label":"5. Starting on the 15th","value":13,"display":"13"}]}]
+{"label":"3. Fitting in shifts","value":24,"display":"24","hero":true},
+{"label":"4. If somebody drops out","value":4,"display":"4"},
+{"label":"5. How to start","value":13,"display":"13"}]}]

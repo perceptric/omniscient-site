@@ -74,6 +74,28 @@ export function toolsOf(body = "") {
   return out;
 }
 
+// The post's tools in the order it ranks them ("### 1. HubSpot"), so a cover never ranks them differently. Tools the
+// post doesn't number keep the order of its tools table.
+export function rankedTools(body = "") {
+  const table = body.match(/```tools\n([\s\S]*?)```/);
+  const listed = toolsOf(body);
+  if (!table) return listed;
+  const byName = {};
+  for (const line of table[1].split("\n")) {
+    const c = line.replace(/^\s*\|/, "").replace(/\|\s*$/, "").split("|").map((x) => x.trim());
+    const d = listed.find((x) => (c[1] || "").toLowerCase().includes(x));
+    if (d && c[0]) byName[c[0].toLowerCase()] ??= d;
+  }
+  const names = Object.keys(byName);
+  const out = [];
+  for (const m of body.matchAll(/^#{2,3} \d+\. (.+)$/gm)) {
+    const h = m[1].toLowerCase();
+    const n = names.find((x) => x === h) || names.find((x) => h.startsWith(x) || x.startsWith(h));
+    if (n && !out.includes(byName[n])) out.push(byName[n]);
+  }
+  return [...out, ...listed.filter((d) => !out.includes(d))];
+}
+
 function domainsIn(text) {
   const t = ` ${text.toLowerCase()} `;
   const hits = [];
@@ -819,11 +841,18 @@ function checkerField(k, rnd, tone = "paper") {
 const blackCheck = (cx, cy, r = 12) => `<circle cx="${f1(cx)}" cy="${f1(cy)}" r="${f1(r + 3)}" fill="#fff"/><circle cx="${f1(cx)}" cy="${f1(cy)}" r="${f1(r)}" fill="#0a0a0a"/><path d="M${f1(cx - r * 0.42)} ${f1(cy + r * 0.02)} l${f1(r * 0.3)} ${f1(r * 0.3)} l${f1(r * 0.56)} ${f1(-r * 0.6)}" fill="none" stroke="#fff" stroke-width="${f1(r * 0.2)}" stroke-linecap="round" stroke-linejoin="round"/>`;
 const win = (k, x, y, w, h) => windowFrame(k, x, y, w, h);
 const pill = (x, y, w, h, fill) => `<rect x="${f1(x)}" y="${f1(y)}" width="${f1(w)}" height="${f1(h)}" rx="${f1(h / 2)}" fill="${fill}"/>`;
-const stars = (k, x, y, n, s = 18) => Array.from({ length: 5 }, (_, i) => `<path transform="translate(${f1(x + i * (s + 5))} ${f1(y)}) scale(${f1(s / 24)})" d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.9L12 17.6 5.9 20.9l1.2-6.9-5-4.8 6.9-.9z" fill="${i < n ? "#0a0a0a" : "#e4e4e2"}"/>`).join("");
 
-// Best-of lists: a ranked list window with Omniscient picked, a score card and a chart card.
-function brandList(k, rnd, { tools }) {
-  const list = firstOmni(tools).slice(0, 5);
+// Short lines with a plus or a minus: pros and cons, never a rating.
+const prosCons = (k, x, y, marks, gap) => marks.map((plus, i) => {
+  const cy = y + i * gap;
+  return `<circle cx="${x}" cy="${cy}" r="8" fill="${plus ? "#0a0a0a" : "#d8d8d5"}"/><path d="M${x - 4} ${cy}h8${plus ? `M${x} ${cy - 4}v8` : ""}" stroke="${plus ? "#fff" : "#0a0a0a"}" stroke-width="1.8" stroke-linecap="round"/>` + k.bar(x + 20, cy - 4, [150, 118, 134][i % 3], 8, plus ? "#cfcfcc" : C.bar2);
+}).join("");
+
+// Best-of lists: a list window in the post's own order, a card for its first pick and a chart card. No stars or scores:
+// the posts don't rate tools, so the cover must not look as if they do.
+function brandList(k, rnd, { ranked }) {
+  const list = ranked.filter(known).slice(0, 5);
+  const top = list[0] || "tryomniscient.com";
   const x = 150, y = 92, w = 560, h = 446;
   let out = win(k, x, y, w, h);
   const rowH = 76;
@@ -834,13 +863,12 @@ function brandList(k, rnd, { tools }) {
     out += `<rect x="${x + 30}" y="${mid - 12}" width="24" height="24" rx="7" fill="${i === 0 ? "#0a0a0a" : C.s2}"/>` + `<text x="${x + 42}" y="${mid + 5}" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="${i === 0 ? "#fff" : C.meta}">${i + 1}</text>`;
     out += k.tile(x + 98, mid, 46, d);
     out += k.bar(x + 140, mid - 11, 150 + rnd() * 70, 10, i === 0 ? "#0a0a0a" : "#d8d8d5") + k.bar(x + 140, mid + 6, 90 + rnd() * 110, 8, i === 0 ? "#cfcfcc" : C.bar2);
-    out += k.quarters(x + w - 52, mid, 26, Math.max(1, 4 - Math.floor(i / 1.5)));
-    if (i === 0) out += blackCheck(x + w - 18, ry + 2, 11);
+    out += pill(x + w - 92, mid - 9, 54, 18, i === 0 ? "#dcdcd9" : C.bar2);
   });
-  // Score card.
+  // The first pick, with two pros and a con.
   out += k.card(770, 120, 300, 176, 18, { big: true });
-  out += k.quarters(822, 178, 54, 4) + k.bar(866, 160, 120, 12, "#0a0a0a") + k.bar(866, 184, 84, 9, C.bar);
-  out += stars(k, 798, 236, 5, 22);
+  out += k.tile(822, 170, 50, top) + k.bar(866, 154, 120, 12, "#0a0a0a") + k.bar(866, 176, 84, 9, C.bar);
+  out += prosCons(k, 804, 222, [true, true, false], 24);
   // Chart card: one black bar.
   out += k.card(770, 326, 300, 196, 18, { big: true });
   const hs = [54, 78, 66, 96, 120, 88];
@@ -849,12 +877,14 @@ function brandList(k, rnd, { tools }) {
   return out;
 }
 
-// Alternatives: the tool they replace, a swap button and Omniscient picked, two columns of bars, the others on a tray.
-function brandAlternatives(k, rnd, { subject, tools }) {
-  const others = tools.filter((d) => d !== subject && d !== "tryomniscient.com" && known(d)).slice(0, 6);
+// Alternatives: the tool they replace, a swap button and the post's first alternative, two columns of bars, the others
+// on a tray.
+function brandAlternatives(k, rnd, { subject, ranked }) {
+  const [pick = "tryomniscient.com", ...rest] = ranked.filter((d) => d !== subject && known(d));
+  const others = rest.slice(0, 6);
   let out = halo(k, 430, 220, subject, 120);
   out += k.tile(430, 220, 150, subject, { big: true });
-  out += k.omni(770, 220, 150, { glow: true, big: true }) + blackCheck(838, 152, 15);
+  out += pick === "tryomniscient.com" ? k.omni(770, 220, 150, { glow: true, big: true }) : halo(k, 770, 220, pick, 120) + k.tile(770, 220, 150, pick, { big: true });
   out += `<circle cx="600" cy="220" r="32" fill="#fff" filter="url(#${k.id}-s)"/><circle cx="600" cy="220" r="31.5" fill="none" stroke="#000" stroke-opacity=".06"/>` + k.icon("arrows", 587, 207, 26, C.ink, 2);
   for (let i = 0; i < 4; i++) {
     const yy = 336 + i * 30;
@@ -867,7 +897,7 @@ function brandAlternatives(k, rnd, { subject, tools }) {
   return out;
 }
 
-// Versus: two tools face to face, a swap chip, and a comparison card with checks.
+// Versus: two tools face to face, a swap chip, and a comparison card where each side wins some rows.
 function brandVersus(k, rnd, { a, b }) {
   let out = halo(k, 400, 200, a, 120) + halo(k, 800, 200, b, 120);
   out += k.tile(400, 196, 150, a, { big: true }) + k.tile(800, 196, 150, b, { big: true });
@@ -877,14 +907,13 @@ function brandVersus(k, rnd, { a, b }) {
     const yy = 350 + i * 50;
     if (i) out += `<line x1="274" y1="${yy - 12}" x2="926" y2="${yy - 12}" stroke="${C.line}"/>`;
     out += k.bar(280, yy + 6, 120 + ((i * 31) % 50), 10, "#d8d8d5");
-    const leftOn = i % 2 === 0, rightOn = true;
-    out += leftOn ? `<circle cx="590" cy="${yy + 11}" r="11" fill="#e4e4e2"/><path d="M585 ${yy + 11} l4 4 l7 -8" fill="none" stroke="#737373" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>` : `<rect x="580" y="${yy + 9}" width="20" height="4" rx="2" fill="#e4e4e2"/>`;
-    out += rightOn ? blackCheck(820, yy + 11, 11) : "";
+    const none = (cx) => `<rect x="${cx - 10}" y="${yy + 9}" width="20" height="4" rx="2" fill="#d8d8d5"/>`;
+    out += (i !== 1 ? blackCheck(590, yy + 11, 11) : none(590)) + (i !== 2 ? blackCheck(820, yy + 11, 11) : none(820));
   }
   return out;
 }
 
-// Review: the tool's product window (a pipeline board), its logo on top, a rating card and feature chips.
+// Review: the tool's product window (a pipeline board), its logo on top, a card of pros and cons and feature chips. No stars.
 function brandReview(k, rnd, { subject }) {
   const x = 150, y = 112, w = 620, h = 418;
   let out = win(k, x, y, w, h);
@@ -902,9 +931,9 @@ function brandReview(k, rnd, { subject }) {
     }
   }
   out += halo(k, x + 44, y + 40, subject, 90) + k.tile(x + 44, y + 40, 92, subject, { big: true });
-  // Rating card.
+  // Pros and cons.
   out += k.card(820, 132, 260, 150, 18, { big: true });
-  out += stars(k, 848, 166, 4, 26) + k.bar(848, 214, 150, 10, "#0a0a0a") + k.bar(848, 236, 110, 8, C.bar);
+  out += k.bar(840, 160, 110, 11, "#0a0a0a") + prosCons(k, 850, 200, [true, true, false], 28);
   // Feature chips.
   ["mail", "calendar", "trend"].forEach((ic, i) => {
     const yy = 312 + i * 76;
@@ -964,6 +993,7 @@ export function coverArt({ slug, type = "", topic = "", title = "", body = "", t
   const id = `cv-${slug.replace(/[^a-z0-9]/gi, "").slice(0, 24)}`;
   const k = kit(id);
   const tools = given || toolsOf(body);
+  const ranked = given || rankedTools(body);
   const subjectOf = () => domainsIn(`${slug.replace(/-/g, " ")} ${title}`).find((d) => d !== "tryomniscient.com");
   const rnd = rngFor(slug);
   let art, tone = "paper";
@@ -976,12 +1006,12 @@ export function coverArt({ slug, type = "", topic = "", title = "", body = "", t
   } else if (type === "pricing") {
     art = brandPricing(k, rnd, { subject: subjectOf() || tools[0] });
   } else if (type === "alternatives" || /alternatives/i.test(title)) {
-    art = brandAlternatives(k, rnd, { subject: subjectOf() || tools[1], tools });
+    art = brandAlternatives(k, rnd, { subject: subjectOf() || tools[1], ranked });
   } else if (type === "how-to") {
     art = brandGuide(k, rnd, { tools });
     tone = "night";
   } else {
-    art = brandList(k, rnd, { tools });
+    art = brandList(k, rnd, { ranked });
   }
   const bg = checkerField(k, rngFor(slug + "-field"), tone);
   return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">

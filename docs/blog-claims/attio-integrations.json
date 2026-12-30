@@ -107,7 +107,7 @@
     },
     {
       "id": "omniscient-tradeoffs",
-      "claim": "Omniscient has no phone dialer, a shorter track record and about 100 apps",
+      "claim": "Omniscient has no phone dialer, a shorter track record and about 100 apps; it connects to Stripe and Notion",
       "status": "supported",
       "evidence": ".claude/skills/omniscient-positioning/SKILL.md and docs/omniscient-description.md"
     }

@@ -154,7 +154,7 @@
     },
     {
       "id": "example",
-      "claim": "Noor, a company that rents coffee machines to offices, ten salespeople, Leeds, offices with 50 to 300 people, rentals that end in 60 days, 30 requests from each rep, parking space six",
+      "claim": "A company that rents coffee machines to offices, ten salespeople, Leeds, offices with 50 to 300 people, rentals that end in 60 days, 30 requests from each rep",
       "status": "example",
       "evidence": "the example company"
     },

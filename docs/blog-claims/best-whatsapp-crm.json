@@ -94,7 +94,7 @@
     },
     {
       "id": "example",
-      "claim": "Omar's tile company, 400 square meters, six countries, eight people on one number",
+      "claim": "A tile company with four people",
       "status": "example",
       "evidence": "the example company"
     },
@@ -179,7 +179,7 @@
     {
       "id": "examples-2",
       "status": "example",
-      "claim": "400 square meters of tile; 200 new chats after an ad; 900 replies in a month; Nour with nine years; a four-minute voice note",
+      "claim": "200 new chats after an ad; 900 replies in a month; a salesperson named Nour",
       "evidence": "sample situations"
     },
     {

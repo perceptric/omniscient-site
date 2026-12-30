@@ -32,6 +32,12 @@
       "claim": "You can ask Omniscient about any deal or account in plain words, get a list of deals, and see the quote and date behind an answer",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/ask-ai/"
+    },
+    {
+      "id": "omniscient-pro",
+      "claim": "Asking Otto about customers and suggested updates start on the Pro plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/, in docs/omniscient-description.md"
     }
   ]
 }

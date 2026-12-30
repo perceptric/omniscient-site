@@ -1,7 +1,7 @@
 [{"file":"stages.svg","svgTitle":"What LinkedIn is good for at each stage of a deal","desc":"Before the call read the profile. After it, connect. Mid-deal, find the other people. While waiting, watch for changes. After signing, stay in touch.","type":"cards","label":"One deal, about three months","title":"What to use LinkedIn for, stage by stage","cols":2,"items":[
 {"icon":"eye","name":"Before the call","text":"Read the profile, find one good question","tag":"5 minutes"},
 {"icon":"link","name":"After the call","text":"Connect the same day, while they know you","tag":"1 minute"},
-{"icon":"users","name":"Mid-deal","text":"Find the other people who decide","tag":"The one most sellers skip","hero":true},
+{"icon":"users","name":"Mid-deal","text":"Find the other people who decide","tag":"Easy to miss","hero":true},
 {"icon":"refresh","name":"While you wait","text":"Job changes, new sites, new hires","tag":"2 minutes a week"},
 {"icon":"shield","name":"Before they sign","text":"Your own profile, seen by their boss","tag":"Once"},
 {"icon":"star","name":"After they sign","text":"Stay around, and ask who else they know","tag":"Twice a year"}]}]
