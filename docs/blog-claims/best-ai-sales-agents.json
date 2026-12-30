@@ -142,7 +142,7 @@
     },
     {
       "id": "example-cleaning",
-      "claim": "An office cleaning company, Dana, offices with 50 to 200 people, 1,000 companies, 20 offices, 14 people in one afternoon, nine years, 20% and 40% off, a hospital deal, a company with four employees, two weeks",
+      "claim": "An office cleaning company, Dana, offices with 50 to 200 people, 1,000 companies, 20 offices, nine years, 20% and 40% off, a hospital deal, a company with four employees, two weeks",
       "status": "example",
       "evidence": "examples in the post"
     },
@@ -163,6 +163,18 @@
       "claim": "The outbound agent draws on a database of 400 million contacts",
       "status": "supported",
       "evidence": "https://www.11x.ai/outbound (read December 30, 2026)"
+    },
+    {
+      "id": "clay-providers",
+      "claim": "150+ data providers. The pricing page FAQ says 150+ data partners and its comparison table says 200+; posts use 150+",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "apollo-call-recording",
+      "claim": "Call recording is named only under Professional on the pricing page, so the post says from Professional",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read December 30, 2026)"
     }
   ]
 }

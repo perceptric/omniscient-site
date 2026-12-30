@@ -23,7 +23,7 @@ Where to begin:
 
 ## What makes a govcon CRM different?
 
-Most CRMs are designed for sales that take a couple of months and end with a signature. Government work can run for years, and it ends with an award or a debrief, which is the meeting where the agency explains its decision.
+Many CRMs are designed for shorter sales that end with a signature. Government work can run for years, and it ends with an award or a debrief, which is the meeting where the agency explains its decision.
 
 It also has its own vocabulary. A **pursuit** is a contract you're trying to win. **Capture** is the work you do to win it before the RFP is out. A **prime** holds the main contract, and a **sub** does part of the work for them.
 
@@ -45,7 +45,7 @@ Closed | Award or debrief | We know why, either way
 
 - **Long history:** You should be able to see what a contracting officer said 14 months ago, even if the person who heard it has left.
 - **Partners as well as customers:** One pursuit may need links to an agency, a prime and several subs.
-- **Early notice:** Some tools report programs long before they're posted. Most general CRMs don't.
+- **Early notice:** Some tools report programs long before they're posted. A general CRM only holds the ones you add.
 - **A go or no-go step:** Deciding early against a weak bid saves your team weeks of proposal work.
 - **Security that fits your contracts:** This can rule out some tools completely, so it's covered next.
 
@@ -125,7 +125,7 @@ GovWin IQ is a market intelligence service. It isn't a CRM, but it answers an ea
 
 Deltek has more than 150 analysts who talk to government buyers and follow budgets. You may learn about a program while the agency is still working out what it needs, which is a good time to introduce your company.
 
-It also suggests teaming partners. If a contract calls for cleared network engineers and you only have two, that helps you find a company to bid with. Most teams would use it beside a CRM, with GovWin tracking what's coming and the CRM recording who you know there.
+It also suggests teaming partners. If a contract calls for cleared network engineers and you only have two, that helps you find a company to bid with. You'd use it beside a CRM, with GovWin tracking what's coming and the CRM recording who you know there.
 
 Here are GovWin IQ's main features:
 
@@ -220,7 +220,7 @@ Here are Dynamics 365's main features:
 **Cons**
 
 - **Enterprise for the useful extras:** Copilot and forecasting start there, at $105 a user.
-- **Setup usually needs a partner:** Include that fee in your budget.
+- **Setup may need a partner:** If your IT team hasn't set up Dynamics before, include that fee in your budget.
 - **Separate government purchase:** Those versions are sold through Microsoft's licensing channels at a price you have to request.
 
 Dynamics 365 is the natural option for a Microsoft company where IT leads the decision. Five people pay $325 a month on Professional or $525 on Enterprise. If you use Google Workspace, you'd lose much of its advantage.
@@ -405,7 +405,7 @@ A: Yes, it works well for people, meetings and your pipeline. Keep controlled in
 Q: Which CRMs have a FedRAMP authorized version?
 A: Salesforce says its Government Cloud Plus has a FedRAMP Class D authorization, formerly called FedRAMP High. Microsoft says its Dynamics 365 US Government service was granted a FedRAMP High provisional authorization in 2018. These are separate from the regular versions, so check the FedRAMP Marketplace and ask each vendor what's covered.
 Q: What's the difference between GovWin and a CRM?
-A: GovWin tells you which opportunities are coming and who else might bid. A CRM keeps your own contacts, meetings and decisions. Many growth teams use one of each.
+A: GovWin tells you which opportunities are coming and who else might bid. A CRM keeps your own contacts, meetings and decisions. The two work well side by side.
 Q: When should a small contractor buy capture software?
 A: A good time is when you're chasing more than about ten bids at once, or when finance and growth keep separate lists. Before that, a simple CRM with clear stages is enough.
 ```

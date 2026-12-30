@@ -19,7 +19,7 @@ You'll also find a step-by-step way to clean up your contacts before you move th
 
 ## What to look for in contact management software
 
-Start with how you'll use it, since that rules out about half the list:
+Start with how you'll use it, since that narrows the list quickly:
 
 ```graphic
 kind: rows
@@ -156,7 +156,7 @@ Here are Less Annoying CRM's main features:
 
 **Pros**
 
-- **The lowest team price here:** Three people pay $45 a month, plus tax.
+- **The lowest paid price here for three:** Your team pays $45 a month, plus tax.
 - **Email logging is included:** Capsule, by comparison, keeps it for a plan that costs more than twice as much.
 - **A long, easy trial:** You get 30 days and don't need a card.
 
@@ -166,7 +166,7 @@ Here are Less Annoying CRM's main features:
 - **Few ready-made integrations:** Its site lists Mailchimp and Zapier.
 - **Everyone costs the same:** A coworker who only looks things up now and then still needs a $15 seat.
 
-This is the best match for most small offices that want a shared list and helpful support. Look elsewhere if you need built-in automation, or if you want the tool to find new contacts for you.
+This is a strong match for small offices that want a shared list and helpful support, at $45 a month for three people. Look elsewhere if you want automated email sequences or a tool that finds new contacts for you, because neither is on its feature list.
 
 ### 4. Capsule
 
@@ -201,7 +201,7 @@ Here are Capsule's main features:
 
 - **Email logging costs double:** It starts on Growth, at $36 a user a month billed yearly.
 - **Automations need Growth too:** Starter is mostly manual.
-- **A tight free limit:** Many people already have more than 250 contacts in their phone.
+- **A tight free limit:** You may already have more than 250 contacts in your phone.
 
 Choose Capsule if your customer list and your accounting need to stay connected. Three people pay $54 a month on Starter, or $108 on Growth if you want emails on each contact. If you don't use Xero or QuickBooks, Less Annoying CRM costs less.
 
@@ -230,13 +230,14 @@ Here are folk's main features:
 **Pros**
 
 - **Easy capture:** You can save a person from almost any page you're reading.
-- **WhatsApp sync on every plan:** That's rare at this price, and helpful if clients message you there.
+- **WhatsApp sync from the first plan:** This helps if your clients prefer to message you there.
 - **No contact limit:** Your list can grow without pushing you to a higher plan.
 
 **Cons**
 
 - **No free plan:** There's a 14-day trial, then you pay for each user.
 - **Limited history on Standard:** It shows only the last 30 interactions with each person.
+- **One synced account each on Standard:** Each person connects one account, so you'd choose between email and WhatsApp.
 - **Selling features cost double:** Deals and automatic follow-ups start on Premium, at $48 a user a month billed yearly.
 
 folk is the strongest option here for managing a big network with a small team. Three people pay $72 a month on Standard. If you mainly sell, compare the Premium price instead, which is $144 for three.
@@ -364,7 +365,7 @@ Here are Omniscient's main features:
 - **No free plan:** You can try it for 14 days, then it's $39 a seat.
 - **Questions about contacts need Pro:** To [ask Otto who you know](/product/ask-ai/) at a company, you'll need the $139 plan.
 
-Omniscient fits a B2B team whose contacts are customers or future customers. Three people pay $117 a month on Email, the same as Dex's Team plan. If you don't sell to the people on your list, one of the first five tools will suit you better and cost less.
+Omniscient fits a B2B team whose contacts are customers or future customers. Three people pay $117 a month on Email, the same as Dex's Team plan. If you don't sell to the people on your list, Less Annoying CRM, Capsule or folk will suit you better and cost less for a team of three.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-contact-management-software&start=crm
@@ -372,7 +373,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ## How to clean up your contacts before you move them
 
-A new tool will import your mistakes along with your contacts, so clean the list first. Most people can do it in an afternoon:
+A new tool will import your mistakes along with your contacts, so it helps to clean the list first. Try setting aside an afternoon for these steps:
 
 ```steps
 1. Put everyone in one spreadsheet: Export your phone, Gmail and Outlook contacts, and add any business cards you've kept.
@@ -383,7 +384,7 @@ A new tool will import your mistakes along with your contacts, so clean the list
 6. Import ten people first: Check that every detail landed in the right field, then bring in the rest.
 ```
 
-A big reduction is normal. If you start with 1,800 contacts and finish with 600, the 1,200 you removed were people you couldn't have contacted in a useful way.
+Don't worry if the list gets much shorter. If you start with 1,800 contacts and finish with 600, the 1,200 you removed were people you couldn't have contacted in a useful way.
 
 ## What should you write down about each person?
 
@@ -399,7 +400,7 @@ clock | When you last talked | So you can tell if it's been too long
 spark | One personal detail | Just moved house, or prefers calls after ten
 ```
 
-The personal detail is the one people skip most often. It takes a few seconds to add, and it helps you start the next conversation warmly.
+The personal detail is easy to skip. It takes a few seconds to add, and it helps you start the next conversation warmly.
 
 Only write what you'd be comfortable showing the person. In many places, people have the right to ask what you've saved about them. In Europe, that's [part of the GDPR](https://gdpr-info.eu/art-15-gdpr/), the EU's privacy law.
 
@@ -411,7 +412,7 @@ Your spreadsheet can show you which one you need. If you've added a "Status" col
 
 ## Which contact management software is best?
 
-For one person, use Google Contacts, or Dex if you'd like reminders to stay in touch. Less Annoying CRM is the best fit for most small offices, and folk works well for a large network.
+For one person, use Google Contacts, or Dex if you'd like reminders to stay in touch. Less Annoying CRM is a good fit for small offices, and folk works well for a large network.
 
 If you sell to the people on your list, you'll want their emails, deals and next steps in the same place. HubSpot is free for two users. [Omniscient](/) is the one to try if you also want the list to stay current and bring in new buyers.
 

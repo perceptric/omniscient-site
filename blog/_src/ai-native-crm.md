@@ -231,7 +231,7 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **Pro is a big step up:** At $834 a month for six people, it has the highest published total in this comparison.
+- **Pro is a big step up:** At $834 a month for six people, it has the highest total in the price table above.
 - **Cloud only:** You can't host it on your own server. Twenty is the option here for that.
 - **No built-in dialer:** Teams that sell mostly by phone will need another tool for calling.
 
@@ -338,7 +338,7 @@ Here are Clarify's main features:
 **Pros**
 
 - **A free plan you can test properly:** It includes the AI sales agent, the call recorder and 1,000 credits a month.
-- **Recording is always on:** Calls don't use credits to record, so you keep them even when your balance is zero.
+- **Recording doesn't use credits:** Your calls are still recorded when your balance is zero, so you don't lose them in a busy month.
 - **Early credit warnings:** Clarify emails you at 80%, 90% and 100% of your allowance.
 
 **Cons**

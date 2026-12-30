@@ -144,7 +144,7 @@ Here are Omniscient's main features:
 - **Sources you can check:** Facts and suggested updates show the quote they came from.
 - **Covers custom fields:** The fields you create can be filled in along with the standard ones.
 - **Complete leads from LinkedIn:** Saving a person also brings in their job details and work email.
-- **No AI credits:** A busy month of calls won't use up an allowance or raise your bill.
+- **History from before you signed up:** Email and calendar sync can go back up to a year, so records don't start empty.
 
 **Cons**
 
@@ -215,9 +215,9 @@ HubSpot is a strong choice if most of your contacts come through your website. F
 - **Best for:** Companies that need Salesforce anyway
 - **Pricing:** Starts at $25 per user a month. Core is $195, billed yearly
 
-Salesforce covers the basics of data entry on its lowest paid plan. Starter syncs your emails, events and contacts, so reps don't have to log them.
+Salesforce covers a good part of data entry on its lowest paid plan. Starter syncs your emails, events and contacts, so reps don't have to log them. It can also transcribe and summarize video calls.
 
-Calls are a different matter. Conversation insights start on Core, which takes five reps from $125 to $975 a month. Automations that update fields for you start on Pro Suite.
+Starter includes an assistant called Agentforce Coworker as well, which updates records after you confirm. Automations that change fields on their own start on Pro Suite, and deeper call insights are on Core, which takes five reps from $125 to $975 a month.
 
 Here are Salesforce's main features:
 
@@ -234,17 +234,17 @@ Here are Salesforce's main features:
 
 **Pros**
 
-- **Sync from Starter:** Emails, events and contacts are captured for $25 a user.
+- **A capable first plan:** Synced emails and summaries of video calls come with Starter, at $25 a user.
 - **Email integration on every plan:** Even Free Suite connects to Gmail or Outlook.
 - **A 30-day trial:** You'll have time to see what gets logged.
 
 **Cons**
 
-- **Call insights are expensive:** They need the $195 plan.
+- **Deeper call insights are expensive:** They need the $195 plan.
 - **No automation on Starter:** Some fields will always be changed by hand.
 - **Better with an admin:** Without one, it's hard to get the full benefit.
 
-Salesforce makes sense if you need it for other reasons, such as a complex sales process. For data entry alone, Salesflare does more on its first plan at a similar price.
+Salesforce makes sense if you expect to need its deeper setup later, such as custom objects or approval steps. Starter covers five people for $125 a month. If you'd like contacts filled in from email signatures and nothing to administer, Salesflare is easier to live with at a similar price.
 
 ### 4. Attio
 

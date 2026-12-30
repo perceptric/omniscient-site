@@ -5,35 +5,31 @@ target_keyword: "call recorder android"
 meta_description: "Compare 8 call recorder apps for Android. See why so many record only your own voice, which one your phone may already have, and what to use for work."
 type: best-of
 topic: crm
-updated: 2026-12-27
-summary: "Most Android call recorders have the same bad review: "it only records me." We compare 8 that suit different needs, starting with the one you may already own."
+updated: 2026-12-30
+summary: "The 8 best call recorder apps for Android, sorted by what you need, with prices, pros and cons, and how to test one before an important call."
 ---
 
 # 8 Best Call Recorder Apps for Android (2027)
 
-You record a call. It's an important one. The man from the insurance company says, clearly, "Yes, that's covered."
+The most common complaint about Android call recorders is that they capture only one side of the conversation. You record an important call with your insurance company, play it back, and hear yourself agreeing with silence.
 
-You play it back. "Hello? ... Mm-hm. ... Oh, great. So it IS covered? ... Lovely, thank you."
+It isn't always the app's fault. Android no longer gives ordinary apps direct access to the sound of a phone call, so they use other routes, such as the microphone, the loudspeaker or a third line on the call. The result depends on your phone model and network.
 
-That's you. Only you. For four minutes.
+That's why this guide sorts 8 recorders by what you need instead of naming one winner for everyone. It explains how each app gets the sound, what it costs and where it falls short. You'll also find a five-step test to run before you rely on any of them.
 
-This is the great Android call recorder problem, and it isn't the apps being lazy. Android doesn't let ordinary apps into the sound of a phone call any more, so they have to find ways around it: the microphone, the loudspeaker, a setting meant for something else. On some phones that works beautifully. On others you get four minutes of yourself.
+## Which kind of recorder do you need?
 
-So this isn't a list where number one's for everyone. We compared 8 and sorted them by what you need. Start at the top, because the first may already be on your phone.
-
-We don't make a call recorder, by the way. We make a CRM, and it shows up for one paragraph near the end.
-
-## Which kind do you need?
+Two questions will take you to the right part of the list:
 
 ```tree
-# Pick your recorder
+# Find your recorder
 What are you recording?
   Phone calls: Is it for work?
     Yes, customers: Quo
     No, now and then: Is there a Record button in your Phone app?
       Yes: Phone by Google
       No: Cube ACR
-  People in the room: Do you want it typed out?
+  People in the room: Do you want a transcript?
     Yes: Otter
     Just the sound: Easy Voice Recorder
 ```
@@ -42,268 +38,360 @@ What are you recording?
 
 ### 1. Phone by Google
 
-**Best for:** anyone who has it
+- **Best for:** Anyone whose phone and country support it
+- **Pricing:** [Free](https://support.google.com/phoneapp/answer/9803950)
 
-Open your Phone app. Go to the settings. See "Call recording"? Then you're done, close this page and have a biscuit. It records both of you, properly, because it *is* the phone. You can record one call, certain people, or every number you don't know.
+Google's Phone app has its own call recorder. Because it's the app that handles the call, it can record both sides clearly, which other apps often can't.
 
-It tells everyone that the call's being recorded before it begins. Good. That saves you saying it.
+To check whether you have it, open the Phone app's settings and look for "Call recording". Google says you need a Pixel 6 or newer with Android 14, or another phone with Android 9 or newer, in a supported country. Both people are told when recording starts and stops.
 
-**Pros:**
+Here are the Phone app's main features for recording:
 
-- Both voices, clear
-- Free
-- Says it's recording, so nobody's tricked
+- **Record button:** start and stop during a call
+- **Always record:** chosen contacts, or every number that isn't in your contacts
+- **Private storage:** recordings stay on your phone and aren't backed up
+- **Automatic deletion:** choose how long to keep them, in supported markets
+- **Sharing:** send a recording by email or a messaging app
 
-**Cons:**
+**Pros**
 
-- Only on certain phones and networks
-- Your phone may not have the button
-- Made for keeping, not for sharing with a team
+- **Both voices are clear:** It doesn't rely on the microphone picking up the other person.
+- **Nothing to install or pay for:** Many Android phones already use it.
+- **Everyone is informed:** The announcement covers the notice that many laws require.
 
-**Pricing:**
+**Cons**
 
-- [$0](https://support.google.com/phoneapp/answer/9803950)
+- **Limited availability:** Some phones, countries and networks don't support it.
+- **No cloud copy:** If you lose the phone, you lose the recordings.
+- **Not made for teams:** You'd have to share each file by hand.
+
+Check this first, since it's free and the most reliable option for personal calls. If the setting isn't there, try Cube ACR next. For customer calls, a business number will serve you better.
 
 ### 2. Cube ACR
 
-**Best for:** when your phone hasn't got a button
+- **Best for:** Automatic recording when your phone has no built-in option
+- **Pricing:** [Free with ads](https://play.google.com/store/apps/details?id=com.catalinagroup.callrecorder), with paid extras in the app
 
-Cube is the well-known one: more than 50 million downloads and a rating of 4.1. It records by itself, and it can do WhatsApp and Viber calls too, on phones where that works. It needs an accessibility permission to do it, which is a big thing to hand over. Read what it asks for.
+Cube ACR is one of the best-known recorders, with more than 50 million downloads and a 4.2 rating on Google Play. It records incoming and outgoing calls automatically. It can also record calls in WhatsApp, Viber, Google Meet and other apps on supported phones.
 
-Try it on a friend before you trust it with the insurance man.
+It works through Android's accessibility services. That's a broad permission, so read what it covers before you accept. If you hear only yourself, the developer suggests changing the recording source or switching on the loudspeaker automatically.
 
-**Pros:**
+Here are Cube ACR's main features:
 
-- Automatic
-- Tries internet calls as well
-- Saves copies in the cloud
+- **Automatic recording:** for incoming and outgoing calls
+- **Internet calls:** WhatsApp, Viber, Google Meet and more
+- **Recording source settings:** to improve the other person's sound
+- **Voice memos:** record without a call
+- **Starred recordings:** find important calls quickly
+- **Cloud copies:** save files outside your phone
 
-**Cons:**
+**Pros**
 
-- Some phones only give your own voice
-- Wants a powerful permission
-- Extras are paid
+- **Works without you:** Calls are recorded even if you forget to press a button.
+- **Covers internet calls:** Few recorders attempt WhatsApp at all.
+- **Several ways to fix the sound:** You can try different sources before giving up.
 
-**Pricing:**
+**Cons**
 
-- [Free to install](https://play.google.com/store/apps/details?id=com.catalinagroup.callrecorder), with paid extras in the app
+- **Results vary by phone:** Some reviewers still hear only their own voice.
+- **A powerful permission:** Accessibility access lets an app see much of what's on your screen.
+- **Ads and paid extras:** The free version has both.
+
+Cube ACR is the one to try when Google's recorder isn't available. Test it with a friend first, including a WhatsApp call if you need those. If the other voice is missing after you've tried each setting, consider TapeACall.
 
 ### 3. TapeACall
 
-**Best for:** when nothing else gets both voices
+- **Best for:** Phones where other apps can't capture both voices
+- **Pricing:** [Free for 7 days](https://play.google.com/store/apps/details?id=com.tapeacall.com), then a subscription that renews automatically
 
-TapeACall is known for the three-way trick: it's in the call with you, as another line, so the recording doesn't depend on your phone. Then it types the call up if you want. The reviews are mixed, 3.6 on Google Play, and some people write that recordings went missing. So use the seven free days on calls that don't matter.
+TapeACall doesn't depend on your phone's sound. It joins the call as a third line and records from there, so both people are heard equally. Your carrier has to support three-way calling for this to work.
 
-**Pros:**
+Once the call ends, you can turn it into text and move the file to a computer or cloud storage.
 
-- Any length
-- Turns calls into text
-- Send it to Drive or Dropbox
+Here are TapeACall's main features:
 
-**Cons:**
+- **Three-way recording:** independent of your phone model
+- **Calls of any length:** with unlimited storage
+- **Transcription:** in the language your device is set to
+- **Exports:** Dropbox, Evernote, Google Drive or email as an MP3
+- **Labels:** name recordings so you can find them later
 
-- Mixed reviews
-- A subscription after seven days
-- Your network must allow three-way calls
+**Pros**
 
-**Pricing:**
+- **Gets around Android's limits:** It's a different approach for phones that block other recorders.
+- **Good for long calls:** There's no limit on length or storage.
+- **Easy to move files:** You can save copies wherever you keep your work.
 
-- [Free for 7 days](https://play.google.com/store/apps/details?id=com.tapeacall.com), then a subscription
+**Cons**
+
+- **Reliability complaints:** It's rated 3.6 on Google Play, and some reviewers report missing recordings.
+- **Ongoing cost:** You can't keep using it without a subscription.
+- **Carrier limits:** In the US, SimpleTalk and H2o Wireless don't offer three-way calling.
+
+Consider TapeACall if you need both voices and the free apps have failed. Use the seven days to record several unimportant calls and check that each one is saved. If you make business calls every day, Quo offers more for a clear monthly price.
 
 ### 4. callX
 
-**Best for:** choosing who gets recorded
+- **Best for:** Choosing exactly which contacts are recorded
+- **Pricing:** [Free with ads](https://play.google.com/store/apps/details?id=com.smsrobot.callrecorder), with paid extras
 
-"Record the landlord. Never record Mum." callX lets you make that sort of list. It also shows who's calling. Ads pay for it, so expect some.
+callX lets you set rules for each person. You can always record your landlord, for example, and never record your family. There's also an option to record only unknown numbers.
 
-**Pros:**
+It has more than 10 million downloads and a rating of 4.0. The Google Play page shows its last update in October 2022, so check carefully that it works with your version of Android.
 
-- Rules for each person
-- Saves to Drive or Dropbox
-- More than 10 million downloads
+Here are callX's main features:
 
-**Cons:**
+- **Rules by contact or number:** include or exclude anyone
+- **Automatic or manual recording:** for incoming and outgoing calls
+- **Caller ID:** helps identify unknown numbers
+- **MP3 or WAV files:** choose size or quality
+- **Dropbox and Google Drive:** upload recordings
 
-- Has ads
-- Same problem with the other voice on some phones
-- Looks its age
+**Pros**
 
-**Pricing:**
+- **Better privacy at home:** Personal calls can be left out automatically.
+- **Useful for unknown callers:** You'll have a record if a stranger makes a claim or an offer.
+- **Standard file types:** Recordings open on any computer.
 
-- [Free with ads](https://play.google.com/store/apps/details?id=com.smsrobot.callrecorder), paid extras
+**Cons**
+
+- **No recent updates:** Newer phones may not be fully supported.
+- **One-sided audio on some phones:** It has the same limits as other microphone-based apps.
+- **Ads:** The free version includes them.
+
+callX is worth a try on an older phone if you want precise rules. On a newer one, start with Cube ACR, which was updated in December 2026.
 
 ### 5. Quo
 
-**Best for:** recording customers, for work
+- **Best for:** Recording customer calls for work
+- **Pricing:** [From $15 per user a month](https://www.quo.com/pricing), billed yearly. Automatic recording starts on Business, at $23
 
-If it's for business, stop fighting your phone. Get a business number in an app instead. The call runs through Quo, not through Android's locked door, so both voices are there every time. From the Business plan it records on its own and gives you the text and a summary.
+Quo is a business phone system with an Android app. You get a separate number, and calls run through Quo's own service, so it can record both voices whichever phone you use.
 
-And your private calls stay private. That's worth something, too.
+On Business, every call is recorded and returned with a transcript and summary. On Starter, you press a button to record. Your personal number stays separate, which means private calls aren't recorded by accident.
 
-**Pros:**
+Here are Quo's main features:
 
-- Both voices, every time
-- Summary and text on Business
-- Your colleagues can listen in later
+- **Call recording:** manual on Starter and automatic from Business
+- **Summaries and transcripts:** for every call, from Business
+- **Shared numbers:** colleagues can see calls and texts from the same customer
+- **Business texting:** in the US and Canada
+- **Sona AI agent:** answers when nobody's free
+- **HubSpot and Salesforce integrations:** from Business
 
-**Cons:**
+**Pros**
 
-- A new number, or you move yours
-- US and Canada are included, the rest isn't
-- You pay every month
+- **Dependable recordings:** Android's restrictions don't apply to its own calls.
+- **More than an audio file:** You get text you can search and share.
+- **Work and private life stay apart:** You can turn off business calls after hours.
+
+**Cons**
+
+- **Customers need to use the new number:** You can move an existing number over if you prefer.
+- **Calls abroad cost extra:** The US and Canada are included.
+- **A monthly fee:** It's hard to justify for the occasional personal call.
 
 **Pricing (per user, billed yearly):**
 
-- Starter: [$15/month](https://www.quo.com/pricing)
+- Starter: $15/month
 - Business: $23/month
 - Scale: $35/month
 - 7-day trial
 
+Quo is the best choice here for a small business. One person pays $23 a month for automatic recording, and a team of three pays $69. If a written record is all you need, Dialpad is cheaper.
+
 ### 6. Dialpad
 
-**Best for:** work calls you'd like to read
+- **Best for:** A written record of work calls
+- **Pricing:** [From $15 per user a month](https://www.dialpad.com/pricing/), billed yearly, with live transcripts
 
-Same idea, with live text while you talk. If you only need words, the $15 plan does it. If you need the recording itself, that's on the Sell plan.
+Dialpad is also a business phone system, and it concentrates on text. It transcribes the conversation while you talk and gives you a summary once you hang up. You can use it on your Android phone or a computer.
 
-**Pros:**
+Saving the audio is a separate matter. Recording is listed on Dialpad Sell, a product for sales teams that starts at $39.
 
-- Text during the call
-- On your phone and computer
-- $15 to begin
+Here are Dialpad's main features:
 
-**Cons:**
+- **Real-time transcripts:** on every plan
+- **Call summaries:** with the actions you agreed
+- **Video meetings:** included in Connect
+- **CRM integrations:** from Connect Pro
+- **Call recording:** on Sell
 
-- Recordings on Sell, from $39
-- Built for teams
-- More settings than you'd like
+**Pros**
+
+- **Text at the lowest business price:** Transcripts come with the $15 plan.
+- **Helps during the call:** You can check a number on screen before you hang up.
+- **Works on several devices:** Start on your phone and read the notes on a laptop.
+
+**Cons**
+
+- **Audio costs more than double:** You'd go from $15 to $39 a user.
+- **Designed for companies:** It has more settings than one person needs.
+- **Text can contain mistakes:** Without the audio, you can't check an unclear word.
 
 **Pricing (per user, billed yearly):**
 
-- Connect Standard: [$15/month](https://www.dialpad.com/pricing/)
+- Connect Standard: $15/month
 - Connect Pro: $25/month
 - Sell: from $39/month
 
+Dialpad fits if you want to remember what was agreed and don't need to keep the sound. If a recording may matter later, such as in a dispute, pay for Quo Business.
+
 ### 7. Otter
 
-**Best for:** conversations at a table
+- **Best for:** Transcribing conversations in person
+- **Pricing:** [Free for 300 minutes a month](https://otter.ai/pricing). Pro is $16.99 a month billed monthly, or less billed yearly
 
-Not a phone recorder. But lots of people looking for one really want this. A builder and a customer in a kitchen. An interview. Put the phone down between you, press record, and it types while you talk.
+Otter doesn't record phone calls. It's here because many people who search for a call recorder really want to capture a meeting, an interview or a visit to a customer. Put your phone on the table, press record, and it writes down the conversation as it happens.
 
-There's an old-fashioned trick, too: put a phone call on loudspeaker and let Otter on a second device listen. It isn't elegant. It works.
+There is a workaround for phone calls. Put the call on loudspeaker and let Otter listen on a second device. The sound won't be perfect, but it's a simple backup.
 
-**Pros:**
+Here are Otter's main features:
 
-- Types it as you talk
-- 300 minutes a month free
-- 4.8 on Google Play
+- **Live transcription:** follow the text as people speak
+- **Speaker labels:** Otter learns who's talking
+- **AI Chat:** ask questions about the conversation
+- **Photos:** add a picture of a whiteboard to your notes
+- **Audio import:** upload files from a call recorder app
+- **Exports:** text and MP3
 
-**Cons:**
+**Pros**
 
-- Can't record a call by itself
-- Needs a quiet room
-- Wants you to upgrade
+- **Text without extra steps:** You can search and share it straight away.
+- **Highly rated:** It has 4.8 on Google Play.
+- **A useful free plan:** 300 minutes covers several conversations a month.
+
+**Cons**
+
+- **Can't record a call by itself:** You need a second device and the loudspeaker.
+- **Short sessions on Free:** Each recording is limited to 30 minutes.
+- **Needs the internet:** Transcription doesn't work offline.
 
 **Pricing:**
 
-- Free: [$0](https://otter.ai/pricing) with 300 minutes a month
+- Free: $0 with 300 minutes a month
 - Pro: $16.99/month, less if you pay yearly
 - Business: $30/month, less if you pay yearly
 
+Otter is ideal for interviews and site visits. If you only want the audio, or often work without a signal, choose Easy Voice Recorder.
+
 ### 8. Easy Voice Recorder
 
-**Best for:** just the sound, for as long as you like
+- **Best for:** Long audio recordings in the room
+- **Pricing:** [Free with ads](https://play.google.com/store/apps/details?id=com.coffeebeanventures.easyvoicerecorder), with a paid Pro version
 
-A big red button. No time limit. It can turn the recording into text on your phone, without sending it anywhere. For site visits, lectures and band practice, it's lovely, and at 4.7 with over 100 million downloads, plenty of people agree.
+Easy Voice Recorder saves what your phone's microphone hears, with no time limit. The developer is clear that it isn't a call recorder and can't record phone calls on most phones.
 
-**Pros:**
+It can turn a recording into text on the phone itself, without sending it to a server. That's a good feature if you record sensitive meetings. It has more than 100 million downloads and a rating of 4.7.
 
-- Simple
-- No time limits
-- Text made on your own phone
+Here are Easy Voice Recorder's main features:
 
-**Cons:**
+- **No time limits:** record a whole lecture or site visit
+- **On-device transcription:** in seven languages, with a length limit in the free version
+- **Presets:** for voice notes, meetings and music
+- **Widgets and smartwatch support:** start recording quickly
+- **Automatic uploads:** to Google Drive or Dropbox, in Pro
+- **Trimming and folders:** also in Pro
 
-- Not for phone calls
-- Ads in the free one
-- No summaries
+**Pros**
 
-**Pricing:**
+- **Private transcripts:** Your audio doesn't have to leave the phone.
+- **No account needed:** You can record as soon as it's installed.
+- **Files you control:** Recordings are saved in a folder you choose.
 
-- [Free with ads](https://play.google.com/store/apps/details?id=com.coffeebeanventures.easyvoicerecorder), or pay for Pro
+**Cons**
 
-## All 8 compared
+- **Not for phone calls:** You'd need the loudspeaker and a second phone.
+- **Limited free transcripts:** Longer recordings need Pro.
+- **No summaries:** You'll have to pick out the main points yourself.
+
+Easy Voice Recorder is an excellent free tool for lectures, meetings and rehearsals. For automatic notes, Otter does more of the work.
+
+## The 8 recorders compared
 
 ```tools
 Tool | Domain | Records phone calls? | Costs | Best for
-Phone by Google | play.google.com | Yes, on some phones | $0 | Check this first
+Phone by Google | play.google.com | Yes, on supported phones | $0 | Personal calls
 Cube ACR | play.google.com | On many phones | Free, extras paid | Automatic recording
-TapeACall | play.google.com | Yes, three-way | Subscription | Stubborn phones
-callX | play.google.com | On many phones | Free with ads | Rules per person
-Quo | quo.com | Yes, its own number | $15, or $23 automatic | Customers
-Dialpad | dialpad.com | Yes, its own number | $15 for text | Reading calls
-Otter | otter.ai | No, the room | $0 | Interviews
-Easy Voice Recorder | play.google.com | No, the room | Free with ads | Site visits
+TapeACall | play.google.com | Yes, three-way | Subscription | Phones that block other apps
+callX | play.google.com | On many phones | Free with ads | Rules per contact
+Quo | quo.com | Yes, its own number | $15, or $23 automatic | Customer calls
+Dialpad | dialpad.com | Yes, its own number | $15 for text | Written call records
+Otter | otter.ai | No, in-person only | $0 | Interviews
+Easy Voice Recorder | play.google.com | No, in-person only | Free with ads | Long recordings
 ```
 
-## Test it before the call that matters
+## How to test a call recorder
+
+Run this test before you record a call that matters. It takes a few minutes, and it's the only way to know how an app behaves on your phone:
 
 ```steps
-1. Ring a friend: Tell them it's a test. Talk for a minute, both of you.
-2. Play it back: Can you hear them? Not only yourself?
-3. Try it with headphones: Some apps fail right there.
-4. Lock the screen halfway: Does it carry on?
-5. Restart your phone, and try again: Permissions sometimes get switched off after an update.
+1. Call a friend: Tell them it's a test, and talk for a minute each.
+2. Play it back: Check that you can hear both voices clearly.
+3. Try it with headphones: Some apps lose the other person when you use them.
+4. Lock the screen halfway through: Make sure the recording continues.
+5. Restart the phone and repeat: Permissions are sometimes switched off after an update.
 ```
 
-If you only hear yourself, look in the app's settings for "recording source", or let it switch to loudspeaker. If that doesn't help, it's your phone, not you. Go to Quo or the loudspeaker trick.
+If you hear only yourself, open the app's settings and try another "recording source", or let the app turn on the loudspeaker. If neither works, your phone probably blocks that method. A business number or a second device is the next thing to try.
 
-## Are you allowed to?
+## Is it legal to record phone calls?
 
-Depends where you are. In some places it's enough that *you* know. In others, everyone on the call has to say yes. And if the other person's somewhere else, their rules may count too. Look up both.
+It depends on where you are. In some places, it's enough that one person on the call knows. In others, everyone has to agree. If the other person is in a different state or country, their rules may apply too, so check both.
 
-Or do the simple thing. Ask.
+Asking is the safest approach everywhere:
 
-> "Is it okay if I record this, so I don't get anything wrong?"
+> "Is it okay to record this call, so the details are right?"
 
-Say it once the recording's started, so their "yes" is on it. It's kind, it's quick, and insurance men behave much better afterwards.
+Ask once the recording has started, so their answer is saved. Most people will say yes, and it shows them that you take the conversation seriously.
+
+## How to choose a recorder you can trust
+
+A call recorder hears private conversations, so look at these four points before you install one:
 
 ```graphic
 kind: rows
-# Before you install anything
-Who makes it? | [~ Look] | A real company with a website is a good sign
-What does it ask for? | [~ Read] | Contacts and messages, for a recorder? Hm
-Where do recordings go? | [~ Check] | On your phone, or on someone's server?
-Is it really on Google Play? | [- No? Leave it] | Don't install a recorder from a random page
+# Check before you install
+Who makes it? | [~ Look it up] | A company with a website and support is a good sign
+What does it ask for? | [~ Read the list] | Question access to contacts or messages
+Where do recordings go? | [~ Check] | They may stay on your phone or go to a server
+Is it on Google Play? | [- If not, skip it] | Avoid recorders from unknown websites
 ```
 
-These apps hear everything. Be a bit fussy.
+## What to do with recorded customer calls
 
-## If the calls are with customers
+A recording is useful only if someone can find the right part later. Few people will play back a forty-minute call to check what was promised six weeks ago.
 
-A recording is only half of it. Six weeks later, nobody plays back forty minutes to find out what you promised. If you sell to other companies, you can upload the file to Omniscient on our Pro plan, and Otto writes down what was agreed, with the exact words, on that customer's page. We don't record anything and there's no Omniscient app for Android, so you'll need one from this list first. [Here's how it works](/product/calls-email-intelligence/).
+If you sell to other companies, a CRM can turn the recording into notes. With Omniscient, you upload the file, and Otto, its AI agent, writes down what was agreed on that customer's page, along with the exact words. This is part of the Pro plan, at $139 per seat a month billed yearly. Omniscient doesn't record calls, so you'd still need one of the apps above. You can [see how call notes work](/product/calls-email-intelligence/):
 
 ![What Omniscient writes down after a call](/assets/blog/product/call-notes.webp "Notes and next steps from a call")
 
-## Conclusion
+For personal calls, or a handful of business calls a month, a clear file name with the date and the person is enough.
 
-Look in your Phone app. If there's a button, use it. If not, try Cube ACR on a friend. If it's for work, get a business number with Quo and stop wrestling.
+## Which Android call recorder should you choose?
+
+Look in your Phone app first. If Google's recorder is there, it's the best choice for personal calls. If it isn't, test Cube ACR, and keep TapeACall as the backup for stubborn phones.
+
+For work, get a business number. Quo gives you dependable recordings with transcripts, and Dialpad is a cheaper way to get the text alone. For conversations in person, pick Otter for transcripts or Easy Voice Recorder for sound.
+
+Whichever you choose, make one test call today. Then, when the important conversation comes, you'll know both sides are being saved.
 
 **Read more:** [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/) and [What an AI CRM is](/blog/what-is-an-ai-crm/).
 
 ```faq
-Q: Why does my Android call recorder only record my voice?
-A: Android limits how apps can reach the sound of a call. Many apps use the microphone instead, which picks up you but not always the other person. Try the loudspeaker, or a business phone app.
+Q: Why does an Android call recorder only record your own voice?
+A: Android limits how apps can reach the sound of a call. Many apps use the microphone instead, which doesn't always pick up the other person. Try the loudspeaker, or use a business phone app.
 
 Q: Does Android have a built-in call recorder?
-A: Some phones do. Google's Phone app can record calls on certain devices and carriers. Look for "Call recording" in its settings.
+A: Some phones do. Google's Phone app can record calls on certain devices and in certain countries. Look for "Call recording" in its settings.
 
 Q: Is it legal to record calls on Android?
-A: It depends on where you and the other person are. Some places need everyone's permission. Asking first is the safest way.
+A: It depends on where you and the other person are. Some places need everyone's permission, so asking first is the safest way.
 
-Q: Can I record WhatsApp calls on Android?
-A: Cube ACR says it can on phones that support it. Test it first, and ask the other person.
+Q: Can you record WhatsApp calls on Android?
+A: Cube ACR says it can on phones that support it. Test it first, and ask the other person for permission.
 ```
 
 ```cta
-You've got the recording. Now, what did you promise?
+Upload a customer call and see what was promised. Try Omniscient free for 14 days.
 ```

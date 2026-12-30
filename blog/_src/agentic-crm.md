@@ -359,7 +359,7 @@ Lightfield fits a team that spends most of its time on outreach and has the budg
 - **Best for:** Companies whose website and marketing already run on HubSpot
 - **Pricing:** Free for 2 users, then [from $20 per seat a month](https://www.hubspot.com/pricing/sales). Professional is $90 to $100, depending on how you pay
 
-HubSpot keeps marketing, sales and service on one platform, and its agents can use all of that data. When someone fills in your demo form, the form is on their contact record, and the Prospecting Agent can draft the first email for a rep.
+HubSpot keeps marketing, sales and service on one platform, and its agents can see your marketing data as well. When someone fills in your demo form, the form is on their contact record, and the Prospecting Agent can draft the first email for a rep.
 
 A rep reviews the email before it goes out and can regenerate it if it misses the point:
 
@@ -455,7 +455,7 @@ During the trial, count how many suggestions you accept and how many you skip. I
 
 ## Which should you pick?
 
-If you're already on HubSpot or Salesforce, look at their agents first, since you'd avoid moving your data. Attio is the best match if you want to build your own agents. With only one or two jobs to hand over, Day AI is the most affordable place to start.
+If you're already on HubSpot or Salesforce, look at their agents first, since you'd avoid moving your data. Attio is the best match if you want to build your own agents. With only one or two jobs to hand over, Day AI is a low-cost place to start.
 
 Pick [Omniscient](/) if you want [lead finding](/product/find-leads/), call notes and deal updates from one agent, with [one shared memory](/product/omniscience/) and [skills](/product/skills/) for the whole team.
 

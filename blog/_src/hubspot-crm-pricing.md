@@ -285,7 +285,7 @@ Here are Omniscient's main features:
 - **Calendar sync:** your meetings get saved to the right person and deal by themselves
 - **Pipeline board:** drag deals from the first call to won
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
+- **Custom objects and fields:** track whatever your business needs
 - **Chrome extension:** save people from LinkedIn and Sales Navigator
 - **MCP:** use your CRM from Claude, ChatGPT, or Cursor
 - **LinkedIn automation:** connection requests and messages, included from Multichannel
@@ -329,7 +329,7 @@ The right plan depends on the size of your team and how you follow up:
 
 If your main goal is to find more people to sell to, consider [Omniscient](/) instead. Five people pay $195 a month on Email, which comes with [lead finding](/product/find-leads/), follow-up emails and [a shared memory](/product/omniscience/). [Skills](/product/skills/) and deal updates need Pro, which costs more than HubSpot Professional.
 
-A helpful next step is to list who on your team edits records and who only reads them. Once you know how many paid seats you need, the rest of the math is easy. Good luck with your decision.
+A helpful next step is to list who on your team edits records and who only reads them. Once you know how many paid seats you need, you can use the tables above to work out your first-year cost. Good luck with your decision.
 
 ```faq
 Q: What does HubSpot's CRM cost per user?

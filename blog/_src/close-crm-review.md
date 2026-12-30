@@ -113,7 +113,7 @@ The Notetaker covers meetings only. To get transcripts and summaries of phone ca
 
 **AI Agents** are on every plan. **AI Playbooks, Auto Updates, AI email rewrite, and Lead Summaries** start on Growth. Auto Updates is the one most likely to save your reps time, because it fills in CRM fields after a call.
 
-Most of the AI runs on credits. You get 500 a month on Solo, then 1,000, 1,500, and 2,000 per user on Essentials, Growth, and Scale. Unused credits don't roll over. The Notetaker doesn't use any.
+Some of the AI runs on credits. You get 500 a month on Solo, then 1,000, 1,500, and 2,000 per user on Essentials, Growth, and Scale. Unused credits don't roll over. The Notetaker, Lead Summaries and AI email rewrite don't use any.
 
 ### Workflows
 

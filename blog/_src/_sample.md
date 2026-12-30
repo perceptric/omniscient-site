@@ -39,13 +39,13 @@ Numbered lists use mono numbers:
 
 | Tool | Starting price | Free plan | Best for | Notes |
 |---|---|---|---|---|
-| Omniscient | $39 per seat a month | No | Teams that want proposals, contracts and CRM together | AI included |
+| Omniscient | $39 per seat a month | No | B2B teams that sell by email and in meetings | Billed yearly |
 | A long tool name that wraps | check | No | Wide tables scroll inside their frame on a phone | Five columns |
 | Another tool | $99 a month | No | Testing alignment | Last row |
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | A CRM that fills itself in, with proposals and contracts | [$39 per seat a month](/pricing/) | Small B2B sales teams
+Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them, and keeps your deals up to date | [$39 per seat a month, billed yearly](/pricing/) | Small B2B sales teams
 HubSpot | hubspot.com | A CRM with marketing and service hubs | check | Teams already on HubSpot
 Pipedrive | pipedrive.com | A pipeline-first CRM for small sales teams | check | Visual pipeline management
 Attio | attio.com | A flexible CRM you shape around your own objects | check | Teams that design their own data model
@@ -55,8 +55,8 @@ Attio | attio.com | A flexible CRM you shape around your own objects | check | T
 
 ```steps
 1. Connect your inbox: Omniscient reads email and calendar to fill in each record.
-2. Build a proposal: the Deal Room writes one from the deal, your calls and your Library.
-3. Send the contract: each signer signs on the page from their own link.
+2. Find leads: describe your buyer in a sentence and choose who to save.
+3. Start your outreach: follow-ups stop when someone replies.
 ```
 
 ![Sample bar chart of proposals sent each week over six weeks](chart.svg "A caption comes from the image title, in quotes after the address.")

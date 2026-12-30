@@ -94,7 +94,7 @@ Here are ZoomInfo's main features:
 
 **Pros**
 
-- **Every feature in every package:** You won't need to upgrade to reach intent data or call recording.
+- **Main features in every package:** You won't need to upgrade to reach intent data or call recording.
 - **A year of free updates:** A contact you've paid for stays current for 12 months at no extra cost.
 - **No charge per user:** Everyone on the team can log in, including people who only look things up now and then.
 
@@ -224,7 +224,7 @@ Clay looks like a spreadsheet where each column can go and find something out. S
 
 In Clay, you'd write the question as a prompt. Its AI agent, Claygent, visits each website and fills in the column. You can open any answer to see how the agent reached it, so a misunderstanding is easy to spot.
 
-Clay also connects to more than 150 data providers. If the first one doesn't have an email address, it can ask the next.
+Clay also connects to [more than 150 data providers](https://www.clay.com/pricing). If the first one doesn't have an email address, it can ask the next.
 
 Here are Clay's main features:
 
@@ -259,11 +259,11 @@ Clay suits a team with someone who enjoys working with data. Expect to pay $185 
 
 For contact data, you describe the people you want in a sentence and its agent, Otto, [finds them](/product/find-leads/) with verified work emails. That works on every plan.
 
-Its history of your own conversations is where it differs most. If a buyer said in October that the new factory opens in spring and that long contracts are a problem, no outside database will have that. Omniscient reads your synced emails, plus your call notes on Pro, and keeps those details on the deal. Each one comes with the sentence it was taken from:
+Its history of your own conversations is where it differs most. If a buyer said in October that the new factory opens in spring and that long contracts are a problem, no outside database will have that. Omniscient keeps your synced emails on that buyer's record on every plan. On Pro, it also takes facts like these from your calls and emails and saves them on the deal, each with the sentence it came from:
 
 ![Facts about a deal in Omniscient, each with its quote](/assets/blog/product/facts-with-quotes.webp "What a customer said, and the words they used")
 
-Before the next call, you can [ask Otto](/product/ask-ai/) what the buyer was worried about and get an answer from your own history with them.
+Before the next call, Pro also lets you [ask Otto](/product/ask-ai/) what the buyer was worried about and get an answer from your own history with them.
 
 The Chrome extension brings the same record into your browser. On a company's website, it shows the people you know there and any open deals:
 

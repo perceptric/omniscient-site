@@ -140,7 +140,7 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Lead finding on the first plan:** [Lead lists with work emails](/product/find-leads/) and [automatic follow-ups](/product/workflows/) are included from $39 a seat.
-- **No AI credits:** [The price per seat](/pricing/) covers Otto's work, so a busy month doesn't raise the bill.
+- **AI in the seat price:** [Otto comes with every plan](/pricing/), so there's no separate AI agent to buy.
 - **Proof behind the answers:** On Pro, you get [notes and deal updates from your meetings](/product/meetings/) and [answers with the quote behind them](/product/ask-ai/).
 - **Shared ways of working:** [Skills](/product/skills/), also on Pro, let the whole team prepare for meetings and wrap up calls the same way.
 - **Works with other AI apps:** You can [use it from Claude or ChatGPT](/product/mcp/) on every plan.

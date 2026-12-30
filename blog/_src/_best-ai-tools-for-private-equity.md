@@ -35,7 +35,7 @@ Reading | 1,900 pages in nine days | [+ Claude]
 Owning | Monthly numbers from every company | [+ Zapier]
 ```
 
-You're unlikely to need all eight. Most firms have one stage that takes longer than the rest, and that's the best place to begin.
+You're unlikely to need all eight. If one stage takes your firm longer than the rest, that's the best place to begin.
 
 ## What to look for in AI tools for private equity
 
@@ -156,7 +156,7 @@ Here are ZoomInfo's main features:
 - **Company insights:** size, structure, and who owns what
 - **AI chat and agents:** ask questions and hand over research, from Starter
 - **Conversation intelligence:** call recording and analysis with Chorus, from Starter
-- **CRM enrichment:** fill in missing details in your CRM, from Pro
+- **CRM enrichment:** fill in missing details in your CRM, with enough credits for basic use on Pro
 - **Pay once per record:** updates to a record are free for 12 months, on every package
 
 **Pros**
@@ -167,7 +167,7 @@ Here are ZoomInfo's main features:
 
 **Cons**
 
-- **CRM enrichment is expensive:** It's on Pro, which starts at $10,000 a year.
+- **CRM enrichment can cost much more:** The first package ZoomInfo describes as having enough credits for it is Pro, from $10,000 a year.
 - **Sold through a sales team:** You have to talk to them to get your exact price.
 - **Features you may not use:** Much of it is designed for outbound sales teams.
 
@@ -188,7 +188,7 @@ Here are Clay's main features:
 
 - **Claygent:** an AI agent that researches each company on the web, on every plan
 - **Company and people search:** up to 2,000 results every 30 days on Free, and 50,000 on Flex
-- **200+ data providers:** buy data from many sources in one place
+- **[150+ data providers](https://www.clay.com/pricing):** buy data from many sources in one place
 - **Waterfalls:** if one provider doesn't have an email, it tries the next, on every plan
 - **Unlimited seats:** on every plan
 - **Phone numbers:** from Flex
@@ -270,7 +270,7 @@ Here are ChatGPT's main features:
 
 **Pros**
 
-- **Little training needed:** Most people have used it already.
+- **Little training needed:** You ask in plain language, and many people have used it already.
 - **Generous free plan:** Everyday questions don't require a subscription.
 - **Longer reports when you need them:** Deep research can collect sources on a market for you to check.
 

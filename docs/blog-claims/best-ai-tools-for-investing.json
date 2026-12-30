@@ -169,6 +169,12 @@
       "claim": "Notion's $10 and $20 prices are for yearly billing",
       "status": "supported",
       "evidence": "https://www.notion.com/pricing"
+    },
+    {
+      "id": "folk-sync",
+      "claim": "One synced account per member on Standard and five on Premium; WhatsApp counts as one synced account; Standard shows the last 30 interactions per contact",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (read December 30, 2026)"
     }
   ]
 }

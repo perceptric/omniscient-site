@@ -106,7 +106,7 @@
     },
     {
       "id": "features-claude",
-      "claim": "Free plan with web search, files, memory and app connections; Projects from Pro; Pro $17 a month billed yearly or $20 monthly; usage limits",
+      "claim": "Free plan with web search, files, memory and app connections; Projects on every plan, up to 5 on Free; Pro $17 a month billed yearly or $20 monthly; usage limits",
       "status": "supported",
       "evidence": "https://claude.com/pricing (read December 30, 2026)"
     },
@@ -205,6 +205,30 @@
       "claim": "Notion's $20 Business price is for yearly billing",
       "status": "supported",
       "evidence": "https://www.notion.com/pricing"
+    },
+    {
+      "id": "clay-providers",
+      "claim": "150+ data providers. The pricing page FAQ says 150+ data partners and its comparison table says 200+; posts use 150+",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "apollo-call-recording",
+      "claim": "Call recording is named only under Professional on the pricing page, so the post says from Professional",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "claude-projects",
+      "claim": "Projects are on every plan, up to 5 on Free",
+      "status": "supported",
+      "evidence": "https://claude.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "omniscient-digest",
+      "claim": "A morning email lists the day's meetings, emails to answer and deals that need attention",
+      "status": "supported",
+      "evidence": "the picture /assets/blog/product/morning-digest.webp and .claude/skills/omniscient-positioning/SKILL.md"
     }
   ]
 }

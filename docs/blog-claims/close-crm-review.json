@@ -463,6 +463,12 @@
       "claim": "Mobile apps for iOS and Android on every plan; email open tracking and follow-up reminders from Essentials; workflow and email template reports and one-click voicemail drop from Growth; the AI Notetaker does not use AI credits",
       "status": "supported",
       "evidence": "https://www.close.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "credit-free-ai",
+      "claim": "The AI Notetaker, Lead Summaries and AI email rewrite do not use AI credits",
+      "status": "supported",
+      "evidence": "https://help.close.com/account-management/variable-usage-costs-calling-sms-phone-numbers-ai-tools/ai-credits, also in docs/blog-claims/close-crm-pricing.json"
     }
   ]
 }

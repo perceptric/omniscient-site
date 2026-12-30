@@ -224,7 +224,7 @@ kind: rows
 Access | [= Start with read only] | Add write access once you trust the answers
 Approvals | [= Ask every time] | HubSpot suggests setting write tools to Needs Approval
 Training | [= Turn it off] | On personal plans, look under Settings, Data controls
-People | [= Own logins] | Each person signs in, so each sees only their own records
+People | [= Own logins] | Each person signs in, so each sees only what they can open in the CRM
 Exit | [= Know the off switch] | You can disconnect from ChatGPT or from the CRM
 ```
 

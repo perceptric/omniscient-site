@@ -70,7 +70,7 @@
     },
     {
       "id": "features-zoominfo",
-      "claim": "Company and contact data; intent and buying signals; champion job changes; agents and playbooks; meeting briefs, recaps and follow-up emails; WebSights website visitors; Chorus call recording; Do Not Call lists; unlimited users; every capability in every package; pay once per record with 12 months of free updates; agent work pauses when credits run out; from $3K a year; free trial",
+      "claim": "Company and contact data; intent and buying signals; champion job changes; agents and playbooks; meeting briefs, recaps and follow-up emails; WebSights website visitors; Chorus call recording; Do Not Call lists; unlimited users; the main data, intent, agent and call recording features in every package; pay once per record with 12 months of free updates; agent work pauses when credits run out; from $3K a year; free trial",
       "status": "supported",
       "evidence": "https://www.zoominfo.com/pricing (read December 30, 2026)"
     },
@@ -127,6 +127,24 @@
       "claim": "Five seats: Apollo Basic 5 x $49 = $245 a month billed yearly; Sales Navigator Core 5 x $119.99 = $599.95 a month; Omniscient Pro is $139 - $39 = $100 more per seat than Email",
       "status": "math",
       "evidence": "the prices above"
+    },
+    {
+      "id": "zoominfo-packages",
+      "claim": "Intent data, agents and conversation intelligence come in every package; SCIM, Data Passport Control and custom intent topics are Enterprise only; Pro from $10,000 a year is described as having enough credits for basic CRM enrichment; unlimited seats; free trial on Starter and Pro",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "clay-providers",
+      "claim": "150+ data providers. The pricing page FAQ says 150+ data partners and its comparison table says 200+; posts use 150+",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "apollo-call-recording",
+      "claim": "Call recording is named only under Professional on the pricing page, so the post says from Professional",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read December 30, 2026)"
     }
   ]
 }

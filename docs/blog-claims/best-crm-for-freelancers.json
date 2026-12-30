@@ -145,6 +145,12 @@
       "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding",
       "status": "supported",
       "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, re-read December 30, 2026)"
+    },
+    {
+      "id": "omni-unused",
+      "claim": "Contacts you don't use stay with you, and new ones are added each month on top",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing (read December 30, 2026)"
     }
   ]
 }

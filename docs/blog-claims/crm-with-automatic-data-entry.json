@@ -379,6 +379,12 @@
       "claim": "Copper Professional $59 has won and lost tracking",
       "status": "supported",
       "evidence": "docs/blog-prices.md (copper.com/pricing)"
+    },
+    {
+      "id": "sf-starter-ai",
+      "claim": "Salesforce Starter Suite ($25) includes Agentforce Coworker, which updates records after you confirm, and AI that transcribes and summarizes video calls; custom objects start on Pro Suite and approval processes on Core",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ and docs/blog-claims/salesforce-pricing.json (read December 30, 2026)"
     }
   ]
 }

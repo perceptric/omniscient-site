@@ -27,7 +27,7 @@ Without a CRM, you'd have to search shared folders or contact your coworker on h
 
 ## What's inside a CRM?
 
-Each CRM uses slightly different names, but most of them are built around these four kinds of record:
+Each CRM uses slightly different names, but you can expect to find these four kinds of record:
 
 - **People:** Everyone you talk to, with their job title, email and phone number.
 - **Companies:** The businesses those people work for.
@@ -64,7 +64,7 @@ Each task takes only a few minutes. The value builds over time, because the next
 
 ## What are the benefits of a CRM?
 
-For most small teams, the benefits come down to these five:
+For a small team, these are five benefits to look for:
 
 - **Customer history stays with the company.** If someone leaves, their emails and notes are still there for whoever takes over.
 - **Follow-ups happen on time.** When every deal has a next step, it's easy to spot the ones that have gone quiet.
@@ -110,9 +110,9 @@ If one of these sounds familiar, it's a good time to start comparing options. If
 
 ## What are the downsides of a CRM?
 
-The most common problem is that people stop updating it. A CRM is only as useful as the information in it, and typing in details after every call takes time. A team might start well in January and find by April that half of its deals are out of date.
+A common problem is that people stop updating it. A CRM is only as useful as the information in it, and typing in details after every call takes time. A team might start well in January and find by April that half of its deals are out of date.
 
-A CRM also costs money, usually per person per month, and someone has to look after the setup. You can keep that work small with three early choices:
+A CRM also costs money, often per person per month, and someone has to look after the setup. You can keep that work small with three early choices:
 
 1. **Start with a few fields.** Name, company, deal and next step are enough. If you ask for 30 fields, people tend to skip them or guess.
 2. **Connect your email and calendar on the first day.** Much of your history can then come in without any typing.
@@ -148,15 +148,15 @@ You don't have to set everything up at once. One inbox and ten open deals are en
 
 ```faq
 Q: What does CRM stand for?
-A: Customer relationship management. Most people use it to mean the software that stores your customers, conversations and deals. It can also mean the way a company looks after its customers in general.
+A: Customer relationship management. People often use it to mean the software that stores your customers, conversations and deals. It can also mean the way a company looks after its customers in general.
 Q: What is an example of a CRM?
 A: Salesforce, HubSpot, Pipedrive, Attio and Omniscient are all CRMs. They all store people, companies, deals and activity. They differ in how much work they do for you and how much setup they need.
 Q: Is Excel a CRM?
 A: No, but it can cover part of the job while you're small. It works for a list of names and deals. It won't collect your emails and calls, and it becomes harder to manage once several people are editing it.
 Q: Who uses a CRM?
-A: Sales teams use it the most, since they have many conversations going at once. Support, marketing and founders use it too, usually to look up what a customer said, bought or asked for.
+A: Sales teams use it every day, since they have many conversations going at once. Support, marketing and founders use it too, usually to look up what a customer said, bought or asked for.
 Q: How long does it take to set up a CRM?
-A: A small team can connect an inbox, import contacts and add open deals in a day or two. Bigger companies take longer because they have more data to clean up and more people to train.
+A: It depends on how much you bring over. A small team can start with one inbox, its contacts and its open deals. Bigger companies should allow more time, because they have more data to clean up and more people to train.
 ```
 
 ```cta

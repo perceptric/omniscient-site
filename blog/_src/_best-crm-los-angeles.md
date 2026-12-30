@@ -25,9 +25,9 @@ New to these tools? A CRM is where you keep your customers, your conversations w
 
 ## What to look for in a CRM for an LA business
 
-None of these products is made only for Los Angeles, and you don't need one that is. A few things do matter more here than in many other cities:
+None of these products is made only for Los Angeles, and you don't need one that is. These points are worth checking for the way many LA businesses work:
 
-- **Where customers contact you:** Email, phone and Instagram call for different tools. Answering this one question will remove about half the list.
+- **Where customers contact you:** Email, phone and Instagram call for different tools. Answering this one question will shorten the list quickly.
 - **Referrals and connections:** In production, design and construction, a lot of work comes through people you've met on past jobs. You'll want those links recorded.
 - **A good phone app:** You'll often update records between visits and away from your desk.
 - **Quiet months:** Much LA work comes in waves. Some CRMs only store your existing clients, and others help you find new ones.
@@ -207,7 +207,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - **Best for:** Startups that are still working out who they sell to
 - **Pricing:** Free for three seats, then Plus is $40 a month with one seat and $35 for each extra one, billed yearly
 
-Attio is a flexible CRM that you can restructure yourself. Say you sold to gyms in the spring and hotels by the fall. You'd change "membership size" to "number of rooms", adjust your stages and carry on, usually without a consultant or a dedicated administrator.
+Attio is a flexible CRM that you can restructure yourself. Say you sold to gyms in the spring and hotels by the fall. You'd change "membership size" to "number of rooms", adjust your stages and carry on, without waiting for a consultant.
 
 It also saves typing. Contacts and companies are created from your email and calendar, and basic company details are filled in for you.
 
@@ -306,9 +306,9 @@ Here are Pipedrive's main features:
 
 - **No free plan:** After the trial, you need to pay for every seat.
 - **Growth is the practical minimum:** Email sync and automations start there.
-- **No inventory tools:** Stock and shipping need separate software.
+- **Inventory isn't listed:** Plan on separate software for stock and shipping.
 
-Pipedrive is a dependable option for sales with clear, repeated steps. Check the price of five seats on Growth, since most teams will want email sync. Shops that sell one item at a time through chat should look at Kommo.
+Pipedrive is a dependable option for sales with clear, repeated steps. Check the price of five seats on Growth, since that's where email sync starts. Shops that sell one item at a time through chat should look at Kommo.
 
 ### 7. Less Annoying CRM
 
@@ -341,9 +341,9 @@ Here are Less Annoying CRM's main features:
 **Cons**
 
 - **No social messaging listed:** Its feature page doesn't mention Instagram or WhatsApp.
-- **Little automation:** Follow-ups mostly rely on reminders and a person to send them.
+- **Automatic follow-up emails aren't listed:** Its feature page describes reminders, so plan for a person to send each message.
 
-Less Annoying CRM is the easiest step up from a notebook or spreadsheet. Five people pay $75 a month before tax, the lowest price here for a team that size. A business that depends on ads or automated emails will outgrow it, and should start with HubSpot.
+Less Annoying CRM is the easiest step up from a notebook or spreadsheet. Five people pay $75 a month before tax, the lowest price in the chart above. A business that depends on ads or automated emails will outgrow it, and should start with HubSpot.
 
 ### 8. HubSpot
 
@@ -402,7 +402,7 @@ Before you leave, filter your customers by that day's area. If you have one meet
 
 > Hey Marisol, I'm around the corner from you on Tuesday afternoon. Can I drop off the new samples and say hi? I'll be ten minutes, and I'll bring coffee.
 
-A specific day and a short visit are easy to agree to, so you'll usually get a quicker answer than you would with an open invitation.
+A specific day and a short visit are easy to agree to, so you may get a quicker answer than you would with an open invitation.
 
 ## How to get your team to use it
 
@@ -432,7 +432,7 @@ These posts go into more detail:
 Q: What's the best CRM for a small business in Los Angeles?
 A: Less Annoying CRM is a great fit for a family business, Copper suits teams on Google, and Kommo is best if customers write to you on Instagram or WhatsApp. Pick by how your customers contact you.
 Q: Do you need a local CRM consultant?
-A: Probably not for the tools on this list. A small team can usually set up Pipedrive, Copper or Less Annoying CRM on its own. Consider getting help with Salesforce or a large HubSpot setup.
+A: Probably not for the tools on this list. A small team can set up Pipedrive, Copper or Less Annoying CRM on its own. Consider getting help with Salesforce or a large HubSpot setup.
 Q: What CRM do production companies use?
 A: Copper is a natural fit if you work in Gmail and Google Drive. If the production itself is the hard part to track, look at a project tool such as monday or Airtable as well.
 Q: Does California have extra privacy rules for customer data?

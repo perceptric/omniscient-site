@@ -34,7 +34,7 @@ Attio's main strength is flexibility. You decide what a record is and how your r
 
 ![Attio homepage](tool:attio.com)
 
-Say your customer has a dozen locations, and each one has its own contact and start date. Many CRMs have no natural place for that. In Attio, on Pro, you can make a Locations object and give each one its own record:
+Say your customer has a dozen locations, and each one has its own contact and start date. A CRM with only standard contacts and companies has no natural place for that. In Attio, on Pro, you can make a Locations object and give each one its own record:
 
 ```graphic
 kind: table
@@ -76,7 +76,7 @@ The discount is for venture-backed startups with up to 10 seats, and you have to
 
 - **Key features need Pro:** Custom objects, sequences and call recording all start there.
 - **A cap on Plus:** It stops at 10 people, so an eleventh means moving everyone to Pro.
-- **AI runs on credits:** Someone needs to watch the balance, especially if you rely on workflows.
+- **Workflows and AI share credits:** Someone needs to watch the workspace balance, especially if you rely on automations.
 
 Attio is a very good choice if your business doesn't fit into standard contacts and deals and someone can own the setup. You can see more on [its pricing page](https://attio.com/pricing) and in its [help center](https://attio.com/help).
 
@@ -141,7 +141,7 @@ Omniscient suits B2B teams that need more customers and have little time to look
 | Call notes | Records and transcribes calls, from Pro | Notes and action items from Meet, Zoom, and Teams, from Pro |
 | Custom objects | From Pro, with up to 12 objects in all | Every plan |
 | Reports | Up to 3, 15, or 100 on Free, Plus, and Pro | Forecast and reports from a question, on Pro |
-| AI answers | Ask Attio, on monthly credits | Ask Otto, included in the Pro price |
+| AI answers | Ask Attio, on monthly credits | Ask Otto, on Pro, with a monthly amount of AI credits |
 | For developers | API, webhooks, an MCP server, and an App SDK on every plan | API, webhooks, and an MCP server |
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=omniscient-vs-attio&start=crm)**
@@ -212,7 +212,7 @@ If you run out of the shared ones, 5,000 more cost $70 a month, billed yearly. Y
 
 ![The Attio Credits settings page showing 8,241 of 10,000 credits consumed in the current billing period, a daily bar chart, and usage split into Ask Attio 421, Workflows 4,897 and AI Autofill 2,923](/assets/blog/attio-pricing/attio-credits-page.webp "Workspace credit usage in settings. Image: Attio help center")
 
-With Omniscient, the main thing to plan for is verified contacts, meaning new people it finds for you. You get 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro. Extra ones are 4 cents each, or 3 cents on Pro.
+Omniscient also comes with a monthly amount of AI credits, which your team shares. The main thing to plan for is verified contacts, meaning new people it finds for you. You get 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro. Extra ones are 4 cents each, or 3 cents on Pro.
 
 If you expect to use a lot of AI in Attio, estimate your credits first. If you plan to find a lot of new people in Omniscient, estimate your contacts per month before you choose a plan.
 
@@ -305,7 +305,7 @@ A: Attio lets you design your own CRM. Omniscient does more of the selling work 
 Q: Is Omniscient cheaper than Attio?
 A: It depends on the features you need. For a team of 5 billed yearly, Attio Plus is $180 a month and Omniscient Email is $195. If you need custom objects or automatic follow-ups, it's $416 on Attio Pro and still $195 on Omniscient. For call notes, Attio Pro is cheaper, because Omniscient Pro is $695.
 Q: How is Ask Otto different from Ask Attio?
-A: The main difference is how you pay. Ask Attio uses monthly credits, from 200 per user on Free to 5,000 on Ultra. Ask Otto is included in the price of a Pro seat. Otto also shows you the quote and date behind each fact.
+A: The plan you need is one difference. Ask Attio is on every plan, with monthly credits from 200 per user on Free to 5,000 on Ultra. Ask Otto needs a Pro seat at Omniscient, and it runs on a monthly amount of AI credits that your team shares. Otto also shows you the quote and date behind each fact.
 Q: Can you move your data from Attio to Omniscient?
 A: Yes. The importer brings over companies, people, deals with their stages, and notes. You'll have to set up your custom objects and fields again, and you can keep Attio running while you do.
 Q: Which CRM should teams use if they need more than a flexible data model?

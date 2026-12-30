@@ -110,7 +110,7 @@ Here are LinkedIn Sales Navigator's main features:
 
 - **The most precise search here:** The filters let you find small groups, such as past customers in new jobs.
 - **Alerts bring prospects to you:** You spend less time repeating the same searches.
-- **It's LinkedIn's own product:** Using it doesn't put your account at risk.
+- **It's LinkedIn's own product:** You don't have to work out whether an outside tool follows LinkedIn's rules.
 
 **Cons**
 
@@ -185,13 +185,13 @@ folk is a simple CRM with an extension called folkX, which works on LinkedIn. Yo
 
 You can store message templates in folk and place them into LinkedIn, then review and send each one yourself. That saves typing while keeping you in charge of what goes out.
 
-folk also syncs your email, calendar and WhatsApp, so later conversations collect on the same record.
+folk also syncs your email and calendar, or your WhatsApp, so later conversations collect on the same record. On Standard, each person can sync one account, and WhatsApp counts as one.
 
 Here are folk's main features:
 
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
 - **Message templates:** usable in LinkedIn and Gmail, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Unlimited contacts:** on every plan
 - **Pipeline views:** a board of your contacts, on every plan
 - **MCP:** search and update folk from Claude or ChatGPT, on every plan
@@ -207,7 +207,7 @@ Here are folk's main features:
 **Cons**
 
 - **Follow-ups need Premium:** Email sequences and deals double the price, to $48.
-- **Limited history on Standard:** You see the last 30 interactions with each person.
+- **Limits on Standard:** You see the last 30 interactions with each contact, and you choose between syncing email and WhatsApp.
 - **You find the people:** It organizes contacts you choose, so pair it with a search tool if you need new names.
 
 folk is a good fit for founders and consultants who meet people steadily and want to stay in touch. Three users on Standard pay $72 a month, billed yearly. If you need lists of hundreds of new contacts, look at Apollo.

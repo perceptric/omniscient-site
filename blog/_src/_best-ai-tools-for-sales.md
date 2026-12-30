@@ -57,7 +57,7 @@ Zapier | zapier.com | In the background | [$0](https://zapier.com/pricing) | Mov
 
 It's useful at the start of the day. A morning email lists your meetings, the messages you haven't answered and the deals that need attention:
 
-![A morning digest listing which deals need attention](/assets/blog/product/morning-digest.webp "Your day in one email: meetings, replies you owe, and deals to look at")
+![A morning digest listing which deals need attention](/assets/blog/product/morning-digest.webp "Your day in one email: meetings, emails to answer, and deals to look at")
 
 There's less typing than in a traditional CRM, because it reads your synced emails and, on Pro, your meeting notes. Pro also lets you [ask questions](/product/ask-ai/) such as "What did the law firm say about the lease?"
 
@@ -119,7 +119,7 @@ Here are Claude's main features:
 - **Files:** read a document, or create one
 - **App connections:** connect it to tools you already use
 - **Memory:** it can remember how you like things
-- **Projects:** keep the files and instructions for one topic together, on Pro
+- **Projects:** keep the files and instructions for one topic together, up to 5 on Free
 
 **Pros**
 
@@ -204,12 +204,12 @@ Clay is a research tool that looks like a spreadsheet. You start with a list of 
 
 For example, you could ask which of 200 companies mention free coffee or snacks for staff, because they're more likely to care about a better machine. Checking 200 sites by hand would take a rep days.
 
-Most reps won't use Clay between calls. It's usually run by one person, often in sales operations, who builds lists for everyone else.
+It isn't a tool for the few minutes between calls. It works best when one person, such as someone in sales operations, builds the lists for everyone else.
 
 Here are Clay's main features:
 
 - **Claygent:** an AI agent that researches companies on the web
-- **150+ data providers:** for emails and company details
+- **[150+ data providers](https://www.clay.com/pricing):** for emails and company details
 - **Reasoning trace:** see how it found an answer
 - **Unlimited seats:** on every plan
 - **CRM sync:** from Growth, at $495 a month
@@ -292,7 +292,7 @@ Fireflies is good value for a team that talks to customers all day. Five seats o
 - **Best for:** Big teams with a manager who coaches
 - **Pricing:** Ask for a quote. It's per user, plus a platform fee
 
-Gong records and analyzes a whole team's calls and emails. Companies usually buy it for the whole team, and reps benefit directly through the coaching.
+Gong records and analyzes a whole team's calls and emails. It's bought for a team, and reps benefit directly through the coaching.
 
 After a call, you and your manager can go back to a specific moment, such as the point where the price came up, and talk about how it went. You can also listen to how colleagues handle the same question. For managers, it shows which deals look risky and what's likely to close.
 
@@ -477,7 +477,7 @@ Zapier pays off when you repeat the same copying job every day. Professional sta
 
 ## Which three AI sales tools should you start with?
 
-Three tools are enough for most reps: one for people, one for calls and one for writing. These sets are a starting point for three common ways of working:
+Three tools are a manageable number to begin with: one for people, one for calls and one for writing. These sets are a starting point for three common ways of working:
 
 ```graphic
 kind: cols
@@ -549,7 +549,7 @@ Q: Can AI do a sales rep's job?
 A: It can do a lot of the work around the conversation, like research, notes, reminders, and drafts. The conversation itself is still yours.
 
 Q: How many AI tools does a sales rep need?
-A: Two or three is usually plenty. Pick the thing that takes the most time each day and start there.
+A: Two or three is a good number to start with. Pick the thing that takes the most time each day and start there.
 
 Q: Is it safe to put customer emails into AI tools?
 A: Ask your company first, and check the tool's privacy page. Look for where the data is kept and if it's used to train AI.

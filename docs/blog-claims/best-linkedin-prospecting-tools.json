@@ -187,6 +187,18 @@
       "claim": "Sales Navigator Core 5 x $119.99 = $599.95; folk Standard 3 x $24 = $72; Apollo Basic 5 x $49 = $245; Nimble 3 x $29.90 = $89.70; Omniscient Multichannel 5 x $79 = $395; Lusha Premium $299.95 / Pro $52.45 is about 5.7 times; Lusha Starter 400 / 5 = 80 numbers",
       "status": "math",
       "evidence": "the prices above"
+    },
+    {
+      "id": "apollo-call-recording",
+      "claim": "Call recording is named only under Professional on the pricing page, so the post says from Professional",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "folk-sync",
+      "claim": "One synced account per member on Standard and five on Premium; WhatsApp counts as one synced account; Standard shows the last 30 interactions per contact",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (read December 30, 2026)"
     }
   ]
 }

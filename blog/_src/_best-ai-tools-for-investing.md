@@ -36,7 +36,7 @@ You invest | 6 | [~ That decision is yours]
 You pass, but want to keep watching | 300 | [+ Remember why, and when to look again]
 ```
 
-The last row is easy to neglect. It holds 300 founders worth another conversation, and at many firms the details are only in one partner's memory.
+The last row is easy to neglect. It holds 300 founders worth another conversation, and the details can easily end up only in one partner's memory.
 
 ## What to look for in AI tools for investors
 
@@ -239,7 +239,7 @@ Here are ChatGPT's main features:
 - **Training is on by default:** On Free, Go and Plus, your chats can be used for training unless you opt out.
 - **No built-in deal data:** It doesn't know your pipeline unless you give it the details.
 
-ChatGPT is worth using at the free level by every member of the team. Plus costs $20 a month for whoever does the most research. Keep founders' decks out of personal accounts. If you prefer Claude, it does this job just as well.
+ChatGPT is worth using at the free level by every member of the team. Plus costs $20 a month for whoever does the most research. Keep founders' decks out of personal accounts. If your team already uses Claude, it can do this job too.
 
 ### 6. folk
 
@@ -248,12 +248,12 @@ ChatGPT is worth using at the free level by every member of the team. Plus costs
 
 folk is a contact-focused CRM. It works well for people who don't belong in a deal pipeline, such as other investors, journalists and former founders.
 
-Suppose you come back from a conference with 40 new contacts. You can save each person from LinkedIn in a click and sort them into groups. folk then syncs your email, calendar and WhatsApp chats with them. When you send a quarterly update, you can write to a whole group and have each message addressed by name.
+Suppose you come back from a conference with 40 new contacts. You can save each person from LinkedIn in a click and sort them into groups. folk then syncs your past emails and meetings with them, or your WhatsApp chats. When you send a quarterly update, you can write to a whole group and have each message addressed by name.
 
 Here are folk's main features:
 
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Unlimited contacts:** on every plan
 - **Pipeline views:** a board of your contacts, on every plan
 - **Call recording:** from the mobile app, with a transcript and summary, on every plan
@@ -264,13 +264,13 @@ Here are folk's main features:
 **Pros**
 
 - **Room for every kind of contact:** Groups are flexible, and there's no limit on how many people you save.
-- **WhatsApp next to email:** That helps if founders and investors message you there.
+- **WhatsApp can be synced:** That helps if founders and investors message you there.
 - **AI access on every plan:** You can search your network from Claude or ChatGPT on Standard.
 
 **Cons**
 
 - **Deals need Premium:** Tracking them as separate records costs $48 per user a month, billed yearly.
-- **Limited history on Standard:** You see the last 30 interactions with each person.
+- **Limits on Standard:** Each person can sync one account, so it's email or WhatsApp, and you see the last 30 interactions with each contact.
 - **No free plan:** There's a 14-day trial.
 
 Choose folk if introductions from friends and co-investors bring you most of your deals. Three people on Standard pay $72 a month, billed yearly. Funds with a formal process, from first call to investment committee, will be better served by Attio or Affinity.
@@ -300,7 +300,7 @@ Here are Dex's main features:
 **Pros**
 
 - **Affordable for one person:** $12 a month is reasonable even if you only make a few investments.
-- **Little upkeep:** A few minutes a week is enough to follow its reminders.
+- **Little upkeep:** It builds the contact list and sends the reminders, so there isn't much to maintain.
 - **Available on every device:** You can check a contact on your phone just before a meeting.
 
 **Cons**
@@ -425,7 +425,7 @@ That comes to $62 a month. It should cover you for some time, and you can add a 
 
 ## Which AI tool is best for investors?
 
-Dex is the best choice for most angels. If your network brings in your deals, try folk. A small fund can start with Attio for free, while a larger one with several partners should look at Affinity first.
+Dex is the best choice for an angel who invests alone. If your network brings in your deals, try folk. A small fund can start with Attio for free, while a larger one with several partners should look at Affinity first.
 
 If you know exactly what kind of startup you want to meet, [Otto can help you find them](/product/prospecting/). Omniscient is free to try for 14 days without a card.
 
@@ -439,7 +439,7 @@ We hope you meet some remarkable founders this year.
 
 ```faq
 Q: What AI tools do venture capital firms use?
-A: Usually a CRM that captures emails and meetings, such as Affinity or Attio, a notetaker for founder calls, and an assistant like ChatGPT or Claude for research and first drafts of memos.
+A: A common set is a CRM that captures emails and meetings, such as Affinity or Attio, a notetaker for founder calls, and an assistant like ChatGPT or Claude for research and first drafts of memos.
 Q: Can AI pick good investments?
 A: It isn't reliable enough for that. It's helpful for sorting, notes and research. The decision should stay with you, and it's worth getting professional advice when you need it.
 Q: What is the best CRM for angel investors?

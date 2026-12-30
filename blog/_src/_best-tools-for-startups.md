@@ -96,7 +96,7 @@ Here are Google Workspace's main features:
 - **Useful extras start on Standard:** Meeting recording, booking pages and Gemini in Docs cost $14 a user a month.
 - **A yearly commitment for the lowest price:** The $7 rate is for a one-year plan.
 
-Starter is enough for almost any new company, and four people pay $28 a month. Consider Standard only if you need to record meetings or want booking pages built in.
+Starter covers the basics for a new company, and four people pay $28 a month. Consider Standard only if you need to record meetings or want booking pages built in.
 
 ### 2. Slack
 
@@ -141,7 +141,7 @@ Start on Free, and move to Pro when the 90-day limit gets in your way. Four peop
 
 Notion combines documents with simple databases, so notes, project plans and to-do lists can sit side by side. It's a good home for answers people ask for repeatedly, such as how you handle refunds or what you promised a customer.
 
-Five pages will cover most early needs: what you're building, what you've decided, what's next, how things work and who your customers are. Large templates look tempting, but they take effort to maintain, and a small team rarely uses all of one.
+Five pages will cover most early needs: what you're building, what you've decided, what's next, how things work and who your customers are. Large templates look tempting, but they take effort to maintain, and a small team may not need everything in them.
 
 Here are Notion's main features:
 
@@ -210,7 +210,7 @@ It's worth paying when you reach the free limit twice in one week. You may only 
 
 Lovable builds websites and web apps from a written description. You might type "a page where students sign an instrument out with their name", see a working page, and then ask for changes in the same chat.
 
-This is useful before you've written any code, because you can put something in front of customers and learn what they care about. A rough version shown this week usually teaches you more than a polished one in four months.
+This is useful before you've written any code, because you can put something in front of customers and learn what they care about. Feedback on a rough version this week can save you months of building the wrong thing.
 
 Building uses credits. A small change, such as a new button color, takes about half a credit, and a simple landing page with pictures takes about 1.7. It pays to plan your request first, since every round of changes uses a little more.
 
@@ -269,7 +269,7 @@ Here are Granola's main features:
 
 **Cons**
 
-- **Short history on Basic:** You can only look back 30 days, which is less than most research projects take.
+- **Short history on Basic:** You can only look back 30 days, so notes from your earliest customer calls drop out of view.
 - **Consent is up to you:** Because no bot appears, you have to tell people yourself.
 - **Notion and HubSpot need Business:** On Basic, Slack is the only one of these connections you get.
 
@@ -456,7 +456,7 @@ A: Slack, Notion, Claude, Lovable, Granola, Calendly and Zapier all have free pl
 Q: How much should a startup spend on software?
 A: Spend as little as you can until a free plan gets in your way. If four people paid for every tool on this list, it would come to about $462 a month.
 Q: When does a startup need a CRM?
-A: You need one when you can't say from memory where every customer conversation stands. For a lot of teams that's around ten customers, or when a second person starts selling.
+A: You need one when you can't say from memory where every customer conversation stands. A good rule of thumb is around ten customers, or when a second person starts selling.
 ```
 
 ```cta

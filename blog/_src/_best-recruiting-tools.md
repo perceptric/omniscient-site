@@ -158,7 +158,7 @@ Here are Zoho Recruit's main features:
 **Cons**
 
 - **AI matching doubles the price:** It takes you from $25 to $50 a user.
-- **Setup takes an afternoon:** Stages, templates and job boards all need choosing before your first post.
+- **Some setup first:** You'll need to choose your stages, templates and job boards before the first post goes out.
 - **Unclear free plan:** The pricing page doesn't list what it includes, so check before you rely on it.
 
 Zoho Recruit is a good first purchase for a small company with applications scattered around. Two users on Standard pay $50 a month, billed yearly. If you only hire once or twice a year, a shared spreadsheet may be enough.
@@ -198,7 +198,7 @@ Here are Calendly's main features:
 - **Sharing interviews costs more:** Round-robin needs Teams, at $16 a seat.
 - **Scheduling only:** You'll need another tool for applications and notes.
 
-Calendly is one of the cheapest ways to shorten your hiring time. Start on Free, and move to Standard when you want a short call and a longer interview as separate links. Six interviewers on Teams cost $96 a month. If one person books everything and has few interviews, email may be all you need.
+Calendly makes sense for any team that loses days to finding an interview time. Start on Free, and move to Standard when you want a short call and a longer interview as separate links. Six interviewers on Teams cost $96 a month. If one person books everything and has few interviews, email may be all you need.
 
 ### 5. Notion
 
@@ -279,12 +279,12 @@ Granola is a good match for managers who find it hard to take notes and hold a c
 
 folk is a simple CRM for keeping up with people. In recruiting, its main use is the strong runner-up: someone you'd have hired if you had two openings.
 
-You save the person from LinkedIn with a browser extension and add them to a group, such as "Would hire next". Your emails, meetings and WhatsApp chats with them collect on their record. When the next role opens, you have a list of people to call before you've written the ad.
+You save the person from LinkedIn with a browser extension and add them to a group, such as "Would hire next". The emails and meetings you've had with them, or your WhatsApp chats, then collect on their record. When the next role opens, you have a list of people to call before you've written the ad.
 
 Here are folk's main features:
 
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Unlimited contacts:** on every plan
 - **Pipeline views:** a board of your contacts, on every plan
 - **Call recording:** from the mobile app, with a transcript and summary, on every plan
@@ -296,13 +296,13 @@ Here are folk's main features:
 
 - **One-click saving from LinkedIn:** Adding a candidate takes seconds, so the list stays current.
 - **No contact limit:** You can keep every promising applicant without moving up a plan.
-- **WhatsApp history included:** That helps if candidates prefer messaging to email.
+- **WhatsApp can be synced:** That helps if candidates prefer messaging to email.
 
 **Cons**
 
 - **Not an ATS:** You'll still need somewhere to track applications.
 - **Follow-up emails cost double:** Automated sequences need Premium, at $48.
-- **Short history on Standard:** You only see the last 30 interactions with each person.
+- **One synced account on Standard:** WhatsApp counts as an account, so each person chooses between it and their email. You also only see the last 30 interactions with a contact.
 
 folk earns its $24 if you work in executive search, or if you hire for the same role again and again. Two recruiters pay $48 a month on Standard, billed yearly. At ten hires a year, a calendar reminder to check in twice a year does a similar job for free.
 
@@ -363,7 +363,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 ## How to hire someone in 12 days
 
-A tool only speeds up the step it covers, so it helps to plan the whole process. This timeline is realistic for a small team with other work to do:
+A tool only speeds up the step it covers, so it helps to plan the whole process. This timeline leaves gaps between the steps, since a small team has other work to do:
 
 ```steps
 1. Day 1, answer everyone: "Thanks, we've got it. You'll hear from us by Friday" is enough.
@@ -420,7 +420,7 @@ Start with the one step that slows you down most, and the rest will get easier. 
 
 ```faq
 Q: What tools do recruiters use?
-A: Usually one to find people, like LinkedIn Recruiter, one to track applications, like Zoho Recruit, and one to book interviews, like Calendly. Agencies also need a CRM for their clients.
+A: A common set is one tool to find people, like LinkedIn Recruiter, one to track applications, like Zoho Recruit, and one to book interviews, like Calendly. Agencies also need a CRM for their clients.
 Q: What is the best recruiting tool for a small business?
 A: Zoho Recruit is a good place to start, because it keeps every application in one list and has a free plan. Add LinkedIn Recruiter Lite when you need to go and find people yourself.
 Q: Are there free recruiting tools?

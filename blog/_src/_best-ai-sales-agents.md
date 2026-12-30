@@ -30,7 +30,7 @@ Assistant | "Write a reply to Dana" | One thing, then it waits for you
 Agent | "Find me offices that need a cleaner" | Plans, searches, writes, and comes back with results
 ```
 
-Most teams end up using all three. When a plain workflow can do the job, choose that, because it costs less and always behaves the same way.
+The three work well together. When a plain workflow can do the job, choose that, because it costs less and always behaves the same way.
 
 ## What to look for in an AI sales agent
 
@@ -177,7 +177,7 @@ Here are Omniscient's main features:
 
 - **Agent and CRM in one price:** You don't pay separately for each, and there's no sync to maintain between them.
 - **Covers both ends of the sale:** It finds new people on every plan and helps with open deals on Pro.
-- **Facts come with a source:** You can check an answer against the customer's own words.
+- **Facts come with a source:** On Pro, you can check an answer against the customer's own words.
 
 **Cons**
 
@@ -284,7 +284,7 @@ Here are Clay's main features:
 - **Reasoning trace:** shows how it got to an answer
 - **Prompts in normal language:** no code needed
 - **Scheduled runs:** repeat your research automatically
-- **150+ data providers:** find emails and company details
+- **[150+ data providers](https://www.clay.com/pricing):** find emails and company details
 - **Email campaigns:** write to your list from Clay, on paid plans
 - **Unlimited seats:** on every plan
 - **CRM sync:** from Growth
@@ -407,7 +407,7 @@ After a month, count how often you changed something. If the first emails no lon
 
 ## Will an AI sales agent replace your salespeople?
 
-It's more likely to replace some of their tasks, such as finding email addresses, typing up notes and remembering to write back to 14 people in one afternoon.
+It's more likely to replace some of their tasks, such as finding email addresses, typing up notes and sending follow-ups on time.
 
 The harder parts of selling still need a person. When a buyer says they've used the same cleaners for nine years and aren't sure about changing, someone has to understand what's behind that and respond to it well. Agents give your reps more time for those conversations.
 

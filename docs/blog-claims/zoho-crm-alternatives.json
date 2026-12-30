@@ -3,12 +3,6 @@
   "checked": "2026-12-27",
   "claims": [
     {
-      "id": "zoho",
-      "claim": "Zoho CRM: free for 3 users and 5,000 records, paid prices linked and not stated; Standard, Professional and Enterprise; monthly or yearly with no contract; 100,000 records, 10 custom fields per module, cadences and forecasting on Standard; Blueprint and AI agents on Professional; 250 mass emails a day on Standard",
-      "status": "supported",
-      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and https://www.zoho.com/crm/comparison.html"
-    },
-    {
       "id": "omniscient",
       "claim": "Omniscient: Email $39, Multichannel $79, Pro $139 a seat a month billed yearly ($47, $95, $167 monthly), Enterprise custom price, 750 verified contacts a month on Email, 14-day trial with 300 verified contacts and no card; pipeline board, outreach, past and new email sync, custom objects, workflows and MCP on every plan; call notes from Zoom, Meet and Teams transcripts, deal updates with quotes, forecast, and asking about deals on Pro; no free seats; roles and field permissions and SSO on Enterprise; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn steps wait in To do; no dialer, no bulk newsletters",
       "status": "supported",
@@ -63,12 +57,6 @@
       "evidence": "https://mondaycrm.ai/pricing"
     },
     {
-      "id": "salesforce",
-      "claim": "Salesforce: Free Suite $0; Starter Suite $25 a user a month, monthly or yearly; Pro Suite $100, Core $195 billed yearly; quotes and forecasting from Pro Suite; Flow Builder not on Starter, 5 flows on Pro Suite; Starter trial up to 10 users for 30 days, no card",
-      "status": "supported",
-      "evidence": "https://www.salesforce.com/sales/pricing/"
-    },
-    {
       "id": "lacrm",
       "claim": "Less Annoying CRM: $15 a user a month plus tax, everything included, 30-day trial without a card, free phone and email support, unlimited pipelines and custom fields; no built-in AI; bulk email through Mailchimp or Tarvent; emails log going forward for existing contacts",
       "status": "supported",
@@ -93,12 +81,6 @@
       "evidence": "https://attio.com/pricing"
     },
     {
-      "id": "math",
-      "claim": "Six seats: Omniscient $234 and $834; Nutshell Pro $252; HubSpot $120 and $540; Freshsales $54, $234, $354; Attio Plus $215 and Pro $495; Capsule $108 and $216; Close $210 and $594; monday ten seats $170 and $280; Salesforce $150 and $600; Less Annoying CRM $90",
-      "status": "math",
-      "evidence": "6x39, 6x69, 6x42, 6x20, 6x90, 6x9, 6x39, 6x59, 40+5x35, 100+5x79, 6x18, 6x36, 6x35, 6x99, 10x17, 10x28, 6x25, 6x100, 6x15"
-    },
-    {
       "id": "count",
       "claim": "11 tools are written up",
       "status": "math",
@@ -121,6 +103,30 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "zoho",
+      "claim": "Zoho CRM: free for 3 users and 5,000 records; Standard $14, Professional $23, Enterprise $40 a user a month billed yearly; monthly or yearly with no contract; 10 custom fields per module, custom modules, cadences and forecasting on Standard; Blueprint and most AI on Professional; territories on Enterprise",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser December 30, 2026) and https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "salesforce",
+      "claim": "Salesforce: Starter Suite $25 a user a month, monthly or yearly; Pro Suite $100, Core $195, Advanced $395, Max $550 billed yearly; quotes and forecasting from Pro Suite; Flow Builder not on Starter, 5 flows on Pro Suite; Slack on Starter; deal scoring and call insights from Core; Agentforce add-on for Core and Advanced",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (read December 30, 2026)"
+    },
+    {
+      "id": "features-sheet",
+      "claim": "Feature lists: Pipedrive Nova on every plan; HubSpot over 2,000 apps and Breeze on Free; monday 6,000 one-time AI credits and 24/7 support; Less Annoying CRM 25GB per user; Bigin connects email, phone and web forms",
+      "status": "supported",
+      "evidence": "docs/blog-features.md and docs/blog-tool-facts.md (vendor pages read December 26 to 29, 2026)"
+    },
+    {
+      "id": "math",
+      "claim": "Six seats: Zoho $84, $138 and $240; Omniscient $234 and $834; Nutshell Pro $252; HubSpot $120 and $540; Freshsales $54, $234, $354; Attio Plus $215 and Pro $495; Capsule $108 and $216; Close $210 and $594; monday ten seats $170 and $280; Salesforce $150, $600 and $1,170; Less Annoying CRM $90. Freshsales Pro is 4.3 times Growth",
+      "status": "math",
+      "evidence": "6x14, 6x23, 6x40, 6x39, 6x139, 6x42, 6x20, 6x90, 6x9, 6x39, 6x59, 40+5x35, 100+5x79, 6x18, 6x36, 6x35, 6x99, 10x17, 10x28, 6x25, 6x100, 6x195, 6x15"
     }
   ]
 }

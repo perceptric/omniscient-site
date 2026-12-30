@@ -168,7 +168,7 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Sequences on the first plan:** Automated follow-ups, lead lists and the pipeline board all start at $39 a seat.
-- **AI is included:** [It's part of the seat price](/pricing/), so you don't need to add a separate AI plan.
+- **AI is included:** [It's part of the seat price](/pricing/), so Otto doesn't need a plan of his own.
 - **No onboarding fee:** You can start without the $1,500 that HubSpot adds on Professional.
 - **Direct import from HubSpot:** Companies, contacts, deals and notes come over in one import.
 

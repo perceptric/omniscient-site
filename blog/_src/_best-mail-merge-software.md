@@ -235,7 +235,7 @@ Here are Brevo's main features:
 - **Logo removal costs extra:** On Starter, you pay more to take Brevo's logo off.
 - **Automation needs Standard:** That starts at $18 a month.
 
-Brevo is the best choice here once your list passes about a thousand people. Most small businesses can start on the $9 plan and move up for automation. For a note to 40 regular customers, your normal inbox will feel more personal.
+Brevo is the best choice here once your list passes about a thousand people. A small business can start on the $9 plan and move up for automation. For a note to 40 regular customers, your normal inbox will feel more personal.
 
 ### 6. folk
 
@@ -252,7 +252,7 @@ Here are folk's main features:
 - **Templates:** save emails with blanks to fill in, on every plan
 - **Email sequences:** automated follow-ups, from Premium
 - **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
 - **Unlimited contacts:** on every plan
 - **Pipeline views:** a board of your contacts, on every plan
 - **MCP:** search and update folk from Claude or ChatGPT, on every plan
@@ -267,7 +267,7 @@ Here are folk's main features:
 
 - **Follow-ups need Premium:** Sequences cost $48 per user a month, billed yearly.
 - **Expensive for rare use:** Paying $24 every month is hard to justify for one mailing a year.
-- **Contacts come first:** You have to import and group people before you can send.
+- **One synced account on Standard:** WhatsApp counts as an account, so each person chooses between syncing it and their email.
 
 folk is a good fit if you write to the same groups regularly and want to remember each relationship. Three users on Standard pay $72 a month, billed yearly. For a single mailing, Gmail's built-in tool is simpler.
 

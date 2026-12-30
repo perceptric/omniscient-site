@@ -167,9 +167,15 @@ They're helpful for sorting and first drafts. Keep the decision with a person, t
 
 ## When another channel works better
 
-- **Jobs where people rarely use LinkedIn.** For kitchen staff, drivers and seasonal workers, a local job site or a sign at your location often brings more applicants.
-- **Jobs that need a license.** The professional body may have its own job board, where the readers already work in the field.
-- **Referrals.** Ask new hires in their second week who they enjoyed working with at their last job. It's free, and they'll usually have a name or two.
+LinkedIn isn't the best source for every role. In these three cases, it's worth trying another channel first or alongside it:
+
+```graphic
+kind: rows
+# Where else to look
+Kitchen staff, drivers, seasonal workers | [= Local job sites] | Many don't use LinkedIn. A sign at your location can help too
+Jobs that need a license | [= Professional body] | It may have its own job board, read by people already in the field
+Any role, once you've made a hire | [+ Referrals] | Ask new hires in week two who they enjoyed working with. It's free
+```
 
 ## Keeping track of candidates
 

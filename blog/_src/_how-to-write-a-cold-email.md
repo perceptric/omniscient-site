@@ -128,7 +128,7 @@ You can adapt these to your own business. Replace every detail with one you've c
 
 ### 1. When someone starts a new job
 
-People in a new role often review how things are done, so it's a natural time to write.
+Someone in a new role may be reviewing how things are done, so it's a natural time to write.
 
 > Hi Marcus, congratulations on the new role at Fenwick Logistics.
 >
@@ -203,7 +203,7 @@ A good way to begin is with a single email. Choose a company you'd like to work 
 
 ```faq
 Q: How long should a cold email be?
-A: Try to stay under 100 words. Somewhere between 50 and 80 is often enough. That length is quick to read on a phone, where many people check their email.
+A: Try to stay under 100 words. Somewhere between 50 and 80 is often enough. That length is quick to read, even on a phone.
 Q: What should the subject line of a cold email say?
 A: A few plain words about what's in the email, such as the name of their new shop or project. Avoid big promises and a fake "Re:". If the same subject could go to a thousand people, make it more specific.
 Q: How many follow-ups should you send?

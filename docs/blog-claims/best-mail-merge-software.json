@@ -169,6 +169,12 @@
       "claim": "Three users: Gmail Business Standard 3 x $14 = $42; Streak Pro 3 x $49 = $147; folk Standard 3 x $24 = $72; Nimble 3 x $29.90 = $89.70; Omniscient Email 3 x $39 = $117. Nimble: 250 people x 4 weeks = 1,000 emails",
       "status": "math",
       "evidence": "the prices above"
+    },
+    {
+      "id": "folk-sync",
+      "claim": "One synced account per member on Standard and five on Premium; WhatsApp counts as one synced account; Standard shows the last 30 interactions per contact",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (read December 30, 2026)"
     }
   ]
 }

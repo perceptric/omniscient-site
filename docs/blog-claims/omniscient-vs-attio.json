@@ -304,9 +304,9 @@
     },
     {
       "id": "graphic-math-1",
-      "claim": "With the startup discount, Attio Pro is $341 cheaper for eight",
+      "claim": "With the startup discount, Attio Pro is $181 cheaper than Omniscient Email for eight",
       "status": "math",
-      "evidence": "472 - 131 = 341"
+      "evidence": "312 - 131 = 181"
     },
     {
       "id": "graphic-math-2",
@@ -361,6 +361,12 @@
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
+    },
+    {
+      "id": "omniscient-ai-credits",
+      "claim": "Omniscient comes with a monthly amount of AI credits, shared by the team",
+      "status": "supported",
+      "evidence": "docs/pricing.md in the Omniscient app repo (read December 30, 2026); not on https://tryomniscient.com/pricing/ yet"
     }
   ]
 }
