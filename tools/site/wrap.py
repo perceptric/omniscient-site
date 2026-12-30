@@ -9,7 +9,7 @@ BLOCKS = {'h1': 13, 'h2': 15, 'h3': 19, 'h4': 19, 'p': 26, 'li': 22, 'summary': 
 LOOSE = 18  # the longest when it's only held by a small word such as "to" or "and"
 VOID = {'br', 'img', 'input', 'path', 'use', 'hr', 'rect', 'circle', 'ellipse', 'line', 'source', 'wbr', 'meta', 'link'}
 SKIP_TAGS = {'script', 'style', 'svg', 'pre', 'code', 'button', 'form', 'table', 'iframe', 'nav'}
-SKIP_CLASS = re.compile(r'(?:^|\s)(?:win|v|show|fig|stage|bar|sg|ax-\S+|fd-\S+|x-p|x-s|x-card|x-pane|x-msg|dmo|dm-\S+)(?=\s|$)')
+SKIP_CLASS = re.compile(r'(?:^|\s)(?:win|core|v|show|fig|stage|bar|sg|ax-\S+|fd-\S+|x-p|x-s|x-card|x-pane|x-msg|dmo|dm-\S+)(?=\s|$)')
 
 # A word that leans on the next one. Strongest first: when a phrase would get too long, the weaker join gives way.
 DET = set('''a an the your our their my its his her every each this these those no any one more most own new next last past
